@@ -128,7 +128,7 @@
  "yearHubTitle": "Évaluations au fil de l’année",
  "yearHubLead": "Pour chaque niveau et chaque matière, une évaluation en début, en milieu et en fin d’année, faite avec les leçons des séquences de l’année.",
  "yearHubLink": "Évaluations {subject} {grade} : début, milieu et fin d’année",
- "yearMeta_K_math": "Évaluations de maths en grande section à imprimer, en début, milieu et fin d’année : dénombrer jusqu’à 10, formes, longueurs, motifs et petits problèmes.",
+ "yearMeta_K_math": "Bilans de grande section en maths à imprimer, en début, milieu et fin d’année : dénombrer jusqu’à 10, formes, longueurs, motifs et petits problèmes.",
  "yearMeta_1_math": "Évaluations de maths CP à imprimer, en début, milieu et fin d’année : nombres jusqu’à 100, additions, soustractions, monnaie, heure, espace et problèmes.",
  "yearMeta_2_math": "Évaluations de maths CE1 à imprimer, en début, milieu et fin d’année : nombres jusqu’à 1 000, calcul posé, multiplication, fractions, heure et mesures.",
  "yearMeta_3_math": "Évaluations de maths CE2 à imprimer, en début, milieu et fin d’année : grands nombres, opérations posées, tables, division, durées, périmètre et fractions.",
@@ -279,5 +279,6 @@
  "tpObsShows_K": "Ce que vous voyez et entendez",
  "tpObsGridKey_K": "Ce que vous observez, 0, 1 ou 2 à chaque fois : {list}.",
  "screenNote_1_literacy": "À l’écran, l’élève répond aux parties qui s’y prêtent, une à la fois, sans voir de points. Les parties où il dessine, colorie, écrit à la main, écoute ou lit à voix haute se font sur la version papier. Le tableau de la classe les signale par « sur papier ». Au CP, restez à côté de l’élève : certaines consignes et questions sont à lire à voix haute.",
- "yearMeta_2_literacy": "Évaluations de français CE1 à imprimer, en début, milieu et fin d’année : lecture, dictée, orthographe, accords, conjugaison et vocabulaire."
+ "yearMeta_2_literacy": "Évaluations de français CE1 à imprimer, en début, milieu et fin d’année : lecture, dictée, orthographe, accords, conjugaison et vocabulaire.",
+ "yearMeta_3_literacy": "Évaluations de français CE2 à imprimer, en début, milieu et fin d'année : lecture, types de phrases, accords, conjugaison à quatre temps, vocabulaire et homophones."
 }

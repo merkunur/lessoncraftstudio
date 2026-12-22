@@ -214,7 +214,8 @@ function assemble(loc, opts = {}) {
         for (const r of R.rowsOf.get(n.id) || []) {
           const p = points.get(r.point);
           if (!p) { bad(where + ': ' + n.id + ' names the point ' + r.point + ', which the graph does not have'); continue; }
-          const ls = (lessonsOf.get(r.point) || []).filter((l) => !l.own || d.registry !== loc || l.own.includes(n.id)).filter((l) => { const k = partKey(part.node.id) + '|' + l.unit + '#' + l.n; if (omitted.has(k)) usedOmits.add(k); return !omitted.has(k); });
+          // (nl, 2026-12-22) `unitGrades`: only the lessons of these school years stand on the page (a page for groep 1-2 shows no lesson of groep 4)
+          const ls = (lessonsOf.get(r.point) || []).filter((l) => !d.unitGrades || d.unitGrades.includes(String(l.unitGrade))).filter((l) => !l.own || d.registry !== loc || l.own.includes(n.id)).filter((l) => { const k = partKey(part.node.id) + '|' + l.unit + '#' + l.n; if (omitted.has(k)) usedOmits.add(k); return !omitted.has(k); });
           const into = r.rel === 'teaches' ? found.teaches : found.near;
           for (const l of ls) into.set(l.unit + '#' + l.n, { unit: l.unit, unitTitle: l.unitTitle, unitGrade: l.unitGrade, n: l.n, title: l.title });
           if (r.rel !== 'teaches' && ls.length && !nearRel) nearRel = r.rel;
@@ -267,7 +268,7 @@ function assemble(loc, opts = {}) {
     if (thinParts(d.partBy, { taught, objectives, lessons: lessonKeys.size })) bad(where + ': ' + taught + ' taught objectives with ' + lessonKeys.size + ' lessons (a page needs ' + (d.partBy === 'label' ? MIN_NUMBERED + ' and ' + MIN_LESSONS + ' lessons' : MIN_TAUGHT) + ')');
     for (const k of ['gradeLabel']) if (!d[k]) bad(where + ': no ' + k);
     return {
-      id: d.id, slug: d.slug, status: d.status || 'pilot', mode: 'parts', ...(d.partBy ? { partBy: d.partBy } : {}), registry: d.registry, framework: d.framework, frameworkShort: meta.short, frameworkTitle: meta.title, publisher: meta.publisher, year: meta.year, officialDocument: String(meta.officialDocument).split(' ')[grades.length === 1 && d.documentIndex ? d.documentIndex : 0],
+      id: d.id, slug: d.slug, status: d.status || 'pilot', mode: 'parts', ...(d.partBy ? { partBy: d.partBy } : {}), ...(d.byGrade ? { byGrade: true } : {}), registry: d.registry, framework: d.framework, frameworkShort: meta.short, frameworkTitle: meta.title, publisher: meta.publisher, year: meta.year, officialDocument: String(meta.officialDocument).split(' ')[grades.length === 1 && d.documentIndex ? d.documentIndex : 0],
       grade: grades.join(','), gradeLabel: d.gradeLabel, subject: d.subject, title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription,
       counts: { objectives, taught, near: nNear, open: nOpen, lessons: lessonKeys.size, parts: nTaught + nNear + nOpen, partsTaught: nTaught }, groups: kept,
     };

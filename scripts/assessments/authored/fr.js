@@ -336,4 +336,5 @@ Z('multiplication-facts', 'fr3-tables-multiplication', '3:times-tables#tables-mu
 
 Object.assign(P, require('./fr-lit-1.js').P);   // (fr-units-1) le français du CP
 Object.assign(P, require('./fr-lit-2.js').P);   // (fr-units-2) le début du CE1, en français
+Object.assign(P, require('./fr-lit-3.js').P);   // (fr-units-3) le français du CE2 : la forme B dans un autre ordre
 module.exports = { P, LOC: 'fr' };

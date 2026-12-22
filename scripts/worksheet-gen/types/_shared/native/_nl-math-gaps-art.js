@@ -14,6 +14,9 @@ const g = (x, y, s, inner, ex = '') => `<g transform="translate(${f1(x)} ${f1(y)
 /** the same in a picture of its own */
 const num = (n, px, o = {}) => svg(px * (o.wide || 1), px, txt((px * (o.wide || 1)) / 2, px * 0.53, String(n), Math.round(px * (o.k || 0.7)), { fill: o.c || INK }), `data-nlg-num="${n}"`);
 
+/** the sign of a row: a flag (drawn here; the signs of the other kits have none) */
+const vlag = (px) => svg(px, px, g(0, 0, (px / 100).toFixed(3), path('M26 94 V10', 'none', '#8E5F31', 8) + path('M28 12 Q48 2 62 14 T92 14 V52 Q76 64 62 54 T28 54 Z', '#E4605E', INK, 3)), 'data-nlg-vlag="1"');
+
 /* ------------------------------------------------------------------ number cards and the row of numbers */
 /** a number on a card; dots = as many dots under it */
 const card = (n, px, o = {}) => { const h = o.dots ? px * 1.36 : px; let b = rect(2, 2, px - 4, h - 4, { f: o.f || '#FFFFFF', c: o.c || T.teal, w: 2.6, r: 9 }) + txt(px / 2, px * 0.52, String(n), Math.round(px * 0.56)); if (o.dots) { const k = 5, s = (px - 14) / k; for (let i = 0; i < n; i++) b += circ(7 + (i % k + 0.5) * s, px * 0.98 + Math.floor(i / k) * s, s * 0.36, { f: C.red, c: C.redD, w: 1 }); } return svg(px, h, b, `data-nlg-card="${n}"`); };
@@ -76,6 +79,27 @@ function water(k, t, u, o = {}) {
 const beker = (x, y, s, full = true) => g(x, y, s, path('M3 4 L7 34 H27 L31 4 Z', full ? '#9CD0EE' : '#FFFFFF', '#4C5B68', 2.4) + path('M30 10 q11 1 9 10 q-2 8 -11 7', 'none', '#4C5B68', 2.4) + (full ? line(4, 8, 30, 8, { c: '#3D88BC', w: 2 }) : ''));
 const bekers = (n, o = {}) => { const s = o.s || 0.8, per = o.per || 6, w = Math.min(per, Math.max(n, o.of || n)) * 44 * s + 2, r = Math.ceil(Math.max(n, o.of || 1) / per); return svg(o.w || w, r * 40 * s + 2, Array.from({ length: n }, (_, i) => beker(((o.w || w) - Math.min(per, n - Math.floor(i / per) * per) * 44 * s) / 2 + (i % per) * 44 * s + 1, 1 + Math.floor(i / per) * 40 * s, s, !o.empty)).join(''), `data-nlg-cups="${n}"`); };
 
+/** things to fill, drawn EMPTY (the library bucket is full of sand, its pitcher half full of water, its jug has a narrow neck) */
+const LEEG = {
+  emmer: path('M22 34 Q24 6 50 6 Q76 6 78 34', 'none', '#D9483B', 5) + path('M14 34 L25 90 Q50 99 75 90 L86 34 Z', '#2F9FB5', INK, 3) + ell(50, 34, 36, 9, '#CDEBF1', INK, 3) + path('M20 38 Q50 53 80 38', 'none', '#7FB9C6', 2.4) + path('M19 56 Q50 68 81 56', 'none', '#1F7488', 3),
+  kan: path('M74 26 Q98 26 95 48 Q92 68 72 68', 'none', '#4C7F96', 7) + path('M24 14 L16 6 M20 12 L27 90 Q48 97 70 90 L77 12 Z', '#EAF6FB', '#4C7F96', 3) + ell(48.5, 13, 28.5, 6.5, '#FFFFFF', '#4C7F96', 3) + path('M34 32 L37 78', 'none', '#FFFFFF', 5),
+  pot: path('M22 18 V84 Q22 93 31 93 H69 Q78 93 78 84 V18 Z', '#EEF7F4', '#5C8A80', 3) + ell(50, 18, 28, 7, '#FFFFFF', '#5C8A80', 3) + path('M22 27 Q50 40 78 27', 'none', '#F2A33C', 5) + path('M33 46 V78', 'none', '#FFFFFF', 5),
+  dienblad: path('M6 40 Q4 34 11 33 H89 Q96 34 94 40 L88 66 Q87 71 81 71 H19 Q13 71 12 66 Z', '#E9A25B', INK, 3) + path('M17 42 H83 L79 61 H21 Z', '#F6CE9A', '#9A6630', 2) + path('M1 46 Q-1 56 9 58 M99 46 Q101 56 91 58', 'none', INK, 4),
+};
+const ding = (k, px) => svg(px, px, g(0, 0, (px / 100).toFixed(3), LEEG[k]), `data-nlg-ding="${k}"`);
+
+/* ------------------------------------------------------------------ people and scenes of this batch */
+const PA = () => require('./_sv-p-themes-art.js');
+/** a grown-up of the school, head and shoulders; v 0, 1, 2 = a woman (de juf) */
+const juf = (v, px) => `<svg xmlns="http://www.w3.org/2000/svg" width="${f1(px)}" height="${f1(px)}" viewBox="-28 -103 56 56" style="display:block;overflow:hidden" data-lcs-prim="ns-art" data-nlg-juf="1">${PA().big([1, 2, 4][((v % 3) + 3) % 3], 0, { y: 0, s: 1 })}</svg>`;
+const TAFREEL = {
+  /** asleep: the eyes are closed, the moon stands in the window */
+  sover: (v) => { const Q = PA(); return rect(0, 0, 160, 96, { f: '#C9D3EC', c: 'none', w: 0 }) + rect(0, 96, 160, 24, { f: '#BBA27C', c: 'none', w: 0 }) + rect(96, 10, 40, 32, { f: '#2F3E66', c: '#8E5F31', w: 3, r: 2 }) + maan(114, 26, 18) + circ(127, 18, 1.4, { f: '#FFFFFF', c: 'none', w: 0 }) + rect(14, 50, 8, 58, { f: '#B07A48', r: 2 }) + rect(142, 66, 8, 42, { f: '#B07A48', r: 2 }) + rect(20, 84, 124, 16, { f: '#F5EFE4', r: 3 }) + Q.lie(v, 42, 78, '#8FB4DC', { mood: 'calm' }) + ['z', 'z'].map((z, i) => txt(56 + i * 9, 46 - i * 10, z, 11 + i * 4, { fill: '#5D7FA8' })).join(''); },
+  /** stand up from the chair and sit down again */
+  opstaan: (v) => { const Q = PA(), stoel = (x) => rect(x - 13, 58, 5, 50, { f: '#B07A48', r: 1.5, w: 1.6 }) + rect(x + 9, 84, 5, 24, { f: '#B07A48', r: 1.5, w: 1.6 }) + rect(x - 14, 80, 29, 6, { f: '#D8A35C', r: 2, w: 1.6 }); return rect(0, 0, 160, 96, { f: '#FBF1DF', c: 'none', w: 0 }) + rect(0, 96, 160, 24, { f: '#E3C9A2', c: 'none', w: 0 }) + stoel(38) + Q.kid(v, 40, { ll: [6, 4, 7, 22], rl: [9, 4, 10, 22], y: 104, s: 0.94 }) + stoel(114) + Q.kid(v, 126, { y: 111, s: 1 }) + path('M66 44 Q82 26 98 42 M98 42 l-11 -2 M98 42 l0 -11', 'none', '#D9483B', 3.4) + path('M98 62 Q82 76 66 62 M66 62 l11 1 M66 62 l1 11', 'none', '#D9483B', 3.4); },
+};
+const tafreel = (id, w, h, v) => `<svg xmlns="http://www.w3.org/2000/svg" width="${f1(w)}" height="${f1(h)}" viewBox="0 0 160 120" preserveAspectRatio="xMidYMid slice" style="display:block;overflow:hidden" data-lcs-prim="ns-art" data-nlg-tafreel="${id}">${TAFREEL[id](v)}</svg>`;
+
 /* ------------------------------------------------------------------ the balance; tilt -1 left goes down, 0 level, 1 right goes down */
 /** the empty edge below a library picture (share of its height), so that the thing stands on the pan */
 const SINK = { 'fruits/apple': 0.02, 'fruits/banana': 0.02, 'fruits/orange': 0.01, 'fruits/lemon': 0.16, 'classroom/book': 0.24, 'toys/ball': 0.02, 'vegetables/potato': 0.18, 'fruits/pear': 0.02, 'classroom/eraser': 0.08, 'toys/doll': 0.02, 'vegetables/pumpkin': 0.07, 'toys/balloon': 0.02, 'furniture/cushion': 0.22, 'toys/car': 0.2, 'toys/blocks': 0.05, 'classroom/pencil': 0.05, 'classroom/scissors': 0.13, 'vegetables/carrot': 0.05, 'tools/hammer': 0.02, 'miscellaneous/pinecone': 0.02, 'kitchen tools/mug': 0.06, 'accessories/sock': 0.02, 'fruits/strawberry': 0.02, 'clothing/boots': 0.05, 'toys/dice': 0.02, 'toys/lego': 0.05, 'kitchen tools/spoon': 0.02, 'around the house/pillow': 0.2, 'At the Supermarket/milk': 0.02 };
@@ -95,7 +119,7 @@ function weeg(l, r, tilt, o = {}) {
 
 /* ------------------------------------------------------------------ money: the coins and notes as they are */
 const NAME = { 1: '1 euro', 2: '2 euro', 5: '5 euro', 10: '10 euro' };
-const geld = (v, s = 1) => (v < 5 ? FA.coin(v * 100, Math.round((v === 1 ? 54 : 60) * s)) : FA.note(v, Math.round(58 * s)).replace(/aria-label="[^"]*"/, `aria-label="${NAME[v]}"`)).replace('data-fm-money', `data-nlg-money="${v}" data-fm-money`);
+const geld = (v, s = 1) => (v < 5 ? FA.coin(v * 100, Math.round((v === 1 ? 54 : 60) * s)) : FA.note(v, Math.round(58 * s))).replace(/aria-label="[^"]*"/, `aria-label="${NAME[v]}"`).replace(new RegExp(`>${v}\\s€<`), `>€\u00a0${v}<`).replace('data-fm-money', `data-nlg-money="${v}" data-fm-money`);
 /** a price tag on a string */
 const prijs = (v, w = 92) => svg(w, w * 0.52, path(`M${f1(w * 0.2)} 2 H${f1(w - 3)} V${f1(w * 0.52 - 3)} H${f1(w * 0.2)} L3 ${f1(w * 0.26)} Z`, '#FFF3C4', '#B4752A', 2.2) + circ(w * 0.17, w * 0.26, 3.6, { f: '#FFFFFF', c: '#B4752A', w: 1.8 }) + txt(w * 0.6, w * 0.27, `€\u00a0${v}`, Math.round(w * 0.3)), `data-nlg-price="${v}"`);
 /** a purse with coins and notes: list of values */
@@ -106,9 +130,10 @@ function beurs(list, w, h, o = {}) {
 }
 
 /* ------------------------------------------------------------------ clocks */
-const klok = (h, px) => { const c = FA.clock(h, 0, px); return `<div data-nlg-clock="${h}" style="line-height:0">${c}</div>`; };
+/** the small hand is broad and dark, so that at twelve o'clock it is seen under the big one (native review, 2026-12-22) */
+const klok = (h, px) => { const b = Math.max(8, Math.round(px * 0.1)), c = FA.clock(h, 0, px).replace(/<line[^>]*data-lcs-hourhand[^>]*>/, (m) => m.replace(/stroke-width="[^"]*"/, `stroke-width="${b}"`)); return `<div data-nlg-clock="${h}" data-nlg-hand="${b}" style="line-height:0">${c}</div>`; };
 /** a digital alarm clock */
-const digi = (h, px) => { const w = px * 1.5, H = px * 0.86; return svg(w, H, rect(2, 2, w - 4, H - 12, { f: '#3F78C8', c: '#2C5A99', w: 2.4, r: 12 }) + rect(10, 10, w - 20, H - 28, { f: '#10261C', c: '#0B1812', w: 1.6, r: 6 }) + `<text x="${f1(w / 2)}" y="${f1(H / 2 - 2)}" text-anchor="middle" dominant-baseline="central" font-family="'Courier New',monospace" font-weight="700" font-size="${Math.round(px * 0.42)}" fill="#8DF0A8">${h}:00</text>` + rect(w * 0.16, H - 10, 14, 7, { f: '#2C5A99', c: '#2C5A99', w: 1, r: 2 }) + rect(w * 0.84 - 14, H - 10, 14, 7, { f: '#2C5A99', c: '#2C5A99', w: 1, r: 2 }), `data-nlg-digital="${h}"`); };
+const digi = (h, px) => { const w = px * 1.5, H = px * 0.86; return svg(w, H, rect(2, 2, w - 4, H - 12, { f: '#3F78C8', c: '#2C5A99', w: 2.4, r: 12 }) + rect(10, 10, w - 20, H - 28, { f: '#10261C', c: '#0B1812', w: 1.6, r: 6 }) + `<text x="${f1(w / 2)}" y="${f1(H / 2 - 2)}" text-anchor="middle" dominant-baseline="central" font-family="'Courier New',monospace" font-weight="700" font-size="${Math.round(px * (h > 9 ? 0.37 : 0.42))}" fill="#8DF0A8">${h}:00</text>` + rect(w * 0.16, H - 10, 14, 7, { f: '#2C5A99', c: '#2C5A99', w: 1, r: 2 }) + rect(w * 0.84 - 14, H - 10, 14, 7, { f: '#2C5A99', c: '#2C5A99', w: 1, r: 2 }), `data-nlg-digital="${h}"`); };
 /** the clock without its small hand: the child draws it */
 const klokLeeg = (px) => `<div data-nlg-clock="open" style="line-height:0">${FA.clock(12, 0, px, 'minute')}</div>`;
 /** an egg timer (sand): top = share of the sand still above */
@@ -153,7 +178,7 @@ const HALF = {
   kroon: ['de kroon', path('M0 30 H-40 L-44 -18 L-22 4 L0 -30 Z', '#F2C14E') + circ(-44, -21, 5, { f: '#D9483B', w: 1.8 }) + path('M0 18 H-41 V30 H0 Z', '#E58A3A') + circ(-21, 24, 4, { f: '#3F78C8', w: 1.6 })],
   gezicht: ['het gezicht', path('M0 -40 C-30 -40 -40 -18 -38 4 C-36 28 -18 42 0 42 Z', '#E8B48C') + path('M0 -42 C-34 -44 -44 -20 -40 -4 C-30 -20 -16 -24 0 -24 Z', '#5B4636') + circ(-15, 0, 4.5, { f: INK, w: 1 }) + path('M0 24 Q-12 24 -16 16', 'none', '#B2402E', 3) + circ(-26, 14, 5, { f: '#F2A9A0', c: 'none', w: 0 })],
   kever: ['het lieveheersbeestje', path('M0 -20 C-30 -22 -42 0 -36 18 C-30 36 -12 40 0 40 Z', '#D9483B') + path('M0 -20 C-18 -20 -20 -40 0 -40 Z', '#3A3530') + circ(-18, 0, 6, { f: '#3A3530', c: 'none', w: 0 }) + circ(-20, 20, 5, { f: '#3A3530', c: 'none', w: 0 }) + path('M-5 -38 Q-10 -48 -18 -48', 'none', INK, 2.4)],
-  blad: ['het blad', path('M0 -46 C-24 -34 -40 -8 -30 14 C-24 28 -10 32 0 32 Z', '#8CC26A') + path('M0 -20 L-18 -28 M0 -2 L-26 -8 M0 16 L-22 12', 'none', '#4F8A3C', 2.2) + path('M0 30 V48', 'none', '#4F8A3C', 4)],
+  blad: ['het boomblad', path('M0 -46 C-24 -34 -40 -8 -30 14 C-24 28 -10 32 0 32 Z', '#8CC26A') + path('M0 -20 L-18 -28 M0 -2 L-26 -8 M0 16 L-22 12', 'none', '#4F8A3C', 2.2) + path('M0 30 V48', 'none', '#4F8A3C', 4)],
   paddenstoel: ['de paddenstoel', path('M0 -40 C-30 -40 -46 -18 -42 0 H0 Z', '#D9483B') + circ(-22, -18, 6, { f: '#FFFFFF', w: 1.4 }) + circ(-7, -28, 4.5, { f: '#FFFFFF', w: 1.4 }) + path('M0 0 H-13 L-16 40 H0 Z', '#F7EBD0')],
   raket: ['de raket', path('M0 -48 C-16 -32 -18 -8 -18 22 H0 Z', '#CFE0EC') + path('M-18 4 L-36 26 V36 L-18 24 Z', '#D9483B') + path('M0 -20 A10 10 0 0 0 0 0 Z', '#3F78C8') + path('M0 22 H-10 Q-12 36 0 46 Z', '#F2A33C')],
 };
@@ -182,15 +207,18 @@ function vouw(kind, px, o = {}) {
     stappen_rechthoek: () => sheet(Q) + fold([8, 50], [92, 50]) + arr('M50 22 C78 26 78 70 56 76', 'M68 66 L55 76 L70 82'),
     stappen_staand: () => sheet(Q) + fold([50, 8], [50, 92]) + arr('M78 50 C74 22 30 22 24 44', 'M34 32 L24 45 L18 30'),
     stappen_driehoek: () => sheet(Q) + fold([8, 8], [92, 92]) + arr('M76 24 C54 24 26 48 26 72', 'M16 60 L26 74 L38 63'),
-    stappen_klein: () => sheet(Q) + fold([50, 8], [50, 92]) + fold([8, 50], [92, 50]) + arr('M78 26 C70 14 34 14 26 24', 'M36 14 L25 25 L39 29') + arr('M24 34 C14 46 14 66 22 74', 'M11 66 L23 76 L28 61'),
-    stappen_kleindriehoek: () => sheet(Q) + fold([8, 8], [92, 92]) + fold([92, 8], [8, 92]) + arr('M78 34 C60 20 40 40 30 66', 'M22 52 L29 68 L43 58'),
+    // folded twice: what the sheet looks like after the first fold, with the second fold and its arrow
+    dan_klein: () => sheet([[8, 8], [50, 8], [50, 92], [8, 92]]) + fold([8, 50], [50, 50]) + arr('M29 22 C44 34 44 62 31 76', 'M43 70 L30 77 L31 62'),
+    dan_kleindriehoek: () => sheet([[8, 8], [92, 92], [8, 92]]) + fold([8, 92], [50, 50]) + arr('M18 34 C38 40 60 62 68 82', 'M54 77 L69 84 L72 69'),
     zestien: () => sheet(Q) + [29, 50, 71].map((x) => fold([x, 8], [x, 92]) + fold([8, x], [92, x])).join(''),
   };
-  return svg(px, px, D[kind](), `data-nlg-fold="${kind}"`);
+  return svg(px, px, D[kind](), `data-nlg-fold="${kind}"${/^(stappen|dan)_/.test(kind) ? ' data-nlg-foldarrow="1"' : ''}`);
 }
+/** how the sheet is folded: one drawing per fold, each with its own fold line and arrow (a sheet folded twice = two drawings) */
+const vouwStap = (k, w, h) => { const two = { klein: ['stappen_staand', 'dan_klein'], kleindriehoek: ['stappen_driehoek', 'dan_kleindriehoek'] }[k] || ['stappen_' + k], px = Math.min(h, two.length > 1 ? (w - 4) / 2 : w); return `<div data-nlg-folds="${two.length}" style="display:flex;gap:4px;align-items:center;line-height:0">${two.map((s) => vouw(s, px)).join('')}</div>`; };
 /** what is cut from the folded edge (left half of the hole pattern, x 0 to -40): name, half shape */
 const KNIP = {
-  hart: ['een hart', 'M0 -12 C-8 -30 -32 -24 -30 -4 C-29 12 -10 22 0 32 Z'], boompje: ['een boom', 'M0 -34 L-20 -8 H-12 L-28 16 H-6 V32 H0 Z'], cirkel: ['een cirkel', 'M0 -26 A26 26 0 0 0 0 26 Z'], ruit: ['een ruit', 'M0 -32 L-24 0 L0 32 Z'], vierkant: ['een vierkant', 'M0 -24 H-24 V24 H0 Z'], driehoek: ['een driehoek', 'M0 -28 L-30 24 H0 Z'], vlinder: ['een vlinder', 'M0 -8 C-10 -32 -36 -28 -32 -6 C-34 4 -34 26 -16 24 C-8 24 -4 16 0 10 Z'], huisje: ['een huis', 'M0 -32 L-28 -6 H-20 V28 H0 Z'], peer: ['een peer', 'M0 -34 C-12 -34 -10 -16 -14 -6 C-34 8 -26 32 0 32 Z'],
+  hart: ['een hart', 'M0 -12 C-8 -30 -32 -24 -30 -4 C-29 12 -10 22 0 32 Z'], boompje: ['een boom', 'M0 -34 L-20 -8 H-12 L-28 16 H-6 V32 H0 Z'], cirkel: ['een cirkel', 'M0 -26 A26 26 0 0 0 0 26 Z'], ruit: ['een ruit', 'M0 -32 L-24 0 L0 32 Z'], vierkant: ['een vierkant', 'M0 -24 H-24 V24 H0 Z'], driehoek: ['een driehoek', 'M0 -28 L-30 24 H0 Z'], vlinder: ['een vlinder', 'M0 -4 C-3 -20 -15 -36 -30 -33 C-42 -28 -36 -4 -21 1 C-34 5 -34 27 -23 31 C-11 32 -4 20 0 9 Z'], huisje: ['een huis', 'M0 -32 L-28 -6 H-20 V28 H0 Z'], peer: ['een peer', 'M0 -34 C-12 -34 -10 -16 -14 -6 C-34 8 -26 32 0 32 Z'],
 };
 /** state 'dicht' = the folded sheet with the cutting line; 'open' = the shape that has been cut out, unfolded; 'half' = only half of it; 'twee' = two loose halves */
 function knip(k, state, px) {
@@ -206,7 +234,7 @@ const outline = (k, u) => { const d = KNIP[k][1].replace(/ Z$/, ''); return [1, 
 /** kinds: V square 2x2, v square 1x1, R rectangle 2x1, L rectangle 1x2, D triangle on its long side (4 wide, 2 high), d small triangle (2 wide, 1 high), H half square (right angle), O half circle */
 const STUK = {
   V: { p: [[0, 0], [2, 0], [2, 2], [0, 2]], a: 4, f: '#3F78C8', w: 'het grote vierkant' }, v: { p: [[0, 0], [1, 0], [1, 1], [0, 1]], a: 1, f: '#5FA35A', w: 'het kleine vierkant' }, R: { p: [[0, 0], [3, 0], [3, 1], [0, 1]], a: 3, f: '#E58A3A', w: 'de lange rechthoek' }, L: { p: [[0, 0], [1, 0], [1, 2], [0, 2]], a: 2, f: '#9B6BC0', w: 'de rechthoek' },
-  D: { p: [[0, 2], [2, 0], [4, 2]], a: 4, f: '#D9483B', w: 'de grote driehoek' }, d: { p: [[0, 1], [1, 0], [2, 1]], a: 1, f: '#F2C14E', w: 'de kleine driehoek' }, B: { p: [[0, 0], [4, 0], [3, 1], [1, 1]], a: 3, f: '#4FA8A0', w: 'de boot' }, C: { a: 1.571, f: '#E4577E', w: 'de halve cirkel', arc: true, p: [[0, 1], [2, 1]] },
+  D: { p: [[0, 2], [2, 0], [4, 2]], a: 4, f: '#D9483B', w: 'de grote driehoek' }, d: { p: [[0, 1], [1, 0], [2, 1]], a: 1, f: '#F2C14E', w: 'de kleine driehoek' }, B: { p: [[0, 0], [4, 0], [3, 1], [1, 1]], a: 3, f: '#4FA8A0', w: 'het trapezium' }, C: { a: 1.571, f: '#E4577E', w: 'de halve cirkel', arc: true, p: [[0, 1], [2, 1]] },
 };
 const stuk = (k, x, y, u, o = {}) => { const q = STUK[k], P = q.p.map(([a, b]) => [(x + a) * u, (y + b) * u]), st = { f: o.flat ? '#5D6670' : o.ghost ? '#FFFFFF' : q.f, c: o.flat ? '#5D6670' : INK, w: o.flat ? 1 : 2.2, dash: o.ghost ? '6 5' : '' }; return q.arc ? `<path d="M${P[0].map(f1).join(' ')} A${f1(u)} ${f1(u)} 0 0 1 ${P[1].map(f1).join(' ')} Z" fill="${st.f}" stroke="${st.c}" stroke-width="${st.w}"${st.dash ? ` stroke-dasharray="${st.dash}"` : ''} stroke-linejoin="round"/>` : poly(P, st); };
 const span = (L) => { const xs = L.flatMap(([k, x]) => [x, x + Math.max(...STUK[k].p.map((p) => p[0]))]), ys = L.flatMap(([k, , y]) => [y + (STUK[k].arc ? 0 : Math.min(...STUK[k].p.map((p) => p[1]))), y + Math.max(...STUK[k].p.map((p) => p[1]))]); return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]; };
@@ -218,4 +246,4 @@ const stukLos = (k, u) => figuur([[k, 0, 0]], u).replace('data-nlg-figure', 'dat
 const pijl = (d, px, c = T.teal) => { const a = { R: 0, D: 90, L: 180, U: 270 }[d]; return svg(px, px, `<g transform="translate(${px / 2} ${px / 2}) rotate(${a}) scale(${(px / 40).toFixed(3)})"><path d="M-15 -5 H1 V-13 L16 0 L1 13 V5 H-15 Z" fill="${c}" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/></g>`, `data-nlg-arrow="${d}"`); };
 const maan = (x, y, s) => path(`M${f1(x + s * 0.2)} ${f1(y - s * 0.46)} A${f1(s * 0.48)} ${f1(s * 0.48)} 0 1 0 ${f1(x + s * 0.44)} ${f1(y + s * 0.24)} A${f1(s * 0.4)} ${f1(s * 0.4)} 0 0 1 ${f1(x + s * 0.2)} ${f1(y - s * 0.46)} Z`, '#F2C14E', '#A9862C', 1.4);
 
-module.exports = { FA, svg, txt, f1, line, rect, circ, poly, C, T, path, ell, g, num, card, track, near, far, src, im, many, loose, spread, plate, same, SHAPE, volume, levelFor, water, beker, bekers, SINK, weeg, geld, prijs, beurs, klok, digi, klokLeeg, zand, klap, kleed, KL, KLNAAM, bouw, los, HALF, spiegel, stippen, vouw, KNIP, knip, STUK, figuur, stukLos, span, pijl, maan };
+module.exports = { vlag, LEEG, ding, juf, TAFREEL, tafreel, vouwStap, FA, svg, txt, f1, line, rect, circ, poly, C, T, path, ell, g, num, card, track, near, far, src, im, many, loose, spread, plate, same, SHAPE, volume, levelFor, water, beker, bekers, SINK, weeg, geld, prijs, beurs, klok, digi, klokLeeg, zand, klap, kleed, KL, KLNAAM, bouw, los, HALF, spiegel, stippen, vouw, KNIP, knip, STUK, figuur, stukLos, span, pijl, maan };

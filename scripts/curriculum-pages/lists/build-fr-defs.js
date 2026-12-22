@@ -73,6 +73,7 @@ const PAGES = [
     metaDescription: 'Les attendus de grande section en langage oral et écrit, depuis la rentrée 2025 : syllabes, sons, lettres, cursive, récits, et nos séances pour chacun.' },
   francais('cp', '1', 'CP', 'cp'),
   francais('ce1', '2', 'CE1', 'ce1'),
+  francais('ce2', '3', 'CE2', 'ce2'),
 ];
 module.exports = PAGES;
 if (require.main === module) require('./_write-defs.js')('fr', PAGES);

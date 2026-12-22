@@ -46,7 +46,10 @@ P['nok-tallene-til-20|K:before-after-back'] = { cols: 2, instr: 'Skriv tallet so
 const gange = (a, b) => calc(`${a} · ${b} = [${a * b}]`, { free: true, fs: 34 }), GANGE = 'Regn ut gangestykket. Skriv svaret i ruta.';
 const tabell = (key, A, B) => { P[key] = { cols: A.length, instr: GANGE, A: A.map((x) => gange(...x)), B: B.map((x) => gange(...x)) }; };
 tabell(N3 + '|3:times-tables#gangetabellen-3', [[7, 8], [5, 5]], [[6, 8], [5, 4]]);
-tabell('placement-multiplication-facts|' + N3 + '|3:times-tables#gangetabellen-2', [[3, 7], [4, 6], [10, 8]], [[4, 7], [3, 8], [10, 6]]);
+tabell('placement-multiplication-facts|' + N3 + '|3:times-tables#gangetabellen-2', [[3, 7], [4, 3]], [[3, 6], [4, 2]]);
+P['placement-multiplication-facts|' + N3 + '|3:times-tables#gangetabellen'] = { cols: 2, instr: GANGE, A: [gange(10, 6)], B: [gange(10, 7)] };
+// (3 · 7 og 3 · 6 står på 3-trinnet i nivåkartleggingen, så slutten av året spør 4-gangen)
+P['year-3-math-end|' + N3 + '|3:times-tables#gangetabellen-2'] = { cols: 2, instr: GANGE, A: [gange(6, 4)], B: [gange(9, 4)] };
 tabell('placement-multiplication-facts|' + N3 + '|3:times-tables#gangetabellen-3', [[7, 9], [6, 6]], [[9, 8], [7, 6]]);
 
 /* ------------------------------------------------ samme omkrets: svaret er ingen smal stripe, og A og B har hver sin omkrets */
@@ -60,5 +63,16 @@ P['no2-hundrerruta-og-tallinja|2:hundreds-chart-moves'] = { pickA: [' 59 → 80'
 P['no3-avrunding-og-likevekt|3:balance-equations'] = { pickA: ['14 \\+ 2 7 \\+ → 9'], pickB: ['12 \\+ 5 9 \\+ → 8'] };
 // lommebøkene: 35 kr mot 22 kr, og 35 kr mot 26 kr på den andre siden
 P['no1-maling-og-penger|1:coins#maling-og-penger'] = { pickA: ['→ 1:1010105$'], pickB: ['→ 1:20105$'] };
+
+// det riktige svaret står ikke på samme plass i versjon A og versjon B, og ikke på samme plass i begge kortene
+P['year-k-math-middle|nok-storrelse-og-plassering|K:position-words#storrelse-og-plassering'] = { pickA: ['→ sauen$', '→ dragen$'], pickB: ['→ sykkelen$', '→ eplet$'] };
+P['year-k-math-middle|nok-flere-faerre-like-mange|K:compare-groups#flere-faerre-like-mange-3'] = { pickA: ['→ 8$'], pickB: ['→ 7$'] };
+P['year-k-math-middle|nok-flere-faerre-like-mange|K:compare-groups#flere-faerre-like-mange-2'] = { pickA: ['cat@3x\\.webp\\|.*dolphin'], pickB: ['watermelon@3x\\.webp\\|.*apple'] };
+P['year-2-math-end|no2-klokka-kalenderen-penger|2:calendar'] = { pickA: ['28\\. mars', '12\\. juni'], pickB: ['20\\. oktober', '11\\. november'] };
+// (seks datoer i alt: slutten av 2. trinn bruker fire, starten av 3. trinn de to andre)
+P['year-3-math-beginning|no2-klokka-kalenderen-penger|2:calendar'] = { pickA: ['9\\. februar'], pickB: ['29\\. desember.*tirsdag (?:man|ons)dag'] };
+// ett stykke med minus og ett med pluss, ikke to med samme svar; og ingen pyramide av bare enere
+P['year-1-math-middle|no1-addisjon-og-subtraksjon-til-10|1:missing-number-equations'] = { pickA: ['8\\D*= 3 → 5$', '\\+ 6 = 8 → 2$'], pickB: ['8\\D*= 4 → 4$', '\\+ 4 = 7 → 3$'] };
+P['year-1-math-middle|no1-dobling-og-tallpyramider|1:number-walls'] = { pickA: ['→ 4\\|5\\|9$'], pickB: ['→ 5\\|5\\|10$'] };
 
 module.exports = { P };

@@ -6,6 +6,7 @@
  * worksheet types and pages that get it (a type's own sentences, or one page's picture words). Plain text.
  *
  *   node scripts/sub-plans/dump-weeks.js --loc=en|de|sv|fr|nl|no --out=<file>
+ *   --all: also the lessons of the beginning, the middle and the end of the year (nl, 2026-12-22: a review missed them)
  *   (de, Stage F-5: the German week lessons, one Mathe and one Deutsch per week; headed by the guest teacher pages' own
  *   strings, the overview and the class form, which every lesson shares)
  */
@@ -19,7 +20,7 @@ const out = arg('out', path.join(REPO, 'out', 'sub-plans', 'weeks-dump.txt'));
 // --subjects=science,social: the lessons of these subjects only
 const SUBJECTS = arg('subjects', '').split(',').filter(Boolean);
 const S = path.join(REPO, 'frontend', 'content', 'sub-plans');
-const packs = JSON.parse(fs.readFileSync(arg('packs', path.join(S, 'packs.' + loc + '.json')), 'utf8')).packs.filter((p) => p.week && (!SUBJECTS.length || SUBJECTS.includes(p.subject)));
+const packs = JSON.parse(fs.readFileSync(arg('packs', path.join(S, 'packs.' + loc + '.json')), 'utf8')).packs.filter((p) => (p.week || (process.argv.includes('--all') && p.grade !== 'P')) && (!SUBJECTS.length || SUBJECTS.includes(p.subject)));
 const ui = JSON.parse(fs.readFileSync(path.join(S, 'ui.' + loc + '.json'), 'utf8'));
 // what the reviewer reads as the names of the school years and subjects, per language (a language whose packs are lessons)
 const NAMES = {
@@ -51,9 +52,9 @@ for (const p of packs) {
   for (const b of p.blocks) {
     const t = b.type + (b.level ? '+' : '');
     // the Swedish NO and SO lessons end with the class together; the page of that block is for children who finish early
-    if (b.spare) L.push('  ' + (b.key === 'morning' ? 'Lek i ringen ' : 'Avslutning tillsammans ') + b.minutes + ' min · ' + b.together);
-    if (b.pause) L.push('  (efter bladet nedan) Rörelsepaus · ' + b.pause);
-    L.push('  ' + (b.spare ? 'Extra blad (den som blir klar tidigt)' : ui['block_' + b.key] + ' ' + b.minutes + ' min') + ' · ' + b.point + ' · ' + t + ' · ' + b.core + ' · "' + b.title + '" · ' + b.instruction);
+    if (b.spare) L.push('  ' + (loc === 'nl' ? (b.key === 'morning' ? 'Start met de hele groep ' : 'Samen afsluiten ') : b.key === 'morning' ? 'Lek i ringen ' : 'Avslutning tillsammans ') + b.minutes + ' min · ' + b.together);
+    if (b.pause) L.push((loc === 'nl' ? '  (na het blad hieronder) Even bewegen · ' : '  (efter bladet nedan) Rörelsepaus · ') + b.pause);
+    L.push('  ' + (b.spare ? (loc === 'nl' ? 'Extra blad (wie eerder klaar is)' : 'Extra blad (den som blir klar tidigt)') : ui['block_' + b.key] + ' ' + b.minutes + ' min') + ' · ' + b.point + ' · ' + t + ' · ' + b.core + ' · "' + b.title + '" · ' + b.instruction);
     if (!byPoint.has(b.point)) byPoint.set(b.point, { say: new Map(), first: new Map(), stuck: new Map() });
     const P = byPoint.get(b.point);
     for (const k of ['say', 'first', 'stuck']) { const m = P[k]; if (!m.has(b.script[k])) m.set(b.script[k], new Set()); m.get(b.script[k]).add(t + ' ' + b.core); }

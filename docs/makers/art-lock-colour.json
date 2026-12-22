@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 765,
+ "count": 770,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -169,6 +169,11 @@
   "flowers/orchid": "6b4bf86297d5ce185c6ad4ec1cbb6030b1aede12",
   "flowers/violet": "3f01e1749614c6064d44f6bd7591a0caed05ccc0",
   "forest creatures/snail": "b2d92eaa14fc0ae97f4ce8f862805129c63b043b",
+  "fr-images/chameau": "125b2f1dac93a9913c3da1b35d041c90a807bddf",
+  "fr-images/cone": "54555eb59b2228b01dfcb2e4a8f0897ffc66ce87",
+  "fr-images/crepe": "7052b6c9fb590402920f66a521c4a361d52adf92",
+  "fr-images/cube": "a3fb20ca6ab822357471bc59cfb0e7e3ac684657",
+  "fr-images/drapeau": "8ebaab844330c78eca0455845402710625c807e3",
   "fruits/blueberry": "adb9f9f9e3ead8fdc8fd40ed5fa0f0c6d039a8b6",
   "fruits/cherry": "908aef64ed20ef77c7f8794a7235c4041d679e49",
   "fruits/fig": "defb32331328db644ee139771682f592e096250f",
@@ -1765,6 +1770,41 @@
    "vocabKey": "snail",
    "row": "#276 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "fr-images/chameau": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French pages: French flag, true cone, cube with equal edges, thin crepe, two-humped camel (lib/colour-art.js LOC_PICTURES)",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/cone": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French pages: French flag, true cone, cube with equal edges, thin crepe, two-humped camel (lib/colour-art.js LOC_PICTURES)",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/crepe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French pages: French flag, true cone, cube with equal edges, thin crepe, two-humped camel (lib/colour-art.js LOC_PICTURES)",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/cube": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French pages: French flag, true cone, cube with equal edges, thin crepe, two-humped camel (lib/colour-art.js LOC_PICTURES)",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/drapeau": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French pages: French flag, true cone, cube with equal edges, thin crepe, two-humped camel (lib/colour-art.js LOC_PICTURES)",
+   "accepted": "2026-12-22"
   },
   "fruits/blueberry": {
    "kind": "redraw",

@@ -44,7 +44,7 @@ const readJson = (f, fallback) => { try { return JSON.parse(fs.readFileSync(f, '
 /** the registry a language's pages cite (a state layer is chosen by the page, not here) */
 const REGISTRY_OF = { en: 'en', de: 'de', fr: 'fr', es: 'es', pt: 'pt', it: 'it', nl: 'nl', sv: 'sv', da: 'da', no: 'no', fi: 'fi' };
 const { pagesOf, codeOfSlug, typeIdOf } = require('./catalog.js');
-const { CALENDAR, lessonDays, unitDays, unitWeeks, sessionsAWeek, THEME_SUBJECT, themeDays } = require('./pacing.js');
+const { CALENDAR, startWeek, lessonDays, unitDays, unitWeeks, sessionsAWeek, THEME_SUBJECT, themeDays } = require('./pacing.js');
 /** the four daily blocks of a preschool theme week, in their order (Stage D-4, plan decision 5) */
 const THEME_STRANDS = ['literacy', 'math', 'science', 'motor'];
 /** the months of a US school year, in order: a theme plan runs through them (the plan page groups its weeks by month) */
@@ -448,6 +448,8 @@ function assemble(loc, opt = {}) {
         if (L.days !== 3 || paper.length < 2 || String(d.grade) === 'K' || String(d.grade) === 'P') bad(lw + ': a definition may claim only a third day, from Grade 1 on, for a lesson with two page types');
         else lesson.writeDays = 3;
       }
+      // a planned school year (pacing.js, Dutch rekenen 2026-12-22): what the definition says this lesson takes
+      for (const k of ['planDays', 'withLesson', 'extra', 'start']) if (L[k] != null) lesson[k] = L[k];
       // the class days this lesson carries, by what it holds (scripts/units/pacing.js, Part 4.8)
       lesson.days = lessonDays(d.grade, lesson, { loc, subject: d.subject });
       lessons.push(lesson);
@@ -456,9 +458,9 @@ function assemble(loc, opt = {}) {
     const unit = themeUnit
       // a theme unit is its week or two: five days a week, no end days (pacing.js)
       ? { id: d.id, slug: d.slug, status: d.status || 'pilot', grade: d.grade, subject: d.subject, title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription, month: d.month, days: themeDays(d.weeks || 1), weeks: d.weeks || 1, lessons }
-      : { id: d.id, slug: d.slug, status: d.status || 'pilot', grade: d.grade, subject: d.subject, title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription, days: unitDays(d.grade, lessons, { loc, subject: d.subject }), weeks: unitWeeks(d.grade, lessons, { loc, subject: d.subject, id: d.id }), lessons };
+      : { id: d.id, slug: d.slug, status: d.status || 'pilot', grade: d.grade, subject: d.subject, title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription, days: unitDays(d.grade, lessons, { loc, subject: d.subject, endDays: d.endDays }), weeks: unitWeeks(d.grade, lessons, { loc, subject: d.subject, id: d.id, endDays: d.endDays }), ...(d.endDays ? { endDays: d.endDays } : {}), ...(d.remark ? { remark: d.remark } : {}), lessons };
     // "{L}" and "{W}" in a description are the counted lessons and weeks (125 German pages showed them raw, 2026-12-22)
-    for (const k of ['title', 'metaTitle', 'metaDescription']) if (typeof unit[k] === 'string') unit[k] = unit[k].split('{L}').join(String(lessons.length)).split('{W}').join(String(unit.weeks));
+    for (const k of ['title', 'metaTitle', 'metaDescription']) if (typeof unit[k] === 'string') unit[k] = unit[k].split('{L}').join(String(lessons.filter((l) => !l.extra && !l.start).length)).split('{W}').join(String(unit.weeks));
     units.push(unit);
   }
   // YEAR PLANS (scope and sequence, Part 4.4): the units of one grade and subject in teaching order, with the weeks
@@ -489,9 +491,16 @@ function assemble(loc, opt = {}) {
       planned.add(id);
       const standards = [...new Set(u.lessons.flatMap((l) => l.standards.filter((x) => x.rel === 'teaches' && x.code).map((x) => x.code)))];
       const cal = CALENDAR[u.id];   // units that run side by side name their own weeks (pacing.js)
-      const from = cal ? cal[0] : sharedWeeks ? Math.floor(sessions / spw) + 1 : week + 1;
-      const to = cal ? cal[1] : sharedWeeks ? Math.ceil((sessions + u.days) / spw) : week + u.weeks;
+      const start = p.free ? startWeek(p.free, week, u.weeks) : null;   // a planned school year steps over its free weeks
+      if (p.free && !start) bad(where + ': ' + id + ' (' + u.weeks + ' weeks from week ' + (week + 1) + ') runs over a free week');
+      const from = cal ? cal[0] : p.free ? start : sharedWeeks ? Math.floor(sessions / spw) + 1 : week + 1;
+      const to = cal ? cal[1] : p.free ? start + u.weeks - 1 : sharedWeeks ? Math.ceil((sessions + u.days) / spw) : week + u.weeks;
       const row = { id: u.id, slug: u.slug, title: u.title, weeks: u.weeks, from, to, lessons: u.lessons.map((l) => l.title), standards };
+      // the lessons outside the weeks, and the pairs taught as one lesson (lesson numbers)
+      const outside = u.lessons.filter((l) => l.extra).map((l) => l.n), starts = u.lessons.filter((l) => l.start).map((l) => l.n), pairs = u.lessons.filter((l) => l.withLesson).map((l) => [l.withLesson, l.n]);
+      if (outside.length) row.outside = outside;
+      if (starts.length) row.starts = starts;
+      if (pairs.length) row.pairs = pairs;
       // a theme plan runs through the months of the school year in order: the plan page groups its weeks by month
       if (u.month) {
         const prev = rows.length ? rows[rows.length - 1].month : null;
@@ -500,8 +509,9 @@ function assemble(loc, opt = {}) {
       }
       rows.push(row);
       sessions += u.days;
-      week = cal ? Math.max(week, to) : sharedWeeks ? to : week + u.weeks;
+      week = cal ? Math.max(week, to) : sharedWeeks || p.free ? to : week + u.weeks;
     }
+    for (const f of p.free || []) week = Math.max(week, f.week);
     // every unit of the grade and subject is in a plan of that grade and subject: in this one, or in its companion plan of
     // further units to choose from (German Sachunterricht, 2026-12-17: plan-<g>-sachunterricht-themen beside the year plan;
     // a unit is in one plan only, gate P7)
@@ -512,7 +522,7 @@ function assemble(loc, opt = {}) {
     // {units} and {weeks} in a plan's page title and description are filled in here, so they always say what the plan holds
     const said = (t) => String(t || '').replace('{units}', String(rows.length)).replace('{weeks}', String(week));
     for (const r of rows) r.standards.sort((x, y) => x.localeCompare(y, 'en', { numeric: true }));
-    plans.push({ id: p.id, slug: p.slug, status: live ? 'live' : 'pilot', grade: p.grade, subject: p.subject, title: said(p.title), metaTitle: said(p.metaTitle), metaDescription: said(p.metaDescription), weeks: week, framework, ...(p.choice ? { choice: true } : {}), units: rows });
+    plans.push({ id: p.id, slug: p.slug, status: live ? 'live' : 'pilot', grade: p.grade, subject: p.subject, title: said(p.title), metaTitle: said(p.metaTitle), metaDescription: said(p.metaDescription), weeks: week, framework, ...(p.choice ? { choice: true } : {}), ...(p.free ? { free: p.free } : {}), units: rows });
   }
   return { file: { $comment: 'GENERATED by scripts/units/assemble.js from defs/' + loc + '.json, points/' + loc + '.json, the content graph and the curriculum registry. Do not edit by hand.', locale: loc, units: loc === 'fr' ? frTypo(units) : units, plans: loc === 'fr' ? frTypo(plans) : plans }, problems };
 }

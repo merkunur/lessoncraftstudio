@@ -6,7 +6,7 @@
 const K = require('./_nl-math-gaps-kit.js');
 const { PAGES } = require('./_nl-math-gaps-d.js');
 const GOAL = {
-  'K-820': "Tot en met 20 op volgorde leggen en zeggen wat meer of minder is.",
+  'K-820': "Getallen tot en met 20 op volgorde leggen en vergelijken.",
   'K-955': "Ontdekken wat een huisnummer, buslijn, prijs of leeftijd betekent.",
   'K-956': "Lengte en omtrek netjes meten met blokjes en een touwtje.",
   'K-180': "Je eigen lijf als maat gebruiken en ontdekken waarom getallen verschillen.",

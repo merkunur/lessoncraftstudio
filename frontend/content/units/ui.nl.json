@@ -139,5 +139,22 @@
  "themePlanHonest": "Verschuif een thema naar een andere week of sla er een over, zodat het past bij je eigen kalender en je groep.",
  "insidePagesTheme": "{n} bladen om te printen, elk gekozen voor dit thema",
  "themeTeacherLead": "Print alle bladen van het thema in één keer, met de handleiding voor de leerkracht vooraan. De handleiding heeft de week in één oogopslag, één pagina per dagelijks onderdeel met de routine en de notitie voor de leerkracht, en de observatielijst.",
- "planHonestOver": "Deze blokken zijn samen meer dan een schooljaar. Kies wat jouw school nodig heeft en pas ze met het aantal weken in je eigen jaarplanning."
+ "planHonestOver": "Deze blokken zijn samen meer dan een schooljaar. Kies wat jouw school nodig heeft en pas ze met het aantal weken in je eigen jaarplanning.",
+ "planLeadYear": "{units} blokken in de volgorde waarin je ze geeft, samen {weeks} weken. De andere {free} weken zijn voor de start, de drie toetsen en uitloop.",
+ "planHonestYear": "De planning telt schoolweken, geen data: vakanties zitten er niet in. Een extra les telt niet mee in de weken en komt niet in de toetsen. Loop je uit, gebruik dan een uitloopweek.",
+ "freeStart": "Starten en begintoets",
+ "freeMiddle": "Middentoets",
+ "freeEnd": "Eindtoets",
+ "freeSpare": "Uitloop: inhalen, herhalen of een extra les",
+ "factExtra": "{n} extra",
+ "lessonExtra": "Extra les: telt niet mee in de weken van dit blok en komt niet in de toets. Handig voor een uitloopweek of voor wie meer aankan.",
+ "lessonWith": "Hoort bij les {n}: samen één les met één instructie en twee bladen.",
+ "lessonHasWith": "{n} lesdagen, samen met les {with}",
+ "dayPair": "Het blad van les {n}",
+ "unitEnd_1": "Het blok sluit af met nog één dag: een korte herhaling en de toets van het blok.",
+ "unitEnd_2": "Het blok sluit af met nog twee dagen: een herhalingsdag, en een dag voor de toets van het blok en wat de toets liet zien.",
+ "unitEnd_4": "Het blok sluit af met nog vier dagen: twee herhalingsdagen, de toets van het blok en een dag om te doen wat de toets liet zien.",
+ "planExtra": "(extra)",
+ "planPair": "(samen met les {n})",
+ "planStart": "(korte start)"
 }

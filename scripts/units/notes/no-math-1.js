@@ -464,20 +464,20 @@ module.exports = {
     },
     '1:coins': {
       title: 'Telle kroner',
-      objective: 'Elevene teller myntene i hver pung og skriver hvor mange kroner det er, med enkroner, femkroner, tikroner og tjuekroner.',
+      objective: 'Elevene teller myntene i hver lommebok og skriver hvor mange kroner det er, med enkroner, femkroner, tikroner og tjuekroner.',
       note: {
         mistake: 'Elevene teller myntene i stedet for kronene: en tikrone og en femkrone blir «to kroner». Noen skiller ikke tikronen fra tjuekronen på bildet.',
         words: 'Si: «Tallet på mynten forteller hvor mange kroner den er verdt.» Start med den største mynten og tell videre: «Tjue … tretti, trettifem, trettiseks kroner.» Ha ekte mynter eller lekepenger på pulten og la elevene sortere dem før de teller.',
-        watch: 'Se hvem som legger myntene i rekkefølge fra størst til minst før de teller. Den som teller kroner og ikke mynter, er klar for å sammenligne punger.',
+        watch: 'Se hvem som legger myntene i rekkefølge fra størst til minst før de teller. Den som teller kroner og ikke mynter, er klar for å sammenligne lommebøker.',
       },
     },
     '1:coins#maling-og-penger': {
-      title: 'Hvilken pung har mest penger?',
-      objective: 'Elevene teller kronene i punger og finner pungen som har mest penger, og teller enkroner og femkroner sammen.',
+      title: 'Hvilken lommebok har mest penger?',
+      objective: 'Elevene teller kronene i lommebøker og finner lommeboka som har mest penger, og teller enkroner og femkroner sammen.',
       note: {
-        mistake: 'Elevene velger pungen med flest mynter, ikke den med flest kroner. Femkroner blir talt som én krone når de ligger sammen med enkroner.',
-        words: 'Spør: «Har pungen med flest mynter alltid mest penger?» Si: «Tell femkronene først: fem, ti. Tell så enkronene videre: elleve, tolv.» Skriv beløpet ved hver pung før dere sammenligner.',
-        watch: 'Se på punger der få mynter er mer verdt enn mange. Den som velger riktig der, har forstått at det er verdien som teller, ikke antallet mynter.',
+        mistake: 'Elevene velger lommeboka med flest mynter, ikke den med flest kroner. Femkroner blir talt som én krone når de ligger sammen med enkroner.',
+        words: 'Spør: «Har lommeboka med flest mynter alltid mest penger?» Si: «Tell femkronene først: fem, ti. Tell så enkronene videre: elleve, tolv.» Skriv beløpet ved hver lommebok før dere sammenligner.',
+        watch: 'Se på lommebøker der få mynter er mer verdt enn mange. Den som velger riktig der, har forstått at det er verdien som teller, ikke antallet mynter.',
       },
     },
 

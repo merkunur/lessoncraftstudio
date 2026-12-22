@@ -7175,6 +7175,2964 @@
    ]
   },
   {
+   "id": "fr3-lit-lire-vite-et-avec-expression",
+   "slug": "fluence-liaisons-lecture-expressive-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Lire plus vite, avec les liaisons et l'expression",
+   "metaTitle": "Fluence CE2 : liaisons et expression | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour repérer les lettres muettes, faire les liaisons, mesurer sa vitesse, lire avec expression.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:spell-by-syllables",
+     "id": "2:spell-by-syllables#mots-longs",
+     "types": [
+      "G2-873"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:silent-letters",
+     "id": "2:silent-letters#lettres-muettes",
+     "types": [
+      "G2-872"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:liaisons",
+     "id": "3:liaisons#les-liaisons",
+     "types": [
+      "G3-051"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:measure-reading-fluency",
+     "id": "3:measure-reading-fluency#mesurer-sa-vitesse",
+     "types": [
+      "G3-267"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:read-aloud-in-tandem",
+     "id": "3:read-aloud-in-tandem#lire-en-tandem",
+     "types": [
+      "G3-268"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:prepare-reading-aloud",
+     "id": "3:prepare-reading-aloud#preparer-une-lecture-expressive",
+     "types": [
+      "G3-686"
+     ],
+     "tool": "reading-easel",
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-phrase-sujet-verbe-complements",
+   "slug": "phrase-simple-sujet-verbe-complements-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "La phrase simple : sujet, verbe, compléments",
+   "metaTitle": "Grammaire CE2 : sujet, verbe, compléments | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour trouver le verbe et le groupe sujet, déplacer les compléments, écrire ne… plus, ne… jamais.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:sentence-parts",
+     "id": "3:sentence-parts#decouper-la-phrase",
+     "types": [
+      "G3-659"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:subject",
+     "id": "3:subject#le-groupe-sujet",
+     "types": [
+      "G3-661"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "phrases-melangees-g3661",
+      "phrases-melangees-g3661-2",
+      "phrases-melangees-facile-g3661-6",
+      "phrases-melangees-difficile-g3661-11"
+     ]
+    },
+    {
+     "point": "2:expansion-test",
+     "id": "2:expansion-test#les-complements",
+     "types": [
+      "G2-892"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:sentence-types",
+     "id": "2:sentence-types#types-de-phrases",
+     "types": [
+      "G3-451"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:negative-and-exclamative",
+     "id": "3:negative-and-exclamative#formes-de-phrases",
+     "types": [
+      "G3-052"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "id": "3:dialogue-and-description#les-guillemets",
+     "types": [
+      "G3-663"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-comprendre-un-recit",
+   "slug": "comprendre-un-recit-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Comprendre un récit de vingt lignes",
+   "metaTitle": "Lecture compréhension CE2 : le récit | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour comprendre les sentiments d'un personnage, lire entre les lignes, élucider un mot, se corriger.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:characters-actions",
+     "id": "3:characters-actions#dans-la-peau-du-personnage",
+     "types": [
+      "G3-679"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:who-is-it-chain",
+     "id": "3:who-is-it-chain#le-renard-il-ce-ruse",
+     "types": [
+      "G3-053"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:story-evidence",
+     "id": "3:story-evidence#dans-le-texte-ou-entre-les-lignes",
+     "types": [
+      "G3-738"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:context-clues",
+     "id": "3:context-clues#comprendre-par-le-contexte",
+     "types": [
+      "G3-973"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:reread-to-self-correct",
+     "id": "3:reread-to-self-correct#je-relis-je-corrige",
+     "types": [
+      "G3-826"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:choose-a-reading-strategy",
+     "id": "3:choose-a-reading-strategy#ou-est-ce-que-ca-bloque",
+     "types": [
+      "G3-466"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:central-message",
+     "id": "3:central-message#la-morale-de-la-fable",
+     "types": [
+      "G3-978"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-present-verbes-irreguliers",
+   "slug": "present-verbes-du-3e-groupe-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
+   "metaTitle": "Conjugaison CE2 : présent, 3e groupe | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour conjuguer faire, dire, aller, venir, voir, prendre, pouvoir et vouloir, trouver l'infinitif.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#infinitif-etre-avoir",
+     "types": [
+      "G2-338",
+      "G2-336",
+      "G2-317"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "conjugaison-au-present-g2338",
+      "conjugaison-au-present-g2338-2",
+      "conjugaison-au-present-g2338-3",
+      "conjugaison-au-present-facile-g2338-7",
+      "conjugaison-au-present-difficile-g2338-12",
+      "conjugaison-au-present-g2336",
+      "conjugaison-au-present-g2336-2",
+      "conjugaison-au-present-facile-g2336-7",
+      "conjugaison-au-present-difficile-g2336-12",
+      "conjugaison-au-present-g2317",
+      "conjugaison-au-present-g2317-2",
+      "conjugaison-au-present-g2317-3",
+      "conjugaison-au-present-facile-g2317-7",
+      "conjugaison-au-present-difficile-g2317-12"
+     ]
+    },
+    {
+     "point": "3:look-up-base-form",
+     "id": "3:look-up-base-form#infinitif-dans-le-dictionnaire",
+     "types": [
+      "G3-666"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:third-group-verbs",
+     "id": "3:third-group-verbs#present-faire-dire",
+     "types": [
+      "G3-054"
+     ],
+     "titles": {
+      "G3-054": "Faire et dire au présent"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g3054-fairedire",
+      "conjugaison-au-present-g3054-2-fairedire",
+      "conjugaison-au-present-g3054-3-fairedire",
+      "conjugaison-au-present-g3054-4-fairedire",
+      "conjugaison-au-present-g3054-5-fairedire",
+      "conjugaison-au-present-facile-g3054-6-fairedire",
+      "conjugaison-au-present-facile-g3054-7-fairedire",
+      "conjugaison-au-present-facile-g3054-8-fairedire",
+      "conjugaison-au-present-facile-g3054-9-fairedire",
+      "conjugaison-au-present-facile-g3054-10-fairedire",
+      "conjugaison-au-present-difficile-g3054-11-fairedire",
+      "conjugaison-au-present-difficile-g3054-12-fairedire",
+      "conjugaison-au-present-difficile-g3054-13-fairedire",
+      "conjugaison-au-present-difficile-g3054-14-fairedire",
+      "conjugaison-au-present-difficile-g3054-15-fairedire"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g3054-2-allervenir",
+      "conjugaison-au-present-g3054-2-futur",
+      "conjugaison-au-present-g3054-2-imparfait",
+      "conjugaison-au-present-g3054-2-pcavoir",
+      "conjugaison-au-present-g3054-2-pcetre",
+      "conjugaison-au-present-g3054-2-pouvoirvouloir",
+      "conjugaison-au-present-g3054-2-voirprendre",
+      "conjugaison-au-present-g3054-3-allervenir",
+      "conjugaison-au-present-g3054-3-futur",
+      "conjugaison-au-present-g3054-3-imparfait",
+      "conjugaison-au-present-g3054-3-pcavoir",
+      "conjugaison-au-present-g3054-3-pcetre",
+      "conjugaison-au-present-g3054-3-pouvoirvouloir",
+      "conjugaison-au-present-g3054-3-voirprendre",
+      "conjugaison-au-present-g3054-4-allervenir",
+      "conjugaison-au-present-g3054-4-futur",
+      "conjugaison-au-present-g3054-4-imparfait",
+      "conjugaison-au-present-g3054-4-pcavoir",
+      "conjugaison-au-present-g3054-4-pcetre",
+      "conjugaison-au-present-g3054-4-pouvoirvouloir",
+      "conjugaison-au-present-g3054-4-voirprendre",
+      "conjugaison-au-present-g3054-5-allervenir",
+      "conjugaison-au-present-g3054-5-futur",
+      "conjugaison-au-present-g3054-5-imparfait",
+      "conjugaison-au-present-g3054-5-pcavoir",
+      "conjugaison-au-present-g3054-5-pcetre",
+      "conjugaison-au-present-g3054-5-pouvoirvouloir",
+      "conjugaison-au-present-g3054-5-voirprendre",
+      "conjugaison-au-present-g3054-allervenir",
+      "conjugaison-au-present-g3054-futur",
+      "conjugaison-au-present-g3054-imparfait",
+      "conjugaison-au-present-g3054-pcavoir",
+      "conjugaison-au-present-g3054-pcetre",
+      "conjugaison-au-present-g3054-pouvoirvouloir",
+      "conjugaison-au-present-g3054-voirprendre",
+      "conjugaison-au-present-facile-g3054-10-allervenir",
+      "conjugaison-au-present-facile-g3054-10-futur",
+      "conjugaison-au-present-facile-g3054-10-imparfait",
+      "conjugaison-au-present-facile-g3054-10-pcavoir",
+      "conjugaison-au-present-facile-g3054-10-pcetre",
+      "conjugaison-au-present-facile-g3054-10-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-10-voirprendre",
+      "conjugaison-au-present-facile-g3054-6-allervenir",
+      "conjugaison-au-present-facile-g3054-6-futur",
+      "conjugaison-au-present-facile-g3054-6-imparfait",
+      "conjugaison-au-present-facile-g3054-6-pcavoir",
+      "conjugaison-au-present-facile-g3054-6-pcetre",
+      "conjugaison-au-present-facile-g3054-6-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-6-voirprendre",
+      "conjugaison-au-present-facile-g3054-7-allervenir",
+      "conjugaison-au-present-facile-g3054-7-futur",
+      "conjugaison-au-present-facile-g3054-7-imparfait",
+      "conjugaison-au-present-facile-g3054-7-pcavoir",
+      "conjugaison-au-present-facile-g3054-7-pcetre",
+      "conjugaison-au-present-facile-g3054-7-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-7-voirprendre",
+      "conjugaison-au-present-facile-g3054-8-allervenir",
+      "conjugaison-au-present-facile-g3054-8-futur",
+      "conjugaison-au-present-facile-g3054-8-imparfait",
+      "conjugaison-au-present-facile-g3054-8-pcavoir",
+      "conjugaison-au-present-facile-g3054-8-pcetre",
+      "conjugaison-au-present-facile-g3054-8-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-8-voirprendre",
+      "conjugaison-au-present-facile-g3054-9-allervenir",
+      "conjugaison-au-present-facile-g3054-9-futur",
+      "conjugaison-au-present-facile-g3054-9-imparfait",
+      "conjugaison-au-present-facile-g3054-9-pcavoir",
+      "conjugaison-au-present-facile-g3054-9-pcetre",
+      "conjugaison-au-present-facile-g3054-9-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-9-voirprendre",
+      "conjugaison-au-present-difficile-g3054-11-allervenir",
+      "conjugaison-au-present-difficile-g3054-11-futur",
+      "conjugaison-au-present-difficile-g3054-11-imparfait",
+      "conjugaison-au-present-difficile-g3054-11-pcavoir",
+      "conjugaison-au-present-difficile-g3054-11-pcetre",
+      "conjugaison-au-present-difficile-g3054-11-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-11-voirprendre",
+      "conjugaison-au-present-difficile-g3054-12-allervenir",
+      "conjugaison-au-present-difficile-g3054-12-futur",
+      "conjugaison-au-present-difficile-g3054-12-imparfait",
+      "conjugaison-au-present-difficile-g3054-12-pcavoir",
+      "conjugaison-au-present-difficile-g3054-12-pcetre",
+      "conjugaison-au-present-difficile-g3054-12-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-12-voirprendre",
+      "conjugaison-au-present-difficile-g3054-13-allervenir",
+      "conjugaison-au-present-difficile-g3054-13-futur",
+      "conjugaison-au-present-difficile-g3054-13-imparfait",
+      "conjugaison-au-present-difficile-g3054-13-pcavoir",
+      "conjugaison-au-present-difficile-g3054-13-pcetre",
+      "conjugaison-au-present-difficile-g3054-13-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-13-voirprendre",
+      "conjugaison-au-present-difficile-g3054-14-allervenir",
+      "conjugaison-au-present-difficile-g3054-14-futur",
+      "conjugaison-au-present-difficile-g3054-14-imparfait",
+      "conjugaison-au-present-difficile-g3054-14-pcavoir",
+      "conjugaison-au-present-difficile-g3054-14-pcetre",
+      "conjugaison-au-present-difficile-g3054-14-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-14-voirprendre",
+      "conjugaison-au-present-difficile-g3054-15-allervenir",
+      "conjugaison-au-present-difficile-g3054-15-futur",
+      "conjugaison-au-present-difficile-g3054-15-imparfait",
+      "conjugaison-au-present-difficile-g3054-15-pcavoir",
+      "conjugaison-au-present-difficile-g3054-15-pcetre",
+      "conjugaison-au-present-difficile-g3054-15-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-15-voirprendre"
+     ]
+    },
+    {
+     "point": "3:third-group-verbs",
+     "id": "3:third-group-verbs#present-aller-venir",
+     "types": [
+      "G3-054"
+     ],
+     "titles": {
+      "G3-054": "Aller et venir au présent"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g3054-allervenir",
+      "conjugaison-au-present-g3054-2-allervenir",
+      "conjugaison-au-present-g3054-3-allervenir",
+      "conjugaison-au-present-g3054-4-allervenir",
+      "conjugaison-au-present-g3054-5-allervenir",
+      "conjugaison-au-present-facile-g3054-6-allervenir",
+      "conjugaison-au-present-facile-g3054-7-allervenir",
+      "conjugaison-au-present-facile-g3054-8-allervenir",
+      "conjugaison-au-present-facile-g3054-9-allervenir",
+      "conjugaison-au-present-facile-g3054-10-allervenir",
+      "conjugaison-au-present-difficile-g3054-11-allervenir",
+      "conjugaison-au-present-difficile-g3054-12-allervenir",
+      "conjugaison-au-present-difficile-g3054-13-allervenir",
+      "conjugaison-au-present-difficile-g3054-14-allervenir",
+      "conjugaison-au-present-difficile-g3054-15-allervenir"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g3054-2-fairedire",
+      "conjugaison-au-present-g3054-2-futur",
+      "conjugaison-au-present-g3054-2-imparfait",
+      "conjugaison-au-present-g3054-2-pcavoir",
+      "conjugaison-au-present-g3054-2-pcetre",
+      "conjugaison-au-present-g3054-2-pouvoirvouloir",
+      "conjugaison-au-present-g3054-2-voirprendre",
+      "conjugaison-au-present-g3054-3-fairedire",
+      "conjugaison-au-present-g3054-3-futur",
+      "conjugaison-au-present-g3054-3-imparfait",
+      "conjugaison-au-present-g3054-3-pcavoir",
+      "conjugaison-au-present-g3054-3-pcetre",
+      "conjugaison-au-present-g3054-3-pouvoirvouloir",
+      "conjugaison-au-present-g3054-3-voirprendre",
+      "conjugaison-au-present-g3054-4-fairedire",
+      "conjugaison-au-present-g3054-4-futur",
+      "conjugaison-au-present-g3054-4-imparfait",
+      "conjugaison-au-present-g3054-4-pcavoir",
+      "conjugaison-au-present-g3054-4-pcetre",
+      "conjugaison-au-present-g3054-4-pouvoirvouloir",
+      "conjugaison-au-present-g3054-4-voirprendre",
+      "conjugaison-au-present-g3054-5-fairedire",
+      "conjugaison-au-present-g3054-5-futur",
+      "conjugaison-au-present-g3054-5-imparfait",
+      "conjugaison-au-present-g3054-5-pcavoir",
+      "conjugaison-au-present-g3054-5-pcetre",
+      "conjugaison-au-present-g3054-5-pouvoirvouloir",
+      "conjugaison-au-present-g3054-5-voirprendre",
+      "conjugaison-au-present-g3054-fairedire",
+      "conjugaison-au-present-g3054-futur",
+      "conjugaison-au-present-g3054-imparfait",
+      "conjugaison-au-present-g3054-pcavoir",
+      "conjugaison-au-present-g3054-pcetre",
+      "conjugaison-au-present-g3054-pouvoirvouloir",
+      "conjugaison-au-present-g3054-voirprendre",
+      "conjugaison-au-present-facile-g3054-10-fairedire",
+      "conjugaison-au-present-facile-g3054-10-futur",
+      "conjugaison-au-present-facile-g3054-10-imparfait",
+      "conjugaison-au-present-facile-g3054-10-pcavoir",
+      "conjugaison-au-present-facile-g3054-10-pcetre",
+      "conjugaison-au-present-facile-g3054-10-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-10-voirprendre",
+      "conjugaison-au-present-facile-g3054-6-fairedire",
+      "conjugaison-au-present-facile-g3054-6-futur",
+      "conjugaison-au-present-facile-g3054-6-imparfait",
+      "conjugaison-au-present-facile-g3054-6-pcavoir",
+      "conjugaison-au-present-facile-g3054-6-pcetre",
+      "conjugaison-au-present-facile-g3054-6-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-6-voirprendre",
+      "conjugaison-au-present-facile-g3054-7-fairedire",
+      "conjugaison-au-present-facile-g3054-7-futur",
+      "conjugaison-au-present-facile-g3054-7-imparfait",
+      "conjugaison-au-present-facile-g3054-7-pcavoir",
+      "conjugaison-au-present-facile-g3054-7-pcetre",
+      "conjugaison-au-present-facile-g3054-7-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-7-voirprendre",
+      "conjugaison-au-present-facile-g3054-8-fairedire",
+      "conjugaison-au-present-facile-g3054-8-futur",
+      "conjugaison-au-present-facile-g3054-8-imparfait",
+      "conjugaison-au-present-facile-g3054-8-pcavoir",
+      "conjugaison-au-present-facile-g3054-8-pcetre",
+      "conjugaison-au-present-facile-g3054-8-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-8-voirprendre",
+      "conjugaison-au-present-facile-g3054-9-fairedire",
+      "conjugaison-au-present-facile-g3054-9-futur",
+      "conjugaison-au-present-facile-g3054-9-imparfait",
+      "conjugaison-au-present-facile-g3054-9-pcavoir",
+      "conjugaison-au-present-facile-g3054-9-pcetre",
+      "conjugaison-au-present-facile-g3054-9-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-9-voirprendre",
+      "conjugaison-au-present-difficile-g3054-11-fairedire",
+      "conjugaison-au-present-difficile-g3054-11-futur",
+      "conjugaison-au-present-difficile-g3054-11-imparfait",
+      "conjugaison-au-present-difficile-g3054-11-pcavoir",
+      "conjugaison-au-present-difficile-g3054-11-pcetre",
+      "conjugaison-au-present-difficile-g3054-11-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-11-voirprendre",
+      "conjugaison-au-present-difficile-g3054-12-fairedire",
+      "conjugaison-au-present-difficile-g3054-12-futur",
+      "conjugaison-au-present-difficile-g3054-12-imparfait",
+      "conjugaison-au-present-difficile-g3054-12-pcavoir",
+      "conjugaison-au-present-difficile-g3054-12-pcetre",
+      "conjugaison-au-present-difficile-g3054-12-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-12-voirprendre",
+      "conjugaison-au-present-difficile-g3054-13-fairedire",
+      "conjugaison-au-present-difficile-g3054-13-futur",
+      "conjugaison-au-present-difficile-g3054-13-imparfait",
+      "conjugaison-au-present-difficile-g3054-13-pcavoir",
+      "conjugaison-au-present-difficile-g3054-13-pcetre",
+      "conjugaison-au-present-difficile-g3054-13-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-13-voirprendre",
+      "conjugaison-au-present-difficile-g3054-14-fairedire",
+      "conjugaison-au-present-difficile-g3054-14-futur",
+      "conjugaison-au-present-difficile-g3054-14-imparfait",
+      "conjugaison-au-present-difficile-g3054-14-pcavoir",
+      "conjugaison-au-present-difficile-g3054-14-pcetre",
+      "conjugaison-au-present-difficile-g3054-14-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-14-voirprendre",
+      "conjugaison-au-present-difficile-g3054-15-fairedire",
+      "conjugaison-au-present-difficile-g3054-15-futur",
+      "conjugaison-au-present-difficile-g3054-15-imparfait",
+      "conjugaison-au-present-difficile-g3054-15-pcavoir",
+      "conjugaison-au-present-difficile-g3054-15-pcetre",
+      "conjugaison-au-present-difficile-g3054-15-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-15-voirprendre"
+     ]
+    },
+    {
+     "point": "3:third-group-verbs",
+     "id": "3:third-group-verbs#present-voir-prendre",
+     "types": [
+      "G3-054"
+     ],
+     "titles": {
+      "G3-054": "Voir et prendre au présent"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g3054-voirprendre",
+      "conjugaison-au-present-g3054-2-voirprendre",
+      "conjugaison-au-present-g3054-3-voirprendre",
+      "conjugaison-au-present-g3054-4-voirprendre",
+      "conjugaison-au-present-g3054-5-voirprendre",
+      "conjugaison-au-present-facile-g3054-6-voirprendre",
+      "conjugaison-au-present-facile-g3054-7-voirprendre",
+      "conjugaison-au-present-facile-g3054-8-voirprendre",
+      "conjugaison-au-present-facile-g3054-9-voirprendre",
+      "conjugaison-au-present-facile-g3054-10-voirprendre",
+      "conjugaison-au-present-difficile-g3054-11-voirprendre",
+      "conjugaison-au-present-difficile-g3054-12-voirprendre",
+      "conjugaison-au-present-difficile-g3054-13-voirprendre",
+      "conjugaison-au-present-difficile-g3054-14-voirprendre",
+      "conjugaison-au-present-difficile-g3054-15-voirprendre"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g3054-2-allervenir",
+      "conjugaison-au-present-g3054-2-fairedire",
+      "conjugaison-au-present-g3054-2-futur",
+      "conjugaison-au-present-g3054-2-imparfait",
+      "conjugaison-au-present-g3054-2-pcavoir",
+      "conjugaison-au-present-g3054-2-pcetre",
+      "conjugaison-au-present-g3054-2-pouvoirvouloir",
+      "conjugaison-au-present-g3054-3-allervenir",
+      "conjugaison-au-present-g3054-3-fairedire",
+      "conjugaison-au-present-g3054-3-futur",
+      "conjugaison-au-present-g3054-3-imparfait",
+      "conjugaison-au-present-g3054-3-pcavoir",
+      "conjugaison-au-present-g3054-3-pcetre",
+      "conjugaison-au-present-g3054-3-pouvoirvouloir",
+      "conjugaison-au-present-g3054-4-allervenir",
+      "conjugaison-au-present-g3054-4-fairedire",
+      "conjugaison-au-present-g3054-4-futur",
+      "conjugaison-au-present-g3054-4-imparfait",
+      "conjugaison-au-present-g3054-4-pcavoir",
+      "conjugaison-au-present-g3054-4-pcetre",
+      "conjugaison-au-present-g3054-4-pouvoirvouloir",
+      "conjugaison-au-present-g3054-5-allervenir",
+      "conjugaison-au-present-g3054-5-fairedire",
+      "conjugaison-au-present-g3054-5-futur",
+      "conjugaison-au-present-g3054-5-imparfait",
+      "conjugaison-au-present-g3054-5-pcavoir",
+      "conjugaison-au-present-g3054-5-pcetre",
+      "conjugaison-au-present-g3054-5-pouvoirvouloir",
+      "conjugaison-au-present-g3054-allervenir",
+      "conjugaison-au-present-g3054-fairedire",
+      "conjugaison-au-present-g3054-futur",
+      "conjugaison-au-present-g3054-imparfait",
+      "conjugaison-au-present-g3054-pcavoir",
+      "conjugaison-au-present-g3054-pcetre",
+      "conjugaison-au-present-g3054-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-10-allervenir",
+      "conjugaison-au-present-facile-g3054-10-fairedire",
+      "conjugaison-au-present-facile-g3054-10-futur",
+      "conjugaison-au-present-facile-g3054-10-imparfait",
+      "conjugaison-au-present-facile-g3054-10-pcavoir",
+      "conjugaison-au-present-facile-g3054-10-pcetre",
+      "conjugaison-au-present-facile-g3054-10-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-6-allervenir",
+      "conjugaison-au-present-facile-g3054-6-fairedire",
+      "conjugaison-au-present-facile-g3054-6-futur",
+      "conjugaison-au-present-facile-g3054-6-imparfait",
+      "conjugaison-au-present-facile-g3054-6-pcavoir",
+      "conjugaison-au-present-facile-g3054-6-pcetre",
+      "conjugaison-au-present-facile-g3054-6-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-7-allervenir",
+      "conjugaison-au-present-facile-g3054-7-fairedire",
+      "conjugaison-au-present-facile-g3054-7-futur",
+      "conjugaison-au-present-facile-g3054-7-imparfait",
+      "conjugaison-au-present-facile-g3054-7-pcavoir",
+      "conjugaison-au-present-facile-g3054-7-pcetre",
+      "conjugaison-au-present-facile-g3054-7-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-8-allervenir",
+      "conjugaison-au-present-facile-g3054-8-fairedire",
+      "conjugaison-au-present-facile-g3054-8-futur",
+      "conjugaison-au-present-facile-g3054-8-imparfait",
+      "conjugaison-au-present-facile-g3054-8-pcavoir",
+      "conjugaison-au-present-facile-g3054-8-pcetre",
+      "conjugaison-au-present-facile-g3054-8-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-9-allervenir",
+      "conjugaison-au-present-facile-g3054-9-fairedire",
+      "conjugaison-au-present-facile-g3054-9-futur",
+      "conjugaison-au-present-facile-g3054-9-imparfait",
+      "conjugaison-au-present-facile-g3054-9-pcavoir",
+      "conjugaison-au-present-facile-g3054-9-pcetre",
+      "conjugaison-au-present-facile-g3054-9-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-11-allervenir",
+      "conjugaison-au-present-difficile-g3054-11-fairedire",
+      "conjugaison-au-present-difficile-g3054-11-futur",
+      "conjugaison-au-present-difficile-g3054-11-imparfait",
+      "conjugaison-au-present-difficile-g3054-11-pcavoir",
+      "conjugaison-au-present-difficile-g3054-11-pcetre",
+      "conjugaison-au-present-difficile-g3054-11-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-12-allervenir",
+      "conjugaison-au-present-difficile-g3054-12-fairedire",
+      "conjugaison-au-present-difficile-g3054-12-futur",
+      "conjugaison-au-present-difficile-g3054-12-imparfait",
+      "conjugaison-au-present-difficile-g3054-12-pcavoir",
+      "conjugaison-au-present-difficile-g3054-12-pcetre",
+      "conjugaison-au-present-difficile-g3054-12-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-13-allervenir",
+      "conjugaison-au-present-difficile-g3054-13-fairedire",
+      "conjugaison-au-present-difficile-g3054-13-futur",
+      "conjugaison-au-present-difficile-g3054-13-imparfait",
+      "conjugaison-au-present-difficile-g3054-13-pcavoir",
+      "conjugaison-au-present-difficile-g3054-13-pcetre",
+      "conjugaison-au-present-difficile-g3054-13-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-14-allervenir",
+      "conjugaison-au-present-difficile-g3054-14-fairedire",
+      "conjugaison-au-present-difficile-g3054-14-futur",
+      "conjugaison-au-present-difficile-g3054-14-imparfait",
+      "conjugaison-au-present-difficile-g3054-14-pcavoir",
+      "conjugaison-au-present-difficile-g3054-14-pcetre",
+      "conjugaison-au-present-difficile-g3054-14-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-15-allervenir",
+      "conjugaison-au-present-difficile-g3054-15-fairedire",
+      "conjugaison-au-present-difficile-g3054-15-futur",
+      "conjugaison-au-present-difficile-g3054-15-imparfait",
+      "conjugaison-au-present-difficile-g3054-15-pcavoir",
+      "conjugaison-au-present-difficile-g3054-15-pcetre",
+      "conjugaison-au-present-difficile-g3054-15-pouvoirvouloir"
+     ]
+    },
+    {
+     "point": "3:third-group-verbs",
+     "id": "3:third-group-verbs#present-pouvoir-vouloir",
+     "types": [
+      "G3-054"
+     ],
+     "titles": {
+      "G3-054": "Pouvoir et vouloir au présent"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g3054-pouvoirvouloir",
+      "conjugaison-au-present-g3054-2-pouvoirvouloir",
+      "conjugaison-au-present-g3054-3-pouvoirvouloir",
+      "conjugaison-au-present-g3054-4-pouvoirvouloir",
+      "conjugaison-au-present-g3054-5-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-6-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-7-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-8-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-9-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-10-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-11-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-12-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-13-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-14-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-15-pouvoirvouloir"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g3054-2-allervenir",
+      "conjugaison-au-present-g3054-2-fairedire",
+      "conjugaison-au-present-g3054-2-futur",
+      "conjugaison-au-present-g3054-2-imparfait",
+      "conjugaison-au-present-g3054-2-pcavoir",
+      "conjugaison-au-present-g3054-2-pcetre",
+      "conjugaison-au-present-g3054-2-voirprendre",
+      "conjugaison-au-present-g3054-3-allervenir",
+      "conjugaison-au-present-g3054-3-fairedire",
+      "conjugaison-au-present-g3054-3-futur",
+      "conjugaison-au-present-g3054-3-imparfait",
+      "conjugaison-au-present-g3054-3-pcavoir",
+      "conjugaison-au-present-g3054-3-pcetre",
+      "conjugaison-au-present-g3054-3-voirprendre",
+      "conjugaison-au-present-g3054-4-allervenir",
+      "conjugaison-au-present-g3054-4-fairedire",
+      "conjugaison-au-present-g3054-4-futur",
+      "conjugaison-au-present-g3054-4-imparfait",
+      "conjugaison-au-present-g3054-4-pcavoir",
+      "conjugaison-au-present-g3054-4-pcetre",
+      "conjugaison-au-present-g3054-4-voirprendre",
+      "conjugaison-au-present-g3054-5-allervenir",
+      "conjugaison-au-present-g3054-5-fairedire",
+      "conjugaison-au-present-g3054-5-futur",
+      "conjugaison-au-present-g3054-5-imparfait",
+      "conjugaison-au-present-g3054-5-pcavoir",
+      "conjugaison-au-present-g3054-5-pcetre",
+      "conjugaison-au-present-g3054-5-voirprendre",
+      "conjugaison-au-present-g3054-allervenir",
+      "conjugaison-au-present-g3054-fairedire",
+      "conjugaison-au-present-g3054-futur",
+      "conjugaison-au-present-g3054-imparfait",
+      "conjugaison-au-present-g3054-pcavoir",
+      "conjugaison-au-present-g3054-pcetre",
+      "conjugaison-au-present-g3054-voirprendre",
+      "conjugaison-au-present-facile-g3054-10-allervenir",
+      "conjugaison-au-present-facile-g3054-10-fairedire",
+      "conjugaison-au-present-facile-g3054-10-futur",
+      "conjugaison-au-present-facile-g3054-10-imparfait",
+      "conjugaison-au-present-facile-g3054-10-pcavoir",
+      "conjugaison-au-present-facile-g3054-10-pcetre",
+      "conjugaison-au-present-facile-g3054-10-voirprendre",
+      "conjugaison-au-present-facile-g3054-6-allervenir",
+      "conjugaison-au-present-facile-g3054-6-fairedire",
+      "conjugaison-au-present-facile-g3054-6-futur",
+      "conjugaison-au-present-facile-g3054-6-imparfait",
+      "conjugaison-au-present-facile-g3054-6-pcavoir",
+      "conjugaison-au-present-facile-g3054-6-pcetre",
+      "conjugaison-au-present-facile-g3054-6-voirprendre",
+      "conjugaison-au-present-facile-g3054-7-allervenir",
+      "conjugaison-au-present-facile-g3054-7-fairedire",
+      "conjugaison-au-present-facile-g3054-7-futur",
+      "conjugaison-au-present-facile-g3054-7-imparfait",
+      "conjugaison-au-present-facile-g3054-7-pcavoir",
+      "conjugaison-au-present-facile-g3054-7-pcetre",
+      "conjugaison-au-present-facile-g3054-7-voirprendre",
+      "conjugaison-au-present-facile-g3054-8-allervenir",
+      "conjugaison-au-present-facile-g3054-8-fairedire",
+      "conjugaison-au-present-facile-g3054-8-futur",
+      "conjugaison-au-present-facile-g3054-8-imparfait",
+      "conjugaison-au-present-facile-g3054-8-pcavoir",
+      "conjugaison-au-present-facile-g3054-8-pcetre",
+      "conjugaison-au-present-facile-g3054-8-voirprendre",
+      "conjugaison-au-present-facile-g3054-9-allervenir",
+      "conjugaison-au-present-facile-g3054-9-fairedire",
+      "conjugaison-au-present-facile-g3054-9-futur",
+      "conjugaison-au-present-facile-g3054-9-imparfait",
+      "conjugaison-au-present-facile-g3054-9-pcavoir",
+      "conjugaison-au-present-facile-g3054-9-pcetre",
+      "conjugaison-au-present-facile-g3054-9-voirprendre",
+      "conjugaison-au-present-difficile-g3054-11-allervenir",
+      "conjugaison-au-present-difficile-g3054-11-fairedire",
+      "conjugaison-au-present-difficile-g3054-11-futur",
+      "conjugaison-au-present-difficile-g3054-11-imparfait",
+      "conjugaison-au-present-difficile-g3054-11-pcavoir",
+      "conjugaison-au-present-difficile-g3054-11-pcetre",
+      "conjugaison-au-present-difficile-g3054-11-voirprendre",
+      "conjugaison-au-present-difficile-g3054-12-allervenir",
+      "conjugaison-au-present-difficile-g3054-12-fairedire",
+      "conjugaison-au-present-difficile-g3054-12-futur",
+      "conjugaison-au-present-difficile-g3054-12-imparfait",
+      "conjugaison-au-present-difficile-g3054-12-pcavoir",
+      "conjugaison-au-present-difficile-g3054-12-pcetre",
+      "conjugaison-au-present-difficile-g3054-12-voirprendre",
+      "conjugaison-au-present-difficile-g3054-13-allervenir",
+      "conjugaison-au-present-difficile-g3054-13-fairedire",
+      "conjugaison-au-present-difficile-g3054-13-futur",
+      "conjugaison-au-present-difficile-g3054-13-imparfait",
+      "conjugaison-au-present-difficile-g3054-13-pcavoir",
+      "conjugaison-au-present-difficile-g3054-13-pcetre",
+      "conjugaison-au-present-difficile-g3054-13-voirprendre",
+      "conjugaison-au-present-difficile-g3054-14-allervenir",
+      "conjugaison-au-present-difficile-g3054-14-fairedire",
+      "conjugaison-au-present-difficile-g3054-14-futur",
+      "conjugaison-au-present-difficile-g3054-14-imparfait",
+      "conjugaison-au-present-difficile-g3054-14-pcavoir",
+      "conjugaison-au-present-difficile-g3054-14-pcetre",
+      "conjugaison-au-present-difficile-g3054-14-voirprendre",
+      "conjugaison-au-present-difficile-g3054-15-allervenir",
+      "conjugaison-au-present-difficile-g3054-15-fairedire",
+      "conjugaison-au-present-difficile-g3054-15-futur",
+      "conjugaison-au-present-difficile-g3054-15-imparfait",
+      "conjugaison-au-present-difficile-g3054-15-pcavoir",
+      "conjugaison-au-present-difficile-g3054-15-pcetre",
+      "conjugaison-au-present-difficile-g3054-15-voirprendre"
+     ]
+    },
+    {
+     "point": "3:dictation",
+     "id": "3:dictation#dictee-present",
+     "types": [
+      "G3-055"
+     ],
+     "titles": {
+      "G3-055": "Dictée préparée : les verbes au présent"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "dictee-muette-g3055-present",
+      "dictee-muette-g3055-2-present",
+      "dictee-muette-g3055-3-present",
+      "dictee-muette-g3055-4-present",
+      "dictee-muette-g3055-5-present",
+      "dictee-muette-facile-g3055-6-present",
+      "dictee-muette-facile-g3055-7-present",
+      "dictee-muette-facile-g3055-8-present",
+      "dictee-muette-facile-g3055-9-present",
+      "dictee-muette-facile-g3055-10-present",
+      "dictee-muette-difficile-g3055-11-present",
+      "dictee-muette-difficile-g3055-12-present",
+      "dictee-muette-difficile-g3055-13-present",
+      "dictee-muette-difficile-g3055-14-present",
+      "dictee-muette-difficile-g3055-15-present"
+     ],
+     "avoid": [
+      "dictee-muette-g3055-2-accords",
+      "dictee-muette-g3055-3-accords",
+      "dictee-muette-g3055-4-accords",
+      "dictee-muette-g3055-5-accords",
+      "dictee-muette-g3055-accords",
+      "dictee-muette-facile-g3055-10-accords",
+      "dictee-muette-facile-g3055-6-accords",
+      "dictee-muette-facile-g3055-7-accords",
+      "dictee-muette-facile-g3055-8-accords",
+      "dictee-muette-facile-g3055-9-accords",
+      "dictee-muette-difficile-g3055-11-accords",
+      "dictee-muette-difficile-g3055-12-accords",
+      "dictee-muette-difficile-g3055-13-accords",
+      "dictee-muette-difficile-g3055-14-accords",
+      "dictee-muette-difficile-g3055-15-accords"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-copier-et-presenter",
+   "slug": "copie-et-ecriture-cursive-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Copier vite et bien, soigner la présentation",
+   "metaTitle": "Écriture CE2 : copie et présentation | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour écrire sans modèle en cursive, copier dix lignes, présenter un poème, placer les accents.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:cursive-sentences",
+     "id": "3:cursive-sentences#phrases-en-cursive",
+     "types": [
+      "G3-401"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:check-my-handwriting",
+     "id": "3:check-my-handwriting#mon-ecriture-est-elle-lisible",
+     "types": [
+      "G3-459"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:copy-with-layout",
+     "id": "3:copy-with-layout#copier-un-poeme-une-lettre",
+     "types": [
+      "G3-058"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:frequent-words-by-heart",
+     "id": "3:frequent-words-by-heart#mots-invariables",
+     "types": [
+      "G3-436"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:accents-in-closed-syllables",
+     "id": "3:accents-in-closed-syllables#les-accents",
+     "types": [
+      "G3-059"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-classes-de-mots-et-accords",
+   "slug": "classes-de-mots-et-accords-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Classes de mots et accords dans le groupe nominal",
+   "metaTitle": "Grammaire CE2 : classes de mots, accords | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour nommer sept classes de mots, former journaux et heureuse, accorder tout le groupe nominal.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:parts-of-speech",
+     "id": "3:parts-of-speech#la-chasse-aux-mots",
+     "types": [
+      "G3-743"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:adverbs",
+     "id": "3:adverbs#l-adverbe",
+     "types": [
+      "G3-056"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:plural-nouns",
+     "id": "3:plural-nouns#des-journaux-des-bijoux",
+     "types": [
+      "G3-057"
+     ],
+     "titles": {
+      "G3-057": "Les pluriels difficiles"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "singulier-et-pluriel-g3057-pluriel",
+      "singulier-et-pluriel-g3057-2-pluriel",
+      "singulier-et-pluriel-g3057-3-pluriel",
+      "singulier-et-pluriel-g3057-4-pluriel",
+      "singulier-et-pluriel-g3057-5-pluriel",
+      "singulier-et-pluriel-facile-g3057-6-pluriel",
+      "singulier-et-pluriel-facile-g3057-7-pluriel",
+      "singulier-et-pluriel-facile-g3057-8-pluriel",
+      "singulier-et-pluriel-facile-g3057-9-pluriel",
+      "singulier-et-pluriel-facile-g3057-10-pluriel",
+      "singulier-et-pluriel-difficile-g3057-11-pluriel",
+      "singulier-et-pluriel-difficile-g3057-12-pluriel",
+      "singulier-et-pluriel-difficile-g3057-13-pluriel",
+      "singulier-et-pluriel-difficile-g3057-14-pluriel",
+      "singulier-et-pluriel-difficile-g3057-15-pluriel"
+     ],
+     "avoid": [
+      "singulier-et-pluriel-g3057-2-feminin",
+      "singulier-et-pluriel-g3057-3-feminin",
+      "singulier-et-pluriel-g3057-4-feminin",
+      "singulier-et-pluriel-g3057-5-feminin",
+      "singulier-et-pluriel-g3057-feminin",
+      "singulier-et-pluriel-facile-g3057-10-feminin",
+      "singulier-et-pluriel-facile-g3057-6-feminin",
+      "singulier-et-pluriel-facile-g3057-7-feminin",
+      "singulier-et-pluriel-facile-g3057-8-feminin",
+      "singulier-et-pluriel-facile-g3057-9-feminin",
+      "singulier-et-pluriel-difficile-g3057-11-feminin",
+      "singulier-et-pluriel-difficile-g3057-12-feminin",
+      "singulier-et-pluriel-difficile-g3057-13-feminin",
+      "singulier-et-pluriel-difficile-g3057-14-feminin",
+      "singulier-et-pluriel-difficile-g3057-15-feminin"
+     ]
+    },
+    {
+     "point": "3:plural-nouns",
+     "id": "3:plural-nouns#les-feminins-difficiles",
+     "types": [
+      "G3-057"
+     ],
+     "titles": {
+      "G3-057": "Les féminins difficiles"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "singulier-et-pluriel-g3057-feminin",
+      "singulier-et-pluriel-g3057-2-feminin",
+      "singulier-et-pluriel-g3057-3-feminin",
+      "singulier-et-pluriel-g3057-4-feminin",
+      "singulier-et-pluriel-g3057-5-feminin",
+      "singulier-et-pluriel-facile-g3057-6-feminin",
+      "singulier-et-pluriel-facile-g3057-7-feminin",
+      "singulier-et-pluriel-facile-g3057-8-feminin",
+      "singulier-et-pluriel-facile-g3057-9-feminin",
+      "singulier-et-pluriel-facile-g3057-10-feminin",
+      "singulier-et-pluriel-difficile-g3057-11-feminin",
+      "singulier-et-pluriel-difficile-g3057-12-feminin",
+      "singulier-et-pluriel-difficile-g3057-13-feminin",
+      "singulier-et-pluriel-difficile-g3057-14-feminin",
+      "singulier-et-pluriel-difficile-g3057-15-feminin"
+     ],
+     "avoid": [
+      "singulier-et-pluriel-g3057-2-pluriel",
+      "singulier-et-pluriel-g3057-3-pluriel",
+      "singulier-et-pluriel-g3057-4-pluriel",
+      "singulier-et-pluriel-g3057-5-pluriel",
+      "singulier-et-pluriel-g3057-pluriel",
+      "singulier-et-pluriel-facile-g3057-10-pluriel",
+      "singulier-et-pluriel-facile-g3057-6-pluriel",
+      "singulier-et-pluriel-facile-g3057-7-pluriel",
+      "singulier-et-pluriel-facile-g3057-8-pluriel",
+      "singulier-et-pluriel-facile-g3057-9-pluriel",
+      "singulier-et-pluriel-difficile-g3057-11-pluriel",
+      "singulier-et-pluriel-difficile-g3057-12-pluriel",
+      "singulier-et-pluriel-difficile-g3057-13-pluriel",
+      "singulier-et-pluriel-difficile-g3057-14-pluriel",
+      "singulier-et-pluriel-difficile-g3057-15-pluriel"
+     ]
+    },
+    {
+     "point": "3:endings-that-agree",
+     "id": "3:endings-that-agree#j-accorde-tout-le-groupe",
+     "types": [
+      "G3-452"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:proofread-own-text",
+     "id": "3:proofread-own-text#je-traque-les-erreurs",
+     "types": [
+      "G3-668"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-imparfait-et-futur",
+   "slug": "imparfait-et-futur-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "L'imparfait et le futur",
+   "metaTitle": "Conjugaison CE2 : imparfait et futur | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour conjuguer à l'imparfait et au futur les verbes en -er et irréguliers, transposer un texte.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:past-tense-verbs",
+     "id": "3:past-tense-verbs#la-frise-du-temps",
+     "types": [
+      "G3-261"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "conjugaison-au-present-g3261",
+      "conjugaison-au-present-g3261-2",
+      "conjugaison-au-present-facile-g3261-6",
+      "conjugaison-au-present-difficile-g3261-11"
+     ]
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "2:verb-tenses#imparfait-revision",
+     "types": [
+      "G2-059"
+     ],
+     "titles": {
+      "G2-059": "L’imparfait des verbes en -er"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g2059-imparfaitverbesener",
+      "conjugaison-au-present-g2059-2-imparfaitverbesener",
+      "conjugaison-au-present-g2059-3-imparfaitverbesener",
+      "conjugaison-au-present-g2059-4-imparfaitverbesener",
+      "conjugaison-au-present-g2059-5-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-6-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-7-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-8-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-9-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-10-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitverbesener"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g2059-2-futuretreavoir",
+      "conjugaison-au-present-g2059-2-futurverbesener",
+      "conjugaison-au-present-g2059-2-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-2-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-2-passecomposeverbesener",
+      "conjugaison-au-present-g2059-3-futuretreavoir",
+      "conjugaison-au-present-g2059-3-futurverbesener",
+      "conjugaison-au-present-g2059-3-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-3-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-3-passecomposeverbesener",
+      "conjugaison-au-present-g2059-4-futuretreavoir",
+      "conjugaison-au-present-g2059-4-futurverbesener",
+      "conjugaison-au-present-g2059-4-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-4-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-4-passecomposeverbesener",
+      "conjugaison-au-present-g2059-5-futuretreavoir",
+      "conjugaison-au-present-g2059-5-futurverbesener",
+      "conjugaison-au-present-g2059-5-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-5-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-5-passecomposeverbesener",
+      "conjugaison-au-present-g2059-futuretreavoir",
+      "conjugaison-au-present-g2059-futurverbesener",
+      "conjugaison-au-present-g2059-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-10-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-10-futurverbesener",
+      "conjugaison-au-present-facile-g2059-10-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-10-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-10-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-6-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-6-futurverbesener",
+      "conjugaison-au-present-facile-g2059-6-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-6-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-6-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-7-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-7-futurverbesener",
+      "conjugaison-au-present-facile-g2059-7-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-7-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-7-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-8-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-8-futurverbesener",
+      "conjugaison-au-present-facile-g2059-8-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-8-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-8-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-9-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-9-futurverbesener",
+      "conjugaison-au-present-facile-g2059-9-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-9-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-9-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-11-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-11-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-12-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-12-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-13-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-13-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-14-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-14-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-15-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-15-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeverbesener",
+      "conjugaison-au-present-g2059-2-imparfaitverbesener",
+      "conjugaison-au-present-g2059-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-6-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitverbesener"
+     ]
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "2:verb-tenses#etre-avoir-imparfait",
+     "types": [
+      "G2-059"
+     ],
+     "titles": {
+      "G2-059": "Être et avoir à l’imparfait"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g2059-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-2-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-3-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-4-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-5-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-6-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-7-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-8-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-9-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-10-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitetreavoir"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g2059-2-futuretreavoir",
+      "conjugaison-au-present-g2059-2-futurverbesener",
+      "conjugaison-au-present-g2059-2-imparfaitverbesener",
+      "conjugaison-au-present-g2059-2-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-2-passecomposeverbesener",
+      "conjugaison-au-present-g2059-3-futuretreavoir",
+      "conjugaison-au-present-g2059-3-futurverbesener",
+      "conjugaison-au-present-g2059-3-imparfaitverbesener",
+      "conjugaison-au-present-g2059-3-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-3-passecomposeverbesener",
+      "conjugaison-au-present-g2059-4-futuretreavoir",
+      "conjugaison-au-present-g2059-4-futurverbesener",
+      "conjugaison-au-present-g2059-4-imparfaitverbesener",
+      "conjugaison-au-present-g2059-4-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-4-passecomposeverbesener",
+      "conjugaison-au-present-g2059-5-futuretreavoir",
+      "conjugaison-au-present-g2059-5-futurverbesener",
+      "conjugaison-au-present-g2059-5-imparfaitverbesener",
+      "conjugaison-au-present-g2059-5-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-5-passecomposeverbesener",
+      "conjugaison-au-present-g2059-futuretreavoir",
+      "conjugaison-au-present-g2059-futurverbesener",
+      "conjugaison-au-present-g2059-imparfaitverbesener",
+      "conjugaison-au-present-g2059-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-10-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-10-futurverbesener",
+      "conjugaison-au-present-facile-g2059-10-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-10-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-10-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-6-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-6-futurverbesener",
+      "conjugaison-au-present-facile-g2059-6-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-6-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-6-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-7-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-7-futurverbesener",
+      "conjugaison-au-present-facile-g2059-7-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-7-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-7-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-8-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-8-futurverbesener",
+      "conjugaison-au-present-facile-g2059-8-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-8-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-8-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-9-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-9-futurverbesener",
+      "conjugaison-au-present-facile-g2059-9-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-9-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-9-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-11-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-11-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-12-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-12-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-13-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-13-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-14-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-14-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-15-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-15-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeverbesener",
+      "conjugaison-au-present-g2059-2-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-6-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitetreavoir"
+     ]
+    },
+    {
+     "point": "3:third-group-verbs",
+     "id": "3:third-group-verbs#imparfait-verbes-irreguliers",
+     "types": [
+      "G3-054"
+     ],
+     "titles": {
+      "G3-054": "L’imparfait des verbes fréquents"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g3054-imparfait",
+      "conjugaison-au-present-g3054-2-imparfait",
+      "conjugaison-au-present-g3054-3-imparfait",
+      "conjugaison-au-present-g3054-4-imparfait",
+      "conjugaison-au-present-g3054-5-imparfait",
+      "conjugaison-au-present-facile-g3054-6-imparfait",
+      "conjugaison-au-present-facile-g3054-7-imparfait",
+      "conjugaison-au-present-facile-g3054-8-imparfait",
+      "conjugaison-au-present-facile-g3054-9-imparfait",
+      "conjugaison-au-present-facile-g3054-10-imparfait",
+      "conjugaison-au-present-difficile-g3054-11-imparfait",
+      "conjugaison-au-present-difficile-g3054-12-imparfait",
+      "conjugaison-au-present-difficile-g3054-13-imparfait",
+      "conjugaison-au-present-difficile-g3054-14-imparfait",
+      "conjugaison-au-present-difficile-g3054-15-imparfait"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g3054-2-allervenir",
+      "conjugaison-au-present-g3054-2-fairedire",
+      "conjugaison-au-present-g3054-2-futur",
+      "conjugaison-au-present-g3054-2-pcavoir",
+      "conjugaison-au-present-g3054-2-pcetre",
+      "conjugaison-au-present-g3054-2-pouvoirvouloir",
+      "conjugaison-au-present-g3054-2-voirprendre",
+      "conjugaison-au-present-g3054-3-allervenir",
+      "conjugaison-au-present-g3054-3-fairedire",
+      "conjugaison-au-present-g3054-3-futur",
+      "conjugaison-au-present-g3054-3-pcavoir",
+      "conjugaison-au-present-g3054-3-pcetre",
+      "conjugaison-au-present-g3054-3-pouvoirvouloir",
+      "conjugaison-au-present-g3054-3-voirprendre",
+      "conjugaison-au-present-g3054-4-allervenir",
+      "conjugaison-au-present-g3054-4-fairedire",
+      "conjugaison-au-present-g3054-4-futur",
+      "conjugaison-au-present-g3054-4-pcavoir",
+      "conjugaison-au-present-g3054-4-pcetre",
+      "conjugaison-au-present-g3054-4-pouvoirvouloir",
+      "conjugaison-au-present-g3054-4-voirprendre",
+      "conjugaison-au-present-g3054-5-allervenir",
+      "conjugaison-au-present-g3054-5-fairedire",
+      "conjugaison-au-present-g3054-5-futur",
+      "conjugaison-au-present-g3054-5-pcavoir",
+      "conjugaison-au-present-g3054-5-pcetre",
+      "conjugaison-au-present-g3054-5-pouvoirvouloir",
+      "conjugaison-au-present-g3054-5-voirprendre",
+      "conjugaison-au-present-g3054-allervenir",
+      "conjugaison-au-present-g3054-fairedire",
+      "conjugaison-au-present-g3054-futur",
+      "conjugaison-au-present-g3054-pcavoir",
+      "conjugaison-au-present-g3054-pcetre",
+      "conjugaison-au-present-g3054-pouvoirvouloir",
+      "conjugaison-au-present-g3054-voirprendre",
+      "conjugaison-au-present-facile-g3054-10-allervenir",
+      "conjugaison-au-present-facile-g3054-10-fairedire",
+      "conjugaison-au-present-facile-g3054-10-futur",
+      "conjugaison-au-present-facile-g3054-10-pcavoir",
+      "conjugaison-au-present-facile-g3054-10-pcetre",
+      "conjugaison-au-present-facile-g3054-10-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-10-voirprendre",
+      "conjugaison-au-present-facile-g3054-6-allervenir",
+      "conjugaison-au-present-facile-g3054-6-fairedire",
+      "conjugaison-au-present-facile-g3054-6-futur",
+      "conjugaison-au-present-facile-g3054-6-pcavoir",
+      "conjugaison-au-present-facile-g3054-6-pcetre",
+      "conjugaison-au-present-facile-g3054-6-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-6-voirprendre",
+      "conjugaison-au-present-facile-g3054-7-allervenir",
+      "conjugaison-au-present-facile-g3054-7-fairedire",
+      "conjugaison-au-present-facile-g3054-7-futur",
+      "conjugaison-au-present-facile-g3054-7-pcavoir",
+      "conjugaison-au-present-facile-g3054-7-pcetre",
+      "conjugaison-au-present-facile-g3054-7-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-7-voirprendre",
+      "conjugaison-au-present-facile-g3054-8-allervenir",
+      "conjugaison-au-present-facile-g3054-8-fairedire",
+      "conjugaison-au-present-facile-g3054-8-futur",
+      "conjugaison-au-present-facile-g3054-8-pcavoir",
+      "conjugaison-au-present-facile-g3054-8-pcetre",
+      "conjugaison-au-present-facile-g3054-8-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-8-voirprendre",
+      "conjugaison-au-present-facile-g3054-9-allervenir",
+      "conjugaison-au-present-facile-g3054-9-fairedire",
+      "conjugaison-au-present-facile-g3054-9-futur",
+      "conjugaison-au-present-facile-g3054-9-pcavoir",
+      "conjugaison-au-present-facile-g3054-9-pcetre",
+      "conjugaison-au-present-facile-g3054-9-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-9-voirprendre",
+      "conjugaison-au-present-difficile-g3054-11-allervenir",
+      "conjugaison-au-present-difficile-g3054-11-fairedire",
+      "conjugaison-au-present-difficile-g3054-11-futur",
+      "conjugaison-au-present-difficile-g3054-11-pcavoir",
+      "conjugaison-au-present-difficile-g3054-11-pcetre",
+      "conjugaison-au-present-difficile-g3054-11-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-11-voirprendre",
+      "conjugaison-au-present-difficile-g3054-12-allervenir",
+      "conjugaison-au-present-difficile-g3054-12-fairedire",
+      "conjugaison-au-present-difficile-g3054-12-futur",
+      "conjugaison-au-present-difficile-g3054-12-pcavoir",
+      "conjugaison-au-present-difficile-g3054-12-pcetre",
+      "conjugaison-au-present-difficile-g3054-12-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-12-voirprendre",
+      "conjugaison-au-present-difficile-g3054-13-allervenir",
+      "conjugaison-au-present-difficile-g3054-13-fairedire",
+      "conjugaison-au-present-difficile-g3054-13-futur",
+      "conjugaison-au-present-difficile-g3054-13-pcavoir",
+      "conjugaison-au-present-difficile-g3054-13-pcetre",
+      "conjugaison-au-present-difficile-g3054-13-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-13-voirprendre",
+      "conjugaison-au-present-difficile-g3054-14-allervenir",
+      "conjugaison-au-present-difficile-g3054-14-fairedire",
+      "conjugaison-au-present-difficile-g3054-14-futur",
+      "conjugaison-au-present-difficile-g3054-14-pcavoir",
+      "conjugaison-au-present-difficile-g3054-14-pcetre",
+      "conjugaison-au-present-difficile-g3054-14-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-14-voirprendre",
+      "conjugaison-au-present-difficile-g3054-15-allervenir",
+      "conjugaison-au-present-difficile-g3054-15-fairedire",
+      "conjugaison-au-present-difficile-g3054-15-futur",
+      "conjugaison-au-present-difficile-g3054-15-pcavoir",
+      "conjugaison-au-present-difficile-g3054-15-pcetre",
+      "conjugaison-au-present-difficile-g3054-15-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-15-voirprendre"
+     ]
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "2:verb-tenses#futur-revision",
+     "types": [
+      "G2-059"
+     ],
+     "titles": {
+      "G2-059": "Le futur des verbes en -er"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g2059-futurverbesener",
+      "conjugaison-au-present-g2059-2-futurverbesener",
+      "conjugaison-au-present-g2059-3-futurverbesener",
+      "conjugaison-au-present-g2059-4-futurverbesener",
+      "conjugaison-au-present-g2059-5-futurverbesener",
+      "conjugaison-au-present-facile-g2059-6-futurverbesener",
+      "conjugaison-au-present-facile-g2059-7-futurverbesener",
+      "conjugaison-au-present-facile-g2059-8-futurverbesener",
+      "conjugaison-au-present-facile-g2059-9-futurverbesener",
+      "conjugaison-au-present-facile-g2059-10-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-11-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-12-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-13-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-14-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-15-futurverbesener"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g2059-2-futuretreavoir",
+      "conjugaison-au-present-g2059-2-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-2-imparfaitverbesener",
+      "conjugaison-au-present-g2059-2-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-2-passecomposeverbesener",
+      "conjugaison-au-present-g2059-3-futuretreavoir",
+      "conjugaison-au-present-g2059-3-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-3-imparfaitverbesener",
+      "conjugaison-au-present-g2059-3-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-3-passecomposeverbesener",
+      "conjugaison-au-present-g2059-4-futuretreavoir",
+      "conjugaison-au-present-g2059-4-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-4-imparfaitverbesener",
+      "conjugaison-au-present-g2059-4-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-4-passecomposeverbesener",
+      "conjugaison-au-present-g2059-5-futuretreavoir",
+      "conjugaison-au-present-g2059-5-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-5-imparfaitverbesener",
+      "conjugaison-au-present-g2059-5-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-5-passecomposeverbesener",
+      "conjugaison-au-present-g2059-futuretreavoir",
+      "conjugaison-au-present-g2059-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-imparfaitverbesener",
+      "conjugaison-au-present-g2059-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-10-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-10-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-10-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-10-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-10-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-6-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-6-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-6-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-6-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-6-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-7-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-7-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-7-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-7-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-7-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-8-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-8-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-8-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-8-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-8-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-9-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-9-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-9-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-9-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-9-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-11-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-12-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-13-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-14-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-15-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeverbesener",
+      "conjugaison-au-present-g2059-2-futurverbesener",
+      "conjugaison-au-present-g2059-futurverbesener",
+      "conjugaison-au-present-facile-g2059-6-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-11-futurverbesener"
+     ]
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "2:verb-tenses#etre-avoir-futur",
+     "types": [
+      "G2-059"
+     ],
+     "titles": {
+      "G2-059": "Être et avoir au futur"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g2059-futuretreavoir",
+      "conjugaison-au-present-g2059-2-futuretreavoir",
+      "conjugaison-au-present-g2059-3-futuretreavoir",
+      "conjugaison-au-present-g2059-4-futuretreavoir",
+      "conjugaison-au-present-g2059-5-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-6-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-7-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-8-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-9-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-10-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-11-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-12-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-13-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-14-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-15-futuretreavoir"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g2059-2-futurverbesener",
+      "conjugaison-au-present-g2059-2-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-2-imparfaitverbesener",
+      "conjugaison-au-present-g2059-2-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-2-passecomposeverbesener",
+      "conjugaison-au-present-g2059-3-futurverbesener",
+      "conjugaison-au-present-g2059-3-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-3-imparfaitverbesener",
+      "conjugaison-au-present-g2059-3-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-3-passecomposeverbesener",
+      "conjugaison-au-present-g2059-4-futurverbesener",
+      "conjugaison-au-present-g2059-4-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-4-imparfaitverbesener",
+      "conjugaison-au-present-g2059-4-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-4-passecomposeverbesener",
+      "conjugaison-au-present-g2059-5-futurverbesener",
+      "conjugaison-au-present-g2059-5-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-5-imparfaitverbesener",
+      "conjugaison-au-present-g2059-5-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-5-passecomposeverbesener",
+      "conjugaison-au-present-g2059-futurverbesener",
+      "conjugaison-au-present-g2059-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-imparfaitverbesener",
+      "conjugaison-au-present-g2059-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-10-futurverbesener",
+      "conjugaison-au-present-facile-g2059-10-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-10-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-10-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-10-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-6-futurverbesener",
+      "conjugaison-au-present-facile-g2059-6-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-6-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-6-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-6-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-7-futurverbesener",
+      "conjugaison-au-present-facile-g2059-7-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-7-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-7-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-7-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-8-futurverbesener",
+      "conjugaison-au-present-facile-g2059-8-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-8-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-8-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-8-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-9-futurverbesener",
+      "conjugaison-au-present-facile-g2059-9-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-9-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-9-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-9-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-11-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-12-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-13-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-14-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-15-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeverbesener",
+      "conjugaison-au-present-g2059-2-futuretreavoir",
+      "conjugaison-au-present-g2059-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-6-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-11-futuretreavoir"
+     ]
+    },
+    {
+     "point": "3:third-group-verbs",
+     "id": "3:third-group-verbs#futur-verbes-irreguliers",
+     "types": [
+      "G3-054"
+     ],
+     "titles": {
+      "G3-054": "Le futur des verbes fréquents"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g3054-futur",
+      "conjugaison-au-present-g3054-2-futur",
+      "conjugaison-au-present-g3054-3-futur",
+      "conjugaison-au-present-g3054-4-futur",
+      "conjugaison-au-present-g3054-5-futur",
+      "conjugaison-au-present-facile-g3054-6-futur",
+      "conjugaison-au-present-facile-g3054-7-futur",
+      "conjugaison-au-present-facile-g3054-8-futur",
+      "conjugaison-au-present-facile-g3054-9-futur",
+      "conjugaison-au-present-facile-g3054-10-futur",
+      "conjugaison-au-present-difficile-g3054-11-futur",
+      "conjugaison-au-present-difficile-g3054-12-futur",
+      "conjugaison-au-present-difficile-g3054-13-futur",
+      "conjugaison-au-present-difficile-g3054-14-futur",
+      "conjugaison-au-present-difficile-g3054-15-futur"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g3054-2-allervenir",
+      "conjugaison-au-present-g3054-2-fairedire",
+      "conjugaison-au-present-g3054-2-imparfait",
+      "conjugaison-au-present-g3054-2-pcavoir",
+      "conjugaison-au-present-g3054-2-pcetre",
+      "conjugaison-au-present-g3054-2-pouvoirvouloir",
+      "conjugaison-au-present-g3054-2-voirprendre",
+      "conjugaison-au-present-g3054-3-allervenir",
+      "conjugaison-au-present-g3054-3-fairedire",
+      "conjugaison-au-present-g3054-3-imparfait",
+      "conjugaison-au-present-g3054-3-pcavoir",
+      "conjugaison-au-present-g3054-3-pcetre",
+      "conjugaison-au-present-g3054-3-pouvoirvouloir",
+      "conjugaison-au-present-g3054-3-voirprendre",
+      "conjugaison-au-present-g3054-4-allervenir",
+      "conjugaison-au-present-g3054-4-fairedire",
+      "conjugaison-au-present-g3054-4-imparfait",
+      "conjugaison-au-present-g3054-4-pcavoir",
+      "conjugaison-au-present-g3054-4-pcetre",
+      "conjugaison-au-present-g3054-4-pouvoirvouloir",
+      "conjugaison-au-present-g3054-4-voirprendre",
+      "conjugaison-au-present-g3054-5-allervenir",
+      "conjugaison-au-present-g3054-5-fairedire",
+      "conjugaison-au-present-g3054-5-imparfait",
+      "conjugaison-au-present-g3054-5-pcavoir",
+      "conjugaison-au-present-g3054-5-pcetre",
+      "conjugaison-au-present-g3054-5-pouvoirvouloir",
+      "conjugaison-au-present-g3054-5-voirprendre",
+      "conjugaison-au-present-g3054-allervenir",
+      "conjugaison-au-present-g3054-fairedire",
+      "conjugaison-au-present-g3054-imparfait",
+      "conjugaison-au-present-g3054-pcavoir",
+      "conjugaison-au-present-g3054-pcetre",
+      "conjugaison-au-present-g3054-pouvoirvouloir",
+      "conjugaison-au-present-g3054-voirprendre",
+      "conjugaison-au-present-facile-g3054-10-allervenir",
+      "conjugaison-au-present-facile-g3054-10-fairedire",
+      "conjugaison-au-present-facile-g3054-10-imparfait",
+      "conjugaison-au-present-facile-g3054-10-pcavoir",
+      "conjugaison-au-present-facile-g3054-10-pcetre",
+      "conjugaison-au-present-facile-g3054-10-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-10-voirprendre",
+      "conjugaison-au-present-facile-g3054-6-allervenir",
+      "conjugaison-au-present-facile-g3054-6-fairedire",
+      "conjugaison-au-present-facile-g3054-6-imparfait",
+      "conjugaison-au-present-facile-g3054-6-pcavoir",
+      "conjugaison-au-present-facile-g3054-6-pcetre",
+      "conjugaison-au-present-facile-g3054-6-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-6-voirprendre",
+      "conjugaison-au-present-facile-g3054-7-allervenir",
+      "conjugaison-au-present-facile-g3054-7-fairedire",
+      "conjugaison-au-present-facile-g3054-7-imparfait",
+      "conjugaison-au-present-facile-g3054-7-pcavoir",
+      "conjugaison-au-present-facile-g3054-7-pcetre",
+      "conjugaison-au-present-facile-g3054-7-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-7-voirprendre",
+      "conjugaison-au-present-facile-g3054-8-allervenir",
+      "conjugaison-au-present-facile-g3054-8-fairedire",
+      "conjugaison-au-present-facile-g3054-8-imparfait",
+      "conjugaison-au-present-facile-g3054-8-pcavoir",
+      "conjugaison-au-present-facile-g3054-8-pcetre",
+      "conjugaison-au-present-facile-g3054-8-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-8-voirprendre",
+      "conjugaison-au-present-facile-g3054-9-allervenir",
+      "conjugaison-au-present-facile-g3054-9-fairedire",
+      "conjugaison-au-present-facile-g3054-9-imparfait",
+      "conjugaison-au-present-facile-g3054-9-pcavoir",
+      "conjugaison-au-present-facile-g3054-9-pcetre",
+      "conjugaison-au-present-facile-g3054-9-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-9-voirprendre",
+      "conjugaison-au-present-difficile-g3054-11-allervenir",
+      "conjugaison-au-present-difficile-g3054-11-fairedire",
+      "conjugaison-au-present-difficile-g3054-11-imparfait",
+      "conjugaison-au-present-difficile-g3054-11-pcavoir",
+      "conjugaison-au-present-difficile-g3054-11-pcetre",
+      "conjugaison-au-present-difficile-g3054-11-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-11-voirprendre",
+      "conjugaison-au-present-difficile-g3054-12-allervenir",
+      "conjugaison-au-present-difficile-g3054-12-fairedire",
+      "conjugaison-au-present-difficile-g3054-12-imparfait",
+      "conjugaison-au-present-difficile-g3054-12-pcavoir",
+      "conjugaison-au-present-difficile-g3054-12-pcetre",
+      "conjugaison-au-present-difficile-g3054-12-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-12-voirprendre",
+      "conjugaison-au-present-difficile-g3054-13-allervenir",
+      "conjugaison-au-present-difficile-g3054-13-fairedire",
+      "conjugaison-au-present-difficile-g3054-13-imparfait",
+      "conjugaison-au-present-difficile-g3054-13-pcavoir",
+      "conjugaison-au-present-difficile-g3054-13-pcetre",
+      "conjugaison-au-present-difficile-g3054-13-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-13-voirprendre",
+      "conjugaison-au-present-difficile-g3054-14-allervenir",
+      "conjugaison-au-present-difficile-g3054-14-fairedire",
+      "conjugaison-au-present-difficile-g3054-14-imparfait",
+      "conjugaison-au-present-difficile-g3054-14-pcavoir",
+      "conjugaison-au-present-difficile-g3054-14-pcetre",
+      "conjugaison-au-present-difficile-g3054-14-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-14-voirprendre",
+      "conjugaison-au-present-difficile-g3054-15-allervenir",
+      "conjugaison-au-present-difficile-g3054-15-fairedire",
+      "conjugaison-au-present-difficile-g3054-15-imparfait",
+      "conjugaison-au-present-difficile-g3054-15-pcavoir",
+      "conjugaison-au-present-difficile-g3054-15-pcetre",
+      "conjugaison-au-present-difficile-g3054-15-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-15-voirprendre"
+     ]
+    },
+    {
+     "point": "3:transform-a-text",
+     "id": "3:transform-a-text#je-transpose-un-texte",
+     "types": [
+      "G3-060"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-construire-des-mots",
+   "slug": "radical-prefixe-suffixe-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Construire des mots : radical, préfixe, suffixe",
+   "metaTitle": "Vocabulaire CE2 : préfixe et suffixe | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour démonter un mot en préfixe, radical et suffixe, et l'écrire juste grâce à sa famille.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:root-words-in-context",
+     "id": "3:root-words-in-context#le-mot-de-la-famille",
+     "types": [
+      "G3-399"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:prefix-stem-suffix",
+     "id": "3:prefix-stem-suffix#prefixe-radical-suffixe",
+     "types": [
+      "G3-450"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:person-words",
+     "id": "3:person-words#boulanger-dessinatrice",
+     "types": [
+      "G3-398"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:noun-suffixes-ung-heit-keit",
+     "id": "3:noun-suffixes-ung-heit-keit#des-noms-avec-suffixes",
+     "types": [
+      "G3-653"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:suffixes-able-ment-ness-ful-less",
+     "id": "3:suffixes-able-ment-ness-ful-less#lavable-mangeable",
+     "types": [
+      "G3-516"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:derive-from-the-word-stem",
+     "id": "3:derive-from-the-word-stem#ecrire-grace-a-la-famille",
+     "types": [
+      "G3-446"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-ecrire-un-recit",
+   "slug": "ecrire-un-recit-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Écrire un récit",
+   "metaTitle": "Production d'écrit CE2 : le récit | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour chercher des idées, planifier, décrire le lieu, faire parler les personnages, réviser à deux.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:collect-ideas-before-writing",
+     "id": "3:collect-ideas-before-writing#chercher-des-idees",
+     "types": [
+      "G3-458"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:plan-a-story",
+     "id": "3:plan-a-story#je-planifie",
+     "types": [
+      "G3-698"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:describe-the-setting",
+     "id": "3:describe-the-setting#decrire-le-lieu",
+     "types": [
+      "G3-745"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "id": "3:dialogue-and-description#faire-parler-les-personnages",
+     "types": [
+      "G3-664"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:time-words-in-stories",
+     "id": "3:time-words-in-stories#soudain-puis-enfin",
+     "types": [
+      "G3-977"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:revise-a-story",
+     "id": "3:revise-a-story#je-revise-a-deux",
+     "types": [
+      "G3-700",
+      "G3-701"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:final-copy",
+     "id": "3:final-copy#mettre-au-propre",
+     "types": [
+      "G3-702"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-accord-sujet-verbe-homophones",
+   "slug": "accord-sujet-verbe-et-homophones-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "L'accord du verbe et les petits mots qui se ressemblent",
+   "metaTitle": "Orthographe CE2 : accord et homophones | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour accorder le verbe avec son sujet, choisir a ou à, et ou est, son ou sont, on ou ont.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:subject-verb-agreement",
+     "id": "3:subject-verb-agreement#le-verbe-et-son-sujet",
+     "types": [
+      "G3-061"
+     ],
+     "titles": {
+      "G3-061": "Un sujet ou plusieurs sujets"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g3061-sujets",
+      "conjugaison-au-present-g3061-2-sujets",
+      "conjugaison-au-present-g3061-3-sujets",
+      "conjugaison-au-present-g3061-4-sujets",
+      "conjugaison-au-present-g3061-5-sujets",
+      "conjugaison-au-present-facile-g3061-6-sujets",
+      "conjugaison-au-present-facile-g3061-7-sujets",
+      "conjugaison-au-present-facile-g3061-8-sujets",
+      "conjugaison-au-present-facile-g3061-9-sujets",
+      "conjugaison-au-present-facile-g3061-10-sujets",
+      "conjugaison-au-present-difficile-g3061-11-sujets",
+      "conjugaison-au-present-difficile-g3061-12-sujets",
+      "conjugaison-au-present-difficile-g3061-13-sujets",
+      "conjugaison-au-present-difficile-g3061-14-sujets",
+      "conjugaison-au-present-difficile-g3061-15-sujets"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g3061-2-cache",
+      "conjugaison-au-present-g3061-3-cache",
+      "conjugaison-au-present-g3061-4-cache",
+      "conjugaison-au-present-g3061-5-cache",
+      "conjugaison-au-present-g3061-cache",
+      "conjugaison-au-present-facile-g3061-10-cache",
+      "conjugaison-au-present-facile-g3061-6-cache",
+      "conjugaison-au-present-facile-g3061-7-cache",
+      "conjugaison-au-present-facile-g3061-8-cache",
+      "conjugaison-au-present-facile-g3061-9-cache",
+      "conjugaison-au-present-difficile-g3061-11-cache",
+      "conjugaison-au-present-difficile-g3061-12-cache",
+      "conjugaison-au-present-difficile-g3061-13-cache",
+      "conjugaison-au-present-difficile-g3061-14-cache",
+      "conjugaison-au-present-difficile-g3061-15-cache"
+     ]
+    },
+    {
+     "point": "3:subject-verb-agreement",
+     "id": "3:subject-verb-agreement#le-sujet-se-cache",
+     "types": [
+      "G3-061"
+     ],
+     "titles": {
+      "G3-061": "Le sujet se cache"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g3061-cache",
+      "conjugaison-au-present-g3061-2-cache",
+      "conjugaison-au-present-g3061-3-cache",
+      "conjugaison-au-present-g3061-4-cache",
+      "conjugaison-au-present-g3061-5-cache",
+      "conjugaison-au-present-facile-g3061-6-cache",
+      "conjugaison-au-present-facile-g3061-7-cache",
+      "conjugaison-au-present-facile-g3061-8-cache",
+      "conjugaison-au-present-facile-g3061-9-cache",
+      "conjugaison-au-present-facile-g3061-10-cache",
+      "conjugaison-au-present-difficile-g3061-11-cache",
+      "conjugaison-au-present-difficile-g3061-12-cache",
+      "conjugaison-au-present-difficile-g3061-13-cache",
+      "conjugaison-au-present-difficile-g3061-14-cache",
+      "conjugaison-au-present-difficile-g3061-15-cache"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g3061-2-sujets",
+      "conjugaison-au-present-g3061-3-sujets",
+      "conjugaison-au-present-g3061-4-sujets",
+      "conjugaison-au-present-g3061-5-sujets",
+      "conjugaison-au-present-g3061-sujets",
+      "conjugaison-au-present-facile-g3061-10-sujets",
+      "conjugaison-au-present-facile-g3061-6-sujets",
+      "conjugaison-au-present-facile-g3061-7-sujets",
+      "conjugaison-au-present-facile-g3061-8-sujets",
+      "conjugaison-au-present-facile-g3061-9-sujets",
+      "conjugaison-au-present-difficile-g3061-11-sujets",
+      "conjugaison-au-present-difficile-g3061-12-sujets",
+      "conjugaison-au-present-difficile-g3061-13-sujets",
+      "conjugaison-au-present-difficile-g3061-14-sujets",
+      "conjugaison-au-present-difficile-g3061-15-sujets"
+     ]
+    },
+    {
+     "point": "3:homophones",
+     "id": "3:homophones#a-a-et-est",
+     "types": [
+      "G3-062"
+     ],
+     "titles": {
+      "G3-062": "Homophones : a ou à, et ou est"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "regles-d-orthographe-g3062-aest",
+      "regles-d-orthographe-g3062-2-aest",
+      "regles-d-orthographe-g3062-3-aest",
+      "regles-d-orthographe-g3062-4-aest",
+      "regles-d-orthographe-g3062-5-aest",
+      "regles-d-orthographe-facile-g3062-6-aest",
+      "regles-d-orthographe-facile-g3062-7-aest",
+      "regles-d-orthographe-facile-g3062-8-aest",
+      "regles-d-orthographe-facile-g3062-9-aest",
+      "regles-d-orthographe-facile-g3062-10-aest",
+      "regles-d-orthographe-difficile-g3062-11-aest",
+      "regles-d-orthographe-difficile-g3062-12-aest",
+      "regles-d-orthographe-difficile-g3062-13-aest",
+      "regles-d-orthographe-difficile-g3062-14-aest",
+      "regles-d-orthographe-difficile-g3062-15-aest"
+     ],
+     "avoid": [
+      "regles-d-orthographe-g3062-2-sonon",
+      "regles-d-orthographe-g3062-3-sonon",
+      "regles-d-orthographe-g3062-4-sonon",
+      "regles-d-orthographe-g3062-5-sonon",
+      "regles-d-orthographe-g3062-sonon",
+      "regles-d-orthographe-facile-g3062-10-sonon",
+      "regles-d-orthographe-facile-g3062-6-sonon",
+      "regles-d-orthographe-facile-g3062-7-sonon",
+      "regles-d-orthographe-facile-g3062-8-sonon",
+      "regles-d-orthographe-facile-g3062-9-sonon",
+      "regles-d-orthographe-difficile-g3062-11-sonon",
+      "regles-d-orthographe-difficile-g3062-12-sonon",
+      "regles-d-orthographe-difficile-g3062-13-sonon",
+      "regles-d-orthographe-difficile-g3062-14-sonon",
+      "regles-d-orthographe-difficile-g3062-15-sonon"
+     ]
+    },
+    {
+     "point": "3:homophones",
+     "id": "3:homophones#son-sont-on-ont",
+     "types": [
+      "G3-062"
+     ],
+     "titles": {
+      "G3-062": "Homophones : son ou sont, on ou ont"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "regles-d-orthographe-g3062-sonon",
+      "regles-d-orthographe-g3062-2-sonon",
+      "regles-d-orthographe-g3062-3-sonon",
+      "regles-d-orthographe-g3062-4-sonon",
+      "regles-d-orthographe-g3062-5-sonon",
+      "regles-d-orthographe-facile-g3062-6-sonon",
+      "regles-d-orthographe-facile-g3062-7-sonon",
+      "regles-d-orthographe-facile-g3062-8-sonon",
+      "regles-d-orthographe-facile-g3062-9-sonon",
+      "regles-d-orthographe-facile-g3062-10-sonon",
+      "regles-d-orthographe-difficile-g3062-11-sonon",
+      "regles-d-orthographe-difficile-g3062-12-sonon",
+      "regles-d-orthographe-difficile-g3062-13-sonon",
+      "regles-d-orthographe-difficile-g3062-14-sonon",
+      "regles-d-orthographe-difficile-g3062-15-sonon"
+     ],
+     "avoid": [
+      "regles-d-orthographe-g3062-2-aest",
+      "regles-d-orthographe-g3062-3-aest",
+      "regles-d-orthographe-g3062-4-aest",
+      "regles-d-orthographe-g3062-5-aest",
+      "regles-d-orthographe-g3062-aest",
+      "regles-d-orthographe-facile-g3062-10-aest",
+      "regles-d-orthographe-facile-g3062-6-aest",
+      "regles-d-orthographe-facile-g3062-7-aest",
+      "regles-d-orthographe-facile-g3062-8-aest",
+      "regles-d-orthographe-facile-g3062-9-aest",
+      "regles-d-orthographe-difficile-g3062-11-aest",
+      "regles-d-orthographe-difficile-g3062-12-aest",
+      "regles-d-orthographe-difficile-g3062-13-aest",
+      "regles-d-orthographe-difficile-g3062-14-aest",
+      "regles-d-orthographe-difficile-g3062-15-aest"
+     ]
+    },
+    {
+     "point": "3:words-that-sound-alike",
+     "id": "3:words-that-sound-alike#le-maire-la-mer-la-mere",
+     "types": [
+      "G3-771"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:spell-frequent-words",
+     "id": "2:spell-frequent-words#mots-irreguliers",
+     "types": [
+      "G2-921"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:dictation",
+     "id": "3:dictation#dictee-accords",
+     "types": [
+      "G3-055"
+     ],
+     "titles": {
+      "G3-055": "Dictée préparée : les accords"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "dictee-muette-g3055-accords",
+      "dictee-muette-g3055-2-accords",
+      "dictee-muette-g3055-3-accords",
+      "dictee-muette-g3055-4-accords",
+      "dictee-muette-g3055-5-accords",
+      "dictee-muette-facile-g3055-6-accords",
+      "dictee-muette-facile-g3055-7-accords",
+      "dictee-muette-facile-g3055-8-accords",
+      "dictee-muette-facile-g3055-9-accords",
+      "dictee-muette-facile-g3055-10-accords",
+      "dictee-muette-difficile-g3055-11-accords",
+      "dictee-muette-difficile-g3055-12-accords",
+      "dictee-muette-difficile-g3055-13-accords",
+      "dictee-muette-difficile-g3055-14-accords",
+      "dictee-muette-difficile-g3055-15-accords"
+     ],
+     "avoid": [
+      "dictee-muette-g3055-2-present",
+      "dictee-muette-g3055-3-present",
+      "dictee-muette-g3055-4-present",
+      "dictee-muette-g3055-5-present",
+      "dictee-muette-g3055-present",
+      "dictee-muette-facile-g3055-10-present",
+      "dictee-muette-facile-g3055-6-present",
+      "dictee-muette-facile-g3055-7-present",
+      "dictee-muette-facile-g3055-8-present",
+      "dictee-muette-facile-g3055-9-present",
+      "dictee-muette-difficile-g3055-11-present",
+      "dictee-muette-difficile-g3055-12-present",
+      "dictee-muette-difficile-g3055-13-present",
+      "dictee-muette-difficile-g3055-14-present",
+      "dictee-muette-difficile-g3055-15-present"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-lire-et-exposer",
+   "slug": "lire-un-documentaire-et-faire-un-expose-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Lire pour apprendre et présenter un exposé",
+   "metaTitle": "CE2 : lire un documentaire, faire un exposé | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour trouver l'essentiel d'un documentaire, lire un schéma, prendre des notes, préparer un exposé.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:text-purposes",
+     "id": "3:text-purposes#raconter-informer-dire-de-faire",
+     "types": [
+      "G3-673"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:prior-knowledge",
+     "id": "3:prior-knowledge#ce-que-je-sais-deja",
+     "types": [
+      "G3-670"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:main-idea-key-details",
+     "id": "3:main-idea-key-details#trouver-l-essentiel",
+     "types": [
+      "G3-672"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:maps-diagrams-photos",
+     "id": "3:maps-diagrams-photos#texte-carte-schema",
+     "types": [
+      "G3-975"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:listen-for-main-idea",
+     "id": "3:listen-for-main-idea#ecouter-cinq-minutes",
+     "types": [
+      "G3-976"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:take-notes-and-sort",
+     "id": "3:take-notes-and-sort#prendre-des-notes",
+     "types": [
+      "G3-974"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:short-talk",
+     "id": "3:short-talk#je-prepare-mon-expose",
+     "types": [
+      "G3-681"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:write-a-fact-text",
+     "id": "3:write-a-fact-text#ecrire-un-documentaire",
+     "types": [
+      "G3-766"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-jouer-avec-les-mots",
+   "slug": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Sens propre, sens figuré, niveaux de langue",
+   "metaTitle": "Vocabulaire CE2 : sens figuré, registres | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour expliquer une expression imagée, changer de niveau de langue, lire un article de dictionnaire.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:literal-nonliteral",
+     "id": "3:literal-nonliteral#expressions-imagees",
+     "types": [
+      "G3-576"
+     ],
+     "tool": null,
+     "activity": "gabby-sayings.idioms.l-3-5-a"
+    },
+    {
+     "point": "2:two-meanings-in-sentences",
+     "id": "2:two-meanings-in-sentences#un-mot-plusieurs-sens",
+     "types": [
+      "G2-724"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "id": "3:dictionary-glossary#l-article-de-dictionnaire",
+     "types": [
+      "G3-665"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:superordinate-words",
+     "id": "3:superordinate-words#du-general-au-precis",
+     "types": [
+      "G3-442"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "l-intrus-g3442",
+      "l-intrus-g3442-2",
+      "l-intrus-facile-g3442-6",
+      "l-intrus-difficile-g3442-11"
+     ]
+    },
+    {
+     "point": "2:language-levels",
+     "id": "2:language-levels#changer-de-niveau-de-langue",
+     "types": [
+      "G3-063"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:word-fluency",
+     "id": "3:word-fluency#le-plus-de-mots-possible",
+     "types": [
+      "G3-064"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:practise-with-a-word-card-file",
+     "id": "3:practise-with-a-word-card-file#mon-carnet-de-mots",
+     "types": [
+      "G3-444"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-passe-compose",
+   "slug": "passe-compose-avec-avoir-et-etre-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Le passé composé avec avoir et être",
+   "metaTitle": "Conjugaison CE2 : le passé composé | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour choisir avoir ou être, écrire fait, vu, pris, allé, venu, raconter une sortie de classe.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:perfect-tense",
+     "id": "3:perfect-tense#avoir-ou-etre",
+     "types": [
+      "G3-656"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "2:verb-tenses#etre-avoir-passe-compose",
+     "types": [
+      "G2-059"
+     ],
+     "titles": {
+      "G2-059": "Être et avoir au passé composé"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g2059-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-2-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-3-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-4-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-5-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-6-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-7-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-8-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-9-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-10-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeetreavoir"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g2059-2-futuretreavoir",
+      "conjugaison-au-present-g2059-2-futurverbesener",
+      "conjugaison-au-present-g2059-2-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-2-imparfaitverbesener",
+      "conjugaison-au-present-g2059-2-passecomposeverbesener",
+      "conjugaison-au-present-g2059-3-futuretreavoir",
+      "conjugaison-au-present-g2059-3-futurverbesener",
+      "conjugaison-au-present-g2059-3-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-3-imparfaitverbesener",
+      "conjugaison-au-present-g2059-3-passecomposeverbesener",
+      "conjugaison-au-present-g2059-4-futuretreavoir",
+      "conjugaison-au-present-g2059-4-futurverbesener",
+      "conjugaison-au-present-g2059-4-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-4-imparfaitverbesener",
+      "conjugaison-au-present-g2059-4-passecomposeverbesener",
+      "conjugaison-au-present-g2059-5-futuretreavoir",
+      "conjugaison-au-present-g2059-5-futurverbesener",
+      "conjugaison-au-present-g2059-5-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-5-imparfaitverbesener",
+      "conjugaison-au-present-g2059-5-passecomposeverbesener",
+      "conjugaison-au-present-g2059-futuretreavoir",
+      "conjugaison-au-present-g2059-futurverbesener",
+      "conjugaison-au-present-g2059-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-imparfaitverbesener",
+      "conjugaison-au-present-g2059-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-10-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-10-futurverbesener",
+      "conjugaison-au-present-facile-g2059-10-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-10-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-10-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-6-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-6-futurverbesener",
+      "conjugaison-au-present-facile-g2059-6-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-6-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-6-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-7-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-7-futurverbesener",
+      "conjugaison-au-present-facile-g2059-7-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-7-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-7-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-8-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-8-futurverbesener",
+      "conjugaison-au-present-facile-g2059-8-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-8-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-8-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-9-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-9-futurverbesener",
+      "conjugaison-au-present-facile-g2059-9-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-9-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-9-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-11-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-11-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-12-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-12-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-13-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-13-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-14-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-14-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-15-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-15-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeverbesener",
+      "conjugaison-au-present-g2059-2-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-6-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeetreavoir"
+     ]
+    },
+    {
+     "point": "3:third-group-verbs",
+     "id": "3:third-group-verbs#j-ai-fait-j-ai-pris",
+     "types": [
+      "G3-054"
+     ],
+     "titles": {
+      "G3-054": "Le passé composé avec avoir"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g3054-pcavoir",
+      "conjugaison-au-present-g3054-2-pcavoir",
+      "conjugaison-au-present-g3054-3-pcavoir",
+      "conjugaison-au-present-g3054-4-pcavoir",
+      "conjugaison-au-present-g3054-5-pcavoir",
+      "conjugaison-au-present-facile-g3054-6-pcavoir",
+      "conjugaison-au-present-facile-g3054-7-pcavoir",
+      "conjugaison-au-present-facile-g3054-8-pcavoir",
+      "conjugaison-au-present-facile-g3054-9-pcavoir",
+      "conjugaison-au-present-facile-g3054-10-pcavoir",
+      "conjugaison-au-present-difficile-g3054-11-pcavoir",
+      "conjugaison-au-present-difficile-g3054-12-pcavoir",
+      "conjugaison-au-present-difficile-g3054-13-pcavoir",
+      "conjugaison-au-present-difficile-g3054-14-pcavoir",
+      "conjugaison-au-present-difficile-g3054-15-pcavoir"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g3054-2-allervenir",
+      "conjugaison-au-present-g3054-2-fairedire",
+      "conjugaison-au-present-g3054-2-futur",
+      "conjugaison-au-present-g3054-2-imparfait",
+      "conjugaison-au-present-g3054-2-pcetre",
+      "conjugaison-au-present-g3054-2-pouvoirvouloir",
+      "conjugaison-au-present-g3054-2-voirprendre",
+      "conjugaison-au-present-g3054-3-allervenir",
+      "conjugaison-au-present-g3054-3-fairedire",
+      "conjugaison-au-present-g3054-3-futur",
+      "conjugaison-au-present-g3054-3-imparfait",
+      "conjugaison-au-present-g3054-3-pcetre",
+      "conjugaison-au-present-g3054-3-pouvoirvouloir",
+      "conjugaison-au-present-g3054-3-voirprendre",
+      "conjugaison-au-present-g3054-4-allervenir",
+      "conjugaison-au-present-g3054-4-fairedire",
+      "conjugaison-au-present-g3054-4-futur",
+      "conjugaison-au-present-g3054-4-imparfait",
+      "conjugaison-au-present-g3054-4-pcetre",
+      "conjugaison-au-present-g3054-4-pouvoirvouloir",
+      "conjugaison-au-present-g3054-4-voirprendre",
+      "conjugaison-au-present-g3054-5-allervenir",
+      "conjugaison-au-present-g3054-5-fairedire",
+      "conjugaison-au-present-g3054-5-futur",
+      "conjugaison-au-present-g3054-5-imparfait",
+      "conjugaison-au-present-g3054-5-pcetre",
+      "conjugaison-au-present-g3054-5-pouvoirvouloir",
+      "conjugaison-au-present-g3054-5-voirprendre",
+      "conjugaison-au-present-g3054-allervenir",
+      "conjugaison-au-present-g3054-fairedire",
+      "conjugaison-au-present-g3054-futur",
+      "conjugaison-au-present-g3054-imparfait",
+      "conjugaison-au-present-g3054-pcetre",
+      "conjugaison-au-present-g3054-pouvoirvouloir",
+      "conjugaison-au-present-g3054-voirprendre",
+      "conjugaison-au-present-facile-g3054-10-allervenir",
+      "conjugaison-au-present-facile-g3054-10-fairedire",
+      "conjugaison-au-present-facile-g3054-10-futur",
+      "conjugaison-au-present-facile-g3054-10-imparfait",
+      "conjugaison-au-present-facile-g3054-10-pcetre",
+      "conjugaison-au-present-facile-g3054-10-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-10-voirprendre",
+      "conjugaison-au-present-facile-g3054-6-allervenir",
+      "conjugaison-au-present-facile-g3054-6-fairedire",
+      "conjugaison-au-present-facile-g3054-6-futur",
+      "conjugaison-au-present-facile-g3054-6-imparfait",
+      "conjugaison-au-present-facile-g3054-6-pcetre",
+      "conjugaison-au-present-facile-g3054-6-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-6-voirprendre",
+      "conjugaison-au-present-facile-g3054-7-allervenir",
+      "conjugaison-au-present-facile-g3054-7-fairedire",
+      "conjugaison-au-present-facile-g3054-7-futur",
+      "conjugaison-au-present-facile-g3054-7-imparfait",
+      "conjugaison-au-present-facile-g3054-7-pcetre",
+      "conjugaison-au-present-facile-g3054-7-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-7-voirprendre",
+      "conjugaison-au-present-facile-g3054-8-allervenir",
+      "conjugaison-au-present-facile-g3054-8-fairedire",
+      "conjugaison-au-present-facile-g3054-8-futur",
+      "conjugaison-au-present-facile-g3054-8-imparfait",
+      "conjugaison-au-present-facile-g3054-8-pcetre",
+      "conjugaison-au-present-facile-g3054-8-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-8-voirprendre",
+      "conjugaison-au-present-facile-g3054-9-allervenir",
+      "conjugaison-au-present-facile-g3054-9-fairedire",
+      "conjugaison-au-present-facile-g3054-9-futur",
+      "conjugaison-au-present-facile-g3054-9-imparfait",
+      "conjugaison-au-present-facile-g3054-9-pcetre",
+      "conjugaison-au-present-facile-g3054-9-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-9-voirprendre",
+      "conjugaison-au-present-difficile-g3054-11-allervenir",
+      "conjugaison-au-present-difficile-g3054-11-fairedire",
+      "conjugaison-au-present-difficile-g3054-11-futur",
+      "conjugaison-au-present-difficile-g3054-11-imparfait",
+      "conjugaison-au-present-difficile-g3054-11-pcetre",
+      "conjugaison-au-present-difficile-g3054-11-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-11-voirprendre",
+      "conjugaison-au-present-difficile-g3054-12-allervenir",
+      "conjugaison-au-present-difficile-g3054-12-fairedire",
+      "conjugaison-au-present-difficile-g3054-12-futur",
+      "conjugaison-au-present-difficile-g3054-12-imparfait",
+      "conjugaison-au-present-difficile-g3054-12-pcetre",
+      "conjugaison-au-present-difficile-g3054-12-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-12-voirprendre",
+      "conjugaison-au-present-difficile-g3054-13-allervenir",
+      "conjugaison-au-present-difficile-g3054-13-fairedire",
+      "conjugaison-au-present-difficile-g3054-13-futur",
+      "conjugaison-au-present-difficile-g3054-13-imparfait",
+      "conjugaison-au-present-difficile-g3054-13-pcetre",
+      "conjugaison-au-present-difficile-g3054-13-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-13-voirprendre",
+      "conjugaison-au-present-difficile-g3054-14-allervenir",
+      "conjugaison-au-present-difficile-g3054-14-fairedire",
+      "conjugaison-au-present-difficile-g3054-14-futur",
+      "conjugaison-au-present-difficile-g3054-14-imparfait",
+      "conjugaison-au-present-difficile-g3054-14-pcetre",
+      "conjugaison-au-present-difficile-g3054-14-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-14-voirprendre",
+      "conjugaison-au-present-difficile-g3054-15-allervenir",
+      "conjugaison-au-present-difficile-g3054-15-fairedire",
+      "conjugaison-au-present-difficile-g3054-15-futur",
+      "conjugaison-au-present-difficile-g3054-15-imparfait",
+      "conjugaison-au-present-difficile-g3054-15-pcetre",
+      "conjugaison-au-present-difficile-g3054-15-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-15-voirprendre"
+     ]
+    },
+    {
+     "point": "3:third-group-verbs",
+     "id": "3:third-group-verbs#elle-est-allee",
+     "types": [
+      "G3-054"
+     ],
+     "titles": {
+      "G3-054": "Le passé composé avec être"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g3054-pcetre",
+      "conjugaison-au-present-g3054-2-pcetre",
+      "conjugaison-au-present-g3054-3-pcetre",
+      "conjugaison-au-present-g3054-4-pcetre",
+      "conjugaison-au-present-g3054-5-pcetre",
+      "conjugaison-au-present-facile-g3054-6-pcetre",
+      "conjugaison-au-present-facile-g3054-7-pcetre",
+      "conjugaison-au-present-facile-g3054-8-pcetre",
+      "conjugaison-au-present-facile-g3054-9-pcetre",
+      "conjugaison-au-present-facile-g3054-10-pcetre",
+      "conjugaison-au-present-difficile-g3054-11-pcetre",
+      "conjugaison-au-present-difficile-g3054-12-pcetre",
+      "conjugaison-au-present-difficile-g3054-13-pcetre",
+      "conjugaison-au-present-difficile-g3054-14-pcetre",
+      "conjugaison-au-present-difficile-g3054-15-pcetre"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g3054-2-allervenir",
+      "conjugaison-au-present-g3054-2-fairedire",
+      "conjugaison-au-present-g3054-2-futur",
+      "conjugaison-au-present-g3054-2-imparfait",
+      "conjugaison-au-present-g3054-2-pcavoir",
+      "conjugaison-au-present-g3054-2-pouvoirvouloir",
+      "conjugaison-au-present-g3054-2-voirprendre",
+      "conjugaison-au-present-g3054-3-allervenir",
+      "conjugaison-au-present-g3054-3-fairedire",
+      "conjugaison-au-present-g3054-3-futur",
+      "conjugaison-au-present-g3054-3-imparfait",
+      "conjugaison-au-present-g3054-3-pcavoir",
+      "conjugaison-au-present-g3054-3-pouvoirvouloir",
+      "conjugaison-au-present-g3054-3-voirprendre",
+      "conjugaison-au-present-g3054-4-allervenir",
+      "conjugaison-au-present-g3054-4-fairedire",
+      "conjugaison-au-present-g3054-4-futur",
+      "conjugaison-au-present-g3054-4-imparfait",
+      "conjugaison-au-present-g3054-4-pcavoir",
+      "conjugaison-au-present-g3054-4-pouvoirvouloir",
+      "conjugaison-au-present-g3054-4-voirprendre",
+      "conjugaison-au-present-g3054-5-allervenir",
+      "conjugaison-au-present-g3054-5-fairedire",
+      "conjugaison-au-present-g3054-5-futur",
+      "conjugaison-au-present-g3054-5-imparfait",
+      "conjugaison-au-present-g3054-5-pcavoir",
+      "conjugaison-au-present-g3054-5-pouvoirvouloir",
+      "conjugaison-au-present-g3054-5-voirprendre",
+      "conjugaison-au-present-g3054-allervenir",
+      "conjugaison-au-present-g3054-fairedire",
+      "conjugaison-au-present-g3054-futur",
+      "conjugaison-au-present-g3054-imparfait",
+      "conjugaison-au-present-g3054-pcavoir",
+      "conjugaison-au-present-g3054-pouvoirvouloir",
+      "conjugaison-au-present-g3054-voirprendre",
+      "conjugaison-au-present-facile-g3054-10-allervenir",
+      "conjugaison-au-present-facile-g3054-10-fairedire",
+      "conjugaison-au-present-facile-g3054-10-futur",
+      "conjugaison-au-present-facile-g3054-10-imparfait",
+      "conjugaison-au-present-facile-g3054-10-pcavoir",
+      "conjugaison-au-present-facile-g3054-10-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-10-voirprendre",
+      "conjugaison-au-present-facile-g3054-6-allervenir",
+      "conjugaison-au-present-facile-g3054-6-fairedire",
+      "conjugaison-au-present-facile-g3054-6-futur",
+      "conjugaison-au-present-facile-g3054-6-imparfait",
+      "conjugaison-au-present-facile-g3054-6-pcavoir",
+      "conjugaison-au-present-facile-g3054-6-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-6-voirprendre",
+      "conjugaison-au-present-facile-g3054-7-allervenir",
+      "conjugaison-au-present-facile-g3054-7-fairedire",
+      "conjugaison-au-present-facile-g3054-7-futur",
+      "conjugaison-au-present-facile-g3054-7-imparfait",
+      "conjugaison-au-present-facile-g3054-7-pcavoir",
+      "conjugaison-au-present-facile-g3054-7-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-7-voirprendre",
+      "conjugaison-au-present-facile-g3054-8-allervenir",
+      "conjugaison-au-present-facile-g3054-8-fairedire",
+      "conjugaison-au-present-facile-g3054-8-futur",
+      "conjugaison-au-present-facile-g3054-8-imparfait",
+      "conjugaison-au-present-facile-g3054-8-pcavoir",
+      "conjugaison-au-present-facile-g3054-8-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-8-voirprendre",
+      "conjugaison-au-present-facile-g3054-9-allervenir",
+      "conjugaison-au-present-facile-g3054-9-fairedire",
+      "conjugaison-au-present-facile-g3054-9-futur",
+      "conjugaison-au-present-facile-g3054-9-imparfait",
+      "conjugaison-au-present-facile-g3054-9-pcavoir",
+      "conjugaison-au-present-facile-g3054-9-pouvoirvouloir",
+      "conjugaison-au-present-facile-g3054-9-voirprendre",
+      "conjugaison-au-present-difficile-g3054-11-allervenir",
+      "conjugaison-au-present-difficile-g3054-11-fairedire",
+      "conjugaison-au-present-difficile-g3054-11-futur",
+      "conjugaison-au-present-difficile-g3054-11-imparfait",
+      "conjugaison-au-present-difficile-g3054-11-pcavoir",
+      "conjugaison-au-present-difficile-g3054-11-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-11-voirprendre",
+      "conjugaison-au-present-difficile-g3054-12-allervenir",
+      "conjugaison-au-present-difficile-g3054-12-fairedire",
+      "conjugaison-au-present-difficile-g3054-12-futur",
+      "conjugaison-au-present-difficile-g3054-12-imparfait",
+      "conjugaison-au-present-difficile-g3054-12-pcavoir",
+      "conjugaison-au-present-difficile-g3054-12-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-12-voirprendre",
+      "conjugaison-au-present-difficile-g3054-13-allervenir",
+      "conjugaison-au-present-difficile-g3054-13-fairedire",
+      "conjugaison-au-present-difficile-g3054-13-futur",
+      "conjugaison-au-present-difficile-g3054-13-imparfait",
+      "conjugaison-au-present-difficile-g3054-13-pcavoir",
+      "conjugaison-au-present-difficile-g3054-13-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-13-voirprendre",
+      "conjugaison-au-present-difficile-g3054-14-allervenir",
+      "conjugaison-au-present-difficile-g3054-14-fairedire",
+      "conjugaison-au-present-difficile-g3054-14-futur",
+      "conjugaison-au-present-difficile-g3054-14-imparfait",
+      "conjugaison-au-present-difficile-g3054-14-pcavoir",
+      "conjugaison-au-present-difficile-g3054-14-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-14-voirprendre",
+      "conjugaison-au-present-difficile-g3054-15-allervenir",
+      "conjugaison-au-present-difficile-g3054-15-fairedire",
+      "conjugaison-au-present-difficile-g3054-15-futur",
+      "conjugaison-au-present-difficile-g3054-15-imparfait",
+      "conjugaison-au-present-difficile-g3054-15-pcavoir",
+      "conjugaison-au-present-difficile-g3054-15-pouvoirvouloir",
+      "conjugaison-au-present-difficile-g3054-15-voirprendre"
+     ]
+    },
+    {
+     "point": "3:write-a-report",
+     "id": "3:write-a-report#raconter-la-sortie",
+     "types": [
+      "G3-703"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-poesie-theatre-legendes",
+   "slug": "poesie-theatre-contes-et-legendes-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Poésie, théâtre, contes et légendes",
+   "metaTitle": "Lecture CE2 : poésie, théâtre, légendes | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour distinguer récit, poème et théâtre, écrire un poème, jouer une saynète, comparer des contes.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:chapters-scenes-stanzas",
+     "id": "3:chapters-scenes-stanzas#recit-poeme-theatre",
+     "types": [
+      "G3-684"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:poem-rhyme-simile-repetition",
+     "id": "3:poem-rhyme-simile-repetition#rimes-et-images",
+     "types": [
+      "G3-685"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:write-a-poem",
+     "id": "3:write-a-poem#j-ecris-un-poeme",
+     "types": [
+      "G3-756"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:perform-a-play",
+     "id": "3:perform-a-play#jouer-une-saynete",
+     "types": [
+      "G3-689"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "id": "3:kinds-of-traditional-tales#conte-fable-legende",
+     "types": [
+      "G3-979"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:tales-from-around-the-world",
+     "id": "3:tales-from-around-the-world#contes-d-ici-et-d-ailleurs",
+     "types": [
+      "G3-752"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:find-a-book-in-the-library",
+     "id": "3:find-a-book-in-the-library#a-la-mediatheque",
+     "types": [
+      "G3-269"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:chapter-book-log",
+     "id": "3:chapter-book-log#je-lis-un-roman",
+     "types": [
+      "G3-982"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr3-lit-ecrire-pour-etre-lu-debattre",
+   "slug": "lettre-critique-de-livre-debat-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Écrire pour être lu, parler pour convaincre",
+   "metaTitle": "CE2 : écrire une lettre, débattre | Séquence",
+   "metaDescription": "Français CE2 : {L} leçons en {W} semaines pour écrire à la mairie, faire la critique d'un livre, donner son avis avec des arguments.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:write-for-a-reader",
+     "id": "3:write-for-a-reader#a-qui-j-ecris",
+     "types": [
+      "G3-704"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "id": "3:write-a-letter-or-invitation#ecrire-a-la-mairie",
+     "types": [
+      "G3-457"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:write-instructions",
+     "id": "3:write-instructions#une-notice",
+     "types": [
+      "G3-706"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:book-review",
+     "id": "3:book-review#critique-de-livre",
+     "types": [
+      "G3-780"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "id": "3:opinion-and-reasons#un-avis-des-arguments",
+     "types": [
+      "G3-694"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:discussion-stay-on-topic",
+     "id": "3:discussion-stay-on-topic#le-debat",
+     "types": [
+      "G3-693"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:interview",
+     "id": "3:interview#mener-une-interview",
+     "types": [
+      "G3-683"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "id": "3:feedback-on-a-talk#garder-l-attention",
+     "types": [
+      "G3-682"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
    "id": "fr1-nombres-jusqu-a-10",
    "slug": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
    "status": "live",
@@ -9229,6 +12187,32 @@
     "fr2-lit-le-sens-des-mots",
     "fr2-lit-passe-compose",
     "fr2-lit-ecrire-et-parler-pour-quelqu-un"
+   ]
+  },
+  {
+   "id": "plan-3-literacy",
+   "slug": "progression-francais-ce2",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Français CE2 : progression sur {weeks} semaines",
+   "metaTitle": "Français CE2 : progression annuelle en {units} séquences",
+   "metaDescription": "Progression de français au CE2 : {units} séquences sur {weeks} semaines ; lecture, grammaire, conjugaison, orthographe et écriture avancent côte à côte.",
+   "units": [
+    "fr3-lit-lire-vite-et-avec-expression",
+    "fr3-lit-phrase-sujet-verbe-complements",
+    "fr3-lit-comprendre-un-recit",
+    "fr3-lit-present-verbes-irreguliers",
+    "fr3-lit-copier-et-presenter",
+    "fr3-lit-classes-de-mots-et-accords",
+    "fr3-lit-imparfait-et-futur",
+    "fr3-lit-construire-des-mots",
+    "fr3-lit-ecrire-un-recit",
+    "fr3-lit-accord-sujet-verbe-homophones",
+    "fr3-lit-lire-et-exposer",
+    "fr3-lit-jouer-avec-les-mots",
+    "fr3-lit-passe-compose",
+    "fr3-lit-poesie-theatre-legendes",
+    "fr3-lit-ecrire-pour-etre-lu-debattre"
    ]
   },
   {

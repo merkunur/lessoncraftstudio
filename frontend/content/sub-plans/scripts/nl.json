@@ -21,7 +21,14 @@
   "1:add-within-10-models": {
    "say": "“Je ziet twee groepjes met een plus ertussen. Tel ze allebei en schrijf op hoeveel het er samen zijn.”",
    "first": "Steek drie vingers op en dan nog twee: “Drie … vier, vijf. Drie plus twee is vijf.” Schrijf 3 + 2 = 5 op het bord. Doe samen de eerste opgave.",
-   "stuck": "Laat het kind bij het grootste groepje beginnen en doortellen met het andere. Vingers of blokjes mogen."
+   "stuck": "Laat het kind bij het grootste groepje beginnen en doortellen met het andere. Vingers of blokjes mogen.",
+   "byType": {
+    "G1-110": {
+     "say": "“Elke dominosteen heeft twee kanten. Tel de stippen aan allebei de kanten en schrijf op hoeveel het er samen zijn.”",
+     "first": "Teken een dominosteen met 4 en 3 op het bord. “Vier … vijf, zes, zeven. Vier plus drie is zeven.” Doe daarna samen de eerste steen.",
+     "stuck": "Laat het kind bij de kant met de meeste stippen beginnen en de andere kant doortellen. Het tikt daarbij elke stip aan."
+    }
+   }
   },
   "1:bar-model": {
    "say": "“De hele strook is het totaal. Hij is in twee stukken verdeeld. Is het totaal weg? Tel dan de stukken op. Is er een stuk weg? Haal dan het andere stuk van het totaal af.”",
@@ -55,7 +62,14 @@
   "1:count-on-back-hops": {
    "say": "“Nu tellen we terug. Begin bij de oranje stip, bij de 20. Trek een lijn naar 19, dan naar 18, en zo door tot de 1. Er komt een plaatje tevoorschijn.”",
    "first": "Tel samen terug van 20 tot 1. Wijs de oranje stip aan, zoek samen de volgende stip en trek de eerste lijn in de lucht. Dan begint iedereen.",
-   "stuck": "Onder aan het blad staan de getallen op volgorde. Het kind streept elk getal door dat het heeft gehad."
+   "stuck": "Onder aan het blad staan de getallen op volgorde. Het kind streept elk getal door dat het heeft gehad.",
+   "byType": {
+    "G1-116": {
+     "say": "“Op de getallenlijn zie je een groene stip en een paar sprongen vooruit. Bij welk getal kom je uit? Schrijf dat getal in het vakje.”",
+     "first": "Teken een lijn van 0 tot 20 op het bord, zet een stip bij 9 en teken drie sprongen naar rechts: “Negen … tien, elf, twaalf.” Doe daarna samen de eerste lijn.",
+     "stuck": "Laat het kind eerst hardop zeggen bij welk getal de stip staat. Niet alle getallen staan onder de lijn: het streepje ertussen telt gewoon mee."
+    }
+   }
   },
   "1:days-months-seasons": {
    "say": "“Een jaar heeft twaalf maanden. Januari is nummer 1. Welke maand komt daarna? Geef alle maanden hun nummer, van 1 tot en met 12.”",
@@ -98,6 +112,11 @@
      "say": "“Drie getallen op het dak, vier sommen in het huisje. Reken ze uit. De getallen van het dak helpen je.”",
      "first": "Teken een dak op het bord met 13, 8 en 5. Maak samen de vier sommen. Vraag: “Wat valt je op aan de antwoorden?” Doe daarna samen het eerste huisje.",
      "stuck": "Laat het kind de twee getallen van de som op het dak aanwijzen. Het derde getal is het antwoord. Bij de minsom begin je altijd met het grootste getal."
+    },
+    "G1-222": {
+     "say": "“Op het dak staan drie getallen die bij elkaar horen. In elke som eronder is er één weg. Welk getal van het dak hoort in het vakje?”",
+     "first": "Teken een dak op het bord met 12, 9 en 3. Schrijf 9 + ▢ = 12 en vraag: “Welke twee getallen van het dak staan er al? Welk getal is over?” Doe daarna samen het eerste huisje.",
+     "stuck": "Laat het kind de twee getallen van de som op het dak aanwijzen. Het derde getal van het dak hoort in het vakje. Daarna leest het de hele som hardop: klopt hij?"
     }
    }
   },
@@ -132,13 +151,30 @@
      "say": "“Dit zijn allemaal plussommen tot en met 20. Reken ze uit je hoofd uit en schrijf het antwoord op.”",
      "first": "Schrijf 13 + 5 op het bord: “Drie plus vijf is acht, dus dertien plus vijf is achttien.” Doe daarna samen de eerste som.",
      "stuck": "Laat het kind bij het grootste getal beginnen, ook als dat achteraan staat. Bij een som over de 10 vult het eerst aan tot 10."
+    },
+    "G1-217": {
+     "say": "“Dit zijn allemaal minsommen tot 20. Reken ze uit je hoofd uit en schrijf het antwoord op.”",
+     "first": "Schrijf 15 − 7 op het bord: “Eerst vijf eraf tot tien, dan nog twee: acht.” Schrijf ook 19 − 15: “Van vijftien naar negentien is vier.” Doe daarna samen de eerste som.",
+     "stuck": "Liggen de getallen dicht bij elkaar, laat het kind dan van het kleinste naar het grootste tellen. Gaat er weinig af, dan telt het terug. Bij een som over de 10 stopt het even bij 10."
+    },
+    "G1-561": {
+     "say": "“De sommen staan twee aan twee. Reken eerst de kleine som uit. Kijk dan naar de grote som eronder: wat is hetzelfde? Zo weet je het antwoord snel.”",
+     "first": "Schrijf 8 − 5 en daaronder 18 − 5 op het bord. “Acht min vijf is drie. Achttien min vijf is dertien: er staat alleen een tien voor.” Doe daarna samen het eerste vak.",
+     "stuck": "Laat het kind in de grote som het cijfer van de eenheden onderstrepen. Dat is de kleine som. Daarna komt de tien er weer bij."
     }
    }
   },
   "1:hundreds-chart": {
    "say": "“Dit zijn stukken van het honderdveld. Eén getal staat er al. Naar rechts wordt het 1 meer, naar links 1 minder. Naar beneden wordt het 10 meer, naar boven 10 minder.”",
    "first": "Schrijf 45 in een vakje op het bord en teken er vakjes omheen. Vraag: “Wat staat er rechts van? En eronder?” Vul samen het eerste stuk in.",
-   "stuck": "Laat het kind steeds maar één vakje opschuiven en hardop zeggen wat het doet: “Eén naar beneden, dus tien erbij.” Hangt er een honderdveld in het lokaal, dan mag het daarop kijken."
+   "stuck": "Laat het kind steeds maar één vakje opschuiven en hardop zeggen wat het doet: “Eén naar beneden, dus tien erbij.” Hangt er een honderdveld in het lokaal, dan mag het daarop kijken.",
+   "byType": {
+    "K-633": {
+     "say": "“Dit zijn de getallen van 1 tot en met 50, tien in elke rij. Sommige zijn verstopt. Zoek uit welk getal er weg is en schrijf het in het vak.”",
+     "first": "Lees samen de bovenste rij en stop bij het eerste lege vak. Vraag: “Wat komt er na …? Wat staat er boven en onder?” Schrijf samen het eerste getal op.",
+     "stuck": "Laat het kind de rij vanaf het begin lezen, of naar het vak erboven kijken: eronder komt er tien bij. Zo kan het elk getal op twee manieren nakijken."
+    }
+   }
   },
   "1:logic-picture-clues": {
    "say": "“Elk kind heeft één plaatje. Is het plaatje bij een naam doorgestreept? Dan heeft dat kind het niet. Is het omcirkeld? Dan heeft het kind het wel. Zoek uit wie wat heeft.”",
@@ -181,6 +217,11 @@
      "say": "“Zoek de weg naar het eind en neem onderweg alles mee wat je moet verzamelen. Je mag elk pad maar één keer nemen. Kruis onderaan een rondje aan voor elk ding dat je hebt.”",
      "first": "Lees de opdracht voor. Zoek samen het begin, het eind en de dingen die je verzamelt; onderaan staat hoeveel het er zijn. Laat iedereen eerst met de vinger proberen. Pas daarna tekenen ze de lijn.",
      "stuck": "Laat het kind bij het eindpunt beginnen en terugzoeken. Is er iets blijven liggen, dan had het bij een splitsing de andere kant op gemoeten."
+    },
+    "G1-425": {
+     "say": "“Bekijk eerst het hele doolhof. Op sommige wegen zit een gevaar. Onderaan zie je wat dat is. Zoek een veilige weg en teken dan pas je lijn.”",
+     "first": "Lees de opdracht voor en wijs samen aan waar je begint, waar je naartoe gaat en waar het gevaar zit. Laat iedereen eerst alleen met de vinger zoeken.",
+     "stuck": "Laat het kind een klein kruisje zetten bij elk gevaar op de weg. Die wegen zijn dicht. Daarna zoekt het vanaf het eindpunt terug."
     }
    }
   },
@@ -203,6 +244,11 @@
      "say": "“Reken de sommen uit je hoofd uit. Kijk eerst: is het plus of min? Komen er eenheden bij, of gaan er tientallen af?”",
      "first": "Schrijf 47 + 5 op het bord: “Eerst drie erbij tot vijftig, dan nog twee: tweeënvijftig.” Schrijf ook 47 − 20: “Alleen de tientallen veranderen.” Doe samen de eerste som.",
      "stuck": "Laat het kind een korte getallenlijn tekenen en erop springen: eerst naar het volgende tiental, dan de rest. Bij het aftrekken van tientallen springt het met 10 tegelijk."
+    },
+    "G1-559": {
+     "say": "“Bij deze sommen gaat er iets van de eenheden af. De tientallen blijven dus staan. Reken het uit je hoofd uit en schrijf het antwoord op.”",
+     "first": "Schrijf 68 − 5 op het bord. “Acht min vijf is drie. De zestig blijft: drieënzestig.” Doe daarna samen de eerste som.",
+     "stuck": "Laat het kind een streepje onder de eenheden zetten en eerst alleen dat sommetje maken: 8 − 5. Daarna zet het de tientallen er weer voor."
     }
    }
   },
@@ -242,6 +288,11 @@
      "say": "“Deze lijn loopt tot 30. Om de vijf streepjes staat er een getal. Tel vanaf het getal ervoor tot je bij de pijl bent en schrijf dat getal op.”",
      "first": "Lees samen de getallen op de eerste lijn: 0, 5, 10, tot en met 30. Zet je vinger op het getal voor de eerste pijl en tel samen door.",
      "stuck": "Laat het kind het getal vlak voor de pijl omcirkelen. Vanaf daar zegt het bij elk streepje één getal."
+    },
+    "G1-138": {
+     "say": "“Boven elke lijn staat een getal. Waar woont dat getal op de lijn? Er staan een paar groene stippen. Omcirkel de goede.”",
+     "first": "Teken een lijn van 0 tot 10 op het bord met alleen de even getallen erbij. Vraag: “Waar woont de 7?” Precies tussen de 6 en de 8. Doe daarna samen de eerste lijn.",
+     "stuck": "Laat het kind eerst het getal zoeken dat er vlak voor komt en daar een vinger zetten. Tel dan met kleine stapjes verder langs de streepjes."
     }
    }
   },
@@ -278,6 +329,11 @@
      "say": "“Lees het getal en zoek het woord dat erbij hoort. Pas op: sommige woorden lijken op elkaar. Kijk goed naar het eind van het woord.”",
      "first": "Schrijf veertien en veertig op het bord. “Hoor je het verschil? Veertien is tien en vier. Veertig is vier tientallen.” Doe samen het eerste vak.",
      "stuck": "Laat het kind het stukje -tien of -tig onderstrepen. Bij -tig staat er een 0 achter het getal."
+    },
+    "G1-225": {
+     "say": "“Links staan getallen, rechts staan de woorden. Lees elk getal hardop en zoek het woord. Trek dan een lijn.”",
+     "first": "Schrijf 47 op het bord. “Zevenenveertig: je hoort eerst de zeven en dan de veertig.” Lees daarna samen het eerste getal en zoek samen het woord.",
+     "stuck": "Laat het kind in het woord een streepje zetten voor ‘en’: zeven | en | veertig. Vooraan staan de eenheden, achteraan het tiental."
     }
    }
   },
@@ -289,7 +345,14 @@
   "1:one-ten-more-less": {
    "say": "“In het midden staat een getal. Links schrijf je het getal dat 1 minder is, rechts het getal dat 1 meer is.”",
    "first": "Schrijf 20 op het bord en laat links en rechts ruimte. “Eén minder is negentien, één meer is eenentwintig.” Doe samen de eerste rij en zeg de drie getallen achter elkaar.",
-   "stuck": "Laat het kind tellen vanaf een paar getallen ervoor. Staat er een 0 of een 9 achteraan, dan verandert ook het tiental: zeg de getallen samen hardop."
+   "stuck": "Laat het kind tellen vanaf een paar getallen ervoor. Staat er een 0 of een 9 achteraan, dan verandert ook het tiental: zeg de getallen samen hardop.",
+   "byType": {
+    "G1-132": {
+     "say": "“In het midden staat een getal. Links schrijf je het getal dat 10 minder is, rechts het getal dat 10 meer is.”",
+     "first": "Schrijf 34 op het bord en laat links en rechts ruimte. “Tien minder is vierentwintig, tien meer is vierenveertig. De vier blijft staan.” Doe daarna samen de eerste rij.",
+     "stuck": "Laat het kind een streepje zetten onder het cijfer van de tientallen. Alleen dat cijfer verandert: één tiental eraf of één tiental erbij."
+    }
+   }
   },
   "1:open-number-line": {
    "say": "“Op deze lijn staan nog geen getallen. Je maakt hem zelf. Zet het eerste getal neer en maak sprongen: eerst de tientallen, dan de eenheden. Waar kom je uit?”",
@@ -331,7 +394,29 @@
   "1:skip-counting": {
    "say": "“We tellen met sprongen van 10. Kijk naar de getallen die er al staan en schrijf de getallen op die ontbreken.”",
    "first": "Tel samen van 0 tot 100 met tientallen en klap bij elk getal. Doe daarna samen de eerste rij.",
-   "stuck": "Laat het kind steeds vooraan in de rij beginnen en het rijtje zachtjes opzeggen. Kijk samen naar de cijfers: alleen het eerste cijfer verandert."
+   "stuck": "Laat het kind steeds vooraan in de rij beginnen en het rijtje zachtjes opzeggen. Kijk samen naar de cijfers: alleen het eerste cijfer verandert.",
+   "byType": {
+    "G1-278": {
+     "say": "“Op deze lijn is elk streepje vijf verder. Tel met sprongen van vijf tot je bij de pijl bent en schrijf het getal in het vakje.”",
+     "first": "Tel samen met sprongen van vijf tot 50. Teken een lijn op het bord met 0, 25 en 50. Zet een pijl bij het derde streepje: “Vijf, tien, vijftien.” Doe daarna samen de eerste lijn.",
+     "stuck": "Laat het kind bij elk streepje het getal klein erbij schrijven. Bij een pijl na de 25 hoeft het niet bij 0 te beginnen: 25, 30, 35."
+    },
+    "G1-124": {
+     "say": "“We tellen met sprongen van 5. Kijk naar de getallen die er al staan en schrijf de getallen op die ontbreken.”",
+     "first": "Tel samen van 0 tot 100 met sprongen van vijf en klap bij elk getal. Doe daarna samen de eerste rij.",
+     "stuck": "Kijk samen naar het laatste cijfer: dat is om de beurt 5 en 0. Staat er een gat vooraan in de rij, laat het kind dan vijf teruggaan."
+    },
+    "G1-285": {
+     "say": "“Begin bij de oranje stip, bij de 2. Tel met sprongen van twee, dus 2, 4, 6, en trek steeds een lijn naar de volgende stip, tot de 20.”",
+     "first": "Tel samen met sprongen van twee tot en met 20. Zoek samen de oranje stip en daarna de 4, en trek de eerste lijn in de lucht.",
+     "stuck": "Onder aan het blad staan de getallen op volgorde. Het kind streept elk getal door dat het heeft gehad en zoekt dan het volgende."
+    },
+    "G1-280": {
+     "say": "“Op deze lijn is elk streepje tien verder. Tel met sprongen van tien tot je bij de pijl bent en schrijf dat getal op.”",
+     "first": "Tel samen met tientallen tot 100. Teken een lijn op het bord met 0, 50 en 100 en zet een pijl bij het derde streepje: “Tien, twintig, dertig.” Doe daarna samen de eerste lijn.",
+     "stuck": "Bij een pijl na de 50 hoeft het kind niet bij 0 te beginnen: 50, 60, 70. Het mag de getallen klein onder de streepjes schrijven."
+    }
+   }
   },
   "1:sort-three-groups": {
    "say": "“Bij elke bak staat een plaatje. Trek van elk plaatje bovenaan een lijn naar de bak waar het in hoort.”",
@@ -357,6 +442,11 @@
      "say": "“Je ziet steeds één tienstaaf en een paar losse blokjes. Tel de losse blokjes en schrijf dat op. Schrijf dan het hele getal.”",
      "first": "Teken een streep en drie stippen op het bord. “Tien … elf, twaalf, dertien. Eén tiental en drie eenheden is dertien.” Doe samen de eerste opgave.",
      "stuck": "De staaf is altijd tien; die hoeft het kind niet te tellen. Het telt door vanaf tien met de losse blokjes."
+    },
+    "G1-121": {
+     "say": "“Links staat een getal. Rechts zie je drie vakken met staven en losse blokjes. In welk vak liggen er precies zoveel? Omcirkel dat vak.”",
+     "first": "Schrijf 34 op het bord. Vraag: “Hoeveel tientallen? Hoeveel losse?” Drie staven en vier blokjes. Doe samen de eerste opgave en tel in elk vak eerst de staven en dan de losse blokjes.",
+     "stuck": "Laat het kind onder elk vak schrijven hoeveel staven en hoeveel losse blokjes het telt. Let op vakken waar het net andersom is: 22 is niet hetzelfde als 2 staven en 4 blokjes."
     }
    }
   },
@@ -397,7 +487,19 @@
   "1:word-problems": {
    "say": "“Lees het verhaaltje en kijk naar de plaatjes. Komt er iets bij of gaat er iets weg? Reken het uit en schrijf het antwoord op.”",
    "first": "Lees het eerste verhaaltje twee keer voor. Vraag: “Wat gebeurt er? Wordt het meer of minder?” Zeg samen de som en schrijf hem op het bord.",
-   "stuck": "Lees het verhaaltje nog eens voor en laat het kind het naspelen met blokjes of tekenen in het vak met de stippen."
+   "stuck": "Lees het verhaaltje nog eens voor en laat het kind het naspelen met blokjes of tekenen in het vak met de stippen.",
+   "byType": {
+    "G1-567": {
+     "say": "“In elk verhaaltje weet je hoeveel het er samen zijn en hoeveel één stuk is. Zet die getallen in de strook en een vraagteken bij wat je niet weet. Maak dan de som.”",
+     "first": "Lees het eerste verhaaltje twee keer voor. Teken de strook op het bord: boven komt hoeveel het er samen zijn, onder de twee stukken. Vul samen de getallen en het vraagteken in en maak dan de som.",
+     "stuck": "Vraag: “Welk getal is alles samen?” Dat komt boven. Laat het kind met blokjes alles neerleggen en het stuk dat het weet wegschuiven. Wat er dan ligt, is het antwoord."
+    },
+    "G1-568": {
+     "say": "“In elk verhaaltje weet je het begin en het eind, maar niet wat er in het midden gebeurde. Zet de getallen in de strook en een vraagteken bij wat je niet weet. Maak dan de som.”",
+     "first": "Lees het eerste verhaaltje twee keer voor. Vraag: “Hoeveel waren het er eerst? Hoeveel nu?” Teken de strook op het bord: boven komt het grootste getal, onder de twee stukken. Vul samen in.",
+     "stuck": "Laat het kind met een rekenrek of op papier van het ene getal naar het andere tellen. Hoeveel stappen zijn het? Dat is het antwoord."
+    }
+   }
   },
   "1:write-the-equation": {
    "say": "“Kijk naar de plaatjes. De doorgestreepte zijn weg. Schrijf eerst hoeveel het er waren, dan hoeveel er weg zijn en dan hoeveel er over zijn.”",
@@ -594,12 +696,31 @@
   "2:logic-grid": {
    "say": "“Zoek uit wie wat heeft. Staat er ‘is van’, zet dan een vinkje. Staat er ‘niet’, zet dan een kruisje. Staat er ‘of’, dan streep je het derde plaatje door. Kijk daarna wat er overblijft.”",
    "first": "Lees samen de eerste aanwijzing en zet in het rooster wat je weet. Vraag: “Als hij dit heeft, wat kunnen de anderen dan niet hebben?” Zet samen die kruisjes.",
-   "stuck": "Zeg: “In elke rij en in elke kolom komt één vinkje.” Staan er in een rij twee kruisjes, dan komt het vinkje in het vakje dat over is. Daarna leest het kind de aanwijzingen nog eens."
+   "stuck": "Zeg: “In elke rij en in elke kolom komt één vinkje.” Staan er in een rij twee kruisjes, dan komt het vinkje in het vakje dat over is. Daarna leest het kind de aanwijzingen nog eens.",
+   "byType": {
+    "G2-319": {
+     "say": "“Alle aanwijzingen vertellen wat iemand NIET heeft. Zet daar een kruisje. Is er in een rij nog maar één vakje over? Dan komt daar het vinkje. Omcirkel dan bij elk kind het goede plaatje.”",
+     "first": "Lees samen de eerste aanwijzing en zet het kruisje in het rooster. Vraag: “Weten we nu al iets zeker?” Zo niet, lees dan de volgende aanwijzing.",
+     "stuck": "Zeg: “In elke rij en in elke kolom komt één vinkje.” Staan er in een rij twee kruisjes, dan komt het vinkje in het vakje dat over is."
+    },
+    "G2-345": {
+     "say": "“Dit logigram is al opgelost. Lees elke zin en kijk in het rooster. Klopt de zin? Omcirkel het vinkje. Klopt hij niet? Omcirkel het kruisje.”",
+     "first": "Lees samen de eerste zin. Zoek in het rooster de rij van dat kind en ga met je vinger naar het plaatje. Staat daar een vinkje of een kruisje? Vraag: “Is de zin dan waar?”",
+     "stuck": "Pas op bij het woordje ‘niet’: staat er in het rooster een kruisje, dan is een zin met ‘niet’ juist waar. Laat het kind eerst zeggen wat het in het rooster ziet."
+    }
+   }
   },
   "2:mass-grams": {
    "say": "“Op dit blad staan maatbekers en weegschalen. Bij een maatbeker kijk je hoe hoog het water staat, in milliliter. Bij een weegschaal in evenwicht tel je de gewichten op, in gram.”",
    "first": "Lees samen de eerste maatbeker: waar komt het water? Tussen twee getallen telt één streepje 100. Lees daarna samen een weegschaal: hoeveel gram staat er samen op de schaal met de gewichten?",
-   "stuck": "Laat het kind een liniaal langs de waterlijn leggen, tot aan de getallen. Bij de weegschaal schrijft het de gewichten als plussom op."
+   "stuck": "Laat het kind een liniaal langs de waterlijn leggen, tot aan de getallen. Bij de weegschaal schrijft het de gewichten als plussom op.",
+   "byType": {
+    "G2-261": {
+     "say": "“Elke weegschaal is in evenwicht. Het ding weegt dus evenveel als alle gewichten samen. Tel de gewichten op en schrijf op hoeveel gram het is.”",
+     "first": "Lees samen de gewichten op de eerste weegschaal hardop. Schrijf de plussom op het bord, bijvoorbeeld 200 + 200 + 50, en reken hem samen uit.",
+     "stuck": "Laat het kind met het zwaarste gewicht beginnen en de andere er één voor één bij doen. Twee keer 50 is samen 100."
+    }
+   }
   },
   "2:number-line-not-from-zero": {
    "say": "“Deze getallenlijn begint niet bij 0 maar bij 40. Elk streepje is één verder. Zoek het getal voor de pijl, tel door en schrijf het getal in het vakje.”",
@@ -672,7 +793,19 @@
   "2:skip-count-5-10-100": {
    "say": "“Begin bij de oranje stip, bij de 5. Tel met sprongen van 5 en trek steeds een lijn naar de volgende stip, tot de 50. Dan is de tekening af.”",
    "first": "Tel samen met sprongen van 5 tot en met 50. Zoek samen de oranje stip en de 10, en trek de eerste lijn in de lucht.",
-   "stuck": "Onder aan het blad staan de getallen op volgorde. Het kind streept elk getal door dat het heeft gehad."
+   "stuck": "Onder aan het blad staan de getallen op volgorde. Het kind streept elk getal door dat het heeft gehad.",
+   "byType": {
+    "G2-314": {
+     "say": "“Begin bij de oranje stip, bij de 10. Tel met sprongen van 10 en trek steeds een lijn naar de volgende stip, tot de 100. Dan is de tekening af.”",
+     "first": "Tel samen met sprongen van 10 tot en met 100. Zoek samen de oranje stip en de 20, en trek de eerste lijn in de lucht.",
+     "stuck": "Onder aan het blad staan de getallen op volgorde. Het kind streept elk getal door dat het heeft gehad."
+    },
+    "G2-392": {
+     "say": "“Zoek de weg naar de overkant. Je mag alleen over de getallen die je krijgt als je met sprongen van 5 telt: 5, 10, 15, tot je bij 100 bent.”",
+     "first": "Tel samen met sprongen van 5 tot 100. Zoek samen de start en het getal 5. Vraag: “Waar staat de 10?” Volg de weg eerst met de vinger.",
+     "stuck": "Laat het kind elk getal dat het heeft gehad een kleurtje geven. Het volgende getal ligt er altijd naast. Schrijf zo nodig 5, 10, 15 … 100 op het bord."
+    }
+   }
   },
   "2:solids-in-real-life": {
    "say": "“Zoek eerst bij elke figuur het ding met dezelfde vorm en trek een lijn. Beneden kleur je elke figuur in de kleur van de code. Zeg ook hoe hij heet.”",
@@ -703,6 +836,11 @@
      "say": "“Je ziet steeds één helft van een plaatje. De stippellijn is de spiegel. Maak de andere helft: elk hokje komt aan de andere kant even ver van de lijn.”",
      "first": "Lees samen de namen onder de plaatjes. Neem de eerste rij van het eerste plaatje, tel vanaf de spiegellijn en kleur samen de hokjes aan de andere kant.",
      "stuck": "Laat het kind de rijen eronder afdekken. Het telt de hokjes vanaf de lijn, zet stipjes aan de andere kant en kleurt daarna."
+    },
+    "G2-267": {
+     "say": "“Van elk plaatje zie je de helft. De stippellijn is de spiegel. Kleur aan de andere kant dezelfde hokjes: elk hokje even ver van de lijn.”",
+     "first": "Lees samen de namen onder de plaatjes. Neem de bovenste rij van de paddenstoel, tel vanaf de spiegellijn en kleur samen evenveel hokjes aan de andere kant.",
+     "stuck": "Laat het kind rij voor rij werken en altijd bij de spiegellijn beginnen met tellen. Eerst een stipje in elk hokje, dan pas kleuren."
     }
    }
   },
@@ -763,7 +901,14 @@
   "3:commutative": {
    "say": "“Links en rechts zie je dezelfde plaatjes, maar gedraaid. De rijen zijn kolommen geworden. Reken allebei de keersommen uit. Wat valt je op?”",
    "first": "Teken 2 rijen van 3 stippen op een blad en draai het blad een kwartslag: “Nu zijn het 3 rijen van 2. Is het aantal veranderd?” Doe daarna samen de eerste opgave.",
-   "stuck": "Laat het kind bij elk rooster de rijen omcirkelen. Kent het een van de twee sommen, dan weet het de andere ook."
+   "stuck": "Laat het kind bij elk rooster de rijen omcirkelen. Kent het een van de twee sommen, dan weet het de andere ook.",
+   "byType": {
+    "G3-410": {
+     "say": "“Elke regel laat een truc zien. Bij keer 9 doe je eerst keer 10 en haal je er één groepje af. Bij keer 8 doe je eerst keer 4 en neem je dat dubbel. Vul de vakjes één voor één in.”",
+     "first": "Schrijf 6 × 9 op het bord: “Zes keer tien is zestig. Zes eraf: vierenvijftig.” Schrijf ook 5 × 8: “Vijf keer vier is twintig. Het dubbele is veertig.” Doe daarna samen de eerste regel.",
+     "stuck": "Vraag eerst: “Is dit een som met keer 9 of met keer 8?” Dan weet het kind welke truc het is. Laat het de tussenstap hardop zeggen voordat het verder rekent."
+    }
+   }
   },
   "3:compare-4-digit": {
    "say": "“Vergelijk steeds twee getallen. Begin bij de duizendtallen. Zijn die gelijk, dan kijk je naar de honderdtallen, en zo verder. De open kant van het teken wijst naar het grootste getal.”",
@@ -813,12 +958,26 @@
   "3:line-plot-halves": {
    "say": "“Dit is een grafiek van kruisjes. Onder de lijn staan ook halven, zoals 2½. Tel boven elk getal hoeveel kruisjes er staan en schrijf dat op.”",
    "first": "Lees samen de getallen onder de lijn: een, anderhalf, twee, tweeënhalf. Zoek samen het eerste getal dat gevraagd wordt en tel de kruisjes erboven.",
-   "stuck": "Laat het kind een vinger bij het getal onder de lijn zetten en recht omhoog tellen. De getallen onderaan staan in een andere volgorde dan op de lijn."
+   "stuck": "Laat het kind een vinger bij het getal onder de lijn zetten en recht omhoog tellen. De getallen onderaan staan in een andere volgorde dan op de lijn.",
+   "byType": {
+    "G3-493": {
+     "say": "“Lees bij elk potlood op de liniaal af hoe lang het is. Komt de punt tussen twee getallen? Dan is het een halve centimeter erbij, zoals 4,5. Zet daarna voor elk potlood een kruisje boven de lijn en beantwoord de vragen.”",
+     "first": "Lees samen het eerste potlood af: het begint bij 0, waar komt de punt? Schrijf de lengte op en zet samen het kruisje boven dat getal in de grafiek.",
+     "stuck": "Laat het kind een vinger bij de punt van het potlood zetten en recht omlaag kijken. Telt het acht kruisjes in de grafiek, dan zijn alle potloden erbij."
+    }
+   }
   },
   "3:logic-grids": {
    "say": "“Vier kinderen, vier plaatjes. Elk kind heeft er één. Lees de aanwijzingen en zet een kruisje bij wat niet kan. Is er in een rij nog maar één vakje over? Dan komt daar het vinkje.”",
    "first": "Lees samen de eerste twee aanwijzingen en zet de kruisjes in het rooster. Vraag: “Weten we al iets zeker?” Vertel dat een vinkje ook kruisjes oplevert: niemand anders heeft dat plaatje.",
-   "stuck": "Laat het kind elke aanwijzing afvinken als die in het rooster staat. Bij een vinkje zet het kruisjes in de rest van die rij en die kolom. Daarna zoekt het een rij of kolom met drie kruisjes."
+   "stuck": "Laat het kind elke aanwijzing afvinken als die in het rooster staat. Bij een vinkje zet het kruisjes in de rest van die rij en die kolom. Daarna zoekt het een rij of kolom met drie kruisjes.",
+   "byType": {
+    "G3-379": {
+     "say": "“Drie kinderen. Elk kind heeft twee plaatjes: één van de ene soort en één van de andere. Lees de aanwijzingen en zet kruisjes en vinkjes in alle drie de stukken van het rooster.”",
+     "first": "Wijs samen de drie stukken van het rooster aan. Het stuk onderaan laat zien welke twee plaatjes bij elkaar horen. Lees de aanwijzingen en begin met die waar het vinkje al zeker is.",
+     "stuck": "Weet het kind dat twee plaatjes bij elkaar horen en van wie het ene is? Dan is het andere van hetzelfde kind. Na elk vinkje komen er kruisjes in de rest van de rij en de kolom."
+    }
+   }
   },
   "3:muldiv-word-problems": {
    "say": "“Lees het verhaaltje en kijk naar het plaatje. Zijn er gelijke groepen bij elkaar gezet? Dan is het een keersom. Wordt er eerlijk verdeeld? Dan is het een deelsom.”",
@@ -913,6 +1072,46 @@
      "say": "“Dit is de tafel van 5. Reken elke keersom uit je hoofd uit en schrijf het antwoord op.”",
      "first": "Zeg samen de tafel van 5 op en laat bij elke som een vinger opsteken. Vraag: “Op welke cijfers eindigen de antwoorden?” Doe samen de eerste som.",
      "stuck": "Het kind telt met sprongen van 5 en houdt op de vingers bij hoeveel sprongen het zijn. Weet het 10 × 5, dan is 5 × 5 de helft en 9 × 5 er 5 minder dan 10 × 5."
+    },
+    "G3-366": {
+     "say": "“Dit is de tafel van 10. Reken elke keersom uit je hoofd uit. Schrijf het antwoord in het vakje.”",
+     "first": "Zeg samen de tafel van 10 op. Vraag: “Wat gebeurt er met het getal als je het keer 10 doet?” Alle eenheden worden tientallen: 7 wordt 70. Doe samen de eerste som.",
+     "stuck": "Het kind zegt hoeveel tientallen het zijn: 6 × 10 is zes tientallen, dus zestig. Tellen met sprongen van 10 mag ook."
+    },
+    "G3-367": {
+     "say": "“Dit is de tafel van 3. Reken elke keersom uit je hoofd uit. Schrijf het antwoord in het vakje.”",
+     "first": "Zeg samen de tafel van 3 op en laat bij elke som een vinger opsteken. Schrijf 6 × 3 op het bord: “Vijf keer drie is vijftien, en nog één keer drie is achttien.” Doe samen de eerste som.",
+     "stuck": "Laat het kind beginnen bij een som die het kent: 2 × 3, 5 × 3 of 10 × 3. Van daar doet het er drie bij of drie af."
+    },
+    "G3-368": {
+     "say": "“Dit is de tafel van 4. Reken elke keersom uit je hoofd uit. Schrijf het antwoord in het vakje.”",
+     "first": "Zeg samen de tafel van 4 op. Schrijf 6 × 4 op het bord: “Zes keer twee is twaalf, en het dubbele is vierentwintig.” Doe samen de eerste som.",
+     "stuck": "Keer 4 is twee keer verdubbelen: 7 × 2 is veertien, en nog een keer het dubbele is achtentwintig. Of het kind begint bij 5 × 4 = 20."
+    },
+    "G3-402": {
+     "say": "“Dit is de tafel van 6. Reken elke keersom uit je hoofd uit. Schrijf het antwoord in het vakje.”",
+     "first": "Zeg samen de tafel van 6 op. Schrijf 7 × 6 op het bord: “Zeven keer vijf is vijfendertig, en nog zeven erbij is tweeënveertig.” Doe samen de eerste som.",
+     "stuck": "Keer 6 is keer 5 en dan nog één groepje erbij: 8 × 5 is veertig, en nog acht is achtenveertig. Weet het de som andersom, dan draait het hem om."
+    },
+    "G3-403": {
+     "say": "“Dit is de tafel van 7. Reken elke keersom uit je hoofd uit. Schrijf het antwoord in het vakje.”",
+     "first": "Zeg samen de tafel van 7 op. Schrijf 6 × 7 op het bord: “Vijf keer zeven is vijfendertig, en nog zeven erbij is tweeënveertig.” Doe samen de eerste som.",
+     "stuck": "Laat het kind de som omdraaien als het die kent: 7 × 3 is 3 × 7. Bij de andere begint het bij 5 × 7 = 35 en doet het er zevens bij."
+    },
+    "G3-404": {
+     "say": "“Dit is de tafel van 8. Reken elke keersom uit je hoofd uit. Schrijf het antwoord in het vakje.”",
+     "first": "Zeg samen de tafel van 8 op. Schrijf 6 × 8 op het bord: “Zes keer vier is vierentwintig, en het dubbele is achtenveertig.” Doe samen de eerste som.",
+     "stuck": "Keer 8 is het dubbele van keer 4: 7 × 4 is achtentwintig, dus 7 × 8 is zesenvijftig. Of het kind begint bij 5 × 8 = 40 en doet het er achten bij."
+    },
+    "G3-405": {
+     "say": "“Dit is de tafel van 9. Reken elke keersom uit je hoofd uit. Schrijf het antwoord in het vakje.”",
+     "first": "Zeg samen de tafel van 9 op. Schrijf 6 × 9 op het bord: “Zes keer tien is zestig, en zes eraf is vierenvijftig.” Doe samen de eerste som.",
+     "stuck": "Eerst keer 10, dan één groepje eraf: 8 × 10 is tachtig, min acht is tweeënzeventig. Zo kan het elke som uit deze tafel uitrekenen."
+    },
+    "G3-491": {
+     "say": "“Reken eerst de kleine keersom uit. Denk daarna in tientallen: hoeveel tientallen zijn het? Schrijf dan het antwoord op.”",
+     "first": "Schrijf op het bord 4 × 3 = 12. “Vier keer drie tientallen is twaalf tientallen. Vier keer dertig is honderdtwintig.” Vul samen het eerste vak in.",
+     "stuck": "Laat het kind drie stappen hardop zeggen: de kleine som, hoeveel tientallen, het hele getal. Twaalf tientallen schrijf je als 120."
     }
    }
   },
@@ -929,7 +1128,14 @@
   "3:two-step-word-problems": {
    "say": "“Bij deze verhaaltjes heb je twee sommen nodig. De eerste som is a, de tweede is b. Het antwoord van a gebruik je bij b. Lees het verhaaltje eerst helemaal.”",
    "first": "Lees het eerste verhaaltje voor en vraag: “Wat gebeurt er eerst? En wat daarna?” Reken samen a uit, schrijf het antwoord ook in het lege vakje van b en reken verder.",
-   "stuck": "Laat het kind het verhaaltje in twee stukken lezen en bij elk stuk alleen die ene som doen. In het vak met de stippen mag het onder elkaar rekenen."
+   "stuck": "Laat het kind het verhaaltje in twee stukken lezen en bij elk stuk alleen die ene som doen. In het vak met de stippen mag het onder elkaar rekenen.",
+   "byType": {
+    "G3-486": {
+     "say": "“Bij deze verhaaltjes heb je twee sommen nodig. De eerste som is a, de tweede is b. Het antwoord van a gebruik je bij b. Eén van de twee is een keersom of een deelsom.”",
+     "first": "Lees het eerste verhaaltje voor en vraag: “Wat gebeurt er eerst? En wat daarna?” Reken samen a uit, schrijf het antwoord ook in het lege vakje van b en reken verder.",
+     "stuck": "Laat het kind het verhaaltje in twee stukken lezen en bij elk stuk alleen die ene som doen. Tekenen mag: groepjes maken, of verdelen over bakjes."
+    }
+   }
   },
   "K:before-after-back": {
    "say": "“Elk getal heeft twee buren: eentje ervoor en eentje erna. In het midden staat een getal. Zoek de buren en schrijf ze op.”",
@@ -940,6 +1146,16 @@
      "say": "“Vandaag tellen we terug. Begin bij de oranje stip, bij de 10. Welk getal komt er als je terugtelt? Trek een lijn naar die stip en ga zo door tot de 1.”",
      "first": "Tel samen terug van 10 tot 1 en doe bij elk getal één vinger omlaag. Wijs de oranje stip aan, zoek samen de volgende stip en trek de eerste lijn.",
      "stuck": "Onder aan het blad staan de getallen op volgorde. Het kind streept elk getal door dat het heeft gehad. Een ander kind mag de getallen hardop noemen."
+    },
+    "K-022": {
+     "say": "“Er staan twee getallen en ertussen is een leeg vakje. Welk getal zit ertussen? Schrijf het op.”",
+     "first": "Schrijf 4, een leeg vakje en 6 op het bord. Tel samen: “Vier, vijf, zes. Tussen vier en zes zit vijf.” Doe daarna samen de eerste rij.",
+     "stuck": "Laat het kind het eerste getal zeggen en dan één verder tellen. Klopt het? Dan is het volgende getal het getal rechts."
+    },
+    "K-023": {
+     "say": "“We tellen terug van 10. In elke rij zijn een paar getallen weg. Tel terug en schrijf op wat er ontbreekt.”",
+     "first": "Tel samen terug van 10 naar 1 en doe bij elk getal één vinger omlaag. Lees daarna samen de eerste rij en stop bij het eerste lege vakje: “Welk getal komt nu?”",
+     "stuck": "Laat het kind elke keer vooraan in de rij beginnen en met de vinger meelezen. Zet anders de getallen 1 tot en met 10 op het bord; het kind leest ze van achter naar voren."
     }
    }
   },
@@ -977,6 +1193,16 @@
      "say": "“In elk vak staan twee getallen. Welk getal is het grootst? Kleur dat getal. Het andere blijft wit.”",
      "first": "Schrijf 3 en 5 op het bord. Zet drie stippen onder de 3 en vijf stippen onder de 5. Vraag: “Waar zijn er meer?” Omcirkel de 5. Doe daarna samen het eerste vak.",
      "stuck": "Laat het kind vanaf 1 tellen: het getal dat het als laatste zegt, is het grootst. Laat het anders de twee getallen met blokjes leggen, in twee rijen onder elkaar."
+    },
+    "K-641": {
+     "say": "“In elk vak staan twee rijen. Maak paren: trek een lijn van elk plaatje boven naar een plaatje onder. Blijft er iets over? Die rij heeft er meer: omcirkel hem. Blijft er niets over? Kleur dan de ster.”",
+     "first": "Teken op het bord boven drie stippen en onder vier stippen. Trek samen de lijnen: “Onder blijft er één over. Onder zijn er meer.” Maak daarna samen de paren in het eerste vak.",
+     "stuck": "Laat het kind links beginnen en elk plaatje maar één lijn geven. Zijn alle lijnen getrokken, vraag dan: “Wie heeft er geen maatje?”"
+    },
+    "K-010": {
+     "say": "“In elke rij staan drie groepjes. Twee ervan hebben er evenveel. Zoek die twee en omcirkel ze allebei.”",
+     "first": "Steek aan je ene hand drie vingers op en aan je andere hand ook drie: “Evenveel.” Tel daarna samen de drie groepjes in de eerste rij en zoek de twee die gelijk zijn.",
+     "stuck": "Laat het kind bij elk groepje zoveel streepjes zetten als er plaatjes zijn. Hoe groot de plaatjes zijn, maakt niet uit. Welke twee zijn hetzelfde?"
     }
    }
   },
@@ -994,6 +1220,16 @@
      "say": "“In elke rij staat steeds dezelfde vorm, maar niet even groot. Omcirkel de GROOTSTE vorm.”",
      "first": "Teken drie vierkanten op het bord, allemaal anders van grootte. Vraag: “Welk vierkant is het grootst? En welk het kleinst?” Omcirkel het grootste. Doe samen de eerste rij.",
      "stuck": "Laat het kind steeds twee vormen vergelijken. De grootste houdt het vast met een vinger en vergelijkt het met de volgende."
+    },
+    "K-037": {
+     "say": "“In elke rij staat steeds dezelfde vorm. De ene is kort, de andere is lang. Omcirkel in elke rij de LANGSTE.”",
+     "first": "Leg drie potloden naast elkaar, met de onderkanten gelijk. Vraag: “Welk potlood is het langst?” Kijk daarna samen naar de eerste rij en omcirkel de langste.",
+     "stuck": "Laat het kind steeds twee vormen vergelijken en de rest afdekken. Een strookje papier helpt: leg het langs de vorm en zet er een streepje op."
+    },
+    "K-040": {
+     "say": "“Op dit blad staan grote en kleine plaatjes door elkaar. Omcirkel alle GROTE. De kleine laat je staan.”",
+     "first": "Zoek samen een groot en een klein plaatje en leg er een vinger op. Omcirkel samen het eerste grote plaatje. Vraag: “Zijn er nog meer?”",
+     "stuck": "Laat het kind het blad rij voor rij langsgaan en bij elk plaatje zeggen: “groot” of “klein”. Bij groot zet het meteen de cirkel."
     }
    }
   },
@@ -1016,6 +1252,16 @@
      "say": "“Tel de plaatjes in elk vak en wijs ze aan. Het laatste getal dat je zegt, zo veel zijn het er. Schrijf dat getal in het vakje.”",
      "first": "Tel samen de plaatjes in het eerste vak en sla er geen over. Vraag: “Hoeveel zijn het er?” Schrijf het getal op het bord; daarna schrijft iedereen het zelf in het vakje.",
      "stuck": "De plaatjes staan door elkaar. Laat het kind elk geteld plaatje aftekenen. Weet het niet meer hoe je het cijfer schrijft, dan kijkt het op de getallenrij op het bord."
+    },
+    "K-007": {
+     "say": "“Tel de plaatjes in elk vak en wijs ze aan. Het laatste getal dat je zegt: zoveel zijn het er. Zoek dat getal rechts en trek een lijn.”",
+     "first": "Tel samen de plaatjes in het eerste vak. Vraag: “Hoeveel zijn het er?” Zoek samen dat getal rechts en trek de lijn van stip naar stip.",
+     "stuck": "Laat het kind elk geteld plaatje met een klein streepje aftekenen en het aantal op de vingers laten zien. Zoek dan samen rechts het getal; tel op de getallenrij op het bord mee als het nodig is."
+    },
+    "K-004": {
+     "say": "“Elk vak met plaatjes heeft tien hokjes. Tel de plaatjes. Het laatste getal dat je zegt: zoveel zijn het er. Schrijf dat getal op.”",
+     "first": "Tel samen de plaatjes in het eerste raam, eerst de bovenste rij en dan de onderste. Schrijf het getal op het bord; daarna schrijft iedereen het zelf.",
+     "stuck": "Een volle bovenste rij is altijd vijf. Laat het kind dat een keer natellen en daarna vanaf vijf verder tellen met de onderste rij."
     }
    }
   },
@@ -1027,7 +1273,14 @@
   "K:count-out-n": {
    "say": "“Voor elke rij staat een getal. Kleur precies zoveel plaatjes, niet meer en niet minder. De rest blijft wit.”",
    "first": "Wijs het getal voor de eerste rij aan en lees het samen. Tel hardop terwijl je steeds een plaatje aanwijst, en stop op tijd: “Zoveel kleur je er.” Laat iedereen dat doen.",
-   "stuck": "Laat het kind eerst een stipje zetten op de plaatjes die het gaat kleuren. Tel de stipjes samen na. Klopt het? Dan pas kleuren."
+   "stuck": "Laat het kind eerst een stipje zetten op de plaatjes die het gaat kleuren. Tel de stipjes samen na. Klopt het? Dan pas kleuren.",
+   "byType": {
+    "K-005": {
+     "say": "“Boven elk raam staat een getal. Teken zoveel stippen in de hokjes, in elk hokje één. Niet meer en niet minder.”",
+     "first": "Teken een raam met tien hokjes op het bord en schrijf er 6 boven. Teken samen de stippen en tel mee: eerst de bovenste rij, dan de onderste. Doe daarna samen het eerste raam.",
+     "stuck": "Laat het kind bij elke stip hardop tellen en stoppen bij het getal. Is het niet zeker, dan legt het eerst zoveel blokjes in de hokjes."
+    }
+   }
   },
   "K:count-sides": {
    "say": "“Een zijde is een rechte rand van een vorm. Ga met je vinger langs de rand en tel de zijden. Schrijf het getal in het vakje.”",
@@ -1050,6 +1303,16 @@
      "say": "“Een deel van de tekening staat er al. Begin bij de oranje stip en verbind de stippen op volgorde, van 1 tot en met 10. Zo komt de tekening af.”",
      "first": "Tel samen tot 10. Zoek samen de oranje stip en daarna de 2, en laat iedereen de eerste lijn trekken. Vraag: “Wat denk je dat het wordt?”",
      "stuck": "Onder aan het blad staan de getallen op volgorde. Het kind streept elk getal door dat het heeft gehad en zoekt dan het volgende."
+    },
+    "K-295": {
+     "say": "“Dit keer beginnen we niet bij 1 maar bij 11. Begin bij de oranje stip en trek een lijn naar de 12, dan naar de 13, tot de 20.”",
+     "first": "Tel samen van 11 tot en met 20. Zoek samen de oranje stip met 11 en daarna de 12. Trek de eerste lijn met je vinger in de lucht.",
+     "stuck": "Onder aan het blad staan de getallen op volgorde. Het kind streept elk getal door dat het heeft gehad en ziet dan welk getal nu komt."
+    },
+    "K-296": {
+     "say": "“We beginnen niet bij 1 maar bij 11. Zoek de oranje stip en trek een lijn naar de 12, dan naar de 13, en zo door tot de 30.”",
+     "first": "Tel samen van 11 tot en met 30. Zoek samen de oranje stip en daarna de 12. Let op de stap van 19 naar 20 en van 29 naar 30.",
+     "stuck": "Onder aan het blad staan de getallen op volgorde. Het kind streept elk getal door dat het heeft gehad en ziet dan welk getal nu komt."
     }
    }
   },
@@ -1111,6 +1374,16 @@
      "say": "“Zoek de weg naar het eindpunt. Teken eerst je lijn. Klopt hij? Dan kleur je de hele weg, en daarna de rest van de tekening.”",
      "first": "Lees de opdracht voor en zoek samen het begin en het eind. Laat iedereen de weg eerst met een vinger volgen. Spreek af: pas kleuren als de lijn er helemaal is.",
      "stuck": "Laat het kind bij het eindpunt beginnen en terugzoeken. Doodlopende wegen sluit het af met een klein kruisje, dan blijft de goede over."
+    },
+    "K-242": {
+     "say": "“Begin bovenaan, bij het eerste dier. Zoek de weg naar het dier onderaan en teken een lijn. Ga niet door de muren heen. Kom je bij een dood einde? Ga dan terug en probeer een andere weg.”",
+     "first": "Wijs samen de start boven en de finish onder aan. Laat de kinderen de weg eerst met hun vinger volgen. Pas als de vinger er is, pakken ze een potlood.",
+     "stuck": "Laat het kind onderaan beginnen en met de vinger terugzoeken naar boven. Een dood einde mag het met een kruisje afsluiten."
+    },
+    "K-408": {
+     "say": "“Bovenaan staan drie jonge dieren. Hun moeders staan verderop. Zoek voor elk jong de weg naar zijn eigen moeder en teken een lijn.”",
+     "first": "Noem samen de jonge dieren en zoek bij elk de moeder. Volg daarna met de vinger de weg van nummer 1. Pas als iedereen bij de moeder is, tekenen de kinderen de lijn.",
+     "stuck": "Laat het kind één jong tegelijk doen, elk met een eigen kleur. Of het begint bij de moeder en zoekt terug naar het jong."
     }
    }
   },
@@ -1128,6 +1401,11 @@
      "say": "“Bovenaan staat steeds de 5, met vijf stippen eronder. De 5 is in twee stukken verdeeld. Welk stuk is weg? Schrijf dat getal in de lege cirkel.”",
      "first": "Houd vijf vingers op en verstop er twee achter je rug. “Vijf is drie en …?” Doe samen de eerste splitsing en leg een vinger op de stippen die je al hebt.",
      "stuck": "Laat het kind van de vijf stippen er zoveel afdekken als het getal dat er staat. De stippen die je nog ziet, zijn het andere stuk."
+    },
+    "K-276": {
+     "say": "“Onderaan staan de twee stukken. Bovenaan hoort het hele getal, maar dat is weg. Doe de twee stukken bij elkaar en schrijf op hoeveel het is.”",
+     "first": "Steek aan je ene hand twee vingers op en aan je andere hand drie. “Twee en drie: vijf.” Teken de splitsing op het bord en schrijf de 5 bovenaan. Doe daarna samen de eerste opgave.",
+     "stuck": "Laat het kind voor elk stuk zoveel blokjes neerleggen en ze bij elkaar schuiven. Tel samen door vanaf het grootste stuk."
     }
    }
   },
@@ -1140,6 +1418,11 @@
      "say": "“Trek de cijfers over. Begin bij de oranje stip en volg de pijltjes. Doe rustig aan: netjes is belangrijker dan snel.”",
      "first": "Schrijf het eerste cijfer groot op het bord en zeg wat je doet: waar je begint en welke kant je op gaat. De kinderen schrijven mee in de lucht. Daarna doen ze samen de eerste rij.",
      "stuck": "Laat het kind het cijfer eerst groot met de vinger op tafel maken. Kijk of het bij de oranje stip begint; begin zo nodig samen, met jouw vinger ervoor."
+    },
+    "K-467": {
+     "say": "“Tel de plaatjes in de rij. Hoeveel zijn het er? Zoek dat getal ernaast en trek het over. De andere getallen laat je staan.”",
+     "first": "Tel samen de eerste rij. Vraag: “Welk getal is dat?” Schrijf het groot op het bord en laat iedereen het in de lucht meeschrijven. Daarna trekt iedereen het op het blad over.",
+     "stuck": "Laat het kind elk plaatje aanwijzen en de getallen ernaast hardop lezen tot het bij het goede getal is. Laat het dat eerst met de vinger overtrekken."
     }
    }
   },
@@ -1167,6 +1450,11 @@
      "say": "“Deze vormen staan op een vaste volgorde, die steeds terugkomt. Zeg de rij hardop. Welke vorm komt er aan het eind? Omcirkel die.”",
      "first": "Klap een patroon: klap, stamp, klap, stamp. “Wat komt er nu?” Zeg daarna samen de vormen van de eerste rij en stop bij het vraagteken. Weet een kind een naam niet, dan zegt het de kleur.",
      "stuck": "Laat het kind met de vinger meegaan en steeds de vorm of de kleur zeggen. Het vergelijkt het laatste stukje van de rij met het begin."
+    },
+    "K-053": {
+     "say": "“Kijk naar de groepjes. In elk groepje zijn er meer dan in het vorige. Hoe groot is het volgende groepje? Omcirkel het rechts.”",
+     "first": "Klap één keer, dan twee keer, dan drie keer. “Hoeveel keer klap ik nu?” Tel daarna samen de groepjes in de eerste rij en zoek het groepje dat erna komt.",
+     "stuck": "Laat het kind onder elk groepje schrijven of met vingers tonen hoeveel het er zijn. Zeg de getallen hardop: wat komt erna?"
     }
    }
   },
@@ -1196,6 +1484,26 @@
      "say": "“Op dit blad staan allemaal verschillende plaatjes, maar twee zijn precies gelijk: een tweeling. Zoek ze en omcirkel ze allebei.”",
      "first": "Laat een paar dingen uit het lokaal zien waarvan er twee gelijk zijn. “Welke twee zijn een tweeling?” Noem daarna samen de plaatjes in de bovenste rij.",
      "stuck": "Laat het kind één plaatje kiezen en dat met alle andere vergelijken. Is er geen tweeling, dan zet het er een streepje bij en kiest het volgende plaatje."
+    },
+    "K-058": {
+     "say": "“Elk plaatje heeft een tweeling, ergens op het blad. Zoek de twee die precies hetzelfde zijn en trek er een lijn tussen.”",
+     "first": "Wijs het eerste plaatje linksboven aan. Vraag: “Wie ziet er nog zo een?” Trek samen de lijn tussen de twee en laat elk kind daarna zelf een paar zoeken.",
+     "stuck": "Laat het kind één plaatje kiezen, het hardop noemen en dan rij voor rij zoeken. Welk plaatje al een lijn heeft, hoeft het niet meer te bekijken."
+    },
+    "K-044": {
+     "say": "“In elke rij staat steeds hetzelfde plaatje. Eén plaatje is groter of kleiner dan de andere. Zoek het en omcirkel het.”",
+     "first": "Leg vier even grote blokjes neer en één groter blokje. Vraag: “Welke is anders? Wat is er anders?” Doe daarna samen de eerste rij en laat een kind zeggen of het groter of kleiner is.",
+     "stuck": "Laat het kind steeds twee plaatjes naast elkaar vergelijken: even groot of niet? Een strookje papier langs de bovenkant laat zien welk plaatje hoger of lager is."
+    },
+    "K-080": {
+     "say": "“In elke rij staan vormen die hetzelfde zijn. Eén vorm hoort er niet bij. Zoek hem en omcirkel hem.”",
+     "first": "Teken op het bord drie cirkels en een driehoek. Vraag: “Welke hoort er niet bij? Waarom niet?” Doe daarna samen de eerste rij.",
+     "stuck": "Laat het kind van elke vorm de hoeken aanwijzen: hoeveel zijn het er? Of is de vorm rond? Zo merkt het welke anders is."
+    },
+    "K-078": {
+     "say": "“Elke vorm heeft een tweeling, ergens op het blad. Zoek de twee vormen die precies hetzelfde zijn en trek er een lijn tussen.”",
+     "first": "Wijs de eerste vorm aan en noem hem samen. Vraag: “Wie ziet er nog zo een?” Trek samen de lijn en laat elk kind daarna zelf een paar zoeken.",
+     "stuck": "Laat het kind één vorm kiezen, met de vinger om de rand gaan en dan rij voor rij zoeken. Welke vorm al een lijn heeft, hoeft het niet meer te bekijken."
     }
    }
   },
@@ -1208,13 +1516,25 @@
      "say": "“Bovenaan staat een vorm in het vak. Zoek beneden alle vormen die net zo zijn en omcirkel ze. Pas op: ze kunnen een beetje gedraaid zijn.”",
      "first": "Bekijk samen de vorm bovenaan: hoeveel zijden heeft hij, is hij rond of recht? Zoek samen de eerste en omcirkel hem.",
      "stuck": "Knip of teken de vorm op een los papiertje. Het kind houdt het ernaast en draait het mee: is het dezelfde vorm?"
+    },
+    "K-371": {
+     "say": "“Naast elk plaatje staan twee vormen: een cirkel en een rechthoek. Welke vorm heeft het ding? Kleur die vorm.”",
+     "first": "Laat iets ronds en iets rechthoekigs uit het lokaal zien, bijvoorbeeld een bordje en een boek. “Dit is een cirkel. Dit is een rechthoek.” Doe daarna samen het eerste plaatje.",
+     "stuck": "Laat het kind met de vinger langs de rand van het plaatje gaan. Voelt het hoeken? Dan is het een rechthoek. Gaat de rand steeds rond? Dan is het een cirkel."
     }
    }
   },
   "K:shadow-closure": {
    "say": "“Van elk plaatje zie je maar een stukje. De rest is weg. Wat is het? Omcirkel rechts het hele plaatje dat erbij hoort.”",
    "first": "Houd een boek voor een voorwerp, zodat er maar een stukje te zien is. “Wat is dit? Hoe weet je dat?” Kijk daarna samen naar het eerste stukje en noem wat je ziet.",
-   "stuck": "Vraag naar de kleur en naar één ding dat opvalt, zoals een oor of een poot. Het kind streept rechts weg wat zeker niet kan."
+   "stuck": "Vraag naar de kleur en naar één ding dat opvalt, zoals een oor of een poot. Het kind streept rechts weg wat zeker niet kan.",
+   "byType": {
+    "K-057": {
+     "say": "“Links staan plaatjes, rechts staan zwarte schaduwen. Welke schaduw hoort bij welk plaatje? Kijk goed naar de vorm en trek een lijn.”",
+     "first": "Houd je hand in het licht en wijs de schaduw op tafel aan: “Een schaduw heeft dezelfde vorm, maar geen kleuren.” Kijk samen naar het eerste plaatje, zoek rechts zijn schaduw en trek de lijn.",
+     "stuck": "Laat het kind met de vinger om het plaatje heen gaan: steekt er iets uit, zoals een oor, een steel of een handvat? Zoek dat ook bij de schaduwen."
+    }
+   }
   },
   "K:shape-naming": {
    "say": "“In elk vak staat een vorm. Soms is hij gedraaid of heel smal. Kijk goed en omcirkel hoe de vorm heet.”",
@@ -1242,6 +1562,11 @@
      "say": "“Onderaan zijn drie dingen weg. Kijk eerst goed naar het bovenste plaatje en zoek dan onder de lege plekken. Omcirkel ze en zet voor elk een vinkje.”",
      "first": "Noem samen wat je boven allemaal ziet. Zoek daarna onder: “Is dit er nog?” Omcirkel samen de eerste lege plek en zet een vinkje.",
      "stuck": "Laat het kind boven één ding aanwijzen en met de andere hand onder dezelfde plek zoeken. Ligt er niets, dan is het weg."
+    },
+    "K-400": {
+     "say": "“In elke rij staat twee keer hetzelfde stukje. Rechts is er één ding anders. Zoek het, omcirkel het en zet een vinkje in het vakje.”",
+     "first": "Noem samen wat je links in de eerste rij ziet. Kijk dan rechts: “Is alles er nog? Is het even groot?” Omcirkel samen de plek die anders is en zet het vinkje.",
+     "stuck": "Laat het kind één rij tegelijk doen en de rest afdekken. Het wijst links iets aan en zoekt rechts dezelfde plek."
     }
    }
   },
@@ -1265,12 +1590,65 @@
   "K:tally-marks": {
    "say": "“Tel de plaatjes. Zet in het vak voor elk plaatje één streepje. Bij vijf trek je het vijfde streepje schuin door de andere vier.”",
    "first": "Turf samen op het bord tot zeven: vier streepjes, het vijfde erdoorheen, en dan weer verder. Doe daarna samen de eerste opgave.",
-   "stuck": "Laat het kind bij elk plaatje een puntje zetten en meteen een streepje in het vak. Zeg bij vijf samen: “Dicht!”"
+   "stuck": "Laat het kind bij elk plaatje een puntje zetten en meteen een streepje in het vak. Zeg bij vijf samen: “Dicht!”",
+   "byType": {
+    "K-015": {
+     "say": "“In elk vak staan turfstreepjes. Een bundeltje met een schuine streep is vijf. Tel ze en schrijf het getal op.”",
+     "first": "Turf samen op het bord tot zeven: vier streepjes, het vijfde erdoorheen, en dan nog twee. “Vijf … zes, zeven.” Doe daarna samen het eerste vak.",
+     "stuck": "Laat het kind bij een bundeltje meteen “vijf” zeggen en dan de losse streepjes erbij tellen. Is het niet zeker, dan telt het de streepjes van het bundeltje één keer na."
+    },
+    "K-025": {
+     "say": "“Links staan getallen, rechts turfstreepjes. Een bundeltje met een schuine streep is vijf. Welke streepjes horen bij welk getal? Trek een lijn.”",
+     "first": "Tel samen de streepjes in het eerste vak rechts: “Vijf … zes.” Zoek samen links het getal en trek de lijn van stip naar stip.",
+     "stuck": "Laat het kind naast elk vak met streepjes het getal schrijven. Daarna hoeft het alleen nog de gelijke getallen te verbinden."
+    }
+   }
   },
   "K:teen-numbers": {
    "say": "“Lees het getal. Teken zoveel stippen. Maak eerst het eerste tienraam vol en ga dan verder in het tweede.”",
    "first": "Teken twee tienramen op het bord en schrijf 13 ervoor. Vul samen het eerste raam: “Dat is tien.” Tel verder in het tweede: “Elf, twaalf, dertien.”",
    "stuck": "Laat het kind zeggen hoeveel er na de tien nog bij moeten. Het tekent de tien stippen in rijen van vijf, dan hoeft het ze niet steeds opnieuw te tellen."
+  },
+  "2:read-build-3-digit": {
+   "say": "“Een groot vierkant is honderd, een staaf is tien en een los blokje is één. Tel ze in die volgorde en schrijf op welk getal het samen is.”",
+   "first": "Schrijf op het bord H, T en E. Tel samen de blokken van de eerste opgave: hoeveel honderdtallen, hoeveel tientallen, hoeveel eenheden? Schrijf het getal op en lees het samen voor.",
+   "stuck": "Laat het kind boven elke groep blokken schrijven hoeveel het er zijn. Die drie cijfers naast elkaar zijn het getal. Ligt er van een soort niets, dan komt daar een 0.",
+   "byType": {
+    "G2-224": {
+     "say": "“Tel de blokken. Onder de H schrijf je hoeveel honderdtallen het zijn, onder de T de tientallen en onder de E de eenheden.”",
+     "first": "Wijs samen aan wat een honderdtal, een tiental en een eenheid is: het grote vierkant, de staaf en het losse blokje. Vul samen de eerste tabel in en lees het getal hardop voor.",
+     "stuck": "Laat het kind één soort tegelijk tellen en meteen het cijfer opschrijven. Controleer samen door het getal te lezen: “Vierhonderd … en hoeveel?”"
+    }
+   }
+  },
+  "K:one-more-one-less": {
+   "say": "“Tel de plaatjes in de rij. Teken er dan één bij, in het lege vak. Hoeveel zijn het er nu? Schrijf dat getal achter het pijltje.”",
+   "first": "Leg drie blokjes neer. “Drie. Eén meer …” Leg er een bij: “Vier.” Tel daarna samen de eerste rij, teken er één bij en schrijf het getal op.",
+   "stuck": "Het kind hoeft niet mooi te tekenen: een rondje is genoeg. Laat het na het tekenen niet opnieuw beginnen, maar bij het oude getal één verder tellen.",
+   "for": [
+    "K-443"
+   ]
+  },
+  "1:picture-graphs-sort-count": {
+   "say": "“Dit heet een grafiek. In elke rij staan plaatjes van één soort. Van welk plaatje zijn er de MEESTE? Omcirkel dat plaatje onder de grafiek.”",
+   "first": "Wijs samen de rijen aan en zeg wat er in elke rij staat. Vraag: “Welke rij is het langst?” Tel die rij samen. Daarna omcirkelt iedereen onderaan het goede plaatje.",
+   "stuck": "Dek de andere rijen af en laat het kind één rij tegelijk tellen. Zet het getal achter de rij. Welk getal is het grootst?",
+   "for": [
+    "G1-142"
+   ]
+  },
+  "3:volume-cubes": {
+   "say": "“Hoeveel blokjes zitten er in elke toren? Tel ook de blokjes die je niet helemaal ziet. Schrijf het totaal op.”",
+   "first": "Bouw met blokjes een toren van drie breed en twee hoog. “Drie in een laag, twee lagen: twee keer drie is zes.” Reken daarna samen de eerste toren uit.",
+   "stuck": "Laat het kind eerst de blokjes in de onderste laag tellen en dan de lagen. Het vermenigvuldigt die twee getallen, of telt laag voor laag op."
+  },
+  "3:fraction-unit-build": {
+   "say": "“Van elke vorm is een stuk gekleurd. Welke breuk is dat? Onder de streep schrijf je in hoeveel gelijke stukken de vorm verdeeld is. Boven de streep schrijf je hoeveel er gekleurd zijn.”",
+   "first": "Teken een rechthoek met vier gelijke stukken op het bord en kleur er drie. “Vier stukken: dat komt onder de streep. Drie gekleurd: dat komt erboven. Drie vierde.” Doe daarna samen de eerste vorm.",
+   "stuck": "Laat het kind álle stukken tellen, ook de gekleurde. Dat getal komt onder de streep. Pas daarna telt het alleen de gekleurde stukken.",
+   "for": [
+    "G3-315"
+   ]
   }
  }
 }

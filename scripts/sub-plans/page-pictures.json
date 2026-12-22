@@ -68,23 +68,23 @@
     "paper"
    ]
   },
-  "afronden-op-tientallen-g2346": {
-   "pictures": [],
-   "words": []
-  },
   "afronden-op-tientallen-g2346-2": {
    "pictures": [],
    "words": []
   },
-  "afronden-op-tientallen-g3388-2": {
+  "afronden-op-tientallen-g2346-3": {
+   "pictures": [],
+   "words": []
+  },
+  "afronden-op-tientallen-g3388-3": {
+   "pictures": [],
+   "words": []
+  },
+  "afronden-op-tientallen-g3388-4": {
    "pictures": [],
    "words": []
   },
   "afronden-op-tientallen-g3389": {
-   "pictures": [],
-   "words": []
-  },
-  "afronden-op-tientallen-g3389-2": {
    "pictures": [],
    "words": []
   },
@@ -104,11 +104,19 @@
    "pictures": [],
    "words": []
   },
-  "afronden-op-tientallen-g3390": {
+  "afronden-op-tientallen-g3390-2": {
    "pictures": [],
    "words": []
   },
-  "afronden-op-tientallen-g3390-2": {
+  "afronden-op-tientallen-g3390-3": {
+   "pictures": [],
+   "words": []
+  },
+  "afronden-op-tientallen-g3390-4": {
+   "pictures": [],
+   "words": []
+  },
+  "afronden-op-tientallen-g3390-5": {
    "pictures": [],
    "words": []
   },
@@ -2485,24 +2493,35 @@
    "pictures": [],
    "words": []
   },
-  "breuken-fruit-g2233": {
-   "pictures": [
-    "apple",
-    "banana",
-    "lemon",
-    "pomegranate"
-   ],
-   "words": []
-  },
-  "breuken-g2232": {
+  "breuken-g2232-3": {
    "pictures": [],
    "words": []
   },
-  "breuken-voertuigen-g2233": {
+  "breuken-g2232-4": {
+   "pictures": [],
+   "words": []
+  },
+  "breuken-g2232-5": {
+   "pictures": [],
+   "words": []
+  },
+  "breuken-g2232-6": {
+   "pictures": [],
+   "words": []
+  },
+  "breuken-g3315-3": {
+   "pictures": [],
+   "words": []
+  },
+  "breuken-g3315-4": {
+   "pictures": [],
+   "words": []
+  },
+  "breuken-gereedschap-g2233-3": {
    "pictures": [
-    "ambulance",
-    "helicopter",
-    "taxi"
+    "flashlight",
+    "hammer",
+    "handsaw"
    ],
    "words": []
   },
@@ -3301,12 +3320,53 @@
     "pen"
    ]
   },
-  "cijfers-schrijven-k249": {
+  "cijfers-schrijven-dinosaurussen-k467-5": {
+   "pictures": [
+    "dimetrodon",
+    "ichthyosaurus",
+    "iguanodon",
+    "mosasaurus"
+   ],
+   "words": []
+  },
+  "cijfers-schrijven-k237-2-0": {
    "pictures": [],
    "words": []
   },
-  "cijfers-schrijven-k251": {
+  "cijfers-schrijven-k237-3-1": {
    "pictures": [],
+   "words": []
+  },
+  "cijfers-schrijven-k237-4-2": {
+   "pictures": [],
+   "words": []
+  },
+  "cijfers-schrijven-k237-5-3": {
+   "pictures": [],
+   "words": []
+  },
+  "cijfers-schrijven-k237-6-4": {
+   "pictures": [],
+   "words": []
+  },
+  "cijfers-schrijven-meubels-k467-4": {
+   "pictures": [
+    "cabinet",
+    "crib",
+    "nightstand",
+    "shelf",
+    "stool"
+   ],
+   "words": []
+  },
+  "cijfers-schrijven-weer-k467-3": {
+   "pictures": [
+    "cold",
+    "rainy",
+    "snowflake",
+    "stormy",
+    "sunglasses"
+   ],
    "words": []
   },
   "cloze-g1350": {
@@ -4711,19 +4771,23 @@
    ],
    "words": []
   },
-  "coordinaten-in-het-rooster-g2279": {
+  "coordinaten-in-het-rooster-g2279-3": {
    "pictures": [],
    "words": []
   },
-  "coordinaten-in-het-rooster-g2279-2": {
+  "coordinaten-in-het-rooster-g2279-5": {
    "pictures": [],
    "words": []
   },
-  "coordinaten-in-het-rooster-g2308": {
+  "coordinaten-in-het-rooster-g2279-6": {
    "pictures": [],
    "words": []
   },
   "coordinaten-in-het-rooster-g2308-2": {
+   "pictures": [],
+   "words": []
+  },
+  "coordinaten-in-het-rooster-g2308-3": {
    "pictures": [],
    "words": []
   },
@@ -4906,14 +4970,6 @@
     "hexagon",
     "trapezoid"
    ],
-   "words": []
-  },
-  "dagen-en-maanden-g1320": {
-   "pictures": [],
-   "words": []
-  },
-  "dagen-en-maanden-g1320-2": {
-   "pictures": [],
    "words": []
   },
   "dagens-tall-g1255-3": {
@@ -5667,19 +5723,21 @@
    ],
    "words": []
   },
-  "delen-met-rest-dingen-die-vliegen-g3377-48": {
+  "delen-met-rest-accessoires-g3377-49": {
    "pictures": [
-    "airplane",
-    "dragonfly"
+    "scarf",
+    "vest",
+    "wand",
+    "watch"
    ],
    "words": []
   },
-  "delen-met-rest-in-de-supermarkt-g3377-47": {
+  "delen-met-rest-rond-het-huis-g3377-50": {
    "pictures": [
-    "egg",
-    "muffin",
-    "pear",
-    "strawberry"
+    "bed",
+    "key",
+    "knife",
+    "shovel"
    ],
    "words": []
   },
@@ -7356,33 +7414,6 @@
     "möss"
    ]
   },
-  "doolhofpuzzels-g1420": {
-   "pictures": [
-    "banana",
-    "frog",
-    "hibiscus",
-    "orangutan",
-    "sloth",
-    "toucan"
-   ],
-   "words": [
-    "bananenboom",
-    "orang oetan"
-   ]
-  },
-  "doolhofpuzzels-g1420-6": {
-   "pictures": [
-    "caterpillar",
-    "chipmunk",
-    "fox",
-    "hawk",
-    "rabbit"
-   ],
-   "words": [
-    "konijn",
-    "kool"
-   ]
-  },
   "doolhofpuzzels-g1420-8": {
    "pictures": [
     "tortoise",
@@ -7391,6 +7422,17 @@
    "words": [
     "schildpad",
     "watermeloen"
+   ]
+  },
+  "doolhofpuzzels-g1420-9": {
+   "pictures": [
+    "boat",
+    "rock",
+    "seagull",
+    "starfish"
+   ],
+   "words": [
+    "boot"
    ]
   },
   "doolhofpuzzels-g1421": {
@@ -7437,53 +7479,32 @@
    ],
    "words": []
   },
-  "doolhofpuzzels-g1422": {
+  "doolhofpuzzels-g1421-7": {
+   "pictures": [
+    "acorn",
+    "beetle",
+    "chipmunk",
+    "leaf",
+    "millipede",
+    "mushroom",
+    "pumpkin",
+    "spider"
+   ],
+   "words": [
+    "eikel",
+    "wangzakeekhoorn"
+   ]
+  },
+  "doolhofpuzzels-g1422-7": {
    "pictures": [
     "bicycle",
-    "car",
-    "fence",
     "garage",
-    "mailbox"
+    "marigold",
+    "mechanic"
    ],
    "words": [
-    "auto"
-   ]
-  },
-  "doolhofpuzzels-g1422-5": {
-   "pictures": [
-    "autumn",
-    "bus",
-    "fence",
-    "pumpkin"
-   ],
-   "words": [
-    "bus"
-   ]
-  },
-  "doolhofpuzzels-g1422-6": {
-   "pictures": [
-    "apple",
-    "house",
-    "mailbox",
-    "sunflower"
-   ],
-   "words": [
-    "busje"
-   ]
-  },
-  "doolhofpuzzels-g1423": {
-   "pictures": [
-    "badger",
-    "balloon",
-    "cloud",
-    "fox",
-    "kite",
-    "raccoon",
-    "squirrel"
-   ],
-   "words": [
-    "ballon",
-    "vlieger"
+    "monteur",
+    "raceauto"
    ]
   },
   "doolhofpuzzels-g1423-5": {
@@ -7497,6 +7518,35 @@
     "seashell",
     "sun",
     "turtle"
+   ],
+   "words": [
+    "ballon",
+    "vlieger"
+   ]
+  },
+  "doolhofpuzzels-g1423-6": {
+   "pictures": [
+    "balloon",
+    "butterfly",
+    "cat",
+    "cloud",
+    "dog",
+    "hamster",
+    "kite",
+    "rabbit"
+   ],
+   "words": [
+    "ballon",
+    "vlieger"
+   ]
+  },
+  "doolhofpuzzels-g1423-7": {
+   "pictures": [
+    "balloon",
+    "doll",
+    "kite",
+    "sunny",
+    "tulip"
    ],
    "words": [
     "ballon",
@@ -7519,32 +7569,117 @@
     "wortels"
    ]
   },
-  "doolhofpuzzels-g1427": {
+  "doolhofpuzzels-g1424-6": {
    "pictures": [
-    "elephant",
-    "gazelle",
-    "giraffe",
-    "meerkat",
-    "ostrich",
-    "rhinoceros",
-    "zebra"
+    "bee",
+    "butterfly",
+    "honey",
+    "ladybug",
+    "sunflower",
+    "tulip"
    ],
    "words": [
-    "baobab",
-    "giraf"
+    "honing",
+    "zonnebloem",
+    "zonnebloemen"
    ]
   },
-  "doolhofpuzzels-g1427-5": {
+  "doolhofpuzzels-g1424-7": {
    "pictures": [
-    "butterfly",
-    "dandelion",
-    "goose",
-    "grass",
-    "sheep"
+    "crab",
+    "sandcastle",
+    "seagull",
+    "seashell",
+    "starfish"
    ],
    "words": [
-    "gras",
-    "schaap"
+    "krab",
+    "schelp",
+    "schelpen",
+    "zandkasteel"
+   ]
+  },
+  "doolhofpuzzels-g1424-8": {
+   "pictures": [
+    "banana",
+    "hibiscus",
+    "lemur",
+    "parrot",
+    "sloth"
+   ],
+   "words": [
+    "banaan",
+    "bananen",
+    "palmboom"
+   ]
+  },
+  "doolhofpuzzels-g1424-9": {
+   "pictures": [
+    "apple",
+    "bee",
+    "foal",
+    "robin"
+   ],
+   "words": [
+    "appel",
+    "appelboom",
+    "appels",
+    "veulen"
+   ]
+  },
+  "doolhofpuzzels-g1425-6": {
+   "pictures": [
+    "coral",
+    "fish",
+    "jellyfish",
+    "shark",
+    "starfish"
+   ],
+   "words": [
+    "haai",
+    "koraal",
+    "kwal",
+    "vis"
+   ]
+  },
+  "doolhofpuzzels-g1425-7": {
+   "pictures": [
+    "aster",
+    "butterfly",
+    "rose",
+    "spider"
+   ],
+   "words": [
+    "roos",
+    "spin",
+    "vlinder",
+    "wesp"
+   ]
+  },
+  "doolhofpuzzels-g1425-8": {
+   "pictures": [
+    "car",
+    "garage",
+    "umbrella"
+   ],
+   "words": [
+    "garage",
+    "plas"
+   ]
+  },
+  "doolhofpuzzels-g1425-9": {
+   "pictures": [
+    "acorn",
+    "ant",
+    "cookie",
+    "leaf",
+    "spider"
+   ],
+   "words": [
+    "koekje",
+    "mier",
+    "plas",
+    "spin"
    ]
   },
   "doolhofpuzzels-g1427-6": {
@@ -7560,61 +7695,68 @@
     "boomstam"
    ]
   },
-  "doolhofpuzzels-g2393": {
+  "doolhofpuzzels-g1427-7": {
    "pictures": [
-    "construction-crane",
-    "excavator",
-    "forklift",
-    "log"
+    "brachiosaurus",
+    "dragonfly",
+    "snail"
    ],
    "words": [
-    "kiepwagen",
-    "kraan"
+    "dinosaurus"
    ]
   },
-  "doolhofpuzzels-g2393-4": {
+  "doolhofpuzzels-g2392": {
    "pictures": [
-    "cow",
-    "goat",
-    "harvest",
+    "rainbow"
+   ],
+   "words": [
+    "luchtballon",
+    "regenboog",
+    "wolk"
+   ]
+  },
+  "doolhofpuzzels-g2392-4": {
+   "pictures": [
+    "eagle",
+    "moose"
+   ],
+   "words": [
+    "berg"
+   ]
+  },
+  "doolhofpuzzels-g2392-5": {
+   "pictures": [
+    "present",
+    "sleigh",
+    "snowman"
+   ],
+   "words": [
+    "kerstboom",
+    "slee"
+   ]
+  },
+  "doolhofpuzzels-k405-15": {
+   "pictures": [
+    "corn",
+    "crow",
+    "mouse",
     "pumpkin",
-    "truck"
-   ],
-   "words": []
-  },
-  "doolhofpuzzels-g2393-5": {
-   "pictures": [
-    "backpack",
-    "bicycle",
-    "pigeon",
-    "subway"
+    "scarecrow"
    ],
    "words": [
-    "rugzak"
+    "muis",
+    "pompoen"
    ]
   },
-  "doolhofpuzzels-k405-13": {
+  "doolhofpuzzels-k405-16": {
    "pictures": [
-    "cat",
-    "goat",
-    "pig",
-    "rooster",
-    "turkey"
+    "camel",
+    "coconut",
+    "gecko"
    ],
    "words": [
-    "varken"
-   ]
-  },
-  "doolhofpuzzels-k405-14": {
-   "pictures": [
-    "biking",
-    "dog",
-    "pigeon",
-    "sandbox",
-    "slide"
-   ],
-   "words": [
-    "fiets"
+    "kameel",
+    "palmboom"
    ]
   },
   "doolhofpuzzels-k406": {
@@ -7637,17 +7779,73 @@
     "melk"
    ]
   },
-  "doolhofpuzzels-k411": {
+  "doolhofpuzzels-k406-7": {
    "pictures": [
-    "bluebell",
-    "cabin",
-    "deer",
-    "rabbit",
-    "train"
+    "hat",
+    "penguin",
+    "sled",
+    "snowflake",
+    "snowman"
    ],
    "words": [
-    "hut"
+    "pinguïn",
+    "sneeuwpop"
    ]
+  },
+  "doolhofpuzzels-k407": {
+   "pictures": [
+    "boat",
+    "dragonfly",
+    "duck",
+    "frog",
+    "swan",
+    "turtle"
+   ],
+   "words": [
+    "teddybeer"
+   ]
+  },
+  "doolhofpuzzels-k407-6": {
+   "pictures": [
+    "fox",
+    "pumpkin"
+   ],
+   "words": [
+    "hut",
+    "kajak"
+   ]
+  },
+  "doolhofpuzzels-k407-7": {
+   "pictures": [
+    "duck",
+    "sandcastle",
+    "sunglasses"
+   ],
+   "words": [
+    "eend",
+    "strandbal",
+    "zwemmen"
+   ]
+  },
+  "doolhofpuzzels-k408": {
+   "pictures": [
+    "bee",
+    "buttercup",
+    "butterfly",
+    "cornflower",
+    "cow",
+    "foal",
+    "horse"
+   ],
+   "words": []
+  },
+  "doolhofpuzzels-k408-3": {
+   "pictures": [
+    "cow",
+    "foal",
+    "snowman"
+   ],
+   "words": []
   },
   "doolhofpuzzels-k411-5": {
    "pictures": [
@@ -7672,20 +7870,38 @@
     "hond"
    ]
   },
-  "doolhofpuzzels-k413": {
+  "doolhofpuzzels-k411-7": {
    "pictures": [
-    "boat",
-    "bucket",
-    "crab",
-    "fish",
-    "parasol",
-    "sandcastle",
-    "starfish"
+    "bicycle",
+    "cat",
+    "house",
+    "mailbox"
+   ],
+   "words": []
+  },
+  "doolhofpuzzels-k413-10": {
+   "pictures": [
+    "bee",
+    "bird",
+    "butterfly",
+    "flower",
+    "plant"
    ],
    "words": [
-    "krab",
-    "strand",
-    "zandkasteel"
+    "bloem",
+    "tuin"
+   ]
+  },
+  "doolhofpuzzels-k413-11": {
+   "pictures": [
+    "ambulance",
+    "bus",
+    "house",
+    "scooter",
+    "tree"
+   ],
+   "words": [
+    "ambulance"
    ]
   },
   "doolhofpuzzels-k413-7": {
@@ -7713,6 +7929,37 @@
     "egel",
     "paddenstoel"
    ]
+  },
+  "doolhofpuzzels-k413-9": {
+   "pictures": [
+    "cactus",
+    "camel",
+    "lizard",
+    "pyramid"
+   ],
+   "words": [
+    "kameel"
+   ]
+  },
+  "doolhoven-dieren-k242": {
+   "pictures": [
+    "raccoon",
+    "tiger"
+   ],
+   "words": []
+  },
+  "doolhoven-fruit-k242": {
+   "pictures": [
+    "cranberry"
+   ],
+   "words": []
+  },
+  "doolhoven-speelgoed-k242": {
+   "pictures": [
+    "robot",
+    "sandbox"
+   ],
+   "words": []
   },
   "dot-to-dot-g2304": {
    "pictures": [],
@@ -8414,46 +8661,41 @@
     "schmetterling"
    ]
   },
-  "even-en-oneven-getallen-g2352": {
-   "pictures": [],
-   "words": []
-  },
-  "even-en-oneven-getallen-g2352-2": {
-   "pictures": [],
-   "words": []
-  },
-  "even-en-oneven-getallen-g3386": {
-   "pictures": [],
-   "words": []
-  },
-  "even-en-oneven-getallen-g3386-2": {
-   "pictures": [],
-   "words": []
-  },
-  "even-en-oneven-getallen-g3386-3": {
-   "pictures": [],
-   "words": []
-  },
-  "even-en-oneven-getallen-g3386-4": {
-   "pictures": [],
-   "words": []
-  },
-  "even-en-oneven-getallen-g3386-5": {
-   "pictures": [],
-   "words": []
-  },
-  "even-en-oneven-getallen-g3386-6": {
-   "pictures": [],
-   "words": []
-  },
-  "even-en-oneven-getallen-voertuigen-g1370": {
+  "even-en-oneven-getallen-bakkerij-g1370-3": {
    "pictures": [
-    "ambulance",
-    "car",
-    "helicopter",
-    "jet",
-    "motorcycle",
-    "truck"
+    "brownie",
+    "cupcake",
+    "pie",
+    "pretzel",
+    "waffle"
+   ],
+   "words": []
+  },
+  "even-en-oneven-getallen-boerderijdieren-g1370-4": {
+   "pictures": [
+    "bee",
+    "cow",
+    "horse",
+    "ox"
+   ],
+   "words": []
+  },
+  "even-en-oneven-getallen-oceaanleven-g1370-5": {
+   "pictures": [
+    "angelfish",
+    "clownfish",
+    "scallop",
+    "shark"
+   ],
+   "words": []
+  },
+  "even-en-oneven-getallen-speelgoed-g1370-6": {
+   "pictures": [
+    "bucket",
+    "dice",
+    "doll",
+    "robot",
+    "skateboard"
    ],
    "words": []
   },
@@ -11863,29 +12105,19 @@
    "pictures": [],
    "words": []
   },
-  "getal-van-de-dag-g1255": {
-   "pictures": [],
-   "words": []
-  },
-  "getal-van-de-dag-g1255-2": {
-   "pictures": [],
-   "words": []
-  },
   "getal-van-de-dag-g1255-3": {
    "pictures": [],
    "words": []
   },
-  "getal-van-de-dag-g1256": {
+  "getal-van-de-dag-g1255-4": {
    "pictures": [],
    "words": []
   },
-  "getalbegrip-g1121": {
+  "getal-van-de-dag-g1255-5": {
    "pictures": [],
-   "words": [
-    "blokken"
-   ]
+   "words": []
   },
-  "getalbegrip-g1560": {
+  "getal-van-de-dag-g1255-6": {
    "pictures": [],
    "words": []
   },
@@ -11893,15 +12125,27 @@
    "pictures": [],
    "words": []
   },
-  "getalbegrip-g1563": {
+  "getalbegrip-g1560-3": {
    "pictures": [],
    "words": []
   },
-  "getalbegrip-g1564": {
+  "getalbegrip-g1560-4": {
    "pictures": [],
    "words": []
   },
-  "getalbegrip-g1564-2": {
+  "getalbegrip-g1560-5": {
+   "pictures": [],
+   "words": []
+  },
+  "getalbegrip-g1563-3": {
+   "pictures": [],
+   "words": []
+  },
+  "getalbegrip-g1563-4": {
+   "pictures": [],
+   "words": []
+  },
+  "getalbegrip-g1563-5": {
    "pictures": [],
    "words": []
   },
@@ -11917,51 +12161,51 @@
    "pictures": [],
    "words": []
   },
-  "getalbegrip-g1565": {
+  "getalbegrip-g1573-3": {
    "pictures": [],
    "words": []
   },
-  "getalbegrip-g1573": {
+  "getalbegrip-g1573-4": {
    "pictures": [],
    "words": []
   },
-  "getalbegrip-g2223": {
+  "getalbegrip-g1573-5": {
+   "pictures": [],
+   "words": []
+  },
+  "getalbegrip-g2401-3": {
+   "pictures": [],
+   "words": []
+  },
+  "getalbegrip-g2401-4": {
+   "pictures": [],
+   "words": []
+  },
+  "getalbegrip-g2401-5": {
+   "pictures": [],
+   "words": []
+  },
+  "getalbegrip-g2404-3": {
    "pictures": [],
    "words": [
     "blokken"
    ]
   },
-  "getalbegrip-g2225": {
-   "pictures": [],
-   "words": []
-  },
-  "getalbegrip-g2401": {
-   "pictures": [],
-   "words": []
-  },
-  "getalbegrip-g2401-2": {
-   "pictures": [],
-   "words": []
-  },
-  "getalbegrip-g2404": {
+  "getalbegrip-g2404-4": {
    "pictures": [],
    "words": [
     "blokken"
    ]
   },
-  "getalbegrip-g2513": {
+  "getalbegrip-g2513-3": {
    "pictures": [],
    "words": []
   },
-  "getalbegrip-g2513-2": {
+  "getalbegrip-g2513-4": {
    "pictures": [],
    "words": []
   },
-  "getallen-in-woorden-g1223": {
-   "pictures": [],
-   "words": []
-  },
-  "getallen-in-woorden-g1223-2": {
+  "getalbegrip-g2513-5": {
    "pictures": [],
    "words": []
   },
@@ -11981,14 +12225,6 @@
    "pictures": [],
    "words": []
   },
-  "getallen-in-woorden-g1224": {
-   "pictures": [],
-   "words": []
-  },
-  "getallen-in-woorden-g1224-2": {
-   "pictures": [],
-   "words": []
-  },
   "getallen-in-woorden-g1224-3": {
    "pictures": [],
    "words": []
@@ -12005,19 +12241,43 @@
    "pictures": [],
    "words": []
   },
-  "getallen-vergelijken-g1137": {
+  "getallen-in-woorden-g1225": {
    "pictures": [],
    "words": []
   },
-  "getallen-vergelijken-g2219": {
+  "getallen-in-woorden-g1225-2": {
    "pictures": [],
    "words": []
   },
-  "getallen-vergelijken-g2220": {
+  "getallen-in-woorden-g1225-3": {
    "pictures": [],
    "words": []
   },
-  "getallen-vergelijken-g3325": {
+  "getallen-in-woorden-g1225-4": {
+   "pictures": [],
+   "words": []
+  },
+  "getallen-in-woorden-g1225-5": {
+   "pictures": [],
+   "words": []
+  },
+  "getallen-in-woorden-g1226-2": {
+   "pictures": [],
+   "words": []
+  },
+  "getallen-in-woorden-g1226-3": {
+   "pictures": [],
+   "words": []
+  },
+  "getallen-in-woorden-g1226-4": {
+   "pictures": [],
+   "words": []
+  },
+  "getallen-in-woorden-g1226-5": {
+   "pictures": [],
+   "words": []
+  },
+  "getallen-in-woorden-g1226-6": {
    "pictures": [],
    "words": []
   },
@@ -12033,11 +12293,39 @@
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g1248": {
+  "getallen-vergelijken-k606-4": {
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g1248-2": {
+  "getallen-vergelijken-k606-5": {
+   "pictures": [],
+   "words": []
+  },
+  "getallenlijn-g1116-3": {
+   "pictures": [],
+   "words": []
+  },
+  "getallenlijn-g1116-4": {
+   "pictures": [],
+   "words": []
+  },
+  "getallenlijn-g1116-5": {
+   "pictures": [],
+   "words": []
+  },
+  "getallenlijn-g1138-2": {
+   "pictures": [],
+   "words": []
+  },
+  "getallenlijn-g1138-3": {
+   "pictures": [],
+   "words": []
+  },
+  "getallenlijn-g1138-4": {
+   "pictures": [],
+   "words": []
+  },
+  "getallenlijn-g1138-5": {
    "pictures": [],
    "words": []
   },
@@ -12045,11 +12333,15 @@
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g1275-2": {
+  "getallenlijn-g1248-4": {
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g1275-3": {
+  "getallenlijn-g1248-5": {
+   "pictures": [],
+   "words": []
+  },
+  "getallenlijn-g1248-6": {
    "pictures": [],
    "words": []
   },
@@ -12062,14 +12354,6 @@
    "words": []
   },
   "getallenlijn-g1275-6": {
-   "pictures": [],
-   "words": []
-  },
-  "getallenlijn-g1276": {
-   "pictures": [],
-   "words": []
-  },
-  "getallenlijn-g1276-2": {
    "pictures": [],
    "words": []
   },
@@ -12089,15 +12373,39 @@
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g1438": {
+  "getallenlijn-g1278": {
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g2221": {
+  "getallenlijn-g1278-2": {
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g2221-2": {
+  "getallenlijn-g1278-3": {
+   "pictures": [],
+   "words": []
+  },
+  "getallenlijn-g1278-4": {
+   "pictures": [],
+   "words": []
+  },
+  "getallenlijn-g1278-5": {
+   "pictures": [],
+   "words": []
+  },
+  "getallenlijn-g1280-3": {
+   "pictures": [],
+   "words": []
+  },
+  "getallenlijn-g1280-4": {
+   "pictures": [],
+   "words": []
+  },
+  "getallenlijn-g1280-5": {
+   "pictures": [],
+   "words": []
+  },
+  "getallenlijn-g1438-3": {
    "pictures": [],
    "words": []
   },
@@ -12105,11 +12413,7 @@
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g2305-2": {
-   "pictures": [],
-   "words": []
-  },
-  "getallenlijn-g2305-3": {
+  "getallenlijn-g2221-4": {
    "pictures": [],
    "words": []
   },
@@ -12125,47 +12429,43 @@
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g2310": {
-   "pictures": [],
-   "words": []
-  },
   "getallenlijn-g2310-2": {
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g2395": {
+  "getallenlijn-g2310-3": {
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g2395-2": {
+  "getallenlijn-g2395-3": {
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g2500-2": {
+  "getallenlijn-g2395-4": {
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g2501": {
+  "getallenlijn-g2501-4": {
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g2501-2": {
+  "getallenlijn-g2501-5": {
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g3310": {
+  "getallenlijn-g3308-3": {
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g3310-2": {
+  "getallenlijn-g3308-4": {
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g3323": {
+  "getallenlijn-g3308-5": {
    "pictures": [],
    "words": []
   },
-  "getallenlijn-g3323-2": {
+  "getallenlijn-g3308-6": {
    "pictures": [],
    "words": []
   },
@@ -12189,16 +12489,67 @@
    "pictures": [],
    "words": []
   },
-  "grafieken-lezen-dieren-g3335": {
-   "pictures": [],
+  "grafieken-lezen-boerderijdieren-g1142-3": {
+   "pictures": [
+    "goat",
+    "rabbit"
+   ],
    "words": []
   },
-  "grafieken-lezen-g2516": {
+  "grafieken-lezen-dieren-g3332-3": {
+   "pictures": [
+    "camel",
+    "fox",
+    "leopard"
+   ],
+   "words": []
+  },
+  "grafieken-lezen-dierentuindieren-g1142-2": {
+   "pictures": [
+    "camel",
+    "elephant",
+    "leopard"
+   ],
+   "words": []
+  },
+  "grafieken-lezen-dierentuindieren-g2239-2": {
+   "pictures": [
+    "giraffe",
+    "lion",
+    "monkey",
+    "sloth"
+   ],
+   "words": []
+  },
+  "grafieken-lezen-g2516-3": {
    "pictures": [],
    "words": [
     "potloden",
     "potlood"
    ]
+  },
+  "grafieken-lezen-g2516-4": {
+   "pictures": [],
+   "words": [
+    "potloden",
+    "potlood"
+   ]
+  },
+  "grafieken-lezen-oceaanleven-g3332-2": {
+   "pictures": [
+    "angelfish",
+    "shark",
+    "shrimp"
+   ],
+   "words": []
+  },
+  "grafieken-lezen-voertuigen-g1142": {
+   "pictures": [
+    "subway",
+    "taxi",
+    "yacht"
+   ],
+   "words": []
   },
   "graphing-data-animals-g1144": {
    "pictures": [
@@ -12408,36 +12759,44 @@
    "pictures": [],
    "words": []
   },
-  "groepen-vergelijken-fruit-k008": {
+  "groepen-vergelijken-huis-en-natuur-zw-k641-5": {
    "pictures": [
-    "lemon",
-    "persimmon"
+    "cloud",
+    "dress",
+    "fan",
+    "leaf",
+    "moon",
+    "nest",
+    "plate",
+    "saucepan",
+    "sofa",
+    "table"
    ],
    "words": []
   },
-  "groepen-vergelijken-fruit-k009": {
+  "groepen-vergelijken-klaslokaal-k641-4": {
    "pictures": [
-    "cranberry",
-    "lemon",
-    "watermelon"
+    "backpack",
+    "book",
+    "desk",
+    "lunchbox",
+    "notebook",
+    "pen",
+    "stapler",
+    "tape"
    ],
    "words": []
   },
-  "groepen-vergelijken-speelgoed-g1114": {
+  "groepen-vergelijken-speelgoed-k010": {
    "pictures": [
     "airplane",
-    "car",
-    "robot",
-    "sandbox"
-   ],
-   "words": []
-  },
-  "groepen-vergelijken-voertuigen-g1114": {
-   "pictures": [
-    "airplane",
-    "ferry",
-    "jeep",
-    "subway"
+    "bicycle",
+    "blocks",
+    "dice",
+    "rocket",
+    "swing",
+    "train",
+    "truck"
    ],
    "words": []
   },
@@ -12486,13 +12845,6 @@
    ],
    "words": []
   },
-  "groottes-vergelijken-dieren-k034": {
-   "pictures": [
-    "hippopotamus",
-    "horse"
-   ],
-   "words": []
-  },
   "groottes-vergelijken-fruit-k034": {
    "pictures": [
     "blackberry"
@@ -12506,11 +12858,29 @@
    ],
    "words": []
   },
-  "groottes-vergelijken-vormen-k032": {
+  "groottes-vergelijken-fruit-k040": {
+   "pictures": [],
+   "words": []
+  },
+  "groottes-vergelijken-k079": {
    "pictures": [
-    "cone",
-    "rectangle",
-    "square"
+    "cube",
+    "hexagon",
+    "triangle"
+   ],
+   "words": []
+  },
+  "groottes-vergelijken-voertuigen-k040": {
+   "pictures": [
+    "airplane"
+   ],
+   "words": []
+  },
+  "groottes-vergelijken-vormen-k037": {
+   "pictures": [
+    "oval",
+    "parallelogram",
+    "trapezoid"
    ],
    "words": []
   },
@@ -12622,47 +12992,43 @@
    "pictures": [],
    "words": []
   },
+  "honderdveld-desserts-en-snoep-k023-5": {
+   "pictures": [
+    "lollipop"
+   ],
+   "words": []
+  },
+  "honderdveld-dierentuindieren-g3327-3": {
+   "pictures": [
+    "gazelle"
+   ],
+   "words": []
+  },
   "honderdveld-dierentuindieren-zw-g2207-2": {
    "pictures": [
     "sloth"
    ],
    "words": []
   },
-  "honderdveld-fruit-g1123": {
+  "honderdveld-dierentuindieren-zw-k020-4": {
    "pictures": [
-    "blackberry"
+    "monkey"
    ],
    "words": []
   },
-  "honderdveld-fruit-k019": {
-   "pictures": [],
+  "honderdveld-diversen-k020-5": {
+   "pictures": [
+    "pinecone"
+   ],
    "words": []
   },
-  "honderdveld-g1131": {
-   "pictures": [],
+  "honderdveld-emoties-k020-3": {
+   "pictures": [
+    "confused"
+   ],
    "words": []
   },
-  "honderdveld-g1131-2": {
-   "pictures": [],
-   "words": []
-  },
-  "honderdveld-g1131-3": {
-   "pictures": [],
-   "words": []
-  },
-  "honderdveld-g1131-4": {
-   "pictures": [],
-   "words": []
-  },
-  "honderdveld-g1131-5": {
-   "pictures": [],
-   "words": []
-  },
-  "honderdveld-g2226": {
-   "pictures": [],
-   "words": []
-  },
-  "honderdveld-g2226-2": {
+  "honderdveld-g1132-3": {
    "pictures": [],
    "words": []
   },
@@ -12674,19 +13040,11 @@
    "pictures": [],
    "words": []
   },
-  "honderdveld-g3328": {
+  "honderdveld-g2226-5": {
    "pictures": [],
    "words": []
   },
-  "honderdveld-g3328-2": {
-   "pictures": [],
-   "words": []
-  },
-  "honderdveld-g3328-3": {
-   "pictures": [],
-   "words": []
-  },
-  "honderdveld-g3328-4": {
+  "honderdveld-g2226-6": {
    "pictures": [],
    "words": []
   },
@@ -12702,15 +13060,69 @@
    ],
    "words": []
   },
-  "honderdveld-k021-2": {
+  "honderdveld-gezichten-zw-k019-6": {
+   "pictures": [
+    "cat"
+   ],
+   "words": []
+  },
+  "honderdveld-gezichten-zw-k633-3": {
+   "pictures": [
+    "duckling",
+    "rabbit"
+   ],
+   "words": []
+  },
+  "honderdveld-groenten-g1124-5": {
+   "pictures": [
+    "eggplant"
+   ],
+   "words": []
+  },
+  "honderdveld-huis-en-natuur-zw-k023-2": {
+   "pictures": [
+    "door"
+   ],
+   "words": []
+  },
+  "honderdveld-huis-en-natuur-zw-k633-5": {
+   "pictures": [
+    "house",
+    "teacup"
+   ],
+   "words": []
+  },
+  "honderdveld-huisdieren-g1124-3": {
+   "pictures": [
+    "iguana"
+   ],
+   "words": []
+  },
+  "honderdveld-k021-5": {
    "pictures": [],
    "words": []
   },
-  "honderdveld-k021-3": {
+  "honderdveld-k021-6": {
    "pictures": [],
    "words": []
   },
-  "honderdveld-k021-4": {
+  "honderdveld-k022-2": {
+   "pictures": [],
+   "words": []
+  },
+  "honderdveld-k022-3": {
+   "pictures": [],
+   "words": []
+  },
+  "honderdveld-k022-4": {
+   "pictures": [],
+   "words": []
+  },
+  "honderdveld-k022-5": {
+   "pictures": [],
+   "words": []
+  },
+  "honderdveld-k022-6": {
    "pictures": [],
    "words": []
   },
@@ -12720,8 +13132,51 @@
    ],
    "words": []
   },
+  "honderdveld-klaslokaal-k633-4": {
+   "pictures": [
+    "calculator",
+    "chair"
+   ],
+   "words": []
+  },
+  "honderdveld-kleding-zw-g1124-4": {
+   "pictures": [
+    "smartwatch"
+   ],
+   "words": []
+  },
+  "honderdveld-kleding-zw-g3327-2": {
+   "pictures": [
+    "necktie"
+   ],
+   "words": []
+  },
+  "honderdveld-kleding-zw-g3329-4": {
+   "pictures": [
+    "cap"
+   ],
+   "words": []
+  },
+  "honderdveld-kleding-zw-k020-6": {
+   "pictures": [
+    "mittens"
+   ],
+   "words": []
+  },
   "honderdveld-lichaamsdelen-g3326-3": {
    "pictures": [],
+   "words": []
+  },
+  "honderdveld-nagerecht-z-w-g1124-6": {
+   "pictures": [
+    "muffin"
+   ],
+   "words": []
+  },
+  "honderdveld-natuur-zw-g1123-6": {
+   "pictures": [
+    "droplet"
+   ],
    "words": []
   },
   "honderdveld-oceaanleven-k019-3": {
@@ -12730,12 +13185,16 @@
    ],
    "words": []
   },
-  "honderdveld-puzzels-g1310": {
-   "pictures": [],
+  "honderdveld-onderwijs-zw-g3327-4": {
+   "pictures": [
+    "letter"
+   ],
    "words": []
   },
-  "honderdveld-puzzels-g1310-2": {
-   "pictures": [],
+  "honderdveld-postkantoor-g2207-3": {
+   "pictures": [
+    "delivery"
+   ],
    "words": []
   },
   "honderdveld-puzzels-g1310-3": {
@@ -12754,14 +13213,6 @@
    "pictures": [],
    "words": []
   },
-  "honderdveld-puzzels-g2321": {
-   "pictures": [],
-   "words": []
-  },
-  "honderdveld-puzzels-g2321-2": {
-   "pictures": [],
-   "words": []
-  },
   "honderdveld-puzzels-g2321-3": {
    "pictures": [],
    "words": []
@@ -12774,12 +13225,40 @@
    "pictures": [],
    "words": []
   },
-  "honderdveld-puzzels-g2322": {
+  "honderdveld-puzzels-g2321-6": {
    "pictures": [],
    "words": []
   },
   "honderdveld-puzzels-g2322-2": {
    "pictures": [],
+   "words": []
+  },
+  "honderdveld-puzzels-g2322-3": {
+   "pictures": [],
+   "words": []
+  },
+  "honderdveld-puzzels-g2322-4": {
+   "pictures": [],
+   "words": []
+  },
+  "honderdveld-puzzels-g2322-5": {
+   "pictures": [],
+   "words": []
+  },
+  "honderdveld-puzzels-g2322-6": {
+   "pictures": [],
+   "words": []
+  },
+  "honderdveld-reizen-en-vakantie-zw-k020-2": {
+   "pictures": [
+    "map"
+   ],
+   "words": []
+  },
+  "honderdveld-reptielen-en-amfibieen-g3329-3": {
+   "pictures": [
+    "frog"
+   ],
    "words": []
   },
   "honderdveld-rond-het-huis-g1123-5": {
@@ -12788,27 +13267,15 @@
    ],
    "words": []
   },
-  "honderdveld-speelgoed-g2207": {
+  "honderdveld-ruimte-zw-g2208-2": {
    "pictures": [
-    "sandbox"
+    "telescope"
    ],
    "words": []
   },
-  "honderdveld-speelgoed-g2208": {
+  "honderdveld-strand-g3327-5": {
    "pictures": [
-    "robot"
-   ],
-   "words": []
-  },
-  "honderdveld-speelgoed-g3326": {
-   "pictures": [
-    "sandbox"
-   ],
-   "words": []
-  },
-  "honderdveld-speelgoed-g3327": {
-   "pictures": [
-    "crayons"
+    "island"
    ],
    "words": []
   },
@@ -12830,31 +13297,27 @@
    ],
    "words": []
   },
-  "honderdveld-voertuigen-g1123": {
+  "honderdveld-voertuigen-zw-g3329-2": {
    "pictures": [
-    "airplane"
+    "motorcycle"
    ],
    "words": []
   },
-  "honderdveld-voertuigen-g2207": {
+  "honderdveld-vogels-k023-3": {
    "pictures": [
-    "ambulance"
+    "ostrich"
    ],
-   "words": []
-  },
-  "honderdveld-voertuigen-g3326": {
-   "pictures": [
-    "sailboat"
-   ],
-   "words": []
-  },
-  "honderdveld-voertuigen-k019": {
-   "pictures": [],
    "words": []
   },
   "honderdveld-vogels-z-w-2-g1123-2": {
    "pictures": [
     "toucan"
+   ],
+   "words": []
+  },
+  "honderdveld-vogels-z-w-2-g3329-6": {
+   "pictures": [
+    "turkey"
    ],
    "words": []
   },
@@ -12864,19 +13327,49 @@
    ],
    "words": []
   },
+  "honderdveld-vormen-g3327": {
+   "pictures": [
+    "square"
+   ],
+   "words": []
+  },
   "honderdveld-weer-g1123-3": {
    "pictures": [
     "scarf"
    ],
    "words": []
   },
-  "hoofdrekenen-g1214-2": {
+  "honderdveld-weer-g3329-5": {
+   "pictures": [
+    "mittens"
+   ],
+   "words": []
+  },
+  "honderdveld-zeeleven-zw-2-k023-4": {
+   "pictures": [
+    "squid"
+   ],
+   "words": []
+  },
+  "hoofdrekenen-g1208-3": {
    "pictures": [],
    "words": [
     "hoofd"
    ]
   },
-  "hoofdrekenen-g1214-3": {
+  "hoofdrekenen-g1208-4": {
+   "pictures": [],
+   "words": [
+    "hoofd"
+   ]
+  },
+  "hoofdrekenen-g1208-5": {
+   "pictures": [],
+   "words": [
+    "hoofd"
+   ]
+  },
+  "hoofdrekenen-g1208-6": {
    "pictures": [],
    "words": [
     "hoofd"
@@ -12900,18 +13393,6 @@
     "hoofd"
    ]
   },
-  "hoofdrekenen-g1215": {
-   "pictures": [],
-   "words": [
-    "hoofd"
-   ]
-  },
-  "hoofdrekenen-g1215-2": {
-   "pictures": [],
-   "words": [
-    "hoofd"
-   ]
-  },
   "hoofdrekenen-g1215-3": {
    "pictures": [],
    "words": [
@@ -12930,19 +13411,7 @@
     "hoofd"
    ]
   },
-  "hoofdrekenen-g1216-2": {
-   "pictures": [],
-   "words": [
-    "hoofd"
-   ]
-  },
-  "hoofdrekenen-g1216-3": {
-   "pictures": [],
-   "words": [
-    "hoofd"
-   ]
-  },
-  "hoofdrekenen-g1216-4": {
+  "hoofdrekenen-g1215-6": {
    "pictures": [],
    "words": [
     "hoofd"
@@ -12960,13 +13429,31 @@
     "hoofd"
    ]
   },
-  "hoofdrekenen-g1218": {
+  "hoofdrekenen-g1217-2": {
    "pictures": [],
    "words": [
     "hoofd"
    ]
   },
-  "hoofdrekenen-g1218-2": {
+  "hoofdrekenen-g1217-3": {
+   "pictures": [],
+   "words": [
+    "hoofd"
+   ]
+  },
+  "hoofdrekenen-g1217-4": {
+   "pictures": [],
+   "words": [
+    "hoofd"
+   ]
+  },
+  "hoofdrekenen-g1217-5": {
+   "pictures": [],
+   "words": [
+    "hoofd"
+   ]
+  },
+  "hoofdrekenen-g1217-6": {
    "pictures": [],
    "words": [
     "hoofd"
@@ -12984,49 +13471,31 @@
     "hoofd"
    ]
   },
-  "hoofdrekenen-g1443": {
-   "pictures": [],
-   "words": []
-  },
-  "hoofdrekenen-g1443-2": {
-   "pictures": [],
-   "words": []
-  },
-  "hoofdrekenen-g1443-3": {
-   "pictures": [],
-   "words": []
-  },
-  "hoofdrekenen-g1443-4": {
-   "pictures": [],
-   "words": []
-  },
-  "hoofdrekenen-g1445": {
-   "pictures": [],
-   "words": []
-  },
-  "hoofdrekenen-g1445-2": {
-   "pictures": [],
-   "words": []
-  },
-  "hoofdrekenen-g1445-3": {
-   "pictures": [],
-   "words": []
-  },
-  "hoofdrekenen-g1445-4": {
-   "pictures": [],
-   "words": []
-  },
-  "hoofdrekenen-g1445-5": {
-   "pictures": [],
-   "words": []
-  },
-  "hoofdrekenen-g1446": {
+  "hoofdrekenen-g1218-5": {
    "pictures": [],
    "words": [
     "hoofd"
    ]
   },
-  "hoofdrekenen-g1446-2": {
+  "hoofdrekenen-g1218-6": {
+   "pictures": [],
+   "words": [
+    "hoofd"
+   ]
+  },
+  "hoofdrekenen-g1446-3": {
+   "pictures": [],
+   "words": [
+    "hoofd"
+   ]
+  },
+  "hoofdrekenen-g1446-4": {
+   "pictures": [],
+   "words": [
+    "hoofd"
+   ]
+  },
+  "hoofdrekenen-g1446-5": {
    "pictures": [],
    "words": [
     "hoofd"
@@ -13035,18 +13504,6 @@
   "hoofdrekenen-g1448": {
    "pictures": [],
    "words": []
-  },
-  "hoofdrekenen-g1558-2": {
-   "pictures": [],
-   "words": [
-    "hoofd"
-   ]
-  },
-  "hoofdrekenen-g1558-3": {
-   "pictures": [],
-   "words": [
-    "hoofd"
-   ]
   },
   "hoofdrekenen-g1558-4": {
    "pictures": [],
@@ -13059,6 +13516,36 @@
    "words": [
     "hoofd"
    ]
+  },
+  "hoofdrekenen-g1559-3": {
+   "pictures": [],
+   "words": [
+    "hoofd"
+   ]
+  },
+  "hoofdrekenen-g1559-4": {
+   "pictures": [],
+   "words": [
+    "hoofd"
+   ]
+  },
+  "hoofdrekenen-g1559-5": {
+   "pictures": [],
+   "words": [
+    "hoofd"
+   ]
+  },
+  "hoofdrekenen-g1561-3": {
+   "pictures": [],
+   "words": []
+  },
+  "hoofdrekenen-g1561-4": {
+   "pictures": [],
+   "words": []
+  },
+  "hoofdrekenen-g1561-5": {
+   "pictures": [],
+   "words": []
   },
   "human-body-k354": {
    "pictures": [],
@@ -15593,15 +16080,6 @@
     "kalender"
    ]
   },
-  "kalender-lezen-g2296": {
-   "pictures": [
-    "helicopter",
-    "swing"
-   ],
-   "words": [
-    "kalender"
-   ]
-  },
   "kalenderen-g2296-3": {
    "pictures": [
     "cards",
@@ -16665,98 +17143,134 @@
    ],
    "words": []
   },
-  "keersommen-boswezens-g3314-3": {
+  "keersommen-dingen-die-vliegen-g2211-55": {
    "pictures": [
-    "chipmunk",
-    "moose",
-    "turtle",
-    "woodpecker"
+    "bee",
+    "beetle",
+    "eagle",
+    "flamingo"
    ],
    "words": []
   },
-  "keersommen-dieren-g2209": {
+  "keersommen-g1110-2": {
+   "pictures": [],
+   "words": [
+    "domino"
+   ]
+  },
+  "keersommen-g1110-3": {
+   "pictures": [],
+   "words": [
+    "domino"
+   ]
+  },
+  "keersommen-g1110-4": {
+   "pictures": [],
+   "words": [
+    "domino"
+   ]
+  },
+  "keersommen-g1110-5": {
+   "pictures": [],
+   "words": [
+    "domino"
+   ]
+  },
+  "keersommen-g1110-6": {
+   "pictures": [],
+   "words": [
+    "domino"
+   ]
+  },
+  "keersommen-groenten-g2212-5": {
    "pictures": [
-    "camel",
-    "seagull",
-    "turtle"
+    "cucumber",
+    "squash",
+    "tomato"
    ],
    "words": []
   },
-  "keersommen-dieren-g3312": {
+  "keersommen-huis-en-natuur-zw-g2209-2": {
    "pictures": [
-    "fox",
-    "reindeer",
-    "whale"
+    "boombox",
+    "door",
+    "plant",
+    "sofa"
    ],
    "words": []
   },
-  "keersommen-fruit-g2211": {
+  "keersommen-huisdieren-g2212-3": {
+   "pictures": [
+    "cat",
+    "goldfish",
+    "tortoise"
+   ],
+   "words": []
+  },
+  "keersommen-in-de-supermarkt-g2211-54": {
    "pictures": [
     "kiwi",
-    "mango",
+    "potato",
     "strawberry"
    ],
    "words": []
   },
-  "keersommen-fruit-g3309": {
+  "keersommen-kleding-g3312-4": {
    "pictures": [
-    "nectarine",
-    "strawberry",
-    "watermelon"
+    "shoe",
+    "uniform"
    ],
    "words": []
   },
-  "keersommen-fruit-g3314": {
+  "keersommen-onderwijs-zw-g2212-6": {
    "pictures": [
-    "banana",
-    "blackberry",
-    "pineapple"
+    "notebook",
+    "palette",
+    "pen",
+    "umbrella"
    ],
    "words": []
   },
-  "keersommen-g3313": {
-   "pictures": [],
-   "words": []
-  },
-  "keersommen-objecten-zw-k639": {
+  "keersommen-postkantoor-k639-4": {
    "pictures": [
-    "bucket",
-    "comb",
-    "shorts",
-    "sneaker"
+    "delivery",
+    "mailbox"
    ],
    "words": []
   },
-  "keersommen-ontbijt-g3314-4": {
+  "keersommen-reptielen-en-amfibieen-g3312-3": {
    "pictures": [
-    "grapes",
-    "sausage"
+    "chameleon",
+    "frog",
+    "gecko",
+    "salamander"
    ],
    "words": []
   },
-  "keersommen-rond-het-huis-g3314-2": {
+  "keersommen-ruimte-zw-k639-3": {
    "pictures": [
-    "clock",
-    "fence",
-    "stairs",
-    "wardrobe"
+    "meteor",
+    "planet",
+    "rocket",
+    "telescope"
    ],
    "words": []
   },
-  "keersommen-speelgoed-g2212": {
+  "keersommen-sport-zw-2-k639-5": {
    "pictures": [
-    "bucket",
-    "chess",
-    "kite",
-    "sandbox"
+    "basketball",
+    "flag",
+    "skateboard",
+    "volleyball"
    ],
    "words": []
   },
-  "keersommen-voertuigen-g2211": {
+  "keersommen-strand-zw-g2212-4": {
    "pictures": [
-    "canoe",
+    "camera",
+    "lighthouse",
     "sailboat",
-    "tractor"
+    "watermelon"
    ],
    "words": []
   },
@@ -16769,19 +17283,11 @@
    ],
    "words": []
   },
-  "keersommen-voertuigen-g3314": {
+  "keersommen-vogels-g2209-3": {
    "pictures": [
-    "jet",
-    "rocket"
-   ],
-   "words": []
-  },
-  "keersommen-zomer-g3314-5": {
-   "pictures": [
-    "flip-flops",
-    "ladybug",
-    "pool",
-    "sunglasses"
+    "eagle",
+    "parrot",
+    "pelican"
    ],
    "words": []
   },
@@ -16862,14 +17368,6 @@
    "words": []
   },
   "kleines-einmaleins-g3482-5": {
-   "pictures": [],
-   "words": []
-  },
-  "kleuren-op-code-k265": {
-   "pictures": [],
-   "words": []
-  },
-  "kleuren-op-code-k266": {
    "pictures": [],
    "words": []
   },
@@ -17067,18 +17565,6 @@
     "klokke"
    ]
   },
-  "klokkijken-g1148": {
-   "pictures": [],
-   "words": [
-    "klok"
-   ]
-  },
-  "klokkijken-g1148-2": {
-   "pictures": [],
-   "words": [
-    "klok"
-   ]
-  },
   "klokkijken-g1148-3": {
    "pictures": [],
    "words": [
@@ -17091,49 +17577,85 @@
     "klok"
    ]
   },
-  "klokkijken-g1233": {
+  "klokkijken-g1148-5": {
    "pictures": [],
    "words": [
     "klok"
    ]
   },
-  "klokkijken-g1234": {
+  "klokkijken-g1148-6": {
    "pictures": [],
    "words": [
     "klok"
    ]
   },
-  "klokkijken-g1477": {
+  "klokkijken-g1148-7": {
    "pictures": [],
    "words": [
     "klok"
    ]
   },
-  "klokkijken-g1477-2": {
+  "klokkijken-g1148-8": {
    "pictures": [],
    "words": [
     "klok"
    ]
   },
-  "klokkijken-g2250": {
+  "klokkijken-g1233-3": {
    "pictures": [],
    "words": [
     "klok"
    ]
   },
-  "klokkijken-g2250-2": {
+  "klokkijken-g1233-4": {
    "pictures": [],
    "words": [
     "klok"
    ]
   },
-  "klokkijken-g3344": {
+  "klokkijken-g1234-2": {
+   "pictures": [],
+   "words": [
+    "klok"
+   ]
+  },
+  "klokkijken-g1234-3": {
+   "pictures": [],
+   "words": [
+    "klok"
+   ]
+  },
+  "klokkijken-g2250-3": {
+   "pictures": [],
+   "words": [
+    "klok"
+   ]
+  },
+  "klokkijken-g2250-4": {
+   "pictures": [],
+   "words": [
+    "klok"
+   ]
+  },
+  "klokkijken-g3344-3": {
    "pictures": [],
    "words": [
     "klokken"
    ]
   },
-  "klokkijken-g3356": {
+  "klokkijken-g3344-4": {
+   "pictures": [],
+   "words": [
+    "klokken"
+   ]
+  },
+  "klokkijken-g3356-3": {
+   "pictures": [],
+   "words": [
+    "klok"
+   ]
+  },
+  "klokkijken-g3356-4": {
    "pictures": [],
    "words": [
     "klok"
@@ -22052,6 +22574,37 @@
     "spade"
    ]
   },
+  "logigrammen-boerderijdieren-g1349-3": {
+   "pictures": [
+    "bee",
+    "horse",
+    "pig",
+    "rabbit",
+    "rooster",
+    "turkey"
+   ],
+   "words": []
+  },
+  "logigrammen-boerderijdieren-g2344-4": {
+   "pictures": [
+    "cow",
+    "goat",
+    "horse",
+    "rabbit"
+   ],
+   "words": []
+  },
+  "logigrammen-boerderijdieren-g2345-2": {
+   "pictures": [
+    "bee",
+    "chicken",
+    "cow",
+    "pig",
+    "rabbit",
+    "rooster"
+   ],
+   "words": []
+  },
   "logigrammen-boerderijdieren-g3378-3": {
    "pictures": [
     "bee",
@@ -22065,10 +22618,80 @@
     "vink"
    ]
   },
-  "logigrammen-fruit-g1349-2": {
+  "logigrammen-dierentuindieren-g1349-5": {
+   "pictures": [
+    "elephant",
+    "giraffe",
+    "koala",
+    "lion",
+    "monkey",
+    "rhinoceros"
+   ],
+   "words": []
+  },
+  "logigrammen-dierentuindieren-g2319-11": {
+   "pictures": [
+    "bear",
+    "camel",
+    "elephant",
+    "lion",
+    "monkey",
+    "panda"
+   ],
+   "words": []
+  },
+  "logigrammen-dierentuindieren-g2344-5": {
+   "pictures": [
+    "camel",
+    "elephant",
+    "giraffe",
+    "kangaroo",
+    "lion",
+    "rhinoceros"
+   ],
+   "words": []
+  },
+  "logigrammen-dierentuindieren-g3378-4": {
+   "pictures": [
+    "elephant",
+    "giraffe",
+    "hippopotamus",
+    "kangaroo",
+    "lion",
+    "panda",
+    "tiger",
+    "zebra"
+   ],
+   "words": [
+    "vink"
+   ]
+  },
+  "logigrammen-dierentuindieren-g3379-4": {
    "pictures": [
     "apple",
+    "giraffe",
+    "kangaroo",
+    "lion",
+    "pear",
+    "strawberry"
+   ],
+   "words": []
+  },
+  "logigrammen-fruit-g1349-6": {
+   "pictures": [
     "banana",
+    "kiwi",
+    "lemon",
+    "pear",
+    "pineapple",
+    "strawberry"
+   ],
+   "words": []
+  },
+  "logigrammen-fruit-g2319-8": {
+   "pictures": [
+    "banana",
+    "kiwi",
     "lemon",
     "pear",
     "pineapple",
@@ -22076,35 +22699,67 @@
    ],
    "words": []
   },
-  "logigrammen-fruit-g2344": {
+  "logigrammen-fruit-g3378-5": {
    "pictures": [
+    "apple",
     "banana",
     "cherry",
     "kiwi",
+    "lemon",
     "pear",
     "pineapple",
-    "strawberry"
+    "watermelon"
+   ],
+   "words": [
+    "vink"
+   ]
+  },
+  "logigrammen-fruit-g3379-5": {
+   "pictures": [
+    "cherry",
+    "dog",
+    "frog",
+    "lemon",
+    "pear",
+    "turtle"
    ],
    "words": []
   },
-  "logigrammen-huisdieren-g3378-2": {
+  "logigrammen-huisdieren-g1349-4": {
    "pictures": [
-    "cat",
     "dog",
-    "fish",
     "frog",
     "mouse",
     "parrot",
     "rabbit",
     "turtle"
    ],
-   "words": [
-    "vink"
-   ]
+   "words": []
   },
-  "logigrammen-speelgoed-g3378": {
+  "logigrammen-huisdieren-g2344-3": {
    "pictures": [
-    "blocks",
+    "dog",
+    "frog",
+    "hamster",
+    "parrot",
+    "rabbit",
+    "turtle"
+   ],
+   "words": []
+  },
+  "logigrammen-huisdieren-g2345-3": {
+   "pictures": [
+    "dog",
+    "hamster",
+    "mouse",
+    "parrot",
+    "rabbit",
+    "turtle"
+   ],
+   "words": []
+  },
+  "logigrammen-speelgoed-g2319-9": {
+   "pictures": [
     "dice",
     "dinosaur",
     "doll",
@@ -22112,26 +22767,36 @@
     "rocket",
     "train"
    ],
-   "words": [
-    "vink"
-   ]
+   "words": []
   },
-  "logigrammen-voertuigen-g1349": {
+  "logigrammen-voertuigen-g2319-10": {
    "pictures": [
     "airplane",
-    "bus",
+    "bicycle",
+    "motorcycle",
+    "submarine",
+    "tractor"
+   ],
+   "words": []
+  },
+  "logigrammen-voertuigen-g2344-6": {
+   "pictures": [
+    "airplane",
+    "bicycle",
     "car",
-    "rocket",
+    "helicopter",
     "submarine"
    ],
    "words": []
   },
-  "logigrammen-voertuigen-g2344-2": {
+  "logigrammen-voertuigen-g3379-3": {
    "pictures": [
     "airplane",
+    "banana",
     "car",
-    "rocket",
-    "submarine"
+    "motorcycle",
+    "strawberry",
+    "watermelon"
    ],
    "words": []
   },
@@ -24330,41 +24995,6 @@
    ],
    "words": []
   },
-  "meetkunde-dieren-g2247": {
-   "pictures": [
-    "bat",
-    "duck",
-    "jaguar",
-    "spider"
-   ],
-   "words": []
-  },
-  "meetkunde-fruit-g2248": {
-   "pictures": [
-    "clementine",
-    "watermelon"
-   ],
-   "words": []
-  },
-  "meetkunde-g2241": {
-   "pictures": [
-    "hexagon",
-    "parallelogram",
-    "rectangle",
-    "square",
-    "trapezoid",
-    "triangle"
-   ],
-   "words": []
-  },
-  "meetkunde-g2241-2": {
-   "pictures": [
-    "hexagon",
-    "square",
-    "triangle"
-   ],
-   "words": []
-  },
   "meetkunde-g2241-3": {
    "pictures": [
     "trapezoid",
@@ -24379,32 +25009,48 @@
    ],
    "words": []
   },
-  "meetkunde-g2245": {
+  "meetkunde-g2241-5": {
+   "pictures": [
+    "hexagon",
+    "rectangle",
+    "triangle"
+   ],
+   "words": []
+  },
+  "meetkunde-g3337-3": {
    "pictures": [],
    "words": []
   },
-  "meetkunde-g3337": {
+  "meetkunde-g3337-4": {
    "pictures": [],
    "words": []
   },
-  "meetkunde-g3339": {
+  "meetkunde-g3339-3": {
    "pictures": [],
    "words": [
     "hek",
     "tuin"
    ]
   },
-  "meetkunde-k075-2": {
-   "pictures": [
-    "hexagon",
-    "pentagon",
-    "triangle"
-   ],
+  "meetkunde-g3339-4": {
+   "pictures": [],
+   "words": [
+    "hek",
+    "tuin"
+   ]
+  },
+  "meetkunde-g3341-3": {
+   "pictures": [],
    "words": []
   },
-  "meetkunde-k075-3": {
+  "meetkunde-g3341-4": {
+   "pictures": [],
+   "words": []
+  },
+  "meetkunde-g3342-3": {
    "pictures": [
-    "pentagon",
+    "oval",
+    "square",
     "triangle"
    ],
    "words": []
@@ -24427,14 +25073,6 @@
   "meetkunde-k075-6": {
    "pictures": [
     "trapezoid",
-    "triangle"
-   ],
-   "words": []
-  },
-  "meetkunde-k076-2": {
-   "pictures": [
-    "pentagon",
-    "rectangle",
     "triangle"
    ],
    "words": []
@@ -24462,10 +25100,41 @@
    ],
    "words": []
   },
-  "meetkunde-k644": {
+  "meetkunde-k076-6": {
+   "pictures": [
+    "pentagon",
+    "square",
+    "trapezoid",
+    "triangle"
+   ],
+   "words": []
+  },
+  "meetkunde-k644-3": {
    "pictures": [
     "can",
     "dice"
+   ],
+   "words": []
+  },
+  "meetkunde-k644-4": {
+   "pictures": [
+    "can",
+    "dice"
+   ],
+   "words": []
+  },
+  "meetkunde-k644-5": {
+   "pictures": [
+    "can",
+    "dice"
+   ],
+   "words": []
+  },
+  "meetkunde-klaslokaal-g2247-4": {
+   "pictures": [
+    "marker",
+    "tape",
+    "whiteboard"
    ],
    "words": []
   },
@@ -24478,6 +25147,30 @@
     "pancake",
     "smoothie",
     "toast"
+   ],
+   "words": []
+  },
+  "meetkunde-rond-het-huis-g2248-3": {
+   "pictures": [
+    "bowl",
+    "comb",
+    "desk",
+    "faucet",
+    "hammer",
+    "hose",
+    "pencil",
+    "plate",
+    "pot",
+    "toilet",
+    "toothpaste"
+   ],
+   "words": []
+  },
+  "meetkunde-zomer-g2247-3": {
+   "pictures": [
+    "cap",
+    "dolphin",
+    "sunglasses"
    ],
    "words": []
   },
@@ -25082,24 +25775,6 @@
    ],
    "words": []
   },
-  "meten-dieren-g1139": {
-   "pictures": [
-    "moose",
-    "whale"
-   ],
-   "words": []
-  },
-  "meten-dieren-g2252": {
-   "pictures": [
-    "cap",
-    "jeans",
-    "scarf"
-   ],
-   "words": [
-    "maatbeker",
-    "maatbekers"
-   ]
-  },
   "meten-dieren-k038": {
    "pictures": [
     "camel",
@@ -25110,23 +25785,57 @@
    ],
    "words": []
   },
-  "meten-fruit-k038": {
+  "meten-dieren-zw-5-g2236-2": {
    "pictures": [
-    "orange",
-    "pear",
-    "pineapple"
+    "chameleon",
+    "whale"
    ],
    "words": []
   },
-  "meten-g2260": {
+  "meten-fruit-g2261-3": {
+   "pictures": [
+    "mango",
+    "orange",
+    "pear",
+    "pineapple",
+    "pomegranate"
+   ],
+   "words": []
+  },
+  "meten-g3345-4": {
    "pictures": [],
+   "words": []
+  },
+  "meten-g3345-5": {
+   "pictures": [],
+   "words": []
+  },
+  "meten-g3493-3": {
+   "pictures": [],
+   "words": [
+    "liniaal",
+    "potloden",
+    "potlood"
+   ]
+  },
+  "meten-groenten-g2252-2": {
+   "pictures": [
+    "carrot",
+    "squash"
+   ],
    "words": [
     "maatbeker",
     "maatbekers"
    ]
   },
-  "meten-g3345-2": {
-   "pictures": [],
+  "meten-kleding-g2261-4": {
+   "pictures": [
+    "dress",
+    "hat",
+    "jacket",
+    "shoe",
+    "sweater"
+   ],
    "words": []
   },
   "meten-oceaanleven-k038-3": {
@@ -25139,13 +25848,16 @@
    ],
    "words": []
   },
-  "meten-voertuigen-g2236": {
+  "meten-voertuigen-g2252": {
    "pictures": [
-    "canoe",
-    "ferry",
-    "subway"
+    "doll",
+    "train",
+    "truck"
    ],
-   "words": []
+   "words": [
+    "maatbeker",
+    "maatbekers"
+   ]
   },
   "meten-voertuigen-k038-4": {
    "pictures": [
@@ -25157,19 +25869,12 @@
    ],
    "words": []
   },
-  "meten-vormen-g1139": {
+  "meten-zomer-g2236-3": {
    "pictures": [
-    "circle",
-    "oval",
-    "trapezoid"
-   ],
-   "words": []
-  },
-  "meten-vormen-g2236": {
-   "pictures": [
-    "parallelogram",
-    "rectangle",
-    "trapezoid"
+    "pool",
+    "rainbow",
+    "sand",
+    "sunglasses"
    ],
    "words": []
   },
@@ -28382,33 +29087,18 @@
    "pictures": [],
    "words": []
   },
-  "patronen-dieren-g1155": {
+  "patronen-fruit-k052": {
    "pictures": [
-    "camel",
-    "duck",
-    "elephant",
-    "giraffe",
-    "hippopotamus",
-    "koala",
-    "moose",
-    "owl",
-    "penguin",
-    "rabbit",
-    "seagull"
+    "pineapple",
+    "pomegranate",
+    "strawberry"
    ],
    "words": []
   },
-  "patronen-fruit-g1155": {
+  "patronen-fruit-k053": {
    "pictures": [
-    "apricot",
-    "banana",
-    "cranberry",
-    "kiwi",
-    "lemon",
-    "pomegranate",
-    "raspberry",
-    "strawberry",
-    "watermelon"
+    "peach",
+    "pear"
    ],
    "words": []
   },
@@ -28426,19 +29116,24 @@
    ],
    "words": []
   },
-  "patronen-vormen-k049": {
+  "patronen-voertuigen-k048": {
    "pictures": [
-    "circle",
-    "cube",
-    "cylinder",
-    "hexagon",
-    "oval",
-    "parallelogram",
-    "pyramid",
-    "rectangle",
-    "sphere",
-    "square",
-    "triangle"
+    "bicycle",
+    "car",
+    "construction-crane",
+    "forklift",
+    "rocket",
+    "submarine",
+    "subway"
+   ],
+   "words": []
+  },
+  "patronen-voertuigen-k053": {
+   "pictures": [
+    "excavator",
+    "ferry",
+    "subway",
+    "taxi"
    ],
    "words": []
   },
@@ -29252,57 +29947,10 @@
    "pictures": [],
    "words": []
   },
-  "plaatjes-rekenen-accessoires-g1444-2": {
+  "plaatjes-rekenen-fruit-g1104": {
    "pictures": [
-    "belt",
-    "headband",
-    "mask",
-    "sock"
-   ],
-   "words": []
-  },
-  "plaatjes-rekenen-dieren-g1103": {
-   "pictures": [
-    "bat",
-    "duck",
-    "elephant",
-    "reindeer"
-   ],
-   "words": []
-  },
-  "plaatjes-rekenen-dieren-g1112": {
-   "pictures": [
-    "elephant",
-    "owl",
-    "reindeer",
-    "swan"
-   ],
-   "words": []
-  },
-  "plaatjes-rekenen-gereedschap-zw-g1444": {
-   "pictures": [
-    "axe",
-    "hammer",
-    "pliers",
-    "sickle"
-   ],
-   "words": []
-  },
-  "plaatjes-rekenen-speelgoed-g1101": {
-   "pictures": [
-    "cards",
-    "crayons",
-    "dinosaur",
-    "rocket"
-   ],
-   "words": []
-  },
-  "plaatjes-rekenen-speelgoed-g1115": {
-   "pictures": [
-    "balloon",
-    "chess",
-    "dice",
-    "robot"
+    "blackberry",
+    "watermelon"
    ],
    "words": []
   },
@@ -29312,15 +29960,6 @@
     "pigeon",
     "toucan",
     "woodpecker"
-   ],
-   "words": []
-  },
-  "plaatjes-rekenen-vormen-g1115": {
-   "pictures": [
-    "circle",
-    "cone",
-    "pentagon",
-    "rectangle"
    ],
    "words": []
   },
@@ -29546,29 +30185,6 @@
    "pictures": [],
    "words": []
   },
-  "positiewoorden-dieren-k064": {
-   "pictures": [
-    "donkey",
-    "duck",
-    "elephant",
-    "fish",
-    "horse",
-    "moose",
-    "reindeer",
-    "swan",
-    "turtle",
-    "zebra"
-   ],
-   "words": []
-  },
-  "positiewoorden-dieren-k065": {
-   "pictures": [
-    "cat",
-    "penguin",
-    "woodpecker"
-   ],
-   "words": []
-  },
   "positiewoorden-speelgoed-k067": {
    "pictures": [
     "cards",
@@ -29576,30 +30192,6 @@
     "crayons",
     "rocket",
     "scooter"
-   ],
-   "words": []
-  },
-  "positiewoorden-voertuigen-k067": {
-   "pictures": [
-    "canoe",
-    "car",
-    "rocket"
-   ],
-   "words": []
-  },
-  "positiewoorden-vormen-k064": {
-   "pictures": [
-    "circle",
-    "cube",
-    "cylinder",
-    "heart",
-    "heptagon",
-    "hexagon",
-    "oval",
-    "pentagon",
-    "pyramid",
-    "rectangle",
-    "trapezoid"
    ],
    "words": []
   },
@@ -31105,35 +31697,97 @@
     "strumpor"
    ]
   },
-  "rangtelwoorden-dierentuindieren-g1315": {
+  "rangtelwoorden-accessoires-k320-54": {
+   "pictures": [
+    "apron",
+    "backpack",
+    "belt",
+    "crown",
+    "glove",
+    "handbag",
+    "medal",
+    "mitten",
+    "scarf",
+    "sock",
+    "sunglasses",
+    "tiara",
+    "tie",
+    "wand"
+   ],
+   "words": []
+  },
+  "rangtelwoorden-activiteiten-k320-55": {
+   "pictures": [
+    "baking",
+    "dancing",
+    "fishing",
+    "hiking",
+    "photography",
+    "puzzle",
+    "reading",
+    "skiing",
+    "theater"
+   ],
+   "words": []
+  },
+  "rangtelwoorden-dieren-k320": {
    "pictures": [
     "bat",
-    "bear",
     "camel",
-    "gazelle",
-    "giraffe",
-    "koala",
-    "lion",
-    "meerkat",
+    "cat",
+    "fish",
+    "hippopotamus",
+    "iguana",
+    "jaguar",
+    "moose",
     "orangutan",
-    "panda",
-    "rhinoceros",
-    "seal",
-    "sloth",
+    "rabbit",
+    "raccoon",
+    "reindeer",
+    "sheep",
+    "tiger",
+    "turtle",
+    "woodpecker",
     "zebra"
    ],
    "words": []
   },
-  "rangtelwoorden-reptielen-en-amfibieen-g1315-2": {
+  "rangtelwoorden-dingen-die-vliegen-k320-53": {
    "pictures": [
-    "alligator",
-    "chameleon",
-    "frog",
-    "gecko",
-    "iguana",
-    "salamander",
-    "tortoise",
-    "turtle"
+    "airplane",
+    "balloon",
+    "bee",
+    "beetle",
+    "butterfly",
+    "dragonfly",
+    "flamingo",
+    "helicopter",
+    "mosquito",
+    "robin"
+   ],
+   "words": []
+  },
+  "rangtelwoorden-in-de-supermarkt-k320-52": {
+   "pictures": [
+    "bacon",
+    "cart",
+    "cereal",
+    "cherry",
+    "corn",
+    "donut",
+    "garlic",
+    "jam",
+    "kiwi",
+    "lemon",
+    "lettuce",
+    "milk",
+    "orange",
+    "pear",
+    "rice",
+    "salt",
+    "strawberry",
+    "tomato",
+    "water"
    ],
    "words": []
   },
@@ -33360,15 +34014,20 @@
     "zahn"
    ]
   },
-  "rekenen-met-geld-accessoires-g2293-2": {
+  "rekenen-met-geld-fruit-g2292": {
    "pictures": [
-    "glove",
-    "medal",
-    "necklace",
-    "ring",
-    "sunglasses"
+    "apple",
+    "avocado",
+    "kiwi",
+    "lemon"
    ],
    "words": []
+  },
+  "rekenen-met-geld-g1229-4": {
+   "pictures": [],
+   "words": [
+    "portemonnee"
+   ]
   },
   "rekenen-met-geld-g1230": {
    "pictures": [],
@@ -33376,29 +34035,56 @@
     "portemonnee"
    ]
   },
-  "rekenen-met-geld-muziek-g2293-3": {
+  "rekenen-met-geld-g1230-2": {
+   "pictures": [],
+   "words": [
+    "portemonnee"
+   ]
+  },
+  "rekenen-met-geld-in-de-supermarkt-g2291-3": {
    "pictures": [
-    "accordion",
-    "drum",
-    "harp",
-    "piano"
+    "carrot",
+    "corn",
+    "sauce",
+    "soda",
+    "tomato"
    ],
    "words": []
   },
-  "rekenpiramides-g1266": {
-   "pictures": [],
+  "rekenen-met-geld-in-de-supermarkt-g2293-5": {
+   "pictures": [
+    "broccoli",
+    "cherry",
+    "oil",
+    "orange",
+    "pizza"
+   ],
    "words": []
   },
-  "rekenpiramides-g1267": {
-   "pictures": [],
+  "rekenen-met-geld-kleding-g2293-4": {
+   "pictures": [
+    "apron",
+    "hoodie",
+    "pajamas",
+    "swimsuit"
+   ],
    "words": []
   },
-  "rekenpiramides-g2313": {
-   "pictures": [],
+  "rekenen-met-geld-muziek-g2291-4": {
+   "pictures": [
+    "saxophone",
+    "trumpet",
+    "xylophone"
+   ],
    "words": []
   },
-  "rekenpiramides-g2313-2": {
-   "pictures": [],
+  "rekenen-met-geld-muziek-g2292-2": {
+   "pictures": [
+    "piano",
+    "saxophone",
+    "violin",
+    "xylophone"
+   ],
    "words": []
   },
   "reproduction-sur-quadrillage-k286": {
@@ -38347,19 +39033,7 @@
     "solar"
    ]
   },
-  "sommen-onder-elkaar-g2251": {
-   "pictures": [],
-   "words": []
-  },
   "sommen-onder-elkaar-g2251-2": {
-   "pictures": [],
-   "words": []
-  },
-  "sommen-onder-elkaar-g3359": {
-   "pictures": [],
-   "words": []
-  },
-  "sommen-onder-elkaar-g3359-2": {
    "pictures": [],
    "words": []
   },
@@ -38367,7 +39041,7 @@
    "pictures": [],
    "words": []
   },
-  "sommenfamilies-g1209": {
+  "sommen-onder-elkaar-g3359-4": {
    "pictures": [],
    "words": []
   },
@@ -38383,11 +39057,11 @@
    "pictures": [],
    "words": []
   },
-  "sommenfamilies-g1219-2": {
+  "sommenfamilies-g1209-5": {
    "pictures": [],
    "words": []
   },
-  "sommenfamilies-g1219-3": {
+  "sommenfamilies-g1209-6": {
    "pictures": [],
    "words": []
   },
@@ -38395,7 +39069,39 @@
    "pictures": [],
    "words": []
   },
-  "sommenfamilies-g1220-2": {
+  "sommenfamilies-g1219-5": {
+   "pictures": [],
+   "words": []
+  },
+  "sommenfamilies-g1219-6": {
+   "pictures": [],
+   "words": []
+  },
+  "sommenfamilies-g1220-4": {
+   "pictures": [],
+   "words": []
+  },
+  "sommenfamilies-g1220-5": {
+   "pictures": [],
+   "words": []
+  },
+  "sommenfamilies-g1220-6": {
+   "pictures": [],
+   "words": []
+  },
+  "sommenfamilies-g1221-3": {
+   "pictures": [],
+   "words": []
+  },
+  "sommenfamilies-g1221-4": {
+   "pictures": [],
+   "words": []
+  },
+  "sommenfamilies-g1221-5": {
+   "pictures": [],
+   "words": []
+  },
+  "sommenfamilies-g1221-6": {
    "pictures": [],
    "words": []
   },
@@ -39500,22 +40206,6 @@
    ],
    "words": []
   },
-  "sorteren-speelgoed-g1160": {
-   "pictures": [
-    "airplane",
-    "chess",
-    "lego"
-   ],
-   "words": []
-  },
-  "sorteren-vormen-g1160": {
-   "pictures": [
-    "cone",
-    "pyramid",
-    "trapezoid"
-   ],
-   "words": []
-  },
   "sound-boxes-beach-g1312-4": {
    "pictures": [
     "bucket",
@@ -39926,15 +40616,6 @@
     "kat"
    ]
   },
-  "spiegelen-g2264": {
-   "pictures": [],
-   "words": [
-    "krab",
-    "paraplu",
-    "tulp",
-    "zon"
-   ]
-  },
   "spiegelen-g2266": {
    "pictures": [],
    "words": [
@@ -39942,19 +40623,47 @@
     "vlinder"
    ]
   },
-  "splitsen-k273": {
+  "spiegelen-g2267": {
    "pictures": [],
-   "words": []
-  },
-  "splitsen-k274": {
-   "pictures": [],
-   "words": []
-  },
-  "splitsen-k274-2": {
-   "pictures": [],
-   "words": []
+   "words": [
+    "appel",
+    "kroon",
+    "paddenstoel"
+   ]
   },
   "splitsen-k274-3": {
+   "pictures": [],
+   "words": []
+  },
+  "splitsen-k274-4": {
+   "pictures": [],
+   "words": []
+  },
+  "splitsen-k274-5": {
+   "pictures": [],
+   "words": []
+  },
+  "splitsen-k274-6": {
+   "pictures": [],
+   "words": []
+  },
+  "splitsen-k276-3": {
+   "pictures": [],
+   "words": []
+  },
+  "splitsen-k276-4": {
+   "pictures": [],
+   "words": []
+  },
+  "splitsen-k276-5": {
+   "pictures": [],
+   "words": []
+  },
+  "splitsen-k276-6": {
+   "pictures": [],
+   "words": []
+  },
+  "splitsen-k414-3": {
    "pictures": [],
    "words": []
   },
@@ -41425,20 +42134,6 @@
     "table"
    ]
   },
-  "tafels-oefenen-g3358-3": {
-   "pictures": [],
-   "words": [
-    "hoofd",
-    "tafels"
-   ]
-  },
-  "tafels-oefenen-g3358-4": {
-   "pictures": [],
-   "words": [
-    "hoofd",
-    "tafels"
-   ]
-  },
   "tafels-oefenen-g3358-5": {
    "pictures": [],
    "words": [
@@ -41453,21 +42148,56 @@
     "tafels"
    ]
   },
-  "tafels-oefenen-g3364": {
-   "pictures": [],
-   "words": [
-    "hoofd",
-    "tafel"
-   ]
-  },
-  "tafels-oefenen-g3364-2": {
-   "pictures": [],
-   "words": [
-    "hoofd",
-    "tafel"
-   ]
-  },
   "tafels-oefenen-g3364-3": {
+   "pictures": [],
+   "words": [
+    "hoofd",
+    "tafel"
+   ]
+  },
+  "tafels-oefenen-g3366-3": {
+   "pictures": [],
+   "words": [
+    "hoofd",
+    "tafel"
+   ]
+  },
+  "tafels-oefenen-g3367-3": {
+   "pictures": [],
+   "words": [
+    "hoofd",
+    "tafel"
+   ]
+  },
+  "tafels-oefenen-g3368-3": {
+   "pictures": [],
+   "words": [
+    "hoofd",
+    "tafel"
+   ]
+  },
+  "tafels-oefenen-g3402-3": {
+   "pictures": [],
+   "words": [
+    "hoofd",
+    "tafel"
+   ]
+  },
+  "tafels-oefenen-g3403-3": {
+   "pictures": [],
+   "words": [
+    "hoofd",
+    "tafel"
+   ]
+  },
+  "tafels-oefenen-g3404-3": {
+   "pictures": [],
+   "words": [
+    "hoofd",
+    "tafel"
+   ]
+  },
+  "tafels-oefenen-g3405-3": {
    "pictures": [],
    "words": [
     "hoofd",
@@ -41478,7 +42208,15 @@
    "pictures": [],
    "words": []
   },
-  "tafels-oefenen-g3410-2": {
+  "tafels-oefenen-g3491-3": {
+   "pictures": [],
+   "words": []
+  },
+  "tafels-oefenen-g3491-4": {
+   "pictures": [],
+   "words": []
+  },
+  "tafels-oefenen-g3491-5": {
    "pictures": [],
    "words": []
   },
@@ -41986,10 +42724,6 @@
    ],
    "words": []
   },
-  "tekeningen-overtrekken-g1432-7": {
-   "pictures": [],
-   "words": []
-  },
   "telle-bilder-desserter-og-godteri-k444-4": {
    "pictures": [
     "donut",
@@ -42159,35 +42893,20 @@
    ],
    "words": []
   },
-  "tellen-met-plaatjes-bakkerij-k444-4": {
+  "tellen-met-plaatjes-dieren-k007": {
    "pictures": [
-    "cookie",
-    "tart"
+    "donkey",
+    "owl",
+    "turtle"
    ],
    "words": []
   },
-  "tellen-met-plaatjes-dieren-k002": {
+  "tellen-met-plaatjes-dieren-k011": {
    "pictures": [
-    "fish",
-    "horse",
-    "orangutan",
-    "panda",
-    "reindeer",
+    "hippopotamus",
+    "monkey",
+    "snail",
     "swan"
-   ],
-   "words": []
-  },
-  "tellen-met-plaatjes-dieren-k012": {
-   "pictures": [
-    "moose",
-    "watermelon"
-   ],
-   "words": []
-  },
-  "tellen-met-plaatjes-dieren-k013": {
-   "pictures": [
-    "elephant",
-    "fish"
    ],
    "words": []
   },
@@ -42198,77 +42917,52 @@
    ],
    "words": []
   },
-  "tellen-met-plaatjes-fruit-k002": {
+  "tellen-met-plaatjes-dieren-k060": {
    "pictures": [
-    "coconut",
-    "lemon",
-    "peach"
+    "camel",
+    "panda",
+    "seagull"
    ],
    "words": []
   },
-  "tellen-met-plaatjes-fruit-k011": {
+  "tellen-met-plaatjes-fruit-k060": {
    "pictures": [
-    "banana",
-    "blackberry",
-    "pear",
-    "pomegranate"
-   ],
-   "words": []
-  },
-  "tellen-met-plaatjes-fruit-k013": {
-   "pictures": [
-    "kiwi"
-   ],
-   "words": []
-  },
-  "tellen-met-plaatjes-k070": {
-   "pictures": [
-    "moon",
-    "oval",
-    "rectangle"
-   ],
-   "words": []
-  },
-  "tellen-met-plaatjes-kleding-zw-k444-3": {
-   "pictures": [
-    "boots",
-    "mittens",
-    "sock",
-    "sunglasses"
-   ],
-   "words": []
-  },
-  "tellen-met-plaatjes-speelgoed-k006": {
-   "pictures": [
-    "blocks",
-    "crayons",
-    "dice",
-    "truck"
-   ],
-   "words": []
-  },
-  "tellen-met-plaatjes-vormen-k006": {
-   "pictures": [
-    "cube",
-    "hexagon",
-    "parallelogram",
-    "sphere"
-   ],
-   "words": []
-  },
-  "tellen-met-plaatjes-vormen-k012": {
-   "pictures": [
-    "heart",
+    "nectarine",
+    "pineapple",
     "watermelon"
    ],
    "words": []
   },
-  "tellen-met-plaatjes-vormen-k028": {
+  "tellen-met-plaatjes-huis-en-natuur-zw-k443-5": {
    "pictures": [
-    "cylinder",
-    "heart",
-    "hexagon",
-    "moon"
+    "chair",
+    "fan",
+    "plant",
+    "teacup"
+   ],
+   "words": []
+  },
+  "tellen-met-plaatjes-huis-zw-k444-5": {
+   "pictures": [
+    "cactus",
+    "dresser",
+    "pot",
+    "refrigerator"
+   ],
+   "words": []
+  },
+  "tellen-met-plaatjes-klaslokaal-k443-4": {
+   "pictures": [
+    "map"
+   ],
+   "words": []
+  },
+  "tellen-met-plaatjes-vormen-k007": {
+   "pictures": [
+    "circle",
+    "pentagon",
+    "sphere",
+    "triangle"
    ],
    "words": []
   },
@@ -42277,14 +42971,6 @@
     "cube",
     "hexagon",
     "trapezoid"
-   ],
-   "words": []
-  },
-  "tellen-met-plaatjes-zeeleven-zw-2-k445": {
-   "pictures": [
-    "jellyfish",
-    "seahorse",
-    "starfish"
    ],
    "words": []
   },
@@ -42420,36 +43106,21 @@
     "clock"
    ]
   },
-  "tienraam-beroepen-k637-2": {
-   "pictures": [],
-   "words": []
-  },
-  "tienraam-dieren-k018": {
-   "pictures": [
-    "elephant",
-    "rabbit",
-    "raccoon",
-    "whale"
-   ],
-   "words": []
-  },
-  "tienraam-fruit-k018": {
+  "tienraam-fruit-k004": {
    "pictures": [
     "apple",
-    "banana",
-    "watermelon"
+    "orange",
+    "raspberry"
    ],
-   "words": []
+   "words": [
+    "raam"
+   ]
   },
-  "tienraam-g1106": {
+  "tienraam-groenten-k637-4": {
    "pictures": [],
    "words": []
   },
-  "tienraam-k017": {
-   "pictures": [],
-   "words": []
-  },
-  "tienraam-zeeleven-zw-2-k637": {
+  "tienraam-keuken-zw-k637-5": {
    "pictures": [],
    "words": []
   },
@@ -42944,13 +43615,8 @@
    ],
    "words": []
   },
-  "turven-fruit-k014": {
-   "pictures": [
-    "blackberry",
-    "nectarine",
-    "pomegranate",
-    "watermelon"
-   ],
+  "turven-k025": {
+   "pictures": [],
    "words": []
   },
   "udda-och-jamna-tal-bageri-g1370-2": {
@@ -43160,6 +43826,18 @@
    ],
    "words": []
   },
+  "van-stip-naar-stip-g1285": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-g1285-2": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-g1285-3": {
+   "pictures": [],
+   "words": []
+  },
   "van-stip-naar-stip-g1294": {
    "pictures": [],
    "words": []
@@ -43172,11 +43850,35 @@
    "pictures": [],
    "words": []
   },
-  "van-stip-naar-stip-g2304": {
+  "van-stip-naar-stip-g1294-4": {
    "pictures": [],
    "words": []
   },
-  "van-stip-naar-stip-k285": {
+  "van-stip-naar-stip-g1294-5": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-g2304-3": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-g2304-4": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-g2304-5": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-g2314-2": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-g2314-3": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-g2314-4": {
    "pictures": [],
    "words": []
   },
@@ -43188,11 +43890,19 @@
    "pictures": [],
    "words": []
   },
-  "van-stip-naar-stip-k294": {
+  "van-stip-naar-stip-k285-4": {
    "pictures": [],
    "words": []
   },
-  "van-stip-naar-stip-k294-2": {
+  "van-stip-naar-stip-k285-5": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-k285-6": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-k285-7": {
    "pictures": [],
    "words": []
   },
@@ -43200,7 +43910,35 @@
    "pictures": [],
    "words": []
   },
-  "van-stip-naar-stip-k308": {
+  "van-stip-naar-stip-k294-4": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-k295": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-k295-2": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-k295-3": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-k295-4": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-k296": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-k296-2": {
+   "pictures": [],
+   "words": []
+  },
+  "van-stip-naar-stip-k296-3": {
    "pictures": [],
    "words": []
   },
@@ -44206,16 +44944,20 @@
    "pictures": [],
    "words": []
   },
-  "verdubbelen-en-halveren-dieren-g1270": {
-   "pictures": [
-    "fish"
-   ],
+  "verdubbelen-en-halveren-g1271-3": {
+   "pictures": [],
    "words": []
   },
-  "verdubbelen-en-halveren-fruit-g1287": {
-   "pictures": [
-    "orange"
-   ],
+  "verdubbelen-en-halveren-g1271-4": {
+   "pictures": [],
+   "words": []
+  },
+  "verdubbelen-en-halveren-g1271-5": {
+   "pictures": [],
+   "words": []
+  },
+  "verdubbelen-en-halveren-g1271-6": {
+   "pictures": [],
    "words": []
   },
   "verdubbelen-en-halveren-g1298": {
@@ -44226,12 +44968,18 @@
    "pictures": [],
    "words": []
   },
-  "verdubbelen-en-halveren-g1449": {
+  "verdubbelen-en-halveren-g1449-3": {
    "pictures": [],
    "words": []
   },
-  "verdubbelen-en-halveren-g1449-2": {
+  "verdubbelen-en-halveren-g1449-4": {
    "pictures": [],
+   "words": []
+  },
+  "verdubbelen-en-halveren-huishouden-zw-g1287-6": {
+   "pictures": [
+    "plant"
+   ],
    "words": []
   },
   "verdubbelen-en-halveren-klaslokaal-g1287-3": {
@@ -44240,104 +44988,74 @@
    ],
    "words": []
   },
-  "verdubbelen-en-halveren-vogels-z-w-2-g1287-2": {
+  "verdubbelen-en-halveren-oceaanleven-g1270-3": {
    "pictures": [
-    "toucan"
+    "clownfish"
    ],
    "words": []
   },
-  "verhaaltjessommen-accessoires-g1240-5": {
+  "verdubbelen-en-halveren-voedsel-zw-g1287-4": {
    "pictures": [
-    "beanie",
-    "crown"
+    "cupcake"
    ],
-   "words": [
-    "kronen",
-    "mutsen"
-   ]
+   "words": []
   },
-  "verhaaltjessommen-accessoires-g1570-2": {
+  "verdubbelen-en-halveren-weer-g1270-5": {
+   "pictures": [],
+   "words": []
+  },
+  "verdubbelen-en-halveren-ziekenhuis-g1287-5": {
    "pictures": [
-    "beanie",
-    "mitten",
-    "wallet"
+    "bed"
+   ],
+   "words": []
+  },
+  "verhaaltjessommen-bakkerij-g3370-3": {
+   "pictures": [
+    "cake",
+    "pie"
    ],
    "words": [
     "mand",
-    "mutsen",
-    "portemonnees",
-    "tafel",
-    "wanten"
+    "manden",
+    "taarten"
    ]
   },
-  "verhaaltjessommen-desserts-en-snoep-g1570-4": {
+  "verhaaltjessommen-desserts-en-snoep-g1568-4": {
    "pictures": [
-    "brownie",
-    "pie",
+    "donut",
+    "pudding",
     "waffle"
    ],
    "words": [
-    "brownies",
-    "mand",
-    "taarten",
-    "tafel",
+    "donuts",
+    "puddingen",
     "wafels"
    ]
   },
-  "verhaaltjessommen-dieren-g3371": {
+  "verhaaltjessommen-fruit-g3370": {
    "pictures": [
-    "fox",
-    "koala"
+    "avocado",
+    "mango"
    ],
    "words": [
-    "koala's",
-    "vossen"
+    "avocado's",
+    "mango's"
    ]
   },
-  "verhaaltjessommen-fruit-g1240": {
-   "pictures": [
-    "nectarine",
-    "strawberry"
-   ],
-   "words": [
-    "aardbeien",
-    "nectarines"
-   ]
-  },
-  "verhaaltjessommen-fruit-g3485-4": {
-   "pictures": [],
-   "words": [
-    "appels",
-    "citroenen",
-    "sinaasappels",
-    "vrachtwagen"
-   ]
-  },
-  "verhaaltjessommen-fruit-zw-g3371-2": {
-   "pictures": [
-    "apple",
-    "pear"
-   ],
-   "words": [
-    "appels",
-    "mand",
-    "manden",
-    "peren"
-   ]
-  },
-  "verhaaltjessommen-g2518": {
+  "verhaaltjessommen-g2518-3": {
    "pictures": [
     "fence",
-    "scarf",
-    "tape"
+    "hose"
    ],
    "words": [
     "hek",
-    "plakband",
-    "sjaal"
+    "lint",
+    "slang",
+    "tuin"
    ]
   },
-  "verhaaltjessommen-g2518-2": {
+  "verhaaltjessommen-g2518-4": {
    "pictures": [
     "fence",
     "hose"
@@ -44348,70 +45066,90 @@
     "slang"
    ]
   },
-  "verhaaltjessommen-groenten-g3485-3": {
-   "pictures": [],
-   "words": [
-    "aardappels",
-    "tomaten",
-    "uien",
-    "vrachtwagen"
-   ]
-  },
-  "verhaaltjessommen-keuken-zw-g1240-6": {
+  "verhaaltjessommen-groenten-g3370-5": {
    "pictures": [
-    "fork",
-    "jar"
+    "potato",
+    "pumpkin"
    ],
    "words": [
-    "potten",
+    "aardappels",
+    "pompoenen"
+   ]
+  },
+  "verhaaltjessommen-groenten-zw-g1567-5": {
+   "pictures": [
+    "eggplant",
+    "potato",
+    "pumpkin"
+   ],
+   "words": [
+    "aardappels",
+    "aubergines",
+    "mand",
+    "pompoenen",
+    "tafel"
+   ]
+  },
+  "verhaaltjessommen-groenten-zw-g3371-4": {
+   "pictures": [
+    "carrot",
+    "cucumber"
+   ],
+   "words": [
+    "komkommers",
+    "wortels"
+   ]
+  },
+  "verhaaltjessommen-keuken-zw-g1568-5": {
+   "pictures": [
+    "fork",
+    "plate",
+    "whisk"
+   ],
+   "words": [
+    "gardes",
     "vorken"
    ]
   },
-  "verhaaltjessommen-klaslokaal-z-w-g1570": {
+  "verhaaltjessommen-speelgoed-g3371-3": {
    "pictures": [
-    "marker",
-    "notebook",
-    "pencil"
+    "balloon"
    ],
    "words": [
-    "mand",
-    "potloden",
-    "schriften",
-    "stiften",
-    "tafel"
+    "ballonnen"
    ]
   },
-  "verhaaltjessommen-speelgoed-g3485": {
-   "pictures": [],
-   "words": [
-    "auto's",
-    "ballonnen",
-    "vrachtwagen"
-   ]
-  },
-  "verhaaltjessommen-speelgoed-zw-g1240-2": {
+  "verhaaltjessommen-speelgoed-zw-2-g3370-4": {
    "pictures": [
-    "airplane",
-    "car"
+    "trumpet",
+    "xylophone"
    ],
    "words": [
-    "auto's",
-    "tas",
-    "vliegtuigen"
+    "trompetten",
+    "xylofonen"
    ]
   },
-  "verhaaltjessommen-voedsel-zw-2-g1570-3": {
+  "verhaaltjessommen-voedsel-zw-2-g1568-3": {
    "pictures": [
+    "croissant",
     "lollipop",
-    "sandwich",
-    "taco"
+    "pizza"
    ],
    "words": [
-    "boterhammen",
+    "croissants",
     "lolly's",
-    "mand",
-    "taco's",
+    "pizza's",
     "tafel"
+   ]
+  },
+  "verhaaltjessommen-voedsel-zw-2-g3370-2": {
+   "pictures": [
+    "donut",
+    "hamburger"
+   ],
+   "words": [
+    "donuts",
+    "hamburgers"
    ]
   },
   "verkehrserziehung-g1384": {
@@ -44541,15 +45279,49 @@
    "pictures": [],
    "words": []
   },
-  "verschillen-zoeken-g1413": {
+  "verschillen-zoeken-g1412-12": {
    "pictures": [],
    "words": []
   },
-  "verschillen-zoeken-g1413-10": {
+  "verschillen-zoeken-g1412-13": {
+   "pictures": [],
+   "words": [
+    "rivier"
+   ]
+  },
+  "verschillen-zoeken-g1412-14": {
    "pictures": [],
    "words": []
   },
-  "verschillen-zoeken-g1413-11": {
+  "verschillen-zoeken-g1412-15": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-g1412-16": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-g1413-13": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-g1413-14": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-g1413-15": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-g1413-16": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-g1413-17": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-g1413-18": {
    "pictures": [],
    "words": []
   },
@@ -44565,25 +45337,45 @@
     "zon"
    ]
   },
-  "verschillen-zoeken-g1415": {
+  "verschillen-zoeken-g1414-9": {
    "pictures": [],
-   "words": []
-  },
-  "verschillen-zoeken-g1415-11": {
-   "pictures": [],
-   "words": []
+   "words": [
+    "hert",
+    "konijn",
+    "paddenstoel",
+    "vink",
+    "vlinder"
+   ]
   },
   "verschillen-zoeken-g1415-12": {
    "pictures": [],
    "words": []
   },
-  "verschillen-zoeken-g2388": {
+  "verschillen-zoeken-g1415-13": {
    "pictures": [],
-   "words": [
-    "tuin"
-   ]
+   "words": []
   },
-  "verschillen-zoeken-g2388-4": {
+  "verschillen-zoeken-g1415-14": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-g1415-15": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-g1415-16": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-g1415-17": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-g1415-18": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-g1415-19": {
    "pictures": [],
    "words": []
   },
@@ -44593,22 +45385,41 @@
     "bos"
    ]
   },
-  "verschillen-zoeken-g2389": {
+  "verschillen-zoeken-g2388-6": {
    "pictures": [],
    "words": [
-    "bloem",
-    "olifant",
-    "vogel",
-    "wolk",
+    "tuin"
+   ]
+  },
+  "verschillen-zoeken-g2389-10": {
+   "pictures": [],
+   "words": [
+    "beer",
+    "bever",
+    "boot",
+    "tent",
+    "zon",
+    "zwaan"
+   ]
+  },
+  "verschillen-zoeken-g2389-11": {
+   "pictures": [],
+   "words": [
+    "flamingo",
+    "koala",
+    "leeuw",
+    "luipaard",
+    "yak",
     "zon"
    ]
   },
-  "verschillen-zoeken-g2389-8": {
+  "verschillen-zoeken-g2389-12": {
    "pictures": [],
    "words": [
+    "auto",
     "bloem",
-    "schildpad",
-    "wolk",
+    "kat",
+    "vlinder",
     "zon"
    ]
   },
@@ -44635,7 +45446,7 @@
    "pictures": [],
    "words": []
   },
-  "verschillen-zoeken-k399": {
+  "verschillen-zoeken-k398-7": {
    "pictures": [],
    "words": []
   },
@@ -44643,7 +45454,35 @@
    "pictures": [],
    "words": []
   },
+  "verschillen-zoeken-k399-11": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-k399-12": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-k399-13": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-k399-14": {
+   "pictures": [],
+   "words": []
+  },
   "verschillen-zoeken-k399-9": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-k400": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-k400-5": {
+   "pictures": [],
+   "words": []
+  },
+  "verschillen-zoeken-k400-6": {
    "pictures": [],
    "words": []
   },
@@ -44814,6 +45653,85 @@
    ],
    "words": []
   },
+  "visueel-koppelen-desserts-en-snoep-k057-5": {
+   "pictures": [
+    "brownie",
+    "cake",
+    "cupcake",
+    "lollipop",
+    "popsicle"
+   ],
+   "words": []
+  },
+  "visueel-koppelen-k078": {
+   "pictures": [
+    "moon",
+    "oval",
+    "parallelogram",
+    "pentagon",
+    "sphere",
+    "trapezoid"
+   ],
+   "words": []
+  },
+  "visueel-koppelen-keukengerei-k057-2": {
+   "pictures": [
+    "glass",
+    "lid",
+    "microwave",
+    "tongs"
+   ],
+   "words": []
+  },
+  "visueel-koppelen-ruimte-k057-4": {
+   "pictures": [
+    "asteroid",
+    "galaxy",
+    "rocket",
+    "satellite"
+   ],
+   "words": []
+  },
+  "visueel-koppelen-speelgoed-k058": {
+   "pictures": [
+    "bicycle",
+    "boat",
+    "chess",
+    "shovel",
+    "train",
+    "truck"
+   ],
+   "words": []
+  },
+  "visueel-koppelen-vogels-k057-3": {
+   "pictures": [
+    "eagle",
+    "owl",
+    "penguin",
+    "toucan",
+    "vulture"
+   ],
+   "words": []
+  },
+  "visueel-koppelen-vormen-k058": {
+   "pictures": [
+    "cylinder",
+    "hexagon",
+    "moon",
+    "oval",
+    "rectangle",
+    "triangle"
+   ],
+   "words": []
+  },
+  "visueel-koppelen-winter-k057-6": {
+   "pictures": [
+    "ice",
+    "mittens",
+    "seal"
+   ],
+   "words": []
+  },
   "visuele-logica-bloemen-k068-6": {
    "pictures": [
     "bluebell",
@@ -44838,15 +45756,6 @@
    ],
    "words": []
   },
-  "visuele-logica-dieren-g3353": {
-   "pictures": [
-    "camel",
-    "seagull"
-   ],
-   "words": [
-    "antilopen"
-   ]
-  },
   "visuele-logica-dieren-k068-2": {
    "pictures": [
     "camel",
@@ -44865,6 +45774,26 @@
    ],
    "words": []
   },
+  "visuele-logica-dingen-die-vliegen-g3353-6": {
+   "pictures": [
+    "airplane",
+    "helicopter",
+    "ladybug"
+   ],
+   "words": [
+    "vliegtuigen"
+   ]
+  },
+  "visuele-logica-fruit-g3348": {
+   "pictures": [
+    "blackberry",
+    "lemon",
+    "peach",
+    "pear",
+    "raspberry"
+   ],
+   "words": []
+  },
   "visuele-logica-fruit-zw-g3353-2": {
    "pictures": [
     "banana",
@@ -44874,10 +45803,6 @@
    "words": [
     "kersen"
    ]
-  },
-  "visuele-logica-g3350": {
-   "pictures": [],
-   "words": []
   },
   "visuele-logica-huishouden-zw-k068-3": {
    "pictures": [
@@ -44904,6 +45829,24 @@
    ],
    "words": []
   },
+  "visuele-logica-kleding-g3353-5": {
+   "pictures": [
+    "belt",
+    "boots"
+   ],
+   "words": [
+    "riemen"
+   ]
+  },
+  "visuele-logica-kleuren-g3351-2": {
+   "pictures": [
+    "black",
+    "scarlet",
+    "turquoise",
+    "white"
+   ],
+   "words": []
+  },
   "visuele-logica-muziek-g3353-3": {
    "pictures": [
     "accordion",
@@ -44912,6 +45855,16 @@
    "words": [
     "trompetten"
    ]
+  },
+  "visuele-logica-nagerecht-z-w-g3348-2": {
+   "pictures": [
+    "donut",
+    "lollipop",
+    "muffin",
+    "pudding",
+    "sundae"
+   ],
+   "words": []
   },
   "visuele-logica-objecten-zw-g1158-2": {
    "pictures": [
@@ -44928,6 +45881,15 @@
     "cards",
     "chess",
     "scooter"
+   ],
+   "words": []
+  },
+  "visuele-logica-speelgoed-g3351": {
+   "pictures": [
+    "crayons",
+    "dice",
+    "helicopter",
+    "shovel"
    ],
    "words": []
   },
@@ -44958,15 +45920,24 @@
    ],
    "words": []
   },
-  "visuele-logica-vormen-g3353": {
+  "visuele-logica-voertuigen-zw-2-g3353-4": {
    "pictures": [
-    "oval",
-    "pentagon",
-    "rectangle"
+    "rocket",
+    "tractor",
+    "van"
    ],
    "words": [
-    "ovalen"
+    "tractoren"
    ]
+  },
+  "visuele-logica-vormen-g3351": {
+   "pictures": [
+    "circle",
+    "cone",
+    "parallelogram",
+    "sphere"
+   ],
+   "words": []
   },
   "visuele-logica-vormen-k068": {
    "pictures": [
@@ -44977,25 +45948,11 @@
    ],
    "words": []
   },
-  "visuele-waarneming-dieren-k063": {
+  "visuele-waarneming-dieren-k044": {
    "pictures": [
-    "camel",
-    "duck",
-    "seagull",
+    "hippopotamus",
+    "leopard",
     "turtle"
-   ],
-   "words": []
-  },
-  "visuele-waarneming-dieren-k069": {
-   "pictures": [
-    "camel",
-    "donkey",
-    "duck",
-    "giraffe",
-    "moose",
-    "raccoon",
-    "seagull",
-    "tiger"
    ],
    "words": []
   },
@@ -45014,13 +45971,21 @@
    ],
    "words": []
   },
-  "visuele-waarneming-fruit-k039": {
+  "visuele-waarneming-diversen-k044-5": {
    "pictures": [
-    "avocado",
-    "coconut",
-    "kiwi",
-    "orange",
-    "raspberry"
+    "acorn",
+    "autumn",
+    "bonfire",
+    "house"
+   ],
+   "words": []
+  },
+  "visuele-waarneming-emoties-k044-3": {
+   "pictures": [
+    "bored",
+    "capricious",
+    "confused",
+    "excited"
    ],
    "words": []
   },
@@ -45051,6 +46016,17 @@
    ],
    "words": []
   },
+  "visuele-waarneming-k080": {
+   "pictures": [
+    "cylinder",
+    "heart",
+    "pentagon",
+    "rectangle",
+    "trapezoid",
+    "triangle"
+   ],
+   "words": []
+  },
   "visuele-waarneming-lichaamsdelen-k069-5": {
    "pictures": [
     "ankle",
@@ -45076,19 +46052,6 @@
     "shelf",
     "stool",
     "table"
-   ],
-   "words": []
-  },
-  "visuele-waarneming-oceaanleven-k039-3": {
-   "pictures": [
-    "angelfish",
-    "coral",
-    "fish",
-    "jellyfish",
-    "shrimp",
-    "starfish",
-    "tuna",
-    "whale"
    ],
    "words": []
   },
@@ -45124,12 +46087,12 @@
    ],
    "words": []
   },
-  "visuele-waarneming-speelgoed-k063": {
+  "visuele-waarneming-speelgoed-zw-k044-2": {
    "pictures": [
     "airplane",
-    "balloon",
-    "rocket",
-    "sandbox"
+    "car",
+    "duck",
+    "tractor"
    ],
    "words": []
   },
@@ -45170,6 +46133,16 @@
    ],
    "words": []
   },
+  "visuele-waarneming-voertuigen-k062": {
+   "pictures": [
+    "ambulance",
+    "bus",
+    "forklift",
+    "jet",
+    "yacht"
+   ],
+   "words": []
+  },
   "visuele-waarneming-vormen-k043": {
    "pictures": [
     "circle",
@@ -45180,6 +46153,15 @@
     "oval",
     "pyramid",
     "star"
+   ],
+   "words": []
+  },
+  "visuele-waarneming-vormen-k044": {
+   "pictures": [
+    "cylinder",
+    "moon",
+    "parallelogram",
+    "pentagon"
    ],
    "words": []
   },
@@ -45662,12 +46644,25 @@
    ],
    "words": []
   },
-  "vlakke-figuren-g1381": {
+  "vlakke-figuren-g1381-3": {
    "pictures": [],
    "words": []
   },
-  "vlakke-figuren-g1381-2": {
+  "vlakke-figuren-g1381-4": {
    "pictures": [],
+   "words": []
+  },
+  "vlakke-figuren-k371-3": {
+   "pictures": [
+    "bookshelf",
+    "cookie",
+    "door",
+    "envelope",
+    "frisbee",
+    "map",
+    "pizza",
+    "plate"
+   ],
    "words": []
   },
   "vocabulaire-en-images-g2651": {
@@ -48079,6 +49074,1277 @@
     "rabbit",
     "raccoon",
     "whale"
+   ],
+   "words": []
+  },
+  "phrases-melangees-g3661-2": {
+   "pictures": [],
+   "words": [
+    "branche",
+    "chien",
+    "oiseaux",
+    "piano",
+    "porte"
+   ]
+  },
+  "conjugaison-au-present-g3261": {
+   "pictures": [],
+   "words": [
+    "bateau",
+    "crêpes",
+    "téléphone"
+   ]
+  },
+  "conjugaison-au-present-g3261-2": {
+   "pictures": [],
+   "words": [
+    "jardin",
+    "lac",
+    "scène",
+    "vélo"
+   ]
+  },
+  "sons-complexes-g2372-4": {
+   "pictures": [],
+   "words": [
+    "bateau",
+    "corbeau",
+    "marteau",
+    "râteau",
+    "seau"
+   ]
+  },
+  "ecriture-cursive-g2385-3": {
+   "pictures": [],
+   "words": [
+    "crayon",
+    "mouton",
+    "piano"
+   ]
+  },
+  "synonymes-g2373-3": {
+   "pictures": [],
+   "words": []
+  },
+  "phrases-a-trous-g2349-4": {
+   "pictures": [
+    "car",
+    "dog",
+    "fox",
+    "lemon",
+    "penguin",
+    "robot",
+    "submarine",
+    "whale"
+   ],
+   "words": [
+    "jet"
+   ]
+  },
+  "logigrammes-animaux-de-compagnie-g3378-4": {
+   "pictures": [
+    "cat",
+    "dog",
+    "frog",
+    "hamster",
+    "mouse",
+    "parrot",
+    "rabbit",
+    "turtle"
+   ],
+   "words": []
+  },
+  "prefixes-et-suffixes-g2375-3": {
+   "pictures": [],
+   "words": [
+    "chanteur"
+   ]
+  },
+  "conjugaison-au-present-g2337-3": {
+   "pictures": [
+    "dancing",
+    "hiking",
+    "singer"
+   ],
+   "words": [
+    "ballon",
+    "jardin",
+    "pomme"
+   ]
+  },
+  "ecriture-cursive-g2387-3": {
+   "pictures": [
+    "chair",
+    "fish",
+    "mouse",
+    "owl"
+   ],
+   "words": [
+    "chaise",
+    "cochon",
+    "hibou",
+    "poisson",
+    "soleil",
+    "souris"
+   ]
+  },
+  "mots-interrogatifs-g2892-3": {
+   "pictures": [],
+   "words": [
+    "chien",
+    "renard"
+   ]
+  },
+  "ecriture-cursive-g2385-4": {
+   "pictures": [],
+   "words": [
+    "citron",
+    "koala"
+   ]
+  },
+  "phrases-melangees-g3052-3": {
+   "pictures": [],
+   "words": [
+    "chien",
+    "gâteau",
+    "porte"
+   ]
+  },
+  "majuscules-et-ponctuation-g3451-3": {
+   "pictures": [],
+   "words": [
+    "gâteau",
+    "manteau",
+    "porte"
+   ]
+  },
+  "majuscules-et-ponctuation-g3663-3": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "gâteau",
+    "melons",
+    "écharpe"
+   ]
+  },
+  "ecriture-cursive-g2387-4": {
+   "pictures": [
+    "apple",
+    "cat",
+    "cup",
+    "doll",
+    "owl",
+    "pear"
+   ],
+   "words": [
+    "chat",
+    "hibou",
+    "poire",
+    "tasse"
+   ]
+  },
+  "majuscules-et-ponctuation-g3451-4": {
+   "pictures": [],
+   "words": [
+    "gâteau",
+    "porte"
+   ]
+  },
+  "phrases-melangees-g3052-4": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "dents",
+    "plage",
+    "robes"
+   ]
+  },
+  "lecture-comprehension-g2254-3": {
+   "pictures": [],
+   "words": [
+    "pomme",
+    "pommes",
+    "tarte",
+    "tarte aux pommes"
+   ]
+  },
+  "logigrammes-jouets-g2345-2": {
+   "pictures": [
+    "dice",
+    "dinosaur",
+    "doll",
+    "kite",
+    "train"
+   ],
+   "words": []
+  },
+  "lecture-comprehension-g3973-3": {
+   "pictures": [],
+   "words": [
+    "chaise",
+    "chapeau",
+    "cheval",
+    "couvercle",
+    "couverture",
+    "crayon",
+    "fenêtre",
+    "grand mère",
+    "porte",
+    "serrure",
+    "tête"
+   ]
+  },
+  "majuscules-et-ponctuation-g3663-4": {
+   "pictures": [],
+   "words": [
+    "gâteau",
+    "musée",
+    "peinture"
+   ]
+  },
+  "lecture-comprehension-g3978-3": {
+   "pictures": [],
+   "words": [
+    "fontaine",
+    "jean",
+    "tortue",
+    "élans"
+   ]
+  },
+  "phrases-melangees-g3052-5": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "dents",
+    "four",
+    "gâteau",
+    "porte"
+   ]
+  },
+  "logigrammes-fruits-g2345-3": {
+   "pictures": [
+    "banana",
+    "cherry",
+    "kiwi",
+    "lemon",
+    "pineapple",
+    "watermelon"
+   ],
+   "words": []
+  },
+  "lecture-comprehension-g3738-4": {
+   "pictures": [],
+   "words": [
+    "branche",
+    "cabane",
+    "cabanes",
+    "casque",
+    "corde",
+    "doigt",
+    "fenêtre",
+    "fleurs",
+    "grand père",
+    "gâteau",
+    "jardin",
+    "montre",
+    "pied",
+    "terre",
+    "échelle"
+   ]
+  },
+  "majuscules-et-ponctuation-g3663-5": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "melons",
+    "écharpe"
+   ]
+  },
+  "synonymes-g2358-3": {
+   "pictures": [],
+   "words": []
+  },
+  "lecture-comprehension-g3973-4": {
+   "pictures": [],
+   "words": [
+    "bouche",
+    "casques",
+    "crayon",
+    "gouttes",
+    "lampe",
+    "main",
+    "menton",
+    "terre",
+    "tête",
+    "éclair",
+    "église"
+   ]
+  },
+  "majuscules-et-ponctuation-fruits-g2274-3": {
+   "pictures": [
+    "apple",
+    "avocado",
+    "banana",
+    "lemon",
+    "strawberry"
+   ],
+   "words": [
+    "avocats",
+    "bananes",
+    "citrons",
+    "fraises",
+    "pommes",
+    "table"
+   ]
+  },
+  "production-d-ecrit-meubles-nb-g2300-4": {
+   "pictures": [
+    "bed",
+    "chair",
+    "couch",
+    "dresser",
+    "stool",
+    "table"
+   ],
+   "words": [
+    "canapé",
+    "chaise",
+    "commode",
+    "table",
+    "tabouret"
+   ]
+  },
+  "lecture-comprehension-g3978-4": {
+   "pictures": [],
+   "words": [
+    "chant",
+    "corbeau",
+    "fontaine",
+    "fromage",
+    "jean",
+    "renard"
+   ]
+  },
+  "conjugaison-au-present-g3054-3-fairedire": {
+   "pictures": [],
+   "words": [
+    "boulanger",
+    "gâteau",
+    "pain"
+   ]
+  },
+  "synonymes-g2358-4": {
+   "pictures": [],
+   "words": []
+  },
+  "regles-d-orthographe-g3059-3": {
+   "pictures": [],
+   "words": [
+    "règle"
+   ]
+  },
+  "conjugaison-au-present-g3452-4": {
+   "pictures": [],
+   "words": [
+    "cheval",
+    "chevaux",
+    "écharpe",
+    "écharpes"
+   ]
+  },
+  "lecture-comprehension-g3738-5": {
+   "pictures": [],
+   "words": [
+    "banc",
+    "couverture",
+    "doigt",
+    "doigts",
+    "genoux",
+    "grand mère",
+    "lunettes",
+    "main",
+    "montre",
+    "natation",
+    "piscine"
+   ]
+  },
+  "production-d-ecrit-oiseaux-g2300-5": {
+   "pictures": [
+    "flamingo",
+    "ostrich",
+    "owl",
+    "peacock",
+    "penguin",
+    "toucan"
+   ],
+   "words": [
+    "autruche",
+    "flamant",
+    "hibou",
+    "manchot",
+    "paon",
+    "toucan"
+   ]
+  },
+  "regles-d-orthographe-g3436-3": {
+   "pictures": [],
+   "words": [
+    "bonbon",
+    "bougie",
+    "chat",
+    "feuille",
+    "pluie",
+    "porte"
+   ]
+  },
+  "singulier-et-pluriel-g3057-3-feminin": {
+   "pictures": [],
+   "words": [
+    "robe",
+    "règle"
+   ]
+  },
+  "lecture-comprehension-g3973-5": {
+   "pictures": [],
+   "words": [
+    "baguettes",
+    "boulanger",
+    "crayon",
+    "fenêtre",
+    "fenêtres",
+    "four",
+    "mains",
+    "pain",
+    "porte",
+    "voiture",
+    "œil"
+   ]
+  },
+  "logigrammes-fruits-g3379-4": {
+   "pictures": [
+    "banana",
+    "lemon",
+    "mouse",
+    "parrot",
+    "pear",
+    "rabbit"
+   ],
+   "words": []
+  },
+  "nature-des-mots-creatures-de-la-foret-g2275-3": {
+   "pictures": [
+    "bee",
+    "deer",
+    "dragonfly",
+    "eagle"
+   ],
+   "words": [
+    "abeille",
+    "aigle",
+    "cerf",
+    "libellule"
+   ]
+  },
+  "regles-d-orthographe-g3668-3": {
+   "pictures": [],
+   "words": [
+    "acteur",
+    "acteurs",
+    "couronne",
+    "détective",
+    "lumières",
+    "rideau"
+   ]
+  },
+  "lecture-comprehension-g3978-5": {
+   "pictures": [],
+   "words": [
+    "dents",
+    "filet",
+    "fontaine",
+    "forêts",
+    "jean",
+    "lion",
+    "terre"
+   ]
+  },
+  "synonymes-g2373-4": {
+   "pictures": [],
+   "words": []
+  },
+  "decouper-les-mots-en-syllabes-g2873-3": {
+   "pictures": [],
+   "words": [
+    "automne",
+    "bibliothèque",
+    "champignon",
+    "forêt",
+    "hippopotame",
+    "livres",
+    "radiateur",
+    "réfrigérateur",
+    "ver",
+    "vétérinaire"
+   ]
+  },
+  "conjugaison-au-present-g3054-3-allervenir": {
+   "pictures": [],
+   "words": []
+  },
+  "conscience-phonologique-g3051-3": {
+   "pictures": [],
+   "words": [
+    "hamsters",
+    "hôtel",
+    "poire",
+    "pomme"
+   ]
+  },
+  "logigrammes-animaux-du-zoo-g3379-5": {
+   "pictures": [
+    "apple",
+    "camel",
+    "elephant",
+    "kiwi",
+    "koala",
+    "strawberry"
+   ],
+   "words": []
+  },
+  "nature-des-mots-animaux-g2275-4": {
+   "pictures": [
+    "fox",
+    "iguana",
+    "rabbit",
+    "woodpecker"
+   ],
+   "words": [
+    "iguane",
+    "lapin",
+    "renard"
+   ]
+  },
+  "conjugaison-au-present-g3060-3": {
+   "pictures": [],
+   "words": [
+    "crêpe",
+    "crêpes",
+    "cuisine",
+    "sac",
+    "terre",
+    "œufs"
+   ]
+  },
+  "les-emotions-g3679-3": {
+   "pictures": [],
+   "words": [
+    "auteur",
+    "automne",
+    "boîte aux lettres",
+    "calendrier",
+    "cerisier",
+    "enveloppe",
+    "escalier",
+    "feuille",
+    "jardin",
+    "mains",
+    "montre",
+    "érable"
+   ]
+  },
+  "synonymes-g2373-5": {
+   "pictures": [],
+   "words": []
+  },
+  "decouper-les-mots-en-syllabes-g2873-4": {
+   "pictures": [],
+   "words": [
+    "aspirateur",
+    "bibliothèque",
+    "hélicoptère",
+    "réfrigérateur",
+    "tapis",
+    "vétérinaire"
+   ]
+  },
+  "regles-d-orthographe-g3059-4": {
+   "pictures": [],
+   "words": [
+    "assiette",
+    "escargot",
+    "règle"
+   ]
+  },
+  "conscience-phonologique-g3051-4": {
+   "pictures": [],
+   "words": [
+    "hamsters",
+    "hiboux",
+    "oreilles",
+    "ours",
+    "âne"
+   ]
+  },
+  "ecriture-cursive-g2386-4": {
+   "pictures": [
+    "cake",
+    "doll",
+    "fish",
+    "sheep"
+   ],
+   "words": [
+    "mouton",
+    "poisson"
+   ]
+  },
+  "nature-des-mots-metiers-g2285-2": {
+   "pictures": [
+    "barber",
+    "carpenter",
+    "cook"
+   ],
+   "words": [
+    "barbier",
+    "charpentier",
+    "cuisinier"
+   ]
+  },
+  "conjugaison-au-present-g3060-4": {
+   "pictures": [],
+   "words": [
+    "chien",
+    "couvercle",
+    "sac"
+   ]
+  },
+  "les-emotions-g3679-4": {
+   "pictures": [],
+   "words": [
+    "auteur",
+    "branches",
+    "bras",
+    "doigts",
+    "feuilles",
+    "montre",
+    "papier",
+    "scène",
+    "table",
+    "tête"
+   ]
+  },
+  "production-d-ecrit-choses-qui-volent-g2278-106": {
+   "pictures": [
+    "beetle",
+    "butterfly",
+    "frisbee",
+    "grasshopper",
+    "toucan"
+   ],
+   "words": [
+    "frisbee",
+    "mouette",
+    "papillon",
+    "sauterelle",
+    "scarabée",
+    "toucan"
+   ]
+  },
+  "regles-d-orthographe-g2872-3": {
+   "pictures": [],
+   "words": [
+    "cahier",
+    "chat",
+    "cou",
+    "théâtre"
+   ]
+  },
+  "prefixes-et-suffixes-g3446-3": {
+   "pictures": [],
+   "words": [
+    "chant",
+    "chanteuse",
+    "dent",
+    "fleuriste",
+    "fleurs",
+    "jardinier",
+    "main",
+    "pain",
+    "panier",
+    "salière",
+    "sel"
+   ]
+  },
+  "conscience-phonologique-g3051-5": {
+   "pictures": [],
+   "words": [
+    "hamsters",
+    "hérissons",
+    "hôtel",
+    "âne"
+   ]
+  },
+  "ecriture-cursive-g2386-5": {
+   "pictures": [
+    "cake",
+    "chair",
+    "lemon",
+    "robot"
+   ],
+   "words": [
+    "chaise",
+    "citron",
+    "robot"
+   ]
+  },
+  "nature-des-mots-petit-dejeuner-g2285-3": {
+   "pictures": [
+    "apple",
+    "cereal"
+   ],
+   "words": [
+    "biscuit",
+    "céréales",
+    "pomme"
+   ]
+  },
+  "phrases-a-trous-g3977-3": {
+   "pictures": [],
+   "words": [
+    "ballon",
+    "montre",
+    "sifflet"
+   ]
+  },
+  "les-emotions-g3679-5": {
+   "pictures": [],
+   "words": [
+    "auteur",
+    "berceau",
+    "dent",
+    "doigt",
+    "montre",
+    "pieds",
+    "porte",
+    "yeux"
+   ]
+  },
+  "production-d-ecrit-accessoires-g2278-107": {
+   "pictures": [
+    "apron",
+    "scarf",
+    "wand"
+   ],
+   "words": [
+    "baguette magique",
+    "bretelles",
+    "tablier",
+    "écharpe"
+   ]
+  },
+  "regles-d-orthographe-g2872-4": {
+   "pictures": [],
+   "words": [
+    "cahier",
+    "chat",
+    "théâtre"
+   ]
+  },
+  "conjugaison-au-present-g3452-5": {
+   "pictures": [],
+   "words": [
+    "pantalon",
+    "pantalons"
+   ]
+  },
+  "lecture-comprehension-g3053-3": {
+   "pictures": [],
+   "words": [
+    "assiette",
+    "baguette",
+    "montagne",
+    "montre",
+    "renard"
+   ]
+  },
+  "prefixes-et-suffixes-g3399-3": {
+   "pictures": [],
+   "words": [
+    "bureaux",
+    "clou",
+    "pain",
+    "pluie",
+    "soleil",
+    "table"
+   ]
+  },
+  "prefixes-et-suffixes-g3398-3": {
+   "pictures": [],
+   "words": [
+    "acteur",
+    "boulanger",
+    "cuisinier",
+    "infirmière",
+    "musicien",
+    "mécanicien",
+    "médicaments",
+    "pharmacien",
+    "pompier"
+   ]
+  },
+  "regles-d-orthographe-g3436-4": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "feuille",
+    "livre",
+    "manteau",
+    "pommes",
+    "pull"
+   ]
+  },
+  "nature-des-mots-g3743-3": {
+   "pictures": [],
+   "words": [
+    "ciel",
+    "saturne"
+   ]
+  },
+  "ecriture-cursive-g3401-3": {
+   "pictures": [],
+   "words": [
+    "bonnet",
+    "jardin"
+   ]
+  },
+  "prefixes-et-suffixes-g3399-4": {
+   "pictures": [],
+   "words": [
+    "chaussures",
+    "crayon",
+    "doigt",
+    "forêt",
+    "lampe de poche",
+    "sentier"
+   ]
+  },
+  "regles-d-orthographe-g3771-3": {
+   "pictures": [],
+   "words": [
+    "mère",
+    "pain",
+    "pin",
+    "père",
+    "terre",
+    "ver",
+    "ver de terre",
+    "verre",
+    "écharpe",
+    "écureuil"
+   ]
+  },
+  "lecture-comprehension-g3053-4": {
+   "pictures": [],
+   "words": [
+    "bras",
+    "montre",
+    "parapluie",
+    "porte",
+    "renard"
+   ]
+  },
+  "logique-visuelle-animaux-g3348": {
+   "pictures": [
+    "camel",
+    "koala",
+    "seagull"
+   ],
+   "words": []
+  },
+  "prefixes-et-suffixes-g3398-4": {
+   "pictures": [],
+   "words": [
+    "acteur",
+    "boulanger",
+    "cuisinier",
+    "mécanicien",
+    "pharmacien",
+    "pompier"
+   ]
+  },
+  "singulier-et-pluriel-g3057-3-pluriel": {
+   "pictures": [],
+   "words": [
+    "bocal",
+    "bocaux",
+    "bras",
+    "cheval",
+    "chevaux",
+    "genou",
+    "genoux",
+    "gâteau",
+    "gâteaux",
+    "hibou",
+    "hiboux",
+    "nez",
+    "oreille",
+    "règle",
+    "souris",
+    "tapis"
+   ]
+  },
+  "nature-des-mots-g3743-4": {
+   "pictures": [],
+   "words": [
+    "souris"
+   ]
+  },
+  "ecriture-cursive-g3401-4": {
+   "pictures": [],
+   "words": [
+    "gâteau",
+    "pomme"
+   ]
+  },
+  "prefixes-et-suffixes-g3399-5": {
+   "pictures": [],
+   "words": [
+    "avions",
+    "bretelles",
+    "bureaux",
+    "pluie",
+    "sac",
+    "soleil"
+   ]
+  },
+  "lire-une-carte-g3975-3": {
+   "pictures": [],
+   "words": [
+    "gouttes",
+    "ponts",
+    "terre"
+   ]
+  },
+  "regles-d-orthographe-g3668-4": {
+   "pictures": [],
+   "words": [
+    "détective",
+    "montagne"
+   ]
+  },
+  "logique-visuelle-fruits-g3348": {
+   "pictures": [
+    "blackberry",
+    "lemon",
+    "peach",
+    "pear",
+    "raspberry"
+   ],
+   "words": []
+  },
+  "prefixes-et-suffixes-g3516-3": {
+   "pictures": [],
+   "words": [
+    "camion",
+    "camionnette",
+    "cerises",
+    "cerisier",
+    "pommier",
+    "pompier"
+   ]
+  },
+  "carte-d-identite-animal-g3974-3": {
+   "pictures": [],
+   "words": [
+    "chat",
+    "forêts",
+    "nourriture",
+    "oreilles"
+   ]
+  },
+  "conjugaison-au-present-g3054-3-voirprendre": {
+   "pictures": [],
+   "words": [
+    "arc en ciel",
+    "chat",
+    "pomme"
+   ]
+  },
+  "ecriture-cursive-g3401-5": {
+   "pictures": [],
+   "words": [
+    "gâteau",
+    "jardin",
+    "poisson"
+   ]
+  },
+  "prefixes-et-suffixes-g3450-3": {
+   "pictures": [],
+   "words": [
+    "porte"
+   ]
+  },
+  "lecture-comprehension-g3672-4": {
+   "pictures": [],
+   "words": [
+    "artistes",
+    "télévision"
+   ]
+  },
+  "regles-d-orthographe-g3771-4": {
+   "pictures": [],
+   "words": [
+    "agneau",
+    "cou",
+    "coude",
+    "loup",
+    "manteau",
+    "mère",
+    "pain",
+    "peinture",
+    "pin",
+    "poissons",
+    "porte",
+    "père",
+    "ver de terre"
+   ]
+  },
+  "logique-visuelle-vie-marine-nb-g3348-2": {
+   "pictures": [
+    "orca",
+    "penguin",
+    "seahorse",
+    "squid",
+    "stingray",
+    "whale"
+   ],
+   "words": []
+  },
+  "conjugaison-au-present-g3656-4": {
+   "pictures": [],
+   "words": [
+    "chat",
+    "gâteau",
+    "jardin",
+    "piscine",
+    "renard",
+    "règle",
+    "trottinette"
+   ]
+  },
+  "lecture-comprehension-g3053-5": {
+   "pictures": [],
+   "words": [
+    "chanteur",
+    "hibou",
+    "lune",
+    "montre",
+    "oiseau",
+    "renard"
+   ]
+  },
+  "prefixes-et-suffixes-g3399-6": {
+   "pictures": [],
+   "words": [
+    "forêt",
+    "lac",
+    "lampe de poche",
+    "sentier"
+   ]
+  },
+  "prefixes-et-suffixes-g3653-3": {
+   "pictures": [],
+   "words": []
+  },
+  "lire-une-carte-g3975-4": {
+   "pictures": [],
+   "words": [
+    "bancs",
+    "père",
+    "sable",
+    "sel",
+    "tente",
+    "vélo"
+   ]
+  },
+  "conjugaison-au-present-g3054-3-pouvoirvouloir": {
+   "pictures": [],
+   "words": [
+    "jardin",
+    "pain"
+   ]
+  },
+  "logique-visuelle-formes-g3351": {
+   "pictures": [
+    "circle",
+    "cone",
+    "parallelogram",
+    "sphere"
+   ],
+   "words": []
+  },
+  "ordre-alphabetique-g3772-4": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "doigt",
+    "fusée",
+    "lapin",
+    "lion",
+    "loup",
+    "pain",
+    "plume",
+    "pomme",
+    "prune",
+    "père"
+   ]
+  },
+  "carte-d-identite-animal-g3974-4": {
+   "pictures": [],
+   "words": [
+    "branches",
+    "cheminée",
+    "cigogne",
+    "cigognes",
+    "grenouilles",
+    "nid",
+    "nourriture",
+    "oiseau",
+    "poissons",
+    "œufs"
+   ]
+  },
+  "prefixes-et-suffixes-g3516-4": {
+   "pictures": [],
+   "words": [
+    "abricots",
+    "citronnier",
+    "citrons",
+    "cloche",
+    "jupe",
+    "poires",
+    "poirier",
+    "pommier",
+    "pompier"
+   ]
+  },
+  "synonymes-g3397-3": {
+   "pictures": [],
+   "words": []
+  },
+  "vocabulaire-en-images-g2724-3": {
+   "pictures": [],
+   "words": [
+    "chenille",
+    "crayon",
+    "feuille",
+    "infirmière",
+    "montre",
+    "papier",
+    "platane",
+    "poignet"
+   ]
+  },
+  "lecture-comprehension-g3672-5": {
+   "pictures": [],
+   "words": [
+    "fleur",
+    "récolte",
+    "sel",
+    "soleil"
+   ]
+  },
+  "prefixes-et-suffixes-g3450-4": {
+   "pictures": [],
+   "words": [
+    "porte"
+   ]
+  },
+  "logique-visuelle-jouets-g3351": {
+   "pictures": [
+    "crayons",
+    "dice",
+    "helicopter",
+    "shovel"
+   ],
+   "words": []
+  },
+  "ordre-alphabetique-g3772-5": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "cerise",
+    "citron",
+    "doigt",
+    "sel",
+    "serpent",
+    "singe",
+    "soupe",
+    "souris",
+    "table",
+    "tigre",
+    "tomate",
+    "tête"
+   ]
+  },
+  "conjugaison-au-present-g3054-3-imparfait": {
+   "pictures": [],
+   "words": [
+    "bus",
+    "châteaux de sable"
+   ]
+  },
+  "nature-des-mots-g3056-3": {
+   "pictures": [],
+   "words": [
+    "pompier"
+   ]
+  },
+  "synonymes-g3397-4": {
+   "pictures": [],
+   "words": []
+  },
+  "vocabulaire-en-images-g2724-4": {
+   "pictures": [],
+   "words": [
+    "ampoule",
+    "avocat",
+    "chaussures",
+    "cuisine",
+    "feuille",
+    "fraise",
+    "papier",
+    "talon"
+   ]
+  },
+  "prefixes-et-suffixes-g3653-4": {
+   "pictures": [],
+   "words": [
+    "chat",
+    "cuisine",
+    "infirmière"
+   ]
+  },
+  "lecture-comprehension-g3673-3": {
+   "pictures": [],
+   "words": [
+    "feuilles",
+    "hérisson",
+    "hérissons",
+    "jardin",
+    "lait",
+    "lune",
+    "montre",
+    "musée",
+    "porte",
+    "yeux"
+   ]
+  },
+  "logique-visuelle-couleurs-g3351-2": {
+   "pictures": [
+    "black",
+    "scarlet",
+    "turquoise",
+    "white"
    ],
    "words": []
   }

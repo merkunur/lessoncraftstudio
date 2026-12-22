@@ -1086,6 +1086,15 @@
     }
    ],
    "why": "The child orders how to help somebody in the water without going in: call, lie down, reach out something long and hold on, and writes what to say to the emergency number."
+  },
+  "3:pictures-and-norms": {
+   "rows": [
+    {
+     "id": "EV.CE1.3.1",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child finds who is shown and who is missing in advertisements, games and films, learns what a norm and a stereotype are and makes a picture that includes everyone. A goal marked as extended is already passed: the page goes further."
   }
  }
 }

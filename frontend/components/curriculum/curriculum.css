@@ -29,6 +29,12 @@
 .cu .cu-unit-block { margin-top: 10px; }
 .cu .cu-unit-title a { display: inline-block; padding: 6px 0; font-weight: 800; text-decoration: underline; }
 .cu .cu-unit-block .cu-links { margin-top: 0; padding-left: 14px; border-left: 3px solid var(--line); }
+.cu .cu-year { margin-top: 14px; }
+.cu .cu-year-title { font-size: 1.0625rem; font-weight: 800; color: var(--teal-deep); }
+.cu .cu-unit-fold { margin-top: 4px; border-bottom: 1px solid var(--line); }
+.cu .cu-unit-fold summary { min-height: 44px; padding: 10px 4px; font-weight: 700; cursor: pointer; }
+.cu .cu-unit-fold .cu-links { margin-top: 0; padding-left: 14px; border-left: 3px solid var(--line); }
+.cu .cu-unit-fold[open] { padding-bottom: 12px; }
 .cu .cu-open-parts { margin-top: 8px; display: grid; gap: 6px; }
 .cu .cu-open-parts li { font-weight: 600; }
 .cu .cu-open { margin-top: 14px; padding: 12px 16px; border-radius: 12px; border: 1px dashed rgba(0, 0, 0, 0.3); }
@@ -73,6 +79,10 @@
   .cu .cu-part-code { background: none; border: 0.75pt solid #999; }
   .cu .cu-unit-block { margin-top: 5pt; break-inside: avoid; }
   .cu .cu-unit-title a { padding: 0; }
+  .cu .cu-unit-fold::details-content { content-visibility: visible; block-size: auto; }
+  .cu .cu-unit-fold summary { min-height: 0; padding: 3pt 0; list-style: none; }
+  .cu .cu-unit-fold .cu-unit-title { display: none; }
+  .cu .cu-year-title { font-size: 11pt; color: #000; break-after: avoid; }
   .cu .cu-code { font-size: 10.5pt; }
   .cu .cu-open { break-inside: avoid; border-radius: 0; }
   .cu .cu-open-codes li { background: none; border: 0.75pt solid #999; }

@@ -16,14 +16,19 @@ const BASE = P.BASE;
 const NB = '\u00a0';
 
 /* ---------------------------------------------------------------- signs, names, things */
-const SIGNW = { stjarna: 'de ster', moln: 'de wolk', hjarta: 'het hart', boll: 'de bal', lov: 'het blad', mane: 'de maan' };
-const NAMES = ['Sem', 'Noor', 'Yara', 'Daan', 'Mila', 'Amir', 'Fenna', 'Jesse', 'Aylin', 'Levi', 'Zoë', 'Omar', 'Lotte', 'Finn', 'Hanna', 'Milan'];
+/** no leaf among the signs: "het blad" is also the page itself and a thing on some pages (native review, 2026-12-22); the flag took its place */
+const SIGNW = { stjarna: 'de ster', moln: 'de wolk', hjarta: 'het hart', boll: 'de bal', vlag: 'de vlag', mane: 'de maan' };
+/** the children of the class: one drawn child has ONE name on every page (native review, 2026-12-22). The order is that of the
+ *  eight portraits of _sv-lit-k-art.js LOOKS; a name is never drawn by lot for a child that stands on the page (kidName). */
+const KLAS = [['Sem', 'j'], ['Omar', 'j'], ['Lotte', 'm'], ['Zoë', 'm'], ['Fenna', 'm'], ['Amir', 'j'], ['Yara', 'm'], ['Milan', 'j']];
+const kidNo = (v) => ((v % KLAS.length) + KLAS.length) % KLAS.length, kidName = (v) => KLAS[kidNo(v)][0];
+const NAMES = KLAS.map((k) => k[0]);
 /** picture, one of it, more of it */
 const DING = {
   appel: ['fruits/apple', 'appel', 'appels'], peer: ['fruits/pear', 'peer', 'peren'], banaan: ['fruits/banana', 'banaan', 'bananen'], aardbei: ['fruits/strawberry', 'aardbei', 'aardbeien'], sinaasappel: ['fruits/orange', 'sinaasappel', 'sinaasappels'],
   wortel: ['vegetables/carrot', 'wortel', 'wortels'], tomaat: ['vegetables/tomato', 'tomaat', 'tomaten'], koekje: ['At the Supermarket/cookie', 'koekje', 'koekjes'], auto: ['toys/car', 'auto', 'auto’s'], bal: ['toys/ball', 'bal', 'ballen'],
   bloem: ['spring/flower', 'bloem', 'bloemen'], vlinder: ['spring/butterfly', 'vlinder', 'vlinders'], vis: ['pets/fish', 'vis', 'vissen'], blad: ['spring/leaf', 'blad', 'bladeren'], eikel: ['miscellaneous/acorn', 'eikel', 'eikels'], dennenappel: ['miscellaneous/pinecone', 'dennenappel', 'dennenappels'],
-  dobbelsteen: ['toys/dice', 'dobbelsteen', 'dobbelstenen'], paddenstoel: ['vegetables/mushroom', 'paddenstoel', 'paddenstoelen'], muts: ['winter/hat', 'muts', 'mutsen'], pannenkoek: ['breakfast/pancake', 'pannenkoek', 'pannenkoeken'], tulp: ['spring/tulip', 'tulp', 'tulpen'], boek: ['classroom/book', 'boek', 'boeken'],
+  dobbelsteen: ['toys/dice', 'dobbelsteen', 'dobbelstenen'], paddenstoel: ['vegetables/mushroom', 'paddenstoel', 'paddenstoelen'], champignon: ['vegetables/mushroom', 'champignon', 'champignons'], muts: ['winter/hat', 'muts', 'mutsen'], pannenkoek: ['breakfast/pancake', 'pannenkoek', 'pannenkoeken'], tulp: ['spring/tulip', 'tulp', 'tulpen'], boek: ['classroom/book', 'boek', 'boeken'],
 };
 const pl = (d, n) => (n === 1 ? DING[d][1] : DING[d][2]);
 const up = (s) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -47,7 +52,7 @@ const yesNo = (n, ctx, key) => { const L = []; for (let m = 1; m < 2 ** n - 1; m
 const seat = (right, wrong, at) => { const a = wrong.slice(); a.splice(at, 0, right); return a; };
 
 /* ---------------------------------------------------------------- rows */
-const signHtml = (id, px) => BASE.ART.rowSign(id, px);
+const signHtml = (id, px) => (id === 'vlag' ? A.vlag(px) : BASE.ART.rowSign(id, px));
 const signsOf = (n, ctx, salt, skip = []) => { const keys = Object.keys(SIGNW).filter((k) => !skip.includes(k)); return P.makeRng(`nlg|sign|${salt}|${no(ctx)}`).shuffle(keys).slice(0, n); };
 /**
  * list: [{ sign?, lead?: (w, h) => html, opts: [{ w, right, order, html: (w, h) => html }], need? }]; every row in a soft frame.
@@ -67,7 +72,7 @@ function rows(list, o = {}) {
 const svgSign = (id, px) => `<div data-nlg-sign="${id}" data-dk-box style="line-height:0;flex-shrink:0">${signHtml(id, px)}</div>`;
 /** an option that is a number / a picture / a thumb */
 const nOpt = (v, right, k = 0.7) => ({ w: String(v), right, html: (w, h) => A.num(v, Math.min(w, h, 92), { k }) });
-const pOpt = (p, w0, right, max = 150) => ({ w: w0, right, html: (w, h) => P.pic(p, Math.min(w, h, max), true) });
+const pOpt = (p, w0, right, max = 150) => ({ w: w0, right, html: (w, h) => pic(p, Math.min(w, h, max)) });
 const dOpt = (w0, right, f) => ({ w: w0, right, html: f });
 const thumbs = (good, words = ['duim omhoog', 'duim omlaag']) => P.THUMBS.map(([, fn], j) => ({ w: words[j], right: (good ? 0 : 1) === j, html: (w, h) => fn(Math.min(w, h, 74)) }));
 /** wrong numbers near the right one, no doubles, inside lo to hi; the right one is as often the smallest, the middle or the largest of the row */
@@ -93,8 +98,11 @@ const wbox = (key, w = 62, h = 62) => `<span data-dk-box data-nlg-write="${esc(S
 const rings = (n, px = 40, key, gap = 7) => `<div${key === undefined ? ' data-nlg-open="1"' : ` data-nlg-colour="${key}" data-nlg-of="${n}"`} style="display:flex;gap:${gap}px;align-items:center;flex-wrap:wrap;justify-content:center">${Array.from({ length: n }, () => `<span class="vk-dot" data-dk-box style="width:${px}px;height:${px}px"></span>`).join('')}</div>`;
 const flex = (inner, gap = 10, st = '') => `<div style="display:flex;align-items:center;justify-content:center;gap:${gap}px;line-height:0;${st}">${[].concat(inner).join('')}</div>`;
 const colm = (inner, gap = 8, st = '') => `<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:${gap}px;line-height:0;${st}">${[].concat(inner).join('')}</div>`;
-const pic = (p, px) => P.pic(p, px, true);
-const kid = (v, px) => P.portrait(v, px);
+/** 'nlg:emmer' … = a thing drawn here (an empty bucket, jug or pot); every other name is a picture of the library */
+const pic = (p, px) => (/^nlg:/.test(p) ? A.ding(p.slice(4), px) : P.pic(p, px, true));
+const kid = (v, px) => P.portrait(v, px).replace('<svg', `<svg data-nlg-kid="${kidNo(v)}"`);
+/** the teacher of the class (a grown-up, clearly bigger than a child): v 0 to 2 = de juf */
+const juf = (v, px) => A.juf(v, px);
 /** the bear of the class: he makes mistakes, the children help him */
 const BEER = 'forest creatures/bear';
 const beer = (px) => pic(BEER, px);
@@ -104,8 +112,11 @@ const L = { how: 'Zo doe je het', need: 'Dit heb je nodig', say: 'Lees voor', ke
 function build(def, lv, ctx) {
   const level = Number(lv) || 2, R = rngOf(def.mode, level, ctx), out = def.fn(level, R, ctx);
   const by = (x) => (x && typeof x === 'object' && !Array.isArray(x) ? x[level] : x);
+  // "het kleed links", not "het linker kleed"
+  const lr = (a) => (Array.isArray(a) ? a.map(lr) : typeof a === 'string' ? a.replace(/\b(de|het) (linker|rechter) (\p{L}+)/gu, (m, l, k, w) => `${l} ${w} ${k === 'linker' ? 'links' : 'rechts'}`) : a); out.key = lr(out.key); out.say = lr(out.say);
   const lines = (a) => (Array.isArray(a) ? a.join('\n') : a), parts = [['how', by(out.how || def.how)], ['need', by(out.need || def.need)], ['say', lines(out.say), true], ['key', lines(out.key)], ['talk', by(out.talk || def.talk), true]].filter(([, t]) => t).map(([k, text, aloud]) => ({ label: L[k], text, aloud }));
-  const t = P.teacher(def.title, parts), title = 'Voor de leerkracht: ' + def.title.replace(/ (\S{1,3}) /g, ` $1${NB}`);
+  // the heading breaks after "Voor de leerkracht:" (and, when it is long, after its own colon or question mark), never inside a phrase
+  const t = P.teacher(def.title, parts), T0 = def.title.replace(/ /g, NB), title = `Voor${NB}de${NB}leerkracht: ` + (def.title.length > 48 ? T0.replace(/([:?])\u00a0/, '$1 ') : T0);
   const b = P.buildMode('nlg-' + def.mode, () => ({ html: out.html, meta: { ...(out.meta || {}), say: [].concat(out.say || []), key: [].concat(out.key || []) }, extraPages: [{ ...t, title }] }), level, ctx);
   return b;
 }
@@ -135,4 +146,4 @@ const makeType = (o, def) => ({
   levelSetWords: BASE.levelSetWords, verify,
 });
 
-module.exports = { P, A, BASE, T, W, NB, esc, SIGNW, NAMES, DING, pl, up, no, rngOf, walk, nthOf, one, until, many, spots, yesNo, seat, signsOf, rows, svgSign, nOpt, pOpt, dOpt, thumbs, near, numOpts, box, look, head, open, wbox, rings, flex, colm, pic, kid, BEER, beer, build, zeg, verify, makeType, cell, optCell, levelSetWords: BASE.levelSetWords };
+module.exports = { P, A, BASE, T, W, NB, esc, SIGNW, NAMES, KLAS, kidName, juf, DING, pl, up, no, rngOf, walk, nthOf, one, until, many, spots, yesNo, seat, signsOf, rows, svgSign, nOpt, pOpt, dOpt, thumbs, near, numOpts, box, look, head, open, wbox, rings, flex, colm, pic, kid, BEER, beer, build, zeg, verify, makeType, cell, optCell, levelSetWords: BASE.levelSetWords };

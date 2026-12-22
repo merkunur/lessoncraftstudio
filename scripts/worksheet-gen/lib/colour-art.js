@@ -205,9 +205,35 @@ function pageArtUri(theme, noun, full) {
   return platform.fileHref(f);
 }
 
+/**
+ * (2026-12-22, fr-defects) A LANGUAGE'S OWN PICTURE in place of a library picture that does not show that language's word: the
+ * library flag is the flag of the United States, its cone is cut off and its cube is a box, its pancake is no crêpe, and its
+ * camel has one hump (in French a dromadaire, never a chameau). Only pages of the language take it, inside withPage(); the draw
+ * of a page stays the same, the picture alone changes. "<theme>/<noun>" (lower case) → a page drawing or a library picture.
+ * Node only: a maker keeps the library picture until its next release.
+ */
+const LOC_PICTURES = {
+  fr: {
+    '4th of july/flag': 'fr-images/drapeau', 'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube',
+    'desserts and sweets/pancake': 'fr-images/crepe', 'breakfast/pancake': 'fr-images/crepe',
+    'animals/camel': 'fr-images/chameau', 'zoo animals/camel': 'fr-images/chameau',
+    'animals bw/camel': 'safari friends bw/camel', 'animals bw 3/camel': 'safari friends bw/camel',
+    'animals bw 5/camel': 'safari friends bw/camel', 'farm animals bw/camel': 'safari friends bw/camel',
+  },
+};
+/** { theme, noun, page } of the picture the language of the page building now shows instead of theme/noun, or null */
+function localPicture(theme, noun) {
+  const c = ctxNow();
+  if (!c || !LOC_PICTURES[c.loc] || platform.kind !== 'node') return null;
+  const to = LOC_PICTURES[c.loc][(String(theme) + '/' + String(noun)).toLowerCase()];
+  if (!to) return null;
+  const j = to.indexOf('/'), e = entry(to.slice(0, j), to.slice(j + 1));
+  return { theme: to.slice(0, j), noun: to.slice(j + 1), page: !!(e && e.page), file: e ? e.file : null };
+}
+
 /** the measured extent / masks / ink box of an overlay drawing (what tools/build-art-extents, build-picture-masks and
  *  hm-ink-boxes would measure on the overlay render), or null */
-const derived = (theme, noun) => { const e = entry(theme, noun); return (e && e.derived) || null; };
+const derived = (theme, noun) => { const lp = localPicture(theme, noun), e = lp ? entry(lp.theme, lp.noun) : entry(theme, noun); return (e && e.derived) || null; };
 
 /** the drawings read and passed in loc for role (for lib/converge.js): ["theme/noun" lower case] */
 function readKeys(loc, role) {
@@ -226,5 +252,5 @@ function reset() { _data = undefined; _lc = null; _anyReview = false; _byVk = nu
 module.exports = {
   FILE, OVERLAY, PRINTED, rolesOfType, wordWhy, WORD_GROUPS, B2_PICTURE_FAULTS,
   data, entries, entry, on, reviewed, overlayKeys, withPage, wrap, ctxNow, ctxKey,
-  redrawn, keysOfVk, anyRedrawnKey, redrawnKey, gated, unread, liftNamed, overlayFile, pageArtUri, derived, readKeys, reset,
+  redrawn, keysOfVk, anyRedrawnKey, redrawnKey, gated, unread, liftNamed, overlayFile, pageArtUri, localPicture, derived, readKeys, reset,
 };

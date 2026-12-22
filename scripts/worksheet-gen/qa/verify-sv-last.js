@@ -42,7 +42,7 @@ const FACTS = {
     "tf|Saxen är till för att måla himlen.": "stämmer inte",
     "match|limmet": "klistra",
     "tf|En figur av lera kan man titta på från alla håll.": "stämmer",
-    "tf|Vattenfärg torkar aldrig.": "stämmer inte",
+    "tf|Vattenfärg är torr så fort man har målat.": "stämmer inte",
     "tf|Vattenfärg behöver vatten.": "stämmer",
     "tf|Lera blir hårdare när man häller vatten på den.": "stämmer inte",
     "tf|Penseln ska tvättas efter målningen.": "stämmer",
@@ -50,41 +50,40 @@ const FACTS = {
     "tf|Lera går att forma med händerna.": "stämmer",
     "tf|Det går bara att teckna med en svart penna.": "stämmer inte",
     "tf|En kamera behöver pensel.": "stämmer inte",
-    "sort|pinne till leran": "forma",
+    "sort|modellerpinne": "forma",
     "sort|färgpenna": "teckna",
-    "sort|stativ med kamera": "fotografera",
+    "sort|kamera på stativ": "fotografera",
     "sort|vattenfärg": "måla",
     "sort|krita": "teckna",
     "sort|lera": "forma",
     "ask|Himlen ska vara ljusblå och färgen ska få flyta ut. Vad väljer du?": "vattenfärg~blyertspenna/lera",
     "sort|pensel": "måla",
-    "sort|surfplatta": "fotografera",
+    "sort|kamera i surfplatta": "fotografera",
     "sort|kol": "teckna",
     "sort|blyertspenna": "teckna",
     "sort|kavel till leran": "forma",
     "ask|Du vill göra en skål som håller ihop när den har torkat. Vad väljer du?": "lera~kol/kamera",
     "sort|kamera": "fotografera",
     "sort|palett med färg": "måla",
-    "ask|Du vill att publiken ser färgen på långt håll. Vad gör du?": "målar stort med tjock färg~ritar smått med blyerts/suddar ut strecken",
-    "sort|tuschpenna": "teckna",
+    "ask|Bilden ska synas bra på långt håll. Vad gör du?": "målar stort med tjock färg~ritar smått med blyertspenna/ritar tunna streck med krita",
     "ask|Du ska rita tunna streck som går att sudda. Vad väljer du?": "blyertspenna~tuschpenna/vattenfärg",
     "ask|Du vill göra en igelkott som man kan titta på från alla håll. Vad väljer du?": "lera~blyertspenna/kamera",
     "ask|Snögubben smälter snart. Du vill visa precis hur den ser ut i dag. Vad väljer du?": "kamera~lera/krita",
   },
   kollage: {
     "papper|en tidning": "", "papper|en karta": "", "papper|ett blad med noter": "", "papper|ett rutigt papper": "", "papper|ett presentpapper": "", "papper|ett papper med blommor": "",
-    "ask|Vilken bild får du klippa i?": "en i en gammal tidning som läraren har delat ut~en i en bok från biblioteket/en som en kompis har ritat",
+    "ask|Vilken bild får du klippa i?": "en i en gammal tidning från läraren~en i en bok från biblioteket/en som en kompis har ritat",
     "ask|Vad är ett kollage?": "en bild av hopklistrade bitar~en bild som man målar med vatten/ett foto som man tar ute",
-    "ask|Två bitar ska ligga på varandra. Vilken klistrar du först?": "den som ligger underst~den som ligger överst/den som är rödast",
+    "ask|Två bitar ska ligga på varandra. Vilken klistrar du först?": "den som ligger underst~den som ligger överst/den som är störst",
     "ask|Varför lägger man bitarna på plats innan man klistrar?": "för att kunna flytta dem~för att de ska torka/för att limmet ska räcka",
   },
   foto: {
     "match|Ett finger täcker hörnet.": "Flytta handen från linsen.",
     "match|Halva huset saknas.": "Backa några steg.",
     "match|Fotot är suddigt.": "Håll kameran stilla och ta om fotot.",
-    "match|Ansiktet är nästan svart, för solen är bakom.": "Ställ dig så att solen lyser på ansiktet.",
+    "match|Ansiktet är nästan svart, för solen är bakom personen.": "Ställ dig så att solen lyser på ansiktet.",
     "match|Myran syns knappt.": "Gå närmare.",
-    "ask|En elev i en annan klass syns på ditt foto. Vad gör du?": "frågar eleven~lägger ut fotot/säger ingenting",
+    "ask|En elev i en annan klass råkar synas på ditt foto. Vad gör du?": "frågar eleven och säger till läraren~lägger ut fotot på nätet direkt/sparar fotot utan att säga något",
     "ask|Du har tagit tolv foton. Vad gör du sedan?": "väljer det bästa~skriver ut alla/tar bort alla",
     "ask|Du vill visa mönstret på ett runt bord. Hur fotar du?": "uppifrån~underifrån/på långt håll",
     "ask|Du vill visa de små håren på ett blad. Hur fotar du?": "på nära håll~på långt håll/i mörker",
@@ -92,7 +91,7 @@ const FACTS = {
   },
   danu: {
     "sort|Kvinnan har en lång kjol.": "den gamla",
-    "sort|Flera av dem sträcker upp armarna.": "den nya",
+    "sort|Flera av dem håller upp en arm.": "den nya",
     "sort|Alla tittar mot kameran.": "båda",
     "sort|Mannen har skägg.": "den nya",
     "sort|Alla står stilla framför ett hus.": "den gamla",
@@ -103,13 +102,13 @@ const FACTS = {
     "sort|Flera barn är med på fotot.": "båda",
     "sort|Människor sträcker upp armarna.": "den gamla",
     "sort|Bilden är inhuggen i sten.": "den gamla",
-    "sort|Bilden visar något man färdas med på vatten.": "båda",
+    "sort|Man ser något som man kan åka med på vatten.": "båda",
     "sort|Man ser fönster på båten.": "den nya",
     "sort|Man ser vågor och moln.": "den nya",
-    "sort|En person är ombord.": "den nya",
+    "sort|Bara en person är ombord.": "den nya",
     "sort|Man ser vågor.": "båda",
-    "sort|Bilden finns på en rest sten.": "den gamla",
-    "sort|Båten är röd.": "den nya",
+    "sort|Bilden finns på en stor sten.": "den gamla",
+    "sort|Det finns moln på himlen.": "den nya",
     "sort|Seglet har ett rutigt mönster.": "den gamla",
     "sort|Solen skiner över havet.": "den nya",
     "sort|Fotot är brunt, inte i färg.": "den gamla",
@@ -156,25 +155,29 @@ const FACTS = {
     "sort|Det är tre barn på det gamla fotot.": "vi ser det",
     "sort|ett foto av hur ett hus byggs": "dokumentär bild",
     "sort|en teckning av en dröm": "konstbild",
-    "sort|en skulptur av ett troll": "konstbild",
+    "sort|en målning av ett troll": "konstbild",
     "sort|ett foto i en nyhet om en översvämning": "dokumentär bild",
     "sort|en målning där himlen är grön": "konstbild",
-    "sort|en film från en fotbollsmatch i går": "dokumentär bild",
+    "sort|en tv-bild från en fotbollsmatch i går": "dokumentär bild",
+    "sort|en teckning av gatan, ritad på plats år 1850": "dokumentär bild",
+    "sort|en teckning från en rättegång, ritad i salen": "dokumentär bild",
+    "sort|ett foto av en flygande ko, gjort i datorn": "konstbild",
+    "sort|ett foto av en skog med rosa träd, gjort i datorn": "konstbild",
     "sort|ett klassfoto": "dokumentär bild",
     "sort|ett kollage av ett sjöodjur": "konstbild",
     "sort|ett foto av gatan år 1910": "dokumentär bild",
     "sort|en målning av en flygande häst": "konstbild",
   },
   norm: {
-    "ask|Hur kan en reklam visa att leksaken är för alla?": "med många olika barn på bilden~med större bokstäver/med en rosa ram",
-    "ask|I en film är den onda alltid gammal och ful. Vad kan den som tittar tro?": "att gamla människor är onda~att filmen är gammal/att filmen är kort",
+    "ask|Hur kan en reklam visa att leksaken är för alla?": "med många olika barn på bilden~med större bokstäver/med ett lägre pris",
+    "ask|I en film är alla gamla människor elaka. Vad kan den som tittar tro?": "att gamla människor är elaka~att filmen är gammal/att filmen är kort",
     "ask|En reklam för bilar visar bara pojkar. Vad kan den som tittar tro?": "att bilar är för pojkar~att bilen är gammal/att bilen är dyr",
     "ask|I ett spel är alla hjältar män. Vad kan den som spelar tro?": "att bara män kan vara hjältar~att spelet är svårt/att spelet är långt",
     "ask|I en katalog städar bara flickorna. Vad kan den som tittar tro?": "att bara flickor ska städa~att städning är roligt/att katalogen är ny",
     "ask|Vad gjorde pojkarna på bilderna?": "De rörde sig.~De satt stilla./De syntes inte.",
     "ask|Vad gjorde klassen?": "klagade på reklamen~slängde katalogen/köpte leksaker",
     "ask|Vad gör Reklamombudsmannen?": "granskar reklam~säljer leksaker/trycker kataloger",
-    "ask|Hur gick det?": "Klassen fick rätt.~Klassen fick fel./Ingen svarade.",
+    "ask|Hur gick det?": "Klassen fick rätt.~Klassen fick inte rätt./Ingen svarade.",
   },
   lov: {
     "sort|Du vill klippa i en kompis teckning.": "fråga först",
@@ -183,7 +186,7 @@ const FACTS = {
     "sort|Du vill använda en fotografs bild på klassens webbplats.": "fråga först",
     "sort|Du vill rita av ett träd i parken.": "det går bra",
     "sort|Du vill ha med Elsas teckning i skoltidningen.": "fråga först",
-    "tf|Den som är med på ett foto har rätt att säga nej.": "stämmer",
+    "tf|Alla som är med på ett foto har rätt att säga nej.": "stämmer",
     "tf|Bara vuxna äger sina bilder.": "stämmer inte",
     "tf|Om bilden är fin får man ta den.": "stämmer inte",
     "tf|Också barn har rätt till sina teckningar.": "stämmer",
@@ -193,19 +196,19 @@ const FACTS = {
     "sort|Du vill fota din egen sko.": "det går bra",
     "sort|Du vill lägga ut ett foto av din kompis.": "fråga först",
     "sort|Du vill ge bort en teckning som du har ritat.": "det går bra",
-    "tf|Den som har sagt ja en gång får aldrig säga nej.": "stämmer inte",
+    "tf|Den som har sagt ja en gång kan inte ångra sig.": "stämmer inte",
     "tf|Man får ångra sig och be någon ta bort en bild.": "stämmer",
     "tf|Den som har ritat en bild bestämmer över den.": "stämmer",
     "tf|Alla bilder på nätet är gratis att använda.": "stämmer inte",
-    "tf|Man behöver aldrig fråga en kompis.": "stämmer inte",
+    "tf|Man kan ta en kompis teckning utan att fråga.": "stämmer inte",
     "tf|En bild på nätet kan vara svår att få bort.": "stämmer",
     "gaps|Den som har till yrke att ta foton är .": "fotograf",
     "gaps|Den som inte vill vara med på ett foto säger .": "nej",
     "gaps|Man måste fråga om innan man använder bilden.": "lov",
-    "match|Noa syns på ditt foto.": "Noa och en vuxen hemma hos Noa",
+    "match|Noa syns på ditt foto.": "Noa, och säg till läraren",
     "match|Du har själv målat en båt.": "ingen, bilden är din",
     "match|Klass 3B har gjort ett kollage tillsammans.": "hela klass 3B",
-    "match|Fotografen Kim Lund har tagit ett foto av en örn.": "Kim Lund",
+    "match|Fotografen Kim Lund har tagit ett foto av en svan.": "Kim Lund",
     "gaps|Den som har gjort en bild har till den.": "upphovsrätt",
     "gaps|Man skriver vem som har gjort bilden. Man anger .": "källan",
     "match|Elsa har ritat en katt.": "Elsa",
@@ -222,7 +225,7 @@ const speaks = (w) => (/killar|grabbar|pojkar/i.test(w) ? 'bara pojkar' : /flick
 /** pages where the child writes or draws: copies 1 and 2 have few answer places */
 const OWN = [];
 /** what the moment of each tale needs */
-const TALE = { 'Bockarna Bruse': ['bocken', 'bron', 'trollet'], Rödluvan: ['Rödluvan', 'korgen', 'vargen'], Guldlock: ['björnarna', 'flickan', 'sängen'], 'De tre små grisarna': ['grisen', 'vargen', 'halmen'], 'Den fula ankungen': ['svanarna', 'sjön', 'spegelbilden'] };
+const TALE = { 'Bockarna Bruse': ['bocken', 'bron', 'trollet'], Rödluvan: ['Rödluvan', 'korgen', 'vargen'], Guldlock: ['björnarna', 'flickan', 'sängen'], 'De tre små grisarna': ['grisen', 'vargen', 'halmen'], 'Den fula ankungen': ['ankungen', 'svanarna', 'spegelbilden'] };
 
 /* ---------------------------------------------------------------- one page */
 const norm = (s) => String(s).replace(/\u00AD/g, '').replace(/\u00A0/g, ' ').replace(/\s+/g, ' ').trim();
@@ -285,6 +288,23 @@ function faults(html, extra) {
   }
   for (const n of Object.values(nums)) { const s = n.slice().sort((x, y) => x[0] - y[0]); if (s.some((x, i) => x[0] !== i + 1)) bad('the numbers are not 1 to ' + s.length); const S = SEQ[m] || [], at = s.map((x) => S.indexOf(x[1])); if (at.some((x, i) => i && x <= at[i - 1])) bad('the steps are out of order: ' + s.map((x) => x[1]).join(' > '));  if (n.every((x, i) => x[0] === i + 1)) bad('the steps already stand in the right order'); s.forEach((x) => inKey(x[0] + ' ' + x[1].replace(/\.$/, ''))); }
   if (m === 'norm' && p.lv === 3) { const a = p.draw.ads[0]; if (!flat.includes(a === 'bara pojkar' ? 'Bilden visar bara pojkar. Flickorna saknas.' : 'Bilden visar bara flickor. Pojkarna saknas.')) bad('the key does not fit the advertisement'); }
+  /* review 2026-12-22: words that are not used, two right answers, the adult's duty, copies of a class of defects */
+  const odd = all.match(/tecknad av(?= |$)(?! \w)|Ritbilden|långt ifrån|klass sexa|fick fel\b|som är rödast|\bful\b|rest sten|färdas|publiken|surfplatta(?= teckna| \[)/); if (odd) bad('a word the review took out: ' + odd[0]);
+  if (/tecknad av$/m.test($('#c .w3-cap').map((_, e) => p.tx(e)).get().join('\n'))) bad('a caption that breaks off');
+  const duty = p.items.find((it) => (it.kind === 'ask' || it.kind === 'match') && /syns på (ditt|dina) foto|synas på ditt foto/.test(it.q)); if (duty && !/läraren/.test(duty.key)) bad('the child alone settles whether a picture of another child is kept');
+  if (/^(foto|lov)$/.test(m) && !/Det är skolan som frågar vårdnadshavarna, inte eleverna/.test(p.teacher)) bad('the page for the teacher does not say whose duty it is to ask the parents');
+  if (/^(foto|lov)$/.test(m) && !/Bris, 116 111/.test(p.teacher)) bad('no helpline on the page for the teacher');
+  if (m === 'material' && p.lv === 2 && !(/Teckna: man gör streck/.test(p.child) && /Måla: man stryker ut färg/.test(p.child))) bad('the page does not say where the line goes between teckna and måla');
+  if (m === 'foto' && p.lv === 1 && !/rakt ovanifrån\? Kryssa uppifrån/.test(p.child)) bad('near and from above can both be right');
+  if (m === 'danu' && p.lv === 3) { const R3 = p.items.filter((it) => it.kind === 'sort'), is = (re, k) => R3.some((it) => re.test(it.q) && it.key === k); if (!is(/^ett foto/, 'konstbild') || !is(/^en teckning/, 'dokumentär bild')) bad('the first word alone gives the answer'); }
+  if (m === 'danu' && p.lv < 3) { const both = p.items.filter((it) => it.kind === 'sort' && /båt.*är röd/i.test(it.q) && p.lv === 1); if (both.length) bad('the boat on the picture stone is red too'); }
+  if (m === 'norm' && p.lv === 3 && !/Andra svar kan också vara rätt/.test(flat)) bad('the key takes one answer to an open question');
+  if (m === 'norm' && p.lv === 2 && !/Ett påhittat exempel/.test(p.child)) bad('made-up numbers stand as true');
+  if (m === 'norm' && p.lv !== 2 && !/Man kan inte se på håret/.test(p.teacher)) bad('the teacher page lets the class guess boy or girl by hair');
+  if (m === 'kollage' && p.lv === 1 && !/klistra dem i rutan/.test(p.child)) bad('nothing says where to glue');
+  if (m === 'kollage' && p.lv === 3 && /kommer från (en|ett) bok/.test(p.child)) bad('a picture cut out of a book');
+  for (const it of p.items) if (it.kind === 'ask' && it.opts.length > 1) { const r = it.key.length, w = Math.max(...it.opts.filter((o) => !o.right).map((o) => o.w.length)); if (r > 14 && r > 1.6 * w) bad('the right answer is by far the longest: ' + it.q); }
+  if (/data-w3-scene="l-(fam|klass|ad-)/.test(html) && /<ellipse[^>]*fill="#8C2F2B"/.test(html)) bad('a round open mouth: the child looks frightened');
   const lets = p.items.filter((x) => /^b\d/.test(x.id)).map((x) => x.key); if (new Set(lets).size !== lets.length) bad('a letter twice');
   return { f: [...f], p };
 }
@@ -302,15 +322,16 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
   }
   let pages = 0; const clean = {};
   for (const id of IDS) for (const lv of [1, 2, 3]) {
-    if (!types[id]) continue; const seen = {}, pos = {}, sigs = [], at = []; let yes = 0, tfs = 0, m = '';
+    if (!types[id]) continue; const seen = {}, pos = {}, sigs = [], at = [], at5 = []; let yes = 0, tfs = 0, m = '';
     for (let s = 1; s <= SEEDS; s++) {
       let b; try { b = build(types[id], lv, s); } catch (e) { seen['throws: ' + e.message] = s; continue; }
       if (s < 6) { const w = build(types[id], lv, s, s + 5 * lv); if (w.bodyHtml !== b.bodyHtml || w.extraPages[0].bodyHtml !== b.extraPages[0].bodyHtml) seen['the wave numbers its copies through the levels and gets another page'] = s; }
       pages++; const { f, p } = faults(b.bodyHtml, b.extraPages[0].bodyHtml); m = p.mode; f.forEach((x) => { seen[x] = seen[x] || s; }); if (s === 1) clean[id + '|' + lv] = b;
-      if (s < 6) { sigs.push(b.bodyHtml + b.extraPages[0].bodyHtml); at.push(places(p)); }
+      if (s < 6) { sigs.push(b.bodyHtml + b.extraPages[0].bodyHtml); at.push(places(p)); at5.push((p.items.find((x) => x.kind === 'ask') || {}).q); }
       p.items.forEach((it) => { if (it.multi || !it.opts.length || it.kind === 'sort') return; const k = it.opts.length, i = it.opts.findIndex((o) => o.right); if (it.kind === 'tf') { tfs++; if (i === 0) yes++; } else if (!/^(ja|nej)$/.test(it.opts[0].w) && !/^l/.test(it.id)) (pos[k] = pos[k] || Array(k).fill(0))[i]++; });
     }
     ok(!Object.keys(seen).length, `${id} level ${lv}: ` + Object.entries(seen).slice(0, 4).map(([k, s]) => `${k} (seed ${s})`).join('; '));
+    if (id === 'G3-009' && lv === 3) ok(new Set(at5).size === 5, `${id} level 3: five copies have ${new Set(at5).size} questions`);
     ok(new Set(sigs).size === sigs.length, `${id} level ${lv}: copies 1 to 5 repeat a page`);
     if (!OWN.includes(m)) ok(at[0] !== at[1] || !at[0], `${id} level ${lv}: copies 1 and 2 have the same answer places`);
     if (SEEDS >= 200) { for (const [k, a] of Object.entries(pos)) { const n = a.reduce((x, y) => x + y, 0); if (n >= 200) ok(a.every((x) => Math.abs(x / n - 1 / k) < 0.09), `${id} level ${lv}: the right answer sits ${a.map((x) => Math.round(100 * x / n)).join('/')} %`); } if (tfs >= 200) ok(Math.abs(yes / tfs - 0.5) < 0.09, `${id} level ${lv}: ${Math.round(100 * yes / tfs)} % are true`); }
@@ -354,6 +375,20 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
     first('G3-012', 2, keyOf(V9), /wrong:/);
     first('G3-012', 1, (h) => h.replace('Stämmer det', 'undefined det'), /hole/);
     first('G3-012', 1, (h) => h.replace('Kryssa', 'Kryssa \u{1F600}'), /emoji/);
+    first('G2-038', 2, (h) => h.replace('Måla: man stryker', 'Man stryker'), /line goes between/);
+    first('G2-039', 1, (h) => h.replace(/klistra dem i rutan/g, 'spara dem'), /where to glue/);
+    first('G2-039', 3, (h) => h.replace(/kommer från (en|ett) \w+/, 'kommer från en bok'), /out of a book/);
+    first('G3-009', 1, (h) => h.replace(/rakt ovanifrån/g, 'x'), /both be right/);
+    first('G3-009', 1, null, /whose duty/, (e) => e.replace(/Det är skolan som/g, 'Eleven'));
+    first('G3-012', 2, null, /no helpline/, (e) => e.replace(/Bris/g, 'någon'));
+    first('G3-010', 1, (h) => h.replace(/(class="w3-cap"[^>]*>)[^<]*/, '$1Hällristning, tecknad av'), /breaks off/);
+    first('G3-010', 3, (h) => h.replace(/>ett foto av en (flygande ko|skog)/, '>en bild av en $1'), /first word alone/);
+    first('G3-010', 1, (h) => h.replace('data-w3-scene="l-', '<ellipse fill="#8C2F2B"/> data-w3-scene="l-fam'), /open mouth/);
+    first('G3-011', 3, null, /open question/, (e) => e.replace('Andra svar kan också vara rätt', 'x'));
+    first('G3-011', 2, (h) => h.replace('Ett påhittat exempel', 'Räkna'), /made-up numbers/);
+    first('G3-011', 1, null, /guess boy or girl/, (e) => e.replace(/Man kan inte se på håret/g, 'x'));
+    first('G3-011', 1, (h) => h.replace(/data-c3-opt="((?:med många|att )[^"]*)" data-c3-right="1"/, (z, a) => z.replace(a, a + ' och mycket annat som man kan tänka sig')), /far the longest|stamp says/);
+    first('G2-037', 1, null, /took out/, (e) => e.replace('Teckningen', 'Ritbilden'));
     first('G3-012', 1, null, /not whole/, (e) => e.replace(/(data-c3-teacher="1"[^>]*>)[^<]*</, '$1<'));
   }
   console.log(`verify-sv-last: ${pass} passed, ${fails.length} failed | ${IDS.length} types, ${pages} pages read, ${shots} rendered, ${poisons} poisons | ${Math.round((Date.now() - t0) / 1000)} s`);

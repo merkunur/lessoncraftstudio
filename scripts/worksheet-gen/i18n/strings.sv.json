@@ -7660,7 +7660,7 @@
   },
   "G2-037": {
     "title": "Rita en bild till sagan",
-    "instruction": "Vad är nära och vad är långt bort? Skriv bokstaven. Läs och rita sagan."
+    "instruction": "Vad är nära och vad är långt bort? Skriv bokstaven. Läs stycket och rita."
   },
   "G2-038": {
     "title": "Vilket material passar till bilden?",
@@ -7672,9 +7672,9 @@
     "printTitle": "Kollage: gamla bilder blir en ny bild"
   },
   "G3-009": {
-    "title": "Fotouppdrag: nära, långt bort och uppifrån",
+    "title": "Fotouppdrag: nära, långt bort, uppifrån",
     "instruction": "Skriv 1 till 6. Dra streck. Skriv om två av dina foton.",
-    "printTitle": "Fotouppdrag: nära, långt bort och uppifrån"
+    "printTitle": "Fotouppdrag: nära, långt bort, uppifrån"
   },
   "G3-010": {
     "title": "Bilder berättar: då och nu",

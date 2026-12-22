@@ -3,7 +3,7 @@
  "pages": [
   {
    "id": "maths-gs",
-   "status": "pilot",
+   "status": "live",
    "registry": "fr",
    "framework": "programme-2024-maternelle-mathematiques",
    "partBy": "domain",
@@ -85,7 +85,7 @@
   },
   {
    "id": "maths-cp",
-   "status": "pilot",
+   "status": "live",
    "registry": "fr",
    "framework": "programme-2024-mathematiques-cycle2",
    "partBy": "domain",
@@ -162,7 +162,7 @@
   },
   {
    "id": "maths-ce1",
-   "status": "pilot",
+   "status": "live",
    "registry": "fr",
    "framework": "programme-2024-mathematiques-cycle2",
    "partBy": "domain",
@@ -234,7 +234,7 @@
   },
   {
    "id": "maths-ce2",
-   "status": "pilot",
+   "status": "live",
    "registry": "fr",
    "framework": "programme-2024-mathematiques-cycle2",
    "partBy": "domain",
@@ -328,7 +328,7 @@
   },
   {
    "id": "langage-gs",
-   "status": "pilot",
+   "status": "live",
    "registry": "fr",
    "framework": "programme-2024-maternelle-langage",
    "partBy": "domain",
@@ -345,7 +345,7 @@
   },
   {
    "id": "francais-cp",
-   "status": "pilot",
+   "status": "live",
    "registry": "fr",
    "framework": "programme-2024-francais-cycle2",
    "partBy": "domain",
@@ -362,7 +362,7 @@
   },
   {
    "id": "francais-ce1",
-   "status": "pilot",
+   "status": "live",
    "registry": "fr",
    "framework": "programme-2024-francais-cycle2",
    "partBy": "domain",
@@ -376,6 +376,23 @@
    "title": "Attendus de CE1 en français : le programme 2024 avec nos leçons",
    "metaTitle": "Attendus CE1 en français : programme 2024 et leçons",
    "metaDescription": "Les attendus de CE1 en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons."
+  },
+  {
+   "id": "francais-ce2",
+   "status": "pilot",
+   "registry": "fr",
+   "framework": "programme-2024-francais-cycle2",
+   "partBy": "domain",
+   "partsTitle": "Lecture, écriture, oral et langue",
+   "subject": "ela",
+   "grades": [
+    "3"
+   ],
+   "gradeLabel": "CE2",
+   "slug": "attendus-francais-ce2",
+   "title": "Attendus de CE2 en français : le programme 2024 avec nos leçons",
+   "metaTitle": "Attendus CE2 en français : programme 2024 et leçons",
+   "metaDescription": "Les attendus de CE2 en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons."
   }
  ]
 }

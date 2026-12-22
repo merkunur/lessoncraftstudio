@@ -12,7 +12,7 @@
     "1",
     "2"
    ],
-   "status": "pilot",
+   "status": "live",
    "steps": [
     {
      "step": 1,
@@ -562,7 +562,7 @@
     "1",
     "2"
    ],
-   "status": "pilot",
+   "status": "live",
    "steps": [
     {
      "step": 1,
@@ -1012,7 +1012,7 @@
     "2",
     "3"
    ],
-   "status": "pilot",
+   "status": "live",
    "steps": [
     {
      "step": 1,
@@ -1425,7 +1425,7 @@
     "2",
     "3"
    ],
-   "status": "pilot",
+   "status": "live",
    "steps": [
     {
      "step": 1,

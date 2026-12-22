@@ -11,7 +11,7 @@ import { canonicalUrl, localePath } from '@/lib/seo/url';
 import { buildBreadcrumbSchema } from '@/lib/seo/breadcrumb-schema';
 import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
-import { GRADE_ORDER, SUBJECT_ORDER, Unit, UnitPlan, UnitUi, fill } from '@/lib/units';
+import { GRADE_ORDER, SUBJECT_ORDER, Unit, UnitPlan, UnitUi, countedLessons, fill } from '@/lib/units';
 import { getAssessmentUi, listedChecks } from '@/lib/assessments';
 import { fillHub, getReaderHubs, getReaderUi } from '@/lib/readers';
 
@@ -107,7 +107,7 @@ export default async function UnitsHub({ locale, ui, units, plans, live }: { loc
                     <li key={u.id} className="un-hub-unit">
                       <h4 className="un-hub-unit-title"><a href={`/${locale}/units/${u.slug}`}>{u.title}</a></h4>
                       <p className="un-hub-unit-facts">
-                        {[fill(ui['factLessons_' + u.grade] || ui.factLessons, { n: u.lessons.length }), u.weeks === 1 ? ui['factWeek_' + u.grade] || ui.factWeek : fill(ui['factWeeks_' + u.grade] || ui.factWeeks, { n: u.weeks })].join(' · ')}
+                        {[fill(ui['factLessons_' + u.grade] || ui.factLessons, { n: countedLessons(u) }), ...(ui.factExtra && countedLessons(u) < u.lessons.length ? [fill(ui.factExtra, { n: u.lessons.length - countedLessons(u) })] : []), u.weeks === 1 ? ui['factWeek_' + u.grade] || ui.factWeek : fill(ui['factWeeks_' + u.grade] || ui.factWeeks, { n: u.weeks })].join(' · ')}
                       </p>
                       <p className="un-hub-unit-lessons">{fill(ui['hubUnitLessons_' + u.grade] || ui.hubUnitLessons, { list: u.lessons.map((l) => l.title).join(' · ') })}</p>
                     </li>

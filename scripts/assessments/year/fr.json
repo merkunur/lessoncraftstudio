@@ -3624,6 +3624,650 @@
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
     }
    ]
+  },
+  {
+   "id": "year-3-literacy-end",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "evaluations-francais-ce2",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "fr3-lit-phrase-sujet-verbe-complements",
+     "lesson": "2:sentence-types#types-de-phrases",
+     "n": 4,
+     "title": "Déclarative, interrogative, impérative",
+     "type": "G3-451",
+     "rank": null,
+     "placed": "The three types of sentences are a goal of the end of CE2; the complements are asked in the middle of the year.",
+     "alts": [
+      {
+       "lesson": "2:expansion-test#les-complements",
+       "n": 3,
+       "title": "Où ? Quand ? Quoi ? Les compléments enrichissent la phrase",
+       "type": "G2-892"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-comprendre-un-recit",
+     "lesson": "3:story-evidence#dans-le-texte-ou-entre-les-lignes",
+     "n": 3,
+     "title": "Dans le texte ou entre les lignes ?",
+     "type": "G3-738",
+     "rank": null,
+     "placed": "Reading between the lines is the goal of the end of CE2.",
+     "alts": [
+      {
+       "lesson": "3:characters-actions#dans-la-peau-du-personnage",
+       "n": 1,
+       "title": "Dans la peau du personnage : ce qu’il sent, ce qu’il pense",
+       "type": "G3-679"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-classes-de-mots-et-accords",
+     "lesson": "3:parts-of-speech#la-chasse-aux-mots",
+     "n": 1,
+     "title": "La chasse aux mots : sept classes, sept couleurs",
+     "type": "G3-743",
+     "rank": null,
+     "ruled": "Naming the seven classes of words is a goal of the end of CE2, beside the agreement."
+    },
+    {
+     "unit": "fr3-lit-classes-de-mots-et-accords",
+     "lesson": "3:endings-that-agree#j-accorde-tout-le-groupe",
+     "n": 5,
+     "title": "J’accorde tout le groupe : ces grandes maisons blanches",
+     "type": "G3-452",
+     "rank": null,
+     "placed": "The agreement of the whole noun group is the goal of the end of CE2."
+    },
+    {
+     "unit": "fr3-lit-imparfait-et-futur",
+     "lesson": "3:third-group-verbs#futur-verbes-irreguliers",
+     "n": 7,
+     "title": "J’irai, tu viendras : le futur des verbes irréguliers",
+     "type": "G3-054",
+     "rank": null,
+     "placed": "The futur of the irregular verbs; the imparfait is asked in the middle of the year.",
+     "alts": [
+      {
+       "lesson": "3:third-group-verbs#imparfait-verbes-irreguliers",
+       "n": 4,
+       "title": "Je faisais, nous prenions : l’imparfait des verbes irréguliers",
+       "type": "G3-054"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-construire-des-mots",
+     "lesson": "3:prefix-stem-suffix#prefixe-radical-suffixe",
+     "n": 2,
+     "title": "Préfixe, radical, suffixe : je démonte le mot",
+     "type": "G3-450",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:noun-suffixes-ung-heit-keit#des-noms-avec-suffixes",
+       "n": 4,
+       "title": "Gentil, gentillesse : fabriquer un nom",
+       "type": "G3-653"
+      },
+      {
+       "lesson": "3:suffixes-able-ment-ness-ful-less#lavable-mangeable",
+       "n": 5,
+       "title": "Lavable, maisonnette : le sens du suffixe",
+       "type": "G3-516"
+      },
+      {
+       "lesson": "3:derive-from-the-word-stem#ecrire-grace-a-la-famille",
+       "n": 6,
+       "title": "Dent, dentiste : la famille m’aide à écrire",
+       "type": "G3-446"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-accord-sujet-verbe-homophones",
+     "lesson": "3:subject-verb-agreement#le-sujet-se-cache",
+     "n": 2,
+     "title": "Le sujet se cache : les roues du vélo tournent",
+     "type": "G3-061",
+     "rank": null,
+     "placed": "The verb agrees also when another noun stands before it."
+    },
+    {
+     "unit": "fr3-lit-accord-sujet-verbe-homophones",
+     "lesson": "3:homophones#a-a-et-est",
+     "n": 3,
+     "title": "a ou à, et ou est : le mot témoin décide",
+     "type": "G3-062",
+     "rank": null,
+     "ruled": "a or à, et or est: the homophones come back in every text and in every dictation."
+    },
+    {
+     "unit": "fr3-lit-lire-et-exposer",
+     "lesson": "3:main-idea-key-details#trouver-l-essentiel",
+     "n": 3,
+     "title": "Trouver l’essentiel de chaque paragraphe",
+     "type": "G3-672",
+     "rank": null,
+     "placed": "The title of a paragraph shows that a documentary text is understood.",
+     "alts": [
+      {
+       "lesson": "3:text-purposes#raconter-informer-dire-de-faire",
+       "n": 1,
+       "title": "Raconter, informer ou dire de faire ?",
+       "type": "G3-673"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-jouer-avec-les-mots",
+     "lesson": "3:dictionary-glossary#l-article-de-dictionnaire",
+     "n": 3,
+     "title": "Lire et écrire un article de dictionnaire",
+     "type": "G3-665",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:literal-nonliteral#expressions-imagees",
+       "n": 1,
+       "title": "Avoir un cœur d’or : sens propre et sens figuré",
+       "type": "G3-576"
+      },
+      {
+       "lesson": "2:two-meanings-in-sentences#un-mot-plusieurs-sens",
+       "n": 2,
+       "title": "Une feuille, une note : un mot, plusieurs sens",
+       "type": "G2-724"
+      },
+      {
+       "lesson": "2:language-levels#changer-de-niveau-de-langue",
+       "n": 5,
+       "title": "Au copain, au directeur : les niveaux de langue",
+       "type": "G3-063"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-passe-compose",
+     "lesson": "3:third-group-verbs#elle-est-allee",
+     "n": 4,
+     "title": "Elle est allée, ils sont venus : l’accord avec être",
+     "type": "G3-054",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:perfect-tense#avoir-ou-etre",
+       "n": 1,
+       "title": "Le passé composé : avoir ou être ?",
+       "type": "G3-656"
+      },
+      {
+       "lesson": "2:verb-tenses#etre-avoir-passe-compose",
+       "n": 2,
+       "title": "J’ai été, j’ai eu : être et avoir au passé composé",
+       "type": "G2-059"
+      },
+      {
+       "lesson": "3:third-group-verbs#j-ai-fait-j-ai-pris",
+       "n": 3,
+       "title": "J’ai fait, tu as pris : des participes à connaître",
+       "type": "G3-054"
+      }
+     ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fr3-lit-lire-vite-et-avec-expression",
+     "lesson": "2:spell-by-syllables#mots-longs",
+     "reason": "Reading speed and expression are heard: the reading task of the unit check (about 90 words in a minute) does this better than a card."
+    },
+    {
+     "unit": "fr3-lit-present-verbes-irreguliers",
+     "lesson": "3:third-group-verbs#present-faire-dire",
+     "reason": "The present is asked in the middle of the year; the end asks futur and passé composé, which come later."
+    },
+    {
+     "unit": "fr3-lit-copier-et-presenter",
+     "lesson": "3:accents-in-closed-syllables#les-accents",
+     "reason": "Accents are asked in the middle of the year; copying is judged in the unit check with its rubric."
+    },
+    {
+     "unit": "fr3-lit-ecrire-un-recit",
+     "lesson": "3:plan-a-story#je-planifie",
+     "reason": "The written story is judged in the unit check with its rubric; a card alone says little about it."
+    },
+    {
+     "unit": "fr3-lit-poesie-theatre-legendes",
+     "lesson": "3:poem-rhyme-simile-repetition#rimes-et-images",
+     "reason": "Rhyme and comparison are not what decides the entry into CM1; the reading aloud is heard in the unit check."
+    },
+    {
+     "unit": "fr3-lit-ecrire-pour-etre-lu-debattre",
+     "lesson": "3:write-for-a-reader#a-qui-j-ecris",
+     "reason": "The written letter is judged in the unit check with its rubric."
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-middle",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "evaluations-francais-ce2",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "fr3-lit-lire-vite-et-avec-expression",
+     "lesson": "3:liaisons#les-liaisons",
+     "n": 3,
+     "title": "Les‿amis, un‿ours : je fais les liaisons",
+     "type": "G3-051",
+     "rank": null,
+     "placed": "Liaisons are seen on a card; speed is heard in the unit check.",
+     "alts": [
+      {
+       "lesson": "2:spell-by-syllables#mots-longs",
+       "n": 1,
+       "title": "Je lis sans hésiter les mots longs",
+       "type": "G2-873"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-phrase-sujet-verbe-complements",
+     "lesson": "2:expansion-test#les-complements",
+     "n": 3,
+     "title": "Où ? Quand ? Quoi ? Les compléments enrichissent la phrase",
+     "type": "G2-892",
+     "rank": null,
+     "placed": "The complements; the types of sentences are asked at the end of the year.",
+     "alts": [
+      {
+       "lesson": "3:subject#le-groupe-sujet",
+       "n": 2,
+       "title": "Qui est-ce qui ? Le groupe sujet, même loin du verbe",
+       "type": "G3-661"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-comprendre-un-recit",
+     "lesson": "3:who-is-it-chain#le-renard-il-ce-ruse",
+     "n": 2,
+     "title": "Le renard, il, l’animal, ce rusé : la chaîne des reprises",
+     "type": "G3-053",
+     "rank": null,
+     "placed": "Following a character through names and pronouns; reading between the lines is asked at the end of the year.",
+     "alts": [
+      {
+       "lesson": "3:characters-actions#dans-la-peau-du-personnage",
+       "n": 1,
+       "title": "Dans la peau du personnage : ce qu’il sent, ce qu’il pense",
+       "type": "G3-679"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-present-verbes-irreguliers",
+     "lesson": "3:third-group-verbs#present-faire-dire",
+     "n": 3,
+     "title": "Faire et dire au présent : vous faites, vous dites",
+     "type": "G3-054",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:third-group-verbs#present-voir-prendre",
+       "n": 5,
+       "title": "Voir et prendre au présent",
+       "type": "G3-054"
+      },
+      {
+       "lesson": "3:third-group-verbs#present-pouvoir-vouloir",
+       "n": 6,
+       "title": "Pouvoir et vouloir au présent : je peux, tu veux",
+       "type": "G3-054"
+      },
+      {
+       "lesson": "3:third-group-verbs#present-aller-venir",
+       "n": 4,
+       "title": "Aller et venir au présent",
+       "type": "G3-054"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-copier-et-presenter",
+     "lesson": "3:accents-in-closed-syllables#les-accents",
+     "n": 5,
+     "title": "Les accents : pourquoi pas d’accent dans belle ?",
+     "type": "G3-059",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:check-my-handwriting#mon-ecriture-est-elle-lisible",
+       "n": 2,
+       "title": "Mon écriture est-elle lisible ?",
+       "type": "G3-459"
+      },
+      {
+       "lesson": "3:frequent-words-by-heart#mots-invariables",
+       "n": 4,
+       "title": "Toujours, beaucoup, parce que : les mots invariables",
+       "type": "G3-436"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-classes-de-mots-et-accords",
+     "lesson": "3:plural-nouns#des-journaux-des-bijoux",
+     "n": 3,
+     "title": "Un journal, des journaux ; un bijou, des bijoux",
+     "type": "G3-057",
+     "rank": null,
+     "placed": "The plural of nouns in -al, -eau, -ou is learnt just before; classes and agreement are asked at the end of the year.",
+     "alts": [
+      {
+       "lesson": "3:plural-nouns#les-feminins-difficiles",
+       "n": 4,
+       "title": "heureux, heureuse ; vif, vive : les féminins difficiles",
+       "type": "G3-057"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-imparfait-et-futur",
+     "lesson": "3:third-group-verbs#imparfait-verbes-irreguliers",
+     "n": 4,
+     "title": "Je faisais, nous prenions : l’imparfait des verbes irréguliers",
+     "type": "G3-054",
+     "rank": null,
+     "placed": "The imparfait of the irregular verbs, with the endings that all verbs share, learnt in the weeks before; the futur is asked at the end of the year.",
+     "alts": [
+      {
+       "lesson": "2:verb-tenses#etre-avoir-imparfait",
+       "n": 3,
+       "title": "J’étais, j’avais : être et avoir à l’imparfait",
+       "type": "G2-059"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 123.5,
+    "of": 247,
+    "units": [
+     {
+      "unit": "fr3-lit-lire-vite-et-avec-expression",
+      "lastDay": 15
+     },
+     {
+      "unit": "fr3-lit-phrase-sujet-verbe-complements",
+      "lastDay": 30
+     },
+     {
+      "unit": "fr3-lit-comprendre-un-recit",
+      "lastDay": 47
+     },
+     {
+      "unit": "fr3-lit-present-verbes-irreguliers",
+      "lastDay": 64
+     },
+     {
+      "unit": "fr3-lit-copier-et-presenter",
+      "lastDay": 77
+     },
+     {
+      "unit": "fr3-lit-classes-de-mots-et-accords",
+      "lastDay": 92
+     },
+     {
+      "unit": "fr3-lit-imparfait-et-futur",
+      "lastDay": 111
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-literacy-beginning",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "evaluations-francais-ce2",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "fr2-lit-reviser-les-sons",
+     "lesson": "2:one-sound-several-spellings#e-ferme-e-ouvert",
+     "n": 2,
+     "title": "[é] ou [è] : é, er, ez ; è, ê, ai, ei, et",
+     "type": "G2-051",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:spelling-rules#c-cedille-g-ge-gu",
+       "n": 7,
+       "title": "c ou ç, g, ge ou gu ?",
+       "type": "G2-052"
+      },
+      {
+       "lesson": "2:spelling-rules#m-devant-m-b-p",
+       "n": 5,
+       "title": "m devant m, b, p",
+       "type": "G2-315"
+      },
+      {
+       "lesson": "2:spelling-rules#s-ou-ss",
+       "n": 6,
+       "title": "Poison ou poisson : s ou ss ?",
+       "type": "G2-326"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-phrase-et-ponctuation",
+     "lesson": "2:sentence-types#les-trois-types-de-phrases",
+     "n": 3,
+     "title": "Je raconte, je demande, j’ordonne : les types de phrases",
+     "type": "G2-062",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:sentence-boundaries#majuscule-et-point",
+       "n": 1,
+       "title": "Où commence la phrase ? Où finit-elle ?",
+       "type": "G2-274"
+      },
+      {
+       "lesson": "2:question-words#ecrire-une-question",
+       "n": 4,
+       "title": "J’écris une question : qui, que, où, quand, comment, pourquoi",
+       "type": "G2-356"
+      },
+      {
+       "lesson": "2:negative-exclamative#forme-negative-et-exclamative",
+       "n": 5,
+       "title": "Forme négative, forme exclamative",
+       "type": "G2-054"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-lire-et-comprendre-des-recits",
+     "lesson": "2:read-and-answer#lecture-et-questions",
+     "n": 2,
+     "title": "Je lis et je réponds aux questions",
+     "type": "G2-254",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:pronouns#de-qui-parle-t-on",
+       "n": 3,
+       "title": "Il, elle, ils, elles : de qui parle-t-on ?",
+       "type": "G2-353"
+      },
+      {
+       "lesson": "2:questions-on-and-between-lines#ecrit-ou-a-deviner",
+       "n": 4,
+       "title": "C’est écrit ou c’est à deviner ?",
+       "type": "G2-714"
+      },
+      {
+       "lesson": "2:hard-words-detective#un-mot-difficile",
+       "n": 6,
+       "title": "J’enquête sur un mot difficile",
+       "type": "G2-712"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-classes-de-mots",
+     "lesson": "2:word-classes#nom-verbe-adjectif",
+     "n": 1,
+     "title": "Nom, verbe, adjectif",
+     "type": "G2-275",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:capitals-special-names#nom-commun-nom-propre",
+       "n": 2,
+       "title": "Nom commun, nom propre",
+       "type": "G2-726"
+      },
+      {
+       "lesson": "2:articles-definite-indefinite#les-determinants",
+       "n": 3,
+       "title": "Le, un, mon, ce, trois : les déterminants",
+       "type": "G2-639"
+      },
+      {
+       "lesson": "2:pronouns#son-sa-leur",
+       "n": 4,
+       "title": "Son, sa ou leur ?",
+       "type": "G2-354"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-verbe-au-present",
+     "lesson": "2:verb-forms#la-bonne-terminaison",
+     "n": 5,
+     "title": "J’écris la bonne terminaison dans la phrase",
+     "type": "G2-337",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:verb-forms#etre-et-avoir-au-present",
+       "n": 4,
+       "title": "Être et avoir au présent",
+       "type": "G2-336"
+      },
+      {
+       "lesson": "3:subject#groupe-sujet-et-verbe",
+       "n": 6,
+       "title": "Qui est-ce qui ? Le groupe sujet et le verbe",
+       "type": "G3-661"
+      },
+      {
+       "lesson": "3:subject-verb-agreement#l-accord-du-verbe",
+       "n": 7,
+       "title": "Le chien aboie, les chiens aboient",
+       "type": "G2-056"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-accords-groupe-nominal",
+     "lesson": "2:noun-group-agreement#la-chaine-d-accords",
+     "n": 5,
+     "title": "La chaîne d’accords complète",
+     "type": "G2-057",
+     "rank": null,
+     "placed": "The whole chain of agreement was the goal of the end of CE1.",
+     "alts": [
+      {
+       "lesson": "2:noun-group-agreement#le-feminin",
+       "n": 1,
+       "title": "Un cousin blond, une cousine blonde : le féminin",
+       "type": "G2-057"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-futur-et-imparfait",
+     "lesson": "2:change-the-tense#changer-le-temps",
+     "n": 6,
+     "title": "Je change le temps de la phrase",
+     "type": "G2-060",
+     "rank": null,
+     "ruled": "The tenses of CE1 (imparfait and futur of the verbs in -er) are the base of the conjugation of CE2."
+    },
+    {
+     "unit": "fr2-lit-le-sens-des-mots",
+     "lesson": "3:superordinate-words#mots-etiquettes",
+     "n": 4,
+     "title": "Du mot général au mot précis : les mots-étiquettes",
+     "type": "G3-442",
+     "rank": null,
+     "ruled": "Ordering words from general to precise: the vocabulary of CE1 that CE2 goes on with."
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "fr2-lit-contes-fables-poesie",
+     "lesson": "2:fairy-tale-features#il-etait-une-fois",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-lit-familles-prefixes-suffixes",
+     "lesson": "2:root-words#le-radical-commun",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-lit-futur-et-imparfait",
+     "lesson": "3:past-tense-verbs#passe-present-futur",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-lit-lire-un-documentaire",
+     "lesson": "1:story-or-information#histoire-ou-documentaire",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-lit-le-sens-des-mots",
+     "lesson": "2:synonyms#les-synonymes",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-lit-passe-compose",
+     "lesson": "2:verb-tenses#un-temps-en-deux-mots",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-lit-ecrire-et-parler-pour-quelqu-un",
+     "lesson": "2:friendly-letter#ecrire-une-lettre",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fr2-lit-cursive-et-copie",
+     "lesson": "2:cursive-writing#majuscules-cursives",
+     "reason": "Handwriting is seen in the notebooks from the first day of CE2."
+    },
+    {
+     "unit": "fr2-lit-ecrire-a-partir-d-images",
+     "lesson": "2:retell-with-starters#d-abord-ensuite-enfin",
+     "reason": "A first text written by hand in September says more than a card about linking words."
+    }
+   ]
   }
  ],
  "rulings": {
@@ -4332,6 +4976,182 @@
       "1:agreement-chain#la-chaine-d-accords"
      ],
      "reason": "The plural of determiner, adjective and noun: the first agreement of the CE1 year builds on it."
+    }
+   ]
+  },
+  "year-3-literacy-end": {
+   "drop": [
+    {
+     "unit": "fr3-lit-lire-vite-et-avec-expression",
+     "lesson": "2:spell-by-syllables#mots-longs",
+     "reason": "Reading speed and expression are heard: the reading task of the unit check (about 90 words in a minute) does this better than a card."
+    },
+    {
+     "unit": "fr3-lit-present-verbes-irreguliers",
+     "lesson": "3:third-group-verbs#present-faire-dire",
+     "reason": "The present is asked in the middle of the year; the end asks futur and passé composé, which come later."
+    },
+    {
+     "unit": "fr3-lit-copier-et-presenter",
+     "lesson": "3:accents-in-closed-syllables#les-accents",
+     "reason": "Accents are asked in the middle of the year; copying is judged in the unit check with its rubric."
+    },
+    {
+     "unit": "fr3-lit-ecrire-un-recit",
+     "lesson": "3:plan-a-story#je-planifie",
+     "reason": "The written story is judged in the unit check with its rubric; a card alone says little about it."
+    },
+    {
+     "unit": "fr3-lit-poesie-theatre-legendes",
+     "lesson": "3:poem-rhyme-simile-repetition#rimes-et-images",
+     "reason": "Rhyme and comparison are not what decides the entry into CM1; the reading aloud is heard in the unit check."
+    },
+    {
+     "unit": "fr3-lit-ecrire-pour-etre-lu-debattre",
+     "lesson": "3:write-for-a-reader#a-qui-j-ecris",
+     "reason": "The written letter is judged in the unit check with its rubric."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fr3-lit-classes-de-mots-et-accords",
+     "lesson": "3:parts-of-speech#la-chasse-aux-mots",
+     "reason": "Naming the seven classes of words is a goal of the end of CE2, beside the agreement."
+    },
+    {
+     "unit": "fr3-lit-accord-sujet-verbe-homophones",
+     "lesson": "3:homophones#a-a-et-est",
+     "reason": "a or à, et or est: the homophones come back in every text and in every dictation."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fr3-lit-phrase-sujet-verbe-complements",
+     "lessons": [
+      "2:sentence-types#types-de-phrases",
+      "2:expansion-test#les-complements"
+     ],
+     "reason": "The three types of sentences are a goal of the end of CE2; the complements are asked in the middle of the year."
+    },
+    {
+     "unit": "fr3-lit-comprendre-un-recit",
+     "lessons": [
+      "3:story-evidence#dans-le-texte-ou-entre-les-lignes",
+      "3:characters-actions#dans-la-peau-du-personnage"
+     ],
+     "reason": "Reading between the lines is the goal of the end of CE2."
+    },
+    {
+     "unit": "fr3-lit-classes-de-mots-et-accords",
+     "lessons": [
+      "3:endings-that-agree#j-accorde-tout-le-groupe",
+      "3:parts-of-speech#la-chasse-aux-mots"
+     ],
+     "reason": "The agreement of the whole noun group is the goal of the end of CE2."
+    },
+    {
+     "unit": "fr3-lit-imparfait-et-futur",
+     "lessons": [
+      "3:third-group-verbs#futur-verbes-irreguliers",
+      "3:third-group-verbs#imparfait-verbes-irreguliers"
+     ],
+     "reason": "The futur of the irregular verbs; the imparfait is asked in the middle of the year."
+    },
+    {
+     "unit": "fr3-lit-accord-sujet-verbe-homophones",
+     "lessons": [
+      "3:subject-verb-agreement#le-sujet-se-cache",
+      "3:homophones#a-a-et-est"
+     ],
+     "reason": "The verb agrees also when another noun stands before it."
+    },
+    {
+     "unit": "fr3-lit-lire-et-exposer",
+     "lessons": [
+      "3:main-idea-key-details#trouver-l-essentiel",
+      "3:text-purposes#raconter-informer-dire-de-faire"
+     ],
+     "reason": "The title of a paragraph shows that a documentary text is understood."
+    }
+   ]
+  },
+  "year-3-literacy-middle": {
+   "place": [
+    {
+     "unit": "fr3-lit-lire-vite-et-avec-expression",
+     "lessons": [
+      "3:liaisons#les-liaisons",
+      "2:spell-by-syllables#mots-longs"
+     ],
+     "reason": "Liaisons are seen on a card; speed is heard in the unit check."
+    },
+    {
+     "unit": "fr3-lit-phrase-sujet-verbe-complements",
+     "lessons": [
+      "2:expansion-test#les-complements",
+      "3:subject#le-groupe-sujet"
+     ],
+     "reason": "The complements; the types of sentences are asked at the end of the year."
+    },
+    {
+     "unit": "fr3-lit-comprendre-un-recit",
+     "lessons": [
+      "3:who-is-it-chain#le-renard-il-ce-ruse",
+      "3:characters-actions#dans-la-peau-du-personnage"
+     ],
+     "reason": "Following a character through names and pronouns; reading between the lines is asked at the end of the year."
+    },
+    {
+     "unit": "fr3-lit-classes-de-mots-et-accords",
+     "lessons": [
+      "3:plural-nouns#des-journaux-des-bijoux",
+      "3:plural-nouns#les-feminins-difficiles"
+     ],
+     "reason": "The plural of nouns in -al, -eau, -ou is learnt just before; classes and agreement are asked at the end of the year."
+    },
+    {
+     "unit": "fr3-lit-imparfait-et-futur",
+     "lessons": [
+      "3:third-group-verbs#imparfait-verbes-irreguliers",
+      "2:verb-tenses#etre-avoir-imparfait"
+     ],
+     "reason": "The imparfait of the irregular verbs, with the endings that all verbs share, learnt in the weeks before; the futur is asked at the end of the year."
+    }
+   ]
+  },
+  "year-3-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "fr2-lit-cursive-et-copie",
+     "lesson": "2:cursive-writing#majuscules-cursives",
+     "reason": "Handwriting is seen in the notebooks from the first day of CE2."
+    },
+    {
+     "unit": "fr2-lit-ecrire-a-partir-d-images",
+     "lesson": "2:retell-with-starters#d-abord-ensuite-enfin",
+     "reason": "A first text written by hand in September says more than a card about linking words."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fr2-lit-futur-et-imparfait",
+     "lesson": "2:change-the-tense#changer-le-temps",
+     "reason": "The tenses of CE1 (imparfait and futur of the verbs in -er) are the base of the conjugation of CE2."
+    },
+    {
+     "unit": "fr2-lit-le-sens-des-mots",
+     "lesson": "3:superordinate-words#mots-etiquettes",
+     "reason": "Ordering words from general to precise: the vocabulary of CE1 that CE2 goes on with."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fr2-lit-accords-groupe-nominal",
+     "lessons": [
+      "2:noun-group-agreement#la-chaine-d-accords",
+      "2:noun-group-agreement#le-feminin"
+     ],
+     "reason": "The whole chain of agreement was the goal of the end of CE1."
     }
    ]
   }

@@ -61,6 +61,9 @@ const ONE_LANGUAGE_SUBJECT = { subject_sachunterricht: 'de' };
 // choose from (German Sachunterricht), and the honest line of a plan longer than a school year (40 weeks)
 const CHOICE_KEYS = ['hubChoicePlanLink', 'choicePlanEyebrow', 'choicePlanLead', 'choicePlanHonest', 'choicePlanTableTitle'];
 const NEEDED_KEYS = { planHonestOver: (plans) => plans.some((p) => !p.choice && p.subject !== 'theme' && p.weeks > 40) };
+// the texts of a planned school year of 40 weeks and of its lessons (2026-12-22, Dutch rekenen first)
+const YEAR_KEYS = ['planLeadYear', 'planHonestYear', 'freeStart', 'freeMiddle', 'freeEnd', 'freeSpare', 'factExtra', 'lessonExtra', 'lessonWith', 'lessonHasWith', 'unitEnd_1', 'unitEnd_2', 'unitEnd_4', 'planExtra', 'planStart', 'planPair', 'dayPair'];
+for (const k of YEAR_KEYS) NEEDED_KEYS[k] = (plans) => plans.some((p) => p.free);
 for (const k of CHOICE_KEYS) NEEDED_KEYS[k] = (plans) => plans.some((p) => p.choice);
 // (2026-12-17) a language with a preschool THEME plan needs the theme strings (German had none: its guides stopped at
 // themeWeekDay and its theme pages would have shown empty strand labels)
@@ -159,8 +162,12 @@ function run(d) {
         }
       } else {
         for (const x of u.lessons) if (x.days !== PACE.lessonDays(u.grade, x, { loc: l, subject: u.subject })) fail('P9', w + ' lesson ' + x.n + ': says ' + x.days + ' class days, its material carries ' + PACE.lessonDays(u.grade, x, { loc: l, subject: u.subject }));
-        if (u.days !== PACE.unitDays(u.grade, u.lessons, { loc: l, subject: u.subject })) fail('P9', w + ': says ' + u.days + ' days, its lessons carry ' + PACE.unitDays(u.grade, u.lessons, { loc: l, subject: u.subject }));
-        const counted = PACE.unitWeeks(u.grade, u.lessons, { loc: l, subject: u.subject, id: u.id });
+        // a planned school year (pacing.js, Dutch rekenen 2026-12-22): one role a lesson, one to four days, a pair with a lesson that is taught
+        for (const x of u.lessons) if ([x.planDays, x.withLesson, x.extra, x.start].filter((y) => y != null).length > 1 || (x.planDays != null && ![1, 2, 3, 4].includes(x.planDays))) fail('P9', w + ' lesson ' + x.n + ': more than one place in the year, or not one to four days');
+        for (const x of u.lessons) if (x.withLesson && !u.lessons.some((y) => y.n === x.withLesson && y.days > 0)) fail('P9', w + ' lesson ' + x.n + ': is taught together with lesson ' + x.withLesson + ', which has no class days');
+        if (L.plans.some((p) => p.free && p.units.some((r) => r.id === u.id)) && u.days > 5 * u.weeks) fail('P9', w + ': ' + u.days + ' days do not fit its ' + u.weeks + ' weeks of a planned school year');
+        if (u.days !== PACE.unitDays(u.grade, u.lessons, { loc: l, subject: u.subject, endDays: u.endDays })) fail('P9', w + ': says ' + u.days + ' days, its lessons carry ' + PACE.unitDays(u.grade, u.lessons, { loc: l, subject: u.subject }));
+        const counted = PACE.unitWeeks(u.grade, u.lessons, { loc: l, subject: u.subject, id: u.id, endDays: u.endDays });
         if (u.weeks !== counted) fail('P9', w + ': says ' + u.weeks + ' weeks, counted ' + counted);
       }
       if (WEEK_RE[l]) { const m = WEEK_RE[l].exec(u.metaDescription || ''); const named = m ? WEEK_WORDS[l].indexOf((m[1] || m[2]).toLowerCase()) : null; if (named != null && named !== u.weeks) fail('P9', w + ': the description names ' + named + ' week(s), the unit takes ' + u.weeks); }
@@ -231,12 +238,20 @@ function run(d) {
         const cal = PACE.CALENDAR[r.id];
         if (cal && (r.from > week + 1 || r.from < lastFrom)) fail('P7', w + ': the calendar of ' + r.id + ' leaves a week empty or goes back');
         lastFrom = r.from;
-        const from = cal ? cal[0] : shared ? Math.floor(sessions / spw) + 1 : week + 1;
-        const to = cal ? cal[1] : shared ? Math.ceil((sessions + u.days) / spw) : week + r.weeks;
+        const from = cal ? cal[0] : p.free ? PACE.startWeek(p.free, week, r.weeks) : shared ? Math.floor(sessions / spw) + 1 : week + 1;
+        const to = cal ? cal[1] : p.free ? from + r.weeks - 1 : shared ? Math.ceil((sessions + u.days) / spw) : week + r.weeks;
         if (r.from !== from || r.to !== to) fail('P7', w + ': the weeks of ' + r.id + ' do not follow the unit before it');
         sessions += u.days;
         week = cal ? Math.max(week, r.to) : r.to;
         if (p.status === 'live' && u.status !== 'live') fail('P7', w + ': the plan is live and its unit ' + r.id + ' is not');
+      }
+      // a planned school year: its free weeks are named weeks, every week is a unit's or free, and a year has at most 40
+      if (p.free) {
+        for (const f of p.free) week = Math.max(week, f.week);
+        const taken = new Set(p.free.map((f) => f.week)); for (const r of p.units) for (let n = r.from; n <= r.to; n++) taken.add(n);
+        if (p.free.some((f) => !['start', 'middle', 'end', 'spare'].includes(f.what)) || ['start', 'middle', 'end'].some((k) => p.free.filter((f) => f.what === k).length !== 1)) fail('P7', w + ': its free weeks are not one start, one middle, one end and spare weeks');
+        if (taken.size !== week) fail('P7', w + ': a week of the year has neither a unit nor a name');
+        if (week > 40) fail('P7', w + ': ' + week + ' weeks, and a school year has 40');
       }
       if (p.weeks !== week) fail('P7', w + ': ' + p.weeks + ' weeks, its units add up to ' + week);
       // every unit of the grade and subject stands in a plan of that grade and subject (this one, or its plan of further
@@ -393,6 +408,11 @@ const POISONS = [
   ['two points with the same note', 'P3', (d) => { const a = d.loc.en.units[0].lessons; a[2].note = clone(a[3].note); }],
   ['a year plan with a unit of another grade', 'P7', (d) => { const p = d.loc.en.plans[0]; const other = d.loc.en.plans[1].units[0]; p.units[1] = clone(other); }],
   ['a year plan of two units', 'P7', (d) => { d.loc.en.plans[0].units.length = 2; }],
+  ['a planned year of 41 weeks', 'P7', (d) => { const p = d.loc.nl.plans.find((x) => x.free); p.free.push({ week: 41, what: 'spare' }); p.weeks = 41; }],
+  ['a planned year with a week nobody names', 'P7', (d) => { const p = d.loc.nl.plans.find((x) => x.free); p.free = p.free.filter((f) => f !== p.free.find((g) => g.what === 'spare')); }],
+  ['a planned unit with more days than its weeks', 'P9', (d) => { const p = d.loc.nl.plans.find((x) => x.free && x.grade === '2'), u = d.loc.nl.units.find((x) => x.id === p.units[0].id); u.endDays = u.days + 9; u.days = PACE.unitDays(u.grade, u.lessons, { loc: 'nl', subject: 'math', endDays: u.endDays }); }],
+  ['a lesson taught together with an extra lesson', 'P9', (d) => { const u = d.loc.nl.units.find((x) => x.lessons.some((y) => y.withLesson) && x.lessons.some((y) => y.extra)); u.lessons.find((y) => y.withLesson).withLesson = u.lessons.find((y) => y.extra).n; }],
+  ['a week lesson on a point that only an extra lesson teaches', 'P8', (d) => { const p = d.loc.nl.packs.find((x) => x.grade === '2' && x.week === 30), u = d.loc.nl.units.find((x) => x.grade === '2' && x.lessons.some((y) => y.extra)); const l = u.lessons.find((y) => y.extra); for (const x of d.loc.nl.units) for (const y of x.lessons) if (y.point === l.point) { y.extra = true; } p.blocks[0].point = l.point; }],
   ['a calendar plan with an empty week', 'P7', (d) => { const p = d.loc.fr.plans.find((x) => PACE.CALENDAR[x.units[0].id]); p.units.splice(1, 1); }],
   ['a calendar plan whose row says other weeks', 'P7', (d) => { const p = d.loc.fr.plans.find((x) => PACE.CALENDAR[x.units[0].id]); p.units[3].to += 1; }],
   ['a year plan whose weeks skip one', 'P7', (d) => { const r = d.loc.en.plans[0].units[1]; r.from += 1; r.to += 1; }],

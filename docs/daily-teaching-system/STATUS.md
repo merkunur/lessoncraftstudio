@@ -67,20 +67,20 @@ Prepared work in lcs-stage-d/stage-f: batch-sv-2a, batch-sv-2b, batch-sv-3a, bat
 
 ## French (fr)
 
-**Not complete. Open: Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Checklist / curriculum pages · Year coverage**
+**Not complete. Open: Breadth like English · Curriculum lines · Unit checks · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | literacy 27, math 42, thinking 4 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 73 of 203 units, 480 of 1327 lessons; short (lessons, band subject): 1-3 literacy 112/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 301 of 1031 objectives taught or ruled out in 10 frameworks; no units: programme-2026-histoire-geographie-cycle2, programme-2020-questionner-le-monde, programme-2024-emc-cycle2, programme-2025-evar, programme-2026-sciences-technologie-cycle2 | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 73 | ❌ |
-| Checks of the year | 0 | ❌ |
-| Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | literacy 39 | ✅ |
-| Checklist / curriculum pages | 0 live; owed by the taught subjects: fr/programme-2024-maternelle-langage, fr/programme-2024-maternelle-mathematiques, fr/programme-2024-francais-cycle2, fr/programme-2024-mathematiques-cycle2 | ❌ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 247 gaps: check 69, placement 9, subday 151, year 18. | ❌ |
+| Units (live, by subject) | literacy 57, math 42, thinking 4 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 103 of 203 units, 682 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 393 of 1031 objectives taught or ruled out in 10 frameworks; no units: programme-2026-histoire-geographie-cycle2, programme-2020-questionner-le-monde, programme-2024-emc-cycle2, programme-2025-evar, programme-2026-sciences-technologie-cycle2 | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 86 of 103 | ❌ |
+| Checks of the year | math 12, literacy 9 | ✅ |
+| Placement checks | 4 | ✅ |
+| Sub plans (Vertretung etc.) | math 154, literacy 156 | ✅ |
+| Checklist / curriculum pages | 7 live; owed by the taught subjects: none | ✅ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 33 gaps: check 17, placement 5, subday 8, year 3. | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: none
@@ -107,7 +107,7 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Dutch (nl)
 
-**Not complete. Open: Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Sub plans · Checklist / curriculum pages · Year coverage**
+**Not complete. Open: Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Checklist / curriculum pages · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
@@ -118,7 +118,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 47 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | whole days by grade: 0 | ❌ |
+| Sub plans (Vertretung etc.) | math 11 | ✅ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: nl/kerndoelen-2026-rekenen-wiskunde | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 213 gaps: check 43, placement 9, subday 149, year 12. | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |

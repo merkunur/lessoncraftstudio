@@ -9,7 +9,7 @@
    "time": "end",
    "slug": "evaluations-maths-grande-section",
    "plan": "plan-k-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -702,7 +702,7 @@
    "time": "middle",
    "slug": "evaluations-maths-grande-section",
    "plan": "plan-k-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1151,7 +1151,7 @@
    "time": "beginning",
    "slug": "evaluations-maths-grande-section",
    "plan": "plan-k-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1525,7 +1525,7 @@
    "time": "end",
    "slug": "evaluations-francais-grande-section",
    "plan": "plan-k-literacy",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2390,7 +2390,7 @@
    "time": "middle",
    "slug": "evaluations-francais-grande-section",
    "plan": "plan-k-literacy",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2887,7 +2887,7 @@
    "time": "beginning",
    "slug": "evaluations-francais-grande-section",
    "plan": "plan-k-literacy",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3382,7 +3382,7 @@
    "time": "end",
    "slug": "evaluations-maths-cp",
    "plan": "plan-1-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4130,7 +4130,7 @@
    "time": "middle",
    "slug": "evaluations-maths-cp",
    "plan": "plan-1-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4505,7 +4505,7 @@
    "time": "beginning",
    "slug": "evaluations-maths-cp",
    "plan": "plan-1-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -5092,7 +5092,7 @@
    "time": "end",
    "slug": "evaluations-francais-cp",
    "plan": "plan-1-literacy",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -5934,7 +5934,7 @@
    "time": "middle",
    "slug": "evaluations-francais-cp",
    "plan": "plan-1-literacy",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6411,7 +6411,7 @@
    "time": "beginning",
    "slug": "evaluations-francais-cp",
    "plan": "plan-1-literacy",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -7051,7 +7051,7 @@
    "time": "end",
    "slug": "evaluations-maths-ce1",
    "plan": "plan-2-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -7831,7 +7831,7 @@
    "time": "middle",
    "slug": "evaluations-maths-ce1",
    "plan": "plan-2-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -8308,7 +8308,7 @@
    "time": "beginning",
    "slug": "evaluations-maths-ce1",
    "plan": "plan-2-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -8819,7 +8819,7 @@
    "time": "end",
    "slug": "evaluations-francais-ce1",
    "plan": "plan-2-literacy",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -9736,7 +9736,7 @@
    "time": "middle",
    "slug": "evaluations-francais-ce1",
    "plan": "plan-2-literacy",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -10280,7 +10280,7 @@
    "time": "beginning",
    "slug": "evaluations-francais-ce1",
    "plan": "plan-2-literacy",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -10911,7 +10911,7 @@
    "time": "end",
    "slug": "evaluations-maths-ce2",
    "plan": "plan-3-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -11659,7 +11659,7 @@
    "time": "middle",
    "slug": "evaluations-maths-ce2",
    "plan": "plan-3-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -12120,7 +12120,7 @@
    "time": "beginning",
    "slug": "evaluations-maths-ce2",
    "plan": "plan-3-math",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,

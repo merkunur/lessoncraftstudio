@@ -37,6 +37,12 @@ export interface UnitLesson {
   note: { mistake: string; words: string; watch: string };
   /** the class days the lesson carries by what it holds: 2, or 3 where it has a tool, levels and a maker (scripts/units/pacing.js) */
   days?: number;
+  /** a planned school year (scripts/units/pacing.js, Dutch rekenen 2026-12-22): the days the plan gives the lesson; or it is taught
+   *  together with lesson n; or it is an extra lesson outside the weeks; or it is a few minutes at the start of others (the text) */
+  planDays?: number;
+  withLesson?: number;
+  extra?: boolean;
+  start?: string;
   /** 3 where the unit definition says the lesson's pages take three days (a piece of writing drafted over two days) */
   writeDays?: number;
   /** 3 where a content-area unit definition says the lesson's investigation takes a third session (pacing.js) */
@@ -58,12 +64,36 @@ export interface Unit {
   metaTitle: string;
   metaDescription: string;
   weeks: number;
+  /** the days at the end of the unit where they are not three, and a sentence of the unit's own about its place in the year */
+  endDays?: number;
+  remark?: string;
   /** a preschool theme unit (subject `theme`, grade P): its month of the school year */
   month?: string;
   lessons: UnitLesson[];
 }
 /** one unit inside a year plan: weeks `from`–`to` of the plan, its lesson titles, the standards it teaches */
-export interface PlanRow { id: string; slug: string; title: string; weeks: number; from: number; to: number; lessons: string[]; standards: string[]; month?: string }
+export interface PlanRow { id: string; slug: string; title: string; weeks: number; from: number; to: number; lessons: string[]; standards: string[]; month?: string; outside?: number[]; starts?: number[]; pairs?: number[][] }
+/** a week of a planned school year that no unit takes: the start, the checks of the middle and the end, a spare week */
+export interface FreeWeek { week: number; what: 'start' | 'middle' | 'end' | 'spare' }
+const FREE_KEY = { start: 'freeStart', middle: 'freeMiddle', end: 'freeEnd', spare: 'freeSpare' };
+/** the rows of a year plan in the order of the weeks: its units, and between them the free weeks of a planned year (neighbouring spare weeks as one row) */
+export function planRows(plan: UnitPlan, ui: UnitUi): Array<{ unit: PlanRow } | { free: string; from: number; to: number }> {
+  const free: Array<{ free: string; from: number; to: number }> = [];
+  for (const f of plan.free || []) {
+    const last = free[free.length - 1], text = ui[FREE_KEY[f.what]] || '';
+    if (last && last.free === text && last.to === f.week - 1) last.to = f.week; else free.push({ free: text, from: f.week, to: f.week });
+  }
+  const out: Array<{ unit: PlanRow } | { free: string; from: number; to: number }> = [];
+  for (const r of plan.units) { while (free.length && free[0].from < r.from) out.push(free.shift()!); out.push({ unit: r }); }
+  return out.concat(free);
+}
+/** the title of lesson n in a plan row, with its place where it is an extra or is taught together with another lesson */
+export const planLessonTitle = (r: PlanRow, n: number, ui: UnitUi) => {
+  const pair = (r.pairs || []).find((p) => p[1] === n);
+  return r.lessons[n - 1] + ((r.outside || []).includes(n) ? ' ' + ui.planExtra : (r.starts || []).includes(n) ? ' ' + ui.planStart : pair ? ' ' + fill(ui.planPair, { n: pair[0] }) : '');
+};
+/** the lessons of a unit that take class time in its weeks: not its extra lessons, not the few minutes at the start of others */
+export const countedLessons = (u: Unit) => u.lessons.filter((l) => !l.extra && !l.start).length;
 /** the subject of the preschool theme units (Stage D-4): a theme week with four daily blocks */
 export const THEME_SUBJECT = 'theme';
 /** the texts of a page about a preschool theme: a text written for preschool (`<key>_P`, Swedish förskola) stands in for the general one */
@@ -81,6 +111,8 @@ export interface UnitPlan {
   metaTitle: string;
   /** a plan of further units to choose from beside the year plan (German Sachunterricht): not a school year in order */
   choice?: true;
+  /** the free weeks of a planned school year of 40 weeks (scripts/units/pacing.js) */
+  free?: FreeWeek[];
   metaDescription: string;
   weeks: number;
   /** the name the standards of its units are shown under ("Common Core"); null when no unit shows a standard */

@@ -14,7 +14,7 @@ import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import AssignToClass from '@/components/class-results/AssignToClass';
 import { classLinksEnabled } from '@/lib/class-links';
-import { AssessmentUi, UnitCheck, checkFormHref, listedPlacement, listedYearPages } from '@/lib/assessments';
+import { AssessmentUi, UnitCheck, checkFormHref, listedPlacement, listedYearPages, partTitle } from '@/lib/assessments';
 import { GRADE_ORDER, SUBJECT_ORDER, Unit, UnitPlan, fill, getUnitUi } from '@/lib/units';
 import { LEVEL_KEY } from '@/components/units/UnitsHub';
 
@@ -129,7 +129,7 @@ export default async function AssessmentsHub({ locale, ui, checks, units, plans 
                       <p className="un-hub-unit-facts">
                         {[fill(ui.hubFactParts, { n: check.parts.length }), tasks(tasksOf(check)), fill(ui.hubFactPages, { pages: pages(check.forms.A.pages) })].join(' · ')}
                       </p>
-                      <p className="un-hub-unit-lessons">{fill(ui.hubCheckParts, { list: check.parts.map((p) => p.title).join(' · ') })}</p>
+                      <p className="un-hub-unit-lessons">{fill(ui.hubCheckParts, { list: check.parts.map(partTitle).join(' · ') })}</p>
                       <p className="un-check-files">
                         <a className="un-check-btn un-check-btn-line" href={checkFormHref(locale, check.unit, 'a')} rel="nofollow">{ui.formA}</a>
                         <a className="un-check-btn un-check-btn-line" href={checkFormHref(locale, check.unit, 'b')} rel="nofollow">{ui.formB}</a>

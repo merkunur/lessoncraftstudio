@@ -389,11 +389,11 @@ module.exports = {
     },
     '1:coins#klokka-kalenderen-penger': {
       title: 'Telle penger: alle myntene',
-      objective: 'Elevene teller kronemynter på 1, 5, 10 og 20 kroner i hver pung og skriver hvor mange kroner det er til sammen.',
+      objective: 'Elevene teller kronemynter på 1, 5, 10 og 20 kroner i hver lommebok og skriver hvor mange kroner det er til sammen.',
       note: {
         mistake: 'Elevene teller myntene, ikke kronene: tre tikroner blir «3». Noen tror størrelsen avgjør verdien, men tikronen er mindre enn tjuekronen og bare litt større enn femkronen. Med flere slags mynter teller de alt med enere.',
         words: 'Hold opp hver mynt: «Dette er en tikrone. Den er verdt 10 kroner.» Si: «Begynn med myntene som er verdt mest. 20, 30, 35, 36.» Si alltid enheten: «36 kroner.»',
-        watch: 'Følg byttet fra å telle med tiere til å telle med femmere eller enere i samme pung; der glipper det. Bruk ekte mynter eller lekepenger først, for myntene på arket er vanskelige å skille for elever som ikke har håndtert penger.',
+        watch: 'Følg byttet fra å telle med tiere til å telle med femmere eller enere i samme lommebok; der glipper det. Bruk ekte mynter eller lekepenger først, for myntene på arket er vanskelige å skille for elever som ikke har håndtert penger.',
       },
     },
     '2:shopping-money': {

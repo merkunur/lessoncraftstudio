@@ -60,7 +60,7 @@ defs.plans = defs.plans.filter((p) => p.id !== PLAN);
 const seen = new Set(defs.units.flatMap((u) => u.lessons.map((l) => l.id || l.point)));
 const order = LIST.plans['1'].slice();
 const made = LIST.units.map((lu) => {
-  const u = { id: lu.id, slug: lu.slug, status: 'live', grade: '1', subject: 'literacy', title: lu.title, metaTitle: lu.metaTitle, metaDescription: lu.metaDescription, weeks: lu.weeks, lessons: lu.points.map(lessonOf) };
+  const u = { id: lu.id, slug: lu.slug, status: 'pilot', grade: '1', subject: 'literacy', title: lu.title, metaTitle: lu.metaTitle, metaDescription: lu.metaDescription, weeks: lu.weeks, lessons: lu.points.map(lessonOf) };
   if (defs.units.some((x) => x.slug === u.slug)) throw new Error(u.id + ': the address exists');
   for (const l of u.lessons) { if (seen.has(l.id)) throw new Error(l.id + ' is a lesson already'); seen.add(l.id); }
   return u;

@@ -84,6 +84,10 @@
    "2:arrays"
   ],
   [
+   "nl3-delen",
+   "3:mult-div-relationship"
+  ],
+  [
    "nl2-keersommen-en-tafels",
    "3:times-tables#keersommen-en-tafels"
   ],
@@ -94,10 +98,6 @@
   [
    "nl3-de-tafels",
    "3:times-tables#de-tafels-9"
-  ],
-  [
-   "nl3-delen",
-   "3:mult-div-relationship"
   ]
  ]
 }

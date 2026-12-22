@@ -4,6 +4,7 @@
   {
    "id": "kerndoelen-rekenen",
    "status": "pilot",
+   "byGrade": true,
    "registry": "nl",
    "framework": "kerndoelen-2026-rekenen-wiskunde",
    "partBy": "label",
@@ -39,6 +40,10 @@
    "subject": "math",
    "grades": [
     "K"
+   ],
+   "unitGrades": [
+    "K",
+    "1"
    ],
    "gradeLabel": "groep 1-2",
    "slug": "rekendoelen-kleuters-groep-1-2",

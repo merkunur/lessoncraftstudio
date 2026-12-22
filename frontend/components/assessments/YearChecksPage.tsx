@@ -16,7 +16,7 @@ import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import AssignToClass from '@/components/class-results/AssignToClass';
 import { classLinksEnabled } from '@/lib/class-links';
-import { AssessmentUi, YearCheck, YearPage, checkFormHref, uiForGrade } from '@/lib/assessments';
+import { AssessmentUi, YearCheck, YearPage, checkFormHref, partTitle, uiForGrade } from '@/lib/assessments';
 import { teacherFileHref } from '@/lib/teacher-files';
 import { GRADE_ORDER, Unit, fill } from '@/lib/units';
 import { LEVEL_KEY } from '@/components/units/UnitsHub';
@@ -100,7 +100,7 @@ export default async function YearChecksPage({ locale, ui: uiAll, page, units }:
               {c.parts.map((p) => {
                 const u = unitOf(p.unit);
                 const unitName = (u?.title ?? p.unit) + (u && u.grade !== page.grade ? ` ${fill(ui.yearPartGrade, { grade: gradeLabel(u.grade) })}` : '');
-                const line = fill(ui.yearPartLine, { part: p.part, unit: unitName, lesson: p.lesson, title: p.title });
+                const line = fill(ui.yearPartLine, { part: p.part, unit: unitName, lesson: p.lesson, title: partTitle(p) });
                 return (
                   <li key={p.part}>
                     {u ? <a href={`/${locale}/units/${u.slug}#lesson-${p.lesson}`}>{line}</a> : <b>{line}</b>}{' '}

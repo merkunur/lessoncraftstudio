@@ -12927,7 +12927,7 @@
     "instruction": "Do not trust the long row: count! Is Bear right?"
   },
   "K-129": {
-    "title": "Zero: Not a Single One (Dutch)",
+    "title": "The Number 0: Nothing, Empty, All Gone (Dutch)",
     "instruction": "How many are there? Circle the number."
   },
   "K-130": {
@@ -12943,7 +12943,7 @@
     "instruction": "Look at the recipe. How many do you need in all? Circle."
   },
   "K-133": {
-    "title": "Which Rug Is the Biggest? Comparing Area (Dutch)",
+    "title": "Which Rug Is Bigger? Comparing Area (Dutch)",
     "instruction": "Count the tiles. Write 1 by the smallest rug, then 2 and 3."
   },
   "K-134": {
@@ -12972,10 +12972,10 @@
   },
   "K-140": {
     "title": "The Toy Cupboard: What Is in the Wrong Place? (Dutch)",
-    "instruction": "Two things have changed places. Circle both on the right."
+    "instruction": "Two things have changed places. Circle both in the right cupboard."
   },
   "K-106": {
-    "title": "Building Card: Build It with Blocks (Dutch)",
+    "title": "Building Cards: Copy the Building with Blocks (Dutch)",
     "instruction": "What comes first? Write 1, 2, 3, 4 and build it."
   },
   "K-107": {
@@ -12987,7 +12987,7 @@
     "instruction": "Is it a true mirror image? Look with the mirror. Circle the thumb."
   },
   "K-109": {
-    "title": "Shape Puzzles: Which Piece Fits and Which Does Not? (Dutch)",
+    "title": "Shape Puzzles: Which Piece Fits? (Dutch)",
     "instruction": "Make the shadow. Which piece is left over? Circle."
   },
   "K-110": {
@@ -12996,7 +12996,7 @@
   },
   "G2-037": {
     "title": "Draw a Picture for the Story (Swedish)",
-    "instruction": "What is near and what is far away? Write the letter. Read and draw the tale."
+    "instruction": "What is near and what is far away? Write the letter. Read the passage and draw."
   },
   "G2-038": {
     "title": "Which Art Material Fits the Picture? (Swedish)",
@@ -13021,5 +13021,297 @@
   "G3-012": {
     "title": "May I Use the Picture? (Swedish)",
     "instruction": "Read. Write the right word. Whom must you ask? Draw lines."
+  },
+  "G1-065": {
+    "title": "Joints and a Few Bones (French)",
+    "instruction": "Write the letter of each joint. Then draw a line from each bone to what it does."
+  },
+  "G1-066": {
+    "title": "Bend or Turn? How Our Joints Move (French)",
+    "instruction": "What is the child doing: bending, stretching or turning? Tick."
+  },
+  "G1-067": {
+    "title": "The Rhythm of My Day (French)",
+    "instruction": "Colour your day hour by hour. Tick the right answers."
+  },
+  "G1-068": {
+    "title": "My Observation Drawing: a Small Animal (French)",
+    "instruction": "Tick the most faithful drawing. Draw lines to the words. Draw the animal."
+  },
+  "G1-069": {
+    "title": "The School Yard and Its Living Things (French)",
+    "instruction": "Read the legend and the plan. Where does each one live? Tick and answer."
+  },
+  "G1-070": {
+    "title": "My Nature Notebook (French)",
+    "instruction": "Sit down and be quiet. Draw what each sense tells you. Tick and copy a word."
+  },
+  "G1-071": {
+    "title": "The Signs of Life (French)",
+    "instruction": "Fill in the table of the signs of life. Living or not? Tick."
+  },
+  "G1-072": {
+    "title": "Living, Non-Living, Made by a Living Thing (French)",
+    "instruction": "Sort the things into three boxes. Tick. Why? Tick the reason."
+  },
+  "G1-073": {
+    "title": "Our Temperature Log (French)",
+    "instruction": "Read the table of one week. Which day was the warmest? Tick. Keep your own log."
+  },
+  "G1-074": {
+    "title": "Water in Nature: Liquid or Solid? (French)",
+    "instruction": "Liquid or solid? Tick. Write the right letter on the mountain landscape."
+  },
+  "G1-075": {
+    "title": "Big and Light, Small and Heavy (French)",
+    "instruction": "Put the objects in order: from small to big, then from light to heavy."
+  },
+  "G1-076": {
+    "title": "Technical Object or Not? (French)",
+    "instruction": "Technical object or not? Tick. What need does it meet? Draw lines."
+  },
+  "G1-077": {
+    "title": "From Raw Material to Object (French)",
+    "instruction": "Put the stories in order: write 1, 2, 3. What is it made from? Tick."
+  },
+  "G1-078": {
+    "title": "A Need, a Technical Object (French)",
+    "instruction": "Read the situation and tick the right object. What is it for? Sort."
+  },
+  "G1-079": {
+    "title": "Where Does This Food Come From? (French)",
+    "instruction": "Animal, plant or mineral? Tick. Read and tick."
+  },
+  "G1-080": {
+    "title": "Before and After: What People Changed (French)",
+    "instruction": "What has changed? Tick. Who lived there before? Who can live there now?"
+  },
+  "G1-081": {
+    "title": "My Rights and My Duties at School (French)",
+    "instruction": "Which duty goes with each right? Draw lines. Is it true? Tick."
+  },
+  "G1-082": {
+    "title": "The Adults of Our School (French)",
+    "instruction": "Who does what? Draw lines. Whom do you go to? Tick."
+  },
+  "G1-083": {
+    "title": "Two Classrooms, Two Plans (French)",
+    "instruction": "Compare the two plans. Count the tables and tick what is true for each class."
+  },
+  "G1-084": {
+    "title": "The Rooms of the School on a Plan (French)",
+    "instruction": "Write the letter of each place. Draw the path. Tick."
+  },
+  "G1-085": {
+    "title": "Tear-Off Calendar, Day Wheel, Timetable (French)",
+    "instruction": "What is it for? Draw lines. Which one tells you? Tick."
+  },
+  "G1-086": {
+    "title": "Class Events on the Calendar (French)",
+    "instruction": "Look at today. Yesterday, tomorrow, next week? Tick."
+  },
+  "G1-087": {
+    "title": "Listening to La Marseillaise (French)",
+    "instruction": "Where and when do we hear it? How do we listen? Tick. Write its name."
+  },
+  "G1-088": {
+    "title": "11 November, 8 May and 14 July (French)",
+    "instruction": "Three dates: put them in the year. Remember or celebrate? Tick."
+  },
+  "G1-089": {
+    "title": "The Seasons Where I Live (French)",
+    "instruction": "Lille and La Réunion in January and in July: tick what is right."
+  },
+  "G1-090": {
+    "title": "The Wheel and the Timeline (French)",
+    "instruction": "On the wheel or on the timeline? Tick. Is it true? Tick."
+  },
+  "G1-091": {
+    "title": "Tools That Measure Time (French)",
+    "instruction": "Does it tell the time or measure how long? Tick. What do you need? Tick."
+  },
+  "G1-092": {
+    "title": "Before, After, at the Same Time (French)",
+    "instruction": "Two children, one morning. Before, after or at the same time? Tick."
+  },
+  "G1-093": {
+    "title": "Many Kinds of Families (French)",
+    "instruction": "Read the portrait. Which family is it? Draw lines. Is it true of all? Tick."
+  },
+  "G1-094": {
+    "title": "Six Emotions (French)",
+    "instruction": "Which emotion is it? Draw lines. What does the child feel? Tick."
+  },
+  "G1-095": {
+    "title": "The Clear Message (French)",
+    "instruction": "Put the message in order. Which sentence fits? Tick."
+  },
+  "G1-096": {
+    "title": "Girls and Boys: The Same, Different (French)",
+    "instruction": "All children, girls or boys? Tick. Is it true? Tick."
+  },
+  "G1-097": {
+    "title": "My Privacy (French)",
+    "instruction": "Can I share it with everybody or keep it to myself? Tick. What do you do? Tick."
+  },
+  "G1-098": {
+    "title": "From the Globe to the World Map (French)",
+    "instruction": "Where is the red dot of the globe on the map? Tick the letter."
+  },
+  "G1-099": {
+    "title": "Where Is France? (French)",
+    "instruction": "Colour France. Which neighbour is it? Write the letter. Tick."
+  },
+  "G1-100": {
+    "title": "Where Many People Live (French)",
+    "instruction": "Each dot is many people. Many or few? Tick for each letter."
+  },
+  "K-001": {
+    "title": "Where My Body Bends (French)",
+    "instruction": "Show the joint on your body, then on the drawing. Color its ring with the right crayon."
+  },
+  "K-003": {
+    "title": "The Jointed Puppet: I Run, I Jump, I Sit (French)",
+    "instruction": "Cut out the eight pieces. Fasten the circles of the same color. Give the puppet the pose."
+  },
+  "K-026": {
+    "title": "Build Sheet: The Paper Windmill (French)",
+    "instruction": "Cut out the square. Follow the six steps and check them."
+  },
+  "K-041": {
+    "title": "Water Around Me: Liquid or Solid? (French)",
+    "instruction": "Is it liquid water or solid water? Color the ring."
+  },
+  "K-045": {
+    "title": "Sugar, Salt, Sand, Rice: What Dissolves? (French)",
+    "instruction": "Mix it with water. Can you still see it? Color the ring."
+  },
+  "K-051": {
+    "title": "Air Is There: the Bag, the Straw, the Balloon (French)",
+    "instruction": "Do the experiment. What happened? Circle the picture."
+  },
+  "K-054": {
+    "title": "Can I See Through It? Transparent or Opaque (French)",
+    "instruction": "Can you see through it? Color the ring."
+  },
+  "K-055": {
+    "title": "Waterproof or Not? A Rain Coat for the Bear (French)",
+    "instruction": "Does the water stay on top or go through? Color. Then dress the bear."
+  },
+  "K-056": {
+    "title": "All Wood, All Metal: Same Material, Same Result (French)",
+    "instruction": "What is it made of? Try it in water and color the ring."
+  },
+  "K-071": {
+    "title": "A Home for the Minibeasts of the Schoolyard (French)",
+    "instruction": "Choose what comes from nature. Put the steps of the box in order."
+  },
+  "K-297": {
+    "title": "I Give the Steps: You Build Without Seeing (French)",
+    "instruction": "Say where the five shapes go. Your partner builds without seeing."
+  },
+  "K-072": {
+    "title": "Yesterday, Today, Tomorrow (French)",
+    "instruction": "Yesterday, today, tomorrow: look at the week and circle the picture."
+  },
+  "K-073": {
+    "title": "Today's Date: the Day, the Number, the Month (French)",
+    "instruction": "Listen to the date. The day, the number, the month: write 1, 2, 3."
+  },
+  "K-074": {
+    "title": "What Is a Friend? Friendship, Love and Other Feelings (French)",
+    "instruction": "Listen to the four stories. Circle the picture that goes with each one."
+  },
+  "K-089": {
+    "title": "My Left, My Right (French)",
+    "instruction": "Is it to the left or to the right of the child? Color the ring."
+  },
+  "K-090": {
+    "title": "Our Gym Course: I Do It, I Tell It (French)",
+    "instruction": "Listen to the course. Put the five pictures in order."
+  },
+  "K-091": {
+    "title": "The Months and Our Class Birthdays (French)",
+    "instruction": "The train of the year: which month goes in the empty car? Write its number."
+  },
+  "K-092": {
+    "title": "The Frieze of Our School Year (French)",
+    "instruction": "The year of the class: put the pictures in order, from 1 to 6."
+  },
+  "K-093": {
+    "title": "Before Leaving, He Had Already… (French)",
+    "instruction": "The last picture is already there. What comes before? Write 1, 2, 3."
+  },
+  "K-095": {
+    "title": "A Very, Very Long Time Ago (French)",
+    "instruction": "From the longest time ago to today: write 1, 2, 3, 4."
+  },
+  "K-292": {
+    "title": "House, Apartment Building, Farm: Where Do People Live? (French)",
+    "instruction": "City, village or countryside? Match each home to its landscape."
+  },
+  "K-293": {
+    "title": "Near and Far: Drawing a Landscape (French)",
+    "instruction": "In front, in the middle or far away? Color the ring."
+  },
+  "K-185": {
+    "title": "Listen to the Explanation: What Do You Need? (Dutch)",
+    "instruction": "Circle what you need. What do you do first?"
+  },
+  "K-186": {
+    "title": "Mouth Gymnastics: How to Make the Sound (Dutch)",
+    "instruction": "Copy the mouth. Which picture has this sound? Circle."
+  },
+  "K-188": {
+    "title": "Talking Picture: Use the New Word (Dutch)",
+    "instruction": "Talk about the picture with the new words. Color a dot for each sentence."
+  },
+  "K-189": {
+    "title": "I Make a List (Dutch)",
+    "instruction": "Draw each thing and write its first letter."
+  },
+  "K-190": {
+    "title": "I Wrote This: My Own Message (Dutch)",
+    "instruction": "Make a message with three signs and a letter. Tell what it says."
+  },
+  "K-191": {
+    "title": "Decorate the Word (Dutch)",
+    "instruction": "Decorate the two words. Can you see the difference?"
+  },
+  "K-192": {
+    "title": "Can That Really Happen? Real or Made Up (Dutch)",
+    "instruction": "Real or made up? Color the circle and say how you know."
+  },
+  "K-193": {
+    "title": "How Does the Little Duck Feel Now? (Dutch)",
+    "instruction": "How does the little duck feel each time? Circle the face."
+  },
+  "K-194": {
+    "title": "Stay with Your Story: What Belongs? (Dutch)",
+    "instruction": "Circle what belongs in the story. Draw it on the strip and tell it."
+  },
+  "K-195": {
+    "title": "Do They Get It? Watch Your Listeners (Dutch)",
+    "instruction": "What helps the listener? Color the circle."
+  },
+  "K-196": {
+    "title": "Why Do We Talk? To Laugh, Explain, Ask, Make Up (Dutch)",
+    "instruction": "To laugh, explain, ask or make up? Color the circle."
+  },
+  "K-197": {
+    "title": "What Do You Think? What Does Someone Else Think? (Dutch)",
+    "instruction": "Ask two children too. Who thinks the same?"
+  },
+  "K-198": {
+    "title": "How Did Circle Time Go? Looking Back (Dutch)",
+    "instruction": "What went well? What do you want to practice? Color the circle."
+  },
+  "K-199": {
+    "title": "Where Is the Cat? On, Under, Next To, In, Behind (Dutch)",
+    "instruction": "Listen to every word. Which picture is right? Circle."
+  },
+  "K-187": {
+    "title": "Finish the Rhyme: Make Up the Verse (Dutch)",
+    "instruction": "Listen closely. One picture fits but does not rhyme. Circle the one that rhymes."
   }
 }

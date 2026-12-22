@@ -4548,6 +4548,252 @@
     }
    ],
    "why": "The child colours the flag of Sweden and the Sami flag after a model and draws a flag that matters to itself."
+  },
+  "K:moves-on-a-track": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child moves a pawn forward and back on a numbered track to 10 and finds the landing square, the move or the starting square. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:find-the-change": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares a set before and after and finds how many were added or taken away. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:two-more-two-fewer": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws a set that has one, two or three more or fewer than another and finds the whole of small equal groups. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:compare-with-a-strip": {
+   "rows": [
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares lengths that cannot be laid side by side with a paper strip and makes a strip as long as a given thing. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds on a number line to 20 which number stands close to a given number and which far away, and counts the steps between them. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child hears and sees that somebody counts wrong (a number left out, two numbers swapped, one thing counted twice), finds the mistake and puts it right. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child checks what somebody says about two groups (more, fewer, the same) by pairing or counting, also when the longer row has fewer. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:zero": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes 0 for a set with nothing in it and for what is left when all are gone, and meets 0 at the end of a countdown. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child shares up to ten things among two or three children, sees when a share is not fair and says what is left over. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:grows-along": {
+   "rows": [
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child links small, middle and big things that belong together (big animal, big hat) and says that more children get smaller pieces."
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a picture recipe for one and finds how much is needed when it is made two or three times. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:compare-area": {
+   "rows": [
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares two or three rugs by counting equal tiles and says which is the biggest, the smallest or the same size. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says whether the amount of water stays the same when it is poured into a taller or wider glass and measures with cups. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a balance (heavier, lighter, the same), sees that big is not always heavy and weighs a thing with blocks. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says what shows the time and reads full hours from a clock with hands and from a digital alarm clock. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds today, a day and a date on a week and a month calendar and counts how many sleeps are left. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says which of two things takes longer and measures time with claps in a steady beat and with a sand timer. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child pays a price of whole units exactly with coins and notes and says whether there is enough money and how much is missing. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "RP.9.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares two cupboards and says what stands in the wrong place with above, below, next to and between."
+  },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child builds a construction of blocks from a card, step by step, and says which blocks are needed. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says before unfolding which shape comes out when a paper square is folded, or folded and cut, and tries it. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a day plan and a simple week table: what comes first, what comes next and on which day. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

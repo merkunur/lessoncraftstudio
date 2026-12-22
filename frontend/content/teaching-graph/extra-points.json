@@ -19,6 +19,15 @@
   ],
   "K:healthy-food": [
    "K-969"
+  ],
+  "K:cvc-build": [
+   "G1-332"
+  ],
+  "1:word-families-syllable-reading": [
+   "G1-314"
+  ],
+  "1:cloze": [
+   "K-389"
   ]
  },
  "points": [
@@ -10655,6 +10664,510 @@
    "strand": "Art",
    "code": "READINESS:may-i-use-the-picture",
    "skill": "Decide when to ask before using a picture, know what copyright is and name the source of a picture"
+  },
+  {
+   "tp": "1:joints-and-bones",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:joints-and-bones",
+   "skill": "Name the main joints of the body and four bones and say what the bones do"
+  },
+  {
+   "tp": "1:bend-or-turn",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:bend-or-turn",
+   "skill": "Tell whether a joint bends, straightens or turns"
+  },
+  {
+   "tp": "1:daily-rhythm",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:daily-rhythm",
+   "skill": "Colour a strip of the day by what the body does and read it"
+  },
+  {
+   "tp": "1:draw-what-you-observe",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:draw-what-you-observe",
+   "skill": "Make an observation drawing of a small animal: what you see, not what you imagine"
+  },
+  {
+   "tp": "1:living-things-on-a-plan",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:living-things-on-a-plan",
+   "skill": "Show on a plan of the school yard where living things live"
+  },
+  {
+   "tp": "1:feel-nature",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:feel-nature",
+   "skill": "Sit quietly outdoors and note what you see, hear, smell, touch and feel"
+  },
+  {
+   "tp": "1:signs-of-life",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:signs-of-life",
+   "skill": "Use the signs of life to decide whether something is living"
+  },
+  {
+   "tp": "1:living-nonliving-or-made-by-living",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:living-nonliving-or-made-by-living",
+   "skill": "Sort things into three boxes: living, non-living, made by a living thing"
+  },
+  {
+   "tp": "1:temperature-log",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:temperature-log",
+   "skill": "Read a thermometer at the same time every day, record the temperature and compare"
+  },
+  {
+   "tp": "1:water-in-nature",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:water-in-nature",
+   "skill": "Tell liquid water from solid water in nature and in a mountain landscape"
+  },
+  {
+   "tp": "1:big-is-not-heavy",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:big-is-not-heavy",
+   "skill": "Discover that a big object is not always the heavier one, by lifting and by weighing"
+  },
+  {
+   "tp": "1:technical-object-or-not",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:technical-object-or-not",
+   "skill": "Tell a technical object, made by people for a need, from something found in nature"
+  },
+  {
+   "tp": "1:raw-material-to-object",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:raw-material-to-object",
+   "skill": "Follow a raw material through its making to the finished object"
+  },
+  {
+   "tp": "1:a-need-an-object",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:a-need-an-object",
+   "skill": "Choose the technical object that meets a need"
+  },
+  {
+   "tp": "1:where-food-comes-from",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:where-food-comes-from",
+   "skill": "Sort foods by where they come from: animal, plant or mineral"
+  },
+  {
+   "tp": "1:before-and-after-people",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:before-and-after-people",
+   "skill": "Compare two pictures of the same place and say what people have changed"
+  },
+  {
+   "tp": "1:rights-and-duties-at-school",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:rights-and-duties-at-school",
+   "skill": "Match each right at school with the duty that goes with it"
+  },
+  {
+   "tp": "1:adults-at-school",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:adults-at-school",
+   "skill": "Match the adults of the school with their jobs and know whom to ask for help"
+  },
+  {
+   "tp": "1:compare-two-classroom-plans",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:compare-two-classroom-plans",
+   "skill": "Compare the plans of two classrooms: what is the same, what is different"
+  },
+  {
+   "tp": "1:rooms-of-the-school",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:rooms-of-the-school",
+   "skill": "Find the rooms of the school on a plan and follow a path"
+  },
+  {
+   "tp": "1:many-kinds-of-calendars",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:many-kinds-of-calendars",
+   "skill": "Know the calendars of the classroom and choose the right one for a question"
+  },
+  {
+   "tp": "1:class-events-on-the-calendar",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:class-events-on-the-calendar",
+   "skill": "Read class events on a month page and count the days between them"
+  },
+  {
+   "tp": "1:la-marseillaise",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:la-marseillaise",
+   "skill": "Recognise the French national anthem: where it is heard and how we listen"
+  },
+  {
+   "tp": "1:remembrance-days",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:remembrance-days",
+   "skill": "Know 11 November, 8 May and 14 July: a day to remember, a day to celebrate"
+  },
+  {
+   "tp": "1:seasons-where-i-live",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:seasons-where-i-live",
+   "skill": "Compare the seasons in two places of France: Lille and La Réunion"
+  },
+  {
+   "tp": "1:time-comes-back-time-goes-on",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:time-comes-back-time-goes-on",
+   "skill": "Tell what comes back again and again from what happens only once"
+  },
+  {
+   "tp": "1:tools-that-measure-time",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:tools-that-measure-time",
+   "skill": "Name the tools that tell the time or measure how long something takes"
+  },
+  {
+   "tp": "1:before-after-same-time",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:before-after-same-time",
+   "skill": "Read two parallel strips and say what happens before, after and at the same time"
+  },
+  {
+   "tp": "1:family-ties-many-families",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:family-ties-many-families",
+   "skill": "Read short portraits of different families and tell what they have in common"
+  },
+  {
+   "tp": "1:six-emotions",
+   "grade": "1",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:six-emotions",
+   "skill": "Name six emotions and find them in a face, in the body and in a situation"
+  },
+  {
+   "tp": "1:clear-message",
+   "grade": "1",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:clear-message",
+   "skill": "Say a clear message: what happened, what I feel, what I would like"
+  },
+  {
+   "tp": "1:bodies-of-girls-and-boys",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:bodies-of-girls-and-boys",
+   "skill": "Tell what all bodies have in common and what is different, and question clichés about girls and boys"
+  },
+  {
+   "tp": "1:my-privacy",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:my-privacy",
+   "skill": "Know what belongs to my privacy: my body, my thoughts, my writings"
+  },
+  {
+   "tp": "1:from-globe-to-planisphere",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:from-globe-to-planisphere",
+   "skill": "Compare the globe and the flat map of the world and find the same land on both"
+  },
+  {
+   "tp": "1:find-france-on-the-map",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:find-france-on-the-map",
+   "skill": "Find France on the map of Europe and of the world, with its overseas lands"
+  },
+  {
+   "tp": "1:the-world-is-peopled",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:the-world-is-peopled",
+   "skill": "Read a dot map of the world: where many people live, where almost nobody lives"
+  },
+  {
+   "tp": "K:joints-where-i-bend",
+   "grade": "K",
+   "strand": "Life Science",
+   "code": "READINESS:joints-where-i-bend",
+   "skill": "Find and name the joints: where my body bends"
+  },
+  {
+   "tp": "K:body-in-motion",
+   "grade": "K",
+   "strand": "Life Science",
+   "code": "READINESS:body-in-motion",
+   "skill": "Show how the body moves with a jointed paper puppet"
+  },
+  {
+   "tp": "K:follow-a-build-sheet",
+   "grade": "K",
+   "strand": "Engineering Design",
+   "code": "READINESS:follow-a-build-sheet",
+   "skill": "Follow a picture build sheet to make a paper windmill"
+  },
+  {
+   "tp": "K:water-liquid-or-solid",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:water-liquid-or-solid",
+   "skill": "Sort liquid water and solid water: ice, snow and frost"
+  },
+  {
+   "tp": "K:what-dissolves",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:what-dissolves",
+   "skill": "Test what dissolves in water and what stays at the bottom"
+  },
+  {
+   "tp": "K:air-is-there",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:air-is-there",
+   "skill": "Discover air with a bag, a straw and a balloon"
+  },
+  {
+   "tp": "K:see-through-or-not",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:see-through-or-not",
+   "skill": "Sort materials you can see through and materials you cannot"
+  },
+  {
+   "tp": "K:keeps-water-out",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:keeps-water-out",
+   "skill": "Test which materials keep water out"
+  },
+  {
+   "tp": "K:one-material-sinks-or-floats",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:one-material-sinks-or-floats",
+   "skill": "Predict whether an object floats from what it is made of"
+  },
+  {
+   "tp": "K:home-for-minibeasts",
+   "grade": "K",
+   "strand": "Life Science",
+   "code": "READINESS:home-for-minibeasts",
+   "skill": "Build a shelter and watch which minibeasts move in"
+  },
+  {
+   "tp": "K:give-the-steps",
+   "grade": "K",
+   "strand": "Engineering Design",
+   "code": "READINESS:give-the-steps",
+   "skill": "Give a partner clear building instructions with place words"
+  },
+  {
+   "tp": "K:yesterday-today-tomorrow",
+   "grade": "K",
+   "strand": "Time and Chronology",
+   "code": "READINESS:yesterday-today-tomorrow",
+   "skill": "Use yesterday, today and tomorrow with a picture week"
+  },
+  {
+   "tp": "K:say-the-date",
+   "grade": "K",
+   "strand": "Time and Chronology",
+   "code": "READINESS:say-the-date",
+   "skill": "Say the date: the day, the number and the month"
+  },
+  {
+   "tp": "K:friendship-and-other-feelings",
+   "grade": "K",
+   "strand": "Social and Emotional Learning",
+   "code": "READINESS:friendship-and-other-feelings",
+   "skill": "Recognize friendship, love and tenderness in small stories"
+  },
+  {
+   "tp": "K:my-left-my-right",
+   "grade": "K",
+   "strand": "Geography and Space",
+   "code": "READINESS:my-left-my-right",
+   "skill": "Know left and right on oneself and on a page"
+  },
+  {
+   "tp": "K:gym-course-on-paper",
+   "grade": "K",
+   "strand": "Geography and Space",
+   "code": "READINESS:gym-course-on-paper",
+   "skill": "Read a gym course on paper and tell it with place words"
+  },
+  {
+   "tp": "K:months-and-birthdays",
+   "grade": "K",
+   "strand": "Time and Chronology",
+   "code": "READINESS:months-and-birthdays",
+   "skill": "Put the months in order and read a birthday chart"
+  },
+  {
+   "tp": "K:school-year-frieze",
+   "grade": "K",
+   "strand": "Time and Chronology",
+   "code": "READINESS:school-year-frieze",
+   "skill": "Tell the school year in order with a picture frieze"
+  },
+  {
+   "tp": "K:already-done-when",
+   "grade": "K",
+   "strand": "Time and Chronology",
+   "code": "READINESS:already-done-when",
+   "skill": "Tell what had already happened before the end of a story"
+  },
+  {
+   "tp": "K:very-long-ago",
+   "grade": "K",
+   "strand": "Time and Chronology",
+   "code": "READINESS:very-long-ago",
+   "skill": "Put pictures in order from very long ago to today"
+  },
+  {
+   "tp": "K:homes-near-school",
+   "grade": "K",
+   "strand": "Geography and Space",
+   "code": "READINESS:homes-near-school",
+   "skill": "Recognize different homes and the landscape they stand in"
+  },
+  {
+   "tp": "K:near-and-far-in-a-picture",
+   "grade": "K",
+   "strand": "Geography and Space",
+   "code": "READINESS:near-and-far-in-a-picture",
+   "skill": "See and draw what is near and what is far in a landscape"
+  },
+  {
+   "tp": "K:listen-to-an-explanation",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:listen-to-an-explanation",
+   "skill": "Listen to an explanation of a game or a task, pick what one needs for it, and say what one is going to do first"
+  },
+  {
+   "tp": "K:make-the-sounds",
+   "grade": "K",
+   "strand": "Foundational Skills",
+   "code": "READINESS:make-the-sounds",
+   "skill": "Make the sounds of Dutch clearly: see what the lips, teeth and tongue do, say the sound in front of a mirror and in a word"
+  },
+  {
+   "tp": "K:use-new-words-in-talk",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:use-new-words-in-talk",
+   "skill": "Use new theme words oneself while talking about a picture: choose the word that says it exactly"
+  },
+  {
+   "tp": "K:make-a-list",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "READINESS:make-a-list",
+   "skill": "Make a list with drawings, marks and first letters, and read it out to someone"
+  },
+  {
+   "tp": "K:my-own-message",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "READINESS:my-own-message",
+   "skill": "Write a message with drawings, marks and letters of one’s own, and tell what each sign means"
+  },
+  {
+   "tp": "K:decorate-a-word",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "READINESS:decorate-a-word",
+   "skill": "Draw and decorate a word so that its picture shows what it means"
+  },
+  {
+   "tp": "K:real-or-made-up",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "READINESS:real-or-made-up",
+   "skill": "Tell a made-up story from something that can really happen, and say what gives it away"
+  },
+  {
+   "tp": "K:feel-with-a-character",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "READINESS:feel-with-a-character",
+   "skill": "Say how a character feels at each moment of a story, show it with one’s own face, and tell when one felt like that"
+  },
+  {
+   "tp": "K:stay-on-topic",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:stay-on-topic",
+   "skill": "Tell about one thing and stay with it, with a picture or an object to hold on to"
+  },
+  {
+   "tp": "K:watch-your-listeners",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:watch-your-listeners",
+   "skill": "See from the faces of the listeners whether they follow the story, and choose what to do: louder, show it, explain"
+  },
+  {
+   "tp": "K:why-we-talk",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:why-we-talk",
+   "skill": "Tell what a talk is for: to make others laugh, to explain, to ask for something, to solve a quarrel"
+  },
+  {
+   "tp": "K:opinions-i-hear",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:opinions-i-hear",
+   "skill": "Listen to what others think of a story, give one’s own opinion and say who thinks the same"
+  },
+  {
+   "tp": "K:look-back-on-a-talk",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:look-back-on-a-talk",
+   "skill": "Look back on one’s own part in a circle talk: I listened, I waited, I said something, I want to try next"
+  },
+  {
+   "tp": "K:finish-the-rhyme",
+   "grade": "K",
+   "strand": "Foundational Skills",
+   "code": "READINESS:finish-the-rhyme",
+   "skill": "Finish a two-line rhyme with a word that rhymes and make up a rhyme of one’s own"
   }
  ]
 }

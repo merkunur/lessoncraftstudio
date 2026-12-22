@@ -4,7 +4,7 @@
   {
    "id": "mags-early",
    "slug": "seance-de-remplacement-mathematiques-grande-section-debut-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "early",
    "form": "lesson",
@@ -42,7 +42,7 @@
   {
    "id": "mags-middle",
    "slug": "seance-de-remplacement-mathematiques-grande-section-milieu-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "middle",
    "form": "lesson",
@@ -80,7 +80,7 @@
   {
    "id": "mags-late",
    "slug": "seance-de-remplacement-mathematiques-grande-section-fin-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "late",
    "form": "lesson",
@@ -118,7 +118,7 @@
   {
    "id": "ma1-early",
    "slug": "seance-de-remplacement-mathematiques-cp-debut-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "early",
    "form": "lesson",
@@ -156,7 +156,7 @@
   {
    "id": "ma1-middle",
    "slug": "seance-de-remplacement-mathematiques-cp-milieu-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "middle",
    "form": "lesson",
@@ -194,7 +194,7 @@
   {
    "id": "ma1-late",
    "slug": "seance-de-remplacement-mathematiques-cp-fin-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "late",
    "form": "lesson",
@@ -232,7 +232,7 @@
   {
    "id": "ma2-early",
    "slug": "seance-de-remplacement-mathematiques-ce1-debut-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "early",
    "form": "lesson",
@@ -270,7 +270,7 @@
   {
    "id": "ma2-middle",
    "slug": "seance-de-remplacement-mathematiques-ce1-milieu-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "middle",
    "form": "lesson",
@@ -308,7 +308,7 @@
   {
    "id": "ma2-late",
    "slug": "seance-de-remplacement-mathematiques-ce1-fin-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "late",
    "form": "lesson",
@@ -346,7 +346,7 @@
   {
    "id": "ma3-early",
    "slug": "seance-de-remplacement-mathematiques-ce2-debut-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "early",
    "form": "lesson",
@@ -384,7 +384,7 @@
   {
    "id": "ma3-middle",
    "slug": "seance-de-remplacement-mathematiques-ce2-milieu-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "middle",
    "form": "lesson",
@@ -422,7 +422,7 @@
   {
    "id": "ma3-late",
    "slug": "seance-de-remplacement-mathematiques-ce2-fin-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "late",
    "form": "lesson",
@@ -460,7 +460,7 @@
   {
    "id": "mags-semaine-1",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 1,
@@ -500,7 +500,7 @@
   {
    "id": "mags-semaine-2",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 2,
@@ -539,7 +539,7 @@
   {
    "id": "mags-semaine-3",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 3,
@@ -579,7 +579,7 @@
   {
    "id": "mags-semaine-4",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 4,
@@ -618,7 +618,7 @@
   {
    "id": "mags-semaine-5",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 5,
@@ -658,7 +658,7 @@
   {
    "id": "mags-semaine-6",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 6,
@@ -697,7 +697,7 @@
   {
    "id": "mags-semaine-7",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 7,
@@ -737,7 +737,7 @@
   {
    "id": "mags-semaine-8",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 8,
@@ -776,7 +776,7 @@
   {
    "id": "mags-semaine-9",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 9,
@@ -815,7 +815,7 @@
   {
    "id": "mags-semaine-10",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 10,
@@ -854,7 +854,7 @@
   {
    "id": "mags-semaine-11",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 11,
@@ -895,7 +895,7 @@
   {
    "id": "mags-semaine-12",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 12,
@@ -934,7 +934,7 @@
   {
    "id": "mags-semaine-13",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 13,
@@ -974,7 +974,7 @@
   {
    "id": "mags-semaine-14",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 14,
@@ -1013,7 +1013,7 @@
   {
    "id": "mags-semaine-15",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 15,
@@ -1053,7 +1053,7 @@
   {
    "id": "mags-semaine-16",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 16,
@@ -1092,7 +1092,7 @@
   {
    "id": "mags-semaine-17",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 17,
@@ -1132,7 +1132,7 @@
   {
    "id": "mags-semaine-18",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 18,
@@ -1171,7 +1171,7 @@
   {
    "id": "mags-semaine-19",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 19,
@@ -1211,7 +1211,7 @@
   {
    "id": "mags-semaine-20",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 20,
@@ -1251,7 +1251,7 @@
   {
    "id": "mags-semaine-21",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 21,
@@ -1291,7 +1291,7 @@
   {
    "id": "mags-semaine-22",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 22,
@@ -1331,7 +1331,7 @@
   {
    "id": "mags-semaine-23",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 23,
@@ -1371,7 +1371,7 @@
   {
    "id": "mags-semaine-24",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 24,
@@ -1410,7 +1410,7 @@
   {
    "id": "mags-semaine-25",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 25,
@@ -1449,7 +1449,7 @@
   {
    "id": "mags-semaine-26",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 26,
@@ -1489,7 +1489,7 @@
   {
    "id": "mags-semaine-27",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 27,
@@ -1528,7 +1528,7 @@
   {
    "id": "mags-semaine-28",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 28,
@@ -1567,7 +1567,7 @@
   {
    "id": "mags-semaine-29",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 29,
@@ -1606,7 +1606,7 @@
   {
    "id": "mags-semaine-30",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 30,
@@ -1645,7 +1645,7 @@
   {
    "id": "mags-semaine-31",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 31,
@@ -1685,7 +1685,7 @@
   {
    "id": "mags-semaine-32",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 32,
@@ -1724,7 +1724,7 @@
   {
    "id": "mags-semaine-33",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-33",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 33,
@@ -1764,7 +1764,7 @@
   {
    "id": "mags-semaine-34",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-34",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 34,
@@ -1803,7 +1803,7 @@
   {
    "id": "mags-semaine-35",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-35",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 35,
@@ -1842,7 +1842,7 @@
   {
    "id": "ma1-semaine-1",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 1,
@@ -1882,7 +1882,7 @@
   {
    "id": "ma1-semaine-2",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 2,
@@ -1921,7 +1921,7 @@
   {
    "id": "ma1-semaine-3",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 3,
@@ -1960,7 +1960,7 @@
   {
    "id": "ma1-semaine-4",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 4,
@@ -1999,7 +1999,7 @@
   {
    "id": "ma1-semaine-5",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 5,
@@ -2038,7 +2038,7 @@
   {
    "id": "ma1-semaine-6",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 6,
@@ -2077,7 +2077,7 @@
   {
    "id": "ma1-semaine-7",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 7,
@@ -2117,7 +2117,7 @@
   {
    "id": "ma1-semaine-8",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 8,
@@ -2157,7 +2157,7 @@
   {
    "id": "ma1-semaine-9",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 9,
@@ -2196,7 +2196,7 @@
   {
    "id": "ma1-semaine-10",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 10,
@@ -2235,7 +2235,7 @@
   {
    "id": "ma1-semaine-11",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 11,
@@ -2274,7 +2274,7 @@
   {
    "id": "ma1-semaine-12",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 12,
@@ -2313,7 +2313,7 @@
   {
    "id": "ma1-semaine-13",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 13,
@@ -2352,7 +2352,7 @@
   {
    "id": "ma1-semaine-14",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 14,
@@ -2392,7 +2392,7 @@
   {
    "id": "ma1-semaine-15",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 15,
@@ -2431,7 +2431,7 @@
   {
    "id": "ma1-semaine-16",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 16,
@@ -2470,7 +2470,7 @@
   {
    "id": "ma1-semaine-17",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 17,
@@ -2509,7 +2509,7 @@
   {
    "id": "ma1-semaine-18",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 18,
@@ -2549,7 +2549,7 @@
   {
    "id": "ma1-semaine-19",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 19,
@@ -2588,7 +2588,7 @@
   {
    "id": "ma1-semaine-20",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 20,
@@ -2627,7 +2627,7 @@
   {
    "id": "ma1-semaine-21",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 21,
@@ -2666,7 +2666,7 @@
   {
    "id": "ma1-semaine-22",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 22,
@@ -2706,7 +2706,7 @@
   {
    "id": "ma1-semaine-23",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 23,
@@ -2746,7 +2746,7 @@
   {
    "id": "ma1-semaine-24",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 24,
@@ -2785,7 +2785,7 @@
   {
    "id": "ma1-semaine-25",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 25,
@@ -2824,7 +2824,7 @@
   {
    "id": "ma1-semaine-26",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 26,
@@ -2864,7 +2864,7 @@
   {
    "id": "ma1-semaine-27",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 27,
@@ -2903,7 +2903,7 @@
   {
    "id": "ma1-semaine-28",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 28,
@@ -2942,7 +2942,7 @@
   {
    "id": "ma1-semaine-29",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 29,
@@ -2982,7 +2982,7 @@
   {
    "id": "ma1-semaine-30",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 30,
@@ -3021,7 +3021,7 @@
   {
    "id": "ma1-semaine-31",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 31,
@@ -3061,7 +3061,7 @@
   {
    "id": "ma1-semaine-32",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 32,
@@ -3101,7 +3101,7 @@
   {
    "id": "ma1-semaine-33",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-33",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 33,
@@ -3140,7 +3140,7 @@
   {
    "id": "ma1-semaine-34",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-34",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 34,
@@ -3180,7 +3180,7 @@
   {
    "id": "ma1-semaine-35",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-35",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 35,
@@ -3219,7 +3219,7 @@
   {
    "id": "ma1-semaine-36",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-36",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 36,
@@ -3258,7 +3258,7 @@
   {
    "id": "ma2-semaine-1",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 1,
@@ -3298,7 +3298,7 @@
   {
    "id": "ma2-semaine-2",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 2,
@@ -3337,7 +3337,7 @@
   {
    "id": "ma2-semaine-3",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 3,
@@ -3376,7 +3376,7 @@
   {
    "id": "ma2-semaine-4",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 4,
@@ -3415,7 +3415,7 @@
   {
    "id": "ma2-semaine-5",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 5,
@@ -3454,7 +3454,7 @@
   {
    "id": "ma2-semaine-6",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 6,
@@ -3494,7 +3494,7 @@
   {
    "id": "ma2-semaine-7",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 7,
@@ -3534,7 +3534,7 @@
   {
    "id": "ma2-semaine-8",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 8,
@@ -3573,7 +3573,7 @@
   {
    "id": "ma2-semaine-9",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 9,
@@ -3612,7 +3612,7 @@
   {
    "id": "ma2-semaine-10",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 10,
@@ -3651,7 +3651,7 @@
   {
    "id": "ma2-semaine-11",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 11,
@@ -3690,7 +3690,7 @@
   {
    "id": "ma2-semaine-12",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 12,
@@ -3730,7 +3730,7 @@
   {
    "id": "ma2-semaine-13",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 13,
@@ -3769,7 +3769,7 @@
   {
    "id": "ma2-semaine-14",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 14,
@@ -3808,7 +3808,7 @@
   {
    "id": "ma2-semaine-15",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 15,
@@ -3847,7 +3847,7 @@
   {
    "id": "ma2-semaine-16",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 16,
@@ -3887,7 +3887,7 @@
   {
    "id": "ma2-semaine-17",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 17,
@@ -3926,7 +3926,7 @@
   {
    "id": "ma2-semaine-18",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 18,
@@ -3966,7 +3966,7 @@
   {
    "id": "ma2-semaine-19",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 19,
@@ -4005,7 +4005,7 @@
   {
    "id": "ma2-semaine-20",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 20,
@@ -4044,7 +4044,7 @@
   {
    "id": "ma2-semaine-21",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 21,
@@ -4083,7 +4083,7 @@
   {
    "id": "ma2-semaine-22",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 22,
@@ -4123,7 +4123,7 @@
   {
    "id": "ma2-semaine-23",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 23,
@@ -4162,7 +4162,7 @@
   {
    "id": "ma2-semaine-24",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 24,
@@ -4202,7 +4202,7 @@
   {
    "id": "ma2-semaine-25",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 25,
@@ -4241,7 +4241,7 @@
   {
    "id": "ma2-semaine-26",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 26,
@@ -4280,7 +4280,7 @@
   {
    "id": "ma2-semaine-27",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 27,
@@ -4319,7 +4319,7 @@
   {
    "id": "ma2-semaine-28",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 28,
@@ -4359,7 +4359,7 @@
   {
    "id": "ma2-semaine-29",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 29,
@@ -4399,7 +4399,7 @@
   {
    "id": "ma2-semaine-30",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 30,
@@ -4439,7 +4439,7 @@
   {
    "id": "ma2-semaine-31",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 31,
@@ -4479,7 +4479,7 @@
   {
    "id": "ma2-semaine-32",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 32,
@@ -4518,7 +4518,7 @@
   {
    "id": "ma2-semaine-33",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-33",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 33,
@@ -4557,7 +4557,7 @@
   {
    "id": "ma2-semaine-34",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-34",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 34,
@@ -4597,7 +4597,7 @@
   {
    "id": "ma2-semaine-35",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-35",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 35,
@@ -4636,7 +4636,7 @@
   {
    "id": "ma2-semaine-36",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-36",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 36,
@@ -4676,7 +4676,7 @@
   {
    "id": "ma3-semaine-1",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 1,
@@ -4715,7 +4715,7 @@
   {
    "id": "ma3-semaine-2",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 2,
@@ -4754,7 +4754,7 @@
   {
    "id": "ma3-semaine-3",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 3,
@@ -4793,7 +4793,7 @@
   {
    "id": "ma3-semaine-4",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 4,
@@ -4832,7 +4832,7 @@
   {
    "id": "ma3-semaine-5",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 5,
@@ -4872,7 +4872,7 @@
   {
    "id": "ma3-semaine-6",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 6,
@@ -4912,7 +4912,7 @@
   {
    "id": "ma3-semaine-7",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 7,
@@ -4951,7 +4951,7 @@
   {
    "id": "ma3-semaine-8",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 8,
@@ -4990,7 +4990,7 @@
   {
    "id": "ma3-semaine-9",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 9,
@@ -5030,7 +5030,7 @@
   {
    "id": "ma3-semaine-10",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 10,
@@ -5069,7 +5069,7 @@
   {
    "id": "ma3-semaine-11",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 11,
@@ -5108,7 +5108,7 @@
   {
    "id": "ma3-semaine-12",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 12,
@@ -5147,7 +5147,7 @@
   {
    "id": "ma3-semaine-13",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 13,
@@ -5186,7 +5186,7 @@
   {
    "id": "ma3-semaine-14",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 14,
@@ -5226,7 +5226,7 @@
   {
    "id": "ma3-semaine-15",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 15,
@@ -5265,7 +5265,7 @@
   {
    "id": "ma3-semaine-16",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 16,
@@ -5304,7 +5304,7 @@
   {
    "id": "ma3-semaine-17",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 17,
@@ -5343,7 +5343,7 @@
   {
    "id": "ma3-semaine-18",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 18,
@@ -5383,7 +5383,7 @@
   {
    "id": "ma3-semaine-19",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 19,
@@ -5422,7 +5422,7 @@
   {
    "id": "ma3-semaine-20",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 20,
@@ -5461,7 +5461,7 @@
   {
    "id": "ma3-semaine-21",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 21,
@@ -5500,7 +5500,7 @@
   {
    "id": "ma3-semaine-22",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 22,
@@ -5540,7 +5540,7 @@
   {
    "id": "ma3-semaine-23",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 23,
@@ -5579,7 +5579,7 @@
   {
    "id": "ma3-semaine-24",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 24,
@@ -5618,7 +5618,7 @@
   {
    "id": "ma3-semaine-25",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 25,
@@ -5657,7 +5657,7 @@
   {
    "id": "ma3-semaine-26",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 26,
@@ -5697,7 +5697,7 @@
   {
    "id": "ma3-semaine-27",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 27,
@@ -5736,7 +5736,7 @@
   {
    "id": "ma3-semaine-28",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 28,
@@ -5775,7 +5775,7 @@
   {
    "id": "ma3-semaine-29",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 29,
@@ -5814,7 +5814,7 @@
   {
    "id": "ma3-semaine-30",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 30,
@@ -5853,7 +5853,7 @@
   {
    "id": "ma3-semaine-31",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 31,
@@ -5892,7 +5892,7 @@
   {
    "id": "ma3-semaine-32",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 32,
@@ -5931,7 +5931,7 @@
   {
    "id": "ma3-semaine-33",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-33",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 33,
@@ -5970,7 +5970,7 @@
   {
    "id": "ma3-semaine-34",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-34",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 34,
@@ -6009,7 +6009,7 @@
   {
    "id": "ma3-semaine-35",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-35",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 35,
@@ -6048,7 +6048,7 @@
   {
    "id": "fr1-early",
    "slug": "seance-de-remplacement-francais-cp-debut-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "early",
    "form": "lesson",
@@ -6090,7 +6090,7 @@
   {
    "id": "fr1-middle",
    "slug": "seance-de-remplacement-francais-cp-milieu-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "middle",
    "form": "lesson",
@@ -6132,7 +6132,7 @@
   {
    "id": "fr1-late",
    "slug": "seance-de-remplacement-francais-cp-fin-d-annee",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "late",
    "form": "lesson",
@@ -6174,7 +6174,7 @@
   {
    "id": "fr1-semaine-1",
    "slug": "seance-de-remplacement-francais-cp-semaine-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 1,
@@ -6217,7 +6217,7 @@
   {
    "id": "fr1-semaine-2",
    "slug": "seance-de-remplacement-francais-cp-semaine-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 2,
@@ -6260,7 +6260,7 @@
   {
    "id": "fr1-semaine-3",
    "slug": "seance-de-remplacement-francais-cp-semaine-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 3,
@@ -6303,7 +6303,7 @@
   {
    "id": "fr1-semaine-4",
    "slug": "seance-de-remplacement-francais-cp-semaine-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 4,
@@ -6348,7 +6348,7 @@
   {
    "id": "fr1-semaine-5",
    "slug": "seance-de-remplacement-francais-cp-semaine-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 5,
@@ -6391,7 +6391,7 @@
   {
    "id": "fr1-semaine-6",
    "slug": "seance-de-remplacement-francais-cp-semaine-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 6,
@@ -6436,7 +6436,7 @@
   {
    "id": "fr1-semaine-7",
    "slug": "seance-de-remplacement-francais-cp-semaine-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 7,
@@ -6480,7 +6480,7 @@
   {
    "id": "fr1-semaine-8",
    "slug": "seance-de-remplacement-francais-cp-semaine-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 8,
@@ -6526,7 +6526,7 @@
   {
    "id": "fr1-semaine-9",
    "slug": "seance-de-remplacement-francais-cp-semaine-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 9,
@@ -6572,7 +6572,7 @@
   {
    "id": "fr1-semaine-10",
    "slug": "seance-de-remplacement-francais-cp-semaine-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 10,
@@ -6619,7 +6619,7 @@
   {
    "id": "fr1-semaine-11",
    "slug": "seance-de-remplacement-francais-cp-semaine-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 11,
@@ -6662,7 +6662,7 @@
   {
    "id": "fr1-semaine-12",
    "slug": "seance-de-remplacement-francais-cp-semaine-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 12,
@@ -6707,7 +6707,7 @@
   {
    "id": "fr1-semaine-13",
    "slug": "seance-de-remplacement-francais-cp-semaine-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 13,
@@ -6753,7 +6753,7 @@
   {
    "id": "fr1-semaine-14",
    "slug": "seance-de-remplacement-francais-cp-semaine-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 14,
@@ -6800,7 +6800,7 @@
   {
    "id": "fr1-semaine-15",
    "slug": "seance-de-remplacement-francais-cp-semaine-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 15,
@@ -6843,7 +6843,7 @@
   {
    "id": "fr1-semaine-16",
    "slug": "seance-de-remplacement-francais-cp-semaine-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 16,
@@ -6890,7 +6890,7 @@
   {
    "id": "fr1-semaine-17",
    "slug": "seance-de-remplacement-francais-cp-semaine-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 17,
@@ -6936,7 +6936,7 @@
   {
    "id": "fr1-semaine-18",
    "slug": "seance-de-remplacement-francais-cp-semaine-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 18,
@@ -6981,7 +6981,7 @@
   {
    "id": "fr1-semaine-19",
    "slug": "seance-de-remplacement-francais-cp-semaine-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 19,
@@ -7025,7 +7025,7 @@
   {
    "id": "fr1-semaine-20",
    "slug": "seance-de-remplacement-francais-cp-semaine-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 20,
@@ -7072,7 +7072,7 @@
   {
    "id": "fr1-semaine-21",
    "slug": "seance-de-remplacement-francais-cp-semaine-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 21,
@@ -7115,7 +7115,7 @@
   {
    "id": "fr1-semaine-22",
    "slug": "seance-de-remplacement-francais-cp-semaine-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 22,
@@ -7158,7 +7158,7 @@
   {
    "id": "fr1-semaine-23",
    "slug": "seance-de-remplacement-francais-cp-semaine-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 23,
@@ -7201,7 +7201,7 @@
   {
    "id": "fr1-semaine-24",
    "slug": "seance-de-remplacement-francais-cp-semaine-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 24,
@@ -7247,7 +7247,7 @@
   {
    "id": "fr1-semaine-25",
    "slug": "seance-de-remplacement-francais-cp-semaine-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 25,
@@ -7292,7 +7292,7 @@
   {
    "id": "fr1-semaine-26",
    "slug": "seance-de-remplacement-francais-cp-semaine-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 26,
@@ -7335,7 +7335,7 @@
   {
    "id": "fr1-semaine-27",
    "slug": "seance-de-remplacement-francais-cp-semaine-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 27,
@@ -7378,7 +7378,7 @@
   {
    "id": "fr1-semaine-28",
    "slug": "seance-de-remplacement-francais-cp-semaine-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 28,
@@ -7423,7 +7423,7 @@
   {
    "id": "fr1-semaine-29",
    "slug": "seance-de-remplacement-francais-cp-semaine-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 29,
@@ -7466,7 +7466,7 @@
   {
    "id": "fr1-semaine-30",
    "slug": "seance-de-remplacement-francais-cp-semaine-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 30,
@@ -7509,7 +7509,7 @@
   {
    "id": "fr1-semaine-31",
    "slug": "seance-de-remplacement-francais-cp-semaine-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 31,
@@ -7552,7 +7552,7 @@
   {
    "id": "fr1-semaine-32",
    "slug": "seance-de-remplacement-francais-cp-semaine-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 32,
@@ -7596,7 +7596,7 @@
   {
    "id": "fr1-semaine-33",
    "slug": "seance-de-remplacement-francais-cp-semaine-33",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 33,
@@ -7641,7 +7641,7 @@
   {
    "id": "fr1-semaine-34",
    "slug": "seance-de-remplacement-francais-cp-semaine-34",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 34,
@@ -7686,7 +7686,7 @@
   {
    "id": "fr1-semaine-35",
    "slug": "seance-de-remplacement-francais-cp-semaine-35",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 35,
@@ -7729,7 +7729,7 @@
   {
    "id": "fr1-semaine-36",
    "slug": "seance-de-remplacement-francais-cp-semaine-36",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 36,
@@ -11146,6 +11146,1692 @@
      "type": "G1-337",
      "spare": true,
      "together": "Le petit mot pour l’enseignant : la classe dicte trois phrases, « Chère… » ou « Cher… », puis « Aujourd’hui, nous avons… » Écrivez-les au tableau ou sur une feuille, avec le bonjour, la fin et la signature. Un élève pose la lettre sur le bureau."
+    }
+   ]
+  },
+  {
+   "id": "fr3-early",
+   "slug": "seance-de-remplacement-francais-ce2-debut-d-annee",
+   "status": "live",
+   "grade": "3",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : début d'année",
+   "metaTitle": "Séance de remplacement français CE2 : début d'année",
+   "metaDescription": "Séance de remplacement en français pour le CE2 en début d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-373",
+     "spare": true,
+     "together": "Jamais, plus, rien : posez une question, « Bois-tu encore du lait ? » L’élève répond par une phrase négative entière : « Non, je ne bois plus de lait. » On guette le petit « ne », que l’on oublie souvent en parlant."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:questions-on-and-between-lines",
+     "type": "G2-714"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:plural-nouns",
+     "type": "G2-349"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-378",
+     "spare": true,
+     "together": "Merci à… : chacun pense à quelqu’un qui l’a aidé pendant la séance et le dit en une phrase entière. Commencez vous-même, avec quelque chose de précis : « Merci à la table du fond d’avoir ramassé les feuilles. »"
+    }
+   ]
+  },
+  {
+   "id": "fr3-middle",
+   "slug": "seance-de-remplacement-francais-ce2-milieu-d-annee",
+   "status": "live",
+   "grade": "3",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : milieu d'année",
+   "metaTitle": "Séance de remplacement français CE2 : milieu d'année",
+   "metaDescription": "Séance de remplacement en français pour le CE2 en milieu d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:digraphs",
+     "type": "G2-372",
+     "spare": true,
+     "together": "La valise : « Dans ma valise, je mets un pull rouge. » Chacun répète et ajoute un nom avec un adjectif. Au bout de six objets, on met toute la valise au pluriel : « des pulls rouges ». On écrit au tableau les deux plus difficiles."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:story-evidence",
+     "type": "G3-738"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:endings-that-agree",
+     "type": "G3-452"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-379",
+     "spare": true,
+     "together": "Le film dans la tête : lisez un court passage d’un livre de la classe. Les élèves ferment les yeux, puis dessinent en deux minutes ce qu’ils ont vu. On compare : qu’est-ce que le texte disait, qu’a-t-on ajouté ?"
+    }
+   ]
+  },
+  {
+   "id": "fr3-late",
+   "slug": "seance-de-remplacement-francais-ce2-fin-d-annee",
+   "status": "live",
+   "grade": "3",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : fin d'année",
+   "metaTitle": "Séance de remplacement français CE2 : fin d'année",
+   "metaDescription": "Séance de remplacement en français pour le CE2 en fin d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:superordinate-words",
+     "type": "G3-442",
+     "spare": true,
+     "together": "Prendre la mouche, donner sa langue au chat : dessinez une expression au tableau, mot à mot. La classe la reconnaît et explique ce qu’elle veut vraiment dire. Un élève en dessine une autre. On cherche dans quelle situation on l’emploie."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:main-idea-key-details",
+     "type": "G3-672"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:perfect-tense",
+     "type": "G3-656"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353",
+     "spare": true,
+     "together": "Cinq minutes de lecture à soi : chacun prend un livre et s’installe comme il veut, en silence. À la fin, trois volontaires lisent la première phrase de leur page. Donne-t-elle envie de lire la suite ?"
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-1",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-1",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 1",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 1",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 1 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:digraphs",
+     "type": "G2-372",
+     "spare": true,
+     "together": "Le portrait en trois mots : écrivez votre nom au tableau et trois adjectifs qui vous vont, dont un faux. La classe cherche l’intrus. Chaque élève choisit ensuite un seul adjectif pour lui-même et le dit avec son prénom. On peut passer son tour."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:questions-on-and-between-lines",
+     "type": "G2-714"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:question-words",
+     "type": "G2-356"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-385",
+     "spare": true,
+     "together": "Lecture offerte : prenez le roman ou l’album en cours dans la classe et lisez cinq minutes. Arrêtez-vous à un moment qui donne envie. Aucune question : on écoute, c’est tout. Marquez la page pour l’enseignant de la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-2",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-2",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 2",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 2",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 2 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-373",
+     "spare": true,
+     "together": "Trois mots, une phrase : écrivez « girafe, parapluie, mardi ». Chacun invente une phrase avec les trois mots et l’écrit sur l’ardoise. Trois élèves lisent la leur. La classe propose les trois mots suivants."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:check-statements-against-text",
+     "type": "G3-465"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:plural-nouns",
+     "type": "G2-349"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-378",
+     "spare": true,
+     "together": "Une chose apprise, une question : chacun écrit sur l’ardoise un mot de la séance, puis une question qu’il se pose encore. Lisez-en cinq à voix haute. Notez les questions pour l’enseignant de la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-3",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-3",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 3",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 3",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 3 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-375",
+     "spare": true,
+     "together": "Qui est-ce qui ? Écrivez « La nuit, le vieux gardien ronfle. » Les élèves notent sur l’ardoise le groupe sujet en entier, puis le verbe. Changez une seule chose à la fois : le sujet, le moment, le verbe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:cloze-context",
+     "type": "G2-350"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-337"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-299",
+     "spare": true,
+     "together": "La phrase cadeau : chacun écrit dans l’air, en cursive, le plus joli mot de la séance. Deux élèves viennent l’écrire au tableau et disent pourquoi ils l’ont choisi. On range ensuite les trousses sans parler."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-4",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-4",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 4",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 4",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 4 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:spelling-rules",
+     "type": "G2-052",
+     "spare": true,
+     "together": "Une phrase, trois costumes : dites « Tu fermes la porte. » Un élève en fait une question, un autre un ordre. La classe écrit le signe de la fin sur l’ardoise. Continuez avec « Vous chantez » et « Tu viens ici »."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:describe-precisely-with-adjectives",
+     "type": "G2-983"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:check-statements-against-text",
+     "type": "G3-465"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:read-cursive",
+     "type": "G2-387",
+     "spare": true,
+     "together": "Le tour des sons : fermez les yeux et écoutez pendant une minute. Chacun choisit un bruit et le décrit sans le nommer : « un bruit sec, qui recommence ». La classe devine."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-5",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-5",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 5",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 5",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 5 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:lengthen-to-spell",
+     "type": "G2-643",
+     "spare": true,
+     "together": "Jamais, plus, rien : posez une question, « Bois-tu encore du lait ? » L’élève répond par une phrase négative entière : « Non, je ne bois plus de lait. » On guette le petit « ne », que l’on oublie souvent en parlant."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:expansion-test",
+     "type": "G2-892"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:subject-verb-agreement",
+     "type": "G2-056"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-385",
+     "spare": true,
+     "together": "Merci à… : chacun pense à quelqu’un qui l’a aidé pendant la séance et le dit en une phrase entière. Commencez vous-même, avec quelque chose de précis : « Merci à la table du fond d’avoir ramassé les feuilles. »"
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-6",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-6",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 6",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 6",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 6 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-639",
+     "spare": true,
+     "together": "Le mot mystère : choisissez un mot de huit lettres, « escalier », et tracez huit traits au tableau. Donnez un indice sur le sens, puis une lettre à la fois. Les élèves écrivent leur idée sur l’ardoise et la gardent secrète jusqu’au signal."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:negative-and-exclamative",
+     "type": "G3-052"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:sentence-types",
+     "type": "G3-451"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-299",
+     "spare": true,
+     "together": "La phrase cadeau : chacun écrit dans l’air, en cursive, le plus joli mot de la séance. Deux élèves viennent l’écrire au tableau et disent pourquoi ils l’ont choisi. On range ensuite les trousses sans parler."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-7",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-7",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 7",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 7",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 7 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:prefixes",
+     "type": "G2-376",
+     "spare": true,
+     "together": "La lecture en relais : écrivez au tableau une phrase longue avec deux liaisons, « Mes amis dessinent un éléphant bleu. » La classe cherche où les mots s’accrochent. On la lit ensemble, tout bas, puis en prenant une grosse voix."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:dialogue-and-description",
+     "type": "G3-663"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:subject",
+     "type": "G3-661"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:read-cursive",
+     "type": "G2-387",
+     "spare": true,
+     "together": "Cinq minutes de lecture à soi : chacun prend un livre et s’installe comme il veut, en silence. À la fin, trois volontaires lisent la première phrase de leur page. Donne-t-elle envie de lire la suite ?"
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-8",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-8",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 8",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 8",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 8 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:question-words",
+     "type": "G2-357",
+     "spare": true,
+     "together": "Devinez l’émotion : un élève tire au sort peur, colère, joie, honte ou surprise et la joue sans un mot. La classe dit l’émotion et l’indice qui la montre : les épaules, les yeux, les mains. L’indice compte autant que la réponse."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:rewrite-with-a-constraint",
+     "type": "G2-058"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:sentence-types",
+     "type": "G3-451"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-384",
+     "title": "Majuscules en écriture cursive : E, F, G et H",
+     "spare": true,
+     "together": "Merci à… : chacun pense à quelqu’un qui l’a aidé pendant la séance et le dit en une phrase entière. Commencez vous-même, avec quelque chose de précis : « Merci à la table du fond d’avoir ramassé les feuilles. »"
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-9",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-9",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 9",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 9",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 9 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-375",
+     "spare": true,
+     "together": "Le dictionnaire vivant : distribuez à dix élèves un mot écrit sur une feuille, puis demandez-leur de se ranger dans l’ordre alphabétique. La classe vérifie. Prenez au moins deux mots qui commencent par les mêmes lettres, « tour » et « toupie »."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:negative-and-exclamative",
+     "type": "G3-052"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:read-and-answer",
+     "type": "G2-254"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "spare": true,
+     "together": "Le film dans la tête : lisez un court passage d’un livre de la classe. Les élèves ferment les yeux, puis dessinent en deux minutes ce qu’ils ont vu. On compare : qu’est-ce que le texte disait, qu’a-t-on ajouté ?"
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-10",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-10",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 10",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 10",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 10 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:spelling-rules",
+     "type": "G2-052",
+     "spare": true,
+     "together": "Un personnage, cinq noms : dites « Un pirate monte à bord. » La classe cherche d’autres façons de le nommer : il, le marin, ce brigand, le capitaine. Racontez ensuite trois phrases sans dire deux fois « le pirate »."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:context-clues",
+     "type": "G3-973"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:dialogue-and-description",
+     "type": "G3-663"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-384",
+     "title": "Majuscules en écriture cursive : I, J, K et L",
+     "spare": true,
+     "together": "Cinq minutes de lecture à soi : chacun prend un livre et s’installe comme il veut, en silence. À la fin, trois volontaires lisent la première phrase de leur page. Donne-t-elle envie de lire la suite ?"
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-11",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-11",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 11",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 11",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 11 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:lengthen-to-spell",
+     "type": "G2-643",
+     "spare": true,
+     "together": "Devinez l’émotion : un élève tire au sort peur, colère, joie, honte ou surprise et la joue sans un mot. La classe dit l’émotion et l’indice qui la montre : les épaules, les yeux, les mains. L’indice compte autant que la réponse."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:central-message",
+     "type": "G3-978"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:negative-and-exclamative",
+     "type": "G3-052"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "spare": true,
+     "together": "Respiration carrée : tracez un carré dans l’air avec le doigt. On inspire sur le premier côté, on attend sur le deuxième, on souffle sur le troisième, on attend sur le quatrième. Quatre carrés, puis on range."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-12",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-12",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 12",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 12",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 12 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-639",
+     "spare": true,
+     "together": "Le dé des verbes : écrivez faire, dire, aller, venir, voir, prendre. Montrez un verbe, puis un ou plusieurs élèves. La classe écrit la forme sur l’ardoise : « ils font », « tu prends ». Un élève prend votre place."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:story-evidence",
+     "type": "G3-738"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:dialogue-and-description",
+     "type": "G3-663"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358",
+     "spare": true,
+     "together": "Le film dans la tête : lisez un court passage d’un livre de la classe. Les élèves ferment les yeux, puis dessinent en deux minutes ce qu’ils ont vu. On compare : qu’est-ce que le texte disait, qu’a-t-on ajouté ?"
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-13",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-13",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 13",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 13",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 13 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:prefixes",
+     "type": "G2-376",
+     "spare": true,
+     "together": "Vous dites ou vous disez ? Écrivez les deux et demandez laquelle existe. Continuez avec « vous faites », « ils prennent », « ils voient ». Pour chaque verbe, un élève invente une phrase que l’on pourrait entendre en classe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:context-clues",
+     "type": "G3-973"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-274"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-300",
+     "spare": true,
+     "together": "Respiration carrée : tracez un carré dans l’air avec le doigt. On inspire sur le premier côté, on attend sur le deuxième, on souffle sur le troisième, on attend sur le quatrième. Quatre carrés, puis on range."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-14",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-14",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 14",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 14",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 14 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:question-words",
+     "type": "G2-357",
+     "spare": true,
+     "together": "La valise : « Dans ma valise, je mets un pull rouge. » Chacun répète et ajoute un nom avec un adjectif. Au bout de six objets, on met toute la valise au pluriel : « des pulls rouges ». On écrit au tableau les deux plus difficiles."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:central-message",
+     "type": "G3-978"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:third-group-verbs",
+     "type": "G3-054",
+     "pin": "fairedire",
+     "title": "Je conjugue : faire et dire au présent"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358",
+     "spare": true,
+     "together": "Le détective de la copie : chacun relit une ligne écrite pendant la séance et pose un petit point sous le mot dont il est le plus fier. Son voisin en choisit un aussi. On ferme les cahiers sur cette bonne nouvelle."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-15",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-15",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 15",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 15",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 15 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:accents-in-closed-syllables",
+     "type": "G3-059",
+     "spare": true,
+     "together": "Mots qui ne changent pas : dictez trois mots invariables, « jamais », « toujours », « beaucoup ». Les élèves comparent avec leur voisin avant que vous écriviez le modèle. Terminez par une phrase drôle qui contient les trois."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:endings-that-agree",
+     "type": "G3-452"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:story-evidence",
+     "type": "G3-738"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-300",
+     "spare": true,
+     "together": "Lecture offerte : prenez le roman ou l’album en cours dans la classe et lisez cinq minutes. Arrêtez-vous à un moment qui donne envie. Aucune question : on écoute, c’est tout. Marquez la page pour l’enseignant de la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-16",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-16",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 16",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 16",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 16 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:frequent-words-by-heart",
+     "type": "G3-436",
+     "spare": true,
+     "together": "La grande chasse : écrivez « Le petit chien blanc dort profondément. » Montrez un mot. Les élèves écrivent sa classe sur l’ardoise. Ensuite, on remplace chaque mot par un autre de la même classe : la phrase devient folle, mais elle tient debout."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:plural-nouns",
+     "type": "G3-057"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:context-clues",
+     "type": "G3-973"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-379",
+     "spare": true,
+     "together": "Le détective de la copie : chacun relit une ligne écrite pendant la séance et pose un petit point sous le mot dont il est le plus fier. Son voisin en choisit un aussi. On ferme les cahiers sur cette bonne nouvelle."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-17",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-17",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 17",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 17",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 17 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-275",
+     "spare": true,
+     "together": "Mots qui ne changent pas : dictez trois mots invariables, « jamais », « toujours », « beaucoup ». Les élèves comparent avec leur voisin avant que vous écriviez le modèle. Terminez par une phrase drôle qui contient les trois."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:proofread-own-text",
+     "type": "G3-668"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:central-message",
+     "type": "G3-978"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-373",
+     "spare": true,
+     "together": "La carte postale : la classe dicte trois phrases au futur pour raconter ce qu’elle fera à la prochaine récréation. Écrivez-les au tableau, relisez-les ensemble, puis effacez un mot sur trois. Qui peut encore tout dire ?"
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-18",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-18",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 18",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 18",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 18 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:spell-by-syllables",
+     "type": "G2-873",
+     "spare": true,
+     "together": "La grande chasse : écrivez « Le petit chien blanc dort profondément. » Montrez un mot. Les élèves écrivent sa classe sur l’ardoise. Ensuite, on remplace chaque mot par un autre de la même classe : la phrase devient folle, mais elle tient debout."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:third-group-verbs",
+     "type": "G3-054",
+     "pin": "allervenir",
+     "title": "Je conjugue : aller et venir au présent"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:liaisons",
+     "type": "G3-051"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-379",
+     "spare": true,
+     "together": "Une chose apprise, une question : chacun écrit sur l’ardoise un mot de la séance, puis une question qu’il se pose encore. Lisez-en cinq à voix haute. Notez les questions pour l’enseignant de la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-19",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-19",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 19",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 19",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 19 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-275",
+     "spare": true,
+     "together": "La machine à voyager : dites « Je joue aux billes. » Un élève tire le levier vers « autrefois », un autre vers « plus tard », et la classe transforme la phrase. Écrivez les trois phrases les unes sous les autres."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:transform-a-text",
+     "type": "G3-060"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:characters-actions",
+     "type": "G3-679"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-373",
+     "spare": true,
+     "together": "La carte postale : la classe dicte trois phrases au futur pour raconter ce qu’elle fera à la prochaine récréation. Écrivez-les au tableau, relisez-les ensemble, puis effacez un mot sur trois. Qui peut encore tout dire ?"
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-20",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-20",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 20",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 20",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 20 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:spell-by-syllables",
+     "type": "G2-873",
+     "spare": true,
+     "together": "Dans cent ans : chacun complète « Dans cent ans, les écoles… » avec un verbe au futur. On écoute dix idées, sans juger. Écrivez deux phrases au tableau et entourez la fin du verbe."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:accents-in-closed-syllables",
+     "type": "G3-059"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:liaisons",
+     "type": "G3-051"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-386",
+     "spare": true,
+     "together": "Le tour des sons : fermez les yeux et écoutez pendant une minute. Chacun choisit un bruit et le décrit sans le nommer : « un bruit sec, qui recommence ». La classe devine."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-21",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-21",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 21",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 21",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 21 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-285",
+     "spare": true,
+     "together": "Le mot en morceaux : écrivez « incassable » (in-, cass-, -able). La classe trouve le radical, le préfixe et le suffixe. Cherchez ensuite, à deux, le plus de mots possible avec le préfixe « im- » ou « in- ». On vérifie dans le dictionnaire les mots douteux."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:transform-a-text",
+     "type": "G3-060"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:characters-actions",
+     "type": "G3-679"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-278",
+     "spare": true,
+     "together": "Il était une phrase : dites « Dans la cour vide, une balançoire bougeait encore. » Chacun imagine la suite dans sa tête, sans parler. Trois élèves racontent la leur. Les autres gardent leur histoire pour plus tard."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-22",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-22",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 22",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 22",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 22 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:silent-letters",
+     "type": "G2-872",
+     "spare": true,
+     "together": "La machine à voyager : dites « Je joue aux billes. » Un élève tire le levier vers « autrefois », un autre vers « plus tard », et la classe transforme la phrase. Écrivez les trois phrases les unes sous les autres."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:derive-from-the-word-stem",
+     "type": "G3-446"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:liaisons",
+     "type": "G3-051"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-386",
+     "spare": true,
+     "together": "La carte postale : la classe dicte trois phrases au futur pour raconter ce qu’elle fera à la prochaine récréation. Écrivez-les au tableau, relisez-les ensemble, puis effacez un mot sur trois. Qui peut encore tout dire ?"
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-23",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-23",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 23",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 23",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 23 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-285",
+     "spare": true,
+     "together": "L’histoire en quatre voix : le premier groupe invente le début, le deuxième le problème, le troisième la solution, le dernier la fin. Chaque groupe a une minute pour se mettre d’accord. On raconte l’histoire entière, puis on lui donne un titre."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:time-words-in-stories",
+     "type": "G3-977"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:characters-actions",
+     "type": "G3-679"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-278",
+     "spare": true,
+     "together": "Il était une phrase : dites « Dans la cour vide, une balançoire bougeait encore. » Chacun imagine la suite dans sa tête, sans parler. Trois élèves racontent la leur. Les autres gardent leur histoire pour plus tard."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-24",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-24",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 24",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 24",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 24 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:silent-letters",
+     "type": "G2-872",
+     "spare": true,
+     "together": "Dit-il ! Écrivez au tableau, avec ses guillemets, la phrase où Omar dit : « Tu viens ? » Un élève relit la phrase en chuchotant, un autre en criant, un autre en bâillant. La classe trouve à chaque fois le verbe qui convient : murmurer, hurler, soupirer."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:endings-that-agree",
+     "type": "G3-452"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:who-is-it-chain",
+     "type": "G3-053"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:root-words-in-context",
+     "type": "G3-399",
+     "spare": true,
+     "together": "Les trois mots de la fin : à deux, on résume la séance en trois mots, pas un de plus. On les écrit sur l’ardoise. Lisez-les à voix haute et gardez les plus justes pour l’enseignant de la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-25",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-25",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 25",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 25",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 25 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:person-words",
+     "type": "G3-398",
+     "spare": true,
+     "together": "L’histoire en quatre voix : le premier groupe invente le début, le deuxième le problème, le troisième la solution, le dernier la fin. Chaque groupe a une minute pour se mettre d’accord. On raconte l’histoire entière, puis on lui donne un titre."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:frequent-words-by-heart",
+     "type": "G3-436"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:parts-of-speech",
+     "type": "G3-743"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:cursive-sentences",
+     "type": "G3-401",
+     "spare": true,
+     "together": "Il était une phrase : dites « Dans la cour vide, une balançoire bougeait encore. » Chacun imagine la suite dans sa tête, sans parler. Trois élèves racontent la leur. Les autres gardent leur histoire pour plus tard."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-26",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-26",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 26",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 26",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 26 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:root-words-in-context",
+     "type": "G3-399",
+     "spare": true,
+     "together": "Son ou sont ? Dites une phrase : « Les chats sont gris. » Les élèves lèvent une main s’ils peuvent dire « étaient », deux mains s’ils peuvent dire « mon ». Continuez avec « Son manteau est neuf », puis mélangez."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:words-that-sound-alike",
+     "type": "G3-771"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:who-is-it-chain",
+     "type": "G3-053"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348",
+     "spare": true,
+     "together": "Les trois mots de la fin : à deux, on résume la séance en trois mots, pas un de plus. On les écrit sur l’ardoise. Lisez-les à voix haute et gardez les plus justes pour l’enseignant de la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-27",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-27",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 27",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 27",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 27 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:person-words",
+     "type": "G3-398",
+     "spare": true,
+     "together": "Dit-il ! Écrivez au tableau, avec ses guillemets, la phrase où Omar dit : « Tu viens ? » Un élève relit la phrase en chuchotant, un autre en criant, un autre en bâillant. La classe trouve à chaque fois le verbe qui convient : murmurer, hurler, soupirer."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:plural-nouns",
+     "type": "G3-057"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:parts-of-speech",
+     "type": "G3-743"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:cursive-sentences",
+     "type": "G3-401",
+     "spare": true,
+     "together": "Le détective de la copie : chacun relit une ligne écrite pendant la séance et pose un petit point sous le mot dont il est le plus fier. Son voisin en choisit un aussi. On ferme les cahiers sur cette bonne nouvelle."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-28",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-28",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 28",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 28",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 28 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:root-words-in-context",
+     "type": "G3-399",
+     "spare": true,
+     "together": "Un sujet en une minute : à deux, on choisit un animal. Le premier parle pendant une minute, l’autre compte sur ses doigts les informations entendues. On échange les rôles. Deux élèves redisent ce que leur voisin leur a appris."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:maps-diagrams-photos",
+     "type": "G3-975"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:proofread-own-text",
+     "type": "G3-668"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348",
+     "spare": true,
+     "together": "Vrai, faux, je ne sais pas : dites trois phrases sur un sujet de la séance. Pouce levé, pouce baissé ou main à plat. Demandez à un élève de montrer dans quelle fiche on peut vérifier."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-29",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-29",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 29",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 29",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 29 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:suffixes-able-ment-ness-ful-less",
+     "type": "G3-516",
+     "spare": true,
+     "together": "Son ou sont ? Dites une phrase : « Les chats sont gris. » Les élèves lèvent une main s’ils peuvent dire « étaient », deux mains s’ils peuvent dire « mon ». Continuez avec « Son manteau est neuf », puis mélangez."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:take-notes-and-sort",
+     "type": "G3-974"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:third-group-verbs",
+     "type": "G3-054",
+     "pin": "voirprendre",
+     "title": "Je conjugue : voir et prendre au présent"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:cursive-sentences",
+     "type": "G3-401",
+     "spare": true,
+     "together": "Les trois mots de la fin : à deux, on résume la séance en trois mots, pas un de plus. On les écrit sur l’ardoise. Lisez-les à voix haute et gardez les plus justes pour l’enseignant de la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-30",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-30",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 30",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 30",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 30 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:prefix-stem-suffix",
+     "type": "G3-450",
+     "spare": true,
+     "together": "Un sujet en une minute : à deux, on choisit un animal. Le premier parle pendant une minute, l’autre compte sur ses doigts les informations entendues. On échange les rôles. Deux élèves redisent ce que leur voisin leur a appris."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:main-idea-key-details",
+     "type": "G3-672"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:words-that-sound-alike",
+     "type": "G3-771"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348",
+     "spare": true,
+     "together": "Vrai, faux, je ne sais pas : dites trois phrases sur un sujet de la séance. Pouce levé, pouce baissé ou main à plat. Demandez à un élève de montrer dans quelle fiche on peut vérifier."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-31",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 31",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 31",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 31 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:dictionary-glossary",
+     "type": "G3-772",
+     "spare": true,
+     "together": "Prendre la mouche, donner sa langue au chat : dessinez une expression au tableau, mot à mot. La classe la reconnaît et explique ce qu’elle veut vraiment dire. Un élève en dessine une autre. On cherche dans quelle situation on l’emploie."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:perfect-tense",
+     "type": "G3-656"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:who-is-it-chain",
+     "type": "G3-053"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:root-words-in-context",
+     "type": "G3-399",
+     "spare": true,
+     "together": "Respiration carrée : tracez un carré dans l’air avec le doigt. On inspire sur le premier côté, on attend sur le deuxième, on souffle sur le troisième, on attend sur le quatrième. Quatre carrés, puis on range."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-32",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-32",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 32",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 32",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 32 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:noun-suffixes-ung-heit-keit",
+     "type": "G3-653",
+     "spare": true,
+     "together": "Hier, j’ai, je suis : dites « prendre, aller, voir, venir ». La classe se lève si le verbe se conjugue avec être au passé composé. Chacun écrit ensuite une phrase vraie ou inventée sur la récréation d’hier."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:maps-diagrams-photos",
+     "type": "G3-975"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:third-group-verbs",
+     "type": "G3-054",
+     "pin": "pouvoirvouloir",
+     "title": "Je conjugue : pouvoir et vouloir au présent"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351",
+     "spare": true,
+     "together": "Le vers qui revient : choisissez ensemble une phrase courte, « Et le vent tourne encore. » Cinq élèves disent chacun une phrase ; entre deux phrases, la classe répond avec le vers choisi, de plus en plus doucement."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-33",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-33",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 33",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 33",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 33 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:dictionary-glossary",
+     "type": "G3-772",
+     "spare": true,
+     "together": "Livre ouvert : prenez un livre de poésies de la classe et lisez-en une deux fois. Les élèves notent sur l’ardoise un vers ou un mot qu’ils veulent garder. On les lit l’un après l’autre : cela fait un nouveau poème."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:take-notes-and-sort",
+     "type": "G3-974"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:suffixes-able-ment-ness-ful-less",
+     "type": "G3-516"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:word-fields",
+     "type": "G3-397",
+     "spare": true,
+     "together": "Vrai, faux, je ne sais pas : dites trois phrases sur un sujet de la séance. Pouce levé, pouce baissé ou main à plat. Demandez à un élève de montrer dans quelle fiche on peut vérifier."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-34",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-34",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 34",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 34",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 34 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724",
+     "spare": true,
+     "together": "Pour ou contre : posez une question simple, « Faut-il un arbre dans chaque cour ? » Ceux qui sont pour donnent une raison, ceux qui sont contre aussi. Chacun commence par redire l’idée de celui qui a parlé juste avant."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:main-idea-key-details",
+     "type": "G3-672"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:prefix-stem-suffix",
+     "type": "G3-450"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351",
+     "spare": true,
+     "together": "Le vers qui revient : choisissez ensemble une phrase courte, « Et le vent tourne encore. » Cinq élèves disent chacun une phrase ; entre deux phrases, la classe répond avec le vers choisi, de plus en plus doucement."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-35",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-35",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 35",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 35",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 35 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:dictionary-glossary",
+     "type": "G3-772",
+     "spare": true,
+     "together": "Livre ouvert : prenez un livre de poésies de la classe et lisez-en une deux fois. Les élèves notent sur l’ardoise un vers ou un mot qu’ils veulent garder. On les lit l’un après l’autre : cela fait un nouveau poème."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:third-group-verbs",
+     "type": "G3-054",
+     "pin": "imparfait",
+     "title": "Je conjugue : faire, dire, voir et prendre à l’imparfait"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:adverbs",
+     "type": "G3-056"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:word-fields",
+     "type": "G3-397",
+     "spare": true,
+     "together": "La lettre à la classe : la classe dicte deux phrases pour l’enseignant absent, l’une qui raconte, l’autre qui remercie. Écrivez la formule du début et celle de la fin. Un élève la signe au nom de tous."
+    }
+   ]
+  },
+  {
+   "id": "fr3-semaine-36",
+   "slug": "seance-de-remplacement-francais-ce2-semaine-36",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : semaine 36",
+   "metaTitle": "Séance de remplacement français CE2 : semaine 36",
+   "metaDescription": "Séance de remplacement en français pour le CE2, semaine 36 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724",
+     "spare": true,
+     "together": "Pour ou contre : posez une question simple, « Faut-il un arbre dans chaque cour ? » Ceux qui sont pour donnent une raison, ceux qui sont contre aussi. Chacun commence par redire l’idée de celui qui a parlé juste avant."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:noun-suffixes-ung-heit-keit",
+     "type": "G3-653"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:text-purposes",
+     "type": "G3-673"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351",
+     "spare": true,
+     "together": "Le vers qui revient : choisissez ensemble une phrase courte, « Et le vent tourne encore. » Cinq élèves disent chacun une phrase ; entre deux phrases, la classe répond avec le vers choisi, de plus en plus doucement."
     }
    ]
   }

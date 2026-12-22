@@ -122,6 +122,8 @@ const formsHash = (c) => crypto.createHash('sha1').update(JSON.stringify([c.form
 const fillS = (s, v) => String(s || '').replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : '{' + k + '}'));
 /** the class day on which each unit of a plan ends, and the plan's class days (a lesson its days, else 2; 3 more a unit) */
 function planDays(plan, units) {
+  // a planned school year names the week of its middle check (as year/draft.js): counted in weeks
+  if (plan.free) return { last: new Map(plan.units.map((r) => [r.id, r.to])), of: 2 * (plan.free.find((f) => f.what === 'middle').week - 1) };
   let day = 0; const last = new Map();
   for (const r of plan.units) { const u = units.find((x) => x.id === r.id); if (!u) continue; for (const l of u.lessons) day += l.days || 2; day += 3; last.set(r.id, day); }
   return { last, of: day };
@@ -134,6 +136,16 @@ function formItems(c, k) {
 }
 /** form A and form B of one check never ask one item (log lock / lock log with the same picture; rock read in both forms) */
 function itemFails(code, w, c, fail) { const a = formItems(c, 'A'); for (const [x, where] of formItems(c, 'B')) if (a.has(x)) fail(code, w + ': form B ' + where + ' asks the item of form A ' + a.get(x) + ' (' + (x.startsWith('pa:') ? 'the same picture and answer' : x.startsWith('se:') ? 'the same sentence' : x.startsWith('fr:') ? 'the same sentence frame' : 'the same item and answer') + ')'); }
+// (no 2026-12-22) a part of a type of the list turnPos stands in form B in a turned order, so that the right answers do not
+// stand where form A has them: its boxes are compared with those of form A in the order that faces box with box, if there is one
+const TURNED = {};
+const turned = (loc, type, ka, kb, ma, mb) => {
+  if (!TURNED[loc]) { const f = path.join(__dirname, 'lists', loc + '.json'); TURNED[loc] = new Set(fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).turnPos || [] : []); }
+  if (!TURNED[loc].has(type) || kb.length !== ka.length) return;
+  const fits = (n) => ka.every((k, j) => { const x = (j + n) % ka.length; return k === kb[x] && Math.abs(ma[j] - mb[x]) <= Math.max(2, Math.round(ma[j] * 0.2)); });
+  for (let n = 1; !fits(0) && n < ka.length; n++) if (fits(n)) { kb.push(...kb.splice(0, n)); mb.push(...mb.splice(0, n)); return; }
+};
+
 // ---- (fix round 2026-11-23) T19: the no-repeat rule between related checks ----
 const YEAR_ID = /^year-(k|\d)-([a-z]+)-(beginning|middle|end)$/;
 /** two checks of the year the rule keeps apart: one grade and subject; or the end of a grade and the beginning of the next */
@@ -208,7 +220,8 @@ function placementFails(loc, L, fail) {
         if (!su || su.status !== 'live' || !sl || (sl.id || sl.point) !== q.startAt.key || sl.title !== q.startAt.title || su.slug !== q.startAt.unitSlug || String(su.grade) !== q.startAt.grade || G.indexOf(q.startAt.grade) > G.indexOf(q.grade)) fail('T16', w + ' step ' + q.step + ': its own start-at is not lesson ' + q.startAt.lesson + ' "' + q.startAt.title + '" of the live unit ' + q.startAt.unit + ' (of its grade or below)'); }
       const A = c.forms.A, B = c.forms.B;
       if (!(q.tasks >= 1) || (A.cards[i] || []).length !== q.tasks || (B.cards[i] || []).length !== q.tasks || (A.tasks[i] || []).length !== q.tasks || (B.tasks[i] || []).length !== q.tasks) fail('T16', w + ' step ' + q.step + ': forms A and B do not have ' + q.tasks + ' task(s) each');
-      (A.kinds[i] || []).forEach((k, j) => { if (k !== (B.kinds[i] || [])[j]) fail('T16', w + ' step ' + q.step + ' box ' + (j + 1) + ': form B asks another kind of task than form A'); const ma = (A.sizes[i] || [])[j], mb = (B.sizes[i] || [])[j]; if (Math.abs(ma - mb) > Math.max(2, Math.round(ma * 0.2))) fail('T16', w + ' step ' + q.step + ' box ' + (j + 1) + ': sizes ' + ma + ' and ' + mb + ' are not the same level'); });
+      const kb = (B.kinds[i] || []).slice(), sb = (B.sizes[i] || []).slice(); turned(loc, q.type, A.kinds[i] || [], kb, A.sizes[i] || [], sb);
+      (A.kinds[i] || []).forEach((k, j) => { if (k !== kb[j]) fail('T16', w + ' step ' + q.step + ' box ' + (j + 1) + ': form B asks another kind of task than form A'); const ma = (A.sizes[i] || [])[j], mb = sb[j]; if (Math.abs(ma - mb) > Math.max(2, Math.round(ma * 0.2))) fail('T16', w + ' step ' + q.step + ' box ' + (j + 1) + ': sizes ' + ma + ' and ' + mb + ' are not the same level'); });
       // (G1 2026-12-14) a blueprint ruling lets a check of facts or early letters share boxes: looseOfYear with the checks of
       // the year, looseOfUnits with the unit checks too (its reason stands in placement/<loc>.json; forms A and B never share)
       const okYear = !!(bc.looseOfYear || bc.looseOfUnits), okUnit = !!bc.looseOfUnits;
@@ -275,9 +288,12 @@ function yearFails(loc, L, fail) {
       const u = L.units.find((x) => x.id === p.unit), l = u && u.lessons.find((x) => x.n === p.lesson);
       if (!u || (c.status === 'live' && u.status !== 'live')) fail('T11', w + ' part ' + p.part + ': ' + p.unit + ' is not a live unit');
       else if (!l || (l.id || l.point) !== p.key || l.title !== p.title || u.slug !== p.unitSlug) fail('T11', w + ' part ' + p.part + ': lesson ' + p.lesson + ' of ' + p.unit + ' is not "' + p.title + '" (rebuild the check)');
+      if (l && l.extra) fail('T11', w + ' part ' + p.part + ': lesson ' + p.lesson + ' of ' + p.unit + ' is an extra lesson of the year plan, which a class may not do');
+      for (const x of p.also || []) if (!u || !u.lessons.some((z) => z.n === x.lesson && z.title === x.title && !z.extra)) fail('T11', w + ' part ' + p.part + ': it also names lesson ' + x.lesson + ' "' + x.title + '", which ' + p.unit + ' does not teach every class');
       // T9: card by card the same kind at about the same size; no shared total in a part
       const ka = c.forms.A.kinds[i] || [], kb = c.forms.B.kinds[i] || [], ma = c.forms.A.sizes[i] || [], mb = c.forms.B.sizes[i] || [];
       if (ka.length !== p.tasks || kb.length !== p.tasks) fail('T11', w + ' part ' + p.part + ': the kinds of its tasks are not recorded');
+      turned(loc, p.type, ka, kb, ma, mb);
       ka.forEach((k, j) => { if (k !== kb[j]) fail('T11', w + ' part ' + p.part + ' box ' + (j + 1) + ': form B asks another kind of task than form A'); if (Math.abs(ma[j] - mb[j]) > Math.max(2, Math.round(ma[j] * 0.2))) fail('T11', w + ' part ' + p.part + ' box ' + (j + 1) + ': sizes ' + ma[j] + ' and ' + mb[j] + ' are not the same level'); });
       for (const m of [ma, mb]) { const pos = m.filter((x) => x > 0); if (new Set(pos).size !== pos.length) fail('T11', w + ' part ' + p.part + ': two boxes share a total'); }
     });
@@ -435,6 +451,10 @@ function run(d) {
         const ofPart = u.lessons.find((l) => l.n === p.lesson);
         if (ofPart && ofPart.title !== p.title) fail('T3', w + ' part ' + p.part + ': lesson ' + p.lesson + ' of the unit is "' + ofPart.title + '", the check says "' + p.title + '" (rebuild the check)');
         if (!(p.tasks >= 1)) fail('T1', w + ' part ' + p.part + ': no task');
+        // (nl-math-checks 2026-12-22) a part that asks of several lessons names each of them; no part asks what only an extra lesson
+        // of the plan teaches (a class may leave that lesson out)
+        for (const x of p.also || []) { const al = u.lessons.find((l) => l.n === x.lesson); if (!al || al.title !== x.title) fail('T3', w + ' part ' + p.part + ': it also names lesson ' + x.lesson + ' "' + x.title + '", which the unit does not have (rebuild the check)'); if (used.has(x.lesson)) fail('T3', w + ': lesson ' + x.lesson + ' has two parts'); used.add(x.lesson); }
+        for (const l of [ofPart, ...(p.also || []).map((x) => u.lessons.find((z) => z.n === x.lesson))]) if (l && l.extra) fail('T3', w + ' part ' + p.part + ': lesson ' + l.n + ' "' + l.title + '" is an extra lesson of the year plan, which a class may not do; a check does not ask it');
       }
       for (const n of c.notCovered) { if (used.has(n)) fail('T3', w + ': lesson ' + n + ' is in the check and in "not in the check"'); used.add(n); }
       if (used.size !== lessons.size || [...lessons].some((n) => !used.has(n))) fail('T3', w + ': parts and "not in the check" are not exactly the unit\'s lessons');
@@ -448,6 +468,7 @@ function run(d) {
       c.parts.forEach((p, i) => {
         const ka = (c.forms.A.kinds || [])[i] || [], kb = (c.forms.B.kinds || [])[i] || [], ma = (c.forms.A.sizes || [])[i] || [], mb = (c.forms.B.sizes || [])[i] || [];
         if (ka.length !== p.tasks || kb.length !== p.tasks) { fail('T9', w + ' part ' + p.part + ': the kinds of its tasks are not recorded'); return; }
+        turned(loc, p.type, ka, kb, ma, mb);
         ka.forEach((k, j) => { if (k !== kb[j]) fail('T9', w + ' part ' + p.part + ' box ' + (j + 1) + ': form B asks another kind of task than form A'); if (Math.abs(ma[j] - mb[j]) > Math.max(2, Math.round(ma[j] * 0.2))) fail('T9', w + ' part ' + p.part + ' box ' + (j + 1) + ': sizes ' + ma[j] + ' and ' + mb[j] + ' are not the same level'); });
         for (const m of [ma, mb]) { const pos = m.filter((x) => x > 0); if (new Set(pos).size !== pos.length) fail('T9', w + ' part ' + p.part + ': two boxes share a total'); }
       });
@@ -485,6 +506,9 @@ const POISONS = wordPoisons.concat([
   ['a part that names another lesson of the unit (the unit was reordered)', 'T3', (d) => { const p = d.en.checks[0].parts; const t = p[0].lesson; p[0].lesson = p[1].lesson; p[1].lesson = t; }],
   ['a part of a lesson the unit does not have', 'T3', (d) => { d.en.checks[0].parts[0].lesson = 99; }],
   ['a lesson left out of both lists', 'T3', (d) => { d.en.checks[0].notCovered = []; d.en.checks[0].parts.pop(); d.en.checks[0].forms.A.cards.pop(); d.en.checks[0].forms.B.cards.pop(); }],
+  ['a part of a lesson the plan of the year calls extra', 'T3', (d) => { const c = d.en.checks[0]; d.en.units.find((u) => u.id === c.unit).lessons.find((l) => l.n === c.parts[0].lesson).extra = true; }],
+  ['a part that also names a lesson by a title it does not have', 'T3', (d) => { const c = d.en.checks[0], l = d.en.units.find((u) => u.id === c.unit).lessons.find((x) => !c.parts.some((p) => p.lesson === x.n)) || { n: 99 }; c.notCovered = (c.notCovered || []).filter((x) => (x.lesson || x) !== l.n); c.parts[0].also = [{ lesson: l.n, title: 'no such title' }]; }],
+  ['a part of the year from a lesson the plan of the year calls extra', 'T11', (d) => { const p = yc(d, 'end').parts[0]; d.en.units.find((u) => u.id === p.unit).lessons.find((l) => l.n === p.lesson).extra = true; }],
   ['a check of a unit that does not exist', 'T3', (d) => { d.en.checks[0].unit = 'no-such-unit'; }],
   ['the word mastery', 'T6', (d) => { d.en.ui.sectionLead += ' It shows mastery.'; }],
   ['a claim to be standardized', 'T6', (d) => { d.en.ui.tpHow1 += ' The check is standardized.'; }],

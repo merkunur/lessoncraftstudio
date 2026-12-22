@@ -5874,10 +5874,28 @@
     {
      "id": "F.CE2.21",
      "rel": "prepares"
+    },
+    {
+     "id": "F.CE2.28",
+     "rel": "teaches"
     }
    ],
-   "why": "finds and sets the quotation marks and lets the characters speak",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE2.28 teaches : G3-664: replaces « dit » by cria, murmura, demanda… as the scene asks, then uses them in an own dialogue. finds and sets the quotation marks and lets the characters speak",
+   "review": "fr-units-3, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE2.48",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE2.21",
+      "rel": "prepares"
+     }
+    ],
+    "why": "finds and sets the quotation marks and lets the characters speak",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "3:time-words-in-stories": {
    "rows": [
@@ -6003,10 +6021,14 @@
     {
      "id": "F.CE1.39",
      "rel": "teaches"
+    },
+    {
+     "id": "F.CE2.27",
+     "rel": "teaches"
     }
    ],
-   "why": "F.CE1.39 teaches : G3-970: learns expressions and uses them in a sentence. tells what a saying says word for word and what it means",
-   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "why": "F.CE2.27 teaches : G3-576: draws and explains expressions for the collection of the class, added to until June. F.CE1.39 teaches : G3-970: learns expressions and uses them in a sentence. tells what a saying says word for word and what it means",
+   "review": "fr-units-3, read against the goal texts and the pages 2026-12-22",
    "was": {
     "rows": [
      {
@@ -6020,10 +6042,14 @@
      {
       "id": "F.CE2.29",
       "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.39",
+      "rel": "teaches"
      }
     ],
-    "why": "tells what a saying says word for word and what it means",
-    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+    "why": "F.CE1.39 teaches : G3-970: learns expressions and uses them in a sentence. tells what a saying says word for word and what it means",
+    "review": "fr-units-2, read against the goal texts and the pages 2026-12-22"
    }
   },
   "3:two-books-one-author": {
@@ -7971,11 +7997,25 @@
     },
     {
      "id": "F.CE2.24",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "judges a talk by a checklist and gives praise and one piece of advice",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE2.24 teaches : G3-682: gives a three-minute talk to six pupils with a beginning that surprises, hears one piece of advice and begins again. judges a talk by a checklist and gives praise and one piece of advice",
+   "review": "fr-units-3, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.36",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE2.24",
+      "rel": "prepares"
+     }
+    ],
+    "why": "judges a talk by a checklist and gives praise and one piece of advice",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "3:interview": {
    "rows": [
@@ -8104,11 +8144,21 @@
    "rows": [
     {
      "id": "F.CE2.21",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "goes over a draft with a classmate and decides what to change",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE2.21 teaches : G3-700, G3-701: rereads with a list, listens to a reader and changes his own text. goes over a draft with a classmate and decides what to change",
+   "review": "fr-units-3, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE2.21",
+      "rel": "prepares"
+     }
+    ],
+    "why": "goes over a draft with a classmate and decides what to change",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "3:final-copy": {
    "rows": [
@@ -8118,11 +8168,25 @@
     },
     {
      "id": "F.CE2.21",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "copies a finished text with title, margin and paragraphs",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE2.21 teaches : G3-702: the last step of the child’s own story, written in the lessons before. copies a finished text with title, margin and paragraphs",
+   "review": "fr-units-3, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE2.20",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE2.21",
+      "rel": "prepares"
+     }
+    ],
+    "why": "copies a finished text with title, margin and paragraphs",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "3:write-a-report": {
    "rows": [
@@ -8900,15 +8964,29 @@
    "rows": [
     {
      "id": "F.CE2.15",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F.CE2.16",
      "rel": "prepares"
     }
    ],
-   "why": "reads one novel over several weeks and keeps a reading log",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE2.15 teaches : G3-982: reads a novel to the end in daily reading time; the class keeps the list of the five to ten whole works of the year. reads one novel over several weeks and keeps a reading log",
+   "review": "fr-units-3, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE2.15",
+      "rel": "prepares"
+     },
+     {
+      "id": "F.CE2.16",
+      "rel": "prepares"
+     }
+    ],
+    "why": "reads one novel over several weeks and keeps a reading log",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "3:future-tense": {
    "none": "not yet read against this curriculum",
@@ -8928,11 +9006,25 @@
     },
     {
      "id": "F.CE2.28",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "describes a place with what one sees, hears and smells there",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE2.28 teaches : G3-745: replaces « il y a » by se dresse, coule, brille… in his own description. describes a place with what one sees, hears and smells there",
+   "review": "fr-units-3, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE2.21",
+      "rel": "prepares"
+     },
+     {
+      "id": "F.CE2.28",
+      "rel": "prepares"
+     }
+    ],
+    "why": "describes a place with what one sees, hears and smells there",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "3:write-story-from-plan": {
    "none": "not yet read against this curriculum",
@@ -11782,10 +11874,28 @@
     {
      "id": "F.CE2.41",
      "rel": "prepares"
+    },
+    {
+     "id": "F.CE2.32",
+     "rel": "teaches"
     }
    ],
-   "why": "keeps a word book of one's own and practises from it",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE2.32 teaches : G3-444: adds to every card the family, the opposite and two words that often go with it. keeps a word book of one's own and practises from it",
+   "review": "fr-units-3, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE2.35",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE2.41",
+      "rel": "prepares"
+     }
+    ],
+    "why": "keeps a word book of one's own and practises from it",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "3:check-my-handwriting": {
    "rows": [
@@ -12880,10 +12990,24 @@
     {
      "id": "F.CE2.5",
      "rel": "teaches"
+    },
+    {
+     "id": "F.CE2.2",
+     "rel": "teaches"
     }
    ],
-   "why": "measures the words read in a minute and compares with last week",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE2.2 teaches : G3-267: the first reading is a text the child has never seen; the second and third are the practice. measures the words read in a minute and compares with last week",
+   "review": "fr-units-3, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE2.5",
+      "rel": "teaches"
+     }
+    ],
+    "why": "measures the words read in a minute and compares with last week",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "K:songs-from-around-the-world": {
    "none": "not yet read against this curriculum",
@@ -14285,15 +14409,37 @@
     },
     {
      "id": "F.CE2.34",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F.CE2.39",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child chooses between informal, everyday and formal words for the person it speaks or writes to.",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "why": "F.CE2.34 teaches : G3-063: names the level, writes the familiar sentence again for another listener. F.CE2.39 teaches : G3-063: says the same thing to a friend and to the head teacher, plays short scenes in the right level. The child chooses between informal, everyday and formal words for the person it speaks or writes to.",
+   "review": "fr-units-3, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.44",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.38",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE2.34",
+      "rel": "prepares"
+     },
+     {
+      "id": "F.CE2.39",
+      "rel": "prepares"
+     }
+    ],
+    "why": "The child chooses between informal, everyday and formal words for the person it speaks or writes to.",
+    "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   }
   },
   "3:liaisons": {
    "rows": [
@@ -14334,10 +14480,24 @@
     {
      "id": "F.CE2.51",
      "rel": "teaches"
+    },
+    {
+     "id": "F.CE2.52",
+     "rel": "prepares"
     }
    ],
-   "why": "The child conjugates the frequent irregular French verbs (faire, dire, aller, venir, voir, prendre, pouvoir, vouloir) in four tenses.",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "why": "F.CE2.52 prepares : G3-054: finds the infinitive; stem and ending are named in the table, not separated by the child. The child conjugates the frequent irregular French verbs (faire, dire, aller, venir, voir, prendre, pouvoir, vouloir) in four tenses.",
+   "review": "fr-units-3, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE2.51",
+      "rel": "teaches"
+     }
+    ],
+    "why": "The child conjugates the frequent irregular French verbs (faire, dire, aller, venir, voir, prendre, pouvoir, vouloir) in four tenses.",
+    "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   }
   },
   "3:adverbs": {
    "rows": [
@@ -14908,6 +15068,858 @@
   "2:plural-en-or-s": {
    "none": "a point of Dutch spelling: the Dutch plural with -en or -s",
    "review": "nl-2, 2026-12-22"
+  },
+  "K:moves-on-a-track": {
+   "rows": [
+    {
+     "id": "MM.M5.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M5.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M5.19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child moves a pawn forward and back on a numbered track to 10 and finds the landing square, the move or the starting square.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:find-the-change": {
+   "rows": [
+    {
+     "id": "MM.M5.18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares a set before and after and finds how many were added or taken away.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:two-more-two-fewer": {
+   "rows": [
+    {
+     "id": "MM.M5.20",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M5.21",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws a set that has one, two or three more or fewer than another and finds the whole of small equal groups.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:draw-with-a-ruler": {
+   "rows": [
+    {
+     "id": "MM.M5.27",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.58",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child lays the ruler, holds it and draws straight lines from point to point. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:compare-with-a-strip": {
+   "rows": [
+    {
+     "id": "MM.M5.28",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M5.30",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares lengths that cannot be laid side by side with a paper strip and makes a strip as long as a given thing.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:two-step-word-problems": {
+   "rows": [
+    {
+     "id": "M.CP.30",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a story in which two things happen, writes two calculations with numbers to 30 and answers.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:metre-and-centimetre": {
+   "rows": [
+    {
+     "id": "M.CP.32",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.36",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.37",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.38",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses metres or centimetres for real things, picks the possible length and knows that 1 m is 100 cm.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:compare-weights": {
+   "rows": [
+    {
+     "id": "M.CP.39",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.40",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a balance, says heavier, lighter or the same mass and puts three things in order.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:solids-and-their-faces": {
+   "rows": [
+    {
+     "id": "M.CP.49",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.50",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.51",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names cube, cuboid, sphere, cylinder and cone, finds them in real things and counts and names the faces of cube and cuboid.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:build-cube-and-cuboid": {
+   "rows": [
+    {
+     "id": "M.CP.52",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses the faces for a cube and a cuboid, folds a first net and builds a cube from straws and clay balls.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:build-from-a-model": {
+   "rows": [
+    {
+     "id": "M.CP.63",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child builds with cubes what the picture shows, counts the hidden cubes too and names the solids of a tower from top to bottom.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:ruler-and-alignment": {
+   "rows": [
+    {
+     "id": "M.CP.56",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.57",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.58",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child checks with the ruler whether three points lie on one line, draws the line through two points and places a third.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:plan-of-the-classroom": {
+   "rows": [
+    {
+     "id": "M.CP.61",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.62",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.65",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a plan of the classroom seen from above, says who sits in front, behind, left and right, and draws a plan of its own class. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:code-a-path": {
+   "rows": [
+    {
+     "id": "M.CP.66",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child follows a program of steps and quarter turns on a grid, finds the right program for a path and writes one.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:equal-group-stories": {
+   "rows": [
+    {
+     "id": "M.CP.31",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws or adds equal groups to 30 and finds the whole or the number of groups, without the times sign.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:column-addition-with-a-carry": {
+   "rows": [
+    {
+     "id": "M.CP.16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child adds two-digit numbers in columns, makes a ten from the ones and writes it above the tens.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:ordinal-numbers-to-100": {
+   "rows": [
+    {
+     "id": "M.CE1.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads and writes ordinal numbers to 100th, says how many are in front of the 48th and finds a sign further on in a sequence.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:fractions-same-denominator": {
+   "rows": [
+    {
+     "id": "M.CE1.18",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.21",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names numerator and denominator, writes the coloured fraction of a bar and adds and subtracts fractions with the same denominator.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:multiply-by-10": {
+   "rows": [
+    {
+     "id": "M.CE1.30",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child multiplies one-digit and two-digit numbers by 10 in a place value table and by heart and solves stories with packs of ten.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:add-9-19-29": {
+   "rows": [
+    {
+     "id": "M.CE1.31",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.32",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child adds 9, 19 or 29 to numbers to 1000 by adding 10, 20 or 30 and taking 1 away, and subtracts 9 the same way.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:split-to-multiply": {
+   "rows": [
+    {
+     "id": "M.CE1.35",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child cuts a number from 11 to 19 into 10 and the rest, multiplies both parts and adds the two products.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:price-with-a-comma": {
+   "rows": [
+    {
+     "id": "M.CE1.58",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads and writes prices with a decimal comma, matches them with coins and notes and puts them in order.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:geometry-words": {
+   "rows": [
+    {
+     "id": "M.CE1.69",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.71",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.75",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child uses point, segment, midpoint, vertex, side and right angle, reads the marks on a figure and says the properties of square and rectangle.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:draw-with-instruments": {
+   "rows": [
+    {
+     "id": "M.CE1.72",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.74",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws a square, a rectangle, a right triangle and a circle of given size with ruler, set square and compass.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:program-a-path": {
+   "rows": [
+    {
+     "id": "M.CE1.80",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child follows, chooses and writes a program with several quarter turns on a grid.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:addition-tables-both-ways": {
+   "rows": [
+    {
+     "id": "M.CE1.26",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child knows the addition facts to 20 by heart in both directions: 8 + 6 = 14, and 14 is 8 + 6.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:compare-order-to-10000": {
+   "rows": [
+    {
+     "id": "M.CE2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares numbers to 10 000 with < and >, puts them in order and finds the thousands or the numbers on both sides.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:choose-length-unit": {
+   "rows": [
+    {
+     "id": "M.CE2.37",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.40",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.41",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses between mm, cm, dm, m and km, picks the possible length and corrects impossible measures.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:gram-kilogram-tonne": {
+   "rows": [
+    {
+     "id": "M.CE2.45",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.46",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.47",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.48",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses g, kg or t, writes a mass with one or two units (5350 kg = 5 t 350 kg) and compares and orders masses.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:litre-decilitre-centilitre": {
+   "rows": [
+    {
+     "id": "M.CE2.51",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.52",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.53",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a scale in dl and cl, chooses the possible capacity, writes it with one or two units and compares capacities.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:add-subtract-prices": {
+   "rows": [
+    {
+     "id": "M.CE2.54",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.55",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.56",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child adds and subtracts prices with a decimal comma in columns, totals a shopping list and gives change.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:construction-program": {
+   "rows": [
+    {
+     "id": "M.CE2.67",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.70",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.71",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the steps of a construction with radius, diameter, diagonal and midpoint, draws it with ruler, set square and compass and writes the steps for a figure.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:two-way-table": {
+   "rows": [
+    {
+     "id": "M.CE2.76",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a two-way table, finds missing numbers and totals and fills a table from a text.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:sound-groups-in-longer-words": {
+   "none": "a point of Dutch spelling: one or two letters at the end of a sound group (tomaten, kapotte)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:f-to-v-s-to-z": {
+   "none": "a point of Dutch spelling: f becomes v and s becomes z in the longer form (brief, brieven)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:sentence-dictation": {
+   "rows": [
+    {
+     "id": "F.CE2.19",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CE2.41",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child listens to a sentence, repeats it, writes it whole and checks its own spelling, capital and full stop.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:verb-stem": {
+   "none": "a point of Dutch spelling: the stem of the verb and how it is written (lopen, ik loop)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:stem-plus-t": {
+   "none": "a point of Dutch spelling: the verb in the present tense is written as stem plus t (hij loopt)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:no-t-before-jij": {
+   "none": "a point of Dutch spelling: the verb loses its t when jij follows (loop jij)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:stem-on-d": {
+   "none": "a point of Dutch spelling: a stem on d plus t is written dt (hij wordt)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:past-tense-te-de": {
+   "none": "a point of Dutch spelling: the past tense of regular verbs is written with te or de",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:diminutives-etje-pje-kje": {
+   "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:elen-enen-eren": {
+   "none": "a point of Dutch spelling: words on elen, enen and eren with one consonant after the weak e",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:finite-verb": {
+   "none": "a point of Dutch grammar: the finite verb is found by making a Dutch question of the sentence",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:adjective-with-or-without-e": {
+   "none": "a point of Dutch grammar: the adjective takes an e or not, by de and het (een groot huis, een grote tuin)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:old-and-new-words": {
+   "none": "about words of the Dutch language that went out of use or are new; no other language is met",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:i-that-sounds-like-ie": {
+   "none": "a point of Dutch spelling: an i that sounds like ie at the end of a sound group (liter)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:c-as-s-or-k": {
+   "none": "a point of Dutch spelling: a c that sounds like s or k (cent, cola)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:words-on-tie": {
+   "none": "a point of Dutch spelling: words on tie that sound like sie or tsie (vakantie, politie)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:apostrophe-s": {
+   "none": "a point of Dutch spelling: the plural with 's after a long vowel (foto's)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:hv-words": {
+   "none": "a point of Norwegian spelling: the silent h before v (hva, hvem, hval)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:silent-t-and-g": {
+   "none": "a point of Norwegian spelling: the silent t in huset and det and the silent g in words on ig",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:ei-sound-eg-egn": {
+   "none": "a point of Norwegian spelling: the ei sound written ei, eg or egn",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:short-o-for-aa": {
+   "none": "a point of Norwegian spelling: the short å sound written with o",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:sentence-dictation": {
+   "rows": [
+    {
+     "id": "F.CE1.21",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.49",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CE2.19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears a sentence, writes it whole, corrects it with the key and picks words to practise. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:dialects-ikke": {
+   "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:read-nynorsk-text": {
+   "none": "a text in nynorsk, the second written form of Norwegian; no other language is met",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:words-do-something": {
+   "none": "its goal stands in the moral and civic education programme of this registry, which is mapped in a file of its own; the French programme for CE1 does not ask how words work on another person",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "M.CP.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "M.CP.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds on a number line to 20 which number stands close to a given number and which far away, and counts the steps between them. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "MM.M5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears and sees that somebody counts wrong (a number left out, two numbers swapped, one thing counted twice), finds the mistake and puts it right. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "MM.M5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child checks what somebody says about two groups (more, fewer, the same) by pairing or counting, also when the longer row has fewer. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:zero": {
+   "rows": [
+    {
+     "id": "MM.M5.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes 0 for a set with nothing in it and for what is left when all are gone, and meets 0 at the end of a countdown.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "MM.M5.22",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.31",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child shares up to ten things among two or three children, sees when a share is not fair and says what is left over. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:grows-along": {
+   "none": "no goal of the last kindergarten year or of the first classes is about two sizes that grow together; proportion comes later",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "MM.M5.21",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.31",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a picture recipe for one and finds how much is needed when it is made two or three times. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:compare-area": {
+   "none": "the programmes from kindergarten to CE2 compare lengths, masses and capacities; area comes after CE2",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "M.CE2.51",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says whether the amount of water stays the same when it is poured into a taller or wider glass and measures with cups. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "MM.M5.32",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.24",
+     "rel": "extends"
+    },
+    {
+     "id": "M.CP.40",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a balance (heavier, lighter, the same), sees that big is not always heavy and weighs a thing with blocks. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "M.CP.46",
+     "rel": "prepares"
+    },
+    {
+     "id": "HG.CP.H2.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what shows the time and reads full hours from a clock with hands and from a digital alarm clock. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds today, a day and a date on a week and a month calendar and counts how many sleeps are left. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says which of two things takes longer and measures time with claps in a steady beat and with a sand timer. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "M.CP.44",
+     "rel": "prepares"
+    },
+    {
+     "id": "M.CP.45",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child pays a price of whole units exactly with coins and notes and says whether there is enough money and how much is missing. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "M.CP.60",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares two cupboards and says what stands in the wrong place with above, below, next to and between. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "MM.M5.26",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.63",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child builds a construction of blocks from a card, step by step, and says which blocks are needed. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "M.CE2.72",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says before unfolding which shape comes out when a paper square is folded, or folded and cut, and tries it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a day plan and a simple week table: what comes first, what comes next and on which day. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:draw-a-story-picture": {
+   "none": "the programme for arts plastiques is not part of this registry, and the French programme for CE1 does not ask for a picture drawn to a tale",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:art-materials-what-for": {
+   "none": "the programme for arts plastiques is not part of this registry, and no goal of its other subjects asks for knowing drawing and painting materials",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:collage-from-old-pictures": {
+   "none": "the programme for arts plastiques is not part of this registry, and no goal of its other subjects asks for a collage",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:photo-assignment": {
+   "none": "the programme for arts plastiques is not part of this registry, and no goal of its other subjects asks for taking photographs on purpose",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:pictures-then-and-now": {
+   "rows": [
+    {
+     "id": "HG.CE1.H3.2",
+     "rel": "extends"
+    },
+    {
+     "id": "HG.CE2.H1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares old and new pictures, tells what it sees from what it believes, asks a question about the old picture and tells a work of art from a documentary picture. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:may-i-use-the-picture": {
+   "none": "the programme for arts plastiques is not part of this registry, and no goal of its other subjects asks for rights to pictures or naming a source",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:pictures-and-norms": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-4, 2026-12-22"
   }
  }
 }

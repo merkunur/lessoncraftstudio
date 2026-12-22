@@ -124,7 +124,9 @@ function html(c) {
   if (W && W.observe && String(c.grade) === 'K' && ui.tpObsLead_K) W.ui = Object.assign({ tpHow3Observe: ui.tpHow3Observe, tpObsLead: ui.tpObsLead, tpObsPart: ui.tpObsPart, obsScoreTitle: ui.obsScoreTitle }, ui.tpObsGridKey ? { tpObsGridKey: ui.tpObsGridKey } : {}, R.ui);   // (förskoleklass texts, `_K`)
   if (W && W.observe && R.ui && !W.ui) W.ui = R.ui;   // (F-5 review) the part's own heads, from its rubric
   const total = c.sections.reduce((k, s) => k + s.cards, 0) + (W ? W.max : 0);
-  const score = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td><b>' + esc(fill(ui.lessonRef, { n: s.lesson })) + '</b> ' + esc(s.lessonTitle) + '</td><td>' + esc(/\{[A-Za-z_]+\}/.test(s.typeTitle) ? ((lessonOf(s.lesson).paper || []).find((x) => x.type === s.type) || {}).title || s.lessonTitle : s.typeTitle) + '</td><td class="n">' + s.cards + '</td></tr>').join('')
+  // (nl-math-checks 2026-12-22) a part that asks of several lessons names each of them
+  const alsoOf = (s) => (s.also || []).map((x) => '<br><b>' + esc(fill(ui.lessonRef, { n: x.lesson })) + '</b> ' + esc(x.title)).join('');
+  const score = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td><b>' + esc(fill(ui.lessonRef, { n: s.lesson })) + '</b> ' + esc(s.lessonTitle) + alsoOf(s) + '</td><td>' + esc(/\{[A-Za-z_]+\}/.test(s.typeTitle) ? ((lessonOf(s.lesson).paper || []).find((x) => x.type === s.type) || {}).title || s.lessonTitle : s.typeTitle) + '</td><td class="n">' + s.cards + '</td></tr>').join('')
     + (W ? writingRows(W) : '') + '<tr class="sum"><td></td><td><b>' + esc(ui.tpTotal) + '</b></td><td></td><td class="n">' + total + '</td></tr>';
   // the class record: one pair of narrow columns (A, B) per part, then the totals
   const head = '<tr><th class="name" rowspan="2">' + esc(ui.tpColName) + '</th>' + c.sections.map((s) => '<th colspan="2">' + s.part + '<small> /' + s.cards + '</small></th>').join('') + (W ? W.points.map((p, i) => '<th colspan="2" class="w">' + esc(pointRef(i)) + '<small> /' + p.max + '</small></th>').join('') : '') + '<th colspan="2">' + esc(ui.tpTotal) + '<small> /' + total + '</small></th></tr>'
@@ -138,7 +140,7 @@ function html(c) {
     if (all.length > 1) p = Object.assign({}, p, { title: all.map((x) => x.title).join(ui.tpTitleJoin), easy: all.every((x) => x.easy) ? p.easy : null, hard: all.every((x) => x.hard) ? p.hard : null });
     const still = p ? fill(p.easy ? ui.tpStillEasier : ui.tpStill, { n: s.lesson, title: p.title }) : ui.tpNone;
     const easy = p && p.hard ? fill(ui.tpEasyHarder, { title: p.title }) : ui.tpEasyOn;
-    return '<tr><td class="p">' + s.part + '</td><td><b>' + esc(fill(ui.lessonRef, { n: s.lesson })) + '</b> ' + esc(s.lessonTitle) + '</td><td>' + esc(still) + '</td><td>' + esc(easy) + '</td><td>' + esc(l.screen && l.screen.title ? l.screen.title : ui.tpNone) + '</td></tr>';
+    return '<tr><td class="p">' + s.part + '</td><td><b>' + esc(fill(ui.lessonRef, { n: s.lesson })) + '</b> ' + esc(s.lessonTitle) + alsoOf(s) + '</td><td>' + esc(still) + '</td><td>' + esc(easy) + '</td><td>' + esc(l.screen && l.screen.title ? l.screen.title : ui.tpNone) + '</td></tr>';
   }).join('');
   const left = c.notCovered.length ? '<p class="left">' + esc(fill(ui['tpNotCovered_' + c.unit] || ui.tpNotCovered, { lessons: c.notCovered.map((n) => fill(ui.lessonRef, { n })).join(', ') })) + '</p>' : '';
   return '<!doctype html><html lang="' + loc + '"><head><meta charset="utf-8"><title>' + esc(fill(ui.tpTitle, { unit: c.title })) + '</title>'

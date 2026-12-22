@@ -5,7 +5,7 @@
   {
    "unit": "frk-lit-rentree-ecouter-parler",
    "slug": "se-presenter-ecouter-parler-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -196,7 +196,7 @@
   {
    "unit": "frk-lit-syllabes",
    "slug": "jouer-avec-les-syllabes-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -395,7 +395,7 @@
   {
    "unit": "frk-lit-mots-categories",
    "slug": "vocabulaire-categories-et-contraires-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -541,7 +541,7 @@
   {
    "unit": "frk-lit-ecouter-des-histoires",
    "slug": "ecouter-et-comprendre-une-histoire-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -688,7 +688,7 @@
   {
    "unit": "frk-lit-comptines-rimes",
    "slug": "comptines-et-rimes-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -842,7 +842,7 @@
   {
    "unit": "frk-lit-alphabet-trois-ecritures",
    "slug": "alphabet-et-trois-ecritures-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1034,7 +1034,7 @@
   {
    "unit": "frk-lit-dire-raconter",
    "slug": "dire-decrire-raconter-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1226,7 +1226,7 @@
   {
    "unit": "frk-lit-entendre-les-sons",
    "slug": "entendre-les-sons-des-mots-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1419,7 +1419,7 @@
   {
    "unit": "frk-lit-contes-et-personnages",
    "slug": "contes-et-personnages-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1611,7 +1611,7 @@
   {
    "unit": "frk-lit-a-quoi-servent-les-ecrits",
    "slug": "a-quoi-servent-les-ecrits-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1794,7 +1794,7 @@
   {
    "unit": "frk-lit-premiers-ecrits",
    "slug": "dictee-a-l-adulte-et-premiers-ecrits-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -1941,7 +1941,7 @@
   {
    "unit": "frk-denombrer-jusqu-a-10",
    "slug": "denombrer-jusqu-a-10-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2127,7 +2127,7 @@
   {
    "unit": "frk-formes-planes",
    "slug": "formes-planes-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2295,7 +2295,7 @@
   {
    "unit": "frk-comparer-des-quantites",
    "slug": "comparer-des-quantites-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2488,7 +2488,7 @@
   {
    "unit": "frk-longueurs-et-masses",
    "slug": "comparer-des-longueurs-et-des-masses-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2687,7 +2687,7 @@
   {
    "unit": "frk-composer-decomposer",
    "slug": "composer-et-decomposer-les-nombres-jusqu-a-10-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2866,7 +2866,7 @@
   {
    "unit": "frk-motifs",
    "slug": "motifs-et-suites-organisees-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3048,7 +3048,7 @@
   {
    "unit": "frk-suite-des-nombres",
    "slug": "la-suite-des-nombres-et-le-rang-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3228,7 +3228,7 @@
   {
    "unit": "frk-problemes",
    "slug": "problemes-ajouter-retirer-partager-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3394,7 +3394,7 @@
   {
    "unit": "frk-trier-representer",
    "slug": "trier-compter-et-representer-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3568,7 +3568,7 @@
   {
    "unit": "frk-solides-assemblages",
    "slug": "solides-et-assemblages-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3719,7 +3719,7 @@
   {
    "unit": "fr1-lit-bienvenue-au-cp",
    "slug": "bienvenue-au-cp-ecouter-parler-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3909,7 +3909,7 @@
   {
    "unit": "fr1-lit-premiers-sons",
    "slug": "premiers-sons-et-syllabes-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4113,7 +4113,7 @@
   {
    "unit": "fr1-lit-sons-n-p-t-d-b-on-an",
    "slug": "sons-n-p-t-d-b-on-an-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4307,7 +4307,7 @@
   {
    "unit": "fr1-lit-cursive-et-copie",
    "slug": "ecriture-cursive-et-copie-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4483,7 +4483,7 @@
   {
    "unit": "fr1-lit-sons-c-g-e-oi-eu-z",
    "slug": "sons-c-qu-g-oi-eu-z-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4678,7 +4678,7 @@
   {
    "unit": "fr1-lit-sons-in-au-en-ai-c-g-doux",
    "slug": "sons-in-ain-au-eau-en-ai-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -4875,7 +4875,7 @@
   {
    "unit": "fr1-lit-nom-determinant-accords",
    "slug": "nom-determinant-genre-et-nombre-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -5051,7 +5051,7 @@
   {
    "unit": "fr1-lit-sons-er-gn-ill-ail-ien",
    "slug": "sons-er-gn-ill-ail-ien-ph-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -5256,7 +5256,7 @@
   {
    "unit": "fr1-lit-comprendre-des-histoires",
    "slug": "comprendre-une-histoire-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -5448,7 +5448,7 @@
   {
    "unit": "fr1-lit-vocabulaire",
    "slug": "vocabulaire-cp-familles-contraires-synonymes-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -5633,7 +5633,7 @@
   {
    "unit": "fr1-lit-lire-des-phrases",
    "slug": "lire-et-construire-des-phrases-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -5827,7 +5827,7 @@
   {
    "unit": "fr1-lit-verbe-et-phrase",
    "slug": "verbe-et-phrase-etre-et-avoir-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6017,7 +6017,7 @@
   {
    "unit": "fr1-lit-ecrire-ses-textes",
    "slug": "production-d-ecrit-cp-premiers-textes-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6195,7 +6195,7 @@
   {
    "unit": "fr1-lit-livres-poesie-parole",
    "slug": "livres-poesies-et-prise-de-parole-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6372,7 +6372,7 @@
   {
    "unit": "fr2-lit-reviser-les-sons",
    "slug": "un-son-plusieurs-ecritures-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6581,7 +6581,7 @@
   {
    "unit": "fr2-lit-phrase-et-ponctuation",
    "slug": "phrase-ponctuation-types-de-phrases-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6780,7 +6780,7 @@
   {
    "unit": "fr2-lit-lire-et-comprendre-des-recits",
    "slug": "lire-et-comprendre-un-recit-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6972,7 +6972,7 @@
   {
    "unit": "fr2-lit-classes-de-mots",
    "slug": "classes-de-mots-nom-verbe-determinant-adjectif-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -7172,7 +7172,7 @@
   {
    "unit": "fr2-lit-cursive-et-copie",
    "slug": "majuscules-cursives-et-copie-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -7355,7 +7355,7 @@
   {
    "unit": "fr2-lit-verbe-au-present",
    "slug": "present-etre-avoir-verbes-en-er-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -7555,7 +7555,7 @@
   {
    "unit": "fr2-lit-accords-groupe-nominal",
    "slug": "accords-dans-le-groupe-nominal-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -7763,7 +7763,7 @@
   {
    "unit": "fr2-lit-ecrire-a-partir-d-images",
    "slug": "production-d-ecrit-a-partir-d-images-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -7940,7 +7940,7 @@
   {
    "unit": "fr2-lit-contes-fables-poesie",
    "slug": "contes-fables-poesies-lecture-a-voix-haute-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -8159,7 +8159,7 @@
   {
    "unit": "fr2-lit-familles-prefixes-suffixes",
    "slug": "familles-de-mots-prefixes-suffixes-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -8358,7 +8358,7 @@
   {
    "unit": "fr2-lit-futur-et-imparfait",
    "slug": "imparfait-et-futur-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -8558,7 +8558,7 @@
   {
    "unit": "fr2-lit-lire-un-documentaire",
    "slug": "lire-un-texte-documentaire-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -8750,7 +8750,7 @@
   {
    "unit": "fr2-lit-le-sens-des-mots",
    "slug": "synonymes-sens-figure-dictionnaire-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -8951,7 +8951,7 @@
   {
    "unit": "fr2-lit-passe-compose",
    "slug": "passe-compose-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -9102,7 +9102,7 @@
   {
    "unit": "fr2-lit-ecrire-et-parler-pour-quelqu-un",
    "slug": "ecrire-une-lettre-un-recit-parler-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -9279,9 +9279,3083 @@
    }
   },
   {
+   "unit": "fr3-lit-lire-vite-et-avec-expression",
+   "slug": "fluence-liaisons-lecture-expressive-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Je lis sans hésiter les mots longs",
+     "type": "G2-873",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Les lettres muettes : h, t, d, s, x, p",
+     "type": "G2-872",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Les‿amis, un‿ours : je fais les liaisons",
+     "type": "G3-051",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Je prépare une lecture expressive",
+     "type": "G3-686",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "37960283065ed4a3",
+       "37241bc164b89f77"
+      ],
+      [
+       "5734094d5e16bcb9",
+       "20dc696145432bf3"
+      ],
+      [
+       "98adb42d66bd63a8",
+       "a27e5f0794371d9b"
+      ],
+      [
+       "9729189e3cf537a7",
+       "bd71f9a92b2d5731"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·f",
+       "·h"
+      ],
+      [
+       "·p",
+       "·d"
+      ],
+      [
+       "·j",
+       "·f"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "375d9867c9571266",
+       "205bac7e6f5bcf46"
+      ],
+      [
+       "d40bc87a244bad3b",
+       "374a04bb23b73ce5"
+      ],
+      [
+       "89a912c1e9fd95a6",
+       "4c5d4e5457879421"
+      ],
+      [
+       "696b152d995ce559",
+       "362c765c52b2c6d4"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·f",
+       "·h"
+      ],
+      [
+       "·p",
+       "·d"
+      ],
+      [
+       "·j",
+       "·f"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-267",
+    "level": 2,
+    "taskA": "lecture:grenier",
+    "taskB": "lecture:plage",
+    "points": [
+     {
+      "id": "mots-exacts",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vitesse",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ponctuation-liaisons",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "fr3-lit-phrase-sujet-verbe-complements",
+   "slug": "phrase-simple-sujet-verbe-complements-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Qui est-ce qui ? Le groupe sujet, même loin du verbe",
+     "type": "G3-661",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Où ? Quand ? Quoi ? Les compléments enrichissent la phrase",
+     "type": "G2-892",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Déclarative, interrogative, impérative",
+     "type": "G3-451",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Ne… jamais, ne… plus, ne… rien ; Quelle chance !",
+     "type": "G3-052",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d6b1e50f333b3e9b",
+       "c8af328c0d9ab7c9"
+      ],
+      [
+       "c9a40e73db2fa257",
+       "5b5eaa8b3a877752",
+       "b804aa799a128d50"
+      ],
+      [
+       "2c4644f9d07d45e7",
+       "a1127d1011490972",
+       "1dc44baa898e805e"
+      ],
+      [
+       "5d3fa8839dd2f39d",
+       "ef2915cec650e5ad"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·o",
+       "·g"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·r",
+       "·p"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "841725b4351b6880",
+       "2e89e44ea9f72318"
+      ],
+      [
+       "9da6745ed1ae660b",
+       "99a36edfa2f45a34",
+       "3e3d4eea6af857bb"
+      ],
+      [
+       "848d8dcb0fddf224",
+       "26edf0ce44f78a83",
+       "523370067bd09074"
+      ],
+      [
+       "cd1857a340648728",
+       "74b35ed025fb220d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·o",
+       "·g"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·r",
+       "·p"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr3-lit-comprendre-un-recit",
+   "slug": "comprendre-un-recit-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Dans la peau du personnage : ce qu’il sent, ce qu’il pense",
+     "type": "G3-679",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Le renard, il, l’animal, ce rusé : la chaîne des reprises",
+     "type": "G3-053",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Dans le texte ou entre les lignes ?",
+     "type": "G3-738",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Le mot inconnu : la phrase m’aide",
+     "type": "G3-973",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3288d6d2fae75cec",
+       "57f199d8990a3f88"
+      ],
+      [
+       "0503f9252de00b6b",
+       "2b47ecf87784befe"
+      ],
+      [
+       "efe4bbff46f14927",
+       "0d9b399628adf95c"
+      ],
+      [
+       "de6eebf1aab47658",
+       "e947046cb4477167"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·p",
+       "·n"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b2585b378280ab02",
+       "3a2b092698cc7be6"
+      ],
+      [
+       "79adc21be38ca5f9",
+       "c01c9e24c8e45396"
+      ],
+      [
+       "0c3d116317aae746",
+       "6dd8d31ffcd55c67"
+      ],
+      [
+       "1165de323910710a",
+       "1acfb97abf3d90f3"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·p",
+       "·n"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr3-lit-present-verbes-irreguliers",
+   "slug": "present-verbes-du-3e-groupe-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Faire et dire au présent : vous faites, vous dites",
+     "type": "G3-054",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Aller et venir au présent",
+     "type": "G3-054",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Voir et prendre au présent",
+     "type": "G3-054",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Pouvoir et vouloir au présent : je peux, tu veux",
+     "type": "G3-054",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e18b6396fbd69b4f",
+       "e0f415ce5205300a",
+       "f6e69e767a993f36"
+      ],
+      [
+       "71df2e25cc2d3de9",
+       "6e8eba541347697c"
+      ],
+      [
+       "d9e9f7bd96ee2721",
+       "5225fbb34d88424a",
+       "76ed2f8632b55d68"
+      ],
+      [
+       "38440d1de932b72e",
+       "84e65dca245cc6a0",
+       "e181a24000216917"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·i",
+       "·v",
+       "·t"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·t",
+       "·p",
+       "·s"
+      ],
+      [
+       "·s",
+       "·t",
+       "·p"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "cf639286b85d9ca0",
+       "883e621c6417427d",
+       "c22a6606bc35343c"
+      ],
+      [
+       "fdc4a618b0e68248",
+       "b62da674a788c086"
+      ],
+      [
+       "14c6e6de84e6f344",
+       "6de780dd1ca5433c",
+       "1195251c6e9ae50a"
+      ],
+      [
+       "7a6dbad885ba4e21",
+       "1857852a924efba1",
+       "cbf00980ff079ef1"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·i",
+       "·v",
+       "·t"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·t",
+       "·p",
+       "·s"
+      ],
+      [
+       "·s",
+       "·t",
+       "·p"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr3-lit-copier-et-presenter",
+   "slug": "copie-et-ecriture-cursive-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Mon écriture est-elle lisible ?",
+     "type": "G3-459",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Toujours, beaucoup, parce que : les mots invariables",
+     "type": "G3-436",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Les accents : pourquoi pas d’accent dans belle ?",
+     "type": "G3-059",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c0444b9f0e023d65",
+       "ee0a7901a411cf0a"
+      ],
+      [
+       "b0c1ced93ab5cd2f",
+       "e1059040209c55fe"
+      ],
+      [
+       "73c2846ed5623561",
+       "77862bbf1cf2d002",
+       "703031d00afd760e"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·a",
+       "·b"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d9956683ce462b97",
+       "a2bd818653962952"
+      ],
+      [
+       "c42c277343953afc",
+       "e1932031e5ca943a"
+      ],
+      [
+       "1475bb76f3c15e7d",
+       "0547e741f7151d6d",
+       "0b413966295c29fa"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·a",
+       "·b"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-058",
+    "level": 2,
+    "taskA": "copie3:mamie",
+    "taskB": "copie3:papi",
+    "points": [
+     {
+      "id": "copie-exacte",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "cursive",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "mise-en-page",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "fr3-lit-classes-de-mots-et-accords",
+   "slug": "classes-de-mots-et-accords-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "La chasse aux mots : sept classes, sept couleurs",
+     "type": "G3-743",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Un journal, des journaux ; un bijou, des bijoux",
+     "type": "G3-057",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "heureux, heureuse ; vif, vive : les féminins difficiles",
+     "type": "G3-057",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "J’accorde tout le groupe : ces grandes maisons blanches",
+     "type": "G3-452",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "fdf7bdf693d261c3",
+       "92faff69873d6174",
+       "15a2413be5f51b99"
+      ],
+      [
+       "18f82842d0e14b55",
+       "2758c7aba27c7df2",
+       "7ef8a79ead5cde2d"
+      ],
+      [
+       "807dbc4eeebb1145",
+       "8023794e7344c78b",
+       "ada3f413f654ad55"
+      ],
+      [
+       "3a949665011ec65c",
+       "9e63f3809b1bfc3d"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·o",
+       "·x",
+       "·s"
+      ],
+      [
+       "·f",
+       "·i",
+       "·x"
+      ],
+      [
+       "·f",
+       "·m"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "8ac486288014efb0",
+       "e003c92407eceda2",
+       "74f9519c99a990ca"
+      ],
+      [
+       "75e3c83b101d4c32",
+       "ed3ff10da4f972ac",
+       "143346adcf67aed8"
+      ],
+      [
+       "eb61efb367513072",
+       "c0ccccfc9ce9f15f",
+       "8dd1eb99fa19f732"
+      ],
+      [
+       "29552d488fb57377",
+       "757ddb230711b494"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       2,
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·o",
+       "·x",
+       "·s"
+      ],
+      [
+       "·f",
+       "·i",
+       "·x"
+      ],
+      [
+       "·f",
+       "·m"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr3-lit-imparfait-et-futur",
+   "slug": "imparfait-et-futur-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "J’étais, j’avais : être et avoir à l’imparfait",
+     "type": "G2-059",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Je faisais, nous prenions : l’imparfait des verbes irréguliers",
+     "type": "G3-054",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Je serai, j’aurai : être et avoir au futur",
+     "type": "G2-059",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "J’irai, tu viendras : le futur des verbes irréguliers",
+     "type": "G3-054",
+     "tasks": 3
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "Je transpose un texte : au futur, à l’imparfait, avec nous",
+     "type": "G3-060",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c12f363f2164f1cf",
+       "5a63ac00e5413d6a"
+      ],
+      [
+       "e0fe62a3b3d8dedc",
+       "5aede2721f7cffe3",
+       "cd76592a413a4fa8"
+      ],
+      [
+       "e813817aeff41738",
+       "cd1ec343e5f2262a"
+      ],
+      [
+       "04ddcd8498e12441",
+       "cafec07dc15b1a2e",
+       "d5e216f8d4a96907"
+      ],
+      [
+       "94dc6753d27409f3",
+       "5ad75948c5ad6365"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·t",
+       "·n",
+       "·i"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·s",
+       "·i",
+       "·n"
+      ],
+      [
+       "·n",
+       "·f"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "862262e3b2f8b865",
+       "c0f687c6cbe292f5"
+      ],
+      [
+       "dbdffdf3f16a8e43",
+       "a16575ab52b4d4cd",
+       "b359a9ec4e1e8bfa"
+      ],
+      [
+       "d6052f11d94dfa41",
+       "73947911b1900b97"
+      ],
+      [
+       "d7e5fcb8cc13e0d7",
+       "cd7883594b8cc764",
+       "789ab493009b7bbb"
+      ],
+      [
+       "ba31f070538f67f3",
+       "d6d1167602171d83"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·t",
+       "·n",
+       "·i"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·s",
+       "·i",
+       "·n"
+      ],
+      [
+       "·n",
+       "·f"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr3-lit-construire-des-mots",
+   "slug": "radical-prefixe-suffixe-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Préfixe, radical, suffixe : je démonte le mot",
+     "type": "G3-450",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Gentil, gentillesse : fabriquer un nom",
+     "type": "G3-653",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Lavable, maisonnette : le sens du suffixe",
+     "type": "G3-516",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Dent, dentiste : la famille m’aide à écrire",
+     "type": "G3-446",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5f77e4b886d42aab",
+       "44df88b2570848c8",
+       "22823293071f3d7e"
+      ],
+      [
+       "da37958c5d5a4cee",
+       "29a0ed3ebcf04420"
+      ],
+      [
+       "62aa6da4868c8f94",
+       "561875193ddac64d"
+      ],
+      [
+       "dde888675b54df57",
+       "f2c63d2c2542ce28"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·p",
+       "·s",
+       "·r"
+      ],
+      [
+       "·v",
+       "·a"
+      ],
+      [
+       "·e",
+       "·a"
+      ],
+      [
+       "·a",
+       "·b"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "50538efe9e72164b",
+       "7e27f3ecbb841b64",
+       "cbcac5f692e090ac"
+      ],
+      [
+       "e11841f6c3c935d5",
+       "fb9cde2212afb6fb"
+      ],
+      [
+       "4b6277e345d5b2fd",
+       "dabd48b49261258e"
+      ],
+      [
+       "131701118278c733",
+       "350f06e13c2ca066"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·p",
+       "·s",
+       "·r"
+      ],
+      [
+       "·v",
+       "·a"
+      ],
+      [
+       "·e",
+       "·a"
+      ],
+      [
+       "·a",
+       "·b"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr3-lit-ecrire-un-recit",
+   "slug": "ecrire-un-recit-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Le plan : début, problème, solution, fin",
+     "type": "G3-698",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Faire parler ses personnages",
+     "type": "G3-664",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Soudain, pendant ce temps, enfin : relier ses phrases",
+     "type": "G3-977",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "05bd17d33343f924",
+       "94608afcc247abd3"
+      ],
+      [
+       "8b15efe872c7bd43",
+       "27a6f365c5db631e"
+      ],
+      [
+       "9022da6d6d71b449",
+       "d5167b6181754e8c"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1c78522c32055804",
+       "4807651b7b0b09fc"
+      ],
+      [
+       "e781b0d8a99532c3",
+       "c8ae3cb35ea535a0"
+      ],
+      [
+       "7c9d1b04df40f55b",
+       "d4e2ac384c95380d"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-702",
+    "level": 2,
+    "taskA": "recit3:sorciere",
+    "taskB": "recit3:marin",
+    "points": [
+     {
+      "id": "recit-complet",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "liens-paroles",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "langue-relecture",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "fr3-lit-accord-sujet-verbe-homophones",
+   "slug": "accord-sujet-verbe-et-homophones-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Le sujet se cache : les roues du vélo tournent",
+     "type": "G3-061",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "a ou à, et ou est : le mot témoin décide",
+     "type": "G3-062",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "son ou sont, on ou ont",
+     "type": "G3-062",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "La mer, la mère, le maire : le sens décide",
+     "type": "G3-771",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "a47f7db8a97efebe",
+       "e7c7519db02cc88d"
+      ],
+      [
+       "e309422a82d2ea3d",
+       "4bbe4f70f3790490",
+       "7ecf8b434456086d"
+      ],
+      [
+       "f0a23af7f00f525f",
+       "4756b74b3e0e4576",
+       "8fd0529332186212"
+      ],
+      [
+       "55c4220d67a22562",
+       "f6b682c7ee70a84e"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·p"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "f6cdb948759693e9",
+       "1c8fe6fb916b484b"
+      ],
+      [
+       "bf2f1365daa216ab",
+       "015ae07250609b7a",
+       "d5dedbfb4c5d8dbe"
+      ],
+      [
+       "5a4c59819c73d185",
+       "93fec377a258a58a",
+       "08b2cccc632a3127"
+      ],
+      [
+       "c659c8dee617a2a3",
+       "650d7eb37ef27e27"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       2,
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·p"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr3-lit-lire-et-exposer",
+   "slug": "lire-un-documentaire-et-faire-un-expose-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Raconter, informer ou dire de faire ?",
+     "type": "G3-673",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Trouver l’essentiel de chaque paragraphe",
+     "type": "G3-672",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Relier le texte, la carte et le graphique",
+     "type": "G3-975",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Prendre des notes et les trier",
+     "type": "G3-974",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    5,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "89e01bde9d8589cc",
+       "7b0e0dad9fbf51a6"
+      ],
+      [
+       "3a4af28b87d904a0",
+       "173e7ba703883f0b"
+      ],
+      [
+       "3dbb662698842894",
+       "c72a309c4862c5f5"
+      ],
+      [
+       "4e82896850019ad2",
+       "c7ece20f9ec29753"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·a",
+       "·a"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0d68dbe8e1f29b76",
+       "78e10173a7cade5d"
+      ],
+      [
+       "dcc0bc68bac9b388",
+       "5d091c1c4e7e77de"
+      ],
+      [
+       "5c14415e05ca8fb3",
+       "acbe19ab44c1136c"
+      ],
+      [
+       "5f85f3b8ac408921",
+       "ed1af1e1d2576ed5"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·a",
+       "·a"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr3-lit-jouer-avec-les-mots",
+   "slug": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Avoir un cœur d’or : sens propre et sens figuré",
+     "type": "G3-576",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Une feuille, une note : un mot, plusieurs sens",
+     "type": "G2-724",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Lire et écrire un article de dictionnaire",
+     "type": "G3-665",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Au copain, au directeur : les niveaux de langue",
+     "type": "G3-063",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b22be141d697d395",
+       "a851a64f40955dbb"
+      ],
+      [
+       "0582f2734ea9a2fd",
+       "d80ee8cdfd3723e7"
+      ],
+      [
+       "0559b01b3d195608",
+       "b7c6db8920177faa",
+       "c74ef987c2cf829e"
+      ],
+      [
+       "7a453c8314cf21bc",
+       "3d7dd41cd23d0743"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·m",
+       "·i",
+       "·a"
+      ],
+      [
+       "·q",
+       "·n"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f5654de46aa0612b",
+       "c9bcde3d77c7b93f"
+      ],
+      [
+       "e700a963db4ff627",
+       "d1548de251e99241"
+      ],
+      [
+       "b4aa93babe5d5c6b",
+       "5d913e59b736abb6",
+       "501f1342f6af033f"
+      ],
+      [
+       "02ac3fc620281169",
+       "30961275f2f0eaa5"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·m",
+       "·i",
+       "·a"
+      ],
+      [
+       "·q",
+       "·n"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr3-lit-passe-compose",
+   "slug": "passe-compose-avec-avoir-et-etre-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Le passé composé : avoir ou être ?",
+     "type": "G3-656",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "J’ai été, j’ai eu : être et avoir au passé composé",
+     "type": "G2-059",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "J’ai fait, tu as pris : des participes à connaître",
+     "type": "G3-054",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Elle est allée, ils sont venus : l’accord avec être",
+     "type": "G3-054",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "2a4bf993316573fd",
+       "ee8de7d2ec780611"
+      ],
+      [
+       "0e281e6a275b3161",
+       "446feef1ffd041a3"
+      ],
+      [
+       "3b0cfd0598a99c35",
+       "7f3cce5cf489816e"
+      ],
+      [
+       "113f6c0727b81558",
+       "12ba30332e85a67e",
+       "1075b0bc69d22f93"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·e",
+       "·a"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·s",
+       "·p"
+      ],
+      [
+       "·n",
+       "·f",
+       "·p"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e8db71365976c24b",
+       "ecf4cbfd5da7e397"
+      ],
+      [
+       "0c5526854a1f020f",
+       "890e60d1570832ee"
+      ],
+      [
+       "d294dfc07b831a99",
+       "760521457ab4efd7"
+      ],
+      [
+       "5adffac0f1e4345e",
+       "7bc8ee2388a452d4",
+       "a754f0f335849bd8"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·e",
+       "·a"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·s",
+       "·p"
+      ],
+      [
+       "·n",
+       "·f",
+       "·p"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-703",
+    "level": 2,
+    "taskA": "compte3:verger",
+    "taskB": "compte3:moulin",
+    "points": [
+     {
+      "id": "raconter-ordre",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "passe-compose-forme",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "langue",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "fr3-lit-poesie-theatre-legendes",
+   "slug": "poesie-theatre-contes-et-legendes-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Rimes, répétitions et comparaisons",
+     "type": "G3-685",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Conte, fable ou légende ?",
+     "type": "G3-979",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "À la médiathèque : la cote et le rayon",
+     "type": "G3-269",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4,
+    6,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f4e239d4850c1ba6",
+       "4ebff87992c7a0b7"
+      ],
+      [
+       "f06cf78e59f8e34d",
+       "0b8e192b1e01bea7"
+      ],
+      [
+       "9fc1900bdbd904b0",
+       "d4797488793f9d9c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·l",
+       "·d"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "cfcf9bc814e68b63",
+       "364bd0fca2144373"
+      ],
+      [
+       "0d49ea5d93cb1221",
+       "ab0f4bf6d24d63bc"
+      ],
+      [
+       "f6d45594b84b5abe",
+       "c098b3fd2dae970a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·l",
+       "·d"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-689",
+    "level": 2,
+    "taskA": "lecture:pie",
+    "taskB": "lecture:ane",
+    "points": [
+     {
+      "id": "voix-personnages",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "incises-ponctuation",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "adresse-public",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "fr3-lit-ecrire-pour-etre-lu-debattre",
+   "slug": "lettre-critique-de-livre-debat-ce2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "À qui j’écris ? Je pense à mon lecteur",
+     "type": "G3-704",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Écrire une fiche de fabrication",
+     "type": "G3-706",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Un avis, des arguments",
+     "type": "G3-694",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Mener une interview",
+     "type": "G3-683",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    6,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "870473fc9a60faf3",
+       "79b821f8c4710286"
+      ],
+      [
+       "6d8d7fa203f056c1",
+       "a40cb2e9bcfa77c2"
+      ],
+      [
+       "eeb0a262b7c4e8fa",
+       "76eba3117c603ca6"
+      ],
+      [
+       "aaf9b31ffd606ca1",
+       "4fba2928af604432"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·i",
+       "·e"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "d271e3f030280215",
+       "4eff7f2450fd8985"
+      ],
+      [
+       "91324af5c95e3431",
+       "37432b383d183e05"
+      ],
+      [
+       "46f049536edbc399",
+       "84f64c7f0d527b88"
+      ],
+      [
+       "a906f585b8a3e266",
+       "828d0273d819f1a8"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·i",
+       "·e"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-457",
+    "level": 2,
+    "taskA": "lettre3:banc",
+    "taskB": "lettre3:boite",
+    "points": [
+     {
+      "id": "demande-raisons",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "politesse-lecteur",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "langue-mise-en-page",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
    "unit": "fr1-nombres-jusqu-a-10",
    "slug": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -9441,7 +12515,7 @@
   {
    "unit": "fr1-espace-figures-planes",
    "slug": "se-reperer-et-reconnaitre-les-figures-planes-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -9600,7 +12674,7 @@
   {
    "unit": "fr1-nombres-jusqu-a-20",
    "slug": "nombres-jusqu-a-20-la-dizaine-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -9763,7 +12837,7 @@
   {
    "unit": "fr1-calculer-jusqu-a-20",
    "slug": "calculer-jusqu-a-20-doubles-et-complements-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -9945,7 +13019,7 @@
   {
    "unit": "fr1-tables-addition",
    "slug": "tables-d-addition-et-soustraction-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -10091,7 +13165,7 @@
   {
    "unit": "fr1-longueurs-et-heures",
    "slug": "mesurer-des-longueurs-et-lire-l-heure-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -10235,7 +13309,7 @@
   {
    "unit": "fr1-nombres-jusqu-a-100",
    "slug": "nombres-jusqu-a-100-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -10412,7 +13486,7 @@
   {
    "unit": "fr1-monnaie",
    "slug": "la-monnaie-euros-pieces-et-billets-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -10563,7 +13637,7 @@
   {
    "unit": "fr1-calculer-jusqu-a-100",
    "slug": "calculer-jusqu-a-100-calcul-en-ligne-et-pose-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -10718,7 +13792,7 @@
   {
    "unit": "fr1-problemes",
    "slug": "resoudre-des-problemes-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -10855,7 +13929,7 @@
   {
    "unit": "fr1-solides-suites-donnees",
    "slug": "solides-suites-et-donnees-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -11014,7 +14088,7 @@
   {
    "unit": "fr2-tables-addition",
    "slug": "calcul-mental-tables-d-addition-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -11194,7 +14268,7 @@
   {
    "unit": "fr2-nombres-jusqu-a-1000",
    "slug": "nombres-jusqu-a-1000-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -11418,7 +14492,7 @@
   {
    "unit": "fr2-additionner-soustraire-100",
    "slug": "additionner-et-soustraire-jusqu-a-100-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -11632,7 +14706,7 @@
   {
    "unit": "fr2-problemes-100",
    "slug": "resoudre-des-problemes-jusqu-a-100-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -11790,7 +14864,7 @@
   {
    "unit": "fr2-calcul-pose-1000",
    "slug": "calcul-pose-jusqu-a-1000-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -11978,7 +15052,7 @@
   {
    "unit": "fr2-figures-solides",
    "slug": "figures-planes-angle-droit-et-solides-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -12169,7 +15243,7 @@
   {
    "unit": "fr2-multiplication",
    "slug": "la-multiplication-tables-de-2-5-et-10-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -12384,7 +15458,7 @@
   {
    "unit": "fr2-pair-impair-fractions",
    "slug": "pair-impair-moities-et-fractions-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -12609,7 +15683,7 @@
   {
    "unit": "fr2-longueurs-masses",
    "slug": "longueurs-et-masses-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -12744,7 +15818,7 @@
   {
    "unit": "fr2-heure-monnaie",
    "slug": "lire-l-heure-et-rendre-la-monnaie-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -12958,7 +16032,7 @@
   {
    "unit": "fr2-donnees-quadrillages",
    "slug": "tableaux-diagrammes-et-quadrillages-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -13085,7 +16159,7 @@
   {
    "unit": "fr3-nombres-jusqu-a-10000",
    "slug": "nombres-jusqu-a-10000-ce2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -13238,7 +16312,7 @@
   {
    "unit": "fr3-calcul-pose",
    "slug": "additions-et-soustractions-posees-ce2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -13428,7 +16502,7 @@
   {
    "unit": "fr3-tables-multiplication",
    "slug": "les-tables-de-multiplication-ce2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -13613,7 +16687,7 @@
   {
    "unit": "fr3-division",
    "slug": "la-division-ce2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -13779,7 +16853,7 @@
   {
    "unit": "fr3-problemes-donnees",
    "slug": "problemes-quatre-operations-et-diagrammes-ce2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -13940,7 +17014,7 @@
   {
    "unit": "fr3-heure-durees",
    "slug": "l-heure-et-les-durees-ce2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -14123,7 +17197,7 @@
   {
    "unit": "fr3-grandeurs-monnaie",
    "slug": "masses-contenances-et-monnaie-ce2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -14289,7 +17363,7 @@
   {
    "unit": "fr3-perimetre-figures",
    "slug": "perimetre-et-figures-planes-ce2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -14453,7 +17527,7 @@
   {
    "unit": "fr3-symetrie",
    "slug": "la-symetrie-ce2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -14635,7 +17709,7 @@
   {
    "unit": "fr3-fractions",
    "slug": "les-fractions-ce2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -14801,7 +17875,7 @@
   {
    "unit": "frk-observer-et-reflechir",
    "slug": "observer-et-reflechir-grande-section",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -14952,7 +18026,7 @@
   {
    "unit": "fr1-enquetes-logiques",
    "slug": "enquetes-logiques-cp",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -15088,7 +18162,7 @@
   {
    "unit": "fr2-indices-et-raisons",
    "slug": "indices-et-raisons-ce1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -15223,7 +18297,7 @@
   {
    "unit": "fr3-atelier-logique",
    "slug": "atelier-logique-ce2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,

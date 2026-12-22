@@ -33,5 +33,12 @@
    { "slug": "rimord-svar-g3755-6", "why": "Snögubben, the harder level of the same copy" },
    { "slug": "rimord-latt-g3755-4", "why": "Snögubben, the easier level of the same copy" }
   ]
+ },
+ "nl": {
+  "1 literacy": [
+   { "slug": "hakken-en-plakken-beroepen-k329-3", "why": "the page is in the list of decks but its files answer 404 on the live site (2026-12-22)" },
+   { "slug": "husselzinnen-speelgoed-zw-g1282-2", "why": "a toy tank as the first sentence; the other copies fit a guest teacher's lesson better" },
+   { "slug": "fonologisch-bewustzijn-g1882", "why": "the same ten words as fonologisch-bewustzijn-g1882-5" }
+  ]
  }
 }

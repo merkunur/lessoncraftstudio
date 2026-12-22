@@ -22,7 +22,14 @@ const anchor = groupAnchor;
 
 /** a line of a page of parts: the part's own number and title, how many of its objectives have a lesson, and the
  *  lessons by unit (a framework without public codes; the wording of its objectives is never shown) */
-function PartItem({ it, locale, ui, s, gradeLabel }: { it: CurriculumItem; locale: string; ui: CurriculumUi; s: (key: string) => string; gradeLabel: (g: string) => string }) {
+function PartItem({ it, locale, ui, s, gradeLabel, byGrade }: { byGrade?: boolean; it: CurriculumItem; locale: string; ui: CurriculumUi; s: (key: string) => string; gradeLabel: (g: string) => string }) {
+  const links = (u: NonNullable<CurriculumItem['units']>[number]) => (
+    <ul className="cu-links" aria-label={ui.lessonsLabel}>
+      {u.lessons.map((l) => <li key={l.n}><a href={`/${locale}/units/${u.unit}#lesson-${l.n}`}>{fill(ui.lessonLink, { n: l.n, title: l.title })}</a></li>)}
+    </ul>
+  );
+  // a page of several school years: a heading per year, and the lessons of a unit open under its own line
+  const years = byGrade ? [...new Set((it.units || []).map((u) => u.unitGrade))] : [];
   return (
     <li id={it.key} className={`cu-item cu-part cu-item-${it.state}`}>
       <h4 className="cu-part-title">{it.code ? <span className="cu-part-code">{it.code}</span> : null}{it.title}</h4>
@@ -30,12 +37,22 @@ function PartItem({ it, locale, ui, s, gradeLabel }: { it: CurriculumItem; local
         {it.state === 'near' && it.rel ? <p className="cu-rel">{ui[`rel_${it.rel}`]}</p> : null}
         {it.state === 'taught' && it.counts && it.counts.taught ? <p className="cu-part-count">{fill((it.counts.taught === 1 && ui.partCount_one) || s('partCount'), { taught: it.counts.taught, objectives: it.counts.objectives })}</p> : null}
         {it.text ? <p className="cu-text">{it.text}</p> : null}
-        {(it.units || []).map((u) => (
+        {years.map((g) => (
+          <div key={g} className="cu-year">
+            <h5 className="cu-year-title">{gradeLabel(g)}</h5>
+            {(it.units || []).filter((u) => u.unitGrade === g).map((u) => (
+              <details key={u.unit} className="cu-unit-fold">
+                <summary>{fill((u.lessons.length === 1 && ui.unitFold_one) || ui.unitFold, { unit: u.unitTitle, n: u.lessons.length })}</summary>
+                <p className="cu-unit-title"><a href={`/${locale}/units/${u.unit}`}>{fill(ui.unitFoldAll, { unit: u.unitTitle })}</a></p>
+                {links(u)}
+              </details>
+            ))}
+          </div>
+        ))}
+        {byGrade ? null : (it.units || []).map((u) => (
           <div key={u.unit} className="cu-unit-block">
             <p className="cu-unit-title"><a href={`/${locale}/units/${u.unit}`}>{fill(ui.unitLine, { unit: u.unitTitle, grade: gradeLabel(u.unitGrade) })}</a></p>
-            <ul className="cu-links" aria-label={ui.lessonsLabel}>
-              {u.lessons.map((l) => <li key={l.n}><a href={`/${locale}/units/${u.unit}#lesson-${l.n}`}>{fill(ui.lessonLink, { n: l.n, title: l.title })}</a></li>)}
-            </ul>
+            {links(u)}
           </div>
         ))}
         {it.papers && it.papers.length ? (
@@ -150,7 +167,7 @@ export default async function CurriculumPage({ locale, page, ui, others, hubCode
               {g.items.length ? (
                 <ul className="cu-items">
                   {g.items.map((it) => {
-                    if (isParts) return <PartItem key={it.key} it={it} locale={locale} ui={ui} s={s} gradeLabel={gradeLabel} />;
+                    if (isParts) return <PartItem key={it.key} byGrade={page.byGrade} it={it} locale={locale} ui={ui} s={s} gradeLabel={gradeLabel} />;
                     const hub = hubCodes[it.code.toLowerCase()];
                     return (
                       <li key={it.code} id={codeAnchor(it.code)} className={`cu-item cu-item-${it.state}`}>

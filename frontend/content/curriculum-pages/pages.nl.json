@@ -8,6 +8,7 @@
    "status": "pilot",
    "mode": "parts",
    "partBy": "label",
+   "byGrade": true,
    "registry": "nl",
    "framework": "kerndoelen-2026-rekenen-wiskunde",
    "frameworkShort": "Kerndoelen",
@@ -310,7 +311,7 @@
           },
           {
            "n": 4,
-           "title": "Bijna-dubbelsommen"
+           "title": "Bijna-dubbelen: 6 + 7 is 6 + 6 en 1 erbij"
           },
           {
            "n": 5,
@@ -427,15 +428,15 @@
           },
           {
            "n": 2,
-           "title": "Verhaalsommen: welk deel ontbreekt?"
+           "title": "Verhaaltjessommen: welk deel ontbreekt?"
           },
           {
            "n": 3,
-           "title": "Verhaalsommen: wat gebeurde er in het midden?"
+           "title": "Verhaaltjessommen: wat gebeurde er in het midden?"
           },
           {
            "n": 4,
-           "title": "Verhaalsommen: hoeveel waren er eerst?"
+           "title": "Verhaaltjessommen: hoeveel waren er eerst?"
           },
           {
            "n": 5,
@@ -707,7 +708,7 @@
           },
           {
            "n": 5,
-           "title": "Kwarten en derden"
+           "title": "Kwarten, met derden als extra"
           },
           {
            "n": 6,
@@ -1670,15 +1671,15 @@
           },
           {
            "n": 2,
-           "title": "Verhaalsommen: welk deel ontbreekt?"
+           "title": "Verhaaltjessommen: welk deel ontbreekt?"
           },
           {
            "n": 3,
-           "title": "Verhaalsommen: wat gebeurde er in het midden?"
+           "title": "Verhaaltjessommen: wat gebeurde er in het midden?"
           },
           {
            "n": 4,
-           "title": "Verhaalsommen: hoeveel waren er eerst?"
+           "title": "Verhaaltjessommen: hoeveel waren er eerst?"
           },
           {
            "n": 5,
@@ -2053,10 +2054,10 @@
    "metaDescription": "De rekendoelen voor kleuters in groep 1-2, geordend zoals SLO dat doet: bij elk onderdeel onze lessen en werkbladen en hoeveel doelen ze behandelen.",
    "counts": {
     "objectives": 97,
-    "taught": 42,
+    "taught": 40,
     "near": 0,
     "open": 3,
-    "lessons": 78,
+    "lessons": 71,
     "parts": 18,
     "partsTaught": 15
    },
@@ -2128,17 +2129,6 @@
           {
            "n": 8,
            "title": "Tellen met sprongen van 5 en van 2"
-          }
-         ]
-        },
-        {
-         "unit": "getallen-tot-100-groep-4",
-         "unitTitle": "Getallen tot 100",
-         "unitGrade": "2",
-         "lessons": [
-          {
-           "n": 12,
-           "title": "De getallenlijn tot 100 in sprongen"
           }
          ]
         }
@@ -2531,15 +2521,15 @@
           },
           {
            "n": 2,
-           "title": "Verhaalsommen: welk deel ontbreekt?"
+           "title": "Verhaaltjessommen: welk deel ontbreekt?"
           },
           {
            "n": 3,
-           "title": "Verhaalsommen: wat gebeurde er in het midden?"
+           "title": "Verhaaltjessommen: wat gebeurde er in het midden?"
           },
           {
            "n": 4,
-           "title": "Verhaalsommen: hoeveel waren er eerst?"
+           "title": "Verhaaltjessommen: hoeveel waren er eerst?"
           },
           {
            "n": 5,
@@ -2571,17 +2561,6 @@
           {
            "n": 4,
            "title": "Eén voor jou, één voor mij: eerlijk delen"
-          }
-         ]
-        },
-        {
-         "unit": "eerlijk-verdelen-even-en-oneven-helften-en-kwarten-groep-4",
-         "unitTitle": "Eerlijk verdelen, even en oneven, helften en kwarten",
-         "unitGrade": "2",
-         "lessons": [
-          {
-           "n": 2,
-           "title": "Eerlijk verdelen en hoe vaak past het?"
           }
          ]
         }
@@ -2628,17 +2607,6 @@
           {
            "n": 5,
            "title": "Goed meten: zonder gaten en zonder overlap"
-          }
-         ]
-        },
-        {
-         "unit": "meten-in-centimeter-en-meter-groep-4",
-         "unitTitle": "Meten met de liniaal en lengtes vergelijken",
-         "unitGrade": "2",
-         "lessons": [
-          {
-           "n": 2,
-           "title": "Dezelfde lengte, twee maten"
           }
          ]
         }
@@ -2702,7 +2670,7 @@
        "state": "taught",
        "counts": {
         "objectives": 9,
-        "taught": 4
+        "taught": 3
        },
        "units": [
         {
@@ -2731,21 +2699,6 @@
            "title": "De maanden van het jaar"
           }
          ]
-        },
-        {
-         "unit": "klok-kalender-en-geld-groep-4",
-         "unitTitle": "Klok, kalender en geld",
-         "unitGrade": "2",
-         "lessons": [
-          {
-           "n": 3,
-           "title": "De kalender lezen"
-          },
-          {
-           "n": 4,
-           "title": "Hoeveel dagen ertussen?"
-          }
-         ]
         }
        ]
       },
@@ -2756,23 +2709,24 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 1
+        "taught": 0
        },
-       "units": [
+       "papers": [
         {
-         "unit": "klok-kalender-en-geld-groep-4",
-         "unitTitle": "Klok, kalender en geld",
-         "unitGrade": "2",
-         "lessons": [
-          {
-           "n": 5,
-           "title": "Munten tellen in centen"
-          },
-          {
-           "n": 6,
-           "title": "Welke portemonnee heeft meer geld?"
-          }
-         ]
+         "title": "Munten tellen",
+         "core": "rekenen-met-geld-g1211"
+        },
+        {
+         "title": "Munten tellen: eerste stapjes",
+         "core": "rekenen-met-geld-g1228"
+        },
+        {
+         "title": "Alle euromunten tellen",
+         "core": "rekenen-met-geld-g1229"
+        },
+        {
+         "title": "Geld tellen: extra oefenen",
+         "core": "rekenen-met-geld-g1230"
         }
        ]
       },

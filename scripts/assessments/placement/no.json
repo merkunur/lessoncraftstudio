@@ -20,22 +20,6 @@
    "grade": "K",
    "parts": [
     {
-     "unit": "nok-tallene-til-10",
-     "lesson": "K:count-how-many",
-     "n": 2,
-     "title": "Tell og sett ring",
-     "type": "K-002",
-     "grade": "K",
-     "alts": [
-      {
-       "lesson": "K:count-how-many#tallene-til-10",
-       "n": 4,
-       "title": "Tell og skriv antallet",
-       "type": "K-006"
-      }
-     ]
-    },
-    {
      "unit": "nok-flere-faerre-like-mange",
      "lesson": "K:compare-groups#flere-faerre-like-mange",
      "n": 2,
@@ -54,6 +38,22 @@
        "n": 5,
        "title": "Hvilket tall er størst?",
        "type": "K-606"
+      }
+     ]
+    },
+    {
+     "unit": "nok-tallene-til-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Tell og sett ring",
+     "type": "K-002",
+     "grade": "K",
+     "alts": [
+      {
+       "lesson": "K:count-how-many#tallene-til-10",
+       "n": 4,
+       "title": "Tell og skriv antallet",
+       "type": "K-006"
       }
      ]
     },
@@ -291,43 +291,23 @@
      "n": 1,
      "title": "2-gangen og 5-gangen",
      "type": "G3-364",
-     "grade": "3",
-     "alts": [
-      {
-       "lesson": "3:times-tables#gangetabellen",
-       "n": 2,
-       "title": "10-gangen",
-       "type": "G3-366"
-      },
-      {
-       "lesson": "3:times-tables#gangetabellen-2",
-       "n": 3,
-       "title": "3-gangen og 4-gangen",
-       "type": "G3-367"
-      }
-     ]
+     "grade": "3"
     },
     {
      "unit": "no3-gangetabellen",
-     "lesson": "3:times-tables#gangetabellen-3",
-     "n": 6,
-     "title": "Fyll ut gangetabellen",
-     "type": "G3-358",
-     "grade": "3",
-     "alts": [
-      {
-       "lesson": "3:times-tables#gangetabellen",
-       "n": 2,
-       "title": "10-gangen",
-       "type": "G3-366"
-      },
-      {
-       "lesson": "3:times-tables#gangetabellen-2",
-       "n": 3,
-       "title": "3-gangen og 4-gangen",
-       "type": "G3-367"
-      }
-     ]
+     "lesson": "3:times-tables#gangetabellen",
+     "n": 2,
+     "title": "10-gangen",
+     "type": "G3-366",
+     "grade": "3"
+    },
+    {
+     "unit": "no3-gangetabellen",
+     "lesson": "3:times-tables#gangetabellen-2",
+     "n": 3,
+     "title": "3-gangen og 4-gangen",
+     "type": "G3-367",
+     "grade": "3"
     },
     {
      "unit": "no3-divisjon",
@@ -335,6 +315,14 @@
      "n": 4,
      "title": "Faktoren som mangler og gangefamilier",
      "type": "G3-312",
+     "grade": "3"
+    },
+    {
+     "unit": "no3-gangetabellen",
+     "lesson": "3:times-tables#gangetabellen-3",
+     "n": 6,
+     "title": "Fyll ut gangetabellen",
+     "type": "G3-407",
      "grade": "3"
     }
    ]

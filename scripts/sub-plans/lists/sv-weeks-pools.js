@@ -103,21 +103,21 @@ module.exports = {
         + '1:mazes G1-420; 1:mazes G1-422; 1:find-the-differences G1-413; 1:picture-sudoku G1-158 from10',
     },
     literacy: {
-      morning: 'K:letter-formation K-238; K:letter-formation K-278; K:pre-writing-strokes K-246 to10; K:pre-writing-strokes K-247 to10; K:word-sentence-tracing K-289 to12; K:word-sentence-tracing K-290;'
+      morning: 'K:letter-formation K-279; K:letter-formation K-280; K:letter-formation K-254; K:letter-formation K-255; K:letter-formation K-238; K:letter-formation K-278; K:pre-writing-strokes K-246 to10; K:pre-writing-strokes K-247 to10; K:word-sentence-tracing K-289 to12; K:word-sentence-tracing K-290;'
         + 'K:word-sentence-tracing K-284 from8; K:word-sentence-tracing K-311 from14; K:letter-identification K-229 to10; K:letter-case K-222 to14; K:alphabet-order K-223 to16;'
         + '1:rhyming G1-309; 1:syllables-split G1-305; 1:phoneme-boxes G1-312',
-      phonics: 'K:rhyme K-352 to8; K:count-syllables K-233 to8; K:beginning-sounds K-221 to10; K:beginning-sounds K-228 to10; K:sound-position K-226 to14; K:segment-phonemes K-329 to12;'
+      phonics: '1:rhyming G1-344; K:rhyme K-352 to8; K:count-syllables K-233 to8; K:beginning-sounds K-221 to10; K:beginning-sounds K-228 to10; K:sound-position K-226 to14; K:segment-phonemes K-329 to12;'
         + 'K:segment-phonemes K-318; K:segment-phonemes K-330; 1:letter-sound-intro G1-710; 1:letter-sound-intro G1-711; 1:letter-sound-intro G1-714 from8; 1:letter-sound-intro G1-716 from8;'
         + '1:letter-sound-intro G1-719 from14; 1:letter-sound-intro G1-720 from14; 1:letter-sound-intro G1-724 from21; 1:letter-sound-intro G1-725 from21; 1:rhyming G1-343; 1:rhyming G1-345;'
         + '1:phoneme-boxes G1-314; 1:syllables-split G1-325; 1:syllables-split G1-326; 1:syllables-split G1-327; 1:syllable-vowel G1-329; 1:blends-start G1-715; 1:long-or-short-vowel G1-729',
-      reading: 'K:category-sort K-235 to8; K:story-sequencing K-379 to10; 1:word-families-syllable-reading G1-330 from8; 1:word-families-syllable-reading G1-306 from8;'
+      reading: '1:repeated-reading G1-786; 1:retell-and-lesson G1-581; 1:feeling-and-sense-words G1-582; 1:read-and-follow G1-339; 1:cloze G1-367; K:category-sort K-235 to8; K:story-sequencing K-379 to10; 1:word-families-syllable-reading G1-330 from8; 1:word-families-syllable-reading G1-306 from8;'
         + '1:word-families-syllable-reading G1-332 from8; 1:word-families-syllable-reading G1-331 from12; 1:word-families-syllable-reading G1-334 from14; 1:word-families-syllable-reading G1-333 from14;'
         + '1:read-and-follow G1-251; 1:read-and-follow G1-338; 1:read-and-follow G1-252; 1:read-and-follow G1-308; 1:read-and-follow G1-340; 1:read-and-follow G1-341; 1:read-and-follow G1-410;'
         + '1:cloze G1-350; 1:cloze G1-368; 1:cloze G1-366; 1:question-words G1-373; 1:question-words G1-374; 1:question-words G1-375; 1:story-sequencing G1-400; 1:story-sequencing G1-402;',
-      writing: 'K:word-sentence-tracing G1-430 to10; 1:spell-picture-words G1-258 from8; 1:spell-picture-words G1-259 from8; 1:spell-picture-words G1-301 from10; 1:spell-picture-words G1-304 from10;'
+      writing: ' K:word-sentence-tracing G1-430 to10; 1:spell-picture-words G1-258 from8; 1:spell-picture-words G1-259 from8; 1:spell-picture-words G1-301 from10; 1:spell-picture-words G1-304 from10;'
         + '1:spell-picture-words G1-303 from12; 1:spell-picture-words G1-291 from14; 1:spell-picture-words G1-260 from20; 1:unscramble-sentence G1-249; 1:unscramble-sentence G1-282; 1:unscramble-sentence G1-302;'
         + '1:unscramble-sentence G1-283 from24; 1:story-sequencing G1-401; 1:write-about-myself G1-740; 1:show-and-tell G1-737',
-      closing: 'K:mazes K-405; K:mazes K-406; K:mazes K-407; K:mazes K-409; K:mazes K-410; K:mazes K-412; K:spot-the-difference K-399; K:shadow-closure K-057; K:story-sequencing K-379;'
+      closing: '1:mazes G1-420 from14; 1:find-the-differences G1-412 from8; K:mazes K-405; K:mazes K-406; K:mazes K-407; K:mazes K-409; K:mazes K-410; K:mazes K-412; K:spot-the-difference K-399; K:shadow-closure K-057; K:story-sequencing K-379;'
         + '1:rhyming G1-346 from14; K:alphabet-order K-309; K:category-odd-one-out K-043 to10; K:opposites K-351; 1:mazes G1-421; 1:mazes G1-423; 1:mazes G1-424; 1:find-the-differences G1-415; 1:picture-analogies G1-157',
     },
   },
@@ -147,19 +147,19 @@ module.exports = {
         + '1:skip-counting G1-285; 2:skip-count-5-10-100 G2-304; K:mazes K-411; K:mazes K-413; K:spot-the-difference K-400; 2:grid-coordinates G2-302; 1:hundreds-chart G1-348; K:dot-to-dot-sequence K-296',
     },
     literacy: {
-      morning: '1:letter-sound-intro G1-727; 1:tricky-words-said-was-of-could G1-728; 1:syllables-split G1-326; 1:syllables-split G1-327; 1:syllables-split G1-328; 1:rhyming G1-344; 1:rhyming G1-345; 1:rhyming G1-346;'
+      morning: '1:alphabetical-order G1-263; K:singular-plural K-303 to20; 2:sentence-boundaries G2-311; 1:letter-sound-intro G1-727; 1:tricky-words-said-was-of-could G1-728; 1:syllables-split G1-326; 1:syllables-split G1-327; 1:syllables-split G1-328; 1:rhyming G1-344; 1:rhyming G1-345; 1:rhyming G1-346;'
         + '1:long-or-short-vowel G1-729; 1:spell-picture-words G1-260; 1:spell-picture-words G1-291; 1:spell-picture-words G1-303; 2:synonyms G2-358; 2:synonyms G2-373; 2:compound-words G2-330; 1:question-words G1-374',
-      phonics: '2:spelling-rules G2-704; 2:spelling-rules G2-705; 2:spelling-rules G2-707; 2:m-or-mm G2-708; 2:vowel-length-word-pairs G2-706; 2:short-or-long-vowel G2-703; 2:hard-and-soft-vowels G2-719;'
+      phonics: '2:compound-or-two-words G2-001; 2:compound-words G2-332; 1:joining-words G1-594; 2:verb-forms G2-335; 2:word-classes G2-285; 2:spelling-rules G2-704; 2:spelling-rules G2-705; 2:spelling-rules G2-707; 2:m-or-mm G2-708; 2:vowel-length-word-pairs G2-706; 2:short-or-long-vowel G2-703; 2:hard-and-soft-vowels G2-719;'
         + '2:sj-sound G2-720; 2:tj-sound G2-721; 2:sj-or-tj G2-723; 2:j-sound G2-722; 2:compound-words G2-332; 2:synonyms G2-373; 2:two-meanings-in-sentences G2-724; 2:articles-definite-indefinite G2-717;'
         + '2:plural-nouns G2-349; 2:compare-with-adjectives G2-718; 2:spoken-and-written-language G2-729',
-      reading: '1:read-and-follow G1-339; 1:read-and-follow G1-342; 1:read-and-follow G1-409; 1:read-and-follow G1-411; 1:read-and-follow G1-242; 1:cloze G1-367; 1:story-key-details G1-739;'
+      reading: '2:rhyme-repeat-and-beat G2-768; 2:read-and-answer G2-270; 2:read-and-answer G2-271; 2:read-and-answer G2-272; 2:read-and-answer G2-273; 1:parts-of-digital-texts G1-890; 2:diagram-and-text G2-524; 1:read-and-follow G1-339; 1:read-and-follow G1-342; 1:read-and-follow G1-409; 1:read-and-follow G1-411; 1:read-and-follow G1-242; 1:cloze G1-367; 1:story-key-details G1-739;'
         + '1:info-text-key-details G1-745; 2:read-and-answer G2-254; 2:read-and-answer G2-269; 2:read-and-answer G2-270; 2:read-and-answer G2-271; 2:read-and-answer G2-272; 2:read-and-answer G2-273;'
         + '2:cloze-context G2-350; 2:reading-in-phrases G2-710; 2:hard-words-detective G2-712; 2:pictures-in-the-head G2-713; 2:questions-on-and-between-lines G2-714; 2:text-features G2-738;'
         + '2:mystery-animal G2-343; 2:compare-two-animals G2-342; 2:steps-in-order G2-740',
-      writing: '1:unscramble-sentence G1-283; 1:unscramble-sentence G1-302; 1:story-sequencing G1-401; 2:sentence-boundaries G2-274; 2:sentence-boundaries G2-281; 2:sentence-boundaries G2-282; 2:sentence-boundaries G2-307;'
+      writing: '2:expansion-test G2-892; 2:sentence-boundaries G2-281; 1:unscramble-sentence G1-283; 1:unscramble-sentence G1-302; 1:story-sequencing G1-401; 2:sentence-boundaries G2-274; 2:sentence-boundaries G2-281; 2:sentence-boundaries G2-282; 2:sentence-boundaries G2-307;'
         + '2:sentence-boundaries G2-311; 2:sentence-types G2-725; 2:question-words G2-356; 2:question-words G2-357; 2:describe-a-picture G2-278; 2:describe-a-picture G2-299; 2:describe-a-picture G2-300;'
         + '2:retell-with-starters G2-378; 2:capitals-special-names G2-726; 2:describe-a-character G2-734; 2:write-story-three-parts G2-736; 1:list-and-note G1-741; 1:write-about-myself G1-740',
-      closing: '1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422; 1:mazes G1-423; 1:mazes G1-424; 1:mazes G1-425; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-414;'
+      closing: ' 2:drawing G2-391 from8; 1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422; 1:mazes G1-423; 1:mazes G1-424; 1:mazes G1-425; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-414;'
         + '1:find-the-differences G1-415; 1:picture-sudoku G1-158; 1:picture-analogies G1-157; 1:rhyming G1-346; K:mazes K-409; K:mazes K-410; K:spot-the-difference K-398;'
         + '1:read-and-follow G1-342; 1:syllables-split G1-328; 2:two-meanings-in-sentences G2-724; 1:question-words G1-375; 2:compound-words G2-331; 2:compound-words G2-333',
     },
@@ -191,20 +191,20 @@ module.exports = {
     // points of the year where it can; then pages of åk 1-2 that a Swedish lesson already hands out with its script
     // (spaced review of åk 2; puzzles to close)
     literacy: {
-      morning: '3:commas-in-lists G3-768; 3:words-that-sound-alike G3-771; 3:och-or-att G3-759; 3:capital-or-small-letter G3-769; 3:future-tense G3-742;'
+      morning: '3:sin-or-hans G3-001; 3:de-or-dem G3-002; 3:joining-words G3-971; 2:compound-or-two-words G2-001; 2:compound-words G2-332; 1:alphabetical-order G1-245; 2:word-classes G2-285; 3:commas-in-lists G3-768; 3:words-that-sound-alike G3-771; 3:och-or-att G3-759; 3:capital-or-small-letter G3-769; 3:future-tense G3-742;'
         + '2:synonyms G2-358; 2:compound-words G2-330; 1:long-or-short-vowel G1-729; 2:m-or-mm G2-708; 2:vowel-length-word-pairs G2-706; 2:sj-sound G2-720; 2:tj-sound G2-721; 2:j-sound G2-722;'
         + '2:plural-nouns G2-349; 2:articles-definite-indefinite G2-717; 2:hard-and-soft-vowels G2-719; 2:spoken-and-written-language G2-729; 2:spelling-rules G2-704; 2:two-meanings-in-sentences G2-724',
-      reading: '3:story-evidence G3-738; 3:prepare-reading-aloud G3-737; 3:central-message G3-740; 3:characters-actions G3-739; 3:folk-tale-features G3-751; 3:norse-myths G3-754; 3:know-an-author G3-757;'
+      reading: '3:main-idea-key-details G3-672; 3:events-cause-effect G3-501; 3:kinds-of-traditional-tales G3-979; 3:two-books-one-author G3-981; 3:context-clues G3-973; 3:story-evidence G3-738; 3:prepare-reading-aloud G3-737; 3:central-message G3-740; 3:characters-actions G3-739; 3:folk-tale-features G3-751; 3:norse-myths G3-754; 3:know-an-author G3-757;'
         + '3:poem-rhyme-simile-repetition G3-755; 3:answer-with-evidence G3-760; 3:text-features-search-tools G3-761; 3:search-words G3-762; 3:who-wrote-it-and-why G3-763; 3:take-notes-and-sort G3-764;'
         + '3:maps-diagrams-photos G3-765; 3:revise-a-story G3-750;'
         + '2:read-and-answer G2-254; 2:read-and-answer G2-269; 2:reading-in-phrases G2-710; 2:hard-words-detective G2-712; 2:text-features G2-738; 2:mystery-animal G2-343; 2:compare-two-animals G2-342',
-      phonics: '3:future-tense G3-742; 3:parts-of-speech G3-743; 3:capital-or-small-letter G3-769; 3:end-marks-own-texts G3-767; 3:commas-in-lists G3-768; 3:och-or-att G3-759; 3:words-that-sound-alike G3-771; 3:dictionary-glossary G3-772;'
+      phonics: '3:sin-or-hans G3-001; 3:de-or-dem G3-002; 3:adjective-suffixes-ig-lich G3-984; 3:joining-words G3-971; 3:literal-nonliteral G3-970; 3:future-tense G3-742; 3:parts-of-speech G3-743; 3:capital-or-small-letter G3-769; 3:end-marks-own-texts G3-767; 3:commas-in-lists G3-768; 3:och-or-att G3-759; 3:words-that-sound-alike G3-771; 3:dictionary-glossary G3-772;'
         + '2:spelling-rules G2-704; 2:m-or-mm G2-708; 2:vowel-length-word-pairs G2-706; 2:hard-and-soft-vowels G2-719; 2:sj-sound G2-720; 2:tj-sound G2-721; 2:j-sound G2-722; 2:two-meanings-in-sentences G2-724;'
         + '2:articles-definite-indefinite G2-717; 2:plural-nouns G2-349; 2:spoken-and-written-language G2-729',
-      writing: '3:story-opening G3-744; 3:describe-the-setting G3-745; 3:time-words-in-stories G3-746; 3:dialogue-and-description G3-747; 3:write-a-poem G3-756; 3:comics-and-picture-books G3-758;'
+      writing: '3:story-endings G3-837; 3:paragraphs G3-004; 3:mind-map G3-003; 3:story-opening G3-744; 3:describe-the-setting G3-745; 3:time-words-in-stories G3-746; 3:dialogue-and-description G3-747; 3:write-a-poem G3-756; 3:comics-and-picture-books G3-758;'
         + '3:write-a-letter-or-invitation G3-779; 3:book-review G3-780; 3:write-for-a-reader G3-784;'
         + '2:sentence-boundaries G2-274; 2:describe-a-picture G2-299; 2:describe-a-character G2-734',
-      closing: '1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422; 1:mazes G1-423; 1:mazes G1-424; 1:mazes G1-425; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-414;'
+      closing: '3:literal-nonliteral G3-970; 2:logic-grid G2-345; 3:logic-grids G3-379; 2:logic-grid G2-344; 1:logic-picture-clues G1-349; 2:rhyme-repeat-and-beat G2-768; 1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422; 1:mazes G1-423; 1:mazes G1-424; 1:mazes G1-425; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-414;'
         + '1:find-the-differences G1-415; 1:picture-sudoku G1-158; 2:two-meanings-in-sentences G2-724; 1:rhyming G1-346; 1:read-and-follow G1-342;'
         + '3:words-that-sound-alike G3-771; 3:commas-in-lists G3-768; 3:och-or-att G3-759; 3:capital-or-small-letter G3-769;'
         + '2:synonyms G2-358; 2:m-or-mm G2-708; 2:plural-nouns G2-349; 2:spoken-and-written-language G2-729; 2:vowel-length-word-pairs G2-706; 2:compound-words G2-330; 2:articles-definite-indefinite G2-717;'

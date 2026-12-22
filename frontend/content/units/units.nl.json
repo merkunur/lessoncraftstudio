@@ -11,8 +11,9 @@
    "title": "Plaats en richting",
    "metaTitle": "Rekenen groep 2: Plaats en richting | Lessenserie",
    "metaDescription": "4 lessen in 2 weken: kleuters oefenen op, onder, naast, binnen en buiten, links en rechts, boven, midden en onder en zoeken vormen in een plaat.",
-   "days": 11,
+   "days": 10,
    "weeks": 2,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -550,8 +551,9 @@
    "title": "Groot en klein, lang en kort",
    "metaTitle": "Rekenen groep 2: Groot en klein, lang en kort | Lessenserie",
    "metaDescription": "4 lessen in 2 weken: kleuters vergelijken op grootte, hoogte en lengte, ordenen van klein naar groot, kiezen wat zwaar is en meten hokje voor hokje.",
-   "days": 11,
+   "days": 10,
    "weeks": 2,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -777,8 +779,9 @@
    "title": "Meer, minder en evenveel",
    "metaTitle": "Rekenen groep 2: Meer, minder en evenveel | Lessenserie",
    "metaDescription": "4 lessen in 2 weken: hoeveelheden vergelijken door paren te maken, meer, minder en evenveel, evenveel als ze anders liggen, en één erbij en één eraf.",
-   "days": 11,
+   "days": 10,
    "weeks": 2,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -1339,8 +1342,9 @@
    "title": "Cijfers herkennen en schrijven",
    "metaTitle": "Rekenen groep 2: Cijfers herkennen en schrijven",
    "metaDescription": "4 lessen in 2 weken: kleuters trekken de cijfers 0 tot en met 9 en de getallen tot 10 na, koppelen hoeveelheid en cijfer en kleuren op nummer.",
-   "days": 11,
+   "days": 10,
    "weeks": 2,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -1914,8 +1918,9 @@
    "title": "Patronen en reeksen",
    "metaTitle": "Rekenen groep 2: Patronen en reeksen | Lessenserie",
    "metaDescription": "4 lessen in 2 weken: kleuters zetten AB-, ABC- en AABB-reeksen voort, reeksen met groot-klein en omhoog-omlaag, en vullen ontbrekende stukken van een reeks in.",
-   "days": 11,
+   "days": 10,
    "weeks": 2,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -2089,6 +2094,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 13",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Construeren"
       }
      ],
      "paper": [
@@ -2131,8 +2142,9 @@
    "title": "Sorteren, tellen en turven",
    "metaTitle": "Rekenen groep 2: Sorteren, tellen en turven | Lessenserie",
    "metaDescription": "4 lessen in 2 weken: elke soort tellen, sorteren in drie groepen, aantallen in een tabel en een plaatjesgrafiek zetten, en turfjes zetten en lezen.",
-   "days": 11,
+   "days": 10,
    "weeks": 2,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -2201,6 +2213,12 @@
      "objective": "De leerlingen trekken een lijn van elk plaatje naar de bak waar het in hoort.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Opereren met vormen en figuren"
+      },
+      {
        "rel": "prepares",
        "framework": "Kerndoelen",
        "code": "kerndoel 12",
@@ -2248,6 +2266,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 12",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Verbanden"
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Verbanden"
       }
      ],
      "paper": [
@@ -2353,8 +2383,9 @@
    "title": "Erbij, eraf en eerlijk delen",
    "metaTitle": "Rekenen groep 2: Erbij, eraf en eerlijk delen | Lessenserie",
    "metaDescription": "4 lessen in 2 weken: kleuters voegen hoeveelheden samen, halen weg in het tienraam, luisteren naar rekenverhalen en tekenen ze, en delen eerlijk.",
-   "days": 11,
+   "days": 10,
    "weeks": 2,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -2524,6 +2555,12 @@
      "title": "Eén voor jou, één voor mij: eerlijk delen",
      "objective": "De leerlingen verdelen een stapel eerlijk over de bakken en schrijven op hoeveel elke bak krijgt.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Vermenigvuldigen en delen met hele getallen (tot tenminste 20)"
+      },
       {
        "rel": "prepares",
        "framework": "Kerndoelen",
@@ -4102,7 +4139,7 @@
    "title": "Splitsen en het splitshuis",
    "metaTitle": "Rekenen groep 3: Splitsen en het splitshuis | Lessenserie",
    "metaDescription": "7 lessen in 4 weken: alle splitsingen tot 10 in het splitshuis, het geheel zoeken, verliefde harten, rekenhuisjes, verwisselsommen en waar of niet waar.",
-   "days": 22,
+   "days": 20,
    "weeks": 4,
    "lessons": [
     {
@@ -4301,7 +4338,8 @@
       "words": "Zeg: “Nu weet je de twee delen. Het hele getal is beide delen samen.” Vraag: “Is het hele getal groter of kleiner dan de delen?”",
       "watch": "Kijk of het kind controleert dat het geheel het grootste getal is. Wie het snapt, legt het verband: “Vier en drie is zeven, dus 4 + 3 = 7.”"
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 4,
@@ -4515,7 +4553,8 @@
       "words": "Zeg: “Het =-teken betekent: aan beide kanten is het evenveel.” Vraag: “Is 8 even veel als 5 + 3? Dan klopt het, ook al staat de 8 vooraan.”",
       "watch": "Kijk of het kind elke som echt narekent. Wie dat doet, maakt een foute som goed door één getal te veranderen."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     }
    ]
   },
@@ -4527,9 +4566,9 @@
    "subject": "math",
    "title": "Verdubbelen, halveren en rekenpiramides",
    "metaTitle": "Rekenen groep 3: Verdubbelen en halveren | Lessenserie",
-   "metaDescription": "7 lessen in 4 weken: dubbelsommen en halveren, bijna-dubbelsommen, even en oneven, drie getallen optellen en de rekenpiramide.",
-   "days": 22,
-   "weeks": 4,
+   "metaDescription": "6 lessen in 3 weken: dubbelsommen en halveren, bijna-dubbelen, even en oneven en drie getallen optellen; extra: de rekenpiramide.",
+   "days": 15,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -4579,7 +4618,8 @@
       "words": "Zeg: “Verdubbelen is twee keer zoveel: je doet er nog eens evenveel bij. Halveren is eerlijk in tweeën delen.” Laat het met een spiegel zien bij verdubbelen en met twee bordjes bij halveren.",
       "watch": "Kijk of het kind het label eerst leest. Wie het verschil goed kent, zegt bij elke groep beide: “Het dubbele van 4 is 8, de helft van 4 is 2.”"
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 2,
@@ -4638,6 +4678,7 @@
       "words": "Zeg: “Het dubbele is dezelfde som twee keer: 6 + 6.” Gebruik je vingers: “Vijf en vijf is tien, zes en zes is twaalf.” Vraag bij halveren: “Zijn de twee delen precies even groot?”",
       "watch": "Kijk welke dubbelsommen al uit het hoofd gaan. Wie ze kent, gebruikt ze in de flitsronde: jij zegt 7, zij zeggen 14."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -4695,15 +4736,16 @@
      "note": {
       "mistake": "Bij dubbelen boven de tien tellen kinderen één voor één en maken ze telfouten. Bij halveren van 14 of 18 raden ze.",
       "words": "Zeg: “Het dubbele van 8? Acht en acht: eerst twee naar tien, dan nog zes: zestien.” Laat halveren met MAB of met twee rijen op het rekenrek zien.",
-      "watch": "Kijk of het kind een dubbelsom gebruikt die het al kent. Wie de dubbelen tot 20 kent, is klaar voor de bijna-dubbelsommen."
+      "watch": "Kijk of het kind een dubbelsom gebruikt die het al kent. Wie de dubbelen tot 20 kent, is klaar voor de bijna-dubbelen."
      },
-     "days": 3
+     "withLesson": 2,
+     "days": 0
     },
     {
      "n": 4,
      "point": "1:near-doubles",
-     "title": "Bijna-dubbelsommen",
-     "objective": "De leerlingen gebruiken een dubbelsom die ze kennen, schrijven die op, tellen er één bij en schrijven de uitkomst van de bijna-dubbelsom.",
+     "title": "Bijna-dubbelen: 6 + 7 is 6 + 6 en 1 erbij",
+     "objective": "De leerlingen gebruiken een dubbelsom die ze kennen, schrijven die op, tellen er één bij en schrijven de uitkomst van de som die er net naast ligt.",
      "standards": [
       {
        "rel": "teaches",
@@ -4741,6 +4783,7 @@
       "words": "Zeg bij 6 + 7: “Welke dubbele ken je? Zes en zes is twaalf. Zeven is één meer, dus twaalf en één is dertien.” Laat het op het rekenrek zien: twee rijen van zes en één kraal erbij.",
       "watch": "Kijk of het kind de kleinste van de twee getallen verdubbelt. Wie het snapt, vertelt hoe het rekende: dat is hoofdrekenen."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -4800,7 +4843,8 @@
       "words": "Zeg: “Heeft elk plaatje een maatje? Dan is het aantal even. Blijft er één alleen over? Dan is het oneven.” Laat de groep in tweetallen gaan staan: “Zijn we vandaag een even aantal?”",
       "watch": "Kijk of het kind de regel ook op een getal toepast zonder plaatjes. Wie het snapt, zegt de even getallen tot 20 op: 2, 4, 6, 8 …"
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 6,
@@ -4843,6 +4887,7 @@
       "words": "Zeg: “Eerst twee groepen samen, dan de derde erbij.” Vraag: “Welke twee tel je eerst? Zie je twee die samen een makkelijke som maken?” Laat elke groep na het tellen afvinken.",
       "watch": "Kijk of het kind alle drie de groepen gebruikt. Wie het snel doet, schrijft de som met drie getallen erbij."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -4896,7 +4941,8 @@
       "words": "Zeg: “Een steen rust op de twee stenen eronder. Die twee samen is de steen erboven.” Vraag bij een ontbrekende steen: “De steen erboven is 7, deze is 3. Hoeveel moet er nog bij?”",
       "watch": "Kijk of het kind de top controleert. Wie klaar is, maakt een eigen rekenpiramide met een ontbrekende steen voor een maatje."
      },
-     "days": 2
+     "extra": true,
+     "days": 0
     }
    ]
   },
@@ -4908,9 +4954,9 @@
    "subject": "math",
    "title": "Tellen tot 100 en het honderdveld",
    "metaTitle": "Rekenen groep 3: Tellen tot 100 en het honderdveld",
-   "metaDescription": "11 lessen in 6 weken: verder tellen tot 100, het honderdveld, één meer en één minder, sprongen van 10, 5 en 2, tientallen en eenheden en de getallenlijn tot 50.",
-   "days": 32,
-   "weeks": 6,
+   "metaDescription": "9 lessen in 5 weken: tellen tot 100, het honderdveld, één meer en minder, sprongen van 10, 5 en 2, tientallen en eenheden, de getallenlijn; extra: puzzelstukken.",
+   "days": 25,
+   "weeks": 5,
    "lessons": [
     {
      "n": 1,
@@ -5150,7 +5196,8 @@
       "words": "Zeg: “Naar rechts: één meer. Naar beneden: tien meer. Naar links en naar boven: minder.” Leg een groot honderdveld op de vloer en laat een kind van vak naar vak stappen.",
       "watch": "Kijk of het kind de richting eerst zegt en dan rekent. Wie het goed doet, maakt een eigen puzzelstuk met één getal voor een maatje."
      },
-     "days": 3
+     "extra": true,
+     "days": 0
     },
     {
      "n": 5,
@@ -5213,7 +5260,8 @@
       "words": "Vraag: “Hoeveel stappen zitten er tussen de twee gekleurde vakken? Spring steeds even ver.” Laat het patroon hardop tellen: “5, 10, 15 …”",
       "watch": "Kijk of het kind het patroon in het veld ziet: een kolom, een schuine lijn. Wie het snapt, voorspelt het volgende getal zonder te tellen."
      },
-     "days": 3
+     "extra": true,
+     "days": 0
     },
     {
      "n": 6,
@@ -5263,7 +5311,8 @@
       "words": "Zeg: “Eén minder is één stapje terug op de getallenlijn, één meer is één stapje vooruit.” Vraag bij 20: “Wat komt er voor twintig? Negentien.” Gebruik de getallenlijn of het honderdveld.",
       "watch": "Kijk naar de tientalgrenzen, zoals 39 en 40 of 69 en 70. Wie twijfelt, zoekt het getal op het honderdveld en kijkt naar het vakje links en rechts ervan. Wie het vlot kan, doet hetzelfde met 10 meer en 10 minder."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 7,
@@ -5987,7 +6036,7 @@
    "title": "Verhaaltjessommen en het strokenmodel",
    "metaTitle": "Rekenen groep 3: Verhaaltjessommen tot 20 | Lessenserie",
    "metaDescription": "8 lessen in 4 weken: verhaaltjessommen tot 20 met plaatjes en het strokenmodel: een deel zoeken, vergelijken, drie getallen en zelf de vraag bedenken.",
-   "days": 21,
+   "days": 20,
    "weeks": 4,
    "lessons": [
     {
@@ -6065,7 +6114,7 @@
     {
      "n": 2,
      "point": "1:word-problems",
-     "title": "Verhaalsommen: welk deel ontbreekt?",
+     "title": "Verhaaltjessommen: welk deel ontbreekt?",
      "objective": "De leerlingen zetten de twee bekende getallen in het strookmodel met een vraagteken voor het ontbrekende deel, schrijven een som en het antwoord, tot 20.",
      "standards": [
       {
@@ -6122,8 +6171,8 @@
     {
      "n": 3,
      "point": "1:word-problems",
-     "title": "Verhaalsommen: wat gebeurde er in het midden?",
-     "objective": "De leerlingen lossen verhaalsommen tot 20 op waarin het begin en het eind bekend zijn en de verandering ontbreekt, met een strookmodel en een som.",
+     "title": "Verhaaltjessommen: wat gebeurde er in het midden?",
+     "objective": "De leerlingen lossen verhaaltjessommen tot 20 op waarin het begin en het eind bekend zijn en de verandering ontbreekt, met een strookmodel en een som.",
      "standards": [
       {
        "rel": "teaches",
@@ -6179,8 +6228,8 @@
     {
      "n": 4,
      "point": "1:word-problems",
-     "title": "Verhaalsommen: hoeveel waren er eerst?",
-     "objective": "De leerlingen lossen verhaalsommen tot 20 op waarin het begin ontbreekt, met een strookmodel en een som.",
+     "title": "Verhaaltjessommen: hoeveel waren er eerst?",
+     "objective": "De leerlingen lossen verhaaltjessommen tot 20 op waarin het begin ontbreekt, met een strookmodel en een som.",
      "standards": [
       {
        "rel": "teaches",
@@ -6227,7 +6276,7 @@
       "title": "Verhaalsommen: hoeveel waren er eerst?"
      },
      "note": {
-      "mistake": "Kinderen trekken af omdat er in het verhaal iets weggaat, terwijl ze juist moeten optellen om het begin te vinden. Dit is de moeilijkste soort verhaalsom.",
+      "mistake": "Kinderen trekken af omdat er in het verhaal iets weggaat, terwijl ze juist moeten optellen om het begin te vinden. Dit is de moeilijkste soort verhaaltjessom.",
       "words": "Zeg: “Er gingen er vijf weg en nu zijn er nog acht. Waren er eerst meer of minder dan acht?” Laat het strookmodel invullen: “Acht en vijf samen is het begin.”",
       "watch": "Kijk of het kind redeneert of het begin groter of kleiner moet zijn. Laat kinderen die vastlopen het verhaal achterstevoren naspelen met blokjes."
      },
@@ -6295,7 +6344,8 @@
       "words": "Zeg: “Maak paren tussen de rijen. Hoeveel blijven er over zonder maatje? Dat is het verschil.” Vraag: “Hoeveel meer heeft Sem dan Lotte?”",
       "watch": "Kijk of het kind paren maakt of aftrekt. Wie aftrekt, kan uitleggen waarom: “Negen min zes is drie meer.”"
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 6,
@@ -6350,7 +6400,7 @@
      "n": 7,
      "point": "1:add-three-addends",
      "title": "Drie getallen optellen: zoek eerst 10",
-     "objective": "De leerlingen tellen drie getallen op tot 20 door eerst twee getallen te zoeken die samen 10 zijn, ook in verhaalsommen met een tekening.",
+     "objective": "De leerlingen tellen drie getallen op tot 20 door eerst twee getallen te zoeken die samen 10 zijn, ook in verhaaltjessommen met een tekening.",
      "standards": [
       {
        "rel": "teaches",
@@ -6387,7 +6437,7 @@
       "title": "Verhaalsommen met drie getallen"
      },
      "note": {
-      "mistake": "Kinderen tellen van links naar rechts en missen de verliefde harten. Bij verhaalsommen vergeten ze een van de drie getallen.",
+      "mistake": "Kinderen tellen van links naar rechts en missen de verliefde harten. Bij verhaaltjessommen vergeten ze een van de drie getallen.",
       "words": "Zeg: “Kijk eerst: welke twee zijn samen tien? Die tel je eerst. 7 + 5 + 3: zeven en drie is tien, en vijf is vijftien.” Laat de twee getallen verbinden met een boogje.",
       "watch": "Kijk of het kind de tien zoekt voordat het rekent. Wie dat doet, legt aan een maatje uit waarom het sneller gaat."
      },
@@ -6397,7 +6447,7 @@
      "n": 8,
      "point": "1:word-problems",
      "title": "Teken, reken, antwoord: bedenk zelf de vraag",
-     "objective": "De leerlingen maken een tekening bij verhaalsommen tot 20, schrijven de som en het antwoord, en bedenken zelf een rekenvraag als die ontbreekt.",
+     "objective": "De leerlingen maken een tekening bij verhaaltjessommen tot 20, schrijven de som en het antwoord, en bedenken zelf een rekenvraag als die ontbreekt.",
      "standards": [
       {
        "rel": "teaches",
@@ -6467,9 +6517,9 @@
    "subject": "math",
    "title": "Klokkijken en de kalender",
    "metaTitle": "Rekenen groep 3: Klokkijken en de kalender | Lessenserie",
-   "metaDescription": "7 lessen in 4 weken: klokkijken op het hele en halve uur, wijzers tekenen, de tijd in woorden, gisteren, vandaag en morgen, de maanden en rangtelwoorden.",
-   "days": 22,
-   "weeks": 4,
+   "metaDescription": "6 lessen in 3 weken: klokkijken op het hele en halve uur, wijzers tekenen, de tijd in woorden, gisteren, vandaag en morgen, de maanden; extra: rangtelwoorden.",
+   "days": 15,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -6482,6 +6532,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Tijd"
       }
      ],
      "paper": [
@@ -6527,6 +6583,7 @@
       "words": "Zeg: “Half drie betekent: nog een half uur, dan is het drie uur.” Laat de kleine wijzer bij half drie zien: “Hij staat tussen de twee en de drie, op weg naar de drie.” Zeg: “De grote wijzer op de 12: hele uur. Op de 6: half.”",
       "watch": "Kijk of het kind eerst de grote wijzer bekijkt. Gebruik een klok met tandwielen waarbij de wijzers samen draaien, zodat het kind ziet waar de kleine wijzer staat bij half."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -6584,6 +6641,7 @@
       "words": "Zeg: “De kleine wijzer is kort en wijst het uur. De grote wijzer is lang en wijst de minuten.” Vraag bij half vier: “Waar staat de kleine wijzer: op de drie, op de vier of ertussen?”",
       "watch": "Kijk of de lengte van de wijzers verschilt. Wie het goed doet, zet in tweetallen tijden op een lesklok voor een maatje."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -6597,6 +6655,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Tijd"
       }
      ],
      "paper": [
@@ -6635,7 +6699,8 @@
       "words": "Zeg: “7:30 is zeven uur en dertig minuten. Dat zeggen we als half acht.” Laat een digitale klok en een lesklok naast elkaar zien.",
       "watch": "Kijk of het kind de digitale en de analoge tijd hardop in woorden kan zeggen. Half en het volgende uur blijft lastig: oefen het elke dag even met de klok in de klas."
      },
-     "days": 3
+     "withLesson": 1,
+     "days": 0
     },
     {
      "n": 4,
@@ -6648,6 +6713,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Tijd"
       }
      ],
      "paper": [
@@ -6685,6 +6756,7 @@
       "words": "Zeg: “Half vijf: de grote wijzer staat op de 6 en de kleine wijzer staat tussen de 4 en de 5. Het is nog een half uur tot vijf uur.” Lees de woorden samen voor en laat de kinderen het nadoen op de leerklok.",
       "watch": "Kijk bij half of het kind naar het volgende uur kijkt. Kwart over en kwart voor komen in groep 4. Wie het vlot kan, zegt bij elke klok hoe laat het een uur later is."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -6697,6 +6769,12 @@
        "rel": "teaches",
        "framework": "Kerndoelen",
        "code": "kerndoel 51",
+       "title": "Tijd"
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
        "title": "Tijd"
       },
       {
@@ -6732,6 +6810,7 @@
       "words": "Gebruik elke ochtend de dagenkalender: “Vandaag is het dinsdag. Gisteren was het …? En morgen wordt het …?” Zeg de dagen van de week samen op en laat de rij met dagnamen in de klas hangen, zodat de kinderen het woord kunnen overschrijven.",
       "watch": "Kijk of het kind gisteren en morgen goed zegt voordat het schrijft. Wie het vlot kan, noemt ook eergisteren en overmorgen."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -6744,6 +6823,12 @@
        "rel": "teaches",
        "framework": "Kerndoelen",
        "code": "kerndoel 51",
+       "title": "Tijd"
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
        "title": "Tijd"
       },
       {
@@ -6797,7 +6882,8 @@
       "words": "Zing het maandenliedje en gebruik de verjaardagskalender: “Wie is er jarig in maart? Welke maand komt daarna?” Zeg: “Na december begint een nieuw jaar met januari.”",
       "watch": "Kijk of het kind de maanden kan opzeggen zonder het liedje. Wie het kan, noemt de maand van zijn eigen verjaardag en de maand ervoor."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 7,
@@ -6855,7 +6941,8 @@
       "words": "Zeg: “Een rangtelwoord zegt op welke plaats iets staat: eerste, tweede, derde.” Laat zien dat je het ook zo schrijft: 1e, 2e, 3e. Zet kinderen in een rij voor de deur: “Wie is de vierde?”",
       "watch": "Kijk of het kind bij de vlag begint. Lees de rangtelwoorden voor bij kinderen die nog moeizaam lezen; het gaat om de plaats, niet om het lezen."
      },
-     "days": 3
+     "extra": true,
+     "days": 0
     }
    ]
   },
@@ -6867,9 +6954,9 @@
    "subject": "math",
    "title": "Vormen, meten en grafieken",
    "metaTitle": "Rekenen groep 3: Vormen, meten en grafieken | Lessenserie",
-   "metaDescription": "7 lessen in 4 weken: vlakke figuren en raadsels, tangram, lengte meten met blokjes zonder gaten, en een plaatjesgrafiek en staafgrafiek lezen en maken.",
-   "days": 22,
-   "weeks": 4,
+   "metaDescription": "6 lessen in 3 weken: vlakke figuren en raadsels, lengte meten met blokjes zonder gaten, een plaatjesgrafiek en een staafgrafiek lezen en maken; extra: tangram.",
+   "days": 15,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -6928,7 +7015,8 @@
       "words": "Zeg: “Kijk naar de zijden en de hoeken, niet naar hoe de figuur staat.” Vraag: “Heeft hij vier rechte hoeken? Dan is het een rechthoek. Zijn alle zijden ook nog even lang? Dan is het ook een vierkant.”",
       "watch": "Kijk of het kind zijn keuze uitlegt met zijden en hoeken. Wie dat kan, zoekt in de klas een figuur die er anders uitziet maar dezelfde naam heeft."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 2,
@@ -6980,7 +7068,8 @@
       "words": "Lees het raadsel in stukjes voor: “Ik heb vier zijden. Welke figuren kunnen het zijn? Mijn zijden zijn allemaal even lang. Welke blijft er over?”",
       "watch": "Kijk of het kind alle aanwijzingen gebruikt. Wie het snapt, schrijft zelf een raadsel over een figuur voor een maatje."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 3,
@@ -7021,7 +7110,8 @@
       "words": "Vraag: “Is het stuk even groot als het gat? Past het als je het draait?” Laat het met een echte tangram uitproberen.",
       "watch": "Kijk of het kind op vorm én grootte let. Wie het snel ziet, legt de hele figuur na met de tangram."
      },
-     "days": 2
+     "extra": true,
+     "days": 0
     },
     {
      "n": 4,
@@ -7079,6 +7169,7 @@
       "words": "Zeg: “Meet eerst elk voorwerp en schrijf het aantal hokjes erbij. Daarna pas nummeren: het kleinste getal is het kortst.” Vraag: “Welk voorwerp is het langst? Hoeveel hokjes langer dan het kortste?”",
       "watch": "Kijk of het kind zijn getallen gebruikt om te ordenen. Wie klaar is, meet drie potloden in de klas met blokjes en legt ze op volgorde."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -7130,7 +7221,8 @@
       "words": "Zeg: “Goed meten: begin aan het begin, leg ze precies tegen elkaar aan, geen gaten, niet over elkaar, tot het eind.” Laat het echt doen met paperclips en een lint, en een keer expres fout.",
       "watch": "Kijk of het kind kan zeggen wat er fout is: een gat, een overlap, niet bij het begin. Wie dat kan, meet zelf iets in de klas en laat een maatje controleren."
      },
-     "days": 2
+     "withLesson": 4,
+     "days": 0
     },
     {
      "n": 6,
@@ -7143,6 +7235,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 12",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Verbanden"
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Verbanden"
       }
      ],
      "paper": [
@@ -7182,7 +7286,8 @@
       "words": "Zeg: “Zet je vinger op het begin van de rij en tel tot het eind.” Vraag daarna: “Welke soort komt het meest voor? Hoeveel meer dan de andere?”",
       "watch": "Kijk of het kind ook vragen over de grafiek kan beantwoorden. Maak samen een plaatjesgrafiek van bijvoorbeeld het lievelingsfruit van de groep."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 7,
@@ -7239,6 +7344,7 @@
       "words": "Zeg: “Kijk waar de staaf ophoudt en volg met je vinger opzij naar het getal.” Zeg bij het maken: “Begin onderaan en kleur één vakje per stuk.”",
       "watch": "Kijk of het kind de as gebruikt. Wie het goed doet, maakt met de groep een staafgrafiek, bijvoorbeeld van hoe iedereen naar school komt."
      },
+     "planDays": 3,
      "days": 3
     }
    ]
@@ -7251,9 +7357,10 @@
    "subject": "math",
    "title": "Rekenen tot 20: vlot en slim",
    "metaTitle": "Rekenen groep 4: Rekenen tot 20: vlot en slim | Lessenserie",
-   "metaDescription": "5 lessen in 3 weken: herhaling van rekenen tot 20: hoofdrekenen als dagelijkse routine, kleine som en grote som, rekenhuisjes, verdubbelen en piramides.",
-   "days": 16,
-   "weeks": 3,
+   "metaDescription": "4 lessen in 2 weken: herhaling van rekenen tot 20: hoofdrekenen als dagelijkse routine, kleine som en grote som, rekenhuisjes en verdubbelen; extra: rekenpiramides.",
+   "days": 10,
+   "weeks": 2,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -7305,7 +7412,8 @@
       "words": "Vraag: “Welke sommen weet je gewoon? Welke kun je slim uitrekenen met een som die je al weet?” Geef een voorbeeld: “Ik weet 7 + 7 = 14, dus 7 + 8 is er één meer.” Zeg bij 15 − 8: “Eerst naar 10, dan nog 3 eraf.”",
       "watch": "Noteer per kind welke sommen het nog uittelt; die komen terug in de dagelijkse routine. Zet geen tijd op dit blad. Geef wie alles vlot weet een paar sommen op het bord met het vakje vooraan of in het midden (☐ + 7 = 13)."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 2,
@@ -7350,6 +7458,7 @@
       "words": "Zeg: “Kijk eerst naar de kleine som. 3 + 4 = 7. Wat is er anders in de grote som?” Laat ze antwoorden: “Er staat een tiental voor.” Zeg dan: “Het tiental blijft staan, de eenheden reken je net als in de kleine som.” Laat 13 en 4 even op het rekenrek of met MAB zien.",
       "watch": "Vraag na een rijtje: “Hoe hielp de kleine som je?” Een kind dat het verband kan uitleggen, bedenkt zelf een tweede grote som bij dezelfde kleine som (23 + 4). Wie blijft tellen, legt de grote som met een tienstaaf en losse blokjes."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -7410,7 +7519,8 @@
       "words": "Vraag: “Welk getal op het dak is het geheel? Welke twee zijn de delen?” Zeg: “De twee delen samen zijn het geheel. Het geheel min het ene deel is het andere deel.” Laat ze bij elke minsom met hun vinger op het geheel beginnen.",
       "watch": "Kijk of elke minsom met het grootste getal begint. Gaat dat mis, dek dan op een splitsing één deel af en vraag: “Hoeveel zit er nog onder mijn hand?” Wie het vlot kan, maakt een eigen rekenhuisje tot 20 voor een buurman."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 4,
@@ -7468,7 +7578,8 @@
       "words": "Zeg: “Verdubbelen is hetzelfde getal er nog een keer bij: zes en nog eens zes.” Zeg bij halveren: “De helft is twee gelijke delen. Is het ene deel net zo groot als het andere?” Wijs bij elke machine eerst het woord aan: “Wat doet deze machine met elk getal?”",
       "watch": "Kijk wie de dubbelen tot 10 + 10 zonder tellen weet. Wie nog telt, laat het dubbele zien op twee handen of op het rekenrek met twee rijen. Controleer bij de machine de vakjes waar het antwoord al gegeven is en het begingetal ontbreekt; daar moet het kind terugdenken."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 5,
@@ -7522,7 +7633,8 @@
       "words": "Wijs met twee vingers onder één steen: “Deze steen staat op deze twee. Hij is hun som.” Vraag bij het tweede blad: “Op deze steen staat 15. Eronder staat 8. 8 en hoeveel is 15?” Zeg: “Naar boven tel je op, naar beneden trek je af.”",
       "watch": "Vraag bij een vreemde uitkomst: “Kan een steen onderin groter zijn dan de steen erboven?” Een kind dat dat zelf ziet, controleert de hele piramide nog eens van onder naar boven. Wie klaar is, maakt een eigen piramide met een top die niet boven de 20 komt."
      },
-     "days": 2
+     "extra": true,
+     "days": 0
     }
    ]
   },
@@ -7534,9 +7646,10 @@
    "subject": "math",
    "title": "Getallen tot 100",
    "metaTitle": "Rekenen groep 4: Getallen tot 100 | Lessenserie",
-   "metaDescription": "12 lessen in 7 weken: bundelen in tientallen, getallen tot 100 vergelijken en ordenen, 10 meer en 10 minder, het honderdveld en de getallenlijn.",
-   "days": 36,
-   "weeks": 7,
+   "metaDescription": "10 lessen in 4 weken: bundelen in tientallen, getallen tot 100 vergelijken en ordenen, 10 meer en 10 minder, het honderdveld en de getallenlijn.",
+   "days": 20,
+   "weeks": 4,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -7587,6 +7700,7 @@
       "words": "Zeg: “Tien eenheden zijn samen één tiental. Omcirkel er precies tien. Tel na.” Zeg daarna: “Wat in de cirkel zit, is nu een tiental. Tel alleen de eenheden die erbuiten liggen.” Vraag: “Kun je nog een tiental maken? Hoe weet je dat?”",
       "watch": "Laat de kinderen eerst echte blokjes of rietjes bundelen met een elastiekje; het blad komt na de handen. Kijk wie na het bundelen alleen de losse eenheden telt en wie alles opnieuw telt. Wie het vlot kan, legt een getal tot 100 zelf met tienstaven en blokjes."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -7652,6 +7766,7 @@
       "words": "Zeg: “In vierendertig hoor je eerst de vier, maar je schrijft eerst de drie van de tientallen.” Vraag: “Eindigt het woord op -tien of op -tig?” Laat de kinderen het einde van het woord onderstrepen voordat ze omcirkelen. Spel samen de lastige tientallen: veertig, tachtig, negentig.",
       "watch": "Luister terwijl een kind de keuzes hardop leest. Wie bij 34 “drieënveertig” kiest, legt het getal met tienstaven en blokjes en zegt het daarna. Let op het trema: drieëntwintig, tweeëndertig."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -7703,6 +7818,7 @@
       "words": "Zeg: “Kijk eerst naar de tientallen. Meer tientallen is een groter getal. Alleen als de tientallen gelijk zijn, kijk je naar de eenheden.” Lees het teken als een zin: “41 is groter dan 29.” Zeg: “De open kant wijst naar het grootste getal.”",
       "watch": "Houd twee vragen uit elkaar: weet het kind welk getal groter is, en kent het het teken? Laat de hele zin hardop zeggen voor het omcirkelen. Bij het ordenen: laat de kinderen de drie getallen eerst op de getallenlijn aanwijzen."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -7754,7 +7870,8 @@
       "words": "Vraag: “10 meer dan 34. Welk cijfer verandert? Welk cijfer blijft hetzelfde?” Zeg: “10 meer is één tiental meer. De eenheden blijven staan.” Laat het daarna controleren op het honderdveld: één rij omlaag.",
       "watch": "Kijk wie nog per één telt. Let op getallen onder 20 en boven 90: 10 minder dan 13 en 10 meer dan 87. Wie het vlot kan, zegt een rij hardop: “34, 44, 54 …” en terug."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 5,
@@ -7811,7 +7928,8 @@
       "words": "Laat een vinger langs een kolom gaan en lees samen: “4, 14, 24, 34. Wat blijft hetzelfde? Wat verandert?” Zeg: “Naar rechts is 1 meer, naar links 1 minder. Omlaag is 10 meer, omhoog 10 minder.” Vraag bij elk getal op het stuk: “Klopt dit getal met zijn buren?”",
       "watch": "Kijk of het kind elk getal met een buur controleert of alleen gokt. Wie links en rechts goed doet maar boven en onder mist, krijgt een paar dagen het hele honderdveld naast het blad. Wie klaar is, maakt een eigen puzzelstuk met één fout voor een ander."
      },
-     "days": 3
+     "extra": true,
+     "days": 0
     },
     {
      "n": 6,
@@ -7870,6 +7988,7 @@
       "words": "Laat elke sprong hardop zeggen: “Omlaag is 10 meer: 34, 44. Naar rechts is 1 meer: 45.” Vraag: “Eén rij omhoog. Wordt het getal groter of kleiner? Kijk maar op het honderdveld.” Laat na elke pijl het tussengetal opschrijven.",
       "watch": "Kijk wie het honderdveld nodig heeft en wie de sprong in het hoofd maakt. Controleer eerst de pijlen omhoog: wie daar optelt, denkt “hoger is meer”, zoals bij een thermometer. Bij het geheime getal moeten beide pijlenreeksen hetzelfde hokje geven; laat het kind dat als controle gebruiken."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -7922,7 +8041,8 @@
       "words": "Zeg: “Eerst springen we omlaag, met hele rijen. Elke rij is 10.” Vraag daarna: “Nu nog naar rechts. Hoeveel stapjes van 1?” Laat de kinderen het samen zeggen: “Van 23 naar 57 is 3 rijen omlaag en 4 naar rechts: 34 verder.”",
       "watch": "Kijk of het kind bij de eerste sprong het beginhokje overslaat. Vraag wie het vlot kan: “Kun je het ook zonder honderdveld? Hoeveel tientallen verschillen de getallen, en hoeveel eenheden?” Zo ligt de stap naar de lege getallenlijn klaar."
      },
-     "days": 3
+     "withLesson": 6,
+     "days": 0
     },
     {
      "n": 8,
@@ -7981,6 +8101,7 @@
       "words": "Vraag eerst: “Waar begint deze lijn? Hoeveel is één sprongetje waard?” Zeg: “Zoek het gedrukte getal dat het dichtst bij de pijl staat. Tel vanaf daar verder of terug.” Controleer samen: “Ligt jouw getal tussen de twee gedrukte getallen eromheen?”",
       "watch": "Een antwoord als 3 op een lijn van 40 tot 60 laat zien dat het kind de gedrukte getallen niet gebruikt. Laat elk kind eerst het begingetal en de grootte van een sprong noemen. Wie het kan, wijst ook de getallen tussen de streepjes aan, zoals 45."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -8032,7 +8153,8 @@
       "words": "Vraag: “Welke twee getallen staan er al? Hoeveel streepjes zitten ertussen? Met hoeveel springt de lijn dus?” Zeg: “Controleer je sprong bij het volgende gedrukte getal. Kom je daar precies uit?”",
       "watch": "Kijk of het kind de sprong vindt voordat het gaat invullen. Wie per één blijft tellen, legt twee gedrukte getallen op de lijn naast elkaar en telt de streepjes ertussen. Wie klaar is, maakt een lijn die met sprongen van 5 vanaf 35 telt."
      },
-     "days": 3
+     "withLesson": 8,
+     "days": 0
     },
     {
      "n": 10,
@@ -8093,7 +8215,8 @@
       "words": "Vraag na het blad: “Laten al jouw vakken hetzelfde getal zien? Bewijs het maar.” Zeg: “47 is vier tientallen en zeven eenheden. Laat me de tientallen zien op je tienstroken: vier volle stroken.” Lees het getal samen in woorden: zevenenveertig.",
       "watch": "Gebruik het blad als korte peiling: welk vak blijft leeg of komt als laatste? Dat vak vertelt wat je dit kind nu moet leren. Wie alles goed heeft, kiest morgen zelf het getal van de dag voor de klas."
      },
-     "days": 2
+     "start": "Geen aparte les: doe het getal van de dag elke dag 5 minuten, als start van de rekenles.",
+     "days": 0
     },
     {
      "n": 11,
@@ -8158,6 +8281,7 @@
       "words": "Zeg: “Zeg het getal waar je bent. Doe er in je hoofd 5 bij. Zoek dat getal en trek dan pas de lijn.” Tel samen met sprongen op het honderdveld en vraag: “Wat valt je op aan de eenheden?” Probeer ook met tien vanaf 3: “3, 13, 23 …”",
       "watch": "Stop een kind halverwege de tekening en vraag wat er nu komt. Wie het rijtje opnieuw vanaf 5 opzegt, kent een liedje; verder tellen vanaf 35 is de vaardigheid. Eindig met een mondelinge ronde die niet bij 0 begint, zoals “65, 70, 75 …”."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -8230,7 +8354,8 @@
       "words": "Wijs aan en vraag: “Hoeveel is één streepje op deze lijn?” Tel samen hardop mee langs de lijn en stop bij een pijl: “… 30, 35, 40. Hoeveel verder is dit streepje?” Vraag: “Op welke cijfers eindigen de getallen als je met vijf telt?” (5 en 0)",
       "watch": "Kijk wie een rij controleert met het patroon: “Dit kan niet, het eindigt op 3.” Wijs ook een pijl in het midden aan, bij 65; wie alleen vanaf het begin kan tellen, kent een liedje, nog geen telling. Laat wie klaar is een lijn tekenen met sprongen van 2."
      },
-     "days": 3
+     "withLesson": 11,
+     "days": 0
     }
    ]
   },
@@ -8243,8 +8368,9 @@
    "title": "Rekenen tot 100: tientallen en eenheden",
    "metaTitle": "Rekenen groep 4: Rekenen tot 100 | Lessenserie",
    "metaDescription": "8 lessen in 4 weken: tientallen erbij en eraf, eenheden erbij en eraf, over het tiental, splitsen in tientallen en eenheden en inwisselen met MAB.",
-   "days": 19,
+   "days": 20,
    "weeks": 4,
+   "endDays": 4,
    "lessons": [
     {
      "n": 1,
@@ -8282,6 +8408,7 @@
       "words": "Vraag: “Hoeveel tientallen zitten er in 34? Drie. Er komen twee tientallen bij. Hoeveel tientallen zijn het nu? En de eenheden?” Tel samen met tientallen vanaf het getal: “34, 44, 54.” Zeg: “Alleen de tientallen veranderen.”",
       "watch": "Kijk wie per één telt en wie het cijfer van de eenheden verandert. Een kind dat 30 + 20 weet maar 34 + 20 niet, legt het getal nog een paar keer met MAB en legt er hele tienstaven bij of haalt ze weg."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -8321,7 +8448,8 @@
       "words": "Zeg: “70 is zeven tienstaven. Er gaan er drie af. Streep er drie door.” Vraag: “Hoeveel staven blijven er over? Hoeveel is dat?” Laat ze zeggen: “Zeven tientallen min drie tientallen is vier tientallen: 40.”",
       "watch": "Kijk of het aantal doorgestreepte staven klopt met het tweede getal van de som. Wie 4 schrijft in plaats van 40, telt de overgebleven staven nog eens per tien: “10, 20, 30, 40.” Wie het vlot kan, rekent 90 − 60 zonder staven en zegt de bijbehorende kleine som erbij."
      },
-     "days": 2
+     "withLesson": 1,
+     "days": 0
     },
     {
      "n": 3,
@@ -8360,6 +8488,7 @@
       "words": "Zeg: “43 + 5. Kijk naar de eenheden: 3 + 5 = 8. De tientallen blijven staan.” Vraag: “Welke kleine som zit erin?” Laat ze zeggen: “Vier tientallen blijven vier tientallen.”",
       "watch": "Kijk wie de kleine som herkent en wie telt. Wie het tientallen-cijfer verandert, legt het getal met MAB en voegt alleen losse blokjes toe of haalt ze weg. Dit blad blijft binnen het tiental; let daarom al op wie bij 47 + 5 zou vastlopen, dat komt in de volgende les."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -8399,7 +8528,8 @@
       "words": "Vraag: “Hoeveel heb je nodig om van 38 naar 40 te komen?” Zeg: “Eerst 2 naar het tiental, dan de rest: 3. Van 40 is dat 43.” Laat ze de splitsing van 5 in 2 en 3 hardop zeggen, net als bij rekenen tot 20.",
       "watch": "Kijk of het kind weet hoeveel er nodig is tot het volgende tiental; dat is de sleutel. Wie twijfelt, oefent eerst “hoeveel tot 40, tot 70, tot 90”. Wie het vlot kan, doet de minsom terug over het tiental: 43 − 5, eerst naar 40."
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     },
     {
      "n": 5,
@@ -8438,7 +8568,8 @@
       "words": "Zeg: “Eerst de tientallen: 30 + 20 = 50. Dan de eenheden: 4 + 5 = 9. Nu samen: 50 en 9 is 59.” Vraag: “Is 59 meer of minder dan 100? Kan 509 dan kloppen?” Laat de twee getallen eerst met MAB leggen en de staven bij elkaar schuiven.",
       "watch": "Kijk naar de laatste stap: zet het kind tientallen en eenheden goed samen? Als de eenheden samen 10 of meer zijn, gaat er vaak iets mis; laat dan zien dat er een nieuw tiental bij komt. Wie het vlot kan, zegt de som in één keer: “34 + 25, dat is 59.”"
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     },
     {
      "n": 6,
@@ -8482,7 +8613,8 @@
       "words": "Zeg: “Eerst de staven bij elkaar: hoeveel tientallen zijn het? Dan de blokjes: hoeveel eenheden?” Vraag: “Hoe schrijf je dat? Welk cijfer komt vooraan?” Zeg het getal samen: “zeven en veertig: zevenenveertig, en je schrijft eerst de 4.”",
       "watch": "Laat de som eerst met echt MAB leggen; het blad komt na de handen. Kijk wie de staven per tien telt en wie ze per één telt. Dit blad gaat nooit over het tiental; dat komt in de volgende les."
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     },
     {
      "n": 7,
@@ -8527,7 +8659,8 @@
       "words": "Zeg: “Zijn er tien stippen of meer? Omcirkel er tien. Die tien zijn samen één tiental: teken er een streep voor.” Vraag: “Hoeveel stippen liggen er nog los? Hoeveel strepen heb je nu?” Laat ze de inwisseling ook met echte blokjes en een tienstaaf doen.",
       "watch": "Kijk bij elke som of het aantal strepen na het inwisselen één meer is. Antwoorden met drie cijfers laten een gemiste inwisseling zien. Wie het vlot kan, tekent niet meer alle stippen en zegt: “6 en 7 is 13, dat is een tiental en 3.”"
      },
-     "days": 2
+     "withLesson": 6,
+     "days": 0
     },
     {
      "n": 8,
@@ -8576,7 +8709,8 @@
       "words": "Zeg: “Ik moet er 7 eenheden af halen en ik heb er maar 2. Ik wissel een tiental in voor tien eenheden. Nu heb ik er 12.” Vraag: “Hoeveel tientallen heb je nog na het inwisselen?” Laat ze eerst het ja/nee-vakje invullen: “Zijn er genoeg eenheden?”",
       "watch": "Controleer de sommen waarin het tweede getal meer eenheden heeft. Wie het verschil van de cijfers opschrijft, breekt een paar keer een echte tienstaaf in losse blokjes. Het blad met blokken weghalen heeft geen inwisseling; gebruik het om te zien wie aftrekken met MAB al vlot kan."
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     }
    ]
   },
@@ -8588,7 +8722,7 @@
    "subject": "math",
    "title": "De lege getallenlijn",
    "metaTitle": "Rekenen groep 4: De lege getallenlijn | Lessenserie",
-   "metaDescription": "5 lessen in 3 weken: optellen en aftrekken tot 100 met sprongen op de lege getallenlijn, hoofdrekenen tot 100, rekenpiramides en het rekendoolhof.",
+   "metaDescription": "4 lessen in 3 weken: optellen en aftrekken tot 100 met sprongen op de lege getallenlijn en hoofdrekenen tot 100; extra: rekenpiramides en het rekendoolhof.",
    "days": 15,
    "weeks": 3,
    "lessons": [
@@ -8640,6 +8774,7 @@
       "words": "Zeg: “Zet eerst het begingetal op de lijn. Spring dan met tientallen, daarna met eenheden.” Vraag bij elke sprong: “Hoe groot is deze sprong? Waar kom je uit?” Laat ze het getal onder elke landing schrijven: “Plus springt naar rechts, min springt naar links.”",
       "watch": "Kijk of de kinderen grote sprongen maken of nog per één springen. De lijn hoeft niet op schaal; een sprong van 10 mag gewoon groter getekend zijn dan een sprong van 3. Wie het vlot kan, maakt dezelfde som met minder sprongen, bijvoorbeeld 35 + 29 als 35 + 30 − 1."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -8685,7 +8820,8 @@
       "words": "Zeg: “47 staat op de lijn. Eerst 20 erbij: 67. Dan 6 erbij. Hoeveel tot 70? 3. Dan nog 3: 73.” Vraag: “Heb je het hele tweede getal gesprongen? Tel je sprongen eens op.”",
       "watch": "Controleer of de sprongen samen het tweede getal zijn. Een kind dat de eenheden over het tiental in twee stukjes splitst (3 en 3), rekent slim; laat het dat aan de klas uitleggen. Wie nog vastloopt, gebruikt een paar dagen de getallenlijn met tientallen gedrukt."
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     },
     {
      "n": 3,
@@ -8730,7 +8866,8 @@
       "words": "Zeg: “Bij min spring je terug, naar links.” Doe het voor: “63, 20 terug is 43. Dan 8 terug: eerst 3 naar 40, dan nog 5: 35.” Vraag: “Waar kom je uit? Dat getal is je antwoord.”",
       "watch": "Kijk naar de richting van de pijltjes boven de sprongen. Wie het vlot kan, probeert een andere route: 63 − 30 + 2. Laat dat kind vertellen waarom je er 2 bij moet doen."
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     },
     {
      "n": 4,
@@ -8775,6 +8912,7 @@
       "words": "Vraag bij elke som: “Hoe zou jij springen op de lege getallenlijn?” Zeg: “Denk eerst aan de tientallen, dan aan de eenheden. Moet je over een tiental?” Laat een paar kinderen hun manier hardop vertellen.",
       "watch": "Laat kinderen die vastlopen de lijn er klein naast tekenen; dat is geen terugval maar een hulp. Noteer welke soort som nog misgaat (min over het tiental is meestal de lastigste) en neem die op in de dagelijkse routine."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -8830,7 +8968,8 @@
       "words": "Zeg bij de piramide: “Elke steen is de som van de twee stenen eronder.” Zeg bij het doolhof: “Je begint met het getal van de kiepwagen. Schrijf na elk bord het nieuwe getal in het vakje.” Vraag als de weg niet uitkomt: “Bij welk bord ging het mis? Reken dat bord nog eens na.”",
       "watch": "Kijk of de kinderen hun tussengetallen opschrijven; zonder die getallen kun je de fout niet terugvinden. Wie op het getal van de kraan uitkomt, controleert nog één bord met de lege getallenlijn. Een kind dat klaar is, bedenkt een eigen doolhof van drie borden."
      },
-     "days": 2
+     "extra": true,
+     "days": 0
     }
    ]
   },
@@ -8843,8 +8982,9 @@
    "title": "Verhaaltjessommen tot 100",
    "metaTitle": "Rekenen groep 4: Verhaaltjessommen tot 100 | Lessenserie",
    "metaDescription": "4 lessen in 2 weken: verhaaltjessommen tot 100 met het strokenmodel: vraag, som en antwoord, hoeveel er eerst waren, vergelijken en twee stappen.",
-   "days": 11,
+   "days": 10,
    "weeks": 2,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -8895,6 +9035,7 @@
       "words": "Laat ze bij elk verhaal drie dingen zeggen: “Wat weet ik? Wat wil ik weten? Welke som past erbij?” Zeg bij het strokenmodel: “De lange strook is het geheel. De stukken eronder zijn de delen. Waar komt het vraagteken?” Vraag bij het antwoord: “Past jouw antwoord in het verhaal?”",
       "watch": "Kijk of het vraagteken op de goede plek in de strook staat; dat laat zien of het kind het verhaal begrijpt. Lees met kinderen die moeite hebben met lezen het verhaal voor, want het gaat hier om rekenen. Wie klaar is, bedenkt een tweede vraag bij hetzelfde verhaal."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -8940,6 +9081,7 @@
       "words": "Vraag: “Weten we hoeveel er aan het begin waren? Waar staat dan het vraagteken?” Zeg: “Het geheel is 42. Eén deel is 15. Het andere deel is het begin.” Laat ze het verhaal na het rekenen opnieuw vertellen met hun antwoord erin: “Ze had er 27 en kreeg er 15 bij. Dat is 42.”",
       "watch": "Kijk of het vraagteken aan het begin van de strook staat. Het terugvertellen met het antwoord is de beste controle; laat elk kind dat bij minstens één verhaal doen. Wie het vlot kan, verzint zelf een verhaal waarin het begin onbekend is."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -8985,6 +9127,7 @@
       "words": "Wijs de twee stroken aan: “Deze strook is van Sem, deze van Noor. Waar zijn ze even lang? Het stippelstuk is wat Noor meer heeft.” Vraag: “Is het verschil een deel of het geheel?” Zeg: “Meer of minder: het verschil vind je met een minsom of door op te tellen tot het grootste getal.”",
       "watch": "Kijk of het kind het vraagteken in het stippelstuk zet. Wie dat goed doet, mag kiezen tussen aftrekken en optellen tot het grootste getal; beide zijn goed. Laat twee kinderen met een verschillende aanpak hun som naast elkaar zetten."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -9030,6 +9173,7 @@
       "words": "Vraag: “Wat moet je eerst weten voordat je de vraag kunt beantwoorden?” Zeg: “Reken eerst de eerste stap uit en schrijf die op. Dat getal neem je mee naar de tweede stap.” Vraag aan het eind: “Geeft je antwoord nu echt antwoord op de vraag?”",
       "watch": "Kijk of het vakje van de eerste stap gevuld is; daar zie je waar het misgaat. Laat kinderen die vastlopen het verhaal met een strook per stap tekenen. Wie het vlot kan, vertelt het verhaal na met beide uitkomsten erin."
      },
+     "planDays": 2,
      "days": 2
     }
    ]
@@ -9042,9 +9186,10 @@
    "subject": "math",
    "title": "Figuren, blokken en symmetrie",
    "metaTitle": "Rekenen groep 4: Figuren, blokken en symmetrie | Lessenserie",
-   "metaDescription": "6 lessen in 3 weken: vlakke figuren sorteren, ruimtefiguren om ons heen, vlakken, ribben en hoekpunten, spiegellijnen, spiegeltekeningen en tangram.",
-   "days": 17,
-   "weeks": 3,
+   "metaDescription": "5 lessen in 2 weken: vlakke figuren sorteren, ruimtefiguren om ons heen, vlakken, ribben en hoekpunten, spiegellijnen en spiegeltekeningen; extra: tangram.",
+   "days": 10,
+   "weeks": 2,
+   "endDays": 1,
    "lessons": [
     {
      "n": 1,
@@ -9090,6 +9235,7 @@
       "words": "Zeg: “Zet een stip bij de zijde waar je begint. Tel elke rechte zijde, rondom, tot je weer bij je stip bent.” Vraag: “Is dit ook een vijfhoek? Hoeveel zijden heeft hij? Hoeveel hoekpunten?” Gebruik de woorden zijde, hoekpunt, driehoek, vierhoek, vijfhoek, zeshoek.",
       "watch": "Kijk of het kind een begin-stip zet en rondom telt. Wie aan de vorm blijft hangen, krijgt een scheve vierhoek en een vierkant naast elkaar en telt bij allebei de zijden. Wie het vlot kan, tekent zelf een vreemde zeshoek op ruitjespapier."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -9136,7 +9282,8 @@
       "words": "Zeg: “Een cirkel is plat, een bol kun je vastpakken.” Vraag: “Heeft hij een punt? Rolt hij? Heeft hij platte vlakken?” Laat echte voorwerpen uit de klas rondgaan: een tennisbal, een melkpak, een blikje, een feesthoedje.",
       "watch": "Luister of de kinderen de namen van de ruimtefiguren gebruiken of de platte namen. Wie twijfelt tussen kegel en piramide, telt de punten en kijkt naar de grondvlakken: rond of met hoeken. Wie klaar is, zoekt in de klas nog drie voorwerpen bij één figuur."
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     },
     {
      "n": 3,
@@ -9195,7 +9342,8 @@
       "words": "Zeg: “Een vlak is plat, je kunt er je hand op leggen. Een ribbe is waar twee vlakken elkaar raken. Een hoekpunt is waar ribben samenkomen.” Vraag: “Welke vlakken zie je niet op de tekening? Hoeveel zitten er achter en onder?”",
       "watch": "Laat de kinderen eerst een echte kubus en balk in de hand nemen en met een stift of een stukje plakband elk geteld vlak of elke ribbe markeren. Kijk wie op de tekening alleen de zichtbare delen telt. Wie het vlot kan, vergelijkt kubus en balk: “Wat is hetzelfde, wat is anders?”"
      },
-     "days": 2
+     "withLesson": 2,
+     "days": 0
     },
     {
      "n": 4,
@@ -9251,7 +9399,8 @@
       "words": "Zeg: “Een spiegellijn is een vouwlijn. Vouw je langs de lijn, dan valt de ene helft precies op de andere.” Vraag: “Als je hier een spiegel zet, zie je dan de andere helft?” Laat een rechthoek van papier langs de schuine lijn vouwen.",
       "watch": "Houd een spiegeltje of papier om te vouwen bij de hand. Kijk wie bij de schuine lijn twijfelt en het dan uitprobeert. Wie het vlot kan, zoekt in de klas iets met een spiegellijn en iets zonder."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 5,
@@ -9302,7 +9451,8 @@
       "words": "Zeg: “Tel vanaf de spiegellijn. Ligt dit hokje twee hokjes van de lijn, dan ligt zijn spiegelbeeld ook twee hokjes van de lijn, aan de andere kant.” Vraag bij het overtrekken: “Welk deel hoort bij dit deel aan de overkant?”",
       "watch": "Kijk of het kind vanaf de spiegellijn telt of vanaf de rand. Een spiegeltje op de lijn laat meteen zien of het klopt. Wie klaar is, maakt in een leeg rooster een eigen halve tekening voor een buurman."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 6,
@@ -9342,7 +9492,8 @@
       "words": "Zeg: “Hier moet de figuur precies zo liggen als de schaduw. Gedraaid of gespiegeld telt niet.” Vraag: “Waar wijst de punt van de grote driehoek? En in de schaduw?” Laat ze één stuk tegelijk vergelijken.",
       "watch": "Kijk of het kind één herkenbaar stuk kiest en dat in alle oplossingen opzoekt; dat is een goede aanpak. Leg echte tangramstukken klaar voor wie twijfelt. Wie het vlot kan, legt de schaduw zelf na met de stukken."
      },
-     "days": 2
+     "extra": true,
+     "days": 0
     }
    ]
   },
@@ -9354,9 +9505,11 @@
    "subject": "math",
    "title": "Keersommen en de tafels van 1 tot en met 5 en 10",
    "metaTitle": "Rekenen groep 4: Keersommen en de eerste tafels",
-   "metaDescription": "11 lessen in 7 weken: herhaald optellen wordt keer, rijen en kolommen, sprongen van 3 en 4, verwisselen, en de tafels van 2, 3, 4, 5 en 10.",
-   "days": 33,
-   "weeks": 7,
+   "metaDescription": "9 lessen in 5 weken: herhaald optellen wordt keer, rijen en kolommen, verwisselen, en de tafels van 2, 3, 4, 5 en 10; extra: rijen en kolommen van vierkanten.",
+   "days": 25,
+   "weeks": 5,
+   "endDays": 4,
+   "remark": "Oefen na dit blok elke dag 5 minuten de tafels, tot het eind van het schooljaar.",
    "lessons": [
     {
      "n": 1,
@@ -9409,7 +9562,8 @@
       "words": "Zeg: “Hoeveel groepen zijn er? Hoeveel zitten er in elke groep?” Lees de keersom als een zin: “3 keer 4: drie groepjes van vier.” Zeg: “Het eerste getal is hoe vaak, het tweede is hoeveel in elke groep.”",
       "watch": "Kijk of de herhaalde optelling evenveel termen heeft als er groepen zijn. Laat wie twijfelt de groepjes met fiches leggen in bakjes. Wie het vlot kan, bedenkt bij 5 × 2 een eigen plaatje."
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     },
     {
      "n": 2,
@@ -9466,6 +9620,7 @@
       "words": "Zeg: “Een rij loopt van links naar rechts, zoals de kinderen naast elkaar in de rij. Een kolom gaat van boven naar beneden.” Vraag: “Hoeveel rijen? Hoeveel zitten er in elke rij?” Lees de som: “3 rijen van 5: 3 keer 5.”",
       "watch": "Laat wie twijfelt een rij omkaderen met een kleur. Bij het kiezen van een rooster: kijk of het kind beide getallen controleert of alleen één. Wie klaar is, tekent zelf een rooster bij 4 × 3."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -9511,7 +9666,8 @@
       "words": "Zeg: “Leg je liniaal precies op twee streepjes tegenover elkaar en trek dan pas de lijn.” Vraag: “Hoeveel vierkanten zitten in één rij? Hoeveel rijen zijn er?” Tel samen rij voor rij: “5, 10, 15. Dat is 3 keer 5.”",
       "watch": "Kijk eerst naar de lijnen: zijn de vierkanten even groot? Wie scheef trekt, oefent het met een liniaal op ruitjespapier. Wie het optellen per rij vlot doet, schrijft de keersom erbij zonder te tellen."
      },
-     "days": 2
+     "extra": true,
+     "days": 0
     },
     {
      "n": 4,
@@ -9574,7 +9730,8 @@
       "words": "Zeg: “Zeg het getal waar je bent en doe er 3 bij. Controleer met het getal dat al gegeven is.” Tel samen hardop en klap bij elke sprong. Vraag: “Welk getal komt na 12 als je met 4 telt? Hoe weet je dat?”",
       "watch": "Kijk of het kind de gegeven getallen gebruikt om zichzelf te controleren. Wie het rijtje van 4 vlot kan, ziet dat het telkens het dubbele van het rijtje van 2 is. Laat de telrijen terugkomen in de dagelijkse rekenroutine."
      },
-     "days": 3
+     "start": "Geen aparte les: tel met sprongen van 3 en van 4 als start van les 10 en les 11.",
+     "days": 0
     },
     {
      "n": 5,
@@ -9619,7 +9776,8 @@
       "words": "Zeg: “We beginnen altijd bij 0. Elke sprong is even groot.” Vraag: “Waar land je na de eerste sprong? Na de tweede?” Laat ze zeggen: “Drie sprongen van 4: 4, 8, 12. 3 keer 4 is 12.”",
       "watch": "Kijk of de eerste sprong bij 0 begint. Wie het nummer van de sprong opschrijft, zet het aantal sprongen boven de boogjes en de landingen eronder. Wie het vlot kan, vertelt welke keersom bij een getekende lijn hoort."
      },
-     "days": 2
+     "withLesson": 1,
+     "days": 0
     },
     {
      "n": 6,
@@ -9668,7 +9826,8 @@
       "words": "Laat een rooster van papier zien en draai het een kwartslag: “Zijn er stippen bij gekomen of weggegaan?” Zeg: “3 rijen van 4 of 4 rijen van 3: het zijn er evenveel. Dat noemen we een wisselsom.” Vraag: “Welke van de twee kun jij het makkelijkst uitrekenen?”",
       "watch": "Kijk of het kind bij het tweede rooster opnieuw telt of meteen het eerste totaal gebruikt. Leg uit dat de tafels daardoor de helft minder werk zijn. Wie het vlot kan, noemt bij een tafelsom meteen de wisselsom."
      },
-     "days": 3
+     "withLesson": 2,
+     "days": 0
     },
     {
      "n": 7,
@@ -9719,6 +9878,7 @@
       "words": "Zeg: “De tafel van 2 is verdubbelen. 7 keer 2 is het dubbele van 7.” Vraag: “Welke dubbelen ken je al uit je hoofd?” Zeg de tafel samen op, ook door elkaar: “5 keer 2? 8 keer 2?”",
       "watch": "Noteer welke sommen een kind nog uittelt en neem die op in de dagelijkse tafelroutine. Zet geen tijd op het blad. Wie de tafel van 2 vlot kent, bekijkt de antwoorden: “Wat valt je op?” (allemaal even)"
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -9771,6 +9931,7 @@
       "words": "Zeg: “6 keer 10 is zes tientallen. Hoeveel is dat?” Leg zes tienstaven neer en tel samen: “10, 20, 30, 40, 50, 60.” Vraag: “Wat is hetzelfde aan alle antwoorden?” (Ze eindigen op 0.)",
       "watch": "Kijk of het kind de tienstaven uit de les over tientallen gebruikt in zijn uitleg. Wie het vlot kan, maakt de brug naar de tafel van 5: “5 keer 6 is de helft van 10 keer 6.”"
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -9823,6 +9984,7 @@
       "words": "Zeg: “De tafel van 5 is de helft van de tafel van 10. 10 keer 6 is 60, dus 5 keer 6 is 30.” Vraag: “Op welke cijfers eindigen de antwoorden?” (0 en 5) Gebruik de klok: elke 5 minuten is één sprong van de grote wijzer.",
       "watch": "Kijk wie de helft van de tafel van 10 gebruikt en wie telt. Noteer de sommen die een kind nog uittelt voor de dagelijkse routine. Wie het vlot kan, rekent 7 × 5 en 5 × 7 en legt uit waarom die gelijk zijn."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -9875,6 +10037,7 @@
       "words": "Zeg: “Gebruik een som die je al weet. 5 keer 3 is 15. 6 keer 3 is één drietal meer: 18.” Vraag: “Welke som uit de tafel van 2 of 5 helpt je hier?” Zeg de tafel samen op met een klap bij elk antwoord.",
       "watch": "Kijk welke steunsommen een kind gebruikt (2 × 3, 5 × 3, 10 × 3). Noteer de sommen die nog niet vlot gaan. Wie klaar is, ziet dat de tafel van 3 en de telrij van 3 dezelfde getallen zijn."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -9927,6 +10090,7 @@
       "words": "Zeg: “De tafel van 4 is het dubbele van de tafel van 2. 7 keer 2 is 14, dus 7 keer 4 is 28.” Vraag: “Welke som van de tafel van 2 hoort bij deze som?” Laat het dubbelen hardop zeggen.",
       "watch": "Kijk wie de tafel van 2 verdubbelt en wie telt. De tafels van 1 tot en met 5 en 10 moeten aan het eind van groep 4 vlot gaan; noteer per kind wat nog ontbreekt. Wie het vlot kan, gebruikt hetzelfde trucje voor 8 × 4: “het dubbele van 8 × 2”."
      },
+     "planDays": 3,
      "days": 3
     }
    ]
@@ -9939,9 +10103,10 @@
    "subject": "math",
    "title": "Meten met de liniaal en lengtes vergelijken",
    "metaTitle": "Rekenen groep 4: Meten met de liniaal | Lessenserie",
-   "metaDescription": "5 lessen in 3 weken: meten met de liniaal vanaf 0, dezelfde lengte in twee maten, hoeveel langer, verhaaltjessommen met lengtes en metingen in een grafiek zetten.",
-   "days": 15,
-   "weeks": 3,
+   "metaDescription": "4 lessen in 2 weken: meten met de liniaal vanaf 0, hoeveel langer, verhaaltjes met lengtes en metingen in een grafiek zetten; extra: dezelfde lengte in twee maten.",
+   "days": 10,
+   "weeks": 2,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -9998,7 +10163,8 @@
       "words": "Zeg: “We meten de afstand, niet de streepjes. Bij 0 heb je nog niets gemeten.” Vraag: “Waar begint het voorwerp? Waar houdt het op? Welk getal staat daar?” Laat ze een vinger van 0 naar 1 schuiven: “Dat is één eenheid.”",
       "watch": "Het blad meet in eenheden. Laat daarna met een echte liniaal in centimeters meten en zeg erbij: “Op een echte liniaal is elke eenheid een centimeter.” Kijk wie het voorwerp bij 0 legt. Wie het vlot kan, meet een voorwerp dat niet bij 0 begint en telt dan de afstand."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 2,
@@ -10049,7 +10215,8 @@
       "words": "Vraag: “Is het lint langer geworden? Waarom zijn er dan meer blokjes nodig dan paperclips?” Zeg: “Hoe kleiner de maat, hoe meer je er nodig hebt.” Laat het voelen: meet een tafel met handen en met een liniaal.",
       "watch": "Kijk of het kind het rondje bij de kleinste maat kleurt en het kan uitleggen. Wie dat lukt, begrijpt waarom we allemaal dezelfde maat gebruiken: de centimeter. Laat het daarna in de klas één voorwerp in centimeters meten."
      },
-     "days": 2
+     "extra": true,
+     "days": 0
     },
     {
      "n": 3,
@@ -10105,7 +10272,8 @@
       "words": "Leg twee stroken naast elkaar met hun begin gelijk: “Waar zijn ze even lang? Welk stuk steekt eruit?” Zeg: “Hoeveel langer is het stuk dat uitsteekt.” Vraag: “Welke som past erbij: 9 − 6 of 6 + ☐ = 9?”",
       "watch": "Kijk of het kind eerst beide lengtes opschrijft en dan het verschil. Wie de lengtes optelt, legt het met twee stroken papier na. Wie het vlot kan, bedenkt welk voorwerp 2 eenheden korter is dan het langste."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 4,
@@ -10156,6 +10324,7 @@
       "words": "Vraag: “Welke lengte is de grootste? Die komt bovenaan, in de lange strook.” Zeg: “Het verschil is het stuk dat overblijft. Zet daar het vraagteken.” Vraag bij het antwoord: “Hoe lang? Zeg het met de maat erbij.”",
       "watch": "Kijk naar het strokenmodel voordat je naar de som kijkt; daar zie je of het kind het verhaal begrijpt. Laat bij elk antwoord de maat erbij zeggen. Wie klaar is, verzint een verhaaltje met de lengtes van twee dingen uit de klas."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -10200,6 +10369,7 @@
       "words": "Zeg: “Het getal onderaan is de lengte. Elk kruisje is één potlood.” Laat de kinderen in de tabel elk potlood afvinken als het kruisje staat. Vraag: “Hoeveel kruisjes heb je in totaal? Klopt dat met tien potloden?”",
       "watch": "Kijk of het kind afvinkt; tel samen alle kruisjes na. Laat daarna de klas echte potloden meten en een eigen grafiek op het bord maken. Wie het vlot kan, beantwoordt: “Welke lengte komt het meest voor?”"
      },
+     "planDays": 2,
      "days": 2
     }
    ]
@@ -10212,9 +10382,10 @@
    "subject": "math",
    "title": "Eerlijk verdelen, even en oneven, helften en kwarten",
    "metaTitle": "Rekenen groep 4: Eerlijk verdelen, helften en kwarten",
-   "metaDescription": "6 lessen in 4 weken: even en oneven getallen tot 100, eerlijk verdelen, hoe vaak past het, helften, kwarten en derden en een deel van een hoeveelheid.",
-   "days": 20,
-   "weeks": 4,
+   "metaDescription": "6 lessen in 3 weken: even en oneven getallen tot 100, eerlijk verdelen, hoe vaak past het, helften, kwarten en een deel van een hoeveelheid.",
+   "days": 15,
+   "weeks": 3,
+   "remark": "Derden horen bij groep 5. Doe in les 5 en les 6 met de hele groep alleen de helften en de kwarten; de derden zijn extra, voor wie al verder is.",
    "lessons": [
     {
      "n": 1,
@@ -10273,7 +10444,8 @@
       "words": "Zeg: “Een even getal kun je eerlijk in tweeën verdelen. Er blijft niets over.” Vraag: “Waarom hoef je alleen naar de eenheden te kijken? Kun je een tiental eerlijk verdelen?” (Ja, 5 en 5.) Zeg: “Daarom beslissen alleen de eenheden.”",
       "watch": "Kijk of het kind op het tweede blad alleen het vakje van de eenheden bekijkt. Wie twijfelt, legt het getal met MAB en verdeelt eerst de staven, dan de blokjes. Wie het vlot kan, legt uit waarom 50 even is."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 2,
@@ -10281,6 +10453,12 @@
      "title": "Eerlijk verdelen en hoe vaak past het?",
      "objective": "De leerlingen verdelen een stapel eerlijk over de bakken en schrijven op hoeveel elk krijgt, en tellen hoeveel gelijke groepen de ringen in een stapel maken.",
      "standards": [
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Vermenigvuldigen en delen met hele getallen (tot tenminste 20)"
+      },
       {
        "rel": "prepares",
        "framework": "Kerndoelen",
@@ -10331,7 +10509,8 @@
       "words": "Zeg bij verdelen: “Eén voor jou, één voor jou, één voor jou, tot de stapel op is.” Zeg bij groepen maken: “Hoe vaak past een groepje van 4 in de stapel?” Vraag bij elk antwoord: “Zijn alle bakken even vol? Is de stapel op?”",
       "watch": "Laat de kinderen het eerst met fiches en bakjes doen. Kijk of het antwoord bij de vraag past: het aantal per bak of het aantal groepen. Wie het vlot kan, zegt bij elk blad de keersom die erbij hoort."
      },
-     "days": 3
+     "planDays": 4,
+     "days": 4
     },
     {
      "n": 3,
@@ -10381,7 +10560,8 @@
       "words": "Zeg: “12 gedeeld door 3: twaalf eerlijk verdelen over drie bakken.” Vraag: “Hoeveel krijgt elke bak? Hoeveel zijn het er samen weer?” Laat ze de keersom erbij zeggen: “3 keer 4 is 12.”",
       "watch": "Kijk of het kind controleert met een keersom. Wie gokt, legt de verdeling met fiches na. Let op het deelteken: in Nederland schrijven we “:”; leer de kinderen het te lezen als “gedeeld door”."
      },
-     "days": 3
+     "withLesson": 2,
+     "days": 0
     },
     {
      "n": 4,
@@ -10439,12 +10619,13 @@
       "words": "Zeg: “Een helft is één van twee GELIJKE stukken. Zou je willen ruilen met je buurman?” Vraag: “Als je de stukken op elkaar legt, passen ze dan precies?” Knip een vierkant schuin en recht door en leg de stukken op elkaar.",
       "watch": "Kijk welke vormen het kind omcirkelt en vraag bij een twijfelgeval waarom. Wie gelijke stukken alleen herkent als ze dezelfde vorm hebben, vouwt en knipt een paar papieren vierkanten. Wie het vlot kan, verdeelt een rechthoek op twee manieren in helften."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 5,
      "point": "2:equal-shares-shapes",
-     "title": "Kwarten en derden",
+     "title": "Kwarten, met derden als extra",
      "objective": "De leerlingen kleuren een derde of een kwart van een vorm en omcirkelen de vorm die de gevraagde breuk goed laat zien.",
      "standards": [
       {
@@ -10497,7 +10678,8 @@
       "words": "Zeg: “Een kwart is één van vier gelijke stukken. Een derde is één van drie gelijke stukken.” Vraag: “In hoeveel gelijke stukken is deze vorm verdeeld? Hoeveel stukken moet je kleuren?” Lees ½, ⅓ en ¼ samen hardop: een half, een derde, een kwart.",
       "watch": "Kijk of het kind eerst telt in hoeveel stukken de vorm verdeeld is en dan of de stukken gelijk zijn. Gebruik de klok als steun: kwart over, kwart voor. Wie het vlot kan, legt uit waarom een kwart kleiner is dan een half."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 6,
@@ -10542,6 +10724,7 @@
       "words": "Zeg: “Een kwart van 12: verdeel de 12 eerlijk in vier groepjes. Eén groepje is een kwart.” Vraag: “In hoeveel groepjes verdeel je? Hoeveel zitten er in één groepje?” Laat ze het met fiches in vier bakjes verdelen.",
       "watch": "Kijk of het kind eerst in groepjes verdeelt en dan één groepje omcirkelt. Wie het getal onder de streep omcirkelt, legt de hoeveelheid eerst met fiches. Wie het vlot kan, zegt de deelsom erbij: “12 : 4 = 3.”"
      },
+     "planDays": 2,
      "days": 2
     }
    ]
@@ -10554,9 +10737,9 @@
    "subject": "math",
    "title": "Klok, kalender en geld",
    "metaTitle": "Rekenen groep 4: Klok, kalender en geld | Lessenserie",
-   "metaDescription": "10 lessen in 7 weken: kwart over en kwart voor, de kalender lezen, munten tellen in centen, gepast betalen, boodschappen doen en wisselgeld tot 1 euro.",
-   "days": 33,
-   "weeks": 7,
+   "metaDescription": "10 lessen in 5 weken: kwart over en kwart voor, de kalender lezen, munten tellen in centen, gepast betalen, boodschappen doen en wisselgeld tot 1 euro.",
+   "days": 25,
+   "weeks": 5,
    "lessons": [
     {
      "n": 1,
@@ -10606,6 +10789,7 @@
       "words": "Zeg: “Als de grote wijzer op de 3 staat, is het kwart over. Op de 6 is het half, op de 9 kwart voor.” Vraag bij kwart voor: “Naar welk uur gaat de kleine wijzer? Kwart voor ACHT is 7:45.” Laat de kinderen de tijd eerst in woorden zeggen en dan de digitale tijd zoeken.",
       "watch": "Kijk vooral naar kwart voor en half: daar gebruiken we in het Nederlands het volgende uur (half acht is 7.30). Wie twijfelt, draait aan een leerklok mee met de tijd. Wie het vlot kan, zegt bij elke klok ook hoe laat het een kwartier later is."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -10657,6 +10841,7 @@
       "words": "Zeg: “Eerst de grote wijzer: waar staat hij bij kwart over? Dan de kleine wijzer: die is al een kwart op weg naar het volgende uur.” Vraag: “Is de kleine wijzer korter dan de grote?” Laat de tijd hardop zeggen: “7:45 is kwart voor acht.”",
       "watch": "Kijk naar de lengte en de plaats van de kleine wijzer. Wie de kleine wijzer op het uur blijft zetten, draait een leerklok langzaam door van 7 uur tot 8 uur en kijkt wat de kleine wijzer doet. Wie het vlot kan, tekent ook tijden per vijf minuten."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -10675,6 +10860,12 @@
        "rel": "teaches",
        "framework": "Kerndoelen",
        "code": "kerndoel 51",
+       "title": "Tijd"
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
        "title": "Tijd"
       }
      ],
@@ -10721,7 +10912,8 @@
       "words": "Zeg: “De dag van de week staat bovenaan de kolom. Ga met je vinger recht omhoog.” Vraag: “Een week later: is dat dezelfde dag? Welk hokje ligt er recht onder?” Laat ze de dagen van de week en de maanden samen opzeggen.",
       "watch": "Kijk of het kind voor “een week later” één rij omlaag gaat. Gebruik de kalender van de klas: verjaardagen, vakanties en uitstapjes. Wie het vlot kan, rekent uit op welke dag de laatste dag van de maand valt."
      },
-     "days": 3
+     "planDays": 4,
+     "days": 4
     },
     {
      "n": 4,
@@ -10739,6 +10931,12 @@
        "rel": "teaches",
        "framework": "Kerndoelen",
        "code": "kerndoel 51",
+       "title": "Tijd"
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
        "title": "Tijd"
       }
      ],
@@ -10778,7 +10976,8 @@
       "words": "Vraag: “Hoeveel keer moet je slapen van het ene plaatje tot het andere?” Zeg: “Je begint op de eerste datum en telt elke stap naar de volgende dag.” Laat ze een hele rij als één week tellen: “Een rij omlaag is 7 dagen.”",
       "watch": "Kijk of het kind de begindag overslaat. Wie het met slapen goed doet, ziet ook dat het verschil van de datums hetzelfde antwoord geeft. Wie het vlot kan, rekent het met een minsom: 23 − 9."
      },
-     "days": 3
+     "withLesson": 3,
+     "days": 0
     },
     {
      "n": 5,
@@ -10791,6 +10990,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Geld"
       }
      ],
      "paper": [
@@ -10838,6 +11043,7 @@
       "words": "Zeg: “Kijk naar wat er op de munt staat, niet hoe groot hij is.” Vraag: “Met welke munt begin je? Met de grootste waarde.” Tel samen: “50, 70, 80, 85 cent.” Vertel dat we in Nederland geen 1- en 2-centmunten gebruiken; daarom tellen we hier met vijfjes.",
       "watch": "Kijk of het kind de munten op volgorde van waarde legt voordat het telt. Laat het eerst met echte munten of speelgeld doen. Wie het vlot kan, zegt hoeveel er nog bij moet om 1 euro te krijgen."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -10851,6 +11057,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Geld"
       }
      ],
      "paper": [
@@ -10890,7 +11102,8 @@
       "words": "Vraag: “Meer munten, is dat meer geld? Tel de waarde.” Laat beide totalen eerst opschrijven en dan vergelijken: “Zestig cent is meer dan vijfenvijftig cent.”",
       "watch": "Kijk of het kind de totalen opschrijft voordat het kiest. Speel winkeltje in de klas met prijskaartjes onder de euro."
      },
-     "days": 3
+     "withLesson": 5,
+     "days": 0
     },
     {
      "n": 7,
@@ -10952,6 +11165,7 @@
       "words": "Zeg: “Gepast betalen: precies de prijs, niet meer en niet minder.” Vraag: “Welke munt pak je eerst? Hoeveel moet er nog bij?” Laat ze tellend omcirkelen: “50, 70, 75. Klopt het met de prijs?”",
       "watch": "Er zijn vaak meer goede manieren; vraag een paar kinderen om hun keuze te vergelijken. Kijk of het kind na het omcirkelen natelt. Wie het vlot kan, zoekt de manier met de minste munten."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -11024,6 +11238,7 @@
       "words": "Zeg: “Zoek eerst elk ding in het rek en schrijf de prijs erbij.” Vraag: “Welke dingen koop je? Hoeveel kost dat samen?” Laat ze een lastig bedrag met de lege getallenlijn uitrekenen: “35 cent + 25 cent: eerst 20 erbij, dan 5.”",
       "watch": "Kijk of het kind de prijzen eerst opschrijft voordat het rekent. Speel winkeltje in de klas met prijskaartjes en speelgeld. Wie het vlot kan, zegt welk ding hij voor het geld nog meer kan kopen."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -11096,7 +11311,8 @@
       "words": "Zeg: “Tel eerst het geld. Vergelijk het dan met de prijs: is het genoeg, of te weinig?” Vraag bij duurder: “Hoeveel moet je bij de goedkope prijs doen om bij de dure te komen?” Laat ze het verschil op de lege getallenlijn springen.",
       "watch": "Kijk of het kind het geld telt voordat het ja of nee kiest. Bij het verschil: laat het optellen of aftrekken, zolang het kan uitleggen wat het doet. Wie het vlot kan, zegt hoeveel geld er nog bij moet als het niet genoeg is."
      },
-     "days": 3
+     "withLesson": 8,
+     "days": 0
     },
     {
      "n": 10,
@@ -11168,6 +11384,7 @@
       "words": "Zeg: “Je betaalt meer dan het kost. Het stukje dat te veel is, krijg je terug.” Vraag: “Hoeveel moet je bij de prijs doen om bij het betaalde bedrag te komen?” Laat ze aanvullen zoals een verkoper: “35 cent, 40, 50: 15 cent terug.”",
       "watch": "Kijk of het kind aanvult of aftrekt; beide zijn goed als het kan uitleggen wat het doet. Laat in tweetallen winkeltje spelen met een kassa. Wie het vlot kan, zegt met welke munten het teruggeld het snelst gegeven wordt."
      },
+     "planDays": 3,
      "days": 3
     }
    ]
@@ -11180,9 +11397,10 @@
    "subject": "math",
    "title": "Grafieken en roosters",
    "metaTitle": "Rekenen groep 4: Grafieken en roosters | Lessenserie",
-   "metaDescription": "5 lessen in 3 weken: van turfjes naar een staafgrafiek, de grafiek van de klas, coördinaten in een rooster, een grafiek met kruisjes en een plaatje voor twee.",
-   "days": 16,
-   "weeks": 3,
+   "metaDescription": "4 lessen in 2 weken: van turfjes naar een staafgrafiek, coördinaten in een rooster, een grafiek met kruisjes en een plaatje voor twee; extra: de grafiek van de klas.",
+   "days": 10,
+   "weeks": 2,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -11240,7 +11458,8 @@
       "words": "Zeg: “Een bosje turfjes is 5: vier streepjes en één schuine erdoor.” Vraag: “Hoeveel zijn het? Tot welk hokje kleur je de staaf?” Vraag bij de grafiek: “Is dit een vraag over samen of over verschil?”",
       "watch": "Kijk of het kind turfjes per bosje van 5 telt. Bij de vragen: laat het eerst de staven die nodig zijn aanwijzen. Wie het vlot kan, bedenkt zelf een vraag over de grafiek voor een buurman."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 2,
@@ -11291,7 +11510,8 @@
       "words": "Zeg: “Elke klasgenoot kiest één keer. Zet een vinkje bij zijn naam of vraag het in een vaste volgorde.” Vraag: “Hoeveel turfjes heb je in totaal? Klopt dat met 8?” Zeg bij de grafiek: “Voor elk turfje één vakje.”",
       "watch": "Kijk of het totaal van de turfjes 8 is; zo niet, laat het kind zoeken wie er dubbel staat. Bespreek daarna een paar grafieken met de klas: “Waarom ziet jouw grafiek er anders uit dan die van Daan?” Wie klaar is, schrijft één zin over de grafiek."
      },
-     "days": 3
+     "extra": true,
+     "days": 0
     },
     {
      "n": 3,
@@ -11345,6 +11565,7 @@
       "words": "Zeg: “Eerst de letter: ga met je vinger langs de letters naar B. Dan het cijfer: ga omlaag tot 2. Waar je vingers elkaar ontmoeten, ligt B2.” Vraag bij het tweede blad: “Wat is eerst, de letter of het cijfer?” Speel kort zeeslag op het bord.",
       "watch": "Kijk of het kind twee vingers gebruikt, één voor de letter en één voor het cijfer. Een tekening die niet uitkomt, laat zien waar het misging. Wie het vlot kan, maakt een eigen code-opdracht voor een buurman."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -11396,7 +11617,8 @@
       "words": "Zeg: “Het getal onderaan zegt wat er gemeten is. Elk kruisje is één ding.” Vraag: “Hoeveel kruisjes staan er boven de 5?” Laat ze de kruisjes boven elk getal aantikken bij het tellen.",
       "watch": "Kijk of het kind telt en niet het getal eronder overschrijft. Verwijs terug naar de potlodengrafiek uit de meetles. Wie het vlot kan, rekent uit hoeveel dingen er in totaal in de grafiek staan."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 5,
@@ -11441,6 +11663,7 @@
       "words": "Wijs de uitleg aan: “Elk plaatje staat voor 2.” Vraag: “Er staan 4 plaatjes. Hoeveel zijn het echt?” Tel samen met sprongen van 2: “2, 4, 6, 8.”",
       "watch": "Kijk of het kind met twee telt of per één. Wie per één telt, legt onder elk plaatje twee fiches. Wie het vlot kan, bedenkt hoe je 7 zou laten zien als elk plaatje 2 is (een half plaatje)."
      },
+     "planDays": 2,
      "days": 2
     }
    ]
@@ -11453,9 +11676,10 @@
    "subject": "math",
    "title": "Getallen tot 1000",
    "metaTitle": "Rekenen groep 5: Getallen tot 1000 | Lessenserie",
-   "metaDescription": "10 lessen in 5 weken: honderdtallen, tientallen en eenheden met MAB, getallen splitsen, vergelijken en ordenen tot 1000 en 10 000, 100 meer, patronen en even of oneven.",
-   "days": 27,
-   "weeks": 5,
+   "metaDescription": "8 lessen in 3 weken: honderdtallen, tientallen en eenheden met MAB, splitsen, vergelijken en ordenen tot 1000, 100 meer of minder en patronen; extra: tot 10 000.",
+   "days": 15,
+   "weeks": 3,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -11506,6 +11730,7 @@
       "words": "Zeg: “Tien eenheden zijn een tiental. Tien tientallen zijn een honderdtal.” Vraag: “Zijn er tien of meer van één soort? Wissel ze dan in.” Laat ze het getal daarna hardop zeggen: “Vier honderdtallen, twee tientallen, vier eenheden: vierhonderdvierentwintig.”",
       "watch": "Kijk naar antwoorden met vier cijfers waar drie horen; daar is een inwisseling vergeten. Laat de inwisseling eerst met echt MAB doen: tien staven op een plaat leggen. Wie het vlot kan, legt hetzelfde getal op twee manieren, met en zonder inwisselen."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -11555,7 +11780,8 @@
       "words": "Zeg: “Elke plaats krijgt een cijfer. Zijn er geen staven? Dan schrijf je een 0 bij de tientallen.” Vraag: “Hoeveel honderdtallen? Hoeveel tientallen? Hoeveel eenheden?” Wijs in de tabel H, T en E aan en zeg wat ze betekenen.",
       "watch": "Kijk vooral naar de getallen met een 0 in het midden. Laat het kind bij een twijfelgeval het getal in de tabel zetten en dan pas opschrijven. Wie het vlot kan, legt een voorgelezen getal zoals vierhonderdnegen zelf met MAB."
      },
-     "days": 2
+     "withLesson": 1,
+     "days": 0
     },
     {
      "n": 3,
@@ -11604,6 +11830,7 @@
       "words": "Vraag: “Op welke plaats staat de 4? Bij de tientallen? Dan is hij 4 tientallen waard: 40.” Zeg: “Hetzelfde cijfer is meer of minder waard, afhankelijk van zijn plaats.” Laat ze de splitsing hardop zeggen: “345 is 300 en 40 en 5.”",
       "watch": "Kijk of het kind bij twijfel naar de plaats kijkt. Wie de waarde blijft verwarren, zet het getal in de tabel H T E en legt het met MAB. Wie het vlot kan, noemt een getal waarin de 7 zeventig waard is en een getal waarin hij zevenhonderd waard is."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -11655,7 +11882,8 @@
       "words": "Zeg: “Een getal tot 1000 heeft drie plaatsen. Welke plaats is leeg? Daar komt een 0.” Vraag bij 600 + 8: “Hoeveel honderdtallen? Hoeveel tientallen? Hoeveel eenheden?” Laat ze de delen in de tabel H T E schrijven voordat ze het getal opschrijven.",
       "watch": "Kijk naar de getallen met een nul en naar de delen die niet op volgorde staan (8 + 600). Wie vastloopt, legt de delen met MAB en leest het getal dan af. Wie het vlot kan, schrijft een getal op twee manieren: 350 = 300 + 50 en 350 = 200 + 150."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 5,
@@ -11705,6 +11933,7 @@
       "words": "Zeg: “Vergelijk van links naar rechts. Eerst de honderdtallen. Zijn die gelijk? Dan de tientallen. Pas daarna de eenheden.” Lees elk teken als een zin: “458 is kleiner dan 485.”",
       "watch": "Kijk of het kind de plaatsen één voor één vergelijkt. Bij het ordenen: laat het eerst op de honderdtallen sorteren. Wie het vlot kan, noemt een getal dat precies tussen twee getallen in ligt."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -11750,6 +11979,7 @@
       "words": "Vraag: “100 meer dan 342. Welk cijfer verandert? Welke cijfers blijven staan?” Zeg: “100 meer is één honderdtal meer. De tientallen en eenheden blijven hetzelfde.” Vraag bij 105: “Eén honderdtal minder, hoeveel honderdtallen blijven er over?”",
       "watch": "Kijk naar de getallen onder de 200 en boven de 900. Wie twijfelt, legt het getal met MAB en haalt een plaat weg of legt er een bij. Wie het vlot kan, zegt een rij hardop: “342, 442, 542 …” en terug."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -11789,7 +12019,8 @@
       "words": "Zeg: “Begin bij de duizendtallen. Gelijk? Ga naar de honderdtallen. Gelijk? Dan de tientallen.” Vraag: “Welke plaats beslist hier?” Laat lastige getallen hardop lezen: “vierduizend zeven”.",
       "watch": "Kijk of het kind de beslissende plaats kan aanwijzen. Wie de getallen verkeerd leest, zet ze eerst in een tabel D H T E. Wie het vlot kan, maakt zelf een lastig paar voor een buurman."
      },
-     "days": 2
+     "extra": true,
+     "days": 0
     },
     {
      "n": 8,
@@ -11852,7 +12083,8 @@
       "words": "Vraag: “Hoeveel komt er telkens bij? Of gaat er telkens af?” Zeg: “Controleer je regel bij elk paar dat je kunt zien.” Laat ze de regel boven de rij schrijven: “+ 25” of “− 30”.",
       "watch": "Kijk of de regel boven de rij staat en of het kind die controleert. Bij twee lege vakjes achter elkaar: laat het de regel twee keer toepassen en dan controleren met het volgende gegeven getal. Wie het vlot kan, maakt een eigen rij voor een buurman."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 9,
@@ -11909,7 +12141,8 @@
       "words": "Vraag: “Hoeveel komt er tussen deze twee getallen bij? Is dat bij elk paar zo?” Zeg: “Twee sprongen van 50 is 100.” Tel samen hardop vanaf een getal dat niet rond is: “125, 175, 225 …”",
       "watch": "Kijk of het kind de regel bij elk gegeven getal controleert. Oefen daarna mondeling ook met sprongen van 25 en van 100: “25, 50, 75, 100” en “300, 400, 500”. Wie het vlot kan, telt met 50 terug vanaf 1000."
      },
-     "days": 3
+     "withLesson": 8,
+     "days": 0
     },
     {
      "n": 10,
@@ -11955,7 +12188,8 @@
       "words": "Zeg: “Niet optellen. Kijk alleen naar de eenheden en zoek ze op in de tabel.” Vraag: “Oneven plus oneven: probeer 3 + 5. Is dat even of oneven?” Laat de kinderen de regel in eigen woorden zeggen: “Twee overgebleven eenheden maken samen een paar.”",
       "watch": "Kijk of het kind de tabel gebruikt in plaats van op te tellen. Wie de regel oneven + oneven niet gelooft, legt twee oneven aantallen fiches in paren. Wie het vlot kan, voorspelt een som met drie getallen."
      },
-     "days": 2
+     "extra": true,
+     "days": 0
     }
    ]
   },
@@ -11967,9 +12201,10 @@
    "subject": "math",
    "title": "Afronden en schatten",
    "metaTitle": "Rekenen groep 5: Afronden en schatten | Lessenserie",
-   "metaDescription": "5 lessen in 3 weken: afronden op tientallen en honderdtallen, naar boven of naar beneden, twee keer afronden en eerst afronden, dan de som schatten.",
-   "days": 17,
-   "weeks": 3,
+   "metaDescription": "5 lessen in 2 weken: afronden op tientallen en honderdtallen, naar boven of naar beneden, twee keer afronden en eerst afronden, dan de som schatten.",
+   "days": 10,
+   "weeks": 2,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -12027,7 +12262,8 @@
       "words": "Vraag: “Tussen welke twee tientallen ligt 47? Bij welk tiental ligt het het dichtst?” Zeg: “Kijk naar de eenheden. 5 of meer: naar boven. Minder dan 5: naar beneden.” Zeg bij 45: “Hij ligt precies in het midden. Dan spreken we af: naar boven.”",
       "watch": "Laat het kind eerst de twee tientallen noemen waartussen het getal ligt; pas dan kiest het. Wie het verkeerde tiental kiest, zet het getal op de getallenlijn. Wie het vlot kan, noemt alle getallen die afgerond 50 worden."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 2,
@@ -12085,7 +12321,8 @@
       "words": "Vraag: “Tussen welke twee honderdtallen ligt 349? Waar ligt het midden?” (Bij 350.) Zeg: “Bij afronden op honderdtallen kijk je naar het cijfer van de tientallen. 5 of meer: naar boven.” Laat het kind dat cijfer onderstrepen.",
       "watch": "Kijk of het kind het cijfer van de tientallen onderstreept. Let op getallen als 349 en 351, en 950 tot 999, die naar 1000 afronden. Wie het vlot kan, legt uit waarom 349 op 300 uitkomt en 351 op 400."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 3,
@@ -12145,7 +12382,8 @@
       "words": "Zeg: “Kijk alleen naar het laatste cijfer.” Vraag: “Welke twee tientallen liggen eromheen? Welke is het dichtst bij?” Vraag bij de 50-opdracht: “Wat is het kleinste getal dat 50 wordt? En het grootste?” (45 en 54.)",
       "watch": "Laat wie twijfelt de getallen van 40 tot 60 op een getallenlijn zetten en het stuk dat 50 wordt kleuren. Kijk vooral naar 45 en 55. Wie het vlot kan, legt uit waarom 55 niet 50 wordt."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 4,
@@ -12197,7 +12435,8 @@
       "words": "Zeg: “Rond elke keer af vanuit het getal dat er staat, niet vanuit je eerste antwoord.” Vraag: “Naar welk cijfer kijk je voor het tiental? En voor het honderdtal?” Laat ze bij elk vakje dat cijfer aanwijzen.",
       "watch": "Kijk naar getallen als 347 en 349: daar maakt de tussenstap het verschil. Wie dat mist, zet het getal op twee getallenlijnen, een met tientallen en een met honderdtallen. Wie het vlot kan, zoekt een getal dat op het tiental en het honderdtal hetzelfde wordt."
      },
-     "days": 3
+     "withLesson": 3,
+     "days": 0
     },
     {
      "n": 5,
@@ -12243,6 +12482,7 @@
       "words": "Zeg: “Schatten is ongeveer uitrekenen, zonder lastig rekenwerk.” Vraag: “Wat wordt 38 afgerond? En 46? Hoeveel is 40 + 50?” Zeg: “Met een schatting controleer je straks of je echte antwoord kan kloppen.”",
       "watch": "Kijk of beide vakjes ingevuld zijn voordat er wordt opgeteld. Laat bij één som ook het precieze antwoord uitrekenen en vraag: “Ligt dat dicht bij je schatting?” Wie het vlot kan, gebruikt een schatting om een fout antwoord van een buurman te vinden."
      },
+     "planDays": 2,
      "days": 2
     }
    ]
@@ -12255,9 +12495,10 @@
    "subject": "math",
    "title": "Cijferend optellen en aftrekken",
    "metaTitle": "Rekenen groep 5: Cijferend optellen en aftrekken",
-   "metaDescription": "11 lessen in 7 weken: het isgelijkteken als evenwicht, onder elkaar optellen en aftrekken tot 100 en tot 1000, met onthouden en lenen, ook over de nul.",
-   "days": 33,
-   "weeks": 7,
+   "metaDescription": "8 lessen in 5 weken: het isgelijkteken als evenwicht, onder elkaar optellen en aftrekken tot 100 en tot 1000, met onthouden en lenen, ook over de nul.",
+   "days": 25,
+   "weeks": 5,
+   "remark": "Begint jouw methode pas in groep 6 met cijferen? Sla dit blok dan over of bewaar het voor het eind van het jaar.",
    "lessons": [
     {
      "n": 1,
@@ -12307,7 +12548,8 @@
       "words": "Zeg: “Het isgelijkteken betekent: links is evenveel als rechts.” Vraag: “Hoeveel is de linkerkant? Wat moet er bij 5 om ook op 12 te komen?” Laat ze controleren door beide kanten hardop uit te rekenen.",
       "watch": "Kijk of het kind na het invullen beide kanten controleert. Wie 12 schrijft, rekent met een echte balans of een weegschaal-tekening op het bord. Wie het vlot kan, maakt zelf een evenwichtssom voor een buurman."
      },
-     "days": 2
+     "start": "Geen aparte les: gebruik ‘maak het in evenwicht’ als start van 10 minuten bij les 2.",
+     "days": 0
     },
     {
      "n": 2,
@@ -12366,6 +12608,7 @@
       "words": "Zeg: “Eenheden onder eenheden, tientallen onder tientallen.” Zeg: “We beginnen altijd rechts, bij de eenheden.” Vraag: “Wat is je schatting? Klopt je antwoord daarmee?”",
       "watch": "Kijk of het kind rechts begint, ook als het niet nodig lijkt; dat is de gewoonte die straks het onthouden mogelijk maakt. Laat elke som eerst even schatten. Wie het vlot kan, legt uit waarom cijferend en hoofdrekenen hier hetzelfde antwoord geven."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -12418,7 +12661,8 @@
       "words": "Zeg: “Het bovenste getal is waar je mee begint. Het onderste gaat eraf.” Vraag in elke kolom: “Heb ik bovenaan genoeg om dit eraf te halen?” Laat ze de som daarna controleren met een optelsom.",
       "watch": "Laat de kinderen de vraag “heb ik genoeg?” bij elke kolom stellen, ook nu het antwoord steeds ja is; straks bij lenen is die vraag de sleutel. Kijk wie controleert met optellen. Wie het vlot kan, rekent dezelfde som ook uit het hoofd."
      },
-     "days": 3
+     "withLesson": 2,
+     "days": 0
     },
     {
      "n": 4,
@@ -12463,7 +12707,8 @@
       "words": "Zeg: “Zoek eerst twee cijfers die samen 10 zijn. Dat rekent makkelijker.” Vraag: “Hoeveel eenheden zijn het samen? Hoeveel tientallen zitten daarin?” Zeg: “Het tiental onthoud je: zet het in het kleine vakje boven de tientallen en tel het straks mee.”",
       "watch": "Dit blad onthoudt al; voor sommige kinderen is dat de eerste keer, dus doe één som samen op het bord. Kijk of het kleine vakje gevuld is en of het meegeteld wordt. Wie het vlot kan, maakt een eigen kolom met vier getallen."
      },
-     "days": 2
+     "extra": true,
+     "days": 0
     },
     {
      "n": 5,
@@ -12514,6 +12759,7 @@
       "words": "Zeg: “7 + 5 = 12. Dat is 1 tiental en 2 eenheden. De 2 schrijf je onder de eenheden, het tiental onthoud je boven de tientallen.” Vraag bij de tientallen: “Heb je het onthouden tiental meegeteld?”",
       "watch": "Kijk naar antwoorden die veel te groot zijn; daar staat een tweecijferige som onder één kolom. Laat wie twijfelt de som met MAB leggen en de inwisseling met de hand doen. Wie het vlot kan, schat eerst en controleert daarmee."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -12566,6 +12812,7 @@
       "words": "Zeg: “Bij elke kolom stel je dezelfde vraag: is het 10 of meer? Dan onthoud je er één bij de volgende kolom.” Vraag: “Wat onthoud je bij de tientallen: een tiental of een honderdtal?”",
       "watch": "Kijk naar sommen waarin twee keer onthouden moet worden. Een antwoord met vier cijfers boven 1000 laat een gemiste inwisseling zien. Wie het vlot kan, legt uit waarom tien tientallen een honderdtal zijn."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -12626,7 +12873,8 @@
       "words": "Zeg: “Kijk eerst naar het teken. Plus of min?” Zeg: “Zet de getallen rechts tegen elkaar: eenheden onder eenheden.” Vraag: “Begin je bij de eenheden?”",
       "watch": "Laat de kinderen het teken omcirkelen voor ze beginnen. Kijk of de kolommen netjes recht staan; ruitjespapier helpt. Wie het vlot kan, controleert een minsom met een plussom."
      },
-     "days": 3
+     "extra": true,
+     "days": 0
     },
     {
      "n": 8,
@@ -12678,6 +12926,7 @@
       "words": "Vraag in de kolom van de eenheden: “Heb ik bovenaan genoeg om 7 eraf te halen?” Zeg: “Nee? Dan leen ik een tiental. De 5 tientallen worden er 4, en de 2 eenheden worden er 12.” Laat ze de 5 doorstrepen en er 4 boven zetten.",
       "watch": "Kijk of het doorgestreepte cijfer er echt staat. Wie het kleine van het grote blijft aftrekken, legt de som met MAB en wisselt een staaf in voor tien blokjes. Wie het vlot kan, controleert met een optelsom."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -12723,7 +12972,8 @@
       "words": "Zeg: “Stel bij elke kolom de vraag opnieuw: heb ik genoeg?” Vraag: “Bij welke kolom moet je lenen? Van welke kolom leen je?” Zeg: “Je leent altijd van de kolom links ernaast.”",
       "watch": "Kijk of het kind per kolom beslist. Elk antwoord op dit blad heeft drie cijfers; een antwoord met twee cijfers wijst op een fout. Wie het vlot kan, schat eerst door af te ronden op honderdtallen."
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     },
     {
      "n": 10,
@@ -12775,6 +13025,7 @@
       "words": "Zeg: “Er zijn geen tientallen om te lenen. Dan wissel je eerst een honderdtal in voor tien tientallen.” Vraag: “Hoeveel honderdtallen blijven er over? Hoeveel tientallen heb je nu? Leen er nu één voor de eenheden.” Laat het met MAB zien: een plaat wordt tien staven, één staaf wordt tien blokjes.",
       "watch": "Kijk of boven de tientallen een 9 staat na het lenen. Dit is de lastigste som van de reeks; doe er een paar samen en laat het uitleggen. Wie het vlot kan, bedenkt een andere manier: 402 − 178 is ook 400 − 178 + 2."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -12835,7 +13086,8 @@
       "words": "Zeg: “Omcirkel eerst het teken.” Vraag: “Plus: is een kolom 10 of meer? Min: heb ik bovenaan genoeg?” Laat ze de som schatten en het antwoord met de schatting vergelijken.",
       "watch": "Gebruik dit blad als peiling aan het eind van de reeks. Noteer per kind welke soort som nog misgaat: onthouden, lenen of lenen over de nul. Wie alles goed heeft, mag de sommen van een buurman nakijken."
      },
-     "days": 3
+     "planDays": 4,
+     "days": 4
     }
    ]
   },
@@ -12847,9 +13099,9 @@
    "subject": "math",
    "title": "De tafels van vermenigvuldiging",
    "metaTitle": "Rekenen groep 5: De tafels van vermenigvuldiging",
-   "metaDescription": "11 lessen in 6 weken: keersommen met roosters, de tafels van 6, 7, 8 en 9, slimme tafeltrucs, de tafelkaart, keer tientallen en getalmachines.",
-   "days": 32,
-   "weeks": 6,
+   "metaDescription": "9 lessen in 5 weken: keersommen met roosters, de tafels van 6, 7, 8 en 9, slimme tafeltrucs, de tafelkaart en keer tientallen; extra: getalmachines.",
+   "days": 25,
+   "weeks": 5,
    "lessons": [
     {
      "n": 1,
@@ -12906,7 +13158,8 @@
       "words": "Vraag: “Hoeveel groepjes? Hoeveel in elk groepje?” Zeg: “4 groepjes van 6 is 4 keer 6.” Vraag bij een rooster: “Hoeveel rijen? Hoeveel in een rij?”",
       "watch": "Kijk wie per rij telt en wie per plaatje. Wie per plaatje telt, omcirkelt eerst elke rij. Deze les herhaalt groep 4; noteer wie de tafels van 2, 3, 4, 5 en 10 nog niet vlot kent."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 2,
@@ -12958,7 +13211,8 @@
       "words": "Vraag: “Welke sommen weet je gewoon? Welke kun je slim uitrekenen met een som die je al kent?” Zeg: “6 × 5: denk aan 5 × 5 = 25, en dan nog één vijf erbij.” Gebruik de wisselsom: “6 × 3 is ook 3 × 6.”",
       "watch": "Noteer per kind welke tafels nog niet vlot gaan; dat is de lijst voor de dagelijkse routine. Zet geen tijd op het blad. Wie alles vlot kent, oefent de tafelsommen met het vakje vooraan."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 3,
@@ -13010,6 +13264,7 @@
       "words": "Zeg: “6 keer is 5 keer en nog één keer. 7 × 6 = 7 × 5 + 7 = 35 + 7 = 42.” Vraag: “Welke som van de tafel van 3 helpt je? 6 is het dubbele van 3.” Zeg de tafel samen op, ook door elkaar.",
       "watch": "Kijk welke steunsom een kind gebruikt. Noteer de sommen die nog niet vlot gaan. Wie het vlot kan, ziet dat alle antwoorden even zijn en legt uit waarom."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -13062,6 +13317,7 @@
       "words": "Zeg: “Je kent al heel veel van deze tafel. 7 × 5? Dat is 5 × 7.” Vraag: “Welke sommen van de tafel van 7 zijn echt nieuw?” (Bijna alleen 7 × 7.) Zeg: “7 keer is 5 keer en nog 2 keer.”",
       "watch": "Laat de kinderen de sommen die ze al kennen afvinken; zo blijven er maar een paar over. Noteer welke sommen nog niet vlot gaan. Wie het vlot kan, bedenkt een ezelsbruggetje voor 7 × 8."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -13107,7 +13363,8 @@
       "words": "Zeg: “6 keer is 5 keer en dan nog één groep erbij.” Vraag: “Hoe groot is die ene groep bij 8 × 6? Acht.” Zeg bij de tafel van 7: “5 keer en nog 2 keer.” Laat ze elke regel hardop voorlezen.",
       "watch": "Kijk of de tussenvakjes kloppen; daar zie je of het kind de truc begrijpt. Wie het getal verwart, legt 8 × 6 als rooster van 8 rijen en trekt een streep na de vijfde kolom. Wie het vlot kan, gebruikt de truc zonder blad."
      },
-     "days": 2
+     "start": "Geen aparte les: begin les 3 en les 4 met deze slimme trucs.",
+     "days": 0
     },
     {
      "n": 6,
@@ -13159,6 +13416,7 @@
       "words": "Zeg: “De tafel van 8 is het dubbele van de tafel van 4. 7 × 4 = 28, dus 7 × 8 = 56.” Vraag: “Welke sommen van deze tafel ken je al uit andere tafels?” Zeg: “Je kunt ook verdubbelen, verdubbelen, verdubbelen: 7, 14, 28, 56.”",
       "watch": "Kijk welke aanpak een kind kiest. Noteer de sommen die nog niet vlot gaan, vooral 6 × 8, 7 × 8 en 8 × 8. Wie het vlot kan, ziet dat de antwoorden met een eenheid eindigen die steeds 2 kleiner wordt."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -13211,6 +13469,7 @@
       "words": "Zeg: “9 keer is 10 keer en dan één keer eraf. 7 × 9 = 70 − 7 = 63.” Vraag: “Tel de cijfers van het antwoord op. Wat zie je?” (Steeds 9.) Laat de kinderen de truc met de tien vingers zien.",
       "watch": "Kijk of het kind de tien-keer-truc gebruikt. Wie 36 schrijft voor 63, controleert met de truc: 70 − 7. Wie het vlot kan, legt uit waarom de cijfers samen steeds 9 zijn."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -13262,7 +13521,8 @@
       "words": "Zeg: “Volg de rij met één vinger en de kolom met de andere. Waar ze elkaar raken, schrijf je de keersom.” Vraag: “Welke vakjes zijn hetzelfde aan beide kanten van de schuine lijn?” Zeg: “Dat zijn de wisselsommen.”",
       "watch": "Kijk of het kind patronen gebruikt: rijen die met steeds hetzelfde getal groeien, de wisselsommen. Noteer de lege vakjes die het nog niet weet; dat zijn de sommen voor de dagelijkse routine. Wie het vlot kan, zoekt in de kaart alle antwoorden die op 0 eindigen."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 9,
@@ -13307,6 +13567,7 @@
       "words": "Vraag: “Welke tafel ken je goed? De tafel van 5? Trek de streep dan na de vijfde rij.” Zeg: “7 × 8 is 5 × 8 en 2 × 8. 40 en 16 is 56.” Laat ze de twee stukken in verschillende kleuren kleuren.",
       "watch": "Kijk waar het kind de streep trekt; na de vijfde rij is de handigste plek. Wie twee stukken optelt maar het rooster niet meer klopt, telt de rijen in beide stukken samen na. Wie het vlot kan, splitst dezelfde som op een tweede manier."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -13352,6 +13613,7 @@
       "words": "Zeg: “4 × 30 is 4 keer 3 tientallen. Dat zijn 12 tientallen.” Vraag: “Hoeveel is 12 tientallen? Leg ze maar met staven.” Zeg niet “je plakt er een nul achter”, maar “het zijn tientallen”.",
       "watch": "Kijk naar het middelste vakje: daar zie je of het kind in tientallen denkt. Wie 1200 schrijft, legt de som met tienstaven. Wie het vlot kan, rekent 6 × 40 en 8 × 50 uit het hoofd."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -13403,7 +13665,8 @@
       "words": "Zeg: “Wat erin gaat, krijgt de regel. Wat eruit komt, is de uitkomst.” Vraag bij een leeg begin-vakje: “Welk getal ging erin, als er 12 uitkwam bij + 7?” Zeg: “Dan reken je terug: 12 − 7.”",
       "watch": "Kijk vooral naar de rijen met een leeg begin-vakje. Laat het kind zijn antwoord controleren door het getal opnieuw door de machine te sturen. Wie het vlot kan, maakt een machine met een geheime regel voor een buurman."
      },
-     "days": 2
+     "extra": true,
+     "days": 0
     }
    ]
   },
@@ -13415,9 +13678,9 @@
    "subject": "math",
    "title": "Delen en delen met rest",
    "metaTitle": "Rekenen groep 5: Delen en delen met rest | Lessenserie",
-   "metaDescription": "6 lessen in 4 weken: delen als terugspringen, de ontbrekende factor, keer- en deelsommen in rekenhuisjes en delen met rest: wat blijft er over?",
-   "days": 18,
-   "weeks": 4,
+   "metaDescription": "6 lessen in 3 weken: delen als terugspringen, de ontbrekende factor, keer- en deelsommen in rekenhuisjes en delen met rest: wat blijft er over?",
+   "days": 15,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -13462,7 +13725,8 @@
       "words": "Zeg: “Hoe vaak past 6 in 24? Spring met 6 terug tot je bij 0 bent.” Vraag: “Hoeveel sprongen heb je gemaakt?” Lees de deelsom samen: “24 gedeeld door 6 is 4.”",
       "watch": "Kijk of het kind de sprongen telt en niet de streepjes. Laat bij elk antwoord de keersom zeggen: “4 × 6 = 24.” Wie het vlot kan, rekent het zonder lijn met de tafel."
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     },
     {
      "n": 2,
@@ -13514,7 +13778,8 @@
       "words": "Zeg: “Een deelsom begint altijd met het grootste getal, het totaal.” Vraag: “Welke keersom ken je al? Hoe helpt die bij de deelsom?” Laat ze bij het rooster zeggen: “4 rijen van 6 is 24. 24 verdeeld over 4 rijen is 6.”",
       "watch": "Kijk of elke deelsom met het totaal begint. Wie dat mist, dekt in het rooster de rijen af en vraagt: “Hoeveel in één rij?” Wie het vlot kan, maakt de familie bij een getal dat je opgeeft, zoals 36."
      },
-     "days": 2
+     "withLesson": 1,
+     "days": 0
     },
     {
      "n": 3,
@@ -13561,6 +13826,7 @@
       "words": "Vraag: “Welk getal op het dak is de uitkomst van de keersom? Dat getal staat vooraan in elke deelsom.” Zeg: “Twee keersommen, twee deelsommen. Net als bij het rekenhuisje van plus en min.”",
       "watch": "Kijk of de vier sommen echt verschillend zijn. Herinner aan het rekenhuisje van groep 3 en 4; veel kinderen zien het verband dan zelf. Wie het vlot kan, maakt een eigen huisje met een getal uit de tafel van 8."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -13619,6 +13885,7 @@
       "words": "Zeg: “Kun je nog een heel groepje maken? Dan moet je dat doen.” Vraag: “Wat is er over? Kun je dat nog eerlijk verdelen?” Lees samen: “17 gedeeld door 5 is 3, rest 2.”",
       "watch": "Kijk naar de rest: is die kleiner dan het getal waardoor je deelt? Wie het met fiches doet, ziet dat sneller. Wie het vlot kan, noemt de keersom erbij: “3 × 5 = 15, en 2 erbij is 17.”"
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -13678,7 +13945,8 @@
       "words": "Vraag: “Welk getal uit de tafel komt het dichtst bij, zonder eroverheen te gaan?” Zeg: “Gaat het precies op, dan is de rest 0.” Laat ze bij 29 : 4 de tafel van 4 opzeggen tot 28.",
       "watch": "Kijk of de rest altijd kleiner is dan de deler. Wie het tafelgetal niet vindt, schrijft de tafel even uit naast de som. Wie het vlot kan, bedenkt drie deelsommen door 6 die precies opgaan."
      },
-     "days": 3
+     "planDays": 4,
+     "days": 4
     },
     {
      "n": 6,
@@ -13737,7 +14005,8 @@
       "words": "Zeg: “Past er nog een hele sprong? Spring dan nog een keer.” Vraag bij een foute som: “De rest is 6 en je deelt door 4. Kun je van die 6 nog een groepje van 4 maken?” Zeg: “De rest is altijd kleiner dan het getal waardoor je deelt.”",
       "watch": "Kijk of het kind bij de foutensommen de regel kan noemen. Wie het lastig vindt, legt de rest met fiches en maakt er nog een groepje van. Wie het vlot kan, legt uit waarom de grootste rest bij delen door 5 een 4 is."
      },
-     "days": 3
+     "withLesson": 5,
+     "days": 0
     }
    ]
   },
@@ -13749,9 +14018,10 @@
    "subject": "math",
    "title": "Verhaaltjessommen met keer en delen",
    "metaTitle": "Rekenen groep 5: Verhaaltjessommen met keer en delen | Lessenserie",
-   "metaDescription": "5 lessen in 3 weken: verhaaltjessommen met keer en delen, eerlijk verdelen en groepjes maken, en verhaaltjessommen in twee stappen tot 1000.",
-   "days": 13,
-   "weeks": 3,
+   "metaDescription": "5 lessen in 2 weken: verhaaltjessommen met keer en delen, eerlijk verdelen en groepjes maken, en verhaaltjessommen in twee stappen tot 1000.",
+   "days": 10,
+   "weeks": 2,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -13811,6 +14081,7 @@
       "words": "Vraag: “Wat wil je weten: hoeveel in totaal, of hoe vaak het past?” Zeg: “Weet je de groepjes en wil je het totaal? Keer. Weet je het totaal en wil je het aantal groepjes? Delen.” Laat ze de som opschrijven voor het antwoord.",
       "watch": "Kijk of het antwoord past bij wat er gevraagd wordt; laat het kind een zin met het antwoord zeggen. Wie gokt, tekent het verhaal na met cirkels en stipjes. Wie het vlot kan, bedenkt bij dezelfde getallen een verhaal met een andere vraag."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -13872,7 +14143,8 @@
       "words": "Vraag: “Weet je hoeveel vakken er zijn? Dan verdeel je: één voor jou, één voor jou.” Vraag: “Weet je hoe groot elk groepje is? Dan tel je hoe vaak het past.” Zeg: “Het is allebei delen, maar de vraag is anders.”",
       "watch": "Kijk bij het tweede blad of het kind de twee verhalen anders aanpakt. Laat het bij elk antwoord zeggen wat het getal betekent: “4 per kind” of “4 groepjes”. Wie het vlot kan, maakt van één verhaal een tweede met de andere vraag."
      },
-     "days": 2
+     "withLesson": 1,
+     "days": 0
     },
     {
      "n": 3,
@@ -13933,6 +14205,7 @@
       "words": "Zeg: “Lees eerst het hele verhaal. Wat weet je? Wat wil je weten?” Vraag: “Is het antwoord een totaal, een aantal per groep of een aantal groepjes?” Laat ze dat eerst in één woord boven het verhaal schrijven.",
       "watch": "Kijk welk soort verhaal nog misgaat; vaak is dat “hoeveel groepjes”. Lees bij kinderen die moeite hebben met lezen het verhaal voor; het gaat om het rekenen. Wie het vlot kan, legt aan de klas uit hoe het de soort herkent."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -13977,6 +14250,7 @@
       "words": "Vraag: “Wat moet je eerst weten? Welk getal neem je mee naar de tweede stap?” Zeg: “Schrijf de uitkomst van de eerste stap in het vakje. Die heb je nodig.” Vraag aan het eind: “Kan dit antwoord kloppen? Is het groter of kleiner dan het begin?”",
       "watch": "Kijk naar het vakje van de eerste stap. Laat kinderen die vastlopen elke stap als een strook tekenen. Wie het vlot kan, rekent eerst een schatting met afgeronde getallen."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -14022,6 +14296,7 @@
       "words": "Vraag: “Wat gebeurt er eerst in het verhaal? Wat gebeurt er daarna?” Zeg: “Kijk per stap: zijn er gelijke groepen? Dan is het keer of delen.” Laat ze elke stap in een eigen zin vertellen.",
       "watch": "Kijk of de volgorde van het verhaal klopt met de volgorde van de sommen. Wie vastloopt, tekent de groepen. Wie het vlot kan, verzint een tweestappenverhaal voor een buurman."
      },
+     "planDays": 2,
      "days": 2
     }
    ]
@@ -14034,9 +14309,10 @@
    "subject": "math",
    "title": "Klokkijken op de minuut en tijdsduur",
    "metaTitle": "Rekenen groep 5: Klokkijken op de minuut | Lessenserie",
-   "metaDescription": "6 lessen in 4 weken: klokkijken per vijf minuten en op de minuut, analoog en digitaal met de 24-uursklok, tijdsduur berekenen en tijd optellen.",
-   "days": 18,
-   "weeks": 4,
+   "metaDescription": "6 lessen in 3 weken: klokkijken per vijf minuten en op de minuut, analoog en digitaal met de 24-uursklok, tijdsduur berekenen en tijd optellen.",
+   "days": 15,
+   "weeks": 3,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -14088,6 +14364,7 @@
       "words": "Zeg: “Elk getal op de klok is vijf minuten verder voor de grote wijzer.” Tel samen met vijf langs de klok: “5, 10, 15 … 60.” Zeg de tijden ook op z’n Nederlands: “2:20 is tien voor half drie, 2:50 is tien voor drie.”",
       "watch": "Kijk naar de tijden vlak voor het hele uur; de kleine wijzer staat dan bijna bij het volgende getal. Wie twijfelt, draait aan een leerklok mee. Wie het vlot kan, zegt bij elke klok de tijd zowel digitaal als in woorden."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -14148,7 +14425,8 @@
       "words": "Vraag: “20 minuten: op welk getal staat de grote wijzer dan?” (Op de 4.) Zeg: “De kleine wijzer loopt mee. Bij 4:20 is hij al een stukje op weg naar de 5.” Laat ze de tijd daarna in woorden zeggen: “tien voor half vijf”.",
       "watch": "Kijk naar de plaats van de kleine wijzer: bij 4:45 staat die bijna bij de 5. Wie dat mist, draait een leerklok langzaam van 4 uur naar 5 uur. Wie het vlot kan, tekent een tijd die je in woorden zegt."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 3,
@@ -14192,6 +14470,7 @@
       "words": "Zeg: “Spring met vijf naar het getal vlak voor de grote wijzer. Tel dan de kleine streepjes verder.” Doe het voor: “20, 21, 22, 23.” Vraag: “Is het meer of minder dan 25 minuten?”",
       "watch": "Kijk of het kind eerst met vijf springt en dan per minuut telt. Let op de keuzes die één minuut verschillen. Wie het vlot kan, zegt de tijd ook in woorden: “zeven voor half vijf”."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -14237,6 +14516,7 @@
       "words": "Zeg: “Na 12 uur ’s middags tellen we op de 24-uursklok gewoon door: 13, 14, 15.” Vraag: “Is het ochtend of middag? Moet er 12 bij?” Gebruik de dag van de klas: “We gaan om 12:00 eten en om 15:00 naar huis.”",
       "watch": "Kijk naar de ochtendtijden: die veranderen niet. Wie twijfelt, legt een tijdlijn van 0 tot 24 uur met de dagdelen erop. Wie het vlot kan, leest tijden uit een treinschema of een tv-gids."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -14283,7 +14563,8 @@
       "words": "Zeg: “Begin bij de eerste klok en spring per uur verder tot de tweede klok.” Vraag: “Hoeveel sprongen heb je gemaakt?” Laat ze over 12 uur heen tellen: “11, 12, 1, 2: drie uur.”",
       "watch": "Kijk naar de kaarten die over 12 uur heen gaan. Wie twijfelt, draait de wijzers van een leerklok door en telt de rondjes. Wie het vlot kan, rekent het met de 24-uursklok: 11:00 tot 14:00."
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     },
     {
      "n": 6,
@@ -14328,7 +14609,8 @@
       "words": "Zeg: “Een uur heeft 60 minuten, niet 100.” Vraag: “Ga je over het hele uur heen? Hoeveel minuten tot het volgende uur?” Laat ze springen op een tijdlijn: “3:45, 15 minuten naar 4:00, dan nog 15: 4:15.”",
       "watch": "Kijk naar tijden met meer dan 59 minuten; daar is het uur vergeten. Wie het lastig vindt, gebruikt de leerklok en draait de grote wijzer echt rond. Wie het vlot kan, rekent uit hoe laat het over anderhalf uur is."
      },
-     "days": 2
+     "withLesson": 5,
+     "days": 0
     }
    ]
   },
@@ -14340,9 +14622,9 @@
    "subject": "math",
    "title": "Gewicht, inhoud en temperatuur",
    "metaTitle": "Rekenen groep 5: Gewicht, inhoud en temperatuur",
-   "metaDescription": "6 lessen in 4 weken: maatbekers aflezen in milliliter en liter, weegschalen aflezen in gram, de thermometer in graden en meten op een halve centimeter.",
-   "days": 19,
-   "weeks": 4,
+   "metaDescription": "5 lessen in 3 weken: maatbekers aflezen in milliliter en liter, weegschalen in gram, de thermometer in graden en meten op een halve centimeter; extra: een grafiek.",
+   "days": 15,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -14407,6 +14689,7 @@
       "words": "Zeg: “Kijk recht naar de bovenkant van de vloeistof, op ooghoogte.” Vraag: “Met hoeveel milliliter gaat elk streepje?” Zeg: “1000 milliliter is 1 liter. Een pak melk is een liter.”",
       "watch": "Kijk bij de maatbekers tot 2000 ml of het kind de stapjes van 100 of 200 gebruikt. Laat de kinderen echt water afmeten in een maatbeker. Wie het vlot kan, zegt 1500 ml ook als anderhalve liter."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -14472,7 +14755,8 @@
       "words": "Zeg: “Kijk wat er op elk gewicht staat en tel dat op.” Vraag: “Wegen we hier of meten we hoeveel erin past? Gram of milliliter?” Laat ze bij elk antwoord de eenheid hardop zeggen.",
       "watch": "Kijk of er bij elk antwoord een eenheid staat, en de goede. Laat de kinderen in de klas echt wegen met een balans en gewichtjes. Wie het vlot kan, schat eerst hoeveel iets weegt en controleert dan."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 3,
@@ -14530,7 +14814,8 @@
       "words": "Vraag: “Welke twee getallen staan er? Hoeveel streepjes zitten ertussen? Hoeveel is één streepje dus?” Zeg: “Tel vanaf het getal eronder verder met die stapjes.” Laat ze het antwoord controleren: “Ligt het tussen de twee getallen?”",
       "watch": "Kijk of het kind eerst de grootte van een stapje bepaalt. Wie dat overslaat, krijgt antwoorden die net boven het gedrukte getal liggen. Wie het vlot kan, legt uit waarom twee schalen met verschillende stapjes hetzelfde kunnen laten zien."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 4,
@@ -14582,6 +14867,7 @@
       "words": "Vraag: “Met hoeveel graden gaat elk streepje?” Zeg: “Kijk waar de gekleurde streep ophoudt. Tel vanaf het getal eronder verder.” Vraag: “Is 35 graden warm of koud? En 5 graden?”",
       "watch": "Kijk of het kind de grootte van een stapje bepaalt voordat het afleest. Hang een echte thermometer in de klas of buiten en lees hem een week lang elke dag af. Wie het vlot kan, rekent uit hoeveel graden het warmer is geworden."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -14632,7 +14918,8 @@
       "words": "Zeg: “Tussen 6 en 7 staat een kleiner streepje: dat is 6 en een halve centimeter. Dat schrijf je als 6,5.” Vraag: “Komt het potlood precies tot een hele centimeter of tot het halve streepje?” Zeg bij de grafiek: “Elk kruisje is één potlood.”",
       "watch": "De linialen op het blad zijn kleiner getekend dan een echte; laat daarna met een echte liniaal potloden uit de klas meten. Kijk of het kind de komma goed gebruikt. Wie het vlot kan, rekent uit hoeveel langer het langste potlood is dan het kortste."
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     },
     {
      "n": 6,
@@ -14689,7 +14976,8 @@
       "words": "Zeg: “Tussen 2 en 3 staat 2½: twee en een half.” Vraag: “Hoeveel kruisjes staan er precies boven 2½?” Zeg: “Het getal onderaan is de maat. Elk kruisje is één ding.”",
       "watch": "Laat het kind elk getal onder de lijn aanwijzen voor het telt. In de vorige les schreven we 6,5; leg uit dat 2½ en 2,5 hetzelfde zijn. Wie het vlot kan, zegt welke maat het meest voorkomt."
      },
-     "days": 3
+     "extra": true,
+     "days": 0
     }
    ]
   },
@@ -14701,9 +14989,10 @@
    "subject": "math",
    "title": "Omtrek en oppervlakte",
    "metaTitle": "Rekenen groep 5: Omtrek en oppervlakte | Lessenserie",
-   "metaDescription": "7 lessen in 4 weken: oppervlakte met vierkantjes en als lengte keer breedte, een L-vorm, omtrek langs de rand, zelfde omtrek of oppervlakte en blokkentorens.",
-   "days": 19,
-   "weeks": 4,
+   "metaDescription": "6 lessen in 3 weken: oppervlakte met vierkantjes en als lengte keer breedte, omtrek langs de rand, zelfde omtrek of oppervlakte en blokkentorens; extra: een L-vorm.",
+   "days": 15,
+   "weeks": 3,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -14754,7 +15043,8 @@
       "words": "Zeg: “De oppervlakte is hoeveel vierkantjes de rechthoek bedekken.” Vraag: “Hoeveel vierkantjes in één rij? Hoeveel rijen? Welke keersom past erbij?” Laat ze de keersom hardop zeggen: “4 rijen van 6 is 24 vierkantjes.”",
       "watch": "Kijk of het kind per rij telt of per vierkantje. Wie langs de rand telt, kleurt één rij en telt dan hoe vaak die rij past. Wie het vlot kan, rekent de oppervlakte zonder te tellen."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 2,
@@ -14799,7 +15089,8 @@
       "words": "Zeg: “De lengte zegt hoeveel vierkantjes in een rij. De breedte zegt hoeveel rijen.” Vraag: “Hoeveel rijen van 6 passen erin?” Zeg: “Oppervlakte is lengte keer breedte.”",
       "watch": "Laat wie optelt de rechthoek met vierkantjes invullen en tellen. Kijk of het kind het verschil tussen oppervlakte en omtrek kan zeggen. Wie het vlot kan, zoekt een andere rechthoek met dezelfde oppervlakte."
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     },
     {
      "n": 3,
@@ -14844,7 +15135,8 @@
       "words": "Vraag: “Hoeveel hokjes bedekt de eerste rechthoek? En deze?” Zeg: “Vorm zegt niets over de oppervlakte. Reken het uit.” Laat ze een rechthoek van 12 hokjes knippen en anders neerleggen.",
       "watch": "Kijk of het kind bij elke rechthoek de keersom maakt. Wie op het oog kiest, knipt een rechthoek in stroken en legt die tot een nieuwe vorm. Wie het vlot kan, noemt alle rechthoeken met oppervlakte 24."
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     },
     {
      "n": 4,
@@ -14889,7 +15181,8 @@
       "words": "Zeg: “Trek één lijn, zodat je twee rechthoeken krijgt.” Vraag: “Hoe lang en hoe breed is dit deel? Welke getallen horen bij dit stuk?” Laat ze de twee delen in verschillende kleuren kleuren.",
       "watch": "Kijk welke zijden het kind bij elk deel gebruikt. Wie een zijde mist, zet de lengtes van elk deel er met potlood bij. Wie het vlot kan, verdeelt dezelfde L-vorm op een andere manier en krijgt hetzelfde antwoord."
      },
-     "days": 2
+     "extra": true,
+     "days": 0
     },
     {
      "n": 5,
@@ -14940,6 +15233,7 @@
       "words": "Zeg: “De omtrek is hoe lang de rand is, helemaal rondom.” Vraag: “Tel je de hokjes of de randjes?” Laat ze met een vinger langs de rand lopen en bij een stip beginnen en eindigen.",
       "watch": "Kijk naar de hoeken: telt het kind daar twee randjes? Laat de kinderen in de gymzaal of op het plein langs de rand van een vlak lopen. Wie het vlot kan, rekent de omtrek uit met de lengtes: lengte plus breedte, twee keer."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -14985,7 +15279,8 @@
       "words": "Zeg: “Het hek gaat om de tuin heen. Tel het hek, niet de tuin.” Vraag: “Hoeveel randjes heeft deze rechthoek rondom? En die?” Laat ze met een touwtje van vaste lengte verschillende rechthoeken leggen.",
       "watch": "Kijk of het kind randjes telt en geen hokjes. Laat de kinderen met het touwtje zien dat de tuin groter en kleiner kan worden met hetzelfde hek. Wie het vlot kan, zoekt de rechthoek met de grootste tuin bij een hek van 16."
      },
-     "days": 2
+     "withLesson": 3,
+     "days": 0
     },
     {
      "n": 7,
@@ -15035,6 +15330,7 @@
       "words": "Vraag: “Wat staat er onder dit blokje? Kan een blokje in de lucht zweven?” Zeg: “Tel laag voor laag: hoeveel blokjes in de onderste laag, hoeveel in de laag erboven?” Laat ze de toren met echte blokjes nabouwen.",
       "watch": "Kijk of het kind per laag telt. Wie alleen zichtbare blokjes telt, bouwt de toren na en haalt hem laag voor laag uit elkaar. Wie het vlot kan, rekent een balkvormige toren uit met een keersom."
      },
+     "planDays": 2,
      "days": 2
     }
    ]
@@ -15047,9 +15343,10 @@
    "subject": "math",
    "title": "Breuken",
    "metaTitle": "Rekenen groep 5: Breuken | Lessenserie",
-   "metaDescription": "5 lessen in 3 weken: gelijke stukken, breuken benoemen en kleuren, het geheel terugvinden, breuken vergelijken en een breuk van een hoeveelheid.",
-   "days": 15,
-   "weeks": 3,
+   "metaDescription": "4 lessen in 2 weken: gelijke stukken, breuken benoemen en kleuren, breuken vergelijken en een breuk van een hoeveelheid; extra: het geheel terugvinden.",
+   "days": 10,
+   "weeks": 2,
+   "endDays": 1,
    "lessons": [
     {
      "n": 1,
@@ -15099,7 +15396,8 @@
       "words": "Zeg: “Gelijke stukken zijn even groot, niet per se even mooi.” Vraag: “Zou je deze stukken eerlijk kunnen ruilen?” Zeg bij een goede vorm: “Eén van vier gelijke stukken is een kwart: ¼.”",
       "watch": "Deze les herhaalt groep 4; kijk wie gelijk en ongelijk vlot uit elkaar houdt. Laat bij twijfel stukken uitknippen en op elkaar leggen. Wie het vlot kan, verdeelt een vierkant op drie manieren in kwarten."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 2,
@@ -15157,6 +15455,7 @@
       "words": "Zeg: “Onder de streep staat in hoeveel gelijke delen het geheel is verdeeld. Boven de streep staat hoeveel delen je neemt.” Vraag: “In hoeveel delen? Hoeveel gekleurd?” Lees samen: “drie vierde” of “drie kwart”.",
       "watch": "Kijk of de noemer bij elke vorm het totaal aantal delen is. Wie de breuk omdraait, zegt eerst hardop: “Het geheel is in 4 delen verdeeld.” Wie het vlot kan, kleurt dezelfde breuk op twee verschillende manieren."
      },
+     "planDays": 3,
      "days": 3
     },
     {
@@ -15202,7 +15501,8 @@
       "words": "Vraag: “Dit stuk is een derde. Hoeveel van zulke stukken maken het geheel?” Zeg: “Leg het stuk drie keer achter elkaar. Welke staaf is zo lang?” Laat ze het met een stukje papier op de staven afpassen.",
       "watch": "Kijk of het kind afpast. Wie gokt, knipt het deel uit en legt het op elke staaf. Wie het vlot kan, tekent het geheel bij een deel dat een kwart is."
      },
-     "days": 2
+     "extra": true,
+     "days": 0
     },
     {
      "n": 4,
@@ -15247,6 +15547,7 @@
       "words": "Vraag: “Als je een pizza in 8 stukken verdeelt, zijn de stukken dan groter of kleiner dan bij 4 stukken?” Zeg: “Hoe meer delen, hoe kleiner elk deel.” Laat ze de twee stroken naast elkaar leggen en vergelijken.",
       "watch": "Kijk of het kind naar de stroken kijkt of alleen naar de getallen. Laat wie de getallen blijft vergelijken een strook in 4 en een in 8 vouwen. Wie het vlot kan, legt uit waarom ¾ groter is dan ½."
      },
+     "planDays": 2,
      "days": 2
     },
     {
@@ -15291,6 +15592,7 @@
       "words": "Zeg: “Een derde van 12: verdeel de 12 in drie gelijke groepjes. Eén groepje is een derde.” Vraag: “Hoeveel in één groepje? En in twee groepjes?” Laat het met fiches in bakjes verdelen.",
       "watch": "Kijk of het kind eerst in groepjes verdeelt. Laat bij elk antwoord de deelsom zeggen: “12 : 3 = 4.” Wie het vlot kan, rekent twee derde van 15 uit zonder plaatjes."
      },
+     "planDays": 2,
      "days": 2
     }
    ]
@@ -15303,9 +15605,10 @@
    "subject": "math",
    "title": "Hoeken, figuren, roosters en grafieken",
    "metaTitle": "Rekenen groep 5: Hoeken, figuren en grafieken | Lessenserie",
-   "metaDescription": "6 lessen in 4 weken: rechte hoeken, vierhoeken, spiegellijnen tellen, coördinaten in grote roosters en staafgrafieken en beeldgrafieken met een schaal.",
-   "days": 18,
-   "weeks": 4,
+   "metaDescription": "5 lessen in 2 weken: rechte hoeken, vierhoeken, spiegellijnen tellen, staafgrafieken en beeldgrafieken met een schaal; extra: coördinaten in grote roosters.",
+   "days": 10,
+   "weeks": 2,
+   "endDays": 1,
    "lessons": [
     {
      "n": 1,
@@ -15354,7 +15657,8 @@
       "words": "Zeg: “Een rechte hoek is net als de hoek van een blad papier.” Laat ze een geodriehoek of de hoek van een kaartje in de hoek leggen. Vraag: “Past de hoek van je kaartje precies? Dan is het een rechte hoek.”",
       "watch": "Kijk of het kind de hoek van een kaartje gebruikt bij scheve figuren. Laat de kinderen in de klas rechte hoeken zoeken: in een raam, een deur, een boek. Wie het vlot kan, tekent een figuur met precies één rechte hoek."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 2,
@@ -15404,7 +15708,8 @@
       "words": "Zeg: “Een rechthoek heeft vier rechte hoeken. Een vierkant heeft ook vier rechte hoeken, dus een vierkant is een rechthoek.” Vraag: “Zijn alle vier de hoeken recht? Controleer met je kaartje.”",
       "watch": "Kijk of het kind de hoeken controleert of op het oog beslist. Wie de scheve rechthoek afkeurt, draait het blad. Wie het vlot kan, legt uit waarom niet elke rechthoek een vierkant is."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 3,
@@ -15453,7 +15758,8 @@
       "words": "Zeg: “Een spiegellijn is een vouwlijn: de ene helft valt precies op de andere.” Vraag: “Heb je ook dwars geprobeerd? En schuin?” Laat ze figuren uitknippen en vouwen.",
       "watch": "Kijk bij de rechthoek of het kind de diagonalen meetelt; vouw hem samen langs de diagonaal. Kijk bij het vierkant of het er vier vindt. Wie het vlot kan, zoekt een figuur zonder spiegellijn."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 4,
@@ -15508,7 +15814,8 @@
       "words": "Zeg: “Eerst de letter, dan het cijfer. Gebruik twee vingers, of een liniaal langs de rij.” Vraag: “Waar komen je vingers samen?” Speel kort zeeslag op het bord.",
       "watch": "Kijk of het plaatje klopt; een verkeerd hokje valt meteen op. Laat het kind dan zelf het foute hokje zoeken. Wie het vlot kan, maakt een eigen plaatje in een rooster en schrijft de codes op voor een buurman."
      },
-     "days": 2
+     "extra": true,
+     "days": 0
     },
     {
      "n": 5,
@@ -15561,7 +15868,8 @@
       "words": "Wijs de schaal aan: “Met hoeveel gaat elke lijn omhoog?” Vraag bij een staaf tussen twee getallen: “Hij staat tussen 15 en 25. Waar dan precies?” Zeg bij de plaatjes: “Elk plaatje is 5. Tel met vijf.”",
       "watch": "Kijk of het kind de schaal leest voordat het afleest. Wie per één telt, schrijft bij elke lijn van de schaal het getal erbij. Wie het vlot kan, bedenkt hoe je 12 laat zien als elk plaatje 5 is."
      },
-     "days": 2
+     "planDays": 3,
+     "days": 3
     },
     {
      "n": 6,
@@ -15607,7 +15915,8 @@
       "words": "Vraag: “Met hoeveel gaat de schaal omhoog? Tot welke lijn kleur je voor 20?” Zeg: “Kijk na het kleuren of je staaf hetzelfde zegt als de tabel.” Laat ze een staaf hardop aflezen ter controle.",
       "watch": "Kijk of elke staaf terug te lezen is naar het getal in de tabel. Wie de schaal vergeet, schrijft eerst de getallen bij alle lijnen. Wie het vlot kan, bedenkt drie vragen over de grafiek voor een buurman."
      },
-     "days": 2
+     "withLesson": 5,
+     "days": 0
     }
    ]
   },
@@ -16423,19 +16732,65 @@
    "status": "live",
    "grade": "K",
    "subject": "math",
-   "title": "Rekenen groep 2: jaarplanning voor 29 weken",
+   "title": "Rekenen groep 2: jaarplanning voor 40 weken",
    "metaTitle": "Rekenen groep 2: jaarplanning in 12 blokken",
-   "metaDescription": "12 rekenblokken voor groep 2 in de volgorde van het schooljaar, ongeveer 29 weken, met de lessen en werkbladen van elk blok.",
-   "weeks": 29,
+   "metaDescription": "12 rekenblokken voor groep 2 in de volgorde van het schooljaar: 40 weken, met tijd voor de toetsen en uitloop en met de lessen en werkbladen van elk blok.",
+   "weeks": 40,
    "framework": "Kerndoelen",
+   "free": [
+    {
+     "week": 1,
+     "what": "start"
+    },
+    {
+     "week": 7,
+     "what": "spare"
+    },
+    {
+     "week": 12,
+     "what": "spare"
+    },
+    {
+     "week": 18,
+     "what": "spare"
+    },
+    {
+     "week": 19,
+     "what": "middle"
+    },
+    {
+     "week": 25,
+     "what": "spare"
+    },
+    {
+     "week": 30,
+     "what": "spare"
+    },
+    {
+     "week": 37,
+     "what": "spare"
+    },
+    {
+     "week": 38,
+     "what": "end"
+    },
+    {
+     "week": 39,
+     "what": "spare"
+    },
+    {
+     "week": 40,
+     "what": "spare"
+    }
+   ],
    "units": [
     {
      "id": "nlk-plaats-en-richting",
      "slug": "plaats-en-richting-groep-2",
      "title": "Plaats en richting",
      "weeks": 2,
-     "from": 1,
-     "to": 2,
+     "from": 2,
+     "to": 3,
      "lessons": [
       "Op, onder, naast, binnen en buiten",
       "Links en rechts van de lijn",
@@ -16451,8 +16806,8 @@
      "slug": "tellen-tot-10-groep-2",
      "title": "Tellen tot 10",
      "weeks": 3,
-     "from": 3,
-     "to": 5,
+     "from": 4,
+     "to": 6,
      "lessons": [
       "Eén voor elk",
       "Tellen en het getal kiezen",
@@ -16469,8 +16824,8 @@
      "slug": "groot-en-klein-lang-en-kort-groep-2",
      "title": "Groot en klein, lang en kort",
      "weeks": 2,
-     "from": 6,
-     "to": 7,
+     "from": 8,
+     "to": 9,
      "lessons": [
       "Grootste, hoogste en langste",
       "Op volgorde: van klein naar groot en van laag naar hoog",
@@ -16486,8 +16841,8 @@
      "slug": "meer-minder-en-evenveel-groep-2",
      "title": "Meer, minder en evenveel",
      "weeks": 2,
-     "from": 8,
-     "to": 9,
+     "from": 10,
+     "to": 11,
      "lessons": [
       "Paren maken: meer, minder of evenveel",
       "Welke groep heeft meer? En minder?",
@@ -16503,8 +16858,8 @@
      "slug": "vormen-en-figuren-groep-2",
      "title": "Vormen en figuren",
      "weeks": 3,
-     "from": 10,
-     "to": 12,
+     "from": 13,
+     "to": 15,
      "lessons": [
       "Vlakke figuren herkennen en kleuren",
       "Vormen om je heen: cirkel of rechthoek",
@@ -16522,8 +16877,8 @@
      "slug": "cijfers-herkennen-en-schrijven-groep-2",
      "title": "Cijfers herkennen en schrijven",
      "weeks": 2,
-     "from": 13,
-     "to": 14,
+     "from": 16,
+     "to": 17,
      "lessons": [
       "Cijfers schrijven: 0 tot 4",
       "Cijfers schrijven: 5 tot 9",
@@ -16539,8 +16894,8 @@
      "slug": "op-volgorde-ervoor-erna-en-welke-plaats-groep-2",
      "title": "Op volgorde: ervoor, erna en welke plaats",
      "weeks": 3,
-     "from": 15,
-     "to": 17,
+     "from": 20,
+     "to": 22,
      "lessons": [
       "Van stip naar stip",
       "Ontbrekende getallen tot 10",
@@ -16557,8 +16912,8 @@
      "slug": "patronen-en-reeksen-groep-2",
      "title": "Patronen en reeksen",
      "weeks": 2,
-     "from": 18,
-     "to": 19,
+     "from": 23,
+     "to": 24,
      "lessons": [
       "Wat komt erna in de reeks?",
       "ABC- en AABB-reeksen",
@@ -16574,8 +16929,8 @@
      "slug": "sorteren-turven-en-de-tijd-groep-2",
      "title": "Sorteren, tellen en turven",
      "weeks": 2,
-     "from": 20,
-     "to": 21,
+     "from": 26,
+     "to": 27,
      "lessons": [
       "Tel elke soort",
       "Sorteren in drie groepen",
@@ -16593,8 +16948,8 @@
      "slug": "erbij-eraf-en-eerlijk-delen-groep-2",
      "title": "Erbij, eraf en eerlijk delen",
      "weeks": 2,
-     "from": 22,
-     "to": 23,
+     "from": 28,
+     "to": 29,
      "lessons": [
       "Hoeveel samen?",
       "Weghalen in het tienraam",
@@ -16611,8 +16966,8 @@
      "slug": "tellen-tot-20-groep-2",
      "title": "Tellen tot 20",
      "weeks": 3,
-     "from": 24,
-     "to": 26,
+     "from": 31,
+     "to": 33,
      "lessons": [
       "Tien en nog wat: tellen tot 20",
       "Tien en hoeveel erbij? Tekenen en splitsen",
@@ -16629,8 +16984,8 @@
      "slug": "splitsen-tot-10-groep-2",
      "title": "Splitsen tot 10",
      "weeks": 3,
-     "from": 27,
-     "to": 29,
+     "from": 34,
+     "to": 36,
      "lessons": [
       "Splitsen van 5",
       "Splitsen van 6 en 7",
@@ -16653,17 +17008,35 @@
    "subject": "math",
    "title": "Rekenen groep 3: jaarplanning voor 40 weken",
    "metaTitle": "Rekenen groep 3: jaarplanning in 9 blokken",
-   "metaDescription": "9 rekenblokken voor groep 3 in de volgorde van het schooljaar, ongeveer 40 weken, met de lessen en werkbladen van elk blok.",
+   "metaDescription": "9 rekenblokken voor groep 3 in de volgorde van het schooljaar: 40 weken, met tijd voor de toetsen en uitloop en met de lessen en werkbladen van elk blok.",
    "weeks": 40,
    "framework": "Kerndoelen",
+   "free": [
+    {
+     "week": 1,
+     "what": "start"
+    },
+    {
+     "week": 18,
+     "what": "middle"
+    },
+    {
+     "week": 39,
+     "what": "end"
+    },
+    {
+     "week": 40,
+     "what": "spare"
+    }
+   ],
    "units": [
     {
      "id": "nl1-getallen-tot-20",
      "slug": "getallen-tot-20-groep-3",
      "title": "Getallen tot 20",
      "weeks": 4,
-     "from": 1,
-     "to": 4,
+     "from": 2,
+     "to": 5,
      "lessons": [
       "Getallen schrijven: 11 tot 20",
       "Van 11 tot 19: één tiental en eenheden",
@@ -16683,8 +17056,8 @@
      "slug": "optellen-en-aftrekken-tot-10-groep-3",
      "title": "Optellen en aftrekken tot 10",
      "weeks": 5,
-     "from": 5,
-     "to": 9,
+     "from": 6,
+     "to": 10,
      "lessons": [
       "Plaatjes en domino’s optellen",
       "Optellen met plaatjes en dobbelstenen",
@@ -16706,8 +17079,8 @@
      "slug": "splitsen-en-het-splitshuis-groep-3",
      "title": "Splitsen en het splitshuis",
      "weeks": 4,
-     "from": 10,
-     "to": 13,
+     "from": 11,
+     "to": 14,
      "lessons": [
       "Splitsen tot 10",
       "Splitshuizen: alle splitsingen",
@@ -16726,28 +17099,37 @@
      "id": "nl1-verdubbelen-en-halveren",
      "slug": "verdubbelen-halveren-en-rekenpiramides-groep-3",
      "title": "Verdubbelen, halveren en rekenpiramides",
-     "weeks": 4,
-     "from": 14,
+     "weeks": 3,
+     "from": 15,
      "to": 17,
      "lessons": [
       "Verdubbelen en halveren met plaatjes",
       "Dubbelen tot 14 en halveren tot 12",
       "Verdubbelen en halveren tot 20",
-      "Bijna-dubbelsommen",
+      "Bijna-dubbelen: 6 + 7 is 6 + 6 en 1 erbij",
       "Even of oneven?",
       "Drie groepen optellen",
       "Rekenpiramides tot 10"
      ],
      "standards": [
       "kerndoel 10"
+     ],
+     "outside": [
+      7
+     ],
+     "pairs": [
+      [
+       2,
+       3
+      ]
      ]
     },
     {
      "id": "nl1-tellen-tot-100",
      "slug": "tellen-tot-100-en-het-honderdveld-groep-3",
      "title": "Tellen tot 100 en het honderdveld",
-     "weeks": 6,
-     "from": 18,
+     "weeks": 5,
+     "from": 19,
      "to": 23,
      "lessons": [
       "Verder tellen tot 100",
@@ -16765,6 +17147,10 @@
      "standards": [
       "kerndoel 10",
       "kerndoel 13"
+     ],
+     "outside": [
+      4,
+      5
      ]
     },
     {
@@ -16797,9 +17183,9 @@
      "to": 32,
      "lessons": [
       "Verhaaltjessommen tot 10 met plaatjes",
-      "Verhaalsommen: welk deel ontbreekt?",
-      "Verhaalsommen: wat gebeurde er in het midden?",
-      "Verhaalsommen: hoeveel waren er eerst?",
+      "Verhaaltjessommen: welk deel ontbreekt?",
+      "Verhaaltjessommen: wat gebeurde er in het midden?",
+      "Verhaaltjessommen: hoeveel waren er eerst?",
       "Verhaaltjessommen: vergelijken",
       "Strokenmodellen",
       "Drie getallen optellen: zoek eerst 10",
@@ -16814,9 +17200,9 @@
      "id": "nl1-klok-kalender-geld",
      "slug": "klokkijken-kalender-en-geld-groep-3",
      "title": "Klokkijken en de kalender",
-     "weeks": 4,
+     "weeks": 3,
      "from": 33,
-     "to": 36,
+     "to": 35,
      "lessons": [
       "Klokkijken: hele en halve uren",
       "Wijzers tekenen: hele en halve uren",
@@ -16830,15 +17216,24 @@
       "kerndoel 10",
       "kerndoel 11",
       "kerndoel 51"
+     ],
+     "outside": [
+      7
+     ],
+     "pairs": [
+      [
+       1,
+       3
+      ]
      ]
     },
     {
      "id": "nl1-vormen-meten-grafieken",
      "slug": "vormen-meten-en-grafieken-groep-3",
      "title": "Vormen, meten en grafieken",
-     "weeks": 4,
-     "from": 37,
-     "to": 40,
+     "weeks": 3,
+     "from": 36,
+     "to": 38,
      "lessons": [
       "Vlakke figuren herkennen en benoemen",
       "Raadsels over vlakke figuren",
@@ -16852,6 +17247,15 @@
       "kerndoel 11",
       "kerndoel 12",
       "kerndoel 14"
+     ],
+     "outside": [
+      3
+     ],
+     "pairs": [
+      [
+       4,
+       5
+      ]
      ]
     }
    ]
@@ -16862,18 +17266,44 @@
    "status": "live",
    "grade": "2",
    "subject": "math",
-   "title": "Rekenen groep 4: jaarplanning voor 46 weken",
+   "title": "Rekenen groep 4: jaarplanning voor 40 weken",
    "metaTitle": "Rekenen groep 4: jaarplanning in 11 blokken",
-   "metaDescription": "11 rekenblokken voor groep 4 in de volgorde van het schooljaar, ongeveer 46 weken, met de lessen en werkbladen van elk blok.",
-   "weeks": 46,
+   "metaDescription": "11 rekenblokken voor groep 4 in de volgorde van het schooljaar: 40 weken, met tijd voor de toetsen en uitloop en met de lessen en werkbladen van elk blok.",
+   "weeks": 40,
    "framework": "Kerndoelen",
+   "free": [
+    {
+     "week": 1,
+     "what": "start"
+    },
+    {
+     "week": 15,
+     "what": "spare"
+    },
+    {
+     "week": 21,
+     "what": "middle"
+    },
+    {
+     "week": 38,
+     "what": "spare"
+    },
+    {
+     "week": 39,
+     "what": "end"
+    },
+    {
+     "week": 40,
+     "what": "spare"
+    }
+   ],
    "units": [
     {
      "id": "nl2-herhaling-tot-20",
      "slug": "rekenen-tot-20-vlot-en-slim-groep-4",
      "title": "Rekenen tot 20: vlot en slim",
-     "weeks": 3,
-     "from": 1,
+     "weeks": 2,
+     "from": 2,
      "to": 3,
      "lessons": [
       "Hoofdrekenen tot 20",
@@ -16884,15 +17314,18 @@
      ],
      "standards": [
       "kerndoel 10"
+     ],
+     "outside": [
+      5
      ]
     },
     {
      "id": "nl2-getallen-tot-100",
      "slug": "getallen-tot-100-groep-4",
      "title": "Getallen tot 100",
-     "weeks": 7,
+     "weeks": 4,
      "from": 4,
-     "to": 10,
+     "to": 7,
      "lessons": [
       "Bundelen: tien eenheden zijn een tiental",
       "Tientallen in woorden tot 100",
@@ -16911,6 +17344,26 @@
       "kerndoel 10",
       "kerndoel 13",
       "kerndoel 16"
+     ],
+     "outside": [
+      5
+     ],
+     "starts": [
+      10
+     ],
+     "pairs": [
+      [
+       6,
+       7
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       11,
+       12
+      ]
      ]
     },
     {
@@ -16918,8 +17371,8 @@
      "slug": "rekenen-tot-100-tientallen-en-eenheden-groep-4",
      "title": "Rekenen tot 100: tientallen en eenheden",
      "weeks": 4,
-     "from": 11,
-     "to": 14,
+     "from": 8,
+     "to": 11,
      "lessons": [
       "Tientallen erbij en eraf",
       "Tientallen min tientallen",
@@ -16932,6 +17385,16 @@
      ],
      "standards": [
       "kerndoel 10"
+     ],
+     "pairs": [
+      [
+       1,
+       2
+      ],
+      [
+       6,
+       7
+      ]
      ]
     },
     {
@@ -16939,8 +17402,8 @@
      "slug": "de-lege-getallenlijn-groep-4",
      "title": "De lege getallenlijn",
      "weeks": 3,
-     "from": 15,
-     "to": 17,
+     "from": 12,
+     "to": 14,
      "lessons": [
       "Springen op de lege getallenlijn",
       "Optellen op de lege getallenlijn",
@@ -16951,52 +17414,18 @@
      "standards": [
       "kerndoel 10",
       "kerndoel 15"
-     ]
-    },
-    {
-     "id": "nl2-verhaaltjessommen-tot-100",
-     "slug": "verhaaltjessommen-tot-100-groep-4",
-     "title": "Verhaaltjessommen tot 100",
-     "weeks": 2,
-     "from": 18,
-     "to": 19,
-     "lessons": [
-      "Vraag, som, antwoord met het strokenmodel",
-      "Hoeveel waren er eerst?",
-      "Vergelijken met twee stroken",
-      "Verhaaltjessommen in twee stappen"
      ],
-     "standards": [
-      "kerndoel 10",
-      "kerndoel 15"
-     ]
-    },
-    {
-     "id": "nl2-figuren-en-symmetrie",
-     "slug": "figuren-blokken-en-symmetrie-groep-4",
-     "title": "Figuren, blokken en symmetrie",
-     "weeks": 3,
-     "from": 20,
-     "to": 22,
-     "lessons": [
-      "Vlakke figuren sorteren op zijden",
-      "Ruimtefiguren om ons heen",
-      "Vlakken, ribben en hoekpunten",
-      "Is het een spiegellijn?",
-      "Maak de spiegeltekening af",
-      "Tangram: welke oplossing past op de schaduw?"
-     ],
-     "standards": [
-      "kerndoel 14"
+     "outside": [
+      5
      ]
     },
     {
      "id": "nl2-keersommen-en-tafels",
      "slug": "keersommen-en-de-tafels-van-1-tot-en-met-5-en-10-groep-4",
      "title": "Keersommen en de tafels van 1 tot en met 5 en 10",
-     "weeks": 7,
-     "from": 23,
-     "to": 29,
+     "weeks": 5,
+     "from": 16,
+     "to": 20,
      "lessons": [
       "Van herhaald optellen naar keer",
       "Rijen en kolommen",
@@ -17013,15 +17442,49 @@
      "standards": [
       "kerndoel 10",
       "kerndoel 13"
+     ],
+     "outside": [
+      3
+     ],
+     "starts": [
+      4
+     ],
+     "pairs": [
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "nl2-verhaaltjessommen-tot-100",
+     "slug": "verhaaltjessommen-tot-100-groep-4",
+     "title": "Verhaaltjessommen tot 100",
+     "weeks": 2,
+     "from": 22,
+     "to": 23,
+     "lessons": [
+      "Vraag, som, antwoord met het strokenmodel",
+      "Hoeveel waren er eerst?",
+      "Vergelijken met twee stroken",
+      "Verhaaltjessommen in twee stappen"
+     ],
+     "standards": [
+      "kerndoel 10",
+      "kerndoel 15"
      ]
     },
     {
      "id": "nl2-meten",
      "slug": "meten-in-centimeter-en-meter-groep-4",
      "title": "Meten met de liniaal en lengtes vergelijken",
-     "weeks": 3,
-     "from": 30,
-     "to": 32,
+     "weeks": 2,
+     "from": 24,
+     "to": 25,
      "lessons": [
       "Meten met de liniaal",
       "Dezelfde lengte, twee maten",
@@ -17033,34 +17496,43 @@
       "kerndoel 11",
       "kerndoel 12",
       "kerndoel 16"
+     ],
+     "outside": [
+      2
      ]
     },
     {
      "id": "nl2-eerlijk-delen-en-breuken",
      "slug": "eerlijk-verdelen-even-en-oneven-helften-en-kwarten-groep-4",
      "title": "Eerlijk verdelen, even en oneven, helften en kwarten",
-     "weeks": 4,
-     "from": 33,
-     "to": 36,
+     "weeks": 3,
+     "from": 26,
+     "to": 28,
      "lessons": [
       "Even en oneven getallen tot 100",
       "Eerlijk verdelen en hoe vaak past het?",
       "Verdelen: deelsommen met plaatjes",
       "Helften: eerlijke stukken?",
-      "Kwarten en derden",
+      "Kwarten, met derden als extra",
       "De helft en een kwart van een hoeveelheid"
      ],
      "standards": [
       "kerndoel 10"
+     ],
+     "pairs": [
+      [
+       2,
+       3
+      ]
      ]
     },
     {
      "id": "nl2-klok-kalender-geld",
      "slug": "klok-kalender-en-geld-groep-4",
      "title": "Klok, kalender en geld",
-     "weeks": 7,
-     "from": 37,
-     "to": 43,
+     "weeks": 5,
+     "from": 29,
+     "to": 33,
      "lessons": [
       "Kwart over en kwart voor",
       "Wijzers tekenen: kwart over en kwart voor",
@@ -17078,15 +17550,57 @@
       "kerndoel 11",
       "kerndoel 18",
       "kerndoel 51"
+     ],
+     "pairs": [
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       8,
+       9
+      ]
+     ]
+    },
+    {
+     "id": "nl2-figuren-en-symmetrie",
+     "slug": "figuren-blokken-en-symmetrie-groep-4",
+     "title": "Figuren, blokken en symmetrie",
+     "weeks": 2,
+     "from": 34,
+     "to": 35,
+     "lessons": [
+      "Vlakke figuren sorteren op zijden",
+      "Ruimtefiguren om ons heen",
+      "Vlakken, ribben en hoekpunten",
+      "Is het een spiegellijn?",
+      "Maak de spiegeltekening af",
+      "Tangram: welke oplossing past op de schaduw?"
+     ],
+     "standards": [
+      "kerndoel 14"
+     ],
+     "outside": [
+      6
+     ],
+     "pairs": [
+      [
+       2,
+       3
+      ]
      ]
     },
     {
      "id": "nl2-grafieken-en-roosters",
      "slug": "grafieken-en-roosters-groep-4",
      "title": "Grafieken en roosters",
-     "weeks": 3,
-     "from": 44,
-     "to": 46,
+     "weeks": 2,
+     "from": 36,
+     "to": 37,
      "lessons": [
       "Van turfjes naar een grafiek",
       "De grafiek van onze klas",
@@ -17097,6 +17611,9 @@
      "standards": [
       "kerndoel 12",
       "kerndoel 14"
+     ],
+     "outside": [
+      2
      ]
     }
    ]
@@ -17107,19 +17624,49 @@
    "status": "live",
    "grade": "3",
    "subject": "math",
-   "title": "Rekenen groep 5: jaarplanning voor 47 weken",
+   "title": "Rekenen groep 5: jaarplanning voor 40 weken",
    "metaTitle": "Rekenen groep 5: jaarplanning in 11 blokken",
-   "metaDescription": "11 rekenblokken voor groep 5 in de volgorde van het schooljaar, ongeveer 47 weken, met de lessen en werkbladen van elk blok.",
-   "weeks": 47,
+   "metaDescription": "11 rekenblokken voor groep 5 in de volgorde van het schooljaar: 40 weken, met tijd voor de toetsen en uitloop en met de lessen en werkbladen van elk blok.",
+   "weeks": 40,
    "framework": "Kerndoelen",
+   "free": [
+    {
+     "week": 1,
+     "what": "start"
+    },
+    {
+     "week": 12,
+     "what": "spare"
+    },
+    {
+     "week": 21,
+     "what": "middle"
+    },
+    {
+     "week": 30,
+     "what": "spare"
+    },
+    {
+     "week": 38,
+     "what": "spare"
+    },
+    {
+     "week": 39,
+     "what": "end"
+    },
+    {
+     "week": 40,
+     "what": "spare"
+    }
+   ],
    "units": [
     {
      "id": "nl3-getallen-tot-1000",
      "slug": "getallen-tot-1000-groep-5",
      "title": "Getallen tot 1000",
-     "weeks": 5,
-     "from": 1,
-     "to": 5,
+     "weeks": 3,
+     "from": 2,
+     "to": 4,
      "lessons": [
       "Tien tientallen zijn honderd",
       "Honderdtallen, tientallen en eenheden",
@@ -17136,58 +17683,29 @@
       "kerndoel 10",
       "kerndoel 13",
       "kerndoel 16"
-     ]
-    },
-    {
-     "id": "nl3-afronden-en-schatten",
-     "slug": "afronden-en-schatten-groep-5",
-     "title": "Afronden en schatten",
-     "weeks": 3,
-     "from": 6,
-     "to": 8,
-     "lessons": [
-      "Afronden op tientallen",
-      "Afronden op honderdtallen",
-      "Naar boven of naar beneden afronden?",
-      "Afronden op tientallen en honderdtallen",
-      "Eerst afronden, dan schatten"
      ],
-     "standards": [
-      "kerndoel 10"
-     ]
-    },
-    {
-     "id": "nl3-cijferend-optellen-aftrekken",
-     "slug": "cijferend-optellen-en-aftrekken-groep-5",
-     "title": "Cijferend optellen en aftrekken",
-     "weeks": 7,
-     "from": 9,
-     "to": 15,
-     "lessons": [
-      "Maak het in evenwicht",
-      "Onder elkaar optellen tot 100",
-      "Onder elkaar aftrekken tot 100",
-      "Drie en vier getallen onder elkaar",
-      "Optellen met onthouden",
-      "Optellen met onthouden tot 1000",
-      "Onder elkaar rekenen tot 1000",
-      "Aftrekken met lenen",
-      "Aftrekken met lenen tot 1000",
-      "Lenen over de nul",
-      "Onthouden en lenen door elkaar"
+     "outside": [
+      7,
+      10
      ],
-     "standards": [
-      "kerndoel 10",
-      "kerndoel 16"
+     "pairs": [
+      [
+       1,
+       2
+      ],
+      [
+       8,
+       9
+      ]
      ]
     },
     {
      "id": "nl3-de-tafels",
      "slug": "de-tafels-van-vermenigvuldiging-groep-5",
      "title": "De tafels van vermenigvuldiging",
-     "weeks": 6,
-     "from": 16,
-     "to": 21,
+     "weeks": 5,
+     "from": 5,
+     "to": 9,
      "lessons": [
       "Keersommen in roosters en hoeveelheden",
       "Tafels oefenen",
@@ -17204,15 +17722,45 @@
      "standards": [
       "kerndoel 10",
       "kerndoel 13"
+     ],
+     "outside": [
+      11
+     ],
+     "starts": [
+      5
+     ]
+    },
+    {
+     "id": "nl3-afronden-en-schatten",
+     "slug": "afronden-en-schatten-groep-5",
+     "title": "Afronden en schatten",
+     "weeks": 2,
+     "from": 10,
+     "to": 11,
+     "lessons": [
+      "Afronden op tientallen",
+      "Afronden op honderdtallen",
+      "Naar boven of naar beneden afronden?",
+      "Afronden op tientallen en honderdtallen",
+      "Eerst afronden, dan schatten"
+     ],
+     "standards": [
+      "kerndoel 10"
+     ],
+     "pairs": [
+      [
+       3,
+       4
+      ]
      ]
     },
     {
      "id": "nl3-delen",
      "slug": "delen-en-delen-met-rest-groep-5",
      "title": "Delen en delen met rest",
-     "weeks": 4,
-     "from": 22,
-     "to": 25,
+     "weeks": 3,
+     "from": 13,
+     "to": 15,
      "lessons": [
       "Delen: terugspringen naar nul",
       "De ontbrekende factor en keerfamilies",
@@ -17223,15 +17771,25 @@
      ],
      "standards": [
       "kerndoel 10"
+     ],
+     "pairs": [
+      [
+       1,
+       2
+      ],
+      [
+       5,
+       6
+      ]
      ]
     },
     {
      "id": "nl3-verhaaltjessommen-en-geld",
      "slug": "verhaaltjessommen-en-rekenen-met-geld-groep-5",
      "title": "Verhaaltjessommen met keer en delen",
-     "weeks": 3,
-     "from": 26,
-     "to": 28,
+     "weeks": 2,
+     "from": 16,
+     "to": 17,
      "lessons": [
       "Verhaaltjessommen: keer en hoe vaak past het",
       "Verhaaltjessommen: eerlijk verdelen",
@@ -17242,15 +17800,21 @@
      "standards": [
       "kerndoel 10",
       "kerndoel 15"
+     ],
+     "pairs": [
+      [
+       1,
+       2
+      ]
      ]
     },
     {
      "id": "nl3-klok-en-tijd",
      "slug": "klokkijken-op-de-minuut-en-tijdsduur-groep-5",
      "title": "Klokkijken op de minuut en tijdsduur",
-     "weeks": 4,
-     "from": 29,
-     "to": 32,
+     "weeks": 3,
+     "from": 18,
+     "to": 20,
      "lessons": [
       "Hoe laat is het? Per vijf minuten",
       "Wijzers tekenen per vijf minuten",
@@ -17261,15 +17825,59 @@
      ],
      "standards": [
       "kerndoel 11"
+     ],
+     "pairs": [
+      [
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "nl3-cijferend-optellen-aftrekken",
+     "slug": "cijferend-optellen-en-aftrekken-groep-5",
+     "title": "Cijferend optellen en aftrekken",
+     "weeks": 5,
+     "from": 22,
+     "to": 26,
+     "lessons": [
+      "Maak het in evenwicht",
+      "Onder elkaar optellen tot 100",
+      "Onder elkaar aftrekken tot 100",
+      "Drie en vier getallen onder elkaar",
+      "Optellen met onthouden",
+      "Optellen met onthouden tot 1000",
+      "Onder elkaar rekenen tot 1000",
+      "Aftrekken met lenen",
+      "Aftrekken met lenen tot 1000",
+      "Lenen over de nul",
+      "Onthouden en lenen door elkaar"
+     ],
+     "standards": [
+      "kerndoel 10",
+      "kerndoel 16"
+     ],
+     "outside": [
+      4,
+      7
+     ],
+     "starts": [
+      1
+     ],
+     "pairs": [
+      [
+       2,
+       3
+      ]
      ]
     },
     {
      "id": "nl3-gewicht-inhoud-temperatuur",
      "slug": "gewicht-inhoud-en-temperatuur-groep-5",
      "title": "Gewicht, inhoud en temperatuur",
-     "weeks": 4,
-     "from": 33,
-     "to": 36,
+     "weeks": 3,
+     "from": 27,
+     "to": 29,
      "lessons": [
       "Maatbekers aflezen: milliliter en liter",
       "Weegschalen aflezen in gram",
@@ -17282,15 +17890,18 @@
       "kerndoel 11",
       "kerndoel 12",
       "kerndoel 16"
+     ],
+     "outside": [
+      6
      ]
     },
     {
      "id": "nl3-omtrek-en-oppervlakte",
      "slug": "omtrek-en-oppervlakte-groep-5",
      "title": "Omtrek en oppervlakte",
-     "weeks": 4,
-     "from": 37,
-     "to": 40,
+     "weeks": 3,
+     "from": 31,
+     "to": 33,
      "lessons": [
       "Oppervlakte: tel de vierkantjes",
       "Oppervlakte van de rechthoek: lengte keer breedte",
@@ -17303,15 +17914,24 @@
      "standards": [
       "kerndoel 11",
       "kerndoel 14"
+     ],
+     "outside": [
+      4
+     ],
+     "pairs": [
+      [
+       3,
+       6
+      ]
      ]
     },
     {
      "id": "nl3-breuken",
      "slug": "breuken-groep-5",
      "title": "Breuken",
-     "weeks": 3,
-     "from": 41,
-     "to": 43,
+     "weeks": 2,
+     "from": 34,
+     "to": 35,
      "lessons": [
       "Gelijke stukken",
       "Breuken benoemen en kleuren",
@@ -17321,15 +17941,18 @@
      ],
      "standards": [
       "kerndoel 10"
+     ],
+     "outside": [
+      3
      ]
     },
     {
      "id": "nl3-hoeken-figuren-grafieken",
      "slug": "hoeken-figuren-roosters-en-grafieken-groep-5",
      "title": "Hoeken, figuren, roosters en grafieken",
-     "weeks": 4,
-     "from": 44,
-     "to": 47,
+     "weeks": 2,
+     "from": 36,
+     "to": 37,
      "lessons": [
       "Rechte hoeken zoeken",
       "Vierhoeken: is het een rechthoek?",
@@ -17341,6 +17964,15 @@
      "standards": [
       "kerndoel 12",
       "kerndoel 14"
+     ],
+     "outside": [
+      4
+     ],
+     "pairs": [
+      [
+       5,
+       6
+      ]
      ]
     }
    ]

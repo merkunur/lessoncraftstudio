@@ -15,7 +15,7 @@
 'use strict';
 const PAGES = [
   {
-    id: 'kerndoelen-rekenen', registry: 'nl', framework: 'kerndoelen-2026-rekenen-wiskunde', partBy: 'label', subject: 'math', grades: ['1-8'], gradeLabel: 'groep 2 t/m 5',
+    id: 'kerndoelen-rekenen', byGrade: true, registry: 'nl', framework: 'kerndoelen-2026-rekenen-wiskunde', partBy: 'label', subject: 'math', grades: ['1-8'], gradeLabel: 'groep 2 t/m 5',
     names: { K10: 'Getallen en verhoudingen', K11: 'Meten', K12: 'Tabellen en grafieken', K13: 'Patronen en verbanden', K14: 'Meetkunde', K15: 'Problemen oplossen', K16: 'Wiskundetaal en gereedschap', K17: 'Houding tegenover wiskunde', K18: 'Rekenen in het dagelijks leven' },
     slug: 'kerndoelen-rekenen-groep-2-3-4-5',
     title: 'Kerndoelen rekenen 2026: onze lessen voor groep 2 t/m 5 per kerndoel',
@@ -23,7 +23,7 @@ const PAGES = [
     metaDescription: 'De kerndoelen rekenen en wiskunde van 2026 op een rij, met bij elk kerndoel onze lessen en werkbladen voor groep 2, 3, 4 en 5 en wat er nog ontbreekt.',
   },
   {
-    id: 'jonge-kind-rekenen', registry: 'nl', framework: 'slo-jonge-kind', areas: ['JK.K.REK'], subject: 'math', grades: ['K'], gradeLabel: 'groep 1-2',
+    id: 'jonge-kind-rekenen', registry: 'nl', framework: 'slo-jonge-kind', areas: ['JK.K.REK'], subject: 'math', grades: ['K'], unitGrades: ['K', '1'], gradeLabel: 'groep 1-2',
     slug: 'rekendoelen-kleuters-groep-1-2',
     title: 'Rekendoelen voor kleuters: de doelen van SLO met onze lessen',
     metaTitle: 'Rekendoelen kleuters groep 1-2: SLO-doelen en lessen',

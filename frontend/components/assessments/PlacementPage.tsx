@@ -32,7 +32,9 @@ export default async function PlacementPage({ locale, ui, check, units }: { loca
   const planName = tTier('name');
   const gradeLabel = (g: string) => ui[`gradeName_${g}`] ?? (LEVEL_KEY[g] ? tLevel(LEVEL_KEY[g]) : g);
   const title = ui[`placeMetaTitle_${check.path}`];
-  const crumb = ui[`placePath_${check.path}`];
+  // (nl, 2026-12-22) after a colon Dutch goes on in lower case, so its path names are; alone (the breadcrumb) a name starts with a capital
+  const path = ui[`placePath_${check.path}`];
+  const crumb = path && path[0].toUpperCase() + path.slice(1);
   const url = canonicalUrl(localePath(locale, 'assessments', 'placement', check.slug));
   const tasks = (n: number) => (n === 1 ? ui.taskOne : fill(ui.taskMany, { n }));
   const pages = (n: number) => (n === 1 ? ui.pagesOne : fill(ui.pagesMany, { n }));
@@ -73,7 +75,7 @@ export default async function PlacementPage({ locale, ui, check, units }: { loca
         </header>
 
         <section className="un-check" id="steps" aria-labelledby="steps-title">
-          <h2 id="steps-title">{fill(ui.placeCheckTitle, { path: crumb })}</h2>
+          <h2 id="steps-title">{fill(ui.placeCheckTitle, { path })}</h2>
           <p className="un-check-lead"><b>{ui.placeStop}</b>{check.steps.some((s) => s.tasks === 1) && ui.placeStopOne ? <> {ui.placeStopOne}</> : null}</p>
           <ol className="un-check-parts un-place-steps">
             {check.steps.map((s) => {

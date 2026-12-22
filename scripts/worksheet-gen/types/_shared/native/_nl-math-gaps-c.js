@@ -25,16 +25,17 @@ const kasten = {
   how: {
     1: 'Zet vijf dingen in een open kast. De kinderen kijken goed en doen hun ogen dicht; jij zet één ding ergens anders neer. Wat staat er op de verkeerde plek? Op het blad laat de linkerkast zien hoe het hoort. Het kind zoekt in de rechterkast het ding dat op de verkeerde plek staat.',
     2: 'Speel het spel met de ogen dicht en wissel twee dingen om. Op het blad laat de linkerkast zien hoe het hoort. In de rechterkast zijn twee dingen omgewisseld. Het kind omcirkelt ze allebei.',
-    3: 'Eén kind heeft de kast opgeruimd en vertelt waar alles staat. Lees de zinnen rustig voor, één voor één. Bij elke zin kijkt het kind welke kast nog kan. Aan het eind blijft er één kast over.',
+    3: 'Een kind heeft de kast opgeruimd en vertelt waar alles staat. Lees de zinnen rustig voor, één voor één. Bij elke zin kijkt het kind welke kast nog kan kloppen. Aan het eind blijft er één kast over.',
   },
   talk: { 1: 'Waar moet het wel staan? Vertel het met woorden als boven, onder, naast en tussen.', 2: 'Hoe leg je aan iemand uit waar de twee dingen horen, zonder te wijzen?', 3: 'Waarom klopt die andere kast niet? Welke zin past er niet bij?' },
   fn(lv, R, ctx) {
     if (lv < 3) {
       const cols = lv === 1 ? 2 : 3, sg = N.signsOf(2, ctx, 'kast' + lv), k = lv === 1 ? 5 : 9, S = N.walk(SPEEL, lv === 1 ? 10 : 9, ctx, 'kast' + lv), cw = lv === 1 ? 128 : 85, ch = 92;
-      const L = [0, 1].map((i) => { const L0 = lv === 1 ? S.slice(i * k, i * k + k).concat([null]) : S.slice(); const a = R.shuffle(L0), b = a.slice(); let r; if (lv === 1) { const e = a.indexOf(null), m = R.pick([0, 1, 2, 3, 4, 5].filter((x) => x !== e)); b[e] = a[m]; b[m] = null; r = [e]; } else { const [x, y] = R.shuffle([0, 1, 2, 3, 4, 5, 6, 7, 8]).slice(0, 2).sort((p, q) => p - q); [b[x], b[y]] = [b[y], b[x]]; r = [x, y]; } return { a, b, r }; });
+      let weg = [];   // the pair of the first cupboard: the second one has another pair, so it cannot be copied
+      const L = [0, 1].map((i) => { const L0 = lv === 1 ? S.slice(i * k, i * k + k).concat([null]) : S.slice(); const a = R.shuffle(L0), b = a.slice(); let r; if (lv === 1) { const e = a.indexOf(null), m = R.pick([0, 1, 2, 3, 4, 5].filter((x) => x !== e)); b[e] = a[m]; b[m] = null; r = [e]; } else { const [x, y] = R.shuffle([0, 1, 2, 3, 4, 5, 6, 7, 8].filter((q) => !weg.includes(a[q][1]))).slice(0, 2).sort((p, q) => p - q); [b[x], b[y]] = [b[y], b[x]]; r = [x, y]; weg = r.map((q) => b[q][1]); } return { a, b, r }; });
       return {
         html: L.map((x, i) => `<div data-dk-box style="display:flex;gap:9px;align-items:center;justify-content:space-between;width:${W}px;height:330px">${N.svgSign(sg[i], 46)}${kast(x.a, cols, cw, ch)}${pijlKast}${kast(x.b, cols, cw, ch, { row: i, right: x.r })}</div>`).join(''),
-        say: ['Links zie je hoe het hoort. Kijk goed naar de rechterkast.', lv === 1 ? 'Eén ding staat op de verkeerde plek. Omcirkel het.' : 'Twee dingen zijn omgewisseld. Omcirkel ze allebei.'], key: L.map((x, i) => `Bij ${N.SIGNW[sg[i]]}: ${x.r.map((q) => x.b[q][1]).join(' en ')}`), meta: { rij: L.map((x) => x.r.map((q) => x.b[q][1]).join('+')) },
+        say: ['Links zie je hoe het hoort. Kijk goed naar de rechterkast.', lv === 1 ? 'Eén ding staat op de verkeerde plek. Omcirkel het in de rechterkast.' : 'Twee dingen zijn omgewisseld. Omcirkel ze allebei in de rechterkast.'], key: L.map((x, i) => `Bij ${N.SIGNW[sg[i]]}: ${x.r.map((q) => x.b[q][1]).join(' en ')}`), meta: { rij: L.map((x) => x.r.map((q) => x.b[q][1]).join('+')) },
       };
     }
     const n = 3, sg = N.signsOf(n, ctx, 'kast3'), at = N.spots(n, 3, ctx, 'kast3'), S = N.walk(SPEEL, 12, ctx, 'kast3'), L = [0, 1, 2].map((i) => { const [x, y, z, w] = S.slice(i * 4, i * 4 + 4), m = R.next() < 0.5, up = R.next() < 0.5, G = (p) => { const [a, b, c, d] = p; const top = m ? [b, a] : [a, b], bot = m ? [d, c] : [c, d]; return up ? top.concat(bot) : bot.concat(top); }; return { x, y, z, w, up, good: G([x, w, y, z]), bad: R.shuffle([G([y, w, x, z]), G([z, w, y, x])]) }; });
@@ -57,7 +58,7 @@ const fitB = (B, o = {}, max = 40) => (w, h) => A.bouw(B, Math.min(max, (w - 18)
 const gatIn = (B, R) => { const cand = B.map((b, i) => [b[0], i]).filter(([k, i]) => k !== 'o' && (i > 0 || B.length > 3)); return R.pick(cand)[1]; };
 const gatRij = (key, R, at, s) => { const B = BOUW[key][1], g = gatIn(B, R), k = B[g][0], w = R.shuffle(['k', 'b', 'l', 'p', 'd'].filter((x) => x !== k)).slice(0, 2); return { row: { sign: s, lead: fitB(B, { gap: g }, 34), opts: N.seat(k, w, at).map((x) => ({ w: A.KLNAAM[x], right: x === k, html: (ww, h) => A.los(x, Math.min(34, (ww - 10) / A.KL[x][0], (h - 10) / A.KL[x][1])) })) }, key: `${k === 'd' ? 'het' : 'de'} ${A.KLNAAM[k]}`, id: key + g }; };
 const bouwkaart = {
-  mode: 'bouwkaart', title: 'Bouwkaart: bouw na met blokken',
+  mode: 'bouwkaart', title: 'Bouwkaarten: nabouwen met blokken',
   need: 'Een bak houten blokken: kubussen, balken, planken, pilaren en daken. De kleur hoeft niet te kloppen.',
   how: {
     1: 'Leg de bouwkaart in de bouwhoek. Benoem samen de blokken: kubus, balk, plank, pilaar, dak, poort. Het kind bouwt de twee bouwwerken na en zet een kruisje in het vakje als het gelukt is. Bij de onderste twee rijen kijkt het welk blok er op de lege plek past.',
@@ -83,7 +84,9 @@ const bouwkaart = {
         say: [`Rij met ${N.SIGNW[sg[0]]}: Wat komt eerst, wat komt daarna? Schrijf 1, 2, 3 en 4. Bouw het dan na.`].concat(N.zeg(sg.slice(1), G.map(() => 'Welk blok ontbreekt er nog?'))), key: [`Rij met ${N.SIGNW[sg[0]]}: van links naar rechts ${O.map((q) => q + 1).join(', ')} (${BOUW[K][0]})`].concat(N.zeg(sg.slice(1), G.map((g) => g.key))), meta: { bouw: K, gat: G.map((g) => g.id) },
       };
     }
-    const K = N.walk(keys.filter((k) => new Set(BOUW[k][1].map((b) => b[0])).size > 1), 2, ctx, 'bouw3'), sg = N.signsOf(4, ctx, 'bouw3'), ok = N.yesNo(2, ctx, 'bouw3'), V = ok.map((o, i) => N.walk(VAL.filter((v) => v[1] === o), 2, ctx, 'bouw3v' + o)[i]);
+    // something to count: at least one kind of block is there two times or more
+    const vaak = (k) => { const l = BOUW[k][1].map((b) => b[0]); return Math.max(...l.map((x) => l.filter((y) => y === x).length)); };
+    const K = N.walk(keys.filter((k) => new Set(BOUW[k][1].map((b) => b[0])).size > 1 && vaak(k) > 1 && BOUW[k][1].length > 3), 2, ctx, 'bouw3'), sg = N.signsOf(4, ctx, 'bouw3'), ok = N.yesNo(2, ctx, 'bouw3'), V = ok.map((o, i) => N.walk(VAL.filter((v) => v[1] === o), 2, ctx, 'bouw3v' + o)[i]);
     const tel = K.map((k) => { const B = BOUW[k][1], s = [...new Set(B.map((b) => b[0]))]; return s.map((x) => [x, B.filter((b) => b[0] === x).length]); });
     return {
       html: K.map((k, i) => DO(hoek(sg[i]) + N.flex([N.box(fitB(BOUW[k][1], {}, 44)(230, 196), 250, 200), N.colm([0, 1].map((r) => N.flex(tel[i].slice(r * 2, r * 2 + 2).map(([x, q]) => N.flex([N.box(A.los(x, 30), 98, 66), N.wbox(q, 56, 56)], 6)), 14)), 12)], 14, 'padding-left:46px'), `width:${W}px;height:214px`)).join('') + N.rows(V.map((v, i) => ({ sign: sg[2 + i], lead: fitB(v[0], {}, 34), opts: N.thumbs(v[1]) })), { avail: 250, leadW: 250 }),
@@ -102,30 +105,31 @@ const vouwen = {
   mode: 'vouwen', title: 'Vouwen en knippen met een vouwblaadje',
   need: 'Vouwblaadjes, kinderscharen en kleurpotloden.',
   how: {
-    1: 'Vouw samen: hoekje op hoekje, randje op randje, en strijk de vouw goed plat met je nagel. Het kind kijkt op het blad hoe het blaadje wordt gevouwen: de stippellijn is de vouw, de pijl laat zien waar het papier naartoe gaat. Dan voorspelt het welke vorm er ontstaat. Vouw het daarna na en kijk of het klopt.',
+    1: 'Vouw samen: hoekje op hoekje, randje op randje, en strijk de vouw goed plat met je nagel. Het kind kijkt op het blad hoe het blaadje wordt gevouwen: de stippellijn is de vouw, de pijl laat zien waar het papier naartoe gaat. Staan er twee blaadjes, dan vouw je twee keer. Dan voorspelt het welke vorm er ontstaat. Vouw het daarna na en kijk of het klopt.',
     2: 'Vouw een blaadje dubbel, teken een halve vorm tegen de vouw en knip hem uit. Wat zit er in je hand als je hem openvouwt? Kinderen die kunnen knippen doen het zelf, voor de anderen knip jij. Op het blad ligt de vouw rechts, bij de dikke lijn. Het kind voorspelt welke vorm eruit komt.',
-    3: 'Laat de kinderen eerst zelf een blaadje dubbelvouwen en knippen, en vouw daarna samen een blaadje in 16 vakjes. In de eerste rij zoekt het kind wat er uit het gevouwen blaadje komt, in de tweede rij hoort bij de vorm het goede blaadje. Onderaan maakt het links het patroon af. Rechts ontwerpt het een eigen patroon met twee of drie kleuren.',
+    3: 'Laat de kinderen eerst zelf een blaadje dubbelvouwen en knippen, en vouw daarna samen een blaadje in 16 vakjes. In de eerste rij zoekt het kind welke vorm je krijgt als je het blaadje openvouwt, in de tweede rij uit welk blaadje de vorm is geknipt. Onderaan maakt het links het patroon af. Rechts ontwerpt het een eigen patroon met twee of drie kleuren.',
   },
   talk: { 1: 'Welke vormen kun je nog meer vouwen? Wat gebeurt er als je nog een keer vouwt?', 2: 'Waarom zijn de twee kanten precies gelijk? Wat gebeurt er als je langs de open kant knipt?', 3: 'Vertel over je patroon: wat komt er steeds terug?' },
   fn(lv, R, ctx) {
     if (lv === 1) {
       const n = 4, sg = N.signsOf(n, ctx, 'vouw1'), at = N.spots(n, 3, ctx, 'vouw1'), K = N.walk(Object.keys(VOUW), n, ctx, 'vouw1', 1), W2 = { rechthoek: ['driehoek', 'staand', 'klein'], staand: ['driehoek', 'rechthoek', 'klein'], driehoek: ['rechthoek', 'klein', 'staand'], klein: ['rechthoek', 'kleindriehoek', 'staand'], kleindriehoek: ['klein', 'staand', 'rechthoek'] };
       return {
-        html: N.rows(K.map((k, i) => ({ sign: sg[i], lead: (w, h) => A.vouw('stappen_' + k, Math.min(w, h, 142)), opts: N.seat(k, R.shuffle(W2[k]).slice(0, 2), at[i]).map((x) => ({ w: VOUW[x], right: x === k, html: (w, h) => A.vouw(x, Math.min(w, h, 116)) })) })), { avail: 690, leadW: 160 }),
+        html: N.rows(K.map((k, i) => ({ sign: sg[i], lead: (w, h) => A.vouwStap(k, w, Math.min(h, 142)), opts: N.seat(k, R.shuffle(W2[k]).slice(0, 2), at[i]).map((x) => ({ w: VOUW[x], right: x === k, html: (w, h) => A.vouw(x, Math.min(w, h, 116)) })) })), { avail: 690, leadW: 206 }),
         say: ['Kijk hoe je het blaadje vouwt. Welke vorm krijg je?'], key: N.zeg(sg, K.map((k) => VOUW[k])), meta: { rij: K },
       };
     }
-    const kn = Object.keys(A.KNIP), nm = (k) => A.KNIP[k][0];
+    // half a butterfly is almost a round: a butterfly and a circle never stand in one row
+    const kn = Object.keys(A.KNIP), nm = (k) => A.KNIP[k][0], naast = (k, not = [k]) => kn.filter((x) => !not.includes(x) && !(k === 'vlinder' && x === 'cirkel') && !(k === 'cirkel' && x === 'vlinder')), keus = (k, not) => N.until(() => { const s = R.shuffle(naast(k, not)).slice(0, 2); return s.includes('cirkel') && s.includes('vlinder') ? null : s; }, 'knippen');
     if (lv === 2) {
       const n = 4, sg = N.signsOf(n, ctx, 'vouw2'), at = N.spots(n, 3, ctx, 'vouw2'), K = N.walk(kn, n, ctx, 'vouw2');
       return {
-        html: N.rows(K.map((k, i) => ({ sign: sg[i], lead: (w, h) => A.knip(k, 'dicht', Math.min(w, h, 142)), opts: N.seat(k, R.shuffle(kn.filter((x) => x !== k)).slice(0, 2), at[i]).map((x) => ({ w: nm(x), right: x === k, html: (w, h) => A.knip(x, 'open', Math.min(w, h, 126)) })) })), { avail: 690, leadW: 160 }),
+        html: N.rows(K.map((k, i) => ({ sign: sg[i], lead: (w, h) => A.knip(k, 'dicht', Math.min(w, h, 142)), opts: N.seat(k, keus(k), at[i]).map((x) => ({ w: nm(x), right: x === k, html: (w, h) => A.knip(x, 'open', Math.min(w, h, 126)) })) })), { avail: 690, leadW: 160 }),
         say: ['Het blaadje is dubbelgevouwen. Je knipt langs de stippellijn en vouwt de vorm open. Wat zie je?'], key: N.zeg(sg, K.map(nm)), meta: { rij: K },
       };
     }
     const sg = N.signsOf(4, ctx, 'vouw3'), at = N.spots(2, 3, ctx, 'vouw3'), K = N.walk(kn, 2, ctx, 'vouw3'), p = N.nthOf(PATROON, ctx), [a, b] = N.walk(VK, 2, ctx, 'vouw3k'), st = { open: 'de hele vorm', half: 'de halve vorm', twee: 'twee losse helften' };
     return {
-      html: N.rows([{ sign: sg[0], lead: (w, h) => A.knip(K[0], 'dicht', Math.min(w, h, 142)), opts: N.seat('open', R.shuffle(['half', 'twee']), at[0]).map((x) => ({ w: st[x], right: x === 'open', html: (w, h) => A.knip(K[0], x, Math.min(w, h, 118)) })) }, { sign: sg[1], lead: (w, h) => A.knip(K[1], 'open', Math.min(w, h, 142)), opts: N.seat(K[1], R.shuffle(kn.filter((x) => !K.includes(x))).slice(0, 2), at[1]).map((x) => ({ w: `blaadje met ${nm(x)}`, right: x === K[1], html: (w, h) => A.knip(x, 'dicht', Math.min(w, h, 118)) })) }], { avail: 318, leadW: 160 })
+      html: N.rows([{ sign: sg[0], lead: (w, h) => A.knip(K[0], 'dicht', Math.min(w, h, 142)), opts: N.seat('open', R.shuffle(['half', 'twee']), at[0]).map((x) => ({ w: st[x], right: x === 'open', html: (w, h) => A.knip(K[0], x, Math.min(w, h, 118)) })) }, { sign: sg[1], lead: (w, h) => A.knip(K[1], 'open', Math.min(w, h, 142)), opts: N.seat(K[1], keus(K[1], K), at[1]).map((x) => ({ w: `blaadje met ${nm(x)}`, right: x === K[1], html: (w, h) => A.knip(x, 'dicht', Math.min(w, h, 118)) })) }], { avail: 318, leadW: 160 })
         + `<div style="display:flex;gap:12px;width:${W}px">${[zestien((c, r) => (r < 2 ? p[1](c, r, a, b) : null), 280, 'af'), zestien(() => null, 280, 'eigen')].map((s, i) => DO(hoek(sg[2 + i]) + s, 'flex:1 1 0;height:352px;align-items:flex-end;padding-bottom:6px')).join('')}</div>`,
       say: [`Rij met ${N.SIGNW[sg[0]]}: Je knipt langs de stippellijn en vouwt open. Wat krijg je?`, `Rij met ${N.SIGNW[sg[1]]}: Uit welk blaadje is deze vorm geknipt?`, `Bij ${N.SIGNW[sg[2]]}: Maak het patroon af. Bij ${N.SIGNW[sg[3]]}: Bedenk zelf een patroon.`],
       key: [`Rij met ${N.SIGNW[sg[0]]}: ${st.open}, want de vouw wordt niet doorgeknipt`, `Rij met ${N.SIGNW[sg[1]]}: het ${plek(at[1], 3)} blaadje`, `Bij ${N.SIGNW[sg[2]]}: ${p[0]}; rij 3 is gelijk aan rij 1, rij 4 aan rij 2`, `Bij ${N.SIGNW[sg[3]]}: eigen ontwerp; er moet iets steeds terugkomen`], meta: { rij: K, patroon: String(PATROON.indexOf(p)), kleur: a + b },
@@ -141,7 +145,7 @@ const spiegelen = {
   how: {
     1: 'Laat de kinderen eerst vrij ontdekken: zet het spiegeltje naast een blokje, een knoop, je hand. Zet het daarna rechtop op de rode lijn van het blad, met de spiegelkant naar het plaatje. Nu zie je het hele plaatje. Het kind zoekt in de rij wat het in de spiegel ziet.',
     2: 'Op dit blad heeft iemand de andere helft al getekend. Is het wel echt een spiegelbeeld? Het kind zet het spiegeltje op de rode lijn, kijkt, haalt het weg en vergelijkt. Ziet het er hetzelfde uit, dan de duim omhoog; anders de duim omlaag.',
-    3: 'Zet het spiegeltje op de rode lijn: hoeveel stippen zie je nu samen, op papier en in de spiegel? Laat het kind eerst voorspellen en dan kijken. Onderaan tekent het zelf de andere helft; het spiegeltje helpt bij het controleren.',
+    3: 'Zet het spiegeltje op de rode lijn: hoeveel stippen zie je nu in totaal, op papier en in de spiegel? Laat het kind eerst voorspellen en dan kijken. Onderaan tekent het zelf de andere helft; het spiegeltje helpt bij het controleren.',
   },
   talk: { 1: 'Wat gebeurt er als je het spiegeltje verschuift? Kun je een heel dun plaatje maken?', 2: 'Wat klopt er niet aan dit plaatje? Wat is echt gespiegeld in de klas of buiten?', 3: 'Hoeveel stippen zie je er altijd bij? Kun je zorgen dat je maar één stip ziet?' },
   fn(lv, R, ctx) {
@@ -163,24 +167,24 @@ const spiegelen = {
     const n = 3, sg = N.signsOf(4, ctx, 'spie3'), at = N.spots(n, 3, ctx, 'spie3'), S = N.until(() => { const s = R.shuffle(STIP).slice(0, n); return new Set(s.map((x) => x.length)).size === n ? s : null; }, 'stippen'), k = N.nthOf(kn, ctx);
     return {
       html: N.rows(S.map((s, i) => { const q = s.length, w0 = R.pick([[2 * q + 1, 2 * q + 2], [q, 2 * q + 1], [R.pick([q, 2 * q - 1]), 2 * q + 2], q > 1 ? [q, 2 * q - 1] : [q, 3], q > 1 ? [q, 2 * q - 1] : [3, 4]]); return { sign: sg[i], lead: (w, h) => A.stippen(s, Math.min(w, h, 116), { line: true }), opts: N.seat(N.nOpt(2 * q, true), [...new Set(w0)].map((x) => N.nOpt(x, false)), at[i]) }; }), { avail: 400, leadW: 160 }) + DO(hoek(sg[3]) + A.spiegel(k, 268, { half: true, line: true }), `width:${W}px;height:280px`, 'data-nlg-spiegel="1"'),
-      say: N.zeg(sg, S.map(() => 'Zet het spiegeltje op de rode lijn. Hoeveel stippen zie je samen?')).concat([`Bij ${N.SIGNW[sg[3]]}: Teken de andere helft.`]), key: N.zeg(sg, S.map((s) => `${2 * s.length} (${s.length} op papier en ${s.length} in de spiegel)`)).concat([`Bij ${N.SIGNW[sg[3]]}: ${nm(k)}; de rechterhelft is het spiegelbeeld van de linkerhelft`]), meta: { rij: S.map((s) => STIP.indexOf(s)), teken: k },
+      say: N.zeg(sg, S.map(() => 'Zet het spiegeltje op de rode lijn. Hoeveel stippen zie je in totaal?')).concat([`Bij ${N.SIGNW[sg[3]]}: Teken de andere helft.`]), key: N.zeg(sg, S.map((s) => `${2 * s.length} (${s.length} op papier en ${s.length} in de spiegel)`)).concat([`Bij ${N.SIGNW[sg[3]]}: ${nm(k)}; de rechterhelft is het spiegelbeeld van de linkerhelft`]), meta: { rij: S.map((s) => STIP.indexOf(s)), teken: k },
     };
   },
 };
 
 /* ------------------------------------------------------------------ K-109 welk stuk past niet (17.6) */
 const FIG = {
-  huis: ['een huis', [['D', 0, 0], ['V', 0, 2], ['V', 2, 2]]], boom: ['een boom', [['D', 0, 0], ['D', 0, 2], ['L', 1.5, 4]]], toren: ['een toren', [['d', 0, 0], ['V', 0, 1], ['V', 0, 3]]], boot: ['een boot', [['d', 1, 0], ['L', 1.5, 1], ['B', 0, 3]]], paddenstoel: ['een paddenstoel', [['C', 0, 0], ['L', 0.5, 1]]], kerk: ['een kerk', [['d', 0, 0], ['V', 0, 1], ['V', 0, 3], ['R', 2, 4]]], poort: ['een poort', [['R', 0, 0], ['L', 0, 1], ['L', 2, 1]]], robot: ['een robot', [['v', 1, 0], ['R', 0, 1], ['L', 0, 2], ['L', 2, 2]]], ijs: ['een ijsje met een steel', [['C', 0, 0], ['V', 0, 1], ['L', 0.5, 3]]], bank: ['een bank', [['v', 0, 0], ['R', 0, 1], ['v', 0, 2], ['v', 2, 2]]], raket: ['een raket', [['d', 0, 0], ['V', 0, 1], ['L', 0, 3], ['L', 1, 3]]], lamp: ['een lamp', [['C', 0, 0], ['L', 0.5, 1], ['R', -0.5, 3]]],
+  huis: ['een huis', [['D', 0, 0], ['V', 0, 2], ['V', 2, 2]]], boom: ['een boom', [['D', 0, 0], ['D', 0, 2], ['L', 1.5, 4]]], toren: ['een toren', [['d', 0, 0], ['V', 0, 1], ['V', 0, 3]]], boot: ['een boot', [['d', 1, 0], ['L', 1.5, 1], ['B', 0, 3]]], paddenstoel: ['een paddenstoel', [['C', 0, 0], ['L', 0.5, 1]]], kerk: ['een kerk', [['d', 0, 0], ['V', 0, 1], ['V', 0, 3], ['R', 2, 4]]], poort: ['een poort', [['R', 0, 0], ['L', 0, 1], ['L', 2, 1]]], robot: ['een robot', [['v', 1, 0], ['R', 0, 1], ['L', 0, 2], ['L', 2, 2]]], ijs: ['een ijsje op een stokje', [['C', 0, 0], ['V', 0, 1], ['L', 0.5, 3]]], bank: ['een bank', [['v', 0, 0], ['R', 0, 1], ['v', 0, 2], ['v', 2, 2]]], raket: ['een raket', [['d', 0, 0], ['V', 0, 1], ['L', 0, 3], ['L', 1, 3]]], lamp: ['een lamp', [['C', 0, 0], ['L', 0.5, 1], ['R', -0.5, 3]]],
 };
 const fitF = (L, o = {}, max = 34) => (w, h) => { const [a, b, c, d] = A.span(L); return A.figuur(L, Math.min(max, (w - 8) / (c - a), (h - 8) / (d - b)), o); };
 const stukU = (k, w, h, max) => { const [a, b, c, d] = A.span([[k, 0, 0]]); return A.stukLos(k, Math.min(max, (w - 8) / (c - a), (h - 8) / (d - b))); };
 const SOORT = Object.keys(A.STUK), snaam = (k) => A.STUK[k].w;
 const passen = {
-  mode: 'passen', title: 'Vormen leggen: welk stuk past wel en welk niet?',
+  mode: 'passen', title: 'Vormen leggen: welk stuk past?',
   need: 'Mozaïekblokjes, tangrams of vormen van karton.',
   how: {
     1: 'Laat de kinderen eerst vrij figuren leggen met mozaïekblokjes. Op het blad ontbreekt in elk figuur één stuk. Het kind kijkt naar de lege plek met de stippellijn en zoekt het stuk dat precies past: niet te groot, niet te klein, de goede vorm.',
-    2: 'Op elke rij zie je een schaduw en een paar stukken. Met die stukken leg je de schaduw, maar er is één stuk te veel. Het kind bedenkt hoe de stukken liggen en omcirkelt het stuk dat overblijft. Leg het na met vormen van karton als het moeilijk is.',
+    2: 'In elke rij zie je een schaduw en een paar stukken. Met die stukken leg je de schaduw, maar er is één stuk te veel. Het kind bedenkt hoe de stukken liggen en omcirkelt het stuk dat overblijft. Leg het na met vormen van karton als het moeilijk is.',
     3: 'Met welke stukken kun je de schaduw precies leggen? In de andere vakken zit een stuk dat niet past of mist er een stuk. Vraag steeds: waarom kan het hiermee niet?',
   },
   talk: { 1: 'Waarom past dat andere stuk niet? Wat moet je eraan veranderen?', 2: 'Hoe weet je dat dit stuk over is? Kun je er een ander figuur mee leggen?', 3: 'Wat zie je bij de verkeerde stukken: te groot, te klein, een andere vorm, of te weinig stukken?' },
@@ -212,14 +216,15 @@ const passen = {
 /* ------------------------------------------------------------------ K-110 dagplanning en weekplanning (18.4) */
 const DOEN = { kring: ['samling', 'de kring'], fruit: ['mellanmal', 'fruit eten'], buiten: ['sandlada', 'buiten spelen'], gym: ['balans', 'de gym'], eten: ['lunch', 'het middageten'], bouwen: ['bygger', 'de bouwhoek'], tekenen: ['malarbord', 'tekenen'], schilderen: ['malar', 'schilderen'], muziek: ['sjunger', 'muziek'], bieb: ['bibliotek', 'de bibliotheek'], ophalen: ['hamtning', 'naar huis gaan'], voorlezen: ['saga', 'voorlezen'] };
 const PLAN = [['kring', 'gym', 'fruit', 'bouwen', 'eten'], ['kring', 'tekenen', 'fruit', 'buiten', 'eten'], ['kring', 'fruit', 'muziek', 'buiten', 'eten'], ['kring', 'buiten', 'fruit', 'schilderen', 'eten'], ['kring', 'bieb', 'fruit', 'gym', 'eten'], ['kring', 'bouwen', 'fruit', 'muziek', 'eten']];
-const LANG = [['kring', 'gym', 'fruit', 'tekenen', 'eten', 'buiten', 'ophalen'], ['kring', 'bouwen', 'fruit', 'buiten', 'eten', 'muziek', 'ophalen'], ['kring', 'schilderen', 'fruit', 'gym', 'eten', 'bouwen', 'ophalen'], ['kring', 'bieb', 'fruit', 'buiten', 'eten', 'tekenen', 'ophalen'], ['kring', 'muziek', 'fruit', 'bouwen', 'eten', 'gym', 'ophalen'], ['kring', 'buiten', 'fruit', 'bieb', 'eten', 'schilderen', 'ophalen']];
+/** the number of things before lunch goes 4, 3, 5 from copy to copy */
+const LANG = [['kring', 'gym', 'fruit', 'tekenen', 'eten', 'buiten', 'ophalen'], ['kring', 'bouwen', 'fruit', 'eten', 'buiten', 'muziek', 'ophalen'], ['kring', 'schilderen', 'fruit', 'buiten', 'gym', 'eten', 'ophalen'], ['kring', 'bieb', 'fruit', 'buiten', 'eten', 'tekenen', 'ophalen'], ['kring', 'fruit', 'gym', 'eten', 'bouwen', 'buiten', 'ophalen'], ['kring', 'muziek', 'fruit', 'buiten', 'bouwen', 'eten', 'ophalen']];
 const DG = ['ma', 'di', 'wo', 'do', 'vr'], DAGN = ['maandag', 'dinsdag', 'woensdag', 'donderdag', 'vrijdag'];
 const huisje = (w, h) => svg(w, h, rect(w * 0.3, h * 0.45, w * 0.4, h * 0.42, { f: '#F6E2A8' }) + A.poly([[w * 0.24, h * 0.47], [w * 0.5, h * 0.14], [w * 0.76, h * 0.47]], { f: '#D9483B' }) + rect(w * 0.45, h * 0.6, w * 0.11, h * 0.27, { f: '#3F78C8' }), 'data-nlg-thuis="1"');
 const dagplan = {
   mode: 'dagplan', title: 'De dagplanning: wat doen we vandaag?',
-  need: 'De dagritmekaarten van de klas; bij het derde blad ook de weekplanning van de groep.',
+  need: 'De dagritmekaarten van de klas; bij niveau 3 ook de weekplanning van de groep.',
   how: {
-    1: 'Hang elke ochtend de dagritmekaarten op en loop de dag samen langs. Draai een kaart om als het klaar is. Op het blad staat bovenaan een dag in de klas, van links naar rechts. Het kind zoekt het plaatje van de rij in de planning, volgt de pijl en kijkt wat ernaast staat.',
+    1: 'Hang elke ochtend de dagritmekaarten op en loop samen de dag door. Draai een kaart om als dat onderdeel klaar is. Op het blad staat bovenaan een dag in de klas, van links naar rechts. Het kind zoekt het plaatje van de rij in de planning, volgt de pijl en kijkt wat ernaast staat.',
     2: 'Op dit blad is de dag langer. Kijk goed naar de pijl: naar rechts betekent erna, naar links betekent ervoor. In de laatste rij telt het kind hoeveel dingen de klas doet voor het middageten.',
     3: 'Dit is een weekplanning. Bovenaan staan de dagen, de rij met de zon is de ochtend, de rij met het bord is de middag. Zoek samen eerst een dag, ga met je vinger omlaag en noem wat je ziet. Op dit blad zijn de kinderen op woensdagmiddag vrij; is dat bij jullie anders, vertel dat dan.',
   },
@@ -237,13 +242,13 @@ const dagplan = {
       if (lv === 2) list.push({ sign: sg[3], lead: (w, h) => S('eten')(w - 40, h), opts: N.numOpts(R, voor, 3, at[3], 1, 8) });
       return {
         html: strip + N.rows(list, { avail: 690 - ch - 34, leadW: 212 }),
-        say: ['Dit doet de klas vandaag. Lees de planning van links naar rechts.'].concat(N.zeg(sg, q.map((x) => `Wat doen we ${x.back ? 'net voor' : 'direct na'} ${/^(de|het|muziek)\b/.test(nm(D[x.i])) ? '' : 'het '}${nm(D[x.i])}?`).concat(lv === 2 ? ['Hoeveel dingen doen we voor het middageten?'] : []))), key: [`Planning: ${D.map(nm).join(', ')}`].concat(N.zeg(sg, q.map((x) => nm(D[x.j])).concat(lv === 2 ? [`${voor}`] : []))), meta: { plan: D, vraag: q.map((x) => x.i + '>' + x.j) },
+        say: ['Dit doet de klas vandaag. Lees de planning van links naar rechts.'].concat(N.zeg(sg, q.map((x) => `Wat doen we ${x.back ? 'net voor' : 'direct na'} ${/^(de|het|muziek)\b/.test(nm(D[x.i])) ? '' : 'het '}${nm(D[x.i])}?`).concat(lv === 2 ? ['Hoeveel dingen doen we vóór het middageten?'] : []))), key: [`Planning: ${D.map(nm).join(', ')}`].concat(N.zeg(sg, q.map((x) => nm(D[x.j])).concat(lv === 2 ? [`${voor}`] : []))), meta: { plan: D, vraag: q.map((x) => x.i + '>' + x.j) },
       };
     }
-    const sg = N.signsOf(4, ctx, 'dag3'), at = N.spots(4, 3, ctx, 'dag3'), g = R.shuffle(['gym', 'muziek', 'bieb', 'schilderen', 'bouwen', 'tekenen']), week = N.until(() => { const o = R.shuffle([g[0], g[1], g[2], g[3], 'buiten']), mm = R.shuffle([g[4], 'buiten', 'buiten', g[5]]); const t = o.map((k, i) => [k, i === 2 ? null : mm[i > 2 ? i - 1 : i]]); return t.every(([a, b]) => a !== b) ? t : null; }, 'week');
+    const sg = N.signsOf(4, ctx, 'dag3'), at = N.spots(4, 3, ctx, 'dag3'), g = R.shuffle(['gym', 'muziek', 'bieb', 'schilderen', 'bouwen', 'tekenen']), nb = [3, 2, 4][N.no(ctx) % 3], week = N.until(() => { const o = R.shuffle([g[0], g[1], g[2], g[3], 'buiten']), mm = R.shuffle([g[4], ...{ 2: ['buiten', g[5], 'voorlezen'], 3: ['buiten', 'buiten', g[5]], 4: ['buiten', 'buiten', 'buiten'] }[nb]]); const t = o.map((k, i) => [k, i === 2 ? null : mm[i > 2 ? i - 1 : i]]); return t.every(([a, b]) => a !== b) ? t : null; }, 'week');
     const cw = 114, ch = 78, cel = (k) => N.box(k ? fitScene(DOEN[k][0], v0, 98)(102, 76) : huisje(100, 72), cw, ch, 'background:#FFFFFF;border:1.6px solid #C9D9D6;border-radius:8px'), zon = svg(56, 60, circ(28, 30, 14, { f: '#F2C14E', c: '#C98A1E' }) + Array.from({ length: 8 }, (_, i) => { const a = (i * Math.PI) / 4; return line(28 + 18 * Math.cos(a), 30 + 18 * Math.sin(a), 28 + 25 * Math.cos(a), 30 + 25 * Math.sin(a), { c: '#C98A1E', w: 3 }); }).join('')), eet = svg(60, 60, circ(30, 30, 19, { f: '#FFFFFF', c: '#6E8FA6', w: 2.6 }) + circ(30, 30, 12, { f: '#F6FAFC', c: '#B9CBD6', w: 1.6 }) + A.path('M5 14 V46 M2 14 V24 Q5 28 8 24 V14 M55 14 V46', 'none', '#6E8FA6', 2.6));
     const tabel = `<div data-nlg-week="${week.map((d) => d.map((k) => k || 'thuis').join('+')).join(',')}" data-dk-box style="display:grid;grid-template-columns:62px repeat(5,${cw}px);gap:5px;width:${W}px;justify-content:center;align-items:center;background:${T.cream};border:2px solid #F0E4CB;border-radius:14px;padding:6px 0;box-sizing:border-box;line-height:0"><span></span>${DG.map((d) => N.box(svg(80, 30, txt(40, 16, d, 24, { fill: T.teal })), cw, 32)).join('')}${zon}${week.map((d) => cel(d[0])).join('')}${eet}${week.map((d) => cel(d[1])).join('')}</div>`;
-    const dagOf = (k) => week.findIndex((d) => d[0] === k || d[1] === k), a = R.pick([g[0], g[1], g[2], g[3]]), b = R.pick([g[4], g[5]]), da = dagOf(a), db = dagOf(b), dopt = (d, r) => N.seat(d, R.shuffle([0, 1, 2, 3, 4].filter((x) => x !== d)).slice(0, 2), at[r]).map((x) => ({ w: DAGN[x], right: x === d, html: () => svg(90, 62, txt(45, 32, DG[x], 38)) })), dc = R.pick([0, 1, 2, 3, 4].filter((x) => x !== da && x !== db)), c = week[dc][0], cw2 = R.shuffle(Object.keys(DOEN).filter((k) => week.some((d) => d.includes(k)) && !week[dc].includes(k))).slice(0, 2), nb = 3;
+    const dagOf = (k) => week.findIndex((d) => d[0] === k || d[1] === k), a = R.pick([g[0], g[1], g[2], g[3]]), b = nb === 4 ? g[4] : R.pick([g[4], g[5]]), da = dagOf(a), db = dagOf(b), dopt = (d, r) => N.seat(d, R.shuffle([0, 1, 2, 3, 4].filter((x) => x !== d)).slice(0, 2), at[r]).map((x) => ({ w: DAGN[x], right: x === d, html: () => svg(90, 62, txt(45, 32, DG[x], 38)) })), dc = R.pick([0, 1, 2, 3, 4].filter((x) => x !== da && x !== db)), c = week[dc][0], cw2 = R.shuffle(Object.keys(DOEN).filter((k) => week.some((d) => d.includes(k)) && !week[dc].includes(k))).slice(0, 2);
     return {
       html: tabel + N.rows([{ sign: sg[0], lead: S(a), opts: dopt(da, 0) }, { sign: sg[1], lead: S(b), opts: dopt(db, 1) }, { sign: sg[2], lead: (w, h) => N.flex([svg(62, 60, txt(31, 31, DG[dc], 36)), zon], 6), opts: N.seat(c, cw2, at[2]).map((k) => ({ w: nm(k), right: k === c, html: (w, h) => S(k)(w, h) })) }, { sign: sg[3], lead: S('buiten'), opts: N.numOpts(R, nb, 3, at[3], 1, 5) }], { avail: 460, leadW: 150 }),
       say: ['Dit is de planning van een week. Boven de dagen, daaronder de ochtend en de middag.'].concat(N.zeg(sg, [`Op welke dag staat ${nm(a)} in de planning?`, `Op welke dag staat ${nm(b)} in de planning?`, `Wat doet de klas op ${DAGN[dc]} in de ochtend?`, 'Hoeveel keer in deze week gaat de klas buiten spelen?'])), key: N.zeg(sg, [DAGN[da], DAGN[db], nm(c), `${nb} keer`]), meta: { week: week.map((d) => d.join('+')), vraag: [a, b, dc] },

@@ -5,7 +5,7 @@
   {
    "id": "maths-gs",
    "slug": "attendus-maths-grande-section",
-   "status": "pilot",
+   "status": "live",
    "mode": "parts",
    "partBy": "domain",
    "registry": "fr",
@@ -591,7 +591,7 @@
   {
    "id": "maths-cp",
    "slug": "attendus-maths-cp",
-   "status": "pilot",
+   "status": "live",
    "mode": "parts",
    "partBy": "domain",
    "registry": "fr",
@@ -1579,7 +1579,7 @@
   {
    "id": "maths-ce1",
    "slug": "attendus-maths-ce1",
-   "status": "pilot",
+   "status": "live",
    "mode": "parts",
    "partBy": "domain",
    "registry": "fr",
@@ -2499,7 +2499,7 @@
   {
    "id": "maths-ce2",
    "slug": "attendus-maths-ce2",
-   "status": "pilot",
+   "status": "live",
    "mode": "parts",
    "partBy": "domain",
    "registry": "fr",
@@ -3212,7 +3212,7 @@
   {
    "id": "langage-gs",
    "slug": "attendus-francais-grande-section",
-   "status": "pilot",
+   "status": "live",
    "mode": "parts",
    "partBy": "domain",
    "registry": "fr",
@@ -3859,7 +3859,7 @@
   {
    "id": "francais-cp",
    "slug": "attendus-francais-cp",
-   "status": "pilot",
+   "status": "live",
    "mode": "parts",
    "partBy": "domain",
    "registry": "fr",
@@ -3880,7 +3880,7 @@
     "taught": 65,
     "near": 0,
     "open": 0,
-    "lessons": 116,
+    "lessons": 117,
     "parts": 17,
     "partsTaught": 17
    },
@@ -4350,6 +4350,17 @@
           {
            "n": 3,
            "title": "Je raconte, je demande, j’ordonne : les types de phrases"
+          }
+         ]
+        },
+        {
+         "unit": "phrase-simple-sujet-verbe-complements-ce2",
+         "unitTitle": "La phrase simple : sujet, verbe, compléments",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Déclarative, interrogative, impérative"
           }
          ]
         }
@@ -5402,6 +5413,17 @@
            "title": "Je reconstruis la phrase et je change des mots"
           }
          ]
+        },
+        {
+         "unit": "phrase-simple-sujet-verbe-complements-ce2",
+         "unitTitle": "La phrase simple : sujet, verbe, compléments",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Déclarative, interrogative, impérative"
+          }
+         ]
         }
        ]
       },
@@ -5470,7 +5492,7 @@
   {
    "id": "francais-ce1",
    "slug": "attendus-francais-ce1",
-   "status": "pilot",
+   "status": "live",
    "mode": "parts",
    "partBy": "domain",
    "registry": "fr",
@@ -5491,7 +5513,7 @@
     "taught": 52,
     "near": 0,
     "open": 0,
-    "lessons": 97,
+    "lessons": 112,
     "parts": 17,
     "partsTaught": 17
    },
@@ -5844,6 +5866,21 @@
            "title": "La dictée du bout de l’année"
           }
          ]
+        },
+        {
+         "unit": "accord-sujet-verbe-et-homophones-ce2",
+         "unitTitle": "L’accord du verbe et les petits mots qui se ressemblent",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Un sujet, deux sujets : j’accorde le verbe"
+          },
+          {
+           "n": 2,
+           "title": "Le sujet se cache : les roues du vélo tournent"
+          }
+         ]
         }
        ]
       },
@@ -6018,6 +6055,17 @@
            "title": "Un point fort, un conseil"
           }
          ]
+        },
+        {
+         "unit": "lettre-critique-de-livre-debat-ce2",
+         "unitTitle": "Écrire pour être lu, parler pour convaincre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Garder l’attention de son public"
+          }
+         ]
         }
        ]
       },
@@ -6050,6 +6098,17 @@
           {
            "n": 6,
            "title": "Les rôles dans un échange"
+          }
+         ]
+        },
+        {
+         "unit": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+         "unitTitle": "Sens propre, sens figuré, niveaux de langue",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Au copain, au directeur : les niveaux de langue"
           }
          ]
         }
@@ -6107,6 +6166,17 @@
            "title": "Je cherche un mot dans le dictionnaire"
           }
          ]
+        },
+        {
+         "unit": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+         "unitTitle": "Sens propre, sens figuré, niveaux de langue",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Lire et écrire un article de dictionnaire"
+          }
+         ]
         }
        ]
       },
@@ -6155,6 +6225,25 @@
           {
            "n": 8,
            "title": "Familier, courant, soutenu : à qui est-ce que je parle ?"
+          }
+         ]
+        },
+        {
+         "unit": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+         "unitTitle": "Sens propre, sens figuré, niveaux de langue",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Avoir un cœur d’or : sens propre et sens figuré"
+          },
+          {
+           "n": 4,
+           "title": "Animal, chien, caniche : du général au précis"
+          },
+          {
+           "n": 5,
+           "title": "Au copain, au directeur : les niveaux de langue"
           }
          ]
         }
@@ -6380,6 +6469,32 @@
            "title": "Qui est-ce qui ? Le groupe sujet et le verbe"
           }
          ]
+        },
+        {
+         "unit": "phrase-simple-sujet-verbe-complements-ce2",
+         "unitTitle": "La phrase simple : sujet, verbe, compléments",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Qui est-ce qui ? Le groupe sujet, même loin du verbe"
+          },
+          {
+           "n": 4,
+           "title": "Déclarative, interrogative, impérative"
+          }
+         ]
+        },
+        {
+         "unit": "present-verbes-du-3e-groupe-ce2",
+         "unitTitle": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je révise : infinitif, être, avoir et verbes en -er"
+          }
+         ]
         }
        ]
       },
@@ -6490,6 +6605,1164 @@
           {
            "n": 3,
            "title": "Du présent au passé composé"
+          }
+         ]
+        },
+        {
+         "unit": "phrase-simple-sujet-verbe-complements-ce2",
+         "unitTitle": "La phrase simple : sujet, verbe, compléments",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Qui est-ce qui ? Le groupe sujet, même loin du verbe"
+          }
+         ]
+        },
+        {
+         "unit": "present-verbes-du-3e-groupe-ce2",
+         "unitTitle": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je révise : infinitif, être, avoir et verbes en -er"
+          }
+         ]
+        },
+        {
+         "unit": "imparfait-et-futur-ce2",
+         "unitTitle": "L’imparfait et le futur",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "L’imparfait : mêmes terminaisons pour tous les verbes"
+          },
+          {
+           "n": 3,
+           "title": "J’étais, j’avais : être et avoir à l’imparfait"
+          },
+          {
+           "n": 5,
+           "title": "Le futur : -ai, -as, -a, -ons, -ez, -ont"
+          },
+          {
+           "n": 6,
+           "title": "Je serai, j’aurai : être et avoir au futur"
+          }
+         ]
+        },
+        {
+         "unit": "accord-sujet-verbe-et-homophones-ce2",
+         "unitTitle": "L’accord du verbe et les petits mots qui se ressemblent",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Un sujet, deux sujets : j’accorde le verbe"
+          },
+          {
+           "n": 2,
+           "title": "Le sujet se cache : les roues du vélo tournent"
+          }
+         ]
+        },
+        {
+         "unit": "passe-compose-avec-avoir-et-etre-ce2",
+         "unitTitle": "Le passé composé avec avoir et être",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "J’ai été, j’ai eu : être et avoir au passé composé"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "francais-ce2",
+   "slug": "attendus-francais-ce2",
+   "status": "pilot",
+   "mode": "parts",
+   "partBy": "domain",
+   "registry": "fr",
+   "framework": "programme-2024-francais-cycle2",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme de français du cycle 2",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2024",
+   "officialDocument": "https://www.education.gouv.fr/bo/2024/Hebdo41/MENE2415135A",
+   "grade": "3",
+   "gradeLabel": "CE2",
+   "subject": "ela",
+   "title": "Attendus de CE2 en français : le programme 2024 avec nos leçons",
+   "metaTitle": "Attendus CE2 en français : programme 2024 et leçons",
+   "metaDescription": "Les attendus de CE2 en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons.",
+   "counts": {
+    "objectives": 52,
+    "taught": 45,
+    "near": 0,
+    "open": 0,
+    "lessons": 94,
+    "parts": 17,
+    "partsTaught": 17
+   },
+   "groups": [
+    {
+     "title": "Lecture",
+     "items": [
+      {
+       "code": "",
+       "title": "Identifier les mots de manière de plus en plus aisée",
+       "key": "part-lecture-identifier-les-mots-de-maniere-de-plus-en-plus-aisee",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "fluence-liaisons-lecture-expressive-ce2",
+         "unitTitle": "Lire plus vite, avec les liaisons et l’expression",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je lis sans hésiter les mots longs"
+          },
+          {
+           "n": 2,
+           "title": "Les lettres muettes : h, t, d, s, x, p"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Lire à voix haute",
+       "key": "part-lecture-lire-a-voix-haute",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "fluence-liaisons-lecture-expressive-ce2",
+         "unitTitle": "Lire plus vite, avec les liaisons et l’expression",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Les‿amis, un‿ours : je fais les liaisons"
+          },
+          {
+           "n": 4,
+           "title": "Je mesure ma vitesse : vers 90 mots par minute"
+          },
+          {
+           "n": 5,
+           "title": "Lire en tandem : le lecteur et l’entraîneur"
+          },
+          {
+           "n": 6,
+           "title": "Je prépare une lecture expressive"
+          }
+         ]
+        },
+        {
+         "unit": "poesie-theatre-contes-et-legendes-ce2",
+         "unitTitle": "Poésie, théâtre, contes et légendes",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Jouer une saynète : Le Lion et le Rat"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Comprendre un texte",
+       "key": "part-lecture-comprendre-un-texte",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 7
+       },
+       "units": [
+        {
+         "unit": "comprendre-un-recit-ce2",
+         "unitTitle": "Comprendre un récit de vingt lignes",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dans la peau du personnage : ce qu’il sent, ce qu’il pense"
+          },
+          {
+           "n": 2,
+           "title": "Le renard, il, l’animal, ce rusé : la chaîne des reprises"
+          },
+          {
+           "n": 3,
+           "title": "Dans le texte ou entre les lignes ?"
+          },
+          {
+           "n": 4,
+           "title": "Le mot inconnu : la phrase m’aide"
+          },
+          {
+           "n": 6,
+           "title": "Où est-ce que ça bloque ? Je choisis ma stratégie"
+          },
+          {
+           "n": 7,
+           "title": "La morale de la fable"
+          }
+         ]
+        },
+        {
+         "unit": "lire-un-documentaire-et-faire-un-expose-ce2",
+         "unitTitle": "Lire pour apprendre et présenter un exposé",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Raconter, informer ou dire de faire ?"
+          },
+          {
+           "n": 3,
+           "title": "Trouver l’essentiel de chaque paragraphe"
+          },
+          {
+           "n": 4,
+           "title": "Relier le texte, la carte et le graphique"
+          }
+         ]
+        },
+        {
+         "unit": "poesie-theatre-contes-et-legendes-ce2",
+         "unitTitle": "Poésie, théâtre, contes et légendes",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Récit, poème ou pièce de théâtre ?"
+          },
+          {
+           "n": 2,
+           "title": "Rimes, répétitions et comparaisons"
+          },
+          {
+           "n": 5,
+           "title": "Conte, fable ou légende ?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Devenir lecteur",
+       "key": "part-lecture-devenir-lecteur",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "poesie-theatre-contes-et-legendes-ce2",
+         "unitTitle": "Poésie, théâtre, contes et légendes",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Contes d’ici et d’ailleurs : je compare"
+          },
+          {
+           "n": 7,
+           "title": "À la médiathèque : la cote et le rayon"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Écriture",
+     "items": [
+      {
+       "code": "",
+       "title": "Apprendre à écrire en écriture cursive",
+       "key": "part-ecriture-apprendre-a-ecrire-en-ecriture-cursive",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "copie-et-ecriture-cursive-ce2",
+         "unitTitle": "Copier vite et bien, soigner la présentation",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Des phrases entières en cursive, avec les majuscules"
+          },
+          {
+           "n": 2,
+           "title": "Mon écriture est-elle lisible ?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Encoder puis écrire sous dictée",
+       "key": "part-ecriture-encoder-puis-ecrire-sous-dictee",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "present-verbes-du-3e-groupe-ce2",
+         "unitTitle": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Dictée préparée : les verbes au présent"
+          }
+         ]
+        },
+        {
+         "unit": "copie-et-ecriture-cursive-ce2",
+         "unitTitle": "Copier vite et bien, soigner la présentation",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Toujours, beaucoup, parce que : les mots invariables"
+          }
+         ]
+        },
+        {
+         "unit": "accord-sujet-verbe-et-homophones-ce2",
+         "unitTitle": "L’accord du verbe et les petits mots qui se ressemblent",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "a ou à, et ou est : le mot témoin décide"
+          },
+          {
+           "n": 4,
+           "title": "son ou sont, on ou ont"
+          },
+          {
+           "n": 7,
+           "title": "La dictée des accords : je prépare, j’écris, je relis"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Copier et acquérir des stratégies de copie",
+       "key": "part-ecriture-copier-et-acquerir-des-strategies-de-copie",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "copie-et-ecriture-cursive-ce2",
+         "unitTitle": "Copier vite et bien, soigner la présentation",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Copier un poème, une lettre, un tableau"
+          }
+         ]
+        },
+        {
+         "unit": "ecrire-un-recit-ce2",
+         "unitTitle": "Écrire un récit",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Mettre le récit au propre et le faire lire"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Produire des écrits",
+       "key": "part-ecriture-produire-des-ecrits",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "ecrire-un-recit-ce2",
+         "unitTitle": "Écrire un récit",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Soudain, pendant ce temps, enfin : relier ses phrases"
+          }
+         ]
+        },
+        {
+         "unit": "lire-un-documentaire-et-faire-un-expose-ce2",
+         "unitTitle": "Lire pour apprendre et présenter un exposé",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Écrire une page documentaire"
+          }
+         ]
+        },
+        {
+         "unit": "passe-compose-avec-avoir-et-etre-ce2",
+         "unitTitle": "Le passé composé avec avoir et être",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Raconter la sortie de classe au passé composé"
+          }
+         ]
+        },
+        {
+         "unit": "poesie-theatre-contes-et-legendes-ce2",
+         "unitTitle": "Poésie, théâtre, contes et légendes",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "J’écris un poème avec un vers qui revient"
+          }
+         ]
+        },
+        {
+         "unit": "lettre-critique-de-livre-debat-ce2",
+         "unitTitle": "Écrire pour être lu, parler pour convaincre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "À qui j’écris ? Je pense à mon lecteur"
+          },
+          {
+           "n": 2,
+           "title": "Une lettre à la mairie : demander poliment"
+          },
+          {
+           "n": 3,
+           "title": "Écrire une fiche de fabrication"
+          },
+          {
+           "n": 4,
+           "title": "Ma critique de livre"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Oral",
+     "items": [
+      {
+       "code": "",
+       "title": "Écouter pour comprendre",
+       "key": "part-oral-ecouter-pour-comprendre",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "lire-un-documentaire-et-faire-un-expose-ce2",
+         "unitTitle": "Lire pour apprendre et présenter un exposé",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Écouter cinq minutes et relier les informations"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Dire pour être compris",
+       "key": "part-oral-dire-pour-etre-compris",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "lire-un-documentaire-et-faire-un-expose-ce2",
+         "unitTitle": "Lire pour apprendre et présenter un exposé",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Préparer un exposé et le présenter"
+          }
+         ]
+        },
+        {
+         "unit": "lettre-critique-de-livre-debat-ce2",
+         "unitTitle": "Écrire pour être lu, parler pour convaincre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Un avis, des arguments"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Participer à des échanges",
+       "key": "part-oral-participer-a-des-echanges",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "poesie-theatre-contes-et-legendes-ce2",
+         "unitTitle": "Poésie, théâtre, contes et légendes",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Jouer une saynète : Le Lion et le Rat"
+          }
+         ]
+        },
+        {
+         "unit": "lettre-critique-de-livre-debat-ce2",
+         "unitTitle": "Écrire pour être lu, parler pour convaincre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Le débat : tenir compte de ce qui a été dit"
+          },
+          {
+           "n": 7,
+           "title": "Mener une interview"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Vocabulaire",
+     "items": [
+      {
+       "code": "",
+       "title": "Enrichir son vocabulaire dans toutes les disciplines",
+       "key": "part-vocabulaire-enrichir-son-vocabulaire-dans-toutes-les-disciplines",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "synonymes-sens-figure-dictionnaire-ce1",
+         "unitTitle": "Le sens des mots",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Donner sa langue au chat : le sens figuré"
+          },
+          {
+           "n": 7,
+           "title": "Je cherche un mot dans le dictionnaire"
+          }
+         ]
+        },
+        {
+         "unit": "present-verbes-du-3e-groupe-ce2",
+         "unitTitle": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ils vont, je viens : quel infinitif chercher ?"
+          }
+         ]
+        },
+        {
+         "unit": "radical-prefixe-suffixe-ce2",
+         "unitTitle": "Construire des mots : radical, préfixe, suffixe",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le bon mot de la famille dans la phrase"
+          },
+          {
+           "n": 3,
+           "title": "Danser, danseuse : les noms de métiers"
+          },
+          {
+           "n": 4,
+           "title": "Gentil, gentillesse : fabriquer un nom"
+          },
+          {
+           "n": 5,
+           "title": "Lavable, maisonnette : le sens du suffixe"
+          }
+         ]
+        },
+        {
+         "unit": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+         "unitTitle": "Sens propre, sens figuré, niveaux de langue",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Avoir un cœur d’or : sens propre et sens figuré"
+          },
+          {
+           "n": 3,
+           "title": "Lire et écrire un article de dictionnaire"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Établir des relations entre les mots",
+       "key": "part-vocabulaire-etablir-des-relations-entre-les-mots",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "synonymes-sens-figure-dictionnaire-ce1",
+         "unitTitle": "Le sens des mots",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Du mot général au mot précis : les mots-étiquettes"
+          },
+          {
+           "n": 5,
+           "title": "Aller et regarder : deux familles de sens"
+          }
+         ]
+        },
+        {
+         "unit": "radical-prefixe-suffixe-ce2",
+         "unitTitle": "Construire des mots : radical, préfixe, suffixe",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le bon mot de la famille dans la phrase"
+          },
+          {
+           "n": 2,
+           "title": "Préfixe, radical, suffixe : je démonte le mot"
+          },
+          {
+           "n": 3,
+           "title": "Danser, danseuse : les noms de métiers"
+          },
+          {
+           "n": 4,
+           "title": "Gentil, gentillesse : fabriquer un nom"
+          }
+         ]
+        },
+        {
+         "unit": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+         "unitTitle": "Sens propre, sens figuré, niveaux de langue",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Animal, chien, caniche : du général au précis"
+          },
+          {
+           "n": 7,
+           "title": "Mon carnet de mots"
+          }
+         ]
+        },
+        {
+         "unit": "lettre-critique-de-livre-debat-ce2",
+         "unitTitle": "Écrire pour être lu, parler pour convaincre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "À qui j’écris ? Je pense à mon lecteur"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Réemployer le vocabulaire étudié",
+       "key": "part-vocabulaire-reemployer-le-vocabulaire-etudie",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "synonymes-sens-figure-dictionnaire-ce1",
+         "unitTitle": "Le sens des mots",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Aller et regarder : deux familles de sens"
+          },
+          {
+           "n": 6,
+           "title": "Donner sa langue au chat : le sens figuré"
+          }
+         ]
+        },
+        {
+         "unit": "accord-sujet-verbe-et-homophones-ce2",
+         "unitTitle": "L’accord du verbe et les petits mots qui se ressemblent",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "La mer, la mère, le maire : le sens décide"
+          }
+         ]
+        },
+        {
+         "unit": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+         "unitTitle": "Sens propre, sens figuré, niveaux de langue",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Avoir un cœur d’or : sens propre et sens figuré"
+          },
+          {
+           "n": 2,
+           "title": "Une feuille, une note : un mot, plusieurs sens"
+          },
+          {
+           "n": 6,
+           "title": "Une minute, un thème : le plus de mots possible"
+          }
+         ]
+        },
+        {
+         "unit": "lettre-critique-de-livre-debat-ce2",
+         "unitTitle": "Écrire pour être lu, parler pour convaincre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Une lettre à la mairie : demander poliment"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Mémoriser l’orthographe des mots",
+       "key": "part-vocabulaire-memoriser-l-orthographe-des-mots",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "present-verbes-du-3e-groupe-ce2",
+         "unitTitle": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Dictée préparée : les verbes au présent"
+          }
+         ]
+        },
+        {
+         "unit": "copie-et-ecriture-cursive-ce2",
+         "unitTitle": "Copier vite et bien, soigner la présentation",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Toujours, beaucoup, parce que : les mots invariables"
+          },
+          {
+           "n": 5,
+           "title": "Les accents : pourquoi pas d’accent dans belle ?"
+          }
+         ]
+        },
+        {
+         "unit": "radical-prefixe-suffixe-ce2",
+         "unitTitle": "Construire des mots : radical, préfixe, suffixe",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Préfixe, radical, suffixe : je démonte le mot"
+          },
+          {
+           "n": 3,
+           "title": "Danser, danseuse : les noms de métiers"
+          },
+          {
+           "n": 6,
+           "title": "Dent, dentiste : la famille m’aide à écrire"
+          }
+         ]
+        },
+        {
+         "unit": "accord-sujet-verbe-et-homophones-ce2",
+         "unitTitle": "L’accord du verbe et les petits mots qui se ressemblent",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "a ou à, et ou est : le mot témoin décide"
+          },
+          {
+           "n": 4,
+           "title": "son ou sont, on ou ont"
+          },
+          {
+           "n": 5,
+           "title": "La mer, la mère, le maire : le sens décide"
+          },
+          {
+           "n": 6,
+           "title": "Femme, oignon, longtemps : les mots irréguliers"
+          },
+          {
+           "n": 7,
+           "title": "La dictée des accords : je prépare, j’écris, je relis"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Grammaire et orthographe",
+     "items": [
+      {
+       "code": "",
+       "title": "Se repérer dans la phrase simple",
+       "key": "part-grammaire-et-orthographe-se-reperer-dans-la-phrase-simple",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "sons-c-qu-g-oi-eu-z-cp",
+         "unitTitle": "Encore des sons : c, qu, g, è, oi, eu, z",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Point, point d’interrogation, point d’exclamation"
+          }
+         ]
+        },
+        {
+         "unit": "phrase-ponctuation-types-de-phrases-ce1",
+         "unitTitle": "La phrase : ponctuation, types et formes",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Je raconte, je demande, j’ordonne : les types de phrases"
+          }
+         ]
+        },
+        {
+         "unit": "present-etre-avoir-verbes-en-er-ce1",
+         "unitTitle": "Le verbe au présent : être, avoir, les verbes en -er",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Qui est-ce qui ? Le groupe sujet et le verbe"
+          }
+         ]
+        },
+        {
+         "unit": "phrase-simple-sujet-verbe-complements-ce2",
+         "unitTitle": "La phrase simple : sujet, verbe, compléments",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je découpe et je déplace les groupes de la phrase"
+          },
+          {
+           "n": 2,
+           "title": "Qui est-ce qui ? Le groupe sujet, même loin du verbe"
+          },
+          {
+           "n": 3,
+           "title": "Où ? Quand ? Quoi ? Les compléments enrichissent la phrase"
+          },
+          {
+           "n": 4,
+           "title": "Déclarative, interrogative, impérative"
+          },
+          {
+           "n": 5,
+           "title": "Ne… jamais, ne… plus, ne… rien ; Quelle chance !"
+          },
+          {
+           "n": 6,
+           "title": "Les guillemets : qui parle ?"
+          }
+         ]
+        },
+        {
+         "unit": "classes-de-mots-et-accords-ce2",
+         "unitTitle": "Classes de mots et accords dans le groupe nominal",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "La chasse aux mots : sept classes, sept couleurs"
+          },
+          {
+           "n": 2,
+           "title": "Lentement, souvent, ici : l’adverbe"
+          }
+         ]
+        },
+        {
+         "unit": "ecrire-un-recit-ce2",
+         "unitTitle": "Écrire un récit",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Faire parler ses personnages"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Découvrir, comprendre et mettre en œuvre l’orthographe grammaticale",
+       "key": "part-grammaire-et-orthographe-decouvrir-comprendre-et-mettre-en-oeuvre-l-orthographe-grammaticale",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "present-etre-avoir-verbes-en-er-ce1",
+         "unitTitle": "Le verbe au présent : être, avoir, les verbes en -er",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Qui est-ce qui ? Le groupe sujet et le verbe"
+          },
+          {
+           "n": 7,
+           "title": "Le chien aboie, les chiens aboient"
+          }
+         ]
+        },
+        {
+         "unit": "imparfait-et-futur-ce1",
+         "unitTitle": "Hier, demain : l’imparfait et le futur",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Passé, présent ou futur ?"
+          }
+         ]
+        },
+        {
+         "unit": "phrase-simple-sujet-verbe-complements-ce2",
+         "unitTitle": "La phrase simple : sujet, verbe, compléments",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Qui est-ce qui ? Le groupe sujet, même loin du verbe"
+          }
+         ]
+        },
+        {
+         "unit": "present-verbes-du-3e-groupe-ce2",
+         "unitTitle": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ils vont, je viens : quel infinitif chercher ?"
+          },
+          {
+           "n": 3,
+           "title": "Faire et dire au présent : vous faites, vous dites"
+          },
+          {
+           "n": 4,
+           "title": "Aller et venir au présent"
+          },
+          {
+           "n": 5,
+           "title": "Voir et prendre au présent"
+          },
+          {
+           "n": 6,
+           "title": "Pouvoir et vouloir au présent : je peux, tu veux"
+          }
+         ]
+        },
+        {
+         "unit": "classes-de-mots-et-accords-ce2",
+         "unitTitle": "Classes de mots et accords dans le groupe nominal",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Un journal, des journaux ; un bijou, des bijoux"
+          },
+          {
+           "n": 4,
+           "title": "heureux, heureuse ; vif, vive : les féminins difficiles"
+          },
+          {
+           "n": 5,
+           "title": "J’accorde tout le groupe : ces grandes maisons blanches"
+          },
+          {
+           "n": 6,
+           "title": "Le détective des accords : je corrige un texte"
+          }
+         ]
+        },
+        {
+         "unit": "imparfait-et-futur-ce2",
+         "unitTitle": "L’imparfait et le futur",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "La frise du temps : passé, présent, futur"
+          },
+          {
+           "n": 4,
+           "title": "Je faisais, nous prenions : l’imparfait des verbes irréguliers"
+          },
+          {
+           "n": 7,
+           "title": "J’irai, tu viendras : le futur des verbes irréguliers"
+          },
+          {
+           "n": 8,
+           "title": "Je transpose un texte : au futur, à l’imparfait, avec nous"
+          }
+         ]
+        },
+        {
+         "unit": "accord-sujet-verbe-et-homophones-ce2",
+         "unitTitle": "L’accord du verbe et les petits mots qui se ressemblent",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Un sujet, deux sujets : j’accorde le verbe"
+          },
+          {
+           "n": 2,
+           "title": "Le sujet se cache : les roues du vélo tournent"
+          }
+         ]
+        },
+        {
+         "unit": "passe-compose-avec-avoir-et-etre-ce2",
+         "unitTitle": "Le passé composé avec avoir et être",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le passé composé : avoir ou être ?"
+          },
+          {
+           "n": 3,
+           "title": "J’ai fait, tu as pris : des participes à connaître"
+          },
+          {
+           "n": 4,
+           "title": "Elle est allée, ils sont venus : l’accord avec être"
           }
          ]
         }

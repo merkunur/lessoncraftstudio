@@ -19,7 +19,7 @@ export default function UnitCheckSection({ locale, check, ui, planName }: { loca
       <ul className="un-check-parts">
         {check.parts.map((p) => (
           <li key={p.part}>
-            <a href={`#lesson-${p.lesson}`}>{fill(ui.partLine, { part: p.part, lesson: p.lesson, title: p.title })}</a>{' '}
+            <a href={`#lesson-${p.lesson}`}>{fill(ui.partLine, { part: p.part, lesson: p.lesson, title: p.title })}</a>{(p.also ?? []).map((x) => <span key={x.lesson}>, <a href={`#lesson-${x.lesson}`}>{fill(ui.lessonRef, { n: x.lesson })}: {x.title}</a></span>)}{' '}
             <span>({tasks(p.tasks)})</span>
           </li>
         ))}

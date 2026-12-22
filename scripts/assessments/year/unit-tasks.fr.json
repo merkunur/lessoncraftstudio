@@ -1846,6 +1846,607 @@
     ]
    ]
   },
+  "fr3-lit-lire-vite-et-avec-expression": {
+   "of": "a14006b3a6bed414",
+   "A": [
+    [
+     "34bd5a7f4f130f1b",
+     "5a13c61bd909525e"
+    ],
+    [
+     "b3107dd1062b77e5",
+     "401a8ac27d6ccb8e"
+    ],
+    [
+     "d0b23b083405a7da",
+     "7f014aa16a93d84c"
+    ],
+    [
+     "090cf46515db15db",
+     "e96546766691624e"
+    ]
+   ],
+   "B": [
+    [
+     "78a842fbdecfcdd2",
+     "38e59cfbc9a5d954"
+    ],
+    [
+     "7be4737327f9c8d4",
+     "cc542cd404462c86"
+    ],
+    [
+     "1be931124fb88c7a",
+     "99d756072d10e6af"
+    ],
+    [
+     "e5d94fdc5eb26d4b",
+     "a34666e2db6d8da5"
+    ]
+   ]
+  },
+  "fr3-lit-phrase-sujet-verbe-complements": {
+   "of": "4e723319c0322f04",
+   "A": [
+    [
+     "a01287c2c68e6208",
+     "63ea7f51c067b869"
+    ],
+    [
+     "ff1b8d61035eef9e",
+     "6f59a3901fdbd0a1",
+     "8ef68fbe61a0cda7"
+    ],
+    [
+     "a1c5f08e62c7be93",
+     "4ea2817965d821d1",
+     "1f0e0edace133509"
+    ],
+    [
+     "d790dc6fe62f0d21",
+     "fe0e753c8735c1d7"
+    ]
+   ],
+   "B": [
+    [
+     "29737edfe67fd90c",
+     "82bae57bd62419bb"
+    ],
+    [
+     "3b82768cd7193513",
+     "dd240971343be7fc",
+     "0a650e16c9fa5362"
+    ],
+    [
+     "3f227a7e244d9e43",
+     "1b0cd276a6e0abf6",
+     "c53b74eaf65a4b67"
+    ],
+    [
+     "76008ae4a34d6c6d",
+     "aa72337340ef343f"
+    ]
+   ]
+  },
+  "fr3-lit-comprendre-un-recit": {
+   "of": "5bc7845d70c64cff",
+   "A": [
+    [
+     "7daa38c92fa42017",
+     "04a1c97e4207997d"
+    ],
+    [
+     "3c04a80f24b13553",
+     "76902576af1ff755"
+    ],
+    [
+     "55580e47baeea76d",
+     "e50a00b703a1b4fb"
+    ],
+    [
+     "bc4b44fbb383a36b",
+     "03c3572bbfd96c0a"
+    ]
+   ],
+   "B": [
+    [
+     "093c30ad728e0723",
+     "43110c05295f7edb"
+    ],
+    [
+     "0e4edbfb5b026fd2",
+     "5a928199d9a0b647"
+    ],
+    [
+     "1915afa92a5be561",
+     "bc3896021eef3c89"
+    ],
+    [
+     "1660ef274fecd7dc",
+     "f72fedda95082431"
+    ]
+   ]
+  },
+  "fr3-lit-present-verbes-irreguliers": {
+   "of": "7fdce22f511267f3",
+   "A": [
+    [
+     "14716aa751603b26",
+     "4a471318f56d9a63",
+     "91f5b9d33541bc2a"
+    ],
+    [
+     "bfd87eb8ae429ca8",
+     "74b1d8787693cd5c"
+    ],
+    [
+     "cf8e05d99a15b404",
+     "6caa834379a179f1",
+     "06b7e09f1c405247"
+    ],
+    [
+     "d2f39406adf016bc",
+     "3485be873a4b735a",
+     "ff37aed97f46ca1e"
+    ]
+   ],
+   "B": [
+    [
+     "062d69ed83f8530a",
+     "2baabdf3208bb3e0",
+     "0d3fd6ac6283fe76"
+    ],
+    [
+     "365f2f3559fa1163",
+     "dd3b10b281837789"
+    ],
+    [
+     "4aceb513b4a88a0a",
+     "0241027f87783a18",
+     "0d0ff1347a78beb7"
+    ],
+    [
+     "95d1a24349aef478",
+     "bc2cd4d8bc3a9a3a",
+     "43d4bfd81eec061a"
+    ]
+   ]
+  },
+  "fr3-lit-copier-et-presenter": {
+   "of": "f6f2cde44125e2b2",
+   "A": [
+    [
+     "5f6e6521680ca7b3",
+     "642b78dac52474e4"
+    ],
+    [
+     "2eb063b69a954ddb",
+     "77491c2276273eb8"
+    ],
+    [
+     "8d44ab299f69e0c7",
+     "2ced479974ac3098",
+     "4be89d889baa56b1"
+    ]
+   ],
+   "B": [
+    [
+     "abfa4ff1de9d1d41",
+     "7048e39a5a8a7adb"
+    ],
+    [
+     "c792b54ef95fa1fc",
+     "c796f7d08c8d8694"
+    ],
+    [
+     "b141f6629abd2a11",
+     "bd6aaffd1b6d04bf",
+     "8b2f9572ba98d033"
+    ]
+   ]
+  },
+  "fr3-lit-classes-de-mots-et-accords": {
+   "of": "d449237b5e1e6e94",
+   "A": [
+    [
+     "f086bd5de55da0b4",
+     "fff22dbdd14574b3",
+     "fce8d3d531960400"
+    ],
+    [
+     "d25808e10ad5a8dc",
+     "e802a9410821e779",
+     "bc19e76a91c5a1de"
+    ],
+    [
+     "6f3a41f23654845e",
+     "532a4bc100c8379b",
+     "8afa5a554b8e5aa5"
+    ],
+    [
+     "b44c46daf0d83930",
+     "e4dd2f1fce470a65"
+    ]
+   ],
+   "B": [
+    [
+     "f951b7e162dec494",
+     "7e5bc0d376d05824",
+     "434ef37e36c7a978"
+    ],
+    [
+     "269234a598bd8473",
+     "c9f22378e9a5d213",
+     "0e0b76da9091305f"
+    ],
+    [
+     "4cddecdcf2abb9ce",
+     "187944409e4d9905",
+     "cd5a46d8b084bc1d"
+    ],
+    [
+     "0c4b6dfd7ce69867",
+     "c3e58e7986314aec"
+    ]
+   ]
+  },
+  "fr3-lit-imparfait-et-futur": {
+   "of": "39ed7a9e6c43d30b",
+   "A": [
+    [
+     "98346ff1a3f8ed86",
+     "f5eaf53f14ccb6f4"
+    ],
+    [
+     "17215c72a8ba0786",
+     "2006f8ef0249c37f",
+     "9994536b17972244"
+    ],
+    [
+     "77604ce1c1e3f363",
+     "ae9a714efa4ad546"
+    ],
+    [
+     "88b2e06d2e871bbb",
+     "e2bcdf5a601ef6e5",
+     "06ad81771073150b"
+    ],
+    [
+     "0425a69bd89f6544",
+     "1739093858b558d9"
+    ]
+   ],
+   "B": [
+    [
+     "9c9317bd7ece6f31",
+     "8a783b757e1d1e1e"
+    ],
+    [
+     "564a27c89cf41046",
+     "781a431e1c5c3302",
+     "31238541fa0c5c7b"
+    ],
+    [
+     "dba4b45bb03affc5",
+     "28e8cc7953f0381b"
+    ],
+    [
+     "104efd7dca2fb837",
+     "e395ef3c0cef0422",
+     "37ae1203d14e0823"
+    ],
+    [
+     "32900dfd55baf68f",
+     "6d04df1b891b9e39"
+    ]
+   ]
+  },
+  "fr3-lit-construire-des-mots": {
+   "of": "aef293f6dd8f25fe",
+   "A": [
+    [
+     "aae30aebfa8d07a9",
+     "eab23ad14f29ad53",
+     "707d7579418d0645"
+    ],
+    [
+     "82f011e255909a8b",
+     "7fd9a7c65a3983e1"
+    ],
+    [
+     "110d17d36d7c428c",
+     "f04197104cd53e2e"
+    ],
+    [
+     "12df7c928ce1c762",
+     "5f43c58e39bd3fdf"
+    ]
+   ],
+   "B": [
+    [
+     "12c604a1b5bec2e9",
+     "923578b265b59fca",
+     "4cdae14a79983cb8"
+    ],
+    [
+     "b8f0672b1edc5d86",
+     "33932376bfed49fc"
+    ],
+    [
+     "69f6ec8dda0fd607",
+     "1b177bbc0414377c"
+    ],
+    [
+     "eecebab49df84e96",
+     "db6e8c3c7c00fd92"
+    ]
+   ]
+  },
+  "fr3-lit-ecrire-un-recit": {
+   "of": "bec900e2505cee43",
+   "A": [
+    [
+     "71f63839929587f0",
+     "b52d7e9f660a314b"
+    ],
+    [
+     "66f0bca3cbd4af5d",
+     "9466f379f4520886"
+    ],
+    [
+     "f39fba8ec70348e5",
+     "0b62f092f2679938"
+    ]
+   ],
+   "B": [
+    [
+     "0f20a299c837368d",
+     "1c1a952e1ae6a51d"
+    ],
+    [
+     "63759a6f79225595",
+     "2a61fdf0cbeafcd6"
+    ],
+    [
+     "4abaa33ca6905e3b",
+     "c07b4efc1d69a29a"
+    ]
+   ]
+  },
+  "fr3-lit-accord-sujet-verbe-homophones": {
+   "of": "d99c0ac0ee166652",
+   "A": [
+    [
+     "3db5ae3689249702",
+     "a16e67927cbcb7c5"
+    ],
+    [
+     "7c39dcc2a6afb000",
+     "c399e38d0a0443a8",
+     "29bdb8ee64bf4ae9"
+    ],
+    [
+     "c9aae786c47fc01c",
+     "b3daac892b879efb",
+     "a53bdb3864f8c918"
+    ],
+    [
+     "e7600f98f62caca2",
+     "79ef9349cc4d9a2c"
+    ]
+   ],
+   "B": [
+    [
+     "fcd88355a40668fd",
+     "deee76b0885a0d2f"
+    ],
+    [
+     "fa66eb526434a495",
+     "54b852a6e9936caf",
+     "f7a61c3e1fb9514a"
+    ],
+    [
+     "cad739b32a00fb9c",
+     "4acc345af9dd2d28",
+     "b25f9669e46adaa3"
+    ],
+    [
+     "330faeb2d799425a",
+     "21a2e1db14d3905c"
+    ]
+   ]
+  },
+  "fr3-lit-lire-et-exposer": {
+   "of": "53f1f7b4e8fa6cc0",
+   "A": [
+    [
+     "2ad8d7ea38baaace",
+     "02bd9179381bd574"
+    ],
+    [
+     "bdb5b80bb3174175",
+     "4440c8f5a69336f1"
+    ],
+    [
+     "1d71f0054a5c9ffa",
+     "4e6c26e163293bed"
+    ],
+    [
+     "3a24edd3643989b0",
+     "6a9345c8e872985c"
+    ]
+   ],
+   "B": [
+    [
+     "c4eb1f361e393826",
+     "cf49b18e412e7fcc"
+    ],
+    [
+     "f2bf6d94b8dddd44",
+     "db9ae2a68d06c2a7"
+    ],
+    [
+     "1af223595691c11e",
+     "754a0e747e4767b2"
+    ],
+    [
+     "ac889042f96d10ba",
+     "c2d5f5846703f1a9"
+    ]
+   ]
+  },
+  "fr3-lit-jouer-avec-les-mots": {
+   "of": "dcad91e4cd5920c7",
+   "A": [
+    [
+     "c26b93076d9be1c4",
+     "ea271b956d2e67eb"
+    ],
+    [
+     "64f725a142529d64",
+     "9c2625f7b3f4f90d"
+    ],
+    [
+     "41160c6280ad925c",
+     "8b5e23906256732f",
+     "81a00d4521221aef"
+    ],
+    [
+     "6adf669a1b7a2cf9",
+     "85cf3f84bfc6f6de"
+    ]
+   ],
+   "B": [
+    [
+     "d389435669822669",
+     "de32f2b6191ee6f3"
+    ],
+    [
+     "152b200878d21da4",
+     "0e1b7a5978ae7d0c"
+    ],
+    [
+     "8cf066adcc4c468f",
+     "aab82a07f1b26c55",
+     "5e25832a4f448b95"
+    ],
+    [
+     "fc69aaa68a72ee7c",
+     "a1ff7ce2448e7867"
+    ]
+   ]
+  },
+  "fr3-lit-passe-compose": {
+   "of": "f04c750fbdda5877",
+   "A": [
+    [
+     "dc0837a54eedaaaa",
+     "76ce316201a3278f"
+    ],
+    [
+     "57976cfbe6eccec0",
+     "c80d0d42e721ce7a"
+    ],
+    [
+     "c00b65a9156554d6",
+     "88da960154c31b64"
+    ],
+    [
+     "66c97504740fa5c5",
+     "cf5c2e245477cdab",
+     "989bae8c8dedbf62"
+    ]
+   ],
+   "B": [
+    [
+     "ea5f97253adfe958",
+     "8cf7e85f442c1436"
+    ],
+    [
+     "61c1d615acc8f8a1",
+     "af669b472a06be4f"
+    ],
+    [
+     "d084a6672e46d093",
+     "26e7c00e39125fb3"
+    ],
+    [
+     "92f22e5cfa27302f",
+     "feb44aa7983c8844",
+     "4b9c515531701d93"
+    ]
+   ]
+  },
+  "fr3-lit-poesie-theatre-legendes": {
+   "of": "1ac742adc2afcbd9",
+   "A": [
+    [
+     "336f42813478b723",
+     "34fb318ca6fb55aa"
+    ],
+    [
+     "c1fe65dd51012c76",
+     "8a61ee51e7cacf7f"
+    ],
+    [
+     "5d938cb9c7fb8dce",
+     "847eeb3e351c055c"
+    ]
+   ],
+   "B": [
+    [
+     "c87e1f66bc5ae01c",
+     "367ae34395d3186e"
+    ],
+    [
+     "4d2c30675db69b54",
+     "262f7cf7aa9e782e"
+    ],
+    [
+     "d0f5c7d69065df74",
+     "926a26c094c335dc"
+    ]
+   ]
+  },
+  "fr3-lit-ecrire-pour-etre-lu-debattre": {
+   "of": "a5b81a7a01d91cc8",
+   "A": [
+    [
+     "e198383022c17ee0",
+     "f9fa306a7d5957d8"
+    ],
+    [
+     "14a069252106ba04",
+     "81fecf33bdc2e2bd"
+    ],
+    [
+     "234bf94d65ddefef",
+     "c9638b5a14d7c720"
+    ],
+    [
+     "68498a6207bb54f0",
+     "bc3e05d60f0b392b"
+    ]
+   ],
+   "B": [
+    [
+     "cc1c30195dba7db9",
+     "65026fd1ffe146e9"
+    ],
+    [
+     "90a9e2b8ac60f692",
+     "c30e40951e41c8ce"
+    ],
+    [
+     "6ae3b36f9bd788a3",
+     "f74d98187f28ca9b"
+    ],
+    [
+     "cc6a2bce211639d4",
+     "9bf695b0f0e4f220"
+    ]
+   ]
+  },
   "fr1-nombres-jusqu-a-10": {
    "of": "42c612720bab224d",
    "A": [

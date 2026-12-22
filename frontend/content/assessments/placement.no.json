@@ -17,24 +17,24 @@
     {
      "step": 1,
      "slot": 1,
-     "unit": "nok-tallene-til-10",
-     "unitSlug": "tallene-til-10-skolestart",
-     "lesson": 2,
-     "key": "K:count-how-many",
-     "title": "Tell og sett ring",
-     "type": "K-002",
-     "grade": "K",
-     "tasks": 2
-    },
-    {
-     "step": 2,
-     "slot": 2,
      "unit": "nok-flere-faerre-like-mange",
      "unitSlug": "flere-faerre-og-like-mange-skolestart",
      "lesson": 2,
      "key": "K:compare-groups#flere-faerre-like-mange",
      "title": "Flere eller færre?",
      "type": "K-008",
+     "grade": "K",
+     "tasks": 2
+    },
+    {
+     "step": 2,
+     "slot": 2,
+     "unit": "nok-tallene-til-10",
+     "unitSlug": "tallene-til-10-skolestart",
+     "lesson": 2,
+     "key": "K:count-how-many",
+     "title": "Tell og sett ring",
+     "type": "K-002",
      "grade": "K",
      "tasks": 2
     },
@@ -104,12 +104,12 @@
      "pages": 3,
      "cards": [
       [
-       "f28ca856cdb63e28",
-       "0fdfd96b7684ef62"
-      ],
-      [
        "e2c58791b56482a9",
        "c9cda3e85c960ae3"
+      ],
+      [
+       "f28ca856cdb63e28",
+       "0fdfd96b7684ef62"
       ],
       [
        "dc07541bde5e44c5",
@@ -131,12 +131,12 @@
      ],
      "tasks": [
       [
-       "0c02fa689b98729a",
-       "300abac59e74d8c7"
-      ],
-      [
        "72b5bd08593e2dc2",
        "33c07bdad69c7be3"
+      ],
+      [
+       "0c02fa689b98729a",
+       "300abac59e74d8c7"
       ],
       [
        "22bde34940ecdeb2",
@@ -159,14 +159,6 @@
      "more": [
       [
        [
-        "tk:8dad3cbfca3b4125"
-       ],
-       [
-        "tk:95d17be033706e4f"
-       ]
-      ],
-      [
-       [
         "tk:4f0f7186447c8f9c",
         "pa:d51ee779dca5b719",
         "pf:cefce630f7560427"
@@ -175,6 +167,14 @@
         "tk:a00164861cb59fbe",
         "pa:bae5476a913000a6",
         "pf:90e13a121b650d6e"
+       ]
+      ],
+      [
+       [
+        "tk:8dad3cbfca3b4125"
+       ],
+       [
+        "tk:95d17be033706e4f"
        ]
       ],
       [
@@ -236,12 +236,12 @@
      ],
      "kinds": [
       [
-       "w w w",
-       "w w w"
-      ],
-      [
        "·venstre",
        "·hoyre"
+      ],
+      [
+       "w w w",
+       "w w w"
       ],
       [
        "?",
@@ -263,11 +263,11 @@
      ],
      "sizes": [
       [
-       10,
+       8,
        7
       ],
       [
-       8,
+       10,
        7
       ],
       [
@@ -293,12 +293,12 @@
      "pages": 3,
      "cards": [
       [
-       "3150eeda2b37c348",
-       "ca25da864db06fad"
+       "fb373fbb0aa1af6e",
+       "88d723e04f782e56"
       ],
       [
-       "88d723e04f782e56",
-       "fb373fbb0aa1af6e"
+       "3150eeda2b37c348",
+       "ca25da864db06fad"
       ],
       [
        "ce71367862fba1ef",
@@ -320,12 +320,12 @@
      ],
      "tasks": [
       [
-       "e3fa1f749246ad00",
-       "37ff2033de5cf4fd"
+       "99d4d7e52f86745a",
+       "8930c66f28525b67"
       ],
       [
-       "8930c66f28525b67",
-       "99d4d7e52f86745a"
+       "e3fa1f749246ad00",
+       "37ff2033de5cf4fd"
       ],
       [
        "aaf4711c7f925ed3",
@@ -348,22 +348,22 @@
      "more": [
       [
        [
-        "tk:31dff6ac6ac35740"
+        "tk:61d8885ef257019f",
+        "pa:13bb454abcd531d8",
+        "pf:7bb9f7ba18423869"
        ],
-       [
-        "tk:83436b05186b5140"
-       ]
-      ],
-      [
        [
         "tk:4b25d6add2f94374",
         "pa:683e8ecddc2174a7",
         "pf:b9637245c3527d28"
+       ]
+      ],
+      [
+       [
+        "tk:31dff6ac6ac35740"
        ],
        [
-        "tk:61d8885ef257019f",
-        "pa:13bb454abcd531d8",
-        "pf:7bb9f7ba18423869"
+        "tk:83436b05186b5140"
        ]
       ],
       [
@@ -398,12 +398,12 @@
      ],
      "pos": [
       [
-       2,
+       1,
        0
       ],
       [
-       0,
-       1
+       2,
+       0
       ],
       [
        null,
@@ -425,12 +425,12 @@
      ],
      "kinds": [
       [
-       "w w w",
-       "w w w"
+       "·hoyre",
+       "·venstre"
       ],
       [
-       "·venstre",
-       "·hoyre"
+       "w w w",
+       "w w w"
       ],
       [
        "?",
@@ -452,12 +452,12 @@
      ],
      "sizes": [
       [
-       10,
-       6
+       8,
+       7
       ],
       [
-       7,
-       8
+       10,
+       6
       ],
       [
        19,
@@ -530,18 +530,6 @@
     },
     {
      "step": 4,
-     "slot": 4,
-     "unit": "no1-addisjon-og-subtraksjon-til-10",
-     "unitSlug": "addisjon-og-subtraksjon-til-10-1-trinn",
-     "lesson": 8,
-     "key": "1:missing-number-equations",
-     "title": "Finn tallet som mangler",
-     "type": "G1-218",
-     "grade": "1",
-     "tasks": 1
-    },
-    {
-     "step": 5,
      "slot": 5,
      "unit": "no2-regnestrategier-til-20",
      "unitSlug": "regnestrategier-til-20-2-trinn",
@@ -553,7 +541,7 @@
      "tasks": 1
     },
     {
-     "step": 6,
+     "step": 5,
      "slot": 6,
      "unit": "no2-regnestrategier-til-20",
      "unitSlug": "regnestrategier-til-20-2-trinn",
@@ -563,6 +551,15 @@
      "type": "G1-556",
      "grade": "2",
      "tasks": 1
+    }
+   ],
+   "notBuilt": [
+    {
+     "slot": 4,
+     "unit": "no1-addisjon-og-subtraksjon-til-10",
+     "lesson": 8,
+     "key": "1:missing-number-equations",
+     "title": "Finn tallet som mangler"
     }
    ],
    "forms": {
@@ -577,9 +574,6 @@
       ],
       [
        "b1771f2c976cca73"
-      ],
-      [
-       "984e6d549befda83"
       ],
       [
        "2e52528230f3fdf1"
@@ -597,9 +591,6 @@
       ],
       [
        "b376c6712c57d69d"
-      ],
-      [
-       "18e64b63613886ba"
       ],
       [
        "b1b835efa27ee908"
@@ -622,11 +613,6 @@
       [
        [
         "tk:a728a9c836dd0204"
-       ]
-      ],
-      [
-       [
-        "tk:8c124a241a656381"
        ]
       ],
       [
@@ -655,9 +641,6 @@
       ],
       [
        null
-      ],
-      [
-       null
       ]
      ],
      "kinds": [
@@ -669,9 +652,6 @@
       ],
       [
        "w = + ? ? ?"
-      ],
-      [
-       "w − ? = w"
       ],
       [
        "w + w = w + ? + ? = ? w w w w w"
@@ -689,9 +669,6 @@
       ],
       [
        8
-      ],
-      [
-       10
       ],
       [
        20
@@ -714,13 +691,10 @@
        "2a1734425d1fe8bf"
       ],
       [
-       "91c2c0cd8e56849f"
+       "15eed3b7cff9d5bb"
       ],
       [
-       "3ac9880793feb4c1"
-      ],
-      [
-       "d1437c00071972bd"
+       "2b87abb48e766d3c"
       ]
      ],
      "tasks": [
@@ -734,13 +708,10 @@
        "e50720219440801d"
       ],
       [
-       "f8fc3c18e70308dd"
+       "fcdecd8a5b55624f"
       ],
       [
-       "89b8f6d6a8c1197d"
-      ],
-      [
-       "b5eef9ac125418cf"
+       "1e220c59dbe76e8d"
       ]
      ],
      "more": [
@@ -761,24 +732,16 @@
       ],
       [
        [
-        "tk:7945768200b0a17d"
+        "tk:7e4a8da4c8ab0e3f"
        ]
       ],
       [
        [
-        "tk:e4a9fa10b6fec07f"
-       ]
-      ],
-      [
-       [
-        "tk:66050cef827896aa"
+        "tk:ff9730b60afa0559"
        ]
       ]
      ],
      "pos": [
-      [
-       null
-      ],
       [
        null
       ],
@@ -806,9 +769,6 @@
        "w = + ? ? ?"
       ],
       [
-       "w − ? = w"
-      ],
-      [
        "w + w = w + ? + ? = ? w w w w w"
       ],
       [
@@ -824,9 +784,6 @@
       ],
       [
        9
-      ],
-      [
-       8
       ],
       [
        20
@@ -1080,8 +1037,8 @@
        "4a54c07e3ca53a59"
       ],
       [
-       "95264276b695de90",
-       "a5f6b0e680e477f5"
+       "a5f6b0e680e477f5",
+       "95264276b695de90"
       ],
       [
        "03ec4df93e35017d"
@@ -1101,8 +1058,8 @@
        "7921e0fd670e093f"
       ],
       [
-       "ccc458d5e7b80148",
-       "8ea958f55699696f"
+       "8ea958f55699696f",
+       "ccc458d5e7b80148"
       ],
       [
        "6f6a5318fb2a6997"
@@ -1128,10 +1085,10 @@
       ],
       [
        [
-        "tk:036fe7cbc6d8143a"
+        "tk:4bc7d87d4d3dbe07"
        ],
        [
-        "tk:4bc7d87d4d3dbe07"
+        "tk:036fe7cbc6d8143a"
        ]
       ],
       [
@@ -1154,8 +1111,8 @@
        2
       ],
       [
-       2,
-       0
+       0,
+       2
       ],
       [
        null
@@ -1175,8 +1132,8 @@
        "w + w + w w + w + w w + w + w"
       ],
       [
-       "w < = > w ·0",
-       "w < = > w ·1"
+       "w < = > w ·1",
+       "w < = > w ·0"
       ],
       [
        "w ? w ? w ?"
@@ -1196,8 +1153,8 @@
        800
       ],
       [
-       732,
-       704
+       704,
+       732
       ],
       [
        794
@@ -1245,16 +1202,28 @@
      "slot": 3,
      "unit": "no3-gangetabellen",
      "unitSlug": "den-lille-gangetabellen-3-trinn",
-     "lesson": 6,
-     "key": "3:times-tables#gangetabellen-3",
-     "title": "Fyll ut gangetabellen",
-     "type": "G3-358",
+     "lesson": 2,
+     "key": "3:times-tables#gangetabellen",
+     "title": "10-gangen",
+     "type": "G3-366",
      "grade": "3",
-     "tasks": 2
+     "tasks": 1
     },
     {
      "step": 4,
      "slot": 4,
+     "unit": "no3-gangetabellen",
+     "unitSlug": "den-lille-gangetabellen-3-trinn",
+     "lesson": 3,
+     "key": "3:times-tables#gangetabellen-2",
+     "title": "3-gangen og 4-gangen",
+     "type": "G3-367",
+     "grade": "3",
+     "tasks": 2
+    },
+    {
+     "step": 5,
+     "slot": 5,
      "unit": "no3-divisjon",
      "unitSlug": "divisjon-dele-likt-og-lage-grupper-3-trinn",
      "lesson": 4,
@@ -1263,6 +1232,18 @@
      "type": "G3-312",
      "grade": "3",
      "tasks": 1
+    },
+    {
+     "step": 6,
+     "slot": 6,
+     "unit": "no3-gangetabellen",
+     "unitSlug": "den-lille-gangetabellen-3-trinn",
+     "lesson": 6,
+     "key": "3:times-tables#gangetabellen-3",
+     "title": "Fyll ut gangetabellen",
+     "type": "G3-407",
+     "grade": "3",
+     "tasks": 2
     }
    ],
    "forms": {
@@ -1277,11 +1258,18 @@
        "d587c1473ab7d804"
       ],
       [
-       "1396fd3512275ffc",
-       "fa1a0452be87e1df"
+       "8cc75ecc443f7b02"
+      ],
+      [
+       "5f911d46412cf4ca",
+       "a01c5fee7237cb02"
       ],
       [
        "e15d4870d353744a"
+      ],
+      [
+       "856d29ab7e05bb01",
+       "effb76a997cbde0d"
       ]
      ],
      "tasks": [
@@ -1293,11 +1281,18 @@
        "9079ebcf74c21761"
       ],
       [
-       "130bfe8a957c6231",
-       "cfff2f6530e83690"
+       "4bf78bd46e22f629"
+      ],
+      [
+       "677c95cd096abe6e",
+       "fb33f2c096c75e0e"
       ],
       [
        "63c42c5be8239346"
+      ],
+      [
+       "130bfe8a957c6231",
+       "c7e34de03e7b21bd"
       ]
      ],
      "more": [
@@ -1316,15 +1311,28 @@
       ],
       [
        [
-        "tk:59fc4d0c2f098d65"
+        "tk:f9da3cd2fdc34892"
+       ]
+      ],
+      [
+       [
+        "tk:863c2c45be7017a9"
        ],
        [
-        "tk:fbcf7c4eb9218def"
+        "tk:a78715d124c9a7c2"
        ]
       ],
       [
        [
         "tk:8ed3ab96d029ede1"
+       ]
+      ],
+      [
+       [
+        "tk:59fc4d0c2f098d65"
+       ],
+       [
+        "tk:e0653ac4cc8663ed"
        ]
       ]
      ],
@@ -1337,10 +1345,17 @@
        null
       ],
       [
+       null
+      ],
+      [
        null,
        null
       ],
       [
+       null
+      ],
+      [
+       null,
        null
       ]
      ],
@@ -1353,11 +1368,18 @@
        "w · w = ? ·1"
       ],
       [
-       "w · w = ?",
-       "w · w = ?"
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
       ],
       [
        "? · w = w"
+      ],
+      [
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -1369,11 +1391,18 @@
        40
       ],
       [
-       63,
-       30
+       0
+      ],
+      [
+       0,
+       0
       ],
       [
        16
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
@@ -1388,11 +1417,18 @@
        "560deee91fdf7967"
       ],
       [
-       "39256ec88a838837",
-       "6d2ef9129a6fbae4"
+       "f215ab8b4c7afa17"
+      ],
+      [
+       "8cf05796fbe8cf92",
+       "f7af6fbe6ff432b4"
       ],
       [
        "1e24a3be768fb736"
+      ],
+      [
+       "da6e0a3b6f455347",
+       "4138df37bab4e2e0"
       ]
      ],
      "tasks": [
@@ -1404,11 +1440,18 @@
        "5f899d2a749e7b49"
       ],
       [
-       "ea762328ba885046",
-       "c7e34de03e7b21bd"
+       "ea762328ba885046"
+      ],
+      [
+       "4db996d57d604aaa",
+       "32557e8ff8c9e94c"
       ],
       [
        "39832ed3fd3335d6"
+      ],
+      [
+       "744b30439da57df9",
+       "7199ce6426dfc4a2"
       ]
      ],
      "more": [
@@ -1428,14 +1471,27 @@
       [
        [
         "tk:9951bd86e6cc1305"
+       ]
+      ],
+      [
+       [
+        "tk:69546a9efa3d764d"
        ],
        [
-        "tk:e0653ac4cc8663ed"
+        "tk:8df1dca6d4a20a76"
        ]
       ],
       [
        [
         "tk:cdeaa3e75f2275f6"
+       ]
+      ],
+      [
+       [
+        "tk:1c7648a9c115b280"
+       ],
+       [
+        "tk:d494eb87ffcbb36d"
        ]
       ]
      ],
@@ -1448,10 +1504,17 @@
        null
       ],
       [
+       null
+      ],
+      [
        null,
        null
       ],
       [
+       null
+      ],
+      [
+       null,
        null
       ]
      ],
@@ -1464,11 +1527,18 @@
        "w · w = ? ·1"
       ],
       [
-       "w · w = ?",
-       "w · w = ?"
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
       ],
       [
        "? · w = w"
+      ],
+      [
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -1480,11 +1550,18 @@
        45
       ],
       [
-       70,
-       36
+       0
+      ],
+      [
+       0,
+       0
       ],
       [
        15
+      ],
+      [
+       0,
+       0
       ]
      ]
     }

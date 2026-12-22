@@ -576,7 +576,7 @@
     {
      "point": "1:movement-course",
      "needs": "sv-science-11",
-     "title": "Hinderbanan: springa, hoppa, rulla, balansera",
+     "title": "Hinderbanan: springa, hoppa, balansera",
      "line": "IDH.1-3.1.1"
     },
     {

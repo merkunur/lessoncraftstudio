@@ -53,11 +53,12 @@ function excluded(vocabKey, loc) { const k = String(vocabKey).toLowerCase(), l =
 // on every page that names it. (en Scooter, de Roller and es-MX scooter name the moped too; the kick scooter of
 // things that go bw is no label picture.) By theme + noun: the vocabulary entry itself is right for a kick scooter.
 const KICK_SCOOTER = ['fr', 'it', 'pt', 'nl', 'sv', 'da', 'no', 'fi'];
-const B2_EXCLUDE_PIC = { 'vehicles/scooter': KICK_SCOOTER, 'toys/scooter': KICK_SCOOTER, 'sports bw/scooter': KICK_SCOOTER, 'vehicles bw/scooter': KICK_SCOOTER,
-  // sv, 2026-12-22 (defect queue): a farm page never shows a crab or a camel; the pocket gopher lives in no Swedish wood. The other
-  // languages carry the same farm theme: they follow with their own batch (add the locale here, then rebuild its pages)
-  ...Object.fromEntries(['antelope', 'camel', 'crab', 'fish', 'swan', 'unicorn', 'yak'].map((n) => ['farm animals bw/' + n, ['sv']])),
-  'forest creatures/gopher': ['sv'] };
+// pictures that do not belong to their theme in a language. sv, 2026-12-22 (defect queue): a farm page never shows a crab or a camel; the
+// pocket gopher lives in no Swedish wood. The other languages carry the same farm theme: they follow with their own batch (add the
+// locale here, then rebuild its pages). offTheme() is for the types that take a theme without entriesFor (K-236)
+const OFF_THEME = { ...Object.fromEntries(['antelope', 'camel', 'crab', 'fish', 'swan', 'unicorn', 'yak'].map((n) => ['farm animals bw/' + n, ['sv']])), 'forest creatures/gopher': ['sv'] };
+const offTheme = (theme, noun, loc) => (OFF_THEME[(String(theme) + '/' + String(noun)).toLowerCase()] || []).includes(loc);
+const B2_EXCLUDE_PIC = { 'vehicles/scooter': KICK_SCOOTER, 'toys/scooter': KICK_SCOOTER, 'sports bw/scooter': KICK_SCOOTER, 'vehicles bw/scooter': KICK_SCOOTER, ...OFF_THEME };
 // 2026-11-30 (BRIEF-4 items 18-21, lib/picture-rules-r4.js NAMED_PIC): a dartboard printed «pil» / «Dartpfeil», a bat
 // printed «baseboll», four storks filed as «pelican», nl «straaljager» under a cartoon plane, pt «clementina»
 const R4 = require('./picture-rules-r4.js');
@@ -156,4 +157,4 @@ function sampleEntries(rng, entries, n, who) {
   return rng.sample(entries, n);
 }
 
-module.exports = { countable, excluded, picExcluded, askOff, askOffOn, askExtraHas, safeNouns, vocab, entriesFor, displayWord, traceable, distinctByWord, sampleEntries, labels, fileUri: fileUriAdded, KEEP_CASE };
+module.exports = { countable, excluded, picExcluded, offTheme, askOff, askOffOn, askExtraHas, safeNouns, vocab, entriesFor, displayWord, traceable, distinctByWord, sampleEntries, labels, fileUri: fileUriAdded, KEEP_CASE };

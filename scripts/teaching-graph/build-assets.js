@@ -103,7 +103,7 @@ function build(opt = {}) {
       const code = codeOfSlug(slug);
       const has = screen === '1';
       // the site's rule exactly as the site calls it (with its own reading of the code), and with the code the address really carries
-      const rule = L.pageIsInteractive(family, L.variationCodeOf(slug) || '', idx === 't');
+      const rule = L.pageIsInteractive(family, L.wholeAddressCodeOf(slug) || '', idx === 't');
       const ruleFull = L.pageIsInteractive(family, code || '', idx === 't');
       ruleTotal++;
       if (!L.variationCodeOf(slug) && code) unread++;

@@ -7172,7 +7172,7 @@
   },
   "G3-732": {
     "title": "Döda vinkeln: tänk före i trafiken",
-    "instruction": "Är du i döda vinkeln? Kryssa. Vad gör du?",
+    "instruction": "Ser föraren dig? Kryssa. Vad gör du?",
     "printTitle": "Döda vinkeln: tänk före i trafiken"
   },
   "G3-969": {
@@ -7210,7 +7210,7 @@
   },
   "G3-609": {
     "title": "Starka känslor: sätt ord och lugna ner",
-    "instruction": "Skriv känslan i ordning. Säger man vad man känner? Kryssa.",
+    "instruction": "Skriv orden i ordning. Säger man vad man känner? Kryssa.",
     "printTitle": "Starka känslor: sätt ord och lugna ner"
   },
   "G3-207": {
@@ -7244,7 +7244,7 @@
   },
   "G3-026": {
     "title": "Midnattssol i Kiruna, korta dagar i Malmö",
-    "instruction": "Läs tabellen. Färglägg staplarna för Kiruna och Malmö och jämför.",
+    "instruction": "Läs tabellen. Färglägg staplarna för Kiruna och Malmö.",
     "printTitle": "Midnattssol i Kiruna, korta dagar i Malmö"
   },
   "G3-027": {
@@ -7453,5 +7453,203 @@
     "title": "Landet som reser sig: båtringar mitt i skogen",
     "instruction": "Vad händer? Skriv 1 till 4. Stämmer det? Kryssa.",
     "printTitle": "Landet som reser sig: båtringar i skogen"
+  },
+  "K-886": {
+    "title": "Så ser dagen ut",
+    "instruction": "Titta på dagen. Vad kommer sedan? Ringa in bilden."
+  },
+  "K-871": {
+    "title": "Allt har sin plats",
+    "instruction": "Var bor sakerna? Dra streck."
+  },
+  "K-705": {
+    "title": "Det här kan jag",
+    "instruction": "Vad kan du? Vad övar du på? Rita."
+  },
+  "K-873": {
+    "title": "Två kompisar och en leksak",
+    "instruction": "Var är det bra för båda? Ringa in en bild i varje rad.",
+    "printTitle": "Två kompisar och en leksak"
+  },
+  "K-966": {
+    "title": "Barnrådet",
+    "instruction": "Vad vill du? Färglägg en ring under bilden."
+  },
+  "K-870": {
+    "title": "Jag provar en gång till",
+    "instruction": "Vad hände sedan? Klipp och klistra i ordning."
+  },
+  "K-782": {
+    "title": "Våra egna skyltar",
+    "instruction": "Rita en skylt till varje låda."
+  },
+  "K-984": {
+    "title": "Skördebordet",
+    "instruction": "Räkna sakerna på bordet. Färglägg lika många ringar."
+  },
+  "K-796": {
+    "title": "Vi kokar äppelmos",
+    "instruction": "Följ receptet. Färglägg en ring varje gång vi lägger något i grytan."
+  },
+  "K-986": {
+    "title": "Lyktornas mönster",
+    "instruction": "Fortsätt mönstret. Färglägg de vita lyktorna."
+  },
+  "K-988": {
+    "title": "Vi tänder ljusen",
+    "instruction": "Räkna prickarna. Rita lika många lågor."
+  },
+  "K-987": {
+    "title": "Vi bakar steg för steg",
+    "instruction": "Vad gör vi sedan? Klipp och klistra i ordning."
+  },
+  "K-990": {
+    "title": "Vem har gått här?",
+    "instruction": "Titta på spåren i snön. Vem har gått här? Dra streck."
+  },
+  "K-989": {
+    "title": "Två och två",
+    "instruction": "Titta på färg och mönster. Vilka två hör ihop? Dra streck."
+  },
+  "K-885": {
+    "title": "Vilken rymmer mest?",
+    "instruction": "Vilken rymmer mest i varje rad? Ringa in den."
+  },
+  "K-995": {
+    "title": "Mönster på ägget",
+    "instruction": "Fortsätt mönstret. Gör ett eget mönster på det tomma ägget."
+  },
+  "K-823": {
+    "title": "Vad hittade vi mest av?",
+    "instruction": "Räkna varje sort. Färglägg en ruta för varje sak."
+  },
+  "K-998": {
+    "title": "Skogsbingo",
+    "instruction": "Leta ute. Färglägg ringen när du har hittat saken."
+  },
+  "K-972": {
+    "title": "Vår odlingslåda",
+    "instruction": "Från frö till rädisa. Klipp och klistra i ordning."
+  },
+  "K-996": {
+    "title": "Från larv till fjäril",
+    "instruction": "Från ägg till fjäril. Klipp och klistra i ordning."
+  },
+  "K-692": {
+    "title": "Var bor grodan?",
+    "instruction": "Vad hör hemma vid dammen? Ringa in tre saker."
+  },
+  "K-703": {
+    "title": "Solen värmer",
+    "instruction": "Var värmer solen? Ringa in en bild i varje rad."
+  },
+  "K-791": {
+    "title": "Sånger från våra språk",
+    "instruction": "Hur gjorde du när vi sjöng? Ringa in."
+  },
+  "K-770": {
+    "title": "Vad kan cirkeln bli?",
+    "instruction": "Vad kan cirklarna bli? Rita."
+  },
+  "K-784": {
+    "title": "Vi bygger instrument",
+    "instruction": "Vad blir det? Dra streck från sakerna till instrumentet."
+  },
+  "K-697": {
+    "title": "Bilen på rampen",
+    "instruction": "Hur långt rullar bilen? Prova och färglägg rutorna."
+  },
+  "K-994": {
+    "title": "Brandkårens saker",
+    "instruction": "Vad använder brandkåren? Ringa in tre saker."
+  },
+  "K-997": {
+    "title": "Jag syns i mörkret",
+    "instruction": "Vad gör att du syns i mörkret? Ringa in tre saker."
+  },
+  "K-991": {
+    "title": "Först och sedan i hallen",
+    "instruction": "Vad tar du på dig först? Klipp och klistra i ordning."
+  },
+  "K-141": {
+    "title": "Pantas eller inte?",
+    "instruction": "Vad kan vi panta? Ringa in tre saker."
+  },
+  "K-142": {
+    "title": "Varje barn har rätt till",
+    "instruction": "Vad har du varit med om i dag? Färglägg hjärtan."
+  },
+  "K-143": {
+    "title": "Hur många ljus i luciatåget?",
+    "instruction": "Räkna ljusen och stjärnorna. Färglägg lika många ringar.",
+    "printTitle": "Hur många ljus i luciatåget?"
+  },
+  "K-144": {
+    "title": "Vi dansar ut granen",
+    "instruction": "Stryk det som ligger i lådan. Hur många hänger kvar i granen? Färglägg ringarna."
+  },
+  "K-145": {
+    "title": "Titta på svampen och visa en vuxen",
+    "instruction": "Var gör barnet rätt? Ringa in en bild i varje rad.",
+    "printTitle": "Titta på svampen och visa en vuxen"
+  },
+  "K-146": {
+    "title": "Var står vi vid brasan?",
+    "instruction": "Vilka barn står utanför repet? Ringa in tre barn."
+  },
+  "K-147": {
+    "title": "Midsommarkransen",
+    "instruction": "Fortsätt mönstret. Rita blommorna som saknas."
+  },
+  "K-148": {
+    "title": "Renens år",
+    "instruction": "Var är renen, och vad händer? Dra streck från årstiden."
+  },
+  "K-149": {
+    "title": "Min krok i hallen",
+    "instruction": "Hitta kroken med samma märke. Dra streck."
+  },
+  "K-150": {
+    "title": "Vid fågelbordet",
+    "instruction": "Räkna fåglarna. Ringa in bordet med flest."
+  },
+  "K-151": {
+    "title": "Skalet blir jord",
+    "instruction": "Från skal till ny planta. Klipp och klistra i ordning."
+  },
+  "K-152": {
+    "title": "Hinderbanan",
+    "instruction": "Välj fyra kort. Klipp och klistra din bana."
+  },
+  "K-153": {
+    "title": "Bygg som på bilden",
+    "instruction": "Titta på bilden. Bygg likadant."
+  },
+  "K-154": {
+    "title": "Lägg mönster med naturens saker",
+    "instruction": "Fortsätt mönstret i de tomma rutorna.",
+    "printTitle": "Lägg mönster med naturens saker"
+  },
+  "K-155": {
+    "title": "Björnen sover",
+    "instruction": "Vad händer sedan? Klipp och klistra i ordning."
+  },
+  "K-156": {
+    "title": "Flaggan och mina flaggor",
+    "instruction": "Färglägg Sveriges flagga. Rita två egna flaggor."
+  },
+  "K-157": {
+    "title": "Hur många är vi i dag?",
+    "instruction": "Räkna barnen. Färglägg en figur för varje barn."
+  },
+  "K-158": {
+    "title": "Fåglar som flyttar och stannar",
+    "instruction": "Vilka fåglar flyger bort och vilka är kvar? Dra streck.",
+    "printTitle": "Fåglar som flyttar och stannar"
+  },
+  "K-159": {
+    "title": "Alltid en vuxen vid vattnet",
+    "instruction": "Var är det tryggt? Ringa in en bild i varje rad.",
+    "printTitle": "Alltid en vuxen vid vattnet"
   }
 }

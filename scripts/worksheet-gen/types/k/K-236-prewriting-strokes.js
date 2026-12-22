@@ -12,6 +12,7 @@
 const { cardGrid } = require('../../templates/layouts/card-grid.js');
 const { strokeLane } = require('../../primitives/trace-path.js');
 const { labelSafeNouns, fileUri } = require('../../image-cache/resolve.js');
+const { offTheme } = require('../../lib/b2-common.js');
 const { distinctPictures } = require('../../lib/distinct-pictures.js');
 
 const SETS = {
@@ -41,12 +42,13 @@ module.exports = {
     },
   },
 
-  build({ theme, difficulty }, ctx) {
+  build({ theme, difficulty, locale }, ctx) {
     const d = this.difficulty[difficulty];
     const rng = ctx.rng;
     const strokes = d.strokes || SETS[difficulty]; // nt20-VAR: variation specs pin their own stroke set
     // new pages (a `fade` level) never show one picture twice under two names; the published levels keep their pool
-    const nouns = d.fade ? distinctPictures(theme, labelSafeNouns(theme)) : labelSafeNouns(theme);
+    const own = labelSafeNouns(theme).filter((n) => !offTheme(theme, n.noun, String(locale || 'en').slice(0, 2)));   // sv: no crab on a farm page
+    const nouns = d.fade ? distinctPictures(theme, own) : own;
     if (nouns.length < this.themeAxis.minNouns) {
       throw new Error(`K-236: theme ${theme} has ${nouns.length} nouns < min`);
     }

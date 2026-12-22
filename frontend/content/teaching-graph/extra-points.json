@@ -9338,7 +9338,7 @@
    "grade": "3",
    "strand": "Health",
    "code": "READINESS:emergency-at-the-water",
-   "skill": "Know how to help somebody in the water without going in: call, lie down, reach out, hold on"
+   "skill": "Know how to help somebody in the water without going in: call, reach out something long, pull towards land and stay"
   },
   {
    "tp": "3:megalith-graves",
@@ -9703,6 +9703,195 @@
    "strand": "Reading: Informational Text",
    "code": "READINESS:text-layouts",
    "skill": "Recognize a letter, a recipe, a tale and other texts by the way they look"
+  },
+  {
+   "tp": "3:liaisons",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "RF.3.4.b",
+   "skill": "Make the French liaisons when reading aloud and know where none is made (after et, before an aspirated h)"
+  },
+  {
+   "tp": "3:negative-and-exclamative",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.1",
+   "skill": "Choose the negation that fits the meaning (ne … plus, jamais, rien, personne) and turn a sentence into an exclamation"
+  },
+  {
+   "tp": "3:who-is-it-chain",
+   "grade": "3",
+   "strand": "Reading Literature",
+   "code": "RL.3.3",
+   "skill": "Follow all the words that stand for a character in a text: name, pronouns and other nouns"
+  },
+  {
+   "tp": "3:third-group-verbs",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.1.d",
+   "skill": "Conjugate the frequent irregular verbs (faire, dire, aller, venir, voir, prendre, pouvoir, vouloir) in four tenses"
+  },
+  {
+   "tp": "3:dictation",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.2",
+   "skill": "Prepare a short text, write it from dictation and check words, agreements, verbs and accents with a list"
+  },
+  {
+   "tp": "3:adverbs",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.1.a",
+   "skill": "Find adverbs that say how, when or where, know that they never change, and form adverbs from adjectives"
+  },
+  {
+   "tp": "3:copy-with-layout",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "W.3.4",
+   "skill": "Copy a poem, a letter or a page with a list and a table and keep the layout"
+  },
+  {
+   "tp": "3:accents-in-closed-syllables",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.2.f",
+   "skill": "Decide whether an e takes an accent by looking at the end of the syllable"
+  },
+  {
+   "tp": "3:transform-a-text",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.1.e",
+   "skill": "Rewrite a short text in another tense or person and change every word that depends on it"
+  },
+  {
+   "tp": "3:word-fluency",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.6",
+   "skill": "Find as many words of a theme as possible in one minute, sort them by word class and use them in a text"
+  },
+  {
+   "tp": "P:lucia-procession-count",
+   "grade": "K",
+   "strand": "Counting & Cardinality",
+   "code": "READINESS:lucia-procession-count",
+   "skill": "Count the candles or the stars in a Lucia procession (1 to 5) and colour as many rings"
+  },
+  {
+   "tp": "P:tree-coming-down",
+   "grade": "K",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "READINESS:tree-coming-down",
+   "skill": "Cross out the ornaments that have been taken down and count how many are left on the tree (3 to 5, take away 1 to 3)"
+  },
+  {
+   "tp": "P:mushroom-show-an-adult",
+   "grade": "K",
+   "strand": "Health",
+   "code": "READINESS:mushroom-show-an-adult",
+   "skill": "Know what to do with a mushroom: look, show an adult, never taste it, wash your hands"
+  },
+  {
+   "tp": "P:bonfire-distance",
+   "grade": "K",
+   "strand": "Health",
+   "code": "READINESS:bonfire-distance",
+   "skill": "Tell which children stand safely behind the rope with an adult at a bonfire"
+  },
+  {
+   "tp": "P:flower-wreath-pattern",
+   "grade": "K",
+   "strand": "Patterning",
+   "code": "READINESS:flower-wreath-pattern",
+   "skill": "Continue a pattern of flowers round a midsummer wreath (AB, then ABB, then ABC)"
+  },
+  {
+   "tp": "P:reindeer-year",
+   "grade": "K",
+   "strand": "Science — Animals & Habitats",
+   "code": "READINESS:reindeer-year",
+   "skill": "Match the seasons to the year of the reindeer: calves in spring, the mountains in summer, gathering in autumn, the forest in winter"
+  },
+  {
+   "tp": "P:my-coat-hook",
+   "grade": "K",
+   "strand": "Visual Perception",
+   "code": "READINESS:my-coat-hook",
+   "skill": "Find the coat hook with the same picture mark as a child's own"
+  },
+  {
+   "tp": "P:bird-table-count",
+   "grade": "K",
+   "strand": "Counting & Cardinality",
+   "code": "READINESS:bird-table-count",
+   "skill": "Count the birds at two or three bird tables (1 to 5) and circle the table with the most"
+  },
+  {
+   "tp": "P:peel-to-soil",
+   "grade": "K",
+   "strand": "Science — Plants",
+   "code": "READINESS:peel-to-soil",
+   "skill": "Put the way from peel to soil in order: peel, compost with worms, soil, a new plant, and tell that plastic does not turn into soil"
+  },
+  {
+   "tp": "P:movement-course",
+   "grade": "K",
+   "strand": "Health",
+   "code": "READINESS:movement-course",
+   "skill": "Plan an obstacle course: choose three to five ways to move and put them in an order of one's own"
+  },
+  {
+   "tp": "P:build-like-the-picture",
+   "grade": "K",
+   "strand": "Geometry",
+   "code": "READINESS:build-like-the-picture",
+   "skill": "Build with real blocks after a picture (three to six blocks) and tell what lies on top and below"
+  },
+  {
+   "tp": "P:nature-pattern-mat",
+   "grade": "K",
+   "strand": "Patterning",
+   "code": "READINESS:nature-pattern-mat",
+   "skill": "Lay a pattern with real cones, leaves and stones on a mat and continue it (AB, then AAB, then ABC)"
+  },
+  {
+   "tp": "P:song-in-pictures",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "READINESS:song-in-pictures",
+   "skill": "Put the pictures of the singing game \"Björnen sover\" in order: the bear sleeps, the children tiptoe, the bear wakes up, the bear chases"
+  },
+  {
+   "tp": "P:our-flag",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:our-flag",
+   "skill": "Colour the flag of Sweden (and the Sámi flag) after a model and draw a flag that matters to oneself"
+  },
+  {
+   "tp": "P:how-many-are-we",
+   "grade": "K",
+   "strand": "Counting & Cardinality",
+   "code": "READINESS:how-many-are-we",
+   "skill": "Count the children of the group and colour one figure for each child who is here"
+  },
+  {
+   "tp": "P:birds-that-leave",
+   "grade": "K",
+   "strand": "Science — Animals",
+   "code": "READINESS:birds-that-leave",
+   "skill": "Tell which birds fly to warmer countries (swallow, crane, cuckoo) and which are seen at the bird table all winter (great tit, magpie, blue tit)"
+  },
+  {
+   "tp": "P:safe-at-the-water",
+   "grade": "K",
+   "strand": "Health",
+   "code": "READINESS:safe-at-the-water",
+   "skill": "Tell what is safe at the water: an adult within arm's reach, a life jacket on the jetty and in the boat, never alone on the ice"
   }
  ]
 }

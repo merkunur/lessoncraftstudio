@@ -11,7 +11,15 @@
  */
 'use strict';
 const X = require('./fr-lit-2-kit.js');
-const { K, T, W, esc, NB, typo1, col, row, card, t, num, written, lines, pick } = { ...X, pick: X.X.pick };
+const { K, T, W, esc, NB, typo1, col, row, card, t, num, written, pick } = { ...X, pick: X.X.pick };
+/** the ruling of every page fitted to the room it has: mode|unit|level -> px added to the interline (data/literacy/fr-lit-3-fit.js) */
+const FIT = require('../../data/literacy/fr-lit-3-fit.js');
+let LI = 0;
+const li = (i) => Math.max(8, Math.min(14, i + LI));
+const seyes = (n, o = {}) => X.seyes(n, { ...o, i: li(o.i || 12) });
+const lines = (n, i = 12, o = {}) => seyes(n, { i, ...o });
+const begin = (s, w, n = 1, i = 12, m = 14) => row([`<span style="width:${w}px;display:flex">${t(typo1(s), 18)}</span>`, seyes(n, { i, w: W - w - 10, margin: m })], 10);
+const columns = (heads, keys, h, o = {}) => X.columns(heads, keys, h, { ...o, i: li(o.i || 11) });
 
 const at = (list, v, level) => X.nth(list, v + 2 * (level - 1));
 const teal = (s, fs = 16) => `<span class="fr-t" data-dk-box data-fr-read="1" style="font-size:${fs}px;line-height:${fs + 5}px;color:${T.teal}">${esc(typo1(s))}</span>`;
@@ -42,17 +50,17 @@ const bank = (items, o = {}) => { items.forEach((s) => X.page().printed.push(s))
 function long(title, paras, o = {}) {
   const fs = o.fs || 16, lh = o.lh || 23, n = o.n || Math.floor((W - 74) / (fs * 0.485)); X.page().printed.push(title || '', ...paras);
   const L = paras.flatMap((p) => X.flow([(o.indent === false ? '' : '\u2003') + p], n));
-  const html = `${title ? `<div class="fr-t" data-dk-box data-fr-read="1" style="font-size:${fs + 3}px;line-height:${lh + 3}px;color:${T.teal};margin-left:30px">${esc(title)}</div>` : ''}${L.map((s, i) => `<div style="display:flex;gap:10px"><span class="fr-t" style="width:20px;font-size:13px;line-height:${lh}px;color:${T.teal};text-align:right">${(i + 1) % 5 === 0 || i === 0 || o.every ? i + 1 : ''}</span><div class="fr-p" data-dk-box data-c3-verse="1" data-fr-read="1" style="font-size:${fs}px;line-height:${lh}px;white-space:nowrap">${o.mark ? o.mark(s, i) : esc(s)}</div></div>`).join('')}`;
+  const html = `${title ? `<div class="fr-t" data-dk-box data-fr-read="1" style="font-size:${fs + 3}px;line-height:${lh + 3}px;color:${T.teal};margin-left:30px">${esc(title)}</div>` : ''}${L.map((s, i) => `<div style="display:flex;gap:10px"><span class="fr-t" style="width:20px;font-size:15px;line-height:${lh}px;color:${T.teal};text-align:right">${(i + 1) % 5 === 0 || i === 0 || o.every ? i + 1 : ''}</span><div class="fr-p" data-dk-box data-c3-verse="1" data-fr-read="1" style="font-size:${fs}px;line-height:${lh}px;white-space:nowrap">${o.mark ? o.mark(s, i) : esc(s)}</div></div>`).join('')}`;
   return { html: K.card(`<div style="width:100%">${html}</div>`, W, 'auto', '', 'padding:8px 13px;box-sizing:border-box;'), lines: L, lineOf: (s) => X.lineOf(L, s) };
 }
 /** verses, one a line; strophes separated by '' */
-const verse = (title, vs, o = {}) => { X.page().printed.push(title || '', ...vs.filter(Boolean)); const fs = o.fs || 17, lh = o.lh || 24; return `<div style="display:flex;flex-direction:column">${title ? `<div class="fr-t" data-dk-box data-fr-read="1" style="font-size:${fs + 2}px;line-height:${lh + 2}px;color:${T.teal}">${esc(title)}</div>` : ''}${vs.map((s) => (s ? `<div style="display:flex;gap:9px;align-items:center">${o.slot ? o.slot(s) : ''}<span class="fr-t" data-dk-box data-c3-verse="1" data-fr-read="1" style="font-size:${fs}px;line-height:${lh}px;${/^\u2003/.test(s) ? 'padding-left:22px' : ''}">${esc(s.trim())}</span></div>` : '<div style="height:9px"></div>')).join('')}${o.by ? `<div class="fr-t" data-dk-box style="font-size:14px;line-height:20px;color:#3A3530">${esc(typo1(o.by))}</div>` : ''}</div>`; };
+const verse = (title, vs, o = {}) => { X.page().printed.push(title || '', ...vs.filter(Boolean)); const fs = o.fs || 17, lh = o.lh || 24; return `<div style="display:flex;flex-direction:column">${title ? `<div class="fr-t" data-dk-box data-fr-read="1" style="font-size:${fs + 2}px;line-height:${lh + 2}px;color:${T.teal}">${esc(title)}</div>` : ''}${vs.map((s) => (s ? `<div style="display:flex;gap:9px;align-items:center">${o.slot ? o.slot(s) : ''}<span class="fr-t" data-dk-box data-c3-verse="1" data-fr-read="1" style="font-size:${fs}px;line-height:${lh}px;${/^\u2003/.test(s) ? 'padding-left:22px' : ''}">${esc(s.trim())}</span></div>` : '<div style="height:9px"></div>')).join('')}${o.by ? `<div class="fr-t" data-dk-box style="font-size:15px;line-height:20px;color:#3A3530">${esc(typo1(o.by))}</div>` : ''}</div>`; };
 /** criteria on the left, k boxes to tick on the right (heads) */
 const tickGrid = (list, heads, o = {}) => { list.forEach((s) => X.page().printed.push(s)); const cw = o.cw || 84; return `<div style="width:${W}px;display:flex;flex-direction:column;gap:${o.gap || 4}px">${heads.length ? `<div style="display:flex">${[''].concat(heads).map((h, i) => `<div class="fr-t" data-dk-box style="width:${i ? cw : W - cw * heads.length}px;font-size:15px;line-height:19px;color:${T.teal};text-align:center">${esc(typo1(h))}</div>`).join('')}</div>` : ''}${list.map((s, r) => `<div style="display:flex;align-items:center;border-top:1.5px solid ${T.grid};padding-top:${o.gap || 4}px"><div class="fr-p" data-dk-box data-fr-read="1" style="width:${W - cw * Math.max(1, heads.length) - 6}px;padding-right:6px;font-size:${o.fs || 16}px;line-height:${o.lh || 21}px">${esc(typo1(s))}</div>${(heads.length ? heads : [0]).map((h, c) => `<div data-lc-open="1" style="width:${cw}px;display:flex;justify-content:center">${X.tickBox(22)}</div>`).join('')}</div>`).join('')}</div>`; };
 /** columns or halves side by side */
 const half = (a, b, gap = 14) => row([a, b], gap, 'align-items:flex-start;');
 /** a titled writing field */
-const field = (label, n, o = {}) => `<div data-lc-open="1" style="display:flex;flex-direction:column;gap:3px;width:${o.w || W}px">${say(label, o.w || W, o.fs || 16)}${X.seyes(n, { i: o.i || 11, w: o.w || W, margin: o.margin || (o.w ? 12 : 24) })}</div>`;
+const field = (label, n, o = {}) => `<div data-lc-open="1" style="display:flex;flex-direction:column;gap:3px;width:${o.w || W}px">${say(label, o.w || W, o.fs || 16)}${seyes(n, { i: o.i || 11, w: o.w || W, margin: o.margin || (o.w ? 12 : 24) })}</div>`;
 const drawn = (label, w, h) => `<div data-lc-open="1">${K.drawBox(w, h, label)}</div>`;
 
 const root = (mode, inner, gap) => X.X.root('ce2-' + mode, inner, gap, 700).replace('data-lc-band="G1"', 'data-lc-band="G3"').replace('flex-direction:column;', 'flex-direction:column;justify-content:space-between;');
@@ -63,6 +71,7 @@ const root = (mode, inner, gap) => X.X.root('ce2-' + mode, inner, gap, 700).repl
 function page(def, B, args, ctx) {
   if (!def) return X.page();
   const { difficulty, unit } = args, v = Number(ctx.seedVariant || ctx.variant || 1);
+  LI = FIT[`${def.mode}|${unit || ''}|${difficulty}`] || 0;
   X.X.start(difficulty, ctx.rng, { variant: v });
   const inner = [].concat(def.fn({ level: difficulty, v, unit }, ctx.rng, B)).join(''), pg = X.page(), keys = pg.keys.map((k) => k.slice()), read = pg.read.map((r) => r.text), wordsOf = [...new Set(pg.printed)];
   const h = def.hint, ti = typeof def.title === 'function' ? def.title(unit) : def.title, f = (x) => typo1(typeof x === 'function' ? x(unit, difficulty) : x);
@@ -70,4 +79,4 @@ function page(def, B, args, ctx) {
   return { bodyHtml: root(def.mode, inner, def.gap || 9).replace(/>([^<{]+)</g, (m, s) => `>${s.replace(/ ([?!:;»])/g, NB + '$1').replace(/« /g, '«' + NB)}<`), extraPages, meta: { mode: 'ce2-' + def.mode, unit: unit || null, level: difficulty, variant: v, keys, read, words: wordsOf } };
 }
 
-module.exports = { ...X, at, teal, say, lab, whole, change, words, cells, table, boxed, blank, order, bank, long, verse, tickGrid, half, field, drawn, root, page };
+module.exports = { ...X, seyes, lines, begin, columns, at, teal, say, lab, whole, change, words, cells, table, boxed, blank, order, bank, long, verse, tickGrid, half, field, drawn, root, page };

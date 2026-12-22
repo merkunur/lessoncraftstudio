@@ -28,9 +28,7 @@ module.exports = {
     'paars', 'bruin', 'grijs']),
   // words of every script that are spelled like a library picture; only this form is let through, never the rest of the entry
   homographs: new Set(['elf', 'bij', 'kan', 'meer', 'want', 'net', 'heet', 'hen', 'sla', 'kom', 'bang', 'blij', 'boos', 'moe', 'leerling', 'leerlingen', 'dansen', 'bakken']),
-  examples: {
-    '3:two-attribute-sort': { bril: 'the two circles on the board: who wears glasses, who wears trainers' },
-  },
+  examples: {},
   drawn: {
     'G1-422': ['hek'], // the barriers that close a street of the maze
     'G3-345': ['balk'], // the red column of the thermometer

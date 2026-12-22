@@ -630,7 +630,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       const paper = (l.paper || []).map((x) => Object.assign({}, x)), own = paper.find((x) => x.type === p.type);
       if (!own) throw new Error(c.id + ': lesson ' + p.lesson + ' of ' + p.unit + ' hands out no ' + p.type + ' (run year/draft.js)');
       if (p.level) own.level = p.level;              // the Kindergarten entry check: the easy level
-      return Object.assign({}, l, { n, srcN: l.n, startAt: p.startAt || null, unitId: p.unit, unitTitle: src.title, unitSlug: src.slug, onlyType: p.type, paper: [own].concat(paper.filter((x) => x !== own)) });
+      return Object.assign({}, l, { n, srcN: l.n, startAt: p.startAt || null, unitId: p.unit, unitGrade: src.grade, unitTitle: src.title, unitSlug: src.slug, onlyType: p.type, paper: [own].concat(paper.filter((x) => x !== own)) });
     };
     // (a part's alternates: the other parts of its unit's check, best first, tried in its place when it gives no part)
     const lessons = c.parts.map((p, i) => Object.assign(copy(p, i + 1), { alts: (p.alts || []).map((a) => copy(Object.assign({ unit: p.unit }, a), i + 1)) }));
@@ -716,7 +716,9 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     usedA = new Set(); usedB = new Set();                // the facts a form has asked (a fact stands once in a form, and in one form only)
     PICS_A = new Set(); PICS_B = new Set(); WORDS_A = new Set(); WORDS_B = new Set(); TEXTS_A = new Set(); TEXTS_B = new Set();
     ITEMS_A = new Set(); ITEMS_B = new Set();          // (second fix round) the items each form asks
-    PAGE_INSTR = (/^[23]$/.test(String(u.grade)) && (ui['pageInstructionReaders_' + u.subject] || ui.pageInstructionReaders)) || ui.pageInstruction;
+    // (Swedish NO and SO, 2026-12-22) the check at the start of åk 2 asks åk 1 lessons, whose parts the teacher reads aloud
+    const heard = YEAR && ui['pageInstructionReaders_' + u.subject] && u.lessons.every((l) => /^[K1]$/.test(String(l.unitGrade)));
+    PAGE_INSTR = (!heard && /^[23]$/.test(String(u.grade)) && (ui['pageInstructionReaders_' + u.subject] || ui.pageInstructionReaders)) || ui.pageInstruction;
     soloA = new Set(); soloB = new Set();                // the single numbers a form has asked (9 pictures: once in a form)
     const took = new Set();                              // (a check of the year: the lessons its parts are cut from)
     for (const l0 of u.lessons) {

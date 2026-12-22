@@ -154,6 +154,9 @@
   (identical vs fixed), rebuild the live pages of the type, compare pixels with the live PDFs, then READ every page that
   differs side by side: a page can differ only because an earlier library change shifted its pool, and such a page
   without the defect is not republished.
+- **An in-place republish never carries `--noindex` for pages that Google shows (2026-12-22: it hid 4 indexed pages; the
+  marker is sticky and does not come off by itself).** `stage-p/publish/pub-upd-own.sh` reads the state of every page first,
+  keeps it, and stops on a mixed batch: split it. After it: no `noindex` in the robots line of a page that was visible.
 - **After ANY in-place republish, in this order:** `audit-update-injections.js` (+ `restore-update-injections.sh
   confirm`), `scan-lost-tails.js` and `restore-update-identity.js <list> --at=2026-11-18T22:34:15Z --confirm` (the baseline's "captured"; read it from the file if the baseline was taken again) (also for
   the list of exempt pages republished since the baseline), then `repoint-deck-canonical.js --types=<families>

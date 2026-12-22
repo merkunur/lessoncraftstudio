@@ -2053,12 +2053,12 @@
    "metaDescription": "De rekendoelen voor kleuters in groep 1-2, geordend zoals SLO dat doet: bij elk onderdeel onze lessen en werkbladen en hoeveel doelen ze behandelen.",
    "counts": {
     "objectives": 97,
-    "taught": 34,
+    "taught": 37,
     "near": 0,
-    "open": 6,
-    "lessons": 63,
+    "open": 4,
+    "lessons": 69,
     "parts": 18,
-    "partsTaught": 12
+    "partsTaught": 14
    },
    "groups": [
     {
@@ -2555,6 +2555,40 @@
       },
       {
        "code": "",
+       "title": "Vermenigvuldigen en delen met hele getallen (tot tenminste 20)",
+       "key": "part-jk-k-rek-6",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "erbij-eraf-en-eerlijk-delen-groep-2",
+         "unitTitle": "Erbij, eraf en eerlijk delen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Eén voor jou, één voor mij: eerlijk delen"
+          }
+         ]
+        },
+        {
+         "unit": "eerlijk-verdelen-even-en-oneven-helften-en-kwarten-groep-4",
+         "unitTitle": "Eerlijk verdelen, even en oneven, helften en kwarten",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Eerlijk verdelen en hoe vaak past het?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
        "title": "Lengte en omtrek",
        "key": "part-jk-k-rek-8",
        "state": "taught",
@@ -2746,6 +2780,10 @@
           {
            "n": 3,
            "title": "Groot-klein en omhoog-omlaag"
+          },
+          {
+           "n": 4,
+           "title": "Er ontbreken er twee"
           }
          ]
         }
@@ -2788,6 +2826,44 @@
           {
            "n": 1,
            "title": "Tel elke soort"
+          },
+          {
+           "n": 2,
+           "title": "Sorteren in drie groepen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Verbanden",
+       "key": "part-jk-k-rek-18",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "sorteren-turven-en-de-tijd-groep-2",
+         "unitTitle": "Sorteren, tellen en turven",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Tellen in een tabel en een grafiek"
+          }
+         ]
+        },
+        {
+         "unit": "vormen-meten-en-grafieken-groep-3",
+         "unitTitle": "Vormen, meten en grafieken",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "De plaatjesgrafiek lezen"
           }
          ]
         }
@@ -2795,11 +2871,6 @@
       }
      ],
      "openParts": [
-      {
-       "code": "",
-       "title": "Vermenigvuldigen en delen met hele getallen (tot tenminste 20)",
-       "key": "part-jk-k-rek-6"
-      },
       {
        "code": "",
        "title": "Verhoudingen",
@@ -2819,11 +2890,6 @@
        "code": "",
        "title": "Geld",
        "key": "part-jk-k-rek-14"
-      },
-      {
-       "code": "",
-       "title": "Verbanden",
-       "key": "part-jk-k-rek-18"
       }
      ]
     }

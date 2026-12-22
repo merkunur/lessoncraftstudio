@@ -136,7 +136,7 @@ module.exports = {
       },
     },
     '3:two-attribute-sort': T('“Er zijn twee cirkels die over elkaar liggen. Lees wat erboven staat. Past een plaatje in allebei de cirkels? Dan komt zijn nummer in het midden. Past het nergens bij? Dan komt het nummer buiten de cirkels.”',
-      'Teken twee cirkels op het bord die elkaar overlappen. Schrijf erboven “heeft een bril” en “draagt sportschoenen” en geef samen een paar kinderen een plek. Doe daarna samen nummer 1 op het blad.',
+      'Teken twee cirkels op het bord die elkaar overlappen. Schrijf erboven “heeft iets blauws aan” en “heeft veters” en geef samen een paar kinderen een plek. Doe daarna samen nummer 1 op het blad.',
       'Laat het kind bij elk plaatje twee vragen beantwoorden: “Past het bij de linkercirkel, ja of nee? Is het een groot plaatje, ja of nee?” Twee keer ja is het midden.'),
     '3:two-attribute-sort~logic-cabinet': T('“In elke rij staat steeds hetzelfde plaatje. In elke kolom zijn de plaatjes even groot. Wat hoort er in het lege vakje? Omcirkel het onderaan.”',
       'Lees samen een volle rij: hetzelfde plaatje, maar niet even groot. Lees daarna een volle kolom: even groot, maar andere plaatjes. Vraag bij het lege vakje: “Welk plaatje? En hoe groot?”',

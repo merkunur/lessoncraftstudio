@@ -12092,7 +12092,7 @@
   },
   "G3-026": {
     "title": "Midnight Sun in Kiruna, Short Days in Malmö (Swedish)",
-    "instruction": "Read the table. Colour the bars for Kiruna and Malmö and compare."
+    "instruction": "Read the table. Colour the bars for Kiruna and Malmö."
   },
   "G3-027": {
     "title": "A Better School Bag (Swedish)",
@@ -12341,5 +12341,137 @@
   "K-125": {
     "title": "I Build Words with Movable Letters (French)",
     "instruction": "Say the word. Put the letters in order and write them."
+  },
+  "G3-051": {
+    "title": "French Liaisons: Linking Words When Reading",
+    "instruction": "Say whether the words are linked, and by which sound."
+  },
+  "G3-052": {
+    "title": "French Negation and Exclamation (Grade 3)",
+    "instruction": "Choose the right negation and change the sentences."
+  },
+  "G3-053": {
+    "title": "Who Is It? Chains of Reference in French Stories",
+    "instruction": "Say who each underlined word stands for."
+  },
+  "G3-054": {
+    "title": "French Irregular Verbs: {UNIT}",
+    "instruction": "Complete the table, then write the verbs."
+  },
+  "G3-055": {
+    "title": "Prepared Dictation in French (Grade 3): {UNIT}",
+    "instruction": "Prepare the words, then write four sentences."
+  },
+  "G3-056": {
+    "title": "French Adverbs: lentement, souvent, ici",
+    "instruction": "Make adverbs that end in -ment."
+  },
+  "G3-057": {
+    "title": "Tricky French Plurals and Feminines: {UNIT}",
+    "instruction": "Sort the words by their ending."
+  },
+  "G3-058": {
+    "title": "Copying a Poem, a Letter and a Table (French)",
+    "instruction": "Copy the letter with the same layout."
+  },
+  "G3-059": {
+    "title": "French Accents: Why Is There No Accent in “belle”?",
+    "instruction": "Look at the end of the syllable: accent or no accent?"
+  },
+  "G3-060": {
+    "title": "Rewriting a French Text in Another Tense or Person",
+    "instruction": "Rewrite the text with « nous »."
+  },
+  "G3-061": {
+    "title": "French Subject and Verb Agreement: {UNIT}",
+    "instruction": "Find the subject, then write the verb."
+  },
+  "G3-062": {
+    "title": "French Homophones: {UNIT}",
+    "instruction": "Find the test word and write the right word."
+  },
+  "G3-063": {
+    "title": "Changing the Level of Language in French",
+    "instruction": "Rewrite the informal sentences in everyday French."
+  },
+  "G3-064": {
+    "title": "One Minute, One Theme: French Word Fluency",
+    "instruction": "Write fast, then sort your words into three columns."
+  },
+  "K-141": {
+    "title": "Deposit Back or Not? (Swedish)",
+    "instruction": "What goes into the deposit machine? Circle three things."
+  },
+  "K-142": {
+    "title": "Every Child Has the Right To (Swedish)",
+    "instruction": "What did you do today? Colour the hearts."
+  },
+  "K-143": {
+    "title": "How Many Candles in the Lucia Procession? (Swedish)",
+    "instruction": "Count the candles and the stars. Colour as many rings."
+  },
+  "K-144": {
+    "title": "We Take Down the Christmas Tree (Swedish)",
+    "instruction": "Cross out what is in the box. How many are left on the tree? Colour the rings."
+  },
+  "K-145": {
+    "title": "Look at the Mushroom and Show an Adult (Swedish)",
+    "instruction": "Where does the child do the right thing? Circle one picture in each row."
+  },
+  "K-146": {
+    "title": "Where Do We Stand at the Bonfire? (Swedish)",
+    "instruction": "Who is standing behind the rope? Circle the children."
+  },
+  "K-147": {
+    "title": "The Midsummer Wreath (Swedish)",
+    "instruction": "Continue the pattern. Draw the flowers that are missing."
+  },
+  "K-148": {
+    "title": "The Year of the Reindeer (Swedish)",
+    "instruction": "Where is the reindeer in each season? Draw lines."
+  },
+  "K-149": {
+    "title": "My Hook in the Cloakroom (Swedish)",
+    "instruction": "Find the hook with the same mark. Draw lines."
+  },
+  "K-150": {
+    "title": "At the Bird Table (Swedish)",
+    "instruction": "Count the birds. Circle the table with the most."
+  },
+  "K-151": {
+    "title": "The Peel Turns Into Soil (Swedish)",
+    "instruction": "What happens to the peel? Cut and glue in order."
+  },
+  "K-152": {
+    "title": "The Obstacle Course (Swedish)",
+    "instruction": "Choose four cards. Cut and glue your course."
+  },
+  "K-153": {
+    "title": "Build It Like the Picture (Swedish)",
+    "instruction": "Look at the picture. Build the same."
+  },
+  "K-154": {
+    "title": "Lay a Pattern With Things From Nature (Swedish)",
+    "instruction": "Continue the pattern in the empty boxes."
+  },
+  "K-155": {
+    "title": "The Bear Is Sleeping (Swedish)",
+    "instruction": "What happens next? Cut and glue in order."
+  },
+  "K-156": {
+    "title": "The Flag and My Flags (Swedish)",
+    "instruction": "Colour the flag of Sweden. Draw two flags of your own."
+  },
+  "K-157": {
+    "title": "How Many Are We Today? (Swedish)",
+    "instruction": "Count the children. Colour one figure for each child."
+  },
+  "K-158": {
+    "title": "Birds That Leave and Birds That Stay (Swedish)",
+    "instruction": "Which birds fly away and which stay? Draw lines."
+  },
+  "K-159": {
+    "title": "Always an Adult at the Water (Swedish)",
+    "instruction": "Where is it safe? Circle one picture in each row."
   }
 }

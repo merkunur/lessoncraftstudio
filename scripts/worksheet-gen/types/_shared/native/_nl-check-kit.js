@@ -7,7 +7,7 @@
  *
  *   batch({ 'K-397': { say: true, items: [...] } })
  *   an item: { q: 'Vraag?', s?: text the question is about, fig?: { key, html() }, pics: ['theme/noun=het woord', …] the right one first }
- *            or { …, right, wrong: [...], order?: [...] }
+ *            or { …, right, wrong: [...], order?: [...] }  or { …, opts: [{ html, choice }] the right one first }: drawn options
  *   puzzel(kids, things, clues) solves a logic puzzle: an item whose clues leave more than one answer is refused at load
  */
 'use strict';
@@ -27,19 +27,21 @@ const CSS = `[data-dec] .nc-s{font-family:'Nunito',sans-serif;font-weight:700;fo
 const EAR = `<svg width="17" height="17" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 7.5 a4.5 4.5 0 1 1 9 0 c0 2.6 -2.6 3.4 -2.6 5.6 a2.4 2.4 0 0 1 -4.4 1.3" fill="none" stroke="${KIT.TEAL}" stroke-width="2" stroke-linecap="round"/><path d="M8 7.6 a1.6 1.6 0 1 1 3.1 0.6" fill="none" stroke="${KIT.TEAL}" stroke-width="1.8" stroke-linecap="round"/></svg>`;
 const hash = (s) => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0; return h.toString(16); };
 const cut = (p) => { const i = p.indexOf('='); return i < 0 ? [p, ''] : [p.slice(0, i), p.slice(i + 1)]; };
-const keyOf = (it) => [it.q, it.s || '', it.fig ? it.fig.key : '', it.pics ? it.pics.map((p) => cut(p)[0]).join(',') : it.right].join('|');
+const keyOf = (it) => [it.q, it.s || '', it.fig ? it.fig.key : '', it.pics ? it.pics.map((p) => cut(p)[0]).join(',') : it.opts ? it.opts.map((o) => o.choice).join(',') : it.right].join('|');
 function test(id, it) {
   const at = 'nl-check ' + id + ' ‘' + it.q + '’: ';
   if (!it.q || !/[.?!:]$/.test(it.q)) throw new Error(at + 'a question with its end mark');
   if (it.pics) { if (new Set(it.pics.map((p) => cut(p)[0])).size !== it.pics.length || it.pics.length < 2 || it.pics.some((p) => !cut(p)[1])) throw new Error(at + 'two or more different pictures, each with its word'); }
+  else if (it.opts) { if (it.opts.length < 2 || new Set(it.opts.map((o) => o.choice)).size !== it.opts.length || it.opts.some((o) => !o.html || !o.choice)) throw new Error(at + 'two or more different drawn options'); }
   else if (!it.right || !it.wrong || !it.wrong.length || new Set([it.right, ...it.wrong]).size !== it.wrong.length + 1 || /^\d+$/.test(it.right)) throw new Error(at + 'a right and wrong options, all different');
 }
 function card(rng, it, say) {
   const opts = it.pics
     ? rng.shuffle(it.pics.map((p, i) => ({ html: KIT.picImg(cut(p)[0], 48), choice: cut(p)[1], ok: i === 0 })))
+    : it.opts ? rng.shuffle(it.opts.map((o, i) => ({ html: o.html, choice: o.choice, ok: i === 0 })))
     : it.order ? it.order.map((t) => ({ text: t, ok: t === it.right })) : KIT.mix(rng, { text: it.right }, it.wrong.map((text) => ({ text })));
-  const col = !it.pics && opts.some((o) => o.text.length > 18);
-  return KIT.card(`<div style="display:flex;flex-direction:column;gap:8px">${it.s ? `<div class="nc-s">${KIT.esc(it.s)}</div>` : ''}<div class="nc-q">${say ? EAR : ''}<span>${KIT.esc(it.q)}</span></div>${it.fig ? it.fig.html() : ''}<div class="dec-opts${it.pics ? ' nc-pics' : ''}${col ? ' col' : ''}">${opts.map(KIT.opt).join('')}</div></div>`, `data-nc-item="${hash(keyOf(it))}"`);
+  const col = !it.pics && !it.opts && opts.some((o) => o.text.length > 18);
+  return KIT.card(`<div style="display:flex;flex-direction:column;gap:8px">${it.s ? `<div class="nc-s">${KIT.esc(it.s)}</div>` : ''}<div class="nc-q">${say ? EAR : ''}<span>${KIT.esc(it.q)}</span></div>${it.fig ? it.fig.html() : ''}<div class="dec-opts${it.pics || it.opts ? ' nc-pics' : ''}${col ? ' col' : ''}">${opts.map(KIT.opt).join('')}</div></div>`, `data-nc-item="${hash(keyOf(it))}"`);
 }
 function batch(defs) {
   const out = {};

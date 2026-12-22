@@ -467,24 +467,6 @@
      "level": 1
     },
     {
-     "unit": "frk-denombrer-jusqu-a-10",
-     "lesson": "K:subitize#denombrer-jusqu-a-10",
-     "n": 4,
-     "title": "Coup d'œil rapide : voir sans compter",
-     "type": "K-017",
-     "rank": null,
-     "level": 1
-    },
-    {
-     "unit": "frk-denombrer-jusqu-a-10",
-     "lesson": "K:count-out-n",
-     "n": 6,
-     "title": "Constituer une collection",
-     "type": "K-011",
-     "rank": null,
-     "level": 1
-    },
-    {
      "unit": "frk-formes-planes",
      "lesson": "K:shape-naming",
      "n": 1,
@@ -501,10 +483,40 @@
      "type": "K-641",
      "rank": null,
      "level": 1
+    },
+    {
+     "unit": "frk-longueurs-et-masses",
+     "lesson": "K:compare-size-extremes",
+     "n": 1,
+     "title": "Le plus grand, le plus haut",
+     "type": "K-032",
+     "rank": null,
+     "ruled": "Finding the biggest one is what a child brings from moyenne section; no reading and no writing."
+    },
+    {
+     "unit": "frk-motifs",
+     "lesson": "K:patterns",
+     "n": 1,
+     "title": "Qu'est-ce qui suit ?",
+     "type": "K-046",
+     "rank": null,
+     "ruled": "Going on with a pattern of two pictures is a goal of moyenne section in the French programme."
     }
    ],
    "from": "entry",
-   "firstWeeks": 12
+   "firstWeeks": 12,
+   "ruledOut": [
+    {
+     "unit": "frk-denombrer-jusqu-a-10",
+     "lesson": "K:subitize#denombrer-jusqu-a-10",
+     "reason": "The worksheet has few easy tasks and the unit check prints them already; counting is asked by the first part."
+    },
+    {
+     "unit": "frk-denombrer-jusqu-a-10",
+     "lesson": "K:count-out-n",
+     "reason": "The worksheet has few tasks above 2 and the unit check prints them already; counting is asked by the first part."
+    }
+   ]
   },
   {
    "id": "year-1-math-end",
@@ -1990,12 +2002,6 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:column-regrouping#calcul-pose-3",
-       "n": 3,
-       "title": "Opérations posées : révision",
-       "type": "G3-363"
-      },
-      {
        "lesson": "3:column-regrouping#calcul-pose-2",
        "n": 2,
        "title": "Soustractions posées avec des zéros",
@@ -2272,12 +2278,6 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:column-regrouping#calcul-pose-2",
-       "n": 2,
-       "title": "Soustractions posées avec des zéros",
-       "type": "G3-362"
-      },
-      {
        "lesson": "3:balance-equations",
        "n": 4,
        "title": "Faire l'équilibre",
@@ -2293,18 +2293,12 @@
     },
     {
      "unit": "fr3-calcul-pose",
-     "lesson": "3:column-regrouping#calcul-pose-3",
-     "n": 3,
-     "title": "Opérations posées : révision",
-     "type": "G3-363",
+     "lesson": "3:column-regrouping#calcul-pose-2",
+     "n": 2,
+     "title": "Soustractions posées avec des zéros",
+     "type": "G3-362",
      "rank": 2,
      "alts": [
-      {
-       "lesson": "3:column-regrouping#calcul-pose-2",
-       "n": 2,
-       "title": "Soustractions posées avec des zéros",
-       "type": "G3-362"
-      },
       {
        "lesson": "3:balance-equations",
        "n": 4,
@@ -2667,6 +2661,32 @@
      "unit": "fr1-problemes",
      "lesson": "1:word-problems#problemes-2",
      "reason": "Solving one-step problems is a core skill on arrival in CE1; the unit is taught last in CP and the limit of eight parts had cut it."
+    }
+   ]
+  },
+  "year-k-math-beginning": {
+   "drop": [
+    {
+     "unit": "frk-denombrer-jusqu-a-10",
+     "lesson": "K:subitize#denombrer-jusqu-a-10",
+     "reason": "The worksheet has few easy tasks and the unit check prints them already; counting is asked by the first part."
+    },
+    {
+     "unit": "frk-denombrer-jusqu-a-10",
+     "lesson": "K:count-out-n",
+     "reason": "The worksheet has few tasks above 2 and the unit check prints them already; counting is asked by the first part."
+    }
+   ],
+   "add": [
+    {
+     "unit": "frk-longueurs-et-masses",
+     "lesson": "K:compare-size-extremes",
+     "reason": "Finding the biggest one is what a child brings from moyenne section; no reading and no writing."
+    },
+    {
+     "unit": "frk-motifs",
+     "lesson": "K:patterns",
+     "reason": "Going on with a pattern of two pictures is a goal of moyenne section in the French programme."
     }
    ]
   }

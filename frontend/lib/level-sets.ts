@@ -44,6 +44,15 @@ export function variationCodeOf(slug: string): string | null {
   return m ? m[1] : null;
 }
 
+/**
+ * The worksheet code anywhere in an address, also when a unit follows it (`…-g1052-2-ou`, `…-g1346-10-at` → "g1052",
+ * "g1346"). Only for the question "does this page have a screen version?": the ladders keep reading variationCodeOf.
+ */
+export function wholeAddressCodeOf(slug: string): string | null {
+  const all = slug.match(/-(?:k|g\d)\d{3}(?=-|$)/g);
+  return all ? all[all.length - 1].slice(1) : null;
+}
+
 /** The copy number a slug carries: `…-k323` is copy 1, `…-k323-4` copy 4. */
 export function copyOf(slug: string): number {
   const m = /-(?:k|g\d)\d{3}-(\d+)$/.exec(slug);

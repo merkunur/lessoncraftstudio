@@ -901,7 +901,11 @@
       "sv": "Titta på varje person, läs ordet bredvid och skriv ordet för personen i den streckade rutan.",
       "da": "Se på hver person, læs ordet på kortet, og skriv personordet i det stiplede felt.",
       "no": "Se på hver person, les ordet på kortet og skriv ordet for personen i den stiplede ruten.",
-      "fi": "Katso jokaista ihmistä, lue sana hänen vieressään ja kirjoita katkoviivaruutuun tekijää tarkoittava sana."
+      "fi": "Katso jokaista ihmistä, lue sana hänen vieressään ja kirjoita katkoviivaruutuun tekijää tarkoittava sana.",
+      "fr": "Relie et choisis les noms de métiers."
+    },
+    "2": {
+      "fr": "Écris les métiers au féminin et au masculin."
     },
     "3": {
       "de": "Schau dir jede Person an, lies das Wort daneben und schreibe das Personenwort in das gestrichelte Kästchen. Pass auf: Oft ändert sich dabei das Wort.",
@@ -912,7 +916,8 @@
       "no": "Se på hver person, les ordet på kortet og skriv ordet for personen i den stiplede ruten.",
       "en": "Look at each person, read the word beside them and write the person word in the empty brick.",
       "nl": "Kijk naar elke persoon, lees het woord in het kader ernaast en schrijf in het stippelvak het woord voor wie dat doet.",
-      "fi": "Katso jokaista ihmistä, lue sana hänen vieressään ja kirjoita katkoviivaruutuun tekijää tarkoittava sana."
+      "fi": "Katso jokaista ihmistä, lue sana hänen vieressään ja kirjoita katkoviivaruutuun tekijää tarkoittava sana.",
+      "fr": "Trouve le métier et écris ses deux formes."
     }
   },
   "G1-353": {
@@ -7602,10 +7607,15 @@
   },
   "G3-516": {
     "1": {
-      "en": "A suffix changes a word: -ful means full of, and -less means without."
+      "en": "A suffix changes a word: -ful means full of, and -less means without.",
+      "fr": "Relie le mot à son sens."
+    },
+    "2": {
+      "fr": "Écris le mot qui a ce sens."
     },
     "3": {
-      "en": "Before -able, drop a silent e: lovable. After a consonant, change y to i: happy, happiness."
+      "en": "Before -able, drop a silent e: lovable. After a consonant, change y to i: happy, happiness.",
+      "fr": "Trouve l’intrus et construis des mots."
     }
   },
   "G3-517": {
@@ -7869,10 +7879,15 @@
   },
   "G3-576": {
     "1": {
-      "en": "Literal words mean just what they say. Nonliteral words do not."
+      "en": "Literal words mean just what they say. Nonliteral words do not.",
+      "fr": "Sens propre ou sens figuré ? Choisis."
+    },
+    "2": {
+      "fr": "Trouve ce que veut dire l’expression."
     },
     "3": {
-      "en": "Use the sentence to tell if a phrase is literal or nonliteral."
+      "en": "Use the sentence to tell if a phrase is literal or nonliteral.",
+      "fr": "Explique l’expression et emploie-la."
     }
   },
   "G3-577": {
@@ -8485,11 +8500,16 @@
   "K-692": {
     "1": {
       "en": "Cut out the pictures and glue them in the frog’s home. Then draw the frog.",
-      "de": "Schneide die Bilder aus und klebe sie in das Zuhause vom Frosch. Male dann den Frosch."
+      "de": "Schneide die Bilder aus und klebe sie in das Zuhause vom Frosch. Male dann den Frosch.",
+      "sv": "Klipp ut bilderna. Klistra in dem vid grodans damm."
+    },
+    "2": {
+      "sv": "Vad hör hemma vid dammen? Ringa in tre saker."
     },
     "3": {
       "en": "Draw a home where a frog could live, with food, water, and a hiding place. Draw a line from each word to that part.",
-      "de": "Male ein Zuhause, in dem ein Frosch leben kann, mit Futter, Wasser und einem Versteck. Verbinde jedes Wort mit dem Teil im Bild."
+      "de": "Male ein Zuhause, in dem ein Frosch leben kann, mit Futter, Wasser und einem Versteck. Verbinde jedes Wort mit dem Teil im Bild.",
+      "sv": "Rita en damm åt grodan."
     }
   },
   "K-693": {
@@ -8534,11 +8554,16 @@
   "K-697": {
     "1": {
       "en": "Draw the ramp you built. Circle if it worked or if you will try again. If you will try again, circle the change you will make, or draw another change in the empty box.",
-      "de": "Male die Rampe, die du gebaut hast. Kreise ein, ob es geklappt hat oder ob du es noch einmal versuchst. Versuchst du es noch einmal, kreise ein, was du änderst, oder male es in das leere Feld."
+      "de": "Male die Rampe, die du gebaut hast. Kreise ein, ob es geklappt hat oder ob du es noch einmal versuchst. Versuchst du es noch einmal, kreise ein, was du änderst, oder male es in das leere Feld.",
+      "sv": "Var rullar bilen längst? Prova och ringa in."
+    },
+    "2": {
+      "sv": "Hur långt rullar bilen? Prova och färglägg rutorna."
     },
     "3": {
       "en": "Draw your first try and your second try. Under each one, circle if it worked. Then circle the try that hit the cup (or both).",
-      "de": "Male deinen ersten und deinen zweiten Versuch. Kreise unter jedem ein, ob es geklappt hat. Kreise dann den Versuch ein, der den Becher getroffen hat (oder beide)."
+      "de": "Male deinen ersten und deinen zweiten Versuch. Kreise unter jedem ein, ob es geklappt hat. Kreise dann den Versuch ein, der den Becher getroffen hat (oder beide).",
+      "sv": "Bygg en egen ramp. Rita den."
     }
   },
   "K-698": {
@@ -8592,9 +8617,16 @@
     }
   },
   "K-703": {
+    "1": {
+      "sv": "Vad blir varmt i solen? Ringa in bilden."
+    },
+    "2": {
+      "sv": "Var värmer solen? Ringa in en bild i varje rad."
+    },
     "3": {
       "en": "Color the circle of the warmer one red and the cooler one blue. Color each thermometer up to the line your teacher shows you, and circle the warmer one.",
-      "de": "Male den Kreis beim wärmeren Ding rot und beim kühleren blau an. Male jedes Thermometer bis zu dem Strich aus, den dir ein Erwachsener zeigt, und kreise das wärmere ein."
+      "de": "Male den Kreis beim wärmeren Ding rot und beim kühleren blau an. Male jedes Thermometer bis zu dem Strich aus, den dir ein Erwachsener zeigt, und kreise das wärmere ein.",
+      "sv": "Vem är i skuggan? Ringa in barnen."
     }
   },
   "K-704": {
@@ -8610,11 +8642,16 @@
   "K-705": {
     "1": {
       "en": "Draw something you are good at. Circle a person who helps you. Draw your family in the empty box.",
-      "de": "Male etwas, das du gut kannst. Kreise einen Menschen ein, der dir hilft. Male deine Familie in das leere Feld."
+      "de": "Male etwas, das du gut kannst. Kreise einen Menschen ein, der dir hilft. Male deine Familie in das leere Feld.",
+      "sv": "Vad kan du? Rita."
+    },
+    "2": {
+      "sv": "Vad kan du? Vad övar du på? Rita."
     },
     "3": {
       "en": "Draw something you are good at and something you are learning. Your teacher writes your words after “I can,” and you trace them. Circle every person who helps you, and draw your family in the empty box.",
-      "de": "Male etwas, das du gut kannst, und etwas, das du gerade lernst. Ein Erwachsener schreibt deine Worte nach „Das kann ich gut“, und du fährst sie nach. Kreise jeden ein, der dir hilft, und male deine Familie in das leere Feld."
+      "de": "Male etwas, das du gut kannst, und etwas, das du gerade lernst. Ein Erwachsener schreibt deine Worte nach „Das kann ich gut“, und du fährst sie nach. Kreise jeden ein, der dir hilft, und male deine Familie in das leere Feld.",
+      "sv": "Vad kan du? Vad övar du på? Vad vill du lära dig? Rita."
     }
   },
   "K-706": {
@@ -9271,7 +9308,7 @@
     "1": {
       "en": "Count the swings of your pendulum three times. Write each count. Then draw your pendulum.",
       "de": "Zähle dreimal die Schwingungen deines Pendels. Schreibe jede Zahl auf. Male dann dein Pendel.",
-      "sv": "Bygg en pendel. Räkna svängningarna tre gånger och skriv."
+      "sv": "Bygg en pendel. Räkna svängningarna tre gånger, skriv och kryssa."
     },
     "2": {
       "sv": "Läs tabellen, färglägg staplarna och räkna. Pröva sedan själva."
@@ -9529,15 +9566,15 @@
     "1": {
       "en": "For each card, circle a feeling, color how big it is and circle a calm-down tool.",
       "de": "Kreise bei jeder Karte ein Gefühl ein, male an, wie stark es ist, und kreise ein, wie du dich beruhigen kannst.",
-      "sv": "Skriv känslan i ordning från svag till stark. Kryssa vad som lugnar dig."
+      "sv": "Skriv orden i ordning från svag till stark. Kryssa vad som lugnar dig."
     },
     "2": {
-      "sv": "Skriv känslan i ordning. Säger man vad man känner? Kryssa."
+      "sv": "Skriv orden i ordning. Säger man vad man känner? Kryssa."
     },
     "3": {
       "en": "Write I-messages for two cards. Then help a partner write one.",
       "de": "Schreibe Ich-Botschaften zu zwei Karten. Hilf dann einem Partnerkind, eine zu schreiben.",
-      "sv": "Skriv känslorna i ordning. Läs och skriv vad barnet kan säga och göra."
+      "sv": "Skriv orden i ordning. Läs och skriv vad barnet kan säga och göra."
     }
   },
   "G3-610": {
@@ -12615,15 +12652,18 @@
   "G3-653": {
     "1": {
       "en": "Read the reminder box. Add the suffix -ung to each verb and write the noun with \"die\". Then, in each sentence, make the noun from the word at the start of the line.",
-      "de": "Lies den Merkkasten. Hänge an jedes Verb die Nachsilbe -ung und schreibe das Nomen mit „die“ auf. Bilde dann in jedem Satz das Nomen aus dem Wort am Anfang der Zeile."
+      "de": "Lies den Merkkasten. Hänge an jedes Verb die Nachsilbe -ung und schreibe das Nomen mit „die“ auf. Bilde dann in jedem Satz das Nomen aus dem Wort am Anfang der Zeile.",
+      "fr": "Choisis le nom qui existe."
     },
     "2": {
       "en": "Which suffix fits: -ung or -heit? Circle it and write the noun with \"die\". Then, in each sentence, make the noun from the word at the start of the line.",
-      "de": "Welche Nachsilbe passt: -ung oder -heit? Kreise sie ein und schreibe das Nomen mit „die“ auf. Bilde dann in jedem Satz das Nomen aus dem Wort am Anfang der Zeile."
+      "de": "Welche Nachsilbe passt: -ung oder -heit? Kreise sie ein und schreibe das Nomen mit „die“ auf. Bilde dann in jedem Satz das Nomen aus dem Wort am Anfang der Zeile.",
+      "fr": "Écris le nom avec son déterminant."
     },
     "3": {
       "en": "Which suffix fits: -ung, -heit or -keit? Circle it and write the noun. Complete the sentences. Finally, write why you capitalize these words.",
-      "de": "Welche Nachsilbe passt: -ung, -heit oder -keit? Kreise sie ein und schreibe das Nomen auf. Ergänze die Sätze. Schreibe zum Schluss auf, warum du diese Wörter großschreibst."
+      "de": "Welche Nachsilbe passt: -ung, -heit oder -keit? Kreise sie ein und schreibe das Nomen auf. Ergänze die Sätze. Schreibe zum Schluss auf, warum du diese Wörter großschreibst.",
+      "fr": "Écris le nom qui complète la phrase."
     }
   },
   "G3-654": {
@@ -12657,15 +12697,18 @@
   "G3-656": {
     "1": {
       "en": "Read the speech bubbles. Which word is missing: habe or bin? Circle it and write it in the gap. Then underline the participle in red.",
-      "de": "Lies die Sprechblasen. Welches Wort fehlt: habe oder bin? Kreise es ein und schreibe es in die Lücke. Unterstreiche dann das Partizip rot."
+      "de": "Lies die Sprechblasen. Welches Wort fehlt: habe oder bin? Kreise es ein und schreibe es in die Lücke. Unterstreiche dann das Partizip rot.",
+      "fr": "Choisis l’auxiliaire avoir ou être."
     },
     "2": {
       "en": "In the speech bubbles, underline the form of haben or sein in blue and the participle in red. In the table, circle \"habe\" or \"bin\" and write the participle.",
-      "de": "Unterstreiche in den Sprechblasen die Form von haben oder sein blau und das Partizip rot. Kreise in der Tabelle „habe“ oder „bin“ ein und schreibe das Partizip auf."
+      "de": "Unterstreiche in den Sprechblasen die Form von haben oder sein blau und das Partizip rot. Kreise in der Tabelle „habe“ oder „bin“ ein und schreibe das Partizip auf.",
+      "fr": "Écris l’auxiliaire, puis la phrase au passé composé."
     },
     "3": {
       "en": "In the speech bubbles, underline the form of haben or sein in blue and the participle in red. In the table, circle \"habe\" or \"bin\" and write the participle. Finally, write the sentences in the present perfect.",
-      "de": "Unterstreiche in den Sprechblasen die Form von haben oder sein blau und das Partizip rot. Kreise in der Tabelle „habe“ oder „bin“ ein und schreibe das Partizip auf. Schreibe zum Schluss die Sätze im Perfekt."
+      "de": "Unterstreiche in den Sprechblasen die Form von haben oder sein blau und das Partizip rot. Kreise in der Tabelle „habe“ oder „bin“ ein und schreibe das Partizip auf. Schreibe zum Schluss die Sätze im Perfekt.",
+      "fr": "Écris les verbes du texte au passé composé."
     }
   },
   "G3-657": {
@@ -12699,15 +12742,18 @@
   "G3-659": {
     "1": {
       "en": "Cut out the sentence parts. Put each sentence in a different order. The verb stays in second place. Write the new sentence.",
-      "de": "Schneide die Satzglieder aus. Lege jeden Satz in einer anderen Reihenfolge. Das Verb bleibt an der zweiten Stelle. Schreibe den neuen Satz auf."
+      "de": "Schneide die Satzglieder aus. Lege jeden Satz in einer anderen Reihenfolge. Das Verb bleibt an der zweiten Stelle. Schreibe den neuen Satz auf.",
+      "fr": "Trouve le groupe qui se déplace."
     },
     "2": {
       "en": "Cut out the words and make sentences. Write two different sentences. Frame the sentence parts: words that stay together go in one frame.",
-      "de": "Schneide die Wörter aus und lege daraus Sätze. Schreibe zwei verschiedene Sätze auf. Rahme die Satzglieder ein: Wörter, die zusammenbleiben, gehören in einen Rahmen."
+      "de": "Schneide die Wörter aus und lege daraus Sätze. Schreibe zwei verschiedene Sätze auf. Rahme die Satzglieder ein: Wörter, die zusammenbleiben, gehören in einen Rahmen.",
+      "fr": "Sépare les groupes et change leur ordre."
     },
     "3": {
       "en": "Make sentences from the words and write one. Read the question. Then write the sentence that begins with the answer to the question.",
-      "de": "Lege die Wörter zu Sätzen und schreibe einen Satz auf. Lies die Frage. Schreibe dann den Satz, der mit der Antwort auf die Frage beginnt."
+      "de": "Lege die Wörter zu Sätzen und schreibe einen Satz auf. Lies die Frage. Schreibe dann den Satz, der mit der Antwort auf die Frage beginnt.",
+      "fr": "Construis la phrase de deux façons."
     }
   },
   "G3-660": {
@@ -12758,57 +12804,69 @@
   "G3-663": {
     "1": {
       "en": "In each sentence, color what is said yellow. Trace the speech marks: the colon, the opening and closing quotation marks and the end mark.",
-      "de": "Male in jedem Satz das Gesagte gelb an. Spure die Redezeichen nach: den Doppelpunkt, die Anführungszeichen unten und oben und das Satzzeichen."
+      "de": "Male in jedem Satz das Gesagte gelb an. Spure die Redezeichen nach: den Doppelpunkt, die Anführungszeichen unten und oben und das Satzzeichen.",
+      "fr": "Trouve les paroles et la personne qui parle."
     },
     "2": {
       "en": "In each sentence, color what is said yellow. Put the speech marks into the boxes. You find the end mark in the speech bubble.",
-      "de": "Male in jedem Satz das Gesagte gelb an. Setze die Redezeichen in die Kästchen. Das Satzzeichen findest du in der Sprechblase."
+      "de": "Male in jedem Satz das Gesagte gelb an. Setze die Redezeichen in die Kästchen. Das Satzzeichen findest du in der Sprechblase.",
+      "fr": "Écris les deux-points et les guillemets."
     },
     "3": {
       "en": "Put the speech marks into the boxes. For the last two children, write the whole sentence with the speaker tag and speech marks.",
-      "de": "Setze die Redezeichen in die Kästchen. Schreibe bei den letzten beiden Kindern den ganzen Satz mit Begleitsatz und Redezeichen auf."
+      "de": "Setze die Redezeichen in die Kästchen. Schreibe bei den letzten beiden Kindern den ganzen Satz mit Begleitsatz und Redezeichen auf.",
+      "fr": "Écris un dialogue avec des tirets."
     }
   },
   "G3-664": {
     "1": {
       "en": "Color the speaker tag green and what is said yellow. Move one speaker tag to the end. Which word from the word field \"sagen\" fits? Write it in the gap.",
-      "de": "Male den Begleitsatz grün und das Gesagte gelb an. Stelle einen Begleitsatz nach hinten. Welches Wort aus dem Wortfeld „sagen“ passt? Schreibe es in die Lücke."
+      "de": "Male den Begleitsatz grün und das Gesagte gelb an. Stelle einen Begleitsatz nach hinten. Welches Wort aus dem Wortfeld „sagen“ passt? Schreibe es in die Lücke.",
+      "fr": "Choisis le verbe qui dit comment il parle."
     },
     "2": {
       "en": "Is the speaker tag first (A) or last (B)? Write A or B. Move two speaker tags to the end. Then put in the words from the word field \"sagen\".",
-      "de": "Steht der Begleitsatz vorn (A) oder hinten (B)? Schreibe A oder B. Stelle zwei Begleitsätze nach hinten. Setze dann die Wörter aus dem Wortfeld „sagen“ ein."
+      "de": "Steht der Begleitsatz vorn (A) oder hinten (B)? Schreibe A oder B. Stelle zwei Begleitsätze nach hinten. Setze dann die Wörter aus dem Wortfeld „sagen“ ein.",
+      "fr": "Place « dit-il » et change les verbes."
     },
     "3": {
       "en": "Write A or B. Move two speaker tags to the end and put in the words from the word field \"sagen\". Finally, write a short conversation between two children.",
-      "de": "Schreibe A oder B. Stelle zwei Begleitsätze nach hinten und setze die Wörter aus dem Wortfeld „sagen“ ein. Schreibe zum Schluss ein kurzes Gespräch zwischen zwei Kindern."
+      "de": "Schreibe A oder B. Stelle zwei Begleitsätze nach hinten und setze die Wörter aus dem Wortfeld „sagen“ ein. Schreibe zum Schluss ein kurzes Gespräch zwischen zwei Kindern.",
+      "fr": "Écris le dialogue de deux personnages."
     }
   },
   "G3-665": {
     "1": {
       "en": "Read the dictionary page and answer the search tasks. Number the words in alphabetical order. Look them up in your dictionary and write the page.",
-      "de": "Lies die Wörterbuchseite und beantworte die Suchaufträge. Nummeriere die Wörter nach dem Abc. Suche sie in deinem Wörterbuch und schreibe die Seite auf."
+      "de": "Lies die Wörterbuchseite und beantworte die Suchaufträge. Nummeriere die Wörter nach dem Abc. Suche sie in deinem Wörterbuch und schreibe die Seite auf.",
+      "fr": "Lis l’article et réponds aux questions."
     },
     "2": {
       "en": "Read the dictionary page and answer the search tasks. Number the words in alphabetical order: watch the second letter. Look them up in your dictionary and write the page.",
-      "de": "Lies die Wörterbuchseite und beantworte die Suchaufträge. Nummeriere die Wörter nach dem Abc: Achte auf den zweiten Buchstaben. Suche sie in deinem Wörterbuch und schreibe die Seite auf."
+      "de": "Lies die Wörterbuchseite und beantworte die Suchaufträge. Nummeriere die Wörter nach dem Abc: Achte auf den zweiten Buchstaben. Suche sie in deinem Wörterbuch und schreibe die Seite auf.",
+      "fr": "Trouve le bon sens du mot dans l’article."
     },
     "3": {
       "en": "Answer the search tasks. Number the words in alphabetical order up to the third letter. Circle whether a word belongs on the page. Look the words up in your dictionary.",
-      "de": "Beantworte die Suchaufträge. Nummeriere die Wörter nach dem Abc bis zum dritten Buchstaben. Kreise ein, ob ein Wort auf die Seite gehört. Suche die Wörter in deinem Wörterbuch."
+      "de": "Beantworte die Suchaufträge. Nummeriere die Wörter nach dem Abc bis zum dritten Buchstaben. Kreise ein, ob ein Wort auf die Seite gehört. Suche die Wörter in deinem Wörterbuch.",
+      "fr": "Lis un article, puis écris le tien."
     }
   },
   "G3-666": {
     "1": {
       "en": "Read the text. For each marked noun, write the base form in the singular. Look it up in the dictionary, write the page and make a tick.",
-      "de": "Lies den Text. Schreibe zu jedem markierten Nomen die Grundform in der Einzahl auf. Schlage sie im Wörterbuch nach, schreibe die Seite auf und mache ein Häkchen."
+      "de": "Lies den Text. Schreibe zu jedem markierten Nomen die Grundform in der Einzahl auf. Schlage sie im Wörterbuch nach, schreibe die Seite auf und mache ein Häkchen.",
+      "fr": "Choisis la forme qui est dans le dictionnaire."
     },
     "2": {
       "en": "Read the text. For each marked word, write the base form: the singular for nouns, the infinitive for verbs. Look it up, write the page and make a tick.",
-      "de": "Lies den Text. Schreibe zu jedem markierten Wort die Grundform auf: bei Nomen die Einzahl, bei Verben die Grundform (sie endet auf -en oder -n). Schlage sie nach, schreibe die Seite auf und mache ein Häkchen."
+      "de": "Lies den Text. Schreibe zu jedem markierten Wort die Grundform auf: bei Nomen die Einzahl, bei Verben die Grundform (sie endet auf -en oder -n). Schlage sie nach, schreibe die Seite auf und mache ein Häkchen.",
+      "fr": "Écris la classe du mot et sa forme du dictionnaire."
     },
     "3": {
       "en": "Read the text. For each marked word, write the base form. For adjectives, it is the positive form. Look it up, write the page and make a tick.",
-      "de": "Lies den Text. Schreibe zu jedem markierten Wort die Grundform auf. Bei Adjektiven ist es die Grundstufe. Schlage sie nach, schreibe die Seite auf und mache ein Häkchen."
+      "de": "Lies den Text. Schreibe zu jedem markierten Wort die Grundform auf. Bei Adjektiven ist es die Grundstufe. Schlage sie nach, schreibe die Seite auf und mache ein Häkchen.",
+      "fr": "Trouve la forme de base, puis cherche le mot."
     }
   },
   "G3-667": {
@@ -12828,15 +12886,18 @@
   "G3-668": {
     "1": {
       "en": "Check the text with the checklist. Each line with a pencil holds one mistake. Write the right word above it and the number of the step next to it.",
-      "de": "Prüfe den Text mit der Checkliste. In jeder Zeile mit einem Stift steckt ein Fehler. Schreibe das richtige Wort darüber und die Nummer des Schritts daneben."
+      "de": "Prüfe den Text mit der Checkliste. In jeder Zeile mit einem Stift steckt ein Fehler. Schreibe das richtige Wort darüber und die Nummer des Schritts daneben.",
+      "fr": "Chaque phrase a une erreur : trouve-la."
     },
     "2": {
       "en": "Check the text with the checklist. The text has ten mistakes. Write the right word above each one and the number of the step next to it.",
-      "de": "Prüfe den Text mit der Checkliste. Im Text stecken zehn Fehler. Schreibe das richtige Wort darüber und die Nummer des Schritts daneben."
+      "de": "Prüfe den Text mit der Checkliste. Im Text stecken zehn Fehler. Schreibe das richtige Wort darüber und die Nummer des Schritts daneben.",
+      "fr": "Trouve toutes les erreurs du texte."
     },
     "3": {
       "en": "Check the text with the checklist: it has six mistakes. Then, on the second page, write your own text, check it and list your mistakes in the table.",
-      "de": "Prüfe den Text mit der Checkliste: Im Text stecken sechs Fehler. Schreibe dann auf der zweiten Seite einen eigenen Text, prüfe ihn und trage deine Fehlerwörter in die Tabelle ein."
+      "de": "Prüfe den Text mit der Checkliste: Im Text stecken sechs Fehler. Schreibe dann auf der zweiten Seite einen eigenen Text, prüfe ihn und trage deine Fehlerwörter in die Tabelle ein.",
+      "fr": "Récris le texte sans erreur, puis relis le tien."
     }
   },
   "G3-669": {
@@ -12856,15 +12917,18 @@
   "G3-670": {
     "1": {
       "en": "Read only the title and look at the pictures. Tick your reading goal. For each sentence, tick what you think. Then read the text on page 2 and tick on the right what the text says.",
-      "de": "Lies nur die Überschrift und schau die Bilder an. Kreuze dein Leseziel an. Kreuze bei jedem Satz an, was du glaubst. Lies dann den Text auf Seite 2 und kreuze rechts an, was im Text steht."
+      "de": "Lies nur die Überschrift und schau die Bilder an. Kreuze dein Leseziel an. Kreuze bei jedem Satz an, was du glaubst. Lies dann den Text auf Seite 2 und kreuze rechts an, was im Text steht.",
+      "fr": "Dis ce que tu crois, lis, puis vérifie."
     },
     "2": {
       "en": "Read only the title and look at the pictures. Write your reading goal and fill in columns K and W with keywords. Then read the text on page 2 and fill in column L.",
-      "de": "Lies nur die Überschrift und schau die Bilder an. Schreibe dein Leseziel auf und fülle die Spalten 1 und 2 in Stichwörtern aus. Lies dann den Text auf Seite 2 und fülle die Spalte 3 aus."
+      "de": "Lies nur die Überschrift und schau die Bilder an. Schreibe dein Leseziel auf und fülle die Spalten 1 und 2 in Stichwörtern aus. Lies dann den Text auf Seite 2 und fülle die Spalte 3 aus.",
+      "fr": "Écris ce que tu sais, lis, puis corrige."
     },
     "3": {
       "en": "Write your reading goal and fill in columns K and W. Read the text on page 2 and fill in column L. Then write down your questions the text does not answer and where you can look them up.",
-      "de": "Schreibe dein Leseziel auf und fülle die Spalten 1 und 2 aus. Lies den Text auf Seite 2 und fülle die Spalte 3 aus. Schreibe dann deine Fragen auf, die der Text nicht beantwortet, und wo du nachsehen kannst."
+      "de": "Schreibe dein Leseziel auf und fülle die Spalten 1 und 2 aus. Lies den Text auf Seite 2 und fülle die Spalte 3 aus. Schreibe dann deine Fragen auf, die der Text nicht beantwortet, und wo du nachsehen kannst.",
+      "fr": "Note tes questions, lis et cherche les réponses."
     }
   },
   "G3-671": {
@@ -12885,31 +12949,37 @@
     "1": {
       "en": "Read the text about the squirrel. Which heading fits which paragraph? Write the letter in the box. Fill in the keyword sheet on page 2.",
       "de": "Lies den Text über das Eichhörnchen. Welche Zwischenüberschrift passt zu welchem Absatz? Schreibe den Buchstaben in das Kästchen. Fülle auf Seite 2 den Stichwortzettel aus.",
-      "sv": "Läs ett stycke i taget. Vad handlar hela stycket om? Kryssa i."
+      "sv": "Läs ett stycke i taget. Vad handlar hela stycket om? Kryssa i.",
+      "fr": "Lis et choisis le titre de chaque paragraphe."
     },
     "2": {
       "en": "Read the text about the squirrel. Write your own heading above each paragraph. In each paragraph, underline the words that say what matters most. Fill in the keyword sheet on page 2.",
       "de": "Lies den Text über das Eichhörnchen. Schreibe über jeden Absatz eine eigene Zwischenüberschrift. Unterstreiche in jedem Absatz die Wörter, die das Wichtigste sagen. Fülle auf Seite 2 den Stichwortzettel aus.",
-      "sv": "Läs texten. Välj en rubrik till varje stycke och skriv en detalj ur det."
+      "sv": "Läs texten. Välj en rubrik till varje stycke och skriv en detalj ur det.",
+      "fr": "Écris un titre et l’idée importante."
     },
     "3": {
       "en": "Write your own heading above each paragraph and, in each paragraph, underline the words that say what matters most. Fill in the keyword sheet on page 2 and sum up the text in three sentences.",
       "de": "Schreibe über jeden Absatz eine eigene Zwischenüberschrift und unterstreiche in jedem Absatz die Wörter, die das Wichtigste sagen. Fülle auf Seite 2 den Stichwortzettel aus und fasse den Text in drei Sätzen zusammen.",
-      "sv": "Läs texten. Skriv huvudtanken i varje stycke och till sist i hela texten."
+      "sv": "Läs texten. Skriv huvudtanken i varje stycke och till sist i hela texten.",
+      "fr": "Résume le texte en trois phrases."
     }
   },
   "G3-673": {
     "1": {
       "en": "Read the three texts. Does the text inform, instruct or set rules? Tick the matching symbol. Then underline the features.",
-      "de": "Lies die drei Texte. Informiert der Text, leitet er an oder regelt er etwas? Kreuze das passende Zeichen an. Unterstreiche dann die Merkmale."
+      "de": "Lies die drei Texte. Informiert der Text, leitet er an oder regelt er etwas? Kreuze das passende Zeichen an. Unterstreiche dann die Merkmale.",
+      "fr": "Lis les trois textes et dis à quoi ils servent."
     },
     "2": {
       "en": "Read the six texts. Does the text inform, instruct or set rules? Tick the matching symbol. In the instructions, underline the numbers and the command words; in the rules, underline every form of must and may, and allowed.",
-      "de": "Lies die sechs Texte. Informiert der Text, leitet er an oder regelt er etwas? Kreuze das passende Zeichen an. Unterstreiche in den Anleitungen die Nummern und die Befehlswörter und in den Regeln alle Formen von müssen und dürfen und „erlaubt“."
+      "de": "Lies die sechs Texte. Informiert der Text, leitet er an oder regelt er etwas? Kreuze das passende Zeichen an. Unterstreiche in den Anleitungen die Nummern und die Befehlswörter und in den Regeln alle Formen von müssen und dürfen und „erlaubt“.",
+      "fr": "Lis les textes et trouve l’indice qui montre leur but."
     },
     "3": {
       "en": "Read the six texts and tick the matching symbol. Underline the features. On page 2, write a short rules text with two or three rules for your class.",
-      "de": "Lies die sechs Texte und kreuze das passende Zeichen an. Unterstreiche die Merkmale. Schreibe auf Seite 2 einen kurzen Regeltext mit zwei oder drei Regeln für eure Klasse."
+      "de": "Lies die sechs Texte und kreuze das passende Zeichen an. Unterstreiche die Merkmale. Schreibe auf Seite 2 einen kurzen Regeltext mit zwei oder drei Regeln für eure Klasse.",
+      "fr": "Explique le but des textes, puis écris-en un."
     }
   },
   "G3-674": {
@@ -12988,15 +13058,18 @@
   "G3-679": {
     "1": {
       "en": "Read the story on page 2. How does Lotta feel while she sits beside the stage? Circle all the feeling words that fit. Write down how you can tell from the text.",
-      "de": "Lies die Geschichte auf Seite 2. Wie fühlt sich Lotta, als sie neben der Bühne sitzt? Kreise alle passenden Gefühlswörter ein. Schreibe auf, woran du das im Text merkst."
+      "de": "Lies die Geschichte auf Seite 2. Wie fühlt sich Lotta, als sie neben der Bühne sitzt? Kreise alle passenden Gefühlswörter ein. Schreibe auf, woran du das im Text merkst.",
+      "fr": "Lis et trouve ce que ressent le personnage."
     },
     "2": {
       "en": "Read the story on page 2. Write down what Lotta thinks and how she feels while she sits beside the stage. Write down how you can tell from the text.",
-      "de": "Lies die Geschichte auf Seite 2. Schreibe auf, was Lotta denkt und wie sie sich fühlt, als sie neben der Bühne sitzt. Schreibe auf, woran du das im Text merkst."
+      "de": "Lies die Geschichte auf Seite 2. Schreibe auf, was Lotta denkt und wie sie sich fühlt, als sie neben der Bühne sitzt. Schreibe auf, woran du das im Text merkst.",
+      "fr": "Lis, nomme l’émotion et cite un indice."
     },
     "3": {
       "en": "Read the story on page 2. Write down what Lotta thinks and feels and how you can tell. Then write Lotta a letter on page 3.",
-      "de": "Lies die Geschichte auf Seite 2. Schreibe auf, was Lotta denkt und fühlt und woran du das merkst. Schreibe Lotta dann auf Seite 3 einen Brief."
+      "de": "Lies die Geschichte auf Seite 2. Schreibe auf, was Lotta denkt und fühlt und woran du das merkst. Schreibe Lotta dann auf Seite 3 einen Brief.",
+      "fr": "Lis, puis écris à la place du personnage."
     }
   },
   "G3-680": {
@@ -13016,85 +13089,103 @@
   "G3-681": {
     "1": {
       "en": "Choose a topic. The information cards on page 2 help you. Write keywords on your four cards and practice your talk three times.",
-      "de": "Wähle ein Thema. Die Infokarten auf Seite 2 helfen dir. Schreibe Stichwörter auf deine vier Karten und übe dein Referat dreimal."
+      "de": "Wähle ein Thema. Die Infokarten auf Seite 2 helfen dir. Schreibe Stichwörter auf deine vier Karten und übe dein Referat dreimal.",
+      "fr": "Range les informations dans le plan."
     },
     "2": {
       "en": "Choose your own topic and write down three questions about it. Collect information, write keywords on your four cards and practice your talk three times.",
-      "de": "Wähle ein eigenes Thema und schreibe drei Fragen dazu auf. Sammle Informationen, schreibe Stichwörter auf deine vier Karten und übe dein Referat dreimal."
+      "de": "Wähle ein eigenes Thema und schreibe drei Fragen dazu auf. Sammle Informationen, schreibe Stichwörter auf deine vier Karten und übe dein Referat dreimal.",
+      "fr": "Prépare tes questions et tes mots-clés."
     },
     "3": {
       "en": "Choose your own topic with three questions and write your keyword cards. Plan what you will show and a question for the audience. Practice three times.",
-      "de": "Wähle ein eigenes Thema mit drei Fragen und schreibe deine Stichwortkarten. Plane, was du zeigst, und eine Frage an die Zuhörer. Übe dreimal."
+      "de": "Wähle ein eigenes Thema mit drei Fragen und schreibe deine Stichwortkarten. Plane, was du zeigst, und eine Frage an die Zuhörer. Übe dreimal.",
+      "fr": "Prépare ton exposé et ton support."
     }
   },
   "G3-682": {
     "1": {
       "en": "Listen carefully to the talk. Circle a face for each sentence. Draw what you liked best.",
-      "de": "Hör dem Vortrag gut zu. Kreise bei jedem Satz ein Gesicht ein. Male, was dir am besten gefallen hat."
+      "de": "Hör dem Vortrag gut zu. Kreise bei jedem Satz ein Gesicht ein. Male, was dir am besten gefallen hat.",
+      "fr": "Observe un exposé et trouve ce qui aide."
     },
     "2": {
       "en": "Listen carefully to the talk. Circle a face for each sentence. Write down what was especially good and give a tip for next time.",
-      "de": "Hör dem Vortrag gut zu. Kreise bei jedem Satz ein Gesicht ein. Schreibe auf, was besonders gut war, und gib einen Tipp für das nächste Mal."
+      "de": "Hör dem Vortrag gut zu. Kreise bei jedem Satz ein Gesicht ein. Schreibe auf, was besonders gut war, und gib einen Tipp für das nächste Mal.",
+      "fr": "Observe un camarade et donne un conseil."
     },
     "3": {
       "en": "Circle a face for each sentence. Write a compliment and a tip. Write down at which point in the talk your tip helps, and why.",
-      "de": "Kreise bei jedem Satz ein Gesicht ein. Schreibe ein Lob und einen Tipp. Schreibe auf, an welcher Stelle im Vortrag dein Tipp hilft, und warum."
+      "de": "Kreise bei jedem Satz ein Gesicht ein. Schreibe ein Lob und einen Tipp. Schreibe auf, an welcher Stelle im Vortrag dein Tipp hilft, und warum.",
+      "fr": "Prépare le début et la fin de ton exposé."
     }
   },
   "G3-683": {
     "1": {
       "en": "For each question, tick: open question or yes-no question. In the interview, ask the five questions and write the answers as keywords.",
-      "de": "Kreuze bei jeder Frage an: offene Frage oder Ja-Nein-Frage. Stelle beim Interview die fünf Fragen und schreibe die Antworten in Stichwörtern auf."
+      "de": "Kreuze bei jeder Frage an: offene Frage oder Ja-Nein-Frage. Stelle beim Interview die fünf Fragen und schreibe die Antworten in Stichwörtern auf.",
+      "fr": "Question ouverte ou fermée ? Choisis."
     },
     "2": {
       "en": "For each question, tick: open question or yes-no question. Write eight questions of your own in the polite Sie form. Note the answers as keywords.",
-      "de": "Kreuze bei jeder Frage an: offene Frage oder Ja-Nein-Frage. Schreibe acht eigene Fragen in der Sie-Form. Notiere die Antworten in Stichwörtern."
+      "de": "Kreuze bei jeder Frage an: offene Frage oder Ja-Nein-Frage. Schreibe acht eigene Fragen in der Sie-Form. Notiere die Antworten in Stichwörtern.",
+      "fr": "Prépare tes questions avec « vous »."
     },
     "3": {
       "en": "For each question, tick: open question or yes-no question. Write eight questions of your own in the polite Sie form. Conduct the interview and write a report for the class newspaper on page 2.",
-      "de": "Kreuze bei jeder Frage an: offene Frage oder Ja-Nein-Frage. Schreibe acht eigene Fragen in der Sie-Form. Führe das Interview und schreibe auf Seite 2 einen Bericht für die Klassenzeitung."
+      "de": "Kreuze bei jeder Frage an: offene Frage oder Ja-Nein-Frage. Schreibe acht eigene Fragen in der Sie-Form. Führe das Interview und schreibe auf Seite 2 einen Bericht für die Klassenzeitung.",
+      "fr": "Mène l’interview et raconte."
     }
   },
   "G3-684": {
     "1": {
       "en": "Read the three texts on page 2. In the table, tick what each text has. Then tick what kind of text it is.",
-      "de": "Lies die drei Texte auf Seite 2. Kreuze in der Tabelle an, was jeder Text hat. Kreuze dann an, welche Textart es ist."
+      "de": "Lies die drei Texte auf Seite 2. Kreuze in der Tabelle an, was jeder Text hat. Kreuze dann an, welche Textart es ist.",
+      "fr": "Lis les textes et coche ce que tu observes."
     },
     "2": {
       "en": "Read the three texts on page 2. In the table, tick what each text has. Tick what kind of text it is and give one feature as the reason.",
-      "de": "Lies die drei Texte auf Seite 2. Kreuze in der Tabelle an, was jeder Text hat. Kreuze an, welche Textart es ist, und begründe mit einem Merkmal."
+      "de": "Lies die drei Texte auf Seite 2. Kreuze in der Tabelle an, was jeder Text hat. Kreuze an, welche Textart es ist, und begründe mit einem Merkmal.",
+      "fr": "Reconnais chaque texte et donne une preuve."
     },
     "3": {
       "en": "Tick the features, name each kind of text and give a reason. Then rewrite two sentences from the story as lines for a play.",
-      "de": "Kreuze die Merkmale an, benenne jede Textart und begründe. Schreibe dann zwei Sätze aus der Geschichte als Zeilen für ein Theaterstück."
+      "de": "Kreuze die Merkmale an, benenne jede Textart und begründe. Schreibe dann zwei Sätze aus der Geschichte als Zeilen für ein Theaterstück.",
+      "fr": "Change le récit en scène de théâtre."
     }
   },
   "G3-685": {
     "1": {
       "en": "Read both poems. Color the words that rhyme in the same color. Write down which word rhymes. In the alternating-rhyme poem, underline a line with the word wie (like).",
-      "de": "Lies die beiden Gedichte. Male die Wörter, die sich reimen, in der gleichen Farbe an. Schreibe auf, welches Wort sich reimt. Unterstreiche im Kreuzreim-Gedicht einen Satz mit „wie“."
+      "de": "Lies die beiden Gedichte. Male die Wörter, die sich reimen, in der gleichen Farbe an. Schreibe auf, welches Wort sich reimt. Unterstreiche im Kreuzreim-Gedicht einen Satz mit „wie“.",
+      "fr": "Lis le poème et trouve les rimes."
     },
     "2": {
       "en": "Read both poems. Write the rhyme letter after each line and tick the rhyme pattern. Underline a simile and a repetition. Write three similes of your own.",
-      "de": "Lies die beiden Gedichte. Schreibe hinter jeden Vers den Reimbuchstaben und kreuze die Reimform an. Unterstreiche einen Vergleich und eine Wiederholung. Schreibe drei eigene Vergleiche."
+      "de": "Lies die beiden Gedichte. Schreibe hinter jeden Vers den Reimbuchstaben und kreuze die Reimform an. Unterstreiche einen Vergleich und eine Wiederholung. Schreibe drei eigene Vergleiche.",
+      "fr": "Trouve les rimes, une répétition et une comparaison."
     },
     "3": {
       "en": "Find the rhyme letters and the rhyme pattern. Underline a simile and a repetition and write three similes of your own. On page 2, continue the stanza in an alternating rhyme.",
-      "de": "Bestimme die Reimbuchstaben und die Reimform. Unterstreiche einen Vergleich und eine Wiederholung und schreibe drei eigene Vergleiche. Schreibe auf Seite 2 die Strophe im Kreuzreim weiter."
+      "de": "Bestimme die Reimbuchstaben und die Reimform. Unterstreiche einen Vergleich und eine Wiederholung und schreibe drei eigene Vergleiche. Schreibe auf Seite 2 die Strophe im Kreuzreim weiter.",
+      "fr": "Explique les images, puis écris les tiennes."
     }
   },
   "G3-686": {
     "1": {
       "en": "The pauses are already marked. Underline the words you want to stress and draw arrows where your voice goes up. Practice three times.",
-      "de": "Die Pausen sind schon eingezeichnet. Unterstreiche die Wörter, die du betonen willst, und setze Pfeile, wo deine Stimme sich hebt. Übe dreimal."
+      "de": "Die Pausen sind schon eingezeichnet. Unterstreiche die Wörter, die du betonen willst, und setze Pfeile, wo deine Stimme sich hebt. Übe dreimal.",
+      "fr": "Regarde les signes, puis lis à voix haute."
     },
     "2": {
       "en": "Mark all the reading signs in the text: pauses, stress, arrows, louder and softer. Practice three times with a partner.",
-      "de": "Setze im Text alle Vorlesezeichen: Pausen, Betonungen, Pfeile, lauter und leiser. Übe dreimal mit einem Partnerkind."
+      "de": "Setze im Text alle Vorlesezeichen: Pausen, Betonungen, Pfeile, lauter und leiser. Übe dreimal mit einem Partnerkind.",
+      "fr": "Place les pauses et les flèches, puis lis."
     },
     "3": {
       "en": "Mark all the reading signs and write down below how the two characters named in the box sound. Practice three times with a partner.",
-      "de": "Setze alle Vorlesezeichen und schreibe unten auf, wie die zwei Figuren aus dem Kasten klingen. Übe dreimal mit einem Partnerkind."
+      "de": "Setze alle Vorlesezeichen und schreibe unten auf, wie die zwei Figuren aus dem Kasten klingen. Übe dreimal mit einem Partnerkind.",
+      "fr": "Prépare la voix de chaque personnage, puis lis."
     }
   },
   "G3-687": {
@@ -13129,17 +13220,20 @@
     "1": {
       "en": "Read the script. Count how often each role speaks. You play the hunter: mark your lines. Tick the things you need.",
       "de": "Lies das Theaterheft. Zähle, wie oft jede Rolle spricht. Du spielst den Jäger: Markiere deine Sätze. Kreuze an, welche Dinge ihr braucht.",
-      "sv": "Läs pjäsen i en grupp på sex. Kryssa sedan i rätt svar."
+      "sv": "Läs pjäsen i en grupp på sex. Kryssa sedan i rätt svar.",
+      "fr": "Lis la scène et repère qui parle."
     },
     "2": {
       "en": "Read the script. Count how often each role speaks. Choose a big role and mark your lines and the words you will stress. Tick the things you need.",
       "de": "Lies das Theaterheft. Zähle, wie oft jede Rolle spricht. Wähle eine große Rolle und markiere deine Sätze und die Wörter, die du betonst. Kreuze an, welche Dinge ihr braucht.",
-      "sv": "Läs pjäsen i en grupp på sex. Svara på frågorna och välj din roll."
+      "sv": "Läs pjäsen i en grupp på sex. Svara på frågorna och välj din roll.",
+      "fr": "Prépare ton rôle : le ton et les gestes."
     },
     "3": {
       "en": "Count how often each role speaks, choose a big role and mark it. Tick the things you need. On page 4, write your own final scene.",
       "de": "Zähle, wie oft jede Rolle spricht, wähle eine große Rolle und markiere sie. Kreuze an, welche Dinge ihr braucht. Schreibe auf Seite 4 eine eigene Schlussszene.",
-      "sv": "Läs pjäsen i en grupp på sex. Skriv sedan hur den fortsätter."
+      "sv": "Läs pjäsen i en grupp på sex. Skriv sedan hur den fortsätter.",
+      "fr": "Écris la fin de la scène, puis joue-la."
     }
   },
   "G3-690": {
@@ -13187,29 +13281,35 @@
   "G3-693": {
     "1": {
       "en": "Read the question and the contribution ladder. For each contribution, tick whether the child stays on topic. Choose a sentence starter from the ladder and write your contribution. The observer fills in page 2.",
-      "de": "Lies die Frage und die Beitragsleiter. Kreuze bei jedem Beitrag an, ob das Kind beim Thema bleibt. Wähle einen Satzanfang von der Leiter und schreibe deinen Beitrag. Das Beobachterkind füllt Seite 2 aus."
+      "de": "Lies die Frage und die Beitragsleiter. Kreuze bei jedem Beitrag an, ob das Kind beim Thema bleibt. Wähle einen Satzanfang von der Leiter und schreibe deinen Beitrag. Das Beobachterkind füllt Seite 2 aus.",
+      "fr": "Dans le sujet ou hors sujet ? Choisis."
     },
     "2": {
       "en": "Read the question and the contribution ladder. For each contribution, tick whether the child stays on topic. Before the discussion, note your opinion and your reason. During the discussion, write down which contribution you link to. The observer fills in page 2.",
-      "de": "Lies die Frage und die Beitragsleiter. Kreuze bei jedem Beitrag an, ob das Kind beim Thema bleibt. Notiere vor der Diskussion deine Meinung und deinen Grund. Schreibe in der Diskussion auf, an welchen Beitrag du anknüpfst. Das Beobachterkind füllt Seite 2 aus."
+      "de": "Lies die Frage und die Beitragsleiter. Kreuze bei jedem Beitrag an, ob das Kind beim Thema bleibt. Notiere vor der Diskussion deine Meinung und deinen Grund. Schreibe in der Diskussion auf, an welchen Beitrag du anknüpfst. Das Beobachterkind füllt Seite 2 aus.",
+      "fr": "Relie ta réponse à ce qui a été dit."
     },
     "3": {
       "en": "Before the discussion, note your opinion, your reason, what a child might say against it and how you would reply. During the discussion, write down which contribution you link to. The observer fills in page 2 and sums up the result in two sentences.",
-      "de": "Notiere vor der Diskussion deine Meinung, deinen Grund, was ein Kind dagegen sagen könnte und was du darauf antwortest. Schreibe in der Diskussion auf, an welchen Beitrag du anknüpfst. Das Beobachterkind füllt Seite 2 aus und fasst das Ergebnis in zwei Sätzen zusammen."
+      "de": "Notiere vor der Diskussion deine Meinung, deinen Grund, was ein Kind dagegen sagen könnte und was du darauf antwortest. Schreibe in der Diskussion auf, an welchen Beitrag du anknüpfst. Das Beobachterkind füllt Seite 2 aus und fasst das Ergebnis in zwei Sätzen zusammen.",
+      "fr": "Prépare ton débat, puis observe-le."
     }
   },
   "G3-694": {
     "1": {
       "en": "Vote first. For each sentence in the reason box, tick for, against or no reason. Build your argument burger with two reasons from the box. Vote again at the end.",
-      "de": "Stimme vorher ab. Kreuze bei jedem Satz im Gründekasten an: dafür, dagegen oder kein Grund. Baue deinen Argumente-Burger mit zwei Gründen aus dem Kasten. Stimme nachher noch einmal ab."
+      "de": "Stimme vorher ab. Kreuze bei jedem Satz im Gründekasten an: dafür, dagegen oder kein Grund. Baue deinen Argumente-Burger mit zwei Gründen aus dem Kasten. Stimme nachher noch einmal ab.",
+      "fr": "Pour, contre ou hors sujet ? Choisis."
     },
     "2": {
       "en": "Vote first. Build your argument burger: your opinion, two reasons of your own with an example, and a conclusion. Vote again at the end.",
-      "de": "Stimme vorher ab. Baue deinen Argumente-Burger: deine Meinung, zwei eigene Gründe mit einem Beispiel und einen Schluss. Stimme nachher noch einmal ab."
+      "de": "Stimme vorher ab. Baue deinen Argumente-Burger: deine Meinung, zwei eigene Gründe mit einem Beispiel und einen Schluss. Stimme nachher noch einmal ab.",
+      "fr": "Donne ton avis avec deux arguments."
     },
     "3": {
       "en": "Vote first. Build your argument burger with two reasons of your own. Also name a counter-reason and answer it. Vote again at the end.",
-      "de": "Stimme vorher ab. Baue deinen Argumente-Burger mit zwei eigenen Gründen. Nenne auch einen Gegengrund und antworte darauf. Stimme nachher noch einmal ab."
+      "de": "Stimme vorher ab. Baue deinen Argumente-Burger mit zwei eigenen Gründen. Nenne auch einen Gegengrund und antworte darauf. Stimme nachher noch einmal ab.",
+      "fr": "Réponds à quelqu’un qui n’est pas d’accord."
     }
   },
   "G3-695": {
@@ -13257,15 +13357,18 @@
   "G3-698": {
     "1": {
       "en": "Each child first writes their ideas about the key word in their corner. Then agree in your group and tick on page 2 what you will use for your story.",
-      "de": "Jedes Kind schreibt zuerst seine Ideen zum Reizwort in seine Ecke. Dann einigt ihr euch in der Gruppe und kreuzt auf Seite 2 an, was ihr für eure Geschichte nehmt."
+      "de": "Jedes Kind schreibt zuerst seine Ideen zum Reizwort in seine Ecke. Dann einigt ihr euch in der Gruppe und kreuzt auf Seite 2 an, was ihr für eure Geschichte nehmt.",
+      "fr": "Range les idées dans le plan."
     },
     "2": {
       "en": "Each child first writes their ideas about the key word in their corner. Then agree in your group and fill in your plan on page 2 in keywords.",
-      "de": "Jedes Kind schreibt zuerst seine Ideen zum Reizwort in seine Ecke. Dann einigt ihr euch in der Gruppe und tragt euren Plan auf Seite 2 in Stichwörtern ein."
+      "de": "Jedes Kind schreibt zuerst seine Ideen zum Reizwort in seine Ecke. Dann einigt ihr euch in der Gruppe und tragt euren Plan auf Seite 2 in Stichwörtern ein.",
+      "fr": "Complète le plan d’une histoire."
     },
     "3": {
       "en": "Each child first writes their ideas about the key word in their corner. Then fill in your plan on page 2, think of two endings and explain which one you choose.",
-      "de": "Jedes Kind schreibt zuerst seine Ideen zum Reizwort in seine Ecke. Dann tragt ihr euren Plan auf Seite 2 ein, denkt euch zwei Schlüsse aus und begründet, welchen ihr wählt."
+      "de": "Jedes Kind schreibt zuerst seine Ideen zum Reizwort in seine Ecke. Dann tragt ihr euren Plan auf Seite 2 ein, denkt euch zwei Schlüsse aus und begründet, welchen ihr wählt.",
+      "fr": "Fais le plan de ton histoire."
     }
   },
   "G3-699": {
@@ -13285,71 +13388,86 @@
   "G3-700": {
     "1": {
       "en": "Read the draft. Check it with the first four questions of the checklist and tick yes or not yet. Write a tip. On page 2, check your own story with the same four questions.",
-      "de": "Lies den Entwurf. Prüfe ihn mit den ersten vier Fragen der Checkliste und kreuze ja oder noch nicht an. Schreibe einen Tipp. Prüfe auf Seite 2 deine eigene Erzählung mit denselben vier Fragen."
+      "de": "Lies den Entwurf. Prüfe ihn mit den ersten vier Fragen der Checkliste und kreuze ja oder noch nicht an. Schreibe einen Tipp. Prüfe auf Seite 2 deine eigene Erzählung mit denselben vier Fragen.",
+      "fr": "Relis le texte avec quatre questions."
     },
     "2": {
       "en": "Read the draft. Check it with the whole checklist and tick yes or not yet. Write a tip. On page 2, check your own story.",
-      "de": "Lies den Entwurf. Prüfe ihn mit der ganzen Checkliste und kreuze ja oder noch nicht an. Schreibe einen Tipp. Prüfe auf Seite 2 deine eigene Erzählung."
+      "de": "Lies den Entwurf. Prüfe ihn mit der ganzen Checkliste und kreuze ja oder noch nicht an. Schreibe einen Tipp. Prüfe auf Seite 2 deine eigene Erzählung.",
+      "fr": "Relis le texte avec toute la grille."
     },
     "3": {
       "en": "Check the draft with the whole checklist and write a tip. On page 2, check your own story and write your goal for the next draft.",
-      "de": "Prüfe den Entwurf mit der ganzen Checkliste und schreibe einen Tipp. Prüfe auf Seite 2 deine eigene Erzählung und schreibe dein Ziel für die nächste Fassung auf."
+      "de": "Prüfe den Entwurf mit der ganzen Checkliste und schreibe einen Tipp. Prüfe auf Seite 2 deine eigene Erzählung und schreibe dein Ziel für die nächste Fassung auf.",
+      "fr": "Relis ton texte et choisis ton but."
     }
   },
   "G3-701": {
     "1": {
       "en": "Read how a writing conference works. Tick which feedback helps. In the conference, each child ticks a smiley and writes a tip. The author decides.",
-      "de": "Lies, wie eine Schreibkonferenz abläuft. Kreuze an, welche Rückmeldung hilft. In der Konferenz kreuzt jedes Kind einen Smiley an und schreibt einen Tipp. Das Autorenkind entscheidet."
+      "de": "Lies, wie eine Schreibkonferenz abläuft. Kreuze an, welche Rückmeldung hilft. In der Konferenz kreuzt jedes Kind einen Smiley an und schreibt einen Tipp. Das Autorenkind entscheidet.",
+      "fr": "Choisis les remarques qui aident."
     },
     "2": {
       "en": "Tick which feedback helps. In the conference, each child writes a tip about the content and the structure. The author decides what to take on.",
-      "de": "Kreuze an, welche Rückmeldung hilft. In der Konferenz schreibt jedes Kind einen Tipp zum Inhalt und zum Aufbau. Das Autorenkind entscheidet, was es übernimmt."
+      "de": "Kreuze an, welche Rückmeldung hilft. In der Konferenz schreibt jedes Kind einen Tipp zum Inhalt und zum Aufbau. Das Autorenkind entscheidet, was es übernimmt.",
+      "fr": "Écris un compliment, une question, un conseil."
     },
     "3": {
       "en": "In the conference, each child writes tips about the content, the structure and the word choice. The author decides, revises the text in a different pen color and writes down what to change.",
-      "de": "In der Konferenz schreibt jedes Kind Tipps zum Inhalt, zum Aufbau und zur Wortwahl. Das Autorenkind entscheidet, überarbeitet seinen Text mit einer anderen Stiftfarbe und schreibt auf, was es ändert."
+      "de": "In der Konferenz schreibt jedes Kind Tipps zum Inhalt, zum Aufbau und zur Wortwahl. Das Autorenkind entscheidet, überarbeitet seinen Text mit einer anderen Stiftfarbe und schreibt auf, was es ändert.",
+      "fr": "Aide ton camarade, puis améliore ton texte."
     }
   },
   "G3-702": {
     "1": {
       "en": "The paragraphs are mixed up. Write 1, 2 or 3 in the boxes. Then write a fair copy of the story on page 2.",
-      "de": "Die Absätze sind durcheinander. Schreibe 1, 2 oder 3 in die Kästchen. Schreibe die Geschichte dann auf Seite 2 ins Reine."
+      "de": "Die Absätze sind durcheinander. Schreibe 1, 2 oder 3 in die Kästchen. Schreibe die Geschichte dann auf Seite 2 ins Reine.",
+      "fr": "Range les paragraphes, puis copie le début."
     },
     "2": {
       "en": "Read the text without paragraphs. Write down which sentence begins the middle part and which the ending. Then write a fair copy with paragraphs on page 2.",
-      "de": "Lies den Text ohne Absätze. Schreibe auf, mit welchem Satz der Hauptteil und der Schluss beginnen. Schreibe die Geschichte dann auf Seite 2 mit Absätzen ins Reine."
+      "de": "Lies den Text ohne Absätze. Schreibe auf, mit welchem Satz der Hauptteil und der Schluss beginnen. Schreibe die Geschichte dann auf Seite 2 mit Absätzen ins Reine.",
+      "fr": "Trouve où commence chaque paragraphe."
     },
     "3": {
       "en": "Make up a title. Write a fair copy of your own revised story on page 2 with a margin, a title and paragraphs. Tick the rules you managed.",
-      "de": "Denke dir eine Überschrift aus. Schreibe deine eigene überarbeitete Erzählung auf Seite 2 ins Reine: mit Rand, Überschrift und Absätzen. Kreuze die Regeln an, die du geschafft hast."
+      "de": "Denke dir eine Überschrift aus. Schreibe deine eigene überarbeitete Erzählung auf Seite 2 ins Reine: mit Rand, Überschrift und Absätzen. Kreuze die Regeln an, die du geschafft hast.",
+      "fr": "Mets ton texte au propre et vérifie."
     }
   },
   "G3-703": {
     "1": {
       "en": "Look at the pictures and read the note. Tick the right answers. Then fill the words from the box into the report.",
-      "de": "Schau die Bilder an und lies die Notiz. Kreuze die richtigen Antworten an. Setze dann die Wörter aus dem Kasten in den Bericht ein."
+      "de": "Schau die Bilder an und lies die Notiz. Kreuze die richtigen Antworten an. Setze dann die Wörter aus dem Kasten in den Bericht ein.",
+      "fr": "Complète le compte rendu de la sortie."
     },
     "2": {
       "en": "Look at the pictures and read the note. Write keywords for the question words and the consequences. Circle the words that do not belong in a report. Write your report on page 2.",
-      "de": "Schau die Bilder an und lies die Notiz. Schreibe Stichwörter zu den W-Fragen und zu den Folgen. Kreise die Wörter ein, die nicht in einen Bericht gehören. Schreibe deinen Bericht auf Seite 2."
+      "de": "Schau die Bilder an und lies die Notiz. Schreibe Stichwörter zu den W-Fragen und zu den Folgen. Kreise die Wörter ein, die nicht in einen Bericht gehören. Schreibe deinen Bericht auf Seite 2.",
+      "fr": "Réponds aux questions, puis écris."
     },
     "3": {
       "en": "Look at the pictures and read the note. Write keywords for the question words and the consequences. On page 2, write a report for the school newspaper.",
-      "de": "Schau die Bilder an und lies die Notiz. Schreibe Stichwörter zu den W-Fragen und zu den Folgen. Schreibe auf Seite 2 einen Bericht für die Schülerzeitung."
+      "de": "Schau die Bilder an und lies die Notiz. Schreibe Stichwörter zu den W-Fragen und zu den Folgen. Schreibe auf Seite 2 einen Bericht für die Schülerzeitung.",
+      "fr": "Écris le compte rendu d’une sortie."
     }
   },
   "G3-704": {
     "1": {
       "en": "Read what happened on the trip. For each reader, tick what they want to know. Write two sentences for each reader.",
-      "de": "Lies, was beim Ausflug passiert ist. Kreuze bei jedem Leser an, was er wissen will. Schreibe für jeden Leser zwei Sätze."
+      "de": "Lies, was beim Ausflug passiert ist. Kreuze bei jedem Leser an, was er wissen will. Schreibe für jeden Leser zwei Sätze.",
+      "fr": "Choisis la phrase qui convient au lecteur."
     },
     "2": {
       "en": "Read what happened on the trip. For each reader, tick what they want to know. On page 2, write a text for each reader.",
-      "de": "Lies, was beim Ausflug passiert ist. Kreuze bei jedem Leser an, was er wissen will. Schreibe auf Seite 2 einen Text für jeden Leser."
+      "de": "Lies, was beim Ausflug passiert ist. Kreuze bei jedem Leser an, was er wissen will. Schreibe auf Seite 2 einen Text für jeden Leser.",
+      "fr": "Écris la même nouvelle à deux personnes."
     },
     "3": {
       "en": "For each reader, tick what they want to know. On page 2, write a text for each reader and explain why your texts are different.",
-      "de": "Kreuze bei jedem Leser an, was er wissen will. Schreibe auf Seite 2 einen Text für jeden Leser und erkläre, warum deine Texte verschieden sind."
+      "de": "Kreuze bei jedem Leser an, was er wissen will. Schreibe auf Seite 2 einen Text für jeden Leser und erkläre, warum deine Texte verschieden sind.",
+      "fr": "Écris pour deux lecteurs et explique."
     }
   },
   "G3-705": {
@@ -13369,15 +13487,18 @@
   "G3-706": {
     "1": {
       "en": "Write the letter of the matching picture for each number. Then copy the instructions, taking the sentences in the right order.",
-      "de": "Schreibe zu jeder Zahl den Buchstaben des passenden Bildes. Schreibe die Anleitung dann ab: Nimm die Sätze in der richtigen Reihenfolge."
+      "de": "Schreibe zu jeder Zahl den Buchstaben des passenden Bildes. Schreibe die Anleitung dann ab: Nimm die Sätze in der richtigen Reihenfolge.",
+      "fr": "Range les étapes, puis choisis les verbes."
     },
     "2": {
       "en": "Write the letter of the matching picture for each number. Then write the instructions, starting each step with the word in front of it.",
-      "de": "Schreibe zu jeder Zahl den Buchstaben des passenden Bildes. Schreibe dann die Anleitung: Beginne jeden Schritt mit dem Wort, das davorsteht."
+      "de": "Schreibe zu jeder Zahl den Buchstaben des passenden Bildes. Schreibe dann die Anleitung: Beginne jeden Schritt mit dem Wort, das davorsteht.",
+      "fr": "Écris les étapes à l’infinitif."
     },
     "3": {
       "en": "Put the pictures in the right order and write the instructions. On page 2, describe a game you know well.",
-      "de": "Bringe die Bilder in die richtige Reihenfolge und schreibe die Anleitung. Beschreibe auf Seite 2 ein Spiel, das du gut kennst."
+      "de": "Bringe die Bilder in die richtige Reihenfolge und schreibe die Anleitung. Beschreibe auf Seite 2 ein Spiel, das du gut kennst.",
+      "fr": "Écris la fiche de ton objet."
     }
   },
   "G3-707": {
@@ -14498,7 +14619,7 @@
     "2": {
       "en": "Check the child in the blind spot and where you wait. Then match each situation to what might happen next.",
       "de": "Kreuze das Kind im toten Winkel an und wo du wartest. Verbinde dann jede Situation mit dem, was gleich passieren könnte.",
-      "sv": "Är du i döda vinkeln? Kryssa. Vad gör du?"
+      "sv": "Ser föraren dig? Kryssa. Vad gör du?"
     },
     "3": {
       "en": "Check the child in the blind spot. Check whether each sentence is true, and write how you get to school safely.",
@@ -15142,15 +15263,18 @@
   "G2-724": {
     "1": {
       "en": "Look at the words and their two pictures. Read the sentence and tick the picture that fits.",
-      "sv": "Titta på orden och deras två bilder. Läs meningen och kryssa i den bild som passar."
+      "sv": "Titta på orden och deras två bilder. Läs meningen och kryssa i den bild som passar.",
+      "fr": "Lis la phrase et choisis le sens du mot."
     },
     "2": {
       "en": "Read the sentence. What does the word mean here? Tick the picture that fits.",
-      "sv": "Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar."
+      "sv": "Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.",
+      "fr": "Écris le numéro du bon sens."
     },
     "3": {
       "en": "Read the sentence and tick the picture that fits. Last, choose a word and write two sentences where it means two different things.",
-      "sv": "Läs meningen och kryssa i den bild som passar. Välj till sist ett ord och skriv två meningar där det betyder två olika saker."
+      "sv": "Läs meningen och kryssa i den bild som passar. Välj till sist ett ord och skriv två meningar där det betyder två olika saker.",
+      "fr": "Trouve le mot qui va dans les deux phrases."
     }
   },
   "G3-737": {
@@ -15170,15 +15294,18 @@
   "G3-738": {
     "1": {
       "en": "Read the text. Tick the right answer to each question in the question's colour. Underline the clue in the text in the same colour.",
-      "sv": "Läs texten. Kryssa i rätt svar på varje fråga med frågans färg. Stryk under ledtråden i texten med samma färg."
+      "sv": "Läs texten. Kryssa i rätt svar på varje fråga med frågans färg. Stryk under ledtråden i texten med samma färg.",
+      "fr": "Lis et trouve la ligne qui donne la réponse."
     },
     "2": {
       "en": "Read the text. Write the answer to each question in the question's colour. Underline the clue in the text in the same colour.",
-      "sv": "Läs texten. Skriv svaret på varje fråga med frågans färg. Stryk under ledtråden i texten med samma färg."
+      "sv": "Läs texten. Skriv svaret på varje fråga med frågans färg. Stryk under ledtråden i texten med samma färg.",
+      "fr": "Lis entre les lignes et donne tes indices."
     },
     "3": {
       "en": "Read the text and write the answers in the question's colour. Underline the clues. Last, write a question of your own whose answer is between the lines.",
-      "sv": "Läs texten och skriv svaren med frågans färg. Stryk under ledtrådarna. Skriv till sist en egen fråga där svaret står mellan raderna."
+      "sv": "Läs texten och skriv svaren med frågans färg. Stryk under ledtrådarna. Skriv till sist en egen fråga där svaret står mellan raderna.",
+      "fr": "Réponds et prouve avec les mots du texte."
     }
   },
   "G3-739": {
@@ -15240,15 +15367,18 @@
   "G3-743": {
     "1": {
       "en": "Read the text. Colour the nouns blue and the verbs red. Use the tests. Write three words of each kind in the table.",
-      "sv": "Läs texten. Färglägg substantiven blå och verben röda. Använd testen. Skriv tre ord av varje sort i tabellen."
+      "sv": "Läs texten. Färglägg substantiven blå och verben röda. Använd testen. Skriv tre ord av varje sort i tabellen.",
+      "fr": "Cherche les noms, les déterminants et les verbes."
     },
     "2": {
       "en": "Read the text. Colour nouns blue, verbs red, adjectives green and pronouns yellow. Write three words of each kind in the table.",
-      "sv": "Läs texten. Färglägg substantiv blå, verb röda, adjektiv gröna och pronomen gula. Skriv tre ord av varje sort i tabellen."
+      "sv": "Läs texten. Färglägg substantiv blå, verb röda, adjektiv gröna och pronomen gula. Skriv tre ord av varje sort i tabellen.",
+      "fr": "Cherche cinq classes de mots dans le texte."
     },
     "3": {
       "en": "Colour all four word classes and fill in the table. Last, swap three adjectives for words that say more.",
-      "sv": "Färglägg alla fyra ordklasserna och fyll i tabellen. Byt till sist tre adjektiv mot ord som säger mer."
+      "sv": "Färglägg alla fyra ordklasserna och fyll i tabellen. Byt till sist tre adjektiv mot ord som säger mer.",
+      "fr": "Cherche les sept classes de mots dans le texte."
     }
   },
   "G3-744": {
@@ -15268,15 +15398,18 @@
   "G3-745": {
     "1": {
       "en": "Look at the place. What do you see, hear, feel and smell there? Choose words from the boxes or write your own. Then describe the place in three sentences.",
-      "sv": "Titta på platsen. Vad ser, hör, känner och luktar du där? Välj ord ur rutorna eller skriv egna. Beskriv sedan platsen med tre meningar."
+      "sv": "Titta på platsen. Vad ser, hör, känner och luktar du där? Välj ord ur rutorna eller skriv egna. Beskriv sedan platsen med tre meningar.",
+      "fr": "Range les détails et choisis les bons mots."
     },
     "2": {
       "en": "Look at the place. Write what you see, hear, feel and smell there. Then describe the place in three sentences.",
-      "sv": "Titta på platsen. Skriv vad du ser, hör, känner och luktar där. Beskriv sedan platsen med tre meningar."
+      "sv": "Titta på platsen. Skriv vad du ser, hör, känner och luktar där. Beskriv sedan platsen med tre meningar.",
+      "fr": "Décris le lieu avec tes sens."
     },
     "3": {
       "en": "Write what you see, hear, feel and smell at the place and describe it. Last, describe the same place in another season.",
-      "sv": "Skriv vad du ser, hör, känner och luktar på platsen och beskriv den. Beskriv till sist samma plats en annan årstid."
+      "sv": "Skriv vad du ser, hör, känner och luktar på platsen och beskriv den. Beskriv till sist samma plats en annan årstid.",
+      "fr": "Décris le même lieu à deux moments."
     }
   },
   "G3-746": {
@@ -15366,15 +15499,18 @@
   "G3-752": {
     "1": {
       "en": "Read the tale of Cinderella and the tale of Rodopis from Egypt. Cut out the sentences and glue them in the right place in the diagram.",
-      "sv": "Läs sagan om Askungen och sagan om Rodopis från Egypten. Klipp ut meningarna och klistra dem på rätt plats i diagrammet."
+      "sv": "Läs sagan om Askungen och sagan om Rodopis från Egypten. Klipp ut meningarna och klistra dem på rätt plats i diagrammet.",
+      "fr": "Lis les deux contes et range les phrases."
     },
     "2": {
       "en": "Read both tales. Write in your own words in the diagram what is only in one tale and what is in both.",
-      "sv": "Läs båda sagorna. Skriv med egna ord i diagrammet vad som bara finns i den ena sagan och vad som finns i båda."
+      "sv": "Läs båda sagorna. Skriv med egna ord i diagrammet vad som bara finns i den ena sagan och vad som finns i båda.",
+      "fr": "Trouve ce qui est pareil et ce qui change."
     },
     "3": {
       "en": "Read both tales and fill in the diagram in your own words. Last, write which tale you like best and why.",
-      "sv": "Läs båda sagorna och fyll i diagrammet med egna ord. Skriv till sist vilken saga du tycker bäst om och varför."
+      "sv": "Läs båda sagorna och fyll i diagrammet med egna ord. Skriv till sist vilken saga du tycker bäst om och varför.",
+      "fr": "Compare les contes et donne ton avis."
     }
   },
   "G3-753": {
@@ -15422,15 +15558,18 @@
   "G3-756": {
     "1": {
       "en": "Write your name from top to bottom, one letter in each box. Write a line that begins with each letter.",
-      "sv": "Skriv ditt namn uppifrån och ner, en bokstav i varje ruta. Skriv en rad som börjar med varje bokstav."
+      "sv": "Skriv ditt namn uppifrån och ner, en bokstav i varje ruta. Skriv en rad som börjar med varje bokstav.",
+      "fr": "Lis le poème et change des mots."
     },
     "2": {
       "en": "Write a five-line poem about winter. Follow the template and use the words in the box.",
-      "sv": "Skriv en femradig dikt om vintern. Följ mallen och ta hjälp av orden i rutan."
+      "sv": "Skriv en femradig dikt om vintern. Följ mallen och ta hjälp av orden i rutan.",
+      "fr": "Écris deux strophes à partir du modèle."
     },
     "3": {
       "en": "Write a four-line poem of your own where lines 1 and 2 rhyme and lines 3 and 4 rhyme. Use the rhyme words.",
-      "sv": "Skriv en egen dikt på fyra rader där rad 1 och 2 rimmar och rad 3 och 4 rimmar. Ta hjälp av rimorden."
+      "sv": "Skriv en egen dikt på fyra rader där rad 1 och 2 rimmar och rad 3 och 4 rimmar. Ta hjälp av rimorden.",
+      "fr": "Écris ton poème avec un vers qui revient."
     }
   },
   "G3-757": {
@@ -15562,15 +15701,18 @@
   "G3-766": {
     "1": {
       "en": "Choose an animal. Write a heading, an opening and three paragraphs under the subheadings. Draw a picture with a caption.",
-      "sv": "Välj ett djur. Skriv rubrik, inledning och tre stycken under mellanrubrikerna. Rita en bild med bildtext."
+      "sv": "Välj ett djur. Skriv rubrik, inledning och tre stycken under mellanrubrikerna. Rita en bild med bildtext.",
+      "fr": "Écris des phrases avec les notes."
     },
     "2": {
       "en": "Choose an animal. Write a heading, an opening, your own subheadings and three paragraphs. Draw a picture with a caption.",
-      "sv": "Välj ett djur. Skriv rubrik, inledning, egna mellanrubriker och tre stycken. Rita en bild med bildtext."
+      "sv": "Välj ett djur. Skriv rubrik, inledning, egna mellanrubriker och tre stycken. Rita en bild med bildtext.",
+      "fr": "Écris trois parties avec des intertitres."
     },
     "3": {
       "en": "Write the fact text with your own subheadings and a picture with a caption. Write where you found the facts on the Källa line.",
-      "sv": "Skriv faktatexten med egna mellanrubriker och en bild med bildtext. Skriv var du hittade fakta på raden Källa."
+      "sv": "Skriv faktatexten med egna mellanrubriker och en bild med bildtext. Skriv var du hittade fakta på raden Källa.",
+      "fr": "Écris ta page avec tes recherches et tes sources."
     }
   },
   "G3-767": {
@@ -15632,15 +15774,18 @@
   "G3-771": {
     "1": {
       "en": "Ring the word that fits the picture. Ring the right word in the sentences. Write a sentence of your own.",
-      "sv": "Ringa in ordet som passar bilden. Ringa in rätt ord i meningarna. Skriv en egen mening."
+      "sv": "Ringa in ordet som passar bilden. Ringa in rätt ord i meningarna. Skriv en egen mening.",
+      "fr": "Lis la phrase et choisis le bon mot."
     },
     "2": {
       "en": "Ring the right word in the ten sentences. Write a sentence of your own.",
-      "sv": "Ringa in rätt ord i de tio meningarna. Skriv en egen mening."
+      "sv": "Ringa in rätt ord i de tio meningarna. Skriv en egen mening.",
+      "fr": "Écris le mot qui convient."
     },
     "3": {
       "en": "One word in each sentence is wrong. Cross it out and write the right word. Write a sentence of your own.",
-      "sv": "Ett ord i varje mening är fel. Stryk över det och skriv rätt ord. Skriv en egen mening."
+      "sv": "Ett ord i varje mening är fel. Stryk över det och skriv rätt ord. Skriv en egen mening.",
+      "fr": "Corrige les phrases et invente une devinette."
     }
   },
   "G3-772": {
@@ -15761,15 +15906,18 @@
   "G3-780": {
     "1": {
       "en": "Write about a book you have read with the sentence starters. Draw the cover and colour the stars.",
-      "sv": "Skriv om en bok du har läst med meningsstarterna. Rita framsidan och färglägg stjärnorna."
+      "sv": "Skriv om en bok du har läst med meningsstarterna. Rita framsidan och färglägg stjärnorna.",
+      "fr": "Lis une critique et reconnais ses parties."
     },
     "2": {
       "en": "Write about a book you have read under the headings. Draw the cover and colour the stars.",
-      "sv": "Skriv om en bok du har läst under rubrikerna. Rita framsidan och färglägg stjärnorna."
+      "sv": "Skriv om en bok du har läst under rubrikerna. Rita framsidan och färglägg stjärnorna.",
+      "fr": "Écris ta critique avec les débuts de phrases."
     },
     "3": {
       "en": "Write the review and compare it with another book. Write what is the same and what is different.",
-      "sv": "Skriv recensionen och jämför med en annan bok. Skriv vad som är lika och vad som är olika."
+      "sv": "Skriv recensionen och jämför med en annan bok. Skriv vad som är lika och vad som är olika.",
+      "fr": "Écris ta critique et compare deux livres."
     }
   },
   "G3-781": {
@@ -17458,13 +17606,16 @@
   },
   "G3-826": {
     "1": {
-      "en": "One word in each sentence does not make sense. Reread. Circle the word that should be there."
+      "en": "One word in each sentence does not make sense. Reread. Circle the word that should be there.",
+      "fr": "Trouve le mot qui n’a pas de sens et entoure le bon."
     },
     "2": {
-      "en": "Find the word that does not make sense and cross it out. Circle the word that should be there."
+      "en": "Find the word that does not make sense and cross it out. Circle the word that should be there.",
+      "fr": "Barre le mot faux et écris le bon."
     },
     "3": {
-      "en": "Find the three words in the story that do not make sense. Write each one and the word that should be there."
+      "en": "Find the three words in the story that do not make sense. Write each one and the word that should be there.",
+      "fr": "Trouve les erreurs du texte et corrige-les."
     }
   },
   "G3-827": {
@@ -17655,15 +17806,18 @@
   "K-770": {
     "1": {
       "en": "What could each shape be? Draw on it to make it into something. Tell your teacher what it is.",
-      "de": "Was könnte jede Form sein? Male etwas daraus. Erzähl einem Erwachsenen, was es ist."
+      "de": "Was könnte jede Form sein? Male etwas daraus. Erzähl einem Erwachsenen, was es ist.",
+      "sv": "Vad kan cirkeln bli? Rita."
     },
     "2": {
       "en": "Turn each of the four shapes into a picture of your own. Tell your teacher what each one is.",
-      "de": "Mach aus jeder der vier Formen ein eigenes Bild. Erzähl einem Erwachsenen, was jedes Bild ist."
+      "de": "Mach aus jeder der vier Formen ein eigenes Bild. Erzähl einem Erwachsenen, was jedes Bild ist.",
+      "sv": "Vad kan cirklarna bli? Rita."
     },
     "3": {
       "en": "Turn each shape into a picture. The first two shapes are the same: make them into two different things!",
-      "de": "Mach aus jeder Form ein Bild. Die ersten zwei Formen sind gleich: Mach zwei verschiedene Dinge daraus!"
+      "de": "Mach aus jeder Form ein Bild. Die ersten zwei Formen sind gleich: Mach zwei verschiedene Dinge daraus!",
+      "sv": "Vad kan alla cirklarna bli? Rita."
     }
   },
   "K-771": {
@@ -19745,7 +19899,7 @@
     "3": {
       "en": "Sort, predict, then write about a change you saw.",
       "de": "Kreise ein, kreuze an und schreibe über eine Veränderung, die du gesehen hast.",
-      "sv": "Skriv rätt ord. Kryssa. Förklara dropparna på kastrullens lock."
+      "sv": "Skriv rätt ord. Kryssa. Förklara varför badrumsspegeln blir immig."
     }
   },
   "G3-920": {
@@ -19876,15 +20030,18 @@
   "K-823": {
     "1": {
       "en": "Count two kinds of pictures and make a picture graph.",
-      "de": "Zähle zwei Sorten Bilder und mach ein Bilddiagramm."
+      "de": "Zähle zwei Sorten Bilder und mach ein Bilddiagramm.",
+      "sv": "Räkna i högen. Färglägg en ruta för varje sak."
     },
     "2": {
       "en": "Count three kinds of pictures, make a graph and find the most and fewest.",
-      "de": "Zähle drei Sorten Bilder, mach ein Diagramm und finde, wovon es am meisten und am wenigsten gibt."
+      "de": "Zähle drei Sorten Bilder, mach ein Diagramm und finde, wovon es am meisten und am wenigsten gibt.",
+      "sv": "Räkna varje sort. Färglägg en ruta för varje sak."
     },
     "3": {
       "en": "Make a picture graph of three kinds and tell how many more.",
-      "de": "Mach ein Bilddiagramm mit drei Sorten und sag, wie viele es mehr sind."
+      "de": "Mach ein Bilddiagramm mit drei Sorten und sag, wie viele es mehr sind.",
+      "sv": "Rita det ni hittade. Färglägg en ruta för varje sak."
     }
   },
   "K-824": {
@@ -20227,24 +20384,30 @@
   },
   "G2-872": {
     "1": {
-      "en": "Read the box. Read each word and circle the silent letter."
+      "en": "Read the box. Read each word and circle the silent letter.",
+      "fr": "Trouve la lettre que l’on n’entend pas."
     },
     "2": {
-      "en": "Circle the silent letters. Then write three words from the pictures."
+      "en": "Circle the silent letters. Then write three words from the pictures.",
+      "fr": "Écris la lettre muette avec un mot de la famille."
     },
     "3": {
-      "en": "Circle the silent letters. Then write four words from the clues."
+      "en": "Circle the silent letters. Then write four words from the clues.",
+      "fr": "Complète le texte avec les lettres muettes."
     }
   },
   "G2-873": {
     "1": {
-      "en": "Read the box. Circle where each word splits into syllables."
+      "en": "Read the box. Circle where each word splits into syllables.",
+      "fr": "Découpe les mots longs, puis choisis le bon."
     },
     "2": {
-      "en": "Circle where the words split. Then write three words from the pictures."
+      "en": "Circle where the words split. Then write three words from the pictures.",
+      "fr": "Assemble les syllabes et écris le mot."
     },
     "3": {
-      "en": "Circle where the words split. Then write four words from the clues."
+      "en": "Circle where the words split. Then write four words from the clues.",
+      "fr": "Complète les mots longs et lis de plus en plus vite."
     }
   },
   "G2-874": {
@@ -21007,29 +21170,35 @@
   "K-870": {
     "1": {
       "en": "Listen to the story. Circle the words that help you keep trying. Draw a hard thing you kept trying to do.",
-      "de": "Hör die Geschichte. Kreise die Sätze ein, die beim Weitermachen helfen. Male etwas Schweres, das du immer wieder probiert hast."
+      "de": "Hör die Geschichte. Kreise die Sätze ein, die beim Weitermachen helfen. Male etwas Schweres, das du immer wieder probiert hast.",
+      "sv": "Vad hände först? Klipp och klistra i ordning."
     },
     "2": {
       "en": "Listen to the story. Put the pictures in order. Circle the words that help you keep trying.",
-      "de": "Hör die Geschichte. Bring die Bilder in die richtige Reihenfolge. Kreise die Sätze ein, die beim Weitermachen helfen."
+      "de": "Hör die Geschichte. Bring die Bilder in die richtige Reihenfolge. Kreise die Sätze ein, die beim Weitermachen helfen.",
+      "sv": "Vad hände sedan? Klipp och klistra i ordning."
     },
     "3": {
       "en": "Put the story in order. Then draw how you kept trying another way.",
-      "de": "Bring die Geschichte in die richtige Reihenfolge. Male dann, wie du es auf eine andere Art probiert hast."
+      "de": "Bring die Geschichte in die richtige Reihenfolge. Male dann, wie du es auf eine andere Art probiert hast.",
+      "sv": "Rita när det inte gick. Rita hur du provar igen."
     }
   },
   "K-871": {
     "1": {
       "en": "Draw a line from each thing to its bin. Circle the safe way to carry scissors.",
-      "de": "Verbinde jedes Ding mit seiner Kiste. Kreise ein, wie man eine Schere richtig trägt."
+      "de": "Verbinde jedes Ding mit seiner Kiste. Kreise ein, wie man eine Schere richtig trägt.",
+      "sv": "Var bor saken? Dra ett streck."
     },
     "2": {
       "en": "Draw a line from six things to their bins. Circle the safe way to carry scissors.",
-      "de": "Verbinde sechs Dinge mit ihren Kisten. Kreise ein, wie man eine Schere richtig trägt."
+      "de": "Verbinde sechs Dinge mit ihren Kisten. Kreise ein, wie man eine Schere richtig trägt.",
+      "sv": "Var bor sakerna? Dra streck."
     },
     "3": {
       "en": "Draw the lines. Circle the thing in the wrong bin and the safe way to carry scissors.",
-      "de": "Verbinde die Dinge mit ihren Kisten. Kreise das Ding in der falschen Kiste ein und wie man eine Schere richtig trägt."
+      "de": "Verbinde die Dinge mit ihren Kisten. Kreise das Ding in der falschen Kiste ein und wie man eine Schere richtig trägt.",
+      "sv": "Vad ligger på fel hylla? Ringa in det."
     }
   },
   "K-872": {
@@ -21049,15 +21218,18 @@
   "K-873": {
     "1": {
       "en": "Two friends want one toy. Circle the fair way each time.",
-      "de": "Zwei Kinder wollen ein Spielzeug. Kreise jedes Mal ein, was fair ist."
+      "de": "Zwei Kinder wollen ein Spielzeug. Kreise jedes Mal ein, was fair ist.",
+      "sv": "Var är det bra för båda? Ringa in bilden."
     },
     "2": {
       "en": "Two friends want one toy. Circle every fair way.",
-      "de": "Zwei Kinder wollen ein Spielzeug. Kreise alles ein, was fair ist."
+      "de": "Zwei Kinder wollen ein Spielzeug. Kreise alles ein, was fair ist.",
+      "sv": "Var är det bra för båda? Ringa in en bild i varje rad."
     },
     "3": {
       "en": "Circle every fair way to share. Then draw your own fair way.",
-      "de": "Kreise alles ein, was beim Teilen fair ist. Male dann deine eigene faire Lösung."
+      "de": "Kreise alles ein, was beim Teilen fair ist. Male dann deine eigene faire Lösung.",
+      "sv": "Hur kan det bli bra för båda? Rita."
     }
   },
   "K-874": {
@@ -21202,29 +21374,35 @@
   "K-885": {
     "1": {
       "en": "Look at two things. Circle the one that holds more.",
-      "de": "Schau zwei Dinge an. Kreise das ein, wo mehr hineinpasst."
+      "de": "Schau zwei Dinge an. Kreise das ein, wo mehr hineinpasst.",
+      "sv": "Vilken rymmer mest? Ringa in den."
     },
     "2": {
       "en": "Circle the one that holds more in each of four pairs.",
-      "de": "Kreise bei jedem der vier Paare das ein, wo mehr hineinpasst."
+      "de": "Kreise bei jedem der vier Paare das ein, wo mehr hineinpasst.",
+      "sv": "Vilken rymmer mest i varje rad? Ringa in den."
     },
     "3": {
       "en": "Circle the one that holds more. Then put three in order, 1 to 3.",
-      "de": "Kreise das ein, wo mehr hineinpasst. Ordne dann drei Dinge: 1, 2, 3."
+      "de": "Kreise das ein, wo mehr hineinpasst. Ordne dann drei Dinge: 1, 2, 3.",
+      "sv": "Hur många muggar ryms? Häll och färglägg ringarna."
     }
   },
   "K-886": {
     "1": {
       "en": "Listen. When does Leo do it? Circle morning, afternoon or night.",
-      "de": "Hör zu. Wann macht Leo das? Kreise Morgen, Nachmittag oder Nacht ein."
+      "de": "Hör zu. Wann macht Leo das? Kreise Morgen, Nachmittag oder Nacht ein.",
+      "sv": "Titta på dagen. Färglägg ringen när vi har gjort det."
     },
     "2": {
       "en": "Circle the time of day for five things Leo does.",
-      "de": "Kreise für fünf Dinge, die Leo macht, die Tageszeit ein."
+      "de": "Kreise für fünf Dinge, die Leo macht, die Tageszeit ein.",
+      "sv": "Titta på dagen. Vad kommer sedan? Ringa in bilden."
     },
     "3": {
       "en": "Circle the time of day, then what comes before or after lunch. Color your birthday month.",
-      "de": "Kreise die Tageszeit ein und dann, was vor oder nach dem Mittagessen kommt. Male deinen Geburtstagsmonat an."
+      "de": "Kreise die Tageszeit ein und dann, was vor oder nach dem Mittagessen kommt. Male deinen Geburtstagsmonat an.",
+      "sv": "Klipp ut bilderna. Klistra in din dag i ordning."
     }
   },
   "K-887": {
@@ -22240,15 +22418,18 @@
   "K-966": {
     "1": {
       "en": "Count the dots. For each question, check the choice with the most dots.",
-      "de": "Zähle die Punkte. Kreuze bei jeder Frage an, was die meisten Punkte hat."
+      "de": "Zähle die Punkte. Kreuze bei jeder Frage an, was die meisten Punkte hat.",
+      "sv": "Vad vill du? Ringa in det eller rita något eget."
     },
     "2": {
       "en": "Count the dots of three choices. For each question, check the choice with the most dots.",
-      "de": "Zähle die Punkte bei drei Wahlen. Kreuze bei jeder Frage an, was die meisten Punkte hat."
+      "de": "Zähle die Punkte bei drei Wahlen. Kreuze bei jeder Frage an, was die meisten Punkte hat.",
+      "sv": "Vad vill du? Färglägg en ring under bilden."
     },
     "3": {
       "en": "Count the dots and check the choice with the most dots. Then draw what your group decided and a rule for it.",
-      "de": "Zähle die Punkte und kreuze an, was die meisten Punkte hat. Male dann, was eure Gruppe beschlossen hat, und eine Regel dazu."
+      "de": "Zähle die Punkte und kreuze an, was die meisten Punkte hat. Male dann, was eure Gruppe beschlossen hat, und eine Regel dazu.",
+      "sv": "Vad bestämde vi? Rita hur det blev."
     }
   },
   "K-967": {
@@ -22339,15 +22520,18 @@
   "K-972": {
     "1": {
       "en": "Write 1 to 3 in the boxes. Check what the seed needs.",
-      "de": "Schreibe die Zahlen 1 bis 3 in die Kästchen. Kreuze an, was der Samen braucht."
+      "de": "Schreibe die Zahlen 1 bis 3 in die Kästchen. Kreuze an, was der Samen braucht.",
+      "sv": "Har vi vattnat? Färglägg en droppe."
     },
     "2": {
       "en": "Write 1 to 4 in the boxes. Check each day you watered.",
-      "de": "Schreibe die Zahlen 1 bis 4 in die Kästchen. Kreuze jeden Tag an, an dem du gegossen hast."
+      "de": "Schreibe die Zahlen 1 bis 4 in die Kästchen. Kreuze jeden Tag an, an dem du gegossen hast.",
+      "sv": "Från frö till rädisa. Klipp och klistra i ordning."
     },
     "3": {
       "en": "Write 1 to 4 in the boxes. Check each day you watered. Then draw the plant after two weeks.",
-      "de": "Schreibe die Zahlen 1 bis 4 in die Kästchen. Kreuze jeden Tag an, an dem du gegossen hast. Male dann die Pflanze nach zwei Wochen."
+      "de": "Schreibe die Zahlen 1 bis 4 in die Kästchen. Kreuze jeden Tag an, an dem du gegossen hast. Male dann die Pflanze nach zwei Wochen.",
+      "sv": "Vem vattnar i dag? Rita dig vid din dag."
     }
   },
   "K-973": {
@@ -22989,15 +23173,18 @@
   "K-984": {
     "1": {
       "en": "Count what is in each basket. Circle the number.",
-      "de": "Zähle, wie viele im Korb liegen. Kreise die Zahl ein."
+      "de": "Zähle, wie viele im Korb liegen. Kreise die Zahl ein.",
+      "sv": "Hur många är det? Färglägg lika många ringar."
     },
     "2": {
       "en": "Count only the kind you are asked about. Circle the number.",
-      "de": "Zähle nur die Sorte, nach der gefragt wird. Kreise die Zahl ein."
+      "de": "Zähle nur die Sorte, nach der gefragt wird. Kreise die Zahl ein.",
+      "sv": "Räkna sakerna på bordet. Färglägg lika många ringar."
     },
     "3": {
       "en": "Which basket holds more? Check that basket.",
-      "de": "In welchem Korb liegt mehr? Kreuze den Korb an."
+      "de": "In welchem Korb liegt mehr? Kreuze den Korb an.",
+      "sv": "Räkna en sort i taget. Färglägg lika många ringar."
     }
   },
   "K-985": {
@@ -23017,85 +23204,103 @@
   "K-986": {
     "1": {
       "en": "Which lantern comes next? Check it and draw it in the question mark.",
-      "de": "Welche Laterne kommt als Nächstes? Kreuze sie an und male sie in das Fragezeichen."
+      "de": "Welche Laterne kommt als Nächstes? Kreuze sie an und male sie in das Fragezeichen.",
+      "sv": "Vilken färg kommer sedan? Färglägg den vita lyktan."
     },
     "2": {
       "en": "Which lantern comes next? These patterns use three lanterns. Check it and draw it in the question mark.",
-      "de": "Welche Laterne kommt als Nächstes? Hier ist das Muster länger. Kreuze an und male sie in das Fragezeichen."
+      "de": "Welche Laterne kommt als Nächstes? Hier ist das Muster länger. Kreuze an und male sie in das Fragezeichen.",
+      "sv": "Fortsätt mönstret. Färglägg de vita lyktorna."
     },
     "3": {
       "en": "Which lantern comes next? Check it. Then make up your own lantern pattern.",
-      "de": "Welche Laterne kommt als Nächstes? Kreuze sie an. Erfinde dann dein eigenes Laternen-Muster."
+      "de": "Welche Laterne kommt als Nächstes? Kreuze sie an. Erfinde dann dein eigenes Laternen-Muster.",
+      "sv": "Fortsätt mönstret med tre färger. Färglägg de vita lyktorna."
     }
   },
   "K-987": {
     "1": {
       "en": "What comes first? Cut out the three pictures and glue them in order.",
-      "de": "Was kommt zuerst? Schneide die drei Bilder aus und klebe sie der Reihe nach auf."
+      "de": "Was kommt zuerst? Schneide die drei Bilder aus und klebe sie der Reihe nach auf.",
+      "sv": "Vad gör vi först? Klipp och klistra i ordning."
     },
     "2": {
       "en": "What comes first? Cut out the five pictures and glue them in order.",
-      "de": "Was kommt zuerst? Schneide die fünf Bilder aus und klebe sie der Reihe nach auf."
+      "de": "Was kommt zuerst? Schneide die fünf Bilder aus und klebe sie der Reihe nach auf.",
+      "sv": "Vad gör vi sedan? Klipp och klistra i ordning."
     },
     "3": {
       "en": "Glue the five pictures in order. Then count the biscuits on the tray.",
-      "de": "Klebe die fünf Bilder der Reihe nach auf. Zähle dann die Plätzchen auf dem Blech."
+      "de": "Klebe die fünf Bilder der Reihe nach auf. Zähle dann die Plätzchen auf dem Blech.",
+      "sv": "Klipp ut bilderna. Klistra in alla steg i ordning."
     }
   },
   "K-988": {
     "1": {
       "en": "How many candles are burning? Circle the number.",
-      "de": "Wie viele Kerzen brennen? Kreise die Zahl ein."
+      "de": "Wie viele Kerzen brennen? Kreise die Zahl ein.",
+      "sv": "Hur många ljus brinner? Färglägg lika många ringar."
     },
     "2": {
       "en": "Count the burning candles. Then draw as many flames as the die shows.",
-      "de": "Zähle die brennenden Kerzen. Male dann so viele Flammen, wie der Würfel zeigt."
+      "de": "Zähle die brennenden Kerzen. Male dann so viele Flammen, wie der Würfel zeigt.",
+      "sv": "Räkna prickarna. Rita lika många lågor."
     },
     "3": {
       "en": "Next Sunday one more candle burns. Circle how many that makes and draw the new flame.",
-      "de": "Nächsten Sonntag brennt eine Kerze mehr. Kreise ein, wie viele es dann sind, und male die neue Flamme."
+      "de": "Nächsten Sonntag brennt eine Kerze mehr. Kreise ein, wie viele es dann sind, und male die neue Flamme.",
+      "sv": "Nästa söndag tänder vi ett till. Rita lågorna."
     }
   },
   "K-989": {
     "1": {
       "en": "Which boots belong together? Join the three pairs.",
-      "de": "Welche Stiefel gehören zusammen? Verbinde die drei Paare."
+      "de": "Welche Stiefel gehören zusammen? Verbinde die drei Paare.",
+      "sv": "Vilka två hör ihop? Dra ett streck."
     },
     "2": {
       "en": "Join the five pairs of boots. Look at the color and the pattern.",
-      "de": "Verbinde die fünf Stiefelpaare. Schau auf Farbe und Muster."
+      "de": "Verbinde die fünf Stiefelpaare. Schau auf Farbe und Muster.",
+      "sv": "Titta på färg och mönster. Vilka två hör ihop? Dra streck."
     },
     "3": {
       "en": "Join the six pairs of boots. Count the stars, dots or hearts and look at the top edge.",
-      "de": "Verbinde die sechs Stiefelpaare. Zähle die Sterne, Punkte oder Herzen und schau auf den Rand."
+      "de": "Verbinde die sechs Stiefelpaare. Zähle die Sterne, Punkte oder Herzen und schau auf den Rand.",
+      "sv": "Titta noga på mönstret. Vilka två hör ihop? Dra streck."
     }
   },
   "K-990": {
     "1": {
       "en": "Who was here? Join each track to the animal or the child.",
-      "de": "Wer war das? Verbinde jede Spur mit dem Tier oder dem Kind."
+      "de": "Wer war das? Verbinde jede Spur mit dem Tier oder dem Kind.",
+      "sv": "Vem har gått här? Dra ett streck."
     },
     "2": {
       "en": "Who was here? Join the five tracks to the animals and the child.",
-      "de": "Wer war das? Verbinde die fünf Spuren mit den Tieren und dem Kind."
+      "de": "Wer war das? Verbinde die fünf Spuren mit den Tieren und dem Kind.",
+      "sv": "Titta på spåren i snön. Vem har gått här? Dra streck."
     },
     "3": {
       "en": "Who was here? Join each track. Then follow three trails: where do they lead?",
-      "de": "Wer war das? Verbinde jede Spur. Fahre dann drei Spuren nach: Wohin führen sie?"
+      "de": "Wer war das? Verbinde jede Spur. Fahre dann drei Spuren nach: Wohin führen sie?",
+      "sv": "Titta noga på alla spår. Vem har gått här? Dra streck."
     }
   },
   "K-991": {
     "1": {
       "en": "What do you put on first? Draw 1, 2 or 3 dots in the box. Check what you wear when it is cold.",
-      "de": "Was ziehst du zuerst an? Male 1, 2 oder 3 Punkte in das Kästchen. Kreuze an, was du anziehst, wenn es kalt ist."
+      "de": "Was ziehst du zuerst an? Male 1, 2 oder 3 Punkte in das Kästchen. Kreuze an, was du anziehst, wenn es kalt ist.",
+      "sv": "Vad tar du på dig först? Ringa in det."
     },
     "2": {
       "en": "What do you put on first? Write the order for the top half and for your feet.",
-      "de": "Was ziehst du zuerst an? Schreib die Reihenfolge für oben herum und für die Füße."
+      "de": "Was ziehst du zuerst an? Schreib die Reihenfolge für oben herum und für die Füße.",
+      "sv": "Vad tar du på dig först? Klipp och klistra i ordning."
     },
     "3": {
       "en": "In winter: write the order for the top half (1 to 4) and for your feet (1 and 2).",
-      "de": "Im Winter: Schreib die Reihenfolge für oben herum (1 bis 4) und für die Füße (1 und 2)."
+      "de": "Im Winter: Schreib die Reihenfolge für oben herum (1 bis 4) und für die Füße (1 und 2).",
+      "sv": "Klipp ut kläderna. Klistra in dem i den ordning du klär på dig."
     }
   },
   "K-992": {
@@ -23129,71 +23334,86 @@
   "K-994": {
     "1": {
       "en": "What does the fire brigade need? Check.",
-      "de": "Was braucht die Feuerwehr? Kreuze an."
+      "de": "Was braucht die Feuerwehr? Kreuze an.",
+      "sv": "Vad använder brandkåren? Ringa in två saker."
     },
     "2": {
       "en": "Who does it belong to: the firefighter or the baker? Check.",
-      "de": "Zu wem gehört das: zum Feuerwehrmann oder zum Bäcker? Kreuze an."
+      "de": "Zu wem gehört das: zum Feuerwehrmann oder zum Bäcker? Kreuze an.",
+      "sv": "Vad använder brandkåren? Ringa in tre saker."
     },
     "3": {
       "en": "Who does it belong to? Check. Then finish the fire engine.",
-      "de": "Zu wem gehört das? Kreuze an. Male dann das Feuerwehrauto fertig."
+      "de": "Zu wem gehört das? Kreuze an. Male dann das Feuerwehrauto fertig.",
+      "sv": "Vad behöver brandbilen? Rita."
     }
   },
   "K-995": {
     "1": {
       "en": "What comes on the next egg? Check it and draw it on the empty egg.",
-      "de": "Was kommt auf das nächste Ei? Kreuze an und male es auf das leere Ei."
+      "de": "Was kommt auf das nächste Ei? Kreuze an und male es auf das leere Ei.",
+      "sv": "Vilken färg kommer sedan? Färglägg de vita ränderna."
     },
     "2": {
       "en": "What comes on the next egg? Look closely, the patterns are longer. Check it and draw it on the empty egg.",
-      "de": "Was kommt auf das nächste Ei? Schau genau, die Muster sind länger. Kreuze an und male es auf das leere Ei."
+      "de": "Was kommt auf das nächste Ei? Schau genau, die Muster sind länger. Kreuze an und male es auf das leere Ei.",
+      "sv": "Fortsätt mönstret. Gör ett eget mönster på det tomma ägget."
     },
     "3": {
       "en": "Find the two eggs that are the same and check both. Then make up your own pattern.",
-      "de": "Finde die zwei gleichen Eier und kreuze beide an. Erfinde dann dein eigenes Muster."
+      "de": "Finde die zwei gleichen Eier und kreuze beide an. Erfinde dann dein eigenes Muster.",
+      "sv": "Fortsätt mönstret på äggen. Gör ett eget på det tomma ägget."
     }
   },
   "K-996": {
     "1": {
       "en": "What comes first? Cut out the three pictures and glue them in order.",
-      "de": "Was kommt zuerst? Schneide die drei Bilder aus und klebe sie der Reihe nach auf."
+      "de": "Was kommt zuerst? Schneide die drei Bilder aus und klebe sie der Reihe nach auf.",
+      "sv": "Vad kommer först? Klipp och klistra i ordning."
     },
     "2": {
       "en": "Cut out the four pictures and glue them in the circle: from egg to butterfly.",
-      "de": "Schneide die vier Bilder aus und klebe sie im Kreis auf: vom Ei zum Schmetterling."
+      "de": "Schneide die vier Bilder aus und klebe sie im Kreis auf: vom Ei zum Schmetterling.",
+      "sv": "Från ägg till fjäril. Klipp och klistra i ordning."
     },
     "3": {
       "en": "Glue the four pictures in order. Check what a real caterpillar eats outdoors.",
-      "de": "Klebe die vier Bilder der Reihe nach auf. Kreuze an, was eine echte Raupe draußen in der Natur frisst."
+      "de": "Klebe die vier Bilder der Reihe nach auf. Kreuze an, was eine echte Raupe draußen in der Natur frisst.",
+      "sv": "Klipp ut bilderna. Klistra in dem i ringen, runt och runt."
     }
   },
   "K-997": {
     "1": {
       "en": "Who does the driver see better in the dark? Check.",
-      "de": "Wen sieht die Autofahrerin im Dunkeln besser? Kreuze an."
+      "de": "Wen sieht die Autofahrerin im Dunkeln besser? Kreuze an.",
+      "sv": "Vem syns bäst i mörkret? Ringa in."
     },
     "2": {
       "en": "Who does the driver see better in the dark? Check. Then check what helps you be seen.",
-      "de": "Wen sieht die Autofahrerin im Dunkeln besser? Kreuze an. Kreuze dann an, was hilft, gesehen zu werden."
+      "de": "Wen sieht die Autofahrerin im Dunkeln besser? Kreuze an. Kreuze dann an, was hilft, gesehen zu werden.",
+      "sv": "Vad gör att du syns i mörkret? Ringa in tre saker."
     },
     "3": {
       "en": "Check what helps you be seen in the dark. Draw reflective stripes on the jacket.",
-      "de": "Kreuze an, was hilft, im Dunkeln gesehen zu werden. Male Leuchtstreifen auf die Jacke."
+      "de": "Kreuze an, was hilft, im Dunkeln gesehen zu werden. Male Leuchtstreifen auf die Jacke.",
+      "sv": "Hjälp barnet att synas. Rita reflexer."
     }
   },
   "K-998": {
     "1": {
       "en": "Take the card to the forest. Check what you find. Found them all? Call out: Bingo!",
-      "de": "Nimm die Karte mit in den Wald. Kreuze an, was du findest. Alles gefunden? Ruf: Bingo!"
+      "de": "Nimm die Karte mit in den Wald. Kreuze an, was du findest. Alles gefunden? Ruf: Bingo!",
+      "sv": "Vad hittar du ute? Färglägg ringen."
     },
     "2": {
       "en": "Take the card to the forest. Check what you find in the nine fields. Call out: Bingo!",
-      "de": "Nimm die Karte mit in den Wald. Kreuze in den neun Feldern an, was du findest. Ruf: Bingo!"
+      "de": "Nimm die Karte mit in den Wald. Kreuze in den neun Feldern an, was du findest. Ruf: Bingo!",
+      "sv": "Leta ute. Färglägg ringen när du har hittat saken."
     },
     "3": {
       "en": "Take the card to the forest. Make a tally mark for each thing you find.",
-      "de": "Nimm die Karte mit in den Wald. Mach für jedes Ding, das du findest, einen Strich."
+      "de": "Nimm die Karte mit in den Wald. Mach für jedes Ding, das du findest, einen Strich.",
+      "sv": "Leta ute. Kryssa över bilden när du har hittat saken."
     }
   },
   "G1-903": {
@@ -23293,17 +23513,20 @@
     "1": {
       "en": "Circle the word group that answers the question. Make two sentences longer.",
       "de": "Kreise das Wort oder die Wortgruppe ein, die auf die Frage antwortet. Schreibe zwei Sätze länger.",
-      "sv": "Läs meningen och frågan. Ringa in det som svarar på frågan. Skriv sedan två längre meningar."
+      "sv": "Läs meningen och frågan. Ringa in det som svarar på frågan. Skriv sedan två längre meningar.",
+      "fr": "Trouve la question à laquelle le groupe répond."
     },
     "2": {
       "en": "Tick: does the word group answer where, when or how? Make the sentence more exact.",
       "de": "Kreuze an: Antwortet die Wortgruppe auf wo, wann oder wie? Schreibe den Satz genauer.",
-      "sv": "Svarar orden på var, när eller hur? Kryssa i och bygg sedan längre meningar."
+      "sv": "Svarar orden på var, när eller hur? Kryssa i och bygg sedan längre meningar.",
+      "fr": "Enrichis les phrases avec des compléments."
     },
     "3": {
       "en": "Find your own word groups. In the long sentence circle what answers where, when, how.",
       "de": "Finde eigene Wortgruppen. Kreise im langen Satz ein, was auf wo, wann, wie antwortet.",
-      "sv": "Skriv om meningarna så att de börjar med när eller var. Tänk på var verbet står."
+      "sv": "Skriv om meningarna så att de börjar med när eller var. Tänk på var verbet står.",
+      "fr": "Retrouve tous les compléments de la phrase."
     }
   },
   "G3-970": {
@@ -23361,107 +23584,128 @@
     "1": {
       "en": "Read the text. Tick what the red word means.",
       "de": "Lies den Text. Kreuze an, was das rote Wort bedeutet.",
-      "sv": "Läs texten. Vad betyder de understrukna orden? Kryssa i och leta efter ledtrådar."
+      "sv": "Läs texten. Vad betyder de understrukna orden? Kryssa i och leta efter ledtrådar.",
+      "fr": "Lis le texte et choisis le sens du mot."
     },
     "2": {
       "en": "Read the text closely. Tick from three answers what the red word means.",
       "de": "Lies den Text genau. Kreuze aus drei Antworten an, was das rote Wort bedeutet.",
-      "sv": "Läs texten. Vad betyder de understrukna orden? Skriv rätt bokstav och din ledtråd."
+      "sv": "Läs texten. Vad betyder de understrukna orden? Skriv rätt bokstav och din ledtråd.",
+      "fr": "Trouve le sens du mot et dis ce qui t’a aidé."
     },
     "3": {
       "en": "Tick what the words mean. Explain one word in your own words.",
       "de": "Kreuze an, was die Wörter bedeuten. Erkläre ein Wort mit eigenen Worten.",
-      "sv": "Läs texten. Förklara de understrukna orden med egna ord och skriv din ledtråd."
+      "sv": "Läs texten. Förklara de understrukna orden med egna ord och skriv din ledtråd.",
+      "fr": "Explique les mots avec les indices du texte."
     }
   },
   "G3-974": {
     "1": {
       "en": "Read the fact text. Sort each note under one of three headings.",
-      "de": "Lies den Sachtext. Ordne jedes Stichwort einer von drei Überschriften zu."
+      "de": "Lies den Sachtext. Ordne jedes Stichwort einer von drei Überschriften zu.",
+      "fr": "Range les notes sous le bon titre."
     },
     "2": {
       "en": "Read the fact text. Sort each note under one of four headings.",
-      "de": "Lies den Sachtext. Ordne jedes Stichwort einer von vier Überschriften zu."
+      "de": "Lies den Sachtext. Ordne jedes Stichwort einer von vier Überschriften zu.",
+      "fr": "Souligne les mots importants et prends des notes."
     },
     "3": {
       "en": "Tick the note. Write two notes of your own under each heading.",
-      "de": "Kreuze das Stichwort an. Schreibe zu jeder Überschrift zwei eigene Stichwörter."
+      "de": "Kreuze das Stichwort an. Schreibe zu jeder Überschrift zwei eigene Stichwörter.",
+      "fr": "Prends des notes, puis fais des phrases."
     }
   },
   "G3-975": {
     "1": {
       "en": "Read the text and the bar chart. Answer the questions.",
-      "de": "Lies den Text und das Schaubild. Beantworte die Fragen."
+      "de": "Lies den Text und das Schaubild. Beantworte die Fragen.",
+      "fr": "Cherche la réponse sur la carte ou dans le graphique."
     },
     "2": {
       "en": "Read the text and the map. Write the square or circle.",
-      "de": "Lies den Text und die Karte. Schreibe das Feld oder kreise ein."
+      "de": "Lies den Text und die Karte. Schreibe das Feld oder kreise ein.",
+      "fr": "Réponds avec la carte, le graphique et le texte."
     },
     "3": {
       "en": "Text and map: answer the questions. Describe a way through the park.",
-      "de": "Text und Karte: Beantworte die Fragen. Beschreibe einen Weg im Park."
+      "de": "Text und Karte: Beantworte die Fragen. Beschreibe einen Weg im Park.",
+      "fr": "Relie les trois documents et écris ce que tu apprends."
     }
   },
   "G3-976": {
     "1": {
       "en": "Listen. Tick what it is mainly about. Tick true or false.",
       "de": "Hör zu. Kreuze an, worum es vor allem geht. Kreuze an: richtig oder falsch.",
-      "sv": "Lyssna på texten. Vilka ord är viktiga? Kryssa i. Vad vill texten säga?"
+      "sv": "Lyssna på texten. Vilka ord är viktiga? Kryssa i. Vad vill texten säga?",
+      "fr": "Écoute et réponds aux questions."
     },
     "2": {
       "en": "Listen twice. Tick the main idea and check six sentences.",
       "de": "Hör zweimal zu. Kreuze die Hauptsache an und prüfe sechs Sätze.",
-      "sv": "Lyssna på texten. Skriv svaren och tre nyckelord. Vad vill texten säga?"
+      "sv": "Lyssna på texten. Skriv svaren och tre nyckelord. Vad vill texten säga?",
+      "fr": "Écoute, remets dans l’ordre et explique."
     },
     "3": {
       "en": "Listen. Tick the main idea and the details. Write three notes.",
       "de": "Hör zu. Kreuze die Hauptsache und die Einzelheiten an. Schreibe drei Stichwörter.",
-      "sv": "Lyssna och anteckna stödord. Skriv sedan vad texten vill säga."
+      "sv": "Lyssna och anteckna stödord. Skriv sedan vad texten vill säga.",
+      "fr": "Écoute, prends des notes et raconte."
     }
   },
   "G3-977": {
     "1": {
       "en": "Put the four sentence starters into the story where they fit.",
-      "de": "Setze die vier Satzanfänge passend in die Geschichte ein."
+      "de": "Setze die vier Satzanfänge passend in die Geschichte ein.",
+      "fr": "Choisis le mot qui relie les phrases."
     },
     "2": {
       "en": "Put in the sentence starters. Rewrite a «Dann» text with other starters.",
-      "de": "Setze die Satzanfänge ein. Schreibe einen Dann-Text mit anderen Satzanfängen neu."
+      "de": "Setze die Satzanfänge ein. Schreibe einen Dann-Text mit anderen Satzanfängen neu.",
+      "fr": "Remplace « et puis » par d’autres mots."
     },
     "3": {
       "en": "Put in the sentence starters. Carry on the story, starting each sentence differently.",
-      "de": "Setze die Satzanfänge ein. Erzähle weiter und beginne jeden Satz anders."
+      "de": "Setze die Satzanfänge ein. Erzähle weiter und beginne jeden Satz anders.",
+      "fr": "Continue l’histoire avec des mots de liaison."
     }
   },
   "G3-978": {
     "1": {
       "en": "Read the fable. Tick the lesson. Circle what the animals are like.",
-      "de": "Lies die Fabel. Kreuze die Lehre an. Kreise ein, wie die Tiere sind."
+      "de": "Lies die Fabel. Kreuze die Lehre an. Kreise ein, wie die Tiere sind.",
+      "fr": "Lis la fable et choisis sa morale."
     },
     "2": {
       "en": "Read the fable. Tick the lesson from three. Circle the traits.",
-      "de": "Lies die Fabel. Kreuze aus drei die Lehre an. Kreise die Eigenschaften ein."
+      "de": "Lies die Fabel. Kreuze aus drei die Lehre an. Kreise die Eigenschaften ein.",
+      "fr": "Lis la fable, retrouve l’histoire et explique la morale."
     },
     "3": {
       "en": "Read the fable. Tick the lesson. Tell something you lived through.",
-      "de": "Lies die Fabel. Kreuze die Lehre an. Erzähle ein eigenes Erlebnis dazu."
+      "de": "Lies die Fabel. Kreuze die Lehre an. Erzähle ein eigenes Erlebnis dazu.",
+      "fr": "Explique la morale avec une histoire d’aujourd’hui."
     }
   },
   "G3-979": {
     "1": {
       "en": "Read the features. Read each text and tick the kind.",
       "de": "Lies die Merkmale. Lies jeden Text und kreuze die Textsorte an.",
-      "sv": "Läs de korta texterna. Är det en folksaga, en fabel eller en sägen? Ringa in."
+      "sv": "Läs de korta texterna. Är det en folksaga, en fabel eller en sägen? Ringa in.",
+      "fr": "Lis les textes et reconnais leur genre."
     },
     "2": {
       "en": "Tick which feature belongs to which kind. Read the texts and tick.",
       "de": "Kreuze an, was zu welcher Textsorte passt. Lies die Texte und kreuze an.",
-      "sv": "Kryssa i vad som är typiskt. Läs sedan texterna och skriv hur du vet."
+      "sv": "Kryssa i vad som är typiskt. Läs sedan texterna och skriv hur du vet.",
+      "fr": "Reconnais chaque récit et trouve son indice."
     },
     "3": {
       "en": "Tick the kind. Write how you recognised a legend.",
       "de": "Kreuze die Textsorte an. Schreibe, woran du eine Sage erkannt hast.",
-      "sv": "Läs sägnen. Hitta sedan på en egen sägen om en stor sten där du bor."
+      "sv": "Läs sägnen. Hitta sedan på en egen sägen om en stor sten där du bor.",
+      "fr": "Explique comment tu reconnais une légende."
     }
   },
   "G3-980": {
@@ -23498,15 +23742,18 @@
   "G3-982": {
     "1": {
       "en": "After each reading time write what happened. Draw your favourite part.",
-      "de": "Trage nach jeder Lesezeit ein, was passiert ist. Male deine Lieblingsstelle."
+      "de": "Trage nach jeder Lesezeit ein, was passiert ist. Male deine Lieblingsstelle.",
+      "fr": "Note ce qui se passe à chaque lecture."
     },
     "2": {
       "en": "Write what happened. Draw and describe your favourite character.",
-      "de": "Trage ein, was passiert ist. Male und beschreibe deine Lieblingsfigur."
+      "de": "Trage ein, was passiert ist. Male und beschreibe deine Lieblingsfigur.",
+      "fr": "Raconte ta lecture et dessine un personnage."
     },
     "3": {
       "en": "Write what happened. Guess what comes next. Rate the book.",
-      "de": "Trage ein, was passiert ist. Vermute, wie es weitergeht. Bewerte das Buch."
+      "de": "Trage ein, was passiert ist. Vermute, wie es weitergeht. Bewerte das Buch.",
+      "fr": "Devine la suite et donne ton avis."
     }
   },
   "G3-983": {
@@ -24826,7 +25073,7 @@
     "3": {
       "en": "Check, sort the sentences and write what you like about yourself.",
       "de": "Kreuze an, prüfe die Sätze und schreibe deine Antwort auf die Werbung.",
-      "sv": "Kryssa. Skriv om en reklam så att den blir ärlig."
+      "sv": "Kryssa. Skriv om en annons så att den blir ärlig."
     }
   },
   "G3-903": {
@@ -25196,7 +25443,7 @@
     "1": {
       "en": "Check eight foods: from our region or from far away.",
       "de": "Kreuze bei acht Lebensmitteln an: aus der Region oder von weit her.",
-      "sv": "Odlas det i Sverige eller långt bort? Kryssa."
+      "sv": "Växer det i Sverige eller långt bort? Kryssa."
     },
     "2": {
       "en": "Check and number the way of the banana.",
@@ -25308,15 +25555,18 @@
   "K-782": {
     "1": {
       "en": "Look at the picture signs on the two boxes. Tick where each thing goes.",
-      "de": "Schau dir die Bildzeichen auf den zwei Kisten an. Kreuze an, wohin du jedes Ding räumst."
+      "de": "Schau dir die Bildzeichen auf den zwei Kisten an. Kreuze an, wohin du jedes Ding räumst.",
+      "sv": "Vilken skylt passar? Ringa in den."
     },
     "2": {
       "en": "Look at the picture signs on the three boxes. Tick where each thing goes.",
-      "de": "Schau dir die Bildzeichen auf den drei Kisten an. Kreuze an, wohin du jedes Ding räumst."
+      "de": "Schau dir die Bildzeichen auf den drei Kisten an. Kreuze an, wohin du jedes Ding räumst.",
+      "sv": "Rita en skylt till varje låda."
     },
     "3": {
       "en": "Look at the picture signs on the four boxes. Tick where each thing goes.",
-      "de": "Schau dir die Bildzeichen auf den vier Kisten an. Kreuze an, wohin du jedes Ding räumst."
+      "de": "Schau dir die Bildzeichen auf den vier Kisten an. Kreuze an, wohin du jedes Ding räumst.",
+      "sv": "Rita egna skyltar till vårt rum. Klipp ut dem."
     }
   },
   "K-783": {
@@ -25336,15 +25586,18 @@
   "K-784": {
     "1": {
       "en": "Listen. Tick what you need for the instrument.",
-      "de": "Hör zu. Kreuze an, was du für das Instrument brauchst."
+      "de": "Hör zu. Kreuze an, was du für das Instrument brauchst.",
+      "sv": "Vad låter i burken? Ringa in två saker."
     },
     "2": {
       "en": "Listen. Tick what you need for three instruments.",
-      "de": "Hör zu. Kreuze für drei Instrumente an, was du brauchst."
+      "de": "Hör zu. Kreuze für drei Instrumente an, was du brauchst.",
+      "sv": "Vad blir det? Dra streck från sakerna till instrumentet."
     },
     "3": {
       "en": "Listen. Tick what you need for three instruments. Which rubber band sounds lower or higher?",
-      "de": "Hör zu. Kreuze für drei Instrumente an, was du brauchst. Welches Gummiband klingt tiefer oder höher?"
+      "de": "Hör zu. Kreuze für drei Instrumente an, was du brauchst. Welches Gummiband klingt tiefer oder höher?",
+      "sv": "Rita ditt eget instrument."
     }
   },
   "K-785": {
@@ -25665,15 +25918,18 @@
   "G3-466": {
     "1": {
       "en": "Tick the reading strategy that helps you.",
-      "de": "Kreuze die Lesestrategie an, die dir hilft."
+      "de": "Kreuze die Lesestrategie an, die dir hilft.",
+      "fr": "Cherche ce qui bloque : un mot, la phrase, le personnage ?"
     },
     "2": {
       "en": "Tick where reading gets stuck. Tick the strategy.",
-      "de": "Kreuze an, wo es beim Lesen hakt. Kreuze die Strategie an."
+      "de": "Kreuze an, wo es beim Lesen hakt. Kreuze die Strategie an.",
+      "fr": "Trouve ce qui bloque, puis réponds."
     },
     "3": {
       "en": "Tick: technical word or dialect word? Read a long sentence slowly and answer the question.",
-      "de": "Kreuze an: Fachwort oder Dialektwort? Lies einen langen Satz langsam und beantworte die Frage."
+      "de": "Kreuze an: Fachwort oder Dialektwort? Lies einen langen Satz langsam und beantworte die Frage.",
+      "fr": "Dis ce qui bloque et comment tu fais."
     }
   },
   "G3-465": {
@@ -25766,43 +26022,52 @@
   "G3-459": {
     "1": {
       "en": "Tick what is good when writing. Circle the pen. Copy neatly.",
-      "de": "Kreuze an, was beim Schreiben gut ist. Kreise das Schreibgerät ein. Schreib schön ab."
+      "de": "Kreuze an, was beim Schreiben gut ist. Kreise das Schreibgerät ein. Schreib schön ab.",
+      "fr": "Observe les phrases et dis ce qui ne va pas."
     },
     "2": {
       "en": "Tick what is wrong with the writing. Circle the right script.",
-      "de": "Kreuze an, was an der Schrift nicht stimmt. Kreise die passende Schrift ein."
+      "de": "Kreuze an, was an der Schrift nicht stimmt. Kreise die passende Schrift ein.",
+      "fr": "Donne un conseil, puis recopie mieux."
     },
     "3": {
       "en": "Tick the faults. Circle script and pen. Copy and check yourself.",
-      "de": "Kreuze die Fehler an. Kreise Schrift und Schreibgerät ein. Schreib ab und prüfe dich."
+      "de": "Kreuze die Fehler an. Kreise Schrift und Schreibgerät ein. Schreib ab und prüfe dich.",
+      "fr": "Copie vite et bien, puis choisis ton but."
     }
   },
   "G3-458": {
     "1": {
       "en": "Circle the word that does not fit the cluster. Sort the word bank.",
-      "de": "Kreise das Wort ein, das nicht in den Cluster passt. Ordne den Wortspeicher."
+      "de": "Kreise das Wort ein, das nicht in den Cluster passt. Ordne den Wortspeicher.",
+      "fr": "Range les mots et trouve l’intrus."
     },
     "2": {
       "en": "Sort the word bank. Circle what helps you write.",
-      "de": "Ordne den Wortspeicher. Kreise ein, was dir beim Schreiben hilft."
+      "de": "Ordne den Wortspeicher. Kreise ein, was dir beim Schreiben hilft.",
+      "fr": "Remplis ta fleur d’idées et ta boîte à mots."
     },
     "3": {
       "en": "Circle what helps. Sort the word bank and make your own.",
-      "de": "Kreise ein, was hilft. Ordne den Wortspeicher und lege einen eigenen an."
+      "de": "Kreise ein, was hilft. Ordne den Wortspeicher und lege einen eigenen an.",
+      "fr": "Choisis tes idées et trouve des mots précis."
     }
   },
   "G3-457": {
     "1": {
       "en": "Order the parts of the letter. Tick what fits in the letter.",
-      "de": "Ordne die Teile des Briefes. Kreuze an, was in den Brief passt."
+      "de": "Ordne die Teile des Briefes. Kreuze an, was in den Brief passt.",
+      "fr": "Range les parties de la lettre."
     },
     "2": {
       "en": "Tick: request or reason? Write a request letter.",
-      "de": "Kreuze an: Bitte oder Begründung? Schreib einen Bittbrief."
+      "de": "Kreuze an: Bitte oder Begründung? Schreib einen Bittbrief.",
+      "fr": "Trouve la demande et ses raisons, puis écris."
     },
     "3": {
       "en": "Tick which part of the letter this is. Write a request letter.",
-      "de": "Kreuze an, welcher Teil des Briefes das ist. Schreib einen Bittbrief."
+      "de": "Kreuze an, welcher Teil des Briefes das ist. Schreib einen Bittbrief.",
+      "fr": "Écris ta lettre à la mairie."
     }
   },
   "G3-456": {
@@ -25864,43 +26129,52 @@
   "G3-452": {
     "1": {
       "en": "Write the verb ending. Circle the matching article word.",
-      "de": "Schreib die Verbendung. Kreise das passende Artikelwort ein."
+      "de": "Schreib die Verbendung. Kreise das passende Artikelwort ein.",
+      "fr": "Écris les marques du pluriel."
     },
     "2": {
       "en": "Write six verb endings. Circle four article words.",
-      "de": "Schreib sechs Verbendungen. Kreise vier Artikelwörter ein."
+      "de": "Schreib sechs Verbendungen. Kreise vier Artikelwörter ein.",
+      "fr": "Écris le groupe au pluriel, puis au singulier."
     },
     "3": {
       "en": "Write all endings of a verb. Circle the article words. Correct a sentence.",
-      "de": "Schreib alle Endungen eines Verbs. Kreise die Artikelwörter ein. Verbessere einen Satz."
+      "de": "Schreib alle Endungen eines Verbs. Kreise die Artikelwörter ein. Verbessere einen Satz.",
+      "fr": "Accorde le groupe au féminin et au pluriel."
     }
   },
   "G3-451": {
     "1": {
       "en": "Add the right punctuation mark. Circle the sentence type.",
-      "de": "Setze das passende Satzzeichen. Kreise die Satzart ein."
+      "de": "Setze das passende Satzzeichen. Kreise die Satzart ein.",
+      "fr": "Reconnais le type de chaque phrase."
     },
     "2": {
       "en": "Circle the type of five sentences. Tick what the sentence wants.",
-      "de": "Kreise bei fünf Sätzen die Satzart ein. Kreuze an, was der Satz will."
+      "de": "Kreise bei fünf Sätzen die Satzart ein. Kreuze an, was der Satz will.",
+      "fr": "Transforme la phrase en question, puis en ordre."
     },
     "3": {
       "en": "Turn a statement into a question and a command. Circle the sentence type.",
-      "de": "Mach aus einem Aussagesatz eine Frage und eine Aufforderung. Kreise die Satzart ein."
+      "de": "Mach aus einem Aussagesatz eine Frage und eine Aufforderung. Kreise die Satzart ein.",
+      "fr": "Écris la phrase dans les deux autres types."
     }
   },
   "G3-450": {
     "1": {
       "en": "Write the word stem. Circle the word that really exists.",
-      "de": "Schreib den Wortstamm. Kreise das Wort ein, das es wirklich gibt."
+      "de": "Schreib den Wortstamm. Kreise das Wort ein, das es wirklich gibt.",
+      "fr": "Trouve le radical de chaque mot."
     },
     "2": {
       "en": "Find the stem in the whole word. Circle the real word.",
-      "de": "Finde den Wortstamm im ganzen Wort. Kreise das echte Wort ein."
+      "de": "Finde den Wortstamm im ganzen Wort. Kreise das echte Wort ein.",
+      "fr": "Démonte les mots en trois morceaux."
     },
     "3": {
       "en": "Build words from parts and think of capital letters.",
-      "de": "Bilde Wörter aus Bausteinen und denk an die Großschreibung."
+      "de": "Bilde Wörter aus Bausteinen und denk an die Großschreibung.",
+      "fr": "Construis des mots avec des préfixes et des suffixes."
     }
   },
   "G3-449": {
@@ -25948,15 +26222,18 @@
   "G3-446": {
     "1": {
       "en": "Circle the word that is not in the word family. Circle: ä or e?",
-      "de": "Kreise das Wort ein, das nicht zur Wortfamilie gehört. Kreise ein: ä oder e?"
+      "de": "Kreise das Wort ein, das nicht zur Wortfamilie gehört. Kreise ein: ä oder e?",
+      "fr": "Trouve l’intrus, puis choisis les bonnes lettres."
     },
     "2": {
       "en": "Circle: ä or e, äu or eu? Find the odd one out.",
-      "de": "Kreise ein: ä oder e, äu oder eu? Finde das Kuckucksei."
+      "de": "Kreise ein: ä oder e, äu oder eu? Finde das Kuckucksei.",
+      "fr": "Complète le mot grâce à sa famille."
     },
     "3": {
       "en": "Write the word stem. Circle: ä or e, äu or eu?",
-      "de": "Schreib den Wortstamm. Kreise ein: ä oder e, äu oder eu?"
+      "de": "Schreib den Wortstamm. Kreise ein: ä oder e, äu oder eu?",
+      "fr": "Prouve l’orthographe avec un mot de la famille."
     }
   },
   "G3-445": {
@@ -25976,15 +26253,18 @@
   "G3-444": {
     "1": {
       "en": "Order the steps of copying. Find the mistake in the copy.",
-      "de": "Ordne die Schritte des Abschreibens. Finde den Fehler in der Abschrift."
+      "de": "Ordne die Schritte des Abschreibens. Finde den Fehler in der Abschrift.",
+      "fr": "Lis une fiche et reconnais ses parties."
     },
     "2": {
       "en": "Circle where the card goes. Tick the strategy.",
-      "de": "Kreise ein, wohin die Karte kommt. Kreuze die Strategie an."
+      "de": "Kreise ein, wohin die Karte kommt. Kreuze die Strategie an.",
+      "fr": "Complète les fiches du carnet."
     },
     "3": {
       "en": "Find the mistake. Tick the strategy. Circle the box.",
-      "de": "Finde den Fehler. Kreuze die Strategie an. Kreise das Fach ein."
+      "de": "Finde den Fehler. Kreuze die Strategie an. Kreise das Fach ein.",
+      "fr": "Fais ta fiche, puis emploie tes mots."
     }
   },
   "K-789": {
@@ -26021,15 +26301,18 @@
   "K-791": {
     "1": {
       "en": "Listen to the song. Tick the picture that is missing on the song card.",
-      "de": "Hör das Lied. Kreuze an, welches Bild auf der Liedkarte fehlt."
+      "de": "Hör das Lied. Kreuze an, welches Bild auf der Liedkarte fehlt.",
+      "sv": "Vi sjunger! Färglägg ringen när vi har sjungit."
     },
     "2": {
       "en": "Listen to the song. Tick the missing picture and what comes next in the song.",
-      "de": "Hör das Lied. Kreuze an, welches Bild fehlt und was im Lied danach kommt."
+      "de": "Hör das Lied. Kreuze an, welches Bild fehlt und was im Lied danach kommt.",
+      "sv": "Hur gjorde du när vi sjöng? Ringa in."
     },
     "3": {
       "en": "Tick the missing picture and what comes next. Draw a song card for a song from your family.",
-      "de": "Kreuze an, welches Bild fehlt und was danach kommt. Male eine Liedkarte für ein Lied aus deiner Familie."
+      "de": "Kreuze an, welches Bild fehlt und was danach kommt. Male eine Liedkarte für ein Lied aus deiner Familie.",
+      "sv": "Rita ett kort till en sång som du tycker om."
     }
   },
   "K-792": {
@@ -26091,15 +26374,18 @@
   "K-796": {
     "1": {
       "en": "Count the ingredients in the picture recipe. Tick the matching dot card.",
-      "de": "Zähle die Zutaten im Bildrezept. Kreuze die passende Punktekarte an."
+      "de": "Zähle die Zutaten im Bildrezept. Kreuze die passende Punktekarte an.",
+      "sv": "Färglägg en ring varje gång vi lägger något i grytan."
     },
     "2": {
       "en": "Count the ingredients, tick the dot card and tick what is heavier.",
-      "de": "Zähle die Zutaten, kreuze die Punktekarte an und kreuze an, was schwerer ist."
+      "de": "Zähle die Zutaten, kreuze die Punktekarte an und kreuze an, was schwerer ist.",
+      "sv": "Följ receptet. Färglägg en ring varje gång vi lägger något i grytan."
     },
     "3": {
       "en": "Count, tick what is heavier and how much we need for twice as much dough, and draw the dough.",
-      "de": "Zähle, kreuze an, was schwerer ist, wie viel wir für doppelt so viel Teig brauchen, und male den Teig."
+      "de": "Zähle, kreuze an, was schwerer ist, wie viel wir für doppelt so viel Teig brauchen, und male den Teig.",
+      "sv": "Vad gör vi först? Klipp och klistra i ordning."
     }
   },
   "G1-966": {
@@ -26257,15 +26543,18 @@
   "G2-921": {
     "1": {
       "en": "Circle the word that is spelt right. Read, cover, write and check.",
-      "de": "Kreise das richtig geschriebene Wort ein. Lies, deck ab, schreib und prüfe."
+      "de": "Kreise das richtig geschriebene Wort ein. Lies, deck ab, schreib und prüfe.",
+      "fr": "Trouve ce qui est bizarre dans le mot."
     },
     "2": {
       "en": "Circle, fill the gap with the word that fits and practise with read, cover, write, check.",
-      "de": "Kreise ein, setz das passende Wort in die Lücke und übe mit Lesen, Abdecken, Schreiben, Prüfen."
+      "de": "Kreise ein, setz das passende Wort in die Lücke und übe mit Lesen, Abdecken, Schreiben, Prüfen.",
+      "fr": "Lis, cache, écris, puis vérifie."
     },
     "3": {
       "en": "Circle, fill in three words, practise with read, cover, write, check and write two sentences.",
-      "de": "Kreise ein, setz drei Wörter ein, übe mit Lesen, Abdecken, Schreiben, Prüfen und schreib zwei Sätze."
+      "de": "Kreise ein, setz drei Wörter ein, übe mit Lesen, Abdecken, Schreiben, Prüfen und schreib zwei Sätze.",
+      "fr": "Emploie les mots, puis écris sous la dictée."
     }
   },
   "G2-922": {
@@ -26456,15 +26745,18 @@
   "G3-436": {
     "1": {
       "en": "Circle the word that is spelt right. Read, cover, write and check.",
-      "de": "Kreise das richtig geschriebene Merkwort ein. Lies, deck ab, schreib und prüfe."
+      "de": "Kreise das richtig geschriebene Merkwort ein. Lies, deck ab, schreib und prüfe.",
+      "fr": "Observe les mots et écris leur fin."
     },
     "2": {
       "en": "Circle, fill the gap with the joining word that fits and practise with read, cover, write, check.",
-      "de": "Kreise ein, setz das passende Bindewort in die Lücke und übe mit Lesen, Abdecken, Schreiben, Prüfen."
+      "de": "Kreise ein, setz das passende Bindewort in die Lücke und übe mit Lesen, Abdecken, Schreiben, Prüfen.",
+      "fr": "Complète les phrases de mémoire."
     },
     "3": {
       "en": "Circle, fill in three words, practise the words to remember and write two sentences with them.",
-      "de": "Kreise ein, setz drei Wörter ein, übe die Merkwörter und schreib zwei Sätze damit."
+      "de": "Kreise ein, setz drei Wörter ein, übe die Merkwörter und schreib zwei Sätze damit.",
+      "fr": "Emploie les mots, puis écris sous la dictée."
     }
   },
   "G3-437": {
@@ -26672,43 +26964,52 @@
   "G3-267": {
     "1": {
       "en": "Count how many words the child read in one minute and how many mistakes it made.",
-      "de": "Zähle, wie viele Wörter das Kind in einer Minute gelesen und wie viele Fehler es gemacht hat."
+      "de": "Zähle, wie viele Wörter das Kind in einer Minute gelesen und wie viele Fehler es gemacht hat.",
+      "fr": "Lis pendant une minute, puis compte tes mots."
     },
     "2": {
       "en": "Count the words read, subtract the mistakes and compare two weeks.",
-      "de": "Zähle die gelesenen Wörter, zieh die Fehler ab und vergleiche zwei Wochen."
+      "de": "Zähle die gelesenen Wörter, zieh die Fehler ab und vergleiche zwei Wochen.",
+      "fr": "Lis trois fois le texte et note tes progrès."
     },
     "3": {
       "en": "Read the reading passport with columns, answer the questions and enter your own measurement.",
-      "de": "Lies den Lesepass mit Säulen, beantworte die Fragen und trag deine eigene Messung ein."
+      "de": "Lies den Lesepass mit Säulen, beantworte die Fragen und trag deine eigene Messung ein.",
+      "fr": "Lis, compte tes mots justes et remplis ton graphique."
     }
   },
   "G3-268": {
     "1": {
       "en": "Tick what the reader does and what the trainer does.",
-      "de": "Kreuze an, was der Leser und was der Trainer tut."
+      "de": "Kreuze an, was der Leser und was der Trainer tut.",
+      "fr": "Apprenez les deux rôles, puis lisez à deux."
     },
     "2": {
       "en": "Tick what reader and trainer do and circle the name of each reading method.",
-      "de": "Kreuze an, was Leser und Trainer tun, und kreise den Namen jedes Leseverfahrens ein."
+      "de": "Kreuze an, was Leser und Trainer tun, und kreise den Namen jedes Leseverfahrens ein.",
+      "fr": "Lisez à deux et choisissez une phrase qui aide."
     },
     "3": {
       "en": "Circle the reading methods, plan the tandem reading and tick before and after how fluently you read.",
-      "de": "Kreise die Leseverfahren ein, plane das Tandemlesen und kreuze vorher und nachher an, wie flüssig du liest."
+      "de": "Kreise die Leseverfahren ein, plane das Tandemlesen und kreuze vorher und nachher an, wie flüssig du liest.",
+      "fr": "Lisez à deux, puis fixez-vous un but."
     }
   },
   "G3-269": {
     "1": {
       "en": "Read the call number and circle the shelf the book is on.",
-      "de": "Lies die Signatur und kreise ein, in welchem Regal das Buch steht."
+      "de": "Lies die Signatur und kreise ein, in welchem Regal das Buch steht.",
+      "fr": "Lis la cote et trouve le rayon."
     },
     "2": {
       "en": "Find the shelf and circle which book stands first on the shelf.",
-      "de": "Finde das Regal und kreise ein, welches Buch im Regal zuerst steht."
+      "de": "Finde das Regal und kreise ein, welches Buch im Regal zuerst steht.",
+      "fr": "Trouve le rayon et la place du livre."
     },
     "3": {
       "en": "Find the shelf and the place on the shelf and write how you find a book on a topic.",
-      "de": "Finde Regal und Platz im Regal und schreib, wie du ein Buch zu einem Thema findest."
+      "de": "Finde Regal und Platz im Regal und schreib, wie du ein Buch zu einem Thema findest.",
+      "fr": "Prépare ta recherche à la médiathèque."
     }
   },
   "K-180": {
@@ -28995,8 +29296,8 @@
       "sv": "Läs tabellen. Färglägg hur länge solen är uppe i Kiruna. Kryssa."
     },
     "2": {
-      "en": "Read the table. Colour the bars for Kiruna and Malmö and compare.",
-      "sv": "Läs tabellen. Färglägg staplarna för Kiruna och Malmö och jämför."
+      "en": "Read the table. Colour the bars for Kiruna and Malmö.",
+      "sv": "Läs tabellen. Färglägg staplarna för Kiruna och Malmö."
     },
     "3": {
       "en": "Colour the bars. Tick. Explain why the sun is up all night in June.",
@@ -29028,7 +29329,7 @@
     },
     "3": {
       "en": "Read, count the stamens and write why one name is needed.",
-      "sv": "Läs, räkna ståndarna och skriv varför växten behöver ett enda namn."
+      "sv": "Läs, räkna ståndarna och skriv varför växter har samma namn i alla länder."
     }
   },
   "G3-029": {
@@ -29819,7 +30120,7 @@
     "3": {
       "en": "Who is the child with the bubble talking about? Circle the picture.",
       "fr": {
-        "title": "Je, tu, nous, vous : qui est-ce ?",
+        "title": "Je, tu, nous, vous : de qui parle-t-on ?",
         "instruction": "Écoute la phrase. Que montre l’enfant à la bulle ? Entoure l’image."
       }
     }
@@ -29901,6 +30202,468 @@
     "3": {
       "en": "Say the word. Write the letters of the sounds you hear.",
       "fr": "Dis le mot. Écris les lettres des sons que tu entends."
+    }
+  },
+  "G3-051": {
+    "1": {
+      "en": "Read the words and find the linking sound.",
+      "fr": "Lis les mots et trouve le son de la liaison."
+    },
+    "2": {
+      "en": "Say whether the words are linked, and by which sound.",
+      "fr": "Dis si l’on fait la liaison et quel son on entend."
+    },
+    "3": {
+      "en": "Prepare your reading by marking the liaisons.",
+      "fr": "Prépare ta lecture en marquant les liaisons."
+    }
+  },
+  "G3-052": {
+    "1": {
+      "en": "Say the opposite, then exclaim.",
+      "fr": "Dis le contraire, puis exclame-toi."
+    },
+    "2": {
+      "en": "Choose the right negation and change the sentences.",
+      "fr": "Choisis la bonne négation et transforme les phrases."
+    },
+    "3": {
+      "en": "Answer with negative sentences, then exclaim.",
+      "fr": "Réponds par des phrases négatives, puis exclame-toi."
+    }
+  },
+  "G3-053": {
+    "1": {
+      "en": "Colour all the words that stand for the character.",
+      "fr": "Colorie tous les mots qui désignent le personnage."
+    },
+    "2": {
+      "en": "Say who each underlined word stands for.",
+      "fr": "Dis de qui parle chaque mot souligné."
+    },
+    "3": {
+      "en": "Find out who « il », « elle » or « lui » is in the story.",
+      "fr": "Cherche dans l’histoire qui est « il », « elle » ou « lui »."
+    }
+  },
+  "G3-054": {
+    "1": {
+      "en": "Match pronoun and verb, then choose the right form.",
+      "fr": "Relie le pronom et le verbe, puis choisis la bonne forme."
+    },
+    "2": {
+      "en": "Complete the table, then write the verbs.",
+      "fr": "Complète le tableau, puis écris les verbes."
+    },
+    "3": {
+      "en": "Write the mixed verbs and find the infinitive.",
+      "fr": "Écris les verbes mélangés et retrouve l’infinitif."
+    }
+  },
+  "G3-055": {
+    "1": {
+      "en": "Prepare the words, then complete the dictation.",
+      "fr": "Prépare les mots, puis complète la dictée."
+    },
+    "2": {
+      "en": "Prepare the words, then write four sentences.",
+      "fr": "Prépare les mots, puis écris quatre phrases."
+    },
+    "3": {
+      "en": "Prepare the words, then write the whole text.",
+      "fr": "Prépare les mots, puis écris tout le texte."
+    }
+  },
+  "G3-056": {
+    "1": {
+      "en": "Find the adverbs and say what they tell you.",
+      "fr": "Trouve les adverbes et dis ce qu’ils précisent."
+    },
+    "2": {
+      "en": "Make adverbs that end in -ment.",
+      "fr": "Forme les adverbes en -ment."
+    },
+    "3": {
+      "en": "Choose between the adjective and the adverb.",
+      "fr": "Choisis entre l’adjectif et l’adverbe."
+    }
+  },
+  "G3-057": {
+    "1": {
+      "en": "Read the rule and write the right ending.",
+      "fr": "Lis la règle et écris la bonne marque."
+    },
+    "2": {
+      "en": "Sort the words by their ending.",
+      "fr": "Range les mots selon leur marque."
+    },
+    "3": {
+      "en": "Change the whole word group.",
+      "fr": "Transforme tout le groupe de mots."
+    }
+  },
+  "G3-058": {
+    "1": {
+      "en": "Copy the poem, one verse per line.",
+      "fr": "Copie les vers, un vers par ligne."
+    },
+    "2": {
+      "en": "Copy the letter with the same layout.",
+      "fr": "Copie la lettre avec la même mise en page."
+    },
+    "3": {
+      "en": "Copy the page: title, list and table.",
+      "fr": "Copie la page : titre, liste et tableau."
+    }
+  },
+  "G3-059": {
+    "1": {
+      "en": "Say the word and choose « é » or « è ».",
+      "fr": "Dis le mot et choisis « é » ou « è »."
+    },
+    "2": {
+      "en": "Look at the end of the syllable: accent or no accent?",
+      "fr": "Regarde la fin de la syllabe : accent ou pas ?"
+    },
+    "3": {
+      "en": "Complete the text with the right accents.",
+      "fr": "Complète le texte avec les bons accents."
+    }
+  },
+  "G3-060": {
+    "1": {
+      "en": "Rewrite each sentence in the imperfect.",
+      "fr": "Récris chaque phrase à l’imparfait."
+    },
+    "2": {
+      "en": "Rewrite the text with « nous ».",
+      "fr": "Récris le texte avec « nous »."
+    },
+    "3": {
+      "en": "Rewrite the text in the imperfect.",
+      "fr": "Récris le texte à l’imparfait."
+    }
+  },
+  "G3-061": {
+    "1": {
+      "en": "Underline the subject, then choose the right verb.",
+      "fr": "Souligne le sujet, puis choisis le bon verbe."
+    },
+    "2": {
+      "en": "Find the subject, then write the verb.",
+      "fr": "Trouve le sujet, puis écris le verbe."
+    },
+    "3": {
+      "en": "Check the agreement and rewrite the sentence.",
+      "fr": "Vérifie l’accord et récris la phrase."
+    }
+  },
+  "G3-062": {
+    "1": {
+      "en": "Try the test word and choose.",
+      "fr": "Essaie le mot témoin et choisis."
+    },
+    "2": {
+      "en": "Find the test word and write the right word.",
+      "fr": "Trouve le mot témoin et écris le bon mot."
+    },
+    "3": {
+      "en": "Complete the text with the right little words.",
+      "fr": "Complète le texte avec les bons petits mots."
+    }
+  },
+  "G3-063": {
+    "1": {
+      "en": "Recognise the level of language.",
+      "fr": "Reconnais le niveau de langue."
+    },
+    "2": {
+      "en": "Rewrite the informal sentences in everyday French.",
+      "fr": "Récris les phrases familières en langage courant."
+    },
+    "3": {
+      "en": "Write and act out what you say to each person.",
+      "fr": "Écris et joue ce que tu dis à chaque personne."
+    }
+  },
+  "G3-064": {
+    "1": {
+      "en": "Read the starter words, then write your own.",
+      "fr": "Lis les mots pour démarrer, puis écris les tiens."
+    },
+    "2": {
+      "en": "Write fast, then sort your words into three columns.",
+      "fr": "Écris vite, puis range tes mots en trois colonnes."
+    },
+    "3": {
+      "en": "Two themes, two minutes, then a short text.",
+      "fr": "Deux thèmes, deux minutes, puis un petit texte."
+    }
+  },
+  "K-141": {
+    "1": {
+      "en": "What goes into the deposit machine? Circle two things.",
+      "sv": "Vad kan vi panta? Ringa in två saker."
+    },
+    "2": {
+      "en": "What goes into the deposit machine? Circle three things.",
+      "sv": "Vad kan vi panta? Ringa in tre saker."
+    },
+    "3": {
+      "en": "Look closely. What goes into the deposit machine? Circle three things.",
+      "sv": "Titta noga. Vad kan vi panta? Ringa in tre saker."
+    }
+  },
+  "K-142": {
+    "1": {
+      "en": "What did you do today? Colour the heart.",
+      "sv": "Vad har du gjort i dag? Färglägg hjärtat."
+    },
+    "2": {
+      "en": "What did you do today? Colour the hearts.",
+      "sv": "Vad har du varit med om i dag? Färglägg hjärtan."
+    },
+    "3": {
+      "en": "What should every child have? Draw.",
+      "sv": "Vad har alla barn rätt till? Rita."
+    }
+  },
+  "K-143": {
+    "1": {
+      "en": "How many candles? Colour as many rings.",
+      "sv": "Hur många ljus är det? Färglägg lika många ringar."
+    },
+    "2": {
+      "en": "Count the candles and the stars. Colour as many rings.",
+      "sv": "Räkna ljusen och stjärnorna. Färglägg lika många ringar."
+    },
+    "3": {
+      "en": "Count in all three processions. Colour as many rings.",
+      "sv": "Räkna i alla tre tågen. Färglägg lika många ringar."
+    }
+  },
+  "K-144": {
+    "1": {
+      "en": "Cross out what is in the box. How many are left on the tree? Colour the rings.",
+      "sv": "Stryk det som ligger i lådan. Hur många hänger kvar? Färglägg ringarna."
+    },
+    "2": {
+      "en": "Cross out what is in the box. How many are left on the tree? Colour the rings.",
+      "sv": "Stryk det som ligger i lådan. Hur många hänger kvar i granen? Färglägg ringarna."
+    },
+    "3": {
+      "en": "Cross out everything that is in the box. How many are left on the tree? Colour the rings.",
+      "sv": "Stryk allt som ligger i lådan. Hur många hänger kvar? Färglägg ringarna."
+    }
+  },
+  "K-145": {
+    "1": {
+      "en": "Where does the child do the right thing? Circle the picture.",
+      "sv": "Var gör barnet rätt? Ringa in bilden."
+    },
+    "2": {
+      "en": "Where does the child do the right thing? Circle one picture in each row.",
+      "sv": "Var gör barnet rätt? Ringa in en bild i varje rad."
+    },
+    "3": {
+      "en": "Where does the child do the right thing? Circle one picture in each row.",
+      "sv": "Var gör barnet rätt? Titta på alla rader och ringa in."
+    }
+  },
+  "K-146": {
+    "1": {
+      "en": "Who is standing in the right place? Circle the children.",
+      "sv": "Vilka barn står utanför repet? Ringa in dem."
+    },
+    "2": {
+      "en": "Who is standing behind the rope? Circle the children.",
+      "sv": "Vilka barn står utanför repet? Ringa in tre barn."
+    },
+    "3": {
+      "en": "Look at both fires. Who is standing behind the rope? Circle the children.",
+      "sv": "Titta på båda brasorna. Vilka barn står utanför repet? Ringa in dem."
+    }
+  },
+  "K-147": {
+    "1": {
+      "en": "Which flower is missing? Draw it.",
+      "sv": "Vilken blomma saknas? Rita den."
+    },
+    "2": {
+      "en": "Continue the pattern. Draw the flowers that are missing.",
+      "sv": "Fortsätt mönstret. Rita blommorna som saknas."
+    },
+    "3": {
+      "en": "The pattern has three flowers. Draw the ones that are missing.",
+      "sv": "Mönstret har tre sorter. Rita dem som saknas."
+    }
+  },
+  "K-148": {
+    "1": {
+      "en": "Where is the reindeer? Draw lines.",
+      "sv": "Var är renen? Dra streck från årstiden."
+    },
+    "2": {
+      "en": "Where is the reindeer in each season? Draw lines.",
+      "sv": "Var är renen, och vad händer? Dra streck från årstiden."
+    },
+    "3": {
+      "en": "Spring, summer, autumn and winter: what happens? Draw lines.",
+      "sv": "Vår, sommar, höst och vinter: vad händer? Dra streck."
+    }
+  },
+  "K-149": {
+    "1": {
+      "en": "Where is the right hook? Draw a line.",
+      "sv": "Var är rätt krok? Dra ett streck."
+    },
+    "2": {
+      "en": "Find the hook with the same mark. Draw lines.",
+      "sv": "Hitta kroken med samma märke. Dra streck."
+    },
+    "3": {
+      "en": "Look closely at the marks. Draw lines to the right hook.",
+      "sv": "Titta noga på märkena. Dra streck till rätt krok."
+    }
+  },
+  "K-150": {
+    "1": {
+      "en": "Where are there more birds? Circle.",
+      "sv": "Var är det flest fåglar? Ringa in."
+    },
+    "2": {
+      "en": "Count the birds. Circle the table with the most.",
+      "sv": "Räkna fåglarna. Ringa in bordet med flest."
+    },
+    "3": {
+      "en": "Count at all three tables. Circle the table with the most birds.",
+      "sv": "Räkna vid alla tre borden. Ringa in bordet med flest fåglar."
+    }
+  },
+  "K-151": {
+    "1": {
+      "en": "What happens to the peel? Cut and glue in order.",
+      "sv": "Vad händer med skalet? Klipp och klistra i ordning."
+    },
+    "2": {
+      "en": "What happens to the peel? Cut and glue in order.",
+      "sv": "Från skal till ny planta. Klipp och klistra i ordning."
+    },
+    "3": {
+      "en": "One picture does not belong. Cut and glue the others in order.",
+      "sv": "En bild ska inte vara med. Klipp och klistra de andra i ordning."
+    }
+  },
+  "K-152": {
+    "1": {
+      "en": "Choose three cards. Cut and glue your course.",
+      "sv": "Välj tre kort. Klipp och klistra din bana."
+    },
+    "2": {
+      "en": "Choose four cards. Cut and glue your course.",
+      "sv": "Välj fyra kort. Klipp och klistra din bana."
+    },
+    "3": {
+      "en": "Choose five cards. Cut and glue your course.",
+      "sv": "Välj fem kort. Klipp och klistra din bana."
+    }
+  },
+  "K-153": {
+    "1": {
+      "en": "Build it with three blocks.",
+      "sv": "Bygg likadant med tre klossar."
+    },
+    "2": {
+      "en": "Look at the picture. Build the same.",
+      "sv": "Titta på bilden. Bygg likadant."
+    },
+    "3": {
+      "en": "Look closely at the bridge. Build the same.",
+      "sv": "Titta noga på bron. Bygg likadant."
+    }
+  },
+  "K-154": {
+    "1": {
+      "en": "What comes next? Put it in the empty box.",
+      "sv": "Vad kommer sedan? Lägg det i den tomma rutan."
+    },
+    "2": {
+      "en": "Continue the pattern in the empty boxes.",
+      "sv": "Fortsätt mönstret i de tomma rutorna."
+    },
+    "3": {
+      "en": "Three kinds make the pattern. Continue in the empty boxes.",
+      "sv": "Tre sorter är med. Fortsätt mönstret i de tomma rutorna."
+    }
+  },
+  "K-155": {
+    "1": {
+      "en": "What happens first? Cut and glue in order.",
+      "sv": "Vad händer först? Klipp och klistra i ordning."
+    },
+    "2": {
+      "en": "What happens next? Cut and glue in order.",
+      "sv": "Vad händer sedan? Klipp och klistra i ordning."
+    },
+    "3": {
+      "en": "Cut and glue in order. Draw what happens after that.",
+      "sv": "Klipp och klistra i ordning. Rita vad som händer sedan."
+    }
+  },
+  "K-156": {
+    "1": {
+      "en": "Colour the flag of Sweden. Draw a flag of your own.",
+      "sv": "Färglägg Sveriges flagga. Rita en egen flagga."
+    },
+    "2": {
+      "en": "Colour the flag of Sweden. Draw two flags of your own.",
+      "sv": "Färglägg Sveriges flagga. Rita två egna flaggor."
+    },
+    "3": {
+      "en": "Colour the two flags. Draw a flag of your own.",
+      "sv": "Färglägg Sveriges flagga och samernas flagga. Rita en egen flagga."
+    }
+  },
+  "K-157": {
+    "1": {
+      "en": "Colour one figure for each child who is here.",
+      "sv": "Färglägg en figur för varje barn som är här."
+    },
+    "2": {
+      "en": "Count the children. Colour one figure for each child.",
+      "sv": "Räkna barnen. Färglägg en figur för varje barn."
+    },
+    "3": {
+      "en": "Count everyone who is here. Colour as many figures.",
+      "sv": "Räkna alla som är här. Färglägg lika många figurer."
+    }
+  },
+  "K-158": {
+    "1": {
+      "en": "Does the bird fly away or stay? Draw a line.",
+      "sv": "Flyger fågeln bort eller är den kvar? Dra ett streck."
+    },
+    "2": {
+      "en": "Which birds fly away and which stay? Draw lines.",
+      "sv": "Vilka fåglar flyger bort och vilka är kvar? Dra streck."
+    },
+    "3": {
+      "en": "Which birds fly away and which stay? Draw lines. Draw a bird of your own.",
+      "sv": "Vilka fåglar flyger bort och vilka är kvar? Dra streck. Rita en egen fågel."
+    }
+  },
+  "K-159": {
+    "1": {
+      "en": "Where is it safe? Circle the picture.",
+      "sv": "Var är det tryggt? Ringa in bilden."
+    },
+    "2": {
+      "en": "Where is it safe? Circle one picture in each row.",
+      "sv": "Var är det tryggt? Ringa in en bild i varje rad."
+    },
+    "3": {
+      "en": "The jetty, the boat and the ice: where is it safe? Circle.",
+      "sv": "Bryggan, båten och isen: var är det tryggt? Ringa in."
     }
   }
 }

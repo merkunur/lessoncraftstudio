@@ -22,6 +22,38 @@ const diff = EK['K-039'].filter((it) => knownRow(it.grid)).map((it) => ({ q: AND
   .concat([['animals/sheep', 'animals/horse', 1], ['fruits/pear', 'fruits/pineapple', 3], ['vehicles/car', 'vehicles/bicycle', 0], ['toys/blocks', 'toys/doll', 2]].map(([a, b, at]) => ({ q: ANDERS, fig: grid([[0, 1, 2, 3].map((i) => (i === at ? b : a))]), pics: pics(b, a) })));
 const fresh = EK['K-397'].filter((it) => knownRow(it.grid)).map((it) => ({ q: NIEUW, fig: grid(it.grid), pics: pics(...it.pics) }));
 
+// een lijn met plaatjes links en rechts ervan; niets is gespiegeld
+const lijn = (l, r) => { const m = mirror(l, r, 44); return { key: 'lijn ' + m.key, html: () => m.html().replace(/;transform:scaleX\(-1\)/g, '') }; };
+const LINKS = 'Welk plaatje staat links van de lijn?', RECHTS = 'Welk plaatje staat rechts van de lijn?';
+const kant = [
+  ['animals/cat', 'toys/ball', 'vehicles/car', 0], ['fruits/apple', 'animals/dog', 'toys/robot', 0], ['vehicles/bus', 'flowers/tulip', 'animals/duck', 0], ['toys/kite', 'fruits/banana', 'animals/pig', 0],
+  ['vehicles/train', 'fruits/pear', 'animals/sheep', 1], ['flowers/rose', 'vehicles/boat', 'toys/doll', 1], ['animals/horse', 'fruits/lemon', 'vehicles/bicycle', 1], ['toys/blocks', 'flowers/sunflower', 'vehicles/truck', 1],
+].map(([a, b, c, rechts]) => (rechts ? { q: RECHTS, fig: lijn([a, b], [c]), pics: pics(c, a, b) } : { q: LINKS, fig: lijn([a], [b, c]), pics: pics(a, b, c) }));
+const HOOG = ['Welk plaatje staat bovenaan?', 'Welk plaatje staat in het midden?', 'Welk plaatje staat onderaan?'];
+const rijen = [
+  ['fruits/apple', 'animals/cat', 'toys/ball', 1], ['vehicles/car', 'flowers/tulip', 'animals/duck', 1], ['toys/robot', 'fruits/pear', 'vehicles/bus', 1], ['animals/pig', 'vehicles/boat', 'fruits/banana', 1],
+  ['toys/kite', 'animals/dog', 'vehicles/train', 0], ['flowers/rose', 'fruits/orange', 'toys/doll', 0], ['animals/sheep', 'vehicles/bicycle', 'fruits/lemon', 2], ['fruits/strawberry', 'toys/blocks', 'animals/horse', 2],
+].map(([a, b, c, at]) => { const l = [a, b, c]; return { q: HOOG[at], fig: grid([[a], [b], [c]], 38), pics: pics(l[at], ...l.filter((x, i) => i !== at)) }; });
+
+// tel de plaatjes en kies het cijfer (les: tellen en getallen natrekken tot 10); de twee andere getallen lijken op het goede of liggen ernaast
+const cijfer = (n) => ({ html: '<span style="font-family:Nunito,sans-serif;font-weight:800;font-size:30px;line-height:1.25;min-width:34px;text-align:center;display:inline-block">' + n + '</span>', choice: 'het getal ' + n });
+const telItems = [['fruits/apple', 6, 9, 5], ['animals/duck', 4, 7, 5], ['toys/ball', 7, 1, 8], ['vehicles/car', 3, 8, 4], ['flowers/tulip', 9, 6, 8], ['animals/cat', 8, 3, 7], ['fruits/banana', 5, 2, 6], ['vehicles/boat', 10, 9, 1]]
+  .map(([p, n, a, b]) => { const rows = []; for (let i = 0; i < n; i += 5) rows.push(Array(Math.min(5, n - i)).fill(p)); return { q: 'Tel de plaatjes. Welk getal hoort erbij?', fig: grid(rows, 30), opts: [n, a, b].map(cijfer) }; });
+// de kleurcode: elk getal heeft een kleur; het woord staat erbij, zodat het blad ook in zwart-wit werkt
+const TINT = { rood: '#D93A2B', blauw: '#2F6FC4', geel: '#F2C230', groen: '#3F9A4A' };
+const verf = (w) => ({ html: '<span style="display:inline-flex;flex-direction:column;align-items:center;font-family:Nunito,sans-serif;font-weight:700;font-size:12px;line-height:1.3;color:#3A3530"><span style="width:28px;height:28px;border-radius:50%;border:2px solid #3A3530;box-sizing:border-box;background:' + TINT[w] + '"></span>' + w + '</span>', choice: w });
+const codeFig = (code) => svg('kleurcode ' + JSON.stringify(code), 60 * code.length + 10, 76, code.map(([n, w], i) => '<circle cx="' + (35 + i * 60) + '" cy="22" r="17" fill="' + TINT[w] + '" stroke="#3A3530" stroke-width="2"/><text x="' + (35 + i * 60) + '" y="68" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="24" fill="#3A3530">' + n + '</text>').join(''));
+const kleurItems = [
+  [[[1, 'geel'], [2, 'rood'], [3, 'blauw'], [4, 'groen']], 3], [[[2, 'groen'], [5, 'geel'], [6, 'blauw'], [9, 'rood']], 6], [[[3, 'rood'], [4, 'blauw'], [7, 'groen'], [8, 'geel']], 8], [[[1, 'blauw'], [4, 'geel'], [5, 'rood'], [7, 'groen']], 7],
+  [[[2, 'geel'], [3, 'groen'], [6, 'rood'], [8, 'blauw']], 2], [[[4, 'rood'], [6, 'geel'], [8, 'groen'], [9, 'blauw']], 9],
+].map(([code, n]) => { const w = code.find((c) => c[0] === n)[1]; return { q: 'Kijk naar de kleurcode. Welke kleur krijgt een vlak met een ' + n + '?', fig: codeFig(code), opts: [w, ...code.map((c) => c[1]).filter((x) => x !== w)].map(verf) }; });
+
+// een ding uit het echte leven en zijn vorm; het gewone blad laat de vorm kleuren, en dan staat er geen antwoord op het antwoordblad
+const VORM = { cirkel: '<circle cx="28" cy="22" r="17"/>', rechthoek: '<rect x="6" y="8" width="44" height="28" rx="1"/>', driehoek: '<path d="M28 4 L48 39 L8 39 Z"/>' };
+const vorm = (w) => ({ html: '<svg width="56" height="44" viewBox="0 0 56 44" aria-hidden="true"><g fill="#fff" stroke="#146B5E" stroke-width="3" stroke-linejoin="round">' + VORM[w] + '</g></svg>', choice: 'de ' + w });
+const DING = require('../../../data/b5/2d-shapes.js').OBJECTS;
+const vormItems = DING.filter((o) => !o.levelSet).map((o) => { const w = { circle: 'cirkel', rectangle: 'rechthoek' }[o.shape]; if (!w) throw new Error('nl.math-checks: ' + o.noun + ' ' + o.shape); return { q: 'Welke vorm heeft dit?', fig: grid([[o.theme + '/' + o.noun]], 72), opts: [w, ...Object.keys(VORM).filter((x) => x !== w)].map(vorm) }; });
+
 /* ------------------------------------------------ groep 3 */
 const N = { 1: 'één plaatje', 2: 'twee plaatjes', 3: 'drie plaatjes' };
 const rows1 = [
@@ -133,6 +165,9 @@ const of = [
 ];
 
 module.exports = batch({
+  'K-467': { say: true, items: telItems }, 'K-266': { say: true, items: kleurItems },
+  'K-371': { say: true, items: vormItems },
+  'K-065': { say: true, items: kant }, 'K-066': { say: true, items: rijen },
   'K-039': { say: true, items: diff }, 'K-397': { say: true, items: fresh },
   'G1-413': { say: true, items: count1 }, 'G1-415': { say: true, items: mir }, 'G1-423': { say: true, items: draden },
   'G2-388': { items: rows2.concat(more2) }, 'G1-422': { items: wegen }, 'G2-319': { items: g2 },

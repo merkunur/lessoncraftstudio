@@ -154,7 +154,7 @@ module.exports = {
     },
     ieuw: {
       nieuw: {"c":"Mijn fiets is …","g":"n:n ieuw:ieuw"},
-      kieuw: {"c":"Een vis heeft geen long, maar een …","g":"k:k ieuw:ieuw"},
+      kieuw: {"c":"Een vis heeft een vin en een …","g":"k:k ieuw:ieuw"},
     },
     uw: {
       duw: {"c":"Ik geef de slee een …","g":"d:d uw:uuw"},

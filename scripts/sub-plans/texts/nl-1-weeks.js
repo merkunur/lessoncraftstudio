@@ -147,7 +147,7 @@ module.exports = {
       'Leg blokjes onder een potlood, van het begin tot het eind, zonder gaten. Tel samen: “Het potlood is … blokjes lang.” Doe daarna de eerste opgave.',
       'Laat het kind in elk gekleurd hokje een stip zetten terwijl het telt. De witte hokjes tellen niet mee.'),
     '1:mental-math-to-100': {
-      ...T('“Er gaan alleen tientallen af of tientallen bij. De eenheden blijven dus hetzelfde. Reken het uit je hoofd uit en schrijf het antwoord op.”',
+      ...T('“Er gaan alleen tientallen af. De eenheden blijven dus hetzelfde. Reken het uit je hoofd uit en schrijf het antwoord op.”',
         'Schrijf 47 − 20 op het bord. “Vier tientallen min twee tientallen is twee tientallen. De zeven blijft: zevenentwintig.” Doe daarna samen de eerste som.',
         'Laat het kind een streepje onder de tientallen zetten en alleen daarmee rekenen. Daarna schrijft het de eenheden er weer achter.'),
       byType: {

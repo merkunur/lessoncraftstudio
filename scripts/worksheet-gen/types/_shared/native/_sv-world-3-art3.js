@@ -12,18 +12,18 @@ function make({ A, B, N2, wrap, mark, lead, txt, arrow }) {
     const x0 = 24, x1 = w - 24, at = (y) => x0 + (y - 1900) / 130 * (x1 - x0), Y = h - 34;
     let b = R(0, 0, w, h, '#FBF7EC', 0, 0) + P(`M${x0 - 10},${Y} L${x1 + 12},${Y}`, OUT, 3) + P(`M${x1 + 4},${Y - 7} L${x1 + 13},${Y} L${x1 + 4},${Y + 7}`, OUT, 3);
     for (let y = 1900; y <= 2030; y += 10) b += P(`M${f1(at(y))},${Y - 7} L${f1(at(y))},${Y + 7}`, OUT, 2.2) + txt(f1(at(y)), Y + 24, String(y), 14);
-    events.slice().sort((p, q) => p.y - q.y).forEach((e, i) => { const up = i % 2 ? 20 : 44, x = at(e.y); b += P(`M${f1(x)},${Y} L${f1(x)},${Y - up + 8}`, RED, 2.2) + E(f1(x), Y, 4.4, 4.4, RED, 1.3) + mark(f1(x), Y - up, e.s, 11.5); });
+    events.slice().sort((p, q) => p.y - q.y).forEach((e, i) => { const up = i % 2 ? 20 : 44, x = at(e.y); b += P(`M${f1(x)},${Y} L${f1(x)},${Y - up + 8}`, RED, 2.2) + E(f1(x), Y, 4.4, 4.4, RED, 1.3) + (e.t ? txt(f1(Math.max(6 + e.t.length * 4, Math.min(w - 6 - e.t.length * 4, x))), Y - up + 4, e.t, 14) : mark(f1(x), Y - up, e.s, 11.5)); });
     return wrap(w, w, h, b, 'tidslinje');
   }
   /** a lorry from above that drives to the right of the page and will turn right (down): the grey fields are what the driver does not see */
   function lorry(w, L) {
     const V = 240, kid = (x, y, i) => G(x, y, 1, E(0, 0, 13, 7.6, ['#D9534F', '#4A7BD0', '#F4C542', '#5FAF5B', '#8E6CC5'][i], 1.6) + E(0, 0, 6.6, 6.6, '#6B4A32', 1.4));
-    let b = R(0, 0, 640, V, '#C9CDD1', 0, 0) + R(0, 0, 640, 26, '#E3DCCB', 0, 1.6) + R(0, 206, 470, 34, '#E3DCCB', 0, 1.6) + R(600, 206, 40, 34, '#E3DCCB', 0, 1.6);
+    let b = R(0, 0, 640, V, '#C9CDD1', 0, 0) + R(0, 0, 640, 26, '#E3DCCB', 0, 1.6) + R(0, 206, 470, 34, '#E3DCCB', 0, 1.6) + R(590, 198, 50, 42, '#E3DCCB', 0, 1.6);
     b += Array.from({ length: 9 }, (_, i) => R(10 + i * 74, 62, 40, 5, '#FFFFFF', 0, 0)).join('');
     b += F('M430,160 L186,160 L150,204 L470,204 Z', '#8F969C', 0) + F('M156,88 L40,70 L40,178 L156,160 Z', '#8F969C', 0) + F('M448,92 L482,84 L482,166 L448,158 Z', '#8F969C', 0);
     b += R(156, 84, 226, 80, '#F4F7FA', 4, 2.4) + [196, 236, 276, 316, 356].map((x) => P(`M${x},86 L${x},162`, '#D3DAE0', 1.6)).join('') + R(388, 88, 58, 72, '#E0705A', 8, 2.4) + F('M426,94 L438,98 L438,150 L426,154 Z', '#CDE9F8', 1.6) + R(414, 80, 12, 8, OUT, 2, 0) + R(414, 160, 12, 8, OUT, 2, 0) + E(410, 112, 6.6, 6.6, '#6B4A32', 1.3);
     b += P('M452,124 L520,124 Q540,124 540,146 L540,192', '#D98A2B', 5, ' stroke-dasharray="12 8"') + P('M529,180 L540,194 L551,180', '#D98A2B', 5);
-    const at = { hoger: [320, 184, 352, 184], bakom: [104, 124, 72, 124], fram: [466, 142, 466, 108], langt: [600, 112, 600, 78], trottoar: [240, 224, 272, 224] };
+    const at = { hoger: [320, 184, 352, 184], bakom: [104, 124, 72, 124], fram: [466, 142, 466, 108], langt: [616, 220, 616, 184], trottoar: [240, 226, 272, 224] };
     Object.keys(at).filter((k) => L[k]).forEach((k, i) => { const [x, y, mx, my] = at[k]; b += kid(x, y, i) + mark(mx, my === y ? y : my, L[k], 12); });
     return wrap(w, 640, V, b, 'lastbil');
   }

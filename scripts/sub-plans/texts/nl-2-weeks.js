@@ -213,7 +213,7 @@ module.exports = {
       'Tel samen met sprongen van 5 tot en met 50. Zoek samen de oranje stip en de 10, en trek de eerste lijn in de lucht.',
       'Onder aan het blad staan de getallen op volgorde. Het kind streept elk getal door dat het heeft gehad.'),
     '2:solids-in-real-life': T('“Zoek eerst bij elke figuur het ding met dezelfde vorm en trek een lijn. Beneden kleur je elke figuur in de kleur van de code. Zeg ook hoe hij heet.”',
-      'Laat een bal en een doosje zien en noem de namen: bol, kubus. Zoek ook iets in het lokaal dat op een cilinder lijkt. Doe daarna samen de eerste lijn en lees samen de kleurcode.',
+      'Laat een bal en een dobbelsteen zien en noem de namen: bol, kubus. Zoek ook iets in het lokaal dat op een cilinder lijkt. Doe daarna samen de eerste lijn en lees samen de kleurcode.',
       'Vraag: “Kan hij rollen? Heeft hij een punt? Heeft hij platte kanten?” De namen en de kleuren staan in de code, met een plaatje erbij.'),
     '2:subtract-with-blocks': T('“Het eerste getal staat er al: strepen zijn tientallen, stippen zijn eenheden. Kijk of er genoeg stippen zijn om weg te halen. Zo niet, dan ruil je één streep in voor tien stippen.”',
       'Doe op het bord 32 − 15: drie strepen en twee stippen. “Vijf stippen weghalen? Dat kan niet.” Zet een kruis door een streep, teken tien stippen en streep dan vijf stippen en één streep door. Doe samen de eerste som.',

@@ -550,13 +550,16 @@
     },
     {
       "a": {
-        "vocabKey": null,
-        "word": "tand"
+        "vocabKey": "tooth",
+        "word": "tand",
+        "pic": {
+          "theme": "body parts",
+          "noun": "tooth"
+        }
       },
       "aStem": null,
       "link": "",
       "b": {
-        "vocabKey": null,
         "word": "borste"
       },
       "whole": {
@@ -564,7 +567,7 @@
         "vocabKey": "toothbrush",
         "scale": 1
       },
-      "hubSide": "b",
+      "hubSide": "a",
       "opaque": false,
       "picOpened": true
     },
@@ -950,8 +953,7 @@
       },
       "side": "a",
       "satellites": [
-        "solros",
-        "solglasögon"
+        "solros"
       ]
     }
   ],

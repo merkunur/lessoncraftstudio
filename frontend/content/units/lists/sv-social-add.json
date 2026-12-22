@@ -95,7 +95,7 @@
    "types": [
     "G1-852"
    ],
-   "title": "Till vänster, till höger, bredvid: klassrummets karta",
+   "title": "Till vänster och till höger: en karta över klassrummet",
    "line": "SO.1-3.4.2 IDH.1-3.2.1",
    "why": "SO.1-3.4.2: Jordgloben, analoga och digitala kartor samt storleksrelationer och väderstreck."
   },
@@ -117,7 +117,7 @@
    "types": [
     "G1-666"
    ],
-   "title": "Gör en vara eller en tjänst?",
+   "title": "En vara eller en tjänst?",
    "line": "SO.1-3.2.5 SO.1-3.3.10",
    "why": "SO.1-3.2.5: Yrken och verksamheter i närområdet. Sidan: bagare, frisör, snickare, busschaufför."
   },
@@ -538,7 +538,7 @@
      "types": [
       "G1-958"
      ],
-     "title": "Böcker, ljudböcker och skärm: min dag med medier",
+     "title": "Bok, ljudbok och skärm: min dag med medier",
      "line": "SO.1-3.1.4"
     },
     {
@@ -570,7 +570,7 @@
     {
      "point": "1:easter-story-and-customs",
      "needs": "sv-social-8",
-     "title": "Påsk: berättelsen och påskkärringarna",
+     "title": "Påsk: berättelsen om Jesus och seder i Sverige",
      "line": "SO.1-3.3.7"
     },
     {

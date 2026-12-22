@@ -1315,6 +1315,11 @@
      "id": "K13.A",
      "rel": "teaches",
      "grade": "1-8"
+    },
+    {
+     "id": "JK.K.REK.16.3",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -1325,6 +1330,11 @@
      "id": "K12.A",
      "rel": "prepares",
      "grade": "1-8"
+    },
+    {
+     "id": "JK.K.REK.17.1",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -1427,6 +1437,16 @@
      "id": "K12.A",
      "rel": "teaches",
      "grade": "1-8"
+    },
+    {
+     "id": "JK.K.REK.18.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.18.1",
+     "rel": "prepares",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -2353,6 +2373,16 @@
      "id": "K10.A",
      "rel": "prepares",
      "grade": "1-8"
+    },
+    {
+     "id": "JK.K.REK.6.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.6.2",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"

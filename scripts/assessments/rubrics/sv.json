@@ -3,28 +3,35 @@
  "sv-f-sv-samtala-beratta": {
   "type": "K-737",
   "level": 1,
-  "taskA": "helg",
-  "taskB": "lek",
+  "taskA": "gjort",
+  "taskB": "lekt",
   "lines": 0,
   "observe": true,
   "instruction": "Berätta i ringen. Din lärare lyssnar.",
   "childNote": "Det här berättar du om i ringen. Din lärare lyssnar.",
-  "teacherNote": "Ta två eller tre barn i taget i en liten ring, några minuter var. Berättarhanden från lektion 3 får ligga framme. Barnet får berätta på det språk det känner sig tryggast i när det gäller innehållet; språkriktigheten bedömer du bara på svenska.",
+  "teacherNote": "Ta två eller tre barn i taget i en liten ring, några minuter var. Berättarhanden från lektion 3 får ligga framme. Barnet får berätta på det språk det känner sig tryggast i. Fråga inte efter helgen eller lovet: det barnet gjorde på rasten räcker lika bra.",
   "ui": {
-   "observeLine": "Del {part}: Berätta i ringen, läraren lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)",
-   "obsScoreTitle": "Så bedömer du berättandet",
-   "tpObsPart": "Berätta",
-   "tpObsLead": "Den här delen skrivs inte: barnet berättar och du lyssnar. Ge 0, 1 eller 2 poäng för varje kriterium: den nivå vars beskrivning stämmer med det du hör. Exemplen visar hur barn i förskoleklass berättar. Bedöm kunskapskoll A och B på samma sätt.",
-   "tpHow3Observe": "Berättandet bedömer du medan barnet berättar, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium."
+   "observeLine": "Del {part}: Berätta i ringen, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)",
+   "obsScoreTitle": "Det här lyssnar du efter när barnet berättar",
+   "tpObsPart": "Berätta"
   },
   "points": [
    {
     "id": "handelse",
     "name": "Berätta vad som hände",
     "kind": "content",
-    "notYet": { "shows": "Barnet säger ett ord eller pekar, eller berättar något som inte hör till frågan.", "example": "”Glass.”" },
-    "nearly": { "shows": "Barnet berättar en sak som hände, men inte vem som var med eller var det var.", "example": "”Jag åt glass.”" },
-    "secure": { "shows": "Barnet berättar vem, var och vad som hände, i den ordning det hände.", "example": "”I lördags var jag i parken med mormor. Först gungade vi, och sen åt vi glass.”" },
+    "notYet": {
+     "shows": "Barnet säger ett ord eller pekar, eller berättar något som inte hör till frågan.",
+     "example": "”Glass.”"
+    },
+    "nearly": {
+     "shows": "Barnet berättar en sak som hände, men inte vem som var med eller var det var.",
+     "example": "”Jag åt glass.”"
+    },
+    "secure": {
+     "shows": "Barnet berättar vem, var och vad som hände, i den ordning det hände.",
+     "example": "”I lördags var jag i parken med mormor. Först gungade vi, och sen åt vi glass.”"
+    },
     "next": {
      "notYet": "Lektion 3 ”Berättarhanden”: peka på ett finger i taget (vem, var, vad) och svara med ett ord eller en bild.",
      "nearly": "Lektion 3: fråga ”Vem var med? Var var ni?” och låt barnet lägga till det i sin berättelse.",
@@ -36,9 +43,18 @@
     "name": "Lyssna och vänta på sin tur",
     "kind": "content",
     "label": "Lyssna",
-    "notYet": { "shows": "Barnet pratar i munnen på de andra eller lyssnar inte när någon annan berättar.", "example": "Avbryter: ”Jag har också en hund!”" },
-    "nearly": { "shows": "Barnet väntar på sin tur, men säger inget om det en kompis har berättat.", "example": "Väntar tyst och berättar sedan sin egen sak." },
-    "secure": { "shows": "Barnet väntar på sin tur och säger eller frågar något om det en kompis berättade.", "example": "”Var det din mormor som var med?”" },
+    "notYet": {
+     "shows": "Barnet pratar i munnen på de andra eller lyssnar inte när någon annan berättar.",
+     "example": "Avbryter: ”Jag har också en hund!”"
+    },
+    "nearly": {
+     "shows": "Barnet väntar på sin tur, men säger inget om det en kompis har berättat.",
+     "example": "Väntar tyst och berättar sedan sin egen sak."
+    },
+    "secure": {
+     "shows": "Barnet väntar på sin tur och säger eller frågar något om det en kompis berättade.",
+     "example": "”Var det din mormor som var med?”"
+    },
     "next": {
      "notYet": "Lektion 1 ”Våra samtalsregler”: öva med pratstenen, den som håller stenen pratar.",
      "nearly": "Lektion 1: efter en kompis berättelse får barnet säga en sak det hörde.",
@@ -50,9 +66,18 @@
     "name": "Prata så att alla hör och förstår",
     "kind": "conventions",
     "label": "Prata tydligt",
-    "notYet": { "shows": "Så tyst eller otydligt att de andra i ringen inte förstår.", "example": "Viskar och tittar ner." },
-    "nearly": { "shows": "Barnet hörs, men meningarna är korta ord eller halva meningar.", "example": "”Parken. Gunga. Mormor.”" },
-    "secure": { "shows": "Barnet hörs, tittar på de andra och säger hela meningar.", "example": "”Vi gungade jättehögt.”" },
+    "notYet": {
+     "shows": "Så tyst eller otydligt att de andra i ringen inte förstår.",
+     "example": "Viskar och tittar ner."
+    },
+    "nearly": {
+     "shows": "Barnet hörs, men meningarna är korta ord eller halva meningar.",
+     "example": "”Parken. Gunga. Mormor.”"
+    },
+    "secure": {
+     "shows": "Barnet hörs, tittar på de andra och säger hela meningar.",
+     "example": "”Vi gungade jättehögt.”"
+    },
     "next": {
      "notYet": "Lektion 2 ”Mitt namn”: säga sitt namn och en sak om sig själv i ringen, högt och tydligt.",
      "nearly": "Lektion 4 ”Ord i meningen”: klappa orden i en hel mening och säga den efter läraren.",
@@ -83,9 +108,18 @@
     "id": "innehall",
     "name": "Berätta om saken så att andra förstår",
     "kind": "content",
-    "notYet": { "shows": "Barnet visar saken men säger bara vad den heter.", "example": "”Det är en bil.”" },
-    "nearly": { "shows": "Barnet berättar vad saken är och en sak till, men inte varför den är viktig.", "example": "”Det är min bil. Den är röd.”" },
-    "secure": { "shows": "Barnet berättar vad det är, var den kommer ifrån och varför barnet tycker om den.", "example": "”Den här bilen fick jag av morfar. Jag tycker om den för att dörrarna går att öppna.”" },
+    "notYet": {
+     "shows": "Barnet visar saken men säger bara vad den heter.",
+     "example": "”Det är en bil.”"
+    },
+    "nearly": {
+     "shows": "Barnet berättar vad saken är och en sak till, men inte varför den är viktig.",
+     "example": "”Det är min bil. Den är röd.”"
+    },
+    "secure": {
+     "shows": "Barnet berättar vad det är, var den kommer ifrån och varför barnet tycker om den.",
+     "example": "”Den här bilen fick jag av morfar. Jag tycker om den för att dörrarna går att öppna.”"
+    },
     "next": {
      "notYet": "Lektion 6 ”Visa och berätta”: använd frågekorten Vad? Varifrån? Varför? och svara på en fråga i taget.",
      "nearly": "Lektion 6: lägg till en mening som börjar med ”Jag tycker om den för att …”.",
@@ -97,9 +131,18 @@
     "name": "Svara på en fråga",
     "kind": "content",
     "label": "Svara",
-    "notYet": { "shows": "Barnet svarar inte på kompisens fråga, eller svarar på något annat.", "example": "Fråga: ”Var köpte du den?” Svar: ”Jag har en hund.”" },
-    "nearly": { "shows": "Barnet svarar med ett ord.", "example": "”Affären.”" },
-    "secure": { "shows": "Barnet svarar på frågan med en hel mening och lite mer.", "example": "”Vi köpte den i en affär i stan, när vi var där i somras.”" },
+    "notYet": {
+     "shows": "Barnet svarar inte på kompisens fråga, eller svarar på något annat.",
+     "example": "Fråga: ”Var köpte du den?” Svar: ”Jag har en hund.”"
+    },
+    "nearly": {
+     "shows": "Barnet svarar med ett ord.",
+     "example": "”Affären.”"
+    },
+    "secure": {
+     "shows": "Barnet svarar på frågan med en hel mening och lite mer.",
+     "example": "”Vi köpte den i en affär i stan, när vi var där i somras.”"
+    },
     "next": {
      "notYet": "Lektion 1 ”Lyssna, vänta och bygga vidare”: upprepa kompisens fråga innan du svarar.",
      "nearly": "Lektion 1: svara med en hel mening som börjar med orden i frågan.",
@@ -111,9 +154,18 @@
     "name": "Prata tydligt till hela klassen",
     "kind": "conventions",
     "label": "Prata tydligt",
-    "notYet": { "shows": "Så tyst eller otydligt att klassen inte förstår.", "example": "Pratar ner i golvet." },
-    "nearly": { "shows": "Barnet hörs men tittar bara på läraren, eller pratar mycket fort.", "example": "Tittar bara på läraren hela tiden." },
-    "secure": { "shows": "Barnet hörs i hela rummet, tittar på klassen och pratar lugnt.", "example": "Håller upp saken så att alla ser och väntar tills det är tyst." },
+    "notYet": {
+     "shows": "Så tyst eller otydligt att klassen inte förstår.",
+     "example": "Pratar ner i golvet."
+    },
+    "nearly": {
+     "shows": "Barnet hörs men tittar bara på läraren, eller pratar mycket fort.",
+     "example": "Tittar bara på läraren hela tiden."
+    },
+    "secure": {
+     "shows": "Barnet hörs i hela rummet, tittar på klassen och pratar lugnt.",
+     "example": "Håller upp saken så att alla ser och väntar tills det är tyst."
+    },
     "next": {
      "notYet": "Lektion 6: berätta först för en kompis, sedan för en liten grupp.",
      "nearly": "Lektion 6: öva att titta på tre kompisar under berättelsen.",
@@ -135,9 +187,18 @@
     "id": "ordning",
     "name": "Berätta i ordning",
     "kind": "content",
-    "notYet": { "shows": "Ett ord eller en mening, eller meningar utan ordning.", "example": "Jag var i paken." },
-    "nearly": { "shows": "Två saker som hände, men inget slut, eller så hoppar ordningen.", "example": "Jag var i paken. Jag gungade." },
-    "secure": { "shows": "Början, mitten och slutet i rätt ordning.", "example": "Jag var i paken med pappa. Sen gungade vi. Sist åt vi glas." },
+    "notYet": {
+     "shows": "Ett ord eller en mening, eller meningar utan ordning.",
+     "example": "Jag var i paken."
+    },
+    "nearly": {
+     "shows": "Två saker som hände, men inget slut, eller så hoppar ordningen.",
+     "example": "Jag var i paken. Jag gungade."
+    },
+    "secure": {
+     "shows": "Början, mitten och slutet i rätt ordning.",
+     "example": "Jag var i paken med pappa. Sen gungade vi. Sist åt vi glas."
+    },
     "next": {
      "notYet": "Lektion 4 ”Min berättelse i tre bilder”: rita tre bilder först: början, mitten, slutet.",
      "nearly": "Lektion 4: skriv en mening till varje bild med ”Först …”, ”Sen …”, ”Sist …”.",
@@ -148,9 +209,18 @@
     "id": "vem",
     "name": "Berätta vem och vad",
     "kind": "content",
-    "notYet": { "shows": "Man får inte veta vem som var med eller vad som hände.", "example": "Det var kul." },
-    "nearly": { "shows": "Vad som hände står där, men inte vem som var med eller var det var.", "example": "Vi gungade och åkte rutchkana." },
-    "secure": { "shows": "Vem, var och vad som hände står i texten.", "example": "Jag och Ali var i snön. Vi byggde en snögubbe." },
+    "notYet": {
+     "shows": "Man får inte veta vem som var med eller vad som hände.",
+     "example": "Det var kul."
+    },
+    "nearly": {
+     "shows": "Vad som hände står där, men inte vem som var med eller var det var.",
+     "example": "Vi gungade och åkte rutchkana."
+    },
+    "secure": {
+     "shows": "Vem, var och vad som hände står i texten.",
+     "example": "Jag och Ali var i snön. Vi byggde en snögubbe."
+    },
     "next": {
      "notYet": "Lektion 2 ”Skriva om mig själv”: börja med ”Jag …” och skriv en sak som du gjorde.",
      "nearly": "Lektion 5: fråga ”Vem var med? Var var ni?” och lägg till svaret i texten.",
@@ -161,9 +231,18 @@
     "id": "skriva",
     "name": "Mellanrum, stor bokstav och punkt",
     "kind": "conventions",
-    "notYet": { "shows": "Orden sitter ihop och det finns ingen punkt.", "example": "jagvaripaken" },
-    "nearly": { "shows": "Mellanrum mellan orden, men punkt eller stor bokstav saknas ofta.", "example": "jag var i paken sen gungade vi" },
-    "secure": { "shows": "Mellanrum mellan orden, och de flesta meningar börjar med stor bokstav och slutar med punkt.", "example": "Jag var i paken. Sen gungade vi." },
+    "notYet": {
+     "shows": "Orden sitter ihop och det finns ingen punkt.",
+     "example": "jagvaripaken"
+    },
+    "nearly": {
+     "shows": "Mellanrum mellan orden, men punkt eller stor bokstav saknas ofta.",
+     "example": "jag var i paken sen gungade vi"
+    },
+    "secure": {
+     "shows": "Mellanrum mellan orden, och de flesta meningar börjar med stor bokstav och slutar med punkt.",
+     "example": "Jag var i paken. Sen gungade vi."
+    },
     "next": {
      "notYet": "Lektion 1 ”Mellanrum mellan orden”: lägg ett finger efter varje ord när du skriver.",
      "nearly": "Lektion 5: läs texten högt och sätt en punkt där rösten stannar.",
@@ -194,9 +273,18 @@
     "id": "innehall",
     "name": "Berätta det viktigaste om ämnet",
     "kind": "content",
-    "notYet": { "shows": "Barnet säger vad ämnet är och inte mer.", "example": "”Mitt favoritdjur är katten.”" },
-    "nearly": { "shows": "Barnet berättar en eller två saker, men hoppar mellan dem.", "example": "”Katter är söta. De äter mat. Min kompis har en katt.”" },
-    "secure": { "shows": "Barnet berättar tre saker i en tydlig ordning och avslutar.", "example": "”Katter bor ofta hemma hos människor. De äter kattmat och ibland möss. De har mjuk päls och långa morrhår. Därför är katten mitt favoritdjur.”" },
+    "notYet": {
+     "shows": "Barnet säger vad ämnet är och inte mer.",
+     "example": "”Mitt favoritdjur är katten.”"
+    },
+    "nearly": {
+     "shows": "Barnet berättar en eller två saker, men hoppar mellan dem.",
+     "example": "”Katter är söta. De äter mat. Min kompis har en katt.”"
+    },
+    "secure": {
+     "shows": "Barnet berättar tre saker i en tydlig ordning och avslutar.",
+     "example": "”Katter bor ofta hemma hos människor. De äter kattmat och ibland möss. De har mjuk päls och långa morrhår. Därför är katten mitt favoritdjur.”"
+    },
     "next": {
      "notYet": "Lektion 4 ”Min första presentation”: fyll i stödorden: var det bor, vad det äter, hur det ser ut.",
      "nearly": "Lektion 4: säg stödorden i samma ordning som på kortet och avsluta med ”Därför …”.",
@@ -208,9 +296,18 @@
     "name": "Svara på en fråga",
     "kind": "content",
     "label": "Svara",
-    "notYet": { "shows": "Barnet svarar inte eller svarar på något annat.", "example": "Fråga: ”Hur gammal blir en katt?” Svar: ”Jag vet inte.”" },
-    "nearly": { "shows": "Barnet svarar kort, utan att förklara.", "example": "”Gammal.”" },
-    "secure": { "shows": "Barnet svarar på frågan och förklarar lite mer.", "example": "”Jag tror femton år, för vår katt är tolv och den är fortfarande pigg.”" },
+    "notYet": {
+     "shows": "Barnet svarar inte eller svarar på något annat.",
+     "example": "Fråga: ”Hur gammal blir en katt?” Svar: ”Jag vet inte.”"
+    },
+    "nearly": {
+     "shows": "Barnet svarar kort, utan att förklara.",
+     "example": "”Gammal.”"
+    },
+    "secure": {
+     "shows": "Barnet svarar på frågan och förklarar lite mer.",
+     "example": "”Jag tror femton år, för vår katt är tolv och den är fortfarande pigg.”"
+    },
     "next": {
      "notYet": "Lektion 5 ”Lyssna och ge en kommentar”: upprepa frågan innan du svarar.",
      "nearly": "Lektion 1 ”Samtal i grupp”: svara med ”Jag tror … för att …”.",
@@ -222,9 +319,18 @@
     "name": "Prata tydligt och titta på publiken",
     "kind": "conventions",
     "label": "Prata tydligt",
-    "notYet": { "shows": "Så tyst eller otydligt att klassen inte förstår, eller barnet läser bara upp från lappen.", "example": "Läser stödorden tyst för sig själv." },
-    "nearly": { "shows": "Barnet hörs men tittar mest på lappen eller pratar mycket fort.", "example": "Tittar på lappen nästan hela tiden." },
-    "secure": { "shows": "Barnet hörs i hela rummet, tittar upp och pratar lugnt med pauser.", "example": "Tittar upp mellan stödorden och väntar på att alla lyssnar." },
+    "notYet": {
+     "shows": "Så tyst eller otydligt att klassen inte förstår, eller barnet läser bara upp från lappen.",
+     "example": "Läser stödorden tyst för sig själv."
+    },
+    "nearly": {
+     "shows": "Barnet hörs men tittar mest på lappen eller pratar mycket fort.",
+     "example": "Tittar på lappen nästan hela tiden."
+    },
+    "secure": {
+     "shows": "Barnet hörs i hela rummet, tittar upp och pratar lugnt med pauser.",
+     "example": "Tittar upp mellan stödorden och väntar på att alla lyssnar."
+    },
     "next": {
      "notYet": "Lektion 4: öva presentationen för en kompis först, med bara tre stödord.",
      "nearly": "Lektion 4: titta upp efter varje stödord.",
@@ -246,9 +352,18 @@
     "id": "delar",
     "name": "Inledning, händelse och avslutning",
     "kind": "content",
-    "notYet": { "shows": "Bara en del, oftast bara början, eller meningar utan ordning.", "example": "Det var en gång en igelkott. Den hette Pigg." },
-    "nearly": { "shows": "Inledning och händelse, men avslutningen saknas eller kommer för snabbt.", "example": "Det var en gång en igelkott. Den gick vilse i skogen. Slut." },
-    "secure": { "shows": "Alla tre delarna: vem, var och när i inledningen, ett problem i händelsen och en lösning i avslutningen.", "example": "En kväll gick igelkotten Pigg ut för att leta mat. Plötsligt visste han inte var han var. Till slut hörde han sin mamma ropa och sprang hem." },
+    "notYet": {
+     "shows": "Bara en del, oftast bara början, eller meningar utan ordning.",
+     "example": "Det var en gång en igelkott. Den hette Pigg."
+    },
+    "nearly": {
+     "shows": "Inledning och händelse, men avslutningen saknas eller kommer för snabbt.",
+     "example": "Det var en gång en igelkott. Den gick vilse i skogen. Slut."
+    },
+    "secure": {
+     "shows": "Alla tre delarna: vem, var och när i inledningen, ett problem i händelsen och en lösning i avslutningen.",
+     "example": "En kväll gick igelkotten Pigg ut för att leta mat. Plötsligt visste han inte var han var. Till slut hörde han sin mamma ropa och sprang hem."
+    },
     "next": {
      "notYet": "Lektion 3 ”Planera berättelsen med en berättelsekarta”: rita en ruta för varje del innan du skriver.",
      "nearly": "Lektion 1 ”Berättelsens tre delar”: skriv en avslutning som löser problemet.",
@@ -259,9 +374,18 @@
     "id": "person",
     "name": "Beskriva personen",
     "kind": "content",
-    "notYet": { "shows": "Man får inte veta något om huvudpersonen utom namnet.", "example": "Pigg gick ut." },
-    "nearly": { "shows": "Hur personen ser ut står där, men inte hur den är eller känner sig.", "example": "Pigg var liten och hade taggar." },
-    "secure": { "shows": "Hur personen ser ut och hur den är eller känner sig, gärna visat med något den gör.", "example": "Pigg var liten och nyfiken. Han nosade under varje löv." },
+    "notYet": {
+     "shows": "Man får inte veta något om huvudpersonen utom namnet.",
+     "example": "Pigg gick ut."
+    },
+    "nearly": {
+     "shows": "Hur personen ser ut står där, men inte hur den är eller känner sig.",
+     "example": "Pigg var liten och hade taggar."
+    },
+    "secure": {
+     "shows": "Hur personen ser ut och hur den är eller känner sig, gärna visat med något den gör.",
+     "example": "Pigg var liten och nyfiken. Han nosade under varje löv."
+    },
     "next": {
      "notYet": "Lektion 2 ”Personbeskrivning”: skriv två saker om hur personen ser ut.",
      "nearly": "Lektion 2: skriv en mening som visar hur personen är, genom något den gör.",
@@ -272,9 +396,18 @@
     "id": "skriva",
     "name": "Stor bokstav, punkt och stavning",
     "kind": "conventions",
-    "notYet": { "shows": "Få punkter och små bokstäver i början av meningarna; många vanliga ord är felstavade.", "example": "pig gick ut han var hungri" },
-    "nearly": { "shows": "De flesta meningar har punkt, men stor bokstav saknas ibland och några övade ord är felstavade.", "example": "Pig gick ut. han var hungrig." },
-    "secure": { "shows": "Meningarna börjar med stor bokstav och slutar med punkt; de övade orden är rätt stavade.", "example": "Pigg gick ut. Han var hungrig." },
+    "notYet": {
+     "shows": "Få punkter och små bokstäver i början av meningarna; många vanliga ord är felstavade.",
+     "example": "pig gick ut han var hungri"
+    },
+    "nearly": {
+     "shows": "De flesta meningar har punkt, men stor bokstav saknas ibland och några övade ord är felstavade.",
+     "example": "Pig gick ut. han var hungrig."
+    },
+    "secure": {
+     "shows": "Meningarna börjar med stor bokstav och slutar med punkt; de övade orden är rätt stavade.",
+     "example": "Pigg gick ut. Han var hungrig."
+    },
     "next": {
      "notYet": "Lektion 5: läs texten högt och sätt en punkt där rösten stannar.",
      "nearly": "Lektion 5: ringa in första bokstaven i varje mening och kolla att den är stor.",
@@ -306,9 +439,18 @@
     "name": "Läsa med flyt",
     "kind": "content",
     "label": "Flyt",
-    "notYet": { "shows": "Barnet ljudar många ord eller läser ord för ord, med långa stopp.", "example": "”Det … var … fre-dag … ef-ter-mid-dag …”" },
-    "nearly": { "shows": "Barnet läser de flesta ord direkt, men stannar och ljudar vid längre ord.", "example": "”Det var fredag eftermiddag, och Ida letade i hela … hal-len.”" },
-    "secure": { "shows": "Barnet läser i jämn takt, ungefär som när man pratar, och rättar själv ett ord som blev fel.", "example": "Läser ”Det var fredag eftermiddag, och Ida letade i hela hallen.” utan att stanna." },
+    "notYet": {
+     "shows": "Barnet ljudar många ord eller läser ord för ord, med långa stopp.",
+     "example": "”Det … var … fre-dag … ef-ter-mid-dag …”"
+    },
+    "nearly": {
+     "shows": "Barnet läser de flesta ord direkt, men stannar och ljudar vid längre ord.",
+     "example": "”Det var fredag eftermiddag, och Ida letade i hela … hal-len.”"
+    },
+    "secure": {
+     "shows": "Barnet läser i jämn takt, ungefär som när man pratar, och rättar själv ett ord som blev fel.",
+     "example": "Läser ”Det var fredag eftermiddag, och Ida letade i hela hallen.” utan att stanna."
+    },
     "next": {
      "notYet": "Lektion 1 ”Läsa med flyt och inlevelse”: läs samma stycke tre gånger, med läsbågar under varje fras.",
      "nearly": "Lektion 1: rita läsbågar under stycket och läs en båge i taget utan att stanna.",
@@ -320,9 +462,18 @@
     "name": "Pausa vid punkt och komma",
     "kind": "conventions",
     "label": "Pauser",
-    "notYet": { "shows": "Barnet läser förbi punkterna utan att stanna, så att meningarna flyter ihop.", "example": "”… i skolan svarade storebror Kasper Ida suckade hon ville inte …”" },
-    "nearly": { "shows": "Barnet stannar vid de flesta punkter, men inte vid komma eller före en ny replik.", "example": "Stannar efter ”Ida suckade.” men läser ”eftermiddag och Ida letade” i ett andetag." },
-    "secure": { "shows": "Barnet gör en kort paus vid komma och en längre vid punkt, så att man hör var meningen slutar.", "example": "”Ida suckade. (paus) Hon ville inte gå tillbaka till skolan.”" },
+    "notYet": {
+     "shows": "Barnet läser förbi punkterna utan att stanna, så att meningarna flyter ihop.",
+     "example": "”… i skolan svarade storebror Kasper Ida suckade hon ville inte …”"
+    },
+    "nearly": {
+     "shows": "Barnet stannar vid de flesta punkter, men inte vid komma eller före en ny replik.",
+     "example": "Stannar efter ”Ida suckade.” men läser ”eftermiddag och Ida letade” i ett andetag."
+    },
+    "secure": {
+     "shows": "Barnet gör en kort paus vid komma och en längre vid punkt, så att man hör var meningen slutar.",
+     "example": "”Ida suckade. (paus) Hon ville inte gå tillbaka till skolan.”"
+    },
     "next": {
      "notYet": "Lektion 1: ringa in punkterna i texten och stanna ett ögonblick vid varje punkt när du läser.",
      "nearly": "Lektion 1: läs stycket för en kompis som säger ”paus” vid varje komma.",
@@ -334,9 +485,18 @@
     "name": "Läsa med inlevelse",
     "kind": "content",
     "label": "Inlevelse",
-    "notYet": { "shows": "Barnet läser allt med samma röst; frågor och repliker låter som resten av texten.", "example": "”Har någon sett min röda mössa ropade hon” med samma ton som resten." },
-    "nearly": { "shows": "Barnet låter en fråga låta som en fråga, men ett rop eller en viskning låter som resten.", "example": "Frågan låter som en fråga, men ”– Bamse! viskade Ida” läses högt." },
-    "secure": { "shows": "Rösten följer texten: en fråga låter som en fråga, ett rop högt och en viskning tyst.", "example": "Läser ”– Bamse! viskade Ida” tyst och ”– Har någon sett min röda mössa?” som en fråga." },
+    "notYet": {
+     "shows": "Barnet läser allt med samma röst; frågor och repliker låter som resten av texten.",
+     "example": "”Har någon sett min röda mössa ropade hon” med samma ton som resten."
+    },
+    "nearly": {
+     "shows": "Barnet låter en fråga låta som en fråga, men ett rop eller en viskning låter som resten.",
+     "example": "Frågan låter som en fråga, men ”– Bamse! viskade Ida” läses högt."
+    },
+    "secure": {
+     "shows": "Rösten följer texten: en fråga låter som en fråga, ett rop högt och en viskning tyst.",
+     "example": "Läser ”– Bamse! viskade Ida” tyst och ”– Har någon sett min röda mössa?” som en fråga."
+    },
     "next": {
      "notYet": "Lektion 1: läs bara replikerna och säg dem som personen säger dem.",
      "nearly": "Lektion 3 ”Vad känner huvudpersonen?”: tänk på hur personen känner sig innan du läser repliken.",
@@ -358,9 +518,18 @@
     "id": "delar",
     "name": "Inledning, problem, lösning och slut",
     "kind": "content",
-    "notYet": { "shows": "Bara en början, eller händelser utan problem och utan slut.", "example": "Elsa gick upp på vinden. Där var det dammigt. Hon hittade en karta." },
-    "nearly": { "shows": "Ett problem och en lösning finns, men inledningen säger bara vem det handlar om, eller slutet kommer plötsligt.", "example": "Elsa hittade en karta. Den visade en skatt i trädgården. Hon grävde och hittade den. Slut." },
-    "secure": { "shows": "En inledning som väcker intresse, ett problem, en lösning och ett slut som hänger ihop med början; sambandsord för berättelsen framåt.", "example": "Knarr! Trappan knakade när Elsa smög upp på vinden. … Till slut låg en rostig låda i hålet, och i den fanns mormors gamla dagbok." },
+    "notYet": {
+     "shows": "Bara en början, eller händelser utan problem och utan slut.",
+     "example": "Elsa gick upp på vinden. Där var det dammigt. Hon hittade en karta."
+    },
+    "nearly": {
+     "shows": "Ett problem och en lösning finns, men inledningen säger bara vem det handlar om, eller slutet kommer plötsligt.",
+     "example": "Elsa hittade en karta. Den visade en skatt i trädgården. Hon grävde och hittade den. Slut."
+    },
+    "secure": {
+     "shows": "En inledning som väcker intresse, ett problem, en lösning och ett slut som hänger ihop med början; sambandsord för berättelsen framåt.",
+     "example": "Knarr! Trappan knakade när Elsa smög upp på vinden. … Till slut låg en rostig låda i hålet, och i den fanns mormors gamla dagbok."
+    },
     "next": {
      "notYet": "Lektion 5 ”Skriva en berättelse från plan till text”: skriv en rad för varje del i planen innan du skriver.",
      "nearly": "Lektion 1 ”En inledning som väcker intresse”: börja med ett ljud, en fråga, platsen eller en person.",
@@ -371,9 +540,18 @@
     "id": "miljo",
     "name": "Beskriva miljön",
     "kind": "content",
-    "notYet": { "shows": "Man får inte veta var berättelsen händer.", "example": "Hon hittade en karta." },
-    "nearly": { "shows": "Platsen nämns, men läsaren får inte se, höra eller känna den.", "example": "Elsa var på vinden." },
-    "secure": { "shows": "Platsen beskrivs med minst två sinnen, så att läsaren ser den framför sig.", "example": "Vinden var mörk och luktade damm. Det knakade i golvet när hon gick." },
+    "notYet": {
+     "shows": "Man får inte veta var berättelsen händer.",
+     "example": "Hon hittade en karta."
+    },
+    "nearly": {
+     "shows": "Platsen nämns, men läsaren får inte se, höra eller känna den.",
+     "example": "Elsa var på vinden."
+    },
+    "secure": {
+     "shows": "Platsen beskrivs med minst två sinnen, så att läsaren ser den framför sig.",
+     "example": "Vinden var mörk och luktade damm. Det knakade i golvet när hon gick."
+    },
     "next": {
      "notYet": "Lektion 2 ”Var är vi? Beskriva miljön med sinnena”: skriv var och när berättelsen händer.",
      "nearly": "Lektion 2: skriv en sak du ser och en sak du hör på platsen.",
@@ -384,9 +562,18 @@
     "id": "skriva",
     "name": "Repliker, stor bokstav och punkt",
     "kind": "conventions",
-    "notYet": { "shows": "Meningar utan punkt och stor bokstav; det någon säger står inte som replik.", "example": "elsa sa titta en karta sen sprang hon ner" },
-    "nearly": { "shows": "De flesta meningar har stor bokstav och punkt, men repliker saknar talstreck eller står mitt i texten.", "example": "Elsa sa titta en karta. Hon sprang ner till mamma." },
-    "secure": { "shows": "Meningarna börjar med stor bokstav och slutar med punkt, frågetecken eller utropstecken; varje replik står på egen rad efter ett talstreck.", "example": "– Titta, en karta! ropade Elsa." },
+    "notYet": {
+     "shows": "Meningar utan punkt och stor bokstav; det någon säger står inte som replik.",
+     "example": "elsa sa titta en karta sen sprang hon ner"
+    },
+    "nearly": {
+     "shows": "De flesta meningar har stor bokstav och punkt, men repliker saknar talstreck eller står mitt i texten.",
+     "example": "Elsa sa titta en karta. Hon sprang ner till mamma."
+    },
+    "secure": {
+     "shows": "Meningarna börjar med stor bokstav och slutar med punkt, frågetecken eller utropstecken; varje replik står på egen rad efter ett talstreck.",
+     "example": "– Titta, en karta! ropade Elsa."
+    },
     "next": {
      "notYet": "Lektion 4 ”Repliker: när personerna pratar”: skriv det personen säger på en egen rad efter ett streck.",
      "nearly": "Lektion 4: byt rad och sätt ett talstreck varje gång någon ny pratar.",
@@ -408,9 +595,18 @@
     "id": "sagodrag",
     "name": "Sagans kännetecken",
     "kind": "content",
-    "notYet": { "shows": "Berättelsen har inga sagodrag: ingen sagobörjan, ingen trolldom och ingen god och ond.", "example": "Lisa fick en nyckel. Hon gick hem." },
-    "nearly": { "shows": "Ett eller två sagodrag, till exempel en sagobörjan och ett magiskt föremål.", "example": "Det var en gång en flicka som hette Lisa. En gumma gav henne en magisk nyckel." },
-    "secure": { "shows": "Flera sagodrag: en sagobörjan, en god hjälte och en ond motståndare, trolldom och ett lyckligt slut.", "example": "Det var en gång en fattig flicka som hette Lisa. … Den elaka häxan försvann, och Lisa levde lycklig i alla sina dagar." },
+    "notYet": {
+     "shows": "Berättelsen har inga sagodrag: ingen sagobörjan, ingen trolldom och ingen god och ond.",
+     "example": "Lisa fick en nyckel. Hon gick hem."
+    },
+    "nearly": {
+     "shows": "Ett eller två sagodrag, till exempel en sagobörjan och ett magiskt föremål.",
+     "example": "Det var en gång en flicka som hette Lisa. En gumma gav henne en magisk nyckel."
+    },
+    "secure": {
+     "shows": "Flera sagodrag: en sagobörjan, en god hjälte och en ond motståndare, trolldom och ett lyckligt slut.",
+     "example": "Det var en gång en fattig flicka som hette Lisa. … Den elaka häxan försvann, och Lisa levde lycklig i alla sina dagar."
+    },
     "next": {
      "notYet": "Lektion 1 ”Folksagans kännetecken”: ringa in kännetecknen i en saga ni har läst.",
      "nearly": "Lektion 3 ”Skriva en egen saga”: välj en motståndare och ett magiskt föremål i planeraren.",
@@ -421,9 +617,18 @@
     "id": "handling",
     "name": "Tre försök och ett slut",
     "kind": "content",
-    "notYet": { "shows": "Händelserna hänger inte ihop, och sagan tar slut utan att problemet löses.", "example": "Lisa gick till skogen. Hon såg en fågel. Slut." },
-    "nearly": { "shows": "Hjälten försöker lösa problemet, men bara en gång, eller slutet kommer plötsligt.", "example": "Lisa öppnade dörren med nyckeln, och sedan var hon hemma." },
-    "secure": { "shows": "Hjälten försöker tre gånger, och det sista försöket löser problemet i ett slut som hänger ihop med början.", "example": "Den första dörren var låst, och bakom den andra satt en drake. Men den tredje dörren gick upp, och där satt hennes bror." },
+    "notYet": {
+     "shows": "Händelserna hänger inte ihop, och sagan tar slut utan att problemet löses.",
+     "example": "Lisa gick till skogen. Hon såg en fågel. Slut."
+    },
+    "nearly": {
+     "shows": "Hjälten försöker lösa problemet, men bara en gång, eller slutet kommer plötsligt.",
+     "example": "Lisa öppnade dörren med nyckeln, och sedan var hon hemma."
+    },
+    "secure": {
+     "shows": "Hjälten försöker tre gånger, och det sista försöket löser problemet i ett slut som hänger ihop med början.",
+     "example": "Den första dörren var låst, och bakom den andra satt en drake. Men den tredje dörren gick upp, och där satt hennes bror."
+    },
     "next": {
      "notYet": "Lektion 3: skriv en mening för varje rad i planeraren innan du skriver sagan.",
      "nearly": "Lektion 3: lägg till två försök som misslyckas innan det tredje lyckas.",
@@ -434,9 +639,18 @@
     "id": "skriva",
     "name": "Stor bokstav, punkt och stavning",
     "kind": "conventions",
-    "notYet": { "shows": "Få punkter och små bokstäver i början av meningarna; många vanliga ord är felstavade.", "example": "det var en gång en flika som hete lisa hon fik en nykel" },
-    "nearly": { "shows": "De flesta meningar har stor bokstav och punkt, men några övade ord är felstavade.", "example": "Det var en gång en flicka som hette Lisa. Hon fik en nyckel ocksa." },
-    "secure": { "shows": "Meningarna börjar med stor bokstav och slutar med punkt, frågetecken eller utropstecken, och de övade orden är rätt stavade.", "example": "Det var en gång en flicka som hette Lisa. Hon fick en nyckel av en gumma." },
+    "notYet": {
+     "shows": "Få punkter och små bokstäver i början av meningarna; många vanliga ord är felstavade.",
+     "example": "det var en gång en flika som hete lisa hon fik en nykel"
+    },
+    "nearly": {
+     "shows": "De flesta meningar har stor bokstav och punkt, men några övade ord är felstavade.",
+     "example": "Det var en gång en flicka som hette Lisa. Hon fik en nyckel ocksa."
+    },
+    "secure": {
+     "shows": "Meningarna börjar med stor bokstav och slutar med punkt, frågetecken eller utropstecken, och de övade orden är rätt stavade.",
+     "example": "Det var en gång en flicka som hette Lisa. Hon fick en nyckel av en gumma."
+    },
     "next": {
      "notYet": "Lektion 3: läs sagan högt och sätt en punkt där rösten stannar.",
      "nearly": "Lektion 3: stryk under fem ord du är osäker på och kontrollera dem med en kompis.",
@@ -458,9 +672,18 @@
     "id": "delar",
     "name": "Rubrik, inledning och mellanrubriker",
     "kind": "content",
-    "notYet": { "shows": "Texten har ingen rubrik och inga delar; all fakta står i en lång rad.", "example": "älgen är stor den har långa ben den äter blad" },
-    "nearly": { "shows": "Texten har en rubrik och en inledning, men inga mellanrubriker, eller fakta står under fel mellanrubrik.", "example": "Älgen. Älgen är det största djuret i skogen. Den har långa ben och äter blad och kvistar." },
-    "secure": { "shows": "En rubrik, en inledning som säger vad texten handlar om och minst två delar med mellanrubriker där fakta hör hemma.", "example": "Älgen. Älgen är det största djuret i Sveriges skogar. Utseende: Älgen har långa ben … Föda: På sommaren äter den blad …" },
+    "notYet": {
+     "shows": "Texten har ingen rubrik och inga delar; all fakta står i en lång rad.",
+     "example": "älgen är stor den har långa ben den äter blad"
+    },
+    "nearly": {
+     "shows": "Texten har en rubrik och en inledning, men inga mellanrubriker, eller fakta står under fel mellanrubrik.",
+     "example": "Älgen. Älgen är det största djuret i skogen. Den har långa ben och äter blad och kvistar."
+    },
+    "secure": {
+     "shows": "En rubrik, en inledning som säger vad texten handlar om och minst två delar med mellanrubriker där fakta hör hemma.",
+     "example": "Älgen. Älgen är det största djuret i Sveriges skogar. Utseende: Älgen har långa ben … Föda: På sommaren äter den blad …"
+    },
     "next": {
      "notYet": "Lektion 7 ”Skriva en faktatext med egna ord”: skriv rubriken och tre mellanrubriker innan du skriver texten.",
      "nearly": "Lektion 5 ”Stödord: anteckna det viktigaste”: sortera stödorden under rätt mellanrubrik.",
@@ -471,9 +694,18 @@
     "id": "egna",
     "name": "Fakta med egna ord",
     "kind": "content",
-    "notYet": { "shows": "Barnet skriver bara av stödorden, eller skriver om något annat än ämnet.", "example": "största djuret i skogen, långa ben" },
-    "nearly": { "shows": "Barnet gör hela meningar av några stödord, men flera stödord saknas.", "example": "Älgen är det största djuret i skogen. Den har långa ben." },
-    "secure": { "shows": "Barnet gör egna hela meningar av nästan alla stödord och förklarar ett ord som läsaren kanske inte kan.", "example": "Älgen äter blad på sommaren och kvistar och bark på vintern. En älgunge kallas kalv, och den föds i maj." },
+    "notYet": {
+     "shows": "Barnet skriver bara av stödorden, eller skriver om något annat än ämnet.",
+     "example": "största djuret i skogen, långa ben"
+    },
+    "nearly": {
+     "shows": "Barnet gör hela meningar av några stödord, men flera stödord saknas.",
+     "example": "Älgen är det största djuret i skogen. Den har långa ben."
+    },
+    "secure": {
+     "shows": "Barnet gör egna hela meningar av nästan alla stödord och förklarar ett ord som läsaren kanske inte kan.",
+     "example": "Älgen äter blad på sommaren och kvistar och bark på vintern. En älgunge kallas kalv, och den föds i maj."
+    },
     "next": {
      "notYet": "Lektion 5: säg en hel mening högt för varje stödord innan du skriver den.",
      "nearly": "Lektion 5: bocka av stödorden när du har använt dem.",
@@ -484,9 +716,18 @@
     "id": "skriva",
     "name": "Stor bokstav, punkt och stavning",
     "kind": "conventions",
-    "notYet": { "shows": "Få punkter och små bokstäver i början av meningarna; många vanliga ord är felstavade.", "example": "älgen är stor den äter blad dom är bruna" },
-    "nearly": { "shows": "De flesta meningar har stor bokstav och punkt, men några övade ord är felstavade.", "example": "Älgen är stor. Den äter ockso bark på vintern." },
-    "secure": { "shows": "Meningarna börjar med stor bokstav och slutar med punkt, frågetecken eller utropstecken, och de övade orden är rätt stavade.", "example": "Älgen är stor. Den äter också bark på vintern." },
+    "notYet": {
+     "shows": "Få punkter och små bokstäver i början av meningarna; många vanliga ord är felstavade.",
+     "example": "älgen är stor den äter blad dom är bruna"
+    },
+    "nearly": {
+     "shows": "De flesta meningar har stor bokstav och punkt, men några övade ord är felstavade.",
+     "example": "Älgen är stor. Den äter ockso bark på vintern."
+    },
+    "secure": {
+     "shows": "Meningarna börjar med stor bokstav och slutar med punkt, frågetecken eller utropstecken, och de övade orden är rätt stavade.",
+     "example": "Älgen är stor. Den äter också bark på vintern."
+    },
     "next": {
      "notYet": "Lektion 7: läs texten högt och sätt en punkt där rösten stannar.",
      "nearly": "Lektion 7: kontrollera de vanliga orden med kom-ihåg-listan.",
@@ -518,9 +759,18 @@
     "name": "Inledning, innehåll och avslutning",
     "kind": "content",
     "label": "Ordning",
-    "notYet": { "shows": "Barnet berättar några saker utan ordning och slutar utan avslutning.", "example": "”Katter är söta. De sover mycket. Ja.”" },
-    "nearly": { "shows": "Barnet säger vad presentationen handlar om och berättar fakta, men avslutar inte.", "example": "”Jag ska berätta om katter. De har morrhår och kan se i mörkret.”" },
-    "secure": { "shows": "Barnet börjar med vad presentationen handlar om, berättar några saker i ordning och avslutar tydligt, gärna med en fråga till lyssnarna.", "example": "”Jag ska berätta om katter. … Det var allt om katter. Har ni några frågor?”" },
+    "notYet": {
+     "shows": "Barnet berättar några saker utan ordning och slutar utan avslutning.",
+     "example": "”Katter är söta. De sover mycket. Ja.”"
+    },
+    "nearly": {
+     "shows": "Barnet säger vad presentationen handlar om och berättar fakta, men avslutar inte.",
+     "example": "”Jag ska berätta om katter. De har morrhår och kan se i mörkret.”"
+    },
+    "secure": {
+     "shows": "Barnet börjar med vad presentationen handlar om, berättar några saker i ordning och avslutar tydligt, gärna med en fråga till lyssnarna.",
+     "example": "”Jag ska berätta om katter. … Det var allt om katter. Har ni några frågor?”"
+    },
     "next": {
      "notYet": "Lektion 4 ”Förbereda en presentation med stödord och bild”: gör ett kort för inledning, innehåll och avslutning.",
      "nearly": "Lektion 4: skriv en avslutning på det sista kortet, till exempel ”Det var allt om …”.",
@@ -532,9 +782,18 @@
     "name": "Tala fritt med stödord och bild",
     "kind": "content",
     "label": "Stödord och bild",
-    "notYet": { "shows": "Barnet läser innantill från ett papper och visar ingen bild eller sak.", "example": "Läser en skriven text ord för ord." },
-    "nearly": { "shows": "Barnet använder stödorden men tittar länge ner i korten, eller visar bilden utan att säga något om den.", "example": "Håller upp bilden utan att berätta vad den visar." },
-    "secure": { "shows": "Barnet talar fritt med hjälp av stödorden och visar bilden eller saken när den passar.", "example": "”Här ser ni en katt som ligger i solen. Katter kan sova mer än halva dygnet.”" },
+    "notYet": {
+     "shows": "Barnet läser innantill från ett papper och visar ingen bild eller sak.",
+     "example": "Läser en skriven text ord för ord."
+    },
+    "nearly": {
+     "shows": "Barnet använder stödorden men tittar länge ner i korten, eller visar bilden utan att säga något om den.",
+     "example": "Håller upp bilden utan att berätta vad den visar."
+    },
+    "secure": {
+     "shows": "Barnet talar fritt med hjälp av stödorden och visar bilden eller saken när den passar.",
+     "example": "”Här ser ni en katt som ligger i solen. Katter kan sova mer än halva dygnet.”"
+    },
     "next": {
      "notYet": "Lektion 4: skriv bara några ord på varje kort, inga hela meningar.",
      "nearly": "Lektion 4: bestäm vid vilket kort du ska visa bilden.",
@@ -546,9 +805,18 @@
     "name": "Röst och blick",
     "kind": "conventions",
     "label": "Röst och blick",
-    "notYet": { "shows": "Så tyst eller fort att klassen inte förstår, och barnet tittar inte upp.", "example": "Pratar ner i korten." },
-    "nearly": { "shows": "Barnet hörs, men tittar mest på korten eller pratar mycket fort.", "example": "Tittar upp bara i början och i slutet." },
-    "secure": { "shows": "Barnet hörs i hela rummet, pratar lugnt och tittar på lyssnarna.", "example": "Tittar upp efter varje stödord och väntar tills alla lyssnar." },
+    "notYet": {
+     "shows": "Så tyst eller fort att klassen inte förstår, och barnet tittar inte upp.",
+     "example": "Pratar ner i korten."
+    },
+    "nearly": {
+     "shows": "Barnet hörs, men tittar mest på korten eller pratar mycket fort.",
+     "example": "Tittar upp bara i början och i slutet."
+    },
+    "secure": {
+     "shows": "Barnet hörs i hela rummet, pratar lugnt och tittar på lyssnarna.",
+     "example": "Tittar upp efter varje stödord och väntar tills alla lyssnar."
+    },
     "next": {
      "notYet": "Lektion 5: öva för en kompis som räcker upp handen när du pratar för tyst.",
      "nearly": "Lektion 5: titta på en ny lyssnare efter varje kort.",
@@ -570,9 +838,18 @@
     "id": "delar",
     "name": "Brevets delar",
     "kind": "content",
-    "notYet": { "shows": "Bara innehållet står där: inget datum, ingen hälsning och inget namn.", "example": "Vi har gjort en saga i skolan. Den var rolig." },
-    "nearly": { "shows": "Hälsning och namn finns, men datum eller avslutning saknas.", "example": "Hej mormor! Vi har gjort en saga i skolan. Hanna" },
-    "secure": { "shows": "Datum, hälsning, innehåll, avslutning och namn står där de ska.", "example": "12 mars. Hej mormor! … Hur har du det? Kram från Hanna" },
+    "notYet": {
+     "shows": "Bara innehållet står där: inget datum, ingen hälsning och inget namn.",
+     "example": "Vi har gjort en saga i skolan. Den var rolig."
+    },
+    "nearly": {
+     "shows": "Hälsning och namn finns, men datum eller avslutning saknas.",
+     "example": "Hej mormor! Vi har gjort en saga i skolan. Hanna"
+    },
+    "secure": {
+     "shows": "Datum, hälsning, innehåll, avslutning och namn står där de ska.",
+     "example": "12 mars. Hej mormor! … Hur har du det? Kram från Hanna"
+    },
     "next": {
      "notYet": "Lektion 1 ”Skriva ett brev eller en inbjudan”: skriv brevets fem delar på en lapp och bocka av dem.",
      "nearly": "Lektion 1: skriv datum överst och en avslutning, till exempel ”Hälsningar”, före namnet.",
@@ -583,9 +860,18 @@
     "id": "mottagare",
     "name": "Skriva för mottagaren",
     "kind": "content",
-    "notYet": { "shows": "Brevet svarar inte på uppgiften, eller man förstår inte vem det är till.", "example": "Jag gillar fåglar." },
-    "nearly": { "shows": "Brevet berättar det som uppgiften ber om, men frågan saknas eller orden passar inte mottagaren.", "example": "Hej rektorn! Vi har lärt oss om fåglar. Hej då!" },
-    "secure": { "shows": "Brevet berättar och frågar det som uppgiften ber om, med ord som passar just den mottagaren.", "example": "Hej Karin! Vi har lärt oss att talgoxen äter frön på vintern. Får vi sätta upp ett fågelbord på skolgården? Hälsningar från klass 3B" },
+    "notYet": {
+     "shows": "Brevet svarar inte på uppgiften, eller man förstår inte vem det är till.",
+     "example": "Jag gillar fåglar."
+    },
+    "nearly": {
+     "shows": "Brevet berättar det som uppgiften ber om, men frågan saknas eller orden passar inte mottagaren.",
+     "example": "Hej rektorn! Vi har lärt oss om fåglar. Hej då!"
+    },
+    "secure": {
+     "shows": "Brevet berättar och frågar det som uppgiften ber om, med ord som passar just den mottagaren.",
+     "example": "Hej Karin! Vi har lärt oss att talgoxen äter frön på vintern. Får vi sätta upp ett fågelbord på skolgården? Hälsningar från klass 3B"
+    },
     "next": {
      "notYet": "Lektion 6 ”Tänk på mottagaren när du skriver på nätet”: säg högt vem du skriver till och vad hen behöver veta.",
      "nearly": "Lektion 1: läs brevet som om du vore mottagaren. Vad vill hen veta mer?",
@@ -596,13 +882,1610 @@
     "id": "skriva",
     "name": "Stor bokstav, punkt och stavning",
     "kind": "conventions",
-    "notYet": { "shows": "Få punkter och små bokstäver i början av meningarna; många vanliga ord är felstavade.", "example": "hej mormor vi har bakat bullar i skolan dom var goda" },
-    "nearly": { "shows": "De flesta meningar har stor bokstav och punkt, men några övade ord är felstavade.", "example": "Hej mormor! Vi har bakat bullar i skolan. Dom var mycke goda." },
-    "secure": { "shows": "Meningarna börjar med stor bokstav och slutar med punkt, frågetecken eller utropstecken, och de övade orden är rätt stavade.", "example": "Hej mormor! Vi har bakat bullar i skolan. De var mycket goda." },
+    "notYet": {
+     "shows": "Få punkter och små bokstäver i början av meningarna; många vanliga ord är felstavade.",
+     "example": "hej mormor vi har bakat bullar i skolan dom var goda"
+    },
+    "nearly": {
+     "shows": "De flesta meningar har stor bokstav och punkt, men några övade ord är felstavade.",
+     "example": "Hej mormor! Vi har bakat bullar i skolan. Dom var mycke goda."
+    },
+    "secure": {
+     "shows": "Meningarna börjar med stor bokstav och slutar med punkt, frågetecken eller utropstecken, och de övade orden är rätt stavade.",
+     "example": "Hej mormor! Vi har bakat bullar i skolan. De var mycket goda."
+    },
     "next": {
      "notYet": "Lektion 3 ”Skriva och redigera på dator”: skriv brevet på dator och kontrollera stor bokstav och punkt.",
      "nearly": "Lektion 4 ”Handstil: läsligt och jämnt”: skriv brevet rent och kontrollera de vanliga orden.",
      "secure": "Lektion 3: flytta en mening så att brevet blir tydligare."
+    }
+   }
+  ]
+ },
+ "sv-f-no-teknik-och-var": {
+  "type": "K-749",
+  "level": 2,
+  "taskA": "torn",
+  "taskB": "bro",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Bygg och berätta. Din lärare tittar och lyssnar.",
+  "childNote": "Det här bygger du. Berätta sedan om ditt bygge.",
+  "teacherNote": "Ta två barn i taget vid ett bord med ungefär tio klossar var, några minuter per par. Till bron behövs också en bit kartong och en leksaksbil. Låt barnet få börja om: det är prövandet du tittar efter, inte hur högt eller fint det blir.",
+  "ui": {
+   "observeLine": "Del {part}: Bygg och berätta, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)",
+   "obsScoreTitle": "Det här tittar du efter när barnet bygger",
+   "tpObsPart": "Bygg och berätta"
+  },
+  "points": [
+   {
+    "id": "bygga",
+    "name": "Bygga så att det håller",
+    "kind": "content",
+    "label": "Bygga",
+    "notYet": {
+     "shows": "Barnet lägger klossarna löst och bygget rasar innan det är färdigt.",
+     "example": "Tornet har den minsta klossen underst och faller."
+    },
+    "nearly": {
+     "shows": "Bygget står när barnet släpper det, men inte när man blåser lätt på det eller kör bilen.",
+     "example": "Bron håller, men böjer sig när bilen kommer."
+    },
+    "secure": {
+     "shows": "Bygget står också när man blåser lätt på det eller kör bilen över.",
+     "example": "De bredaste klossarna ligger underst i tornet."
+    },
+    "next": {
+     "notYet": "Lektionen ”Vi bygger torn och broar”: börja med tre breda klossar och känn på dem innan nästa läggs på.",
+     "nearly": "Samma lektion: pröva att vika papperet som ett dragspel eller göra tornets botten bredare.",
+     "secure": "Samma lektion: bygg ett torn och en bro som hör ihop."
+    }
+   },
+   {
+    "id": "prova",
+    "name": "Pröva och ändra",
+    "kind": "content",
+    "label": "Pröva",
+    "notYet": {
+     "shows": "Barnet slutar när något rasar, eller bygger likadant en gång till.",
+     "example": "”Det går inte.”"
+    },
+    "nearly": {
+     "shows": "Barnet ändrar något när en vuxen frågar vad det kan pröva.",
+     "example": "Byter en kloss efter frågan ”Vad händer om du lägger den breda underst?”"
+    },
+    "secure": {
+     "shows": "Barnet ändrar något på egen hand och prövar om det blev bättre.",
+     "example": "Flyttar isär tornen, lägger på kartongen och kör bilen igen."
+    },
+    "next": {
+     "notYet": "Lektionen ”Vi bygger torn och broar”: bygg bredvid barnet, låt ditt torn svaja och fråga vad du ska göra.",
+     "nearly": "Samma lektion: låt barnet säga vad det vill ändra innan det bygger om.",
+     "secure": "Lektionen ”Hur fungerar det? Saker vi använder”: låt barnet undersöka vilken sak som gör ett arbete lättare."
+    }
+   },
+   {
+    "id": "beratta",
+    "name": "Berätta varför bygget håller",
+    "kind": "conventions",
+    "label": "Berätta",
+    "notYet": {
+     "shows": "Barnet visar bygget men säger inget om hur det är gjort.",
+     "example": "”Titta!”"
+    },
+    "nearly": {
+     "shows": "Barnet berättar vad det har byggt med.",
+     "example": "”Jag tog de blå klossarna.”"
+    },
+    "secure": {
+     "shows": "Barnet berättar vad som gör bygget stadigt, med ord som bred, smal, under och över.",
+     "example": "”Det står, för den breda är underst.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Vi bygger torn och broar”: säg orden under, över, bred och smal medan ni bygger.",
+     "nearly": "Samma lektion: fråga ”Varför ramlar det inte?” när ni tittar på fotona.",
+     "secure": "Samma lektion: låt barnet förklara sitt bygge för en kompis som ska bygga likadant."
+    }
+   }
+  ]
+ },
+ "sv-1-no-is-sno-och-vatten": {
+  "type": "G1-204",
+  "level": 2,
+  "taskA": "kork",
+  "taskB": "sten",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Gissa, pröva och berätta. Din lärare tittar och lyssnar.",
+  "childNote": "Det här prövar du. Säg din gissning först.",
+  "teacherNote": "Ställ en genomskinlig balja med vatten på en handduk och håll dig själv vid baljan hela tiden. Kork och mynt till kunskapskoll A, sten och träkloss till B. Ta två barn i taget, några minuter per par. En fel gissning ger inget avdrag.",
+  "ui": {
+   "observeLine": "Del {part}: Undersök och berätta, läraren tittar och lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)",
+   "obsScoreTitle": "Så bedömer du undersökningen",
+   "tpObsPart": "Undersök och berätta",
+   "tpObsLead": "Den här delen skrivs inte: barnet undersöker och berättar och du tittar och lyssnar. Ge 0, 1 eller 2 poäng för varje kriterium: den nivå vars beskrivning stämmer med det du ser och hör. Exemplen visar hur barn i årskurs 1 gör. Bedöm kunskapskoll A och B på samma sätt.",
+   "tpHow3Observe": "Den praktiska delen bedömer du medan barnet undersöker och berättar, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium."
+  },
+  "points": [
+   {
+    "id": "gissa",
+    "name": "Gissa före testet",
+    "kind": "content",
+    "label": "Gissa",
+    "notYet": {
+     "shows": "Barnet lägger i saken utan att gissa.",
+     "example": "Släpper korken direkt i vattnet."
+    },
+    "nearly": {
+     "shows": "Barnet gissar men kan inte säga varför.",
+     "example": "”Den sjunker.”"
+    },
+    "secure": {
+     "shows": "Barnet gissar och säger varför det tror så.",
+     "example": "”Jag tror att den flyter, för den är av trä.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Flyter eller sjunker?”: låt barnet visa gissningen med handen, högt eller lågt, innan saken läggs i.",
+     "nearly": "Samma lektion: fråga ”Vad får dig att tro det?” vid varje sak.",
+     "secure": "Lektionen ”Var smälter isbiten fortast?”: gissa och ge ett skäl innan isbitarna läggs ut."
+    }
+   },
+   {
+    "id": "prova",
+    "name": "Pröva noga och se vad som händer",
+    "kind": "content",
+    "label": "Pröva",
+    "notYet": {
+     "shows": "Barnet leker med vattnet och ser inte efter vad som hände.",
+     "example": "Rör om i baljan så att saken inte syns."
+    },
+    "nearly": {
+     "shows": "Barnet ser vad som händer med en av sakerna.",
+     "example": "”Korken ligger där uppe.”"
+    },
+    "secure": {
+     "shows": "Barnet lägger i en sak i taget, väntar och jämför med sin gissning.",
+     "example": "”Stenen sjönk. Det gissade jag!”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Flyter eller sjunker?”: lägg i en sak tillsammans och räkna till fem innan ni pratar.",
+     "nearly": "Samma lektion: låt barnet kryssa resultatet på bladet efter varje sak.",
+     "secure": "Samma lektion: pröva en klump modellera och forma den sedan till en båt."
+    }
+   },
+   {
+    "id": "ord",
+    "name": "Berätta med orden flyter och sjunker",
+    "kind": "conventions",
+    "label": "Ord",
+    "notYet": {
+     "shows": "Barnet pekar eller säger ”där”.",
+     "example": "”Den är där nere.”"
+    },
+    "nearly": {
+     "shows": "Barnet använder orden flyter och sjunker, men blandar ihop dem ibland.",
+     "example": "”Myntet flyter ner.”"
+    },
+    "secure": {
+     "shows": "Barnet använder orden rätt i en hel mening.",
+     "example": "”Korken flyter och myntet sjunker.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Flyter eller sjunker?”: säg orden tillsammans medan handen visar högt och lågt.",
+     "nearly": "Samma lektion: sortera sakerna i två högar och säg ordet för varje hög.",
+     "secure": "Lektionen ”Vatten som is, vatten och ånga”: berätta på samma sätt vad som händer med isen."
+    }
+   }
+  ]
+ },
+ "sv-2-no-vatten-och-luft": {
+  "type": "G2-691",
+  "level": 2,
+  "taskA": "salt",
+  "taskB": "socker",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Undersök och berätta. Din lärare tittar och lyssnar.",
+  "childNote": "Det här undersöker du. Berätta vad du ser.",
+  "teacherNote": "Ställ fram två genomskinliga glas med lika mycket vatten, två teskedar och ett vitt papper. Salt och sand till kunskapskoll A, socker och småsten till B. Ta två elever i taget. Ingen smakar på det ni blandar.",
+  "ui": {
+   "observeLine": "Del {part}: Undersök och berätta, läraren tittar och lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)",
+   "obsScoreTitle": "Så bedömer du undersökningen",
+   "tpObsPart": "Undersök och berätta",
+   "tpObsLead": "Den här delen skrivs inte: eleven undersöker och berättar och du tittar och lyssnar. Ge 0, 1 eller 2 poäng för varje kriterium: den nivå vars beskrivning stämmer med det du ser och hör. Exemplen visar hur elever i årskurs 2 gör. Bedöm kunskapskoll A och B på samma sätt.",
+   "tpHow3Observe": "Den praktiska delen bedömer du medan eleven undersöker och berättar, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium."
+  },
+  "points": [
+   {
+    "id": "rattvist",
+    "name": "Göra lika i båda glasen",
+    "kind": "content",
+    "label": "Rättvist test",
+    "notYet": {
+     "shows": "Eleven tar olika mycket och rör bara i det ena glaset.",
+     "example": "Häller i hela högen sand och en nypa salt."
+    },
+    "nearly": {
+     "shows": "Eleven tar lika mycket av båda men glömmer att röra lika länge.",
+     "example": "En tesked i varje glas, men rör bara i saltglaset."
+    },
+    "secure": {
+     "shows": "Eleven tar lika mycket av båda och rör lika länge i båda glasen.",
+     "example": "”En tesked i varje och tio varv i varje.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Vad löser sig i vatten?”: läs arbetsgången tillsammans och peka på det som ska vara lika.",
+     "nearly": "Samma lektion: räkna varven högt i båda glasen.",
+     "secure": "Lektionen ”Rent vatten: vi filtrerar”: låt eleven säga vad som måste vara lika när två filter jämförs."
+    }
+   },
+   {
+    "id": "se",
+    "name": "Se vad som löser sig",
+    "kind": "content",
+    "label": "Resultat",
+    "notYet": {
+     "shows": "Eleven berättar något annat än vad som händer i glasen.",
+     "example": "”Det snurrar.”"
+    },
+    "nearly": {
+     "shows": "Eleven ser att det ser olika ut, men säger inte vad som har löst sig.",
+     "example": "”Den ena syns och den andra syns inte.”"
+    },
+    "secure": {
+     "shows": "Eleven berättar vad som löser sig och vad som ligger kvar på botten.",
+     "example": "”Saltet har löst sig, men sanden ligger på botten.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Vad löser sig i vatten?”: titta genom glaset mot ett vitt papper och jämför före och efter.",
+     "nearly": "Samma lektion: låt eleven peka och säga löser sig eller löser sig inte.",
+     "secure": "Samma lektion: fråga var saltet är nu och hur man kan få tillbaka det."
+    }
+   },
+   {
+    "id": "ord",
+    "name": "Använda ord från NO: löser sig, ligger kvar",
+    "kind": "conventions",
+    "label": "Ord",
+    "notYet": {
+     "shows": "Eleven säger att ämnet är borta eller har försvunnit.",
+     "example": "”Sockret försvann.”"
+    },
+    "nearly": {
+     "shows": "Eleven säger löser sig, men om båda ämnena.",
+     "example": "”Stenarna löser sig lite.”"
+    },
+    "secure": {
+     "shows": "Eleven använder orden löser sig, blandar och botten på rätt sätt.",
+     "example": "”Sockret löser sig i vattnet. Det finns kvar fast det inte syns.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Vad löser sig i vatten?”: byt ut ordet försvinner mot löser sig varje gång det sägs.",
+     "nearly": "Samma lektion: säg meningen ”… löser sig, men … gör det inte” om varje par.",
+     "secure": "Lektionen ”Vart tar vattnet vägen? Avdunstning”: förklara skillnaden mellan att lösa sig och att avdunsta."
+    }
+   }
+  ]
+ },
+ "sv-2-no-magneter-och-mekanismer": {
+  "type": "G2-701",
+  "level": 2,
+  "taskA": "rakt",
+  "taskB": "last",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Bygg, testa och berätta. Din lärare tittar och lyssnar.",
+  "childNote": "Det här ska ditt fordon klara. Berätta hur du gjorde.",
+  "teacherNote": "Använd materialet från lektionen om fordonet: mjölkpaket, kapsyler med färdiga hål, grillpinnar utan spetsar och sugrör. En vuxen gör hålen. Eleverna får bygga vidare på sitt eget fordon. Låt alla köra från samma streck på rampen.",
+  "ui": {
+   "observeLine": "Del {part}: Bygg och testa, läraren tittar och lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)",
+   "obsScoreTitle": "Så bedömer du fordonet och testet",
+   "tpObsPart": "Bygg och testa",
+   "tpObsLead": "Den här delen skrivs inte: eleven bygger, testar och berättar och du tittar och lyssnar. Ge 0, 1 eller 2 poäng för varje kriterium: den nivå vars beskrivning stämmer med det du ser och hör. Exemplen visar hur elever i årskurs 2 gör. Bedöm kunskapskoll A och B på samma sätt.",
+   "tpHow3Observe": "Den praktiska delen bedömer du medan eleven bygger, testar och berättar, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium."
+  },
+  "points": [
+   {
+    "id": "rulla",
+    "name": "Bygga hjul som snurrar",
+    "kind": "content",
+    "label": "Bygga",
+    "notYet": {
+     "shows": "Hjulen sitter fast så att fordonet glider eller stannar direkt.",
+     "example": "Axeln är tejpad mot kartongen."
+    },
+    "nearly": {
+     "shows": "Hjulen snurrar, men fordonet svänger av eller tappar ett hjul.",
+     "example": "Den ena axeln sitter snett."
+    },
+    "secure": {
+     "shows": "Fordonet rullar rakt och håller ihop under hela testet.",
+     "example": "Båda axlarna snurrar i sugrören och sitter lika långt ner."
+    },
+    "next": {
+     "notYet": "Lektionen ”Vi bygger ett fordon som rullar”: undersök en leksaksbil, vad snurrar och vad sitter fast?",
+     "nearly": "Samma lektion: mät att axlarna sitter på samma höjd och pröva igen.",
+     "secure": "Lektionen ”Hävstång, hjul och lutande plan”: jämför hur lätt fordonet rullar på olika underlag."
+    }
+   },
+   {
+    "id": "andra",
+    "name": "Testa och ändra en sak",
+    "kind": "content",
+    "label": "Testa",
+    "notYet": {
+     "shows": "Eleven kör en gång och är sedan klar, vad som än hände.",
+     "example": "”Färdig!”"
+    },
+    "nearly": {
+     "shows": "Eleven ändrar flera saker på en gång och vet inte vad som hjälpte.",
+     "example": "Byter hjul och flyttar axeln samtidigt."
+    },
+    "secure": {
+     "shows": "Eleven ändrar en sak, kör igen och jämför.",
+     "example": "”Jag rätade axeln, och nu rullar den rakare.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Vi bygger ett fordon som rullar”: bestäm före varje körning vad ni ska titta efter.",
+     "nearly": "Samma lektion: skriv upp en ändring i taget och resultatet bredvid.",
+     "secure": "Samma lektion: låt eleven föreslå en ändring till en kompis fordon."
+    }
+   },
+   {
+    "id": "ord",
+    "name": "Berätta med ord från tekniken",
+    "kind": "conventions",
+    "label": "Ord",
+    "notYet": {
+     "shows": "Eleven visar och säger ”den här” om delarna.",
+     "example": "”Den här sitter där.”"
+    },
+    "nearly": {
+     "shows": "Eleven kan orden hjul och bil, men inte axel.",
+     "example": "”Pinnen snurrar.”"
+    },
+    "secure": {
+     "shows": "Eleven använder orden hjul, axel och ramp när hen berättar.",
+     "example": "”Axeln snurrar i sugröret, så hjulen rullar lätt.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Vi bygger ett fordon som rullar”: sätt lappar med orden hjul och axel på en leksaksbil.",
+     "nearly": "Samma lektion: be eleven beskriva sin skiss med orden från lapparna.",
+     "secure": "Lektionen ”Hävstång, hjul och lutande plan”: hitta axlar på saker i skolan och berätta."
+    }
+   }
+  ]
+ },
+ "sv-3-no-kraft-och-rorelse": {
+  "type": "G3-219",
+  "level": 2,
+  "taskA": "underlag",
+  "taskB": "hojd",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Gör ett rättvist test och berätta. Din lärare tittar och lyssnar.",
+  "childNote": "Det här testar ni i par. Berätta vad ni kom fram till.",
+  "teacherNote": "Paren behöver en bräda, tre böcker, en leksaksbil, ett måttband och en matta. Låt ett par i taget göra testet medan de andra arbetar; det tar ungefär fem minuter. Bedöm varje elev för sig: be den ena berätta om testet och den andra om resultatet.",
+  "ui": {
+   "observeLine": "Del {part}: Ett rättvist test, läraren tittar och lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)",
+   "obsScoreTitle": "Så bedömer du testet",
+   "tpObsPart": "Ett rättvist test",
+   "tpObsLead": "Den här delen skrivs inte: eleverna testar och berättar och du tittar och lyssnar. Ge 0, 1 eller 2 poäng för varje kriterium: den nivå vars beskrivning stämmer med det du ser och hör. Exemplen visar hur elever i årskurs 3 gör. Bedöm kunskapskoll A och B på samma sätt.",
+   "tpHow3Observe": "Den praktiska delen bedömer du medan eleverna testar och berättar, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium."
+  },
+  "points": [
+   {
+    "id": "lika",
+    "name": "Hålla allt annat lika",
+    "kind": "content",
+    "label": "Rättvist test",
+    "notYet": {
+     "shows": "Eleven ändrar flera saker på en gång eller knuffar bilen.",
+     "example": "Byter både matta och ramp mellan körningarna."
+    },
+    "nearly": {
+     "shows": "Allt är lika utom en sak till, som eleven inte märker.",
+     "example": "Släpper bilen från olika ställen på rampen."
+    },
+    "secure": {
+     "shows": "Bara en sak ändras, och eleven kan säga vad som måste vara lika.",
+     "example": "”Samma bil, samma ramp och ingen knuff. Bara golvet är olika.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Rampen: vad rullar längst?”: gör ett orättvist test och låt eleven säga vad som är fel.",
+     "nearly": "Samma lektion: sätt en tejpbit där bilen alltid ska släppas.",
+     "secure": "Samma lektion: låt eleven planera ett eget rättvist test med en ny fråga."
+    }
+   },
+   {
+    "id": "mata",
+    "name": "Mäta och dra en slutsats",
+    "kind": "content",
+    "label": "Slutsats",
+    "notYet": {
+     "shows": "Eleven gissar i stället för att mäta.",
+     "example": "”Den kom jättelångt.”"
+    },
+    "nearly": {
+     "shows": "Eleven mäter, men säger inte vad resultatet betyder.",
+     "example": "”Den kom 140 centimeter.”"
+    },
+    "secure": {
+     "shows": "Eleven mäter mer än en gång och drar en slutsats som stämmer med siffrorna.",
+     "example": "”Bilen rullade kortare på mattan alla tre gångerna, så mattan bromsar mer.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Rampen: vad rullar längst?”: öva på att lägga måttbandet från rampens slut.",
+     "nearly": "Samma lektion: skriv resultaten i en tabell och fråga ”Vilken kom längst?”",
+     "secure": "Lektionen ”Friktion: halt eller strävt?”: förutsäg ett nytt underlag med hjälp av resultatet."
+    }
+   },
+   {
+    "id": "ord",
+    "name": "Använda ord för kraft och rörelse",
+    "kind": "conventions",
+    "label": "Ord",
+    "notYet": {
+     "shows": "Eleven beskriver bara med snabb och långsam.",
+     "example": "”Den var snabb.”"
+    },
+    "nearly": {
+     "shows": "Eleven använder ordet friktion eller tyngdkraft, men inte om rätt sak.",
+     "example": "”Friktionen drar ner bilen för rampen.”"
+    },
+    "secure": {
+     "shows": "Eleven förklarar med tyngdkraft och friktion på rätt sätt.",
+     "example": "”Tyngdkraften drar bilen nerför rampen, och friktionen mot mattan bromsar den.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Tyngdkraften drar allt mot marken”: säg vad som drar varje gång något faller.",
+     "nearly": "Lektionen ”Friktion: halt eller strävt?”: para ihop ordet friktion med det som bromsar.",
+     "secure": "Samma lektion: hitta exempel där man vill ha mycket friktion, till exempel skor och bromsar."
+    }
+   }
+  ]
+ },
+ "sv-f-so-jag-du-och-vi": {
+  "type": "K-713",
+  "level": 2,
+  "taskA": "spaden",
+  "taskB": "vara-med",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Spela upp och berätta. Din lärare tittar och lyssnar.",
+  "childNote": "Det här spelar du upp med en kompis.",
+  "teacherNote": "Ta två barn i taget. Läs berättelsen högt två gånger. Barnen får spela med två dockor om de hellre vill det. Bedöm lösningen, inte hur bra de spelar teater, och använd aldrig ett riktigt bråk från gruppen.",
+  "ui": {
+   "observeLine": "Del {part}: Spela upp hur en bra kompis gör, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)",
+   "obsScoreTitle": "Det här tittar du efter i rollspelet",
+   "tpObsPart": "Spela upp hur en bra kompis gör"
+  },
+  "points": [
+   {
+    "id": "losa",
+    "name": "Hitta på något som blir bra för båda",
+    "kind": "content",
+    "label": "Lösning",
+    "notYet": {
+     "shows": "Barnet tar saken eller går därifrån.",
+     "example": "Rycker till sig spaden."
+    },
+    "nearly": {
+     "shows": "Barnet väntar på att en vuxen ska bestämma.",
+     "example": "”Fröken får säga vem som ska ha den.”"
+    },
+    "secure": {
+     "shows": "Barnet föreslår att de turas om, delar eller leker tillsammans.",
+     "example": "”Först du och sen jag.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Bra kompisar: turas om och dela”: spela scenen med två dockor och låt barnet säga vad dockan ska göra.",
+     "nearly": "Samma lektion: låt två barn använda ett timglas och själva säga när det är dags att byta.",
+     "secure": "Lektionen ”Regler i leken”: låt barnen komma överens om en egen regel för leken."
+    }
+   },
+   {
+    "id": "kansla",
+    "name": "Se hur kompisen känner sig",
+    "kind": "content",
+    "label": "Känslor",
+    "notYet": {
+     "shows": "Barnet säger inget om hur kompisen känner sig.",
+     "example": "Fortsätter att gräva."
+    },
+    "nearly": {
+     "shows": "Barnet visar känslan med ansiktet eller pekar på en bild.",
+     "example": "Gör en ledsen min."
+    },
+    "secure": {
+     "shows": "Barnet säger vad kompisen känner och varför.",
+     "example": "”Hen är ledsen, för hen får inte vara med.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Känslor och kompisar”: titta på ansiktena och säg känslan tillsammans.",
+     "nearly": "Samma lektion: fråga ”Varför är hen ledsen?” till varje bild.",
+     "secure": "Samma lektion: låt barnet föreslå vad som kan göra en ledsen kompis glad."
+    }
+   },
+   {
+    "id": "ord",
+    "name": "Säga det med snälla ord",
+    "kind": "conventions",
+    "label": "Snälla ord",
+    "notYet": {
+     "shows": "Barnet säger inget eller använder hårda ord.",
+     "example": "”Stick!”"
+    },
+    "nearly": {
+     "shows": "Barnet säger ett eller två ord.",
+     "example": "”Min tur.”"
+    },
+    "secure": {
+     "shows": "Barnet säger en hel mening som kompisen kan svara på.",
+     "example": "”Får jag låna den när du är klar?”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Bra kompisar: turas om och dela”: öva meningen ”Får jag vara med?” i kör och sedan en och en.",
+     "nearly": "Samma lektion: hjälp barnet att göra en mening av orden, ”Får jag ha den sen?”",
+     "secure": "Lektionen ”Det här är jag”: ställ en fråga till en kompis och lyssna på svaret."
+    }
+   }
+  ]
+ },
+ "sv-1-so-vi-i-klassen": {
+  "type": "G3-610",
+  "level": 2,
+  "taskA": "gunga",
+  "taskB": "plats",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Spela upp hur ni blir sams. Din lärare tittar och lyssnar.",
+  "childNote": "Det här spelar du upp med en kompis. Ta de tre stegen.",
+  "teacherNote": "Ta två barn i taget och lägg fram de tre pappersfötterna från lektionen ”Bli sams igen”. Läs berättelsen högt. Barnen är påhittade personer, aldrig sig själva i ett riktigt bråk. Låt dem byta roller så att båda får visa stegen.",
+  "ui": {
+   "observeLine": "Del {part}: Bli sams i tre steg, läraren tittar och lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)",
+   "obsScoreTitle": "Så bedömer du rollspelet",
+   "tpObsPart": "Bli sams i tre steg",
+   "tpObsLead": "Den här delen skrivs inte: barnen spelar upp konflikten och du tittar och lyssnar. Ge 0, 1 eller 2 poäng för varje kriterium: den nivå vars beskrivning stämmer med det du ser och hör. Exemplen visar hur barn i årskurs 1 gör. Bedöm kunskapskoll A och B på samma sätt.",
+   "tpHow3Observe": "Den praktiska delen bedömer du medan barnen spelar upp konflikten, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium."
+  },
+  "points": [
+   {
+    "id": "kansla",
+    "name": "Säga hur det känns",
+    "kind": "content",
+    "label": "Känslor",
+    "notYet": {
+     "shows": "Barnet säger vad kompisen har gjort för fel.",
+     "example": "”Du är dum!”"
+    },
+    "nearly": {
+     "shows": "Barnet säger en känsla men inte varför.",
+     "example": "”Jag är arg.”"
+    },
+    "secure": {
+     "shows": "Barnet säger vad det känner och vad som hände.",
+     "example": "”Jag blir ledsen när du tar min plats.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Bli sams igen”: öva början ”Jag blir … när …” i ringen.",
+     "nearly": "Samma lektion: fråga ”När blev du arg?” och låt barnet lägga till det.",
+     "secure": "Lektionen ”Min kropp är min”: använd samma mening för att säga stopp."
+    }
+   },
+   {
+    "id": "losning",
+    "name": "Hitta en lösning som båda kan leva med",
+    "kind": "content",
+    "label": "Lösning",
+    "notYet": {
+     "shows": "Barnet vill bara ha sin egen lösning.",
+     "example": "”Jag ska ha den!”"
+    },
+    "nearly": {
+     "shows": "Barnet ger med sig utan att det blir rättvist.",
+     "example": "”Okej, ta den då.”"
+    },
+    "secure": {
+     "shows": "Barnet föreslår en lösning och frågar om den är bra för kompisen.",
+     "example": "”Du får tio gungningar och sen jag. Är det bra?”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Bli sams igen”: samla tre lösningar på tavlan och låt barnet välja en.",
+     "nearly": "Samma lektion: fråga ”Är det rättvist för er båda?” och låt paret ändra.",
+     "secure": "Lektionen ”Våra klassregler”: låt barnet föreslå en regel som gör att bråket inte händer igen."
+    }
+   },
+   {
+    "id": "lyssna",
+    "name": "Vara lugn och lyssna",
+    "kind": "conventions",
+    "label": "Samtala",
+    "notYet": {
+     "shows": "Barnet skriker eller pratar i munnen på kompisen.",
+     "example": "Ropar ”Nej, nej!” medan kompisen pratar."
+    },
+    "nearly": {
+     "shows": "Barnet är tyst när kompisen pratar men svarar inte på det hen sa.",
+     "example": "Väntar och säger sedan samma sak igen."
+    },
+    "secure": {
+     "shows": "Barnet lyssnar, tittar på kompisen och svarar på det hen säger.",
+     "example": "”Jaha, du trodde att jag var klar.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Bli sams igen”: stå på den första foten och andas tre gånger innan någon pratar.",
+     "nearly": "Samma lektion: låt barnet upprepa vad kompisen sa innan det svarar.",
+     "secure": "Lektionen ”Klassråd: vi röstar”: låt barnet leda en kort runda där alla får säga en sak."
+    }
+   }
+  ]
+ },
+ "sv-1-so-trafiken-och-skolvagen": {
+  "type": "K-369",
+  "level": 2,
+  "taskA": "overgang",
+  "taskB": "ljus",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Visa och berätta. Din lärare tittar och lyssnar.",
+  "childNote": "Det här visar du på övningsgatan. Säg högt vad du gör.",
+  "teacherNote": "Gör testet på en gata av tejp i gymnastiksalen eller på skolgården, aldrig ute i trafiken. En kompis är bil och kommer ibland fast gubben är grön. Till kunskapskoll B behövs en röd och en grön gubbe av papper. Ett barn i taget, ungefär en minut.",
+  "ui": {
+   "observeLine": "Del {part}: Gå över gatan på övningsgatan, läraren tittar och lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)",
+   "obsScoreTitle": "Så bedömer du hur barnet går över gatan",
+   "tpObsPart": "Gå över gatan på övningsgatan",
+   "tpObsLead": "Den här delen skrivs inte: barnet visar och berättar och du tittar och lyssnar. Ge 0, 1 eller 2 poäng för varje kriterium: den nivå vars beskrivning stämmer med det du ser och hör. Exemplen visar hur barn i årskurs 1 gör. Bedöm kunskapskoll A och B på samma sätt.",
+   "tpHow3Observe": "Den praktiska delen bedömer du medan barnet visar och berättar, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium."
+  },
+  "points": [
+   {
+    "id": "ordning",
+    "name": "Stanna, titta och gå",
+    "kind": "content",
+    "label": "Ordning",
+    "notYet": {
+     "shows": "Barnet går ut utan att stanna.",
+     "example": "Springer rakt över."
+    },
+    "nearly": {
+     "shows": "Barnet stannar, men tittar bara åt ett håll eller går medan bilen kommer.",
+     "example": "Tittar åt vänster och går."
+    },
+    "secure": {
+     "shows": "Barnet stannar vid kanten, tittar åt båda hållen, lyssnar och går när det är fritt.",
+     "example": "Väntar tills bilen har stannat och går sedan."
+    },
+    "next": {
+     "notYet": "Lektionen ”Trafikljuset och övergångsstället”: gå bredvid barnet och säg stegen högt tillsammans.",
+     "nearly": "Samma lektion: låt en kompis komma från andra hållet så att barnet måste titta två gånger.",
+     "secure": "Lektionen ”Min skolväg: en karta i huvudet”: visa var på skolvägen man behöver göra så."
+    }
+   },
+   {
+    "id": "se-upp",
+    "name": "Se upp för bilen",
+    "kind": "content",
+    "label": "Se upp",
+    "notYet": {
+     "shows": "Barnet ser inte bilen eller tror att den alltid stannar.",
+     "example": "”Det är ju grönt.”"
+    },
+    "nearly": {
+     "shows": "Barnet ser bilen, men är osäkert på vad det ska göra.",
+     "example": "Står kvar mitt på övergångsstället."
+    },
+    "secure": {
+     "shows": "Barnet väntar tills bilen har stannat, också när gubben är grön.",
+     "example": "”Jag väntar. Bilen måste stanna först.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Trafikljuset och övergångsstället”: låt barnet vara bil och se hur svårt det är att stanna.",
+     "nearly": "Samma lektion: öva på att söka förarens blick innan man går.",
+     "secure": "Lektionen ”Reflexen: syns du i mörkret?”: prata om varför föraren kanske inte ser dig."
+    }
+   },
+   {
+    "id": "ord",
+    "name": "Berätta vad man gör",
+    "kind": "conventions",
+    "label": "Ord",
+    "notYet": {
+     "shows": "Barnet visar men kan inte säga vad det gör.",
+     "example": "”Så här.”"
+    },
+    "nearly": {
+     "shows": "Barnet säger ett av stegen.",
+     "example": "”Man ska titta.”"
+    },
+    "secure": {
+     "shows": "Barnet säger stegen i ordning med egna ord.",
+     "example": "”Först stannar jag, sen tittar jag åt båda hållen, och sen går jag.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Trafikljuset och övergångsstället”: säg ramsan stanna, titta, lyssna, gå med rörelser.",
+     "nearly": "Samma lektion: låt barnet lägga bilderna av stegen i ordning och läsa dem högt.",
+     "secure": "Lektionen ”Trafikmärken på vägen”: berätta också vad märket vid övergångsstället betyder."
+    }
+   }
+  ]
+ },
+ "sv-1-so-familj-forr-och-nu": {
+  "type": "G1-774",
+  "level": 3,
+  "taskA": "skola",
+  "taskB": "lek",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Fråga och berätta. Din lärare lyssnar.",
+  "childNote": "Det här frågar du en vuxen om. Berätta sedan vad du fick veta.",
+  "teacherNote": "Be en vuxen på skolan, gärna någon som är äldre, att svara på frågor i fem minuter. Barnen kan fråga i par, men varje barn berättar själv efteråt. Den vuxna svarar kort och lägger inte till sådant som barnet inte har frågat om.",
+  "ui": {
+   "observeLine": "Del {part}: Intervjua någon som är äldre, läraren tittar och lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)",
+   "obsScoreTitle": "Så bedömer du intervjun",
+   "tpObsPart": "Intervjua någon som är äldre",
+   "tpObsLead": "Den här delen skrivs inte: barnet frågar och berättar och du tittar och lyssnar. Ge 0, 1 eller 2 poäng för varje kriterium: den nivå vars beskrivning stämmer med det du ser och hör. Exemplen visar hur barn i årskurs 1 gör. Bedöm kunskapskoll A och B på samma sätt.",
+   "tpHow3Observe": "Den praktiska delen bedömer du medan barnet frågar och berättar, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium."
+  },
+  "points": [
+   {
+    "id": "fraga",
+    "name": "Ställa frågor om förr",
+    "kind": "content",
+    "label": "Frågor",
+    "notYet": {
+     "shows": "Barnet ställer ingen fråga eller frågar om något annat.",
+     "example": "”Har du en hund?”"
+    },
+    "nearly": {
+     "shows": "Barnet ställer en fråga som man kan svara ja eller nej på.",
+     "example": "”Var skolan rolig?”"
+    },
+    "secure": {
+     "shows": "Barnet ställer en fråga om förr som den vuxna kan berätta om.",
+     "example": "”Vad lekte ni på rasten?”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Fråga någon som är äldre”: välj en av frågorna på bladet och läs den tillsammans.",
+     "nearly": "Samma lektion: gör om frågan så att den börjar med vad, hur eller var.",
+     "secure": "Samma lektion: låt barnet ställa en följdfråga till det svar det får."
+    }
+   },
+   {
+    "id": "jamfora",
+    "name": "Jämföra förr och nu",
+    "kind": "content",
+    "label": "Förr och nu",
+    "notYet": {
+     "shows": "Barnet berättar inget av det den vuxna sa.",
+     "example": "”Hon var snäll.”"
+    },
+    "nearly": {
+     "shows": "Barnet berättar en sak från förr.",
+     "example": "”De skrev med bläck.”"
+    },
+    "secure": {
+     "shows": "Barnet berättar en sak från förr och säger hur det är i dag.",
+     "example": "”De hoppade hage, och det gör vi också. Men de hade inga surfplattor.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Barnen i Bullerbyn: livet förr”: titta på bilderna och säg förr eller nu.",
+     "nearly": "Samma lektion: fråga ”Hur är det i vår skola?” efter varje sak från förr.",
+     "secure": "Lektionen ”Min tidslinje”: sätt den vuxnas barndom på en tidslinje bredvid barnets egen."
+    }
+   },
+   {
+    "id": "lyssna",
+    "name": "Lyssna och tacka",
+    "kind": "conventions",
+    "label": "Samtala",
+    "notYet": {
+     "shows": "Barnet tittar bort eller pratar när den vuxna svarar.",
+     "example": "Vänder sig till en kompis."
+    },
+    "nearly": {
+     "shows": "Barnet lyssnar men avslutar utan att tacka.",
+     "example": "Går när svaret är klart."
+    },
+    "secure": {
+     "shows": "Barnet tittar på den vuxna, väntar på hela svaret och tackar.",
+     "example": "”Tack för att du berättade!”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Fråga någon som är äldre”: öva i par, den ena frågar och den andra räknar tyst till tre innan nästa fråga.",
+     "nearly": "Samma lektion: bestäm tillsammans hur man börjar och slutar en intervju.",
+     "secure": "Lektionen ”Familjer ser olika ut”: låt barnet intervjua en kompis på samma sätt."
+    }
+   }
+  ]
+ },
+ "sv-2-so-demokrati-barnkonventionen": {
+  "type": "G2-747",
+  "level": 2,
+  "taskA": "bankar",
+  "taskB": "bollar",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Säg vad du tycker och varför. Din lärare lyssnar.",
+  "childNote": "Det här säger du din åsikt om i gruppen.",
+  "teacherNote": "Ta fyra elever i taget, ungefär fem minuter per grupp. Låt en pratsten eller en penna gå runt så att alla får säga sitt utan att bli avbrutna. Bedöm hur eleven motiverar och lyssnar, aldrig vilken åsikt hen har.",
+  "ui": {
+   "observeLine": "Del {part}: Säga sin åsikt i gruppen, läraren tittar och lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)",
+   "obsScoreTitle": "Så bedömer du samtalet",
+   "tpObsPart": "Säga sin åsikt i gruppen",
+   "tpObsLead": "Den här delen skrivs inte: eleverna samtalar och du tittar och lyssnar. Ge 0, 1 eller 2 poäng för varje kriterium: den nivå vars beskrivning stämmer med det du ser och hör. Exemplen visar hur elever i årskurs 2 gör. Bedöm kunskapskoll A och B på samma sätt.",
+   "tpHow3Observe": "Den praktiska delen bedömer du medan eleverna samtalar, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium."
+  },
+  "points": [
+   {
+    "id": "asikt",
+    "name": "Säga sin åsikt och ett skäl",
+    "kind": "content",
+    "label": "Åsikt",
+    "notYet": {
+     "shows": "Eleven säger ingen egen åsikt eller tar någon annans.",
+     "example": "”Jag tycker som Nora.”"
+    },
+    "nearly": {
+     "shows": "Eleven säger vad hen tycker men inte varför.",
+     "example": "”Fler gungor.”"
+    },
+    "secure": {
+     "shows": "Eleven säger vad hen tycker och ger ett skäl som hör till frågan.",
+     "example": "”Jag tycker fler bänkar, för då kan man sitta och prata på rasten.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Majoriteten bestämmer, och de andra då?”: börja med ”Jag tycker …” och välj mellan två förslag.",
+     "nearly": "Samma lektion: låt eleven fortsätta meningen ”… för att …”.",
+     "secure": "Lektionen ”Klassråd och elevråd”: låt eleven lägga fram sitt förslag på klassrådet."
+    }
+   },
+   {
+    "id": "andra",
+    "name": "Ta hänsyn till dem som tycker annorlunda",
+    "kind": "content",
+    "label": "De andra",
+    "notYet": {
+     "shows": "Eleven säger att de andra har fel.",
+     "example": "”Det är ju dumt.”"
+    },
+    "nearly": {
+     "shows": "Eleven vet att majoriteten bestämmer, men har inget förslag för de andra.",
+     "example": "”De flesta vann, så är det.”"
+    },
+    "secure": {
+     "shows": "Eleven ger ett förslag som också är bra för dem som röstade annorlunda.",
+     "example": "”Vi kan ha bollarna på måndagar och hopprepen på tisdagar.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Alla människors lika värde”: öva på att säga ”Jag tycker något annat” utan att såra.",
+     "nearly": "Lektionen ”Majoriteten bestämmer, och de andra då?”: fråga ”Vad kan vi göra för dem som förlorade?”",
+     "secure": "Samma lektion: låt eleven leda en omröstning och sammanfatta båda sidor."
+    }
+   },
+   {
+    "id": "tur",
+    "name": "Lyssna och vänta på sin tur",
+    "kind": "conventions",
+    "label": "Samtala",
+    "notYet": {
+     "shows": "Eleven avbryter eller lyssnar inte.",
+     "example": "Pratar medan en annan har ordet."
+    },
+    "nearly": {
+     "shows": "Eleven väntar på sin tur, men säger inget om det de andra sa.",
+     "example": "Säger bara sin egen mening."
+    },
+    "secure": {
+     "shows": "Eleven väntar på sin tur och knyter an till det någon annan har sagt.",
+     "example": "”Jag håller med Ali, men jag tänker också på …”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Klassråd och elevråd”: öva på att begära ordet och få det av ordföranden.",
+     "nearly": "Samma lektion: låt eleven börja med ”Du sa att …”.",
+     "secure": "Samma lektion: låt eleven vara ordförande i en liten grupp."
+    }
+   }
+  ]
+ },
+ "sv-2-so-religionernas-berattelser": {
+  "type": "G2-750",
+  "level": 2,
+  "taskA": "noa",
+  "taskB": "sonen",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Berätta med egna ord. Din lärare lyssnar.",
+  "childNote": "Den här berättelsen berättar du för två kompisar.",
+  "teacherNote": "Ta tre elever i taget; de lyssnar på varandra. Bilderna från lektionens blad får ligga framme. Eleven återger berättelsen och vad den kan vilja säga. Fråga aldrig vad eleven själv eller familjen tror på.",
+  "ui": {
+   "observeLine": "Del {part}: Återberätta en berättelse ur Bibeln, läraren tittar och lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)",
+   "obsScoreTitle": "Så bedömer du återberättandet",
+   "tpObsPart": "Återberätta en berättelse ur Bibeln",
+   "tpObsLead": "Den här delen skrivs inte: eleven berättar och du tittar och lyssnar. Ge 0, 1 eller 2 poäng för varje kriterium: den nivå vars beskrivning stämmer med det du ser och hör. Exemplen visar hur elever i årskurs 2 gör. Bedöm kunskapskoll A och B på samma sätt.",
+   "tpHow3Observe": "Den praktiska delen bedömer du medan eleven berättar, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium."
+  },
+  "points": [
+   {
+    "id": "handling",
+    "name": "Berätta vad som händer i ordning",
+    "kind": "content",
+    "label": "Handling",
+    "notYet": {
+     "shows": "Eleven berättar en enda sak ur berättelsen.",
+     "example": "”Det var djur.”"
+    },
+    "nearly": {
+     "shows": "Eleven berättar flera händelser, men i fel ordning eller utan slut.",
+     "example": "”Det regnade. Han byggde en båt.”"
+    },
+    "secure": {
+     "shows": "Eleven berättar början, vad som händer sedan och slutet.",
+     "example": "”Först bygger Noa arken, sedan går djuren in, det regnar länge, och till sist kommer regnbågen.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Berättelser ur Bibeln”: lägg de fyra bilderna i ordning och säg en mening till varje.",
+     "nearly": "Samma lektion: ge eleven orden först, sedan och till sist.",
+     "secure": "Samma lektion: låt eleven berätta utan bilderna för en ny lyssnare."
+    }
+   },
+   {
+    "id": "mening",
+    "name": "Säga vad berättelsen kan vilja säga",
+    "kind": "content",
+    "label": "Budskap",
+    "notYet": {
+     "shows": "Eleven säger bara om berättelsen är bra eller tråkig.",
+     "example": "”Den var rolig.”"
+    },
+    "nearly": {
+     "shows": "Eleven säger vad någon i berättelsen känner.",
+     "example": "”Pappan är glad.”"
+    },
+    "secure": {
+     "shows": "Eleven säger vad man kan lära sig eller fundera på av berättelsen.",
+     "example": "”Man kan förlåta någon fast hen har gjort fel.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Berättelser ur Bibeln”: fråga vad personen känner på varje bild.",
+     "nearly": "Samma lektion: fråga ”Vad vill berättelsen säga till den som lyssnar?”",
+     "secure": "Samma lektion: jämför med en annan berättelse där någon förlåter eller blir räddad."
+    }
+   },
+   {
+    "id": "ord",
+    "name": "Använda berättelsens ord",
+    "kind": "conventions",
+    "label": "Ord",
+    "notYet": {
+     "shows": "Eleven säger han och den utan att man förstår vem eller vad.",
+     "example": "”Han gick dit.”"
+    },
+    "nearly": {
+     "shows": "Eleven använder något av orden, till exempel ark eller son.",
+     "example": "”Sonen gick hem.”"
+    },
+    "secure": {
+     "shows": "Eleven använder namnen och orden rätt och säger att det är en berättelse ur Bibeln.",
+     "example": "”I Bibeln finns en berättelse om Noa och hans ark.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Berättelser ur Bibeln”: skriv berättelsens fem viktigaste ord på tavlan.",
+     "nearly": "Samma lektion: låt eleven peka på ordet i ordlistan när hen använder det.",
+     "secure": "Lektionerna om islam och judendomen: jämför vilken bok berättelserna står i."
+    }
+   }
+  ]
+ },
+ "sv-3-so-trygghet-i-samhallet": {
+  "type": "G2-686",
+  "level": 2,
+  "taskA": "planen",
+  "taskB": "badet",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Spela upp ett samtal till 112. Din lärare lyssnar.",
+  "childNote": "Det här har hänt. Berätta det för larmoperatören, som din lärare spelar.",
+  "teacherNote": "Använd en avstängd telefon eller en kloss, och ring aldrig 112 på riktigt. Du är larmoperatören: svara ”112, vad har inträffat?” och fråga sedan bara efter det eleven inte har sagt. Ett samtal tar ungefär en minut. Berätta efteråt för eleven vad som var tydligt.",
+  "ui": {
+   "observeLine": "Del {part}: Öva ett samtal till 112, läraren tittar och lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)",
+   "obsScoreTitle": "Så bedömer du samtalet",
+   "tpObsPart": "Öva ett samtal till 112",
+   "tpObsLead": "Den här delen skrivs inte: eleven berättar vad som har hänt och du tittar och lyssnar. Ge 0, 1 eller 2 poäng för varje kriterium: den nivå vars beskrivning stämmer med det du ser och hör. Exemplen visar hur elever i årskurs 3 gör. Bedöm kunskapskoll A och B på samma sätt.",
+   "tpHow3Observe": "Den praktiska delen bedömer du medan eleven berättar vad som har hänt, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium."
+  },
+  "points": [
+   {
+    "id": "vad-var",
+    "name": "Säga vad som har hänt och var",
+    "kind": "content",
+    "label": "Vad och var",
+    "notYet": {
+     "shows": "Eleven säger bara att någon behöver hjälp.",
+     "example": "”Kom hit!”"
+    },
+    "nearly": {
+     "shows": "Eleven säger vad som har hänt, men platsen först när du frågar.",
+     "example": "”Leo har ramlat ner.” (Var är du?) ”På planen.”"
+    },
+    "secure": {
+     "shows": "Eleven säger både vad som har hänt och exakt var hen är, utan att du behöver fråga.",
+     "example": "”En pojke har ramlat från ett träd. Vi är på fotbollsplanen vid Ekskolan.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Ring 112”: skriv de tre frågorna vad, var och hur många på en lapp och svara på en i taget.",
+     "nearly": "Samma lektion: öva på att alltid säga platsen i samma mening som händelsen.",
+     "secure": "Samma lektion: beskriv en plats utan adress, till exempel en stig i skogen."
+    }
+   },
+   {
+    "id": "hur-manga",
+    "name": "Säga hur många och hur de mår",
+    "kind": "content",
+    "label": "Hur många",
+    "notYet": {
+     "shows": "Eleven säger inget om den skadade, också när du frågar.",
+     "example": "”Jag vet inte.”"
+    },
+    "nearly": {
+     "shows": "Eleven säger hur många det är eller hur de mår, men inte båda.",
+     "example": "”Det är två stycken.”"
+    },
+    "secure": {
+     "shows": "Eleven säger hur många som är skadade och hur de mår.",
+     "example": "”Två cyklister. Båda är vakna och har ont.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Ring 112”: titta på en händelsebild och räkna hur många som behöver hjälp.",
+     "nearly": "Samma lektion: öva frågorna ”Är hen vaken? Svarar hen? Blöder hen?”",
+     "secure": "Samma lektion: berätta vad man kan göra medan man väntar på ambulansen."
+    }
+   },
+   {
+    "id": "lugnt",
+    "name": "Prata lugnt och inte lägga på",
+    "kind": "conventions",
+    "label": "Samtala",
+    "notYet": {
+     "shows": "Eleven lägger på direkt eller pratar så att man inte förstår.",
+     "example": "Säger allt på en gång och slutar."
+    },
+    "nearly": {
+     "shows": "Eleven pratar tydligt, men lägger på innan du har sagt till.",
+     "example": "”Då så, hej då!”"
+    },
+    "secure": {
+     "shows": "Eleven pratar tydligt, svarar på frågorna och lägger på först när du säger till.",
+     "example": "”Ja, jag stannar kvar i telefonen.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Ring 112”: öva rygg mot rygg så att rösten måste höras.",
+     "nearly": "Samma lektion: bestäm att operatören alltid säger ”Nu kan du lägga på”.",
+     "secure": "Samma lektion: låt eleven vara larmoperatör och ställa frågorna."
+    }
+   }
+  ]
+ },
+ "sv-3-so-bronsalder-jarnalder-vikingar": {
+  "type": "G3-235",
+  "level": 2,
+  "taskA": "fynd",
+  "taskB": "ristning",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Tolka och berätta. Din lärare lyssnar.",
+  "childNote": "Det här berättar du om för två kompisar.",
+  "teacherNote": "Lägg fram bilder av tre fynd från vikingatiden till kunskapskoll A och tre hällristningar till B, till exempel från lektionernas blad. Eleven väljer en bild och får en minut att tänka. Flera tolkningar av en ristning kan vara rimliga: bedöm om eleven kan visa vad i bilden hen bygger på.",
+  "ui": {
+   "observeLine": "Del {part}: Berätta om en källa, läraren tittar och lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)",
+   "obsScoreTitle": "Så bedömer du berättelsen om källan",
+   "tpObsPart": "Berätta om en källa",
+   "tpObsLead": "Den här delen skrivs inte: eleven berättar och du tittar och lyssnar. Ge 0, 1 eller 2 poäng för varje kriterium: den nivå vars beskrivning stämmer med det du ser och hör. Exemplen visar hur elever i årskurs 3 gör. Bedöm kunskapskoll A och B på samma sätt.",
+   "tpHow3Observe": "Den praktiska delen bedömer du medan eleven berättar, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium."
+  },
+  "points": [
+   {
+    "id": "se",
+    "name": "Beskriva källan",
+    "kind": "content",
+    "label": "Jag ser",
+    "notYet": {
+     "shows": "Eleven säger vad hen tycker om bilden.",
+     "example": "”Den är cool.”"
+    },
+    "nearly": {
+     "shows": "Eleven säger vad det är men inget mer.",
+     "example": "”Det är ett skepp.”"
+    },
+    "secure": {
+     "shows": "Eleven beskriver flera saker som verkligen syns på bilden eller fyndet.",
+     "example": "”Skeppet är långt och har många streck som kan vara människor.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Bronsåldern: brons och hällristningar”: säg bara det ni ser, en sak var.",
+     "nearly": "Samma lektion: låt eleven peka ut tre detaljer.",
+     "secure": "Lektionen ”Järnåldern: gårdar och runor”: beskriv en runsten på samma sätt."
+    }
+   },
+   {
+    "id": "tolka",
+    "name": "Säga vad källan kan berätta om livet då",
+    "kind": "content",
+    "label": "Jag tror",
+    "notYet": {
+     "shows": "Eleven berättar något som inte har med källan att göra.",
+     "example": "”Vikingarna hade horn på hjälmen.”"
+    },
+    "nearly": {
+     "shows": "Eleven säger vad källan betyder utan att visa varför.",
+     "example": "”De reste mycket.”"
+    },
+    "secure": {
+     "shows": "Eleven säger vad källan kan berätta och varför hen tror det.",
+     "example": "”De ristade många skepp, så skeppen var nog viktiga för dem.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Vikingarna: resor, fynd och myter”: sortera påståenden i högarna fynd och myt.",
+     "nearly": "Samma lektion: låt eleven fortsätta med ”Jag tror det för att …”.",
+     "secure": "Samma lektion: fråga vad källan inte kan berätta."
+    }
+   },
+   {
+    "id": "ord",
+    "name": "Använda ord för tid och källor",
+    "kind": "conventions",
+    "label": "Ord",
+    "notYet": {
+     "shows": "Eleven säger ”förr i tiden” om allt.",
+     "example": "”Det var jättelänge sen.”"
+    },
+    "nearly": {
+     "shows": "Eleven säger rätt tidsperiod, men inte orden fynd, ristning eller källa.",
+     "example": "”Den där är från bronsåldern.”"
+    },
+    "secure": {
+     "shows": "Eleven säger rätt tidsperiod och använder ord som fynd, hällristning och arkeolog.",
+     "example": "”Arkeologer har hittat fyndet i en grav från vikingatiden.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Bronsåldern: brons och hällristningar”: lägg bilden på rätt plats på tidslinjen.",
+     "nearly": "Lektionen ”Vikingarna: resor, fynd och myter”: skriv orden fynd, grav och arkeolog på tavlan.",
+     "secure": "Samma lektion: låt eleven skriva en museiskylt till bilden."
+    }
+   }
+  ]
+ },
+ "sv-f-sv-pennan-pa-vag": {
+  "type": "K-387",
+  "level": 2,
+  "taskA": "linjer",
+  "taskB": "kryss",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Rita på ett papper. Din lärare tittar på.",
+  "childNote": "Det här ritar du på ett eget papper.",
+  "teacherNote": "Ta tre eller fyra barn i taget. Ge varje barn ett tomt papper och en mjuk penna. Säg en linje i taget och vänta. Rita inte före: visa bara om barnet inte vet vad ordet betyder. Titta på handen, inte på hur fint det blir.",
+  "ui": {
+   "observeLine": "Del {part}: Rita på ett papper, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)",
+   "obsScoreTitle": "Det här tittar du efter när barnet ritar",
+   "tpObsPart": "Rita"
+  },
+  "points": [
+   {
+    "id": "linjer",
+    "name": "Rita den linje du säger",
+    "kind": "content",
+    "label": "Linjer",
+    "notYet": {
+     "shows": "Barnet ritar samma slags linje varje gång.",
+     "example": "Raka streck också när du säger våg."
+    },
+    "nearly": {
+     "shows": "Barnet ritar några av linjerna, eller ritar rätt när du först har visat.",
+     "example": "Streck och cirkel, men sicksacken blir en våg."
+    },
+    "secure": {
+     "shows": "Barnet ritar alla fyra så att man ser vilken som är vilken.",
+     "example": "Sicksacken har spetsar, vågen har bågar och cirkeln går ihop."
+    },
+    "next": {
+     "notYet": "Lektionen ”Raka streck: ner, åt sidan och snett”: rita linjen med fingret i luften och i sand före pennan.",
+     "nearly": "Lektionen ”Sicksack och vågor i bilder”: känn på skillnaden, spetsig som ett berg och rund som en våg.",
+     "secure": "Lektionen ”Öglor, åttor och spiraler”: rita en spiral utan att lyfta pennan."
+    }
+   },
+   {
+    "id": "styra",
+    "name": "Börja och stanna där man vill",
+    "kind": "content",
+    "label": "Styra pennan",
+    "notYet": {
+     "shows": "Linjerna far över hela papperet.",
+     "example": "Cirkeln snurrar många varv."
+    },
+    "nearly": {
+     "shows": "Barnet stannar nästan där det vill, men linjen darrar eller går inte ihop.",
+     "example": "Cirkeln har en liten öppning."
+    },
+    "secure": {
+     "shows": "Barnet börjar och stannar där det vill, i jämn fart.",
+     "example": "Cirkeln slutar där den började."
+    },
+    "next": {
+     "notYet": "Lektionen ”Var börjar jag? Från punkten längs pilen”: kör en liten bil från punkten till målet.",
+     "nearly": "Lektionen ”Runt, runt: cirklar och andra former”: rita stora cirklar på ett stort papper först.",
+     "secure": "Lektionen ”Gör bilden hel”: rita färdigt en egen bild."
+    }
+   },
+   {
+    "id": "grepp",
+    "name": "Hålla pennan",
+    "kind": "conventions",
+    "label": "Penngrepp",
+    "notYet": {
+     "shows": "Barnet håller pennan i hela näven, eller byter hand hela tiden.",
+     "example": "Handen lyfter från bordet."
+    },
+    "nearly": {
+     "shows": "Barnet håller med fingrarna, men trycker hårt eller tröttnar fort.",
+     "example": "Knogarna blir vita."
+    },
+    "secure": {
+     "shows": "Barnet håller pennan med fingrarna, handen vilar på bordet.",
+     "example": "Handen är mjuk hela tiden."
+    },
+    "next": {
+     "notYet": "Lektionen ”Var börjar jag? Från punkten längs pilen”: låt barnet rita med en kort krita, då kommer fingrarna på plats av sig själva.",
+     "nearly": "Lektionen ”Raka streck: ner, åt sidan och snett”: rita så lätt att strecket knappt syns, sedan lite mörkare.",
+     "secure": "Lektionen ”Gör bilden hel”: byt mellan penna, krita och pensel."
+    }
+   }
+  ]
+ },
+ "sv-f-sv-skapa-leka": {
+  "type": "K-935",
+  "level": 2,
+  "taskA": "klossar",
+  "taskB": "lera",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Skapa och berätta. Din lärare tittar och lyssnar.",
+  "childNote": "Det här gör du. Berätta sedan om det.",
+  "teacherNote": "Ta tre eller fyra barn i taget. Lägg fram ungefär femton klossar eller en bit lera till varje barn. Låt dem hålla på i lugn och ro och fråga sedan ett barn i taget: ”Berätta, vad har du gjort?” Fråga inte ”Vad ska det föreställa?”",
+  "ui": {
+   "observeLine": "Del {part}: Skapa och berätta, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)",
+   "obsScoreTitle": "Det här tittar du efter när barnet skapar",
+   "tpObsPart": "Skapa och berätta"
+  },
+  "points": [
+   {
+    "id": "ide",
+    "name": "Ha en egen idé",
+    "kind": "content",
+    "label": "Idé",
+    "notYet": {
+     "shows": "Barnet väntar eller säger att det inte kan.",
+     "example": "”Jag vet inte.”"
+    },
+    "nearly": {
+     "shows": "Barnet gör likadant som en kompis eller som du föreslår.",
+     "example": "Bygger ett torn som kompisen bredvid."
+    },
+    "secure": {
+     "shows": "Barnet kommer på något eget och gör det.",
+     "example": "”Det är en hiss till trollets grotta.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Bildsamtal: vad berättar bilden?”: välj något i bilden och gör det tillsammans.",
+     "nearly": "Lektionen ”Rita steg för steg”: gör som bilden först och lägg sedan till en egen sak.",
+     "secure": "Lektionen ”Vår egen film: planera bild för bild”: låt barnets bygge vara med i filmen."
+    }
+   },
+   {
+    "id": "material",
+    "name": "Använda materialet",
+    "kind": "content",
+    "label": "Material",
+    "notYet": {
+     "shows": "Barnet känner på materialet, men gör inget av det.",
+     "example": "Rullar leran fram och tillbaka."
+    },
+    "nearly": {
+     "shows": "Barnet använder materialet på ett sätt.",
+     "example": "Lägger klossarna i en lång rad."
+    },
+    "secure": {
+     "shows": "Barnet provar flera sätt och ändrar när något inte blir som det vill.",
+     "example": "Trycker ihop, rullar och sätter fast bitar."
+    },
+    "next": {
+     "notYet": "Lektionen ”Vad behöver vi? Material och redskap”: prova ett redskap i taget bredvid barnet.",
+     "nearly": "Samma lektion: fråga ”Kan man göra på ett sätt till?”",
+     "secure": "Samma lektion: låt barnet välja material själv till nästa bygge."
+    }
+   },
+   {
+    "id": "beratta",
+    "name": "Berätta om det man har gjort",
+    "kind": "conventions",
+    "label": "Berätta",
+    "notYet": {
+     "shows": "Barnet visar upp, men säger inget.",
+     "example": "Pekar."
+    },
+    "nearly": {
+     "shows": "Barnet säger vad det är med ett ord eller två.",
+     "example": "”En hund.”"
+    },
+    "secure": {
+     "shows": "Barnet berättar vad det är och hur det gjorde.",
+     "example": "”Det är en hund. Först gjorde jag magen och sen satte jag dit benen.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Bildsamtal: vad berättar bilden?”: säg en mening om bygget och låt barnet fylla i ett ord.",
+     "nearly": "Samma lektion: fråga ”Vad gjorde du först? Och sedan?”",
+     "secure": "Lektionen ”Lär ut en lek”: låt barnet förklara för en kompis hur man gör likadant."
+    }
+   }
+  ]
+ },
+ "sv-f-no-leka-och-rora-sig-ute": {
+  "type": "K-778",
+  "level": 2,
+  "taskA": "linjen",
+  "taskB": "repet",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Rör dig ute. Din lärare tittar på.",
+  "childNote": "Det här gör du ute på gården.",
+  "teacherNote": "Gör det som en bana ute, med fem eller sex barn i taget. Rita en linje i gruset eller lägg ut ett rep. Visa banan en gång. Ingen tävlar, och alla får göra om hur många gånger de vill. Ett barn som rör sig på ett annat sätt gör banan på sitt sätt: titta på det barnet gör, inte på hur det ser ut.",
+  "ui": {
+   "observeLine": "Del {part}: Rör dig på banan, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)",
+   "obsScoreTitle": "Det här tittar du efter ute",
+   "tpObsPart": "Röra sig ute"
+  },
+  "points": [
+   {
+    "id": "balans",
+    "name": "Hålla balansen",
+    "kind": "content",
+    "label": "Balans",
+    "notYet": {
+     "shows": "Barnet kliver av linjen vid nästan varje steg.",
+     "example": "Springer bredvid linjen."
+    },
+    "nearly": {
+     "shows": "Barnet kliver av ibland och går på linjen igen.",
+     "example": "Tar tre steg och sätter ner en fot bredvid."
+    },
+    "secure": {
+     "shows": "Barnet går hela linjen lugnt.",
+     "example": "Tittar framåt och håller ut armarna."
+    },
+    "next": {
+     "notYet": "Lektionen ”Rörelsekort: ute i sol, regn, blåst och snö”: gå på en bred planka eller mellan två linjer först.",
+     "nearly": "Samma lektion: håll i en hand i början och släpp när det går.",
+     "secure": "Lektionen ”Vi hittar på en lek”: låt barnet hitta på en egen balansbana."
+    }
+   },
+   {
+    "id": "hoppa",
+    "name": "Hoppa jämfota",
+    "kind": "content",
+    "label": "Hoppa",
+    "notYet": {
+     "shows": "Fötterna går en i taget.",
+     "example": "Kliver i stället för att hoppa."
+    },
+    "nearly": {
+     "shows": "Barnet hoppar jämfota en gång och stannar.",
+     "example": "Vinglar när det landar."
+    },
+    "secure": {
+     "shows": "Barnet hoppar jämfota tre gånger i rad och landar mjukt.",
+     "example": "Böjer knäna när det landar."
+    },
+    "next": {
+     "notYet": "Lektionen ”Rörelsekort: ute i sol, regn, blåst och snö”: hoppa som grodor och håll varandra i händerna.",
+     "nearly": "Samma lektion: räkna högt tillsammans, ett, två, tre.",
+     "secure": "Samma lektion: hoppa längre mellan två pinnar."
+    }
+   },
+   {
+    "id": "stopp",
+    "name": "Lyssna och stanna",
+    "kind": "conventions",
+    "label": "Lyssna",
+    "notYet": {
+     "shows": "Barnet springer vidare.",
+     "example": "Märker inte signalen."
+    },
+    "nearly": {
+     "shows": "Barnet stannar när de andra stannar.",
+     "example": "Tar flera steg till."
+    },
+    "secure": {
+     "shows": "Barnet stannar vid signalen.",
+     "example": "Fryser fast som en staty."
+    },
+    "next": {
+     "notYet": "Lektionen ”Vi hittar på en lek”: lek ”Följa John” med stopp, först i gångtakt.",
+     "nearly": "Samma lektion: lek statyleken med musik.",
+     "secure": "Samma lektion: låt barnet vara den som säger stopp."
+    }
+   }
+  ]
+ },
+ "sv-f-sv-samtal-om-viktigt": {
+  "type": "K-929",
+  "level": 2,
+  "taskA": "lek",
+  "taskB": "djur",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Lyssna på en kompis och fråga. Din lärare lyssnar.",
+  "childNote": "Det här pratar du och en kompis om.",
+  "teacherNote": "Ta två barn i taget och sitt bredvid. Det ena barnet berättar en liten stund, det andra lyssnar och frågar. Sedan byter de. Barnen väljer själva vad de vill berätta.",
+  "ui": {
+   "observeLine": "Del {part}: Lyssna och fråga vidare, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)",
+   "obsScoreTitle": "Det här lyssnar du efter i samtalet",
+   "tpObsPart": "Lyssna och fråga"
+  },
+  "points": [
+   {
+    "id": "lyssna",
+    "name": "Lyssna på en kompis",
+    "kind": "content",
+    "label": "Lyssna",
+    "notYet": {
+     "shows": "Barnet pratar samtidigt eller går därifrån.",
+     "example": "Börjar berätta om sitt eget."
+    },
+    "nearly": {
+     "shows": "Barnet är tyst och väntar, men tittar bort.",
+     "example": "Väntar på sin tur."
+    },
+    "secure": {
+     "shows": "Barnet tittar på kompisen och visar att det lyssnar.",
+     "example": "Nickar och säger ”Jaha!”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Fråga vidare: vilken fråga passar?”: lyssna på en enda mening i taget.",
+     "nearly": "Samma lektion: låt barnet säga en sak som kompisen berättade.",
+     "secure": "Lektionen ”Vad är rättvist? Vi tänker och pratar”: prata tre barn tillsammans."
+    }
+   },
+   {
+    "id": "fraga",
+    "name": "Fråga om det kompisen berättade",
+    "kind": "content",
+    "label": "Fråga vidare",
+    "notYet": {
+     "shows": "Barnet säger något om sig självt i stället för att fråga.",
+     "example": "”Jag har en katt.”"
+    },
+    "nearly": {
+     "shows": "Barnet frågar, men om något annat.",
+     "example": "”Ska vi leka sen?”"
+    },
+    "secure": {
+     "shows": "Barnet ställer en fråga om det kompisen berättade.",
+     "example": "”Vem brukar vara den som jagar?”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Fråga vidare: vilken fråga passar?”: välj mellan två frågor som du säger.",
+     "nearly": "Samma lektion: börja frågan åt barnet, ”Vem …?”, ”Var …?”",
+     "secure": "Samma lektion: ställ en fråga till om svaret."
+    }
+   },
+   {
+    "id": "ord",
+    "name": "Använda vänliga ord",
+    "kind": "conventions",
+    "label": "Vänliga ord",
+    "notYet": {
+     "shows": "Barnet säger något som gör kompisen ledsen.",
+     "example": "”Det är en dålig lek.”"
+    },
+    "nearly": {
+     "shows": "Barnet låter vänligt, men säger bara ett ord.",
+     "example": "”Kul.”"
+    },
+    "secure": {
+     "shows": "Barnet säger något vänligt om det kompisen berättade.",
+     "example": "”Den leken vill jag också prova.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Ord som värmer och ord som sårar”: säg värmande ord till varandra i ringen.",
+     "nearly": "Samma lektion: lägg till ett ”för att”, ”Det lät kul, för att …”",
+     "secure": "Lektionen ”Vem kan hjälpa mig? Säg vad du behöver”: be om hjälp med vänliga ord."
+    }
+   }
+  ]
+ },
+ "sv-f-so-trygg-ute-och-hemma": {
+  "type": "K-808",
+  "level": 2,
+  "taskA": "fara",
+  "taskB": "brand",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Prata med din lärare om att vara trygg.",
+  "childNote": "Det här pratar du om med din lärare. Ingen annan hör.",
+  "teacherNote": "Ta ett barn i taget, där de andra inte hör. Ingen ska behöva säga sin adress inför andra. Hoppa över adressen för ett barn med skyddade personuppgifter och för ett barn som inte vill. Skriv aldrig upp adressen, bara om barnet kan den. Säger ett barn något som gör dig orolig, följer du skolans rutin samma dag.",
+  "ui": {
+   "observeLine": "Del {part}: Prata om att vara trygg, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)",
+   "obsScoreTitle": "Det här lyssnar du efter",
+   "tpObsPart": "Trygg: 112, adress och vuxna"
+  },
+  "points": [
+   {
+    "id": "nummer",
+    "name": "Veta när och vart man ringer",
+    "kind": "content",
+    "label": "112",
+    "notYet": {
+     "shows": "Barnet vet inte att man kan ringa efter hjälp.",
+     "example": "”Man springer.”"
+    },
+    "nearly": {
+     "shows": "Barnet vet att man ringer efter hjälp, men inte numret.",
+     "example": "”Man ringer ambulansen.”"
+    },
+    "secure": {
+     "shows": "Barnet säger ett ett två och när man ringer.",
+     "example": "”Ett ett två. När det brinner.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Vi ringer 112 när det är bråttom”: tryck numret på en låtsastelefon och säg siffrorna högt.",
+     "nearly": "Samma lektion: spela upp ett samtal, du är den som svarar.",
+     "secure": "Samma lektion: låt barnet berätta var ni är när ni leker på gården."
+    }
+   },
+   {
+    "id": "adress",
+    "name": "Kunna sin adress",
+    "kind": "content",
+    "label": "Adress",
+    "notYet": {
+     "shows": "Barnet säger bara att det bor hemma.",
+     "example": "”I vårt hus.”"
+    },
+    "nearly": {
+     "shows": "Barnet säger en del av adressen.",
+     "example": "Gatan, men inte numret."
+    },
+    "secure": {
+     "shows": "Barnet säger gatan och numret, eller namnet på gården eller byn.",
+     "example": "Säger hela adressen utan hjälp."
+    },
+    "next": {
+     "notYet": "Lektionen ”Jag kan min adress”: skicka hem adresslappen och öva ihop med vårdnadshavarna.",
+     "nearly": "Samma lektion: sjung eller klappa gatans namn och nummer.",
+     "secure": "Lektionen ”Vi ringer 112 när det är bråttom”: säg adressen i det låtsade samtalet."
+    }
+   },
+   {
+    "id": "vuxen",
+    "name": "Säga en vuxen att gå till",
+    "kind": "conventions",
+    "label": "En trygg vuxen",
+    "notYet": {
+     "shows": "Barnet säger ingen.",
+     "example": "Rycker på axlarna."
+    },
+    "nearly": {
+     "shows": "Barnet säger någon hemma, men ingen i skolan, eller tvärtom.",
+     "example": "”Mamma.”"
+    },
+    "secure": {
+     "shows": "Barnet säger en vuxen hemma och en i skolan.",
+     "example": "”Morfar, och du.”"
+    },
+    "next": {
+     "notYet": "Lektionen ”Vuxna jag litar på”: rita en hand och fyll fingrarna med vuxna, en i taget.",
+     "nearly": "Samma lektion: gå runt i skolan och hälsa på de vuxna som hjälper.",
+     "secure": "Lektionen ”Säg stopp, hjälp till, berätta”: öva att gå fram och börja berätta."
     }
    }
   ]

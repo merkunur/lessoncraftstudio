@@ -5904,7 +5904,7 @@
   },
   "G3-685": {
     "title": "Rimes, répétitions et comparaisons",
-    "instruction": "Trouve les rimes, une répétition et une comparaison.",
+    "instruction": "Lis le poème, trouve les mots qui se répondent et termine une comparaison.",
     "printTitle": "Rimes, répétitions et comparaisons"
   },
   "G3-689": {
@@ -6075,7 +6075,7 @@
   "G3-977": {
     "title": "Soudain, pendant ce temps, enfin : je relie mes phrases",
     "instruction": "Remplace « et puis » par d’autres mots.",
-    "printTitle": "Soudain, pendant ce temps, enfin"
+    "printTitle": "Soudain, pendant ce temps, enfin"
   },
   "G3-700": {
     "title": "Ma grille de relecture pour un récit",
@@ -6151,5 +6151,90 @@
     "title": "Garder l’attention de son public",
     "instruction": "Observe un camarade et donne un conseil.",
     "printTitle": "Garder l’attention de son public"
+  },
+  "K-822": {
+    "title": "Il roule, il a une pointe, il a des faces plates",
+    "instruction": "Trouve l’empreinte de chaque solide.",
+    "printTitle": "Les solides"
+  },
+  "G2-636": {
+    "title": "Des longueurs à connaître, des longueurs à estimer",
+    "instruction": "Estime, puis mesure.",
+    "printTitle": "J’estime des longueurs"
+  },
+  "G2-962": {
+    "title": "Le plan de l’école, le plan du quartier",
+    "instruction": "Lis le plan du quartier et place un lieu.",
+    "printTitle": "Se repérer sur un plan"
+  },
+  "G2-967": {
+    "title": "Assemblages de cubes et de pavés : modèle et plan",
+    "instruction": "Compte les cubes d’un pavé, étage par étage.",
+    "printTitle": "Assemblages de cubes"
+  },
+  "G2-633": {
+    "title": "Combien de temps dure… ? Heures et minutes",
+    "instruction": "Calcule la durée entre deux heures.",
+    "printTitle": "Combien de temps dure… ?"
+  },
+  "G3-912": {
+    "title": "Additionner et soustraire des fractions",
+    "instruction": "Écris d’abord avec le même dénominateur.",
+    "printTitle": "Additionner, soustraire des fractions"
+  },
+  "G3-989": {
+    "title": "La multiplication posée : par un chiffre, par deux chiffres",
+    "instruction": "Multiplie par un nombre à deux chiffres.",
+    "printTitle": "La multiplication posée"
+  },
+  "G3-635": {
+    "title": "Multiplier par 10, par 100 et par des dizaines",
+    "instruction": "Calcule de tête : 9 × 40, 7 × 60.",
+    "printTitle": "Par 10, par 100, par 40"
+  },
+  "G3-636": {
+    "title": "Calculer 23 × 7 en deux étapes",
+    "instruction": "Coupe en dizaines et unités, puis ajoute.",
+    "printTitle": "23 × 7 en deux étapes"
+  },
+  "G3-910": {
+    "title": "« Fois plus », « fois moins » : comparer en multipliant",
+    "instruction": "De plus ou fois plus ? Lis bien, puis calcule.",
+    "printTitle": "Fois plus, fois moins"
+  },
+  "G3-646": {
+    "title": "Combien de possibilités ? Tableau et arbre",
+    "instruction": "Complète l’arbre, puis multiplie.",
+    "printTitle": "Combien de possibilités ?"
+  },
+  "G3-639": {
+    "title": "Kilomètres et mètres : 1 km = 1 000 m",
+    "instruction": "Écris en km et m, puis range.",
+    "printTitle": "Kilomètres et mètres"
+  },
+  "G3-294": {
+    "title": "Le gramme et le kilogramme : repères et pesées",
+    "instruction": "Lis les poids posés sur la balance.",
+    "printTitle": "Gramme et kilogramme"
+  },
+  "G3-295": {
+    "title": "Problèmes de masses : grammes et kilogrammes",
+    "instruction": "Résous trois problèmes en une étape.",
+    "printTitle": "Problèmes de masses"
+  },
+  "G3-911": {
+    "title": "Décrire un solide : faces, arêtes, sommets",
+    "instruction": "Compte les faces, les arêtes et les sommets.",
+    "printTitle": "Décrire un solide"
+  },
+  "G3-994": {
+    "title": "Les patrons du cube et du pavé",
+    "instruction": "Trouve la face opposée et termine le patron.",
+    "printTitle": "Les patrons"
+  },
+  "G3-297": {
+    "title": "Terme, somme, différence : les mots du calcul",
+    "instruction": "Choisis le calcul qui va avec la phrase.",
+    "printTitle": "Terme, somme, différence"
   }
 }

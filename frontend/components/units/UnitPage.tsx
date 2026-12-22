@@ -13,11 +13,11 @@ import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { makerAppUrl } from '@/lib/makers/landings';
 import { teacherFileHref } from '@/lib/teacher-files';
-import { THEME_SUBJECT, Unit, UnitLesson, UnitPlan, UnitUi, fill, pageHref, pageThumb, paperHref, unitChecklistFile, unitGuideFile, unitPdfList } from '@/lib/units';
+import { THEME_SUBJECT, Unit, UnitLesson, UnitPlan, UnitUi, fill, pageHref, pageThumb, paperHref, preschoolTexts, unitChecklistFile, unitGuideFile, unitPdfList } from '@/lib/units';
 import { curriculumCodeLinks } from '@/lib/curriculum-pages';
 import UnitBundleButton from '@/components/units/UnitBundleButton';
 import UnitCheckSection from '@/components/units/UnitCheckSection';
-import { getAssessmentUi, getUnitCheck } from '@/lib/assessments';
+import { getAssessmentUi, getUnitCheck, uiForGrade } from '@/lib/assessments';
 import SaveToCollectionsButton from '@/components/units/SaveToCollectionsButton';
 import { TeacherFileClicks } from '@/components/tracking/PathEvents';
 import TeacherGate from '@/components/teacher-gate/TeacherGate';
@@ -49,7 +49,8 @@ function Standards({ lesson, ui, codeLinks }: { lesson: UnitLesson; ui: UnitUi; 
             {byCode
               ? <a className="un-standard-code un-standard-link" href={byCode}>{[s.framework, s.code].filter(Boolean).join(' ')}</a>
               : <span className="un-standard-code">{[s.framework, s.code].filter(Boolean).join(' ')}</span>}
-            {s.title ? (byTitle ? <a className="un-standard-title un-standard-link" href={byTitle}>{s.title}</a> : <span className="un-standard-title">{s.title}</span>) : null}
+            {s.title ? (byTitle ? <a className="un-standard-title un-standard-link" href={byTitle}>{s.title}{s.goal ? ':' : ''}</a> : <span className="un-standard-title">{s.title}{s.goal ? ':' : ''}</span>) : null}
+            {s.goal ? <span className="un-standard-title">{s.goal}</span> : null}
           </li>
         );
       })}
@@ -160,7 +161,7 @@ function Lesson({ lesson, locale, ui, codeLinks, readers }: { lesson: UnitLesson
           <h4 className="un-slot-name">{ui.slotPaper}</h4>
           <ul className="un-pages">
             {lesson.paper.map((p) => (
-              <li key={p.type} className="un-page">
+              <li key={p.core} className="un-page">
                 <a className="un-page-thumb" href={paperHref(locale, p.core, p.landing)} aria-hidden="true" tabIndex={-1}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={pageThumb(locale, p.core)} alt="" width={120} height={155} loading="lazy" decoding="async" />
@@ -229,7 +230,9 @@ function Lesson({ lesson, locale, ui, codeLinks, readers }: { lesson: UnitLesson
   );
 }
 
-export default async function UnitPage({ locale, unit, ui, plan }: { locale: string; unit: Unit; ui: UnitUi; plan: UnitPlan | null }) {
+export default async function UnitPage({ locale, unit, ui: texts, plan }: { locale: string; unit: Unit; ui: UnitUi; plan: UnitPlan | null }) {
+  // a preschool theme takes the texts written for preschool where the language has them (`<key>_P`: Swedish förskola)
+  const ui = unit.subject === THEME_SUBJECT ? preschoolTexts(texts) : texts;
   const codeLinks = await curriculumCodeLinks(locale);
   // a lesson that hands out a reader links to the books of the same set or level (the reader hubs, Part 8.2)
   const readerUi = await getReaderUi(locale);
@@ -320,7 +323,7 @@ export default async function UnitPage({ locale, unit, ui, plan }: { locale: str
         {unit.status === 'pilot' ? <p className="un-pilot" role="note">{ui.pilotBanner}</p> : null}
 
         <header className="un-head">
-          <p className="un-eyebrow">{[gradeLabel, subjectLabel, ui.unitWord].join(' · ')}</p>
+          <p className="un-eyebrow">{[gradeLabel, ...(unit.subject === 'theme' ? [] : [subjectLabel]), ui.unitWord].join(' · ')}</p>
           <h1 className="un-title">{unit.title}</h1>
           <p className="un-facts">
             <span>{fill(ui.factLessons, { n: count.lessons })}</span>
@@ -368,7 +371,7 @@ export default async function UnitPage({ locale, unit, ui, plan }: { locale: str
         <h2 className="un-lessons-title">{ui.lessonsTitle}</h2>
         {unit.lessons.map((l) => <Lesson key={l.n} lesson={l} locale={locale} ui={ui} codeLinks={codeLinks} readers={readerLinks[l.n]} />)}
 
-        {check && checkUi ? <UnitCheckSection locale={locale} check={check} ui={checkUi} planName={planName} /> : null}
+        {check && checkUi ? <UnitCheckSection locale={locale} check={check} ui={uiForGrade(checkUi, unit.grade)} planName={planName} /> : null}
 
         {prev || next ? (
           <nav className="un-around" aria-label={plan ? plan.title : undefined}>

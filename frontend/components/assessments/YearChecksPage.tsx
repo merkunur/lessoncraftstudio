@@ -16,7 +16,7 @@ import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import AssignToClass from '@/components/class-results/AssignToClass';
 import { classLinksEnabled } from '@/lib/class-links';
-import { AssessmentUi, YearCheck, YearPage, checkFormHref } from '@/lib/assessments';
+import { AssessmentUi, YearCheck, YearPage, checkFormHref, uiForGrade } from '@/lib/assessments';
 import { teacherFileHref } from '@/lib/teacher-files';
 import { GRADE_ORDER, Unit, fill } from '@/lib/units';
 import { LEVEL_KEY } from '@/components/units/UnitsHub';
@@ -24,7 +24,8 @@ import { TeacherFileClicks } from '@/components/tracking/PathEvents';
 import TeacherGate from '@/components/teacher-gate/TeacherGate';
 import { getTeacherGate } from '@/lib/teacher-gate';
 
-export default async function YearChecksPage({ locale, ui, page, units }: { locale: string; ui: AssessmentUi; page: YearPage; units: Unit[] }) {
+export default async function YearChecksPage({ locale, ui: uiAll, page, units }: { locale: string; ui: AssessmentUi; page: YearPage; units: Unit[] }) {
+  const ui = uiForGrade(uiAll, page.grade);
   const [tLevel, tTier, tBreadcrumb, gate] = await Promise.all([
     getTranslations({ locale, namespace: 'seo.educational_level' }),
     getTranslations({ locale, namespace: 'pricingPage.tier' }),
@@ -45,7 +46,7 @@ export default async function YearChecksPage({ locale, ui, page, units }: { loca
   const isEntry = (c: YearCheck) => page.grade === 'K' || c.parts.every((p) => unitOf(p.unit)?.grade === page.grade);
   const lead = (c: YearCheck) => (c.time === 'beginning'
     ? (isEntry(c) ? (ui[`yearLeadEntry_${page.grade}_${page.subject}`] ?? ui[`yearLeadEntry_${page.subject}`]) : fill(ui.yearLead_beginning, { prev: gradeLabel(prevGrade) }))
-    : ui[`yearLead_${c.time}`]);
+    : (ui[`yearLead_${c.time}_${page.grade}`] ?? ui[`yearLead_${c.time}`]));
   const unitOf = (id: string) => units.find((u) => u.id === id) ?? null;
   const file = (c: YearCheck, name: string) => teacherFileHref(locale, `checks/${c.id}/${name}`);
 

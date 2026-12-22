@@ -24,6 +24,13 @@ export interface SubBlock {
   easy?: string;
   /** a preschool theme day: 'class' = a copy for every child, 'show' = one copy the guest teacher holds up */
   use?: 'class' | 'show';
+  /** the closing block of a Swedish NO or SO lesson (2026-12-22): the class ends together (`together`), and the page is a spare for children who finish early */
+  spare?: boolean;
+  together?: string;
+  /** a förskoleklass lesson (2026-12-22): the movement break after this page; its opening block is `spare` too (play in the ring) */
+  pause?: string;
+  /** an extra page the adult reads aloud: done together with the children who are ready */
+  group?: boolean;
   script: { say: string; first: string; stuck: string };
 }
 /**

@@ -9,8 +9,10 @@ const bridge = (posts, w) => ({ w, html: (px) => `<svg width="${px}" height="${p
 /** en burk fylld med snö upp till kanten (bilden i materialet visar bara några prickar) */
 const BURK_SNO = { w: '(burk med snö)', html: (px) => `<svg width="${px}" height="${px}" viewBox="0 0 100 100" aria-hidden="true"><path d="M28 20 L72 20 L72 88 Q72 94 66 94 L34 94 Q28 94 28 88 Z" fill="#CFE3F3" stroke="#3A3530" stroke-width="2"/><path d="M30 24 Q34 10 44 15 Q50 6 58 14 Q68 11 70 24 L70 88 Q70 92 66 92 L34 92 Q30 92 30 88 Z" fill="#FFFFFF" stroke="#8FA9BD" stroke-width="1.8"/>${[[38, 34], [54, 30], [63, 46], [44, 52], [58, 66], [38, 74], [52, 82]].map(([x, y]) => `<path d="M${x - 4} ${y} Q${x} ${y + 4} ${x + 4} ${y}" fill="none" stroke="#B7CBDA" stroke-width="1.8" stroke-linecap="round"/>`).join('')}</svg>` };
 /** en hopknycklad papperstuss på marken: skräp, ingen matsäck */
-const SKRAP = { w: '(hopknycklat papper)', html: (px) => `<svg width="${px}" height="${px}" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="51" cy="82" rx="38" ry="7" fill="#D9CDB8"/><path d="M18 58 L24 36 L36 40 L44 22 L58 30 L72 24 L78 42 L88 54 L80 66 L82 78 L62 80 L50 84 L34 78 L22 78 Z" fill="#F3F1EA" stroke="#3A3530" stroke-width="2.2" stroke-linejoin="round"/><path d="M36 40 L48 52 L58 30 M48 52 L78 42 M48 52 L40 66 L18 58 M40 66 L34 78 M40 66 L62 64 L80 66 M62 64 L62 80 M62 64 L64 47" fill="none" stroke="#8F887B" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M48 52 L58 30 L78 42 Z M40 66 L18 58 L22 78 L34 78 Z M62 64 L80 66 L82 78 L62 80 Z" fill="#CFCBC0" opacity="0.55"/></svg>` };
-module.exports = batch('no-f', true, {
+const SKRAP = { w: '(hopknycklat papper)', html: (px) => `<svg width="${px}" height="${px}" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="51" cy="82" rx="38" ry="7" fill="#D9CDB8"/><path d="M18 58 L24 36 L36 40 L44 22 L58 30 L72 24 L78 42 L88 54 L80 66 L82 78 L62 80 L50 84 L34 78 L22 78 Z" fill="#F3F1EA" stroke="#3A3530" stroke-width="2.2" stroke-linejoin="round"/><path d="M36 40 L48 52 L58 30 M48 52 L78 42 M48 52 L40 66 L18 58 M40 66 L34 78 M40 66 L62 64 L80 66 M62 64 L62 80 M62 64 L64 47" fill="none" stroke="#8F887B" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M48 52 L58 30 L78 42 Z M40 66 L18 58 L22 78 L34 78 Z M62 64 L80 66 L82 78 L62 80 Z" fill="#CFCBC0" opacity="0.55"/></svg>` };/** blåbär på riset: tre bär med blad (ett ensamt bär ser ut som ett plommon) */
+const BLABAR = { w: '(blåbär)', html: (px) => `<svg width="${px}" height="${px}" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#3A3530" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M10 16 Q46 22 88 60 M40 27 Q36 40 34 48 M60 38 Q60 54 58 62 M80 53 Q82 62 82 68" fill="none" stroke="#6B7F3A" stroke-width="3.4"/><path d="M20 18 Q26 2 42 6 Q38 20 20 18 Z M52 30 Q62 12 78 20 Q70 34 52 30 Z M74 46 Q84 32 97 40 Q90 54 74 46 Z M22 20 Q8 26 8 40 Q22 38 22 20 Z" fill="#7DBE6F"/>${[[33, 62, 15], [58, 77, 16], [82, 78, 13]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#4A5FA5"/><path d="M${x - 5} ${y - r + 6} l3 3 l2 -4 l2 4 l3 -3 l-1 6 h-8 Z" fill="#2F3F78" stroke-width="1.2"/>`).join('')}</g></svg>` };
+
+module.exports = batch('no-f', 'f', {
   /* ------------------------------------------------ Naturen runt oss */
   'K-745': { items: [
     P('Vilken bild visar ett löv?', ['art:eichenblatt=(eklöv)', 'art:kastanie=(kastanj)', 'camping/pinecone=(tallkotte)']),
@@ -51,6 +53,7 @@ module.exports = batch('no-f', true, {
     Y('Päron växer på träd.', true, 'fruits/pear'),
     Y('Löken växer nere i jorden.', true, 'vegetables/onion'),
     Y('Bananen är en grönsak.', false, 'fruits/banana'),
+    Y('Päronet är en grönsak.', false, 'fruits/pear'),
   ] },
   'K-204': { items: [
     P('Vilket djur bor hemma hos en familj?', ['pets/hamster=(hamster)', 'forest creatures/fox=(räv)', 'zoo animals/elephant=(elefant)']),
@@ -78,7 +81,7 @@ module.exports = batch('no-f', true, {
     P('Vilken bild visar något som inte lever?', ['toys/teddy_bear=(nalle)', 'pets/cat=(katt)', 'forest creatures/frog=(groda)']),
     P('Vem behöver mat och vatten?', ['pets/dog=(hund)', 'toys/robot=(robot)', 'classroom/chair=(stol)']),
     P('Vad växer och blir större?', ['art:ek=(träd)', 'toys/blocks=(klossar)', 'classroom/book=(bok)']),
-    Y('En blomma lever, fast den inte kan gå.', true, 'flowers/tulip'),
+    Y('En sten behöver vatten för att växa.', false, 'camping/rock'),
     Y('En sten kan få ungar.', false, 'camping/rock'),
     Y('Leksaksbilen lever, för den kan rulla.', false, 'toys/car'),
     Y('Daggmasken lever.', true, 'forest creatures/earthworm'),
@@ -86,6 +89,7 @@ module.exports = batch('no-f', true, {
     P('Vilken bild visar något som lever?', ['forest creatures/snail=(snigel)', 'camping/rock=(sten)', 'classroom/book=(bok)']),
     P('Vad behöver vatten för att leva?', ['flowers/rose=(ros)', 'classroom/chair=(stol)', 'around the house/clock=(klocka)']),
     Y('En katt kan få ungar.', true, 'pets/cat'),
+    Y('Fågeln lever.', true, 'birds 2/sparrow'),
     Y('Nallen kan bli hungrig på riktigt.', false, 'toys/teddy_bear'),
     Y('Ett träd lever.', true, 'art:ek'),
   ] },
@@ -170,7 +174,7 @@ module.exports = batch('no-f', true, {
     Y('Om bygget rasar kan man prova igen på ett annat sätt.', true),
   ], write: [{ id: 'torn', prompt: 'Bygg ett torn av klossar som står fast när du blåser lätt på det. Berätta varför det står.' }, { id: 'bro', prompt: 'Bygg en bro mellan två torn som en leksaksbil kan köra över. Berätta varför den håller.' }] },
   'K-746': { lv: 2, items: [
-    Y('Du får plocka blåbär i skogen.', true, 'fruits/blueberry'),
+    Y('Du får plocka blåbär i skogen.', true, BLABAR),
     Y('Du får ta ägg ur ett fågelbo.', false, 'camping/nest'),
     Y('Du får elda fast det är eldningsförbud.', false, 'camping/campfire'),
     Y('Du får lämna ditt skräp vid vattnet.', false, 'art:muell-am-bach'),

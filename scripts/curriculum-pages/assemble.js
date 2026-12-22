@@ -185,6 +185,13 @@ function assemble(loc, opts = {}) {
     }
     // a row may name a part itself (the whole Kompetenzbereich): it counts for the part, not for an objective
     for (const n of R.fw.nodes) if (n.f === d.framework && HEADINGS.has(n.kind) && parts.has(n.id) && (R.rowsOf.get(n.id) || []).length) parts.get(n.id).own = true;
+    // (2026-12-22, the French pages) what the reviewer placed by lesson, where the crosswalk speaks only of teaching points:
+    // `place`: [unit id, lesson, objective, rel, why] (teaches = the lesson stands under the part and the objective counts;
+    // with = it stands there and nothing counts; prepares = it leads up to the part); `omit`: [unit id, lesson, part key, why]
+    const lessonAt = (unit, n) => { const u = unitsFile.units.find((x) => x.id === unit && x.status === 'live'), l = u && u.lessons.find((x) => x.n === n); if (!l) { bad(where + ': place/omit names ' + unit + ' lesson ' + n + ', which is not live'); return null; } return { unit: u.slug, unitTitle: u.title, unitGrade: String(u.grade), n: l.n, title: l.title }; };
+    const placed = (d.place || []).map(([unit, n, obj, rel, why]) => { if (!why || !['teaches', 'with', 'prepares'].includes(rel) || !nodes.some((x) => x.id === obj)) bad(where + ': a place without a reason, a known rel or an objective of this page: ' + unit + ' ' + n + ' ' + obj); return { l: lessonAt(unit, n), obj, rel }; }).filter((x) => x.l);
+    const omitted = new Set((d.omit || []).map(([unit, n, key, why]) => { const l = lessonAt(unit, n); if (!why) bad(where + ': an omit without a reason'); return l && key + '|' + l.unit + '#' + l.n; }));
+    const usedOmits = new Set();
     const groups = [], byKey = new Map();
     let objectives = 0, taught = 0, nTaught = 0, nNear = 0, nOpen = 0;
     const lessonKeys = new Set();
@@ -203,7 +210,7 @@ function assemble(loc, opts = {}) {
         for (const r of R.rowsOf.get(n.id) || []) {
           const p = points.get(r.point);
           if (!p) { bad(where + ': ' + n.id + ' names the point ' + r.point + ', which the graph does not have'); continue; }
-          const ls = (lessonsOf.get(r.point) || []).filter((l) => !l.own || d.registry !== loc || l.own.includes(n.id));
+          const ls = (lessonsOf.get(r.point) || []).filter((l) => !l.own || d.registry !== loc || l.own.includes(n.id)).filter((l) => { const k = partKey(part.node.id) + '|' + l.unit + '#' + l.n; if (omitted.has(k)) usedOmits.add(k); return !omitted.has(k); });
           const into = r.rel === 'teaches' ? found.teaches : found.near;
           for (const l of ls) into.set(l.unit + '#' + l.n, { unit: l.unit, unitTitle: l.unitTitle, unitGrade: l.unitGrade, n: l.n, title: l.title });
           if (r.rel !== 'teaches' && ls.length && !nearRel) nearRel = r.rel;
@@ -213,6 +220,7 @@ function assemble(loc, opts = {}) {
           // it (the page shows a part's worksheets only when the part has no lesson, and then without a count)
           if (r.rel === 'teaches' && ls.length) leafTaught = true;
         }
+        for (const x of placed) if (x.obj === n.id) { (x.rel === 'prepares' ? found.near : found.teaches).set(x.l.unit + '#' + x.l.n, x.l); if (x.rel === 'teaches') leafTaught = true; if (x.rel === 'prepares' && !nearRel) nearRel = 'prepares'; }
         // a cited Lernziel teaches its own dash lines (Sachsen: the leaves under it), so a line counts when it or a
         // line above it inside this part is cited
         const citedHere = [];
@@ -250,6 +258,7 @@ function assemble(loc, opts = {}) {
       g.items.push(item);
       if (state === 'taught') { nTaught++; taught += partTaught; } else nNear++;
     }
+    for (const k of omitted) if (k && !usedOmits.has(k)) bad(where + ': the omit ' + k + ' takes nothing out');
     const kept = groups.filter((g) => g.items.length || g.open.length).map((g) => { const o = { title: g.title, items: g.items }; if (g.open.length) o.openParts = g.open; return o; });
     if (thinParts(d.partBy, { taught, objectives, lessons: lessonKeys.size })) bad(where + ': ' + taught + ' taught objectives with ' + lessonKeys.size + ' lessons (a page needs ' + (d.partBy === 'label' ? MIN_NUMBERED + ' and ' + MIN_LESSONS + ' lessons' : MIN_TAUGHT) + ')');
     for (const k of ['gradeLabel']) if (!d[k]) bad(where + ': no ' + k);

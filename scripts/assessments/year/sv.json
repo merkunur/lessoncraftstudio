@@ -18,48 +18,11 @@
     {
      "unit": "sv-f-ma-lage-storlek-monster",
      "lesson": "K:position-words",
-     "n": 1,
+     "n": 2,
      "title": "Lägesord: på, under, bredvid, vänster och höger",
      "type": "K-064",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "K:scene-search",
-       "n": 2,
-       "title": "Hitta alla som är likadana",
-       "type": "K-059"
-      },
-      {
-       "lesson": "K:compare-size-extremes",
-       "n": 3,
-       "title": "Störst och högst",
-       "type": "K-032"
-      },
-      {
-       "lesson": "K:order-by-size",
-       "n": 4,
-       "title": "Ordna efter storlek",
-       "type": "K-033"
-      },
-      {
-       "lesson": "1:measure-length-units#mata-langd-med-klossar",
-       "n": 5,
-       "title": "Mäta längd med klossar och steg",
-       "type": "G1-139"
-      },
-      {
-       "lesson": "K:heavy-light",
-       "n": 6,
-       "title": "Vad är tyngst?",
-       "type": "K-038"
-      },
-      {
-       "lesson": "K:patterns",
-       "n": 8,
-       "title": "Mönster: vad kommer sedan?",
-       "type": "K-046"
-      }
-     ]
+     "rank": null,
+     "placed": "The words of position are the core of the unit; colouring the days of the month is a class routine."
     },
     {
      "unit": "sv-f-ma-antal-0-10",
@@ -180,6 +143,68 @@
      ]
     },
     {
+     "unit": "sv-f-ma-talen-11-20",
+     "lesson": "K:count-how-many#rakna-11-till-20",
+     "n": 1,
+     "title": "Räkna upp till 20",
+     "type": "K-640",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:numeral-formation#skriva-11-till-20",
+       "n": 2,
+       "title": "Skriva talen 11 till 20",
+       "type": "K-253"
+      },
+      {
+       "lesson": "K:teen-numbers#tio-och-nagra-till",
+       "n": 3,
+       "title": "Tio och några till",
+       "type": "K-627"
+      },
+      {
+       "lesson": "K:teen-numbers#tva-tiorutor",
+       "n": 4,
+       "title": "Talet i två tiorutor",
+       "type": "K-448"
+      },
+      {
+       "lesson": "K:count-on",
+       "n": 5,
+       "title": "Räkna vidare från lådan",
+       "type": "K-444"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-ma-dela-upp-tal",
+     "lesson": "K:take-away",
+     "n": 4,
+     "title": "Ta bort i tiorutan",
+     "type": "K-451",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:number-bonds-k#hur-manga-gommer-sig",
+       "n": 1,
+       "title": "Hur många gömmer sig?",
+       "type": "K-635"
+      },
+      {
+       "lesson": "K:number-bonds-k#dela-upp-6-7-och-8",
+       "n": 2,
+       "title": "Dela upp 6, 7 och 8",
+       "type": "K-416"
+      },
+      {
+       "lesson": "K:number-bonds-k#tiokompisar",
+       "n": 3,
+       "title": "Tiokompisar",
+       "type": "K-277"
+      }
+     ]
+    },
+    {
      "unit": "sv-f-ma-lagga-till-ta-bort",
      "lesson": "2:share-and-group#en-till-dig-en-till-mig",
      "n": 3,
@@ -207,6 +232,23 @@
       }
      ]
     }
+   ],
+   "ruledOut": [
+    {
+     "unit": "sv-f-ma-fler-farre-lika",
+     "lesson": "K:compare-groups#para-ihop-och-jamfor",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): more, fewer and as many are asked by the middle check."
+    },
+    {
+     "unit": "sv-f-ma-monster-former",
+     "lesson": "K:scene-search#former-omkring-oss",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): the shapes are asked by the part of the unit Former."
+    },
+    {
+     "unit": "sv-f-ma-vardagsmatematik",
+     "lesson": "K:whole-and-half",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): whole and half prepares årskurs 1 and is taught in the last weeks."
+    }
    ]
   },
   {
@@ -220,32 +262,38 @@
     {
      "unit": "sv-f-ma-lage-storlek-monster",
      "lesson": "K:position-words",
-     "n": 1,
+     "n": 2,
      "title": "Lägesord: på, under, bredvid, vänster och höger",
      "type": "K-064",
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:order-by-size",
+       "lesson": "K:compare-size-extremes",
        "n": 4,
+       "title": "Störst och högst",
+       "type": "K-032"
+      },
+      {
+       "lesson": "K:order-by-size",
+       "n": 5,
        "title": "Ordna efter storlek",
        "type": "K-033"
       },
       {
        "lesson": "1:measure-length-units#mata-langd-med-klossar",
-       "n": 5,
+       "n": 6,
        "title": "Mäta längd med klossar och steg",
        "type": "G1-139"
       },
       {
        "lesson": "K:heavy-light",
-       "n": 6,
+       "n": 7,
        "title": "Vad är tyngst?",
        "type": "K-038"
       },
       {
        "lesson": "K:patterns",
-       "n": 8,
+       "n": 9,
        "title": "Mönster: vad kommer sedan?",
        "type": "K-046"
       }
@@ -254,67 +302,38 @@
     {
      "unit": "sv-f-ma-lage-storlek-monster",
      "lesson": "K:scene-search",
-     "n": 2,
+     "n": 3,
      "title": "Hitta alla som är likadana",
      "type": "K-059",
      "rank": 2,
      "alts": [
       {
-       "lesson": "K:order-by-size",
+       "lesson": "K:compare-size-extremes",
        "n": 4,
+       "title": "Störst och högst",
+       "type": "K-032"
+      },
+      {
+       "lesson": "K:order-by-size",
+       "n": 5,
        "title": "Ordna efter storlek",
        "type": "K-033"
       },
       {
        "lesson": "1:measure-length-units#mata-langd-med-klossar",
-       "n": 5,
+       "n": 6,
        "title": "Mäta längd med klossar och steg",
        "type": "G1-139"
       },
       {
        "lesson": "K:heavy-light",
-       "n": 6,
+       "n": 7,
        "title": "Vad är tyngst?",
        "type": "K-038"
       },
       {
        "lesson": "K:patterns",
-       "n": 8,
-       "title": "Mönster: vad kommer sedan?",
-       "type": "K-046"
-      }
-     ]
-    },
-    {
-     "unit": "sv-f-ma-lage-storlek-monster",
-     "lesson": "K:compare-size-extremes",
-     "n": 3,
-     "title": "Störst och högst",
-     "type": "K-032",
-     "rank": 2,
-     "topUp": "after a ruling",
-     "alts": [
-      {
-       "lesson": "K:order-by-size",
-       "n": 4,
-       "title": "Ordna efter storlek",
-       "type": "K-033"
-      },
-      {
-       "lesson": "1:measure-length-units#mata-langd-med-klossar",
-       "n": 5,
-       "title": "Mäta längd med klossar och steg",
-       "type": "G1-139"
-      },
-      {
-       "lesson": "K:heavy-light",
-       "n": 6,
-       "title": "Vad är tyngst?",
-       "type": "K-038"
-      },
-      {
-       "lesson": "K:patterns",
-       "n": 8,
+       "n": 9,
        "title": "Mönster: vad kommer sedan?",
        "type": "K-046"
       }
@@ -328,6 +347,12 @@
      "type": "K-006",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "K:numeral-formation",
+       "n": 6,
+       "title": "Skriva siffrorna 0 till 9",
+       "type": "K-237"
+      },
       {
        "lesson": "K:count-out-n",
        "n": 3,
@@ -351,6 +376,12 @@
      "rank": 2,
      "alts": [
       {
+       "lesson": "K:numeral-formation",
+       "n": 6,
+       "title": "Skriva siffrorna 0 till 9",
+       "type": "K-237"
+      },
+      {
        "lesson": "K:count-out-n",
        "n": 3,
        "title": "Lika många som talet visar",
@@ -365,43 +396,66 @@
      ]
     },
     {
-     "unit": "sv-f-ma-antal-0-10",
-     "lesson": "K:numeral-formation",
-     "n": 6,
-     "title": "Skriva siffrorna 0 till 9",
-     "type": "K-237",
-     "rank": 2,
-     "topUp": "after a ruling",
+     "unit": "sv-f-ma-fler-farre-lika",
+     "lesson": "K:compare-groups#para-ihop-och-jamfor",
+     "n": 1,
+     "title": "Para ihop: fler, färre eller lika många?",
+     "type": "K-641",
+     "rank": 1,
      "alts": [
       {
-       "lesson": "K:count-out-n",
-       "n": 3,
-       "title": "Lika många som talet visar",
-       "type": "K-011"
+       "lesson": "K:compare-groups#vilket-tal-ar-storst",
+       "n": 4,
+       "title": "Vilket tal är störst?",
+       "type": "K-606"
       },
       {
-       "lesson": "K:compare-groups",
-       "n": 5,
-       "title": "Fler, färre och lika många",
-       "type": "K-008"
+       "lesson": "K:conservation",
+       "n": 2,
+       "title": "Lika många, fast det ser annorlunda ut",
+       "type": "K-445"
       }
      ]
+    },
+    {
+     "unit": "sv-f-ma-fler-farre-lika",
+     "lesson": "K:one-more-one-less",
+     "n": 3,
+     "title": "En till och en färre",
+     "type": "K-443",
+     "rank": null,
+     "ruled": "One more and one less is the step from counting to adding and is taught before the middle of the year."
     }
    ],
    "taughtBy": {
-    "half": 43,
-    "of": 86,
+    "half": 72.5,
+    "of": 145,
     "units": [
      {
       "unit": "sv-f-ma-lage-storlek-monster",
-      "lastDay": 19
+      "lastDay": 21
      },
      {
       "unit": "sv-f-ma-antal-0-10",
-      "lastDay": 36
+      "lastDay": 38
+     },
+     {
+      "unit": "sv-f-ma-fler-farre-lika",
+      "lastDay": 49
+     },
+     {
+      "unit": "sv-f-ma-former",
+      "lastDay": 62
      }
     ]
-   }
+   },
+   "ruledOut": [
+    {
+     "unit": "sv-f-ma-former",
+     "lesson": "K:count-sides",
+     "reason": "The shapes are asked by the check of the end; the unit has too few different cards for two checks of the year beside its own check."
+    }
+   ]
   },
   {
    "id": "year-k-math-beginning",
@@ -414,7 +468,7 @@
     {
      "unit": "sv-f-ma-lage-storlek-monster",
      "lesson": "K:position-words",
-     "n": 1,
+     "n": 2,
      "title": "Lägesord: på, under, bredvid, vänster och höger",
      "type": "K-064",
      "rank": null,
@@ -468,6 +522,12 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "K:bilingual-cards",
+       "n": 6,
+       "title": "Ord på två språk: svenska och engelska",
+       "type": "K-350"
+      },
+      {
        "lesson": "K:talk-rules",
        "n": 1,
        "title": "Våra samtalsregler",
@@ -500,28 +560,46 @@
        "n": 5,
        "title": "Räkna ljuden i ordet",
        "type": "K-329"
+      },
+      {
+       "lesson": "K:onset-rime-blend",
+       "n": 6,
+       "title": "Ljuda ihop ett ord",
+       "type": "K-729"
       }
      ]
     },
     {
-     "unit": "sv-f-sv-ord-berattande",
-     "lesson": "K:category-sort",
+     "unit": "sv-f-sv-langa-ord",
+     "lesson": "K:long-and-short-words",
      "n": 1,
-     "title": "Sortera efter sort",
-     "type": "K-042",
+     "title": "Långa ord och korta ord",
+     "type": "K-904",
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:opposites",
-       "n": 3,
-       "title": "Motsatser",
-       "type": "K-351"
+       "lesson": "K:two-words-make-one",
+       "n": 2,
+       "title": "Två ord blir ett nytt ord",
+       "type": "K-915"
       },
       {
-       "lesson": "K:story-sequencing",
-       "n": 4,
-       "title": "Bildserie: först, sedan, till sist",
-       "type": "K-379"
+       "lesson": "K:syllable-blend-take-away-swap",
+       "n": 3,
+       "title": "Ordlekar: vad blir kvar?",
+       "type": "K-912"
+      },
+      {
+       "lesson": "K:sound-position#forst-i-mitten-eller-sist",
+       "n": 5,
+       "title": "Först, i mitten eller sist?",
+       "type": "K-326"
+      },
+      {
+       "lesson": "K:push-the-sounds",
+       "n": 6,
+       "title": "En kloss för varje ljud",
+       "type": "K-916"
       }
      ]
     },
@@ -560,24 +638,41 @@
      ]
     },
     {
+     "unit": "sv-f-sv-skrift-symboler",
+     "lesson": "K:print-around-us",
+     "n": 1,
+     "title": "Skyltar och symboler omkring oss",
+     "type": "K-905",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:secret-code#hemligt-meddelande",
+       "n": 2,
+       "title": "Hemligt meddelande: bilder blir bokstäver",
+       "type": "G1-539"
+      },
+      {
+       "lesson": "K:write-for-a-reason",
+       "n": 3,
+       "title": "Jag skriver på mitt sätt: ett kort och en lista",
+       "type": "K-879"
+      }
+     ]
+    },
+    {
      "unit": "sv-f-sv-hoglasning-boksamtal",
      "lesson": "K:story-who-where",
      "n": 2,
      "title": "Vem, var och vad hände?",
      "type": "K-742",
-     "rank": 1,
+     "rank": null,
+     "placed": "Listening to a story and telling who, where and what happened is the core skill of the unit.",
      "alts": [
       {
-       "lesson": "K:story-sequencing#sagor-med-tre",
-       "n": 3,
-       "title": "Sagor med tre: bockar och björnar",
-       "type": "K-743"
-      },
-      {
-       "lesson": "K:fact-book-or-story-book",
-       "n": 4,
-       "title": "Faktabok eller sagobok?",
-       "type": "K-744"
+       "lesson": "K:book-parts",
+       "n": 1,
+       "title": "Bokens framsida: titel, författare och illustratör",
+       "type": "K-741"
       }
      ]
     },
@@ -608,6 +703,76 @@
        "type": "K-734"
       }
      ]
+    },
+    {
+     "unit": "sv-f-sv-fakta-medier",
+     "lesson": "K:fact-text-key-details",
+     "n": 1,
+     "title": "Vad får vi veta av faktaboken?",
+     "type": "K-945",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:numbered-steps-how-to",
+       "n": 2,
+       "title": "Steg för steg: en instruktion med bilder",
+       "type": "K-947"
+      },
+      {
+       "lesson": "K:books-screens-sounds",
+       "n": 3,
+       "title": "Bok, film eller ljudbok?",
+       "type": "K-948"
+      },
+      {
+       "lesson": "K:posters-persuade",
+       "n": 4,
+       "title": "Vad vill affischen att vi ska göra?",
+       "type": "K-949"
+      }
+     ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "sv-f-sv-lyssnalekar",
+     "lesson": "K:listening-to-noises",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): listening to noises is where the year begins; the middle check asks it."
+    },
+    {
+     "unit": "sv-f-sv-pennan-pa-vag",
+     "lesson": "K:pre-writing-strokes#var-borjar-jag",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): how the child draws a line is seen at work, not in a check of the year."
+    },
+    {
+     "unit": "sv-f-sv-ord-berattande",
+     "lesson": "K:category-sort",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): the middle check asks it."
+    },
+    {
+     "unit": "sv-f-sv-sagor-dockteater",
+     "lesson": "K:predict-and-find-clues",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): the middle check asks it."
+    },
+    {
+     "unit": "sv-f-sv-samtal-om-viktigt",
+     "lesson": "K:fair-for-everyone",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): how a child talks about what is important is heard in the conversations of the class."
+    },
+    {
+     "unit": "sv-f-sv-bokstavslekar",
+     "lesson": "K:beginning-sounds#veckans-bokstav",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): the letters are asked by the parts of Bokstäver och första skrivandet and De första bokstavsljuden."
+    },
+    {
+     "unit": "sv-f-sv-skapa-leka",
+     "lesson": "K:art-materials-and-tools",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): making and playing is seen at work."
+    },
+    {
+     "unit": "sv-f-sv-var-bok",
+     "lesson": "K:choose-a-book-and-read",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): the unit of the last two weeks looks back on the year; the check of the end is given beside it."
     }
    ]
   },
@@ -621,19 +786,47 @@
    "parts": [
     {
      "unit": "sv-f-sv-samtala-beratta",
-     "lesson": "K:talk-rules",
-     "n": 1,
-     "title": "Våra samtalsregler",
-     "type": "K-735",
-     "rank": 2
-    },
-    {
-     "unit": "sv-f-sv-samtala-beratta",
      "lesson": "K:spoken-written-words",
      "n": 4,
      "title": "Ord i meningen",
      "type": "K-738",
-     "rank": 1
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:bilingual-cards",
+       "n": 6,
+       "title": "Ord på två språk: svenska och engelska",
+       "type": "K-350"
+      },
+      {
+       "lesson": "K:talk-rules",
+       "n": 1,
+       "title": "Våra samtalsregler",
+       "type": "K-735"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-sv-lyssnalekar",
+     "lesson": "K:listening-to-noises",
+     "n": 1,
+     "title": "Vad är det som låter?",
+     "type": "K-903",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:follow-steps-in-order",
+       "n": 2,
+       "title": "Lyssna och gör: tre saker i rad",
+       "type": "K-934"
+      },
+      {
+       "lesson": "K:rhyme-and-beat-in-poems",
+       "n": 3,
+       "title": "Ramsor: klappa takten och hitta rimmet",
+       "type": "K-910"
+      }
+     ]
     },
     {
      "unit": "sv-f-sv-spraklekar",
@@ -641,49 +834,166 @@
      "n": 2,
      "title": "Klappa stavelser",
      "type": "K-233",
-     "rank": 1
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:beginning-sounds",
+       "n": 3,
+       "title": "Första ljudet i ordet",
+       "type": "K-221"
+      },
+      {
+       "lesson": "K:sound-position",
+       "n": 4,
+       "title": "Sista ljudet och ljudet i mitten",
+       "type": "K-226"
+      },
+      {
+       "lesson": "K:segment-phonemes",
+       "n": 5,
+       "title": "Räkna ljuden i ordet",
+       "type": "K-329"
+      },
+      {
+       "lesson": "K:onset-rime-blend",
+       "n": 6,
+       "title": "Ljuda ihop ett ord",
+       "type": "K-729"
+      }
+     ]
     },
     {
-     "unit": "sv-f-sv-spraklekar",
-     "lesson": "K:beginning-sounds",
-     "n": 3,
-     "title": "Första ljudet i ordet",
-     "type": "K-221",
-     "rank": 2
+     "unit": "sv-f-sv-ord-berattande",
+     "lesson": "K:category-sort",
+     "n": 1,
+     "title": "Sortera efter sort",
+     "type": "K-042",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:opposites",
+       "n": 3,
+       "title": "Motsatser",
+       "type": "K-351"
+      },
+      {
+       "lesson": "K:story-sequencing",
+       "n": 4,
+       "title": "Bildserie: först, sedan, till sist",
+       "type": "K-379"
+      }
+     ]
     },
     {
-     "unit": "sv-f-sv-spraklekar",
-     "lesson": "K:sound-position",
-     "n": 4,
-     "title": "Sista ljudet och ljudet i mitten",
-     "type": "K-226",
-     "rank": 2,
-     "topUp": "after a ruling"
+     "unit": "sv-f-sv-sagor-dockteater",
+     "lesson": "K:predict-and-find-clues",
+     "n": 1,
+     "title": "Vad händer sedan? Gissa och leta ledtrådar",
+     "type": "K-940",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:retell-beginning-middle-end",
+       "n": 2,
+       "title": "Återberätta sagan: början, mitten och slutet",
+       "type": "K-941"
+      },
+      {
+       "lesson": "K:compare-two-stories",
+       "n": 3,
+       "title": "Två sagor: vad är lika och vad är olika?",
+       "type": "K-943"
+      },
+      {
+       "lesson": "K:describe-and-say-more",
+       "n": 4,
+       "title": "Gåtor: vem är jag?",
+       "type": "K-928"
+      },
+      {
+       "lesson": "K:characters-in-a-play",
+       "n": 5,
+       "title": "Dockteater: vem säger vad?",
+       "type": "K-944"
+      }
+     ]
     },
     {
-     "unit": "sv-f-sv-spraklekar",
-     "lesson": "K:segment-phonemes",
-     "n": 5,
-     "title": "Räkna ljuden i ordet",
-     "type": "K-329",
-     "rank": null,
-     "ruled": "The first half of the förskoleklass plan holds two units (Samtala, lyssna och berätta; Språklekar), whose best and second-best parts give five: the sixth part is Räkna ljuden i ordet, taught in Språklekar in the first half."
+     "unit": "sv-f-sv-langa-ord",
+     "lesson": "K:long-and-short-words",
+     "n": 1,
+     "title": "Långa ord och korta ord",
+     "type": "K-904",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:two-words-make-one",
+       "n": 2,
+       "title": "Två ord blir ett nytt ord",
+       "type": "K-915"
+      },
+      {
+       "lesson": "K:syllable-blend-take-away-swap",
+       "n": 3,
+       "title": "Ordlekar: vad blir kvar?",
+       "type": "K-912"
+      },
+      {
+       "lesson": "K:sound-position#forst-i-mitten-eller-sist",
+       "n": 5,
+       "title": "Först, i mitten eller sist?",
+       "type": "K-326"
+      },
+      {
+       "lesson": "K:push-the-sounds",
+       "n": 6,
+       "title": "En kloss för varje ljud",
+       "type": "K-916"
+      }
+     ]
     }
    ],
    "taughtBy": {
-    "half": 44,
-    "of": 88,
+    "half": 109,
+    "of": 218,
     "units": [
      {
       "unit": "sv-f-sv-samtala-beratta",
       "lastDay": 15
      },
      {
+      "unit": "sv-f-sv-lyssnalekar",
+      "lastDay": 26
+     },
+     {
+      "unit": "sv-f-sv-pennan-pa-vag",
+      "lastDay": 41
+     },
+     {
       "unit": "sv-f-sv-spraklekar",
-      "lastDay": 30
+      "lastDay": 56
+     },
+     {
+      "unit": "sv-f-sv-ord-berattande",
+      "lastDay": 71
+     },
+     {
+      "unit": "sv-f-sv-sagor-dockteater",
+      "lastDay": 84
+     },
+     {
+      "unit": "sv-f-sv-langa-ord",
+      "lastDay": 99
      }
     ]
-   }
+   },
+   "ruledOut": [
+    {
+     "unit": "sv-f-sv-pennan-pa-vag",
+     "lesson": "K:pre-writing-strokes#var-borjar-jag",
+     "reason": "How the child draws a line is seen at work, not in a check of the year."
+    }
+   ]
   },
   {
    "id": "year-k-literacy-beginning",
@@ -700,6 +1010,16 @@
      "title": "Ord i meningen",
      "type": "K-738",
      "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-f-sv-lyssnalekar",
+     "lesson": "K:rhyme-and-beat-in-poems",
+     "n": 3,
+     "title": "Ramsor: klappa takten och hitta rimmet",
+     "type": "K-910",
+     "rank": null,
+     "ruled": "Rhymes are what most children bring from förskolan: the check of the beginning asks them beside words, syllables and first sounds.",
      "level": 1
     },
     {
@@ -722,7 +1042,957 @@
     }
    ],
    "from": "entry",
-   "firstWeeks": 6
+   "firstWeeks": 11
+  },
+  {
+   "id": "year-k-science-end",
+   "grade": "K",
+   "subject": "science",
+   "time": "end",
+   "slug": "kunskapskoll-no-forskoleklass",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "sv-f-no-naturen-runt-oss",
+     "lesson": "K:autumn-finds-sort",
+     "n": 3,
+     "title": "Höstpromenad: vi samlar och sorterar",
+     "type": "K-745",
+     "rank": null,
+     "placed": "Knowing what grows and lives outside is the core of the unit; what to do when lost is asked by the middle check.",
+     "alts": [
+      {
+       "lesson": "K:living-nonliving",
+       "n": 10,
+       "title": "Levande eller inte levande?",
+       "type": "K-201"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-no-mat-och-halsa",
+     "lesson": "K:harvest-festival",
+     "n": 1,
+     "title": "Vi skördar: var växte maten?",
+     "type": "K-964",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:shared-meal",
+       "n": 2,
+       "title": "Vi dukar: tallrik, glas, kniv och gaffel",
+       "type": "K-969"
+      },
+      {
+       "lesson": "K:food-allergies-keep-friends-safe",
+       "n": 3,
+       "title": "Matallergi: vi är rädda om varandra",
+       "type": "K-802"
+      },
+      {
+       "lesson": "K:hygiene-habits",
+       "n": 4,
+       "title": "Så tvättar vi händerna",
+       "type": "K-382"
+      },
+      {
+       "lesson": "K:germs-spread-vaccines-help",
+       "n": 5,
+       "title": "Förkylning: hur smittar den?",
+       "type": "K-901"
+      },
+      {
+       "lesson": "K:tooth-brushing",
+       "n": 6,
+       "title": "Borsta tänderna morgon och kväll",
+       "type": "K-968"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-no-kroppen-och-vintern",
+     "lesson": "K:day-night",
+     "n": 1,
+     "title": "Dag och natt",
+     "type": "K-208",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:human-body",
+       "n": 2,
+       "title": "Min kropp och mina sinnen",
+       "type": "K-363"
+      },
+      {
+       "lesson": "K:five-senses",
+       "n": 3,
+       "title": "Mina fem sinnen",
+       "type": "K-355"
+      },
+      {
+       "lesson": "K:healthy-food",
+       "n": 4,
+       "title": "Mat, sömn och rörelse",
+       "type": "K-969"
+      },
+      {
+       "lesson": "K:weather-ready",
+       "n": 6,
+       "title": "Klä dig efter vädret",
+       "type": "K-690"
+      },
+      {
+       "lesson": "K:snow-ice-melt",
+       "n": 7,
+       "title": "Snö och is smälter",
+       "type": "K-747"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-no-rymden-och-ljuset",
+     "lesson": "K:light-helps-us-see",
+     "n": 1,
+     "title": "Ljus, skymning och mörker: när ser vi bäst?",
+     "type": "K-898",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:flashlight-shadows",
+       "n": 2,
+       "title": "Skuggteater med ficklampa",
+       "type": "K-967"
+      },
+      {
+       "lesson": "K:sky-objects",
+       "n": 3,
+       "title": "Rymden: solen, jorden, månen och stjärnorna",
+       "type": "K-097"
+      },
+      {
+       "lesson": "K:moon-watch",
+       "n": 4,
+       "title": "Dagbok om månen: hur ser den ut i kväll?",
+       "type": "K-098"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-no-sma-forskare",
+     "lesson": "K:scientist-tools",
+     "n": 1,
+     "title": "Forskarens verktyg: lupp, våg, linjal och mått",
+     "type": "K-896",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:push-pull",
+       "n": 2,
+       "title": "Putta eller dra?",
+       "type": "K-694"
+      },
+      {
+       "lesson": "K:slippery-or-rough",
+       "n": 3,
+       "title": "Halt eller strävt? Vi undersöker friktion",
+       "type": "K-099"
+      },
+      {
+       "lesson": "K:magnets-push-and-pull",
+       "n": 4,
+       "title": "Vad fastnar på magneten?",
+       "type": "K-897"
+      },
+      {
+       "lesson": "K:sink-float",
+       "n": 5,
+       "title": "Flyter det eller sjunker det?",
+       "type": "K-384"
+      },
+      {
+       "lesson": "K:boat-compare",
+       "n": 6,
+       "title": "Vilken båt bär mest?",
+       "type": "K-974"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-no-teknik-och-var",
+     "lesson": "K:what-things-are-for",
+     "n": 1,
+     "title": "Hur fungerar det? Saker vi använder",
+     "type": "K-748",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:electricity-detectives",
+       "n": 2,
+       "title": "Eldetektiverna: vad behöver el?",
+       "type": "K-975"
+      },
+      {
+       "lesson": "K:right-of-public-access",
+       "n": 5,
+       "title": "Vi är rädda om naturen",
+       "type": "K-746"
+      },
+      {
+       "lesson": "K:plant-needs",
+       "n": 6,
+       "title": "Frön gror på våren",
+       "type": "K-376"
+      },
+      {
+       "lesson": "K:garden-minibeasts",
+       "n": 8,
+       "title": "Småkryp på skolgården",
+       "type": "K-973"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-no-leka-och-rora-sig-ute",
+     "lesson": "K:caring-for-animals",
+     "n": 3,
+     "title": "Vi är försiktiga med djuren",
+     "type": "K-971",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:recycling",
+       "n": 4,
+       "title": "Vi sorterar skräpet",
+       "type": "K-357"
+      },
+      {
+       "lesson": "K:good-for-tomorrow",
+       "n": 5,
+       "title": "Bra för naturen: vad kan vi göra här?",
+       "type": "K-778"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-k-science-middle",
+   "grade": "K",
+   "subject": "science",
+   "time": "middle",
+   "slug": "kunskapskoll-no-forskoleklass",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "sv-f-no-naturen-runt-oss",
+     "lesson": "K:lost-in-the-forest",
+     "n": 2,
+     "title": "Om jag går vilse: stanna vid ett träd",
+     "type": "K-102",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:animal-groups-homes",
+       "n": 6,
+       "title": "Husdjur, bondgårdens djur och vilda djur",
+       "type": "K-204"
+      },
+      {
+       "lesson": "K:animals-prepare-for-winter",
+       "n": 9,
+       "title": "Djuren gör sig redo för vintern",
+       "type": "K-963"
+      },
+      {
+       "lesson": "K:living-nonliving",
+       "n": 10,
+       "title": "Levande eller inte levande?",
+       "type": "K-201"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-no-naturen-runt-oss",
+     "lesson": "K:autumn-finds-sort",
+     "n": 3,
+     "title": "Höstpromenad: vi samlar och sorterar",
+     "type": "K-745",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:animal-groups-homes",
+       "n": 6,
+       "title": "Husdjur, bondgårdens djur och vilda djur",
+       "type": "K-204"
+      },
+      {
+       "lesson": "K:animals-prepare-for-winter",
+       "n": 9,
+       "title": "Djuren gör sig redo för vintern",
+       "type": "K-963"
+      },
+      {
+       "lesson": "K:living-nonliving",
+       "n": 10,
+       "title": "Levande eller inte levande?",
+       "type": "K-201"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-no-naturen-runt-oss",
+     "lesson": "K:fruit-vegetable",
+     "n": 5,
+     "title": "Frukt och grönsaker från hösten",
+     "type": "K-202",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "K:animal-groups-homes",
+       "n": 6,
+       "title": "Husdjur, bondgårdens djur och vilda djur",
+       "type": "K-204"
+      },
+      {
+       "lesson": "K:animals-prepare-for-winter",
+       "n": 9,
+       "title": "Djuren gör sig redo för vintern",
+       "type": "K-963"
+      },
+      {
+       "lesson": "K:living-nonliving",
+       "n": 10,
+       "title": "Levande eller inte levande?",
+       "type": "K-201"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-no-mat-och-halsa",
+     "lesson": "K:harvest-festival",
+     "n": 1,
+     "title": "Vi skördar: var växte maten?",
+     "type": "K-964",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:hygiene-habits",
+       "n": 4,
+       "title": "Så tvättar vi händerna",
+       "type": "K-382"
+      },
+      {
+       "lesson": "K:germs-spread-vaccines-help",
+       "n": 5,
+       "title": "Förkylning: hur smittar den?",
+       "type": "K-901"
+      },
+      {
+       "lesson": "K:tooth-brushing",
+       "n": 6,
+       "title": "Borsta tänderna morgon och kväll",
+       "type": "K-968"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-no-mat-och-halsa",
+     "lesson": "K:shared-meal",
+     "n": 2,
+     "title": "Vi dukar: tallrik, glas, kniv och gaffel",
+     "type": "K-969",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:hygiene-habits",
+       "n": 4,
+       "title": "Så tvättar vi händerna",
+       "type": "K-382"
+      },
+      {
+       "lesson": "K:germs-spread-vaccines-help",
+       "n": 5,
+       "title": "Förkylning: hur smittar den?",
+       "type": "K-901"
+      },
+      {
+       "lesson": "K:tooth-brushing",
+       "n": 6,
+       "title": "Borsta tänderna morgon och kväll",
+       "type": "K-968"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-no-mat-och-halsa",
+     "lesson": "K:food-allergies-keep-friends-safe",
+     "n": 3,
+     "title": "Matallergi: vi är rädda om varandra",
+     "type": "K-802",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "K:hygiene-habits",
+       "n": 4,
+       "title": "Så tvättar vi händerna",
+       "type": "K-382"
+      },
+      {
+       "lesson": "K:germs-spread-vaccines-help",
+       "n": 5,
+       "title": "Förkylning: hur smittar den?",
+       "type": "K-901"
+      },
+      {
+       "lesson": "K:tooth-brushing",
+       "n": 6,
+       "title": "Borsta tänderna morgon och kväll",
+       "type": "K-968"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 41.5,
+    "of": 83,
+    "units": [
+     {
+      "unit": "sv-f-no-naturen-runt-oss",
+      "lastDay": 17
+     },
+     {
+      "unit": "sv-f-no-mat-och-halsa",
+      "lastDay": 27
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-k-science-beginning",
+   "grade": "K",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "kunskapskoll-no-forskoleklass",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "sv-f-no-naturen-runt-oss",
+     "lesson": "K:autumn-finds-sort",
+     "n": 3,
+     "title": "Höstpromenad: vi samlar och sorterar",
+     "type": "K-745",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-f-no-naturen-runt-oss",
+     "lesson": "K:fruit-vegetable",
+     "n": 5,
+     "title": "Frukt och grönsaker från hösten",
+     "type": "K-202",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-f-no-naturen-runt-oss",
+     "lesson": "K:animal-groups-homes",
+     "n": 6,
+     "title": "Husdjur, bondgårdens djur och vilda djur",
+     "type": "K-204",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-f-no-naturen-runt-oss",
+     "lesson": "K:living-nonliving",
+     "n": 10,
+     "title": "Levande eller inte levande?",
+     "type": "K-201",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
+  },
+  {
+   "id": "year-k-social-end",
+   "grade": "K",
+   "subject": "social",
+   "time": "end",
+   "slug": "kunskapskoll-so-forskoleklass",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "sv-f-so-jag-du-och-vi",
+     "lesson": "K:me-and-a-friend",
+     "n": 1,
+     "title": "Det här är jag",
+     "type": "K-750",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:making-a-new-friend",
+       "n": 2,
+       "title": "Vill du vara med? Att få en ny kompis",
+       "type": "K-807"
+      },
+      {
+       "lesson": "K:feelings#jag-du-och-vi",
+       "n": 3,
+       "title": "Känslor och kompisar",
+       "type": "K-331"
+      },
+      {
+       "lesson": "K:calm-down",
+       "n": 4,
+       "title": "När känslan blir stor",
+       "type": "K-708"
+      },
+      {
+       "lesson": "K:kind-words",
+       "n": 6,
+       "title": "Snälla ord och snälla händer",
+       "type": "K-709"
+      },
+      {
+       "lesson": "K:class-rules",
+       "n": 7,
+       "title": "Regler i leken",
+       "type": "K-712"
+      },
+      {
+       "lesson": "K:solve-it-in-six-steps",
+       "n": 8,
+       "title": "Vi löser ett bråk steg för steg",
+       "type": "K-900"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-so-rattigheter-och-familj",
+     "lesson": "K:rights-of-every-child",
+     "n": 1,
+     "title": "Alla barn har rättigheter",
+     "type": "K-751",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:space-bubble",
+       "n": 2,
+       "title": "Min kropp är min: fråga först",
+       "type": "K-710"
+      },
+      {
+       "lesson": "K:class-vote",
+       "n": 3,
+       "title": "Vi bestämmer tillsammans",
+       "type": "K-726"
+      },
+      {
+       "lesson": "K:family",
+       "n": 4,
+       "title": "Min familj",
+       "type": "K-370"
+      },
+      {
+       "lesson": "K:many-kinds-of-families",
+       "n": 5,
+       "title": "Alla slags familjer",
+       "type": "K-714"
+      },
+      {
+       "lesson": "K:long-ago-today",
+       "n": 7,
+       "title": "Förr och nu: saker hemma",
+       "type": "K-716"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-so-hogtider-och-livsfragor",
+     "lesson": "K:festivals-of-the-world",
+     "n": 1,
+     "title": "Högtider i våra familjer",
+     "type": "K-965",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:things-for-everyone",
+       "n": 4,
+       "title": "Leksaker, färger och kläder är för alla",
+       "type": "K-103"
+      },
+      {
+       "lesson": "K:helping-others",
+       "n": 5,
+       "title": "Vem behöver vad? Vi hjälper varandra",
+       "type": "K-786"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-so-trygg-ute-och-hemma",
+     "lesson": "K:road-safety#trafikljuset-rod-gul-gron",
+     "n": 1,
+     "title": "Trafikljuset: bilarnas och gubbens",
+     "type": "K-373",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:school-way-practice",
+       "n": 2,
+       "title": "Vi övar på skolvägen",
+       "type": "K-977"
+      },
+      {
+       "lesson": "K:safety-gear",
+       "n": 3,
+       "title": "Bälte, bälteskudde och hjälm",
+       "type": "K-803"
+      },
+      {
+       "lesson": "K:bullying-say-stop-help-tell",
+       "n": 7,
+       "title": "Säg stopp, hjälp till, berätta",
+       "type": "K-808"
+      },
+      {
+       "lesson": "K:screen-feels-bad-get-help",
+       "n": 8,
+       "title": "Något otäckt på skärmen? Visa en vuxen",
+       "type": "K-854"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-so-nara-och-langt-borta",
+     "lesson": "K:sami-national-day",
+     "n": 1,
+     "title": "6 februari: samernas nationaldag",
+     "type": "K-104",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:land-and-water",
+       "n": 2,
+       "title": "Land och hav på jordgloben",
+       "type": "K-980"
+      },
+      {
+       "lesson": "K:hot-cold-places",
+       "n": 3,
+       "title": "Varma platser, kalla platser",
+       "type": "K-724"
+      },
+      {
+       "lesson": "K:food-from-around-the-world",
+       "n": 4,
+       "title": "Vad äter vi med? Mat i våra familjer",
+       "type": "K-779"
+      },
+      {
+       "lesson": "K:our-place-long-ago",
+       "n": 5,
+       "title": "Vår ort när mormor var liten",
+       "type": "K-105"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-so-var-hemort",
+     "lesson": "K:community-helpers",
+     "n": 1,
+     "title": "Vem arbetar på hemorten?",
+     "type": "K-213",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:pretend-bakery",
+       "n": 2,
+       "title": "Vi leker affär: bageriet",
+       "type": "K-888"
+      },
+      {
+       "lesson": "K:transport-flying",
+       "n": 3,
+       "title": "Vi tar oss fram: buss, båt och flyg",
+       "type": "K-210"
+      },
+      {
+       "lesson": "K:town-and-country",
+       "n": 4,
+       "title": "Stad eller landsbygd?",
+       "type": "K-777"
+      },
+      {
+       "lesson": "K:birds-eye-view",
+       "n": 5,
+       "title": "Vår skola sedd ovanifrån",
+       "type": "K-377"
+      },
+      {
+       "lesson": "K:wants-needs",
+       "n": 8,
+       "title": "Behöver jag det eller vill jag ha det?",
+       "type": "K-212"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-k-social-middle",
+   "grade": "K",
+   "subject": "social",
+   "time": "middle",
+   "slug": "kunskapskoll-so-forskoleklass",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "sv-f-so-jag-du-och-vi",
+     "lesson": "K:me-and-a-friend",
+     "n": 1,
+     "title": "Det här är jag",
+     "type": "K-750",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:calm-down",
+       "n": 4,
+       "title": "När känslan blir stor",
+       "type": "K-708"
+      },
+      {
+       "lesson": "K:kind-words",
+       "n": 6,
+       "title": "Snälla ord och snälla händer",
+       "type": "K-709"
+      },
+      {
+       "lesson": "K:class-rules",
+       "n": 7,
+       "title": "Regler i leken",
+       "type": "K-712"
+      },
+      {
+       "lesson": "K:solve-it-in-six-steps",
+       "n": 8,
+       "title": "Vi löser ett bråk steg för steg",
+       "type": "K-900"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-so-jag-du-och-vi",
+     "lesson": "K:making-a-new-friend",
+     "n": 2,
+     "title": "Vill du vara med? Att få en ny kompis",
+     "type": "K-807",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:calm-down",
+       "n": 4,
+       "title": "När känslan blir stor",
+       "type": "K-708"
+      },
+      {
+       "lesson": "K:kind-words",
+       "n": 6,
+       "title": "Snälla ord och snälla händer",
+       "type": "K-709"
+      },
+      {
+       "lesson": "K:class-rules",
+       "n": 7,
+       "title": "Regler i leken",
+       "type": "K-712"
+      },
+      {
+       "lesson": "K:solve-it-in-six-steps",
+       "n": 8,
+       "title": "Vi löser ett bråk steg för steg",
+       "type": "K-900"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-so-jag-du-och-vi",
+     "lesson": "K:feelings#jag-du-och-vi",
+     "n": 3,
+     "title": "Känslor och kompisar",
+     "type": "K-331",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "K:calm-down",
+       "n": 4,
+       "title": "När känslan blir stor",
+       "type": "K-708"
+      },
+      {
+       "lesson": "K:kind-words",
+       "n": 6,
+       "title": "Snälla ord och snälla händer",
+       "type": "K-709"
+      },
+      {
+       "lesson": "K:class-rules",
+       "n": 7,
+       "title": "Regler i leken",
+       "type": "K-712"
+      },
+      {
+       "lesson": "K:solve-it-in-six-steps",
+       "n": 8,
+       "title": "Vi löser ett bråk steg för steg",
+       "type": "K-900"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-so-rattigheter-och-familj",
+     "lesson": "K:rights-of-every-child",
+     "n": 1,
+     "title": "Alla barn har rättigheter",
+     "type": "K-751",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:family",
+       "n": 4,
+       "title": "Min familj",
+       "type": "K-370"
+      },
+      {
+       "lesson": "K:many-kinds-of-families",
+       "n": 5,
+       "title": "Alla slags familjer",
+       "type": "K-714"
+      },
+      {
+       "lesson": "K:long-ago-today",
+       "n": 7,
+       "title": "Förr och nu: saker hemma",
+       "type": "K-716"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-so-rattigheter-och-familj",
+     "lesson": "K:space-bubble",
+     "n": 2,
+     "title": "Min kropp är min: fråga först",
+     "type": "K-710",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:family",
+       "n": 4,
+       "title": "Min familj",
+       "type": "K-370"
+      },
+      {
+       "lesson": "K:many-kinds-of-families",
+       "n": 5,
+       "title": "Alla slags familjer",
+       "type": "K-714"
+      },
+      {
+       "lesson": "K:long-ago-today",
+       "n": 7,
+       "title": "Förr och nu: saker hemma",
+       "type": "K-716"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-so-rattigheter-och-familj",
+     "lesson": "K:class-vote",
+     "n": 3,
+     "title": "Vi bestämmer tillsammans",
+     "type": "K-726",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "K:family",
+       "n": 4,
+       "title": "Min familj",
+       "type": "K-370"
+      },
+      {
+       "lesson": "K:many-kinds-of-families",
+       "n": 5,
+       "title": "Alla slags familjer",
+       "type": "K-714"
+      },
+      {
+       "lesson": "K:long-ago-today",
+       "n": 7,
+       "title": "Förr och nu: saker hemma",
+       "type": "K-716"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 35.5,
+    "of": 71,
+    "units": [
+     {
+      "unit": "sv-f-so-jag-du-och-vi",
+      "lastDay": 15
+     },
+     {
+      "unit": "sv-f-so-rattigheter-och-familj",
+      "lastDay": 29
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-k-social-beginning",
+   "grade": "K",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "kunskapskoll-so-forskoleklass",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "sv-f-so-jag-du-och-vi",
+     "lesson": "K:me-and-a-friend",
+     "n": 1,
+     "title": "Det här är jag",
+     "type": "K-750",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-f-so-jag-du-och-vi",
+     "lesson": "K:feelings#jag-du-och-vi",
+     "n": 3,
+     "title": "Känslor och kompisar",
+     "type": "K-331",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-f-so-jag-du-och-vi",
+     "lesson": "K:class-rules",
+     "n": 7,
+     "title": "Regler i leken",
+     "type": "K-712",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 10
   },
   {
    "id": "year-1-math-end",
@@ -1257,7 +2527,7 @@
       {
        "lesson": "1:tricky-words-said-was-of-could#och-jag-ar-och-det",
        "n": 3,
-       "title": "Hjärteorden och, jag, är och det",
+       "title": "Hjärtorden och, jag, är och det",
        "type": "G1-712"
       },
       {
@@ -1325,7 +2595,7 @@
       {
        "lesson": "1:tricky-words-said-was-of-could#de-som-pa-och-till",
        "n": 4,
-       "title": "Hjärteorden de, som, på och till",
+       "title": "Hjärtorden de, som, på och till",
        "type": "G1-717"
       },
       {
@@ -1369,7 +2639,7 @@
       {
        "lesson": "1:tricky-words-said-was-of-could#med-vad-hon-mig-och-dig",
        "n": 3,
-       "title": "Hjärteorden med, vad, hon, mig och dig",
+       "title": "Hjärtorden med, vad, hon, mig och dig",
        "type": "G1-721"
       },
       {
@@ -1443,7 +2713,7 @@
       {
        "lesson": "1:tricky-words-said-was-of-could#kom-hade-dem-mycket-ocksa-och-nagon",
        "n": 5,
-       "title": "Hjärteorden kom, hade, dem, mycket, också och någon",
+       "title": "Hjärtorden kom, hade, dem, mycket, också och någon",
        "type": "G1-728"
       },
       {
@@ -1528,7 +2798,7 @@
      "unit": "sv-1-sv-bokstaver-ljud-1",
      "lesson": "1:tricky-words-said-was-of-could#och-jag-ar-och-det",
      "n": 3,
-     "title": "Hjärteorden och, jag, är och det",
+     "title": "Hjärtorden och, jag, är och det",
      "type": "G1-712",
      "rank": 2,
      "alts": [
@@ -1619,7 +2889,7 @@
       {
        "lesson": "1:tricky-words-said-was-of-could#de-som-pa-och-till",
        "n": 4,
-       "title": "Hjärteorden de, som, på och till",
+       "title": "Hjärtorden de, som, på och till",
        "type": "G1-717"
       },
       {
@@ -1708,6 +2978,1253 @@
    ],
    "from": "entry",
    "firstWeeks": 10
+  },
+  {
+   "id": "year-1-science-end",
+   "grade": "1",
+   "subject": "science",
+   "time": "end",
+   "slug": "kunskapskoll-no-ak-1",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "sv-1-no-hosten-i-naturen",
+     "lesson": "1:same-spot-four-seasons",
+     "n": 1,
+     "title": "Vår ruta i naturen: samma plats fyra gånger",
+     "type": "G1-011",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:seasons",
+       "n": 2,
+       "title": "Årstiderna växlar",
+       "type": "K-322"
+      },
+      {
+       "lesson": "1:tree-parts",
+       "n": 3,
+       "title": "Trädets delar: lövträd och barrträd",
+       "type": "G1-754"
+      },
+      {
+       "lesson": "1:conifers",
+       "n": 4,
+       "title": "Gran, tall och en",
+       "type": "G1-951"
+      },
+      {
+       "lesson": "1:tree-leaves-fruits",
+       "n": 5,
+       "title": "Vilket träd är det? Löv, frukter och kottar",
+       "type": "G1-764"
+      },
+      {
+       "lesson": "1:mushrooms-look-never-taste",
+       "n": 6,
+       "title": "Svampar i skogen: titta men smaka inte",
+       "type": "G1-769"
+      },
+      {
+       "lesson": "K:seasons#djuren-pa-vintern",
+       "n": 7,
+       "title": "Djuren gör sig redo för vintern",
+       "type": "G1-753"
+      },
+      {
+       "lesson": "1:migrating-birds",
+       "n": 8,
+       "title": "Flyttfåglar och stannfåglar",
+       "type": "G1-952"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-kroppen-och-sinnena",
+     "lesson": "1:body-parts",
+     "n": 1,
+     "title": "Kroppens delar: skriv ordet",
+     "type": "G1-356",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:five-senses",
+       "n": 2,
+       "title": "Våra fem sinnen",
+       "type": "G1-357"
+      },
+      {
+       "lesson": "1:five-senses#ute-med-sinnena-jag-hor",
+       "n": 3,
+       "title": "Ute med sinnena: jag hör, jag ser, jag känner",
+       "type": "G1-361"
+      },
+      {
+       "lesson": "1:five-senses#sinnesstationer",
+       "n": 4,
+       "title": "Sinnesstationer: lukta, smaka, känna och lyssna",
+       "type": "G1-770"
+      },
+      {
+       "lesson": "1:healthy-habits",
+       "n": 5,
+       "title": "Rena händer och friska tänder",
+       "type": "G1-403"
+      },
+      {
+       "lesson": "1:healthy-habits#min-vecka-med-goda-vanor",
+       "n": 6,
+       "title": "Min vecka med goda vanor",
+       "type": "G1-405"
+      },
+      {
+       "lesson": "1:food-groups",
+       "n": 7,
+       "title": "Vi sorterar maten i grupper",
+       "type": "G1-207"
+      },
+      {
+       "lesson": "1:plate-model-lunch",
+       "n": 8,
+       "title": "Tallriksmodellen, sömn och rörelse",
+       "type": "G1-771"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-ljus-skugga-och-himmel",
+     "lesson": "1:see-with-light",
+     "n": 1,
+     "title": "Titthålet: kan man se i mörker?",
+     "type": "G1-629",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:day-night-sky",
+       "n": 2,
+       "title": "Himlen på dagen och på natten",
+       "type": "G1-636"
+      },
+      {
+       "lesson": "1:daylight-hours",
+       "n": 3,
+       "title": "Hur lång är dagen?",
+       "type": "G1-637"
+      },
+      {
+       "lesson": "1:moon-journal",
+       "n": 4,
+       "title": "Min dagbok om månen",
+       "type": "G1-635"
+      },
+      {
+       "lesson": "1:sun-earth-moon",
+       "n": 5,
+       "title": "Solen, jorden och månen",
+       "type": "G1-378"
+      },
+      {
+       "lesson": "1:sun-earth-moon#manen-vaxer-och-avtar",
+       "n": 6,
+       "title": "Månen växer och avtar",
+       "type": "G1-391"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-is-sno-och-vatten",
+     "lesson": "3:changes-of-state",
+     "n": 1,
+     "title": "Vatten som is, vatten och ånga",
+     "type": "G3-719",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:ice-melt-fastest",
+       "n": 2,
+       "title": "Var smälter isbiten fortast?",
+       "type": "G2-595"
+      },
+      {
+       "lesson": "1:weather",
+       "n": 3,
+       "title": "Vädret i dag och i veckan",
+       "type": "G1-362"
+      },
+      {
+       "lesson": "1:animal-tracks",
+       "n": 4,
+       "title": "Spår i snön: vem har gått här?",
+       "type": "G1-772"
+      },
+      {
+       "lesson": "1:winter-birds",
+       "n": 5,
+       "title": "Fåglar vid fågelbordet",
+       "type": "G1-957"
+      },
+      {
+       "lesson": "1:design-a-raft",
+       "n": 7,
+       "title": "Vi bygger en flotte",
+       "type": "G1-642"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-teknik-i-vardagen",
+     "lesson": "K:what-things-are-for#uppfinn-battre",
+     "n": 1,
+     "title": "Saker runt oss: vad är de till för?",
+     "type": "K-748",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:sort-by-property",
+       "n": 2,
+       "title": "Samma form, samma färg: vi sorterar efter egenskap",
+       "type": "G1-898"
+      },
+      {
+       "lesson": "1:materials-recycling",
+       "n": 3,
+       "title": "Vad är saken gjord av? Material och sortering",
+       "type": "G1-364"
+      },
+      {
+       "lesson": "1:deposit-return",
+       "n": 4,
+       "title": "Panta! Burkens och flaskans resa",
+       "type": "G1-012"
+      },
+      {
+       "lesson": "3:inventions",
+       "n": 5,
+       "title": "Telefonen, lampan och cykeln förr och nu",
+       "type": "G3-736"
+      },
+      {
+       "lesson": "1:hinge-lock-zipper",
+       "n": 6,
+       "title": "Hur öppnas den? Gångjärn, lås och dragkedja",
+       "type": "G1-013"
+      },
+      {
+       "lesson": "2:stable-tower",
+       "n": 7,
+       "title": "Vi bygger ett torn som står",
+       "type": "G2-700"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-djuren-hos-oss",
+     "lesson": "1:dog-cat-body-language",
+     "n": 1,
+     "title": "Vad visar hunden och katten?",
+     "type": "G1-768",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:pet-care",
+       "n": 2,
+       "title": "Så sköter vi ett husdjur",
+       "type": "G1-761"
+      },
+      {
+       "lesson": "1:farm-animal-families",
+       "n": 3,
+       "title": "Tupp, höna och kyckling: djurfamiljer på gården",
+       "type": "G1-014"
+      },
+      {
+       "lesson": "1:animal-products",
+       "n": 4,
+       "title": "Vad får vi från djuren?",
+       "type": "G1-751"
+      },
+      {
+       "lesson": "1:animal-parents",
+       "n": 5,
+       "title": "Hur tar djuren hand om sina ungar?",
+       "type": "G1-638"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-varen-i-naturen",
+     "lesson": "1:spring-flowers",
+     "n": 1,
+     "title": "Vårtecken: tussilago, blåsippa och vitsippa",
+     "type": "G1-765",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:plant-parts",
+       "n": 2,
+       "title": "Växtens delar",
+       "type": "G1-376"
+      },
+      {
+       "lesson": "1:sow-and-plant",
+       "n": 3,
+       "title": "Så och plantera: rädisor och ringblommor",
+       "type": "G1-955"
+      },
+      {
+       "lesson": "1:life-cycles",
+       "n": 4,
+       "title": "Vi sår och följer fröet",
+       "type": "G1-388"
+      },
+      {
+       "lesson": "1:life-cycles#fran-romklump-till-groda",
+       "n": 5,
+       "title": "Från romklump till groda",
+       "type": "G1-389"
+      },
+      {
+       "lesson": "1:life-cycles#fran-agg-till-hona",
+       "n": 6,
+       "title": "Från ägg till höna",
+       "type": "G1-203"
+      },
+      {
+       "lesson": "K:animal-babies",
+       "n": 7,
+       "title": "Djurungar på våren",
+       "type": "K-205"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-rorelse-lek-och-friluftsliv",
+     "lesson": "1:safe-in-the-gym",
+     "n": 3,
+     "title": "Trygg i idrottssalen: jag tänker på mig och andra",
+     "type": "G1-017",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:pack-for-a-trip",
+       "n": 4,
+       "title": "Packa för utflykten: kläder efter väder",
+       "type": "G1-018"
+      },
+      {
+       "lesson": "3:tick-check",
+       "n": 5,
+       "title": "Fästingkoll efter skogsturen",
+       "type": "G3-872"
+      },
+      {
+       "lesson": "1:ice-on-the-lake",
+       "n": 6,
+       "title": "Isen på sjön: en vuxen kollar alltid först",
+       "type": "G1-019"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-1-science-middle",
+   "grade": "1",
+   "subject": "science",
+   "time": "middle",
+   "slug": "kunskapskoll-no-ak-1",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "sv-1-no-hosten-i-naturen",
+     "lesson": "1:same-spot-four-seasons",
+     "n": 1,
+     "title": "Vår ruta i naturen: samma plats fyra gånger",
+     "type": "G1-011",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:tree-parts",
+       "n": 3,
+       "title": "Trädets delar: lövträd och barrträd",
+       "type": "G1-754"
+      },
+      {
+       "lesson": "1:conifers",
+       "n": 4,
+       "title": "Gran, tall och en",
+       "type": "G1-951"
+      },
+      {
+       "lesson": "1:tree-leaves-fruits",
+       "n": 5,
+       "title": "Vilket träd är det? Löv, frukter och kottar",
+       "type": "G1-764"
+      },
+      {
+       "lesson": "1:mushrooms-look-never-taste",
+       "n": 6,
+       "title": "Svampar i skogen: titta men smaka inte",
+       "type": "G1-769"
+      },
+      {
+       "lesson": "K:seasons#djuren-pa-vintern",
+       "n": 7,
+       "title": "Djuren gör sig redo för vintern",
+       "type": "G1-753"
+      },
+      {
+       "lesson": "1:migrating-birds",
+       "n": 8,
+       "title": "Flyttfåglar och stannfåglar",
+       "type": "G1-952"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-hosten-i-naturen",
+     "lesson": "K:seasons",
+     "n": 2,
+     "title": "Årstiderna växlar",
+     "type": "K-322",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:tree-parts",
+       "n": 3,
+       "title": "Trädets delar: lövträd och barrträd",
+       "type": "G1-754"
+      },
+      {
+       "lesson": "1:conifers",
+       "n": 4,
+       "title": "Gran, tall och en",
+       "type": "G1-951"
+      },
+      {
+       "lesson": "1:tree-leaves-fruits",
+       "n": 5,
+       "title": "Vilket träd är det? Löv, frukter och kottar",
+       "type": "G1-764"
+      },
+      {
+       "lesson": "1:mushrooms-look-never-taste",
+       "n": 6,
+       "title": "Svampar i skogen: titta men smaka inte",
+       "type": "G1-769"
+      },
+      {
+       "lesson": "K:seasons#djuren-pa-vintern",
+       "n": 7,
+       "title": "Djuren gör sig redo för vintern",
+       "type": "G1-753"
+      },
+      {
+       "lesson": "1:migrating-birds",
+       "n": 8,
+       "title": "Flyttfåglar och stannfåglar",
+       "type": "G1-952"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-kroppen-och-sinnena",
+     "lesson": "1:body-parts",
+     "n": 1,
+     "title": "Kroppens delar: skriv ordet",
+     "type": "G1-356",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:five-senses#ute-med-sinnena-jag-hor",
+       "n": 3,
+       "title": "Ute med sinnena: jag hör, jag ser, jag känner",
+       "type": "G1-361"
+      },
+      {
+       "lesson": "1:five-senses#sinnesstationer",
+       "n": 4,
+       "title": "Sinnesstationer: lukta, smaka, känna och lyssna",
+       "type": "G1-770"
+      },
+      {
+       "lesson": "1:healthy-habits",
+       "n": 5,
+       "title": "Rena händer och friska tänder",
+       "type": "G1-403"
+      },
+      {
+       "lesson": "1:healthy-habits#min-vecka-med-goda-vanor",
+       "n": 6,
+       "title": "Min vecka med goda vanor",
+       "type": "G1-405"
+      },
+      {
+       "lesson": "1:food-groups",
+       "n": 7,
+       "title": "Vi sorterar maten i grupper",
+       "type": "G1-207"
+      },
+      {
+       "lesson": "1:plate-model-lunch",
+       "n": 8,
+       "title": "Tallriksmodellen, sömn och rörelse",
+       "type": "G1-771"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-kroppen-och-sinnena",
+     "lesson": "1:five-senses",
+     "n": 2,
+     "title": "Våra fem sinnen",
+     "type": "G1-357",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:five-senses#ute-med-sinnena-jag-hor",
+       "n": 3,
+       "title": "Ute med sinnena: jag hör, jag ser, jag känner",
+       "type": "G1-361"
+      },
+      {
+       "lesson": "1:five-senses#sinnesstationer",
+       "n": 4,
+       "title": "Sinnesstationer: lukta, smaka, känna och lyssna",
+       "type": "G1-770"
+      },
+      {
+       "lesson": "1:healthy-habits",
+       "n": 5,
+       "title": "Rena händer och friska tänder",
+       "type": "G1-403"
+      },
+      {
+       "lesson": "1:healthy-habits#min-vecka-med-goda-vanor",
+       "n": 6,
+       "title": "Min vecka med goda vanor",
+       "type": "G1-405"
+      },
+      {
+       "lesson": "1:food-groups",
+       "n": 7,
+       "title": "Vi sorterar maten i grupper",
+       "type": "G1-207"
+      },
+      {
+       "lesson": "1:plate-model-lunch",
+       "n": 8,
+       "title": "Tallriksmodellen, sömn och rörelse",
+       "type": "G1-771"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-ljus-skugga-och-himmel",
+     "lesson": "1:see-with-light",
+     "n": 1,
+     "title": "Titthålet: kan man se i mörker?",
+     "type": "G1-629",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:daylight-hours",
+       "n": 3,
+       "title": "Hur lång är dagen?",
+       "type": "G1-637"
+      },
+      {
+       "lesson": "1:moon-journal",
+       "n": 4,
+       "title": "Min dagbok om månen",
+       "type": "G1-635"
+      },
+      {
+       "lesson": "1:sun-earth-moon",
+       "n": 5,
+       "title": "Solen, jorden och månen",
+       "type": "G1-378"
+      },
+      {
+       "lesson": "1:sun-earth-moon#manen-vaxer-och-avtar",
+       "n": 6,
+       "title": "Månen växer och avtar",
+       "type": "G1-391"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-ljus-skugga-och-himmel",
+     "lesson": "1:day-night-sky",
+     "n": 2,
+     "title": "Himlen på dagen och på natten",
+     "type": "G1-636",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:daylight-hours",
+       "n": 3,
+       "title": "Hur lång är dagen?",
+       "type": "G1-637"
+      },
+      {
+       "lesson": "1:moon-journal",
+       "n": 4,
+       "title": "Min dagbok om månen",
+       "type": "G1-635"
+      },
+      {
+       "lesson": "1:sun-earth-moon",
+       "n": 5,
+       "title": "Solen, jorden och månen",
+       "type": "G1-378"
+      },
+      {
+       "lesson": "1:sun-earth-moon#manen-vaxer-och-avtar",
+       "n": 6,
+       "title": "Månen växer och avtar",
+       "type": "G1-391"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 54.5,
+    "of": 109,
+    "units": [
+     {
+      "unit": "sv-1-no-hosten-i-naturen",
+      "lastDay": 18
+     },
+     {
+      "unit": "sv-1-no-kroppen-och-sinnena",
+      "lastDay": 35
+     },
+     {
+      "unit": "sv-1-no-ljus-skugga-och-himmel",
+      "lastDay": 44
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-science-beginning",
+   "grade": "1",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "kunskapskoll-no-ak-1",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "sv-1-no-hosten-i-naturen",
+     "lesson": "K:seasons",
+     "n": 2,
+     "title": "Årstiderna växlar",
+     "type": "K-322",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-1-no-hosten-i-naturen",
+     "lesson": "1:tree-parts",
+     "n": 3,
+     "title": "Trädets delar: lövträd och barrträd",
+     "type": "G1-754",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-1-no-hosten-i-naturen",
+     "lesson": "K:seasons#djuren-pa-vintern",
+     "n": 7,
+     "title": "Djuren gör sig redo för vintern",
+     "type": "G1-753",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-1-no-kroppen-och-sinnena",
+     "lesson": "1:body-parts",
+     "n": 1,
+     "title": "Kroppens delar: skriv ordet",
+     "type": "G1-356",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-1-no-kroppen-och-sinnena",
+     "lesson": "1:five-senses",
+     "n": 2,
+     "title": "Våra fem sinnen",
+     "type": "G1-357",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 11
+  },
+  {
+   "id": "year-1-social-end",
+   "grade": "1",
+   "subject": "social",
+   "time": "end",
+   "slug": "kunskapskoll-so-ak-1",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "sv-1-so-vi-i-klassen",
+     "lesson": "K:me-and-a-friend#jag-och-min-klass",
+     "n": 1,
+     "title": "Det här är jag och min klass",
+     "type": "K-750",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:class-rules#vara-klassregler",
+       "n": 2,
+       "title": "Våra klassregler",
+       "type": "K-712"
+      },
+      {
+       "lesson": "1:rules-in-places",
+       "n": 3,
+       "title": "Regler hemma, i skolan och i badhuset",
+       "type": "G1-653"
+      },
+      {
+       "lesson": "K:class-vote#klassrad-vi-rostar",
+       "n": 4,
+       "title": "Klassråd: vi röstar",
+       "type": "K-726"
+      },
+      {
+       "lesson": "1:teasing-or-bullying",
+       "n": 6,
+       "title": "Lek, retas eller mobbning?",
+       "type": "G1-838"
+      },
+      {
+       "lesson": "3:good-and-bad-secrets",
+       "n": 7,
+       "title": "Min kropp är min",
+       "type": "G3-728"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-trafiken-och-skolvagen",
+     "lesson": "K:road-safety#har-ar-det-sakert-att",
+     "n": 2,
+     "title": "Här är det säkert att gå över",
+     "type": "G1-767",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:road-signs",
+       "n": 3,
+       "title": "Trafikmärken på vägen",
+       "type": "G1-384"
+      },
+      {
+       "lesson": "1:my-way-to-school-map",
+       "n": 4,
+       "title": "Min skolväg: en karta i huvudet",
+       "type": "G1-777"
+      },
+      {
+       "lesson": "1:be-seen-in-the-dark",
+       "n": 6,
+       "title": "Reflexen: syns du i mörkret?",
+       "type": "G1-758"
+      },
+      {
+       "lesson": "1:grown-ups-phone-number",
+       "n": 5,
+       "title": "Mitt nödkort: 112 och en vuxens nummer",
+       "type": "G1-950"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-hogtider-och-traditioner",
+     "lesson": "1:festivals-of-the-year",
+     "n": 1,
+     "title": "Årets högtider i rätt ordning",
+     "type": "G1-766",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:ask-someone-older#familjens-hogtider",
+       "n": 2,
+       "title": "Våra familjers högtider",
+       "type": "G1-774"
+      },
+      {
+       "lesson": "3:festivals-religions",
+       "n": 3,
+       "title": "Jul, id och chanukka",
+       "type": "G3-710"
+      },
+      {
+       "lesson": "1:advent-lucia-christmas",
+       "n": 4,
+       "title": "Advent, lucia och jul",
+       "type": "G1-775"
+      },
+      {
+       "lesson": "1:christmas-story",
+       "n": 5,
+       "title": "Julen: berättelsen om Jesus födelse",
+       "type": "G1-776"
+      },
+      {
+       "lesson": "1:family-celebrations-traditions",
+       "n": 6,
+       "title": "Så firar två familjer nyår",
+       "type": "G2-910"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-kanslor-kropp-och-skarm",
+     "lesson": "1:everyone-can",
+     "n": 3,
+     "title": "Vem får? Alla får! Flickor och pojkar",
+     "type": "G1-021",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:my-body-belongs-to-me",
+       "n": 5,
+       "title": "Min kropp: orden för kroppens delar",
+       "type": "G1-953"
+      },
+      {
+       "lesson": "1:media-in-my-day",
+       "n": 6,
+       "title": "Bok, ljudbok och skärm: min dag med medier",
+       "type": "G1-958"
+      },
+      {
+       "lesson": "1:online-feels-wrong-get-help",
+       "n": 7,
+       "title": "Något konstigt på nätet: så får jag hjälp",
+       "type": "G1-896"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-familj-forr-och-nu",
+     "lesson": "1:family-generations",
+     "n": 1,
+     "title": "Släktträd: tre generationer",
+     "type": "G1-385",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:family-generations#familjer-ser-olika-ut",
+       "n": 2,
+       "title": "Familjer ser olika ut",
+       "type": "G1-387"
+      },
+      {
+       "lesson": "1:school-play-long-ago",
+       "n": 4,
+       "title": "Barnen i Bullerbyn: livet förr",
+       "type": "G1-658"
+      },
+      {
+       "lesson": "1:home-hundred-years-ago",
+       "n": 5,
+       "title": "Hemma för hundra år sedan",
+       "type": "G1-022"
+      },
+      {
+       "lesson": "1:fact-or-fiction",
+       "n": 6,
+       "title": "Sant eller påhittat? En berättelse om förr",
+       "type": "G1-757"
+      },
+      {
+       "lesson": "1:my-timeline",
+       "n": 7,
+       "title": "Min tidslinje",
+       "type": "G1-756"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-naromradet-och-yrken",
+     "lesson": "1:map-key#naromradet-och-yrken",
+     "n": 1,
+     "title": "Kartan: platser sedda ovanifrån",
+     "type": "G1-379",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:where-in-the-classroom",
+       "n": 2,
+       "title": "Till vänster och till höger: en karta över klassrummet",
+       "type": "G1-852"
+      },
+      {
+       "lesson": "1:explore-the-neighbourhood",
+       "n": 3,
+       "title": "Upptäcktsfärd i närområdet",
+       "type": "G1-778"
+      },
+      {
+       "lesson": "1:our-town-places",
+       "n": 4,
+       "title": "Platser på vår ort och vad man gör där",
+       "type": "G1-959"
+      },
+      {
+       "lesson": "K:community-helpers#yrken-i-naromradet",
+       "n": 5,
+       "title": "Yrken i närområdet",
+       "type": "G2-687"
+      },
+      {
+       "lesson": "1:goods-services-near-far",
+       "n": 6,
+       "title": "En vara eller en tjänst?",
+       "type": "G1-666"
+      },
+      {
+       "lesson": "1:puddle-to-ocean",
+       "n": 7,
+       "title": "Från vattenpöl till hav",
+       "type": "G1-899"
+      },
+      {
+       "lesson": "1:caring-for-places",
+       "n": 8,
+       "title": "Vi är rädda om närområdet",
+       "type": "G2-695"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-varens-hogtider",
+     "lesson": "1:ramadan-and-eid",
+     "n": 1,
+     "title": "Ramadan och id al-fitr",
+     "type": "G1-023",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:easter-story-and-customs",
+       "n": 2,
+       "title": "Påsk: berättelsen om Jesus och seder i Sverige",
+       "type": "G1-024"
+      },
+      {
+       "lesson": "2:moses-and-pesach",
+       "n": 3,
+       "title": "Mose och pesach",
+       "type": "G1-025"
+      },
+      {
+       "lesson": "1:valborg-to-midsummer",
+       "n": 4,
+       "title": "Valborg, första maj, nationaldagen och midsommar",
+       "type": "G1-026"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-sverige-och-vara-platser",
+     "lesson": "1:sweden-first-map",
+     "n": 1,
+     "title": "Sverige på kartan: långt och smalt",
+     "type": "G1-027",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:flag-and-national-symbols",
+       "n": 2,
+       "title": "Flaggan, kungen och tre kronor",
+       "type": "G1-028"
+      },
+      {
+       "lesson": "1:landforms-water-weather",
+       "n": 3,
+       "title": "Fjäll, sjö, skog och storm: ord för landskap och väder",
+       "type": "G1-854"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-1-social-middle",
+   "grade": "1",
+   "subject": "social",
+   "time": "middle",
+   "slug": "kunskapskoll-so-ak-1",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "sv-1-so-vi-i-klassen",
+     "lesson": "K:me-and-a-friend#jag-och-min-klass",
+     "n": 1,
+     "title": "Det här är jag och min klass",
+     "type": "K-750",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:rules-in-places",
+       "n": 3,
+       "title": "Regler hemma, i skolan och i badhuset",
+       "type": "G1-653"
+      },
+      {
+       "lesson": "K:class-vote#klassrad-vi-rostar",
+       "n": 4,
+       "title": "Klassråd: vi röstar",
+       "type": "K-726"
+      },
+      {
+       "lesson": "1:teasing-or-bullying",
+       "n": 6,
+       "title": "Lek, retas eller mobbning?",
+       "type": "G1-838"
+      },
+      {
+       "lesson": "3:good-and-bad-secrets",
+       "n": 7,
+       "title": "Min kropp är min",
+       "type": "G3-728"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-vi-i-klassen",
+     "lesson": "K:class-rules#vara-klassregler",
+     "n": 2,
+     "title": "Våra klassregler",
+     "type": "K-712",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:rules-in-places",
+       "n": 3,
+       "title": "Regler hemma, i skolan och i badhuset",
+       "type": "G1-653"
+      },
+      {
+       "lesson": "K:class-vote#klassrad-vi-rostar",
+       "n": 4,
+       "title": "Klassråd: vi röstar",
+       "type": "K-726"
+      },
+      {
+       "lesson": "1:teasing-or-bullying",
+       "n": 6,
+       "title": "Lek, retas eller mobbning?",
+       "type": "G1-838"
+      },
+      {
+       "lesson": "3:good-and-bad-secrets",
+       "n": 7,
+       "title": "Min kropp är min",
+       "type": "G3-728"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-trafiken-och-skolvagen",
+     "lesson": "K:road-safety#har-ar-det-sakert-att",
+     "n": 2,
+     "title": "Här är det säkert att gå över",
+     "type": "G1-767",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:my-way-to-school-map",
+       "n": 4,
+       "title": "Min skolväg: en karta i huvudet",
+       "type": "G1-777"
+      },
+      {
+       "lesson": "1:be-seen-in-the-dark",
+       "n": 6,
+       "title": "Reflexen: syns du i mörkret?",
+       "type": "G1-758"
+      },
+      {
+       "lesson": "1:grown-ups-phone-number",
+       "n": 5,
+       "title": "Mitt nödkort: 112 och en vuxens nummer",
+       "type": "G1-950"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-trafiken-och-skolvagen",
+     "lesson": "1:road-signs",
+     "n": 3,
+     "title": "Trafikmärken på vägen",
+     "type": "G1-384",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:my-way-to-school-map",
+       "n": 4,
+       "title": "Min skolväg: en karta i huvudet",
+       "type": "G1-777"
+      },
+      {
+       "lesson": "1:be-seen-in-the-dark",
+       "n": 6,
+       "title": "Reflexen: syns du i mörkret?",
+       "type": "G1-758"
+      },
+      {
+       "lesson": "1:grown-ups-phone-number",
+       "n": 5,
+       "title": "Mitt nödkort: 112 och en vuxens nummer",
+       "type": "G1-950"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-hogtider-och-traditioner",
+     "lesson": "1:festivals-of-the-year",
+     "n": 1,
+     "title": "Årets högtider i rätt ordning",
+     "type": "G1-766",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:festivals-religions",
+       "n": 3,
+       "title": "Jul, id och chanukka",
+       "type": "G3-710"
+      },
+      {
+       "lesson": "1:advent-lucia-christmas",
+       "n": 4,
+       "title": "Advent, lucia och jul",
+       "type": "G1-775"
+      },
+      {
+       "lesson": "1:christmas-story",
+       "n": 5,
+       "title": "Julen: berättelsen om Jesus födelse",
+       "type": "G1-776"
+      },
+      {
+       "lesson": "1:family-celebrations-traditions",
+       "n": 6,
+       "title": "Så firar två familjer nyår",
+       "type": "G2-910"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-hogtider-och-traditioner",
+     "lesson": "1:ask-someone-older#familjens-hogtider",
+     "n": 2,
+     "title": "Våra familjers högtider",
+     "type": "G1-774",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:festivals-religions",
+       "n": 3,
+       "title": "Jul, id och chanukka",
+       "type": "G3-710"
+      },
+      {
+       "lesson": "1:advent-lucia-christmas",
+       "n": 4,
+       "title": "Advent, lucia och jul",
+       "type": "G1-775"
+      },
+      {
+       "lesson": "1:christmas-story",
+       "n": 5,
+       "title": "Julen: berättelsen om Jesus födelse",
+       "type": "G1-776"
+      },
+      {
+       "lesson": "1:family-celebrations-traditions",
+       "n": 6,
+       "title": "Så firar två familjer nyår",
+       "type": "G2-910"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 50,
+    "of": 100,
+    "units": [
+     {
+      "unit": "sv-1-so-vi-i-klassen",
+      "lastDay": 16
+     },
+     {
+      "unit": "sv-1-so-trafiken-och-skolvagen",
+      "lastDay": 30
+     },
+     {
+      "unit": "sv-1-so-hogtider-och-traditioner",
+      "lastDay": 43
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-social-beginning",
+   "grade": "1",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "kunskapskoll-so-ak-1",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "sv-1-so-vi-i-klassen",
+     "lesson": "K:me-and-a-friend#jag-och-min-klass",
+     "n": 1,
+     "title": "Det här är jag och min klass",
+     "type": "K-750",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-1-so-vi-i-klassen",
+     "lesson": "K:class-rules#vara-klassregler",
+     "n": 2,
+     "title": "Våra klassregler",
+     "type": "K-712",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-1-so-vi-i-klassen",
+     "lesson": "K:class-vote#klassrad-vi-rostar",
+     "n": 4,
+     "title": "Klassråd: vi röstar",
+     "type": "K-726",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-1-so-hogtider-och-traditioner",
+     "lesson": "3:festivals-religions",
+     "n": 3,
+     "title": "Jul, id och chanukka",
+     "type": "G3-710",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 11
   },
   {
    "id": "year-2-math-end",
@@ -2789,7 +5306,7 @@
       {
        "lesson": "1:tricky-words-said-was-of-could#och-jag-ar-och-det",
        "n": 3,
-       "title": "Hjärteorden och, jag, är och det",
+       "title": "Hjärtorden och, jag, är och det",
        "type": "G1-712"
       },
       {
@@ -2857,7 +5374,7 @@
       {
        "lesson": "1:tricky-words-said-was-of-could#de-som-pa-och-till",
        "n": 4,
-       "title": "Hjärteorden de, som, på och till",
+       "title": "Hjärtorden de, som, på och till",
        "type": "G1-717"
       },
       {
@@ -2901,7 +5418,7 @@
       {
        "lesson": "1:tricky-words-said-was-of-could#med-vad-hon-mig-och-dig",
        "n": 3,
-       "title": "Hjärteorden med, vad, hon, mig och dig",
+       "title": "Hjärtorden med, vad, hon, mig och dig",
        "type": "G1-721"
       },
       {
@@ -2975,7 +5492,7 @@
       {
        "lesson": "1:tricky-words-said-was-of-could#kom-hade-dem-mycket-ocksa-och-nagon",
        "n": 5,
-       "title": "Hjärteorden kom, hade, dem, mycket, också och någon",
+       "title": "Hjärtorden kom, hade, dem, mycket, också och någon",
        "type": "G1-728"
       },
       {
@@ -3017,6 +5534,1820 @@
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
     }
    ]
+  },
+  {
+   "id": "year-2-science-end",
+   "grade": "2",
+   "subject": "science",
+   "time": "end",
+   "slug": "kunskapskoll-no-ak-2",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "sv-2-no-skogen",
+     "lesson": "2:habitats-adaptations",
+     "n": 1,
+     "title": "Skogens våningar",
+     "type": "G3-712",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:habitats-needs",
+       "n": 2,
+       "title": "Var djuren bor och vad de äter",
+       "type": "G1-202"
+      },
+      {
+       "lesson": "1:animal-classes-coverings",
+       "n": 3,
+       "title": "Djurgrupper: päls, fjädrar eller fjäll?",
+       "type": "G1-201"
+      },
+      {
+       "lesson": "2:habitats-adaptations#anpassad-till-sin-plats-fotter",
+       "n": 4,
+       "title": "Anpassad till sin plats: fötter, päls och näbb",
+       "type": "G2-036"
+      },
+      {
+       "lesson": "2:forest-berries",
+       "n": 5,
+       "title": "Skogens bär: blåbär, lingon, hjortron och de vi låter vara",
+       "type": "G2-016"
+      },
+      {
+       "lesson": "2:food-chains",
+       "n": 6,
+       "title": "Vem äter vem? Näringskedjor i skogen",
+       "type": "G2-698"
+      },
+      {
+       "lesson": "2:forest-species-hunt",
+       "n": 7,
+       "title": "Fältstudie i skogen",
+       "type": "G2-742"
+      },
+      {
+       "lesson": "2:animal-signs-in-the-forest",
+       "n": 8,
+       "title": "Vem har varit här? Gnagda kottar och andra spår",
+       "type": "G2-017"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-kroppen-inuti-och-halsan",
+     "lesson": "2:organs-in-my-body",
+     "n": 1,
+     "title": "Hjärna, hjärta, lungor och mage: var sitter de?",
+     "type": "G2-018",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:germs-and-vaccines",
+       "n": 2,
+       "title": "Bakterier, virus och vaccin",
+       "type": "G2-800"
+      },
+      {
+       "lesson": "2:protect-five-senses",
+       "n": 3,
+       "title": "Var rädd om dina sinnen",
+       "type": "G2-884"
+      },
+      {
+       "lesson": "2:why-we-sleep",
+       "n": 4,
+       "title": "Därför sover vi: min sömn i en vecka",
+       "type": "G2-019"
+      },
+      {
+       "lesson": "2:three-ways-healthy",
+       "n": 5,
+       "title": "Må bra på tre sätt: kroppen, tankarna, kompisarna",
+       "type": "G2-605"
+      },
+      {
+       "lesson": "2:nutrients-and-healthier-choices",
+       "n": 6,
+       "title": "Vad ger maten oss?",
+       "type": "G2-803"
+      },
+      {
+       "lesson": "2:plant-parts",
+       "n": 7,
+       "title": "Vilken del av växten äter vi?",
+       "type": "G2-363"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-vatten-och-luft",
+     "lesson": "2:air-takes-space",
+     "n": 1,
+     "title": "Luft är inte ingenting",
+     "type": "G2-682",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:changes-of-state#vattnet-byter-form",
+       "n": 2,
+       "title": "Vattnet byter form",
+       "type": "G3-719"
+      },
+      {
+       "lesson": "2:melt-freeze-back",
+       "n": 3,
+       "title": "Smälta och stelna igen",
+       "type": "G2-596"
+      },
+      {
+       "lesson": "2:evaporation-diary",
+       "n": 4,
+       "title": "Vart tar vattnet vägen? Avdunstning",
+       "type": "G2-744"
+      },
+      {
+       "lesson": "2:thermometer-celsius",
+       "n": 5,
+       "title": "Läs av termometern: plusgrader och minusgrader",
+       "type": "G2-902"
+      },
+      {
+       "lesson": "2:filter-water",
+       "n": 6,
+       "title": "Rent vatten: vi filtrerar",
+       "type": "G2-745"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-ljus-och-ljud",
+     "lesson": "1:shadows-near-far",
+     "n": 1,
+     "title": "Ljus och skugga",
+     "type": "G2-689",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:light-through-materials",
+       "n": 2,
+       "title": "Går ljuset igenom eller studsar det?",
+       "type": "G1-630"
+      },
+      {
+       "lesson": "1:mirrors-bounce-light",
+       "n": 3,
+       "title": "Ljuset studsar i spegeln",
+       "type": "G1-631"
+      },
+      {
+       "lesson": "1:vibrations-make-sound",
+       "n": 4,
+       "title": "Ljudstationer: så låter det",
+       "type": "G1-626"
+      },
+      {
+       "lesson": "1:cup-telephone",
+       "n": 5,
+       "title": "Burktelefonen: hör du mig?",
+       "type": "G1-628"
+      },
+      {
+       "lesson": "2:quiet-loud-sounds",
+       "n": 6,
+       "title": "Tysta och starka ljud",
+       "type": "G2-859"
+      },
+      {
+       "lesson": "1:sounds-from-moving-air",
+       "n": 7,
+       "title": "Ljud av luft: blåsa, vissla, tuta",
+       "type": "G1-161"
+      },
+      {
+       "lesson": "3:the-eye",
+       "n": 8,
+       "title": "Ögat och örat: så ser och hör vi",
+       "type": "G3-726"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-magneter-och-mekanismer",
+     "lesson": "3:what-magnets-pull",
+     "n": 1,
+     "title": "Vad drar magneten till sig?",
+     "type": "G3-585",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:magnet-poles",
+       "n": 2,
+       "title": "Magnetens poler",
+       "type": "G3-722"
+      },
+      {
+       "lesson": "2:simple-machines",
+       "n": 3,
+       "title": "Hävstång, hjul och lutande plan",
+       "type": "G2-746"
+      },
+      {
+       "lesson": "2:moving-picture-card",
+       "n": 4,
+       "title": "En bild som rör sig: hävarm och påsnit",
+       "type": "G2-020"
+      },
+      {
+       "lesson": "2:dance-program",
+       "n": 6,
+       "title": "Dansprogrammet: upprepa och felsök",
+       "type": "G2-021"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-material-och-konstruktion",
+     "lesson": "2:describe-materials",
+     "n": 1,
+     "title": "Vi beskriver material",
+     "type": "G2-584",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:best-material",
+       "n": 2,
+       "title": "Vilket tyg håller dig torr?",
+       "type": "G2-585"
+      },
+      {
+       "lesson": "2:tool-safety",
+       "n": 3,
+       "title": "Hammare, såg och kniv: så använder vi verktyg",
+       "type": "G2-699"
+      },
+      {
+       "lesson": "2:joining-materials",
+       "n": 4,
+       "title": "Limma, sy, spika, knyta: så sätter vi ihop material",
+       "type": "G2-022"
+      },
+      {
+       "lesson": "2:take-apart-build",
+       "n": 5,
+       "title": "Ta isär och bygg nytt",
+       "type": "G2-586"
+      },
+      {
+       "lesson": "2:sink-float",
+       "n": 6,
+       "title": "Lerbåten: formen avgör",
+       "type": "G2-382"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-smadjur-och-blommor",
+     "lesson": "2:plants-light-water",
+     "n": 1,
+     "title": "Krasseförsöket: behöver växter ljus och vatten?",
+     "type": "G2-903",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:plant-parts#rot-stjalk-blad-och-blomma",
+       "n": 2,
+       "title": "Rot, stjälk, blad och blomma: växtens delar och deras jobb",
+       "type": "G2-364"
+      },
+      {
+       "lesson": "2:life-cycles",
+       "n": 3,
+       "title": "Fjärilens livscykel",
+       "type": "G2-365"
+      },
+      {
+       "lesson": "2:small-animals-in-the-grass",
+       "n": 4,
+       "title": "Smådjur i gräset: håv och lupp",
+       "type": "G2-743"
+      },
+      {
+       "lesson": "2:meadow-plants",
+       "n": 5,
+       "title": "Ängens blommor",
+       "type": "G2-696"
+      },
+      {
+       "lesson": "2:be-a-pollinator",
+       "n": 6,
+       "title": "Blommor och bin: pollinering",
+       "type": "G2-601"
+      },
+      {
+       "lesson": "2:seeds-on-the-move",
+       "n": 7,
+       "title": "Frön på resa",
+       "type": "G2-600"
+      },
+      {
+       "lesson": "2:what-rots",
+       "n": 8,
+       "title": "Vad förmultnar? Vi gräver ner och gräver upp",
+       "type": "G2-023"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-lek-vatten-och-karta",
+     "lesson": "2:playground-games",
+     "n": 1,
+     "title": "Lekbanken: beskriv en rastlek så att andra kan leka den",
+     "type": "G2-024",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:water-skills",
+       "n": 2,
+       "title": "Vattenvana: doppa, flyta, glida, simma",
+       "type": "G2-025"
+      },
+      {
+       "lesson": "2:scooter-course",
+       "n": 4,
+       "title": "Banan med kickbike: hjälm, bromsa, sväng",
+       "type": "G2-681"
+      },
+      {
+       "lesson": "2:map-key-route",
+       "n": 5,
+       "title": "Orientering: hitta vägen med karta",
+       "type": "G2-833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-middle",
+   "grade": "2",
+   "subject": "science",
+   "time": "middle",
+   "slug": "kunskapskoll-no-ak-2",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "sv-2-no-skogen",
+     "lesson": "2:habitats-adaptations",
+     "n": 1,
+     "title": "Skogens våningar",
+     "type": "G3-712",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:animal-classes-coverings",
+       "n": 3,
+       "title": "Djurgrupper: päls, fjädrar eller fjäll?",
+       "type": "G1-201"
+      },
+      {
+       "lesson": "2:habitats-adaptations#anpassad-till-sin-plats-fotter",
+       "n": 4,
+       "title": "Anpassad till sin plats: fötter, päls och näbb",
+       "type": "G2-036"
+      },
+      {
+       "lesson": "2:forest-berries",
+       "n": 5,
+       "title": "Skogens bär: blåbär, lingon, hjortron och de vi låter vara",
+       "type": "G2-016"
+      },
+      {
+       "lesson": "2:food-chains",
+       "n": 6,
+       "title": "Vem äter vem? Näringskedjor i skogen",
+       "type": "G2-698"
+      },
+      {
+       "lesson": "2:forest-species-hunt",
+       "n": 7,
+       "title": "Fältstudie i skogen",
+       "type": "G2-742"
+      },
+      {
+       "lesson": "2:animal-signs-in-the-forest",
+       "n": 8,
+       "title": "Vem har varit här? Gnagda kottar och andra spår",
+       "type": "G2-017"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-skogen",
+     "lesson": "1:habitats-needs",
+     "n": 2,
+     "title": "Var djuren bor och vad de äter",
+     "type": "G1-202",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:animal-classes-coverings",
+       "n": 3,
+       "title": "Djurgrupper: päls, fjädrar eller fjäll?",
+       "type": "G1-201"
+      },
+      {
+       "lesson": "2:habitats-adaptations#anpassad-till-sin-plats-fotter",
+       "n": 4,
+       "title": "Anpassad till sin plats: fötter, päls och näbb",
+       "type": "G2-036"
+      },
+      {
+       "lesson": "2:forest-berries",
+       "n": 5,
+       "title": "Skogens bär: blåbär, lingon, hjortron och de vi låter vara",
+       "type": "G2-016"
+      },
+      {
+       "lesson": "2:food-chains",
+       "n": 6,
+       "title": "Vem äter vem? Näringskedjor i skogen",
+       "type": "G2-698"
+      },
+      {
+       "lesson": "2:forest-species-hunt",
+       "n": 7,
+       "title": "Fältstudie i skogen",
+       "type": "G2-742"
+      },
+      {
+       "lesson": "2:animal-signs-in-the-forest",
+       "n": 8,
+       "title": "Vem har varit här? Gnagda kottar och andra spår",
+       "type": "G2-017"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-kroppen-inuti-och-halsan",
+     "lesson": "2:organs-in-my-body",
+     "n": 1,
+     "title": "Hjärna, hjärta, lungor och mage: var sitter de?",
+     "type": "G2-018",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:protect-five-senses",
+       "n": 3,
+       "title": "Var rädd om dina sinnen",
+       "type": "G2-884"
+      },
+      {
+       "lesson": "2:why-we-sleep",
+       "n": 4,
+       "title": "Därför sover vi: min sömn i en vecka",
+       "type": "G2-019"
+      },
+      {
+       "lesson": "2:three-ways-healthy",
+       "n": 5,
+       "title": "Må bra på tre sätt: kroppen, tankarna, kompisarna",
+       "type": "G2-605"
+      },
+      {
+       "lesson": "2:nutrients-and-healthier-choices",
+       "n": 6,
+       "title": "Vad ger maten oss?",
+       "type": "G2-803"
+      },
+      {
+       "lesson": "2:plant-parts",
+       "n": 7,
+       "title": "Vilken del av växten äter vi?",
+       "type": "G2-363"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-kroppen-inuti-och-halsan",
+     "lesson": "2:germs-and-vaccines",
+     "n": 2,
+     "title": "Bakterier, virus och vaccin",
+     "type": "G2-800",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:protect-five-senses",
+       "n": 3,
+       "title": "Var rädd om dina sinnen",
+       "type": "G2-884"
+      },
+      {
+       "lesson": "2:why-we-sleep",
+       "n": 4,
+       "title": "Därför sover vi: min sömn i en vecka",
+       "type": "G2-019"
+      },
+      {
+       "lesson": "2:three-ways-healthy",
+       "n": 5,
+       "title": "Må bra på tre sätt: kroppen, tankarna, kompisarna",
+       "type": "G2-605"
+      },
+      {
+       "lesson": "2:nutrients-and-healthier-choices",
+       "n": 6,
+       "title": "Vad ger maten oss?",
+       "type": "G2-803"
+      },
+      {
+       "lesson": "2:plant-parts",
+       "n": 7,
+       "title": "Vilken del av växten äter vi?",
+       "type": "G2-363"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-vatten-och-luft",
+     "lesson": "2:air-takes-space",
+     "n": 1,
+     "title": "Luft är inte ingenting",
+     "type": "G2-682",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:melt-freeze-back",
+       "n": 3,
+       "title": "Smälta och stelna igen",
+       "type": "G2-596"
+      },
+      {
+       "lesson": "2:evaporation-diary",
+       "n": 4,
+       "title": "Vart tar vattnet vägen? Avdunstning",
+       "type": "G2-744"
+      },
+      {
+       "lesson": "2:thermometer-celsius",
+       "n": 5,
+       "title": "Läs av termometern: plusgrader och minusgrader",
+       "type": "G2-902"
+      },
+      {
+       "lesson": "2:filter-water",
+       "n": 6,
+       "title": "Rent vatten: vi filtrerar",
+       "type": "G2-745"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-vatten-och-luft",
+     "lesson": "3:changes-of-state#vattnet-byter-form",
+     "n": 2,
+     "title": "Vattnet byter form",
+     "type": "G3-719",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:melt-freeze-back",
+       "n": 3,
+       "title": "Smälta och stelna igen",
+       "type": "G2-596"
+      },
+      {
+       "lesson": "2:evaporation-diary",
+       "n": 4,
+       "title": "Vart tar vattnet vägen? Avdunstning",
+       "type": "G2-744"
+      },
+      {
+       "lesson": "2:thermometer-celsius",
+       "n": 5,
+       "title": "Läs av termometern: plusgrader och minusgrader",
+       "type": "G2-902"
+      },
+      {
+       "lesson": "2:filter-water",
+       "n": 6,
+       "title": "Rent vatten: vi filtrerar",
+       "type": "G2-745"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 57.5,
+    "of": 115,
+    "units": [
+     {
+      "unit": "sv-2-no-skogen",
+      "lastDay": 18
+     },
+     {
+      "unit": "sv-2-no-kroppen-inuti-och-halsan",
+      "lastDay": 28
+     },
+     {
+      "unit": "sv-2-no-vatten-och-luft",
+      "lastDay": 45
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-science-beginning",
+   "grade": "2",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "kunskapskoll-no-ak-2",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "sv-1-no-hosten-i-naturen",
+     "lesson": "1:same-spot-four-seasons",
+     "n": 1,
+     "title": "Vår ruta i naturen: samma plats fyra gånger",
+     "type": "G1-011",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:seasons",
+       "n": 2,
+       "title": "Årstiderna växlar",
+       "type": "K-322"
+      },
+      {
+       "lesson": "1:tree-parts",
+       "n": 3,
+       "title": "Trädets delar: lövträd och barrträd",
+       "type": "G1-754"
+      },
+      {
+       "lesson": "1:conifers",
+       "n": 4,
+       "title": "Gran, tall och en",
+       "type": "G1-951"
+      },
+      {
+       "lesson": "1:tree-leaves-fruits",
+       "n": 5,
+       "title": "Vilket träd är det? Löv, frukter och kottar",
+       "type": "G1-764"
+      },
+      {
+       "lesson": "1:mushrooms-look-never-taste",
+       "n": 6,
+       "title": "Svampar i skogen: titta men smaka inte",
+       "type": "G1-769"
+      },
+      {
+       "lesson": "K:seasons#djuren-pa-vintern",
+       "n": 7,
+       "title": "Djuren gör sig redo för vintern",
+       "type": "G1-753"
+      },
+      {
+       "lesson": "1:migrating-birds",
+       "n": 8,
+       "title": "Flyttfåglar och stannfåglar",
+       "type": "G1-952"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-kroppen-och-sinnena",
+     "lesson": "1:body-parts",
+     "n": 1,
+     "title": "Kroppens delar: skriv ordet",
+     "type": "G1-356",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:five-senses",
+       "n": 2,
+       "title": "Våra fem sinnen",
+       "type": "G1-357"
+      },
+      {
+       "lesson": "1:five-senses#ute-med-sinnena-jag-hor",
+       "n": 3,
+       "title": "Ute med sinnena: jag hör, jag ser, jag känner",
+       "type": "G1-361"
+      },
+      {
+       "lesson": "1:five-senses#sinnesstationer",
+       "n": 4,
+       "title": "Sinnesstationer: lukta, smaka, känna och lyssna",
+       "type": "G1-770"
+      },
+      {
+       "lesson": "1:healthy-habits",
+       "n": 5,
+       "title": "Rena händer och friska tänder",
+       "type": "G1-403"
+      },
+      {
+       "lesson": "1:healthy-habits#min-vecka-med-goda-vanor",
+       "n": 6,
+       "title": "Min vecka med goda vanor",
+       "type": "G1-405"
+      },
+      {
+       "lesson": "1:food-groups",
+       "n": 7,
+       "title": "Vi sorterar maten i grupper",
+       "type": "G1-207"
+      },
+      {
+       "lesson": "1:plate-model-lunch",
+       "n": 8,
+       "title": "Tallriksmodellen, sömn och rörelse",
+       "type": "G1-771"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-ljus-skugga-och-himmel",
+     "lesson": "1:see-with-light",
+     "n": 1,
+     "title": "Titthålet: kan man se i mörker?",
+     "type": "G1-629",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:day-night-sky",
+       "n": 2,
+       "title": "Himlen på dagen och på natten",
+       "type": "G1-636"
+      },
+      {
+       "lesson": "1:daylight-hours",
+       "n": 3,
+       "title": "Hur lång är dagen?",
+       "type": "G1-637"
+      },
+      {
+       "lesson": "1:moon-journal",
+       "n": 4,
+       "title": "Min dagbok om månen",
+       "type": "G1-635"
+      },
+      {
+       "lesson": "1:sun-earth-moon",
+       "n": 5,
+       "title": "Solen, jorden och månen",
+       "type": "G1-378"
+      },
+      {
+       "lesson": "1:sun-earth-moon#manen-vaxer-och-avtar",
+       "n": 6,
+       "title": "Månen växer och avtar",
+       "type": "G1-391"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-is-sno-och-vatten",
+     "lesson": "3:changes-of-state",
+     "n": 1,
+     "title": "Vatten som is, vatten och ånga",
+     "type": "G3-719",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:ice-melt-fastest",
+       "n": 2,
+       "title": "Var smälter isbiten fortast?",
+       "type": "G2-595"
+      },
+      {
+       "lesson": "1:weather",
+       "n": 3,
+       "title": "Vädret i dag och i veckan",
+       "type": "G1-362"
+      },
+      {
+       "lesson": "1:animal-tracks",
+       "n": 4,
+       "title": "Spår i snön: vem har gått här?",
+       "type": "G1-772"
+      },
+      {
+       "lesson": "1:winter-birds",
+       "n": 5,
+       "title": "Fåglar vid fågelbordet",
+       "type": "G1-957"
+      },
+      {
+       "lesson": "1:design-a-raft",
+       "n": 7,
+       "title": "Vi bygger en flotte",
+       "type": "G1-642"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-teknik-i-vardagen",
+     "lesson": "K:what-things-are-for#uppfinn-battre",
+     "n": 1,
+     "title": "Saker runt oss: vad är de till för?",
+     "type": "K-748",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:sort-by-property",
+       "n": 2,
+       "title": "Samma form, samma färg: vi sorterar efter egenskap",
+       "type": "G1-898"
+      },
+      {
+       "lesson": "1:materials-recycling",
+       "n": 3,
+       "title": "Vad är saken gjord av? Material och sortering",
+       "type": "G1-364"
+      },
+      {
+       "lesson": "1:deposit-return",
+       "n": 4,
+       "title": "Panta! Burkens och flaskans resa",
+       "type": "G1-012"
+      },
+      {
+       "lesson": "3:inventions",
+       "n": 5,
+       "title": "Telefonen, lampan och cykeln förr och nu",
+       "type": "G3-736"
+      },
+      {
+       "lesson": "1:hinge-lock-zipper",
+       "n": 6,
+       "title": "Hur öppnas den? Gångjärn, lås och dragkedja",
+       "type": "G1-013"
+      },
+      {
+       "lesson": "2:stable-tower",
+       "n": 7,
+       "title": "Vi bygger ett torn som står",
+       "type": "G2-700"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-djuren-hos-oss",
+     "lesson": "1:dog-cat-body-language",
+     "n": 1,
+     "title": "Vad visar hunden och katten?",
+     "type": "G1-768",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:pet-care",
+       "n": 2,
+       "title": "Så sköter vi ett husdjur",
+       "type": "G1-761"
+      },
+      {
+       "lesson": "1:farm-animal-families",
+       "n": 3,
+       "title": "Tupp, höna och kyckling: djurfamiljer på gården",
+       "type": "G1-014"
+      },
+      {
+       "lesson": "1:animal-products",
+       "n": 4,
+       "title": "Vad får vi från djuren?",
+       "type": "G1-751"
+      },
+      {
+       "lesson": "1:animal-parents",
+       "n": 5,
+       "title": "Hur tar djuren hand om sina ungar?",
+       "type": "G1-638"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-varen-i-naturen",
+     "lesson": "1:spring-flowers",
+     "n": 1,
+     "title": "Vårtecken: tussilago, blåsippa och vitsippa",
+     "type": "G1-765",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:plant-parts",
+       "n": 2,
+       "title": "Växtens delar",
+       "type": "G1-376"
+      },
+      {
+       "lesson": "1:sow-and-plant",
+       "n": 3,
+       "title": "Så och plantera: rädisor och ringblommor",
+       "type": "G1-955"
+      },
+      {
+       "lesson": "1:life-cycles",
+       "n": 4,
+       "title": "Vi sår och följer fröet",
+       "type": "G1-388"
+      },
+      {
+       "lesson": "1:life-cycles#fran-romklump-till-groda",
+       "n": 5,
+       "title": "Från romklump till groda",
+       "type": "G1-389"
+      },
+      {
+       "lesson": "1:life-cycles#fran-agg-till-hona",
+       "n": 6,
+       "title": "Från ägg till höna",
+       "type": "G1-203"
+      },
+      {
+       "lesson": "K:animal-babies",
+       "n": 7,
+       "title": "Djurungar på våren",
+       "type": "K-205"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-no-rorelse-lek-och-friluftsliv",
+     "lesson": "1:safe-in-the-gym",
+     "n": 3,
+     "title": "Trygg i idrottssalen: jag tänker på mig och andra",
+     "type": "G1-017",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:pack-for-a-trip",
+       "n": 4,
+       "title": "Packa för utflykten: kläder efter väder",
+       "type": "G1-018"
+      },
+      {
+       "lesson": "3:tick-check",
+       "n": 5,
+       "title": "Fästingkoll efter skogsturen",
+       "type": "G3-872"
+      },
+      {
+       "lesson": "1:ice-on-the-lake",
+       "n": 6,
+       "title": "Isen på sjön: en vuxen kollar alltid först",
+       "type": "G1-019"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-1"
+  },
+  {
+   "id": "year-2-social-end",
+   "grade": "2",
+   "subject": "social",
+   "time": "end",
+   "slug": "kunskapskoll-so-ak-2",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "sv-2-so-demokrati-barnkonventionen",
+     "lesson": "1:class-meeting",
+     "n": 1,
+     "title": "Klassråd och elevråd",
+     "type": "G1-773",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:class-agreement",
+       "n": 2,
+       "title": "Min åsikt, din åsikt: vi skriver en klassöverenskommelse",
+       "type": "G2-614"
+      },
+      {
+       "lesson": "K:rights-of-every-child#barnkonventionen",
+       "n": 4,
+       "title": "Barnkonventionen",
+       "type": "K-751"
+      },
+      {
+       "lesson": "2:equal-worth",
+       "n": 5,
+       "title": "Alla människors lika värde",
+       "type": "G2-748"
+      },
+      {
+       "lesson": "2:community-laws",
+       "n": 6,
+       "title": "Lagar som gäller alla",
+       "type": "G2-615"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-vanner-kanslor-och-natet",
+     "lesson": "2:good-friends-fix-a-friendship",
+     "n": 1,
+     "title": "En bra vän, och hur man lagar en vänskap",
+     "type": "G2-810",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:thoughts-feelings-i-message",
+       "n": 2,
+       "title": "Jag-budskap: säg vad du behöver",
+       "type": "G2-808"
+      },
+      {
+       "lesson": "2:reporting-or-tattling",
+       "n": 3,
+       "title": "Skvallra eller berätta?",
+       "type": "G2-817"
+      },
+      {
+       "lesson": "2:online-safety-requests",
+       "n": 4,
+       "title": "Nätvett: vad svarar jag?",
+       "type": "G2-816"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-sverige-pa-kartan",
+     "lesson": "2:cardinal-directions",
+     "n": 1,
+     "title": "Väderstrecken",
+     "type": "G2-369",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:map-key#karttecken",
+       "n": 2,
+       "title": "Kartans tecken och skala",
+       "type": "G1-379"
+      },
+      {
+       "lesson": "2:landform-model",
+       "n": 3,
+       "title": "Landskapet som modell i sandlådan",
+       "type": "G2-588"
+      },
+      {
+       "lesson": "2:sweden-nordic-map",
+       "n": 4,
+       "title": "Sverige på kartan",
+       "type": "G2-749"
+      },
+      {
+       "lesson": "2:nordic-neighbours",
+       "n": 5,
+       "title": "Nordens länder: huvudstad, språk och flagga",
+       "type": "G2-028"
+      },
+      {
+       "lesson": "2:landscapes-and-animals",
+       "n": 6,
+       "title": "Landskapen och landskapsdjuren",
+       "type": "G2-029"
+      },
+      {
+       "lesson": "2:continents",
+       "n": 7,
+       "title": "Jordgloben och världskartan",
+       "type": "G2-370"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-religionernas-berattelser",
+     "lesson": "2:abraham-three-religions",
+     "n": 2,
+     "title": "Abraham: en berättelse, tre religioner",
+     "type": "G2-030",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:religions-symbols-places",
+       "n": 3,
+       "title": "Islam: moskén, ramadan och id",
+       "type": "G2-751"
+      },
+      {
+       "lesson": "3:muhammad-and-the-quran",
+       "n": 4,
+       "title": "Muhammad och Koranen",
+       "type": "G2-031"
+      },
+      {
+       "lesson": "2:religions-symbols-places#judendomen",
+       "n": 5,
+       "title": "Judendomen: synagogan, sabbaten och pesach",
+       "type": "G2-751"
+      },
+      {
+       "lesson": "2:golden-rule",
+       "n": 6,
+       "title": "Den gyllene regeln",
+       "type": "G2-032"
+      },
+      {
+       "lesson": "2:local-church-long-ago",
+       "n": 7,
+       "title": "Kyrkan på hemorten förr i tiden",
+       "type": "G2-752"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-hemortens-historia",
+     "lesson": "2:places-change",
+     "n": 1,
+     "title": "Hur såg det ut här förr?",
+     "type": "G2-618",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:inventions#gamla-foremal",
+       "n": 2,
+       "title": "Gamla föremål berättar",
+       "type": "G3-736"
+      },
+      {
+       "lesson": "2:past-present-future",
+       "n": 3,
+       "title": "Dåtid, nutid och framtid",
+       "type": "G2-911"
+      },
+      {
+       "lesson": "2:old-photo-questions",
+       "n": 4,
+       "title": "Gamla bilder som källa",
+       "type": "G2-625"
+      },
+      {
+       "lesson": "2:school-hundred-years-ago",
+       "n": 5,
+       "title": "Skolan för hundra år sedan",
+       "type": "G2-033"
+      },
+      {
+       "lesson": "2:technology-then-now",
+       "n": 6,
+       "title": "Teknik förr och nu: prata, resa, leka",
+       "type": "G2-830"
+      },
+      {
+       "lesson": "2:make-a-timeline",
+       "n": 7,
+       "title": "Vi gör en tidslinje: ett liv, år för år",
+       "type": "G2-912"
+      },
+      {
+       "lesson": "2:family-relationships",
+       "n": 8,
+       "title": "Släktgåtor och släktforskning",
+       "type": "G2-362"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-pengar-och-arbete",
+     "lesson": "2:money-then-now",
+     "n": 1,
+     "title": "Pengar förr och nu",
+     "type": "G2-754",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:pocket-money",
+       "n": 2,
+       "title": "Veckopengen: räcker pengarna?",
+       "type": "G2-676"
+      },
+      {
+       "lesson": "1:prices-market",
+       "n": 3,
+       "title": "Vad kostar det?",
+       "type": "G1-670"
+      },
+      {
+       "lesson": "1:jobs-earning-money",
+       "n": 4,
+       "title": "Arbete och lön",
+       "type": "G1-667"
+      },
+      {
+       "lesson": "1:saving-goal",
+       "n": 5,
+       "title": "Spara till något",
+       "type": "G1-668"
+      },
+      {
+       "lesson": "2:producers-consumers",
+       "n": 6,
+       "title": "Göra, sälja och köpa",
+       "type": "G2-835"
+      },
+      {
+       "lesson": "2:ad-detective",
+       "n": 7,
+       "title": "Reklamdetektiven",
+       "type": "G2-677"
+      },
+      {
+       "lesson": "2:class-flea-market",
+       "n": 8,
+       "title": "Loppis i klassen",
+       "type": "G2-906"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-trafik-brand-och-hjalp",
+     "lesson": "2:road-signs",
+     "n": 1,
+     "title": "Vägmärken: varning, förbud, påbud",
+     "type": "G2-360",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:safe-by-bus",
+       "n": 2,
+       "title": "Säker på skolbussen",
+       "type": "G2-680"
+      },
+      {
+       "lesson": "2:fire-useful-dangerous",
+       "n": 3,
+       "title": "Eld: till nytta och till fara",
+       "type": "G2-684"
+      },
+      {
+       "lesson": "2:fire-protection-school",
+       "n": 4,
+       "title": "Utrymning: när larmet går i skolan",
+       "type": "G2-685"
+      },
+      {
+       "lesson": "2:doctor-or-dentist",
+       "n": 5,
+       "title": "Vårdcentral, tandläkare eller skolsköterska?",
+       "type": "G2-904"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-allemansratten-och-landskapet",
+     "lesson": "K:right-of-public-access#allemansratten",
+     "n": 1,
+     "title": "Allemansrätten: inte störa, inte förstöra",
+     "type": "K-746",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:natural-cultural-landscape",
+       "n": 2,
+       "title": "Natur- och kulturlandskapet runt skolan",
+       "type": "G2-753"
+      },
+      {
+       "lesson": "2:ice-age-traces",
+       "n": 4,
+       "title": "Spår av istiden",
+       "type": "G2-755"
+      },
+      {
+       "lesson": "2:land-that-rises",
+       "n": 5,
+       "title": "Landet som reser sig: båtringar mitt i skogen",
+       "type": "G2-035"
+      },
+      {
+       "lesson": "2:where-it-comes-from",
+       "n": 6,
+       "title": "Varifrån kommer maten?",
+       "type": "G3-718"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-middle",
+   "grade": "2",
+   "subject": "social",
+   "time": "middle",
+   "slug": "kunskapskoll-so-ak-2",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "sv-2-so-demokrati-barnkonventionen",
+     "lesson": "1:class-meeting",
+     "n": 1,
+     "title": "Klassråd och elevråd",
+     "type": "G1-773",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:rights-of-every-child#barnkonventionen",
+       "n": 4,
+       "title": "Barnkonventionen",
+       "type": "K-751"
+      },
+      {
+       "lesson": "2:equal-worth",
+       "n": 5,
+       "title": "Alla människors lika värde",
+       "type": "G2-748"
+      },
+      {
+       "lesson": "2:community-laws",
+       "n": 6,
+       "title": "Lagar som gäller alla",
+       "type": "G2-615"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-demokrati-barnkonventionen",
+     "lesson": "2:class-agreement",
+     "n": 2,
+     "title": "Min åsikt, din åsikt: vi skriver en klassöverenskommelse",
+     "type": "G2-614",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:rights-of-every-child#barnkonventionen",
+       "n": 4,
+       "title": "Barnkonventionen",
+       "type": "K-751"
+      },
+      {
+       "lesson": "2:equal-worth",
+       "n": 5,
+       "title": "Alla människors lika värde",
+       "type": "G2-748"
+      },
+      {
+       "lesson": "2:community-laws",
+       "n": 6,
+       "title": "Lagar som gäller alla",
+       "type": "G2-615"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-vanner-kanslor-och-natet",
+     "lesson": "2:good-friends-fix-a-friendship",
+     "n": 1,
+     "title": "En bra vän, och hur man lagar en vänskap",
+     "type": "G2-810",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:reporting-or-tattling",
+       "n": 3,
+       "title": "Skvallra eller berätta?",
+       "type": "G2-817"
+      },
+      {
+       "lesson": "2:online-safety-requests",
+       "n": 4,
+       "title": "Nätvett: vad svarar jag?",
+       "type": "G2-816"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-vanner-kanslor-och-natet",
+     "lesson": "2:thoughts-feelings-i-message",
+     "n": 2,
+     "title": "Jag-budskap: säg vad du behöver",
+     "type": "G2-808",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:reporting-or-tattling",
+       "n": 3,
+       "title": "Skvallra eller berätta?",
+       "type": "G2-817"
+      },
+      {
+       "lesson": "2:online-safety-requests",
+       "n": 4,
+       "title": "Nätvett: vad svarar jag?",
+       "type": "G2-816"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-sverige-pa-kartan",
+     "lesson": "2:cardinal-directions",
+     "n": 1,
+     "title": "Väderstrecken",
+     "type": "G2-369",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:map-key#karttecken",
+       "n": 2,
+       "title": "Kartans tecken och skala",
+       "type": "G1-379"
+      },
+      {
+       "lesson": "2:landform-model",
+       "n": 3,
+       "title": "Landskapet som modell i sandlådan",
+       "type": "G2-588"
+      },
+      {
+       "lesson": "2:sweden-nordic-map",
+       "n": 4,
+       "title": "Sverige på kartan",
+       "type": "G2-749"
+      },
+      {
+       "lesson": "2:nordic-neighbours",
+       "n": 5,
+       "title": "Nordens länder: huvudstad, språk och flagga",
+       "type": "G2-028"
+      },
+      {
+       "lesson": "2:landscapes-and-animals",
+       "n": 6,
+       "title": "Landskapen och landskapsdjuren",
+       "type": "G2-029"
+      },
+      {
+       "lesson": "2:continents",
+       "n": 7,
+       "title": "Jordgloben och världskartan",
+       "type": "G2-370"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-religionernas-berattelser",
+     "lesson": "2:abraham-three-religions",
+     "n": 2,
+     "title": "Abraham: en berättelse, tre religioner",
+     "type": "G2-030",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:religions-symbols-places",
+       "n": 3,
+       "title": "Islam: moskén, ramadan och id",
+       "type": "G2-751"
+      },
+      {
+       "lesson": "3:muhammad-and-the-quran",
+       "n": 4,
+       "title": "Muhammad och Koranen",
+       "type": "G2-031"
+      },
+      {
+       "lesson": "2:religions-symbols-places#judendomen",
+       "n": 5,
+       "title": "Judendomen: synagogan, sabbaten och pesach",
+       "type": "G2-751"
+      },
+      {
+       "lesson": "2:golden-rule",
+       "n": 6,
+       "title": "Den gyllene regeln",
+       "type": "G2-032"
+      },
+      {
+       "lesson": "2:local-church-long-ago",
+       "n": 7,
+       "title": "Kyrkan på hemorten förr i tiden",
+       "type": "G2-752"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 52.5,
+    "of": 105,
+    "units": [
+     {
+      "unit": "sv-2-so-demokrati-barnkonventionen",
+      "lastDay": 13
+     },
+     {
+      "unit": "sv-2-so-vanner-kanslor-och-natet",
+      "lastDay": 21
+     },
+     {
+      "unit": "sv-2-so-sverige-pa-kartan",
+      "lastDay": 36
+     },
+     {
+      "unit": "sv-2-so-religionernas-berattelser",
+      "lastDay": 50
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-social-beginning",
+   "grade": "2",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "kunskapskoll-so-ak-2",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "sv-1-so-vi-i-klassen",
+     "lesson": "K:me-and-a-friend#jag-och-min-klass",
+     "n": 1,
+     "title": "Det här är jag och min klass",
+     "type": "K-750",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:class-rules#vara-klassregler",
+       "n": 2,
+       "title": "Våra klassregler",
+       "type": "K-712"
+      },
+      {
+       "lesson": "1:rules-in-places",
+       "n": 3,
+       "title": "Regler hemma, i skolan och i badhuset",
+       "type": "G1-653"
+      },
+      {
+       "lesson": "K:class-vote#klassrad-vi-rostar",
+       "n": 4,
+       "title": "Klassråd: vi röstar",
+       "type": "K-726"
+      },
+      {
+       "lesson": "1:teasing-or-bullying",
+       "n": 6,
+       "title": "Lek, retas eller mobbning?",
+       "type": "G1-838"
+      },
+      {
+       "lesson": "3:good-and-bad-secrets",
+       "n": 7,
+       "title": "Min kropp är min",
+       "type": "G3-728"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-trafiken-och-skolvagen",
+     "lesson": "K:road-safety#har-ar-det-sakert-att",
+     "n": 2,
+     "title": "Här är det säkert att gå över",
+     "type": "G1-767",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:road-signs",
+       "n": 3,
+       "title": "Trafikmärken på vägen",
+       "type": "G1-384"
+      },
+      {
+       "lesson": "1:my-way-to-school-map",
+       "n": 4,
+       "title": "Min skolväg: en karta i huvudet",
+       "type": "G1-777"
+      },
+      {
+       "lesson": "1:be-seen-in-the-dark",
+       "n": 6,
+       "title": "Reflexen: syns du i mörkret?",
+       "type": "G1-758"
+      },
+      {
+       "lesson": "1:grown-ups-phone-number",
+       "n": 5,
+       "title": "Mitt nödkort: 112 och en vuxens nummer",
+       "type": "G1-950"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-hogtider-och-traditioner",
+     "lesson": "1:festivals-of-the-year",
+     "n": 1,
+     "title": "Årets högtider i rätt ordning",
+     "type": "G1-766",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:ask-someone-older#familjens-hogtider",
+       "n": 2,
+       "title": "Våra familjers högtider",
+       "type": "G1-774"
+      },
+      {
+       "lesson": "3:festivals-religions",
+       "n": 3,
+       "title": "Jul, id och chanukka",
+       "type": "G3-710"
+      },
+      {
+       "lesson": "1:advent-lucia-christmas",
+       "n": 4,
+       "title": "Advent, lucia och jul",
+       "type": "G1-775"
+      },
+      {
+       "lesson": "1:christmas-story",
+       "n": 5,
+       "title": "Julen: berättelsen om Jesus födelse",
+       "type": "G1-776"
+      },
+      {
+       "lesson": "1:family-celebrations-traditions",
+       "n": 6,
+       "title": "Så firar två familjer nyår",
+       "type": "G2-910"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-kanslor-kropp-och-skarm",
+     "lesson": "1:everyone-can",
+     "n": 3,
+     "title": "Vem får? Alla får! Flickor och pojkar",
+     "type": "G1-021",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:my-body-belongs-to-me",
+       "n": 5,
+       "title": "Min kropp: orden för kroppens delar",
+       "type": "G1-953"
+      },
+      {
+       "lesson": "1:media-in-my-day",
+       "n": 6,
+       "title": "Bok, ljudbok och skärm: min dag med medier",
+       "type": "G1-958"
+      },
+      {
+       "lesson": "1:online-feels-wrong-get-help",
+       "n": 7,
+       "title": "Något konstigt på nätet: så får jag hjälp",
+       "type": "G1-896"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-familj-forr-och-nu",
+     "lesson": "1:family-generations",
+     "n": 1,
+     "title": "Släktträd: tre generationer",
+     "type": "G1-385",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:family-generations#familjer-ser-olika-ut",
+       "n": 2,
+       "title": "Familjer ser olika ut",
+       "type": "G1-387"
+      },
+      {
+       "lesson": "1:school-play-long-ago",
+       "n": 4,
+       "title": "Barnen i Bullerbyn: livet förr",
+       "type": "G1-658"
+      },
+      {
+       "lesson": "1:home-hundred-years-ago",
+       "n": 5,
+       "title": "Hemma för hundra år sedan",
+       "type": "G1-022"
+      },
+      {
+       "lesson": "1:fact-or-fiction",
+       "n": 6,
+       "title": "Sant eller påhittat? En berättelse om förr",
+       "type": "G1-757"
+      },
+      {
+       "lesson": "1:my-timeline",
+       "n": 7,
+       "title": "Min tidslinje",
+       "type": "G1-756"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-naromradet-och-yrken",
+     "lesson": "1:map-key#naromradet-och-yrken",
+     "n": 1,
+     "title": "Kartan: platser sedda ovanifrån",
+     "type": "G1-379",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:where-in-the-classroom",
+       "n": 2,
+       "title": "Till vänster och till höger: en karta över klassrummet",
+       "type": "G1-852"
+      },
+      {
+       "lesson": "1:explore-the-neighbourhood",
+       "n": 3,
+       "title": "Upptäcktsfärd i närområdet",
+       "type": "G1-778"
+      },
+      {
+       "lesson": "1:our-town-places",
+       "n": 4,
+       "title": "Platser på vår ort och vad man gör där",
+       "type": "G1-959"
+      },
+      {
+       "lesson": "K:community-helpers#yrken-i-naromradet",
+       "n": 5,
+       "title": "Yrken i närområdet",
+       "type": "G2-687"
+      },
+      {
+       "lesson": "1:goods-services-near-far",
+       "n": 6,
+       "title": "En vara eller en tjänst?",
+       "type": "G1-666"
+      },
+      {
+       "lesson": "1:puddle-to-ocean",
+       "n": 7,
+       "title": "Från vattenpöl till hav",
+       "type": "G1-899"
+      },
+      {
+       "lesson": "1:caring-for-places",
+       "n": 8,
+       "title": "Vi är rädda om närområdet",
+       "type": "G2-695"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-varens-hogtider",
+     "lesson": "1:ramadan-and-eid",
+     "n": 1,
+     "title": "Ramadan och id al-fitr",
+     "type": "G1-023",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:easter-story-and-customs",
+       "n": 2,
+       "title": "Påsk: berättelsen om Jesus och seder i Sverige",
+       "type": "G1-024"
+      },
+      {
+       "lesson": "2:moses-and-pesach",
+       "n": 3,
+       "title": "Mose och pesach",
+       "type": "G1-025"
+      },
+      {
+       "lesson": "1:valborg-to-midsummer",
+       "n": 4,
+       "title": "Valborg, första maj, nationaldagen och midsommar",
+       "type": "G1-026"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-so-sverige-och-vara-platser",
+     "lesson": "1:sweden-first-map",
+     "n": 1,
+     "title": "Sverige på kartan: långt och smalt",
+     "type": "G1-027",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:flag-and-national-symbols",
+       "n": 2,
+       "title": "Flaggan, kungen och tre kronor",
+       "type": "G1-028"
+      },
+      {
+       "lesson": "1:landforms-water-weather",
+       "n": 3,
+       "title": "Fjäll, sjö, skog och storm: ord för landskap och väder",
+       "type": "G1-854"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-1"
   },
   {
    "id": "year-3-math-end",
@@ -3858,16 +8189,16 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:ask-and-summarize",
-       "n": 2,
-       "title": "Lyssna aktivt och återberätta",
-       "type": "G3-774"
-      },
-      {
        "lesson": "3:short-talk",
        "n": 4,
        "title": "Förbereda en presentation med stödord och bild",
        "type": "G3-776"
+      },
+      {
+       "lesson": "3:ask-and-summarize",
+       "n": 2,
+       "title": "Lyssna aktivt och återberätta",
+       "type": "G3-774"
       }
      ]
     },
@@ -4288,19 +8619,1919 @@
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
     }
    ]
+  },
+  {
+   "id": "year-3-science-end",
+   "grade": "3",
+   "subject": "science",
+   "time": "end",
+   "slug": "kunskapskoll-no-ak-3",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "sv-3-no-djur-i-sverige",
+     "lesson": "3:five-large-predators",
+     "n": 1,
+     "title": "De fem stora: björn, varg, lodjur, järv och kungsörn",
+     "type": "G3-021",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:forest-food-web",
+       "n": 2,
+       "title": "Näringsväven i skogen",
+       "type": "G3-713"
+      },
+      {
+       "lesson": "3:camouflage",
+       "n": 3,
+       "title": "Kamouflage: gömma sig och överleva",
+       "type": "G3-598"
+      },
+      {
+       "lesson": "3:migration-hibernation-dormancy",
+       "n": 4,
+       "title": "Flytta, sova, vara vaken: tre sätt att klara vintern",
+       "type": "G3-924"
+      },
+      {
+       "lesson": "3:species-that-came-back",
+       "n": 5,
+       "title": "Havsörnen och uttern kom tillbaka",
+       "type": "G3-022"
+      },
+      {
+       "lesson": "3:wolf-and-dog",
+       "n": 6,
+       "title": "Varg och hund: släkt men olika",
+       "type": "G3-928"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-no-kroppens-organ",
+     "lesson": "3:skeleton-muscles",
+     "n": 1,
+     "title": "Skelettet och musklerna",
+     "type": "G3-215",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:measure-pulse",
+       "n": 2,
+       "title": "Hjärtat och lungorna: vi känner pulsen",
+       "type": "G3-216"
+      },
+      {
+       "lesson": "3:lungs-and-breathing",
+       "n": 3,
+       "title": "Lungorna: vad händer när vi andas?",
+       "type": "G3-023"
+      },
+      {
+       "lesson": "3:way-of-the-food",
+       "n": 4,
+       "title": "Från mun till mage: maten i kroppen",
+       "type": "G3-217"
+      },
+      {
+       "lesson": "3:sleep-screens-play",
+       "n": 5,
+       "title": "Sömn, skärm och rörelse: ett dygn i färg",
+       "type": "G3-604"
+      },
+      {
+       "lesson": "2:healthy-habits-why",
+       "n": 6,
+       "title": "Må bra: mat, sömn, rörelse och vänner",
+       "type": "G2-379"
+      },
+      {
+       "lesson": "3:first-aid-small-injuries",
+       "n": 7,
+       "title": "Första hjälpen vid små skador",
+       "type": "G3-887"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-no-amnen-och-blandningar",
+     "lesson": "3:states-of-matter-changes",
+     "n": 1,
+     "title": "Fast, flytande eller gas?",
+     "type": "G3-919",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:mixing-substances",
+       "n": 2,
+       "title": "Bubblor eller lager? Vi blandar fyra ämnen",
+       "type": "G3-024"
+      },
+      {
+       "lesson": "3:separate-a-mixture",
+       "n": 3,
+       "title": "Dela upp blandningen: gem, sand och salt",
+       "type": "G3-025"
+      },
+      {
+       "lesson": "3:investigation",
+       "n": 4,
+       "title": "Min labbrapport: fråga, gissa, pröva, berätta",
+       "type": "G3-400"
+      },
+      {
+       "lesson": "3:water-pollution",
+       "n": 5,
+       "title": "Vad får inte hamna i avloppet?",
+       "type": "G3-886"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-no-kraft-och-rorelse",
+     "lesson": "3:gravity-falling-balls",
+     "n": 1,
+     "title": "Tyngdkraften drar allt mot marken",
+     "type": "G3-218",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:balance-devices",
+       "n": 2,
+       "title": "Balans och tyngdpunkt",
+       "type": "G3-422"
+      },
+      {
+       "lesson": "3:balanced-forces",
+       "n": 3,
+       "title": "Dragkamp: när krafterna är lika stora",
+       "type": "G3-581"
+      },
+      {
+       "lesson": "3:friction",
+       "n": 4,
+       "title": "Friktion: halt eller strävt?",
+       "type": "G3-583"
+      },
+      {
+       "lesson": "3:predict-the-swing",
+       "n": 5,
+       "title": "Gungan: hur ofta svänger den?",
+       "type": "G3-582"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-no-rymden",
+     "lesson": "2:day-and-night",
+     "n": 1,
+     "title": "Jorden snurrar: dag och natt",
+     "type": "G2-368",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:polar-night-midnight-sun",
+       "n": 2,
+       "title": "Midnattssol i Kiruna, korta dagar i Malmö",
+       "type": "G3-026"
+      },
+      {
+       "lesson": "2:moon-phases",
+       "n": 3,
+       "title": "Månens faser",
+       "type": "G2-367"
+      },
+      {
+       "lesson": "3:models-sun-earth-moon",
+       "n": 4,
+       "title": "Vad går runt vad? Modell av solen, jorden och månen",
+       "type": "G3-916"
+      },
+      {
+       "lesson": "3:planets",
+       "n": 5,
+       "title": "Planeterna i solsystemet",
+       "type": "G3-394"
+      },
+      {
+       "lesson": "3:people-in-space-timeline",
+       "n": 6,
+       "title": "Människan i rymden",
+       "type": "G3-220"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-no-programmering-och-teknik",
+     "lesson": "3:computer-in-out-store",
+     "n": 1,
+     "title": "Datorns delar: in, ut och spara",
+     "type": "G3-221",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:controlled-by-a-program",
+       "n": 2,
+       "title": "Saker som styrs av program",
+       "type": "G3-222"
+      },
+      {
+       "lesson": "3:input-processing-output",
+       "n": 3,
+       "title": "In, bearbeta, ut: pantautomaten",
+       "type": "G3-209"
+      },
+      {
+       "lesson": "3:program-a-traffic-light",
+       "n": 4,
+       "title": "Vi programmerar ett trafikljus",
+       "type": "G3-223"
+      },
+      {
+       "lesson": "3:electric-circuit",
+       "n": 5,
+       "title": "En sluten krets: när lyser lampan?",
+       "type": "G3-723"
+      },
+      {
+       "lesson": "3:electricity-safety",
+       "n": 6,
+       "title": "Säker med el och på nätet",
+       "type": "G3-724"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-no-vi-konstruerar",
+     "lesson": "3:bridge-types",
+     "n": 1,
+     "title": "Balkbro, bågbro, fackverksbro, hängbro",
+     "type": "G3-420",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:paper-profiles",
+       "n": 2,
+       "title": "Papper blir starkt: vik, rulla, vecka",
+       "type": "G3-421"
+      },
+      {
+       "lesson": "3:how-a-device-works",
+       "n": 3,
+       "title": "Ringklocka och ficklampa: så fungerar de",
+       "type": "G3-428"
+      },
+      {
+       "lesson": "3:washboard-to-machine",
+       "n": 4,
+       "title": "Från tvättbräda till tvättmaskin",
+       "type": "G3-426"
+      },
+      {
+       "lesson": "3:improve-the-school-bag",
+       "n": 5,
+       "title": "En bättre skolväska",
+       "type": "G3-027"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-no-sjon-och-havet",
+     "lesson": "3:water-cycle",
+     "n": 1,
+     "title": "Vattnets kretslopp",
+     "type": "G3-385",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:life-in-a-lake",
+       "n": 2,
+       "title": "Livet i sjön",
+       "type": "G3-224"
+      },
+      {
+       "lesson": "3:animals-in-water",
+       "n": 3,
+       "title": "Gädda, groda, trollslända: andas under vattnet",
+       "type": "G3-412"
+      },
+      {
+       "lesson": "3:life-by-the-sea",
+       "n": 4,
+       "title": "Livet vid havet",
+       "type": "G3-225"
+      },
+      {
+       "lesson": "3:life-cycles-compare",
+       "n": 5,
+       "title": "Grodan och fjärilen: två livscykler",
+       "type": "G3-393"
+      },
+      {
+       "lesson": "3:flower-parts",
+       "n": 6,
+       "title": "Blommans delar",
+       "type": "G3-392"
+      },
+      {
+       "lesson": "3:linnaeus",
+       "n": 7,
+       "title": "Carl von Linné gav växter och djur namn",
+       "type": "G3-028"
+      },
+      {
+       "lesson": "3:pond-dipping-field-sheet",
+       "n": 8,
+       "title": "Håvning vid stranden: en fältstudie",
+       "type": "G3-226"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-no-friluftsliv-och-karta",
+     "lesson": "3:compass-and-sun",
+     "n": 1,
+     "title": "Kompassen och solen: var är norr?",
+     "type": "G3-432",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:orienteering-schoolyard",
+       "n": 2,
+       "title": "Orientering på skolgården: passa kartan",
+       "type": "G3-029"
+      },
+      {
+       "lesson": "3:map-types",
+       "n": 3,
+       "title": "Vilken karta hjälper mig?",
+       "type": "G3-888"
+      },
+      {
+       "lesson": "3:plan-an-outing",
+       "n": 4,
+       "title": "Vi planerar friluftsdagen",
+       "type": "G3-030"
+      },
+      {
+       "lesson": "3:active-leisure-nearby",
+       "n": 5,
+       "title": "Röra på sig nära hemma: vad finns här?",
+       "type": "G3-200"
+      },
+      {
+       "lesson": "3:emergency-at-the-water",
+       "n": 6,
+       "title": "Hjälp vid vattnet: förläng armen",
+       "type": "G3-031"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-3-science-middle",
+   "grade": "3",
+   "subject": "science",
+   "time": "middle",
+   "slug": "kunskapskoll-no-ak-3",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "sv-3-no-djur-i-sverige",
+     "lesson": "3:five-large-predators",
+     "n": 1,
+     "title": "De fem stora: björn, varg, lodjur, järv och kungsörn",
+     "type": "G3-021",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:camouflage",
+       "n": 3,
+       "title": "Kamouflage: gömma sig och överleva",
+       "type": "G3-598"
+      },
+      {
+       "lesson": "3:migration-hibernation-dormancy",
+       "n": 4,
+       "title": "Flytta, sova, vara vaken: tre sätt att klara vintern",
+       "type": "G3-924"
+      },
+      {
+       "lesson": "3:species-that-came-back",
+       "n": 5,
+       "title": "Havsörnen och uttern kom tillbaka",
+       "type": "G3-022"
+      },
+      {
+       "lesson": "3:wolf-and-dog",
+       "n": 6,
+       "title": "Varg och hund: släkt men olika",
+       "type": "G3-928"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-no-djur-i-sverige",
+     "lesson": "3:forest-food-web",
+     "n": 2,
+     "title": "Näringsväven i skogen",
+     "type": "G3-713",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:camouflage",
+       "n": 3,
+       "title": "Kamouflage: gömma sig och överleva",
+       "type": "G3-598"
+      },
+      {
+       "lesson": "3:migration-hibernation-dormancy",
+       "n": 4,
+       "title": "Flytta, sova, vara vaken: tre sätt att klara vintern",
+       "type": "G3-924"
+      },
+      {
+       "lesson": "3:species-that-came-back",
+       "n": 5,
+       "title": "Havsörnen och uttern kom tillbaka",
+       "type": "G3-022"
+      },
+      {
+       "lesson": "3:wolf-and-dog",
+       "n": 6,
+       "title": "Varg och hund: släkt men olika",
+       "type": "G3-928"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-no-kroppens-organ",
+     "lesson": "3:skeleton-muscles",
+     "n": 1,
+     "title": "Skelettet och musklerna",
+     "type": "G3-215",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:lungs-and-breathing",
+       "n": 3,
+       "title": "Lungorna: vad händer när vi andas?",
+       "type": "G3-023"
+      },
+      {
+       "lesson": "3:way-of-the-food",
+       "n": 4,
+       "title": "Från mun till mage: maten i kroppen",
+       "type": "G3-217"
+      },
+      {
+       "lesson": "3:sleep-screens-play",
+       "n": 5,
+       "title": "Sömn, skärm och rörelse: ett dygn i färg",
+       "type": "G3-604"
+      },
+      {
+       "lesson": "2:healthy-habits-why",
+       "n": 6,
+       "title": "Må bra: mat, sömn, rörelse och vänner",
+       "type": "G2-379"
+      },
+      {
+       "lesson": "3:first-aid-small-injuries",
+       "n": 7,
+       "title": "Första hjälpen vid små skador",
+       "type": "G3-887"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-no-kroppens-organ",
+     "lesson": "3:measure-pulse",
+     "n": 2,
+     "title": "Hjärtat och lungorna: vi känner pulsen",
+     "type": "G3-216",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:lungs-and-breathing",
+       "n": 3,
+       "title": "Lungorna: vad händer när vi andas?",
+       "type": "G3-023"
+      },
+      {
+       "lesson": "3:way-of-the-food",
+       "n": 4,
+       "title": "Från mun till mage: maten i kroppen",
+       "type": "G3-217"
+      },
+      {
+       "lesson": "3:sleep-screens-play",
+       "n": 5,
+       "title": "Sömn, skärm och rörelse: ett dygn i färg",
+       "type": "G3-604"
+      },
+      {
+       "lesson": "2:healthy-habits-why",
+       "n": 6,
+       "title": "Må bra: mat, sömn, rörelse och vänner",
+       "type": "G2-379"
+      },
+      {
+       "lesson": "3:first-aid-small-injuries",
+       "n": 7,
+       "title": "Första hjälpen vid små skador",
+       "type": "G3-887"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-no-amnen-och-blandningar",
+     "lesson": "3:states-of-matter-changes",
+     "n": 1,
+     "title": "Fast, flytande eller gas?",
+     "type": "G3-919",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:mixing-substances",
+       "n": 2,
+       "title": "Bubblor eller lager? Vi blandar fyra ämnen",
+       "type": "G3-024"
+      },
+      {
+       "lesson": "3:separate-a-mixture",
+       "n": 3,
+       "title": "Dela upp blandningen: gem, sand och salt",
+       "type": "G3-025"
+      },
+      {
+       "lesson": "3:investigation",
+       "n": 4,
+       "title": "Min labbrapport: fråga, gissa, pröva, berätta",
+       "type": "G3-400"
+      },
+      {
+       "lesson": "3:water-pollution",
+       "n": 5,
+       "title": "Vad får inte hamna i avloppet?",
+       "type": "G3-886"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-no-kraft-och-rorelse",
+     "lesson": "3:gravity-falling-balls",
+     "n": 1,
+     "title": "Tyngdkraften drar allt mot marken",
+     "type": "G3-218",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:balance-devices",
+       "n": 2,
+       "title": "Balans och tyngdpunkt",
+       "type": "G3-422"
+      },
+      {
+       "lesson": "3:balanced-forces",
+       "n": 3,
+       "title": "Dragkamp: när krafterna är lika stora",
+       "type": "G3-581"
+      },
+      {
+       "lesson": "3:friction",
+       "n": 4,
+       "title": "Friktion: halt eller strävt?",
+       "type": "G3-583"
+      },
+      {
+       "lesson": "3:predict-the-swing",
+       "n": 5,
+       "title": "Gungan: hur ofta svänger den?",
+       "type": "G3-582"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 56.5,
+    "of": 113,
+    "units": [
+     {
+      "unit": "sv-3-no-djur-i-sverige",
+      "lastDay": 9
+     },
+     {
+      "unit": "sv-3-no-kroppens-organ",
+      "lastDay": 24
+     },
+     {
+      "unit": "sv-3-no-amnen-och-blandningar",
+      "lastDay": 34
+     },
+     {
+      "unit": "sv-3-no-kraft-och-rorelse",
+      "lastDay": 49
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-science-beginning",
+   "grade": "3",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "kunskapskoll-no-ak-3",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "sv-2-no-skogen",
+     "lesson": "2:habitats-adaptations",
+     "n": 1,
+     "title": "Skogens våningar",
+     "type": "G3-712",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:habitats-needs",
+       "n": 2,
+       "title": "Var djuren bor och vad de äter",
+       "type": "G1-202"
+      },
+      {
+       "lesson": "1:animal-classes-coverings",
+       "n": 3,
+       "title": "Djurgrupper: päls, fjädrar eller fjäll?",
+       "type": "G1-201"
+      },
+      {
+       "lesson": "2:habitats-adaptations#anpassad-till-sin-plats-fotter",
+       "n": 4,
+       "title": "Anpassad till sin plats: fötter, päls och näbb",
+       "type": "G2-036"
+      },
+      {
+       "lesson": "2:forest-berries",
+       "n": 5,
+       "title": "Skogens bär: blåbär, lingon, hjortron och de vi låter vara",
+       "type": "G2-016"
+      },
+      {
+       "lesson": "2:food-chains",
+       "n": 6,
+       "title": "Vem äter vem? Näringskedjor i skogen",
+       "type": "G2-698"
+      },
+      {
+       "lesson": "2:forest-species-hunt",
+       "n": 7,
+       "title": "Fältstudie i skogen",
+       "type": "G2-742"
+      },
+      {
+       "lesson": "2:animal-signs-in-the-forest",
+       "n": 8,
+       "title": "Vem har varit här? Gnagda kottar och andra spår",
+       "type": "G2-017"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-kroppen-inuti-och-halsan",
+     "lesson": "2:organs-in-my-body",
+     "n": 1,
+     "title": "Hjärna, hjärta, lungor och mage: var sitter de?",
+     "type": "G2-018",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:germs-and-vaccines",
+       "n": 2,
+       "title": "Bakterier, virus och vaccin",
+       "type": "G2-800"
+      },
+      {
+       "lesson": "2:protect-five-senses",
+       "n": 3,
+       "title": "Var rädd om dina sinnen",
+       "type": "G2-884"
+      },
+      {
+       "lesson": "2:why-we-sleep",
+       "n": 4,
+       "title": "Därför sover vi: min sömn i en vecka",
+       "type": "G2-019"
+      },
+      {
+       "lesson": "2:three-ways-healthy",
+       "n": 5,
+       "title": "Må bra på tre sätt: kroppen, tankarna, kompisarna",
+       "type": "G2-605"
+      },
+      {
+       "lesson": "2:nutrients-and-healthier-choices",
+       "n": 6,
+       "title": "Vad ger maten oss?",
+       "type": "G2-803"
+      },
+      {
+       "lesson": "2:plant-parts",
+       "n": 7,
+       "title": "Vilken del av växten äter vi?",
+       "type": "G2-363"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-vatten-och-luft",
+     "lesson": "2:air-takes-space",
+     "n": 1,
+     "title": "Luft är inte ingenting",
+     "type": "G2-682",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:changes-of-state#vattnet-byter-form",
+       "n": 2,
+       "title": "Vattnet byter form",
+       "type": "G3-719"
+      },
+      {
+       "lesson": "2:melt-freeze-back",
+       "n": 3,
+       "title": "Smälta och stelna igen",
+       "type": "G2-596"
+      },
+      {
+       "lesson": "2:evaporation-diary",
+       "n": 4,
+       "title": "Vart tar vattnet vägen? Avdunstning",
+       "type": "G2-744"
+      },
+      {
+       "lesson": "2:thermometer-celsius",
+       "n": 5,
+       "title": "Läs av termometern: plusgrader och minusgrader",
+       "type": "G2-902"
+      },
+      {
+       "lesson": "2:filter-water",
+       "n": 6,
+       "title": "Rent vatten: vi filtrerar",
+       "type": "G2-745"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-ljus-och-ljud",
+     "lesson": "1:shadows-near-far",
+     "n": 1,
+     "title": "Ljus och skugga",
+     "type": "G2-689",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:light-through-materials",
+       "n": 2,
+       "title": "Går ljuset igenom eller studsar det?",
+       "type": "G1-630"
+      },
+      {
+       "lesson": "1:mirrors-bounce-light",
+       "n": 3,
+       "title": "Ljuset studsar i spegeln",
+       "type": "G1-631"
+      },
+      {
+       "lesson": "1:vibrations-make-sound",
+       "n": 4,
+       "title": "Ljudstationer: så låter det",
+       "type": "G1-626"
+      },
+      {
+       "lesson": "1:cup-telephone",
+       "n": 5,
+       "title": "Burktelefonen: hör du mig?",
+       "type": "G1-628"
+      },
+      {
+       "lesson": "2:quiet-loud-sounds",
+       "n": 6,
+       "title": "Tysta och starka ljud",
+       "type": "G2-859"
+      },
+      {
+       "lesson": "1:sounds-from-moving-air",
+       "n": 7,
+       "title": "Ljud av luft: blåsa, vissla, tuta",
+       "type": "G1-161"
+      },
+      {
+       "lesson": "3:the-eye",
+       "n": 8,
+       "title": "Ögat och örat: så ser och hör vi",
+       "type": "G3-726"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-magneter-och-mekanismer",
+     "lesson": "3:what-magnets-pull",
+     "n": 1,
+     "title": "Vad drar magneten till sig?",
+     "type": "G3-585",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:magnet-poles",
+       "n": 2,
+       "title": "Magnetens poler",
+       "type": "G3-722"
+      },
+      {
+       "lesson": "2:simple-machines",
+       "n": 3,
+       "title": "Hävstång, hjul och lutande plan",
+       "type": "G2-746"
+      },
+      {
+       "lesson": "2:moving-picture-card",
+       "n": 4,
+       "title": "En bild som rör sig: hävarm och påsnit",
+       "type": "G2-020"
+      },
+      {
+       "lesson": "2:dance-program",
+       "n": 6,
+       "title": "Dansprogrammet: upprepa och felsök",
+       "type": "G2-021"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-material-och-konstruktion",
+     "lesson": "2:describe-materials",
+     "n": 1,
+     "title": "Vi beskriver material",
+     "type": "G2-584",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:best-material",
+       "n": 2,
+       "title": "Vilket tyg håller dig torr?",
+       "type": "G2-585"
+      },
+      {
+       "lesson": "2:tool-safety",
+       "n": 3,
+       "title": "Hammare, såg och kniv: så använder vi verktyg",
+       "type": "G2-699"
+      },
+      {
+       "lesson": "2:joining-materials",
+       "n": 4,
+       "title": "Limma, sy, spika, knyta: så sätter vi ihop material",
+       "type": "G2-022"
+      },
+      {
+       "lesson": "2:take-apart-build",
+       "n": 5,
+       "title": "Ta isär och bygg nytt",
+       "type": "G2-586"
+      },
+      {
+       "lesson": "2:sink-float",
+       "n": 6,
+       "title": "Lerbåten: formen avgör",
+       "type": "G2-382"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-smadjur-och-blommor",
+     "lesson": "2:plants-light-water",
+     "n": 1,
+     "title": "Krasseförsöket: behöver växter ljus och vatten?",
+     "type": "G2-903",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:plant-parts#rot-stjalk-blad-och-blomma",
+       "n": 2,
+       "title": "Rot, stjälk, blad och blomma: växtens delar och deras jobb",
+       "type": "G2-364"
+      },
+      {
+       "lesson": "2:life-cycles",
+       "n": 3,
+       "title": "Fjärilens livscykel",
+       "type": "G2-365"
+      },
+      {
+       "lesson": "2:small-animals-in-the-grass",
+       "n": 4,
+       "title": "Smådjur i gräset: håv och lupp",
+       "type": "G2-743"
+      },
+      {
+       "lesson": "2:meadow-plants",
+       "n": 5,
+       "title": "Ängens blommor",
+       "type": "G2-696"
+      },
+      {
+       "lesson": "2:be-a-pollinator",
+       "n": 6,
+       "title": "Blommor och bin: pollinering",
+       "type": "G2-601"
+      },
+      {
+       "lesson": "2:seeds-on-the-move",
+       "n": 7,
+       "title": "Frön på resa",
+       "type": "G2-600"
+      },
+      {
+       "lesson": "2:what-rots",
+       "n": 8,
+       "title": "Vad förmultnar? Vi gräver ner och gräver upp",
+       "type": "G2-023"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-no-lek-vatten-och-karta",
+     "lesson": "2:playground-games",
+     "n": 1,
+     "title": "Lekbanken: beskriv en rastlek så att andra kan leka den",
+     "type": "G2-024",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:water-skills",
+       "n": 2,
+       "title": "Vattenvana: doppa, flyta, glida, simma",
+       "type": "G2-025"
+      },
+      {
+       "lesson": "2:scooter-course",
+       "n": 4,
+       "title": "Banan med kickbike: hjälm, bromsa, sväng",
+       "type": "G2-681"
+      },
+      {
+       "lesson": "2:map-key-route",
+       "n": 5,
+       "title": "Orientering: hitta vägen med karta",
+       "type": "G2-833"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-2"
+  },
+  {
+   "id": "year-3-social-end",
+   "grade": "3",
+   "subject": "social",
+   "time": "end",
+   "slug": "kunskapskoll-so-ak-3",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "sv-3-so-stenaldern",
+     "lesson": "3:primary-secondary",
+     "n": 1,
+     "title": "Källor: spår, ting och berättelser från förr",
+     "type": "G3-735",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:first-humans",
+       "n": 2,
+       "title": "De första människorna",
+       "type": "G3-230"
+      },
+      {
+       "lesson": "3:ice-melts-first-people-north",
+       "n": 3,
+       "title": "Istiden tar slut och Norden befolkas",
+       "type": "G3-231"
+      },
+      {
+       "lesson": "3:stone-age",
+       "n": 4,
+       "title": "Från jägare till bönder",
+       "type": "G3-734"
+      },
+      {
+       "lesson": "3:megalith-graves",
+       "n": 5,
+       "title": "Dösar och gånggrifter: stora stenar som minns",
+       "type": "G3-032"
+      },
+      {
+       "lesson": "3:timeline-decades",
+       "n": 6,
+       "title": "År, årtionde, århundrade",
+       "type": "G3-733"
+      },
+      {
+       "lesson": "3:timeline-thousands-of-years",
+       "n": 7,
+       "title": "Tidslinjen: hundratals och tusentals år",
+       "type": "G3-232"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-so-bronsalder-jarnalder-vikingar",
+     "lesson": "3:bronze-age-rock-carvings",
+     "n": 1,
+     "title": "Bronsåldern: brons och hällristningar",
+     "type": "G3-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:runes-younger-futhark",
+       "n": 2,
+       "title": "Järnåldern: gårdar och runor",
+       "type": "G3-234"
+      },
+      {
+       "lesson": "3:creation-myths-norse-greek",
+       "n": 4,
+       "title": "Så skapades världen: nordisk och grekisk myt",
+       "type": "G3-033"
+      },
+      {
+       "lesson": "3:thor-gets-his-hammer-back",
+       "n": 5,
+       "title": "När Tor blev av med sin hammare",
+       "type": "G3-034"
+      },
+      {
+       "lesson": "3:norse-and-greek-gods",
+       "n": 6,
+       "title": "Nordisk och grekisk mytologi",
+       "type": "G3-236"
+      },
+      {
+       "lesson": "3:greek-myth-icarus",
+       "n": 7,
+       "title": "Ikaros flyger för nära solen",
+       "type": "G3-035"
+      },
+      {
+       "lesson": "3:sami-stories-and-beliefs",
+       "n": 8,
+       "title": "Samiska berättelser och samisk religion",
+       "type": "G3-237"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-so-sa-styrs-sverige",
+     "lesson": "3:childrens-rights",
+     "n": 1,
+     "title": "Barnkonventionen är svensk lag",
+     "type": "G3-708",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:human-rights-why",
+       "n": 2,
+       "title": "Varför har vi mänskliga rättigheter?",
+       "type": "G3-036"
+      },
+      {
+       "lesson": "3:riksdag-government-king",
+       "n": 3,
+       "title": "Riksdagen, regeringen och kungen",
+       "type": "G3-037"
+      },
+      {
+       "lesson": "3:mayor-and-council",
+       "n": 4,
+       "title": "Kommunen bestämmer: skolor, lekplatser och bibliotek",
+       "type": "G3-415"
+      },
+      {
+       "lesson": "3:taxes-pay-together",
+       "n": 5,
+       "title": "Skatt: vi delar på det vi behöver",
+       "type": "G3-038"
+      },
+      {
+       "lesson": "3:freedom-of-opinion",
+       "n": 6,
+       "title": "Tycka och tala fritt, men inte vad som helst",
+       "type": "G3-039"
+      },
+      {
+       "lesson": "2:five-national-minorities",
+       "n": 7,
+       "title": "Sveriges fem nationella minoriteter",
+       "type": "G3-040"
+      },
+      {
+       "lesson": "3:nonprofits-civic-groups",
+       "n": 8,
+       "title": "Föreningar: vi gör det tillsammans",
+       "type": "G3-898"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-so-trygghet-i-samhallet",
+     "lesson": "3:who-helps-in-society",
+     "n": 1,
+     "title": "Samhällets viktiga funktioner",
+     "type": "G3-238",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:fire-escape-plan",
+       "n": 3,
+       "title": "Om det brinner",
+       "type": "G3-607"
+      },
+      {
+       "lesson": "3:cycling-signs-and-rules",
+       "n": 4,
+       "title": "Cykla: skyltar och regler",
+       "type": "G3-214"
+      },
+      {
+       "lesson": "3:anticipate-traffic-dangers",
+       "n": 5,
+       "title": "Döda vinkeln: tänk före i trafiken",
+       "type": "G3-732"
+      },
+      {
+       "lesson": "3:respond-to-bullying",
+       "n": 6,
+       "title": "Mobbning och nätmobbning: vad gör vi?",
+       "type": "G3-969"
+      },
+      {
+       "lesson": "3:media-safety",
+       "n": 7,
+       "title": "Trygg på nätet",
+       "type": "G3-882"
+      },
+      {
+       "lesson": "3:check-sources",
+       "n": 8,
+       "title": "Kan man lita på det?",
+       "type": "G3-468"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-so-varlden-och-flytten",
+     "lesson": "3:continents-oceans",
+     "n": 1,
+     "title": "Världsdelar och världshav",
+     "type": "G3-396",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:map-scale",
+       "n": 2,
+       "title": "Skala: från modell till karta",
+       "type": "G3-729"
+      },
+      {
+       "lesson": "3:climates-of-the-world",
+       "n": 3,
+       "title": "Varmt, kallt, torrt, blött: klimat i världen",
+       "type": "G3-865"
+      },
+      {
+       "lesson": "3:why-people-move",
+       "n": 4,
+       "title": "Människor flyttar",
+       "type": "G3-239"
+      },
+      {
+       "lesson": "3:emigration-to-america",
+       "n": 5,
+       "title": "När svenskarna flyttade till Amerika",
+       "type": "G3-041"
+      },
+      {
+       "lesson": "3:landscape-types-of-sweden",
+       "n": 6,
+       "title": "Fjäll, skog, slätt och kust: Sveriges natur",
+       "type": "G3-042"
+      },
+      {
+       "lesson": "3:where-people-live-sweden",
+       "n": 7,
+       "title": "Var bor människorna?",
+       "type": "G3-240"
+      },
+      {
+       "lesson": "3:news-five-questions",
+       "n": 8,
+       "title": "Nyheter för barn",
+       "type": "G3-241"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-so-hallbar-framtid",
+     "lesson": "3:energy-sources",
+     "n": 1,
+     "title": "Energi hemma och i skolan",
+     "type": "G3-725",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:compare-transport",
+       "n": 2,
+       "title": "Cykel, buss, tåg eller bil: jämför resan",
+       "type": "G3-430"
+      },
+      {
+       "lesson": "3:weigh-food-waste",
+       "n": 3,
+       "title": "Maten vi äter och matsvinnet",
+       "type": "G3-227"
+      },
+      {
+       "lesson": "3:mass-production-and-resources",
+       "n": 4,
+       "title": "T-shirtens resa: vad kostar den jorden?",
+       "type": "G3-202"
+      },
+      {
+       "lesson": "3:regional-food",
+       "n": 5,
+       "title": "Närodlat eller långväga?",
+       "type": "G3-431"
+      },
+      {
+       "lesson": "3:safe-bicycle",
+       "n": 6,
+       "title": "Cykla säkert",
+       "type": "G3-731"
+      },
+      {
+       "lesson": "3:class-environment-plan",
+       "n": 7,
+       "title": "Vi gör en miljöplan för klassen",
+       "type": "G3-228"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-so-livsfragor-och-berattelser",
+     "lesson": "3:good-samaritan",
+     "n": 1,
+     "title": "Den barmhärtige samariern",
+     "type": "G3-043",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:beauty-ideals",
+       "n": 3,
+       "title": "Snygg som i reklamen?",
+       "type": "G3-902"
+      },
+      {
+       "lesson": "3:big-feelings",
+       "n": 4,
+       "title": "Starka känslor: sätt ord och lugna ner",
+       "type": "G3-609"
+      },
+      {
+       "lesson": "3:research-customs-and-food",
+       "n": 5,
+       "title": "Vi undersöker en högtid och berättar",
+       "type": "G3-207"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-3-social-middle",
+   "grade": "3",
+   "subject": "social",
+   "time": "middle",
+   "slug": "kunskapskoll-so-ak-3",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "sv-3-so-stenaldern",
+     "lesson": "3:primary-secondary",
+     "n": 1,
+     "title": "Källor: spår, ting och berättelser från förr",
+     "type": "G3-735",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:ice-melts-first-people-north",
+       "n": 3,
+       "title": "Istiden tar slut och Norden befolkas",
+       "type": "G3-231"
+      },
+      {
+       "lesson": "3:stone-age",
+       "n": 4,
+       "title": "Från jägare till bönder",
+       "type": "G3-734"
+      },
+      {
+       "lesson": "3:megalith-graves",
+       "n": 5,
+       "title": "Dösar och gånggrifter: stora stenar som minns",
+       "type": "G3-032"
+      },
+      {
+       "lesson": "3:timeline-decades",
+       "n": 6,
+       "title": "År, årtionde, århundrade",
+       "type": "G3-733"
+      },
+      {
+       "lesson": "3:timeline-thousands-of-years",
+       "n": 7,
+       "title": "Tidslinjen: hundratals och tusentals år",
+       "type": "G3-232"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-so-stenaldern",
+     "lesson": "3:first-humans",
+     "n": 2,
+     "title": "De första människorna",
+     "type": "G3-230",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:ice-melts-first-people-north",
+       "n": 3,
+       "title": "Istiden tar slut och Norden befolkas",
+       "type": "G3-231"
+      },
+      {
+       "lesson": "3:stone-age",
+       "n": 4,
+       "title": "Från jägare till bönder",
+       "type": "G3-734"
+      },
+      {
+       "lesson": "3:megalith-graves",
+       "n": 5,
+       "title": "Dösar och gånggrifter: stora stenar som minns",
+       "type": "G3-032"
+      },
+      {
+       "lesson": "3:timeline-decades",
+       "n": 6,
+       "title": "År, årtionde, århundrade",
+       "type": "G3-733"
+      },
+      {
+       "lesson": "3:timeline-thousands-of-years",
+       "n": 7,
+       "title": "Tidslinjen: hundratals och tusentals år",
+       "type": "G3-232"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-so-bronsalder-jarnalder-vikingar",
+     "lesson": "3:bronze-age-rock-carvings",
+     "n": 1,
+     "title": "Bronsåldern: brons och hällristningar",
+     "type": "G3-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:creation-myths-norse-greek",
+       "n": 4,
+       "title": "Så skapades världen: nordisk och grekisk myt",
+       "type": "G3-033"
+      },
+      {
+       "lesson": "3:thor-gets-his-hammer-back",
+       "n": 5,
+       "title": "När Tor blev av med sin hammare",
+       "type": "G3-034"
+      },
+      {
+       "lesson": "3:norse-and-greek-gods",
+       "n": 6,
+       "title": "Nordisk och grekisk mytologi",
+       "type": "G3-236"
+      },
+      {
+       "lesson": "3:greek-myth-icarus",
+       "n": 7,
+       "title": "Ikaros flyger för nära solen",
+       "type": "G3-035"
+      },
+      {
+       "lesson": "3:sami-stories-and-beliefs",
+       "n": 8,
+       "title": "Samiska berättelser och samisk religion",
+       "type": "G3-237"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-so-bronsalder-jarnalder-vikingar",
+     "lesson": "3:runes-younger-futhark",
+     "n": 2,
+     "title": "Järnåldern: gårdar och runor",
+     "type": "G3-234",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:creation-myths-norse-greek",
+       "n": 4,
+       "title": "Så skapades världen: nordisk och grekisk myt",
+       "type": "G3-033"
+      },
+      {
+       "lesson": "3:thor-gets-his-hammer-back",
+       "n": 5,
+       "title": "När Tor blev av med sin hammare",
+       "type": "G3-034"
+      },
+      {
+       "lesson": "3:norse-and-greek-gods",
+       "n": 6,
+       "title": "Nordisk och grekisk mytologi",
+       "type": "G3-236"
+      },
+      {
+       "lesson": "3:greek-myth-icarus",
+       "n": 7,
+       "title": "Ikaros flyger för nära solen",
+       "type": "G3-035"
+      },
+      {
+       "lesson": "3:sami-stories-and-beliefs",
+       "n": 8,
+       "title": "Samiska berättelser och samisk religion",
+       "type": "G3-237"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-so-sa-styrs-sverige",
+     "lesson": "3:childrens-rights",
+     "n": 1,
+     "title": "Barnkonventionen är svensk lag",
+     "type": "G3-708",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:riksdag-government-king",
+       "n": 3,
+       "title": "Riksdagen, regeringen och kungen",
+       "type": "G3-037"
+      },
+      {
+       "lesson": "3:mayor-and-council",
+       "n": 4,
+       "title": "Kommunen bestämmer: skolor, lekplatser och bibliotek",
+       "type": "G3-415"
+      },
+      {
+       "lesson": "3:taxes-pay-together",
+       "n": 5,
+       "title": "Skatt: vi delar på det vi behöver",
+       "type": "G3-038"
+      },
+      {
+       "lesson": "3:freedom-of-opinion",
+       "n": 6,
+       "title": "Tycka och tala fritt, men inte vad som helst",
+       "type": "G3-039"
+      },
+      {
+       "lesson": "2:five-national-minorities",
+       "n": 7,
+       "title": "Sveriges fem nationella minoriteter",
+       "type": "G3-040"
+      },
+      {
+       "lesson": "3:nonprofits-civic-groups",
+       "n": 8,
+       "title": "Föreningar: vi gör det tillsammans",
+       "type": "G3-898"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-so-sa-styrs-sverige",
+     "lesson": "3:human-rights-why",
+     "n": 2,
+     "title": "Varför har vi mänskliga rättigheter?",
+     "type": "G3-036",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:riksdag-government-king",
+       "n": 3,
+       "title": "Riksdagen, regeringen och kungen",
+       "type": "G3-037"
+      },
+      {
+       "lesson": "3:mayor-and-council",
+       "n": 4,
+       "title": "Kommunen bestämmer: skolor, lekplatser och bibliotek",
+       "type": "G3-415"
+      },
+      {
+       "lesson": "3:taxes-pay-together",
+       "n": 5,
+       "title": "Skatt: vi delar på det vi behöver",
+       "type": "G3-038"
+      },
+      {
+       "lesson": "3:freedom-of-opinion",
+       "n": 6,
+       "title": "Tycka och tala fritt, men inte vad som helst",
+       "type": "G3-039"
+      },
+      {
+       "lesson": "2:five-national-minorities",
+       "n": 7,
+       "title": "Sveriges fem nationella minoriteter",
+       "type": "G3-040"
+      },
+      {
+       "lesson": "3:nonprofits-civic-groups",
+       "n": 8,
+       "title": "Föreningar: vi gör det tillsammans",
+       "type": "G3-898"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 48,
+    "of": 96,
+    "units": [
+     {
+      "unit": "sv-3-so-stenaldern",
+      "lastDay": 14
+     },
+     {
+      "unit": "sv-3-so-bronsalder-jarnalder-vikingar",
+      "lastDay": 30
+     },
+     {
+      "unit": "sv-3-so-sa-styrs-sverige",
+      "lastDay": 42
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-social-beginning",
+   "grade": "3",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "kunskapskoll-so-ak-3",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "sv-2-so-demokrati-barnkonventionen",
+     "lesson": "1:class-meeting",
+     "n": 1,
+     "title": "Klassråd och elevråd",
+     "type": "G1-773",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:class-agreement",
+       "n": 2,
+       "title": "Min åsikt, din åsikt: vi skriver en klassöverenskommelse",
+       "type": "G2-614"
+      },
+      {
+       "lesson": "K:rights-of-every-child#barnkonventionen",
+       "n": 4,
+       "title": "Barnkonventionen",
+       "type": "K-751"
+      },
+      {
+       "lesson": "2:equal-worth",
+       "n": 5,
+       "title": "Alla människors lika värde",
+       "type": "G2-748"
+      },
+      {
+       "lesson": "2:community-laws",
+       "n": 6,
+       "title": "Lagar som gäller alla",
+       "type": "G2-615"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-vanner-kanslor-och-natet",
+     "lesson": "2:good-friends-fix-a-friendship",
+     "n": 1,
+     "title": "En bra vän, och hur man lagar en vänskap",
+     "type": "G2-810",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:thoughts-feelings-i-message",
+       "n": 2,
+       "title": "Jag-budskap: säg vad du behöver",
+       "type": "G2-808"
+      },
+      {
+       "lesson": "2:reporting-or-tattling",
+       "n": 3,
+       "title": "Skvallra eller berätta?",
+       "type": "G2-817"
+      },
+      {
+       "lesson": "2:online-safety-requests",
+       "n": 4,
+       "title": "Nätvett: vad svarar jag?",
+       "type": "G2-816"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-sverige-pa-kartan",
+     "lesson": "2:cardinal-directions",
+     "n": 1,
+     "title": "Väderstrecken",
+     "type": "G2-369",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:map-key#karttecken",
+       "n": 2,
+       "title": "Kartans tecken och skala",
+       "type": "G1-379"
+      },
+      {
+       "lesson": "2:landform-model",
+       "n": 3,
+       "title": "Landskapet som modell i sandlådan",
+       "type": "G2-588"
+      },
+      {
+       "lesson": "2:sweden-nordic-map",
+       "n": 4,
+       "title": "Sverige på kartan",
+       "type": "G2-749"
+      },
+      {
+       "lesson": "2:nordic-neighbours",
+       "n": 5,
+       "title": "Nordens länder: huvudstad, språk och flagga",
+       "type": "G2-028"
+      },
+      {
+       "lesson": "2:landscapes-and-animals",
+       "n": 6,
+       "title": "Landskapen och landskapsdjuren",
+       "type": "G2-029"
+      },
+      {
+       "lesson": "2:continents",
+       "n": 7,
+       "title": "Jordgloben och världskartan",
+       "type": "G2-370"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-religionernas-berattelser",
+     "lesson": "2:abraham-three-religions",
+     "n": 2,
+     "title": "Abraham: en berättelse, tre religioner",
+     "type": "G2-030",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:religions-symbols-places",
+       "n": 3,
+       "title": "Islam: moskén, ramadan och id",
+       "type": "G2-751"
+      },
+      {
+       "lesson": "3:muhammad-and-the-quran",
+       "n": 4,
+       "title": "Muhammad och Koranen",
+       "type": "G2-031"
+      },
+      {
+       "lesson": "2:religions-symbols-places#judendomen",
+       "n": 5,
+       "title": "Judendomen: synagogan, sabbaten och pesach",
+       "type": "G2-751"
+      },
+      {
+       "lesson": "2:golden-rule",
+       "n": 6,
+       "title": "Den gyllene regeln",
+       "type": "G2-032"
+      },
+      {
+       "lesson": "2:local-church-long-ago",
+       "n": 7,
+       "title": "Kyrkan på hemorten förr i tiden",
+       "type": "G2-752"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-hemortens-historia",
+     "lesson": "2:places-change",
+     "n": 1,
+     "title": "Hur såg det ut här förr?",
+     "type": "G2-618",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:inventions#gamla-foremal",
+       "n": 2,
+       "title": "Gamla föremål berättar",
+       "type": "G3-736"
+      },
+      {
+       "lesson": "2:past-present-future",
+       "n": 3,
+       "title": "Dåtid, nutid och framtid",
+       "type": "G2-911"
+      },
+      {
+       "lesson": "2:old-photo-questions",
+       "n": 4,
+       "title": "Gamla bilder som källa",
+       "type": "G2-625"
+      },
+      {
+       "lesson": "2:school-hundred-years-ago",
+       "n": 5,
+       "title": "Skolan för hundra år sedan",
+       "type": "G2-033"
+      },
+      {
+       "lesson": "2:technology-then-now",
+       "n": 6,
+       "title": "Teknik förr och nu: prata, resa, leka",
+       "type": "G2-830"
+      },
+      {
+       "lesson": "2:make-a-timeline",
+       "n": 7,
+       "title": "Vi gör en tidslinje: ett liv, år för år",
+       "type": "G2-912"
+      },
+      {
+       "lesson": "2:family-relationships",
+       "n": 8,
+       "title": "Släktgåtor och släktforskning",
+       "type": "G2-362"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-pengar-och-arbete",
+     "lesson": "2:money-then-now",
+     "n": 1,
+     "title": "Pengar förr och nu",
+     "type": "G2-754",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:pocket-money",
+       "n": 2,
+       "title": "Veckopengen: räcker pengarna?",
+       "type": "G2-676"
+      },
+      {
+       "lesson": "1:prices-market",
+       "n": 3,
+       "title": "Vad kostar det?",
+       "type": "G1-670"
+      },
+      {
+       "lesson": "1:jobs-earning-money",
+       "n": 4,
+       "title": "Arbete och lön",
+       "type": "G1-667"
+      },
+      {
+       "lesson": "1:saving-goal",
+       "n": 5,
+       "title": "Spara till något",
+       "type": "G1-668"
+      },
+      {
+       "lesson": "2:producers-consumers",
+       "n": 6,
+       "title": "Göra, sälja och köpa",
+       "type": "G2-835"
+      },
+      {
+       "lesson": "2:ad-detective",
+       "n": 7,
+       "title": "Reklamdetektiven",
+       "type": "G2-677"
+      },
+      {
+       "lesson": "2:class-flea-market",
+       "n": 8,
+       "title": "Loppis i klassen",
+       "type": "G2-906"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-trafik-brand-och-hjalp",
+     "lesson": "2:road-signs",
+     "n": 1,
+     "title": "Vägmärken: varning, förbud, påbud",
+     "type": "G2-360",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:safe-by-bus",
+       "n": 2,
+       "title": "Säker på skolbussen",
+       "type": "G2-680"
+      },
+      {
+       "lesson": "2:fire-useful-dangerous",
+       "n": 3,
+       "title": "Eld: till nytta och till fara",
+       "type": "G2-684"
+      },
+      {
+       "lesson": "2:fire-protection-school",
+       "n": 4,
+       "title": "Utrymning: när larmet går i skolan",
+       "type": "G2-685"
+      },
+      {
+       "lesson": "2:doctor-or-dentist",
+       "n": 5,
+       "title": "Vårdcentral, tandläkare eller skolsköterska?",
+       "type": "G2-904"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-so-allemansratten-och-landskapet",
+     "lesson": "K:right-of-public-access#allemansratten",
+     "n": 1,
+     "title": "Allemansrätten: inte störa, inte förstöra",
+     "type": "K-746",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:natural-cultural-landscape",
+       "n": 2,
+       "title": "Natur- och kulturlandskapet runt skolan",
+       "type": "G2-753"
+      },
+      {
+       "lesson": "2:ice-age-traces",
+       "n": 4,
+       "title": "Spår av istiden",
+       "type": "G2-755"
+      },
+      {
+       "lesson": "2:land-that-rises",
+       "n": 5,
+       "title": "Landet som reser sig: båtringar mitt i skogen",
+       "type": "G2-035"
+      },
+      {
+       "lesson": "2:where-it-comes-from",
+       "n": 6,
+       "title": "Varifrån kommer maten?",
+       "type": "G3-718"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-2"
   }
  ],
  "rulings": {
-  "year-k-literacy-middle": {
-   "add": [
-    {
-     "unit": "sv-f-sv-spraklekar",
-     "lesson": "K:segment-phonemes",
-     "reason": "The first half of the förskoleklass plan holds two units (Samtala, lyssna och berätta; Språklekar), whose best and second-best parts give five: the sixth part is Räkna ljuden i ordet, taught in Språklekar in the first half."
-    }
-   ],
-   "impossible": "The first half of the förskoleklass plan holds two units with six parts in their unit checks. The part of Våra samtalsregler cannot be filled in both forms: the lesson has four talk rules and the unit check asks two of them. The middle check therefore has five parts."
-  },
   "year-3-math-middle": {
    "add": [
     {
@@ -4316,6 +10547,135 @@
      "unit": "sv-3-ma-multiplikationstabellerna",
      "lesson": "3:times-tables#treans-och-fyrans-tabell",
      "reason": "No part of the times-tables unit can be filled in both forms of the end check: the tables of 3, 4, 6, 7, 8 and 9 have few facts, and the unit check and the multiplication and division checks already ask them (no task stands in two checks). The end check asks multiplication through Multiplikation och division."
+    }
+   ]
+  },
+  "year-k-math-end": {
+   "drop": [
+    {
+     "unit": "sv-f-ma-fler-farre-lika",
+     "lesson": "K:compare-groups#para-ihop-och-jamfor",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): more, fewer and as many are asked by the middle check."
+    },
+    {
+     "unit": "sv-f-ma-monster-former",
+     "lesson": "K:scene-search#former-omkring-oss",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): the shapes are asked by the part of the unit Former."
+    },
+    {
+     "unit": "sv-f-ma-vardagsmatematik",
+     "lesson": "K:whole-and-half",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): whole and half prepares årskurs 1 and is taught in the last weeks."
+    }
+   ],
+   "place": [
+    {
+     "unit": "sv-f-ma-lage-storlek-monster",
+     "lessons": [
+      "K:position-words"
+     ],
+     "reason": "The words of position are the core of the unit; colouring the days of the month is a class routine."
+    }
+   ]
+  },
+  "year-k-literacy-end": {
+   "drop": [
+    {
+     "unit": "sv-f-sv-lyssnalekar",
+     "lesson": "K:listening-to-noises",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): listening to noises is where the year begins; the middle check asks it."
+    },
+    {
+     "unit": "sv-f-sv-pennan-pa-vag",
+     "lesson": "K:pre-writing-strokes#var-borjar-jag",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): how the child draws a line is seen at work, not in a check of the year."
+    },
+    {
+     "unit": "sv-f-sv-ord-berattande",
+     "lesson": "K:category-sort",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): the middle check asks it."
+    },
+    {
+     "unit": "sv-f-sv-sagor-dockteater",
+     "lesson": "K:predict-and-find-clues",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): the middle check asks it."
+    },
+    {
+     "unit": "sv-f-sv-samtal-om-viktigt",
+     "lesson": "K:fair-for-everyone",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): how a child talks about what is important is heard in the conversations of the class."
+    },
+    {
+     "unit": "sv-f-sv-bokstavslekar",
+     "lesson": "K:beginning-sounds#veckans-bokstav",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): the letters are asked by the parts of Bokstäver och första skrivandet and De första bokstavsljuden."
+    },
+    {
+     "unit": "sv-f-sv-skapa-leka",
+     "lesson": "K:art-materials-and-tools",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): making and playing is seen at work."
+    },
+    {
+     "unit": "sv-f-sv-var-bok",
+     "lesson": "K:choose-a-book-and-read",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): the unit of the last two weeks looks back on the year; the check of the end is given beside it."
+    }
+   ],
+   "place": [
+    {
+     "unit": "sv-f-sv-hoglasning-boksamtal",
+     "lessons": [
+      "K:story-who-where",
+      "K:book-parts"
+     ],
+     "reason": "Listening to a story and telling who, where and what happened is the core skill of the unit."
+    }
+   ]
+  },
+  "year-k-literacy-beginning": {
+   "add": [
+    {
+     "unit": "sv-f-sv-lyssnalekar",
+     "lesson": "K:rhyme-and-beat-in-poems",
+     "level": 1,
+     "reason": "Rhymes are what most children bring from förskolan: the check of the beginning asks them beside words, syllables and first sounds."
+    }
+   ]
+  },
+  "year-k-science-end": {
+   "place": [
+    {
+     "unit": "sv-f-no-naturen-runt-oss",
+     "lessons": [
+      "K:autumn-finds-sort",
+      "K:living-nonliving"
+     ],
+     "reason": "Knowing what grows and lives outside is the core of the unit; what to do when lost is asked by the middle check."
+    }
+   ]
+  },
+  "year-k-math-middle": {
+   "drop": [
+    {
+     "unit": "sv-f-ma-former",
+     "lesson": "K:count-sides",
+     "reason": "The shapes are asked by the check of the end; the unit has too few different cards for two checks of the year beside its own check."
+    }
+   ],
+   "add": [
+    {
+     "unit": "sv-f-ma-fler-farre-lika",
+     "lesson": "K:one-more-one-less",
+     "reason": "One more and one less is the step from counting to adding and is taught before the middle of the year."
+    }
+   ]
+  },
+  "year-k-literacy-middle": {
+   "drop": [
+    {
+     "unit": "sv-f-sv-pennan-pa-vag",
+     "lesson": "K:pre-writing-strokes#var-borjar-jag",
+     "reason": "How the child draws a line is seen at work, not in a check of the year."
     }
    ]
   }

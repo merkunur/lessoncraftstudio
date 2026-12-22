@@ -100,16 +100,16 @@ export default async function UnitsHub({ locale, ui, units, plans, live }: { loc
               <div key={s.subject} className="un-hub-subject">
                 <h3 className="un-hub-subject-title">{subjectLabel(s.subject)}</h3>
                 {s.plans.map((plan) => (
-                  <p key={plan.id} className="un-hub-plan"><a href={`/${locale}/units/${plan.slug}`}>{fill((plan.choice && (ui['hubChoicePlanLink_' + plan.grade] || ui.hubChoicePlanLink)) || ui.hubPlanLink, { title: plan.title })}</a></p>
+                  <p key={plan.id} className="un-hub-plan"><a href={`/${locale}/units/${plan.slug}`}>{fill((plan.choice && (ui['hubChoicePlanLink_' + plan.grade] || ui.hubChoicePlanLink)) || ui['hubPlanLink_' + plan.grade] || ui.hubPlanLink, { title: plan.title })}</a></p>
                 ))}
                 <ol className="un-hub-units">
                   {s.units.map((u) => (
                     <li key={u.id} className="un-hub-unit">
                       <h4 className="un-hub-unit-title"><a href={`/${locale}/units/${u.slug}`}>{u.title}</a></h4>
                       <p className="un-hub-unit-facts">
-                        {[fill(ui.factLessons, { n: u.lessons.length }), u.weeks === 1 ? ui.factWeek : fill(ui.factWeeks, { n: u.weeks })].join(' · ')}
+                        {[fill(ui['factLessons_' + u.grade] || ui.factLessons, { n: u.lessons.length }), u.weeks === 1 ? ui['factWeek_' + u.grade] || ui.factWeek : fill(ui['factWeeks_' + u.grade] || ui.factWeeks, { n: u.weeks })].join(' · ')}
                       </p>
-                      <p className="un-hub-unit-lessons">{fill(ui.hubUnitLessons, { list: u.lessons.map((l) => l.title).join(' · ') })}</p>
+                      <p className="un-hub-unit-lessons">{fill(ui['hubUnitLessons_' + u.grade] || ui.hubUnitLessons, { list: u.lessons.map((l) => l.title).join(' · ') })}</p>
                     </li>
                   ))}
                 </ol>

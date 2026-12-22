@@ -2111,6 +2111,20 @@
   "G1-172": "1:final-d-words",
   "G1-173": "1:final-b-words",
   "G1-174": "1:auw-ouw-words",
-  "G1-175": "1:be-ge-ver-je-ig-lijk"
+  "G1-175": "1:be-ge-ver-je-ig-lijk",
+  "G2-101": "2:v-f-z-s-at-the-start",
+  "G2-102": "2:three-consonants",
+  "G2-103": "2:write-aai-eeuw-words",
+  "G2-104": "2:cht-words",
+  "G2-105": "2:long-vowel-at-the-end",
+  "G2-106": "2:end-of-the-sound-group",
+  "G2-107": "2:open-syllable-one-vowel",
+  "G2-108": "2:double-consonant-after-short-vowel",
+  "G2-109": "2:open-or-closed",
+  "G2-110": "2:dictation-sound-groups",
+  "G2-111": "2:au-or-ou",
+  "G2-112": "2:prefixes-ge-be-ver-ont",
+  "G2-113": "2:diminutives-je-tje",
+  "G2-114": "2:plural-en-or-s"
  }
 }

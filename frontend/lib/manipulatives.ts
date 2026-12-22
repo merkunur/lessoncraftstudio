@@ -1043,7 +1043,7 @@ export const MANIPULATIVES: Manipulative[] = [
       es: "Palabras con corazón",
       pt: "Palavras de coração",
       nl: "Hartwoorden",
-      sv: "Hjärteord",
+      sv: "Hjärtord",
       da: "Hjerteord",
       no: "Hjerteord",
     },

@@ -1,0 +1,13 @@
+{
+ "$comment": "The lessons of the Swedish entry checks for NO and SO (Daily Teaching System, Stage H5 e2, 2026-12-22), read by draft.js: what a child may already know when förskoleklass or åk 1 begins, by the key of the lesson (its id, else its teaching point), from units that start in the first third of the plan. Matematik and svenska stand in ENTRY_BY_LOC.sv of draft.js. A lesson that is only talk or investigation has no part and is never named here.",
+ "byGrade": {
+  "K": {
+   "science": ["K:autumn-finds-sort", "K:fruit-vegetable", "K:animal-groups-homes", "K:living-nonliving"],
+   "social": ["K:me-and-a-friend", "K:feelings#jag-du-och-vi", "K:take-turns-share", "K:class-rules"]
+  },
+  "1": {
+   "science": ["K:seasons", "1:tree-parts", "K:seasons#djuren-pa-vintern", "1:body-parts", "1:five-senses"],
+   "social": ["K:class-rules#vara-klassregler", "K:class-vote#klassrad-vi-rostar", "3:solve-a-conflict", "K:me-and-a-friend#jag-och-min-klass", "3:festivals-religions"]
+  }
+ }
+}

@@ -1,6 +1,39 @@
 {
  "$comment": "The worksheet family of each type the English and German sub packs use (scripts/sub-plans/type-families.js, from the catalogue table); kind: the kind of text of a reading-comprehension type; topic: a second family for a type that teaches what another family teaches. A week day hands out no family (or topic) twice, except a story and an informational text.",
  "types": {
+  "G1-052": {
+   "family": "syllable-reading"
+  },
+  "G1-053": {
+   "family": "write-the-word"
+  },
+  "G1-054": {
+   "family": "cursive-writing"
+  },
+  "G1-055": {
+   "family": "capitals-punctuation"
+  },
+  "G1-056": {
+   "family": "spelling-rules"
+  },
+  "G1-057": {
+   "family": "singular-plural"
+  },
+  "G1-058": {
+   "family": "spelling-rules"
+  },
+  "G1-059": {
+   "family": "spelling-rules"
+  },
+  "G1-061": {
+   "family": "verb-forms"
+  },
+  "G1-062": {
+   "family": "verb-forms"
+  },
+  "G1-063": {
+   "family": "sentence-building"
+  },
   "G1-101": {
    "family": "picture-arithmetic"
   },
@@ -14,6 +47,9 @@
    "family": "picture-arithmetic",
    "topic": "subtraction-to-20"
   },
+  "G1-105": {
+   "family": "counting-frames"
+  },
   "G1-106": {
    "family": "counting-frames"
   },
@@ -21,6 +57,12 @@
    "family": "arrays-multiplication"
   },
   "G1-112": {
+   "family": "picture-arithmetic"
+  },
+  "G1-114": {
+   "family": "comparing-groups"
+  },
+  "G1-115": {
    "family": "picture-arithmetic"
   },
   "G1-116": {
@@ -37,6 +79,9 @@
    "topic": "subtraction-to-20"
   },
   "G1-120": {
+   "family": "base-ten"
+  },
+  "G1-121": {
    "family": "base-ten"
   },
   "G1-123": {
@@ -59,6 +104,9 @@
   },
   "G1-132": {
    "family": "number-charts"
+  },
+  "G1-135": {
+   "family": "comparing-numbers"
   },
   "G1-137": {
    "family": "comparing-numbers"
@@ -105,6 +153,9 @@
   "G1-158": {
    "family": "visual-logic"
   },
+  "G1-160": {
+   "family": "sorting-categories"
+  },
   "G1-201": {
    "family": "science-sort"
   },
@@ -138,6 +189,9 @@
   "G1-211": {
    "family": "money"
   },
+  "G1-212": {
+   "family": "telling-time"
+  },
   "G1-213": {
    "family": "word-problems"
   },
@@ -166,6 +220,9 @@
   "G1-221": {
    "family": "fact-families"
   },
+  "G1-222": {
+   "family": "fact-families"
+  },
   "G1-223": {
    "family": "number-words"
   },
@@ -173,6 +230,9 @@
    "family": "number-words"
   },
   "G1-225": {
+   "family": "number-words"
+  },
+  "G1-226": {
    "family": "number-words"
   },
   "G1-227": {
@@ -203,6 +263,9 @@
    "family": "telling-time"
   },
   "G1-236": {
+   "family": "telling-time"
+  },
+  "G1-237": {
    "family": "telling-time"
   },
   "G1-238": {
@@ -340,6 +403,12 @@
   "G1-294": {
    "family": "dot-to-dot"
   },
+  "G1-296": {
+   "family": "doubles-halves"
+  },
+  "G1-297": {
+   "family": "doubles-halves"
+  },
   "G1-298": {
    "family": "doubles-halves"
   },
@@ -437,6 +506,9 @@
   "G1-334": {
    "family": "syllable-reading"
   },
+  "G1-335": {
+   "family": "opposites"
+  },
   "G1-336": {
    "family": "opposites"
   },
@@ -476,6 +548,9 @@
   "G1-348": {
    "family": "hundreds-chart-puzzles"
   },
+  "G1-349": {
+   "family": "logic-puzzles"
+  },
   "G1-350": {
    "family": "cloze"
   },
@@ -484,6 +559,9 @@
   },
   "G1-352": {
    "family": "pronouns"
+  },
+  "G1-353": {
+   "family": "question-words"
   },
   "G1-355": {
    "family": "tangram"
@@ -513,6 +591,9 @@
    "family": "weather-symbols"
   },
   "G1-364": {
+   "family": "recycling"
+  },
+  "G1-365": {
    "family": "recycling"
   },
   "G1-366": {
@@ -644,6 +725,15 @@
   "G1-415": {
    "family": "find-the-differences"
   },
+  "G1-417": {
+   "family": "how-to-draw"
+  },
+  "G1-418": {
+   "family": "how-to-draw"
+  },
+  "G1-419": {
+   "family": "how-to-draw"
+  },
   "G1-420": {
    "family": "maze-puzzles"
   },
@@ -660,6 +750,9 @@
    "family": "maze-puzzles"
   },
   "G1-425": {
+   "family": "maze-puzzles"
+  },
+  "G1-426": {
    "family": "maze-puzzles"
   },
   "G1-427": {
@@ -751,10 +844,16 @@
   "G1-561": {
    "family": "mental-math"
   },
+  "G1-562": {
+   "family": "picture-arithmetic"
+  },
   "G1-563": {
    "family": "base-ten"
   },
   "G1-564": {
+   "family": "base-ten"
+  },
+  "G1-565": {
    "family": "base-ten"
   },
   "G1-566": {
@@ -879,6 +978,10 @@
   "G1-681": {
    "family": "letter-of-the-week"
   },
+  "G1-687": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G1-690": {
    "family": "letter-of-the-week"
   },
@@ -902,6 +1005,9 @@
   },
   "G1-705": {
    "family": "letter-of-the-week"
+  },
+  "G1-708": {
+   "family": "picture-writing"
   },
   "G1-709": {
    "family": "word-classes"
@@ -933,6 +1039,9 @@
   "G1-725": {
    "family": "letter-of-the-week"
   },
+  "G1-726": {
+   "family": "letter-knowledge"
+  },
   "G1-727": {
    "family": "letter-of-the-week"
   },
@@ -941,6 +1050,13 @@
   },
   "G1-729": {
    "family": "phonological-awareness"
+  },
+  "G1-730": {
+   "family": "capitals-punctuation"
+  },
+  "G1-734": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G1-737": {
    "family": "all-about-me"
@@ -1005,11 +1121,24 @@
   "G1-768": {
    "family": "science-sort"
   },
+  "G1-769": {
+   "family": "plants"
+  },
+  "G1-771": {
+   "family": "healthy-habits"
+  },
+  "G1-772": {
+   "family": "science-match"
+  },
   "G1-777": {
    "family": "maps"
   },
   "G1-778": {
    "family": "maps"
+  },
+  "G1-786": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G1-833": {
    "family": "healthy-habits"
@@ -1041,6 +1170,16 @@
   "G1-870": {
    "family": "science-match"
   },
+  "G1-887": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G1-959": {
+   "family": "maps"
+  },
+  "G1-964": {
+   "family": "pre-writing"
+  },
   "G2-207": {
    "family": "number-charts"
   },
@@ -1071,6 +1210,27 @@
   "G2-218": {
    "family": "number-charts"
   },
+  "G2-219": {
+   "family": "comparing-numbers"
+  },
+  "G2-220": {
+   "family": "comparing-numbers"
+  },
+  "G2-221": {
+   "family": "number-lines"
+  },
+  "G2-222": {
+   "family": "base-ten"
+  },
+  "G2-223": {
+   "family": "base-ten"
+  },
+  "G2-224": {
+   "family": "base-ten"
+  },
+  "G2-225": {
+   "family": "base-ten"
+  },
   "G2-226": {
    "family": "number-charts"
   },
@@ -1080,10 +1240,19 @@
   "G2-229": {
    "family": "fractions"
   },
+  "G2-230": {
+   "family": "fractions"
+  },
+  "G2-231": {
+   "family": "fractions"
+  },
   "G2-232": {
    "family": "fractions"
   },
   "G2-233": {
+   "family": "fractions"
+  },
+  "G2-234": {
    "family": "fractions"
   },
   "G2-235": {
@@ -1142,6 +1311,9 @@
   "G2-252": {
    "family": "measurement"
   },
+  "G2-253": {
+   "family": "symmetry"
+  },
   "G2-254": {
    "family": "reading-comprehension",
    "kind": "story"
@@ -1155,10 +1327,22 @@
   "G2-257": {
    "family": "column-arithmetic"
   },
+  "G2-258": {
+   "family": "column-arithmetic"
+  },
+  "G2-259": {
+   "family": "column-arithmetic"
+  },
   "G2-260": {
    "family": "measurement"
   },
   "G2-261": {
+   "family": "measurement"
+  },
+  "G2-262": {
+   "family": "measurement"
+  },
+  "G2-263": {
    "family": "measurement"
   },
   "G2-264": {
@@ -1346,6 +1530,15 @@
   "G2-343": {
    "family": "animal-fact-file"
   },
+  "G2-344": {
+   "family": "logic-puzzles"
+  },
+  "G2-345": {
+   "family": "logic-puzzles"
+  },
+  "G2-346": {
+   "family": "rounding"
+  },
   "G2-347": {
    "family": "tangram"
   },
@@ -1436,6 +1629,9 @@
   "G2-376": {
    "family": "word-parts"
   },
+  "G2-377": {
+   "family": "cursive-writing"
+  },
   "G2-378": {
    "family": "story-sequencing"
   },
@@ -1454,11 +1650,26 @@
   "G2-383": {
    "family": "sink-or-float"
   },
+  "G2-385": {
+   "family": "cursive-writing"
+  },
+  "G2-386": {
+   "family": "cursive-writing"
+  },
+  "G2-387": {
+   "family": "cursive-writing"
+  },
   "G2-388": {
    "family": "find-the-differences"
   },
   "G2-389": {
    "family": "find-the-differences"
+  },
+  "G2-390": {
+   "family": "how-to-draw"
+  },
+  "G2-391": {
+   "family": "how-to-draw"
   },
   "G2-392": {
    "family": "maze-puzzles"
@@ -1475,6 +1686,9 @@
   "G2-404": {
    "family": "base-ten"
   },
+  "G2-472": {
+   "family": "money"
+  },
   "G2-477": {
    "family": "measurement"
   },
@@ -1483,6 +1697,12 @@
   },
   "G2-501": {
    "family": "number-lines"
+  },
+  "G2-502": {
+   "family": "column-arithmetic"
+  },
+  "G2-503": {
+   "family": "measurement"
   },
   "G2-504": {
    "family": "mental-math"
@@ -1507,6 +1727,15 @@
   },
   "G2-513": {
    "family": "base-ten"
+  },
+  "G2-514": {
+   "family": "column-arithmetic"
+  },
+  "G2-516": {
+   "family": "graphing-data"
+  },
+  "G2-517": {
+   "family": "measurement"
   },
   "G2-518": {
    "family": "word-problems"
@@ -1657,6 +1886,9 @@
   "G2-651": {
    "family": "picture-vocabulary"
   },
+  "G2-652": {
+   "family": "picture-vocabulary"
+  },
   "G2-655": {
    "family": "feelings"
   },
@@ -1692,6 +1924,9 @@
   },
   "G2-681": {
    "family": "road-safety"
+  },
+  "G2-682": {
+   "family": "science-sort"
   },
   "G2-683": {
    "family": "weather-symbols"
@@ -1826,11 +2061,32 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G2-746": {
+   "family": "science-sort"
+  },
+  "G2-747": {
+   "family": "graphing-data"
+  },
   "G2-748": {
    "family": "feelings"
   },
+  "G2-749": {
+   "family": "maps"
+  },
+  "G2-750": {
+   "family": "story-sequencing"
+  },
+  "G2-751": {
+   "family": "science-match"
+  },
   "G2-753": {
    "family": "science-sort"
+  },
+  "G2-754": {
+   "family": "science-sequence"
+  },
+  "G2-755": {
+   "family": "science-sequence"
   },
   "G2-900": {
    "family": "science-sort"
@@ -1843,6 +2099,74 @@
   },
   "G2-982": {
    "family": "feelings"
+  },
+  "G3-033": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-034": {
+   "family": "story-sequencing"
+  },
+  "G3-215": {
+   "family": "science-match"
+  },
+  "G3-217": {
+   "family": "science-sequence"
+  },
+  "G3-220": {
+   "family": "science-sequence"
+  },
+  "G3-221": {
+   "family": "science-sort"
+  },
+  "G3-222": {
+   "family": "science-sort"
+  },
+  "G3-223": {
+   "family": "science-sequence"
+  },
+  "G3-224": {
+   "family": "science-sort"
+  },
+  "G3-225": {
+   "family": "science-sort"
+  },
+  "G3-230": {
+   "family": "science-match"
+  },
+  "G3-231": {
+   "family": "science-sequence"
+  },
+  "G3-232": {
+   "family": "science-sequence"
+  },
+  "G3-233": {
+   "family": "science-match"
+  },
+  "G3-234": {
+   "family": "science-match"
+  },
+  "G3-235": {
+   "family": "science-sort"
+  },
+  "G3-236": {
+   "family": "science-match"
+  },
+  "G3-237": {
+   "family": "maps"
+  },
+  "G3-238": {
+   "family": "science-match"
+  },
+  "G3-239": {
+   "family": "science-match"
+  },
+  "G3-240": {
+   "family": "maps"
+  },
+  "G3-241": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G3-301": {
    "family": "arrays-multiplication"
@@ -1877,6 +2201,9 @@
   "G3-316": {
    "family": "fractions"
   },
+  "G3-317": {
+   "family": "fractions"
+  },
   "G3-318": {
    "family": "fractions"
   },
@@ -1894,6 +2221,9 @@
   },
   "G3-323": {
    "family": "number-lines"
+  },
+  "G3-325": {
+   "family": "comparing-numbers"
   },
   "G3-326": {
    "family": "number-charts"
@@ -2033,6 +2363,15 @@
   "G3-376": {
    "family": "word-problems"
   },
+  "G3-377": {
+   "family": "division-with-remainder"
+  },
+  "G3-378": {
+   "family": "logic-puzzles"
+  },
+  "G3-379": {
+   "family": "logic-puzzles"
+  },
   "G3-380": {
    "family": "division-with-remainder"
   },
@@ -2105,11 +2444,20 @@
   "G3-405": {
    "family": "multiplication-tables"
   },
+  "G3-406": {
+   "family": "number-lines"
+  },
   "G3-407": {
    "family": "multiplication-tables"
   },
   "G3-410": {
    "family": "multiplication-tables"
+  },
+  "G3-422": {
+   "family": "science-match"
+  },
+  "G3-481": {
+   "family": "number-lines"
   },
   "G3-482": {
    "family": "multiplication-tables"
@@ -2269,6 +2617,9 @@
   "G3-604": {
    "family": "healthy-habits"
   },
+  "G3-607": {
+   "family": "healthy-habits"
+  },
   "G3-609": {
    "family": "feelings"
   },
@@ -2328,9 +2679,6 @@
   },
   "G3-634": {
    "family": "number-lines"
-  },
-  "G3-635": {
-   "family": "multiplication-tables"
   },
   "G3-636": {
    "family": "arrays-multiplication"
@@ -2433,9 +2781,6 @@
   "G3-702": {
    "family": "story-sequencing"
   },
-  "G3-706": {
-   "family": "story-sequencing"
-  },
   "G3-707": {
    "family": "sentence-building"
   },
@@ -2444,6 +2789,9 @@
   },
   "G3-709": {
    "family": "science-sequence"
+  },
+  "G3-710": {
+   "family": "science-match"
   },
   "G3-711": {
    "family": "science-sort"
@@ -2650,12 +2998,6 @@
   "G3-972": {
    "family": "alphabetical-order"
   },
-  "G3-984": {
-   "family": "word-parts"
-  },
-  "G3-985": {
-   "family": "word-classes"
-  },
   "K-002": {
    "family": "counting-pictures"
   },
@@ -2695,6 +3037,9 @@
   "K-015": {
    "family": "tally-counting"
   },
+  "K-016": {
+   "family": "counting-pictures"
+  },
   "K-017": {
    "family": "counting-frames"
   },
@@ -2716,6 +3061,9 @@
   "K-023": {
    "family": "number-charts"
   },
+  "K-024": {
+   "family": "counting-frames"
+  },
   "K-025": {
    "family": "tally-counting"
   },
@@ -2729,6 +3077,9 @@
    "family": "counting-pictures"
   },
   "K-030": {
+   "family": "counting-pictures"
+  },
+  "K-031": {
    "family": "counting-pictures"
   },
   "K-032": {
@@ -2848,6 +3199,60 @@
   },
   "K-080": {
    "family": "visual-discrimination"
+  },
+  "K-081": {
+   "family": "feelings"
+  },
+  "K-097": {
+   "family": "earth-and-space"
+  },
+  "K-100": {
+   "family": "read-and-do"
+  },
+  "K-102": {
+   "family": "story-sequencing"
+  },
+  "K-103": {
+   "family": "feelings"
+  },
+  "K-105": {
+   "family": "find-the-differences"
+  },
+  "K-111": {
+   "family": "syllable-split"
+  },
+  "K-112": {
+   "family": "story-sequencing"
+  },
+  "K-113": {
+   "family": "feelings"
+  },
+  "K-115": {
+   "family": "letter-knowledge"
+  },
+  "K-116": {
+   "family": "cursive-writing"
+  },
+  "K-118": {
+   "family": "verb-forms"
+  },
+  "K-119": {
+   "family": "verb-forms"
+  },
+  "K-120": {
+   "family": "pronouns"
+  },
+  "K-121": {
+   "family": "picture-vocabulary"
+  },
+  "K-123": {
+   "family": "matching"
+  },
+  "K-124": {
+   "family": "sorting-categories"
+  },
+  "K-125": {
+   "family": "word-building"
   },
   "K-201": {
    "family": "science-sort"
@@ -2969,6 +3374,12 @@
   "K-247": {
    "family": "pre-writing"
   },
+  "K-249": {
+   "family": "number-tracing"
+  },
+  "K-250": {
+   "family": "number-tracing"
+  },
   "K-251": {
    "family": "number-tracing"
   },
@@ -2978,10 +3389,16 @@
   "K-257": {
    "family": "letter-tracing"
   },
+  "K-258": {
+   "family": "letter-tracing"
+  },
   "K-265": {
    "family": "color-by-number"
   },
   "K-266": {
+   "family": "color-by-number"
+  },
+  "K-267": {
    "family": "color-by-number"
   },
   "K-268": {
@@ -2993,10 +3410,16 @@
   "K-271": {
    "family": "mazes"
   },
+  "K-272": {
+   "family": "mazes"
+  },
   "K-273": {
    "family": "number-bonds"
   },
   "K-274": {
+   "family": "number-bonds"
+  },
+  "K-275": {
    "family": "number-bonds"
   },
   "K-276": {
@@ -3019,6 +3442,9 @@
   },
   "K-287": {
    "family": "singular-plural"
+  },
+  "K-288": {
+   "family": "articles"
   },
   "K-289": {
    "family": "word-tracing"
@@ -3050,13 +3476,25 @@
   "K-306": {
    "family": "articles"
   },
+  "K-307": {
+   "family": "articles"
+  },
   "K-308": {
    "family": "dot-to-dot"
   },
   "K-309": {
    "family": "dot-to-dot"
   },
+  "K-310": {
+   "family": "word-tracing"
+  },
   "K-311": {
+   "family": "word-tracing"
+  },
+  "K-314": {
+   "family": "singular-plural"
+  },
+  "K-315": {
    "family": "word-tracing"
   },
   "K-318": {
@@ -3134,6 +3572,9 @@
   "K-345": {
    "family": "all-about-me"
   },
+  "K-346": {
+   "family": "all-about-me"
+  },
   "K-351": {
    "family": "opposites"
   },
@@ -3169,6 +3610,9 @@
   },
   "K-363": {
    "family": "human-body"
+  },
+  "K-365": {
+   "family": "weather-symbols"
   },
   "K-366": {
    "family": "recycling"
@@ -3224,6 +3668,9 @@
   "K-383": {
    "family": "habitats"
   },
+  "K-384": {
+   "family": "sink-or-float"
+  },
   "K-385": {
    "family": "pre-writing"
   },
@@ -3233,6 +3680,24 @@
   "K-387": {
    "family": "pre-writing"
   },
+  "K-392": {
+   "family": "sight-words"
+  },
+  "K-393": {
+   "family": "color-by-number"
+  },
+  "K-394": {
+   "family": "color-by-number"
+  },
+  "K-395": {
+   "family": "find-the-differences"
+  },
+  "K-396": {
+   "family": "how-to-draw"
+  },
+  "K-397": {
+   "family": "find-the-differences"
+  },
   "K-398": {
    "family": "find-the-differences"
   },
@@ -3241,6 +3706,18 @@
   },
   "K-400": {
    "family": "find-the-differences"
+  },
+  "K-401": {
+   "family": "how-to-draw"
+  },
+  "K-402": {
+   "family": "how-to-draw"
+  },
+  "K-403": {
+   "family": "how-to-draw"
+  },
+  "K-404": {
+   "family": "how-to-draw"
   },
   "K-405": {
    "family": "maze-puzzles"
@@ -3368,11 +3845,20 @@
   "K-632": {
    "family": "number-charts"
   },
+  "K-633": {
+   "family": "number-charts"
+  },
+  "K-634": {
+   "family": "number-bonds"
+  },
   "K-635": {
    "family": "number-bonds"
   },
   "K-637": {
    "family": "counting-frames"
+  },
+  "K-638": {
+   "family": "number-bonds"
   },
   "K-639": {
    "family": "arrays-multiplication"
@@ -3398,6 +3884,9 @@
   "K-690": {
    "family": "weather-symbols"
   },
+  "K-691": {
+   "family": "habitats"
+  },
   "K-692": {
    "family": "habitats"
   },
@@ -3406,6 +3895,12 @@
   },
   "K-703": {
    "family": "earth-and-space"
+  },
+  "K-708": {
+   "family": "feelings"
+  },
+  "K-709": {
+   "family": "feelings"
   },
   "K-710": {
    "family": "feelings"
@@ -3440,8 +3935,14 @@
   "K-722": {
    "family": "maps"
   },
+  "K-723": {
+   "family": "maps"
+  },
   "K-724": {
    "family": "science-sort"
+  },
+  "K-726": {
+   "family": "graphing-data"
   },
   "K-729": {
    "family": "sound-boxes"
@@ -3467,6 +3968,12 @@
   "K-738": {
    "family": "sentence-building"
   },
+  "K-739": {
+   "family": "sorting-categories"
+  },
+  "K-740": {
+   "family": "feelings"
+  },
   "K-741": {
    "family": "reading-comprehension",
    "kind": "lesson"
@@ -3481,23 +3988,129 @@
   "K-744": {
    "family": "sorting-categories"
   },
+  "K-745": {
+   "family": "science-sort"
+  },
+  "K-746": {
+   "family": "science-sort"
+  },
+  "K-748": {
+   "family": "science-match"
+  },
+  "K-750": {
+   "family": "all-about-me"
+  },
+  "K-751": {
+   "family": "science-match"
+  },
   "K-770": {
    "family": "all-about-me"
+  },
+  "K-777": {
+   "family": "sorting-categories"
+  },
+  "K-778": {
+   "family": "recycling"
+  },
+  "K-785": {
+   "family": "all-about-me"
+  },
+  "K-786": {
+   "family": "feelings"
+  },
+  "K-790": {
+   "family": "all-about-me"
+  },
+  "K-802": {
+   "family": "healthy-habits"
+  },
+  "K-803": {
+   "family": "healthy-habits"
+  },
+  "K-804": {
+   "family": "healthy-habits"
+  },
+  "K-807": {
+   "family": "healthy-habits"
+  },
+  "K-808": {
+   "family": "healthy-habits"
+  },
+  "K-832": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "K-837": {
+   "family": "sight-words"
+  },
+  "K-854": {
+   "family": "healthy-habits"
   },
   "K-875": {
    "family": "singular-plural"
   },
+  "K-888": {
+   "family": "money"
+  },
+  "K-896": {
+   "family": "science-match"
+  },
+  "K-898": {
+   "family": "five-senses"
+  },
+  "K-900": {
+   "family": "story-sequencing"
+  },
+  "K-901": {
+   "family": "healthy-habits"
+  },
+  "K-903": {
+   "family": "five-senses"
+  },
   "K-904": {
    "family": "syllable-split"
+  },
+  "K-905": {
+   "family": "letter-knowledge"
   },
   "K-910": {
    "family": "rhyming-words"
   },
+  "K-911": {
+   "family": "phonological-awareness"
+  },
+  "K-912": {
+   "family": "syllable-split"
+  },
+  "K-914": {
+   "family": "phonological-awareness"
+  },
+  "K-915": {
+   "family": "compound-words"
+  },
+  "K-916": {
+   "family": "sound-boxes"
+  },
+  "K-917": {
+   "family": "letter-knowledge"
+  },
   "K-918": {
    "family": "letter-knowledge"
   },
+  "K-920": {
+   "family": "story-sequencing"
+  },
+  "K-922": {
+   "family": "all-about-me"
+  },
+  "K-923": {
+   "family": "picture-word-cards"
+  },
   "K-924": {
    "family": "five-senses"
+  },
+  "K-925": {
+   "family": "picture-vocabulary"
   },
   "K-926": {
    "family": "picture-vocabulary"
@@ -3505,23 +4118,113 @@
   "K-927": {
    "family": "question-words"
   },
+  "K-928": {
+   "family": "word-guess"
+  },
+  "K-929": {
+   "family": "question-words"
+  },
+  "K-930": {
+   "family": "opposites"
+  },
+  "K-932": {
+   "family": "matching"
+  },
   "K-933": {
    "family": "read-and-color"
+  },
+  "K-934": {
+   "family": "read-and-do"
+  },
+  "K-935": {
+   "family": "synonyms"
   },
   "K-936": {
    "family": "opposites"
   },
+  "K-937": {
+   "family": "question-words"
+  },
+  "K-938": {
+   "family": "sorting-categories"
+  },
+  "K-940": {
+   "family": "story-sequencing"
+  },
+  "K-941": {
+   "family": "story-sequencing"
+  },
   "K-942": {
    "family": "story-sequencing"
   },
+  "K-943": {
+   "family": "sorting-categories"
+  },
+  "K-944": {
+   "family": "matching"
+  },
+  "K-945": {
+   "family": "animal-fact-file"
+  },
   "K-946": {
    "family": "plants"
+  },
+  "K-947": {
+   "family": "read-and-do"
+  },
+  "K-948": {
+   "family": "sorting-categories"
+  },
+  "K-949": {
+   "family": "matching"
+  },
+  "K-951": {
+   "family": "matching"
   },
   "K-954": {
    "family": "counting-pictures"
   },
   "K-958": {
    "family": "visual-logic"
+  },
+  "K-962": {
+   "family": "seasons"
+  },
+  "K-963": {
+   "family": "science-match"
+  },
+  "K-964": {
+   "family": "science-sort"
+  },
+  "K-967": {
+   "family": "science-match"
+  },
+  "K-969": {
+   "family": "position-words"
+  },
+  "K-970": {
+   "family": "science-sort"
+  },
+  "K-971": {
+   "family": "science-sort"
+  },
+  "K-973": {
+   "family": "science-sort"
+  },
+  "K-975": {
+   "family": "science-sort"
+  },
+  "K-976": {
+   "family": "science-match"
+  },
+  "K-977": {
+   "family": "road-safety"
+  },
+  "K-980": {
+   "family": "maps"
+  },
+  "K-981": {
+   "family": "family"
   }
  }
 }

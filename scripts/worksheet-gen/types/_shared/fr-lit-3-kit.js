@@ -19,7 +19,7 @@ const li = (i) => Math.max(8, Math.min(14, i + LI));
 const seyes = (n, o = {}) => X.seyes(n, { ...o, i: li(o.i || 12) });
 const lines = (n, i = 12, o = {}) => seyes(n, { i, ...o });
 const begin = (s, w, n = 1, i = 12, m = 14) => row([`<span style="width:${w}px;display:flex">${t(typo1(s), 18)}</span>`, seyes(n, { i, w: W - w - 10, margin: m })], 10);
-const columns = (heads, keys, h, o = {}) => X.columns(heads, keys, h, { ...o, i: li(o.i || 11) });
+const columns = (heads, keys, h, o = {}) => X.columns(heads, keys, h, { ...o, i: li(o.i || 11) }).replace(/data-c3-key="[^"]*"/g, (m) => m.replace(/\., /g, ' ; '));
 
 const at = (list, v, level) => X.nth(list, v + 2 * (level - 1));
 const teal = (s, fs = 16) => `<span class="fr-t" data-dk-box data-fr-read="1" style="font-size:${fs}px;line-height:${fs + 5}px;color:${T.teal}">${esc(typo1(s))}</span>`;
@@ -63,6 +63,15 @@ const half = (a, b, gap = 14) => row([a, b], gap, 'align-items:flex-start;');
 const field = (label, n, o = {}) => `<div data-lc-open="1" style="display:flex;flex-direction:column;gap:3px;width:${o.w || W}px">${say(label, o.w || W, o.fs || 16)}${seyes(n, { i: o.i || 11, w: o.w || W, margin: o.margin || (o.w ? 12 : 24) })}</div>`;
 const drawn = (label, w, h) => `<div data-lc-open="1">${K.drawBox(w, h, label)}</div>`;
 
+/** the keys as the teacher reads them: answers of one row separated by « ; », never « ., » ; « ligne 12 » after a colon */
+function tidyKeys(keys) {
+  const one = (k) => k.replace(/\.(?:, )/g, ' ; ').replace(/([!?…»])\s?, (?=\p{Lu}|«)/gu, '$1 ; '), out = [];
+  for (const [L, k0, r] of keys) {
+    const k = one(k0), z = out[out.length - 1], q = L.replace(/[a-z]+$/, '');
+    if (r && z && z[2] === r && z[0].replace(/[a-z]+$/, '') === q) { const plain = !/[\s.,;:!?»]/.test(z[1] + k); z[1] = z[1].replace(/([^.])\.$/, '$1') + (/^ligne \d/.test(k) ? ' : ' : plain ? ', ' : ' ; ') + k; } else out.push([L, k, r]);
+  }
+  return out;
+}
 const root = (mode, inner, gap) => X.X.root('ce2-' + mode, inner, gap, 700).replace('data-lc-band="G1"', 'data-lc-band="G3"').replace('flex-direction:column;', 'flex-direction:column;justify-content:space-between;');
 /**
  * def = { mode, title | fn(unit), aim, hint {1,2,3} | text | fn(unit, level), fn({ level, v, unit }, rng, B), gap? }
@@ -75,6 +84,8 @@ function page(def, B, args, ctx) {
   X.X.start(difficulty, ctx.rng, { variant: v });
   const inner = [].concat(def.fn({ level: difficulty, v, unit }, ctx.rng, B)).join(''), pg = X.page(), keys = pg.keys.map((k) => k.slice()), read = pg.read.map((r) => r.text), wordsOf = [...new Set(pg.printed)];
   const h = def.hint, ti = typeof def.title === 'function' ? def.title(unit) : def.title, f = (x) => typo1(typeof x === 'function' ? x(unit, difficulty) : x);
+  for (const [q, list] of Object.entries(pg.rowText || {})) { const seen = []; pg.keys = pg.keys.filter(([L, , r]) => { if (L.replace(/[a-z]+$/, '') !== q || seen.includes(r)) return L.replace(/[a-z]+$/, '') !== q; seen.push(r); return true; }).map((k) => (k[0].replace(/[a-z]+$/, '') === q ? [k[0], list[seen.indexOf(k[2])], k[2]] : k)); }
+  pg.keys = tidyKeys(pg.keys);
   const extraPages = X.teacher(typo1(ti), f(def.aim), typeof h === 'object' ? typo1(h[difficulty]) : f(h));
   return { bodyHtml: root(def.mode, inner, (def.gap || 9) - LG).replace(/<\/(span|b)>[ \u00a0]([?!:;])/g, `</$1><span>${NB}$2</span>`).replace(/>([^<{]+)</g, (m, s) => `>${s.replace(/ ([?!:;»])/g, NB + '$1').replace(/« /g, '«' + NB)}<`), extraPages, meta: { mode: 'ce2-' + def.mode, unit: unit || null, level: difficulty, variant: v, keys, read, words: wordsOf } };
 }

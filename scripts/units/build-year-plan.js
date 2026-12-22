@@ -23,7 +23,8 @@ const loc = arg('loc', 'en');
 const only = arg('plan', '');
 const U = path.join(REPO, 'frontend', 'content', 'units');
 const plans = (JSON.parse(fs.readFileSync(path.join(U, 'units.' + loc + '.json'), 'utf8')).plans || []).filter((p) => !only || p.id === only);
-const ui = JSON.parse(fs.readFileSync(path.join(U, 'ui.' + loc + '.json'), 'utf8'));
+const uiAll = JSON.parse(fs.readFileSync(path.join(U, 'ui.' + loc + '.json'), 'utf8'));
+let ui = uiAll;
 const messages = JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'messages', loc + '.json'), 'utf8'));
 const LEVEL_KEY = { P: 'preschool', K: 'kindergarten', 1: 'grade_1', 2: 'grade_2', 3: 'grade_3', 4: 'grade_4', 5: 'grade_5' };
 const PAPER = loc === 'en' || loc === 'es' ? 'Letter' : 'A4';
@@ -32,6 +33,8 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : '{' + k + '}'));
 
 function html(plan, dense) {
+  // a preschool theme plan takes the texts written for preschool where the language has them (`<key>_P`)
+  ui = plan.subject === 'theme' ? { ...uiAll, ...Object.fromEntries(Object.entries(uiAll).filter(([k]) => /_P$/.test(k)).map(([k, v]) => [k.slice(0, -2), v])) } : uiAll;
   const grade = messages.seo.educational_level[LEVEL_KEY[plan.grade]] || plan.grade;
   const subject = ui['subject_' + plan.subject] || plan.subject;
   const lessons = plan.units.reduce((n, r) => n + r.lessons.length, 0);

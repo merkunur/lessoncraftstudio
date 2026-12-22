@@ -160,7 +160,7 @@ function run(d) {
       } else {
         for (const x of u.lessons) if (x.days !== PACE.lessonDays(u.grade, x, { loc: l, subject: u.subject })) fail('P9', w + ' lesson ' + x.n + ': says ' + x.days + ' class days, its material carries ' + PACE.lessonDays(u.grade, x, { loc: l, subject: u.subject }));
         if (u.days !== PACE.unitDays(u.grade, u.lessons, { loc: l, subject: u.subject })) fail('P9', w + ': says ' + u.days + ' days, its lessons carry ' + PACE.unitDays(u.grade, u.lessons, { loc: l, subject: u.subject }));
-        const counted = PACE.unitWeeks(u.grade, u.lessons, { loc: l, subject: u.subject });
+        const counted = PACE.unitWeeks(u.grade, u.lessons, { loc: l, subject: u.subject, id: u.id });
         if (u.weeks !== counted) fail('P9', w + ': says ' + u.weeks + ' weeks, counted ' + counted);
       }
       if (WEEK_RE[l]) { const m = WEEK_RE[l].exec(u.metaDescription || ''); const named = m ? WEEK_WORDS[l].indexOf((m[1] || m[2]).toLowerCase()) : null; if (named != null && named !== u.weeks) fail('P9', w + ': the description names ' + named + ' week(s), the unit takes ' + u.weeks); }
@@ -215,7 +215,7 @@ function run(d) {
         if (t && WHOLE_YEAR[l] && WHOLE_YEAR[l].test(t)) fail('P7', w + ': "' + t.slice(0, 60) + '" claims a whole school year');
       }
       if (p.units.length < 3) fail('P7', w + ': ' + p.units.length + ' units (at least 3)');
-      let week = 0;
+      let week = 0, lastFrom = 0;
       // social studies (two sessions a week) shares the half week where one unit ends and the next begins: its rows are
       // counted from the sessions (scripts/units/assemble.js, 2026-11-24); every other plan counts whole-unit weeks
       const shared = p.subject === 'social' || p.subject === 'sachunterricht';   // German Sachunterricht: three sessions a week (assemble.js)
@@ -227,11 +227,15 @@ function run(d) {
         if (u.grade !== p.grade || u.subject !== p.subject) fail('P7', w + ': ' + r.id + ' is a unit of another grade or subject');
         if (inPlan.has(r.id)) fail('P7', w + ': ' + r.id + ' is in two plans'); inPlan.set(r.id, p.id);
         if (r.slug !== u.slug || r.title !== u.title || r.weeks !== u.weeks || r.lessons.join('|') !== u.lessons.map((x) => x.title).join('|')) fail('P7', w + ': the row of ' + r.id + ' is not what the unit says');
-        const from = shared ? Math.floor(sessions / spw) + 1 : week + 1;
-        const to = shared ? Math.ceil((sessions + u.days) / spw) : week + r.weeks;
+        // units that run side by side name their weeks (pacing.js CALENDAR): in order of their first week, no week without a unit
+        const cal = PACE.CALENDAR[r.id];
+        if (cal && (r.from > week + 1 || r.from < lastFrom)) fail('P7', w + ': the calendar of ' + r.id + ' leaves a week empty or goes back');
+        lastFrom = r.from;
+        const from = cal ? cal[0] : shared ? Math.floor(sessions / spw) + 1 : week + 1;
+        const to = cal ? cal[1] : shared ? Math.ceil((sessions + u.days) / spw) : week + r.weeks;
         if (r.from !== from || r.to !== to) fail('P7', w + ': the weeks of ' + r.id + ' do not follow the unit before it');
         sessions += u.days;
-        week = r.to;
+        week = cal ? Math.max(week, r.to) : r.to;
         if (p.status === 'live' && u.status !== 'live') fail('P7', w + ': the plan is live and its unit ' + r.id + ' is not');
       }
       if (p.weeks !== week) fail('P7', w + ': ' + p.weeks + ' weeks, its units add up to ' + week);
@@ -305,8 +309,10 @@ function run(d) {
     // a type of a lower grade at most twice in one kind of block
     const useOf = new Map();
     for (const p of L.packs.filter((x) => x.week)) for (const b of p.blocks) {
-      if (b.key === 'closing') { const k = p.grade + ' closing ' + b.type; useOf.set(k, (useOf.get(k) || 0) + 1); if (useOf.get(k) === 4) fail('P8', l + ' grade ' + p.grade + ': the End-of-the-day type ' + b.type + ' in more than 3 week days'); }
-      if (String(p.grade) === '3' && !/^G3-/.test(b.type)) { const k = '3 ' + b.key + ' ' + b.type; useOf.set(k, (useOf.get(k) || 0) + 1); if (useOf.get(k) === 3) fail('P8', l + ' grade 3: the lower-grade type ' + b.type + ' in more than 2 ' + b.key + ' blocks'); }
+      // a spare page (the class ends together, the page is for who finishes early; the Swedish NO and SO lessons, four
+      // lessons a week in a grade, 2026-12-22): at most 5, counted with the closings of the other lessons
+      if (b.key === 'closing') { const k = p.grade + ' closing ' + b.type, own = k + ' own'; useOf.set(k, (useOf.get(k) || 0) + 1); if (!b.spare) useOf.set(own, (useOf.get(own) || 0) + 1); if (b.spare ? useOf.get(k) === 6 : useOf.get(own) === 4) fail('P8', l + ' grade ' + p.grade + ': the End-of-the-day type ' + b.type + ' in more than ' + (b.spare ? 5 : 3) + ' week days'); }
+      if (String(p.grade) === '3' && !/^G3-/.test(b.type)) { const k = 'low 3 ' + b.key + ' ' + b.type, max = b.spare ? 5 : l === 'sv' && ['science', 'social'].includes(p.subject) ? 3 : 2; useOf.set(k, (useOf.get(k) || 0) + 1); if (useOf.get(k) === max + 1) fail('P8', l + ' grade 3: the lower-grade type ' + b.type + ' in more than ' + max + ' ' + b.key + ' blocks'); }
     }
     // a week day's script names only things its page shows (scripts/sub-plans/picture-words.js)
     // ... and gives no answers of another page: "the page for everyone" is a page of the 24 days (Part 5.2)
@@ -328,7 +334,7 @@ function run(d) {
       if (name === 'sub-plans/ui' && l !== 'en' && L.packs.some((x) => x.week)) for (const k of Object.keys((d.loc.sv && d.loc.sv.uiS) || {})) if ((/^(week[A-Z]|hubWeek(?!sSubject))/.test(k) || (ui.binderBtn && /^binder[A-Z]/.test(k))) && !ui[k]) fail('P6', l + ' sub-plans/ui: no "' + k + '", which its week lessons show');
       if (name === 'units/ui') for (const [k, needed] of Object.entries(NEEDED_KEYS)) if (needed(L.plans || []) && !ui[k]) fail('P6', l + ' units/ui: its plans need "' + k + '"');
       for (const [k, v] of Object.entries(ui)) { if (typeof v !== 'string' || !v.trim()) fail('P6', l + ' ' + name + ': "' + k + '" is empty'); else if (FREE[l].test(v)) fail('P5', l + ' ' + name + ': "' + k + '" says free'); }
-      if (base && l !== 'en') { const keys = (o) => Object.keys(o).filter((k) => !ENGLISH_FIRST.has(k) && !(name === 'units/ui' && ONE_LANGUAGE_SUBJECT[k] === l) && !(name === 'units/ui' && NEEDED_KEYS[k]) && !(name === 'units/ui' && /^(hubChoicePlanLink|choicePlan[A-Za-z]+|planHonestOver)_(P|K|[1-3])$/.test(k)) && !(name === 'sub-plans/ui' && /_K$/.test(k) && l === 'de') && !(name === 'sub-plans/ui' && SUB_ENGLISH_FIRST.test(k))).sort().join('|'); const a = keys(base), b = keys(ui); if (a !== b) fail('P6', l + ' ' + name + ': its keys are not the keys of the English file'); }
+      if (base && l !== 'en') { const keys = (o) => Object.keys(o).filter((k) => !ENGLISH_FIRST.has(k) && !(name === 'units/ui' && /_P$/.test(k) && o[k.slice(0, -2)]) && !(name === 'units/ui' && k === 'guideChecklistCols') && !(name === 'units/ui' && ONE_LANGUAGE_SUBJECT[k] === l) && !(name === 'units/ui' && NEEDED_KEYS[k]) && !(name === 'units/ui' && /^(hubChoicePlanLink|choicePlan[A-Za-z]+|planHonestOver)_(P|K|[1-3])$/.test(k)) && !(name === 'sub-plans/ui' && /_K$/.test(k) && (l === 'de' || l === 'sv' || l === 'nl' || l === 'no' || l === 'fr') && o[k.slice(0, -2)]) && !(name === 'sub-plans/ui' && SUB_ENGLISH_FIRST.test(k))).sort().join('|'); const a = keys(base), b = keys(ui); if (a !== b) fail('P6', l + ' ' + name + ': its keys are not the keys of the English file'); }
     }
   }
   return fails;
@@ -387,6 +393,8 @@ const POISONS = [
   ['two points with the same note', 'P3', (d) => { const a = d.loc.en.units[0].lessons; a[2].note = clone(a[3].note); }],
   ['a year plan with a unit of another grade', 'P7', (d) => { const p = d.loc.en.plans[0]; const other = d.loc.en.plans[1].units[0]; p.units[1] = clone(other); }],
   ['a year plan of two units', 'P7', (d) => { d.loc.en.plans[0].units.length = 2; }],
+  ['a calendar plan with an empty week', 'P7', (d) => { const p = d.loc.fr.plans.find((x) => PACE.CALENDAR[x.units[0].id]); p.units.splice(1, 1); }],
+  ['a calendar plan whose row says other weeks', 'P7', (d) => { const p = d.loc.fr.plans.find((x) => PACE.CALENDAR[x.units[0].id]); p.units[3].to += 1; }],
   ['a year plan whose weeks skip one', 'P7', (d) => { const r = d.loc.en.plans[0].units[1]; r.from += 1; r.to += 1; }],
   ['a year plan with the slug of a unit', 'P7', (d) => { d.loc.en.plans[0].slug = d.loc.en.units[0].slug; }],
   ['a live year plan with a unit that is not live', 'P7', (d) => { const p = d.loc.en.plans[0]; p.status = 'live'; d.loc.en.units.find((u) => u.id === p.units[0].id).status = 'pilot'; }],
@@ -402,6 +410,7 @@ const POISONS = [
   ['two pages of one worksheet family in a week day', 'P8', (d) => { const p = d.loc.en.packs.find((x) => x.week); p.blocks[1].type = p.blocks[0].type; }],
   ['two stories in a week day', 'P8', (d) => { const p = d.loc.en.packs.find((x) => x.grade === '2' && x.week); p.blocks[0].type = 'G2-269'; p.blocks[1].type = 'G2-270'; }],
   ['an End-of-the-day type in four week days of a grade', 'P8', (d) => { const ps = d.loc.en.packs.filter((x) => x.grade === '2' && x.week).slice(0, 4); for (const p of ps) p.blocks.find((b) => b.key === 'closing').type = 'G1-148'; }],
+  ['a spare page in six lessons of a grade', 'P8', (d) => { const ps = d.loc.sv.packs.filter((x) => x.blocks.some((b) => b.spare) && x.grade === '2').slice(0, 6); for (const p of ps) p.blocks.find((b) => b.spare).type = 'G1-148'; }],
   ['a lower-grade type in three Grade 3 blocks of one kind', 'P8', (d) => { const ps = d.loc.en.packs.filter((x) => x.grade === '3' && x.week).slice(0, 3); for (const p of ps) p.blocks.find((b) => b.key === 'logic').type = 'G1-420'; }],
   ['a script that names a picture its page does not show', 'P4', (d) => { const p = d.loc.en.packs.find((x) => x.week); const b = p.blocks.find((x) => !(d.subPages[x.core].pictures.includes('walrus'))); b.script.stuck += ' Point to the walrus.'; }],
   ['a page that does not show what its script names', 'P4', (d) => { const { named, GENERIC, EXAMPLES, DRAWN } = require('../sub-plans/picture-words.js'); for (const p of d.loc.en.packs.filter((x) => x.week)) for (const b of p.blocks) { const pg = d.subPages[b.core]; /* a word the gate also accepts another way (generic, a lesson example, drawn by the type) cannot bite (2026-11-23) */ const w = named([b.script.say, b.script.first, b.script.stuck].join(' ')).find((x) => pg.pictures.includes(x) && !GENERIC[x] && !(EXAMPLES[b.point] || {})[x] && !(DRAWN[b.type] || []).includes(x) && pg.pictures.filter((k) => k === x).length === 1); if (w) { const same = (x) => x === w || x === w + 's' || x === w + 'es' || w === x + 's' || w === x + 'es';   /* the word in every number form (2026-11-23: a page printing "cats" kept the poison from biting) */ d.subPages[b.core] = { pictures: pg.pictures.filter((x) => !same(x)), words: pg.words.filter((x) => !same(x)) }; return; } } throw new Error('no script names a picture of its page'); }],

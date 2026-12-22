@@ -152,7 +152,7 @@ module.exports = {
       ...maze('”Hitta vägen från start till mål. Ni får bara gå på stenar där summan blir 10. Räkna ut varje sten innan ni går på den.”', 'Säg tiokompisarna tillsammans: 1 och 9, 2 och 8, ända till 10 och 0, och skriv dem på tavlan. Visa var labyrinten börjar. Räkna ut de första stenarna tillsammans: blir det 10?', 'Barnet räknar ut stenen och jämför med tiokompisarna på tavlan. Blir det inte 10, får barnet inte gå där och prövar en annan sten.'),
       byType: {
         'K-457': {
-          say: '”Cirkeln visar hur många det är totalt. Några kan ni se, resten gömmer sig under bägaren. Skriv hur många som gömmer sig.”',
+          say: '”Cirkeln visar hur många det är tillsammans. Några kan ni se, resten gömmer sig under bägaren. Skriv hur många som gömmer sig.”',
           first: 'Lägg 10 pennor på din bänk och göm några under en bok. Säg: ”Jag har 10. Ni ser 6. Hur många gömmer sig?” Låt barnen räkna vidare från 6 till 10 på fingrarna. Gör den första uppgiften på bladet tillsammans.',
           stuck: 'Barnet räknar dem som syns och räknar sedan vidare på fingrarna upp till talet i cirkeln. Antalet fingrar är de som gömmer sig.',
         },
@@ -257,7 +257,7 @@ module.exports = {
       byType: {
         'G1-381': {
           say: '”Läs namnet i varje rad och ringa in alla former som verkligen är en sådan form, också de som är vridna eller smala.”',
-          first: 'Rita en kvadrat på tavlan och samma kvadrat vriden på hörnet. Fråga: ”Är det fortfarande en kvadrat?” Ja, sidorna är lika långa. Rita en smal triangel: den har också tre sidor.',
+          first: 'Rita en kvadrat på tavlan och samma kvadrat vriden på hörnet. Fråga: ”Är det fortfarande en kvadrat?” Ja, sidorna är lika långa och hörnen är raka. Rita en smal triangel: den har också tre sidor.',
           stuck: 'Barnet räknar sidorna och hörnen på varje form. Läs namnet för barnet och fråga: ”Har den lika många sidor som en sådan form ska ha?”',
         },
       },
@@ -356,7 +356,7 @@ module.exports = {
         'G1-567': {
           say: '”Läs varje räknehändelse. Skriv de två tal ni vet i blockmodellen och ett frågetecken där delen fattas. Skriv en uträkning och sedan svaret.”',
           first: 'Rita en blockmodell på tavlan: ett långt block för det hela, 12, och under det två delar, 5 och ett frågetecken. Visa att man tar det hela minus den del man vet: 12 − 5 = 7.',
-          stuck: 'Läs räknehändelsen tillsammans med barnet och fråga: ”Hur många är det sammanlagt? Hur många vet vi om?” Barnet skriver talen i blocken och räknar det hela minus delen.',
+          stuck: 'Läs räknehändelsen tillsammans med barnet och fråga: ”Hur många är det tillsammans? Hur många vet vi om?” Barnet skriver talen i blocken och räknar det hela minus delen.',
         },
       },
     },

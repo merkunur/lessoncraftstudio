@@ -1,0 +1,938 @@
+{
+ "K:read-picture-book#forskola-valkommen": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:word-picture-match#forskola-valkommen": {
+  "id": "LPFO.2.2.11",
+  "text": "ett nyanserat talspråk och ordförråd"
+ },
+ "P:how-many-are-we#forskola-valkommen": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för antal, ordning och tal"
+ },
+ "P:my-coat-hook#forskola-valkommen": {
+  "id": "LPFO.2.2.1",
+  "text": "utveckla sin identitet och känna trygghet i den"
+ },
+ "K:my-day#forskola-valkommen": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för tid"
+ },
+ "K:put-materials-back#forskola-valkommen": {
+  "id": "LPFO.2.3.2",
+  "text": "förmåga att ta ansvar för miljön i förskolan"
+ },
+ "K:how-to-draw#forskola-valkommen": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att skapa samt förmåga att uttrycka upplevelser i bild och form"
+ },
+ "K:move-and-count#forskola-valkommen": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:read-picture-book#forskola-jag-ar-jag": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:word-picture-match#forskola-jag-ar-jag": {
+  "id": "LPFO.2.2.11",
+  "text": "ett nyanserat talspråk och ordförråd"
+ },
+ "K:compare-size-extremes#forskola-jag-ar-jag": {
+  "id": "LPFO.2.2.19",
+  "text": "förmåga att undersöka och använda matematiska begrepp"
+ },
+ "K:i-can#forskola-jag-ar-jag": {
+  "id": "LPFO.2.2.2",
+  "text": "självständighet och tillit till sin egen förmåga"
+ },
+ "K:space-bubble#forskola-jag-ar-jag": {
+  "id": "LPFO.2.2.1",
+  "text": "medvetenhet om rätten till sin kroppsliga och personliga integritet"
+ },
+ "K:move-in-all-weathers#forskola-jag-ar-jag": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:read-picture-book#forskola-kanslor": {
+  "id": "LPFO.2.2.10",
+  "text": "förmåga att tolka och samtala om berättelser och bilder"
+ },
+ "K:word-picture-match#forskola-kanslor": {
+  "id": "LPFO.2.2.11",
+  "text": "ett nyanserat talspråk och ordförråd"
+ },
+ "K:same-different-visual#forskola-kanslor": {
+  "id": "LPFO.2.2.8",
+  "text": "förmåga att använda och förstå begrepp och se samband"
+ },
+ "K:calm-down#forskola-kanslor": {
+  "id": "LPFO.2.2.7",
+  "text": "förståelse för hur viktigt det är att ta hand om sin hälsa och sitt välbefinnande"
+ },
+ "K:take-turns-share#forskola-kanslor": {
+  "id": "LPFO.2.2.4",
+  "text": "förmåga att samarbeta och hantera konflikter"
+ },
+ "K:solve-a-toy-problem#forskola-kanslor": {
+  "id": "LPFO.2.2.4",
+  "text": "förmåga att samarbeta och hantera konflikter"
+ },
+ "K:me-and-a-friend#forskola-kanslor": {
+  "id": "LPFO.2.2.1",
+  "text": "utveckla sin identitet och känna trygghet i den"
+ },
+ "K:read-picture-book#forskola-familj": {
+  "id": "LPFO.2.2.10",
+  "text": "förmåga att tolka och samtala om berättelser och bilder"
+ },
+ "K:read-picture-book#forskola-familj-minlillebror": {
+  "id": "LPFO.2.2.11",
+  "text": "förmåga att berätta och uttrycka tankar"
+ },
+ "K:position-words#forskola-familj": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för rum"
+ },
+ "K:many-kinds-of-families#forskola-familj": {
+  "id": "LPFO.2.1.4",
+  "text": "respekt och förståelse för alla människors lika värde"
+ },
+ "K:family-traditions#forskola-familj": {
+  "id": "LPFO.2.2.13",
+  "text": "utveckla sin kulturella identitet samt intresse för olika kulturer"
+ },
+ "K:pre-writing-strokes#forskola-familj": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:read-picture-book#forskola-applen-och-skord": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:word-picture-match#forskola-applen-och-skord": {
+  "id": "LPFO.2.2.11",
+  "text": "ett nyanserat talspråk och ordförråd"
+ },
+ "P:harvest-table-count#forskola-applen-och-skord": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för mängder och antal"
+ },
+ "P:kitchen-lab#forskola-applen-och-skord": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för mätning och förändring"
+ },
+ "K:harvest-festival#forskola-applen-och-skord": {
+  "id": "LPFO.2.2.22",
+  "text": "kunskaper om växter och djur"
+ },
+ "K:colour-by-number#forskola-applen-och-skord": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att skapa samt förmåga att uttrycka upplevelser i bild och form"
+ },
+ "K:read-picture-book#forskola-i-hostskogen": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:picture-talk#forskola-i-hostskogen": {
+  "id": "LPFO.2.2.10",
+  "text": "förmåga att tolka och samtala om berättelser och bilder"
+ },
+ "P:nature-pattern-mat#forskola-i-hostskogen": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för mönster och ordning"
+ },
+ "K:autumn-finds-sort#forskola-i-hostskogen": {
+  "id": "LPFO.2.2.23",
+  "text": "förmåga att utforska, ställa frågor om och samtala om naturvetenskap"
+ },
+ "P:mushroom-show-an-adult#forskola-i-hostskogen": {
+  "id": "LPFO.2.2.7",
+  "text": "förståelse för hur viktigt det är att ta hand om sin hälsa och sitt välbefinnande"
+ },
+ "K:right-of-public-access#forskola-i-hostskogen": {
+  "id": "LPFO.2.1.5",
+  "text": "ett växande ansvar och intresse för hållbar utveckling"
+ },
+ "P:forest-bingo#forskola-i-hostskogen": {
+  "id": "LPFO.2.2.22",
+  "text": "kunskaper om växter och djur"
+ },
+ "K:pre-writing-strokes#forskola-i-hostskogen": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:mazes#forskola-i-hostskogen": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för rum"
+ },
+ "K:read-picture-book#forskola-skogens-djur": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:read-picture-book#forskola-skogens-djur-algen": {
+  "id": "LPFO.2.2.23",
+  "text": "förmåga att utforska, ställa frågor om och samtala om naturvetenskap"
+ },
+ "K:heavy-light#forskola-skogens-djur": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för mätning och förändring"
+ },
+ "K:animals-prepare-for-winter#forskola-skogens-djur": {
+  "id": "LPFO.2.2.20",
+  "text": "förståelse för samband i naturen och för naturens olika kretslopp"
+ },
+ "K:act-out-verbs#forskola-skogens-djur": {
+  "id": "LPFO.2.2.11",
+  "text": "förmåga att leka med ord"
+ },
+ "K:colour-by-number#forskola-skogens-djur": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att skapa samt förmåga att uttrycka upplevelser i bild och form"
+ },
+ "K:bilingual-cards#forskola-varlden-hos-oss": {
+  "id": "LPFO.2.2.15",
+  "text": "utveckla både det svenska språket och sitt modersmål"
+ },
+ "K:read-picture-book#forskola-varlden-hos-oss": {
+  "id": "LPFO.2.2.11",
+  "text": "förmåga att kommunicera med andra i olika sammanhang"
+ },
+ "K:class-vote#forskola-varlden-hos-oss": {
+  "id": "LPFO.2.3.3",
+  "text": "förståelse för demokratiska principer och förmåga att fatta beslut i enlighet med dem"
+ },
+ "K:food-from-around-the-world#forskola-varlden-hos-oss": {
+  "id": "LPFO.2.2.13",
+  "text": "kunskap om och intresse för olika kulturer"
+ },
+ "K:things-for-everyone#forskola-varlden-hos-oss": {
+  "id": "LPFO.2.1.4",
+  "text": "respekt och förståelse för alla människors lika värde"
+ },
+ "K:songs-from-around-the-world#forskola-varlden-hos-oss": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att uttrycka och kommunicera upplevelser i sång, musik och dans"
+ },
+ "K:read-picture-book#forskola-morker-och-ljus": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:listening-to-noises#forskola-morker-och-ljus": {
+  "id": "LPFO.2.2.11",
+  "text": "ett nyanserat talspråk och ordförråd"
+ },
+ "P:lantern-patterns#forskola-morker-och-ljus": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för mönster och ordning"
+ },
+ "K:light-helps-us-see#forskola-morker-och-ljus": {
+  "id": "LPFO.2.2.22",
+  "text": "förståelse för enkla fysikaliska fenomen"
+ },
+ "K:flashlight-shadows#forskola-morker-och-ljus": {
+  "id": "LPFO.2.2.23",
+  "text": "förmåga att utforska, ställa frågor om och samtala om naturvetenskap"
+ },
+ "P:be-seen#forskola-morker-och-ljus": {
+  "id": "LPFO.2.2.22",
+  "text": "förståelse för enkla fysikaliska fenomen"
+ },
+ "K:electricity-detectives#forskola-morker-och-ljus": {
+  "id": "LPFO.2.2.24",
+  "text": "förmåga att upptäcka och utforska teknik i vardagen"
+ },
+ "K:mazes#forskola-morker-och-ljus": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för rum"
+ },
+ "K:read-picture-book#forskola-husdjur": {
+  "id": "LPFO.2.2.22",
+  "text": "kunskaper om växter och djur"
+ },
+ "K:read-picture-book#forskola-husdjur-vararminkatt": {
+  "id": "LPFO.2.2.11",
+  "text": "ett nyanserat talspråk och ordförråd"
+ },
+ "K:position-words#forskola-husdjur": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för rum"
+ },
+ "K:caring-for-animals#forskola-husdjur": {
+  "id": "LPFO.2.3.2",
+  "text": "förmåga att ta ansvar för sina egna handlingar"
+ },
+ "K:how-to-draw#forskola-husdjur": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att skapa samt förmåga att uttrycka upplevelser i bild och form"
+ },
+ "K:mazes#forskola-husdjur": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för rum"
+ },
+ "K:dictate-a-story#forskola-barnkonventionen": {
+  "id": "LPFO.2.2.11",
+  "text": "förmåga att berätta och uttrycka tankar"
+ },
+ "K:one-to-one#forskola-barnkonventionen": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för antal, ordning och tal"
+ },
+ "K:rights-of-every-child#forskola-barnkonventionen": {
+  "id": "LPFO.2.1.4",
+  "text": "respekt och förståelse för de mänskliga rättigheterna"
+ },
+ "K:helping-others#forskola-barnkonventionen": {
+  "id": "LPFO.2.1.2",
+  "text": "förmåga att leva sig in i andra människors situation samt vilja att hjälpa andra"
+ },
+ "K:children-conference#forskola-barnkonventionen": {
+  "id": "LPFO.2.3.1",
+  "text": "förmåga att uttrycka tankar och åsikter så att de kan påverka sin situation"
+ },
+ "K:big-questions#forskola-barnkonventionen": {
+  "id": "LPFO.2.1.3",
+  "text": "förmåga att upptäcka och reflektera över livsfrågor i vardagen"
+ },
+ "K:invent-a-game#forskola-barnkonventionen": {
+  "id": "LPFO.2.2.4",
+  "text": "förmåga att samarbeta och hantera konflikter"
+ },
+ "K:read-picture-book#forskola-bygg": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:shape-naming#forskola-bygg": {
+  "id": "LPFO.2.2.19",
+  "text": "förmåga att undersöka och använda matematiska begrepp"
+ },
+ "P:build-like-the-picture#forskola-bygg": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för rum"
+ },
+ "K:build-towers-bridges#forskola-bygg": {
+  "id": "LPFO.2.2.25",
+  "text": "förmåga att bygga, skapa och konstruera"
+ },
+ "K:keep-trying#forskola-bygg": {
+  "id": "LPFO.2.2.2",
+  "text": "självständighet och tillit till sin egen förmåga"
+ },
+ "K:pre-writing-strokes#forskola-bygg": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för form"
+ },
+ "K:read-picture-book#forskola-advent": {
+  "id": "LPFO.2.2.10",
+  "text": "förmåga att tolka och samtala om berättelser och bilder"
+ },
+ "P:advent-wreath-count#forskola-advent": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för antal, ordning och tal"
+ },
+ "P:baking-steps#forskola-advent": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för tid och ordning"
+ },
+ "K:kind-words#forskola-advent": {
+  "id": "LPFO.2.1.2",
+  "text": "förmåga att leva sig in i andra människors situation samt vilja att hjälpa andra"
+ },
+ "K:pre-writing-strokes#forskola-advent": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:spot-the-difference#forskola-advent": {
+  "id": "LPFO.2.2.3",
+  "text": "nyfikenhet, kreativitet och lust att leka och lära"
+ },
+ "K:read-picture-book#forskola-lucia": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:rhyme-and-beat-in-poems#forskola-lucia": {
+  "id": "LPFO.2.2.11",
+  "text": "förmåga att leka med ord"
+ },
+ "P:lucia-procession-count#forskola-lucia": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för antal, ordning och tal"
+ },
+ "K:things-for-everyone#forskola-lucia": {
+  "id": "LPFO.2.1.4",
+  "text": "respekt och förståelse för alla människors lika värde"
+ },
+ "K:sound-story#forskola-lucia": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att skapa samt förmåga att uttrycka upplevelser i drama"
+ },
+ "K:read-picture-book#forskola-jul-och-hogtider": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:word-picture-match#forskola-jul-och-hogtider": {
+  "id": "LPFO.2.2.11",
+  "text": "ett nyanserat talspråk och ordförråd"
+ },
+ "K:same-different-visual#forskola-jul-och-hogtider": {
+  "id": "LPFO.2.2.8",
+  "text": "förmåga att använda och förstå begrepp och se samband"
+ },
+ "K:festivals-of-the-world#forskola-jul-och-hogtider": {
+  "id": "LPFO.2.2.13",
+  "text": "kunskap om och intresse för olika kulturer"
+ },
+ "K:pre-writing-strokes#forskola-jul-och-hogtider": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:read-picture-book#forskola-vinter-och-sno": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:read-picture-book#forskola-vinter-och-sno-bjornensvinter": {
+  "id": "LPFO.2.2.22",
+  "text": "kunskaper om växter och djur"
+ },
+ "K:picture-talk#forskola-vinter-och-sno": {
+  "id": "LPFO.2.2.10",
+  "text": "förmåga att tolka och samtala om berättelser och bilder"
+ },
+ "P:snow-tracks#forskola-vinter-och-sno": {
+  "id": "LPFO.2.2.23",
+  "text": "förmåga att utforska, ställa frågor om och samtala om naturvetenskap"
+ },
+ "P:bird-table-count#forskola-vinter-och-sno": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för antal, ordning och tal"
+ },
+ "P:tree-coming-down#forskola-vinter-och-sno": {
+  "id": "LPFO.2.2.13",
+  "text": "utveckla sin kulturella identitet samt intresse för olika kulturer"
+ },
+ "K:snow-ice-melt#forskola-vinter-och-sno": {
+  "id": "LPFO.2.2.22",
+  "text": "förståelse för enkla fysikaliska fenomen"
+ },
+ "K:weather-temperature#forskola-vinter-och-sno": {
+  "id": "LPFO.2.2.11",
+  "text": "ett nyanserat talspråk och ordförråd"
+ },
+ "K:mazes#forskola-vinter-och-sno": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för rum"
+ },
+ "K:move-in-all-weathers#forskola-vinter-och-sno": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:read-picture-book#forskola-klader": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "P:boot-pairs#forskola-klader": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för mängder och antal"
+ },
+ "K:same-different-visual#forskola-klader": {
+  "id": "LPFO.2.2.8",
+  "text": "förmåga att använda och förstå begrepp och se samband"
+ },
+ "P:dressing-order#forskola-klader": {
+  "id": "LPFO.2.2.2",
+  "text": "självständighet och tillit till sin egen förmåga"
+ },
+ "K:weather-ready#forskola-klader": {
+  "id": "LPFO.2.2.7",
+  "text": "förståelse för hur viktigt det är att ta hand om sin hälsa och sitt välbefinnande"
+ },
+ "K:pre-writing-strokes#forskola-klader": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:read-picture-book#forskola-samernas-nationaldag": {
+  "id": "LPFO.2.2.13",
+  "text": "kunskap om och intresse för olika kulturer"
+ },
+ "P:reindeer-year#forskola-samernas-nationaldag": {
+  "id": "LPFO.2.2.22",
+  "text": "kunskaper om växter och djur"
+ },
+ "K:sami-national-day#forskola-samernas-nationaldag": {
+  "id": "LPFO.2.2.13",
+  "text": "kunskap om och intresse för olika kulturer"
+ },
+ "K:move-in-all-weathers#forskola-samernas-nationaldag": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:read-picture-book#forskola-frisk-och-stark": {
+  "id": "LPFO.2.2.7",
+  "text": "förståelse för hur viktigt det är att ta hand om sin hälsa och sitt välbefinnande"
+ },
+ "K:read-picture-book#forskola-frisk-och-stark-godnatt": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:move-and-count#forskola-frisk-och-stark": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för antal, ordning och tal"
+ },
+ "K:tooth-brushing#forskola-frisk-och-stark": {
+  "id": "LPFO.2.2.7",
+  "text": "förståelse för hur viktigt det är att ta hand om sin hälsa och sitt välbefinnande"
+ },
+ "K:hygiene-habits#forskola-frisk-och-stark": {
+  "id": "LPFO.2.2.7",
+  "text": "förståelse för hur viktigt det är att ta hand om sin hälsa och sitt välbefinnande"
+ },
+ "K:trusted-adults#forskola-frisk-och-stark": {
+  "id": "LPFO.2.2.1",
+  "text": "utveckla sin identitet och känna trygghet i den"
+ },
+ "K:pre-writing-strokes#forskola-frisk-och-stark": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:read-picture-book#forskola-rorelse-och-lek": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:move-and-count#forskola-rorelse-och-lek": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:making-a-new-friend#forskola-rorelse-och-lek": {
+  "id": "LPFO.2.2.4",
+  "text": "förmåga att samarbeta och hantera konflikter"
+ },
+ "K:safety-gear#forskola-rorelse-och-lek": {
+  "id": "LPFO.2.2.7",
+  "text": "förståelse för hur viktigt det är att ta hand om sin hälsa och sitt välbefinnande"
+ },
+ "P:movement-course#forskola-rorelse-och-lek": {
+  "id": "LPFO.2.2.25",
+  "text": "förmåga att bygga, skapa och konstruera"
+ },
+ "K:teach-a-game#forskola-rorelse-och-lek": {
+  "id": "LPFO.2.2.11",
+  "text": "förmåga att ställa frågor och kommunicera med andra"
+ },
+ "K:read-picture-book#forskola-bageri-och-semlor": {
+  "id": "LPFO.2.2.20",
+  "text": "förståelse för samband i naturen och för naturens olika kretslopp"
+ },
+ "K:word-picture-match#forskola-bageri-och-semlor": {
+  "id": "LPFO.2.2.11",
+  "text": "ett nyanserat talspråk och ordförråd"
+ },
+ "P:baking-steps#forskola-bageri-och-semlor": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för tid och ordning"
+ },
+ "K:shared-meal#forskola-bageri-och-semlor": {
+  "id": "LPFO.2.2.2",
+  "text": "självständighet och tillit till sin egen förmåga"
+ },
+ "K:food-from-around-the-world#forskola-bageri-och-semlor": {
+  "id": "LPFO.2.2.13",
+  "text": "kunskap om och intresse för olika kulturer"
+ },
+ "K:pre-writing-strokes#forskola-bageri-och-semlor": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:read-picture-book#forskola-rymden": {
+  "id": "LPFO.2.2.6",
+  "text": "fantasi och föreställningsförmåga"
+ },
+ "K:word-picture-match#forskola-rymden": {
+  "id": "LPFO.2.2.11",
+  "text": "ett nyanserat talspråk och ordförråd"
+ },
+ "K:scene-search#forskola-rymden": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för form"
+ },
+ "K:day-night#forskola-rymden": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för tid"
+ },
+ "K:turn-a-shape-into-a-picture#forskola-rymden": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att skapa samt förmåga att uttrycka upplevelser i bild och form"
+ },
+ "K:pre-writing-strokes#forskola-rymden": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:read-picture-book#forskola-vatten": {
+  "id": "LPFO.2.2.22",
+  "text": "förståelse för enkla fysikaliska fenomen"
+ },
+ "K:which-holds-more#forskola-vatten": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för mätning och förändring"
+ },
+ "K:boat-compare#forskola-vatten": {
+  "id": "LPFO.2.2.23",
+  "text": "förmåga att utforska, ställa frågor om och samtala om naturvetenskap"
+ },
+ "K:transport-flying#forskola-vatten": {
+  "id": "LPFO.2.2.8",
+  "text": "förmåga att använda och förstå begrepp och se samband"
+ },
+ "K:how-to-draw#forskola-vatten": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att skapa samt förmåga att uttrycka upplevelser i bild och form"
+ },
+ "K:mazes#forskola-vatten": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för rum"
+ },
+ "K:story-sequencing#forskola-sagor-och-teater": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:characters-in-a-play#forskola-sagor-och-teater": {
+  "id": "LPFO.2.2.10",
+  "text": "förmåga att tolka och samtala om berättelser och bilder"
+ },
+ "K:read-picture-book#forskola-sagor-och-teater": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att skapa samt förmåga att uttrycka upplevelser i drama"
+ },
+ "K:pre-writing-strokes#forskola-sagor-och-teater": {
+  "id": "LPFO.2.2.19",
+  "text": "förmåga att undersöka och använda matematiska begrepp"
+ },
+ "K:build-instruments#forskola-sagor-och-teater": {
+  "id": "LPFO.2.2.25",
+  "text": "förmåga att bygga, skapa och konstruera"
+ },
+ "P:song-in-pictures#forskola-sagor-och-teater": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att uttrycka och kommunicera upplevelser i drama, rörelse och sång"
+ },
+ "K:sound-story#forskola-sagor-och-teater": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att uttrycka och kommunicera upplevelser i sång, musik och dans"
+ },
+ "K:read-picture-book#forskola-vartecken": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:read-picture-book#forskola-vartecken-vaffeldagen": {
+  "id": "LPFO.2.2.11",
+  "text": "förmåga att berätta och uttrycka tankar"
+ },
+ "K:same-different-visual#forskola-vartecken": {
+  "id": "LPFO.2.2.8",
+  "text": "förmåga att använda och förstå begrepp och se samband"
+ },
+ "P:forest-bingo#forskola-vartecken": {
+  "id": "LPFO.2.2.22",
+  "text": "kunskaper om växter och djur"
+ },
+ "P:birds-that-leave#forskola-vartecken": {
+  "id": "LPFO.2.2.23",
+  "text": "förmåga att utforska, ställa frågor om och samtala om naturvetenskap"
+ },
+ "K:pre-writing-strokes#forskola-vartecken": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:read-picture-book#forskola-pask": {
+  "id": "LPFO.2.2.13",
+  "text": "utveckla sin kulturella identitet samt intresse för olika kulturer"
+ },
+ "K:read-picture-book#forskola-pask-honansagg": {
+  "id": "LPFO.2.2.22",
+  "text": "kunskaper om växter och djur"
+ },
+ "P:easter-egg-patterns#forskola-pask": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för mönster och ordning"
+ },
+ "K:family-traditions#forskola-pask": {
+  "id": "LPFO.2.2.13",
+  "text": "kunskap om och intresse för olika kulturer"
+ },
+ "K:mazes#forskola-pask": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för rum"
+ },
+ "K:pre-writing-strokes#forskola-pask": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:read-picture-book#forskola-radda-om-naturen": {
+  "id": "LPFO.2.2.21",
+  "text": "förståelse för hur olika val i vardagen kan bidra till en hållbar utveckling"
+ },
+ "K:make-a-picture-graph#forskola-radda-om-naturen": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för mängder och antal"
+ },
+ "K:recycling#forskola-radda-om-naturen": {
+  "id": "LPFO.2.1.5",
+  "text": "ett växande ansvar och intresse för hållbar utveckling"
+ },
+ "K:repair-not-throw-away#forskola-radda-om-naturen": {
+  "id": "LPFO.2.2.25",
+  "text": "förmåga att bygga, skapa och konstruera"
+ },
+ "K:picture-signs-for-order#forskola-radda-om-naturen": {
+  "id": "LPFO.2.2.12",
+  "text": "förståelse för hur symboler kan användas för att förmedla budskap"
+ },
+ "K:spot-the-difference#forskola-radda-om-naturen": {
+  "id": "LPFO.2.2.24",
+  "text": "förmåga att upptäcka och utforska teknik i vardagen"
+ },
+ "K:read-picture-book#forskola-vi-sar-och-odlar": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:read-picture-book#forskola-vi-sar-och-odlar-daggmasken": {
+  "id": "LPFO.2.2.22",
+  "text": "kunskaper om växter och djur"
+ },
+ "K:compare-groups#forskola-vi-sar-och-odlar": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för mängder och antal"
+ },
+ "K:seed-journal#forskola-vi-sar-och-odlar": {
+  "id": "LPFO.2.2.23",
+  "text": "förmåga att utforska, ställa frågor om och samtala om naturvetenskap"
+ },
+ "K:kita-garden#forskola-vi-sar-och-odlar": {
+  "id": "LPFO.2.3.2",
+  "text": "förmåga att ta ansvar för miljön i förskolan"
+ },
+ "P:peel-to-soil#forskola-vi-sar-och-odlar": {
+  "id": "LPFO.2.2.20",
+  "text": "förståelse för samband i naturen och för naturens olika kretslopp"
+ },
+ "K:mazes#forskola-vi-sar-och-odlar": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för rum"
+ },
+ "K:read-picture-book#forskola-valborg": {
+  "id": "LPFO.2.2.22",
+  "text": "kunskaper om växter och djur"
+ },
+ "K:rhyme-and-beat-in-poems#forskola-valborg": {
+  "id": "LPFO.2.2.11",
+  "text": "förmåga att leka med ord"
+ },
+ "K:colour-by-number#forskola-valborg": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att skapa samt förmåga att uttrycka upplevelser i bild och form"
+ },
+ "P:bonfire-distance#forskola-valborg": {
+  "id": "LPFO.2.2.4",
+  "text": "förmåga att ta ansvar för gemensamma regler"
+ },
+ "K:lost-in-the-forest#forskola-valborg": {
+  "id": "LPFO.2.2.2",
+  "text": "självständighet och tillit till sin egen förmåga"
+ },
+ "K:spot-the-difference#forskola-valborg": {
+  "id": "LPFO.2.2.3",
+  "text": "nyfikenhet, kreativitet och lust att leka och lära"
+ },
+ "K:read-picture-book#forskola-bondgarden": {
+  "id": "LPFO.2.2.11",
+  "text": "förmåga att leka med ord"
+ },
+ "K:read-picture-book#forskola-bondgarden-konskaut": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:word-picture-match#forskola-bondgarden": {
+  "id": "LPFO.2.2.11",
+  "text": "ett nyanserat talspråk och ordförråd"
+ },
+ "K:dot-to-dot-sequence#forskola-bondgarden": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för antal, ordning och tal"
+ },
+ "K:animal-babies#forskola-bondgarden": {
+  "id": "LPFO.2.2.22",
+  "text": "kunskaper om växter och djur"
+ },
+ "K:animal-groups-homes#forskola-bondgarden": {
+  "id": "LPFO.2.2.8",
+  "text": "förmåga att använda och förstå begrepp och se samband"
+ },
+ "K:how-to-draw#forskola-bondgarden": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att skapa samt förmåga att uttrycka upplevelser i bild och form"
+ },
+ "K:read-picture-book#forskola-smakryp": {
+  "id": "LPFO.2.2.20",
+  "text": "förståelse för samband i naturen och för naturens olika kretslopp"
+ },
+ "K:read-picture-book#forskola-smakryp-igraset": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:garden-minibeasts#forskola-smakryp": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för antal, ordning och tal"
+ },
+ "K:garden-minibeasts#forskola-smakryp-2": {
+  "id": "LPFO.2.2.23",
+  "text": "förmåga att utforska, ställa frågor om och samtala om naturvetenskap"
+ },
+ "P:caterpillar-to-butterfly#forskola-smakryp": {
+  "id": "LPFO.2.2.20",
+  "text": "förståelse för samband i naturen och för naturens olika kretslopp"
+ },
+ "K:mazes#forskola-smakryp": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för rum"
+ },
+ "K:describe-and-say-more#forskola-vid-dammen": {
+  "id": "LPFO.2.2.11",
+  "text": "förmåga att leka med ord"
+ },
+ "K:word-picture-match#forskola-vid-dammen": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att uttrycka och kommunicera upplevelser i drama, rörelse och sång"
+ },
+ "K:colour-by-number#forskola-vid-dammen": {
+  "id": "LPFO.2.2.17",
+  "text": "förmåga att använda matematik för att undersöka och pröva olika lösningar"
+ },
+ "K:animal-home#forskola-vid-dammen": {
+  "id": "LPFO.2.2.22",
+  "text": "kunskaper om växter och djur"
+ },
+ "K:animal-food#forskola-vid-dammen": {
+  "id": "LPFO.2.2.20",
+  "text": "förståelse för samband i naturen och för naturens olika kretslopp"
+ },
+ "K:how-to-draw#forskola-vid-dammen": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att skapa samt förmåga att uttrycka upplevelser i bild och form"
+ },
+ "K:read-picture-book#forskola-trafik-och-fordon": {
+  "id": "LPFO.2.2.11",
+  "text": "förmåga att berätta och uttrycka tankar"
+ },
+ "K:read-picture-book#forskola-trafik-och-fordon-rodgulochgron": {
+  "id": "LPFO.2.2.4",
+  "text": "förmåga att ta ansvar för gemensamma regler"
+ },
+ "K:heavy-light#forskola-trafik-och-fordon": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för mätning och förändring"
+ },
+ "K:road-safety#forskola-trafik-och-fordon": {
+  "id": "LPFO.2.2.12",
+  "text": "förståelse för hur symboler kan användas för att förmedla budskap"
+ },
+ "K:ramp-to-target#forskola-trafik-och-fordon": {
+  "id": "LPFO.2.2.23",
+  "text": "förmåga att utforska, ställa frågor om och samtala om naturvetenskap"
+ },
+ "K:how-to-draw#forskola-trafik-och-fordon": {
+  "id": "LPFO.2.2.9",
+  "text": "förmåga att skapa samt förmåga att uttrycka upplevelser i bild och form"
+ },
+ "K:read-picture-book#forskola-vart-naromrade": {
+  "id": "LPFO.2.2.10",
+  "text": "intresse för litteratur, berättelser, bilder och texter"
+ },
+ "K:print-around-us#forskola-vart-naromrade": {
+  "id": "LPFO.2.2.12",
+  "text": "förståelse för hur symboler kan användas för att förmedla budskap"
+ },
+ "K:neighborhood-map#forskola-vart-naromrade": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för rum"
+ },
+ "K:community-helpers#forskola-vart-naromrade": {
+  "id": "LPFO.2.2.11",
+  "text": "förmåga att ställa frågor och kommunicera med andra"
+ },
+ "P:fire-brigade-kit#forskola-vart-naromrade": {
+  "id": "LPFO.2.2.24",
+  "text": "förmåga att upptäcka och utforska teknik i vardagen"
+ },
+ "K:emergency-112#forskola-vart-naromrade": {
+  "id": "LPFO.2.2.11",
+  "text": "förmåga att kommunicera med andra i olika sammanhang"
+ },
+ "K:mazes#forskola-vart-naromrade": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för rum"
+ },
+ "K:read-picture-book#forskola-nationaldagen": {
+  "id": "LPFO.2.2.11",
+  "text": "förmåga att berätta och uttrycka tankar"
+ },
+ "K:move-and-count#forskola-nationaldagen": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för antal, ordning och tal"
+ },
+ "P:our-flag#forskola-nationaldagen": {
+  "id": "LPFO.2.2.13",
+  "text": "utveckla sin kulturella identitet samt intresse för olika kulturer"
+ },
+ "K:class-vote#forskola-nationaldagen": {
+  "id": "LPFO.2.3.3",
+  "text": "förståelse för demokratiska principer och förmåga att fatta beslut i enlighet med dem"
+ },
+ "K:town-and-country#forskola-nationaldagen": {
+  "id": "LPFO.2.2.20",
+  "text": "förståelse för hur människor, natur och samhälle påverkar varandra"
+ },
+ "K:spot-the-difference#forskola-nationaldagen": {
+  "id": "LPFO.2.2.3",
+  "text": "nyfikenhet, kreativitet och lust att leka och lära"
+ },
+ "K:read-picture-book#forskola-sommar-och-midsommar": {
+  "id": "LPFO.2.2.13",
+  "text": "utveckla sin kulturella identitet samt intresse för olika kulturer"
+ },
+ "K:read-picture-book#forskola-sommar-och-midsommar-tillstranden": {
+  "id": "LPFO.2.2.6",
+  "text": "fantasi och föreställningsförmåga"
+ },
+ "K:read-picture-book#forskola-sommar-och-midsommar-viplockarblabar": {
+  "id": "LPFO.2.2.22",
+  "text": "kunskaper om växter och djur"
+ },
+ "P:flower-wreath-pattern#forskola-sommar-och-midsommar": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för mönster och ordning"
+ },
+ "K:colour-by-number#forskola-sommar-och-midsommar": {
+  "id": "LPFO.2.2.22",
+  "text": "förståelse för enkla fysikaliska fenomen"
+ },
+ "P:safe-at-the-water#forskola-sommar-och-midsommar": {
+  "id": "LPFO.2.2.7",
+  "text": "förståelse för hur viktigt det är att ta hand om sin hälsa och sitt välbefinnande"
+ },
+ "K:sun-warms#forskola-sommar-och-midsommar": {
+  "id": "LPFO.2.2.22",
+  "text": "förståelse för enkla fysikaliska fenomen"
+ },
+ "K:safe-places-to-play#forskola-sommar-och-midsommar": {
+  "id": "LPFO.2.3.1",
+  "text": "förmåga att uttrycka tankar och åsikter så att de kan påverka sin situation"
+ },
+ "K:pre-writing-strokes#forskola-sommar-och-midsommar": {
+  "id": "LPFO.2.2.7",
+  "text": "motorik, koordinationsförmåga och kroppsuppfattning"
+ },
+ "K:mazes#forskola-sommar-och-midsommar": {
+  "id": "LPFO.2.2.18",
+  "text": "förståelse för rum"
+ }
+}

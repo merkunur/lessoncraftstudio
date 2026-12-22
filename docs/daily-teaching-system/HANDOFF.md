@@ -3,18 +3,19 @@
 ## START HERE (2026-12-21, Swedish NO/SO units live) — replace this section at the end of every step; never stack notes
 
 0. **THE 2x USAGE PERIOD IS ON (operator 2026-12-21): PLAN §0.0 first.** Swedish, French, Norwegian and Dutch in parallel, up to
-   12 Opus agents (6 render places). Where a line below says "2 agents" or "Swedish only / next language after", §0.0 wins.
+   12 Opus agents (12 render places). Where a line below says "2 agents" or "Swedish only / next language after", §0.0 wins.
    Ready: `scripts/daily/shared-put.js` (tested), `lcs-stage-d/stage-p/` (RESERVED.md, PRIMER-COMMON.md, folders per language).
-   **State after round 5 (LOG 2026-12-22 (4)).** Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
+   **State after round 8 (LOG 2026-12-22 (6)).** Who runs and who waits: `stage-p/publish/AGENTS.md`. Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
    (read it first, also its sections "Owed"); briefs `stage-p/briefs/`, progress `stage-p/progress/<batch>.md`, review findings `stage-p/<loc>/<batch>/REVIEW*.tsv`.
    - **Readers: COMPLETE, 300 live in each of sv, fr, no, nl.** Publishing recipe (also for Finnish): `stage-p/publish/pubq-own.sh "<name> <loc> <READY-ids> <zip folder>"` (own server folder, trial, then live only when
      the trial is clean; in place: `updman.js` + `pub-upd-own.sh`; `wait-idle.sh` before every queue) → in the clean copy `C:/Users/rkgen/lcs-wt` `after-publish.sh rdx k628,k629,k630,k631` (NOT the prefix rdr) → `live-list.sh <loc>`
      → `build-hubs.js <live> --locale=` → `gate-hubs.js --live= --locale=` → deploy. To do then: `stage-p/progress/publish-todo.md`.
-   - **Pages:** ONLINE, in no lesson yet: sv förskoleklass (yfw, yhc, yfy, yhd), sv åk 1-3 language (yfx), fr CP français (yia). In the publish queue: sv world åk 1 (yfz), åk 3 (yhb). In their fix round:
-     sv world åk 2 (yha), sv förskola themes (yhe), fr CE1 (yib), fr GS (yic), nl groep 3 (yja), the Swedish page-fault batch (`sv/defects`). Being built: fr CE2 (yid), no 1. trinn (yka). Next: nl K/2/3, no K/2/3, fr/nl/no world, förskola themes in fr, nl, no.
+   - **Pages ONLINE:** sv förskoleklass (yfw, yhc, yfy, yhd), sv åk 1-3 language (yfx) and NO/SO/idrott (yfz, yha, yhb); fr GS (yic), CP (yia), CE1 (yib); nl groep 3 (yja). Chains running: sv förskola 3-5 (yhe), no 1. trinn (yka), then 330 hidden
+     pages renewed in place because their title names a neighbouring grade (`publish/age-fix.txt`, `agefix.sh`, then `updman.js` + `pub-upd-own.sh`). In work: fr CE2 (yid), fr maths gaps (yie), nl groep 4/5 (yjc, yjd), no 2. trinn (ykc),
+     the Swedish page-fault batch (`sv/defects`). Next: nl K (yjb), no K/3 (ykb, ykd), fr/nl/no world, maths gaps nl + no, förskola themes in fr, nl, no.
    - **Curriculum rows of old points** (LOG 2026-12-22 (4)): `stage-p/crosswalk-3/`; and 69 new points wait for their place in order.json (then build-points.js).
-   - **Units:** sv förskoleklass year placed and reviewed (a9831c9e6837a9dd1 resumes after the NO/SO checks' fix round), then sv åk 1-3; fr CP started (`fr-units-1`).
-   - **Checks:** sv NO/SO being finished; fr maths checks, sub days, checklists and the French interface texts started (`progress/fr-math-checks.md`); nl and no the same way after it.
+   - **Units:** sv förskoleklass (41 units) written with checks and sub days; sv NO/SO åk 1-3 (182 lessons) and the förskola theme year (36 weeks) reviewed, to be placed in that order; fr CP (14 units) reviewed and fixed, fr GS in work. Then sv done, fr CE1/CE2, nl 3-5, no 1-3.
+   - **Checks:** sv NO/SO go online with the förskoleklass year; fr, nl, no maths checks, sub days, checklists and interface texts in work (`progress/<l>-math-checks.md`).
    - **Then:** units with notes and guides, checks, sub lessons, checklist pages per subject (HOWTO.md), native review of `stage-p/platform/STRINGS.{fr,nl,no}.md`, preschool themes ×4, defects per language, the one maker release, the Finnish prompt.
    - A commit during parallel work: a clean worktree with only the finished files (`stage-p/publish/wt-files.sh` is the example), gates there, commit, `git reset --mixed <sha>` in the main folder, push. The copy needs
      `out/teaching-graph/decks.tsv`, `out/curricula/<l>` and, of `out/makers`, `versions.json` + each maker's current `templates.json`: without them `build-assets.js` gives hundreds of lessons a wrong maker link.

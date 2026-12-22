@@ -41,7 +41,7 @@ for (const grade of Object.keys(GRADES)) for (const subject of Object.keys(SUBJE
     packs.push({
       id, slug: cfg.slug(S, G) + '-' + P.slug, status: (before.find((x) => x.id === id) || {}).status || 'live', grade, position, form: 'lesson', subject,
       ...cfg.fixed(S, G, P, blocks.length),
-      blocks: blocks.map(([key, minutes, point, type]) => ({ key, minutes, point, type })),
+      blocks: blocks.map(([key, minutes, point, type]) => { const together = cfg.oral ? cfg.oral(grade, subject, position, key) : null; return { key, minutes, point, type, ...(together ? { spare: true, together } : {}) }; }),
     });
   }
 }

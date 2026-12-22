@@ -62,7 +62,7 @@ module.exports = {
       note: {
         mistake: 'Barnen vill byta röst när de ser vilken burk som fylls. Den vars bok förlorar tycker att det var orättvist, eller att bästa kompisen borde ha röstat likadant. Vid räkningen målas fler rutor än det finns röster.',
         words: 'Fråga: ”Vad tycker du själv, om du inte tittar på någon annan?” ”Hur många rutor ska vi färglägga?” Säg: ”Din bok vann inte i dag. Din röst räknades ändå.”',
-        watch: 'Barnet ringar in en bok och färglägger en ruta för varje röst. Lättare blad har två böcker, grundblad tre och frågan Vann min bok?. Svårare blad har också tre böcker; där skriver barnet antalet röster och ritar två förslag till en ny omröstning. Vid lika många röster röstar ni om.',
+        watch: 'Barnet ringar in en bok och färglägger en ruta för varje röst. Lättare blad har två böcker, grundblad tre, och en fråga om den egna boken vann. Svårare blad har också tre böcker; där skriver barnet antalet röster och ritar två förslag till en ny omröstning. Vid lika många röster röstar ni om.',
       },
     },
     'K:family': {
@@ -72,7 +72,7 @@ module.exports = {
       note: {
         mistake: 'Barnen kan inte läsa orden och gissar efter första bokstaven, så att farmor och farfar byter plats. Några tror att deras egen familj är fel för att den inte liknar trädet på bladet.',
         words: 'Säg: ”Det här är Leos familj, en av många sorters familjer.” Fråga: ”Vem är pappans mamma? Vad kallar vi henne?” ”Vem brukar ta hand om någon i en familj?”',
-        watch: 'I Vem är vem? skriver barnet personens siffra vid rätt ord. Lättare blad har tre ord, grundblad lägger till farmor och farfar, svårare blad har också farbror. Bladen Familjeord låter barnet spåra och skriva ordet. Fråga aldrig ut ett barn om vilka som saknas hemma.',
+        watch: 'I Vem är vem? skriver barnet personens siffra vid rätt ord. Lättare blad har tre ord, grundblad lägger till farmor och farfar, svårare blad har också farbror. Den som inte läser än får namnen upplästa och pekar på personen. Fråga aldrig ut ett barn om vilka som saknas hemma.',
       },
     },
     'K:long-ago-today': {

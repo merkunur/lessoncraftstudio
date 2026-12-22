@@ -16,6 +16,11 @@
  *   ON PAPER      a card whose answer only its KEY shows (a ring drawn by the key, a colouring sample, a drawn line), a
  *                 part read aloud by the teacher (data-lcs-teacher-reads), the writing part: a part with one such card
  *                 is on paper as a whole, and the teacher sees it as "on paper".
+ *                 A DRAWING the child makes (DRAWN: the hands of a clock, a graph to colour, a grid to colour, letters
+ *                 and numbers to trace) is on paper too: its answer box lies over the drawing, and typing there what
+ *                 is printed beside it is another task (the Norwegian check review, 2026-12-22).
+ *   EITHER ORDER  the two factors of an area (EITHER_ORDER): 6 · 8 = 48 and 8 · 6 = 48 are both right; the first two
+ *                 boxes carry `swap`, the number of the box each may change places with (store.ts gradeCard).
  *
  * The answers leave the child's markup here (data-lcs-answer emptied, data-lcs-correct and the key marks removed) and are
  * written beside it: the server grades (frontend/lib/class-results/store.ts gradeCheck); the child's page never holds them.
@@ -134,4 +139,16 @@ function webUrls(s) {
     .replace(/file:\/\/\/[^"')\s]*?\/scripts\/worksheet-gen\/assets\/fonts\/([^"')\s]+)/g, (m, f) => '/makers-assets/fonts/' + f);
 }
 
-module.exports = { SCREEN_READ, webUrls };
+/** the types whose answer is a drawing under an answer box: type → why the part is on paper */
+const DRAWN = {};
+for (const t of ['G1-212', 'G1-233', 'G1-234', 'G1-235', 'G1-236', 'G1-237', 'G1-478']) DRAWN[t] = 'the hands of a clock to draw';
+for (const t of ['G2-239', 'G3-334']) DRAWN[t] = 'a graph to colour';
+for (const t of ['G2-279', 'G2-302', 'G2-303']) DRAWN[t] = 'a grid to colour';
+for (const t of ['K-237', 'K-238', 'K-249', 'K-250', 'K-251', 'K-252', 'K-253', 'K-254', 'K-255', 'K-256', 'K-257', 'K-258', 'K-278', 'K-279', 'K-280', 'K-281', 'K-282', 'K-283']) DRAWN[t] = 'letters or numbers to trace';
+/** why a part of these types is on paper although its cards carry answer boxes (the boxes lie in the drawing), or null */
+const drawnWhy = (types, cards) => { const t = (types || []).find((x) => DRAWN[x]); return t && (cards || []).some((c) => c.boxes.some((b) => b.k === 'w' && b.svg)) ? DRAWN[t] : null; };
+/** the types whose first two write boxes are the two factors of one product */
+const EITHER_ORDER = new Set(['G3-488']);
+const eitherOrder = (type, cards) => { if (EITHER_ORDER.has(type)) for (const c of cards || []) { const [a, b] = c.boxes; if (a && b && a.k === 'w' && b.k === 'w' && a.a !== b.a) { a.swap = 1; b.swap = 0; } } };
+
+module.exports = { SCREEN_READ, webUrls, DRAWN, drawnWhy, EITHER_ORDER, eitherOrder };

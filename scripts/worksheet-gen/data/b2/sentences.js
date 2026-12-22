@@ -1648,7 +1648,7 @@ const SENTENCES = {
       {
         "id": "s14",
         "kind": "simple",
-        "text": "Alla {noun} är olika.",
+        "text": "Alla {noun} är här.",
         "noun": "pl",
         "uses": [
           "unscramble",

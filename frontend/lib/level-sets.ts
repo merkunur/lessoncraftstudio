@@ -27,7 +27,7 @@
  * anything here.
  */
 import type { Landing } from '@/lib/seo/landing-content';
-import { INTERACTIVE_LEVEL_SET_TYPES, LEVEL_SET_PRINT_ONLY_VARIATIONS } from '@/config/interactive-level-set-types';
+import { INTERACTIVE_LEVEL_SET_TYPES, printOnlyCodesOf } from '@/config/interactive-level-set-types';
 import { isPrintOnlyType } from '@/config/interactive-exercise-types';
 import { localePath } from '@/lib/seo/url';
 
@@ -126,10 +126,10 @@ export function deckTitleIn(raw: unknown, locale: string): string | null {
 }
 
 /** A page is interactive when it ships a screen version. Mirrors lib/worksheets-sheets.ts rowIsPrintOnly. */
-export function pageIsInteractive(type: string, code: string, indexable: boolean): boolean {
+export function pageIsInteractive(type: string, code: string, indexable: boolean, locale: string): boolean {
   if (indexable) return !isPrintOnlyType(type);
   return INTERACTIVE_LEVEL_SET_TYPES.has(type)
-    && !(LEVEL_SET_PRINT_ONLY_VARIATIONS[type] || []).includes(code);
+    && !printOnlyCodesOf(type, locale).includes(code);
 }
 
 /**
@@ -189,7 +189,7 @@ export function buildLadders(locale: string, rows: LadderDeckRow[], landings: Ma
       rung,
       copy: copyOf(d.slug),
       indexable: d.indexable,
-      interactive: pageIsInteractive(d.exerciseType, code, d.indexable),
+      interactive: pageIsInteractive(d.exerciseType, code, d.indexable, locale),
       hasAnswerKey: d.answerKeyUrl != null,
     };
     let e = byCode.get(code);

@@ -28,7 +28,7 @@ function PartItem({ it, locale, ui, s, gradeLabel }: { it: CurriculumItem; local
       <h4 className="cu-part-title">{it.code ? <span className="cu-part-code">{it.code}</span> : null}{it.title}</h4>
       <div className="cu-body">
         {it.state === 'near' && it.rel ? <p className="cu-rel">{ui[`rel_${it.rel}`]}</p> : null}
-        {it.state === 'taught' && it.counts && it.counts.taught ? <p className="cu-part-count">{fill(s('partCount'), { taught: it.counts.taught, objectives: it.counts.objectives })}</p> : null}
+        {it.state === 'taught' && it.counts && it.counts.taught ? <p className="cu-part-count">{fill((it.counts.taught === 1 && ui.partCount_one) || s('partCount'), { taught: it.counts.taught, objectives: it.counts.objectives })}</p> : null}
         {it.text ? <p className="cu-text">{it.text}</p> : null}
         {(it.units || []).map((u) => (
           <div key={u.unit} className="cu-unit-block">
@@ -71,6 +71,8 @@ export default async function CurriculumPage({ locale, page, ui, others, hubCode
   // (the key of the framework, then of its family: "lp-nrw-mathematik", "lp-nrw", "lp")
   const families = page.framework.split('-').map((_, i, a) => a.slice(0, a.length - i).join('-'));
   const s = (key: string) => { for (const f of families) if (ui[`${key}_${f}`]) return ui[`${key}_${f}`]; return ui[key]; };
+  /** the singular form of a counted sentence, in the languages that write one down (`<key>_one`) */
+  const c = (key: string, n: number) => (n === 1 && ui[`${key}_one`]) || s(key);
   const subject = s(`subject_${page.subject}`) || page.subject;
   const taughtItems = page.groups.flatMap((g) => g.items.filter((i) => i.state === 'taught'));
 
@@ -112,11 +114,11 @@ export default async function CurriculumPage({ locale, page, ui, others, hubCode
           <h1 className="un-title un-title-wide">{page.title}</h1>
           <p className="un-hub-lead">{fill(s('lead'), { framework: page.frameworkShort, subject, grade })}</p>
           <p className="un-facts">
-            {isParts ? <span>{fill(s('factParts'), { n: page.counts.partsTaught ?? 0, m: page.counts.parts ?? 0 })}</span> : null}
-            {isParts ? <span>{fill(s('factObjectives'), { n: page.counts.taught, m: page.counts.objectives })}</span> : <span>{fill(s('factTaught'), { n: page.counts.taught })}</span>}
-            {page.counts.near ? <span>{fill(ui.factNear, { n: page.counts.near })}</span> : null}
-            {page.counts.open ? <span>{fill(ui.factOpen, { n: page.counts.open })}</span> : null}
-            <span>{fill(ui.factLessons, { n: page.counts.lessons })}</span>
+            {isParts ? <span>{fill(c('factParts', page.counts.partsTaught ?? 0), { n: page.counts.partsTaught ?? 0, m: page.counts.parts ?? 0 })}</span> : null}
+            {isParts ? <span>{fill(c('factObjectives', page.counts.taught), { n: page.counts.taught, m: page.counts.objectives })}</span> : <span>{fill(c('factTaught', page.counts.taught), { n: page.counts.taught })}</span>}
+            {page.counts.near ? <span>{fill(c('factNear', page.counts.near), { n: page.counts.near })}</span> : null}
+            {page.counts.open ? <span>{fill(c('factOpen', page.counts.open), { n: page.counts.open })}</span> : null}
+            <span>{fill(c('factLessons', page.counts.lessons), { n: page.counts.lessons })}</span>
           </p>
           {/* the coverage document for a principal is this page, printed (curriculum.css, @media print) */}
           <div className="cu-print">

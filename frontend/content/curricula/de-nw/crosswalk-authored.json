@@ -13422,6 +13422,62 @@
   "1:be-ge-ver-je-ig-lijk": {
    "none": "a point of Dutch reading: the word parts be-, ge-, ver-, -je, -ig and -lijk",
    "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:v-f-z-s-at-the-start": {
+   "none": "a point of Dutch spelling: v or f and z or s at the start of a Dutch word",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:three-consonants": {
+   "none": "a point of Dutch spelling: consonant clusters practised with Dutch words",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:write-aai-eeuw-words": {
+   "none": "a point of Dutch spelling: the Dutch letter groups aai, ooi, oei, eeuw, ieuw and uw",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:cht-words": {
+   "none": "a point of Dutch spelling: the Dutch rule for cht and gt",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:long-vowel-at-the-end": {
+   "none": "a point of Dutch spelling: the Dutch rule for a long vowel at the end of a word",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:end-of-the-sound-group": {
+   "none": "a point of Dutch spelling: the Dutch sound group (klankgroep)",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:open-syllable-one-vowel": {
+   "none": "a point of Dutch spelling: the Dutch rule for one vowel in an open syllable",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:double-consonant-after-short-vowel": {
+   "none": "a point of Dutch spelling: the double consonant practised with Dutch words",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:open-or-closed": {
+   "none": "a point of Dutch spelling: the two Dutch syllable rules side by side",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:dictation-sound-groups": {
+   "none": "a point of Dutch spelling: a dictation of Dutch sentences",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:au-or-ou": {
+   "none": "a point of Dutch spelling: Dutch words with au and ou that are learned by heart",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:prefixes-ge-be-ver-ont": {
+   "none": "a point of Dutch spelling: Dutch prefixes with a voiceless e",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:diminutives-je-tje": {
+   "none": "a point of Dutch spelling: the Dutch diminutive",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:plural-en-or-s": {
+   "none": "a point of Dutch spelling: the Dutch plural with -en or -s",
+   "review": "nl-2, 2026-12-22"
   }
  }
 }

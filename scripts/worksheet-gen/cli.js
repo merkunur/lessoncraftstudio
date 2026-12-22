@@ -21,6 +21,7 @@ const { resolveStrings, withLevelInstruction } = require('./i18n/strings.js');
 const { renderInstance } = require('./render/render-instance.js');
 const { buildManifest, scrapeImagesUsed } = require('./emit/manifest.js');
 const { buildDeckHtml } = require('./emit/deck-html.js');
+const localeHead = require('./lib/locale-head.js');
 const { buildPreviewJpeg, buildThumbnail } = require('./emit/assets.js');
 const { writeDeckZip } = require('./emit/zip.js');
 const { resolveUnitTokens } = require('./lib/unit-axis.js');
@@ -138,7 +139,7 @@ async function generate(args) {
         // the robot gate's oracle needs the page's theme + level (it recomputes the answers from the vocabulary)
         ctx: { theme: cacheTheme, difficulty: it.difficulty, level3: !!(spec.difficulty[it.difficulty] && spec.difficulty[it.difficulty].level3), ...(spec.interactive.ranksFromAnswers ? { ranksFromAnswers: true } : {}), ...(spec.interactive.countGroups ? { countGroups: true } : {}), ...(typeof spec.interactive.maxDigits === 'function' ? { maxDigits: spec.interactive.maxDigits(spec.difficulty[it.difficulty]) } : {}), ...(typeof spec.interactive.wordPad === 'function' ? spec.interactive.wordPad(spec.difficulty[it.difficulty], it.locale) : {}), ...(r.interactive.paint ? { paint: r.interactive.paint, design: r.meta && r.meta.design } : {}), ...(r.interactive.trace ? { trace: r.interactive.trace } : {}), ...(r.interactive.clock ? { clock: r.interactive.clock } : {}), ...(r.interactive.grid ? { grid: r.interactive.grid } : {}), ...(r.interactive.book ? { book: r.interactive.book, ui: r.interactive.ui } : {}), ...(r.interactive.picks ? { picks: r.interactive.picks } : {}), ...(typeof spec.interactive.screenCtx === 'function' ? spec.interactive.screenCtx(r.interactive.items) : {}) } }
       : null;
-    const deckHtml = buildDeckHtml({ manifest, spec, strings: r.strings || strings, locale: it.locale, preview, interactive });
+    const deckHtml = buildDeckHtml({ manifest, spec, strings: r.strings || strings, locale: it.locale, preview, interactive, keyed: !!interactive || localeHead.hasKey(it.locale, r.html) });
     writeDeckZip({ stagingDir, deckId: deckId, manifest, deckHtml, pdfPath: r.pdfPath, thumbnailBuf, answerKeyPath: r.interactive ? r.interactive.keyPdfPath : null });
     return { ok: true };
   }

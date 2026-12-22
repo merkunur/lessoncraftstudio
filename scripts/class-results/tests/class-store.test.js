@@ -514,6 +514,9 @@ const SUB = { userId: 'sub', usable: true, names: true }, SUB2 = { userId: 'sub2
     ok(S.gradeCard([W('dog')], ['Dog']) && S.gradeCard([W('ört')], ['Ört']), 'a write box: a capital first letter where the key starts small is right (a child capitalises a first word)');
     ok(S.gradeCard([C(4, [0, 2])], [[2, 0]]) && !S.gradeCard([C(4, [0, 2])], [[0]]) && !S.gradeCard([C(4, [0, 2])], [[0, 1, 2]]), 'a choice: exactly the right options, in any order; one missing or one too many is wrong');
     ok(!S.gradeCard([W('5'), W('7')], ['5', '']), 'a card with two boxes is right only when both are');
+    const AREA = [Object.assign(W('6'), { swap: 1 }), Object.assign(W('8'), { swap: 0 }), W('48')];
+    ok(S.gradeCard(AREA, ['6', '8', '48']) && S.gradeCard(AREA, ['8', '6', '48']), 'the two factors of an area are right in both orders');
+    ok(!S.gradeCard(AREA, ['6', '6', '48']) && !S.gradeCard(AREA, ['8', '8', '48']) && !S.gradeCard(AREA, ['8', '6', '46']) && !S.gradeCard([W('6'), W('8'), W('48')], ['8', '6', '48']), 'turned factors: the same factor twice or a wrong product is wrong, and boxes without the mark keep their order');
 
     // the whole form
     const right = [[['5'], ['3', '7']], [[[1]]], [[[0, 2], 'Hund']]];

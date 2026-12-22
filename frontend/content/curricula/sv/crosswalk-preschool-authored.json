@@ -404,6 +404,14 @@
     {
      "id": "LPFO.2.2.12",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.19",
+     "rel": "teaches"
     }
    ],
    "why": "Following lines, waves and loops with a crayon trains the coordination of eye and hand that writing later needs."
@@ -779,6 +787,46 @@
     {
      "id": "LPFO.2.2.10",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.23",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.20",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.21",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.4",
+     "rel": "teaches"
     }
    ],
    "why": "Joining in the repeating sentence of a first book gives the wish to learn to read."
@@ -819,6 +867,10 @@
     {
      "id": "LPFO.2.2.11",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.9",
+     "rel": "teaches"
     }
    ],
    "why": "Matching a written word to its picture meets writing that means something."
@@ -1689,6 +1741,18 @@
     {
      "id": "LPFO.2.2.12",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.17",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "teaches"
     }
    ],
    "why": "Reading a numeral to choose a colour uses number signs as symbols; the number itself is not counted."
@@ -2492,6 +2556,10 @@
     {
      "id": "LPFO.2.2.22",
      "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.8",
+     "rel": "teaches"
     }
    ],
    "why": "Pets, farm and wild animals and where they live is knowledge of animals."
@@ -2780,6 +2848,10 @@
     {
      "id": "LPFO.1.8.3",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches"
     }
    ],
    "why": "Children look at small animals through a magnifier and tell them apart by their legs."
@@ -3051,6 +3123,10 @@
     {
      "id": "LPFO.2.2.22",
      "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.23",
+     "rel": "teaches"
     }
    ],
    "why": "Children build a ramp, test it and change it until the ball hits the cup."
@@ -3194,6 +3270,10 @@
     {
      "id": "LPFO.1.8.3",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.7",
+     "rel": "teaches"
     }
    ],
    "why": "Choosing clothes for each weather is something the child learns to manage and needs to be out in all seasons."
@@ -3207,6 +3287,10 @@
     {
      "id": "LPFO.2.2.12",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "teaches"
     }
    ],
    "why": "Reading a week of weather in signs and warm and cold on a thermometer observes natural phenomena."
@@ -3341,6 +3425,10 @@
     {
      "id": "LPFO.1.8.3",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.23",
+     "rel": "teaches"
     }
    ],
    "why": "Telling hare, fox and bird from their tracks in the snow is knowledge of animals one can use outdoors."
@@ -3573,6 +3661,10 @@
     {
      "id": "LPFO.2.1.5",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "teaches"
     }
    ],
    "why": "Connecting the people who work around us with their tools makes the world outside the förskola understandable."
@@ -3861,6 +3953,10 @@
     {
      "id": "LPFO.1.7.2",
      "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.1.5",
+     "rel": "teaches"
     }
    ],
    "why": "Do not disturb, do not destroy, leave no rubbish: allemansrätten is careful behaviour in nature and an old Swedish custom."
@@ -3955,6 +4051,10 @@
    "rows": [
     {
      "id": "LPFO.2.2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.20",
      "rel": "teaches"
     }
    ],
@@ -4108,6 +4208,14 @@
     {
      "id": "LPFO.2.2.8",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.24",
+     "rel": "teaches"
     }
    ],
    "why": "Comparing two pictures detail by detail prepares describing what is alike and what differs."
@@ -4129,6 +4237,10 @@
     },
     {
      "id": "LPFO.1.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.7",
      "rel": "teaches"
     }
    ],
@@ -4218,6 +4330,10 @@
     {
      "id": "LPFO.1.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.13",
+     "rel": "teaches"
     }
    ],
    "why": "The child meets the Sami national day on 6 February, the Sami flag with its ring of sun and moon, and a greeting in a Sami language."
@@ -4239,6 +4355,10 @@
    "rows": [
     {
      "id": "LPFO.1.8.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.2",
      "rel": "teaches"
     }
    ],
@@ -4469,6 +4589,10 @@
     {
      "id": "LPFO.1.7.2",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.13",
+     "rel": "teaches"
     }
    ],
    "why": "The child crosses out the ornaments that have been taken down and counts how many are left on the tree."
@@ -4521,6 +4645,10 @@
     {
      "id": "LPFO.2.2.20",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.23",
+     "rel": "teaches"
     }
    ],
    "why": "The child tells which birds fly to warmer countries and which are seen at the bird table all winter."
@@ -4560,6 +4688,10 @@
     {
      "id": "LPFO.2.2.2",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child finds the coat hook that carries the same picture mark as its own."
@@ -4586,6 +4718,10 @@
     {
      "id": "LPFO.1.7.2",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.4",
+     "rel": "teaches"
     }
    ],
    "why": "The child follows the rope round a bonfire, finds what has ended up inside it and draws itself outside the rope with an adult."
@@ -4608,6 +4744,10 @@
     {
      "id": "LPFO.2.2.7",
      "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.25",
+     "rel": "teaches"
     }
    ],
    "why": "The child plans an obstacle course: it chooses three to five ways to move, puts them in an order of its own and moves through it."
@@ -4645,6 +4785,50 @@
     }
    ],
    "why": "The child colours the flag of Sweden and the Sami flag after a model and draws a flag that matters to itself."
+  },
+  "K:how-to-draw": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child builds a picture of its own from large shapes and tells about it: creating in pictures, with control of the hand."
+  },
+  "K:safety-gear": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds out what protects head, knees and body and puts it on: care for health and well-being."
+  },
+  "K:road-safety": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads the walking and standing figure of a traffic light and hears the words walk and wait: a symbol carries a message."
+  },
+  "K:safe-places-to-play": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child looks for places where the body can run and climb and says why a place is not for play: movement and well-being. In the preschool theme year (\"undefined\") the goal is: förmåga att uttrycka tankar och åsikter så att de kan påverka sin situation."
   }
  }
 }

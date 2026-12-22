@@ -7,7 +7,7 @@ module.exports = {
     'K:autumn-finds-sort': {
       title: 'Höstpromenad: vi samlar och sorterar',
       objective: 'Barnen samlar löv, kottar och frön på en höstpromenad och lägger fynden i grupper. De berättar hur de har sorterat och vilket träd några av fynden kommer från.',
-      routine: 'Pass 1: Gå till parken eller skogen med en påse till varje barnpar. Plocka sådant som ligger på marken: löv, kottar, ekollon, lönnfrön. Svamp och bär låter ni vara. Stanna vid en ek, en lönn eller en tall och leta under trädet. Pass 2: Häll ut allt på ett lakan. Barnen sorterar först som de vill, sedan i löv och i frön och kottar. Släpp lönnfrön från en stol och se hur de snurrar. Gör bladet med fynden bredvid.',
+      routine: 'Pass 1: Gå till parken eller skogen med en påse till varje barnpar. Plocka sådant som ligger på marken: löv, kottar, ekollon, lönnfrön. Svamp och bär låter ni vara. Stanna vid en ek, en lönn eller en tall och leta under trädet. Pass 2: Häll ut allt på ett lakan. Barnen sorterar först som de vill, sedan i löv och i frön och kottar. Du släpper lönnfrön så högt uppifrån du når, och alla ser hur de snurrar. Gör bladet med fynden bredvid.',
       note: {
         mistake: 'Barnen kallar gärna ekollonet för en nöt eller en liten kotte och kan inte tro att det blir ett träd av det. När de ska hitta rätt träd går de efter färgen: ett gult löv hör ihop med ett gult träd, oavsett form.',
         words: 'Säg: ”Hur har du tänkt när du la de här tillsammans?” ”Titta på kanten på lövet. Är den rundad eller spetsig?” ”Under vilket träd hittade vi den här?”',
@@ -67,18 +67,18 @@ module.exports = {
     },
     'K:healthy-food': {
       title: 'Mat, sömn och rörelse',
-      objective: 'Barnen berättar vad kroppen behöver för att orka: mat, sömn och rörelse. De sorterar bilder av mat vi mår bra av att äta ofta och sådant vi äter ibland.',
-      routine: 'Pass 1: Hoppa på stället tills hjärtat slår fort, lägg er sedan på golvet och vila. Prata om vad kroppen behövde. Bygg en dag med bildkort på ett snöre: sova, äta, leka, vila. Pass 2: Lägg fram matbilder eller leksaksmat. Barnen lägger bilderna under ”ofta” eller ”ibland” och berättar när man brukar äta sådant. Bladet kommer efter samtalet. Prata om mat i allmänhet, aldrig om vad ett visst barn har med sig eller äter hemma.',
+      objective: 'Barnen berättar vad kroppen behöver för att orka: mat, sömn och rörelse. De visar vad vi gör i matsalen, i rätt ordning, och ritar lagom med mat på en tallrik.',
+      routine: 'Pass 1: Hoppa på stället tills hjärtat slår fort, lägg er sedan på golvet och vila. Prata om vad kroppen behövde. Bygg en dag med bildkort på ett snöre: sova, äta, leka, vila. Pass 2: Ställ fram leksaksmat och en tallrik till varje barnpar. En lägger upp, den andra säger stopp när det är lagom. Vad av detta växte, vad kommer från ett djur? Lägg sedan matsalens steg i ordning på bladet och rita en tallrik. Prata om mat i allmänhet, aldrig om vad ett visst barn har med sig eller äter hemma.',
       note: {
-        mistake: 'Onyttigt blir i barnens öron farligt eller förbjudet, och någon säger till en kompis att tårta är dumt. Andra sorterar efter vad de själva tycker om: det som är gott är nyttigt. Sömnen glömmer de, för då gör man ju ingenting.',
-        words: 'Säg: ”Vad händer i kroppen när du har sovit för lite?” ”Kaka är inte farligt. Vi äter den ibland, inte till varje mål.” ”Vad gör att du orkar leka hela rasten?”',
-        watch: 'Bladet har rubrikerna Nyttigt och Onyttigt; förklara dem som ofta och ibland. Barnen drar streck från varje bild. Lättare blad har fyra bilder: muffins, banan, mjölk och kaka. Grundblad har sex, svårare blad åtta. Pizzan på grundbladet kan någon vilja diskutera, och skälet är viktigare än strecket.',
+        mistake: 'Barnen har hört att viss mat är farlig eller förbjuden, och någon säger till en kompis att tårta är dumt. Andra tar fullt på tallriken för att det ser gott ut. Sömnen glömmer de, för då gör man ju ingenting.',
+        words: 'Säg: ”Vad händer i kroppen när du har sovit för lite?” ”Kaka är inte farligt. Vi äter den ibland, inte till varje mål.” ”Lagom är det som din mage orkar nu. Du får ta mer sedan.” ”Vad gör att du orkar leka hela rasten?”',
+        watch: 'Alla får samma lätta blad: tre steg genom matsalen, från brickan till maten på tallriken; läs raderna högt medan barnen skriver siffrorna. På den tomma tallriken ritar barnet mat det tycker om, och alla teckningar duger. Den som inte vill rita mat får duka en plats med riktiga saker i stället.',
       },
     },
     'K:snow-ice-melt': {
       title: 'Snö och is smälter',
       objective: 'Barnen gissar var snön i en burk smälter fortast, inne, ute eller vid fönstret. De följer burkarna, ritar före och efter och berättar vad som hände med snön.',
-      routine: 'Pass 1: Hämta in snö i tre lika stora genomskinliga burkar, lika mycket i varje. Är det barmark tar ni isbitar. Barnen ställer en kloss vid den burk de tror på och ringar in sin gissning på bladet. En burk ställs inne, en ute och en vid fönstret. Rita före. Titta till burkarna flera gånger under dagen. Pass 2: Jämför, rita efter och häll upp smältvattnet. Använd bara snö och is, inget varmt, och ät inte snön.',
+      routine: 'Pass 1: Hämta in snö i tre lika stora genomskinliga plastburkar, lika mycket i varje. Är det barmark tar ni isbitar. Barnen ställer en kloss vid den burk de tror på och ringar in sin gissning på bladet. En burk ställs inne, en ute och en vid fönstret. Rita före. Titta till burkarna flera gånger under dagen. Pass 2: Jämför, rita efter och häll upp smältvattnet. Använd bara snö och is, inget varmt, och ät inte snön.',
       note: {
         mistake: 'Barnen suddar sin gissning när de ser hur det gick, för de vill ha rätt. Många tror att snön försvinner och att vattnet kommer någon annanstans ifrån. Att en full burk snö blir så lite vatten tycker en del är fusk.',
         words: 'Säg: ”Vad tror du händer? Gissningen får stå kvar även om det blir på ett annat sätt.” ”Var tog snön vägen?” ”Vilken burk stod varmast? Hur kan vi känna det?”',

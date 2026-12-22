@@ -232,6 +232,8 @@
 .un-days-role{color:#14322D}
 /* a preschool theme block (Stage D-4): the day of the week is longer than "Day 1"; on a phone it stands above its line */
 .un-theme-week .un-days-list li{grid-template-columns:6.5rem 1fr}
+/* the day column is as wide as its longest name ("Vecka 1, måndag", "Woche 2, Donnerstag"), so no day breaks onto a second line */
+@supports (grid-template-columns:subgrid){@media (min-width:30.01rem){.un-theme-week .un-days-list{grid-template-columns:max-content 1fr;column-gap:.75rem}.un-theme-week .un-days-list li{grid-column:1/-1;grid-template-columns:subgrid}}}
 @media (max-width:30rem){.un-theme-week .un-days-list li{grid-template-columns:1fr}}
 .un-unit-end{margin:.5rem 0 0;color:#3D4F49;max-width:46rem}
 @media print{.un-days{border-color:#999;background:none}}

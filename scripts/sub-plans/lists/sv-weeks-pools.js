@@ -1,7 +1,7 @@
 /**
  * The worksheet types the Swedish week lessons (vikarielektioner, one for every week of a plan) are chosen from: per
  * school year (K = förskoleklass, 1-3 = årskurs 1-3), per subject, per kind of phase, 'point type [from<week>]
- * [to<week>] [once]' separated by ';'. Read by lists/build-sv-weeks.js.
+ * [to<week>] [at<week>,<week>…] [once]' separated by ';'. `at` = this page first in these weeks (the digits of förskoleklass). Read by lists/build-sv-weeks.js.
  *
  * `from<n>` = not before week n even where the placement rule allows it (scripts/sub-plans/position.js): a point's
  * first lesson may come early in the year while one of its pages belongs to a later lesson of the same point (the
@@ -21,45 +21,59 @@
  * plans have taught enough to review.
  *
  * Svenska åk 3 (plan-3-literacy, 2026-12-10) got its `3.literacy` pool on 2026-12-13; its two groups stand at the end of
- * the order in lists/build-sv-weeks.js, so the lessons before them kept their pages. A later plan (NO, SO) is added
- * the same way.
+ * the order in lists/build-sv-weeks.js, so the lessons before them kept their pages.
+ *
+ * NO and SO (2026-12-21): the `science` and `social` pools at the end of this file; kinds morning · science or social (the
+ * main page) · logic|reading|writing|drawing · closing. `from<n>` there keeps a point until the week in which the longer
+ * year of docs/daily-teaching-system/year/YEAR-ADAPT.sv.science.md / .social.md teaches it, where that is later than
+ * today's plan: the units still to come move the live ones, and no lesson may then ask what is not taught yet.
  */
 'use strict';
 module.exports = {
   K: {
     math: {
       morning: 'K:same-different-visual K-039 to10; K:same-different-visual K-044 to10; K:compare-size-extremes K-037;'
-        + 'K:compare-size-extremes K-040; K:subitize K-018; K:subitize K-017; K:count-how-many K-002; K:numeral-formation K-237; K:numeral-formation K-467 from14; K:dot-to-dot-sequence K-294;'
-        + 'K:count-forward-missing K-019; K:before-after-back K-308 from20',
+        + 'K:compare-size-extremes K-040; K:subitize K-018; K:subitize K-017; K:count-how-many K-002; K:numeral-formation K-237 at7,9,11,13,15,17,19,21,23,25; K:numeral-formation K-467 from14; K:dot-to-dot-sequence K-294;'
+        + 'K:count-forward-missing K-019; K:before-after-back K-308 from20; K:one-more-one-less K-443; K:conservation K-445; K:patterns K-046',
       math: 'K:scene-search K-059; K:scene-search K-070; K:position-words K-064; K:position-words K-065; K:compare-size-extremes K-032; K:compare-size-extremes K-035; K:order-by-size K-033; K:order-by-size K-034; K:order-by-size K-036;'
         + 'K:heavy-light K-038; K:patterns K-046; K:patterns K-047; K:patterns K-048; K:patterns K-049; K:patterns K-053; K:one-to-one K-012;'
         + 'K:count-how-many K-004; K:count-how-many K-006; K:count-how-many K-007; K:count-out-n K-005; K:count-out-n K-011; K:compare-groups K-008; K:compare-groups K-009; K:compare-groups K-010; K:compare-groups K-641;'
         + 'K:shape-naming K-368; K:count-sides K-076; K:mirror-image K-063; K:draw-shapes K-372; K:before-after-back K-021; K:before-after-back K-022; K:before-after-back K-023;'
         + 'K:ordinal-position K-030; K:ordinal-position K-320; K:classify-count-kinds K-013; K:classify-count-kinds K-060; K:combine-groups K-028; K:estimate K-029;'
-        + 'K:number-bonds-k K-243; K:number-bonds-k K-274; K:number-bonds-k K-276; K:number-bonds-k K-454; K:number-bonds-k K-635',
+        + 'K:number-bonds-k K-243; K:number-bonds-k K-274; K:number-bonds-k K-276; K:number-bonds-k K-454; K:number-bonds-k K-635;'
+        + 'K:conservation K-445; K:one-more-one-less K-443; K:take-away K-451; K:count-on K-444; K:teen-numbers K-448',
       logic: 'K:shadow-closure K-057 to8; K:shadow-closure K-069 to8; K:matrix-logic K-068 to10; K:same-different-visual K-062 to8; K:same-different-visual K-058 to8; K:spot-the-difference K-061 to8',
       numbers: 'K:position-words K-066 from5; K:position-words K-067 from5; K:category-odd-one-out K-043 from5; K:compare-size-extremes K-037; K:compare-size-extremes K-079; K:scene-search K-059; K:scene-search K-070; K:subitize K-018; K:count-sides K-075; K:compare-groups K-606 from14;'
         + 'K:count-forward-missing K-020 from24; K:number-bonds-k K-273; K:numeral-formation K-251; K:heavy-light K-038; K:mirror-image K-063; K:one-to-one K-012;'
         + 'K:count-out-n K-005; K:count-how-many K-007; K:compare-size-extremes K-040; K:order-by-size K-036; K:before-after-back K-022; K:number-bonds-k K-414; K:number-bonds-k K-415;'
-        + 'K:number-bonds-k K-416; K:number-bonds-k K-417; K:number-bonds-k K-277; K:classify-count-kinds K-060; K:patterns K-049',
+        + 'K:number-bonds-k K-416; K:number-bonds-k K-417; K:number-bonds-k K-277; K:classify-count-kinds K-060; K:patterns K-049;'
+        + 'K:conservation K-445; K:one-more-one-less K-443; K:take-away K-451; K:count-on K-444; K:teen-numbers K-637; K:teen-numbers K-627',
       closing: 'K:mazes K-405; K:mazes K-406; K:mazes K-407; K:mazes K-413; K:mazes K-411 from22; K:spot-the-difference K-398; K:spot-the-difference K-399; K:spot-the-difference K-400;'
         + 'K:shadow-closure K-069; K:same-different-visual K-062; K:same-different-visual K-058; K:dot-to-dot-sequence K-285; K:patterns K-050; K:patterns K-052; K:patterns K-077; K:matrix-logic K-068; K:pre-writing-strokes K-430 from12;'
-        + 'K:pre-writing-strokes K-427 from12; K:pre-writing-strokes K-432 from12; K:dot-to-dot-sequence K-295 from22; K:same-different-visual K-080; K:mazes K-408',
+        + 'K:pre-writing-strokes K-427 from12; K:pre-writing-strokes K-432 from12; K:dot-to-dot-sequence K-295 from22; K:same-different-visual K-080; K:mazes K-408;'
+        + 'K:mazes K-242; K:mazes K-270; K:scene-search K-371; K:scene-search K-070; K:compare-size-extremes K-079; K:compose-shapes K-358; K:same-different-visual K-044; K:position-words K-067; K:position-words K-064; K:heavy-light K-038; K:spot-the-difference K-397 to4',
     },
     literacy: {
-      morning: 'K:same-different-visual K-044 to8; K:same-different-visual K-080 to8; K:same-different-visual K-039 to8; K:shadow-closure K-057 to8; K:matrix-logic K-068 to8; K:pre-writing-strokes K-244; K:pre-writing-strokes K-245; K:pre-writing-strokes K-246;'
+      morning: 'K:same-different-visual K-044 to14; K:same-different-visual K-080 to14; K:same-different-visual K-039 to14; K:shadow-closure K-057 to8; K:matrix-logic K-068 to10;'
+        + 'K:listening-to-noises K-903; K:follow-steps-in-order K-934; K:rhyme-and-beat-in-poems K-910; K:long-and-short-words K-904; K:two-words-make-one K-915; K:pre-writing-strokes K-244; K:pre-writing-strokes K-245; K:pre-writing-strokes K-246;'
         + 'K:pre-writing-strokes K-385; K:pre-writing-strokes K-386; K:pre-writing-strokes K-387; K:pre-writing-strokes K-419; K:pre-writing-strokes K-420; K:pre-writing-strokes K-421; K:pre-writing-strokes K-422;'
-        + 'K:pre-writing-strokes K-426; K:letter-identification K-229; K:letter-formation K-238; K:word-sentence-tracing K-289 from13',
-      logic: 'K:same-different-visual K-062 to8; K:same-different-visual K-058 to8; K:shadow-closure K-069 to8; K:spot-the-difference K-061 to8',
+        + 'K:pre-writing-strokes K-426; K:letter-identification K-229; K:letter-formation K-238; K:word-sentence-tracing K-289; K:pre-writing-strokes K-236',
+      logic: 'K:same-different-visual K-062 to14; K:same-different-visual K-058 to14; K:shadow-closure K-069 to8; K:spot-the-difference K-061 to14',
       phonics: 'K:spoken-written-words K-738 from3; K:rhyme K-232; K:rhyme K-352; K:count-syllables K-233; K:count-syllables K-234; K:beginning-sounds K-228; K:beginning-sounds K-221 from10;'
         + 'K:beginning-sounds K-730 from15; K:beginning-sounds K-731 from15; K:beginning-sounds K-733 from16; K:sound-position K-226 from12; K:segment-phonemes K-329; K:onset-rime-blend K-729;'
-        + 'K:letter-case K-222; K:vowels-consonants K-230; K:alphabet-order K-223',
+        + 'K:letter-case K-222; K:vowels-consonants K-230; K:alphabet-order K-223;'
+        + 'K:listening-to-noises K-903; K:rhyme-and-beat-in-poems K-910; K:long-and-short-words K-904; K:two-words-make-one K-915; K:syllable-blend-take-away-swap K-912;'
+        + 'K:push-the-sounds K-916; K:beginning-sounds K-535 from10',
       reading: 'K:position-words K-066 to6; K:position-words K-067 to6; K:category-sort K-042; K:category-sort K-235; K:category-odd-one-out K-043; K:opposites K-351; K:story-sequencing K-379; K:story-sequencing K-743 from14; K:story-who-where K-742;'
-        + 'K:book-parts K-741; K:talk-rules K-735; K:fact-book-or-story-book K-744',
+        + 'K:book-parts K-741; K:talk-rules K-735; K:fact-book-or-story-book K-744;'
+        // the förskoleklass pages of listening and talking (2026-12-22): what is read aloud stands on the page for the teacher
+        + 'K:follow-steps-in-order K-934; K:describe-and-say-more K-928; K:predict-and-find-clues K-940; K:retell-beginning-middle-end K-941; K:characters-in-a-play K-944; K:compare-two-stories K-943;'
+        + 'K:print-around-us K-905; K:keep-a-conversation-going K-929; K:ask-for-help K-932; K:words-affect-others K-081; K:fact-text-key-details K-945; K:numbered-steps-how-to K-947;'
+        + 'K:posters-persuade K-949; K:books-screens-sounds K-948; K:what-to-share-online K-740; K:ways-to-send-a-message K-739',
       writing: 'K:write-my-name K-736; K:tell-an-experience K-737; K:all-about-me-personal K-323; K:all-about-me-personal K-342; K:letter-formation K-278; K:word-sentence-tracing K-290;'
         + 'K:word-sentence-tracing K-284; K:word-sentence-tracing G1-430; K:pre-writing-strokes K-424; K:pre-writing-strokes K-431',
-      closing: 'K:mazes K-405; K:mazes K-406; K:mazes K-407; K:mazes K-408; K:mazes K-409 from14; K:mazes K-410 from14; K:mazes K-412 from10; K:spot-the-difference K-399; K:spot-the-difference K-398;'
-        + 'K:spot-the-difference K-400; K:shadow-closure K-057; K:shadow-closure K-069; K:pre-writing-strokes K-425; K:pre-writing-strokes K-428; K:alphabet-order K-309; K:pre-writing-strokes K-418;'
+      closing: 'K:mazes K-405; K:mazes K-406; K:mazes K-407; K:mazes K-408; K:mazes K-409 from26; K:mazes K-410 from26; K:mazes K-412 from10; K:spot-the-difference K-399; K:spot-the-difference K-398;'
+        + 'K:spot-the-difference K-400; K:pre-writing-strokes K-425; K:pre-writing-strokes K-428; K:alphabet-order K-309 from26; K:pre-writing-strokes K-418;'
         + 'K:pre-writing-strokes K-423; K:pre-writing-strokes G1-429; K:pre-writing-strokes G1-433; K:pre-writing-strokes G1-431; K:same-different-visual K-039; K:category-odd-one-out K-043; K:matrix-logic K-068',
     },
   },
@@ -197,4 +211,182 @@ module.exports = {
         + '2:sj-sound G2-720; 2:tj-sound G2-721; 2:j-sound G2-722; 2:hard-and-soft-vowels G2-719; K:spot-the-difference K-398; K:spot-the-difference K-399',
     },
   },
+};
+// ---- NO and SO (2026-12-21) ----
+module.exports.K.science = {
+  morning: 'K:position-words K-065; K:mazes K-413; K:mazes K-405; K:compare-size-extremes K-032; K:order-by-size K-033; K:order-by-size K-034; K:fruit-vegetable K-202;'
+    + 'K:animal-groups-homes K-204; K:animal-groups-homes K-209; K:animal-food K-691; K:animals-prepare-for-winter K-963; K:living-nonliving K-201; K:harvest-festival K-964;'
+    + 'K:shared-meal K-969; K:food-allergies-keep-friends-safe K-802; K:hygiene-habits K-380; K:germs-spread-vaccines-help K-901; K:day-night K-208; K:human-body K-360;'
+    + 'K:human-body K-363; K:five-senses K-355; K:weather-temperature K-356; K:weather-temperature K-211; K:light-helps-us-see K-898; K:flashlight-shadows K-967; K:sky-objects K-097;'
+    + 'K:push-pull K-694; K:scientist-tools K-896; K:electricity-detectives K-975; K:repair-not-throw-away K-976; K:plant-needs K-376; K:garden-minibeasts K-973;'
+    + 'K:safe-places-to-play K-804; K:caring-for-animals K-971; K:recycling K-357; K:recycling K-366; K:our-tree-through-the-year K-962',
+  science: 'K:autumn-finds-sort K-745 to5; K:our-tree-through-the-year K-962; K:fruit-vegetable K-202; K:animal-groups-homes K-204; K:animal-groups-homes K-209; K:animal-groups-homes K-383;'
+    + 'K:animal-food K-691; K:animals-prepare-for-winter K-963; K:living-nonliving K-201; K:harvest-festival K-964; K:shared-meal K-969; K:food-allergies-keep-friends-safe K-802;'
+    + 'K:hygiene-habits K-382; K:hygiene-habits K-380; K:germs-spread-vaccines-help K-901; K:day-night K-208; K:human-body K-360; K:human-body K-363 at16; K:human-body K-362 at30;'
+    + 'K:five-senses K-355; K:weather-temperature K-356; K:weather-temperature K-211; K:light-helps-us-see K-898; K:flashlight-shadows K-967; K:sky-objects K-097;'
+    + 'K:scientist-tools K-896; K:push-pull K-694; K:what-things-are-for K-748; K:electricity-detectives K-975; K:repair-not-throw-away K-976; K:right-of-public-access K-746;'
+    + 'K:plant-needs K-376; K:garden-minibeasts K-973; K:lost-in-the-forest K-102; K:safe-places-to-play K-804; K:caring-for-animals K-971; K:recycling K-357; K:good-for-tomorrow K-778',
+  logic: 'K:before-after-back K-308; K:dot-to-dot-sequence K-294 at14 to17; K:dot-to-dot-sequence K-295 from19 at27; K:mazes K-405; K:mazes K-407; K:mazes K-406; K:mazes K-242; K:spot-the-difference K-395; K:spot-the-difference K-399; K:compare-size-extremes K-032; K:order-by-size K-034;'
+    + 'K:animal-groups-homes K-383; K:hygiene-habits K-382; K:human-body K-362; K:human-body K-363; K:weather-temperature K-365; K:recycling K-366; K:flashlight-shadows K-967;'
+    + 'K:classify-count-kinds K-060; K:ordinal-position K-320',
+  drawing: 'K:human-body K-361; K:colour-by-number K-393; K:sink-float K-384; K:how-to-draw K-396; K:how-to-draw K-403; K:invent-a-game K-100',
+  closing: 'K:count-how-many K-027; K:numeral-formation K-467; K:before-after-back K-308; K:living-nonliving K-201; K:five-senses K-355; K:mazes K-242; K:mazes K-270; K:mazes K-271; K:mazes K-272; K:mazes K-407; K:spot-the-difference K-395; K:spot-the-difference K-399; K:same-different-visual K-062;'
+    + 'K:human-body K-361; K:human-body K-362; K:colour-by-number K-393; K:patterns K-046; K:patterns K-048; K:shape-naming K-265; K:classify-count-kinds K-060; K:ordinal-position K-320;'
+    + 'K:dot-to-dot-sequence K-285; K:how-to-draw K-396; K:how-to-draw K-403; K:how-to-draw K-401; K:how-to-draw K-402; K:order-by-size K-034; K:compare-size-extremes K-032; K:scene-search K-371; K:position-words K-065; K:position-words K-064; K:position-words K-067; K:shadow-closure K-069; K:shadow-closure K-057; K:same-different-visual K-039; K:matrix-logic K-068; K:heavy-light K-038; K:one-to-one K-012; K:feelings K-333',
+};
+module.exports[1].science = {
+  morning: '1:sink-float G1-204; 1:food-groups G1-207 from9; K:weather-temperature K-211; K:weather-temperature K-356; K:weather-temperature K-365;'
+    + 'K:five-senses K-355; K:human-body K-360; K:human-body K-363; K:fruit-vegetable K-202; K:animal-groups-homes K-204; K:animal-groups-homes K-209; K:living-nonliving K-201;'
+    + 'K:day-night K-208; K:healthy-food K-203; K:animal-babies K-205 from32; K:seasons K-207 from2; K:seasons K-338 from2; K:recycling K-357; K:hygiene-habits K-380',
+  science: 'K:seasons G1-753 from2; 1:five-senses G1-357; 1:five-senses G1-358; 1:body-parts G1-356; 1:weather G1-363 from16; 1:life-cycles G1-377; 1:plant-parts G1-376 from29;'
+    + '1:tree-parts G1-754; 1:tree-leaves-fruits G1-764; 1:mushrooms-look-never-taste G1-769; 1:animal-tracks G1-772; 1:materials-recycling G1-364; 1:healthy-habits G1-403;'
+    + '1:healthy-habits G1-404; 1:food-groups G1-207 from9; 1:plate-model-lunch G1-771; K:weather-temperature K-211; K:weather-temperature K-356;'
+    + 'K:five-senses K-355; K:human-body K-354; K:human-body K-360; K:human-body K-363; K:fruit-vegetable K-202; K:animal-groups-homes K-204; K:animal-groups-homes K-209;'
+    + 'K:animal-groups-homes K-383; K:living-nonliving K-201; K:day-night K-208; K:healthy-food K-203; K:animal-babies K-205 from32; K:seasons K-322 from2; K:seasons K-339 from2;'
+    + 'K:what-things-are-for K-748; K:plant-needs K-376; K:recycling K-357; K:recycling K-366; K:hygiene-habits K-380; 3:changes-of-state G3-719',
+  logic: '1:five-senses G1-359; 1:life-cycles G1-203; 1:life-cycles G1-377; 1:life-cycles G1-390; 1:sink-float G1-408; 1:sun-earth-moon G1-391 from13; K:weather-temperature K-365;'
+    + 'K:human-body K-362; K:human-body K-363; K:animal-groups-homes K-383; K:seasons K-338 from2; K:seasons K-340 from2; K:recycling K-366; K:hygiene-habits K-382',
+  reading: '1:weather G1-363 from16',
+  writing: '1:five-senses G1-360; 1:five-senses G1-361; 1:body-parts G1-356; 1:weather G1-362 from16; 1:plant-parts G1-376 from29; 1:materials-recycling G1-364;'
+    + '1:sun-earth-moon G1-378 from13; K:human-body K-344',
+  drawing: '1:materials-recycling G1-365; K:human-body K-361; K:seasons K-341 from2; K:sink-float K-384; K:how-to-draw K-396; K:how-to-draw K-401; K:how-to-draw K-402;'
+    + 'K:how-to-draw K-403; K:how-to-draw K-404; 1:how-to-draw G1-417; 1:how-to-draw G1-418; 1:how-to-draw G1-419; K:colour-by-number K-393; K:colour-by-number K-394',
+  closing: 'K:human-body K-361; K:human-body K-362; K:seasons K-341 from2; K:how-to-draw K-396; K:how-to-draw K-401; K:how-to-draw K-402; K:how-to-draw K-403; K:how-to-draw K-404;'
+    + '1:how-to-draw G1-417; 1:how-to-draw G1-418; 1:how-to-draw G1-419; K:mazes K-242; K:mazes K-409; K:mazes K-271; K:mazes K-272; K:spot-the-difference K-395;'
+    + 'K:spot-the-difference K-397; K:spot-the-difference K-399; 1:find-the-differences G1-412; 1:find-the-differences G1-414; 1:picture-analogies G1-157; 1:picture-sudoku G1-158;'
+    + 'K:dot-to-dot-sequence K-296; K:dot-to-dot-sequence K-285; 1:mazes G1-423; 1:mazes G1-425; K:mazes K-408; K:spot-the-difference K-061; K:colour-by-number K-393;'
+    + 'K:colour-by-number K-394',
+};
+module.exports[2].science = {
+  morning: '2:materials G2-348; 1:habitats-needs G1-202; 1:habitats-needs G1-206; 1:animal-classes-coverings G1-201; 1:animal-classes-coverings G1-205; 1:sink-float G1-204;'
+    + '1:food-groups G1-207; K:weather-temperature K-211; K:weather-temperature K-356; K:weather-temperature K-365; K:five-senses K-355; K:human-body K-354;'
+    + 'K:human-body K-360; K:human-body K-363; K:fruit-vegetable K-202; K:animal-groups-homes K-204; K:animal-groups-homes K-209; K:animal-groups-homes K-383;'
+    + 'K:living-nonliving K-201; K:day-night K-208; K:healthy-food K-203; K:animal-babies K-205; K:seasons K-207; K:seasons K-322; K:seasons K-338; K:seasons K-339;'
+    + 'K:what-things-are-for K-748; K:plant-needs K-376; K:recycling K-357; K:recycling K-366; K:hygiene-habits K-380',
+  science: '1:shadows-near-far G2-689; 2:plant-parts G2-364 from9; 2:habitats-adaptations G2-380; 2:food-chains G2-698; 2:materials G2-348; 2:simple-machines G2-746;'
+    + '2:air-takes-space G2-682 from10; K:seasons G1-753; 1:five-senses G1-357; 1:five-senses G1-358; 1:body-parts G1-356; 1:weather G1-363; 1:life-cycles G1-377;'
+    + '1:plant-parts G1-376; 1:tree-parts G1-754; 1:tree-leaves-fruits G1-764; 1:mushrooms-look-never-taste G1-769; 1:habitats-needs G1-202; 1:habitats-needs G1-206;'
+    + '1:habitats-needs G1-398; 1:animal-classes-coverings G1-201; 1:animal-classes-coverings G1-205; 1:animal-tracks G1-772; 1:materials-recycling G1-364;'
+    + '1:healthy-habits G1-403; 1:healthy-habits G1-404; 1:food-groups G1-207; 1:plate-model-lunch G1-771; 2:habitats-adaptations G3-712; 3:changes-of-state G3-719;'
+    + '3:the-eye G3-726; 3:magnet-poles G3-722',
+  logic: '2:plant-parts G2-363 from9; 2:life-cycles G2-366; 1:five-senses G1-359; 1:life-cycles G1-203; 1:life-cycles G1-377; 1:life-cycles G1-390; 1:habitats-needs G1-406;'
+    + '1:habitats-needs G1-407; 1:sink-float G1-408; 1:sun-earth-moon G1-391; K:weather-temperature K-365; K:human-body K-362; K:human-body K-363; K:animal-groups-homes K-383;'
+    + 'K:seasons K-338; K:seasons K-340; K:recycling K-366; K:hygiene-habits K-382',
+  reading: '2:sink-float G2-383 from27; 1:weather G1-363',
+  writing: '2:life-cycles G2-365; 1:five-senses G1-360; 1:five-senses G1-361; 1:body-parts G1-356; 1:weather G1-362; 1:plant-parts G1-376; 1:materials-recycling G1-364;'
+    + '1:sun-earth-moon G1-378; K:human-body K-344',
+  drawing: '2:habitats-adaptations G2-381; 1:materials-recycling G1-365; K:human-body K-361; K:seasons K-341; K:sink-float K-384; 1:how-to-draw G1-417; 1:how-to-draw G1-418;'
+    + '1:how-to-draw G1-419; 2:drawing G2-390; 2:drawing G2-391; K:how-to-draw K-396; K:how-to-draw K-401; K:how-to-draw K-403; K:how-to-draw K-404; K:colour-by-number K-393;'
+    + 'K:colour-by-number K-394',
+  closing: 'K:human-body K-361; K:human-body K-362; K:seasons K-341; 1:how-to-draw G1-417; 1:how-to-draw G1-418; 1:how-to-draw G1-419; 2:drawing G2-390; 2:drawing G2-391;'
+    + 'K:how-to-draw K-396; K:how-to-draw K-401; K:how-to-draw K-403; K:how-to-draw K-404; K:mazes K-272; 2:find-differences G2-388; 2:find-differences G2-389;'
+    + 'K:spot-the-difference K-395; K:spot-the-difference K-397; 1:picture-analogies G1-157; 1:picture-sudoku G1-158; 1:mazes G1-425; K:dot-to-dot-sequence K-296; K:mazes K-405;'
+    + 'K:mazes K-407; K:spot-the-difference K-399; K:matrix-logic K-068; K:colour-by-number K-393; K:colour-by-number K-394; 1:life-cycles G1-390',
+};
+module.exports[3].science = {
+  morning: '2:materials G2-348; 2:plant-parts G2-364; 2:plant-parts G2-363; 2:life-cycles G2-366; 2:day-and-night G2-368 from17; 2:habitats-adaptations G2-380; K:seasons G1-753; 1:five-senses G1-357; 1:five-senses G1-358; 1:body-parts G1-356; 1:weather G1-363; 1:life-cycles G1-377; 1:plant-parts G1-376;'
+    + '1:tree-parts G1-754; 1:tree-leaves-fruits G1-764; 1:mushrooms-look-never-taste G1-769; 1:habitats-needs G1-202; 1:habitats-needs G1-206; 1:habitats-needs G1-398;'
+    + '1:animal-classes-coverings G1-201; 1:animal-classes-coverings G1-205; 1:sink-float G1-204; 1:animal-tracks G1-772; 1:materials-recycling G1-364; 1:healthy-habits G1-403;'
+    + '1:healthy-habits G1-404; 1:food-groups G1-207; 1:plate-model-lunch G1-771; ',
+  science: '2:life-cycles G2-365; 2:life-cycles G2-366; 2:plant-parts G2-363; 2:sink-float G2-383; 3:planets G3-394 from19; 2:moon-phases G2-367; 3:water-cycle G3-385; 3:flower-parts G3-392;'
+    + '2:habitats-adaptations G3-712; 3:changes-of-state G3-719; 3:life-cycles-compare G3-393 from30; 3:planets G3-395 from19; 3:skeleton-muscles G3-215 from5;'
+    + '3:way-of-the-food G3-217 from6; 3:the-eye G3-726; 3:magnet-poles G3-722; 3:balance-devices G3-422 from13; 3:people-in-space-timeline G3-220 from19;'
+    + '3:computer-in-out-store G3-221 from21; 3:controlled-by-a-program G3-222 from21; 3:program-a-traffic-light G3-223; 3:life-in-a-lake G3-224 from29;'
+    + '3:life-by-the-sea G3-225 from30; 3:electricity-safety G3-724; 1:shadows-near-far G2-689; 2:plant-parts G2-364; 2:habitats-adaptations G2-380; 2:food-chains G2-698;'
+    + '2:materials G2-348; 2:simple-machines G2-746; 2:air-takes-space G2-682; 2:day-and-night G2-368 from17; 2:healthy-habits-why G2-379 from7',
+  logic: '2:habitats-adaptations G2-380; 3:computer-in-out-store G3-221; 3:controlled-by-a-program G3-222; 3:program-a-traffic-light G3-223; 3:people-in-space-timeline G3-220; 2:materials G2-348; 3:life-cycles-compare G3-393;'
+    + '3:planets G3-395 from19; 3:balance-devices G3-422 from13; 2:plant-parts G2-363; 2:life-cycles G2-366; 2:day-and-night G2-368 from17; 1:five-senses G1-359;'
+    + '1:life-cycles G1-203; 1:life-cycles G1-377; 1:life-cycles G1-390; 1:habitats-needs G1-406; 1:habitats-needs G1-407; 1:sink-float G1-408; 1:sun-earth-moon G1-391',
+  reading: '2:plant-parts G2-364; 2:healthy-habits-why G2-379 from7; 3:electricity-safety G3-724; 2:sink-float G2-383; 1:weather G1-363',
+  writing: '3:way-of-the-food G3-217 from6; 3:life-by-the-sea G3-225; 3:life-in-a-lake G3-224; 2:food-chains G2-698;'
+    + '3:water-cycle G3-385 from28; 3:flower-parts G3-392 from31; 3:planets G3-394 from19; 2:life-cycles G2-365; 2:moon-phases G2-367 from18; 1:five-senses G1-360;'
+    + '1:five-senses G1-361; 1:body-parts G1-356; 1:weather G1-362; 1:plant-parts G1-376; 1:materials-recycling G1-364; 1:sun-earth-moon G1-378',
+  drawing: '2:habitats-adaptations G2-381; 1:materials-recycling G1-365; 2:drawing G2-390; 2:drawing G2-391; 1:how-to-draw G1-417; 1:how-to-draw G1-418; 1:how-to-draw G1-419;',
+  closing: '2:habitats-adaptations G2-381; 2:moon-phases G2-367; 2:plant-parts G2-364; 2:day-and-night G2-368; 1:find-the-differences G1-414; 2:drawing G2-390; 2:drawing G2-391; 1:how-to-draw G1-417; 1:how-to-draw G1-418; 1:how-to-draw G1-419; '
+    + '3:latin-square-sudoku G3-348; 3:two-attribute-sort~logic-cabinet G3-351; 3:two-attribute-sort G3-353; 2:logic-grid G2-319; 3:logic-grids G3-378; 2:find-differences G2-388; 2:find-differences G2-389; 1:picture-analogies G1-157; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-415; 1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422; 1:mazes G1-423; '
+    + '1:weather G1-363; 2:materials G2-348; 1:life-cycles G1-390; 1:life-cycles G1-203; 2:life-cycles G2-365; 2:life-cycles G2-366; 2:plant-parts G2-363; 2:sink-float G2-383;'
+    + '2:habitats-adaptations G2-380; 1:five-senses G1-359; 1:sun-earth-moon G1-391; 1:sink-float G1-408; 2:healthy-habits-why G2-379 from7;'
+    + '3:planets G3-395 from19; 1:picture-sudoku G1-158; 1:mazes G1-424; 1:mazes G1-425',
+};
+module.exports.K.social = {
+  morning: 'K:spoken-written-words K-738; K:spot-the-difference K-399; K:position-words K-065; K:scene-search K-371; K:mazes K-413; K:mazes K-406; K:compare-size-extremes K-035; K:order-by-size K-036; K:feelings K-331; K:feelings K-319;'
+    + 'K:calm-down K-708; K:making-a-new-friend K-807; K:take-turns-share K-713; K:kind-words K-709; K:class-rules K-712; K:solve-it-in-six-steps K-900; K:rights-of-every-child K-751;'
+    + 'K:family K-370; K:long-ago-today K-716; K:things-for-everyone K-103; K:helping-others K-786; K:school-way-practice K-977; K:safety-gear K-803; K:emergency-112 K-970;'
+    + 'K:hot-cold-places K-724; K:land-and-water K-980; K:community-helpers K-213; K:pretend-bakery K-888; K:transport-flying K-210; K:transport-flying K-206; K:town-and-country K-777;'
+    + 'K:birds-eye-view K-377; K:wants-needs K-212',
+  social: 'K:me-and-a-friend K-750; K:making-a-new-friend K-807; K:feelings K-331; K:feelings K-335; K:calm-down K-708; K:take-turns-share K-713; K:kind-words K-709; K:class-rules K-712;'
+    + 'K:solve-it-in-six-steps K-900; K:rights-of-every-child K-751; K:class-vote K-726; K:family K-370; K:many-kinds-of-families K-714; K:long-ago-today K-716; K:big-questions K-785;'
+    + 'K:many-answers-to-big-questions K-790; K:things-for-everyone K-103; K:helping-others K-786; K:school-way-practice K-977; K:safety-gear K-803; K:emergency-112 K-970;'
+    + 'K:bullying-say-stop-help-tell K-808; K:screen-feels-bad-get-help K-854; K:land-and-water K-980; K:hot-cold-places K-724; K:our-place-long-ago K-105; K:community-helpers K-213;'
+    + 'K:pretend-bakery K-888; K:transport-flying K-210; K:town-and-country K-777; K:birds-eye-view K-377; K:places-on-the-school-map K-981; K:neighborhood-map K-723; K:wants-needs K-212;'
+    + 'K:community-helpers G2-687',
+  logic: 'K:feelings K-332; K:feelings K-333; K:feelings K-334; K:mazes K-405; K:mazes K-406; K:mazes K-407; K:spot-the-difference K-397; K:spot-the-difference K-399;'
+    + 'K:same-different-visual K-062; K:same-different-visual K-078; K:compare-size-extremes K-035; K:order-by-size K-036; K:category-sort K-042; K:ordinal-position K-336;'
+    + 'K:birds-eye-view K-377; K:pretend-bakery K-888; K:story-sequencing K-379; K:scene-search K-371; K:shape-naming K-368',
+  drawing: 'K:colour-by-number K-394; K:how-to-draw K-396; K:how-to-draw K-403; K:draw-shapes K-372; K:invent-a-game K-100',
+  closing: 'K:alphabet-order K-309 from26; K:dot-to-dot-sequence K-294 at14,18 to20; K:count-how-many K-027; K:numeral-formation K-467; K:road-safety K-374; K:position-words K-065; K:same-different-visual K-062; K:feelings K-332; K:feelings K-333; K:feelings K-334; K:mazes K-270; K:mazes K-271; K:mazes K-272; K:mazes K-407; K:spot-the-difference K-397; K:spot-the-difference K-399;'
+    + 'K:same-different-visual K-078; K:patterns K-053; K:colour-by-number K-394; K:ordinal-position K-336; K:draw-shapes K-372; K:shape-naming K-368; K:dot-to-dot-sequence K-295 from21 at30;'
+    + 'K:how-to-draw K-396; K:how-to-draw K-403; K:how-to-draw K-401; K:how-to-draw K-402; K:order-by-size K-036; K:compare-size-extremes K-035; K:mazes K-408; K:scene-search K-371; K:position-words K-065; K:position-words K-064; K:position-words K-067; K:shadow-closure K-069; K:shadow-closure K-057; K:same-different-visual K-039; K:matrix-logic K-068; K:heavy-light K-038; K:fruit-vegetable K-202; K:our-tree-through-the-year K-962',
+};
+module.exports[1].social = {
+  morning: '1:map-key G1-379; K:feelings K-319; K:feelings K-331; K:class-rules K-712; K:long-ago-today K-716; K:transport-flying K-206; K:transport-flying K-210; K:wants-needs K-212;'
+    + 'K:community-helpers K-213; 1:our-town-places G1-959; 1:where-in-the-classroom G1-852',
+  social: '1:be-seen-in-the-dark G1-758; 1:map-key G1-379; 1:family-generations G1-385; 1:school-play-long-ago G1-658; K:me-and-a-friend K-750; K:feelings K-331;'
+    + 'K:take-turns-share K-713; K:class-rules K-712; K:rights-of-every-child K-751; K:family K-370; K:long-ago-today K-716; K:transport-flying K-210; K:birds-eye-view K-377;'
+    + 'K:wants-needs K-212; K:community-helpers K-213; K:community-helpers G2-687; K:right-of-public-access K-746; K:road-safety K-369; 3:inventions G3-736;'
+    + '3:festivals-religions G3-710 from11; 1:goods-services-near-far G1-666',
+  logic: '1:road-signs G1-384; 1:map-key G1-528; 1:map-key G1-529; 1:family-generations G1-386; K:feelings K-319; K:feelings K-332; K:feelings K-333; K:feelings K-334;'
+    + 'K:feelings K-335; K:birds-eye-view K-377; K:road-safety K-374; 1:map-key G2-505; 3:inventions G3-736',
+  writing: '1:map-key G1-529; 1:family-generations G1-385; K:family K-375',
+  drawing: '1:my-way-to-school-map G1-777; K:road-safety K-373; K:how-to-draw K-396; K:how-to-draw K-401; K:how-to-draw K-402; K:how-to-draw K-403; K:how-to-draw K-404;'
+    + '1:how-to-draw G1-417; 1:how-to-draw G1-418; 1:how-to-draw G1-419; K:colour-by-number K-393; K:colour-by-number K-394',
+  closing: 'K:feelings K-331; K:feelings K-332; K:feelings K-333; K:feelings K-334; K:feelings K-335; K:road-safety K-373; K:how-to-draw K-396; K:how-to-draw K-401;'
+    + 'K:how-to-draw K-402; K:how-to-draw K-403; K:how-to-draw K-404; 1:how-to-draw G1-417; 1:how-to-draw G1-418; 1:how-to-draw G1-419; K:mazes K-242; K:mazes K-409;'
+    + 'K:mazes K-271; K:mazes K-272; K:spot-the-difference K-395; K:spot-the-difference K-397; K:spot-the-difference K-399; 1:find-the-differences G1-412;'
+    + '1:find-the-differences G1-414; 1:picture-analogies G1-157; 1:picture-sudoku G1-158; K:dot-to-dot-sequence K-296; K:dot-to-dot-sequence K-285; 1:mazes G1-423;'
+    + '1:mazes G1-425; K:mazes K-408; K:spot-the-difference K-061; K:colour-by-number K-393; K:colour-by-number K-394',
+};
+module.exports[2].social = {
+  morning: '2:cardinal-directions G2-369 from8; 2:family-relationships G2-362; 1:map-key G1-379; K:me-and-a-friend K-750; K:feelings K-319;'
+    + 'K:feelings K-331; K:take-turns-share K-713; K:class-rules K-712; K:rights-of-every-child K-751; K:family K-370; K:long-ago-today K-716; K:transport-flying K-206;'
+    + 'K:transport-flying K-210; K:birds-eye-view K-377; K:wants-needs K-212; K:community-helpers K-213; K:right-of-public-access K-746; K:road-safety K-369',
+  social: 'K:community-helpers G2-687; 2:cardinal-directions G2-371 from8; 2:continents G2-370 from11; 2:sweden-nordic-map G2-749; 2:places-change G2-618;'
+    + '2:bible-stories-order G2-750; 2:old-photo-questions G2-625; 2:equal-worth G2-748; 2:majority-decides-vote G2-747; 2:natural-cultural-landscape G2-753;'
+    + '2:religions-symbols-places G2-751; 2:money-then-now G2-754; 2:ice-age-traces G2-755 from32; 1:be-seen-in-the-dark G1-758; 1:map-key G1-379; 1:family-generations G1-385;'
+    + '1:school-play-long-ago G1-658; 1:saving-goal G1-668; 1:prices-market G1-670; 1:jobs-earning-money G1-667; 2:where-it-comes-from G3-718 from33; 3:inventions G3-736;'
+    + '3:festivals-religions G3-710',
+  logic: '1:map-key G2-505; 2:cardinal-directions G2-369 from8; 2:cardinal-directions G2-371 from8;'
+    + '2:family-relationships G2-362; 1:road-signs G1-384; 1:map-key G1-528; 1:map-key G1-529; 1:family-generations G1-386; 3:inventions G3-736; K:feelings K-319;'
+    + 'K:feelings K-332; K:feelings K-333; K:feelings K-334; K:feelings K-335; K:birds-eye-view K-377; K:road-safety K-374',
+  writing: '2:continents G2-370 from11; 1:map-key G1-529; 1:family-generations G1-385; K:family K-375',
+  drawing: '1:my-way-to-school-map G1-777; K:road-safety K-373; 1:how-to-draw G1-417; 1:how-to-draw G1-418; 1:how-to-draw G1-419; 2:drawing G2-390; 2:drawing G2-391;'
+    + 'K:how-to-draw K-396; K:how-to-draw K-401; K:how-to-draw K-403; K:how-to-draw K-404; K:colour-by-number K-393; K:colour-by-number K-394',
+  closing: 'K:feelings K-331; K:feelings K-332; K:feelings K-333; K:feelings K-334; K:feelings K-335; K:road-safety K-373; 1:how-to-draw G1-417; 1:how-to-draw G1-418;'
+    + '1:how-to-draw G1-419; 2:drawing G2-390; 2:drawing G2-391; K:how-to-draw K-396; K:how-to-draw K-401; K:how-to-draw K-403; K:how-to-draw K-404; K:mazes K-272;'
+    + '2:find-differences G2-388; 2:find-differences G2-389; K:spot-the-difference K-395; K:spot-the-difference K-397; 1:picture-analogies G1-157; 1:picture-sudoku G1-158;'
+    + '1:mazes G1-425; K:dot-to-dot-sequence K-296; K:mazes K-405; K:mazes K-407; K:spot-the-difference K-399; K:matrix-logic K-068; K:colour-by-number K-393;'
+    + 'K:colour-by-number K-394; 1:map-key G1-528; K:birds-eye-view K-377; 1:family-generations G1-386; 1:be-seen-in-the-dark G1-758',
+};
+module.exports[3].social = {
+  morning: '2:cardinal-directions G2-369; 2:cardinal-directions G2-371; 2:sweden-nordic-map G2-749; 2:religions-symbols-places G2-751; 2:majority-decides-vote G2-747; 3:inventions G3-736; 2:where-it-comes-from G3-718; 2:family-relationships G2-362; 1:be-seen-in-the-dark G1-758; 1:map-key G1-379; 1:family-generations G1-385;'
+    + '1:school-play-long-ago G1-658; 1:saving-goal G1-668; 1:prices-market G1-670; 1:jobs-earning-money G1-667; 1:map-key G1-528;'
+    + '1:map-key G1-529; 1:map-key G2-505; 2:continents G2-370; 1:road-signs G1-384; 2:natural-cultural-landscape G2-753; 2:places-change G2-618;'
+    + '2:money-then-now G2-754; 1:family-generations G1-386',
+  social: '2:where-it-comes-from G3-718; 3:inventions G3-736; 3:continents-oceans G3-396; 3:where-people-live-sweden G3-240 from23; 3:why-people-move G3-239;'
+    + '3:who-helps-in-society G3-238 from15; 3:first-humans G3-230; 3:ice-melts-first-people-north G3-231; 3:timeline-thousands-of-years G3-232; 3:bronze-age-rock-carvings G3-233;'
+    + '3:runes-younger-futhark G3-234; 3:vikings-journeys-and-myths G3-235; 3:norse-and-greek-gods G3-236; 3:sami-stories-and-beliefs G3-237; 3:stone-age G3-734;'
+    + '3:news-five-questions G3-241; 3:safe-bicycle G3-731; 3:fire-escape-plan G3-607 from16; 3:media-safety G3-882; 3:festivals-religions G3-710; K:community-helpers G2-687;'
+    + '2:cardinal-directions G2-371; 2:continents G2-370; 2:sweden-nordic-map G2-749; 2:places-change G2-618; 2:bible-stories-order G2-750; 2:old-photo-questions G2-625;'
+    + '2:equal-worth G2-748; 2:majority-decides-vote G2-747; 2:natural-cultural-landscape G2-753; 2:religions-symbols-places G2-751; 2:money-then-now G2-754;'
+    + '2:ice-age-traces G2-755; 2:emergency-call G2-686 from15',
+  logic: '3:inventions G3-736; 1:map-key G2-505; 2:cardinal-directions G2-369; 2:cardinal-directions G2-371; 2:family-relationships G2-362;'
+    + '1:road-signs G1-384; 1:map-key G1-528; 1:map-key G1-529; 1:family-generations G1-386',
+  reading: '3:news-five-questions G3-241; 3:thor-gets-his-hammer-back G3-034; 3:creation-myths-norse-greek G3-033',
+  writing: '3:continents-oceans G3-396; 2:continents G2-370; 1:map-key G1-529; 1:family-generations G1-385',
+  drawing: '1:my-way-to-school-map G1-777; 2:drawing G2-390; 2:drawing G2-391; 1:how-to-draw G1-417; 1:how-to-draw G1-418; 1:how-to-draw G1-419; ',
+  closing: '2:drawing G2-390; 2:drawing G2-391; 1:how-to-draw G1-417; 1:how-to-draw G1-418; 1:how-to-draw G1-419; '
+    + '3:latin-square-sudoku G3-348; 3:two-attribute-sort~logic-cabinet G3-351; 3:two-attribute-sort G3-353; 2:logic-grid G2-319; 3:logic-grids G3-378; 2:find-differences G2-388; 2:find-differences G2-389; 1:picture-analogies G1-157; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-415; 1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422; 1:mazes G1-423; '
+    + '1:map-key G1-528; 1:map-key G2-505; 2:family-relationships G2-362; 1:family-generations G1-386;'
+    + '2:cardinal-directions G2-369; 1:be-seen-in-the-dark G1-758; 3:inventions G3-736; 1:picture-sudoku G1-158; '
+    + '1:mazes G1-424; 1:mazes G1-425; 1:find-the-differences G1-414; 2:road-signs G2-361; 2:road-signs G2-360',
 };

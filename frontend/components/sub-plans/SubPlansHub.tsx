@@ -25,7 +25,7 @@ export default async function SubPlansHub({ locale, ui, packs, live, weeks = [] 
     getTranslations({ locale, namespace: 'pricingPage.tier' }),
     getTranslations({ locale, namespace: 'topicPage.breadcrumb' }),
   ]);
-  const gradeLabel = (g: string) => (LEVEL_KEY[g] ? tLevel(LEVEL_KEY[g]) : g);
+  const gradeLabel = (g: string) => ui[`gradeName_${g}`] || (LEVEL_KEY[g] ? tLevel(LEVEL_KEY[g]) : g);
   const url = canonicalUrl(localePath(locale, 'sub-plans'));
 
   // grade → time of year (preschool: its theme days) → the days of that time, in the order of the file
@@ -88,7 +88,7 @@ export default async function SubPlansHub({ locale, ui, packs, live, weeks = [] 
             <h2 id={`grade-${g.grade.toLowerCase()}-title`} className="un-hub-grade-title">{gradeLabel(g.grade)}</h2>
             {g.positions.map((pos) => (
               <div key={pos.position} className="un-hub-subject">
-                <h3 className="un-hub-subject-title">{ui[`position_${pos.position}`]}</h3>
+                <h3 className="un-hub-subject-title">{ui[`position_${pos.position}_${g.grade}`] || ui[`position_${pos.position}`]}</h3>
                 {pos.position === 'theme' && ui.pkHubLead ? <p className="un-hub-lead">{ui.pkHubLead}</p> : null}
                 <ol className="un-hub-units">
                   {pos.packs.map((p) => (
@@ -110,9 +110,9 @@ export default async function SubPlansHub({ locale, ui, packs, live, weeks = [] 
             <p className="un-hub-lead">{ui.hubWeeksLead}</p>
             {weekGrades.map((g) => (
               <details key={g.grade + ' ' + g.subject} className="sp-weeks-grade">
-                <summary>{fill(ui.hubWeeksSummary, { grade: gradeLabel(g.grade), subject: ui[`hubWeeksSubject_${g.subject}`] ?? '', n: Math.max(...g.days.map((p) => p.week ?? 0)) })}</summary>
+                <summary>{fill(ui[`hubWeeksSummary_${g.grade}`] || ui.hubWeeksSummary, { grade: gradeLabel(g.grade), subject: ui[`hubWeeksSubject_${g.subject}`] ?? '', n: Math.max(...g.days.map((p) => p.week ?? 0)) })}</summary>
                 <ol className="sp-weeks-list">
-                  {g.days.map((p) => <li key={p.id}><a href={`/${locale}/sub-plans/${p.slug}`}>{fill(ui.hubWeekLink, { n: p.week ?? '' })}</a></li>)}
+                  {g.days.map((p) => <li key={p.id}><a href={`/${locale}/sub-plans/${p.slug}`}>{fill(ui[`hubWeekLink_${g.grade}`] || ui.hubWeekLink, { n: p.week ?? '' })}</a></li>)}
                 </ol>
                 {ui.binderBtn ? <p className="sp-weeks-binder"><a href={teacherFileHref(locale, subBinderFile(g.grade))} rel="nofollow">{ui.binderBtn}</a></p> : null}
               </details>

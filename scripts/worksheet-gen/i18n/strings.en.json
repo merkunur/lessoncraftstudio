@@ -12513,5 +12513,61 @@
   "G1-175": {
     "title": "Word Parts Be, Ge, Ver, Je, Ig, Lijk (Dutch)",
     "instruction": "Find the word part and read the word."
+  },
+  "G2-101": {
+    "title": "Vuur or Fiets, Zon or Sok: v, f, z and s (Dutch)",
+    "instruction": "Say the word and write the first letter: v, f, z or s."
+  },
+  "G2-102": {
+    "title": "Three Consonants Together: Strik and Worst (Dutch)",
+    "instruction": "Say the word sound by sound and write all the consonants."
+  },
+  "G2-103": {
+    "title": "Write It Right: Haai, Kooi, Groei, Leeuw, Nieuw (Dutch)",
+    "instruction": "Write words with aai, ooi, oei, eeuw, ieuw and uw."
+  },
+  "G2-104": {
+    "title": "Lucht, Nacht, Zacht: Words with cht (Dutch)",
+    "instruction": "Write cht after a short vowel; remember ligt, legt and zegt."
+  },
+  "G2-105": {
+    "title": "Oma, Auto, Nu, Zee: a Long Vowel at the End (Dutch)",
+    "instruction": "Write one a, o or u at the end of a word, but ee in zee."
+  },
+  "G2-106": {
+    "title": "Sound Groups: What Do You Hear at the End? (Dutch)",
+    "instruction": "Clap the word and listen to the end of the first sound group."
+  },
+  "G2-107": {
+    "title": "Ramen, Bomen, Muren: One Vowel Is Enough (Dutch)",
+    "instruction": "Write one vowel at the end of a sound group: raam, ramen."
+  },
+  "G2-108": {
+    "title": "Katten, Sokken, Bussen: a Double Consonant (Dutch)",
+    "instruction": "Write two consonants after a short vowel: kat, katten."
+  },
+  "G2-109": {
+    "title": "Manen or Mannen? Choose and Explain (Dutch)",
+    "instruction": "Choose the right spelling and explain the rule."
+  },
+  "G2-110": {
+    "title": "Sentence Dictation: Think of the Sound Group (Dutch)",
+    "instruction": "Listen, repeat, write the sentence and check it."
+  },
+  "G2-111": {
+    "title": "Au or Ou? Words to Learn by Heart (Dutch)",
+    "instruction": "Learn which words have au and which have ou."
+  },
+  "G2-112": {
+    "title": "Begin, Geluk, Verhaal: Words with be, ge, ver, ont (Dutch)",
+    "instruction": "Write words that begin with be, ge, ver, te or ont."
+  },
+  "G2-113": {
+    "title": "Huisje and Stoeltje: Making Words Small (Dutch)",
+    "instruction": "Make the word small with je or tje and put het in front."
+  },
+  "G2-114": {
+    "title": "Boeken and Sleutels: Plurals with en or s (Dutch)",
+    "instruction": "Write the word for more than one, with en or with s."
   }
 }

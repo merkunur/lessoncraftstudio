@@ -20,8 +20,8 @@ const FULL = moon(1, '(hel, rund måne)'), HALF = moon(0.5, '(halv måne)'), THI
 /** en skosula underifrån: räfflad eller slät */
 const sole = (ribs, w) => svg(`<path d="M50 5 C70 5 74 22 72 38 C70 50 64 54 65 66 C67 84 62 95 50 95 C38 95 33 84 35 66 C36 54 30 50 28 38 C26 22 30 5 50 5 Z" fill="#8A6A4A" stroke="${INK}" stroke-width="2.4"/>` + (ribs ? [16, 25, 34, 43, 68, 77, 86].map((y) => `<path d="M34 ${y} L42 ${y - 4} L50 ${y} L58 ${y - 4} L66 ${y}" fill="none" stroke="#2B2119" stroke-width="4"/>`).join('') : ''), w);
 const RIBBED = sole(true, '(räfflad sula)'), SMOOTH = sole(false, '(slät sula)');
-/** samernas flagga (rött, grönt, gult och blått; ringen är blå på den röda sidan och röd på den blå sidan) */
-const SAMI = svg('<g transform="translate(2 17)"><rect width="96" height="66" fill="#D52B1E"/><rect x="33" width="63" height="66" fill="#007229"/><rect x="39" width="57" height="66" fill="#FFCE00"/><rect x="45" width="51" height="66" fill="#0032A0"/><g fill="none" stroke-width="5.4"><path d="M42 14 A19 19 0 0 0 42 52" stroke="#0032A0"/><path d="M42 14 A19 19 0 0 1 42 52" stroke="#D52B1E"/></g></g>', '(samernas flagga)');
+/** samernas flagga (måtten från samer.se/1244: rött, grönt, gult och blått; ringen är blå på den röda sidan och röd på den blå sidan) */
+const SAMI = svg('<g transform="translate(2 14)"><rect width="96" height="71.3" fill="#D52B1E"/><rect x="30.7" width="65.3" height="71.3" fill="#007229"/><rect x="37.3" width="58.7" height="71.3" fill="#FFCE00"/><rect x="44" width="52" height="71.3" fill="#0032A0"/><g fill="none" stroke-width="3.8"><path d="M37.3 14.75 A20.9 20.9 0 0 0 37.3 56.55" stroke="#0032A0"/><path d="M37.3 14.75 A20.9 20.9 0 0 1 37.3 56.55" stroke="#D52B1E"/></g></g>', '(samernas flagga)');
 const cross = (bg, fg, w) => svg(`<g transform="translate(2 19)"><rect width="96" height="60" fill="${bg}" stroke="#8A8276" stroke-width="1"/><rect x="29" width="13" height="60" fill="${fg}"/><rect y="24" width="96" height="12" fill="${fg}"/></g>`, w);
 const SVERIGE = cross('#1F6AB0', '#FFCD00', '(Sveriges flagga)'), FINLAND = cross('#FFFFFF', '#1B3F8B', '(Finlands flagga)');
 const disc = (c, w) => svg(`<circle cx="50" cy="50" r="38" fill="${c}" stroke="${INK}" stroke-width="2.4"/>`, w);
@@ -53,7 +53,7 @@ const cut = (shape, line, w) => svg(shape + `<path d="${line}" stroke="#C0392B" 
 const F = `fill="#CFE3F3" stroke="${INK}" stroke-width="2.6"`;
 const CIRC = `<circle cx="50" cy="50" r="40" ${F}/>`, SQ = `<rect x="12" y="12" width="76" height="76" ${F}/>`, RECT = `<rect x="6" y="26" width="88" height="48" ${F}/>`, OVAL = `<ellipse cx="50" cy="50" rx="44" ry="29" ${F}/>`;
 
-module.exports = batch('units-k', true, {
+module.exports = batch('units-k', 'f', {
   /* ------------------------------------------------ svenska: skriva, samtala, skapa, böcker */
   'K-081': { items: [
     S('”Vill du vara med?”', 'Blir man glad av de orden?', true),
@@ -140,16 +140,16 @@ module.exports = batch('units-k', true, {
     Y('En skylt skriver man så att ingen kan se den.', false, SIGN),
   ] },
   'K-919': { items: [
-    S('”Jag gillar boken för att den är rolig.”', 'Säger barnet varför?', true),
-    S('”Det här är min favoritbok.”', 'Säger barnet varför?', false),
-    S('”Jag valde den för att bilderna är fina.”', 'Säger barnet varför?', true),
-    S('”Boken har en röd framsida.”', 'Säger barnet varför det gillar boken?', false),
-    S('”Jag gillar den för att den är spännande.”', 'Säger barnet varför?', true),
-    S('”Jag har läst boken tre gånger.”', 'Säger barnet varför det gillar boken?', false),
-    S('”Jag tycker om den, för jag får lära mig om dinosaurier.”', 'Säger barnet varför?', true),
-    S('”Boken ligger i min väska.”', 'Säger barnet varför det gillar boken?', false),
-    S('”Den är bäst, för katten hittar på så mycket bus.”', 'Säger barnet varför?', true),
-    S('”Min bok handlar om en hund.”', 'Säger barnet varför det gillar boken?', false),
+    S('”Jag gillar boken för att den är rolig.”', 'Barnet säger varför det gillar boken.', true),
+    S('”Det här är min favoritbok.”', 'Barnet säger varför det gillar boken.', false),
+    S('”Jag valde den för att bilderna är fina.”', 'Barnet säger varför det gillar boken.', true),
+    S('”Boken har en röd framsida.”', 'Barnet säger varför det gillar boken.', false),
+    S('”Jag gillar den för att den är spännande.”', 'Barnet säger varför det gillar boken.', true),
+    S('”Jag har läst boken tre gånger.”', 'Barnet säger varför det gillar boken.', false),
+    S('”Jag tycker om den, för jag får lära mig om dinosaurier.”', 'Barnet säger varför det gillar boken.', true),
+    S('”Boken ligger i min väska.”', 'Barnet säger varför det gillar boken.', false),
+    S('”Den är bäst, för katten hittar på så mycket bus.”', 'Barnet säger varför det gillar boken.', true),
+    S('”Min bok handlar om en hund.”', 'Barnet säger varför det gillar boken.', false),
     Y('Två barn får tycka olika om samma bok.', true),
     Y('Alla måste gilla samma bok.', false),
   ] },
@@ -196,18 +196,18 @@ module.exports = batch('units-k', true, {
     Y('Det är samma måne, fast den ser olika ut.', true),
     Y('Ljuset som vi ser på månen kommer från solen.', true),
     Y('I dagboken skriver vi vilken dag vi tittade.', true),
-    Y('Vi ritar en måne i dagboken också när vi inte har tittat.', false),
+    Y('Man ska rita en måne i dagboken också när man inte har tittat.', false),
     Y('En del kvällar syns bara en smal bit av månen.', true, THIN),
   ] },
   'K-099': { items: [
     P('Vilken sula halkar minst på isen?', [RIBBED, SMOOTH]),
     P('Vilken sula är alldeles slät?', [SMOOTH, RIBBED]),
     P('Det är is på vägen. Vilka skor passar bäst?', ['clothing/snow_boots=(vinterskor)', 'clothing/slippers=(tofflor)', 'clothing/flip-flops=(badsandaler)']),
-    P('När vill vi att det ska vara halt?', ['winter/skating=(åka skridskor)', 'activities/running=(springa)', 'toys/bicycle=(cykla)']),
-    P('När vill vi att det ska glida lätt?', ['winter/sled=(åka pulka)', 'tools/ladder=(klättra på en stege)', 'toys/bicycle=(cykla)']),
+    P('Isen är hal. Vad går bra att göra på den?', ['winter/skating=(åka skridskor)', 'activities/running=(springa)', 'toys/bicycle=(cykla)']),
+    P('På vilken sak vill vi att det glider lätt?', ['winter/sled=(pulka)', 'tools/ladder=(stege)', 'classroom/chair=(stol)']),
     Y('Klossen glider längre på en blank bricka än på en filt.', true),
     Y('Sandpapper känns halt.', false),
-    Y('Strävt bromsar.', true),
+    Y('Ett strävt golv bromsar.', true),
     Y('Vi puttar lika hårt varje gång. Då kan vi jämföra.', true),
     Y('Det är lättare att halka på is än på en matta.', true),
     Y('I sockor på ett blankt golv kan man aldrig halka.', false, 'accessories/sock'),
@@ -221,11 +221,11 @@ module.exports = batch('units-k', true, {
     P('Vad är bra att ha i ryggsäcken om du blir hungrig?', ['classroom/lunchbox=(matlåda)', 'toys/ball=(boll)', 'accessories/whistle=(visselpipa)']),
     P('Vi packar till skogen. Vad kan vi lämna hemma?', ['toys/robot=(robot)', 'classroom/lunchbox=(matlåda)', 'accessories/whistle=(visselpipa)']),
     Y('Går jag vilse i skogen stannar jag där jag är.', true),
-    Y('Går jag vilse springer jag åt alla håll och letar.', false),
-    Y('De vuxna blir arga om jag har gått vilse.', false),
+    Y('Om man går vilse ska man springa åt alla håll och leta.', false),
+    Y('De vuxna blir arga på den som har gått vilse.', false),
     Y('Man kan hålla om ett träd medan man väntar.', true, 'camping/pine_tree'),
     Y('När någon ropar mitt namn i skogen svarar jag.', true),
-    Y('Jag går ner till vattnet och väntar där.', false, 'camping/lake'),
+    Y('Om man går vilse ska man vänta nere vid vattnet.', false, 'camping/lake'),
   ] },
 
   /* ------------------------------------------------ SO */
@@ -237,7 +237,7 @@ module.exports = batch('units-k', true, {
     S('”Flickor kan inte spela fotboll.”', 'Är det rättvist att säga så?', false),
     S('”Du får välja vilken färg du vill.”', 'Är det rättvist att säga så?', true),
     S('”Bara pojkar får vara riddare.”', 'Är det rättvist att säga så?', false),
-    S('”Alla kan bli brandman när de blir stora.”', 'Är det rättvist att säga så?', true),
+    S('”Både flickor och pojkar får bli brandmän.”', 'Är det rättvist att säga så?', true),
     S('”Du får inte ha klänning, för du är en pojke.”', 'Är det rättvist att säga så?', false),
     S('”Den som är rädd får säga det, vem man än är.”', 'Är det rättvist att säga så?', true),
     S('”Bilarna är bara till för pojkarna.”', 'Är det rättvist att säga så?', false),
@@ -279,9 +279,9 @@ module.exports = batch('units-k', true, {
     P('Vilket trafikljus lyser rött?', [RED, YELLOW, GREEN]),
     P('Vilket trafikljus lyser gult?', [YELLOW, GREEN, RED]),
     Y('Röd gubbe betyder: stå still.', true, STILL),
-    Y('När gubben är grön behöver jag inte se mig för.', false, WALK),
+    Y('När gubben är grön behöver man inte se sig för.', false, WALK),
     Y('Jag tittar åt båda hållen innan jag går.', true),
-    Y('Jag hinner över om jag springer när gubben är röd.', false, STILL),
+    Y('Det är okej att springa över när gubben är röd.', false, STILL),
     Y('Den röda lampan sitter överst.', true, RED),
     Y('Det är bra att gå över gatan där det finns ett trafikljus.', true),
   ] },
@@ -297,6 +297,6 @@ module.exports = batch('units-k', true, {
     Y('Vi tvättar händerna innan vi äter.', true),
     Y('Samma mat kan ätas på olika sätt i olika familjer.', true),
     Y('En majskolv kan man hålla i händerna.', true),
-    Y('Vi skrattar åt hur någon annan äter.', false),
+    Y('Det är okej att skratta åt hur någon annan äter.', false),
   ] },
 });

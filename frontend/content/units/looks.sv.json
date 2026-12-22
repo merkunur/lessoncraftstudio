@@ -6,7 +6,7 @@
    "unit": {
     "slug": "talen-0-10-antal-talrad-och-uppdelning-ak-1",
     "title": "Talen 0–10: antal, talrad och uppdelning",
-    "src": "/teaching-looks/sv/g1-unit.5de03b2a.webp",
+    "src": "/teaching-looks/sv/g1-unit.52014e29.webp",
     "width": 640,
     "height": 906
    },
@@ -34,7 +34,7 @@
    "standards": {
     "slug": "centralt-innehall-matematik-ak-1-3",
     "title": "Centralt innehåll i matematik åk 1–3: översikt med lektioner",
-    "src": "/teaching-looks/sv/standards-centralt-innehall-matematik-ak-1-3.fa8c2743.webp",
+    "src": "/teaching-looks/sv/standards-centralt-innehall-matematik-ak-1-3.2c31b089.webp",
     "width": 640,
     "height": 828
    }
@@ -43,7 +43,7 @@
    "unit": {
     "slug": "talen-0-100-tiotal-och-ental-ak-2",
     "title": "Talen 0–100: tiotal och ental",
-    "src": "/teaching-looks/sv/g2-unit.19f6ee6b.webp",
+    "src": "/teaching-looks/sv/g2-unit.b1481d12.webp",
     "width": 640,
     "height": 906
    },
@@ -71,7 +71,7 @@
    "standards": {
     "slug": "centralt-innehall-matematik-ak-1-3",
     "title": "Centralt innehåll i matematik åk 1–3: översikt med lektioner",
-    "src": "/teaching-looks/sv/standards-centralt-innehall-matematik-ak-1-3.fa8c2743.webp",
+    "src": "/teaching-looks/sv/standards-centralt-innehall-matematik-ak-1-3.2c31b089.webp",
     "width": 640,
     "height": 828
    }
@@ -80,7 +80,7 @@
    "unit": {
     "slug": "talen-0-1000-hundratal-tiotal-och-ental-ak-3",
     "title": "Talen 0–1000: hundratal, tiotal och ental",
-    "src": "/teaching-looks/sv/g3-unit.8d9cfa2e.webp",
+    "src": "/teaching-looks/sv/g3-unit.5bddd212.webp",
     "width": 640,
     "height": 906
    },
@@ -108,44 +108,60 @@
    "standards": {
     "slug": "centralt-innehall-matematik-ak-1-3",
     "title": "Centralt innehåll i matematik åk 1–3: översikt med lektioner",
-    "src": "/teaching-looks/sv/standards-centralt-innehall-matematik-ak-1-3.fa8c2743.webp",
+    "src": "/teaching-looks/sv/standards-centralt-innehall-matematik-ak-1-3.2c31b089.webp",
     "width": 640,
     "height": 828
+   }
+  },
+  "P": {
+   "unit": {
+    "slug": "valkommen-forskola",
+    "title": "Välkommen till förskolan",
+    "src": "/teaching-looks/sv/gp-unit.3ff2dae6.webp",
+    "width": 640,
+    "height": 906
+   },
+   "plan": {
+    "slug": "temaplanering-forskola",
+    "title": "Förskolans temaår",
+    "src": "/teaching-looks/sv/gp-plan.17926d6c.webp",
+    "width": 640,
+    "height": 906
    }
   },
   "K": {
    "unit": {
     "slug": "lage-storlek-och-monster-forskoleklass",
     "title": "Läge, storlek och mönster",
-    "src": "/teaching-looks/sv/gk-unit.18c68875.webp",
+    "src": "/teaching-looks/sv/gk-unit.8cb94f94.webp",
     "width": 640,
     "height": 906
    },
    "pack": {
     "slug": "vikarielektion-matematik-forskoleklass-borjan-av-lasaret",
     "title": "Vikarielektion i matematik, förskoleklass: början av läsåret",
-    "src": "/teaching-looks/sv/gk-pack.6a6a3993.webp",
+    "src": "/teaching-looks/sv/gk-pack.090746b3.webp",
     "width": 640,
     "height": 906
    },
    "plan": {
     "slug": "planering-matematik-forskoleklass",
-    "title": "Matematik förskoleklass: planering för 29 veckor",
-    "src": "/teaching-looks/sv/gk-plan.c278b6f4.webp",
+    "title": "Matematik förskoleklass: planering för 28 veckor",
+    "src": "/teaching-looks/sv/gk-plan.ee0b6dc8.webp",
     "width": 640,
     "height": 906
    },
    "check": {
     "slug": "lage-storlek-och-monster-forskoleklass",
     "title": "Läge, storlek och mönster",
-    "src": "/teaching-looks/sv/gk-check.0a4e76df.webp",
+    "src": "/teaching-looks/sv/gk-check.02748c1e.webp",
     "width": 640,
     "height": 906
    },
    "standards": {
     "slug": "centralt-innehall-matematik-ak-1-3",
     "title": "Centralt innehåll i matematik åk 1–3: översikt med lektioner",
-    "src": "/teaching-looks/sv/standards-centralt-innehall-matematik-ak-1-3.fa8c2743.webp",
+    "src": "/teaching-looks/sv/standards-centralt-innehall-matematik-ak-1-3.2c31b089.webp",
     "width": 640,
     "height": 828
    }

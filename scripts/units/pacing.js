@@ -21,8 +21,8 @@
  *     hands-on routine, and marks the lesson investigateDays: 3. Its third session is the rest of the investigation;
  *   - a unit ends with three days: review, the unit check, and a day to act on the check.
  * A unit's weeks are its days divided by the sessions a class has in a week, said as a whole number ("about N
- * weeks"): five, except mathematics in the Swedish förskoleklass, which has no timetable by subject and does
- * mathematics two or three times a week (three is counted).
+ * weeks"): five, except where GRADE_SESSIONS or SUBJECT_SESSIONS below names another number (the Swedish förskoleklass
+ * did mathematics three times a week until its whole year was placed on 2026-12-22).
  * A German and a Swedish teacher read the rule on 2026-11-12 (scripts/units/year/reviews/pacing.review-1.json):
  * it fits Klasse 1 to 3 and årskurs 1 to 3 unchanged; the förskoleklass week is the one change.
  */
@@ -34,8 +34,13 @@ const UNIT_END_DAYS = 3;
 // session a lesson, two a week (the 40-50 hours a year the national health-education guidance asks for in K-3) brings
 // them to 15-32 weeks. An investigation or writing lesson keeps its three sessions.
 const ONE_SESSION_LESSON = new Set(['en:health']);
+// Swedish NO and SO in förskoleklass (2026-12-22, the whole year placed: 48 NO and 41 SO lessons): a lesson is ONE session,
+// except where its own routine is written for two ("Pass 1: … Pass 2: …"). There is no timetable by subject in this year.
+// The same from åk 1 to 3 since the whole year is placed (2026-12-22): "Pass 3:" makes three sessions.
+const BY_ROUTINE = new Set(['sv:science', 'sv:social']);
 function lessonDays(grade, lesson, ctx) {
   if (ctx && ONE_SESSION_LESSON.has(ctx.loc + ':' + ctx.subject) && lesson.writeDays !== 3 && lesson.investigateDays !== 3) return 1;
+  if (ctx && BY_ROUTINE.has(ctx.loc + ':' + ctx.subject)) return /\bPass 3:/.test(lesson.routine || '') ? 3 : /\bPass 2:/.test(lesson.routine || '') ? 2 : 1;
   if (String(grade) === 'K' || String(grade) === 'P') return 2;
   const levels = (lesson.paper || []).some((p) => p.easy || p.hard);
   if (lesson.writeDays === 3 || lesson.investigateDays === 3) return 3;
@@ -76,17 +81,41 @@ const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1, sachunterricht: 3 }
 // a reading and a writing part (often 120 minutes or more), so most days carry two literacy lessons: K 7, G1 8, G2 7,
 // G3 7.75 a week. At 6/7/6/6 the four plans ran 38, 34, 38 and 39 weeks; now 30, 30, 29 and 29 (within the sub-day weeks).
 // Swedish NO and SO (2026-12-21): the year designs' `pacing.daysPerWeek` (design.sv.no.json, design.sv.so.json, from the
-// timplan): one session a week in förskoleklass (a second one every tenth week), two in åk 1 to 3, each subject.
-const GRADE_SESSIONS = { 'sv:science:K': 1.1, 'sv:science:1': 2, 'sv:science:2': 2, 'sv:science:3': 2, 'sv:social:K': 1.1, 'sv:social:1': 2, 'sv:social:2': 2, 'sv:social:3': 2, 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.7, 'en:social:1': 2.95, 'en:social:2': 3.65, 'en:social:3': 4.45, 'en:literacy:K': 7.7, 'en:literacy:1': 8.5, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.4, 'en:science:1': 3.9, 'en:science:2': 3.5, 'en:science:3': 4 };
+// timplan): two in åk 1 to 3, each subject. The whole förskoleklass year (2026-12-22): svenska 7 short sessions a week
+// (one a day and a second one on two days: a language game and the page), matematik 5, NO two or three (2.5) and SO two,
+// three every other or third week (2.4). Before, with a third of the lessons, they were 5, 3, 1.1 and 1.1.
+// The whole NO and SO years of åk 1 to 3 (2026-12-22, 182 more lessons): NO with teknik and idrott och hälsa's theory 3.4,
+// 3.4 and 3.7 sessions a week, SO 3.1, 3.2 and 3.2, so each plan runs 30 to 33 weeks.
+// French CP français (2026-12-22, the whole year placed: 112 lessons in 14 units): the timetable gives ten hours of français
+// a week, two séances a day on most days (the sound or the text of the day, then language, writing or speaking): 7.7 a
+// week, so the year runs the 36 school weeks of the year design (YEAR-ADAPT.fr.literacy.md).
+const GRADE_SESSIONS = { 'fr:literacy:1': 7.7, 'sv:literacy:K': 7, 'sv:math:K': 5, 'sv:science:K': 2.5,'sv:science:1': 3.4, 'sv:science:2': 3.4, 'sv:science:3': 3.7, 'sv:social:K': 2.4,'sv:social:1': 3.1, 'sv:social:2': 3.2, 'sv:social:3': 3.2, 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.7, 'en:social:1': 2.95, 'en:social:2': 3.65, 'en:social:3': 4.45, 'en:literacy:K': 7.7, 'en:literacy:1': 8.5, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.4, 'en:science:1': 3.9, 'en:science:2': 3.5, 'en:science:3': 4 };
 const sessionsAWeek = (grade, ctx) => {
   if (ctx && GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade]) return GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade];
   if (ctx && SUBJECT_SESSIONS[ctx.subject]) return SUBJECT_SESSIONS[ctx.subject];
   return ctx && ctx.loc === 'sv' && ctx.subject === 'math' && String(grade) === 'K' ? 3 : 5;
 };
-const unitWeeks = (grade, lessons, ctx) => Math.max(1, Math.round(unitDays(grade, lessons, ctx) / sessionsAWeek(grade, ctx)));
+// A CALENDAR (2026-12-22, French CP français, asked by its native reviewer): the units of a period run side by side (the
+// sounds every day, and beside them handwriting, grammar, comprehension or writing), so the weeks of a unit are not its
+// sessions divided by a full timetable. Each unit names its first and its last school week: about five weeks for 15
+// letter-sounds, 15 of them before the autumn holidays (week 7). School weeks are counted, never dates: the holidays of
+// the three zones differ. 275 sessions in 36 weeks, at most eleven a week. A plan with a calendar shows overlapping weeks.
+const CALENDAR = {
+  'fr1-lit-bienvenue-au-cp': [1, 2], 'fr1-lit-premiers-sons': [3, 7], 'fr1-lit-sons-n-p-t-d-b-on-an': [8, 12], 'fr1-lit-cursive-et-copie': [10, 13],
+  'fr1-lit-sons-c-g-e-oi-eu-z': [13, 17], 'fr1-lit-sons-in-au-en-ai-c-g-doux': [18, 22], 'fr1-lit-nom-determinant-accords': [18, 22], 'fr1-lit-sons-er-gn-ill-ail-ien': [23, 27],
+  'fr1-lit-comprendre-des-histoires': [23, 27], 'fr1-lit-vocabulaire': [28, 31], 'fr1-lit-lire-des-phrases': [28, 32], 'fr1-lit-verbe-et-phrase': [32, 34],
+  'fr1-lit-ecrire-ses-textes': [33, 36], 'fr1-lit-livres-poesie-parole': [35, 36],
+  // French grande section, français (2026-12-22, 88 lessons in 13 units, 215 sessions): sounds, rhymes and handwriting run for months
+  // beside the stories and the talk, so the units overlap; between five and seven sessions in every week of the 36.
+  'frk-lit-rentree-ecouter-parler': [1, 3], 'frk-lit-geste-graphisme': [1, 8], 'frk-lit-syllabes': [4, 8], 'frk-lit-mots-categories': [4, 11],
+  'frk-lit-ecouter-des-histoires': [9, 16], 'frk-lit-comptines-rimes': [9, 17], 'frk-lit-alphabet-trois-ecritures': [12, 19], 'frk-lit-ecrire-en-cursive': [17, 27],
+  'frk-lit-entendre-les-sons': [20, 34], 'frk-lit-dire-raconter': [18, 23], 'frk-lit-contes-et-personnages': [24, 29], 'frk-lit-a-quoi-servent-les-ecrits': [28, 34],
+  'frk-lit-premiers-ecrits': [30, 36],
+};
+const unitWeeks = (grade, lessons, ctx) => ctx && ctx.id && CALENDAR[ctx.id] ? CALENDAR[ctx.id][1] - CALENDAR[ctx.id][0] + 1 : Math.max(1, Math.round(unitDays(grade, lessons, ctx) / sessionsAWeek(grade, ctx)));
 // A PRESCHOOL THEME unit (Stage D-4, 2026-11-25; plan decision 5) is a theme WEEK, or two: its four lessons (literacy,
 // math, science and our world, fine motor and art) are daily blocks that run every day of the week, and the unit has
 // no end days (a preschool theme has no unit check; the teacher keeps the observation checklist during the week).
 const THEME_SUBJECT = 'theme';
 const themeDays = (weeks) => 5 * weeks;
-module.exports = { UNIT_END_DAYS, lessonDays, unitDays, unitWeeks, sessionsAWeek, THEME_SUBJECT, themeDays };
+module.exports = { CALENDAR, UNIT_END_DAYS, lessonDays, unitDays, unitWeeks, sessionsAWeek, THEME_SUBJECT, themeDays };

@@ -28,6 +28,11 @@ const PAPER = loc === 'en' || loc === 'es' ? 'Letter' : 'A4';
 const HOST = 'www.lessoncraftstudio.com';
 const ROWS = 26;                                 // lines of the class record
 const ui = JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'assessments', 'ui.' + loc + '.json'), 'utf8'));
+// (sv-units-k review, 2026-12-22) the year before school is no test in writing: a language may give any string a second wording for
+// Kindergarten under <key>_K (play and observation: no points, no class list, no handing out). A language without such keys prints as before.
+const uiK = Object.assign({}, ui); for (const k of Object.keys(ui)) if (/_K$/.test(k) && ui[k.slice(0, -2)] != null) uiK[k.slice(0, -2)] = ui[k];
+const uiOf = (c) => (String(c.grade) === 'K' && !(c.year && c.year.time === 'placement') ? uiK : ui);
+const MARKS = require('./lib/listen-marks.js');
 const YEAR = process.argv.includes('--year');
 // (Stage C-3) --placement: the teacher pages of the placement checks (lib/placement-pages.js): the stop rule, the steps,
 // where to start per step, the writing guide of the sentence-writing check, a class record
@@ -36,13 +41,27 @@ const checks = JSON.parse(fs.readFileSync(path.join(REPO, 'out', 'assessments', 
 const { yearHtml } = require('./lib/year-pages');
 const { placementHtml } = require('./lib/placement-pages');
 const units = new Map(JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'units', 'units.' + loc + '.json'), 'utf8')).units.map((u) => [u.id, u]));
-const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// (2026-12-22) a type made per letter or per word group carries a placeholder in its title ("Veckans bokstav: {U} {L}"):
+// the page names the worksheet as the lesson does.
+for (const c of checks) for (const s of c.sections) if (/\{[A-Za-z_]+\}/.test(s.typeTitle || '')) {
+  const u = units.get(s.unit || c.unit), l = u && u.lessons.find((x) => x.n === (s.unitLesson || s.lesson)), p = l && (l.paper || []).find((x) => x.type === s.type);
+  s.typeTitle = p ? p.title : s.typeTitle.replace(/\s*:?\s*\{[A-Za-z_]+\}.*$/, '');
+}
+const { frSpaces } = require('../daily/fr-spaces.js');
+const esc = (s) => String(frSpaces(loc, s)).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : '{' + k + '}'));
 
 /** (2026-11-19) the texts the teacher reads aloud before a part: a card of a reading part may carry
  *  data-lcs-teacher-reads (the story or fact text a Kindergarten or Grade 1 child listens to). The words never stand on
  *  the child's form; they stand on the key (build-checks.js) and here, per part and per form. No such part: nothing. */
 function readAloud(c) {
+  // (sv-units-k review, 2026-12-22) cards with a picture mark: what the adult says before each card, the mark beside it
+  if (ui.markSay && c.sections.some((s) => (s.marksA || []).some(Boolean))) {
+    const said = (s, m, t) => (m || []).map((id, i) => (id ? '<p class="read say">' + MARKS.svg(id, 22) + '<span>' + esc(fill(ui.markSay, { mark: ui['mark_' + id], text: t[i] })) + '</span></p>' : '')).join('');
+    const rows = c.sections.filter((s) => (s.marksA || []).some(Boolean)).map((s) => '<tr><td class="p">' + s.part + '</td><td>' + said(s, s.marksA, s.saysA) + '</td><td>' + said(s, s.marksB, s.saysB) + '</td></tr>').join('');
+    return '<style>.say{display:flex;gap:2mm;align-items:flex-start}.say svg{flex:0 0 auto}</style><section class="reads-page"><h2>' + esc(ui.markTitle) + '</h2><p class="lead">' + esc(ui.markLead) + '</p><table class="score reads"><thead><tr><th>'
+      + esc(ui.tpColPart) + '</th><th>' + esc(ui.tpReadA) + '</th><th>' + esc(ui.tpReadB) + '</th></tr></thead><tbody>' + rows + '</tbody></table></section>';
+  }
   const parts = c.sections.filter((s) => (s.readsA || []).length || (s.readsB || []).length);
   if (!parts.length) return '';
   // a story the cards share is printed once, then each card's own question (lib/reads.js, 2026-11-19: the K story part
@@ -89,10 +108,12 @@ function rubricSection(W, R) {
 }
 
 function html(c) {
+  const ui = uiOf(c);
   const u = units.get(c.unit);
   const lessonOf = (n) => u.lessons.find((l) => l.n === n);
   const W = c.writing || null, R = W ? RUBRICS[c.unit] : null;
   if (W && !R) throw new Error(c.unit + ': the check has a writing part and rubrics/' + loc + '.json has no entry for it');
+  if (W && W.observe && ui === uiK && ui.tpObsLead_K) W.ui = Object.assign({ tpHow3Observe: ui.tpHow3Observe, tpObsLead: ui.tpObsLead, tpObsPart: ui.tpObsPart, obsScoreTitle: ui.obsScoreTitle }, R.ui);   // (förskoleklass texts, `_K`)
   if (W && W.observe && R.ui && !W.ui) W.ui = R.ui;   // (F-5 review) the part's own heads, from its rubric
   const total = c.sections.reduce((k, s) => k + s.cards, 0) + (W ? W.max : 0);
   const score = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td><b>' + esc(fill(ui.lessonRef, { n: s.lesson })) + '</b> ' + esc(s.lessonTitle) + '</td><td>' + esc(s.typeTitle) + '</td><td class="n">' + s.cards + '</td></tr>').join('')
@@ -192,7 +213,7 @@ tr.sum { break-before: avoid; page-break-before: avoid; }
   const only = arg('unit', '') ? arg('unit', '').split(',') : null;
   for (const c of checks.filter((x) => !only || only.includes(x.unit))) {
     const page = await browser.newPage();
-    await page.setContent(PLACEMENT ? placementHtml(c, { ui, loc, esc, fill, HOST, CSS, ROWS, readAloud, writingRows, rubricSection, RUBRICS }) : YEAR ? yearHtml(c, { ui, loc, esc, fill, HOST, CSS, ROWS, readAloud }) : html(c), { waitUntil: 'networkidle0', timeout: 120000 });
+    await page.setContent(PLACEMENT ? placementHtml(c, { ui: uiOf(c), loc, esc, fill, HOST, CSS, ROWS, readAloud, writingRows, rubricSection, RUBRICS }) : YEAR ? yearHtml(c, { ui: uiOf(c), loc, esc, fill, HOST, CSS, ROWS, readAloud }) : html(c), { waitUntil: 'networkidle0', timeout: 120000 });
     await page.evaluate(() => document.fonts.ready);
     const dir = path.join(REPO, 'out', 'teacher-files', loc, 'checks', c.unit);
     fs.mkdirSync(dir, { recursive: true });
@@ -205,7 +226,8 @@ tr.sum { break-before: avoid; page-break-before: avoid; }
     // (a check of the year: how to use and its parts, its texts to read aloud if any, what next, the class record — three
     //  to five pages; a check of ten parts may take a second page for its parts)
     // (a placement check: three to five pages; with its writing guide four to six, as a unit check with a writing part)
-    const ok = PLACEMENT ? (c.writing ? pages >= 4 && pages <= 6 : pages >= 3 && pages <= 5) : YEAR ? pages >= 3 && pages <= 5 : c.writing ? pages >= 4 && pages <= 6 : reads ? pages >= 4 && pages <= 5 : pages === 3;
+    const marked = ui.markSay && c.sections.some((x) => (x.marksA || []).some(Boolean));
+    const ok = marked ? pages >= 3 && pages <= 7 : PLACEMENT ? (c.writing ? pages >= 4 && pages <= 6 : pages >= 3 && pages <= 5) : YEAR ? pages >= 3 && pages <= 5 : c.writing ? pages >= 4 && pages <= 6 : reads ? pages >= 4 && pages <= 5 : pages === 3;
     console.log((ok ? 'ok    ' : 'FAIL  ') + c.unit + ': ' + pages + ' page(s) → ' + path.relative(REPO, file));
     if (!ok) process.exitCode = 1;
     const shot = arg('shot', '');

@@ -142,6 +142,56 @@ const OPEN = new Set(['G3-055|3', 'G3-060|3', 'G3-063|3', 'G3-064|1', 'G3-064|2'
 const FORBID = /(^|[^a-zàâéèêëîïôùûçœ])(chattes?|pipes?|tranquilles?|ananas)(?![a-zàâéèêëîïôùûçœ])/i;
 const TYPO = [[/[^\u00a0\u202f\s?!«(…][?!]/, 'no space before ? or !'], [/[^\s?!«(…][ ][?!;:]/, 'a space that can break before ? ! ; :'], [/['"]/, 'a straight quote'], [/« \S|\S »/, 'a space that can break inside « »'], [/\.\.\./, 'three full stops']];
 
+/* ------------------------------------------------ what came back in batch after batch (review of 2026-12-22): one check each, over every copy */
+/** an answer of one exercise that stands elsewhere on the sheet is a tell, unless the exercise is a choice among printed words, a
+ *  copy, a word learned by heart from the list above, or a question on a text: family -> the reason */
+const SEEN = {
+  'G3-052|2|négation': 'the words to choose from', 'G3-053|1|question': 'read in the text', 'G3-053|2|question': 'read in the text', 'G3-053|3|question': 'read in the text', 'G3-054|1|forme': 'the matching above is the model', 'G3-054|2|verbe': 'the table above is the model',
+  'G3-054|3|infinitif': 'one of the two verbs of the page', 'G3-058|1|premier mot': 'read in the model', 'G3-058|2|lettre': 'the parts of the letter are printed', 'G3-061|2|pronom': 'il, elle, ils, elles', 'G3-062|1|témoin': 'the test word of the rule', 'G3-062|3|homophone': 'two words to choose from',
+  'G3-666|2|classe': 'three labels', 'G3-459|1|copie': 'a copy', 'G3-436|1|fin': 'learned from the list above', 'G3-436|2|invariable': 'learned from the list above', 'G3-398|2|féminin': 'the endings of the rule', 'G3-771|2|homonyme': 'the words to choose from', 'G2-921|1|irrégulier': 'a word of the page is asked', 'G2-921|2|irrégulier': 'learned from the table above',
+  'G3-665|3|article': 'read in the article', 'G3-267|1|question': 'read in the text', 'G3-267|2|question': 'read in the text', 'G3-267|3|question': 'read in the text', 'G3-670|2|corrige': 'read in the text', 'G3-672|2|idée': 'read in the text', 'G3-975|1|document': 'three labels', 'G3-684|3|genre': 'three labels',
+  'G3-685|2|rime': 'read in the poem', 'G3-685|3|image': 'read in the poem', 'G3-269|2|sujet': 'read on the panel', 'G3-977|2|lien': 'the words to choose from', 'G3-756|1|refrain': 'read in the poem',
+};
+/* labels to choose from, words learned by heart, the words the page is about (always offered as a choice) */
+const TITLED = new Set(['G3-052|1|quel', 'G3-052|2|négation', 'G3-053|1|question', 'G3-056|1|invariable', 'G3-056|3|adjectif ou adverbe', 'G3-059|2|accent', 'G2-892|1|question', 'G2-892|2|question', 'G3-451|1|type', 'G3-436|1|phrase', 'G3-436|2|invariable', 'G3-771|1|homonyme', 'G3-771|2|homonyme', 'G3-771|2|devinette', 'G3-771|3|corrige', 'G2-921|1|irrégulier', 'G2-921|2|irrégulier', 'G3-576|1|sens', 'G3-268|1|rôle', 'G3-673|1|but', 'G3-673|2|but', 'G3-673|3|but', 'G3-975|1|document', 'G3-975|2|document', 'G3-684|3|genre', 'G3-979|1|genre', 'G3-979|2|genre', 'G3-745|1|sens', 'G3-698|1|partie', 'G3-977|1|lien', 'G3-977|2|lien']), TITLES = J(path.join(WG, 'i18n', 'strings.fr.json'));
+const SEENHIT = new Set(), visible = (h) => norm(cheerio.load(`<div>${String(h).replace(/<style[\s\S]*?<\/style>/g, '').replace(/<\/(div|span|p)>/g, ' $&')}</div>`, null, false).root().text()).toLowerCase();
+function elsewhere(where, id, lv, $, root) {
+  const secs = root.children().toArray().filter((s) => s.tagName !== 'style'), txt = secs.map((s) => visible($.html(s))), title = norm(TITLES[id].title).toLowerCase();
+  root.find('[data-c3-item]').each((i, e) => { const w = norm($(e).attr('data-c3-key')).toLowerCase().replace(/ ?[.!?]$/, ''), f = `${id}|${lv}|${norm($(e).attr('data-fr-calc')).split(':')[0]}`; if ((w.match(/\p{L}/gu) || []).length > 3 && new RegExp(`(?<!\\p{L})${esc(w)}(?!\\p{L})`, 'u').test(title)) ok(TITLED.has(f), `${where}: the answer « ${w} » stands in the title (${f})`); });
+  secs.forEach((s, k) => $(s).find('[data-c3-item]').each((i, e) => {
+    const calc = norm($(e).attr('data-fr-calc') || ''), key = norm($(e).attr('data-c3-key')), glued = /(\p{L}|’)(___|\[)|(___|\])\p{L}/u.test(calc); if ($(e).find('[data-c3-opt]').length && !glued) return;
+    const c = [key]; for (const m of calc.matchAll(/([\p{L}’-]*)(?:\[([^\]]*)\]|___)([\p{L}’-]*)/gu)) if (m[2] === undefined || m[2] === key) c.push(m[1] + key + m[3], (m[1] + key + m[3]).replace(/-/g, ''));
+    for (const w0 of c) { const w = w0.toLowerCase().replace(/^par exemple /, '').replace(/ ?[.!?]$/, '').trim(); if ((w.match(/\p{L}/gu) || []).length < 4) continue; const re = new RegExp(`(?<!\\p{L})${esc(w)}(?!\\p{L})`, 'u');
+      txt.forEach((x, j) => { if (j === k || !re.test(x)) return; const f = `${id}|${lv}|${calc.split(':')[0]}`; SEENHIT.add(f); ok(SEEN[f], `${where}: the answer « ${w} » (${calc.split(':')[0]}) stands elsewhere on the sheet`); }); }
+  }));
+}
+/** the verses of the poem or the fable in the edition of SOURCES.md */
+const VERSES = { 'Le Corbeau et le Renard': 18, 'Le Lion et le Rat': 18, 'La Cigale et la Fourmi': 22, 'La Grenouille qui se veut faire': 14, 'Le Lièvre et la Tortue': 35, 'Les Hiboux': 14, 'Chanson d’automne': 18, 'Le Hareng saur': 21, 'Premier sourire du printemps': 32, 'L’Oreiller d’une petite fille': 20 };
+/** words that the teacher page takes from the sheet of this copy: they stand on it */
+const FROMSHEET = [['G2-724', 1, /mots qui aident : ([^.]*)\./], ['G2-892', 3, /s’il est nécessaire : (« .*? »(?: ; « .*? »)*)/], ['G3-659', 3, /troisième place est possible : « (.*?)\. »/]];
+function review(where, id, lv, unit, $, root, x) {
+  const face = norm(root.text()), flat = visible($.html(root));
+  /* the teacher page: no comma or semicolon after a full stop, and the errors, words and places of this copy */
+  const pt = /(?<!(?:^|[^\p{L}])(?:n|m|f|v|adj|adv|etc))\.\s?[,;]|[!?]\s?,/u.exec(x); ok(!pt, `${where}: teacher page, a comma after the full stop: ${pt && x.slice(Math.max(0, pt.index - 25), pt.index + 12)}`);
+  if (id === 'G3-668') { const found = [...x.matchAll(/ligne (\d+), (.+?) → (.+?) \((\d)\)/g)], n = /Il y a (\d+) erreurs/.exec(x), rows = lv === 3 ? 4 : 8; if (lv > 1) ok(n && Number(n[1]) === found.length && found.every((m) => Number(m[1]) <= rows && face.includes(m[2].replace(/ $/, ''))), `${where}: teacher page, errors that are not on this sheet`); }
+  for (const [i, l, re] of FROMSHEET) if (i === id && l === lv) { const m = re.exec(x); ok(!!m && words(m[1]).every((w) => w.length < 4 || flat.includes(w.toLowerCase())), `${where}: teacher page, words of another copy: ${m && m[1].slice(0, 70)}`); }
+  /* a second right answer */
+  root.find('[data-c3-item]').each((i, e) => { const key = norm($(e).attr('data-c3-key')), calc = norm($(e).attr('data-fr-calc')), o = $(e).find('[data-c3-opt]').map((j, q) => norm($(q).attr('data-c3-opt'))).get(), new90 = (s) => s.toLowerCase().replace(/î/g, 'i').replace(/û/g, 'u').replace('oignon', 'ognon').replace('événement', 'évènement');
+    if (/^[01]+$/.test(key)) return; ok(!o.some((q) => q !== key && q.toLowerCase() !== key.toLowerCase() && q.toLowerCase() === new90(key)), `${where}: a second right answer, the spelling of 1990 of « ${key} »`);
+    if (id === 'G2-872' && lv < 3 && /^muette/.test(calc)) ok(!/(^| |:)(voi|foi|poin|por|cour)\[[^\]]\]$/.test(calc), `${where}: a second right answer, ${calc} (a homophone)`);
+    const j = /(?:^|[^\p{L}])(je|me|te|se|ne|que)\s(?:___|\[)/iu.exec(calc.slice(calc.indexOf(':') + 1)); if (j && !/héros|haut|honte/.test(key)) ok(!VOWEL.test(key), `${where}: « ${j[1]} » before « ${key} » in a gap (j’, m’, qu’…)`);
+    if (id === 'G3-061' && /^pronom/.test(calc)) { const r = norm(calc.slice(calc.indexOf(':') + 1)), n = words(r.replace(/^(l|d)’/i, ''))[/^l’/i.test(r) ? 0 : 1] || '', many = /^(les|des|mes|tes|ses|ces|nos|deux|trois) /i.test(r), g = HEADS[n.toLowerCase()] || GEN.get(n.toLowerCase().replace(/[sx]$/, '')) || GEN.get(n.toLowerCase()); ok(!/ et /.test(r) || true, ''); if (!/ et /.test(r)) ok(g && key.toLowerCase() === (g === 'f' ? 'elle' : 'il') + (many ? 's' : ''), `${where}: a second right answer or a wrong one: « ${r} » = ${key} (${n}: ${g || 'gender unknown'})`); }
+  });
+  if (id === 'G3-451' && lv === 1) ok(/Le verbe est devant « tu » ou « vous » \?/.test(face), `${where}: a second right answer, « . » and « ? » both fit without the question on the verb`);
+  if (id === 'G3-663' && lv === 2) ok(/« \. » et « ! » sont acceptés/.test(x), `${where}: a second right answer, « . » or « ! » is not said on the teacher page`);
+  /* a cut poem says so */
+  if (/^G3-(058|685|978)$/.test(id)) { const t = Object.keys(VERSES).find((k) => face.includes(k)), n = root.find('[data-c3-verse]').length; if (t && n < VERSES[t]) ok(/\[…\]|\(extrait\)/.test(face), `${where}: « ${t} » is cut (${n} of ${VERSES[t]} verses) and does not say so`); }
+}
+const HEADS = { freins: 'm', amis: 'm', cage: 'f', cri: 'm', habitants: 'm', fille: 'f' };
+/** the promise of the title of G3-060: another tense, and the future is one of them */
+function promise(list) { const f = list.filter((s) => /texte au futur/.test(s.face)), i = list.filter((s) => /texte à l’imparfait/.test(s.face)); ok(f.length >= 2 && i.length >= 2, `G3-060 L3: ${f.length} copies in the future and ${i.length} in the imperfect, two of each wanted`);
+  for (const s of f) { const r = [...s.x.replace(/Conseil.*$/, '').matchAll(/→ ([^;.]+)/g)].map((m) => m[1].trim()).slice(1); ok(r.length >= 4 && r.every((w) => /r(ai|as|a|ons|ez|ont)( |$)/.test(w)), `G3-060 L3: a form that is not in the future: ${r.join(', ')}`); } }
+
 function checkPage(id, lv, unit, v, html, extra, T) {
   const where = `${id}${unit ? '~' + unit : ''} L${lv} v${v}`, $ = cheerio.load(html, null, false), root = $('[data-dk]').first();
   ok(root.length === 1, `${where}: no page root`); ok(!$('[data-s1-slot]').length, `${where}: an open picture slot`);
@@ -164,7 +214,8 @@ function checkPage(id, lv, unit, v, html, extra, T) {
   });
   const x = norm(cheerio.load((extra || []).map((p) => p.bodyHtml).join(' '), null, false).root().text()); ok(x.length > 80, `${where}: no teacher page`); if (items.length) ok(/Corrigé/.test(x), `${where}: teacher page without the key`);
   ok(!/undefined|NaN|\[object|\{[A-Z]+\}|\*\*/.test(x), `${where}: broken text on the teacher page`); ok(!FORBID.test(x), `${where}: forbidden word on the teacher page`);
-  return { keys, pos, heads: $('.fr-head, [data-fr-head]').map((i, e) => norm($(e).text())).get(), fams: [...new Set(keys.map((q) => q.split(':')[0].split('=')[0]))] };
+  elsewhere(where, id, lv, $, root); review(where, id, lv, unit, $, root, x);
+  return { keys, pos, x, face: norm(root.text()), heads: $('.fr-head, [data-fr-head]').map((i, e) => norm($(e).text())).get(), fams: [...new Set(keys.map((q) => q.split(':')[0].split('=')[0]))] };
 }
 const build = (id, lv, unit, v) => { const t = types[id] || loadType(id); return t.build({ theme: null, difficulty: lv, locale: 'fr', unit }, { rng: makeRng(instanceSeed({ typeId: id, theme: null, difficulty: lv, seedEpoch: 1, variant: v, unit })), variant: v, seedVariant: v }); };
 const unitsOf = (id) => (types[id].unitAxis && types[id].unitAxis.applicable ? types[id].unitAxis.units('fr') : [null]);
@@ -183,13 +234,14 @@ const sameOrder = (a, b) => Object.keys(a.pos).filter((f) => a.pos[f].length >= 
 
 (async () => {
   registry(); console.log(`registry: ${IDS.length} types, ${fails} faults`);
-  const T = { pos: {}, len: {}, sets: {} }; let built = 0;
+  const T = { pos: {}, len: {}, sets: {} }, SIXTY = []; let built = 0;
   for (const id of IDS) { if (!types[id]) continue; const us = unitsOf(id), S = Math.max(12, Math.ceil(SEEDS / us.length));
-    for (const u of us) { const face = {}; for (const lv of [1, 2, 3]) { const copies = new Set(), first = []; for (let v = 1; v <= S; v++) { let r; try { r = build(id, lv, u, v); } catch (e) { ok(false, `${id}~${u} L${lv} v${v}: ${e.message}`); continue; } built++; const c = checkPage(id, lv, u, v, r.bodyHtml, r.extraPages, T); if (v <= 5) copies.add(norm(cheerio.load(r.bodyHtml).root().text()) + c.keys.join('')); if (v <= 2) first.push(c); if (v === 1) face[lv] = norm(cheerio.load(r.bodyHtml).root().text()); }
+    for (const u of us) { const face = {}; for (const lv of [1, 2, 3]) { const copies = new Set(), first = []; for (let v = 1; v <= S; v++) { let r; try { r = build(id, lv, u, v); } catch (e) { ok(false, `${id}~${u} L${lv} v${v}: ${e.message}`); continue; } built++; const c = checkPage(id, lv, u, v, r.bodyHtml, r.extraPages, T); if (v <= 5) copies.add(norm(cheerio.load(r.bodyHtml).root().text()) + c.keys.join('')); if (v <= 2) first.push(c); if (v <= 5 && id === 'G3-060' && lv === 3) SIXTY.push(c); if (v === 1) face[lv] = norm(cheerio.load(r.bodyHtml).root().text()); }
       ok(copies.size === 5, `${id}${u ? '~' + u : ''} L${lv}: only ${copies.size} of five copies differ`); if (first.length === 2) { const q = sameOrder(first[0], first[1]); ok(!q.length, `${id}${u ? '~' + u : ''} L${lv}: copies 1 and 2 have the right options at the same places (${q})`); ok(OPEN.has(`${id}|${lv}`) || first[0].keys.join() !== first[1].keys.join(), `${id} L${lv}: copies 1 and 2 have the same key`); } }
       ok(new Set(Object.values(face)).size === 3, `${id}: two levels alike`); } }
   if (WRITE_LEX) { fs.writeFileSync(LEXF, JSON.stringify([...LEX].sort((a, b) => a.localeCompare(b, 'fr'))).replace(/((?:"[^"]*",){20})/g, '$1\n') + '\n'); console.log(`word list written: ${LEX.size} words`); }
-  tells(T); console.log(`pages: ${built} built, ${pass} checks, ${fails} faults`);
+  tells(T); if (SIXTY.length) promise(SIXTY); if (!ONLY.length) for (const k of Object.keys(SEEN)) ok(SEENHIT.has(k), `the list of allowed families is longer than needed: ${k}`);
+  console.log(`pages: ${built} built, ${pass} checks, ${fails} faults`);
 
   let poisons = 0, killed = 0, controls = 0, clean = 0;
   const judge = (name, fn, re) => { sink = []; fn(); const got = sink; sink = null; if (re === null) { controls++; if (!got.length) clean++; else { fails++; console.log(`FAIL control ${name}: ${got[0]}`); } } else { poisons++; if (got.some((m) => re.test(m))) killed++; else { fails++; console.log(`FAIL poison not killed: ${name}${got.length ? ' (' + got[0] + ')' : ''}`); } } };
@@ -223,6 +275,15 @@ const sameOrder = (a, b) => Object.keys(a.pos).filter((f) => a.pos[f].length >= 
     P('ont after one', 'G3-062', 2, 'son-on', one('homophone:', 'homophone:Le chat [ont] faim.', 'ont'), /one subject/); P('a wrong auxiliary', 'G3-656', 1, null, one('auxiliaire:', 'auxiliaire:Nous ___ allés au musée.', 'avons'), /the auxiliary/);
     P('a wrong order', 'G3-666', 2, null, one('alphabet', 'alphabet', 'zèbre, arbre'), /order of the dictionary/); P('a wrong gender', 'G3-653', 2, null, one('nom:', 'nom:laver', 'la lavage'), /gender of the suffix/); P('a wrong shelf', 'G3-269', 1, null, one('genre:', 'genre:523 SOL', 'roman'), /shelf mark/);
     P('an item twice', 'G3-052', 1, null, ($) => { const e = $('[data-fr-calc^="quel:"]').first(), c = e.parent(); c.after($.html(c)); }, /same item twice/);
+    /* the six faults that came back, each put back on a clean page */
+    const teach = (id, lv, u, f) => () => build(id, lv, u, 1).extraPages.map((p, i) => (i ? p : { ...p, bodyHtml: f(p.bodyHtml) })), add = (s) => (h) => h + `<p>${s}</p>`, face = (a, b) => ($) => { const r = $('[data-dk]').first(); r.html(r.html().replace(a, b)); };
+    const below = (sel) => ($) => { const k = $(`[data-fr-calc^="${sel}"]`).first().attr('data-c3-key'); $('[data-dk]').first().children().last().append(`<span>${k}</span>`); };
+    P('the answer of exercise 1 printed below', 'G2-873', 2, null, below('syllabes'), /stands elsewhere on the sheet/); P('the answer in the title', 'G3-653', 3, null, one('phrase:', 'phrase:gentil', 'gentillesse'), /stands in the title/); P('the end of a word printed whole below', 'G2-873', 3, null, ($) => { const m = /(\p{L}*)\[(.*?)\](\p{L}*)/u.exec($('[data-fr-calc^="morceau"]').first().attr('data-fr-calc')); $('[data-dk]').first().children().last().append(`<span>${m[1] + m[2] + m[3]}</span>`); }, /stands elsewhere/);
+    P('a full stop and a comma', 'G3-451', 2, null, teach('G3-451', 2, null, add('Tu ranges ta chambre., Est-ce que tu ranges ta chambre ?')), /comma after the full stop/); P('errors of other lines', 'G3-668', 3, null, teach('G3-668', 3, null, add('ligne 7, ont → a (2)')), /not on this sheet/); P('the words of another copy', 'G2-724', 1, null, teach('G2-724', 1, null, (h) => h.replace(/(mots qui aident\s*:\s*)/, '$1zanzibar, ')), /words of another copy/);
+    P('the spelling of 1990 among the options', 'G3-059', 3, null, ($) => { const e = $('[data-fr-calc^="accents"]').first(); e.attr('data-c3-key', 'île'); e.find('[data-c3-opt]').each((i, o) => { $(o).attr('data-c3-opt', ['île', 'ile', 'ìle'][i]).attr('data-c3-right', i ? '0' : '1'); }); }, /spelling of 1990/);
+    P('une voi_', 'G2-872', 2, null, one('muette:', 'muette:une voi[x]', 'x'), /homophone/); P('elles for les freins', 'G3-061', 2, 'cache', one('pronom:', 'pronom:Les freins du vélo', 'elles'), /wrong one/); P('two signs that fit', 'G3-451', 1, null, face(/Le verbe est devant/g, 'Écris le signe'), /both fit/); P('the point after an order', 'G3-663', 2, null, teach('G3-663', 2, null, (h) => h.replace(/sont acceptés/g, 'sont là')), /not said on the teacher page/);
+    P('je irai', 'G3-054', 2, 'futur', one('verbe:', 'verbe:Je [irai] à la mer.', 'irai'), /in a gap/); P('a cut poem', 'G3-685', 1, null, face(/\(extrait\)|\[…\]/g, ''), /does not say so/); P('a cut fable', 'G3-978', 1, null, ($) => { $('[data-c3-verse]').last().remove(); }, /does not say so/);
+    judge('only the imperfect', () => promise([1, 2, 3, 4, 5].map(() => ({ face: 'Récris le texte à l’imparfait.', x: '' }))), /two of each wanted/); judge('a present in the future', () => promise([1, 2, 3, 4].map((k) => ({ face: `Récris le texte ${k % 2 ? 'au futur' : 'à l’imparfait'}.`, x: 'Aujourd’hui → Demain ; vais → irai ; vient → viendra ; dit → dit ; reste → restera.' }))), /not in the future/);
     judge('tell of place', () => tells({ pos: { x: [900, 50, 50] }, len: {} }), /tell/); judge('tell of length', () => tells({ pos: {}, len: { x: [800, 1000] } }), /only longest/); judge('no tell', () => tells({ pos: { x: [340, 330, 330] }, len: { x: [300, 1000] } }), null);
     judge('the same order in two copies', () => ok(!sameOrder({ pos: { a: [0, 1, 2, 0] } }, { pos: { a: [0, 1, 2, 0] } }).length, 'same places'), /same places/); judge('two orders', () => ok(!sameOrder({ pos: { a: [0, 1, 2, 0] } }, { pos: { a: [1, 1, 2, 0] } }).length, 'same places'), null);
   }

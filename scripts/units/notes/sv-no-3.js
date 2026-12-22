@@ -175,7 +175,7 @@ module.exports = {
       note: {
         mistake: 'Moln är rök eller bomull, eller så är de säckar med vatten som går sönder när det regnar. Eleverna tror att nytt vatten bildas varje gång det regnar. Orden kondensation och avdunstning blandas ihop, för båda är långa och nya.',
         words: 'Fråga: ”Vad gör solen med vattnet i sjön?” ”Vad måste hända med vattenångan för att det ska bli ett moln?” ”Kan en dinosaurie ha druckit samma vatten som du?”',
-        watch: 'På grundbladet skriver eleven fyra ord på linjen med samma siffra som på bilden: avdunstning, kondensation, nederbörd och uppsamling. Uppsamling betyder här att vattnet samlas i sjöar, hav och mark; förklara det först. Be eleven följa en droppe med fingret och berätta. Den som kan börja var som helst i ringen har förstått att det är ett kretslopp.',
+        watch: 'På grundbladet skriver eleven orden från rutan på raden med samma siffra som på bilden: avdunstning, kondensation, nederbörd och ”vattnet samlas”. Det sista betyder att vattnet samlas i sjöar, hav och mark; prata om det först. Be eleven följa en droppe med fingret och berätta. Den som kan börja var som helst i ringen har förstått att det är ett kretslopp.',
       },
     },
     '3:life-in-a-lake': {

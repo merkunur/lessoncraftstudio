@@ -16,8 +16,10 @@ const REPO = path.join(__dirname, '..', '..');
 const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k + '=')); return a ? a.split('=').slice(1).join('=') : d; };
 const loc = arg('loc', 'en');
 const out = arg('out', path.join(REPO, 'out', 'sub-plans', 'weeks-dump.txt'));
+// --subjects=science,social: the lessons of these subjects only
+const SUBJECTS = arg('subjects', '').split(',').filter(Boolean);
 const S = path.join(REPO, 'frontend', 'content', 'sub-plans');
-const packs = JSON.parse(fs.readFileSync(path.join(S, 'packs.' + loc + '.json'), 'utf8')).packs.filter((p) => p.week);
+const packs = JSON.parse(fs.readFileSync(arg('packs', path.join(S, 'packs.' + loc + '.json')), 'utf8')).packs.filter((p) => p.week && (!SUBJECTS.length || SUBJECTS.includes(p.subject)));
 const ui = JSON.parse(fs.readFileSync(path.join(S, 'ui.' + loc + '.json'), 'utf8'));
 // what the reviewer reads as the names of the school years and subjects, per language (a language whose packs are lessons)
 const NAMES = {
@@ -26,16 +28,16 @@ const NAMES = {
   no: { grade: { K: 'Skolestart', 1: '1. trinn', 2: '2. trinn', 3: '3. trinn' }, subject: { math: 'Matematikk', literacy: 'Norsk', science: 'Naturfag', social: 'Samfunnsfag' }, head: 'NORWEGIAN WEEK LESSONS (vikartimer, one Matematikk and one Norsk per school week)' },
 };
 const GRADE = NAMES[loc] ? NAMES[loc].grade : loc === 'de' ? { 1: 'Klasse 1', 2: 'Klasse 2', 3: 'Klasse 3' } : loc === 'sv' ? { K: 'Förskoleklass', 1: 'Åk 1', 2: 'Åk 2', 3: 'Åk 3' } : { K: 'Kindergarten', 1: 'Grade 1', 2: 'Grade 2', 3: 'Grade 3' };
-const SUBJECT = NAMES[loc] ? NAMES[loc].subject : loc === 'sv' ? { math: 'Matematik', literacy: 'Svenska' } : { math: 'Mathe', literacy: 'Deutsch', sachunterricht: 'Sachunterricht' };
+const SUBJECT = NAMES[loc] ? NAMES[loc].subject : loc === 'sv' ? { math: 'Matematik', literacy: 'Svenska', science: 'NO', social: 'SO' } : { math: 'Mathe', literacy: 'Deutsch', sachunterricht: 'Sachunterricht' };
 // point → field → text → set of "type (page)" that get it
 const byPoint = new Map();
 const L = [];
 const LESSONS = loc !== 'en';
 if (LESSONS) {
-  L.push(NAMES[loc] ? NAMES[loc].head + ' — review dump (' + packs.length + ' lessons)' : loc === 'sv' ? 'SWEDISH WEEK LESSONS (vikarielektioner, one Matematik and one Svenska per school week of the plans) — review dump (' + packs.length + ' lessons)' : 'GERMAN WEEK LESSONS (Vertretungsstunden, one Mathe and one Deutsch per school week) — review dump (' + packs.length + ' lessons)');
+  L.push(NAMES[loc] ? NAMES[loc].head + ' — review dump (' + packs.length + ' lessons)' : loc === 'sv' ? 'SWEDISH WEEK LESSONS (vikarielektioner, one per subject and school week of the plans) — review dump (' + packs.length + ' lessons)' : 'GERMAN WEEK LESSONS (Vertretungsstunden, one Mathe and one Deutsch per school week) — review dump (' + packs.length + ' lessons)');
   L.push('');
   L.push('PART 0, what every lesson shares: the strings of the guest teacher pages (the overview, the class form, the report form) and of the web page.');
-  for (const [k, v] of Object.entries(ui).filter(([k]) => /^(pdf|week|hubWeek|block_)/.test(k))) L.push('  ' + k + ': ' + v);
+  for (const [k, v] of Object.entries(ui).filter(([k]) => /^(pdf|week|hubWeek|block_|ver[A-Z])/.test(k))) L.push('  ' + k + ': ' + v);
   L.push('');
 } else L.push('WEEK DAYS OF THE ENGLISH (US) SUB PLANS — review dump (' + packs.length + ' days)');
 L.push('');
@@ -48,7 +50,10 @@ for (const p of packs) {
   L.push('', p.title + ' — ' + p.minutes + ' minutes, ' + p.blocks.length + ' blocks' + (LESSONS ? ' · meta title: ' + p.metaTitle + ' · meta description: ' + p.metaDescription : ''));
   for (const b of p.blocks) {
     const t = b.type + (b.level ? '+' : '');
-    L.push('  ' + ui['block_' + b.key] + ' ' + b.minutes + ' min · ' + b.point + ' · ' + t + ' · ' + b.core + ' · "' + b.title + '" · ' + b.instruction);
+    // the Swedish NO and SO lessons end with the class together; the page of that block is for children who finish early
+    if (b.spare) L.push('  ' + (b.key === 'morning' ? 'Lek i ringen ' : 'Avslutning tillsammans ') + b.minutes + ' min · ' + b.together);
+    if (b.pause) L.push('  (efter bladet nedan) Rörelsepaus · ' + b.pause);
+    L.push('  ' + (b.spare ? 'Extra blad (den som blir klar tidigt)' : ui['block_' + b.key] + ' ' + b.minutes + ' min') + ' · ' + b.point + ' · ' + t + ' · ' + b.core + ' · "' + b.title + '" · ' + b.instruction);
     if (!byPoint.has(b.point)) byPoint.set(b.point, { say: new Map(), first: new Map(), stuck: new Map() });
     const P = byPoint.get(b.point);
     for (const k of ['say', 'first', 'stuck']) { const m = P[k]; if (!m.has(b.script[k])) m.set(b.script[k], new Set()); m.get(b.script[k]).add(t + ' ' + b.core); }

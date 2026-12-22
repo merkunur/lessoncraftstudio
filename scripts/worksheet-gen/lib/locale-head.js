@@ -1,0 +1,100 @@
+/**
+ * locale-head.js: the French, Dutch and Norwegian browser title and description of a worksheet page (2026-12-22, after a French
+ * teacher's review of the template; the same points hold for Dutch and Norwegian).
+ * The shared composer glues parts together that are no sentence in these languages ("Fiche imprimable gratuite : X Facile Fiche
+ * d'exercices pour CE1.", "Gratis printbaar X Werkblad voor Kleuters.", "Gratis utskrivbart X Arbeidsark for 1. trinn."). Here:
+ *   title        X – thème – CE1 – facile, fiche 12                       the class NEVER falls out, also when the title gets long
+ *   description  X (niveau facile, fiche 12). Fiche d’exercices gratuite à imprimer pour le CE1. Objectif : <what it trains>.
+ *                Corrigé inclus.                                                                                    (120 to 160)
+ * One voice only: never the child's instruction, never a sentence that says the title again. "Corrigé inclus" only when the file
+ * really has its answers. Only new and rebuilt pages get this; Swedish has its own file (sv-head.js), every other language is
+ * composed as before.
+ */
+'use strict';
+const L = {
+  fr: {
+    bw: /\s*\(?N\s*&?\s*B\)?/, inBw: ' en noir et blanc', theme: 'thème : ', keep: /^(Noël|Pâques|Saint|Action de grâce|Halloween)/,
+    level: { facile: 'niveau facile', difficile: 'niveau difficile' }, sheet: 'fiche ',
+    short: (g) => (g === 'Grande section' ? 'GS' : g), inTitle: (g) => (g === 'Grande section' ? /\bGS\b|grande section/i : new RegExp('\\b' + g + '\\b', 'i')),
+    who: (g) => 'pour ' + (/^(CP|CE1|CE2|CM1|CM2)$/.test(g) ? 'le ' + g : g === 'Grande section' ? 'la grande section de maternelle' : /^maternelle$/i.test(g) ? 'la maternelle' : 'la classe de ' + g),
+    free: (g) => (/^C[PEM]/.test(g) ? 'Fiche d’exercices gratuite à imprimer' : 'Fiche gratuite à imprimer'), plain: 'Fiche gratuite',
+    aim: 'Objectif : ', aimable: /^(?:\p{Lu}\p{Ll}*(?:er|ir|re|oir)|S’\p{Ll}+|Se \p{Ll}+)(?=[ ,.])/u, key: 'Corrigé inclus.', pdf: 'PDF à télécharger.', print: 'PDF à télécharger, prêt à photocopier.', open: 'Gratuit et sans inscription.',
+  },
+  nl: {
+    bw: /\s*\(?Z\s*[&/]?\s*W\)?/, inBw: ' in zwart-wit', theme: 'thema: ', keep: /^(Kerstmis|Pasen|Valentijnsdag|Thanksgiving|Halloween)/,
+    level: { makkelijk: 'makkelijk niveau', moeilijk: 'moeilijk niveau' }, sheet: 'blad ',
+    short: (g) => g, inTitle: (g) => new RegExp('\\b' + g + '\\b', 'i'),
+    who: (g) => 'voor ' + lc(g),
+    free: () => 'Gratis werkblad om te printen', plain: 'Gratis werkblad',
+    aim: 'Doel: ', aimable: /^[^:]+$/, key: 'Met antwoorden.', pdf: 'Download de pdf.', print: 'Download de pdf, klaar voor de klas.', open: 'Gratis en zonder account te gebruiken.',
+  },
+  no: {
+    bw: /\s*\(?S\s*[&/]?\s*H\)?/, inBw: ' i svart-hvitt', theme: 'tema: ', keep: /^(Thanksgiving)/,
+    level: { lett: 'lett nivå', vanskelig: 'vanskelig nivå' }, sheet: 'ark ',
+    short: (g) => g, inTitle: (g) => new RegExp(g.replace('.', '\\.'), 'i'),
+    who: (g) => 'for ' + (g === 'Barnehage' ? 'barnehagen' : lc(g)),
+    free: () => 'Gratis arbeidsark til utskrift', plain: 'Gratis arbeidsark',
+    aim: 'Mål: ', aimable: /^[^:]+$/, key: 'Med fasit.', pdf: 'Last ned som PDF.', print: 'Last ned som PDF, klar til kopiering.', open: 'Gratis og uten innlogging.',
+  },
+};
+/** the words with which the teacher page of a file calls its answers: the description may promise them only when one is there */
+const KEY_WORD = { fr: />\s*(?:Le )?Corrigé/i, nl: />\s*(?:De )?(?:Antwoorden|Oplossing)/i, no: />\s*(?:Fasit|Svar)\b/i };
+const hasKey = (locale, html) => !!(KEY_WORD[locale] && html && KEY_WORD[locale].test(html));
+const lc = (s) => (/^\p{Lu}(?:\p{Lu}|\d)/u.test(s) ? s : s.charAt(0).toLowerCase() + s.slice(1));   // CP, CE1 keep their capitals
+const len = (s) => [...s].length;
+const dot = (s) => { const t = String(s || '').trim(); return !t || /[.!?…]$/.test(t) ? t : t + '.'; };
+const curly = (s) => String(s || '').replace(/(\p{L}|\d)'(?=\p{L}|\d|\s|$)/gu, '$1’');
+/** a black-and-white picture folder says so in words, never with the mark of the folder (NB, ZW, S/H) */
+function themeName(locale, key, raw) {
+  if (!raw || !key || !L[locale] || !/_bw(_\d+)?$/.test(key)) return raw || null;
+  const n = (/_bw_(\d+)$/.exec(key) || [])[1];
+  return raw.replace(L[locale].bw, '').replace(/\s+\d+$/, '').trim() + L[locale].inBw + (n ? ' (' + n + ')' : '');
+}
+/** true when the goal says no more than the title: most of its longer words stand there already (compared by their first letters) */
+function repeats(goal, title) {
+  const w = (s) => (s.toLowerCase().match(/\p{L}{4,}/gu) || []).map((x) => x.slice(0, 5));
+  const t = new Set(w(title)), g = w(goal);
+  return g.length > 0 && g.filter((x) => t.has(x)).length / g.length >= 0.7;
+}
+/** o: { locale, title, theme, mode (display name or null), grade, set (number or null), full, short, own, keyed } */
+const cutAt = (t, i) => (/[?!]/.test(t[i]) ? t.slice(0, i + 1) : t.slice(0, i)).trim();
+/** (2026-12-22, 14 refused pages of G3-057) a page name may lose its last part only when what is left names ONE page of the language: no other
+ *  type begins the same way, and the part that goes holds no filled-in word ("Pluriels et féminins difficiles : {UNIT}"). */
+const FIRST = {};
+function only(loc, c) {
+  if (!FIRST[loc]) {
+    const m = FIRST[loc] = new Map(); const all = require('../i18n/strings.' + loc + '.json');
+    for (const id of Object.keys(all)) { const t = all[id] && all[id].title && curly(String(all[id].title)).trim(); if (!t) continue;
+      const seen = new Set([t]); for (let i = t.length - 1; i > 12; i--) if (/[:,?!(–]/.test(t[i])) { const p = cutAt(t, i); seen.add(p); if (/\{/.test(t.slice(p.length))) m.set(p, 99); }
+      for (const p of seen) m.set(p, (m.get(p) || 0) + 1); }
+  }
+  return FIRST[loc].get(c) === 1;
+}
+function localeHead(o) {
+  const W = L[o.locale]; const T = curly(o.title).trim(); const m = o.mode ? lc(curly(o.mode)) : '';
+  const sheet = o.set ? W.sheet + o.set : ''; const list = (a) => a.filter(Boolean).join(', '); const join = (p) => p.filter(Boolean).join(' – ');
+  const theme = curly(o.theme), grade = W.inTitle(o.grade).test(T) ? '' : W.short(o.grade);
+  const long = list([W.level[m] || m, sheet]), brief = list([m, sheet]);
+  // too long: first the word "niveau" goes, then the level (the sheet number still tells the pages apart), then the last part of the
+  // page name (behind its colon, comma or first question mark); the class stays
+  const cuts = []; for (let i = T.length - 1; i > 12; i--) if (/[:,?!(]/.test(T[i]) || (T[i] === '–')) { const c = cutAt(T, i); if (only(o.locale, c)) cuts.push(c); }
+  const tries = [[T, long], [T, brief], ...(sheet ? [[T, sheet]] : []), ...cuts.flatMap((c) => [[c, brief], ...(sheet ? [[c, sheet]] : [])])];
+  const title = tries.map(([t, x]) => join([t, theme, grade, x])).find((t) => len(t) <= 70) || join([T, theme, grade, brief]);
+  const inside = list([theme ? W.theme + (W.keep.test(theme) ? theme : lc(theme)) : '', long]);
+  const lead = T.replace(/(?<![.!?…])\.$/, '') + (inside ? ' (' + inside + ').' : /[.!?…]$/.test(T) ? '' : '.');
+  const who = ' ' + W.who(o.grade) + '.';
+  // the goal: a type's own sentence; the general sentence of a family only as a last filler (it can be untrue for an unlike page)
+  const goalOf = (s) => { const t = curly(dot(s)); return !t || repeats(t, T) ? '' : W.aimable.test(t) ? W.aim + lc(t) : t; };
+  const S = goalOf(o.short), F = goalOf(o.full);
+  const goals = o.own ? [S, F, ''] : ['', S];
+  const key = o.keyed ? W.key : '';
+  const fits = (d) => len(d) >= 120 && len(d) <= 160; const say = (a) => a.filter(Boolean).join(' ');
+  const all = [];
+  for (const g of goals) for (const b of [lead + ' ' + W.free(o.grade) + who, lead + ' ' + W.plain + who]) for (const end of [[key], [key, W.pdf], [key, W.print], [key, W.print, W.open], [W.pdf], []]) all.push(say([b, g, ...end]));
+  // with its goal first; a page that has one shows it even when the text gets a little shorter or longer than the ideal
+  const near = (a) => a.sort((x, y) => Math.abs(140 - len(x)) - Math.abs(140 - len(y)))[0];
+  const description = all.find(fits) || near(all.slice());
+  if (/[{}]/.test(title + description)) throw new Error('locale-head: an empty name in the title or description: ' + title);
+  return { title, description };
+}
+module.exports = { localeHead, themeName, hasKey, LOCALES: Object.keys(L) };

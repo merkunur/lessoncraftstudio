@@ -116,6 +116,7 @@ import { LIVE_TOOL_SLUGS } from '@/config/live-tool-slugs';
  * so it pre-empts the /apps/ 410.
  */
 import { MAKER_APPS_REDIRECTS } from '@/config/maker-redirects';
+import { MOVED_TEACHER_PAGES } from '@/config/moved-teacher-pages';
 
 /**
  * Standalone removed paths (sitemap-related + pre-pivot relics).
@@ -211,7 +212,7 @@ export default function middleware(request: NextRequest) {
   // rebuilt /tools/<x>-maker landings — MUST run before isRemovedRoute (which
   // would otherwise 410 the /apps/ prefix and discard the equity).
   const redirectKey = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
-  const makerRedirectTarget = MAKER_APPS_REDIRECTS[redirectKey];
+  const makerRedirectTarget = MAKER_APPS_REDIRECTS[redirectKey] || MOVED_TEACHER_PAGES[redirectKey];
   if (makerRedirectTarget) {
     return NextResponse.redirect(new URL(makerRedirectTarget, request.url), { status: 301 });
   }

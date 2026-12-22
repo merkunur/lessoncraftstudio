@@ -41,8 +41,11 @@ const boxes = (n, tot = 6) => ({ w: `(${n} färgade rutor)`, wide: 108, html: (p
 const many = (n, one, w) => svg(Array.from({ length: n }, (_, i) => one(20 + (i % 3) * 30, (n > 6 ? 20 : n > 3 ? 32 : 50) + Math.floor(i / 3) * 30)).join(''), `${n} ${w}`);
 const sten = (n) => many(n, (x, y) => `<ellipse cx="${x}" cy="${y}" rx="13" ry="10" fill="#A9B0B5" stroke="${INK}" stroke-width="2"/>`, 'stenar');
 const apple = (n) => many(n, (x, y) => c(x, y + 1, 11, '#E5533D', 2) + p(`M${x} ${y - 10} q2 -6 7 -6`, 'none', 2.2), 'äpplen');
+/** två grupper bredvid varandra: 2 äpplen och 2 till, 3 stenar och 1 till */
+const grupper = (a, b, one, w) => svg([a, b].map((n, g) => Array.from({ length: n }, (_, i) => one(g ? 80 : 22, 50 + (i - (n - 1) / 2) * 30)).join('')).join('') + `<path d="M51 14 V86" stroke="#C8BFAE" stroke-width="2.4" stroke-dasharray="5 5"/>`, w);
+const TVA2 = grupper(2, 2, (x, y) => c(x, y + 1, 13, '#E5533D', 2) + p(`M${x} ${y - 12} q2 -6 7 -6`, 'none', 2.2), '2 äpplen och 2 äpplen'), STEN31 = grupper(3, 1, (x, y) => `<ellipse cx="${x}" cy="${y}" rx="15" ry="11" fill="#A9B0B5" stroke="${INK}" stroke-width="2"/>`, '3 stenar och 1 sten');
 
-module.exports = batch('units-k-matte', true, {
+module.exports = batch('units-k-matte', 'f', {
   'K-371': { items: [
     P('Vilken sak har formen av en cirkel?', [T.klocka, T.dorr, T.talt]),
     P('Vilken sak har formen av en rektangel?', [T.dorr, T.tallrik, T.drake]),
@@ -64,8 +67,8 @@ module.exports = batch('units-k-matte', true, {
     P('Biten är vriden. Vilken bit är en triangel?', [F.triV, F.kvaV, F.par]),
     P('Vilken figur är lagd av en kvadrat och en triangel?', [F.hus, F.kva3, F.tri2]),
     P('Två trianglar blir en stor triangel. Vilken bild visar det?', [F.tri2, F.kva2, F.kva3]),
-    Y('Den här kvadraten är lagd av två trianglar.', true, F.kva2),
-    Y('Den här figuren är lagd av två trianglar.', false, F.kva3),
+    Y('Den här kvadraten är lagd av två trianglar.', false, F.kva3),
+    Y('Den här stora triangeln är lagd av två trianglar.', true, F.tri2),
     Y('En bit är samma form när man vrider den.', true),
     Y('När man vrider en kvadrat blir den en triangel.', false, F.kvaV),
     Y('Det här är en vriden triangel.', true, F.triV),
@@ -79,10 +82,10 @@ module.exports = batch('units-k-matte', true, {
     P('Tärningen visar fem. Vilken rad har fem färgade rutor?', [boxes(5), boxes(4), boxes(6)], die(5)),
     P('Vi hoppade tre gånger och färgade en ruta för varje hopp. Vilken rad är vår?', [boxes(3), boxes(2), boxes(4)]),
     P('Vilken rad visar flest hopp?', [boxes(6), boxes(2), boxes(4)]),
-    Y('Tärningen visar fyra. Vi klappar fyra gånger.', true, die(4)),
-    Y('Tärningen visar två. Vi hoppar fem gånger.', false, die(2)),
+    Y('Tärningen visar två. Vi klappar två gånger.', true, die(2)),
+    Y('Tärningen visar fyra. Vi hoppar fem gånger.', false, die(4)),
     Y('Vi säger ett tal för varje hopp.', true),
-    Y('Vi säger två tal för varje hopp.', false),
+    Y('Man ska säga två tal för varje hopp.', false),
     Y('Tärningen visar fem prickar.', true, die(5)),
   ] },
   'K-821': { items: [
@@ -95,8 +98,8 @@ module.exports = batch('units-k-matte', true, {
     Y('Två barn kan räkna på olika sätt och få samma svar.', true),
     Y('Det finns bara ett sätt att räkna ut något.', false),
     Y('Man kan visa hur man tänkte genom att rita.', true),
-    Y('Tre stenar och en sten till är fem stenar.', false, sten(3)),
-    Y('Två äpplen och två äpplen till är fyra äpplen.', true, apple(2)),
+    Y('Tre stenar och en sten till är fem stenar.', false, STEN31),
+    Y('Två äpplen och två äpplen till är fyra äpplen.', true, TVA2),
     Y('Man får inte använda fingrarna när man räknar.', false),
   ] },
 });

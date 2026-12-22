@@ -24,10 +24,13 @@ HOST="root@65.108.5.250"
 ALT="$(echo "$CODES" | tr ',' '|')"
 
 echo "== 1+2. the pages in the database; the staging folder"
-ssh -i "$KEY" "$HOST" "PREFIX='$PREFIX' ALT='$ALT' bash -s" <<'REMOTE'
+# third argument (2026-12-22): the language of the batch. A page type may be live and searchable in another language already.
+LOC="${3:-}"; [[ "$LOC" =~ ^([a-z]{2})?$ ]] || { echo "not a language: $LOC"; exit 1; }
+ssh -i "$KEY" "$HOST" "PREFIX='$PREFIX' ALT='$ALT' LOC='$LOC' bash -s" <<'REMOTE'
 set -euo pipefail
 . /opt/lessoncraftstudio/.deploy-env
 WHERE="status='published' AND content_language IS NULL AND slug ~ ('-(' || '$ALT' || ')(-|\$)')"
+if [ -n "$LOC" ]; then WHERE="$WHERE AND language = '$LOC'"; fi
 PGPASSWORD="$LCS_DB_PASSWORD" psql -U lcs_user -h localhost lessoncraftstudio_prod -At -c "SELECT language || ' ' || count(*) || (CASE WHEN bool_or(indexable) THEN ' INDEXABLE' ELSE '' END) FROM decks WHERE $WHERE GROUP BY language ORDER BY language" | tr '\n' ';'; echo
 if PGPASSWORD="$LCS_DB_PASSWORD" psql -U lcs_user -h localhost lessoncraftstudio_prod -At -c "SELECT 1 FROM decks WHERE $WHERE AND indexable LIMIT 1" | grep -q 1; then echo "FAIL: a page of the batch is indexable"; exit 1; fi
 # the rows for the PC's catalogue table: language, slug, exercise_type, level word, indexable, and whether the PAGE has

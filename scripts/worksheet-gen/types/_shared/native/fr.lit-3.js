@@ -17,7 +17,7 @@ const SKILL = {
   'G3-826': ["Le boulanger sort le bain du four ? L’enfant remarque que la phrase n’a pas de sens, relit le mot de près et le corrige : c’est ce que font les bons lecteurs.", "Relire et se corriger quand le sens manque."],
   'G3-466': ["Un mot inconnu, une phrase trop longue, un « il » mystérieux : l’enfant dit ce qui l’arrête, choisit la bonne stratégie et l’essaie tout de suite.", "Choisir une stratégie de lecture."],
   'G3-978': ["Cinq fables de Jean de La Fontaine, avec les mots anciens expliqués : l’enfant décrit les animaux, trouve la morale et raconte une situation où elle sert encore.", "Lire une fable et comprendre sa morale."],
-  'G3-673': ["Le même sujet dans trois textes : une histoire, un documentaire, une consigne. L’enfant dit à quoi sert chacun, montre l’indice, puis change le but d’un texte.", "Reconnaître à quoi sert un texte."],
+  'G3-673': ["Le même sujet dans trois textes : une histoire, un documentaire, une consigne. L’enfant dit à quoi sert chacun, montre l’indice, puis écrit deux textes.", "Reconnaître à quoi sert un texte."],
   'G3-670': ["Hérisson, chauve-souris, flamant rose : avant de lire, l’enfant dit ce qu’il croit savoir ; après la lecture, il vérifie avec le texte et note ce qu’il a appris.", "Utiliser ce que l’on sait avant de lire."],
   'G3-672': ["Un documentaire en trois paragraphes sur un lieu de France : l’enfant donne un titre à chaque partie, sépare l’essentiel du détail, puis résume en trois phrases.", "Trouver l’idée principale d’un paragraphe."],
   'G3-975': ["Les fleuves de France sur une carte, leur longueur dans un graphique, une histoire dans un texte : l’enfant cherche le bon document et relie les informations.", "Relier un texte, une carte et un graphique."],
@@ -80,5 +80,5 @@ const REPLACES = new Set(['G3-398', 'G3-516', 'G3-576']);
 module.exports = Object.fromEntries(Object.keys(PAGES).map((id) => [id, {
   ...(REPLACES.has(id) ? { replaces: true } : {}),
   build: (args, ctx) => X.page(PAGES[id], B, { ...args, unit: null }, ctx), verify: X.verify, levelSetWords: X.levelSetWords,
-  chain: (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), fr: { full: SKILL[id][0], short: SKILL[id][1] } } }),
+  chain: (spec) => ({ ageRangeByLocale: { ...(spec.ageRangeByLocale || {}), fr: '8-10' }, skillSentence: { ...(spec.skillSentence || {}), fr: { full: SKILL[id][0], short: SKILL[id][1] } } }),
 }]));

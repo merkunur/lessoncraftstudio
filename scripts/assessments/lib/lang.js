@@ -48,6 +48,8 @@ const LANG = {
     // bedömningsstöd in reading and writing, so a page of ours with that name reads as a part of it (review sv.review-1;
     // the check is called "kunskapskoll")
     banned: /(?<!\p{L})(gratis|kostnadsfri\p{L}*|percentil\p{L}*|diagnos\p{L}*|nationell\p{L}* prov\p{L}*|bedömningsstöd\p{L}*|kartläggning\p{L}*|avstämning\p{L}*)(?!\p{L})/iu,
+    // … except where a text of the förskoleklass tells the teacher that our check does not replace it (review 2026-12-22)
+    notReplaces: /ersätter inte Skolverkets obligatoriska kartläggning i förskoleklassen|komplement mellan kartläggningarna/gu,
     stopRule: [L('efter det första steget'), L('två uppgifter')],
     entryWords: [L('vad barnet redan kan'), L('inte vad ni har arbetat med')],
     // årskurs 1: its beginning check asks the first lessons of åk 1, what a child brings from förskoleklass
@@ -87,7 +89,7 @@ const LANG = {
     // DMT, AVI, doorstroomtoets, eindtoets, "de M-toets / de E-toets"); "kleutertoets" is the test schools may no longer give
     banned: L('gratis|kosteloos|kosteloze|percentiel\\p{L}*|diagnos\\p{L}*|diagnostisch\\p{L}*|cito\\p{L}*|iep|dmt|avi|leerlingvolgsysteem|doorstroomtoets\\p{L}*|eindtoets\\p{L}*|kleutertoets\\p{L}*|officieel|officiële'),
     stopRule: [L('na de eerste stap'), L('twee opgaven')],
-    entryWords: [L('wat het kind al kan'), L('niet wat je al hebt behandeld')],
+    entryWords: [L('wat het kind al kan'), L('niet wat al aan bod is geweest')],
     // none: groep 2 is compulsory school (from the age of five), so every child arrives in groep 3 from groep 2
     entryGrades: [],
     notStandardized: L('geen gestandaardiseerde toets'),

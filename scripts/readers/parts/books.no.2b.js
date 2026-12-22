@@ -11,12 +11,12 @@ const own = (noun, ...words) => pic('sachunterricht', noun, ...words);   // our 
 const before = 'Si sammen hva bildene viser før dere leser: ';
 module.exports = [
   // ── nivå E ──
-  { id: 'snohula', series: 'theme', level: 'E', title: 'Snøhula',
+  { id: 'snohula', series: 'theme', level: 'E', title: 'En borg av snø', newWords: ['borg'],
     cover: own('snoskuffe', 'skuffe'),
     pics: [own('snoskuffe', 'skuffe'), pic('winter', 'cocoa', 'kakao'), pic('farm animals', 'dog', 'hunden')],
-    pages: ['Vi graver i snøen | med ei stor skuffe. | Vi lager ei hule!', 'Inne er det stille. | Vi drikker kakao, | og lykta lyser.', 'Jeg kryper ut en tur. | Da tar hunden | plassen min!'],
-    talk: ['Hva drikker de i hula?', 'Hvem tar plassen til barnet?'],
-    note: before + 'ei snøskuffe, kakao, hunden. Taket i ei snøhule kan falle ned, og lufta inne kan bli dårlig. Barn graver derfor aldri alene, og hula har et hull til luft i taket. Lykta i boka går på batteri. Hvor ville barnet ha lagt seg nå?' },
+    pages: ['Vi måker snø | med ei stor skuffe. | Vi bygger en borg!', 'Den har ikke tak. | Vi ser på snøen | og drikker kakao.', 'Jeg henter mer snø. | Da tar hunden | plassen min!'],
+    talk: ['Hva drikker de i borgen?', 'Hvem tar plassen til barnet?'],
+    note: before + 'ei snøskuffe, kakao, hunden. Les det nye ordet «borg» sammen. Borgen har vegger, men ikke noe tak: Snø over hodet kan rase, og derfor graver barn aldri huler eller tunneler i snø. Bygg et stykke fra veien, der brøytebilen ikke kommer. Hvor ville barnet ha satt seg nå?' },
   { id: 'dinosauren-pa-museet', series: 'theme', level: 'E', title: 'Dinosauren på museet', coverLines: 'Dinosauren | på museet', newWords: ['museet'],
     cover: pic('dinosaurs', 'tyrannosaurus_rex', 'dinosauren'),
     pics: [pic('dinosaurs', 'diplodocus', 'dinosaur'), pic('body parts', 'hand', 'hånda'), pic('dinosaurs', 'tyrannosaurus_rex', 'dinosauren')],

@@ -25,7 +25,10 @@ const COLON = loc === 'fr' ? ' :' : ':';
 const only = arg('unit', '');
 const U = path.join(REPO, 'frontend', 'content', 'units');
 const units = JSON.parse(fs.readFileSync(path.join(U, 'units.' + loc + '.json'), 'utf8')).units.filter((u) => !only || u.id === only);
-const ui = JSON.parse(fs.readFileSync(path.join(U, 'ui.' + loc + '.json'), 'utf8'));
+const uiAll = JSON.parse(fs.readFileSync(path.join(U, 'ui.' + loc + '.json'), 'utf8'));
+// a preschool theme takes the texts written for preschool where the language has them (`<key>_P`: Swedish förskola)
+let ui = uiAll;
+const textsFor = (unit) => { ui = unit.subject === 'theme' ? { ...uiAll, ...Object.fromEntries(Object.entries(uiAll).filter(([k]) => /_P$/.test(k)).map(([k, v]) => [k.slice(0, -2), v])) } : uiAll; };
 // the units that have a live unit check (Part 7): only their guide names "the unit check" as the end of the unit
 const checksFile = path.join(REPO, 'frontend', 'content', 'assessments', 'checks.' + loc + '.json');
 const liveChecks = new Set(fs.existsSync(checksFile) ? JSON.parse(fs.readFileSync(checksFile, 'utf8')).checks.filter((c) => c.status === 'live').map((c) => c.unit) : []);
@@ -36,7 +39,11 @@ const PAPER = loc === 'en' || loc === 'es' ? 'Letter' : 'A4';
 // the height of a sheet inside its margins (14 mm top and bottom), one millimetre short so that rounding never spills a line onto a new sheet
 const PAGE_H = (PAPER === 'Letter' ? 279.4 : 297) - 28 - 1;
 const HOST = 'https://www.lessoncraftstudio.com';
-const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// French: no line ends after « or begins with » ; ? ! : (2026-12-22, a closing » stood alone on a line)
+const { frText } = require('./assemble.js');
+const { frSpaces } = require('../daily/fr-spaces.js');
+const glue = (s) => (loc === 'fr' ? frText(frSpaces(loc, s)) : s);
+const esc = (s) => glue(String(s)).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : '{' + k + '}'));
 const thumb = (slug) => HOST + '/' + loc + '/decks/' + slug + '/thumbnail.png';
 
@@ -64,6 +71,12 @@ function weekGrids(unit) {
 /** a preschool theme's OBSERVATION CHECKLIST (Stage D-4): a row for each child, a column for each block's checklist line.
  * It is the guide's last page and, alone, the unit's second Teacher-only file (observation-checklist.pdf). */
 function checklistSection(unit) {
+  textsFor(unit);
+  // Swedish förskola documents what the group does and says, never a child against a goal: a row for each activity (guideChecklistCols)
+  if (ui.guideChecklistCols) {
+    const cols = ui.guideChecklistCols.split('|');
+    return '<section class="page record checklist group"><h2>' + esc(ui.guideChecklist) + ': ' + esc(unit.title) + '</h2><p class="lead">' + esc(ui.guideChecklistLead) + '</p><table><thead><tr>' + cols.map((c) => '<th>' + esc(c) + '</th>').join('') + '</tr></thead><tbody>' + unit.lessons.map((l) => '<tr><td class="name"><b>' + esc(l.title) + '</b><br>' + esc(l.check) + '</td>' + cols.slice(1).map(() => '<td></td>').join('') + '</tr>').join('') + '</tbody></table><footer>' + esc(unit.title) + ' · ' + esc(ui.guideChecklist) + '</footer></section>';
+  }
   const rows = Array.from({ length: 24 }, () => '<tr><td class="name"></td>' + unit.lessons.map(() => '<td></td>').join('') + '</tr>').join('');
   // (TX7, 2026-12-16) more than 7 blocks: the column heads a step smaller and the name column narrower, so the sheet holds
   return '<section class="page record checklist' + (unit.lessons.length > 7 ? ' many' : '') + '"><h2>' + esc(ui.guideChecklist) + ': ' + esc(unit.title) + '</h2><p class="lead">' + esc(ui.guideChecklistLead) + '</p><table><thead><tr><th class="name">' + esc(ui.guideRecordName) + '</th>' + unit.lessons.map((l) => '<th><span class="strand">' + esc(ui['strand_' + l.strand] || '') + '</span>' + esc(l.check) + '</th>').join('') + '</tr></thead><tbody>' + rows + '</tbody></table><footer>' + esc(unit.title) + ' · ' + esc(ui.guideChecklist) + '</footer></section>';
@@ -73,6 +86,7 @@ const docOf = (title, body) => '<!doctype html><html lang="' + loc + '"><head><m
   + '<style>' + CSS + '</style></head><body>' + body + '</body></html>';
 
 function html(unit) {
+  textsFor(unit);
   const grade = messages.seo.educational_level[LEVEL_KEY[unit.grade]] || unit.grade;
   const subject = ui['subject_' + unit.subject] || unit.subject;
   // (the table at a glance lists a lesson's OWN standards; what it reviews or reaches ahead to is on the lesson's page)
@@ -84,7 +98,7 @@ function html(unit) {
     ? unit.lessons.map((l) => '<tr><td class="n">' + l.n + '</td><td><b>' + esc(l.title) + '</b><br><span class="strand">' + esc(ui['strand_' + l.strand] || '') + '</span></td><td>' + esc(l.paper.map((p) => p.title).join(', ')) + '</td><td class="s">' + esc(l.check || '') + '</td></tr>').join('')
     : unit.lessons.map((l) => '<tr><td class="n">' + l.n + '</td><td><b>' + esc(l.title) + '</b></td><td>' + esc(l.led ? ui.guideNoPage : l.paper.map((p) => p.title).join(', ')) + '</td><td class="s' + (l.standards.some((x) => x.rel === 'teaches' && x.code) ? '' : ' w') + '">' + esc(std(l).join(', ')) + '</td></tr>').join('');
   const unitEnd = theme ? ui.themeUnitEnd : hasCheck(unit.id) ? ui.unitEnd : ui.unitEndOwn;
-  const cover = '<section class="page cover"><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc([grade, subject, ui.unitWord].join(' · ')) + '</p><h1>' + esc(unit.title) + '</h1><p class="kind">' + esc(ui.guideTitle) + '</p>'
+  const cover = '<section class="page cover"><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc([grade, ...(unit.subject === 'theme' ? [ui.unitWord] : [subject, ui.unitWord])].join(' · ')) + '</p><h1>' + esc(unit.title) + '</h1><p class="kind">' + esc(ui.guideTitle) + '</p>'
     + '<p class="facts">' + esc(fill(ui.factLessons, { n: unit.lessons.length })) + ' · ' + esc(unit.weeks === 1 ? ui.factWeek : fill(ui.factWeeks, { n: unit.weeks })) + '</p>'
     + (unitEnd ? '<p class="facts">' + esc(unitEnd) + '</p>' : '')
     + '<h2>' + esc(ui.guideGlance) + '</h2><table class="glance"><thead><tr><th></th><th>' + esc(ui.guideColLesson) + '</th><th>' + esc(ui.guideColPages) + '</th><th>' + esc(theme ? ui.noteCheck : ui.standardTeaches) + '</th></tr></thead><tbody>' + glance + '</tbody></table>'
@@ -99,7 +113,7 @@ function html(unit) {
     if (l.maker) need.push('<li><b>' + esc(ui.slotMaker) + COLON + '</b> ' + esc(fill(ui.slotMakerText, { name: l.maker.name })) + '</li>');
     const pics = l.paper.map((p) => '<figure><img src="' + thumb(p.core) + '" alt=""><figcaption>' + esc(p.title) + '</figcaption></figure>').join('');
     const rel = { teaches: ui.standardTeaches, reviews: ui.standardReviews, ahead: ui.standardAhead, prepares: ui.standardPrepares, extends: ui.standardExtends };
-    const stds = l.standards.map((s) => '<span class="std"><i>' + esc(rel[s.rel]) + '</i> <b>' + esc([s.framework, s.code].filter(Boolean).join(' ')) + '</b>' + (s.title ? ' ' + esc(s.title) : '') + '</span>').join('');
+    const stds = l.standards.map((s) => '<span class="std"><i>' + esc(rel[s.rel]) + '</i> <b>' + esc([s.framework, s.code].filter(Boolean).join(' ')) + '</b>' + (s.title ? ' ' + esc(s.title) + (s.goal ? ': ' + esc(s.goal) : '') : '') + '</span>').join('');
     const days = (ui.weekdays || '').split('|');
     // (a preschool theme block's five day lines stand on the week-at-a-glance grid, weekGrids below, not on its sheet)
     const no = l.strand ? (ui['strand_' + l.strand] || '') : fill(ui.lessonWord, { n: l.n }) + (l.days && ui.lessonDays ? ' · ' + (l.days === 1 && ui.lessonDay1 ? ui.lessonDay1 : fill(ui.lessonDays, { n: l.days })) : '');
@@ -124,7 +138,8 @@ body { margin: 0; }
 h1, h2, h3, .no, .brand, .kind { font-family: 'Baloo 2', system-ui, sans-serif; line-height: 1.15; margin: 0; }
 p { margin: 0; }
 ul, dl, dd { margin: 0; padding: 0; }
-.page { break-after: page; position: relative; height: ${PAGE_H}mm; display: flex; flex-direction: column; }
+/* the 0.9 mm on top: an accent on the first line (Å, É, Ü) would otherwise be printed at the foot of the page before */
+.page { break-after: page; position: relative; height: ${PAGE_H}mm; padding-top: 0.9mm; display: flex; flex-direction: column; }
 .page:last-child { break-after: auto; }
 .brand { font-size: 12pt; color: #146b5e; font-weight: 700; }
 .cover .eyebrow { margin-top: 26mm; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #146b5e; font-size: 10pt; }
@@ -154,6 +169,9 @@ table { border-collapse: collapse; width: 100%; }
 .cover.tighter .glance { font-size: 8.5pt; }
 .cover.tighter .glance td { padding: 0.8mm 2.5mm 0.8mm 0; line-height: 1.25; }
 .cover.tighter .glance td.s { font-size: 7.5pt; }
+/* still over (12 French lessons, each with two or three programme lines, 2026-12-22): the goals column takes more width */
+.cover.wider .glance td.s, .cover.wider .glance td.s.w { width: 92mm; }
+.cover.wider .glance th:nth-child(2) { width: 40mm; }
 .cover .where { position: absolute; bottom: 0; left: 0; font-size: 9pt; color: #46625b; }
 /* a lesson sheet that would run past its foot: tighter first, then without the box for own notes */
 .lesson.tight .obj { margin-top: 1.5mm; font-size: 11.5pt; }
@@ -172,6 +190,9 @@ table { border-collapse: collapse; width: 100%; }
 .lesson.squeeze2 .need li { padding-top: 0.8mm; padding-bottom: 0.8mm; }
 .lesson.squeeze2 .cols { margin-top: 3mm; }
 .lesson.squeeze .note dt { margin-top: 1.6mm; }
+/* still over (a two-day French lesson with three pages, 2026-12-22): the list takes width from the pictures, one size down */
+.lesson.squeeze3 .cols { grid-template-columns: 1fr 44mm; gap: 6mm; }
+.lesson.squeeze3 .need { font-size: 10.5pt; line-height: 1.36; }
 .lesson .no { font-size: 11pt; font-weight: 700; color: #146b5e; letter-spacing: 0.04em; text-transform: uppercase; }
 .lesson h2 { font-size: 24pt; margin-top: 1mm; }
 .lesson .obj { margin-top: 2.5mm; font-size: 12.5pt; max-width: 160mm; }
@@ -222,6 +243,10 @@ footer { position: absolute; bottom: 0; left: 0; right: 0; font-size: 8.5pt; col
 .checklist th { font-family: Nunito, sans-serif; font-weight: 600; font-size: 8.5pt; line-height: 1.3; text-align: left; vertical-align: top; }
 .checklist th .strand { display: block; margin-bottom: 1mm; }
 .checklist .name { width: 48mm; }
+.checklist.group table { table-layout: fixed; }
+.checklist.group th { font-size: 10pt; }
+.checklist.group .name { width: 58mm; font-size: 9.5pt; line-height: 1.35; }
+.checklist.group td { height: 21mm; vertical-align: top; padding: 1.5mm; }
 .checklist.many th { font-size: 7.5pt; line-height: 1.2; }
 .checklist.many table { table-layout: fixed; }
 .checklist.many .name { width: 24mm; }
@@ -265,7 +290,8 @@ footer { position: absolute; bottom: 0; left: 0; right: 0; font-size: 8.5pt; col
     let over = await runsOver();
     if (over.some((o) => o.sheet === 1)) { await page.evaluate(() => document.querySelector('section.cover').classList.add('tight')); over = await runsOver(); }
     if (over.some((o) => o.sheet === 1)) { await page.evaluate(() => document.querySelector('section.cover').classList.add('tighter')); over = await runsOver(); }
-    for (const cls of ['tight', 'nomine', 'squeeze', 'squeeze2']) {
+    if (over.some((o) => o.sheet === 1)) { await page.evaluate(() => document.querySelector('section.cover').classList.add('wider')); over = await runsOver(); }
+    for (const cls of ['tight', 'nomine', 'squeeze', 'squeeze2', 'squeeze3']) {
       const sheets = over.filter((o) => o.sheet > 1).map((o) => o.sheet);
       if (!sheets.length) break;
       await page.evaluate((list, c) => { const all = [...document.querySelectorAll('section.page')]; for (const n of list) if (all[n - 1].classList.contains('lesson')) all[n - 1].classList.add(c); }, sheets, cls);

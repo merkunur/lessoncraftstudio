@@ -3235,9 +3235,21 @@
     {
      "id": "JK.P.SEO.10.3",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.13.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.13.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.9.2",
+     "rel": "prepares"
     }
    ],
-   "why": "The child chooses a corner, says its choice and tells afterwards how it went."
+   "why": "The child chooses a corner, says its choice and tells afterwards how it went. Chooses on the board what to do, does it and tells whether the plan worked."
   },
   "K:put-materials-back": {
    "rows": [
@@ -3337,9 +3349,29 @@
     {
      "id": "JK.P.OJW.1.3",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.10.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.10.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.8.4",
+     "rel": "prepares"
     }
    ],
-   "why": "Children see that two people feel differently and choose what helps with a big feeling."
+   "why": "Children see that two people feel differently and choose what helps with a big feeling. Tells how two children feel about the same moment and why, and chooses what helps with a big feeling."
   },
   "K:my-day": {
    "rows": [
@@ -3406,9 +3438,21 @@
     {
      "id": "JK.P.SEO.10.4",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.9.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.14.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.14.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The child tries again, tries another way or says that it needs help."
+   "why": "The child tries again, tries another way or says that it needs help. Says \"not yet\", tries again or another way and tells of something hard it kept at."
   },
   "K:say-it-right": {
    "rows": [
@@ -3419,9 +3463,17 @@
     {
      "id": "JK.P.TAAL.2.3",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.5.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Forms such as one and more, today and yesterday are formed aloud."
+   "why": "Forms such as one and more, today and yesterday are formed aloud. Says the right form aloud: one egg, two eggs; today and yesterday."
   },
   "K:class-thank-you-note": {
    "rows": [
@@ -3474,9 +3526,21 @@
     {
      "id": "JK.P.TAAL.7.2",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.10.5",
+     "rel": "prepares"
     }
    ],
-   "why": "The first sound of a picture word is heard and written with its letter."
+   "why": "The first sound of a picture word is heard and written with its letter. Hears the first sound of a picture word and writes that letter as a label, also on its own drawing."
   },
   "K:digital-tools-safely": {
    "rows": [
@@ -3530,9 +3594,25 @@
     {
      "id": "JK.P.TAAL.8.7",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.10.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.10.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.10.5",
+     "rel": "prepares"
     }
    ],
-   "why": "Children scribble or write a card, a list or a sign and tell what it says."
+   "why": "Children scribble or write a card, a list or a sign and tell what it says. Writes a card, sign or list in marks or letters for a real reason and tells what it says."
   },
   "K:solve-a-toy-problem": {
    "rows": [
@@ -3547,9 +3627,21 @@
     {
      "id": "JK.P.SEO.6.6",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.5.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Two children want one toy and find a fair way together."
+   "why": "Two children want one toy and find a fair way together. Finds a fair way when two children want the same thing and acts it out."
   },
   "K:two-words-make-one": {
    "rows": [
@@ -3620,9 +3712,21 @@
     {
      "id": "JK.P.TAAL.1.4",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.1.4",
+     "rel": "prepares"
     }
    ],
-   "why": "New words from the read-aloud are understood, then used in a sentence and in play."
+   "why": "New words from the read-aloud are understood, then used in a sentence and in play. Learns new words from the book of the week, finds their pictures and uses them in a sentence and in play."
   },
   "K:we-found-out": {
    "rows": [
@@ -3633,9 +3737,17 @@
     {
      "id": "JK.P.TAAL.4.4",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.9.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.13.1",
+     "rel": "prepares"
     }
    ],
-   "why": "An answer is looked up in a book, on a tablet or with a person: different kinds of sources."
+   "why": "An answer is looked up in a book, on a tablet or with a person: different kinds of sources. Looks up the answer to a question with the teacher, draws what it found and tells the class."
   },
   "K:push-the-sounds": {
    "rows": [
@@ -4411,9 +4523,17 @@
     {
      "id": "JK.P.REK.10.2",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.18.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.13.4",
+     "rel": "teaches"
     }
    ],
-   "why": "The steps of baking are put in order: how our food is made."
+   "why": "The steps of baking are put in order: how our food is made. Puts the steps of baking in order and says why only a grown-up opens the oven."
   },
   "P:advent-wreath-count": {
    "rows": [
@@ -4459,9 +4579,13 @@
     {
      "id": "JK.P.SEO.10.5",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.9.5",
+     "rel": "teaches"
     }
    ],
-   "why": "Clothes are chosen for the cold and put on in the order that works."
+   "why": "Clothes are chosen for the cold and put on in the order that works. Puts clothes on in the order that works and dresses itself."
   },
   "P:pictures-of-the-great": {
    "rows": [
@@ -4503,9 +4627,17 @@
     {
      "id": "JK.P.OJW.2.3",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.1.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Children see that people eat in different ways and that every way is good."
+   "why": "Children see that people eat in different ways and that every way is good. Sees that people eat with spoon, chopsticks or fingers and that each way is right."
   },
   "P:fire-brigade-kit": {
    "rows": [
@@ -4796,6 +4928,23 @@
     }
    ],
    "why": "A pile is shared out fairly over trays, one by one, until every tray has the same number."
+  },
+  "1:my-timeline": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.21.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.20.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.18.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Puts pictures of its life from baby to today in order on a timeline."
   }
  }
 }

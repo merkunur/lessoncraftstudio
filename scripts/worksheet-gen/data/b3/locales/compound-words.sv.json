@@ -406,25 +406,25 @@
     },
     {
       "a": {
-        "vocabKey": "letter",
-        "word": "brev",
+        "vocabKey": "sun",
+        "word": "sol",
         "pic": {
-          "theme": "post office",
-          "noun": "letter"
+          "theme": "weather",
+          "noun": "sun"
         }
       },
       "aStem": null,
       "link": "",
       "b": {
         "vocabKey": null,
-        "word": "låda"
+        "word": "glasögon"
       },
       "whole": {
-        "word": "brevlåda",
-        "vocabKey": "mailbox",
+        "word": "solglasögon",
+        "vocabKey": "sunglasses",
         "scale": 1
       },
-      "hubSide": "b",
+      "hubSide": "a",
       "opaque": false,
       "picOpened": true
     },
@@ -766,7 +766,7 @@
     {
       "a": {
         "vocabKey": null,
-        "word": "pann"
+        "word": "hår"
       },
       "aStem": null,
       "link": "",
@@ -779,7 +779,7 @@
         }
       },
       "whole": {
-        "word": "pannband",
+        "word": "hårband",
         "vocabKey": "headband",
         "scale": 1
       },
@@ -943,7 +943,7 @@
       "side": "b",
       "satellites": [
         "armband",
-        "pannband"
+        "hårband"
       ]
     },
     {

@@ -1,12 +1,12 @@
 /** Level Set config: Year pages, Dutch groep 3, batch nl-lit-1 (Daily Teaching System), 2026-12-22. PDF only.
- *  48 types of other languages with their own Dutch page (types/_shared/native/nl.lit-1.js), eight new Dutch types (G1-163 to
- *  G1-170) and G1-493, whose Dutch page existed and was never published. The words follow the Dutch reading series
+ *  48 types of other languages with their own Dutch page (types/_shared/native/nl.lit-1.js), thirteen new Dutch types (G1-163 to
+ *  G1-175) and G1-493, whose Dutch page existed and was never published. The words follow the Dutch reading series
  *  (scripts/readers/scope.nl.js); the proof is qa/verify-nl-lit-1.js. Themeless: a copy = a seed. Every Dutch face is NEW. Noindex.
  *  node tools/level-set/year-lit-1-nl.config.js [--write]   checks (or writes) waves/wave-yja-nl.json: every copy builds and differs. */
 'use strict';
 const IDS = ('G1-679 G1-964 G1-624 G1-681 G1-682 G1-685 G1-684 G1-686 G1-688 G1-690 G1-691 G1-693 G1-694 G1-695 G1-697 G1-698 G1-701 G1-702 G1-703 G1-705 '
-  + 'G1-731 G1-903 K-664 G1-692 G1-738 G1-737 G1-795 G1-680 G1-495 G1-699 G1-882 G1-163 G1-718 G1-493 G1-591 G1-164 G1-165 G1-166 G1-167 G1-168 G1-169 '
-  + 'G1-967 G1-579 G1-580 G1-786 G1-602 G1-170 G1-608 G1-792 G1-575 G1-749 G1-801 G1-708 G1-741 G1-616 G1-618 G1-742').split(' ');
+  + 'G1-731 G1-903 K-664 G1-692 G1-738 G1-737 G1-795 G1-680 G1-495 G1-699 G1-882 G1-163 G1-493 G1-591 G1-164 G1-165 G1-166 G1-171 G1-172 G1-173 G1-718 G1-167 G1-168 G1-169 G1-174 '
+  + 'G1-967 G1-579 G1-580 G1-786 G1-602 G1-170 G1-175 G1-608 G1-792 G1-575 G1-749 G1-801 G1-708 G1-741 G1-616 G1-618 G1-742').split(' ');
 module.exports = {
   prefix: 'yja',
   themeless: true,

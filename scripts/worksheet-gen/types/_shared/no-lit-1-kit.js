@@ -174,7 +174,7 @@ const note = (s) => { PG.open.push(s); };
 const readAloud = (label, s) => { PG.read.push({ label, text: s }); };
 const names = (list) => { if (!list.length) return; const q = PG.inside ? PG.sec : PG.sec + 1, o = PG.names.find((x) => x[0] === q); if (o) o[1].push(...list); else PG.names.push([q, [...list]]); };
 /** words the class reads together before the child reads alone (printed on the page in a small frame) */
-const together = (list) => { PG.together.push(...list); return cream(row(small('Les disse sammen først:') + list.map((w) => `<span class="no-t" data-dk-box data-no-together="${esc(w)}" style="font-size:18px;line-height:23px">${esc(w)}</span>`).join(''), 20), W, 38, 'padding:0 14px;'); };
+const together = (list) => { PG.together.push(...list); return cream(row(small(list.length === 1 ? 'Les dette ordet sammen først:' : 'Les disse sammen først:') + list.map((w) => `<span class="no-t" data-dk-box data-no-together="${esc(w)}" style="font-size:18px;line-height:23px">${esc(w)}</span>`).join(''), 20), W, 38, 'padding:0 14px;'); };
 function teacher(titleText, aim, hint = '') {
   const byPart = {};
   for (const [L, k, r] of PG.keys) { const q = L.replace(/[a-z]+\d*$/, ''), l = (byPart[q] = byPart[q] || []), z = l[l.length - 1]; if (r && z && z.r === r) z.k.push(k); else l.push({ r, k: [k] }); }

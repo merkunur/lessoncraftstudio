@@ -220,9 +220,9 @@ module.exports = batch('no-3', false, {
   /* ------------------------------------------------ Sjön och havet */
   'G3-385': { items: [
     Q('Solen värmer sjön och vatten stiger upp i luften. Vad heter det?', 'avdunstning', ['kondensation', 'nederbörd']),
-    Q('Vattenånga blir till små droppar i ett moln. Vad heter det?', 'kondensation', ['avdunstning', 'uppsamling']),
+    Q('Vattenånga blir till små droppar i ett moln. Vad heter det?', 'kondensation', ['avdunstning', 'nederbörd']),
     Q('Det regnar eller snöar. Vad heter det med ett gemensamt ord?', 'nederbörd', ['avdunstning', 'kondensation']),
-    Q('Vattnet rinner till sjöar och hav. Vad heter det?', 'uppsamling', ['kondensation', 'nederbörd']),
+    Q('Regnet rinner i bäckar och åar. Var samlas vattnet till slut?', 'i sjöar och hav', ['på bergens toppar', 'inne i träden']),
     Q('Vad får vattnet att avdunsta från havet?', 'värmen från solen', ['ljuset från månen', 'saltet i havet']),
     Q('Vad är ett moln?', 'många små vattendroppar', ['rök från bilar och fabriker', 'luft utan vatten']),
     Q('Det sitter droppar under plastfolien. Varifrån kommer de?', 'från vattnet i skålen', ['från molnen på himlen', 'från plasten']),

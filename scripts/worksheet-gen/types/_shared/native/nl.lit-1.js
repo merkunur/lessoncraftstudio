@@ -50,7 +50,7 @@ const SKILL = {
   'G1-792': ["Een verhaal over een pratende egel en een tekst met weetjes over egels: het kind leest allebei en zegt hoe het het verschil ziet.","Verhaal en weetjestekst uit elkaar houden."],
   'G1-575': ["Het kind leest een korte tekst met weetjes over een dier of een plant, zoekt het antwoord op en wijst de zin aan die dat vertelt.","Antwoorden vinden in een tekst met weetjes."],
   'G1-749': ["Wat heb je nodig en wat doe je eerst? Het kind leest een stappenplan met vijf stappen, zet ze op volgorde en schrijft er zelf een.","Een stappenplan lezen en op volgorde zetten."],
-  'G1-801': ["Wat eet een uil en waar slaapt een vleermuis? Het kind leest een vraag, kiest de goede dierenkaart en zoekt het antwoord op.","Een vraag beantwoorden door het op te zoeken."],
+  'G1-801': ["Wat eet een uil en waar slaapt een egel? Het kind leest een vraag, kiest de goede dierenkaart en zoekt daar het antwoord op.","Een vraag beantwoorden door het op te zoeken."],
   'G1-708': ["Het kind kijkt goed naar de plaatjes, zegt eerst een hele zin en schrijft die op: met een hoofdletter, een punt en ruimte tussen de woorden.","Een hele zin bij een plaatje schrijven."],
   'G1-741': ["Schrijven met een doel: het kind maakt een lijstje om niets te vergeten en schrijft een kort briefje met voor wie het is en van wie het komt.","Een lijstje en een briefje schrijven."],
   'G1-616': ["Het kind vertelt en schrijft over iets wat het zelf echt heeft meegemaakt, in de goede volgorde: eerst, toen en tot slot.","Schrijven over iets wat echt gebeurd is."],

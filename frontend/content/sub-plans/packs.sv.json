@@ -37003,7 +37003,7 @@
      "point": "2:day-and-night",
      "type": "G2-368",
      "title": "Varför blir det dag och natt?",
-     "instruction": "Titta var solen är och ringa in dag eller natt i tabellen för varje numrerad nål.",
+     "instruction": "Titta var solen är. Ringa in Dag eller Natt i tabellen för varje siffra.",
      "core": "solsystemet-g2368",
      "spare": true,
      "together": "Låt den som vill stå på ett ben i tio sekunder, gärna med en hand på bordet. Fråga: ”Vad gjorde ni med armarna, och varför?” (De hjälper till att hålla tyngdpunkten ovanför foten.) Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen.",
@@ -37283,7 +37283,7 @@
      "point": "2:day-and-night",
      "type": "G2-368",
      "title": "Varför blir det dag och natt?",
-     "instruction": "Titta var solen är och ringa in dag eller natt i tabellen för varje numrerad nål.",
+     "instruction": "Titta var solen är. Ringa in Dag eller Natt i tabellen för varje siffra.",
      "core": "solsystemet-g2368-2",
      "script": {
       "say": "”Solen lyser bara på ena halvan av jorden åt gången. Titta var solen är på bilden. Är det dag eller natt vid varje nål? Ringa in.”",
@@ -37515,7 +37515,7 @@
      "point": "2:day-and-night",
      "type": "G2-368",
      "title": "Varför blir det dag och natt?",
-     "instruction": "Titta var solen är och ringa in dag eller natt i tabellen för varje numrerad nål.",
+     "instruction": "Titta var solen är. Ringa in Dag eller Natt i tabellen för varje siffra.",
      "core": "solsystemet-g2368-3",
      "script": {
       "say": "”Solen lyser bara på ena halvan av jorden åt gången. Titta var solen är på bilden. Är det dag eller natt vid varje nål? Ringa in.”",
@@ -37764,7 +37764,7 @@
      "point": "2:day-and-night",
      "type": "G2-368",
      "title": "Varför blir det dag och natt?",
-     "instruction": "Titta var solen är och ringa in dag eller natt i tabellen för varje numrerad nål.",
+     "instruction": "Titta var solen är. Ringa in Dag eller Natt i tabellen för varje siffra.",
      "core": "solsystemet-g2368-4",
      "script": {
       "say": "”Solen lyser bara på ena halvan av jorden åt gången. Titta var solen är på bilden. Är det dag eller natt vid varje nål? Ringa in.”",
@@ -37983,8 +37983,8 @@
      "instruction": "Läs orden i rutan. Skriv dem på raden med samma siffra som i bilden.",
      "core": "vadersymboler-g3385",
      "script": {
-      "say": "”Vattnet på jorden går runt, runt. Läs orden i listan och skriv varje ord vid rätt siffra på bilden.”",
-      "first": "Fråga: ”Vart tar vattenpölen vägen? Vad händer när molnen blir tunga?” Läs orden: avdunstning, kondensation, nederbörd, uppsamling. Låt klassen förklara nederbörd med egna ord.",
+      "say": "”Vattnet på jorden går runt, runt. Läs orden i rutan och skriv dem på raden med rätt siffra.”",
+      "first": "Fråga: ”Vart tar vattenpölen vägen? Vad händer när molnen blir tunga?” Läs orden: avdunstning, kondensation, nederbörd, vattnet samlas. Låt klassen förklara nederbörd med egna ord.",
       "stuck": "Barnet följer pilarna på bilden. Uppåt från vattnet: avdunstning. Moln bildas: kondensation. Regn eller snö: nederbörd."
      }
     },
@@ -38166,7 +38166,7 @@
      "point": "2:day-and-night",
      "type": "G2-368",
      "title": "Varför blir det dag och natt?",
-     "instruction": "Titta var solen är och ringa in dag eller natt i tabellen för varje numrerad nål.",
+     "instruction": "Titta var solen är. Ringa in Dag eller Natt i tabellen för varje siffra.",
      "core": "solsystemet-g2368-5",
      "spare": true,
      "together": "Fråga: ”En pekskärm både matar in och matar ut. Hur då?” Låt två barn svara. (Man trycker på den, och den visar bilden.) Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
@@ -38396,7 +38396,7 @@
      "point": "2:day-and-night",
      "type": "G2-368",
      "title": "Varför blir det dag och natt?",
-     "instruction": "Titta var solen är och ringa in dag eller natt i tabellen för varje numrerad nål.",
+     "instruction": "Titta var solen är. Ringa in Dag eller Natt i tabellen för varje siffra.",
      "core": "solsystemet-g2368-6",
      "spare": true,
      "together": "Låt fyra barn ställa sig i en näringskedja från sjön: växtplankton, djurplankton, abborre och gädda. Fråga: ”Vad händer om abborrarna försvinner?” Låt två barn svara. (Gäddan får mindre mat.) Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen.",

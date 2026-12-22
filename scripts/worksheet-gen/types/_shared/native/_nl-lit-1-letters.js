@@ -32,6 +32,7 @@ const parts = (w) => toks(w).map((x) => x[0]);
 /** does a child hear klank g in w? true, false, or null when a careful teacher could say both */
 function hears(w, g, strict = true) {
   const s = SOUND(g), T = toks(w), S = snds(w);
+  if (w === 'konijn' && 'oo'.includes(g)) return null;   // many say a soft e in the first piece
   if (S.some((x) => (FOG[g] || []).includes(x))) return null;
   if (T.some(([sp, so]) => (so === 't' && sp !== 't' && sp !== 'tt' && 'td'.includes(g)) || (so === 'p' && sp === 'b' && 'pb'.includes(g)) || (sp === 'ch' && 'gk'.includes(g)))) return null;
   if (g === 'n' && S.slice(-2).join(' ') === 'q n' && S.indexOf('n') === S.length - 1) return null;   // laarzen: most of the country does not say this n
@@ -67,10 +68,12 @@ function header(L, size = 60) {
 
 /* ------------------------------------------------------------------ level 1 */
 /** the pictures of a listening row: never the key picture alone */
-const heard = (g) => PICS.filter((w) => !P[w].x && hears(w, g) === true && (!VOW.has(g) || toks(w).length <= 5 || toks(w).length === 6 && g === 'eu') && P[w].g.split('|').length === 1 && toks(w).length <= 6);
+/** pictures with a longer word where the klank is still plain to hear (the review: ij on level 1) */
+const OOK_LANG = { ij: ['dolfijn', 'ijsje', 'bij'] };
+const heard = (g) => (OOK_LANG[g] || []).concat(PICS.filter((w) => !P[w].x && hears(w, g) === true && (!VOW.has(g) || toks(w).length <= 5 || toks(w).length === 6 && g === 'eu') && P[w].g.split('|').length === 1 && toks(w).length <= 6 && !(OOK_LANG[g] || []).includes(w)));
 function hearRow(L, g, rng, v, i, sz) {
-  const yes = PICS.filter((w) => !P[w].x && w !== B.SLEUTEL[g] && hears(w, g) === true && (!VOW.has(g) || toks(w).length <= 5) && P[w].g.split('|').length === 1 && toks(w).length <= 6);
-  const all = yes.concat(P[B.SLEUTEL[g]].x ? [] : [B.SLEUTEL[g]]);
+  const yes = (OOK_LANG[g] || []).concat(PICS.filter((w) => !P[w].x && w !== B.SLEUTEL[g] && hears(w, g) === true && (!VOW.has(g) || toks(w).length <= 5) && P[w].g.split('|').length === 1 && toks(w).length <= 6 && !(OOK_LANG[g] || []).includes(w)));
+  const all = yes.concat(P[B.SLEUTEL[g]].x || yes.includes(B.SLEUTEL[g]) ? [] : [B.SLEUTEL[g]]);
   const no = PICS.filter((w) => !P[w].x && toks(w).length <= 5 && hears(w, g) === false);
   const want = Math.min(all.length, 2 + ((v + i) % 3));
   const y = take(all, want, v, 'j' + g);
@@ -129,7 +132,7 @@ function near(w, L, n, v, not = []) {
   const p = parts(w); return words(L).filter((x) => x !== w && !same(x, w) && !not.includes(x) && !(P[x] && P[w] && P[x].p === P[w].p)).map((x) => [x, LEV(p, parts(x)) * 10 + (VOW.has(x) ? 4 : 0) + (X.hash(x + w + v) % 7)]).sort((a, b) => a[1] - b[1]).slice(0, n).map((x) => x[0]);
 }
 const listenRows = (L, rng, v, n) => {
-  const LET = { 1: ['i', 'k', 'ik'], 2: ['m', 'aa', 'k', 'i'], 3: ['s', 'v', 'm', 'aa', 'k', 'i'] }[L.n]; const pool = LET || fresh(L); const it = X.deal(pool, n, v, 'luister'), pos = X.positions(rng, n, 3), said = [];
+  const LET = { 1: ['i', 'k', 'ik'], 2: ['m', 'aa', 'k', 'i'], 3: ['s', 'v', 'm', 'aa', 'k', 'i'] }[L.n]; const pool = LET || fresh(L).filter((w) => byEar(L, w)); const it = X.deal(pool, n, v, 'luister'), pos = X.positions(rng, n, 3), said = [];
   const h = X.grid(it.map((w, i) => { const o = X.place(rng, w, LET ? X.deal(pool.filter((x) => x !== w), 2, v + i, 'l' + w, 1) : near(w, L, 2, v), pos[i]); said.push(w); return X.card(X.row(X.num(i) + X.pick(o.opts, o.right, { fs: 22, h: 38, minW: 66, pad: 8, calc: 'luister' }), 12), (W - 10) / 2, 52, 'padding:0 12px;'); }), 2);
   X.readAloud('Voorlezen', X.rows(said, ' · ')); return h;
 };
@@ -154,22 +157,32 @@ function level2(L, rng, v) {
 }
 
 /* ------------------------------------------------------------------ level 3 */
+/** the boxes that are printed: letters of later lessons; and where a child may call the picture by another name, one letter that settles it */
+const LAATSTE = ['pot', 'pan', 'hut'];
+function printed(L, w) {
+  const p = parts(w), g = p.map((x, i) => (L.known.includes(x) ? -1 : i)).filter((i) => i >= 0);
+  if (g.length || !P[w].x) return g;
+  const at = (LAATSTE.includes(w) ? [p.length - 1, 0] : [0, p.length - 1, 1]).find((i) => !L.gr.includes(p[i]));
+  return at === undefined ? [0] : [at];
+}
+/** ij and ei, ou and au sound alike: once the child knows both, the ear cannot choose the letters */
+const byEar = (L, w) => L.n < 16 || !parts(w).some((x) => ['ij', 'ei', 'ou', 'au'].includes(x));
 function level3(L, rng, v) {
   const three = L.gr.length > 2, zin = B.ZINNEN[L.n] || [];
   let h = header(L, three ? 48 : 60);
   // words whose own new letter is written; letters of later lessons are printed in their box
   const ok = (w) => parts(w).length >= 2 && parts(w).length <= 4 && parts(w).some((x) => L.gr.includes(x)) && P[w].n <= 9 && toks(w).every(([a, b]) => SOUND(a) === b);
   const pool = PICS.filter(ok), full = pool.filter((w) => readable(w, L.known)), n = zin.length >= 3 ? 4 : 6;
-  const src = full.length >= n * 2 ? full : full.concat(X.deal(pool.filter((w) => !full.includes(w)), 14 - full.length > 0 ? 14 - full.length : 0, 1, 'bij'));
+  const src = full.filter((w) => !P[w].x).length >= n * 2 ? full.filter((w) => !P[w].x) : full.concat(X.deal(pool.filter((w) => !full.includes(w)), 14 - full.length > 0 ? 14 - full.length : 0, 1, 'bij'));
   const it = L.gr.length > 2 ? balanced(L, src, n, v) : balanced(L, src, n, v);
   X.names(it);
-  const some = it.some((w) => !readable(w, L.known));
-  h += X.sec(some ? 'Zeg het woord. Schrijf de letters die nog ontbreken.' : 'Zeg het woord. Schrijf in elk hokje één klank.', () => X.grid(it.map((w) => { const p = parts(w), given = p.map((x, i) => (L.known.includes(x) ? -1 : i)).filter((i) => i >= 0); return X.card(X.row(X.fig(P[w].p, 56) + X.sounds(p, given, { h: 42 }), 14), (W - 10) / 2, 68, 'padding:0 12px;'); }), 2));
+  const some = it.some((w) => printed(L, w).length);
+  h += X.sec(some ? 'Zeg het woord. Schrijf de letters die nog ontbreken.' : 'Zeg het woord. Schrijf in elk hokje één klank.', () => X.grid(it.map((w) => { const p = parts(w), given = printed(L, w); return X.card(X.row(X.fig(P[w].p, 56) + X.sounds(p, given, { h: 42 }), 14), (W - 10) / 2, 68, 'padding:0 12px;'); }), 2));
   if (zin.length >= 3) {
     const z = X.deal(zin, 3, v, 'zin', 1 + (zin.length > 5 ? 1 : 0)), pos = X.positions(rng, 3, 3);
-    h += X.sec('Lees de zin. Omcirkel het plaatje dat erbij hoort.', () => X.col(z.map(([s, w], i) => { const ws = s.replace(/[.,:?]/g, '').split(' '); const cand = PICS.filter((x) => !P[x].x && x !== w && !ws.includes(x) && !ws.some((q) => P[q] && same(q, x)) && !same(x, w) && toks(x).length <= 4 && (snds(x)[0] === snds(w)[0] || snds(x).some((q) => VOW.has(q) && snds(w).includes(q)))); const o = X.place(rng, w, X.deal(cand, 2, v, s), pos[i]); return X.card(X.row(X.num(i) + `<div style="width:372px;display:flex">${X.t(s, 22)}</div>` + X.pick(o.opts.map((q) => ({ html: X.fig(P[q].p, 44), text: q })), o.right, { h: 54, minW: 64, pad: 2, gap: 9, cls: 'nl-pos', calc: `zinprent:${s}` }), 10), W, 62, 'padding:0 12px;'); }).join(''), 6));
+    h += X.sec('Lees de zin. Omcirkel het plaatje dat erbij hoort.', () => X.col(z.map(([s, w], i) => { const ws = s.replace(/[.,:?]/g, '').split(' '); const cand = PICS.filter((x) => !P[x].x && x !== w && !(PAST_OOK[s] || []).includes(x) && !ws.includes(x) && !ws.some((q) => P[q] && same(q, x)) && !same(x, w) && toks(x).length <= 4 && (snds(x)[0] === snds(w)[0] || snds(x).some((q) => VOW.has(q) && snds(w).includes(q)))); const o = X.place(rng, w, X.deal(cand, 2, v, s), pos[i]); return X.card(X.row(X.num(i) + `<div style="width:372px;display:flex">${X.t(s, 22)}</div>` + X.pick(o.opts.map((q) => ({ html: X.fig(P[q].p, 44), text: q })), o.right, { h: 54, minW: 64, pad: 2, gap: 9, cls: 'nl-pos', calc: `zinprent:${s}` }), 10), W, 62, 'padding:0 12px;'); }).join(''), 6));
   } else h += X.sec('Luister goed. Omcirkel wat je hoort.', () => listenRows(L, rng, v, L.n === 1 ? 2 : 4));
-  const d = L.n === 1 ? X.rot(['k', 'ik', 'i', 'ik'], v) : (() => { const seen = new Set((X.page().printed.join(' ') + ' zin woord letter hokje zeg lees').toLowerCase().split(/[^a-z]+/)), f = (l) => l.filter((w) => w.length > (L.n === 2 ? 1 : 2) && !it.includes(w) && !seen.has(w)), a = f(fresh(L)); return X.deal(a.length >= 4 ? a : a.concat(f(words(L)).filter((w) => !a.includes(w))).slice(0, 6), 4, v, 'dictee'); })();
+  const d = L.n === 1 ? X.rot(['k', 'ik', 'i', 'ik'], v) : (() => { const seen = new Set((X.page().printed.join(' ') + ' zin woord letter hokje zeg lees').toLowerCase().split(/[^a-z]+/)), f = (l) => l.filter((w) => byEar(L, w) && w.length > (L.n === 2 ? 1 : 2) && !it.includes(w) && !seen.has(w)), a = f(fresh(L)); return X.deal(a.length >= 4 ? a : a.concat(f(words(L)).filter((w) => !a.includes(w))).slice(0, 6), 4, v, 'dictee'); })();
   X.readAloud('Dictee', d.map((w, i) => `${i + 1}. ${w}`).join('   '));
   h += X.sec('Luister goed. Schrijf wat je hoort.', () => { X.pushKey('3a', d.join(', ')); return X.grid(d.map((w, i) => X.row(`<span class="nl-t" data-dk-box style="font-size:16px;line-height:20px;width:14px;color:${X.T.teal}">${i + 1}</span>` + X.lines(1, { w: (W - 60) / 2, h: 50, write: w }), 6)), 2, 5); });
   return h;
@@ -183,11 +196,14 @@ function balanced(L, src, n, v) {
   return out;
 }
 
+/** pictures that would also suit a sentence: never offered beside it */
+const PAST_OOK = { 'de uil zit op het dak.': ['huis'] };
+
 const LEVEL = { 1: level1, 2: level2, 3: level3 };
-const AIM = { 1: (L) => `Het kind hoort ${list(L.gr)} in woorden, herkent de letters tussen andere letters en schrijft ze.`, 2: (L) => `Het kind hoort waar of welke klank het is, leest woorden met ${list(L.gr)} en schrijft ze over.`, 3: (L) => `Het kind hakt een woord in klanken, schrijft het zelf en leest zinnen met ${list(L.gr)}.` };
+const AIM = { 1: (L) => `Het kind hoort ${list(L.gr)} in woorden, herkent de letters tussen andere letters en schrijft ze.`, 2: (L) => `Het kind hoort welke klank het is en waar die klank staat, leest woorden met ${list(L.gr)} en schrijft ze over.`, 3: (L) => (L.n < 4 ? `Het kind hakt een woord met ${list(L.gr)} in klanken en schrijft het zelf.` : `Het kind hakt een woord in klanken, schrijft het zelf en leest zinnen met ${list(L.gr)}.`) };
 const HINT = { 1: 'Zeg een woord langzaam en rek de klank: mmmaan. Bij k, p, t, b en d kan dat niet: die zeg je kort.', 2: 'Laat het kind het woord zeggen en bij elke klank een vinger opsteken. Zo hoort het of de klank vooraan of achteraan zit.', 3: 'Zeg het woord, hak het samen in klanken en laat het kind bij elk hokje één klank zeggen. Een klank van twee letters krijgt een breed hokje.' };
 function build(n, { difficulty }, ctx) {
   const L = lesson(n), short = `de letters ${list(L.gr)}`;
   return X.buildPage('letters', { stage: 0, short, known: L.known.join(' '), sign: true, root: { minH: 726 }, fn: ({ level, v }, rng) => { SEEN = new Set(L.gr.map((g) => B.SLEUTEL[g])); TOOK = new Set(); for (const s of B.WEET[n] || []) X.note(s); return LEVEL[level](L, rng, v); }, aim: () => AIM[difficulty](L), hint: HINT[difficulty] }, { difficulty }, ctx, {});
 }
-module.exports = { build, ORDER, lesson, words, fresh, hears, parts, snds, toks, readable, near, VOW, TWEE, SOUND, list, same, klank, D1, LEV };
+module.exports = { printed, byEar, build, ORDER, lesson, words, fresh, hears, parts, snds, toks, readable, near, VOW, TWEE, SOUND, list, same, klank, D1, LEV };

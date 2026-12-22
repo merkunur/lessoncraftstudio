@@ -44,20 +44,24 @@
    "K:take-away"
   ],
   [
-   "fr1-nombres-jusqu-a-10",
-   "1:make-10#nombres-jusqu-a-10"
-  ],
-  [
-   "fr1-calculer-jusqu-a-20",
-   "1:doubles-halves"
+   "frk-composer-decomposer",
+   "K:number-bonds-k#composer-decomposer-6"
   ],
   [
    "fr1-tables-addition",
    "1:fluency-within-20#tables-addition"
   ],
   [
+   "fr1-tables-addition",
+   "1:missing-number-equations"
+  ],
+  [
    "fr2-tables-addition",
    "1:fluency-within-20#tables-addition-2"
+  ],
+  [
+   "fr2-tables-addition",
+   "1:doubles-halves#tables-addition"
   ],
   [
    "fr2-tables-addition",
@@ -82,16 +86,16 @@
    "2:expanded-form-digit-value#nombres-jusqu-a-1000"
   ],
   [
+   "fr2-nombres-jusqu-a-1000",
+   "2:round-to-ten"
+  ],
+  [
    "fr2-calcul-pose-1000",
    "2:hundred-more-less"
   ],
   [
    "fr3-nombres-jusqu-a-10000",
    "3:compare-4-digit"
-  ],
-  [
-   "fr3-nombres-jusqu-a-10000",
-   "3:rounding"
   ]
  ],
  "multiplication-facts": [
@@ -106,14 +110,6 @@
   [
    "fr2-multiplication",
    "3:times-tables"
-  ],
-  [
-   "fr3-tables-multiplication",
-   "3:times-tables#tables-multiplication-2"
-  ],
-  [
-   "fr3-tables-multiplication",
-   "3:times-tables#tables-multiplication-3"
   ],
   [
    "fr3-tables-multiplication",

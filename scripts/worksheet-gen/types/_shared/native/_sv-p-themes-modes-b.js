@@ -5,13 +5,17 @@
  */
 'use strict';
 module.exports.make = (B, K) => {
-  const N = B.ny, { A, W, T, cell, optCell, fit, pairs, grid, glue, shuffled, orderOf, lines, across, countRows, frame, ringRow, noOf, sideOf, pairRng, pick, spots, nth } = K;
+  const N = B.ny, { A, W, T, cell, optCell, fit, ROW, arrow, grid, glue, shuffled, orderOf, lines, across, countRows, frame, ringRow, noOf, sideOf, pairRng, pick, spots, nth } = K;
   const page = (title, html, meta, parts) => K.page(N.lbl, title, html, meta, parts), ws = (l) => N.lista(l.map((x) => x.w));
   const stack = (inner, gap = 14) => `<div style="display:flex;flex-direction:column;gap:${gap}px;width:${W}px">${inner}</div>`;
   const box = (inner, h, attrs = '', st = '') => cell(inner, `height:${h}px;width:${W}px;padding:8px;${st}`, attrs);
   const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
-  /** pairs of a safe and an unsafe picture: level 1 one pair, 2 two, 3 three */
-  const safePairs = (P, lv, ctx, salt) => { const v = noOf(ctx), n = P.length, L = lv === 1 ? [P[(v - 1) % n]] : lv === 2 ? nth([[0, 1], [1, 2], [2, 0], [1, 0], [0, 2]], ctx, 1, -1).map((i) => P[i]) : nth([[0, 1, 2], [2, 0, 1], [1, 2, 0], [0, 2, 1], [2, 1, 0]], ctx, 1, -1).map((i) => P[i]), at = lv === 1 ? [[0, 1, 1, 0, 0][(v - 1) % 5]] : spots(ctx, salt + lv, L.length, 2); return { L, html: pairs(L.map((r, i) => ({ opts: K.withRight(r.ok, [r.no], at[i]) })), { v }) }; };
+  /** the pictures in the order they are printed, never in the order of the answer */
+  const kort = (cards) => N.kort(cards.map((c) => c.w).join(', '));
+  /** a row: a place or a scene at the left, an arrow, the choices at the right */
+  const frameRow = (scene, opts, i, h, sw, v) => { const n = opts.length, ow = Math.floor((W - 22 - sw - 40 - (n + 1) * 10) / n); return `<div class="vk-row" data-vk-row="${i}" data-vk-need="1" data-svp-place="${scene}" style="height:${h}px;${ROW};gap:10px">${cell(fit(scene, sw - 16, h - 38, v), `width:${sw}px;flex-shrink:0;padding:6px`)}<div style="align-self:center">${arrow(40)}</div>${opts.map((o, j) => optCell(fit(o.p, ow - 16, h - 40, v + j * 2), j, o, 'flex:1 1 0;padding:6px')).join('')}</div>`; };
+  /** one large scene and two big choices under it */
+  const sceneAnd = (scene, opts, v) => `<div data-svp-place="${scene}" style="width:${W}px">${cell(fit(scene, W - 24, 372, v), 'height:396px;padding:8px')}</div><div class="vk-row" data-vk-row="0" data-vk-need="1" style="height:330px;gap:14px;width:${W}px">${opts.map((o, j) => optCell(fit(o.p, 300, 306, v + j * 2), j, o, 'flex:1 1 0;padding:8px')).join('')}</div>`;
 
   /* ---------------- drawings that belong to one page */
   const REN = require('./_sv-p-themes-ren.js');
@@ -25,14 +29,13 @@ module.exports.make = (B, K) => {
     const deer = (k, x, y, s) => G(x, y, s, `<g transform="translate(${k === 'kalv' ? '-192 -528' : '-342 -486'})">${REN[k]}</g>`), at = { var: () => deer('simle', 164, 160, 0.33) + deer('kalv', 74, 170, 0.33), sommar: () => deer('simle', 128, 166, 0.36), host: () => deer('simle', 74, 146, 0.24) + deer('simle', 188, 146, 0.24) + deer('simle', 130, 172, 0.28), vinter: () => deer('simle', 128, 168, 0.36) }[id];
     return `<div data-svp-ren="${id}" style="position:relative;width:${w}px;height:${h}px;border-radius:8px;overflow:hidden">${A.raw(bg + at(), w, h, '0 0 250 180')}</div>`;
   };
-  /** the fire, the rope on the ground and the people round it. h = 690 or 338 */
-  const brasa = (h, out, inn, row, v) => {
-    const big = h > 500, cy = big ? 410 : 230, rx = big ? 205 : 176, ry = big ? 150 : 100, fs = big ? 3 : 1.9, kh = big ? 156 : 118, kw = Math.round(kh * 0.8);
-    const O = big ? [[185, 210], [560, 250], [90, 640], [500, 712]] : [[146, 126], [604, 150], [80, 338], [560, 312]], I = big ? [[212, 480], [462, 482]] : [[232, 284], [442, 286]], AD = big ? [[72, 262], [622, 640]] : [[52, 194], [636, 334]];
-    const bg = A.R(0, 0, 675, h, '#51628A', 0, 0) + A.F(`M0,${big ? 120 : 60} Q170,${big ? 96 : 44} 340,${big ? 118 : 60} T675,${big ? 108 : 52} L675,${h} L0,${h} Z`, '#8FB47C', 0) + `<ellipse cx="337" cy="${cy}" rx="${rx}" ry="${ry}" fill="#C9B27C" stroke="${A.OUT}" stroke-width="11"/><ellipse cx="337" cy="${cy}" rx="${rx}" ry="${ry}" fill="none" stroke="#F2784B" stroke-width="6" stroke-dasharray="16 7"/>` + A.fire(337, cy + (big ? 40 : 26), fs) + AD.map(([x, y], i) => A.G(x, y + (big ? 10 : 6), (kh / 74) * 1, A.big(i * 2 + v, 0, { y: 0, s: 1 }))).join('');
-    const spot = ([x, y], ok, j) => `<div data-vk-opt="${j}" data-vk-w="${ok ? N.brasa.ok : N.brasa.no}"${ok ? ' data-vk-right="1"' : ''} style="position:absolute;left:${x - Math.round(kw / 2)}px;top:${y - kh + 14}px;width:${kw}px;height:${kh}px;line-height:0">${A.svg(kw, kh, '-29.6 -70 59.2 74', A.kid(v + j * 3, 0, { y: 0, s: 1 }))}</div>`;
-    const list = [...[0, 3, 1, 2].slice(0, out).map((i) => [O[(i + v) % 4], true]), ...I.slice(0, inn).map((p) => [p, false])].sort((a, b) => a[0][1] - b[0][1]);
-    return `<div data-vk-row="${row}" data-vk-need="${out}" data-dk-box style="position:relative;width:${W}px;height:${h}px;border-radius:12px;overflow:hidden">${A.raw(bg, W, h, `0 0 675 ${h}`)}${list.map(([p, ok], j) => spot(p, ok, j)).join('')}</div>`;
+  /**
+   * the fire, the rope round it and what lies there: 675 x 740. Nobody is ever drawn inside the rope: a small child copies what a
+   * happy child in a picture does. people: [[x, y of the feet, scale]] (an adult and a child hand in hand), things: [{ x, y, svg }]
+   */
+  const eld = ({ cx, cy, rx, ry, fs, band = 24, people = [], v = 0, sky = 110 }) => {
+    const oval = (st, w, x = '') => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="none" stroke="${st}" stroke-width="${w}"${x}/>`;
+    return A.R(0, 0, W, 740, '#C9D6EA', 0, 0) + A.F(`M0,${sky} Q170,${sky - 24} 340,${sky - 2} T675,${sky - 12} L675,740 L0,740 Z`, '#DDEDCB', 0) + `<g data-svp-rope="${cx},${cy},${rx},${ry}"><ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="#EADFC0"/>${oval(A.OUT, band + 6)}${oval('#FFFFFF', band)}${oval('#C9B27C', 3, ' stroke-dasharray="14 12"')}</g>` + A.fire(cx, cy + fs * 14, fs) + people.map(([x, y, s], i) => `<g data-svp-person="${x},${y}">${A.G(x, y, s, A.hands(v + i * 2, { warm: true }))}</g>`).join('');
   };
   /** building blocks seen from the front: k = square, l = long, t = roof, b = bridge */
   const blockSvg = (t, x, y, c, u) => { const X = x * u, Y = -(y + 1) * u, w = (t === 'l' || t === 'b' ? 2 : 1) * u, d = u * 0.16, top = `M${X},${Y} l${d},${-d} h${w} l${-d},${d} Z`, side = `M${X + w},${Y} l${d},${-d} v${u} l${-d},${d} Z`, C = A.block[c], shade = `<path d="${side}" fill="#3A3530" fill-opacity=".22"/>`;
@@ -58,42 +61,58 @@ module.exports.make = (B, K) => {
       const X = N.ratt, v = noOf(ctx), S = X.S;
       if (lv === 3) { const L = nth([[0, 2, 3, 1], [4, 5, 0, 2], [1, 3, 5, 4], [2, 0, 4, 3], [5, 1, 2, 0]], ctx, 1, -1).map((i) => S[i]); return page(X.t, `<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;width:${W}px">${L.map((x, j) => cell(fit(x.p, 150, 112, v + j), `height:128px;padding:6px;background:${T.cream}`, `data-svp-thing="${x.w}"`)).join('')}</div>` + frame(596), { bilder: L.map((x) => x.w) }, { how: X.how3, read: X.read3(ws(L)), key: X.key3, talk: X.talk, think: X.think }); }
       const L = lv === 1 ? nth([[0, 1, 2, 3], [2, 0, 3, 1], [1, 3, 0, 2], [3, 2, 1, 0], [0, 3, 2, 1]], ctx, 1, -1).map((i) => S[i]) : nth([[0, 1, 2, 3, 4, 5], [5, 2, 0, 4, 1, 3], [3, 4, 5, 0, 2, 1], [1, 5, 4, 2, 3, 0], [4, 0, 3, 5, 1, 2]], ctx, 1, -1).map((i) => S[i]);
-      return page(X.t, grid(L, { cols: 2, under: 'heart', v }), { bilder: L.map((x) => x.w) }, { how: X.how, read: X.read(ws(L)), key: X.key, talk: X.talk, think: X.think });
+      return page(X.t, grid(L, { cols: 2, under: 'heart', v }), { bilder: L.map((x) => x.w) }, { how: lv === 1 ? X.how : X.how2, read: X.read(ws(L), lv), key: X.key, talk: X.talk, think: X.think });
     },
     lucia(lv, rng, ctx) {
       const X = N.lucia, v = noOf(ctx), R = lv === 1 ? nth([[['ljus', 2], ['ljus', 3]], [['ljus', 3], ['ljus', 1]], [['ljus', 1], ['ljus', 2]], [['ljus', 2], ['ljus', 1]], [['ljus', 3], ['ljus', 2]]], ctx, 1, -1) : lv === 2 ? nth([[['ljus', 4], ['stjarna', 3]], [['ljus', 5], ['stjarna', 2]], [['ljus', 3], ['stjarna', 5]], [['ljus', 2], ['stjarna', 4]], [['ljus', 4], ['stjarna', 5]]], ctx, 1, -1) : nth([[['ljus', 5], ['stjarna', 2], ['ljus', 4]], [['ljus', 3], ['stjarna', 4], ['ljus', 5]], [['ljus', 4], ['stjarna', 3], ['ljus', 2]], [['ljus', 2], ['stjarna', 5], ['ljus', 3]], [['ljus', 5], ['stjarna', 4], ['ljus', 1]]], ctx, 1, -1);
       const html = countRows(R.map(([k, n], i) => ({ n, w: X[k], html: (w, h) => { const tw = Math.min(Math.floor((w - (n - 1) * 6) / n), Math.floor(h * 0.6)); return Array.from({ length: n }, (_, j) => A.tarna(v + i * 3 + j, k, tw, h)).join(''); } })), { of: lv === 1 ? 4 : 5 });
-      return page(X.t, html, { rader: R.map((r) => r.join(' ')) }, { how: X.how, read: R.map(([k]) => X.read[k]), key: R.map(([k, n]) => `${n} ${k === 'stjarna' && n === 1 ? X.enstjarna : X[k]}`), talk: X.talk, think: X.think });
+      return page(X.t, html, { rader: R.map((r) => r.join(' ')) }, { how: X.how, read: R.map(([k], i) => X.read(k, i)), key: R.map(([k, n]) => `${n} ${k === 'stjarna' && n === 1 ? X.enstjarna : X[k]}`), talk: X.talk, think: X.think });
     },
     gran(lv, rng, ctx) {
       const X = N.gran, n = lv + 2, k = nth([[1, 1, 1, 1, 1], [1, 2, 1, 2, 1], [2, 1, 3, 2, 3]][lv - 1], ctx, 1, -1), R = pairRng(ctx, 'gran' + lv + noOf(ctx)), kinds = R.shuffle(Object.keys(X.namn)).slice(0, n), down = R.shuffle(kinds.slice()).slice(0, k), left = n - k;
-      const px = k === 1 ? 170 : k === 2 ? 150 : 124;
-      const html = `<div style="display:flex;gap:14px;width:${W}px;height:618px">${cell(gran(kinds, 420, 598), 'flex:1 1 auto;padding:8px', `data-svp-tree="${n}"`)}<div style="width:212px;display:flex;flex-direction:column;justify-content:flex-end">${cell(down.map((d) => `<div data-svp-down="${d}">${A.raw(A.PYNT[d](), px, px, '-18 -20 36 38')}</div>`).join(''), 'height:520px;flex-direction:column;gap:6px;padding:8px;background:#EBD3AE;border:9px solid #C99763')}</div></div>` + box(ringRow(5, 62, 26), 108, `data-svp-count="${left}" data-svp-of="5" data-svp-thing="kvar"`);
-      return page(X.t, html, { pynt: kinds, bort: down }, { how: X.how, read: X.read, key: X.key(left, N.lista(down.map((d) => X.namn[d]))), talk: X.talk, think: X.think });
+      const px = k === 1 ? 170 : k === 2 ? 150 : 124, th = lv === 1 ? 740 : 618; // three years: one thing to do, no rings to count with
+      const html = `<div style="display:flex;gap:14px;width:${W}px;height:${th}px">${cell(gran(kinds, lv === 1 ? 430 : 420, th - 20), 'flex:1 1 auto;padding:8px', `data-svp-tree="${n}"`)}<div style="width:212px;display:flex;flex-direction:column;justify-content:flex-end">${cell(down.map((d) => `<div data-svp-down="${d}">${A.raw(A.PYNT[d](), px, px, '-18 -20 36 38')}</div>`).join(''), 'height:520px;flex-direction:column;gap:6px;padding:8px;background:#EBD3AE;border:9px solid #C99763')}</div></div>` + (lv === 1 ? '' : box(ringRow(5, 62, 26), 108, `data-svp-count="${left}" data-svp-of="5" data-svp-thing="kvar"`));
+      return page(X.t, html, { pynt: kinds, bort: down }, { how: lv === 1 ? X.how1 : X.how, read: lv === 1 ? X.read1 : X.read, key: X.key(left, N.lista(down.map((d) => X.namn[d]))), talk: X.talk, think: X.think });
     },
-    svamp(lv, rng, ctx) { const X = N.svamp, S = safePairs(lv === 1 ? X.P.slice(0, 2) : X.P, lv, ctx, 'svamp'); return page(X.t, S.html, { bilder: S.L.map((r) => r.ok.w) }, { how: X.how, read: X.read, key: S.L.map((r) => cap(r.ok.w)), talk: X.talk, think: X.think }); },
+    svamp(lv, rng, ctx) {
+      const X = N.svamp, v = noOf(ctx), djur = X.djur[(v + 1) % 2];
+      if (lv === 3) { const O = orderOf(3, ctx, 1, 2); return page(X.t, glue(shuffled(X.steg, O), 3, { v }), { ordning: O }, { how: N.cut2, read: [...X.read[3], X.regel], key: X.steg.map((x) => x.w), talk: X.talk3, think: X.think }); }
+      const at = lv === 1 ? [[0, 1, 1, 0, 1][(v - 1) % 5]] : spots(ctx, 'svamp2', 2, 2), R = [[X.bild, X.vuxen, djur], [X.hander, X.tval, X.boll]].slice(0, lv).map(([b, ok, no], i) => [b, K.withRight(ok, [no], at[i])]);
+      return page(X.t, lv === 1 ? sceneAnd(R[0][0], R[0][1], v) : stack(R.map(([b, o], i) => frameRow(b, o, i, 363, 268, v)).join('')), { val: R.map((r) => r[1].map((o) => o.w).join(' / ')) }, { how: X.how[lv], read: [...X.read[lv], X.regel], key: lv === 1 ? X.vuxen.w : R.map((r) => r[1].find((o) => o.right).w), talk: X.talk, think: X.think });
+    },
     brasa(lv, rng, ctx) {
-      const X = N.brasa, v = noOf(ctx), P = lv === 1 ? [[2, 1]] : lv === 2 ? [[3, 2]] : nth([[[2, 1], [3, 1]], [[3, 2], [2, 2]], [[2, 2], [2, 1]], [[3, 1], [2, 2]], [[2, 1], [3, 2]]], ctx, 1, -1), h = P.length === 1 ? 740 : 363;
-      return page(X.t, stack(P.map(([a, b], i) => brasa(h, a, b, i, v + i)).join('')), { plan: P.map((p) => p.join('-')), blad: v }, { how: X.how, read: X.read, key: P.map(([a, b]) => X.key(a, b)), talk: X.talk, think: X.think });
+      const X = N.brasa, v = noOf(ctx), inne = X.inne[(v + 1) % 2], parts = { how: X.how[lv], read: X.read[lv](inne), key: X.key[lv](inne), talk: X.talk[lv], think: X.think };
+      const at = (x, y, p, px, attrs = '') => `<div${attrs} style="position:absolute;left:${x - Math.round(px / 2)}px;top:${y - Math.round(px / 2)}px;width:${px}px;height:${px}px;line-height:0;display:flex;align-items:center;justify-content:center">${fit(p, px - 6, px - 6)}</div>`;
+      if (lv === 1) {
+        const P = nth([[0, 2, 3], [1, 2, 4], [0, 1, 3], [2, 3, 4], [0, 1, 4]], ctx, 1, -1).map((i) => [[118, 250, 1.6], [337, 208, 1.5], [556, 250, 1.6], [76, 728, 1.5], [598, 728, 1.5]][i]);
+        return page(X.t, `<div class="vk-cell" data-dk-box data-vk-open="1" data-svp-fire="1" style="position:relative;width:${W}px;height:740px;padding:0;overflow:hidden">${A.raw(eld({ cx: 337, cy: 424, rx: 262, ry: 168, fs: 3.6, band: 36, people: P, v }), W - 4, 736, '0 0 675 740')}</div>`, { grupper: P.length, blad: v }, parts);
+      }
+      if (lv === 2) {
+        const I = nth([[176, 400], [500, 408], [470, 330], [206, 330], [190, 440]], ctx, 1, -1), ute = nth([[0, 1, 2], [2, 0, 1], [1, 2, 0], [0, 2, 1], [1, 0, 2]], ctx, 1, -1).map((i) => X.ute[i]), O = nth([[[100, 640], [337, 668], [575, 640]], [[90, 610], [300, 670], [560, 660]], [[120, 660], [380, 668], [590, 610]], [[84, 640], [290, 668], [520, 672]], [[150, 668], [400, 668], [596, 640]]], ctx, 1, -1);
+        const P = v % 2 ? [[112, 236, 1.45], [566, 236, 1.45]] : [[128, 230, 1.45], [337, 178, 1.3], [560, 236, 1.45]], L = [{ ...inne, right: true, at: I }, ...ute.map((x, i) => ({ ...x, at: O[i] }))].sort((a, b) => a.at[0] - b.at[0]);
+        return page(X.t, `<div data-vk-row="0" data-vk-need="1" data-dk-box data-svp-fire="1" style="position:relative;width:${W}px;height:740px;border-radius:12px;overflow:hidden">${A.raw(eld({ cx: 337, cy: 390, rx: 268, ry: 158, fs: 2.7, band: 22, people: P, v }), W, 736, '0 0 675 736')}${L.map((x, j) => at(x.at[0], x.at[1], x.p, 112, ` data-vk-opt="${j}" data-vk-w="${x.w}" data-svp-at="${x.at}"${x.right ? ' data-vk-right="1"' : ''}`)).join('')}</div>`, { inne: inne.w, ute: ute.map((x) => x.w), blad: v }, parts);
+      }
+      const C = nth([[337, 232], [250, 250], [420, 240], [330, 520], [240, 500]], ctx, 1, -1), sida = nth([1, -1, -1, 1, 1], ctx, 1, -1), T0 = [C[0] + sida * 114, C[1] + 22];
+      return page(X.t, frame(740, { inner: A.raw(eld({ cx: C[0], cy: C[1], rx: 206, ry: 124, fs: 2.3, band: 18, v, sky: 90 }), W - 6, 734, '0 0 675 740') + at(T0[0], T0[1], inne.p, 84, ` data-svp-inne="${inne.w}" data-svp-at="${T0}"`) }).replace('data-vk-draw="1"', 'data-vk-draw="1" data-svp-fire="1"'), { inne: inne.w, blad: v }, parts);
     },
     krans(lv, rng, ctx) {
       const X = N.krans, F0 = nth([['prastkrage', 'blaklint', 'klover'], ['smorblomma', 'blad', 'prastkrage'], ['klover', 'prastkrage', 'smorblomma'], ['blaklint', 'smorblomma', 'blad'], ['blad', 'klover', 'blaklint']], ctx, 1, -1), [a, b, c] = F0, g = noOf(ctx) % 3;
       const mk = (u, n, gaps) => ({ u, n, gaps, list: Array.from({ length: n }, (_, i) => u[i % u.length]) });
-      const L = lv === 1 ? [mk([a, b], 8, [[4, 7], [3, 6], [2, 7]][g])] : lv === 2 ? [mk([a, b], 8, [[3, 6], [4, 7], [2, 5]][g]), mk([c, a, a], 9, [[4, 6], [3, 8], [5, 7]][g])] : [mk([a, b, c], 9, [[4, 6, 8], [3, 5, 7], [4, 6, 7]][g]), mk([b, a, c], 9, [[3, 5, 7], [4, 6, 8], [3, 7, 8]][g])];
+      const L = lv === 1 ? [mk([a, b], 8, [[4, 7], [5, 6], [4, 5]][g])] : lv === 2 ? [mk([a, b], 8, [[4, 7], [5, 6], [4, 5]][g]), mk([c, a, a], 9, [[6, 8], [6, 7], [7, 8]][g])] : [mk([a, b, c], 12, [[6, 8, 10], [7, 9, 11], [6, 9, 10]][g]), mk([b, a, c], 12, [[7, 8, 11], [6, 9, 11], [8, 9, 10]][g])]; // two whole units stand before the first gap
       const html = L.length === 1 ? box(krans(L[0].list, L[0].gaps, 660), 740) : `<div class="vk-cell vk-white" data-dk-box style="position:relative;width:${W}px;height:740px;display:block">${L.map((x, i) => `<div style="position:absolute;left:${i ? 270 : 6}px;top:${i ? 336 : 4}px">${krans(x.list, x.gaps, 394)}</div>`).join('')}</div>`;
-      return page(X.t, html, { kransar: L.map((x) => x.u.join('')), luckor: L.map((x) => x.gaps.join('')) }, { how: X.how, read: L.map((x) => X.read(N.lista(x.u.map((k) => X.namn[k])))).concat(X.read2), key: L.map((x) => x.gaps.map((i) => X.namn[x.list[i]]).join(', ')), talk: X.talk, think: X.think });
+      return page(X.t, html, { kransar: L.map((x) => x.u.join('')), luckor: L.map((x) => x.gaps.join('')) }, { how: X.how + (lv === 1 ? X.how1 : ''), read: L.map((x, i) => X.read(x.list.slice(0, x.gaps[0]).map((k) => X.namn[k]).join(', '), L.length > 1 ? X.nr[i] : '')).concat(X.read2), key: L.map((x) => x.gaps.map((i) => X.namn[x.list[i]]).join(', ')), talk: X.talk, think: X.think });
     },
     ren(lv, rng, ctx) {
       const X = N.ren, S = (lv === 1 ? nth([[1, 3], [3, 1], [0, 3], [1, 0], [3, 0]], ctx, 1, -1) : lv === 2 ? nth([[0, 1, 3], [1, 2, 3], [3, 0, 1], [0, 2, 3], [0, 1, 2]], ctx, 1, -1) : [0, 1, 2, 3]).map((i) => X.S[i]);
-      const right = lv === 1 ? (noOf(ctx) % 2 ? [S[1], S[0]] : [S[0], S[1]]) : across(S, ctx);
+      const right = across(S, ctx);
       const html = lines(S.map((x) => ({ id: x.id, html: (w, h) => `<div style="display:flex;flex-direction:column;align-items:center;gap:4px">${fit(x.ikon, w, Math.min(150, h - 40))}${K.word(x.w)}</div>` })), right.map((x) => ({ id: x.id, html: (w, h) => renScene(x.id, w, h) })), { leftW: 190, rightW: 372 });
       return page(X.t, html, { arstider: S.map((x) => x.id), plats: right.map((x) => x.id) }, { how: X.how, read: [X.read, ...S.map((x) => x.sag)], key: S.map((x) => x.key), talk: X.talk, think: X.think });
     },
     krok(lv, rng, ctx) {
       const X = N.krok, v = noOf(ctx), n = lv + 1, rest = pick(ctx, 'krok' + lv, X.M.filter((m) => lv < 3 || !/bilen|tulpan/.test(m.w)), lv === 3 ? 2 : n), S = lv === 3 ? pairRng(ctx, 'krok3x' + v).shuffle([...X.like[(v - 1) % 2], ...rest]) : rest;
-      const right = lv === 1 ? (v % 2 ? [S[1], S[0]] : S.slice()) : across(S, ctx);
+      const right = across(S, ctx);
       const dir = lv === 1 ? 'flex-direction:column;' : '', size = (w, h) => (lv === 1 ? Math.min(w, Math.floor(h / 2) - 6) : Math.min(Math.floor(w * 0.5), h));
-      const html = lines(S.map((x, i) => ({ id: x.w, html: (w, h) => { const px = size(w, h); return `<div style="display:flex;${dir}gap:8px;align-items:center">${A.raw(A.kid(v + i * 2, 0, { y: 0, s: 1 }), px, px, '-24 -70 48 48')}${fit(x.p, px, px)}</div>`; } })), right.map((x) => ({ id: x.w, html: (w, h) => { const px = size(w, h); return `<div style="display:flex;${dir}gap:6px;align-items:center">${lv === 1 ? fit('p:krok', px, px) + fit(x.p, px, px) : fit(x.p, px, px) + fit('p:krok', px, px)}</div>`; } })), { leftW: 286, rightW: 286 });
+      const html = lines(S.map((x, i) => ({ id: x.w, html: (w, h) => { const px = size(w, h); return `<div style="display:flex;${dir}gap:8px;align-items:center">${A.raw(A.kid(v + i * 2, 0, { y: 0, s: 1 }), px, px, '-27 -76 54 54')}${fit(x.p, px, px)}</div>`; } })), right.map((x) => ({ id: x.w, html: (w, h) => { const px = size(w, h); return `<div style="display:flex;${dir}gap:6px;align-items:center">${lv === 1 ? fit('p:krok', px, px) + fit(x.p, px, px) : fit(x.p, px, px) + fit('p:krok', px, px)}</div>`; } })), { leftW: 286, rightW: 286 });
       return page(X.t, html, { marken: S.map((x) => x.w), krokar: right.map((x) => x.w) }, { how: X.how, read: X.read(ws(S)), key: X.key, talk: X.talk, think: X.think });
     },
     fagelbord(lv, rng, ctx) {
@@ -103,19 +122,19 @@ module.exports.make = (B, K) => {
     },
     skal(lv, rng, ctx) {
       const X = N.skal, C = lv === 1 ? [X.S[0], X.S[1], X.S[3]] : X.S, O = orderOf(C.length, ctx, lv === 1 ? 1 : 5, lv), cards = shuffled(C, O); if (lv === 3) cards.splice([1, 3, 0, 4, 2][(noOf(ctx) - 1) % 5], 0, { ...X.plast, n: 0 });
-      return page(X.t, glue(cards, C.length, {}), { ordning: O }, { how: X.how + (lv === 3 ? X.how3 : ''), read: [X.read, ...C.map((x) => x.sag), ...(lv === 3 ? [X.read3] : [])], key: C.map((x) => x.w).concat(lv === 3 ? [X.key3] : []), talk: X.talk, think: X.think });
+      return page(X.t, glue(cards, C.length, {}), { ordning: O }, { how: (lv === 1 ? N.cut1 : N.cut2) + (lv === 3 ? X.how3 : ''), read: [X.read, kort(cards), ...(lv === 3 ? [X.read3] : [])], key: C.map((x, i) => x.w + (lv === 3 && i === C.length - 1 ? '. ' + X.key3 : '')), talk: X.talk, think: (lv === 1 ? N.efter(C.map((x) => x.sag)) : '') + X.think });
     },
     bana(lv, rng, ctx) {
       const X = N.bana, v = noOf(ctx), S = X.K, n = lv + 2;
       const L = lv === 1 ? nth([[0, 1, 2, 4], [6, 3, 0, 2], [1, 5, 4, 7], [2, 0, 6, 1], [3, 4, 1, 5]], ctx, 1, -1).map((i) => S[i]) : lv === 2 ? nth([[0, 1, 2, 3, 4, 6], [4, 5, 7, 6, 1, 2], [3, 0, 6, 7, 4, 5], [2, 4, 1, 0, 6, 7], [6, 3, 5, 4, 2, 0]], ctx, 1, -1).map((i) => S[i]) : nth([[0, 1, 2, 3, 4, 5, 6, 7], [4, 6, 1, 7, 0, 2, 5, 3], [7, 2, 5, 0, 6, 3, 1, 4], [3, 4, 0, 6, 2, 7, 1, 5], [5, 7, 3, 1, 4, 6, 0, 2]], ctx, 1, -1).map((i) => S[i]);
-      const parts = { how: X.how(X.tal[n]) + (lv === 3 ? X.how3 : ''), read: X.read(ws(L)), key: X.key, talk: X.talk, think: X.think };
-      if (lv === 1) return page(X.t, glue(L.map((x) => ({ ...x, n: 0 })), 3, { v, open: true }), { kort: L.map((x) => x.w) }, parts);
-      const rowsN = lv === 2 ? 4 : 5, cut = 34, gap = 10, cw = Math.floor((W - 2 * gap) / 3), h = Math.floor((740 - cut - (rowsN - 1) * gap - gap) / rowsN);
+      const parts = { how: X.how(X.tal[n], lv) + (lv === 3 ? X.how3 : ''), read: X.read(ws(L)), key: X.key, talk: X.talk, think: X.think };
+      if (lv === 1) return page(X.t, glue(L.map((x) => ({ ...x, n: 0 })), 3, { v, open: true, mix: true }), { kort: L.map((x) => x.w) }, parts);
+      const rowsN = lv === 2 ? 4 : 5, cut = 34, gap = 10, cw = lv === 2 ? Math.floor((W - 2 * gap) / 3) : 190, h = Math.floor((740 - cut - (rowsN - 1) * gap - gap) / rowsN);
       const slot = (i) => `<div class="vk-draw" data-dk-box data-svp-slot="${i}" style="height:${h}px;border-color:${T.teal}"><span style="position:absolute;left:6px;top:6px"><span class="vk-num" data-dk-box>${i}</span></span></div>`, mark = (p) => cell(fit(p, 100, h - 16), `height:${h}px;padding:6px;background:${T.cream}`, '', 'vk-cell');
-      const track = lv === 2 ? [mark('p:start'), slot(1), slot(2), slot(3), slot(4), mark('p:mal')] : [mark('p:start'), slot(1), slot(2), slot(3), slot(4), slot(5)];
+      const track = lv === 2 ? [mark('p:start'), slot(1), slot(2), slot(3), slot(4), mark('p:mal')] : [];
       const g3 = (inner) => `<div style="display:grid;grid-template-columns:repeat(3,${cw}px);gap:${gap}px;width:${W}px;justify-content:space-between">${inner}</div>`;
       const cards = L.map((x, j) => `<div class="vk-cell vk-white" data-dk-box data-svp-card="${x.w}" style="height:${h}px;border:2.5px dashed ${T.inkSoft};border-radius:4px;padding:5px">${fit(x.p, cw - 16, h - 14, v + j)}</div>`).join('');
-      return page(X.t, `<div data-svp-glue="${n}" data-svp-open="1" style="display:flex;flex-direction:column;gap:${gap / 2}px;width:${W}px">${g3(track.join(''))}<div style="display:flex;align-items:center;gap:8px;width:${W}px;height:${cut}px"><div style="flex:1 1 auto;border-top:3px dashed ${T.inkSoft}"></div>${K.scissors(28)}</div>${g3(cards + (lv === 3 ? `<div class="vk-cell vk-white" data-dk-box data-svp-own="1" style="height:${h}px;border:2.5px dashed ${T.inkSoft};border-radius:4px;padding:5px;position:relative"><div style="position:absolute;right:8px;top:8px">${fit('classroom/crayon', 56, 56)}</div></div>` : ''))}</div>`, { kort: L.map((x) => x.w) }, parts);
+      return page(X.t, `<div data-svp-glue="${n}" data-svp-open="1" style="display:flex;flex-direction:column;gap:${gap / 2}px;width:${W}px">${lv === 2 ? g3(track.join('')) : [[mark('p:start'), slot(1), slot(2)], [slot(3), slot(4), slot(5), cell(fit('p:mal', 66, h - 16), `height:${h}px;padding:3px;background:${T.cream}`)]].map((r, i) => `<div style="display:grid;grid-template-columns:${i ? '190px 190px 190px 75px' : '275px 190px 190px'};gap:${gap}px;width:${W}px">${r.join('')}</div>`).join('')}<div style="display:flex;align-items:center;gap:8px;width:${W}px;height:${cut}px"><div style="flex:1 1 auto;border-top:3px dashed ${T.inkSoft}"></div>${K.scissors(28)}</div>${g3(cards + (lv === 3 ? `<div class="vk-cell vk-white" data-dk-box data-svp-own="1" style="height:${h}px;border:2.5px dashed ${T.inkSoft};border-radius:4px;padding:5px;position:relative"><div style="position:absolute;right:8px;top:8px">${fit('classroom/crayon', 56, 56)}</div></div>` : ''))}</div>`, { kort: L.map((x) => x.w) }, parts);
     },
     bygg(lv, rng, ctx) {
       const X = N.bygg, d = nth(D[lv], ctx, 1, -1), w = Math.max(...d.map(([t, x]) => x + (t === 'l' || t === 'b' ? 2 : 1))), hh = Math.max(...d.map(([, , y]) => y + 1)), H = 570, u = Math.min(150, Math.floor((H - 50) / (hh + 0.2)), Math.floor((W - 70) / (w + 0.2))), bw = w * u + u * 0.2, x0 = (W - 20 - bw) / 2;
@@ -126,26 +145,26 @@ module.exports.make = (B, K) => {
     },
     matta(lv, rng, ctx) {
       const X = N.matta, O0 = nth([['kotte', 'lov', 'sten'], ['sten', 'ekollon', 'lov'], ['lov', 'sten', 'kotte'], ['ekollon', 'kotte', 'sten'], ['sten', 'lov', 'ekollon']], ctx, 1, -1), [a, b, c] = O0, h = 236;
-      const sq = (k, given) => (given ? cell(fit(X.N[k].p, 134, 170), `height:${h}px;padding:6px`, `data-svp-given="${k}"`) : `<div class="vk-draw" data-dk-box data-svp-want="${k}" style="height:${h}px"></div>`);
-      const R = lv === 1 ? [[[a, b], 3], [[c, a], 3], [[b, c], 3]] : [[lv === 2 ? [a, a, b] : [a, b, c], lv === 2 ? 7 : 7]];
-      const cells = lv === 1 ? R.flatMap(([u, g]) => Array.from({ length: 4 }, (_, i) => sq(u[i % 2], i < g))) : Array.from({ length: 12 }, (_, i) => sq(R[0][0][i % 3], i < R[0][1]));
+      const cols = lv === 1 ? 5 : 4, sq = (k, given) => (given ? cell(fit(X.N[k].p, lv === 1 ? 108 : 134, 170), `height:${h}px;padding:6px`, `data-svp-given="${k}"`) : `<div class="vk-draw" data-dk-box data-svp-want="${k}" style="height:${h}px"></div>`);
+      const R = lv === 1 ? [[[a, b], 4], [[c, a], 4], [[b, c], 4]] : [[lv === 2 ? [a, a, b] : [a, b, c], lv === 2 ? 7 : 7]];
+      const cells = lv === 1 ? R.flatMap(([u, g]) => Array.from({ length: 5 }, (_, i) => sq(u[i % 2], i < g))) : Array.from({ length: 12 }, (_, i) => sq(R[0][0][i % 3], i < R[0][1]));
       const nm = (k) => X.N[k].w, seq = (u, from, to) => Array.from({ length: to - from }, (_, i) => nm(u[(from + i) % u.length])).join(', ');
-      return page(X.t, K.gridBox(cells.join(''), 4, 12, 'data-svp-mat="1"'), { matta: R.map((r) => r[0].join('-')) }, { how: X.how, read: R.flatMap(([u, g]) => X.read(seq(u, 0, g))).filter((s, i, l) => l.indexOf(s) === i), key: R.map(([u, g]) => seq(u, g, lv === 1 ? 4 : 12)), talk: X.talk, think: X.think });
+      return page(X.t, K.gridBox(cells.join(''), cols, 12, 'data-svp-mat="1"'), { matta: R.map((r) => r[0].join('-')) }, { how: X.how, read: R.map(([u, g]) => X.read(seq(u, 0, g))), key: R.map(([u, g]) => seq(u, g, lv === 1 ? 5 : 12)), talk: X.talk, think: X.think });
     },
     bjorn(lv, rng, ctx) {
-      const X = N.bjorn, v = noOf(ctx), C = lv === 1 ? X.S.slice(0, 3) : X.S, O = orderOf(C.length, ctx, lv === 1 ? 1 : 5, lv + 1);
-      return page(X.t, glue(shuffled(C, O), lv === 3 ? 5 : C.length, { v, last: lv === 3 ? fit('classroom/crayon', 52, 52) : '' }), { ordning: O }, { how: X.how + (lv === 3 ? X.how3 : ''), read: [X.read, ...C.map((x) => x.sag), ...(lv === 3 ? [X.read3] : [])], key: C.map((x) => cap(x.w)), talk: X.talk, think: X.think });
+      const X = N.bjorn, v = noOf(ctx), C = lv === 1 ? X.S.slice(0, 3) : X.S, O = orderOf(C.length, ctx, lv === 1 ? 1 : 5, lv + 1), cards = shuffled(C, O);
+      return page(X.t, glue(cards, lv === 3 ? 5 : C.length, { v, last: lv === 3 ? fit('classroom/crayon', 52, 52) : '' }), { ordning: O }, { how: X.how[lv === 1 ? 1 : 2] + (lv === 3 ? X.how3 : ''), read: [X.read, kort(cards), ...(lv === 3 ? [X.read3] : [])], key: C.map((x) => cap(x.w)), talk: X.talk, think: (lv === 1 ? N.efter(C.map((x) => x.sag)) : '') + X.think });
     },
     flagga(lv, rng, ctx) {
       const X = N.flagga, v = noOf(ctx), pole = (inner, h) => `<div style="display:flex;align-items:flex-start;height:${h}px"><span style="display:block;width:9px;height:${h}px;background:#B07A48;border:2px solid ${T.ink};border-radius:5px;box-sizing:border-box"></span>${inner}</div>`, blank = (w) => `<div data-svp-own="1" style="line-height:0">${A.raw(`<rect x="2" y="2" width="316" height="196" fill="#FFFFFF" stroke="${T.coral}" stroke-width="4" stroke-dasharray="12 9"/>`, w, Math.round((w * 200) / 320), '0 0 320 200')}</div>`;
-      const kid = (j, h) => `<div style="align-self:flex-end;line-height:0">${A.svg(Math.round(h * 0.76), h, '-28 -70 56 74', A.kid(v + j * 2, 0, { y: 0, s: 1 }))}</div>`, own = (w, h, kh, j) => `${kid(j, kh)}<div style="width:4px"></div>${pole(blank(w), h - 22)}`;
+      const kid = (j, h) => `<div style="align-self:flex-end;line-height:0">${A.svg(Math.round(h * 0.76), h, '-30 -76 60 79', A.kid(v + j * 2, 0, { y: 0, s: 1 }))}</div>`, own = (w, h, kh, j) => `${kid(j, kh)}<div style="width:4px"></div>${pole(blank(w), h - 22)}`;
       const se = (w, h) => box(`<div style="align-self:flex-start">${A.flagSE(116, true)}</div><div style="width:18px"></div>${pole(A.flagSE(w, false), h - 22)}`, h, 'data-svp-flagga="se"'), sa = (w, h) => box(`<div style="align-self:flex-start">${A.samiFlag(116, true)}</div><div style="width:18px"></div>${pole(A.samiFlag(w, false), h - 22)}`, h, 'data-svp-flagga="sapmi"');
       const html = lv === 1 ? se(500, 363) + box(own(486, 363, 200, 0), 363) : lv === 2 ? se(520, 374) + `<div style="display:flex;gap:14px;width:${W}px">${[0, 1].map((j) => cell(own(212, 352, 130, j), 'flex:1 1 0;height:352px;padding:8px')).join('')}</div>` : [se, sa].map((f) => f(f === sa ? 284 : 336, 237)).join('') + box(own(330, 237, 186, 0), 237);
       return page(X.t, html, { blad: v }, { how: X.how[lv], read: X.read[lv], key: X.key[lv], talk: X.talk, think: X.think + (lv === 3 ? X.think3 : '') });
     },
     antal(lv, rng, ctx) {
       const X = N.antal, v = noOf(ctx), n = [10, 15, 20][lv - 1], r = n / 5, h = Math.floor((740 - (r - 1) * 12) / r), kw = Math.min(124, Math.floor((h * 80) / 154));
-      return page(X.t, `<div data-svp-figures="${n}" style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px 0;width:${W}px;place-items:center">${Array.from({ length: n }, (_, i) => `<div data-dk-box style="height:${h}px;display:flex;align-items:center;line-height:0">${A.outlineKid(i * 3 + v, kw, h)}</div>`).join('')}</div>`, { figurer: n, blad: v }, { how: X.how, read: X.read, key: X.key, talk: X.talk, think: X.think });
+      return page(X.t, `<div data-svp-figures="${n}" style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px 0;width:${W}px;place-items:center">${Array.from({ length: n }, (_, i) => `<div data-dk-box style="height:${h}px;display:flex;align-items:center;line-height:0">${A.outlineKid(i * 3 + v, kw, h)}</div>`).join('')}</div>`, { figurer: n, blad: v }, { how: X.how + (lv === 1 ? X.how1 : ''), read: X.read, key: X.key, talk: X.talk, think: X.think });
     },
     flytt(lv, rng, ctx) {
       const X = N.flytt, v = noOf(ctx), PLAN = lv === 1 ? nth([['b0', 'k0', 'b1', 'k1'], ['k1', 'b0', 'k0', 'b1'], ['b2', 'k2', 'k0', 'b0'], ['k0', 'b1', 'b2', 'k1'], ['k2', 'b2', 'k1', 'b1']], ctx, 1, -1) : nth([['b0', 'k0', 'k1', 'b1', 'k2', 'b2'], ['k2', 'b1', 'b0', 'k1', 'b2', 'k0'], ['b2', 'k0', 'b0', 'k2', 'b1', 'k1'], ['k1', 'b2', 'k2', 'b0', 'k0', 'b1'], ['b1', 'k2', 'b2', 'k0', 'b0', 'k1']], ctx, 1, -1), L = PLAN.map((c) => ({ ...(c[0] === 'b' ? X.bort : X.kvar)[Number(c[1])], to: c[0] === 'b' ? 'bort' : 'kvar' }));
@@ -155,6 +174,13 @@ module.exports.make = (B, K) => {
       const html = `<div data-svp-lines="1" style="display:flex;justify-content:space-between;width:${W}px">${panel(A.raw(A.R(0, 0, 170, 710, '#FFF3D6', 0, 0) + A.sun(85, 210, 48) + A.F('M0,430 Q42,414 85,428 T170,420 L170,710 L0,710 Z', '#F1D9A2', 0) + A.F('M0,520 Q42,506 85,520 T170,512 L170,710 L0,710 Z', '#7EC0E6', 0) + A.L('M24,566 q9,-7 18,0 t18,0 M96,606 q9,-7 18,0 t18,0', '#FFFFFF', 4), 170, 710, '0 0 170 710'), 'bort', '#FFF3D6')}<div style="display:flex;flex-direction:column;justify-content:space-between;height:740px">${mid}</div>${panel(A.raw(A.R(0, 0, 170, 710, '#E3EEF5', 0, 0) + A.F('M0,520 Q42,506 85,520 T170,512 L170,710 L0,710 Z', '#FFFFFF', 0) + A.R(76, 300, 18, 260, '#8B5E3C', 0, 3) + A.R(26, 206, 8, 88, '#8B5E3C', 0, 2.4) + A.R(136, 206, 8, 88, '#8B5E3C', 0, 2.4) + A.F('M4,212 L85,150 L166,212 Z', '#A8553A', 3.4) + A.R(10, 288, 150, 16, '#B07A48', 3, 3) + Array.from({ length: 11 }, (_, i) => A.E(24 + i * 12, 284, 4, 3, '#6B4A32', 0)).join('') + [[30, 70], [120, 100], [60, 440], [136, 400], [100, 40], [24, 380]].map(([x, y]) => A.E(x, y, 5, 5, '#FFFFFF', 0)).join(''), 170, 710, '0 0 170 710'), 'kvar', '#E3EEF5')}</div>`;
       return page(X.t, html, { faglar: L.map((x) => x.w) }, { how: X.how + (lv === 3 ? X.how3 : ''), read: X.read(ws(L)), key: [`${cap(X.keyb)}: ${ws(L.filter((x) => x.to === 'bort'))}`, `${cap(X.keyk)}: ${ws(L.filter((x) => x.to === 'kvar'))}`], talk: X.talk, think: X.think });
     },
-    vatten(lv, rng, ctx) { const X = N.vatten, S = safePairs(X.P, lv, ctx, 'vatten'); return page(X.t, S.html, { bilder: S.L.map((r) => r.ok.w) }, { how: X.how, read: X.read, key: S.L.map((r) => cap(r.ok.w)), talk: X.talk, think: X.think }); },
+    vatten(lv, rng, ctx) {
+      const X = N.vatten, v = noOf(ctx), Q = X.plats, ensam = X.ensam[(v - 1) % 3], think = X.think;
+      if (lv === 1) { const id = v % 2 ? 'brygga' : 'bat', q = Q[id]; return page(X.t, sceneAnd(q.p, K.withRight(q.ok, [ensam], [1, 0, 0, 1, 1][(v - 1) % 5]), v), { plats: [id] }, { how: X.how[1](q.best), read: [q.las + X.ringa, X.regel], key: X.key1[id], talk: X.talk, think }); }
+      const ids = lv === 2 ? nth([['brygga', 'bat'], ['brygga', 'is'], ['bat', 'brygga'], ['is', 'brygga'], ['bat', 'brygga']], ctx, 1, -1) : nth([['brygga', 'bat', 'is'], ['is', 'brygga', 'bat'], ['bat', 'is', 'brygga'], ['bat', 'brygga', 'is'], ['is', 'bat', 'brygga']], ctx, 1, -1), n = ids.length;
+      const at = lv === 2 ? spots(ctx, 'vatten2', 2, 2) : nth([[2, 0, 1], [1, 2, 0], [0, 2, 1], [1, 0, 2], [2, 1, 0]], ctx, 1, -1);
+      const R = ids.map((id, i) => { const no = lv === 2 ? [id === 'is' ? X.vinter : id === 'brygga' ? X.vast : ensam] : id === 'is' ? [X.vinter, X.kompis] : [X.vast, X.utan]; return [Q[id], K.withRight(Q[id].ok, (v + i) % 2 ? no : no.slice().reverse(), at[i])]; });
+      return page(X.t, stack(R.map(([q, o], i) => frameRow(q.p, o, i, Math.floor((740 - (n - 1) * 14) / n), lv === 2 ? 268 : 190, v + i)).join('')), { plats: ids }, { how: X.how[lv](), read: [...R.map(([q]) => (lv === 2 ? q.las + X.ringa : q.kort)), X.regel], key: lv === 2 ? R.map(([q]) => q.ok.w) : X.key3, talk: lv === 2 ? X.talk : X.talk3, think });
+    },
   };
 };

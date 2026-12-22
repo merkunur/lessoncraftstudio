@@ -72,8 +72,12 @@ function choose({ tag, ctx, rng, bank, n, k, avail = 690, leadW = 0, picMax = 11
 
 /* ---------------------------------------------------------------- tableOf(): one ring to colour in each row */
 /** cols: [{ id, w, html(px) }]; pools[c]: what belongs under column c: { say, w?, pic?, key? } */
-function tableOf({ tag, ctx, cols, pools, n, avail = 690, leadW = 0, headH = 122, colPx = 74, opt: o, first = 0, given = null }) {
-  const picked = given || sorted(pools, n, ctx, tag, o), hasPic = picked.every((q) => q.x.pic), sg = hasPic ? [] : signs(n, ctx, tag);
+/** a pool of lists: two lines of one list say the same, so they never stand on one page (the pair takes from the two ends) */
+const apart = (l, ctx, key) => { if (!Array.isArray(l[0])) return SV.pairRng(ctx, key).shuffle(l.slice()); const r = SV.pairRng(ctx, key), g = r.shuffle(l.map((a) => r.shuffle(a.slice()))); return g[0].flatMap((_, i) => g.map((a) => a[i])); };
+/** sorted() without its own shuffle: the pools are already in the order in which the first copy, then the second takes them */
+const inOrder = (pools, n, ctx, key) => { const { half } = pairOf(ctx), [mine, a] = SV.seats(n, pools.length, ctx, key), left = pools.map((s, c) => { const k = a.filter((x) => x === c).length; return half ? s.slice(k) : s.slice(0, k); }); return mine.map((c) => ({ c, x: left[c].shift() })); };
+function tableOf({ tag, ctx, cols, pools, n, avail = 690, leadW = 0, headH = 122, colPx = 74, opt: o, first = 0, given = null, keep = false }) {
+  const picked = given || (keep ? inOrder(pools, n, ctx, tag) : sorted(pools, n, ctx, tag, o)), hasPic = picked.every((q) => q.x.pic), sg = hasPic ? [] : signs(n, ctx, tag);
   const L = picked.map(({ c, x }, i) => ({ right: c, w: x.w || String(i + 1), lead: hasPic ? leadOf(x.pic) : SV.leadSign(sg[i]) }));
   return { picked, sg, html: SV.table(cols, L, { leadW: leadW || (hasPic ? 120 : 78), avail, headH, colPx, first }), say: picked.map(({ x }, i) => (hasPic ? x.say : signSay(sg[i], x.say))), key: picked.map(({ c, x }) => x.key || `${x.w ? x.w + ' : ' : ''}${cols[c].w || cols[c].id}`) };
 }
@@ -128,4 +132,6 @@ function flkVerifyInPage() {
 }
 const verify = async (p) => [].concat(await SV.verify(p), await p.evaluate(flkVerifyInPage));
 
-module.exports = { ...SV, SV, FA, DK, NB, ty, label, small, brk, BUT, NOMS, FAIRE, LIRE, CLE, LANGUE, teacher, page, list, SIGNW, signSay, signs, pic, opt, leadOf, choose, tableOf, order, sqPic, heard, draw, drawRow, counter, cur, fontFace, UNIT, CW, SR, ruled, ruleGeom, aline, strip, root, verify, flkVerifyInPage };
+/** de + a name: d’Awa, de Malo */
+const dAp = (name) => (/^[aeiouyàâäéèêëîïôöûüœ]/i.test(name) ? 'd’' : 'de ') + name;
+module.exports = { ...SV, SV, FA, dAp, apart, DK, NB, ty, label, small, brk, BUT, NOMS, FAIRE, LIRE, CLE, LANGUE, teacher, page, list, SIGNW, signSay, signs, pic, opt, leadOf, choose, tableOf, order, sqPic, heard, draw, drawRow, counter, cur, fontFace, UNIT, CW, SR, ruled, ruleGeom, aline, strip, root, verify, flkVerifyInPage };

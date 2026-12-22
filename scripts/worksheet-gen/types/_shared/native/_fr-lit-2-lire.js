@@ -195,7 +195,7 @@ const PAGES = {
   'G2-653': {
     mode: 'souffle', title: 'lire par groupes de souffle',
     aim: 'On ne lit pas mot à mot, et on ne s’arrête pas au bout de chaque ligne : on lit par groupes de mots qui ont un sens, et on respire entre les groupes.',
-    hint: { 1: 'Lire un groupe, les élèves le répètent. Puis lire deux groupes sans respirer.', 2: 'Le bout de la ligne n’est pas un point. Faire glisser le doigt jusqu’au début de la ligne suivante.', 3: 'Plusieurs découpages sont possibles. Couper « le petit | chat » gêne l’oreille.' },
+    hint: { 1: 'Lire un groupe, les élèves le répètent. Puis lire deux groupes sans respirer.', 2: 'Le bout de la ligne n’est pas un point. Faire glisser le doigt jusqu’au début de la ligne suivante.', 3: 'Plusieurs découpages sont possibles. Couper « le petit / chat » gêne l’oreille.' },
     fn({ level, v }, rng, B) {
       const D = at(B.SOUFFLE, v, level), C = deal(B.COUPE, 3, v, 'c' + level).map((x) => [x[0], [x[1]]]), full = D.g.join(' '), read3 = () => boxes(['1re lecture : je découvre', '2e lecture : je respire aux barres', '3e lecture : je lis à quelqu’un']);
       if (level === 1) return [rule('La barre **/** montre où respirer. Je lis tout le groupe d’un seul souffle.'), text(D.t, [D.g.join(NB + '/ ')], { fs: 18, lh: 29 }), sec('Lis trois fois. Coche.', read3), sec('Quelle phrase est bien coupée ? Entoure.', () => whole(rng, C, { calc: 'coupe' }))].join('');

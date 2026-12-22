@@ -19,31 +19,29 @@ const STEG = [
   `${hylle}${barn(124, 44, 1, '#2E86AB', '#6B4226')}<path d="M108 82 L88 74" stroke="${ink}" stroke-width="7" stroke-linecap="round"/><path d="M108 82 L88 74" stroke="#F3C9A5" stroke-width="3.6" stroke-linecap="round"/>${bok(70, 66, 16, 24, COL[0])}`,
   `${barn(116, 14, 1, '#5BA66C', '#3A2A20')}${barn(30, 34, .9, '#2E86AB', '#6B4226')}<rect x="6" y="78" width="138" height="32" rx="3" fill="#D9A866" stroke="${ink}" stroke-width="2.6"/>${bok(60, 62, 34, 16, COL[0])}<path d="M78 40 V56 M71 49 L78 57 L85 49" stroke="${T.coral}" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
   `<path d="M18 108 C12 60 40 44 74 44 C110 44 138 60 132 108 Z" fill="#F2B134" stroke="${ink}" stroke-width="2.6"/>${barn(75, 22, 1.05, '#2E86AB', '#6B4226')}<path d="M75 78 C64 70 50 70 42 74 V98 C52 94 64 94 75 102 C86 94 98 94 108 98 V74 C100 70 86 70 75 78 Z M75 78 V102" fill="#FFFFFF" stroke="${ink}" stroke-width="2.6" stroke-linejoin="round"/><path d="M42 98 V102 C52 98 64 98 75 106 C86 98 98 98 108 102 V98" fill="${COL[0]}" stroke="${ink}" stroke-width="2"/>`,
-  `<path d="M52 34 C52 12 98 12 98 34" ${f0}/><rect x="34" y="34" width="82" height="74" rx="12" fill="#5BA66C" stroke="${ink}" stroke-width="2.6"/><rect x="46" y="70" width="58" height="30" rx="5" fill="#8CCB9B" stroke="${ink}" stroke-width="2.2"/>${bok(60, 14, 30, 34, COL[0])}<path d="M34 48 H116" stroke="${ink}" stroke-width="2.4"/>`,
   `<rect x="70" y="16" width="72" height="92" rx="4" fill="#BFE0F2" stroke="${ink}" stroke-width="2.6"/><rect x="80" y="44" width="52" height="16" rx="3" fill="${ink}"/><path d="M106 26 V36 M100 32 L106 38 L112 32" stroke="${T.coral}" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${barn(30, 40, 1, '#2E86AB', '#6B4226')}<g transform="rotate(-10 76 56)">${bok(58, 46, 34, 18, COL[0])}</g><path d="M46 80 L62 64" stroke="${ink}" stroke-width="7" stroke-linecap="round"/><path d="M46 80 L62 64" stroke="#F3C9A5" stroke-width="3.6" stroke-linecap="round"/>`,
 ];
-const stegbilde = (k, w) => svgBox(`<svg width="${w}" height="${Math.round(w * 0.78)}" viewBox="0 0 150 117" data-no-bibl="${k}">${STEG[k]}</svg>`, w, Math.round(w * 0.78));
+const stegbilde = (k, w) => svgBox(`<svg width="${w}" height="${Math.round(w * 0.78)}" viewBox="0 0 150 117" data-lcs-prim="sk-art" data-no-bibl="${k}">${STEG[k]}</svg>`, w, Math.round(w * 0.78));
 const stjerne = (s = 34) => `<svg width="${s}" height="${s}" viewBox="0 0 20 20" data-lc-open="1"><path d="M10 1.8 L12.5 7.2 L18.4 7.9 L14 11.9 L15.2 17.8 L10 14.8 L4.8 17.8 L6 11.9 L1.6 7.9 L7.5 7.2 Z" fill="#FFFFFF" stroke="${ink}" stroke-width="1.2" stroke-linejoin="round"/></svg>`;
 function bibliotek({ level, v }, rng) {
-  let h = ''; const set = level === 1 ? X.nth([[0, 2, 4], [0, 1, 2], [1, 2, 4], [0, 1, 4], [0, 2, 4]], v) : level === 2 ? [0, 1, 2, 4] : [0, 1, 2, 3, 4], n = set.length, B = X.nth(N.BOK, v);
+  let h = ''; const set = level === 1 ? X.nth([[0, 2, 3], [0, 1, 2], [1, 2, 3], [0, 1, 3], [0, 2, 3]], v) : [0, 1, 2, 3], n = set.length, B = X.nth(N.BOK, v);
   const order = (cw, sz, titles) => { let idx; const all = set.map((_, i) => i); for (let g = 0; g < 80; g++) { idx = mix(rng, all); if (idx[0] !== 0 && idx.some((x, i) => x !== n - 1 - i)) break; } if (level === 1) idx = [[1, 0, 2], [2, 0, 1], [1, 2, 0], [2, 1, 0], [1, 2, 0]][(v - 1) % 5]; return X.row(idx.map((k) => X.card(X.col(stegbilde(set[k], sz) + (titles ? X.p(N.BIBL[set[k]], cw - 12, 16, { lh: 20, style: 'text-align:center;min-height:40px' }) : '') + X.ans(k + 1, { w: 42, h: 38, calc: `bibl:${N.BIBL[set[k]]}`, keyText: `${k + 1} (${N.BIBL[set[k]].replace(/^Jeg |\.$/g, '')})` }), 5, 'align-items:center'), cw, Math.round(sz * 0.78) + (titles ? 102 : 60), 'justify-content:center;')).join(''), 8); };
   const cw = (W - 8 * (n - 1)) / n;
   X.readAloud('Bildene viser', N.BIBL.filter((_, i) => set.includes(i)).map((s) => s.replace(/^Jeg /, '').replace(/^./, (c) => c.toUpperCase())).sort().join(' '));
   const omslag = (w, hh, lab) => `<div data-lc-open="1" data-dk-box style="width:${w}px;height:${hh}px;box-sizing:border-box;border:3px solid ${ink};border-left-width:12px;border-radius:4px 10px 10px 4px;background:#FFFFFF;padding:6px 10px">${X.small(lab)}</div>`;
   if (level === 1) {
-    h += X.sec('Hva gjør vi først, så og til slutt? Skriv 1, 2 og 3.', () => order(cw, 168, false)); X.note('Er rekkefølgen lånt først og lest etterpå? Snakk om hvorfor: Boka må registreres på deg før du tar den med hjem.');
-    h += X.sec('Hvilken bok har du lånt? Tegn forsiden.', () => X.row(omslag(300, 300, 'Forsiden') + X.col([['Bildene er fine.'], ['Boka er morsom.'], ['Jeg vil låne mer.']].map(([s]) => X.cream(X.row(ring(34) + X.small(s), 12), 330, 62, 'padding:0 16px;')).join('') + X.small('Fargelegg ringen når det stemmer.', 320), 14), 26));
+    h += X.sec('Hva gjør vi først, så og til slutt? Skriv 1, 2 og 3.', () => order(cw, 206, false)); X.note('Er rekkefølgen lånt først og lest etterpå? Snakk om hvorfor: Boka må registreres på deg før du tar den med hjem.');
+    h += X.sec('Hvilken bok har du lånt? Tegn forsiden.', () => X.row(omslag(300, 330, 'Forsiden') + X.col([['Bildene er fine.'], ['Boka er morsom.'], ['Jeg vil låne mer.']].map(([s]) => X.cream(X.row(ring(34) + X.small(s), 12), 330, 62, 'padding:0 16px;')).join('') + X.small('Fargelegg ringen når det stemmer.', 320), 14), 26));
   } else if (level === 2) {
     h += X.sec('Hva kommer først? Skriv 1, 2, 3 og 4.', () => order(cw, 142, true));
     h += X.sec('Hvilken bok har du lånt? Tegn forsiden, og skriv av tittelen.', () => X.row(omslag(236, 250, 'Forsiden') + X.col(X.small('Tittel') + X.lines(3, { w: W - 262, h: 62 }), 6), 26));
     h += X.sec('Likte du boka? Fargelegg stjerner.', () => X.cream([0, 1, 2, 3, 4].map(() => stjerne(40)).join(''), W, 56, 'justify-content:center;gap:20px;'));
   } else {
-    h += X.sec('Hva kommer først? Skriv tallene 1 til 5.', () => order(cw, 112, true));
-    h += X.sec('Skriv om boka du har lånt.', () => ['Tittel', 'Forfatter'].map((s) => X.row(`<div style="width:78px">${X.small(s)}</div>` + X.lines(1, { w: W - 90, h: 52 }), 12)).join('') + X.row(`<div style="width:78px">${X.small('Stjerner')}</div>` + [0, 1, 2, 3, 4].map(() => stjerne(32)).join(''), 12), { gap: 4 });
+    h += X.sec('Hva kommer først? Skriv 1, 2, 3 og 4.', () => order(cw, 142, false));
+    h += X.sec('Skriv om boka du har lånt.', () => ['Tittel', 'Forfatter'].map((s) => X.row(`<div style="width:78px">${X.small(s)}</div>` + X.lines(1, { w: W - 90, h: 60 }), 12)).join('') + X.row(`<div style="width:78px">${X.small('Stjerner')}</div>` + [0, 1, 2, 3, 4].map(() => stjerne(32)).join(''), 12) + start('Jeg vil lese mer om', { h: 60 }), { gap: 5 });
     const D0 = ['ma.', 'ti.', 'on.', 'to.', 'fr.', 'lø.', 'sø.'], first = [3, 9, 5, 11, 2][(v - 1) % 5], lent = first + ((v * 2) % 5), due = lent + 14;
     X.readAloud('Oppgave 3', `Du låner boka den ${lent}. Du kan ha den i to uker. Hvilken dag skal den leveres?`);
-    h += X.sec('Når skal boka tilbake? Lytt, og sett ring rundt dagen.', () => { const days = Array.from({ length: 21 }, (_, i) => first + i); return `<div style="display:flex;flex-direction:column;gap:3px">${X.row(D0.map((d) => `<div style="width:84px;text-align:center">${X.small(d)}</div>`).join(''), 6)}${X.multi(days.map((d) => ({ text: String(d), right: d === due })), { h: 30, minW: 84, fs: 17, gap: 6, justify: 'flex-start', read: false, calc: `dato:${lent}+14`, keyText: `${due}`, style: `width:${W}px` })}</div>`; });
-    h += start('Jeg vil lese mer om', { h: 52 });
+    h += X.sec('Når skal boka tilbake? Lytt, og sett ring rundt dagen.', () => { const days = Array.from({ length: 21 }, (_, i) => first + i); return `<div style="display:flex;flex-direction:column;gap:3px">${X.row(D0.map((d) => `<div style="width:84px;text-align:center">${X.small(d)}</div>`).join(''), 6)}${X.multi(days.map((d) => ({ text: String(d), right: d === due })), { h: 36, minW: 84, fs: 18, gap: 6, justify: 'flex-start', read: false, calc: `dato:${lent}+14`, keyText: `${due}`, style: `width:${W}px` })}</div>`; });
   }
   X.note('Det koster ingenting å låne, og alle barn kan få lånekort på folkebiblioteket. En voksen må skrive under. På skolebiblioteket trengs det ikke eget kort. Hvor lenge man kan låne, varierer; spør på biblioteket.');
   return h;
@@ -57,7 +55,7 @@ const TG = {
   bygge: `<rect x="4" y="24" width="15" height="12" fill="#2E86AB" stroke="${ink}" stroke-width="2.2"/><rect x="21" y="24" width="15" height="12" fill="#F2B134" stroke="${ink}" stroke-width="2.2"/><path d="M12 24 L20 8 L28 24 Z" fill="#E4572E" stroke="${ink}" stroke-width="2.2" stroke-linejoin="round"/>`,
   danse: `<circle cx="22" cy="7" r="5" fill="#F3C9A5" stroke="${ink}" stroke-width="2.2"/><path d="M21 12 L18 24 M18 24 L8 36 M18 24 L29 28 L31 38 M20 15 L8 10 M20 15 L33 18 L38 10" ${f0}/>`,
 };
-const signSvg = (k, s) => `<svg width="${s}" height="${s}" viewBox="0 0 42 42" style="display:block">${TG[k]}</svg>`;
+const signSvg = (k, s) => `<svg width="${s}" height="${s}" viewBox="0 0 42 42" data-lcs-prim="sk-art" style="display:block">${TG[k]}</svg>`;
 function visboka({ level, v }, rng) {
   let h = ''; const K = X.rot(N.VIS, v - 1), w5 = (W - 32) / 5;
   h += X.sec('Hvordan vil du vise fortellingen? Sett ring rundt ett tegn.', () => X.row(K.map(([k]) => `<div data-lc-open="1" style="display:flex">${X.card(X.col(signSvg(k, 62) + X.small(k), 5, 'align-items:center'), w5, 104, 'justify-content:center;')}</div>`).join(''), 8));
@@ -121,7 +119,7 @@ function dobbel({ level, v }, rng) {
     h += X.sec('Les setningen. Sett ring rundt ordene som har to like bokstaver.', () => X.card(X.multi(s.replace('.', '').split(' ').map((w) => ({ text: w, right: /([bdfgklmnprst])\1/.test(w) })), { h: 42, minW: 38, fs: 22, pad: 9, gap: 9, justify: 'center', calc: 'tvillinger' }), W, 58, 'justify-content:center;'));
   } else {
     const long = X.rot(X.deal(N.LANG, 99, 1, 'lg'), (v - 1) * 2).slice(0, 2), it = X.unpat(rng, pool.slice(0, 6).concat(long), (w) => long.includes(w)); X.names(it);
-    h += X.sec('Skriv ordet, én bokstav i hver rute. To av ordene har lang vokal.', () => X.grid(it.map((w) => X.card(X.row(pc(w, 64) + X.sounds([...w], [], { h: 44, w: 44, even: true, calc: 'staves:' + w }), 14), H2, 82, 'padding:0 12px;')), 2, 7));
+    h += X.sec('Skriv ordet, én bokstav i hver rute. To av ordene har lang vokal.', () => X.grid(it.map((w) => X.card(X.row(pc(w, 64) + X.sounds([...w], [], { h: 44, w: 39, even: true, calc: 'staves:' + w }), 14), H2, 82, 'padding:0 12px;')), 2, 7));
     const two = X.rot(pool, 7).slice(0, 2); h += X.sec('Hvilke to ord har lang vokal? Skriv dem.', () => { X.pushKey(`${X.page().sec}a`, long.join(', ')); return X.row(X.lines(1, { w: H2, h: 56 }) + X.lines(1, { w: H2, h: 56 }), 10); });
     h += X.sec(`Skriv en setning med ${two[0]} eller ${two[1]}.`, () => X.lines(1, { h: 58 }));
   }

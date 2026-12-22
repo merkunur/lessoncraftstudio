@@ -10,6 +10,7 @@ module.exports = {
   id: 'G3-394',
   slug: 'planets-in-order-from-the-sun',
   difficulty: { 1: D, 2: D, 3: D },
+  skillSentence: { sv: {"short": "Skriv de åtta planeterna i rätt ordning från solen.", "full": ""} },   // (the family sentence names things this page does not show; native review 2026-12-22)
   i18n: { en: { title: "Planets in Order from the Sun", instruction: "Write the name of each planet on its line, starting next to the Sun. Use every name in the bank once." } },
   gradeBand: "G3",
 };

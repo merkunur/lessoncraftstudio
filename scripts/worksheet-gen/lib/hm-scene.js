@@ -224,8 +224,19 @@ function composeScene(spec, maze, opts = {}) {
       return { src: pr.mother, h: pr.motherH, at: [pd[0] - ux * 12, pd[1] + pr.motherH * 0.5 - uy * 12] };
     });
   }
-  const heroes = heroSpecs.map((h) => standing(h.src, h.at[0], h.at[1] + oy, h.h, h.flip));
-  const goals = goalSpecs.map((g) => standing(g.src, g.at[0], g.at[1] + oy, g.h, g.flip));
+  // opts.relax (2026-12-22): a redrawn picture can be wider than the one the scene was measured with, and a hero or goal at
+  // the edge is then cut by the frame in EVERY maze. The last pass moves such a drawing in by up to 24 px and, if that is not
+  // enough, draws it smaller (down to 70 %). Pages that build without it never get here (types/k/K-405).
+  const stand1 = (h) => {
+    const b0 = ink(h.src), skew = opts.relax && Math.abs(b0.foot - b0.l - b0.w / 2) > 0.2 ? (b0.foot - b0.l - b0.w / 2) / b0.h * h.h : 0;   // (a boat drawn from the side has its lowest point at one end: stand it by its middle)
+    const at = (k, dx, dy) => standing(h.src, h.at[0] + (h.flip ? -skew : skew) * k + dx, h.at[1] + oy + dy, h.h * k, h.flip);
+    if (!opts.relax) return at(1, 0, 0);
+    const need = (b) => [b[0] < 4 ? 4 - b[0] : b[2] > Wb - 4 ? Wb - 4 - b[2] : 0, b[1] < 4 ? 4 - b[1] : b[3] > Hb - 4 ? Hb - 4 - b[3] : 0];
+    for (const k of [1, 0.92, 0.85, 0.78, 0.7]) { const [dx, dy] = need(at(k, 0, 0).box); if (Math.abs(dx) <= 24 && Math.abs(dy) <= 24) return at(k, dx, dy); }
+    return at(1, 0, 0);
+  };
+  const heroes = heroSpecs.map(stand1);
+  const goals = goalSpecs.map(stand1);
   const hero = heroes[0], goal = goals[0];
   for (const b of heroes.concat(goals).map((x) => x.box)) taken.push([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2, Math.hypot(b[2] - b[0], b[3] - b[1]) / 2]);
   const placed = [], missing = [];
@@ -245,13 +256,14 @@ function composeScene(spec, maze, opts = {}) {
     parts.push('<g data-lcs-hm-badge="' + bd.v + '" data-lcs-hm-badge-at="' + bd.at + '"><circle cx="' + disc[0].toFixed(1) + '" cy="' + disc[1].toFixed(1) + '" r="' + R0 + '" fill="' + bd.fill + '" stroke="#FFFFFF" stroke-width="3"/><text x="' + disc[0].toFixed(1) + '" y="' + (disc[1] + 10).toFixed(1) + '" text-anchor="middle" font-family="&quot;Baloo 2&quot;, Nunito, sans-serif" font-weight="700" font-size="28" fill="#FFFFFF">' + bd.v + '</text></g>');
   }
   const cast = (spec.cast || []).slice().sort((a, b) => b.h - a.h);
-  for (const c of cast) {
+  for (const c0 of cast) for (const k of opts.relax && !c0.optional ? [1, 0.85, 0.72] : [1]) {   // (relax: a required drawing that no island holds is drawn smaller)
+    const c = k === 1 ? c0 : { ...c0, h: c0.h * k }; const last = !opts.relax || c0.optional || k === 0.72;
     const b = ink(c.src); const wpx = c.h * b.w / b.h; const need = Math.max(wpx, c.h) / 2 + 3;   // a disc holding the ink box minus its transparent corners (the box diagonal refused every jungle drawing)
     const disc = isl.find((d) => d[2] >= need && free(d[0], d[1], need) && (!c.zone || (d[1] >= c.zone[0] + oy && d[1] <= c.zone[1] + oy)));
-    if (!disc) { if (!c.optional) missing.push(c.src); continue; }   // optional = placed when an island has room (a dense maze has ~6)
+    if (!disc) { if (!c.optional && last) missing.push(c.src); continue; }   // optional = placed when an island has room (a dense maze has ~6)
     const a = centred(c.src, disc[0], disc[1], c.h);
     taken.push([disc[0], disc[1], need]);
-    placed.push({ src: c.src, box: a.box }); parts.push(a.svg);
+    placed.push({ src: c.src, box: a.box }); parts.push(a.svg); break;
   }
   for (const c of chamberList) if (c.bug) { const a = centred(c.bug, c.x, c.y, spec.chambers.bugH || 34); placed.push({ src: c.bug, box: a.box }); parts.push(a.svg); }
   if (spec.chambers && chamberList.filter((c) => c.bug).length < Math.min(2, spec.chambers.bugs.length)) missing.push('chambers (fewer than 2 blind ends with room)');

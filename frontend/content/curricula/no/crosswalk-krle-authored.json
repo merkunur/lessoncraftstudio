@@ -706,6 +706,51 @@
     }
    ],
    "why": "The child chooses words for how dancing, ball games, balancing, swimming and a walk in the forest felt, tells a friend and listens to the friend’s answer."
+  },
+  "2:equal-worth": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tells that every person has equal worth and chooses what to do when someone is treated badly."
+  },
+  "3:norse-myths": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reads a Norse myth, tells the gods apart and says what the myth explains."
+  },
+  "3:food-waste": {
+   "rows": [
+    {
+     "id": "KM14593",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tells food that can still be eaten from food that must go and gives tips against waste."
+  },
+  "3:norse-and-greek-gods": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reads what was told of Norse and Greek gods and compares how the stories explain nature."
+  },
+  "3:sami-stories-and-beliefs": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tells that the Sami are an indigenous people, finds Sápmi on the map and learns about drum and holy places."
   }
  }
 }

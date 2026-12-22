@@ -72,7 +72,7 @@ module.exports = {
       note: {
         mistake: 'Barnen har hört att viss mat är farlig eller förbjuden, och någon säger till en kompis att tårta är dumt. Andra tar fullt på tallriken för att det ser gott ut. Sömnen glömmer de, för då gör man ju ingenting.',
         words: 'Säg: ”Vad händer i kroppen när du har sovit för lite?” ”Kaka är inte farligt. Vi äter den ibland, inte till varje mål.” ”Lagom är det som din mage orkar nu. Du får ta mer sedan.” ”Vad gör att du orkar leka hela rasten?”',
-        watch: 'Alla får samma lätta blad: tre steg genom matsalen, från brickan till maten på tallriken; läs raderna högt medan barnen skriver siffrorna. På den tomma tallriken ritar barnet mat det tycker om, och ingen teckning är för nyttig eller onyttig. Den som inte vill rita mat får duka en plats med riktiga saker i stället.',
+        watch: 'Alla får samma lätta blad: tre steg genom matsalen, från brickan till maten på tallriken; läs raderna högt medan barnen skriver siffrorna. På den tomma tallriken ritar barnet mat det tycker om, och alla teckningar duger. Den som inte vill rita mat får duka en plats med riktiga saker i stället.',
       },
     },
     'K:snow-ice-melt': {

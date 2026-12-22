@@ -4106,9 +4106,18 @@
    "review": "year-design 2026-11-13"
   },
   "K:read-picture-book": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-13 for the English mini-books (Part 8); a language gets its own books, and no unit of this language teaches the point yet. Read it against the wording when the first books of this language are written.",
-   "review": "readers 2026-11-13"
+   "rows": [
+    {
+     "id": "F.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "follows the words and pictures of a first little book with a repeated sentence, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:read-decodable-text": {
    "rows": [
@@ -4230,19 +4239,42 @@
    "review": "year-design 2026-11-15"
   },
   "2:text-features": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-15 for the English informational texts of Grade 2 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-15"
+   "rows": [
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "finds answers in a factual text with the help of headings and pictures",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:diagram-and-text": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English informational texts of Grade 2 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "SV.1-3.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "reads a labelled drawing together with its text and finds what each of the two tells",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:steps-in-order": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English informational texts of Grade 2 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "reads an instruction and tells the steps in order and why one comes before another",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:two-texts-one-topic": {
    "none": "not yet read against this curriculum",
@@ -4250,44 +4282,112 @@
    "review": "year-design 2026-11-16"
   },
   "3:answer-with-evidence": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English informational texts of Grade 3 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "answers questions about a factual text and shows the sentence that proves it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:main-idea-key-details": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English informational texts of Grade 3 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "finds the main idea of a text and the details that support it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:text-features-search-tools": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English informational texts of Grade 3 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "SV.1-3.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "finds facts in a book with the table of contents, the headings and the register",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:events-cause-effect": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English informational texts of Grade 3 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "reads a factual text and links what happened to its reason",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:story-evidence": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English stories of Grade 3 (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "answers questions about a story and shows the sentence, or what stands between the lines",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:central-message": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English stories of Grade 3 (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "reads a fable, tells its message and shows what in the story carries it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:characters-actions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English stories of Grade 3 (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "SV.1-3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells what the main character feels and does and what it leads to",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:story-discussion": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English stories of Grade 3 (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "comes prepared to a talk about a story and explains ideas from notes and from the story",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:character-challenge": {
    "none": "not yet read against this curriculum",
@@ -4328,14 +4428,32 @@
    "review": "year-design 2026-11-30"
   },
   "1:retell-and-lesson": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English stories of Grade 1 (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "retells a fable by its beginning, middle and end and tells the lesson it teaches",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:feeling-and-sense-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English stories of Grade 1 (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "finds the words in a story that tell feelings and those that appeal to the senses",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:who-tells-the-story": {
    "none": "not yet read against this curriculum",
@@ -4450,9 +4568,22 @@
    "review": "year-design 2026-11-17"
   },
   "3:maps-diagrams-photos": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English informational texts with a map or a diagram of Grade 3 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first such texts of this language are written.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.1-3.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "reads a text together with a table or chart and tells which of them gave the answer",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:place-words": {
    "rows": [
@@ -4479,9 +4610,18 @@
    "review": "year-design 2026-11-30"
   },
   "2:short-or-long-vowel": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-18 for the English phonics of Grade 2 (Part 12.3: long and short vowels, vowel teams, bossy r, two-syllable words, heart words); they are spellings of English, and another language teaches its own. Read it against the wording when the phonics units of this language are designed.",
-   "review": "year-design 2026-11-18"
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "hears and marks whether the vowel of a word is short or long and writes one or two consonants after it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:vowel-teams-long-a-e-o": {
    "none": "not yet read against this curriculum",
@@ -4539,9 +4679,14 @@
    "review": "year-design 2026-11-18"
   },
   "1:joining-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-18 for the English grammar of Grade 1 (Part 12.3: capitals for names, days and months; the joining words and, but, so, because; verb tense with -ed and will); these are conventions of English, and another language teaches its own. Read it against the wording when the grammar units of this language are designed.",
-   "review": "year-design 2026-11-18"
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "joins two sentences with a joining word and writes the new sentence",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:verb-tense": {
    "none": "not yet read against this curriculum",
@@ -4603,9 +4748,14 @@
    "review": "year-design 2026-11-18"
   },
   "3:joining-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-18 for the English grammar of Grade 3 (Part 12.3: joining words, kinds of sentences, comparing forms, possessives with an apostrophe, capitals in titles); these are conventions of English, and another language teaches its own. Read it against the wording when the grammar units of this language are designed.",
-   "review": "year-design 2026-11-18"
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "chooses joining words of reason, time and contrast and writes with them",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:simple-compound-complex": {
    "none": "not yet read against this curriculum",
@@ -4638,19 +4788,46 @@
    "review": "year-design 2026-11-17"
   },
   "3:context-clues": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English vocabulary of Grade 3 (Part 12.3: context clues, and the use of a dictionary and a glossary in ABC order); the skill is not bound to English, but the pages are. Read it against the wording when the vocabulary units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "works out a new word from the sentences around it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:dictionary-glossary": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English vocabulary of Grade 3 (Part 12.3: context clues, and the use of a dictionary and a glossary in ABC order); the skill is not bound to English, but the pages are. Read it against the wording when the vocabulary units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "SV.4-6.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "finds words in a word list by the order of the alphabet and reads what stands there",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:parts-of-speech": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English grammar of Grade 3 (Part 12.3: the parts of speech, regular and irregular plurals, the past tense of regular and irregular verbs, subject-verb agreement); these are conventions of English, and another language teaches its own. Read it against the wording when the grammar units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.4-6.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "finds nouns, verbs and adjectives in a text and tells what each does",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:plural-nouns": {
    "none": "not yet read against this curriculum",
@@ -4754,14 +4931,32 @@
    "review": "year-design 2026-11-17"
   },
   "3:dialogue-and-description": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the narrative writing of Grade 3 (Part 12.3: planning a story, dialogue with quotation marks and showing feelings, time words, revising for exact words); the quotation marks, the comma rules and the tired words are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "sets the marks of direct speech and writes what the characters say",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:time-words-in-stories": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the narrative writing of Grade 3 (Part 12.3: planning a story, dialogue with quotation marks and showing feelings, time words, revising for exact words); the quotation marks, the comma rules and the tired words are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "chooses linking words that carry a story on and writes with them",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:words-for-effect": {
    "none": "not yet read against this curriculum",
@@ -4769,9 +4964,18 @@
    "review": "year-design 2026-11-17"
   },
   "3:take-notes-and-sort": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the informative writing and research of Grade 3 (Part 12.3: notes from sources, an introduction and grouped facts, facts with definitions and details, a short research report); the linking words and the sources are English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "notes key words from a factual text and sorts them under headings",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:introduce-and-group": {
    "none": "not yet read against this curriculum",
@@ -4804,9 +5008,14 @@
    "review": "year-design 2026-11-17"
   },
   "2:capitals-special-names": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the opinion writing and letters of Grade 2 (Part 12.3: planning and drafting an opinion piece, a friendly letter with its commas, capitals for holidays, places and product names); the linking words, the letter commas and the capital rules are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "writes names of people, places and festivals with the capital they need",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:chapters-scenes-stanzas": {
    "none": "not yet read against this curriculum",
@@ -4819,14 +5028,32 @@
    "review": "year-design 2026-11-17"
   },
   "3:literal-nonliteral": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the reading of Grade 3 (Part 12.3: chapters, scenes and stanzas, point of view, literal and nonliteral language, two stories by one author, two texts on one topic); the sayings and the texts are English. Read it against the wording when the first literacy units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "reads a figure of speech in its sentence and tells what it means there",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:two-books-one-author": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the reading of Grade 3 (Part 12.3: chapters, scenes and stanzas, point of view, literal and nonliteral language, two stories by one author, two texts on one topic); the sayings and the texts are English. Read it against the wording when the first literacy units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "compares two books by the same author: people, places, events and message",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:two-texts-one-topic": {
    "none": "not yet read against this curriculum",
@@ -4877,9 +5104,18 @@
    "review": "year-design 2026-11-17"
   },
   "2:draft-facts-closing": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the informative writing of Grade 2 (Part 12.3: planning a piece with facts under headings, drafting with a definition, linking words and a closing sentence, a class report from two books); the linking words and the texts are English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "writes a factual text with a topic sentence, facts and a closing sentence",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:research-class-report": {
    "none": "not yet read against this curriculum",
@@ -4892,14 +5128,28 @@
    "review": "year-design 2026-11-17"
   },
   "2:revise-edit-story": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the story writing of Grade 2 (Part 12.3: planning and drafting a true story of one small moment, revising with a partner and editing capitals and end marks); the time words, the frames and the capital rules are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "reads the own text aloud to a classmate, checks it with a list and makes it better",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:story-beginning-ending": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the story reading of Grade 2 (Part 12.3: how a story begins and ends, who is speaking and what characters think, two versions of one tale, building on what others say in a book talk); the stories, the tales and the talk stems are English. Read it against the wording when the first reading units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "chooses and writes the beginning that tells who, where and when and the ending that solves the problem",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:character-voices": {
    "none": "not yet read against this curriculum",
@@ -4912,9 +5162,14 @@
    "review": "year-design 2026-11-17"
   },
   "2:build-on-others-talk": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the story reading of Grade 2 (Part 12.3: how a story begins and ends, who is speaking and what characters think, two versions of one tale, building on what others say in a book talk); the stories, the tales and the talk stems are English. Read it against the wording when the first reading units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "links the own comment to what someone else has said and asks about it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:opinion-favorite-why": {
    "rows": [
@@ -5015,9 +5270,18 @@
    "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:animal-home": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "F.4.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "builds a small home for an animal and tells what the animal needs in it, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:animals-change-land": {
    "none": "not yet read against this curriculum",
@@ -5045,9 +5309,18 @@
    "review": "batch-k 2026-11-23"
   },
   "K:ramp-to-target": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "F.4.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.4.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "builds a ramp, lets a ball roll at a cup and changes the ramp until it hits, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:compare-ramps": {
    "none": "not yet read against this curriculum",
@@ -5093,9 +5366,18 @@
    "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:sun-warms": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "F.4.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "feels and compares what the sun has warmed and what lies in the shade, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:make-shade": {
    "none": "not yet read against this curriculum",
@@ -5103,9 +5385,14 @@
    "review": "batch-k 2026-11-23"
   },
   "K:i-can": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "F.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "names something one is good at and something one is learning, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:sleep-play": {
    "rows": [
@@ -5202,14 +5489,40 @@
    "review": "batch-k 2026-11-23"
   },
   "1:cup-telephone": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "TK.1-3.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "builds a cup telephone, tries it with the string tight and loose and records when the voice comes through",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:see-with-light": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "looks into a dark box with and without light and records what is seen",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:light-through-materials": {
    "rows": [
@@ -5222,9 +5535,18 @@
    "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:mirrors-bounce-light": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "sends a beam of light to a target with a mirror and draws its path",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:shadows-near-far": {
    "rows": [
@@ -5247,24 +5569,60 @@
    "review": "batch-k 2026-11-23"
   },
   "1:moon-journal": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "draws the moon evening after evening and tells how its shape changes",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:day-night-sky": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "compares the sky by day and by night and tells that the stars are there all the time",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:daylight-hours": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.1-3.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "reads and completes a chart of the hours of daylight and compares the seasons",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:animal-parents": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells what animal parents do so that their young survive",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:design-like-an-animal": {
    "none": "not yet read against this curriculum",
@@ -5282,9 +5640,22 @@
    "review": "batch-k 2026-11-23"
   },
   "1:design-a-raft": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "TK.1-3.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "draws a raft, chooses materials that float, builds it, tests it with a load and improves it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:test-two-rafts": {
    "none": "not yet read against this curriculum",
@@ -5337,19 +5708,54 @@
    "review": "batch-k 2026-11-23"
   },
   "2:describe-materials": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "tests materials and describes and sorts them by their properties",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:best-material": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "tests which material does a job best and records the result",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:take-apart-build": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "TK.1-3.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "TK.1-3.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "TK.1-3.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "takes a thing of building pieces apart and builds something new from the same pieces",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:land-water-map": {
    "none": "not yet read against this curriculum",
@@ -5357,9 +5763,18 @@
    "review": "batch-k 2026-11-23"
   },
   "2:landform-model": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "models a landscape and draws a map of it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:water-on-earth": {
    "none": "not yet read against this curriculum",
@@ -5406,9 +5821,18 @@
    "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:melt-freeze-back": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "melts and freezes things and records which changes go back",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:changes-cannot-undo": {
    "none": "not yet read against this curriculum",
@@ -5421,9 +5845,18 @@
    "review": "batch-k 2026-11-23"
   },
   "2:plants-light-water": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "grows plants with and without light and water and records the difference",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:seeds-on-the-move": {
    "rows": [
@@ -5465,9 +5898,14 @@
    "review": "batch-k 2026-11-23"
   },
   "2:three-ways-healthy": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "sorts what does one good into body, feelings and friendships",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:who-helps-me-choose": {
    "none": "not yet read against this curriculum",
@@ -5475,9 +5913,22 @@
    "review": "batch-k 2026-11-23"
   },
   "2:ad-detective": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "SV.1-3.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "finds what an advertisement wants and how it tries to get it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:health-goal": {
    "none": "not yet read against this curriculum",
@@ -5510,14 +5961,28 @@
    "review": "batch-k 2026-11-23"
   },
   "3:balanced-forces": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "draws force arrows and tells balanced forces, when the thing stays still, from unbalanced ones",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:predict-the-swing": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "counts the swings of a pendulum in several trials, finds the pattern and predicts",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:friction": {
    "rows": [
@@ -5570,9 +6035,18 @@
    "review": "batch-k 2026-11-23"
   },
   "3:climates-of-the-world": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "SO.1-3.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "compares places of the world by temperature and rainfall",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:weather-problem": {
    "none": "not yet read against this curriculum",
@@ -5605,9 +6079,18 @@
    "review": "batch-k 2026-11-23"
   },
   "3:camouflage": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "counts which moths are found least on each ground and tells why matching helps them survive",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:survive-well-or-not": {
    "none": "not yet read against this curriculum",
@@ -5635,9 +6118,18 @@
    "review": "batch-k 2026-11-23"
   },
   "3:sleep-screens-play": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "IDH.1-3.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "looks at the hours of sleep, screens and active play in a day and chooses one change",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:what-sways-my-choices": {
    "none": "not yet read against this curriculum",
@@ -5653,7 +6145,7 @@
    "rows": [
     {
      "id": "SO.1-3.2.4",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
    "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-3-070 on SO.1-3.2.4.",
@@ -5665,9 +6157,22 @@
    "review": "batch-k 2026-11-23"
   },
   "3:big-feelings": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "names a big feeling, calms it and says what one feels and needs",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:solve-a-conflict": {
    "rows": [
@@ -5842,9 +6347,14 @@
    "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:rules-in-places": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "rows": [
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "matches a rule to its place and tells why it is there",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:class-meeting": {
    "rows": [
@@ -5940,9 +6450,18 @@
    "review": "batch-s1 2026-11-24"
   },
   "1:goods-services-near-far": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "rows": [
+    {
+     "id": "SO.1-3.3.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "sorts goods and services and tells what comes from the own town and what from far away; prices and money are not in it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:jobs-earning-money": {
    "rows": [
@@ -5979,14 +6498,32 @@
    "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:class-agreement": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "rows": [
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "writes the rule that matters most and why, compares it with a partner's and agrees on the class rules",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:community-laws": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "rows": [
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "matches a law to the problem it prevents and tells why it is needed",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:levels-of-government": {
    "none": "not yet read against this curriculum",
@@ -6102,9 +6639,22 @@
    "review": "batch-s3 2026-11-25"
   },
   "3:map-scale": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "rows": [
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.1-3.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "IDH.1-3.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "measures distances on a map with a ruler and its scale",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:grid-map": {
    "none": "not yet read against this curriculum",
@@ -6147,9 +6697,18 @@
    "review": "batch-s3 2026-11-25"
   },
   "3:primary-secondary": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "rows": [
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "sorts sources into first-hand and second-hand and tells what each can tell",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:double-timeline": {
    "none": "not yet read against this curriculum",
@@ -6516,14 +7075,24 @@
    "review": "Stage F-3, 2026-11-30: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
   },
   "2:sentence-types": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "sets full stop, question mark or exclamation mark and writes one sentence of each kind",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:articles-definite-indefinite": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "chooses the indefinite form the first time and the definite form after that",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:copy-correctly": {
    "none": "not yet read against this curriculum",
@@ -6546,9 +7115,14 @@
    "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
   },
   "2:reading-in-phrases": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "reads a text again in groups of words, across the end of the line, until it flows",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:partner-reading": {
    "none": "not yet read against this curriculum",
@@ -6586,9 +7160,14 @@
    "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "2:present-with-cue-cards": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "presents an animal from three keyword cards and a poster while a partner ticks a checklist",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:library-visit": {
    "none": "not yet read against this curriculum",
@@ -6596,9 +7175,14 @@
    "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "2:book-profile": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "finds title, author and illustrator on a cover and fills in a card about a book",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:reading-journal": {
    "none": "not yet read against this curriculum",
@@ -6636,9 +7220,18 @@
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "3:ask-and-summarize": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "listens to what someone tells, asks about it and tells the most important part again",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:du-or-sie": {
    "none": "not yet read against this curriculum",
@@ -6646,14 +7239,32 @@
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "3:short-talk": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "plans a short talk, writes keyword cards, chooses a picture and practises",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:feedback-on-a-talk": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.2.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "SV.1-3.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "listens to a talk and gives praise and one piece of advice on voice, eyes and body",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:interview": {
    "none": "not yet read against this curriculum",
@@ -6691,9 +7302,14 @@
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "3:commas-in-lists": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "sets the commas in a list and leaves the one before och out",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:look-up-base-form": {
    "none": "not yet read against this curriculum",
@@ -6716,14 +7332,24 @@
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "3:revise-a-story": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "checks a draft with a list and adds, takes out and changes words",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:final-copy": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "copies a finished text legibly with title, margin and paragraphs",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:write-a-report": {
    "none": "not yet read against this curriculum",
@@ -6731,9 +7357,18 @@
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "3:write-for-a-reader": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "thinks about what a reader needs to know and how the words are taken, also on a screen",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:describe-an-object": {
    "none": "not yet read against this curriculum",
@@ -6786,14 +7421,24 @@
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "3:poem-rhyme-simile-repetition": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "marks the rhymes, a repetition and a comparison in a poem",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:prepare-reading-aloud": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "marks pauses and stresses in a text and practises reading it aloud",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:read-aloud-to-an-audience": {
    "none": "not yet read against this curriculum",
@@ -6806,9 +7451,14 @@
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "3:perform-a-play": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "reads a short play, marks the lines of one's role and performs it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:reflect-on-learning": {
    "none": "not yet read against this curriculum",
@@ -6855,9 +7505,18 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "1:festivals-of-the-year": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "puts the festivals of the school year in order and tells how a family celebrates one; the stories and symbols of a faith are not asked",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:my-timeline": {
    "rows": [
@@ -6870,9 +7529,18 @@
    "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:fact-or-fiction": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells a sentence about something real from one that is made up",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:spring-flowers": {
    "rows": [
@@ -6889,19 +7557,38 @@
    "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "1:pet-care": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "makes a care plan for a pet; what the animal is called and how it is grouped is not asked",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:dog-cat-body-language": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "reads what a dog or a cat shows with its body and how one behaves safely with it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:animal-products": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "matches a farm animal to what people get from it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:nutrition-circle": {
    "none": "not yet read against this curriculum",
@@ -6909,19 +7596,42 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "2:pocket-money": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SO.1-3.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "plans a purchase: is the money enough, how much is left and what one saves for",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:safe-by-bus": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SO.1-3.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "waits, gets on, gets off and crosses safely when taking the bus",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:scooter-course": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "IDH.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "IDH.1-3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "rides a scooter course with braking and turning, helmet on and rules kept",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:air-takes-space": {
    "rows": [
@@ -6938,14 +7648,24 @@
    "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:fire-useful-dangerous": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SO.1-3.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells where fire helps and where it is dangerous and the rules for matches and candles",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:fire-protection-school": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SO.1-3.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "finds the extinguisher, the escape sign, the alarm and the meeting place and puts the steps of a fire drill in order",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:emergency-call": {
    "rows": [
@@ -6983,9 +7703,18 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "2:meadow-plants": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "names common plants of the meadow and tells the poisonous ones from the others",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:food-chains": {
    "rows": [
@@ -6998,9 +7727,18 @@
    "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "2:tool-safety": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "TK.1-3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "tells what each tool does and uses the rules for working safely with it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:stable-tower": {
    "rows": [
@@ -7040,9 +7778,14 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "3:childrens-rights": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "matches examples to the rights of the child and tells a right from a wish",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:festivals-religions": {
    "rows": [
@@ -7065,9 +7808,18 @@
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "3:forest-food-web": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "puts a food chain of the forest in order and tells what happens when one link is missing",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:compare-habitats": {
    "none": "not yet read against this curriculum",
@@ -7114,9 +7866,26 @@
    "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "3:electric-circuit": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "NO.1-3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "TK.1-3.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "builds a circuit, tests and sorts materials by whether they conduct and records it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:electricity-safety": {
    "rows": [
@@ -7181,14 +7950,24 @@
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "3:anticipate-traffic-dangers": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SO.1-3.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "thinks ahead in traffic scenes: the blind spot of a lorry, where to wait, what can happen next",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:timeline-decades": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "reads a timeline in years, decades and centuries and calculates with them",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:stone-age": {
    "rows": [
@@ -8230,8 +9009,18 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
   },
   "3:kind-words-online": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SV.1-3.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells how a message may be taken by the one who reads it and what to do when words hurt",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:quick-or-careful-decision": {
    "none": "not yet read against this curriculum",
@@ -8368,8 +9157,14 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
   },
   "1:repeated-reading": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "reads the same short text three times, more smoothly and with expression each time",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:connect-two-things": {
    "none": "not yet read against this curriculum",
@@ -8464,8 +9259,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
   },
   "2:rhyme-repeat-and-beat": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "claps the beat of a poem and finds its rhymes and its repeated line",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:what-the-picture-tells": {
    "none": "not yet read against this curriculum",
@@ -8524,16 +9325,32 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
   },
   "3:listen-for-main-idea": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SV.1-3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "listens to a text read aloud and tells its main idea and the details it gave",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:complete-sentences-with-detail": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
   },
   "3:story-endings": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SV.1-3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "compares how stories end and writes an ending of one's own",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:adding-endings-spelling": {
    "none": "not yet read against this curriculum",
@@ -8552,8 +9369,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
   },
   "K:turn-a-shape-into-a-picture": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "draws on from a shape until it is a picture of one's own, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:predict-and-observe": {
    "none": "not yet read against this curriculum",
@@ -8704,24 +9527,64 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "1:big-feelings-and-stress": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "stops, breathes and counts before acting, tells good stress from hard stress and tells a grown-up",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:make-friends-solve-conflicts": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "1:different-ways-to-learn": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells how classmates learn in different ways and how one includes them",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:teasing-or-bullying": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "tells teasing among friends from bullying and what one does then",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:grown-ups-phone-number": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "learns a grown-up's phone number by heart and fills in a safety card with it and 112",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:safe-or-unsafe-stay-away": {
    "none": "not yet read against this curriculum",
@@ -8732,8 +9595,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "2:germs-and-vaccines": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "tells how germs spread and how washing hands, covering a cough and vaccines protect",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:asthma-diabetes-epilepsy": {
    "none": "not yet read against this curriculum",
@@ -8744,8 +9613,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "2:nutrients-and-healthier-choices": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "tells what the nutrients in food give the body and chooses the healthier food",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:portions-of-each-food-group": {
    "none": "not yet read against this curriculum",
@@ -8764,16 +9639,36 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "2:thoughts-feelings-i-message": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "tells how a thought changes a feeling and says what one feels and needs in a sentence that begins with I",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:reading-feelings-clues": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "2:good-friends-fix-a-friendship": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells what a good friend does and practises making up again",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:respectful-words-kindness": {
    "none": "not yet read against this curriculum",
@@ -8796,12 +9691,36 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "2:online-safety-requests": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "decides what may be shared online and what one answers to a request",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:reporting-or-tattling": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells reporting that keeps someone safe from tattling",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:where-to-get-health-information": {
    "none": "not yet read against this curriculum",
@@ -8812,8 +9731,18 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "3:tick-check": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "IDH.1-3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "learns the places of the body to check after time outdoors and gets a grown-up for a tick",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:your-growing-brain": {
    "none": "not yet read against this curriculum",
@@ -8894,8 +9823,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "1:family-celebrations-traditions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells and compares what families celebrate at home",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:how-families-meet-needs": {
    "none": "not yet read against this curriculum",
@@ -8922,16 +9857,40 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "1:where-in-the-classroom": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "IDH.1-3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.1-3.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "reads a map of the classroom and tells where things are with words of position",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:texas-us-map-globe": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "1:landforms-water-weather": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "sorts land forms, waters and weather and describes the place one lives in",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:many-jobs-one-good": {
    "none": "not yet read against this curriculum",
@@ -8970,16 +9929,46 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "2:past-present-future": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "sorts events into past, present and future and uses the words of time",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:make-a-timeline": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "reads a timeline and makes one of the own life",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:technology-then-now": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "TK.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "sorts technology for talking, travelling and playing and tells how inventions changed how people meet their needs",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:marshall-rangel-roosevelt": {
    "none": "not yet read against this curriculum",
@@ -8990,16 +9979,36 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "2:map-key-route": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "IDH.1-3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "follows a route on a map with its key and makes a map of a known place with a key and a route",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:capitals-and-neighbors": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "2:producers-consumers": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.3.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells who makes and who buys something",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:resource-to-product": {
    "none": "not yet read against this curriculum",
@@ -9038,8 +10047,18 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "3:nonprofits-civic-groups": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells an association from a company and plans how a class can help one",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:heroes": {
    "none": "not yet read against this curriculum",
@@ -9068,8 +10087,18 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
   },
   "K:make-a-picture-graph": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "sorts things, puts one picture for each and compares the rows, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:income-or-gift": {
    "none": "not yet read against this curriculum",
@@ -9236,8 +10265,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
   },
   "2:quiet-loud-sounds": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "NO.1-3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "sorts quiet and loud sounds and tells why each is used",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:sun-moon-telescopes": {
    "none": "not yet read against this curriculum",
@@ -9284,8 +10319,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
   },
   "3:models-sun-earth-moon": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "NO.1-3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "tells what goes round what and how long it takes, with a model of the sun, the earth and the moon",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:discoveries-changed-world": {
    "none": "not yet read against this curriculum",
@@ -9296,8 +10337,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
   },
   "3:states-of-matter-changes": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "NO.1-3.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "sorts solids, liquids and gases and predicts the change that heating or cooling brings",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:energy-all-around": {
    "none": "not yet read against this curriculum",
@@ -9316,8 +10363,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
   },
   "3:migration-hibernation-dormancy": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "sorts moving away, hibernating and resting and tells what in the weather causes each",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:energy-in-food-chains": {
    "none": "not yet read against this curriculum",
@@ -9476,20 +10529,46 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "1:characters-and-setting-in-a-play": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "reads a short play, tells its characters, place and time and who says each line, and writes one more line",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:connections-and-comments": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "tells what a text reminds one of and writes a comment on it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:time-order-or-describing": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "1:parts-of-digital-texts": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SV.1-3.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells what the heading, the caption, the link and the film on a page of a screen are for",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:fix-spelling-and-publish": {
    "none": "not yet read against this curriculum",
@@ -9608,8 +10687,18 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "3:kinds-of-traditional-tales": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells a fable, a fairy tale, a legend and a myth apart by their clues",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:major-minor-characters": {
    "none": "not yet read against this curriculum",
@@ -9674,8 +10763,22 @@
    "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
   },
   "1:online-feels-wrong-get-help": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "TK.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "SV.1-3.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "stops, keeps the screen and tells a trusted grown-up when something online feels wrong",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:poisoning-look-get-help": {
    "none": "not yet read against this curriculum",
@@ -9690,8 +10793,18 @@
    "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
   },
   "2:protect-five-senses": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "NO.1-3.2.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "matches each sense to what protects it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:liquid-volume-or-weight": {
    "none": "not yet read against this curriculum",
@@ -9714,20 +10827,36 @@
    "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
   },
   "K:keep-trying": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:put-materials-back": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "puts each material of the group back in its place, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:feelings-and-what-helps": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
   },
   "K:solve-a-toy-problem": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.4.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.4.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "chooses a fair way when two children want the same toy, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:voice-that-fits": {
    "none": "not yet read against this curriculum",
@@ -9792,12 +10921,28 @@
    "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
   },
   "K:which-holds-more": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "MA.1-3.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "pours and compares which of two vessels holds more, in preschool; no unit of volume yet",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:my-day": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "puts the parts of the day in order with before and after, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:pretend-bakery": {
    "rows": [
@@ -9922,12 +11067,28 @@
    "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
   },
   "1:sort-by-property": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "NO.1-3.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "sorts things by one property at a time (shape, colour, surface, size, weight) and tells the rule",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:puddle-to-ocean": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "compares waters from the puddle to the ocean by size, shape and fresh or salt water",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:life-cycles-bird-mammal-fish": {
    "none": "not yet read against this curriculum",
@@ -10002,8 +11163,18 @@
    "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
   },
   "3:respond-to-bullying": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "practises what one does when bullied or when one sees it, in person and online",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:arrow-code-paths": {
    "none": "not yet read against this curriculum",
@@ -10026,24 +11197,44 @@
    "review": "g5-de 2026-12-17"
   },
   "P:harvest-table-count": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "counts the fruits and vegetables of the harvest table, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "P:lantern-patterns": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "continues a simple pattern on a lantern, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "P:advent-wreath-count": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "counts the candles of the Advent wreath week by week, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "P:boot-pairs": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "finds the boots that belong together as a pair, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "P:carnival-mask-mirror": {
    "none": "not yet read against this curriculum",
@@ -10051,9 +11242,14 @@
    "review": "g5-de 2026-12-17"
   },
   "P:easter-egg-patterns": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "continues the pattern on an egg, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:lines-parallel-perpendicular": {
    "none": "not yet read against this curriculum",
@@ -10071,9 +11267,18 @@
    "review": "g5-de 2026-12-17"
   },
   "2:ask-and-write-story-problems": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "MA.1-3.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.1-3.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "tells which questions a story lets one work out and makes up a story problem",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:views-of-objects": {
    "none": "not yet read against this curriculum",
@@ -10251,9 +11456,18 @@
    "review": "g5-de 2026-12-17"
   },
   "2:expansion-test": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.4-6.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "makes a sentence longer with a group of words that tells where, when or how",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:read-a-kids-web-page": {
    "none": "not yet read against this curriculum",
@@ -10364,9 +11578,14 @@
    "review": "g5-de 2026-12-17"
   },
   "3:adjective-suffixes-ig-lich": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "builds adjectives with an ending and spells them",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:collect-ideas-before-writing": {
    "none": "not yet read against this curriculum",
@@ -10421,9 +11640,18 @@
    "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:kita-garden": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.4.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "sows, waters and watches the plants of the preschool bed grow, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:animals-prepare-for-winter": {
    "rows": [
@@ -10474,9 +11702,18 @@
    "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:build-instruments": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "builds a simple instrument from household things and plays it, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:electricity-detectives": {
    "rows": [
@@ -10493,64 +11730,148 @@
    "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "P:baking-steps": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "puts the pictures of a recipe in order, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "P:snow-tracks": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "matches a track in the snow to its animal, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "P:dressing-order": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "puts the clothes for cold weather in the order one puts them on, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "P:fire-brigade-kit": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "finds what belongs to the fire brigade and tells what it is for, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "P:caterpillar-to-butterfly": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "puts the life of a butterfly in order, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "P:be-seen": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "SO.1-3.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "chooses what helps a driver see one in the dark, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "P:forest-bingo": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "looks for and ticks what is found on a forest day, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:sow-and-plant": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "puts the steps of sowing in order and names the garden tools",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:conifers": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "tells spruce, pine and fir apart by needles and cones and names them",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:migrating-birds": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "names common birds and sorts those that fly south from those that stay",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:winter-birds": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "names the birds at the feeder by their marks and counts them in a table",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:thermometer-celsius": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "NO.1-3.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "reads a thermometer above and below zero and matches known temperatures; no investigation of one's own is recorded",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:clean-air": {
    "none": "not yet read against this curriculum",
@@ -10563,9 +11884,18 @@
    "review": "g5-de 2026-12-17"
   },
   "3:animals-in-water": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "sorts animals of the water by how they breathe and where they lay their eggs",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:weather-in-german-cities": {
    "none": "not yet read against this curriculum",
@@ -10578,14 +11908,40 @@
    "review": "g5-de 2026-12-17"
   },
   "3:bridge-types": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "TK.1-3.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "recognises four kinds of bridges, tells how each carries its load and draws a bridge for a place",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:paper-profiles": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "TK.1-3.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.1-3.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "reads and draws a bar chart of what folded paper carries and explains why folding makes it strong",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:potato": {
    "none": "not yet read against this curriculum",
@@ -10593,9 +11949,14 @@
    "review": "g5-de 2026-12-17"
   },
   "3:wolf-and-dog": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "sorts traits into wolf, dog or both and tells that the dog descends from the wolf",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:balance-devices": {
    "rows": [
@@ -10612,14 +11973,36 @@
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "3:water-pollution": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "NO.1-3.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "sorts what may go down the drain and puts the way of waste water through the cleaning works in order",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:how-a-device-works": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "TK.1-3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "matches the parts of a bicycle bell or a torch to their job",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:fire-triangle": {
    "none": "not yet read against this curriculum",
@@ -10662,9 +12045,14 @@
    "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:children-conference": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "votes with one dot and keeps to what the group decided, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:big-questions": {
    "rows": [
@@ -10705,14 +12093,36 @@
    "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "1:our-town-places": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "SO.1-3.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.2.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "matches the places of the own town to what people do and get there",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:media-in-my-day": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "SV.1-3.3.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "keeps a diary of the media used in one day and sorts them",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:advent-nikolaus": {
    "none": "not yet read against this curriculum",
@@ -10730,14 +12140,36 @@
    "review": "g5-de 2026-12-17"
   },
   "2:class-flea-market": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "SO.1-3.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "reads price tags, adds prices and gives change at a class flea market; what using things again does for the environment is not asked",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:compass-and-sun": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "IDH.1-3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "names the four directions on a compass rose and finds them by the sun",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:our-district": {
    "none": "not yet read against this curriculum",
@@ -10750,14 +12182,28 @@
    "review": "g5-de 2026-12-17"
   },
   "3:compare-transport": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "compares ways to travel by time and exhaust and chooses the best one for a trip",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:map-types": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "matches a question to the map that answers it and the signs to their map",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:museum-and-archive": {
    "none": "not yet read against this curriculum",
@@ -10785,9 +12231,18 @@
    "review": "g5-de 2026-12-17"
   },
   "3:mayor-and-council": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "SO.1-3.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "sorts what the municipality decides and matches council and citizens to what they do",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:media-functions": {
    "none": "not yet read against this curriculum",
@@ -10800,9 +12255,18 @@
    "review": "g5-de 2026-12-17"
   },
   "3:washboard-to-machine": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "TK.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "puts the ways of washing clothes in order through time and tells how long a washing day took",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:school-way-practice": {
    "rows": [
@@ -10857,9 +12321,22 @@
    "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "1:my-body-belongs-to-me": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "names the parts of the body, says no to a touch and names whom to tell a secret that feels wrong",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:healthy-lunchbox": {
    "none": "not yet read against this curriculum",
@@ -10867,9 +12344,18 @@
    "review": "g5-de 2026-12-17"
   },
   "2:doctor-or-dentist": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "SO.1-3.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells when a child goes to the health centre, the dentist or the school nurse",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:production-and-price": {
    "none": "not yet read against this curriculum",
@@ -10882,9 +12368,18 @@
    "review": "g5-de 2026-12-17"
   },
   "3:regional-food": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "sorts food from the region and from far away and tells what that means for the environment",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:extinguish": {
    "none": "not yet read against this curriculum",
@@ -10897,19 +12392,50 @@
    "review": "g5-de 2026-12-17"
   },
   "3:first-aid-small-injuries": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "IDH.1-3.3.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "matches a small injury to the first thing one does",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:beauty-ideals": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.5.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "BL.1-3.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "compares a real photo with an edited one of an advertisement and says something one values in oneself",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:picture-signs-for-order": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "reads and draws the picture signs that show where things belong, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:kita-group-rules": {
    "none": "not yet read against this curriculum",
@@ -10937,9 +12463,18 @@
    "review": "de-c4 2026-12-17"
   },
   "P:kitchen-lab": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "measures and mixes kitchen things and tells what happens, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:write-digits-clearly": {
    "none": "not yet read against this curriculum",
@@ -10987,9 +12522,18 @@
    "review": "de-c4 2026-12-17"
   },
   "2:find-all-combinations": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "rows": [
+    {
+     "id": "MA.1-3.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.4-6.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "finds all the combinations with a table",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:combinations-system-and-word": {
    "none": "not yet read against this curriculum",
@@ -11047,9 +12591,18 @@
    "review": "de-c4 2026-12-17"
   },
   "3:invent-word-problems": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "rows": [
+    {
+     "id": "MA.1-3.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.1-3.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "matches stories to calculations and invents word problems of one's own",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:questions-about-data": {
    "none": "not yet read against this curriculum",
@@ -11237,9 +12790,14 @@
    "review": "de-c4 2026-12-17"
   },
   "K:songs-from-around-the-world": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "rows": [
+    {
+     "id": "F.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "sings and moves to songs from several countries, in preschool",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:many-answers-to-big-questions": {
    "rows": [
@@ -11262,9 +12820,18 @@
    "review": "de-g6 2026-12-21"
   },
   "1:sounds-from-moving-air": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "rows": [
+    {
+     "id": "NO.1-3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "makes sounds with moving air and finds which bottle or straw sounds highest and lowest",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:weather-through-the-seasons": {
    "none": "not yet read against this curriculum",
@@ -11297,9 +12864,18 @@
    "review": "de-g6 2026-12-21"
   },
   "3:active-leisure-nearby": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "rows": [
+    {
+     "id": "IDH.1-3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "IDH.1-3.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "reads a plan of the active leisure offers nearby and plans to try one",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:what-our-senses-do": {
    "none": "not yet read against this curriculum",
@@ -11312,9 +12888,18 @@
    "review": "de-g6 2026-12-21"
   },
   "3:mass-production-and-resources": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "follows a T-shirt from the field to the shop and judges what helps the environment",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:levers-spin-and-gears": {
    "none": "not yet read against this curriculum",
@@ -11322,9 +12907,18 @@
    "review": "de-g6 2026-12-21"
   },
   "3:input-processing-output": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "rows": [
+    {
+     "id": "TK.1-3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "sorts the steps of a drinks or deposit machine into input, processing and output",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:write-building-instructions": {
    "none": "not yet read against this curriculum",
@@ -11342,9 +12936,18 @@
    "review": "de-g6 2026-12-21"
   },
   "3:research-customs-and-food": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "rows": [
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "researches a festival with interviews and books and presents it",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:model-and-reality": {
    "none": "not yet read against this curriculum",
@@ -11352,9 +12955,14 @@
    "review": "de-g6 2026-12-21"
   },
   "3:cycling-signs-and-rules": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "rows": [
+    {
+     "id": "SO.1-3.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "learns the signs and rules for cyclists, who goes first and the hand signals",
+   "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:program-a-sequence": {
    "none": "not yet read against this curriculum",

@@ -36,7 +36,9 @@ const PAPER = loc === 'en' || loc === 'es' ? 'Letter' : 'A4';
 // the height of a sheet inside its margins (14 mm top and bottom), one millimetre short so that rounding never spills a line onto a new sheet
 const PAGE_H = (PAPER === 'Letter' ? 279.4 : 297) - 28 - 1;
 const HOST = 'https://www.lessoncraftstudio.com';
-const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// French: no line ends after « or begins with » ; ? ! : (2026-12-22, a closing » stood alone on a line)
+const glue = (s) => (loc === 'fr' ? s.replace(/« /g, '«\u00a0').replace(/ (?=[»;:?!])/g, '\u00a0') : s);
+const esc = (s) => glue(String(s)).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : '{' + k + '}'));
 const thumb = (slug) => HOST + '/' + loc + '/decks/' + slug + '/thumbnail.png';
 
@@ -154,6 +156,9 @@ table { border-collapse: collapse; width: 100%; }
 .cover.tighter .glance { font-size: 8.5pt; }
 .cover.tighter .glance td { padding: 0.8mm 2.5mm 0.8mm 0; line-height: 1.25; }
 .cover.tighter .glance td.s { font-size: 7.5pt; }
+/* still over (12 French lessons, each with two or three programme lines, 2026-12-22): the goals column takes more width */
+.cover.wider .glance td.s, .cover.wider .glance td.s.w { width: 92mm; }
+.cover.wider .glance th:nth-child(2) { width: 40mm; }
 .cover .where { position: absolute; bottom: 0; left: 0; font-size: 9pt; color: #46625b; }
 /* a lesson sheet that would run past its foot: tighter first, then without the box for own notes */
 .lesson.tight .obj { margin-top: 1.5mm; font-size: 11.5pt; }
@@ -172,6 +177,9 @@ table { border-collapse: collapse; width: 100%; }
 .lesson.squeeze2 .need li { padding-top: 0.8mm; padding-bottom: 0.8mm; }
 .lesson.squeeze2 .cols { margin-top: 3mm; }
 .lesson.squeeze .note dt { margin-top: 1.6mm; }
+/* still over (a two-day French lesson with three pages, 2026-12-22): the list takes width from the pictures, one size down */
+.lesson.squeeze3 .cols { grid-template-columns: 1fr 44mm; gap: 6mm; }
+.lesson.squeeze3 .need { font-size: 10.5pt; line-height: 1.36; }
 .lesson .no { font-size: 11pt; font-weight: 700; color: #146b5e; letter-spacing: 0.04em; text-transform: uppercase; }
 .lesson h2 { font-size: 24pt; margin-top: 1mm; }
 .lesson .obj { margin-top: 2.5mm; font-size: 12.5pt; max-width: 160mm; }
@@ -265,7 +273,8 @@ footer { position: absolute; bottom: 0; left: 0; right: 0; font-size: 8.5pt; col
     let over = await runsOver();
     if (over.some((o) => o.sheet === 1)) { await page.evaluate(() => document.querySelector('section.cover').classList.add('tight')); over = await runsOver(); }
     if (over.some((o) => o.sheet === 1)) { await page.evaluate(() => document.querySelector('section.cover').classList.add('tighter')); over = await runsOver(); }
-    for (const cls of ['tight', 'nomine', 'squeeze', 'squeeze2']) {
+    if (over.some((o) => o.sheet === 1)) { await page.evaluate(() => document.querySelector('section.cover').classList.add('wider')); over = await runsOver(); }
+    for (const cls of ['tight', 'nomine', 'squeeze', 'squeeze2', 'squeeze3']) {
       const sheets = over.filter((o) => o.sheet > 1).map((o) => o.sheet);
       if (!sheets.length) break;
       await page.evaluate((list, c) => { const all = [...document.querySelectorAll('section.page')]; for (const n of list) if (all[n - 1].classList.contains('lesson')) all[n - 1].classList.add(c); }, sheets, cls);

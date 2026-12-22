@@ -128,6 +128,7 @@ function run(d) {
         if (slugs.has(x.slug)) fail('P1', w + ': slug used twice'); slugs.add(x.slug);
         if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(x.slug || '')) fail('P1', w + ': slug is not url-safe');
         if (!['pilot', 'live'].includes(x.status)) fail('P1', w + ': status "' + x.status + '"');
+        if (/\{\w+\}/.test([x.title, x.metaTitle, x.metaDescription].join(' '))) fail('P1', w + ': a placeholder stands unfilled in the title or metadata');
         if (!x.title || !x.metaTitle || !x.metaDescription) fail('P1', w + ': title or metadata missing');
         else {
           if (x.metaTitle.length > 70) fail('P1', w + ': meta title has ' + x.metaTitle.length + ' characters (70 at most)');
@@ -358,6 +359,7 @@ const WORD_POISONS = WORD_LOCS.flatMap((l) => [
 ]);
 const POISONS = [
   ['two units with one slug', 'P1', (d) => { const u = clone(d.loc.en.units[0]); u.id += '-b'; d.loc.en.units.push(u); }],
+  ['a placeholder that nobody filled', 'P1', (d) => { d.loc.en.units[0].metaDescription = '{L} lessons. ' + d.loc.en.units[0].metaDescription.slice(0, 140); }],
   ['a meta description of 60 characters', 'P1', (d) => { d.loc.en.units[0].metaDescription = 'A unit about adding and subtracting for the first grade here.'; }],
   ['a lesson on a teaching point that does not exist', 'P2', (d) => { d.loc.en.units[0].lessons[0].point = '9:nothing'; }],
   ['a block on a teaching point that does not exist', 'P2', (d) => { d.loc.en.packs[0].blocks[0].point = '9:nothing'; }],

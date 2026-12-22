@@ -220,7 +220,7 @@ module.exports = {
   "hånd": {"p":"body parts/hand","gen":"f","g":"h:h å:å nd:n","n":17},
   "blad": {"p":"spring/leaf","gen":"n","g":"b:b l:l a:aa d:-","n":17},
   "gitar": {"p":"activities/guitar","gen":"m","g":"g:j i:ii t:t a:a r:r","n":16},
-  "tv": {"p":"around the house/television","gen":"m","g":"t:t v:v","n":4},
+  "tv": {"p":"art:platt-tv","gen":"m","g":"t:t v:v","n":4},
   "huske": {"p":"toys/swing","gen":"f","g":"h:h u:u s:s k:k e:e","n":7,"x":1},
   "sklie": {"p":"toys/slide","gen":"f","g":"s:s k:k l:l i:ii e:e","n":5,"x":1},
   "vifte": {"p":"around the house/fan","gen":"f","g":"v:v i:i f:f t:t e:e","n":5,"x":1},

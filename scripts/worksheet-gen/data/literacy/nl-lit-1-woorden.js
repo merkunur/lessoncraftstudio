@@ -146,7 +146,7 @@ module.exports = {
   wol: ["w:w o:o l:l", 6],
   tol: ["t:t o:o l:l", 6],
   kop: ["k:k o:o p:p", 6],
-  bom: ["b:b o:o m:m", 6],
+  boos: ["b:b oo:oo s:s", 4],
   ton: ["t:t o:o n:n", 6],
   boot: ["b:b oo:oo t:t", 4],
   boom: ["b:b oo:oo m:m", 4],

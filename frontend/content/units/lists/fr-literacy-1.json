@@ -44,8 +44,7 @@
     {
      "point": "1:syllables-split",
      "types": [
-      "G1-305",
-      "G1-326"
+      "G1-305"
      ],
      "id": "les-syllabes-du-mot",
      "title": "J'entends et je découpe les syllabes",
@@ -147,22 +146,10 @@
     {
      "point": "K:segment-phonemes",
      "types": [
-      "K-318",
       "K-329"
      ],
      "id": "une-case-par-son",
-     "title": "Une case pour chaque son",
-     "kind": "existing",
-     "line": "F.CP.27"
-    },
-    {
-     "point": "K:cvc-build",
-     "types": [
-      "K-231",
-      "K-224"
-     ],
-     "id": "construire-le-mot",
-     "title": "Je construis le mot, je complète le mot",
+     "title": "Un son, un jeton : je compte les sons du mot",
      "kind": "existing",
      "line": "F.CP.27"
     },
@@ -564,6 +551,17 @@
      "line": "F.CP.58"
     },
     {
+     "point": "1:word-families-syllable-reading",
+     "types": [
+      "G1-333",
+      "G1-331"
+     ],
+     "id": "syllabes-a-deux-consonnes",
+     "title": "bra, cra, dra : deux consonnes qui se suivent",
+     "kind": "existing",
+     "line": "F.CP.2 F.CP.8"
+    },
+    {
      "point": "1:accents",
      "needs": "fr-literacy-24",
      "id": "les-accents",
@@ -739,6 +737,27 @@
      "line": "F.CP.3 F.CP.25 F.CP.8 F.CP.27"
     },
     {
+     "point": "K:segment-phonemes",
+     "types": [
+      "K-318"
+     ],
+     "id": "un-son-plusieurs-lettres",
+     "title": "Une case pour chaque son, parfois deux lettres",
+     "kind": "existing",
+     "line": "F.CP.27"
+    },
+    {
+     "point": "K:cvc-build",
+     "types": [
+      "K-231",
+      "K-224"
+     ],
+     "id": "construire-le-mot",
+     "title": "Je construis le mot, je complète le mot",
+     "kind": "existing",
+     "line": "F.CP.27"
+    },
+    {
      "point": "1:digraphs",
      "types": [
       "G1-380",
@@ -753,9 +772,8 @@
      "point": "1:syllables-split",
      "types": [
       "G1-327",
-      "G1-324",
-      "G1-331",
-      "G1-333"
+      "G1-326",
+      "G1-324"
      ],
      "id": "mots-longs",
      "title": "Je lis les mots longs, syllabe par syllabe",
@@ -972,8 +990,6 @@
     {
      "point": "K:word-sentence-tracing",
      "types": [
-      "K-389",
-      "K-392",
       "K-388",
       "K-391"
      ],
@@ -981,6 +997,17 @@
      "title": "Les mots-outils de l'année : je les lis, je les écris",
      "kind": "existing",
      "line": "F.CP.5 F.CP.56"
+    },
+    {
+     "point": "K:sight-words-reading",
+     "types": [
+      "K-392",
+      "K-389"
+     ],
+     "id": "les-petits-mots-d-un-coup-d-oeil",
+     "title": "Les petits mots, d'un coup d'œil",
+     "kind": "existing",
+     "line": "F.CP.5"
     },
     {
      "point": "1:read-and-follow",

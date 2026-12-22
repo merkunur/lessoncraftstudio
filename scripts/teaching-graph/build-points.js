@@ -66,7 +66,14 @@ function build(opt = {}) {
   const authored = opt.authored || readJson(path.join(DIR, 'order.json'), { subjects: {} }).subjects || {};
   const additions = opt.additions || readJson(path.join(DIR, 'type-additions.json'), { types: {} }).types || {};
   // points the coverage map does not hold (types made after it): same fields, no worksheets of their own yet
-  for (const x of readJson(path.join(DIR, 'extra-points.json'), { points: [] }).points || []) map.points.push(Object.assign({ worksheets: [], activities: [], planned: [], verdict: 'gap', extra: true }, x));
+  const extraPoints = opt.extraPoints || readJson(path.join(DIR, 'extra-points.json'), { points: [] });
+  for (const x of extraPoints.points || []) map.points.push(Object.assign({ worksheets: [], activities: [], planned: [], verdict: 'gap', extra: true }, x));
+  // `share` { point id: [type ids] }: a point of the coverage map that also hands out a type whose home is another point
+  for (const [pid, ids] of Object.entries(extraPoints.share || {})) {
+    const p = map.points.find((x) => x.tp === pid);
+    if (!p) { bad('extra-points.json share: no point ' + pid); continue; }
+    p.sharedTypes = [...new Set((p.sharedTypes || []).concat(ids))];
+  }
   const STRANDS = strandNames();
   const { loadAllTypes } = require(path.join(REPO, 'scripts', 'worksheet-gen', 'lib', 'load-types.js'));
   const loaded = loadAllTypes();

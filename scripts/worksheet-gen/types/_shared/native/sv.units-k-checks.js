@@ -11,6 +11,8 @@ const S = (s, q, yn) => Object.assign(Y(q, yn), { s });
 /* ---------------------------------------------------------------- ritat i kod */
 const star = (x, y, r) => { const p = []; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? r * 0.42 : r; p.push((x + q * Math.cos(a)).toFixed(1) + ',' + (y + q * Math.sin(a)).toFixed(1)); } return `<polygon points="${p.join(' ')}" fill="#FFF3B0"/>`; };
 const NIGHT = '<rect x="3" y="3" width="94" height="94" rx="10" fill="#22315C"/>';
+const O = (id, w) => ({ w: `(${w})`, html: (px) => require('./_sv-world-k-art.js').obj(id, px) });
+const SOL = O('sol', 'solen'), MANE = O('manen', 'månen'), JORD = O('jorden', 'jorden');
 const STARS = svg(NIGHT + [[24, 26, 7], [58, 18, 5], [80, 38, 7], [42, 50, 6], [18, 70, 5], [66, 68, 8], [84, 82, 4], [44, 84, 5]].map((s) => star(...s)).join(''), '(stjärnorna)');
 /** månen: k = hur stor del som lyser, 0-1 (växande måne: den högra sidan lyser först) */
 const moon = (k, w) => { const r = 32, x = (r * Math.abs(1 - 2 * k)).toFixed(1); return svg(NIGHT + `<circle cx="50" cy="50" r="${r}" fill="#4A5887"/>` + (k >= 1 ? `<circle cx="50" cy="50" r="${r}" fill="#FFF3B0"/>` : `<path d="M50 ${50 - r} A${r} ${r} 0 0 1 50 ${50 + r} A${x} ${r} 0 0 ${k < 0.5 ? 0 : 1} 50 ${50 - r} Z" fill="#FFF3B0"/>`), w); };
@@ -128,7 +130,7 @@ module.exports = batch('units-k', true, {
     P('Mormor fyller år. Vad skriver vi till henne?', [CARD, SIGN, LIST]),
     P('Bänken är nymålad. Ingen får sätta sig. Vad skriver vi?', [SIGN, LIST, CARD]),
     P('Vi skriver en lista till badet. Vad ska stå på den?', ['clothing/swimsuit=(baddräkt)', 'clothing/snow_boots=(vinterskor)', 'classroom/ruler=(linjal)']),
-    P('Vi skriver en lista till affären. Vad kan stå på den?', ['breakfast/milk=(mjölk)', 'space/moon=(måne)', 'camping/rock=(sten)']),
+    P('Vi skriver en lista till affären. Vad kan stå på den?', ['breakfast/milk=(mjölk)', MANE, 'camping/rock=(sten)']),
     P('Vad skriver man med?', ['classroom/pencil=(blyertspenna)', 'classroom/scissors=(sax)', 'classroom/glue=(lim)']),
     Y('En lista hjälper oss att komma ihåg.', true, LIST),
     Y('Man kan rita på listan om man inte kan skriva ordet än.', true),
@@ -170,16 +172,16 @@ module.exports = batch('units-k', true, {
 
   /* ------------------------------------------------ NO */
   'K-097': { items: [
-    P('Vad lyser på dagen och ger oss värme?', ['space/sun=(solen)', 'space/moon=(månen)', STARS]),
-    P('Var bor vi?', ['space/earth=(jorden)', 'space/moon=(månen)', 'space/sun=(solen)']),
-    P('Vad går runt jorden?', ['space/moon=(månen)', 'space/sun=(solen)', STARS]),
-    P('På natten ser vi många små, ljusa prickar på himlen. Vad är det?', [STARS, 'space/earth=(jorden)', 'space/sun=(solen)']),
-    P('Vad har både land och hav?', ['space/earth=(jorden)', 'space/sun=(solen)', 'space/moon=(månen)']),
-    P('Vad får vi aldrig titta rakt på?', ['space/sun=(solen)', 'space/moon=(månen)', STARS]),
-    Y('Solen är en stjärna.', true, 'space/sun'),
-    Y('Månen lyser själv, precis som solen.', false, 'space/moon'),
-    Y('Jorden är rund som en boll.', true, 'space/earth'),
-    Y('Ibland kan man se månen på dagen.', true, 'space/moon'),
+    P('Vad lyser på dagen och ger oss värme?', [SOL, MANE, STARS]),
+    P('Var bor vi?', [JORD, MANE, SOL]),
+    P('Vad går runt jorden?', [MANE, SOL, STARS]),
+    P('På natten ser vi många små, ljusa prickar på himlen. Vad är det?', [STARS, JORD, SOL]),
+    P('Vad har både land och hav?', [JORD, SOL, MANE]),
+    P('Vad får vi aldrig titta rakt på?', [SOL, MANE, STARS]),
+    Y('Solen är en stjärna.', true, SOL),
+    Y('Månen lyser själv, precis som solen.', false, MANE),
+    Y('Jorden är rund som en boll.', true, JORD),
+    Y('Ibland kan man se månen på dagen.', true, MANE),
     Y('Jorden är större än solen.', false),
     Y('Stjärnorna är mycket, mycket långt borta.', true, STARS),
   ] },
@@ -189,7 +191,7 @@ module.exports = batch('units-k', true, {
     P('Vilken bild visar en halv måne?', [HALF, THIN, FULL]),
     P('Månen ser större ut för varje kväll. Vilken bild kommer sist?', [FULL, THIN, HALF]),
     P('Månen ser större ut för varje kväll. Vilken bild kommer först?', [THIN, HALF, FULL]),
-    P('I kväll är himlen full av moln och månen syns inte. Vad ritar barnet i dagboken?', ['weather/cloud=(moln)', 'space/sun=(sol)', FULL]),
+    P('I kväll är himlen full av moln och månen syns inte. Vad ritar barnet i dagboken?', ['weather/cloudy=(moln)', SOL, FULL]),
     Y('Månen ser likadan ut varje kväll.', false),
     Y('Det är samma måne, fast den ser olika ut.', true),
     Y('Ljuset som vi ser på månen kommer från solen.', true),
@@ -243,8 +245,8 @@ module.exports = batch('units-k', true, {
   ] },
   'K-104': { items: [
     P('Vilken bild visar samernas flagga?', [SAMI, SVERIGE, FINLAND]),
-    P('Den röda delen av ringen i flaggan är något på himlen. Vad?', ['space/sun=(solen)', 'space/moon=(månen)', STARS]),
-    P('Den blå delen av ringen i flaggan är något på himlen. Vad?', ['space/moon=(månen)', 'space/sun=(solen)', STARS]),
+    P('Den röda delen av ringen i flaggan är något på himlen. Vad?', [SOL, MANE, STARS]),
+    P('Den blå delen av ringen i flaggan är något på himlen. Vad?', [MANE, SOL, STARS]),
     P('Den 6 februari är samernas nationaldag. Vilket kalenderblad är det?', [cal(6, 'FEBRUARI'), cal(13, 'DECEMBER'), cal(24, 'DECEMBER')]),
     P('Vilken färg finns inte i samernas flagga?', [disc('#8E44AD', '(lila)'), disc('#D52B1E', '(röd)'), disc('#007229', '(grön)')]),
     Y('Samerna är ett urfolk.', true),

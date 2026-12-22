@@ -13,7 +13,7 @@ module.exports = {
     ['Ali sier: «Jeg så et ekorn i skolegården.»', 'Så gøy! Hva gjorde ekornet?', 'Jeg har fått nye sko.'],
     ['Nora sier: «Jeg liker boka om troll.»', 'Det gjør jeg også. Trollet var så lurt!', 'Når skal vi spise?'],
     ['Emil sier: «Vi kan bygge en hytte av pinner.»', 'Ja, og så kan vi legge bar på taket.', 'Broren min heter Jon.'],
-    ['Amina sier: «Jeg syns regn er fint.»', 'Jeg syns også det, for da kommer det sølepytter.', 'Jeg kan telle til hundre.'],
+    ['Amina sier: «Jeg synes regn er fint.»', 'Jeg synes også det, for da kommer det sølepytter.', 'Jeg kan telle til hundre.'],
     ['Jonas sier: «Jeg har lært å svømme.»', 'Hvor lærte du det?', 'I dag er det tirsdag.'],
     ['Maja sier: «Hunden vår er redd for torden.»', 'Hva gjør dere når det tordner?', 'Jeg vil ha den røde blyanten.'],
     ['Leo sier: «Jeg fant en rar stein på stranda.»', 'Kan du fortelle hvordan den ser ut?', 'Vi skal ha gym etterpå.'],
@@ -22,6 +22,10 @@ module.exports = {
 
   /** G1-737: a short show and tell read aloud: [child, text, thing, wrong things, place key, why] */
   VIS: [
+    ['Jonas', 'Se her! Dette er et blad. Jeg plukket det opp i skogen. Jeg valgte det fordi det har så fine striper.', 'blad', ['fjær', 'kongle'], 'skog'],
+    ['Amina', 'Dette er en ball. Jeg har hatt den hjemme siden jeg var liten. Jeg viser den fordi den spretter så høyt.', 'ball', ['bok', 'dukke'], 'hus'],
+    ['Leo', 'Dette er ei bøtte. Jeg fant den på stranda, der noen hadde glemt den. Jeg tok den med fordi vi kan samle søppel i den.', 'bøtte', ['skjell', 'stein'], 'strand'],
+    ['Siri', 'Dette er ei lue. Tante har strikket den hjemme i stua. Jeg viser den fordi den har en rar dusk.', 'lue', ['vott', 'sokk'], 'hus'],
     ['Nora', 'Se her! Dette er en kongle. Jeg fant den i skogen da vi var på tur. Jeg liker den fordi den åpner seg når den er tørr.', 'kongle', ['stein', 'fjær'], 'skog'],
     ['Karim', 'Dette er et skjell. Jeg fant det på stranda i sommer. Jeg har tatt det med fordi det er så glatt på innsiden.', 'skjell', ['kongle', 'stein'], 'strand'],
     ['Selma', 'Dette er en vott. Bestemor har strikket den hjemme hos seg. Jeg viser den fordi den er varm, og fordi jeg valgte fargene selv.', 'vott', ['lue', 'sokk'], 'hus'],
@@ -82,11 +86,11 @@ module.exports = {
     { t: 'Den tunge sekken', dyr: ['ekorn', 'piggsvin', 'bjørn'], ikke: ['frosk', 'katt'],
       s: 'Ekornet drar på en sekk full av kongler. Sekken er tung, og ekornet blir helt andpustent.\nPiggsvinet kommer forbi. «Skal vi bære sammen?» spør det. De løfter, men sekken står like stille.\nDa kommer bjørnen. Den er stor, men veldig sjenert. Den ser ned i bakken og hvisker: «Jeg er sterk.»\n«Vil du hjelpe oss?» spør ekornet. Bjørnen nikker. Den tar sekken på ryggen som om den var en fjær.\nHjemme hos ekornet deler de konglene. Piggsvinet vil ikke ha noen. Det vil heller ha et eple. Bjørnen smiler for første gang.',
       hvem: [['Hvem eier sekken med kongler?', 'ekorn'], ['Hvem spør om de skal bære sammen?', 'piggsvin'], ['Hvem er stor og sjenert?', 'bjørn'], ['Hvem bærer sekken på ryggen?', 'bjørn'], ['Hvem vil heller ha et eple?', 'piggsvin'], ['Hvem blir andpusten først?', 'ekorn']],
-      sier: [['«Skal vi bære sammen?»', 'piggsvin'], ['«Jeg er sterk.»', 'bjørn'], ['«Vil du hjelpe oss?»', 'ekorn']], ord: [['sjenert', 'bjørn'], ['sliten', 'ekorn'], ['hjelpsom', 'piggsvin']] },
+      sier: [['«Skal vi bære sammen?»', 'piggsvin'], ['«Jeg er sterk.»', 'bjørn'], ['«Vil du hjelpe oss?»', 'ekorn']], ord: [['sjenert', 'bjørn'], ['sliten', 'ekorn'], ['kresen', 'piggsvin']] },
     { t: 'Festen ved dammen', dyr: ['frosk', 'and', 'mus'], ikke: ['hund', 'ugle'],
       s: 'Frosken skal ha fest. Den har øvd på trompet hele uka og gleder seg så mye at den ikke klarer å sitte stille.\nMusa kommer først. Den har bakt en bitte liten kake. «Er den for liten?» spør musa engstelig.\nAnda kommer sist. Den har gått feil to ganger. «Unnskyld at jeg er sen!» sier anda.\nFrosken spiller så høyt at vannet bølger. Musa holder seg for ørene, men den ler.\nSå deler de kaka i tre. Den var akkurat stor nok.',
       hvem: [['Hvem skal ha fest?', 'frosk'], ['Hvem har bakt kake?', 'mus'], ['Hvem kommer sist?', 'and'], ['Hvem spiller trompet?', 'frosk'], ['Hvem har gått feil to ganger?', 'and'], ['Hvem holder seg for ørene?', 'mus']],
-      sier: [['«Er den for liten?»', 'mus'], ['«Unnskyld at jeg er sen!»', 'and']], ord: [['spent', 'frosk'], ['engstelig', 'mus'], ['forsinket', 'and']] },
+      sier: [['«Er den for liten?»', 'mus'], ['«Unnskyld at jeg er sen!»', 'and']], ord: [['musikalsk', 'frosk'], ['engstelig', 'mus'], ['forsinket', 'and']] },
     { t: 'Hvem har tatt lua?', dyr: ['kanin', 'ugle', 'rev'], ikke: ['ku', 'gris'],
       s: 'Kaninen har mistet lua si. Den leter under buskene og bak steinene, og ørene er iskalde.\nUgla sitter i treet og tenker. «Når hadde du den sist?» spør den klokt.\nKaninen husker det ikke. Da kommer reven. Den har noe rødt på hodet. «Se så fin jeg er!» sier reven stolt.\n«Det er lua mi!» roper kaninen. Reven blir rød i kinnene. Den trodde at ingen eide lua.\nReven gir lua tilbake. Ugla flyr hjem og henter en gammel hatt til reven. Den passer helt fint.',
       hvem: [['Hvem har mistet lua?', 'kanin'], ['Hvem sitter i treet og tenker?', 'ugle'], ['Hvem har noe rødt på hodet?', 'rev'], ['Hvem henter en gammel hatt?', 'ugle'], ['Hvem har kalde ører?', 'kanin'], ['Hvem gir lua tilbake?', 'rev']],
@@ -110,7 +114,7 @@ module.exports = {
   ],
 
   /** G1-966: [riddle, the kind] */
-  LESEMATE: [['Du kan lukke øynene og høre en stemme lese.', 'lydbok'], ['Bildene beveger seg, og du hører musikk.', 'film'], ['Bildene står i ruter, og folk snakker i bobler.', 'tegneserie'], ['Dere sitter tett sammen, ser på store bilder og blar.', 'bildebok'], ['Du kan høre på den mens du tegner eller sitter i bilen.', 'lydbok'], ['Du ser den på en skjerm, og den varer kanskje en time.', 'film'], ['Hver rute viser litt av fortellingen.', 'tegneserie'], ['Noen leser høyt, og du får se bildene på hver side.', 'bildebok']],
+  LESEMATE: [['Noen har lest inn hele boka, så du kan høre den uten å bla.', 'lydbok'], ['Du ser hvem som løper, og hører hva de roper.', 'film'], ['Du leser den rute for rute, fra venstre til høyre.', 'tegneserie'], ['Du blar om, og et stort bilde fyller hele siden.', 'bildebok'], ['Du kan lukke øynene og høre en stemme lese.', 'lydbok'], ['Bildene beveger seg, og du hører musikk.', 'film'], ['Bildene står i ruter, og folk snakker i bobler.', 'tegneserie'], ['Dere sitter tett sammen, ser på store bilder og blar.', 'bildebok'], ['Du kan høre på den mens du tegner eller sitter i bilen.', 'lydbok'], ['Du ser den på en skjerm, og den varer kanskje en time.', 'film'], ['Hver rute viser litt av fortellingen.', 'tegneserie'], ['Noen leser høyt, og du får se bildene på hver side.', 'bildebok']],
 
   /** G1-886: a story that reminds children of something */
   MINNER: [

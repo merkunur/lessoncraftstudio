@@ -153,7 +153,10 @@ module.exports = {
     // range where the oven and stove words differ in gender; where no word is printed, the curtains drawn in a window, the
     // black-and-white pomegranate, the es-MX beach chair — a drawing a child names with a word of another gender
     const named6 = !!(d.showWord || d.sortWords);
-    let pool = distinctByWord(entriesFor(theme, loc).filter(countable).filter((e) => !refuse.has(String(e.vocabKey).toLowerCase()) && !R4.articlePic(theme, e.noun, loc, named6, level)), (e) => e.singular.toLocaleLowerCase(loc));
+    // (sv, 2026-12-22 review: "Aktiviteter" held one ett-word that counts, so five of six words were en-words: ett pussel counts too, and an
+    // instrument comes in from the music pictures)
+    const svAct = loc === 'sv' && theme === 'activities';
+    let pool = distinctByWord(entriesFor(theme, loc).filter((e) => countable(e) || (svAct && e.vocabKey === 'puzzle')).filter((e) => !refuse.has(String(e.vocabKey).toLowerCase()) && !R4.articlePic(theme, e.noun, loc, named6, level)), (e) => e.singular.toLocaleLowerCase(loc));
     // the name-risk filter took a noun of THIS theme: the published page changes anyway, so it may borrow too (below)
     // (round 4: a round-4 refusal that took a noun of THIS theme changes the published page too, so it may borrow)
     const riskCut = (!d.showWord && !d.sortWords && A.mode !== 'form' && entriesFor(theme, loc).some((e) => (NAME_RISK[loc] || {})[e.vocabKey] != null))
@@ -181,7 +184,7 @@ module.exports = {
         const bwOf = (t) => !!(M.themes[t] && M.themes[t].bw);
         // (live fix round 6, the coordinator's ruling 4: only from the page's own KIND — food on food, fruit on fruit, music on
         // music, animals on animals; a theme of no kind, a holiday or a season, borrows nothing — lib/picture-rules-r4.js)
-        const others = R4.borrowThemes(theme, Object.keys(M.themes)).filter((t) => t !== theme && bwOf(t) === bwOf(theme)).sort();
+        const others = svAct ? ['music'] : R4.borrowThemes(theme, Object.keys(M.themes)).filter((t) => t !== theme && bwOf(t) === bwOf(theme)).sort();
         const have = new Set(pool.map((e) => e.singular.toLocaleLowerCase(loc)));
         for (const k of short) {
           const extra = [];
@@ -189,7 +192,7 @@ module.exports = {
             let es; try { es = entriesFor(t, loc); } catch (e) { continue; }
             for (const e of es.filter(countable)) {
               const w = e.singular.toLocaleLowerCase(loc);
-              if (refuse.has(String(e.vocabKey).toLowerCase()) || have.has(w) || keyOf(e) !== k || !R4.borrowOk(theme, e.vocabKey) || R4.articlePic(t, e.noun, loc, named6, level)) continue;
+              if (refuse.has(String(e.vocabKey).toLowerCase()) || have.has(w) || keyOf(e) !== k || !(svAct || R4.borrowOk(theme, e.vocabKey)) || R4.articlePic(t, e.noun, loc, named6, level)) continue;
               extra.push({ ...e, _theme: t }); have.add(w);
             }
           }

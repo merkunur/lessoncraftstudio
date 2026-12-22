@@ -546,27 +546,35 @@
  "units": {
   "sv-f-no-naturen-runt-oss": {
    "instruction": {
+    "K-102": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-745": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-202": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-204": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-963": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-201": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
    },
    "take": {
+    "K-102": 2,
     "K-745": 2,
     "K-202": 2,
     "K-204": 2,
+    "K-963": 2,
     "K-201": 2
    },
    "seeds": {
+    "K-102": 3,
     "K-745": 3,
     "K-202": 3,
     "K-204": 3,
+    "K-963": 3,
     "K-201": 3
    },
    "shapesOk": [
+    "K-102",
     "K-745",
     "K-202",
     "K-204",
+    "K-963",
     "K-201"
    ]
   },
@@ -574,52 +582,68 @@
    "instruction": {
     "K-208": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-363": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
-    "K-203": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-355": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-969": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-690": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-747": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
    },
    "take": {
     "K-208": 2,
     "K-363": 2,
-    "K-203": 2,
+    "K-355": 2,
+    "K-969": 2,
+    "K-690": 2,
     "K-747": 2
    },
    "seeds": {
     "K-208": 3,
     "K-363": 3,
-    "K-203": 3,
+    "K-355": 3,
+    "K-969": 3,
+    "K-690": 3,
     "K-747": 3
    },
    "shapesOk": [
     "K-208",
     "K-363",
-    "K-203",
+    "K-355",
+    "K-969",
+    "K-690",
     "K-747"
    ]
   },
   "sv-f-no-teknik-och-var": {
    "instruction": {
     "K-748": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-975": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-749": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-746": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
-    "K-376": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+    "K-376": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-973": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
    },
    "take": {
     "K-748": 2,
+    "K-975": 2,
     "K-749": 2,
     "K-746": 2,
-    "K-376": 2
+    "K-376": 2,
+    "K-973": 2
    },
    "seeds": {
     "K-748": 3,
+    "K-975": 3,
     "K-749": 3,
     "K-746": 3,
-    "K-376": 3
+    "K-376": 3,
+    "K-973": 3
    },
    "shapesOk": [
     "K-748",
+    "K-975",
     "K-749",
     "K-746",
-    "K-376"
+    "K-376",
+    "K-973"
    ]
   },
   "sv-1-no-hosten-i-naturen": {
@@ -1039,77 +1063,109 @@
   "sv-f-so-jag-du-och-vi": {
    "instruction": {
     "K-750": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-807": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-331": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-708": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-713": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
-    "K-712": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+    "K-709": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-712": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-900": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
    },
    "take": {
     "K-750": 2,
+    "K-807": 2,
     "K-331": 2,
+    "K-708": 2,
     "K-713": 2,
-    "K-712": 2
+    "K-709": 2,
+    "K-712": 2,
+    "K-900": 2
    },
    "seeds": {
     "K-750": 3,
+    "K-807": 3,
     "K-331": 3,
+    "K-708": 3,
     "K-713": 3,
-    "K-712": 3
+    "K-709": 3,
+    "K-712": 3,
+    "K-900": 3
    },
    "shapesOk": [
     "K-750",
+    "K-807",
     "K-331",
+    "K-708",
     "K-713",
-    "K-712"
+    "K-709",
+    "K-712",
+    "K-900"
    ]
   },
   "sv-f-so-rattigheter-och-familj": {
    "instruction": {
     "K-751": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-710": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-726": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-370": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-714": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-716": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
    },
    "take": {
     "K-751": 2,
+    "K-710": 2,
     "K-726": 2,
     "K-370": 2,
+    "K-714": 2,
     "K-716": 2
    },
    "seeds": {
     "K-751": 3,
+    "K-710": 3,
     "K-726": 3,
     "K-370": 3,
+    "K-714": 3,
     "K-716": 3
    },
    "shapesOk": [
     "K-751",
+    "K-710",
     "K-726",
     "K-370",
+    "K-714",
     "K-716"
    ]
   },
   "sv-f-so-var-hemort": {
    "instruction": {
     "K-213": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-888": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-210": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-777": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-377": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-212": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
    },
    "take": {
     "K-213": 2,
+    "K-888": 2,
     "K-210": 2,
+    "K-777": 2,
     "K-377": 2,
     "K-212": 2
    },
    "seeds": {
     "K-213": 3,
+    "K-888": 3,
     "K-210": 3,
+    "K-777": 3,
     "K-377": 3,
     "K-212": 3
    },
    "shapesOk": [
     "K-213",
+    "K-888",
     "K-210",
+    "K-777",
     "K-377",
     "K-212"
    ]
@@ -1554,6 +1610,600 @@
     "G3-227",
     "G3-731",
     "G3-228"
+   ]
+  },
+  "sv-f-sv-samtala-beratta": {
+   "instruction": {
+    "K-331": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-350": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-331": 2,
+    "K-350": 2
+   },
+   "seeds": {
+    "K-331": 3,
+    "K-350": 3
+   },
+   "shapesOk": [
+    "K-331",
+    "K-350"
+   ]
+  },
+  "sv-f-sv-spraklekar": {
+   "instruction": {
+    "K-729": "Lyssna och ringa in rätt bild."
+   },
+   "take": {
+    "K-729": 2
+   },
+   "seeds": {
+    "K-729": 3
+   },
+   "shapesOk": [
+    "K-729"
+   ]
+  },
+  "sv-f-sv-hoglasning-boksamtal": {
+   "instruction": {
+    "K-741": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-742": "Lyssna och ringa in rätt bild.",
+    "K-744": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-741": 2,
+    "K-742": 2,
+    "K-744": 2
+   },
+   "seeds": {
+    "K-741": 3,
+    "K-742": 3,
+    "K-744": 3
+   },
+   "shapesOk": [
+    "K-741",
+    "K-742",
+    "K-744"
+   ]
+  },
+  "sv-f-sv-lyssnalekar": {
+   "instruction": {
+    "K-903": "Lyssna och ringa in rätt bild.",
+    "K-934": "Lyssna och ringa in rätt bild.",
+    "K-910": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-903": 2,
+    "K-934": 2,
+    "K-910": 2
+   },
+   "seeds": {
+    "K-903": 3,
+    "K-934": 3,
+    "K-910": 3
+   },
+   "shapesOk": [
+    "K-903",
+    "K-934",
+    "K-910"
+   ]
+  },
+  "sv-f-sv-sagor-dockteater": {
+   "instruction": {
+    "K-940": "Lyssna och ringa in rätt bild.",
+    "K-941": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-943": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-928": "Lyssna och ringa in rätt bild.",
+    "K-944": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-940": 2,
+    "K-941": 2,
+    "K-943": 2,
+    "K-928": 2,
+    "K-944": 2
+   },
+   "seeds": {
+    "K-940": 3,
+    "K-941": 3,
+    "K-943": 3,
+    "K-928": 3,
+    "K-944": 3
+   },
+   "shapesOk": [
+    "K-940",
+    "K-941",
+    "K-943",
+    "K-928",
+    "K-944"
+   ]
+  },
+  "sv-f-sv-langa-ord": {
+   "instruction": {
+    "K-904": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-915": "Lyssna och ringa in rätt bild.",
+    "K-912": "Lyssna och ringa in rätt bild.",
+    "K-326": "Lyssna. Ringa in bocken om det stämmer och krysset om det inte stämmer.",
+    "K-916": "Lyssna och ringa in rätt bild."
+   },
+   "take": {
+    "K-904": 2,
+    "K-915": 2,
+    "K-912": 2,
+    "K-326": 2,
+    "K-916": 2
+   },
+   "seeds": {
+    "K-904": 3,
+    "K-915": 3,
+    "K-912": 3,
+    "K-326": 3,
+    "K-916": 3
+   },
+   "shapesOk": [
+    "K-904",
+    "K-915",
+    "K-912",
+    "K-326",
+    "K-916"
+   ]
+  },
+  "sv-f-sv-skrift-symboler": {
+   "instruction": {
+    "K-905": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "G1-539": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-879": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-905": 2,
+    "G1-539": 2,
+    "K-879": 2
+   },
+   "seeds": {
+    "K-905": 3,
+    "G1-539": 3,
+    "K-879": 3
+   },
+   "shapesOk": [
+    "K-905",
+    "G1-539",
+    "K-879"
+   ]
+  },
+  "sv-f-sv-samtal-om-viktigt": {
+   "instruction": {
+    "K-721": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-081": "Lyssna. Ringa in bocken om det stämmer och krysset om det inte stämmer.",
+    "K-929": "Lyssna. Ringa in bocken om det stämmer och krysset om det inte stämmer.",
+    "K-932": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-721": 2,
+    "K-081": 2,
+    "K-929": 2,
+    "K-932": 2
+   },
+   "seeds": {
+    "K-721": 3,
+    "K-081": 3,
+    "K-929": 3,
+    "K-932": 3
+   },
+   "shapesOk": [
+    "K-721",
+    "K-081",
+    "K-929",
+    "K-932"
+   ]
+  },
+  "sv-f-sv-fakta-medier": {
+   "instruction": {
+    "K-945": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-947": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-948": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-949": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-945": 2,
+    "K-947": 2,
+    "K-948": 2,
+    "K-949": 2
+   },
+   "seeds": {
+    "K-945": 3,
+    "K-947": 3,
+    "K-948": 3,
+    "K-949": 3
+   },
+   "shapesOk": [
+    "K-945",
+    "K-947",
+    "K-948",
+    "K-949"
+   ]
+  },
+  "sv-f-sv-skapa-leka": {
+   "instruction": {
+    "K-082": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-935": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-084": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-085": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-086": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-082": 2,
+    "K-935": 2,
+    "K-084": 2,
+    "K-085": 2,
+    "K-086": 2
+   },
+   "seeds": {
+    "K-082": 3,
+    "K-935": 3,
+    "K-084": 3,
+    "K-085": 3,
+    "K-086": 3
+   },
+   "shapesOk": [
+    "K-082",
+    "K-935",
+    "K-084",
+    "K-085",
+    "K-086"
+   ]
+  },
+  "sv-f-sv-var-bok": {
+   "instruction": {
+    "K-951": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-919": "Lyssna. Ringa in bocken om det stämmer och krysset om det inte stämmer."
+   },
+   "take": {
+    "K-951": 2,
+    "K-919": 2
+   },
+   "seeds": {
+    "K-951": 3,
+    "K-919": 3
+   },
+   "shapesOk": [
+    "K-951",
+    "K-919"
+   ]
+  },
+  "sv-f-ma-vardagsmatematik": {
+   "instruction": {
+    "K-087": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-088": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-821": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-087": 2,
+    "K-088": 2,
+    "K-821": 2
+   },
+   "seeds": {
+    "K-087": 3,
+    "K-088": 3,
+    "K-821": 3
+   },
+   "shapesOk": [
+    "K-087",
+    "K-088",
+    "K-821"
+   ]
+  },
+  "sv-f-no-mat-och-halsa": {
+   "instruction": {
+    "K-964": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-969": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-802": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-382": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-901": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-968": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-964": 2,
+    "K-969": 2,
+    "K-802": 2,
+    "K-382": 2,
+    "K-901": 2,
+    "K-968": 2
+   },
+   "seeds": {
+    "K-964": 3,
+    "K-969": 3,
+    "K-802": 3,
+    "K-382": 3,
+    "K-901": 3,
+    "K-968": 3
+   },
+   "shapesOk": [
+    "K-964",
+    "K-969",
+    "K-802",
+    "K-382",
+    "K-901",
+    "K-968"
+   ]
+  },
+  "sv-f-no-rymden-och-ljuset": {
+   "instruction": {
+    "K-898": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-967": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-097": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-098": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-898": 2,
+    "K-967": 2,
+    "K-097": 2,
+    "K-098": 2
+   },
+   "seeds": {
+    "K-898": 3,
+    "K-967": 3,
+    "K-097": 3,
+    "K-098": 3
+   },
+   "shapesOk": [
+    "K-898",
+    "K-967",
+    "K-097",
+    "K-098"
+   ]
+  },
+  "sv-f-no-sma-forskare": {
+   "instruction": {
+    "K-896": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-694": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-099": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-897": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-384": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-974": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-896": 2,
+    "K-694": 2,
+    "K-099": 2,
+    "K-897": 2,
+    "K-384": 2,
+    "K-974": 2
+   },
+   "seeds": {
+    "K-896": 3,
+    "K-694": 3,
+    "K-099": 3,
+    "K-897": 3,
+    "K-384": 3,
+    "K-974": 3
+   },
+   "shapesOk": [
+    "K-896",
+    "K-694",
+    "K-099",
+    "K-897",
+    "K-384",
+    "K-974"
+   ]
+  },
+  "sv-f-no-leka-och-rora-sig-ute": {
+   "instruction": {
+    "K-971": "Lyssna. Ringa in bocken om det stämmer och krysset om det inte stämmer.",
+    "K-357": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-778": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-971": 2,
+    "K-357": 2,
+    "K-778": 2
+   },
+   "seeds": {
+    "K-971": 3,
+    "K-357": 3,
+    "K-778": 3
+   },
+   "shapesOk": [
+    "K-971",
+    "K-357",
+    "K-778"
+   ]
+  },
+  "sv-f-so-hogtider-och-livsfragor": {
+   "instruction": {
+    "K-965": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-103": "Lyssna. Ringa in bocken om det stämmer och krysset om det inte stämmer.",
+    "K-786": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-965": 2,
+    "K-103": 2,
+    "K-786": 2
+   },
+   "seeds": {
+    "K-965": 3,
+    "K-103": 3,
+    "K-786": 3
+   },
+   "shapesOk": [
+    "K-965",
+    "K-103",
+    "K-786"
+   ]
+  },
+  "sv-f-so-trygg-ute-och-hemma": {
+   "instruction": {
+    "K-373": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-977": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-803": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-970": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-808": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-854": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-373": 2,
+    "K-977": 2,
+    "K-803": 2,
+    "K-970": 2,
+    "K-808": 2,
+    "K-854": 2
+   },
+   "seeds": {
+    "K-373": 3,
+    "K-977": 3,
+    "K-803": 3,
+    "K-970": 3,
+    "K-808": 3,
+    "K-854": 3
+   },
+   "shapesOk": [
+    "K-373",
+    "K-977",
+    "K-803",
+    "K-970",
+    "K-808",
+    "K-854"
+   ]
+  },
+  "sv-f-so-nara-och-langt-borta": {
+   "instruction": {
+    "K-104": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-980": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-724": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-779": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-105": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-104": 2,
+    "K-980": 2,
+    "K-724": 2,
+    "K-779": 2,
+    "K-105": 2
+   },
+   "seeds": {
+    "K-104": 3,
+    "K-980": 3,
+    "K-724": 3,
+    "K-779": 3,
+    "K-105": 3
+   },
+   "shapesOk": [
+    "K-104",
+    "K-980",
+    "K-724",
+    "K-779",
+    "K-105"
+   ]
+  },
+  "sv-f-sv-pennan-pa-vag": {
+   "instruction": {
+    "K-387": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-385": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-423": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-421": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-246": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-428": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-387": 2,
+    "K-385": 2,
+    "K-423": 2,
+    "K-421": 2,
+    "K-246": 2,
+    "K-428": 2
+   },
+   "seeds": {
+    "K-387": 3,
+    "K-385": 3,
+    "K-423": 3,
+    "K-421": 3,
+    "K-246": 3,
+    "K-428": 3
+   },
+   "shapesOk": [
+    "K-387",
+    "K-385",
+    "K-423",
+    "K-421",
+    "K-246",
+    "K-428"
+   ]
+  },
+  "sv-f-ma-monster-former": {
+   "instruction": {
+    "K-371": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-353": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-371": 2,
+    "K-353": 2
+   },
+   "seeds": {
+    "K-371": 3,
+    "K-353": 3
+   },
+   "shapesOk": [
+    "K-371",
+    "K-353"
+   ]
+  },
+  "sv-f-sv-bokstavslekar": {
+   "instruction": {
+    "K-317": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-327": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-328": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-325": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-310": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-317": 2,
+    "K-327": 2,
+    "K-328": 2,
+    "K-325": 2,
+    "K-310": 2
+   },
+   "seeds": {
+    "K-317": 3,
+    "K-327": 3,
+    "K-328": 3,
+    "K-325": 3,
+    "K-310": 3
+   },
+   "shapesOk": [
+    "K-317",
+    "K-327",
+    "K-328",
+    "K-325",
+    "K-310"
+   ]
+  },
+  "sv-f-tk-titta-och-klura": {
+   "instruction": {
+    "K-039": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-397": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-405": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-286": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
+    "K-068": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
+   },
+   "take": {
+    "K-039": 2,
+    "K-397": 2,
+    "K-405": 2,
+    "K-286": 2,
+    "K-068": 2
+   },
+   "seeds": {
+    "K-039": 3,
+    "K-397": 3,
+    "K-405": 3,
+    "K-286": 3,
+    "K-068": 3
+   },
+   "shapesOk": [
+    "K-039",
+    "K-397",
+    "K-405",
+    "K-286",
+    "K-068"
    ]
   }
  }

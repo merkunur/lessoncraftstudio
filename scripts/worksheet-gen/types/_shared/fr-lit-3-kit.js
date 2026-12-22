@@ -14,7 +14,7 @@ const X = require('./fr-lit-2-kit.js');
 const { K, T, W, esc, NB, typo1, col, row, card, t, num, written, pick } = { ...X, pick: X.X.pick };
 /** the ruling of every page fitted to the room it has: mode|unit|level -> px added to the interline (data/literacy/fr-lit-3-fit.js) */
 const FIT = require('../../data/literacy/fr-lit-3-fit.js');
-let LI = 0;
+let LI = 0; let LG = 0; /* px taken from the space between the exercises */
 const li = (i) => Math.max(8, Math.min(14, i + LI));
 const seyes = (n, o = {}) => X.seyes(n, { ...o, i: li(o.i || 12) });
 const lines = (n, i = 12, o = {}) => seyes(n, { i, ...o });
@@ -71,12 +71,12 @@ const root = (mode, inner, gap) => X.X.root('ce2-' + mode, inner, gap, 700).repl
 function page(def, B, args, ctx) {
   if (!def) return X.page();
   const { difficulty, unit } = args, v = Number(ctx.seedVariant || ctx.variant || 1);
-  LI = FIT[`${def.mode}|${unit || ''}|${difficulty}`] || 0;
+  { const k = `${def.mode}|${unit || ''}|${difficulty}`; LI = FIT[`${k}|${v}`] ?? (FIT[k] || 0); LG = FIT[`${k}|${v}|g`] || 0; }
   X.X.start(difficulty, ctx.rng, { variant: v });
   const inner = [].concat(def.fn({ level: difficulty, v, unit }, ctx.rng, B)).join(''), pg = X.page(), keys = pg.keys.map((k) => k.slice()), read = pg.read.map((r) => r.text), wordsOf = [...new Set(pg.printed)];
   const h = def.hint, ti = typeof def.title === 'function' ? def.title(unit) : def.title, f = (x) => typo1(typeof x === 'function' ? x(unit, difficulty) : x);
   const extraPages = X.teacher(typo1(ti), f(def.aim), typeof h === 'object' ? typo1(h[difficulty]) : f(h));
-  return { bodyHtml: root(def.mode, inner, def.gap || 9).replace(/<\/(span|b)>[ \u00a0]([?!:;])/g, `</$1><span>${NB}$2</span>`).replace(/>([^<{]+)</g, (m, s) => `>${s.replace(/ ([?!:;»])/g, NB + '$1').replace(/« /g, '«' + NB)}<`), extraPages, meta: { mode: 'ce2-' + def.mode, unit: unit || null, level: difficulty, variant: v, keys, read, words: wordsOf } };
+  return { bodyHtml: root(def.mode, inner, (def.gap || 9) - LG).replace(/<\/(span|b)>[ \u00a0]([?!:;])/g, `</$1><span>${NB}$2</span>`).replace(/>([^<{]+)</g, (m, s) => `>${s.replace(/ ([?!:;»])/g, NB + '$1').replace(/« /g, '«' + NB)}<`), extraPages, meta: { mode: 'ce2-' + def.mode, unit: unit || null, level: difficulty, variant: v, keys, read, words: wordsOf } };
 }
 
 /** a running text with boxes; an answer of two words stays in one box */

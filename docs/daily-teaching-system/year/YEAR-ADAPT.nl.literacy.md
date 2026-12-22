@@ -6,19 +6,19 @@
 
 **Kinds.** existing = published in nl. sibling = a type of another language whose task fits; new Dutch words, sentences and pictures (section 6). NEEDS = no page anywhere (section 5). Every list entry carries `id`, `title`, `line`, `slo`, `kind`, and where it applies `types`, `needs`, `from`, `jk`, `routine`; `draft-defs.js` reads only `point`, `id`, `types`.
 
-**Letter order of groep 3** (the order of `scripts/readers/scope.nl.js`, stap 1-9): i k · m aa · s v · e r · oo n · p t · ee b · oe a · d z · ie h · o l · w ij · u j · g ui · uu f ou · eu ei au. Sixteen letter lessons; i to ij before Kerst, all letters by the end of January. Then stap 10 (capitals, st- kr- -st -nt), 11 (sch, ng, nk), 13 (aai ooi oei eer oor eur), 14 (eeuw ieuw uw), 15-17 (two syllables, ge- be- ver-). c, x, y, q and the English th wait until groep 4-5. No capitals and no final d in a word to read before stap 10 and 12. Words with eer, oor, eur never count as ee, oo, eu.
+**Letter order of groep 3** (the order of `scripts/readers/scope.nl.js`, stap 1-9): i k · m aa · s v · e r · oo n · p t · ee b · oe a · d z · ie h · o l · w ij · u j · g ui · uu f ou · eu ei au. Sixteen letter lessons; i to ij before Kerst, all letters by the end of January. Then stap 10-11 (st- kr- -st -nt, sch, ng, nk), 12 (ch; d and b at the end, heard as t and p: for reading), then the capitals, 13 (aai ooi oei eer oor eur), 14 (eeuw ieuw uw, auw ouw), 15-17 (two syllables, be- ge- ver- -je -ig -lijk) and only then the unit of sentences to read and do. c, x, y, q and the English th wait until groep 4-5. No capital before the lesson on capitals (unit 10), no ch and no final d or b in a word to read before their lessons (unit 9). Words with eer, oor, eur never count as ee, oo, eu.
 
 ## 1. Counts against the numbers
 
 | band | units | weeks | lessons | existing | sibling | NEEDS | asked |
 |---|---|---|---|---|---|---|---|
 | groep 2 | 16 | 40 | 104 | 34 | 56 | 14 | at least 77 |
-| groep 3 | 17 | 40 | 94 | 36 | 50 | 8 | about 78 |
+| groep 3 | 17 | 40 | 99 | 36 | 50 | 13 | about 78 |
 | groep 4 | 15 | 40 | 91 | 34 | 43 | 14 | about 74 |
 | groep 5 | 19 | 40 | 113 | 5 | 91 | 17 | about 74 |
-| total | 67 | | 402 | 109 | 240 | 53 | 303 |
+| total | 67 | | 407 | 109 | 240 | 58 | 303 |
 
-Groep 3 to 5 together: 298 (asked: at least 226). Each band fills 40 school weeks: about two and a half lessons a week, a lesson runs over one to three days. Units run in the order of the school year (summer holiday to summer holiday) and follow Kinderboekenweek (October), Sinterklaas, Nationale Voorleesdagen and Poëzieweek (January/February).
+Groep 3 to 5 together: 303 (asked: at least 226). Each band fills 40 school weeks: about two and a half lessons a week, a lesson runs over one to three days. Units run in the order of the school year (summer holiday to summer holiday) and follow Kinderboekenweek (October), Sinterklaas, Nationale Voorleesdagen and Poëzieweek (January/February).
 
 ## 2. The units in order
 
@@ -225,42 +225,41 @@ Groep 3 to 5 together: 298 (asked: at least 226). Each band fills 40 school week
 |---|---|---|---|---|---|---|
 | 1 | 1:letter-sound-intro | G1-681 | sibling (de) | De letters i en k | K2.A | L5 T3 |
 | 2 | 1:letter-sound-intro | G1-682 | sibling (de) | De letters m en aa | K2.A | L5 T3 |
-| 3 | 1:phoneme-boxes | G1-312 | existing | Hakken: één vakje per klank | K6.B | L4 |
+| 3 | 1:phoneme-boxes | G1-312 | existing | Hakken: één vakje per klank (thema rond het huis, niveau 1 (kom, pen, mes): de leerkracht zegt het woord, het kind hakt) | K6.B | L4 |
 | 4 | 1:letter-sound-intro | G1-684 | sibling (de) | De letters s en v | K2.A | L5 T3 |
 | 5 | K:spoken-written-words | G1-685 | sibling (de) | Letter, woord en zin | K6.A | T2 |
 | 6 | 1:letter-sound-intro | G1-686 | sibling (de) | De letters e en r | K2.A | L5 T3 |
 
-#### 3. nl1-taal-nieuwe-letters · «Nieuwe letters: oo, n, p, t, ee, b, oe en a» · 7 lessen, 3 weken (okt)
+#### 3. nl1-taal-nieuwe-letters · «Nieuwe letters: oo, n, p, t, ee, b, oe en a» · 6 lessen, 2 weken (sep-okt)
 
 | # | point | pages | kind | title | line | SLO |
 |---|---|---|---|---|---|---|
 | 1 | 1:letter-sound-intro | G1-688 | sibling (de) | De letters oo en n | K2.A | L5 T3 |
 | 2 | 1:letter-sound-intro | G1-690 | sibling (de) | De letters p en t | K2.A | L5 T3 |
-| 3 | K:sight-words-reading | K-389, K-392 | existing | Leeswoordjes in één keer: de, een, het | K2.A | L5 |
-| 4 | 1:phoneme-boxes | G1-314 | existing | Plakken en lezen: welk plaatje hoort erbij? | K6.B | L5 |
+| 3 | K:sight-words-reading | K-392 | existing | Leeswoordjes in één keer: de, een, het (woorden de, een en het, niveau 1; de andere woordjes op het blad alleen bekijken) | K2.A | L5 |
+| 4 | 1:phoneme-boxes | G1-312 | existing | Hakken en plakken: nog een keer met vakjes (thema rond het huis, niveau 2; plaatjes met twee medeklinkers naast elkaar alleen op het gehoor) | K6.B | L5 |
 | 5 | 1:letter-sound-intro | G1-691 | sibling (de) | De letters ee en b | K2.A | L5 T3 |
 | 6 | 1:letter-sound-intro | G1-693 | sibling (de) | De letters oe en a | K2.A | L5 T3 |
-| 7 | K:cvc-build | K-231, K-224 | existing | Woorden bouwen met letters | K6.B | L5 T3 |
 
-#### 4. nl1-taal-letters-schrijven · «Letters en woorden schrijven» · 4 lessen, 2 weken (okt-nov)
+#### 4. nl1-taal-letters-schrijven · «Letters en woorden schrijven» · 4 lessen, 2 weken (okt)
 
 | # | point | pages | kind | title | line | SLO |
 |---|---|---|---|---|---|---|
 | 1 | 1:handwriting-start-and-line | G1-731 | sibling (sv) | Romp, stok en staart: letters op de lijn | K3.A | S3 |
 | 2 | K:letter-formation | K-279, K-280 | existing | Kleine letters overtrekken en zelf schrijven | K3.A | S3 |
-| 3 | K:word-sentence-tracing | K-290, K-284 | existing | Woorden overtrekken en zelf schrijven | K3.A | S3 |
+| 3 | K:word-sentence-tracing | K-290, K-284 | existing | Woorden overtrekken en zelf schrijven (K-290 thema lichaam, niveau 1 (oog, voet, hand); K-284 thema klas of huisdieren, niveau 1; overtrekken mag ook met letters die nog niet geleerd zijn) | K3.A | S3 |
 | 4 | 1:finger-spaces-neat-printing | G1-903 | sibling (de) | Ruimte tussen de woorden | K3.A | S3 |
 
-#### 5. nl1-taal-letters-tot-de-kerst · «Letters tot de kerst: d, z, ie, h, o, l, w en ij» · 7 lessen, 3 weken (nov-dec)
+#### 5. nl1-taal-letters-tot-de-kerst · «Letters tot de kerst: d, z, ie, h, o, l, w en ij» · 7 lessen, 3 weken (nov)
 
 | # | point | pages | kind | title | line | SLO |
 |---|---|---|---|---|---|---|
 | 1 | 1:letter-sound-intro | G1-694 | sibling (de) | De letters d en z | K2.A | L5 T3 |
 | 2 | 1:letter-sound-intro | G1-695 | sibling (de) | De letters ie en h | K2.A | L5 T3 |
-| 3 | 1:word-families-syllable-reading | G1-330, G1-306 | existing | Mkm-woorden lezen in rijtjes | K2.A | L5 |
-| 4 | 1:letter-sound-intro | G1-697 | sibling (de) | De letters o en l | K2.A | L5 T3 |
-| 5 | 1:letter-sound-intro | G1-698 | sibling (de) | De letters w en ij | K2.A | L5 T3 |
-| 6 | 1:rhyming | G1-309, G1-343 | existing | Rijmwoorden lezen en schrijven | K3.B | L4 L5 |
+| 3 | 1:letter-sound-intro | G1-697 | sibling (de) | De letters o en l | K2.A | L5 T3 |
+| 4 | 1:letter-sound-intro | G1-698 | sibling (de) | De letters w en ij | K2.A | L5 T3 |
+| 5 | 1:word-families-syllable-reading | G1-330, G1-306 | existing | Mkm-woorden lezen in rijtjes (niveau 1; jas samen lezen (de j komt in de volgende letterreeks)) | K2.A | L5 |
+| 6 | 1:rhyming | G1-309, G1-343 | existing | Rijmwoorden lezen en schrijven (niveau 1: rijmen op het gehoor; trap, fles en glas samen schrijven) | K3.B | L4 L5 |
 | 7 | K:words-one-letter-apart | K-664 | sibling (en) | Eén letter anders: zak of zaak? | K6.B | L5 T3 |
 
 #### 6. nl1-taal-luisteren-en-vertellen · «Luisteren, vertellen en een versje» · 5 lessen, 2 weken (dec)
@@ -273,39 +272,43 @@ Groep 3 to 5 together: 298 (asked: at least 226). Each band fills 40 school week
 | 4 | 1:ask-to-clear-it-up | G1-795 | sibling (en) | Vragen als je iets niet snapt | K4.B | M1 |
 | 5 | 1:language-portrait | G1-680 | sibling (de) | Mijn talen: het taalportret | K7.A | T1 |
 
-#### 7. nl1-taal-laatste-letters · «De laatste letters: u, j, g, ui, uu, f, ou, eu, ei en au» · 8 lessen, 3 weken (jan)
+#### 7. nl1-taal-laatste-letters · «De laatste letters: u, j, g, ui, uu, f, ou, eu, ei en au» · 9 lessen, 3 weken (jan)
 
 | # | point | pages | kind | title | line | SLO |
 |---|---|---|---|---|---|---|
 | 1 | 1:letter-sound-intro | G1-701 | sibling (de) | De letters u en j | K2.A | L5 T3 |
 | 2 | 1:letter-sound-intro | G1-702 | sibling (de) | De letters g en ui | K2.A | L5 T3 |
-| 3 | 1:digraphs | G1-380, G1-392 | existing | Tweetekenklanken: oe, ui of oo? | K6.B | L5 T2 |
-| 4 | 1:letter-sound-intro | G1-703 | sibling (de) | De letters uu, f en ou | K2.A | L5 T3 |
-| 5 | 1:long-or-short-vowel | G1-495 | sibling (en de) | Korte of lange klank: man of maan? | K6.A | T2 L4 |
-| 6 | 1:letter-sound-intro | G1-705 | sibling (de) | De letters eu, ei en au | K2.A | L5 T3 |
-| 7 | 1:similar-sounds | G1-699 | sibling (de) | Lijkt op elkaar: ui, eu of oe? b of p? | K6.B | L4 |
-| 8 | K:word-picture-match | K-324 | existing | Woorden lezen: zoek het plaatje | K2.A | L5 |
+| 3 | K:cvc-build | K-231, K-224, G1-332 | existing | Woorden bouwen met letters (na de letters g en ui; G1-332 is lezen en kleuren met drie klanken) | K6.B | L5 T3 |
+| 4 | 1:digraphs | G1-380, G1-392 | existing | Tweetekenklanken: oe, ui of oo? (niveau 1 en 2: één klank kiezen bij het plaatje; woorden met ng, ch of twee lettergrepen samen) | K6.B | L5 T2 |
+| 5 | 1:letter-sound-intro | G1-703 | sibling (de) | De letters uu, f en ou | K2.A | L5 T3 |
+| 6 | 1:long-or-short-vowel | G1-495 | sibling (en de) | Korte of lange klank: man of maan? | K6.A | T2 L4 |
+| 7 | 1:letter-sound-intro | G1-705 | sibling (de) | De letters eu, ei en au | K2.A | L5 T3 |
+| 8 | 1:similar-sounds | G1-699 | sibling (de) | Lijkt op elkaar: ui, eu of oe? b of p? | K6.B | L4 |
+| 9 | K:word-picture-match | K-324 | existing | Woorden lezen: zoek het plaatje (thema boerderijdieren, niveau 1 (kip, kat, koe, geit, uil)) | K2.A | L5 |
 
 #### 8. nl1-taal-woorden-opschrijven · «Hakken en opschrijven: klankzuiver spellen» · 5 lessen, 2 weken (jan-feb)
 
 | # | point | pages | kind | title | line | SLO |
 |---|---|---|---|---|---|---|
-| 1 | 1:spell-picture-words | G1-301, G1-303 | existing | Schrijf het woord: elke klank een hokje | K6.B | T3 |
-| 2 | 1:spell-picture-words | G1-258, G1-259 | existing | Schrijf het woord bij het plaatje | K6.B | T3 |
+| 1 | 1:spell-picture-words | G1-301, G1-303 | existing | Schrijf het woord: elke klank een hokje (thema boerderijdieren, niveau 1 en 2 (kip, kat, koe, haan, geit, hen, uil)) | K6.B | T3 |
+| 2 | 1:spell-picture-words | G1-258, G1-259 | existing | Schrijf het woord bij het plaatje (thema boerderijdieren, niveau 1 en 2) | K6.B | T3 |
 | 3 | 1:add-change-take-away-a-sound | G1-882 | sibling (en) | Verander één klank: van kat naar kar | K6.B | L4 T3 |
 | 4 | 1:sound-dictation | nl-literacy-15 | NEEDS | Klankdictee: luister, hak en schrijf | K6.B | T3 |
-| 5 | 1:spell-picture-words | G1-260, G1-291 | existing | Zelf schrijven zonder woordbank | K6.B | T3 |
+| 5 | 1:spell-picture-words | G1-260, G1-291 | existing | Zelf schrijven zonder woordbank (thema boerderijdieren; G1-260 niveau 1, G1-291 niveau 1 en 2; niveau 3 bestaat in dit thema niet) | K6.B | T3 |
 
-#### 9. nl1-taal-zinnen-lezen · «Zinnen lezen en doen» · 6 lessen, 2 weken (feb)
+#### 9. nl1-taal-medeklinkers-bij-elkaar · «Medeklinkers: stop, kast, school, ring, nacht en hond» · 9 lessen, 4 weken (feb-mrt)
 
 | # | point | pages | kind | title | line | SLO |
 |---|---|---|---|---|---|---|
-| 1 | 1:read-and-follow | G1-338, G1-251 | existing | Lees en kleur, lees en omcirkel | K2.A | L5 L2 |
-| 2 | 1:cloze | G1-350, G1-368 | existing | Welk woord past in de zin? | K2.A | L5 |
-| 3 | 1:read-and-follow | G1-341, G1-308 | existing | Waar of niet waar? Lees en controleer | K2.A | L5 |
-| 4 | 1:unscramble-sentence | G1-282, G1-249 | existing | Husselzinnen: zet de woorden goed | K6.A | T2 |
-| 5 | 1:question-words | G1-353, G1-373 | existing | Wie, wat of waar? | K2.A | L3 T2 |
-| 6 | 1:cloze | G1-367, G1-366 | existing | Zinnen aanvullen | K2.A | L5 |
+| 1 | 1:blends-start | G1-493 | sibling (en de) | Twee medeklinkers vooraan: stoel, krab, vlag | K6.B | L5 T3 |
+| 2 | 1:blends-end | G1-591 | sibling (en) | Twee medeklinkers achteraan: kast, tent, lamp | K6.B | L5 T3 |
+| 3 | 1:word-families-syllable-reading | G1-333, G1-314 | existing | Lezen: stap, kast en plant (G1-314 thema keuken) | K2.A | L5 |
+| 4 | 1:melk-arm-words | nl-literacy-16 | NEEDS | Melk, arm en wolk: je hoort meer dan je schrijft | K6.B | T3 |
+| 5 | 1:sch-words | nl-literacy-17 | NEEDS | School, schaap en schrift | K6.B | T3 L5 |
+| 6 | 1:ng-and-nk | nl-literacy-18 | NEEDS | Ring of bank? Woorden met ng en nk | K6.B | T3 L5 |
+| 7 | 1:ch-words | nl-literacy-54 | NEEDS | Lach, nacht en licht: woorden met ch | K6.B | L5 T3 |
+| 8 | 1:final-d-words | nl-literacy-55 | NEEDS | Hond en paard: je hoort t, je ziet d | K6.B | L5 T3 |
+| 9 | 1:final-b-words | nl-literacy-56 | NEEDS | Krab en web: je hoort p, je ziet b | K6.B | L5 T3 |
 
 #### 10. nl1-taal-hoofdletters-en-alfabet · «Hoofdletters, de punt en het alfabet» · 5 lessen, 2 weken (mrt)
 
@@ -315,29 +318,19 @@ Groep 3 to 5 together: 298 (asked: at least 226). Each band fills 40 school week
 | 2 | K:letter-formation | K-238, K-257 | existing | Hoofdletters schrijven, ook de IJ | K3.A | S3 |
 | 3 | K:capital-letter | G1-718 | sibling (sv) | Een zin begint met een hoofdletter en eindigt met een punt | K6.B | T5 |
 | 4 | K:alphabet-order | K-223, K-309 | existing | Het alfabet: van a tot z | K6.B | T2 |
-| 5 | 1:alphabetical-order | G1-262, G1-245 | existing | Woorden op alfabetische volgorde | K6.B | L2 T2 |
+| 5 | 1:alphabetical-order | G1-262, G1-245 | existing | Woorden op alfabetische volgorde (thema boerderijdieren; veulen, kuiken, kalkoen en varken samen lezen) | K6.B | L2 T2 |
 
-#### 11. nl1-taal-medeklinkers-bij-elkaar · «Medeklinkers bij elkaar: stop, kast, school en ring» · 6 lessen, 3 weken (mrt)
-
-| # | point | pages | kind | title | line | SLO |
-|---|---|---|---|---|---|---|
-| 1 | 1:blends-start | G1-493 | sibling (en de) | Twee medeklinkers vooraan: stoel, krab, vlag | K6.B | L5 T3 |
-| 2 | 1:blends-end | G1-591 | sibling (en) | Twee medeklinkers achteraan: kast, tent, eend | K6.B | L5 T3 |
-| 3 | 1:word-families-syllable-reading | G1-333, G1-332 | existing | Lezen: stap, kast en plant | K2.A | L5 |
-| 4 | 1:melk-arm-words | nl-literacy-16 | NEEDS | Melk, arm en wolk: je hoort meer dan je schrijft | K6.B | T3 |
-| 5 | 1:sch-words | nl-literacy-17 | NEEDS | School, schaap en schrift | K6.B | T3 L5 |
-| 6 | 1:ng-and-nk | nl-literacy-18 | NEEDS | Ring of bank? Woorden met ng en nk | K6.B | T3 L5 |
-
-#### 12. nl1-taal-haai-beer-leeuw · «Haai, beer en leeuw: klanken die samen horen» · 4 lessen, 2 weken (apr)
+#### 11. nl1-taal-haai-beer-leeuw · «Haai, beer en leeuw: klanken die samen horen» · 5 lessen, 2 weken (mrt-apr)
 
 | # | point | pages | kind | title | line | SLO |
 |---|---|---|---|---|---|---|
 | 1 | 1:aai-ooi-oei | nl-literacy-19 | NEEDS | Haai, kooi en boei | K6.B | T3 L5 |
 | 2 | 1:eer-oor-eur | nl-literacy-20 | NEEDS | Beer, oor en deur | K6.B | T3 L5 |
 | 3 | 1:eeuw-ieuw-uw | nl-literacy-21 | NEEDS | Leeuw, nieuw en duw | K6.B | T3 L5 |
-| 4 | 1:flash-words | G1-967 | sibling (de) | Flitswoorden: vlot lezen en terugvinden | K2.A | L5 |
+| 4 | 1:auw-ouw-words | nl-literacy-57 | NEEDS | Blauw en vrouw: woorden met auw en ouw | K6.B | L5 T3 |
+| 5 | 1:flash-words | G1-967 | sibling (de) | Flitswoorden: vlot lezen en terugvinden | K2.A | L5 |
 
-#### 13. nl1-taal-verhalen-lezen · «Verhalen lezen en navertellen» · 6 lessen, 3 weken (apr-mei)
+#### 12. nl1-taal-verhalen-lezen · «Verhalen lezen en navertellen» · 6 lessen, 3 weken (apr)
 
 | # | point | pages | kind | title | line | SLO |
 |---|---|---|---|---|---|---|
@@ -348,16 +341,28 @@ Groep 3 to 5 together: 298 (asked: at least 226). Each band fills 40 school week
 | 5 | 1:story-sequencing | G1-401 | existing | Begin, midden en eind van een verhaal | K9.A | L3 T2 |
 | 6 | 1:repeated-reading | G1-786 | sibling (en) | Drie keer lezen: steeds vlotter | K2.A | L5 |
 
-#### 14. nl1-taal-twee-lettergrepen · «Woorden met twee lettergrepen» · 6 lessen, 3 weken (mei)
+#### 13. nl1-taal-twee-lettergrepen · «Lange woorden: twee lettergrepen en vaste stukjes» · 7 lessen, 3 weken (mei)
 
 | # | point | pages | kind | title | line | SLO |
 |---|---|---|---|---|---|---|
-| 1 | 1:syllables-split | G1-305, G1-325 | existing | Woorden in lettergrepen verdelen | K6.A | T2 L5 |
-| 2 | 1:syllable-vowel | G1-329 | existing | Elke lettergreep heeft een klinker | K6.A | T2 |
-| 3 | 1:syllables-split | G1-326, G1-327 | existing | Welke lettergreep ontbreekt? | K6.B | L5 |
-| 4 | 1:word-families-syllable-reading | G1-331, G1-334 | existing | Lettergrepen plakken en lezen | K2.A | L5 |
+| 1 | 1:syllables-split | G1-305, G1-325 | existing | Woorden in lettergrepen verdelen (thema dieren; de woorden samen lezen en klappen) | K6.A | T2 L5 |
+| 2 | 1:syllable-vowel | G1-329 | existing | Elke lettergreep heeft een klinker (thema dieren; de woorden samen lezen en klappen) | K6.A | T2 |
+| 3 | 1:syllables-split | G1-326, G1-327 | existing | Welke lettergreep ontbreekt? (thema dieren; de woorden samen lezen en klappen) | K6.B | L5 |
+| 4 | 1:word-families-syllable-reading | G1-331, G1-334 | existing | Lettergrepen plakken en lezen (thema dieren; de woorden samen lezen en klappen) | K2.A | L5 |
 | 5 | 1:compound-and-two-part-words | G1-602 | sibling (en) | Lange woorden in twee stukken: voet-bal | K6.A | L5 T2 |
 | 6 | 1:two-syllable-words-soft-e | nl-literacy-22 | NEEDS | Bakker, moeder en water: zo lees je lange woorden | K2.A | L5 |
+| 7 | 1:be-ge-ver-je-ig-lijk | nl-literacy-58 | NEEDS | Begin, huisje, jarig: stukjes die je vaak leest | K2.A | L5 |
+
+#### 14. nl1-taal-zinnen-lezen · «Zinnen lezen en doen» · 6 lessen, 2 weken (mei-jun)
+
+| # | point | pages | kind | title | line | SLO |
+|---|---|---|---|---|---|---|
+| 1 | 1:read-and-follow | G1-338, G1-251 | existing | Lees en kleur, lees en omcirkel (thema boerderijdieren; G1-251 boerderijdieren in zwart-wit) | K2.A | L5 L2 |
+| 2 | 1:cloze | G1-350, G1-368 | existing | Welk woord past in de zin? | K2.A | L5 |
+| 3 | 1:read-and-follow | G1-341, G1-308 | existing | Waar of niet waar? Lees en controleer (thema boerderijdieren) | K2.A | L5 |
+| 4 | 1:unscramble-sentence | G1-282, G1-249 | existing | Husselzinnen: zet de woorden goed (thema boerderijdieren) | K6.A | T2 |
+| 5 | 1:question-words | G1-353, G1-373 | existing | Wie, wat of waar? | K2.A | L3 T2 |
+| 6 | 1:cloze | G1-367, G1-366, K-389 | existing | Zinnen aanvullen (K-389 met de woorden de, een en het: hoofdletters zijn nu bekend) | K2.A | L5 |
 
 #### 15. nl1-taal-woorden-en-betekenis · «De of het, meervoud en tegenstellingen» · 5 lessen, 2 weken (jun)
 
@@ -1016,7 +1021,7 @@ Every other point of the English and German literacy years is kept: it stands in
 - The past tense with -te/-de is an entry lesson at the end of the verb unit; many schools do it in groep 6. The title says so by example, the easy page works by ear.
 - Reading speed: no words-per-minute norm on a page.
 
-## 5. NEEDS table (53 pages nobody has)
+## 5. NEEDS table (58 pages nobody has)
 
 Each NEEDS point is new in `points.json` (the skill sentence is given). Each page needs three levels and a second core page with a screen version, so that the lesson has two assets. Vakjes and lines follow the nl handwriting pages. Grouped by band; the groups are independent of each other and can go to different builders.
 
@@ -1049,8 +1054,13 @@ Each NEEDS point is new in `points.json` (the skill sentence is given). Each pag
 | nl-literacy-18 | 1:ng-and-nk | Ring of bank? Woorden met ng en nk | Hoor je ng of nk? Het kind sorteert de plaatjes en schrijft de woorden. | 6 plaatjes sorteren: ring, tong, slang – bank, pink, plank | 8 woorden afmaken met ng of nk: ring, wang, slang, tang – bank, drank, pink, plank | 8 woorden helemaal zelf, ook denk, zing, jong, inkt; 2 zinnen | K6.B | Hear and write ng (ring) and nk (bank) |
 | nl-literacy-19 | 1:aai-ooi-oei | Haai, kooi en boei | Je hoort een j aan het eind, je schrijft een i. Het kind kiest het klankgroepje en schrijft het woord. | 6 plaatjes met keuze uit 2: haai, kraai, kooi, hooi, boei, (ik) gooi | 9 woorden, 3 per groepje: haai, kraai, zwaai – kooi, hooi, mooi – boei, groei, loei | 9 woorden zelf schrijven en 3 zinnen met draai, strooi, stoei | K6.B | Read and write words with aai, ooi and oei: one hears a j and writes an i |
 | nl-literacy-20 | 1:eer-oor-eur | Beer, oor en deur | De r verandert de klank: beer, oor, deur. Het kind luistert, kiest en schrijft. | 6 plaatjes met keuze uit 2: beer, peer, oor, boor, deur, kleur | 9 woorden: beer, peer, veer – oor, boor, spoor – deur, kleur, scheur | 9 woorden zelf en 3 zinnen; meer – meel, boor – boom, deur – deuk uit elkaar houden | K6.B | Read and write words with eer, oor and eur: the r changes the sound |
-| nl-literacy-21 | 1:eeuw-ieuw-uw | Leeuw, nieuw en duw | Het kind onthoudt het groepje als één stuk: leest, omcirkelt en schrijft. | 5 woorden afmaken: leeuw, meeuw, sneeuw, nieuw, duw | 8 woorden lezen en 5 zelf schrijven; ook eeuw, kieuw, ruw | ook auw en ouw om te lezen: pauw, touw, vrouw; 3 zinnen met een open plek | K6.B | Read and write words with eeuw, ieuw and uw |
+| nl-literacy-21 | 1:eeuw-ieuw-uw | Leeuw, nieuw en duw | Het kind onthoudt het groepje als één stuk: leest, omcirkelt en schrijft. | 5 woorden afmaken: leeuw, meeuw, sneeuw, nieuw, duw | 8 woorden lezen en 5 zelf schrijven; ook eeuw, kieuw, ruw | 6 woorden zelf schrijven en 3 zinnen met een open plek; auw en ouw hebben een eigen les | K6.B | Read and write words with eeuw, ieuw and uw |
 | nl-literacy-22 | 1:two-syllable-words-soft-e | Bakker, moeder en water: zo lees je lange woorden | Het kind zet een boogje onder elke lettergreep, leest het woord en verbindt het met het plaatje. De e in het stukje zonder klemtoon klinkt als in „de”. | 6 woorden met twee medeklinkers in het midden: bakker, appel, emmer, ridder, kikker, koffer | 10 woorden, ook met een lange klank: moeder, tafel, water, bomen, kamer; verbinden met plaatjes | 12 woorden, ook met ge, be en ver: geluk, gezin, begin, bezoek, verhaal, verkoop; en een tekstje van 5 zinnen | K2.A | Read two-syllable words with the soft e: bakker, moeder, water, geluk |
+| nl-literacy-54 | 1:ch-words | Lach, nacht en licht: woorden met ch | Het kind leest woorden met ch: ch is één klank met twee letters. Nooit op het gehoor laten kiezen tussen g en ch. | ch omcirkelen, het woord bij het plaatje of de zin, 2 woorden overschrijven | het woord kiezen dat in de zin past, ch invullen, 4 woorden overschrijven | tekst van 4 zinnen met 3 vragen, 3 zinnen aanvullen, dictee van 3 gelezen woorden | K6.B | Read and write words with ch after a short vowel: one sound, two letters |
+| nl-literacy-55 | 1:final-d-words | Hond en paard: je hoort t, je ziet d | Het kind leest woorden met een d achteraan. De regel (honden, dus hond) komt in groep 4. | lees en zoek het plaatje, de laatste letter kleuren, overschrijven | het woord dat past; woorden sorteren op de letter die je ziet: d of t | tekst met d-woorden (ook houdt, wordt, vindt), vragen, zinnen aanvullen | K6.B | Read words that end in d and sound like t |
+| nl-literacy-56 | 1:final-b-words | Krab en web: je hoort p, je ziet b | Het kind leest de paar woorden met een b achteraan. | lees en kies, b kleuren, overschrijven | het woord in de zin; sorteren op b of p | tekst over een krab en een web, vragen, zinnen aanvullen | K6.B | Read words that end in b and sound like p |
+| nl-literacy-57 | 1:auw-ouw-words | Blauw en vrouw: woorden met auw en ouw | Het kind leest auw en ouw als één klank; de w hoor je niet. Nooit op het gehoor laten kiezen. | lees en zoek het plaatje, auw of ouw omcirkelen | het woord in de zin; het groepje invullen terwijl het woord ernaast staat | tekst, vragen, zinnen aanvullen | K6.B | Read words with auw and ouw: they sound the same and the w is not heard |
+| nl-literacy-58 | 1:be-ge-ver-je-ig-lijk | Begin, huisje, jarig: stukjes die je vaak leest | Het kind herkent het vaste stukje en leest het woord vlot; spellen komt in groep 4 en 5. | het stukje omcirkelen (be, ge, ver, je), plaatje zoeken | twee stukken aan elkaar maken en lezen | woorden en zinnen met -ig en -lijk | K2.A | Recognise the word parts be-, ge-, ver-, -je, -ig and -lijk and read the word fluently |
 
 ### Groep 4
 
@@ -1180,7 +1190,7 @@ Everything a child reads, hears or sees is written new in Dutch: the title given
 | G1-695 | de | The Letters K k and B b | De letters ie en h | Lees: hek, haan, haas, hoek, tien, biet, hak; geen hoed (d achteraan) |
 | G1-697 | de | The Letters Sch sch and G g | De letters o en l | Lees: bos, pot, zon, lam, bal, vos, sok, lok |
 | G1-698 | de | The Letter Group ch and the Letter Z z | De letters w en ij | Lees: wip, wiel, was, ijs, pijp, bij, rij, kijk; ij is één letter: IJ als hoofdletter |
-| K-664 | en | Which Word Matches? One Letter Is Different | Eén letter anders: zak of zaak? | paren uit de eigen letters: kip – kap, pet – pit, tak – taak, bot – boot, zak – zaak, bom – boom; het plaatje beslist welk woord klopt |
+| K-664 | en | Which Word Matches? One Letter Is Different | Eén letter anders: zak of zaak? | paren uit de eigen letters: kip – kap, pet – pit, tak – taak, bot – boot, zak – zaak; het plaatje beslist welk woord klopt |
 | G1-692 | de | Saying a Poem by Heart | Een versje uit je hoofd | een nieuw wintervers van twee keer vier regels met zuiver rijm (muts/kou/sneeuw); niet uit een bestaande bundel |
 | G1-738 | sv | Do as I Say: Spoken Instructions | Luister goed en doe het | opdrachten in twee stappen op een winterplaat: sjaal, slee, ijsbaan |
 | G1-737 | sv | Show and Tell: A Planning Card | Laat zien en vertel: mijn spreekkaart | een vertelkring zoals in elke groep 3; wat is het, van wie, waarom vind je het bijzonder |
@@ -1189,13 +1199,13 @@ Everything a child reads, hears or sees is written new in Dutch: the title given
 | G1-701 | de | The Umlauts Ä, Ö and Ü | De letters u en j | Lees: bus, mus, put, hut, jas, jam, jaap; juf pas na de f; u = de korte klank van bus |
 | G1-702 | de | Eu eu, äu and J j | De letters g en ui | Lees: gat, gom, huis, muis, buik, tuin, duim; g vooraan met zachte of harde g, allebei goed |
 | G1-703 | de | ie and V v | De letters uu, f en ou | Lees: vuur, muur, fik, fee, fop, zout, hout, kous, fout; drie letters op één blad omdat ou en au uit elkaar moeten liggen |
-| G1-495 | en de | Long or Short Vowel? | Korte of lange klank: man of maan? | plaatjes: man – maan, bom – boom, bot – boot, tak – taak; daarna los sorteren: mes, been, bus, vuur; geen ee, oo of eu voor een r |
+| G1-495 | en de | Long or Short Vowel? | Korte of lange klank: man of maan? | plaatjes: man – maan, zon – zoon, bot – boot, tak – taak; daarna los sorteren: mes, been, bus, vuur; geen ee, oo of eu voor een r |
 | G1-705 | de | Pf pf and ck | De letters eu, ei en au | Lees: neus, deuk, reus, geit, zeil, ei, saus; ei klinkt als ij, au als ou: het kaartje zegt welke letter je ziet |
 | G1-699 | de | Speaking Clearly: b or p, d or t, g or k? | Lijkt op elkaar: ui, eu of oe? b of p? | Nederlandse klankparen: buik – beuk – boek, ruik – reuk, bak – pak, das – tas; geen v/f of s/z (verschilt per streek) |
 | G1-882 | en | Add, Change or Take Away a Sound | Verander één klank: van kat naar kar | ketting van echte woorden: kat – kar – kas – tas – tak – dak; maan – maak – zaak – zaag; op het gehoor en met letters |
 | G1-718 | sv | Read Sentences with a Capital Letter and a Full Stop | Een zin begint met een hoofdletter en eindigt met een punt | korte zinnen met bekende letters: „Kim ziet een vis.”; bij namen ook een hoofdletter |
 | G1-493 | en de | Blends | Twee medeklinkers vooraan: stoel, krab, vlag | st, kr, vl, br, tr, sl, bl, gr, kn, sn, zw; stoel, krab, bril, trap, slak, bloem, knie, zwaan; de Nederlandse titel bestaat al |
-| G1-591 | en | Blends at the End | Twee medeklinkers achteraan: kast, tent, eend | st, nt, mp, ft, kt, ks, ts: kast, tent, lamp, heks, fiets; eend alleen lezen (d achteraan hoor je als t) |
+| G1-591 | en | Blends at the End | Twee medeklinkers achteraan: kast, tent, lamp | st, nt, mp, ft, kt, ks, ts: kast, tent, lamp, heks, fiets; woorden met een d achteraan (eend, hond) hebben een eigen les |
 | G1-967 | de | Flash Words: Read Fast and Find Again | Flitswoorden: vlot lezen en terugvinden | veelgebruikte woordjes: de, het, een, en, ik, is, van, niet, zijn, naar, met, maar, ook, voor |
 | K-628 | en de sv | {U} | Ik lees een boekje en teken erbij | sluit aan op de Nederlandse leesboekjes: alleen letters en woordsoorten tot en met stap 12; vouwboekje |
 | G1-579 | en | Find the Answer in the Story | Zoek het antwoord in het verhaal | een nieuw verhaal van 6 à 8 zinnen in woorden tot stap 13; elke vraag heeft één zin als bewijs |

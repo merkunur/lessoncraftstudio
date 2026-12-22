@@ -10,7 +10,7 @@
     "vocabulary-phonics-syl-cross-check",
     "curriculum-chunk-table-sv"
   ],
-  "count_approved": 1001,
+  "count_approved": 1035,
   "count_quarantined": 272,
   "entries": [
     {
@@ -370,6 +370,31 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "\"vrIst"
+    },
+    {
+      "key": "ant",
+      "word": "myra",
+      "split": [
+        "my",
+        "ra"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "m",
+          "y"
+        ],
+        [
+          "r",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"my:$ra"
     },
     {
       "key": "antelope",
@@ -1119,6 +1144,35 @@
         "vocab-phonics-syl"
       ],
       "total_agreed": 3
+    },
+    {
+      "key": "backpack",
+      "word": "ryggsäck",
+      "split": [
+        "rygg",
+        "säck"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "r",
+          "y",
+          "g",
+          "g"
+        ],
+        [
+          "s",
+          "ä",
+          "c",
+          "k"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"rYg$%sEk"
     },
     {
       "key": "badge",
@@ -2784,6 +2838,27 @@
       "total_agreed": 5,
       "nst_sampa": "\"blo:$bE:r",
       "wiktionary_ipa": "/ˈbloːˌbɛːr/"
+    },
+    {
+      "key": "boat",
+      "word": "båt",
+      "split": [
+        "båt"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "b",
+          "å",
+          "t"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"bo:t"
     },
     {
       "key": "bolt",
@@ -5829,6 +5904,31 @@
       "wiktionary_ipa": "/ˈɕʏkˌlɪŋ/"
     },
     {
+      "key": "chicken",
+      "word": "höna",
+      "split": [
+        "hö",
+        "na"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "h",
+          "ö"
+        ],
+        [
+          "n",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"h2:$na"
+    },
+    {
       "key": "chimney",
       "word": "skorsten",
       "split": [
@@ -5890,6 +5990,31 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "x\\Im$\"pans"
+    },
+    {
+      "key": "chin",
+      "word": "haka",
+      "split": [
+        "ha",
+        "ka"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "h",
+          "a"
+        ],
+        [
+          "k",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"hA:$ka"
     },
     {
       "key": "chinchilla",
@@ -6983,6 +7108,31 @@
       "nst_sampa": "\"kOk"
     },
     {
+      "key": "cookie",
+      "word": "kaka",
+      "split": [
+        "ka",
+        "ka"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "k",
+          "a"
+        ],
+        [
+          "k",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"kA:$ka"
+    },
+    {
       "key": "cookie-cutter",
       "word": "pepparkaksform",
       "split": [
@@ -7165,6 +7315,35 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "\"majs"
+    },
+    {
+      "key": "cornflower",
+      "word": "blåklint",
+      "split": [
+        "blå",
+        "klint"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "b",
+          "l",
+          "å"
+        ],
+        [
+          "k",
+          "l",
+          "i",
+          "n",
+          "t"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"blo:$%klInt"
     },
     {
       "key": "couch",
@@ -8740,6 +8919,31 @@
       "nst_sampa": "\"mu0Nk"
     },
     {
+      "key": "dove",
+      "word": "duva",
+      "split": [
+        "du",
+        "va"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "d",
+          "u"
+        ],
+        [
+          "v",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"d}:$va"
+    },
+    {
       "key": "dragon",
       "word": "drake",
       "split": [
@@ -9068,6 +9272,62 @@
       "nst_sampa": "\"\"tOrk$%tu0m$la$re"
     },
     {
+      "key": "duck",
+      "word": "anka",
+      "split": [
+        "an",
+        "ka"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "a",
+          "n"
+        ],
+        [
+          "k",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"aN$ka"
+    },
+    {
+      "key": "duckling",
+      "word": "ankunge",
+      "split": [
+        "ank",
+        "ung",
+        "e"
+      ],
+      "count": 3,
+      "chunks": [
+        [
+          "a",
+          "n",
+          "k"
+        ],
+        [
+          "u",
+          "n",
+          "g"
+        ],
+        [
+          "e"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"aNk$%u0N$e"
+    },
+    {
       "key": "dumbbell",
       "word": "hantel",
       "split": [
@@ -9186,6 +9446,30 @@
       "total_agreed": 5,
       "nst_sampa": "\"2:n`",
       "wiktionary_ipa": "/øːɳ/"
+    },
+    {
+      "key": "ear",
+      "word": "öra",
+      "split": [
+        "ö",
+        "ra"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "ö"
+        ],
+        [
+          "r",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"2:$ra"
     },
     {
       "key": "earth",
@@ -9440,6 +9724,37 @@
         "vocab-phonics-syl"
       ],
       "total_agreed": 3
+    },
+    {
+      "key": "elephant",
+      "word": "elefant",
+      "split": [
+        "e",
+        "le",
+        "fant"
+      ],
+      "count": 3,
+      "chunks": [
+        [
+          "e"
+        ],
+        [
+          "l",
+          "e"
+        ],
+        [
+          "f",
+          "a",
+          "n",
+          "t"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "e$le$\"fant"
     },
     {
       "key": "elf",
@@ -9718,6 +10033,62 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "f9$\"\"l`EN$nINs$%slad"
+    },
+    {
+      "key": "eye",
+      "word": "öga",
+      "split": [
+        "ö",
+        "ga"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "ö"
+        ],
+        [
+          "g",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"2:$ga"
+    },
+    {
+      "key": "eyebrow",
+      "word": "ögonbryn",
+      "split": [
+        "ö",
+        "gon",
+        "bryn"
+      ],
+      "count": 3,
+      "chunks": [
+        [
+          "ö"
+        ],
+        [
+          "g",
+          "o",
+          "n"
+        ],
+        [
+          "b",
+          "r",
+          "y",
+          "n"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"2:$gOn$%bry:n"
     },
     {
       "key": "face",
@@ -12872,18 +13243,17 @@
     },
     {
       "key": "headband",
-      "word": "pannband",
+      "word": "hårband",
       "split": [
-        "pann",
+        "hår",
         "band"
       ],
       "count": 2,
       "chunks": [
         [
-          "p",
-          "a",
-          "n",
-          "n"
+          "h",
+          "å",
+          "r"
         ],
         [
           "b",
@@ -12899,7 +13269,7 @@
         "NST-syl-count"
       ],
       "total_agreed": 4,
-      "nst_sampa": "\"\"pan$%band"
+      "nst_sampa": null
     },
     {
       "key": "heart",
@@ -13003,6 +13373,38 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "\"\"vEr$ma$re"
+    },
+    {
+      "key": "hedgehog",
+      "word": "igelkott",
+      "split": [
+        "i",
+        "gel",
+        "kott"
+      ],
+      "count": 3,
+      "chunks": [
+        [
+          "i"
+        ],
+        [
+          "g",
+          "e",
+          "l"
+        ],
+        [
+          "k",
+          "o",
+          "t",
+          "t"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"i:$gel$%kOt"
     },
     {
       "key": "heel",
@@ -13124,6 +13526,31 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "\"hEm$lOk"
+    },
+    {
+      "key": "hen",
+      "word": "höna",
+      "split": [
+        "hö",
+        "na"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "h",
+          "ö"
+        ],
+        [
+          "n",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"h2:$na"
     },
     {
       "key": "heptagon",
@@ -13738,6 +14165,36 @@
       "nst_sampa": "\"kO$lI$brI"
     },
     {
+      "key": "hyena",
+      "word": "hyena",
+      "split": [
+        "hy",
+        "e",
+        "na"
+      ],
+      "count": 3,
+      "chunks": [
+        [
+          "h",
+          "y"
+        ],
+        [
+          "e"
+        ],
+        [
+          "n",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "hY$\"\"e:$na"
+    },
+    {
       "key": "ice",
       "word": "is",
       "split": [
@@ -13911,6 +14368,33 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "\"skrI$skUr"
+    },
+    {
+      "key": "icicle",
+      "word": "istapp",
+      "split": [
+        "is",
+        "tapp"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "i",
+          "s"
+        ],
+        [
+          "t",
+          "a",
+          "p",
+          "p"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"i:s$%tap"
     },
     {
       "key": "inflatable-ring",
@@ -14729,6 +15213,36 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "\"\"stI$ka"
+    },
+    {
+      "key": "koala",
+      "word": "koala",
+      "split": [
+        "ko",
+        "a",
+        "la"
+      ],
+      "count": 3,
+      "chunks": [
+        [
+          "k",
+          "o"
+        ],
+        [
+          "a"
+        ],
+        [
+          "l",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "kU$\"\"A:$la"
     },
     {
       "key": "komodo-dragon",
@@ -15766,6 +16280,33 @@
       "wiktionary_ipa": "/blɪkːst/"
     },
     {
+      "key": "lilac",
+      "word": "syren",
+      "split": [
+        "sy",
+        "ren"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "s",
+          "y"
+        ],
+        [
+          "r",
+          "e",
+          "n"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "sY$\"re:n"
+    },
+    {
       "key": "lily",
       "word": "lilja",
       "split": [
@@ -15846,6 +16387,31 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "\"lEp"
+    },
+    {
+      "key": "lizard",
+      "word": "ödla",
+      "split": [
+        "öd",
+        "la"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "ö",
+          "d"
+        ],
+        [
+          "l",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"2:d$la"
     },
     {
       "key": "loader",
@@ -16246,6 +16812,30 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "\"\"mA:t$%lo:$da"
+    },
+    {
+      "key": "macaw",
+      "word": "ara",
+      "split": [
+        "a",
+        "ra"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "a"
+        ],
+        [
+          "r",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"A:$ra"
     },
     {
       "key": "magpie",
@@ -16811,6 +17401,32 @@
       "nst_sampa": "\"mu0n$ter"
     },
     {
+      "key": "metal-nail",
+      "word": "spik",
+      "split": [
+        "spik"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "s",
+          "p",
+          "i",
+          "k"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "vocab-phonics-syl",
+        "Wiktionary-syl-count",
+        "NST-syl-count"
+      ],
+      "total_agreed": 5,
+      "nst_sampa": "\"spi:k",
+      "wiktionary_ipa": "/spiːk/"
+    },
+    {
       "key": "microphone",
       "word": "mikrofon",
       "split": [
@@ -17119,6 +17735,55 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "\"\"e:l$%vIsp"
+    },
+    {
+      "key": "monkey",
+      "word": "apa",
+      "split": [
+        "a",
+        "pa"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "a"
+        ],
+        [
+          "p",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"A:$pa"
+    },
+    {
+      "key": "moon",
+      "word": "måne",
+      "split": [
+        "må",
+        "ne"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "m",
+          "å"
+        ],
+        [
+          "n",
+          "e"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"mo:$ne"
     },
     {
       "key": "moose",
@@ -17615,32 +18280,6 @@
       "wiktionary_ipa": "/ˈnɑːɡɛl/"
     },
     {
-      "key": "metal-nail",
-      "word": "spik",
-      "split": [
-        "spik"
-      ],
-      "count": 1,
-      "chunks": [
-        [
-          "s",
-          "p",
-          "i",
-          "k"
-        ]
-      ],
-      "sources_agreed": [
-        "TeX",
-        "rule",
-        "vocab-phonics-syl",
-        "Wiktionary-syl-count",
-        "NST-syl-count"
-      ],
-      "total_agreed": 5,
-      "nst_sampa": "\"spi:k",
-      "wiktionary_ipa": "/spiːk/"
-    },
-    {
       "key": "narwhal",
       "word": "narval",
       "split": [
@@ -17974,6 +18613,31 @@
       "nst_sampa": "\"\"nat$d}:ks$%bu:d`"
     },
     {
+      "key": "nose",
+      "word": "näsa",
+      "split": [
+        "nä",
+        "sa"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "n",
+          "ä"
+        ],
+        [
+          "s",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"nE:$sa"
+    },
+    {
       "key": "notebook",
       "word": "anteckningsbok",
       "split": [
@@ -18152,6 +18816,30 @@
       "total_agreed": 5,
       "nst_sampa": "\"e:k",
       "wiktionary_ipa": "/eːk/"
+    },
+    {
+      "key": "oar",
+      "word": "åra",
+      "split": [
+        "å",
+        "ra"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "å"
+        ],
+        [
+          "r",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"o:$ra"
     },
     {
       "key": "oatmeal",
@@ -19875,6 +20563,31 @@
       "nst_sampa": "\"\"fEm$%h2:$n`IN"
     },
     {
+      "key": "peony",
+      "word": "pion",
+      "split": [
+        "pi",
+        "on"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "p",
+          "i"
+        ],
+        [
+          "o",
+          "n"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "pI$\"u:n"
+    },
+    {
       "key": "pepper",
       "word": "paprika",
       "split": [
@@ -20275,6 +20988,31 @@
       "total_agreed": 5,
       "nst_sampa": "\"gri:s",
       "wiktionary_ipa": "/ɡriːs/"
+    },
+    {
+      "key": "pigeon",
+      "word": "duva",
+      "split": [
+        "du",
+        "va"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "d",
+          "u"
+        ],
+        [
+          "v",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"d}:$va"
     },
     {
       "key": "piglet",
@@ -24613,6 +25351,31 @@
       "nst_sampa": "\"\"spA:$de"
     },
     {
+      "key": "shrimp",
+      "word": "räka",
+      "split": [
+        "rä",
+        "ka"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "r",
+          "ä"
+        ],
+        [
+          "k",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"rE:$ka"
+    },
+    {
       "key": "shuttlecock",
       "word": "badmintonboll",
       "split": [
@@ -25527,6 +26290,39 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "\"\"sn2:$%drO$pe"
+    },
+    {
+      "key": "snowflake",
+      "word": "snöflinga",
+      "split": [
+        "snö",
+        "fling",
+        "a"
+      ],
+      "count": 3,
+      "chunks": [
+        [
+          "s",
+          "n",
+          "ö"
+        ],
+        [
+          "f",
+          "l",
+          "i",
+          "n",
+          "g"
+        ],
+        [
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"sn2:$%flIN$a"
     },
     {
       "key": "snowman",
@@ -26634,6 +27430,31 @@
       "wiktionary_ipa": "/boːr/"
     },
     {
+      "key": "submarine",
+      "word": "ubåt",
+      "split": [
+        "u",
+        "båt"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "u"
+        ],
+        [
+          "b",
+          "å",
+          "t"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"}:$%bo:t"
+    },
+    {
       "key": "subway",
       "word": "tunnelbana",
       "split": [
@@ -26935,6 +27756,34 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "\"\"su:l$u0p$%gON"
+    },
+    {
+      "key": "sunscreen",
+      "word": "solkräm",
+      "split": [
+        "sol",
+        "kräm"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "s",
+          "o",
+          "l"
+        ],
+        [
+          "k",
+          "r",
+          "ä",
+          "m"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"su:l$%krE:m"
     },
     {
       "key": "surfboard",
@@ -28330,6 +29179,32 @@
       "nst_sampa": "\"tON"
     },
     {
+      "key": "tongue",
+      "word": "tunga",
+      "split": [
+        "tung",
+        "a"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "t",
+          "u",
+          "n",
+          "g"
+        ],
+        [
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "\"\"tu0N$a"
+    },
+    {
       "key": "toolbox",
       "word": "verktygslåda",
       "split": [
@@ -29618,6 +30493,31 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "ve$te$rI$\"nE:r"
+    },
+    {
+      "key": "violet",
+      "word": "viol",
+      "split": [
+        "vi",
+        "ol"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "v",
+          "i"
+        ],
+        [
+          "o",
+          "l"
+        ]
+      ],
+      "sources_agreed": [
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 2,
+      "nst_sampa": "vI$\"u:l"
     },
     {
       "key": "vulture",

@@ -8,16 +8,16 @@ module.exports = {
   /** the picture that goes with a letter: the klank stands first where it can */
   SLEUTEL: { i: 'vis', k: 'kip', m: 'maan', aa: 'kaas', s: 'sok', v: 'vis', e: 'mes', r: 'roos', oo: 'boom', n: 'neus', p: 'pen', t: 'taart', ee: 'been', b: 'boot', oe: 'koe', a: 'kat', d: 'doos', z: 'zon', ie: 'wiel', h: 'huis', o: 'pop', l: 'lamp', w: 'wolk', ij: 'bij', u: 'bus', j: 'jas', g: 'geit', ui: 'muis', uu: 'vuur', f: 'fiets', ou: 'zout', eu: 'neus', ei: 'geit', au: 'saus' },
   /** pictures a child may call by the other name: never together in one item */
-  ZELFDE: [['kat', 'poes'], ['pot', 'pan'], ['hut', 'huis'], ['kip', 'hen', 'haan'], ['zak', 'tas'], ['lam', 'schaap'], ['bos', 'boom'], ['tak', 'boom'], ['kom', 'bak'], ['bed', 'wieg'], ['schip', 'boot'], ['pruim', 'kers'], ['jas', 'vest'], ['muis', 'rat'], ['lip', 'mond'], ['bes', 'braam'], ['roos', 'bloem', 'tulp', 'tuin'], ['wolf', 'hond', 'vos'], ['haas', 'konijn'], ['juf', 'boek'], ['ei', 'kip'], ['melk', 'glas'], ['fee', 'pop'], ['kok', 'bakker'], ['das', 'sjaal'], ['berg', 'rots'], ['vuur', 'zon'], ['step', 'fiets'], ['neus', 'hoofd'], ['reus', 'boer'], ['pet', 'hoed', 'muts'], ['duif', 'mus', 'vink', 'vogel'], ['bij', 'mug', 'vlieg'], ['gans', 'zwaan', 'eend', 'duif'], ['huis', 'kerk'], ['boot', 'ship'], ['pen', 'potlood']],
+  ZELFDE: [['kat', 'poes'], ['fiets', 'wiel'], ['pot', 'pan'], ['hut', 'huis'], ['kip', 'hen', 'haan'], ['zak', 'tas'], ['lam', 'schaap'], ['bos', 'boom'], ['kom', 'bak'], ['bed', 'wieg'], ['schip', 'boot'], ['pruim', 'kers'], ['jas', 'vest'], ['muis', 'rat'], ['lip', 'mond'], ['bes', 'braam'], ['roos', 'bloem', 'tulp', 'tuin'], ['wolf', 'hond', 'vos'], ['haas', 'konijn'], ['juf', 'boek'], ['ei', 'kip'], ['melk', 'glas'], ['fee', 'pop'], ['kok', 'bakker'], ['das', 'sjaal'], ['berg', 'rots'], ['vuur', 'zon'], ['step', 'fiets'], ['teen', 'voet'], ['konijn', 'haas'], ['huis', 'huisje'], ['boek', 'boekje'], ['koek', 'koekje'], ['neus', 'hoofd'], ['reus', 'boer'], ['pet', 'hoed', 'muts'], ['duif', 'mus', 'vink', 'vogel'], ['bij', 'mug', 'vlieg'], ['gans', 'zwaan', 'eend', 'duif'], ['huis', 'kerk'], ['boot', 'ship'], ['pen', 'potlood']],
   /** words that do not stand alone well in a word row */
   NIET_LOS: ['dan', 'van', 'is', 'met', 'hou', 'mijn', 'fel', 'mis', 'hoe', 'toen', 'in', 'op', 'om', 'uit', 'ook', 'mee', 'bil', 'dik'],
   ZINNEN: {
     4: [["ik maak een vaas.","vaas"],["ik mis een mes.","mes"],["ik maak de kaas.","kaas"],["de vis is ver.","vis"]],
-    5: [["ik mis een roos.","roos"],["de maan is ver.","maan"],["een roos in een vaas.","vaas"],["ik maak een raam.","raam"],["ik ren naar de vis.","vis"],["een mes in de kaas.","mes"]],
-    6: [["de aap ziet een pen.","pen"],["ik mis een pet.","pet"],["de kip ziet een vis.","kip"],["het is een net.","net"],["een aap met een roos.","aap"],["ik poot een roos.","roos"],["een pen in een vaas.","pen"],["ik ren met een pet.","pet"]],
-    7: [["ik neem een boot.","boot"],["de aap eet een bes.","bes"],["het is een boom.","boom"],["ik eet kaas.","kaas"],["een net met een vis.","net"],["ik neem een pet.","pet"],["de kip ziet een boot.","boot"],["ik neem het mes mee.","mes"]],
-    8: [["de koe ziet een kat.","koe"],["ik pak een boek.","boek"],["de aap zit in de boom.","aap"],["ik neem een pan.","pan"],["de poes is nat.","kat"],["een pen in de tas.","pen"],["ik zit aan het raam.","raam"],["de kat zit in de tas.","tas"]],
-    9: [["de poes zit in de doos.","doos"],["ik zoek de tas.","tas"],["de boot is in de zee.","boot"],["de zak is van de aap.","zak"],["de koe is zoek.","koe"],["ik zoen de poes.","kat"],["een vis in de zee.","vis"],["ik zet een vaas in het raam.","vaas"]],
+    5: [["ik mis een roos.","roos"],["de maan is ver.","maan"],["de roos is in de vaas.","vaas"],["ik maak een raam.","raam"],["ik ren naar de vis.","vis"],["de kaas is raar.","kaas"]],
+    6: [["de aap ziet een pen.","pen"],["ik mis een pet.","pet"],["de kip ziet een vis.","kip"],["het is een net.","net"],["de aap ziet een roos.","aap"],["ik vis met een net.","net"],["de pen is in een vaas.","pen"],["ik ren met een pet.","pet"]],
+    7: [["ik neem een boot.","boot"],["de aap eet een bes.","bes"],["het is een boom.","boom"],["ik eet kaas.","kaas"],["ik vis met een net.","net"],["ik neem een pet.","pet"],["de kip ziet een boot.","boot"],["ik neem het mes mee.","mes"]],
+    8: [["de koe ziet een kat.","koe"],["ik pak een boek.","boek"],["de aap zit in de boom.","aap"],["ik neem een pan.","pan"],["de poes is nat.","kat"],["de pen zit in de tas.","pen"],["ik zit aan het raam.","raam"],["de kat zit in de tas.","tas"]],
+    9: [["de poes zit in de doos.","doos"],["ik zoek de tas.","tas"],["de boot is in de zee.","boot"],["de zak is van de aap.","zak"],["de koe is zoek.","koe"],["ik zoen de poes.","kat"],["de vis zit in de zee.","vis"],["ik zet een vaas in het raam.","vaas"]],
     10: [["ik zie een haan.","haan"],["de haas eet een biet.","biet"],["de koe ziet het hek.","hek"],["ik heb een boek.","boek"],["ik zoek een pan voor de soep.","pan"],["de mier zit in de kaas.","mier"],["ik heb een pet.","pet"],["ik zie een raam.","raam"]],
     11: [["de zon is heet.","zon"],["ik loop in het bos.","bos"],["de vos zit in een hol.","vos"],["de bal is nat.","bal"],["ik zoek een sok.","sok"],["de kat zit op het boek.","boek"],["ik kook soep in de pan.","pan"],["ik pak een bel.","bel"]],
     12: [["ik was de pan.","pan"],["de bij is op de roos.","roos"],["wij zijn in het bos.","bos"],["ik kijk naar de maan.","maan"],["opa eet kaas.","kaas"],["oma zit bij de pop.","pop"],["mijn sok is zoek.","sok"],["het wiel is van opa.","wiel"]],
@@ -39,10 +39,10 @@ module.exports = {
     9: ['Aan het eind klinkt een d als t (hond): zulke woorden staan er niet. In veel streken klinkt een z bijna als een s. Beide uitspraken zijn goed.'],
     10: ['“ie” is één klank: de lange klank van “wiel”.'],
     11: ['De o is de korte klank van “pop”. Zeg de l kort.'],
-    12: ['“ij” is één klank en telt als één letter. De korte ei komt later: die klinkt precies zo.'],
+    12: ['“ij” is één klank en telt als één letter. De korte ei komt later: die klinkt precies hetzelfde.'],
     13: ['De u is de korte klank van “bus”.'],
     14: ['De g klinkt niet overal hetzelfde: een harde en een zachte g zijn allebei goed.'],
-    15: ['“ou” staat bewust apart van “au”: ze klinken precies zo. Het kaartje laat zien welke letters je schrijft.'],
+    15: ['“ou” staat bewust apart van “au”: ze klinken precies hetzelfde. Het kaartje laat zien welke letters je schrijft.'],
     16: ['“ei” klinkt als “ij” en “au” klinkt als “ou”. Je hoort het verschil niet: het kind onthoudt hoe het woord eruitziet.'],
   },
 };

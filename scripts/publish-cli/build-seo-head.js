@@ -486,6 +486,10 @@ function buildSeoHead(opts) {
     description = descLead + '.' + (instruction ? ' ' + instruction + (/[.!?]$/.test(instruction) ? '' : '.') : '') + descTail;
   }
 
+  // a language may compose the finished texts itself (Swedish: worksheet-gen/lib/sv-head.js); absent = as before
+  if (opts.titleText) titleCore = titleFull = String(opts.titleText);
+  if (opts.descriptionText) description = String(opts.descriptionText);
+
   // Schema.org LearningResource. Placeholders sit INSIDE string-quoted JSON
   // values so JSON.parse stays valid both before and after publish-cli's
   // literal-token substitution (CLAUDE.md §17.8.1.6 / Brief A §4.6).

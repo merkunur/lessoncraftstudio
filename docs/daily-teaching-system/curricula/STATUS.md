@@ -6,71 +6,80 @@ A teaching point counts as **taught** when at least one of its rows says `teache
 
 | Registry | Documents | Nodes | Taught | Near | None |
 |---|---:|---:|---:|---:|---:|
-| `en` United States (Common Core, NGSS) | 3 | 884 | 228 | 29 | 49 |
-| `en-tx` Texas (TEKS) | 3 | 1301 | 226 | 39 | 41 |
-| `de` Deutschland (Bildungsstandards der KMK) | 2 | 235 | 206 | 48 | 52 |
-| `de-by` Bayern (LehrplanPLUS) | 3 | 687 | 178 | 112 | 16 |
-| `de-nw` Nordrhein-Westfalen (Lehrpläne Primarstufe) | 3 | 367 | 176 | 114 | 16 |
-| `de-sn` Sachsen (Lehrplan Grundschule) | 3 | 862 | 179 | 103 | 24 |
-| `sv` Sverige (Lgr22) | 8 | 296 | 281 | 21 | 4 |
-| `es` México (Plan de Estudio 2022) | 4 | 1383 | 197 | 76 | 33 |
-| `pt` Brasil (BNCC) | 7 | 580 | 210 | 84 | 12 |
-| `fr` France (programmes) | 6 | 710 | 228 | 51 | 27 |
-| `nl` Nederland (kerndoelen) | 4 | 75 | 249 | 52 | 5 |
-| `fi` Suomi (OPS 2014) | 4 | 154 | 198 | 100 | 8 |
-| `no` Norge (LK20) | 6 | 171 | 140 | 135 | 31 |
-| `da` Danmark (Fælles Mål) | 8 | 56 | 228 | 63 | 15 |
-| `it` Italia (Indicazioni nazionali) | 7 | 199 | 166 | 125 | 15 |
+| `en` United States (Common Core, NGSS) | 6 | 1203 | 1002 | 73 | 563 |
+| `en-tx` Texas (TEKS) | 6 | 2290 | 1110 | 126 | 402 |
+| `de` Deutschland (Bildungsstandards der KMK) | 5 | 286 | 633 | 54 | 951 |
+| `de-by` Bayern (LehrplanPLUS) | 3 | 687 | 584 | 185 | 869 |
+| `de-nw` Nordrhein-Westfalen (Lehrpläne Primarstufe) | 6 | 568 | 675 | 127 | 836 |
+| `de-sn` Sachsen (Lehrplan Grundschule) | 6 | 892 | 735 | 108 | 795 |
+| `sv` Sverige (Lgr22) | 11 | 350 | 767 | 35 | 836 |
+| `es` México (Plan de Estudio 2022) | 4 | 1383 | 228 | 118 | 1292 |
+| `pt` Brasil (BNCC) | 7 | 580 | 247 | 117 | 1274 |
+| `fr` France (programmes) | 12 | 1235 | 531 | 135 | 972 |
+| `nl` Nederland (kerndoelen) | 7 | 1007 | 544 | 87 | 1007 |
+| `fi` Suomi (OPS 2014) | 4 | 154 | 245 | 120 | 1273 |
+| `no` Norge (LK20) | 10 | 293 | 476 | 145 | 1017 |
+| `da` Danmark (Fælles Mål) | 8 | 56 | 275 | 83 | 1280 |
+| `it` Italia (Indicazioni nazionali) | 7 | 199 | 189 | 155 | 1294 |
 
 ## `en` — United States (Common Core, NGSS)
 
+- **Head Start Early Learning Outcomes Framework: Ages Birth to Five** (U.S. Department of Health and Human Services, Administration for Children and Families, Office of Head Start, 2015). . Read from https://www.govinfo.gov/content/pkg/GOVPUB-HE23_1100-PURL-gpo65456/pdf/GOVPUB-HE23_1100-PURL-gpo65456.pdf on 2026-12-14. Checked: 59 goals read from the official PDF, each from its own line "Goal <code>. <wording>" in a Preschool Domain section under its sub-domain; the cover names the document and the Office of Head Start, the table of contents the seven preschool domains in this order, every domain's goals run 1, 2, 3 … without a gap, every wording ends as a sentence, and the one goal printed twice (P-ATL 1 = P-SE 8, the document's footnote) has the same wording in both places.
 - **Common Core State Standards for Mathematics** (National Governors Association Center for Best Practices; Council of Chief State School Officers, Washington D.C., 2010). . Read from http://asn.desire2learn.com/resources/D10003FB_full.json on 2026-11-11. Checked: 191 of 191 statements found in the text of the official PDF.
 - **Common Core State Standards for English Language Arts & Literacy in History/Social Studies, Science, and Technical Subjects** (National Governors Association Center for Best Practices; Council of Chief State School Officers, Washington D.C., 2010). . Read from http://asn.desire2learn.com/resources/D10003FC_full.json on 2026-11-11. Checked: 486 of 486 statements found in the text of the official PDF (2 of them by their beginning only: a footnote mark or a column break interrupts the rest in the PDF's text); 10 carry the PDF's corrected wording.
 - **Next Generation Science Standards** (Achieve, Inc. on behalf of the twenty-six states and partners that collaborated on the NGSS, 2013). . Read from http://asn.desire2learn.com/resources/D2454348_full.json on 2026-11-11. Checked: the official PDF was not present at build time.
+- **College, Career, and Civic Life (C3) Framework for Social Studies State Standards** (National Council for the Social Studies, Silver Spring, MD, 2017). . Read from https://asn.desire2learn.com/resources/D2607350_full.json on 2026-11-23. Checked: not checked against the official PDF: the publisher's site (socialstudies.org) answers every automated request, the PDF the copy names included, with HTTP 403 (a browser check). The wording is the machine-readable copy's, which names that PDF as its source and marks every statement "Original"..
+- **National Health Education Standards** (SHAPE America, 2024). . Read from https://asn.desire2learn.com/resources/D21703172_full.json on 2026-11-23. Checked: undefined.
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 139 | 12 | 7 |
-| literacy | 71 | 62 | 7 | 2 |
-| science | 35 | 24 | 10 | 1 |
-| social | 11 | 1 | 0 | 10 |
-| health | 8 | 1 | 0 | 7 |
-| arts | 3 | 0 | 0 | 3 |
-| thinking | 19 | 1 | 0 | 18 |
-| sel | 1 | 0 | 0 | 1 |
+| math | 291 | 190 | 16 | 85 |
+| literacy | 573 | 368 | 8 | 197 |
+| science | 282 | 138 | 23 | 121 |
+| social | 270 | 148 | 20 | 102 |
+| health | 183 | 143 | 5 | 35 |
+| arts | 8 | 4 | 1 | 3 |
+| thinking | 23 | 4 | 0 | 19 |
+| sel | 8 | 7 | 0 | 1 |
 
 ## `en-tx` — Texas (TEKS)
 
 - **Texas Essential Knowledge and Skills for Mathematics, Subchapter A. Elementary (19 TAC Chapter 111)** (Texas Education Agency / State Board of Education (Texas Administrative Code, Title 19, Part II), 2012). adopted 2012; the PDF is marked "December 2014 Update". Read from https://asn.desire2learn.com/resources/D2486388_full.json on 2026-11-11. Checked: 342 of 342 statements found in the Agency's PDF, each in the section of its own grade; the number of lettered expectations and of numbered parts of every grade equals the PDF's.
 - **Texas Essential Knowledge and Skills for English Language Arts and Reading, Subchapter A. Elementary (19 TAC Chapter 110)** (Texas Education Agency / State Board of Education (Texas Administrative Code, Title 19, Part II), 2017). adopted 2017; the PDF is marked "August 2019 Update". Read from https://asn.desire2learn.com/resources/D2845647_full.json and 5 more on 2026-11-11. Checked: 630 of 630 statements found in the Agency's PDF, each in the section of its own grade; 5 carry the PDF's current wording; 2 that the copy lost were taken from the PDF; the number of lettered expectations and of numbered parts of every grade equals the PDF's.
 - **Texas Essential Knowledge and Skills for Science, Subchapter A. Elementary (19 TAC Chapter 112)** (Texas Education Agency / State Board of Education (Texas Administrative Code, Title 19, Part II), 2021). adopted 2021; the PDF is marked "August 2024 Update". Read from https://asn.desire2learn.com/resources/D21312410_full.json and 5 more on 2026-11-11. Checked: 329 of 329 statements found in the Agency's PDF, each in the section of its own grade; the number of lettered expectations and of numbered parts of every grade equals the PDF's.
+- **Texas Essential Knowledge and Skills for Social Studies, Subchapter A. Elementary (19 TAC Chapter 113)** (Texas Education Agency / State Board of Education (Texas Administrative Code, Title 19, Part II), 2022). adopted 2022; the PDF is marked "August 2024 Update". Read from https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch113a.pdf on 2026-11-23. Checked: 439 statements read from the Agency's PDF itself (no machine-readable copy holds the wording in force), 13 of them joined across a page break; 439 of 439 statements found in the Agency's PDF, each in the section of its own grade; the number of lettered expectations and of numbered parts of every grade equals the PDF's, and the number of numbered knowledge-and-skills statements too; compared with the Network's copy of the previous adoption (2018): 360 of 439 statements are worded alike; 42 differ (SS.1.16.A, SS.1.16.B, SS.1.17.C, SS.1.17.D, SS.1.17.E, SS.1.18, SS.2.11.C, SS.2.11.D, SS.2.15.A, SS.2.15.B, SS.2.16.E, SS.2.16.F, SS.2.17, SS.3.9.C, SS.3.9.D, SS.3.14.B, SS.3.14.C, SS.3.15.D, SS.3.15.E, SS.3.16, SS.4.15.D, SS.4.15.E, SS.4.19.B, SS.4.19.C, SS.4.19.D, SS.4.21.C, SS.4.21.D, SS.4.22, SS.5.17.A, SS.5.17.B, SS.5.23.B, SS.5.23.C, SS.5.23.D, SS.5.23.E, SS.5.25.C, SS.5.25.D, SS.5.26, SS.K.13.A, SS.K.13.B, SS.K.14.C, SS.K.14.D, SS.K.15); 37 are new (SS.1.16.C, SS.1.16.D, SS.1.17.F, SS.1.18.A, SS.1.18.B, SS.2.11.E, SS.2.15.C, SS.2.15.D, SS.2.16.G, SS.2.17.A, SS.2.17.B, SS.3.9.E, SS.3.14.D, SS.3.14.E, SS.3.14.F, SS.3.15.F, SS.3.16.A, SS.3.16.B, SS.4.15.F, SS.4.19.E, SS.4.19.F, SS.4.19.G, SS.4.21.E, SS.4.22.A, SS.4.22.B, SS.5.17.C, SS.5.23.F, SS.5.23.G, SS.5.23.H, SS.5.25.E, SS.5.26.A, SS.5.26.B, SS.K.13.C, SS.K.13.D, SS.K.14.E, SS.K.15.A, SS.K.15.B).
+- **Texas Essential Knowledge and Skills for Health Education, Subchapter A. Elementary (19 TAC Chapter 115)** (Texas Education Agency / State Board of Education (Texas Administrative Code, Title 19, Part II), 2020). adopted 2020; the PDF is marked "August 2022 Update". Read from https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch115a.pdf on 2026-11-23. Checked: 373 statements read from the Agency's PDF itself (no machine-readable copy holds the wording in force), 1 of them joined across a page break; 373 of 373 statements found in the Agency's PDF, each in the section of its own grade; the number of lettered expectations and of numbered parts of every grade equals the PDF's, and the number of numbered knowledge-and-skills statements too; compared with the Network's copy of this adoption (dated 2020): 314 of 373 statements are worded alike; 52 differ (HE.1.9.A, HE.1.10.A, HE.1.10.B, HE.1.11.B, HE.1.12, HE.1.13.D, HE.1.16, HE.2.10.B, HE.2.11.B, HE.2.11.C, HE.2.12.B, HE.2.13.C, HE.3.4.A, HE.3.4.B, HE.3.11.B, HE.3.11.C, HE.3.12.C, HE.3.12.D, HE.3.13.C, HE.4.4.A, HE.4.5.E, HE.4.12.A, HE.4.12.D, HE.4.14.D, HE.4.20, HE.5.3.C, HE.5.4.B, HE.5.4.C, HE.5.6.D, HE.5.6.E, HE.5.6.F, HE.5.12.A, HE.5.12.C, HE.5.14.A, HE.5.14.B, HE.5.14.C, HE.5.16.B, HE.5.20, HE.5.21.B, HE.5.21.D, HE.5.22, HE.5.22.C, HE.5.22.D, HE.K.2.A, HE.K.8.A, HE.K.9.B, HE.K.10.A, HE.K.10.B, HE.K.11, HE.K.12.C, HE.K.12.D, HE.K.14); 7 are new (HE.1.10.C, HE.2.11.D, HE.3.11.D, HE.5.4.D, HE.5.12.D, HE.5.22.E, HE.K.10.C); 5 of the copy are not in the PDF (HE.3.12.E, HE.5.14.D, HE.5.14.E, HE.5.20.A, HE.5.20.B).
+- **2022 Texas Prekindergarten Guidelines (PK4)** (Texas Education Agency, 2022). the 2022 revision (in effect from the 2023-24 school year), PK4 streamlined version; the PDF is dated 2022-12-20. Read from https://tea.texas.gov/sites/default/files/2022-texas-prekindergarten-guidelines-pk4-streamlined.pdf on 2026-12-15. Checked: 128 outcomes in 10 domains and 39 skills and subskills read from the Agency's PDF itself; the title and the Agency as author found in the PDF's own data and the title on its cover; the ten domains of the table of contents each found as a heading in the body, in order; every outcome printed inside its own domain; every skill heading printed before its first outcome; every list numbered without a gap; every code printed once.
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 135 | 18 | 5 |
-| literacy | 71 | 62 | 9 | 0 |
-| science | 35 | 27 | 8 | 0 |
-| social | 11 | 1 | 0 | 10 |
-| health | 8 | 1 | 0 | 7 |
-| arts | 3 | 0 | 1 | 2 |
-| thinking | 19 | 0 | 2 | 17 |
-| sel | 1 | 0 | 1 | 0 |
+| math | 291 | 191 | 23 | 77 |
+| literacy | 573 | 401 | 42 | 130 |
+| science | 282 | 199 | 24 | 59 |
+| social | 270 | 168 | 25 | 77 |
+| health | 183 | 139 | 6 | 38 |
+| arts | 8 | 4 | 2 | 2 |
+| thinking | 23 | 1 | 4 | 18 |
+| sel | 8 | 7 | 0 | 1 |
 
 ## `de` — Deutschland (Bildungsstandards der KMK)
 
 - **Bildungsstandards für das Fach Deutsch Primarbereich** (Sekretariat der Ständigen Konferenz der Kultusminister der Länder in der Bundesrepublik Deutschland (KMK), 2022). Beschluss der Kultusministerkonferenz vom 15.10.2004, i.d.F. vom 23.06.2022. Read from https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Deutsch.pdf on 2026-11-11. Checked: 114 of 114 standards found in a second reading of the PDF; the chapter's 114 bullets are all there.
 - **Bildungsstandards für das Fach Mathematik Primarbereich** (Sekretariat der Ständigen Konferenz der Kultusminister der Länder in der Bundesrepublik Deutschland (KMK), 2022). Beschluss der Kultusministerkonferenz vom 15.10.2004, i.d.F. vom 23.06.2022. Read from https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf on 2026-11-11. Checked: 65 of 65 standards found in a second reading of the PDF; the chapter's 65 bullets are all there.
+- **Gemeinsamer Rahmen der Länder für die frühe Bildung in Kindertageseinrichtungen** (Jugend- und Familienministerkonferenz (JFMK) und Kultusministerkonferenz (KMK); veröffentlicht vom Sekretariat der Kultusministerkonferenz, 2022). Beschluss der JMK vom 13./14.05.2004 und Beschluss der KMK vom 03./04.06.2004 i. d. F. vom 06.05.2021 (JFMK) und 24.03.2022 (KMK). Read from https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2004/2004_06_03-Fruehe-Bildung-Kindertageseinrichtungen.pdf on 2026-12-16. Checked: 43 objective sentences read whole from chapter 3.2 of the PDF, each under the heading of its section (titles checked against the table of contents); 43 found again in a second reading of the PDF (pdftotext's plain mode).
+- **Gemeinsamer Rahmen der Länder für die frühe Bildung in Kindertageseinrichtungen** (Jugend- und Familienministerkonferenz (JFMK) und Kultusministerkonferenz (KMK); veröffentlicht vom Sekretariat der Kultusministerkonferenz, 2022). Beschluss der JMK vom 13./14.05.2004 und Beschluss der KMK vom 03./04.06.2004 i. d. F. vom 06.05.2021 (JFMK) und 24.03.2022 (KMK). Read from https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2004/2004_06_03-Fruehe-Bildung-Kindertageseinrichtungen.pdf on 2026-12-16. Checked: 43 objective sentences read whole from chapter 3.2 of the PDF, each under the heading of its section (titles checked against the table of contents); 43 found again in a second reading of the PDF (pdftotext's plain mode).
+- **Gemeinsamer Rahmen der Länder für die frühe Bildung in Kindertageseinrichtungen** (Jugend- und Familienministerkonferenz (JFMK) und Kultusministerkonferenz (KMK); veröffentlicht vom Sekretariat der Kultusministerkonferenz, 2022). Beschluss der JMK vom 13./14.05.2004 und Beschluss der KMK vom 03./04.06.2004 i. d. F. vom 06.05.2021 (JFMK) und 24.03.2022 (KMK). Read from https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2004/2004_06_03-Fruehe-Bildung-Kindertageseinrichtungen.pdf on 2026-12-16. Checked: 43 objective sentences read whole from chapter 3.2 of the PDF, each under the heading of its section (titles checked against the table of contents); 43 found again in a second reading of the PDF (pdftotext's plain mode).
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 138 | 20 | 0 |
-| literacy | 71 | 51 | 20 | 0 |
-| science | 35 | 2 | 3 | 30 |
-| social | 11 | 5 | 0 | 6 |
-| health | 8 | 0 | 0 | 8 |
-| arts | 3 | 1 | 0 | 2 |
-| thinking | 19 | 9 | 5 | 5 |
-| sel | 1 | 0 | 0 | 1 |
+| math | 291 | 208 | 13 | 70 |
+| literacy | 573 | 259 | 11 | 303 |
+| science | 282 | 66 | 6 | 210 |
+| social | 270 | 37 | 13 | 220 |
+| health | 183 | 39 | 1 | 143 |
+| arts | 8 | 5 | 1 | 2 |
+| thinking | 23 | 11 | 9 | 3 |
+| sel | 8 | 8 | 0 | 0 |
 
 ## `de-by` — Bayern (LehrplanPLUS)
 
@@ -80,48 +89,54 @@ A teaching point counts as **taught** when at least one of its rows says `teache
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 111 | 47 | 0 |
-| literacy | 71 | 39 | 30 | 2 |
-| science | 35 | 14 | 20 | 1 |
-| social | 11 | 3 | 8 | 0 |
-| health | 8 | 5 | 3 | 0 |
-| arts | 3 | 1 | 0 | 2 |
-| thinking | 19 | 5 | 3 | 11 |
-| sel | 1 | 0 | 1 | 0 |
+| math | 291 | 160 | 62 | 69 |
+| literacy | 573 | 193 | 44 | 336 |
+| science | 282 | 80 | 38 | 164 |
+| social | 270 | 94 | 26 | 150 |
+| health | 183 | 50 | 9 | 124 |
+| arts | 8 | 1 | 0 | 7 |
+| thinking | 23 | 5 | 4 | 14 |
+| sel | 8 | 1 | 2 | 5 |
 
 ## `de-nw` — Nordrhein-Westfalen (Lehrpläne Primarstufe)
 
 - **Lehrplan Deutsch für die Primarstufe in Nordrhein-Westfalen** (Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen, 2021). Lehrpläne für die Primarstufe in Nordrhein-Westfalen, RdErl. vom 01.07.2021, file of 02.08.2021; in force for the children who entered class 1 from 01.08.2022. Read from https://lehrplannavigator.nrw.de/system/files/media/document/file/ps_lp_d_einzeldatei_2021_08_02.pdf on 2026-11-11. Checked: 117 expectations read; the chapter's 117 bullets are all there; each begins as a printed line of a second reading of the PDF.
 - **Lehrplan Mathematik für die Primarstufe in Nordrhein-Westfalen** (Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen, 2021). Lehrpläne für die Primarstufe in Nordrhein-Westfalen, RdErl. vom 01.07.2021, file of 02.08.2021; in force for the children who entered class 1 from 01.08.2022. Read from https://lehrplannavigator.nrw.de/system/files/media/document/file/ps_lp_m_einzeldatei_2021_08_02.pdf on 2026-11-11. Checked: 91 expectations read; the chapter's 91 bullets are all there; each begins as a printed line of a second reading of the PDF.
 - **Lehrplan Sachunterricht für die Primarstufe in Nordrhein-Westfalen** (Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen, 2021). Lehrpläne für die Primarstufe in Nordrhein-Westfalen, RdErl. vom 01.07.2021, file of 02.08.2021; in force for the children who entered class 1 from 01.08.2022. Read from https://lehrplannavigator.nrw.de/system/files/media/document/file/ps_lp_su_einzeldatei_2021_08_02.pdf on 2026-11-11. Checked: 98 expectations read; the chapter's 98 bullets are all there; each begins as a printed line of a second reading of the PDF.
+- **Bildungsgrundsätze für Kinder von 0 bis 10 Jahren in Kindertagesbetreuung und Schulen im Primarbereich in Nordrhein-Westfalen** (Ministerium für Kinder, Jugend, Familie, Gleichstellung, Flucht und Integration und Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen, 2026). 1. Ausgabe, Stand 10/26 (the second revision of the Bildungsgrundsätze first published in 2010). Read from https://www.mkjfgfi.nrw/system/files/media/document/file/bildungsgrundsaetze.pdf on 2026-12-16. Checked: 134 objectives from the 303 bullets of the ten Umsetzung parts (every bullet glyph read: 303), each told apart by where it stands on the page; 134 begin as a printed line of pdftotext's reading of the same PDF.
+- **Bildungsgrundsätze für Kinder von 0 bis 10 Jahren in Kindertagesbetreuung und Schulen im Primarbereich in Nordrhein-Westfalen** (Ministerium für Kinder, Jugend, Familie, Gleichstellung, Flucht und Integration und Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen, 2026). 1. Ausgabe, Stand 10/26 (the second revision of the Bildungsgrundsätze first published in 2010). Read from https://www.mkjfgfi.nrw/system/files/media/document/file/bildungsgrundsaetze.pdf on 2026-12-16. Checked: 134 objectives from the 303 bullets of the ten Umsetzung parts (every bullet glyph read: 303), each told apart by where it stands on the page; 134 begin as a printed line of pdftotext's reading of the same PDF.
+- **Bildungsgrundsätze für Kinder von 0 bis 10 Jahren in Kindertagesbetreuung und Schulen im Primarbereich in Nordrhein-Westfalen** (Ministerium für Kinder, Jugend, Familie, Gleichstellung, Flucht und Integration und Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen, 2026). 1. Ausgabe, Stand 10/26 (the second revision of the Bildungsgrundsätze first published in 2010). Read from https://www.mkjfgfi.nrw/system/files/media/document/file/bildungsgrundsaetze.pdf on 2026-12-16. Checked: 134 objectives from the 303 bullets of the ten Umsetzung parts (every bullet glyph read: 303), each told apart by where it stands on the page; 134 begin as a printed line of pdftotext's reading of the same PDF.
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 102 | 56 | 0 |
-| literacy | 71 | 43 | 28 | 0 |
-| science | 35 | 19 | 15 | 1 |
-| social | 11 | 3 | 8 | 0 |
-| health | 8 | 5 | 3 | 0 |
-| arts | 3 | 1 | 0 | 2 |
-| thinking | 19 | 3 | 3 | 13 |
-| sel | 1 | 0 | 1 | 0 |
+| math | 291 | 206 | 23 | 62 |
+| literacy | 573 | 194 | 42 | 337 |
+| science | 282 | 117 | 20 | 145 |
+| social | 270 | 79 | 30 | 161 |
+| health | 183 | 57 | 6 | 120 |
+| arts | 8 | 4 | 1 | 3 |
+| thinking | 23 | 10 | 5 | 8 |
+| sel | 8 | 8 | 0 | 0 |
 
 ## `de-sn` — Sachsen (Lehrplan Grundschule)
 
 - **Lehrplan Grundschule Deutsch** (Sächsisches Staatsministerium für Kultus, 2026). Lehrplan Grundschule Deutsch 2004/2009/2019/2025/2026. Read from https://www.schulportal.sachsen.de/lplandb/lehrplan/file/908/1tblk6cNNahu0dAWKRuO on 2026-11-11. Checked: 342 goals and dash lines read from the left column; each begins as a printed line of a second reading of the PDF.
 - **Lehrplan Grundschule Mathematik** (Sächsisches Staatsministerium für Kultus, 2026). Lehrplan Grundschule Mathematik 2004/2009/2019/2025/2026. Read from https://www.schulportal.sachsen.de/lplandb/lehrplan/file/912/Mpk0iAibe4ONjV3PndYR on 2026-11-11. Checked: 302 goals and dash lines read from the left column; each begins as a printed line of a second reading of the PDF.
 - **Lehrplan Grundschule Sachunterricht** (Sächsisches Staatsministerium für Kultus, 2019). Lehrplan Grundschule Sachunterricht 2004/2009/2019. Read from https://www.schulportal.sachsen.de/lplandb/lehrplan/file/80/2DYw4je6s74vCaxRHqx6 on 2026-11-11. Checked: 173 goals and dash lines read from the left column; each begins as a printed line of a second reading of the PDF.
+- **Der Sächsische Bildungsplan – ein Leitfaden für pädagogische Fachkräfte in Krippen, Kindergärten und Horten sowie für Kindertagespflege** (Sächsisches Staatsministerium für Kultus (Herausgeber); verlag das netz, Weimar/Berlin, 2011). the edition of 2011 (ISBN 978-3-86892-059-8), as the SMK's Kita-Bildungsserver serves it for download. Read from https://www.kita-bildungsserver.de/wp-content/themes/kita-bildungsserver.de/inc/dokumente_zum_download_ausliefern.inc.php?did=37 on 2026-12-16. Checked: 23 contents read as the headings set in the plan's heading face inside each "Inhalte des Bereichs"; each begins as a line of pdftotext's reading of the same PDF; every Bildungsbereich holds two or more.
+- **Der Sächsische Bildungsplan – ein Leitfaden für pädagogische Fachkräfte in Krippen, Kindergärten und Horten sowie für Kindertagespflege** (Sächsisches Staatsministerium für Kultus (Herausgeber); verlag das netz, Weimar/Berlin, 2011). the edition of 2011 (ISBN 978-3-86892-059-8), as the SMK's Kita-Bildungsserver serves it for download. Read from https://www.kita-bildungsserver.de/wp-content/themes/kita-bildungsserver.de/inc/dokumente_zum_download_ausliefern.inc.php?did=37 on 2026-12-16. Checked: 23 contents read as the headings set in the plan's heading face inside each "Inhalte des Bereichs"; each begins as a line of pdftotext's reading of the same PDF; every Bildungsbereich holds two or more.
+- **Der Sächsische Bildungsplan – ein Leitfaden für pädagogische Fachkräfte in Krippen, Kindergärten und Horten sowie für Kindertagespflege** (Sächsisches Staatsministerium für Kultus (Herausgeber); verlag das netz, Weimar/Berlin, 2011). the edition of 2011 (ISBN 978-3-86892-059-8), as the SMK's Kita-Bildungsserver serves it for download. Read from https://www.kita-bildungsserver.de/wp-content/themes/kita-bildungsserver.de/inc/dokumente_zum_download_ausliefern.inc.php?did=37 on 2026-12-16. Checked: 23 contents read as the headings set in the plan's heading face inside each "Inhalte des Bereichs"; each begins as a line of pdftotext's reading of the same PDF; every Bildungsbereich holds two or more.
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 115 | 43 | 0 |
-| literacy | 71 | 45 | 26 | 0 |
-| science | 35 | 8 | 19 | 8 |
-| social | 11 | 2 | 5 | 4 |
-| health | 8 | 3 | 5 | 0 |
-| arts | 3 | 1 | 0 | 2 |
-| thinking | 19 | 5 | 4 | 10 |
-| sel | 1 | 0 | 1 | 0 |
+| math | 291 | 219 | 20 | 52 |
+| literacy | 573 | 279 | 15 | 279 |
+| science | 282 | 103 | 25 | 154 |
+| social | 270 | 54 | 26 | 190 |
+| health | 183 | 62 | 10 | 111 |
+| arts | 8 | 6 | 0 | 2 |
+| thinking | 23 | 6 | 11 | 6 |
+| sel | 8 | 6 | 1 | 1 |
 
 ## `sv` — Sverige (Lgr22)
 
@@ -133,17 +148,20 @@ A teaching point counts as **taught** when at least one of its rows says `teache
 - **Lgr22, kursplan i Teknik** (Skolverket, 2022). SKOLFS 2010:37, changed by SKOLFS 2022:8; version 14 of the service, in force from 2022-07-01. Read from https://api.skolverket.se/syllabus/v1/subjects/GRGRTEK01 on 2026-11-11. Checked: 21 points read; the texts' 21 list items are all there.
 - **Lgr22, kursplan i Idrott och hälsa** (Skolverket, 2022). SKOLFS 2010:37, changed by SKOLFS 2022:8; version 14 of the service, in force from 2022-07-01. Read from https://api.skolverket.se/syllabus/v1/subjects/GRGRIDR01 on 2026-11-11. Checked: 25 points read; the texts' 25 list items are all there.
 - **Lgr22, kursplan i Bild** (Skolverket, 2022). SKOLFS 2010:37, changed by SKOLFS 2022:8; version 13 of the service, in force from 2022-07-01. Read from https://api.skolverket.se/syllabus/v1/subjects/GRGRBIL01 on 2026-11-11. Checked: 20 points read; the texts' 20 list items are all there.
+- **Läroplan för förskolan, Lpfö 18** (Skolverket (fastställd av regeringen som förordning), 2018). SKOLFS 2018:50 as given its present wording by SKOLFS 2025:23 (in force from 2025-07-01) and last changed by SKOLFS 2025:354; version 8 of the service, in force from 2025-08-01. Read from https://api.skolverket.se/syllabus/v1/curriculums/F%C3%962011 on 2026-12-21. Checked: 33 goals (all items of the three lists) and 13 sentences read from the service; each found again whole in the printed regulation (SKOLFS 2025:23 and 2025:354, PDF).
+- **Läroplan för förskolan, Lpfö 18** (Skolverket (fastställd av regeringen som förordning), 2018). SKOLFS 2018:50 as given its present wording by SKOLFS 2025:23 (in force from 2025-07-01) and last changed by SKOLFS 2025:354; version 8 of the service, in force from 2025-08-01. Read from https://api.skolverket.se/syllabus/v1/curriculums/F%C3%962011 on 2026-12-21. Checked: 33 goals (all items of the three lists) and 13 sentences read from the service; each found again whole in the printed regulation (SKOLFS 2025:23 and 2025:354, PDF).
+- **Läroplan för förskolan, Lpfö 18** (Skolverket (fastställd av regeringen som förordning), 2018). SKOLFS 2018:50 as given its present wording by SKOLFS 2025:23 (in force from 2025-07-01) and last changed by SKOLFS 2025:354; version 8 of the service, in force from 2025-08-01. Read from https://api.skolverket.se/syllabus/v1/curriculums/F%C3%962011 on 2026-12-21. Checked: 33 goals (all items of the three lists) and 13 sentences read from the service; each found again whole in the printed regulation (SKOLFS 2025:23 and 2025:354, PDF).
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 153 | 5 | 0 |
-| literacy | 71 | 66 | 5 | 0 |
-| science | 35 | 31 | 4 | 0 |
-| social | 11 | 10 | 1 | 0 |
-| health | 8 | 7 | 1 | 0 |
-| arts | 3 | 3 | 0 | 0 |
-| thinking | 19 | 10 | 5 | 4 |
-| sel | 1 | 1 | 0 | 0 |
+| math | 291 | 194 | 6 | 91 |
+| literacy | 573 | 232 | 7 | 334 |
+| science | 282 | 142 | 7 | 133 |
+| social | 270 | 113 | 6 | 151 |
+| health | 183 | 58 | 3 | 122 |
+| arts | 8 | 8 | 0 | 0 |
+| thinking | 23 | 12 | 6 | 5 |
+| sel | 8 | 8 | 0 | 0 |
 
 ## `es` — México (Plan de Estudio 2022)
 
@@ -154,14 +172,14 @@ A teaching point counts as **taught** when at least one of its rows says `teache
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 132 | 21 | 5 |
-| literacy | 71 | 30 | 31 | 10 |
-| science | 35 | 24 | 10 | 1 |
-| social | 11 | 4 | 5 | 2 |
-| health | 8 | 4 | 4 | 0 |
-| arts | 3 | 2 | 1 | 0 |
-| thinking | 19 | 0 | 4 | 15 |
-| sel | 1 | 1 | 0 | 0 |
+| math | 291 | 134 | 25 | 132 |
+| literacy | 573 | 34 | 38 | 501 |
+| science | 282 | 29 | 21 | 232 |
+| social | 270 | 12 | 17 | 241 |
+| health | 183 | 11 | 12 | 160 |
+| arts | 8 | 6 | 1 | 1 |
+| thinking | 23 | 0 | 4 | 19 |
+| sel | 8 | 2 | 0 | 6 |
 
 ## `pt` — Brasil (BNCC)
 
@@ -175,34 +193,40 @@ A teaching point counts as **taught** when at least one of its rows says `teache
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 126 | 32 | 0 |
-| literacy | 71 | 47 | 23 | 1 |
-| science | 35 | 22 | 12 | 1 |
-| social | 11 | 3 | 7 | 1 |
-| health | 8 | 3 | 5 | 0 |
-| arts | 3 | 3 | 0 | 0 |
-| thinking | 19 | 5 | 5 | 9 |
-| sel | 1 | 1 | 0 | 0 |
+| math | 291 | 133 | 33 | 125 |
+| literacy | 573 | 55 | 29 | 489 |
+| science | 282 | 27 | 26 | 229 |
+| social | 270 | 12 | 14 | 244 |
+| health | 183 | 7 | 9 | 167 |
+| arts | 8 | 6 | 1 | 1 |
+| thinking | 23 | 5 | 5 | 13 |
+| sel | 8 | 2 | 0 | 6 |
 
 ## `fr` — France (programmes)
 
-- **Programme d’enseignement pour le développement et la structuration du langage oral et écrit de l’école maternelle (cycle 1)** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2024). arrêté du 22-10-2024, BO n° 41 du 31 octobre 2024, annexe 1; in force from the rentrée 2025. Read from https://www.education.gouv.fr/sites/default/files/document/Annexe%201%20%E2%80%93%20Programme%20d%E2%80%98enseignement%20pour%20le%20d%C3%A9veloppement%20et%20la%20structuration%20du%20langage%20oral%20et%20%C3%A9crit%20du%20cycle%201-403812.pdf on 2026-11-11. Checked: 76 objectives read from the left column of 40 tables (the examples of the right column are not read); every table the document prints stands under a theme and a year and gives at least one objective, also the tables printed without a header row; no line that looks like an objective stands outside a table; each objective begins as a printed line of a second reading of the PDF.
-- **Programme d’enseignement pour l’acquisition des premiers outils mathématiques de l’école maternelle (cycle 1)** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2024). arrêté du 22-10-2024, BO n° 41 du 31 octobre 2024, annexe 2; in force from the rentrée 2025. Read from https://www.education.gouv.fr/sites/default/files/document/Annexe%202%20%E2%80%93%20Programme%20d%E2%80%99enseignement%20pour%20l%E2%80%99acquisition%20des%20premiers%20outils%20math%C3%A9matiques%20du%20cycle%201-403815.pdf on 2026-11-11. Checked: 63 objectives read from the left column of 17 tables (the examples of the right column are not read); every table the document prints stands under a theme and a year and gives at least one objective, also the tables printed without a header row; no line that looks like an objective stands outside a table; each objective begins as a printed line of a second reading of the PDF.
+- **Programme d’enseignement pour le développement et la structuration du langage oral et écrit de l’école maternelle (cycle 1)** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2024). arrêté du 22-10-2024, BO n° 41 du 31 octobre 2024, annexe 1; in force from the rentrée 2025. Read from https://www.education.gouv.fr/sites/default/files/document/Annexe%201%20%E2%80%93%20Programme%20d%E2%80%98enseignement%20pour%20le%20d%C3%A9veloppement%20et%20la%20structuration%20du%20langage%20oral%20et%20%C3%A9crit%20du%20cycle%201-403812.pdf on 2026-11-11. Checked: 103 objectives read from the left column of 40 tables (the examples of the right column are not read); every table the document prints stands under a theme and a year and gives at least one objective, also the tables printed without a header row; no line that looks like an objective stands outside a table; each objective begins as a printed line of a second reading of the PDF.
+- **Programme d’enseignement pour l’acquisition des premiers outils mathématiques de l’école maternelle (cycle 1)** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2024). arrêté du 22-10-2024, BO n° 41 du 31 octobre 2024, annexe 2; in force from the rentrée 2025. Read from https://www.education.gouv.fr/sites/default/files/document/Annexe%202%20%E2%80%93%20Programme%20d%E2%80%99enseignement%20pour%20l%E2%80%99acquisition%20des%20premiers%20outils%20math%C3%A9matiques%20du%20cycle%201-403815.pdf on 2026-11-11. Checked: 80 objectives read from the left column of 17 tables (the examples of the right column are not read); every table the document prints stands under a theme and a year and gives at least one objective, also the tables printed without a header row; no line that looks like an objective stands outside a table; each objective begins as a printed line of a second reading of the PDF.
 - **Programme de français du cycle 2** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2024). arrêté du 22-10-2024, BO n° 41 du 31 octobre 2024, annexe 3; in force from the rentrée 2025. Read from https://www.education.gouv.fr/sites/default/files/document/Annexe%203%20%E2%80%93%20Programme%20de%20fran%C3%A7ais%20du%20cycle%202-403818.pdf on 2026-11-11. Checked: 182 objectives read from the left column of 51 tables (the examples of the right column are not read); every table the document prints stands under a theme and a year and gives at least one objective, also the tables printed without a header row; no line that looks like an objective stands outside a table; each objective begins as a printed line of a second reading of the PDF.
 - **Programme de mathématiques du cycle 2** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2024). arrêté du 22-10-2024, BO n° 41 du 31 octobre 2024, annexe 4; in force from the rentrée 2025. Read from https://www.education.gouv.fr/sites/default/files/document/Annexe%204%20%E2%80%93%20Programme%20de%20math%C3%A9matiques%20du%20cycle%202-403821.pdf on 2026-11-11. Checked: 226 objectives read from the left column of 44 tables (the examples of the right column are not read); every table the document prints stands under a theme and a year and gives at least one objective, also the tables printed without a header row; no line that looks like an objective stands outside a table; each objective begins as a printed line of a second reading of the PDF.
 - **Programme d’histoire-géographie pour le cycle 2** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2026). BO n° 22 du 28 mai 2026, annexe 3; listed by the Ministry among the cycle 2 programmes of the rentrée 2026. Read from https://www.education.gouv.fr/sites/default/files/document/annexe-3-programme-d-histoire-geographie-cycle-2-516776.pdf on 2026-11-11. Checked: 16 themes and 86 attendus read (the two columns of "Attendus (connaissances et compétences)"; the "Repères" beside them are not read); every theme holds at least two attendus; each begins as a printed line of a second reading of the PDF.
-- **Programme du cycle 2 (2020), Questionner le monde du vivant, de la matière et des objets** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2020). BO n° 31 du 30 juillet 2020; for the rentrée 2026 the Ministry lists it beside the new programme "Sciences et technologie" (BO n° 24 du 11 juin 2026), which is published as a scan and could not be read. Read from https://cache.media.education.gouv.fr/file/31/88/5/ensel714_annexe1_1312885.pdf on 2026-11-11. Checked: 7 attendus de fin de cycle and 38 statements of the left column read, in 3 sections.
+- **Programme du cycle 2 (2020), Questionner le monde du vivant, de la matière et des objets** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2020). BO n° 31 du 30 juillet 2020; for the rentrée 2026 the Ministry lists it beside the new programme "Sciences et technologie" (BO n° 24 du 11 juin 2026), which replaces it in CP from the rentrée 2026 and in CE1 and CE2 from the rentrée 2027. Read from https://cache.media.education.gouv.fr/file/31/88/5/ensel714_annexe1_1312885.pdf on 2026-11-11. Checked: 7 attendus de fin de cycle and 38 statements of the left column read, in 3 sections.
+- **Programme d’enseignement de l’école maternelle (cycle 1)** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2026). arrêté du 16-4-2026 (JO du 6-5-2026), BO n° 19 du 7 mai 2026, annexe; in application from the rentrée 2026-2027 (it repeals the arrêté of 18 February 2015; the language and the mathematics of the cycle stay in the programmes of BO n° 41 of 31 October 2024). Read from https://www.education.gouv.fr/sites/default/files/document/annexe-programme-d-enseignement-de-l-ecole-maternelle-cycle-1-516107.pdf on 2026-12-21. Checked: 129 objectives; the 69 tables of the four domains print 234 objectives (one dash each), all read, each table at least one; each wording stands in a second reading of the PDF (whole or line by line) and is found in the Bulletin officiel n° 19 itself, which also prints the arrêté.
+- **Programme d’enseignement de l’école maternelle (cycle 1)** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2026). arrêté du 16-4-2026 (JO du 6-5-2026), BO n° 19 du 7 mai 2026, annexe; in application from the rentrée 2026-2027 (it repeals the arrêté of 18 February 2015; the language and the mathematics of the cycle stay in the programmes of BO n° 41 of 31 October 2024). Read from https://www.education.gouv.fr/sites/default/files/document/annexe-programme-d-enseignement-de-l-ecole-maternelle-cycle-1-516107.pdf on 2026-12-21. Checked: 76 objectives; the 69 tables of the four domains print 234 objectives (one dash each), all read, each table at least one; each wording stands in a second reading of the PDF (whole or line by line) and is found in the Bulletin officiel n° 19 itself, which also prints the arrêté.
+- **Programme d’enseignement de l’école maternelle (cycle 1)** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2026). arrêté du 16-4-2026 (JO du 6-5-2026), BO n° 19 du 7 mai 2026, annexe; in application from the rentrée 2026-2027 (it repeals the arrêté of 18 February 2015; the language and the mathematics of the cycle stay in the programmes of BO n° 41 of 31 October 2024). Read from https://www.education.gouv.fr/sites/default/files/document/annexe-programme-d-enseignement-de-l-ecole-maternelle-cycle-1-516107.pdf on 2026-12-21. Checked: 39 objectives; the 69 tables of the four domains print 234 objectives (one dash each), all read, each table at least one; each wording stands in a second reading of the PDF (whole or line by line) and is found in the Bulletin officiel n° 19 itself, which also prints the arrêté.
+- **Programme d’enseignement moral et civique du cours préparatoire à la classe terminale, cycle 2 (CP, CE1, CE2)** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2024). arrêté du 29-5-2024 (JO du 12-6-2024), BO n° 24 du 13 juin 2024, annexe; in application for CP from the rentrée 2024, for CE1 from 2025, for CE2 from 2026-2027. Read from https://www.education.gouv.fr/sites/default/files/ensel934_annexe_ok.pdf on 2026-12-21. Checked: 35 contents read, one per bullet of the middle column, in 9 sections; each wording stands whole in a second reading of the PDF and is found in the Bulletin officiel n° 24 itself.
+- **Programme d’éducation à la vie affective et relationnelle, école maternelle et cycle 2 (CP, CE1, CE2)** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2025). arrêté du 3-2-2025 (JO du 5-2-2025), BO n° 6 du 6 février 2025, annexe; in application from the rentrée 2025-2026. Read from https://www.education.gouv.fr/sites/default/files/Bulletin_officiel_MENJS_2025_02_06_BO6-1738835410.pdf on 2026-12-21. Checked: 68 notions and competences read, one per bullet of the left column (the pages print 68), under 18 objectives (three axes for each of the six ages and classes); each wording stands in a second reading of the Bulletin officiel (whole or line by line), those of the école maternelle also in the programme as the Ministry publishes it alone.
+- **Programme de sciences et technologie du cycle 2** (Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale), 2026). BO n° 24 du 11 juin 2026, annexe 1 (the file of July 2026, which holds its text); in force in CP from the rentrée 2026, in CE1 and CE2 from the rentrée 2027. Read from https://bulletin-officiel-dsfr.education.gouv.fr/sites/default/files/2026-07/ensel650_annexe1ok.pdf on 2026-12-22. Checked: 77 objectives read from the left column of 30 tables ("Propositions de démarches et d’activités" are not read); the count equals the dashes printed in that column; every year holds all four themes; each objective begins as a printed line of a second reading of the PDF.
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 137 | 18 | 3 |
-| literacy | 71 | 59 | 11 | 1 |
-| science | 35 | 15 | 16 | 4 |
-| social | 11 | 7 | 3 | 1 |
-| health | 8 | 3 | 2 | 3 |
-| arts | 3 | 1 | 0 | 2 |
-| thinking | 19 | 6 | 0 | 13 |
-| sel | 1 | 0 | 1 | 0 |
+| math | 291 | 154 | 20 | 117 |
+| literacy | 573 | 126 | 29 | 418 |
+| science | 282 | 112 | 31 | 139 |
+| social | 270 | 50 | 29 | 191 |
+| health | 183 | 69 | 24 | 90 |
+| arts | 8 | 5 | 1 | 2 |
+| thinking | 23 | 7 | 1 | 15 |
+| sel | 8 | 8 | 0 | 0 |
 
 ## `nl` — Nederland (kerndoelen)
 
@@ -210,17 +234,20 @@ A teaching point counts as **taught** when at least one of its rows says `teache
 - **Besluit kerndoelen primair en speciaal onderwijs 2026, bijlage 1: Rekenen en wiskunde** (Ministerie van Onderwijs, Cultuur en Wetenschap (Staatsblad van het Koninkrijk der Nederlanden), 2026). Staatsblad 2026, 198 (Besluit van 10 juni 2026,); in force since 1 August 2026. Read from https://zoek.officielebekendmakingen.nl/stb-2026-198.html on 2026-11-11. Checked: 9 kerndoelen and 15 parts read; the kerndoelen run 1 to 18 without a gap.
 - **Besluit vernieuwde kerndoelen WPO, bijlage: Oriëntatie op jezelf en de wereld** (Ministerie van Onderwijs, Cultuur en Wetenschap, 2006). Besluit van 8 oktober 2005 (Stb. 2005, 551), the consolidated text valid from 01-08-2026 to today. Read from https://wetten.overheid.nl/BWBR0018844/ on 2026-11-11. Checked: 20 kerndoelen read (34 to 53, without a gap).
 - **Besluit vernieuwde kerndoelen WPO, bijlage: Kunstzinnige oriëntatie** (Ministerie van Onderwijs, Cultuur en Wetenschap, 2006). Besluit van 8 oktober 2005 (Stb. 2005, 551), the consolidated text valid from 01-08-2026 to today. Read from https://wetten.overheid.nl/BWBR0018844/ on 2026-11-11. Checked: 3 kerndoelen read (54 to 56, without a gap).
+- **Doelen jonge kind: inhoudskaarten met aanbodsdoelen voor peuters (pre-fase) en kleuters (fase 1)** (SLO, nationaal expertisecentrum leerplanontwikkeling (Amersfoort), 2023). the cards SLO offers on its page of 31 July 2023: Taal pre-fase augustus 2020; Rekenen-wiskunde pre-fase december 2019; Sociaal-emotionele ontwikkeling pre-fase juli 2023; Oriëntatie op jezelf en de wereld pre-fase december 2019; Taal fase 1 augustus 2021; Rekenen-wiskunde fase 1 december 2019; Sociaal-emotionele ontwikkeling fase 1 juli 2023; Oriëntatie op jezelf en de wereld fase 1 december 2019. Read from https://www.slo.nl/thema/meer/jonge-kind/doelen-jonge-kind/ on 2026-12-21. Checked: 566 aanbodsdoelen read from 8 cards (25 lines "vanaf GROEP 3" left out); on every card the bullets read equal the bullets printed.
+- **Doelen jonge kind: inhoudskaarten met aanbodsdoelen voor peuters (pre-fase) en kleuters (fase 1)** (SLO, nationaal expertisecentrum leerplanontwikkeling (Amersfoort), 2023). the cards SLO offers on its page of 31 July 2023: Kunstzinnige oriëntatie pre-fase januari 2021; Kunstzinnige oriëntatie fase 1 december 2022. Read from https://www.slo.nl/thema/meer/jonge-kind/doelen-jonge-kind/ on 2026-12-21. Checked: 114 aanbodsdoelen read from 2 cards; on every card the bullets read equal the bullets printed.
+- **Doelen jonge kind: inhoudskaarten met aanbodsdoelen voor peuters (pre-fase) en kleuters (fase 1)** (SLO, nationaal expertisecentrum leerplanontwikkeling (Amersfoort), 2023). the cards SLO offers on its page of 31 July 2023: Bewegen pre-fase december 2021; Bewegingsonderwijs fase 1 juli 2018. Read from https://www.slo.nl/thema/meer/jonge-kind/doelen-jonge-kind/ on 2026-12-21. Checked: 56 aanbodsdoelen read from 2 cards; on every card the bullets read equal the bullets printed; the card Bewegingsonderwijs fase 1 was read from the printed page by eye.
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 142 | 16 | 0 |
-| literacy | 71 | 55 | 16 | 0 |
-| science | 35 | 27 | 8 | 0 |
-| social | 11 | 7 | 4 | 0 |
-| health | 8 | 8 | 0 | 0 |
-| arts | 3 | 1 | 2 | 0 |
-| thinking | 19 | 8 | 6 | 5 |
-| sel | 1 | 1 | 0 | 0 |
+| math | 291 | 181 | 10 | 100 |
+| literacy | 573 | 149 | 26 | 398 |
+| science | 282 | 87 | 19 | 176 |
+| social | 270 | 63 | 12 | 195 |
+| health | 183 | 42 | 10 | 131 |
+| arts | 8 | 5 | 3 | 0 |
+| thinking | 23 | 9 | 7 | 7 |
+| sel | 8 | 8 | 0 | 0 |
 
 ## `fi` — Suomi (OPS 2014)
 
@@ -231,14 +258,14 @@ A teaching point counts as **taught** when at least one of its rows says `teache
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 117 | 41 | 0 |
-| literacy | 71 | 39 | 27 | 5 |
-| science | 35 | 20 | 15 | 0 |
-| social | 11 | 5 | 6 | 0 |
-| health | 8 | 5 | 3 | 0 |
-| arts | 3 | 2 | 1 | 0 |
-| thinking | 19 | 10 | 6 | 3 |
-| sel | 1 | 0 | 1 | 0 |
+| math | 291 | 123 | 42 | 126 |
+| literacy | 573 | 47 | 27 | 499 |
+| science | 282 | 35 | 20 | 227 |
+| social | 270 | 15 | 12 | 243 |
+| health | 183 | 13 | 7 | 163 |
+| arts | 8 | 2 | 4 | 2 |
+| thinking | 23 | 10 | 6 | 7 |
+| sel | 8 | 0 | 2 | 6 |
 
 ## `no` — Norge (LK20)
 
@@ -248,17 +275,21 @@ A teaching point counts as **taught** when at least one of its rows says `teache
 - **Læreplan i samfunnsfag (SAF01-05)** (Utdanningsdirektoratet (fastsatt som forskrift av Kunnskapsdepartementet), 2026). Kunnskapsløftet 2020, plan SAF01-05 (the successor of SAF01-04, followed through the service's own reference), last changed 2026-07-15. Read from https://data.udir.no/kl06/v201906/laereplaner-lk20/SAF01-05 on 2026-11-11. Checked: 26 aims read in 2 sets; the plan and every aim are in force in the service; every aim has a bokmål wording and names its set.
 - **Læreplan i mat og helse (MHE01-03)** (Utdanningsdirektoratet (fastsatt som forskrift av Kunnskapsdepartementet), 2026). Kunnskapsløftet 2020, plan MHE01-03 (the successor of MHE01-02, followed through the service's own reference), last changed 2026-07-08. Read from https://data.udir.no/kl06/v201906/laereplaner-lk20/MHE01-03 on 2026-11-11. Checked: 9 aims read in 1 sets; the plan and every aim are in force in the service; every aim has a bokmål wording and names its set.
 - **Læreplan i kunst og håndverk (KHV01-03)** (Utdanningsdirektoratet (fastsatt som forskrift av Kunnskapsdepartementet), 2026). Kunnskapsløftet 2020, plan KHV01-03 (the successor of KHV01-02, followed through the service's own reference), last changed 2026-07-08. Read from https://data.udir.no/kl06/v201906/laereplaner-lk20/KHV01-03 on 2026-11-11. Checked: 19 aims read in 2 sets; the plan and every aim are in force in the service; every aim has a bokmål wording and names its set.
+- **Læreplan i kristendom, religion, livssyn og etikk (KRLE) (RLE01-04)** (Utdanningsdirektoratet (fastsatt som forskrift av Kunnskapsdepartementet), 2026). Kunnskapsløftet 2020, plan RLE01-04, last changed 2026-08-20. Read from https://data.udir.no/kl06/v201906/laereplaner-lk20/RLE01-04 on 2026-12-21. Checked: 13 aims read in 1 sets; the plan and every aim are in force in the service; every aim has a bokmål wording and names its set.
+- **Rammeplan for barnehagen. Forskrift om rammeplan for barnehagens innhold og oppgaver** (Utdanningsdirektoratet (fastsatt som forskrift av Kunnskapsdepartementet), 2017). fastsatt 24 April 2017, amended 8 May 2017, in force since 1 August 2017 (udir.no, read 2026-12-21: last changed 01.08.2017). Read from https://www.udir.no/laring-og-trivsel/rammeplan-for-barnehagen/ on 2026-12-21. Checked: 46 list items (all items of the seven lists) and 42 sentences read from udir.no; each found again in the PDF edition.
+- **Rammeplan for barnehagen. Forskrift om rammeplan for barnehagens innhold og oppgaver** (Utdanningsdirektoratet (fastsatt som forskrift av Kunnskapsdepartementet), 2017). fastsatt 24 April 2017, amended 8 May 2017, in force since 1 August 2017 (udir.no, read 2026-12-21: last changed 01.08.2017). Read from https://www.udir.no/laring-og-trivsel/rammeplan-for-barnehagen/ on 2026-12-21. Checked: 46 list items (all items of the seven lists) and 42 sentences read from udir.no; each found again in the PDF edition.
+- **Rammeplan for barnehagen. Forskrift om rammeplan for barnehagens innhold og oppgaver** (Utdanningsdirektoratet (fastsatt som forskrift av Kunnskapsdepartementet), 2017). fastsatt 24 April 2017, amended 8 May 2017, in force since 1 August 2017 (udir.no, read 2026-12-21: last changed 01.08.2017). Read from https://www.udir.no/laring-og-trivsel/rammeplan-for-barnehagen/ on 2026-12-21. Checked: 46 list items (all items of the seven lists) and 42 sentences read from udir.no; each found again in the PDF edition.
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 85 | 66 | 7 |
-| literacy | 71 | 35 | 31 | 5 |
-| science | 35 | 9 | 24 | 2 |
-| social | 11 | 4 | 4 | 3 |
-| health | 8 | 2 | 3 | 3 |
-| arts | 3 | 2 | 1 | 0 |
-| thinking | 19 | 3 | 5 | 11 |
-| sel | 1 | 0 | 1 | 0 |
+| math | 291 | 147 | 40 | 104 |
+| literacy | 573 | 127 | 25 | 421 |
+| science | 282 | 74 | 29 | 179 |
+| social | 270 | 68 | 33 | 169 |
+| health | 183 | 35 | 12 | 136 |
+| arts | 8 | 7 | 1 | 0 |
+| thinking | 23 | 10 | 5 | 8 |
+| sel | 8 | 8 | 0 | 0 |
 
 ## `da` — Danmark (Fælles Mål)
 
@@ -273,14 +304,14 @@ A teaching point counts as **taught** when at least one of its rows says `teache
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 136 | 22 | 0 |
-| literacy | 71 | 41 | 30 | 0 |
-| science | 35 | 33 | 2 | 0 |
-| social | 11 | 4 | 5 | 2 |
-| health | 8 | 6 | 2 | 0 |
-| arts | 3 | 3 | 0 | 0 |
-| thinking | 19 | 4 | 2 | 13 |
-| sel | 1 | 1 | 0 | 0 |
+| math | 291 | 143 | 24 | 124 |
+| literacy | 573 | 47 | 32 | 494 |
+| science | 282 | 47 | 7 | 228 |
+| social | 270 | 15 | 12 | 243 |
+| health | 183 | 11 | 5 | 167 |
+| arts | 8 | 6 | 1 | 1 |
+| thinking | 23 | 4 | 2 | 17 |
+| sel | 8 | 2 | 0 | 6 |
 
 ## `it` — Italia (Indicazioni nazionali)
 
@@ -294,11 +325,11 @@ A teaching point counts as **taught** when at least one of its rows says `teache
 
 | Subject | Points | Taught | Near | None |
 |---|---:|---:|---:|---:|
-| math | 158 | 105 | 53 | 0 |
-| literacy | 71 | 36 | 35 | 0 |
-| science | 35 | 15 | 20 | 0 |
-| social | 11 | 3 | 7 | 1 |
-| health | 8 | 0 | 5 | 3 |
-| arts | 3 | 1 | 2 | 0 |
-| thinking | 19 | 6 | 3 | 10 |
-| sel | 1 | 0 | 0 | 1 |
+| math | 291 | 106 | 56 | 129 |
+| literacy | 573 | 41 | 39 | 493 |
+| science | 282 | 20 | 35 | 227 |
+| social | 270 | 13 | 12 | 245 |
+| health | 183 | 2 | 8 | 173 |
+| arts | 8 | 1 | 2 | 5 |
+| thinking | 23 | 6 | 3 | 14 |
+| sel | 8 | 0 | 0 | 8 |

@@ -100,6 +100,7 @@ module.exports = {
     2: { ...COMMON, rows: 8, counts: [3, 3, 2], sizeFacts: true, rowMin: 56, tick: 44, factPx: 18, headBox: 88, headH: 128 },
     3: { ...COMMON, rows: 10, counts: [3, 4, 3], sizeFacts: true, rowMin: 52, tick: 44, factPx: 17, headBox: 80, headH: 120 },
   },
+  skillSentence: { sv: {"short": "Läs meningen. Handlar den om solen, jorden eller månen? Kryssa.", "full": ""} },   // (the family sentence names things this page does not show; native review 2026-12-22)
   i18n: {
     en: {
       title: 'Sun, Earth and Moon',

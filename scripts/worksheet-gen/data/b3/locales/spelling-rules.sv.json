@@ -250,19 +250,19 @@
           "pluralGap": null
         },
         {
-          "theme": "accessories",
-          "noun": "headband",
-          "vocabKey": "headband",
-          "word": "pannband",
+          "theme": "furniture",
+          "noun": "sofa",
+          "vocabKey": "sofa",
+          "word": "soffa",
           "gaps": [
             {
               "from": 2,
               "len": 2
             }
           ],
-          "g": "nn",
+          "g": "ff",
           "side": "rule",
-          "plural": "pannband",
+          "plural": "soffor",
           "pluralGap": null
         },
         {

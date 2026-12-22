@@ -68,13 +68,21 @@ function batch(defs) {
 const heures = (html) => html.replace(/>(\s*)(\d{1,2}):(\d\d)(\s*)</g, (_, a, h, m, z) => `>${a}${h}\u00a0h${m === '00' ? '' : '\u00a0' + m}${z}<`);
 /** a number of four digits stands with its space (8 790), as French children write it */
 const milliers = (html) => html.replace(/>(\s*)(\d)(\d{3})(\s*)</g, '>$1$2\u00a0$3$4<');
+/** « les formes autour de nous » draws no key of its own: in the key the tile of the right figure is outlined */
+const tuile = (html, ctx) => (!ctx.answerKey ? html : html.replace(/(<div class="s2d-stage"[^>]*data-lcs-answer="(\w+)"[\s\S]*?<div class="s2d-tiles")([\s\S]*?<\/div><\/div>)/g, (_, head, ans, tiles) => {
+  const at = `data-lcs-tile="${ans}"`;
+  if (!tiles.includes(at)) throw new Error('fr-check: no tile for the answer ' + ans);
+  return head + tiles.replace(at, at + ' data-tc-correct data-lcs-correct="1"');
+}));
+/** two-line French stories fill the card of « deux couleurs » to its edge: the pictures give way by eight pixels */
+const serre = (html) => html.replace(/width:54px;height:54px;display:block/g, 'width:46px;height:46px;display:block').replace(/space-evenly;gap:5px;padding:4px 16px 7px" data-lcs-kinds/g, 'space-evenly;gap:3px;padding:4px 16px 7px" data-lcs-kinds');
 function hours(ids, edit = heures) {
   return Object.fromEntries(ids.map((id) => [id, { chain(spec) {
     const own = typeof spec.checkPage === 'function' ? spec.checkPage : null;
     return { async checkPage(args, ctx) {
       const a = args || {}, x = ctx || {}, r = await (own ? own.call(this, a, x) : this.build(a, x.answerKey ? Object.assign({}, x, { check: false }) : x));
-      return String(a.locale || 'en').slice(0, 2) === 'fr' ? Object.assign({}, r, { bodyHtml: edit(r.bodyHtml) }) : r;
+      return String(a.locale || 'en').slice(0, 2) === 'fr' ? Object.assign({}, r, { bodyHtml: edit(r.bodyHtml, x) }) : r;
     } };
   } }]));
 }
-module.exports = { batch, hours, milliers, grid, mirror, svg };
+module.exports = { batch, hours, milliers, tuile, serre, grid, mirror, svg };

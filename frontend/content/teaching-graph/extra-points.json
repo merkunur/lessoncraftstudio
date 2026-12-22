@@ -1,5 +1,6 @@
 {
  "$comment": "Teaching points the coverage map does not hold, because the worksheet types under them were made after it. Same fields as a coverage-map point (tp, grade, skill, code, strand). Kept few: a new type normally joins an existing point. A point marked `led` is taught by the teacher without a page (a routine with real objects, a number talk): it has no worksheet type by design.",
+ "share": {"K:sight-words-reading": ["G1-052"], "K:read-decodable-text": ["G1-052"], "2:cursive-writing": ["G1-051"]},
  "points": [
   {
    "tp": "1:story-writing",
@@ -9892,6 +9893,34 @@
    "strand": "Health",
    "code": "READINESS:safe-at-the-water",
    "skill": "Tell what is safe at the water: an adult within arm's reach, a life jacket on the jetty and in the boat, never alone on the ice"
+  },
+  {
+   "tp": "1:borrow-a-library-book",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "READINESS:borrow-a-library-book",
+   "skill": "Know what one does at the library: choose, borrow, read and bring back a book"
+  },
+  {
+   "tp": "1:show-a-story-your-way",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "READINESS:show-a-story-your-way",
+   "skill": "Show a moment of a story by drawing, acting, singing, building or dancing"
+  },
+  {
+   "tp": "1:listen-to-nynorsk",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:listen-to-nynorsk",
+   "skill": "Listen to a story in nynorsk, show what happens and meet a few nynorsk words"
+  },
+  {
+   "tp": "1:first-double-consonants",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:first-double-consonants",
+   "skill": "Read and write the first words with a double consonant after a short vowel: katt, ball, hytte"
   }
  ]
 }

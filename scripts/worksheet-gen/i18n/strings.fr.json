@@ -5519,7 +5519,7 @@
   },
   "K-923": {
     "title": "Je lève le doigt, j’écoute, j’attends mon tour",
-    "instruction": "Est-ce que l’on peut parler et s’écouter ? Colorie le rond.",
+    "instruction": "Est-ce que les enfants respectent la règle ? Colorie le rond.",
     "printTitle": "Je lève le doigt, j’écoute, j’attends mon tour"
   },
   "K-903": {
@@ -5593,9 +5593,9 @@
     "printTitle": "Les sons dans les mots : un jeton par son"
   },
   "K-927": {
-    "title": "Je raconte ce que j’ai vécu : où, quand, quoi",
+    "title": "Je raconte ce que j’ai vécu : où, quand, quoi",
     "instruction": "Écoute les deux récits. Sur chaque ligne, entoure l’image qui répond.",
-    "printTitle": "Je raconte ce que j’ai vécu : où, quand, quoi"
+    "printTitle": "Je raconte ce que j’ai vécu : où, quand, quoi"
   },
   "K-928": {
     "title": "Devinettes : je décris, les autres devinent",
@@ -5709,7 +5709,7 @@
   },
   "K-117": {
     "title": "J’attache mes lettres : {UNIT}",
-    "instruction": "Entoure les mêmes lettres en cursive. Écris ensuite à partir des points.",
+    "instruction": "Retrouve le modèle en cursive et entoure-le. Écris ensuite à partir des points.",
     "printTitle": "J’attache mes lettres : {UNIT}"
   },
   "K-118": {

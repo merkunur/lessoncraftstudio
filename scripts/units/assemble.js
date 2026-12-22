@@ -452,6 +452,8 @@ function assemble(loc, opt = {}) {
       // a theme unit is its week or two: five days a week, no end days (pacing.js)
       ? { id: d.id, slug: d.slug, status: d.status || 'pilot', grade: d.grade, subject: d.subject, title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription, month: d.month, days: themeDays(d.weeks || 1), weeks: d.weeks || 1, lessons }
       : { id: d.id, slug: d.slug, status: d.status || 'pilot', grade: d.grade, subject: d.subject, title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription, days: unitDays(d.grade, lessons, { loc, subject: d.subject }), weeks: unitWeeks(d.grade, lessons, { loc, subject: d.subject }), lessons };
+    // "{L}" and "{W}" in a description are the counted lessons and weeks (125 German pages showed them raw, 2026-12-22)
+    for (const k of ['title', 'metaTitle', 'metaDescription']) if (typeof unit[k] === 'string') unit[k] = unit[k].split('{L}').join(String(lessons.length)).split('{W}').join(String(unit.weeks));
     units.push(unit);
   }
   // YEAR PLANS (scope and sequence, Part 4.4): the units of one grade and subject in teaching order, with the weeks

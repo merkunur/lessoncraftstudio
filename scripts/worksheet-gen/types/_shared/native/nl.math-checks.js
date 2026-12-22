@@ -86,6 +86,26 @@ const WIE = ['Noor', 'Sem', 'Yara', 'Daan', 'Fenna', 'Bilal', 'Lotte', 'Milan', 
 const draden = [];
 for (const perm of [[2, 0, 1], [1, 2, 0], [2, 1, 0], [0, 2, 1], [1, 0, 2]]) for (const i of [0, 1, 2]) draden.push(threads(perm, 'Het touwtje van ' + WIE[draden.length] + ' begint bij ' + MARK[i][0] + '. Volg het met je vinger. Bij welke letter kom je uit?', 'ABC'[perm[i]]));
 
+/* ------------------------------------------------ groep 5: afronden (de bladen zelf zijn één grote opdracht) */
+const getal = (n) => ({ html: '<span style="font-weight:800;font-size:19px;padding:0 6px">' + n + '</span>', choice: String(n) });
+const rond = (n, op) => Math.floor(n / op + 0.5) * op;
+const richting = [47, 62, 85, 31, 78, 54, 26, 93, 35, 71, 58, 14].map((n) => ({ q: 'Rond ' + n + ' af op het tiental. Ga je naar boven of naar beneden?', right: rond(n, 10) > n ? 'naar boven' : 'naar beneden', wrong: [rond(n, 10) > n ? 'naar beneden' : 'naar boven'], order: ['naar boven', 'naar beneden'] }));
+const naar = [[50, 47, 43, 56], [30, 34, 24, 36], [80, 75, 74, 86], [60, 62, 66, 54], [40, 35, 46, 31], [70, 68, 76, 64], [20, 23, 27, 14], [90, 88, 95, 83]].map(([t, ...o]) => { if (rond(o[0], 10) !== t || o.slice(1).some((x) => rond(x, 10) === t)) throw new Error('nl.math-checks: afronden op ' + t); return { q: 'Welk getal rond je af op ' + t + '?', opts: o.map(getal) }; });
+const rondItems = [[463, 100], [728, 10], [349, 100], [281, 10], [576, 100], [634, 10], [817, 100], [183, 10], [452, 100], [367, 10]].map(([n, op]) => { const k = rond(n, op), other = k > n ? k - op : k + op, anders = rond(n, op === 10 ? 100 : 10); return { q: 'Rond ' + n + ' af op het ' + (op === 10 ? 'tiental' : 'honderdtal') + '.', opts: [k, other, anders].map(getal) }; });
+
+/* ------------------------------------------------ groep 4: even en oneven, een deel van een groep, dagen tellen */
+const evenItems = [46, 73, 28, 61, 94, 37, 52, 85, 70, 19, 64, 43].map((n) => ({ q: 'Is ' + n + ' even of oneven?', right: n % 2 ? 'oneven' : 'even', wrong: [n % 2 ? 'even' : 'oneven'], order: ['even', 'oneven'] }));
+const DEEL = { 'De helft': 2, 'Een kwart': 4 };
+const deelItems = [['De helft', 8, 'fruits/apple', 'de appels'], ['Een kwart', 12, 'fruits/banana', 'de bananen'], ['De helft', 12, 'toys/ball', 'de ballen'], ['Een kwart', 8, 'animals/duck', 'de eenden'], ['De helft', 10, 'fruits/pear', 'de peren'], ['Een kwart', 16, 'fruits/lemon', 'de citroenen'], ['De helft', 6, 'animals/cat', 'de katten'], ['Een kwart', 20, 'flowers/tulip', 'de tulpen'], ['De helft', 14, 'fruits/strawberry', 'de aardbeien']].map(([w, n, p, d]) => {
+  const per = n % 5 === 0 ? 5 : n % 4 === 0 ? 4 : n === 14 ? 7 : 3, k = n / DEEL[w], other = w === 'De helft' ? (n % 4 ? k - 1 : n / 4) : n / 2;
+  const x = ' ' + d.slice(3);
+  return { q: 'Hoeveel is ' + w.toLowerCase() + ' van ' + d + '?', fig: grid(Array.from({ length: n / per }, () => Array(per).fill(p)), 30), right: k + x, wrong: [other + x, (k + 1 === other ? k + 2 : k + 1) + x] };
+});
+const dagItems = [['maandag 4 mei', 'het schoolreisje', '8 mei', 4], ['woensdag 11 juni', 'het zomerfeest', '14 juni', 3], ['dinsdag 7 oktober', 'de verjaardag van Noah', '15 oktober', 8], ['vrijdag 13 maart', 'de voorstelling', '20 maart', 7], ['donderdag 5 november', 'de sportdag', '11 november', 6], ['zaterdag 18 april', 'het bezoek aan oma', '23 april', 5], ['maandag 2 februari', 'de toets', '12 februari', 10], ['dinsdag 16 september', 'het uitstapje', '25 september', 9]].map(([v, w, d, n]) => {
+  const a = Number(/\d+/.exec(v)[0]), b = Number(/\d+/.exec(d)[0]); if (b - a !== n) throw new Error('nl.math-checks: dagen ' + v + ' ' + d);
+  return { s: 'Vandaag is het ' + v + '. Op ' + d + ' is ' + w + '.', q: 'Over hoeveel dagen is dat?', right: n + ' dagen', wrong: [(n + 1) + ' dagen', (n === 2 ? 4 : n - 1) + ' dagen'] };
+});
+
 /* ------------------------------------------------ groep 4 */
 const KIND = { 'A picture is missing.': 'Er is een plaatje weg.', 'Two pictures traded places.': 'Twee plaatjes zijn van plaats gewisseld.', 'One picture changed into a new one.': 'Eén plaatje is een ander plaatje geworden.' };
 const WAT = 'Vergelijk de bovenste rij en de onderste rij. Wat is er veranderd?';
@@ -166,6 +186,12 @@ const of = [
 
 module.exports = batch({
   'K-467': { say: true, items: telItems }, 'K-266': { say: true, items: kleurItems },
+  'G3-387': { items: richting },
+  'G3-390': { items: naar },
+  'G3-391': { items: rondItems },
+  'G2-352': { items: evenItems },
+  'G2-233': { items: deelItems },
+  'G2-312': { items: dagItems },
   'K-371': { say: true, items: vormItems },
   'K-065': { say: true, items: kant }, 'K-066': { say: true, items: rijen },
   'K-039': { say: true, items: diff }, 'K-397': { say: true, items: fresh },

@@ -4235,6 +4235,49 @@
     }
    ],
    "why": "The child says how somebody feels on hearing certain words, chooses the kind way to say something and names an adult to talk to."
+  },
+  "K:fact-book-or-story-book": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "RP.9.1.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tells a fact book from a story book by cover and pictures and says what each is for."
+  },
+  "K:ways-to-send-a-message": {
+   "rows": [
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tells how a message can reach someone (note, letter, call, screen) and sends one by drawing and play writing."
+  },
+  "K:right-of-public-access": {
+   "rows": [
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tells what one may do in nature under the right of access: do not disturb, do not destroy, leave no rubbish."
   }
  }
 }

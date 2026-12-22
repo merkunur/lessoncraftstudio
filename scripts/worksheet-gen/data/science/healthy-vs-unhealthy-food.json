@@ -63,7 +63,8 @@
     {
       "theme": "At the Supermarket",
       "noun": "water",
-      "bin": "healthy"
+      "bin": "healthy",
+      "picFor": { "sv": ["kitchen tools", "pitcher"] }
     },
     {
       "theme": "fruits",

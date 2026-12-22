@@ -489,6 +489,51 @@
       "a": "stökig",
       "b": "bullrig",
       "why": "en stökig klass är också bullrig"
+    },
+    {
+      "a": "prydlig",
+      "b": "snygg",
+      "why": "prydlig kan också läsas som snygg"
+    },
+    {
+      "a": "stänga",
+      "b": "sluta",
+      "why": "affären stänger = affären slutar för dagen"
+    },
+    {
+      "a": "slå igen",
+      "b": "sluta",
+      "why": "affären slår igen = affären slutar"
+    },
+    {
+      "a": "stänga",
+      "b": "lägga av",
+      "why": "stänga för dagen och lägga av ligger nära varandra"
+    },
+    {
+      "a": "slå igen",
+      "b": "lägga av",
+      "why": "slå igen och lägga av ligger nära varandra"
+    },
+    {
+      "a": "komisk",
+      "b": "underlig",
+      "why": "något komiskt kan också vara underligt"
+    },
+    {
+      "a": "klyftig",
+      "b": "knepig",
+      "why": "en klyftig och en knepig fråga blandas lätt ihop"
+    },
+    {
+      "a": "smart",
+      "b": "knepig",
+      "why": "en smart och en knepig fråga blandas lätt ihop"
+    },
+    {
+      "a": "lipa",
+      "b": "vråla",
+      "why": "ett barn som lipar högt vrålar"
     }
   ],
   "nearOnly": [

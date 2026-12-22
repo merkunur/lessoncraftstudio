@@ -11,23 +11,25 @@
       "text": "STOP",
       "slash": false,
       "class": "priority",
-      "signedBy": "sv native panel (nt10-E, 2026-09-23): record compared with the Vägmärkesförordningen (2007:90) sign named in regRef; shape, rim and field as in the förordning; operator review pending"
+      "signedBy": "2026-12-22: drawn as on transportstyrelsen.se (primitives/road-signs-sv.json), looked at beside the original",
+      "official": "B2"
     },
     "crossing": {
-      "code": "B7",
-      "regRef": "Vägmärkesförordningen (2007:90), väjningspliktsmärken, B7 Övergångsställe (kod osäker; blå kvadrat med gående på övergångsställe, utan triangel)",
+      "code": "B3",
+      "regRef": "Vägmärkesförordningen (2007:90), väjningspliktsmärken, B3 Övergångsställe",
       "shape": "square",
       "rim": "white",
       "field": "blue",
-      "glyph": "walkerOnStripes",
+      "glyph": "crossingTriangle",
       "text": "",
       "slash": false,
       "class": "information",
-      "signedBy": "sv native panel (nt10-E, 2026-09-23): record compared with the Vägmärkesförordningen (2007:90) sign named in regRef; shape, rim and field as in the förordning; operator review pending; the code number is marked (kod osäker) and needs checking against the bilaga"
+      "signedBy": "2026-12-22: drawn as on transportstyrelsen.se (primitives/road-signs-sv.json), looked at beside the original",
+      "official": "B3"
     },
     "children": {
       "code": "A15",
-      "regRef": "Vägmärkesförordningen (2007:90), varningsmärken, Varning för barn (kod osäker); gul triangel med röd kant",
+      "regRef": "Vägmärkesförordningen (2007:90), varningsmärken, A15 Varning för barn",
       "shape": "triUp",
       "rim": "red",
       "field": "yellow",
@@ -35,11 +37,12 @@
       "text": "",
       "slash": false,
       "class": "warning",
-      "signedBy": "sv native panel (nt10-E, 2026-09-23): record compared with the Vägmärkesförordningen (2007:90) sign named in regRef; shape, rim and field as in the förordning; operator review pending; the code number is marked (kod osäker) and needs checking against the bilaga"
+      "signedBy": "2026-12-22: drawn as on transportstyrelsen.se (primitives/road-signs-sv.json), looked at beside the original",
+      "official": "A15"
     },
     "pedestrian-warning": {
       "code": "A14",
-      "regRef": "Vägmärkesförordningen (2007:90), varningsmärken, Varning för gående (kod osäker); gul triangel med röd kant",
+      "regRef": "Vägmärkesförordningen (2007:90), varningsmärken, A14 Varning för gående",
       "shape": "triUp",
       "rim": "red",
       "field": "yellow",
@@ -47,11 +50,12 @@
       "text": "",
       "slash": false,
       "class": "warning",
-      "signedBy": "sv native panel (nt10-E, 2026-09-23): record compared with the Vägmärkesförordningen (2007:90) sign named in regRef; shape, rim and field as in the förordning; operator review pending; the code number is marked (kod osäker) and needs checking against the bilaga"
+      "signedBy": "2026-12-22: drawn as on transportstyrelsen.se (primitives/road-signs-sv.json), looked at beside the original",
+      "official": "A14"
     },
     "signal-ahead": {
-      "code": "A19",
-      "regRef": "Vägmärkesförordningen (2007:90), varningsmärken, Varning för flerfärgssignal (kod osäker); gul triangel med röd kant",
+      "code": "A22",
+      "regRef": "Vägmärkesförordningen (2007:90), varningsmärken, A22 Varning för flerfärgssignal",
       "shape": "triUp",
       "rim": "red",
       "field": "yellow",
@@ -59,11 +63,12 @@
       "text": "",
       "slash": false,
       "class": "warning",
-      "signedBy": "sv native panel (nt10-E, 2026-09-23): record compared with the Vägmärkesförordningen (2007:90) sign named in regRef; shape, rim and field as in the förordning; operator review pending; the code number is marked (kod osäker) and needs checking against the bilaga"
+      "signedBy": "2026-12-22: drawn as on transportstyrelsen.se (primitives/road-signs-sv.json), looked at beside the original",
+      "official": "A22"
     },
     "bike-warning": {
       "code": "A16",
-      "regRef": "Vägmärkesförordningen (2007:90), varningsmärken, Varning för cyklande och mopedförare (kod osäker); gul triangel med röd kant",
+      "regRef": "Vägmärkesförordningen (2007:90), varningsmärken, A16 Varning för cyklande och mopedförare",
       "shape": "triUp",
       "rim": "red",
       "field": "yellow",
@@ -71,7 +76,8 @@
       "text": "",
       "slash": false,
       "class": "warning",
-      "signedBy": "sv native panel (nt10-E, 2026-09-23): record compared with the Vägmärkesförordningen (2007:90) sign named in regRef; shape, rim and field as in the förordning; operator review pending; the code number is marked (kod osäker) and needs checking against the bilaga"
+      "signedBy": "2026-12-22: drawn as on transportstyrelsen.se (primitives/road-signs-sv.json), looked at beside the original",
+      "official": "A16"
     },
     "no-entry": {
       "code": "C1",
@@ -83,11 +89,12 @@
       "text": "",
       "slash": false,
       "class": "prohibition",
-      "signedBy": "sv native panel (nt10-E, 2026-09-23): record compared with the Vägmärkesförordningen (2007:90) sign named in regRef; shape, rim and field as in the förordning; operator review pending"
+      "signedBy": "2026-12-22: drawn as on transportstyrelsen.se (primitives/road-signs-sv.json), looked at beside the original",
+      "official": "C1"
     },
     "no-vehicles": {
       "code": "C2",
-      "regRef": "Vägmärkesförordningen (2007:90), förbudsmärken, C2 Förbud mot trafik med fordon; gul botten med röd kant",
+      "regRef": "Vägmärkesförordningen (2007:90), förbudsmärken, C2 Förbud mot trafik med fordon",
       "shape": "circle",
       "rim": "red",
       "field": "yellow",
@@ -95,23 +102,25 @@
       "text": "",
       "slash": false,
       "class": "prohibition",
-      "signedBy": "sv native panel (nt10-E, 2026-09-23): record compared with the Vägmärkesförordningen (2007:90) sign named in regRef; shape, rim and field as in the förordning; operator review pending"
+      "signedBy": "2026-12-22: drawn as on transportstyrelsen.se (primitives/road-signs-sv.json), looked at beside the original",
+      "official": "C2"
     },
     "no-pedestrians": {
-      "code": "C",
-      "regRef": "Vägmärkesförordningen (2007:90), förbudsmärken, Förbud mot gångtrafik (kod osäker); gul botten med röd kant, gående utan snedstreck",
+      "code": "C15",
+      "regRef": "Vägmärkesförordningen (2007:90), förbudsmärken, C15 Förbud mot gångtrafik",
       "shape": "circle",
       "rim": "red",
       "field": "yellow",
       "glyph": "walker",
       "text": "",
-      "slash": false,
+      "slash": true,
       "class": "prohibition",
-      "signedBy": "sv native panel (nt10-E, 2026-09-23): record compared with the Vägmärkesförordningen (2007:90) sign named in regRef; shape, rim and field as in the förordning; operator review pending; the code number is marked (kod osäker) and needs checking against the bilaga"
+      "signedBy": "2026-12-22: drawn as on transportstyrelsen.se (primitives/road-signs-sv.json), looked at beside the original",
+      "official": "C15"
     },
     "footpath": {
       "code": "D5",
-      "regRef": "Vägmärkesförordningen (2007:90), påbudsmärken, Påbjuden gångbana (kod och symbolens figurer osäkra)",
+      "regRef": "Vägmärkesförordningen (2007:90), påbudsmärken, D5 Påbjuden gångbana",
       "shape": "circle",
       "rim": "white",
       "field": "blue",
@@ -119,7 +128,8 @@
       "text": "",
       "slash": false,
       "class": "mandatory",
-      "signedBy": "sv native panel (nt10-E, 2026-09-23): record compared with the Vägmärkesförordningen (2007:90) sign named in regRef; shape, rim and field as in the förordning; operator review pending; the code number is marked (kod osäker) and needs checking against the bilaga"
+      "signedBy": "2026-12-22: drawn as on transportstyrelsen.se (primitives/road-signs-sv.json), looked at beside the original",
+      "official": "D5"
     },
     "bike-path": {
       "code": "D4",
@@ -131,7 +141,8 @@
       "text": "",
       "slash": false,
       "class": "mandatory",
-      "signedBy": "sv native panel (nt10-E, 2026-09-23): record compared with the Vägmärkesförordningen (2007:90) sign named in regRef; shape, rim and field as in the förordning; operator review pending"
+      "signedBy": "2026-12-22: drawn as on transportstyrelsen.se (primitives/road-signs-sv.json), looked at beside the original",
+      "official": "D4"
     }
   },
   "setG1": [
@@ -188,7 +199,7 @@
   },
   "meanings": {
     "stop": "Här måste alla som kör eller cyklar stanna helt och släppa fram de andra.",
-    "crossing": "Här är ett övergångsställe där du kan gå över gatan.",
+    "crossing": "Här är ett övergångsställe där du får gå över. Titta först åt båda håll.",
     "children": "Se upp, här kan barn springa ut på gatan.",
     "no-entry": "Hit in får inga fordon köra.",
     "footpath": "Den här vägen är bara för gående.",
@@ -204,8 +215,8 @@
       "Bilarna ska släppa fram barnen som går över på de vita ränderna."
     ],
     "children": [
-      "Bredvid den här gatan ligger en skola, så här går många barn.",
-      "Se upp, bilförare: precis vid vägen finns en lekplats."
+      "Se upp, bilförare! Bredvid gatan ligger en skola, och barn kan springa ut.",
+      "Se upp, bilförare! Precis vid vägen finns en lekplats."
     ],
     "no-entry": [
       "Från det här hållet får man inte köra in på gatan.",
@@ -220,7 +231,7 @@
       "Här cyklar du på en egen bana bredvid bilvägen."
     ],
     "pedestrian-warning": [
-      "Se upp, här går ofta människor över vägen.",
+      "Se upp, bilförare! Här går ofta människor längs kanten av vägen.",
       "Kör försiktigt: här kan gående komma ut på vägen."
     ],
     "signal-ahead": [
@@ -236,7 +247,7 @@
       "Den här gatan är stängd för alla fordon, både bilar och mopeder."
     ],
     "no-pedestrians": [
-      "På den här vägen får ingen gå, bara fordon får köra.",
+      "Här får ingen gå.",
       "Här är det förbjudet att gå till fots, men bilar får köra."
     ]
   },
@@ -247,8 +258,8 @@
     "walk-across"
   ],
   "listenStep": null,
-  "familyHead": "Trafikmärken och trafikregler",
-  "signHead": "Trafikmärken",
+  "familyHead": "Vägmärken och trafikregler",
+  "signHead": "Vägmärken",
   "childAnchors": [
     "för barn",
     "förskoleklass",
@@ -270,16 +281,16 @@
       "instruction": "Skriv 1 till 4 i rutorna så att de visar hur du går säkert över gatan."
     },
     "sign-meaning": {
-      "title": "Trafikmärken för barn och vad de betyder",
-      "instruction": "Dra ett streck från varje trafikmärke till det som märket betyder."
+      "title": "Vägmärken för barn och vad de betyder",
+      "instruction": "Dra ett streck från varje vägmärke till det som märket betyder."
     },
     "sign-kinds": {
-      "title": "Trafikmärken åk 2: varnings-, förbuds- och påbudsmärken",
-      "instruction": "Skriv bokstaven för varje trafikmärke i en ruta under rätt sorts märken."
+      "title": "Vägmärken åk 2: varnings-, förbuds- och påbudsmärken",
+      "instruction": "Skriv bokstaven för varje vägmärke i en ruta under rätt sorts märken."
     },
     "sign-quiz": {
-      "title": "Quiz om trafikmärken för lågstadiet",
-      "instruction": "Läs varje mening och ringa in det enda trafikmärke som passar."
+      "title": "Quiz om vägmärken för lågstadiet",
+      "instruction": "Läs varje mening och ringa in det enda vägmärke som passar."
     }
   }
 }

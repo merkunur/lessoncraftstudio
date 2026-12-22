@@ -12403,8 +12403,8 @@
     "instruction": "What goes into the deposit machine? Circle three things."
   },
   "K-142": {
-    "title": "Every Child Has the Right To (Swedish)",
-    "instruction": "What did you do today? Colour the hearts."
+    "title": "All Children Have a Right to This (Swedish)",
+    "instruction": "What do you think is most important? Colour the hearts."
   },
   "K-143": {
     "title": "How Many Candles in the Lucia Procession? (Swedish)",
@@ -12416,15 +12416,15 @@
   },
   "K-145": {
     "title": "Look at the Mushroom and Show an Adult (Swedish)",
-    "instruction": "Where does the child do the right thing? Circle one picture in each row."
+    "instruction": "What do we do when we find a mushroom? Circle one picture in each row."
   },
   "K-146": {
     "title": "Where Do We Stand at the Bonfire? (Swedish)",
-    "instruction": "Who is standing behind the rope? Circle the children."
+    "instruction": "What has ended up inside the rope? Circle it."
   },
   "K-147": {
     "title": "The Midsummer Wreath (Swedish)",
-    "instruction": "Continue the pattern. Draw the flowers that are missing."
+    "instruction": "Continue the pattern. Draw what is missing."
   },
   "K-148": {
     "title": "The Year of the Reindeer (Swedish)",
@@ -12472,10 +12472,46 @@
   },
   "K-159": {
     "title": "Always an Adult at the Water (Swedish)",
-    "instruction": "Where is it safe? Circle one picture in each row."
+    "instruction": "Who is ready? Circle one picture in each row."
   },
   "G2-036": {
     "title": "Made for Its Place: Feet, Fur and Beaks (Swedish)",
     "instruction": "Feet, fur or beak: what helps the animal most? Tick. Finish the sentence."
+  },
+  "G1-803": {
+    "title": "I Borrow a Library Book (Norwegian)",
+    "instruction": "Number the pictures of a library visit and draw the book you borrowed."
+  },
+  "G1-804": {
+    "title": "Show a Story Your Way (Norwegian)",
+    "instruction": "Choose how to show a moment of a story and plan it."
+  },
+  "G1-805": {
+    "title": "Listen to a Story in Nynorsk (Norwegian)",
+    "instruction": "Listen to a story in nynorsk and show what happens."
+  },
+  "G1-806": {
+    "title": "First Double Consonants: katt, ball, hytte (Norwegian)",
+    "instruction": "Say the word, find the twin letters and write the word."
+  },
+  "G1-171": {
+    "title": "Words with Ch (Dutch)",
+    "instruction": "Read and write words with ch."
+  },
+  "G1-172": {
+    "title": "You Hear T, You See D (Dutch)",
+    "instruction": "Read words that end in d."
+  },
+  "G1-173": {
+    "title": "You Hear P, You See B (Dutch)",
+    "instruction": "Read words that end in b."
+  },
+  "G1-174": {
+    "title": "Words with Auw and Ouw (Dutch)",
+    "instruction": "Read words with auw and ouw."
+  },
+  "G1-175": {
+    "title": "Word Parts Be, Ge, Ver, Je, Ig, Lijk (Dutch)",
+    "instruction": "Find the word part and read the word."
   }
 }

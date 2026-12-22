@@ -83,7 +83,10 @@ const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1, sachunterricht: 3 }
 // timplan): two in åk 1 to 3, each subject. The whole förskoleklass year (2026-12-22): svenska 7 short sessions a week
 // (one a day and a second one on two days: a language game and the page), matematik 5, NO two or three (2.5) and SO two,
 // three every other or third week (2.4). Before, with a third of the lessons, they were 5, 3, 1.1 and 1.1.
-const GRADE_SESSIONS = { 'sv:literacy:K': 7, 'sv:math:K': 5, 'sv:science:K': 2.5,'sv:science:1': 2, 'sv:science:2': 2, 'sv:science:3': 2, 'sv:social:K': 2.4,'sv:social:1': 2, 'sv:social:2': 2, 'sv:social:3': 2, 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.7, 'en:social:1': 2.95, 'en:social:2': 3.65, 'en:social:3': 4.45, 'en:literacy:K': 7.7, 'en:literacy:1': 8.5, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.4, 'en:science:1': 3.9, 'en:science:2': 3.5, 'en:science:3': 4 };
+// French CP français (2026-12-22, the whole year placed: 112 lessons in 14 units): the timetable gives ten hours of français
+// a week, two séances a day on most days (the sound or the text of the day, then language, writing or speaking): 7.7 a
+// week, so the year runs the 36 school weeks of the year design (YEAR-ADAPT.fr.literacy.md).
+const GRADE_SESSIONS = { 'fr:literacy:1': 7.7, 'sv:literacy:K': 7, 'sv:math:K': 5, 'sv:science:K': 2.5,'sv:science:1': 2, 'sv:science:2': 2, 'sv:science:3': 2, 'sv:social:K': 2.4,'sv:social:1': 2, 'sv:social:2': 2, 'sv:social:3': 2, 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.7, 'en:social:1': 2.95, 'en:social:2': 3.65, 'en:social:3': 4.45, 'en:literacy:K': 7.7, 'en:literacy:1': 8.5, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.4, 'en:science:1': 3.9, 'en:science:2': 3.5, 'en:science:3': 4 };
 const sessionsAWeek = (grade, ctx) => {
   if (ctx && GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade]) return GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade];
   if (ctx && SUBJECT_SESSIONS[ctx.subject]) return SUBJECT_SESSIONS[ctx.subject];

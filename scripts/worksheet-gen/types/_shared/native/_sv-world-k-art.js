@@ -4,6 +4,7 @@
  * (100 x 100 units). Pure functions that return markup; people are person() of dk-social-k-art.js, all dressed.
  */
 'use strict';
+const { svSign100 } = require('../../../primitives/road-sign-sv.js');   // the authority's own drawings
 const S = require('../dk-social-k-art.js');
 const LK = require('./_sv-lit-k-art.js');
 const { svg, look, OUT } = LK;
@@ -148,7 +149,7 @@ const SC = {
   brottas: (v) => room() + kid(v, 64, { s: 1.15, turn: 1, lean: 5, toR: [104, 72], toL: [100, 82], mood: 'smile' }) + kid(v + 1, 94, { s: 1.15, turn: 1, lean: 8, mood: 'open', toR: [128, 66], la: [-1, 8, 8, 12] }) + L('M72,70 Q88,64 106,72', OUT, 7.8) + L('M72,70 Q88,64 106,72', person.cloth(look(v).top), 5.4) + E(107, 73, 3.9, 3.9, person.skin(look(v).skin), 1.2) + bubble(96, 6, 58, 25, 116, TX(125, 24, 'STOPP!', 14, RED)),
 
   /* the way to school */
-  overg: (v) => R(0, 0, 160, 120, '#E4F2FA', 0, 0) + R(0, 56, 160, 64, '#8E959C', 0, 0) + [16, 40, 64, 88, 112, 136].map((x) => R(x, 64, 13, 50, '#FFFFFF', 0, 0)).join('') + G(136, 30, 0.34, `<g transform="translate(-50 -50)">` + F('M4,8 h92 v88 h-92 Z', '#0C5BA6', 3) + F('M50,20 L88,88 L12,88 Z', '#FFFFFF', 0) + E(52, 40, 6, 6, OUT, 0) + L('M52,48 L50,64 L42,82 M50,64 L60,82 M52,52 L62,60 M52,52 L42,60', OUT, 6) + '</g>') + R(134, 48, 4, 60, GREY, 0, 1) + kid(v, 62, { y: 110, ra: FWD_R }) + big(0, 36, { y: 110 }),
+  overg: (v) => R(0, 0, 160, 120, '#E4F2FA', 0, 0) + R(0, 56, 160, 64, '#8E959C', 0, 0) + [16, 40, 64, 88, 112, 136].map((x) => R(x, 64, 13, 50, '#FFFFFF', 0, 0)).join('') + svSign100('B3', 136, 30, 31) + R(134, 48, 4, 60, GREY, 0, 1) + kid(v, 62, { y: 110, ra: FWD_R }) + big(0, 36, { y: 110 }),
   gront: (v) => R(0, 0, 160, 120, '#E4F2FA', 0, 0) + R(0, 92, 160, 28, '#8E959C', 0, 0) + [70, 92, 114, 136].map((x) => R(x, 96, 12, 22, '#FFFFFF', 0, 0)).join('') + R(104, 12, 28, 54, '#3A3F45', 4) + R(116, 66, 4, 28, GREY, 0, 1) + E(118, 26, 9, 9, '#6B2B2B', 1) + E(118, 51, 9, 9, '#3FBF5F', 1) + G(118, 51, 0.22, E(0, -22, 5, 5, '#FFFFFF', 0) + L('M0,-14 L0,4 L-9,24 M0,4 L9,24 M0,-10 L-11,2 M0,-10 L11,2', '#FFFFFF', 6)) + kid(v, 62, { y: 112, backpack: true, ra: FWD_R }) + big(1, 32, { y: 112 }),
   rott: (v) => R(0, 0, 160, 120, '#E4F2FA', 0, 0) + R(0, 92, 160, 28, '#8E959C', 0, 0) + [70, 92, 114, 136].map((x) => R(x, 96, 12, 22, '#FFFFFF', 0, 0)).join('') + R(104, 12, 28, 54, '#3A3F45', 4) + R(116, 66, 4, 28, GREY, 0, 1) + E(118, 26, 9, 9, '#E8453C', 1) + E(118, 51, 9, 9, '#2B4B33', 1) + G(118, 26, 0.22, E(0, -22, 5, 5, '#FFFFFF', 0) + L('M0,-14 L0,4 L0,26 M0,-10 L-6,6 M0,-10 L6,6', '#FFFFFF', 8)) + kid(v, 80, { y: 114, backpack: true, ll: [-6, 11, -10, 22], rl: [6, 11, 10, 22] }),
   st1: (v) => STREET() + kid(v, 40, { backpack: true, turn: 1, y: 112 }) + R(14, 114, 52, 4, CORAL, 1, 0),
@@ -347,13 +348,14 @@ const hand = (px, dashed = true, inner = '') => svg(px, px, '0 0 200 200', `<pat
 const SHADOW = 'filter:brightness(0) opacity(.72)';
 /** lamp, thing and shadow on a wall; near = the thing stands near the lamp (big shadow) */
 const lampScene = (near, w, h) => require('../su-de-k-art.js').shadowScene({ lamp: 'left', shadow: 'away', size: near ? 'big' : 'small', toy: 'teddy', pos: near ? 'near' : 'far', w });
-/** the Sami flag (Astrid Båhl, 1986): red, green, yellow, blue; the ring is blue on the red field and red on the blue field */
+/** the Sami flag (Astrid Båhl, 1986): red, green, yellow, blue; the ring is blue on the red field and red on the blue field. Measures of the Sami
+ * Council (samer.se/1244): height 1500; red 645, green 140, yellow 140, blue 1095; ring 960 across, 80 thick, its middle on the line green/yellow */
 const samiFlag = (w, colour = true, key = null) => {
-  const c = colour ? { r: '#D93A32', g: '#2C8A4B', y: '#F6CE2E', b: '#2456A6' } : { r: '#FFFFFF', g: '#FFFFFF', y: '#FFFFFF', b: '#FFFFFF' }, h = Math.round((w * 220) / 300), ln = colour ? 'none' : OUT;
-  const f = (x, ww, col) => `<rect x="${x}" y="0" width="${ww}" height="220" fill="${col}" stroke="${ln}" stroke-width="2"/>`;
-  const ring = (side, col) => { const R1 = 72, R2 = 54, cx = 128, cy = 110, s = side === 'l' ? 0 : 1; return `<path d="M${cx},${cy - R1} A${R1},${R1} 0 0 ${s} ${cx},${cy + R1} L${cx},${cy + R2} A${R2},${R2} 0 0 ${1 - s} ${cx},${cy - R2} Z" fill="${col}" stroke="${ln}" stroke-width="2"/>`; };
+  const c = colour ? { r: '#DC241F', g: '#007229', y: '#FFCE00', b: '#0035AD' } : { r: '#FFFFFF', g: '#FFFFFF', y: '#FFFFFF', b: '#FFFFFF' }, H = 222.77, h = Math.round((w * 226.8) / 304), ln = colour ? 'none' : OUT;
+  const f = (x, ww, col) => `<rect x="${x}" y="0" width="${ww}" height="${H}" fill="${col}" stroke="${ln}" stroke-width="2"/>`;
+  const ring = (side, col) => { const R1 = 71.29, R2 = 59.41, cx = 116.58, cy = 111.39, s = side === 'l' ? 0 : 1; return `<path d="M${cx},${cy - R1} A${R1},${R1} 0 0 ${s} ${cx},${cy + R1} L${cx},${cy + R2} A${R2},${R2} 0 0 ${1 - s} ${cx},${cy - R2} Z" fill="${col}" stroke="${ln}" stroke-width="2"/>`; };
   const n = (x, y, t) => `<circle cx="${x}" cy="${y}" r="13" fill="#FFFFFF" stroke="${OUT}" stroke-width="1.6"/><text x="${x}" y="${y + 6.5}" text-anchor="middle" font-family="'Baloo 2',cursive" font-weight="700" font-size="18" fill="${OUT}">${t}</text>`;
-  return `<div data-swk-flag="${colour ? 'colour' : 'outline'}" style="line-height:0">${svg(w, h, '-2 -2 304 224', f(0, 110, c.r) + f(110, 18, c.g) + f(128, 18, c.y) + f(146, 154, c.b) + ring('l', c.b) + ring('r', c.r) + `<rect x="0" y="0" width="300" height="220" fill="none" stroke="${OUT}" stroke-width="2.4"/>` + (key ? n(28, 28, 1) + n(119, 20, 2) + n(137, 202, 3) + n(268, 28, 4) + n(65, 110, 4) + n(191, 110, 1) : ''))}</div>`;
+  return `<div data-swk-flag="${colour ? 'colour' : 'outline'}" style="line-height:0">${svg(w, h, '-2 -2 304 226.8', f(0, 95.79, c.r) + f(95.79, 20.79, c.g) + f(116.58, 20.8, c.y) + f(137.38, 162.62, c.b) + ring('l', c.b) + ring('r', c.r) + `<rect x="0" y="0" width="300" height="${H}" fill="none" stroke="${OUT}" stroke-width="2.4"/>` + (key ? n(28, 28, 1) + n(106.2, 20, 2) + n(127, 203, 3) + n(268, 28, 4) + n(51.2, 111.4, 4) + n(181.9, 111.4, 1) : ''))}</div>`;
 };
 /* the square of a small town, then (about 1965) and now; things: [id, x, y, draw] */
 const SQ = { W: 675, H: 250 };

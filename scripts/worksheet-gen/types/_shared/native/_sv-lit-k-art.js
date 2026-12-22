@@ -4,6 +4,7 @@
  * markup; library pictures are placed only when a page is built. People are person() of dk-social-k-art.js.
  */
 'use strict';
+const { svSign100 } = require('../../../primitives/road-sign-sv.js');   // the authority's own drawings
 const TOK = require('../../../primitives/_tokens.js');
 const S = require('../dk-social-k-art.js');
 const T = TOK.color;
@@ -78,11 +79,11 @@ const SIGN = {
   utgang: { w: 'utgång', d: () => R(3, 22, 94, 56, '#12804A', 5, 2) + `<rect x="62" y="30" width="22" height="42" fill="#FFFFFF"/><g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M40,42 L36,54 L46,60 L42,70 M36,54 L28,62 L18,62 M40,42 L50,48 L57,42 M38,43 L28,44 L24,51"/></g><circle cx="43" cy="33" r="5.4" fill="#FFFFFF"/>` },
   toalett: { w: 'toalett', d: () => R(5, 8, 90, 84, '#1F5FA8', 6, 2) + pict(29, 62, 1.05, false) + pict(71, 62, 1.05, true) + '<rect x="48.6" y="20" width="2.8" height="62" fill="#FFFFFF"/>' },
   atervinning: { w: 'återvinning', d: () => R(5, 5, 90, 90, '#2F8F4E', 6, 2) + [0, 120, 240].map((a) => `<g transform="rotate(${a} 50 55)"><path d="M36,37 L45,22 Q50,15 55,22 L63,35" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/><path d="M53,37 L73,33 L67,50 Z" fill="#FFFFFF" transform="rotate(8 63 40)"/></g>`).join('') },
-  overgang: { w: 'övergångsställe', d: () => R(3, 3, 94, 94, '#0B5AA5', 6, 2) + '<path d="M50,8 L93,82 H7 Z" fill="#FFFFFF"/>' + [[17, 78], [35, 78], [53, 78], [71, 78]].map(([x]) => `<path d="M${x + 3},70 h9 l-3,10 h-10 Z" fill="#1A1A1A"/>`).join('') + '<circle cx="50" cy="26" r="5" fill="#1A1A1A"/><path d="M46,32 h8 l5,22 h-6 l6,14 h-6 l-7,-12 l-5,13 h-6 l5,-15 h-1 Z" fill="#1A1A1A"/><path d="M47,34 l-8,12 M53,34 l8,10" stroke="#1A1A1A" stroke-width="3.6" stroke-linecap="round"/>' },
-  stopp: { w: 'stopp', d: () => `<path d="M30,3 H70 L97,30 V70 L70,97 H30 L3,70 V30 Z" fill="#FFFFFF" stroke="${OUT}" stroke-width="2"/><path d="M32,8 H68 L92,32 V68 L68,92 H32 L8,68 V32 Z" fill="#C8202F"/><text x="50" y="60" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="29" fill="#FFFFFF" textLength="72" lengthAdjust="spacingAndGlyphs">STOP</text>` },
+  overgang: { w: 'övergångsställe', d: () => svSign100('B3') },
+  stopp: { w: 'stopp', d: () => svSign100('B2') },
   hiss: { w: 'hiss', d: () => R(5, 5, 90, 90, '#1F5FA8', 6, 2) + '<path d="M30,28 l8,-14 l8,14 Z M54,14 h16 l-8,14 Z" fill="#FFFFFF"/><rect x="22" y="33" width="56" height="54" fill="none" stroke="#FFFFFF" stroke-width="4"/>' + pict(36, 69, 0.62, false) + pict(50, 69, 0.62, true) + pict(64, 69, 0.62, false) },
-  cykel: { w: 'cykelbana', d: () => circ(50, 50, 47, '#0B5AA5') + '<circle cx="50" cy="50" r="43.5" fill="none" stroke="#FFFFFF" stroke-width="2"/><g fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="29" cy="60" r="12.5"/><circle cx="71" cy="60" r="12.5"/><path d="M29,60 L41,41 H63 L71,60 M41,41 L51,60 L63,41 M51,60 H71 M41,41 L38,34 H33 M63,41 L61,35 M56,35 H67"/></g>' },
-  buss: { w: 'busshållplats', d: () => R(3, 26, 94, 48, '#0B5AA5', 5, 2) + '<rect x="6.5" y="29.5" width="87" height="41" rx="3" fill="none" stroke="#FFFFFF" stroke-width="1.8"/><path d="M20,36 H82 Q85,36 85,39 V60 H16 L17.5,40 Q18,36 20,36 Z" fill="#FFFFFF"/><g fill="#0B5AA5"><path d="M20,40 h6 v9 h-7 Z"/><rect x="29" y="40" width="9" height="9"/><rect x="41" y="40" width="9" height="9"/><rect x="53" y="40" width="9" height="9"/><rect x="65" y="40" width="9" height="9"/><rect x="77" y="40" width="5" height="9"/></g><circle cx="29" cy="61" r="6" fill="#FFFFFF" stroke="#0B5AA5" stroke-width="2"/><circle cx="70" cy="61" r="6" fill="#FFFFFF" stroke="#0B5AA5" stroke-width="2"/>' },
+  cykel: { w: 'cykelbana', d: () => svSign100('D4') },
+  buss: { w: 'busshållplats', d: () => svSign100('E22') },
   hjalp: { w: 'första hjälpen', d: () => R(5, 5, 90, 90, '#12804A', 6, 2) + '<path d="M40,20 h20 v20 h20 v20 h-20 v20 h-20 v-20 h-20 v-20 h20 Z" fill="#FFFFFF"/>' },
   papper: { w: 'papperskorg', d: () => R(5, 5, 90, 90, '#1F5FA8', 6, 2) + pict(33, 64, 1.05, false) + '<path d="M60,54 h24 l-3.4,34 h-17.2 Z" fill="#FFFFFF"/><path d="M42,43 L58,42" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/><path d="M63,33 l8,-3 l5,6 l-4,8 l-9,-2 Z" fill="#FFFFFF"/>' },
 };

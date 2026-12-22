@@ -2,6 +2,7 @@
  "formTitle": "{unit} : Évaluation {form}",
  "pageInstruction": "Écoute bien les consignes. Fais une partie à la fois.",
  "pageInstructionReaders": "Lis bien chaque consigne. Fais une partie à la fois.",
+ "pageInstructionReaders_math": "Lis bien chaque consigne. Fais une partie à la fois.",
  "keyLabel": "Corrigé",
  "sectionTitle": "Évaluation de la séquence : avant et après",
  "sectionLead": "Deux courtes évaluations sur papier, faites avec des exercices tirés des fiches de la séquence. Donnez l'évaluation A avant de commencer la séquence et l'évaluation B à la fin : vous verrez ce que les élèves ont appris. Chaque partie correspond à une leçon.",

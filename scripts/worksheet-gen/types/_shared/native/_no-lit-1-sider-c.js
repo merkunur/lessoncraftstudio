@@ -18,7 +18,7 @@ const spm = (rng, q, o = {}) => quiz(rng, q, { fs: 18, qs: 18, h: 74, oh: 32, ga
 
 /* ================================================================ G1-718 */
 function setninger({ level, v }, rng) {
-  let h = ''; const S = X.rot(X.deal(B.SETN, 99, 1, 'st'), (v - 1) * 5);
+  let h = ''; const S = X.rot(X.deal(B.SETN, 99, 1, 'st' + level), (v - 1) * 5);
   const les = (n, sz, rh) => { const pos = X.positions(rng, n, 3); return S.slice(0, n).map(([s, w, x], i) => rowCard(i, `<div style="width:310px">${X.t(s, 23)}</div>` + ppick(rng, w, x, pos[i], { sz, calc: 'setbilde:' + s, gap: 12 }), rh)).join(''); };
   if (level === 1) {
     h += X.sec('Les setningen. Sett ring rundt bildet som passer.', () => les(5, 56, 74), { gap: 6 });
@@ -26,9 +26,9 @@ function setninger({ level, v }, rng) {
     h += X.sec('Skriv av setningen. Husk stor bokstav og punktum.', () => X.word1(S[7][0], { h: 58 }) + X.lines(1, { h: 58 }), { gap: 5 });
   } else if (level === 2) {
     const five = S.slice(0, 5), pos = X.positions(rng, 5, 3), low = (s) => s[0].toLowerCase() + s.slice(1);
-    h += X.sec('Hvilken setning er skrevet riktig? Sett ring rundt.', () => five.map(([s], i) => rowCard(i, wpick(rng, s, [low(s), s.slice(0, -1)], pos[i], { fs: 17, h: 40, pad: 9, minW: 190, gap: 8, calc: 'riktig:' + s, cls: 'no-pos' }), 56)).join(''), { gap: 6 });
+    h += X.sec('Hvilken setning er skrevet riktig? Sett ring rundt.', () => five.map(([s], i) => rowCard(i, wpick(rng, s, [low(s), s.slice(0, -1)], pos[i], { fs: five.some(([x]) => x.length > 21) ? 15 : 17, h: 40, pad: five.some(([x]) => x.length > 21) ? 7 : 9, minW: 190, gap: 8, calc: 'riktig:' + s, cls: 'no-pos' }), 56)).join(''), { gap: 6 });
     h += X.sec('Les setningen. Tegn det som står der.', () => X.row(S.slice(5, 7).map(([s]) => X.card(X.col(X.t(s, 20) + `<div data-lc-open="1" style="display:flex">${X.K.drawBox(H2 - 26, 110, '')}</div>`, 6), H2, 160, 'justify-content:center;')).join(''), 10));
-    h += X.sec('Skriv av setningene.', () => S.slice(7, 9).map(([s]) => X.word1(s, { h: 58 })).join(''), { gap: 5 });
+    h += X.sec('Skriv av setningen.', () => X.word1(S[7][0], { h: 58 }) + X.lines(1, { h: 58 }), { gap: 5 });
   } else {
     const U = X.rot(X.deal(B.UTEN, 99, 1, 'ut'), (v - 1) * 2).slice(0, 2);
     h += X.sec('Her er to setninger i hver rute. Skriv dem riktig, med stor bokstav og punktum.', () => U.map((u) => X.card(X.col(X.t(u.map((s) => s.slice(0, -1)).map((s) => s[0].toLowerCase() + s.slice(1)).join(' '), 22) + X.open(u.join(' '), X.lines(2, { w: W - 28, h: 56, write: u.join(' ') }), 'uten:' + u.join('|')), 6), W, 172, 'justify-content:center;padding:0 14px;')).join(''), { gap: 7 });
@@ -53,7 +53,7 @@ function flyt({ level, v }, rng) {
 }
 
 /* ================================================================ G1-967 */
-const BLINK = ['og', 'det', 'på', 'som', 'til', 'var', 'ikke', 'med'], BL = { og: ['so', 'go', 'eg', 'on'], det: ['ted', 'der', 'dat', 'de'], på: ['bå', 'åp', 'pø', 'så'], som: ['sam', 'mos', 'rom', 'so'], til: ['lit', 'tid', 'ti', 'fil'], var: ['rav', 'vår', 'har', 'val'], ikke: ['ikle', 'ekke', 'ille', 'kike'], med: ['dem', 'mel', 'mad', 'ned'] };
+const BLINK = ['og', 'det', 'på', 'som', 'til', 'var', 'ikke', 'med'], BL = { og: ['so', 'go', 'eg', 'on'], det: ['ted', 'der', 'dat', 'de'], på: ['bå', 'åp', 'pø', 'så'], som: ['sam', 'mos', 'rom', 'so'], til: ['lit', 'tid', 'ti', 'fil'], var: ['rav', 'vår', 'har', 'val'], ikke: ['ikle', 'ekke', 'ille', 'kikk'], med: ['dem', 'mel', 'mad', 'ned'] };
 const BSET = [['Mor og Ali er på tur.', ['og', 'på']], ['Det var en rev som sov.', ['Det', 'var', 'som']], ['Jeg har ikke med lue.', ['ikke', 'med']], ['Vi skal til byen med bussen.', ['til', 'med']], ['Pusen var ikke på stolen.', ['var', 'ikke', 'på']], ['Det er en bil som er rosa.', ['Det', 'som']], ['Boka er til mor og far.', ['til', 'og']], ['Han var med på fisketur.', ['var', 'med', 'på']]];
 const BGAP = [['Vi skal _ skolen.', 'til', ['og', 'ikke']], ['Nora _ Leo spiser.', 'og', ['til', 'som']], ['Boka ligger _ benken.', 'på', ['og', 'som']], ['_ er en stor fisk.', 'Det', ['Med', 'Til']], ['Vi har en katt _ heter Pus.', 'som', ['ikke', 'til']], ['Jeg vil _ sove nå.', 'ikke', ['med', 'til']], ['I natt _ det torden.', 'var', ['som', 'til']], ['Vil du ha is _ bær?', 'med', ['det', 'var']]];
 function blinkord({ level, v }, rng) {
@@ -111,7 +111,7 @@ function fabel({ level, v }, rng) {
   if (level === 1) {
     const q = X.rot(F.q, tur).slice(0, 2), pos = X.positions(rng, 2, 2);
     h += X.sec('Hvem eller hva er det? Sett ring rundt bildet.', () => X.row(q.map((x, i) => X.card(X.row(X.num(i) + `<div style="width:150px">${X.p(x[0], 150, 18, { lh: 23 })}</div>` + ppick(rng, x[1], x[2], pos[i], { sz: 50, gap: 8, minW: 58, calc: 'fabel:' + x[0] }), 8), H2, 76, 'padding:0 10px;')).join(''), 10));
-    h += laer((v + 1) % 3); h += X.sec('Tegn det som skjer til slutt.', () => X.draw('', 90), { grow: true });
+    h += laer((v + 1) % 3); h += X.sec('Tegn det som skjer til slutt.', () => X.draw('', 84), { grow: true });
   } else if (level === 2) {
     h += X.sec('Fortell igjen: skriv 1, 2, 3 og 4 i riktig rekkefølge.', () => nummer(rng, F.rekke, 'fabel')); h += laer(v % 3);
     h += X.sec('Fortell fabelen til en annen. Fargelegg ringene.', () => sjekk(['hvem det handler om', 'hva som skjer', 'hva vi lærer'], 50));
@@ -127,13 +127,13 @@ function fabel({ level, v }, rng) {
 function folelser({ level, v }, rng) {
   const F = X.nth(B.FOL, v); let h = '';
   const ORD = ['glad', 'lei seg', 'redd', 'stolt', 'spent', 'skuffet'], has = (q) => q.flat().includes('skuffet');
-  const items = (q, n, w) => { const pos = X.positions(rng, q.length, n); return q.map((x, i) => rowCard(i, `<div style="width:${w}px">${X.p(x[0], w, 19, { lh: 24 })}</div>` + wpick(rng, x[1], x.slice(2, n + 1), pos[i], { fs: 18, h: 36, minW: 74, calc: 'folelse:' + x[0] }), 54)).join(''); };
+  const items = (q, n, w) => { const pos = X.positions(rng, q.length, n); return q.map((x, i) => rowCard(i, `<div style="width:${w}px">${X.p(x[0], w, 19, { lh: 24 })}</div>` + wpick(rng, x[1], x.slice(2, n + 1), pos[i], { fs: 18, h: 36, minW: 74, calc: 'folelse:' + x[0] }), 50)).join(''); };
   if (level < 3) {
     if (has(F.q)) h += X.together(['skuffet']);
-    h += X.sec('Les fortellingen.', () => textCard(F.l, { t: F.t, p: F.p, fs: 21, lh: 31, sz: 92 }));
+    h += X.sec('Les fortellingen.', () => textCard(F.l, { t: F.t, p: F.p, fs: 20, lh: 28, sz: 88 }));
     const navn = F.l[0].match(/Frida|Karim|Mia|Emil|Sara/)[0];
     h += X.sec(`Hvordan har ${navn} det? Sett ring rundt ordet.`, () => items(F.q, level === 1 ? 2 : 3, 320), { gap: 6 });
-    if (level === 1) h += X.sec(`Tegn ansiktet til ${navn} først og til slutt.`, () => X.drawRow(['først', 'til slutt'], 140)); else h += X.sec('Når har du hatt det slik? Tegn, og skriv ordet.', () => X.drawRow(['', ''], 100) + X.row(X.lines(1, { w: H2, h: 52 }) + X.lines(1, { w: H2, h: 52 }), 10), { gap: 6 });
+    if (level === 1) h += X.sec(`Tegn ansiktet til ${navn} først og til slutt.`, () => X.drawRow(['først', 'til slutt'], has(F.q) ? 100 : 124)); else h += X.sec('Når har du hatt det slik? Tegn, og skriv ordet.', () => X.drawRow(['', ''], has(F.q) ? 66 : 94) + X.row(X.lines(1, { w: H2, h: 52 }) + X.lines(1, { w: H2, h: 52 }), 10), { gap: 6 });
   } else {
     h += X.sec('Les ordene. Vis dem med ansiktet.', () => X.row(ORD.map((w) => X.cream(X.t(w, 19, { read: w !== 'skuffet' }), (W - 35) / 6, 44, 'justify-content:center;')).join(''), 7));
     const q = step(B.FOLMER, v, 5, 3, 'fm'); if (has(q)) h = X.together(['skuffet']) + h;
@@ -151,8 +151,8 @@ function skuespill({ level, v }, rng) {
   const box = X.cream(X.col(`<span class="no-t" data-dk-box data-no-read="1" data-no-title="1" style="font-size:21px;line-height:28px;color:${T.teal}">${esc(S.t)}</span>` + S.l.map(([r, s]) => X.row(`<span class="no-t" data-dk-box data-no-role="${esc(r)}" style="font-size:16px;line-height:26px;width:84px;color:${T.teal}">${esc(r)}:</span>` + X.t(s, 19, { style: 'line-height:26px' }), 6)).join(''), 0), W, S.l.length * 26 + 48, 'padding:0 18px;', ' data-no-text="1"');
   h += X.sec('Les skuespillet sammen. Velg hver sin rolle.', () => box);
   const hvem = (q, n) => { const pos = X.positions(rng, q.length, n); return X.grid(q.map(([s, r], i) => X.card(X.col(X.row(X.num(i) + X.t(s, 17), 8) + `<div style="padding-left:28px">${wpick(rng, r, X.deal(S.roller.filter((x) => x !== r), n - 1, v + i, 'r' + s), pos[i], { fs: 17, h: 32, minW: 66, pad: 7, calc: 'rolle:' + s })}</div>`, 4), H2, 74, 'padding:0 10px;')), 2, 6); };
-  const sted = X.sec('Hvor er de? Sett ring rundt svaret.', () => X.card(wpick(rng, S.sted, S.valg.filter((x) => x !== S.sted), v % 3, { fs: 18, h: 36, calc: 'sted:' + S.t }), W, 52, 'justify-content:center;'));
-  if (level === 1) { h += X.sec('Hvem er det? Sett ring rundt navnet.', () => hvem(X.rot(S.q, tur).slice(0, 2), 2)); h += X.sec('Hvem vil du være? Tegn rollen din.', () => X.draw('', 130), { grow: true }); } else if (level === 2) { h += X.sec('Hvem er det? Sett ring rundt navnet.', () => hvem(S.q, 3)); h += sted; } else { h += X.sec('Hvem er det? Sett ring rundt navnet.', () => hvem(X.rot(S.q, 1 + tur).slice(0, 2), 4)); h += sted; h += X.sec('Skriv én linje til i skuespillet. Hvem sier den?', () => X.lines(1, { h: 54 })); }
+  const sted = () => X.sec('Hvor er de? Sett ring rundt svaret.', () => X.card(wpick(rng, S.sted, S.valg.filter((x) => x !== S.sted), v % 3, { fs: 18, h: 36, calc: 'sted:' + S.t }), W, 52, 'justify-content:center;'));
+  if (level === 1) { h += X.sec('Hvem er det? Sett ring rundt navnet.', () => hvem(X.rot(S.q, tur).slice(0, 2), 2)); h += X.sec('Hvem vil du være? Tegn rollen din.', () => X.draw('', 130), { grow: true }); } else if (level === 2) { h += X.sec('Hvem er det? Sett ring rundt navnet.', () => hvem(S.q, 3)); h += sted(); } else { h += X.sec('Hvem er det? Sett ring rundt navnet.', () => hvem(X.rot(S.q, 1 + tur).slice(0, 2), 3)); h += sted(); h += X.sec('Skriv én linje til i skuespillet. Hvem sier den?', () => X.lines(1, { h: 54 })); }
   X.note(`Navnet foran kolon viser hvem som snakker; det leses ikke høyt. Stykket har fire roller og tolv korte replikker${S.l.some((x) => x[0] === 'Alle') ? ', og alle sier linja ved «Alle»' : ''}. Øv i grupper på fire, og spill for hverandre.`);
   return h;
 }

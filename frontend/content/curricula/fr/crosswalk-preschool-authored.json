@@ -1827,6 +1827,37 @@
     }
    ],
    "why": "The child runs, jumps and balances outdoors in different weather, feels its heart beat and says what made it warm."
+  },
+  "K:harvest-festival": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "sorts harvest foods by where they grew: on a tree, in the ground, on a plant"
+  },
+  "K:animals-prepare-for-winter": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.1.M5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells how animals get through the winter: store, sleep or fly away"
+  },
+  "1:my-timeline": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "puts the pictures of the own life in order on a timeline"
   }
  }
 }

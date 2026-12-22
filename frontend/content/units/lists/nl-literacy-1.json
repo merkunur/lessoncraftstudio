@@ -113,7 +113,8 @@
      "kind": "existing",
      "types": [
       "G1-312"
-     ]
+     ],
+     "hint": "thema rond het huis, niveau 1 (kom, pen, mes): de leerkracht zegt het woord, het kind hakt"
     },
     {
      "point": "1:letter-sound-intro",
@@ -166,8 +167,8 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Letters leren groep 3: oo, n, p, t, ee, b, oe, a | Lessen",
-   "metaDescription": "{L} lessen in {W} weken aanvankelijk lezen: acht nieuwe letters, de woordjes de, een, het en ziet, plakken en lezen, en zelf woorden bouwen met letters.",
-   "weeks": 3,
+   "metaDescription": "{L} lessen in {W} weken aanvankelijk lezen: acht nieuwe letters, de woordjes de, een en het in één keer lezen, en woorden hakken en plakken met vakjes.",
+   "weeks": 2,
    "points": [
     {
      "point": "1:letter-sound-intro",
@@ -205,20 +206,21 @@
      "slo": "L5",
      "kind": "existing",
      "types": [
-      "K-389",
       "K-392"
-     ]
+     ],
+     "hint": "woorden de, een en het, niveau 1; de andere woordjes op het blad alleen bekijken"
     },
     {
      "point": "1:phoneme-boxes",
-     "id": "plakken-en-lezen-welk-plaatje-hoort-erbij",
-     "title": "Plakken en lezen: welk plaatje hoort erbij?",
+     "id": "hakken-en-plakken-nog-een-keer",
+     "title": "Hakken en plakken: nog een keer met vakjes",
      "line": "K6.B",
      "slo": "L5",
      "kind": "existing",
      "types": [
-      "G1-314"
-     ]
+      "G1-312"
+     ],
+     "hint": "thema rond het huis, niveau 2; plaatjes met twee medeklinkers naast elkaar alleen op het gehoor"
     },
     {
      "point": "1:letter-sound-intro",
@@ -246,18 +248,6 @@
      ],
      "from": [
       "de"
-     ]
-    },
-    {
-     "point": "K:cvc-build",
-     "id": "woorden-bouwen-met-letters",
-     "title": "Woorden bouwen met letters",
-     "line": "K6.B",
-     "slo": "L5 T3",
-     "kind": "existing",
-     "types": [
-      "K-231",
-      "K-224"
      ]
     }
    ]
@@ -308,7 +298,8 @@
      "types": [
       "K-290",
       "K-284"
-     ]
+     ],
+     "hint": "K-290 thema lichaam, niveau 1 (oog, voet, hand); K-284 thema klas of huisdieren, niveau 1; overtrekken mag ook met letters die nog niet geleerd zijn"
     },
     {
      "point": "1:finger-spaces-neat-printing",
@@ -365,18 +356,6 @@
      ]
     },
     {
-     "point": "1:word-families-syllable-reading",
-     "id": "mkm-woorden-lezen-in-rijtjes",
-     "title": "Mkm-woorden lezen in rijtjes",
-     "line": "K2.A",
-     "slo": "L5",
-     "kind": "existing",
-     "types": [
-      "G1-330",
-      "G1-306"
-     ]
-    },
-    {
      "point": "1:letter-sound-intro",
      "id": "de-letters-o-en-l",
      "title": "De letters o en l",
@@ -405,6 +384,19 @@
      ]
     },
     {
+     "point": "1:word-families-syllable-reading",
+     "id": "mkm-woorden-lezen-in-rijtjes",
+     "title": "Mkm-woorden lezen in rijtjes",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "existing",
+     "types": [
+      "G1-330",
+      "G1-306"
+     ],
+     "hint": "niveau 1; jas samen lezen (de j komt in de volgende letterreeks)"
+    },
+    {
      "point": "1:rhyming",
      "id": "rijmwoorden-lezen-en-schrijven",
      "title": "Rijmwoorden lezen en schrijven",
@@ -414,7 +406,8 @@
      "types": [
       "G1-309",
       "G1-343"
-     ]
+     ],
+     "hint": "niveau 1: rijmen op het gehoor; trap, fles en glas samen schrijven"
     },
     {
      "point": "K:words-one-letter-apart",
@@ -521,7 +514,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Tweetekenklanken groep 3: ui, ou, eu, ei, au | Lessen",
-   "metaDescription": "{L} lessen in {W} weken: de laatste letters en tweetekenklanken van groep 3, klanken die op elkaar lijken, korte en lange klanken en woorden met oe, ui en oo lezen.",
+   "metaDescription": "{L} lessen in {W} weken: de laatste letters en tweetekenklanken van groep 3, woorden bouwen, klanken die op elkaar lijken en korte en lange klanken.",
    "weeks": 3,
    "points": [
     {
@@ -553,6 +546,20 @@
      ]
     },
     {
+     "point": "K:cvc-build",
+     "id": "woorden-bouwen-met-letters",
+     "title": "Woorden bouwen met letters",
+     "line": "K6.B",
+     "slo": "L5 T3",
+     "kind": "existing",
+     "types": [
+      "K-231",
+      "K-224",
+      "G1-332"
+     ],
+     "hint": "na de letters g en ui; G1-332 is lezen en kleuren met drie klanken"
+    },
+    {
      "point": "1:digraphs",
      "id": "tweetekenklanken-oe-ui-of-oo",
      "title": "Tweetekenklanken: oe, ui of oo?",
@@ -562,7 +569,8 @@
      "types": [
       "G1-380",
       "G1-392"
-     ]
+     ],
+     "hint": "niveau 1 en 2: één klank kiezen bij het plaatje; woorden met ng, ch of twee lettergrepen samen"
     },
     {
      "point": "1:letter-sound-intro",
@@ -630,7 +638,8 @@
      "kind": "existing",
      "types": [
       "K-324"
-     ]
+     ],
+     "hint": "thema boerderijdieren, niveau 1 (kip, kat, koe, geit, uil)"
     }
    ]
   },
@@ -654,7 +663,8 @@
      "types": [
       "G1-301",
       "G1-303"
-     ]
+     ],
+     "hint": "thema boerderijdieren, niveau 1 en 2 (kip, kat, koe, haan, geit, hen, uil)"
     },
     {
      "point": "1:spell-picture-words",
@@ -666,7 +676,8 @@
      "types": [
       "G1-258",
       "G1-259"
-     ]
+     ],
+     "hint": "thema boerderijdieren, niveau 1 en 2"
     },
     {
      "point": "1:add-change-take-away-a-sound",
@@ -701,91 +712,116 @@
      "types": [
       "G1-260",
       "G1-291"
-     ]
+     ],
+     "hint": "thema boerderijdieren; G1-260 niveau 1, G1-291 niveau 1 en 2; niveau 3 bestaat in dit thema niet"
     }
    ]
   },
   {
-   "id": "nl1-taal-zinnen-lezen",
-   "slug": "zinnen-lezen-en-doen-groep-3",
-   "title": "Zinnen lezen en doen",
+   "id": "nl1-taal-medeklinkers-bij-elkaar",
+   "slug": "twee-medeklinkers-mmkm-mkmm-sch-ng-nk-groep-3",
+   "title": "Medeklinkers: stop, kast, school, ring, nacht en hond",
    "grade": "1",
    "subject": "literacy",
-   "metaTitle": "Zinnen lezen groep 3: lees, doe en vul aan | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken: zinnen lezen en kleuren, waar of niet waar, het goede woord in de zin, husselzinnen en vraagwoorden, met oefeningen op papier en scherm.",
-   "weeks": 2,
+   "metaTitle": "Spelling groep 3: mmkm, sch, ng, nk, ch, d en b | Lessen",
+   "metaDescription": "{L} lessen in {W} weken: twee medeklinkers vooraan of achteraan, melk en arm, sch, ng en nk, woorden met ch en woorden als hond en web lezen.",
+   "weeks": 4,
    "points": [
     {
-     "point": "1:read-and-follow",
-     "id": "lees-en-kleur-lees-en-omcirkel",
-     "title": "Lees en kleur, lees en omcirkel",
-     "line": "K2.A",
-     "slo": "L5 L2",
-     "kind": "existing",
+     "point": "1:blends-start",
+     "id": "twee-medeklinkers-vooraan-stoel-krab-vlag",
+     "title": "Twee medeklinkers vooraan: stoel, krab, vlag",
+     "line": "K6.B",
+     "slo": "L5 T3",
+     "kind": "sibling",
      "types": [
-      "G1-338",
-      "G1-251"
+      "G1-493"
+     ],
+     "from": [
+      "en",
+      "de"
      ]
     },
     {
-     "point": "1:cloze",
-     "id": "welk-woord-past-in-de-zin",
-     "title": "Welk woord past in de zin?",
-     "line": "K2.A",
-     "slo": "L5",
-     "kind": "existing",
+     "point": "1:blends-end",
+     "id": "twee-medeklinkers-achteraan-kast-tent-lamp",
+     "title": "Twee medeklinkers achteraan: kast, tent, lamp",
+     "line": "K6.B",
+     "slo": "L5 T3",
+     "kind": "sibling",
      "types": [
-      "G1-350",
-      "G1-368"
+      "G1-591"
+     ],
+     "from": [
+      "en"
      ]
     },
     {
-     "point": "1:read-and-follow",
-     "id": "waar-of-niet-waar-lees-en-controleer",
-     "title": "Waar of niet waar? Lees en controleer",
-     "line": "K2.A",
-     "slo": "L5",
-     "kind": "existing",
-     "types": [
-      "G1-341",
-      "G1-308"
-     ]
-    },
-    {
-     "point": "1:unscramble-sentence",
-     "id": "husselzinnen-zet-de-woorden-goed",
-     "title": "Husselzinnen: zet de woorden goed",
-     "line": "K6.A",
-     "slo": "T2",
-     "kind": "existing",
-     "types": [
-      "G1-282",
-      "G1-249"
-     ]
-    },
-    {
-     "point": "1:question-words",
-     "id": "wie-wat-of-waar",
-     "title": "Wie, wat of waar?",
-     "line": "K2.A",
-     "slo": "L3 T2",
-     "kind": "existing",
-     "types": [
-      "G1-353",
-      "G1-373"
-     ]
-    },
-    {
-     "point": "1:cloze",
-     "id": "zinnen-aanvullen",
-     "title": "Zinnen aanvullen",
+     "point": "1:word-families-syllable-reading",
+     "id": "lezen-stap-kast-en-plant",
+     "title": "Lezen: stap, kast en plant",
      "line": "K2.A",
      "slo": "L5",
      "kind": "existing",
      "types": [
-      "G1-367",
-      "G1-366"
-     ]
+      "G1-333",
+      "G1-314"
+     ],
+     "hint": "G1-314 thema keuken"
+    },
+    {
+     "point": "1:melk-arm-words",
+     "id": "melk-arm-en-wolk-je-hoort-meer",
+     "title": "Melk, arm en wolk: je hoort meer dan je schrijft",
+     "line": "K6.B",
+     "slo": "T3",
+     "kind": "needs",
+     "needs": "nl-literacy-16"
+    },
+    {
+     "point": "1:sch-words",
+     "id": "school-schaap-en-schrift",
+     "title": "School, schaap en schrift",
+     "line": "K6.B",
+     "slo": "T3 L5",
+     "kind": "needs",
+     "needs": "nl-literacy-17"
+    },
+    {
+     "point": "1:ng-and-nk",
+     "id": "ring-of-bank-woorden-met-ng-en",
+     "title": "Ring of bank? Woorden met ng en nk",
+     "line": "K6.B",
+     "slo": "T3 L5",
+     "kind": "needs",
+     "needs": "nl-literacy-18"
+    },
+    {
+     "point": "1:ch-words",
+     "id": "lach-nacht-en-licht-woorden-met-ch",
+     "title": "Lach, nacht en licht: woorden met ch",
+     "line": "K6.B",
+     "slo": "L5 T3",
+     "kind": "needs",
+     "needs": "nl-literacy-54"
+    },
+    {
+     "point": "1:final-d-words",
+     "id": "hond-en-paard-je-hoort-t-je",
+     "title": "Hond en paard: je hoort t, je ziet d",
+     "line": "K6.B",
+     "slo": "L5 T3",
+     "kind": "needs",
+     "needs": "nl-literacy-55"
+    },
+    {
+     "point": "1:final-b-words",
+     "id": "krab-en-web-je-hoort-p-je",
+     "title": "Krab en web: je hoort p, je ziet b",
+     "line": "K6.B",
+     "slo": "L5 T3",
+     "kind": "needs",
+     "needs": "nl-literacy-56"
     }
    ]
   },
@@ -858,87 +894,8 @@
      "types": [
       "G1-262",
       "G1-245"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "nl1-taal-medeklinkers-bij-elkaar",
-   "slug": "twee-medeklinkers-mmkm-mkmm-sch-ng-nk-groep-3",
-   "title": "Medeklinkers bij elkaar: stop, kast, school en ring",
-   "grade": "1",
-   "subject": "literacy",
-   "metaTitle": "Spelling groep 3: mmkm, mkmm, sch, ng, nk | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken lezen en schrijven van woorden met twee medeklinkers vooraan of achteraan, melk en arm, woorden met sch en woorden met ng en nk.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "1:blends-start",
-     "id": "twee-medeklinkers-vooraan-stoel-krab-vlag",
-     "title": "Twee medeklinkers vooraan: stoel, krab, vlag",
-     "line": "K6.B",
-     "slo": "L5 T3",
-     "kind": "sibling",
-     "types": [
-      "G1-493"
      ],
-     "from": [
-      "en",
-      "de"
-     ]
-    },
-    {
-     "point": "1:blends-end",
-     "id": "twee-medeklinkers-achteraan-kast-tent-eend",
-     "title": "Twee medeklinkers achteraan: kast, tent, eend",
-     "line": "K6.B",
-     "slo": "L5 T3",
-     "kind": "sibling",
-     "types": [
-      "G1-591"
-     ],
-     "from": [
-      "en"
-     ]
-    },
-    {
-     "point": "1:word-families-syllable-reading",
-     "id": "lezen-stap-kast-en-plant",
-     "title": "Lezen: stap, kast en plant",
-     "line": "K2.A",
-     "slo": "L5",
-     "kind": "existing",
-     "types": [
-      "G1-333",
-      "G1-332"
-     ]
-    },
-    {
-     "point": "1:melk-arm-words",
-     "id": "melk-arm-en-wolk-je-hoort-meer",
-     "title": "Melk, arm en wolk: je hoort meer dan je schrijft",
-     "line": "K6.B",
-     "slo": "T3",
-     "kind": "needs",
-     "needs": "nl-literacy-16"
-    },
-    {
-     "point": "1:sch-words",
-     "id": "school-schaap-en-schrift",
-     "title": "School, schaap en schrift",
-     "line": "K6.B",
-     "slo": "T3 L5",
-     "kind": "needs",
-     "needs": "nl-literacy-17"
-    },
-    {
-     "point": "1:ng-and-nk",
-     "id": "ring-of-bank-woorden-met-ng-en",
-     "title": "Ring of bank? Woorden met ng en nk",
-     "line": "K6.B",
-     "slo": "T3 L5",
-     "kind": "needs",
-     "needs": "nl-literacy-18"
+     "hint": "thema boerderijdieren; veulen, kuiken, kalkoen en varken samen lezen"
     }
    ]
   },
@@ -948,8 +905,8 @@
    "title": "Haai, beer en leeuw: klanken die samen horen",
    "grade": "1",
    "subject": "literacy",
-   "metaTitle": "Groep 3: aai, ooi, oei, eer, oor, eur, eeuw | Lessen",
-   "metaDescription": "{L} lessen in {W} weken lezen en schrijven van woorden met aai, ooi en oei, met eer, oor en eur en met eeuw, ieuw en uw, en vlot lezen van kleine woordjes.",
+   "metaTitle": "Groep 3: aai, ooi, oei, eer, eeuw, auw, ouw | Lessen",
+   "metaDescription": "{L} lessen in {W} weken lezen en schrijven: aai, ooi en oei, eer, oor en eur, eeuw, ieuw en uw, blauw en vrouw lezen, en kleine woordjes vlot lezen.",
    "weeks": 2,
    "points": [
     {
@@ -978,6 +935,15 @@
      "slo": "T3 L5",
      "kind": "needs",
      "needs": "nl-literacy-21"
+    },
+    {
+     "point": "1:auw-ouw-words",
+     "id": "blauw-en-vrouw-woorden-met-auw-en",
+     "title": "Blauw en vrouw: woorden met auw en ouw",
+     "line": "K6.B",
+     "slo": "L5 T3",
+     "kind": "needs",
+     "needs": "nl-literacy-57"
     },
     {
      "point": "1:flash-words",
@@ -1091,11 +1057,11 @@
   {
    "id": "nl1-taal-twee-lettergrepen",
    "slug": "woorden-met-twee-lettergrepen-lezen-groep-3",
-   "title": "Woorden met twee lettergrepen",
+   "title": "Lange woorden: twee lettergrepen en vaste stukjes",
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Lettergrepen groep 3: lange woorden lezen | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken: woorden in lettergrepen verdelen, de klinker in elke lettergreep, lettergrepen plakken, samenstellingen, en bakker, moeder en water lezen.",
+   "metaDescription": "{L} lessen in {W} weken: lettergrepen verdelen en plakken, voet-bal, bakker en water lezen, en vaste stukjes als be, ge, ver, je, ig en lijk herkennen.",
    "weeks": 3,
    "points": [
     {
@@ -1108,7 +1074,8 @@
      "types": [
       "G1-305",
       "G1-325"
-     ]
+     ],
+     "hint": "thema dieren; de woorden samen lezen en klappen"
     },
     {
      "point": "1:syllable-vowel",
@@ -1119,7 +1086,8 @@
      "kind": "existing",
      "types": [
       "G1-329"
-     ]
+     ],
+     "hint": "thema dieren; de woorden samen lezen en klappen"
     },
     {
      "point": "1:syllables-split",
@@ -1131,7 +1099,8 @@
      "types": [
       "G1-326",
       "G1-327"
-     ]
+     ],
+     "hint": "thema dieren; de woorden samen lezen en klappen"
     },
     {
      "point": "1:word-families-syllable-reading",
@@ -1143,7 +1112,8 @@
      "types": [
       "G1-331",
       "G1-334"
-     ]
+     ],
+     "hint": "thema dieren; de woorden samen lezen en klappen"
     },
     {
      "point": "1:compound-and-two-part-words",
@@ -1167,6 +1137,104 @@
      "slo": "L5",
      "kind": "needs",
      "needs": "nl-literacy-22"
+    },
+    {
+     "point": "1:be-ge-ver-je-ig-lijk",
+     "id": "begin-huisje-jarig-stukjes-die-je",
+     "title": "Begin, huisje, jarig: stukjes die je vaak leest",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "needs",
+     "needs": "nl-literacy-58"
+    }
+   ]
+  },
+  {
+   "id": "nl1-taal-zinnen-lezen",
+   "slug": "zinnen-lezen-en-doen-groep-3",
+   "title": "Zinnen lezen en doen",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Zinnen lezen groep 3: lees, doe en vul aan | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken: zinnen lezen en kleuren, waar of niet waar, het goede woord in de zin, husselzinnen en vraagwoorden, met oefeningen op papier en scherm.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:read-and-follow",
+     "id": "lees-en-kleur-lees-en-omcirkel",
+     "title": "Lees en kleur, lees en omcirkel",
+     "line": "K2.A",
+     "slo": "L5 L2",
+     "kind": "existing",
+     "types": [
+      "G1-338",
+      "G1-251"
+     ],
+     "hint": "thema boerderijdieren; G1-251 boerderijdieren in zwart-wit"
+    },
+    {
+     "point": "1:cloze",
+     "id": "welk-woord-past-in-de-zin",
+     "title": "Welk woord past in de zin?",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "existing",
+     "types": [
+      "G1-350",
+      "G1-368"
+     ]
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "waar-of-niet-waar-lees-en-controleer",
+     "title": "Waar of niet waar? Lees en controleer",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "existing",
+     "types": [
+      "G1-341",
+      "G1-308"
+     ],
+     "hint": "thema boerderijdieren"
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "id": "husselzinnen-zet-de-woorden-goed",
+     "title": "Husselzinnen: zet de woorden goed",
+     "line": "K6.A",
+     "slo": "T2",
+     "kind": "existing",
+     "types": [
+      "G1-282",
+      "G1-249"
+     ],
+     "hint": "thema boerderijdieren"
+    },
+    {
+     "point": "1:question-words",
+     "id": "wie-wat-of-waar",
+     "title": "Wie, wat of waar?",
+     "line": "K2.A",
+     "slo": "L3 T2",
+     "kind": "existing",
+     "types": [
+      "G1-353",
+      "G1-373"
+     ]
+    },
+    {
+     "point": "1:cloze",
+     "id": "zinnen-aanvullen",
+     "title": "Zinnen aanvullen",
+     "line": "K2.A",
+     "slo": "L5",
+     "kind": "existing",
+     "types": [
+      "G1-367",
+      "G1-366",
+      "K-389"
+     ],
+     "hint": "K-389 met de woorden de, een en het: hoofdletters zijn nu bekend"
     }
    ]
   },
@@ -1415,12 +1483,12 @@
    "nl1-taal-luisteren-en-vertellen",
    "nl1-taal-laatste-letters",
    "nl1-taal-woorden-opschrijven",
-   "nl1-taal-zinnen-lezen",
-   "nl1-taal-hoofdletters-en-alfabet",
    "nl1-taal-medeklinkers-bij-elkaar",
+   "nl1-taal-hoofdletters-en-alfabet",
    "nl1-taal-haai-beer-leeuw",
    "nl1-taal-verhalen-lezen",
    "nl1-taal-twee-lettergrepen",
+   "nl1-taal-zinnen-lezen",
    "nl1-taal-woorden-en-betekenis",
    "nl1-taal-weetjes-lezen",
    "nl1-taal-zelf-schrijven"

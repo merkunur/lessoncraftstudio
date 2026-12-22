@@ -2203,8 +2203,8 @@
    "stuck": "Läs raden för barnet. Fråga: ”Kan någon skada sig om man gör så? Vad är säkrare?”"
   },
   "3:water-cycle": {
-   "say": "”Vattnet på jorden går runt, runt. Läs orden i listan och skriv varje ord vid rätt siffra på bilden.”",
-   "first": "Fråga: ”Vart tar vattenpölen vägen? Vad händer när molnen blir tunga?” Läs orden: avdunstning, kondensation, nederbörd, uppsamling. Låt klassen förklara nederbörd med egna ord.",
+   "say": "”Vattnet på jorden går runt, runt. Läs orden i rutan och skriv dem på raden med rätt siffra.”",
+   "first": "Fråga: ”Vart tar vattenpölen vägen? Vad händer när molnen blir tunga?” Läs orden: avdunstning, kondensation, nederbörd, vattnet samlas. Låt klassen förklara nederbörd med egna ord.",
    "stuck": "Barnet följer pilarna på bilden. Uppåt från vattnet: avdunstning. Moln bildas: kondensation. Regn eller snö: nederbörd."
   },
   "3:life-in-a-lake": {

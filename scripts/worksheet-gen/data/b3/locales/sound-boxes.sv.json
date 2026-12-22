@@ -9,7 +9,6 @@
     "asparagus",
     "ballerina",
     "balloon",
-    "barrette",
     "bat",
     "beetle",
     "blocks",
@@ -73,17 +72,16 @@
     "sofa",
     "stairs",
     "stapler",
-    "strawberry",
     "subway",
     "swimsuit",
     "tablet",
-    "tailor",
     "teapot",
     "thumb",
     "toad",
     "water",
     "watermelon",
-    "whistle"
+    "whistle",
+    "beanie"
   ],
   "exclude": [
     "angry",
@@ -240,7 +238,45 @@
     "writing",
     "x-ray",
     "xylophone",
-    "yellow"
+    "yellow",
+    "cake",
+    "eagle",
+    "cherry",
+    "peach",
+    "peas",
+    "strawberry",
+    "toothbrush",
+    "barrette",
+    "raccoon",
+    "closet",
+    "curtains",
+    "desk",
+    "iron",
+    "nightstand",
+    "table",
+    "wardrobe",
+    "tart",
+    "starfish",
+    "hornbill",
+    "cardinal",
+    "bear",
+    "map",
+    "chimney",
+    "globe",
+    "cross",
+    "blackberry",
+    "persimmon",
+    "nurse",
+    "cricket",
+    "gardener",
+    "tailor",
+    "envelope",
+    "heptagon",
+    "pentagon",
+    "cards",
+    "parsnip",
+    "cheetah",
+    "rhinoceros"
   ],
   "bank": {
     "balloon": [
@@ -252,24 +288,6 @@
         "ll",
         "o",
         "ng"
-      ]
-    ],
-    "cake": [
-      [
-        "t",
-        "å",
-        "r"
-      ],
-      [
-        "t",
-        "a"
-      ]
-    ],
-    "eagle": [
-      [
-        "ö",
-        "r",
-        "n"
       ]
     ],
     "flag": [
@@ -475,19 +493,6 @@
         "t"
       ]
     ],
-    "cherry": [
-      [
-        "k",
-        "ö",
-        "r",
-        "s"
-      ],
-      [
-        "b",
-        "ä",
-        "r"
-      ]
-    ],
     "corn": [
       [
         "m",
@@ -631,21 +636,6 @@
         "a"
       ]
     ],
-    "peach": [
-      [
-        "p",
-        "e",
-        "r"
-      ],
-      [
-        "s",
-        "i"
-      ],
-      [
-        "k",
-        "a"
-      ]
-    ],
     "pear": [
       [
         "p",
@@ -655,17 +645,6 @@
         "r",
         "o",
         "n"
-      ]
-    ],
-    "peas": [
-      [
-        "ä",
-        "r"
-      ],
-      [
-        "t",
-        "o",
-        "r"
       ]
     ],
     "pepper": [
@@ -769,22 +748,6 @@
         "k"
       ]
     ],
-    "strawberry": [
-      [
-        "j",
-        "o",
-        "r",
-        "d"
-      ],
-      [
-        "g",
-        "u"
-      ],
-      [
-        "bb",
-        "e"
-      ]
-    ],
     "tomato": [
       [
         "t",
@@ -794,24 +757,6 @@
         "m",
         "a",
         "t"
-      ]
-    ],
-    "toothbrush": [
-      [
-        "t",
-        "a",
-        "n",
-        "d"
-      ],
-      [
-        "b",
-        "o",
-        "r",
-        "s"
-      ],
-      [
-        "t",
-        "e"
       ]
     ],
     "water": [
@@ -1177,22 +1122,6 @@
         "e"
       ]
     ],
-    "barrette": [
-      [
-        "h",
-        "å",
-        "r"
-      ],
-      [
-        "s",
-        "p",
-        "ä"
-      ],
-      [
-        "nn",
-        "e"
-      ]
-    ],
     "belt": [
       [
         "b",
@@ -1275,9 +1204,9 @@
     ],
     "headband": [
       [
-        "p",
-        "a",
-        "nn"
+        "h",
+        "å",
+        "r"
       ],
       [
         "b",
@@ -1663,21 +1592,6 @@
         "n"
       ]
     ],
-    "raccoon": [
-      [
-        "t",
-        "v",
-        "ä",
-        "tt"
-      ],
-      [
-        "b",
-        "j",
-        "ö",
-        "r",
-        "n"
-      ]
-    ],
     "reindeer": [
       [
         "r",
@@ -1824,22 +1738,6 @@
         "a"
       ]
     ],
-    "closet": [
-      [
-        "g",
-        "a",
-        "r"
-      ],
-      [
-        "d",
-        "e"
-      ],
-      [
-        "r",
-        "o",
-        "b"
-      ]
-    ],
     "comb": [
       [
         "k",
@@ -1865,22 +1763,6 @@
         "pp"
       ]
     ],
-    "curtains": [
-      [
-        "g",
-        "a",
-        "r"
-      ],
-      [
-        "d",
-        "i"
-      ],
-      [
-        "n",
-        "e",
-        "r"
-      ]
-    ],
     "cushion": [
       [
         "k",
@@ -1889,21 +1771,6 @@
       [
         "dd",
         "e"
-      ]
-    ],
-    "desk": [
-      [
-        "s",
-        "k",
-        "r",
-        "i",
-        "v"
-      ],
-      [
-        "b",
-        "o",
-        "r",
-        "d"
       ]
     ],
     "dishwasher": [
@@ -2076,21 +1943,6 @@
         "ng"
       ]
     ],
-    "iron": [
-      [
-        "s",
-        "t",
-        "r",
-        "y",
-        "k"
-      ],
-      [
-        "j",
-        "ä",
-        "r",
-        "n"
-      ]
-    ],
     "kettle": [
       [
         "v",
@@ -2184,25 +2036,6 @@
         "m",
         "o",
         "pp"
-      ]
-    ],
-    "nightstand": [
-      [
-        "n",
-        "a",
-        "tt"
-      ],
-      [
-        "d",
-        "u",
-        "k",
-        "s"
-      ],
-      [
-        "b",
-        "o",
-        "r",
-        "d"
       ]
     ],
     "pan": [
@@ -2348,14 +2181,6 @@
         "s"
       ]
     ],
-    "table": [
-      [
-        "b",
-        "o",
-        "r",
-        "d"
-      ]
-    ],
     "telephone": [
       [
         "t",
@@ -2428,22 +2253,6 @@
         "s"
       ]
     ],
-    "wardrobe": [
-      [
-        "g",
-        "a",
-        "r"
-      ],
-      [
-        "d",
-        "e"
-      ],
-      [
-        "r",
-        "o",
-        "b"
-      ]
-    ],
     "window": [
       [
         "f",
@@ -2476,17 +2285,6 @@
       ],
       [
         "l",
-        "a"
-      ]
-    ],
-    "tart": [
-      [
-        "t",
-        "å",
-        "r"
-      ],
-      [
-        "t",
         "a"
       ]
     ],
@@ -2681,21 +2479,6 @@
         "l"
       ]
     ],
-    "starfish": [
-      [
-        "sj",
-        "ö"
-      ],
-      [
-        "stj",
-        "ä",
-        "r"
-      ],
-      [
-        "n",
-        "a"
-      ]
-    ],
     "sun": [
       [
         "s",
@@ -2723,29 +2506,6 @@
         "g"
       ]
     ],
-    "hornbill": [
-      [
-        "n",
-        "ä",
-        "s"
-      ],
-      [
-        "h",
-        "o",
-        "r",
-        "n",
-        "s"
-      ],
-      [
-        "f",
-        "å"
-      ],
-      [
-        "g",
-        "e",
-        "l"
-      ]
-    ],
     "ostrich": [
       [
         "s",
@@ -2768,22 +2528,6 @@
       [
         "g",
         "e",
-        "l"
-      ]
-    ],
-    "cardinal": [
-      [
-        "k",
-        "a",
-        "r"
-      ],
-      [
-        "d",
-        "i"
-      ],
-      [
-        "n",
-        "a",
         "l"
       ]
     ],
@@ -3100,15 +2844,6 @@
         "t"
       ]
     ],
-    "bear": [
-      [
-        "b",
-        "j",
-        "ö",
-        "r",
-        "n"
-      ]
-    ],
     "binoculars": [
       [
         "k",
@@ -3270,17 +3005,6 @@
         "ck"
       ]
     ],
-    "map": [
-      [
-        "k",
-        "a",
-        "r"
-      ],
-      [
-        "t",
-        "a"
-      ]
-    ],
     "mountain": [
       [
         "b",
@@ -3333,20 +3057,6 @@
       ],
       [
         "a"
-      ]
-    ],
-    "chimney": [
-      [
-        "s",
-        "k",
-        "o",
-        "r"
-      ],
-      [
-        "s",
-        "t",
-        "e",
-        "n"
       ]
     ],
     "church": [
@@ -3552,20 +3262,6 @@
         "m",
         "a",
         "pp"
-      ]
-    ],
-    "globe": [
-      [
-        "j",
-        "o",
-        "r",
-        "d"
-      ],
-      [
-        "g",
-        "l",
-        "o",
-        "b"
       ]
     ],
     "glue": [
@@ -4014,14 +3710,6 @@
         "d"
       ]
     ],
-    "cross": [
-      [
-        "k",
-        "o",
-        "r",
-        "s"
-      ]
-    ],
     "daffodil": [
       [
         "p",
@@ -4463,20 +4151,6 @@
         "s"
       ]
     ],
-    "blackberry": [
-      [
-        "b",
-        "j",
-        "ö",
-        "r",
-        "n"
-      ],
-      [
-        "b",
-        "ä",
-        "r"
-      ]
-    ],
     "cranberry": [
       [
         "t",
@@ -4514,22 +4188,6 @@
       [
         "r",
         "i",
-        "n"
-      ]
-    ],
-    "persimmon": [
-      [
-        "p",
-        "e",
-        "r"
-      ],
-      [
-        "s",
-        "i"
-      ],
-      [
-        "m",
-        "o",
         "n"
       ]
     ],
@@ -4680,28 +4338,6 @@
         "n"
       ]
     ],
-    "nurse": [
-      [
-        "sj",
-        "u",
-        "k"
-      ],
-      [
-        "s",
-        "k",
-        "ö"
-      ],
-      [
-        "t",
-        "e",
-        "r",
-        "s"
-      ],
-      [
-        "k",
-        "a"
-      ]
-    ],
     "scrubs": [
       [
         "sj",
@@ -4823,17 +4459,6 @@
         "t",
         "i",
         "ng"
-      ]
-    ],
-    "cricket": [
-      [
-        "s",
-        "y",
-        "r"
-      ],
-      [
-        "s",
-        "a"
       ]
     ],
     "millipede": [
@@ -5379,34 +5004,6 @@
         "t"
       ]
     ],
-    "gardener": [
-      [
-        "t",
-        "r",
-        "ä",
-        "d"
-      ],
-      [
-        "g",
-        "å",
-        "r",
-        "d",
-        "s"
-      ],
-      [
-        "m",
-        "ä",
-        "s"
-      ],
-      [
-        "t",
-        "a"
-      ],
-      [
-        "r",
-        "e"
-      ]
-    ],
     "janitor": [
       [
         "v",
@@ -5487,22 +5084,6 @@
         "l",
         "o",
         "t"
-      ]
-    ],
-    "tailor": [
-      [
-        "s",
-        "ö"
-      ],
-      [
-        "mm",
-        "e",
-        "r",
-        "s"
-      ],
-      [
-        "k",
-        "a"
       ]
     ],
     "veterinarian": [
@@ -5730,18 +5311,6 @@
         "r"
       ]
     ],
-    "envelope": [
-      [
-        "k",
-        "u"
-      ],
-      [
-        "v",
-        "e",
-        "r",
-        "t"
-      ]
-    ],
     "letter": [
       [
         "b",
@@ -5886,22 +5455,6 @@
         "b"
       ]
     ],
-    "heptagon": [
-      [
-        "sj",
-        "u"
-      ],
-      [
-        "h",
-        "ö",
-        "r"
-      ],
-      [
-        "n",
-        "i",
-        "ng"
-      ]
-    ],
     "parallelogram": [
       [
         "p",
@@ -5924,23 +5477,6 @@
         "r",
         "a",
         "m"
-      ]
-    ],
-    "pentagon": [
-      [
-        "f",
-        "e",
-        "m"
-      ],
-      [
-        "h",
-        "ö",
-        "r"
-      ],
-      [
-        "n",
-        "i",
-        "ng"
       ]
     ],
     "pyramid": [
@@ -6206,14 +5742,6 @@
         "l"
       ]
     ],
-    "cards": [
-      [
-        "k",
-        "o",
-        "r",
-        "t"
-      ]
-    ],
     "crayons": [
       [
         "k",
@@ -6393,27 +5921,6 @@
         "l",
         "ö",
         "k"
-      ]
-    ],
-    "parsnip": [
-      [
-        "p",
-        "a",
-        "l",
-        "s"
-      ],
-      [
-        "t",
-        "e",
-        "r"
-      ],
-      [
-        "n",
-        "a",
-        "ck"
-      ],
-      [
-        "a"
       ]
     ],
     "radish": [
@@ -6646,18 +6153,6 @@
         "n"
       ]
     ],
-    "cheetah": [
-      [
-        "g",
-        "e"
-      ],
-      [
-        "p",
-        "a",
-        "r",
-        "d"
-      ]
-    ],
     "gazelle": [
       [
         "g",
@@ -6719,23 +6214,6 @@
         "r"
       ]
     ],
-    "rhinoceros": [
-      [
-        "n",
-        "o",
-        "s"
-      ],
-      [
-        "h",
-        "ö",
-        "r"
-      ],
-      [
-        "n",
-        "i",
-        "ng"
-      ]
-    ],
     "sloth": [
       [
         "s",
@@ -6753,6 +6231,391 @@
       [
         "r",
         "e"
+      ]
+    ],
+    "chin": [
+      [
+        "h",
+        "a"
+      ],
+      [
+        "k",
+        "a"
+      ]
+    ],
+    "ear": [
+      [
+        "ö"
+      ],
+      [
+        "r",
+        "a"
+      ]
+    ],
+    "eye": [
+      [
+        "ö"
+      ],
+      [
+        "g",
+        "a"
+      ]
+    ],
+    "nose": [
+      [
+        "n",
+        "ä"
+      ],
+      [
+        "s",
+        "a"
+      ]
+    ],
+    "tongue": [
+      [
+        "t",
+        "u",
+        "ng"
+      ],
+      [
+        "a"
+      ]
+    ],
+    "eyebrow": [
+      [
+        "ö"
+      ],
+      [
+        "g",
+        "o",
+        "n"
+      ],
+      [
+        "b",
+        "r",
+        "y",
+        "n"
+      ]
+    ],
+    "icicle": [
+      [
+        "i",
+        "s"
+      ],
+      [
+        "t",
+        "a",
+        "pp"
+      ]
+    ],
+    "snowflake": [
+      [
+        "s",
+        "n",
+        "ö"
+      ],
+      [
+        "f",
+        "l",
+        "i",
+        "ng"
+      ],
+      [
+        "a"
+      ]
+    ],
+    "cookie": [
+      [
+        "k",
+        "a"
+      ],
+      [
+        "k",
+        "a"
+      ]
+    ],
+    "chicken": [
+      [
+        "h",
+        "ö"
+      ],
+      [
+        "n",
+        "a"
+      ]
+    ],
+    "hen": [
+      [
+        "h",
+        "ö"
+      ],
+      [
+        "n",
+        "a"
+      ]
+    ],
+    "dove": [
+      [
+        "d",
+        "u"
+      ],
+      [
+        "v",
+        "a"
+      ]
+    ],
+    "pigeon": [
+      [
+        "d",
+        "u"
+      ],
+      [
+        "v",
+        "a"
+      ]
+    ],
+    "duck": [
+      [
+        "a",
+        "n"
+      ],
+      [
+        "k",
+        "a"
+      ]
+    ],
+    "macaw": [
+      [
+        "a"
+      ],
+      [
+        "r",
+        "a"
+      ]
+    ],
+    "shrimp": [
+      [
+        "r",
+        "ä"
+      ],
+      [
+        "k",
+        "a"
+      ]
+    ],
+    "lilac": [
+      [
+        "s",
+        "y"
+      ],
+      [
+        "r",
+        "e",
+        "n"
+      ]
+    ],
+    "violet": [
+      [
+        "v",
+        "i"
+      ],
+      [
+        "o",
+        "l"
+      ]
+    ],
+    "cornflower": [
+      [
+        "b",
+        "l",
+        "å"
+      ],
+      [
+        "k",
+        "l",
+        "i",
+        "n",
+        "t"
+      ]
+    ],
+    "peony": [
+      [
+        "p",
+        "i"
+      ],
+      [
+        "o",
+        "n"
+      ]
+    ],
+    "backpack": [
+      [
+        "r",
+        "y",
+        "gg"
+      ],
+      [
+        "s",
+        "ä",
+        "ck"
+      ]
+    ],
+    "moon": [
+      [
+        "m",
+        "å"
+      ],
+      [
+        "n",
+        "e"
+      ]
+    ],
+    "oar": [
+      [
+        "å"
+      ],
+      [
+        "r",
+        "a"
+      ]
+    ],
+    "boat": [
+      [
+        "b",
+        "å",
+        "t"
+      ]
+    ],
+    "sunscreen": [
+      [
+        "s",
+        "o",
+        "l"
+      ],
+      [
+        "k",
+        "r",
+        "ä",
+        "m"
+      ]
+    ],
+    "submarine": [
+      [
+        "u"
+      ],
+      [
+        "b",
+        "å",
+        "t"
+      ]
+    ],
+    "monkey": [
+      [
+        "a"
+      ],
+      [
+        "p",
+        "a"
+      ]
+    ],
+    "hyena": [
+      [
+        "h",
+        "y"
+      ],
+      [
+        "e"
+      ],
+      [
+        "n",
+        "a"
+      ]
+    ],
+    "koala": [
+      [
+        "k",
+        "o"
+      ],
+      [
+        "a"
+      ],
+      [
+        "l",
+        "a"
+      ]
+    ],
+    "elephant": [
+      [
+        "e"
+      ],
+      [
+        "l",
+        "e"
+      ],
+      [
+        "f",
+        "a",
+        "n",
+        "t"
+      ]
+    ],
+    "ant": [
+      [
+        "m",
+        "y"
+      ],
+      [
+        "r",
+        "a"
+      ]
+    ],
+    "lizard": [
+      [
+        "ö",
+        "d"
+      ],
+      [
+        "l",
+        "a"
+      ]
+    ],
+    "hedgehog": [
+      [
+        "i"
+      ],
+      [
+        "g",
+        "e",
+        "l"
+      ],
+      [
+        "k",
+        "o",
+        "tt"
+      ]
+    ],
+    "duckling": [
+      [
+        "a",
+        "n",
+        "k"
+      ],
+      [
+        "u",
+        "ng"
+      ],
+      [
+        "e"
+      ]
+    ],
+    "beanie": [
+      [
+        "m",
+        "ö"
+      ],
+      [
+        "ss",
+        "a"
       ]
     ]
   },
@@ -6785,7 +6648,6 @@
     "bird",
     "birdhouse",
     "bison",
-    "blackberry",
     "blueberry",
     "bonfire",
     "boots",
@@ -6796,27 +6658,21 @@
     "bunny",
     "butterfly",
     "cabin",
-    "cake",
     "camel",
     "camper",
     "campfire",
     "candy",
     "canoe",
     "cardigan",
-    "cardinal",
     "carnation",
     "carrot",
     "cauliflower",
     "centipede",
     "cereal",
-    "cheetah",
-    "cherry",
     "chick",
-    "chimney",
     "chocolate",
     "church",
     "circle",
-    "closet",
     "clover",
     "coach",
     "colander",
@@ -6827,17 +6683,14 @@
     "crayon",
     "crayons",
     "crib",
-    "cricket",
     "crocus",
     "crow",
     "crown",
     "cucumber",
-    "curtains",
     "cylinder",
     "cymbals",
     "daffodil",
     "dandelion",
-    "desk",
     "detective",
     "dishwasher",
     "doctor",
@@ -6847,7 +6700,6 @@
     "dragonfly",
     "dryer",
     "earthworm",
-    "envelope",
     "evergreen",
     "excavator",
     "face",
@@ -6863,12 +6715,10 @@
     "florist",
     "fridge",
     "frog",
-    "gardener",
     "garlic",
     "gazelle",
     "ghost",
     "giraffe",
-    "globe",
     "gloves",
     "goldfish",
     "grapes",
@@ -6882,15 +6732,13 @@
     "headband",
     "heater",
     "helicopter",
-    "heptagon",
     "heron",
     "hibiscus",
     "hippopotamus",
     "honey",
     "hoodie",
-    "hornbill",
     "hummingbird",
-    "iron",
+    "hyena",
     "janitor",
     "jasmine",
     "jellyfish",
@@ -6898,6 +6746,7 @@
     "kayak",
     "kingfisher",
     "kite",
+    "koala",
     "ladder",
     "lamp",
     "lantern",
@@ -6905,13 +6754,13 @@
     "leek",
     "lemon",
     "lemonade",
+    "lilac",
     "lily",
     "lion",
     "lotus",
     "lunchbox",
     "magpie",
     "mailbox",
-    "map",
     "mechanic",
     "medal",
     "medicine",
@@ -6927,9 +6776,7 @@
     "narwhal",
     "necklace",
     "nectarine",
-    "nightstand",
     "notebook",
-    "nurse",
     "oatmeal",
     "ornament",
     "ottoman",
@@ -6940,14 +6787,10 @@
     "panda",
     "parrot",
     "pasta",
-    "peach",
     "peacock",
     "pear",
-    "peas",
     "peeler",
     "penguin",
-    "pentagon",
-    "persimmon",
     "photographer",
     "picnic",
     "pilot",
@@ -6966,11 +6809,9 @@
     "pyramid",
     "quail",
     "rabbit",
-    "raccoon",
     "radish",
     "rectangle",
     "refrigerator",
-    "rhinoceros",
     "robin",
     "robot",
     "rocket",
@@ -7001,7 +6842,6 @@
     "spinach",
     "squid",
     "stamp",
-    "starfish",
     "stethoscope",
     "sunflower",
     "sunglasses",
@@ -7010,7 +6850,6 @@
     "swallow",
     "sweater",
     "syringe",
-    "tart",
     "teacher",
     "telephone",
     "thermometer",
@@ -7020,7 +6859,6 @@
     "toaster",
     "tomato",
     "toolbox",
-    "toothbrush",
     "toothpaste",
     "toucan",
     "tractor",
@@ -7043,7 +6881,6 @@
     "wallet",
     "walrus",
     "wand",
-    "wardrobe",
     "wasp",
     "weasel",
     "wheelchair",

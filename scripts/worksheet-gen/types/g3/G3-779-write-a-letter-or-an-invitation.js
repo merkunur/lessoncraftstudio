@@ -6,4 +6,6 @@ module.exports = makeType(PAGES, {
   id: "G3-779", slug: "write-a-letter-or-an-invitation", mode: "brev", exerciseType: "picture-writing",
   i18n: { en: { title: "Write a Letter or an Invitation (Swedish)", instruction: "Write the letter with the sentence starters." } },
 });
+// each level is one of the two: level 2 the letter, levels 1 and 3 the invitation (native review 2026-12-22)
+module.exports.copyStrings = (strings, { difficulty }) => ({ ...strings, title: Number(difficulty) === 2 ? 'Skriva ett brev' : 'Skriva en inbjudan' });
 Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-779'));

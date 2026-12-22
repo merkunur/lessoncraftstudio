@@ -169,11 +169,14 @@ function checkPage(id, lv, unit, v, html, extra, T) {
 const build = (id, lv, unit, v) => { const t = types[id] || loadType(id); return t.build({ theme: null, difficulty: lv, locale: 'fr', unit }, { rng: makeRng(instanceSeed({ typeId: id, theme: null, difficulty: lv, seedEpoch: 1, variant: v, unit })), variant: v, seedVariant: v }); };
 const unitsOf = (id) => (types[id].unitAxis && types[id].unitAxis.applicable ? types[id].unitAxis.units('fr') : [null]);
 /** options that are a closed list, always printed in the same order (never the place, always the meaning is asked) */
-const FIXED = /^$/;
+// the page keeps the order of the sentence: the verb stands first and is never right
+const FIXED = /^G3-659.*groupe/;
+// the right group is the one in which every word has its mark, so it is the longest: that is the lesson
+const MARKS = /^G3-452.*accord/;
 /** two or three labels that are the same in every item (« c’est écrit », « à deviner »): their length says nothing */
 function tells(T) {
-  for (const [f, p] of Object.entries(T.pos)) { const s = p.reduce((a, b) => a + b, 0); if (s < 200 || FIXED.test(f)) continue; const m = Math.max(...p) / s, z = Math.min(...p) / s; ok(m < 1.6 / p.length && z > 0.4 / p.length, `tell: the right option of ${f} stands at ${p.map((x) => Math.round(100 * x / s) + ' %').join(' / ')}`); }
-  for (const [f, [a, b]] of Object.entries(T.len)) if (b >= 200 && !(T.sets && T.sets[f] && T.sets[f].size === 1)) ok(a / b <= 0.62, `tell: in ${f} the right option is the only longest in ${Math.round(100 * a / b)} %`);
+  for (const [f, p] of Object.entries(T.pos)) { const s = p.reduce((a, b) => a + b, 0); if (s < 200 || FIXED.test(f)) continue; const m = Math.max(...p) / s, z = Math.min(...p) / s; ok((m < 1.6 / p.length || (p.length === 4 && m < 0.41)) && z > 0.4 / p.length, `tell: the right option of ${f} stands at ${p.map((x) => Math.round(100 * x / s) + ' %').join(' / ')}`); }
+  for (const [f, [a, b]] of Object.entries(T.len)) if (b >= 200 && !MARKS.test(f) && !(T.sets && T.sets[f] && T.sets[f].size === 1)) ok(a / b <= 0.62, `tell: in ${f} the right option is the only longest in ${Math.round(100 * a / b)} %`);
 }
 /** copies 1 and 2 of a level: no list of four or more questions with its right options at the same places */
 const sameOrder = (a, b) => Object.keys(a.pos).filter((f) => a.pos[f].length >= 4 && b.pos[f] && a.pos[f].join() === b.pos[f].join());

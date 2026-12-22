@@ -2796,7 +2796,7 @@
   },
   "G2-368": {
     "title": "Varför blir det dag och natt?",
-    "instruction": "Titta var solen är och ringa in dag eller natt i tabellen för varje numrerad nål."
+    "instruction": "Titta var solen är. Ringa in Dag eller Natt i tabellen för varje siffra."
   },
   "G3-394": {
     "title": "Planeterna i ordning från solen",
@@ -7481,7 +7481,7 @@
   },
   "K-782": {
     "title": "Våra egna skyltar",
-    "instruction": "Rita en skylt till varje låda."
+    "instruction": "Rita en skylt till varje plats."
   },
   "K-984": {
     "title": "Skördebordet",
@@ -7493,7 +7493,7 @@
   },
   "K-986": {
     "title": "Lyktornas mönster",
-    "instruction": "Fortsätt mönstret. Färglägg de vita lyktorna."
+    "instruction": "Vad kommer sedan? Färglägg de vita lyktorna."
   },
   "K-988": {
     "title": "Vi tänder ljusen",
@@ -7513,7 +7513,7 @@
   },
   "K-885": {
     "title": "Vilken rymmer mest?",
-    "instruction": "Vilken rymmer mest i varje rad? Ringa in den."
+    "instruction": "Titta på en rad i taget. Vilken rymmer mest? Ringa in den."
   },
   "K-995": {
     "title": "Mönster på ägget",
@@ -7524,7 +7524,7 @@
     "instruction": "Räkna varje sort. Färglägg en ruta för varje sak."
   },
   "K-998": {
-    "title": "Skogsbingo",
+    "title": "Naturbingo",
     "instruction": "Leta ute. Färglägg ringen när du har hittat saken."
   },
   "K-972": {
@@ -7576,8 +7576,9 @@
     "instruction": "Vad kan vi panta? Ringa in tre saker."
   },
   "K-142": {
-    "title": "Varje barn har rätt till",
-    "instruction": "Vad har du varit med om i dag? Färglägg hjärtan."
+    "title": "Det här har alla barn rätt till",
+    "instruction": "Vad tycker du är viktigast? Färglägg hjärtan.",
+    "printTitle": "Det här har alla barn rätt till"
   },
   "K-143": {
     "title": "Hur många ljus i luciatåget?",
@@ -7586,20 +7587,20 @@
   },
   "K-144": {
     "title": "Vi dansar ut granen",
-    "instruction": "Stryk det som ligger i lådan. Hur många hänger kvar i granen? Färglägg ringarna."
+    "instruction": "Kryssa över det som ligger i lådan. Räkna resten och färglägg ringarna."
   },
   "K-145": {
     "title": "Titta på svampen och visa en vuxen",
-    "instruction": "Var gör barnet rätt? Ringa in en bild i varje rad.",
+    "instruction": "Vad gör vi när vi hittar en svamp? Ringa in en bild i varje rad.",
     "printTitle": "Titta på svampen och visa en vuxen"
   },
   "K-146": {
     "title": "Var står vi vid brasan?",
-    "instruction": "Vilka barn står utanför repet? Ringa in tre barn."
+    "instruction": "Vad har hamnat innanför repet? Ringa in det."
   },
   "K-147": {
     "title": "Midsommarkransen",
-    "instruction": "Fortsätt mönstret. Rita blommorna som saknas."
+    "instruction": "Fortsätt mönstret. Rita det som saknas."
   },
   "K-148": {
     "title": "Renens år",
@@ -7626,9 +7627,9 @@
     "instruction": "Titta på bilden. Bygg likadant."
   },
   "K-154": {
-    "title": "Lägg mönster med naturens saker",
+    "title": "Lägg mönster med naturmaterial",
     "instruction": "Fortsätt mönstret i de tomma rutorna.",
-    "printTitle": "Lägg mönster med naturens saker"
+    "printTitle": "Lägg mönster med naturmaterial"
   },
   "K-155": {
     "title": "Björnen sover",
@@ -7643,13 +7644,13 @@
     "instruction": "Räkna barnen. Färglägg en figur för varje barn."
   },
   "K-158": {
-    "title": "Fåglar som flyttar och stannar",
+    "title": "Flyttfågel eller stannfågel?",
     "instruction": "Vilka fåglar flyger bort och vilka är kvar? Dra streck.",
-    "printTitle": "Fåglar som flyttar och stannar"
+    "printTitle": "Flyttfågel eller stannfågel?"
   },
   "K-159": {
     "title": "Alltid en vuxen vid vattnet",
-    "instruction": "Var är det tryggt? Ringa in en bild i varje rad.",
+    "instruction": "Vem är redo? Ringa in en bild i varje rad.",
     "printTitle": "Alltid en vuxen vid vattnet"
   },
   "G2-036": {

@@ -186,7 +186,7 @@ const MODES = {
   accord: {
     units: () => ({ feminin: 'le féminin', pluriel: 'le pluriel', chaine: 'la chaîne complète' }),
     aim: 'Dans le groupe nominal, le déterminant, le nom et l’adjectif vont ensemble : c’est la chaîne d’accords. L’enfant écrit les marques du féminin et du pluriel, même quand on ne les entend pas.',
-    hint: { 1: 'Commencer par le nom : c’est lui qui commande. Puis regarder le déterminant et l’adjectif.', 2: 'Faire tracer les flèches du nom au déterminant et à l’adjectif : elles montrent la chaîne d’accords.', 3: 'Demander à l’enfant d’expliquer chaque marque : « J’écris s parce que… »' },
+    hint: (unit, level) => ({ 1: 'Commencer par le nom : c’est lui qui commande. Puis regarder le déterminant et l’adjectif.', 2: 'Faire tracer les flèches du nom au déterminant et à l’adjectif : elles montrent la chaîne d’accords.', 3: `Demander à l’enfant d’expliquer chaque marque : « J’écris ${unit === 'feminin' ? 'e' : 's'} parce que… »` })[level],
     fn({ level, v, unit }, rng, B) {
       const C = deal(B.CHAINE, 5, v, unit + level);
       if (unit === 'feminin') {
@@ -304,7 +304,7 @@ const MODES = {
       if (level === 1) return [r, sec('Que fait la personne qui parle ? Entoure.', () => labels(rng, dealKinds([D.d, D.i, D.o], [2, 2, 2], v), ['elle raconte', 'elle demande', 'elle ordonne'], { calc: 'type', cpad: 8, cfs: 15, gap: 5, fs: 17 })), sec('Pose une question à ton voisin ou à ta voisine.', () => lines(1, 12)), sec('Donne-lui un conseil.', () => lines(1, 12))].join('');
       if (level === 2) { const q = deal(D.tr, 2, v, 'tr'); return [r, sec('Quel est le type de la phrase ? Entoure.', () => labels(rng, dealKinds([D.d, D.i, D.o], [2, 1, 3], v + 2, ''), L, { calc: 'type', cpad: 8, cfs: 15, gap: 5, fs: 17 })), sec('Transforme en question avec « est-ce que ».', () => change(q.map((x) => ({ a: x[0], k: x[1] })), { calc: 'question' }))].join(''); }
       const q = deal(D.tr, 5, v, 'tr3'), z = dealKinds(D.z, v % 2 ? [2, 1, 1] : [1, 1, 2], v, 'z');
-      return [rule('Pour donner un ordre à une seule personne, on écrit sans « **s** » : tu marche**s** → March**e** !'), sec('Attention aux pièges ! Quel est le type de la phrase ?', () => labels(rng, z, L, { calc: 'type', cpad: 8, cfs: 15, gap: 5, fs: 17 })), sec('Écris la question, puis l’ordre.', () => col(q.slice(0, 2).map((x, i) => X.col(row([num(i), t(x[0], 18)], 8) + written(`${x[1]} ${x[2]}`, lines(2, 11, { margin: 24 }), 'question et ordre:' + x[0]), 4)), 8)),
+      return [rule('Verbe en **-er** : l’ordre avec « tu » s’écrit sans « **s** » : tu marche**s** → March**e** !'), sec('Attention aux pièges ! Quel est le type de la phrase ?', () => labels(rng, z, L, { calc: 'type', cpad: 8, cfs: 15, ch: 30, gap: 5, fs: 17, pad: '4px 12px' })), sec('Écris la question, puis l’ordre.', () => col(q.slice(0, 2).map((x, i) => X.col(row([num(i), t(x[0], 18)], 8) + written(`${x[1]} ${x[2]}`, lines(2, 11, { margin: 24 }), 'question et ordre:' + x[0]), 4)), 8)),
         sec('Transforme cet ordre en phrase déclarative.', () => change(q.slice(2, 3).map((x) => ({ a: x[2], lab: x[0].split(' ')[0] + ' …', k: x[0] })), { calc: 'déclarative' }))].join('');
     },
   },

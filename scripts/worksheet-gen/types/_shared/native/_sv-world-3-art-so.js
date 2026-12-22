@@ -4,26 +4,23 @@
  * T-shirt, myths, the ship to America, the Riksdag. OWN 100 x 100, OSC 160 x 120. Read by _sv-world-3-art.js.
  */
 'use strict';
+const { svSign100 } = require('../../../primitives/road-sign-sv.js');   // the authority's own drawings
 function make({ A, B1, drop, water, lady }) {
   const { R, E, L, F, G, TX, person, sun, cloud, spruce, OUT } = A, { kid, big, BIG, LOOKS, C } = B1;
   const { RED, GREEN, DGREEN, TEAL, GOLD, WOOD, GREY, BLUE } = C, SB = '#1F5FAE', SY = '#F8CE2E', SR = '#C8202C';
-  const bike = (x, y, s, c) => G(x, y, s, `<circle cx="-17" cy="8" r="11.5" fill="none" stroke="${c}" stroke-width="3.4"/><circle cx="17" cy="8" r="11.5" fill="none" stroke="${c}" stroke-width="3.4"/>` + L('M-17,8 L-8,-8 L10,-8 L0,8 L-17,8 M-8,-8 L0,8 M10,-8 L17,8 M10,-8 L8,-16 L15,-17 M-8,-8 L-10,-14 M-15,-14 L-5,-14', c, 3.2));
-  const walker = (x, y, s, c) => G(x, y, s, E(0, -21, 5, 5, c, 0) + `<path d="M0,-14 L-1,3 M0,-12 L9,-3 M0,-12 L-9,-2 M-1,3 L8,20 M-1,3 L-9,20" fill="none" stroke="${c}" stroke-width="5.4" stroke-linecap="round"/>`);
-  const tri = (up, ground, edge) => F(up ? 'M50,8 L94,86 L6,86 Z' : 'M6,14 L94,14 L50,92 Z', edge, 2.2) + F(up ? 'M50,24 L81,78 L19,78 Z' : 'M20,22 L80,22 L50,76 Z', ground, 1);
-  const oct = () => { const p = (r) => Array.from({ length: 8 }, (_, i) => { const a = Math.PI / 8 + i * Math.PI / 4; return `${(50 + Math.cos(a) * r).toFixed(1)},${(50 + Math.sin(a) * r).toFixed(1)}`; }).join(' L'); return F(`M${p(46)} Z`, '#FFFFFF', 2) + F(`M${p(41)} Z`, SR, 0); };
   const OWN = {
     'k-yxa': () => L('M26,92 L66,22', '#8A6242', 9) + F('M44,14 Q70,6 90,22 Q88,40 72,46 Q58,42 44,30 Z', '#8D97A0', 2.2) + L('M54,20 Q68,18 78,26', '#C6CFD6', 2.4) + L('M56,40 L74,30 M60,44 L78,36', '#B08A5A', 2.6),
     'k-foto': () => `<g transform="rotate(-5 50 50)">${R(12, 18, 76, 64, '#F3E6CC', 2, 2)}${R(19, 25, 62, 50, '#CDB48A', 0, 1.2)}${E(38, 42, 6, 7, '#EFDFC0', 1.2)}${F('M28,74 Q28,52 38,51 Q48,52 48,74 Z', '#6B5238', 1.2)}${E(60, 46, 5, 6, '#EFDFC0', 1.2)}${F('M50,74 Q52,54 60,54 Q69,55 71,74 Z', '#8E7350', 1.2)}</g>`,
     'k-brev': () => R(20, 10, 60, 76, '#F7EBCB', 1, 2) + [24, 34, 44, 54, 64].map((y, i) => L(`M28,${y} q5,-4 10,0 t10,0 t10,0 ${i === 4 ? '' : 't8,0'}`, '#5A4A38', 2)).join('') + F('M46,92 L92,92 L92,64 L46,64 Z', '#EAD7A8', 1.8) + L('M46,64 L69,80 L92,64', OUT, 1.8) + R(80, 67, 9, 10, RED, 0, 1),
     'k-dagbok': () => F('M14,20 L50,28 L86,20 L86,82 L50,90 L14,82 Z', '#8A5A34', 2) + F('M18,18 Q36,14 50,24 L50,84 Q36,76 18,80 Z M82,18 Q64,14 50,24 L50,84 Q64,76 82,80 Z', '#FBF3DF', 1.8) + [32, 42, 52, 62].map((y) => L(`M24,${y} q6,-4 11,0 t9,2 M57,${y + 2} q6,-4 11,0 t8,-1`, '#5A4A38', 1.8)).join(''),
     'k-runsten': () => F('M22,92 Q14,40 34,14 Q52,2 70,16 Q86,42 78,92 Z', '#A7AEB4', 2.2) + L('M32,86 Q24,44 40,24 Q52,14 63,26 Q74,46 68,84', '#C8473F', 8) + L('M32,86 Q24,44 40,24 Q52,14 63,26 Q74,46 68,84', '#E9DCD0', 4.6) + L('M29,72 l5,-3 M28,60 l5,2 M30,48 l5,-3 M34,36 l5,3 M66,38 l5,-3 M70,50 l-5,3 M71,62 l-5,-3 M70,74 l-5,2', '#7A2E28', 1.7) + L('M50,44 L50,70 M40,57 L60,57', '#C8473F', 4),
-    's-stopp': () => oct() + `<text x="50" y="61" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="28" fill="#FFFFFF" textLength="68" lengthAdjust="spacingAndGlyphs">STOP</text>`,
-    's-vajning': () => tri(false, SY, SR),
-    's-cykelbana': () => E(50, 50, 44, 44, '#FFFFFF', 2) + E(50, 50, 41, 41, SB, 0) + bike(50, 52, 0.98, '#FFFFFF'),
-    's-gangbana': () => E(50, 50, 44, 44, '#FFFFFF', 2) + E(50, 50, 41, 41, SB, 0) + walker(50, 54, 1.25, '#FFFFFF'),
-    's-forbud': () => E(50, 50, 44, 44, SR, 2) + E(50, 50, 33, 33, SY, 0) + bike(50, 52, 0.84, '#1E1E1E'),
-    's-overgang': () => R(8, 8, 84, 84, '#FFFFFF', 4, 2) + R(11, 11, 78, 78, SB, 3, 0) + F('M50,16 L86,84 L14,84 Z', '#FFFFFF', 0) + walker(50, 56, 1.02, '#1E1E1E') + L('M30,81 L36,75 M42,81 L46,76 M58,81 L55,76 M70,81 L65,75', '#1E1E1E', 3),
-    's-varning': () => tri(true, SY, SR) + bike(50, 63, 0.66, '#1E1E1E'),
+    's-stopp': () => svSign100('B2'),
+    's-vajning': () => svSign100('B1'),
+    's-cykelbana': () => svSign100('D4'),
+    's-gangbana': () => svSign100('D5'),
+    's-forbud': () => svSign100('C10'),
+    's-overgang': () => svSign100('B3'),
+    's-varning': () => svSign100('A16'),
     hammare: () => R(44, 44, 12, 48, WOOD, 3, 2) + F('M16,16 L84,16 L88,30 L80,46 L20,46 L12,30 Z', '#AEB8C0', 2.4) + L('M24,24 L76,24 M24,38 q6,-8 13,0 t13,0 t13,0 t13,0', '#7A8590', 2.2) + L('M44,58 L56,64 M44,70 L56,76', '#7A5230', 2),
     vingar: () => [1, -1].map((d) => `<g transform="translate(50 50) scale(${d} 1)">${[0, 1, 2, 3, 4, 5].map((i) => `<g transform="rotate(${-34 + i * 21} 4 -8)">${F('M4,-8 Q24,-17 44,-9 Q26,-1 4,-4 Z', i % 2 ? '#FFFFFF' : '#EDE6D8', 1.6)}</g>`).join('')}${L('M4,-26 Q16,-34 30,-32', '#E8B23A', 5)}</g>`).join('') + L('M50,18 L50,74', '#8A6242', 4),
     bomull: () => L('M50,96 Q48,70 50,50 M50,78 Q70,72 78,56', '#7A5A34', 3.4) + F('M50,60 Q30,72 18,60 Q30,50 50,60 Z', GREEN, 1.5) + [[36, 34], [50, 24], [64, 34], [50, 42]].map(([x, y]) => E(x, y, 14, 13, '#FFFFFF', 1.8)).join('') + F('M34,50 Q42,56 50,52 Q58,56 66,50 Q60,64 50,62 Q40,64 34,50 Z', '#B98A52', 1.6) + [[74, 50], [84, 46], [80, 56]].map(([x, y]) => E(x, y, 7.4, 7, '#FFFFFF', 1.5)).join(''),

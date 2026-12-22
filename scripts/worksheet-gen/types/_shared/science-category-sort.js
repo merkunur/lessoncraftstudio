@@ -99,6 +99,8 @@ function makeScienceCategorySort(cfg) {
         }
         for (const it of put) chosen.push(it);
       }
+      // `picFor: { <locale>: [theme, noun] }` = another picture of the same thing for one language (sv: water in a jug, not a blue bottle)
+      chosen.forEach((it, i) => { const p = it.picFor && it.picFor[loc2]; if (p) chosen[i] = { ...it, theme: p[0], noun: p[1] }; });
       let strip = rng.shuffle(chosen);
       // a NEW page (never the published one: same rng draws there) re-draws a strip whose bins follow a tapping rhythm —
       // the screen asks one bin per picture in strip order (2026-10-06: good, bad, good, bad in every locale)

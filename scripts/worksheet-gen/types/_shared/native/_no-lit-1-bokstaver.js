@@ -97,9 +97,9 @@ function level1(L, rng, v) {
   const n = L.gr.length, hearable = L.gr.filter((g) => heard(g).length >= 2);
   let h = header(L); (B.VIT[L.n] || []).forEach(X.note);
   X.note('Ved bildene gjelder det lyden dere hører. Si lyden, ikke navnet på bokstaven.');
-  h += X.sec('Hører du lyden i ordet? Sett ring rundt bildet.', () => (n > 3 ? X.grid(hearable.map((g, i) => hearCard(L, g, rng, v, i, { w: H2, sz: 54, n: 4 })), 2, 6) : hearable.map((g, i) => hearCard(L, g, rng, v, i, { w: W, sz: n > 2 ? 44 : 58, n: 6 })).join('')), { gap: 5 });
-  h += X.sec(n > 1 && L.gr[0].length === 1 ? `Finn ${list(L.gr)}, store og små. Sett ring rundt.` : `Finn ${list(L.gr)}. Sett ring rundt.`, () => L.gr.map((g, i) => X.row(`<span class="no-t" data-dk-box style="font-size:22px;line-height:28px;color:${T.teal};width:26px;text-align:center">${g}</span>` + spotRow(L, g, rng, v, i, n > 2 ? 31 : 34).replace(`width:${W}px`, `width:${W - 34}px`).replace(/min-width:52px/g, 'min-width:50px'), 8)).join(''), { gap: 5 });
-  h += X.sec(`Skriv ${list(L.gr)}.`, () => L.gr.map((g) => writeLane(g, n > 2 ? 44 : 60)).join(''), { gap: 3 });
+  h += X.sec('Hører du lyden i ordet? Sett ring rundt bildet.', () => (n > 3 ? X.grid(hearable.map((g, i) => hearCard(L, g, rng, v, i, { w: H2, sz: 44, n: 4 })), 2, 6) : hearable.map((g, i) => hearCard(L, g, rng, v, i, { w: W, sz: n > 2 ? 44 : 58, n: 6 })).join('')), { gap: 5 });
+  h += X.sec(n > 1 && L.gr[0].length === 1 ? `Finn ${list(L.gr)}, store og små. Sett ring rundt.` : `Finn ${list(L.gr)}. Sett ring rundt.`, () => L.gr.map((g, i) => X.row(`<span class="no-t" data-dk-box style="font-size:22px;line-height:28px;color:${T.teal};width:26px;text-align:center">${g}</span>` + spotRow(L, g, rng, v, i, n > 3 ? 30 : n > 2 ? 31 : 34).replace(`width:${W}px`, `width:${W - 34}px`).replace(/min-width:52px/g, 'min-width:50px'), 8)).join(''), { gap: 5 });
+  h += X.sec(`Skriv ${list(L.gr)}.`, () => L.gr.map((g) => writeLane(g, n > 3 ? 42 : n > 2 ? 44 : 60)).join(''), { gap: 3 });
   const rd = L.n === 1 ? X.rot(['sol', 'is', 'sil', 'lo', 'si'], v) : X.deal(fresh(L), 6, v, 'les');
   h += X.sec('Les ordene.', () => X.cream(rd.map((w) => X.t(w, 23)).join(''), W, 42, 'justify-content:space-around;'), { gap: 5 });
   return h;
@@ -131,7 +131,9 @@ function whichRow(L, g, rng, v, i, sz) {
 const LEV = (a, b) => { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; };
 /** words that look like w: known letters, one letter apart, never another name of the picture */
 function near(w, L, n, v, not = []) {
-  return words(L).filter((x) => x !== w && x.length > 1 && !same(x, w) && !not.includes(x)).map((x) => [x, LEV([...w], [...x]) * 10 + (x[0] === w[0] ? 0 : 3) + (X.hash(x + w + v) % 8)]).sort((a, b) => a[1] - b[1]).slice(0, n).map((x) => x[0]);
+  const l = words(L).filter((x) => x !== w && x.length > 1 && !same(x, w) && !not.includes(x) && !(w === 'lykt' && x === 'lys')).map((x) => [x, LEV([...w], [...x]) * 10 + (x[0] === w[0] ? 0 : 3) + (X.hash(x + w + v) % 8)]).sort((a, b) => a[1] - b[1]).map((x) => x[0]), r = l.slice(0, n), big = l.find((x) => x.length >= w.length);
+  if (big && n > 1 && !r.some((x) => x.length >= w.length)) r[n - 1] = big; // the right word is not the only longest one
+  return r;
 }
 const listenRows = (L, rng, v, n, pool) => {
   const it = X.deal(pool || fresh(L), n, v, 'lytt'), pos = X.positions(rng, n, 3), said = [];
@@ -145,7 +147,7 @@ function level2(L, rng, v) {
   const cons = L.gr.filter((g) => !VOW.has(g)), vow = L.gr.filter((g) => VOW.has(g)), where = cons.filter((g) => ENDS.has(g)).slice(0, n > 3 ? 2 : 3), which = cons.filter((g) => !where.includes(g));
   if (where.length) h += X.sec('Hvor hører du lyden: først eller sist? Sett et kryss.', () => where.map((g, i) => whereRow(L, g, rng, v, i, sz)).join(''), { gap: 5 });
   if (which.length) { let b = ''; h += X.sec(which[0].length > 1 ? 'Hører du ng eller nk? Sett ring rundt.' : 'Hvilken bokstav begynner ordet med? Sett ring rundt.', () => { b = (which[0].length > 1 ? which : which).map((g, i) => whichRow(L, g, rng, v + (which[0].length > 1 ? i * 3 : 0), i, sz) || hearCard(L, g, rng, v + 7, i, { w: W, sz, n: 6 })).join(''); return b; }, { gap: 5 }); }
-  if (L.n === 1) h += X.sec('Hører du lyden i ordet? Sett ring rundt bildet.', () => X.grid(vow.map((g, i) => hearCard(L, g, rng, v + 3, i, { w: H2, sz: 54, n: 4 })), 2, 6), { gap: 5 });
+  if (L.n === 1) h += X.sec('Hører du lyden i ordet? Sett ring rundt bildet.', () => X.grid(vow.map((g, i) => hearCard(L, g, rng, v + 3, i, { w: H2, sz: 46, n: 4 })), 2, 6), { gap: 5 });
   else if (vow.length) h += X.sec(vow[0].length > 1 ? 'Hvilke to vokaler hører du? Sett ring rundt.' : 'Hvilken vokal hører du? Sett ring rundt.', () => vow.map((g, i) => whichRow(L, g, rng, v, i, sz) || hearCard(L, g, rng, v + 7, i, { w: W, sz, n: 6 })).join(''), { gap: 5 });
   const pw = pictured(L);
   if (pw.length >= 4) {
@@ -168,7 +170,7 @@ function level3(L, rng, v) {
   const it = balanced(L, src, n, v); X.names(it);
   const givenOf = (w) => parts(w).map((x, i) => ([...new Set([...L.known, ...L.known.filter((c) => c.length === 1).map((c) => c + c)])].includes(x) && (x.length === 1 || L.st >= 11) ? -1 : i)).filter((i) => i >= 0);
   const some = it.some((w) => givenOf(w).length);
-  h += X.sec(some ? 'Si ordet lyd for lyd. Skriv bokstavene som mangler.' : 'Si ordet lyd for lyd. Skriv én lyd i hver rute.', () => X.grid(it.map((w) => X.card(X.row(X.fig(P[w].p, 54) + X.sounds(parts(w), givenOf(w), { h: 40, w: toks(w).length > 5 ? 28 : toks(w).length > 4 ? 32 : 36 }), 12), H2, 64, 'padding:0 12px;')), 2, 6), { gap: 5 });
+  h += X.sec(some ? 'Si ordet lyd for lyd. Skriv bokstavene som mangler.' : L.gr.includes('nk') ? 'Si ordet. Skriv ng og nk i den brede ruta.' : 'Si ordet lyd for lyd. Skriv én lyd i hver rute.', () => X.grid(it.map((w) => X.card(X.row(X.fig(P[w].p, 54) + X.sounds(parts(w), givenOf(w), { h: 40, w: toks(w).length > 5 ? 28 : toks(w).length > 4 ? 32 : 36 }), 12), H2, 64, 'padding:0 12px;')), 2, 6), { gap: 5 });
   if (z.length >= 3) {
     const all3 = X.rot(X.deal(z, 99, 1, 'set'), (v - 1) * 3), s3 = all3.filter((x, i) => all3.findIndex((y) => y[1] === x[1]) === i).slice(0, 3), pos = X.positions(rng, 3, 3);
     h += X.sec('Les setningen. Sett ring rundt bildet som passer.', () => X.col(s3.map(([s, w], i) => { const cand = PICS.filter((x) => !P[x].x && x !== w && !same(x, w) && P[x].p !== P[w].p && !s.toLowerCase().includes(x) && toks(x).length <= 5 && (snds(x)[0] === snds(w)[0] || snds(x).some((q) => VOW.has(q) && snds(w).includes(q)))); const o = X.place(rng, w, X.deal(cand, 2, v, s), pos[i]); X.names([w].concat(o.opts.filter((q) => q !== w))); return X.card(X.row(X.num(i) + `<div style="width:372px;display:flex">${X.t(s, 21)}</div>` + X.pick(o.opts.map((q) => ({ html: X.fig(P[q].p, 44), text: q })), o.right, { h: 52, minW: 62, pad: 2, gap: 9, cls: 'no-pos', calc: `setbilde:${s}` }), 10), W, 60, 'padding:0 12px;'); }).join(''), 6), { gap: 5 });
@@ -206,7 +208,7 @@ function rare(level, rng, v) {
     h += hunt(6);
     const it = X.deal(RNAVN, 5, v, 'navn'); X.readAloud('Les navnene for barna', it.join(', '));
     h += X.sec('Strek under de sjeldne bokstavene i navnene.', () => X.row(it.map((w) => X.card(X.open(w + ': ' + [...new Set([...w.toLowerCase()].filter((c) => gr.includes(c)))].join(' og '), X.t(w, 23, { read: false, style: 'letter-spacing:2px' }), 'strek:' + w), 128, 52, 'justify-content:center;')).join(''), 8.75));
-    const q = X.deal([['taxi', ['tog', 'tre', 'ti']], ['kiwi', ['kake', 'kanin', 'krone']], ['xylofon', ['sofa', 'telefon', 'fiolin']]], 3, v, 'rl', 1), pos = X.positions(rng, 3, 3), PIC = { taxi: 'drosje' };
+    const q = X.deal([['taxi', ['tiger', 'tomat', 'tante']], ['kiwi', ['kake', 'kanin', 'krone']], ['xylofon', ['sofa', 'telefon', 'fiolin']]], 3, v, 'rl', 1), pos = X.positions(rng, 3, 3), PIC = { taxi: 'drosje' };
     h += X.sec('Les ordene. Sett ring rundt ordet til bildet.', () => q.map(([w, ws], i) => X.card(X.row(X.num(i) + X.fig(P[PIC[w] || w].p, 56) + (() => { const o = X.place(rng, w, X.deal(ws, 2, v, w), pos[i]); return X.pick(o.opts, o.right, { fs: 22, h: 40, minW: 110, gap: 20, calc: 'bilde:' + w }); })(), 26), W, 66, 'padding:0 14px;')).join(''), { gap: 6 });
     h += X.sec('Les ordet, og skriv det flere ganger.', () => X.word1(X.nth(['taxi', 'kiwi', 'zoo'], v), { h: 52 }));
   } else {

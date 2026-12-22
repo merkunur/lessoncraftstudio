@@ -710,7 +710,9 @@
   "G2-291",
   "G2-262",
   "G2-252",
-  "G2-401"
+  "G2-401",
+  "G3-491",
+  "G3-312"
  ],
  "otherWords": [
   "G2-518"
@@ -774,9 +776,14 @@
     "G1-511": "Lis l'histoire. Compare les deux rangées d'images. Écris combien il y en a de plus ou de moins."
    }
   },
-  "year-2-math-end": {
+  "fr2-longueurs-masses": {
    "kindOnly": {
     "G2-261": "*"
+   }
+  },
+  "fr2-multiplication": {
+   "kindOnly": {
+    "G2-209": "*"
    }
   }
  },

@@ -120,6 +120,34 @@
    "grade": "K",
    "parts": [
     {
+     "unit": "frk-composer-decomposer",
+     "lesson": "K:number-bonds-k#composer-decomposer-6",
+     "n": 8,
+     "title": "Les compléments à 10",
+     "type": "K-274",
+     "grade": "K",
+     "alts": [
+      {
+       "lesson": "K:number-bonds-k#composer-decomposer",
+       "n": 2,
+       "title": "Les compléments à 6 et à 7",
+       "type": "K-414"
+      },
+      {
+       "lesson": "K:number-bonds-k#composer-decomposer-5",
+       "n": 6,
+       "title": "Combien sont cachés sous le gobelet ?",
+       "type": "K-635"
+      },
+      {
+       "lesson": "K:number-bonds-k#composer-decomposer-8",
+       "n": 10,
+       "title": "Colorier les parties, trouver le tout",
+       "type": "K-276"
+      }
+     ]
+    },
+    {
      "unit": "frk-problemes",
      "lesson": "K:combine-groups",
      "n": 1,
@@ -136,27 +164,19 @@
      "grade": "K"
     },
     {
-     "unit": "fr1-nombres-jusqu-a-10",
-     "lesson": "1:make-10#nombres-jusqu-a-10",
-     "n": 6,
-     "title": "Faire 10 : les compléments à 10",
-     "type": "G1-106",
-     "grade": "1"
-    },
-    {
-     "unit": "fr1-calculer-jusqu-a-20",
-     "lesson": "1:doubles-halves",
-     "n": 1,
-     "title": "Doubles et moitiés",
-     "type": "G1-287",
-     "grade": "1"
-    },
-    {
      "unit": "fr1-tables-addition",
      "lesson": "1:fluency-within-20#tables-addition",
      "n": 1,
      "title": "D'abord jusqu'à la dizaine",
      "type": "G1-439",
+     "grade": "1"
+    },
+    {
+     "unit": "fr1-tables-addition",
+     "lesson": "1:missing-number-equations",
+     "n": 4,
+     "title": "Le nombre manquant",
+     "type": "G1-218",
      "grade": "1"
     },
     {
@@ -174,6 +194,14 @@
        "type": "G1-556"
       }
      ]
+    },
+    {
+     "unit": "fr2-tables-addition",
+     "lesson": "1:doubles-halves#tables-addition",
+     "n": 3,
+     "title": "Doubles et moitiés sans images",
+     "type": "G1-298",
+     "grade": "2"
     },
     {
      "unit": "fr2-tables-addition",
@@ -230,6 +258,14 @@
      "grade": "2"
     },
     {
+     "unit": "fr2-nombres-jusqu-a-1000",
+     "lesson": "2:round-to-ten",
+     "n": 9,
+     "title": "Encadrer entre deux dizaines, arrondir",
+     "type": "G2-346",
+     "grade": "2"
+    },
+    {
      "unit": "fr2-calcul-pose-1000",
      "lesson": "2:hundred-more-less",
      "n": 1,
@@ -243,14 +279,6 @@
      "n": 2,
      "title": "Comparer les nombres à quatre chiffres",
      "type": "G3-325",
-     "grade": "3"
-    },
-    {
-     "unit": "fr3-nombres-jusqu-a-10000",
-     "lesson": "3:rounding",
-     "n": 5,
-     "title": "Arrondir à la centaine",
-     "type": "G3-323",
      "grade": "3"
     }
    ]
@@ -292,27 +320,25 @@
     },
     {
      "unit": "fr3-tables-multiplication",
-     "lesson": "3:times-tables#tables-multiplication-2",
-     "n": 3,
-     "title": "Les tables de 6 et de 7, avec des astuces",
-     "type": "G3-402",
-     "grade": "3"
-    },
-    {
-     "unit": "fr3-tables-multiplication",
-     "lesson": "3:times-tables#tables-multiplication-3",
-     "n": 4,
-     "title": "Les tables de 8 et de 9",
-     "type": "G3-405",
-     "grade": "3"
-    },
-    {
-     "unit": "fr3-tables-multiplication",
      "lesson": "3:times-tables#tables-multiplication-5",
      "n": 7,
      "title": "Multiplier par 10 et par des dizaines entières",
      "type": "G3-491",
-     "grade": "3"
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:times-tables#tables-multiplication-2",
+       "n": 3,
+       "title": "Les tables de 6 et de 7, avec des astuces",
+       "type": "G3-402"
+      },
+      {
+       "lesson": "3:times-tables#tables-multiplication-3",
+       "n": 4,
+       "title": "Les tables de 8 et de 9",
+       "type": "G3-405"
+      }
+     ]
     },
     {
      "unit": "fr3-division",

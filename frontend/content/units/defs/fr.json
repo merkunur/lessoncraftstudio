@@ -605,6 +605,2844 @@
    ]
   },
   {
+   "id": "fr1-lit-bienvenue-au-cp",
+   "slug": "bienvenue-au-cp-ecouter-parler-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Bienvenue au CP : écouter, parler, entrer dans l'écrit",
+   "metaTitle": "Rentrée CP français : écouter, parler | Séquence",
+   "metaDescription": "Français CP : 5 leçons sur 2 semaines pour parler et écouter en classe, distinguer lettre, mot et phrase, découper les mots en syllabes.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:talk-rules",
+     "id": "1:talk-rules#regles-de-parole",
+     "types": [
+      "G1-679"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:spoken-written-words",
+     "id": "K:spoken-written-words#lettre-mot-phrase",
+     "types": [
+      "G1-685"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:vowels-consonants",
+     "id": "K:vowels-consonants#voyelles-et-consonnes",
+     "types": [
+      "K-230"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "1:syllables-split#les-syllabes-du-mot",
+     "types": [
+      "G1-305"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null
+    },
+    {
+     "point": "K:story-questions",
+     "id": "K:story-questions#j-ecoute-une-histoire",
+     "types": [
+      "G1-687"
+     ],
+     "tool": null,
+     "activity": "picture-story.read.rl-k-1"
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-premiers-sons",
+   "slug": "premiers-sons-et-syllabes-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Les premiers sons : a, i, o, u, é, l, r, s, m, f, e, ch, ou, v, j",
+   "metaTitle": "Lecture CP période 1 : premiers sons | Séquence",
+   "metaDescription": "Français CP : 11 leçons sur 3 semaines pour apprendre 15 correspondances, lire et écrire des syllabes, lire un premier petit livre.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-a-i-o",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : a, i, o",
+      "G1-052": "Je lis avec a, i, o"
+     },
+     "tool": "letter-studio",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-aio",
+      "lettre-de-la-semaine-g1051-2-aio",
+      "lettre-de-la-semaine-g1051-3-aio",
+      "lettre-de-la-semaine-g1051-4-aio",
+      "lettre-de-la-semaine-g1051-5-aio",
+      "lettre-de-la-semaine-facile-g1051-6-aio",
+      "lettre-de-la-semaine-facile-g1051-7-aio",
+      "lettre-de-la-semaine-facile-g1051-8-aio",
+      "lettre-de-la-semaine-facile-g1051-9-aio",
+      "lettre-de-la-semaine-facile-g1051-10-aio",
+      "lettre-de-la-semaine-difficile-g1051-11-aio",
+      "lettre-de-la-semaine-difficile-g1051-12-aio",
+      "lettre-de-la-semaine-difficile-g1051-13-aio",
+      "lettre-de-la-semaine-difficile-g1051-14-aio",
+      "lettre-de-la-semaine-difficile-g1051-15-aio",
+      "lecture-de-syllabes-g1052-aio",
+      "lecture-de-syllabes-g1052-2-aio",
+      "lecture-de-syllabes-g1052-3-aio",
+      "lecture-de-syllabes-g1052-4-aio",
+      "lecture-de-syllabes-g1052-5-aio",
+      "lecture-de-syllabes-facile-g1052-6-aio",
+      "lecture-de-syllabes-facile-g1052-7-aio",
+      "lecture-de-syllabes-facile-g1052-8-aio",
+      "lecture-de-syllabes-facile-g1052-9-aio",
+      "lecture-de-syllabes-facile-g1052-10-aio",
+      "lecture-de-syllabes-difficile-g1052-11-aio",
+      "lecture-de-syllabes-difficile-g1052-12-aio",
+      "lecture-de-syllabes-difficile-g1052-13-aio",
+      "lecture-de-syllabes-difficile-g1052-14-aio",
+      "lecture-de-syllabes-difficile-g1052-15-aio"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-u-e-accent",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : u, é",
+      "G1-052": "Je lis avec u, é"
+     },
+     "tool": "letter-studio",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-ueaccent",
+      "lettre-de-la-semaine-g1051-2-ueaccent",
+      "lettre-de-la-semaine-g1051-3-ueaccent",
+      "lettre-de-la-semaine-g1051-4-ueaccent",
+      "lettre-de-la-semaine-g1051-5-ueaccent",
+      "lettre-de-la-semaine-facile-g1051-6-ueaccent",
+      "lettre-de-la-semaine-facile-g1051-7-ueaccent",
+      "lettre-de-la-semaine-facile-g1051-8-ueaccent",
+      "lettre-de-la-semaine-facile-g1051-9-ueaccent",
+      "lettre-de-la-semaine-facile-g1051-10-ueaccent",
+      "lettre-de-la-semaine-difficile-g1051-11-ueaccent",
+      "lettre-de-la-semaine-difficile-g1051-12-ueaccent",
+      "lettre-de-la-semaine-difficile-g1051-13-ueaccent",
+      "lettre-de-la-semaine-difficile-g1051-14-ueaccent",
+      "lettre-de-la-semaine-difficile-g1051-15-ueaccent",
+      "lecture-de-syllabes-g1052-ueaccent",
+      "lecture-de-syllabes-g1052-2-ueaccent",
+      "lecture-de-syllabes-g1052-3-ueaccent",
+      "lecture-de-syllabes-g1052-4-ueaccent",
+      "lecture-de-syllabes-g1052-5-ueaccent",
+      "lecture-de-syllabes-facile-g1052-6-ueaccent",
+      "lecture-de-syllabes-facile-g1052-7-ueaccent",
+      "lecture-de-syllabes-facile-g1052-8-ueaccent",
+      "lecture-de-syllabes-facile-g1052-9-ueaccent",
+      "lecture-de-syllabes-facile-g1052-10-ueaccent",
+      "lecture-de-syllabes-difficile-g1052-11-ueaccent",
+      "lecture-de-syllabes-difficile-g1052-12-ueaccent",
+      "lecture-de-syllabes-difficile-g1052-13-ueaccent",
+      "lecture-de-syllabes-difficile-g1052-14-ueaccent",
+      "lecture-de-syllabes-difficile-g1052-15-ueaccent"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-l-r",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : l, r",
+      "G1-052": "Je lis avec l, r"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-lr",
+      "lettre-de-la-semaine-g1051-2-lr",
+      "lettre-de-la-semaine-g1051-3-lr",
+      "lettre-de-la-semaine-g1051-4-lr",
+      "lettre-de-la-semaine-g1051-5-lr",
+      "lettre-de-la-semaine-facile-g1051-6-lr",
+      "lettre-de-la-semaine-facile-g1051-7-lr",
+      "lettre-de-la-semaine-facile-g1051-8-lr",
+      "lettre-de-la-semaine-facile-g1051-9-lr",
+      "lettre-de-la-semaine-facile-g1051-10-lr",
+      "lettre-de-la-semaine-difficile-g1051-11-lr",
+      "lettre-de-la-semaine-difficile-g1051-12-lr",
+      "lettre-de-la-semaine-difficile-g1051-13-lr",
+      "lettre-de-la-semaine-difficile-g1051-14-lr",
+      "lettre-de-la-semaine-difficile-g1051-15-lr",
+      "lecture-de-syllabes-g1052-lr",
+      "lecture-de-syllabes-g1052-2-lr",
+      "lecture-de-syllabes-g1052-3-lr",
+      "lecture-de-syllabes-g1052-4-lr",
+      "lecture-de-syllabes-g1052-5-lr",
+      "lecture-de-syllabes-facile-g1052-6-lr",
+      "lecture-de-syllabes-facile-g1052-7-lr",
+      "lecture-de-syllabes-facile-g1052-8-lr",
+      "lecture-de-syllabes-facile-g1052-9-lr",
+      "lecture-de-syllabes-facile-g1052-10-lr",
+      "lecture-de-syllabes-difficile-g1052-11-lr",
+      "lecture-de-syllabes-difficile-g1052-12-lr",
+      "lecture-de-syllabes-difficile-g1052-13-lr",
+      "lecture-de-syllabes-difficile-g1052-14-lr",
+      "lecture-de-syllabes-difficile-g1052-15-lr"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-s-m",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : s, m",
+      "G1-052": "Je lis avec s, m"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-sm",
+      "lettre-de-la-semaine-g1051-2-sm",
+      "lettre-de-la-semaine-g1051-3-sm",
+      "lettre-de-la-semaine-g1051-4-sm",
+      "lettre-de-la-semaine-g1051-5-sm",
+      "lettre-de-la-semaine-facile-g1051-6-sm",
+      "lettre-de-la-semaine-facile-g1051-7-sm",
+      "lettre-de-la-semaine-facile-g1051-8-sm",
+      "lettre-de-la-semaine-facile-g1051-9-sm",
+      "lettre-de-la-semaine-facile-g1051-10-sm",
+      "lettre-de-la-semaine-difficile-g1051-11-sm",
+      "lettre-de-la-semaine-difficile-g1051-12-sm",
+      "lettre-de-la-semaine-difficile-g1051-13-sm",
+      "lettre-de-la-semaine-difficile-g1051-14-sm",
+      "lettre-de-la-semaine-difficile-g1051-15-sm",
+      "lecture-de-syllabes-g1052-sm",
+      "lecture-de-syllabes-g1052-2-sm",
+      "lecture-de-syllabes-g1052-3-sm",
+      "lecture-de-syllabes-g1052-4-sm",
+      "lecture-de-syllabes-g1052-5-sm",
+      "lecture-de-syllabes-facile-g1052-6-sm",
+      "lecture-de-syllabes-facile-g1052-7-sm",
+      "lecture-de-syllabes-facile-g1052-8-sm",
+      "lecture-de-syllabes-facile-g1052-9-sm",
+      "lecture-de-syllabes-facile-g1052-10-sm",
+      "lecture-de-syllabes-difficile-g1052-11-sm",
+      "lecture-de-syllabes-difficile-g1052-12-sm",
+      "lecture-de-syllabes-difficile-g1052-13-sm",
+      "lecture-de-syllabes-difficile-g1052-14-sm",
+      "lecture-de-syllabes-difficile-g1052-15-sm"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-f-e",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : f, e",
+      "G1-052": "Je lis avec f, e"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-fe",
+      "lettre-de-la-semaine-g1051-2-fe",
+      "lettre-de-la-semaine-g1051-3-fe",
+      "lettre-de-la-semaine-g1051-4-fe",
+      "lettre-de-la-semaine-g1051-5-fe",
+      "lettre-de-la-semaine-facile-g1051-6-fe",
+      "lettre-de-la-semaine-facile-g1051-7-fe",
+      "lettre-de-la-semaine-facile-g1051-8-fe",
+      "lettre-de-la-semaine-facile-g1051-9-fe",
+      "lettre-de-la-semaine-facile-g1051-10-fe",
+      "lettre-de-la-semaine-difficile-g1051-11-fe",
+      "lettre-de-la-semaine-difficile-g1051-12-fe",
+      "lettre-de-la-semaine-difficile-g1051-13-fe",
+      "lettre-de-la-semaine-difficile-g1051-14-fe",
+      "lettre-de-la-semaine-difficile-g1051-15-fe",
+      "lecture-de-syllabes-g1052-fe",
+      "lecture-de-syllabes-g1052-2-fe",
+      "lecture-de-syllabes-g1052-3-fe",
+      "lecture-de-syllabes-g1052-4-fe",
+      "lecture-de-syllabes-g1052-5-fe",
+      "lecture-de-syllabes-facile-g1052-6-fe",
+      "lecture-de-syllabes-facile-g1052-7-fe",
+      "lecture-de-syllabes-facile-g1052-8-fe",
+      "lecture-de-syllabes-facile-g1052-9-fe",
+      "lecture-de-syllabes-facile-g1052-10-fe",
+      "lecture-de-syllabes-difficile-g1052-11-fe",
+      "lecture-de-syllabes-difficile-g1052-12-fe",
+      "lecture-de-syllabes-difficile-g1052-13-fe",
+      "lecture-de-syllabes-difficile-g1052-14-fe",
+      "lecture-de-syllabes-difficile-g1052-15-fe"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-ch-ou",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : ch, ou",
+      "G1-052": "Je lis avec ch, ou"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-chou",
+      "lettre-de-la-semaine-g1051-2-chou",
+      "lettre-de-la-semaine-g1051-3-chou",
+      "lettre-de-la-semaine-g1051-4-chou",
+      "lettre-de-la-semaine-g1051-5-chou",
+      "lettre-de-la-semaine-facile-g1051-6-chou",
+      "lettre-de-la-semaine-facile-g1051-7-chou",
+      "lettre-de-la-semaine-facile-g1051-8-chou",
+      "lettre-de-la-semaine-facile-g1051-9-chou",
+      "lettre-de-la-semaine-facile-g1051-10-chou",
+      "lettre-de-la-semaine-difficile-g1051-11-chou",
+      "lettre-de-la-semaine-difficile-g1051-12-chou",
+      "lettre-de-la-semaine-difficile-g1051-13-chou",
+      "lettre-de-la-semaine-difficile-g1051-14-chou",
+      "lettre-de-la-semaine-difficile-g1051-15-chou",
+      "lecture-de-syllabes-g1052-chou",
+      "lecture-de-syllabes-g1052-2-chou",
+      "lecture-de-syllabes-g1052-3-chou",
+      "lecture-de-syllabes-g1052-4-chou",
+      "lecture-de-syllabes-g1052-5-chou",
+      "lecture-de-syllabes-facile-g1052-6-chou",
+      "lecture-de-syllabes-facile-g1052-7-chou",
+      "lecture-de-syllabes-facile-g1052-8-chou",
+      "lecture-de-syllabes-facile-g1052-9-chou",
+      "lecture-de-syllabes-facile-g1052-10-chou",
+      "lecture-de-syllabes-difficile-g1052-11-chou",
+      "lecture-de-syllabes-difficile-g1052-12-chou",
+      "lecture-de-syllabes-difficile-g1052-13-chou",
+      "lecture-de-syllabes-difficile-g1052-14-chou",
+      "lecture-de-syllabes-difficile-g1052-15-chou"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-v-j",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : v, j",
+      "G1-052": "Je lis avec v, j"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-vj",
+      "lettre-de-la-semaine-g1051-2-vj",
+      "lettre-de-la-semaine-g1051-3-vj",
+      "lettre-de-la-semaine-g1051-4-vj",
+      "lettre-de-la-semaine-g1051-5-vj",
+      "lettre-de-la-semaine-facile-g1051-6-vj",
+      "lettre-de-la-semaine-facile-g1051-7-vj",
+      "lettre-de-la-semaine-facile-g1051-8-vj",
+      "lettre-de-la-semaine-facile-g1051-9-vj",
+      "lettre-de-la-semaine-facile-g1051-10-vj",
+      "lettre-de-la-semaine-difficile-g1051-11-vj",
+      "lettre-de-la-semaine-difficile-g1051-12-vj",
+      "lettre-de-la-semaine-difficile-g1051-13-vj",
+      "lettre-de-la-semaine-difficile-g1051-14-vj",
+      "lettre-de-la-semaine-difficile-g1051-15-vj",
+      "lecture-de-syllabes-g1052-vj",
+      "lecture-de-syllabes-facile-g1052-6-vj",
+      "lecture-de-syllabes-difficile-g1052-11-vj",
+      "lecture-de-syllabes-g1052-2-vj",
+      "lecture-de-syllabes-facile-g1052-7-vj",
+      "lecture-de-syllabes-difficile-g1052-12-vj"
+     ],
+     "avoid": [
+      "lecture-de-syllabes-g1052-3-vj",
+      "lecture-de-syllabes-g1052-4-vj",
+      "lecture-de-syllabes-g1052-5-vj",
+      "lecture-de-syllabes-facile-g1052-8-vj",
+      "lecture-de-syllabes-facile-g1052-9-vj",
+      "lecture-de-syllabes-facile-g1052-10-vj",
+      "lecture-de-syllabes-difficile-g1052-13-vj",
+      "lecture-de-syllabes-difficile-g1052-14-vj",
+      "lecture-de-syllabes-difficile-g1052-15-vj"
+     ]
+    },
+    {
+     "point": "K:segment-phonemes",
+     "id": "K:segment-phonemes#une-case-par-son",
+     "types": [
+      "K-329"
+     ],
+     "tool": "sound-boxes",
+     "activity": "sound-boxes.phoneme-position.rf-k-2-d",
+     "prefer": [
+      "boites-a-sons-animaux-de-la-ferme-k329-5",
+      "boites-a-sons-jouets-k329-2"
+     ]
+    },
+    {
+     "point": "K:sight-words-reading",
+     "id": "K:sight-words-reading#premiers-mots-outils",
+     "types": [
+      "G1-052"
+     ],
+     "titles": {
+      "G1-052": "Je lis avec v, j"
+     },
+     "tool": "heart-words",
+     "activity": null,
+     "prefer": [
+      "lecture-de-syllabes-g1052-3-vj",
+      "lecture-de-syllabes-facile-g1052-8-vj",
+      "lecture-de-syllabes-difficile-g1052-13-vj",
+      "lecture-de-syllabes-g1052-4-vj",
+      "lecture-de-syllabes-facile-g1052-9-vj",
+      "lecture-de-syllabes-difficile-g1052-14-vj"
+     ],
+     "avoid": [
+      "lecture-de-syllabes-g1052-vj",
+      "lecture-de-syllabes-g1052-2-vj",
+      "lecture-de-syllabes-g1052-5-vj",
+      "lecture-de-syllabes-facile-g1052-6-vj",
+      "lecture-de-syllabes-facile-g1052-7-vj",
+      "lecture-de-syllabes-facile-g1052-10-vj",
+      "lecture-de-syllabes-difficile-g1052-11-vj",
+      "lecture-de-syllabes-difficile-g1052-12-vj",
+      "lecture-de-syllabes-difficile-g1052-15-vj"
+     ]
+    },
+    {
+     "point": "1:dictation",
+     "id": "1:dictation#dictee-de-syllabes",
+     "types": [
+      "G1-053"
+     ],
+     "titles": {
+      "G1-053": "Dictée de syllabes"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "dictee-muette-g1053-syllabes",
+      "dictee-muette-g1053-2-syllabes",
+      "dictee-muette-g1053-3-syllabes",
+      "dictee-muette-g1053-4-syllabes",
+      "dictee-muette-g1053-5-syllabes",
+      "dictee-muette-facile-g1053-6-syllabes",
+      "dictee-muette-facile-g1053-7-syllabes",
+      "dictee-muette-facile-g1053-8-syllabes",
+      "dictee-muette-facile-g1053-9-syllabes",
+      "dictee-muette-facile-g1053-10-syllabes",
+      "dictee-muette-difficile-g1053-11-syllabes",
+      "dictee-muette-difficile-g1053-12-syllabes",
+      "dictee-muette-difficile-g1053-13-syllabes",
+      "dictee-muette-difficile-g1053-14-syllabes",
+      "dictee-muette-difficile-g1053-15-syllabes"
+     ]
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#mon-premier-livre",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-628": "Un petit livre à lire tout seul"
+     },
+     "prefer": [
+      "petits-livres-k628-levelosale",
+      "petits-livres-k628-lechou",
+      "petits-livres-k628-lejolicheval"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-sons-n-p-t-d-b-on-an",
+   "slug": "sons-n-p-t-d-b-on-an-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "De nouveaux sons : n, p, t, d, b, on, an",
+   "metaTitle": "Lecture CP période 2 : p, t, d, b, on, an | Séquence",
+   "metaDescription": "Français CP : 9 leçons sur 3 semaines pour lire et écrire n, p, t, d, b, on et an, retenir le mot du jour, puis lire et raconter un petit livre déchiffrable.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-n-p",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : n, p",
+      "G1-052": "Je lis avec n, p"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-np",
+      "lettre-de-la-semaine-g1051-2-np",
+      "lettre-de-la-semaine-g1051-3-np",
+      "lettre-de-la-semaine-g1051-4-np",
+      "lettre-de-la-semaine-g1051-5-np",
+      "lettre-de-la-semaine-facile-g1051-6-np",
+      "lettre-de-la-semaine-facile-g1051-7-np",
+      "lettre-de-la-semaine-facile-g1051-8-np",
+      "lettre-de-la-semaine-facile-g1051-9-np",
+      "lettre-de-la-semaine-facile-g1051-10-np",
+      "lettre-de-la-semaine-difficile-g1051-11-np",
+      "lettre-de-la-semaine-difficile-g1051-12-np",
+      "lettre-de-la-semaine-difficile-g1051-13-np",
+      "lettre-de-la-semaine-difficile-g1051-14-np",
+      "lettre-de-la-semaine-difficile-g1051-15-np",
+      "lecture-de-syllabes-g1052-np",
+      "lecture-de-syllabes-g1052-2-np",
+      "lecture-de-syllabes-g1052-3-np",
+      "lecture-de-syllabes-g1052-4-np",
+      "lecture-de-syllabes-g1052-5-np",
+      "lecture-de-syllabes-facile-g1052-6-np",
+      "lecture-de-syllabes-facile-g1052-7-np",
+      "lecture-de-syllabes-facile-g1052-8-np",
+      "lecture-de-syllabes-facile-g1052-9-np",
+      "lecture-de-syllabes-facile-g1052-10-np",
+      "lecture-de-syllabes-difficile-g1052-11-np",
+      "lecture-de-syllabes-difficile-g1052-12-np",
+      "lecture-de-syllabes-difficile-g1052-13-np",
+      "lecture-de-syllabes-difficile-g1052-14-np",
+      "lecture-de-syllabes-difficile-g1052-15-np"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-t",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : t",
+      "G1-052": "Je lis avec t"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-t",
+      "lettre-de-la-semaine-g1051-2-t",
+      "lettre-de-la-semaine-g1051-3-t",
+      "lettre-de-la-semaine-g1051-4-t",
+      "lettre-de-la-semaine-g1051-5-t",
+      "lettre-de-la-semaine-facile-g1051-6-t",
+      "lettre-de-la-semaine-facile-g1051-7-t",
+      "lettre-de-la-semaine-facile-g1051-8-t",
+      "lettre-de-la-semaine-facile-g1051-9-t",
+      "lettre-de-la-semaine-facile-g1051-10-t",
+      "lettre-de-la-semaine-difficile-g1051-11-t",
+      "lettre-de-la-semaine-difficile-g1051-12-t",
+      "lettre-de-la-semaine-difficile-g1051-13-t",
+      "lettre-de-la-semaine-difficile-g1051-14-t",
+      "lettre-de-la-semaine-difficile-g1051-15-t",
+      "lecture-de-syllabes-g1052-t",
+      "lecture-de-syllabes-g1052-2-t",
+      "lecture-de-syllabes-g1052-3-t",
+      "lecture-de-syllabes-g1052-4-t",
+      "lecture-de-syllabes-g1052-5-t",
+      "lecture-de-syllabes-facile-g1052-6-t",
+      "lecture-de-syllabes-facile-g1052-7-t",
+      "lecture-de-syllabes-facile-g1052-8-t",
+      "lecture-de-syllabes-facile-g1052-9-t",
+      "lecture-de-syllabes-facile-g1052-10-t",
+      "lecture-de-syllabes-difficile-g1052-11-t",
+      "lecture-de-syllabes-difficile-g1052-12-t",
+      "lecture-de-syllabes-difficile-g1052-13-t",
+      "lecture-de-syllabes-difficile-g1052-14-t",
+      "lecture-de-syllabes-difficile-g1052-15-t"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-d",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : d",
+      "G1-052": "Je lis avec d"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-d",
+      "lettre-de-la-semaine-g1051-2-d",
+      "lettre-de-la-semaine-g1051-3-d",
+      "lettre-de-la-semaine-g1051-4-d",
+      "lettre-de-la-semaine-g1051-5-d",
+      "lettre-de-la-semaine-facile-g1051-6-d",
+      "lettre-de-la-semaine-facile-g1051-7-d",
+      "lettre-de-la-semaine-facile-g1051-8-d",
+      "lettre-de-la-semaine-facile-g1051-9-d",
+      "lettre-de-la-semaine-facile-g1051-10-d",
+      "lettre-de-la-semaine-difficile-g1051-11-d",
+      "lettre-de-la-semaine-difficile-g1051-12-d",
+      "lettre-de-la-semaine-difficile-g1051-13-d",
+      "lettre-de-la-semaine-difficile-g1051-14-d",
+      "lettre-de-la-semaine-difficile-g1051-15-d",
+      "lecture-de-syllabes-g1052-d",
+      "lecture-de-syllabes-g1052-2-d",
+      "lecture-de-syllabes-g1052-3-d",
+      "lecture-de-syllabes-g1052-4-d",
+      "lecture-de-syllabes-g1052-5-d",
+      "lecture-de-syllabes-facile-g1052-6-d",
+      "lecture-de-syllabes-facile-g1052-7-d",
+      "lecture-de-syllabes-facile-g1052-8-d",
+      "lecture-de-syllabes-facile-g1052-9-d",
+      "lecture-de-syllabes-facile-g1052-10-d",
+      "lecture-de-syllabes-difficile-g1052-11-d",
+      "lecture-de-syllabes-difficile-g1052-12-d",
+      "lecture-de-syllabes-difficile-g1052-13-d",
+      "lecture-de-syllabes-difficile-g1052-14-d",
+      "lecture-de-syllabes-difficile-g1052-15-d"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-on",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : on, om",
+      "G1-052": "Je lis avec on, om"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-onom",
+      "lettre-de-la-semaine-facile-g1051-6-onom",
+      "lettre-de-la-semaine-difficile-g1051-11-onom",
+      "lettre-de-la-semaine-g1051-2-onom",
+      "lettre-de-la-semaine-facile-g1051-7-onom",
+      "lettre-de-la-semaine-difficile-g1051-12-onom",
+      "lecture-de-syllabes-g1052-onom",
+      "lecture-de-syllabes-g1052-2-onom",
+      "lecture-de-syllabes-g1052-3-onom",
+      "lecture-de-syllabes-g1052-4-onom",
+      "lecture-de-syllabes-g1052-5-onom",
+      "lecture-de-syllabes-facile-g1052-6-onom",
+      "lecture-de-syllabes-facile-g1052-7-onom",
+      "lecture-de-syllabes-facile-g1052-8-onom",
+      "lecture-de-syllabes-facile-g1052-9-onom",
+      "lecture-de-syllabes-facile-g1052-10-onom",
+      "lecture-de-syllabes-difficile-g1052-11-onom",
+      "lecture-de-syllabes-difficile-g1052-12-onom",
+      "lecture-de-syllabes-difficile-g1052-13-onom",
+      "lecture-de-syllabes-difficile-g1052-14-onom",
+      "lecture-de-syllabes-difficile-g1052-15-onom"
+     ],
+     "avoid": [
+      "lettre-de-la-semaine-g1051-3-onom",
+      "lettre-de-la-semaine-g1051-4-onom",
+      "lettre-de-la-semaine-g1051-5-onom",
+      "lettre-de-la-semaine-facile-g1051-8-onom",
+      "lettre-de-la-semaine-facile-g1051-9-onom",
+      "lettre-de-la-semaine-facile-g1051-10-onom",
+      "lettre-de-la-semaine-difficile-g1051-13-onom",
+      "lettre-de-la-semaine-difficile-g1051-14-onom",
+      "lettre-de-la-semaine-difficile-g1051-15-onom"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-b",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : b",
+      "G1-052": "Je lis avec b"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-b",
+      "lettre-de-la-semaine-g1051-2-b",
+      "lettre-de-la-semaine-g1051-3-b",
+      "lettre-de-la-semaine-g1051-4-b",
+      "lettre-de-la-semaine-g1051-5-b",
+      "lettre-de-la-semaine-facile-g1051-6-b",
+      "lettre-de-la-semaine-facile-g1051-7-b",
+      "lettre-de-la-semaine-facile-g1051-8-b",
+      "lettre-de-la-semaine-facile-g1051-9-b",
+      "lettre-de-la-semaine-facile-g1051-10-b",
+      "lettre-de-la-semaine-difficile-g1051-11-b",
+      "lettre-de-la-semaine-difficile-g1051-12-b",
+      "lettre-de-la-semaine-difficile-g1051-13-b",
+      "lettre-de-la-semaine-difficile-g1051-14-b",
+      "lettre-de-la-semaine-difficile-g1051-15-b",
+      "lecture-de-syllabes-g1052-b",
+      "lecture-de-syllabes-facile-g1052-6-b",
+      "lecture-de-syllabes-difficile-g1052-11-b",
+      "lecture-de-syllabes-g1052-2-b",
+      "lecture-de-syllabes-facile-g1052-7-b",
+      "lecture-de-syllabes-difficile-g1052-12-b"
+     ],
+     "avoid": [
+      "lecture-de-syllabes-g1052-3-b",
+      "lecture-de-syllabes-g1052-4-b",
+      "lecture-de-syllabes-g1052-5-b",
+      "lecture-de-syllabes-facile-g1052-8-b",
+      "lecture-de-syllabes-facile-g1052-9-b",
+      "lecture-de-syllabes-facile-g1052-10-b",
+      "lecture-de-syllabes-difficile-g1052-13-b",
+      "lecture-de-syllabes-difficile-g1052-14-b",
+      "lecture-de-syllabes-difficile-g1052-15-b"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-an",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : an, am",
+      "G1-052": "Je lis avec an, am"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-anam",
+      "lettre-de-la-semaine-g1051-2-anam",
+      "lettre-de-la-semaine-g1051-3-anam",
+      "lettre-de-la-semaine-g1051-4-anam",
+      "lettre-de-la-semaine-g1051-5-anam",
+      "lettre-de-la-semaine-facile-g1051-6-anam",
+      "lettre-de-la-semaine-facile-g1051-7-anam",
+      "lettre-de-la-semaine-facile-g1051-8-anam",
+      "lettre-de-la-semaine-facile-g1051-9-anam",
+      "lettre-de-la-semaine-facile-g1051-10-anam",
+      "lettre-de-la-semaine-difficile-g1051-11-anam",
+      "lettre-de-la-semaine-difficile-g1051-12-anam",
+      "lettre-de-la-semaine-difficile-g1051-13-anam",
+      "lettre-de-la-semaine-difficile-g1051-14-anam",
+      "lettre-de-la-semaine-difficile-g1051-15-anam",
+      "lecture-de-syllabes-g1052-anam",
+      "lecture-de-syllabes-facile-g1052-6-anam",
+      "lecture-de-syllabes-difficile-g1052-11-anam",
+      "lecture-de-syllabes-g1052-2-anam",
+      "lecture-de-syllabes-facile-g1052-7-anam",
+      "lecture-de-syllabes-difficile-g1052-12-anam"
+     ],
+     "avoid": [
+      "lecture-de-syllabes-g1052-3-anam",
+      "lecture-de-syllabes-g1052-4-anam",
+      "lecture-de-syllabes-g1052-5-anam",
+      "lecture-de-syllabes-facile-g1052-8-anam",
+      "lecture-de-syllabes-facile-g1052-9-anam",
+      "lecture-de-syllabes-facile-g1052-10-anam",
+      "lecture-de-syllabes-difficile-g1052-13-anam",
+      "lecture-de-syllabes-difficile-g1052-14-anam",
+      "lecture-de-syllabes-difficile-g1052-15-anam"
+     ]
+    },
+    {
+     "point": "K:sight-words-reading",
+     "id": "K:sight-words-reading#des-mots-outils-dans-un-texte",
+     "types": [
+      "G1-052"
+     ],
+     "titles": {
+      "G1-052": "Je lis avec an, am"
+     },
+     "tool": "heart-words",
+     "activity": null,
+     "prefer": [
+      "lecture-de-syllabes-g1052-3-anam",
+      "lecture-de-syllabes-facile-g1052-8-anam",
+      "lecture-de-syllabes-difficile-g1052-13-anam",
+      "lecture-de-syllabes-g1052-4-anam",
+      "lecture-de-syllabes-facile-g1052-9-anam",
+      "lecture-de-syllabes-difficile-g1052-14-anam"
+     ],
+     "avoid": [
+      "lecture-de-syllabes-g1052-anam",
+      "lecture-de-syllabes-g1052-2-anam",
+      "lecture-de-syllabes-g1052-5-anam",
+      "lecture-de-syllabes-facile-g1052-6-anam",
+      "lecture-de-syllabes-facile-g1052-7-anam",
+      "lecture-de-syllabes-facile-g1052-10-anam",
+      "lecture-de-syllabes-difficile-g1052-11-anam",
+      "lecture-de-syllabes-difficile-g1052-12-anam",
+      "lecture-de-syllabes-difficile-g1052-15-anam"
+     ]
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#je-lis-une-petite-histoire",
+     "types": [
+      "G1-052"
+     ],
+     "titles": {
+      "G1-052": "Je lis avec b"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "lecture-de-syllabes-g1052-3-b",
+      "lecture-de-syllabes-facile-g1052-8-b",
+      "lecture-de-syllabes-difficile-g1052-13-b",
+      "lecture-de-syllabes-g1052-4-b",
+      "lecture-de-syllabes-facile-g1052-9-b",
+      "lecture-de-syllabes-difficile-g1052-14-b"
+     ],
+     "avoid": [
+      "lecture-de-syllabes-g1052-b",
+      "lecture-de-syllabes-g1052-2-b",
+      "lecture-de-syllabes-g1052-5-b",
+      "lecture-de-syllabes-facile-g1052-6-b",
+      "lecture-de-syllabes-facile-g1052-7-b",
+      "lecture-de-syllabes-facile-g1052-10-b",
+      "lecture-de-syllabes-difficile-g1052-11-b",
+      "lecture-de-syllabes-difficile-g1052-12-b",
+      "lecture-de-syllabes-difficile-g1052-15-b"
+     ]
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#un-livre-dechiffrable",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-628": "Un petit livre à lire tout seul"
+     },
+     "prefer": [
+      "petits-livres-k628-bonjourmaman",
+      "petits-livres-k628-lemoutonetlelion",
+      "petits-livres-k628-leballondenina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-cursive-et-copie",
+   "slug": "ecriture-cursive-et-copie-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Écrire en cursive et copier",
+   "metaTitle": "Écriture cursive CP : lettres et copie | Séquence",
+   "metaDescription": "Français CP : 5 leçons sur 2 semaines pour écrire les minuscules cursives, laisser un espace entre les mots, copier un mot puis une phrase sans erreur.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:cursive-writing",
+     "id": "2:cursive-writing#minuscules-cursives",
+     "types": [
+      "G2-377"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "G2-377": "Écriture cursive : une famille de lettres"
+     }
+    },
+    {
+     "point": "2:cursive-writing",
+     "id": "2:cursive-writing#lettres-attachees-on-ou-ch",
+     "types": [
+      "G1-051"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : on, om"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-3-onom",
+      "lettre-de-la-semaine-facile-g1051-8-onom",
+      "lettre-de-la-semaine-difficile-g1051-13-onom",
+      "lettre-de-la-semaine-g1051-4-onom",
+      "lettre-de-la-semaine-facile-g1051-9-onom",
+      "lettre-de-la-semaine-difficile-g1051-14-onom"
+     ],
+     "avoid": [
+      "lettre-de-la-semaine-g1051-onom",
+      "lettre-de-la-semaine-g1051-2-onom",
+      "lettre-de-la-semaine-g1051-5-onom",
+      "lettre-de-la-semaine-facile-g1051-6-onom",
+      "lettre-de-la-semaine-facile-g1051-7-onom",
+      "lettre-de-la-semaine-facile-g1051-10-onom",
+      "lettre-de-la-semaine-difficile-g1051-11-onom",
+      "lettre-de-la-semaine-difficile-g1051-12-onom",
+      "lettre-de-la-semaine-difficile-g1051-15-onom"
+     ]
+    },
+    {
+     "point": "1:copy-words-and-sentences",
+     "id": "1:copy-words-and-sentences#copier-des-mots",
+     "types": [
+      "G1-054"
+     ],
+     "titles": {
+      "G1-054": "Copier sans erreur : des mots"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ecriture-cursive-g1054-mots",
+      "ecriture-cursive-g1054-2-mots",
+      "ecriture-cursive-g1054-3-mots",
+      "ecriture-cursive-g1054-4-mots",
+      "ecriture-cursive-g1054-5-mots",
+      "ecriture-cursive-facile-g1054-6-mots",
+      "ecriture-cursive-facile-g1054-7-mots",
+      "ecriture-cursive-facile-g1054-8-mots",
+      "ecriture-cursive-facile-g1054-9-mots",
+      "ecriture-cursive-facile-g1054-10-mots",
+      "ecriture-cursive-difficile-g1054-11-mots",
+      "ecriture-cursive-difficile-g1054-12-mots",
+      "ecriture-cursive-difficile-g1054-13-mots",
+      "ecriture-cursive-difficile-g1054-14-mots",
+      "ecriture-cursive-difficile-g1054-15-mots"
+     ]
+    },
+    {
+     "point": "1:copy-words-and-sentences",
+     "id": "1:copy-words-and-sentences#copier-une-phrase",
+     "types": [
+      "G1-054"
+     ],
+     "titles": {
+      "G1-054": "Copier sans erreur : une phrase"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ecriture-cursive-g1054-phrase",
+      "ecriture-cursive-g1054-2-phrase",
+      "ecriture-cursive-g1054-3-phrase",
+      "ecriture-cursive-g1054-4-phrase",
+      "ecriture-cursive-g1054-5-phrase",
+      "ecriture-cursive-facile-g1054-6-phrase",
+      "ecriture-cursive-facile-g1054-7-phrase",
+      "ecriture-cursive-facile-g1054-8-phrase",
+      "ecriture-cursive-facile-g1054-9-phrase",
+      "ecriture-cursive-facile-g1054-10-phrase",
+      "ecriture-cursive-difficile-g1054-11-phrase",
+      "ecriture-cursive-difficile-g1054-12-phrase",
+      "ecriture-cursive-difficile-g1054-13-phrase",
+      "ecriture-cursive-difficile-g1054-14-phrase",
+      "ecriture-cursive-difficile-g1054-15-phrase"
+     ]
+    },
+    {
+     "point": "K:spaces-between-words",
+     "id": "K:spaces-between-words#l-espace-entre-les-mots",
+     "types": [
+      "G1-730"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-sons-c-g-e-oi-eu-z",
+   "slug": "sons-c-qu-g-oi-eu-z-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Encore des sons : c, qu, g, è, oi, eu, z",
+   "metaTitle": "Lecture CP période 3 : c, qu, g, oi, eu | Séquence",
+   "metaDescription": "Français CP : 10 leçons sur 3 semaines pour lire et écrire c, qu, g, è, oi, eu, z, repérer les lettres muettes, suivre la ponctuation.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-k",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : c, k, qu",
+      "G1-052": "Je lis avec c, k, qu"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-ckqu",
+      "lettre-de-la-semaine-g1051-2-ckqu",
+      "lettre-de-la-semaine-g1051-3-ckqu",
+      "lettre-de-la-semaine-g1051-4-ckqu",
+      "lettre-de-la-semaine-g1051-5-ckqu",
+      "lettre-de-la-semaine-facile-g1051-6-ckqu",
+      "lettre-de-la-semaine-facile-g1051-7-ckqu",
+      "lettre-de-la-semaine-facile-g1051-8-ckqu",
+      "lettre-de-la-semaine-facile-g1051-9-ckqu",
+      "lettre-de-la-semaine-facile-g1051-10-ckqu",
+      "lettre-de-la-semaine-difficile-g1051-11-ckqu",
+      "lettre-de-la-semaine-difficile-g1051-12-ckqu",
+      "lettre-de-la-semaine-difficile-g1051-13-ckqu",
+      "lettre-de-la-semaine-difficile-g1051-14-ckqu",
+      "lettre-de-la-semaine-difficile-g1051-15-ckqu",
+      "lecture-de-syllabes-g1052-ckqu",
+      "lecture-de-syllabes-g1052-2-ckqu",
+      "lecture-de-syllabes-g1052-3-ckqu",
+      "lecture-de-syllabes-g1052-4-ckqu",
+      "lecture-de-syllabes-g1052-5-ckqu",
+      "lecture-de-syllabes-facile-g1052-6-ckqu",
+      "lecture-de-syllabes-facile-g1052-7-ckqu",
+      "lecture-de-syllabes-facile-g1052-8-ckqu",
+      "lecture-de-syllabes-facile-g1052-9-ckqu",
+      "lecture-de-syllabes-facile-g1052-10-ckqu",
+      "lecture-de-syllabes-difficile-g1052-11-ckqu",
+      "lecture-de-syllabes-difficile-g1052-12-ckqu",
+      "lecture-de-syllabes-difficile-g1052-13-ckqu",
+      "lecture-de-syllabes-difficile-g1052-14-ckqu",
+      "lecture-de-syllabes-difficile-g1052-15-ckqu"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-g",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : g, gu",
+      "G1-052": "Je lis avec g, gu"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-ggu",
+      "lettre-de-la-semaine-g1051-2-ggu",
+      "lettre-de-la-semaine-g1051-3-ggu",
+      "lettre-de-la-semaine-g1051-4-ggu",
+      "lettre-de-la-semaine-g1051-5-ggu",
+      "lettre-de-la-semaine-facile-g1051-6-ggu",
+      "lettre-de-la-semaine-facile-g1051-7-ggu",
+      "lettre-de-la-semaine-facile-g1051-8-ggu",
+      "lettre-de-la-semaine-facile-g1051-9-ggu",
+      "lettre-de-la-semaine-facile-g1051-10-ggu",
+      "lettre-de-la-semaine-difficile-g1051-11-ggu",
+      "lettre-de-la-semaine-difficile-g1051-12-ggu",
+      "lettre-de-la-semaine-difficile-g1051-13-ggu",
+      "lettre-de-la-semaine-difficile-g1051-14-ggu",
+      "lettre-de-la-semaine-difficile-g1051-15-ggu",
+      "lecture-de-syllabes-g1052-ggu",
+      "lecture-de-syllabes-g1052-2-ggu",
+      "lecture-de-syllabes-g1052-3-ggu",
+      "lecture-de-syllabes-g1052-4-ggu",
+      "lecture-de-syllabes-g1052-5-ggu",
+      "lecture-de-syllabes-facile-g1052-6-ggu",
+      "lecture-de-syllabes-facile-g1052-7-ggu",
+      "lecture-de-syllabes-facile-g1052-8-ggu",
+      "lecture-de-syllabes-facile-g1052-9-ggu",
+      "lecture-de-syllabes-facile-g1052-10-ggu",
+      "lecture-de-syllabes-difficile-g1052-11-ggu",
+      "lecture-de-syllabes-difficile-g1052-12-ggu",
+      "lecture-de-syllabes-difficile-g1052-13-ggu",
+      "lecture-de-syllabes-difficile-g1052-14-ggu",
+      "lecture-de-syllabes-difficile-g1052-15-ggu"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-e-ouvert",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : è, ê",
+      "G1-052": "Je lis avec è, ê"
+     },
+     "tool": "letter-studio",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-eouvert",
+      "lettre-de-la-semaine-g1051-2-eouvert",
+      "lettre-de-la-semaine-g1051-3-eouvert",
+      "lettre-de-la-semaine-g1051-4-eouvert",
+      "lettre-de-la-semaine-g1051-5-eouvert",
+      "lettre-de-la-semaine-facile-g1051-6-eouvert",
+      "lettre-de-la-semaine-facile-g1051-7-eouvert",
+      "lettre-de-la-semaine-facile-g1051-8-eouvert",
+      "lettre-de-la-semaine-facile-g1051-9-eouvert",
+      "lettre-de-la-semaine-facile-g1051-10-eouvert",
+      "lettre-de-la-semaine-difficile-g1051-11-eouvert",
+      "lettre-de-la-semaine-difficile-g1051-12-eouvert",
+      "lettre-de-la-semaine-difficile-g1051-13-eouvert",
+      "lettre-de-la-semaine-difficile-g1051-14-eouvert",
+      "lettre-de-la-semaine-difficile-g1051-15-eouvert",
+      "lecture-de-syllabes-g1052-eouvert",
+      "lecture-de-syllabes-g1052-2-eouvert",
+      "lecture-de-syllabes-g1052-3-eouvert",
+      "lecture-de-syllabes-g1052-4-eouvert",
+      "lecture-de-syllabes-g1052-5-eouvert",
+      "lecture-de-syllabes-facile-g1052-6-eouvert",
+      "lecture-de-syllabes-facile-g1052-7-eouvert",
+      "lecture-de-syllabes-facile-g1052-8-eouvert",
+      "lecture-de-syllabes-facile-g1052-9-eouvert",
+      "lecture-de-syllabes-facile-g1052-10-eouvert",
+      "lecture-de-syllabes-difficile-g1052-11-eouvert",
+      "lecture-de-syllabes-difficile-g1052-12-eouvert",
+      "lecture-de-syllabes-difficile-g1052-13-eouvert",
+      "lecture-de-syllabes-difficile-g1052-14-eouvert",
+      "lecture-de-syllabes-difficile-g1052-15-eouvert"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-oi",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : oi",
+      "G1-052": "Je lis avec oi"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-oi",
+      "lettre-de-la-semaine-g1051-2-oi",
+      "lettre-de-la-semaine-g1051-3-oi",
+      "lettre-de-la-semaine-g1051-4-oi",
+      "lettre-de-la-semaine-g1051-5-oi",
+      "lettre-de-la-semaine-facile-g1051-6-oi",
+      "lettre-de-la-semaine-facile-g1051-7-oi",
+      "lettre-de-la-semaine-facile-g1051-8-oi",
+      "lettre-de-la-semaine-facile-g1051-9-oi",
+      "lettre-de-la-semaine-facile-g1051-10-oi",
+      "lettre-de-la-semaine-difficile-g1051-11-oi",
+      "lettre-de-la-semaine-difficile-g1051-12-oi",
+      "lettre-de-la-semaine-difficile-g1051-13-oi",
+      "lettre-de-la-semaine-difficile-g1051-14-oi",
+      "lettre-de-la-semaine-difficile-g1051-15-oi",
+      "lecture-de-syllabes-g1052-oi",
+      "lecture-de-syllabes-g1052-2-oi",
+      "lecture-de-syllabes-g1052-3-oi",
+      "lecture-de-syllabes-g1052-4-oi",
+      "lecture-de-syllabes-g1052-5-oi",
+      "lecture-de-syllabes-facile-g1052-6-oi",
+      "lecture-de-syllabes-facile-g1052-7-oi",
+      "lecture-de-syllabes-facile-g1052-8-oi",
+      "lecture-de-syllabes-facile-g1052-9-oi",
+      "lecture-de-syllabes-facile-g1052-10-oi",
+      "lecture-de-syllabes-difficile-g1052-11-oi",
+      "lecture-de-syllabes-difficile-g1052-12-oi",
+      "lecture-de-syllabes-difficile-g1052-13-oi",
+      "lecture-de-syllabes-difficile-g1052-14-oi",
+      "lecture-de-syllabes-difficile-g1052-15-oi"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-eu",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : eu, œu",
+      "G1-052": "Je lis avec eu, œu"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-euoeu",
+      "lettre-de-la-semaine-g1051-2-euoeu",
+      "lettre-de-la-semaine-g1051-3-euoeu",
+      "lettre-de-la-semaine-g1051-4-euoeu",
+      "lettre-de-la-semaine-g1051-5-euoeu",
+      "lettre-de-la-semaine-facile-g1051-6-euoeu",
+      "lettre-de-la-semaine-facile-g1051-7-euoeu",
+      "lettre-de-la-semaine-facile-g1051-8-euoeu",
+      "lettre-de-la-semaine-facile-g1051-9-euoeu",
+      "lettre-de-la-semaine-facile-g1051-10-euoeu",
+      "lettre-de-la-semaine-difficile-g1051-11-euoeu",
+      "lettre-de-la-semaine-difficile-g1051-12-euoeu",
+      "lettre-de-la-semaine-difficile-g1051-13-euoeu",
+      "lettre-de-la-semaine-difficile-g1051-14-euoeu",
+      "lettre-de-la-semaine-difficile-g1051-15-euoeu",
+      "lecture-de-syllabes-g1052-euoeu",
+      "lecture-de-syllabes-g1052-2-euoeu",
+      "lecture-de-syllabes-g1052-3-euoeu",
+      "lecture-de-syllabes-g1052-4-euoeu",
+      "lecture-de-syllabes-g1052-5-euoeu",
+      "lecture-de-syllabes-facile-g1052-6-euoeu",
+      "lecture-de-syllabes-facile-g1052-7-euoeu",
+      "lecture-de-syllabes-facile-g1052-8-euoeu",
+      "lecture-de-syllabes-facile-g1052-9-euoeu",
+      "lecture-de-syllabes-facile-g1052-10-euoeu",
+      "lecture-de-syllabes-difficile-g1052-11-euoeu",
+      "lecture-de-syllabes-difficile-g1052-12-euoeu",
+      "lecture-de-syllabes-difficile-g1052-13-euoeu",
+      "lecture-de-syllabes-difficile-g1052-14-euoeu",
+      "lecture-de-syllabes-difficile-g1052-15-euoeu"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-b-ou-d",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : b ou d",
+      "G1-052": "Je lis avec b ou d"
+     },
+     "tool": "letter-studio",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-boud",
+      "lettre-de-la-semaine-g1051-2-boud",
+      "lettre-de-la-semaine-g1051-3-boud",
+      "lettre-de-la-semaine-g1051-4-boud",
+      "lettre-de-la-semaine-g1051-5-boud",
+      "lettre-de-la-semaine-facile-g1051-6-boud",
+      "lettre-de-la-semaine-facile-g1051-7-boud",
+      "lettre-de-la-semaine-facile-g1051-8-boud",
+      "lettre-de-la-semaine-facile-g1051-9-boud",
+      "lettre-de-la-semaine-facile-g1051-10-boud",
+      "lettre-de-la-semaine-difficile-g1051-11-boud",
+      "lettre-de-la-semaine-difficile-g1051-12-boud",
+      "lettre-de-la-semaine-difficile-g1051-13-boud",
+      "lettre-de-la-semaine-difficile-g1051-14-boud",
+      "lettre-de-la-semaine-difficile-g1051-15-boud",
+      "lecture-de-syllabes-g1052-boud",
+      "lecture-de-syllabes-g1052-2-boud",
+      "lecture-de-syllabes-g1052-3-boud",
+      "lecture-de-syllabes-g1052-4-boud",
+      "lecture-de-syllabes-g1052-5-boud",
+      "lecture-de-syllabes-facile-g1052-6-boud",
+      "lecture-de-syllabes-facile-g1052-7-boud",
+      "lecture-de-syllabes-facile-g1052-8-boud",
+      "lecture-de-syllabes-facile-g1052-9-boud",
+      "lecture-de-syllabes-facile-g1052-10-boud",
+      "lecture-de-syllabes-difficile-g1052-11-boud",
+      "lecture-de-syllabes-difficile-g1052-12-boud",
+      "lecture-de-syllabes-difficile-g1052-13-boud",
+      "lecture-de-syllabes-difficile-g1052-14-boud",
+      "lecture-de-syllabes-difficile-g1052-15-boud"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-z",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : z, s, y",
+      "G1-052": "Je lis avec z, s, y"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-zsy",
+      "lettre-de-la-semaine-g1051-2-zsy",
+      "lettre-de-la-semaine-g1051-3-zsy",
+      "lettre-de-la-semaine-g1051-4-zsy",
+      "lettre-de-la-semaine-g1051-5-zsy",
+      "lettre-de-la-semaine-facile-g1051-6-zsy",
+      "lettre-de-la-semaine-facile-g1051-7-zsy",
+      "lettre-de-la-semaine-facile-g1051-8-zsy",
+      "lettre-de-la-semaine-facile-g1051-9-zsy",
+      "lettre-de-la-semaine-facile-g1051-10-zsy",
+      "lettre-de-la-semaine-difficile-g1051-11-zsy",
+      "lettre-de-la-semaine-difficile-g1051-12-zsy",
+      "lettre-de-la-semaine-difficile-g1051-13-zsy",
+      "lettre-de-la-semaine-difficile-g1051-14-zsy",
+      "lettre-de-la-semaine-difficile-g1051-15-zsy",
+      "lecture-de-syllabes-g1052-zsy",
+      "lecture-de-syllabes-g1052-2-zsy",
+      "lecture-de-syllabes-g1052-3-zsy",
+      "lecture-de-syllabes-g1052-4-zsy",
+      "lecture-de-syllabes-g1052-5-zsy",
+      "lecture-de-syllabes-facile-g1052-6-zsy",
+      "lecture-de-syllabes-facile-g1052-7-zsy",
+      "lecture-de-syllabes-facile-g1052-8-zsy",
+      "lecture-de-syllabes-facile-g1052-9-zsy",
+      "lecture-de-syllabes-facile-g1052-10-zsy",
+      "lecture-de-syllabes-difficile-g1052-11-zsy",
+      "lecture-de-syllabes-difficile-g1052-12-zsy",
+      "lecture-de-syllabes-difficile-g1052-13-zsy",
+      "lecture-de-syllabes-difficile-g1052-14-zsy",
+      "lecture-de-syllabes-difficile-g1052-15-zsy"
+     ]
+    },
+    {
+     "point": "1:silent-final-letters",
+     "id": "1:silent-final-letters#lettres-finales-muettes",
+     "types": [
+      "G1-058"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:sentence-types",
+     "id": "2:sentence-types#point-question-exclamation",
+     "types": [
+      "G2-638"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:read-with-punctuation",
+     "id": "1:read-with-punctuation#lire-la-ponctuation",
+     "types": [
+      "G1-055"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-sons-in-au-en-ai-c-g-doux",
+   "slug": "sons-in-ain-au-eau-en-ai-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge",
+   "metaTitle": "Lecture CP période 3 : in, au, en, ai | Séquence",
+   "metaDescription": "Français CP : 12 leçons sur 4 semaines pour lire et écrire in, ain, au, eau, en, ai, ç et ge, placer les accents, attacher les lettres.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-in",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : in, im, un",
+      "G1-052": "Je lis avec in, im, un"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-inimun",
+      "lettre-de-la-semaine-g1051-2-inimun",
+      "lettre-de-la-semaine-g1051-3-inimun",
+      "lettre-de-la-semaine-g1051-4-inimun",
+      "lettre-de-la-semaine-g1051-5-inimun",
+      "lettre-de-la-semaine-facile-g1051-6-inimun",
+      "lettre-de-la-semaine-facile-g1051-7-inimun",
+      "lettre-de-la-semaine-facile-g1051-8-inimun",
+      "lettre-de-la-semaine-facile-g1051-9-inimun",
+      "lettre-de-la-semaine-facile-g1051-10-inimun",
+      "lettre-de-la-semaine-difficile-g1051-11-inimun",
+      "lettre-de-la-semaine-difficile-g1051-12-inimun",
+      "lettre-de-la-semaine-difficile-g1051-13-inimun",
+      "lettre-de-la-semaine-difficile-g1051-14-inimun",
+      "lettre-de-la-semaine-difficile-g1051-15-inimun",
+      "lecture-de-syllabes-g1052-inimun",
+      "lecture-de-syllabes-g1052-2-inimun",
+      "lecture-de-syllabes-g1052-3-inimun",
+      "lecture-de-syllabes-g1052-4-inimun",
+      "lecture-de-syllabes-g1052-5-inimun",
+      "lecture-de-syllabes-facile-g1052-6-inimun",
+      "lecture-de-syllabes-facile-g1052-7-inimun",
+      "lecture-de-syllabes-facile-g1052-8-inimun",
+      "lecture-de-syllabes-facile-g1052-9-inimun",
+      "lecture-de-syllabes-facile-g1052-10-inimun",
+      "lecture-de-syllabes-difficile-g1052-11-inimun",
+      "lecture-de-syllabes-difficile-g1052-12-inimun",
+      "lecture-de-syllabes-difficile-g1052-13-inimun",
+      "lecture-de-syllabes-difficile-g1052-14-inimun",
+      "lecture-de-syllabes-difficile-g1052-15-inimun"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-ain-ein",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : ain, ein",
+      "G1-052": "Je lis avec ain, ein"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-ainein",
+      "lettre-de-la-semaine-g1051-2-ainein",
+      "lettre-de-la-semaine-g1051-3-ainein",
+      "lettre-de-la-semaine-g1051-4-ainein",
+      "lettre-de-la-semaine-g1051-5-ainein",
+      "lettre-de-la-semaine-facile-g1051-6-ainein",
+      "lettre-de-la-semaine-facile-g1051-7-ainein",
+      "lettre-de-la-semaine-facile-g1051-8-ainein",
+      "lettre-de-la-semaine-facile-g1051-9-ainein",
+      "lettre-de-la-semaine-facile-g1051-10-ainein",
+      "lettre-de-la-semaine-difficile-g1051-11-ainein",
+      "lettre-de-la-semaine-difficile-g1051-12-ainein",
+      "lettre-de-la-semaine-difficile-g1051-13-ainein",
+      "lettre-de-la-semaine-difficile-g1051-14-ainein",
+      "lettre-de-la-semaine-difficile-g1051-15-ainein",
+      "lecture-de-syllabes-g1052-ainein",
+      "lecture-de-syllabes-g1052-2-ainein",
+      "lecture-de-syllabes-g1052-3-ainein",
+      "lecture-de-syllabes-g1052-4-ainein",
+      "lecture-de-syllabes-g1052-5-ainein",
+      "lecture-de-syllabes-facile-g1052-6-ainein",
+      "lecture-de-syllabes-facile-g1052-7-ainein",
+      "lecture-de-syllabes-facile-g1052-8-ainein",
+      "lecture-de-syllabes-facile-g1052-9-ainein",
+      "lecture-de-syllabes-facile-g1052-10-ainein",
+      "lecture-de-syllabes-difficile-g1052-11-ainein",
+      "lecture-de-syllabes-difficile-g1052-12-ainein",
+      "lecture-de-syllabes-difficile-g1052-13-ainein",
+      "lecture-de-syllabes-difficile-g1052-14-ainein",
+      "lecture-de-syllabes-difficile-g1052-15-ainein"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-o-au-eau",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : au, eau",
+      "G1-052": "Je lis avec au, eau"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-aueau",
+      "lettre-de-la-semaine-g1051-2-aueau",
+      "lettre-de-la-semaine-g1051-3-aueau",
+      "lettre-de-la-semaine-g1051-4-aueau",
+      "lettre-de-la-semaine-g1051-5-aueau",
+      "lettre-de-la-semaine-facile-g1051-6-aueau",
+      "lettre-de-la-semaine-facile-g1051-7-aueau",
+      "lettre-de-la-semaine-facile-g1051-8-aueau",
+      "lettre-de-la-semaine-facile-g1051-9-aueau",
+      "lettre-de-la-semaine-facile-g1051-10-aueau",
+      "lettre-de-la-semaine-difficile-g1051-11-aueau",
+      "lettre-de-la-semaine-difficile-g1051-12-aueau",
+      "lettre-de-la-semaine-difficile-g1051-13-aueau",
+      "lettre-de-la-semaine-difficile-g1051-14-aueau",
+      "lettre-de-la-semaine-difficile-g1051-15-aueau",
+      "lecture-de-syllabes-g1052-aueau",
+      "lecture-de-syllabes-g1052-2-aueau",
+      "lecture-de-syllabes-g1052-3-aueau",
+      "lecture-de-syllabes-g1052-4-aueau",
+      "lecture-de-syllabes-g1052-5-aueau",
+      "lecture-de-syllabes-facile-g1052-6-aueau",
+      "lecture-de-syllabes-facile-g1052-7-aueau",
+      "lecture-de-syllabes-facile-g1052-8-aueau",
+      "lecture-de-syllabes-facile-g1052-9-aueau",
+      "lecture-de-syllabes-facile-g1052-10-aueau",
+      "lecture-de-syllabes-difficile-g1052-11-aueau",
+      "lecture-de-syllabes-difficile-g1052-12-aueau",
+      "lecture-de-syllabes-difficile-g1052-13-aueau",
+      "lecture-de-syllabes-difficile-g1052-14-aueau",
+      "lecture-de-syllabes-difficile-g1052-15-aueau"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-en-em",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : en, em",
+      "G1-052": "Je lis avec en, em"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-enem",
+      "lettre-de-la-semaine-g1051-2-enem",
+      "lettre-de-la-semaine-g1051-3-enem",
+      "lettre-de-la-semaine-g1051-4-enem",
+      "lettre-de-la-semaine-g1051-5-enem",
+      "lettre-de-la-semaine-facile-g1051-6-enem",
+      "lettre-de-la-semaine-facile-g1051-7-enem",
+      "lettre-de-la-semaine-facile-g1051-8-enem",
+      "lettre-de-la-semaine-facile-g1051-9-enem",
+      "lettre-de-la-semaine-facile-g1051-10-enem",
+      "lettre-de-la-semaine-difficile-g1051-11-enem",
+      "lettre-de-la-semaine-difficile-g1051-12-enem",
+      "lettre-de-la-semaine-difficile-g1051-13-enem",
+      "lettre-de-la-semaine-difficile-g1051-14-enem",
+      "lettre-de-la-semaine-difficile-g1051-15-enem",
+      "lecture-de-syllabes-g1052-enem",
+      "lecture-de-syllabes-g1052-2-enem",
+      "lecture-de-syllabes-g1052-3-enem",
+      "lecture-de-syllabes-g1052-4-enem",
+      "lecture-de-syllabes-g1052-5-enem",
+      "lecture-de-syllabes-facile-g1052-6-enem",
+      "lecture-de-syllabes-facile-g1052-7-enem",
+      "lecture-de-syllabes-facile-g1052-8-enem",
+      "lecture-de-syllabes-facile-g1052-9-enem",
+      "lecture-de-syllabes-facile-g1052-10-enem",
+      "lecture-de-syllabes-difficile-g1052-11-enem",
+      "lecture-de-syllabes-difficile-g1052-12-enem",
+      "lecture-de-syllabes-difficile-g1052-13-enem",
+      "lecture-de-syllabes-difficile-g1052-14-enem",
+      "lecture-de-syllabes-difficile-g1052-15-enem"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-ai-ei",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : ai, ei, h",
+      "G1-052": "Je lis avec ai, ei, h"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-aieih",
+      "lettre-de-la-semaine-g1051-2-aieih",
+      "lettre-de-la-semaine-g1051-3-aieih",
+      "lettre-de-la-semaine-g1051-4-aieih",
+      "lettre-de-la-semaine-g1051-5-aieih",
+      "lettre-de-la-semaine-facile-g1051-6-aieih",
+      "lettre-de-la-semaine-facile-g1051-7-aieih",
+      "lettre-de-la-semaine-facile-g1051-8-aieih",
+      "lettre-de-la-semaine-facile-g1051-9-aieih",
+      "lettre-de-la-semaine-facile-g1051-10-aieih",
+      "lettre-de-la-semaine-difficile-g1051-11-aieih",
+      "lettre-de-la-semaine-difficile-g1051-12-aieih",
+      "lettre-de-la-semaine-difficile-g1051-13-aieih",
+      "lettre-de-la-semaine-difficile-g1051-14-aieih",
+      "lettre-de-la-semaine-difficile-g1051-15-aieih",
+      "lecture-de-syllabes-g1052-aieih",
+      "lecture-de-syllabes-g1052-2-aieih",
+      "lecture-de-syllabes-g1052-3-aieih",
+      "lecture-de-syllabes-g1052-4-aieih",
+      "lecture-de-syllabes-g1052-5-aieih",
+      "lecture-de-syllabes-facile-g1052-6-aieih",
+      "lecture-de-syllabes-facile-g1052-7-aieih",
+      "lecture-de-syllabes-facile-g1052-8-aieih",
+      "lecture-de-syllabes-facile-g1052-9-aieih",
+      "lecture-de-syllabes-facile-g1052-10-aieih",
+      "lecture-de-syllabes-difficile-g1052-11-aieih",
+      "lecture-de-syllabes-difficile-g1052-12-aieih",
+      "lecture-de-syllabes-difficile-g1052-13-aieih",
+      "lecture-de-syllabes-difficile-g1052-14-aieih",
+      "lecture-de-syllabes-difficile-g1052-15-aieih"
+     ]
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#lire-le-tableau-de-syllabes",
+     "types": [
+      "G1-330",
+      "G1-306",
+      "G1-332"
+     ],
+     "tool": "blending-board",
+     "activity": null,
+     "titles": {
+      "G1-330": "Entoure la bonne syllabe",
+      "G1-306": "Lecture de syllabes"
+     }
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#c-doux",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : c, ç",
+      "G1-052": "Je lis avec c, ç"
+     },
+     "tool": "letter-studio",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-ccedille",
+      "lettre-de-la-semaine-g1051-2-ccedille",
+      "lettre-de-la-semaine-g1051-3-ccedille",
+      "lettre-de-la-semaine-g1051-4-ccedille",
+      "lettre-de-la-semaine-g1051-5-ccedille",
+      "lettre-de-la-semaine-facile-g1051-6-ccedille",
+      "lettre-de-la-semaine-facile-g1051-7-ccedille",
+      "lettre-de-la-semaine-facile-g1051-8-ccedille",
+      "lettre-de-la-semaine-facile-g1051-9-ccedille",
+      "lettre-de-la-semaine-facile-g1051-10-ccedille",
+      "lettre-de-la-semaine-difficile-g1051-11-ccedille",
+      "lettre-de-la-semaine-difficile-g1051-12-ccedille",
+      "lettre-de-la-semaine-difficile-g1051-13-ccedille",
+      "lettre-de-la-semaine-difficile-g1051-14-ccedille",
+      "lettre-de-la-semaine-difficile-g1051-15-ccedille",
+      "lecture-de-syllabes-g1052-ccedille",
+      "lecture-de-syllabes-g1052-2-ccedille",
+      "lecture-de-syllabes-g1052-3-ccedille",
+      "lecture-de-syllabes-g1052-4-ccedille",
+      "lecture-de-syllabes-g1052-5-ccedille",
+      "lecture-de-syllabes-facile-g1052-6-ccedille",
+      "lecture-de-syllabes-facile-g1052-7-ccedille",
+      "lecture-de-syllabes-facile-g1052-8-ccedille",
+      "lecture-de-syllabes-facile-g1052-9-ccedille",
+      "lecture-de-syllabes-facile-g1052-10-ccedille",
+      "lecture-de-syllabes-difficile-g1052-11-ccedille",
+      "lecture-de-syllabes-difficile-g1052-12-ccedille",
+      "lecture-de-syllabes-difficile-g1052-13-ccedille",
+      "lecture-de-syllabes-difficile-g1052-14-ccedille",
+      "lecture-de-syllabes-difficile-g1052-15-ccedille"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#g-doux",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : g, ge",
+      "G1-052": "Je lis avec g, ge"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-gge",
+      "lettre-de-la-semaine-g1051-2-gge",
+      "lettre-de-la-semaine-g1051-3-gge",
+      "lettre-de-la-semaine-g1051-4-gge",
+      "lettre-de-la-semaine-g1051-5-gge",
+      "lettre-de-la-semaine-facile-g1051-6-gge",
+      "lettre-de-la-semaine-facile-g1051-7-gge",
+      "lettre-de-la-semaine-facile-g1051-8-gge",
+      "lettre-de-la-semaine-facile-g1051-9-gge",
+      "lettre-de-la-semaine-facile-g1051-10-gge",
+      "lettre-de-la-semaine-difficile-g1051-11-gge",
+      "lettre-de-la-semaine-difficile-g1051-12-gge",
+      "lettre-de-la-semaine-difficile-g1051-13-gge",
+      "lettre-de-la-semaine-difficile-g1051-14-gge",
+      "lettre-de-la-semaine-difficile-g1051-15-gge",
+      "lecture-de-syllabes-g1052-gge",
+      "lecture-de-syllabes-g1052-2-gge",
+      "lecture-de-syllabes-g1052-3-gge",
+      "lecture-de-syllabes-g1052-4-gge",
+      "lecture-de-syllabes-g1052-5-gge",
+      "lecture-de-syllabes-facile-g1052-6-gge",
+      "lecture-de-syllabes-facile-g1052-7-gge",
+      "lecture-de-syllabes-facile-g1052-8-gge",
+      "lecture-de-syllabes-facile-g1052-9-gge",
+      "lecture-de-syllabes-facile-g1052-10-gge",
+      "lecture-de-syllabes-difficile-g1052-11-gge",
+      "lecture-de-syllabes-difficile-g1052-12-gge",
+      "lecture-de-syllabes-difficile-g1052-13-gge",
+      "lecture-de-syllabes-difficile-g1052-14-gge",
+      "lecture-de-syllabes-difficile-g1052-15-gge"
+     ]
+    },
+    {
+     "point": "1:letters-that-change-sound",
+     "id": "1:letters-that-change-sound#s-c-g-selon-la-lettre",
+     "types": [
+      "G1-056"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#syllabes-a-deux-consonnes",
+     "types": [
+      "G1-333",
+      "G1-331"
+     ],
+     "tool": "blending-board",
+     "activity": null,
+     "titles": {
+      "G1-333": "Syllabes complexes"
+     },
+     "prefer": [
+      "lecture-de-syllabes-g1333-5",
+      "lecture-de-syllabes-g1333-6",
+      "lecture-de-syllabes-g1333-2"
+     ],
+     "avoid": [
+      "lecture-de-syllabes-facile-g1331-7",
+      "lecture-de-syllabes-g1333"
+     ]
+    },
+    {
+     "point": "1:accents",
+     "id": "1:accents#les-accents",
+     "types": [
+      "G1-059"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:cursive-writing",
+     "id": "2:cursive-writing#attacher-les-lettres",
+     "types": [
+      "G2-385",
+      "G2-386"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-nom-determinant-accords",
+   "slug": "nom-determinant-genre-et-nombre-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Le nom et ses compagnons : masculin, féminin, singulier, pluriel",
+   "metaTitle": "Grammaire CP : genre et nombre du nom | Séquence",
+   "metaDescription": "Français CP : 7 leçons sur 2 semaines pour distinguer nom, verbe et adjectif, choisir un ou une, écrire le pluriel, accorder un groupe.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:word-classes",
+     "id": "1:word-classes#nom-ou-verbe",
+     "types": [
+      "G1-293",
+      "G1-300"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "nature-des-mots-animaux-g1293-4",
+      "nature-des-mots-hiver-g1293-2",
+      "nature-des-mots-fruits-g1293-3",
+      "nature-des-mots-facile-animaux-de-la-ferme-g1293-5",
+      "nature-des-mots-difficile-printemps-g1293-3",
+      "nature-des-mots-choses-qui-volent-g1300-6",
+      "nature-des-mots-facile-ete-g1300",
+      "nature-des-mots-difficile-plage-g1300-4"
+     ]
+    },
+    {
+     "point": "1:articles",
+     "id": "1:articles#un-ou-une",
+     "types": [
+      "G1-292"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "le-ou-la-animaux-nb-g1292-2",
+      "le-ou-la-accessoires-g1292-5",
+      "le-ou-la-nourriture-nb-3-g1292-6",
+      "le-ou-la-facile-divers-g1292-3"
+     ]
+    },
+    {
+     "point": "K:articles",
+     "id": "K:articles#le-la-les-determinants",
+     "types": [
+      "K-306",
+      "K-348"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "le-ou-la-animaux-k306",
+      "le-ou-la-camping-k306-3",
+      "le-ou-la-cuisine-nb-k306-2",
+      "le-ou-la-facile-ete-k306",
+      "imagier-education-nb-k348-2",
+      "imagier-facile-hiver-k348-5",
+      "imagier-difficile-cuisine-nb-k348-2"
+     ],
+     "avoid": [
+      "le-ou-la-fleurs-k306-5"
+     ]
+    },
+    {
+     "point": "K:singular-plural",
+     "id": "K:singular-plural#singulier-pluriel",
+     "types": [
+      "K-287",
+      "K-314"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "singulier-et-pluriel-fruits-k287",
+      "singulier-et-pluriel-vie-oceanique-k287-5",
+      "singulier-et-pluriel-vetements-nb-k287-6",
+      "singulier-et-pluriel-facile-outils-nb-k287-4",
+      "singulier-et-pluriel-difficile-formes-k287-3",
+      "singulier-et-pluriel-animaux-de-compagnie-k314-5",
+      "singulier-et-pluriel-fruits-k314-3"
+     ]
+    },
+    {
+     "point": "K:singular-plural",
+     "id": "K:singular-plural#du-pluriel-au-singulier",
+     "types": [
+      "K-313",
+      "K-316"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "singulier-et-pluriel-ferme-nb-k313-6",
+      "singulier-et-pluriel-formes-k313-3",
+      "singulier-et-pluriel-hiver-k313-5",
+      "singulier-et-pluriel-difficile-meubles-nb-k313-4",
+      "singulier-et-pluriel-vehicules-nb-k316-6",
+      "singulier-et-pluriel-difficile-hopital-k316-3"
+     ],
+     "avoid": [
+      "singulier-et-pluriel-difficile-bureau-de-poste-k316-5"
+     ]
+    },
+    {
+     "point": "1:agreement-chain",
+     "id": "1:agreement-chain#la-chaine-d-accords",
+     "types": [
+      "G1-057"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:pronouns",
+     "id": "1:pronouns#je-tu-il-elle",
+     "types": [
+      "G1-352"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-sons-er-gn-ill-ail-ien",
+   "slug": "sons-er-gn-ill-ail-ien-ph-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Les derniers sons : er, gn, ill, ail, ien, oin, ph, tion",
+   "metaTitle": "Lecture CP période 4 : er, gn, ill, ail | Séquence",
+   "metaDescription": "Français CP : 12 leçons sur 4 semaines pour lire er, gn, ill, ail, ien, oin, ph et tion, lire plus vite et réussir une dictée de mots.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-er-ez-et",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : er, ez, et",
+      "G1-052": "Je lis avec er, ez, et"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-erezet",
+      "lettre-de-la-semaine-g1051-2-erezet",
+      "lettre-de-la-semaine-g1051-3-erezet",
+      "lettre-de-la-semaine-g1051-4-erezet",
+      "lettre-de-la-semaine-g1051-5-erezet",
+      "lettre-de-la-semaine-facile-g1051-6-erezet",
+      "lettre-de-la-semaine-facile-g1051-7-erezet",
+      "lettre-de-la-semaine-facile-g1051-8-erezet",
+      "lettre-de-la-semaine-facile-g1051-9-erezet",
+      "lettre-de-la-semaine-facile-g1051-10-erezet",
+      "lettre-de-la-semaine-difficile-g1051-11-erezet",
+      "lettre-de-la-semaine-difficile-g1051-12-erezet",
+      "lettre-de-la-semaine-difficile-g1051-13-erezet",
+      "lettre-de-la-semaine-difficile-g1051-14-erezet",
+      "lettre-de-la-semaine-difficile-g1051-15-erezet",
+      "lecture-de-syllabes-g1052-erezet",
+      "lecture-de-syllabes-g1052-2-erezet",
+      "lecture-de-syllabes-g1052-3-erezet",
+      "lecture-de-syllabes-g1052-4-erezet",
+      "lecture-de-syllabes-g1052-5-erezet",
+      "lecture-de-syllabes-facile-g1052-6-erezet",
+      "lecture-de-syllabes-facile-g1052-7-erezet",
+      "lecture-de-syllabes-facile-g1052-8-erezet",
+      "lecture-de-syllabes-facile-g1052-9-erezet",
+      "lecture-de-syllabes-facile-g1052-10-erezet",
+      "lecture-de-syllabes-difficile-g1052-11-erezet",
+      "lecture-de-syllabes-difficile-g1052-12-erezet",
+      "lecture-de-syllabes-difficile-g1052-13-erezet",
+      "lecture-de-syllabes-difficile-g1052-14-erezet",
+      "lecture-de-syllabes-difficile-g1052-15-erezet"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-gn",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : gn",
+      "G1-052": "Je lis avec gn"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-gn",
+      "lettre-de-la-semaine-g1051-2-gn",
+      "lettre-de-la-semaine-g1051-3-gn",
+      "lettre-de-la-semaine-g1051-4-gn",
+      "lettre-de-la-semaine-g1051-5-gn",
+      "lettre-de-la-semaine-facile-g1051-6-gn",
+      "lettre-de-la-semaine-facile-g1051-7-gn",
+      "lettre-de-la-semaine-facile-g1051-8-gn",
+      "lettre-de-la-semaine-facile-g1051-9-gn",
+      "lettre-de-la-semaine-facile-g1051-10-gn",
+      "lettre-de-la-semaine-difficile-g1051-11-gn",
+      "lettre-de-la-semaine-difficile-g1051-12-gn",
+      "lettre-de-la-semaine-difficile-g1051-13-gn",
+      "lettre-de-la-semaine-difficile-g1051-14-gn",
+      "lettre-de-la-semaine-difficile-g1051-15-gn",
+      "lecture-de-syllabes-g1052-gn",
+      "lecture-de-syllabes-g1052-2-gn",
+      "lecture-de-syllabes-g1052-3-gn",
+      "lecture-de-syllabes-g1052-4-gn",
+      "lecture-de-syllabes-g1052-5-gn",
+      "lecture-de-syllabes-facile-g1052-6-gn",
+      "lecture-de-syllabes-facile-g1052-7-gn",
+      "lecture-de-syllabes-facile-g1052-8-gn",
+      "lecture-de-syllabes-facile-g1052-9-gn",
+      "lecture-de-syllabes-facile-g1052-10-gn",
+      "lecture-de-syllabes-difficile-g1052-11-gn",
+      "lecture-de-syllabes-difficile-g1052-12-gn",
+      "lecture-de-syllabes-difficile-g1052-13-gn",
+      "lecture-de-syllabes-difficile-g1052-14-gn",
+      "lecture-de-syllabes-difficile-g1052-15-gn"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-ill",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : ill",
+      "G1-052": "Je lis avec ill"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-ill",
+      "lettre-de-la-semaine-g1051-2-ill",
+      "lettre-de-la-semaine-g1051-3-ill",
+      "lettre-de-la-semaine-g1051-4-ill",
+      "lettre-de-la-semaine-g1051-5-ill",
+      "lettre-de-la-semaine-facile-g1051-6-ill",
+      "lettre-de-la-semaine-facile-g1051-7-ill",
+      "lettre-de-la-semaine-facile-g1051-8-ill",
+      "lettre-de-la-semaine-facile-g1051-9-ill",
+      "lettre-de-la-semaine-facile-g1051-10-ill",
+      "lettre-de-la-semaine-difficile-g1051-11-ill",
+      "lettre-de-la-semaine-difficile-g1051-12-ill",
+      "lettre-de-la-semaine-difficile-g1051-13-ill",
+      "lettre-de-la-semaine-difficile-g1051-14-ill",
+      "lettre-de-la-semaine-difficile-g1051-15-ill",
+      "lecture-de-syllabes-g1052-ill",
+      "lecture-de-syllabes-g1052-2-ill",
+      "lecture-de-syllabes-g1052-3-ill",
+      "lecture-de-syllabes-g1052-4-ill",
+      "lecture-de-syllabes-g1052-5-ill",
+      "lecture-de-syllabes-facile-g1052-6-ill",
+      "lecture-de-syllabes-facile-g1052-7-ill",
+      "lecture-de-syllabes-facile-g1052-8-ill",
+      "lecture-de-syllabes-facile-g1052-9-ill",
+      "lecture-de-syllabes-facile-g1052-10-ill",
+      "lecture-de-syllabes-difficile-g1052-11-ill",
+      "lecture-de-syllabes-difficile-g1052-12-ill",
+      "lecture-de-syllabes-difficile-g1052-13-ill",
+      "lecture-de-syllabes-difficile-g1052-14-ill",
+      "lecture-de-syllabes-difficile-g1052-15-ill"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-ail-eil-euil",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : ail, eil, euil",
+      "G1-052": "Je lis avec ail, eil, euil"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-aileileuil",
+      "lettre-de-la-semaine-g1051-2-aileileuil",
+      "lettre-de-la-semaine-g1051-3-aileileuil",
+      "lettre-de-la-semaine-g1051-4-aileileuil",
+      "lettre-de-la-semaine-g1051-5-aileileuil",
+      "lettre-de-la-semaine-facile-g1051-6-aileileuil",
+      "lettre-de-la-semaine-facile-g1051-7-aileileuil",
+      "lettre-de-la-semaine-facile-g1051-8-aileileuil",
+      "lettre-de-la-semaine-facile-g1051-9-aileileuil",
+      "lettre-de-la-semaine-facile-g1051-10-aileileuil",
+      "lettre-de-la-semaine-difficile-g1051-11-aileileuil",
+      "lettre-de-la-semaine-difficile-g1051-12-aileileuil",
+      "lettre-de-la-semaine-difficile-g1051-13-aileileuil",
+      "lettre-de-la-semaine-difficile-g1051-14-aileileuil",
+      "lettre-de-la-semaine-difficile-g1051-15-aileileuil",
+      "lecture-de-syllabes-g1052-aileileuil",
+      "lecture-de-syllabes-g1052-2-aileileuil",
+      "lecture-de-syllabes-g1052-3-aileileuil",
+      "lecture-de-syllabes-g1052-4-aileileuil",
+      "lecture-de-syllabes-g1052-5-aileileuil",
+      "lecture-de-syllabes-facile-g1052-6-aileileuil",
+      "lecture-de-syllabes-facile-g1052-7-aileileuil",
+      "lecture-de-syllabes-facile-g1052-8-aileileuil",
+      "lecture-de-syllabes-facile-g1052-9-aileileuil",
+      "lecture-de-syllabes-facile-g1052-10-aileileuil",
+      "lecture-de-syllabes-difficile-g1052-11-aileileuil",
+      "lecture-de-syllabes-difficile-g1052-12-aileileuil",
+      "lecture-de-syllabes-difficile-g1052-13-aileileuil",
+      "lecture-de-syllabes-difficile-g1052-14-aileileuil",
+      "lecture-de-syllabes-difficile-g1052-15-aileileuil"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#son-ien-oin-ph",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : ien, oin, ph",
+      "G1-052": "Je lis avec ien, oin, ph"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-ienoinph",
+      "lettre-de-la-semaine-g1051-2-ienoinph",
+      "lettre-de-la-semaine-g1051-3-ienoinph",
+      "lettre-de-la-semaine-g1051-4-ienoinph",
+      "lettre-de-la-semaine-g1051-5-ienoinph",
+      "lettre-de-la-semaine-facile-g1051-6-ienoinph",
+      "lettre-de-la-semaine-facile-g1051-7-ienoinph",
+      "lettre-de-la-semaine-facile-g1051-8-ienoinph",
+      "lettre-de-la-semaine-facile-g1051-9-ienoinph",
+      "lettre-de-la-semaine-facile-g1051-10-ienoinph",
+      "lettre-de-la-semaine-difficile-g1051-11-ienoinph",
+      "lettre-de-la-semaine-difficile-g1051-12-ienoinph",
+      "lettre-de-la-semaine-difficile-g1051-13-ienoinph",
+      "lettre-de-la-semaine-difficile-g1051-14-ienoinph",
+      "lettre-de-la-semaine-difficile-g1051-15-ienoinph",
+      "lecture-de-syllabes-g1052-ienoinph",
+      "lecture-de-syllabes-g1052-2-ienoinph",
+      "lecture-de-syllabes-g1052-3-ienoinph",
+      "lecture-de-syllabes-g1052-4-ienoinph",
+      "lecture-de-syllabes-g1052-5-ienoinph",
+      "lecture-de-syllabes-facile-g1052-6-ienoinph",
+      "lecture-de-syllabes-facile-g1052-7-ienoinph",
+      "lecture-de-syllabes-facile-g1052-8-ienoinph",
+      "lecture-de-syllabes-facile-g1052-9-ienoinph",
+      "lecture-de-syllabes-facile-g1052-10-ienoinph",
+      "lecture-de-syllabes-difficile-g1052-11-ienoinph",
+      "lecture-de-syllabes-difficile-g1052-12-ienoinph",
+      "lecture-de-syllabes-difficile-g1052-13-ienoinph",
+      "lecture-de-syllabes-difficile-g1052-14-ienoinph",
+      "lecture-de-syllabes-difficile-g1052-15-ienoinph"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#y-x-w-tion",
+     "types": [
+      "G1-051",
+      "G1-052"
+     ],
+     "titles": {
+      "G1-051": "Fiche de son : y, x, w, tion",
+      "G1-052": "Je lis avec y, x, w, tion"
+     },
+     "tool": "letter-tiles",
+     "activity": null,
+     "prefer": [
+      "lettre-de-la-semaine-g1051-yxwtion",
+      "lettre-de-la-semaine-g1051-2-yxwtion",
+      "lettre-de-la-semaine-g1051-3-yxwtion",
+      "lettre-de-la-semaine-g1051-4-yxwtion",
+      "lettre-de-la-semaine-g1051-5-yxwtion",
+      "lettre-de-la-semaine-facile-g1051-6-yxwtion",
+      "lettre-de-la-semaine-facile-g1051-7-yxwtion",
+      "lettre-de-la-semaine-facile-g1051-8-yxwtion",
+      "lettre-de-la-semaine-facile-g1051-9-yxwtion",
+      "lettre-de-la-semaine-facile-g1051-10-yxwtion",
+      "lettre-de-la-semaine-difficile-g1051-11-yxwtion",
+      "lettre-de-la-semaine-difficile-g1051-12-yxwtion",
+      "lettre-de-la-semaine-difficile-g1051-13-yxwtion",
+      "lettre-de-la-semaine-difficile-g1051-14-yxwtion",
+      "lettre-de-la-semaine-difficile-g1051-15-yxwtion",
+      "lecture-de-syllabes-g1052-yxwtion",
+      "lecture-de-syllabes-g1052-2-yxwtion",
+      "lecture-de-syllabes-g1052-3-yxwtion",
+      "lecture-de-syllabes-g1052-4-yxwtion",
+      "lecture-de-syllabes-g1052-5-yxwtion",
+      "lecture-de-syllabes-facile-g1052-6-yxwtion",
+      "lecture-de-syllabes-facile-g1052-7-yxwtion",
+      "lecture-de-syllabes-facile-g1052-8-yxwtion",
+      "lecture-de-syllabes-facile-g1052-9-yxwtion",
+      "lecture-de-syllabes-facile-g1052-10-yxwtion",
+      "lecture-de-syllabes-difficile-g1052-11-yxwtion",
+      "lecture-de-syllabes-difficile-g1052-12-yxwtion",
+      "lecture-de-syllabes-difficile-g1052-13-yxwtion",
+      "lecture-de-syllabes-difficile-g1052-14-yxwtion",
+      "lecture-de-syllabes-difficile-g1052-15-yxwtion"
+     ]
+    },
+    {
+     "point": "K:segment-phonemes",
+     "id": "K:segment-phonemes#un-son-plusieurs-lettres",
+     "types": [
+      "K-318"
+     ],
+     "tool": "sound-boxes",
+     "activity": null,
+     "noEasy": [
+      "K-318"
+     ]
+    },
+    {
+     "point": "K:cvc-build",
+     "id": "K:cvc-build#construire-le-mot",
+     "types": [
+      "K-231",
+      "K-224"
+     ],
+     "tool": "letter-tiles",
+     "activity": "cvc-builder.build-cvc-word.rf-k-3",
+     "prefer": [
+      "construction-de-mots-k231-2",
+      "construction-de-mots-k231-3"
+     ]
+    },
+    {
+     "point": "1:digraphs",
+     "id": "1:digraphs#ou-on-oi",
+     "types": [
+      "G1-380",
+      "G1-392"
+     ],
+     "tool": "dictation-desk",
+     "activity": null
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "1:syllables-split#mots-longs",
+     "types": [
+      "G1-327",
+      "G1-326",
+      "G1-324"
+     ],
+     "tool": "syllable-splitter",
+     "activity": "domino-two-part.two-syllable.rf-1-3-e",
+     "prefer": [
+      "imagier-facile-camping-g1324-3"
+     ]
+    },
+    {
+     "point": "1:repeated-reading",
+     "id": "1:repeated-reading#lire-de-plus-en-plus-vite",
+     "types": [
+      "G1-786"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:dictation",
+     "id": "1:dictation#dictee-de-mots",
+     "types": [
+      "G1-053"
+     ],
+     "titles": {
+      "G1-053": "Dictée de mots"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "dictee-muette-g1053-mots",
+      "dictee-muette-g1053-2-mots",
+      "dictee-muette-g1053-3-mots",
+      "dictee-muette-g1053-4-mots",
+      "dictee-muette-g1053-5-mots",
+      "dictee-muette-facile-g1053-6-mots",
+      "dictee-muette-facile-g1053-7-mots",
+      "dictee-muette-facile-g1053-8-mots",
+      "dictee-muette-facile-g1053-9-mots",
+      "dictee-muette-facile-g1053-10-mots",
+      "dictee-muette-difficile-g1053-11-mots",
+      "dictee-muette-difficile-g1053-12-mots",
+      "dictee-muette-difficile-g1053-13-mots",
+      "dictee-muette-difficile-g1053-14-mots",
+      "dictee-muette-difficile-g1053-15-mots"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-comprendre-des-histoires",
+   "slug": "comprendre-une-histoire-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Comprendre une histoire lue ou entendue",
+   "metaTitle": "Compréhension CP : comprendre une histoire | Séquence",
+   "metaDescription": "Français CP : 7 leçons sur 2 semaines pour suivre une histoire et ses personnages, savoir qui est « il », deviner, prouver sa réponse.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:story-sequencing",
+     "id": "1:story-sequencing#que-se-passe-t-il-ensuite",
+     "types": [
+      "G1-400",
+      "G1-402"
+     ],
+     "tool": "story-line",
+     "activity": "wake-up-pip.retell-story.rl-k-2"
+    },
+    {
+     "point": "1:characters-setting-events",
+     "id": "1:characters-setting-events#les-personnages",
+     "types": [
+      "G1-734"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:pronouns",
+     "id": "1:pronouns#qui-est-il",
+     "types": [
+      "G1-371",
+      "G1-372"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:clues-and-smart-guesses",
+     "id": "1:clues-and-smart-guesses#lire-entre-les-lignes",
+     "types": [
+      "G1-887"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:story-key-details",
+     "id": "1:story-key-details#je-retourne-au-texte",
+     "types": [
+      "G1-739"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:fix-up-strategies",
+     "id": "1:fix-up-strategies#un-mot-inconnu",
+     "types": [
+      "G1-747"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:connections-and-comments",
+     "id": "1:connections-and-comments#je-pense-a-un-autre-livre",
+     "types": [
+      "G1-886"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-vocabulaire",
+   "slug": "vocabulaire-cp-familles-contraires-synonymes-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Des mots en familles, des mots contraires, des mots à deux sens",
+   "metaTitle": "Vocabulaire CP : familles et contraires | Séquence",
+   "metaDescription": "Français CP : 8 leçons sur 2 semaines pour trouver familles, contraires et synonymes, suivre l'ordre alphabétique, choisir tu ou vous.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:words-by-category",
+     "id": "1:words-by-category#ranger-et-justifier",
+     "types": [
+      "G2-651"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:root-words",
+     "id": "1:root-words#familles-de-mots",
+     "types": [
+      "G1-397"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:opposites",
+     "id": "1:opposites#les-contraires",
+     "types": [
+      "G1-307",
+      "G1-335"
+     ],
+     "tool": null,
+     "activity": "opposites.antonyms.k-l-5-b"
+    },
+    {
+     "point": "1:synonyms",
+     "id": "1:synonyms#les-synonymes",
+     "types": [
+      "G1-395"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:shades-of-meaning",
+     "id": "1:shades-of-meaning#du-plus-faible-au-plus-fort",
+     "types": [
+      "G1-396"
+     ],
+     "tool": null,
+     "activity": "shades.pick.l-1-5-d"
+    },
+    {
+     "point": "1:alphabetical-order",
+     "id": "1:alphabetical-order#ordre-alphabetique",
+     "types": [
+      "G1-262",
+      "G1-264"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ordre-alphabetique-fruits-g1262",
+      "ordre-alphabetique-cuisine-nb-g1262-2",
+      "ordre-alphabetique-oiseaux-g1262-3",
+      "ordre-alphabetique-facile-meubles-nb-g1262-4"
+     ]
+    },
+    {
+     "point": "K:two-meanings",
+     "id": "K:two-meanings#mots-a-deux-sens",
+     "types": [
+      "G2-652"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:tu-or-vous",
+     "id": "1:tu-or-vous#tu-ou-vous",
+     "types": [
+      "G1-060"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-lire-des-phrases",
+   "slug": "lire-et-construire-des-phrases-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Lire et construire des phrases",
+   "metaTitle": "Lecture CP : lire des phrases | Séquence",
+   "metaDescription": "Français CP : 9 leçons sur 3 semaines pour lire des consignes, dire vrai ou faux, trouver le mot qui manque, remettre les mots dans l'ordre.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "K:word-sentence-tracing#le-mot-du-jour",
+     "types": [
+      "K-388",
+      "K-391"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-388": "Le mot du jour",
+      "K-391": "Repasse les phrases"
+     },
+     "prefer": [
+      "mots-outils-k388-180-beaucoup",
+      "mots-outils-facile-k388-80-beaucoup",
+      "mots-outils-difficile-k388-280-beaucoup",
+      "mots-outils-k391-180-beaucoup",
+      "mots-outils-facile-k391-80-beaucoup",
+      "mots-outils-difficile-k391-280-beaucoup",
+      "mots-outils-k388-177-jamais",
+      "mots-outils-facile-k388-77-jamais",
+      "mots-outils-difficile-k388-277-jamais",
+      "mots-outils-k391-177-jamais",
+      "mots-outils-facile-k391-77-jamais",
+      "mots-outils-difficile-k391-277-jamais"
+     ]
+    },
+    {
+     "point": "K:sight-words-reading",
+     "id": "K:sight-words-reading#les-petits-mots-d-un-coup-d-oeil",
+     "types": [
+      "K-392",
+      "K-389"
+     ],
+     "tool": "heart-words",
+     "activity": "choice-board.read-sight-word.rf-k-3-c",
+     "titles": {
+      "K-392": "Trouve le mot",
+      "K-389": "Mots-outils en phrases"
+     },
+     "prefer": [
+      "mots-outils-k392-178-toujours",
+      "mots-outils-facile-k392-78-toujours",
+      "mots-outils-difficile-k392-278-toujours",
+      "mots-outils-k389-178-toujours",
+      "mots-outils-facile-k389-78-toujours",
+      "mots-outils-difficile-k389-278-toujours",
+      "mots-outils-k392-175-encore",
+      "mots-outils-facile-k392-75-encore",
+      "mots-outils-difficile-k392-275-encore",
+      "mots-outils-k389-175-encore",
+      "mots-outils-facile-k389-75-encore",
+      "mots-outils-difficile-k389-275-encore"
+     ]
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "1:read-and-follow#lis-et-colorie",
+     "types": [
+      "G1-251",
+      "G1-338"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "1:read-and-follow#vrai-ou-faux",
+     "types": [
+      "G1-341",
+      "G1-308"
+     ],
+     "tool": null,
+     "activity": "mending-basket.mend-page.rf-1-4-a"
+    },
+    {
+     "point": "1:cloze",
+     "id": "1:cloze#phrases-a-trous",
+     "types": [
+      "G1-350",
+      "G1-368"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "id": "1:unscramble-sentence#phrases-melangees",
+     "types": [
+      "G1-282",
+      "G1-249"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:question-words",
+     "id": "1:question-words#qui-que-ou",
+     "types": [
+      "G1-353",
+      "G1-373"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:read-cursive",
+     "id": "2:read-cursive#lire-la-cursive",
+     "types": [
+      "G2-387"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "1:spell-picture-words#dictee-muette",
+     "types": [
+      "G1-258",
+      "G1-301"
+     ],
+     "tool": "dictation-desk",
+     "activity": "word-clinic.spell-by-ear.l-1-2-e",
+     "prefer": [
+      "dictee-muette-vehicules-nb-g1258-6",
+      "dictee-muette-creatures-de-la-foret-g1258-5",
+      "dictee-muette-difficile-fruits-g1258-3",
+      "dictee-muette-nature-nb-g1301-2",
+      "dictee-muette-facile-salle-de-classe-n-b-g1301-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-verbe-et-phrase",
+   "slug": "verbe-et-phrase-etre-et-avoir-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Le verbe et la phrase : être, avoir, ne… pas",
+   "metaTitle": "Grammaire CP : être, avoir et la phrase | Séquence",
+   "metaDescription": "Français CP : 5 leçons sur 2 semaines pour trouver qui fait l'action, conjuguer être et avoir au présent, écrire une phrase avec ne… pas.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:who-does-the-action",
+     "id": "1:who-does-the-action#qui-fait-quoi",
+     "types": [
+      "G1-061"
+     ],
+     "titles": {
+      "G1-061": "Autour du verbe : qui fait quoi ?"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g1061-sujet",
+      "conjugaison-au-present-g1061-2-sujet",
+      "conjugaison-au-present-g1061-3-sujet",
+      "conjugaison-au-present-g1061-4-sujet",
+      "conjugaison-au-present-g1061-5-sujet",
+      "conjugaison-au-present-facile-g1061-6-sujet",
+      "conjugaison-au-present-facile-g1061-7-sujet",
+      "conjugaison-au-present-facile-g1061-8-sujet",
+      "conjugaison-au-present-facile-g1061-9-sujet",
+      "conjugaison-au-present-facile-g1061-10-sujet",
+      "conjugaison-au-present-difficile-g1061-11-sujet",
+      "conjugaison-au-present-difficile-g1061-12-sujet",
+      "conjugaison-au-present-difficile-g1061-13-sujet",
+      "conjugaison-au-present-difficile-g1061-14-sujet",
+      "conjugaison-au-present-difficile-g1061-15-sujet"
+     ]
+    },
+    {
+     "point": "1:who-does-the-action",
+     "id": "1:who-does-the-action#le-verbe-change",
+     "types": [
+      "G1-061"
+     ],
+     "titles": {
+      "G1-061": "Autour du verbe : hier, aujourd’hui, demain"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g1061-temps",
+      "conjugaison-au-present-g1061-2-temps",
+      "conjugaison-au-present-g1061-3-temps",
+      "conjugaison-au-present-g1061-4-temps",
+      "conjugaison-au-present-g1061-5-temps",
+      "conjugaison-au-present-facile-g1061-6-temps",
+      "conjugaison-au-present-facile-g1061-7-temps",
+      "conjugaison-au-present-facile-g1061-8-temps",
+      "conjugaison-au-present-facile-g1061-9-temps",
+      "conjugaison-au-present-facile-g1061-10-temps",
+      "conjugaison-au-present-difficile-g1061-11-temps",
+      "conjugaison-au-present-difficile-g1061-12-temps",
+      "conjugaison-au-present-difficile-g1061-13-temps",
+      "conjugaison-au-present-difficile-g1061-14-temps",
+      "conjugaison-au-present-difficile-g1061-15-temps"
+     ]
+    },
+    {
+     "point": "1:to-be-and-to-have",
+     "id": "1:to-be-and-to-have#etre-au-present",
+     "types": [
+      "G1-062"
+     ],
+     "titles": {
+      "G1-062": "Le verbe être au présent"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g1062-etre",
+      "conjugaison-au-present-g1062-2-etre",
+      "conjugaison-au-present-g1062-3-etre",
+      "conjugaison-au-present-g1062-4-etre",
+      "conjugaison-au-present-g1062-5-etre",
+      "conjugaison-au-present-facile-g1062-6-etre",
+      "conjugaison-au-present-facile-g1062-7-etre",
+      "conjugaison-au-present-facile-g1062-8-etre",
+      "conjugaison-au-present-facile-g1062-9-etre",
+      "conjugaison-au-present-facile-g1062-10-etre",
+      "conjugaison-au-present-difficile-g1062-11-etre",
+      "conjugaison-au-present-difficile-g1062-12-etre",
+      "conjugaison-au-present-difficile-g1062-13-etre",
+      "conjugaison-au-present-difficile-g1062-14-etre",
+      "conjugaison-au-present-difficile-g1062-15-etre"
+     ]
+    },
+    {
+     "point": "1:to-be-and-to-have",
+     "id": "1:to-be-and-to-have#avoir-au-present",
+     "types": [
+      "G1-062"
+     ],
+     "titles": {
+      "G1-062": "Le verbe avoir au présent"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g1062-avoir",
+      "conjugaison-au-present-g1062-2-avoir",
+      "conjugaison-au-present-g1062-3-avoir",
+      "conjugaison-au-present-g1062-4-avoir",
+      "conjugaison-au-present-g1062-5-avoir",
+      "conjugaison-au-present-facile-g1062-6-avoir",
+      "conjugaison-au-present-facile-g1062-7-avoir",
+      "conjugaison-au-present-facile-g1062-8-avoir",
+      "conjugaison-au-present-facile-g1062-9-avoir",
+      "conjugaison-au-present-facile-g1062-10-avoir",
+      "conjugaison-au-present-difficile-g1062-11-avoir",
+      "conjugaison-au-present-difficile-g1062-12-avoir",
+      "conjugaison-au-present-difficile-g1062-13-avoir",
+      "conjugaison-au-present-difficile-g1062-14-avoir",
+      "conjugaison-au-present-difficile-g1062-15-avoir"
+     ]
+    },
+    {
+     "point": "1:negative-sentences",
+     "id": "1:negative-sentences#ne-pas-et-exclamation",
+     "types": [
+      "G1-063"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-ecrire-ses-textes",
+   "slug": "production-d-ecrit-cp-premiers-textes-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Écrire ses premiers textes",
+   "metaTitle": "Production d'écrit CP : premiers textes | Séquence",
+   "metaDescription": "Français CP : 7 leçons sur 2 semaines pour écrire une phrase, une liste, un texte à la façon d'un auteur, une histoire en trois images.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:write-a-sentence",
+     "id": "1:write-a-sentence#une-phrase-pour-une-image",
+     "types": [
+      "G1-708"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:write-about-myself",
+     "id": "1:write-about-myself#j-ecris-sur-moi",
+     "types": [
+      "G1-740"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#je-sais-faire",
+     "types": [
+      "K-345",
+      "K-342"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:list-and-note",
+     "id": "1:list-and-note#une-liste-un-mot",
+     "types": [
+      "G1-741"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:write-in-the-style-of",
+     "id": "1:write-in-the-style-of#a-la-facon-de",
+     "types": [
+      "G1-064"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:story-writing",
+     "id": "1:story-writing#mon-histoire-en-trois-images",
+     "types": [
+      "G1-750"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:revise-and-edit-checklist",
+     "id": "1:revise-and-edit-checklist#je-relis-j-ameliore",
+     "types": [
+      "G1-742"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr1-lit-livres-poesie-parole",
+   "slug": "livres-poesies-et-prise-de-parole-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Livres, poésies et prise de parole",
+   "metaTitle": "CP : poésie, livres et langage oral | Séquence",
+   "metaDescription": "Français CP : 5 leçons sur 2 semaines pour réciter une poésie, présenter un objet, s'écouter, choisir un livre, tenir son carnet de lecteur.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:recite-poem",
+     "id": "1:recite-poem#reciter-une-poesie",
+     "types": [
+      "G1-692"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:show-and-tell",
+     "id": "1:show-and-tell#quoi-de-neuf",
+     "types": [
+      "G1-737"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:listen-and-comment",
+     "id": "2:listen-and-comment#je-m-ecoute-je-progresse",
+     "types": [
+      "G2-731"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:library-visit",
+     "id": "2:library-visit#a-la-bibliotheque",
+     "types": [
+      "G2-663"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:reading-journal",
+     "id": "2:reading-journal#mon-carnet-de-lecteur",
+     "types": [
+      "G2-665"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
    "id": "fr1-nombres-jusqu-a-10",
    "slug": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
    "status": "live",
@@ -2562,6 +5400,31 @@
     "frk-problemes",
     "frk-trier-representer",
     "frk-solides-assemblages"
+   ]
+  },
+  {
+   "id": "plan-1-literacy",
+   "slug": "progression-francais-cp",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Français CP : progression sur {weeks} semaines",
+   "metaTitle": "Français CP : progression annuelle en {units} séquences",
+   "metaDescription": "Progression de français au CP : {units} séquences sur {weeks} semaines, des premiers sons aux premiers textes. Lecture, écriture cursive, dictées, vocabulaire, grammaire.",
+   "units": [
+    "fr1-lit-bienvenue-au-cp",
+    "fr1-lit-premiers-sons",
+    "fr1-lit-sons-n-p-t-d-b-on-an",
+    "fr1-lit-cursive-et-copie",
+    "fr1-lit-sons-c-g-e-oi-eu-z",
+    "fr1-lit-sons-in-au-en-ai-c-g-doux",
+    "fr1-lit-nom-determinant-accords",
+    "fr1-lit-sons-er-gn-ill-ail-ien",
+    "fr1-lit-comprendre-des-histoires",
+    "fr1-lit-vocabulaire",
+    "fr1-lit-lire-des-phrases",
+    "fr1-lit-verbe-et-phrase",
+    "fr1-lit-ecrire-ses-textes",
+    "fr1-lit-livres-poesie-parole"
    ]
   },
   {

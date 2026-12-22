@@ -2977,3 +2977,18 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - A unit lesson of one class period says so in one line; new worksheet kinds need a place in `level-set-pathways/sequence.json` (else the deploy stops).
 - Traps: publish-bulk refuses descriptions under 120 characters; the session scratchpad is shared by all agents (keep own files in `stage-p`); 6 render places since today.
 - Next: HANDOFF item 0.
+
+**2026-12-22 (4) — PARALLEL ROUND 5: K-050 REPLACED IN 11 LANGUAGES; SWEDISH ÅK 1 AND ÅK 3 WORLD PAGES READY.**
+- Live: the 22 "Big and Small Patterns" pages (search visibility and titles kept; en and de were hidden for some hours by a wrong `--noindex` and are visible again); 685 printed-only pages are no longer called playable on the hubs.
+- Swedish NO/SO/idrott åk 1 (765) and åk 3 (915) reviewed, fixed, built; publishing after this entry. Åk 2, förskola themes (48 types), fr GS + CE1, nl groep 3 and the Swedish page-fault batch (394 pages) reviewed and in their one fix round.
+- French CP units started; 78 rows of the French curriculum added for them. `extra-points.json` has a field `share` (a page of one point handed out by another).
+- FOUND: old teaching points used by the year plans were never read against the new registries (sv 160, fr 327, nl 556, no 499 = lessons without a goal): work lists `stage-p/crosswalk-3/`, rows applied with `stage-p/publish/addrows.js`.
+- Rules from the reviews: the dangerous thing is never something a happy child does; road signs exactly as in the country (Swedish ones are YELLOW); envelopes are restavfall in Sweden; a corrigé is computed from the printed copy.
+- Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
+- Next: HANDOFF item 0.
+
+## 2026-12-22 (5) — PARALLEL ROUND 6 (small release; pages, curricula)
+- Live pages: Swedish NO/SO/idrott åk 1 (yfz, 765) and åk 3 (yhb, 915); French CE1 français (yib, 945) uploading. Printed-only list and page index brought up to date (300 pages had said "play").
+- German unit pages showed "{L} Angebote in {W} Wochen" raw in 125 descriptions: assemble.js now fills them, gate P1 refuses any unfilled placeholder.
+- Curricula: every topic of the year plans read against the goal texts (sv 193, fr 327, nl 556, no 499 points; 2,450 rows). Goals still without a lesson: `lcs-stage-d/stage-p/crosswalk-3/open-goals-<l>.tsv`; French maths 129 is the biggest gap (brief MATH-GAPS.md).
+- French CP year: 14 units, 112 lessons, notes and guides ready, native review running.

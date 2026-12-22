@@ -391,8 +391,8 @@ put('3:electricity-safety', 'G3-724',
   'Repetera reglerna: ”El och vatten hör aldrig ihop. En trasig sladd använder vi inte; vi säger till en vuxen. Vid fara ringer vi 112.” Läs den första uppgiften och gör den ihop. Barnen rör inga uttag eller sladdar i dag.',
   'Läs raden för barnet. Fråga: ”Kan någon skada sig om man gör så? Vad är säkrare?”', 'facit');
 put('3:water-cycle', 'G3-385',
-  '”Vattnet på jorden går runt, runt. Läs orden i listan och skriv varje ord vid rätt siffra på bilden.”',
-  'Fråga: ”Vart tar vattenpölen vägen? Vad händer när molnen blir tunga?” Läs orden: avdunstning, kondensation, nederbörd, uppsamling. Låt klassen förklara nederbörd med egna ord.',
+  '”Vattnet på jorden går runt, runt. Läs orden i rutan och skriv dem på raden med rätt siffra.”',
+  'Fråga: ”Vart tar vattenpölen vägen? Vad händer när molnen blir tunga?” Läs orden: avdunstning, kondensation, nederbörd, vattnet samlas. Låt klassen förklara nederbörd med egna ord.',
   'Barnet följer pilarna på bilden. Uppåt från vattnet: avdunstning. Moln bildas: kondensation. Regn eller snö: nederbörd.');
 put('3:life-in-a-lake', 'G3-224',
   '”I en sjö lever djur och växter på olika ställen: vid stranden, på ytan, i vattnet och på botten. Läs uppgifterna och svara.”',

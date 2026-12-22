@@ -3,7 +3,7 @@
  * Lärarkommentarer, svenska, ämnet svenska i förskoleklass och åk 1: de 62 lektionerna i Stage F-4 (Daily Teaching
  * System), som fyller läsåret: samtal och berättande, högläsning och boksamtal, de första bokstavsljuden i
  * förskoleklass, bokstäverna i åk 1 i ljudningsordningen i scripts/readers/scope.sv.js (s o l a, r i m, n e t, u f å,
- * k ä v, h j d, g y p, b ö, c x z w q), hjärteord, egna texter och faktatexter. Skrivna utifrån vad de svenska bladen på
+ * k ä v, h j d, g y p, b ö, c x z w q), hjärtord, egna texter och faktatexter. Skrivna utifrån vad de svenska bladen på
  * varje nivå TRYCKER (batch SV-A K-729 till K-734 och G1-710 till G1-730, batch SV-B K-735 till K-744 och G1-731 till
  * G1-750, och de äldre typerna K-319, K-331, K-350, K-230, G1-329 och K-223, renderade och lästa) och utifrån vad
  * verktygen verkligen gör (mini tools/<key>.js, bara det som alla lärare kan använda). Tilltal: du. Ingen
@@ -231,12 +231,12 @@ module.exports = {
       },
     },
     '1:tricky-words-said-was-of-could#och-jag-ar-och-det': {
-      title: 'Hjärteorden och, jag, är och det',
-      objective: 'Eleverna lär sig läsa och, jag, är och det som hjärteord: de ser vilken del som inte låter som den stavas, spårar och skriver orden och hittar dem bland andra ord och i korta meningar.',
+      title: 'Hjärtorden och, jag, är och det',
+      objective: 'Eleverna lär sig läsa och, jag, är och det som hjärtord: de ser vilken del som inte låter som den stavas, spårar och skriver orden och hittar dem bland andra ord och i korta meningar.',
       note: {
         mistake: 'Eleverna ljudar och bokstav för bokstav, o-c-h, och känner inte igen ordet de säger hela dagarna. Jag och det läser de med g och t, så som det står. I rutnätet färgläggs ord som liknar, och är tror många går att ljuda fast ä inte är infört än.',
-        words: 'Säg: ”Hjärtat visar den del vi lär oss utantill. I jag hörs inte g:et, i det hörs inte t:et.” ”Och säger vi å eller ock, så det lär vi oss som ett helt ord.” ”Är lär vi oss som helhet tills ä kommer.” I Hjärteord finns alla fyra orden på första hyllan; eleverna trycker på varje ruta och hjärtat visar delen att lära utantill.',
-        watch: 'Följ bladet: och har hjärtat över hela ordet, eftersom o låter å och ch låter k eller ingenting. Är lär ni er som helhet tills ä kommer. Lättare blad: ett ord i taget. Grundblad: alla fyra i ett rutnät med tolv ord. Svårare blad: läsa korta meningar (Det är ris.) och stryka under hjärteorden. Sätt upp orden på ordväggen.',
+        words: 'Säg: ”Hjärtat visar den del vi lär oss utantill. I jag hörs inte g:et, i det hörs inte t:et.” ”Och säger vi å eller ock, så det lär vi oss som ett helt ord.” ”Är lär vi oss som helhet tills ä kommer.” I Hjärtord finns alla fyra orden på första hyllan; eleverna trycker på varje ruta och hjärtat visar delen att lära utantill.',
+        watch: 'Följ bladet: och har hjärtat över hela ordet, eftersom o låter å och ch låter k eller ingenting. Är lär ni er som helhet tills ä kommer. Lättare blad: ett ord i taget. Grundblad: alla fyra i ett rutnät med tolv ord. Svårare blad: läsa korta meningar (Det är ris.) och stryka under hjärtorden. Sätt upp orden på ordväggen.',
       },
     },
     'K:word-picture-match#de-forsta-orden': {
@@ -303,22 +303,22 @@ module.exports = {
       },
     },
     '1:tricky-words-said-was-of-could#de-som-pa-och-till': {
-      title: 'Hjärteorden de, som, på och till',
-      objective: 'Eleverna lär sig läsa de, som, på och till som hjärteord, läser dem i meningar, skriver rätt hjärteord i luckor och skriver orden ur minnet.',
+      title: 'Hjärtorden de, som, på och till',
+      objective: 'Eleverna lär sig läsa de, som, på och till som hjärtord, läser dem i meningar, skriver rätt hjärtord i luckor och skriver orden ur minnet.',
       note: {
         mistake: 'Eleverna läser de som det står och som med o som i sol. När de skriver blir de ”dom”, och till skrivs med ett l. I luckorna väljer de ord efter bilden eller sätter de först i varje mening.',
-        words: 'Säg: ”De säger vi dom, men vi skriver d och e.” ”I som låter o som å.” ”Till har två l.” ”På har ett p som vi inte har lärt oss än; vi lär oss hela ordet.” I luckorna: ”Läs meningen och säg hm vid luckan. Pröva varje ord: låter det rätt?” I Hjärteord finns de på första hyllan; som bygger du under Mina ord med hjärtat på o och visar på tavlan.',
-        watch: 'På och till blir ljudningsbara när p och dubbelteckning kommer; tills dess lär ni er dem som hela ord och sätter upp dem på ordväggen. Lättare blad: ett ord i taget med en mening (De är ute.). Grundblad: välja rätt hjärteord i sex meningar. Svårare blad: du säger orden, eleverna viker bakåt vid strecket, skriver ur minnet och rättar själva; ordningen står i lärardelen.',
+        words: 'Säg: ”De säger vi dom, men vi skriver d och e.” ”I som låter o som å.” ”Till har två l.” ”På har ett p som vi inte har lärt oss än; vi lär oss hela ordet.” I luckorna: ”Läs meningen och säg hm vid luckan. Pröva varje ord: låter det rätt?” I Hjärtord finns de på första hyllan; som bygger du under Mina ord med hjärtat på o och visar på tavlan.',
+        watch: 'På och till blir ljudningsbara när p och dubbelteckning kommer; tills dess lär ni er dem som hela ord och sätter upp dem på ordväggen. Lättare blad: ett ord i taget med en mening (De är ute.). Grundblad: välja rätt hjärtord i sex meningar. Svårare blad: du säger orden, eleverna viker bakåt vid strecket, skriver ur minnet och rättar själva; ordningen står i lärardelen.',
       },
     },
     'K:capital-letter': {
       title: 'Läsa meningar med stor bokstav och punkt',
-      objective: 'Eleverna läser korta meningar av ljudningsbara ord och hjärteord, ser att en mening börjar med stor bokstav och slutar med punkt och skriver meningar rätt.',
+      objective: 'Eleverna läser korta meningar av ljudningsbara ord och hjärtord, ser att en mening börjar med stor bokstav och slutar med punkt och skriver meningar rätt.',
       routine: 'Dag 1: Meningsremsor: skriv tre meningar från klassen på remsor och klipp dem i ord. Varje elev håller ett ord och klassen bygger meningen på golvet: eleven med ordet som har stor bokstav ställer sig först, en elev med en stor röd punkt ställer sig sist. Läs meningen tillsammans och byt plats på två ord: är det fortfarande en mening? Dag 2: bladet.',
       note: {
         mistake: 'Eleverna tror att stor bokstav bara hör till namn, som Ola och Nils, och skriver musen och solen med liten bokstav när meningen börjar med dem. Punkten hamnar efter varje ord eller i slutet av raden i stället för efter meningen. På Svårare blad skriver de meningen rätt men glömmer punkten eller mellanrummen.',
         words: 'Säg: ”En mening börjar med stor bokstav och slutar med punkt. Punkten betyder: nu är meningen slut, andas.” Fråga om en mening som börjar med Musen: ”Varför har musen stor bokstav här?” Säg: ”Ett namn har alltid stor bokstav, var det än står.” Läs meningen högt och stanna vid punkten.',
-        watch: 'Lättare blad: läsa sex meningar och dra streck till rätt bild. Grundblad: ringa in den stora bokstaven och punkten i fem meningar och skriva av en mening. Svårare blad: meningarna saknar stor bokstav och punkt, och eleven skriver dem rätt. Meningarna har bara införda bokstäver och hjärteord. Titta också på mellanrummen i den avskrivna meningen.',
+        watch: 'Lättare blad: läsa sex meningar och dra streck till rätt bild. Grundblad: ringa in den stora bokstaven och punkten i fem meningar och skriva av en mening. Svårare blad: meningarna saknar stor bokstav och punkt, och eleven skriver dem rätt. Meningarna har bara införda bokstäver och hjärtord. Titta också på mellanrummen i den avskrivna meningen.',
       },
     },
 
@@ -369,7 +369,7 @@ module.exports = {
       note: {
         mistake: 'Eleverna ringar in ord som ser lika ut i början i stället för ord som låter lika i slutet. När de klappar stavelser klappar de en gång per ord, så att en rad med fem stavelser får tre klapp. På Svårare blad skriver de ett ord som passar i meningen men inte rimmar.',
         words: 'Säg: ”Ord som rimmar låter likadant i slutet: hus, mus.” ”Klappa och säg orden i stavelser. Hur många klapp blev det?” Vid luckan: ”Vad rimmar på ordet i raden före? Pröva flera ord och säg hela ramsan med vart och ett.”',
-        watch: 'Lättare blad: rimorden står i fetstil och eleverna färglägger dem. Grundblad: eleverna hittar rimorden själva. I Grundbladets ramsa rimmar också ror på stor och mor; godta det. Svårare blad: sista raden saknar sitt rimord och eleven skriver ett eget; alla ord som rimmar räknas. Ramsorna och hur många prickar första raden ska ha står i lärardelen. Ramsan har bara införda bokstäver och hjärteord, så eleverna kan läsa den själva.',
+        watch: 'Lättare blad: rimorden står i fetstil och eleverna färglägger dem. Grundblad: eleverna hittar rimorden själva. I Grundbladets ramsa rimmar också ror på stor och mor; godta det. Svårare blad: sista raden saknar sitt rimord och eleven skriver ett eget; alla ord som rimmar räknas. Ramsorna och hur många prickar första raden ska ha står i lärardelen. Ramsan har bara införda bokstäver och hjärtord, så eleverna kan läsa den själva.',
       },
     },
     '1:show-and-tell': {
@@ -415,11 +415,11 @@ module.exports = {
       },
     },
     '1:tricky-words-said-was-of-could#med-vad-hon-mig-och-dig': {
-      title: 'Hjärteorden med, vad, hon, mig och dig',
-      objective: 'Eleverna lär sig läsa med, vad, hon, mig och dig som hjärteord, skriver rätt ord i luckor i meningar och skriver en egen mening med två av orden.',
+      title: 'Hjärtorden med, vad, hon, mig och dig',
+      objective: 'Eleverna lär sig läsa med, vad, hon, mig och dig som hjärtord, skriver rätt ord i luckor i meningar och skriver en egen mening med två av orden.',
       note: {
         mistake: 'Eleverna skriver ”mej” och ”dej” som de säger, och ”me” och ”va”. Mig och dig blandas ihop i luckorna. Hon läser de med långt o, som i sol, och vad och var förväxlas när de läser snabbt.',
-        words: 'Säg: ”Mig säger vi mej, men vi skriver i och g.” ”I med och vad hörs d:et ofta inte, men det ska skrivas.” ”Hon har ett kort o, som i ost, fast det bara står ett n efter.” ”Mig handlar om mig själv, dig om den jag pratar med.” I Hjärteord finns vad, mig och dig på första hyllan; med och hon bygger du under Mina ord med hjärtat där bladet har det och visar på tavlan.',
+        words: 'Säg: ”Mig säger vi mej, men vi skriver i och g.” ”I med och vad hörs d:et ofta inte, men det ska skrivas.” ”Hon har ett kort o, som i ost, fast det bara står ett n efter.” ”Mig handlar om mig själv, dig om den jag pratar med.” I Hjärtord finns vad, mig och dig på första hyllan; med och hon bygger du under Mina ord med hjärtat där bladet har det och visar på tavlan.',
         watch: 'Lättare blad: två ord i taget och fyra meningar. Grundblad: alla fem orden och sex meningar. Svårare blad: spåra orden, skriva en egen mening med två av dem och rita till. Läs meningarna högt tillsammans innan eleverna fyller i. På bladet har mig och dig hjärtat över ig, och det är rätt: i:et låter e och g:et låter j, mej. Mej och dej i en egen text visar att eleven hör ljuden; visa hjärtat och öva stavningen.',
       },
     },
@@ -451,7 +451,7 @@ module.exports = {
       note: {
         mistake: 'Eleverna svarar ur minnet eller utifrån bilderna och letar inte i texten. Var och vart blandas ihop. På Svårare blad skriver de av en hel mening ur texten, eller ett ord som inte svarar på frågan. Om slutet berättar de vad som hände i stället för vad de tyckte.',
         words: 'Fråga: ”Var står det? Peka i texten.” Säg: ”Var frågar efter en plats där något är. Vart frågar efter dit någon går eller springer.” Om slutet: ”Vad hände sist? Tyckte du om det? Varför?”',
-        watch: 'Det finns två berättelser: Haren Hilda och räven, och Ali och kon Mira hos mormor. Lättare blad har sex meningar och bildsvar, Grundblad tio meningar och bildsvar, Svårare blad tio meningar och svar som eleven skriver på raden. Texten har bara bokstäver till och med h, j och d och hjärteorden till och med hon, mig och dig. Lyssna på högläsningen för kompisen: ord för ord eller i fraser?',
+        watch: 'Det finns två berättelser: Haren Hilda och räven, och Ali och kon Mira hos mormor. Lättare blad har sex meningar och bildsvar, Grundblad tio meningar och bildsvar, Svårare blad tio meningar och svar som eleven skriver på raden. Texten har bara bokstäver till och med h, j och d och hjärtorden till och med hon, mig och dig. Lyssna på högläsningen för kompisen: ord för ord eller i fraser?',
       },
     },
 
@@ -495,11 +495,11 @@ module.exports = {
       },
     },
     '1:tricky-words-said-was-of-could#kom-hade-dem-mycket-ocksa-och-nagon': {
-      title: 'Hjärteorden kom, hade, dem, mycket, också och någon',
-      objective: 'Eleverna lär sig läsa kom, hade, dem, mycket, också och någon som hjärteord, läser dem i meningar och ritar till, skriver dem ur minnet och skriver en egen mening med två av dem.',
+      title: 'Hjärtorden kom, hade, dem, mycket, också och någon',
+      objective: 'Eleverna lär sig läsa kom, hade, dem, mycket, också och någon som hjärtord, läser dem i meningar och ritar till, skriver dem ur minnet och skriver en egen mening med två av dem.',
       note: {
         mistake: 'Eleverna skriver orden som de säger dem: ”nån”, ”myke”, ”dom” och ”oxå”. Dem och de blandas ihop. I kom och också läser de o som i sol, och hade läser de med långt a.',
-        words: 'Säg: ”Någon säger vi nån, men g och o ska skrivas.” ”I också och kom låter o som å.” ”Mycket har ck, som vi inte har lärt oss än, och det sista t:et hörs oftast inte.” Om de och dem: ”De gör något. Jag ser dem.” I Hjärteord finns dem på första hyllan; de andra fem bygger du under Mina ord med hjärtat där bladet har det och visar på tavlan.',
+        words: 'Säg: ”Någon säger vi nån, men g och o ska skrivas.” ”I också och kom låter o som å.” ”Mycket har ck, som vi inte har lärt oss än, och det sista t:et hörs oftast inte.” Om de och dem: ”De gör något. Jag ser dem.” I Hjärtord finns dem på första hyllan; de andra fem bygger du under Mina ord med hjärtat där bladet har det och visar på tavlan.',
         watch: 'Lättare blad: tre ord med en mening var att läsa och rita till. Grundblad: alla sex orden i meningar. Svårare blad: du säger orden, eleverna viker bakåt vid strecket och skriver ur minnet; sedan en egen mening med två av orden. Ordningen står i lärardelen. Talspråksstavning i egna texter är vanligt; rätta bara de ord ni har övat.',
       },
     },

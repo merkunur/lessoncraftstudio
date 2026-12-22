@@ -9,8 +9,19 @@ const A = require('./_sv-lit-k-art2.js');
 const S = require('../dk-social-k-art.js');
 const SVB = require('../sv-b-art.js');
 const V2 = require('../vk-de-lit2-art.js');
-const { T, OUT, svg, sq, panel, src, person } = A;
+const { T, OUT, svg, sq, panel, src } = A;
 const f1 = S.f1, circ = S.circ;
+/** person() of dk-social-k-art.js draws long hair over the body and closes it under the chin: at print size it reads as a
+ *  beard. Here long hair falls BEHIND the body, over the shoulders: the face, the chin and the neck stay free. */
+const LONGS = { child: { r: 9.6, hy: -56.4, sh: 8.2 }, adult: { r: 9.5, hy: -90.5, sh: 11.5 } };
+function person(o0) {
+  if (o0.hair !== 'long' || o0.back) return A.person(o0);
+  const g = LONGS[o0.age || 'adult'], out = A.person({ ...o0, hair: 'short' }), { r, hy } = g, end = hy + 2.5 * r, w = g.sh * 1.22 + 1.6, c = S.HAIR[o0.hairColor] || o0.hairColor || S.HAIR.dark;
+  const d = `M${f1(-1.02 * r)},${f1(hy - 0.35 * r)} Q${f1(-1.42 * r)},${f1(hy + 0.8 * r)} ${f1(-w)},${f1(end - 3)} Q${f1(-w * 0.6)},${f1(end + 2.4)} 0,${f1(end)} Q${f1(w * 0.6)},${f1(end + 2.4)} ${f1(w)},${f1(end - 3)} Q${f1(1.42 * r)},${f1(hy + 0.8 * r)} ${f1(1.02 * r)},${f1(hy - 0.35 * r)} Z`;
+  const tag = /<g transform="rotate\([^)]*\)">/.exec(out.svg); if (!tag) throw new Error('fr-lit-k-art: the drawing of the figure has changed');
+  const i = tag.index + tag[0].length;
+  return { ...out, svg: out.svg.slice(0, i) + `<path data-flk-hair="behind" d="${d}" fill="${c}" stroke="${OUT}" stroke-width="1.2" stroke-linejoin="round"/>` + out.svg.slice(i) };
+}
 const R = (x, y, w, h, c, rx = 0, sw = 1.6) => `<rect x="${f1(x)}" y="${f1(y)}" width="${f1(w)}" height="${f1(h)}" rx="${rx}" fill="${c}"${sw ? ` stroke="${OUT}" stroke-width="${sw}"` : ''}/>`;
 const E = (x, y, rx, ry, c, sw = 1.6) => `<ellipse cx="${f1(x)}" cy="${f1(y)}" rx="${f1(rx)}" ry="${f1(ry)}" fill="${c}"${sw ? ` stroke="${OUT}" stroke-width="${sw}"` : ''}/>`;
 const L = (d, c = OUT, w = 2, extra = '') => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"${extra}/>`;
@@ -41,7 +52,8 @@ const say = (x, y, w = 62, h = 34, dir = -1) => `<g data-flk-say="1"><path d="M$
 
 /* ================================================================ scenes (300 wide, H high) */
 /** a bed seen from the front: the board, the pillow, the head, the blanket up to the chin */
-const bed = (H, k, x = 60, w = 104, blanket = '#7EA2E6') => R(x, H - 96, w, 70, '#A8743A', 6, 2) + E(x + w / 2, H - 58, w * 0.4, 14, '#FFFFFF', 1.8) + ki(k, { x: x + w / 2, y: H + 14, s: 1.35 }).replace(/<ellipse[^>]*fill="#FFFFFF"[^>]*\/><circle[^>]*\/>/g, '') + R(x + 5, H - 48, w - 10, 40, blanket, 7, 2) + `<rect x="${x + 6}" y="${f1(H - 47)}" width="${w - 12}" height="9" fill="#FFFFFF"/>` + L(`M${x + 5},${f1(H - 37)} H${x + w - 5}`, OUT, 1.4) + R(x - 2, H - 34, 8, 30, '#A8743A', 2, 1.8) + R(x + w - 6, H - 34, 8, 30, '#A8743A', 2, 1.8);
+const asleep = (H, k, cx, awake) => (awake ? ki(k, { x: cx, y: H + 14, s: 1.35 }).replace(/^/, `<svg x="0" y="-60" width="300" height="${f1(H + 16)}" viewBox="0 -60 300 ${f1(H + 16)}">`) + '</svg>' : `<svg x="0" y="-60" width="300" height="${f1(H + 16)}" viewBox="0 -60 300 ${f1(H + 16)}">` + ki(k, { x: cx, y: H + 14, s: 1.35, mood: 'calm' }).replace(/<ellipse[^>]*fill="#FFFFFF"[^>]*\/><circle[^>]*\/>/g, '') + [-5, 5].map((q) => L(`M${f1(cx + q - 3)},${f1(H - 62.6)} q3,3.4 6,0`, OUT, 1.7)).join('') + '</svg>');
+const bed = (H, k, x = 60, w = 104, blanket = '#7EA2E6', awake = false) => R(x, H - 96, w, 70, '#A8743A', 6, 2) + E(x + w / 2, H - 58, w * 0.4, 14, '#FFFFFF', 1.8) + asleep(H, k, x + w / 2, awake) + R(x + 5, H - 48, w - 10, 40, blanket, 7, 2) + `<rect x="${x + 6}" y="${f1(H - 47)}" width="${w - 12}" height="9" fill="#FFFFFF"/>` + L(`M${x + 5},${f1(H - 37)} H${x + w - 5}`, OUT, 1.4) + R(x - 2, H - 34, 8, 30, '#A8743A', 2, 1.8) + R(x + w - 6, H - 34, 8, 30, '#A8743A', 2, 1.8);
 const ouvert = (x, y, k = 1) => `<g transform="translate(${f1(x)} ${f1(y)}) scale(${k})">` + F('M0,-13 Q-11,-19 -22,-14 V7 Q-11,2 0,8 Q11,2 22,7 V-14 Q11,-19 0,-13 Z', '#FFFFFF', 1.8) + F('M0,-13 V8', 'none') + L('M-17,-9 q6,-2 12,1 M-17,-3 q6,-2 12,1 M6,-8 q6,-3 12,-1 M6,-2 q6,-3 12,-1', '#A79F93', 1.6) + '</g>';
 const SC = {
   /* greeting, asking, thanking */
@@ -49,7 +61,7 @@ const SC = {
   aurevoir: (H) => yard(H, 30) + R(0, H - 112, 58, 86, '#F1D9B5', 0, 2) + R(16, H - 84, 30, 58, '#8FB9D0', 0, 2) + maitresse({ x: 72, y: H - 14, s: 0.92, ra: [9, -9, 13, -22], turn: 1 }) + adulte({ x: 262, y: H - 8, s: 1.02, back: true }) + ki('ines', { x: 218, y: H - 8, s: 1.3, backpack: 'red', la: upL, ra: [7, 4, 15, -2], turn: -1 }),
   merci: (H) => [wall(H, '#EAF5F2') + ki('noe', { x: 78, y: H - 10, s: 1.4, ra: [8, 5, 17, 3], turn: 1 }) + ki('awa', { x: 222, y: H - 10, s: 1.4, la: [-8, 5, -17, 3], turn: -1 }), [['christmas/present', 124, H - 82, 52]]],
   pardon: (H) => wall(H) + ki('karim', { x: 70, y: H - 10, s: 1.4, ra: CHEST, mood: 'sad', turn: 1 }) + ki('lea', { x: 238, y: H - 10, s: 1.4, mood: 'sad', turn: -1 }) + [[124, 22, '#D9534F', 10], [152, 34, '#F4C542', -14], [176, 20, '#4A7BD0', 26], [146, 14, '#6BB36B', 0], [196, 16, '#8E6CC5', 40]].map(([x, y, c, a]) => `<g transform="rotate(${a} ${x} ${f1(H - y)})">${R(x - 10, H - y - 10, 20, 20, c, 2, 1.8)}</g>`).join(''),
-  bonnenuit: (H) => `<rect width="300" height="${f1(H)}" fill="#C9D3EA"/><rect y="${f1(H - 24)}" width="300" height="24" fill="#B49A78"/>` + R(196, 14, 58, 44, '#34466B', 3, 2.4) + `<path d="M232,24 a12,12 0 1 0 6,22 a14,14 0 0 1 -6,-22" fill="#F7E08A"/>` + bed(H, 'jeanne') + adulte({ x: 262, y: H - 8, s: 1.02, la: [-9, -6, -15, -14], turn: -1 }),
+  bonnenuit: (H) => `<rect width="300" height="${f1(H)}" fill="#C9D3EA"/><rect y="${f1(H - 24)}" width="300" height="24" fill="#B49A78"/>` + R(196, 14, 58, 44, '#34466B', 3, 2.4) + `<path d="M232,24 a12,12 0 1 0 6,22 a14,14 0 0 1 -6,-22" fill="#F7E08A"/>` + bed(H, 'jeanne', 60, 104, '#7EA2E6', true) + adulte({ x: 262, y: H - 8, s: 1.02, la: [-9, -6, -15, -14], turn: -1 }),
   bonappetit: (H) => [wall(H) + ki('ines', { x: 90, y: H - 4, s: 1.4 }) + ki('noe', { x: 210, y: H - 4, s: 1.4 }) + table(38, 224, H, 46), [['sachunterricht/suppe', 64, H - 80, 46], ['sachunterricht/suppe', 188, H - 80, 46]]],
   anniversaire: (H) => [wall(H, '#FBEFF3') + ki('karim', { x: 70, y: H - 6, s: 1.35, ra: UP }) + ki('jeanne', { x: 232, y: H - 6, s: 1.35, la: upL }) + table(94, 112, H, 44), [['sachunterricht/geburtstagstorte', 116, H - 104, 68]], L('M8,8 Q80,34 150,14 T292,8', '#8B8479', 1.6) + [28, 72, 116, 176, 222, 266].map((x, i) => F(`M${x - 8},${[17, 24, 20, 13, 19, 17][i]} h16 l-8,16 Z`, ['#D9534F', '#F4C542', '#4A7BD0', '#6BB36B', '#8E6CC5', '#F2784B'][i], 1.4)).join('')],
   svp: (H) => [wall(H, '#EAF5F2') + ki('awa', { x: 84, y: H - 10, s: 1.4, ra: [9, -3, 17, -8], turn: 1 }) + maitresse({ x: 224, y: H - 8, s: 1.02, la: [-10, 6, -20, -6], turn: -1 }), [['classroom/glue', 146, H - 88, 40]]],
@@ -78,8 +90,8 @@ function who(id, act) {
   return (H) => {
     const xs = ks.length === 1 ? [150] : [92, 208], s = Math.min(1.9, (H - 16) / 74), q = s / 1.5, pics = [];
     if (act === 'dort') {
-      const one = (k, x) => bed(H, k, x, 98, k === 'lea' || k === 'awa' ? '#F2A0B5' : '#7EA2E6') + TX(x + 78, f1(H - 98), 'z', 20, '#5B6C8F') + TX(x + 94, f1(H - 108), 'z', 24, '#5B6C8F');
-      return `<rect width="300" height="${f1(H)}" fill="#DDE4F3"/><rect y="${f1(H - 14)}" width="300" height="14" fill="#C6AC83"/>` + `<g transform="translate(150 ${f1(H)}) scale(${H > 200 ? (ks.length === 1 ? 1.45 : 1.08) : 1}) translate(-150 ${f1(-H)})">` + (ks.length === 1 ? one(ks[0], 100) : one(ks[0], 32) + one(ks[1], 168)) + '</g>';
+      const one = (k, x) => bed(H, k, x, 98, k === 'lea' || k === 'awa' ? '#F2A0B5' : '#7EA2E6') + TX(x + 107, f1(H - 62), 'z', 18, '#5B6C8F') + TX(x + 119, f1(H - 76), 'z', 23, '#5B6C8F');
+      return `<rect width="300" height="${f1(H)}" fill="#DDE4F3"/><rect y="${f1(H - 14)}" width="300" height="14" fill="#C6AC83"/>` + `<g transform="translate(150 ${f1(H)}) scale(${H > 200 ? (ks.length === 1 ? 1.45 : 1) : 1}) translate(-150 ${f1(-H)})">` + (ks.length === 1 ? one(ks[0], 100) : one(ks[0], 32) + one(ks[1], 168)) + '</g>';
     }
     let out = wall(H, id === 'il' || id === 'ils' ? '#F9EFDD' : '#EAF5F2');
     if (h.door) out += door(24, H, true);
@@ -117,6 +129,14 @@ const GENS = {
   herbe: () => E(50, 88, 44, 7, '#BFE0A8', 0) + [14, 24, 34, 44, 54, 64, 74, 84].map((x, i) => F(`M${x - 4},88 Q${x + (i % 2 ? 8 : -8)},${54 - (i % 3) * 10} ${x + (i % 2 ? 14 : -14)},${36 - (i % 3) * 10} Q${x + (i % 2 ? 14 : -4)},${62} ${x + 5},88 Z`, i % 2 ? '#7CC576' : '#5FAF5B', 1.6)).join(''),
 };
 const gens = (id, px) => sq(px, GENS[id]());
+/** things that the picture library shows in another way than the story: a stall at the market, a stick of chalk, stones */
+const stone = (x, y, k, c) => `<g transform="translate(${x} ${y}) scale(${k})">` + F('M-22,10 Q-26,-6 -12,-13 Q4,-20 17,-10 Q27,0 21,11 Q0,18 -22,10 Z', c, 2 / k) + L('M-12,-4 Q-4,-11 7,-9', '#FFFFFF', 2.6, ' opacity="0.7"') + '</g>';
+const CHOSES = {
+  etal: { d: () => R(10, 30, 5, 64, '#A8743A', 0, 1.6) + R(85, 30, 5, 64, '#A8743A', 0, 1.6) + [0, 1, 2, 3, 4, 5].map((i) => F(`M${8 + i * 14},8 h14 l${(i - 2.5) * 1.6 + 1},22 q-7.5,9 -15,0 Z`, i % 2 ? '#FFFFFF' : '#D9534F', 1.8)).join('') + R(6, 62, 88, 12, '#C98F4C', 1, 2) + R(11, 74, 78, 20, '#E3C08E', 0, 1.8) + L('M30,74 V94 M50,74 V94 M70,74 V94', '#A8743A', 1.6), pics: [['At the Supermarket/tomato', 9, 41, 21], ['At the Supermarket/carrot', 29, 40, 23], ['fruits/apple', 51, 41, 21], ['vegetables/cauliflower', 70, 41, 21]] },
+  craie: { d: () => R(6, 12, 88, 66, '#8B5E3C', 4, 2) + `<rect x="12" y="18" width="76" height="54" fill="#2F4A44"/>` + L('M20,58 q7,-26 14,0 t14,0 t10,-12', '#FFFFFF', 4) + `<g transform="translate(60 44) rotate(42)">${R(0, -7, 40, 14, '#FFFFFF', 4, 2)}${E(38, 0, 3.4, 7, '#E3E7EA', 1.8)}</g>` + L('M18,86 h7 M31,89 h4 M42,85 h8', '#C9CFD3', 3) },
+  pierres: { d: () => E(50, 88, 46, 7, '#E6DBC6', 0) + stone(26, 76, 0.98, '#9AA5AE') + stone(73, 77, 0.92, '#B6A994') + stone(50, 82, 0.8, '#7F8B95') + stone(48, 54, 0.95, '#A7B3BE') },
+};
+const chose = (id, px) => { const t = CHOSES[id], k = px / 100; return `<div data-svk-panel="1" data-flk-chose="${id}" style="position:relative;width:${px}px;height:${px}px;line-height:0;flex-shrink:0">${sq(px, t.d())}${(t.pics || []).map(([p, x, y, z]) => `<img src="${src(p)}" alt="" data-svk-inpic="${p}" style="position:absolute;left:${f1(x * k)}px;top:${f1(y * k)}px;width:${f1(z * k)}px;height:${f1(z * k)}px;object-fit:contain">`).join('')}</div>`; };
 const scene = (id, w, h) => { const q = /^pr-(\w+)-(.+)$/.exec(id); if (q) return panel(w, h, PR[q[1]](q[2].split('.'))); if (/^feuille-/.test(id)) return panel(w, h, FEUILLE[id.slice(8)]); const m = /^qui-(\w+)-(\w+)$/.exec(id); return panel(w, h, m ? who(m[1], m[2]) : SC[id]); };
 
 /* ================================================================ the three little pigs, in own drawings */
@@ -150,11 +170,14 @@ const pot = (inner = '') => F('M26,56 H74 L68,92 H32 Z', '#D0784E', 2) + R(22, 4
 const plate = (inner = '') => E(50, 74, 44, 12, '#FFFFFF', 2) + E(50, 72, 30, 7, '#F1F4F6', 1) + inner;
 const saladier = (inner) => F('M12,48 H88 Q86,88 50,88 Q14,88 12,48 Z', '#CFE9F5', 2.2) + inner;
 const bits = (ys = 48) => [[26, '#D9534F'], [38, '#F4C542'], [50, '#6BB36B'], [62, '#F2994B'], [74, '#D9534F'], [32, '#F2994B'], [56, '#F4C542'], [68, '#6BB36B']].map(([x, c], i) => R(x - 6, ys - 8 - (i % 3) * 5, 12, 12, c, 3, 1.4)).join('');
+/** a hand holds the bean over the hole in the earth; the arrow points down */
+const HOLE = E(50, 49, 9, 2.6, '#3E2A1C', 0);
+const HANDBEAN = F('M98,2 L74,4 Q62,6 56,13 L48,20 Q45,24 49,26 Q53,27 57,23 L62,20 Q58,26 57,30 Q57,34 61,33 Q66,30 70,24 L82,22 L98,20 Z', '#F6D2B0', 1.8) + F('M98,0 H84 V24 H98 Z', '#4A7BD0', 1.8) + E(53, 28, 6.4, 4.6, '#8E4A3A', 1.8) + L('M30,16 V36 M22,29 L30,38 L38,29', T.coral, 4.4);
 const cubes = (n) => Array.from({ length: n }, (_, i) => R(38, 78 - i * 14.6, 24, 14.6, ['#D9534F', '#F4C542', '#4A7BD0', '#6BB36B', '#8E6CC5'][i], 2, 1.8)).join('');
 const mask = (inner = '') => F('M18,34 Q50,18 82,34 Q86,74 50,86 Q14,74 18,34 Z', '#FFFFFF', 2.2) + E(36, 50, 8, 6, '#3A3530', 0) + E(64, 50, 8, 6, '#3A3530', 0) + inner;
 const PS = {
   haricot1: [() => pot() + E(26, 28, 9, 6, '#8E4A3A', 1.8) + E(44, 22, 9, 6, '#8E4A3A', 1.8) + E(70, 28, 9, 6, '#8E4A3A', 1.8)],
-  haricot2: [() => pot(`<rect x="26" y="46" width="48" height="6" fill="#6B4A32"/>`) + E(50, 32, 8, 5.6, '#8E4A3A', 1.8) + L('M50,40 v10', T.coral, 3)],
+  haricot2: [() => pot(`<rect x="26" y="46" width="48" height="6" fill="#6B4A32"/>`) + HOLE + HANDBEAN],
   haricot3: [() => L('M50,48 Q46,30 52,10', '#4F9A54', 4) + F('M50,32 Q30,30 26,16 Q44,14 50,32 Z', '#7CC576') + F('M52,20 Q70,20 76,6 Q58,4 52,20 Z', '#7CC576') + pot(`<rect x="26" y="46" width="48" height="6" fill="#6B4A32"/>`)],
   tour1: [() => [[14, 74, '#D9534F'], [40, 78, '#F4C542'], [68, 74, '#4A7BD0'], [26, 54, '#6BB36B'], [58, 52, '#8E6CC5']].map(([x, y, c], i) => `<g transform="rotate(${[-8, 12, 6, 20, -16][i]} ${x + 9} ${y + 9})">${R(x, y, 18, 18, c, 2, 1.8)}</g>`).join('')],
   tour2: [() => cubes(3) + R(70, 78, 18, 15, '#6BB36B', 2, 1.8) + R(12, 78, 18, 15, '#8E6CC5', 2, 1.8)],
@@ -277,4 +300,4 @@ const TROU = {
 const pin = (list, k) => (list || []).map(([p, x, y, z]) => `<img src="${src(p)}" alt="" data-svk-inpic="${p}" style="position:absolute;left:${f1(x * k)}px;top:${f1(y * k)}px;width:${f1(z * k)}px;height:${f1(z * k)}px;object-fit:contain">`).join('');
 const trou = (id, part, px) => { const t = TROU[id]; return `<div data-svk-panel="1" data-flk-trou="${id}-${part}" style="position:relative;width:${px}px;height:${px}px;line-height:0;flex-shrink:0">${sq(px, part === 'texte' ? t.d() : t.p())}${pin(part === 'texte' ? t.pics2 : t.pics, px / 100)}</div>`; };
 
-module.exports = { gens, livre, TROU, trou, princesse, KIDS, ki, HEAD, maitresse, adulte, scene, SC, HOLD, DUO, TALE, talePanel, hut, actor, pigAt, PS, step, TXT, txt, TOOL, tool, WR, wrName, written, VOIX, voix, JOUR, jour, place, cover, lit, svgPic, panel, yard, wall, R, E, L, F, TX, circ, f1, sq, svg, src, OUT, SVB, V2 };
+module.exports = { gens, chose, person, livre, TROU, trou, princesse, KIDS, ki, HEAD, maitresse, adulte, scene, SC, HOLD, DUO, TALE, talePanel, hut, actor, pigAt, PS, step, TXT, txt, TOOL, tool, WR, wrName, written, VOIX, voix, JOUR, jour, place, cover, lit, svgPic, panel, yard, wall, R, E, L, F, TX, circ, f1, sq, svg, src, OUT, SVB, V2 };

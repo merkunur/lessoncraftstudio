@@ -11665,7 +11665,7 @@
   {
    "unit": "sv-f-no-naturen-runt-oss",
    "slug": "naturen-runt-oss-forskoleklass",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -11853,7 +11853,7 @@
   {
    "unit": "sv-f-no-kroppen-och-vintern",
    "slug": "kroppen-och-vintern-forskoleklass",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -12041,7 +12041,7 @@
   {
    "unit": "sv-f-no-teknik-och-var",
    "slug": "teknik-och-var-i-naturen-forskoleklass",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -12257,7 +12257,7 @@
   {
    "unit": "sv-1-no-hosten-i-naturen",
    "slug": "hosten-i-naturen-no-ak-1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -12484,7 +12484,7 @@
   {
    "unit": "sv-1-no-kroppen-och-sinnena",
    "slug": "kroppen-och-sinnena-no-ak-1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -12711,7 +12711,7 @@
   {
    "unit": "sv-1-no-is-sno-och-vatten",
    "slug": "is-sno-och-vatten-no-ak-1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -12927,7 +12927,7 @@
   {
    "unit": "sv-1-no-teknik-i-vardagen",
    "slug": "teknik-i-vardagen-ak-1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -13115,7 +13115,7 @@
   {
    "unit": "sv-1-no-varen-i-naturen",
    "slug": "varen-i-naturen-no-ak-1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -13303,7 +13303,7 @@
   {
    "unit": "sv-2-no-skogen",
    "slug": "skogen-no-ak-2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -13530,7 +13530,7 @@
   {
    "unit": "sv-2-no-vatten-och-luft",
    "slug": "vatten-och-luft-no-ak-2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -13785,7 +13785,7 @@
   {
    "unit": "sv-2-no-ljus-och-ljud",
    "slug": "ljus-och-ljud-no-ak-2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -13973,7 +13973,7 @@
   {
    "unit": "sv-2-no-magneter-och-mekanismer",
    "slug": "magneter-och-enkla-mekanismer-ak-2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -14189,7 +14189,7 @@
   {
    "unit": "sv-2-no-smadjur-och-blommor",
    "slug": "smadjur-och-blommor-no-ak-2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -14377,7 +14377,7 @@
   {
    "unit": "sv-3-no-kroppens-organ",
    "slug": "kroppens-organ-och-halsa-no-ak-3",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -14565,7 +14565,7 @@
   {
    "unit": "sv-3-no-kraft-och-rorelse",
    "slug": "kraft-och-rorelse-no-ak-3",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -14781,7 +14781,7 @@
   {
    "unit": "sv-3-no-rymden",
    "slug": "rymden-no-ak-3",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -14969,7 +14969,7 @@
   {
    "unit": "sv-3-no-programmering-och-teknik",
    "slug": "programmering-och-teknik-ak-3",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -15157,7 +15157,7 @@
   {
    "unit": "sv-3-no-sjon-och-havet",
    "slug": "sjon-och-havet-no-ak-3",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -15423,7 +15423,7 @@
   {
    "unit": "sv-f-so-jag-du-och-vi",
    "slug": "jag-du-och-vi-forskoleklass",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -15639,7 +15639,7 @@
   {
    "unit": "sv-f-so-rattigheter-och-familj",
    "slug": "barns-rattigheter-och-min-familj-forskoleklass",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -15827,7 +15827,7 @@
   {
    "unit": "sv-f-so-var-hemort",
    "slug": "var-hemort-forskoleklass",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -16015,7 +16015,7 @@
   {
    "unit": "sv-1-so-vi-i-klassen",
    "slug": "vi-i-klassen-so-ak-1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -16270,7 +16270,7 @@
   {
    "unit": "sv-1-so-hogtider-och-traditioner",
    "slug": "hogtider-och-traditioner-so-ak-1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -16458,7 +16458,7 @@
   {
    "unit": "sv-1-so-trafiken-och-skolvagen",
    "slug": "trafiken-och-skolvagen-so-ak-1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -16674,7 +16674,7 @@
   {
    "unit": "sv-1-so-familj-forr-och-nu",
    "slug": "min-familj-forr-och-nu-so-ak-1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -16929,7 +16929,7 @@
   {
    "unit": "sv-1-so-naromradet-och-yrken",
    "slug": "naromradet-och-yrken-so-ak-1",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -17117,7 +17117,7 @@
   {
    "unit": "sv-2-so-demokrati-barnkonventionen",
    "slug": "demokrati-och-barnkonventionen-so-ak-2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -17333,7 +17333,7 @@
   {
    "unit": "sv-2-so-sverige-pa-kartan",
    "slug": "sverige-pa-kartan-so-ak-2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -17521,7 +17521,7 @@
   {
    "unit": "sv-2-so-religionernas-berattelser",
    "slug": "religionernas-berattelser-och-hogtider-ak-2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -17737,7 +17737,7 @@
   {
    "unit": "sv-2-so-hemortens-historia",
    "slug": "hemortens-historia-so-ak-2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -17925,7 +17925,7 @@
   {
    "unit": "sv-2-so-pengar-och-arbete",
    "slug": "pengar-och-arbete-so-ak-2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -18113,7 +18113,7 @@
   {
    "unit": "sv-2-so-allemansratten-och-landskapet",
    "slug": "allemansratten-och-landskapet-so-ak-2",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -18301,7 +18301,7 @@
   {
    "unit": "sv-3-so-stenaldern",
    "slug": "stenaldern-so-ak-3",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -18489,7 +18489,7 @@
   {
    "unit": "sv-3-so-bronsalder-jarnalder-vikingar",
    "slug": "bronsaldern-jarnaldern-och-vikingarna-ak-3",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -18744,7 +18744,7 @@
   {
    "unit": "sv-3-so-trygghet-i-samhallet",
    "slug": "trygghet-i-samhallet-so-ak-3",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -18999,7 +18999,7 @@
   {
    "unit": "sv-3-so-varlden-och-flytten",
    "slug": "varlden-och-manniskor-som-flyttar-so-ak-3",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -19187,7 +19187,7 @@
   {
    "unit": "sv-3-so-hallbar-framtid",
    "slug": "hallbar-framtid-so-ak-3",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,

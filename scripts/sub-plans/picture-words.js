@@ -156,7 +156,7 @@ const EXAMPLES_SV = {
   '2:vowel-length-word-pairs': { glas: '"glas – glass", the pair of the rule on the board', glass: 'the pair of the rule on the board' },
   // NO and SO (2026-12-22): what the talk before the page names on purpose, read one by one against the scripts
   '1:animal-classes-coverings': { fjädrar: 'the three coverings, on the board', mjölk: 'what makes a mammal', fisk: 'an animal the class names', fågel: 'an animal the class names', katt: 'an animal the class names', fiskar: 'the group that is not on the page, said on purpose', groda: 'the group that is not on the page, said on purpose' },
-  'K:healthy-food': { 'bröd': 'food of every day, said before the page', 'grönsaker': 'food of every day, said before the page', munkar: 'food of now and then, said before the page' },
+  'K:healthy-food': { 'mjölk': 'food of every day, said before the page', 'bröd': 'food of every day, said before the page', 'grönsaker': 'food of every day, said before the page', munkar: 'food of now and then, said before the page' },
   '3:sami-stories-and-beliefs': { renar: 'the work of some Sami, said before the page' },
   '1:animal-tracks': { sand: 'where tracks are seen' },
   '1:be-seen-in-the-dark': { lampor: 'the lamps of the car, why a reflector shines' },
@@ -206,6 +206,20 @@ const EXAMPLES_SV = {
   'K:take-turns-share': { gunga: 'the example of the talk' },
   'K:transport-flying': { båt: 'a comparison' },
   'K:weather-temperature': { rör: 'the verb röra' },
+  // the förskoleklass year (2026-12-22), read one by one against the scripts
+  'K:two-words-make-one': { regn: 'regn + rock, the example before the page' },
+  'K:count-on': { 'påse': 'a box or a bag with pencils in it, shown in front of the class' },
+  'K:animals-prepare-for-winter': { sova: 'a movement the children make' },
+  'K:animal-food': { uggla: 'a question to the class' },
+  'K:hygiene-habits': { ren: 'the adjective: clean' },
+  'K:safe-places-to-play': { bilar: 'a question about any place' },
+  'K:harvest-festival': { 'bröd': 'what flour becomes', bulle: 'what flour becomes', pasta: 'what flour becomes' },
+  'K:repair-not-throw-away': { pumpa: 'the verb: to pump' },
+  'K:solve-it-in-six-steps': { gunga: 'what the children of the page quarrel about' },
+  'K:land-and-water': { jorden: 'the earth', jordglob: 'the globe of the page, or of the classroom', trumma: 'the verb: to drum on the table' },
+  'K:pretend-bakery': { bulle: 'drawn on the board with its price' },
+  'K:neighborhood-map': { 'fågel': 'the view from above' },
+  'K:light-helps-us-see': { jacka: 'a thing that gives no light, the example' },
 };
 // things a type draws itself (Swedish week lessons), read from its pages
 const DRAWN_SV = {};

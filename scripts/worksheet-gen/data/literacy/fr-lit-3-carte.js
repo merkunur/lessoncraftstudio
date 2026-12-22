@@ -14,16 +14,16 @@ const RIV = {
 };
 const CIT = { Paris: [2.35, 48.86], Orléans: [1.9, 47.9], Tours: [0.68, 47.39], Nantes: [-1.55, 47.21], Lyon: [4.84, 45.76], Rouen: [1.1, 49.44], Troyes: [4.07, 48.3], Toulouse: [1.44, 43.6], Bordeaux: [-0.57, 44.84], Agen: [0.62, 44.2], Avignon: [4.8, 43.95], Arles: [4.63, 43.68] };
 /** which side the name of a town stands on */
-const SIDE = { Paris: 'r', Orléans: 'r', Tours: 'b', Nantes: 'b', Lyon: 'r', Rouen: 'l', Troyes: 'r', Toulouse: 'r', Bordeaux: 'r', Agen: 'r', Avignon: 'l', Arles: 'l' };
-const RL = { 'la Seine': [0.95, 48.55], 'la Loire': [2.5, 46.75], 'la Garonne': [-0.05, 43.95], 'le Rhône': [3.72, 44.62] };
+const SIDE = { Paris: 'r', Orléans: 'r', Tours: 'b', Nantes: 'b', Lyon: 'r', Rouen: 'l', Troyes: 'r', Toulouse: 'l', Bordeaux: 'r', Agen: 'l', Avignon: 'r', Arles: 'l' };
+const RL = { 'la Seine': [0.95, 48.55], 'la Loire': [2.35, 46.3], 'la Garonne': [2.75, 44.3], 'le Rhône': [6.05, 44.95] };
 const W = 330, H = 318, S = 29.4, KX = Math.cos(46.5 * Math.PI / 180);
 const px = ([lo, la]) => [(lo + 5.6) * KX * S + 2, (51.35 - la) * S + 6].map((x) => Math.round(x * 10) / 10);
 const poly = (l) => l.map((p) => px(p).join(',')).join(' ');
 /** svg of the map; o.mask: these river names are shown as « ? » */
 function carte(o = {}) {
   const txt = (s, [x, y], a, c, fs, w = 700) => `<text x="${x}" y="${y}" text-anchor="${a}" font-size="${fs}" font-weight="${w}" fill="${c}" stroke="#FFFFFF" stroke-width="3" paint-order="stroke">${s}</text>`;
-  const city = Object.entries(CIT).map(([n, p]) => { const [x, y] = px(p), s = SIDE[n]; return `<circle cx="${x}" cy="${y}" r="3.6" fill="#D9483B" stroke="#FFFFFF" stroke-width="1"/>${txt(n, s === 'r' ? [x + 7, y + 5] : s === 'l' ? [x - 7, y + 4] : [x, y + 17], s === 'r' ? 'start' : s === 'l' ? 'end' : 'middle', '#2B2622', 13)}`; }).join('');
+  const city = Object.entries(CIT).map(([n, p]) => { const [x, y] = px(p), s = SIDE[n]; return `<circle cx="${x}" cy="${y}" r="3.6" fill="#C0392B" stroke="#FFFFFF" stroke-width="1"/>${txt(n, s === 'r' ? [x + 7, y + 5] : s === 'l' ? [x - 7, y + 4] : [x, y + 17], s === 'r' ? 'start' : s === 'l' ? 'end' : 'middle', '#3A3530', 13)}`; }).join('');
   const sea = [['la Manche', px([-2.7, 50.0]), 'middle'], ['l’océan', px([-4.0, 46.0]), 'middle'], ['Atlantique', px([-4.0, 45.5]), 'middle'], ['la mer', px([5.6, 42.35]), 'middle'], ['Méditerranée', px([5.6, 41.85]), 'middle']];
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="display:block;font-family:inherit"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="8" fill="#DCEEF8" stroke="#2B2622" stroke-width="1.5"/><polygon points="${poly(OUT)}" fill="#FBF3DC" stroke="#6B5B45" stroke-width="1.8" stroke-linejoin="round"/><polygon points="${poly(CORSE)}" fill="#FBF3DC" stroke="#6B5B45" stroke-width="1.8" stroke-linejoin="round"/>${Object.values(RIV).map((l) => `<polyline points="${poly(l)}" fill="none" stroke="#2F7FC1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`).join('')}${sea.map(([s, p, a]) => txt(s, p, a, '#2F6A93', 14, 600)).join('')}${city}${Object.entries(RL).map(([n, p]) => txt((o.mask || []).includes(n) ? '?' : n, px(p), 'middle', '#1C5F9A', 13.5, 800)).join('')}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="display:block;font-family:inherit"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="8" fill="#DDEBE8" stroke="#3A3530" stroke-width="1.5"/><polygon points="${poly(OUT)}" fill="#FBF3E4" stroke="#8A8276" stroke-width="1.8" stroke-linejoin="round"/><polygon points="${poly(CORSE)}" fill="#FBF3E4" stroke="#8A8276" stroke-width="1.8" stroke-linejoin="round"/>${Object.values(RIV).map((l) => `<polyline points="${poly(l)}" fill="none" stroke="#2E6DA4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`).join('')}${sea.map(([s, p, a]) => txt(s, p, a, '#2E6DA4', 14, 600)).join('')}${city}${Object.entries(RL).map(([n, p]) => txt((o.mask || []).includes(n) ? '?' : n, px(p), 'middle', '#2E6DA4', 13.5, 800)).join('')}</svg>`;
 }
 module.exports = { carte, RIV, CIT, W, H };

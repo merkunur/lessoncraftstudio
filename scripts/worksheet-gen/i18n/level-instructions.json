@@ -9212,15 +9212,15 @@
   },
   "G2-605": {
     "1": {
-      "sv": "Vad är det mest bra för? Kryssa. Välj en sak som du vill göra i dag."
+      "sv": "Vad är det bäst för? Kryssa. Välj en sak som du vill göra i dag."
     },
     "2": {
-      "sv": "Vad är det mest bra för? Kryssa. Välj en sak och skriv färdigt."
+      "sv": "Vad är det bäst för? Kryssa. Välj en sak och skriv färdigt."
     },
     "3": {
       "en": "Glue each card under the part it helps. Then write one more thing you do for each part.",
       "de": "Klebe jede Karte unter den Teil, dem sie guttut. Schreibe dann zu jedem Teil noch etwas, das du tust.",
-      "sv": "Vad är det mest bra för? Kryssa. Skriv en egen sak för varje del."
+      "sv": "Vad är det bäst för? Kryssa. Skriv en egen sak för varje del."
     }
   },
   "G2-606": {
@@ -15917,7 +15917,7 @@
     "3": {
       "en": "Write the review and compare it with another book. Write what is the same and what is different.",
       "sv": "Skriv recensionen och jämför med en annan bok. Skriv vad som är lika och vad som är olika.",
-      "fr": "Écris ta critique et compare deux livres."
+      "fr": "Écris ta critique et compte tes étoiles."
     }
   },
   "G3-781": {
@@ -24916,7 +24916,7 @@
     "2": {
       "en": "Read the values of four places. Check the climate and answer the questions.",
       "de": "Lies die Werte von vier Orten. Kreuze das Klima an und beantworte die Fragen.",
-      "sv": "Läs tabellen. Var är det kallast och var regnar det mest? Kryssa."
+      "sv": "Läs tabellen om värme, kyla och regn. Leta upp svaren och kryssa."
     },
     "3": {
       "en": "Check the climate, answer the question and write about the climate in Germany.",
@@ -29559,7 +29559,7 @@
   "G2-027": {
     "1": {
       "en": "Read or listen. Tick how it can feel. Draw something to remember.",
-      "sv": "Läs eller lyssna. Hur kan det kännas? Kryssa. Rita ett minne."
+      "sv": "Läs eller lyssna. Hur kan man känna sig? Kryssa. Rita ett minne."
     },
     "2": {
       "en": "Read and tick. How can you remember someone? Draw lines.",
@@ -30664,6 +30664,20 @@
     "3": {
       "en": "The jetty, the boat and the ice: where is it safe? Circle.",
       "sv": "Bryggan, båten och isen: var är det tryggt? Ringa in."
+    }
+  },
+  "G2-036": {
+    "1": {
+      "en": "What can the animal do? Draw lines. Which hare is hardest to see? Tick.",
+      "sv": "Vad kan djuret göra? Dra streck. Vilken hare är svårast att se? Kryssa."
+    },
+    "2": {
+      "en": "Feet, fur or beak: what helps the animal most? Tick. Finish the sentence.",
+      "sv": "Vad hjälper djuret: fötterna, pälsen eller näbben? Kryssa. Skriv färdigt."
+    },
+    "3": {
+      "en": "Which animal is it? Tick. Invent an animal for the place and write why it fits.",
+      "sv": "Vilket djur är det? Kryssa. Hitta på ett djur som passar på platsen. Skriv."
     }
   }
 }

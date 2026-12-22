@@ -43,7 +43,7 @@ const boxed = (key, w, calc, h = 33) => X.ans(key, { w, h, calc });
 /** an empty box for the child's own number or tick */
 const blank = (w = 60, h = 32) => `<div data-lc-open="1" style="display:inline-flex;flex-shrink:0"><div class="fr-ans" data-dk-box data-fr-box="1" style="width:${w}px;height:${h}px"></div></div>`;
 /** sentences in a mixed order, a number box in front; keys = their places */
-const order = (rng, list, calc, o = {}) => { let l; for (let k = 0; k < 60; k++) { l = rng.shuffle(list.map((s, i) => [s, i])); if (l[0][1] === (X.page().v + X.page().sec) % list.length && l.filter((x, i) => x[1] === i).length <= 1 && !l.every((x, i) => x[1] === list.length - 1 - i)) break; } return col(l.map(([s, k], i) => card(`${num(i)}${X.ans(String(k + 1), { w: 38, h: 32, calc: calc + ':' + s })}${s.length * (o.fs || 17) * 0.5 > W - 100 ? X.p(s, W - 100, o.fs || 17, { lh: 22 }) : t(s, o.fs || 17)}`, { pad: '5px 11px' })), 5); };
+const order = (rng, list, calc, o = {}) => { let l; for (let k = 0; k < 60; k++) { l = rng.shuffle(list.map((s, i) => [s, i])); if (l[0][1] === (X.page().v + X.page().sec) % list.length && l.filter((x, i) => x[1] === i).length <= 1 && !l.every((x, i) => x[1] === list.length - 1 - i)) break; } const L2 = o.two ? (x) => X.grid(x, 2, 6) : (x) => col(x, 5), ww = o.two ? 332 : W; return L2(l.map(([s, k], i) => card(`${num(i)}${X.ans(String(k + 1), { w: 38, h: 32, calc: calc + ':' + s })}${s.length * (o.fs || 17) * 0.5 > ww - 100 ? X.p(s, ww - 98, o.fs || 17, { lh: 22 }) : t(s, o.fs || 17)}`, { w: ww, pad: '5px 11px' }))); };
 /** a cream box of words */
 const bank = (items, o = {}) => { items.forEach((s) => X.page().printed.push(s)); return X.cream(`<div data-dk-box data-fr-read="1" class="fr-p" style="width:${W - 32}px;font-size:${o.fs || 17}px;line-height:${o.lh || 25}px">${o.head ? `<span class="fr-t" style="font-size:${(o.fs || 17) - 1}px;color:${T.teal}">${esc(typo1(o.head))} </span>` : ''}${items.map((s) => `<span style="white-space:nowrap">${esc(s)}</span>`).join(' · ')}</div>`, { pad: '7px 14px' }); };
 /** a long text: paragraphs (strings) flowing into numbered lines of at most n characters; a paragraph starts with an indent */
@@ -76,7 +76,15 @@ function page(def, B, args, ctx) {
   const inner = [].concat(def.fn({ level: difficulty, v, unit }, ctx.rng, B)).join(''), pg = X.page(), keys = pg.keys.map((k) => k.slice()), read = pg.read.map((r) => r.text), wordsOf = [...new Set(pg.printed)];
   const h = def.hint, ti = typeof def.title === 'function' ? def.title(unit) : def.title, f = (x) => typo1(typeof x === 'function' ? x(unit, difficulty) : x);
   const extraPages = X.teacher(typo1(ti), f(def.aim), typeof h === 'object' ? typo1(h[difficulty]) : f(h));
-  return { bodyHtml: root(def.mode, inner, def.gap || 9).replace(/>([^<{]+)</g, (m, s) => `>${s.replace(/ ([?!:;»])/g, NB + '$1').replace(/« /g, '«' + NB)}<`), extraPages, meta: { mode: 'ce2-' + def.mode, unit: unit || null, level: difficulty, variant: v, keys, read, words: wordsOf } };
+  return { bodyHtml: root(def.mode, inner, def.gap || 9).replace(/<\/(span|b)>[ \u00a0]([?!:;])/g, `</$1><span>${NB}$2</span>`).replace(/>([^<{]+)</g, (m, s) => `>${s.replace(/ ([?!:;»])/g, NB + '$1').replace(/« /g, '«' + NB)}<`), extraPages, meta: { mode: 'ce2-' + def.mode, unit: unit || null, level: difficulty, variant: v, keys, read, words: wordsOf } };
 }
 
-module.exports = { ...X, seyes, lines, begin, columns, at, teal, say, lab, whole, change, words, cells, table, boxed, blank, order, bank, long, verse, tickGrid, half, field, drawn, root, page };
+/** a running text with boxes; an answer of two words stays in one box */
+const gapText = (s, o) => X.gapText(s.replace(/\[[^\]]*\]/g, (m) => m.replace(/ /g, NB)), o);
+/** questions with options under them: smaller chips, then one under the other, when a row would run out of its card */
+function choose(rng, rows, o = {}) {
+  const wide = (q) => Math.max(...rows.map((x) => [x.r, ...x.w].reduce((n, s) => n + Math.max(q.cw || 44, s.length * (q.cfs || 17) * 0.56 + 2 * (q.cpad || 12) + 4) + (q.cgap || 8), 0)));
+  if (!o.beside && !o.vertical && wide(o) > W - 52) { o = { ...o, cfs: 15, cpad: 9, cgap: 6 }; if (wide(o) > W - 52) o = { ...o, vertical: true, ch: 30, cgap: 5 }; }
+  return X.choose(rng, rows, o);
+}
+module.exports = { ...X, gapText, choose, seyes, lines, begin, columns, at, teal, say, lab, whole, change, words, cells, table, boxed, blank, order, bank, long, verse, tickGrid, half, field, drawn, root, page };

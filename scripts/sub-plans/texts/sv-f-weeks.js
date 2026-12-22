@@ -301,11 +301,81 @@ module.exports = {
         },
       },
     },
+    'K:listening-to-noises': {
+      say: '”Blunda och lyssna. Jag härmar ett ljud. Titta sedan på de tre bilderna i raden: vilken av dem låter så? Ringa in den.”',
+      first: 'Sidan Till läraren, sist i utskriften, är bara för dig: där står allt du läser högt, och facit. Säg tillsammans vad bilderna i den första raden heter. Barnen blundar, du härmar ljudet, barnen öppnar ögonen och pekar. Först därefter ringar alla in.',
+      stuck: 'Gör ljudet en gång till. Peka på en bild i taget och fråga: ”Låter den så?” Låt barnet härma ljudet själv.',
+    },
+    'K:rhyme-and-beat-in-poems': {
+      say: '”Först klappar vi en ramsa. Sedan läser jag en vers och stannar före det sista ordet. Vilken bild rimmar på den första bilden i raden? Ringa in den.”',
+      first: 'Sidan Till läraren, sist i utskriften, är bara för dig: där står allt du läser högt, och facit. Säg ramsan långsamt och klappa tillsammans. Säg den en gång till medan barnen lägger fingret på en prick för varje klapp. Säg sedan vad bilderna i den första raden heter och gör den raden tillsammans.',
+      stuck: 'Säg den första bildens namn och sedan de andra, ett i taget. Fråga: ”Låter de lika på slutet?” Låt barnet säga orden högt själv.',
+    },
+    'K:follow-steps-in-order': {
+      say: '”Håll pennan i luften och lyssna på hela raden. När jag har läst klart gör du de tre sakerna i rätt ordning: först, sedan och sist.”',
+      first: 'Sidan Till läraren, sist i utskriften, är bara för dig: där står allt du läser högt, och facit. Börja med kroppen: läs en av uppmaningarna överst på sidan. Alla väntar tills du har läst klart. Visa sedan på tavlan hur man drar ett streck, ritar en prick, sätter ett kryss och ringar in. Säg vad bilderna i den första raden heter innan du läser den.',
+      stuck: 'Läs raden en gång till, en sak i taget. Låt barnet säga efter: ”Först … sedan … sist …” och göra en sak innan du läser nästa.',
+    },
+    'K:long-and-short-words': {
+      say: '”Vi säger de tre orden i raden och klappar dem. Vilket ord är längst? Ringa in den bilden.”',
+      first: 'Sidan Till läraren, sist i utskriften, är bara för dig: där står allt du läser högt, och facit. Skriv eller säg två ord som barnen kan: bi och tusenfoting. Klappa dem. ”Tusenfotingen är liten, men ordet är långt. Det är ordet vi mäter, inte saken.” Gör den första raden tillsammans.',
+      stuck: 'Barnet klappar ett ord i taget och sätter ett streck på baksidan för varje klapp. Jämför strecken: vilket ord har flest?',
+    },
+    'K:two-words-make-one': {
+      say: '”Jag säger två ord med en liten paus emellan. Säg dem fort efter varandra. Vilket nytt ord blir det? Ringa in bilden av det nya ordet.”',
+      first: 'Sidan Till läraren, sist i utskriften, är bara för dig: där står allt du läser högt, och facit. Där står också vad bilderna till höger heter: gå igenom dem först. Prova utan papper: ”regn … rock, vad blir det?” Gör sedan den första raden tillsammans.',
+      stuck: 'Säg de två orden en gång till och gör pausen kortare varje gång. Peka på en bild i taget och fråga: ”Är det den här?”',
+    },
+    'K:keep-a-conversation-going': {
+      say: '”Jag läser vad en kompis berättar och sedan tre frågor. Vilken fråga handlar om det kompisen berättade? Ringa in siffran för den frågan.”',
+      first: 'Sidan Till läraren, sist i utskriften, är bara för dig: där står allt du läser högt, och facit. Säg: ”Jag har fått en kattunge.” Fråga: ”Vad kan man fråga då?” Ta emot några förslag. Läs sedan den första raden: vad kompisen säger och alla tre frågorna med sina siffror. Läs dem en gång till innan barnen ringar in.',
+      stuck: 'Fråga: ”Vad berättade kompisen om?” Läs sedan en fråga i taget och fråga: ”Handlar den om samma sak?”',
+    },
+    'K:fact-text-key-details': {
+      say: '”Jag läser en text ur en faktabok två gånger. Sedan ställer jag frågor. Ringa in bilden som visar svaret, det som stod i texten.”',
+      first: 'Sidan Till läraren, sist i utskriften, är bara för dig: där står allt du läser högt, och facit. Säg vad texten handlar om och fråga: ”Vad vet ni redan?” Läs texten långsamt två gånger. Läs den första frågan och gör den raden tillsammans. Fråga: ”Hur vet vi det?” Vi hörde det i texten.',
+      stuck: 'Läs den mening i texten där svaret finns en gång till och ställ frågan igen. Låt barnet peka innan det ringar in.',
+    },
+    'K:numbered-steps-how-to': {
+      say: '”Bilderna i raden har hamnat i fel ordning. Lyssna på hur man gör, steg för steg. Skriv 1 under det som ska göras först, sedan 2, 3 och 4.”',
+      first: 'Sidan Till läraren, sist i utskriften, är bara för dig: där står allt du läser högt, och facit. Fråga: ”Vad gör man först när man klär på sig för att gå ut? Och sedan?” Läs den första instruktionen hel. Läs den en gång till, ett steg i taget, och låt barnen peka på bilden innan de skriver siffran. Ni behöver inte göra någon av sakerna på riktigt i dag.',
+      stuck: 'Läs ett steg i taget. Fråga: ”Vilken bild visar det?” och låt barnet skriva siffran genast.',
+    },
+    'K:posters-persuade': {
+      say: '”En affisch vill att vi ska göra något. Jag läser vad som står på den. Vilken bild visar det affischen vill? Ringa in den.”',
+      first: 'Sidan Till läraren, sist i utskriften, är bara för dig: där står allt du läser högt, och facit. Finns det en affisch i klassrummet eller korridoren, titta på den tillsammans: vad vill den att vi ska göra? Läs sedan den första affischen på bladet högt och bestäm tillsammans.',
+      stuck: 'Läs affischens text en gång till och fråga: ”Vad ska vi göra då?” Låt barnet säga det med egna ord och sedan leta bilden.',
+    },
+    'K:count-on': {
+      say: '”Talet på lådan säger hur många som ligger gömda i den. Börja på det talet och räkna vidare med bilderna bredvid. Skriv hur många det är tillsammans.”',
+      first: 'Lägg fyra pennor i en låda eller en påse och skriv 4 på den. Lägg två pennor bredvid. Räkna tillsammans: ”Fyra i lådan … fem, sex.” Visa att ni inte behöver räkna dem i lådan en gång till. Gör sedan den första uppgiften på bladet tillsammans.',
+      stuck: 'Barnet lägger handen på lådan och säger talet högt. Sedan pekar det på en bild i taget och säger nästa tal. Skriv gärna talraden på tavlan att följa med fingret.',
+    },
+    'K:teen-numbers': {
+      say: '”Den första tiorutan är full, så där är det tio. Hur många finns det i den andra? Skriv hela talet och hur många fler än tio det är.”',
+      first: 'Rita två tiorutor på tavlan. Fyll den första med tio prickar och sätt tre i den andra. Räkna: ”Tio … elva, tolv, tretton.” Skriv 13 = 10 + 3. Gör sedan den första uppgiften på bladet tillsammans.',
+      stuck: 'Barnet lägger handen över den fulla tiorutan och säger ”tio”. Sedan räknar det vidare med prickarna i den andra rutan.',
+    },
+    'K:take-away': {
+      say: '”Räkna prickarna i tiorutan. De som är överstrukna tar vi bort. Hur många är kvar? Skriv talet.”',
+      first: 'Rita en tioruta med sex prickar på tavlan. Stryk över två. Säg: ”Vi hade sex. Två försvann. Hur många är kvar?” Räkna dem som är kvar tillsammans och skriv 6 − 2 = 4. Säg att det lilla strecket betyder ta bort.',
+      stuck: 'Barnet lägger fingret eller en papperslapp över de överstrukna prickarna och räknar bara dem som syns.',
+    },
     'K:pre-writing-strokes': {
       say: '”Följ varje linje med pennan. Börja vid den orangea pricken och följ pilen. Försök att hålla er på linjen.”',
       first: 'Rita vågor och bågar stort på tavlan. Låt barnen rita dem i luften med hela armen, långsamt. Visa den orangea pricken på bladet där man börjar.',
       stuck: 'Barnet följer linjen med fingret först och sedan sakta med pennan. Det gör inget om linjen blir lite sned; barnet fortsätter där det kom ifrån linjen.',
       byType: {
+        'K-425': {
+          say: '”Spåra alla streckade linjer i bilden, så blir den hel. Färglägg den sedan med vilka färger du vill.”',
+          first: 'Visa bladet och fråga: ”Vad är det för en plats? Vad ser ni?” Visa var linjerna är streckade och spåra en av dem tillsammans i luften.',
+          stuck: 'Barnet väljer en sak i bilden och spårar bara den färdigt, först med fingret och sedan med pennan. Sedan tar det nästa sak.',
+        },
+        'K-428': {
+          say: '”På varje bild fattas en bit. Den är streckad. Spåra den, så blir bilden hel.”',
+          first: 'Rita ett hus på tavlan där ena väggen är streckad. Fråga: ”Vad är det som inte är färdigt?” Fyll i linjen. Gå sedan igenom bilderna på bladet: vad är det, och vilken bit är streckad?',
+          stuck: 'Peka på den streckade biten och fråga vad den hör till. Barnet följer den med fingret innan det tar pennan.',
+        },
         'K-430': {
           say: '”Spåra alla former i bilden. Färglägg sedan alla cirklar.”',
           first: 'Rita en cirkel, en triangel och en kvadrat på tavlan och säg namnen tillsammans. Fråga: ”Vilken är en cirkel?” Visa på bladet var de streckade formerna finns.',
@@ -323,6 +393,11 @@ module.exports = {
       first: 'Rita fyra likadana smilisar på tavlan, men en med ledsen mun. Fråga: ”Vilken är annorlunda? Vad är det som skiljer?” Gör sedan första raden på bladet tillsammans.',
       stuck: 'Barnet jämför två bilder i taget och tittar på en del i taget: formen, färgen och åt vilket håll bilden vänder.',
       byType: {
+        'K-078': {
+          say: '”Varje figur har en tvilling som ser precis likadan ut. Dra ett streck mellan dem som är tvillingar.”',
+          first: 'Rita två cirklar, två trianglar och två kvadrater huller om buller på tavlan. Låt ett barn dra strecket mellan de två som är likadana. Säg att det gör ingenting om strecken korsar varandra.',
+          stuck: 'Barnet lägger fingret på en figur, säger hur den ser ut och letar sedan i en rad i taget tills det hittar en likadan.',
+        },
         'K-080': {
           say: '”Titta på varje rad. En figur hör inte hit. Ringa in den.”',
           first: 'Rita tre trianglar och en cirkel på tavlan. Fråga: ”Vilken hör inte hit?” Gör sedan första raden på bladet tillsammans.',

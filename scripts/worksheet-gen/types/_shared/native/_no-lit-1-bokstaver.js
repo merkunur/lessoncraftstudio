@@ -66,10 +66,10 @@ const list = (gr) => (gr.length === 1 ? gr[0] : gr.slice(0, -1).join(', ') + ' o
 
 /* ------------------------------------------------------------------ the header: printed letters, written letters, key picture */
 function header(L, size = 56) {
-  const n = L.gr.length, w = Math.floor((W - (n - 1) * 8) / n), lw = n > 3 ? 0 : 74;
+  const n = L.gr.length, w = Math.floor((W - (n - 1) * 8) / n), lw = n > 3 ? 0 : n > 2 ? 64 : 74;
   return X.row(L.gr.map((g) => {
     const key = B.NOKKEL[g], big = g.length === 1 ? up(g) + ' ' + g : g;
-    return X.cream(X.row(`<span class="no-t" data-dk-box data-no-letter="${g}" style="font-size:${n > 3 ? 36 : 40}px;line-height:52px;text-align:center">${big}</span>` + (lw ? `<div data-dk-box style="line-height:0;width:${lw}px;height:56px;background:#FFFFFF;border-radius:8px">${TP.strokeWordLane({ text: g, w: lw, h: 56, glyphH: 32, reps: 1, stack: true, align: 'center' }).svg}</div>` : '') + X.fig(P[key].p, n > 3 ? 48 : n > 2 ? 46 : size), n > 2 ? 8 : 22), w, 72, 'justify-content:center;', ` data-no-key="${key}"`);
+    return X.cream(X.row(`<span class="no-t" data-dk-box data-no-letter="${g}" style="font-size:${n > 3 ? 36 : n > 2 ? 34 : 40}px;line-height:52px;text-align:center">${big}</span>` + (lw ? `<div data-dk-box style="line-height:0;width:${lw}px;height:56px;background:#FFFFFF;border-radius:8px">${TP.strokeWordLane({ text: g, w: lw, h: 56, glyphH: 32, reps: 1, stack: true, align: 'center' }).svg}</div>` : '') + X.fig(P[key].p, n > 3 ? 48 : n > 2 ? 46 : size), n > 2 ? 8 : 22), w, 72, 'justify-content:center;', ` data-no-key="${key}"`);
   }).join(''), 8);
 }
 
@@ -187,7 +187,7 @@ function balanced(L, src, n, v) {
 
 /* ================================================================ lesson 9: c, q, w, x, z */
 const RAR = { c: ['c', 'C'], q: ['q', 'Q'], w: ['w', 'W'], x: ['x', 'X'], z: ['z', 'Z'] };
-const RORD = [['taxi', 'x'], ['kiwi', 'w'], ['xylofon', 'x'], ['pizza', 'z'], ['juice', 'c'], ['zoo', 'z'], ['quiz', 'qz'], ['web', 'w'], ['cello', 'c'], ['wok', 'w'], ['cirka', 'c'], ['squash', 'q'], ['zebra', 'z'], ['camping', 'c']];
+const RORD = [['taxi', 'x'], ['kiwi', 'w'], ['xylofon', 'x'], ['pizza', 'z'], ['juice', 'c'], ['zoo', 'z'], ['quiz', 'qz'], ['web', 'w'], ['cello', 'c'], ['wok', 'w'], ['cirka', 'c'], ['squash', 'q'], ['zoom', 'z'], ['camping', 'c']];
 const RNAVN = ['Max', 'Zara', 'Cecilie', 'Wilma', 'Alex', 'Quentin', 'William', 'Zoe', 'Caroline', 'Rex', 'Oliwia', 'Celina'];
 const RS = [['Taxien er gul.', 'drosje', ['buss', 'tog', 'bil']], ['Max tar en kiwi.', 'kiwi', ['sitron', 'pære', 'melon']], ['Zara har en xylofon.', 'xylofon', ['tromme', 'harpe', 'piano']], ['Cecilie skal ta en taxi.', 'drosje', ['fly', 'båt', 'tog']], ['Wilma vil ha en kiwi.', 'kiwi', ['tomat', 'eple', 'banan']]];
 function rare(level, rng, v) {
@@ -206,16 +206,15 @@ function rare(level, rng, v) {
     h += hunt(6);
     const it = X.deal(RNAVN, 5, v, 'navn'); X.readAloud('Les navnene for barna', it.join(', '));
     h += X.sec('Strek under de sjeldne bokstavene i navnene.', () => X.row(it.map((w) => X.card(X.open(w + ': ' + [...new Set([...w.toLowerCase()].filter((c) => gr.includes(c)))].join(' og '), X.t(w, 23, { read: false, style: 'letter-spacing:2px' }), 'strek:' + w), 128, 52, 'justify-content:center;')).join(''), 8.75));
-    const q = X.deal([['taxi', ['tog', 'tre', 'ti']], ['kiwi', ['kake', 'kino', 'kanin'].filter((x) => x !== 'kino').concat(['krone'])], ['xylofon', ['sofa', 'telefon', 'fiolin']], ['zebra', ['rev', 'bever', 'due']]], 3, v, 'rl', 1), pos = X.positions(rng, 3, 3), PIC = { taxi: 'drosje', zebra: 'sebra' };
+    const q = X.deal([['taxi', ['tog', 'tre', 'ti']], ['kiwi', ['kake', 'kanin', 'krone']], ['xylofon', ['sofa', 'telefon', 'fiolin']]], 3, v, 'rl', 1), pos = X.positions(rng, 3, 3), PIC = { taxi: 'drosje' };
     h += X.sec('Les ordene. Sett ring rundt ordet til bildet.', () => q.map(([w, ws], i) => X.card(X.row(X.num(i) + X.fig(P[PIC[w] || w].p, 56) + (() => { const o = X.place(rng, w, X.deal(ws, 2, v, w), pos[i]); return X.pick(o.opts, o.right, { fs: 22, h: 40, minW: 110, gap: 20, calc: 'bilde:' + w }); })(), 26), W, 66, 'padding:0 14px;')).join(''), { gap: 6 });
-    X.note('Sebra skrives med s i de fleste bøker; zebra er også riktig norsk. Arket bruker zebra for å vise bokstaven z.');
-    h += X.sec('Les ordet, og skriv det flere ganger.', () => X.word1(X.nth(['taxi', 'kiwi', 'zebra'], v), { h: 52 }));
+    h += X.sec('Les ordet, og skriv det flere ganger.', () => X.word1(X.nth(['taxi', 'kiwi', 'zoo'], v), { h: 52 }));
   } else {
     const s3 = X.deal(RS, 3, v, 'rs', 1), pos = X.positions(rng, 3, 3);
     h += X.sec('Les setningen. Sett ring rundt bildet som passer.', () => X.col(s3.map(([s, w, ws], i) => { const o = X.place(rng, w, X.deal(ws, 2, v, s), pos[i]); return X.card(X.row(X.num(i) + `<div style="width:340px;display:flex">${X.t(s, 21)}</div>` + X.pick(o.opts.map((q) => ({ html: X.fig(P[q].p, 48), text: q })), o.right, { h: 56, minW: 70, pad: 2, gap: 10, cls: 'no-pos', calc: `setbilde:${s}` }), 10), W, 64, 'padding:0 12px;'); }).join(''), 6));
-    const pairs = X.deal([['taxi', 'ta-i', 'x'], ['kiwi', 'ki-i', 'w'], ['zebra', '-ebra', 'z'], ['xylofon', '-ylofon', 'x'], ['cirka', '-irka', 'c'], ['quiz', '-uiz', 'q']], 4, v, 'mg'); X.readAloud(`Si ordene i oppgave ${X.page().sec + 1}`, pairs.map((x) => x[0]).join(', '));
+    const pairs = X.deal([['taxi', 'ta-i', 'x'], ['kiwi', 'ki-i', 'w'], ['zoo', '-oo', 'z'], ['xylofon', '-ylofon', 'x'], ['cirka', '-irka', 'c'], ['quiz', '-uiz', 'q']], 4, v, 'mg'); X.readAloud(`Si ordene i oppgave ${X.page().sec + 1}`, pairs.map((x) => x[0]).join(', '));
     h += X.sec('Lytt til ordet. Skriv bokstaven som mangler.', () => X.grid(pairs.map(([w, gap, c], i) => { const [a, b] = gap.split('-'); return X.card(X.row(X.num(i) + X.row((a ? X.t(a, 26, { read: false }) : '') + X.ans(c, { w: 38, h: 42, calc: 'mangler:' + w, keyText: `${c} (${w})` }) + X.t(b, 26, { read: false }), 4), 12), H2, 58, 'padding:0 14px;'); }), 2, 6));
-    X.note('Den tomme ruta har plass til én av bokstavene øverst på arket. Barn som skriver tavi eller sebra, har hørt riktig: vis hvilken bokstav vi bruker.');
+    X.note('Den tomme ruta har plass til én av bokstavene øverst på arket. Barn som skriver taksi eller soo, har hørt riktig: vis hvilken bokstav vi bruker.');
     h += X.sec('Kjenner du noen med en sjelden bokstav i navnet? Skriv navnet.', () => X.lines(1, { h: 54 }));
     h += X.sec('Tegn noe som begynner med z, w eller c.', () => X.draw('', 90));
   }

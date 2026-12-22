@@ -3105,6 +3105,9 @@
   "K-080": {
    "family": "visual-discrimination"
   },
+  "K-081": {
+   "family": "feelings"
+  },
   "K-097": {
    "family": "earth-and-space"
   },
@@ -3813,6 +3816,12 @@
   "K-738": {
    "family": "sentence-building"
   },
+  "K-739": {
+   "family": "sorting-categories"
+  },
+  "K-740": {
+   "family": "feelings"
+  },
   "K-741": {
    "family": "reading-comprehension",
    "kind": "lesson"
@@ -3896,11 +3905,26 @@
   "K-901": {
    "family": "healthy-habits"
   },
+  "K-903": {
+   "family": "five-senses"
+  },
   "K-904": {
    "family": "syllable-split"
   },
+  "K-905": {
+   "family": "letter-knowledge"
+  },
   "K-910": {
    "family": "rhyming-words"
+  },
+  "K-912": {
+   "family": "syllable-split"
+  },
+  "K-915": {
+   "family": "compound-words"
+  },
+  "K-916": {
+   "family": "sound-boxes"
   },
   "K-918": {
    "family": "letter-knowledge"
@@ -3914,17 +3938,53 @@
   "K-927": {
    "family": "question-words"
   },
+  "K-928": {
+   "family": "word-guess"
+  },
+  "K-929": {
+   "family": "question-words"
+  },
+  "K-932": {
+   "family": "matching"
+  },
   "K-933": {
    "family": "read-and-color"
+  },
+  "K-934": {
+   "family": "read-and-do"
   },
   "K-936": {
    "family": "opposites"
   },
+  "K-940": {
+   "family": "story-sequencing"
+  },
+  "K-941": {
+   "family": "story-sequencing"
+  },
   "K-942": {
    "family": "story-sequencing"
   },
+  "K-943": {
+   "family": "sorting-categories"
+  },
+  "K-944": {
+   "family": "matching"
+  },
+  "K-945": {
+   "family": "animal-fact-file"
+  },
   "K-946": {
    "family": "plants"
+  },
+  "K-947": {
+   "family": "read-and-do"
+  },
+  "K-948": {
+   "family": "sorting-categories"
+  },
+  "K-949": {
+   "family": "matching"
   },
   "K-954": {
    "family": "counting-pictures"

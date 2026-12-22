@@ -821,7 +821,7 @@
      "types": [
       "G3-924"
      ],
-     "title": "Flytta, sova eller vara vaken: tre sätt att klara vintern",
+     "title": "Flytta, sova, vara vaken: tre sätt att klara vintern",
      "line": "NO.1-3.1.1"
     },
     {
@@ -921,7 +921,7 @@
      "types": [
       "G3-428"
      ],
-     "title": "Ringklockan och ficklampan: så fungerar de",
+     "title": "Ringklocka och ficklampa: så fungerar de",
      "line": "TK.1-3.2.1 TK.1-3.3.1"
     },
     {
@@ -1884,7 +1884,7 @@
    "line": "NO.1-3.1.1",
    "rel": "teaches",
    "main": true,
-   "why": "«Flytta, sova eller vara vaken: tre sätt att klara vintern»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+   "why": "«Flytta, sova, vara vaken: tre sätt att klara vintern»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
   },
   {
    "point": "3:species-that-came-back",
@@ -2108,14 +2108,14 @@
    "line": "TK.1-3.2.1",
    "rel": "teaches",
    "main": true,
-   "why": "«Ringklockan och ficklampan: så fungerar de»: Hur några föremål i elevernas vardag används och fungerar. Enkla mekanismer, till exempel i verktyg och …"
+   "why": "«Ringklocka och ficklampa: så fungerar de»: Hur några föremål i elevernas vardag används och fungerar. Enkla mekanismer, till exempel i verktyg och …"
   },
   {
    "point": "3:how-a-device-works",
    "line": "TK.1-3.3.1",
    "rel": "teaches",
    "main": false,
-   "why": "«Ringklockan och ficklampan: så fungerar de»: Undersökande av hur några föremål i elevernas vardag är utformade och hur deras funktion kan …"
+   "why": "«Ringklocka och ficklampa: så fungerar de»: Undersökande av hur några föremål i elevernas vardag är utformade och hur deras funktion kan …"
   },
   {
    "point": "3:washboard-to-machine",

@@ -102,8 +102,9 @@ function mapRows(K, h, map, mapW, rows, { min, max = min, mode = 'box', words, p
 }
 /** wordings one under another, each with its label */
 function quotes(K, h, rows, { plain } = {}) {
-  const need = rows.map((r) => K.est(r.t, K.W - 40, 17) * 23 + 40), tot = need.reduce((a, b) => a + b + 6, 0);
-  const p = K.art(h, (px) => rows.map((r, i) => K.card(`<div style="width:${K.W - 34}px"><div class="w1-cap" data-dk-box style="text-align:left;font-size:16px;color:#17695B">${K.esc(r.k)}</div>${K.sent('”' + r.t + '”', K.W - 36, 'line-height:23px')}</div>`, `height:${Math.floor(need[i] * px / tot)}px;box-sizing:border-box;margin-bottom:6px;display:flex;align-items:center;padding:0 14px;`)).join(''), { min: tot, max: tot + rows.length * 12, words: rows.map((r) => r.k) });
+  // enkelt: the same thing in easy words under a quotation · egna: our own words, no quotation marks
+  const need = rows.map((r) => (K.est(r.t, K.W - 40, 17) + (r.enkelt ? K.est(r.enkelt, K.W - 40, 17) : 0)) * 23 + 34), tot = need.reduce((a, b) => a + b + 6, 0);
+  const p = K.art(h, (px) => rows.map((r, i) => K.card(`<div style="width:${K.W - 34}px"><div class="w1-cap" data-dk-box style="text-align:left;font-size:16px;color:#17695B">${K.esc(r.k)}</div>${K.sent(r.egna ? r.t : '”' + r.t + '”', K.W - 36, 'line-height:23px')}${r.enkelt ? K.sent(r.enkelt, K.W - 36, 'line-height:23px') : ''}</div>`, `height:${Math.floor(need[i] * px / tot)}px;box-sizing:border-box;margin-bottom:6px;display:flex;align-items:center;padding:0 14px;`)).join(''), { min: tot, max: tot + rows.length * 12, words: rows.map((r) => r.k) });
   if (plain) p.plain = true; return p;
 }
 /** a time line. pts: [{ y, lab }] in order; lab above the line, the year under it (empty box when y is missing) */

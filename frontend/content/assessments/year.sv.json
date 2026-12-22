@@ -2284,7 +2284,7 @@
    "time": "end",
    "slug": "kunskapskoll-no-forskoleklass",
    "plan": "plan-k-science",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2556,7 +2556,7 @@
    "time": "middle",
    "slug": "kunskapskoll-no-forskoleklass",
    "plan": "plan-k-science",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -2908,7 +2908,7 @@
    "time": "beginning",
    "slug": "kunskapskoll-no-forskoleklass",
    "plan": "plan-k-science",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3261,7 +3261,7 @@
    "time": "end",
    "slug": "kunskapskoll-so-forskoleklass",
    "plan": "plan-k-social",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3535,7 +3535,7 @@
    "time": "middle",
    "slug": "kunskapskoll-so-forskoleklass",
    "plan": "plan-k-social",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -3803,7 +3803,7 @@
    "time": "beginning",
    "slug": "kunskapskoll-so-forskoleklass",
    "plan": "plan-k-social",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -6740,7 +6740,7 @@
    "time": "end",
    "slug": "kunskapskoll-no-ak-1",
    "plan": "plan-1-science",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -7153,7 +7153,7 @@
    "time": "middle",
    "slug": "kunskapskoll-no-ak-1",
    "plan": "plan-1-science",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -7647,7 +7647,7 @@
    "time": "beginning",
    "slug": "kunskapskoll-no-ak-1",
    "plan": "plan-1-science",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -8061,7 +8061,7 @@
    "time": "end",
    "slug": "kunskapskoll-so-ak-1",
    "plan": "plan-1-social",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -8468,7 +8468,7 @@
    "time": "middle",
    "slug": "kunskapskoll-so-ak-1",
    "plan": "plan-1-social",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -8948,7 +8948,7 @@
    "time": "beginning",
    "slug": "kunskapskoll-so-ak-1",
    "plan": "plan-1-social",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -12187,7 +12187,7 @@
    "time": "end",
    "slug": "kunskapskoll-no-ak-2",
    "plan": "plan-2-science",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -12598,7 +12598,7 @@
    "time": "middle",
    "slug": "kunskapskoll-no-ak-2",
    "plan": "plan-2-science",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -13086,7 +13086,7 @@
    "time": "beginning",
    "slug": "kunskapskoll-no-ak-2",
    "plan": "plan-2-science",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -13502,7 +13502,7 @@
    "time": "end",
    "slug": "kunskapskoll-so-ak-2",
    "plan": "plan-2-social",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -13973,7 +13973,7 @@
    "time": "middle",
    "slug": "kunskapskoll-so-ak-2",
    "plan": "plan-2-social",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -14447,7 +14447,7 @@
    "time": "beginning",
    "slug": "kunskapskoll-so-ak-2",
    "plan": "plan-2-social",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -17985,7 +17985,7 @@
    "time": "end",
    "slug": "kunskapskoll-no-ak-3",
    "plan": "plan-3-science",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -18390,7 +18390,7 @@
    "time": "middle",
    "slug": "kunskapskoll-no-ak-3",
    "plan": "plan-3-science",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -18865,7 +18865,7 @@
    "time": "beginning",
    "slug": "kunskapskoll-no-ak-3",
    "plan": "plan-3-science",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -19275,7 +19275,7 @@
    "time": "end",
    "slug": "kunskapskoll-so-ak-3",
    "plan": "plan-3-social",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -19338,7 +19338,7 @@
      "pages": 2,
      "cards": [
       [
-       "d6d82a42968b3877",
+       "3b6ec34e9578ddbc",
        "340f4063188bb671"
       ],
       [
@@ -19360,7 +19360,7 @@
      ],
      "tasks": [
       [
-       "76093bd3a14e4b8c",
+       "136e54b8a38dc985",
        "66513851379d5bc5"
       ],
       [
@@ -19383,8 +19383,8 @@
      "more": [
       [
        [
-        "wa:57ed3aadbfe63389",
-        "tk:5d4c975ede2b96d9",
+        "wa:77297bcf0d4b63f9",
+        "tk:588c9913c75f7c8b",
         "sa:3a5f71597326071e"
        ],
        [
@@ -19681,7 +19681,7 @@
    "time": "middle",
    "slug": "kunskapskoll-so-ak-3",
    "plan": "plan-3-social",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
@@ -19755,7 +19755,7 @@
      "pages": 2,
      "cards": [
       [
-       "1141810960b0867b",
+       "299850543a77e5fa",
        "8011e44afbf46758"
       ],
       [
@@ -19764,7 +19764,7 @@
       ],
       [
        "e513d5d56125ffab",
-       "589d2648cdc6dc14"
+       "f1f31f251583f0a4"
       ],
       [
        "701edd94492e9669",
@@ -19781,7 +19781,7 @@
      ],
      "tasks": [
       [
-       "2f6091c1c61d24d5",
+       "dbf09228d83b3bbc",
        "f4210cc2b4b928b9"
       ],
       [
@@ -19790,7 +19790,7 @@
       ],
       [
        "d706fc7eb4254b1a",
-       "00e3dac211c54864"
+       "842521868d7ba137"
       ],
       [
        "d53170c3eb35cead",
@@ -19808,8 +19808,8 @@
      "more": [
       [
        [
-        "wa:a6b5f17e5b3a09e5",
-        "tk:3160be833784865d"
+        "wa:cf1ba8ff6aba12a8",
+        "tk:900fbbb514dec609"
        ],
        [
         "wa:cac508225dea163e",
@@ -19833,8 +19833,8 @@
         "tk:e8327d70bfc2e95e"
        ],
        [
-        "wa:b3648e444e1587de",
-        "tk:145dfc3275cd047f",
+        "wa:a1f1f958c4d0223c",
+        "tk:09053cb036aa6267",
         "pa:649b184655452c38",
         "pf:1c34c52cd1989501"
        ]
@@ -20159,7 +20159,7 @@
    "time": "beginning",
    "slug": "kunskapskoll-so-ak-3",
    "plan": "plan-3-social",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,

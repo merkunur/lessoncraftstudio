@@ -51,6 +51,7 @@ module.exports = {
     'K:sami-national-day': 'LPFO.1.2.1',
   },
   units: {
+    'sv-f-sv-bokstavslekar': { metaDescription: 'Bokstäver i förskoleklass: bokstavslådan, bokstavsjakt, Å, Ä och Ö, rätt första bokstav och de första orden i stora bokstäver. 6 lektioner med arbetsblad.' },
     'sv-f-ma-monster-former': { slug: 'fler-monster-och-former-forskoleklass', title: 'Fler mönster och former', metaDescription: 'Mönster och geometri i förskoleklass: mönster med bilder och figurer, växande mönster, cirklar och rektanglar omkring oss och tangram. 4 lektioner med arbetsblad.' },
     'sv-f-ma-vardagsmatematik': { slug: 'vardagsmatematik-kroppar-delar-och-rorelse-forskoleklass', title: 'Vardagsmatematik: kroppar, delar och rörelse', metaDescription: 'Matematik i vardagen för förskoleklass: klot, kub, cylinder och kon, hel och halv, räkna med rörelse och visa hur man löste ett problem. 4 lektioner med arbetsblad.' },
     'sv-f-sv-forsta-bokstavsljuden': { metaDescription: 'Svenska i förskoleklass: bokstäverna s, o, l, a, r, i och m, de första orden att ljuda ihop samt vokaler och konsonanter. 6 lektioner, cirka två veckor.' },

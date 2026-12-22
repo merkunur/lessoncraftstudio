@@ -21,6 +21,9 @@ const whole = (rng, rows, o = {}) => col(rows.map(([r, w], i) => { const n = num
 const small = (s) => `<span class="fr-t" data-dk-box data-fr-read="1" style="font-size:16px;line-height:21px;color:${T.teal}">${esc(X.typo1(s))}</span>`;
 const paras = (d, fs = 18, o = {}) => text(d.t, d.p || d.s, { fs, ...o });
 
+/** G2-889: the copies about Cendrillon (the others: le Petit Chaperon rouge) */
+const cendrillon = (level, v) => level === 2 || (level === 3 && v % 2 === 0);
+
 const PAGES = {
   /* ================================================================ G2-711 */
   'G2-711': {
@@ -71,7 +74,7 @@ const PAGES = {
     fn({ level, v }, rng, B) {
       const fam = deal(B.MOTS.filter((x) => !x.h), 2, v, 'f' + level), ctx = deal(B.MOTS.filter((x) => x.h), 2, v, 'c' + level), html = (m) => (s) => esc(s).replace(esc(m), `<span style="text-decoration:underline;text-decoration-color:${T.teal};text-decoration-thickness:3px;text-underline-offset:4px">${esc(m)}</span>`);
       const phrase = (m) => X.p(m.s, W - 62, 18, { html: html(m.w.replace(/^une? /, ''))(m.s), lh: 25 });
-      note('Ce qui aide : ' + [...fam, ...ctx].map((m) => `${m.w}${NB}: ${m.h ? '« ' + m.k + ' »' : 'le mot « ' + m.k + ' »'}`).join(' · ') + '.');
+      note('Ce qui aide : ' + (level === 1 ? [fam[0], ctx[0], fam[1]] : level === 2 ? [...fam, ...ctx] : [fam[0], ...ctx]).map((m) => `${m.w}${NB}: ${m.h ? '« ' + m.k + ' »' : 'le mot « ' + m.k + ' »'}`).join(' · ') + '.');
       const sens = (l) => col(l.map((m, i) => { const n = num(i), p = X.place(rng, m.r, m.x, (v + i * 2 + level) % 3); return card(n + col([phrase(m), X.pick(p.opts, p.right, { vertical: true, fs: 16, h: 30, gap: 4, pad: 12, calc: 'sens:' + m.w })], 5)); }), 6);
       if (level === 1) return [rule(['Je cherche **un mot que je connais** dans le mot difficile.', 'Je relis **toute la phrase** : elle aide à comprendre.']), sec('Que veut dire le mot souligné ? Entoure.', () => sens([fam[0], ctx[0], fam[1]])), sec('Vérifie dans le dictionnaire. Copie un mot nouveau.', () => lines(1, 12))].join('');
       if (level === 2) return [rule('Un mot de la même **famille** ou la **suite** de la phrase : qu’est-ce qui aide ?'), sec('Quel mot de la même famille t’aide ? Entoure.', () => choose(rng, fam.map((m) => ({ q: m.w, r: m.k, w: m.kx })), { beside: true, calc: 'famille' })), sec('Que veut dire le mot souligné ? Entoure.', () => sens(ctx)), sec('Explique ce mot à un camarade. Écris ton explication.', () => { const m = fam[v % 2]; return written(m.r, col([card(phrase(m)), lines(1, 12)], 6), 'explique:' + m.w); })].join('');
@@ -122,7 +125,7 @@ const PAGES = {
   /* ================================================================ G2-656 */
   'G2-656': {
     mode: 'exposeecoute', title: 'j’écoute un exposé',
-    aim: 'L’enfant écoute un exposé d’environ une minute et demie, une première fois pour comprendre, une deuxième fois pour vérifier et noter.',
+    aim: 'L’enfant écoute un exposé d’environ une minute, une première fois pour comprendre, une deuxième fois pour vérifier et noter.',
     hint: { 1: 'Lire l’exposé deux fois, d’un ton vivant. Lire aussi les phrases vrai ou faux si besoin.', 2: 'Noter veut dire : quelques mots, pas une phrase. L’orthographe ne compte pas dans les notes.', 3: 'Après l’écoute, comparer les notes à deux : qu’est-ce que l’autre a retenu ?' },
     fn({ level, v }, rng, B) {
       const D = at(B.EXPOSE, v, level); readAloud(`L’exposé à lire deux fois${NB}: ${D.t}`, D.x);
@@ -149,10 +152,10 @@ const PAGES = {
   'G2-889': {
     mode: 'versions', title: 'deux versions d’un même conte',
     aim: 'Un même conte existe en plusieurs versions. L’enfant lit celle de Charles Perrault (1697) et celle des frères Grimm (1812), puis cherche ce qui est pareil et ce qui change.',
-    hint: { 1: 'Lire les deux textes à voix haute. La fin de Perrault est triste : en parler ensemble, c’est un avertissement.', 2: 'Faire surligner dans chaque texte l’endroit qui prouve la réponse.', 3: 'Les deux avis sont possibles : ce qui compte, c’est la raison.' },
+    hint: (unit, level, v) => ({ 1: 'Lire les deux textes à voix haute. La fin de Perrault est triste : en parler ensemble, c’est un avertissement.', 2: 'Faire surligner dans chaque texte l’endroit qui prouve la réponse.', 3: `Les deux avis sont possibles : ce qui compte, c’est la raison.${v % 2 ? ' La fin de Perrault est triste : en parler ensemble.' : ''}` })[level] + (cendrillon(level, v) ? ' Le texte parle de la tombe d’une mère : si un élève est en deuil, lui en parler avant.' : ''),
     fn({ level, v }, rng, B) {
-      const D = B.VERSIONS[level === 2 || (level === 3 && v % 2 === 0) ? 'cendrillon' : 'chaperon'], two = [text('Charles Perrault', [D.P], { fs: 16, lh: 23 }), text('Les frères Grimm', [D.G], { fs: 16, lh: 23 })].join('');
-      if (level < 3) { const by = [0, 1, 2].map((k) => D.x.filter((x) => x[1] === k).map((x) => x[0])); return [two, sec('Dans quelle version ? Entoure.', () => lab(rng, dealKinds(by, [[2, 1, 1], [1, 2, 1], [1, 1, 2]][v % 3], v, 'v'), ['Perrault', 'Grimm', 'les deux'], { calc: 'version', gap: 5, fs: 17, cfs: 15, cpad: 9 })), sec(level === 1 ? 'Copie une phrase qui dit la même chose dans les deux textes.' : 'Qui aide l’héroïne chez Perrault ? Et chez Grimm ?', () => (level === 1 ? written('par exemple : « Le loup arrive le premier. »', lines(1, 11), 'copie') : written('chez Perrault : la marraine, une fée ; chez Grimm : l’oiseau blanc et les pigeons', lines(2, 11), 'aide')))].join(''); }
+      const D = B.VERSIONS[cendrillon(level, v) ? 'cendrillon' : 'chaperon'], two = [text('Charles Perrault', [D.P], { fs: 16, lh: 23 }), text('Les frères Grimm', [D.G], { fs: 16, lh: 23 })].join('');
+      if (level < 3) { const by = [0, 1, 2].map((k) => D.x.filter((x) => x[1] === k).map((x) => x[0])); return [two, sec('Dans quelle version ? Entoure.', () => lab(rng, dealKinds(by, [[2, 1, 1], [1, 2, 1], [1, 1, 2]][v % 3], v, 'v'), ['Perrault', 'Grimm', 'les deux'], { calc: 'version', gap: 5, fs: 17, cfs: 15, cpad: 9 })), sec(level === 1 ? 'Copie une phrase qui dit la même chose dans les deux textes.' : 'Qui aide l’héroïne chez Perrault ? Et chez Grimm ?', () => (level === 1 ? written('par exemple : « Le loup arrive le premier. »', lines(1, 11), 'copie') : written('chez Perrault : la marraine, une fée ; chez Grimm : le petit oiseau et les pigeons', lines(2, 11), 'aide')))].join(''); }
       const tab = D.tab, pair = X.window(tab, 2, Math.ceil(v / 2), 0, 1);
       return [two, sec('Note les différences avec quelques mots.', () => col([`<div style="display:flex;gap:8px;padding-left:188px">${['chez Perrault', 'chez Grimm'].map((s) => `<span class="fr-t" data-dk-box style="width:235px;font-size:16px;line-height:20px;color:${T.teal};text-align:center">${s}</span>`).join('')}</div>`, ...pair.map((r, i) => row([`<div style="width:180px">${X.p(r[0], 180, 17, { lh: 22 })}</div>`, written(r[1], lines(1, 11, { w: 239, margin: 12 }), 'différence:P' + r[0]), written(r[2], lines(1, 11, { w: 239, margin: 12 }), 'différence:G' + r[0])], 8))], 5)), sec(X.say(nth(D.avis, Math.ceil(v / 2))), () => { note(D.note); return lines(2, 11); })].join('');
     },
@@ -192,7 +195,7 @@ const PAGES = {
   'G2-653': {
     mode: 'souffle', title: 'lire par groupes de souffle',
     aim: 'On ne lit pas mot à mot, et on ne s’arrête pas au bout de chaque ligne : on lit par groupes de mots qui ont un sens, et on respire entre les groupes.',
-    hint: { 1: 'Lire un groupe, les élèves le répètent. Puis lire deux groupes sans respirer.', 2: 'Le bout de la ligne n’est pas un point. Faire glisser le doigt jusqu’au début de la ligne suivante.', 3: 'Plusieurs découpages sont possibles. Celui qui coupe « le petit | chat » gêne l’oreille.' },
+    hint: { 1: 'Lire un groupe, les élèves le répètent. Puis lire deux groupes sans respirer.', 2: 'Le bout de la ligne n’est pas un point. Faire glisser le doigt jusqu’au début de la ligne suivante.', 3: 'Plusieurs découpages sont possibles. Couper « le petit | chat » gêne l’oreille.' },
     fn({ level, v }, rng, B) {
       const D = at(B.SOUFFLE, v, level), C = deal(B.COUPE, 3, v, 'c' + level).map((x) => [x[0], [x[1]]]), full = D.g.join(' '), read3 = () => boxes(['1re lecture : je découvre', '2e lecture : je respire aux barres', '3e lecture : je lis à quelqu’un']);
       if (level === 1) return [rule('La barre **/** montre où respirer. Je lis tout le groupe d’un seul souffle.'), text(D.t, [D.g.join(NB + '/ ')], { fs: 18, lh: 29 }), sec('Lis trois fois. Coche.', read3), sec('Quelle phrase est bien coupée ? Entoure.', () => whole(rng, C, { calc: 'coupe' }))].join('');
@@ -217,7 +220,7 @@ const PAGES = {
     fn({ level, v }, rng, B) {
       const D = at(B.DUO, v, level), s = D.p.slice(0, level).join(' '), L = X.flow([s], level === 3 ? 64 : 57); let n = 0; const cnt = L.map((l) => (n += l.split(' ').filter((w) => /[\p{L}\d]/u.test(w)).length)); X.page().printed.push(D.t, ...L);
       const T1 = X.K.card(`<div class="fr-t" data-dk-box data-fr-read="1" style="font-size:20px;line-height:29px;color:${T.teal}">${esc(D.t)}</div>${L.map((l, i) => `<div style="display:flex;justify-content:space-between;align-items:center"><span class="fr-t" data-dk-box data-c3-verse="1" data-fr-read="1" style="font-size:19px;line-height:29px">${esc(l)}</span><span class="fr-t" data-dk-box style="font-size:15px;line-height:29px;color:${T.teal}">${cnt[i]}</span></div>`).join('')}`, W, 'auto', '', 'padding:8px 14px;box-sizing:border-box;');
-      note(`Le texte compte ${n} mots.`);
+      note(`Le texte compte ${n} mots. L’enfant qui recommence ajoute ${n} au nombre lu.`);
       const tab = () => row(['1re lecture', '2e lecture', '3e lecture'].map((x) => card(`${t(x, 17)}${blank(56)}${t('mots', 17)}`, { w: 217, pad: '6px 9px', gap: 7 })), 12), q = (k) => choose(rng, X.window(D.q, k, v).map((x) => ({ q: x[0], r: x[1], w: x[2] })), { calc: 'texte', gap: 5 });
       const eco = level === 1 ? ['J’ai suivi avec le doigt.', 'J’ai aidé sans me moquer.'] : ['On comprend tous les mots.', 'On entend les points.'];
       return [level > 1 ? '' : rule('Lis pendant une minute. Fini ? **Recommence !** Les nombres t’aident à compter.'), T1, sec(level === 2 ? 'Combien de mots en une minute ? Si tu as fini, recommence.' : 'Combien de mots en une minute ? Écris le nombre.', tab), sec('As-tu bien compris ? Entoure.', () => q(level === 1 ? 3 : level === 2 ? 2 : 1)), sec(level === 3 ? 'L’enfant qui écoute coche, puis donne un conseil.' : 'L’enfant qui écoute coche.', () => boxes(eco)), level === 2 ? sec('Quel mot était difficile ? Écris-le.', () => lines(1, 11)) : level === 3 ? sec('Le conseil, en une phrase :', () => lines(1, 11)) : ''].join('');

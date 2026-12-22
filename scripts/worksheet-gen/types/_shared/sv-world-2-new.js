@@ -1,5 +1,5 @@
 /**
- * sv-world-2-new.js: the factory of G2-016 to G2-035, the twenty types that the Swedish årskurs 2 year needs in NO, SO and
+ * sv-world-2-new.js: the factory of G2-016 to G2-036, the twenty-one types that the Swedish årskurs 2 year needs in NO, SO and
  * idrott and no type had (batch sv-world-2, Daily Teaching System, 2026-12-22). Printed in Swedish only until another language
  * adds its own page as a native entry; that page takes the modes of native/_sv-world-2-modes-no.js and -so.js with its own bank (make()).
  */

@@ -89,7 +89,7 @@
     },
     "day-and-night-model": {
       "title": "Varför blir det dag och natt?",
-      "instruction": "Titta var solen är och ringa in dag eller natt i tabellen för varje numrerad nål."
+      "instruction": "Titta var solen är. Ringa in Dag eller Natt i tabellen för varje siffra."
     },
     "planets-in-order": {
       "title": "Planeterna i ordning från solen",

@@ -35,7 +35,7 @@
   },
   {
    "id": "lgr22-no-13",
-   "status": "pilot",
+   "status": "live",
    "registry": "sv",
    "framework": "lgr22-no",
    "subject": "science",
@@ -51,7 +51,7 @@
   },
   {
    "id": "lgr22-so-13",
-   "status": "pilot",
+   "status": "live",
    "registry": "sv",
    "framework": "lgr22-so",
    "subject": "social",
@@ -67,7 +67,7 @@
   },
   {
    "id": "lgr22-teknik-13",
-   "status": "pilot",
+   "status": "live",
    "registry": "sv",
    "framework": "lgr22-teknik",
    "subject": "science",

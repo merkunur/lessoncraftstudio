@@ -21,8 +21,8 @@
  *     hands-on routine, and marks the lesson investigateDays: 3. Its third session is the rest of the investigation;
  *   - a unit ends with three days: review, the unit check, and a day to act on the check.
  * A unit's weeks are its days divided by the sessions a class has in a week, said as a whole number ("about N
- * weeks"): five, except mathematics in the Swedish förskoleklass, which has no timetable by subject and does
- * mathematics two or three times a week (three is counted).
+ * weeks"): five, except where GRADE_SESSIONS or SUBJECT_SESSIONS below names another number (the Swedish förskoleklass
+ * did mathematics three times a week until its whole year was placed on 2026-12-22).
  * A German and a Swedish teacher read the rule on 2026-11-12 (scripts/units/year/reviews/pacing.review-1.json):
  * it fits Klasse 1 to 3 and årskurs 1 to 3 unchanged; the förskoleklass week is the one change.
  */
@@ -34,8 +34,12 @@ const UNIT_END_DAYS = 3;
 // session a lesson, two a week (the 40-50 hours a year the national health-education guidance asks for in K-3) brings
 // them to 15-32 weeks. An investigation or writing lesson keeps its three sessions.
 const ONE_SESSION_LESSON = new Set(['en:health']);
+// Swedish NO and SO in förskoleklass (2026-12-22, the whole year placed: 48 NO and 41 SO lessons): a lesson is ONE session,
+// except where its own routine is written for two ("Pass 1: … Pass 2: …"). There is no timetable by subject in this year.
+const BY_ROUTINE = new Set(['sv:science', 'sv:social']);
 function lessonDays(grade, lesson, ctx) {
   if (ctx && ONE_SESSION_LESSON.has(ctx.loc + ':' + ctx.subject) && lesson.writeDays !== 3 && lesson.investigateDays !== 3) return 1;
+  if (ctx && String(grade) === 'K' && BY_ROUTINE.has(ctx.loc + ':' + ctx.subject)) return /\bPass 2:/.test(lesson.routine || '') ? 2 : 1;
   if (String(grade) === 'K' || String(grade) === 'P') return 2;
   const levels = (lesson.paper || []).some((p) => p.easy || p.hard);
   if (lesson.writeDays === 3 || lesson.investigateDays === 3) return 3;
@@ -76,8 +80,10 @@ const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1, sachunterricht: 3 }
 // a reading and a writing part (often 120 minutes or more), so most days carry two literacy lessons: K 7, G1 8, G2 7,
 // G3 7.75 a week. At 6/7/6/6 the four plans ran 38, 34, 38 and 39 weeks; now 30, 30, 29 and 29 (within the sub-day weeks).
 // Swedish NO and SO (2026-12-21): the year designs' `pacing.daysPerWeek` (design.sv.no.json, design.sv.so.json, from the
-// timplan): one session a week in förskoleklass (a second one every tenth week), two in åk 1 to 3, each subject.
-const GRADE_SESSIONS = { 'sv:science:K': 1.1, 'sv:science:1': 2, 'sv:science:2': 2, 'sv:science:3': 2, 'sv:social:K': 1.1, 'sv:social:1': 2, 'sv:social:2': 2, 'sv:social:3': 2, 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.7, 'en:social:1': 2.95, 'en:social:2': 3.65, 'en:social:3': 4.45, 'en:literacy:K': 7.7, 'en:literacy:1': 8.5, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.4, 'en:science:1': 3.9, 'en:science:2': 3.5, 'en:science:3': 4 };
+// timplan): two in åk 1 to 3, each subject. The whole förskoleklass year (2026-12-22): svenska 7 short sessions a week
+// (one a day and a second one on two days: a language game and the page), matematik 5, NO two or three (2.5) and SO two,
+// three every other or third week (2.4). Before, with a third of the lessons, they were 5, 3, 1.1 and 1.1.
+const GRADE_SESSIONS = { 'sv:literacy:K': 7, 'sv:math:K': 5, 'sv:science:K': 2.5,'sv:science:1': 2, 'sv:science:2': 2, 'sv:science:3': 2, 'sv:social:K': 2.4,'sv:social:1': 2, 'sv:social:2': 2, 'sv:social:3': 2, 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.7, 'en:social:1': 2.95, 'en:social:2': 3.65, 'en:social:3': 4.45, 'en:literacy:K': 7.7, 'en:literacy:1': 8.5, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.4, 'en:science:1': 3.9, 'en:science:2': 3.5, 'en:science:3': 4 };
 const sessionsAWeek = (grade, ctx) => {
   if (ctx && GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade]) return GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade];
   if (ctx && SUBJECT_SESSIONS[ctx.subject]) return SUBJECT_SESSIONS[ctx.subject];

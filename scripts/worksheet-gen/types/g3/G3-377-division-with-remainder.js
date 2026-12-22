@@ -61,6 +61,11 @@
 'use strict';
 const pictureSlot = require('../../lib/slot.js');
 const { entriesFor, countable, sampleEntries } = require('../../lib/b2-common.js');
+/** The theme's countable nouns. sv (2026-12-22): «ett brev, tre brev» has one form for one and for many and is still counted; those nouns join only when the theme is short without them (post office), so every page that built before keeps its draw. */
+function nounsOf(theme, loc) {
+  const all = entriesFor(theme, loc), pool = all.filter(countable);
+  return loc !== 'sv' || pool.length >= module.exports.themeAxis.minNouns ? pool : all.filter((e) => countable(e) || (e.gender === 't' && countable({ ...e, plural: e.singular + '?' })));
+}
 const { bank: loadBank } = require('../../lib/b3-common.js');
 const { iconRows, iconScatter } = require('../../templates/components.js');
 const { divisionLine, dealBoxes } = require('../../templates/components-b3.js');
@@ -337,8 +342,8 @@ function buildFace(bankLoc, d0, { theme, locale, unit, items }, ctx) {
     if (!N.leftoverLabel) throw new Error(`G3-377 share: the ${loc} bank has no leftoverLabel — F1 is REFUSED in ${loc}`);
     const longest = Math.max(...String(N.leftoverLabel).split(/\s+/).map((w) => [...w].length));
     if (longest * 7.4 > d.leftoverW - 12) throw new Error(`G3-377 share: leftoverLabel "${N.leftoverLabel}" has a ${longest}-char word that cannot fit a ${d.leftoverW}-px home at 14 px — F1 refused in ${loc} (author a shorter label)`);
-    const pool = entriesFor(theme, loc).filter(countable);
-    if (pool.length < module.exports.themeAxis.minNouns) throw new Error(`G3-377 share: theme "${theme}" has ${pool.length} countable nouns in ${loc}, need ${this.themeAxis.minNouns} (refused)`);
+    const pool = nounsOf(theme, loc);
+    if (pool.length < module.exports.themeAxis.minNouns) throw new Error(`G3-377 share: theme "${theme}" has ${pool.length} countable nouns in ${loc}, need ${module.exports.themeAxis.minNouns} (refused)`);
     nouns = pictureSlot.pictures(ctx, sampleEntries(rng, pool, d.cards, 'G3-377'), pool, theme);   // makers: swap a card's picture
     stamps.push(`data-lcs-iconpx="${d.iconPx}"`, `data-lcs-pilew="${pileW}"`, `data-lcs-zonew="${zoneW}"`, `data-lcs-leftover-label="${String(N.leftoverLabel).replace(/"/g, '&quot;')}"`);
   }
@@ -766,7 +771,7 @@ module.exports = {
     if (zoneW < ZONE_MIN[N.boxStyle]) throw new Error(`G3-377: notation zone ${zoneW} < ${ZONE_MIN[N.boxStyle]} (${N.boxStyle}) — the pile leaves no room for the notation`);
 
     // --- nouns: one countable noun per card, distinct, from the wave theme (refuse below the floor)
-    const pool = entriesFor(theme, loc).filter(countable);
+    const pool = nounsOf(theme, loc);
     if (pool.length < this.themeAxis.minNouns) throw new Error(`G3-377: theme "${theme}" has ${pool.length} countable nouns in ${loc}, need ${this.themeAxis.minNouns} (refused)`);
     const nouns = pictureSlot.pictures(ctx, sampleEntries(rng, pool, d.cards, 'G3-377'), pool, theme);   // makers: swap a card's picture
 

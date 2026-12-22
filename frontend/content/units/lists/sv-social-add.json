@@ -355,7 +355,7 @@
    "after": "3:vikings-journeys-and-myths",
    "point": "3:creation-myths-norse-greek",
    "needs": "sv-social-24",
-   "title": "Så skapades världen: Ask och Embla, Gaia och Uranos",
+   "title": "Så skapades världen: nordisk och grekisk myt",
    "line": "SO.1-3.3.6",
    "why": "SO.1-3.3.6: Berättelser i antik och nordisk mytologi samt i samisk religion."
   },
@@ -692,7 +692,7 @@
       "G2-360",
       "G2-361"
      ],
-     "title": "Vägmärken: varning, förbud, anvisning",
+     "title": "Vägmärken: varning, förbud, påbud",
      "line": "SO.1-3.1.5"
     },
     {
@@ -1625,7 +1625,7 @@
    "line": "SO.1-3.3.6",
    "rel": "teaches",
    "main": true,
-   "why": "«Så skapades världen: Ask och Embla, Gaia och Uranos»: Berättelser i antik och nordisk mytologi samt i samisk …"
+   "why": "«Så skapades världen: nordisk och grekisk myt»: Berättelser i antik och nordisk mytologi samt i samisk …"
   },
   {
    "point": "3:thor-gets-his-hammer-back",

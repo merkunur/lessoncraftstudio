@@ -45,8 +45,8 @@ const MODES = {
   /* ---------------------------------------------------------------- G2-051 */
   sons: {
     units: (B) => Object.fromEntries(Object.entries(B.SONS).map(([k, x]) => [k, x.name])),
-    aim: 'Un même son peut s’écrire de plusieurs façons. L’enfant apprend à choisir : la place du son dans le mot, un mot de la même famille, ou le mot retenu par cœur.',
-    hint: { 1: 'Lire la règle ensemble, puis faire dire chaque mot à voix haute avant de l’écrire dans sa colonne.', 2: 'L’enfant dit le mot, le découpe en syllabes, puis choisit l’écriture. Vérifier avec le dictionnaire de la classe.', 3: 'Demander toujours : « Comment le sais-tu ? » Un mot de la famille, la place dans le mot ou la mémoire sont trois bonnes réponses.' },
+    aim: 'Un même son peut s’écrire de plusieurs façons. L’enfant apprend à choisir : la place du son dans le mot, le masculin ou le féminin, un mot de la même famille, ou le mot retenu par cœur.',
+    hint: { 1: 'Lire la règle ensemble, puis faire dire chaque mot à voix haute avant de l’écrire dans sa colonne.', 2: 'L’enfant dit le mot, le découpe en syllabes, puis choisit l’écriture. Vérifier avec le dictionnaire de la classe.', 3: 'Demander toujours : « Comment le sais-tu ? » Un mot de la famille, la place dans le mot, « un » ou « une », la mémoire : ces raisons sont bonnes.' },
     fn({ level, v, unit }, rng, B) {
       const U = B.SONS[unit]; note(U.note);
       if (level === 1) {
@@ -58,12 +58,12 @@ const MODES = {
         const pk = (x) => /\[(.*)\]/.exec(x[0])[1], p = jumble(rng, byKind(U.pics, pk, 9, v), pk, v);
         return [rule(U.rule2), sec('Dis le mot de l’image, puis écris les lettres qui manquent.', () => picGaps(p, 3, { w: unit === 'ail-eil-euil' ? 62 : 48, ps: 42 })),
           sec('Entoure la bonne écriture.', () => choose(rng, jumble(rng, two(U.three, 4, v, 3), (x) => x.r, v), { beside: true, calc: 'son' })),
-          sec('Cache la page et écris trois mots de l’exercice 1. Puis vérifie.', () => lines(2, 12))].join('');
+          sec('Cache l’exercice 1 et écris trois de ses mots. Puis vérifie.', () => lines(2, 12))].join('');
       }
       const tx = nth(U.texts, v), f = deal(U.fam, 6, v, 'f');
       return [sec('Lis le texte et complète les mots.', () => col([bank(U.box3.split(' '), 'Je choisis'), gapText(tx, { w: unit === 'ail-eil-euil' ? 62 : 46, calc: 'son', fs: 18, lh: 40 })], 8)),
         sec('Un mot de la même famille aide. Complète.', () => grid(f.map(([a, b], i) => card(`${num(i)}${t(a, 17)}<span class="fr-t" data-dk-box style="font-size:17px;line-height:21px;color:${T.teal}">→</span>${gaps(b, { fs: 18, w: 58, calc: 'famille' })}`, { w: 333, pad: '5px 9px', gap: 7 })), 2, 7)),
-        sec('Choisis un mot du texte et écris-le. Comment sais-tu l’écrire ?', () => col([lines(1, 12), boxes(['grâce à un mot de la famille', 'grâce à sa place dans le mot', 'je le sais par cœur'], { gap: '7px 16px' })], 8))].join('');
+        sec('Choisis un mot du texte et écris-le. Comment sais-tu l’écrire ?', () => col([lines(1, 12), boxes(['grâce à un mot de la famille', unit === 'ail-eil-euil' ? 'grâce à « un » ou « une » (masculin ou féminin)' : 'grâce à sa place dans le mot', 'je le sais par cœur'], { gap: '7px 16px' })], 8))].join('');
     },
   },
   /* ---------------------------------------------------------------- G2-052 */
@@ -84,12 +84,12 @@ const MODES = {
   dictee: {
     units: (B) => Object.fromEntries(Object.entries(B.DICTEE).map(([k, x]) => [k, x.name])),
     aim: 'Une dictée préparée : les mots et les accords sont étudiés avant, puis l’enfant écrit sous la dictée et se relit avec une liste.',
-    hint: { 1: 'Lire chaque phrase en entier, puis redire lentement le mot à compléter.', 2: 'Dicter chaque mot dans une petite phrase, puis la phrase par groupes. Relire une fois à la fin.', 3: 'Dicter phrase par phrase, avec la ponctuation. Laisser cinq minutes pour la relecture avant de corriger.' },
+    hint: (unit, level) => ({ 1: unit === 'mots' ? 'Dire chaque mot dans une petite phrase, puis le redire lentement.' : 'Lire chaque phrase en entier, puis redire lentement le mot à compléter.', 2: 'Dicter chaque mot dans une petite phrase, puis la phrase par groupes. Relire une fois à la fin.', 3: 'Dicter phrase par phrase, avec la ponctuation. Laisser cinq minutes pour la relecture avant de corriger.' })[level],
     fn({ level, v, unit }, rng, B) {
       const D = B.DICTEE[unit], plain = (s) => s.replace(/[[\]]/g, '');
       if (level === 1) {
         if (unit === 'mots') {
-          const l = nth(D.a, v), l2 = nth(D.a, v + 1).slice(0, 4); readAloud('À préparer la veille', l.map(plain).join(', ')); readAloud('À dicter', `Exercice 1${X.NB}: ${l.map(plain).join(', ')}.\nExercice 2${X.NB}: ${l2.map(plain).join(', ')}.`);
+          const l = nth(D.a, v), l2 = nth(D.a, v + 1).slice(0, 4); readAloud('À préparer la veille', [...l, ...l2].map(plain).join(', ')); readAloud('À dicter', `Exercice 1${X.NB}: ${l.map(plain).join(', ')}.\nExercice 2${X.NB}: ${l2.map(plain).join(', ')}.`);
           return [rule('Écoute le mot en entier. Pense à la lettre **difficile** : elle est parfois muette ou double.'), sec('Écoute et complète les mots.', () => grid(l.map((s, i) => card(`${num(i)}${gaps(s, { w: 54, fs: 20, calc: 'dictée' })}`, { w: 333 })), 2, 8)),
             sec('Écoute et écris les quatre mots.', () => written(l2.map(plain).join(', '), lines(4, 13, { labels: l2.map((x, i) => ({ line: i, html: X.mark(i) })) }), 'dictée:mots')), sec('Relis tes mots. Coche ce que tu as vérifié.', () => boxes(['J’ai écrit tous les sons.', 'J’ai pensé aux lettres muettes.', 'J’ai pensé aux accents.']))].join('');
         }
@@ -101,12 +101,12 @@ const MODES = {
           sec('Choisis une phrase et recopie-la en entier.', () => lines(2, 12)), sec('Relis. Coche ce que tu as vérifié.', () => boxes(acc ? ['Le nom et l’adjectif vont ensemble.', 'Le verbe va avec son sujet.'] : ['J’ai regardé « hier » ou « demain ».', 'Le verbe va avec son sujet.']))].join('');
       }
       if (level === 2) {
-        const [ws, s] = nth(D.b, v); readAloud('À préparer la veille', ws.join(', ')); readAloud('À dicter', `Exercice 1${X.NB}: ${ws.join(', ')}.\nExercice 2${X.NB}: ${s}`);
+        const [ws, s] = nth(D.b, v); readAloud('À préparer la veille', [...ws, ...(D.x2 ? nth(D.x2, v) : [])].join(', ')); readAloud('À dicter', `Exercice 1${X.NB}: ${ws.join(', ')}.\nExercice 2${X.NB}: ${s}`);
         const wide = Math.max(...ws.map((x) => x.length)) > 11, half = 333, cell = (x, i) => written(x, row([num(i), lines(1, 12, { w: half - 20, margin: 12 })], 6), 'dictée:mots');
         return [rule(`Avant d’écrire, pense ${D.trap}.`), sec({ mots: 'Écoute et écris les six mots.', accords: 'Écoute et écris les quatre groupes de mots.', bilan: 'Écoute et écris les six mots ou groupes de mots.' }[unit], () => (wide ? col(ws.map((x, i) => written(x, row([num(i), lines(1, 10, { w: W - 22, margin: 14 })], 7), 'dictée:mots')), 5) : grid(ws.map(cell), 2, 9))),
           sec('Écoute et écris la phrase.', () => written(s, lines(2, 13), 'dictée:phrase')), sec('Relis. Coche ce que tu as vérifié.', () => boxes(['la majuscule et le point', 'les accents', 'les lettres muettes', 'les accords', 'la fin des verbes'])), wide ? '' : sec('Écris encore deux fois un mot difficile.', () => lines(1, 12))].join('');
       }
-      const c = nth(D.c, v), w = nth(D.b, v)[0]; readAloud('À préparer la veille', w.join(', ')); readAloud('À dicter', c.join('\n'));
+      const c = nth(D.c, v), w = [...nth(D.b, v)[0], ...(D.x3 ? nth(D.x3, v) : [])]; readAloud('À préparer la veille', w.join(', ')); readAloud('À dicter', c.join('\n'));
       return [rule(`Écoute toute la phrase. Pense ${D.trap}.`), sec('Écoute et écris les trois phrases.', () => written(c.join(' '), lines(6, 13), 'dictée:texte')),
         sec('Relis en trois fois. Coche après chaque lecture.', () => boxes(['1. les majuscules et les points', unit === 'mots' ? '2. les mots appris' : '2. la flèche de l’adjectif au nom', '3. la flèche du verbe à son sujet'])), sec('Corrige avec la classe. Réécris sans erreur les mots à revoir.', () => lines(2, 12))].join('');
     },
@@ -129,10 +129,10 @@ const MODES = {
           sec('Écris le contraire à la forme affirmative.', () => change(a.slice(2).map((x) => ({ a: x[1], k: x[0] })), { calc: 'affirmative' })),
           sec('Entoure le mot qui va avec le nom.', () => choose(rng, q.map(([s, r]) => ({ q: s, r, w: four.filter((x) => x !== r) })), { beside: true, calc: 'quel', cpad: 9, cfs: 16 }))].join('');
       }
-      const L = ['affirmative', 'négative', 'exclamative'], n = deal(B.NEG, 4, v, 'l3'), e = deal(B.NEXCL, 2, v, 'x');
-      const ex = deal(B.EXCL, 2, v, 'e');
+      const L = ['négative', 'exclamative', 'ni l’une ni l’autre'], n = deal(B.NEG, 4, v, 'l3'), e = deal(B.NEXCL, 2, v, 'x');
+      const ex = deal(B.EXCL, 2, v, 'e'); note('Exercice 1 : « ni l’une ni l’autre » = une phrase affirmative qui n’est pas exclamative.');
       return [rule(['La phrase **exclamative** montre une émotion. Elle finit par « **!** ».', '**Que** la soupe est bonne ! **Comme** elle est bonne ! **Quelle** bonne soupe !']),
-        sec('Quelle est la forme de la phrase ? Entoure.', () => labels(rng, [[n[0][0], 0], [n[1][0], 0], [n[2][1], 1], [n[3][1], 1], [e[0], 2], [e[1], 2]], L, { calc: 'forme', cpad: 9, cfs: 15, ch: 30, gap: 5, pad: '4px 12px' })),
+        sec('Quelle est la forme de la phrase ? Entoure.', () => labels(rng, [[n[0][0], 2], [n[1][0], 2], [n[2][1], 0], [n[3][1], 0], [e[0], 1], [e[1], 1]], L, { calc: 'forme', cpad: 9, cfs: 15, ch: 30, gap: 5, pad: '4px 12px' })),
         sec('Transforme en phrase exclamative avec « que » ou « comme ».', () => change(ex.map((x) => ({ a: x[0], k: `${x[1]} ou ${x[2]}` })), { calc: 'exclamative' })), sec('Écris une phrase exclamative sur ton école.', () => lines(1, 12))].join('');
     },
   },
@@ -154,7 +154,7 @@ const MODES = {
         const ps = rng.shuffle([0, 1, 2, 3, 4, 5]);
         return [rule(['tu gagn**es** → radical : **gagn**, terminaison : **es**, infinitif : gagn**er**', 'L’infinitif est le nom du verbe : on le trouve dans le dictionnaire.']),
           sec('Complète le tableau.', () => table(['le verbe', 'le radical', 'la terminaison', 'l’infinitif'], V.slice(0, 6).map((k, i) => [num(i) + th(form(ps[i], k)), boxed(k.slice(0, -2), 120, `radical:${k}`), boxed(ENDS.présent[ps[i]], 84, `terminaison:${P0[ps[i]]}`), boxed(k, 140, `infinitif:${k}`)]), [215, 140, 130, 160])),
-          sec('Trouve l’intrus : un mot n’est pas un verbe. Entoure-le.', () => choose(rng, deal([['chanter', 'danger', 'parler'], ['laver', 'rocher', 'jouer'], ['sauter', 'cahier', 'donner'], ['fermer', 'panier', 'coller'], ['porter', 'goûter ensemble', 'escalier'], ['marcher', 'clocher', 'aider']].filter((x) => !x.some((w) => w.includes(' '))), 2, v, 'i').map((x) => ({ q: 'Lequel n’est pas un verbe ?', c: x.join('+'), r: x[1], w: [x[0], x[2]] })), { beside: true, calc: 'intrus' })),
+          sec('Trouve l’intrus : un mot n’est pas un verbe. Entoure-le.', () => choose(rng, deal([['chanter', 'danger', 'parler'], ['laver', 'escalier', 'jouer'], ['sauter', 'cahier', 'donner'], ['fermer', 'panier', 'coller'], ['porter', 'collier', 'danser'], ['marcher', 'papier', 'aider']], 2, v, 'i').map((x) => ({ q: 'Lequel n’est pas un verbe ?', c: x.join('+'), r: x[1], w: [x[0], x[2]] })), { beside: true, calc: 'intrus' })),
           sec('Écris deux formes du verbe « jouer », avec leur sujet.', () => lines(2, 12))].join('');
       }
       const ps = rng.shuffle([0, 1, 2, 3, 4, 5]);
@@ -194,7 +194,7 @@ const MODES = {
           sec('Écris le « e » du féminin.', () => grid(C.slice(0, 4).map((c, i) => card(num(i) + gaps(marked(c[0], c[1]), { w: 34, calc: 'féminin', fs: 18 }), { w: 333, pad: '5px 9px' })), 2, 7)), sec('Copie un groupe nominal au féminin et ajoute la fin de la phrase.', () => lines(2, 12))].join('');
         if (level === 2) return [rule('un cousin blond → **une** cousin**e** blond**e** : tout le groupe change.'), sec('Écris le groupe nominal au féminin.', () => change(C.map((c) => ({ a: c[0], k: c[1] })), { calc: 'féminin', i: 12 })), sec('Choisis un groupe et écris une phrase.', () => lines(2, 12))].join('');
         const F = deal(B.PERS, 4, v, 'p'), A8 = deal(B.ADJ, 8, v, 'q'), A = A8.slice(0, 4);
-        return [rule('Mon ami est **absent**. → Mon ami**e** est absent**e**. (Devant une voyelle : **mon** amie.)'), sec('Réécris la phrase avec un nom féminin.', () => change(F.map((n, i) => ({ a: `Le ${n[0]} est ${A[i][0]}.`.replace(/^Le (?=[aeiouh])/, 'L’'), k: `La ${n[1]} est ${A[i][1]}.`.replace(/^La (?=[aeiouh])/, 'L’') })), { calc: 'féminin', i: 12 })),
+        return [rule('Mon ami est **absent**. → Mon ami**e** est absent**e**. (Devant une voyelle : **mon** amie.)'), sec('Réécris la phrase au féminin.', () => change(F.map((n, i) => ({ a: `Le ${n[0]} est ${A[i][0]}.`.replace(/^Le (?=[aeiouh])/, 'L’'), k: `La ${n[1]} est ${A[i][1]}.`.replace(/^La (?=[aeiouh])/, 'L’') })), { calc: 'féminin', i: 12 })),
           sec('Écris les adjectifs au masculin.', () => grid(A8.slice(4, 8).map((a, i) => card(`${num(i)}${gaps(`${a[1]} → [${a[0]}]`, { w: 130, calc: 'masculin', fs: 18 })}`, { w: 333, pad: '5px 9px' })), 2, 7)), sec('Décris une amie : deux adjectifs, une phrase.', () => lines(1, 12))].join('');
       }
       if (unit === 'pluriel') {
@@ -235,7 +235,7 @@ const MODES = {
   temps: {
     units: (B) => Object.fromEntries(Object.entries(B.TEMPS).map(([k, x]) => [k, x.name])),
     aim: 'L’enfant apprend un temps du verbe à la fois : il regarde le modèle, conjugue avec chaque pronom, puis écrit la forme juste dans une phrase.',
-    hint: { 1: 'Laisser le modèle visible. Faire dire la phrase entière avec le verbe trouvé.', 2: 'Faire réciter la conjugaison avant d’écrire, puis comparer avec le tableau de la classe.', 3: 'Sans modèle. L’enfant justifie : « J’écris -aient parce que le sujet est au pluriel. »' },
+    hint: (unit, level) => ({ 1: 'Laisser le modèle visible. Faire dire la phrase entière avec le verbe trouvé.', 2: 'Faire réciter la conjugaison avant d’écrire, puis comparer avec le tableau de la classe.', 3: `Sans modèle. L’enfant justifie : « J’écris ${/^futur/.test(unit) ? '-ront' : /^passe/.test(unit) ? 'ont' : '-aient'} parce que le sujet est au pluriel. »` })[level],
     fn({ level, v, unit }, rng, B) {
       const U = B.TEMPS[unit], te = U.t, er = U.kind === 'er', pool = er ? B.PH : te === 'passé composé' ? B.PHEAPC : B.PHEA;
       const need = [0, 1, 2, 3, 4, 5], pick6 = need.map((p, i) => { const l = deal(pool.filter((x) => x[1] === p), 1, v + level - 1, 't'); return l[0]; });
@@ -255,7 +255,7 @@ const MODES = {
       if (level === 2) return [rule(ends), sec(`Conjugue les deux verbes ${tname}.`, tables), sec('Écris le verbe dans la phrase.', () => gapRows([pick6[3], pick6[5], pick6[2], pick6[1]].map((x, i) => ({ s: sent(x, i, true), hint: x[2] })), vfs)), sec(`Écris une phrase ${tname} avec « nous ».`, () => lines(1, 12))].join('');
       const other = { imparfait: 'futur', futur: 'imparfait', 'passé composé': 'futur' }[te], four = deal(pool, 6, v, 'int').slice(0, 4), odd = four[v % 4], P0 = (x, q) => { const f = conj(x[2], q, x[1]); return up(x[0] === 'je' && /^[aeéiouh]/.test(f) ? 'j’' + f : x[0] + ' ' + f) + ' ' + x[3] + '.'; };
       return [sec(`Conjugue ${tname}, sans modèle.`, tables), sec('Écris le verbe dans la phrase.', () => gapRows([pick6[0], pick6[4]].map((x, i) => ({ s: sent(x, i, true), hint: x[2] })), vfs)),
-        sec(`Une phrase n’est pas ${tname}. Entoure son verbe.`, () => { const L = four.map((x) => [P0(x, x === odd ? other : te), x === odd ? 1 : 0]), i = L.findIndex((x) => x[1]); L.splice((v + 1) % 4, 0, L.splice(i, 1)[0]); return written(L.find((x) => x[1])[0], X.card(col(L.map(([s], k) => row([num(k), t(s, 18)], 9)), 3), W, 'auto', 'padding:7px 13px;'), `intrus:${te}`); }), sec(`Écris une phrase ${tname}.`, () => lines(1, 12))].join('');
+        sec(`Une phrase n’est pas ${tname}. Entoure son verbe.`, () => { const L = four.map((x) => [P0(x, x === odd ? other : te), x === odd ? 1 : 0]), i = L.findIndex((x) => x[1]); L.splice((v + 1) % 4, 0, L.splice(i, 1)[0]); return X.card(col(L.map(([s, bad], k) => { const n = num(k); return row([n, bad ? written(s, t(s, 18), `intrus:${te}`) : t(s, 18)], 9); }), 3), W, 'auto', 'padding:7px 13px;'); }), sec(`Écris une phrase ${tname}.`, () => lines(1, 12))].join('');
     },
   },
   /* ---------------------------------------------------------------- G2-060 */
@@ -284,7 +284,7 @@ const MODES = {
   /* ---------------------------------------------------------------- G2-061 */
   niveaux: {
     aim: 'On ne parle pas de la même façon à un copain, à la maîtresse ou au maire. L’enfant reconnaît le mot familier, courant ou soutenu, et choisit ce qui convient à la personne.',
-    hint: { 1: 'Aucun mot n’est « interdit » ici : la question est « à qui est-ce que je parle ? »', 2: 'Soutenu ne veut pas dire « mieux » : c’est la langue des livres, des poèmes et des discours.', 3: 'Plusieurs phrases polies sont justes. Vérifier : ne … pas est complet, « vous », pas de mot familier.' },
+    hint: { 1: 'Aucun mot n’est « interdit » ici : la question est « à qui est-ce que je parle ? »', 2: 'Soutenu ne veut pas dire « mieux » : c’est la langue des livres, des poèmes et des discours.', 3: 'Plusieurs phrases polies sont justes. Vérifier : ne … pas est complet, « vous », pas de mot familier. Si l’école se tutoie, prendre le maire pour exemple.' },
     fn({ level, v }, rng, B) {
       const N = B.NIVEAUX, sit = (n) => choose(rng, deal(B.SITU, n, v + level - 1, 's').map((x) => ({ q: x.s, r: x.r, w: [x.w] })), { vertical: true, cfs: 16, cgap: 5, calc: 'situation' });
       if (level === 1) { const a = deal(N, 6, v, 'n1'); return [rule(['**Familier** : avec les copains, en famille. On rigole !', '**Courant** : avec tout le monde, à l’école. On rit !']), sec('Familier ou courant ? Entoure.', () => labels(rng, a.map((x, i) => [x[i % 2], i % 2]), ['familier', 'courant'], { calc: 'niveau', gap: 5, pad: '5px 12px' })), sec('Que dis-tu ? Entoure la phrase qui convient.', () => sit(2))].join(''); }
@@ -304,7 +304,7 @@ const MODES = {
       if (level === 1) return [r, sec('Que fait la personne qui parle ? Entoure.', () => labels(rng, dealKinds([D.d, D.i, D.o], [2, 2, 2], v), ['elle raconte', 'elle demande', 'elle ordonne'], { calc: 'type', cpad: 8, cfs: 15, gap: 5, fs: 17 })), sec('Pose une question à ton voisin ou à ta voisine.', () => lines(1, 12)), sec('Donne-lui un conseil.', () => lines(1, 12))].join('');
       if (level === 2) { const q = deal(D.tr, 2, v, 'tr'); return [r, sec('Quel est le type de la phrase ? Entoure.', () => labels(rng, dealKinds([D.d, D.i, D.o], [2, 1, 3], v + 2, ''), L, { calc: 'type', cpad: 8, cfs: 15, gap: 5, fs: 17 })), sec('Transforme en question avec « est-ce que ».', () => change(q.map((x) => ({ a: x[0], k: x[1] })), { calc: 'question' }))].join(''); }
       const q = deal(D.tr, 5, v, 'tr3'), z = dealKinds(D.z, v % 2 ? [2, 1, 1] : [1, 1, 2], v, 'z');
-      return [sec('Attention aux pièges ! Quel est le type de la phrase ?', () => labels(rng, z, L, { calc: 'type', cpad: 8, cfs: 15, gap: 5, fs: 17 })), sec('Écris la question, puis l’ordre.', () => col(q.slice(0, 2).map((x, i) => X.col(row([num(i), t(x[0], 18)], 8) + written(x[1], lines(1, 11, { margin: 24 }), 'question:' + x[0]) + written(x[2], lines(1, 11, { margin: 24 }), 'ordre:' + x[0]), 4)), 8)),
+      return [rule('Pour donner un ordre à une seule personne, on écrit sans « **s** » : tu marche**s** → March**e** !'), sec('Attention aux pièges ! Quel est le type de la phrase ?', () => labels(rng, z, L, { calc: 'type', cpad: 8, cfs: 15, gap: 5, fs: 17 })), sec('Écris la question, puis l’ordre.', () => col(q.slice(0, 2).map((x, i) => X.col(row([num(i), t(x[0], 18)], 8) + written(`${x[1]} ${x[2]}`, lines(2, 11, { margin: 24 }), 'question et ordre:' + x[0]), 4)), 8)),
         sec('Transforme cet ordre en phrase déclarative.', () => change(q.slice(2, 3).map((x) => ({ a: x[2], lab: x[0].split(' ')[0] + ' …', k: x[0] })), { calc: 'déclarative' }))].join('');
     },
   },

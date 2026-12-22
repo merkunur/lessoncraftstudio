@@ -33,7 +33,7 @@
  * The file defs/sv.json is written in the order of ORDER: the lessons of the three times of year
  * (lists/build-sv-defs.js) first, then the week lessons subject by subject. The assembler hands each school year's
  * pages out in the order of the file, and this file simulates that order, so a group added at the end of ORDER never
- * changes the pages of a group before it. A re-run keeps the type each slot had (--fresh: choose every slot anew).
+ * changes the pages of a group before it. A re-run keeps the type each slot had (--fresh: choose every slot anew; --fresh=K:math only this group).
  *
  *   node scripts/sub-plans/lists/build-sv-weeks.js          writes defs/sv.json, prints the report
  *   node scripts/sub-plans/lists/build-sv-weeks.js --plan   writes nothing; out/sub-plans/weeks-plan-sv.json lists
@@ -146,6 +146,7 @@ const keysOf = (f) => [f.family, f.topic].filter(Boolean);
 const familyClash = (type, today) => { const a = FAMILY[type]; if (!a) return 'no family known for ' + type; for (const t of today) { const b = FAMILY[t]; if (!b || !keysOf(a).some((k) => keysOf(b).includes(k))) continue; if (a.family === 'reading-comprehension' && b.family === a.family && [a.kind, b.kind].sort().join() === 'info,story') continue; return true; } return false; };
 const CAP_CLOSING = 3, CAP_LOWER_G3 = 2, CAP_SPARE = 5;             // a spare page is another picture each time and for a few children only
 const KEEP = !process.argv.includes('--fresh');
+const FRESH = new Set((process.argv.find((x) => x.startsWith('--fresh=')) || '--fresh=').slice(8).split(','));   // --fresh=K:math,K:literacy: these groups are chosen anew (their year has changed)
 const file = readJson(OUT);
 const before = new Map(file.packs.filter((p) => p.position === 'week').map((p) => [p.id, p]));
 const problems = [];
@@ -222,7 +223,7 @@ for (const [what, grade, subject, toWeek, fromWeek = 1] of ORDER) {
     // a re-run keeps the type each slot had in the lessons already reviewed wherever that type is still allowed
     const was = (before.get(id) || { blocks: [] }).blocks;
     for (const [kinds, main, minutes] of SLOTS[subject]) {
-      const keep = KEEP ? (was[blocks.length] || {}).type : null;
+      const keep = KEEP && !FRESH.has(grade + ':' + subject) ? (was[blocks.length] || {}).type : null;
       const allowedKinds = kinds.split('|');
       let best = null;
       for (const e of pool) {

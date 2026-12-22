@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * verify-sv-world-2.js: the gate of batch sv-world-2 (Swedish årskurs 2 in NO, teknik, SO and idrott, Daily Teaching System,
- * 2026-12-22): the 36 native pages of types/_shared/native/sv.world-2.js and the new types G2-016 to G2-035.
+ * 2026-12-22): the 36 native pages of types/_shared/native/sv.world-2.js and the new types G2-016 to G2-036.
  *
  *   node qa/verify-sv-world-2.js [--seeds=400] [--sweep=5] [--no-render] [--no-poison] [--only=G2-016,...]
  *
@@ -43,16 +43,16 @@ const FACTS = {
     "ask|Hur länge ska du tvätta händerna med tvål?": "minst 20 sekunder~5 sekunder/10 sekunder",
     "ask|Vad gör du när du behöver nysa?": "Jag nyser i armvecket.~Jag nyser i handen./Jag nyser rakt fram.",
     "ask|Du ska äta lunch. När tvättar du händerna?": "innan jag äter~när jag har ätit klart/bara om de ser smutsiga ut",
+    "ask|Vad gör ett vaccin?": "Det lär kroppen att känna igen en sjukdom.~Det dödar alla bakterier./Det gör att man aldrig blir förkyld.",
     "ask|Vad är minst?": "ett virus~en bakterie/ett sandkorn",
-    "ask|Vad gör ett vaccin?": "Det lär kroppen att känna igen en sjukdom.~Det tar bort alla bakterier i kroppen./Det gör att man aldrig kan bli sjuk.",
     "tf|Vi har vaccin mot alla förkylningar.": "stämmer inte~stämmer",
     "tf|Virus är mindre än bakterier.": "stämmer~stämmer inte",
     "tf|Tvål och vatten tar bort bakterier från händerna.": "stämmer~stämmer inte",
     "tf|Alla bakterier är farliga.": "stämmer inte~stämmer",
     "tf|Man blir förkyld av alla bakterier.": "stämmer inte~stämmer",
-    "tf|Många bakterier i magen är nyttiga.": "stämmer~stämmer inte",
+    "tf|Många bakterier i tarmarna är nyttiga.": "stämmer~stämmer inte",
     "tf|Kallt väder gör att man inte kan smitta någon.": "stämmer inte~stämmer",
-    "tf|Ett vaccin lär kroppen att känna igen en sjukdom.": "stämmer~stämmer inte",
+    "tf|Man kan ha bakterier på händerna fast de ser rena ut.": "stämmer~stämmer inte",
     "tf|Man kan se virus om man tittar noga.": "stämmer inte~stämmer",
     "tf|Man kan smitta andra genom att hosta.": "stämmer~stämmer inte",
   },
@@ -98,8 +98,8 @@ const FACTS = {
   },
   naring: {
     "sort|gröt": "kolhydrater",
-    "sort|bönor": "protein",
-    "sort|linser": "protein",
+    "sort|kyckling": "protein",
+    "sort|ost": "protein",
     "sort|bröd": "kolhydrater",
     "sort|ägg": "protein",
     "sort|ris": "kolhydrater",
@@ -114,7 +114,7 @@ const FACTS = {
     "ask|Du dricker inte mjölk. Var kan du också få kalcium?": "i berikad havredryck~i vanligt vatten/i äppeljuice",
     "ask|Vilken mat har mycket kalcium?": "mjölk och yoghurt~ris och pasta/morot och äpple",
     "ask|Vad ger kolhydraterna i brödet dig?": "energi~kalcium/vatten",
-    "ask|Var finns det mycket protein?": "i fisk och bönor~i äpple och gurka/i saft och honung",
+    "ask|Var finns det mycket protein?": "i kött och tofu~i äpple och gurka/i saft och honung",
   },
   smalta: {
     "match|choklad": "smält choklad",
@@ -154,7 +154,7 @@ const FACTS = {
     "tf|En blank sked kan också spegla ljus.": "stämmer~stämmer inte",
     "tf|Spegeln skickar ljuset åt ett nytt håll.": "stämmer~stämmer inte",
     "tf|Spegeln gör eget ljus.": "stämmer inte~stämmer",
-    "tf|Ljuset går rakt fram.": "stämmer~stämmer inte",
+    "tf|Ljuset går rakt fram tills det träffar något.": "stämmer~stämmer inte",
     "tf|Ljuset stannar alltid i spegeln.": "stämmer inte~stämmer",
     "tf|Vänder man på spegeln går ljuset åt ett annat håll.": "stämmer~stämmer inte",
     "tf|Ljuset svänger runt hörn av sig själv.": "stämmer inte~stämmer",
@@ -164,7 +164,7 @@ const FACTS = {
     "pick|Snöret hänger ner.": "nej",
     "pick|Snöret rör vid stolen.": "nej",
     "pick|Snöret är spänt.": "ja",
-    "tf|En prata och en lyssna, sedan byter man.": "stämmer~stämmer inte",
+    "tf|En pratar och en lyssnar, sedan byter man.": "stämmer~stämmer inte",
     "tf|Ljudet går bara genom luften mellan muggarna.": "stämmer inte~stämmer",
     "tf|Man hör bäst när snöret hänger löst.": "stämmer inte~stämmer",
     "tf|Muggens botten skakar när någon pratar.": "stämmer~stämmer inte",
@@ -191,8 +191,8 @@ const FACTS = {
   },
   luftljud: {
     "sort|trumma": "slå eller knäppa",
-    "sort|flaska": "blåsa",
     "sort|trombon": "blåsa",
+    "sort|trumpet": "blåsa",
     "sort|gitarr": "slå eller knäppa",
     "sort|visselpipa": "blåsa",
     "sort|piano": "slå eller knäppa",
@@ -200,15 +200,14 @@ const FACTS = {
     "sort|flöjt": "blåsa",
     "sort|xylofon": "slå eller knäppa",
     "sort|grässtrå": "blåsa",
-    "sort|trumpet": "blåsa",
     "tf|Flaskan låter fast ingen blåser.": "stämmer inte~stämmer",
-    "tf|Mer vatten i flaskan ger en ljusare ton när du blåser.": "stämmer~stämmer inte",
+    "tf|Det är luften i flöjten som låter när du blåser.": "stämmer~stämmer inte",
     "tf|Luften i flaskan börjar skaka när du blåser.": "stämmer~stämmer inte",
     "tf|Trumman låter för att man blåser i den.": "stämmer inte~stämmer",
     "tf|När du visslar är det luft som låter.": "stämmer~stämmer inte",
     "tf|Luft kan inte ge något ljud.": "stämmer inte~stämmer",
     "tf|Fingrarna på flöjtens hål ändrar tonen.": "stämmer~stämmer inte",
-    "tf|En tom flaska ger den ljusaste tonen när du blåser.": "stämmer inte~stämmer",
+    "tf|Man måste slå på flöjten för att få ljud.": "stämmer inte~stämmer",
   },
   material: {
     "match|vante": "ull",
@@ -235,9 +234,9 @@ const FACTS = {
     "ask|Det är hårt, blankt och känns kallt. En magnet kan fästa på vissa sorter.": "metall~trä/ull",
   },
   tyg: {
-    "ask|Droppen ligger kvar som en kula på tyget. Hur är tyget?": "Det håller vatten ute.~Det suger upp vatten./Det är gjort av ull.",
+    "ask|Droppen ligger kvar som en kula på tyget. Hur är tyget?": "Det håller vatten ute.~Det suger upp vatten./Det är genomblött.",
     "ask|Varför torkar vi händerna på en handduk av bomull?": "Bomull suger upp vatten.~Bomull är hårt./Bomull håller vatten ute.",
-    "ask|Vad ska vara lika när vi jämför tygerna?": "lika många droppar~olika många droppar/olika lång tid",
+    "ask|Vad ska vara lika för alla bitar i provet?": "antalet droppar~färgen på biten/vem som gissar",
     "ask|Droppen försvinner in i tyget. Hur är tyget?": "Det suger upp vatten.~Det håller vatten ute./Det är av plast.",
     "ask|Det regnar hela dagen. Vad tar du på dig ytterst?": "en jacka av galon~en tröja av bomull/en stickad kofta",
   },
@@ -301,7 +300,7 @@ const FACTS = {
     "match|smörblomma": "Blomman är gul och blank med fem blad.",
     "match|maskros": "Blomman är gul. Sedan blir den en lätt, grå boll.",
     "ask|Varför är blommorna på ängen viktiga för bin?": "De ger bina mat.~De ger bina värme./De ger bina ljus.",
-    "ask|Du plockar en bukett smörblommor. Hur gör du?": "Jag lämnar många kvar.~Jag tar alla./Jag tar rötterna också.",
+    "ask|Du plockar en bukett prästkragar. Hur gör du?": "Jag lämnar många kvar.~Jag tar alla./Jag tar rötterna också.",
     "ask|En blomma är fridlyst. Vad gör du?": "Jag tittar men låter den stå.~Jag plockar bara tre stycken./Jag gräver upp den.",
     "ask|Vilken blomma ser ut som en liten klocka?": "blåklockan~maskrosen/rödklövern",
     "ask|Vilken blomma blir en grå boll med frön?": "maskrosen~blåklockan/prästkragen",
@@ -318,14 +317,14 @@ const FACTS = {
     "pick|spänner hjälmen": "ja",
     "pick|tar av skorna": "nej",
     "tf|Jag åker barfota.": "nej~ja",
-    "tf|Jag åker en i taget på banan.": "ja~nej",
+    "tf|Vi åker en i taget på banan.": "ja~nej",
     "tf|Jag håller båda händerna på styret.": "ja~nej",
-    "tf|Jag åker två på samma kickbike.": "nej~ja",
+    "tf|Vi åker två på samma kickbike.": "nej~ja",
     "tf|Jag övar på en väg med bilar.": "nej~ja",
     "tf|Jag spänner hjälmen under hakan.": "ja~nej",
     "tf|Jag åker tätt bakom en kompis.": "nej~ja",
     "tf|Jag provar bromsen innan jag åker.": "ja~nej",
-    "tf|Jag tar hjälmen bara när det regnar.": "nej~ja",
+    "tf|Jag har hjälm bara när det regnar.": "nej~ja",
     "tf|Jag tittar framåt.": "ja~nej",
   },
   orientera: {
@@ -388,7 +387,7 @@ const FACTS = {
     "tf|En vän knuffas för att få komma först.": "nej~ja",
     "tf|En vän säger förlåt.": "ja~nej",
     "tf|En vän tröstar när du är ledsen.": "ja~nej",
-    "ask|Två kompisar vill leka var sin lek. Vad kan de göra?": "leka båda, en i taget~bråka tills en ger sig/sluta vara vänner",
+    "ask|Två kompisar vill leka var sin lek. Vad kan de göra?": "leka båda lekarna, först den ena och sedan den andra~bråka tills en ger sig/sluta vara vänner",
     "ask|Du råkade säga ett elakt ord till Omar. Vad lagar vänskapen?": "Jag säger förlåt och frågar hur han mår.~Jag väntar tills han glömmer./Jag säger att det var ett skämt.",
     "ask|Du och Lova vill inte alltid leka samma sak. Är ni vänner ändå?": "Ja, vänner får vilja olika.~Nej, vänner tycker alltid lika./Nej, då måste ni byta vänner.",
     "ask|Nova sa förlåt, men du är fortfarande ledsen. Vad säger du?": "Tack. Jag behöver en liten stund.~Du får aldrig leka med mig./Det gör inget, fast det gör ont.",
@@ -462,7 +461,7 @@ const FACTS = {
     "ask|Var rinner en bäck i din modell?": "från fjället ner i dalen~från dalen upp på fjället/uppe på åsen",
     "ask|Du gör en grop och häller i vatten. Vad bygger du?": "en sjö~ett fjäll/en slätt",
     "ask|Det är land i mitten och vatten runt om. Vad är det?": "en ö~en sjö/en ås",
-    "ask|Vad är en modell?": "en liten bild av något stort~en stor bild av något litet/samma sak som en karta",
+    "ask|Vad är en modell av ett landskap?": "något stort som man bygger i liten storlek~något litet som man bygger i stor storlek/en platt teckning på ett papper",
   },
   tid: {
     "sort|När jag blir vuxen ska jag resa.": "framtid",
@@ -499,20 +498,19 @@ const FACTS = {
     "fill|I går skrev jag. I morgon": "ska jag skriva",
   },
   teknik: {
-    "match|brev": "sms",
-    "match|tjock tv": "platt tv",
-    "match|kassettband": "musik i mobilen",
-    "match|schack på ett bräde": "spel på en skärm",
     "match|telefon med vev": "mobil",
+    "match|tjock tv": "platt tv",
+    "match|brev": "sms",
+    "match|kassettband": "musik i mobilen",
     "match|ångtåg": "eltåg",
     "sort|docka": "leka",
     "sort|häst": "resa",
-    "sort|telefon med vev": "prata",
-    "sort|sms": "prata",
-    "sort|mobil": "prata",
+    "sort|telefon med vev": "prata och skriva",
+    "sort|sms": "prata och skriva",
+    "sort|vykort": "prata och skriva",
     "sort|tv-spel": "leka",
     "sort|ångtåg": "resa",
-    "sort|brev": "prata",
+    "sort|brev": "prata och skriva",
     "sort|domino": "leka",
     "sort|eltåg": "resa",
     "sort|snurra": "leka",
@@ -596,7 +594,7 @@ const FACTS = {
     "sort|laga mat på grillen med en vuxen": "nytta",
     "sort|barn som leker med en tändare": "fara",
     "ask|Det är torrt i skogen och eldningsförbud. Vad gör ni?": "äter kall matsäck~gör en liten eld/eldar vid en stubbe",
-    "ask|Vad ringer du för nummer när det brinner?": "112~116 111/1177",
+    "ask|Vilket nummer ringer du när det brinner?": "112~116 111/1177",
     "ask|Vad frågar 112 om?": "vad som har hänt och var~vad du åt till lunch/när skolan slutar",
     "ask|Det brinner i köket. Vad gör du?": "Jag varnar alla och går ut.~Jag hämtar mina leksaker./Jag gömmer mig under sängen.",
     "tf|Man tar batteriet ur brandvarnaren för att få det tyst.": "stämmer inte~stämmer",
@@ -677,6 +675,41 @@ const FACTS = {
     "ask|Bäret är blått och färgar tungan blå.": "blåbär~lingon/smultron",
     "ask|Bäret är litet och rött. Plantan växer lågt i en solig backe.": "smultron~hallon/hjortron",
   },
+  plats: {
+    "match|mullvad: breda framfötter": "gräver gångar i jorden",
+    "match|ekorre: vassa klor": "klättrar i träd",
+    "match|älg: långa ben": "går i djup snö",
+    "match|hackspett: rak och stark näbb": "hackar hål i trädstammen",
+    "match|korsnäbb: näbb i kors": "plockar frön ur kottar",
+    "match|gräsand: simhud mellan tårna": "paddlar i sjön",
+    "pick|haren med vit päls": "ja¤nej",
+    "pick|haren med brun päls": "nej¤ja",
+    "sort|Gräsanden paddlar i sjön.": "fötterna",
+    "sort|Bävern håller värmen i kallt vatten.": "pälsen",
+    "sort|Bävern simmar i ån.": "fötterna",
+    "sort|Skogsharen syns knappt på marken i juli.": "pälsen",
+    "sort|Gräsanden äter växter under vattnet.": "näbben",
+    "sort|Skogsharen syns knappt i snön.": "pälsen",
+    "sort|Mullvaden gräver en gång i jorden.": "fötterna",
+    "sort|Ekorren håller värmen på vintern.": "pälsen",
+    "sort|Hackspetten hackar ut ett bo i stammen.": "näbben",
+    "sort|Ekorren klättrar upp i granen.": "fötterna",
+    "sort|Korsnäbben plockar frön ur kotten.": "näbben",
+    "ask|Vad har mullvaden på framfötterna för att gräva?": "starka klor~simhud/mjuka fjädrar",
+    "ask|Vad har gräsanden mellan tårna?": "simhud~vassa klor/tjock päls",
+    "ask|Vad gör att älgen lätt kan gå i djup snö?": "de långa benen~de stora öronen/den korta svansen",
+    "ask|Hur är hackspettens näbb?": "rak och stark~platt och mjuk/kort och rund",
+    "ask|Hur ser korsnäbbens näbb ut?": "med spetsarna i kors~platt som en sked/böjd uppåt",
+    "ask|Hur är ekorrens klor?": "vassa och krökta~breda och platta/korta och runda",
+    "ask|Jag har breda framfötter med starka klor. Jag gräver gångar i jorden.": "mullvaden~bävern/skogsharen",
+    "ask|Mina ben är långa. Därför går jag lätt i djup snö.": "älgen~mullvaden/ekorren",
+    "ask|Jag har simhud på bakfötterna och tät päls. Jag fäller träd vid ån.": "bävern~mullvaden/gräsanden",
+    "ask|Min näbb går i kors i spetsen. Jag plockar frön ur grankottar.": "korsnäbben~hackspetten/gräsanden",
+    "ask|Min näbb är rak och stark. Jag hackar ut mitt bo i en trädstam.": "hackspetten~korsnäbben/gräsanden",
+    "ask|Jag har vassa klor. Svansen hjälper mig att hålla balansen på grenen.": "ekorren~skogsharen/mullvaden",
+    "ask|Jag har simhud mellan tårna. Jag tippar framåt i vattnet när jag äter.": "gräsanden~hackspetten/bävern",
+    "ask|Min päls är vit när det är snö och brun på sommaren.": "skogsharen~ekorren/bävern",
+  },
   spar: {
     "match|#bavertrad": "bäver",
     "match|#kotthack": "hackspett",
@@ -749,7 +782,7 @@ const FACTS = {
     "pick|en påsnit": "ja",
     "pick|en bit tejp på plast": "ja",
     "pick|två papper med torrt lim": "nej",
-    "pick|en spik i en planka": "nej",
+    "pick|två träbitar med torrt lim": "nej",
     "pick|en bult med mutter": "ja",
     "pick|en knut på ett snöre": "ja",
   },
@@ -778,7 +811,7 @@ const FACTS = {
     "ask|Vilken ruta hoppar man över?": "den med stenen~den sista/den största",
     "ask|Hur blir man fri?": "En kompis springer under armen.~Man räknar till tio./Man ropar på kullaren.",
     "ask|När är leken slut?": "när alla står still~när någon ramlar/när en är fri",
-    "ask|Vad är höken i början?": "ensam på mitten~många på linjen/domare vid sidan",
+    "ask|Var står höken i början?": "på mitten~på linjen/bakom ett träd",
     "ask|Vad händer med den som blir tagen?": "Den hjälper höken.~Den går in./Den börjar om.",
     "ask|Vad ropar man innan man letar?": "”Nu kommer jag!”~”Var är du?”/”Jag ger upp!”",
     "ask|Hur står den som blir kullad?": "med armarna ut~på ett ben/på händer",
@@ -799,8 +832,8 @@ const FACTS = {
     "art|#simmage": "magläge",
     "art|#flytrygg": "ryggläge",
     "art|#glid": "magläge",
-    "ask|Vad gör du för att flyta bra på rygg?": "ligger rak och slapp~sitter ihopkrupen/sparkar hårt nedåt",
-    "ask|När flyter du lättast?": "när lungorna är fulla av luft~när lungorna är tomma/när du står upp",
+    "ask|Vad gör du för att flyta bra på rygg?": "ligger rak och avslappnad~sitter ihopkrupen/sparkar hårt nedåt",
+    "ask|Du glider på mage från kanten. Vart tittar du?": "ner mot botten~upp mot taket/bakåt mot fötterna",
     "ask|Hur ligger du när du flyter på rygg?": "med magen uppåt~med magen nedåt/med fötterna uppåt",
   },
   kandes: {
@@ -811,32 +844,32 @@ const FACTS = {
   },
   sorg: {
     "ask|Hur kändes det först?": "Det kändes tomt.~Det kändes roligt./Det kändes som vanligt.",
-    "ask|Vad gör familjen på lördagar?": "De lagar soppa och berättar.~De glömmer morfar./De får inte prata om honom.",
-    "ask|Vem berättade Samira för?": "sin lärare~ingen/en granne",
     "ask|Vad gjorde det lite lättare?": "Hon ritade Missan.~Hon glömde Missan./Hon fick en leksak.",
     "ask|Vad sa pappa?": "Det är okej att vara arg.~Sluta vara arg./Prata inte om farmor.",
-    "ask|Vad gjorde de sedan?": "De tände ett ljus.~De köpte en sten./De gick och badade.",
-    "ask|Var det Noors fel?": "Nej, Snö var gammal.~Ja, det var hennes fel./Ja, för hon var arg.",
     "ask|Vad gjorde de i trädgården?": "De begravde Snö och sjöng.~De letade efter Snö./De byggde en bur.",
     "ask|Hur kände sig Elis?": "Han kände olika saker.~Han kände inget./Han var bara glad.",
+    "ask|Vad gör familjen på lördagar?": "De lagar soppa och berättar.~De glömmer morfar./De får inte prata om honom.",
+    "ask|Vem berättade Samira för?": "sin lärare~ingen/en granne",
+    "ask|Vad gjorde de sedan?": "De tände ett ljus.~De köpte en sten./De gick och badade.",
+    "ask|Var det Noors fel?": "Nej, Snö var gammal.~Ja, det var hennes fel./Ja, för hon var arg.",
     "ask|Vad har Elis på väggen?": "en bild av Bosse~en karta/en ny hund",
-    "match|#music/note": "sjunga en sång",
-    "match|#toys/crayons": "rita ett minne",
     "match|#berattar": "berätta om den som dog",
     "match|#album": "titta på bilder",
+    "match|#toys/crayons": "rita ett minne",
     "match|#ljusgrav": "tända ljus vid graven",
+    "match|#music/note": "sjunga en sång",
     "match|#lagarmat": "laga favoritmaten",
-    "tf|Ingen dör för att du har varit arg.": "stämmer~stämmer inte",
     "tf|Alla sörjer på samma sätt.": "stämmer inte~stämmer",
     "tf|Man får inte prata om den som har dött.": "stämmer inte~stämmer",
-    "tf|Den som är död kan inte vakna igen.": "stämmer~stämmer inte",
-    "tf|Man måste vara ledsen hela tiden.": "stämmer inte~stämmer",
-    "tf|Det är okej att gråta.": "stämmer~stämmer inte",
+    "tf|Ingen dör för att du har varit arg.": "stämmer~stämmer inte",
     "tf|Det är okej att skratta ibland också.": "stämmer~stämmer inte",
+    "tf|Man måste vara ledsen hela tiden.": "stämmer inte~stämmer",
     "tf|Den som är död sover bara.": "stämmer inte~stämmer",
     "tf|Det är barnets fel när någon dör.": "stämmer inte~stämmer",
     "tf|Man kan sakna någon länge.": "stämmer~stämmer inte",
     "tf|Man får prata om den som har dött.": "stämmer~stämmer inte",
+    "tf|Det är okej att gråta.": "stämmer~stämmer inte",
+    "tf|Den som är död kan inte vakna igen.": "stämmer~stämmer inte",
   },
   norden: {
     "match|#flIsland": "Island",
@@ -893,12 +926,12 @@ const FACTS = {
     "match|Toran": "judendomen",
     "match|Koranen": "islam",
     "tf|Abraham finns i både Toran och Bibeln.": "stämmer~stämmer inte",
-    "tf|Ibrahim och Abraham är två helt olika berättelser.": "stämmer inte~stämmer",
+    "tf|Ibrahim och Abraham är två olika personer.": "stämmer inte~stämmer",
     "tf|Toran är muslimernas heliga bok.": "stämmer inte~stämmer",
     "tf|I Koranen heter Abraham Ibrahim.": "stämmer~stämmer inte",
     "tf|De tre religionerna har samma heliga bok.": "stämmer inte~stämmer",
     "tf|Berättelsen om Abraham är mycket gammal.": "stämmer~stämmer inte",
-    "tf|De tre religionerna tror på en Gud.": "stämmer~stämmer inte",
+    "tf|De tre religionerna tror på en enda gud.": "stämmer~stämmer inte",
     "tf|Judar, kristna och muslimer berättar om Abraham.": "stämmer~stämmer inte",
     "tf|Koranen är judarnas heliga bok.": "stämmer inte~stämmer",
     "tf|Bara en religion berättar om Abraham.": "stämmer inte~stämmer",
@@ -924,7 +957,7 @@ const FACTS = {
     "pick|Abraham": "ja",
     "pick|Jesus": "ja",
     "pick|Mose": "ja",
-    "pick|Muhammad": "nej",
+    "pick|Lucia": "nej",
     "pick|Noa": "ja",
   },
   gyllene: {
@@ -950,8 +983,8 @@ const FACTS = {
     "sort|ha slöjd": "båda",
     "sort|skriva med penna": "båda",
     "sort|läsa i en bok": "båda",
-    "ask|Vad är förbjudet i dag, både i skolan och hemma?": "att slå barn~att sjunga psalmer/att ha matsäck",
-    "ask|Förr fick en lärare slå barn. När blev det förbjudet i folkskolan?": "1958~1858/2018",
+    "ask|Varför skrev många barn på griffeltavla förr?": "Papper var dyrt.~Det fanns inga pennor./Det var lag på det.",
+    "ask|Förr fick en lärare slå barn. För ungefär 70 år sedan blev det förbjudet i folkskolan. Vilket år var det?": "1958~1858/2018",
     "ask|Sedan 1979 säger lagen: ingen får slå barn. Var gäller det?": "överallt~bara i skolan/bara hemma",
   },
   landhojning: {
@@ -962,7 +995,7 @@ const FACTS = {
     "tf|Ringen i berget var till för båtar.": "stämmer~stämmer inte",
     "tf|Någon har burit upp ringen till ängen.": "stämmer inte~stämmer",
     "tf|Landet slutade stiga när isen smälte.": "stämmer inte~stämmer",
-    "tf|I Sverige stiger landet mest vid Höga kusten.": "stämmer~stämmer inte",
+    "tf|Vid Höga kusten har landet stigit nästan 300 meter sedan isen smälte.": "stämmer~stämmer inte",
     "tf|Ängen var alltid en äng.": "stämmer inte~stämmer",
     "tf|Landet stiger fortfarande på många platser.": "stämmer~stämmer inte",
   },
@@ -970,26 +1003,33 @@ const FACTS = {
 /** what comes before what: a page may leave a step out, never turn two round. An array of arrays = several rows of their own */
 const SEQ = {
   burk: ['Gör ett litet hål i botten på varje mugg.', 'Trä i snöret och knyt en knut på insidan.', 'Gå isär tills snöret är spänt. Prata och lyssna.'],
-  tyg: ['Lägg ut tygbitarna på bordet.', 'Gissa vilket tyg som håller tätt.', 'Droppa tre droppar på varje bit.', 'Vänta en minut och titta.'],
-  verktyg: ['Fråga en vuxen om du får tälja.', 'Sätt dig så att ingen sitter nära.', 'Ta kniven ur slidan och tälj bort från dig.', 'Stoppa tillbaka kniven i slidan.'],
-  kickbike: ['Ta på hjälmen och spänn den.', 'Prova bromsen.', 'Vänta på din tur vid starten.', 'Åk genom banan.', 'Bromsa och stanna vid stopplinjen.'],
-  van: ['Börja: säg vad som hände.', 'Lyssna sedan på din kompis.', 'Säg förlåt och mena det.', 'Fråga till sist: Vad kan jag göra nu?'],
-  modell: ['Titta på en bild av ett landskap.', 'Bygg berg, dal och ås av fuktig sand.', 'Häll vatten i sjön.', 'Sätt ut skyltar med namnen.'],
-  loppis: ['Bestäm var och när loppisen ska vara.', 'Samla in saker. Fråga först hemma.', 'Skriv prislappar.', 'Sälj och räkna pengarna.', 'Rösta om vad pengarna ska användas till.'],
-  buss: ['Gå till hållplatsen i god tid.', 'Stå stilla tills bussen har stannat.', 'Gå på en i taget.', 'Sätt dig och ta på bältet.', 'Sitt kvar tills bussen har stannat.'],
-  eld: ['Rädda den som är i fara.', 'Varna alla andra.', 'Larma: ring 112.', 'Släck, om det går utan fara.'],
+  tyg: ['Lägg först ut bitarna på bordet.', 'Titta på bitarna på bordet. Gissa vilken som håller tätt.', 'Droppa tre droppar på varje bit.', 'Vänta en minut och se vad som har hänt.'],
+  verktyg: ['Fråga först en vuxen om du får tälja.', 'Sätt dig så att ingen sitter nära.', 'Ta kniven ur slidan och tälj bort från dig.', 'Stoppa till sist tillbaka kniven i slidan.'],
+  kickbike: ['Ta först på hjälmen och spänn den.', 'Prova bromsen innan du ställer dig i kön.', 'Vänta på din tur vid starten.', 'Åk genom banan.', 'Bromsa och stanna vid stopplinjen.'],
+  van: ['Börja: säg vad som hände.', 'Lyssna på din kompis innan du säger förlåt.', 'Säg förlåt och mena det.', 'Fråga till sist: Vad kan jag göra nu?'],
+  modell: ['Titta först på en bild av ett landskap.', 'Bygg berg, dal och ås av fuktig sand.', 'Häll vatten i sjön när sanden är klar.', 'Sätt till sist ut skyltar med namnen.'],
+  loppis: ['Bestäm först var och när loppisen ska vara.', 'Samla in saker som ni får sälja.', 'Skriv prislappar till sakerna ni har samlat in.', 'Sälj och räkna pengarna.', 'Rösta till sist om vad pengarna ska användas till.'],
+  buss: ['Gå till hållplatsen i god tid.', 'Stå stilla vid hållplatsen tills bussen har stannat.', 'Gå på en i taget.', 'Sätt dig och ta på bältet.', 'Sitt kvar tills bussen har stannat vid skolan.'],
+  eld: ['Rädda den som är i fara.', 'Varna alla andra.', 'Larma: ring 112.', 'En vuxen släcker, om det går utan fara.'],
   utrym: ['Larmet låter. Lyssna på läraren.', 'Gå lugnt ut. Lämna sakerna.', 'Ställ er på samlingsplatsen.', 'Läraren räknar alla.'],
-  havarm: ['Klipp ut en bild, en bakgrund och en remsa av kartong.', 'Gör hål i bakgrunden och i remsan.', 'Sätt en påsnit genom båda hålen.', 'Sätt bilden på remsan. Dra i andra änden.'],
+  havarm: ['Klipp ut en bild, en bakgrund och en remsa av kartong.', 'Gör hål i bakgrunden och i remsan.', 'Sätt en påsnit genom båda hålen.', 'Sätt till sist bilden på remsan. Dra i andra änden.'],
   formultna: ['Ett löv faller till marken.', 'Småkryp och svampar bryter ner lövet.', 'Lövet blir till ny jord.', 'En ny växt får näring av jorden.'],
   abraham: ['De flyttar till ett nytt land.', 'Gud visar stjärnorna.', 'Isak föds.'],
   muhammad: ['Muhammad bor i Mecka.', 'I grottan får han höra Guds ord.', 'Orden skrivs ner.', 'Orden blir en bok, Koranen.'],
   landhojning: ['Tjock is trycker ner landet.', 'Isen har smält. Vattnet står högt.', 'Landet har stigit. Båten ligger vid ringen.', 'Viken är en äng. Ringen sitter kvar.'],
 };
 /** how the key shortens a step */
-const KORT = { 'Gör ett litet hål i botten på varje mugg.': 'hål i muggarna', 'Trä i snöret och knyt en knut på insidan.': 'snöre och knut', 'Gå isär tills snöret är spänt. Prata och lyssna.': 'spänn och prata', 'Klipp ut en bild, en bakgrund och en remsa av kartong.': 'klipp ut', 'Gör hål i bakgrunden och i remsan.': 'gör hål', 'Sätt en påsnit genom båda hålen.': 'sätt i påsniten', 'Sätt bilden på remsan. Dra i andra änden.': 'dra i remsan', 'Ett löv faller till marken.': 'lövet faller', 'Småkryp och svampar bryter ner lövet.': 'småkryp äter', 'Lövet blir till ny jord.': 'ny jord', 'En ny växt får näring av jorden.': 'ny växt' };
+const KORT = { 'Gör ett litet hål i botten på varje mugg.': 'hål i muggarna', 'Trä i snöret och knyt en knut på insidan.': 'snöre och knut', 'Gå isär tills snöret är spänt. Prata och lyssna.': 'spänn och prata', 'Klipp ut en bild, en bakgrund och en remsa av kartong.': 'klipp ut', 'Gör hål i bakgrunden och i remsan.': 'gör hål', 'Sätt en påsnit genom båda hålen.': 'sätt i påsniten', 'Sätt till sist bilden på remsan. Dra i andra änden.': 'dra i remsan', 'Ett löv faller till marken.': 'lövet faller', 'Småkryp och svampar bryter ner lövet.': 'småkryp äter', 'Lövet blir till ny jord.': 'ny jord', 'En ny växt får näring av jorden.': 'ny växt' };
 /** one good, one worker, one buyer: who makes, who sells, who buys (the names of the buyers change) */
 const KEDJA = { mössan: 'stickar', morötterna: 'odlar', bordet: 'bygger', tröjan: 'syr', brödet: 'bakar' };
 /** how loud it is, in steps: 1 under 35 dB, 2 about 60 to 90 dB, 3 over 100 dB */
+/** the last step says that the thing HAS been bought, so buying and selling cannot be turned round */
+const KOPT = { 'Lo har köpt brödet och bär hem det.': 'brödet', 'Omar har köpt mössan. Nu tar han på sig den.': 'mössan', 'Vera har köpt morötterna. Nu äter hon en.': 'morötterna', 'Familjen har köpt bordet. Nu äter de vid det.': 'bordet', 'Elis har köpt tröjan. Nu tar han på sig den.': 'tröjan' };
+/** a page about something hard says whom the child can talk to; mode: from which level */
+const HELP = { sorg: 1, skola100: 2, skvallra: 1, natvett: 1 };
+/** the example in the key fits what stands on the same page: [on the page, in the key] */
+const EXEMPEL = { plats: [['Ekorren klättrar upp', 'ekorren passar'], ['Gräsanden paddlar', 'gräsanden passar'], ['Mullvaden gräver', 'mullvaden passar'], ['Bävern simmar', 'bävern passar']], jagbud: [['tränger sig före', 'tränger dig före'], ['avbryter dig', 'avbryter mig'], ['Du får inte vara med', 'inte får vara med'], ['ritar på ditt papper', 'ritar på mitt papper'], ['lämna tillbaka din bok', 'glömmer min bok']], byggom: [['2: en lång mur', 'muren kan'], ['2: ett hus med dörr', 'i huset kan'], ['2: ett torn', 'tornet når'], ['2: en bil', 'bilen kan'], ['2: en port', 'genom porten']] };
+
 const LJUD = { 'en mus tassar': 1, 'någon viskar': 1, 'löv prasslar': 1, 'en klocka tickar': 1, 'någon pratar': 2, 'en hund skäller': 2, 'en hårtork': 2, 'en dammsugare': 2, 'en helikopter nära': 3, 'en konsert': 3, 'en motorsåg': 3, 'en siren nära': 3 };
 /** the way of the child in the swimming text: read from the page (KEDJAN = what the text says in this order) */
 const VATTEN = ['doppa huvudet', 'glida från kanten', 'flyta på rygg', 'simma på rygg', 'blåsa bubblor', 'simma på mage'];
@@ -1019,9 +1059,9 @@ function read(html, extra) {
   const items = []; $('#c [data-w1-part]').each((_, p) => { const h = tx($(p).find('.l2-head').first()), kind = $(p).attr('data-w1-part');
     $(p).find('[data-c3-item]').addBack('[data-c3-item]').each((__, e) => { const id = $(e).attr('data-c3-item'), key = $(e).attr('data-c3-key'), opts = $(e).find('.c3-opt').map((i, x) => ({ w: norm($(x).attr('data-c3-opt')), right: $(x).attr('data-c3-right') === '1' })).get();
       if ($(e).attr('data-c3-multi')) { items.push({ kind, h, id, key, multi: true, opts, el: e, cards: $(e).find('.c3-opt').closest('.l2-card').map((i, x) => tx(x) || norm($(x).find('.c3-opt').attr('data-c3-opt'))).get() }); return; }
-      const card = ($(e).closest('.l2-card').length ? $(e).closest('.l2-card') : $(e)).clone(); card.find('.c3-opt').remove(); const pe = card.find(PICS.map((a) => '[' + a + ']').join(',')).first(), pic = PICS.map((a) => pe.attr(a)).find(Boolean) || '';
+      const own = $(e).closest('.l2-card').length ? $(e).closest('.l2-card') : $(e), let1 = tx(own.find('.s1-letter, .c3-letter, .l2-letter').first()), card = own.clone(); card.find('.c3-opt').remove(); const pe = card.find(PICS.map((a) => '[' + a + ']').join(',')).first(), pic = PICS.map((a) => pe.attr(a)).find(Boolean) || '';
       if (/^[rqs]\d/.test(id)) card.find('.s1-letter, .c3-letter, .l2-letter').first().remove();
-      items.push({ kind, h, id, key: norm(key), opts, q: tx(card) || (pic ? '#' + pic : ''), el: e }); }); });
+      items.push({ kind, h, id, key: norm(key), opts, q: tx(card) || (pic ? '#' + pic : ''), let1, el: e }); }); });
   const parts = {}; let lab = ''; $('#t [data-c3-teacherpage]').children().each((_, e) => { if ($(e).attr('data-c3-teacherlabel')) { lab = tx(e); parts[lab] = ''; } else if (lab) parts[lab] += (parts[lab] ? '\n' : '') + $(e).text().replace(/\u00A0/g, ' '); });
   return { $, tx, root, mode: String(root.attr('data-dk') || '').replace('c3-s1-noso-w2-', ''), lv: Number(root.attr('data-c3-level')), items, marks, parts, svgtext, blue, child: norm(words.text()), teacher: norm(Object.entries(parts).map((x) => x.join(' ¶ ')).join(' ¶ ')) };
 }
@@ -1045,11 +1085,12 @@ function faults(html, extra) {
     if (new Set(it.opts.map((o) => o.w)).size !== it.opts.length && it.kind !== 'sort') bad('an answer twice: ' + (it.q || it.h));
     if (it.multi) {
       if (m === 'dans') { const row = dance.rows.find((r) => /fel/.test(r.h)), unit = $('#c [data-w1-part="ask"]').first().find('.l2-card').first(), u = dance.look(unit).slice(0, 3), wrong = row.s.map((x, i) => (x === u[i % 3] ? 0 : 1)).join(''); if (u.length !== 3 || row.s.length !== 9 || (wrong.match(/1/g) || []).length !== 1 || wrong !== it.key) bad(`the wrong step is ${wrong}, the page says ${it.key}`); if (!flat.includes(`bild ${wrong.indexOf('1') + 1}`)) bad('the key names another picture'); continue; }
-      it.cards.forEach((c, i) => { const w = it.opts[i].w, yes = it.opts[i].right; if ((it.key[i] === '1') !== yes) bad('the marks and the boxes differ: ' + w); const a = T['pick|' + c] || T['pick|' + w], t = a === 'ja' ? true : a === 'nej' ? false : null;
+      it.cards.forEach((c, i) => { const w = it.opts[i].w, yes = it.opts[i].right; if ((it.key[i] === '1') !== yes) bad('the marks and the boxes differ: ' + w); const a = m === 'plats' ? ((/vinter/.test(it.h) ? /vit päls/ : /sommar/.test(it.h) ? /brun päls/ : /x^/).test(w) ? 'ja' : 'nej') : T['pick|' + c] || T['pick|' + w], t = a === 'ja' ? true : a === 'nej' ? false : null;
         if (t === null) bad('no fact for: ' + w); else if (t !== yes) bad(`wrong: ${w} is ${t ? 'right' : 'not right'}`); if (yes) inKey(w); });
       const n = { tre: 3, fyra: 4, fem: 5, två: 2 }[(it.h.match(/(?:Kryssa|Vilka) (två|tre|fyra|fem)/) || [])[1]] || (/^(Vilken|När) /.test(it.h) ? 1 : 0); if (n ? n !== R.length : !R.length) bad(`${R.length} right, the heading says ${n}`); if (R.length === it.opts.length) bad('all are right'); continue;
     }
     if (it.opts.length && it.kind !== 'sort') { if (R.length !== 1) bad(`${R.length} right answers: ${it.q}`); else if (norm(it.key) !== R[0] && !/^t\d/.test(it.id)) bad(`the stamp says ${it.key}, the box ${R[0]}: ${it.q}`); }
+    if ((it.kind === 'ask' || it.kind === 'tf') && R.length === 1 && it.id !== 'v1') { const L = 'abcdefgh'[Number(it.id.slice(1)) - 1]; if (it.let1 !== L) bad(`question ${L} has no letter on the page: ${it.q}`); if (!flat.includes(`${L} ${R[0].replace(/\.(?=$)/, '')}`)) bad(`the key has no answer ${L} ${R[0]}`); }
     if (it.kind === 'sort') { if (R.length !== 1) bad('a row with ' + R.length + ' right boxes: ' + it.q); else if (R[0] !== it.key) bad('the row and its box differ: ' + it.q); }
     /* the order of things */
     if (it.kind === 'order' || it.kind === 'steps') { (nums[it.kind + it.h] = nums[it.kind + it.h] || []).push([Number(it.key), it.q]); continue; }
@@ -1095,12 +1136,16 @@ function faults(html, extra) {
     if (it.kind === 'match' || it.kind === 'fill' || it.kind === 'art') inKey(a);
     if (it.kind === 'match') { const right = $(it.el).parent().parent().find('.l2-card').not('[data-c3-item]').map((_, c) => p.tx(c)).get(); if (right.filter((x) => x === a || x.startsWith(a)).length !== 1) bad(`the partner of ${it.q} stands ${right.filter((x) => x === a).length} times on the right`); }
   }
+  if (HELP[m] && p.lv >= HELP[m] && !p.child.includes('116 111')) bad('the page does not say whom the child can talk to');
+  if (m === 'gyllene') { if (/islam ”/.test(p.child)) bad('the words from islam stand as a quotation without a source'); if (/förhatligt/.test(p.child) && !/Med enkla ord/.test(p.child)) bad('a hard quotation without easy words'); }
+  if (m === 'eld' && /(^|[\d ])Släck/.test(p.child)) bad('the child is told to put out the fire');
+  for (const [on, inK] of EXEMPEL[m] || []) if ((m !== 'byggom' || p.lv === 3) && (m !== 'jagbud' || p.lv > 1)) { const here = p.child.includes(on); if (m === 'plats' ? p.lv === 2 && !here && flat.includes(inK) : here !== flat.includes(inK)) bad(`the example in the key ${here ? 'does not fit' : 'fits something that is not on'} the page: ${inK}`); }
   const ledger = Object.entries(nums);
   for (const [k, n] of ledger) { const s = n.slice().sort((x, y) => x[0] - y[0]); if (s.some((x, i) => x[0] !== i + 1)) bad('the numbers are not 1 to ' + s.length); if (n.length > 2 && n.every((x, i) => x[0] === i + 1)) bad('the steps already stand in the right order');
     let rank;
     if (m === 'tidslinje') rank = (x) => Number(x[1].slice(0, 4));
     else if (m === 'ljud') rank = (x) => (LJUD[x[1]] === undefined ? NaN : LJUD[x[1]]);
-    else if (m === 'gora') rank = (x) => { const w = x[1].replace('.', '').split(' '), t = w[w.length - 1], v = w[1]; return KEDJA[t] === v ? 1 : v === 'säljer' && KEDJA[t] ? 2 : v === 'köper' && KEDJA[t] ? 3 : NaN; };
+    else if (m === 'gora') rank = (x) => { const w = x[1].replace('.', '').split(' '), t = w[w.length - 1], v = w[1]; return KEDJA[t] === v ? 1 : v === 'säljer' && KEDJA[t] ? 2 : KOPT[x[1]] && s.some((y) => y[1].endsWith(KOPT[x[1]] + '.')) ? 3 : NaN; };
     else if (m === 'vattenvana') { const txt = p.child.toLowerCase(), stem = { 'doppa huvudet': /doppar/, 'glida från kanten': /glider/, 'flyta på rygg': /flyter/, 'simma på rygg': /simmar [^.]*rygg/, 'blåsa bubblor': /blåser/, 'simma på mage': /simmar [^.]*mage/ }; rank = (x) => (VATTEN.includes(x[1]) ? txt.search(stem[x[1]]) : NaN); }
     else rank = (x) => { const i = (SEQ[m] || []).indexOf(x[1]); return i < 0 ? NaN : i; };
     const r = s.map(rank); if (r.some((x) => Number.isNaN(x) || x < 0)) bad('no place in the order for: ' + s.filter((x, i) => Number.isNaN(r[i]) || r[i] < 0).map((x) => x[1]).join(', ')); else if (r.some((x, i) => i && x <= r[i - 1])) bad('the steps are out of order: ' + s.map((x) => x[1]).join(' > '));
@@ -1183,6 +1228,11 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
     first('G2-833', 1, (h) => { const k = [...h.matchAll(MATCH)]; return h.replace(k[0][0], k[0][0].replace(k[0][1], k[1][1])); }, /one sign, two words/);
     first('G2-808', 3, (h) => h.replace('Vad är ett jag-budskap?', 'Vad är undefined?'), /hole/);
     first('G2-808', 1, (h) => h.replace('Kryssa', 'Kryssa \u{1F600}'), /emoji/);
+    first('G2-036', 1, (h) => swap2(h, 'med vit päls', 'med brun päls'), /wrong: haren/); first('G2-036', 2, (h) => turn(h, 'q1'), /stamp says/); first('G2-036', 3, (h) => turn(h, 'q2'), /stamp says/); first('G2-036', 1, keyOf(MATCH), /wrong:/);
+    first('G2-032', 1, null, /the key has no answer/, (e) => e.replace(/a Jag/, '1 Jag')); first('G2-816', 1, (h) => h.replace(/(class="[^"]*(?:s1|c3|l2)-letter[^"]*"[^>]*>)a</, '$1x<'), /no letter on the page/);
+    first('G2-808', 3, null, /the example in the key/, (e) => e.replace(/tränger dig före|avbryter mig|inte får vara med|ritar på mitt papper|glömmer min bok/, 'sjunger')); first('G2-036', 2, null, /the example in the key/, (e) => { const on = ['ekorren', 'gräsanden', 'mullvaden', 'bävern'], x = on.find((y) => e.includes(y + ' passar')), z = on.find((y) => !e.includes(y[0].toUpperCase() + y.slice(1) + ' ')); return x && z ? e.replace(x + ' passar', z + ' passar') : e; }); first('G2-586', 3, null, /the example in the key/, (e) => e.replace(/muren kan|i huset kan|tornet når|bilen kan|genom porten/, 'det går'));
+    for (const [id, lv] of [['G2-027', 1], ['G2-027', 2], ['G2-027', 3], ['G2-033', 2], ['G2-816', 1]]) first(id, lv, (h) => h.replace(/116[\s\u00A0]111/g, '0').replace(/116&nbsp;111/g, '0'), /whom the child can talk to/);
+    first('G2-032', 2, (h) => h.replace(/(islam<\/div>[^>]*>)/, '$1”'), /as a quotation/); first('G2-684', 2, (h) => h.replace('En vuxen släcker, om', 'Släck, om'), /put out the fire/);
     first('G2-808', 1, null, /not whole/, (e) => e.replace(/(data-c3-teacher="1"[^>]*>)[^<]*</, '$1<'));
     first('G2-684', 2, null, /does not name|no key/, (e) => e.replace(/(Rädda|Varna|Larma|Släck)[^<·]*/g, 'x'));
     first('G2-808', 1, (h) => h.replace(/(class="c3-num"[^>]*>)1</, '$10<'), /number 0/);

@@ -270,7 +270,7 @@
   "G2-233": "Lis la fraction. Entoure cette part des images. Écris combien tu en as entouré.",
   "G3-315": "Écris la fraction coloriée.",
   "G3-319": "Compare les deux barres. Entoure la plus grande fraction.",
-  "G2-241": "Compte les côtés de la forme. Relie-la au bon nombre.",
+  "G2-241": "Compte les côtés de chaque figure. Entoure le nombre de côtés.",
   "G3-346": "Compte tous les cubes, même ceux que l'on ne voit pas. Écris le total.",
   "G2-226": "Écris le nombre qui a 100 de moins et celui qui a 100 de plus.",
   "G2-250": "Lis l'horloge. Entoure la bonne heure.",
@@ -385,7 +385,8 @@
   "G2-236": "^1$",
   "K-011": "^[12]:",
   "K-075": "^[78]$",
-  "K-606": "^(1\\d|20)$"
+  "K-606": "^(1\\d|20)$",
+  "G2-472": "[:|]1\\|(\\d+\\|)*1(\\||$)|[:|]5\\|(\\d+\\|)*5(\\||$)|[:|]10\\|(\\d+\\|)*10(\\||$)|^(?=.*[:|]2\\|(\\d+\\|)*2(\\||$))(?=.*[:|]1(\\||$))|^(?=.*[:|]20\\|(\\d+\\|)*20(\\||$))(?=.*[:|]10(\\||$))"
  },
  "pairKind": [
   "G3-319"
@@ -771,6 +772,11 @@
   "fr2-problemes-100": {
    "instruction": {
     "G1-511": "Lis l'histoire. Compare les deux rangées d'images. Écris combien il y en a de plus ou de moins."
+   }
+  },
+  "year-2-math-end": {
+   "kindOnly": {
+    "G2-261": "*"
    }
   }
  },

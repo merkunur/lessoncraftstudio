@@ -62,7 +62,7 @@ const shuffled = (steps, order) => order.map((i) => ({ ...steps[i], n: i + 1 }))
 const orderOf = (n, ctx, step = 1, add = 0) => K.nth(n > 3 ? K.orders(n).filter((a) => a.filter((x, i) => x !== i).length >= n - 1) : K.orders(n), ctx, step, add);
 /** lines from the left to the right. left, right: [{ id, html(w, h) }] */
 function lines(left, right, { avail = 740, leftW = 236, rightW = 236 } = {}) {
-  const n = Math.max(left.length, right.length), gap = 12, h = Math.floor((avail - (n - 1) * gap) / n), knob = (s) => `<span data-dk-box data-dk-overhang="1" style="position:absolute;${s}:-9px;top:50%;margin-top:-9px;width:18px;height:18px;border-radius:50%;background:${T.coral};border:2.5px solid ${T.ink};box-sizing:border-box"></span>`;
+  const n = Math.max(left.length, right.length), gap = 12, h = Math.floor((avail - (n - 1) * gap) / n), knob = (s) => `<span data-dk-box data-dk-overhang="1" style="position:absolute;${s}:-22px;top:50%;margin-top:-9px;width:18px;height:18px;border-radius:50%;background:${T.coral};border:2.5px solid ${T.ink};box-sizing:border-box"></span>`;
   const side = (list, w, k) => `<div style="display:flex;flex-direction:column;justify-content:space-between;width:${w}px;height:${avail}px">${list.map((x) => `<div style="position:relative">${cell(x.html(w - 26, h - 18), `height:${h}px;padding:7px`, `data-svp-${k}="${esc(x.id)}"`)}${knob(k === 'from' ? 'right' : 'left')}</div>`).join('')}</div>`;
   return `<div data-svp-lines="1" style="display:flex;justify-content:space-between;width:${W}px">${side(left, leftW, 'from')}${side(right, rightW, 'to')}</div>`;
 }
@@ -83,7 +83,7 @@ const ideas = (ps, h = 118, v = 0) => `<div data-svp-ideas="1" style="display:fl
 /* ---------------------------------------------------------------- the adult's page */
 /** L = the words of the language: { adult, how, read, key, talk, think } (bank.lbl) */
 function page(L, title, html, meta, parts) {
-  const P = [['how', false], ['read', true], ['key', false], ['talk', true], ['think', false]].filter(([k]) => parts[k]).map(([k, aloud]) => ({ label: L[k], text: Array.isArray(parts[k]) ? K.list(parts[k]) : parts[k], aloud }));
+  const P = [['how', false], ['read', true], ['key', false], ['talk', true], ['think', false]].filter(([k]) => parts[k]).map(([k, aloud]) => ({ label: L[k], text: Array.isArray(parts[k]) ? K.list(k === 'read' ? parts[k].map((x) => x.charAt(0).toUpperCase() + x.slice(1)) : parts[k]) : parts[k], aloud }));
   const t = K.teacher(title, P);
   return { html, meta: { ...meta, ...(parts.key ? { facit: Array.isArray(parts.key) ? parts.key.join(' / ') : parts.key } : {}) }, extraPages: [{ ...t, title: t.title.replace(/^[^:]*:/, L.adult + ':') }] };
 }

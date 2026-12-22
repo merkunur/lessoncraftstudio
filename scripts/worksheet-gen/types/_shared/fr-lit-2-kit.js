@@ -149,7 +149,7 @@ function page(def, B, args, ctx) {
   const v = Number(ctx.seedVariant || ctx.variant || 1); X.start(difficulty, ctx.rng, { variant: v });
   const o = { level: difficulty, v, unit }, inner = def.fn(o, ctx.rng, B), pg = X.page(), keys = pg.keys.map((k) => k.slice()), read = pg.read.map((r) => r.text), words = [...new Set(pg.printed)];
   const h = def.hint, ti = typeof def.title === 'function' ? def.title(unit) : def.title;
-  const extraPages = X.teacher(typo1(ti), typo1(def.aim), typo1(typeof h === 'function' ? h(unit, difficulty) : typeof h === 'string' ? h : h[difficulty]));
+  const extraPages = X.teacher(typo1(ti), typo1(def.aim), typo1(typeof h === 'function' ? h(unit, difficulty, v) : typeof h === 'string' ? h : h[difficulty]));
   return { bodyHtml: root(def.mode, inner, def.gap || 10).replace(/>([^<{]+)</g, (m, s) => `>${s.replace(/ ([?!:;»])/g, NB + '$1').replace(/« /g, '«' + NB)}<`), extraPages, meta: { mode: 'ce1-' + def.mode, unit: unit || null, level: difficulty, variant: v, keys, read, words } };
 }
 const note = (s) => X.note(typo1(s));

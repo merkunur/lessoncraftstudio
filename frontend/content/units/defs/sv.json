@@ -10,7 +10,7 @@
    "title": "Läge, storlek och mönster",
    "metaTitle": "Läge, storlek och mönster – lektionsplanering förskoleklass",
    "metaDescription": "Matematik i förskoleklass: almanackan, lägesord, större och mindre, längd, vikt, volym och mönster. 9 lektioner med lärarkommentar och arbetsblad till varje lektion.",
-   "weeks": 6,
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:days-of-week",
@@ -88,7 +88,7 @@
    "title": "Antal och siffror 0–10",
    "metaTitle": "Antal och siffror 0–10 – lektionsplanering förskoleklass",
    "metaDescription": "Lektionsplanering i matematik för förskoleklass, arbetsområdet ”Antal och siffror 0–10”: 7 lektioner med lärarkommentar och arbetsblad till varje lektion.",
-   "weeks": 6,
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:one-to-one",
@@ -152,7 +152,7 @@
    "title": "Geometriska former och spegelbilder",
    "metaTitle": "Matematik förskoleklass: Geometriska former och spegelbilder",
    "metaDescription": "Lektionsplanering i matematik för förskoleklass, arbetsområdet ”Geometriska former och spegelbilder”: 5 lektioner med lärarkommentar och arbetsblad.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:shape-naming",
@@ -199,7 +199,7 @@
    "title": "Talraden till 20 och ordningstal",
    "metaTitle": "Matematik förskoleklass: Talraden till 20 och ordningstal",
    "metaDescription": "Lektionsplanering i matematik för förskoleklass, arbetsområdet ”Talraden till 20 och ordningstal”: 4 lektioner med lärarkommentar och arbetsblad.",
-   "weeks": 4,
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:count-forward-missing",
@@ -240,7 +240,7 @@
    "title": "Sortera, uppskatta och dela upp tal",
    "metaTitle": "Matematik förskoleklass: Sortera, uppskatta och dela upp tal",
    "metaDescription": "Lektionsplanering i matematik för förskoleklass, arbetsområdet ”Sortera, uppskatta och dela upp tal”: 6 lektioner med lärarkommentar och arbetsblad.",
-   "weeks": 5,
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:classify-count-kinds",
@@ -300,7 +300,7 @@
    "title": "Lägga till, ta bort och lösa problem",
    "metaTitle": "Lägga till och ta bort – lektionsplanering förskoleklass",
    "metaDescription": "Lektionsplanering i matematik för förskoleklass, arbetsområdet ”Lägga till, ta bort och lösa problem”: 4 lektioner med lärarkommentar och arbetsblad.",
-   "weeks": 4,
+   "weeks": 2,
    "lessons": [
     {
      "point": "1:word-problems",
@@ -367,7 +367,7 @@
    "title": "Samtala, lyssna och berätta",
    "metaTitle": "Samtala, lyssna, berätta – lektionsplanering förskoleklass",
    "metaDescription": "Svenska i förskoleklass: samtalsregler, att skriva sitt namn, berättarhanden, ord i meningen, känsloord och ord på två språk. 6 lektioner, cirka två veckor.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:talk-rules",
@@ -432,7 +432,7 @@
    "title": "Språklekar: rim, stavelser och ljud",
    "metaTitle": "Svenska förskoleklass: Språklekar – rim, stavelser och ljud",
    "metaDescription": "Lektionsplanering i svenska för förskoleklass, arbetsområdet ”Språklekar: rim, stavelser och ljud”: 6 lektioner med lärarkommentar och arbetsblad.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:rhyme",
@@ -488,7 +488,7 @@
    "title": "Ord, begrepp och berättande",
    "metaTitle": "Ord, begrepp, berättande – lektionsplanering förskoleklass",
    "metaDescription": "Lektionsplanering i svenska för förskoleklass, arbetsområdet ”Ord, begrepp och berättande”: 6 lektioner med lärarkommentar och arbetsblad till varje lektion.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:category-sort",
@@ -543,7 +543,7 @@
    "title": "Bokstäver och första skrivandet",
    "metaTitle": "Svenska förskoleklass: Bokstäver och första skrivandet",
    "metaDescription": "Lektionsplanering i svenska för förskoleklass, arbetsområdet ”Bokstäver och första skrivandet”: 7 lektioner med lärarkommentar och arbetsblad.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:pre-writing-strokes",
@@ -649,7 +649,7 @@
    "title": "De första bokstavsljuden",
    "metaTitle": "De första bokstavsljuden – lektionsplanering förskoleklass",
    "metaDescription": "Svenska i förskoleklass: bokstäverna s, o, l, a, r, i och m, de första orden att ljuda ihop samt vokaler och konsonanter. 6 lektioner, cirka två veckor.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:beginning-sounds",
@@ -1297,7 +1297,7 @@
    "subject": "literacy",
    "title": "Bokstäver och ljud: s, o, l, a, r, i och m",
    "metaTitle": "Svenska åk 1: Bokstäver och ljud – s, o, l, a, r, i och m",
-   "metaDescription": "Svenska åk 1: bokstäverna s, o, l, a, r, i och m, hjärteorden och, jag, är och det, de första orden att läsa och handstil. 5 lektioner, cirka tre veckor.",
+   "metaDescription": "Svenska åk 1: bokstäverna s, o, l, a, r, i och m, hjärtorden och, jag, är och det, de första orden att läsa och handstil. 5 lektioner, cirka tre veckor.",
    "weeks": 3,
    "lessons": [
     {
@@ -1437,7 +1437,7 @@
    "subject": "literacy",
    "title": "Bokstäver och ljud: n, e, t, u, f och å",
    "metaTitle": "Svenska åk 1: Bokstäver och ljud – n, e, t, u, f och å",
-   "metaDescription": "Svenska åk 1: n, e, t, u, f och å, ord som börjar med två konsonanter, fyra hjärteord samt stor bokstav och punkt. 5 lektioner, cirka tre veckor.",
+   "metaDescription": "Svenska åk 1: n, e, t, u, f och å, ord som börjar med två konsonanter, fyra hjärtord samt stor bokstav och punkt. 5 lektioner, cirka tre veckor.",
    "weeks": 3,
    "lessons": [
     {
@@ -1572,7 +1572,7 @@
    "subject": "literacy",
    "title": "Bokstäver och ljud: k, ä, v, h, j och d",
    "metaTitle": "Svenska åk 1: Bokstäver och ljud – k, ä, v, h, j och d",
-   "metaDescription": "Svenska åk 1: k, ä, v, h, j och d, hjärteorden med, vad, hon, mig och dig, en liten text att läsa med flyt och diktamen. 5 lektioner, cirka tre veckor.",
+   "metaDescription": "Svenska åk 1: k, ä, v, h, j och d, hjärtorden med, vad, hon, mig och dig, en liten text att läsa med flyt och diktamen. 5 lektioner, cirka tre veckor.",
    "weeks": 3,
    "lessons": [
     {
@@ -1711,7 +1711,7 @@
    "subject": "literacy",
    "title": "Bokstäver och ljud: g, y, p, b, ö och de ovanliga",
    "metaTitle": "Bokstäver och ljud g, y, p, b och ö – lektionsplanering åk 1",
-   "metaDescription": "Svenska åk 1: g, y, p, b och ö, ovanliga bokstäver, att skilja b, d och p åt, sex hjärteord, alfabetet samt lång och kort vokal. 7 lektioner, cirka tre veckor.",
+   "metaDescription": "Svenska åk 1: g, y, p, b och ö, ovanliga bokstäver, att skilja b, d och p åt, sex hjärtord, alfabetet samt lång och kort vokal. 7 lektioner, cirka tre veckor.",
    "weeks": 3,
    "lessons": [
     {
@@ -4149,7 +4149,7 @@
    "title": "Naturen runt oss",
    "metaTitle": "Naturen runt oss – lektionsplanering förskoleklass",
    "metaDescription": "NO i förskoleklass: skolgårdens gräns, om jag går vilse, höstpromenad, vårt träd, djurens mat och hem och vintern. 10 lektioner, cirka sju veckor.",
-   "weeks": 10,
+   "weeks": 7,
    "lessons": [
     {
      "point": "K:safe-places-to-play",
@@ -4287,7 +4287,7 @@
    "title": "Kroppen och vintern",
    "metaTitle": "Kroppen och vintern – lektionsplanering förskoleklass",
    "metaDescription": "NO i förskoleklass: dag och natt, kroppen och sinnena, väderdagbok, kläder efter väder, snö och is och en termometer. 8 lektioner, cirka sex veckor.",
-   "weeks": 10,
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:day-night",
@@ -4408,7 +4408,7 @@
    "title": "Teknik och vår i naturen",
    "metaTitle": "Teknik och vår i naturen – planering förskoleklass",
    "metaDescription": "Teknik och vår i förskoleklass: vad saker är till för, el, torn och broar, att laga, frön som gror och småkryp på skolgården. 8 lektioner, cirka sex veckor.",
-   "weeks": 10,
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:what-things-are-for",
@@ -5605,7 +5605,7 @@
    "title": "Jag, du och vi",
    "metaTitle": "Jag, du och vi – lektionsplanering förskoleklass",
    "metaDescription": "SO i förskoleklass: vem jag är, att få en ny kompis, stora känslor, snälla ord, regler i leken och att lösa ett bråk. 8 lektioner, cirka sex veckor.",
-   "weeks": 10,
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:me-and-a-friend",
@@ -5740,7 +5740,7 @@
    "title": "Barns rättigheter och min familj",
    "metaTitle": "Barns rättigheter och min familj – förskoleklass",
    "metaDescription": "SO i förskoleklass: barns rättigheter, min kropp är min, att rösta, alla slags familjer, vad vi brukar göra hemma och förr och nu. 7 lektioner, cirka sex veckor.",
-   "weeks": 10,
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:rights-of-every-child",
@@ -5860,7 +5860,7 @@
    "title": "Vår hemort",
    "metaTitle": "Vår hemort – lektionsplanering förskoleklass",
    "metaDescription": "SO i förskoleklass: yrken på hemorten, bageriet, stad och landsbygd, en karta över skolan och kvarteret och vad vi behöver. 8 lektioner, cirka sex veckor.",
-   "weeks": 10,
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:community-helpers",
@@ -7514,7 +7514,7 @@
    "subject": "literacy",
    "title": "Bokstavslekar: hela alfabetet",
    "metaTitle": "Bokstavslekar: lektionsplanering förskoleklass",
-   "metaDescription": "Bokstäver i förskoleklass: veckans bokstav, bokstavsjakt, Å, Ä och Ö, rätt första bokstav och de första orden i stora bokstäver. 6 lektioner.",
+   "metaDescription": "Bokstäver i förskoleklass: bokstavslådan, bokstavsjakt, Å, Ä och Ö, rätt första bokstav och de första orden i stora bokstäver. 6 lektioner med arbetsblad.",
    "weeks": 2,
    "lessons": [
     {
@@ -7730,7 +7730,7 @@
    "title": "Fler mönster och former",
    "metaTitle": "Mönster och former: lektionsplanering förskoleklass",
    "metaDescription": "Mönster och geometri i förskoleklass: mönster med bilder och figurer, växande mönster, cirklar och rektanglar omkring oss och tangram. 4 lektioner med arbetsblad.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:patterns",
@@ -7966,7 +7966,7 @@
    "title": "Mat, sömn och rena händer",
    "metaTitle": "Mat, sömn och hygien: lektionsplanering förskoleklass",
    "metaDescription": "Tema mat och hälsa i förskoleklass: barnen tar reda på var maten växer, dukar bordet, tvättar händerna och samtalar om sömn. 7 lektioner, cirka fyra veckor.",
-   "weeks": 5,
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:harvest-festival",
@@ -8253,7 +8253,9 @@
      ],
      "tool": null,
      "cites": {
-      "lgr22": []
+      "lgr22": [
+       "F.4.2"
+      ]
      }
     },
     {
@@ -8292,7 +8294,7 @@
    "title": "Högtider och stora frågor",
    "metaTitle": "Högtider och stora frågor: planering förskoleklass",
    "metaDescription": "Högtider och livsfrågor i förskoleklass: familjernas fester, samtal om stora frågor, leksaker och kläder för alla och att hjälpa. 5 lektioner, cirka tre veckor.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:festivals-of-the-world",
@@ -8366,7 +8368,7 @@
    "title": "Trygg ute, hemma och på nätet",
    "metaTitle": "Trafik, 112 och trygghet: planering förskoleklass",
    "metaDescription": "Trygghet i förskoleklass: trafikljus och övergångsställe, bilbälte och hjälm, larmnumret 112, min adress och vuxna jag litar på. 8 lektioner, cirka fem veckor.",
-   "weeks": 6,
+   "weeks": 5,
    "lessons": [
     {
      "point": "K:road-safety",
@@ -8436,7 +8438,9 @@
      ],
      "tool": null,
      "cites": {
-      "lgr22": []
+      "lgr22": [
+       "F.1.8"
+      ]
      }
     },
     {
@@ -8474,7 +8478,7 @@
    "title": "Nära och långt borta",
    "metaTitle": "Samernas dag, jordgloben och hemorten: förskoleklass",
    "metaDescription": "Tema nära och långt borta i förskoleklass: samernas nationaldag, land och hav på jordgloben, varma och kalla platser och hemorten förr. 5 lektioner, cirka tre veckor.",
-   "weeks": 4,
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:sami-national-day",

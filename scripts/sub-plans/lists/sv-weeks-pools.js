@@ -34,36 +34,46 @@ module.exports = {
     math: {
       morning: 'K:same-different-visual K-039 to10; K:same-different-visual K-044 to10; K:compare-size-extremes K-037;'
         + 'K:compare-size-extremes K-040; K:subitize K-018; K:subitize K-017; K:count-how-many K-002; K:numeral-formation K-237; K:numeral-formation K-467 from14; K:dot-to-dot-sequence K-294;'
-        + 'K:count-forward-missing K-019; K:before-after-back K-308 from20',
+        + 'K:count-forward-missing K-019; K:before-after-back K-308 from20; K:one-more-one-less K-443; K:conservation K-445; K:patterns K-046',
       math: 'K:scene-search K-059; K:scene-search K-070; K:position-words K-064; K:position-words K-065; K:compare-size-extremes K-032; K:compare-size-extremes K-035; K:order-by-size K-033; K:order-by-size K-034; K:order-by-size K-036;'
         + 'K:heavy-light K-038; K:patterns K-046; K:patterns K-047; K:patterns K-048; K:patterns K-049; K:patterns K-053; K:one-to-one K-012;'
         + 'K:count-how-many K-004; K:count-how-many K-006; K:count-how-many K-007; K:count-out-n K-005; K:count-out-n K-011; K:compare-groups K-008; K:compare-groups K-009; K:compare-groups K-010; K:compare-groups K-641;'
         + 'K:shape-naming K-368; K:count-sides K-076; K:mirror-image K-063; K:draw-shapes K-372; K:before-after-back K-021; K:before-after-back K-022; K:before-after-back K-023;'
         + 'K:ordinal-position K-030; K:ordinal-position K-320; K:classify-count-kinds K-013; K:classify-count-kinds K-060; K:combine-groups K-028; K:estimate K-029;'
-        + 'K:number-bonds-k K-243; K:number-bonds-k K-274; K:number-bonds-k K-276; K:number-bonds-k K-454; K:number-bonds-k K-635',
+        + 'K:number-bonds-k K-243; K:number-bonds-k K-274; K:number-bonds-k K-276; K:number-bonds-k K-454; K:number-bonds-k K-635;'
+        + 'K:conservation K-445; K:one-more-one-less K-443; K:take-away K-451; K:count-on K-444; K:teen-numbers K-448',
       logic: 'K:shadow-closure K-057 to8; K:shadow-closure K-069 to8; K:matrix-logic K-068 to10; K:same-different-visual K-062 to8; K:same-different-visual K-058 to8; K:spot-the-difference K-061 to8',
       numbers: 'K:position-words K-066 from5; K:position-words K-067 from5; K:category-odd-one-out K-043 from5; K:compare-size-extremes K-037; K:compare-size-extremes K-079; K:scene-search K-059; K:scene-search K-070; K:subitize K-018; K:count-sides K-075; K:compare-groups K-606 from14;'
         + 'K:count-forward-missing K-020 from24; K:number-bonds-k K-273; K:numeral-formation K-251; K:heavy-light K-038; K:mirror-image K-063; K:one-to-one K-012;'
         + 'K:count-out-n K-005; K:count-how-many K-007; K:compare-size-extremes K-040; K:order-by-size K-036; K:before-after-back K-022; K:number-bonds-k K-414; K:number-bonds-k K-415;'
-        + 'K:number-bonds-k K-416; K:number-bonds-k K-417; K:number-bonds-k K-277; K:classify-count-kinds K-060; K:patterns K-049',
+        + 'K:number-bonds-k K-416; K:number-bonds-k K-417; K:number-bonds-k K-277; K:classify-count-kinds K-060; K:patterns K-049;'
+        + 'K:conservation K-445; K:one-more-one-less K-443; K:take-away K-451; K:count-on K-444; K:teen-numbers K-637; K:teen-numbers K-627',
       closing: 'K:mazes K-405; K:mazes K-406; K:mazes K-407; K:mazes K-413; K:mazes K-411 from22; K:spot-the-difference K-398; K:spot-the-difference K-399; K:spot-the-difference K-400;'
         + 'K:shadow-closure K-069; K:same-different-visual K-062; K:same-different-visual K-058; K:dot-to-dot-sequence K-285; K:patterns K-050; K:patterns K-052; K:patterns K-077; K:matrix-logic K-068; K:pre-writing-strokes K-430 from12;'
-        + 'K:pre-writing-strokes K-427 from12; K:pre-writing-strokes K-432 from12; K:dot-to-dot-sequence K-295 from22; K:same-different-visual K-080; K:mazes K-408',
+        + 'K:pre-writing-strokes K-427 from12; K:pre-writing-strokes K-432 from12; K:dot-to-dot-sequence K-295 from22; K:same-different-visual K-080; K:mazes K-408;'
+        + 'K:mazes K-242; K:mazes K-270; K:scene-search K-371; K:scene-search K-070; K:compare-size-extremes K-079; K:compose-shapes K-358; K:same-different-visual K-044; K:position-words K-067; K:position-words K-064; K:heavy-light K-038; K:spot-the-difference K-397 to4',
     },
     literacy: {
-      morning: 'K:same-different-visual K-044 to8; K:same-different-visual K-080 to8; K:same-different-visual K-039 to8; K:shadow-closure K-057 to8; K:matrix-logic K-068 to8; K:pre-writing-strokes K-244; K:pre-writing-strokes K-245; K:pre-writing-strokes K-246;'
+      morning: 'K:same-different-visual K-044 to14; K:same-different-visual K-080 to14; K:same-different-visual K-039 to14; K:shadow-closure K-057 to8; K:matrix-logic K-068 to10;'
+        + 'K:listening-to-noises K-903; K:follow-steps-in-order K-934; K:rhyme-and-beat-in-poems K-910; K:long-and-short-words K-904; K:two-words-make-one K-915; K:pre-writing-strokes K-244; K:pre-writing-strokes K-245; K:pre-writing-strokes K-246;'
         + 'K:pre-writing-strokes K-385; K:pre-writing-strokes K-386; K:pre-writing-strokes K-387; K:pre-writing-strokes K-419; K:pre-writing-strokes K-420; K:pre-writing-strokes K-421; K:pre-writing-strokes K-422;'
-        + 'K:pre-writing-strokes K-426; K:letter-identification K-229; K:letter-formation K-238; K:word-sentence-tracing K-289 from13',
-      logic: 'K:same-different-visual K-062 to8; K:same-different-visual K-058 to8; K:shadow-closure K-069 to8; K:spot-the-difference K-061 to8',
+        + 'K:pre-writing-strokes K-426; K:letter-identification K-229; K:letter-formation K-238; K:word-sentence-tracing K-289; K:pre-writing-strokes K-236',
+      logic: 'K:same-different-visual K-062 to14; K:same-different-visual K-058 to14; K:shadow-closure K-069 to8; K:spot-the-difference K-061 to14',
       phonics: 'K:spoken-written-words K-738 from3; K:rhyme K-232; K:rhyme K-352; K:count-syllables K-233; K:count-syllables K-234; K:beginning-sounds K-228; K:beginning-sounds K-221 from10;'
         + 'K:beginning-sounds K-730 from15; K:beginning-sounds K-731 from15; K:beginning-sounds K-733 from16; K:sound-position K-226 from12; K:segment-phonemes K-329; K:onset-rime-blend K-729;'
-        + 'K:letter-case K-222; K:vowels-consonants K-230; K:alphabet-order K-223',
+        + 'K:letter-case K-222; K:vowels-consonants K-230; K:alphabet-order K-223;'
+        + 'K:listening-to-noises K-903; K:rhyme-and-beat-in-poems K-910; K:long-and-short-words K-904; K:two-words-make-one K-915; K:syllable-blend-take-away-swap K-912;'
+        + 'K:push-the-sounds K-916; K:beginning-sounds K-535 from10',
       reading: 'K:position-words K-066 to6; K:position-words K-067 to6; K:category-sort K-042; K:category-sort K-235; K:category-odd-one-out K-043; K:opposites K-351; K:story-sequencing K-379; K:story-sequencing K-743 from14; K:story-who-where K-742;'
-        + 'K:book-parts K-741; K:talk-rules K-735; K:fact-book-or-story-book K-744',
+        + 'K:book-parts K-741; K:talk-rules K-735; K:fact-book-or-story-book K-744;'
+        // the förskoleklass pages of listening and talking (2026-12-22): what is read aloud stands on the page for the teacher
+        + 'K:follow-steps-in-order K-934; K:describe-and-say-more K-928; K:predict-and-find-clues K-940; K:retell-beginning-middle-end K-941; K:characters-in-a-play K-944; K:compare-two-stories K-943;'
+        + 'K:print-around-us K-905; K:keep-a-conversation-going K-929; K:ask-for-help K-932; K:words-affect-others K-081; K:fact-text-key-details K-945; K:numbered-steps-how-to K-947;'
+        + 'K:posters-persuade K-949; K:books-screens-sounds K-948; K:what-to-share-online K-740; K:ways-to-send-a-message K-739',
       writing: 'K:write-my-name K-736; K:tell-an-experience K-737; K:all-about-me-personal K-323; K:all-about-me-personal K-342; K:letter-formation K-278; K:word-sentence-tracing K-290;'
         + 'K:word-sentence-tracing K-284; K:word-sentence-tracing G1-430; K:pre-writing-strokes K-424; K:pre-writing-strokes K-431',
       closing: 'K:mazes K-405; K:mazes K-406; K:mazes K-407; K:mazes K-408; K:mazes K-409 from14; K:mazes K-410 from14; K:mazes K-412 from10; K:spot-the-difference K-399; K:spot-the-difference K-398;'
-        + 'K:spot-the-difference K-400; K:shadow-closure K-057; K:shadow-closure K-069; K:pre-writing-strokes K-425; K:pre-writing-strokes K-428; K:alphabet-order K-309; K:pre-writing-strokes K-418;'
+        + 'K:spot-the-difference K-400; K:pre-writing-strokes K-425; K:pre-writing-strokes K-428; K:alphabet-order K-309; K:pre-writing-strokes K-418;'
         + 'K:pre-writing-strokes K-423; K:pre-writing-strokes G1-429; K:pre-writing-strokes G1-433; K:pre-writing-strokes G1-431; K:same-different-visual K-039; K:category-odd-one-out K-043; K:matrix-logic K-068',
     },
   },
@@ -222,7 +232,7 @@ module.exports.K.science = {
   drawing: 'K:human-body K-361; K:colour-by-number K-393; K:sink-float K-384; K:how-to-draw K-396; K:how-to-draw K-403; K:invent-a-game K-100',
   closing: 'K:count-how-many K-027; K:numeral-formation K-467; K:before-after-back K-308; K:living-nonliving K-201; K:five-senses K-355; K:mazes K-242; K:mazes K-270; K:mazes K-271; K:mazes K-272; K:mazes K-407; K:spot-the-difference K-395; K:spot-the-difference K-399; K:same-different-visual K-062;'
     + 'K:human-body K-361; K:human-body K-362; K:colour-by-number K-393; K:patterns K-046; K:patterns K-048; K:shape-naming K-265; K:classify-count-kinds K-060; K:ordinal-position K-320;'
-    + 'K:dot-to-dot-sequence K-285; K:how-to-draw K-396; K:how-to-draw K-403; K:how-to-draw K-401; K:how-to-draw K-402; K:order-by-size K-034; K:compare-size-extremes K-032',
+    + 'K:dot-to-dot-sequence K-285; K:how-to-draw K-396; K:how-to-draw K-403; K:how-to-draw K-401; K:how-to-draw K-402; K:order-by-size K-034; K:compare-size-extremes K-032; K:scene-search K-371; K:position-words K-065; K:position-words K-064; K:position-words K-067; K:shadow-closure K-069; K:shadow-closure K-057; K:same-different-visual K-039; K:matrix-logic K-068; K:heavy-light K-038; K:one-to-one K-012; K:feelings K-333',
 };
 module.exports[1].science = {
   morning: '1:sink-float G1-204; 1:food-groups G1-207 from9; K:weather-temperature K-211; K:weather-temperature K-356; K:weather-temperature K-365;'
@@ -316,7 +326,7 @@ module.exports.K.social = {
   drawing: 'K:colour-by-number K-394; K:how-to-draw K-396; K:how-to-draw K-403; K:draw-shapes K-372; K:invent-a-game K-100',
   closing: 'K:alphabet-order K-309; K:dot-to-dot-sequence K-296; K:count-how-many K-027; K:numeral-formation K-467; K:road-safety K-374; K:position-words K-065; K:same-different-visual K-062; K:feelings K-332; K:feelings K-333; K:feelings K-334; K:mazes K-270; K:mazes K-271; K:mazes K-272; K:mazes K-407; K:spot-the-difference K-397; K:spot-the-difference K-399;'
     + 'K:same-different-visual K-078; K:patterns K-053; K:colour-by-number K-394; K:ordinal-position K-336; K:draw-shapes K-372; K:shape-naming K-368; K:dot-to-dot-sequence K-295;'
-    + 'K:how-to-draw K-396; K:how-to-draw K-403; K:how-to-draw K-401; K:how-to-draw K-402; K:order-by-size K-036; K:compare-size-extremes K-035; K:mazes K-408',
+    + 'K:how-to-draw K-396; K:how-to-draw K-403; K:how-to-draw K-401; K:how-to-draw K-402; K:order-by-size K-036; K:compare-size-extremes K-035; K:mazes K-408; K:scene-search K-371; K:position-words K-065; K:position-words K-064; K:position-words K-067; K:shadow-closure K-069; K:shadow-closure K-057; K:same-different-visual K-039; K:matrix-logic K-068; K:heavy-light K-038; K:fruit-vegetable K-202; K:our-tree-through-the-year K-962',
 };
 module.exports[1].social = {
   morning: '1:map-key G1-379; K:feelings K-319; K:feelings K-331; K:class-rules K-712; K:long-ago-today K-716; K:transport-flying K-206; K:transport-flying K-210; K:wants-needs K-212;'

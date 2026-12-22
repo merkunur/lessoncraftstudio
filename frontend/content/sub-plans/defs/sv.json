@@ -859,10 +859,10 @@
      "type": "K-057"
     },
     {
-     "key": "writing",
+     "key": "reading",
      "minutes": 15,
-     "point": "K:tell-an-experience",
-     "type": "K-737"
+     "point": "K:talk-rules",
+     "type": "K-735"
     },
     {
      "key": "logic",
@@ -940,8 +940,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "K:count-syllables",
-     "type": "K-233"
+     "point": "K:listening-to-noises",
+     "type": "K-903"
     },
     {
      "key": "logic",
@@ -979,8 +979,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "K:beginning-sounds",
-     "type": "K-228"
+     "point": "K:spoken-written-words",
+     "type": "K-738"
     },
     {
      "key": "reading",
@@ -1013,20 +1013,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:shadow-closure",
-     "type": "K-057"
+     "point": "K:listening-to-noises",
+     "type": "K-903"
     },
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "K:onset-rime-blend",
-     "type": "K-729"
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910"
     },
     {
-     "key": "reading",
+     "key": "logic",
      "minutes": 10,
-     "point": "K:talk-rules",
-     "type": "K-735"
+     "point": "K:shadow-closure",
+     "type": "K-069"
     },
     {
      "key": "closing",
@@ -1056,16 +1056,16 @@
      "type": "K-068"
     },
     {
-     "key": "reading",
-     "minutes": 15,
-     "point": "K:category-sort",
-     "type": "K-235"
-    },
-    {
      "key": "phonics",
-     "minutes": 10,
+     "minutes": 15,
      "point": "K:count-syllables",
      "type": "K-233"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-062"
     },
     {
      "key": "closing",
@@ -1092,20 +1092,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:same-different-visual",
-     "type": "K-039"
+     "point": "K:shadow-closure",
+     "type": "K-057"
     },
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "K:onset-rime-blend",
-     "type": "K-729"
+     "point": "K:beginning-sounds",
+     "type": "K-228"
     },
     {
      "key": "reading",
      "minutes": 10,
-     "point": "K:opposites",
-     "type": "K-351"
+     "point": "K:follow-steps-in-order",
+     "type": "K-934"
     },
     {
      "key": "closing",
@@ -1131,26 +1131,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:pre-writing-strokes",
-     "type": "K-245"
+     "point": "K:listening-to-noises",
+     "type": "K-903"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:onset-rime-blend",
+     "type": "K-729"
     },
     {
      "key": "reading",
-     "minutes": 15,
+     "minutes": 10,
      "point": "K:category-sort",
      "type": "K-235"
     },
     {
-     "key": "phonics",
-     "minutes": 10,
-     "point": "K:spoken-written-words",
-     "type": "K-738"
-    },
-    {
      "key": "closing",
      "minutes": 10,
-     "point": "K:shadow-closure",
-     "type": "K-057"
+     "point": "K:same-different-visual",
+     "type": "K-039"
     }
    ]
   },
@@ -1170,20 +1170,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:letter-identification",
-     "type": "K-229"
-    },
-    {
-     "key": "reading",
-     "minutes": 15,
-     "point": "K:category-odd-one-out",
-     "type": "K-043"
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910"
     },
     {
      "key": "phonics",
+     "minutes": 15,
+     "point": "K:count-syllables",
+     "type": "K-233"
+    },
+    {
+     "key": "reading",
      "minutes": 10,
-     "point": "K:beginning-sounds",
-     "type": "K-228"
+     "point": "K:follow-steps-in-order",
+     "type": "K-934"
     },
     {
      "key": "closing",
@@ -1210,20 +1210,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:letter-formation",
-     "type": "K-238"
-    },
-    {
-     "key": "writing",
-     "minutes": 15,
-     "point": "K:word-sentence-tracing",
-     "type": "K-284"
+     "point": "K:same-different-visual",
+     "type": "K-039"
     },
     {
      "key": "phonics",
+     "minutes": 15,
+     "point": "K:onset-rime-blend",
+     "type": "K-729"
+    },
+    {
+     "key": "reading",
      "minutes": 10,
-     "point": "K:count-syllables",
-     "type": "K-233"
+     "point": "K:category-sort",
+     "type": "K-235"
     },
     {
      "key": "closing",
@@ -1249,26 +1249,27 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:pre-writing-strokes",
-     "type": "K-245"
-    },
-    {
-     "key": "phonics",
-     "minutes": 15,
-     "point": "K:letter-case",
-     "type": "K-222"
+     "point": "K:listening-to-noises",
+     "type": "K-903"
     },
     {
      "key": "reading",
+     "minutes": 15,
+     "point": "K:category-odd-one-out",
+     "type": "K-043"
+    },
+    {
+     "key": "phonics",
      "minutes": 10,
-     "point": "K:category-sort",
-     "type": "K-235"
+     "point": "K:spoken-written-words",
+     "type": "K-738"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:same-different-visual",
-     "type": "K-039"
+     "point": "K:mazes",
+     "type": "K-412",
+     "title": "Bilder som börjar som panda"
     }
    ]
   },
@@ -1288,26 +1289,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:letter-identification",
-     "type": "K-229"
-    },
-    {
-     "key": "writing",
-     "minutes": 15,
-     "point": "K:word-sentence-tracing",
-     "type": "K-284"
+     "point": "K:follow-steps-in-order",
+     "type": "K-934"
     },
     {
      "key": "phonics",
+     "minutes": 15,
+     "point": "K:long-and-short-words",
+     "type": "K-904"
+    },
+    {
+     "key": "logic",
      "minutes": 10,
-     "point": "K:onset-rime-blend",
-     "type": "K-729"
+     "point": "K:same-different-visual",
+     "type": "K-062"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:shadow-closure",
-     "type": "K-057"
+     "point": "K:spot-the-difference",
+     "type": "K-398"
     }
    ]
   },
@@ -1327,21 +1328,20 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:letter-formation",
-     "type": "K-238",
-     "title": "Spåra bokstaven I i"
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910"
     },
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "K:alphabet-order",
-     "type": "K-223"
+     "point": "K:two-words-make-one",
+     "type": "K-915"
     },
     {
      "key": "reading",
      "minutes": 10,
-     "point": "K:category-odd-one-out",
-     "type": "K-043"
+     "point": "K:category-sort",
+     "type": "K-235"
     },
     {
      "key": "closing",
@@ -1371,22 +1371,22 @@
      "type": "K-245"
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "K:story-who-where",
-     "type": "K-742"
+     "point": "K:long-and-short-words",
+     "type": "K-904"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "K:spoken-written-words",
-     "type": "K-738"
+     "point": "K:category-odd-one-out",
+     "type": "K-043"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:same-different-visual",
-     "type": "K-039"
+     "point": "K:spot-the-difference",
+     "type": "K-398"
     }
    ]
   },
@@ -1410,10 +1410,10 @@
      "type": "K-229"
     },
     {
-     "key": "reading",
+     "key": "writing",
      "minutes": 15,
-     "point": "K:book-parts",
-     "type": "K-741"
+     "point": "K:word-sentence-tracing",
+     "type": "K-284"
     },
     {
      "key": "phonics",
@@ -1424,8 +1424,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:shadow-closure",
-     "type": "K-069"
+     "point": "K:same-different-visual",
+     "type": "K-039"
     }
    ]
   },
@@ -1445,14 +1445,133 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:word-sentence-tracing",
-     "type": "K-289"
+     "point": "K:letter-formation",
+     "type": "K-238"
     },
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "K:vowels-consonants",
-     "type": "K-230"
+     "point": "K:letter-case",
+     "type": "K-222"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:follow-steps-in-order",
+     "type": "K-934"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Från a till ö med snigeln till salladen"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-18",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-18",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 18",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 18: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 18 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:listening-to-noises",
+     "type": "K-903"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:word-sentence-tracing",
+     "type": "K-284"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-19",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-19",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 19",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 19: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 19 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:book-parts",
+     "type": "K-741"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:onset-rime-blend",
+     "type": "K-729"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Från a till ö med papegojan till vindruvorna"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-20",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-20",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 20",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 20: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 20 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:alphabet-order",
+     "type": "K-223"
     },
     {
      "key": "reading",
@@ -1463,9 +1582,482 @@
     {
      "key": "closing",
      "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-425"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-21",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-21",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 21",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 21: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 21 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:two-words-make-one",
+     "type": "K-915"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:book-parts",
+     "type": "K-741"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:spoken-written-words",
+     "type": "K-738"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-22",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-22",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 22",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 22: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 22 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:long-and-short-words",
+     "type": "K-904"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-who-where",
+     "type": "K-742"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:beginning-sounds",
+     "type": "K-228"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-425",
+     "title": "Bageriet"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-23",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-23",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 23",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 23: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 23 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:follow-steps-in-order",
+     "type": "K-934"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:fact-book-or-story-book",
+     "type": "K-744"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-222"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-24",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-24",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 24",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 24: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 24 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Spåra bokstaven I i"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:vowels-consonants",
+     "type": "K-230"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-284"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-425",
+     "title": "Läggdags"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-25",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-25",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 25",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 25: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 25 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:keep-a-conversation-going",
+     "type": "K-929"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-26",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-26",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 26",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 26: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 26 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:vowels-consonants",
+     "type": "K-230"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:book-parts",
+     "type": "K-741"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
      "point": "K:mazes",
-     "type": "K-410",
-     "title": "Från a till ö med snigeln till salladen"
+     "type": "K-407"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-27",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-27",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 27",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 27: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 27 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:two-words-make-one",
+     "type": "K-915"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:fact-text-key-details",
+     "type": "K-945"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:onset-rime-blend",
+     "type": "K-729"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-28",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-28",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 28",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 28: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 28 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:long-and-short-words",
+     "type": "K-904"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:numbered-steps-how-to",
+     "type": "K-947"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:spoken-written-words",
+     "type": "K-738"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Styr kajaken till stugan"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-29",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-29",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 29",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 29: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 29 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:posters-persuade",
+     "type": "K-949"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:beginning-sounds",
+     "type": "K-228"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-30",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-30",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 30",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 30: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 30 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Spåra bokstaven J j"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-who-where",
+     "type": "K-742"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-222"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Hjälp ankan att simma till badbollen"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-31",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-31",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 31",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 31: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 31 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-289"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:keep-a-conversation-going",
+     "type": "K-929"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:vowels-consonants",
+     "type": "K-230"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309"
+    }
+   ]
+  },
+  {
+   "id": "svf-vecka-32",
+   "slug": "vikarielektion-svenska-forskoleklass-vecka-32",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, förskoleklass: vecka 32",
+   "metaTitle": "Vikarielektion svenska förskoleklass, vecka 32: repetition",
+   "metaDescription": "Vikarielektion i svenska för förskoleklass, vecka 32 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:book-parts",
+     "type": "K-741"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:two-words-make-one",
+     "type": "K-915"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-428"
     }
    ]
   },
@@ -1497,14 +2089,14 @@
     {
      "key": "logic",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
+     "point": "K:shadow-closure",
+     "type": "K-057"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-407"
+     "type": "K-413"
     }
    ]
   },
@@ -1536,14 +2128,15 @@
     {
      "key": "logic",
      "minutes": 10,
-     "point": "K:shadow-closure",
-     "type": "K-069"
+     "point": "K:matrix-logic",
+     "type": "K-068"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:spot-the-difference",
-     "type": "K-398"
+     "type": "K-397",
+     "title": "Finn tre fel: Hink och spade"
     }
    ]
   },
@@ -1569,21 +2162,21 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:position-words",
-     "type": "K-065"
+     "point": "K:heavy-light",
+     "type": "K-038"
     },
     {
      "key": "logic",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
+     "point": "K:shadow-closure",
+     "type": "K-057"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-407",
-     "title": "Styr kajaken till stugan"
+     "type": "K-413",
+     "title": "Lös labyrinten och färglägg ängen"
     }
    ]
   },
@@ -1609,20 +2202,20 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:heavy-light",
-     "type": "K-038"
+     "point": "K:patterns",
+     "type": "K-047"
     },
     {
      "key": "logic",
      "minutes": 10,
-     "point": "K:shadow-closure",
-     "type": "K-069"
+     "point": "K:matrix-logic",
+     "type": "K-068"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:spot-the-difference",
-     "type": "K-398"
+     "point": "K:position-words",
+     "type": "K-067"
     }
    ]
   },
@@ -1648,21 +2241,21 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:scene-search",
-     "type": "K-070"
+     "point": "K:heavy-light",
+     "type": "K-038"
     },
     {
-     "key": "logic",
+     "key": "numbers",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
+     "point": "K:scene-search",
+     "type": "K-070"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-407",
-     "title": "Hjälp ankan att simma till badbollen"
+     "type": "K-413",
+     "title": "Lös labyrinten och färglägg blomsterängen"
     }
    ]
   },
@@ -1682,26 +2275,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:compare-size-extremes",
-     "type": "K-040"
+     "point": "K:subitize",
+     "type": "K-018"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:patterns",
-     "type": "K-047"
+     "point": "K:count-out-n",
+     "type": "K-011"
     },
     {
-     "key": "numbers",
+     "key": "logic",
      "minutes": 10,
-     "point": "K:heavy-light",
-     "type": "K-038"
+     "point": "K:shadow-closure",
+     "type": "K-069"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:spot-the-difference",
-     "type": "K-398"
+     "point": "K:patterns",
+     "type": "K-050"
     }
    ]
   },
@@ -1721,26 +2314,27 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:same-different-visual",
-     "type": "K-044"
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Spåra siffran 0"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:one-to-one",
-     "type": "K-012"
+     "point": "K:compare-groups",
+     "type": "K-641"
     },
     {
-     "key": "numbers",
+     "key": "logic",
      "minutes": 10,
-     "point": "K:position-words",
-     "type": "K-067"
+     "point": "K:matrix-logic",
+     "type": "K-068"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-413"
+     "point": "K:same-different-visual",
+     "type": "K-044"
     }
    ]
   },
@@ -1760,26 +2354,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:compare-size-extremes",
-     "type": "K-040"
+     "point": "K:subitize",
+     "type": "K-017"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:count-how-many",
-     "type": "K-004"
+     "point": "K:one-to-one",
+     "type": "K-012"
     },
     {
-     "key": "logic",
+     "key": "numbers",
      "minutes": 10,
-     "point": "K:shadow-closure",
-     "type": "K-069"
+     "point": "K:heavy-light",
+     "type": "K-038"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:patterns",
-     "type": "K-050"
+     "point": "K:shadow-closure",
+     "type": "K-069"
     }
    ]
   },
@@ -1799,27 +2393,27 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:subitize",
-     "type": "K-018"
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Spåra siffran 1"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:count-out-n",
-     "type": "K-011"
+     "point": "K:compare-groups",
+     "type": "K-641"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:heavy-light",
-     "type": "K-038"
+     "point": "K:count-out-n",
+     "type": "K-005"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-413",
-     "title": "Lös labyrinten och färglägg ängen"
+     "point": "K:patterns",
+     "type": "K-050"
     }
    ]
   },
@@ -1845,20 +2439,20 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:compare-groups",
-     "type": "K-641"
+     "point": "K:shape-naming",
+     "type": "K-368"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:one-to-one",
-     "type": "K-012"
+     "point": "K:heavy-light",
+     "type": "K-038"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:patterns",
-     "type": "K-050"
+     "point": "K:mazes",
+     "type": "K-408"
     }
    ]
   },
@@ -1880,26 +2474,25 @@
      "minutes": 10,
      "point": "K:numeral-formation",
      "type": "K-237",
-     "title": "Spåra siffran 0"
+     "title": "Spåra siffran 2"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:count-how-many",
-     "type": "K-004"
+     "point": "K:count-sides",
+     "type": "K-076"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:heavy-light",
-     "type": "K-038"
+     "point": "K:one-to-one",
+     "type": "K-012"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-413",
-     "title": "Lös labyrinten och färglägg blomsterängen"
+     "point": "K:shadow-closure",
+     "type": "K-069"
     }
    ]
   },
@@ -1919,26 +2512,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:subitize",
-     "type": "K-017"
+     "point": "K:compare-size-extremes",
+     "type": "K-040"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:compare-groups",
-     "type": "K-641"
+     "point": "K:shape-naming",
+     "type": "K-368"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:compare-size-extremes",
-     "type": "K-079"
+     "point": "K:heavy-light",
+     "type": "K-038"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:same-different-visual",
-     "type": "K-062"
+     "point": "K:mazes",
+     "type": "K-408"
     }
    ]
   },
@@ -1958,27 +2551,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:numeral-formation",
-     "type": "K-237",
-     "title": "Spåra siffran 1"
+     "point": "K:count-forward-missing",
+     "type": "K-019"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:shape-naming",
-     "type": "K-368"
+     "point": "K:count-sides",
+     "type": "K-076"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:heavy-light",
-     "type": "K-038"
+     "point": "K:patterns",
+     "type": "K-049"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:pre-writing-strokes",
-     "type": "K-430"
+     "point": "K:scene-search",
+     "type": "K-371"
     }
    ]
   },
@@ -1998,26 +2590,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-how-many",
-     "type": "K-002"
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:count-sides",
-     "type": "K-076"
+     "point": "K:mirror-image",
+     "type": "K-063"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:count-out-n",
-     "type": "K-005"
+     "point": "K:compare-size-extremes",
+     "type": "K-040"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:spot-the-difference",
-     "type": "K-400"
+     "point": "K:same-different-visual",
+     "type": "K-058"
     }
    ]
   },
@@ -2037,28 +2629,26 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:numeral-formation",
-     "type": "K-237",
-     "title": "Spåra siffran 2"
+     "point": "K:count-forward-missing",
+     "type": "K-019"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:shape-naming",
-     "type": "K-368"
+     "point": "K:draw-shapes",
+     "type": "K-372"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:patterns",
-     "type": "K-049"
+     "point": "K:count-sides",
+     "type": "K-075"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
-     "type": "K-430",
-     "title": "Formbussen"
+     "type": "K-430"
     }
    ]
   },
@@ -2078,26 +2668,27 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-how-many",
-     "type": "K-002"
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Spåra siffran 3"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:count-sides",
-     "type": "K-076"
+     "point": "K:before-after-back",
+     "type": "K-021"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:compare-groups",
-     "type": "K-606"
+     "point": "K:patterns",
+     "type": "K-049"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:spot-the-difference",
-     "type": "K-400"
+     "point": "K:scene-search",
+     "type": "K-371"
     }
    ]
   },
@@ -2117,28 +2708,27 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:numeral-formation",
-     "type": "K-237",
-     "title": "Spåra siffran 3"
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:mirror-image",
-     "type": "K-063"
+     "point": "K:ordinal-position",
+     "type": "K-030"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:patterns",
-     "type": "K-049"
+     "point": "K:mirror-image",
+     "type": "K-063"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
      "type": "K-430",
-     "title": "Formslottet"
+     "title": "Formbussen"
     }
    ]
   },
@@ -2164,8 +2754,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:draw-shapes",
-     "type": "K-372"
+     "point": "K:classify-count-kinds",
+     "type": "K-013"
     },
     {
      "key": "numbers",
@@ -2176,8 +2766,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:spot-the-difference",
-     "type": "K-400"
+     "point": "K:same-different-visual",
+     "type": "K-058"
     }
    ]
   },
@@ -2197,26 +2787,27 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:dot-to-dot-sequence",
-     "type": "K-294"
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Spåra siffran 4"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:before-after-back",
-     "type": "K-021"
+     "point": "K:number-bonds-k",
+     "type": "K-274"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:mirror-image",
-     "type": "K-063"
+     "point": "K:compare-groups",
+     "type": "K-606"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:patterns",
-     "type": "K-052"
+     "point": "K:scene-search",
+     "type": "K-371"
     }
    ]
   },
@@ -2236,14 +2827,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-forward-missing",
-     "type": "K-019"
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:ordinal-position",
-     "type": "K-030"
+     "point": "K:classify-count-kinds",
+     "type": "K-013"
     },
     {
      "key": "numbers",
@@ -2254,8 +2845,9 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-408"
+     "point": "K:pre-writing-strokes",
+     "type": "K-430",
+     "title": "Formslottet"
     }
    ]
   },
@@ -2275,14 +2867,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:dot-to-dot-sequence",
-     "type": "K-294"
+     "point": "K:count-forward-missing",
+     "type": "K-019"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:before-after-back",
-     "type": "K-021"
+     "point": "K:number-bonds-k",
+     "type": "K-274"
     },
     {
      "key": "numbers",
@@ -2293,8 +2885,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:patterns",
-     "type": "K-052"
+     "point": "K:mazes",
+     "type": "K-242"
     }
    ]
   },
@@ -2316,13 +2908,13 @@
      "minutes": 10,
      "point": "K:numeral-formation",
      "type": "K-237",
-     "title": "Spåra siffran 4"
+     "title": "Spåra siffran 5"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:ordinal-position",
-     "type": "K-030"
+     "point": "K:count-on",
+     "type": "K-444"
     },
     {
      "key": "numbers",
@@ -2333,8 +2925,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-411"
+     "point": "K:compare-size-extremes",
+     "type": "K-079"
     }
    ]
   },
@@ -2354,14 +2946,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-forward-missing",
-     "type": "K-019"
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:classify-count-kinds",
-     "type": "K-013"
+     "point": "K:teen-numbers",
+     "type": "K-448"
     },
     {
      "key": "numbers",
@@ -2372,8 +2964,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:same-different-visual",
-     "type": "K-058"
+     "point": "K:mazes",
+     "type": "K-411"
     }
    ]
   },
@@ -2393,14 +2985,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:dot-to-dot-sequence",
-     "type": "K-294"
+     "point": "K:count-forward-missing",
+     "type": "K-019"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:number-bonds-k",
-     "type": "K-274"
+     "point": "K:count-on",
+     "type": "K-444"
     },
     {
      "key": "numbers",
@@ -2411,9 +3003,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-411",
-     "title": "Räkna med elefanten till vattenmelonen"
+     "point": "K:patterns",
+     "type": "K-052"
     }
    ]
   },
@@ -2435,13 +3026,13 @@
      "minutes": 10,
      "point": "K:numeral-formation",
      "type": "K-237",
-     "title": "Spåra siffran 5"
+     "title": "Spåra siffran 6"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:combine-groups",
-     "type": "K-028"
+     "point": "K:take-away",
+     "type": "K-451"
     },
     {
      "key": "numbers",
@@ -2452,8 +3043,9 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:same-different-visual",
-     "type": "K-058"
+     "point": "K:mazes",
+     "type": "K-411",
+     "title": "Räkna med elefanten till vattenmelonen"
     }
    ]
   },
@@ -2479,21 +3071,20 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:number-bonds-k",
-     "type": "K-274"
+     "point": "K:shape-naming",
+     "type": "K-368"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:count-sides",
-     "type": "K-075"
+     "point": "K:count-on",
+     "type": "K-444"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-411",
-     "title": "Räkna med hunden till bollen"
+     "point": "K:patterns",
+     "type": "K-052"
     }
    ]
   },
@@ -2513,14 +3104,15 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:dot-to-dot-sequence",
-     "type": "K-294"
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Spåra siffran 7"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:shape-naming",
-     "type": "K-368"
+     "point": "K:take-away",
+     "type": "K-451"
     },
     {
      "key": "numbers",
@@ -2531,8 +3123,9 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:pre-writing-strokes",
-     "type": "K-427"
+     "point": "K:mazes",
+     "type": "K-411",
+     "title": "Räkna med hunden till bollen"
     }
    ]
   },
@@ -2552,9 +3145,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:numeral-formation",
-     "type": "K-237",
-     "title": "Spåra siffran 6"
+     "point": "K:count-forward-missing",
+     "type": "K-019"
     },
     {
      "key": "math",
@@ -2565,54 +3157,14 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:count-how-many",
-     "type": "K-007"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-408"
-    }
-   ]
-  },
-  {
-   "id": "maf-vecka-29",
-   "slug": "vikarielektion-matematik-forskoleklass-vecka-29",
-   "status": "live",
-   "grade": "K",
-   "position": "week",
-   "week": 29,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Vikarielektion i matematik, förskoleklass: vecka 29",
-   "metaTitle": "Vikarielektion matematik förskoleklass, vecka 29: repetition",
-   "metaDescription": "Vikarielektion i matematik för förskoleklass, vecka 29 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:count-forward-missing",
-     "type": "K-019"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "K:classify-count-kinds",
-     "type": "K-013"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "K:number-bonds-k",
-     "type": "K-273"
+     "point": "K:count-on",
+     "type": "K-444"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
-     "type": "K-427",
-     "title": "Rockor i havet"
+     "type": "K-427"
     }
    ]
   },
@@ -9973,7 +10525,7 @@
   {
    "id": "nof-vecka-1",
    "slug": "vikarielektion-no-forskoleklass-vecka-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 1,
@@ -10015,7 +10567,7 @@
   {
    "id": "nof-vecka-2",
    "slug": "vikarielektion-no-forskoleklass-vecka-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 2,
@@ -10046,8 +10598,8 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "K:same-different-visual",
-     "type": "K-062",
+     "point": "K:feelings",
+     "type": "K-333",
      "spare": true,
      "together": "Rita ett löv, ett frö och en kotte på tavlan. Säg: ”Sträck upp ett finger för lövet, två för fröet och tre för kotten. Vilket var roligast att hitta?” Låt tre barn berätta om sitt fynd. Fråga: ”Vad vill ni berätta för er lärare om i dag?” Låt två barn svara, och tacka för hjälpen."
     }
@@ -10056,7 +10608,7 @@
   {
    "id": "nof-vecka-3",
    "slug": "vikarielektion-no-forskoleklass-vecka-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 3,
@@ -10098,7 +10650,7 @@
   {
    "id": "nof-vecka-4",
    "slug": "vikarielektion-no-forskoleklass-vecka-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 4,
@@ -10139,7 +10691,7 @@
   {
    "id": "nof-vecka-5",
    "slug": "vikarielektion-no-forskoleklass-vecka-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 5,
@@ -10180,7 +10732,7 @@
   {
    "id": "nof-vecka-6",
    "slug": "vikarielektion-no-forskoleklass-vecka-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 6,
@@ -10222,7 +10774,7 @@
   {
    "id": "nof-vecka-7",
    "slug": "vikarielektion-no-forskoleklass-vecka-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 7,
@@ -10263,7 +10815,7 @@
   {
    "id": "nof-vecka-8",
    "slug": "vikarielektion-no-forskoleklass-vecka-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 8,
@@ -10305,7 +10857,7 @@
   {
    "id": "nof-vecka-9",
    "slug": "vikarielektion-no-forskoleklass-vecka-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 9,
@@ -10346,7 +10898,7 @@
   {
    "id": "nof-vecka-10",
    "slug": "vikarielektion-no-forskoleklass-vecka-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 10,
@@ -10388,7 +10940,7 @@
   {
    "id": "nof-vecka-11",
    "slug": "vikarielektion-no-forskoleklass-vecka-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 11,
@@ -10411,17 +10963,17 @@
      "type": "K-380"
     },
     {
-     "key": "logic",
+     "key": "drawing",
      "minutes": 15,
-     "point": "K:mazes",
-     "type": "K-242"
+     "point": "K:colour-by-number",
+     "type": "K-393",
+     "title": "Måla efter nummer: Nyckelpiga i trädgården"
     },
     {
      "key": "closing",
      "minutes": 5,
-     "point": "K:colour-by-number",
-     "type": "K-393",
-     "title": "Måla efter nummer: Nyckelpiga i trädgården",
+     "point": "K:position-words",
+     "type": "K-065",
      "spare": true,
      "together": "Tvätta händerna i luften tillsammans: blöt, tvål, gnugga på båda sidorna och mellan fingrarna, skölj och torka. Räkna långsamt till tjugo medan ni gnuggar. Räkna ner tillsammans från fem till noll, och viska den sista siffran. Tacka för i dag."
     }
@@ -10430,7 +10982,7 @@
   {
    "id": "nof-vecka-12",
    "slug": "vikarielektion-no-forskoleklass-vecka-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 12,
@@ -10472,7 +11024,7 @@
   {
    "id": "nof-vecka-13",
    "slug": "vikarielektion-no-forskoleklass-vecka-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 13,
@@ -10514,7 +11066,7 @@
   {
    "id": "nof-vecka-14",
    "slug": "vikarielektion-no-forskoleklass-vecka-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 14,
@@ -10556,7 +11108,7 @@
   {
    "id": "nof-vecka-15",
    "slug": "vikarielektion-no-forskoleklass-vecka-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 15,
@@ -10597,7 +11149,7 @@
   {
    "id": "nof-vecka-16",
    "slug": "vikarielektion-no-forskoleklass-vecka-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 16,
@@ -10639,7 +11191,7 @@
   {
    "id": "nof-vecka-17",
    "slug": "vikarielektion-no-forskoleklass-vecka-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 17,
@@ -10681,7 +11233,7 @@
   {
    "id": "nof-vecka-18",
    "slug": "vikarielektion-no-forskoleklass-vecka-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 18,
@@ -10723,7 +11275,7 @@
   {
    "id": "nof-vecka-19",
    "slug": "vikarielektion-no-forskoleklass-vecka-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 19,
@@ -10764,7 +11316,7 @@
   {
    "id": "nof-vecka-20",
    "slug": "vikarielektion-no-forskoleklass-vecka-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 20,
@@ -10805,7 +11357,7 @@
   {
    "id": "nof-vecka-21",
    "slug": "vikarielektion-no-forskoleklass-vecka-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 21,
@@ -10846,7 +11398,7 @@
   {
    "id": "nof-vecka-22",
    "slug": "vikarielektion-no-forskoleklass-vecka-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 22,
@@ -10888,7 +11440,7 @@
   {
    "id": "nof-vecka-23",
    "slug": "vikarielektion-no-forskoleklass-vecka-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 23,
@@ -10929,7 +11481,7 @@
   {
    "id": "nof-vecka-24",
    "slug": "vikarielektion-no-forskoleklass-vecka-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 24,
@@ -10970,7 +11522,7 @@
   {
    "id": "nof-vecka-25",
    "slug": "vikarielektion-no-forskoleklass-vecka-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 25,
@@ -11012,7 +11564,7 @@
   {
    "id": "nof-vecka-26",
    "slug": "vikarielektion-no-forskoleklass-vecka-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 26,
@@ -11054,7 +11606,7 @@
   {
    "id": "nof-vecka-27",
    "slug": "vikarielektion-no-forskoleklass-vecka-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 27,
@@ -11095,7 +11647,7 @@
   {
    "id": "nof-vecka-28",
    "slug": "vikarielektion-no-forskoleklass-vecka-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 28,
@@ -11137,7 +11689,7 @@
   {
    "id": "nof-vecka-29",
    "slug": "vikarielektion-no-forskoleklass-vecka-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 29,
@@ -11180,7 +11732,7 @@
   {
    "id": "nof-vecka-30",
    "slug": "vikarielektion-no-forskoleklass-vecka-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 30,
@@ -11221,7 +11773,7 @@
   {
    "id": "sof-vecka-1",
    "slug": "vikarielektion-so-forskoleklass-vecka-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 1,
@@ -11249,7 +11801,7 @@
      "minutes": 15,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Hink och spade"
+     "title": "Finn tre fel: Kalkon på gården"
     },
     {
      "key": "closing",
@@ -11264,7 +11816,7 @@
   {
    "id": "sof-vecka-2",
    "slug": "vikarielektion-so-forskoleklass-vecka-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 2,
@@ -11277,8 +11829,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:spoken-written-words",
-     "type": "K-738"
+     "point": "K:compare-size-extremes",
+     "type": "K-035"
     },
     {
      "key": "social",
@@ -11289,14 +11841,14 @@
     {
      "key": "logic",
      "minutes": 15,
-     "point": "K:compare-size-extremes",
-     "type": "K-035"
+     "point": "K:feelings",
+     "type": "K-332"
     },
     {
      "key": "closing",
      "minutes": 5,
-     "point": "K:feelings",
-     "type": "K-333",
+     "point": "K:our-tree-through-the-year",
+     "type": "K-962",
      "spare": true,
      "together": "Öva i kör: du frågar ”Vill du vara med?” och klassen svarar ”Ja, gärna!” Byt sedan: klassen frågar och du svarar. Tacka barnen för att de visade dig hur de arbetar i sin klass."
     }
@@ -11305,7 +11857,7 @@
   {
    "id": "sof-vecka-3",
    "slug": "vikarielektion-so-forskoleklass-vecka-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 3,
@@ -11346,7 +11898,7 @@
   {
    "id": "sof-vecka-4",
    "slug": "vikarielektion-so-forskoleklass-vecka-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 4,
@@ -11359,8 +11911,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:spoken-written-words",
-     "type": "K-738"
+     "point": "K:compare-size-extremes",
+     "type": "K-035"
     },
     {
      "key": "social",
@@ -11372,13 +11924,13 @@
      "key": "logic",
      "minutes": 15,
      "point": "K:feelings",
-     "type": "K-332"
+     "type": "K-334"
     },
     {
      "key": "closing",
      "minutes": 5,
-     "point": "K:compare-size-extremes",
-     "type": "K-035",
+     "point": "K:our-tree-through-the-year",
+     "type": "K-962",
      "spare": true,
      "together": "Fråga: ”Någon står ensam på rasten. Vad kan man säga?” Låt tre barn svara. Välj en mening och säg den tillsammans. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
@@ -11387,7 +11939,7 @@
   {
    "id": "sof-vecka-5",
    "slug": "vikarielektion-so-forskoleklass-vecka-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 5,
@@ -11420,7 +11972,7 @@
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Kalkon på gården",
+     "title": "Finn tre fel: Tennis i parken",
      "spare": true,
      "together": "Säg ”min tur” och peka på dig själv, sedan ”din tur” och peka på ett barn. Barnet säger likadant och skickar vidare. Låt sex barn vara med. Avsluta med en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för i dag."
     }
@@ -11429,7 +11981,7 @@
   {
    "id": "sof-vecka-6",
    "slug": "vikarielektion-so-forskoleklass-vecka-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 6,
@@ -11471,7 +12023,7 @@
   {
    "id": "sof-vecka-7",
    "slug": "vikarielektion-so-forskoleklass-vecka-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 7,
@@ -11513,7 +12065,7 @@
   {
    "id": "sof-vecka-8",
    "slug": "vikarielektion-so-forskoleklass-vecka-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 8,
@@ -11555,7 +12107,7 @@
   {
    "id": "sof-vecka-9",
    "slug": "vikarielektion-so-forskoleklass-vecka-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 9,
@@ -11597,7 +12149,7 @@
   {
    "id": "sof-vecka-10",
    "slug": "vikarielektion-so-forskoleklass-vecka-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 10,
@@ -11623,8 +12175,8 @@
     {
      "key": "logic",
      "minutes": 15,
-     "point": "K:feelings",
-     "type": "K-334"
+     "point": "K:story-sequencing",
+     "type": "K-379"
     },
     {
      "key": "closing",
@@ -11639,7 +12191,7 @@
   {
    "id": "sof-vecka-11",
    "slug": "vikarielektion-so-forskoleklass-vecka-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 11,
@@ -11681,7 +12233,7 @@
   {
    "id": "sof-vecka-12",
    "slug": "vikarielektion-so-forskoleklass-vecka-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 12,
@@ -11722,7 +12274,7 @@
   {
    "id": "sof-vecka-13",
    "slug": "vikarielektion-so-forskoleklass-vecka-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 13,
@@ -11756,7 +12308,7 @@
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Tennis i parken",
+     "title": "Finn tre fel: Björn vid ån",
      "spare": true,
      "together": "Läs en av frågorna på bladet en gång till. Låt tre barn säga vad de tänker. Säg efter varje svar: ”Tack, det var en tanke.” Säg till sist: ”Till en stor fråga finns många svar.” Fråga: ”Vad vill ni berätta för er lärare om i dag?” Låt två barn svara, och tacka för hjälpen."
     }
@@ -11765,7 +12317,7 @@
   {
    "id": "sof-vecka-14",
    "slug": "vikarielektion-so-forskoleklass-vecka-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 14,
@@ -11806,7 +12358,7 @@
   {
    "id": "sof-vecka-15",
    "slug": "vikarielektion-so-forskoleklass-vecka-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 15,
@@ -11847,7 +12399,7 @@
   {
    "id": "sof-vecka-16",
    "slug": "vikarielektion-so-forskoleklass-vecka-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 16,
@@ -11872,15 +12424,15 @@
     {
      "key": "logic",
      "minutes": 15,
-     "point": "K:scene-search",
-     "type": "K-371"
+     "point": "K:category-sort",
+     "type": "K-042"
     },
     {
      "key": "closing",
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Björn vid ån",
+     "title": "Finn tre fel: Husbil vid sjön",
      "spare": true,
      "together": "Fråga: ”Hur vet vi vilken bok som vann?” Låt ett barn visa på tavlan. Fråga sedan: ”Vad kan man säga till den som röstade på en annan bok?” Tacka barnen för att de visade dig hur de arbetar i sin klass."
     }
@@ -11889,7 +12441,7 @@
   {
    "id": "sof-vecka-17",
    "slug": "vikarielektion-so-forskoleklass-vecka-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 17,
@@ -11930,7 +12482,7 @@
   {
    "id": "sof-vecka-18",
    "slug": "vikarielektion-so-forskoleklass-vecka-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 18,
@@ -11971,7 +12523,7 @@
   {
    "id": "sof-vecka-19",
    "slug": "vikarielektion-so-forskoleklass-vecka-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 19,
@@ -12013,7 +12565,7 @@
   {
    "id": "sof-vecka-20",
    "slug": "vikarielektion-so-forskoleklass-vecka-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 20,
@@ -12038,8 +12590,8 @@
     {
      "key": "logic",
      "minutes": 15,
-     "point": "K:category-sort",
-     "type": "K-042"
+     "point": "K:ordinal-position",
+     "type": "K-336"
     },
     {
      "key": "closing",
@@ -12054,7 +12606,7 @@
   {
    "id": "sof-vecka-21",
    "slug": "vikarielektion-so-forskoleklass-vecka-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 21,
@@ -12095,7 +12647,7 @@
   {
    "id": "sof-vecka-22",
    "slug": "vikarielektion-so-forskoleklass-vecka-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 22,
@@ -12137,7 +12689,7 @@
   {
    "id": "sof-vecka-23",
    "slug": "vikarielektion-so-forskoleklass-vecka-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 23,
@@ -12162,8 +12714,9 @@
     {
      "key": "logic",
      "minutes": 15,
-     "point": "K:scene-search",
-     "type": "K-371"
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hjälp kycklingen till ägget"
     },
     {
      "key": "closing",
@@ -12178,7 +12731,7 @@
   {
    "id": "sof-vecka-24",
    "slug": "vikarielektion-so-forskoleklass-vecka-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 24,
@@ -12201,11 +12754,10 @@
      "type": "K-726"
     },
     {
-     "key": "logic",
+     "key": "drawing",
      "minutes": 15,
-     "point": "K:mazes",
-     "type": "K-406",
-     "title": "Hjälp kycklingen till ägget"
+     "point": "K:draw-shapes",
+     "type": "K-372"
     },
     {
      "key": "closing",
@@ -12221,7 +12773,7 @@
   {
    "id": "sof-vecka-25",
    "slug": "vikarielektion-so-forskoleklass-vecka-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 25,
@@ -12262,7 +12814,7 @@
   {
    "id": "sof-vecka-26",
    "slug": "vikarielektion-so-forskoleklass-vecka-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 26,
@@ -12303,7 +12855,7 @@
   {
    "id": "sof-vecka-27",
    "slug": "vikarielektion-so-forskoleklass-vecka-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 27,
@@ -12346,7 +12898,7 @@
   {
    "id": "sof-vecka-28",
    "slug": "vikarielektion-so-forskoleklass-vecka-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 28,
@@ -12387,7 +12939,7 @@
   {
    "id": "sof-vecka-29",
    "slug": "vikarielektion-so-forskoleklass-vecka-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 29,
@@ -12429,7 +12981,7 @@
   {
    "id": "sof-vecka-30",
    "slug": "vikarielektion-so-forskoleklass-vecka-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 30,
@@ -12460,8 +13012,8 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "K:ordinal-position",
-     "type": "K-336",
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-296",
      "spare": true,
      "together": "Säg en sak i taget: ”vatten, glass, ett varmt hem, en ny leksak, mat”. Behöver alla människor den sträcker barnen upp båda händerna, annars en hand. Tacka barnen för att de visade dig hur de arbetar i sin klass."
     }
@@ -12470,7 +13022,7 @@
   {
    "id": "no1-vecka-1",
    "slug": "vikarielektion-no-ak-1-vecka-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 1,
@@ -12512,7 +13064,7 @@
   {
    "id": "no1-vecka-2",
    "slug": "vikarielektion-no-ak-1-vecka-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 2,
@@ -12554,7 +13106,7 @@
   {
    "id": "no1-vecka-3",
    "slug": "vikarielektion-no-ak-1-vecka-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 3,
@@ -12597,7 +13149,7 @@
   {
    "id": "no1-vecka-4",
    "slug": "vikarielektion-no-ak-1-vecka-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 4,
@@ -12639,7 +13191,7 @@
   {
    "id": "no1-vecka-5",
    "slug": "vikarielektion-no-ak-1-vecka-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 5,
@@ -12681,7 +13233,7 @@
   {
    "id": "no1-vecka-6",
    "slug": "vikarielektion-no-ak-1-vecka-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 6,
@@ -12695,7 +13247,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "K:healthy-food",
-     "type": "K-203"
+     "type": "K-203",
+     "title": "Nyttig och onyttig mat"
     },
     {
      "key": "science",
@@ -12722,7 +13275,7 @@
   {
    "id": "no1-vecka-7",
    "slug": "vikarielektion-no-ak-1-vecka-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 7,
@@ -12763,7 +13316,7 @@
   {
    "id": "no1-vecka-8",
    "slug": "vikarielektion-no-ak-1-vecka-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 8,
@@ -12804,7 +13357,7 @@
   {
    "id": "no1-vecka-9",
    "slug": "vikarielektion-no-ak-1-vecka-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 9,
@@ -12846,7 +13399,7 @@
   {
    "id": "no1-vecka-10",
    "slug": "vikarielektion-no-ak-1-vecka-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 10,
@@ -12887,7 +13440,7 @@
   {
    "id": "no1-vecka-11",
    "slug": "vikarielektion-no-ak-1-vecka-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 11,
@@ -12928,7 +13481,7 @@
   {
    "id": "no1-vecka-12",
    "slug": "vikarielektion-no-ak-1-vecka-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 12,
@@ -12970,7 +13523,7 @@
   {
    "id": "no1-vecka-13",
    "slug": "vikarielektion-no-ak-1-vecka-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 13,
@@ -13011,7 +13564,7 @@
   {
    "id": "no1-vecka-14",
    "slug": "vikarielektion-no-ak-1-vecka-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 14,
@@ -13053,7 +13606,7 @@
   {
    "id": "no1-vecka-15",
    "slug": "vikarielektion-no-ak-1-vecka-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 15,
@@ -13095,7 +13648,7 @@
   {
    "id": "no1-vecka-16",
    "slug": "vikarielektion-no-ak-1-vecka-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 16,
@@ -13137,7 +13690,7 @@
   {
    "id": "no1-vecka-17",
    "slug": "vikarielektion-no-ak-1-vecka-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 17,
@@ -13178,7 +13731,7 @@
   {
    "id": "no1-vecka-18",
    "slug": "vikarielektion-no-ak-1-vecka-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 18,
@@ -13219,7 +13772,7 @@
   {
    "id": "no1-vecka-19",
    "slug": "vikarielektion-no-ak-1-vecka-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 19,
@@ -13233,7 +13786,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "K:healthy-food",
-     "type": "K-203"
+     "type": "K-203",
+     "title": "Nyttig och onyttig mat"
     },
     {
      "key": "science",
@@ -13261,7 +13815,7 @@
   {
    "id": "no1-vecka-20",
    "slug": "vikarielektion-no-ak-1-vecka-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 20,
@@ -13303,7 +13857,7 @@
   {
    "id": "no1-vecka-21",
    "slug": "vikarielektion-no-ak-1-vecka-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 21,
@@ -13345,7 +13899,7 @@
   {
    "id": "no1-vecka-22",
    "slug": "vikarielektion-no-ak-1-vecka-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 22,
@@ -13386,7 +13940,7 @@
   {
    "id": "no1-vecka-23",
    "slug": "vikarielektion-no-ak-1-vecka-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 23,
@@ -13428,7 +13982,7 @@
   {
    "id": "no1-vecka-24",
    "slug": "vikarielektion-no-ak-1-vecka-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 24,
@@ -13471,7 +14025,7 @@
   {
    "id": "no1-vecka-25",
    "slug": "vikarielektion-no-ak-1-vecka-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 25,
@@ -13513,7 +14067,7 @@
   {
    "id": "no1-vecka-26",
    "slug": "vikarielektion-no-ak-1-vecka-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 26,
@@ -13554,7 +14108,7 @@
   {
    "id": "no1-vecka-27",
    "slug": "vikarielektion-no-ak-1-vecka-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 27,
@@ -13595,7 +14149,7 @@
   {
    "id": "no1-vecka-28",
    "slug": "vikarielektion-no-ak-1-vecka-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 28,
@@ -13637,7 +14191,7 @@
   {
    "id": "no1-vecka-29",
    "slug": "vikarielektion-no-ak-1-vecka-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 29,
@@ -13680,7 +14234,7 @@
   {
    "id": "no1-vecka-30",
    "slug": "vikarielektion-no-ak-1-vecka-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 30,
@@ -13722,7 +14276,7 @@
   {
    "id": "no1-vecka-31",
    "slug": "vikarielektion-no-ak-1-vecka-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 31,
@@ -13763,7 +14317,7 @@
   {
    "id": "no1-vecka-32",
    "slug": "vikarielektion-no-ak-1-vecka-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 32,
@@ -13777,7 +14331,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "K:healthy-food",
-     "type": "K-203"
+     "type": "K-203",
+     "title": "Nyttig och onyttig mat"
     },
     {
      "key": "science",
@@ -13805,7 +14360,7 @@
   {
    "id": "so1-vecka-1",
    "slug": "vikarielektion-so-ak-1-vecka-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 1,
@@ -13846,7 +14401,7 @@
   {
    "id": "so1-vecka-2",
    "slug": "vikarielektion-so-ak-1-vecka-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 2,
@@ -13888,7 +14443,7 @@
   {
    "id": "so1-vecka-3",
    "slug": "vikarielektion-so-ak-1-vecka-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 3,
@@ -13931,7 +14486,7 @@
   {
    "id": "so1-vecka-4",
    "slug": "vikarielektion-so-ak-1-vecka-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 4,
@@ -13974,7 +14529,7 @@
   {
    "id": "so1-vecka-5",
    "slug": "vikarielektion-so-ak-1-vecka-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 5,
@@ -14015,7 +14570,7 @@
   {
    "id": "so1-vecka-6",
    "slug": "vikarielektion-so-ak-1-vecka-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 6,
@@ -14056,7 +14611,7 @@
   {
    "id": "so1-vecka-7",
    "slug": "vikarielektion-so-ak-1-vecka-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 7,
@@ -14098,7 +14653,7 @@
   {
    "id": "so1-vecka-8",
    "slug": "vikarielektion-so-ak-1-vecka-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 8,
@@ -14140,7 +14695,7 @@
   {
    "id": "so1-vecka-9",
    "slug": "vikarielektion-so-ak-1-vecka-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 9,
@@ -14182,7 +14737,7 @@
   {
    "id": "so1-vecka-10",
    "slug": "vikarielektion-so-ak-1-vecka-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 10,
@@ -14223,7 +14778,7 @@
   {
    "id": "so1-vecka-11",
    "slug": "vikarielektion-so-ak-1-vecka-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 11,
@@ -14266,7 +14821,7 @@
   {
    "id": "so1-vecka-12",
    "slug": "vikarielektion-so-ak-1-vecka-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 12,
@@ -14308,7 +14863,7 @@
   {
    "id": "so1-vecka-13",
    "slug": "vikarielektion-so-ak-1-vecka-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 13,
@@ -14349,7 +14904,7 @@
   {
    "id": "so1-vecka-14",
    "slug": "vikarielektion-so-ak-1-vecka-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 14,
@@ -14392,7 +14947,7 @@
   {
    "id": "so1-vecka-15",
    "slug": "vikarielektion-so-ak-1-vecka-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 15,
@@ -14434,7 +14989,7 @@
   {
    "id": "so1-vecka-16",
    "slug": "vikarielektion-so-ak-1-vecka-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 16,
@@ -14476,7 +15031,7 @@
   {
    "id": "so1-vecka-17",
    "slug": "vikarielektion-so-ak-1-vecka-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 17,
@@ -14519,7 +15074,7 @@
   {
    "id": "so1-vecka-18",
    "slug": "vikarielektion-so-ak-1-vecka-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 18,
@@ -14560,7 +15115,7 @@
   {
    "id": "so1-vecka-19",
    "slug": "vikarielektion-so-ak-1-vecka-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 19,
@@ -14602,7 +15157,7 @@
   {
    "id": "so1-vecka-20",
    "slug": "vikarielektion-so-ak-1-vecka-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 20,
@@ -14644,7 +15199,7 @@
   {
    "id": "so1-vecka-21",
    "slug": "vikarielektion-so-ak-1-vecka-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 21,
@@ -14686,7 +15241,7 @@
   {
    "id": "so1-vecka-22",
    "slug": "vikarielektion-so-ak-1-vecka-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 22,
@@ -14728,7 +15283,7 @@
   {
    "id": "so1-vecka-23",
    "slug": "vikarielektion-so-ak-1-vecka-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 23,
@@ -14771,7 +15326,7 @@
   {
    "id": "so1-vecka-24",
    "slug": "vikarielektion-so-ak-1-vecka-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 24,
@@ -14812,7 +15367,7 @@
   {
    "id": "so1-vecka-25",
    "slug": "vikarielektion-so-ak-1-vecka-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 25,
@@ -14853,7 +15408,7 @@
   {
    "id": "so1-vecka-26",
    "slug": "vikarielektion-so-ak-1-vecka-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 26,
@@ -14896,7 +15451,7 @@
   {
    "id": "so1-vecka-27",
    "slug": "vikarielektion-so-ak-1-vecka-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 27,
@@ -14938,7 +15493,7 @@
   {
    "id": "so1-vecka-28",
    "slug": "vikarielektion-so-ak-1-vecka-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 28,
@@ -14979,7 +15534,7 @@
   {
    "id": "so1-vecka-29",
    "slug": "vikarielektion-so-ak-1-vecka-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 29,
@@ -15021,7 +15576,7 @@
   {
    "id": "so1-vecka-30",
    "slug": "vikarielektion-so-ak-1-vecka-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 30,
@@ -15062,7 +15617,7 @@
   {
    "id": "so1-vecka-31",
    "slug": "vikarielektion-so-ak-1-vecka-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 31,
@@ -15105,7 +15660,7 @@
   {
    "id": "so1-vecka-32",
    "slug": "vikarielektion-so-ak-1-vecka-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "1",
    "position": "week",
    "week": 32,
@@ -15148,7 +15703,7 @@
   {
    "id": "no2-vecka-1",
    "slug": "vikarielektion-no-ak-2-vecka-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 1,
@@ -15162,7 +15717,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "K:healthy-food",
-     "type": "K-203"
+     "type": "K-203",
+     "title": "Nyttig och onyttig mat"
     },
     {
      "key": "science",
@@ -15190,7 +15746,7 @@
   {
    "id": "no2-vecka-2",
    "slug": "vikarielektion-no-ak-2-vecka-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 2,
@@ -15232,7 +15788,7 @@
   {
    "id": "no2-vecka-3",
    "slug": "vikarielektion-no-ak-2-vecka-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 3,
@@ -15273,7 +15829,7 @@
   {
    "id": "no2-vecka-4",
    "slug": "vikarielektion-no-ak-2-vecka-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 4,
@@ -15314,7 +15870,7 @@
   {
    "id": "no2-vecka-5",
    "slug": "vikarielektion-no-ak-2-vecka-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 5,
@@ -15355,7 +15911,7 @@
   {
    "id": "no2-vecka-6",
    "slug": "vikarielektion-no-ak-2-vecka-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 6,
@@ -15397,7 +15953,7 @@
   {
    "id": "no2-vecka-7",
    "slug": "vikarielektion-no-ak-2-vecka-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 7,
@@ -15439,7 +15995,7 @@
   {
    "id": "no2-vecka-8",
    "slug": "vikarielektion-no-ak-2-vecka-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 8,
@@ -15481,7 +16037,7 @@
   {
    "id": "no2-vecka-9",
    "slug": "vikarielektion-no-ak-2-vecka-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 9,
@@ -15522,7 +16078,7 @@
   {
    "id": "no2-vecka-10",
    "slug": "vikarielektion-no-ak-2-vecka-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 10,
@@ -15563,7 +16119,7 @@
   {
    "id": "no2-vecka-11",
    "slug": "vikarielektion-no-ak-2-vecka-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 11,
@@ -15604,7 +16160,7 @@
   {
    "id": "no2-vecka-12",
    "slug": "vikarielektion-no-ak-2-vecka-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 12,
@@ -15646,7 +16202,7 @@
   {
    "id": "no2-vecka-13",
    "slug": "vikarielektion-no-ak-2-vecka-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 13,
@@ -15688,7 +16244,7 @@
   {
    "id": "no2-vecka-14",
    "slug": "vikarielektion-no-ak-2-vecka-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 14,
@@ -15729,7 +16285,7 @@
   {
    "id": "no2-vecka-15",
    "slug": "vikarielektion-no-ak-2-vecka-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 15,
@@ -15770,7 +16326,7 @@
   {
    "id": "no2-vecka-16",
    "slug": "vikarielektion-no-ak-2-vecka-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 16,
@@ -15812,7 +16368,7 @@
   {
    "id": "no2-vecka-17",
    "slug": "vikarielektion-no-ak-2-vecka-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 17,
@@ -15853,7 +16409,7 @@
   {
    "id": "no2-vecka-18",
    "slug": "vikarielektion-no-ak-2-vecka-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 18,
@@ -15894,7 +16450,7 @@
   {
    "id": "no2-vecka-19",
    "slug": "vikarielektion-no-ak-2-vecka-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 19,
@@ -15935,7 +16491,7 @@
   {
    "id": "no2-vecka-20",
    "slug": "vikarielektion-no-ak-2-vecka-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 20,
@@ -15949,7 +16505,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "K:healthy-food",
-     "type": "K-203"
+     "type": "K-203",
+     "title": "Nyttig och onyttig mat"
     },
     {
      "key": "science",
@@ -15977,7 +16534,7 @@
   {
    "id": "no2-vecka-21",
    "slug": "vikarielektion-no-ak-2-vecka-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 21,
@@ -16019,7 +16576,7 @@
   {
    "id": "no2-vecka-22",
    "slug": "vikarielektion-no-ak-2-vecka-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 22,
@@ -16060,7 +16617,7 @@
   {
    "id": "no2-vecka-23",
    "slug": "vikarielektion-no-ak-2-vecka-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 23,
@@ -16102,7 +16659,7 @@
   {
    "id": "no2-vecka-24",
    "slug": "vikarielektion-no-ak-2-vecka-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 24,
@@ -16143,7 +16700,7 @@
   {
    "id": "no2-vecka-25",
    "slug": "vikarielektion-no-ak-2-vecka-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 25,
@@ -16185,7 +16742,7 @@
   {
    "id": "no2-vecka-26",
    "slug": "vikarielektion-no-ak-2-vecka-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 26,
@@ -16226,7 +16783,7 @@
   {
    "id": "no2-vecka-27",
    "slug": "vikarielektion-no-ak-2-vecka-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 27,
@@ -16268,7 +16825,7 @@
   {
    "id": "no2-vecka-28",
    "slug": "vikarielektion-no-ak-2-vecka-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 28,
@@ -16310,7 +16867,7 @@
   {
    "id": "no2-vecka-29",
    "slug": "vikarielektion-no-ak-2-vecka-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 29,
@@ -16352,7 +16909,7 @@
   {
    "id": "no2-vecka-30",
    "slug": "vikarielektion-no-ak-2-vecka-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 30,
@@ -16395,7 +16952,7 @@
   {
    "id": "no2-vecka-31",
    "slug": "vikarielektion-no-ak-2-vecka-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 31,
@@ -16437,7 +16994,7 @@
   {
    "id": "no2-vecka-32",
    "slug": "vikarielektion-no-ak-2-vecka-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 32,
@@ -16479,7 +17036,7 @@
   {
    "id": "no2-vecka-33",
    "slug": "vikarielektion-no-ak-2-vecka-33",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 33,
@@ -16521,7 +17078,7 @@
   {
    "id": "no2-vecka-34",
    "slug": "vikarielektion-no-ak-2-vecka-34",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 34,
@@ -16563,7 +17120,7 @@
   {
    "id": "so2-vecka-1",
    "slug": "vikarielektion-so-ak-2-vecka-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 1,
@@ -16604,7 +17161,7 @@
   {
    "id": "so2-vecka-2",
    "slug": "vikarielektion-so-ak-2-vecka-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 2,
@@ -16645,7 +17202,7 @@
   {
    "id": "so2-vecka-3",
    "slug": "vikarielektion-so-ak-2-vecka-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 3,
@@ -16687,7 +17244,7 @@
   {
    "id": "so2-vecka-4",
    "slug": "vikarielektion-so-ak-2-vecka-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 4,
@@ -16728,7 +17285,7 @@
   {
    "id": "so2-vecka-5",
    "slug": "vikarielektion-so-ak-2-vecka-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 5,
@@ -16769,7 +17326,7 @@
   {
    "id": "so2-vecka-6",
    "slug": "vikarielektion-so-ak-2-vecka-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 6,
@@ -16812,7 +17369,7 @@
   {
    "id": "so2-vecka-7",
    "slug": "vikarielektion-so-ak-2-vecka-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 7,
@@ -16854,7 +17411,7 @@
   {
    "id": "so2-vecka-8",
    "slug": "vikarielektion-so-ak-2-vecka-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 8,
@@ -16896,7 +17453,7 @@
   {
    "id": "so2-vecka-9",
    "slug": "vikarielektion-so-ak-2-vecka-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 9,
@@ -16938,7 +17495,7 @@
   {
    "id": "so2-vecka-10",
    "slug": "vikarielektion-so-ak-2-vecka-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 10,
@@ -16979,7 +17536,7 @@
   {
    "id": "so2-vecka-11",
    "slug": "vikarielektion-so-ak-2-vecka-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 11,
@@ -17021,7 +17578,7 @@
   {
    "id": "so2-vecka-12",
    "slug": "vikarielektion-so-ak-2-vecka-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 12,
@@ -17062,7 +17619,7 @@
   {
    "id": "so2-vecka-13",
    "slug": "vikarielektion-so-ak-2-vecka-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 13,
@@ -17104,7 +17661,7 @@
   {
    "id": "so2-vecka-14",
    "slug": "vikarielektion-so-ak-2-vecka-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 14,
@@ -17146,7 +17703,7 @@
   {
    "id": "so2-vecka-15",
    "slug": "vikarielektion-so-ak-2-vecka-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 15,
@@ -17188,7 +17745,7 @@
   {
    "id": "so2-vecka-16",
    "slug": "vikarielektion-so-ak-2-vecka-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 16,
@@ -17229,7 +17786,7 @@
   {
    "id": "so2-vecka-17",
    "slug": "vikarielektion-so-ak-2-vecka-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 17,
@@ -17271,7 +17828,7 @@
   {
    "id": "so2-vecka-18",
    "slug": "vikarielektion-so-ak-2-vecka-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 18,
@@ -17313,7 +17870,7 @@
   {
    "id": "so2-vecka-19",
    "slug": "vikarielektion-so-ak-2-vecka-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 19,
@@ -17355,7 +17912,7 @@
   {
    "id": "so2-vecka-20",
    "slug": "vikarielektion-so-ak-2-vecka-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 20,
@@ -17396,7 +17953,7 @@
   {
    "id": "so2-vecka-21",
    "slug": "vikarielektion-so-ak-2-vecka-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 21,
@@ -17438,7 +17995,7 @@
   {
    "id": "so2-vecka-22",
    "slug": "vikarielektion-so-ak-2-vecka-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 22,
@@ -17480,7 +18037,7 @@
   {
    "id": "so2-vecka-23",
    "slug": "vikarielektion-so-ak-2-vecka-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 23,
@@ -17522,7 +18079,7 @@
   {
    "id": "so2-vecka-24",
    "slug": "vikarielektion-so-ak-2-vecka-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 24,
@@ -17563,7 +18120,7 @@
   {
    "id": "so2-vecka-25",
    "slug": "vikarielektion-so-ak-2-vecka-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 25,
@@ -17605,7 +18162,7 @@
   {
    "id": "so2-vecka-26",
    "slug": "vikarielektion-so-ak-2-vecka-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 26,
@@ -17647,7 +18204,7 @@
   {
    "id": "so2-vecka-27",
    "slug": "vikarielektion-so-ak-2-vecka-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 27,
@@ -17688,7 +18245,7 @@
   {
    "id": "so2-vecka-28",
    "slug": "vikarielektion-so-ak-2-vecka-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 28,
@@ -17730,7 +18287,7 @@
   {
    "id": "so2-vecka-29",
    "slug": "vikarielektion-so-ak-2-vecka-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 29,
@@ -17771,7 +18328,7 @@
   {
    "id": "so2-vecka-30",
    "slug": "vikarielektion-so-ak-2-vecka-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 30,
@@ -17812,7 +18369,7 @@
   {
    "id": "so2-vecka-31",
    "slug": "vikarielektion-so-ak-2-vecka-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 31,
@@ -17854,7 +18411,7 @@
   {
    "id": "so2-vecka-32",
    "slug": "vikarielektion-so-ak-2-vecka-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 32,
@@ -17896,7 +18453,7 @@
   {
    "id": "so2-vecka-33",
    "slug": "vikarielektion-so-ak-2-vecka-33",
-   "status": "pilot",
+   "status": "live",
    "grade": "2",
    "position": "week",
    "week": 33,
@@ -17937,7 +18494,7 @@
   {
    "id": "no3-vecka-1",
    "slug": "vikarielektion-no-ak-3-vecka-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 1,
@@ -17978,7 +18535,7 @@
   {
    "id": "no3-vecka-2",
    "slug": "vikarielektion-no-ak-3-vecka-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 2,
@@ -18019,7 +18576,7 @@
   {
    "id": "no3-vecka-3",
    "slug": "vikarielektion-no-ak-3-vecka-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 3,
@@ -18062,7 +18619,7 @@
   {
    "id": "no3-vecka-4",
    "slug": "vikarielektion-no-ak-3-vecka-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 4,
@@ -18103,7 +18660,7 @@
   {
    "id": "no3-vecka-5",
    "slug": "vikarielektion-no-ak-3-vecka-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 5,
@@ -18144,7 +18701,7 @@
   {
    "id": "no3-vecka-6",
    "slug": "vikarielektion-no-ak-3-vecka-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 6,
@@ -18185,7 +18742,7 @@
   {
    "id": "no3-vecka-7",
    "slug": "vikarielektion-no-ak-3-vecka-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 7,
@@ -18226,7 +18783,7 @@
   {
    "id": "no3-vecka-8",
    "slug": "vikarielektion-no-ak-3-vecka-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 8,
@@ -18268,7 +18825,7 @@
   {
    "id": "no3-vecka-9",
    "slug": "vikarielektion-no-ak-3-vecka-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 9,
@@ -18309,7 +18866,7 @@
   {
    "id": "no3-vecka-10",
    "slug": "vikarielektion-no-ak-3-vecka-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 10,
@@ -18351,7 +18908,7 @@
   {
    "id": "no3-vecka-11",
    "slug": "vikarielektion-no-ak-3-vecka-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 11,
@@ -18393,7 +18950,7 @@
   {
    "id": "no3-vecka-12",
    "slug": "vikarielektion-no-ak-3-vecka-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 12,
@@ -18434,7 +18991,7 @@
   {
    "id": "no3-vecka-13",
    "slug": "vikarielektion-no-ak-3-vecka-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 13,
@@ -18476,7 +19033,7 @@
   {
    "id": "no3-vecka-14",
    "slug": "vikarielektion-no-ak-3-vecka-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 14,
@@ -18517,7 +19074,7 @@
   {
    "id": "no3-vecka-15",
    "slug": "vikarielektion-no-ak-3-vecka-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 15,
@@ -18558,7 +19115,7 @@
   {
    "id": "no3-vecka-16",
    "slug": "vikarielektion-no-ak-3-vecka-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 16,
@@ -18600,7 +19157,7 @@
   {
    "id": "no3-vecka-17",
    "slug": "vikarielektion-no-ak-3-vecka-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 17,
@@ -18642,7 +19199,7 @@
   {
    "id": "no3-vecka-18",
    "slug": "vikarielektion-no-ak-3-vecka-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 18,
@@ -18684,7 +19241,7 @@
   {
    "id": "no3-vecka-19",
    "slug": "vikarielektion-no-ak-3-vecka-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 19,
@@ -18726,7 +19283,7 @@
   {
    "id": "no3-vecka-20",
    "slug": "vikarielektion-no-ak-3-vecka-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 20,
@@ -18767,7 +19324,7 @@
   {
    "id": "no3-vecka-21",
    "slug": "vikarielektion-no-ak-3-vecka-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 21,
@@ -18809,7 +19366,7 @@
   {
    "id": "no3-vecka-22",
    "slug": "vikarielektion-no-ak-3-vecka-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 22,
@@ -18850,7 +19407,7 @@
   {
    "id": "no3-vecka-23",
    "slug": "vikarielektion-no-ak-3-vecka-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 23,
@@ -18891,7 +19448,7 @@
   {
    "id": "no3-vecka-24",
    "slug": "vikarielektion-no-ak-3-vecka-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 24,
@@ -18932,7 +19489,7 @@
   {
    "id": "no3-vecka-25",
    "slug": "vikarielektion-no-ak-3-vecka-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 25,
@@ -18974,7 +19531,7 @@
   {
    "id": "no3-vecka-26",
    "slug": "vikarielektion-no-ak-3-vecka-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 26,
@@ -19015,7 +19572,7 @@
   {
    "id": "no3-vecka-27",
    "slug": "vikarielektion-no-ak-3-vecka-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 27,
@@ -19056,7 +19613,7 @@
   {
    "id": "no3-vecka-28",
    "slug": "vikarielektion-no-ak-3-vecka-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 28,
@@ -19097,7 +19654,7 @@
   {
    "id": "no3-vecka-29",
    "slug": "vikarielektion-no-ak-3-vecka-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 29,
@@ -19138,7 +19695,7 @@
   {
    "id": "no3-vecka-30",
    "slug": "vikarielektion-no-ak-3-vecka-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 30,
@@ -19179,7 +19736,7 @@
   {
    "id": "no3-vecka-31",
    "slug": "vikarielektion-no-ak-3-vecka-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 31,
@@ -19220,7 +19777,7 @@
   {
    "id": "no3-vecka-32",
    "slug": "vikarielektion-no-ak-3-vecka-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 32,
@@ -19261,7 +19818,7 @@
   {
    "id": "so3-vecka-1",
    "slug": "vikarielektion-so-ak-3-vecka-1",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 1,
@@ -19303,7 +19860,7 @@
   {
    "id": "so3-vecka-2",
    "slug": "vikarielektion-so-ak-3-vecka-2",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 2,
@@ -19344,7 +19901,7 @@
   {
    "id": "so3-vecka-3",
    "slug": "vikarielektion-so-ak-3-vecka-3",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 3,
@@ -19386,7 +19943,7 @@
   {
    "id": "so3-vecka-4",
    "slug": "vikarielektion-so-ak-3-vecka-4",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 4,
@@ -19427,7 +19984,7 @@
   {
    "id": "so3-vecka-5",
    "slug": "vikarielektion-so-ak-3-vecka-5",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 5,
@@ -19469,7 +20026,7 @@
   {
    "id": "so3-vecka-6",
    "slug": "vikarielektion-so-ak-3-vecka-6",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 6,
@@ -19511,7 +20068,7 @@
   {
    "id": "so3-vecka-7",
    "slug": "vikarielektion-so-ak-3-vecka-7",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 7,
@@ -19552,7 +20109,7 @@
   {
    "id": "so3-vecka-8",
    "slug": "vikarielektion-so-ak-3-vecka-8",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 8,
@@ -19593,7 +20150,7 @@
   {
    "id": "so3-vecka-9",
    "slug": "vikarielektion-so-ak-3-vecka-9",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 9,
@@ -19634,7 +20191,7 @@
   {
    "id": "so3-vecka-10",
    "slug": "vikarielektion-so-ak-3-vecka-10",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 10,
@@ -19676,7 +20233,7 @@
   {
    "id": "so3-vecka-11",
    "slug": "vikarielektion-so-ak-3-vecka-11",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 11,
@@ -19718,7 +20275,7 @@
   {
    "id": "so3-vecka-12",
    "slug": "vikarielektion-so-ak-3-vecka-12",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 12,
@@ -19760,7 +20317,7 @@
   {
    "id": "so3-vecka-13",
    "slug": "vikarielektion-so-ak-3-vecka-13",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 13,
@@ -19802,7 +20359,7 @@
   {
    "id": "so3-vecka-14",
    "slug": "vikarielektion-so-ak-3-vecka-14",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 14,
@@ -19843,7 +20400,7 @@
   {
    "id": "so3-vecka-15",
    "slug": "vikarielektion-so-ak-3-vecka-15",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 15,
@@ -19884,7 +20441,7 @@
   {
    "id": "so3-vecka-16",
    "slug": "vikarielektion-so-ak-3-vecka-16",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 16,
@@ -19925,7 +20482,7 @@
   {
    "id": "so3-vecka-17",
    "slug": "vikarielektion-so-ak-3-vecka-17",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 17,
@@ -19966,7 +20523,7 @@
   {
    "id": "so3-vecka-18",
    "slug": "vikarielektion-so-ak-3-vecka-18",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 18,
@@ -20007,7 +20564,7 @@
   {
    "id": "so3-vecka-19",
    "slug": "vikarielektion-so-ak-3-vecka-19",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 19,
@@ -20049,7 +20606,7 @@
   {
    "id": "so3-vecka-20",
    "slug": "vikarielektion-so-ak-3-vecka-20",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 20,
@@ -20091,7 +20648,7 @@
   {
    "id": "so3-vecka-21",
    "slug": "vikarielektion-so-ak-3-vecka-21",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 21,
@@ -20132,7 +20689,7 @@
   {
    "id": "so3-vecka-22",
    "slug": "vikarielektion-so-ak-3-vecka-22",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 22,
@@ -20173,7 +20730,7 @@
   {
    "id": "so3-vecka-23",
    "slug": "vikarielektion-so-ak-3-vecka-23",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 23,
@@ -20214,7 +20771,7 @@
   {
    "id": "so3-vecka-24",
    "slug": "vikarielektion-so-ak-3-vecka-24",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 24,
@@ -20255,7 +20812,7 @@
   {
    "id": "so3-vecka-25",
    "slug": "vikarielektion-so-ak-3-vecka-25",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 25,
@@ -20297,7 +20854,7 @@
   {
    "id": "so3-vecka-26",
    "slug": "vikarielektion-so-ak-3-vecka-26",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 26,
@@ -20339,7 +20896,7 @@
   {
    "id": "so3-vecka-27",
    "slug": "vikarielektion-so-ak-3-vecka-27",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 27,
@@ -20380,7 +20937,7 @@
   {
    "id": "so3-vecka-28",
    "slug": "vikarielektion-so-ak-3-vecka-28",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 28,
@@ -20422,7 +20979,7 @@
   {
    "id": "so3-vecka-29",
    "slug": "vikarielektion-so-ak-3-vecka-29",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 29,
@@ -20463,7 +21020,7 @@
   {
    "id": "so3-vecka-30",
    "slug": "vikarielektion-so-ak-3-vecka-30",
-   "status": "pilot",
+   "status": "live",
    "grade": "3",
    "position": "week",
    "week": 30,
@@ -20504,7 +21061,7 @@
   {
    "id": "nof-vecka-31",
    "slug": "vikarielektion-no-forskoleklass-vecka-31",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 31,
@@ -20546,7 +21103,7 @@
   {
    "id": "nof-vecka-32",
    "slug": "vikarielektion-no-forskoleklass-vecka-32",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 32,
@@ -20587,7 +21144,7 @@
   {
    "id": "nof-vecka-33",
    "slug": "vikarielektion-no-forskoleklass-vecka-33",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 33,
@@ -20629,7 +21186,7 @@
   {
    "id": "nof-vecka-34",
    "slug": "vikarielektion-no-forskoleklass-vecka-34",
-   "status": "pilot",
+   "status": "live",
    "grade": "K",
    "position": "week",
    "week": 34,

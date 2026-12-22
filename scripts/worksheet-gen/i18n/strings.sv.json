@@ -6918,7 +6918,7 @@
   },
   "G2-605": {
     "title": "Må bra på tre sätt: kroppen, tankarna, kompisarna",
-    "instruction": "Vad är det mest bra för? Kryssa. Välj en sak och skriv färdigt.",
+    "instruction": "Vad är det bäst för? Kryssa. Välj en sak och skriv färdigt.",
     "printTitle": "Må bra på tre sätt"
   },
   "G2-803": {
@@ -6935,7 +6935,7 @@
     "printTitle": "Läs av termometern: plus och minus"
   },
   "G1-631": {
-    "title": "Spegeln studsar ljuset",
+    "title": "Ljuset studsar i spegeln",
     "instruction": "Vilken spegel skickar ljuset till stjärnan? Kryssa. Stämmer det? Kryssa."
   },
   "G1-628": {
@@ -7187,7 +7187,7 @@
   },
   "G3-865": {
     "title": "Varmt, kallt, torrt, blött: klimat i världen",
-    "instruction": "Läs tabellen. Var är det kallast och var regnar det mest? Kryssa.",
+    "instruction": "Läs tabellen om värme, kyla och regn. Leta upp svaren och kryssa.",
     "printTitle": "Varmt, kallt, torrt, blött: klimat i världen"
   },
   "G3-430": {
@@ -7651,5 +7651,10 @@
     "title": "Alltid en vuxen vid vattnet",
     "instruction": "Var är det tryggt? Ringa in en bild i varje rad.",
     "printTitle": "Alltid en vuxen vid vattnet"
+  },
+  "G2-036": {
+    "title": "Anpassad till sin plats: fötter, päls och näbb",
+    "instruction": "Vad hjälper djuret: fötterna, pälsen eller näbben? Kryssa. Skriv färdigt.",
+    "printTitle": "Anpassad till sin plats: fötter, päls och näbb"
   }
 }

@@ -64,6 +64,17 @@ function registry() {
   }
 }
 
+/** the description a published copy carries (the head as cli.js writes it): at least 120 characters, or publishing refuses it */
+function describe() {
+  const { buildManifest } = require(path.join(WG, 'emit', 'manifest.js')), { buildDeckHtml } = require(path.join(WG, 'emit', 'deck-html.js')), { resolveUnitTokens } = require(path.join(WG, 'lib', 'unit-axis.js')); let n = 0;
+  for (const id of IDS) if (types[id]) for (const u of (types[id].unitAxis && types[id].unitAxis.applicable ? types[id].unitAxis.units('fr') : [null])) for (const [d, v] of [[2, 1], [1, 6], [3, 11]]) {
+    const s = resolveUnitTokens(withLevelInstruction(resolveStrings(id, 'fr', types[id]), id, d, 'fr'), types[id], u, 'fr'), m = buildManifest({ spec: types[id], cacheTheme: null, difficulty: d, locale: 'fr', variant: v, unit: u, deckId: 'x', generatedAt: 'x', strings: s, imagesUsed: [], indexable: false, interactive: null });
+    const h = buildDeckHtml({ manifest: m, spec: types[id], strings: s, locale: 'fr', preview: { dataUri: 'data:,', width: 10, height: 10 } }), t = cheerio.load(h)('meta[name="description"]').attr('content') || ''; n++; descOk(`${id}${u ? '~' + u : ''} d${d}`, t);
+  }
+  return n;
+}
+const descOk = (w, t) => ok([...t].length >= 120 && [...t].length <= 170, `${w}: a description of ${[...t].length} characters`);
+
 /* ------------------------------------------------ 2. what the gate works out itself */
 const VOWEL = /^[aeiouyàâéèêëîïôœùûh]/i;
 /** the forms of -er verbs, être and avoir, written out here on their own */
@@ -106,7 +117,7 @@ function keyCheck(where, id, calc, key, opts, $it, $, root) {
     if (k === 'radical') F(rest === key + 'er', `the stem of ${rest}`);
     if (k === 'terminaison') F(PERSON[rest.replace(/’$/, '')] === undefined && rest !== 'j’' ? true : key === END.présent[person(rest)], `the ending after ${rest}`);
     if (k === 'construis') { const [v, r] = rest.split(':'); F(forms(v, person(r.replace(/ ?\[.*$/, '')), 'présent').includes(key), `the form of ${v}`); }
-    if (k === 'intrus') F(!ER.has(key) && rest.split('+').filter((x) => x !== key).every((x) => ER.has(x)), 'the odd one out looks like a verb');
+    if (k === 'intrus') F(!ER.has(key) && !/^(rocher|clocher|goûter|boulanger|loger|plancher|bûcher|dîner|souper|toucher|baiser)$/.test(key) && rest.split('+').filter((x) => x !== key).every((x) => ER.has(x)), 'the odd one out looks like a verb');
   } else if (id === 'G2-056') {
     if (k === 'accord') { const m = /^(.*)\|(.*)$/.exec(rest); if (m) F(forms(m[2], person(m[1]), 'présent').includes(key), 'the ending'); else { const s = /^(.*?) ?(\p{L}+)\[(\p{L}+)\]/u.exec(rest); if (s) { const many = /^(les|des|mes|tes|ses|deux|trois|ces|nos) /i.test(rest) || / et .*\[/.test(rest); F(key === (many ? 'ent' : 'e'), 'one or several'); } } }
     if (k === 'nombre') F(/plusieurs/.test(key) === (/^(les|des|mes|tes|ses|deux|trois|ces|nos) /i.test(rest) || / et /.test(rest.split(/ (?=\p{L}+ent )/u)[0]) && /ent /.test(rest)), 'one or several');
@@ -125,25 +136,30 @@ function keyCheck(where, id, calc, key, opts, $it, $, root) {
     if (k === 'quel') { const nn = words(rest.replace('___', '')).pop(), many = /s$/.test(nn), g = GEN.get(nn.replace(/s$/, '')); F((/s$/.test(key)) === ((many || /(aux|eux)$/.test(nn)) && !/^(bras|temps|repas)$/.test(nn)), 'the number'); if (g) F(/lle/.test(key) === (g === 'f'), 'the gender'); }
     if (k === 'négative') F(/(^| )(ne |n’)/i.test(key) && /(^| )(pas|plus|jamais)( |\.)/.test(key), 'no negation'); if (k === 'affirmative') F(!/(^| )(ne |n’|pas )/i.test(key), 'a negation is left');
     if (k === 'forme') F((/exclam/.test(key)) === /!$/.test(rest) && (/négative/.test(key)) === /(^| )(ne |n’)/i.test(rest), 'the form');
-  } else if (id === 'G2-062' && k === 'type') { const q = /\?$/.test(rest.trim()); F(/(interrog|demande|question)/.test(key) === q, 'question or not'); if (!q) { const first = words(rest)[0].toLowerCase(), imp = /(ez|e|ons|is|s|a)$/.test(first) && !/^(il|elle|on|je|j|tu|nous|vous|ils|elles|le|la|les|l|un|une|des|mon|ma|mes|ton|ta|tes|son|sa|ses|ce|cette|ces|ici|dans|sous|papa|mamie|papi|maman|malo|léa|noé|awa|nina|demain|hier|karim|jeanne|inès|notre|nos|deux|trois|dehors|chaque|aujourd|après|cet)$/.test(first); F(/(impérat|ordonne|ordre|conseil)/.test(key) === imp, 'an order or not'); } }
+  } else if (id === 'G2-062' && k === 'question et ordre') { const m = /^(Est-ce que .+\?) (\p{L}+)(.*\.)$/u.exec(key), v0 = words(rest)[1].toLowerCase(); F(m && (/^tu /i.test(rest) ? v0.replace(/s$/, '') : v0) === m[2].toLowerCase(), 'the order: the verb without its « s » for one person'); }
+  else if (id === 'G2-059' && k === 'intrus') { const is = (s) => (rest === 'futur' ? FUT.test(s) : rest === 'passé composé' ? /(^|[ ’])(ai|as|a|avons|avez|ont) (\p{L}*é|eu)(?!\p{L})/iu.test(s) : !FUT.test(s) && /(ais|ait|aient|ions|iez)(?!\p{L})/u.test(s)), all = $it.parent().parent().children().map((i, e) => norm($(e).text()).replace(/^[a-d] ?/, '')).get(); F(all.length === 4 && all.includes(norm(key)) && all.every((s) => is(s) === (s !== norm(key))), `the one that is not ${rest}: ${all.join(' | ')}`); }
+  else if (id === 'G2-062' && k === 'type') { const q = /\?$/.test(rest.trim()); F(/(interrog|demande|question)/.test(key) === q, 'question or not'); if (!q) { const first = words(rest)[0].toLowerCase(), imp = /(ez|e|ons|is|s|a)$/.test(first) && !/^(il|elle|on|je|j|tu|nous|vous|ils|elles|le|la|les|l|un|une|des|mon|ma|mes|ton|ta|tes|son|sa|ses|ce|cette|ces|ici|dans|sous|papa|mamie|papi|maman|malo|léa|noé|awa|nina|demain|hier|karim|jeanne|inès|notre|nos|deux|trois|dehors|chaque|aujourd|après|cet)$/.test(first); F(/(impérat|ordonne|ordre|conseil)/.test(key) === imp, 'an order or not'); } }
   else if (id === 'G2-643') { if (k === 'muette' || k === 'féminin' || k === 'aide') { const w = spell(rest.split(' → ')[0]); if (k === 'muette' && !/→/.test(rest)) F(/\[/.test(rest) ? new RegExp(`\\[${key}\\]`).test(rest) : rest.endsWith(key) || rest.split(' ').pop().endsWith(key), 'the last letter'); if (k === 'féminin') F(fem(w) === key, 'the feminine'); } }
   else if (id === 'G2-639') {
     if (/^déterminant\d$/.test(k)) { const g = GEN.get(rest); F(g ? DET[g].includes(key) || DET.p.includes(key) : true, `${rest} is ${g}`); if (opts.length && g) F(opts.filter((o) => DET[g].includes(o) && (/’$/.test(o) ? VOWEL.test(rest) : !(VOWEL.test(rest) && /^(la|le|ma|ta|sa|ce|cette)$/.test(o) && o !== 'cette'))).length === 1, `two determiners fit: ${opts}`); }
     if (k === 'déterminants') { const t = norm(rest).replace(/[.!?,]/g, '').split(/ |(?<=[’'])/).filter(Boolean); F(key.length === t.length && mask(t, (x) => [...DET.m, ...DET.f, ...DET.p, 'notre', 'votre', 'leur', 'chaque', 'au', 'aux'].includes(x.toLowerCase())) === key, `the determiners: ${mask(t, (x) => [...DET.m, ...DET.f, ...DET.p].includes(x.toLowerCase()))}`); }
   } else if (id === 'G3-772') {
-    if (k === 'ordre') { const [l, w] = rest.split(':'); F([...l.split(',')].sort(alpha).indexOf(w) + 1 === Number(key), 'the order of the dictionary'); }
+    if (k === 'ordre') { const [l, w] = rest.split(':'), nth = Number(/ L(\d) /.exec(where)[1]) - 1, z = l.split(','); F(new Set(z.map((x) => plain0(x[nth]))).size === 4 && new Set(z.map((x) => plain0(x.slice(0, nth)))).size === 1, `the letter number ${nth + 1} does not decide`); F([...l.split(',')].sort(alpha).indexOf(w) + 1 === Number(key), 'the order of the dictionary'); }
     if (k === 'après') F('abcdefghijklmnopqrstuvwxyz'['abcdefghijklmnopqrstuvwxyz'.indexOf(rest[0]) + 1] === key, 'the next letter');
     if (k === 'place') { const c = 'abcdefghijklmnopqrstuvwxyz'.indexOf(rest[0].normalize('NFD')[0]); F(/début/.test(key) ? c <= 8 : /fin/.test(key) ? c >= 17 : c >= 8 && c <= 18, 'the part of the dictionary'); }
     if (k === 'repères') { const [a, b] = rest.split('|'), w = $it.find('[data-c3-opt]').map((i, e) => $(e).attr('data-c3-opt')).get(); if (w.length) F(mask(w, (x) => alpha(x, a) > 0 && alpha(x, b) < 0) === key, 'between the two guide words'); }
   } else if (id === 'G3-261' && k === 'temps') { const s = rest.replace(/ (ici|bien|déjà) /g, ' '), f = FUT.test(s) && !/(^| )(aura|sera)it/.test(s), p = PASSE.test(s); F(key === 'futur' ? f : key === 'passé' ? p && !f : !f && !/(^|[^\p{L}])(\p{L}{2,}(ais|ait|aient)|étions|avions)(?!\p{L})/u.test(s.replace(/(^| )(fait|sait|plait|lait|jamais|mais)(?= |\.|,)/gi, '')), 'the time of the verb'); }
   else if (id === 'G1-967' && k === 'éclair') { const w = $it.find('[data-c3-opt]').map((i, e) => $(e).attr('data-c3-opt')).get(); if (w.length) F(mask(w, (x) => x.replace(/#.*$/, '') === rest) === key, 'the same word'); }
   else if (id === 'G2-983' && k === 'ordre') F(rest.split(' · ').sort().join() === key.split(' ').sort().join(), 'other words');
+  else if (id === 'G3-661' && (k === 'sujet') && !new RegExp(`(^|, )${esc(key)} \\p{L}`, 'iu').test(rest)) F(false, 'the subject does not stand before its verb');
   else if (id === 'G3-661' && (k === 'sujet')) F(new RegExp(`(^| )${esc(key)}(?!\\p{L})`, 'iu').test(rest.replace(/ /g, ' ')), 'not in the sentence');
   else if (id === 'G3-661' && k === 'pronom') { const p = /^(ils|elles)$/.test(key), v = words(rest); F(p === v.some((x) => /[^m]ent$/.test(x) && !/^(vent|souvent|lentement)$/.test(x)) || !p, 'one or several'); }
+  else if ((id === 'G2-053' || id === 'G2-061') && /^(dictée|poli)$/.test(k) && /(^|[^\p{L}])(je suis|j’étais|tu es) (\p{L}+ )*\p{L}+(é|i|u|ent|and|ard)(?!\p{L})/iu.test(key)) F(false, 'a girl writes it in another way');
   else if (id === 'G2-726' && k === 'corrige') key.split(', ').forEach((n) => F(rest.toLowerCase().includes(n.toLowerCase()) && !new RegExp(`(^|[ ’])${esc(n)}(?!\\p{L})`, 'u').test(rest.slice(1)), `${n} has its capital already`));
   else if (id === 'G2-670' && k === 'ligne') F(Number(key) >= 1 && Number(key) <= 9, 'the line');
   else if (k === 'compte' && id === 'G2-674') { const v = root.find('[data-c3-verse]').length; if (rest === 'vers') F(Number(key) === v || v === 0, `${v} verses`); }
 }
+const plain0 = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const SAYS_S = new Set(['façade', 'garçon', 'leçon', 'reçu', 'balançoire', 'glaçon', 'français', 'déçu', 'maçon', 'hameçon']);
 /** every word of the child's pages, read once by the author as a CE1 teacher; a new word stops the gate until it is read too */
 const LEXF = path.join(WG, 'data', 'literacy', 'fr-lit-2-lexique.json'), WRITE_LEX = args.includes('--lexicon') && !args.some((x) => x.startsWith('--only')), LEX = new Set(WRITE_LEX || !fs.existsSync(LEXF) ? [] : J(LEXF));
@@ -154,7 +170,7 @@ const OPEN = new Set(['G2-058|3', 'G2-657|3', 'G2-662|3', 'G2-978|3', 'G2-711|2'
 const FORBID = /(^|[^a-zàâéèêëîïôùûçœ])(chattes?|pipes?|tranquilles?|ananas)(?![a-zàâéèêëîïôùûçœ])/i;
 const TYPO = [[/[^\u00a0\u202f\s?!«(…][?!]/, 'no space before ? or !'], [/[^\s?!«(…][ ][?!;:]/, 'a space that can break before ? ! ; :'], [/['"]/, 'a straight quote'], [/« \S|\S »/, 'a space that can break inside « »'], [/\.\.\./, 'three full stops']];
 
-function checkPage(id, lv, unit, v, html, extra, T) {
+function checkPage(id, lv, unit, v, html, extra, T, rows) {
   const where = `${id}${unit ? '~' + unit : ''} L${lv} v${v}`, $ = cheerio.load(html, null, false), root = $('[data-dk]').first();
   ok(root.length === 1, `${where}: no page root`); ok(!$('[data-s1-slot]').length, `${where}: an open picture slot`);
   const all = norm($.root().text() + ' ' + $('[data-c3-opt]').map((i, e) => $(e).attr('data-c3-opt')).get().join(' ')); ok(!FORBID.test(all), `${where}: forbidden word ${(FORBID.exec(all) || [])[0]}`);
@@ -176,6 +192,13 @@ function checkPage(id, lv, unit, v, html, extra, T) {
   });
   const x = norm(cheerio.load((extra || []).map((p) => p.bodyHtml).join(' '), null, false).root().text()); ok(x.length > 80, `${where}: no teacher page`); if (items.length) ok(/Corrigé/.test(x), `${where}: teacher page without the key`);
   ok(!/undefined|NaN|\[object|\{[A-Z]+\}|\*\*/.test(x), `${where}: broken text on the teacher page`); ok(!FORBID.test(x), `${where}: forbidden word on the teacher page`);
+  // the letter of the row that the key names on the teacher's page = the letter printed in front of that row on the child's page
+  const marks = [], isMark = (e) => $(e).is('span.fr-t') && /width:14px/.test($(e).attr('style') || '') && /^[a-l]$/.test(norm($(e).text())); let last = null, head = '';
+  $('*').each((i, e) => { if (isMark(e)) last = norm($(e).text()); if ($(e).is('[data-c3-item]')) { const l = $(e).attr('data-c3-item'), q = l.replace(/[a-z]+$/, ''), inner = $(e).find('span.fr-t').filter((j, m) => isMark(m)).map((j, m) => norm($(m).text())).get(); if (q !== head) { head = q; } marks.push([l, inner.length > 1 ? inner.join('+') : inner[0] || last]); } });
+  const rowOf = new Map(marks); for (const [l, k, r] of rows || []) if (r) ok(rowOf.get(l) === r, `${where}: the key « ${String(k).slice(0, 40)} » carries the letter ${r}, the page prints ${rowOf.get(l)}`);
+  // the key text on the teacher's page itself
+  if (id === 'G2-059' && lv === 3) { const w = /^futur/.test(unit) ? '-ront' : /^passe/.test(unit) ? 'ont' : '-aient'; ok(x.includes(`« J’écris ${w} parce`) || x.includes(`J’écris ${w} parce`), `${where}: the advice names the ending of another tense`); const kd = $('[data-fr-calc^="intrus:"]'), lt = marks.find((m) => m[0] === kd.attr('data-c3-item')); ok(kd.length === 1 && x.includes(`${lt[1]}) ${norm(kd.attr('data-c3-key'))}`), `${where}: the teacher page names another row for the odd sentence`); }
+  if (id === 'G2-740' || id === 'G2-741') for (const e of $('.fr-t, .fr-p, [data-fr-whole]').get()) { const s = norm($(e).attr('data-fr-whole') || $(e).text()); if (/^([a-h] )?(…|_+)?\s?(Couper|Éplucher|Faire (cuire|…)|.*(les pommes propres|épluchés en|épluchées en|au four|salées en deux))/.test(s) && s.length > 24 && s.length < 110) ok(/adulte/.test(s), `${where}: a dangerous step without an adult: ${s}`); }
   return { keys, pos, heads: $('.fr-head, [data-fr-head]').map((i, e) => norm($(e).text())).get(), fams: [...new Set(keys.map((q) => q.split(':')[0].split('=')[0]))] };
 }
 const build = (id, lv, unit, v) => { const t = types[id] || loadType(id); return t.build({ theme: null, difficulty: lv, locale: 'fr', unit }, { rng: makeRng(instanceSeed({ typeId: id, theme: null, difficulty: lv, seedEpoch: 1, variant: v, unit })), variant: v, seedVariant: v }); };
@@ -191,10 +214,10 @@ function tells(T) {
 const sameOrder = (a, b) => Object.keys(a.pos).filter((f) => a.pos[f].length >= 4 && b.pos[f] && a.pos[f].join() === b.pos[f].join());
 
 (async () => {
-  registry(); console.log(`registry: ${IDS.length} types, ${fails} faults`);
+  registry(); const nd = describe(); console.log(`registry: ${IDS.length} types, ${nd} descriptions, ${fails} faults`);
   const T = { pos: {}, len: {}, sets: {} }; let built = 0;
   for (const id of IDS) { if (!types[id]) continue; const us = unitsOf(id), S = Math.max(12, Math.ceil(SEEDS / us.length));
-    for (const u of us) { const face = {}; for (const lv of [1, 2, 3]) { const copies = new Set(), first = []; for (let v = 1; v <= S; v++) { let r; try { r = build(id, lv, u, v); } catch (e) { ok(false, `${id}~${u} L${lv} v${v}: ${e.message}`); continue; } built++; const c = checkPage(id, lv, u, v, r.bodyHtml, r.extraPages, T); if (v <= 5) copies.add(norm(cheerio.load(r.bodyHtml).root().text()) + c.keys.join('')); if (v <= 2) first.push(c); if (v === 1) face[lv] = norm(cheerio.load(r.bodyHtml).root().text()); }
+    for (const u of us) { const face = {}; for (const lv of [1, 2, 3]) { const copies = new Set(), first = []; for (let v = 1; v <= S; v++) { let r; try { r = build(id, lv, u, v); } catch (e) { ok(false, `${id}~${u} L${lv} v${v}: ${e.message}`); continue; } built++; const c = checkPage(id, lv, u, v, r.bodyHtml, r.extraPages, T, r.meta.keys); if (v <= 5) copies.add(norm(cheerio.load(r.bodyHtml).root().text()) + c.keys.join('')); if (v <= 2) first.push(c); if (v === 1) face[lv] = norm(cheerio.load(r.bodyHtml).root().text()); }
       ok(copies.size === 5, `${id}${u ? '~' + u : ''} L${lv}: only ${copies.size} of five copies differ`); if (first.length === 2) { const q = sameOrder(first[0], first[1]); ok(!q.length, `${id}${u ? '~' + u : ''} L${lv}: copies 1 and 2 have the right options at the same places (${q})`); ok(OPEN.has(`${id}|${lv}`) || first[0].keys.join() !== first[1].keys.join(), `${id} L${lv}: copies 1 and 2 have the same key`); } }
       ok(new Set(Object.values(face)).size === 3, `${id}: two levels alike`); } }
   if (WRITE_LEX) { fs.writeFileSync(LEXF, JSON.stringify([...LEX].sort((a, b) => a.localeCompare(b, 'fr'))).replace(/((?:"[^"]*",){20})/g, '$1\n') + '\n'); console.log(`word list written: ${LEX.size} words`); }
@@ -202,7 +225,7 @@ const sameOrder = (a, b) => Object.keys(a.pos).filter((f) => a.pos[f].length >= 
 
   let poisons = 0, killed = 0, controls = 0, clean = 0;
   const judge = (name, fn, re) => { sink = []; fn(); const got = sink; sink = null; if (re === null) { controls++; if (!got.length) clean++; else { fails++; console.log(`FAIL control ${name}: ${got[0]}`); } } else { poisons++; if (got.some((m) => re.test(m))) killed++; else { fails++; console.log(`FAIL poison not killed: ${name}${got.length ? ' (' + got[0] + ')' : ''}`); } } };
-  const poisoned = (id, lv, u, mut) => { const r = build(id, lv, u, 1), $ = cheerio.load(r.bodyHtml, null, false); let ex = r.extraPages; if (mut) { const x = mut($); if (x) ex = x; } checkPage(id, lv, u, 1, $.html(), ex, null); };
+  const poisoned = (id, lv, u, mut) => { const r = build(id, lv, u, 1), $ = cheerio.load(r.bodyHtml, null, false); let ex = r.extraPages; if (mut) { const x = mut($, r); if (x) ex = x; } checkPage(id, lv, u, 1, $.html(), ex, null, r.meta.keys); };
   if (!NO_POISON && !ONLY.length) {
     for (const id of IDS) for (const lv of [1, 2, 3]) judge(`${id} L${lv}`, () => poisoned(id, lv, unitsOf(id)[0]), null);
     const P = (n, id, lv, u, mut, re) => judge(n, () => poisoned(id, lv, u, mut), re);
@@ -230,9 +253,16 @@ const sameOrder = (a, b) => Object.keys(a.pos).filter((f) => a.pos[f].length >= 
     P('a question called an order', 'G2-062', 2, null, ($) => { const e = $('[data-fr-calc^="type:"]').first(); e.attr('data-fr-calc', `type:Tu viens ?`); e.attr('data-c3-key', 'impérative'); }, /question or not/);
     P('a wrong silent letter', 'G2-643', 1, null, wrongKey('muette:', () => 'k'), /last letter/); P('a wrong gender', 'G2-639', 1, null, ($) => { const e = $('[data-fr-calc^="déterminant1:"]').first(); e.attr('data-fr-calc', 'déterminant1:' + (/^(un|le)$/.test(e.attr('data-c3-key')) ? 'pomme' : 'chapeau')); }, / is [mf]/);
     P('a wrong place in the dictionary', 'G3-772', 2, null, wrongKey('ordre:', (k) => String(Number(k) % 4 + 1)), /order of the dictionary/); P('a wrong next letter', 'G3-772', 1, null, calcTo('après:', /:.*$/, ':z'), /next letter/);
-    P('a wrong time', 'G3-261', 1, null, calcTo('temps:', /:.*$/, ':Le chat dort.'), /time of the verb|^$/); P('a subject that is not there', 'G3-661', 1, null, calcTo('sujet:', /:.*$/, ':Papa chante.'), /not in the sentence/);
+    P('a wrong time', 'G3-261', 1, null, calcTo('temps:', /:.*$/, ':Le chat dort.'), /time of the verb|^$/); P('a subject that is not there', 'G3-661', 1, null, calcTo('sujet:', /:.*$/, ':Papa chante.'), /not in the sentence|before its verb/);
+    P('a wrong row letter', 'G2-920', 3, null, ($, r) => { r.meta.keys[0][2] = 'h'; }, /carries the letter/); P('the letter of the last row', 'G2-059', 3, 'futur-etre-avoir', ($, r) => { const k = r.meta.keys.find((q) => q[2] && /^3/.test(q[0])); k[2] = k[2] === 'd' ? 'a' : 'd'; }, /carries the letter/);
+    P('the odd sentence on another row of the teacher page', 'G2-059', 3, 'futur-verbes-en-er', ($, r) => r.extraPages.map((p) => ({ ...p, bodyHtml: p.bodyHtml.replace(/Exercice 3 : [a-d]\)/, 'Exercice 3 : z)') })), /names another row/); P('the advice of another tense', 'G2-059', 3, 'futur-verbes-en-er', ($, r) => r.extraPages.map((p) => ({ ...p, bodyHtml: p.bodyHtml.replace('-ront', '-aient') })), /another tense/);
+    P('an odd sentence that is not odd', 'G2-059', 3, 'imparfait-verbes-en-er', calcTo('intrus:', 'imparfait', 'futur'), /that is not futur/);
+    P('a subject after its verb', 'G3-661', 2, null, ($) => { const e = $('[data-fr-calc^="sujet:"]').first(); e.attr('data-fr-calc', 'sujet:Sous le lit dort un gros chien.'); e.attr('data-c3-key', 'un gros chien'); }, /before its verb/);
+    P('a letter that does not decide', 'G3-772', 3, null, calcTo('ordre:', /:.*:/, ':montagne,mordre,mouche,moulin:'), /does not decide/); P('an order with its s', 'G2-062', 3, null, wrongKey('question et ordre:', (k) => k.replace(/ \p{L}+( [^?]*)$/u, ' Ranges$1')), /without its/);
+    P('an odd one out that is a verb too', 'G2-055', 2, null, ($) => { const e = $('[data-fr-calc^="intrus:"]').first(); e.attr('data-fr-calc', 'intrus:marcher+clocher+aider'); e.attr('data-c3-key', 'clocher'); }, /looks like a verb/); P('a word a girl spells differently', 'G2-053', 3, 'mots', ($) => { $('[data-fr-calc^="dictée:"]').attr('data-c3-key', 'Je suis presque arrivé.'); }, /a girl writes/);
+    P('a knife without an adult', 'G2-740', 1, null, ($) => { $('[data-dk]').append('<span class="fr-t">Couper les citrons propres en deux.</span>'); }, /without an adult/);
     P('an item twice', 'G2-054', 1, null, ($) => { const e = $('[data-fr-calc^="quel:"]').first(), c = e.parent(); c.after($.html(c)); }, /same item twice/);
-    judge('tell of place', () => tells({ pos: { x: [900, 50, 50] }, len: {} }), /tell/); judge('tell of length', () => tells({ pos: {}, len: { x: [800, 1000] } }), /only longest/); judge('no tell', () => tells({ pos: { x: [340, 330, 330] }, len: { x: [300, 1000] } }), null);
+    judge('a short description', () => descOk('x', 'Fiche.'), /a description of/); judge('tell of place', () => tells({ pos: { x: [900, 50, 50] }, len: {} }), /tell/); judge('tell of length', () => tells({ pos: {}, len: { x: [800, 1000] } }), /only longest/); judge('no tell', () => tells({ pos: { x: [340, 330, 330] }, len: { x: [300, 1000] } }), null);
     judge('the same order in two copies', () => ok(!sameOrder({ pos: { a: [0, 1, 2, 0] } }, { pos: { a: [0, 1, 2, 0] } }).length, 'same places'), /same places/); judge('two orders', () => ok(!sameOrder({ pos: { a: [0, 1, 2, 0] } }, { pos: { a: [1, 1, 2, 0] } }).length, 'same places'), null);
   }
 

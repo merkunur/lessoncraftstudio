@@ -1,6 +1,6 @@
 /**
  * _sv-world-2-pages-no.js: the register of the NO, teknik and idrott pages of batch sv-world-2 (Swedish årskurs 2). NATIVE: type
- * ids that exist and get a Swedish page of their own. NEW: types that no language had (G2-016 to G2-026).
+ * ids that exist and get a Swedish page of their own. NEW: types that no language had (G2-016 to G2-026 and G2-036).
  */
 'use strict';
 const P = (mode, title, l1, l2, l3, full, short, print) => ({ mode, title, lv: [l1, l2, l3], full, short, print });
@@ -11,7 +11,7 @@ const NATIVE = {
     'Barnen lär sig skillnaden mellan bakterier och virus, sorterar det som sprider och det som stoppar smitta och får veta vad ett vaccin gör i kroppen.', 'Bakterier, virus och vad ett vaccin gör.'),
   'G2-884': P('skydda', 'Var rädd om dina sinnen', 'Vad skyddar dig? Dra streck. Rita något som skyddar ögon eller öron.', 'Vad skyddar dig? Dra streck. Är det bra för sinnena? Kryssa.', 'Kryssa i båda delarna. Skriv vad du gör när musiken är för hög.',
     'Barnen kopplar ihop hörselkåpor, solglasögon, cykelhjälm och grytvante med rätt situation och tänker på hur de tar hand om ögon och öron.', 'Skydda syn, hörsel och andra sinnen.'),
-  'G2-605': P('maabra', 'Må bra på tre sätt: kroppen, tankarna, kompisarna', 'Vad är det mest bra för? Kryssa. Välj en sak som du vill göra i dag.', 'Vad är det mest bra för? Kryssa. Välj en sak och skriv färdigt.', 'Vad är det mest bra för? Kryssa. Skriv en egen sak för varje del.',
+  'G2-605': P('maabra', 'Må bra på tre sätt: kroppen, tankarna, kompisarna', 'Vad är det bäst för? Kryssa. Välj en sak som du vill göra i dag.', 'Vad är det bäst för? Kryssa. Välj en sak och skriv färdigt.', 'Vad är det bäst för? Kryssa. Skriv en egen sak för varje del.',
     'Barnen sorterar vanor som är bra för kroppen, för tankarna och för kompisarna, väljer en sak att göra i dag och hittar på egna förslag.', 'Vanor för kropp, tankar och vänner.', 'Må bra på tre sätt'),
   'G2-803': P('naring', 'Vad ger maten oss?', 'Läs rutan. Vad har maten mycket av? Kryssa. Rita en lunch.', 'Läs rutan. Vad har maten mycket av? Kryssa. Svara på frågan.', 'Vad har maten mycket av? Kryssa. Rita en lunch ur tre grupper.',
     'Barnen lär sig att kolhydrater ger energi, att protein bygger muskler och att vitaminer behövs, sorterar mat i tre grupper och ritar en lunch.', 'Kolhydrater, protein och vitaminer i maten.'),
@@ -19,7 +19,7 @@ const NATIVE = {
     'Barnen ser hur smör, choklad och is smälter när de blir varma och stelnar när de blir kalla, ritar försöket och jämför med det som aldrig går tillbaka.', 'Smälta och stelna, fram och tillbaka.'),
   'G2-902': P('termo', 'Läs av termometern: plusgrader och minusgrader', 'Hur många grader är det? Kryssa. Titta ute och rita vädret.', 'Läs av och skriv graderna. Vad är kallast och varmast? Kryssa.', 'Färglägg termometrarna. Skriv talen från kallast till varmast.',
     'Barnen läser av termometrar med grader över och under noll, skriver talen, ordnar dem från kallast till varmast och räknar ut skillnaden.', 'Läsa av grader Celsius.', 'Läs av termometern:|plus och minus'),
-  'G1-631': P('spegel', 'Spegeln studsar ljuset', 'Vilken spegel skickar ljuset till stjärnan? Kryssa. Pröva och rita.', 'Vilken spegel skickar ljuset till stjärnan? Kryssa. Stämmer det? Kryssa.', 'Vilken spegel passar? Kryssa. Rita ljusets väg och skriv.',
+  'G1-631': P('spegel', 'Ljuset studsar i spegeln', 'Vilken spegel skickar ljuset till stjärnan? Kryssa. Pröva och rita.', 'Vilken spegel skickar ljuset till stjärnan? Kryssa. Stämmer det? Kryssa.', 'Vilken spegel passar? Kryssa. Rita ljusets väg och skriv.',
     'Barnen följer ljuset från ficklampan till spegeln, väljer den spegel som skickar ljuset till stjärnan och prövar sedan själva med en spegel.', 'Hur en spegel skickar ljuset vidare.'),
   'G1-628': P('burk', 'Burktelefonen: hör du mig?', 'När hör man bäst? Kryssa. Pröva er telefon och rita den.', 'Skriv 1, 2 och 3 och gör telefonen. Stämmer det? Kryssa.', 'Pröva tre långa snören. Kryssa. Skriv varför snöret ska vara spänt.',
     'Barnen gör en telefon av två pappersmuggar och ett snöre, prövar när ljudet går fram och när det stannar och mäter hur långt snöret är.', 'Undersöka hur ljud går genom ett snöre.', 'Burktelefonen:|hör du mig?'),
@@ -48,6 +48,9 @@ const NEW = {
   'G2-016': N('forest-berries', 'plants', '2:forest-berries', 'sv-science-16', SC, 'Know five wild berries by their leaves and the place where they grow, and the two that are left alone', ['Berries of the Forest: Bilberry, Lingonberry and Cloudberry', 'What is the berry called? Draw lines. Which one is poisonous? Tick.', 'Where does the berry grow? Draw lines. Which two are poisonous? Tick.', 'Read the clues and tick. Write how to tell bilberries and baneberries apart.'],
     P('bar', 'Skogens bär: blåbär, lingon, hjortron – och de vi låter vara', 'Vad heter bäret? Dra streck. Vilken är giftig? Kryssa.', 'Var växer bäret? Dra streck. Vilka två är giftiga? Kryssa.', 'Läs ledtrådarna och kryssa. Skriv hur blåbär och trolldruva skiljer sig åt.',
       'Barnen lär sig känna igen blåbär, lingon, hjortron, hallon och smultron på bladen och platsen och vilka två växter i skogen som är giftiga.', 'Känna igen bär i skogen.', 'Skogens bär|och de vi låter vara')),
+  'G2-036': N('fits-its-place', 'science-match', '2:habitats-adaptations', 'sv-science-36', SC, 'Say how feet, fur and beak help Swedish animals in the place where they live', ['Made for Its Place: Feet, Fur and Beaks', 'What can the animal do? Draw lines. Which hare is hardest to see? Tick.', 'Feet, fur or beak: what helps the animal most? Tick. Finish the sentence.', 'Which animal is it? Tick. Invent an animal for the place and write why it fits.'],
+    P('plats', 'Anpassad till sin plats: fötter, päls och näbb', 'Vad kan djuret göra? Dra streck. Vilken hare är svårast att se? Kryssa.', 'Vad hjälper djuret: fötterna, pälsen eller näbben? Kryssa. Skriv färdigt.', 'Vilket djur är det? Kryssa. Hitta på ett djur som passar på platsen. Skriv.',
+      'Barnen tar reda på hur fötter, päls och näbb hjälper ekorren, skogsharen, mullvaden, korsnäbben och andra svenska djur där de bor.', 'Djurens fötter, päls och näbb.', 'Anpassad till sin plats:|fötter, päls och näbb')),
   'G2-017': N('animal-signs-in-the-forest', 'science-match', '2:animal-signs-in-the-forest', 'sv-science-17', SC, 'Read gnawed cones, holes and droppings and tell which animal has been there', ['Who Was Here? Gnawed Cones and Other Signs', 'Who has been here? Draw lines. Draw a sign that you found.', 'Read. Who left the sign? Draw lines. Look for signs outdoors.', 'Read and tick who it was. Write how to tell the cones apart.'],
     P('spar', 'Vem har varit här? Gnagda kottar och andra spår', 'Vem har varit här? Dra streck. Rita ett spår som du har hittat.', 'Läs. Vem har lämnat spåret? Dra streck. Leta efter spår ute.', 'Läs och kryssa vem det var. Skriv hur du skiljer kottarna åt.',
       'Barnen läser spår i skogen: gnagda kottar, hackade kottar, spillning och ett bävergnagt träd, och tar reda på vilket djur som har varit där.', 'Läsa djurens spår i skogen.', 'Vem har varit här?|Kottar och andra spår')),

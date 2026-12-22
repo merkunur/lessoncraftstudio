@@ -208,7 +208,6 @@ module.exports = {
   "taxi": ["t:t a:a x:ks i:i",9],
   "kiwi": ["k:k i:ii w:v i:i",9],
   "xylofon": ["x:s y:y l:l o:o f:f ˈo:oo n:n",9],
-  "zebra": ["z:s e:e b:b r:r a:a",9],
   "tog": ["t:t o:åå g:g",10],
   "lam": ["l:l a:a m:m",10],
   "kam": ["k:k a:a m:m",10],

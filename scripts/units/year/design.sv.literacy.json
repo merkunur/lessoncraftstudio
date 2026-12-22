@@ -44,13 +44,13 @@
           },
           {
             "new": true,
-            "title": "Hjärteorden och, jag, är och det",
+            "title": "Hjärtorden och, jag, är och det",
             "objective": "Eleverna lär sig läsa och, jag, är och det som helhet, ser vilken del av ordet som inte låter som det stavas och hittar orden i korta meningar.",
             "standard": "SV.1-3.1.1",
             "days": 2,
-            "tool": "Hjärteord",
+            "tool": "Hjärtord",
             "source": "new",
-            "page": "Bladet visar de fyra orden i ljudrutor med ett hjärta över den del som lärs utantill (och, som uttalas å eller ock, g i jag och t i det, som inte hörs, och ä i är, som ännu inte är införd). Eleven läser, spårar och skriver varje ord och färglägger sedan rutorna där ordet står i ett rutnät med tolv blandade ord. Nivå 1: ett ord i taget; nivå 2: alla fyra orden blandade i rutnätet; nivå 3: eleven läser korta meningar av införda bokstäver och hjärteord (Det är ris. Jag och Mia.) och stryker under hjärteorden.",
+            "page": "Bladet visar de fyra orden i ljudrutor med ett hjärta över den del som lärs utantill (och, som uttalas å eller ock, g i jag och t i det, som inte hörs, och ä i är, som ännu inte är införd). Eleven läser, spårar och skriver varje ord och färglägger sedan rutorna där ordet står i ett rutnät med tolv blandade ord. Nivå 1: ett ord i taget; nivå 2: alla fyra orden blandade i rutnätet; nivå 3: eleven läser korta meningar av införda bokstäver och hjärtord (Det är ris. Jag och Mia.) och stryker under hjärtorden.",
             "placed": "1:tricky-words-said-was-of-could#och-jag-ar-och-det"
           },
           {
@@ -61,7 +61,7 @@
             "days": 2,
             "tool": "Ljudtavla",
             "source": "new",
-            "page": "Bladet är en läsmatta med tolv ord som bara innehåller s, o, l, a, r, i och m (sol, ris, ros, mor, lim, sil, ram, lama, Mia, Ola, rosa, mos). Eleven läser orden högt för en kompis, kryssar en ruta för varje läsning och drar sedan streck från sex av orden till rätt bild. Nivå 1: ord med tre ljud; nivå 2: även ord med fyra ljud; nivå 3: korta meningar med orden och hjärteorden (Det är ris. Jag och Ola.) som eleven läser och ritar.",
+            "page": "Bladet är en läsmatta med tolv ord som bara innehåller s, o, l, a, r, i och m (sol, ris, ros, mor, lim, sil, ram, lama, Mia, Ola, rosa, mos). Eleven läser orden högt för en kompis, kryssar en ruta för varje läsning och drar sedan streck från sex av orden till rätt bild. Nivå 1: ord med tre ljud; nivå 2: även ord med fyra ljud; nivå 3: korta meningar med orden och hjärtorden (Det är ris. Jag och Ola.) som eleven läser och ritar.",
             "placed": "K:word-picture-match#de-forsta-orden"
           },
           {
@@ -152,24 +152,24 @@
           },
           {
             "new": true,
-            "title": "Hjärteorden de, som, på och till",
+            "title": "Hjärtorden de, som, på och till",
             "objective": "Eleverna lär sig läsa de, som, på och till som helhet, ser vilken del som inte låter som den stavas och läser orden i meningar.",
             "standard": "SV.1-3.1.1",
             "days": 2,
-            "tool": "Hjärteord",
+            "tool": "Hjärtord",
             "source": "new",
-            "page": "Bladet visar de fyra orden i ljudrutor med hjärta över den del som lärs utantill (de som uttalas dom, o i som som låter som å, p i på som ännu inte är införd och dubbel-l i till). Eleven läser, spårar och skriver orden och fyller sedan i rätt hjärteord i meningar med bild (Ola står på en sten. De är ute. Lisa tar en ros till mor.). Nivå 1: ett ord i taget; nivå 2: välja rätt hjärteord i meningarna; nivå 3: skriva hjärteorden ur minnet efter diktamen.",
+            "page": "Bladet visar de fyra orden i ljudrutor med hjärta över den del som lärs utantill (de som uttalas dom, o i som som låter som å, p i på som ännu inte är införd och dubbel-l i till). Eleven läser, spårar och skriver orden och fyller sedan i rätt hjärtord i meningar med bild (Ola står på en sten. De är ute. Lisa tar en ros till mor.). Nivå 1: ett ord i taget; nivå 2: välja rätt hjärtord i meningarna; nivå 3: skriva hjärtorden ur minnet efter diktamen.",
             "placed": "1:tricky-words-said-was-of-could#de-som-pa-och-till"
           },
           {
             "new": true,
             "title": "Läsa meningar med stor bokstav och punkt",
-            "objective": "Eleverna läser korta meningar av ljudningsbara ord och hjärteord, ser att en mening börjar med stor bokstav och slutar med punkt och skriver av en mening rätt.",
+            "objective": "Eleverna läser korta meningar av ljudningsbara ord och hjärtord, ser att en mening börjar med stor bokstav och slutar med punkt och skriver av en mening rätt.",
             "standard": "SV.1-3.1.6",
             "days": 2,
             "tool": "Läsbågar",
             "source": "new",
-            "page": "Bladet har sex korta meningar med bild som bara innehåller införda bokstäver och hjärteord (Lisa tar en ros. Nils är sur. Ola står på en sten. Mor får en fin ros.). Nivå 1: eleven läser meningen och drar streck till rätt bild; nivå 2: eleven ringar in den stora bokstaven och punkten i varje mening och skriver av en mening; nivå 3: meningarna saknar stor bokstav och punkt och eleven skriver dem rätt.",
+            "page": "Bladet har sex korta meningar med bild som bara innehåller införda bokstäver och hjärtord (Lisa tar en ros. Nils är sur. Ola står på en sten. Mor får en fin ros.). Nivå 1: eleven läser meningen och drar streck till rätt bild; nivå 2: eleven ringar in den stora bokstaven och punkten i varje mening och skriver av en mening; nivå 3: meningarna saknar stor bokstav och punkt och eleven skriver dem rätt.",
             "placed": "K:capital-letter"
           }
         ]
@@ -287,13 +287,13 @@
           },
           {
             "new": true,
-            "title": "Hjärteorden med, vad, hon, mig och dig",
+            "title": "Hjärtorden med, vad, hon, mig och dig",
             "objective": "Eleverna lär sig läsa med, vad, hon, mig och dig som helhet, ser vilken del som inte låter som den stavas och använder orden när de läser och skriver meningar.",
             "standard": "SV.1-3.1.1",
             "days": 2,
-            "tool": "Hjärteord",
+            "tool": "Hjärtord",
             "source": "new",
-            "page": "Bladet visar de fem orden i ljudrutor med hjärta över den del som lärs utantill (d i med och vad som ofta inte hörs, det korta o i hon och mig och dig som uttalas mej och dej). Eleven läser, spårar och skriver orden och fyller sedan i rätt ord i sex meningar med bild. Nivå 1: två ord i taget; nivå 2: alla fem orden i meningarna; nivå 3: eleven skriver en egen mening med två av hjärteorden.",
+            "page": "Bladet visar de fem orden i ljudrutor med hjärta över den del som lärs utantill (d i med och vad som ofta inte hörs, det korta o i hon och mig och dig som uttalas mej och dej). Eleven läser, spårar och skriver orden och fyller sedan i rätt ord i sex meningar med bild. Nivå 1: två ord i taget; nivå 2: alla fem orden i meningarna; nivå 3: eleven skriver en egen mening med två av hjärtorden.",
             "placed": "1:tricky-words-said-was-of-could#med-vad-hon-mig-och-dig"
           },
           {
@@ -304,7 +304,7 @@
             "days": 2,
             "tool": "Läsbågar",
             "source": "new",
-            "page": "Bladet har en text på fem till sju meningar som byggarna skriver på svenska och som bara innehåller införda bokstäver och hjärteord (till exempel om Vera som tar en tur med sin häst), med bågar under orden som hör ihop, tre läsrutor att kryssa i, en för varje läsning, och två frågor med bildsvar. Nivå 1: tre meningar med bågar; nivå 2: sex meningar med bågar; nivå 3: sex meningar utan bågar och en fråga som eleven besvarar med en egen mening.",
+            "page": "Bladet har en text på fem till sju meningar som byggarna skriver på svenska och som bara innehåller införda bokstäver och hjärtord (till exempel om Vera som tar en tur med sin häst), med bågar under orden som hör ihop, tre läsrutor att kryssa i, en för varje läsning, och två frågor med bildsvar. Nivå 1: tre meningar med bågar; nivå 2: sex meningar med bågar; nivå 3: sex meningar utan bågar och en fråga som eleven besvarar med en egen mening.",
             "placed": "K:read-decodable-text"
           },
           {
@@ -349,12 +349,12 @@
           {
             "new": true,
             "title": "Läsa en kort berättelse",
-            "objective": "Eleverna läser en kort berättelse med införda bokstäver och hjärteord, svarar på frågor vars svar står i texten och berättar vad de tyckte om slutet.",
+            "objective": "Eleverna läser en kort berättelse med införda bokstäver och hjärtord, svarar på frågor vars svar står i texten och berättar vad de tyckte om slutet.",
             "standard": "SV.1-3.1.2",
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en berättelse på åtta till tio meningar som byggarna skriver på svenska av ljudningsbara ord och hjärteord, med en bild, och fyra frågor (Vem? Var? Vad hände? Hur slutade det?) där eleven ringar in svaret bland tre bilder eller skriver det. Sist ringar eleven in ett ansikte och skriver ett ord om vad hen tyckte om slutet. Nivå 1: sex meningar och bildsvar; nivå 2: tio meningar och bildsvar; nivå 3: tio meningar och svar som eleven skriver själv.",
+            "page": "Bladet har en berättelse på åtta till tio meningar som byggarna skriver på svenska av ljudningsbara ord och hjärtord, med en bild, och fyra frågor (Vem? Var? Vad hände? Hur slutade det?) där eleven ringar in svaret bland tre bilder eller skriver det. Sist ringar eleven in ett ansikte och skriver ett ord om vad hen tyckte om slutet. Nivå 1: sex meningar och bildsvar; nivå 2: tio meningar och bildsvar; nivå 3: tio meningar och svar som eleven skriver själv.",
             "placed": "1:story-key-details"
           }
         ]
@@ -410,11 +410,11 @@
           },
           {
             "new": true,
-            "title": "Hjärteorden kom, hade, dem, mycket, också och någon",
+            "title": "Hjärtorden kom, hade, dem, mycket, också och någon",
             "objective": "Eleverna lär sig läsa kom, hade, dem, mycket, också och någon som helhet, ser vilken del som inte låter som den stavas och använder orden i egna meningar.",
             "standard": "SV.1-3.1.1",
             "days": 2,
-            "tool": "Hjärteord",
+            "tool": "Hjärtord",
             "source": "new",
             "page": "Bladet visar de sex orden i ljudrutor med hjärta över den del som lärs utantill (o i kom och också och e i dem, som alla låter som å, det korta a i hade, ck i mycket, som ännu inte är infört, och det sista t i mycket och g i någon, som oftast inte hörs). Eleven läser, spårar och skriver orden och ritar en bild till en mening med vart och ett. Nivå 1: tre ord; nivå 2: alla sex orden; nivå 3: eleven skriver orden ur minnet efter diktamen och en egen mening med två av dem.",
             "placed": "1:tricky-words-said-was-of-could#kom-hade-dem-mycket-ocksa-och-nagon"

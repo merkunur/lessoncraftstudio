@@ -37,7 +37,7 @@ const signSay = (id, s) => `Ligne ${SIGNW[id]} : ${s}`;
 const signs = (n, ctx, key) => SV.signsFor(n, ctx, key);
 
 /* ---------------------------------------------------------------- pictures: a library picture, or a drawing "d:<kind>-<id>" */
-const DRAWN = { voix: FA.voix, jour: FA.jour, txt: FA.txt, tool: FA.tool, wr: FA.written, step: FA.step, actor: FA.actor, head: FA.HEAD, trou: (id, px) => FA.trou(id.split('.')[0], id.split('.')[1], px), princesse: (id, px) => FA.princesse(px), lit: (id, px) => FA.lit(px), ...Object.fromEntries(['mamie', 'papi', 'maman', 'rouge', 'herbe'].map((k) => [k, (id, px) => FA.gens(k, px)])), gens: (id, px) => FA.gens('maman', px), hutte: (id, px) => FA.svg(px, px, '0 0 100 100', FA.hut(id, 14, 88, 0.8)) };
+const DRAWN = { voix: FA.voix, jour: FA.jour, txt: FA.txt, tool: FA.tool, wr: FA.written, step: FA.step, actor: FA.actor, head: FA.HEAD, chose: FA.chose, trou: (id, px) => FA.trou(id.split('.')[0], id.split('.')[1], px), princesse: (id, px) => FA.princesse(px), lit: (id, px) => FA.lit(px), ...Object.fromEntries(['mamie', 'papi', 'maman', 'rouge', 'herbe'].map((k) => [k, (id, px) => FA.gens(k, px)])), gens: (id, px) => FA.gens('maman', px), hutte: (id, px) => FA.svg(px, px, '0 0 100 100', FA.hut(id, 14, 88, 0.8)) };
 const pic = (p, px, attrs = '') => { const m = /^d:(\w+)-(.*)$/.exec(p); return m ? `<div data-svk-drawn="${esc(p)}" style="line-height:0;flex-shrink:0"${attrs ? ' ' + attrs : ''}>${DRAWN[m[1]](m[2], px)}</div>` : SV.pic(p, px, attrs); };
 /** [word, picture] -> an option; a scene "s:<id>" fills its cell */
 const isScene = (p) => /^s:/.test(p);

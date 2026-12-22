@@ -85,7 +85,7 @@ function forms(v, p, tense) {
 const EIGHT = ['faire', 'dire', 'aller', 'venir', 'voir', 'prendre', 'pouvoir', 'vouloir'], TENSES = ['présent', 'imparfait', 'futur', 'passé composé'];
 const FEMALE = /^(elle|elles|la|une|zoé|léa|lina|mamie|maman|ma|ta|sa|cette|mes (sœurs|cousines|tantes)|les (filles|cousines|sœurs|voisines))( |$)/i;
 /** the feminine of an adjective, the rule of lit-2 and the words in -f */
-const fem = (a) => (/f$/.test(a) ? a.replace(/f$/, 've') : fem0(a));
+const fem = (a) => (a === 'épais' ? 'épaisse' : /f$/.test(a) ? a.replace(/f$/, 've') : fem0(a));
 /** the plural of a noun or an adjective by the rules of the year */
 const plur = (w) => (/[sxz]$/.test(w) ? w : /(eau|eu)$/.test(w) && w !== 'bleu' ? w + 'x' : /al$/.test(w) ? w.replace(/al$/, 'aux') : /^(bijou|caillou|chou|genou|hibou|joujou|pou)$/.test(w) ? w + 'x' : w + 's');
 const ETRE = /^(all|arriv|part|entr|rentr|sort|mont|tomb|ven|n|rest|descend|reven|dev)(é|i|u|en|enu)?e?s?$/;
@@ -129,6 +129,7 @@ function keyCheck(where, id, calc, key, opts, $it, $, root, unit) {
   else if (id === 'G3-656' && k === 'auxiliaire') { const pt = words(rest.split(/___|\]/)[1] || '').find((w) => /(é|ée|és|ées|i|is|it|u|us|ue|ues|ert)$/.test(w) && !/^(déjà|aussi|bien)$/.test(w)) || ''; if (pt) F(/^(suis|es|est|sommes|êtes|sont)$/.test(K) === ETRE.test(pt), `the auxiliary of ${pt}`); }
   else if (id === 'G3-653' && k === 'nom') { const w = K.split(' ').pop(), g = /(ment|age)$/.test(w) ? 'le|un|l’' : /(té|esse|eur|tion|ure|ie|ise|ance|ade|itude|ée)$/.test(w) ? 'la|une|l’' : '.*'; if (/^(le|la|un|une) /.test(K)) F(new RegExp(`^(${g})`).test(K), 'the gender of the suffix'); }
   else if (id === 'G3-451' && k === 'type' && K) F(/interrog/.test(K) === /\?$/.test(rest), 'question or not');
+  else if (id === 'G3-665' && k === 'repères') { const w = /« (.*?) »/.exec(rest)[1], inside = (o) => { const [a, b] = o.split(' – '); return alpha(a, w) < 0 && alpha(w, b) < 0; }; F(inside(K) && opts.filter(inside).length === 1, 'the pages that hold the word'); }
   else if (k === 'alphabet') F(K.split(', ').slice().sort(alpha).join() === K.split(', ').join(), 'the order of the dictionary');
   else if (id === 'G3-269' && k === 'genre') F((/documentaire/.test(K)) === /^\d/.test(rest), 'the shelf mark'); else if (id === 'G3-269' && k === 'ordre des cotes') { const l = K.split(' – '); F(l.slice().sort((a, b) => a.localeCompare(b, 'fr')).join() === l.join(), 'the order of the shelf'); }
   else if (id === 'G2-872' && k === 'muette' && /\[/.test(rest)) F(rest.includes(`[${K}]`), 'the silent letter');
@@ -145,7 +146,7 @@ function checkPage(id, lv, unit, v, html, extra, T) {
   const where = `${id}${unit ? '~' + unit : ''} L${lv} v${v}`, $ = cheerio.load(html, null, false), root = $('[data-dk]').first();
   ok(root.length === 1, `${where}: no page root`); ok(!$('[data-s1-slot]').length, `${where}: an open picture slot`);
   const all = norm($.root().text() + ' ' + $('[data-c3-opt]').map((i, e) => $(e).attr('data-c3-opt')).get().join(' ')); ok(!FORBID.test(all), `${where}: forbidden word ${(FORBID.exec(all) || [])[0]}`);
-  ok(!/undefined|NaN|\[object|\{[A-Z]+\}|\*\*/.test(all), `${where}: broken text`);
+  ok(!/undefined|NaN|\[object|\{[A-Z]+\}|\*\*/.test(all), `${where}: broken text`); ok(!/\[[^\]]{2,}\]/.test(all), `${where}: an answer in brackets`); if (id === 'G3-451' && lv === 1) ok($('[data-fr-calc^="signe"]').length === 3, `${where}: three boxes for the sign`);
   const T1 = (s, w) => { const m = TYPO.find(([re]) => re.test(s)); ok(!m, `${where}: ${m && m[1]}${w}: ${m && (m[0].exec(s) || { index: 0 }) && s.slice(Math.max(0, m[0].exec(s).index - 14), m[0].exec(s).index + 16)}`); };
   $('.fr-t, .fr-p').each((i, e) => { if ($(e).find('.fr-t, .fr-p').length) return; const s = $(e).text().replace(/[\u00ad\u2060]/g, '').replace(/\n/g, ' '); if (s.trim()) T1(s, ''); });
   $('[data-fr-read],[data-fr-whole]').each((i, e) => { const c = $(e).clone(); c.find('[data-fr-read]').remove(); c.find('br').replaceWith(' '); const s = (c.attr('data-fr-whole') || c.text()).replace(/[\u00a0\u202f]/g, ' ').replace(/[\u00ad\u2060]/g, ''); for (const w of s.match(/[\p{L}]+(?:-[\p{L}]+)*/gu) || []) { const l = w.toLowerCase(); if (WRITE_LEX) LEX.add(l); else ok(LEX.has(l), `${where}: « ${l} » is not in the word list of the batch (read it, then --lexicon)`); } });
@@ -205,6 +206,7 @@ const sameOrder = (a, b) => Object.keys(a.pos).filter((f) => a.pos[f].length >= 
     P('a straight apostrophe', 'G3-267', 1, null, ($) => { $('[data-dk]').append("<span class=\"fr-t\">l'ours</span>"); }, /straight/);
     P('a breaking space before ?', 'G3-267', 1, null, ($) => { $('[data-dk]').append('<span class="fr-t">Qui ?</span>'); }, /can break before/);
     P('no space before !', 'G3-267', 1, null, ($) => { $('[data-dk]').append('<span class="fr-t">Oui!</span>'); }, /no space before/);
+    P('an answer in brackets', 'G3-267', 1, null, ($) => { $('[data-dk]').append('<span>Il [est venu] hier.</span>'); }, /in brackets/); P('two pages hold the word', 'G3-665', 2, null, ($) => { const e = $('[data-fr-calc^="repères"]').first(); e.attr('data-fr-calc', 'repères:Je cherche « canal ».'); e.attr('data-c3-key', 'camion – canard'); e.find('[data-c3-opt]').each((i, o) => { $(o).attr('data-c3-opt', ['camion – canard', 'camion – capitaine', 'caneton – capitaine'][i]).attr('data-c3-right', i ? '0' : '1'); }); }, /hold the word/); P('a box is missing', 'G3-451', 1, null, ($) => { $('[data-fr-calc^="signe"]').first().remove(); }, /three boxes/);
     P('broken text', 'G3-267', 1, null, ($) => { $('[data-dk]').append('<span>undefined</span>'); }, /broken text/);
     P('no teacher page', 'G3-267', 1, null, () => [{ bodyHtml: '' }], /no teacher page/);
     P('a teacher page without key', 'G3-267', 1, null, () => [{ bodyHtml: 'x'.repeat(100) }], /without the key/);

@@ -21,7 +21,7 @@
  *   - Bokstavsverkstaden (letter-studio) and Magnetbokstäver (letter-tiles) model 1:letter-sound-intro already (F-4 de).
  *   - Bokstavsverkstaden now also models 1:handwriting-start-and-line: one letter on the country's own writing guide,
  *     the stroke order walked, the child traces from the start point in the stroke direction (free: letters, word).
- *   - Hjärteord (heart-words): its free shelf holds och, jag, det, de, dem, är, mig, dig, sig, vad; building and showing
+ *   - Hjärtord (heart-words): its free shelf holds och, jag, det, de, dem, är, mig, dig, sig, vad; building and showing
  *     the class's own words is free (only keeping them is not), so all four heart-word lessons stand on the free tier.
  *   - Diktamensbänken (dictation-desk): the free starter stage is the sound-boxes stage s1 (sol, ris, ros, mus, …).
  *   - Ljudrutor (sound-boxes) models K:segment-phonemes; its free stage s1 holds sol, and its blend bar joins the
@@ -102,22 +102,22 @@ const NEW_UNITS = [
     ] },
   { before: 'sv-1-sv-ljuda-stava', unit: { id: 'sv-1-sv-bokstaver-ljud-1', slug: 'bokstaver-och-ljud-s-o-l-a-r-i-m-ak-1', status: 'live', grade: '1', subject: 'literacy',
     title: 'Bokstäver och ljud: s, o, l, a, r, i och m', metaTitle: 'Svenska åk 1: Bokstäver och ljud – s, o, l, a, r, i och m',
-    metaDescription: 'Svenska åk 1: bokstäverna s, o, l, a, r, i och m, hjärteorden och, jag, är och det, de första orden att läsa och handstil. 5 lektioner, cirka tre veckor.', weeks: 3 },
+    metaDescription: 'Svenska åk 1: bokstäverna s, o, l, a, r, i och m, hjärtorden och, jag, är och det, de första orden att läsa och handstil. 5 lektioner, cirka tre veckor.', weeks: 3 },
     lessons: [
       F('s-o-l-och-a', 'G1-710', STUDIO, 'S, O, L och A: ljud man kan dra ut på'),
       F('r-i-och-m', 'G1-711', TILES, 'R, I och M'),
-      H('och-jag-ar-och-det', 'G1-712', 'Hjärteorden och, jag, är och det'),
+      H('och-jag-ar-och-det', 'G1-712', 'Hjärtorden och, jag, är och det'),
       R('K:word-picture-match#de-forsta-orden', ['G1-713'], 'Läsa de första orden: sol, ris och mor'),
       L('1:handwriting-start-and-line', ['G1-731'], STUDIO, { design: 'Handstil: börja rätt och följ skrivlinjen' }),
     ] },
   { before: 'sv-1-sv-ord-meningar', unit: { id: 'sv-1-sv-bokstaver-ljud-2', slug: 'bokstaver-och-ljud-n-e-t-u-f-a-ak-1', status: 'live', grade: '1', subject: 'literacy',
     title: 'Bokstäver och ljud: n, e, t, u, f och å', metaTitle: 'Svenska åk 1: Bokstäver och ljud – n, e, t, u, f och å',
-    metaDescription: 'Svenska åk 1: n, e, t, u, f och å, ord som börjar med två konsonanter, hjärteorden de, som, på och till samt stor bokstav och punkt. 5 lektioner, cirka tre veckor.', weeks: 3 },
+    metaDescription: 'Svenska åk 1: n, e, t, u, f och å, ord som börjar med två konsonanter, hjärtorden de, som, på och till samt stor bokstav och punkt. 5 lektioner, cirka tre veckor.', weeks: 3 },
     lessons: [
       F('n-e-och-t', 'G1-714', STUDIO, 'N, E och T'),
       R('1:blends-start', ['G1-715'], 'Två konsonanter i början: sten, tre och stol'),
       F('u-f-och-a', 'G1-716', TILES, 'U, F och Å'),
-      H('de-som-pa-och-till', 'G1-717', 'Hjärteorden de, som, på och till'),
+      H('de-som-pa-och-till', 'G1-717', 'Hjärtorden de, som, på och till'),
       R('K:capital-letter', ['G1-718'], 'Läsa meningar med stor bokstav och punkt'),
     ] },
   { before: 'sv-1-sv-ord-meningar', unit: { id: 'sv-1-sv-hoglasning-berattande', slug: 'hoglasning-boksamtal-och-berattande-ak-1', status: 'live', grade: '1', subject: 'literacy',
@@ -134,23 +134,23 @@ const NEW_UNITS = [
     ] },
   { before: 'sv-1-sv-ord-meningar', unit: { id: 'sv-1-sv-bokstaver-ljud-3', slug: 'bokstaver-och-ljud-k-a-v-h-j-d-ak-1', status: 'live', grade: '1', subject: 'literacy',
     title: 'Bokstäver och ljud: k, ä, v, h, j och d', metaTitle: 'Svenska åk 1: Bokstäver och ljud – k, ä, v, h, j och d',
-    metaDescription: 'Svenska åk 1: bokstäverna k, ä, v, h, j och d, hjärteorden med, vad, hon, mig och dig, en liten text att läsa med flyt och diktamen. 5 lektioner, cirka tre veckor.', weeks: 3 },
+    metaDescription: 'Svenska åk 1: bokstäverna k, ä, v, h, j och d, hjärtorden med, vad, hon, mig och dig, en liten text att läsa med flyt och diktamen. 5 lektioner, cirka tre veckor.', weeks: 3 },
     lessons: [
       F('k-a-och-v', 'G1-719', STUDIO, 'K, Ä och V'),
       F('h-j-och-d', 'G1-720', TILES, 'H, J och D'),
-      H('med-vad-hon-mig-och-dig', 'G1-721', 'Hjärteorden med, vad, hon, mig och dig'),
+      H('med-vad-hon-mig-och-dig', 'G1-721', 'Hjärtorden med, vad, hon, mig och dig'),
       R('K:read-decodable-text', ['G1-722'], 'Läsa en liten text med flyt'),
       L('1:spell-picture-words#diktamen', ['G1-723'], 'dictation-desk', { design: 'Diktamen: skriva ord som jag hör dem' }),
     ] },
   { after: 'sv-1-sv-ord-meningar', unit: { id: 'sv-1-sv-bokstaver-ljud-4', slug: 'bokstaver-och-ljud-g-y-p-b-o-och-de-ovanliga-ak-1', status: 'live', grade: '1', subject: 'literacy',
     title: 'Bokstäver och ljud: g, y, p, b, ö och de ovanliga', metaTitle: 'Svenska åk 1: Bokstäver och ljud – g, y, p, b, ö och de ovanliga',
-    metaDescription: 'Svenska åk 1: g, y, p, b och ö, de ovanliga c, x, z, w och q, att skilja b, d och p åt, sex hjärteord, alfabetet samt lång och kort vokal. 7 lektioner, cirka tre veckor.', weeks: 3 },
+    metaDescription: 'Svenska åk 1: g, y, p, b och ö, de ovanliga c, x, z, w och q, att skilja b, d och p åt, sex hjärtord, alfabetet samt lång och kort vokal. 7 lektioner, cirka tre veckor.', weeks: 3 },
     lessons: [
       F('g-y-och-p', 'G1-724', STUDIO, 'G, Y och P'),
       F('b-och-o', 'G1-725', TILES, 'B och Ö'),
       R('K:letter-identification#b-d-och-p', ['G1-726'], 'B, D och P: lätta att blanda ihop'),
       F('c-x-z-w-och-q', 'G1-727', STUDIO, 'C, X, Z, W och Q: de ovanliga bokstäverna'),
-      H('kom-hade-dem-mycket-ocksa-och-nagon', 'G1-728', 'Hjärteorden kom, hade, dem, mycket, också och någon'),
+      H('kom-hade-dem-mycket-ocksa-och-nagon', 'G1-728', 'Hjärtorden kom, hade, dem, mycket, också och någon'),
       // the alphabet a to ö with letters to fill in; copies 3 and 4, not the two the förskoleklass lesson hands out
       R('K:alphabet-order#alfabetet-fran-a-till-o', ['K-223'], 'Alfabetet från A till Ö', { prefer: ['bokstavskunskap-k223-3', 'bokstavskunskap-k223-4'] }),
       R('1:long-or-short-vowel', ['G1-729'], 'Lång eller kort vokal?'),

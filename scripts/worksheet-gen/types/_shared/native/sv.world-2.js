@@ -1,7 +1,7 @@
 /**
  * sv.world-2.js: the Swedish pages of NO, teknik, SO and idrott och hälsa for årskurs 2 (batch sv-world-2, Daily Teaching System,
  * 2026-12-22). Every page is a mode of _sv-world-2-modes-no.js or _sv-world-2-modes-so.js, laid out by _sv-world-2-kit.js, with
- * the bank data/sach/sv-world-2.js; the types that no language had are G2-016 to G2-035 (sv-world-2-new.js).
+ * the bank data/sach/sv-world-2.js; the types that no language had are G2-016 to G2-036 (sv-world-2-new.js).
  */
 'use strict';
 const K = require('./_sv-world-2-kit.js');

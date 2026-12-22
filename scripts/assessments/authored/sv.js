@@ -14,7 +14,7 @@ const WG = path.join(__dirname, '..', '..', 'worksheet-gen');
 const { solidSvg } = require(path.join(WG, 'types', '_shared', 'solids-k.js'));
 const INK = '#3A3530', TEAL = '#146B5E', LINE = '#C8BFAE', KEY = '#C9552E', LIGHT = '#A5CCC1';
 const { esc, pic, card, choose, pattern } = K;
-const EAR = K.EAR.replace(/width="24" height="24"/, 'width="30" height="30" style="display:block"');
+const EAR = K.EAR.replace(/width="\d+" height="\d+"/, 'width="30" height="30" style="display:block"');
 const TICK = '<svg width="42" height="42" viewBox="0 0 40 40" aria-label="stämmer"><circle cx="20" cy="20" r="18" fill="#E8F5EC" stroke="#2E8B57" stroke-width="3"/><path d="M11 21 L18 28 L30 13" fill="none" stroke="#2E8B57" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const CROSS = '<svg width="42" height="42" viewBox="0 0 40 40" aria-label="stämmer inte"><circle cx="20" cy="20" r="18" fill="#FBEAEA" stroke="#C0392B" stroke-width="3"/><path d="M13 13 L27 27 M27 13 L13 27" fill="none" stroke="#C0392B" stroke-width="5" stroke-linecap="round"/></svg>';
 
@@ -198,10 +198,11 @@ pin(Y('science-middle', MAT, 'K:shared-meal'), ['Vi skrapar', 'knuffas i kön'],
 pin(Y('science-end', 'sv-f-no-sma-forskare', 'K:scientist-tools'), ['Vad visar vilken sak', 'Ett måttband'], ['Hur mycket vatten', 'En linjal visar'], { type: 'K-896' });
 
 // ================================================================================ placement
+// four true statements in one form: one that is not true instead
+P['sv-f-so-trygg-ute-och-hemma|K:bullying-say-stop-help-tell'] = { type: 'K-808', seeds: 24, pickA: ['→ ställer sig bredvid$', 'har gjort fel'], pickB: ['hemligt', '→ berättar för en vuxen$'] };
 P['placement-letters-sounds|' + S + 'spraklekar|K:beginning-sounds'] = { type: 'K-221', cols: 2, instr: 'Säg vad bilderna heter. Ringa in den som börjar med samma ljud.',
   A: [sound('miscellaneous/house', 'Hus', [['classroom/book', 'bok'], [A + 'dog', 'hund'], ['toys/ball', 'boll']], 1), sound('around the house/key', 'Nyckel', [['weather/sun', 'sol'], [A + 'cat', 'katt'], ['body parts/nose', 'näsa']], 2), sound('vehicles/train', 'Tåg', [['vegetables/tomato', 'tomat'], ['forest creatures/bear', 'björn'], ['clothing/shoe', 'sko']], 0)],
   B: [sound('vegetables/cucumber', 'Gurka', [[A + 'pig', 'gris'], [A + 'fish', 'fisk'], ['miscellaneous/house', 'hus']], 0), sound('pets/mouse', 'Mus', [['toys/ball', 'boll'], ['around the house/key', 'nyckel'], ['space/moon', 'måne']], 2), sound('farm animals/cow', 'Ko', [['furniture/bed', 'säng'], [A + 'rabbit', 'kanin'], ['vehicles/boat', 'båt']], 1)] };
 P['placement-addition-subtraction-facts|sv-f-ma-sortera-dela-upp|K:combine-groups'] = { type: 'K-028', cols: 1, A: [together(A + 'cat', 3, 2, 3)], B: [together(F + 'apple', 2, 4, 3)] };
 
 module.exports = { P };
-                                                                                               

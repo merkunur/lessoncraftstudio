@@ -41,7 +41,7 @@ module.exports = batch('units-k-pennan', 'f', {
     Y('Pennan följer linjen hela vägen fram.', true),
     Y('Den här pilen pekar neråt.', false, UPP),
     Y('Det viktigaste är att bli klar först.', false),
-  ] },
+  ], write: [{ id: 'linjer', prompt: 'Rita ett streck, en sicksack, en våg och en cirkel.' }, { id: 'kryss', prompt: 'Rita ett kryss, en våg, en sicksack och en cirkel.' }] },
   'K-385': { items: [
     P('Vilket streck går rakt ner?', [L.ner, L.sida, L.sne]),
     P('Vilket streck går rakt åt sidan?', [L.sida, L.sne, L.ner]),

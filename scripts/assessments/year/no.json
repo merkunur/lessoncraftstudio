@@ -73,29 +73,29 @@
     },
     {
      "unit": "nok-flere-faerre-like-mange",
-     "lesson": "K:compare-groups#flere-faerre-like-mange-3",
-     "n": 5,
-     "title": "Hvilket tall er størst?",
-     "type": "K-606",
+     "lesson": "K:compare-groups#flere-faerre-like-mange",
+     "n": 2,
+     "title": "Flere eller færre?",
+     "type": "K-008",
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:compare-groups#flere-faerre-like-mange",
-       "n": 2,
-       "title": "Flere eller færre?",
-       "type": "K-008"
+       "lesson": "K:one-more-one-less",
+       "n": 4,
+       "title": "Én til, én færre",
+       "type": "K-443"
+      },
+      {
+       "lesson": "K:compare-groups#flere-faerre-like-mange-3",
+       "n": 5,
+       "title": "Hvilket tall er størst?",
+       "type": "K-606"
       },
       {
        "lesson": "K:compare-groups#flere-faerre-like-mange-2",
        "n": 3,
        "title": "Finn grupper med like mange",
        "type": "K-010"
-      },
-      {
-       "lesson": "K:one-more-one-less",
-       "n": 4,
-       "title": "Én til, én færre",
-       "type": "K-443"
       }
      ]
     },
@@ -360,41 +360,41 @@
      "n": 2,
      "title": "Flere eller færre?",
      "type": "K-008",
-     "rank": 2,
+     "rank": 1,
      "alts": [
+      {
+       "lesson": "K:compare-groups#flere-faerre-like-mange-3",
+       "n": 5,
+       "title": "Hvilket tall er størst?",
+       "type": "K-606"
+      },
       {
        "lesson": "K:compare-groups#flere-faerre-like-mange-2",
        "n": 3,
        "title": "Finn grupper med like mange",
        "type": "K-010"
-      },
-      {
-       "lesson": "K:one-more-one-less",
-       "n": 4,
-       "title": "Én til, én færre",
-       "type": "K-443"
       }
      ]
     },
     {
      "unit": "nok-flere-faerre-like-mange",
-     "lesson": "K:compare-groups#flere-faerre-like-mange-3",
-     "n": 5,
-     "title": "Hvilket tall er størst?",
-     "type": "K-606",
-     "rank": 1,
+     "lesson": "K:one-more-one-less",
+     "n": 4,
+     "title": "Én til, én færre",
+     "type": "K-443",
+     "rank": 2,
      "alts": [
+      {
+       "lesson": "K:compare-groups#flere-faerre-like-mange-3",
+       "n": 5,
+       "title": "Hvilket tall er størst?",
+       "type": "K-606"
+      },
       {
        "lesson": "K:compare-groups#flere-faerre-like-mange-2",
        "n": 3,
        "title": "Finn grupper med like mange",
        "type": "K-010"
-      },
-      {
-       "lesson": "K:one-more-one-less",
-       "n": 4,
-       "title": "Én til, én færre",
-       "type": "K-443"
       }
      ]
     }
@@ -504,23 +504,18 @@
     },
     {
      "unit": "no1-tallene-til-20",
-     "lesson": "1:tens-and-ones",
-     "n": 1,
-     "title": "Tallene 11 til 19: én tier og enere",
-     "type": "G1-564",
-     "rank": 1,
+     "lesson": "1:number-line-placement",
+     "n": 3,
+     "title": "Tallinja til 20",
+     "type": "G1-275",
+     "rank": null,
+     "placed": "At the end of 1. trinn the children place numbers to 20 on the number line; two small groups with a sign between them is a task of the autumn.",
      "alts": [
       {
-       "lesson": "1:number-line-placement",
-       "n": 3,
-       "title": "Tallinja til 20",
-       "type": "G1-275"
-      },
-      {
-       "lesson": "1:count-on-back-hops#tallene-til-20",
-       "n": 4,
-       "title": "Hopp langs tallinja",
-       "type": "G1-118"
+       "lesson": "1:tens-and-ones",
+       "n": 1,
+       "title": "Tallene 11 til 19: én tier og enere",
+       "type": "G1-564"
       },
       {
        "lesson": "1:compare-order-two-digit",
@@ -582,29 +577,18 @@
     },
     {
      "unit": "no1-regnefortellinger-til-20",
-     "lesson": "1:word-problems#regnefortellinger-til-20",
-     "n": 1,
-     "title": "Regnefortellinger til 10",
-     "type": "G1-240",
-     "rank": 1,
+     "lesson": "1:word-problems#regnefortellinger-til-20-3",
+     "n": 3,
+     "title": "Hvilken del mangler?",
+     "type": "G1-567",
+     "rank": null,
+     "placed": "At the end of 1. trinn the story reaches 20 (the drafter took the lesson with sums to 10).",
      "alts": [
-      {
-       "lesson": "1:word-problems#regnefortellinger-til-20-3",
-       "n": 3,
-       "title": "Hvilken del mangler?",
-       "type": "G1-567"
-      },
       {
        "lesson": "1:word-problems#regnefortellinger-til-20-5",
        "n": 5,
        "title": "Hvor mange flere? Hvor mange færre?",
        "type": "G1-511"
-      },
-      {
-       "lesson": "1:add-three-addends#regnefortellinger-til-20",
-       "n": 6,
-       "title": "Regnefortellinger med tre tall",
-       "type": "G1-570"
       }
      ]
     },
@@ -735,41 +719,41 @@
      "n": 1,
      "title": "Tallene 11 til 19: én tier og enere",
      "type": "G1-564",
-     "rank": 1,
+     "rank": 2,
      "alts": [
+      {
+       "lesson": "1:number-line-placement",
+       "n": 3,
+       "title": "Tallinja til 20",
+       "type": "G1-275"
+      },
       {
        "lesson": "1:count-on-back-hops#tallene-til-20",
        "n": 4,
        "title": "Hopp langs tallinja",
        "type": "G1-118"
-      },
-      {
-       "lesson": "1:compare-order-two-digit",
-       "n": 8,
-       "title": "Større, mindre eller lik?",
-       "type": "G1-114"
       }
      ]
     },
     {
      "unit": "no1-tallene-til-20",
-     "lesson": "1:number-line-placement",
-     "n": 3,
-     "title": "Tallinja til 20",
-     "type": "G1-275",
-     "rank": 2,
+     "lesson": "1:compare-order-two-digit",
+     "n": 8,
+     "title": "Større, mindre eller lik?",
+     "type": "G1-114",
+     "rank": 1,
      "alts": [
+      {
+       "lesson": "1:number-line-placement",
+       "n": 3,
+       "title": "Tallinja til 20",
+       "type": "G1-275"
+      },
       {
        "lesson": "1:count-on-back-hops#tallene-til-20",
        "n": 4,
        "title": "Hopp langs tallinja",
        "type": "G1-118"
-      },
-      {
-       "lesson": "1:compare-order-two-digit",
-       "n": 8,
-       "title": "Større, mindre eller lik?",
-       "type": "G1-114"
       }
      ]
     },
@@ -990,35 +974,18 @@
     },
     {
      "unit": "no2-addisjon-og-subtraksjon-til-100",
-     "lesson": "1:mental-math-to-100",
-     "n": 1,
-     "title": "Legg til og trekk fra hele tiere",
-     "type": "G1-558",
-     "rank": 1,
+     "lesson": "1:open-number-line#addisjon-og-subtraksjon-til-100",
+     "n": 6,
+     "title": "Pluss og minus på den tomme tallinja",
+     "type": "G2-500",
+     "rank": null,
+     "placed": "The end of 2. trinn asks plus and minus over a ten with two-digit numbers, not only whole tens.",
      "alts": [
-      {
-       "lesson": "1:mental-math-to-100#addisjon-og-subtraksjon-til-100-2",
-       "n": 3,
-       "title": "Legg til og trekk fra enere",
-       "type": "G1-559"
-      },
       {
        "lesson": "1:mental-math-to-100#addisjon-og-subtraksjon-til-100-3",
        "n": 4,
        "title": "Pluss over neste tier",
        "type": "G1-557"
-      },
-      {
-       "lesson": "1:open-number-line#addisjon-og-subtraksjon-til-100",
-       "n": 6,
-       "title": "Pluss og minus på den tomme tallinja",
-       "type": "G2-500"
-      },
-      {
-       "lesson": "2:add-with-blocks",
-       "n": 8,
-       "title": "Legg sammen klossene, også over tieren",
-       "type": "G2-203"
       }
      ]
     },
@@ -1081,23 +1048,23 @@
     },
     {
      "unit": "no2-lengde-og-masse",
-     "lesson": "2:measure-with-ruler",
-     "n": 1,
-     "title": "Mål med linjal",
-     "type": "G2-235",
+     "lesson": "2:compare-lengths#lengde-og-masse",
+     "n": 3,
+     "title": "Regnefortellinger med lengder",
+     "type": "G2-518",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "2:measure-with-ruler",
+       "n": 1,
+       "title": "Mål med linjal",
+       "type": "G2-235"
+      },
       {
        "lesson": "2:compare-lengths",
        "n": 2,
        "title": "Hvor mye lengre?",
        "type": "G2-236"
-      },
-      {
-       "lesson": "2:compare-lengths#lengde-og-masse",
-       "n": 3,
-       "title": "Regnefortellinger med lengder",
-       "type": "G2-518"
       },
       {
        "lesson": "2:mass-grams",
@@ -1344,22 +1311,16 @@
        "type": "G1-559"
       },
       {
-       "lesson": "1:mental-math-to-100#addisjon-og-subtraksjon-til-100-3",
-       "n": 4,
-       "title": "Pluss over neste tier",
-       "type": "G1-557"
-      },
-      {
        "lesson": "1:open-number-line#addisjon-og-subtraksjon-til-100",
        "n": 6,
        "title": "Pluss og minus på den tomme tallinja",
        "type": "G2-500"
       },
       {
-       "lesson": "2:add-with-blocks",
-       "n": 8,
-       "title": "Legg sammen klossene, også over tieren",
-       "type": "G2-203"
+       "lesson": "1:mental-math-to-100#addisjon-og-subtraksjon-til-100-3",
+       "n": 4,
+       "title": "Pluss over neste tier",
+       "type": "G1-557"
       }
      ]
     }
@@ -1425,23 +1386,18 @@
     },
     {
      "unit": "no1-tallene-til-20",
-     "lesson": "1:tens-and-ones",
-     "n": 1,
-     "title": "Tallene 11 til 19: én tier og enere",
-     "type": "G1-564",
-     "rank": 1,
+     "lesson": "1:number-line-placement",
+     "n": 3,
+     "title": "Tallinja til 20",
+     "type": "G1-275",
+     "rank": null,
+     "placed": "At the end of 1. trinn the children place numbers to 20 on the number line; two small groups with a sign between them is a task of the autumn.",
      "alts": [
       {
-       "lesson": "1:number-line-placement",
-       "n": 3,
-       "title": "Tallinja til 20",
-       "type": "G1-275"
-      },
-      {
-       "lesson": "1:count-on-back-hops#tallene-til-20",
-       "n": 4,
-       "title": "Hopp langs tallinja",
-       "type": "G1-118"
+       "lesson": "1:tens-and-ones",
+       "n": 1,
+       "title": "Tallene 11 til 19: én tier og enere",
+       "type": "G1-564"
       },
       {
        "lesson": "1:compare-order-two-digit",
@@ -1503,29 +1459,18 @@
     },
     {
      "unit": "no1-regnefortellinger-til-20",
-     "lesson": "1:word-problems#regnefortellinger-til-20",
-     "n": 1,
-     "title": "Regnefortellinger til 10",
-     "type": "G1-240",
-     "rank": 1,
+     "lesson": "1:word-problems#regnefortellinger-til-20-3",
+     "n": 3,
+     "title": "Hvilken del mangler?",
+     "type": "G1-567",
+     "rank": null,
+     "placed": "At the end of 1. trinn the story reaches 20 (the drafter took the lesson with sums to 10).",
      "alts": [
-      {
-       "lesson": "1:word-problems#regnefortellinger-til-20-3",
-       "n": 3,
-       "title": "Hvilken del mangler?",
-       "type": "G1-567"
-      },
       {
        "lesson": "1:word-problems#regnefortellinger-til-20-5",
        "n": 5,
        "title": "Hvor mange flere? Hvor mange færre?",
        "type": "G1-511"
-      },
-      {
-       "lesson": "1:add-three-addends#regnefortellinger-til-20",
-       "n": 6,
-       "title": "Regnefortellinger med tre tall",
-       "type": "G1-570"
       }
      ]
     },
@@ -1643,35 +1588,18 @@
     },
     {
      "unit": "no3-addisjon-og-subtraksjon-til-1000",
-     "lesson": "2:column-method#addisjon-og-subtraksjon-til-1000",
-     "n": 2,
-     "title": "Tresifrede tall i oppstilling",
-     "type": "G2-257",
-     "rank": 1,
+     "lesson": "3:column-regrouping#addisjon-og-subtraksjon-til-1000-2",
+     "n": 7,
+     "title": "Tierovergang: blandet øving",
+     "type": "G3-357",
+     "rank": null,
+     "placed": "The written method with plus and minus, carrying and exchange, as 3. trinn ends.",
      "alts": [
-      {
-       "lesson": "2:column-method#addisjon-og-subtraksjon-til-1000-3",
-       "n": 6,
-       "title": "Legg sammen tre og fire tall",
-       "type": "G2-514"
-      },
       {
        "lesson": "3:column-regrouping",
        "n": 3,
        "title": "Tresifret addisjon med tierovergang",
        "type": "G3-361"
-      },
-      {
-       "lesson": "2:column-method#addisjon-og-subtraksjon-til-1000-2",
-       "n": 4,
-       "title": "Subtraksjon med veksling til 1000",
-       "type": "G2-502"
-      },
-      {
-       "lesson": "3:column-regrouping#addisjon-og-subtraksjon-til-1000",
-       "n": 5,
-       "title": "Subtraksjon med veksling over null",
-       "type": "G3-362"
       }
      ]
     },
@@ -1693,7 +1621,7 @@
        "lesson": "2:round-to-ten",
        "n": 1,
        "title": "Avrund til nærmeste tier",
-       "type": "G2-221"
+       "type": "G2-346"
       },
       {
        "lesson": "3:rounding",
@@ -1990,10 +1918,10 @@
     },
     {
      "unit": "no3-addisjon-og-subtraksjon-til-1000",
-     "lesson": "2:column-method#addisjon-og-subtraksjon-til-1000",
-     "n": 2,
-     "title": "Tresifrede tall i oppstilling",
-     "type": "G2-257",
+     "lesson": "2:column-method#addisjon-og-subtraksjon-til-1000-3",
+     "n": 6,
+     "title": "Legg sammen tre og fire tall",
+     "type": "G2-514",
      "rank": 1,
      "alts": [
       {
@@ -2003,10 +1931,10 @@
        "type": "G3-361"
       },
       {
-       "lesson": "2:column-method#addisjon-og-subtraksjon-til-1000-2",
-       "n": 4,
-       "title": "Subtraksjon med veksling til 1000",
-       "type": "G2-502"
+       "lesson": "2:column-method#addisjon-og-subtraksjon-til-1000",
+       "n": 2,
+       "title": "Tresifrede tall i oppstilling",
+       "type": "G2-257"
       },
       {
        "lesson": "3:column-regrouping#addisjon-og-subtraksjon-til-1000",
@@ -2018,29 +1946,18 @@
     },
     {
      "unit": "no3-addisjon-og-subtraksjon-til-1000",
-     "lesson": "2:column-method#addisjon-og-subtraksjon-til-1000-3",
-     "n": 6,
-     "title": "Legg sammen tre og fire tall",
-     "type": "G2-514",
-     "rank": 2,
+     "lesson": "3:column-regrouping#addisjon-og-subtraksjon-til-1000-2",
+     "n": 7,
+     "title": "Tierovergang: blandet øving",
+     "type": "G3-357",
+     "rank": null,
+     "placed": "The written method with plus and minus, carrying and exchange: the middle of the year comes after these lessons.",
      "alts": [
       {
        "lesson": "3:column-regrouping",
        "n": 3,
        "title": "Tresifret addisjon med tierovergang",
        "type": "G3-361"
-      },
-      {
-       "lesson": "2:column-method#addisjon-og-subtraksjon-til-1000-2",
-       "n": 4,
-       "title": "Subtraksjon med veksling til 1000",
-       "type": "G2-502"
-      },
-      {
-       "lesson": "3:column-regrouping#addisjon-og-subtraksjon-til-1000",
-       "n": 5,
-       "title": "Subtraksjon med veksling over null",
-       "type": "G3-362"
       }
      ]
     },
@@ -2062,7 +1979,7 @@
        "lesson": "2:round-to-ten",
        "n": 1,
        "title": "Avrund til nærmeste tier",
-       "type": "G2-221"
+       "type": "G2-346"
       },
       {
        "lesson": "3:rounding",
@@ -2224,35 +2141,18 @@
     },
     {
      "unit": "no2-addisjon-og-subtraksjon-til-100",
-     "lesson": "1:mental-math-to-100",
-     "n": 1,
-     "title": "Legg til og trekk fra hele tiere",
-     "type": "G1-558",
-     "rank": 1,
+     "lesson": "1:open-number-line#addisjon-og-subtraksjon-til-100",
+     "n": 6,
+     "title": "Pluss og minus på den tomme tallinja",
+     "type": "G2-500",
+     "rank": null,
+     "placed": "As the end check of 2. trinn: plus and minus over a ten.",
      "alts": [
-      {
-       "lesson": "1:mental-math-to-100#addisjon-og-subtraksjon-til-100-2",
-       "n": 3,
-       "title": "Legg til og trekk fra enere",
-       "type": "G1-559"
-      },
       {
        "lesson": "1:mental-math-to-100#addisjon-og-subtraksjon-til-100-3",
        "n": 4,
        "title": "Pluss over neste tier",
        "type": "G1-557"
-      },
-      {
-       "lesson": "1:open-number-line#addisjon-og-subtraksjon-til-100",
-       "n": 6,
-       "title": "Pluss og minus på den tomme tallinja",
-       "type": "G2-500"
-      },
-      {
-       "lesson": "2:add-with-blocks",
-       "n": 8,
-       "title": "Legg sammen klossene, også over tieren",
-       "type": "G2-203"
       }
      ]
     },
@@ -2315,23 +2215,23 @@
     },
     {
      "unit": "no2-lengde-og-masse",
-     "lesson": "2:measure-with-ruler",
-     "n": 1,
-     "title": "Mål med linjal",
-     "type": "G2-235",
+     "lesson": "2:compare-lengths#lengde-og-masse",
+     "n": 3,
+     "title": "Regnefortellinger med lengder",
+     "type": "G2-518",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "2:measure-with-ruler",
+       "n": 1,
+       "title": "Mål med linjal",
+       "type": "G2-235"
+      },
       {
        "lesson": "2:compare-lengths",
        "n": 2,
        "title": "Hvor mye lengre?",
        "type": "G2-236"
-      },
-      {
-       "lesson": "2:compare-lengths#lengde-og-masse",
-       "n": 3,
-       "title": "Regnefortellinger med lengder",
-       "type": "G2-518"
       },
       {
        "lesson": "2:mass-grams",
@@ -2511,6 +2411,23 @@
       "1:sort-three-groups"
      ],
      "reason": "The end check asks the names of the shapes, a competence aim after 2. trinn, instead of sorting pictures."
+    },
+    {
+     "unit": "no1-regnefortellinger-til-20",
+     "lessons": [
+      "1:word-problems#regnefortellinger-til-20-3",
+      "1:word-problems#regnefortellinger-til-20-5"
+     ],
+     "reason": "At the end of 1. trinn the story reaches 20 (the drafter took the lesson with sums to 10)."
+    },
+    {
+     "unit": "no1-tallene-til-20",
+     "lessons": [
+      "1:number-line-placement",
+      "1:tens-and-ones",
+      "1:compare-order-two-digit"
+     ],
+     "reason": "At the end of 1. trinn the children place numbers to 20 on the number line; two small groups with a sign between them is a task of the autumn."
     }
    ]
   },
@@ -2523,6 +2440,23 @@
       "1:sort-three-groups"
      ],
      "reason": "The end check asks the names of the shapes, a competence aim after 2. trinn, instead of sorting pictures."
+    },
+    {
+     "unit": "no1-regnefortellinger-til-20",
+     "lessons": [
+      "1:word-problems#regnefortellinger-til-20-3",
+      "1:word-problems#regnefortellinger-til-20-5"
+     ],
+     "reason": "At the end of 1. trinn the story reaches 20 (the drafter took the lesson with sums to 10)."
+    },
+    {
+     "unit": "no1-tallene-til-20",
+     "lessons": [
+      "1:number-line-placement",
+      "1:tens-and-ones",
+      "1:compare-order-two-digit"
+     ],
+     "reason": "At the end of 1. trinn the children place numbers to 20 on the number line; two small groups with a sign between them is a task of the autumn."
     }
    ]
   },

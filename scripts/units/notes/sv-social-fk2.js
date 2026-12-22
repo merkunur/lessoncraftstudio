@@ -90,7 +90,7 @@ module.exports = {
       note: {
         mistake: 'Hundratolv, säger barnen och letar efter den knappen. Säg siffrorna en och en. Några tror att man ringer polisen när någon är dum, andra vågar inte ringa för att det kan bli fel.',
         words: 'Säg: ”Ett, ett, två.” ”Brinner det? Ut först, ring sedan.” ”Det är aldrig fel att ringa när du är rädd att någon är i fara. Lägg inte på, rösten hjälper dig.”',
-        watch: 'På Lättare blad ringas 112 eller en vuxen in vid fyra bilder. Grundblad och Svårare blad har knappsatsen där numret färgläggs, och på Svårare blad läser du vad rösten säger. Öva aldrig på en riktig telefon. Berätta att man kan ringa 112 från en låst mobil. Något barn kan ha varit med om en olycka; sätt dig nära och låt det sluta när det vill.',
+        watch: 'På Lättare blad ringas 112 eller en vuxen in vid fyra bilder. Grundblad och Svårare blad har knappsatsen där numret färgläggs, och på Svårare blad läser du vad rösten säger. Öva aldrig på en riktig telefon. Berätta att man kan ringa 112 från en låst mobil: tryck på Nödsituation eller Nödsamtal på skärmen. Något barn kan ha varit med om en olycka; sätt dig nära och låt det sluta när det vill.',
       },
     },
     'K:my-home-address': {

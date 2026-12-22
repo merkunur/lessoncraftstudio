@@ -13,7 +13,10 @@
  * It is safe for a vikarie who does not know the class: pages a class does alone after one example, with pencils and
  * crayons; nothing to cut, glue or build, no experiment (EXCLUDED below).
  *
- * A lesson has four phases, 10 + 15 + 10 + 10 minutes: uppstart (an opening page), genomgång and eget arbete on the
+ * Förskoleklass (2026-12-22): 10 minutes of play in the ring, page one, a movement break, page two, 5 minutes together; the
+ * opening and the closing page are extra ones (ringForm below, lists/sv-rings.js).
+ *
+ * A lesson of åk 1-3 has four phases, 10 + 15 + 10 + 10 minutes: uppstart (an opening page), genomgång and eget arbete on the
  * main page, a second page, avslutning (a closing page). How each lesson is chosen from the POOLS
  * (lists/sv-weeks-pools.js), week by week, as the German lessons (lists/build-de-weeks.js):
  *   - no teaching point that the lesson of the same subject in the week before has (gate P8), none twice in a lesson;
@@ -53,6 +56,7 @@ const UNITS_ARG = (process.argv.find((a) => a.startsWith('--units=')) || '').sli
 const LIVE = new Set((process.argv.find((a) => a.startsWith('--live=')) || '--live=').slice(7).split(','));
 const TAUGHT = require('../sv-taught.js');
 const CLOSINGS = require('./sv-closings.js');
+const { rings: RINGS, pauses: PAUSES } = require('./sv-rings.js');
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 
 const SUBJECTS = { math: { id: 'ma', word: 'matematik', slug: 'matematik' }, literacy: { id: 'sv', word: 'svenska', slug: 'svenska' }, science: { id: 'no', word: 'NO', slug: 'no' }, social: { id: 'so', word: 'SO', slug: 'so' } };
@@ -127,7 +131,7 @@ function parsePool(grade, subject) {
     for (const raw of text.split(';').map((x) => x.trim()).filter(Boolean)) {
       const [point, type, ...rest] = raw.split(/\s+/);
       const e = { kind, point, type, order: out.length };
-      for (const r of rest) { if (r === 'once') e.once = true; else if (/^to\d+$/.test(r)) e.to = Number(r.slice(2)); else if (/^from\d+$/.test(r)) e.from = Number(r.slice(4)); else throw new Error(grade + ' ' + subject + ' ' + raw + ': unknown "' + r + '"'); }
+      for (const r of rest) { if (r === 'once') e.once = true; else if (/^to\d+$/.test(r)) e.to = Number(r.slice(2)); else if (/^from\d+$/.test(r)) e.from = Number(r.slice(4)); else if (/^at\d+(,\d+)*$/.test(r)) e.at = new Set(r.slice(2).split(',').map(Number)); else throw new Error(grade + ' ' + subject + ' ' + raw + ': unknown "' + r + '"'); }
       out.push(e);
     }
   }
@@ -152,6 +156,7 @@ const FRESH = new Set((process.argv.find((x) => x.startsWith('--fresh=')) || '--
 const file = readJson(OUT);
 const before = new Map(file.packs.filter((p) => p.position === 'week').map((p) => [p.id, p]));
 const problems = [];
+const closingUses = new Map();
 const planOf = (grade, subject) => (['science', 'social'].includes(subject) ? unitsFile : unitsLive).plans.find((p) => p.id === 'plan-' + grade.toLowerCase() + '-' + subject);
 
 /** the assembler's way of handing out pages (scripts/sub-plans/assemble.js): core (or hard), then hard, then easy */
@@ -171,6 +176,37 @@ function takePages(used, type, level, spare) {
 const hasPage = (used, type) => { const pg = pages.get(type); return !!pg && pg.core.some(free(used)); };
 
 const out = [], plan = [], report = {};
+/**
+ * The form of every förskoleklass lesson (2026-12-22, after the native review: four sheets in 45 minutes is no lesson for
+ * six-year-olds): 10 minutes of play in the ring (lists/sv-rings.js), 15 minutes page one, a printed movement break, 15
+ * minutes page two, 5 minutes together (lists/sv-closings.js). The opening page and the closing page are extra ones.
+ */
+// an extra page is done alone while the adult is with the others: none that is listened to or read out word by word
+const SCRIPTS = readJson(path.join(C, 'sub-plans', 'scripts', 'sv.json')).points;
+const READ_OUT = new Set(['K-064', 'K-319', 'K-332', 'K-334', 'K-356', 'K-361', 'K-368', 'K-370', 'K-372', 'K-375']);
+const needsReader = (e) => { const b = SCRIPTS[e.point] || {}, s = Object.assign({}, b, (b.byType || {})[e.type]); return READ_OUT.has(e.type) || /lyssna|lärare/i.test((strings[e.type] || {}).instruction || '') || /det du läser högt|allt du läser högt|du ska läsa|du ska säga/.test(s.first || ''); };
+const ringUses = new Map();
+let pauseAt = 0;
+function ringForm(d, subject, w) {
+  const [a, b, c, z] = d.blocks, list = RINGS[subject];
+  const at = (i) => ringUses.get(subject + i) || 0;
+  // the play that has waited longest, among those the class can do by this week; a new one first
+  const pick = list.map((x, i) => i).filter((i) => list[i][0] <= w).sort((p, q) => at(p) - at(q) || list[q][0] - list[p][0])[0];
+  ringUses.set(subject + pick, ++pauseAt);
+  Object.assign(a, { minutes: 10, spare: true, together: list[pick][1] });
+  Object.assign(b, { minutes: 15, pause: PAUSES[pauseAt % PAUSES.length] });
+  c.minutes = 15;
+  if (d.position) {                                                   // a lesson of a time of year: its closing by its main point
+    const n = closingUses.get('K' + b.point) || 0, texts = CLOSINGS.main[b.point];
+    closingUses.set('K' + b.point, n + 1);
+    if (!texts || n >= texts.length) problems.push(d.id + ': lists/sv-closings.js has ' + (texts || []).length + ' closing(s) for ' + b.point + ', this is lesson ' + (n + 1) + ' of the year on it');
+    else z.together = texts[n] + ' ' + CLOSINGS.end.young[pauseAt % CLOSINGS.end.young.length];
+    d.metaDescription = d.metaDescription.replace(/:? ?(fyra|4) arbetsblad[^.]*\./, ': lek i ringen, två arbetsblad som repeterar, två extra blad och en gemensam avslutning.');
+  }
+  Object.assign(z, { minutes: 5, spare: true });
+  // an extra page with words to listen to: the adult gathers the children who are ready and does it with them
+  for (const x of [a, z]) if (needsReader(x)) x.group = true;
+}
 // NO and SO lessons spread the worksheet types (many have several pages) and lean on the types of their own school year
 const SPREAD = new Set(['science', 'social']);
 const levelOf = (type) => (type.startsWith('K-') ? 'K' : type[1]);
@@ -180,7 +216,7 @@ const TITLED_PER_PAGE = new Set(['K-393', 'K-394', 'K-395', 'K-396', 'K-397', 'K
 const TYPES_TAKEN = new Set(), POINTS_TAKEN = new Set(), REUSE = Number((process.argv.find((a) => a.startsWith('--reuse=')) || '=40').split('=')[1]);
 const YEAR = new Map();
 const yearOf = (grade) => { if (!YEAR.has(grade)) YEAR.set(grade, { used: new Set(), kindTypeUses: new Map() }); return YEAR.get(grade); };
-const LAST_POINTS = new Map(), closingUses = new Map();
+const LAST_POINTS = new Map();
 for (const [what, grade, subject, toWeek, fromWeek = 1] of ORDER) {
   if (!planOf(grade, subject)) { console.log('note  ' + what + ' ' + grade + ' ' + subject + ': no plan in units.sv.json yet, skipped'); continue; }
   const { used, kindTypeUses } = yearOf(grade);
@@ -189,8 +225,9 @@ for (const [what, grade, subject, toWeek, fromWeek = 1] of ORDER) {
   const S = SUBJECTS[subject], G = GRADES[grade], weeksOf = SPREAD.has(subject) ? weeksGiven : weeksLive;
   if (what === 'fixed') {
     for (const d of file.packs.filter((x) => x.position !== 'week' && String(x.grade) === grade && x.subject === subject)) {
+      if (grade === 'K') ringForm(d, subject, { early: 1, middle: Math.round(planOf(grade, subject).weeks / 2), late: planOf(grade, subject).weeks }[d.position] || 1);
       for (const b of d.blocks) {
-        const pg = takePages(used, b.type, b.level);
+        const pg = takePages(used, b.type, b.level, b.spare);
         if (!pg) { problems.push(d.id + ' ' + b.key + ': no page of ' + b.type + ' is left'); continue; }
         kindTypeUses.set(b.key + ' ' + b.type, (kindTypeUses.get(b.key + ' ' + b.type) || 0) + 1);
         TYPES_TAKEN.add(b.type); POINTS_TAKEN.add(b.point);
@@ -226,7 +263,8 @@ for (const [what, grade, subject, toWeek, fromWeek = 1] of ORDER) {
     const was = (before.get(id) || { blocks: [] }).blocks;
     for (const [kinds, main, minutes] of SLOTS[subject]) {
       const keep = KEEP && !FRESH.has(grade + ':' + subject) ? (was[blocks.length] || {}).type : null;
-      const allowedKinds = kinds.split('|');
+      const kRing = grade === 'K' && blocks.length === 0;
+      const allowedKinds = (kRing ? 'morning|closing' : kinds).split('|');
       let best = null;
       for (const e of pool) {
         if (!allowedKinds.includes(e.kind) || todayKinds.has(e.kind)) continue;
@@ -251,7 +289,8 @@ for (const [what, grade, subject, toWeek, fromWeek = 1] of ORDER) {
         const f0 = SPREAD.has(subject) ? Math.max(f, e.from || 1) : f;
         const fresh = w - f0 <= 3 && taughtIn === grade && f0 > 1;
         // a type that already has its script comes before a new one: fewer scripts, each read from its pages
-        const score = (main ? (fresh ? 200 : 0) : (fresh ? 8 : 0)) + Math.min(gap, 14) * 3 + (lastUse.has(e.point) ? 0 : 6) + ((TYPES_TAKEN.has(e.type) ? REUSE : 0) + (POINTS_TAKEN.has(e.point) ? REUSE : 0)) * (main ? 1 : 2) - (SPREAD.has(subject) ? typeUses(e.type) * 30 - (main && levelOf(e.type) === grade ? 40 : 0) : 0) - e.order * 0.01 + (keep && keep === e.type ? 10000 : 0);
+        let score = (main ? (fresh ? 200 : 0) : (fresh ? 8 : 0)) + Math.min(gap, 14) * 3 + (lastUse.has(e.point) ? 0 : 6) + ((TYPES_TAKEN.has(e.type) ? REUSE : 0) + (POINTS_TAKEN.has(e.point) ? REUSE : 0)) * (main ? 1 : 2) - (SPREAD.has(subject) ? typeUses(e.type) * 30 - (main && levelOf(e.type) === grade ? 40 : 0) : 0) - e.order * 0.01 + (keep && keep === e.type && !(e.at && !e.at.has(w)) ? 10000 : 0) + (e.at && e.at.has(w) ? 20000 : 0);
+        if (grade === 'K' && (e.kind === 'closing' || kRing) && needsReader(e)) score -= 5000;
         if (!best || score > best.score) best = { e, score, fresh };
       }
       if (!best) {
@@ -261,31 +300,34 @@ for (const [what, grade, subject, toWeek, fromWeek = 1] of ORDER) {
       }
       const e = best.e;
       if (main && best.fresh) R.fresh++;
-      const spare = SPREAD.has(subject) && e.kind === 'closing';
+      const spare = (grade === 'K' && blocks.length === 0) || ((SPREAD.has(subject) || grade === 'K') && e.kind === 'closing');
       const pg = takePages(used, e.type, null, spare);
-      today.add(e.point); todayTypes.push(e.type); todayKinds.add(e.kind); lastUse.set(e.point, w); entryUses.set(e, (entryUses.get(e) || 0) + 1);
-      kindTypeUses.set(e.kind + ' ' + e.type, (kindTypeUses.get(e.kind + ' ' + e.type) || 0) + 1);
+      const key = kRing ? 'morning' : e.kind;
+      today.add(e.point); todayTypes.push(e.type); todayKinds.add(key); lastUse.set(e.point, w); entryUses.set(e, (entryUses.get(e) || 0) + 1);
+      kindTypeUses.set(key + ' ' + e.type, (kindTypeUses.get(key + ' ' + e.type) || 0) + 1);
       const printed = PAGE_TITLES[pg.core];
-      blocks.push({ key: e.kind, minutes, point: e.point, type: e.type, ...(printed ? { title: printed } : {}), ...(spare ? { spare: true } : {}) });
-      plan.push({ grade, subject, id, week: w, key: e.kind, minutes, point: e.point, type: e.type, ...pg });
+      blocks.push({ key, minutes, point: e.point, type: e.type, ...(printed ? { title: printed } : {}), ...(spare ? { spare: true } : {}) });
+      plan.push({ grade, subject, id, week: w, key, minutes, point: e.point, type: e.type, ...pg });
       R.points.add(e.point); R.types.add(e.type); TYPES_TAKEN.add(e.type); POINTS_TAKEN.add(e.point);
     }
     prev = today;
     LAST_POINTS.set(grade + ' ' + subject, today);
     R.days++;
     // the last five minutes together: a closing that belongs to the lesson's main page, another one each time it returns
-    if (SPREAD.has(subject) && blocks.length === 4) {
+    if (grade === 'K') for (const b of blocks) if (b.key === 'morning' || b.key === 'closing') b.spare = true;
+    if ((SPREAD.has(subject) || grade === 'K') && blocks.length === 4) {
       const p = blocks[1].point, list = CLOSINGS.main[p], end = CLOSINGS.end[grade === 'K' || grade === '1' ? 'young' : 'older'];
       const n = closingUses.get(grade + p) || 0;
       closingUses.set(grade + p, n + 1);
       if (!list || n >= list.length) problems.push(id + ': lists/sv-closings.js has ' + (list || []).length + ' closing(s) for ' + p + ', this is lesson ' + (n + 1) + ' of the year on it');
       else blocks[3].together = list[(n + ('K123'.indexOf(grade))) % list.length] + ' ' + end[(w + (subject === 'social' ? 3 : 0)) % end.length];
     }
+    if (grade === 'K' && blocks.length === 4) ringForm({ id, blocks }, subject, w);
     out.push({
       id, slug: 'vikarielektion-' + S.slug + '-' + G.slug + '-vecka-' + w, status: SPREAD.has(subject) ? (LIVE.has(subject) ? 'live' : (before.get(id) || {}).status || 'pilot') : (before.get(id) || {}).status || 'live', grade, position: 'week', week: w, form: 'lesson', subject,
       title: 'Vikarielektion i ' + S.word + ', ' + G.word + ': vecka ' + w,
       metaTitle: 'Vikarielektion ' + S.word + ' ' + G.word + ', vecka ' + w + ': repetition',
-      metaDescription: 'Vikarielektion i ' + S.word + ' för ' + G.word + ', vecka ' + w + ' av läsåret: ' + blocks.length + ' arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.',
+      metaDescription: 'Vikarielektion i ' + S.word + ' för ' + G.word + ', vecka ' + w + (grade === 'K' ? ': lek i ringen, två arbetsblad som repeterar, två extra blad och en gemensam avslutning. 45 minuter.' : ' av läsåret: ' + blocks.length + ' arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.'),
       blocks,
     });
   }

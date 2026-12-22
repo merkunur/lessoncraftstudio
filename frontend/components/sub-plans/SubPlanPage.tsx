@@ -165,7 +165,7 @@ export default async function SubPlanPage({ locale, pack, ui: baseUi, others = [
                   <tr key={b.key}>
                     <th scope="row"><span className="sp-day-no">{i + 1}</span>{ui[`block_${b.key}`]}</th>
                     <td>
-                      <p className="sp-day-title">{b.spare ? ui.verTogetherPage : b.title}</p>
+                      <p className="sp-day-title">{b.spare ? (b.key === 'morning' && ui.verRingPage) || ui.verTogetherPage : b.title}</p>
                       {b.core ? (
                         <p className="sp-day-levels">
                           <a href={pageHref(locale, b.core)}>{b.spare ? fill(ui.verSpareLink, { title: b.title }) : b.use === 'show' ? ui.pkShow : ui.levelCore}</a>

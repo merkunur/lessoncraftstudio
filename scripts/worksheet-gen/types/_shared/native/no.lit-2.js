@@ -69,7 +69,7 @@ const SKILL = {
   'G2-672': ["Eleven leser og skriver en invitasjon som alle i klassen får, og passer på at den sier hva, hvem, når, hvor og når de må svare.", "Skrive en invitasjon der alt viktig er med."],
   'G2-673': ["Eleven leser et brev, svarer på det og skriver et eget med hilsen først og navn sist, og skriver navn og adresse på en norsk konvolutt.", "Skrive et brev og fylle ut konvolutten."],
   'G2-661': ["Eleven planlegger en plakat om et dyr som lever i Norge, med kort overskrift, bilde med navnelapp og stikkord i fire felt.", "Planlegge en plakat om et dyr."],
-  'G2-716': ["Eleven finner tittel, forfatter og illustratør på forsida, vet hva de to gjør, og fyller ut et kort om en bok den har lånt.", "Finne hvem som har skrevet og tegnet boka."],
+  'G2-716': ["Eleven finner tittel, forfatter og illustratør på forsiden, vet hva de to gjør, og fyller ut et kort om en bok den har lånt.", "Finne hvem som har skrevet og tegnet boka."],
   'G2-642': ["Eleven skriver av i fem steg: les, husk, dekk til, skriv og sammenlign, og øver på ord med dobbel konsonant og stumme bokstaver.", "Skrive av ord og setninger uten feil."],
 };
 // G1-594 names no onlyLocales, so the loader counts Norwegian as printed, but it has no Norwegian words and its build refuses it:

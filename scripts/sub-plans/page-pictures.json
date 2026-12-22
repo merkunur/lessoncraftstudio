@@ -8704,6 +8704,12 @@
     "husbil"
    ]
   },
+  "finn-fem-fel-k397-15": {
+   "pictures": [],
+   "words": [
+    "snögubbe"
+   ]
+  },
   "finn-fem-fel-k398": {
    "pictures": [],
    "words": []
@@ -10833,6 +10839,10 @@
    "pictures": [],
    "words": []
   },
+  "geometriska-former-k372-6": {
+   "pictures": [],
+   "words": []
+  },
   "geometriske-figurer-g1381": {
    "pictures": [],
    "words": []
@@ -12515,16 +12525,6 @@
   },
   "hundraruta-g3328-2": {
    "pictures": [],
-   "words": []
-  },
-  "hundraruta-k021": {
-   "pictures": [],
-   "words": []
-  },
-  "hundraruta-mat-sv-k019-6": {
-   "pictures": [
-    "pizza"
-   ],
    "words": []
   },
   "hundraruta-reptiler-och-groddjur-k019-3": {
@@ -16030,24 +16030,6 @@
     "öra"
    ]
   },
-  "kroppens-delar-k354-2": {
-   "pictures": [],
-   "words": [
-    "arm",
-    "axel",
-    "hals",
-    "hand"
-   ]
-  },
-  "kroppens-delar-k354-3": {
-   "pictures": [],
-   "words": [
-    "arm",
-    "finger",
-    "hals",
-    "öra"
-   ]
-  },
   "kroppens-delar-k360": {
    "pictures": [
     "eye",
@@ -17656,6 +17638,16 @@
    ],
    "words": []
   },
+  "labyrintpyssel-k406-9": {
+   "pictures": [
+    "blocks",
+    "cake",
+    "dinosaur",
+    "macaron",
+    "popsicle"
+   ],
+   "words": []
+  },
   "labyrintpyssel-k407": {
    "pictures": [
     "boat",
@@ -18051,6 +18043,15 @@
    ]
   },
   "lageord-k969-2": {
+   "pictures": [],
+   "words": [
+    "gaffel",
+    "glas",
+    "kniv",
+    "tallrik"
+   ]
+  },
+  "lageord-k969-3": {
    "pictures": [],
    "words": [
     "gaffel",
@@ -18660,6 +18661,15 @@
    "words": [
     "författare",
     "sova"
+   ]
+  },
+  "lasforstaelse-k741-5": {
+   "pictures": [
+    "pig"
+   ],
+   "words": [
+    "cykel",
+    "författare"
    ]
   },
   "lasforstaelse-k742": {
@@ -25890,6 +25900,17 @@
    ],
    "words": []
   },
+  "para-ihop-i-naturen-k963-3": {
+   "pictures": [
+    "badger",
+    "bear",
+    "moose",
+    "snowflake"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
   "para-ihop-i-naturen-k967": {
    "pictures": [
     "cat",
@@ -27359,10 +27380,6 @@
    "pictures": [],
    "words": []
   },
-  "prick-till-prick-k296-4": {
-   "pictures": [],
-   "words": []
-  },
   "prick-till-prick-k308": {
    "pictures": [],
    "words": []
@@ -27388,14 +27405,6 @@
    "words": []
   },
   "prick-till-prick-k309-3": {
-   "pictures": [],
-   "words": []
-  },
-  "prick-till-prick-k309-4": {
-   "pictures": [],
-   "words": []
-  },
-  "prick-till-prick-k309-5": {
    "pictures": [],
    "words": []
   },
@@ -27829,6 +27838,13 @@
    "pictures": [
     "elephant",
     "fish"
+   ],
+   "words": []
+  },
+  "rakna-bilder-djur-k028": {
+   "pictures": [
+    "reindeer",
+    "swan"
    ],
    "words": []
   },
@@ -36782,6 +36798,14 @@
    ],
    "words": []
   },
+  "spara-ord-skogsdjur-k289-140": {
+   "pictures": [
+    "ant",
+    "bee",
+    "mouse"
+   ],
+   "words": []
+  },
   "spara-ord-strand-k284-113": {
    "pictures": [
     "chair",
@@ -36828,6 +36852,14 @@
    "words": []
   },
   "spara-siffror-k237": {
+   "pictures": [],
+   "words": []
+  },
+  "spara-siffror-k237-10-8": {
+   "pictures": [],
+   "words": []
+  },
+  "spara-siffror-k237-11-9": {
    "pictures": [],
    "words": []
   },
@@ -40064,6 +40096,21 @@
     "sand",
     "tongue",
     "xylophone"
+   ],
+   "words": []
+  },
+  "vara-sinnen-k355-5": {
+   "pictures": [
+    "chocolate",
+    "ear",
+    "eye",
+    "flashlight",
+    "hand",
+    "nose",
+    "onion",
+    "sand",
+    "tongue",
+    "violin"
    ],
    "words": []
   },

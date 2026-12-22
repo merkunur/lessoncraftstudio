@@ -1,5 +1,5 @@
 /** Level Set config: French maths gaps GS to CE2, batch fr-math-gaps (Daily Teaching System), 2026-12-22. PDF only.
- *  57 new French types (K-160 to K-167, G1-904 to G1-920, G2-151 to G2-167, G3-170 to G3-184) and 17 types of other languages
+ *  61 new French types (K-160 to K-167, G1-904 to G1-923, G2-151 to G2-168, G3-170 to G3-184) and 17 types of other languages
  *  with their own French page (types/_shared/native/fr.math-gaps.js). Themeless, no units: a copy = a seed. Noindex.
  *  Level 2 = copies 1-5, level 1 = 6-10, level 3 = 11-15. This file writes its wave itself:
  *
@@ -8,7 +8,7 @@
 'use strict';
 const PAGES = require('../../types/_shared/native/fr.math-gaps.js');
 const seq = (p, a, b) => Array.from({ length: b - a + 1 }, (_, i) => `${p}-${a + i}`);
-const NEW = [...seq('K', 160, 167), ...seq('G1', 904, 920), ...seq('G2', 151, 167), ...seq('G3', 170, 184)];
+const NEW = [...seq('K', 160, 167), ...seq('G1', 904, 923), ...seq('G2', 151, 168), ...seq('G3', 170, 184)];
 const IDS = NEW.concat(Object.keys(PAGES));
 module.exports = {
   prefix: 'yie',
@@ -20,7 +20,7 @@ module.exports = {
   shareFrac: 1,         // the pairs are kept apart by the pages themselves (qa/verify-fr-math-gaps.js); five copies in a row differ
   seeds: 60,
   allowFewer: true,
-  note: 'Level Set 2026-12-22: French maths, GS to CE2: the goals of the programme without a page. 74 page types in French, three levels each, PDF only.',
+  note: 'Level Set 2026-12-22: French maths, GS to CE2: the goals of the programme without a page. 78 page types in French, three levels each, PDF only.',
   faces: Object.fromEntries(IDS.map((id) => [id, { levels: [2, 1, 3], noPublished: true }])),
   include: (loc, id) => loc === 'fr' && IDS.includes(id),
 };

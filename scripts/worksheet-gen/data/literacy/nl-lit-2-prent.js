@@ -5,6 +5,8 @@
 'use strict';
 module.exports = {
   ...require('./nl-lit-1-prent.js'),
+  "kam": undefined, // the library comb looks like a hairbrush: never the picture of a kam
+  "pot": { p: "kitchen tools/jar", a: 'de' }, // the red cooking pot is a pan in the Netherlands
   "vliegtuig": { p: "Things That Fly/airplane", a: 'het' },
   "vrachtwagen": { p: "toys/truck", a: 'de' },
   "sla": { p: "At the Supermarket/lettuce", a: 'de' },

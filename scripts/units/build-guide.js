@@ -138,7 +138,8 @@ body { margin: 0; }
 h1, h2, h3, .no, .brand, .kind { font-family: 'Baloo 2', system-ui, sans-serif; line-height: 1.15; margin: 0; }
 p { margin: 0; }
 ul, dl, dd { margin: 0; padding: 0; }
-.page { break-after: page; position: relative; height: ${PAGE_H}mm; display: flex; flex-direction: column; }
+/* the 0.9 mm on top: an accent on the first line (Å, É, Ü) would otherwise be printed at the foot of the page before */
+.page { break-after: page; position: relative; height: ${PAGE_H}mm; padding-top: 0.9mm; display: flex; flex-direction: column; }
 .page:last-child { break-after: auto; }
 .brand { font-size: 12pt; color: #146b5e; font-weight: 700; }
 .cover .eyebrow { margin-top: 26mm; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #146b5e; font-size: 10pt; }

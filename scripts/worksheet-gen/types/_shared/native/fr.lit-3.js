@@ -80,5 +80,5 @@ const REPLACES = new Set(['G3-398', 'G3-516', 'G3-576']);
 module.exports = Object.fromEntries(Object.keys(PAGES).map((id) => [id, {
   ...(REPLACES.has(id) ? { replaces: true } : {}),
   build: (args, ctx) => X.page(PAGES[id], B, { ...args, unit: null }, ctx), verify: X.verify, levelSetWords: X.levelSetWords,
-  chain: (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), fr: { full: SKILL[id][0], short: SKILL[id][1] } } }),
+  chain: (spec) => ({ ageRangeByLocale: { ...(spec.ageRangeByLocale || {}), fr: '8-10' }, skillSentence: { ...(spec.skillSentence || {}), fr: { full: SKILL[id][0], short: SKILL[id][1] } } }),
 }]));

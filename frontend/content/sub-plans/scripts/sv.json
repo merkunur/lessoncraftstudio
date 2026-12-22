@@ -158,7 +158,7 @@
    "stuck": "Barnet räknar ut stenen och jämför med tiokompisarna på tavlan. Blir det inte 10, får barnet inte gå där och prövar en annan sten.",
    "byType": {
     "K-457": {
-     "say": "”Cirkeln visar hur många det är totalt. Några kan ni se, resten gömmer sig under bägaren. Skriv hur många som gömmer sig.”",
+     "say": "”Cirkeln visar hur många det är tillsammans. Några kan ni se, resten gömmer sig under bägaren. Skriv hur många som gömmer sig.”",
      "first": "Lägg 10 pennor på din bänk och göm några under en bok. Säg: ”Jag har 10. Ni ser 6. Hur många gömmer sig?” Låt barnen räkna vidare från 6 till 10 på fingrarna. Gör den första uppgiften på bladet tillsammans.",
      "stuck": "Barnet räknar dem som syns och räknar sedan vidare på fingrarna upp till talet i cirkeln. Antalet fingrar är de som gömmer sig."
     }
@@ -299,7 +299,7 @@
    "byType": {
     "G1-381": {
      "say": "”Läs namnet i varje rad och ringa in alla former som verkligen är en sådan form, också de som är vridna eller smala.”",
-     "first": "Rita en kvadrat på tavlan och samma kvadrat vriden på hörnet. Fråga: ”Är det fortfarande en kvadrat?” Ja, sidorna är lika långa. Rita en smal triangel: den har också tre sidor.",
+     "first": "Rita en kvadrat på tavlan och samma kvadrat vriden på hörnet. Fråga: ”Är det fortfarande en kvadrat?” Ja, sidorna är lika långa och hörnen är raka. Rita en smal triangel: den har också tre sidor.",
      "stuck": "Barnet räknar sidorna och hörnen på varje form. Läs namnet för barnet och fråga: ”Har den lika många sidor som en sådan form ska ha?”"
     }
    }
@@ -398,7 +398,7 @@
     "G1-567": {
      "say": "”Läs varje räknehändelse. Skriv de två tal ni vet i blockmodellen och ett frågetecken där delen fattas. Skriv en uträkning och sedan svaret.”",
      "first": "Rita en blockmodell på tavlan: ett långt block för det hela, 12, och under det två delar, 5 och ett frågetecken. Visa att man tar det hela minus den del man vet: 12 − 5 = 7.",
-     "stuck": "Läs räknehändelsen tillsammans med barnet och fråga: ”Hur många är det sammanlagt? Hur många vet vi om?” Barnet skriver talen i blocken och räknar det hela minus delen."
+     "stuck": "Läs räknehändelsen tillsammans med barnet och fråga: ”Hur många är det tillsammans? Hur många vet vi om?” Barnet skriver talen i blocken och räknar det hela minus delen."
     }
    }
   },
@@ -969,7 +969,14 @@
   "K:before-after-back": {
    "say": "”I varje rad står ett tal. Skriv talet som kommer precis före och talet som kommer precis efter i de tomma rutorna.”",
    "first": "Skriv talen 0 till 20 i en rad på tavlan. Peka på 7 och fråga: ”Vilket tal kommer före? Vilket kommer efter?” Räkna högt tillsammans: 6, 7, 8. Gör ett exempel till med ett tal över 10.",
-   "stuck": "Barnet letar upp talet i raden på tavlan och tittar på grannarna till vänster och till höger. Det kan också räkna högt från 1 och stanna vid talet: det som kom precis innan är talet före."
+   "stuck": "Barnet letar upp talet i raden på tavlan och tittar på grannarna till vänster och till höger. Det kan också räkna högt från 1 och stanna vid talet: det som kom precis innan är talet före.",
+   "byType": {
+    "K-308": {
+     "say": "”Börja vid den orangea pricken, vid tian. Räkna baklänges, 10, 9, 8, och dra streck från prick till prick ända till 1.”",
+     "first": "Räkna ner tillsammans från 10 till 1 och sträck upp händerna när ni är framme. Peka på talen på tavlan medan ni räknar.",
+     "stuck": "Barnet följer talraden längst ner på bladet bakifrån och stryker ett tal i taget."
+    }
+   }
   },
   "K:beginning-sounds": {
    "say": "”Säg vad varje bild heter, långsamt. Lyssna på det första ljudet. Dra sedan ett streck från bilden till bokstaven som ordet börjar med.”",
@@ -1021,7 +1028,7 @@
    }
   },
   "K:compare-size-extremes": {
-   "say": "”Titta på varje rad och läs ordet med stora bokstäver i uppgiften. Ringa in den som är längst.”",
+   "say": "”Jag läser vad ni ska leta efter: den längsta. Ringa in den som är längst i varje rad.”",
    "first": "Rita tre streck av olika längd på tavlan och börja dem på samma ställe. Fråga vilket som är längst och varför. Visa att man jämför där sakerna slutar.",
    "stuck": "Barnet jämför två saker i taget och behåller den längsta, och jämför den med nästa. Det kan lägga fingrarna vid början och slutet av varje sak.",
    "byType": {
@@ -1036,20 +1043,20 @@
      "stuck": "Barnet jämför två figurer i taget och behåller den största, och jämför den med nästa i raden."
     },
     "K-032@w": {
-     "say": "”Titta på bilderna i varje rad. Läs ordet med stora bokstäver i uppgiften och ringa in rätt bild.”",
+     "say": "”Jag läser vad ni ska leta efter. Titta på bilderna i varje rad och ringa in rätt bild.”",
      "first": "Läs uppgiften högt och se efter vilket ord som står med stora bokstäver: STÖRSTA eller MINSTA. Visa med händerna vad det betyder. Gör den första raden ihop.",
      "stuck": "Barnet jämför två bilder i taget och håller kvar fingret på den som passar bäst."
     },
     "K-035@w": {
-     "say": "”Titta på bilderna i varje rad. Läs ordet med stora bokstäver i uppgiften och ringa in rätt bild.”",
+     "say": "”Jag läser vad ni ska leta efter. Titta på bilderna i varje rad och ringa in rätt bild.”",
      "first": "Läs uppgiften högt och se efter vilket ord som står med stora bokstäver: HÖGSTA eller LÄGSTA. Visa högt och lågt med handen. Gör den första raden ihop.",
      "stuck": "Barnet lägger en penna vågrätt ovanför bilderna: vilken når längst upp?"
     }
    }
   },
   "K:count-forward-missing": {
-   "say": "”I varje rad står talen i ordning, men några fattas. Räkna längs raden och skriv talen som saknas i de tomma rutorna. Alla rader börjar inte på 1.”",
-   "first": "Skriv 4 5 _ 7 _ 9 på tavlan. Räkna högt tillsammans och stanna vid varje lucka: ”Vad kommer här?” Skriv in talet. Gör sedan den första raden på bladet tillsammans.",
+   "say": "”I varje rad står talen i ordning från 1 till 10, men några fattas. Räkna längs raden och skriv talen som saknas i de tomma rutorna.”",
+   "first": "Skriv 1 2 _ 4 _ 6 på tavlan. Räkna högt tillsammans och stanna vid varje lucka: ”Vad kommer här?” Skriv in talet. Gör sedan den första raden på bladet tillsammans.",
    "stuck": "Barnet pekar på varje ruta och räknar högt från början av raden. När det kommer till en tom ruta skriver det talet det just sa. Skriv gärna talen 1 till 20 på tavlan som stöd."
   },
   "K:count-how-many": {
@@ -1068,7 +1075,7 @@
      "stuck": "Barnet räknar en grupp i taget och sätter ett streck på varje bild det har räknat. Talet skriver det med fingret i luften innan det letar upp det."
     },
     "K-027": {
-     "say": "”Bilderna står i rader. Räkna alla bilderna och skriv hur många det är totalt.”",
+     "say": "”Bilderna står i rader. Räkna alla bilderna och skriv hur många det är tillsammans.”",
      "first": "Rita två rader med tre kryss på tavlan. Räkna rad för rad tillsammans: ”Ett, två, tre … fyra, fem, sex.” Visa att man räknar vidare på nästa rad och inte börjar om.",
      "stuck": "Barnet räknar en rad i taget, med fingret på varje bild, och fortsätter räkna på nästa rad. Det kan sätta ett litet streck på varje bild som är räknad."
     }
@@ -1116,14 +1123,14 @@
    }
   },
   "K:draw-shapes": {
-   "say": "”Läs formens namn. Dra streck mellan prickarna så att formen blir ritad. Finns det ett tjockt streck, börjar ni där.”",
+   "say": "”Jag läser formens namn. Dra streck mellan prickarna så att formen blir ritad. Finns det ett tjockt streck, börjar ni där.”",
    "first": "Rita en triangel, en kvadrat och en rektangel på tavlan och säg namnen. Räkna sidorna och hörnen tillsammans. Visa skillnaden: kvadraten har fyra lika långa sidor, rektangeln har två långa och två korta.",
    "stuck": "Läs formens namn för barnet och fråga hur många hörn formen har. Barnet väljer så många prickar och drar streck mellan dem."
   },
   "K:heavy-light": {
-   "say": "”Läs ordet med stora bokstäver i uppgiften: TYNGRE eller LÄTTARE. Tänk på hur det är i verkligheten, inte på hur stor bilden är. Ringa in den sak i varje rad som ordet säger.”",
-   "first": "Fråga klassen: ”Vad är tyngst, en stol eller en penna? Vad är lättast? Hur vet ni det?” Prata om att bilderna på bladet kan vara lika stora fast sakerna är olika tunga i verkligheten. Läs sedan ordet med stora bokstäver i uppgiften tillsammans.",
-   "stuck": "Fråga barnet: ”Vilken skulle vara svårast att lyfta? Vilken skulle vara lättast att bära?” Läs ordet i uppgiften igen: tyngre eller lättare?"
+   "say": "”Jag läser vad ni ska leta efter: den som är tyngre eller den som är lättare. Tänk på hur det är i verkligheten, inte på hur stor bilden är. Ringa in en sak i varje rad.”",
+   "first": "Fråga klassen: ”Vad är tyngre, en stol eller en penna? Vad är lättare? Hur vet ni det?” Prata om att bilderna på bladet kan vara lika stora fast sakerna är olika tunga i verkligheten. I uppgiften överst på bladet står TYNGRE eller LÄTTARE: läs den högt.",
+   "stuck": "Fråga barnet: ”Vilken skulle vara svårare att lyfta? Vilken skulle vara lättare att bära?” Läs ordet i uppgiften igen: tyngre eller lättare?"
   },
   "K:letter-case": {
    "say": "”Dra ett streck från varje stor bokstav till samma lilla bokstav.”",
@@ -1232,7 +1239,14 @@
   "K:numeral-formation": {
    "say": "”Spåra varje siffra. Börja vid den orangea pricken och följ pilarna. Skriv den sedan själv där det finns plats.”",
    "first": "Skriv siffran från bladet stort på tavlan och visa var du börjar och åt vilket håll du drar. Låt barnen skriva siffran i luften med fingret medan ni säger hur den går.",
-   "stuck": "Barnet följer siffran med fingret först och sedan med pennan. Visa startpricken igen och dra en gång tillsammans med barnet."
+   "stuck": "Barnet följer siffran med fingret först och sedan med pennan. Visa startpricken igen och dra en gång tillsammans med barnet.",
+   "byType": {
+    "K-467": {
+     "say": "”Räkna först bilderna och säg talet. Spåra sedan siffran. Börja vid den orangea pricken och följ pilarna.”",
+     "first": "Räkna bilderna i den första raden högt tillsammans och säg talet. Skriv siffran stort på tavlan och visa var du börjar och åt vilket håll du drar. Låt barnen skriva den i luften med fingret.",
+     "stuck": "Barnet sätter fingret på en bild i taget och räknar högt. Sedan följer det siffran med fingret först och därefter med pennan."
+    }
+   }
   },
   "K:one-to-one": {
    "say": "”Varje bild ska få en kompis. Dra ett streck från en bild i den ena gruppen till en bild i den andra, en och en. Varje bild får bara ett streck.”",
@@ -1250,7 +1264,7 @@
    "stuck": "Läs ordet vid bilden för barnet och fråga: ”Vad är tvärtom?” Låt barnet visa ordet med kroppen eller händerna."
   },
   "K:ordinal-position": {
-   "say": "”Börja vid pilen. Räkna bilderna: första, andra, tredje. Ringa in bilden på den plats som står i raden. 3:e eller 3. läser vi tredje.”",
+   "say": "”Börja vid pilen. Räkna bilderna: första, andra, tredje. Ringa in bilden på den plats som står i raden. 3:e läser vi tredje.”",
    "first": "Låt fem barn ställa sig på rad framme. Fråga: ”Vem står först? Vem är tredje?” Skriv 1:a, 2:a och 3:e på tavlan och läs dem tillsammans: första, andra, tredje. Gör sedan första raden på bladet tillsammans från pilen.",
    "stuck": "Barnet sätter fingret vid pilen och säger första, andra, tredje … med fingret på en bild i taget tills det kommer till talet.",
    "byType": {
@@ -1299,23 +1313,23 @@
    }
   },
   "K:position-words": {
-   "say": "”På varje kort står var ni ska titta: PÅ lådan, UNDER lådan eller BREDVID lådan. Ringa in bilden som finns just där.”",
-   "first": "Lägg en penna på, under och bredvid en bok på din bänk och låt klassen säga var den ligger. Läs orden PÅ, UNDER och BREDVID tillsammans. Gör sedan det första kortet på bladet tillsammans.",
+   "say": "”Jag läser ett kort i taget: på lådan, under lådan eller bredvid lådan. Ringa in bilden som finns just där.”",
+   "first": "Lägg en penna på, under och bredvid en bok på din bänk och låt klassen säga var den ligger. Gör sedan det första kortet på bladet tillsammans: på varje kort står PÅ, UNDER eller BREDVID, och det är du som läser.",
    "stuck": "Läs ordet på kortet för barnet och visa med händerna: på, under, bredvid. Fråga sedan: ”Vilken bild är där?”",
    "byType": {
     "K-066": {
-     "say": "”Läs ordet med stora bokstäver i uppgiften: det säger vilken rad ni ska titta på. Ringa in varje bild i den raden.”",
-     "first": "Rita tre rader med kryss på tavlan och peka: översta raden, mittersta raden, nedersta raden. Läs sedan uppgiften på bladet tillsammans och visa vilken rad den menar.",
+     "say": "”Jag läser vilken rad ni ska titta på. Ringa in varje bild i den raden.”",
+     "first": "Rita tre rader med kryss på tavlan och peka: översta raden, mittersta raden, nedersta raden. I uppgiften överst på bladet står raden med stora bokstäver: läs den högt och visa vilken rad det är.",
      "stuck": "Läs ordet för barnet. Barnet lägger fingret på raden och ringar in en bild i taget i just den raden."
     },
     "K-067": {
-     "say": "”Läs ordet med stora bokstäver i uppgiften. Ringa in varje bild som finns där: inuti den stora figuren eller utanför.”",
-     "first": "Rita en stor cirkel på tavlan med några kryss inuti och några utanför. Fråga vilka som är inuti och vilka som är utanför. Läs sedan uppgiften på bladet tillsammans.",
+     "say": "”Jag säger var ni ska titta: inuti den stora figuren eller utanför. Ringa in varje bild som finns där.”",
+     "first": "Rita en stor cirkel på tavlan med några kryss inuti och några utanför. Fråga vilka som är inuti och vilka som är utanför. I uppgiften överst på bladet står det med stora bokstäver var ni ska titta: läs det högt.",
      "stuck": "Barnet följer kanten på den stora figuren med fingret. Allt som är innanför kanten är inuti."
     },
     "K-065": {
-     "say": "”Läs ordet med stora bokstäver i uppgiften: VÄNSTER eller HÖGER. Ringa in varje bild på den sidan om linjen.”",
-     "first": "Låt alla lyfta vänster hand. Visa tricket: tummen och pekfingret på vänster hand gör ett L. Rita en lodrät linje på tavlan och sätt kryss på båda sidor; fråga vilka som är till vänster. Läs sedan uppgiften på bladet tillsammans.",
+     "say": "”Jag säger vänster eller höger. Ringa in varje bild på den sidan om linjen.”",
+     "first": "Låt alla lyfta vänster hand. Visa tricket: tummen och pekfingret på vänster hand gör ett L. Rita en lodrät linje på tavlan och sätt kryss på båda sidor; fråga vilka som är till vänster. I uppgiften överst på bladet står sidan med stora bokstäver, VÄNSTER eller HÖGER: läs den högt.",
      "stuck": "Barnet lyfter vänster hand eller gör L med tummen och pekfingret. Sedan lägger det handen på den sidan om linjen på bladet."
     }
    }
@@ -1409,9 +1423,9 @@
    }
   },
   "K:shape-naming": {
-   "say": "”Titta på varje form, också de som är vridna eller smala. Ringa in formens namn.”",
-   "first": "Rita en kvadrat på tavlan och samma kvadrat vriden så att den står på ett hörn. Fråga: ”Är det fortfarande en kvadrat?” Ja, sidorna är lika långa. Rita en smal triangel och en bred: båda har tre sidor. Läs namnen på bladet tillsammans.",
-   "stuck": "Barnet räknar sidorna och hörnen. Läs namnen för barnet: tre sidor är en triangel, fyra lika långa sidor är en kvadrat, rund utan hörn är en cirkel.",
+   "say": "”Titta på varje form, också de som är vridna eller smala. Jag läser namnen uppifrån och ner. Ringa in rätt namn när ni hör det.”",
+   "first": "Rita en kvadrat på tavlan och samma kvadrat vriden så att den står på ett hörn. Fråga: ”Är det fortfarande en kvadrat?” Ja, sidorna är lika långa och hörnen är raka. Rita en smal triangel och en bred: båda har tre sidor. Läs namnen på bladet tillsammans.",
+   "stuck": "Barnet räknar sidorna och hörnen. Läs namnen för barnet: tre sidor är en triangel, fyra lika långa sidor och raka hörn, som hörnet på ett papper, är en kvadrat, rund utan hörn är en cirkel.",
    "byType": {
     "K-265@w": {
      "say": "”Varje form har en färg. Titta i rutan högst upp. Måla alla cirklar i en färg, alla trianglar i en annan, precis som det står där.”",
@@ -1511,7 +1525,7 @@
   },
   "K:write-my-name": {
    "say": "”Nu skriver ni ert namn. Skriv av ert namn på den tomma raden. Ringa sedan in bokstäverna i ert namn i alfabetet och rita en prick för varje bokstav. Hur många bokstäver har ert namn?”",
-   "first": "Skriv varje barns namn med stor första bokstav på den översta raden; fråga barnet eller titta i klasslistan. Gör ditt eget namn som exempel på tavlan: skriv det, ringa in bokstäverna i ett alfabet, rita en prick för varje bokstav och räkna prickarna.",
+   "first": "Skriv varje barns namn med stor första bokstav på den översta raden innan lektionen börjar, efter klasslistan. Dela ut bladen genom att läsa upp namnen. Visa med ditt eget namn på tavlan: skriv det, ringa in bokstäverna i ett alfabet, rita en prick för varje bokstav och räkna prickarna.",
    "stuck": "Barnet skriver av en bokstav i taget och pekar på den. Har namnet samma bokstav två gånger, ritar barnet två prickar för den."
   },
   "3:prepare-reading-aloud": {
@@ -1762,7 +1776,7 @@
      "stuck": "Läs ordet för barnet och be det peka i sitt eget ansikte. Leta sedan efter samma del på bilden."
     },
     "K-361@w": {
-     "say": "”Titta på färgrutorna. Bredvid varje färg står en del av kroppen. Måla den delen i just den färgen.”",
+     "say": "”Jag läser en färg i taget och vilken del av kroppen som hör till. Måla den delen i just den färgen.”",
      "first": "Läs färgrutorna högt tillsammans, en i taget: färgen och ordet bredvid. Låt barnen peka på delen på bilden innan de målar. Kontrollera att alla har färgerna som behövs; annars byter ni färg på tavlan.",
      "stuck": "Läs en färgruta i taget för barnet. Barnet plockar fram färgen, pekar på kroppsdelen och målar den innan ni läser nästa."
     },
@@ -1789,9 +1803,9 @@
    "stuck": "Fråga: ”Skulle du frysa om fingrarna eller bli varm av den här?”",
    "byType": {
     "K-356@w": {
-     "say": "”Så här ritar man väder i en väderprognos. Titta på varje symbol och dra ett streck till ordet som hör till.”",
+     "say": "”Titta på varje symbol. Säg vilket väder den visar. Jag läser orden ett i taget, och ni drar ett streck när ni hör rätt ord.”",
      "first": "Titta ut genom fönstret: ”Vilket väder är det i dag?” Läs alla väderorden på bladet högt, ett i taget, och låt barnen visa med händerna hur det regnar, snöar och blåser. Gör den första symbolen ihop.",
-     "stuck": "Läs orden för barnet ett i taget och peka på dem. Barnet säger först vad symbolen visar och letar sedan efter ordets första bokstav."
+     "stuck": "Peka på en symbol och låt barnet säga vad den visar. Läs sedan orden ett i taget och peka på dem, tills barnet säger stopp vid det rätta."
     },
     "K-365@w": {
      "say": "”Titta på termometern. Är det kallt, varmt eller hett? Ringa in bilden som passar till den temperaturen.”",
@@ -1830,7 +1844,7 @@
   "K:recycling": {
    "say": "”Sakerna på bladet är tomma eller slut. I vilken tunna ska de ligga? Ringa in rätt tunna i varje ruta.”",
    "first": "Läs tunnornas namn högt tillsammans: papper, plast, metall, glas och matavfall. Känn på något i klassrummet och fråga vad det är gjort av. Gör den första rutan ihop.",
-   "stuck": "Fråga: ”Vad är saken gjord av?” Leta sedan upp tunnan med samma ord.",
+   "stuck": "Fråga: ”Vad är saken gjord av?” Läs sedan tunnornas namn igen, ett i taget, tills barnet säger stopp.",
    "byType": {
     "K-357@w": {
      "say": "”Allt på bladet är tomt eller slut. Vi slänger det i rätt tunna, så att det kan bli något nytt. Dra ett streck från varje sak till rätt tunna.”",
@@ -2386,7 +2400,7 @@
   },
   "K:light-helps-us-see": {
    "say": "”Vi behöver ljus för att se. Titta på de tre bilderna. Skriv 1 där det är ljusast och 3 där det är mörkast. Ringa sedan in de fyra sakerna som lyser själva.”",
-   "first": "Släck lampan en kort stund och tänd igen. Fråga: ”När såg ni bäst?” Gör siffrorna tillsammans. Säg vad de små bilderna heter och bestäm om den första lyser själv. I rutan ritar barnen något som lyser; det behöver inte vara något hemifrån. Det andra bladet är till dig: där står det du läser högt, och facit. Dela bara ut det första.",
+   "first": "Säg först: ”Nu släcker jag en liten stund, bara tills vi har räknat till tio.” Låt den som vill sitta bredvid dig. Räkna, tänd igen och fråga: ”När såg ni bäst?” Gör siffrorna tillsammans. Säg vad de små bilderna heter och bestäm om den första lyser själv. I rutan ritar barnen något som lyser; det behöver inte vara något hemifrån. Det andra bladet är till dig: där står det du läser högt, och facit. Dela bara ut det första.",
    "stuck": "Fråga om en bild i taget: ”Om rummet är helt mörkt, skulle den här lysa då?” En jacka eller en sten lyser inte själv."
   },
   "K:flashlight-shadows": {
@@ -2405,8 +2419,8 @@
    "stuck": "Säg frågan med andra ord: ”Vill vi veta hur tung den är, hur lång den är, hur mycket som får plats, eller vill vi se något litet?”"
   },
   "K:push-pull": {
-   "say": "”När man puttar går saken bort ifrån en. När man drar kommer saken efter en. Titta på bilden. Puttar de eller drar de? Ringa in rätt ord och pil.”",
-   "first": "Putta en stol framför dig och dra den sedan efter dig. Klassen säger ”putta” eller ”dra”. Visa den röda pricken på bladet: den visar vem som puttar eller drar. Läs den första raden högt och gör den ihop. Det andra bladet är till dig: där står det du läser högt, och facit. Dela bara ut det första.",
+   "say": "”När man puttar går saken bort ifrån en. När man drar kommer saken efter en. Titta på bilden. Puttar de eller drar de? Ringa in rätt pil.”",
+   "first": "Putta en stol framför dig och dra den sedan efter dig. Klassen säger ”putta” eller ”dra”. Visa den röda pricken på bladet: den visar vem som puttar eller drar. Visa också vilken pil som betyder putta och vilken som betyder dra. Läs den första raden högt och gör den ihop. Det andra bladet är till dig: där står det du läser högt, och facit. Dela bara ut det första.",
    "stuck": "Barnet låtsas göra som på bilden. Fråga: ”Går saken före dig eller efter dig?”"
   },
   "K:electricity-detectives": {
@@ -2436,8 +2450,8 @@
   },
   "K:caring-for-animals": {
    "say": "”Djur vill ofta vara i fred. Lyssna på de tre svaren. Vilket är snällt mot djuret? Ringa in siffran.”",
-   "first": "Fråga: ”Hur märker man att ett djur är rädd?” Läs den första raden högt med alla tre svaren. Läs den en gång till och låt barnen sätta fingret på siffran innan de ringar in. Det andra bladet är till dig: där står det du läser högt, och facit. Dela bara ut det första.",
-   "stuck": "Läs ett svar i taget och fråga: ”Vad händer med djuret då? Blir det rädd eller lugnt?”"
+   "first": "Fråga: ”Hur märker man att ett djur är oroligt?” Läs den första raden högt med alla tre svaren. Läs den en gång till och låt barnen sätta fingret på siffran innan de ringar in. Det andra bladet är till dig: där står det du läser högt, och facit. Dela bara ut det första.",
+   "stuck": "Läs ett svar i taget och fråga: ”Vad händer med djuret då? Blir det skrämt eller lugnt?”"
   },
   "K:good-for-tomorrow": {
    "say": "”Vi kan vara rädda om naturen med små saker. Titta på bilden och lyssna. Är det bra för naturen? Ringa in tummen upp eller tummen ner.”",
@@ -2485,12 +2499,12 @@
      "stuck": "Fråga: ”Skulle du le eller gråta? Skulle du vilja springa dit eller gömma dig?”"
     },
     "K-332@w": {
-     "say": "”Vid varje cirkel står en känsla. Rita ett ansikte som visar den känslan. Tänk på munnen, ögonen och ögonbrynen.”",
-     "first": "Rita en tom cirkel på tavlan. Fråga: ”Hur ser munnen ut när man är glad? Hur ser ögonbrynen ut när man är arg?” Rita det klassen säger. Läs sedan orden på bladet högt.",
+     "say": "”Jag läser en känsla i taget. Rita ett ansikte som visar den. Tänk på munnen, ögonen och ögonbrynen.”",
+     "first": "Rita en tom cirkel på tavlan. Fråga: ”Hur ser munnen ut när man är glad? Hur ser ögonbrynen ut när man är arg?” Rita det klassen säger. Läs sedan ett ord i taget på bladet och vänta tills alla har ritat innan du läser nästa.",
      "stuck": "Läs ordet för barnet och be det göra miner. Barnet känner på sin egen mun och ritar den först."
     },
     "K-334@w": {
-     "say": "”Läs känsloordet. Titta på ansiktena i raden och ringa in det som visar just den känslan.”",
+     "say": "”Jag läser ett känsloord. Titta på ansiktena i raden och ringa in det som visar den känslan.”",
      "first": "Läs alla känsloorden på bladet högt och låt barnen visa varje känsla med ansiktet. Gör den första raden tillsammans och fråga: ”Hur ser ni det?”",
      "stuck": "Läs ordet för barnet. Titta på munnen i varje ansikte först och sedan på ögonen."
     },
@@ -2500,7 +2514,7 @@
      "stuck": "Säg: ”Det går bra att välja två, eller det som är nästan rätt.” Är ett barn mycket ledset: sätt dig nära, lyssna och säg till en kollega som känner barnet."
     },
     "K-319@w": {
-     "say": "”Titta på varje ansikte. Vad känner det? Dra ett streck till rätt känsloord.”",
+     "say": "”Titta på varje ansikte. Vad känner det? Jag läser orden, och ni drar ett streck till rätt ord.”",
      "first": "Läs känsloorden på bladet högt och låt barnen visa varje känsla med ansiktet. Gör det första ansiktet ihop. Säg att några ord kan bli över.",
      "stuck": "Läs orden för barnet ett i taget. Fråga om ansiktet: ”Är munnen öppen eller stängd? Pekar mungiporna upp eller ner?”"
     }
@@ -2532,12 +2546,12 @@
    "stuck": "Läs meningen igen. Fråga: ”Skulle du kunna se det här i skogen på riktigt?”"
   },
   "K:family": {
-   "say": "”Bilden är ett släktträd. Strecken visar vilka som hör ihop. Läs familjeorden, hitta personen och skriv rätt siffra i rutan.”",
+   "say": "”Bilden är ett släktträd. Strecken visar vilka som hör ihop. Jag läser ett familjeord i taget. Hitta personen och skriv rätt siffra i rutan.”",
    "first": "Läs familjeorden på bladet högt. Hitta barnet med namnet i trädet tillsammans: det är från det barnet vi räknar. Säg att familjer ser olika ut och att det här är en påhittad familj. Gör det första ordet ihop.",
    "stuck": "Barnet sätter fingret på barnet med namnet och följer strecket uppåt till föräldrarna och ett steg till, till deras föräldrar.",
    "byType": {
     "K-375@w": {
-     "say": "”Varje person i trädet har en siffra. Leta upp samma siffra på raden, spåra ordet och skriv det en gång till.”",
+     "say": "”Varje person i trädet har en siffra. Leta upp samma siffra på raden. Jag säger ordet, och ni spårar det.”",
      "first": "Läs familjeorden högt tillsammans. Hitta barnet med namnet i trädet och säg vem person 1 är i den här påhittade familjen. Spåra det första ordet ihop.",
      "stuck": "Barnet säger ordet långsamt och följer bokstäverna med fingret innan det skriver."
     }
@@ -2986,7 +3000,7 @@
    "stuck": "Fråga: ”Vad berättade kompisen om?” Läs sedan en fråga i taget och fråga: ”Handlar den om samma sak?”"
   },
   "K:fact-text-key-details": {
-   "say": "”Jag läser en text ur en faktabok två gånger. Sedan ställer jag frågor. Ringa in bilden som visar svaret, det som stod i texten.”",
+   "say": "”Jag läser en text ur en faktabok två gånger. Sedan ställer jag frågor. Lyssna på texten. Ringa in rätt svar, det är en bild.”",
    "first": "Sidan Till läraren, sist i utskriften, är bara för dig: där står allt du läser högt, och facit. Säg vad texten handlar om och fråga: ”Vad vet ni redan?” Läs texten långsamt två gånger. Läs den första frågan och gör den raden tillsammans. Fråga: ”Hur vet vi det?” Vi hörde det i texten.",
    "stuck": "Läs den mening i texten där svaret finns en gång till och ställ frågan igen. Låt barnet peka innan det ringar in."
   },

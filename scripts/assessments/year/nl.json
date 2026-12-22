@@ -108,12 +108,6 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:compare-groups#meer-minder-evenveel",
-       "n": 2,
-       "title": "Welke groep heeft meer? En minder?",
-       "type": "K-008"
-      },
-      {
        "lesson": "K:conservation",
        "n": 3,
        "title": "Evenveel, ook als ze anders liggen",
@@ -124,6 +118,12 @@
        "n": 4,
        "title": "Eén meer, één minder",
        "type": "K-443"
+      },
+      {
+       "lesson": "K:compare-groups#meer-minder-evenveel",
+       "n": 2,
+       "title": "Welke groep heeft meer? En minder?",
+       "type": "K-008"
       }
      ]
     },
@@ -436,12 +436,6 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:compare-groups#meer-minder-evenveel",
-       "n": 2,
-       "title": "Welke groep heeft meer? En minder?",
-       "type": "K-008"
-      },
-      {
        "lesson": "K:conservation",
        "n": 3,
        "title": "Evenveel, ook als ze anders liggen",
@@ -452,6 +446,12 @@
        "n": 4,
        "title": "Eén meer, één minder",
        "type": "K-443"
+      },
+      {
+       "lesson": "K:compare-groups#meer-minder-evenveel",
+       "n": 2,
+       "title": "Welke groep heeft meer? En minder?",
+       "type": "K-008"
       }
      ]
     },
@@ -676,29 +676,18 @@
     },
     {
      "unit": "nl1-verdubbelen-en-halveren",
-     "lesson": "1:doubles-halves",
-     "n": 1,
-     "title": "Verdubbelen en halveren met plaatjes",
-     "type": "G1-270",
-     "rank": 1,
+     "lesson": "1:near-doubles",
+     "n": 4,
+     "title": "Bijna-dubbelsommen",
+     "type": "G1-449",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
      "alts": [
       {
-       "lesson": "1:near-doubles",
-       "n": 4,
-       "title": "Bijna-dubbelsommen",
-       "type": "G1-449"
-      },
-      {
-       "lesson": "1:odd-even-pairs",
-       "n": 5,
-       "title": "Even of oneven?",
-       "type": "G1-369"
-      },
-      {
-       "lesson": "1:number-walls",
-       "n": 7,
-       "title": "Rekenpiramides tot 10",
-       "type": "G1-266"
+       "lesson": "1:doubles-halves",
+       "n": 1,
+       "title": "Verdubbelen en halveren met plaatjes",
+       "type": "G1-270"
       }
      ]
     },
@@ -732,24 +721,13 @@
     },
     {
      "unit": "nl1-rekenen-tot-20",
-     "lesson": "1:missing-number-equations#rekenen-tot-20",
-     "n": 5,
-     "title": "Stipsommen tot 20",
-     "type": "G1-215",
-     "rank": 1,
+     "lesson": "1:fluency-within-20#rekenen-tot-20-3",
+     "n": 7,
+     "title": "Plus- en minsommen tot 20 uit het hoofd",
+     "type": "G1-216",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
      "alts": [
-      {
-       "lesson": "1:fluency-within-20#rekenen-tot-20-3",
-       "n": 7,
-       "title": "Plus- en minsommen tot 20 uit het hoofd",
-       "type": "G1-216"
-      },
-      {
-       "lesson": "1:fluency-within-20#rekenen-tot-20",
-       "n": 1,
-       "title": "Optellen over het tiental: eerst naar 10",
-       "type": "G1-439"
-      },
       {
        "lesson": "1:fluency-within-20#rekenen-tot-20-2",
        "n": 2,
@@ -760,57 +738,35 @@
     },
     {
      "unit": "nl1-verhaaltjessommen-tot-20",
-     "lesson": "1:word-problems#verhaaltjessommen-tot-20",
-     "n": 1,
-     "title": "Verhaaltjessommen tot 10 met plaatjes",
-     "type": "G1-240",
-     "rank": 1,
+     "lesson": "1:word-problems#verhaaltjessommen-tot-20-2",
+     "n": 2,
+     "title": "Verhaalsommen: welk deel ontbreekt?",
+     "type": "G1-567",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
      "alts": [
-      {
-       "lesson": "1:word-problems#verhaaltjessommen-tot-20-2",
-       "n": 2,
-       "title": "Verhaalsommen: welk deel ontbreekt?",
-       "type": "G1-567"
-      },
       {
        "lesson": "1:word-problems#verhaaltjessommen-tot-20-5",
        "n": 5,
        "title": "Verhaaltjessommen: vergelijken",
        "type": "G1-511"
-      },
-      {
-       "lesson": "1:add-three-addends#verhaaltjessommen-tot-20",
-       "n": 7,
-       "title": "Drie getallen optellen: zoek eerst 10",
-       "type": "G1-570"
       }
      ]
     },
     {
      "unit": "nl1-klok-kalender-geld",
-     "lesson": "1:time-set-hands",
-     "n": 2,
-     "title": "Wijzers tekenen: hele en halve uren",
-     "type": "G1-233",
-     "rank": 1,
+     "lesson": "1:time-read",
+     "n": 1,
+     "title": "Klokkijken: hele en halve uren",
+     "type": "G1-148",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
      "alts": [
       {
-       "lesson": "1:time-read",
-       "n": 1,
-       "title": "Klokkijken: hele en halve uren",
-       "type": "G1-148"
-      },
-      {
-       "lesson": "1:days-months-seasons",
-       "n": 5,
-       "title": "Gisteren, vandaag, morgen",
-       "type": "G1-319"
-      },
-      {
-       "lesson": "1:ordinal-numbers",
-       "n": 7,
-       "title": "Rangtelwoorden: tellen vanaf de vlag",
-       "type": "G1-315"
+       "lesson": "1:time-set-hands",
+       "n": 2,
+       "title": "Wijzers tekenen: hele en halve uren",
+       "type": "G1-233"
       }
      ]
     },
@@ -1115,12 +1071,6 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:compare-groups#meer-minder-evenveel",
-       "n": 2,
-       "title": "Welke groep heeft meer? En minder?",
-       "type": "K-008"
-      },
-      {
        "lesson": "K:conservation",
        "n": 3,
        "title": "Evenveel, ook als ze anders liggen",
@@ -1131,6 +1081,12 @@
        "n": 4,
        "title": "Eén meer, één minder",
        "type": "K-443"
+      },
+      {
+       "lesson": "K:compare-groups#meer-minder-evenveel",
+       "n": 2,
+       "title": "Welke groep heeft meer? En minder?",
+       "type": "K-008"
       }
      ]
     },
@@ -1337,69 +1293,35 @@
     },
     {
      "unit": "nl2-rekenen-tot-100",
-     "lesson": "1:mental-math-to-100",
-     "n": 1,
-     "title": "Tientallen erbij en eraf",
-     "type": "G1-558",
-     "rank": 1,
+     "lesson": "1:mental-math-to-100#rekenen-tot-100-4",
+     "n": 5,
+     "title": "Tientallen en eenheden apart optellen",
+     "type": "G2-504",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
      "alts": [
-      {
-       "lesson": "1:mental-math-to-100#rekenen-tot-100-2",
-       "n": 3,
-       "title": "Eenheden erbij en eraf",
-       "type": "G1-559"
-      },
-      {
-       "lesson": "1:mental-math-to-100#rekenen-tot-100-4",
-       "n": 5,
-       "title": "Tientallen en eenheden apart optellen",
-       "type": "G2-504"
-      },
       {
        "lesson": "1:mental-math-to-100#rekenen-tot-100-3",
        "n": 4,
        "title": "Optellen over het tiental",
        "type": "G1-557"
-      },
-      {
-       "lesson": "2:subtract-with-blocks",
-       "n": 8,
-       "title": "Aftrekken met MAB: een tiental inwisselen",
-       "type": "G2-513"
       }
      ]
     },
     {
      "unit": "nl2-lege-getallenlijn",
-     "lesson": "1:mental-math-to-100#lege-getallenlijn",
-     "n": 4,
-     "title": "Hoofdrekenen tot 100",
-     "type": "G1-446",
-     "rank": 1,
+     "lesson": "1:open-number-line#lege-getallenlijn-2",
+     "n": 3,
+     "title": "Aftrekken op de lege getallenlijn",
+     "type": "G2-501",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
      "alts": [
-      {
-       "lesson": "2:add-sub-within-100-practice",
-       "n": 5,
-       "title": "Rekenpiramide en rekendoolhof tot 100",
-       "type": "G2-313"
-      },
-      {
-       "lesson": "1:open-number-line",
-       "n": 1,
-       "title": "Springen op de lege getallenlijn",
-       "type": "G1-438"
-      },
       {
        "lesson": "1:open-number-line#lege-getallenlijn",
        "n": 2,
        "title": "Optellen op de lege getallenlijn",
        "type": "G2-500"
-      },
-      {
-       "lesson": "1:open-number-line#lege-getallenlijn-2",
-       "n": 3,
-       "title": "Aftrekken op de lege getallenlijn",
-       "type": "G2-501"
       }
      ]
     },
@@ -1422,12 +1344,6 @@
        "n": 3,
        "title": "Vergelijken met twee stroken",
        "type": "G2-512"
-      },
-      {
-       "lesson": "2:two-step-word-problems#verhaaltjessommen-tot-100-3",
-       "n": 4,
-       "title": "Verhaaltjessommen in twee stappen",
-       "type": "G2-511"
       }
      ]
     },
@@ -1461,35 +1377,18 @@
     },
     {
      "unit": "nl2-keersommen-en-tafels",
-     "lesson": "3:times-tables",
-     "n": 7,
-     "title": "De tafel van 2",
-     "type": "G3-364",
-     "rank": 1,
+     "lesson": "3:times-tables#keersommen-en-tafels-4",
+     "n": 11,
+     "title": "De tafel van 4",
+     "type": "G3-368",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
      "alts": [
-      {
-       "lesson": "3:times-tables#keersommen-en-tafels-2",
-       "n": 9,
-       "title": "De tafel van 5",
-       "type": "G3-365"
-      },
       {
        "lesson": "3:times-tables#keersommen-en-tafels-3",
        "n": 10,
        "title": "De tafel van 3",
        "type": "G3-367"
-      },
-      {
-       "lesson": "3:times-tables#keersommen-en-tafels-4",
-       "n": 11,
-       "title": "De tafel van 4",
-       "type": "G3-368"
-      },
-      {
-       "lesson": "2:arrays",
-       "n": 2,
-       "title": "Rijen en kolommen",
-       "type": "G2-212"
       }
      ]
     },
@@ -1561,31 +1460,14 @@
      "n": 2,
      "title": "Wijzers tekenen: kwart over en kwart voor",
      "type": "G1-235",
-     "rank": 1,
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
      "alts": [
-      {
-       "lesson": "2:calendar#klok-kalender-geld",
-       "n": 4,
-       "title": "Hoeveel dagen ertussen?",
-       "type": "G2-312"
-      },
       {
        "lesson": "1:coins#klok-kalender-geld-2",
        "n": 5,
        "title": "Munten tellen in centen",
        "type": "G1-229"
-      },
-      {
-       "lesson": "2:time-5-min-quarter",
-       "n": 1,
-       "title": "Kwart over en kwart voor",
-       "type": "G2-250"
-      },
-      {
-       "lesson": "2:shopping-money",
-       "n": 7,
-       "title": "Gepast betalen",
-       "type": "G2-472"
       }
      ]
     },
@@ -1782,12 +1664,6 @@
        "n": 3,
        "title": "Vergelijken met twee stroken",
        "type": "G2-512"
-      },
-      {
-       "lesson": "2:two-step-word-problems#verhaaltjessommen-tot-100-3",
-       "n": 4,
-       "title": "Verhaaltjessommen in twee stappen",
-       "type": "G2-511"
       }
      ]
     },
@@ -2131,69 +2007,35 @@
     },
     {
      "unit": "nl3-afronden-en-schatten",
-     "lesson": "3:rounding#afronden-en-schatten",
-     "n": 3,
-     "title": "Naar boven of naar beneden afronden?",
-     "type": "G3-387",
-     "rank": 1,
+     "lesson": "3:rounding#afronden-en-schatten-2",
+     "n": 4,
+     "title": "Afronden op tientallen en honderdtallen",
+     "type": "G3-391",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
      "alts": [
-      {
-       "lesson": "3:rounding#afronden-en-schatten-2",
-       "n": 4,
-       "title": "Afronden op tientallen en honderdtallen",
-       "type": "G3-391"
-      },
       {
        "lesson": "3:estimate-by-rounding",
        "n": 5,
        "title": "Eerst afronden, dan schatten",
        "type": "G3-389"
-      },
-      {
-       "lesson": "2:round-to-ten",
-       "n": 1,
-       "title": "Afronden op tientallen",
-       "type": "G2-221"
-      },
-      {
-       "lesson": "3:rounding",
-       "n": 2,
-       "title": "Afronden op honderdtallen",
-       "type": "G3-323"
       }
      ]
     },
     {
      "unit": "nl3-cijferend-optellen-aftrekken",
-     "lesson": "3:column-regrouping#cijferend-optellen-aftrekken",
-     "n": 6,
-     "title": "Optellen met onthouden tot 1000",
-     "type": "G3-361",
-     "rank": 1,
+     "lesson": "3:column-regrouping#cijferend-optellen-aftrekken-4",
+     "n": 11,
+     "title": "Onthouden en lenen door elkaar",
+     "type": "G3-357",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
      "alts": [
       {
        "lesson": "2:column-method#cijferend-optellen-aftrekken-4",
        "n": 9,
        "title": "Aftrekken met lenen tot 1000",
        "type": "G2-502"
-      },
-      {
-       "lesson": "3:balance-equations",
-       "n": 1,
-       "title": "Maak het in evenwicht",
-       "type": "G3-350"
-      },
-      {
-       "lesson": "2:column-method",
-       "n": 2,
-       "title": "Onder elkaar optellen tot 100",
-       "type": "G2-255"
-      },
-      {
-       "lesson": "3:column-regrouping#cijferend-optellen-aftrekken-3",
-       "n": 10,
-       "title": "Lenen over de nul",
-       "type": "G3-362"
       }
      ]
     },
@@ -2266,46 +2108,23 @@
        "n": 4,
        "title": "Twee stappen tot 1000: erbij en eraf",
        "type": "G3-485"
-      },
-      {
-       "lesson": "3:two-step-word-problems#verhaaltjessommen-en-geld",
-       "n": 5,
-       "title": "Twee stappen: keer en delen",
-       "type": "G3-486"
       }
      ]
     },
     {
      "unit": "nl3-klok-en-tijd",
-     "lesson": "2:time-5-min-quarter#klok-en-tijd",
-     "n": 1,
-     "title": "Hoe laat is het? Per vijf minuten",
-     "type": "G2-249",
-     "rank": 1,
+     "lesson": "3:time-to-minute",
+     "n": 3,
+     "title": "Tot op de minuut",
+     "type": "G3-354",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
      "alts": [
-      {
-       "lesson": "1:time-set-hands#klok-en-tijd",
-       "n": 2,
-       "title": "Wijzers tekenen per vijf minuten",
-       "type": "G1-237"
-      },
       {
        "lesson": "3:add-subtract-time",
        "n": 6,
        "title": "Tijd optellen en aftrekken",
        "type": "G3-356"
-      },
-      {
-       "lesson": "3:time-12-24",
-       "n": 4,
-       "title": "De 24-uursklok",
-       "type": "G3-355"
-      },
-      {
-       "lesson": "3:elapsed-duration",
-       "n": 5,
-       "title": "Hoeveel tijd is er voorbij?",
-       "type": "G3-344"
       }
      ]
     },
@@ -2489,57 +2308,57 @@
     },
     {
      "unit": "nl3-afronden-en-schatten",
-     "lesson": "3:rounding#afronden-en-schatten",
-     "n": 3,
-     "title": "Naar boven of naar beneden afronden?",
-     "type": "G3-387",
+     "lesson": "2:round-to-ten",
+     "n": 1,
+     "title": "Afronden op tientallen",
+     "type": "G2-221",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "3:rounding#afronden-en-schatten",
+       "n": 3,
+       "title": "Naar boven of naar beneden afronden?",
+       "type": "G3-387"
+      },
+      {
+       "lesson": "3:rounding#afronden-en-schatten-2",
+       "n": 4,
+       "title": "Afronden op tientallen en honderdtallen",
+       "type": "G3-391"
+      },
       {
        "lesson": "3:estimate-by-rounding",
        "n": 5,
        "title": "Eerst afronden, dan schatten",
        "type": "G3-389"
-      },
-      {
-       "lesson": "2:round-to-ten",
-       "n": 1,
-       "title": "Afronden op tientallen",
-       "type": "G2-221"
-      },
-      {
-       "lesson": "3:rounding",
-       "n": 2,
-       "title": "Afronden op honderdtallen",
-       "type": "G3-323"
       }
      ]
     },
     {
      "unit": "nl3-afronden-en-schatten",
-     "lesson": "3:rounding#afronden-en-schatten-2",
-     "n": 4,
-     "title": "Afronden op tientallen en honderdtallen",
-     "type": "G3-391",
+     "lesson": "3:rounding",
+     "n": 2,
+     "title": "Afronden op honderdtallen",
+     "type": "G3-323",
      "rank": 2,
      "alts": [
+      {
+       "lesson": "3:rounding#afronden-en-schatten",
+       "n": 3,
+       "title": "Naar boven of naar beneden afronden?",
+       "type": "G3-387"
+      },
+      {
+       "lesson": "3:rounding#afronden-en-schatten-2",
+       "n": 4,
+       "title": "Afronden op tientallen en honderdtallen",
+       "type": "G3-391"
+      },
       {
        "lesson": "3:estimate-by-rounding",
        "n": 5,
        "title": "Eerst afronden, dan schatten",
        "type": "G3-389"
-      },
-      {
-       "lesson": "2:round-to-ten",
-       "n": 1,
-       "title": "Afronden op tientallen",
-       "type": "G2-221"
-      },
-      {
-       "lesson": "3:rounding",
-       "n": 2,
-       "title": "Afronden op honderdtallen",
-       "type": "G3-323"
       }
      ]
     },
@@ -2558,16 +2377,16 @@
        "type": "G2-502"
       },
       {
+       "lesson": "3:column-regrouping#cijferend-optellen-aftrekken-4",
+       "n": 11,
+       "title": "Onthouden en lenen door elkaar",
+       "type": "G3-357"
+      },
+      {
        "lesson": "3:balance-equations",
        "n": 1,
        "title": "Maak het in evenwicht",
        "type": "G3-350"
-      },
-      {
-       "lesson": "2:column-method",
-       "n": 2,
-       "title": "Onder elkaar optellen tot 100",
-       "type": "G2-255"
       },
       {
        "lesson": "3:column-regrouping#cijferend-optellen-aftrekken-3",
@@ -2786,12 +2605,6 @@
        "n": 3,
        "title": "Vergelijken met twee stroken",
        "type": "G2-512"
-      },
-      {
-       "lesson": "2:two-step-word-problems#verhaaltjessommen-tot-100-3",
-       "n": 4,
-       "title": "Verhaaltjessommen in twee stappen",
-       "type": "G2-511"
       }
      ]
     },
@@ -2825,18 +2638,12 @@
     },
     {
      "unit": "nl2-keersommen-en-tafels",
-     "lesson": "3:times-tables",
-     "n": 7,
-     "title": "De tafel van 2",
-     "type": "G3-364",
+     "lesson": "3:times-tables#keersommen-en-tafels",
+     "n": 8,
+     "title": "De tafel van 10",
+     "type": "G3-366",
      "rank": 1,
      "alts": [
-      {
-       "lesson": "3:times-tables#keersommen-en-tafels-2",
-       "n": 9,
-       "title": "De tafel van 5",
-       "type": "G3-365"
-      },
       {
        "lesson": "3:times-tables#keersommen-en-tafels-3",
        "n": 10,
@@ -2908,20 +2715,6 @@
  ],
  "rulings": {
   "year-2-math-end": {
-   "drop": [
-    {
-     "unit": "nl2-klok-kalender-geld",
-     "lesson": "1:time-set-hands#klok-kalender-geld",
-     "reason": "Its few clock cards are all in the unit check, and the calendar cards of its alternate do not fit the card of a year check."
-    }
-   ],
-   "add": [
-    {
-     "unit": "nl2-klok-kalender-geld",
-     "lesson": "2:time-5-min-quarter",
-     "reason": "Reading the clock is a core skill of groep 4; this lesson has cards enough for one more check."
-    }
-   ],
    "place": [
     {
      "unit": "nl2-rekenen-tot-100",
@@ -2944,6 +2737,14 @@
      "lessons": [
       "3:times-tables#keersommen-en-tafels-4",
       "3:times-tables#keersommen-en-tafels-3"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl2-klok-kalender-geld",
+     "lessons": [
+      "1:time-set-hands#klok-kalender-geld",
+      "1:coins#klok-kalender-geld-2"
      ],
      "reason": "The end of the school year asks the harder step of this unit."
     }

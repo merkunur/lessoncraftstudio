@@ -377,7 +377,7 @@
      "lesson": 2,
      "title": "Flere eller færre?",
      "type": "K-008",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 2,
@@ -391,7 +391,7 @@
      "lesson": 4,
      "title": "Én til, én færre",
      "type": "K-443",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 4,
@@ -412,13 +412,15 @@
      "pages": 2,
      "cards": [
       [
-       "c9cda3e85c960ae3"
+       "91c2c0cd8e56849f",
+       "957c46f0f5d3e4b4"
       ],
       [
        "c820252d784b488f"
       ],
       [
-       "a71a1ba28960dd4d"
+       "a71a1ba28960dd4d",
+       "0faa8f6ac30cc4b1"
       ],
       [
        "db58184fc6558d27",
@@ -427,12 +429,14 @@
      ],
      "pos": [
       [
-       0
+       0,
+       1
       ],
       [
        0
       ],
       [
+       null,
        null
       ],
       [
@@ -442,28 +446,32 @@
      ],
      "kinds": [
       [
-       ""
+       "·venstre",
+       "·hoyre"
       ],
       [
        ""
       ],
       [
-       "w w → ?"
+       "·less",
+       "·more"
       ],
       [
-       "",
-       ""
+       "·hoyre",
+       "·venstre"
       ]
      ],
      "sizes": [
       [
-       7
+       8,
+       5
       ],
       [
        6
       ],
       [
-       7
+       7,
+       5
       ],
       [
        0,
@@ -475,58 +483,66 @@
      "pages": 2,
      "cards": [
       [
-       "fb373fbb0aa1af6e"
+       "980c98f612a1f6a9",
+       "672919f21bb45883"
       ],
       [
        "d2e912eae28ada85"
       ],
       [
-       "c70eebc4aa5df0a4"
+       "c70eebc4aa5df0a4",
+       "55d41e6689f96135"
       ],
       [
-       "a031772ef6665427",
-       "18ce55d3db9c379e"
+       "327f186853c03d5c",
+       "f51a9674daddfed5"
       ]
      ],
      "pos": [
       [
+       0,
        1
       ],
       [
        1
       ],
       [
+       null,
        null
       ],
       [
-       0,
-       1
+       1,
+       0
       ]
      ],
      "kinds": [
       [
-       ""
+       "·venstre",
+       "·hoyre"
       ],
       [
        ""
       ],
       [
-       "w w → ?"
+       "·less",
+       "·more"
       ],
       [
-       "",
-       ""
+       "·hoyre",
+       "·venstre"
       ]
      ],
      "sizes": [
       [
-       8
+       8,
+       4
       ],
       [
        8
       ],
       [
-       8
+       8,
+       6
       ],
       [
        0,
@@ -546,14 +562,14 @@
      "lesson": 1,
      "title": "Hva heter figuren?",
      "type": "K-368",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 2,
      "lesson": 3,
      "title": "Figurer i nærmiljøet",
      "type": "K-371",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 3,
@@ -582,10 +598,12 @@
      "pages": 2,
      "cards": [
       [
-       "18958b9cdda50f87"
+       "35a1a25c8f4c236d",
+       "a959504e91f964f4"
       ],
       [
-       "7f64f43a663f928c"
+       "2eba2ce6f3ff1b8e",
+       "edd1edb239ba5b30"
       ],
       [
        "5ff5032a160a5f87"
@@ -596,10 +614,12 @@
      ],
      "pos": [
       [
-       0
+       0,
+       2
       ],
       [
-       1
+       1,
+       2
       ],
       [
        null
@@ -610,10 +630,12 @@
      ],
      "kinds": [
       [
-       "choose 1"
+       "·kvadrat",
+       "·sirkel"
       ],
       [
-       "one"
+       "·sirkel",
+       "·rektangel"
       ],
       [
        "?"
@@ -624,9 +646,11 @@
      ],
      "sizes": [
       [
+       0,
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -641,10 +665,12 @@
      "pages": 2,
      "cards": [
       [
-       "1f7f72240a5ed614"
+       "212659d0062e5246",
+       "4785e827f6eae645"
       ],
       [
-       "7fca5b850321514d"
+       "3346e6b7c45735ac",
+       "ad6c5adc87347146"
       ],
       [
        "e3b3dd4fd4e83f4e"
@@ -655,9 +681,11 @@
      ],
      "pos": [
       [
-       1
+       1,
+       0
       ],
       [
+       0,
        0
       ],
       [
@@ -669,10 +697,12 @@
      ],
      "kinds": [
       [
-       "choose 1"
+       "·kvadrat",
+       "·sirkel"
       ],
       [
-       "one"
+       "·sirkel",
+       "·rektangel"
       ],
       [
        "?"
@@ -683,9 +713,11 @@
      ],
      "sizes": [
       [
+       0,
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -708,32 +740,26 @@
      "lesson": 1,
      "title": "Hva kommer etter? AB- og ABC-mønstre",
      "type": "K-046",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 2,
      "lesson": 2,
      "title": "AABB-mønstre og mønstre som mangler",
      "type": "K-048",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
      "title": "Mønstre med størrelse og retning",
      "type": "K-052",
-     "tasks": 1
-    },
-    {
-     "part": 4,
-     "lesson": 5,
-     "title": "Partall og oddetall: lag par",
-     "type": "K-016",
      "tasks": 2
     }
    ],
    "notCovered": [
     4,
+    5,
     6
    ],
    "forms": {
@@ -741,62 +767,58 @@
      "pages": 2,
      "cards": [
       [
-       "94ae573b4d1d9feb"
+       "94ae573b4d1d9feb",
+       "72446a06d7d28f30"
       ],
       [
-       "9ce1bdeefa0b96e8"
+       "9ce1bdeefa0b96e8",
+       "e8828ef335e57ef5"
       ],
       [
-       "320a228c18aadaa8"
-      ],
-      [
-       "dcf5a54b42f3d7b7",
-       "1b128d09ac9319e9"
+       "320a228c18aadaa8",
+       "cf76b129ef12c1df"
       ]
      ],
      "pos": [
       [
-       2
-      ],
-      [
-       1
-      ],
-      [
+       2,
        0
       ],
       [
-       3,
+       1,
        2
+      ],
+      [
+       0,
+       1
       ]
      ],
      "kinds": [
       [
-       "?"
+       "·A",
+       "·B"
       ],
       [
-       "?"
+       "·A",
+       "·B"
       ],
       [
-       "?"
-      ],
-      [
-       "w → w w",
-       "w → w w"
+       "·A",
+       "·B"
       ]
      ],
      "sizes": [
       [
+       0,
        0
       ],
       [
+       0,
        0
       ],
       [
+       0,
        0
-      ],
-      [
-       8,
-       7
       ]
      ]
     },
@@ -804,62 +826,58 @@
      "pages": 2,
      "cards": [
       [
-       "8627113d18d5e1ef"
+       "8627113d18d5e1ef",
+       "2b4eae02e1068e00"
       ],
       [
-       "84e36a8f090b1e0e"
+       "2da6a42dd98b6ba8",
+       "02f089ec1a11df24"
       ],
       [
-       "a1727f88844838ee"
-      ],
-      [
-       "cfa5bdaaeddc037e",
-       "c11a6de1c38b4734"
+       "31a187f21e273965",
+       "4dd9bf8dbaf5e704"
       ]
      ],
      "pos": [
       [
-       1
-      ],
-      [
-       0
-      ],
-      [
+       1,
        1
       ],
       [
        2,
-       3
+       1
+      ],
+      [
+       1,
+       0
       ]
      ],
      "kinds": [
       [
-       "?"
+       "·A",
+       "·B"
       ],
       [
-       "?"
+       "·A",
+       "·B"
       ],
       [
-       "?"
-      ],
-      [
-       "w → w w",
-       "w → w w"
+       "·A",
+       "·B"
       ]
      ],
      "sizes": [
       [
+       0,
        0
       ],
       [
+       0,
        0
       ],
       [
+       0,
        0
-      ],
-      [
-       9,
-       6
       ]
      ]
     }
@@ -1716,7 +1734,7 @@
      "lesson": 8,
      "title": "Større, mindre eller lik?",
      "type": "G1-114",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -1736,10 +1754,11 @@
        "2bb421dceb3c2606"
       ],
       [
-       "faf161a0c56a33cf"
+       "553168b4c08c3f0a"
       ],
       [
-       "e7b45e507d9da477"
+       "fb373fbb0aa1af6e",
+       "0fa5c0dd3b35e706"
       ]
      ],
      "pos": [
@@ -1753,7 +1772,8 @@
        null
       ],
       [
-       1
+       2,
+       0
       ]
      ],
      "kinds": [
@@ -1764,10 +1784,11 @@
        "w w w ? ? ?"
       ],
       [
-       "w w w w w w w w w w w w + w = ?"
+       "·hopp"
       ],
       [
-       "one"
+       "= > < ·1",
+       "> = < ·0"
       ]
      ],
      "sizes": [
@@ -1781,7 +1802,8 @@
        20
       ],
       [
-       7
+       8,
+       4
       ]
      ]
     },
@@ -1795,10 +1817,11 @@
        "b7c716e564c73a97"
       ],
       [
-       "865b372e39b97e71"
+       "f82fd02f02126cdc"
       ],
       [
-       "c9cda3e85c960ae3"
+       "eecf421119dcfec6",
+       "0faa8f6ac30cc4b1"
       ]
      ],
      "pos": [
@@ -1812,6 +1835,7 @@
        null
       ],
       [
+       2,
        0
       ]
      ],
@@ -1823,10 +1847,11 @@
        "w w w ? ? ?"
       ],
       [
-       "w w w w w w w w w w w w + w = ?"
+       "·hopp"
       ],
       [
-       "one"
+       "= > < ·1",
+       "> = < ·0"
       ]
      ],
      "sizes": [
@@ -1840,7 +1865,8 @@
        20
       ],
       [
-       7
+       9,
+       5
       ]
      ]
     }
@@ -1949,7 +1975,7 @@
        "8f7e4b8646b88b7f"
       ],
       [
-       "682ef8fd630dc19e",
+       "23be9edfdbf418f5",
        "0f15428991d524a2"
       ]
      ],
@@ -1988,7 +2014,7 @@
        9
       ],
       [
-       8,
+       10,
        6
       ]
      ]
@@ -2173,7 +2199,7 @@
      "lesson": 1,
      "title": "Regnefortellinger til 10",
      "type": "G1-240",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 2,
@@ -2204,10 +2230,11 @@
    ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
-       "ae10e7ca9d335d53"
+       "bee8d6a719bfea99",
+       "b73eda8223f28523"
       ],
       [
        "607c661a27113373"
@@ -2221,6 +2248,7 @@
      ],
      "pos": [
       [
+       null,
        null
       ],
       [
@@ -2235,7 +2263,8 @@
      ],
      "kinds": [
       [
-       "w w w w w w w w w w w w w. w w w w w w w? + ?"
+       "·add",
+       "·sub"
       ],
       [
        "w w w w w w w w w. w w w w w w w w. w w w w w w w w w? = ?"
@@ -2249,7 +2278,8 @@
      ],
      "sizes": [
       [
-       8
+       9,
+       6
       ],
       [
        14
@@ -2263,10 +2293,11 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
-       "703f2b6445dcc95b"
+       "53b856124cb35894",
+       "d1eb41cdfeef5b08"
       ],
       [
        "93f2947f5e6fd26f"
@@ -2280,6 +2311,7 @@
      ],
      "pos": [
       [
+       null,
        null
       ],
       [
@@ -2294,7 +2326,8 @@
      ],
      "kinds": [
       [
-       "w w w w w w w w w w w w w. w w w w w w w? + ?"
+       "·add",
+       "·sub"
       ],
       [
        "w w w w w w w w w. w w w w w w w w. w w w w w w w w w? = ?"
@@ -2308,7 +2341,8 @@
      ],
      "sizes": [
       [
-       6
+       9,
+       5
       ],
       [
        15
@@ -2572,7 +2606,7 @@
        "one"
       ],
       [
-       "one"
+       "·pung"
       ]
      ],
      "sizes": [
@@ -2623,7 +2657,7 @@
        "one"
       ],
       [
-       "one"
+       "·pung"
       ]
      ],
      "sizes": [
@@ -2729,7 +2763,7 @@
        "= ? = ?"
       ],
       [
-       "w w w w w w w w = ? = ?"
+       "one"
       ]
      ],
      "sizes": [
@@ -2764,7 +2798,7 @@
        "65dd4b6e359afb78"
       ],
       [
-       "402d7011274c68a7"
+       "88220525db2033c6"
       ]
      ],
      "pos": [
@@ -2796,7 +2830,7 @@
        "= ? = ?"
       ],
       [
-       "w w w w w w w w = ? = ?"
+       "one"
       ]
      ],
      "sizes": [
@@ -2812,7 +2846,7 @@
        7
       ],
       [
-       7
+       5
       ]
      ]
     }
@@ -3362,20 +3396,14 @@
      "lesson": 6,
      "title": "Pluss og minus på den tomme tallinja",
      "type": "G2-500",
-     "tasks": 1
-    },
-    {
-     "part": 5,
-     "lesson": 8,
-     "title": "Legg sammen klossene, også over tieren",
-     "type": "G2-203",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "notCovered": [
     2,
     5,
     7,
+    8,
     9
    ],
    "forms": {
@@ -3383,21 +3411,19 @@
      "pages": 2,
      "cards": [
       [
-       "820df467a8ad437a",
-       "ad1b62fc2835a338"
+       "bd8a0aa3275a2cf4",
+       "68ae75b47b386349"
       ],
       [
        "dbd2ef22fcd198c0",
-       "0b57d2dcb366f442"
+       "ca896ae1d2b23116"
       ],
       [
        "594609b2b1f9b42c"
       ],
       [
-       "0538e473e6f146f5"
-      ],
-      [
-       "e0d062a700647422"
+       "20acb6705b874528",
+       "572b570f1013dccd"
       ]
      ],
      "pos": [
@@ -3413,48 +3439,42 @@
        null
       ],
       [
-       null
-      ],
-      [
+       null,
        null
       ]
      ],
      "kinds": [
       [
-       "w − w = ?",
+       "w + w = ?",
        "w − w = ?"
       ],
       [
        "w − w = ?",
-       "w − w = ?"
+       "w + w = ?"
       ],
       [
        "w + w = w + ? + ? = ? w w w w w"
       ],
       [
-       "w + w = ?"
-      ],
-      [
-       "+ = ?"
+       "w + w = ? ·0",
+       "w − w = ? ·1"
       ]
      ],
      "sizes": [
       [
-       66,
-       44
+       81,
+       56
       ],
       [
        67,
-       38
+       39
       ],
       [
        80
       ],
       [
-       73
-      ],
-      [
-       74
+       81,
+       51
       ]
      ]
     },
@@ -3462,21 +3482,19 @@
      "pages": 2,
      "cards": [
       [
-       "d397eb06b0b72774",
-       "189c82a70c910d86"
+       "fbf450416f766938",
+       "816a479e9536ecd2"
       ],
       [
        "7513e75ea711b5d9",
-       "d3a8d7f7f7f7896c"
+       "84535e36d81c6162"
       ],
       [
        "18988a2702bae4c2"
       ],
       [
-       "feb2ed6abd57aa65"
-      ],
-      [
-       "80be72f91f4b3e71"
+       "5277c2557b10c018",
+       "e1ef9289148f9bd5"
       ]
      ],
      "pos": [
@@ -3492,48 +3510,42 @@
        null
       ],
       [
-       null
-      ],
-      [
+       null,
        null
       ]
      ],
      "kinds": [
       [
-       "w − w = ?",
+       "w + w = ?",
        "w − w = ?"
       ],
       [
        "w − w = ?",
-       "w − w = ?"
+       "w + w = ?"
       ],
       [
        "w + w = w + ? + ? = ? w w w w w"
       ],
       [
-       "w + w = ?"
-      ],
-      [
-       "+ = ?"
+       "w + w = ? ·0",
+       "w − w = ? ·1"
       ]
      ],
      "sizes": [
       [
-       67,
-       45
+       82,
+       55
       ],
       [
        69,
-       37
+       38
       ],
       [
        80
       ],
       [
-       71
-      ],
-      [
-       75
+       83,
+       52
       ]
      ]
     }
@@ -3600,8 +3612,8 @@
        "834b4e8ed5670e7a"
       ],
       [
-       "b3dfd80127d3ed5f",
-       "92c3ae1d3f821370"
+       "5725628463d21613",
+       "764a29eebf0c66b8"
       ]
      ],
      "pos": [
@@ -3636,8 +3648,8 @@
        "write 8"
       ],
       [
-       "w w + w w ·0",
-       "w w − w w ·1"
+       "·+",
+       "·-"
       ]
      ],
      "sizes": [
@@ -3654,8 +3666,8 @@
        59
       ],
       [
-       6,
-       9
+       8,
+       6
       ]
      ]
     },
@@ -3675,8 +3687,8 @@
        "0eab2e17d417505d"
       ],
       [
-       "259f7792a4f97a81",
-       "95d8ec1facff4de6"
+       "43c695950e24ed9d",
+       "2f8fd7dc7f83df33"
       ]
      ],
      "pos": [
@@ -3694,7 +3706,7 @@
       ],
       [
        0,
-       0
+       1
       ]
      ],
      "kinds": [
@@ -3711,8 +3723,8 @@
        "write 8"
       ],
       [
-       "w w + w w ·0",
-       "w w − w w ·1"
+       "·+",
+       "·-"
       ]
      ],
      "sizes": [
@@ -3729,8 +3741,8 @@
        60
       ],
       [
-       6,
-       9
+       8,
+       6
       ]
      ]
     }
@@ -3991,7 +4003,7 @@
      "lesson": 3,
      "title": "Regnefortellinger med lengder",
      "type": "G2-518",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 4,
@@ -4011,7 +4023,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "c5b87d5f283ec957"
@@ -4020,6 +4032,7 @@
        "9e5f26cb4cffe73e"
       ],
       [
+       "271e1fc8585f9455",
        "8e685945ce2cc2c4"
       ],
       [
@@ -4037,6 +4050,7 @@
        null
       ],
       [
+       null,
        null
       ],
       [
@@ -4054,7 +4068,8 @@
        "?"
       ],
       [
-       "? = ? w ·compare-new"
+       "·add",
+       "·cmpDiff"
       ],
       [
        "w w w w ? w"
@@ -4071,6 +4086,7 @@
        3
       ],
       [
+       92,
        19
       ],
       [
@@ -4082,7 +4098,7 @@
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "8c1647cda00345af"
@@ -4091,7 +4107,8 @@
        "b8aac5126e999e4e"
       ],
       [
-       "c55889e073c6b233"
+       "de47f646a5090aac",
+       "664c30ce62d0f5cc"
       ],
       [
        "374a8cd324e04c70"
@@ -4108,6 +4125,7 @@
        null
       ],
       [
+       null,
        null
       ],
       [
@@ -4125,7 +4143,8 @@
        "?"
       ],
       [
-       "? = ? w ·compare-new"
+       "·add",
+       "·cmpDiff"
       ],
       [
        "w w w w ? w"
@@ -4142,7 +4161,8 @@
        2
       ],
       [
-       19
+       91,
+       17
       ],
       [
        500
@@ -4262,7 +4282,7 @@
        "1127896a84728f55"
       ],
       [
-       "90811115f582fee8"
+       "46a7737a5c59682b"
       ],
       [
        "3be6b16f0118ed4a"
@@ -4697,8 +4717,8 @@
        "694d1f3678b5f597"
       ],
       [
-       "5f95777dbbb77363",
-       "cd7b999758d5b5aa"
+       "520be6139deee9ea",
+       "d9c24e118a8e2502"
       ],
       [
        "d046b4c967837d5b",
@@ -4737,12 +4757,12 @@
        "w + w + w w + w + w w + w + w"
       ],
       [
-       "w + w + w = ?",
-       "w + w + w = ?"
+       "·settsammen",
+       "·delopp"
       ],
       [
-       "w < = > w",
-       "w < = > w"
+       "w < = > w ·1",
+       "w < = > w ·0"
       ],
       [
        "? −w w +w ?",
@@ -4757,8 +4777,8 @@
        800
       ],
       [
-       798,
-       549
+       805,
+       511
       ],
       [
        742,
@@ -4780,12 +4800,12 @@
        "6c01a02859e02599"
       ],
       [
-       "c320b2dc3b129e65",
-       "7ac6a30d1d8ac1b1"
+       "f7b847320569dc27",
+       "2b9223c333e5bf54"
       ],
       [
-       "7a6c7fb5d7cc532c",
-       "9ec97620c5618f02"
+       "9956530cc4fe639a",
+       "e83a257feff5ca19"
       ],
       [
        "ac99f3d57a37fc7f",
@@ -4804,8 +4824,8 @@
        null
       ],
       [
-       2,
-       0
+       0,
+       2
       ],
       [
        null,
@@ -4820,12 +4840,12 @@
        "w + w + w w + w + w w + w + w"
       ],
       [
-       "w + w + w = ?",
-       "w + w + w = ?"
+       "·settsammen",
+       "·delopp"
       ],
       [
-       "w < = > w",
-       "w < = > w"
+       "w < = > w ·1",
+       "w < = > w ·0"
       ],
       [
        "? −w w +w ?",
@@ -4840,12 +4860,12 @@
        900
       ],
       [
-       842,
-       496
+       903,
+       471
       ],
       [
-       693,
-       818
+       887,
+       804
       ],
       [
        682,
@@ -4865,7 +4885,7 @@
      "lesson": 2,
      "title": "Tresifrede tall i oppstilling",
      "type": "G2-257",
-     "tasks": 3
+     "tasks": 1
     },
     {
      "part": 2,
@@ -4876,46 +4896,40 @@
     },
     {
      "part": 3,
-     "lesson": 4,
-     "title": "Subtraksjon med veksling til 1000",
-     "type": "G2-502",
-     "tasks": 2
-    },
-    {
-     "part": 4,
      "lesson": 5,
      "title": "Subtraksjon med veksling over null",
      "type": "G3-362",
      "tasks": 1
     },
     {
-     "part": 5,
+     "part": 4,
      "lesson": 6,
      "title": "Legg sammen tre og fire tall",
      "type": "G2-514",
      "tasks": 3
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Tierovergang: blandet øving",
+     "type": "G3-357",
+     "tasks": 2
     }
    ],
    "notCovered": [
     1,
-    7
+    4
    ],
    "forms": {
     "A": {
      "pages": 3,
      "cards": [
       [
-       "ff5a5c6e79c01790",
-       "43b1a54ce5bc216d",
-       "de5bf9655aaccf53"
+       "6d81a879868ea456"
       ],
       [
        "608a3f5689f16c3c",
        "a27ad6d66d5147e8"
-      ],
-      [
-       "ac3283a91171c31b",
-       "a8bb2d465d6144c0"
       ],
       [
        "e5861ab29f0a3387"
@@ -4924,17 +4938,15 @@
        "473550630ec961f0",
        "fef1d0be644adf29",
        "2c1849eeea143402"
+      ],
+      [
+       "d58cd4f6c403d0f8",
+       "d8c7f84511274fa8"
       ]
      ],
      "pos": [
       [
-       0,
-       1,
-       2
-      ],
-      [
-       null,
-       null
+       0
       ],
       [
        null,
@@ -4945,23 +4957,21 @@
       ],
       [
        null,
+       null,
+       null
+      ],
+      [
        null,
        null
       ]
      ],
      "kinds": [
       [
-       "w w w − w w w",
-       "w w w − w w w",
-       "w w w − w w w"
+       "·+"
       ],
       [
        "w w w + w w w ? ? ? ·r1",
        "w w w + w w w ? ? ? ·r2"
-      ],
-      [
-       "w w w − w w w ? ? ? ·0",
-       "w w w − w w w ? ? ? ·1"
       ],
       [
        "w w w − w w w ? ? ? ·r2"
@@ -4970,12 +4980,14 @@
        "w w w w + w w",
        "w w w w + w w",
        "w w w w + w w"
+      ],
+      [
+       "·-",
+       "·+"
       ]
      ],
      "sizes": [
       [
-       7,
-       9,
        8
       ],
       [
@@ -4983,15 +4995,15 @@
        7
       ],
       [
-       8,
-       7
-      ],
-      [
        7
       ],
       [
        7,
        9,
+       6
+      ],
+      [
+       8,
        6
       ]
      ]
@@ -5000,17 +5012,11 @@
      "pages": 3,
      "cards": [
       [
-       "76fc9285d6901ec1",
-       "1399d1ae953d6010",
-       "5e4984ecfa401ce9"
+       "9fa357f261204dc5"
       ],
       [
        "94a4e6bdcbe422b8",
        "df47d897e92bd254"
-      ],
-      [
-       "01484c6cafe82740",
-       "b8ce93df98d0c77e"
       ],
       [
        "e5e5611df8444ddc"
@@ -5019,12 +5025,14 @@
        "63d3c139fd050fd1",
        "c17727d190176611",
        "9696e4ae3e699dce"
+      ],
+      [
+       "74140a060e7449f9",
+       "707cd6e5e8fcdcb7"
       ]
      ],
      "pos": [
       [
-       1,
-       0,
        0
       ],
       [
@@ -5032,31 +5040,25 @@
        null
       ],
       [
-       null,
-       null
-      ],
-      [
        null
       ],
       [
        null,
+       null,
+       null
+      ],
+      [
        null,
        null
       ]
      ],
      "kinds": [
       [
-       "w w w − w w w",
-       "w w w − w w w",
-       "w w w − w w w"
+       "·+"
       ],
       [
        "w w w + w w w ? ? ? ·r1",
        "w w w + w w w ? ? ? ·r2"
-      ],
-      [
-       "w w w − w w w ? ? ? ·0",
-       "w w w − w w w ? ? ? ·1"
       ],
       [
        "w w w − w w w ? ? ? ·r2"
@@ -5065,12 +5067,14 @@
        "w w w w + w w",
        "w w w w + w w",
        "w w w w + w w"
+      ],
+      [
+       "·-",
+       "·+"
       ]
      ],
      "sizes": [
       [
-       7,
-       9,
        8
       ],
       [
@@ -5078,16 +5082,16 @@
        6
       ],
       [
-       8,
-       7
-      ],
-      [
        7
       ],
       [
        7,
        9,
        6
+      ],
+      [
+       8,
+       7
       ]
      ]
     }
@@ -5102,7 +5106,7 @@
      "part": 1,
      "lesson": 1,
      "title": "Avrund til nærmeste tier",
-     "type": "G2-221",
+     "type": "G2-346",
      "tasks": 1
     },
     {
@@ -5143,7 +5147,7 @@
      "pages": 2,
      "cards": [
       [
-       "e22e6fcc2d5f4ef2"
+       "a0d516a2b159d348"
       ],
       [
        "007896cd7b717f42"
@@ -5162,7 +5166,7 @@
      ],
      "pos": [
       [
-       1
+       null
       ],
       [
        null
@@ -5181,7 +5185,7 @@
      ],
      "kinds": [
       [
-       "w w w w"
+       "w ? w ? w ?"
       ],
       [
        "w ? w ? w ?"
@@ -5200,7 +5204,7 @@
      ],
      "sizes": [
       [
-       70
+       840
       ],
       [
        841
@@ -5222,7 +5226,7 @@
      "pages": 2,
      "cards": [
       [
-       "0afc67a0a2012e9a"
+       "8a68165e507bdb33"
       ],
       [
        "b060d7f2a59a1982"
@@ -5241,7 +5245,7 @@
      ],
      "pos": [
       [
-       1
+       null
       ],
       [
        null
@@ -5260,7 +5264,7 @@
      ],
      "kinds": [
       [
-       "w w w w"
+       "w ? w ? w ?"
       ],
       [
        "w ? w ? w ?"
@@ -5279,7 +5283,7 @@
      ],
      "sizes": [
       [
-       80
+       790
       ],
       [
        900
@@ -5829,8 +5833,8 @@
        "eb0525e3009af60f"
       ],
       [
-       "6ea8ca140be99b32",
-       "0a0bfd6b104f0164"
+       "0a19b22415d8af37",
+       "6ea8ca140be99b32"
       ],
       [
        "dbda3dd86988401c"
@@ -5844,8 +5848,8 @@
        null
       ],
       [
-       2,
-       1
+       0,
+       2
       ],
       [
        null
@@ -5859,8 +5863,8 @@
        "one"
       ],
       [
-       "·gange",
-       "·dele"
+       "·dele",
+       "·gange"
       ],
       [
        "write 8"
@@ -5874,8 +5878,8 @@
        12
       ],
       [
-       9,
-       6
+       32,
+       9
       ],
       [
        615
@@ -5892,8 +5896,8 @@
        "a463bbb3cb6c1198"
       ],
       [
-       "a655cd8ed2cd33ca",
-       "9f0d2870d0ae76eb"
+       "bb3268201db369fb",
+       "a655cd8ed2cd33ca"
       ],
       [
        "b9a9c06182fa2eec"
@@ -5908,7 +5912,7 @@
       ],
       [
        1,
-       0
+       1
       ],
       [
        null
@@ -5922,8 +5926,8 @@
        "one"
       ],
       [
-       "·gange",
-       "·dele"
+       "·dele",
+       "·gange"
       ],
       [
        "write 8"
@@ -5937,8 +5941,8 @@
        12
       ],
       [
-       7,
-       8
+       35,
+       7
       ],
       [
        569

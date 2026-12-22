@@ -229,7 +229,7 @@ const wijzers = (u, m) => { const p = (deg, r) => { const a = (deg - 90) * Math.
     + Array.from({ length: 12 }, (_, i) => { const [x, y] = p((i + 1) * 30, 42).split(' ').map(Number); return '<text x="' + x + '" y="' + (y + 4.5).toFixed(1) + '" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="#3A3530">' + (i + 1) + '</text>'; }).join('')
     + '<path d="M66 66 L' + p(u * 30 + m / 2, 30) + '" stroke="#3A3530" stroke-width="5" stroke-linecap="round"/><path d="M66 66 L' + p(m * 6, 55) + '" stroke="#C5532B" stroke-width="3" stroke-linecap="round"/><circle cx="66" cy="66" r="4" fill="#3A3530"/>'); };
 const digi = (u, m) => (u > 12 ? u - 12 : u) + ':' + String(m).padStart(2, '0');
-const minuutItems = [[7, 23], [2, 48], [10, 7], [4, 36], [8, 52], [1, 14], [11, 41], [5, 18], [9, 33], [3, 57]].map(([u, m]) => ({ q: 'Hoe laat is het?', kind: m < 30 ? 'voor half' : 'na half', fig: wijzers(u, m), right: digi(u, m), wrong: [m < 30 ? digi(u, m + 5) : digi(u + 1, m), digi(u, m < 30 ? m + 30 : m - 30)] }));
+const minuutItems = [[7, 23], [2, 48], [10, 7], [4, 36], [8, 52], [1, 14], [11, 41], [5, 18], [9, 33], [3, 57], [1, 38], [2, 16], [3, 22], [4, 9], [5, 47], [6, 13], [6, 51], [7, 39], [8, 24], [9, 8], [10, 42], [11, 19]].map(([u, m]) => ({ q: 'Hoe laat is het?', kind: m < 30 ? 'voor half' : 'na half', fig: wijzers(u, m), right: digi(u, m), wrong: [m < 30 ? digi(u, m + 5) : digi(u + 1, m), digi(u, m < 30 ? m + 30 : m - 30)] }));
 
 module.exports = batch({
   'K-046': { say: true, items: reeksItems }, 'K-047': { say: true, items: abcItems }, 'K-050': { say: true, items: maatItems },

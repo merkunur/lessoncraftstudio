@@ -86,8 +86,8 @@ const nesteB = (c, i) => {
   if (hit !== 1) throw new Error('no.math-checks: ' + hit + ' riktige svar i mønsteret');
   return { kind: 'B', html: h };
 };
-// to lommebøker: den rikeste til venstre har færrest mynter, den rikeste til høyre har flest: verken siden eller antallet er svaret
-const rikest = (c) => { const [l, r] = c.split('data-lcs-purse="right"').map((h) => (h.match(/data-lcs-prim="coin"/g) || []).length), m = /data-lcs-more="(left|right)"/.exec(c); if (!m || r == null) throw new Error('no.math-checks: ikke to lommebøker'); return m[1] === 'left' ? (l < r ? 'venstre-faerrest' : 'x') : (r > l ? 'hoyre-flest' : 'x'); };
+// to lommebøker: den rikeste til venstre har færrest mynter, den rikeste til høyre har flest: verken siden eller antallet er svaret (ett kort i hver form, skjema B tar den andre siden)
+const rikest = (c) => { const [l, r] = c.split('data-lcs-purse="right"').map((h) => (h.match(/data-lcs-prim="coin"/g) || []).length), m = /data-lcs-more="(left|right)"/.exec(c); if (!m || r == null) throw new Error('no.math-checks: ikke to lommebøker'); return r > l ? 'pung' : 'x'; };
 // avrunding på tallinja: ett svar står til venstre og er tallet over, ett står til høyre og er tallet under
 const avrund = (c) => { const s = sideAv(/<span class="ws-chip"[^>]*data-lcs-choice="[^>]*>/g)(c), v = Number((/data-lcs-v="(\d+)"/.exec(c) || [])[1]), a = Number((/data-lcs-choice="(\d+)" data-lcs-correct="1"/.exec(c) || [])[1]); if (!(v >= 0 && a >= 0)) throw new Error('no.math-checks: avrunding uten tall'); return s + (a > v ? 'opp' : 'ned') === 'venstreopp' ? 'venstre-opp' : s + (a > v ? 'opp' : 'ned') === 'hoyrened' ? 'hoyre-ned' : 'x'; };
 // blokkmodellene: én del av kartleggingen legger til (G2-509), den neste trekker fra (G2-510); lengdene (G2-518) får begge deler
@@ -96,7 +96,9 @@ const fortelling = (vil) => (c) => { const m = /data-lcs-story="(\w+)/.exec(c); 
 const hopp = (c) => { const a = Number((/data-lcs-a="(\d+)"/.exec(c) || [])[1]), b = Number((/data-lcs-b="(\d+)"/.exec(c) || [])[1]); if (!(a >= 0 && b > 0)) throw new Error('no.math-checks: hopp uten tall'); return a > 0 && b >= 2 && b <= 5 && (a + b) % 2 === 1 ? 'hopp' : 'x'; };
 // del opp og sett sammen (G2-401): ett kort setter sammen et tall med null i, ett deler opp et tall uten null (to ruter ville vist at det er en null)
 const delOpp = (c) => { const m = /data-lcs-expanded="([cd]):(\d+)=/.exec(c); if (!m) throw new Error('no.math-checks: G2-401 uten tall'); const null0 = m[2].includes('0'); return m[1] === 'c' ? (null0 ? 'settsammen' : 'x') : null0 ? 'x' : 'delopp'; };
-const merker = { 'G2-401': merk(delOpp), 'G1-118': merk(hopp), 'G2-509': merk(fortelling(['addChange'])), 'G2-510': merk(fortelling(['subStart'])), 'G2-518': merk((c) => (/data-lcs-regroup="\w+-new"/.test(c) ? fortelling(['add', 'cmpDiff'])(c) : 'x')), 'G2-221': merk(avrund), 'G3-323': merk(avrund), 'K-008': merk(sideAv(/<div class="ws-subgroup"[^>]*>/g)), 'K-606': merk(sideAv(/<span [^>]*data-lcs-choice="[^>]*>/g)), 'K-046': merk(nesteB), 'K-048': merk(nesteB), 'K-052': merk(nesteB), 'G1-232': merk(rikest) };
+// minusstykket (G2-256) står i samme del som plusstykket (G2-255): et skjult element foran de to rutene, ellers regnes de to kortene som like svarplasser
+const minus = (c) => { const h = c.replace('margin:2px 0"></div><div style="display:flex;gap:6px">', (m) => m + '<i hidden></i>'); if (h === c) throw new Error('no.math-checks: G2-256 uten svarrad'); return { kind: 'minus', html: h }; };
+const merker = { 'G2-256': merk(minus), 'G2-401': merk(delOpp), 'G1-118': merk(hopp), 'G2-509': merk(fortelling(['addChange'])), 'G2-510': merk(fortelling(['subStart'])), 'G2-518': merk((c) => (/data-lcs-regroup="\w+-new"/.test(c) ? fortelling(['add', 'cmpDiff'])(c) : 'x')), 'G2-221': merk(avrund), 'G3-323': merk(avrund), 'K-008': merk(sideAv(/<div class="ws-subgroup"[^>]*>/g)), 'K-606': merk(sideAv(/<span [^>]*data-lcs-choice="[^>]*>/g)), 'K-046': merk(nesteB), 'K-048': merk(nesteB), 'K-052': merk(nesteB), 'G1-232': merk(rikest) };
 
 /* ------------------------------------------------ 1. trinn */
 const N = { 1: 'ett bilde', 2: 'to bilder', 3: 'tre bilder' };

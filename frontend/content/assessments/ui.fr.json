@@ -211,5 +211,16 @@
  "tpPlaceStartTitle": "Par où commencer avec l'élève",
  "yearFormTitle": "{unit}, version {form}",
  "placeFormTitle": "{unit}, version {form}",
- "madeWith": "Créé avec LessonCraftStudio.com"
+ "madeWith": "Créé avec LessonCraftStudio.com",
+ "markTitle": "Ce que vous dites avant chaque carte",
+ "markLead": "Chaque carte porte un petit signe. Nommez d'abord le signe, attendez que chaque doigt soit posé dessus, puis lisez, deux fois si besoin. Les élèves entourent leur réponse sans la dire.",
+ "markSay": "Pose ton doigt sur {mark}. Écoute : {text}",
+ "mark_star": "l'étoile",
+ "mark_heart": "le cœur",
+ "mark_leaf": "la feuille",
+ "mark_boat": "le bateau",
+ "mark_crown": "la couronne",
+ "mark_key": "la clé",
+ "yearMeta_K_literacy": "Bilans de grande section en langage à imprimer, en début, milieu et fin d'année : syllabes, rimes, premiers sons, lettres, vocabulaire et histoires.",
+ "yearMeta_1_literacy": "Évaluations de français CP à imprimer, en début, milieu et fin d'année : sons, lecture de phrases et de textes, dictée de mots, vocabulaire et accords."
 }

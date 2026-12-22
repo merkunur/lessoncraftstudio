@@ -58,7 +58,7 @@ function top(t) {
   throw new Error('fr.lit-1-checks: ' + JSON.stringify(t));
 }
 function card(rng, it) {
-  const attrs = `data-fl="${it.fl}" data-lcs-fk="${it.kind || 'un'}" data-fc-item="${hash(JSON.stringify([it.top, it.q, it.opts, it.pics, it.write]))}"${it.says ? ` data-lcs-teacher-reads="${esc(nb(it.says))}"` : ''}`;
+  const attrs = `data-fl="${it.fl}" data-lcs-fk="${it.kind || 'un'}"${it.fl === 'nbsyl' ? ` data-lcs-word="${esc(it.top.pic)}"` : ''} data-fc-item="${hash(JSON.stringify([it.top, it.q, it.opts, it.pics, it.write]))}"${it.says ? ` data-lcs-teacher-reads="${esc(nb(it.says))}"` : ''}`;
   if (it.write) return KIT.card(`<div class="fl-write" data-lcs-answer="${esc(it.write)}" style="width:${it.w}px"></div>`, attrs);
   const right = (it.pics || it.opts)[0], all = it.pics || it.opts;
   if (new Set(all).size !== all.length || all.length < 2) throw new Error('fr.lit-1-checks: deux réponses pareilles : ' + all.join(' / '));

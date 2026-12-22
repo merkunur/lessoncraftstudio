@@ -61,6 +61,19 @@ const wordsOf = (s) => norm(s).replace(/_+/g, ' ').split(/[^\p{L}’'-]+/u).map(
 const inLex = (w) => LEX.has(w) || LEX.has(w.toLowerCase());
 function lexicon(where, texts) { for (const s of texts) for (const w of wordsOf(s)) { USED.add(w); if (!WORDS && !LEX.has(w)) { const l = w[0].toLowerCase() + w.slice(1); ok(LEX.has(l), `${where}: « ${w} » is not in the lexicon`); } else pass++; } }
 
+/* a web address can be real or become real: none on a sheet or on a teacher page */
+const WEB = /www\.|https?:|[a-z0-9]\.(nl|com|be|org|eu)(?![a-z])/i;
+/** the letters in front of the answers of one exercise: a, b, c … from the first answer on, or none at all */
+function letters(where, x) { const m = /Antwoorden (.*)$/.exec(x); if (!m) return; for (const s of m[1].split(/Opdracht \d+: /).slice(1)) { const l = [...s.split(/ Let op | Tip /)[0].matchAll(/(?:^| · )([a-l])\) /g)].map((q) => q[1]); if (/ · [b-l]\) |^[a-l]\) /.test(s)) ok(/^a\) /.test(s) && l.every((c, i) => c === 'abcdefghijkl'[i]), `${where}: the answers do not begin at a): ${s.slice(0, 60)}`); } }
+/** the spelling sheets: a word that is asked for never stands in the title, in the rule or in the sentence of another item */
+const ASK = /^(voor|groep|cht|eind|drie|voorstuk|slot|meer|meervoud|klein|langer):(.+)$/, SPEL = ['G2-101', 'G2-102', 'G2-103', 'G2-104', 'G2-105', 'G2-107', 'G2-108', 'G2-112', 'G2-113', 'G2-114', 'G2-643', 'G2-891'];
+function told(where, id, $) {
+  if (!SPEL.includes(id)) return; const asked = new Set($('[data-nl-write]').map((i, e) => $(e).attr('data-nl-write')).get().map((w) => w.replace(/^(het|de|een) /, '')).filter((w) => /^[a-zéëï]+$/.test(w)));
+  $('[data-nl-calc]').each((i, e) => { const m = ASK.exec($(e).attr('data-nl-calc')); if (!m) return; const w = m[2]; asked.add(m[1] === 'meer' ? (PAIR[w] || '').replace('-', '') : m[1] === 'meervoud' || m[1] === 'klein' ? w + $(e).attr('data-c3-key') : w); });
+  const c = $('[data-dk]').first().clone(); c.find('style,[data-nl-calc],[data-nl-together]').remove(); c.find('*').append(' '); const seen = new Set((norm(c.text()) + ' ' + ((STR[id] || {}).title || '')).toLowerCase().split(/[^a-zéëï]+/));
+  for (const w of asked) if (!/^(ligt|legt|zegt)$/.test(w)) ok(!seen.has(w), `${where}: ${w} is asked for and printed`);
+}
+
 /* ------------------------------------------------ 3. what the gate works out itself */
 const TWEE = /(oe|ui|eu|ei|ij|ie|au|ou)$/, CAT = (c) => { const [a, b] = c.split('-'); if (TWEE.test(a)) return 'twee letters, één klank'; if (/[aeiou]$/.test(a)) return 'lange klank'; return a.slice(-1) === b[0] ? 'korte klank' : 'medeklinker'; };
 const bank = (o, g) => (o[g] || []).map((s) => s.split('|')[0]);
@@ -88,7 +101,7 @@ function keyCheck(where, id, calc, key, o, $it, $) {
     case 'meer': { const c = PAIR[a]; if (!c) { bad('no such pair'); break; } const [x, y] = c.split('-'); is(CAT(c) === 'lange klank' ? x.slice(-1) : x.slice(-1) + y[0]); ok(CAT(c) === 'lange klank' ? a.includes(key + key) : a.endsWith(key[0]), `${where}: ${a} – ${c}`); chosen([CAT(c) === 'lange klank' ? key + key : key[0]]); break; }
     case 'meervoud': ok((S.meer[key] || []).includes(`${a} ${a}${key}`), `${where}: ${a}${key} is not in the bank`); break;
     case 'klein': is(S.klein.je.includes(a) ? 'je' : S.klein.tje.includes(a) ? 'tje' : undefined); ok(key === 'tje' ? /([aeiouy]|[aeiou]{2}[lnr]|e[lr])$/.test(a) : /[^aeiou]$/.test(a) && !/(aa|oo|ee|uu|oe|ei|ui|ie|e)[lnr]$/.test(a), `${where}: ${a}${key} breaks the rule`); break;
-    case 'lidklein': is('het'); ok(/je$/.test(a), `${where}: ${a}`); break;
+    case 'lidklein': is(/je$/.test(a) || ['boek', 'nest', 'hert', 'ei'].includes(a) ? 'het' : 'de'); ok(/je$/.test(a) || S.klein.je.concat(S.klein.tje).includes(a), `${where}: ${a}`); break;
     case 'auou': ok(a.includes(key) && bank(S.auou, key).includes(a), `${where}: no ${key} in ${a}`); others.forEach((x) => ok(!a.includes(x), `${where}: ${x} in ${a}`)); break;
     case 'voorstuk': ok(a.startsWith(key) && bank(S.voor, key).includes(a), `${where}: ${a} does not begin with ${key}`); break;
     case 'zin': ok(rest.split(' ').some((w) => w.replace(/[.,!?]/g, '').startsWith(key)), `${where}: no word with ${key} in « ${rest} »`); break;
@@ -156,7 +169,7 @@ function keyCheck(where, id, calc, key, o, $it, $) {
     default: ok(false, `${where}: the gate does not know « ${k} »`);
   }
 }
-const FORBID = /(^|[^a-z])(piet|zwarte piet|allochtoon|allochtone|neger|dik kind|undefined|nan|bom|bommen|juf en de kinderen)(?![a-z])/i;
+const FORBID = /(^|[^a-z])(groot mens|grote mensen|piet|zwarte piet|allochtoon|allochtone|neger|dik kind|undefined|nan|bom|bommen|juf en de kinderen)(?![a-z])/i;
 function checkPage(id, lv, v, html, extra, T) {
   const where = `${id} L${lv} v${v}`, $ = cheerio.load(html, null, false), root = $('[data-dk]').first(); ok(root.length && /g4-/.test(root.attr('data-dk')), `${where}: no Dutch page root`);
   ok(!$('[data-s1-slot]').length, `${where}: an open picture slot`);
@@ -183,6 +196,7 @@ function checkPage(id, lv, v, html, extra, T) {
   const xt = (extra || []).map((p) => p.bodyHtml).join('\n'), $x = cheerio.load(xt, null, false); $x('*').append(' '); const x = norm($x.root().text()); ok(x.length > 80, `${where}: no teacher page`);
   if (keys.length) ok(/Antwoorden/.test(x), `${where}: teacher page without the key`);
   ok(!/undefined|NaN|\[object|\{[A-Za-z]+[=}]/.test(x), `${where}: broken text on the teacher page`); ok(!FORBID.test(x), `${where}: forbidden word on the teacher page`);
+  ok(!WEB.test(face) && !WEB.test(x), `${where}: a web address`); letters(where, x); told(where, id, $);
   lexicon(where + ' teacher', [x.replace(/“[^”]*”/g, ' ').replace(/Antwoorden.*?(Let op|Tip)/, ' $1')]);
   const dict = /Dictee: zeg de zin, dan nog een keer het woord (.*?)(?: Antwoorden| Lees elke| Lees de zin voor)/.exec(x); if (dict) { const l = dict[1].split(/(?:^| )\d+\. /).filter(Boolean).map((s) => s.trim().split(/ /).pop().toLowerCase()); ok(l.length >= 4, `${where}: dictation of ${l.length} words`); const fw = new Set(face.toLowerCase().split(/[^a-zéëï]+/)); l.forEach((w) => ok(!fw.has(w), `${where}: ${w} is dictated and printed`)); }
   return { keys, order };
@@ -228,6 +242,8 @@ function tells(T) {
     Pz('two right options', 'G2-657', 1, ($) => { $('[data-c3-right="0"]').first().attr('data-c3-right', '1'); }, /right options/); Pz('no right option', 'G2-657', 1, ($) => { $('[data-c3-right="1"]').first().attr('data-c3-right', '0'); }, /0 right options/);
     Pz('an option twice', 'G2-923', 1, ($) => { const w = it($, 'betekenis').find('[data-c3-right="0"]'); w.eq(1).attr('data-c3-opt', w.eq(0).attr('data-c3-opt')); }, /option twice/); Pz('a misspelled word', 'G2-664', 1, ($) => { $('[data-nl-read]').first().text('de schrijfer'); }, /not in the lexicon/); Pz('a misspelled word on the teacher page', 'G2-664', 1, () => [{ bodyHtml: build('G2-664', 1, 1).extraPages.map((p) => p.bodyHtml).join('').replace('Let op', 'Let op tekennaar') }], /teacher.*not in the lexicon/);
     Pz('a dictated word on the sheet', 'G2-101', 2, ($) => { const w = /Schrijf op: ([a-z]+)/.exec(cheerio.load(build('G2-101', 2, 1).extraPages.map((p) => p.bodyHtml).join('')).root().text()); $('[data-dk]').append(`<span> ${w[1]} </span>`); }, /dictated and printed/); Pz('broken text', 'G2-741', 1, ($) => { $('[data-dk]').append('<span>undefined</span>'); }, /broken text/); Pz('a forbidden word', 'G2-741', 1, ($) => { $('[data-dk]').append('<span> bommen </span>'); }, /forbidden/);
+    Pz('a web address', 'G2-925', 1, ($) => { $('[data-dk]').append('<span> www.eenbieb.nl </span>'); }, /web address/); Pz('a dangerous word for a grown-up', 'G2-925', 1, ($) => { $('[data-dk]').append('<span> een groot mens </span>'); }, /forbidden/); Pz('answer letters one place off', 'G2-659', 1, () => build('G2-659', 1, 1).extraPages.map((p) => ({ bodyHtml: p.bodyHtml.replace('a) ', '') })), /do not begin at a/);
+    Pz('an answer in the rule', 'G2-105', 2, ($) => { it($, 'eind').attr('data-nl-calc', 'eind:auto').attr('data-c3-key', 'o'); }, /asked for and printed/); Pz('de for a small word', 'G2-113', 2, ($) => { $('[data-nl-calc^="lidklein:"]').filter((i, e) => /je$/.test($(e).attr('data-nl-calc'))).first().attr('data-c3-key', 'de'); }, /gate finds/);
     Pz('no teacher page', 'G2-741', 1, () => [{ bodyHtml: '' }], /no teacher page/); Pz('a teacher page without key', 'G2-741', 1, () => [{ bodyHtml: '<p>' + 'Het kind schrijft een stappenplan. '.repeat(5) + '</p>' }], /without the key/); Pz('an open slot', 'G2-741', 1, ($) => { $('[data-dk]').append('<div data-s1-slot="x"></div>'); }, /slot/); Pz('an unknown question', 'G2-741', 1, ($) => { it($, 'stapzin').attr('data-nl-calc', 'raad:x'); }, /does not know/);
     judge('tell of place', () => tells({ pos: { 'x|1|a|3': [900, 50, 50] }, len: {} }), /tell/); judge('tell of length', () => tells({ pos: {}, len: { 'x|1|a|3': [800, 1000] } }), /only longest/); judge('no tell', () => tells({ pos: { 'x|1|a|3': [340, 330, 330] }, len: { 'x|1|a|3': [300, 1000] } }), null);
   }

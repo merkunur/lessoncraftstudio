@@ -308,7 +308,7 @@
   "G1-213": "Écoute l'histoire. Aide-toi des images. Écris la réponse.",
   "G1-567": "Écoute l'histoire. Complète le schéma et le calcul, puis écris la réponse.",
   "K-064": "Écoute le mot. Entoure l'image qui est à cet endroit.",
-  "G1-381": "Écoute le nom. Entoure la figure qui porte ce nom.",
+  "G1-381": "Écoute le nom. Entoure toutes les figures qui portent ce nom.",
   "G1-564": "Compte les unités et écris leur nombre. Écris ensuite tout le nombre.",
   "K-020": "Des nombres manquent. Écris-les dans les cases vides.",
   "G1-275": "Seuls 0, 10 et 20 sont écrits. Écris le nombre que montre chaque flèche.",
@@ -429,7 +429,8 @@
   "G3-312": "Regarde le groupe rangé en lignes et en colonnes. Écris le nombre qui manque.",
   "G2-261": "Regarde les masses marquées sur la balance. Écris combien de grammes pèse l'objet.",
   "G2-239": "Lis le tableau. Colorie une barre pour chaque ligne du tableau.",
-  "G2-268": "L'axe est horizontal. Colorie les cases sous l'axe pour que le dessin soit symétrique."
+  "G2-268": "L'axe est horizontal. Colorie les cases sous l'axe pour que le dessin soit symétrique.",
+  "G1-305": "Dis le mot de l’image. Combien de syllabes entends-tu ? Entoure le nombre."
  },
  "noCheck": {},
  "dropType": {
@@ -683,7 +684,12 @@
    "waffle",
    "watch",
    "window",
-   "zebra"
+   "zebra",
+   "camel"
+  ],
+  "G1-331": [
+   "flag",
+   "flags"
   ]
  },
  "avoidNums": {
@@ -910,7 +916,8 @@
   "G2-663": "fk",
   "G2-665": "fk",
   "G2-731": "fk",
-  "K-230": "fk"
+  "K-230": "fk",
+  "G1-305": "fk"
  },
  "shapesOk": [
   "K-066",
@@ -956,7 +963,8 @@
   "G3-362": "a",
   "G1-229": "purse",
   "G1-148": "h",
-  "G2-250": "h"
+  "G2-250": "h",
+  "G1-305": "word"
  },
  "distinctAnswers": [
   "G1-422"
@@ -1044,11 +1052,6 @@
    "mixKinds": [
     "G1-051"
    ]
-  },
-  "fr1-lit-bienvenue-au-cp": {
-   "onlyText": {
-    "G1-305": "^\\s*(c\\s*h\\s*a\\s*t|c\\s*h\\s*i\\s*e\\s*n|c\\s*h\\s*e\\s*v\\s*a\\s*l|l\\s*a\\s*p\\s*i\\s*n|m\\s*o\\s*u\\s*t\\s*o\\s*n|é\\s*l\\s*é\\s*p\\s*h\\s*a\\s*n\\s*t|c\\s*o\\s*c\\s*h\\s*o\\s*n|c\\s*a\\s*n\\s*a\\s*r\\s*d|k\\s*a\\s*n\\s*g\\s*o\\s*u\\s*r\\s*o\\s*u|h\\s*é\\s*r\\s*i\\s*s\\s*s\\s*o\\s*n|é\\s*c\\s*u\\s*r\\s*e\\s*u\\s*i\\s*l|d\\s*a\\s*u\\s*p\\s*h\\s*i\\s*n|r\\s*e\\s*n\\s*a\\s*r\\s*d|o\\s*u\\s*r\\s*s|l\\s*o\\s*u\\s*p|p\\s*a\\s*n\\s*d\\s*a|h\\s*i\\s*b\\s*o\\s*u|c\\s*h\\s*a\\s*m\\s*e\\s*a\\s*u|g\\s*u\\s*é\\s*p\\s*a\\s*r\\s*d|l\\s*é\\s*o\\s*p\\s*a\\s*r\\s*d|t\\s*o\\s*u\\s*c\\s*a\\s*n|h\\s*a\\s*m\\s*s\\s*t\\s*e\\s*r|s\\s*o\\s*u\\s*r\\s*i\\s*s|p\\s*e\\s*r\\s*r\\s*o\\s*q\\s*u\\s*e\\s*t|c\\s*o\\s*r\\s*b\\s*e\\s*a\\s*u|e\\s*s\\s*c\\s*a\\s*r\\s*g\\s*o\\s*t|p\\s*a\\s*p\\s*i\\s*l\\s*l\\s*o\\s*n|o\\s*i\\s*s\\s*e\\s*a\\s*u|p\\s*o\\s*i\\s*s\\s*s\\s*o\\s*n|r\\s*e\\s*q\\s*u\\s*i\\s*n|s\\s*a\\s*n\\s*g\\s*l\\s*i\\s*e\\s*r|p\\s*u\\s*m\\s*a|k\\s*o\\s*a\\s*l\\s*a|l\\s*a\\s*m\\s*a|b\\s*i\\s*s\\s*o\\s*n|c\\s*a\\s*s\\s*t\\s*o\\s*r|b\\s*l\\s*a\\s*i\\s*r\\s*e\\s*a\\s*u|v\\s*a\\s*u\\s*t\\s*o\\s*u\\s*r|m\\s*a\\s*n\\s*c\\s*h\\s*o\\s*t|p\\s*é\\s*l\\s*i\\s*c\\s*a\\s*n|d\\s*i\\s*n\\s*d\\s*o\\s*n|c\\s*o\\s*q|t\\s*a\\s*u\\s*r\\s*e\\s*a\\s*u|v\\s*e\\s*a\\s*u|c\\s*h\\s*a\\s*t\\s*o\\s*n|p\\s*o\\s*u\\s*s\\s*s\\s*i\\s*n|é\\s*l\\s*a\\s*n|j\\s*a\\s*g\\s*u\\s*a\\s*r)"
-   }
   }
  },
  "onlyPictures": {
@@ -1211,7 +1214,8 @@
   "G1-742@1:revise-and-edit-checklist#je-relis-j-ameliore": "data-fl=\"relire\"",
   "G2-731@2:listen-and-comment#je-m-ecoute-je-progresse": "data-fl=\"remarque\"",
   "G2-663@2:library-visit#a-la-bibliotheque": "data-fl=\"rayon\"",
-  "G2-665@2:reading-journal#mon-carnet-de-lecteur": "data-fl=\"carnet\""
+  "G2-665@2:reading-journal#mon-carnet-de-lecteur": "data-fl=\"carnet\"",
+  "G1-305@1:syllables-split#les-syllabes-du-mot": "data-fl=\"nbsyl\""
  },
  "instructionLesson": {
   "G1-051@1:letter-sound-intro#son-ch-ou": "Écoute le mot de chaque image. Entoure l’image où tu entends le son écrit dans la case.",
@@ -1264,6 +1268,7 @@
   "G2-663": 1,
   "G2-665": 1,
   "G2-731": 1,
-  "K-230": 1
+  "K-230": 1,
+  "G1-305": 1
  }
 }

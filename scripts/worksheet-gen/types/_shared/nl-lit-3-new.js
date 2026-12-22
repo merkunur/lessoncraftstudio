@@ -7,7 +7,7 @@
 'use strict';
 const K = require('./nl-lit-3-kit.js');
 const B = require('../../data/literacy/nl-lit-3-spel.js');
-const { X, W, deal, nth, up, mix, sec, card, row, col, txt, t, teal, num, regel, pic, lijnen, begin, vraag, maak, kolommen, kies, soort, zoek, gat, gatTekst, vakjes, woordvak, verbind, bank, raster, vinkjes, tabel, lees, note, rich, plain } = K;
+const { X, W, deal, nth, up, mix, sec, card, row, col, txt, t, teal, num, regel, pic, lijnen, begin, vraag, maak, kolommen, kies, soort, zoek, gat, gatTekst, vakjes, woordvak, verbind, bank, raster, vinkjes, tabel, lees, note, rich, plain, zonder } = K;
 
 /* ------------------------------------------------------------------ parts used by several pages */
 /** a sentence with one wrong word; the child writes the word again */
@@ -26,7 +26,7 @@ const split2 = (s) => { const [a, b] = s.split('|'); return [a, b]; };
 const kg = (s) => { const [a, cue] = split2(s), groups = a.replace('*', '').split('-'), i = a.split('-').findIndex((x) => x.includes('*')), g = groups[i]; return { w: groups.join(''), delen: groups.join(' - '), i, g, cue, soort: /(aa|ee|oo|uu|ie|oe|eu|ui|ij|ei|ou|au)$/.test(g) || /[aeiou]$/.test(g) ? 'klinker' : 'mede' }; };
 const foutKlank = (s, kort) => { const o = kg(s), l = s.split('|')[0].replace('*', '').split('-'); if (kort) l[o.i + 1] = l[o.i + 1].slice(1); else l[o.i + 1] = l[o.i + 1].charAt(0) + l[o.i + 1]; return l.join(''); };
 function klankgroep({ level, v }, rng) {
-  const G = B.KLANKGROEP, LAB = ['lange klank', 'korte klank', 'medeklinker'];
+  const G = zonder(B.KLANKGROEP, /to-ma\*-ten|ka-po\*-tte/), LAB = ['lange klank', 'korte klank', 'medeklinker'];
   if (level === 1) {
     const rows = [...deal(G.lang2, 2, v, 'a').map((x) => [x, 0]), ...deal(G.kort2, 2, v, 'b').map((x) => [x, 1]), ...deal(G.dicht2, 2, v, 'c').map((x) => [x, 2])], l = mix(rng, rows);
     const z = mix(rng, [...deal(G.lang, 2, v, 'd').map((x) => [x, 0]), ...deal(G.kort, 2, v, 'e').map((x) => [x, 1])]);
@@ -37,13 +37,13 @@ function klankgroep({ level, v }, rng) {
   }
   if (level === 2) {
     const l = mix(rng, [...deal(G.lang, 5, v, 'f').map((x) => [x, 0]), ...deal(G.kort, 5, v, 'g').map((x) => [x, 1])]);
-    const d = mix(rng, [...deal(G.lang, 2, v + 2, 'f').map((x) => [x, 0]), ...deal(G.kort, 3, v + 1, 'g').map((x) => [x, 1])]).filter(([x]) => !l.some(([y]) => y === x));
+    const rest = (p) => p.filter((x) => !l.some(([y]) => y === x)), d = mix(rng, [...deal(rest(G.lang), 2, v, 'f2').map((x) => [x, 0]), ...deal(rest(G.kort), 2, v, 'g2').map((x) => [x, 1])]);
     return [regel(['Lange woorden splits je net zo: to-**ma**-ten · ka-**po**-tte. Je kijkt naar elke klankgroep.', 'Lange klank aan het eind: één letter. Korte klank aan het eind: de medeklinker wordt dubbel.']),
       sec('Schrijf het woord in klankgroepen. Omcirkel de groep die de regel nodig heeft.', () => vakjes(l, ([x]) => `${t(kg(x).w, 16.5)}<span style="margin-left:auto">${X.ans(kg(x).delen, { w: 156, h: 32, calc: 'splits:' + kg(x).w })}</span>`, { cols: 2 })),
       dictee(d.map(([x]) => [kg(x).w, kg(x).cue])),
       eigen('Schrijf een zin met twee woorden uit opdracht 1.', 1)];
   }
-  const f = nth(G.fout, v), l = mix(rng, [...deal(G.lang, 3, v + 1, 'i').map((x) => [x, 0]), ...deal(G.kort, 3, v + 1, 'j').map((x) => [x, 1])]).filter(([x]) => !f.z.includes('=' + kg(x).w)), w = nth(G.waarom, v);
+  const f = nth(G.fout, v), l = mix(rng, [...deal(G.lang, 3, v + 1, 'i').map((x) => [x, 0]), ...deal(G.kort, 3, v + 1, 'j').map((x) => [x, 1])]).filter(([x]) => !f.z.includes('=' + kg(x).w)), w = nth(G.waarom.filter((q) => !f.z.includes('=' + /schrijf je (\S+) met/.exec(q[0])[1])), v);
   const fouten = [...f.z.matchAll(/\{([^=]+)=([^}]+)\}/g)].map((m) => [m[1], m[2]]), tekst = f.z.replace(/\{([^=]+)=[^}]+\}/g, '$1');
   return [sec('Maak de zin af. De klankgroepen helpen je.', () => aanwijzing(l.slice(0, 5).map(([x]) => [kg(x).w, kg(x).cue]), { first: 2 })),
     sec('In dit stukje staan zes fouten. Onderstreep ze en schrijf de woorden goed op.', () => K.blok(tekst, { t: f.t }) + vakjes(fouten, ([a, b]) => X.ans(b, { w: 170, h: 32, calc: 'fout:' + a, keyText: `${a} → ${b}` }), { cols: 3 })),
@@ -52,7 +52,7 @@ function klankgroep({ level, v }, rng) {
 
 /* ------------------------------------------------------------------ 102 duif, duiven */
 function wissel({ level, v }, rng) {
-  const Z = B.WISSEL, met = (l) => l.filter((x) => K.P[x[0]]);
+  const Z = zonder(B.WISSEL, /\b(duif|huis|duifen|huisen|kous)\b/), met = (l) => l.filter((x) => K.P[x[0]]);
   if (level === 1) {
     const l = mix(rng, [...deal(met(Z.f), 3, v, 'a').map((x) => [x, 0]), ...deal(met(Z.s), 3, v, 'b').map((x) => [x, 1])]), k = mix(rng, [...deal(Z.f.filter((x) => x[0] !== 'golf' && !l.some((y) => y[0] === x)), 2, v, 'c').map((x) => [x, 0]), ...deal(Z.s.filter((x) => !l.some((y) => y[0] === x)), 2, v, 'd').map((x) => [x, 1])]);
     K.names(l.map(([x]) => x[0]));
@@ -69,7 +69,7 @@ function wissel({ level, v }, rng) {
       eigen('Schrijf een zin met een woord waarin de letter niet verandert.', 1)];
   }
   const w = deal(Z.werk, 6, v, 'i'), b = deal(Z.bij, 4, v, 'j'), f = deal(Z.fout, 3, v, 'k');
-  return [regel('Aan het eind van een woord schrijf je geen v of z: ik lee**f**, ik lee**s**. Wordt het woord langer? Dan hoor je v of z: lie**v**e, vie**z**e.'),
+  return [regel('Aan het eind van een woord schrijf je geen v of z: ik bee**f**, ik bloo**s**. Wordt het woord langer? Dan hoor je v of z: be**v**en, blo**z**en.'),
     sec('Schrijf de ik-vorm.', () => woordvak(w.map((x) => [`${x[0]} → ik`, x[1]]), { w: 120, calc: 'ikvorm' })),
     sec('Schrijf het woord met een e erachter.', () => gat(b.map(([a, k, z]) => z.replace(k, `[${k}]`).replace(/^een/, 'Dat is een') + '.|' + a), { w: 120 })),
     sec('In elke zin staat een fout. Schrijf het woord goed op.', () => herstel(f))];
@@ -92,14 +92,14 @@ function zinnendictee({ level, v }, rng, D) {
 
 /* ------------------------------------------------------------------ 104 the ik-vorm */
 function ikvorm({ level, v }, rng) {
-  const Z = B.WERKWOORD;
+  const Z = zonder(B.WERKWOORD, /\b(loop|loopp|lopen|werken)\b/);
   if (level === 1) return [regel(['Zet **ik** voor het werkwoord. Dan hoor je de ik-vorm.', 'werken → ik **werk**']),
     sec('Schrijf de ik-vorm.', () => woordvak(deal(Z.gewoon, 8, v, 'a').map(([a, b]) => [`${a} → ik`, b]), { w: 124, calc: 'ikvorm' })),
     sec('Welk woord past in de zin?', () => kies(rng, deal(Z.ikkeus, 5, v, 'b').map(([s, a, b]) => [s, a, [b]]), { calc: 'ikvorm' })),
     eigen('Wat doe jij na school? Schrijf twee zinnen met ik.', 2)];
   if (level === 2) {
     const l = mix(rng, [...deal(Z.lang, 4, v, 'c').map((x) => [x, 0]), ...deal(Z.dubbel, 4, v, 'd').map((x) => [x, 1]), ...deal(Z.vz, 4, v, 'e').map((x) => [x, 2])]);
-    return [regel(['Schrijf wat je hoort: lopen → ik l**oo**p · zitten → ik zi**t** · lezen → ik lee**s**.', 'Aan het eind staat nooit een dubbele medeklinker en ook geen v of z.']),
+    return [regel(['Schrijf wat je hoort: lopen → ik l**oo**p · winnen → ik wi**n** · zweven → ik zwee**f**.', 'Aan het eind staat nooit een dubbele medeklinker en ook geen v of z.']),
       sec('Schrijf de ik-vorm.', () => woordvak(l.map(([[a, b]]) => [`${a} → ik`, b]), { w: 118, calc: 'ikvorm' })),
       sec('Maak de zin af met het werkwoord achteraan.', () => gat(deal(Z.ikzin, 4, v, 'f')))];
   }
@@ -120,7 +120,7 @@ const vorm = (w, k) => (k === 'ik' ? IK[w] : k === 't' ? metT(w) : w);
 const schema = (ws, given = []) => tabel(['', ...ws], PERS.map(([p, k], i) => { const nr = num(i); return [`${nr}${t(p, 17)}`, ...ws.map((w) => (given.includes(w) ? t(vorm(w, k), 17.5) : X.ans(vorm(w, k), { w: 150, h: 32, calc: `schema:${w}|${p}` })))]; }), [205, ...ws.map(() => Math.floor((W - 205 - ws.length * 6) / ws.length))]);
 const anders = (w, f) => (f === w ? metT(w) : f === IK[w] ? metT(w) : IK[w]);
 function tt({ level, v }, rng) {
-  const Z = B.TT, R = regel(['ik: de **ik-vorm** · jij, hij, zij, het, u: **+ t** · wij, jullie, zij: het **hele werkwoord**', 'ik werk · jij werkt · hij werkt · wij werken']), s = nth(Z.schema, v);
+  const Z = zonder(B.TT, /\bwerken\b|naast het raam|hij zit met/), R = regel(['ik: de **ik-vorm** · jij, hij, zij, het, u: **+ t** · wij, jullie, zij: het **hele werkwoord**', 'ik werk · jij werkt · hij werkt · wij werken']), s = nth(Z.schema, v);
   if (level === 1) return [R, sec('Vul het schema in.', () => schema([s[0]])), sec('Welk woord past in de zin?', () => kies(rng, deal(Z.zin, 6, v, 'a').map(([a, f, r, w]) => [`${a} ___ ${r}`, f, [anders(w, f)]]), { calc: 'tt' }))];
   if (level === 2) return [R, sec('Vul het schema in. Zeg het hardop.', () => schema(s)), sec('Maak de zin af. Wie doet het? Kijk in het schema.', () => gat(deal(Z.zin, 6, v, 'b').map(([a, f, r, w]) => `${a} [${f}] ${r}|${w}`), { w: 124 }))];
   const l = mix(rng, [...deal(Z.zin, 5, v, 'c').map((x) => [x, 0]), ...deal(Z.t, 5, v, 'd').map((x) => [x, 1])]);
@@ -129,11 +129,11 @@ function tt({ level, v }, rng) {
 
 /* ------------------------------------------------------------------ 106 loop jij */
 function jij({ level, v }, rng) {
-  const Z = B.JIJ;
+  const Z = zonder(B.JIJ, /\b(lopen|loopt?|Loopt?)\b/);
   if (level === 1) return [regel(['Jij **loopt** naar huis. Maar: **loop** jij naar huis?', 'Staat jij achter het werkwoord? Dan valt de t weg.']),
     sec('Maak van de zin een vraag. Begin met het werkwoord.', () => maak(deal(Z.draai, 6, v, 'a'), 'draai', { beside: false })),
     eigen('Schrijf zelf een vraag met jij achter het werkwoord.', 1)];
-  if (level === 2) return [regel(['Staat **jij** of **je** erachter? Geen t: loop jij, fiets je. Bij hij, zij en u blijft de t: loopt hij, werkt u.']),
+  if (level === 2) return [regel(['Staat **jij** of **je** erachter? Geen t: loop jij, loop je. Bij hij, zij en u blijft de t: loopt hij, loopt u.']),
     sec('Welk woord past in de zin?', () => kies(rng, deal(Z.kies, 7, v, 'b').map(([s, a, b]) => [s, a, [b]]), { calc: 'jij' })),
     sec('Maak de zin af met het werkwoord achteraan.', () => gat(deal(Z.gat, 5, v, 'c'), { w: 118 }))];
   const p = mix(rng, [...deal(Z.proef.filter((x) => !x[1]), 2, v, 'd'), ...deal(Z.proef.filter((x) => x[1]), 2, v, 'e')]);
@@ -145,13 +145,13 @@ function jij({ level, v }, rng) {
 
 /* ------------------------------------------------------------------ 107 ik word, hij wordt */
 function stamd({ level, v }, rng) {
-  const Z = B.STAMD, R = 'Je hoort geen verschil tussen word en wordt. Vul daarom eerst **lopen** in: ik loop → ik wor**d** · hij loopt → hij wor**dt**.', half = (n, salt) => mix(rng, [...deal(Z.zin.filter((x) => x[0] === 'Ik'), Math.floor(n / 2), v, salt).map((x) => [x, 0]), ...deal(Z.zin.filter((x) => x[0] !== 'Ik' && x[1] !== x[3]), Math.ceil(n / 2), v, salt).map((x) => [x, 1])]).map((x) => x[0]);
-  if (level === 1) { const w = nth(['worden', 'vinden', 'branden', 'melden', 'landen'], v), w2 = nth(['rijden', 'snijden', 'worden', 'vinden', 'raden'], v);
+  const Z = zonder(B.STAMD, /"wordt"|"Ik","word"|"zit"/), R = 'Je hoort geen verschil tussen word en wordt. Vul daarom eerst **lopen** in: ik loop → ik wor**d** · hij loopt → hij wor**dt**.', half = (n, salt) => mix(rng, [...deal(Z.zin.filter((x) => x[0] === 'Ik'), Math.floor(n / 2), v, salt).map((x) => [x, 0]), ...deal(Z.zin.filter((x) => x[0] !== 'Ik' && x[1] !== x[3]), Math.ceil(n / 2), v, salt).map((x) => [x, 1])]).map((x) => x[0]);
+  if (level === 1) { const w = nth(['vinden', 'branden', 'melden', 'landen', 'redden'], v), w2 = nth(['rijden', 'snijden', 'raden', 'schudden', 'glijden'], v);
     return [regel(R), sec('Vul het schema in. Lopen helpt je.', () => schema(['lopen', w, w2], ['lopen'])),
       sec('Zeg de zin eerst met lopen. Kies dan het goede woord.', () => kies(rng, half(6, 'a').map(([a, f, r, w3]) => [`${a} ___ ${r}`, f, [f === IK[w3] ? metT(w3) : IK[w3]]]), { calc: 'tt' }))]; }
   if (level === 2) return [regel(R), sec('Maak de zin af met het werkwoord achteraan. Denk aan lopen.', () => gat(half(9, 'b').concat(deal(Z.zin.filter((x) => x[1] === x[3]), 1, v, 'c')).map(([a, f, r, w]) => `${a} [${f}] ${r}|${w}`), { w: 130 })), eigen('Schrijf een zin met wordt en een zin met vind.', 2)];
   const l = K.X.unpat(rng, [...half(3, 'd').map((x) => [x, 0]), ...deal(Z.extra, 3, v, 'e').map((x) => [x, 1]), ...deal(Z.t, 2, v, 'f').map((x) => [x, 2])], (x) => x[1] === 1);
-  return [regel('Denk steeds aan lopen: loop jij → **word** jij · loopt je moeder → **vindt** je moeder. En hij zit krijgt geen tweede t.'),
+  return [regel('Denk steeds aan lopen: loop jij → **houd** jij · loopt je broer → **houdt** je broer. Staat er al een t (hij eet)? Dan komt er geen tweede bij.'),
     sec('Maak de zin af met het werkwoord achteraan.', () => gat(l.map(([[a, f, r, w]]) => `${a} [${f}] ${r}|${w}`), { w: 130 })),
     sec('In elke zin staat een fout. Schrijf het woord goed op en zeg waarom.', () => maak(deal(Z.fout, 2, v, 'g').map(([s, a, b, r]) => [s, `${a} → ${b}: ${r}`]), 'waaromd', { beside: false }))];
 }
@@ -159,7 +159,7 @@ function stamd({ level, v }, rng) {
 /* ------------------------------------------------------------------ 108 te or de */
 const mv = (e) => e + 'n';
 function vt({ level, v }, rng) {
-  const Z = B.VT;
+  const Z = zonder(B.VT, /\b(maken|spelen)\b/);
   if (level === 1) return [regel(['Gisteren: ik maak**te**, wij maak**ten** · ik speel**de**, wij speel**den**. Zeg het woord hardop.', 'Twijfel je? Haal -en van het hele werkwoord af. Is de laatste letter een t, k, f, s, ch of p (’t kofschip)? Dan te.']),
     sec('Welk woord is goed? Zeg de zin hardop.', () => kies(rng, deal(Z.zin1, 8, v, 'a').map(([s, a, b]) => [s, a, [b]]), { calc: 'vt' })),
     eigen('Wat deed jij gisteren? Schrijf twee zinnen.', 2)];
@@ -168,7 +168,7 @@ function vt({ level, v }, rng) {
       sec('Schrijf de verleden tijd.', () => tabel(['hele werkwoord', 'ik (gisteren)', 'wij (gisteren)'], l.map(([[a, b]], i) => { const nr = num(i); return [nr + t(a, 17.5), X.ans(b, { w: 180, h: 32, calc: 'vt1:' + a }), X.ans(mv(b), { w: 180, h: 32, calc: 'vt2:' + a })]; }), [205, 226, 226])),
       sec('Maak de zin af in de verleden tijd.', () => gat(deal(Z.zin2, 6, v, 'd'), { w: 130 }))]; }
   const l = deal(Z.lastig, 6, v, 'e');
-  return [regel(['Kijk altijd naar het hele werkwoord: le**v**en → leef**de** · rei**z**en → reis**de** (v en z zitten niet in ’t kofschip).', 'praten → praat**te** · branden → brand**de**: de letter staat er dan twee keer.']),
+  return [regel(['Kijk altijd naar het hele werkwoord: zwe**v**en → zweef**de** · blo**z**en → bloos**de** (v en z zitten niet in ’t kofschip).', 'hoesten → hoest**te** · redden → red**de**: de letter staat er dan twee keer.']),
     sec('Schrijf de verleden tijd met ik.', () => woordvak(l.map(([a, b]) => [`${a} → ik`, b]), { w: 148, calc: 'vt1' })),
     sec('Maak de zin af in de verleden tijd.', () => gat(deal(Z.zin3, 5, v, 'f'), { w: 140 })),
     eigen('Schrijf drie zinnen over vroeger. Gebruik leefde, woonde en werkte.', 3)];
@@ -176,7 +176,7 @@ function vt({ level, v }, rng) {
 
 /* ------------------------------------------------------------------ 109 diminutives */
 function klein({ level, v }, rng) {
-  const Z = B.KLEIN, met = (l) => l.filter((x) => K.P[x[0]]);
+  const Z = zonder(B.KLEIN, /\b(bal|bloem|ketting)\b/, ['waarom']), met = (l) => l.filter((x) => K.P[x[0]]);
   if (level === 1) { const l = mix(rng, [...deal(met(Z.etje), 3, v, 'a').map((x) => [x, 0]), ...deal(met(Z.pje), 3, v, 'b').map((x) => [x, 1])]); K.names(l.map((x) => x[0][0]));
     return [regel(['bal → ball**etje**: een korte klank met l, m, n, r of ng', 'bloem → bloem**pje**: een m na een lange klank of na l of r']),
       sec('Welk woord is goed? Zeg het hardop.', () => kies(rng, l.map(([[a, b], k]) => [a, b, [k ? a + 'etje' : a + 'tje'], a]), { calc: 'klein', mode: 'naast' })),
@@ -186,7 +186,7 @@ function klein({ level, v }, rng) {
     return [regel('Je hoort drie uitgangen: ball**etje** · bloem**pje** · kettin**kje** (de g van ketting verandert in een k).'), bank(all.map((x) => x[0]), { head: 'Woorden:' }),
       sec('Maak elk woord klein en schrijf het in het goede vak.', () => kolommen(['etje', 'pje', 'kje'], g.map((l) => l.map((x) => x[1])), 5)),
       sec('Maak de zin af met een verkleinwoord.', () => gat(deal(Z.zin, 4, v, 'h'), { w: 150 }))]; }
-  return [regel('Let op, deze zijn anders: tekening → tekening**etje** · blad → bl**aa**dje · glas → gl**aa**sje.'),
+  return [regel('Let op, deze zijn anders: oefening → oefening**etje** · dag → d**aa**gje · slot → sl**oo**tje.'),
     sec('Schrijf het kleine woord.', () => woordvak(mix(rng, [...deal(Z.anders, 4, v, 'i').map((x) => [x, 0]), ...deal([...Z.kje, ...Z.pje], 2, v, 'j').map((x) => [x, 1])]).map((x) => x[0]), { w: 158, calc: 'klein' })),
     sec('Maak de zin af met een verkleinwoord.', () => gat(deal(Z.zin, 6, v, 'k'), { w: 150 })),
     uitleg(nth(Z.waarom, v), v)];
@@ -194,7 +194,7 @@ function klein({ level, v }, rng) {
 
 /* ------------------------------------------------------------------ 110 wandelen, tekenen, luisteren */
 function elen({ level, v }, rng) {
-  const Z = B.ELEN, R = 'Je hoort ‘uh’ voor de laatste klankgroep: wan-d**e**-len. Daarna schrijf je nooit een dubbele letter.', dub = (w) => w.replace(/([lnr])en$/, '$1$1en'), drie = (a, b, c, s) => mix(rng, [...deal(Z.elen, a, v, s + 'a').map((x) => [x, 0]), ...deal(Z.enen, b, v, s + 'b').map((x) => [x, 1]), ...deal(Z.eren, c, v, s + 'c').map((x) => [x, 2])]).map((x) => x[0]);
+  const Z = zonder(B.ELEN, level === 3 ? /wandelen|tekenen|luisteren|knuffelen|vertellen/ : /wandelen|tekenen|luisteren/), R = 'Je hoort ‘uh’ voor de laatste klankgroep: wan-d**e**-len. Daarna schrijf je nooit een dubbele letter.', dub = (w) => w.replace(/([lnr])en$/, '$1$1en'), drie = (a, b, c, s) => mix(rng, [...deal(Z.elen, a, v, s + 'a').map((x) => [x, 0]), ...deal(Z.enen, b, v, s + 'b').map((x) => [x, 1]), ...deal(Z.eren, c, v, s + 'c').map((x) => [x, 2])]).map((x) => x[0]);
   if (level === 1) { const l = drie(2, 2, 2, 'a');
     return [regel(R), sec('Maak het woord af en schrijf het helemaal op.', () => woordvak(l.map((w) => [w.slice(0, -3) + '…en', w]), { w: 150, calc: 'elen' })),
       sec('Welk woord is goed geschreven?', () => kies(rng, deal(Z.zin, 4, v, 'b').map((s) => [s.replace(/\[[^\]]+\]/, '___'), /\[([^\]]+)\]/.exec(s)[1], [dub(/\[([^\]]+)\]/.exec(s)[1])]]), { calc: 'spelling' })),
@@ -205,15 +205,15 @@ function elen({ level, v }, rng) {
       dictee(z.map((s) => [/\[([^\]]+)\]/.exec(s)[1], s.replace(/\[[^\]]+\]/, '…')]))]; }
   const m = mix(rng, [...deal(Z.dub, 2, v, 'e').map((x) => [x, 0]), ...deal(Z.zin, 3, v, 'f').map((x) => [x, 1])]), kl = mix(rng, [...deal(Z.dubbel.filter((x) => x[0] !== 'ballonnen'), 2, v, 'g').map((x) => [x[0], 1]), ...deal([...Z.elen, ...Z.enen], 2, v, 'h').map((x) => [x, 0])]);
   const ontdub = (w) => (/(ll|nn)en$/.test(w) ? w.replace(/(.)\1en$/, '$1en') : dub(w));
-  return [regel(['Luister waar de **klemtoon** ligt. ver-**TE**-llen: klemtoon op de korte klank, dus een dubbele letter.', '**WAN**-de-len: de klemtoon ligt vooraan, je hoort ‘uh’, dus één letter.']),
+  return [regel(['Waar ligt de **klemtoon**? voor-**SPE**-llen: op de korte klank, dus twee letters.', '**WAN**-de-len: de klemtoon ligt vooraan, je hoort ‘uh’, dus één letter.']),
     sec('Zeg het woord. Waar ligt de klemtoon?', () => soort(rng, kl, ['vooraan', 'in het midden'], { keep: true, calc: 'klemtoon' })),
     sec('Welk woord is goed geschreven?', () => kies(rng, m.map(([s]) => { const w = /\[([^\]]+)\]/.exec(s)[1]; return [s.replace(/\[[^\]]+\]/, '___'), w, [ontdub(w)]]; }), { calc: 'spelling' })),
-    sec('Leg uit waarom je wandelen met één l schrijft en vertellen met twee.', () => vraag([['Schrijf het in je eigen woorden.', 'Bij wandelen hoor je ‘uh’ voor de l en ligt de klemtoon vooraan. Bij vertellen ligt de klemtoon op de korte klank te.', 2]], 'waarom'))];
+    sec('Leg uit waarom je knuffelen met één l schrijft en vertellen met twee.', () => vraag([['Schrijf het in je eigen woorden.', 'Bij knuffelen hoor je ‘uh’ voor de l en ligt de klemtoon vooraan. Bij vertellen ligt de klemtoon op de korte klank te.', 2]], 'waarom'))];
 }
 
 /* ------------------------------------------------------------------ 111 the finite verb */
 function pv({ level, v }, rng) {
-  const Z = B.PV, blokje = (rows, f) => col(rows.map((r, i) => { const nr = num(i), s = r[0], cells = plain(s).replace(/[.?!]$/, '').split(' ').map((w) => ({ text: w, right: w === r[1] })); if (cells.filter((c) => c.right).length !== 1) throw new Error('persoonsvorm: ' + s); K.say(s); const m = X.multi(cells, { h: 32, minW: 26, pad: 6, gap: 5, fs: 17, justify: 'flex-start', calc: 'pv:' + s, keyText: r[1] }); return card(`<div style="display:flex;flex-direction:column;flex:1 1 auto;gap:2px"><div style="display:flex;gap:8px;align-items:center">${nr}${m}</div>${f ? K.geschreven(r[2], lijnen(1), f + ':' + s) : ''}</div>`, { pad: '4px 12px 8px' }); }), 5);
+  const Z = zonder(B.PV, /Morgen gaat de klas/), blokje = (rows, f) => col(rows.map((r, i) => { const nr = num(i), s = r[0], cells = plain(s).replace(/[.?!]$/, '').split(' ').map((w) => ({ text: w, right: w === r[1] })); if (cells.filter((c) => c.right).length !== 1) throw new Error('persoonsvorm: ' + s); K.say(s); const m = X.multi(cells, { h: 32, minW: 26, pad: 6, gap: 5, fs: 17, justify: 'flex-start', calc: 'pv:' + s, keyText: r[1] }); return card(`<div style="display:flex;flex-direction:column;flex:1 1 auto;gap:2px"><div style="display:flex;gap:8px;align-items:center">${nr}${m}</div>${f ? K.geschreven(r[2], lijnen(1), f + ':' + s) : ''}</div>`, { pad: '4px 12px 8px' }); }), 5);
   if (level === 1) return [regel(['De **persoonsvorm** is een werkwoord. Maak van de zin een vraag: het woord dat vooraan komt, is de persoonsvorm.', 'Sem **speelt** buiten. → **Speelt** Sem buiten?']),
     sec('Schrijf de zin als vraag. Omcirkel daarna de persoonsvorm in de zin.', () => blokje(deal(Z.een, 6, v, 'a'), 'vraagzin'))];
   if (level === 2) { const l = deal(Z.voor, 8, v, 'b');
@@ -228,11 +228,11 @@ function pv({ level, v }, rng) {
 
 /* ------------------------------------------------------------------ 112 adjectives */
 function bijv({ level, v }, rng) {
-  const Z = B.BIJV, R = regel(['een kleine tuin · de kleine tuin · het kleine huis: met **e**', 'Maar bij een het-woord met **een** ervoor valt de e weg: een **klein** huis.']), ws = (n, s) => mix(rng, [...deal(Z.woord.filter((x) => x[0] === 'het'), Math.ceil(n / 2), v, s).map((x) => [x, 0]), ...deal(Z.woord.filter((x) => x[0] === 'de'), Math.floor(n / 2), v, s).map((x) => [x, 1])]);
+  const Z = zonder(B.BIJV, /"(huis|tuin|groot)"|grote huis|\|groot/), R = regel(['een kleine tuin · de kleine tuin · het kleine huis: met **e**', 'Maar bij een het-woord met **een** ervoor valt de e weg: een **klein** huis.']), ws = (n, s) => mix(rng, [...deal(Z.woord.filter((x) => x[0] === 'het'), Math.ceil(n / 2), v, s).map((x) => [x, 0]), ...deal(Z.woord.filter((x) => x[0] === 'de'), Math.floor(n / 2), v, s).map((x) => [x, 1])]);
   if (level === 1) { const l = ws(8, 'a'); return [R,
     sec('Welk woord past erbij? Denk aan de of het.', () => kies(rng, l.map(([[a, n, k, e], i], j) => (j % 4 === (v % 4) ? [`${a} ___ ${n}`, e, [k]] : [`een ___ ${n}`, a === 'het' ? k : e, [a === 'het' ? e : k]])), { calc: 'bijv' })),
     eigen('Beschrijf iets in de klas. Gebruik een, het of de en een woord erbij.', 2)]; }
-  if (level === 2) { const l = ws(10, 'b'); return [R, regel('Het woord wordt langer. Denk aan de klankgroep: groot – gr**o**te · dik – di**kk**e · lief – lie**v**e · vies – vie**z**e.'),
+  if (level === 2) { const l = ws(10, 'b'); return [R, regel('Het woord wordt langer. Denk aan de klankgroep: kaal – k**a**le · nat – na**tt**e · scheef – sche**v**e · wijs – wij**z**e.'),
     sec('Vul in. Gebruik het woord achteraan.', () => gat(l.map(([[a, n, k, e]]) => (a === 'het' ? `een [${k}] ${n}, het [${e}] ${n}|${k}` : `een [${e}] ${n}, de [${e}] ${n}|${k}`)).slice(0, 7), { w: 104 })),
     sec('Maak de zin af.', () => gat(deal(Z.zin, 3, v, 'c'), { w: 104 }))]; }
   const T = nth(Z.tekst, v), blank = T.z.map((s) => s.split('|')[0]), hints = T.z.flatMap((s) => s.split('|')[1].split(', '));
@@ -244,12 +244,12 @@ function bijv({ level, v }, rng) {
 /* ------------------------------------------------------------------ 113 old and new words */
 function oudnieuw({ level, v }, rng) {
   const Z = B.OUDNIEUW;
-  if (level === 1) return [regel('Een taal verandert. Oma’s oma zei **rijwiel**, wij zeggen **fiets**. Het ding is gebleven, het woord is anders.'),
+  if (level === 1) return [regel('Een taal verandert. Oma’s oma zei **automobiel**, wij zeggen **auto**. Het ding is gebleven, het woord is anders.'),
     sec('Welk oud woord hoort bij welk woord van nu? Trek een lijn.', () => verbind(rng, deal(Z.paar, 5, v, 'a'), { lw: 290 })),
     sec('Wat zeggen wij nu? Schrijf het woord.', () => gat(deal(Z.zin, 3, v, 'b').map(([s, o, n]) => { void o; return [`${s} Nu: [${n}]`]; }), { w: 130 })),
     eigen('Vraag thuis naar een woord van vroeger. Schrijf het op en wat het betekent.', 2)];
   if (level === 2) { const o = deal(Z.oud, 3, v, 'c'), n = deal(Z.nieuw, 3, v, 'd'), b = rng.shuffle([...deal(Z.oud.filter((x) => !['rijwiel', 'autoped'].includes(x[0])), 2, v, 'e'), ...deal(Z.nieuw, 2, v, 'f')]);
-    return [regel('Woorden **komen** (tablet) en woorden **gaan** (postkoets). Nieuwe woorden komen vaak uit het Engels.'),
+    return [regel('Woorden **komen** (drone) en woorden **gaan** (trekschuit). Nieuwe woorden komen vaak uit het Engels.'),
       sec('Is het een oud woord of een nieuw woord?', () => soort(rng, [...o.map((x) => [x[0], 0]), ...n.map((x) => [x[0], 1])], ['oud woord', 'nieuw woord'], { calc: 'oudnieuw' })),
       sec('Wat betekent het woord? Trek een lijn.', () => verbind(rng, b, { lw: 170, mid: 60 })),
       eigen('Kies een nieuw woord en schrijf er een zin mee.', 1)]; }
@@ -269,10 +269,10 @@ function zoeker(rng, words, n = 10) {
   return g.map((r) => r.map((c) => c || L[rng.int(0, L.length - 1)]));
 }
 function iwoord({ level, v }, rng) {
-  const Z = B.IWOORD, R = 'Je hoort **ie**, maar je schrijft **i**: p**i**loot, l**i**ter, k**i**lo. Zulke woorden onthoud je.', pr = Z.i.filter((x) => K.P[x[0]]), zonder = Z.i.filter((x) => !K.P[x[0]] && x[0] !== 'idee');
+  const Z = zonder(B.IWOORD, /\b(piloot|liter|kilo|benzine|dieren|brieven|muziek)\b/), R = 'Je hoort **ie**, maar je schrijft **i**: p**i**loot, l**i**ter, k**i**lo. Zulke woorden onthoud je.', pr = Z.i.filter((x) => K.P[x[0]]), kaalI = Z.i.filter((x) => !K.P[x[0]] && x[0] !== 'idee');
   if (level === 1) { const l = deal(pr, 4, v, 'a'); K.names(l.map((x) => x[0]));
     return [regel(R), sec('Zeg het woord bij het plaatje. Schrijf het op.', () => woordvak(l.map((x) => ['', x[0], x[0]]), { w: 200, calc: 'plaat' })),
-      sec('Lees de zin. Welk woord past? Kijk goed hoe het geschreven is.', () => kies(rng, deal(zonder, 5, v, 'b').map(([w, c]) => [c.replace('…', '___'), w, [w.replace('i', 'ie')]]), { calc: 'spelling' })),
+      sec('Lees de zin. Welk woord past? Kijk goed hoe het geschreven is.', () => kies(rng, deal(kaalI, 5, v, 'b').map(([w, c]) => [c.replace('…', '___'), w, [w.replace('i', 'ie')]]), { calc: 'spelling' })),
       eigen('Schrijf een zin met twee woorden uit opdracht 1 of 2.', 1)]; }
   if (level === 2) { const l = mix(rng, [...deal(Z.i.filter((x) => (x[0].match(/i/g) || []).length === 1), 5, v, 'c').map((x) => [x, 0]), ...deal(Z.ie, 3, v, 'd').map((x) => [x, 1])]);
     return [regel([R, 'Maar in **dieren**, **brieven** en **muziek** schrijf je ie.']), sec('Schrijf je i of ie? Vul in.', () => kies(rng, l.map(([[w, c], k]) => [`${c.replace('…', k ? w.replace('ie', '___') : w.replace('i', '___'))}${c.endsWith('…') ? '.' : ''}`, k ? 'ie' : 'i', [k ? 'i' : 'ie']]), { calc: 'iofie' })),
@@ -285,8 +285,8 @@ function iwoord({ level, v }, rng) {
 
 /* ------------------------------------------------------------------ 115 the letter c */
 function cwoord({ level, v }, rng) {
-  const Z = B.CWOORD, R = regel(['Kijk naar de letter na de c.', 'c + **e** of **i**: je hoort s (cent, citroen) · c + **a, o, u** of een **medeklinker**: je hoort k (cola, clown)']);
-  if (level === 1) return [R, sec('Hoe klinkt de c? Zeg het woord en omcirkel.', () => soort(rng, [...deal(Z.s, 3, v, 'a').map((x) => [x[0], 0]), ...deal(Z.k.filter((x) => x[0] !== 'insect'), 4, v, 'b').map((x) => [x[0], 1])], ['s', 'k'], { calc: 'c' })),
+  const Z = zonder(B.CWOORD, /\b(cent|cola)\b/), R = regel(['Kijk naar de letter na de c.', 'c + **e, i**: je hoort s (cent) · c + **a, o, u** of een **medeklinker**: je hoort k (cola)']);
+  if (level === 1) return [R, sec('Hoe klinkt de c? Zeg het woord en omcirkel.', () => soort(rng, [...deal(Z.s, 3, v, 'a').map((x) => [x[0], 0]), ...deal(Z.k.filter((x) => x[0] !== 'insect'), 3, v, 'b').map((x) => [x[0], 1])], ['s', 'k'], { calc: 'c' })),
     sec('Welk woord past in de zin?', () => { const s = deal(Z.s, 2, v + 1, 'c'), k = deal(Z.k, 2, v + 1, 'd'), l = [s[0], k[0], s[1], k[1]]; return kies(rng, l.map(([w, c], i) => [c.replace('…', '___'), w, [l[(i + 1) % 4][0], l[(i + 2) % 4][0]]]), { calc: 'woordenschat' }); }), eigen('Schrijf een zin met een woord met c.', 1)];
   if (level === 2) { const l = mix(rng, [...deal(Z.s, 4, v, 'e').map((x) => [x, 0]), ...deal(Z.k.filter((x) => x[0] !== 'insect'), 5, v, 'f').map((x) => [x, 1])]);
     return [R, sec('Maak de zin af. Het woord begint met een c.', () => aanwijzing(l.map((x) => x[0]), { first: 1, w: 170 })),
@@ -294,36 +294,36 @@ function cwoord({ level, v }, rng) {
   return [sec('In deze woorden staat twee keer een c. Hoe klinken ze?', () => soort(rng, deal(Z.twee, 3, v, 'g').map((x) => [x[0], ['sk', 'ks', 'kk'].indexOf(x[1])]), ['eerst s, dan k', 'eerst k, dan s', 'twee keer k'], { keep: true, calc: 'tweec', cfs: 15.5 })),
     sec('Schrijf de regel van de c in je eigen woorden.', () => vraag([['Wanneer hoor je s en wanneer hoor je k?', 'Na de c staat een e of i: je hoort s. Na de c staat een a, o, u of medeklinker: je hoort k.', 2]], 'waarom')),
     zinDictee(deal(Z.zin, 4, v, 'h').map((s) => s.replace(/[[\]]/g, '')), 'Luister naar de zin en schrijf hem op.'),
-    sec('Test je regel met deze woorden. Klopt hij?', () => { const l = mix(rng, [...deal([['centimeter', 0], ['cilinder', 0], ['centraal', 0], ['citrus', 0]], 2, v, 'i'), ...deal([['carnaval', 1], ['camper', 1], ['club', 1], ['cactus', 1]], 2, v, 'j')]); return soort(rng, l, ['s', 'k'], { keep: true, calc: 'c' }); })];
+    sec('Test je regel met deze woorden. Klopt hij?', () => { const l = mix(rng, [...deal([['centimeter', 0], ['cilinder', 0], ['centraal', 0], ['citrus', 0], ['cement', 0], ['celsius', 0]], 2, v, 'i'), ...deal([['carnaval', 1], ['camper', 1], ['club', 1], ['couscous', 1], ['cavia', 1], ['cowboy', 1]], 2, v, 'j')]); return soort(rng, l, ['s', 'k'], { keep: true, calc: 'c' }); })];
 }
 
 /* ------------------------------------------------------------------ 116 -tie */
 function tie({ level, v }, rng) {
-  const Z = B.TIE, R = regel('Je hoort **tsie** of **sie**, maar je schrijft **tie**: poli**tie**, vakan**tie**.');
+  const Z = zonder(B.TIE, /politie|vakantie|spinazie|discussie/), R = regel('Je hoort **tsie** of **sie**, maar je schrijft **tie**: poli**tie**, vakan**tie**.');
   if (level === 1) return [R, sec('Maak het woord af. Schrijf het helemaal op.', () => aanwijzing(deal(Z.tie, 6, v, 'a'), { first: (w) => w.length - 3, w: 180 })),
-    sec('Welk woord is goed geschreven?', () => kies(rng, deal(Z.tie, 4, v + 1, 'a').map(([w, c]) => [c.replace('…', '___'), w, [w.replace(/tie$/, 'sie')]]), { calc: 'spelling' })),
-    eigen('Schrijf een zin over een vakantie of een traktatie.', 1)];
+    sec('Welk woord is goed geschreven?', () => kies(rng, deal(Z.tie.filter((x) => !deal(Z.tie, 6, v, 'a').includes(x)), 4, v, 'a2').map(([w, c]) => [c.replace('…', '___'), w, [w.replace(/tie$/, 'sie')]]), { calc: 'spelling' })),
+    eigen('Schrijf een zin met een woord uit opdracht 1.', 1)];
   if (level === 2) return [R, sec('Maak de zin af. De eerste letters helpen je.', () => aanwijzing(deal(Z.tie, 8, v, 'b'), { first: 2, w: 180 })),
     dictee(deal(Z.zin.filter((s) => !/politie|vakantie/.test(s)), 4, v, 'c').map((s) => [/\[([^\]]+)\]/.exec(s)[1], s.replace(/\[[^\]]+\]/, '…')]))];
   const l = mix(rng, [...deal(Z.anders, 2, v, 'd').map((x) => [x, 0]), ...deal(Z.tie, 4, v, 'e').map((x) => [x, 1])]);
-  return [regel('De meeste woorden eindigen op tie. Maar onthoud: **spinazie**, **familie**, **televisie**, **discussie** en **provincie**.'), sec('Maak de zin af. Let op het eind van het woord.', () => aanwijzing(l.map((x) => x[0]), { first: 3, w: 180 })),
+  return [regel('De meeste woorden eindigen op tie. Een paar woorden zijn anders, zoals **spinazie** en **discussie**. Die moet je onthouden.'), sec('Maak de zin af. Let op het eind van het woord.', () => aanwijzing(l.map((x) => x[0]), { first: 3, w: 180 })),
     dictee(deal(Z.zin, 4, v, 'f').map((s) => [/\[([^\]]+)\]/.exec(s)[1], s.replace(/\[[^\]]+\]/, '…')])),
     eigen('Schrijf een krantenberichtje met vier woorden op tie. Bedenk ook een kop.', 5)];
 }
 
 /* ------------------------------------------------------------------ 117 the apostrophe */
 function apostrof({ level, v }, rng) {
-  const Z = B.APOSTROF, R = regel(['Eindigt een woord op één **a, i, o, u** of **y**? Dan komt er **’s** achter: foto’s, baby’s.', 'Zonder apostrof lees je de laatste klank kort: ‘fotos’ rijmt dan op bos.']);
+  const Z = zonder(B.APOSTROF, /\b(foto|baby|foto,s|babys)\b/), R = regel(['Eindigt een woord op één **a, i, o, u** of **y**? Dan komt er **’s** achter: foto’s, baby’s.', 'Zonder apostrof lees je de laatste klank kort: ‘fotos’ rijmt dan op bos.']);
   if (level === 1) { const l = deal(Z.met.filter((x) => K.P[x[0]]), 4, v, 'a'); K.names(l.map((x) => x[0]));
     return [R, sec('Schrijf het woord voor meer dan één.', () => woordvak([...l.map((x) => [x[0], x[1], x[0]]), ...deal(Z.met.filter((x) => !K.P[x[0]]), 4, v, 'b')], { w: 140, calc: 'meervoud' })),
-      sec('Welk woord is goed geschreven?', () => kies(rng, deal(Z.zin.filter((s) => /’/.test(s)), 4, v, 'c').map((s) => { const w = /\[([^\]]+)\]/.exec(s)[1]; return [s.split('|')[0].replace(/\[[^\]]+\]/, '___'), w, [w.replace('’', '')]]; }), { calc: 'spelling' })),
+      sec('Welk woord is goed geschreven?', () => kies(rng, mix(rng, [...deal(Z.zin.filter((s) => /’/.test(s)), 3, v, 'c').map((s) => [s, 0]), ...deal(Z.zin.filter((s) => /tafels|jongens|sleutels|kamers/.test(s)), 2, v, 'c2').map((s) => [s, 1])]).map(([s, k]) => { const w = /\[([^\]]+)\]/.exec(s)[1]; return [s.split('|')[0].replace(/\[[^\]]+\]/, '___'), w, [k ? w.replace(/s$/, '’s') : w.replace('’', '')]]; }), { calc: 'spelling' })),
       eigen('Schrijf een zin met twee woorden met ’s.', 1)]; }
-  if (level === 2) return [regel(['Op één a, i, o, u of y: **’s**. Hoor je het ook goed zonder apostrof? Dan plak je de s eraan vast: tante**s**, café**s**, cadeau**s**.']),
+  if (level === 2) return [regel(['Op één a, i, o, u of y: **’s**. Hoor je het ook goed zonder apostrof? Dan plak je de s eraan vast: lampje**s**, coupé**s**, plateau**s**.']),
     sec('Schrijf het woord voor meer dan één. Met of zonder apostrof?', () => woordvak(mix(rng, [...deal(Z.met, 5, v, 'd').map((x) => [x, 0]), ...deal(Z.zonder, 5, v, 'e').map((x) => [x, 1])]).map((x) => x[0]), { w: 142, calc: 'meervoud' })),
-    regel('Ook met een apostrof: **’s ochtends, ’s middags, ’s avonds, ’s nachts**.'),
-    sec('Wanneer doe je dat? Schrijf ’s ochtends, ’s middags, ’s avonds of ’s nachts.', () => gat(K.X.rot(Z.tijd, v).map((x) => x[1]), { w: 180 }))];
+    regel('Ook met een apostrof: **’s ochtends**. Zo schrijf je ook de andere delen van de dag.'),
+    sec('Wanneer is dat? Schrijf ’s en het deel van de dag.', () => gat(K.X.rot(Z.tijd.filter((x) => x[0] !== 'ochtends'), v).map((x) => x[1]), { w: 180 }))];
   return [regel('Staat ’s ochtends vooraan in de zin? Dan krijgt **ochtends** de hoofdletter: **’s Ochtends** eet ik brood.'), sec('Maak de zin af. Schrijf het woord voor meer dan één.', () => gat(deal(Z.zin, 3, v, 'f'), { w: 130 })),
-    sec('Begin de zin met ’s en het dagdeel achteraan.', () => gat(K.X.rot(Z.begin, v).slice(0, 2), { w: 150 })),
+    sec('Begin de zin met ’s en het dagdeel achteraan.', () => gat(K.X.rot(Z.begin.filter((s) => !/Ochtends/.test(s)), v).slice(0, 2), { w: 150 })),
     sec('In elke zin staat een fout. Schrijf het woord goed op.', () => herstel(deal(Z.fout, 3, v, 'g'), 130)),
     eigen('Schrijf een verslagje van je dag. Gebruik ’s ochtends, ’s middags en ’s avonds.', 3)];
 }

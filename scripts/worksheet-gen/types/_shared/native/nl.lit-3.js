@@ -12,5 +12,5 @@ module.exports = Object.fromEntries(Object.keys(PAGES).map((id) => [id, {
   build: (args, ctx) => K.page(PAGES[id], null, { ...args, unit: null }, ctx),
   verify: K.verify,
   levelSetWords: K.levelSetWords,
-  chain: (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), nl: { full: SKILL[id][0], short: SKILL[id][1] } } }),
+  chain: (spec) => ({ ageRangeByLocale: { ...(spec.ageRangeByLocale || {}), nl: '8-10' }, skillSentence: { ...(spec.skillSentence || {}), nl: { full: SKILL[id][0], short: SKILL[id][1] } } }),
 }]));

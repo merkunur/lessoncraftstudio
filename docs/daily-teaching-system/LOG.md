@@ -2999,3 +2999,11 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Swedish förskoleklass year (41 units, 525 sub packs, unit checks) written; förskola theme year (36 weeks, 234 activities) reviewed: 45 must, 73 should, in its one fix round. The faults of all four unit reviews stand in BUILD-UNITS.md so the next languages avoid them.
 - Render places 12 (measured with 10: about 53 % CPU, 38 GB free).
 - Next: publish yhe and yka, renew the 330 pages, place Swedish NO/SO units (sv-units-noso), then the förskola year; HANDOFF item 0.
+
+## 2026-12-22 (7) — PARALLEL ROUND 9 (pages live, corrections in place)
+- Readers: 300 live in each of sv, fr, no, nl (unchanged). Live pages: Norwegian 1. trinn norsk (yka, 930), Swedish förskola themes (yhe, 720).
+- 660 corrected Swedish pages renewed in place with their whole follow-up chain; 34 pages of 9 languages that had lost their teaching text or meter script (k050 round) repaired: run audit-update-injections after EVERY in-place round.
+- 345 hidden pages with a neighbour's grade are being renewed (`stage-p/publish/agepub.sh`; the live deck id is read from the page's manifest, the table has none).
+- fr, nl, no titles and descriptions of new pages: `lib/locale-head.js` (sentences, class always named). Old pages keep theirs.
+- New points get their place with `stage-p/publish/order-put.js`. On-screen checks: compare the pictures they load with the server (de, en, sv: 0 missing).
+- In review or fix round: nl groep 4 taal (855), fr maths CP-CE2 (1,110), fr grande section year (88 lessons).

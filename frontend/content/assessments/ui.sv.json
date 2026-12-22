@@ -140,7 +140,7 @@
  "yearMeta_K_science": "Kunskapskoll i NO för förskoleklass att skriva ut, för läsårets början, mitt och slut: höstens fynd, frukt och grönsaker, djur, dag och natt.",
  "yearMeta_1_science": "Kunskapskoll i NO för åk 1 att skriva ut, för läsårets början, mitt och slut: årstiderna, trädets delar, kroppen, sinnena, is och vatten, vårtecken.",
  "yearMeta_2_science": "Kunskapskoll i NO för åk 2 att skriva ut, för läsårets början, mitt och slut: skogens djur och växter, vatten och luft, skuggor och magneter.",
- "yearMeta_3_science": "Kunskapskoll i NO för åk 3 att skriva ut, för läsårets början, mitt och slut: skelett och puls, tyngdkraft och friktion, dag och natt, datorn och vattnet.",
+ "yearMeta_3_science": "Kunskapskoll i NO för åk 3 att skriva ut, för läsårets början, mitt och slut: skelett och puls, tyngdkraft, broar, dag och natt, datorn och vattnets kretslopp.",
  "yearMeta_K_social": "Kunskapskoll i SO för förskoleklass att skriva ut, för läsårets början, mitt och slut: jag och mina kompisar, känslor, regler, barns rättigheter och yrken.",
  "yearMeta_1_social": "Kunskapskoll i SO för åk 1 att skriva ut, för läsårets början, mitt och slut: klassregler, klassråd, högtider, vägmärken, familjens generationer och kartan.",
  "yearMeta_2_social": "Kunskapskoll i SO för åk 2 att skriva ut, för läsårets början, mitt och slut: klassråd, väderstreck och karta, religioner, hemorten förr, pengar och natur.",
@@ -169,7 +169,7 @@
  "placeStepLine": "Steg {step} ({grade}): {unit}, lektion {lesson}: {title}",
  "placeWritingLine": "Skrivdelen, för varje barn oberoende av stegen: bedöms med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)",
  "placeTeacherPages": "Lärarsidor: när du slutar, var ni börjar och en klasslista",
- "placeStop": "Ge stegen i ordning. Sluta efter det första steget där barnet inte klarar två uppgifter.",
+ "placeStop": "Ge stegen i ordning. Sluta efter det första steget där barnet missar två uppgifter eller fler.",
  "tpPlaceEyebrow": "Nivåkoll · Lärarsidor",
  "tpPlaceTitle": "{check}: lärarsidor",
  "tpPlaceHow": "Ge nivåkollen till ett barn i taget eller till en liten grupp. Läs upp varje instruktion. Ett barn som läser säkert får fortsätta själv; lägg märke till var de första felen kommer.",
@@ -272,5 +272,6 @@
  "mark_key": "nyckeln",
  "tpPlaceNote_counting-number-sense": "Med ett barn i förskoleklass: sitt ensam med barnet i högst tio minuter. Säg: ”Vi ska klura på några bilder.” Sluta med något barnet kan.",
  "tpPlaceNote_addition-subtraction-facts": "Med ett barn i förskoleklass: sitt ensam med barnet i högst tio minuter. Säg: ”Vi ska klura på några bilder.” Sluta med något barnet kan.",
- "tpPlaceNote_letters-sounds": "Med ett barn i förskoleklass: sitt ensam med barnet i högst tio minuter. Säg: ”Vi ska klura på några bilder.” Sluta med något barnet kan."
+ "tpPlaceNote_letters-sounds": "Med ett barn i förskoleklass: sitt ensam med barnet i högst tio minuter. Säg: ”Vi ska klura på några bilder.” Sluta med något barnet kan.",
+ "observeLine_K": "Del {part}: Visa och berätta. Barnet gör eller berättar, och läraren tittar och lyssnar. Det du tittar efter står på lärarsidorna."
 }

@@ -72,7 +72,7 @@ function avsnitt({ level, v }, rng) {
   const F = X.nth(B.DYR, v); let h = '';
   if (level === 1) {
     const heads = F.a.map((a) => a[0]), pos = [[0, 2, 1], [1, 0, 2], [2, 1, 0], [1, 2, 0], [0, 1, 2]][(v - 1) % 5];
-    h += X.sec('Les om dyret. Hvilken overskrift passer? Sett ring rundt.', () => F.a.map(([o, l], i) => { const op = heads.filter((x) => x !== o); op.splice(pos[i], 0, o); return X.card(X.col(X.pick(op, op.indexOf(o), { fs: 16.5, h: 34, gap: 8, calc: 'avsnitt:' + l[0] }) + X.row(X.col(D.bryt(l, 62).map((s) => X.t(s, 18, { style: 'line-height:25px' })).join(''), 0) + (i === 0 ? '<span style="flex:1"></span>' + pc(F.w, 70) : ''), 8, `width:${W - 32}px`), 6), W, 116, 'padding:0 16px;', ' data-no-text="1"'); }).join(''), { gap: 7 });
+    h += X.sec('Les om dyret. Hvilken overskrift passer? Sett ring rundt.', () => F.a.map(([o, l], i) => { const op = heads.filter((x) => x !== o); op.splice(pos[i], 0, o); return X.card(X.col(X.pick(op, op.indexOf(o), { fs: 16.5, h: 34, gap: 8, calc: 'avsnitt:' + l[0] }) + X.row(X.col(D.bryt(l, 62).map((s) => X.t(s, 18, { style: 'line-height:25px' })).join(''), 0) + (i === 0 ? '<span style="flex:1"></span>' + pc(F.w, 56) : ''), 8, `width:${W - 32}px`), 6), W, 116, 'padding:0 16px;', ' data-no-text="1"'); }).join(''), { gap: 7 });
     h += X.sec('Hva heter teksten? Lag en tittel.', () => X.lines(1, { h: 54 }));
     h += X.sec('Skriv en setning til om dyret.', () => X.lines(1, { h: 54 }));
     h += X.sec('Tegn dyret der det bor.', () => X.draw('', 110), { grow: true });
@@ -185,7 +185,7 @@ function invitasjon({ level, v }, rng) {
 }
 
 /* ================================================================ G2-673 */
-const konvolutt = (inn, h = 176) => `<div data-dk-box style="position:relative;width:${W}px;height:${h}px;border:3px solid ${T.ink};border-radius:8px;background:#FFFFFF;box-sizing:border-box"><div style="position:absolute;right:14px;top:12px;width:72px;height:62px;border:2.5px dashed ${T.inkSoft};box-sizing:border-box;display:flex;align-items:center;justify-content:center"><span class="no-p" data-dk-box style="font-size:15px;color:${T.inkSoft}">frimerke</span></div><div style="position:absolute;left:150px;bottom:10px;width:${W - 240}px">${inn}</div></div>`;
+const konvolutt = (inn, h = 176) => `<div data-dk-box style="position:relative;width:${W}px;height:${h}px;border:3px solid ${T.ink};border-radius:8px;background:#FFFFFF;box-sizing:border-box"><div style="position:absolute;right:14px;top:12px;width:72px;height:62px;border:2.5px dashed ${T.inkSoft};box-sizing:border-box;display:flex;align-items:center;justify-content:center"><span class="no-p" data-dk-box style="font-size:15px;color:${T.inkSoft}">frimerke</span></div><div style="position:absolute;left:150px;bottom:10px;width:${W - 260}px">${inn}</div></div>`;
 function brev({ level, v }, rng) {
   const R = X.nth(B.BREV, v); let h = '';
   const brevet = () => X.cream(X.row(X.col(X.t(R.til, 19.5, { style: 'line-height:28px;margin-bottom:5px' }) + R.l.map((s) => X.t(s, 18.5, { style: 'line-height:26px' })).join('') + X.t(R.fra, 19, { style: 'line-height:28px;margin-top:5px' }), 0) + '<span style="flex:1"></span>' + pc(R.p, 88), 10, 'width:100%'), W, 194, 'padding:0 20px;', ' data-no-text="1"');
@@ -194,15 +194,15 @@ function brev({ level, v }, rng) {
     h += X.sec('Les brevet.', brevet);
     h += X.sec('Svar på spørsmålene. Skriv kort.', () => [['Hvem har skrevet brevet?', R.navn[0]], ['Hvem får brevet?', R.navn[1]], R.q].map(([q, a]) => X.row(`<div style="width:280px">${X.p(q, 280, 18, { lh: 22 })}</div>` + X.open(a, X.lines(1, { w: W - 292, h: 49, write: a }), 'brev:' + q), 12)).join(''), { gap: 1 });
     h += X.sec('Hva skal stå på konvolutten? Skriv nummer 1 til 3.', () => { const o = FEIL3[(v - 1) % 5]; return X.row(o.map((i) => X.card(X.row(X.ans(i + 1, { w: 40, h: 36, calc: 'konv:' + i }) + X.t(adr[i], 16.5), 8), third, 54, 'padding:0 10px;')).join(''), 8) + X.small('Først navnet, så gata, så postnummer og sted.'); }, { gap: 5 });
-    h += X.sec('Skriv adressen på konvolutten.', () => konvolutt(X.col(adr.map((a) => X.open(a, X.lines(1, { w: W - 240, h: 50, write: a }), 'adr:' + a)).join(''), 0), 164));
+    h += X.sec('Skriv adressen på konvolutten.', () => konvolutt(X.col(adr.map((a) => X.open(a, X.lines(1, { w: W - 260, h: 50, write: a }), 'adr:' + a)).join(''), 0), 164));
   } else if (level === 2) {
     h += X.sec('Les brevet.', brevet);
     h += X.sec(`Skriv et svar til ${R.navn[0]}.`, () => start(`Hei, ${R.navn[0]}!`, { h: 51 }) + start('Takk for brevet. Jeg', { h: 51 }) + X.lines(2, { h: 51 }) + start('Hilsen', { h: 51 }), { gap: 2 });
-    h += X.sec('Skriv adressen på konvolutten til brevet over.', () => X.small(`${adr[0]} bor i ${adr[1]}. Postnummeret er ${adr[2]}.`) + konvolutt(X.col(adr.map((a) => X.open(a, X.lines(1, { w: W - 240, h: 50, write: a }), 'adr:' + a)).join(''), 0), 170), { gap: 3 });
+    h += X.sec('Skriv adressen på konvolutten til brevet over.', () => X.small(`${adr[0]} bor i ${adr[1]}. Postnummeret er ${adr[2]}.`) + konvolutt(X.col(adr.map((a) => X.open(a, X.lines(1, { w: W - 260, h: 50, write: a }), 'adr:' + a)).join(''), 0), 170), { gap: 3 });
   } else {
     h += X.sec('Skriv et brev til en du kjenner.', () => X.small('Fortell om ' + X.nth(B.BREVOM, v) + ', og still et spørsmål.') + start(v % 2 ? 'Kjære' : 'Hei,', { h: 53 }) + X.lines(6, { h: 53 }), { gap: 1 });
     h += X.sec('Kryss av når det er med.', () => X.row(['hilsen først', 'et spørsmål', 'navnet mitt sist'].map((s) => X.cream(X.row(ring(26) + X.small(s), 8), third, 44, 'justify-content:center;')).join(''), 8));
-    h += X.sec('Hvem skal få det? Skriv navn, gate og sted.', () => konvolutt(X.col(X.lines(3, { w: W - 240, h: 50 }), 0), 180));
+    h += X.sec('Hvem skal få det? Skriv navn, gate og sted.', () => konvolutt(X.col(X.lines(3, { w: W - 260, h: 50 }), 0), 180));
   }
   X.note(`Brevet er oppdiktet, og adressen er bare et eksempel. På norske konvolutter står postnummeret foran stedet på den siste linja. Frimerket skal øverst til høyre. ${level === 3 ? 'Noen elever vil helst skrive til en i klassen; bruk da skolens adresse.' : 'Hjelp elevene å finne en ekte adresse når de skal sende et brev.'}`);
   return h;
@@ -241,7 +241,7 @@ const forside = (b, w = 170, h = 212) => `<div data-dk-box data-no-text="1" styl
 function forfatter({ level, v }, rng) {
   const b = X.nth(B.FORF, v), c = X.nth(B.FORF, v + 2); let h = '';
   if (level < 3) {
-    h += X.sec('Se på forsida. Hvem har laget boka?', () => X.row(forside(b, 170, level === 1 ? 194 : 212) + X.col([['Tittel', b.t], ['Forfatter', b.a], ['Illustratør', b.i]].map(([s, a]) => (level === 1 ? (s === 'Tittel' ? X.card(X.col(lab(s) + X.t(a, 19), 2), W - 184, 54, 'padding:0 14px;') : X.card(X.col(lab(s) + wpick(rng, a, [s === 'Forfatter' ? b.i : b.a], (v + (s === 'Forfatter')) % 2, { fs: 18, h: 36, gap: 12, calc: 'bok:' + s }), 2), W - 184, 64, 'padding:0 14px;')) : X.col(lab(s) + X.open(a, X.lines(1, { w: W - 184, h: 50, write: a }), 'bok:' + s), 0))).join(''), 6), 14, 'align-items:center'));
+    h += X.sec('Se på forsiden. Hvem har laget boka?', () => X.row(forside(b, 170, level === 1 ? 194 : 212) + X.col([['Tittel', b.t], ['Forfatter', b.a], ['Illustratør', b.i]].map(([s, a]) => (level === 1 ? (s === 'Tittel' ? X.card(X.col(lab(s) + X.t(a, 19), 2), W - 184, 54, 'padding:0 14px;') : X.card(X.col(lab(s) + wpick(rng, a, [s === 'Forfatter' ? b.i : b.a], (v + (s === 'Forfatter')) % 2, { fs: 18, h: 36, gap: 12, calc: 'bok:' + s }), 2), W - 184, 64, 'padding:0 14px;')) : X.col(lab(s) + X.open(a, X.lines(1, { w: W - 184, h: 50, write: a }), 'bok:' + s), 0))).join(''), 6), 14, 'align-items:center'));
   }
   if (level === 1) {
     h += X.sec('Hvem gjør det? Sett ring rundt.', () => X.rot(B.JOBB, v).slice(0, 5).map(([s, i], n) => rowCard(n, `<div style="width:270px;margin-right:auto">${X.t(s, 18.5)}</div>` + X.pick(['forfatteren', 'illustratøren'], i, { fs: 17.5, h: 36, gap: 8, calc: 'jobb:' + s }), 50)).join(''), { gap: 6 });
@@ -252,12 +252,12 @@ function forfatter({ level, v }, rng) {
     h += X.sec('Forfatteren eller illustratøren: hvem gjør hva?', () => X.row(X.rot(B.JOBB, v).slice(0, 2).concat(X.rot(B.JOBB, v).slice(3, 4)).map(([s, i]) => X.cream(X.col(X.t(s, 16.5) + X.open(i ? 'illustratøren' : 'forfatteren', X.lines(1, { w: third - 24, h: 50, write: i ? 'illustratøren' : 'forfatteren' }), 'jobb:' + s), 1), third, 86, 'padding:0 12px;')).join(''), 8));
     h += X.sec('Tegn en ny forside til boka du har lånt.', () => X.draw('', 150), { grow: true });
   } else {
-    h += X.sec('Velg en bok du har lånt. Fyll ut kortet.', () => X.row(felt('forsida', 170, 230) + X.col(['Tittel', 'Forfatter', 'Illustratør'].map((s) => X.col(lab(s) + X.lines(1, { w: W - 184, h: 50 }), 0)).join(''), 4), 14));
+    h += X.sec('Velg en bok du har lånt. Fyll ut kortet.', () => X.row(felt('forsiden', 170, 230) + X.col(['Tittel', 'Forfatter', 'Illustratør'].map((s) => X.col(lab(s) + X.lines(1, { w: W - 184, h: 50 }), 0)).join(''), 4), 14));
     h += X.sec('Hva forteller bildene som ikke står i teksten?', () => X.lines(2, { h: 54 }));
     h += X.sec('Kjenner du flere bøker av den samme? Skriv en.', () => X.lines(1, { h: 54 }));
-    h += X.sec(X.nth(['Hva vil du spørre den som laget boka, om?', 'Hvem vil du lese boka for? Skriv hvorfor.', 'Hvilket bilde liker du best? Fortell hva det viser.', 'Hva ville du tegnet på forsida? Skriv.', 'Hva lærte du av boka, eller hva var gøy?'], v), () => X.lines(2, { h: 54 }));
+    h += X.sec(X.nth(['Hva vil du spørre den som laget boka, om?', 'Hvem vil du lese boka for? Skriv hvorfor.', 'Hvilket bilde liker du best? Fortell hva det viser.', 'Hva ville du tegnet på forsiden? Skriv.', 'Hva lærte du av boka, eller hva var gøy?'], v), () => X.lines(2, { h: 54 }));
   }
-  X.note('Bøkene på forsidene er oppdiktet. Den som skriver, heter forfatter, og den som tegner, heter illustratør. Noen ganger er det samme person. Navnene står på forsida eller på de første sidene i boka. Klassen trenger bøker fra biblioteket til denne siden.');
+  X.note('Bøkene på forsidene er oppdiktet. Den som skriver, heter forfatter, og den som tegner, heter illustratør. Noen ganger er det samme person. Navnene står på forsiden eller på de første sidene i boka. Klassen trenger bøker fra biblioteket til denne siden.');
   return h;
 }
 

@@ -42,8 +42,8 @@ const { yearHtml } = require('./lib/year-pages');
 const { placementHtml } = require('./lib/placement-pages');
 const units = new Map(JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'units', 'units.' + loc + '.json'), 'utf8')).units.map((u) => [u.id, u]));
 // (2026-12-22) a type made per letter or per word group carries a placeholder in its title ("Veckans bokstav: {U} {L}"):
-// the page names the worksheet as the lesson does. Swedish first; the other languages follow with their next build.
-if (loc === 'sv') for (const c of checks) for (const s of c.sections) if (/\{[A-Za-z_]+\}/.test(s.typeTitle || '')) {
+// the page names the worksheet as the lesson does.
+for (const c of checks) for (const s of c.sections) if (/\{[A-Za-z_]+\}/.test(s.typeTitle || '')) {
   const u = units.get(s.unit || c.unit), l = u && u.lessons.find((x) => x.n === (s.unitLesson || s.lesson)), p = l && (l.paper || []).find((x) => x.type === s.type);
   s.typeTitle = p ? p.title : s.typeTitle.replace(/\s*:?\s*\{[A-Za-z_]+\}.*$/, '');
 }
@@ -113,6 +113,7 @@ function html(c) {
   const lessonOf = (n) => u.lessons.find((l) => l.n === n);
   const W = c.writing || null, R = W ? RUBRICS[c.unit] : null;
   if (W && !R) throw new Error(c.unit + ': the check has a writing part and rubrics/' + loc + '.json has no entry for it');
+  if (W && W.observe && ui === uiK && ui.tpObsLead_K) W.ui = Object.assign({ tpHow3Observe: ui.tpHow3Observe, tpObsLead: ui.tpObsLead, tpObsPart: ui.tpObsPart, obsScoreTitle: ui.obsScoreTitle }, R.ui);   // (förskoleklass texts, `_K`)
   if (W && W.observe && R.ui && !W.ui) W.ui = R.ui;   // (F-5 review) the part's own heads, from its rubric
   const total = c.sections.reduce((k, s) => k + s.cards, 0) + (W ? W.max : 0);
   const score = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td><b>' + esc(fill(ui.lessonRef, { n: s.lesson })) + '</b> ' + esc(s.lessonTitle) + '</td><td>' + esc(s.typeTitle) + '</td><td class="n">' + s.cards + '</td></tr>').join('')

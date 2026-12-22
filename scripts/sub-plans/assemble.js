@@ -162,6 +162,8 @@ function assemble(loc, opt = {}) {
       const hard = up || b.spare ? null : pick('hard'), easy = b.spare ? null : pick(up ? 'core' : 'easy');
       if (b.spare && !b.together) bad(bw + ': a spare page, and no closing for the class (together)');
       if (b.spare) { block.spare = true; block.together = b.together; }
+      if (b.group) block.group = true;                                     // an extra page the adult reads aloud to the children who are ready
+      if (b.pause) block.pause = b.pause;                                  // the movement break after the page (förskoleklass sv)
       if (hard) block.hard = hard;
       if (easy) block.easy = easy;
       block.script = { say: sc.say, first: sc.first, stuck: sc.stuck };

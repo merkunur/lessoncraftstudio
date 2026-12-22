@@ -44,6 +44,20 @@ module.exports = {
     'K:singular-plural': { chat: 'the example on the board', chats: 'the example on the board', 'vélo': 'the example on the board', 'vélos': 'the example on the board' },
     'K:sound-position': { chat: 'an example of a silent last letter' },
     'K:two-meanings': { ordinateur: 'the second meaning of « souris », said to the class' },
+    // français, grande section (fr-units-k, 2026-12-22): everything there is said aloud, so the examples are heard, not shown
+    'K:how-many-words': { girafe: 'an example said aloud: one word, two syllables' },
+    'K:long-and-short-words': { papillon: 'the example words, said aloud', train: 'the example words, said aloud' },
+    'K:make-the-sentence-longer': { manteau: 'the example sentence, said to the class' },
+    'K:numbered-steps-how-to': { chaussure: 'the example acted out: putting on a shoe' },
+    'K:same-or-different-words': { verre: 'the example pair, said aloud' },
+    'K:say-what-i-did': { boire: 'the child acts it out' },
+    'K:say-when': { pomme: 'the example sentences, said to the class', poire: 'the example sentences, said to the class' },
+    'K:say-who': { langues: 'the languages children speak, no picture' },
+    'K:small-moment-draw-write': { 'vélo': 'what the adult draws on the board' },
+    'K:story-reminds-me-of': { ours: 'the example sentence, said to the class' },
+    'K:syllable-blend-take-away-swap': { rideau: 'the example word, said aloud', riz: 'what is left of it, said aloud' },
+    'K:types-of-texts': { girafe: 'the two example sentences, said to the class', cou: 'the two example sentences, said to the class' },
+    'K:voice-that-fits': { 'scène': '« joue la scène »: acting it out, no picture' },
   },
   drawn: {
     'G2-260': ['verre', 'verres'], // the measuring glass (verre doseur) the type draws

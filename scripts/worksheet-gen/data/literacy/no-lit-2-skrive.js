@@ -35,8 +35,8 @@ module.exports = {
   /** a story with the three starters missing */
   STARTORD: [
     { p: 'robot', s: [['En dag', 'bygger Jonas en robot av esker.'], ['Først', 'står den helt stille.'], ['Plutselig', 'blunker den med det ene øyet!'], ['Til slutt', 'går de og legger seg, roboten også.']] },
-    { p: 'båt', s: [['En dag', 'finner Mina en gammel robåt.'], ['Først', 'maler hun den gul.'], ['Plutselig', 'hører hun noe som kryper under setet!'], ['Til slutt', 'slipper hun krabben i sjøen og ror hjem.']] },
-    { p: 'drage', s: [['En dag', 'går Ali tur med dragen sin.'], ['Først', 'er det ingen vind.'], ['Plutselig', 'rykker det hardt i snora!'], ['Til slutt', 'henger dragen i et tre og Ali ler.']] },
+    { p: 'krabbe', s: [['En dag', 'finner Mina en gammel robåt.'], ['Først', 'maler hun den gul.'], ['Plutselig', 'hører hun noe som kryper under setet!'], ['Til slutt', 'slipper hun krabben i sjøen og ror hjem.']] },
+    { p: 'papirdrage', s: [['En dag', 'går Ali tur med dragen sin.'], ['Først', 'er det ingen vind.'], ['Plutselig', 'rykker det hardt i snora!'], ['Til slutt', 'henger dragen i et tre og Ali ler.']] },
     { p: 'katt', s: [['En dag', 'ligger det en katt på trappa.'], ['Først', 'tør den ikke å komme inn.'], ['Plutselig', 'spretter den rett opp i fanget til Ella!'], ['Til slutt', 'ringer de eieren, og katten får komme hjem.']] },
     { p: 'pannekake', s: [['En dag', 'skal farfar steke pannekaker.'], ['Først', 'rører han i ti minutter.'], ['Plutselig', 'sitter den ene fast i lampa!'], ['Til slutt', 'spiser de den med lange gafler.']] },
   ],
@@ -57,12 +57,12 @@ module.exports = {
   J: { j: ['jakke', 'jente', 'jordbær', 'jul', 'jobb', 'januar'], hj: ['hjerte', 'hjort', 'hjerne', 'hjul', 'hjem', 'hjelp'], gj: ['gjerde', 'gjøk', 'gjøre', 'gjest', 'gjemme', 'gjedde'], g: ['geit', 'gi', 'gyllen', 'gynge', 'begynne', 'gift'] },
   JFEIL: { jakke: 'gjakke', jente: 'hjente', 'jordbær': 'gjordbær', hjerte: 'jerte', hjort: 'gjort', hjerne: 'jerne', gjerde: 'jerde', 'gjøk': 'hjøk', geit: 'jeit' },
   JSETN: [['Vi leker _ i skogen.', 'gjemsel', ['jemsel']], ['Kan du _ meg litt?', 'hjelpe', ['jelpe']], ['Nå går vi _ og spiser.', 'hjem', ['jem']], ['Hva skal du _ i dag?', 'gjøre', ['jøre']], ['Jeg vil _ deg en gave.', 'gi', ['ji']], ['Mamma er på _.', 'jobb', ['gjobb']], ['Sykkelen har to _.', 'hjul', ['gjul']], ['Vi får _ på besøk.', 'gjester', ['hjester']], ['Skolen _ klokka åtte.', 'begynner', ['bejynner']], ['Snart er det _.', 'jul', ['hjul']]],
-  JRETT: [['jerne', 'gjerne'], ['jerte', 'hjerte'], ['jøre', 'gjøre'], ['jeit', 'geit'], ['jelp', 'hjelp'], ['gjente', 'jente'], ['jemme', 'gjemme'], ['hjakke', 'jakke']],
+  JRETT: [['jerde', 'gjerde'], ['jerte', 'hjerte'], ['jøre', 'gjøre'], ['jeit', 'geit'], ['jelp', 'hjelp'], ['gjente', 'jente'], ['gjordbær', 'jordbær'], ['hjakke', 'jakke']],
 
   /** G2-872: a d we do not hear, and a d we hear */
   STUMD: ['hund', 'hånd', 'bord', 'brød', 'strand', 'jordbær', 'gjerde', 'rød'], HORD: ['padde', 'drage', 'edderkopp', 'spade', 'slede', 'due', 'skilpadde'],
   DVALG: [['hund', 'hunn'], ['hånd', 'hånn'], ['brød', 'brø'], ['bord', 'bor'], ['strand', 'strann'], ['rød', 'rø']], UTEND: [['tann', 'tand'], ['munn', 'mund'], ['ball', 'bald'], ['fjell', 'fjeld'], ['kinn', 'kind'], ['sau', 'saud']],
-  DSETN: [['Det blåser en kald _ fra nord.', 'vind', ['vinn']], ['Norge er et langt _.', 'land', ['lann']], ['Om _ leser vi en bok.', 'kvelden', ['kvellen']], ['Suppa er veldig _.', 'god', ['go']], ['Hva betyr det _?', 'ordet', ['oret']], ['Vi tenner _ på veden.', 'ild', ['ill']], ['Kan jeg få en skive _?', 'brød', ['brø']], ['Han har _ votter.', 'røde', ['røe']], ['Vi har god _ i dag.', 'tid', ['ti']], ['Gi meg _ di!', 'hånda', ['hånna']], ['Blomsten vokser i _.', 'jord', ['jor']], ['Vi steker _ til middag.', 'sild', ['sill']]],
+  DSETN: [['Det blåser en kald _ fra nord.', 'vind', ['vinn']], ['Norge er et langt _.', 'land', ['lann']], ['Om _ leser vi en bok.', 'kvelden', ['kvellen']], ['Suppa er veldig _.', 'god', ['go']], ['Hva betyr det _?', 'ordet', ['oret']], ['Dragen kan spy _!', 'ild', ['ill']], ['Kan jeg få en skive _?', 'brød', ['brø']], ['Han har _ votter.', 'røde', ['røe']], ['Vi har god _ i dag.', 'tid', ['ti']], ['Gi meg _ di!', 'hånda', ['hånna']], ['Blomsten vokser i _.', 'jord', ['jor']], ['Vi steker _ til middag.', 'sild', ['sill']]],
   DFAM: [['hund', 'hundehus'], ['land', 'landet'], ['kveld', 'kveldsmat'], ['vind', 'vindjakke'], ['ord', 'ordbok'], ['bord', 'bordtennis'], ['hånd', 'håndball'], ['brød', 'brødskive']],
 
   /** G2-921: words we meet all the time: [word, the part that is easy to get wrong, sentence with a gap, a wrong word that could be read there] */

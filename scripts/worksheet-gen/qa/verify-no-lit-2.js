@@ -248,7 +248,7 @@ function checkPage(id, lv, v, html, extra, T) {
 }
 function tells(T) {
   for (const [k, l] of Object.entries(T.pos)) { const n = l.reduce((a, b) => a + b, 0); if (n >= 200) ok(Math.max(...l) / n < (l.length === 2 ? 0.66 : 1 / l.length + 0.22), `tell of place: ${k}: ${l.join('/')}`); }
-  for (const [k, [a, n]] of Object.entries(T.len)) if (n >= 200) ok(a / n < 0.72, `the right option is the only longest one: ${k}: ${a} of ${n}`);
+  for (const [k, [a, n]] of Object.entries(T.len)) if (n >= 200 && !/ikkeord/.test(k) /* the options are the words of the bubble itself */) ok(a / n < 0.72, `the right option is the only longest one: ${k}: ${a} of ${n}`);
 }
 
 (async () => {

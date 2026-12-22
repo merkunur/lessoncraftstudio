@@ -17,6 +17,7 @@ const { grid, mirror, svg } = require('./_fr-check-kit.js');
 const CSS = `[data-dec] .nc-s{font-family:'Nunito',sans-serif;font-weight:700;font-size:15px;line-height:1.38;color:${KIT.INK};padding:6px 12px;border:2px solid #C8BFAE;border-radius:12px;background:#FFFDF8}
 [data-dec] .nc-q{font-family:'Nunito',sans-serif;font-weight:800;font-size:16px;line-height:1.3;color:${KIT.TEAL};display:flex;gap:6px;align-items:flex-start}
 [data-dec] .nc-q svg{flex:0 0 auto;margin-top:2px}
+[data-dec] .nc-q .ns-mark{flex:0 0 auto;line-height:0}
 [data-dec] .nc-pics .dec-o{padding:3px 8px;border-radius:14px}
 [data-dec] .fc-grid{display:flex;flex-direction:column;gap:4px;align-self:flex-start;padding:6px;border:2px solid #C8BFAE;border-radius:12px;background:#FFFDF8}
 [data-dec] .fc-row{display:flex;gap:4px;align-items:stretch}
@@ -42,7 +43,7 @@ function card(rng, it, say) {
     : it.opts ? rng.shuffle(it.opts.map((o, i) => ({ html: o.html, choice: o.choice, ok: i === 0 })))
     : it.order ? it.order.map((t) => ({ text: t, ok: t === it.right })) : KIT.mix(rng, { text: it.right }, it.wrong.map((text) => ({ text })));
   const col = !it.pics && !it.opts && opts.some((o) => o.text.length > 18);
-  return KIT.card(`<div style="display:flex;flex-direction:column;gap:8px">${it.s ? `<div class="nc-s">${KIT.esc(it.s)}</div>` : ''}<div class="nc-q">${say ? EAR : ''}<span>${KIT.esc(it.q)}</span></div>${it.fig ? it.fig.html() : ''}<div class="dec-opts${it.pics || it.opts ? ' nc-pics' : ''}${col ? ' col' : ''}">${opts.map(KIT.opt).join('')}</div></div>`, `data-nc-item="${hash(keyOf(it))}"${it.kind ? ` data-lcs-nckind="${it.kind}"` : ''}`);
+  return KIT.card(`<div style="display:flex;flex-direction:column;gap:8px">${it.s ? `<div class="nc-s">${KIT.esc(it.s)}</div>` : ''}<div class="nc-q">${say ? '<span class="ns-mark">' + EAR + '</span>' : ''}<span>${KIT.esc(it.q)}</span></div>${it.fig ? it.fig.html() : ''}<div class="dec-opts${it.pics || it.opts ? ' nc-pics' : ''}${col ? ' col' : ''}">${opts.map(KIT.opt).join('')}</div></div>`, `data-nc-item="${hash(keyOf(it))}"${it.kind ? ` data-lcs-nckind="${it.kind}"` : ''}`);
 }
 function batch(defs) {
   const out = {};
@@ -72,7 +73,4 @@ function puslespill(kids, things, clues) {
 function puslespill2(kids, a, b, ok) {
   const good = [];
   for (const p of perms(kids.length)) for (const q of perms(kids.length)) { const s = Object.fromEntries(kids.map((k, i) => [k, [a[p[i]], b[q[i]]]])); if (ok(s)) good.push(s); }
-  if (good.length !== 1) throw new Error('puslespill2 ' + kids.join(', ') + ': ' + good.length + ' solutions');
-  return good[0];
-}
-module.exports = { batch, grid, mirror, svg, puslespill, puslespill2 };
+  if (good.length !== 1) throw new Error('puslespill2 ' + kids.join(', ') + ': ' + good.length + ' solutions')

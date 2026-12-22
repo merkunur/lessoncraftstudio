@@ -294,7 +294,7 @@ module.exports = batch('units-k-world', 'f', roomy({
     Y('Vi kan rita på båda sidorna av papperet.', true),
     Y('Det är bra att slänga en leksak så fort man har tröttnat på den.', false),
     Y('Skräp i bäcken gör ingen skada.', false),
-  ] },
+  ], write: [{ id: 'linjen', prompt: 'Balansera på linjen, hoppa jämfota tre gånger, spring och stanna när jag säger stopp.' }, { id: 'repet', prompt: 'Balansera på repet, hoppa jämfota tre gånger, spring och stanna när jag klappar.' }] },
   /* ------------------------------------------------ Jag, du och vi */
   'K-708': { items: [
     P('Vilken bild visar något som hjälper när man är arg?', [SC('andas', 'andas lugnt'), SC('slar', 'slår')]),
@@ -467,7 +467,7 @@ module.exports = batch('units-k-world', 'f', roomy({
     Y('Man får säga ”Stopp!” med hög röst.', true),
     Y('Det är bra att skratta med när någon retas.', false),
     Y('Man kan ställa sig bredvid den som är ledsen.', true),
-  ] },
+  ], write: [{ id: 'fara', prompt: 'Vilket nummer ringer man när någon är i fara? Vad heter gatan där du bor? Säg en vuxen du kan gå till.' }, { id: 'brand', prompt: 'Det brinner i ett hus. Vilket nummer ringer man? Vad är din adress? Vem kan du berätta för om något känns fel?' }] },
   'K-854': { items: [
     P('Det kommer något otäckt på skärmen. Vad gör du först?', [SC('sk2', 'lägger ner plattan med skärmen neråt'), SC('sk1', 'tittar vidare')]),
     Y('Jag får säga att jag inte vill titta mer.', true),

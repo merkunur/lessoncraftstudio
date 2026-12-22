@@ -64,6 +64,14 @@ add('G1-052', 'texte-b', 13, [
   ['Simon a mis sa montre dans une botte. Il a mis sa balle dans une moufle.', 'Où est la montre ?', 'dans une botte', 'dans une moufle', 'sur la table'],
   ['Le panda avale un melon. Puis il avale une banane. Le panda dort sur le dos.', 'Que mange le panda en premier ?', 'un melon', 'une banane', 'un bonbon'],
   ['Tante Lili a un panda. Il porte des patates. Le panda adore les pommes !', 'Que porte le panda ?', 'des patates', 'des pommes', 'des tomates'],
+  ['Mamie a une boule de laine. Le chat vole la boule. Il court dans la rue !', 'Qui vole la boule ?', 'le chat', 'la souris', 'la poule'],
+  ['Lundi, Sami a perdu une dent. Papa a mis la dent dans une boîte.', 'Où est la dent ?', 'dans une boîte', 'dans la bouche', 'sur la table'],
+  ['Léa a une moto rouge. Papi répare la moto. Il a une tache sur la joue !', 'Que répare Papi ?', 'la moto', 'le vélo', 'la montre'],
+  ['La tortue monte sur le talus. Le lapin dort. La tortue a gagné !', 'Qui dort ?', 'le lapin', 'la tortue', 'le mouton'],
+  ['Marion danse avec son papa. Son petit chat danse sur le tapis.', 'Où danse le chat ?', 'sur le tapis', 'sur la table', 'dans la rue'],
+  ['Un pirate a une malle. Dans la malle, il y a une banane. Il adore ça !', 'Que cache la malle ?', 'une banane', 'une robe', 'une montre'],
+  ['Le dragon a mal à une dent. La souris apporte une potion. Le dragon rit.', 'Qui apporte la potion ?', 'la souris', 'le dragon', 'le mouton'],
+  ['Adam a un ballon vert. Paf ! Le ballon tombe sur un cactus. Adam pleure.', 'Où tombe le ballon ?', 'sur un cactus', 'dans la mare', 'sur la moto'],
 ].map(([s, q, ...o]) => ({ top: { txt: s }, q, opts: o })));
 
 /* ================================================= dictées (l'adulte dit, l'enfant écrit) */
@@ -76,7 +84,7 @@ add('G2-377', 'cursives', 99, ['b l h', 'f l b', 'a o d', 'q g a', 'r s n', 's r
 add('G1-054', 'phrase', 13, [
   ['Papi répare le vélo.', 'Papi répare le vélo', 'Papi répar le vélo.'], ['La poule est sur le pont.', 'La poule sur le pont.', 'La poule est sur le pon.'], ['Mamie porte une robe.', 'Mamie porte un robe.', 'mamie porte une robe.'],
   ['Le mouton a vu le loup.', 'Le mouton a vu le lou.', 'Le mouton a vu loup.'], ['Un robot arrive.', 'Un robo arrive.', 'un robot arrive.'], ['Le chaton dort sur son lit.', 'Le chaton dort sur lit.', 'Le chaton dor sur son lit.'],
-  ['Maman a un ballon rond.', 'Maman a un balon rond.', 'Maman a un ballon.'], ['Lola a réparé son vélo.', 'Lola a réparé son vélo', 'lola a réparé son vélo.'], ['La tortue est sur le tapis.', 'La tortue est le tapis.', 'La tortue est sur le tapi.'],
+  ['Un ballon roule.', 'Un balon roule.', 'un ballon roule.'], ['Lola a réparé son vélo.', 'Lola a réparé son vélo', 'lola a réparé son vélo.'], ['La tortue est sur le tapis.', 'La tortue est le tapis.', 'La tortue est sur le tapi.'],
   ['Le petit chat joue.', 'Le petit chat jou.', 'Le chat joue.'],
 ].map((o) => ({ top: { txt: o[0] }, opts: o, cur: 1, col: 1 })));
 add('G1-730', 'espaces', 13, [
@@ -85,6 +93,8 @@ add('G1-730', 'espaces', 13, [
   ['La tortue est dans le pré.', 'La tortue est dansle pré.', 'La tor tue est dans le pré.'], ['Le loup a vu le mouton.', 'Leloup a vu le mouton.', 'Le loup a vu le mou ton.'], ['Papi porte une malle.', 'Papi porteune malle.', 'Pa pi porte une malle.'],
 ].map((o) => ({ opts: o, col: 1 })));
 
+// (no word with a silent e at the end, no « li-on »: their number of syllables depends on the accent)
+add('G1-305', 'nbsyl', 2, [['chat', '1'], ['lapin', '2'], ['éléphant', '3'], ['mouton', '2'], ['kangourou', '3'], ['loup', '1'], ['escargot', '3'], ['canard', '2'], ['pantalon', '3'], ['ours', '1'], ['chapeau', '2'], ['perroquet', '3'], ['lit', '1'], ['papillon', '3'], ['ballon', '2'], ['pain', '1'], ['bateau', '2'], ['chien', '1'], ['dent', '1'], ['main', '1'], ['sac', '1'], ['bol', '1'], ['cochon', '2'], ['hibou', '2'], ['gâteau', '2'], ['citron', '2'], ['panda', '2'], ['poisson', '2'], ['marteau', '2'], ['vélo', '2'], ['robot', '2'], ['champignon', '3'], ['hérisson', '3'], ['parasol', '3'], ['abricot', '3'], ['écureuil', '3'], ['koala', '3'], ['ananas', '3'], ['domino', '3']].map(([pic, n]) => ({ top: { pic }, opts: [n, ...['1', '2', '3'].filter((x) => x !== n)], order: ['1', '2', '3'], kind: 'syl', big: 1 })));
 /* ================================================= b ou d, lettres muettes, ponctuation */
 add('G1-051', 'b-ou-d', 19, [['', 'anane', 'b', 'banane'], ['', 'omino', 'd', 'domino'], ['', 'ol', 'b', 'bol'], ['ro', 'e', 'b', 'robe'], ['', 'ouche', 'b', 'bouche'], ['ra', 'is', 'd', 'radis'], ['ta', 'le', 'b', 'table'], ['pan', 'a', 'd', 'panda'], ['', 'allon', 'b', 'ballon'], ['', 'ragon', 'd', 'dragon'], ['ar', 're', 'b', 'arbre'], ['', 'é', 'd', 'dé'], ['', 'oigt', 'd', 'doigt'], ['san', 'ales', 'd', 'sandales'], ['', 'eurre', 'b', 'beurre']]
   .map(([a, z, r, pic]) => ({ top: { trou: [a, z], pic }, opts: [r, ...['b', 'd', 'p'].filter((x) => x !== r)], order: ['b', 'd', 'p'], kind: 'bd', big: 1 })));
@@ -132,6 +142,13 @@ add('G1-739', 'texte', 32, [
   [['Mamie prépare des crêpes.', 'Lucie casse les œufs.', 'Karim verse le lait.', 'Papa fait sauter la crêpe.', 'Oh non ! Elle est tombée sur le chat.'], 'Qui verse le lait ?', 'Karim', 'Lucie', 'Papa'],
   [['Samedi, Enzo monte dans un bus.', 'Il va voir sa tante.', 'Le bus tombe en panne près d’un champ.', 'Des vaches regardent le bus.', 'Enzo dessine les vaches sur son carnet.'], 'Que dessine Enzo ?', 'les vaches', 'le bus', 'sa tante'],
   [['Le robot Zip range la chambre.', 'Il met les livres dans le lit.', 'Il met les chaussettes dans l’armoire.', 'Il met la lampe sous la table.', '« Merci, Zip… » dit Anna.'], 'Où sont les livres ?', 'dans le lit', 'dans l’armoire', 'sous la table'],
+  [['C’est la récréation.', 'Malo joue au ballon.', 'Inès saute à la corde.', 'Sami cherche son bonnet.', 'La cloche sonne : tout le monde en rang !'], 'Qui saute à la corde ?', 'Inès', 'Malo', 'Sami'],
+  [['Le hérisson prépare son hiver.', 'Lundi, il ramasse des feuilles.', 'Mardi, il fait son nid sous une haie.', 'Mercredi, il mange beaucoup.', 'Jeudi, il ferme les yeux. Bonne nuit !'], 'Quand fait-il son nid ?', 'mardi', 'lundi', 'mercredi'],
+  [['Rose a perdu une dent.', 'Elle la montre à sa maîtresse.', 'Elle la met dans une petite boîte.', 'Le soir, elle pose la boîte sous son oreiller.', 'Le matin, il y a une pièce !'], 'Où est la boîte, le soir ?', 'sous l’oreiller', 'à l’école', 'dans la cuisine'],
+  [['Un canard entre dans la classe.', 'Il monte sur le bureau du maître.', 'Il boit l’eau du vase.', 'Puis il s’endort sur les cahiers.', '« Chut ! » dit le maître.'], 'Que boit le canard ?', 'l’eau du vase', 'du lait', 'de la soupe'],
+  [['Karim fait une cabane.', 'Son frère porte les branches.', 'Sa sœur trouve une vieille couverture.', 'Papa apporte le goûter.', 'Il pleut : tout le monde dans la cabane !'], 'Qui trouve la couverture ?', 'sa sœur', 'son frère', 'Papa'],
+  [['Le petit train part à midi.', 'Il passe sous un tunnel.', 'Il passe sur un pont.', 'Il arrive à la plage.', 'Jade a déjà mis son maillot !'], 'Où arrive le train ?', 'à la plage', 'à la montagne', 'à la ferme'],
+  [['Nina a trois poissons.', 'Le rouge s’appelle Rubis.', 'Le jaune s’appelle Citron.', 'Le bleu dort dans le château.', 'Il s’appelle Pirate.'], 'Comment s’appelle le poisson bleu ?', 'Pirate', 'Citron', 'Rubis'],
 ].map(([l, q, ...o]) => ({ top: { lignes: l }, q, opts: o })));
 add('G1-747', 'inconnu', 32, [
   ['Il fait nuit. Une chouette hulule dans le bois : hou, hou !', 'hulule', 'Elle crie.', 'Elle mange.', 'Elle marche.'],
@@ -208,19 +225,10 @@ add('G2-731', 'remarque', 32, [
   suite('Tom', 'son dessin', 'Il cache le dessin avec sa main.', 'Lève ton dessin, on le verra mieux.', 'Tu dessines mal.', 'Pousse-toi !'), suite('Jade', 'sa flûte', 'Elle joue un petit air.', 'J’ai bien aimé ta musique.', 'Ça fait mal aux oreilles.', 'Ma sœur joue mieux que toi.'),
   suite('Malo', 'son vélo', 'Il regarde ses pieds.', 'Regarde-nous quand tu parles.', 'Tu as peur, bébé !', 'Le vélo, c’est ennuyeux.')]);
 const RAY = ['Contes', 'Documentaires', 'Poésies'];
-add('G2-663', 'rayon', 32, [['Nina veut savoir comment vivent les baleines.', 1], ['Adam veut une histoire de roi et de dragon.', 0], ['Rose cherche un texte qui rime sur la lune.', 2], ['Inès veut apprendre comment vole un avion.', 1], ['Karim veut une histoire de loup et de sorcière.', 0], ['Lou veut dire des vers à sa classe.', 2], ['Zoé veut tout savoir sur les volcans.', 1], ['Malo veut une histoire de fée et de château.', 0], ['Paul cherche des rimes sur la pluie.', 2], ['Sami veut savoir ce que mangent les abeilles.', 1], ['Léa veut une histoire qui commence par « Il était une fois ».', 0]]
-  .map(([s, i]) => ({ top: { txt: s }, opts: [RAY[i], ...RAY.filter((_, k) => k !== i)], order: RAY, kind: 'r' + i })));
+add('G2-663', 'rayon', 32, [['Nina veut savoir comment vivent les baleines.', 1], ['Adam veut une histoire de roi et de dragon.', 0], ['Rose cherche un texte qui rime sur la lune.', 2], ['Inès veut apprendre comment vole un avion.', 1], ['Karim veut une histoire de loup et de sorcière.', 0], ['Lou veut dire des vers à sa classe.', 2], ['Zoé veut tout savoir sur les volcans.', 1], ['Malo veut une histoire de fée et de château.', 0], ['Paul cherche des rimes sur la pluie.', 2], ['Sami veut savoir ce que mangent les abeilles.', 1]]
+  .map(([s, i]) => ({ top: { txt: s }, opts: [RAY[i], ...RAY.filter((_, k) => k !== i)], order: RAY, col: 1, kind: 'r' + i })));
 const fiche = (t, p, a, q, ...o) => ({ top: { fiche: [['Titre', t], ['Personnages', p], ['Mon avis', a]] }, q, opts: o, kind: /^Pourquoi/.test(q) ? 'avis' : 'qui' });
 add('G2-665', 'carnet', 32, [
   fiche('Le loup qui aimait la soupe', 'un loup et une fermière', 'J’ai aimé, le loup est drôle.', 'Qui est dans cette histoire ?', 'un loup', 'un ours', 'un roi'), fiche('Le bateau de papier', 'un marin et son chat', 'J’ai aimé, il y a une tempête.', 'Pourquoi l’élève a-t-il aimé ce livre ?', 'Il y a une tempête.', 'Il y a un trésor.', 'Le chat parle.'),
   fiche('La nuit de la chouette', 'une chouette et un hérisson', 'J’ai aimé, les images sont belles.', 'Qui est dans cette histoire ?', 'un hérisson', 'une souris', 'une sorcière'), fiche('Un robot à l’école', 'un robot et deux enfants', 'Je n’ai pas aimé, c’est trop long.', 'Pourquoi l’élève n’a-t-il pas aimé ce livre ?', 'C’est trop long.', 'Ça fait peur.', 'Il n’y a pas d’images.'),
-  fiche('Mamie et le crocodile', 'une mamie et un crocodile', 'J’ai aimé, Mamie n’a peur de rien.', 'Qui est dans cette histoire ?', 'un crocodile', 'un éléphant', 'un canard'), fiche('Le géant qui pleure', 'un géant et une petite fille', 'J’ai aimé, la fin est gentille.', 'Pourquoi l’élève a-t-il aimé ce livre ?', 'La fin est gentille.', 'Le livre est petit.', 'Il y a des dinosaures.'),
-  fiche('Trois souris au cirque', 'trois souris et un magicien', 'J’ai aimé, le magicien tombe tout le temps.', 'Qui est dans cette histoire ?', 'un magicien', 'un tigre', 'un pompier'), fiche('La clé perdue', 'une reine et un renard', 'J’ai aimé, je cherchais la clé, moi aussi.', 'Pourquoi l’élève a-t-il aimé ce livre ?', 'Il cherchait la clé, lui aussi.', 'Le renard chante.', 'La reine est méchante.')]);
-
-/* ================================================= les tâches d'écriture et de parole (grille de l'enseignant) */
-const WRITE = {
-  'G1-054': [['copie:mouton', 'Le mouton dort dans le pré.'], ['copie:souris', 'La souris est sous le lit.']],
-  'G1-708': [['phrase:cheval', 'Regarde l’image. Écris une phrase.', 'animals/horse'], ['phrase:chien', 'Regarde l’image. Écris une phrase.', 'animals/dog']],
-  'G1-692': [['poesie:libre', 'Récite la poésie que tu as choisie.'], ['poesie:classe', 'Récite une poésie apprise avec la classe.']],
-};
-module.exports = { ITEMS: D, WRITE };
+  fiche('Mamie et le crocodile', 'une mamie et un crocodile', 'J’ai aimé, Mamie n’a peur de rien.', 'Qui est dans cette histoire ?', 'un crocodile', 'un éléphant', 'un canard'), fiche('Le géant qui pleure', 'un géant et une petite fille', 'J’ai aimé, la fin est gentille.', 'Pour

@@ -198,7 +198,7 @@ function hvord({ level, v }, rng) {
     h += X.sec('Skriv et spørsmål til en venn.', () => start('Hvor', { h: 54 }) + X.lines(1, { h: 54 }), { gap: 3 });
   } else if (level === 2) {
     const q = X.unpat(rng, S, (x) => x[1] === 'Hvor'); h += X.sec('Les svaret. Skriv spørreordet som mangler.', () => bank([...new Set(q.map((x) => x[1]))].sort((a, b) => a.localeCompare(b, 'no'))) + q.map(([s, r, a], i) => X.card(X.row(X.num(i) + X.open(r, X.lines(1, { w: 150, h: 46, write: r }), 'hvsp:' + s) + `<div style="width:206px">${X.t(s.slice(2), 19)}</div>` + X.t(a, 18, { style: `color:${T.teal}` }), 10), W, 54, 'padding:0 12px;')).join(''), { gap: 5 });
-    h += X.sec('Spør om en is. Skriv et helt spørsmål.', () => start(X.nth(['Hvilken', 'Hvem', 'Hvor', 'Hva', 'Hvorfor'], v), { h: 54 }));
+    h += X.sec('Skriv et spørsmål om is.', () => start(X.nth(['Hvilken', 'Hvem', 'Hvor', 'Hva', 'Hvorfor'], v), { h: 54 }));
   } else {
     const o = step(B.HVUT, v, 4, 2, 'hu'), q = S.slice(0, 2); h += X.sec('Skriv ordet som mangler. Er det hv eller bare v?', () => hullskriv(o.map(([s, r]) => [s, r]), { calc: 'hvut', h: 52, lw: 160 }) + X.cream(o.map((x) => x[1]).slice().sort((a, b) => a.length - b.length || a.localeCompare(b, 'no')).map((w) => X.t(w.replace(/^hv?|^v/, '__'), 18, { read: false })).join(''), W, 40, 'justify-content:space-around;'), { gap: 5 });
     h += X.sec('Skriv spørreordet. Svaret hjelper deg.', () => q.map(([s, r, a], i) => X.card(X.row(X.num(i) + X.open(r, X.lines(1, { w: 150, h: 46, write: r }), 'hvsp:' + s) + `<div style="width:206px">${X.t(s.slice(2), 19)}</div>` + X.t(a, 18, { style: `color:${T.teal}` }), 10), W, 54, 'padding:0 12px;')).join(''), { gap: 5 });

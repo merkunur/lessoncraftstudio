@@ -64,12 +64,15 @@ let SCOPE = '';
 const free = (used) => (y) => !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
 // (fr-units-1, 2026-12-22) pin: the block hands out only pages whose address ends like this (pool: pg:-chou$ = the page of one sound)
 const pinned = (pin) => { const re = pin ? new RegExp(pin) : null; return (y) => !re || re.test(y.slug); };
-function takePages(used, type, level, pin) {
+// (fr-units-k, 2026-12-22) cfg.oral(grade, subject, week or time of year, key): what the class does together in a moment without a
+// sheet (the French grande section); the sheet of that moment is a spare one, one page and no easier or harder one, as in assemble.js
+function takePages(used, type, level, pin, spare) {
   const pg = pages.get(type);
   const pick = (r) => { const x = pg[r].filter(pinned(pin)).find(free(used)); if (x) used.add(x.slug); return x ? x.slug : null; };
   const up = level === 'hard';
   const core = pick(up ? 'hard' : 'core');
   if (!core) return null;
+  if (spare) return { core, hard: null, easy: null };
   return { core, hard: up ? null : pick('hard'), easy: pick(up ? 'core' : 'easy') };
 }
 const hasPage = (used, type, pin) => { const pg = pages.get(type); return !!pg && pg.core.filter(pinned(pin)).some(free(used)); };
@@ -86,7 +89,7 @@ for (const [what, grade, subject] of ORDER) {
   if (what === 'fixed') {
     for (const d of file.packs.filter((x) => x.position !== 'week' && String(x.grade) === grade && x.subject === subject)) {
       for (const b of d.blocks) {
-        const pg = takePages(used, b.type, b.level, b.pin);
+        const pg = takePages(used, b.type, b.level, b.pin, b.spare);
         if (!pg) { problems.push(d.id + ' ' + b.key + ': no page of ' + b.type + ' is left'); continue; }
         kindTypeUses.set(b.key + ' ' + b.type, (kindTypeUses.get(b.key + ' ' + b.type) || 0) + 1);
         TYPES_TAKEN.add(b.type); POINTS_TAKEN.add(b.point);
@@ -154,11 +157,12 @@ for (const [what, grade, subject] of ORDER) {
       }
       const e = best.e;
       if (main && best.fresh) R.fresh++;
-      const pg = takePages(used, e.type, null, e.pin);
+      const together = cfg.oral ? cfg.oral(grade, subject, w, e.kind) : null;
+      const pg = takePages(used, e.type, null, e.pin, !!together);
       today.add(e.point); todayTypes.push(e.type); todayKinds.add(e.kind); lastUse.set(e.point, w); entryUses.set(e, (entryUses.get(e) || 0) + 1);
       kindTypeUses.set(e.kind + ' ' + e.type, (kindTypeUses.get(e.kind + ' ' + e.type) || 0) + 1);
       const printed = PAGE_TITLES[pg.core];
-      blocks.push({ key: e.kind, minutes, point: e.point, type: e.type, ...(e.pin ? { pin: e.pin } : {}), ...(printed ? { title: printed } : {}) });
+      blocks.push({ key: e.kind, minutes, point: e.point, type: e.type, ...(e.pin ? { pin: e.pin } : {}), ...(printed ? { title: printed } : {}), ...(together ? { spare: true, together } : {}) });
       plan.push({ grade, subject, id, week: w, key: e.kind, minutes, point: e.point, type: e.type, ...pg });
       R.points.add(e.point); R.types.add(e.type); TYPES_TAKEN.add(e.type); POINTS_TAKEN.add(e.point);
     }

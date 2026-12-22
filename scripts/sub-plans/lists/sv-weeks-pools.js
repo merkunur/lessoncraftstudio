@@ -1,7 +1,7 @@
 /**
  * The worksheet types the Swedish week lessons (vikarielektioner, one for every week of a plan) are chosen from: per
  * school year (K = förskoleklass, 1-3 = årskurs 1-3), per subject, per kind of phase, 'point type [from<week>]
- * [to<week>] [once]' separated by ';'. Read by lists/build-sv-weeks.js.
+ * [to<week>] [at<week>,<week>…] [once]' separated by ';'. `at` = this page first in these weeks (the digits of förskoleklass). Read by lists/build-sv-weeks.js.
  *
  * `from<n>` = not before week n even where the placement rule allows it (scripts/sub-plans/position.js): a point's
  * first lesson may come early in the year while one of its pages belongs to a later lesson of the same point (the
@@ -33,7 +33,7 @@ module.exports = {
   K: {
     math: {
       morning: 'K:same-different-visual K-039 to10; K:same-different-visual K-044 to10; K:compare-size-extremes K-037;'
-        + 'K:compare-size-extremes K-040; K:subitize K-018; K:subitize K-017; K:count-how-many K-002; K:numeral-formation K-237; K:numeral-formation K-467 from14; K:dot-to-dot-sequence K-294;'
+        + 'K:compare-size-extremes K-040; K:subitize K-018; K:subitize K-017; K:count-how-many K-002; K:numeral-formation K-237 at7,9,11,13,15,17,19,21,23,25; K:numeral-formation K-467 from14; K:dot-to-dot-sequence K-294;'
         + 'K:count-forward-missing K-019; K:before-after-back K-308 from20; K:one-more-one-less K-443; K:conservation K-445; K:patterns K-046',
       math: 'K:scene-search K-059; K:scene-search K-070; K:position-words K-064; K:position-words K-065; K:compare-size-extremes K-032; K:compare-size-extremes K-035; K:order-by-size K-033; K:order-by-size K-034; K:order-by-size K-036;'
         + 'K:heavy-light K-038; K:patterns K-046; K:patterns K-047; K:patterns K-048; K:patterns K-049; K:patterns K-053; K:one-to-one K-012;'
@@ -72,8 +72,8 @@ module.exports = {
         + 'K:posters-persuade K-949; K:books-screens-sounds K-948; K:what-to-share-online K-740; K:ways-to-send-a-message K-739',
       writing: 'K:write-my-name K-736; K:tell-an-experience K-737; K:all-about-me-personal K-323; K:all-about-me-personal K-342; K:letter-formation K-278; K:word-sentence-tracing K-290;'
         + 'K:word-sentence-tracing K-284; K:word-sentence-tracing G1-430; K:pre-writing-strokes K-424; K:pre-writing-strokes K-431',
-      closing: 'K:mazes K-405; K:mazes K-406; K:mazes K-407; K:mazes K-408; K:mazes K-409 from14; K:mazes K-410 from14; K:mazes K-412 from10; K:spot-the-difference K-399; K:spot-the-difference K-398;'
-        + 'K:spot-the-difference K-400; K:pre-writing-strokes K-425; K:pre-writing-strokes K-428; K:alphabet-order K-309; K:pre-writing-strokes K-418;'
+      closing: 'K:mazes K-405; K:mazes K-406; K:mazes K-407; K:mazes K-408; K:mazes K-409 from26; K:mazes K-410 from26; K:mazes K-412 from10; K:spot-the-difference K-399; K:spot-the-difference K-398;'
+        + 'K:spot-the-difference K-400; K:pre-writing-strokes K-425; K:pre-writing-strokes K-428; K:alphabet-order K-309 from26; K:pre-writing-strokes K-418;'
         + 'K:pre-writing-strokes K-423; K:pre-writing-strokes G1-429; K:pre-writing-strokes G1-433; K:pre-writing-strokes G1-431; K:same-different-visual K-039; K:category-odd-one-out K-043; K:matrix-logic K-068',
     },
   },
@@ -222,11 +222,11 @@ module.exports.K.science = {
     + 'K:safe-places-to-play K-804; K:caring-for-animals K-971; K:recycling K-357; K:recycling K-366; K:our-tree-through-the-year K-962',
   science: 'K:autumn-finds-sort K-745 to5; K:our-tree-through-the-year K-962; K:fruit-vegetable K-202; K:animal-groups-homes K-204; K:animal-groups-homes K-209; K:animal-groups-homes K-383;'
     + 'K:animal-food K-691; K:animals-prepare-for-winter K-963; K:living-nonliving K-201; K:harvest-festival K-964; K:shared-meal K-969; K:food-allergies-keep-friends-safe K-802;'
-    + 'K:hygiene-habits K-382; K:hygiene-habits K-380; K:germs-spread-vaccines-help K-901; K:day-night K-208; K:human-body K-360; K:human-body K-363; K:human-body K-354;'
+    + 'K:hygiene-habits K-382; K:hygiene-habits K-380; K:germs-spread-vaccines-help K-901; K:day-night K-208; K:human-body K-360; K:human-body K-363 at16; K:human-body K-362 at30;'
     + 'K:five-senses K-355; K:weather-temperature K-356; K:weather-temperature K-211; K:light-helps-us-see K-898; K:flashlight-shadows K-967; K:sky-objects K-097;'
     + 'K:scientist-tools K-896; K:push-pull K-694; K:what-things-are-for K-748; K:electricity-detectives K-975; K:repair-not-throw-away K-976; K:right-of-public-access K-746;'
     + 'K:plant-needs K-376; K:garden-minibeasts K-973; K:lost-in-the-forest K-102; K:safe-places-to-play K-804; K:caring-for-animals K-971; K:recycling K-357; K:good-for-tomorrow K-778',
-  logic: 'K:before-after-back K-308; K:dot-to-dot-sequence K-296; K:mazes K-405; K:mazes K-407; K:mazes K-406; K:mazes K-242; K:spot-the-difference K-395; K:spot-the-difference K-399; K:compare-size-extremes K-032; K:order-by-size K-034;'
+  logic: 'K:before-after-back K-308; K:dot-to-dot-sequence K-294 at14 to17; K:dot-to-dot-sequence K-295 from19 at27; K:mazes K-405; K:mazes K-407; K:mazes K-406; K:mazes K-242; K:spot-the-difference K-395; K:spot-the-difference K-399; K:compare-size-extremes K-032; K:order-by-size K-034;'
     + 'K:animal-groups-homes K-383; K:hygiene-habits K-382; K:human-body K-362; K:human-body K-363; K:weather-temperature K-365; K:recycling K-366; K:flashlight-shadows K-967;'
     + 'K:classify-count-kinds K-060; K:ordinal-position K-320',
   drawing: 'K:human-body K-361; K:colour-by-number K-393; K:sink-float K-384; K:how-to-draw K-396; K:how-to-draw K-403; K:invent-a-game K-100',
@@ -324,8 +324,8 @@ module.exports.K.social = {
     + 'K:same-different-visual K-062; K:same-different-visual K-078; K:compare-size-extremes K-035; K:order-by-size K-036; K:category-sort K-042; K:ordinal-position K-336;'
     + 'K:birds-eye-view K-377; K:pretend-bakery K-888; K:story-sequencing K-379; K:scene-search K-371; K:shape-naming K-368',
   drawing: 'K:colour-by-number K-394; K:how-to-draw K-396; K:how-to-draw K-403; K:draw-shapes K-372; K:invent-a-game K-100',
-  closing: 'K:alphabet-order K-309; K:dot-to-dot-sequence K-296; K:count-how-many K-027; K:numeral-formation K-467; K:road-safety K-374; K:position-words K-065; K:same-different-visual K-062; K:feelings K-332; K:feelings K-333; K:feelings K-334; K:mazes K-270; K:mazes K-271; K:mazes K-272; K:mazes K-407; K:spot-the-difference K-397; K:spot-the-difference K-399;'
-    + 'K:same-different-visual K-078; K:patterns K-053; K:colour-by-number K-394; K:ordinal-position K-336; K:draw-shapes K-372; K:shape-naming K-368; K:dot-to-dot-sequence K-295;'
+  closing: 'K:alphabet-order K-309 from26; K:dot-to-dot-sequence K-294 at14,18 to20; K:count-how-many K-027; K:numeral-formation K-467; K:road-safety K-374; K:position-words K-065; K:same-different-visual K-062; K:feelings K-332; K:feelings K-333; K:feelings K-334; K:mazes K-270; K:mazes K-271; K:mazes K-272; K:mazes K-407; K:spot-the-difference K-397; K:spot-the-difference K-399;'
+    + 'K:same-different-visual K-078; K:patterns K-053; K:colour-by-number K-394; K:ordinal-position K-336; K:draw-shapes K-372; K:shape-naming K-368; K:dot-to-dot-sequence K-295 from21 at30;'
     + 'K:how-to-draw K-396; K:how-to-draw K-403; K:how-to-draw K-401; K:how-to-draw K-402; K:order-by-size K-036; K:compare-size-extremes K-035; K:mazes K-408; K:scene-search K-371; K:position-words K-065; K:position-words K-064; K:position-words K-067; K:shadow-closure K-069; K:shadow-closure K-057; K:same-different-visual K-039; K:matrix-logic K-068; K:heavy-light K-038; K:fruit-vegetable K-202; K:our-tree-through-the-year K-962',
 };
 module.exports[1].social = {

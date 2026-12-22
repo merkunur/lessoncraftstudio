@@ -3,83 +3,95 @@
  "locale": "fr",
  "units": {
   "frk-denombrer-jusqu-a-10": {
-   "of": "1b2a429d687f6ecc",
+   "of": "a6a281dedfb85747",
    "A": [
     [
      "4696af52196c4300",
      "6bf0ff71098703f9"
     ],
     [
-     "6731b36132eb1b1a",
-     "a96f787114f976f7"
+     "2807adab2e934acf",
+     "8c0ab0bb674ed564"
     ],
     [
      "7ecb831770124c17",
      "12d10634cdaecba8"
     ],
     [
-     "c6145a1702dd20dd"
+     "560ad345dd51f2ba"
     ]
    ],
    "B": [
     [
      "2eb39a4b7abf1f21",
-     "c1239cb16f16c5c3"
+     "5da64674786b9cd3"
     ],
     [
-     "3ea3d7225ed3a034",
-     "362ad41732f915d0"
+     "80b37a5551e524a1",
+     "6c8e746d569f5e83"
     ],
     [
      "aa90b6355970f981",
      "4cab137a44fb490d"
     ],
     [
-     "7b75071992fa44f6"
+     "3513bf4fbc59447a"
     ]
    ]
   },
   "frk-formes-planes": {
-   "of": "b606dd38a62c7c65",
+   "of": "b329ac4ff23cd5bb",
    "A": [
     [
-     "22da10a01cc93193"
+     "edd13afac6486995",
+     "fcaf0f25d22a6704",
+     "1a9b7b9cda4e5862"
     ],
     [
-     "f1833c12031ed259"
+     "0c4f42cd28099338",
+     "ed124f796be4be97",
+     "f2b746110b565032"
     ],
     [
-     "8abb15296f295b6e"
+     "372c23f8ba671e40",
+     "62aa30a461f562df"
     ]
    ],
    "B": [
     [
-     "cc634f9549803cb2"
+     "9e92db3246d039be",
+     "dbc2600f43af8742",
+     "e62ba70223c3adcc"
     ],
     [
-     "061df386259d9eff"
+     "188b0cdd0b1e13b2",
+     "693c480b767c9617",
+     "d28871e69f5301e0"
     ],
     [
-     "2e7b6ca30429f17c"
+     "945a5cc8e0a6b7f8",
+     "199cf1b472ea8836"
     ]
    ]
   },
   "frk-comparer-des-quantites": {
-   "of": "a1634f4a974d2caf",
+   "of": "86f8d9e61b28b839",
    "A": [
     [
      "fe463a3cf5017cb0",
      "e82b27b17868bff4"
     ],
     [
-     "b7f25d58fe1dbb4f"
+     "0ba225f7765c5453"
     ],
     [
-     "dcda1c600eb58b0f"
+     "b4918bf9a52d2460",
+     "049f717d302fd6c8"
     ],
     [
-     "8f4b138acbe66909",
-     "3e0026ca4aec25f8"
+     "8ac5bf5f84458fc1",
+     "1a0c5af32b0ba043",
+     "c982dcf7af10ab6f"
     ]
    ],
    "B": [
@@ -88,45 +100,57 @@
      "4699fac19fb487e4"
     ],
     [
-     "7917d4f252cd3b3b"
+     "ac143c894bf77854"
     ],
     [
-     "8a0813c7a901f6f4"
+     "6e7bd11b585df4af",
+     "a1ee276bc019ddbe"
     ],
     [
-     "5929f8be62304058",
-     "c184aadd0e775536"
+     "e97d9b8f5f92f895",
+     "af231372b5ae4c2a",
+     "e9350a98dc4daa5f"
     ]
    ]
   },
   "frk-longueurs-et-masses": {
-   "of": "88d1fb9e9faf8283",
+   "of": "ce3baeca47de2683",
    "A": [
     [
-     "b562051c01acc7ba"
+     "520d0ec333d6926f",
+     "0ba1e291ab1e9ee9",
+     "ed54ecd62b540568"
     ],
     [
-     "d8d6cb156c4f1796"
+     "142b42d455618a40",
+     "b131e21d827d4cde"
     ],
     [
-     "13783cd26da5f066"
+     "39d652c24474c512"
     ],
     [
-     "5e147381d5c5985b"
+     "4e17d80024fbcafe",
+     "b2cafcbb0a03f2bf",
+     "5c08d8e9b417c764"
     ]
    ],
    "B": [
     [
-     "df6a4aab9f9a2b76"
+     "53a1deaa47bd83ae",
+     "9c313a16ed60ed89",
+     "39cb9947e761ce61"
     ],
     [
-     "517ed94f9e8cc690"
+     "b7f8d6eb94b343a8",
+     "29885d8e474b27ba"
     ],
     [
-     "76690f830167b406"
+     "5c81942cf618fb19"
     ],
     [
-     "b96c98b067dc24ec"
+     "17cfbd04959f0a1f",
+     "0b738ea47026f22e",
+     "122e52282a91b0db"
     ]
    ]
   },
@@ -166,16 +190,19 @@
    ]
   },
   "frk-motifs": {
-   "of": "4676830310d5bd60",
+   "of": "8f8d9ec3f8deed6a",
    "A": [
     [
-     "4c64a233d6791212"
+     "a0e17bf2ab48e21e",
+     "bb747317d2be60c1"
     ],
     [
-     "2ae5bf76f31ad8c2"
+     "52f4ed4263f4065e",
+     "a189302703eb03e1"
     ],
     [
-     "b26ebd304b5260e4"
+     "abb201211fbd5925",
+     "17756693081d1b9d"
     ],
     [
      "4762a01baaf306fb"
@@ -183,13 +210,16 @@
    ],
    "B": [
     [
-     "8f08e21f8af3f412"
+     "a77617885df4dee7",
+     "aee7979e266e86be"
     ],
     [
-     "c69703c6be4369af"
+     "9fd45de86d509222",
+     "cb6b359ebb61b7e3"
     ],
     [
-     "f3384785cc6542b3"
+     "ac2c160bebeac97a",
+     "3bea267dfff6965b"
     ],
     [
      "0b67a10b21927390"
@@ -197,17 +227,18 @@
    ]
   },
   "frk-suite-des-nombres": {
-   "of": "71cd8a8bf9992cd9",
+   "of": "1217e676a528473e",
    "A": [
     [
      "39baee8cbd1dd62d"
     ],
     [
-     "c49175b3d241e5b3",
+     "bd9b0a4ff572de6f",
      "64c6571b5d05dfef"
     ],
     [
-     "cdbe55f3b33741a0"
+     "438a673a67429974",
+     "c79e0a55e9e11dbd"
     ],
     [
      "1657ad2cdef2f28a"
@@ -218,11 +249,12 @@
      "94fe0a2a2163131d"
     ],
     [
-     "da04f48f2329409d",
-     "82f9f9c08f5ae3c9"
+     "66929c229edac12c",
+     "de01025cf038c4eb"
     ],
     [
-     "df7a1956d554fb5b"
+     "2eb8bb8d62b18aad",
+     "a1bbb822cbf2fb88"
     ],
     [
      "3ef5a9359d87f92d"
@@ -230,21 +262,20 @@
    ]
   },
   "frk-problemes": {
-   "of": "5a0b197ccf67de4e",
+   "of": "a0f57b4029049365",
    "A": [
     [
      "24531c5fbea0a7c7"
     ],
     [
-     "d7eb0c14b7b50e29",
-     "9d920ebbf041bcdc"
+     "16d73c651732d11d",
+     "b5754f9cb8dfac09"
     ],
     [
      "c8854122a9793067"
     ],
     [
-     "77c0b0b26c92cdd5",
-     "91c8d7b4d3282216"
+     "77c0b0b26c92cdd5"
     ]
    ],
    "B": [
@@ -252,20 +283,19 @@
      "0db9d904a5b5c0b9"
     ],
     [
-     "2fc35b4886939661",
-     "f53d18591578d721"
+     "8a68885b184afcac",
+     "0aabeb8f57b6b68b"
     ],
     [
      "3301c9e346f47823"
     ],
     [
-     "1c842ba3911987e9",
-     "acf068d2307eb243"
+     "1c842ba3911987e9"
     ]
    ]
   },
   "frk-trier-representer": {
-   "of": "9480c2d5e5fd7e69",
+   "of": "ee50fb66c249c345",
    "A": [
     [
      "7ed31af84a9d774a"
@@ -278,7 +308,8 @@
      "19afa0ffbc0f3798"
     ],
     [
-     "9587712d7d2de58e"
+     "adc67251e20a23af",
+     "501e753be135a03f"
     ]
    ],
    "B": [
@@ -293,37 +324,562 @@
      "460a7394addc2e35"
     ],
     [
-     "c2affdefbedb52f3"
+     "70af4fd08065f26b",
+     "e2db0f47272755f1"
     ]
    ]
   },
   "frk-solides-assemblages": {
-   "of": "3f2a2838bfc0cfb2",
+   "of": "0ef7353c9879d438",
    "A": [
     [
-     "764891e939f8c2ab"
+     "5d90942ac567579a"
     ],
     [
-     "5a59a896bd03cbe1"
+     "025e5abbc669c2f3",
+     "7eff7d77377b21d6",
+     "88999ce4e129abfd"
     ],
     [
-     "736ff29749616777"
+     "5327b66464ede60c",
+     "a1a13462a06ea5f1"
     ]
    ],
    "B": [
     [
-     "a767d708758fbd07"
+     "466361a7558086d9"
     ],
     [
-     "8bfce1eba324c2d3"
+     "4e37581e2956d5dd",
+     "5d18bcc27bc06bbb",
+     "7e9470f16a4096b5"
     ],
     [
-     "f8e153ebe7f08086"
+     "26586f6f799a8e82",
+     "ff0426abee93e0f4"
+    ]
+   ]
+  },
+  "fr1-lit-bienvenue-au-cp": {
+   "of": "9458f7fd2844dbb7",
+   "A": [
+    [
+     "55274b5fa8011789",
+     "2e99e8f3ab812efb"
+    ],
+    [
+     "44b4519b915387fe",
+     "b33579c3a04bf33e"
+    ],
+    [
+     "135b76d7969c16ae"
+    ],
+    [
+     "5d7fdb274a464e2e",
+     "46e3e652f9146254"
+    ]
+   ],
+   "B": [
+    [
+     "3b335d6dd6a8ca38",
+     "46233d19f2b8cf45"
+    ],
+    [
+     "af06809593ec4cf2",
+     "3aa5d3cf836e8c93"
+    ],
+    [
+     "410163317bf80732"
+    ],
+    [
+     "7c755fbdf7168455",
+     "10dbb63f408cc841"
+    ]
+   ]
+  },
+  "fr1-lit-premiers-sons": {
+   "of": "ec1d8a43d33e0383",
+   "A": [
+    [
+     "82cab5f29af12d01",
+     "735fb8226371afc5"
+    ],
+    [
+     "f3cb947aa478365a",
+     "e1cb309f8eefff8a"
+    ],
+    [
+     "ee6f0fdebeed1c75",
+     "8a10ed4bbc9cadf8"
+    ],
+    [
+     "4a4f99c9b6d44765",
+     "a49b779d50da787b",
+     "39b3c0cf2157faff"
+    ]
+   ],
+   "B": [
+    [
+     "3a842ac269934420",
+     "4002a541e4e0bc58"
+    ],
+    [
+     "70d4899f4de40b48",
+     "37f9c0a36adb58c9"
+    ],
+    [
+     "82fdd1b333019b27",
+     "9f48ced21e80e4b6"
+    ],
+    [
+     "da7bb3aca709b27d",
+     "1cde40adfeba35dd",
+     "78d2b3ab8a42c289"
+    ]
+   ]
+  },
+  "fr1-lit-sons-n-p-t-d-b-on-an": {
+   "of": "acfef252cff5b3ec",
+   "A": [
+    [
+     "e40036bea4ec1058",
+     "0c2c5420d0861b0e"
+    ],
+    [
+     "ef13a49421a7bedc",
+     "6bcbc14d83ea50e0"
+    ],
+    [
+     "6fd5556f97410f10",
+     "915fc62ca086ef08"
+    ],
+    [
+     "799f2eb916c3635a",
+     "29f31d4042a8a6fc"
+    ]
+   ],
+   "B": [
+    [
+     "f12180b24e44a581",
+     "2ea63374e89d0a72"
+    ],
+    [
+     "455c7ce3651a75eb",
+     "f893a65e4ee99ad5"
+    ],
+    [
+     "b4c5f61f820376d6",
+     "a0fd628cfa320e9e"
+    ],
+    [
+     "975a713b16241c20",
+     "84f79c9fe57ecdd9"
+    ]
+   ]
+  },
+  "fr1-lit-cursive-et-copie": {
+   "of": "99f7cb18401e5973",
+   "A": [
+    [
+     "3442fa996380bbc6",
+     "684fa0167a778bb8"
+    ],
+    [
+     "f3a80f861ee397e9",
+     "4841095f5c738d9a"
+    ],
+    [
+     "4ef6112cf78fb11b",
+     "8ca27d7157626b89"
+    ]
+   ],
+   "B": [
+    [
+     "1247174ccfc2ac1d",
+     "324e2dda22bced0e"
+    ],
+    [
+     "4c04595001f89e19",
+     "e33ade107d4b6307"
+    ],
+    [
+     "b3d0a564727fbfba",
+     "1518609c4f1a3d38"
+    ]
+   ]
+  },
+  "fr1-lit-sons-c-g-e-oi-eu-z": {
+   "of": "c01a1836ee1edf23",
+   "A": [
+    [
+     "d0a2ad87d8f76735",
+     "c16ea3e360644ece"
+    ],
+    [
+     "cbcb9e2c4de970e7",
+     "8747aacb9ff3b5ed"
+    ],
+    [
+     "4e4b82a8f9fbe077",
+     "ff2db3b788a3e7f2"
+    ],
+    [
+     "291a6b1c092c33ea",
+     "1ab0d2132894201d"
+    ]
+   ],
+   "B": [
+    [
+     "bbfc2d865bb042fb",
+     "e70870abcda92572"
+    ],
+    [
+     "ed05e211ed0f9d15",
+     "ebe23537a1fb9709"
+    ],
+    [
+     "8fc5b1e7e7d338a0",
+     "cae05473c13faac4"
+    ],
+    [
+     "9b0551da760765a3",
+     "7cda4c82e6d2f552"
+    ]
+   ]
+  },
+  "fr1-lit-sons-in-au-en-ai-c-g-doux": {
+   "of": "7198984733392264",
+   "A": [
+    [
+     "c95b6fa70bcc82a1",
+     "8fe557743d6443ef"
+    ],
+    [
+     "e7fa90eec71d3813",
+     "4a54674dc2564ffc"
+    ],
+    [
+     "4f5951b8dee38dda",
+     "b7f05b6906cfcd0a"
+    ],
+    [
+     "41afa6097a8e3cc0",
+     "7b74186dc1a1fb2f"
+    ]
+   ],
+   "B": [
+    [
+     "ea9600d848572a39",
+     "21345078af4eaa3e"
+    ],
+    [
+     "0b006b8c716b4f41",
+     "a35bf2131f539101"
+    ],
+    [
+     "dc7ca97955306a19",
+     "006fd66ca816ed2b"
+    ],
+    [
+     "7a19f104b6781a7d",
+     "d5ebd7167637b11b"
+    ]
+   ]
+  },
+  "fr1-lit-nom-determinant-accords": {
+   "of": "8129b79163fc7e6b",
+   "A": [
+    [
+     "ce6f2dfa2fdd64c1"
+    ],
+    [
+     "5f2039f6ebc0a94c",
+     "2d9c95f04fbf283e"
+    ],
+    [
+     "ef9456a8f4c995b3",
+     "3c6892ac359310c0"
+    ],
+    [
+     "41b85c611647ca73"
+    ]
+   ],
+   "B": [
+    [
+     "e1c56cde5f635113"
+    ],
+    [
+     "54f02ebd2fd8488d",
+     "7cacada726938f84"
+    ],
+    [
+     "38ecdff96dd52194",
+     "0f6c69b2bb85d22f"
+    ],
+    [
+     "27a6c45156a8568a"
+    ]
+   ]
+  },
+  "fr1-lit-sons-er-gn-ill-ail-ien": {
+   "of": "574228cbb28233ec",
+   "A": [
+    [
+     "e3e83e9d54eee42b",
+     "406b64c7af69688c"
+    ],
+    [
+     "a3ed0339cf056a93",
+     "7be54acb297f4219"
+    ],
+    [
+     "503c1bd3a22217bb",
+     "a1e5e0e917e85157"
+    ],
+    [
+     "0d318eb15cdda2a8",
+     "2124868def9a2894",
+     "90e88e0a5d851858"
+    ]
+   ],
+   "B": [
+    [
+     "e86536db78e6433b",
+     "571b1f32b75b3327"
+    ],
+    [
+     "c698e1ea4f7fc5e8",
+     "73c3f1b001c3f87b"
+    ],
+    [
+     "e71d7a34d563bdc8",
+     "d4997b39fac03bd0"
+    ],
+    [
+     "f2f7d0bd0bafd3b6",
+     "da48c1199cbbe03c",
+     "b2b05287665e838a"
+    ]
+   ]
+  },
+  "fr1-lit-comprendre-des-histoires": {
+   "of": "5f9814d528ade728",
+   "A": [
+    [
+     "af1d559f78d196a3",
+     "34ab13098363af72"
+    ],
+    [
+     "b863494e51573391",
+     "ccb5875e9a71d472"
+    ],
+    [
+     "3f70276ecb84fb31",
+     "29af74b5f3a67988"
+    ],
+    [
+     "f655fde01d57680a",
+     "a871c0c2a5ff60b1"
+    ]
+   ],
+   "B": [
+    [
+     "0c3bf326c104f590",
+     "54c1623ca5ba9690"
+    ],
+    [
+     "01e9e9069ea1ce66",
+     "48f1688ec9bf9273"
+    ],
+    [
+     "153133f02deaac66",
+     "d728c022489fcc2c"
+    ],
+    [
+     "5674d26208a4fd38",
+     "2d3ca924ddbcc4a3"
+    ]
+   ]
+  },
+  "fr1-lit-vocabulaire": {
+   "of": "6c622f47b9f64ada",
+   "A": [
+    [
+     "9ffbe13aedf129d0",
+     "af292755680c793a"
+    ],
+    [
+     "8682002d3fddca85",
+     "0a67623bc7af32fb"
+    ],
+    [
+     "e91aa67cab226d72"
+    ],
+    [
+     "8fa4b184f478c37d",
+     "eaf898364fc1988b"
+    ]
+   ],
+   "B": [
+    [
+     "8cd25c73c60d7475",
+     "f7e6b3f1a2cf6ec4"
+    ],
+    [
+     "4aac2a68c6bbd7c6",
+     "22fdfd8ae8099d57"
+    ],
+    [
+     "9c3b68f56f115ce3"
+    ],
+    [
+     "8c0913eb8b54b6b8",
+     "c6657b294e4ff833"
+    ]
+   ]
+  },
+  "fr1-lit-lire-des-phrases": {
+   "of": "9fc94692f02a0ae8",
+   "A": [
+    [
+     "8a15793826d77102",
+     "776fb93518953789"
+    ],
+    [
+     "747972ce0300cd14",
+     "3a2db143a4a14a5b"
+    ],
+    [
+     "bdf29ec43a0b3351",
+     "079e2bcb18383ed5"
+    ],
+    [
+     "de0cff95af0aee00",
+     "440011b94b5b2767"
+    ]
+   ],
+   "B": [
+    [
+     "6a169909af6031ee",
+     "5997f25c644127cd"
+    ],
+    [
+     "90eed85288a26e66",
+     "73f5ffea21d8575b"
+    ],
+    [
+     "3debdfa7e17b3dbb",
+     "12bec71fdb19a3c5"
+    ],
+    [
+     "cb6d843d4e587007",
+     "c88d2ac92d2821eb"
+    ]
+   ]
+  },
+  "fr1-lit-verbe-et-phrase": {
+   "of": "2636e2d589a7ba7a",
+   "A": [
+    [
+     "de9f4e2e3169679f",
+     "1a6e24d831b47e3a"
+    ],
+    [
+     "ccc1bec2880ba3db",
+     "51d46e3daef1e20a"
+    ],
+    [
+     "0bd64a86606f6814",
+     "515e068fbbb2d0a0"
+    ],
+    [
+     "106b5e7694ac8163",
+     "32cb93e37074f850"
+    ]
+   ],
+   "B": [
+    [
+     "88f46f382ea42b8e",
+     "e4290ad92c56ef5e"
+    ],
+    [
+     "2eb53b7b1400ea2e",
+     "5e1277bbfa8e0986"
+    ],
+    [
+     "7dfaf3a4ca151af0",
+     "27cb98c20c837621"
+    ],
+    [
+     "9412692e84701253",
+     "44f3d5a764be78e5"
+    ]
+   ]
+  },
+  "fr1-lit-ecrire-ses-textes": {
+   "of": "e2b20e71b8f559fe",
+   "A": [
+    [
+     "20709ed24b2e3daf",
+     "3f0688696a8c5bdb"
+    ],
+    [
+     "e7d053f8b5aadb9f",
+     "5aa0acf662698efa"
+    ],
+    [
+     "9bb217562fcfe876",
+     "91a6139ce9e83848"
+    ]
+   ],
+   "B": [
+    [
+     "5fb51f25cf365aee",
+     "57ef0fa6641eb2ce"
+    ],
+    [
+     "ba072e8b8c88ce19",
+     "615a01849da4cb64"
+    ],
+    [
+     "3e1ca2127da8020a",
+     "d00cc49fdecd8acf"
+    ]
+   ]
+  },
+  "fr1-lit-livres-poesie-parole": {
+   "of": "afe7efde50d1639e",
+   "A": [
+    [
+     "911421ec49c239cc",
+     "eac39ca5940dc3be"
+    ],
+    [
+     "f97265f3e8dd5baa",
+     "2f8700ab06bf1bce"
+    ],
+    [
+     "99b4d57eaacd9d1c",
+     "2fe915bee15a5db0"
+    ]
+   ],
+   "B": [
+    [
+     "e0e921d8c4f9f974",
+     "7ed783cfa6d53b53"
+    ],
+    [
+     "87bb90609bfac51b",
+     "79ab7a982b04bdac"
+    ],
+    [
+     "5878ca8f3071e470",
+     "266b05c59e4a4e6c"
     ]
    ]
   },
   "fr1-nombres-jusqu-a-10": {
-   "of": "8220888ee3adb4b9",
+   "of": "42c612720bab224d",
    "A": [
     [
      "7ea1a8554dcedc52"
@@ -335,7 +891,7 @@
      "a83f75c3974267ae"
     ],
     [
-     "d1f05fd42bc5ec01"
+     "68cdc865ec822bb0"
     ]
    ],
    "B": [
@@ -349,23 +905,25 @@
      "83035108b10e0fd5"
     ],
     [
-     "503cf0bff2c57430"
+     "7529bd4e70dafc3e"
     ]
    ]
   },
   "fr1-espace-figures-planes": {
-   "of": "33905d0a131c6cf6",
+   "of": "f93f2d78d3ce1062",
    "A": [
     [
      "dbfbea69ef1478ea",
      "e035463c3abfbae1"
     ],
     [
-     "489c19d1bce21d83"
+     "3677e8247fb6e46b",
+     "f83624f13b2aa8fd",
+     "0db579dcf6d6f899"
     ],
     [
-     "656c2490db0934a1",
-     "6215fc71f295f745"
+     "3a9df9ca58e2848c",
+     "9f1df02b677ac90e"
     ]
    ],
    "B": [
@@ -374,11 +932,13 @@
      "62d00b24c776471e"
     ],
     [
-     "e379eec7f5581db5"
+     "5d7738d3e697e400",
+     "d8d0d9411c2eaf80",
+     "5ee3ed753fc4603b"
     ],
     [
-     "2c63977b0ef8e4be",
-     "e948d49fb9c92a3b"
+     "0acaf6f663e9efca",
+     "e37db0d71372f8be"
     ]
    ]
   },
@@ -414,20 +974,22 @@
    ]
   },
   "fr1-calculer-jusqu-a-20": {
-   "of": "619cb487a4017401",
+   "of": "d121cdf360243e3d",
    "A": [
     [
      "c2103868a730b133",
      "4267890104b18e5b"
     ],
     [
-     "d361ee3e3577d979"
+     "9a5a09594ff61b42",
+     "345438a70b322116"
     ],
     [
      "c78cf6692e10d18b"
     ],
     [
-     "2f25a607101f6ba7"
+     "c0c0011e03c6fab3",
+     "1c0facff4f2bb25f"
     ]
    ],
    "B": [
@@ -436,50 +998,53 @@
      "9eafea5023da97c8"
     ],
     [
-     "02ac9192871c104e"
+     "73305850c61936c4",
+     "3f4cf41095df50da"
     ],
     [
      "2f34e85dc6d42c72"
     ],
     [
-     "27d73c82bd12d88a"
+     "d0361ae85df8c961",
+     "f8659a02e72046b3"
     ]
    ]
   },
   "fr1-tables-addition": {
-   "of": "8e1e95b5e1811a6b",
+   "of": "8aff76511cb0d73f",
    "A": [
     [
      "d2ab7b2c59f7dc2b"
     ],
     [
-     "d51fe9b990d5ab7d",
-     "8523c8102905a9d7"
+     "d169bd894ed9b24d",
+     "982aa14fd64f5312"
     ],
     [
-     "616cf58eb2b34c98",
-     "029906473a3f8c06"
+     "7d739c4d0a0f301e",
+     "389af0be5df79e66"
     ]
    ],
    "B": [
     [
-     "17ac87e549e0a6ab"
+     "05d5c75b5ce0ccb5"
     ],
     [
-     "b1802fc68cb3780b",
-     "94c7a1dcb1a879c4"
+     "5bc987975cd87f59",
+     "f5cbb8cae410ce35"
     ],
     [
-     "26cb0ab55f1f6163",
-     "f4eb659235d7bd2c"
+     "5298771d1b8b7ddf",
+     "23c272810111a747"
     ]
    ]
   },
   "fr1-longueurs-et-heures": {
-   "of": "8940fddafeda929f",
+   "of": "9cdd89d8981ce939",
    "A": [
     [
-     "a5de83efa5174d02"
+     "3b6eda372a0c4e00",
+     "3190521c7d41e5cd"
     ],
     [
      "c345abff530ce9ee"
@@ -491,7 +1056,8 @@
    ],
    "B": [
     [
-     "60bf6ae01db6684b"
+     "b08944582dabbacb",
+     "da7121ef980350c5"
     ],
     [
      "c6ecb2d75b22aecc"
@@ -503,124 +1069,134 @@
    ]
   },
   "fr1-nombres-jusqu-a-100": {
-   "of": "8392c40d786170d3",
+   "of": "d588328de9283587",
    "A": [
     [
-     "852de7cea96e0524"
+     "44bc64e8bf41f714",
+     "8df039304e70bcf8"
     ],
     [
      "6faa64ac5a0f96dc"
     ],
     [
-     "9cadbf930cabce9f",
-     "6a9ec2a5d5a0834e"
+     "51841aec2e85050a",
+     "1dcebd80afe34f72"
     ],
     [
-     "f610f888cbf43f55"
+     "e4b76e2ad2d5cfdb"
     ]
    ],
    "B": [
     [
-     "1097771dcb81210c"
+     "780045be83a4c68a",
+     "be3315c522b7e750"
     ],
     [
      "5a69428aecdb4860"
     ],
     [
-     "0c86e3e67e2efd8f",
-     "d418687de1e759ee"
+     "29e4beb33b252b3b",
+     "a6f9f3fb34d8ab61"
     ],
     [
-     "cb0611a471c2c2ef"
+     "bf6ad6f564d44973"
     ]
    ]
   },
   "fr1-monnaie": {
-   "of": "0f710a635331065c",
+   "of": "12c564a4f5cc390f",
    "A": [
     [
-     "d770d1c65b128250",
-     "6efebf18f481196d"
+     "5e69e679a31c2a4d",
+     "a0c061e59194a848"
     ],
     [
-     "846dae5381986432"
+     "200560c67b994a9b",
+     "97fa6cec0fdcadfa"
     ],
     [
-     "e6b133abf6132615"
+     "d2fee81b925a15cc",
+     "57bc01ced92e2538"
     ]
    ],
    "B": [
     [
-     "eb246241299db018",
-     "5688a24ce20ee47c"
+     "4944d6294750132f",
+     "d3b3e2384def26d1"
     ],
     [
-     "d9ccfe9e393b29e3"
+     "b039b464f8380f0c",
+     "4190cddfa2a11316"
     ],
     [
-     "f87095bd42103c7b"
+     "71780346dcbd71ff",
+     "88133ba61ebd6824"
     ]
    ]
   },
   "fr1-calculer-jusqu-a-100": {
-   "of": "325a5d45d5b7836e",
+   "of": "61efac04046455a8",
    "A": [
     [
-     "95ade5be55412b45",
-     "79f9886b84871f01"
+     "047743a6f5868302",
+     "f6fd12603d55438e"
     ],
     [
-     "d471c75436f35287",
-     "e0652b2030457ab4"
+     "41b88ba3954cdd64",
+     "92f7a3e61b675878"
     ],
     [
-     "e5f7034deda19fe6"
+     "ef3750554dfce1af",
+     "8ad64555f9780434"
     ]
    ],
    "B": [
     [
-     "92f1e3e579261fcd",
-     "9ab65705e081ee30"
+     "678a12550364c8a2",
+     "16c55eddd0708c5a"
     ],
     [
-     "d56d6b572d7af7a8",
-     "f63281d827066ce1"
+     "b121fb582c40c97c",
+     "be3a2d688fd8e379"
     ],
     [
-     "8e7c5519002e2c7a"
+     "f2ef951d53e22d5b",
+     "89ee51dd7e2588dd"
     ]
    ]
   },
   "fr1-problemes": {
-   "of": "d0ed1ee97598e047",
+   "of": "da247748ef156d77",
    "A": [
     [
-     "aa3b1fdb4c7d5435"
+     "845a7210a6ce97c5"
     ],
     [
-     "ae2eb6ef6fc6c6a2"
+     "db0e3697f0421587"
     ],
     [
-     "1720e55d8324fe87"
+     "1720e55d8324fe87",
+     "61a4e4f2ac328209"
     ]
    ],
    "B": [
     [
-     "2b64e9c50142f50d"
+     "32566bde474bd4bf"
     ],
     [
-     "306d5f157bee16ab"
+     "66160a62889a3af5"
     ],
     [
-     "47ff9f4e68ba87a2"
+     "009c5abc077555ea",
+     "606fe2aef5c6c58f"
     ]
    ]
   },
   "fr1-solides-suites-donnees": {
-   "of": "0859e8eab9a05140",
+   "of": "02cb1aa3f3d5a52e",
    "A": [
     [
-     "412481b25114ec78"
+     "d240bde6a6f36458"
     ],
     [
      "5b58a457411ce329"
@@ -634,7 +1210,7 @@
    ],
    "B": [
     [
-     "7be9e6fc2218fa69"
+     "d240bde6a6f36458"
     ],
     [
      "45b4c305898fa7fc"
@@ -648,7 +1224,7 @@
    ]
   },
   "fr2-tables-addition": {
-   "of": "bc4cf52bdb835c6b",
+   "of": "4ab28cef9a3c4733",
    "A": [
     [
      "40b9067bf13eb2ee",
@@ -658,12 +1234,12 @@
      "1efcdcc1d35af9c5"
     ],
     [
-     "c2f33abb7a6f6112",
-     "705e23f7f5edc7f0"
+     "c725c0d2249bbb98",
+     "59904aa40a292505"
     ],
     [
-     "1d24896c90a2fda6",
-     "e90c9a128856fcbf"
+     "e98ab6eda9f4573e",
+     "0e6325659992f178"
     ]
    ],
    "B": [
@@ -675,24 +1251,25 @@
      "3ac911f09f77c8af"
     ],
     [
-     "325a87cceb1d0dd6",
-     "84942070af2c9a0d"
+     "cc6330291b99a0ed",
+     "fa9c132e6780dc47"
     ],
     [
      "8bef1396c788ac38",
-     "fea2a87c0fe0a4de"
+     "6c3fe113a0096c34"
     ]
    ]
   },
   "fr2-nombres-jusqu-a-1000": {
-   "of": "c3d51fb65a0c0a1f",
+   "of": "b8ea3437edaaa518",
    "A": [
     [
-     "6977b48a3e969d89"
+     "b7d74b0e3fcd6a58",
+     "fc64a1f7501af3e2"
     ],
     [
-     "fae001145d130ac3",
-     "5a3860e1c6e9dc7e"
+     "5dc16bb21d9b8c37",
+     "c0ff3798168e49e1"
     ],
     [
      "6f12d9eb8a4d378e",
@@ -702,16 +1279,18 @@
      "5d5bf82551f8e800"
     ],
     [
-     "9eead1c2f614d593"
+     "7c74797c811c2497",
+     "7c66538df9a1a732"
     ]
    ],
    "B": [
     [
-     "7a57531167fd86ac"
+     "beedfcb7819f3e4c",
+     "43e86fffebcf1738"
     ],
     [
-     "b26c816f0bf225b3",
-     "af91a373ed86dd5d"
+     "8c000ebbcf8d7e91",
+     "f6db6a004b55e635"
     ],
     [
      "7ca3e10e1fdf2e9a",
@@ -721,12 +1300,13 @@
      "61dca107aa2a81c4"
     ],
     [
-     "355ad852c1a34cbb"
+     "4d5bf3a1b3705d23",
+     "055b596f349a30b9"
     ]
    ]
   },
   "fr2-additionner-soustraire-100": {
-   "of": "7bdb8b1271160c38",
+   "of": "8d02178633348a8d",
    "A": [
     [
      "993ef260d623fc2e",
@@ -743,8 +1323,8 @@
      "ed9c7b1efff0e1ac"
     ],
     [
-     "e4396581cdcedd01",
-     "036b9a81c979be4c"
+     "e434adb8cae92424",
+     "d704c4c842ddca7c"
     ]
    ],
    "B": [
@@ -763,44 +1343,44 @@
      "2a88de35dac6d590"
     ],
     [
-     "8d16a4b9774375c3",
-     "00219fc21a5e32e7"
+     "8f2b688aea3a18cc",
+     "a1c9c61a09b9af54"
     ]
    ]
   },
   "fr2-problemes-100": {
-   "of": "fe2776397a21643b",
+   "of": "69efbb55498453ad",
    "A": [
     [
-     "b9a97f1d1c364c94"
+     "d12ccd633c4f2f64"
     ],
     [
-     "6aa7953a5ac176c4"
+     "0654fd623dbaf914"
     ],
     [
      "e616aa0e7c4f2881"
     ],
     [
-     "79427e1cfcc10ce2"
+     "487af932c47715ee"
     ]
    ],
    "B": [
     [
-     "275c61117c1c13b8"
+     "dab353750d0f7478"
     ],
     [
-     "88e3dddae1d3b057"
+     "413f4e20c7f4bf8e"
     ],
     [
      "f56057550e9016af"
     ],
     [
-     "6ff560e38f9b5bdf"
+     "30d2b65115c66880"
     ]
    ]
   },
   "fr2-calcul-pose-1000": {
-   "of": "c3b55df6a4f49f69",
+   "of": "bf2687eb9bdacfb5",
    "A": [
     [
      "2679b18344f8add7",
@@ -815,9 +1395,8 @@
      "81a252c78b8a9fa4"
     ],
     [
-     "7fc751fa25109a27",
-     "3ad661af08e065d7",
-     "753f1066437738fa"
+     "2591dae6d84ddbcf",
+     "f4238a1f7687dbda"
     ]
    ],
    "B": [
@@ -826,126 +1405,155 @@
      "85582e6533abe691"
     ],
     [
-     "a843662dde566b1b",
-     "71d1b4656ec30024"
+     "db88195fc8b3b3f5",
+     "2d0bff2837a61c08"
     ],
     [
-     "7ee07ef20d300803",
-     "3628d20005be13ad"
+     "3628d20005be13ad",
+     "7ee07ef20d300803"
     ],
     [
-     "5eb5b580a929b2da",
-     "6d9aa2cecee8b397",
-     "f0ce9b96e29960cd"
+     "cedcbc1ecbf192e6",
+     "0b477e840edacb19"
     ]
    ]
   },
   "fr2-figures-solides": {
-   "of": "5c909d206d6a43cb",
+   "of": "260518bbaa96d04d",
    "A": [
     [
-     "72f44bef3ae36e9a"
+     "542659fa00c19f36",
+     "f66a3f90577cf3b7",
+     "abf5d0ed34bda096"
     ],
     [
      "53b25072fb7c98b2"
     ],
     [
-     "6d1893b0435f1f6c",
-     "ba3b9d581982d901"
+     "e11b949d8deb1bb7",
+     "66932a539be861a0"
+    ],
+    [
+     "ab0ad69837dc4d8f",
+     "8d1825b166fcbd5d"
     ]
    ],
    "B": [
     [
-     "d323e328468fa85d"
+     "b031a52d5cb44bb5",
+     "542659fa00c19f36",
+     "f66a3f90577cf3b7"
     ],
     [
      "0f42fc38c6f58d09"
     ],
     [
-     "881d308657dd1299",
-     "97510f767a147863"
+     "66932a539be861a0",
+     "e11b949d8deb1bb7"
+    ],
+    [
+     "8d1825b166fcbd5d",
+     "ab0ad69837dc4d8f"
     ]
    ]
   },
   "fr2-multiplication": {
-   "of": "bc9cbaefc718ea6b",
+   "of": "a13d534b4835c6da",
    "A": [
     [
-     "6355896ff6b702ee"
+     "dcf533942f4d1475"
     ],
     [
      "0da2f62cde0469d3"
     ],
     [
-     "e60899e3b769a38d",
-     "ea22c5ff677a5404"
+     "c70d00ecb617e196",
+     "589947306015c8b2"
     ],
     [
      "669374fd3f799136",
-     "cec7da3fce49fe72"
+     "cec7da3fce49fe72",
+     "be638f1a82fc5320"
     ],
     [
-     "b693a89b2de179dc"
+     "09f2bf01614d51cf"
     ]
    ],
    "B": [
     [
-     "2a14ec3de1924cf7"
+     "f6982dc597e80312"
     ],
     [
      "b7d6da558ed3c50b"
     ],
     [
-     "16ea0b1eff817a17",
-     "096e4225f6372f48"
+     "4e723b207a61b1bc",
+     "a592eacdd7182bac"
     ],
     [
-     "bde9ecdc7cd20661",
-     "17a306d7c85b5abe"
+     "17a306d7c85b5abe",
+     "50b29c5e4a5455e8",
+     "bde9ecdc7cd20661"
     ],
     [
-     "74b99e19afdeb422"
+     "b58d936081bf4e67"
     ]
    ]
   },
   "fr2-pair-impair-fractions": {
-   "of": "050a3a8bac15308b",
+   "of": "c71984a933e44cf8",
    "A": [
+    [
+     "a8d2fba235ef6199"
+    ],
     [
      "bbc20e10f164b09c",
      "f914b2a357b7d793"
+    ],
+    [
+     "bc07080b2c2b7a2f",
+     "a9452b44c4c05cee"
     ],
     [
      "b1dc35a9414b82ba",
      "e33e12d4caaf1126"
     ],
     [
-     "23df51c87a52c1a2"
+     "a717237408d5b8bf",
+     "095bcd8ba89c02d9"
     ]
    ],
    "B": [
     [
+     "84be814d827e0783"
+    ],
+    [
      "1c9e7f7650d93a9a",
      "66e4841211f04e61"
+    ],
+    [
+     "583fcb9068baa881",
+     "ae84afc31e7a5169"
     ],
     [
      "610e68e340fa45f6",
      "32cf56569e74acc3"
     ],
     [
-     "850a56a78535c650"
+     "1a04e2d6ac867557",
+     "396e718b6c70c92b"
     ]
    ]
   },
   "fr2-longueurs-masses": {
-   "of": "bdd236295cd391ab",
+   "of": "fbedebcebe036d82",
    "A": [
     [
      "76bf143d15970f33",
      "9defca7465b5fede"
     ],
     [
-     "5a7d3a30833b1d6b"
+     "4a6a1d56ffd88a0b"
     ],
     [
      "b61a912e7e6ceeb6"
@@ -957,7 +1565,7 @@
      "a4933088f1ecee77"
     ],
     [
-     "dab2ef7ef711f645"
+     "52fe16261a276ac1"
     ],
     [
      "b190d37e9160fd95"
@@ -965,37 +1573,45 @@
    ]
   },
   "fr2-heure-monnaie": {
-   "of": "26f3cf7bb826b0e2",
+   "of": "a85ea0ca0518b4b5",
    "A": [
     [
-     "2376bd37d1d14ba1",
-     "41b5739348edb451"
+     "7b1d1cdab332e6e7",
+     "d3305cae0e196ad9"
     ],
     [
-     "b9473836b255b648"
+     "b9473836b255b648",
+     "a60a22eb50fac167"
     ],
     [
-     "6efebf18f481196d",
-     "a876a500c0725b4a"
+     "c99cf3e1dbb2ad49",
+     "1c377afe2de53291"
     ],
     [
-     "92e35956c174b47b"
+     "babf90d652bf9822"
+    ],
+    [
+     "c5014e1c9924488b"
     ]
    ],
    "B": [
     [
-     "16039fded3a39d0c",
-     "544a65280bf3fa27"
+     "6cdf2644e661e7d4",
+     "33580dd6740e4385"
     ],
     [
-     "5f99db6c8d197417"
+     "55de3d22af157877",
+     "8708a88c32ba63bb"
     ],
     [
-     "5688a24ce20ee47c",
-     "e3ae9ed3b71bc8ae"
+     "62fe3ce83d9dfb95",
+     "14ac815ad0a2f768"
     ],
     [
-     "857dc5d6a2e6865c"
+     "15959d99adc0f889"
+    ],
+    [
+     "70dbc034ddb71d7a"
     ]
    ]
   },
@@ -1025,71 +1641,77 @@
    ]
   },
   "fr3-nombres-jusqu-a-10000": {
-   "of": "5bce7186b3404bd4",
+   "of": "73ac59df53278d09",
    "A": [
     [
-     "ff94cbca50769266",
-     "00d04cc980755c57"
+     "7dc9d53727a1f989",
+     "5da60b99448b4743"
     ],
     [
-     "ebd0758725ca8bfb",
-     "2948e67d06cda2aa"
+     "5f9b613e109989e1",
+     "be7204e0843c6eb8"
     ],
     [
-     "e9492e6b29889f8b"
+     "7d5e33dc3dc56011",
+     "83be64fe3f83aa02"
     ]
    ],
    "B": [
     [
-     "b344f5f1c42bd499",
-     "fb08cfc5272fc26d"
+     "57448c0336dcfa23",
+     "5a92001cde85ccf5"
     ],
     [
-     "bf39f16251da3390",
-     "70c756d9027c0270"
+     "f265b4e0f6967d15",
+     "ee6b573bad5e4091"
     ],
     [
-     "1cc0a091f5beeaa1"
+     "157ccaa4bee38e48",
+     "028fb15d5d12a092"
     ]
    ]
   },
   "fr3-calcul-pose": {
-   "of": "6ca1db37d4eeb593",
+   "of": "a1c77d8bca3cd080",
    "A": [
     [
-     "fe7b77d0126d298c",
-     "54a6723813f825a6",
-     "ac1e53a199af82ab"
+     "e31e8baacf0674ff",
+     "a6dee4c51f05422b"
     ],
     [
-     "9837ed9a1b48659f"
+     "4e21448c51dbfc56",
+     "a5a64a18e7615235"
     ],
     [
-     "1aeee2f37dda0544"
+     "04f4ca294b36395e"
     ],
     [
-     "000fed9df8647b3c"
+     "2a8ab3f6bed9ddc4",
+     "743a642dddc9a341",
+     "ec1f7f41e1e13dd0"
     ]
    ],
    "B": [
     [
-     "6fc14dffe0c0656f",
-     "ec54a95be6484b04",
-     "bf209fbc2f9b42c3"
+     "3ba6d6f33ba05fb3",
+     "192663ec49f678fd"
     ],
     [
-     "dc2fce65532b73e3"
+     "4158bf77ddb4f716",
+     "7cb8cb498af2acf0"
     ],
     [
-     "4673ae58017ffcf5"
+     "5d3f1041b9cf9d50"
     ],
     [
-     "92601c31b096ad88"
+     "0ad0806fb9dcb3d0",
+     "7d7ad5c53a81c189",
+     "68a78b1e783d4a9f"
     ]
    ]
   },
   "fr3-tables-multiplication": {
-   "of": "ce8f44e9fbf70bed",
+   "of": "c527476f05ee0709",
    "A": [
     [
      "7eb0f068ad483c55",
@@ -1102,6 +1724,9 @@
     [
      "d906b48f4f031bd3",
      "73812143ec134b28"
+    ],
+    [
+     "17e807e095924768"
     ]
    ],
    "B": [
@@ -1114,8 +1739,11 @@
      "51f51209d7742d05"
     ],
     [
-     "04da86ef1490e2d0",
-     "a607d4a561f06e98"
+     "dbbb178d24895c33",
+     "d6885ad0c8d38384"
+    ],
+    [
+     "5c0f154a0e87c78b"
     ]
    ]
   },
@@ -1153,43 +1781,50 @@
    ]
   },
   "fr3-problemes-donnees": {
-   "of": "7e3232c8410117bb",
+   "of": "62e62e273c7a0008",
    "A": [
     [
-     "7baa2d32c8560ae0"
+     "3ab2e49574d898dd"
     ],
     [
-     "dd4c6aa2ad9fa8da"
+     "ab4ab82a937d38d8"
     ],
     [
-     "18095be219b70360"
+     "e9293a102a983955"
+    ],
+    [
+     "e2e3d2c4e47dbcbb"
     ]
    ],
    "B": [
     [
-     "e4814ee361cb3212"
+     "7e8dcb886c77a5e1"
     ],
     [
-     "c3299ebb181cd97d"
+     "7b1f789b7e32604c"
     ],
     [
-     "83645982f6513fd1"
+     "77a3759c6ebd0b56"
+    ],
+    [
+     "ff7f1fa8f72d088f"
     ]
    ]
   },
   "fr3-heure-durees": {
-   "of": "b8ca3c3ced5fa1ad",
+   "of": "42c5bcb79049c1d8",
    "A": [
     [
      "7ca45566a581b67b",
      "207d1bafc03fa00e"
     ],
     [
-     "68fea603f9d4250f",
-     "dc88c3f242565f1a"
+     "2f4fad56bce31ca7",
+     "5fe77120a6e73a35"
     ],
     [
-     "f5e50a2cf74d47fb"
+     "656071adb3547db1",
+     "7abf18bc018f5ef5"
     ],
     [
      "e838fff9256990ea"
@@ -1201,11 +1836,12 @@
      "06c0b1fc85a42cfc"
     ],
     [
-     "e424076da6305528",
-     "d16dec96f1c5da1b"
+     "330a5a1846144383",
+     "6829cb2cf6aea15c"
     ],
     [
-     "bd824479949910ef"
+     "2fecf1182cf4cdda",
+     "7285bd7d8f8e0f80"
     ],
     [
      "161d1ca91008611c"
@@ -1213,36 +1849,44 @@
    ]
   },
   "fr3-grandeurs-monnaie": {
-   "of": "2e0ea285ea2ae00b",
+   "of": "84d44050628cc974",
    "A": [
     [
-     "f2dd88908fb5b7fd"
+     "00abeda15f5dd555",
+     "8b2777e4071942a0"
     ],
     [
      "32b582585dee6130"
     ],
     [
-     "53ce4f6609eceefa"
+     "25cf51a2ca69526f"
+    ],
+    [
+     "5f28702760e014cd"
     ]
    ],
    "B": [
     [
-     "76870a3e58a03a62"
+     "1a6a3e133c88d2b3",
+     "11db71e97c19035d"
     ],
     [
      "5b759aa714573f58"
     ],
     [
-     "fd14d6fbf6fccc23"
+     "d1d41e44ba78b303"
+    ],
+    [
+     "98da1b878ab48644"
     ]
    ]
   },
   "fr3-perimetre-figures": {
-   "of": "2245b151065f46c7",
+   "of": "ef9e0db38d0e3ff8",
    "A": [
     [
-     "a716e5298f857a82",
-     "008d11401e241d39"
+     "2532c1713aa029b7",
+     "620fec378fb5a402"
     ],
     [
      "0be7097bc2f6f0f8"
@@ -1256,8 +1900,8 @@
    ],
    "B": [
     [
-     "89d7b30eb444055d",
-     "8c92cb035668d61e"
+     "2532c1713aa029b7",
+     "2b280a8c01631ab7"
     ],
     [
      "e8511b6818bce5de"
@@ -1271,10 +1915,11 @@
    ]
   },
   "fr3-symetrie": {
-   "of": "a8f1d3cf486c4420",
+   "of": "3b2cd2c6386e6ff9",
    "A": [
     [
-     "d10333651996ea37"
+     "7ce6ded2d7d06b36",
+     "80ac36f64f7d72fe"
     ],
     [
      "6feee3072927a9c8"
@@ -1290,7 +1935,8 @@
    ],
    "B": [
     [
-     "acc942afff6b7ede"
+     "34ad3801683118e5",
+     "63c00bc2979f580c"
     ],
     [
      "7d5c102554cb1114"
@@ -1306,17 +1952,17 @@
    ]
   },
   "fr3-fractions": {
-   "of": "34b75be6b3bcff99",
+   "of": "8671d558cfeb3c23",
    "A": [
     [
      "5339796ad4e1714c"
     ],
     [
-     "073bbfd5e0f07fb2",
-     "4b88ea73b8bbbf6c"
+     "ff80db679b352179",
+     "df19f25f99a99f9d"
     ],
     [
-     "d1fe193f22973aeb"
+     "f887f3d609fcb5d6"
     ],
     [
      "86b5c15e9cde5e1d"
@@ -1327,11 +1973,11 @@
      "b472c6b4e6786726"
     ],
     [
-     "eebc9836ebe37f81",
-     "617d203734007d8d"
+     "092af3198e114c52",
+     "c6e56d3fc950ddcb"
     ],
     [
-     "9a1bec2d2787347f"
+     "e5ca222c6c814cda"
     ],
     [
      "89bc623945e6f8ae"
@@ -1339,7 +1985,7 @@
    ]
   },
   "frk-observer-et-reflechir": {
-   "of": "97c01f844a60428e",
+   "of": "a4329564999c7afb",
    "A": [
     [
      "074242e83d6bf218",
@@ -1350,7 +1996,8 @@
      "ed87b6058484a469"
     ],
     [
-     "032716ac1240de0b"
+     "032716ac1240de0b",
+     "227a1802dd5888d6"
     ]
    ],
    "B": [
@@ -1363,12 +2010,13 @@
      "53277f97bf5d2004"
     ],
     [
-     "1a158a64750b8e82"
+     "1a158a64750b8e82",
+     "957961a150c539d7"
     ]
    ]
   },
   "fr1-enquetes-logiques": {
-   "of": "d5d48b0d8069089c",
+   "of": "2c67c097489f57ec",
    "A": [
     [
      "44bd451672669610"
@@ -1377,8 +2025,8 @@
      "16149260122fa574"
     ],
     [
-     "b944be93c750c931",
-     "266b94e3139d3321"
+     "319ce05aee1073cc",
+     "a3e5ce7a92ea083a"
     ]
    ],
    "B": [
@@ -1389,19 +2037,19 @@
      "7e48b2ebfec562c6"
     ],
     [
-     "ad898234c74eed87",
-     "58a6ce30ddcfe78a"
+     "58a6ce30ddcfe78a",
+     "8f2d19bb3ac89c8e"
     ]
    ]
   },
   "fr2-indices-et-raisons": {
-   "of": "9a09fbc84f3fbdb7",
+   "of": "0bcb54f1fef2f307",
    "A": [
     [
      "d694d67250164137"
     ],
     [
-     "ef1b6b0c0d58e64e"
+     "07dfbe1086aa70d3"
     ],
     [
      "9c917fc1ed4eadac",
@@ -1413,7 +2061,7 @@
      "b8e897b3bdc4ac03"
     ],
     [
-     "1eac4234f88782c1"
+     "859b8287b5556033"
     ],
     [
      "ca7b16b6e758a3dc",
@@ -1422,7 +2070,7 @@
    ]
   },
   "fr3-atelier-logique": {
-   "of": "dcf600aa3475adb9",
+   "of": "6c677cb017ac508f",
    "A": [
     [
      "12c31eb7bac55218",
@@ -1430,7 +2078,7 @@
     ],
     [
      "68a1854f3b73879a",
-     "3eaf389d6352bfb4"
+     "73f395ab8fd12858"
     ],
     [
      "5228f76009556d4e",

@@ -51,5 +51,5 @@ const SKILL = {
   'G2-673': ["Plaats en datum, aanhef, bericht, groet en naam: het kind ontdekt de delen van een brief, schrijft er zelf een en zet het adres op de envelop.", "Een brief schrijven met alle delen erin."],
 };
 const REPLACES = new Set(['G1-594']);
-const entry = (id, build) => [id, { build, ...(REPLACES.has(id) ? { replaces: true } : {}), verify: X.verifyAll, levelSetWords: X.levelSetWords, chain: (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), nl: { full: SKILL[id][0], short: SKILL[id][1] } } }) }];
+const entry = (id, build) => [id, { build, ...(REPLACES.has(id) ? { replaces: true } : {}), verify: X.verifyAll, levelSetWords: X.levelSetWords, chain: (spec) => ({ ageRangeByLocale: { ...(spec.ageRangeByLocale || {}), nl: '7-9' }, skillSentence: { ...(spec.skillSentence || {}), nl: { full: SKILL[id][0], short: SKILL[id][1] } } }) }];
 module.exports = Object.fromEntries([...Object.keys(A.PAGES).map((id) => entry(id, (args, ctx) => A.build(id, args, ctx))), ...Object.keys(B.PAGES).map((id) => entry(id, (args, ctx) => B.build(id, args, ctx)))]);

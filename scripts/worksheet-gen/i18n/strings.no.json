@@ -5369,7 +5369,8 @@
   },
   "G2-654": {
     "title": "Lesemakkere: vi leser sammen",
-    "instruction": "Les annenhver linje med en venn."
+    "instruction": "Les annenhver linje med en venn.",
+    "printTitle": "Lesemakkere: vi leser sammen"
   },
   "G2-703": {
     "title": "Lang eller kort vokal? Lytt og merk",
@@ -5456,7 +5457,7 @@
   },
   "G2-665": {
     "title": "Leseloggen min: hva jeg leser",
-    "instruction": "Les leseloggen til Selma, og skriv i din egen.",
+    "instruction": "Les en leselogg, og skriv i din egen.",
     "printTitle": "Leseloggen min: hva jeg leser"
   },
   "G2-733": {
@@ -5619,12 +5620,12 @@
   "G2-178": {
     "title": "Hei, jeg og regn: ei-lyden på flere måter",
     "instruction": "Finn ei, eg og egn i ordene, og sorter dem.",
-    "printTitle": "Hei, jeg og regn: ei-lyden på flere måter"
+    "printTitle": "Hei, jeg og regn: ei-⁠lyden på flere måter"
   },
   "G2-179": {
     "title": "Sokk, klokke og også: å-lyd som skrives med o",
     "instruction": "Hvilket ord er riktig skrevet: o eller å?",
-    "printTitle": "Sokk, klokke og også: å-lyd som skrives med o"
+    "printTitle": "Sokk, klokke og også: å-⁠lyd som skrives med o"
   },
   "G2-180": {
     "title": "Setningsdiktat: hør, skriv og rett",

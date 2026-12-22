@@ -24,6 +24,8 @@ const POSITIONS = {
   late: { word: "fin d'année", meta: "en fin d'année", slug: 'fin-d-annee' },
 };
 /** a search description of 120 to 160 characters: the longest of the texts that fits */
+// the grande section, français: two sheets at most, the rest is talk, games and rhymes (fr-units-k, 2026-12-22)
+const oralGs = (S, G) => S.id === 'fr' && G.id === 'gs';
 const fit = (...texts) => texts.find((t) => t.length <= 160) || texts[texts.length - 1];
 module.exports = {
   locale: 'fr', SUBJECTS, GRADES, POSITIONS,
@@ -33,14 +35,16 @@ module.exports = {
   week: (S, G, w, n) => ({
     title: 'Séance de remplacement en ' + S.word + ', ' + G.word + ' : semaine ' + w,
     metaTitle: 'Séance de remplacement ' + S.short + ' ' + G.short + ' : semaine ' + w,
-    metaDescription: fit(...[', sans notion nouvelle.', '.'].map((end) => 'Séance de remplacement en ' + S.word + ' pour ' + G.forIt + ', semaine ' + w + ' : ' + n + ' fiches de révision et le déroulé pour le remplaçant. 45 minutes' + end)),
+    metaDescription: oralGs(S, G) ? 'Séance de remplacement en français pour la grande section, semaine ' + w + ' : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.' : fit(...[', sans notion nouvelle.', '.'].map((end) => 'Séance de remplacement en ' + S.word + ' pour ' + G.forIt + ', semaine ' + w + ' : ' + n + ' fiches de révision et le déroulé pour le remplaçant. 45 minutes' + end)),
   }),
   fixed: (S, G, P, n) => ({
     title: 'Séance de remplacement en ' + S.word + ', ' + G.word + ' : ' + P.word,
     metaTitle: 'Séance de remplacement ' + S.short + ' ' + G.short + ' : ' + P.word,
-    metaDescription: 'Séance de remplacement en ' + S.word + ' pour ' + G.forIt + ' ' + P.meta + ' : ' + n + ' fiches de révision et le déroulé pour le remplaçant. 45 minutes.',
+    metaDescription: oralGs(S, G) ? 'Séance de remplacement en français pour la grande section ' + P.meta + ' : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.' : 'Séance de remplacement en ' + S.word + ' pour ' + G.forIt + ' ' + P.meta + ' : ' + n + ' fiches de révision et le déroulé pour le remplaçant. 45 minutes.',
   }),
   SLOTS: require('./_lesson-slots.js'),
+  // the moments without a sheet: the grande section, français (fr-units-k, 2026-12-22)
+  oral: require('./fr-rings.js'),
   // The order of the file. 'fixed' = the three times of year (LESSONS below), 'weeks' = the weeks of the plan. A group whose
   // plan, lessons or pool do not exist yet is skipped; a NEW group goes at the END, so the lessons before it keep their pages.
   ORDER: [

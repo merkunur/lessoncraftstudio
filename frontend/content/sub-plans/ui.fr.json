@@ -164,5 +164,18 @@
  "hubWeeksSubject_literacy": "Français",
  "pdfIntro_K": "Toute la séance est faite de révisions ; il n'y a rien de nouveau à enseigner. Travaillez en ateliers de 6 à 8 élèves : un atelier avec vous, un avec l'ATSEM, les autres en autonomie (jeux de construction, dessin, livres). Deux ou trois fiches suffisent, une par atelier, et chaque élève n'en fait qu'une ou deux ; faites bouger les élèves entre deux fiches. Pour chaque fiche, il y a dans les pages suivantes un court déroulé. À la fin, les pages sur la classe expliquent nos habitudes.",
  "pdfBefore2_K": "Choisissez deux ou trois fiches dans la liste ci-dessous et posez-les en piles, une par table d'atelier. Il y a souvent aussi une fiche plus facile et une fiche pour ceux qui finissent tôt. Répartissez les ateliers avec l'ATSEM. S'il manque des photocopies, demandez à la direction ou à un collègue.",
- "pdfBefore3_K": "Annoncez les temps de la séance à voix haute, ou dessinez-les au tableau."
+ "pdfBefore3_K": "Annoncez les temps de la séance à voix haute, ou dessinez-les au tableau.",
+ "pdfBefore4_K": "Commencez par un court regroupement : saluez les élèves et montrez la fiche de chaque atelier. Installez ensuite les ateliers, puis changez les groupes au bout de 15 minutes environ.",
+ "verTogetherTitle": "Tous ensemble",
+ "verTogetherPage": "Tous ensemble, sans fiche",
+ "verSpareName": "Fiche de réserve",
+ "verSpareLink": "Fiche de réserve, pour plus tard : {title}",
+ "verSpareHandOut": "« {title} » : ne la distribuez pas pendant la séance. Elle sert l'après-midi, le lendemain, ou à l'élève qui la demande quand son atelier est fini. Quelques exemplaires suffisent.",
+ "verSpareInside": "{n} fiches : une pour chacun des deux ateliers et deux fiches de réserve pour l'après-midi ou le lendemain, avec quand il y en a une fiche plus facile et une fiche pour ceux qui finissent tôt",
+ "verSpare_pdfIntro": "Toute la séance est faite de révisions ; il n'y a rien de nouveau à enseigner. Elle a quatre temps : un regroupement sans fiche, deux temps d'atelier et un retour au calme sans fiche. Deux fiches au plus par enfant. Une table travaille avec vous, l'ATSEM accompagne la deuxième, les autres jouent, dessinent ou regardent des livres ; puis on tourne. Les deux fiches de réserve attendent l'après-midi ou le lendemain. À la fin, les pages sur la classe expliquent nos habitudes.",
+ "verSpare_pdfBefore2": "Posez les fiches des deux ateliers en piles, une par table, avec les exemplaires plus faciles dessous. Mettez les fiches de réserve de côté. Répartissez les ateliers avec l'ATSEM. S'il manque des photocopies, demandez à la direction ou à un collègue.",
+ "verSpare_pdfBefore4": "Lisez d'avance le jeu du regroupement et celui du retour au calme : ils se font sans matériel, ou avec un album et de petits objets de la classe.",
+ "verSpare_pdfAny2": "Un élève qui finit tôt rejoint un coin jeux ou le coin lecture ; s'il en a envie, il prend la fiche pour ceux qui finissent tôt, quand il y en a une. Si presque tous les groupes ont fini, ramassez les fiches et passez au retour au calme.",
+ "verSpare_pdfMorningDo": "Faites l'appel avec la liste de la classe : l'élève nommé répond et l'on compte ensemble les présents.",
+ "verSpare_pdfBell": "Les fiches sont ramassées et les tables rangées avant ce moment. Les pages sur la classe disent ce qui suit la séance : récréation, motricité, cantine ou sortie. Si c'est la dernière séance de la journée et que vous ne savez pas comment un enfant rentre chez lui, s'il va à la garderie ou qui a le droit de venir le chercher, demandez à la direction ; ne laissez rien au hasard."
 }

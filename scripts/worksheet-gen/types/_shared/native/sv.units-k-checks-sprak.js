@@ -241,6 +241,8 @@ module.exports = batch('units-k-sprak', 'f', roomy({
     Y('Den som inte når får hjälp. Det är rättvist.', true),
     Y('Den som vill vara med får inte för sin tröjas skull. Det är rättvist.', false),
   ] },
+  // Berättarhanden: the observation part only (the child tells, the teacher listens); nobody has to tell about the weekend
+  'K-737': { items: [], write: [{ id: 'gjort', prompt: 'Berätta om något du har gjort, till exempel på rasten, på fritids eller hemma. Vad gjorde du först? Vad hände sedan?' }, { id: 'lekt', prompt: 'Berätta om en gång när du lekte något roligt. Vem var med? Var var ni? Vad hände?' }] },
   'K-929': { items: [
     T('Kompisen säger: ”Jag har fått en kanin.”', Y('Du frågar: ”Vad heter den?” Handlar frågan om samma sak?', true)),
     T('Kompisen säger: ”Jag har fått en kanin.”', Y('Du frågar: ”Får jag låna limmet?” Handlar frågan om samma sak?', false)),
@@ -252,7 +254,7 @@ module.exports = batch('units-k-sprak', 'f', roomy({
     T('Kompisen säger: ”Min tand är lös.”', Y('Du frågar: ”Vem har tagit min stol?” Handlar frågan om samma sak?', false)),
     Y('Är det bra att titta på den som berättar och lyssna?', true),
     Y('Är det bra att avbryta den som berättar?', false),
-  ] },
+  ], write: [{ id: 'lek', prompt: 'Lyssna på en kompis som berättar om en lek. Ställ en fråga om det kompisen berättade.' }, { id: 'djur', prompt: 'Lyssna på en kompis som berättar om ett djur. Ställ en fråga om det kompisen berättade.' }] },
   'K-932': { items: [
     P('Du vill låna en bok om hästar. Vem kan hjälpa dig?', ['occupations/librarian=(bibliotekarien)', 'occupations/cook=(kocken)', 'occupations/janitor=(vaktmästaren)']),
     P('Du undrar om det finns mjölk i soppan. Vem kan svara?', ['occupations/cook=(kocken)', 'occupations/librarian=(bibliotekarien)', 'occupations/janitor=(vaktmästaren)']),
@@ -326,7 +328,7 @@ module.exports = batch('units-k-sprak', 'f', roomy({
     Y('Den som smyger går tyst och försiktigt.', true, 'pets/cat'),
     Y('Den som kryper hoppar högt.', false),
     Y('Den som springer går fortare än den som smyger.', true),
-  ] },
+  ], write: [{ id: 'klossar', prompt: 'Bygg något av klossarna och berätta om det.' }, { id: 'lera', prompt: 'Forma något av leran och berätta om det.' }] },
   'K-951': { items: [
     P('Hanna vill läsa om rymden. Vilken bok väljer hon?', [C.rymd, C.hast, C.baka]),
     P('Moa vill veta mer om djur i havet. Vilken bok väljer hon?', [C.hav, C.bil, C.musik]),

@@ -79,11 +79,11 @@ put('K:feelings', 'K-331',
   'Titta på den första bilden tillsammans och låt några barn säga hur de skulle känna sig. Säg att det kan vara olika för olika barn, och att det är rätt. Ingen behöver berätta om något som har hänt hemma.',
   'Fråga: ”Skulle du le eller gråta? Skulle du vilja springa dit eller gömma dig?”');
 put('K:feelings', 'K-332',
-  '”Vid varje cirkel står en känsla. Rita ett ansikte som visar den känslan. Tänk på munnen, ögonen och ögonbrynen.”',
-  'Rita en tom cirkel på tavlan. Fråga: ”Hur ser munnen ut när man är glad? Hur ser ögonbrynen ut när man är arg?” Rita det klassen säger. Läs sedan orden på bladet högt.',
+  '”Jag läser en känsla i taget. Rita ett ansikte som visar den. Tänk på munnen, ögonen och ögonbrynen.”',
+  'Rita en tom cirkel på tavlan. Fråga: ”Hur ser munnen ut när man är glad? Hur ser ögonbrynen ut när man är arg?” Rita det klassen säger. Läs sedan ett ord i taget på bladet och vänta tills alla har ritat innan du läser nästa.',
   'Läs ordet för barnet och be det göra miner. Barnet känner på sin egen mun och ritar den först.');
 put('K:feelings', 'K-334',
-  '”Läs känsloordet. Titta på ansiktena i raden och ringa in det som visar just den känslan.”',
+  '”Jag läser ett känsloord. Titta på ansiktena i raden och ringa in det som visar den känslan.”',
   'Läs alla känsloorden på bladet högt och låt barnen visa varje känsla med ansiktet. Gör den första raden tillsammans och fråga: ”Hur ser ni det?”',
   'Läs ordet för barnet. Titta på munnen i varje ansikte först och sedan på ögonen.');
 put('K:feelings', 'K-335',
@@ -91,7 +91,7 @@ put('K:feelings', 'K-335',
   'Läs känsloorden på bladet högt. Säg att bladet är barnets eget: ingen måste visa det eller berätta varför. Samla in bladen utan att läsa upp dem.',
   'Säg: ”Det går bra att välja två, eller det som är nästan rätt.” Är ett barn mycket ledset: sätt dig nära, lyssna och säg till en kollega som känner barnet.');
 put('K:feelings', 'K-319',
-  '”Titta på varje ansikte. Vad känner det? Dra ett streck till rätt känsloord.”',
+  '”Titta på varje ansikte. Vad känner det? Jag läser orden, och ni drar ett streck till rätt ord.”',
   'Läs känsloorden på bladet högt och låt barnen visa varje känsla med ansiktet. Gör det första ansiktet ihop. Säg att några ord kan bli över.',
   'Läs orden för barnet ett i taget. Fråga om ansiktet: ”Är munnen öppen eller stängd? Pekar mungiporna upp eller ner?”');
 put('K:take-turns-share', 'K-713',
@@ -115,11 +115,11 @@ put('K:fact-book-or-story-book', 'K-744',
   'Meningarna du ska läsa står nederst på bladet. Läs en i taget och ge barnen tid att dra strecket. Gör den första tillsammans: ”Kan ett riktigt djur göra så?”',
   'Läs meningen igen. Fråga: ”Skulle du kunna se det här i skogen på riktigt?”');
 put('K:family', 'K-370',
-  '”Bilden är ett släktträd. Strecken visar vilka som hör ihop. Läs familjeorden, hitta personen och skriv rätt siffra i rutan.”',
+  '”Bilden är ett släktträd. Strecken visar vilka som hör ihop. Jag läser ett familjeord i taget. Hitta personen och skriv rätt siffra i rutan.”',
   'Läs familjeorden på bladet högt. Hitta barnet med namnet i trädet tillsammans: det är från det barnet vi räknar. Säg att familjer ser olika ut och att det här är en påhittad familj. Gör det första ordet ihop.',
   'Barnet sätter fingret på barnet med namnet och följer strecket uppåt till föräldrarna och ett steg till, till deras föräldrar.');
 put('K:family', 'K-375',
-  '”Varje person i trädet har en siffra. Leta upp samma siffra på raden, spåra ordet och skriv det en gång till.”',
+  '”Varje person i trädet har en siffra. Leta upp samma siffra på raden. Jag säger ordet, och ni spårar det.”',
   'Läs familjeorden högt tillsammans. Hitta barnet med namnet i trädet och säg vem person 1 är i den här påhittade familjen. Spåra det första ordet ihop.',
   'Barnet säger ordet långsamt och följer bokstäverna med fingret innan det skriver.');
 put('K:category-sort', 'K-042',

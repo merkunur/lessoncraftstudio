@@ -12,7 +12,8 @@ const P = require('../../data/literacy/nl-lit-2-prent.js');
 const { W, T, esc } = X, { rowCard, svgBox, wpick, again, goed, mix } = A;
 const H2 = (W - 10) / 2;
 
-const pc = (w, sz = 56) => X.fig(P[w] ? P[w].p : w, sz);
+/** 'goud:<picture>' = the same drawing in gold (the goose of the fairy tale) */
+const pc = (w, sz = 56) => (/^goud:/.test(w) ? `<div data-dk-box style="line-height:0;flex-shrink:0;filter:sepia(1) saturate(4.2) hue-rotate(-2deg) brightness(.93)">${X.fig(w.slice(5), sz)}</div>` : X.fig(P[w] ? P[w].p : w, sz));
 /** 'woord' or 'woord|zin met …' */
 const it = (s, g) => { const [w, c] = String(s).split('|'); return { w: w.split(' ')[0], c: c || (P[w.split(' ')[0]] ? '' : null), g, more: w.split(' ').slice(1) }; };
 /** a sentence ends with a mark */
@@ -69,6 +70,8 @@ function verhaal(t, lines, o = {}) {
 /** a running text that wraps */
 function lap(t, s, o = {}) {
   const fs = o.fs || 17, lh = o.lh || 25, w = o.w || W, sz = o.p ? o.sz || 64 : 0;
+  // o.top: the picture stands beside the title, so that the text takes the whole width and larger letters
+  if (o.top) return X.cream(X.col(spread(`<span class="nl-t" data-dk-box data-nl-read="1" data-nl-title="1" style="font-size:${o.ts || 20}px;line-height:28px;color:${T.teal}">${esc(t)}</span>` + (sz ? pc(o.p, sz) : '')) + X.p(s, w - 32, fs, { lh }), 1), w, 40, 'height:auto;padding:5px 16px 8px;', ' data-nl-text="1"');
   return X.cream(X.row(X.col((t ? `<span class="nl-t" data-dk-box data-nl-read="1" data-nl-title="1" style="font-size:${o.ts || 20}px;line-height:28px;color:${T.teal}">${esc(t)}</span>` : '') + X.p(s, w - 32 - (sz ? sz + 10 : 0), fs, { lh }), 0) + (sz ? pc(o.p, sz) : ''), 10), w, 40, 'height:auto;padding:8px 16px;', ' data-nl-text="1"');
 }
 /** one row: a text, then the options */

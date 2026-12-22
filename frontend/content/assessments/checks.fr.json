@@ -52,15 +52,15 @@
        "a9a117ce842de56f"
       ],
       [
-       "e18143bf5aee8cca",
-       "45e7e4e0a05491eb"
+       "46d8727a7f72ccc3",
+       "4ef447c229c1c43b"
       ],
       [
        "e2d683373eb3b59f",
        "72fe7356c7fbde77"
       ],
       [
-       "7c73961d99723c1f"
+       "416ce38531631f19"
       ]
      ],
      "pos": [
@@ -69,7 +69,7 @@
        2
       ],
       [
-       0,
+       1,
        2
       ],
       [
@@ -103,15 +103,15 @@
        6
       ],
       [
-       7,
-       5
+       4,
+       6
       ],
       [
        8,
        7
       ],
       [
-       4
+       5
       ]
      ]
     },
@@ -120,27 +120,27 @@
      "cards": [
       [
        "2355506911e55aa6",
-       "f221592bc9fa8f79"
+       "45e7e4e0a05491eb"
       ],
       [
-       "cb347a2a40332065",
-       "8a04c57dee7b9320"
+       "38f28f257eeb4c6e",
+       "410f93701c60b316"
       ],
       [
        "2e909baf40515bfc",
        "cae9dc30518a2a00"
       ],
       [
-       "416ce38531631f19"
+       "c11a6de1c38b4734"
       ]
      ],
      "pos": [
       [
        1,
-       0
+       1
       ],
       [
-       2,
+       1,
        0
       ],
       [
@@ -174,15 +174,15 @@
        5
       ],
       [
-       8,
-       4
+       6,
+       5
       ],
       [
        9,
        6
       ],
       [
-       5
+       6
       ]
      ]
     }
@@ -198,21 +198,21 @@
      "lesson": 1,
      "title": "Reconnaître et nommer les formes",
      "type": "K-368",
-     "tasks": 1
+     "tasks": 3
     },
     {
      "part": 2,
      "lesson": 3,
      "title": "Les formes planes autour de nous",
      "type": "K-371",
-     "tasks": 1
+     "tasks": 3
     },
     {
      "part": 3,
      "lesson": 4,
      "title": "Compter les côtés, trier les formes",
      "type": "K-075",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -224,45 +224,65 @@
      "pages": 2,
      "cards": [
       [
-       "c257b33b1c03851c"
+       "942861f70d3a6179",
+       "0d0bfa2b9f139193",
+       "9cae215acd9a757a"
       ],
       [
-       "2ea3e401f2d860e0"
+       "b4ac8c3b412bdbd0",
+       "5665e35cf92dcd80",
+       "32906ee9a7c45ece"
       ],
       [
-       "5ff5032a160a5f87"
+       "e6d80ff6ee9fdccb",
+       "349b5556d9e6ca9f"
       ]
      ],
      "pos": [
       [
+       1,
+       3,
        0
       ],
       [
-       null
+       1,
+       0,
+       2
       ],
       [
+       null,
        null
       ]
      ],
      "kinds": [
       [
+       "choose 1",
+       "choose 1",
        "choose 1"
       ],
       [
-       "write 1"
+       "choose 1",
+       "choose 1",
+       "choose 1"
       ],
       [
+       "?",
        "?"
       ]
      ],
      "sizes": [
       [
+       0,
+       0,
        0
       ],
       [
+       0,
+       0,
        0
       ],
       [
+       4,
        5
       ]
      ]
@@ -271,46 +291,66 @@
      "pages": 2,
      "cards": [
       [
-       "8ebe6ecbaf4e103d"
+       "d7303e3c6fb9eaf2",
+       "5a2199f2c4562e5a",
+       "5bed41979082277e"
       ],
       [
-       "1949d3ef3ea42be7"
+       "f6ce728029db7342",
+       "4f707e55cf394725",
+       "16dc710888e52aa8"
       ],
       [
-       "e3b3dd4fd4e83f4e"
+       "fa2a4753ce691082",
+       "5552a80b12c6c978"
       ]
      ],
      "pos": [
       [
-       2
+       2,
+       0,
+       3
       ],
       [
-       null
+       2,
+       1,
+       0
       ],
       [
+       null,
        null
       ]
      ],
      "kinds": [
       [
+       "choose 1",
+       "choose 1",
        "choose 1"
       ],
       [
-       "write 1"
+       "choose 1",
+       "choose 1",
+       "choose 1"
       ],
       [
+       "?",
        "?"
       ]
      ],
      "sizes": [
       [
+       0,
+       0,
        0
       ],
       [
+       0,
+       0,
        0
       ],
       [
-       6
+       6,
+       3
       ]
      ]
     }
@@ -340,14 +380,14 @@
      "lesson": 4,
      "title": "Un de plus, un de moins",
      "type": "K-443",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 4,
      "lesson": 5,
      "title": "Colorier le plus grand nombre",
      "type": "K-606",
-     "tasks": 2
+     "tasks": 3
     }
    ],
    "notCovered": [
@@ -365,14 +405,16 @@
        "c732ab3aa0f4f560"
       ],
       [
-       "d2e912eae28ada85"
+       "6965dd393d4c65aa"
       ],
       [
-       "a71a1ba28960dd4d"
+       "cac9d9a177da6531",
+       "e45841cde1a71057"
       ],
       [
-       "3251fe629084fc2c",
-       "129608fdf4b3be5e"
+       "e8228b4ff370ff92",
+       "6a8833922776b15c",
+       "dba8eb55da94dac9"
       ]
      ],
      "pos": [
@@ -384,76 +426,11 @@
        0
       ],
       [
+       null,
        null
       ],
       [
        0,
-       1
-      ]
-     ],
-     "kinds": [
-      [
-       "choose 1",
-       "choose 1"
-      ],
-      [
-       ""
-      ],
-      [
-       "w w w → ?"
-      ],
-      [
-       "",
-       ""
-      ]
-     ],
-     "sizes": [
-      [
-       0,
-       0
-      ],
-      [
-       8
-      ],
-      [
-       7
-      ],
-      [
-       0,
-       0
-      ]
-     ]
-    },
-    "B": {
-     "pages": 2,
-     "cards": [
-      [
-       "b27c77b432b9e2e8",
-       "3489a0aa95cfe07e"
-      ],
-      [
-       "c9cda3e85c960ae3"
-      ],
-      [
-       "c70eebc4aa5df0a4"
-      ],
-      [
-       "af280d302ed60f85",
-       "d45dcf65953e81ed"
-      ]
-     ],
-     "pos": [
-      [
-       2,
-       1
-      ],
-      [
-       1
-      ],
-      [
-       null
-      ],
-      [
        1,
        0
       ]
@@ -467,11 +444,13 @@
        ""
       ],
       [
-       "w w w → ?"
+       "w w w ?",
+       "w w w ?"
       ],
       [
-       "",
-       ""
+       "w w",
+       "w w",
+       "w w"
       ]
      ],
      "sizes": [
@@ -480,14 +459,91 @@
        0
       ],
       [
-       7
+       10
       ],
       [
+       7,
        8
       ],
       [
+       9,
+       6,
+       7
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b27c77b432b9e2e8",
+       "3489a0aa95cfe07e"
+      ],
+      [
+       "51d0de6bf73b6424"
+      ],
+      [
+       "e45841cde1a71057",
+       "cac9d9a177da6531"
+      ],
+      [
+       "a899f761d3b0c973",
+       "823e004049618e7e",
+       "0dc58c7d330244c9"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       ""
+      ],
+      [
+       "w w w ?",
+       "w w w ?"
+      ],
+      [
+       "w w",
+       "w w",
+       "w w"
+      ]
+     ],
+     "sizes": [
+      [
        0,
        0
+      ],
+      [
+       9
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       7,
+       9,
+       5
       ]
      ]
     }
@@ -503,14 +559,14 @@
      "lesson": 1,
      "title": "Le plus grand, le plus haut",
      "type": "K-032",
-     "tasks": 1
+     "tasks": 3
     },
     {
      "part": 2,
      "lesson": 2,
      "title": "Long et court",
      "type": "K-037",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 3,
@@ -524,7 +580,7 @@
      "lesson": 6,
      "title": "Lourd ou léger ?",
      "type": "K-038",
-     "tasks": 1
+     "tasks": 3
     }
    ],
    "notCovered": [
@@ -536,57 +592,77 @@
      "pages": 2,
      "cards": [
       [
-       "cae34c63dd814915"
+       "22c5706d96de916f",
+       "8980a8cc8fe1741b",
+       "3d1a436d5c49a31d"
       ],
       [
-       "bd46e7003fcf43d0"
+       "b447e06032f8348b",
+       "b905d9f547a1ffb3"
       ],
       [
-       "c064124f7dcd7fc8"
+       "b68d738de407a80a"
       ],
       [
-       "3fb366f4a1016032"
+       "49b79825991a7b87",
+       "88b897a382f441dc",
+       "c566df69fad98221"
       ]
      ],
      "pos": [
       [
-       2
+       2,
+       0,
+       1
       ],
       [
-       1
+       2,
+       0
       ],
       [
        null
       ],
       [
-       0
+       0,
+       1,
+       1
       ]
      ],
      "kinds": [
       [
-       ""
+       "choose 1",
+       "choose 1",
+       "choose 1"
       ],
       [
-       ""
+       "choose 1",
+       "choose 1"
       ],
       [
        "? ? ?"
       ],
       [
-       ""
+       "choose 1",
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
       [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
        0
       ],
       [
        0
       ],
       [
-       3
-      ],
-      [
+       0,
+       0,
        0
       ]
      ]
@@ -595,57 +671,77 @@
      "pages": 2,
      "cards": [
       [
-       "75d1a8401cdfc0b6"
+       "af8b150393ba4580",
+       "412a13a30f609bd4",
+       "b4716ca961f969fe"
       ],
       [
-       "b89a404f27c6de3b"
+       "78adb6a62bca5c8b",
+       "f8fbe5e21094c9b5"
       ],
       [
-       "0f45215c11ecfb4e"
+       "5dbb46f8e90929b7"
       ],
       [
-       "30bf475a402e0d87"
+       "61e0f8d1153db892",
+       "73ebda53cb20bfce",
+       "9487d8898c1edc79"
       ]
      ],
      "pos": [
       [
-       3
+       3,
+       1,
+       0
       ],
       [
+       1,
        2
       ],
       [
        null
       ],
       [
-       1
+       1,
+       0,
+       0
       ]
      ],
      "kinds": [
       [
-       ""
+       "choose 1",
+       "choose 1",
+       "choose 1"
       ],
       [
-       ""
+       "choose 1",
+       "choose 1"
       ],
       [
        "? ? ?"
       ],
       [
-       ""
+       "choose 1",
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
       [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
        0
       ],
       [
        0
       ],
       [
-       3
-      ],
-      [
+       0,
+       0,
        0
       ]
      ]
@@ -841,21 +937,21 @@
      "lesson": 1,
      "title": "Qu’est-ce qui suit ?",
      "type": "K-046",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 2,
      "lesson": 2,
      "title": "Les suites AABB",
      "type": "K-048",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
      "title": "Compléter une suite de formes",
      "type": "K-049",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 4,
@@ -870,16 +966,19 @@
    ],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
-       "e98e802206c89359"
+       "3966bad1171df74e",
+       "d2fcc17ca7912f14"
       ],
       [
-       "9361389d453b9243"
+       "1faafbeff0027aee",
+       "3154b4858392a9bb"
       ],
       [
-       "e181ee46881f7804"
+       "c93a5e9c7f5cdc67",
+       "ad3066c85c6dc63c"
       ],
       [
        "f4d494a7bf525da1"
@@ -887,12 +986,15 @@
      ],
      "pos": [
       [
+       1,
        1
       ],
       [
-       2
+       1,
+       1
       ],
       [
+       2,
        1
       ],
       [
@@ -901,13 +1003,16 @@
      ],
      "kinds": [
       [
-       "?"
+       "choose 1",
+       "choose 1"
       ],
       [
-       "?"
+       "choose 1",
+       "choose 1"
       ],
       [
-       "?"
+       "choose 1",
+       "choose 1"
       ],
       [
        "?"
@@ -915,12 +1020,15 @@
      ],
      "sizes": [
       [
+       0,
        0
       ],
       [
+       0,
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -929,16 +1037,19 @@
      ]
     },
     "B": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
-       "07853ad4c4b4e4f1"
+       "72b6ee9c195e2d81",
+       "41aad38bbb42f2e3"
       ],
       [
-       "162079d1cf94e954"
+       "7f1fde5e5bd20591",
+       "1cb88b1d0df27e97"
       ],
       [
-       "21c8352a1a8b7bb6"
+       "0c9be37aa4afe9d8",
+       "dcd0eff658d2d429"
       ],
       [
        "c83359ce17f3efc9"
@@ -946,12 +1057,15 @@
      ],
      "pos": [
       [
-       0
+       1,
+       1
       ],
       [
-       0
+       1,
+       2
       ],
       [
+       2,
        0
       ],
       [
@@ -960,13 +1074,16 @@
      ],
      "kinds": [
       [
-       "?"
+       "choose 1",
+       "choose 1"
       ],
       [
-       "?"
+       "choose 1",
+       "choose 1"
       ],
       [
-       "?"
+       "choose 1",
+       "choose 1"
       ],
       [
        "?"
@@ -974,12 +1091,15 @@
      ],
      "sizes": [
       [
+       0,
        0
       ],
       [
+       0,
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -1013,7 +1133,7 @@
      "lesson": 5,
      "title": "Surcompter à partir de la boîte",
      "type": "K-444",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 4,
@@ -1034,17 +1154,18 @@
    ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 1,
      "cards": [
       [
        "9a26cf2d44cf0e9e"
       ],
       [
-       "bfe4f3aafc3f314e",
-       "3cfc40a12c0f3000"
+       "133c8e3a03333b0a",
+       "31aadbe2af5d4956"
       ],
       [
-       "d2e912eae28ada85"
+       "a42ca8c22a063256",
+       "e48fdf02a92be7da"
       ],
       [
        "416ce38531631f19"
@@ -1059,6 +1180,7 @@
        null
       ],
       [
+       null,
        null
       ],
       [
@@ -1074,7 +1196,8 @@
        "? w ?"
       ],
       [
-       "w + = ? ·1"
+       "w ?",
+       "w ?"
       ],
       [
        "w"
@@ -1085,10 +1208,11 @@
        10
       ],
       [
-       15,
+       5,
        9
       ],
       [
+       9,
        8
       ],
       [
@@ -1097,17 +1221,18 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 1,
      "cards": [
       [
        "524f7db22b562ae5"
       ],
       [
-       "6f04a38e066d13d6",
-       "cb347a2a40332065"
+       "1f21ed8455700962",
+       "adf0e7a605d6b0f5"
       ],
       [
-       "497170efb8b8ad66"
+       "9dc19468d545abb8",
+       "1e7296aa7723e0f8"
       ],
       [
        "c11a6de1c38b4734"
@@ -1122,6 +1247,7 @@
        null
       ],
       [
+       null,
        null
       ],
       [
@@ -1137,7 +1263,8 @@
        "? w ?"
       ],
       [
-       "w + = ? ·1"
+       "w ?",
+       "w ?"
       ],
       [
        "w"
@@ -1148,11 +1275,12 @@
        10
       ],
       [
-       18,
-       8
+       10,
+       4
       ],
       [
-       7
+       7,
+       10
       ],
       [
        6
@@ -1192,7 +1320,7 @@
      "lesson": 5,
      "title": "Partager équitablement",
      "type": "K-639",
-     "tasks": 2
+     "tasks": 1
     }
    ],
    "notCovered": [
@@ -1206,15 +1334,14 @@
        "deb3153ac0a957da"
       ],
       [
-       "4ee814b810c99b1d",
-       "d2b3b1ab82d83876"
+       "c79d8de73790fd49",
+       "4a3ffd99dcc5de62"
       ],
       [
        "a4d09f71c555379e"
       ],
       [
-       "4fffc68a23f93df0",
-       "8e1977a343f1cc32"
+       "4fffc68a23f93df0"
       ]
      ],
      "pos": [
@@ -1229,7 +1356,6 @@
        null
       ],
       [
-       null,
        null
       ]
      ],
@@ -1238,15 +1364,14 @@
        "+ = ?"
       ],
       [
-       "w − w = ? ·2",
-       "w − w = ? ·2"
+       "w w w ? .",
+       "w w w ? ."
       ],
       [
        "w w w, w w w w w w w w w w . w w w w w-⁠w-⁠w w w w ? w , w w"
       ],
       [
-       "? ·2",
-       "? ·3"
+       "? ·2"
       ]
      ],
      "sizes": [
@@ -1254,15 +1379,14 @@
        7
       ],
       [
-       9,
-       5
-      ],
-      [
-       5
-      ],
-      [
-       4,
+       7,
        3
+      ],
+      [
+       5
+      ],
+      [
+       4
       ]
      ]
     },
@@ -1273,15 +1397,14 @@
        "61aaf154aac97e70"
       ],
       [
-       "c1bcf4d6bf2022af",
-       "672919f21bb45883"
+       "13e76d76ac55e427",
+       "0b34f46f2b81af1c"
       ],
       [
        "07957d9182f79cb0"
       ],
       [
-       "09265750a44cab21",
-       "587be18e1505340a"
+       "09265750a44cab21"
       ]
      ],
      "pos": [
@@ -1296,7 +1419,6 @@
        null
       ],
       [
-       null,
        null
       ]
      ],
@@ -1305,15 +1427,14 @@
        "+ = ?"
       ],
       [
-       "w − w = ? ·2",
-       "w − w = ? ·2"
+       "w w w ? .",
+       "w w w ? ."
       ],
       [
        "w w w, w w w w w w w w w w . w w w w w-⁠w-⁠w w w w ? w , w w"
       ],
       [
-       "? ·2",
-       "? ·3"
+       "? ·2"
       ]
      ],
      "sizes": [
@@ -1321,15 +1442,14 @@
        8
       ],
       [
-       10,
-       4
+       4,
+       6
       ],
       [
        5
       ],
       [
-       3,
-       4
+       3
       ]
      ]
     }
@@ -1366,7 +1486,7 @@
      "lesson": 4,
      "title": "Estimer avant de compter",
      "type": "K-029",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -1387,7 +1507,8 @@
        "18f71b5367352a93"
       ],
       [
-       "5c2fcb379f359438"
+       "7cadde6b2dd3b8e5",
+       "03082d70a23e8039"
       ]
      ],
      "pos": [
@@ -1402,6 +1523,7 @@
        null
       ],
       [
+       1,
        1
       ]
      ],
@@ -1417,7 +1539,8 @@
        "?"
       ],
       [
-       "w w"
+       "w w w",
+       "w w w"
       ]
      ],
      "sizes": [
@@ -1432,7 +1555,8 @@
        5
       ],
       [
-       25
+       20,
+       10
       ]
      ]
     },
@@ -1450,7 +1574,8 @@
        "dbf927a3740dc525"
       ],
       [
-       "bbad3e4adccd6157"
+       "dd0f1dd4ef35b067",
+       "f69047b42ade3858"
       ]
      ],
      "pos": [
@@ -1465,7 +1590,8 @@
        null
       ],
       [
-       0
+       1,
+       1
       ]
      ],
      "kinds": [
@@ -1480,7 +1606,8 @@
        "?"
       ],
       [
-       "w w"
+       "w w w",
+       "w w w"
       ]
      ],
      "sizes": [
@@ -1495,7 +1622,8 @@
        4
       ],
       [
-       30
+       12,
+       18
       ]
      ]
     }
@@ -1518,14 +1646,14 @@
      "lesson": 2,
      "title": "Reconnaître les solides",
      "type": "K-644",
-     "tasks": 1
+     "tasks": 3
     },
     {
      "part": 3,
      "lesson": 3,
      "title": "Tangram : deux et trois pièces",
      "type": "K-358",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -1536,34 +1664,43 @@
      "pages": 2,
      "cards": [
       [
-       "776cfa7d64dc43b9"
+       "9fff7f0a3768bc1b"
       ],
       [
-       "230b999e010116d2"
+       "7dc4c147f08a590e",
+       "47522b5a5c5dd6c8",
+       "7796aaaa89f17192"
       ],
       [
-       "337211081b4f7679"
+       "5f248139621f34ba",
+       "4a6d97ae14763424"
       ]
      ],
      "pos": [
       [
-       6
+       0
       ],
       [
+       1,
+       0,
        2
       ],
       [
+       1,
        1
       ]
      ],
      "kinds": [
       [
+       "choose 3"
+      ],
+      [
+       "choose 1",
+       "choose 1",
        "choose 1"
       ],
       [
-       "choose 1"
-      ],
-      [
+       "choose 1",
        "choose 1"
       ]
      ],
@@ -1572,6 +1709,1325 @@
        0
       ],
       [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "484658215d301b08"
+      ],
+      [
+       "47522b5a5c5dd6c8",
+       "466b01c260988633",
+       "7796aaaa89f17192"
+      ],
+      [
+       "b53fd2568875c40e",
+       "aeb61be431eebee4"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 3"
+      ],
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr1-lit-bienvenue-au-cp",
+   "slug": "bienvenue-au-cp-ecouter-parler-cp",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Une lettre, un mot, une phrase",
+     "type": "G1-685",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Voyelles et consonnes",
+     "type": "K-230",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "J’entends et je découpe les syllabes",
+     "type": "G1-305",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "J’écoute une histoire et je retiens l’essentiel",
+     "type": "G1-687",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "c7cfc9ec264333d0",
+       "3adf11744748e664"
+      ],
+      [
+       "daf219944009f4e4",
+       "14a1f342e87f59eb"
+      ],
+      [
+       "7405b24c2d9dc958"
+      ],
+      [
+       "87d51acdb0241a94",
+       "d33e849487decb9c"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·l0",
+       "·l1"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·syl"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "b54846e0f375bc69",
+       "1a557fb083c357c5"
+      ],
+      [
+       "ceb9f2d000e6c447",
+       "b50271ec61bdfca6"
+      ],
+      [
+       "b1478341aa0dbacb"
+      ],
+      [
+       "2bac11dc7fd5b69d",
+       "0d5b97a51f82fcb3"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·l0",
+       "·l1"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·syl"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr1-lit-premiers-sons",
+   "slug": "premiers-sons-et-syllabes-cp",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 6,
+     "title": "Les sons « ch » et « ou » : chou, roue",
+     "type": "G1-051",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 7,
+     "title": "Les sons « v » et « j » : vélo, joue",
+     "type": "G1-052",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 8,
+     "title": "Un son, un jeton : je compte les sons du mot",
+     "type": "K-329",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 10,
+     "title": "Dictée de syllabes et de petits mots",
+     "type": "G1-053",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    11
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "05a5584c7d4dfb51",
+       "3200196cb7518325"
+      ],
+      [
+       "647004f1a8bb84d3",
+       "3d7ca193d8d8e12b"
+      ],
+      [
+       "ed047f5a42150b2e",
+       "a773def2d82a9719"
+      ],
+      [
+       "3402db465a566403",
+       "59f252f1138b31de",
+       "fc6bce32d6fd1ba1"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·ou",
+       "·ch"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "·un",
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "bdccd3d61d045fce",
+       "b50498646cb78d30"
+      ],
+      [
+       "f7e760fed28d4f22",
+       "971a0a5572ef9aad"
+      ],
+      [
+       "6e534054561c43ec",
+       "c5585e3dd7cb9c4b"
+      ],
+      [
+       "5da110c096118cc4",
+       "22db82e67b78b78d",
+       "c1642718d99c6a27"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·ou",
+       "·ch"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "·un",
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr1-lit-sons-n-p-t-d-b-on-an",
+   "slug": "sons-n-p-t-d-b-on-an-cp",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Le son « on » : on, om",
+     "type": "G1-051",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Le son « an » : an, am",
+     "type": "G1-052",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Le mot du jour : des mots-outils dans un petit texte",
+     "type": "G1-052",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 8,
+     "title": "Je lis tout seul une petite histoire",
+     "type": "G1-052",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    5,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "73db9ad67d478c61",
+       "496870f43d5389a7"
+      ],
+      [
+       "c4c46b9f6264bc30",
+       "2e6c429cdf7279a8"
+      ],
+      [
+       "05ca27bb3a2ff819",
+       "fae6ce84c0b4dcfe"
+      ],
+      [
+       "5c86024f45380e34",
+       "871311b2e359db11"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·on",
+       "·on"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "389cbe9dd84eac99",
+       "5d506f4a0e10aa29"
+      ],
+      [
+       "9503bea4668365de",
+       "ade5aff25de7d23a"
+      ],
+      [
+       "928d5f3cf5ae2dc3",
+       "d1e1607822d7dc78"
+      ],
+      [
+       "892373b66ad04d35",
+       "80a38176fee1e23e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·on",
+       "·on"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr1-lit-cursive-et-copie",
+   "slug": "ecriture-cursive-et-copie-cp",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Les minuscules cursives sur les lignes Seyès",
+     "type": "G2-377",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Copier une phrase par groupes de mots",
+     "type": "G1-054",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Un espace entre les mots",
+     "type": "G1-730",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "2195e65577acb363",
+       "a882c899b33e49f5"
+      ],
+      [
+       "2368d80b6c5d2356",
+       "fa2ffd17269b978c"
+      ],
+      [
+       "b31d0676e17683dc",
+       "3d6faed004385c84"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "149a6d3cad925644",
+       "2b7caac608891f07"
+      ],
+      [
+       "dffd4ea113688a14",
+       "0df5ec2883332791"
+      ],
+      [
+       "15e973f27aa86a61",
+       "3701b70621157afe"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G1-054",
+    "level": 2,
+    "taskA": "copie:mouton",
+    "taskB": "copie:souris",
+    "points": [
+     {
+      "id": "copie-exacte",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "cursive-seyes",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "espaces-point",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "fr1-lit-sons-c-g-e-oi-eu-z",
+   "slug": "sons-c-qu-g-oi-eu-z-cp",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 5,
+     "title": "Le son « eu » : eu, œu",
+     "type": "G1-052",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "b ou d ? Je ne les confonds plus",
+     "type": "G1-051",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 8,
+     "title": "chat, chaton : la lettre que je n’entends pas",
+     "type": "G1-058",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 9,
+     "title": "Point, point d’interrogation, point d’exclamation",
+     "type": "G2-638",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    10
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "ceb1470e74e95c2b",
+       "c50a71ec2692d99c"
+      ],
+      [
+       "e1264fbf0d49d84a",
+       "54a2d7e0695a9535"
+      ],
+      [
+       "24e17291c38cbbb4",
+       "6cf5eac7f2867f5c"
+      ],
+      [
+       "6fae958ef5da9ae2",
+       "a6b8a48baee92daa"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·bd",
+       "·bd"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·s1",
+       "·s0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "0ee71837b066966f",
+       "0ceb0e98d77f16a9"
+      ],
+      [
+       "a78f5bddf69d9e2b",
+       "f5941690924019e8"
+      ],
+      [
+       "86cd95ba134b6d1d",
+       "f2b75089511dcb1e"
+      ],
+      [
+       "7263bcf63e2f8773",
+       "14b4a78d7b2c7cd1"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·bd",
+       "·bd"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·s1",
+       "·s0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr1-lit-sons-in-au-en-ai-c-g-doux",
+   "slug": "sons-in-ain-au-eau-en-ai-cp",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 5,
+     "title": "Le son « è » : ai, ei ; la lettre h",
+     "type": "G1-052",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 9,
+     "title": "s, c, g : je regarde les lettres d’à côté",
+     "type": "G1-056",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 10,
+     "title": "bra, cra, dra : deux consonnes qui se suivent",
+     "type": "G1-331",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 11,
+     "title": "Accent aigu, accent grave, accent circonflexe",
+     "type": "G1-059",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    12
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "02fe719a3d6c292c",
+       "c353f2c40d2a2841"
+      ],
+      [
+       "170634fc1d98a0f6",
+       "ddc74f6123ae2728"
+      ],
+      [
+       "8b14715b9cdee3af",
+       "bc4238d2695130f8"
+      ],
+      [
+       "4d3fc1e740817ad5",
+       "953964d8e0d20cd9"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·s",
+       "·g"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "·aigu",
+       "·grave"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ca8af9f080e1343d",
+       "8395c36cbc58f7f1"
+      ],
+      [
+       "daaa63652b87f009",
+       "d4403f475f6da043"
+      ],
+      [
+       "13a544aad89c26e7",
+       "1029daf0d83c9ec5"
+      ],
+      [
+       "7a8ad759b6ff9674",
+       "cc729ec29a7597eb"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·s",
+       "·g"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "·aigu",
+       "·grave"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr1-lit-nom-determinant-accords",
+   "slug": "nom-determinant-genre-et-nombre-cp",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Nom ou verbe ?",
+     "type": "G1-293",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "un ou une ? Le genre du nom",
+     "type": "G1-292",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "La chaîne d’accords : un petit chat, les petits chats",
+     "type": "G1-057",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "je, tu, il, elle, nous, vous",
+     "type": "G1-352",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "9b62021f8de0c7c2"
+      ],
+      [
+       "db60d708387c8016",
+       "0059a97940958b55"
+      ],
+      [
+       "a2ac93d31d5720fd",
+       "0d48aeec03305051"
+      ],
+      [
+       "94080348529521df"
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3
+      ]
+     ],
+     "kinds": [
+      [
+       "write 4"
+      ],
+      [
+       "write 2",
+       "write 2"
+      ],
+      [
+       "·acc",
+       "·acc"
+      ],
+      [
+       "choose 3"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -1583,35 +3039,50 @@
      "pages": 2,
      "cards": [
       [
-       "aa6cf460c7c0c99b"
+       "b75e5e65af59fadb"
       ],
       [
-       "7d6aec5dbb898f44"
+       "f190bdba6aae87a9",
+       "a159ff67ab7999f1"
       ],
       [
-       "faf2f484f5689c14"
+       "da2608feaa1ba5aa",
+       "d9721a123b6e0c97"
+      ],
+      [
+       "4fe7b8d0eec8ddb8"
       ]
      ],
      "pos": [
       [
-       6
+       null
       ],
       [
-       3
+       null,
+       null
       ],
       [
+       2,
        1
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
       [
-       "choose 1"
+       "write 4"
       ],
       [
-       "choose 1"
+       "write 2",
+       "write 2"
       ],
       [
-       "choose 1"
+       "·acc",
+       "·acc"
+      ],
+      [
+       "choose 3"
       ]
      ],
      "sizes": [
@@ -1619,6 +3090,11 @@
        0
       ],
       [
+       0,
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -1626,6 +3102,1327 @@
       ]
      ]
     }
+   }
+  },
+  {
+   "unit": "fr1-lit-sons-er-gn-ill-ail-ien",
+   "slug": "sons-er-gn-ill-ail-ien-ph-cp",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "soleil, travail, feuille : ail, eil, euil, ouil",
+     "type": "G1-052",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 9,
+     "title": "ou, on ou oi ?",
+     "type": "G1-380",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 10,
+     "title": "Je lis les mots longs syllabe par syllabe",
+     "type": "G1-326",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 12,
+     "title": "Écrire des mots sous la dictée",
+     "type": "G1-053",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    11
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0503b81cb01e312f",
+       "d63b6f71264bb455"
+      ],
+      [
+       "e7f1ee4e074d6649",
+       "f9e73bef63026573"
+      ],
+      [
+       "1d275a5a86ef4584",
+       "7e482badc1a9baaf"
+      ],
+      [
+       "51b7dc17a0880f22",
+       "cac110e9fed2885f",
+       "ac53fee89b3face8"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·ooo",
+       "·ooo"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "·un",
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "8dafe216264ebc56",
+       "709fc5cee3225208"
+      ],
+      [
+       "1cf811cc863e09cd",
+       "54a83611efe7b914"
+      ],
+      [
+       "a9179bc285336391",
+       "30aa272024464ef8"
+      ],
+      [
+       "1a3cd8940331b077",
+       "1f84dd824dab023f",
+       "9e68794cc1d9dadf"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·ooo",
+       "·ooo"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "·un",
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr1-lit-comprendre-des-histoires",
+   "slug": "comprendre-une-histoire-cp",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Il, elle : de qui parle-t-on ?",
+     "type": "G1-371",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Le texte ne le dit pas, mais je peux le deviner",
+     "type": "G1-887",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Je retourne au texte pour trouver la réponse",
+     "type": "G1-739",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Un mot que je ne connais pas : que faire ?",
+     "type": "G1-747",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b55bb159e3cd76cc",
+       "fc4481691f0b7103"
+      ],
+      [
+       "e2d48a4ebec7a827",
+       "0b29aae735b0c8bd"
+      ],
+      [
+       "5507c3c16dc45aa6",
+       "dce45c975f441567"
+      ],
+      [
+       "bb81fb9b2c5c2289",
+       "b10df1768090c4c0"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·p0",
+       "·p1"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e48c696d12553d5f",
+       "f22454ac762ef742"
+      ],
+      [
+       "5c34a5508db1d7af",
+       "d52413c9b6b82855"
+      ],
+      [
+       "c2a5cc625c672d9d",
+       "153b08856093657c"
+      ],
+      [
+       "d0aaa93b014f8ce2",
+       "567b7cf752e96dc6"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·p0",
+       "·p1"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr1-lit-vocabulaire",
+   "slug": "vocabulaire-cp-familles-contraires-synonymes-cp",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Je range les mots et j’explique pourquoi",
+     "type": "G2-651",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Les contraires",
+     "type": "G1-307",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "L’ordre alphabétique et le dictionnaire",
+     "type": "G1-262",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Un mot, deux sens",
+     "type": "G2-652",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8852d4c2e740e34d",
+       "9847bd376e678413"
+      ],
+      [
+       "ac01f4d6dcd161ec",
+       "bec638ad9b6c1844"
+      ],
+      [
+       "5403d36d897ddb73"
+      ],
+      [
+       "f0e8797b91525a6e",
+       "3779e2d4a0df6b30"
+      ]
+     ],
+     "pos": [
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "w w w w w w w w w w w w w w w w w w w w w w w w w w w ? w ? w ? w ?"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2cfbc849d2970102",
+       "fc872710629d0aba"
+      ],
+      [
+       "2037f77e849642c2",
+       "e483878d7ffb3e4c"
+      ],
+      [
+       "32058732968318a9"
+      ],
+      [
+       "a845da2b22e5120f",
+       "1892d11bb3409d44"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "w w w w w w w w w w w w w w w w w w w w w w w w w w w ? w ? w ? w ?"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr1-lit-lire-des-phrases",
+   "slug": "lire-et-construire-des-phrases-cp",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Vrai ou faux ? Je relis pour vérifier",
+     "type": "G1-341",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Le mot qui manque",
+     "type": "G1-350",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Qui ? Que ? Où ? Je comprends la question",
+     "type": "G1-353",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 8,
+     "title": "Je lis un mot écrit en cursive",
+     "type": "G2-387",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    6,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4a23640bd9654a58",
+       "be5ab6187bf7f5a0"
+      ],
+      [
+       "53c701448787687e",
+       "17b4607c1a0f2af4"
+      ],
+      [
+       "ee41271dd26e0030",
+       "6af9e08169687399"
+      ],
+      [
+       "db7c08ef4c6a29c3",
+       "c635f0abf3c24800"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·q1",
+       "·q0"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "59924d88c9471d27",
+       "3ce8e18af68ed5e0"
+      ],
+      [
+       "40dd4d2367b5fa9e",
+       "3dfb46e566a53b0f"
+      ],
+      [
+       "8330dfa9d9d35ca9",
+       "4d603a2c529ebefd"
+      ],
+      [
+       "85b176b31e926bfd",
+       "d9ffa057a89c59cf"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·q1",
+       "·q0"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr1-lit-verbe-et-phrase",
+   "slug": "verbe-et-phrase-etre-et-avoir-cp",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Hier, aujourd’hui, demain : le verbe change",
+     "type": "G1-061",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Le verbe être au présent",
+     "type": "G1-062",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Le verbe avoir au présent",
+     "type": "G1-062",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Il pleut. Il ne pleut pas. Quelle pluie !",
+     "type": "G1-063",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f6229e6c7c57e9d5",
+       "bc7cfe77784305a5"
+      ],
+      [
+       "1bc68c29c600b129",
+       "faf881f6123e8727"
+      ],
+      [
+       "8b15e9178cc03c7a",
+       "3799e6fde13081e9"
+      ],
+      [
+       "b1d2f9631e6cbc51",
+       "f52ffa568e2301d7"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·Demain",
+       "·En"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f35eb5174a8fa98c",
+       "87db2cdf4194cb8b"
+      ],
+      [
+       "cb1a14326b81e981",
+       "20539af689390987"
+      ],
+      [
+       "cc9afc3677993da7",
+       "f632d512b73b853d"
+      ],
+      [
+       "f2960f2fd3041401",
+       "09efcf50c2032ab8"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·Demain",
+       "·En"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr1-lit-ecrire-ses-textes",
+   "slug": "production-d-ecrit-cp-premiers-textes-cp",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Une liste, un petit mot pour la maison",
+     "type": "G1-741",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Mon histoire en trois images",
+     "type": "G1-750",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Je relis, je corrige, j’améliore",
+     "type": "G1-742",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e0a9280626e9c306",
+       "b6612e0fe6dca344"
+      ],
+      [
+       "c870c8ebfe67d079",
+       "3ce81718cab2df0a"
+      ],
+      [
+       "c3c1ba5a32480d37",
+       "1d6cbe1a330108cf"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·qui",
+       "·pour"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6d28f0b598042f5b",
+       "53102d0b6ac9bab3"
+      ],
+      [
+       "890842657c0de202",
+       "4d9c629a25b4cc47"
+      ],
+      [
+       "1376167a97b545af",
+       "0992fdf57aa65036"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·qui",
+       "·pour"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G1-708",
+    "level": 2,
+    "taskA": "phrase:cheval",
+    "taskB": "phrase:chien",
+    "points": [
+     {
+      "id": "phrase-sens",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sons",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "majuscule-point",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "fr1-lit-livres-poesie-parole",
+   "slug": "livres-poesies-et-prise-de-parole-cp",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Je m’écoute, je reformule, je progresse",
+     "type": "G2-731",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "À la bibliothèque : je choisis mon livre",
+     "type": "G2-663",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Mon carnet de lecteur : les livres de l’année",
+     "type": "G2-665",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "1a8e963384e9aed1",
+       "7a573182c8b62507"
+      ],
+      [
+       "5e72c7fa59b711e2",
+       "89593c9e5bfec895"
+      ],
+      [
+       "8845b4153a56b214",
+       "9c9ec494212984d9"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·r0",
+       "·r1"
+      ],
+      [
+       "·avis",
+       "·qui"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ba37eb03291760d9",
+       "262a02dfc1e8f32f"
+      ],
+      [
+       "e8eeb4de5c707a69",
+       "75f0cbb58d9d0fa6"
+      ],
+      [
+       "859f598cc1fdaeca",
+       "df491bc1c9dc5f13"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·r0",
+       "·r1"
+      ],
+      [
+       "·avis",
+       "·qui"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G1-692",
+    "level": 2,
+    "taskA": "poesie:classe",
+    "taskB": "poesie:libre",
+    "points": [
+     {
+      "id": "texte",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "voix",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "expression",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true
    }
   },
   {
@@ -1681,7 +4478,7 @@
        "984e6d549befda83"
       ],
       [
-       "44b4be418c126a54"
+       "a47bfbb0e2382114"
       ]
      ],
      "pos": [
@@ -1709,7 +4506,7 @@
        "w + ? = w"
       ],
       [
-       "w w w w, w w w w. w w w w w w w ? + ?"
+       "w w w w, w w w. w w w w w-⁠w-⁠w w w w ? = ? w"
       ]
      ],
      "sizes": [
@@ -1740,7 +4537,7 @@
        "47e19efe58796ad1"
       ],
       [
-       "b068304f0a024c6c"
+       "01d5cf31a78276f2"
       ]
      ],
      "pos": [
@@ -1768,7 +4565,7 @@
        "w + ? = w"
       ],
       [
-       "w w w w, w w w w. w w w w w w w ? + ?"
+       "w w w w, w w w. w w w w w-⁠w-⁠w w w w ? = ? w"
       ]
      ],
      "sizes": [
@@ -1805,7 +4602,7 @@
      "lesson": 3,
      "title": "Reconnaître et nommer les figures planes",
      "type": "G1-381",
-     "tasks": 1
+     "tasks": 3
     },
     {
      "part": 3,
@@ -1827,11 +4624,13 @@
        "39f61cda60b227f7"
       ],
       [
-       "7a1d104b00d2afba"
+       "b63cf2fda7d0a785",
+       "9b01997a56b87daf",
+       "73bbf323aa38fe69"
       ],
       [
-       "7a1aa084fe514dbf",
-       "51413087ab3d0a90"
+       "93e62d26b6a4baa1",
+       "d228abe7a25436de"
       ]
      ],
      "pos": [
@@ -1840,11 +4639,13 @@
        1
       ],
       [
-       3
+       1,
+       3,
+       0
       ],
       [
-       0,
-       1
+       1,
+       2
       ]
      ],
      "kinds": [
@@ -1853,6 +4654,8 @@
        "w w w"
       ],
       [
+       "choose 1",
+       "choose 1",
        "choose 1"
       ],
       [
@@ -1866,6 +4669,8 @@
        0
       ],
       [
+       0,
+       0,
        0
       ],
       [
@@ -1882,11 +4687,13 @@
        "34eae73ef1272471"
       ],
       [
-       "87f70abfd3b4e60c"
+       "37e8313651a3c96b",
+       "405b526296fb7ddd",
+       "36ece21b6cf59265"
       ],
       [
-       "1ec97359011ab63e",
-       "f68769b44562c77e"
+       "a3d665dcdfbcbac4",
+       "61a53d02fa83ebb7"
       ]
      ],
      "pos": [
@@ -1895,11 +4702,13 @@
        2
       ],
       [
+       2,
+       0,
        2
       ],
       [
-       2,
-       1
+       0,
+       2
       ]
      ],
      "kinds": [
@@ -1908,6 +4717,8 @@
        "w w w"
       ],
       [
+       "choose 1",
+       "choose 1",
        "choose 1"
       ],
       [
@@ -1921,6 +4732,8 @@
        0
       ],
       [
+       0,
+       0,
        0
       ],
       [
@@ -2111,7 +4924,7 @@
      "lesson": 3,
      "title": "Avancer et reculer sur la droite graduée",
      "type": "G1-116",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 3,
@@ -2125,7 +4938,7 @@
      "lesson": 5,
      "title": "Additionner trois nombres",
      "type": "G1-112",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -2140,13 +4953,15 @@
        "91c2c0cd8e56849f"
       ],
       [
-       "8db177e7bd1b615e"
+       "98e1efafe72139c7",
+       "88b298c838177575"
       ],
       [
        "bf18bffc8d370b8c"
       ],
       [
-       "3b6594b37ff3f8b1"
+       "fd84e26476902fd7",
+       "7e896fe7b109e8c0"
       ]
      ],
      "pos": [
@@ -2155,12 +4970,14 @@
        null
       ],
       [
+       null,
        null
       ],
       [
        null
       ],
       [
+       null,
        null
       ]
      ],
@@ -2170,13 +4987,15 @@
        "w w w + w = ?"
       ],
       [
-       "w w w w w w w w w w w → ?"
+       "w w w w w ?",
+       "w w w w w ?"
       ],
       [
        "w ? w"
       ],
       [
-       "+ + = ?"
+       "w + w + w = ?",
+       "w + w + w = ?"
       ]
      ],
      "sizes": [
@@ -2185,13 +5004,15 @@
        8
       ],
       [
+       20,
        20
       ],
       [
        20
       ],
       [
-       8
+       15,
+       12
       ]
      ]
     },
@@ -2203,13 +5024,15 @@
        "b3dfd80127d3ed5f"
       ],
       [
-       "034d92004ba08401"
+       "2d831b41962f958b",
+       "60cb2d961c96c529"
       ],
       [
        "80413c0348faec2b"
       ],
       [
-       "8f7e4b8646b88b7f"
+       "ff94d68c99c9d9fa",
+       "451242c5ab9f4804"
       ]
      ],
      "pos": [
@@ -2218,12 +5041,14 @@
        null
       ],
       [
+       null,
        null
       ],
       [
        null
       ],
       [
+       null,
        null
       ]
      ],
@@ -2233,13 +5058,15 @@
        "w w w + w = ?"
       ],
       [
-       "w w w w w w w w w w w → ?"
+       "w w w w w ?",
+       "w w w w w ?"
       ],
       [
        "w ? w"
       ],
       [
-       "+ + = ?"
+       "w + w + w = ?",
+       "w + w + w = ?"
       ]
      ],
      "sizes": [
@@ -2248,13 +5075,15 @@
        6
       ],
       [
+       20,
        20
       ],
       [
        20
       ],
       [
-       9
+       13,
+       14
       ]
      ]
     }
@@ -2295,18 +5124,18 @@
    ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 1,
      "cards": [
       [
        "4d61256351545b8e"
       ],
       [
-       "d850d4cc63b65065",
-       "851c626c8407fe48"
+       "f1c2a9e53085fad8",
+       "ee21790439e6e435"
       ],
       [
-       "4ee814b810c99b1d",
-       "b1270ad3bd365d1d"
+       "49bdd8135a3edbb6",
+       "1df18284e4a47acc"
       ]
      ],
      "pos": [
@@ -2340,28 +5169,28 @@
        20
       ],
       [
-       9,
-       7
+       13,
+       15
       ],
       [
-       9,
-       7
+       12,
+       11
       ]
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 1,
      "cards": [
       [
-       "9e139d9d18cb4669"
+       "44b8a205d57fdcb9"
       ],
       [
-       "78d17935e94e6f18",
-       "c7567a7a87cff221"
+       "c8008661e773fce0",
+       "13d72e6755df98c9"
       ],
       [
-       "47e19efe58796ad1",
-       "75326a230b1a494d"
+       "915b7435aeffb8f5",
+       "58dd56c114490853"
       ]
      ],
      "pos": [
@@ -2386,8 +5215,8 @@
        "w w w w + w = ? w + w = ? w − w = ? w − w = ?"
       ],
       [
-       "? − w = w",
-       "w + ? = w"
+       "w + ? = w",
+       "? − w = w"
       ]
      ],
      "sizes": [
@@ -2395,12 +5224,12 @@
        20
       ],
       [
-       9,
-       6
+       13,
+       15
       ],
       [
-       10,
-       8
+       12,
+       11
       ]
      ]
     }
@@ -2416,7 +5245,7 @@
      "lesson": 2,
      "title": "Mesurer sans trou ni chevauchement",
      "type": "G1-139",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 2,
@@ -2442,7 +5271,8 @@
      "pages": 2,
      "cards": [
       [
-       "e624410e8db7f05d"
+       "0dad7b3716d269b8",
+       "1c4ecb491fd3fa85"
       ],
       [
        "60b5f2b4e776592b"
@@ -2454,6 +5284,7 @@
      ],
      "pos": [
       [
+       null,
        null
       ],
       [
@@ -2466,7 +5297,8 @@
      ],
      "kinds": [
       [
-       "?"
+       "w w : ? w",
+       "w w : ? w"
       ],
       [
        "one"
@@ -2478,7 +5310,8 @@
      ],
      "sizes": [
       [
-       6
+       6,
+       7
       ],
       [
        30
@@ -2493,7 +5326,8 @@
      "pages": 2,
      "cards": [
       [
-       "25e935920668b53a"
+       "0dad7b3716d269b8",
+       "1c4ecb491fd3fa85"
       ],
       [
        "74b95f5ff90c2039"
@@ -2505,6 +5339,7 @@
      ],
      "pos": [
       [
+       null,
        null
       ],
       [
@@ -2517,7 +5352,8 @@
      ],
      "kinds": [
       [
-       "?"
+       "w w : ? w",
+       "w w : ? w"
       ],
       [
        "one"
@@ -2529,7 +5365,8 @@
      ],
      "sizes": [
       [
-       7
+       7,
+       6
       ],
       [
        30
@@ -2552,7 +5389,7 @@
      "lesson": 2,
      "title": "Dizaines et unités",
      "type": "G1-120",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 2,
@@ -2572,7 +5409,7 @@
      "part": 4,
      "lesson": 7,
      "title": "Comparer et ranger les nombres à deux chiffres",
-     "type": "G1-135",
+     "type": "G1-137",
      "tasks": 1
     }
    ],
@@ -2587,21 +5424,23 @@
      "pages": 2,
      "cards": [
       [
-       "e54159c9963c58ea"
+       "32acb900bc519988",
+       "ad7d6d28f3633bcb"
       ],
       [
        "f6716d7036b2e451"
       ],
       [
-       "c95a96d188fc68e2",
-       "ffdbfec4490974e6"
+       "bdc09769657001fd",
+       "5d402cb0999982f3"
       ],
       [
-       "7a1aaeeb1eb38a84"
+       "feb5bda8f1994c04"
       ]
      ],
      "pos": [
       [
+       null,
        null
       ],
       [
@@ -2617,14 +5456,15 @@
      ],
      "kinds": [
       [
+       "?",
        "?"
       ],
       [
        "w w w w w w w w w w w w w w w w w w w w w w w w w w w ? ? ?"
       ],
       [
-       "w w w w w ? ? ?",
-       "w w w w w ? ? ?"
+       "w w ? w ? ? w",
+       "w w ? ? w ? w"
       ],
       [
        "w ? w ? w ?"
@@ -2632,17 +5472,18 @@
      ],
      "sizes": [
       [
-       59
+       74,
+       96
       ],
       [
        70
       ],
       [
-       100,
+       74,
        90
       ],
       [
-       75
+       96
       ]
      ]
     },
@@ -2650,21 +5491,23 @@
      "pages": 2,
      "cards": [
       [
-       "b5ff4749d97eda1b"
+       "8a1234d33c6d05f8",
+       "25ce209aa11097d4"
       ],
       [
        "fd861165e601084a"
       ],
       [
-       "ae724a7f14cef203",
-       "7b67314da0318d50"
+       "589f5709f8e52506",
+       "00d2b1ad0ef5bc91"
       ],
       [
-       "62e80c3e700f4db8"
+       "997568c1bd59d5b4"
       ]
      ],
      "pos": [
       [
+       null,
        null
       ],
       [
@@ -2680,14 +5523,15 @@
      ],
      "kinds": [
       [
+       "?",
        "?"
       ],
       [
        "w w w w w w w w w w w w w w w w w w w w w w w w w w w ? ? ?"
       ],
       [
-       "w w w w w ? ? ?",
-       "w w w w w ? ? ?"
+       "w w ? ? w ? w",
+       "w w ? w ? ? w"
       ],
       [
        "w ? w ? w ?"
@@ -2695,17 +5539,18 @@
      ],
      "sizes": [
       [
-       62
+       92,
+       78
       ],
       [
        80
       ],
       [
-       90,
-       80
-      ],
-      [
+       80,
        76
+      ],
+      [
+       94
       ]
      ]
     }
@@ -2727,15 +5572,15 @@
      "part": 2,
      "lesson": 2,
      "title": "Compter toutes les pièces, comparer deux porte-monnaie",
-     "type": "G1-232",
-     "tasks": 1
+     "type": "G1-229",
+     "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
      "title": "Payer le prix exact",
      "type": "G2-472",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -2743,17 +5588,19 @@
    ],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
-       "92c3ae1d3f821370",
-       "ec5f52d6c6d1943f"
+       "0d69482ac5aaa3e3",
+       "8f9f3f4d4737777a"
       ],
       [
-       "afb40ef5d3e861e9"
+       "d7d324fe7576f00f",
+       "7c7811ac84d3580f"
       ],
       [
-       "4cdbb9c5c4904637"
+       "197577a1d90f2542",
+       "0d75e309ca1701eb"
       ]
      ],
      "pos": [
@@ -2762,49 +5609,57 @@
        null
       ],
       [
-       2
+       0,
+       1
       ],
       [
-       3
+       0,
+       0
       ]
      ],
      "kinds": [
       [
-       "w w w ? w",
-       "w w ? w"
+       "w € w € w € ? €",
+       "w € w € w € ? €"
       ],
       [
-       "w w ? w w w w w"
+       "choose 1",
+       "choose 1"
       ],
       [
+       "choose 3",
        "choose 3"
       ]
      ],
      "sizes": [
       [
        9,
-       6
+       13
       ],
       [
-       10
+       0,
+       0
       ],
       [
+       0,
        0
       ]
      ]
     },
     "B": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
-       "43c695950e24ed9d",
-       "851c626c8407fe48"
+       "c07e0cb4f0794842",
+       "fc883cdc7a043088"
       ],
       [
-       "54c96ecf2dfcee0a"
+       "bd33505ef30ea235",
+       "86f40ba766ccca28"
       ],
       [
-       "f03160bef79d1307"
+       "6f7156f594cc3e8f",
+       "390690f6491bc73d"
       ]
      ],
      "pos": [
@@ -2813,33 +5668,39 @@
        null
       ],
       [
-       2
+       1,
+       0
       ],
       [
+       1,
        0
       ]
      ],
      "kinds": [
       [
-       "w w w ? w",
-       "w w ? w"
+       "w € w € w € ? €",
+       "w € w € w € ? €"
       ],
       [
-       "w w ? w w w w w"
+       "choose 1",
+       "choose 1"
       ],
       [
+       "choose 3",
        "choose 3"
       ]
      ],
      "sizes": [
       [
-       8,
-       7
+       14,
+       8
       ],
       [
-       10
+       0,
+       0
       ],
       [
+       0,
        0
       ]
      ]
@@ -2870,7 +5731,7 @@
      "lesson": 8,
      "title": "Poser une addition en colonnes",
      "type": "G2-255",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -2885,15 +5746,16 @@
      "pages": 1,
      "cards": [
       [
-       "16904ac355c1dec4",
-       "9ae9695453baade2"
+       "a466776d2dbd5a11",
+       "18b0d34d3ab09f9d"
       ],
       [
-       "bcd936c56417ac91",
-       "49c0b10ab3f155a0"
+       "89cc883ba8b2f7c0",
+       "9406e8e83fceda9c"
       ],
       [
-       "0f15428991d524a2"
+       "e9290262947bd2cc",
+       "9cb70243e84440a0"
       ]
      ],
      "pos": [
@@ -2906,33 +5768,36 @@
        null
       ],
       [
-       0
+       null,
+       null
       ]
      ],
      "kinds": [
       [
-       "w − w = ?",
+       "w + w = ?",
        "w − w = ?"
       ],
       [
        "w − w = ?",
-       "w − w = ?"
+       "w + w = ?"
       ],
       [
-       "w w + w w ·0"
+       "w w + w w ? ? ?",
+       "w w + w w ? ? ?"
       ]
      ],
      "sizes": [
       [
-       64,
-       39
+       73,
+       86
       ],
       [
-       69,
-       47
+       58,
+       79
       ],
       [
-       6
+       8,
+       7
       ]
      ]
     },
@@ -2940,15 +5805,16 @@
      "pages": 1,
      "cards": [
       [
-       "146a2e4fd8c09a3e",
-       "8cc8ddbacbd1eb93"
+       "47e84e9e254a2eb4",
+       "c56bdb0c83ed8fca"
       ],
       [
-       "57f39d232b44c714",
-       "fd740a6eb872c90b"
+       "af16df86e90c6a53",
+       "9fc7a337bc438168"
       ],
       [
-       "f1f78b315b5e38a7"
+       "ae79dbcccf032ef7",
+       "cd34d3d73d37a089"
       ]
      ],
      "pos": [
@@ -2961,33 +5827,36 @@
        null
       ],
       [
-       0
+       null,
+       null
       ]
      ],
      "kinds": [
       [
        "w − w = ?",
+       "w + w = ?"
+      ],
+      [
+       "w + w = ?",
        "w − w = ?"
       ],
       [
-       "w − w = ?",
-       "w − w = ?"
-      ],
-      [
-       "w w + w w ·0"
+       "w w + w w ? ? ?",
+       "w w + w w ? ? ?"
       ]
      ],
      "sizes": [
       [
-       65,
-       41
+       95,
+       92
       ],
       [
-       67,
-       46
+       69,
+       79
       ],
       [
-       6
+       8,
+       8
       ]
      ]
     }
@@ -3017,7 +5886,7 @@
      "lesson": 4,
      "title": "Le schéma en barres",
      "type": "G1-448",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -3027,16 +5896,17 @@
    ],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
-       "4259d0b0647b9f54"
+       "5ed57064a061bd51"
       ],
       [
-       "2d4678ad938c818f"
+       "71128c179b78d7e2"
       ],
       [
-       "ab7ec421b2607971"
+       "a99808a9d0d4c33a",
+       "cc70cf634f7e4d18"
       ]
      ],
      "pos": [
@@ -3047,64 +5917,19 @@
        null
       ],
       [
+       null,
        null
       ]
      ],
      "kinds": [
       [
-       "w w w w. w w w w. w w w-⁠w-⁠w ? ?"
+       "w w w w. w w w w. w w'w w w-⁠w-⁠w ? = ? w"
       ],
       [
-       "w w w w w w w w w w. w w w w, w w w w w. w w w w w-⁠w-⁠w w w w w ? = ?"
+       "w w w w w w w w w w. w w w w, w w w w w. w w w w w-⁠w-⁠w w w w w ? = ? w"
       ],
       [
-       "? w w"
-      ]
-     ],
-     "sizes": [
-      [
-       8
-      ],
-      [
-       15
-      ],
-      [
-       80
-      ]
-     ]
-    },
-    "B": {
-     "pages": 1,
-     "cards": [
-      [
-       "21b1270c10f5cc76"
-      ],
-      [
-       "70ca890b3a2b987e"
-      ],
-      [
-       "2267187005bd1735"
-      ]
-     ],
-     "pos": [
-      [
-       null
-      ],
-      [
-       null
-      ],
-      [
-       null
-      ]
-     ],
-     "kinds": [
-      [
-       "w w w w. w w w w. w w w-⁠w-⁠w ? ?"
-      ],
-      [
-       "w w w w w w w w w w. w w w w, w w w w w. w w w w w-⁠w-⁠w w w w w ? = ?"
-      ],
-      [
+       "? w w",
        "? w w"
       ]
      ],
@@ -3113,10 +5938,62 @@
        9
       ],
       [
+       15
+      ],
+      [
+       80,
+       63
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "921d47b9b8da0da4"
+      ],
+      [
+       "fc4f3f435d36dad2"
+      ],
+      [
+       "cfc8e6bf15d3a6fc",
+       "c2b123ccd593af19"
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w. w w w w. w w w w w-⁠w-⁠w ? = ? w"
+      ],
+      [
+       "w w w w w w w w w w. w w w w, w w w w w. w w w w w-⁠w-⁠w w w w w ? = ? w"
+      ],
+      [
+       "? w w",
+       "? w w"
+      ]
+     ],
+     "sizes": [
+      [
+       10
+      ],
+      [
        16
       ],
       [
-       90
+       90,
+       56
       ]
      ]
     }
@@ -3165,7 +6042,7 @@
      "pages": 2,
      "cards": [
       [
-       "b32e1dcfa8ca7611"
+       "a176e06fbcc3e364"
       ],
       [
        "63a7bc6c7d90f087"
@@ -3193,7 +6070,7 @@
      ],
      "kinds": [
       [
-       "?"
+       "? w ? w"
       ],
       [
        "? ?"
@@ -3207,7 +6084,7 @@
      ],
      "sizes": [
       [
-       6
+       0
       ],
       [
        0
@@ -3224,7 +6101,7 @@
      "pages": 2,
      "cards": [
       [
-       "1127896a84728f55"
+       "5a5f2a311620f9ec"
       ],
       [
        "802da51627579ff5"
@@ -3252,7 +6129,7 @@
      ],
      "kinds": [
       [
-       "?"
+       "? w ? w"
       ],
       [
        "? ?"
@@ -3266,7 +6143,7 @@
      ],
      "sizes": [
       [
-       5
+       0
       ],
       [
        0
@@ -3328,12 +6205,12 @@
        "45278fd1c308d18f"
       ],
       [
-       "2c61e99c5109c341",
-       "5003c137f3845f4d"
+       "8750b02f68ae0bdb",
+       "2c1ce2474a438276"
       ],
       [
-       "1cf028c43b99b722",
-       "3dac45f0a89956ad"
+       "b4f5c02b0f3cfe9a",
+       "c1bcf4d6bf2022af"
       ]
      ],
      "pos": [
@@ -3362,8 +6239,8 @@
        "w − w = w − ? − ? = ? w w w w w"
       ],
       [
-       "w w w + w = ?",
-       "w w w + w = ?"
+       "w w w w : ?",
+       "w w w w : ?"
       ],
       [
        "w w w w + w = ? w + w = ? w − w = ? w − w = ?",
@@ -3379,12 +6256,12 @@
        20
       ],
       [
-       16,
-       10
+       14,
+       18
       ],
       [
-       16,
-       12
+       14,
+       10
       ]
      ]
     },
@@ -3399,12 +6276,12 @@
        "ca7d87b765f1dad9"
       ],
       [
-       "1175a6550d585ba1",
-       "91c2c0cd8e56849f"
+       "60ccd9ef5af3a2bf",
+       "088e63af9827a46d"
       ],
       [
        "007058a32bea892b",
-       "f488bcfb201d993a"
+       "984e6d549befda83"
       ]
      ],
      "pos": [
@@ -3433,8 +6310,8 @@
        "w − w = w − ? − ? = ? w w w w w"
       ],
       [
-       "w w w + w = ?",
-       "w w w + w = ?"
+       "w w w w : ?",
+       "w w w w : ?"
       ],
       [
        "w w w w + w = ? w + w = ? w − w = ? w − w = ?",
@@ -3450,12 +6327,12 @@
        20
       ],
       [
-       18,
-       8
+       16,
+       12
       ],
       [
        15,
-       13
+       10
       ]
      ]
     }
@@ -3471,7 +6348,7 @@
      "lesson": 3,
      "title": "Centaines, dizaines, unités",
      "type": "G2-222",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 2,
@@ -3499,7 +6376,7 @@
      "lesson": 9,
      "title": "Encadrer entre deux dizaines, arrondir",
      "type": "G2-346",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -3513,11 +6390,12 @@
      "pages": 2,
      "cards": [
       [
-       "27e084c081b4458f"
+       "2a4f5328ee6b52cc",
+       "a87c7c8cbe9615d4"
       ],
       [
-       "dfeae722ba061ee0",
-       "dd8ddacf8c7715f5"
+       "74368f8886634539",
+       "defd814e880110aa"
       ],
       [
        "be49cd3b8be51669",
@@ -3527,11 +6405,13 @@
        "9926f3c7a14d7a18"
       ],
       [
-       "2c53f4af7b6865a2"
+       "68a88b363f9f07c2",
+       "396d205236466692"
       ]
      ],
      "pos": [
       [
+       null,
        null
       ],
       [
@@ -3546,16 +6426,18 @@
        null
       ],
       [
+       null,
        null
       ]
      ],
      "kinds": [
       [
+       "?",
        "?"
       ],
       [
        "w + w + w = ?",
-       "w + w + w = ?"
+       "w = ? + ?"
       ],
       [
        "w < = > w",
@@ -3565,16 +6447,18 @@
        "w w w w w ? ?"
       ],
       [
-       "w ? w ? w ?"
+       "? w ?",
+       "? w ?"
       ]
      ],
      "sizes": [
       [
-       267
+       246,
+       305
       ],
       [
-       812,
-       453
+       645,
+       608
       ],
       [
        757,
@@ -3584,7 +6468,8 @@
        60
       ],
       [
-       813
+       50,
+       640
       ]
      ]
     },
@@ -3592,11 +6477,12 @@
      "pages": 2,
      "cards": [
       [
-       "fe8b3e842a694991"
+       "5c2a6cdeba6f6f87",
+       "028704e33638a117"
       ],
       [
-       "0b598ccc0320a580",
-       "dac8717c3c010a25"
+       "ea47c47f2e8acbc4",
+       "4cf5bf4f2e9ea8f6"
       ],
       [
        "48fc997bfe7cb9bf",
@@ -3606,11 +6492,13 @@
        "cc20a7b14b9ecaf5"
       ],
       [
-       "2c37298c2cc5590e"
+       "3ea21ef8b9947fda",
+       "37ad202b0947f7e3"
       ]
      ],
      "pos": [
       [
+       null,
        null
       ],
       [
@@ -3625,15 +6513,17 @@
        null
       ],
       [
+       null,
        null
       ]
      ],
      "kinds": [
       [
+       "?",
        "?"
       ],
       [
-       "w + w + w = ?",
+       "w = ? + ?",
        "w + w + w = ?"
       ],
       [
@@ -3644,16 +6534,18 @@
        "w w w w w ? ?"
       ],
       [
-       "w ? w ? w ?"
+       "? w ?",
+       "? w ?"
       ]
      ],
      "sizes": [
       [
-       311
+       354,
+       207
       ],
       [
-       718,
-       425
+       740,
+       372
       ],
       [
        871,
@@ -3663,7 +6555,8 @@
        60
       ],
       [
-       760
+       70,
+       460
       ]
      ]
     }
@@ -3733,8 +6626,8 @@
        "5fd75e71320aea17"
       ],
       [
-       "b8d3c473278a599d",
-       "cccb6efcbcce06f9"
+       "bdb4b6cc937ce1eb",
+       "67da14db26ee8117"
       ]
      ],
      "pos": [
@@ -3753,8 +6646,8 @@
        0
       ],
       [
-       0,
-       1
+       null,
+       null
       ]
      ],
      "kinds": [
@@ -3773,8 +6666,8 @@
        "choose 1"
       ],
       [
-       "w w − w w",
-       "w w − w w"
+       "w w + w w ? ? ?",
+       "w w − w w ? ?"
       ]
      ],
      "sizes": [
@@ -3793,8 +6686,8 @@
        57
       ],
       [
-       7,
-       9
+       8,
+       7
       ]
      ]
     },
@@ -3816,8 +6709,8 @@
        "cd41ec6be77b991f"
       ],
       [
-       "a1798e170b9859bc",
-       "ec8906bff4fbf626"
+       "a2055c6618bd8de7",
+       "993e9fdf3c26d5d8"
       ]
      ],
      "pos": [
@@ -3836,8 +6729,8 @@
        0
       ],
       [
-       1,
-       0
+       null,
+       null
       ]
      ],
      "kinds": [
@@ -3856,8 +6749,8 @@
        "choose 1"
       ],
       [
-       "w w − w w",
-       "w w − w w"
+       "w w − w w ? ?",
+       "w w + w w ? ? ?"
       ]
      ],
      "sizes": [
@@ -3876,8 +6769,8 @@
        56
       ],
       [
-       7,
-       9
+       9,
+       8
       ]
      ]
     }
@@ -3925,16 +6818,16 @@
      "pages": 2,
      "cards": [
       [
-       "9b4d30f4ae1fbf50"
+       "5a101ae769d94d2a"
       ],
       [
-       "5574cc6f253115a7"
+       "ffb71bc295ad21bc"
       ],
       [
        "50ffca514145a07b"
       ],
       [
-       "91705246692f14eb"
+       "a7916343c2731d27"
       ]
      ],
      "pos": [
@@ -3953,16 +6846,16 @@
      ],
      "kinds": [
       [
-       "w w w w w w w w. w w w w w. w, w w w w w w w. w w w w w ? = ?"
+       "w w w w w w w w. w w w w w. w w w w w w w. w w w w w-⁠w-⁠w w ? = ? w"
       ],
       [
-       "w w w w w w w w. w w w w. w, w w w w w w'w. w w w w w-⁠w w w'w w w ? = ?"
+       "w w w w w w w w. w w w w. w, w w w w. w w w w w-⁠w w w ? = ? w"
       ],
       [
        "w w w w. w w w w. w w w w-⁠w-⁠w w w w w w w w w ? w w ?"
       ],
       [
-       "write 8"
+       "w w w w w w w w. w w w w. w w w w w. w w'w w w-⁠w-⁠w w w w w ? w) = w) = ? w"
       ]
      ],
      "sizes": [
@@ -3976,7 +6869,7 @@
        13
       ],
       [
-       61
+       78
       ]
      ]
     },
@@ -3984,16 +6877,16 @@
      "pages": 2,
      "cards": [
       [
-       "8e34a70b801884d9"
+       "be01a88056d6ba2b"
       ],
       [
-       "033d51b2fd01acbe"
+       "ae88a2d96e85ddac"
       ],
       [
        "ceb81ff074b23609"
       ],
       [
-       "e10507b642020c34"
+       "00fc516e94a1884b"
       ]
      ],
      "pos": [
@@ -4012,16 +6905,16 @@
      ],
      "kinds": [
       [
-       "w w w w w w w w. w w w w w. w, w w w w w w w. w w w w w ? = ?"
+       "w w w w w w w w. w w w w w. w w w w w w w. w w w w w-⁠w-⁠w w ? = ? w"
       ],
       [
-       "w w w w w w w w. w w w w. w, w w w w w w'w. w w w w w-⁠w w w'w w w ? = ?"
+       "w w w w w w w w. w w w w. w, w w w w. w w w w w-⁠w w w ? = ? w"
       ],
       [
        "w w w w. w w w w. w w w w-⁠w-⁠w w w w w w w w w ? w w ?"
       ],
       [
-       "write 8"
+       "w w w w w w w w w. w w w w. w w w w w. w w w w w w-⁠w-⁠w w w w w ? w) = w) = ? w"
       ]
      ],
      "sizes": [
@@ -4035,7 +6928,7 @@
        12
       ],
       [
-       61
+       84
       ]
      ]
     }
@@ -4072,7 +6965,7 @@
      "lesson": 4,
      "title": "Opérations posées : révision",
      "type": "G2-259",
-     "tasks": 3
+     "tasks": 2
     }
    ],
    "notCovered": [],
@@ -4085,17 +6978,16 @@
        "ac0247a74230e9a8"
       ],
       [
-       "4c03b63a4555b3cc",
-       "fdd34d7899bdf745"
+       "f40ce59ae6a21cba",
+       "e278d5136ef3d925"
       ],
       [
-       "b5652f76b08c1e5d",
-       "c22a0573aec407b7"
+       "2d7afa6f76bf21ee",
+       "1664d04d0226863d"
       ],
       [
-       "39ff2cae9f0755e1",
-       "469f0441f1db1158",
-       "a051ea76143cdc46"
+       "80d2f5760ae24047",
+       "d4ce71a2cb2816f3"
       ]
      ],
      "pos": [
@@ -4112,9 +7004,8 @@
        null
       ],
       [
-       0,
-       1,
-       2
+       null,
+       null
       ]
      ],
      "kinds": [
@@ -4123,17 +7014,16 @@
        "? −w w +w ?"
       ],
       [
-       "w w w + w w w ? ? ? ·r1",
-       "w w w + w w w ? ? ? ·r2"
+       "w w w + w w w ? ? ? ?",
+       "w w w + w w w ? ? ? ?"
       ],
       [
-       "w w w − w w w ? ? ? ·0",
-       "w w w − w w w ? ? ? ·1"
+       "w w w − w w w ? ? ?",
+       "w w w − w w w ? ? ?"
       ],
       [
-       "w w w + w w w",
-       "w w w − w w w",
-       "w w w − w w w"
+       "w w w + w w w ? ? ? ?",
+       "w w w − w w w ? ? ?"
       ]
      ],
      "sizes": [
@@ -4150,9 +7040,8 @@
        7
       ],
       [
-       6,
-       9,
-       7
+       8,
+       8
       ]
      ]
     },
@@ -4164,17 +7053,16 @@
        "6028c6bdab6875c2"
       ],
       [
-       "1870b79c15ee910e",
-       "3fe695dae07034ca"
+       "7df53e3197d7d420",
+       "b2990658f8c6d826"
       ],
       [
-       "05230603cdf05e43",
-       "ace528968865b368"
+       "3d1a0e9513717a32",
+       "d808ba0e9a835d49"
       ],
       [
-       "c5fc09968cbca0bc",
-       "dea4aed3e2c7316f",
-       "c0f3060a9b2b9dc5"
+       "83a07fc46c3558c2",
+       "bfa9ca10744e8457"
       ]
      ],
      "pos": [
@@ -4191,9 +7079,8 @@
        null
       ],
       [
-       0,
-       0,
-       0
+       null,
+       null
       ]
      ],
      "kinds": [
@@ -4202,17 +7089,16 @@
        "? −w w +w ?"
       ],
       [
-       "w w w + w w w ? ? ? ·r1",
-       "w w w + w w w ? ? ? ·r2"
+       "w w w + w w w ? ? ? ?",
+       "w w w + w w w ? ? ? ?"
       ],
       [
-       "w w w − w w w ? ? ? ·0",
-       "w w w − w w w ? ? ? ·1"
+       "w w w − w w w ? ? ?",
+       "w w w − w w w ? ? ?"
       ],
       [
-       "w w w + w w w",
-       "w w w − w w w",
-       "w w w − w w w"
+       "w w w − w w w ? ? ?",
+       "w w w + w w w ? ? ? ?"
       ]
      ],
      "sizes": [
@@ -4221,17 +7107,16 @@
        609
       ],
       [
-       9,
+       8,
+       9
+      ],
+      [
+       7,
        8
       ],
       [
        8,
-       7
-      ],
-      [
-       6,
-       9,
-       7
+       9
       ]
      ]
     }
@@ -4247,7 +7132,7 @@
      "lesson": 1,
      "title": "Trier les figures selon leurs côtés",
      "type": "G2-241",
-     "tasks": 1
+     "tasks": 3
     },
     {
      "part": 2,
@@ -4258,6 +7143,13 @@
     },
     {
      "part": 3,
+     "lesson": 4,
+     "title": "Faces, arêtes et sommets",
+     "type": "G2-245",
+     "tasks": 2
+    },
+    {
+     "part": 4,
      "lesson": 5,
      "title": "Compter les cubes d’un assemblage",
      "type": "G3-346",
@@ -4266,7 +7158,6 @@
    ],
    "notCovered": [
     3,
-    4,
     6
    ],
    "forms": {
@@ -4274,22 +7165,34 @@
      "pages": 2,
      "cards": [
       [
-       "6c12accede9e8030"
+       "1ba140fc1b4c2da2",
+       "2a4ebb4ed63cd171",
+       "f75ff8fbd0471858"
       ],
       [
        "6607fe5da7a210e5"
       ],
       [
-       "2e603f09b2fb0867",
-       "120296c67ecce6ee"
+       "1ee2c4cb86e2d3f4",
+       "40d68e69751e8148"
+      ],
+      [
+       "a986cb9fde869a4c",
+       "349de87660d144da"
       ]
      ],
      "pos": [
       [
-       1
+       0,
+       1,
+       3
       ],
       [
        0
+      ],
+      [
+       null,
+       null
       ],
       [
        null,
@@ -4298,22 +7201,34 @@
      ],
      "kinds": [
       [
-       "w w w w w w w w w w w w"
+       "w w w w",
+       "w w w w",
+       "w w w w"
       ],
       [
        ""
       ],
       [
-       "?",
-       "?"
+       "? w ? w",
+       "? w ? w"
+      ],
+      [
+       "? w",
+       "? w"
       ]
      ],
      "sizes": [
       [
+       6,
+       6,
        6
       ],
       [
        0
+      ],
+      [
+       8,
+       12
       ],
       [
        12,
@@ -4325,22 +7240,34 @@
      "pages": 2,
      "cards": [
       [
-       "971e31b1f1e7ca2d"
+       "c0995ca520304bf8",
+       "820c823a8e2c8842",
+       "adc08d104bdf961a"
       ],
       [
        "9f40495d9b841e7e"
       ],
       [
-       "74cfdc22a0384da9",
-       "f265ff148f5cd129"
+       "1344759fb676937a",
+       "42cf77c859823814"
+      ],
+      [
+       "bfdac015bdd0d04d",
+       "7f15d43911cbb713"
       ]
      ],
      "pos": [
       [
-       0
+       2,
+       0,
+       1
       ],
       [
        2
+      ],
+      [
+       null,
+       null
       ],
       [
        null,
@@ -4349,26 +7276,38 @@
      ],
      "kinds": [
       [
-       "w w w w w w w w w w w w"
+       "w w w w",
+       "w w w w",
+       "w w w w"
       ],
       [
        ""
       ],
       [
-       "?",
-       "?"
+       "? w ? w",
+       "? w ? w"
+      ],
+      [
+       "? w",
+       "? w"
       ]
      ],
      "sizes": [
       [
+       6,
+       6,
        6
       ],
       [
        0
       ],
       [
-       10,
-       9
+       12,
+       8
+      ],
+      [
+       8,
+       12
       ]
      ]
     }
@@ -4405,7 +7344,7 @@
      "lesson": 7,
      "title": "Les tables de 2, de 5 et de 10",
      "type": "G3-364",
-     "tasks": 2
+     "tasks": 3
     },
     {
      "part": 5,
@@ -4425,21 +7364,22 @@
      "pages": 2,
      "cards": [
       [
-       "5003c137f3845f4d"
+       "11e408a6d635182e"
       ],
       [
        "574cd0961994a110"
       ],
       [
-       "408c9b6bb87ec0e2",
-       "6e0aee17251f7778"
+       "e5cec82e496fac90",
+       "0be87bd0382c2038"
       ],
       [
-       "e15d4870d353744a",
-       "a21c2f348ca7d2fc"
+       "a2408ada11841808",
+       "0b99a4d6e9dfc94d",
+       "1331d93d6d4fe86b"
       ],
       [
-       "54c96ecf2dfcee0a"
+       "24ad9bec1effb5a7"
       ]
      ],
      "pos": [
@@ -4455,6 +7395,7 @@
       ],
       [
        null,
+       null,
        null
       ],
       [
@@ -4463,40 +7404,42 @@
      ],
      "kinds": [
       [
-       "w + w = ?"
+       "w + w + w = ? w × w = ?"
       ],
       [
        "w × w"
       ],
       [
-       "w w w w w ? ? ?",
-       "w w w w w ? ? ?"
+       "w w ? ? w ? w",
+       "w w ? w ? ? w"
       ],
       [
-       "w × w = ? ·0",
-       "w × w = ? ·1"
+       "w × w = ?",
+       "w × w = ?",
+       "w × w = ?"
       ],
       [
-       "w ÷ w = ?"
+       "w w w : ?"
       ]
      ],
      "sizes": [
       [
-       10
+       12
       ],
       [
        5
       ],
       [
-       51,
-       36
+       24,
+       32
       ],
       [
        16,
-       35
+       35,
+       60
       ],
       [
-       10
+       4
       ]
      ]
     },
@@ -4504,21 +7447,22 @@
      "pages": 2,
      "cards": [
       [
-       "91c2c0cd8e56849f"
+       "53e582b43d8ba05c"
       ],
       [
        "957c46f0f5d3e4b4"
       ],
       [
-       "ef687aa46814de29",
-       "902536c09a4a724f"
+       "b32523c24c791530",
+       "54693865cdcdf77b"
       ],
       [
-       "729bec29d8c5b3b1",
-       "052d6a886cad0a44"
+       "eb2b43ba9ee773c9",
+       "339c92326d8f5675",
+       "33b8d454f7d8d123"
       ],
       [
-       "7a5902320e237034"
+       "2a5df3e7a7ddcd14"
       ]
      ],
      "pos": [
@@ -4534,6 +7478,7 @@
       ],
       [
        null,
+       null,
        null
       ],
       [
@@ -4542,40 +7487,42 @@
      ],
      "kinds": [
       [
-       "w + w = ?"
+       "w + w + w = ? w × w = ?"
       ],
       [
        "w × w"
       ],
       [
-       "w w w w w ? ? ?",
-       "w w w w w ? ? ?"
+       "w w ? w ? ? w",
+       "w w ? ? w ? w"
       ],
       [
-       "w × w = ? ·0",
-       "w × w = ? ·1"
+       "w × w = ?",
+       "w × w = ?",
+       "w × w = ?"
       ],
       [
-       "w ÷ w = ?"
+       "w w w : ?"
       ]
      ],
      "sizes": [
       [
-       8
+       15
       ],
       [
        5
       ],
       [
-       51,
-       36
+       36,
+       27
       ],
       [
-       18,
-       30
+       30,
+       40,
+       18
       ],
       [
-       9
+       5
       ]
      ]
     }
@@ -4588,32 +7535,44 @@
    "parts": [
     {
      "part": 1,
+     "lesson": 3,
+     "title": "Pair ou impair jusqu’à 100",
+     "type": "G2-351",
+     "tasks": 1
+    },
+    {
+     "part": 2,
      "lesson": 4,
      "title": "La moitié, le tiers, le quart d’une collection",
      "type": "G2-233",
      "tasks": 2
     },
     {
-     "part": 2,
+     "part": 3,
+     "lesson": 6,
+     "title": "Moitiés, tiers et quarts",
+     "type": "G2-228",
+     "tasks": 2
+    },
+    {
+     "part": 4,
      "lesson": 8,
      "title": "Nommer et colorier une fraction",
      "type": "G3-315",
      "tasks": 2
     },
     {
-     "part": 3,
+     "part": 5,
      "lesson": 9,
      "title": "Comparer des fractions",
      "type": "G3-319",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "notCovered": [
     1,
     2,
-    3,
     5,
-    6,
     7,
     10
    ],
@@ -4622,54 +7581,86 @@
      "pages": 2,
      "cards": [
       [
+       "99d6822e1ca9e66a"
+      ],
+      [
        "4b0398e694c04490",
        "350b9503cc33a63e"
+      ],
+      [
+       "ddcbe16484a8e167",
+       "753d491dd17f7648"
       ],
       [
        "55d41e6689f96135",
        "0fa5c0dd3b35e706"
       ],
       [
-       "a9a117ce842de56f"
+       "642cf0ac6e115032",
+       "e8a8bfa860345a1f"
       ]
      ],
      "pos": [
       [
-       null,
-       null
-      ],
-      [
-       null,
-       null
-      ],
-      [
        0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
       ]
      ],
      "kinds": [
       [
+       "w w w w"
+      ],
+      [
        "w w ?",
        "w w ?"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ],
       [
        "? ? ·1",
        "? ? ·0"
       ],
       [
-       "w w w w ·top"
+       "w w w w",
+       "w w w w"
       ]
      ],
      "sizes": [
       [
+       51
+      ],
+      [
        4,
        3
+      ],
+      [
+       0,
+       0
       ],
       [
        6,
        4
       ],
       [
-       6
+       5,
+       4
       ]
      ]
     },
@@ -4677,54 +7668,86 @@
      "pages": 2,
      "cards": [
       [
+       "bd4184a3c4c312ef"
+      ],
+      [
        "2763cc0dd652cb6f",
        "3fec5b8d1053d2ad"
+      ],
+      [
+       "136cccbd084d40d1",
+       "e0e82d90d4f4713e"
       ],
       [
        "c32006415df57646",
        "2359f9fc4edc1159"
       ],
       [
-       "375c1d94cd52d689"
+       "3a22675fc59b27f3",
+       "6d5dcfcc4d89b19b"
       ]
      ],
      "pos": [
       [
-       null,
-       null
-      ],
-      [
-       null,
-       null
-      ],
-      [
        1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
       ]
      ],
      "kinds": [
       [
+       "w w w w"
+      ],
+      [
        "w w ?",
        "w w ?"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ],
       [
        "? ? ·1",
        "? ? ·0"
       ],
       [
-       "w w w w ·top"
+       "w w w w",
+       "w w w w"
       ]
      ],
      "sizes": [
       [
+       72
+      ],
+      [
        4,
        2
+      ],
+      [
+       0,
+       0
       ],
       [
        4,
        3
       ],
       [
-       8
+       8,
+       6
       ]
      ]
     }
@@ -4769,7 +7792,7 @@
        "75fd244dfb246fac"
       ],
       [
-       "de3696713ec36ee1"
+       "aeebe2692b6cf8d8"
       ],
       [
        "b9569f86f0fbd5dc"
@@ -4793,7 +7816,7 @@
        "choose 1"
       ],
       [
-       "? = ? w ·compare-new"
+       "w w w w w w. w w w w w w. w w w w w w w w-⁠w w w ? = ? w"
       ],
       [
        "one"
@@ -4805,7 +7828,7 @@
        0
       ],
       [
-       18
+       92
       ],
       [
        450
@@ -4820,7 +7843,7 @@
        "059ad86378ea2d86"
       ],
       [
-       "b189fe65c1fe83eb"
+       "33227652e54bf7ed"
       ],
       [
        "29c998fb87175d95"
@@ -4844,7 +7867,7 @@
        "choose 1"
       ],
       [
-       "? = ? w ·compare-new"
+       "w w w w w w. w w w w w w. w w w w w w w w-⁠w w w ? = ? w"
       ],
       [
        "one"
@@ -4856,7 +7879,7 @@
        0
       ],
       [
-       19
+       85
       ],
       [
        400
@@ -4882,7 +7905,7 @@
      "lesson": 3,
      "title": "Et quart, et demie, moins le quart ?",
      "type": "G2-250",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 3,
@@ -4897,42 +7920,56 @@
      "title": "Problèmes de monnaie : le total",
      "type": "G2-291",
      "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Rendre la monnaie",
+     "type": "G2-293",
+     "tasks": 1
     }
    ],
    "notCovered": [
     1,
-    4,
-    7
+    4
    ],
    "forms": {
     "A": {
      "pages": 2,
      "cards": [
       [
-       "7441398ff0425817",
-       "4deac4fb7eda0d64"
+       "44545ac3e35ff1ff",
+       "40840d3713f7b547"
       ],
       [
-       "27a47d826dcd5bc9"
+       "8b2ab1949abdf6c7",
+       "e63edca409f52c83"
       ],
       [
-       "96396766b6908d59",
-       "36e71f7aae1616ca"
+       "3f997be1f1ca2d18",
+       "abde7ababe375a65"
       ],
       [
-       "f357f5a26ed2062f"
+       "65f6e0dc2f416253"
+      ],
+      [
+       "67b2e1dcfd280f2a"
       ]
      ],
      "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
       [
        null,
        null
       ],
       [
-       1
-      ],
-      [
-       null,
        null
       ],
       [
@@ -4941,18 +7978,22 @@
      ],
      "kinds": [
       [
-       "write 1",
-       "write 1"
+       "choose 1",
+       "choose 1"
       ],
       [
-       "one"
+       "choose 1",
+       "choose 1"
       ],
       [
-       "w w w w ? w",
-       "w w w ? w"
+       "w € w € w w ? € ? w",
+       "w € w w w w w w ? € ? w"
       ],
       [
-       "w w w w w w w w w . w w-⁠w w w w ? ? w ·0"
+       "w w w w €. w w w w € w w. w w-⁠w w w w ? ? € ? w"
+      ],
+      [
+       "w w w w w. w w w w w w w w. w w w ? w."
       ]
      ],
      "sizes": [
@@ -4961,14 +8002,18 @@
        0
       ],
       [
-       45
+       0,
+       0
       ],
       [
-       6,
-       5
+       50,
+       50
       ],
       [
-       65
+       50
+      ],
+      [
+       0
       ]
      ]
     },
@@ -4976,26 +8021,31 @@
      "pages": 2,
      "cards": [
       [
-       "b6452b65ff601978",
-       "111f4eeea6abc932"
+       "bb1e7296136a53ab",
+       "169dc9923694244e"
       ],
       [
-       "0fabd5b9b3708f8d"
+       "aa1d24ab5b3cf7b7",
+       "4265aa1d8fa769ea"
       ],
       [
-       "b8d3c473278a599d",
-       "4b0398e694c04490"
+       "fb66aebe484465bd",
+       "840ab9fecdf22f6c"
       ],
       [
-       "7b0fbc3b083a1786"
+       "d26d1cfac381af17"
+      ],
+      [
+       "9209adcec8d8fe1d"
       ]
      ],
      "pos": [
       [
-       null,
-       null
+       0,
+       0
       ],
       [
+       0,
        1
       ],
       [
@@ -5004,22 +8054,29 @@
       ],
       [
        null
+      ],
+      [
+       null
       ]
      ],
      "kinds": [
       [
-       "write 1",
-       "write 1"
+       "choose 1",
+       "choose 1"
       ],
       [
-       "one"
+       "choose 1",
+       "choose 1"
       ],
       [
-       "w w w w ? w",
-       "w w w ? w"
+       "w € w € w w w w ? € ? w",
+       "w € w w w w ? € ? w"
       ],
       [
-       "w w w w w w w w w . w w-⁠w w w w ? ? w ·0"
+       "w w-w w w €. w w w w € w w. w w-⁠w w w w ? ? € ? w"
+      ],
+      [
+       "w w w w w. w w w w w w w w. w w w ? w."
       ]
      ],
      "sizes": [
@@ -5028,14 +8085,18 @@
        0
       ],
       [
-       50
+       0,
+       0
       ],
       [
-       7,
-       4
+       40,
+       70
       ],
       [
-       60
+       20
+      ],
+      [
+       0
       ]
      ]
     }
@@ -5192,7 +8253,7 @@
      "lesson": 5,
      "title": "Arrondir à la centaine",
      "type": "G3-323",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -5202,112 +8263,120 @@
    ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 1,
      "cards": [
       [
-       "835c5073369fcdc3",
-       "2f3d13d83c1f683c"
+       "063be77dc0d27850",
+       "3d1fa441d7ea704d"
       ],
       [
-       "99b0d14f024ec533",
-       "f45e23ff2514e894"
+       "a3b75fcd47b139ed",
+       "88b843d2c7189186"
       ],
       [
-       "aaa714ecc092b044"
+       "b80cd5521499a5ca",
+       "5049e8e21a005eb6"
       ]
      ],
      "pos": [
       [
-       1,
-       2
+       null,
+       null
       ],
       [
        null,
        null
       ],
       [
+       0,
        1
       ]
      ],
      "kinds": [
       [
-       "w w < = > w w",
-       "w w < = > w w"
+       "write 1",
+       "write 1"
       ],
       [
-       "w w w w ? ? ? ·0",
-       "w w w w ? ? ? ·1"
+       "write 3",
+       "write 3"
       ],
       [
-       "w w w w"
+       "w w w",
+       "w w w"
       ]
      ],
      "sizes": [
       [
-       877,
-       620
+       0,
+       0
       ],
       [
-       96,
-       79
+       0,
+       0
       ],
       [
-       600
+       700,
+       300
       ]
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 1,
      "cards": [
       [
-       "fb60434d981dd519",
-       "dd67f2f3a1419ae8"
+       "1a5da9cd9b707558",
+       "457981cd082968e9"
       ],
       [
-       "2ae058ea6acdc90a",
-       "51810f1a176146c0"
+       "b3247c4cf8d4f8cf",
+       "f7e3b2b42b49f745"
       ],
       [
-       "b816156a88658342"
+       "2e35506a231427db",
+       "43eb4001c88df289"
       ]
      ],
      "pos": [
       [
-       0,
-       1
+       null,
+       null
       ],
       [
        null,
        null
       ],
       [
-       1
+       1,
+       0
       ]
      ],
      "kinds": [
       [
-       "w w < = > w w",
-       "w w < = > w w"
+       "write 1",
+       "write 1"
       ],
       [
-       "w w w w ? ? ? ·0",
-       "w w w w ? ? ? ·1"
+       "write 3",
+       "write 3"
       ],
       [
-       "w w w w"
+       "w w w",
+       "w w w"
       ]
      ],
      "sizes": [
       [
-       944,
-       713
+       0,
+       0
       ],
       [
-       114,
-       82
+       0,
+       0
       ],
       [
-       700
+       800,
+       500
       ]
      ]
     }
@@ -5323,14 +8392,14 @@
      "lesson": 1,
      "title": "Additions et soustractions posées avec retenue",
      "type": "G3-357",
-     "tasks": 3
+     "tasks": 2
     },
     {
      "part": 2,
      "lesson": 2,
      "title": "Soustractions posées avec des zéros",
      "type": "G3-362",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 3,
@@ -5344,7 +8413,7 @@
      "lesson": 5,
      "title": "Somme paire ou impaire ? Décider sans calculer",
      "type": "G3-386",
-     "tasks": 1
+     "tasks": 3
     }
    ],
    "notCovered": [
@@ -5355,23 +8424,28 @@
      "pages": 2,
      "cards": [
       [
-       "082ae00e13b1799f",
-       "0e88faafad76c214",
-       "b336208f9c7ffb70"
+       "2c0e157c7460cb5f",
+       "01f8edd6cd2041bb"
       ],
       [
-       "208bec9b6cabb1e2"
+       "ccf51174340da1e6",
+       "f6eff2d0ffc09665"
       ],
       [
-       "fa034deb1b6ae1f8"
+       "ca06d0302a17d121"
       ],
       [
-       "8ba42b7d31e33118"
+       "8e82be4805687ee7",
+       "a4dd0dde94029a3e",
+       "784bb9da386f9835"
       ]
      ],
      "pos": [
       [
        null,
+       null
+      ],
+      [
        null,
        null
       ],
@@ -5379,42 +8453,45 @@
        null
       ],
       [
-       null
-      ],
-      [
+       1,
+       0,
        1
       ]
      ],
      "kinds": [
       [
-       "w w + w w ? ? ? ·r2",
-       "w w + w w ? ? ? ·r2",
-       "w w + w w ? ? ? ·r1"
+       "w w w + w w w ? ? ? ?",
+       "w w w + w w w ? ? ? ?"
       ],
       [
-       "w w w − w w w ? ? ? ·r1"
+       "w w w − w w w ? ? ?",
+       "w w w − w w w ? ? ?"
       ],
       [
        "w + w w + ?"
       ],
       [
-       "choose 3"
+       "choose 1",
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
       [
        8,
-       9,
-       6
+       9
       ],
       [
+       8,
        8
       ],
       [
-       14
+       40
       ],
       [
-       39
+       393,
+       305,
+       156
       ]
      ]
     },
@@ -5422,23 +8499,28 @@
      "pages": 2,
      "cards": [
       [
-       "880e5a7a9ddaa0f9",
-       "a3078fc8413201d1",
-       "0b4f186292dad979"
+       "e9ad8ea6fc3d1d6c",
+       "4854aa930e45fefa"
       ],
       [
-       "874b87d3f1857599"
+       "04fbbd2f7cb7b5ff",
+       "61fe4f2824a4e0b6"
       ],
       [
-       "67989801701f6660"
+       "413b92afb7659411"
       ],
       [
-       "4de901540aeb9eff"
+       "51eee960d3225163",
+       "b0f79e99f7274894",
+       "cd6eacacfca4c694"
       ]
      ],
      "pos": [
       [
        null,
+       null
+      ],
+      [
        null,
        null
       ],
@@ -5446,42 +8528,45 @@
        null
       ],
       [
-       null
-      ],
-      [
-       0
+       0,
+       1,
+       1
       ]
      ],
      "kinds": [
       [
-       "w w + w w ? ? ? ·r2",
-       "w w + w w ? ? ? ·r2",
-       "w w + w w ? ? ? ·r1"
+       "w w w + w w w ? ? ? ?",
+       "w w w + w w w ? ? ? ?"
       ],
       [
-       "w w w − w w w ? ? ? ·r1"
+       "w w w − w w w ? ? ?",
+       "w w w − w w w ? ? ?"
       ],
       [
        "w + w w + ?"
       ],
       [
-       "choose 3"
+       "choose 1",
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
       [
-       8,
        9,
-       6
+       9
       ],
       [
-       8
+       8,
+       7
       ],
       [
-       15
+       50
       ],
       [
-       39
+       241,
+       383,
+       393
       ]
      ]
     }
@@ -5512,18 +8597,24 @@
      "title": "Multiplier par 10 et par des dizaines entières",
      "type": "G3-491",
      "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 8,
+     "title": "Décomposer une multiplication difficile",
+     "type": "G3-483",
+     "tasks": 1
     }
    ],
    "notCovered": [
     1,
     2,
     5,
-    6,
-    8
+    6
    ],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "716b4ccc110c6c72",
@@ -5536,6 +8627,9 @@
       [
        "c109f5c836c0946f",
        "34ad0fc31aaf91c7"
+      ],
+      [
+       "3b3d44cef1a8c367"
       ]
      ],
      "pos": [
@@ -5549,6 +8643,9 @@
       ],
       [
        null,
+       null
+      ],
+      [
        null
       ]
      ],
@@ -5564,6 +8661,9 @@
       [
        "w × w = w × w w = w w × w =",
        "w × w = w × w w = w w × w ="
+      ],
+      [
+       "w × w = ? w × w = ? w × w = ?"
       ]
      ],
      "sizes": [
@@ -5578,11 +8678,14 @@
       [
        70,
        50
+      ],
+      [
+       92
       ]
      ]
     },
     "B": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "acc93510c6a7f104",
@@ -5593,8 +8696,11 @@
        "1396fd3512275ffc"
       ],
       [
-       "c4908a5bbc3ce745",
-       "87466f2edf9e46ff"
+       "29700bb7f3d9f99a",
+       "7b61c9f1de820f8b"
+      ],
+      [
+       "7ff63f495b6a6de5"
       ]
      ],
      "pos": [
@@ -5608,6 +8714,9 @@
       ],
       [
        null,
+       null
+      ],
+      [
        null
       ]
      ],
@@ -5623,6 +8732,9 @@
       [
        "w × w = w × w w = w w × w =",
        "w × w = w × w w = w w × w ="
+      ],
+      [
+       "w × w = ? w × w = ? w × w = ?"
       ]
      ],
      "sizes": [
@@ -5635,8 +8747,11 @@
        63
       ],
       [
-       80,
-       40
+       70,
+       50
+      ],
+      [
+       78
       ]
      ]
     }
@@ -5815,31 +8930,37 @@
    "parts": [
     {
      "part": 1,
+     "lesson": 1,
+     "title": "Problèmes de multiplication et de division en images",
+     "type": "G3-371",
+     "tasks": 1
+    },
+    {
+     "part": 2,
      "lesson": 3,
      "title": "Problèmes en deux étapes jusqu’à 1 000",
      "type": "G3-485",
      "tasks": 1
     },
     {
-     "part": 2,
+     "part": 3,
      "lesson": 4,
      "title": "Problèmes en deux étapes : multiplier et diviser",
      "type": "G3-486",
      "tasks": 1
     },
     {
-     "part": 3,
-     "lesson": 7,
-     "title": "Chaque image vaut 5",
-     "type": "G3-333",
+     "part": 4,
+     "lesson": 6,
+     "title": "Diagrammes en barres : l’échelle de 5 en 5",
+     "type": "G3-332",
      "tasks": 1
     }
    ],
    "notCovered": [
-    1,
     2,
     5,
-    6,
+    7,
     8
    ],
    "forms": {
@@ -5847,16 +8968,22 @@
      "pages": 2,
      "cards": [
       [
-       "4b30fd733f11b836"
+       "f6105f1a26c38781"
       ],
       [
-       "e9ddafbc73b895e3"
+       "537a89cdd1345f37"
       ],
       [
-       "cc8dcdd4195ddaae"
+       "b162c3d7fcca40b3"
+      ],
+      [
+       "132d5d04d04b8229"
       ]
      ],
      "pos": [
+      [
+       null
+      ],
       [
        null
       ],
@@ -5869,24 +8996,30 @@
      ],
      "kinds": [
       [
-       "write 8"
+       "w w w w w. w w'w w w-⁠w-⁠w w w w ? = ? w"
       ],
       [
-       "write 8"
+       "w w w w w. w w w w w w w. w w w w w w. w w'w w w w-⁠w-⁠w w ? w) = w) = ? w"
       ],
       [
-       "= w = ? = ?"
+       "w w w w w w w w w w w w w w w. w w w w w w w w w w. w w w w w w-⁠w ? w) = w) = ? w"
+      ],
+      [
+       "w w w w w w w w w w w w w w w w w w-⁠w-⁠w w w w w w ? ? w"
       ]
      ],
      "sizes": [
       [
+       42
+      ],
+      [
        627
       ],
       [
-       29
+       0
       ],
       [
-       30
+       0
       ]
      ]
     },
@@ -5894,16 +9027,22 @@
      "pages": 2,
      "cards": [
       [
-       "c62069c9ad833421"
+       "5fb16321a757e57f"
       ],
       [
-       "480abef31f66b894"
+       "1b3501d96fbaa570"
       ],
       [
-       "45671b4a5ab69c53"
+       "d9963b5c668b993c"
+      ],
+      [
+       "d32e637f2e02a7c0"
       ]
      ],
      "pos": [
+      [
+       null
+      ],
       [
        null
       ],
@@ -5916,24 +9055,30 @@
      ],
      "kinds": [
       [
-       "write 8"
+       "w w w w w. w w w w w-⁠w-⁠w w w w ? = ? w"
       ],
       [
-       "write 8"
+       "w w w w w. w w w w. w w w w w. w w w w-⁠w-⁠w w w w ? w) = w) = ? w"
       ],
       [
-       "= w = ? = ?"
+       "w w w w w w w w w w. w w w w w w w w, w w w w. w w w w w-⁠w-⁠w w w w ? w) = w) = ? w"
+      ],
+      [
+       "w w w w w w w w w w w w w w w w w w-⁠w-⁠w w w w w w ? ? w"
       ]
      ],
      "sizes": [
       [
-       561
+       48
       ],
       [
-       29
+       548
       ],
       [
-       35
+       0
+      ],
+      [
+       0
       ]
      ]
     }
@@ -5963,7 +9108,7 @@
      "lesson": 5,
      "title": "Combien de temps est passé ?",
      "type": "G3-344",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 4,
@@ -5986,11 +9131,12 @@
        "a8d1d59c7f835ac4"
       ],
       [
-       "cf594a25c479a514",
-       "13a5dfe4588d0726"
+       "b66881cafe35cdd2",
+       "981b5a9ff7111924"
       ],
       [
-       "c587db73cbbabfd8"
+       "efdbcdec74293692",
+       "cd8e5bbe19eefb38"
       ],
       [
        "621eb55beae647c1"
@@ -6002,10 +9148,11 @@
        1
       ],
       [
-       null,
-       null
+       0,
+       0
       ],
       [
+       null,
        null
       ],
       [
@@ -6018,11 +9165,12 @@
        "choose 1 ·1"
       ],
       [
-       "write 1",
-       "write 1"
+       "choose 1",
+       "choose 1"
       ],
       [
-       "w w w w w w w w w w w w → w w w w w w w w w w w w ?"
+       "w w w → w w w ? w",
+       "w w w → w w w ? w ? w"
       ],
       [
        "write 1 ·1"
@@ -6038,7 +9186,8 @@
        0
       ],
       [
-       12
+       55,
+       45
       ],
       [
        0
@@ -6053,11 +9202,12 @@
        "d49ad4d4835f9722"
       ],
       [
-       "a6c8fa0447f87d40",
-       "0268b38e7235d007"
+       "fee28fcc6ff93645",
+       "657e3327db3590df"
       ],
       [
-       "ccc4a18fc58ca37d"
+       "32c584b2ce54749f",
+       "6861c46c0014a0f2"
       ],
       [
        "3d19f4f15e1a88c6"
@@ -6069,10 +9219,11 @@
        2
       ],
       [
-       null,
-       null
+       0,
+       0
       ],
       [
+       null,
        null
       ],
       [
@@ -6085,11 +9236,12 @@
        "choose 1 ·1"
       ],
       [
-       "write 1",
-       "write 1"
+       "choose 1",
+       "choose 1"
       ],
       [
-       "w w w w w w w w w w w w → w w w w w w w w w w w w ?"
+       "w w w → w w w ? w ? w",
+       "w w w → w w w ? w"
       ],
       [
        "write 1 ·1"
@@ -6105,7 +9257,8 @@
        0
       ],
       [
-       12
+       45,
+       55
       ],
       [
        0
@@ -6124,7 +9277,7 @@
      "lesson": 1,
      "title": "Lire un thermomètre",
      "type": "G3-345",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 2,
@@ -6139,10 +9292,16 @@
      "title": "Lire le verre doseur en décilitres",
      "type": "G2-503",
      "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Problèmes de monnaie : trois articles",
+     "type": "G2-292",
+     "tasks": 1
     }
    ],
    "notCovered": [
-    4,
     5
    ],
    "forms": {
@@ -6150,16 +9309,24 @@
      "pages": 2,
      "cards": [
       [
-       "7470e0f9c4b72854"
+       "5f19617dcc55df86",
+       "8404f155428a753e"
       ],
       [
        "13185f357dad93f0"
       ],
       [
        "38d3f90b01e97388"
+      ],
+      [
+       "baa28c42f4adae14"
       ]
      ],
      "pos": [
+      [
+       null,
+       null
+      ],
       [
        null
       ],
@@ -6172,17 +9339,22 @@
      ],
      "kinds": [
       [
-       "°w w w w w w w w w w ? °w"
+       "w w w w w ? °w",
+       "w w w w w ? °w"
       ],
       [
        "w w w w w ? w"
       ],
       [
        "w w w w w w ? w"
+      ],
+      [
+       "w w w w w w € w w w w w w w € w w. w w-⁠w-⁠w w w ? ? € ? w"
       ]
      ],
      "sizes": [
       [
+       40,
        40
       ],
       [
@@ -6190,6 +9362,9 @@
       ],
       [
        10
+      ],
+      [
+       80
       ]
      ]
     },
@@ -6197,16 +9372,24 @@
      "pages": 2,
      "cards": [
       [
-       "f9972d0ed73c3f3a"
+       "86009cba60d535e7",
+       "b20a6ccd50747a0d"
       ],
       [
        "02ee506f3839ff2a"
       ],
       [
        "5635a08f66e6cbb3"
+      ],
+      [
+       "9b61d5e48dccb960"
       ]
      ],
      "pos": [
+      [
+       null,
+       null
+      ],
       [
        null
       ],
@@ -6219,17 +9402,22 @@
      ],
      "kinds": [
       [
-       "°w w w w w w w w w w ? °w"
+       "w w w w w ? °w",
+       "w w w w w ? °w"
       ],
       [
        "w w w w w ? w"
       ],
       [
        "w w w w w w ? w"
+      ],
+      [
+       "w w w w w w € w w w w w w w € w w. w w-⁠w-⁠w w w ? ? € ? w"
       ]
      ],
      "sizes": [
       [
+       40,
        40
       ],
       [
@@ -6237,6 +9425,9 @@
       ],
       [
        10
+      ],
+      [
+       90
       ]
      ]
     }
@@ -6282,8 +9473,8 @@
      "pages": 2,
      "cards": [
       [
-       "85bbe9ae4fe11e0e",
-       "e6439d3beccb9bd9"
+       "daa8a826c7b8e1f5",
+       "7406c29281057b91"
       ],
       [
        "ca87bdfbe14f0ac1"
@@ -6312,8 +9503,8 @@
      ],
      "kinds": [
       [
-       "?",
-       "?"
+       "w : ? w",
+       "w : ? w"
       ],
       [
        "=?"
@@ -6327,7 +9518,7 @@
      ],
      "sizes": [
       [
-       24,
+       16,
        16
       ],
       [
@@ -6345,8 +9536,8 @@
      "pages": 2,
      "cards": [
       [
-       "6fdeb69f46e00718",
-       "1f1ab2f39918ac75"
+       "daa8a826c7b8e1f5",
+       "7406c29281057b91"
       ],
       [
        "52fafc7ed6973634"
@@ -6375,8 +9566,8 @@
      ],
      "kinds": [
       [
-       "?",
-       "?"
+       "w : ? w",
+       "w : ? w"
       ],
       [
        "=?"
@@ -6390,8 +9581,8 @@
      ],
      "sizes": [
       [
-       20,
-       14
+       16,
+       18
       ],
       [
        0
@@ -6415,8 +9606,8 @@
      "part": 1,
      "lesson": 1,
      "title": "Axe de symétrie ou pas ?",
-     "type": "G2-248",
-     "tasks": 1
+     "type": "G2-247",
+     "tasks": 2
     },
     {
      "part": 2,
@@ -6448,7 +9639,8 @@
      "pages": 2,
      "cards": [
       [
-       "f4d69b504eacbd19"
+       "98bcb5afadc0b8bb",
+       "d495ac87a0c876dc"
       ],
       [
        "69b2270f0e22bc41"
@@ -6464,7 +9656,8 @@
      ],
      "pos": [
       [
-       2
+       2,
+       0
       ],
       [
        23
@@ -6480,7 +9673,8 @@
      ],
      "kinds": [
       [
-       ""
+       "choose 1",
+       "choose 1"
       ],
       [
        "w"
@@ -6496,6 +9690,7 @@
      ],
      "sizes": [
       [
+       0,
        0
       ],
       [
@@ -6515,7 +9710,8 @@
      "pages": 2,
      "cards": [
       [
-       "f90dd40aad394152"
+       "e14522bb0cf40d33",
+       "2f519d6e7386394a"
       ],
       [
        "9242ba98da923e29"
@@ -6531,6 +9727,7 @@
      ],
      "pos": [
       [
+       1,
        3
       ],
       [
@@ -6547,7 +9744,8 @@
      ],
      "kinds": [
       [
-       ""
+       "choose 1",
+       "choose 1"
       ],
       [
        "w"
@@ -6563,6 +9761,7 @@
      ],
      "sizes": [
       [
+       0,
        0
       ],
       [
@@ -6625,11 +9824,11 @@
        "cb3b15750a6084ee"
       ],
       [
-       "0812b247db3800ac",
-       "e3d524e30cad08ca"
+       "3c5227592d828543",
+       "b833d39a9b14f86f"
       ],
       [
-       "22ad517a77a6cee8"
+       "c3c555c8334fa4a1"
       ],
       [
        "dcc193f9258c5da2"
@@ -6655,11 +9854,11 @@
        "w w w w w w w w"
       ],
       [
-       "w w ? ?",
-       "w w ? ?"
+       "? ? w w",
+       "? ? w w"
       ],
       [
-       "w w½ w w½ w w½ w w½ → ? w → ? w½ → ?"
+       "? + w w ? + w w w w w w w w"
       ],
       [
        "write 3"
@@ -6670,8 +9869,8 @@
        4
       ],
       [
-       6,
-       4
+       4,
+       6
       ],
       [
        5
@@ -6688,11 +9887,11 @@
        "a95ff22b46fc560f"
       ],
       [
-       "3e92ec5e623e0a8d",
-       "c498939f38dddda0"
+       "1a46edd886eecb95",
+       "22b6880b5778cabe"
       ],
       [
-       "525fbdcc54f8f152"
+       "46e599b9ac8c6d71"
       ],
       [
        "93b13d7f6a029f44"
@@ -6718,11 +9917,11 @@
        "w w w w w w w w"
       ],
       [
-       "w w ? ?",
-       "w w ? ?"
+       "? ? w w",
+       "? ? w w"
       ],
       [
-       "w w½ w w½ w w½ w w½ → ? w → ? w½ → ?"
+       "? + w w ? + w w w w w w w w"
       ],
       [
        "write 3"
@@ -6733,8 +9932,8 @@
        4
       ],
       [
-       8,
-       3
+       3,
+       8
       ],
       [
        5
@@ -6770,7 +9969,7 @@
      "lesson": 3,
      "title": "Ombres et images cachées",
      "type": "K-069",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -6789,7 +9988,8 @@
        "6a53d72bf3f8dbe0"
       ],
       [
-       "34f62f2e388d816d"
+       "34f62f2e388d816d",
+       "ad2ee4ef6ea70187"
       ]
      ],
      "pos": [
@@ -6802,7 +10002,8 @@
        1
       ],
       [
-       2
+       2,
+       1
       ]
      ],
      "kinds": [
@@ -6815,6 +10016,7 @@
        "one"
       ],
       [
+       "",
        ""
       ]
      ],
@@ -6828,6 +10030,7 @@
        0
       ],
       [
+       0,
        0
       ]
      ]
@@ -6844,7 +10047,8 @@
        "dc69fe43eeec2fe0"
       ],
       [
-       "7c3c91ecfe7cbe2d"
+       "7c3c91ecfe7cbe2d",
+       "c58ceb3fbe5356a8"
       ]
      ],
      "pos": [
@@ -6857,7 +10061,8 @@
        1
       ],
       [
-       1
+       1,
+       0
       ]
      ],
      "kinds": [
@@ -6870,6 +10075,7 @@
        "one"
       ],
       [
+       "",
        ""
       ]
      ],
@@ -6883,6 +10089,7 @@
        0
       ],
       [
+       0,
        0
       ]
      ]
@@ -6931,8 +10138,8 @@
        "4e677dbfed696bef"
       ],
       [
-       "a5bd0d1ebc9c8edc",
-       "33570c6112cc79fa"
+       "f0032989fa96c631",
+       "b1ef4b04c0ee6c05"
       ]
      ],
      "pos": [
@@ -6944,7 +10151,7 @@
       ],
       [
        2,
-       0
+       1
       ]
      ],
      "kinds": [
@@ -6955,8 +10162,8 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -6982,8 +10189,8 @@
        "5a5b39171012dae9"
       ],
       [
-       "95927957dbad6225",
-       "49d42afd8473a376"
+       "49d42afd8473a376",
+       "ea3047f42cdbe90e"
       ]
      ],
      "pos": [
@@ -6994,8 +10201,8 @@
        2
       ],
       [
-       2,
-       1
+       1,
+       0
       ]
      ],
      "kinds": [
@@ -7006,8 +10213,8 @@
        "one"
       ],
       [
-       "one",
-       "one"
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -7063,7 +10270,7 @@
        "6a46f61caa4b9835"
       ],
       [
-       "9e1c289282b7e289"
+       "120fb9a9a80d094f"
       ],
       [
        "a6789d3d3c81e1d2",
@@ -7114,7 +10321,7 @@
        "e737436e8a0df3fd"
       ],
       [
-       "523af4a1d4c88409"
+       "49fd0afb5c099926"
       ],
       [
        "7fc9b0f21085931a",
@@ -7195,12 +10402,12 @@
      "pages": 2,
      "cards": [
       [
-       "ad751cfc6e5a22f4",
-       "a1cf40bf829ef327"
+       "93fec194eb4feb05",
+       "46b2972812b6e42f"
       ],
       [
        "1e2ceb53adc9837f",
-       "bc9ed4414d6904a4"
+       "eec284177106fb3f"
       ],
       [
        "c9c6fc33721b460a",
@@ -7254,8 +10461,8 @@
      "pages": 2,
      "cards": [
       [
-       "703b63077d64e464",
-       "61e7c7c0288f5df3"
+       "b131c33a776dd59d",
+       "20f1f5e7403a9d10"
       ],
       [
        "7f91e2c225d2d01e",

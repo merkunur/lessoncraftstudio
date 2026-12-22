@@ -14,12 +14,15 @@ function frac(a, b, calc, fs = 20) {
   const part = (s) => { const m = /^\[(.*)\]$/.exec(s); return m ? X.ans(m[1], { w: Math.max(38, 22 + m[1].length * 11), h: 30, calc, keyText: m[1] }) : `<span class="fr-t" data-fr-glued="1" style="font-size:${fs}px;line-height:${Math.round(fs * 1.15)}px">${esc(s)}</span>`; };
   const pa = part(a), pb = part(b);
   if (/^\[/.test(a) && /^\[/.test(b) && Array.isArray(X.page().keys)) { const l = X.page().keys; l.pop(); l[l.length - 1][1] = `${a}/${b}`.replace(/[[\]]/g, ''); }   // the key names the fraction, not two numbers
+  else if (/^\[/.test(a + b) && Array.isArray(X.page().keys)) { const l = X.page().keys; l[l.length - 1][1] = `${a}/${b}`.replace(/[[\]]/g, ''); }
+  if (/^\[/.test(a) && a.replace(/\D/g, '') === b.replace(/\D/g, '') && Array.isArray(X.page().keys)) { const l = X.page().keys; l[l.length - 1][1] += ', c’est 1'; }
   return `<span data-dk-box data-fm-frac="${esc(`${a}/${b}`.replace(/[[\]]/g, ''))}" style="display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:0 4px">${pa}<span style="display:block;align-self:stretch;min-width:22px;height:2.4px;background:${INK}"></span>${pb}</span>`;
 }
 /** a line with fractions: '3/5 + [1]/5 = 4/5' (the same line is what the gate computes) */
-function fq(s, o = {}) {
+function fq(s1, o = {}) {
+  const s = s1.replace(/ = … = /, ' = '), wide = `<span data-lc-open="1" data-dk-box style="display:inline-block;width:92px;height:26px;border-bottom:2px dotted ${T.inkSoft}"></span>`;
   const fs = o.fs || 20, calc = `${o.calc || 'eq'}:${s}`; X.page().printed.push(s.replace(/\[[^\]]*\]/g, '…'));
-  return `<span data-dk-box data-fr-whole="${esc(s.replace(/[[\]]/g, ''))}" style="display:inline-flex;align-items:center">${s.split(/((?:\[[^\]]*\]|\d+)\/(?:\[[^\]]*\]|\d+)|\[[^\]]*\])/).map((b) => { const f = /^(\[[^\]]*\]|\d+)\/(\[[^\]]*\]|\d+)$/.exec(b), m = /^\[(.*)\]$/.exec(b); return f ? frac(f[1], f[2], calc, fs) : m ? `<span style="padding:0 4px;display:flex">${X.ans(m[1], { w: Math.max(40, 22 + m[1].length * 12), h: 34, calc, keyText: m[1] })}</span>` : b ? `<span class="fr-t" data-fr-glued="1" style="font-size:${fs}px;line-height:26px;white-space:pre">${esc(M.ty(b))}</span>` : ''; }).join('')}</span>`;
+  return `<span data-dk-box data-fr-whole="${esc(s.replace(/[[\]]/g, ''))}" style="display:inline-flex;align-items:center">${s1.split(/((?:\[[^\]]*\]|\d+)\/(?:\[[^\]]*\]|\d+)|\[[^\]]*\])/).map((b) => { const f = /^(\[[^\]]*\]|\d+)\/(\[[^\]]*\]|\d+)$/.exec(b), m = /^\[(.*)\]$/.exec(b); return f ? frac(f[1], f[2], calc, fs) : m ? `<span style="padding:0 4px;display:flex">${X.ans(m[1], { w: Math.max(40, 22 + m[1].length * 12), h: 34, calc, keyText: m[1] })}</span>` : b ? `<span class="fr-t" data-fr-glued="1" style="font-size:${fs}px;line-height:26px;white-space:pre">${b.split('…').map((z) => esc(M.ty(z))).join(`</span>${wide}<span class="fr-t" data-fr-glued="1" style="font-size:${fs}px;line-height:26px;white-space:pre">`)}</span>` : ''; }).join('')}</span>`;
 }
 const fqs = (list, o = {}) => { const c = o.cols || 2, w = Math.floor((W - (c - 1) * 9) / c); return grid(list.map((s, i) => card(`${o.bare ? '' : num(i)}${o.pre ? o.pre(i) : ''}${fq(s, o)}`, { w, h: o.rh || 76, pad: '3px 11px' })), c, 8); };
 /** a bar of n equal parts, parts = colours per part (or null) */

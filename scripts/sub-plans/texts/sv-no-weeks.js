@@ -63,7 +63,7 @@ put('K:human-body', 'K-344',
   'Läs orden i ordbanken tillsammans och låt barnen peka på sitt eget ansikte. Skriv det första ordet ihop. Säg att det egna ansiktet får se ut precis hur barnet vill.',
   'Läs ordet för barnet och be det peka i sitt eget ansikte. Leta sedan efter samma del på bilden.');
 put('K:human-body', 'K-361',
-  '”Titta på färgrutorna. Bredvid varje färg står en del av kroppen. Måla den delen i just den färgen.”',
+  '”Jag läser en färg i taget och vilken del av kroppen som hör till. Måla den delen i just den färgen.”',
   'Läs färgrutorna högt tillsammans, en i taget: färgen och ordet bredvid. Låt barnen peka på delen på bilden innan de målar. Kontrollera att alla har färgerna som behövs; annars byter ni färg på tavlan.',
   'Läs en färgruta i taget för barnet. Barnet plockar fram färgen, pekar på kroppsdelen och målar den innan ni läser nästa.');
 put('K:human-body', 'K-362',
@@ -83,9 +83,9 @@ put('K:weather-temperature', 'K-211',
   'Fråga: ”Vad är kallt på vintern? Vad blir så varmt att man måste vara försiktig?” Säg vad bilderna föreställer och gör den första tillsammans.',
   'Fråga: ”Skulle du frysa om fingrarna eller bli varm av den här?”');
 put('K:weather-temperature', 'K-356',
-  '”Så här ritar man väder i en väderprognos. Titta på varje symbol och dra ett streck till ordet som hör till.”',
+  '”Titta på varje symbol. Säg vilket väder den visar. Jag läser orden ett i taget, och ni drar ett streck när ni hör rätt ord.”',
   'Titta ut genom fönstret: ”Vilket väder är det i dag?” Läs alla väderorden på bladet högt, ett i taget, och låt barnen visa med händerna hur det regnar, snöar och blåser. Gör den första symbolen ihop.',
-  'Läs orden för barnet ett i taget och peka på dem. Barnet säger först vad symbolen visar och letar sedan efter ordets första bokstav.');
+  'Peka på en symbol och låt barnet säga vad den visar. Läs sedan orden ett i taget och peka på dem, tills barnet säger stopp vid det rätta.');
 put('K:weather-temperature', 'K-365',
   '”Titta på termometern. Är det kallt, varmt eller hett? Ringa in bilden som passar till den temperaturen.”',
   'Rita en termometer på tavlan. Fyll den lite, till hälften och nästan ända upp: kallt, varmt, hett. Titta på nyckeln på bladet tillsammans och gör den första termometern ihop.',
@@ -115,7 +115,7 @@ put('K:plant-needs', 'K-376',
 put('K:recycling', 'K-366',
   '”Sakerna på bladet är tomma eller slut. I vilken tunna ska de ligga? Ringa in rätt tunna i varje ruta.”',
   'Läs tunnornas namn högt tillsammans: papper, plast, metall, glas och matavfall. Känn på något i klassrummet och fråga vad det är gjort av. Gör den första rutan ihop.',
-  'Fråga: ”Vad är saken gjord av?” Leta sedan upp tunnan med samma ord.');
+  'Fråga: ”Vad är saken gjord av?” Läs sedan tunnornas namn igen, ett i taget, tills barnet säger stopp.');
 put('K:recycling', 'K-357',
   '”Allt på bladet är tomt eller slut. Vi slänger det i rätt tunna, så att det kan bli något nytt. Dra ett streck från varje sak till rätt tunna.”',
   'Läs tunnornas namn högt: papper, plast, metall, glas och matavfall. Fråga: ”Vad brukar ni sortera i skolan?” Gör den första saken på bladet tillsammans.',
@@ -493,11 +493,11 @@ put('K:order-by-size', 'K-036',
   'Rita fyra torn i olika höjd på tavlan. ”Vilket är lägst? Vilket är högst?” Numrera dem tillsammans. Alla ska mätas från marken.',
   'Barnet lägger en penna längs marken i raden och jämför hur högt varje bild når. Lägst och högst först.');
 put('K:compare-size-extremes', 'K-032',
-  '”Titta på bilderna i varje rad. Läs ordet med stora bokstäver i uppgiften och ringa in rätt bild.”',
+  '”Jag läser vad ni ska leta efter. Titta på bilderna i varje rad och ringa in rätt bild.”',
   'Läs uppgiften högt och se efter vilket ord som står med stora bokstäver: STÖRSTA eller MINSTA. Visa med händerna vad det betyder. Gör den första raden ihop.',
   'Barnet jämför två bilder i taget och håller kvar fingret på den som passar bäst.');
 put('K:compare-size-extremes', 'K-035',
-  '”Titta på bilderna i varje rad. Läs ordet med stora bokstäver i uppgiften och ringa in rätt bild.”',
+  '”Jag läser vad ni ska leta efter. Titta på bilderna i varje rad och ringa in rätt bild.”',
   'Läs uppgiften högt och se efter vilket ord som står med stora bokstäver: HÖGSTA eller LÄGSTA. Visa högt och lågt med handen. Gör den första raden ihop.',
   'Barnet lägger en penna vågrätt ovanför bilderna: vilken når längst upp?');
 put('K:same-different-visual', 'K-078',
@@ -560,7 +560,7 @@ put('K:germs-spread-vaccines-help', 'K-901',
   'Fråga: ”Vart tar snoret vägen på bilden? Hamnar det hos kompisen?” Kommer det till kompisen är svaret tummen ner.', 'läsa');
 put('K:light-helps-us-see', 'K-898',
   '”Vi behöver ljus för att se. Titta på de tre bilderna. Skriv 1 där det är ljusast och 3 där det är mörkast. Ringa sedan in de fyra sakerna som lyser själva.”',
-  'Släck lampan en kort stund och tänd igen. Fråga: ”När såg ni bäst?” Gör siffrorna tillsammans. Säg vad de små bilderna heter och bestäm om den första lyser själv. I rutan ritar barnen något som lyser; det behöver inte vara något hemifrån.',
+  'Säg först: ”Nu släcker jag en liten stund, bara tills vi har räknat till tio.” Låt den som vill sitta bredvid dig. Räkna, tänd igen och fråga: ”När såg ni bäst?” Gör siffrorna tillsammans. Säg vad de små bilderna heter och bestäm om den första lyser själv. I rutan ritar barnen något som lyser; det behöver inte vara något hemifrån.',
   'Fråga om en bild i taget: ”Om rummet är helt mörkt, skulle den här lysa då?” En jacka eller en sten lyser inte själv.', 'läsa');
 put('K:flashlight-shadows', 'K-967',
   '”En skugga har samma form som saken. Titta på bilden och på de tre skuggorna. Vilken skugga hör till? Ringa in den.”',
@@ -575,8 +575,8 @@ put('K:scientist-tools', 'K-896',
   'Säg vad de fyra verktygen heter och gör en rörelse till varje: titta nära genom luppen, väg i händerna, mät med fingrarna och häll i måttet. Läs den första frågan högt och bestäm tillsammans.',
   'Säg frågan med andra ord: ”Vill vi veta hur tung den är, hur lång den är, hur mycket som får plats, eller vill vi se något litet?”', 'läsa');
 put('K:push-pull', 'K-694',
-  '”När man puttar går saken bort ifrån en. När man drar kommer saken efter en. Titta på bilden. Puttar de eller drar de? Ringa in rätt ord och pil.”',
-  'Putta en stol framför dig och dra den sedan efter dig. Klassen säger ”putta” eller ”dra”. Visa den röda pricken på bladet: den visar vem som puttar eller drar. Läs den första raden högt och gör den ihop.',
+  '”När man puttar går saken bort ifrån en. När man drar kommer saken efter en. Titta på bilden. Puttar de eller drar de? Ringa in rätt pil.”',
+  'Putta en stol framför dig och dra den sedan efter dig. Klassen säger ”putta” eller ”dra”. Visa den röda pricken på bladet: den visar vem som puttar eller drar. Visa också vilken pil som betyder putta och vilken som betyder dra. Läs den första raden högt och gör den ihop.',
   'Barnet låtsas göra som på bilden. Fråga: ”Går saken före dig eller efter dig?”', 'läsa');
 put('K:electricity-detectives', 'K-975',
   '”En del saker behöver el för att fungera. El kan komma ur väggen eller från ett batteri. Titta på saken. Färglägg ringen under rätt bild.”',
@@ -600,8 +600,8 @@ put('K:safe-places-to-play', 'K-804',
   'Fråga: ”Finns det en vuxen i närheten? Finns det bilar, is eller vatten?” Låt barnet svara på en fråga i taget.', 'läsa');
 put('K:caring-for-animals', 'K-971',
   '”Djur vill ofta vara i fred. Lyssna på de tre svaren. Vilket är snällt mot djuret? Ringa in siffran.”',
-  'Fråga: ”Hur märker man att ett djur är rädd?” Läs den första raden högt med alla tre svaren. Läs den en gång till och låt barnen sätta fingret på siffran innan de ringar in.',
-  'Läs ett svar i taget och fråga: ”Vad händer med djuret då? Blir det rädd eller lugnt?”', 'läsa');
+  'Fråga: ”Hur märker man att ett djur är oroligt?” Läs den första raden högt med alla tre svaren. Läs den en gång till och låt barnen sätta fingret på siffran innan de ringar in.',
+  'Läs ett svar i taget och fråga: ”Vad händer med djuret då? Blir det skrämt eller lugnt?”', 'läsa');
 put('K:good-for-tomorrow', 'K-778',
   '”Vi kan vara rädda om naturen med små saker. Titta på bilden och lyssna. Är det bra för naturen? Ringa in tummen upp eller tummen ner.”',
   'Fråga: ”Vad händer med skräp som ligger kvar i skogen?” Läs den första raden högt och bestäm tillsammans. Säg att vuxna bestämmer det mesta, och jämför inte vad familjer gör.',

@@ -94,11 +94,11 @@
   },
   "K-027": {
     "title": "Räkna i rader",
-    "instruction": "Räkna alla bilder. Skriv hur många det är totalt."
+    "instruction": "Räkna alla bilder. Skriv hur många det är tillsammans."
   },
   "K-028": {
     "title": "Hur många tillsammans?",
-    "instruction": "Räkna båda grupperna ihop. Skriv hur många det är totalt."
+    "instruction": "Räkna båda grupperna. Skriv hur många det är tillsammans."
   },
   "K-029": {
     "title": "Gör en bra gissning",
@@ -959,7 +959,7 @@
   },
   "K-229": {
     "title": "Hitta bokstaven",
-    "instruction": "Ringa in varje bokstav som är likadan som den i rutan."
+    "instruction": "Ringa in varje bokstav som är likadan som den i den mörka rutan."
   },
   "K-230": {
     "title": "Vokaler och konsonanter",
@@ -1095,7 +1095,7 @@
   },
   "K-251": {
     "title": "Spåra och skriv siffror",
-    "instruction": "Spåra varje siffra. Skriv den sedan själv i den tomma rutan."
+    "instruction": "Spåra varje siffra. Skriv den sedan själv på linjen."
   },
   "K-252": {
     "title": "Spåra talen 1 till 10",
@@ -3052,7 +3052,7 @@
   },
   "K-399": {
     "title": "Vad saknas i bilden?",
-    "instruction": "Ringa in de 3 tomma ställen i den nedre bilden där något från den övre bilden saknas, och kryssa i en ruta för varje."
+    "instruction": "Ringa in de 3 tomma ställena i den nedre bilden där något från den övre bilden saknas, och kryssa i en ruta för varje."
   },
   "K-400": {
     "title": "Bildpar: hitta felet",
@@ -3472,7 +3472,7 @@
   },
   "K-457": {
     "title": "Hur många gömmer sig?",
-    "instruction": "Cirkeln visar hur många det är sammanlagt. Några kan du se. Resten gömmer sig under bägaren. Skriv hur många som gömmer sig."
+    "instruction": "Cirkeln visar hur många det är tillsammans. Några kan du se. Resten gömmer sig under bägaren. Skriv hur många som gömmer sig."
   },
   "K-458": {
     "title": "Kompisregnbågen",
@@ -3946,15 +3946,15 @@
   },
   "K-505": {
     "title": "Prick till prick med räkneord",
-    "instruction": "Börja vid den orange pricken. Läs räkneorden och dra streck mellan prickarna i den ordning du räknar."
+    "instruction": "Börja vid den orangea pricken. Läs räkneorden och dra streck mellan prickarna i den ordning du räknar."
   },
   "K-506": {
     "title": "Prick till prick: jämna eller udda tal",
-    "instruction": "Börja vid den orange pricken. Dra streck bara mellan de jämna talen i ordning: 2, 4, 6 och så vidare. Hoppa över de udda talen."
+    "instruction": "Börja vid den orangea pricken. Dra streck bara mellan de jämna talen i ordning: 2, 4, 6 och så vidare. Hoppa över de udda talen."
   },
   "K-507": {
     "title": "Stora och små bokstäver",
-    "instruction": "Börja vid den orange pricken. Dra streck från en stor bokstav till samma lilla bokstav och sedan till nästa stora: A, a, B, b och så vidare."
+    "instruction": "Börja vid den orangea pricken. Dra streck från en stor bokstav till samma lilla bokstav och sedan till nästa stora: A, a, B, b och så vidare."
   },
   "K-508": {
     "title": "Hitta den exakta tvillingen",
@@ -4786,7 +4786,7 @@
   },
   "K-635": {
     "title": "Hur många gömmer sig? Talen till 9",
-    "instruction": "Cirkeln visar hur många det är sammanlagt. Några kan du se. Resten gömmer sig under bägaren. Skriv hur många som gömmer sig."
+    "instruction": "Cirkeln visar hur många det är tillsammans. Några kan du se. Resten gömmer sig under bägaren. Skriv hur många som gömmer sig."
   },
   "G2-502": {
     "title": "Subtraktion med växling upp till 1000",
@@ -4830,7 +4830,7 @@
   },
   "K-640": {
     "title": "Räkna och skriv: 11 till 20",
-    "instruction": "Räkna alla bilder. Skriv hur många det är totalt."
+    "instruction": "Räkna alla bilder. Skriv hur många det är tillsammans."
   },
   "K-641": {
     "title": "Para ihop: fler, färre eller lika många",

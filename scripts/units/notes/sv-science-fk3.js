@@ -36,7 +36,7 @@ module.exports = {
     'K:magnets-push-and-pull': {
       title: 'Vad fastnar på magneten?',
       objective: 'Barnen gissar vilka saker som fastnar på en magnet, prövar en sak i taget och berättar att det är järn magneten drar till sig.',
-      routine: 'Häll ut en skattkista på golvet: gem, garn, sudd, kloss, linjal av plast och en tom, hel läskburk. Skruven och saxen har du själv och visar en i taget. Barnen lägger först sakerna i två rockringar, det vi tror fastnar och det vi tror inte gör det. Sedan får magneten bestämma. Flytta det som hamnade fel, och jubla lika mycket varje gång. Skriv in på bladet under tiden. En annan dag fiskar ni gem ur en skål vatten utan att bli blöta och går på magnetpromenad: elementet, dörren, bordsbenet.',
+      routine: 'Häll ut en skattkista på golvet: gem, garn, sudd, kloss, linjal av plast och en tom, hel läskburk (prova den själv först, en utländsk burk kan vara av stål). Skruven och saxen har du själv och visar en i taget. Barnen lägger först sakerna i två rockringar, det vi tror fastnar och det vi tror inte gör det. Sedan får magneten bestämma. Flytta det som hamnade fel, och jubla lika mycket varje gång. Skriv in på bladet under tiden. En annan dag fiskar ni gem ur en skål vatten utan att bli blöta och går på magnetpromenad: elementet, dörren, bordsbenet.',
       note: {
         mistake: 'Allt som blänker är järn, tycker barnen, och blir förvånade av läskburken. Aluminium är metall men fastnar inte. Andra ändrar sin gissning efteråt för att ha haft rätt.',
         words: 'Säg: ”Låt gissningen stå kvar. Forskare byter inte gissning, de lär sig av den.” ”Den blänker men fastnar inte. Vad säger det oss?” ”Kan magneten dra genom pappret? Pröva.”',

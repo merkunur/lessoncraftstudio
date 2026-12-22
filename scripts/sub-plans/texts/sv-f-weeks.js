@@ -38,6 +38,14 @@ module.exports = {
       say: '”I varje rad står ett tal. Skriv talet som kommer precis före och talet som kommer precis efter i de tomma rutorna.”',
       first: 'Skriv talen 0 till 20 i en rad på tavlan. Peka på 7 och fråga: ”Vilket tal kommer före? Vilket kommer efter?” Räkna högt tillsammans: 6, 7, 8. Gör ett exempel till med ett tal över 10.',
       stuck: 'Barnet letar upp talet i raden på tavlan och tittar på grannarna till vänster och till höger. Det kan också räkna högt från 1 och stanna vid talet: det som kom precis innan är talet före.',
+      byType: {
+        // prick till prick baklänges: a sheet of its own kind
+        'K-308': {
+          say: '”Börja vid den orangea pricken, vid tian. Räkna baklänges, 10, 9, 8, och dra streck från prick till prick ända till 1.”',
+          first: 'Räkna ner tillsammans från 10 till 1 och sträck upp händerna när ni är framme. Peka på talen på tavlan medan ni räknar.',
+          stuck: 'Barnet följer talraden längst ner på bladet bakifrån och stryker ett tal i taget.',
+        },
+      },
     },
     'K:beginning-sounds': {
       say: '”Säg vad varje bild heter, långsamt. Lyssna på det första ljudet. Dra sedan ett streck från bilden till bokstaven som ordet börjar med.”',
@@ -82,7 +90,7 @@ module.exports = {
       },
     },
     'K:compare-size-extremes': {
-      say: '”Titta på varje rad och läs ordet med stora bokstäver i uppgiften. Ringa in den som är längst.”',
+      say: '”Jag läser vad ni ska leta efter: den längsta. Ringa in den som är längst i varje rad.”',
       first: 'Rita tre streck av olika längd på tavlan och börja dem på samma ställe. Fråga vilket som är längst och varför. Visa att man jämför där sakerna slutar.',
       stuck: 'Barnet jämför två saker i taget och behåller den längsta, och jämför den med nästa. Det kan lägga fingrarna vid början och slutet av varje sak.',
       byType: {
@@ -99,8 +107,8 @@ module.exports = {
       },
     },
     'K:count-forward-missing': {
-      say: '”I varje rad står talen i ordning, men några fattas. Räkna längs raden och skriv talen som saknas i de tomma rutorna. Alla rader börjar inte på 1.”',
-      first: 'Skriv 4 5 _ 7 _ 9 på tavlan. Räkna högt tillsammans och stanna vid varje lucka: ”Vad kommer här?” Skriv in talet. Gör sedan den första raden på bladet tillsammans.',
+      say: '”I varje rad står talen i ordning från 1 till 10, men några fattas. Räkna längs raden och skriv talen som saknas i de tomma rutorna.”',
+      first: 'Skriv 1 2 _ 4 _ 6 på tavlan. Räkna högt tillsammans och stanna vid varje lucka: ”Vad kommer här?” Skriv in talet. Gör sedan den första raden på bladet tillsammans.',
       stuck: 'Barnet pekar på varje ruta och räknar högt från början av raden. När det kommer till en tom ruta skriver det talet det just sa. Skriv gärna talen 1 till 20 på tavlan som stöd.',
     },
     'K:count-how-many': {
@@ -119,7 +127,7 @@ module.exports = {
           stuck: 'Barnet räknar en grupp i taget och sätter ett streck på varje bild det har räknat. Talet skriver det med fingret i luften innan det letar upp det.',
         },
         'K-027': {
-          say: '”Bilderna står i rader. Räkna alla bilderna och skriv hur många det är totalt.”',
+          say: '”Bilderna står i rader. Räkna alla bilderna och skriv hur många det är tillsammans.”',
           first: 'Rita två rader med tre kryss på tavlan. Räkna rad för rad tillsammans: ”Ett, två, tre … fyra, fem, sex.” Visa att man räknar vidare på nästa rad och inte börjar om.',
           stuck: 'Barnet räknar en rad i taget, med fingret på varje bild, och fortsätter räkna på nästa rad. Det kan sätta ett litet streck på varje bild som är räknad.',
         },
@@ -160,14 +168,14 @@ module.exports = {
       stuck: 'Barnet sätter fingret på talraden längst ner på bladet, säger nästa tal högt och letar sedan upp den pricken innan det drar strecket.',
     },
     'K:draw-shapes': {
-      say: '”Läs formens namn. Dra streck mellan prickarna så att formen blir ritad. Finns det ett tjockt streck, börjar ni där.”',
+      say: '”Jag läser formens namn. Dra streck mellan prickarna så att formen blir ritad. Finns det ett tjockt streck, börjar ni där.”',
       first: 'Rita en triangel, en kvadrat och en rektangel på tavlan och säg namnen. Räkna sidorna och hörnen tillsammans. Visa skillnaden: kvadraten har fyra lika långa sidor, rektangeln har två långa och två korta.',
       stuck: 'Läs formens namn för barnet och fråga hur många hörn formen har. Barnet väljer så många prickar och drar streck mellan dem.',
     },
     'K:heavy-light': {
-      say: '”Läs ordet med stora bokstäver i uppgiften: TYNGRE eller LÄTTARE. Tänk på hur det är i verkligheten, inte på hur stor bilden är. Ringa in den sak i varje rad som ordet säger.”',
-      first: 'Fråga klassen: ”Vad är tyngst, en stol eller en penna? Vad är lättast? Hur vet ni det?” Prata om att bilderna på bladet kan vara lika stora fast sakerna är olika tunga i verkligheten. Läs sedan ordet med stora bokstäver i uppgiften tillsammans.',
-      stuck: 'Fråga barnet: ”Vilken skulle vara svårast att lyfta? Vilken skulle vara lättast att bära?” Läs ordet i uppgiften igen: tyngre eller lättare?',
+      say: '”Jag läser vad ni ska leta efter: den som är tyngre eller den som är lättare. Tänk på hur det är i verkligheten, inte på hur stor bilden är. Ringa in en sak i varje rad.”',
+      first: 'Fråga klassen: ”Vad är tyngre, en stol eller en penna? Vad är lättare? Hur vet ni det?” Prata om att bilderna på bladet kan vara lika stora fast sakerna är olika tunga i verkligheten. I uppgiften överst på bladet står TYNGRE eller LÄTTARE: läs den högt.',
+      stuck: 'Fråga barnet: ”Vilken skulle vara svårare att lyfta? Vilken skulle vara lättare att bära?” Läs ordet i uppgiften igen: tyngre eller lättare?',
     },
     'K:letter-case': {
       say: '”Dra ett streck från varje stor bokstav till samma lilla bokstav.”',
@@ -239,6 +247,13 @@ module.exports = {
       say: '”Spåra varje siffra. Börja vid den orangea pricken och följ pilarna. Skriv den sedan själv där det finns plats.”',
       first: 'Skriv siffran från bladet stort på tavlan och visa var du börjar och åt vilket håll du drar. Låt barnen skriva siffran i luften med fingret medan ni säger hur den går.',
       stuck: 'Barnet följer siffran med fingret först och sedan med pennan. Visa startpricken igen och dra en gång tillsammans med barnet.',
+      byType: {
+        'K-467': {
+          say: '”Räkna först bilderna och säg talet. Spåra sedan siffran. Börja vid den orangea pricken och följ pilarna.”',
+          first: 'Räkna bilderna i den första raden högt tillsammans och säg talet. Skriv siffran stort på tavlan och visa var du börjar och åt vilket håll du drar. Låt barnen skriva den i luften med fingret.',
+          stuck: 'Barnet sätter fingret på en bild i taget och räknar högt. Sedan följer det siffran med fingret först och därefter med pennan.',
+        },
+      },
     },
     'K:one-to-one': {
       say: '”Varje bild ska få en kompis. Dra ett streck från en bild i den ena gruppen till en bild i den andra, en och en. Varje bild får bara ett streck.”',
@@ -256,7 +271,7 @@ module.exports = {
       stuck: 'Läs ordet vid bilden för barnet och fråga: ”Vad är tvärtom?” Låt barnet visa ordet med kroppen eller händerna.',
     },
     'K:ordinal-position': {
-      say: '”Börja vid pilen. Räkna bilderna: första, andra, tredje. Ringa in bilden på den plats som står i raden. 3:e eller 3. läser vi tredje.”',
+      say: '”Börja vid pilen. Räkna bilderna: första, andra, tredje. Ringa in bilden på den plats som står i raden. 3:e läser vi tredje.”',
       first: 'Låt fem barn ställa sig på rad framme. Fråga: ”Vem står först? Vem är tredje?” Skriv 1:a, 2:a och 3:e på tavlan och läs dem tillsammans: första, andra, tredje. Gör sedan första raden på bladet tillsammans från pilen.',
       stuck: 'Barnet sätter fingret vid pilen och säger första, andra, tredje … med fingret på en bild i taget tills det kommer till talet.',
       byType: {
@@ -280,23 +295,23 @@ module.exports = {
       },
     },
     'K:position-words': {
-      say: '”På varje kort står var ni ska titta: PÅ lådan, UNDER lådan eller BREDVID lådan. Ringa in bilden som finns just där.”',
-      first: 'Lägg en penna på, under och bredvid en bok på din bänk och låt klassen säga var den ligger. Läs orden PÅ, UNDER och BREDVID tillsammans. Gör sedan det första kortet på bladet tillsammans.',
+      say: '”Jag läser ett kort i taget: på lådan, under lådan eller bredvid lådan. Ringa in bilden som finns just där.”',
+      first: 'Lägg en penna på, under och bredvid en bok på din bänk och låt klassen säga var den ligger. Gör sedan det första kortet på bladet tillsammans: på varje kort står PÅ, UNDER eller BREDVID, och det är du som läser.',
       stuck: 'Läs ordet på kortet för barnet och visa med händerna: på, under, bredvid. Fråga sedan: ”Vilken bild är där?”',
       byType: {
         'K-066': {
-          say: '”Läs ordet med stora bokstäver i uppgiften: det säger vilken rad ni ska titta på. Ringa in varje bild i den raden.”',
-          first: 'Rita tre rader med kryss på tavlan och peka: översta raden, mittersta raden, nedersta raden. Läs sedan uppgiften på bladet tillsammans och visa vilken rad den menar.',
+          say: '”Jag läser vilken rad ni ska titta på. Ringa in varje bild i den raden.”',
+          first: 'Rita tre rader med kryss på tavlan och peka: översta raden, mittersta raden, nedersta raden. I uppgiften överst på bladet står raden med stora bokstäver: läs den högt och visa vilken rad det är.',
           stuck: 'Läs ordet för barnet. Barnet lägger fingret på raden och ringar in en bild i taget i just den raden.',
         },
         'K-067': {
-          say: '”Läs ordet med stora bokstäver i uppgiften. Ringa in varje bild som finns där: inuti den stora figuren eller utanför.”',
-          first: 'Rita en stor cirkel på tavlan med några kryss inuti och några utanför. Fråga vilka som är inuti och vilka som är utanför. Läs sedan uppgiften på bladet tillsammans.',
+          say: '”Jag säger var ni ska titta: inuti den stora figuren eller utanför. Ringa in varje bild som finns där.”',
+          first: 'Rita en stor cirkel på tavlan med några kryss inuti och några utanför. Fråga vilka som är inuti och vilka som är utanför. I uppgiften överst på bladet står det med stora bokstäver var ni ska titta: läs det högt.',
           stuck: 'Barnet följer kanten på den stora figuren med fingret. Allt som är innanför kanten är inuti.',
         },
         'K-065': {
-          say: '”Läs ordet med stora bokstäver i uppgiften: VÄNSTER eller HÖGER. Ringa in varje bild på den sidan om linjen.”',
-          first: 'Låt alla lyfta vänster hand. Visa tricket: tummen och pekfingret på vänster hand gör ett L. Rita en lodrät linje på tavlan och sätt kryss på båda sidor; fråga vilka som är till vänster. Läs sedan uppgiften på bladet tillsammans.',
+          say: '”Jag säger vänster eller höger. Ringa in varje bild på den sidan om linjen.”',
+          first: 'Låt alla lyfta vänster hand. Visa tricket: tummen och pekfingret på vänster hand gör ett L. Rita en lodrät linje på tavlan och sätt kryss på båda sidor; fråga vilka som är till vänster. I uppgiften överst på bladet står sidan med stora bokstäver, VÄNSTER eller HÖGER: läs den högt.',
           stuck: 'Barnet lyfter vänster hand eller gör L med tummen och pekfingret. Sedan lägger det handen på den sidan om linjen på bladet.',
         },
       },
@@ -332,7 +347,7 @@ module.exports = {
       stuck: 'Fråga: ”Vad berättade kompisen om?” Läs sedan en fråga i taget och fråga: ”Handlar den om samma sak?”',
     },
     'K:fact-text-key-details': {
-      say: '”Jag läser en text ur en faktabok två gånger. Sedan ställer jag frågor. Ringa in bilden som visar svaret, det som stod i texten.”',
+      say: '”Jag läser en text ur en faktabok två gånger. Sedan ställer jag frågor. Lyssna på texten. Ringa in rätt svar, det är en bild.”',
       first: 'Sidan Till läraren, sist i utskriften, är bara för dig: där står allt du läser högt, och facit. Säg vad texten handlar om och fråga: ”Vad vet ni redan?” Läs texten långsamt två gånger. Läs den första frågan och gör den raden tillsammans. Fråga: ”Hur vet vi det?” Vi hörde det i texten.',
       stuck: 'Läs den mening i texten där svaret finns en gång till och ställ frågan igen. Låt barnet peka innan det ringar in.',
     },
@@ -438,9 +453,9 @@ module.exports = {
       },
     },
     'K:shape-naming': {
-      say: '”Titta på varje form, också de som är vridna eller smala. Ringa in formens namn.”',
-      first: 'Rita en kvadrat på tavlan och samma kvadrat vriden så att den står på ett hörn. Fråga: ”Är det fortfarande en kvadrat?” Ja, sidorna är lika långa. Rita en smal triangel och en bred: båda har tre sidor. Läs namnen på bladet tillsammans.',
-      stuck: 'Barnet räknar sidorna och hörnen. Läs namnen för barnet: tre sidor är en triangel, fyra lika långa sidor är en kvadrat, rund utan hörn är en cirkel.',
+      say: '”Titta på varje form, också de som är vridna eller smala. Jag läser namnen uppifrån och ner. Ringa in rätt namn när ni hör det.”',
+      first: 'Rita en kvadrat på tavlan och samma kvadrat vriden så att den står på ett hörn. Fråga: ”Är det fortfarande en kvadrat?” Ja, sidorna är lika långa och hörnen är raka. Rita en smal triangel och en bred: båda har tre sidor. Läs namnen på bladet tillsammans.',
+      stuck: 'Barnet räknar sidorna och hörnen. Läs namnen för barnet: tre sidor är en triangel, fyra lika långa sidor och raka hörn, som hörnet på ett papper, är en kvadrat, rund utan hörn är en cirkel.',
     },
     'K:spoken-written-words': {
       say: '”Jag läser en mening till varje bild. Lyssna och färglägg en ruta för varje ord ni hör. Glöm inte de korta orden, som i och på.”',
@@ -504,7 +519,7 @@ module.exports = {
     },
     'K:write-my-name': {
       say: '”Nu skriver ni ert namn. Skriv av ert namn på den tomma raden. Ringa sedan in bokstäverna i ert namn i alfabetet och rita en prick för varje bokstav. Hur många bokstäver har ert namn?”',
-      first: 'Skriv varje barns namn med stor första bokstav på den översta raden; fråga barnet eller titta i klasslistan. Gör ditt eget namn som exempel på tavlan: skriv det, ringa in bokstäverna i ett alfabet, rita en prick för varje bokstav och räkna prickarna.',
+      first: 'Skriv varje barns namn med stor första bokstav på den översta raden innan lektionen börjar, efter klasslistan. Dela ut bladen genom att läsa upp namnen. Visa med ditt eget namn på tavlan: skriv det, ringa in bokstäverna i ett alfabet, rita en prick för varje bokstav och räkna prickarna.',
       stuck: 'Barnet skriver av en bokstav i taget och pekar på den. Har namnet samma bokstav två gånger, ritar barnet två prickar för den.',
     },
   },

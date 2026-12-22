@@ -51,7 +51,8 @@ for (const p of packs) {
   for (const b of p.blocks) {
     const t = b.type + (b.level ? '+' : '');
     // the Swedish NO and SO lessons end with the class together; the page of that block is for children who finish early
-    if (b.spare) L.push('  Avslutning tillsammans ' + b.minutes + ' min · ' + b.together);
+    if (b.spare) L.push('  ' + (b.key === 'morning' ? 'Lek i ringen ' : 'Avslutning tillsammans ') + b.minutes + ' min · ' + b.together);
+    if (b.pause) L.push('  (efter bladet nedan) Rörelsepaus · ' + b.pause);
     L.push('  ' + (b.spare ? 'Extra blad (den som blir klar tidigt)' : ui['block_' + b.key] + ' ' + b.minutes + ' min') + ' · ' + b.point + ' · ' + t + ' · ' + b.core + ' · "' + b.title + '" · ' + b.instruction);
     if (!byPoint.has(b.point)) byPoint.set(b.point, { say: new Map(), first: new Map(), stuck: new Map() });
     const P = byPoint.get(b.point);

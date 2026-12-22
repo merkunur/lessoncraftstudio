@@ -169,7 +169,7 @@ function toeventyr({ level, v }, rng) {
     h += X.sec('Hva er ulikt? Skriv det som mangler.', () => X.row(['', 'Ruth', 'Mons'].map((s, i) => `<div style="width:${i ? 230 : 195}px">${X.t(s || ' ', 18, { read: false, style: `color:${T.coral}` })}</div>`).join(''), 10) + rot.slice(0, 3).map((u, i) => X.row(X.num(i) + `<div style="width:167px">${X.p(u[0], 167, 17, { lh: 21 })}</div>` + X.open(u[3], X.lines(1, { w: 230, h: 48 }), 'ulikt') + X.open(u[4], X.lines(1, { w: 230, h: 48 }), 'ulikt'), 10)).join(''), { gap: 5 });
     h += X.sec('Hva er likt i begge? Sett ring rundt det som stemmer.', () => X.card(X.multi(X.unpat(rng, X.rot(E.likt, v).slice(0, 2).map((s) => ({ text: s, right: true })).concat(X.rot(E.ikkelikt, v).slice(0, 1).map((s) => ({ text: s, right: false }))), (c) => c.right), { h: 32, fs: 16, pad: 9, gap: 6, calc: 'likt' }), W, 54, 'padding:4px 12px;'));
   } else {
-    h += X.sec('Hvilken liker du best? Skriv hvorfor.', () => start('Jeg liker best versjonen til', { h: 52 }) + start('fordi', { h: 52 }), { gap: 3 });
+    h += X.sec('Hvilken liker du best? Skriv hvorfor.', () => start('Jeg liker best utgaven til', { h: 52 }) + start('fordi', { h: 52 }), { gap: 3 });
     h += X.sec(`Fortell denne delen på din egen måte: ${E.deler[(v - 1) % 5]}.`, () => X.lines(2, { h: 52 }));
   }
   X.note('Folkeeventyr ble fortalt muntlig lenge før de ble skrevet ned. Derfor finnes de i mange versjoner. Begge tekstene er fritt gjenfortalt etter «Askeladden som kappåt med trollet» hos Asbjørnsen og Moe. Forskjeller er ikke feil: Fortelleren velger.');

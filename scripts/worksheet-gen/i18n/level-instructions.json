@@ -12750,7 +12750,7 @@
       "de": "Schreibe das Datum, den Buchtitel und die Seiten auf, die du heute gelesen hast. Male den passenden Daumen an. Male ein Bild zu dem, was du gelesen hast.",
       "fr": "Lis une fiche de lecture, puis remplis la tienne.",
       "nl": "Bekijk het voorbeeld. Vul daarna in wat jij hebt gelezen.",
-      "no": "Les leseloggen til Selma, og skriv i din egen."
+      "no": "Les en leselogg, og skriv i din egen."
     },
     "2": {
       "en": "Write the date, the book title and the pages. Color in the thumb that fits. Write what happened and draw a picture.",
@@ -15267,7 +15267,7 @@
       "en": "Listen as a friend tells. Write the friend's name, something that was good and a question you want to ask.",
       "sv": "Lyssna när en kompis berättar. Skriv kompisens namn, något som var bra och en fråga du vill ställa.",
       "fr": "Écoute l’exposé et reconnais les sortes de remarques.",
-      "no": "Lytt, og skriv tre kommentarer til Emil."
+      "no": "Lytt, og skriv tre kommentarer til den som forteller."
     },
     "3": {
       "en": "Listen as a friend tells. Write the friend's name, something that was good, a question and what you learned.",
@@ -24100,7 +24100,7 @@
     "3": {
       "en": "Find the beginning. Write who, where, when. Write your own ending.",
       "de": "Finde den Anfang. Schreibe: Wer? Wo? Wann? Schreibe einen eigenen Schluss.",
-      "nl": "Kies het begin dat past en schrijf daarna zelf een ander slot."
+      "nl": "Kies het begin dat past en schrijf daarna zelf het slot."
     }
   },
   "G2-889": {

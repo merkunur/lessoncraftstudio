@@ -11,8 +11,8 @@ const SKILL = {
   'G2-636': ["Une porte mesure 2 m, un doigt 1 cm de large : grâce à ces repères, l’élève de CE1 estime la longueur d’un objet, puis la vérifie avec la règle ou le mètre.", "Estimer une longueur grâce à des repères."],
   'G2-962': ["La deuxième porte à gauche, en face de la boulangerie : l’élève de CE1 lit le plan de l’école et du quartier, suit un chemin et place des lieux.", "Se repérer et se déplacer sur un plan."],
   'G2-967': ["Sur le plan, chaque nombre dit combien de cubes sont empilés : l’élève de CE1 construit des assemblages, compte les cubes cachés et complète le plan.", "Construire un assemblage d’après un plan."],
-  'G2-633': ["De 9 h à 10 h et demie, il se passe 1 h 30 min : l’élève de CE1 choisit entre heure et minute, lit deux horloges et calcule la durée écoulée.", "Mesurer une durée entre deux horloges."],
-  'G3-912': ["3/8 + 2/8 = 5/8, et 1/2 + 1/4 ? L’élève de CE2 calcule avec le même dénominateur, puis transforme une fraction quand un dénominateur est multiple de l’autre.", "Ajouter et soustraire des fractions."],
+  'G2-633': ["De 9 h à 10 h et demie, il se passe 1 h 30 min : l’élève de CE1 choisit entre heure et minute, lit deux horloges et calcule la durée écoulée.", "Calculer une durée entre deux heures."],
+  'G3-912': ["3/8 + 2/8 = 5/8, et 1/2 + 1/4 ? L’élève de CE2 calcule avec le même dénominateur, puis transforme une fraction quand un dénominateur est multiple de l’autre.", "Calculer avec le même dénominateur."],
   'G3-989': ["16 × 548 en deux lignes et une somme : l’élève de CE2 pose des multiplications par un, puis par deux chiffres, estime le résultat et corrige une erreur.", "Poser et effectuer des multiplications."],
   'G3-635': ["35 × 100 = 3 500 et 9 × 40 = 360 : l’élève de CE2 comprend comment les chiffres changent de rang et multiplie de tête par des dizaines entières.", "Multiplier par 10, 100 et des dizaines."],
   'G3-636': ["23 × 7, c’est 20 × 7 et 3 × 7 : l’élève de CE2 coupe le nombre en dizaines et unités, ajoute les deux produits et découvre le passage par un nombre rond.", "Multiplier en décomposant en dizaines et unités."],
@@ -23,7 +23,7 @@ const SKILL = {
   'G3-295': ["Un colis, une recette, un sac à dos : l’élève de CE2 additionne, compare ou répète des masses, choisit la bonne unité et adapte une recette.", "Résoudre des problèmes de masses."],
   'G3-911': ["Une pyramide a une base et des faces triangulaires : l’élève de CE2 nomme six solides, compte faces, arêtes et sommets et résout des devinettes.", "Décrire un solide avec les mots exacts."],
   'G3-994': ["Six carrés, mais pas n’importe comment : l’élève de CE2 reconnaît les patrons du cube, trouve les faces opposées, choisit le patron d’un pavé et en trace un.", "Reconnaître et tracer le patron d’un cube."],
-  'G3-297': ["La somme de 450 et de 120, la différence de 80 et de 30 : l’élève de CE2 emploie les mots exacts, traduit une phrase en calcul et cherche un terme.", "Employer terme, somme et différence."],
+  'G3-297': ["La somme de 450 et de 120, la différence entre 80 et 30 : l’élève de CE2 emploie les mots exacts, traduit une phrase en calcul et cherche un terme.", "Employer terme, somme et différence."],
 };
 module.exports = Object.fromEntries(Object.keys(SKILL).map((id) => [id, {
   build: (args, ctx) => M.page(PAGES[id], args, ctx), verify: M.verify, levelSetWords: M.levelSetWords,

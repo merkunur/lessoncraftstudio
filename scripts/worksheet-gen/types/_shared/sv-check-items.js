@@ -67,7 +67,7 @@ function letterChoice(sheet, unitLetters) {
 }
 function letterItems(sheet) {
   return letterChoice(sheet, F_LETTERS).map((c, k) => ({
-    q: c.initial ? 'Säg vad bilden heter. Vilket ljud börjar ordet med?' : 'Säg vad bilden heter. Vilken bokstav hör du i ordet?',
+    q: c.initial ? 'Säg vad bilden heter. Vilket ljud börjar ordet med?' : 'Säg vad bilden heter. Vilket av ljuden hör du i ordet?',
     say: true, big: true, f: c.w, read: c.w, right: c.L, wrong: [c.wrong[k % c.wrong.length], c.wrong[(k + 1) % c.wrong.length]],
   }));
 }

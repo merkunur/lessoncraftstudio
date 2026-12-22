@@ -190,7 +190,7 @@ function buildDeckHtml(o) {
   const composer = spec.noWorksheetWord ? null : locale === 'sv' ? svHead.svHead : locHead.LOCALES.includes(locale) ? locHead.localeHead : null;
   const own = composer
     ? composer({ locale, title: (spec.seoName && spec.seoName(strings.title, locale)) || strings.title, theme: themeName, mode: modeName, grade: levelLocalized, set: variantN,
-      instruction: strings.instruction, full: (manifest.indexable === false && skill.levelSetFull) || skill.full, short: (manifest.indexable === false && skill.levelSetShort) || skill.short, own: !!(spec.skillSentence && spec.skillSentence[locale]) })
+      instruction: strings.instruction, full: (manifest.indexable === false && skill.levelSetFull) || skill.full, short: (manifest.indexable === false && skill.levelSetShort) || skill.short, own: !!(spec.skillSentence && spec.skillSentence[locale]), keyed: !!o.keyed })
     : null;
   const seoFor = (mode, wWord, omitWorksheetWord) => seoHead.buildSeoHead({
     ...(own ? { titleText: own.title, descriptionText: own.description } : {}),

@@ -7685,10 +7685,7 @@
       "color": null,
       "talk": "lesehefte-k631-vomkornzumbrot"
      },
-     "cover": {
-      "theme": "bakery",
-      "noun": "bread"
-     }
+     "cover": null
     },
     {
      "id": "was-der-wald-uns-gibt",
@@ -7729,10 +7726,7 @@
       "color": null,
       "talk": "lesehefte-k631-dermarienkaefer"
      },
-     "cover": {
-      "theme": "spring",
-      "noun": "ladybug"
-     }
+     "cover": null
     },
     {
      "id": "im-bienenstock",

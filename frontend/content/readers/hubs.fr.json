@@ -6434,10 +6434,7 @@
       "color": "petits-livres-k630-quihabiteou",
       "talk": "petits-livres-k631-quihabiteou"
      },
-     "cover": {
-      "theme": "camping",
-      "noun": "nest"
-     }
+     "cover": null
     },
     {
      "id": "vive-le-sport",
@@ -7223,10 +7220,7 @@
       "color": null,
       "talk": "petits-livres-k631-lepiquenique"
      },
-     "cover": {
-      "theme": "bakery",
-      "noun": "basket"
-     }
+     "cover": null
     },
     {
      "id": "la-mer-est-partie",

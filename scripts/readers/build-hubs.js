@@ -33,6 +33,8 @@ const path = require('path');
 const REPO = path.resolve(__dirname, '..', '..');
 const OUT_OF = (locale) => path.join(REPO, 'frontend', 'content', 'readers', `hubs.${locale}.json`);
 const MIN_BOOKS = 3;
+const COLOUR_ART = require('../worksheet-gen/data/art/colour-art.json').entries;
+const ownDrawing = (p) => { const e = COLOUR_ART[p.theme + '/' + p.noun]; return Boolean(e && e.kind !== 'redraw'); };
 const TYPES = { book: { first: 'K-628', theme: 'K-629' }, color: 'K-630', talk: 'K-631' };
 
 /**
@@ -382,8 +384,9 @@ function buildHubs({ books, scope, live, locale = 'en', levelData = levelsOf(loc
           for (const w of ws.length > 1 && text.includes(` ${phrase.toLowerCase()} `) ? [phrase] : ws) if (w && !words.includes(w)) words.push(w);
         }
         // the cover picture (a picture that is in the book), for the readers room of the homepage
-        // (2026-12-21) our own drawings (theme sachunterricht) are not served as files: such a book has no cover for that room
-        const cover = b.cover && b.cover.theme && b.cover.theme !== 'sachunterricht' && b.cover.noun ? { theme: b.cover.theme, noun: b.cover.noun } : null;
+        // (2026-12-21) our own drawings are not served as files: such a book has no cover for that room (theme sachunterricht, and
+        // since 2026-12-22 every NEW drawing inside a library theme, e.g. camping/nest; a redrawn library picture has its file)
+        const cover = b.cover && b.cover.theme && b.cover.theme !== 'sachunterricht' && b.cover.noun && !ownDrawing(b.cover) ? { theme: b.cover.theme, noun: b.cover.noun } : null;
         return { id: b.id, title: b.title, pictureWords: words, newWords: b.newWords || [], pages, cover };
       }),
     });

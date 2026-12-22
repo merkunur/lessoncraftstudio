@@ -5061,10 +5061,7 @@
       "color": null,
       "talk": "leesboekjes-k631-tiktiktik"
      },
-     "cover": {
-      "theme": "bakery",
-      "noun": "egg"
-     }
+     "cover": null
     },
     {
      "id": "de-uil-en-de-muis",
@@ -6080,10 +6077,7 @@
       "color": null,
       "talk": "leesboekjes-k631-lopenopdezee"
      },
-     "cover": {
-      "theme": "weather",
-      "noun": "boots"
-     }
+     "cover": null
     },
     {
      "id": "honderden-muggen",
@@ -6479,10 +6473,7 @@
       "color": null,
       "talk": "leesboekjes-k631-drieblauweeieren"
      },
-     "cover": {
-      "theme": "camping",
-      "noun": "nest"
-     }
+     "cover": null
     },
     {
      "id": "duizend-stippen",

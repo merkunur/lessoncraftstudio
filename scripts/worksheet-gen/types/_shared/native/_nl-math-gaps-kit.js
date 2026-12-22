@@ -41,7 +41,7 @@ function until(f, what) { for (let i = 0; i < 6000; i++) { const x = f(i); if (x
 /** n different values of f, told apart by key */
 function many(n, f, key, what) { const out = [], seen = new Set(); until(() => { const x = f(out.length); if (x === null || x === undefined || seen.has(key(x))) return null; seen.add(key(x)); out.push(x); return out.length === n; }, what); return out; }
 /** where the right answer sits in n rows of k: never a pattern, never the same row of places in neighbouring copies */
-const spots = (n, k, ctx, key) => (n === 1 ? [P.nth(P.makeRng('nlg|one|' + key).shuffle(Array.from({ length: k }, (_, i) => i)), ctx)] : n === 2 ? P.nth(P.makeRng('nlg|two|' + key).shuffle(Array.from({ length: k * k }, (_, i) => [i % k, Math.floor(i / k)]).filter(([a, b]) => a !== b)), ctx) : P.BASE.spots(n, k, ctx, 'nlg|' + key));
+const spots = (n, k, ctx, key) => (n === 1 ? [P.nth(P.makeRng('nlg|one|' + key).shuffle(Array.from({ length: k }, (_, i) => i)), ctx)] : n === 2 ? P.nth(P.makeRng('nlg|two|' + key).shuffle(Array.from({ length: k * k }, (_, i) => [i % k, Math.floor(i / k)]).filter(([a, b]) => a !== b)), ctx) : k === 2 ? yesNo(n, ctx, 'two|' + key).map(Number) : n === 3 ? P.nth(P.makeRng('nlg|three|' + key).shuffle(Array.from({ length: k ** 3 }, (_, i) => [i % k, Math.floor(i / k) % k, Math.floor(i / k / k)]).filter((a) => new Set(a).size > 1)), ctx) : P.BASE.spots(n, k, ctx, 'nlg|' + key));
 /** yes / no for n rows: both occur, no simple run */
 const yesNo = (n, ctx, key) => { const L = []; for (let m = 1; m < 2 ** n - 1; m++) { const a = Array.from({ length: n }, (_, i) => (m >> i) & 1), t = a.filter((x, i) => i && x !== a[i - 1]).length, s = a.reduce((q, x) => q + x, 0); if (n > 3 && (t === n - 1 || s === 1 || s === n - 1)) continue; L.push(a); } return P.nth(P.makeRng('nlg|yn|' + key).shuffle(L), ctx).map((x) => !!x); };
 const seat = (right, wrong, at) => { const a = wrong.slice(); a.splice(at, 0, right); return a; };
@@ -70,8 +70,14 @@ const nOpt = (v, right, k = 0.7) => ({ w: String(v), right, html: (w, h) => A.nu
 const pOpt = (p, w0, right, max = 150) => ({ w: w0, right, html: (w, h) => P.pic(p, Math.min(w, h, max), true) });
 const dOpt = (w0, right, f) => ({ w: w0, right, html: f });
 const thumbs = (good, words = ['duim omhoog', 'duim omlaag']) => P.THUMBS.map(([, fn], j) => ({ w: words[j], right: (good ? 0 : 1) === j, html: (w, h) => fn(Math.min(w, h, 74)) }));
-/** numbers near the right one, no doubles, inside lo … hi */
-function near(R, v, k, lo, hi, not = []) { const L = R.shuffle([v - 1, v + 1, v + 2, v - 2, v + 3, v - 3, v + 4, v - 4].filter((x) => x >= lo && x <= hi && x !== v && !not.includes(x))), a = L.filter((x) => Math.abs(x - v) === 1).concat(L.filter((x) => Math.abs(x - v) > 1)); if (a.length < k) throw new Error('nl-math-gaps: no wrong numbers for ' + v); return a.slice(0, k); }
+/** wrong numbers near the right one, no doubles, inside lo to hi; the right one is as often the smallest, the middle or the largest of the row */
+function near(R, v, k, lo, hi, not = []) {
+  const ok = (x) => x >= lo && x <= hi && x !== v && !not.includes(x), lower = [1, 2, 3, 4, 5, 6].map((d) => v - d).filter(ok), upper = [1, 2, 3, 4, 5, 6].map((d) => v + d).filter(ok), ways = [];
+  for (let a = 0; a <= k; a++) if (lower.length >= a && upper.length >= k - a) ways.push(a);
+  if (!ways.length) throw new Error('nl-math-gaps: no wrong numbers for ' + v);
+  const a = R.pick(ways), take = (L, m) => (m ? [L[0], ...R.shuffle(L.slice(1, m + 1)).slice(0, m - 1)] : []);
+  return R.shuffle([...take(lower, a), ...take(upper, k - a)]);
+}
 const numOpts = (R, v, k, at, lo, hi, not) => seat(nOpt(v, true), near(R, v, k - 1, lo, hi, not).map((x) => nOpt(x, false)), at);
 
 /* ---------------------------------------------------------------- other parts of a page */

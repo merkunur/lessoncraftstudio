@@ -314,7 +314,7 @@ module.exports = {
       },
     },
     '2:two-step-word-problems#regnefortellinger-til-100': {
-      title: 'Hvor mange var det fra starten?',
+      title: 'Hvor mange var det til å begynne med?',
       objective: 'Elevene løser regnefortellinger der starttallet mangler, med tall til 100, ved å sette spørsmålstegnet i blokkmodellen og skrive et regnestykke.',
       note: {
         mistake: 'Elevene leser «fikk 25 til» og legger sammen selv om det er starten som mangler, eller de trekker fra fordi noe «forsvant». Svaret blir mindre enn tallet de endte med.',

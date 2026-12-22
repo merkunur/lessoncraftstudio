@@ -201,6 +201,7 @@ function checkPage(id, lv, v, html, extra, T, metaKeys) {
     } else if ($it.attr('data-c3-multi')) { ok(right.length >= 1 && right.length < o.length, `${where}: ${right.length} of ${o.length} right (${calc})`); order.push('m' + key); } else if (/^\S{1,2}$/.test(key)) order.push(key);
     const s = calc + '|' + o.slice().sort().join('|'); ok(!sig.has(s) || TWICE.test(calc), `${where}: the same item twice (${calc})`); sig.add(s);
     keyCheck(where, id, calc, key, o, $it, $);
+    if (id === 'G3-110' && lv === 3 && /^spelling:/.test(calc)) ok((String(key).match(/ei|ij|ui|ou|au|ie|aa|ee|oo|uu|eu|oe|[aeiouy]/g) || []).length >= 3, `${where}: « ${key} » has no three sound groups, the stress rule of the box does not fit it`);
   });
   const xt = (extra || []).map((p) => p.bodyHtml).join('\n'), $x = cheerio.load(xt, null, false); $x('style').remove(); $x('*').append(' '); const x = norm($x.root().text()); ok(x.length > 80, `${where}: no teacher page`);
   letters(where, x); rowLetters(where, $, metaKeys); leak(where, id, $); stressed(where, id, face); stressed(where + ' teacher', id, x); article(where, face); article(where + ' teacher', x);
@@ -263,6 +264,7 @@ function tells(T) {
     Pz('an answer in another box', 'G3-104', 1, ($) => put(it($, 'ikvorm').attr('data-c3-key'))($), /readable elsewhere/); Pz('a tested word in the rule box', 'G3-117', lvOf('G3-117', '[data-nl-calc^="meervoud:"]'), ($) => { $('[data-dk]').children().not('style').first().append('<span> ' + it($, 'meervoud').attr('data-c3-key') + ' </span>'); }, /readable elsewhere/);
     Pz('wij without stress', F, 1, put('Morgen gaan wij zwemmen.'), /stressed/); Pz('mij without stress', F, 1, put('Oma gaf mij een appel.'), /stressed/); Pz('zij without stress', F, 1, put('Gisteren had zij koorts.'), /stressed/); Pz('de woord', F, 1, put('Schrijf de woord op.'), /article/); Pz('welk zin', F, 1, put('Uit welk zin komt het?'), /article/);
     Pz('Ij with one capital', F, 1, () => [{ bodyHtml: build(F, 1, 1).extraPages.map((p) => p.bodyHtml).join('') + '<p>Ijsbaan</p>' }], /Ij must be IJ/);
+    Pz('a word of two sound groups under the stress rule', 'G3-110', 3, ($) => { const i = it($, 'spelling'); i.attr('data-c3-key', 'vallen'); i.find('[data-c3-right="1"]').attr('data-c3-opt', 'vallen').attr('data-c3-right', '1'); }, /no three sound groups/);
     Pz('two marks in a key', F, 1, () => [{ bodyHtml: build(F, 1, 1).extraPages.map((p) => p.bodyHtml).join('') + '<p>a) De kat slaapt., b) ja</p>' }], /two marks/); Pz('a question mark and a comma', F, 1, () => [{ bodyHtml: build(F, 1, 1).extraPages.map((p) => p.bodyHtml).join('') + '<p>a) Wie komt er?, b) ja</p>' }], /two marks/);
     Pz('answer letters one place off', 'G3-104', 1, () => build('G3-104', 1, 1).extraPages.map((p) => ({ bodyHtml: p.bodyHtml.replace('a) ', '') })), /do not begin at a/);
     judge('a key with the letter of the next row', () => { const r = build('G3-695', 2, 1), $ = cheerio.load(r.bodyHtml, null, false); rowLetters('x', $, r.meta.keys.map(([l, k, c]) => [l, k, c && String.fromCharCode(c.charCodeAt(0) + 1)])); }, /the key says b/);

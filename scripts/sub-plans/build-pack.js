@@ -53,7 +53,7 @@ const lines = (n) => '<div class="lines">' + '<i></i>'.repeat(n) + '</div>';
  * the other packs is built exactly as before.
  */
 function html(pack, ver) {
-  const grade = messages.seo.educational_level[LEVEL_KEY[pack.grade]] || pack.grade;
+  const grade = ui['gradeName_' + pack.grade] || messages.seo.educational_level[LEVEL_KEY[pack.grade]] || pack.grade;
   const pre = pack.form === 'preschool';
   const kind = ver ? versionKind(ver.id) : null;
   const blocks = ver ? ver.blocks.map((i) => pack.blocks[i]) : pack.blocks;
@@ -66,7 +66,7 @@ function html(pack, ver) {
   // an extra one for children who finish early, listed after the closing and given a card of its own
   // (the French grande section, 2026-12-22, has two such moments: it opens in the circle and ends calmly, `verSpare_pdfMorningDo`)
   const spares = blocks.filter((b) => b.spare), spare = spares[0];
-  const lead = (k) => (spare && ui['verSpare_' + k]) || t(k);
+  const lead = (k) => (spare && (ui['verSpare_' + k + '_' + pack.grade] || ui['verSpare_' + k])) || t(k);   // (+ '_1': the CP, fr-units-1)
   for (const b of blocks) rows.push([blockName(b), b.spare ? (b.key === 'morning' && ui.verRingPage) || ui.verTogetherPage : b.title, b.minutes]);
   if (kind === 'lesson') rows.push([ui.verBlockClose, ui.verClosePage, ver.close]);
   const day = rows.map((r, i) => row(i + 1, r[0], r[1], r[2])).join('') + spares.map((s) => '<tr><td class="n"></td><td><b>' + esc(ui.verSpareName) + '</b></td><td>' + esc(s.title) + '</td><td class="m"></td><td class="box"></td></tr>').join('');
@@ -114,7 +114,7 @@ function html(pack, ver) {
       + '<dt>' + esc(ui.pdfStuck) + '</dt><dd>' + esc(b.script.stuck) + '</dd>' + (end ? '<dt>' + esc(end[0]) + '</dt><dd class="bell">' + esc(end[1]) + '</dd>' : '') + (b.pause ? '<dt>' + esc(ui.verPauseTitle) + '</dt><dd class="bell">' + esc(b.pause) + '</dd>' : '')]);
   }
   if (kind === 'lesson') articles.push(['close', ui.verBlockClose, ver.close, '<dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + esc(ui.verCloseSay) + '</dd><dt>' + esc(ui.pdfFirst) + '</dt><dd>' + esc(ui.verCloseDo) + '</dd>']);
-  const extra = spares.map((spare) => '<article class="block"><header><h3>' + esc(ui.verSpareName) + '</h3></header><dl><dt>' + esc(ui.pdfHandOut) + '</dt><dd>' + esc(fill((spare.group && ui.verSpareHandOutGroup) || ui.verSpareHandOut, { title: spare.title })) + '</dd><dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + esc(spare.script.say) + '</dd><dt>' + esc(ui.pdfStuck) + '</dt><dd>' + esc(spare.script.stuck) + '</dd></dl></article>').join('');
+  const extra = spares.map((spare) => '<article class="block"><header><h3>' + esc(ui.verSpareName) + '</h3></header><dl><dt>' + esc(ui.pdfHandOut) + '</dt><dd>' + esc(fill((spare.group && ui.verSpareHandOutGroup) || ui['verSpareHandOut_' + pack.grade] || ui.verSpareHandOut, { title: spare.title })) + '</dd><dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + esc(spare.script.say) + '</dd><dt>' + esc(ui.pdfStuck) + '</dt><dd>' + esc(spare.script.stuck) + '</dd></dl></article>').join('');
   // first what to do with the class between the blocks (nothing on this list needs a copy or a screen), then the blocks
   const over = '<article class="block fill"><header><h3>' + esc(ui.pdfFillTitle) + '</h3></header>' + li(['pdfFill1', 'pdfFill2', 'pdfFill3', 'pdfFill4', 'pdfFill5']) + '</article>';
   const flow = '<section class="flow">' + over + '<h2 class="top' + (spare ? ' after' : '') + '">' + esc(ui.pdfScriptTitle) + '</h2>' + articles.map((a, i) => card(i + 1, a[1], a[2], a[3])).join('') + extra + '</section>';
@@ -136,7 +136,7 @@ const fileTitle = (pack, ver) => (ver ? pack.title + ' · ' + ui['verLabel_' + v
  * went" and the class information sheets come with every day's guest teacher pages.
  */
 function binderHtml(grade) {
-  const gradeWord = messages.seo.educational_level[LEVEL_KEY[grade]] || grade;
+  const gradeWord = ui['gradeName_' + grade] || messages.seo.educational_level[LEVEL_KEY[grade]] || grade;
   const table = (cols, widths, rows) => '<table class="grid"><thead><tr>' + cols.map((c, i) => '<th style="width:' + widths[i] + '">' + esc(c) + '</th>').join('') + '</tr></thead><tbody>' + ('<tr>' + cols.map(() => '<td></td>').join('') + '</tr>').repeat(rows) + '</tbody></table>';
   const field = (k, n) => '<div class="field"><h3>' + esc(ui[k]) + '</h3>' + lines(n) + '</div>';
   const head = (title, lead, first) => '<p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc([gradeWord, ui.binderTitle].join(' · ')) + '</p><h1 class="small">' + esc(title) + '</h1>' + (first ? '<p class="intro">' + esc(ui.binderIntro) + '</p>' : '') + '<p class="intro">' + esc(lead) + '</p>';
@@ -227,7 +227,7 @@ dd.say { font-size: 11.2pt; font-weight: 600; background: #fff3c9; border-left: 
     const dir = path.join(REPO, 'out', 'teacher-files', loc, 'sub-plans', binderId(grade));
     fs.mkdirSync(dir, { recursive: true });
     const file = path.join(dir, 'sub-binder-pages.pdf');
-    const label = (messages.seo.educational_level[LEVEL_KEY[grade]] || grade) + ' · ' + ui.binderFooter;
+    const label = (ui['gradeName_' + grade] || messages.seo.educational_level[LEVEL_KEY[grade]] || grade) + ' · ' + ui.binderFooter;
     const foot = '<div style="width:100%;font-family:Nunito,Arial,sans-serif;font-size:7.5pt;color:#46625b;padding:0 15mm;display:flex;justify-content:space-between"><span>' + esc(label) + '</span><span class="pageNumber"></span></div>';
     const buf = await page.pdf({ path: file, format: PAPER, printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true, headerTemplate: '<span></span>', footerTemplate: foot });
     const pages = (Buffer.from(buf).toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;

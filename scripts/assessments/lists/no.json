@@ -86,7 +86,8 @@
   "G1-574": "^1:",
   "G2-255": "^1:",
   "G2-257": "^[12]:",
-  "G1-232": "^1:(?:(?:20|10|5|1){2}|(?:20|10|5|1){5})$"
+  "G1-232": "^1:(?:(?:20|10|5|1){2}|(?:20|10|5|1){5})$",
+  "K-018": "^(?:[6-9]|10)$"
  },
  "pairKind": [],
  "sameLook": [
@@ -137,7 +138,9 @@
   "G3-323",
   "G3-357",
   "G1-240",
-  "G2-518"
+  "G2-518",
+  "G2-250",
+  "G2-232"
  ],
  "avoidPicturesOf": {
   "G3-342": [
@@ -1678,7 +1681,8 @@
   "G3-323": 2,
   "G3-357": 2,
   "G1-240": 2,
-  "G2-518": 2
+  "G2-518": 2,
+  "G2-232": 2
  },
  "onlyText": {
   "G2-223": "([1-9]00 \\+.*){2}",
@@ -1762,7 +1766,7 @@
   "G1-415": "*",
   "G1-423": "*",
   "G1-148": "*",
-  "G2-250": "*",
+  "G2-250": "nckind",
   "G1-229": "*",
   "G2-352": "nckind",
   "G2-312": "*",
@@ -1800,7 +1804,8 @@
   "G2-255": "op",
   "G2-257": "op",
   "G1-118": "nckind",
-  "G2-401": "nckind"
+  "G2-401": "nckind",
+  "G2-232": "nckind"
  },
  "shapesOk": [
   "K-066",
@@ -1866,9 +1871,6 @@
   "G3-366",
   "G3-367",
   "G1-148",
-  "G3-310",
-  "G2-216",
-  "G3-371",
   "G1-228",
   "G1-231",
   "G1-232",
@@ -1878,13 +1880,12 @@
   "K-052",
   "K-008",
   "K-443",
-  "G2-221",
-  "G3-323",
   "G1-240",
   "G1-143",
   "G1-118",
   "G2-255",
-  "G2-257"
+  "G2-257",
+  "G2-232"
  ],
  "otherWords": [
   "G2-518",
@@ -2202,7 +2203,7 @@
   "carried over": "[from the English, German, Swedish, French and Dutch reviews] Rulings about numbers and pictures only; the reason of each is in lists/en.json, lists/de.json, lists/sv.json, lists/fr.json (reasons)."
  },
  "instruction": {
-  "K-064": "Læreren leser ordene under tegningen. Sett ring rundt bildet som er der.",
+  "K-064": "Den voksne leser ordene under tegningen. Sett ring rundt bildet som er der.",
   "K-066": "Hør på spørsmålet. Sett ring rundt riktig bilde.",
   "K-065": "Hør på spørsmålet. Sett ring rundt riktig bilde.",
   "K-067": "Sett ring rundt hvert bilde INNI den store figuren.",
@@ -2272,7 +2273,7 @@
   "K-637": "Les tallet. Tegn så mange prikker: Fyll den ene tierruta først, så den andre.",
   "K-634": "Ti og hvor mange til? Skriv delen som mangler, i den tomme sirkelen.",
   "K-028": "Tell begge gruppene. Skriv hvor mange det er til sammen.",
-  "K-451": "Prikkene med strek over er tatt bort. Skriv hvor mange som er igjen.",
+  "K-451": "Prikkene med kryss over er tatt bort. Skriv hvor mange som er igjen.",
   "K-643": "Hør på regnefortellingen. Fargelegg bildene slik fortellingen sier. Skriv hvor mange det er til sammen.",
   "K-642": "Hør på regnefortellingen. Tegn den i ruta. Skriv svaret.",
   "K-273": "Øverst står 5, det er alle til sammen. Skriv delen som mangler, i den tomme sirkelen.",
@@ -2293,8 +2294,8 @@
   "G1-110": "Tell prikkene på begge sidene av dominobrikken. Skriv hvor mange det er til sammen.",
   "G1-111": "Tell prikkene på begge terningene. Skriv hvor mange det er til sammen.",
   "G1-102": "Tell begge gruppene. Skriv hvor mange det er til sammen.",
-  "G1-103": "Bildene med strek over er borte. Skriv hvor mange som er igjen.",
-  "G1-104": "Bildene med strek over er borte. Skriv hvor mange som er igjen.",
+  "G1-103": "Bildene med kryss over er borte. Skriv hvor mange som er igjen.",
+  "G1-104": "Bildene med kryss over er borte. Skriv hvor mange som er igjen.",
   "G1-444": "Se på bildene. Skriv regnestykket som passer.",
   "G1-106": "Hvor mange til trengs for å få 10? Skriv tallet som mangler.",
   "G1-116": "Begynn på prikken. Hopp framover. Skriv hvor du lander.",
@@ -2336,7 +2337,7 @@
   "G1-234": "Les tiden under klokka. Tegn den korte og den lange viseren.",
   "G1-319": "I midten står dagen i dag. Skriv dagen i går foran og dagen i morgen bak.",
   "G1-321": "I midten står en måned. Skriv måneden før og måneden etter.",
-  "G1-315": "Tell fra flagget. Skriv ordenstallene som mangler, i de tomme rutene.",
+  "G1-315": "Tell fra flagget. Skriv ordenstallene som mangler, i de tomme rutene. Husk punktum.",
   "G1-240": "Hør på regnefortellingen. Bildene hjelper deg. Skriv svaret.",
   "G1-238": "Hør på regnefortellingen. Bildene hjelper deg. Skriv svaret.",
   "G1-213": "Hør på regnefortellingen. Bildene hjelper deg. Skriv svaret.",
@@ -2358,7 +2359,7 @@
   "G1-228": "Tell myntene. Skriv hvor mange kroner det er til sammen.",
   "G1-211": "Tell myntene. Skriv hvor mange kroner det er til sammen.",
   "G1-231": "Tell myntene. Skriv hvor mange kroner det er til sammen.",
-  "G1-232": "Tell pengene i begge pungene. Sett ring rundt pungen med mest penger.",
+  "G1-232": "Tell pengene i begge lommebøkene. Sett ring rundt lommeboka med mest penger.",
   "G1-381": "Les navnet. Sett ring rundt alle figurene som virkelig heter det.",
   "G1-383": "Les gåten. Sett ring rundt navnet på figuren.",
   "G1-432": "Tegn over den stiplede streken, så de to sidene blir like.",
@@ -2409,8 +2410,8 @@
   "G1-573": "Tegn en strek for hver tier og en prikk for hver ener. Ti prikker blir til en ny strek. Skriv svaret.",
   "G2-313": "Hver stein er summen av de to steinene under. Fyll ut pyramiden.",
   "G1-448": "Tallet øverst er hele blokka. Skriv tallet som mangler.",
-  "G2-509": "Les regnefortellingen. Skriv tallene du vet i blokkmodellen, og et spørsmålstegn for det du skal finne. Skriv regnestykket og svaret.",
-  "G2-510": "Les regnefortellingen. Skriv tallene du vet i blokkmodellen, og et spørsmålstegn for det du skal finne. Skriv regnestykket og svaret.",
+  "G2-509": "Les regnefortellingen. Skriv tallene du kjenner, i blokkmodellen, og et spørsmålstegn for det du skal finne. Skriv regnestykket og svaret.",
+  "G2-510": "Les regnefortellingen. Skriv tallene du kjenner, i blokkmodellen, og et spørsmålstegn for det du skal finne. Skriv regnestykket og svaret.",
   "G2-512": "Les regnefortellingen. Sammenlign med de to blokkene: Skriv tallene du vet, og et spørsmålstegn for det du skal finne. Skriv regnestykket og svaret.",
   "G2-506": "Les regnefortellingen. Skriv spørsmålet hvis det mangler. Skriv så regnestykket og svaret.",
   "G2-511": "Les regnefortellingen. Regn først ut a, så b. Skriv tallene i rutene.",
@@ -2429,11 +2430,11 @@
   "G2-293": "Regn ut hvor mye det er igjen av pengene. Sett ring rundt riktig svar.",
   "G2-294": "Er det nok penger? Sett ring rundt ja eller nei. Skriv så hvor mye pengene er til sammen.",
   "G2-472": "Sett ring rundt mynter som til sammen blir nøyaktig prisen.",
-  "G2-235": "Les av linjalen. Skriv hvor mange enheter langt bildet er.",
-  "G2-236": "Mål begge bildene. Skriv hvor mange enheter lengre det ene er enn det andre.",
-  "G2-518": "Les regnefortellingen. Skriv lengdene du vet i blokkmodellen, og et spørsmålstegn for den du skal finne. Skriv regnestykket og svaret.",
+  "G2-235": "Skriv hvor langt bildet er på linjalen.",
+  "G2-236": "Skriv hvor mange ruter lengre det ene er enn det andre.",
+  "G2-518": "Les regnefortellingen. Skriv lengdene du kjenner, i blokkmodellen, og et spørsmålstegn for den du skal finne. Skriv regnestykket og svaret.",
   "G2-261": "Legg sammen loddene på vekta. Skriv hvor mange gram tingen veier.",
-  "G2-262": "Les av litermålet. Skriv hvor mye det er i det.",
+  "G2-262": "Les av litermålet. Skriv hvor mange milliliter det er.",
   "G2-252": "Legg sammen loddene på vekta. Skriv hvor mange gram tingen veier.",
   "G2-241": "Tell sidene i hver figur. Sett ring rundt antallet.",
   "G2-243": "Se på romfiguren til venstre. Sett ring rundt tingen som har samme form.",
@@ -2448,7 +2449,7 @@
   "G2-237": "Bruk diagrammet. Sett ring rundt bildet som svarer på spørsmålet.",
   "G2-240": "Tell kryssene over hvert tall. Skriv hvor mange det er.",
   "G2-516": "Øverst står lengdene på ti blyanter. Sett et kryss over riktig tall for hver blyant. Svar så på spørsmålet.",
-  "G2-238": "Hvert bilde teller for 2. Skriv hvor mange det egentlig er i hver rad.",
+  "G2-238": "Hvert bilde betyr 2. Skriv hvor mange det er i hver rad.",
   "G2-352": "Se på eneren i tallet. Sett ring rundt partall eller oddetall.",
   "G2-218": "Se på eneren i hvert tall. Sett ring rundt oddetallet.",
   "G1-351": "Partall bor i det ene huset og oddetall i det andre. Sett ring rundt de to tallene som passer.",
@@ -2482,8 +2483,8 @@
   "G3-326": "Finn ut hvor mye tallene øker eller minker hver gang. Skriv tallene som mangler.",
   "G3-327": "Finn ut hvor mye tallene minker hver gang. Skriv tallene som mangler.",
   "G3-328": "Maskinen gjør det samme med hvert tall. Skriv tallene som mangler.",
-  "G2-209": "Det er like mange i hver ring. Gjør ferdig plusstykket.",
-  "G2-210": "Det er like mange i hver ring. Gjør ferdig gangestykket.",
+  "G2-209": "Det er like mange i hver ramme. Gjør ferdig plusstykket.",
+  "G2-210": "Det er like mange i hver ramme. Gjør ferdig gangestykket.",
   "G2-211": "Tell radene og kolonnene. Gjør ferdig gangestykket.",
   "G2-212": "Les gangestykket. Sett ring rundt rutenettet som passer.",
   "G2-515": "Tegn linjer fra strek til strek, så rektangelet blir delt i kvadrater. Skriv hvor mange rader og kolonner det er. Legg sammen rad for rad.",
@@ -2504,9 +2505,9 @@
   "G3-410": "Bruk trikset. Fyll ut rutene én etter én.",
   "G3-483": "Tegn en strek mellom to rader, så rektangelet blir delt i to deler som er lette å regne ut. Skriv de to svarene, og legg dem sammen.",
   "G2-216": "Del bildene likt i kurvene. Skriv hvor mange det blir i hver kurv.",
-  "G2-217": "Det er like mange i hver ring. Skriv hvor mange grupper det er.",
+  "G2-217": "Det er like mange i hver ramme. Skriv hvor mange rammer det er.",
   "G3-309": "Del bildene likt i kurvene. Gjør ferdig delestykket.",
-  "G3-310": "Hopp like langt hver gang, ned til 0. Skriv hvor mange hopp det blir.",
+  "G3-310": "Hoppene er like lange. Tell hoppene ned til 0, og skriv svaret.",
   "G3-312": "Se på rutenettet. Skriv tallet som mangler i gangestykket.",
   "G3-311": "Se på rutenettet. Gjør ferdig de fire regnestykkene.",
   "G3-371": "Les regnefortellingen. Bildet viser gruppene. Skriv svaret.",
@@ -2527,14 +2528,14 @@
   "G3-489": "Del figuren i to rektangler med én rett linje. Finn arealet av hver del. Legg dem sammen.",
   "G3-337": "Tell kantene på rutene rundt hele rektangelet. Skriv omkretsen.",
   "G3-339": "Sett ring rundt rektangelet som har samme omkrets som det første.",
-  "G3-346": "Tell alle klossene, også dem du ikke ser. Skriv hvor mange det er.",
+  "G3-346": "Tell alle klossene. Skriv hvor mange det er.",
   "G2-260": "Les av litermålet. Skriv hvor mange milliliter det er.",
   "G2-263": "Les av litermålet. Skriv hvor mange milliliter det er.",
   "G2-503": "Les av litermålet. Skriv hvor mange desiliter det er.",
   "G3-493": "Blyanten ligger ved en linjal. Skriv lengden med en halv centimeters nøyaktighet.",
   "G3-335": "Tell kryssene over hvert tall. Skriv hvor mange det er.",
   "G3-332": "Se på skalaen: Den går med 5 om gangen. Skriv hvor mye hver søyle viser.",
-  "G3-333": "Hvert bilde teller for 5. Skriv hvor mange det egentlig er i hver rad.",
+  "G3-333": "Hvert bilde betyr 5. Skriv hvor mange det er i hver rad.",
   "G3-334": "Les tabellen. Fargelegg en søyle for hvert tall.",
   "G3-341": "Sett ring rundt hver rette vinkel. Sjekk med hjørnet på et ark.",
   "G3-340": "Er det et rektangel? Et kvadrat er også et rektangel. Tegn en strek til riktig boks.",
@@ -2611,5 +2612,47 @@
   "take": {
    "G1-266": 1
   }
+ },
+ "checkTitle": {
+  "nok-monstre-og-ukedager": "Mønstre",
+  "no2-lengde-og-masse": "Lengde, masse og volum"
+ },
+ "saysBeside": [
+  "G1-160"
+ ],
+ "oneRegroup": [
+  "G3-357"
+ ],
+ "turnPos": [
+  "K-008",
+  "K-606",
+  "K-018",
+  "K-011",
+  "G1-114",
+  "G2-352",
+  "G2-218",
+  "G2-219",
+  "G1-383",
+  "G2-255",
+  "G2-257",
+  "K-397"
+ ],
+ "spreadPos": [
+  "K-371",
+  "K-046",
+  "K-368",
+  "K-065",
+  "K-018",
+  "K-039",
+  "G1-224",
+  "G2-344",
+  "G3-376"
+ ],
+ "typeTitle": {
+  "G2-209": "Like grupper: fra pluss til gange",
+  "G3-371": "Regnefortellinger med gange og deling",
+  "G3-376": "Gange og deling blandet",
+  "G3-486": "To steg: gange og deling",
+  "G3-378": "Logikk med fire barn"
  }
 }

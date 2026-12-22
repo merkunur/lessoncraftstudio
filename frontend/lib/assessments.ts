@@ -20,10 +20,11 @@ export interface UnitCheck {
 export type AssessmentUi = Record<string, string>;
 /** The year before school (grade K): a language may give any string a second wording under <key>_K (a check there is play and
  *  observation, not a test on paper). A language without such keys keeps its strings. */
-export const uiForGrade = (ui: AssessmentUi, grade: string): AssessmentUi => {
-  if (grade !== 'K') return ui;
+export const uiForGrade = (ui: AssessmentUi, grade: string, subject = ''): AssessmentUi => {
   const out = { ...ui };
-  for (const k of Object.keys(ui)) if (k.endsWith('_K') && ui[k.slice(0, -2)] != null) out[k.slice(0, -2)] = ui[k];
+  // (fr-units-1, 2026-12-22) … and one for a subject (<key>_literacy: other words and sentences, no numbers), or for a grade's subject (<key>_1_literacy)
+  const tails = [subject && `_${subject}`, grade === 'K' && '_K', subject && `_${grade}_${subject}`].filter(Boolean) as string[];
+  for (const t of tails) for (const k of Object.keys(ui)) if (k.endsWith(t) && ui[k.slice(0, -t.length)] != null) out[k.slice(0, -t.length)] = ui[k];
   return out;
 };
 

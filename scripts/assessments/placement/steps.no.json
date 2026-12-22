@@ -1,13 +1,17 @@
 {
  "$comment": "The ladders of the Norwegian placement checks, easiest step first: \"<path>\": [[\"<unit id>\", \"<lesson key>\", {\"startAt\": n, \"reason\": \"...\"}], ...]; the third part only where the child starts at another lesson than the step's. Paths and page addresses: lib/lang.js placementSlug. A path left out has no placement check.",
+ "$keepOrder": [
+  "counting-number-sense",
+  "multiplication-facts"
+ ],
  "counting-number-sense": [
-  [
-   "nok-tallene-til-10",
-   "K:count-how-many"
-  ],
   [
    "nok-flere-faerre-like-mange",
    "K:compare-groups#flere-faerre-like-mange"
+  ],
+  [
+   "nok-tallene-til-10",
+   "K:count-how-many"
   ],
   [
    "nok-tallene-til-20",
@@ -93,11 +97,15 @@
   ],
   [
    "no3-gangetabellen",
-   "3:times-tables#gangetabellen-3"
+   "3:times-tables#gangetabellen-2"
   ],
   [
    "no3-divisjon",
    "3:mult-div-relationship"
+  ],
+  [
+   "no3-gangetabellen",
+   "3:times-tables#gangetabellen-3"
   ]
  ]
 }

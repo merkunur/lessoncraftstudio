@@ -7657,5 +7657,36 @@
     "title": "Anpassad till sin plats: fötter, päls och näbb",
     "instruction": "Vad hjälper djuret: fötterna, pälsen eller näbben? Kryssa. Skriv färdigt.",
     "printTitle": "Anpassad till sin plats: fötter, päls och näbb"
+  },
+  "G2-037": {
+    "title": "Rita en bild till sagan",
+    "instruction": "Vad är nära och vad är långt bort? Skriv bokstaven. Läs och rita sagan."
+  },
+  "G2-038": {
+    "title": "Vilket material passar till bilden?",
+    "instruction": "Teckna, måla, forma eller fotografera? Kryssa. Svara på frågan."
+  },
+  "G2-039": {
+    "title": "Kollage: gamla bilder blir en ny bild",
+    "instruction": "Skriv 1 till 5. Svara på frågan. Planera ett eget kollage.",
+    "printTitle": "Kollage: gamla bilder blir en ny bild"
+  },
+  "G3-009": {
+    "title": "Fotouppdrag: nära, långt bort och uppifrån",
+    "instruction": "Skriv 1 till 6. Dra streck. Skriv om två av dina foton.",
+    "printTitle": "Fotouppdrag: nära, långt bort och uppifrån"
+  },
+  "G3-010": {
+    "title": "Bilder berättar: då och nu",
+    "instruction": "Ser vi det eller tror vi det? Kryssa. Skriv vad du ser, tror och undrar."
+  },
+  "G3-011": {
+    "title": "Bilder och normer: vem är med på bilden?",
+    "instruction": "Läs om klassen i Växjö. Svara och räkna. Skriv vad du ser.",
+    "printTitle": "Bilder och normer: vem är med på bilden?"
+  },
+  "G3-012": {
+    "title": "Får jag använda bilden?",
+    "instruction": "Läs. Skriv rätt ord. Vem ska du fråga? Dra streck."
   }
 }

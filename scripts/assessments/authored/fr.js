@@ -334,4 +334,6 @@ Z('place-value', 'fr2-nombres-jusqu-a-1000', '2:round-to-ten', { cols: 2, instr:
 Z('place-value', 'fr3-nombres-jusqu-a-10000', '3:compare-4-digit', signes([[[3586, 3568], [1830, 6478]], [[7908, 7980], [4038, 2951]]]));
 Z('multiplication-facts', 'fr3-tables-multiplication', '3:times-tables#tables-multiplication-5', { cols: 2, instr: 'Calcule. Le premier résultat t\'aide pour le deuxième.', A: [calc(['6 × 7 = [42]', '6 × 70 = [420]']), calc(['8 × 4 = [32]', '8 × 40 = [320]'])], B: [calc(['7 × 6 = [42]', '7 × 60 = [420]']), calc(['4 × 8 = [32]', '4 × 80 = [320]'])] });
 
+Object.assign(P, require('./fr-lit-1.js').P);   // (fr-units-1) le français du CP
+Object.assign(P, require('./fr-lit-2.js').P);   // (fr-units-2) le début du CE1, en français
 module.exports = { P, LOC: 'fr' };

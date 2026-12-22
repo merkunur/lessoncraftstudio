@@ -11,7 +11,7 @@ const SUBJECTS = {
   social: { id: 'sf', word: 'samfunnsfag', slug: 'samfunnsfag' },
 };
 const GRADES = {
-  K: { id: 's', word: 'skolestart', forIt: 'skolestart', slug: 'skolestart' },
+  K: { id: 's', word: 'før skolestart', forIt: 'året før skolestart', slug: 'skolestart' }, // «Skolestart» is August of 1. trinn: the texts say «før skolestart»
   1: { id: '1', word: '1. trinn', forIt: '1. trinn', slug: '1-trinn' },
   2: { id: '2', word: '2. trinn', forIt: '2. trinn', slug: '2-trinn' },
   3: { id: '3', word: '3. trinn', forIt: '3. trinn', slug: '3-trinn' },
@@ -21,23 +21,31 @@ const POSITIONS = {
   middle: { word: 'midten av skoleåret', meta: 'midt i skoleåret', slug: 'midten-av-skolearet' },
   late: { word: 'slutten av skoleåret', meta: 'mot slutten av skoleåret', slug: 'slutten-av-skolearet' },
 };
-// i barnehagen er det ingen time og ingen klasse
-const opplegg = (G) => (G.id === 's' ? 'Vikaropplegg' : 'Vikartime');
-const lært = (G) => (G.id === 's' ? 'det barna har gjort før' : 'det klassen har lært');
-const kan = (G) => (G.id === 's' ? 'det barna kan' : 'det klassen kan');
+// i barnehagen er det ingen time og ingen klasse: «Vikaropplegg», ellers «Vikartime».
+// The first three weeks of 1. trinn: nothing has been taught yet, so nothing is «repetisjon» (Rammeplanen sets no goals for the single child)
+const firstWeeks = (G, w) => G.id === '1' && w <= 3;
 module.exports = {
-  locale: 'no', SUBJECTS, GRADES, POSITIONS, schoolWeeks: 38,
+  locale: 'no', SUBJECTS, GRADES, POSITIONS, schoolWeeks: 38, typeCap: 4,
   weekSlug: 'uke',
   slug: (S, G) => 'vikartime-' + S.slug + '-' + G.slug,
-  week: (S, G, w, n) => ({
-    title: opplegg(G) + ' i ' + S.word + ', ' + G.word + ': uke ' + w,
-    metaTitle: opplegg(G) + ' ' + S.word + ' ' + G.word + ', uke ' + w + ': repetisjon',
-    metaDescription: opplegg(G) + ' i ' + S.word + ' for ' + G.forIt + ', uke ' + w + ' i skoleåret: ' + n + ' arbeidsark som bare repeterer ' + lært(G) + ', 45 minutter, med ferdig vikaropplegg.',
+  // «uke 36» is the calendar week for a Norwegian teacher: the weeks are counted as «skoleuke» (barnehagen: «uke n i barnehageåret»)
+  week: (S, G, w, n) => (G.id === 's' ? {
+    title: 'Vikaropplegg i ' + S.word + ' før skolestart: uke ' + w,
+    metaTitle: 'Vikaropplegg ' + S.word + ' før skolestart, uke ' + w + ': repetisjon',
+    metaDescription: 'Vikaropplegg i ' + S.word + ' for året før skolestart, uke ' + w + ' i barnehageåret: ' + n + ' arbeidsark å velge blant, bare kjent stoff, med gjennomgang til vikaren.',
+  } : {
+    title: 'Vikartime i ' + S.word + ', ' + G.word + ': skoleuke ' + w,
+    metaTitle: 'Vikartime ' + S.word + ' ' + G.word + ', skoleuke ' + w + ': ' + (firstWeeks(G, w) ? 'kjent stoff' : 'repetisjon'),
+    metaDescription: 'Vikartime i ' + S.word + ' for ' + G.forIt + ', skoleuke ' + w + ': 45 minutter, ' + n + ' arbeidsark å velge blant, ' + (firstWeeks(G, w) ? 'bare det de fleste barna kjenner fra før' : 'bare det klassen har lært') + ', med gjennomgang til vikaren.',
   }),
-  fixed: (S, G, P, n) => ({
-    title: opplegg(G) + ' i ' + S.word + ', ' + G.word + ': ' + P.word,
-    metaTitle: opplegg(G) + ' ' + S.word + ' ' + G.word + ': ' + P.word,
-    metaDescription: opplegg(G) + ' i ' + S.word + ' for ' + G.forIt + ' ' + P.meta + ': ' + n + ' arbeidsark som repeterer ' + kan(G) + ', 45 minutter, med ferdig vikaropplegg.',
+  fixed: (S, G, P, n) => (G.id === 's' ? {
+    title: 'Vikaropplegg i ' + S.word + ' før skolestart: ' + P.word.replace('skoleåret', 'barnehageåret'),
+    metaTitle: 'Vikaropplegg ' + S.word + ' før skolestart: ' + P.word.replace('skoleåret', 'året'),
+    metaDescription: 'Vikaropplegg i ' + S.word + ' for året før skolestart, ' + P.meta.replace('skoleåret', 'barnehageåret') + ': ' + n + ' arbeidsark å velge blant, bare kjent stoff, med gjennomgang til vikaren.',
+  } : {
+    title: 'Vikartime i ' + S.word + ', ' + G.word + ': ' + P.word,
+    metaTitle: 'Vikartime ' + S.word + ' ' + G.word + ': ' + P.word,
+    metaDescription: 'Vikartime i ' + S.word + ' for ' + G.forIt + ' ' + P.meta + ': 45 minutter, ' + n + ' arbeidsark å velge blant, bare kjent stoff, med gjennomgang til vikaren.',
   }),
   SLOTS: require('./_lesson-slots.js'),
   // The order of the file. 'fixed' = the three times of year (LESSONS below), 'weeks' = the weeks of the plan. A group whose
@@ -57,19 +65,19 @@ module.exports = {
       late: [['morning', 10, 'K:before-after-back', 'K-021'], ['math', 15, 'K:combine-groups', 'K-028'], ['numbers', 10, 'K:compare-groups', 'K-008'], ['closing', 10, 'K:patterns', 'K-049']],
     } },
     1: { math: {
-      early: [['morning', 10, 'K:before-after-back', 'K-021'], ['math', 15, 'K:number-bonds-k', 'K-274'], ['numbers', 10, 'K:count-sides', 'K-076'], ['closing', 10, 'K:mazes', 'K-413']],
-      middle: [['morning', 10, '1:fluency-within-20', 'G1-214'], ['math', 15, '1:fact-families', 'G1-219'], ['numbers', 10, '1:number-line-placement', 'G1-275'], ['closing', 10, '1:find-the-differences', 'G1-413']],
-      late: [['morning', 10, '1:missing-number-equations', 'G1-215'], ['math', 15, '1:word-problems', 'G1-240'], ['numbers', 10, '1:time-read', 'G1-148'], ['closing', 10, '1:make-10', 'G1-427']],
+      early: [['morning', 10, 'K:count-how-many', 'K-002'], ['math', 15, 'K:count-out-n', 'K-011'], ['numbers', 10, 'K:compare-groups', 'K-008'], ['closing', 10, 'K:same-different-visual', 'K-039']],
+      middle: [['morning', 10, '1:doubles-halves', 'G1-287'], ['math', 15, '1:fact-families', 'G1-220'], ['numbers', 10, '1:number-line-placement', 'G1-275'], ['closing', 10, '1:find-the-differences', 'G1-413']],
+      late: [['morning', 10, '1:missing-number-equations', 'G1-215'], ['math', 15, '1:word-problems', 'G1-238'], ['numbers', 10, '1:hundreds-chart', 'K-633'], ['closing', 10, '1:mazes', 'G1-421']],
     } },
     2: { math: {
       early: [['morning', 10, '1:missing-number-equations', 'G1-215'], ['math', 15, '1:fact-families', 'G1-220'], ['numbers', 10, '1:time-read', 'G1-149'], ['closing', 10, '1:mazes', 'G1-420']],
       middle: [['morning', 10, '1:one-ten-more-less', 'G1-131'], ['math', 15, '1:mental-math-to-100', 'G1-558'], ['numbers', 10, '2:number-line-not-from-zero', 'G2-305'], ['closing', 10, '1:find-the-differences', 'G1-413']],
-      late: [['morning', 10, '1:mental-math-to-100', 'G1-559'], ['math', 15, '1:coins', 'G1-229'], ['numbers', 10, '2:2d-attributes', 'G2-241'], ['closing', 10, '1:make-10', 'G1-427']],
+      late: [['morning', 10, '1:mental-math-to-100', 'G1-559'], ['math', 15, '1:coins', 'G1-229'], ['numbers', 10, '2:2d-attributes', 'G2-241'], ['closing', 10, '2:skip-count-5-10-100', 'G2-304']],
     } },
     3: { math: {
       early: [['morning', 10, '1:mental-math-to-100', 'G1-559'], ['math', 15, '1:open-number-line', 'G2-501'], ['numbers', 10, '2:shopping-money', 'G2-293'], ['closing', 10, '1:mazes', 'G1-422']],
       middle: [['morning', 10, '3:times-tables', 'G3-365'], ['math', 15, '2:column-method', 'G2-255'], ['numbers', 10, '3:rounding', 'G3-388'], ['closing', 10, '2:find-differences', 'G2-389']],
-      late: [['morning', 10, '3:times-tables', 'G3-358'], ['math', 15, '3:division-sharing', 'G3-309'], ['numbers', 10, '3:perimeter', 'G3-337'], ['closing', 10, '2:symmetry-complete', 'G1-432']],
+      late: [['morning', 10, '3:times-tables', 'G3-358'], ['math', 15, '3:division-sharing', 'G3-309'], ['numbers', 10, '3:perimeter', 'G3-337'], ['closing', 10, '2:symmetry-complete', 'G2-266']],
     } },
   },
 };

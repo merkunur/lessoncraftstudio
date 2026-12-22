@@ -127,7 +127,7 @@ function vennlig({ level, v }, rng) {
   if (level === 1) {
     h += X.sec('Hvilken setning er vennlig og tydelig? Sett ring rundt.', () => { const pos = X.positions(rng, 5, 2); return L.map((q, i) => X.card(X.col(X.row(X.num(i) + X.t(q[0], 18), 8) + `<div style="padding-left:28px">${wpick(rng, q[1], [q[2]], pos[i], { fs: 17, h: 34, pad: 11, gap: 10, calc: 'be:' + q[0], cls: 'no-pos' })}</div>`, 4), W, 76, 'padding:0 14px;')).join(''); }, { gap: 6 });
     h += X.sec('Ord som gjør det vennlig. Les dem høyt.', hode);
-    h += X.sec('Be om noe du vil låne. Skriv.', () => start('Kan jeg få låne', { h: 56 }));
+    h += X.sec('Be om noe du vil låne. Skriv.', () => start('Kan jeg', { h: 56 }));
   } else if (level === 2) {
     h += X.sec('Hva sier du? Sett ring rundt den beste setningen.', () => { const pos = X.positions(rng, 3, 3); return L.slice(0, 3).map((q, i) => X.card(X.col(X.row(X.num(i) + X.t(q[0], 18, { style: `color:${T.teal}` }), 8) + `<div style="padding-left:28px">${wpick(rng, q[1], [q[2], q[3]], pos[i], { fs: 16, h: 32, pad: 10, gap: 5, vertical: true, calc: 'be:' + q[0], cls: 'no-pos' })}</div>`, 4), W, 146, 'padding:4px 14px;')).join(''); }, { gap: 6 });
     h += X.sec('Si det samme på en vennlig måte. Skriv.', () => step(B.OMBE, v, 2, 1, 'om').map(([a, b]) => X.t(`«${a}»`, 19) + X.open(b + ' (andre svar kan også passe)', X.lines(1, { h: 54 }), 'ombe')).join(''), { gap: 3 });

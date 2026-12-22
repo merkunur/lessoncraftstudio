@@ -39,7 +39,7 @@ export default async function SubPlanPage({ locale, pack, ui: baseUi, others = [
   for (const k of Object.keys(baseUi)) if (baseUi[k + '_' + pack.grade] != null) ui[k] = baseUi[k + '_' + pack.grade];
   const plan = tTier('name');
   const gate = await getTeacherGate(locale);
-  const gradeLabel = LEVEL_KEY[pack.grade] ? tLevel(LEVEL_KEY[pack.grade]) : pack.grade;
+  const gradeLabel = ui[`gradeName_${pack.grade}`] ? ui[`gradeName_${pack.grade}`] : LEVEL_KEY[pack.grade] ? tLevel(LEVEL_KEY[pack.grade]) : pack.grade;
   const url = canonicalUrl(localePath(locale, 'sub-plans', pack.slug));
   const scriptHref = teacherFileHref(locale, subPackScriptFile(pack));
   // a week day (Part 5.4): its week in the eyebrow and the facts, the grade's sub binder pages beside its own files
@@ -56,7 +56,7 @@ export default async function SubPlanPage({ locale, pack, ui: baseUi, others = [
   const listOf = (names: string[]) => new Intl.ListFormat(locale, { type: 'conjunction' }).format(names);
   const inside = pre
     ? [ui.insideNote, fill(ui.pkInsideScript, { n: pack.blocks.length }), fill(ui.pkInsidePages, { n: sheets }), ui.insideForms, ui.insideClass]
-    : [ui.insideNote, fill(ui.insideScript, { n: pack.blocks.length }), fill(spare ? ui.verSpareInside : ui.insidePages, { n: sheets }), ui.insideForms, ui.insideClass,
+    : [ui.insideNote, fill(ui.insideScript, { n: pack.blocks.length }), fill(spare ? ui[`verSpareInside_${pack.grade}`] ?? ui.verSpareInside : ui.insidePages, { n: sheets }), ui.insideForms, ui.insideClass,
       ...(versions.length && ui.verInside ? [fill(ui.verInside, { list: listOf(versions.map((v) => ui[`verName_${v.id}`])) })] : [])];
   // two sample pages: the reading block and the math block (every pack has both); a preschool day: table time and art
   const samples = (pre ? ['table', 'art'] : ['reading', 'math']).map((k) => pack.blocks.find((b) => b.key === k && b.core)).filter(Boolean) as SubBlock[];
@@ -114,7 +114,7 @@ export default async function SubPlanPage({ locale, pack, ui: baseUi, others = [
           <p className="un-facts">
             <span>{fill(pre ? ui.pkFactBlocks : ui.factBlocks, { n: pack.blocks.length })}</span>
             <span>{fill(pre ? ui.pkFactMinutes : ui.factMinutes, { n: pack.minutes })}</span>
-            <span>{isWeek ? fill(ui.weekFact, { n: pack.week ?? '' }) : pre ? ui.pkFactReview : ui.factReview}</span>
+            <span>{isWeek ? (pack.week === 1 && ui[`weekFactFirst_${pack.grade}`]) || fill(ui.weekFact, { n: pack.week ?? '' }) : pre ? ui.pkFactReview : ui.factReview}</span>
           </p>
           {pre && unit ? <p className="sp-unit-link">{ui.pkUnitLead} <a href={`/${locale}/units/${unit.slug}`}>{unit.title}</a></p> : null}
         </header>

@@ -186,8 +186,8 @@ module.exports = {
       },
     },
     'K:same-different-visual': {
-      ...T('« Dans chaque rangée, toutes les images sont pareilles, sauf une. Regardez-les une par une et entourez celle qui est différente. »',
-        'Dessinez au tableau quatre ronds et un carré. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu\'il voit.',
+      ...T('« Dans chaque rangée, une image n\'a pas la même taille que les autres. Regardez-les une par une et entourez-la. »',
+        'Dessinez au tableau trois petits ronds et un grand. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu\'il voit.',
         'L\'élève suit la rangée avec le doigt et nomme chaque image. S\'il hésite, il compare la première image à chacune des autres.'),
       byType: {
         'K-062': T('« Parmi toutes ces images, deux sont exactement pareilles : ce sont des jumelles. Cherchez-les et entourez-les toutes les deux. »',

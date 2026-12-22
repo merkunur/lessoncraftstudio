@@ -227,7 +227,7 @@ function widthOf(part) { let max = 1; const ctx = { key: false, box: (a) => { ma
 function pseudoType(part, form, typeId) {
   // (the cutter wants a page of two tasks at least: a part of one card shows it twice, and the builder takes the first)
   const w = widthOf(part), cards = part[form].length > 1 ? part[form] : [part[form][0], part[form][0]];
-  const page = (args, x) => KIT.page(cards.map((c, i) => (part[form].length > 1 ? `<span class="ws-card-badge">${i + 1}</span>` : '') + c({ key: !!x.answerKey, box: (a) => `<span class="fa-box" data-lcs-answer="${esc(a)}" style="width:${w}px"></span>` })), { cols: part.cols || 1, css: CSS });
+  const page = (args, x) => KIT.page(cards.map((c, i) => (part[form].length > 1 ? `<span class="ws-card-badge">${i + 1}</span>` : '') + c({ key: !!x.answerKey, box: (a) => `<span class="fa-box" data-lcs-answer="${esc(a)}" style="width:${w}px"></span>` })), { cols: part.cols || 1, css: CSS + (part.css || '') });   // (fr-units-1) css: a part's own look
   return { id: typeId, checkPage: page, build: page };
 }
 module.exports = { partOf, pseudoType, calc, compare, column, seq, suite, text, story, choose, say, shape, solid, image, pic, many, frame, blocks, blocks3, coin, money, purse, pay, euros, setClock, readClock, hm, line, hops, segment, pencil, squares, measure, rectCm, gridFig, bar, pie, boxGrid, bigger, colour, pattern, join, cubes, count, balance, chart, thermo, rank, family, symmetric, biggest, longest, num, face, EAR, boxed, card: KIT.card, drawn, die, trueEq, esc, NB };

@@ -5977,5 +5977,150 @@
   "G3-690": {
     "title": "Mijn leerkaart: dit kan ik nu",
     "instruction": "Kleur het rondje bij elke zin en maak de zinnen over dit jaar af."
+  },
+  "K-126": {
+    "title": "Dichtbij of ver weg? Getallen op de telrij",
+    "instruction": "Tel de stappen. Omcirkel het getal dat het dichtst bij het gele kaartje ligt.",
+    "printTitle": "Dichtbij of ver weg? Getallen op de telrij"
+  },
+  "K-127": {
+    "title": "Telt Beer goed? Zoek de fout in de telrij",
+    "instruction": "Tel de rij. Omcirkel het kaartje dat verkeerd ligt.",
+    "printTitle": "Telt Beer goed? Zoek de fout in de telrij"
+  },
+  "K-128": {
+    "title": "Klopt dat? Meer, minder of evenveel",
+    "instruction": "Kijk niet alleen naar de lange rij: tel! Klopt het wat Beer zegt?",
+    "printTitle": "Klopt dat? Meer, minder of evenveel"
+  },
+  "K-129": {
+    "title": "Nul: er is er niet één",
+    "instruction": "Hoeveel zijn het er? Omcirkel het getal.",
+    "printTitle": "Nul: er is er niet één"
+  },
+  "K-130": {
+    "title": "Is dat eerlijk verdeeld?",
+    "instruction": "Op één bord ligt te veel. Omcirkel dat bord.",
+    "printTitle": "Is dat eerlijk verdeeld?"
+  },
+  "K-131": {
+    "title": "Groot, groter: groeit alles mee?",
+    "instruction": "Klein, middelste of groot: omcirkel wat bij het dier past.",
+    "printTitle": "Groot, groter: groeit alles mee?"
+  },
+  "K-132": {
+    "title": "Het recept: voor één en voor twee",
+    "instruction": "Kijk naar het recept. Hoeveel heb je samen nodig? Omcirkel.",
+    "printTitle": "Het recept: voor één en voor twee"
+  },
+  "K-133": {
+    "title": "Welk kleed is het grootst? Oppervlakte vergelijken",
+    "instruction": "Tel de tegels. Schrijf 1 bij het kleinste kleed, dan 2 en 3.",
+    "printTitle": "Welk kleed is het grootst? Oppervlakte vergelijken"
+  },
+  "K-134": {
+    "title": "Hoog glas, breed glas: waar zit het meeste water in?",
+    "instruction": "Het water gaat naar een ander glas. Klopt het wat je hoort?",
+    "printTitle": "Hoog glas, breed glas: waar zit het meeste water in?"
+  },
+  "K-135": {
+    "title": "Zwaar of licht? Wegen met een balans",
+    "instruction": "Denk eerst na. Welke balans klopt? Omcirkel.",
+    "printTitle": "Zwaar of licht? Wegen met een balans"
+  },
+  "K-136": {
+    "title": "Hoe laat is het? Hele uren op de klok",
+    "instruction": "Kijk naar de wijzers. Omcirkel de wekker met dezelfde tijd.",
+    "printTitle": "Hoe laat is het? Hele uren op de klok"
+  },
+  "K-137": {
+    "title": "De kalender: nog hoeveel nachtjes slapen?",
+    "instruction": "Zoek het plaatje op de kalender. Welke datum? Hoeveel nachtjes?",
+    "printTitle": "De kalender: nog hoeveel nachtjes slapen?"
+  },
+  "K-138": {
+    "title": "Hoelang duurt het? Tijd meten",
+    "instruction": "Tel de klappen. Bij wie duurt het langer of korter?",
+    "printTitle": "Hoelang duurt het? Tijd meten"
+  },
+  "K-139": {
+    "title": "Winkeltje spelen: betaal met hele euro’s",
+    "instruction": "Met welke munten betaal je precies? Omcirkel.",
+    "printTitle": "Winkeltje spelen: betaal met hele euro’s"
+  },
+  "K-140": {
+    "title": "De speelgoedkast: wat staat er verkeerd?",
+    "instruction": "Twee dingen zijn omgewisseld. Omcirkel ze allebei rechts.",
+    "printTitle": "De speelgoedkast: wat staat er verkeerd?"
+  },
+  "K-106": {
+    "title": "Bouwkaart: bouw na met blokken",
+    "instruction": "Wat komt eerst? Schrijf 1, 2, 3, 4 en bouw het na.",
+    "printTitle": "Bouwkaart: bouw na met blokken"
+  },
+  "K-107": {
+    "title": "Vouwen en knippen met een vouwblaadje",
+    "instruction": "Knip en vouw open. Welke vorm zie je dan? Omcirkel.",
+    "printTitle": "Vouwen en knippen met een vouwblaadje"
+  },
+  "K-108": {
+    "title": "Spiegelen: kijk met een spiegeltje",
+    "instruction": "Is het goed gespiegeld? Kijk met het spiegeltje. Omcirkel de duim.",
+    "printTitle": "Spiegelen: kijk met een spiegeltje"
+  },
+  "K-109": {
+    "title": "Vormen leggen: welk stuk past wel en welk niet?",
+    "instruction": "Leg de schaduw. Welk stuk is over? Omcirkel.",
+    "printTitle": "Vormen leggen: welk stuk past wel en welk niet?"
+  },
+  "K-110": {
+    "title": "De dagplanning: wat doen we vandaag?",
+    "instruction": "Volg de pijl: wat komt ervoor of erna? Omcirkel.",
+    "printTitle": "De dagplanning: wat doen we vandaag?"
+  },
+  "K-820": {
+    "title": "Groter, kleiner of gelijk? Getallen vergelijken",
+    "instruction": "Van klein naar groot: schrijf 1, 2 en 3.",
+    "printTitle": "Groter, kleiner of gelijk? Getallen vergelijken"
+  },
+  "K-955": {
+    "title": "Getallen om ons heen: wat vertelt het getal?",
+    "instruction": "Wat betekent het getal? Klopt wat je hoort? Omcirkel de duim.",
+    "printTitle": "Getallen om ons heen: wat vertelt het getal?"
+  },
+  "K-956": {
+    "title": "Eerlijk meten met blokjes: hoe lang is het?",
+    "instruction": "Tel de blokjes. Hoe lang is het? Omcirkel.",
+    "printTitle": "Eerlijk meten met blokjes: hoe lang is het?"
+  },
+  "K-180": {
+    "title": "Meten met je handen en voeten",
+    "instruction": "Grote of kleine handen en voeten: wie heeft er meer nodig?",
+    "printTitle": "Meten met je handen en voeten"
+  },
+  "K-727": {
+    "title": "Vol of leeg? Waar kan het meeste in?",
+    "instruction": "Van weinig naar veel: schrijf 1, 2 en 3.",
+    "printTitle": "Vol of leeg? Waar kan het meeste in?"
+  },
+  "K-849": {
+    "title": "Munten en briefjes: hoeveel euro is het?",
+    "instruction": "Waar ligt het meeste geld? Omcirkel. Schrijf dan 1, 2 en 3.",
+    "printTitle": "Munten en briefjes: hoeveel euro is het?"
+  },
+  "K-958": {
+    "title": "De route van de bij: volg de pijlen",
+    "instruction": "Welke pijlen brengen de bij naar haar plek? Omcirkel.",
+    "printTitle": "De route van de bij: volg de pijlen"
+  },
+  "K-823": {
+    "title": "Staafdiagram: tellen, kleuren en vergelijken",
+    "instruction": "Tel de plaatjes en kleur evenveel vakjes. Omcirkel daarna.",
+    "printTitle": "Staafdiagram: tellen, kleuren en vergelijken"
+  },
+  "K-886": {
+    "title": "Dagritme, weekritme en jaarritme",
+    "instruction": "Zet de dag op volgorde. Zoek gisteren en morgen.",
+    "printTitle": "Dagritme, weekritme en jaarritme"
   }
 }

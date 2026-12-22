@@ -31,7 +31,13 @@ const ui = JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'as
 // (sv-units-k review, 2026-12-22) the year before school is no test in writing: a language may give any string a second wording for
 // Kindergarten under <key>_K (play and observation: no points, no class list, no handing out). A language without such keys prints as before.
 const uiK = Object.assign({}, ui); for (const k of Object.keys(ui)) if (/_K$/.test(k) && ui[k.slice(0, -2)] != null) uiK[k.slice(0, -2)] = ui[k];
-const uiOf = (c) => (String(c.grade) === 'K' && !(c.year && c.year.time === 'placement') ? uiK : ui);
+// (fr-units-1, 2026-12-22) … and one for a subject (<key>_literacy: other words and sentences, no numbers), or for a grade's subject (<key>_1_literacy)
+const over = (base, tail) => { const ks = Object.keys(ui).filter((k) => k.endsWith(tail) && ui[k.slice(0, -tail.length)] != null); return ks.length ? Object.assign({}, base, Object.fromEntries(ks.map((k) => [k.slice(0, -tail.length), ui[k]]))) : base; };
+const UIS = new Map();
+const uiOf = (c) => { if (c.year && c.year.time === 'placement') return ui;
+  const g = String(c.grade), id = g + '|' + c.subject; if (UIS.has(id)) return UIS.get(id);
+  let u = c.subject ? over(ui, '_' + c.subject) : ui; if (g === 'K') u = u === ui ? uiK : over(u, '_K'); if (c.subject) u = over(u, '_' + g + '_' + c.subject);
+  UIS.set(id, u); return u; };
 const MARKS = require('./lib/listen-marks.js');
 const YEAR = process.argv.includes('--year');
 // (Stage C-3) --placement: the teacher pages of the placement checks (lib/placement-pages.js): the stop rule, the steps,
@@ -55,6 +61,7 @@ const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : 
  *  data-lcs-teacher-reads (the story or fact text a Kindergarten or Grade 1 child listens to). The words never stand on
  *  the child's form; they stand on the key (build-checks.js) and here, per part and per form. No such part: nothing. */
 function readAloud(c) {
+  const ui = uiOf(c);
   // (sv-units-k review, 2026-12-22) cards with a picture mark: what the adult says before each card, the mark beside it
   if (ui.markSay && c.sections.some((s) => (s.marksA || []).some(Boolean))) {
     const said = (s, m, t) => (m || []).map((id, i) => (id ? '<p class="read say">' + MARKS.svg(id, 22) + '<span>' + esc(fill(ui.markSay, { mark: ui['mark_' + id], text: t[i] })) + '</span></p>' : '')).join('');
@@ -95,11 +102,12 @@ function writingRows(W) {
   return '<tr class="wr"><td class="p">' + W.part + '</td><td><b>' + esc(wui(W, 'tpWrPart')) + '</b></td><td>' + esc(fill(ui.tpWrTasks, { a: inQ(shortTask(W.promptA)), b: inQ(shortTask(W.promptB)) })) + '</td><td class="n">' + W.max + '</td></tr>'
     + W.points.map((p, i) => '<tr class="wp"><td></td><td><b>' + esc(pointRef(i)) + '</b> ' + esc(p.name) + '</td><td>' + esc(kindOf(p)) + '</td><td class="n">' + p.max + '</td></tr>').join('');
 }
-function rubricSection(W, R) {
+const uiAll = ui;
+function rubricSection(W, R, ui = uiAll) {
   const LV = [['notYet', 'wrNotYet', 0], ['nearly', 'wrNearly', 1], ['secure', 'wrSecure', 2]];
   const point = (p, i) => '<div class="wpoint"><h3><span class="ref">' + esc(pointRef(i)) + '</span> ' + esc(p.name) + ' <small>' + esc(kindOf(p)) + ' · /2</small></h3>'
     + '<table class="rub"><thead><tr><th></th>' + LV.map(([, k, v]) => '<th>' + esc(ui[k]) + ' · ' + v + '</th>').join('') + '</tr></thead><tbody>'
-    + '<tr><th>' + esc(ui.tpWrShows) + '</th>' + LV.map(([l]) => '<td>' + esc(p[l].shows) + '</td>').join('') + '</tr>'
+    + '<tr><th>' + esc((W.observe && ui.tpObsShows) || ui.tpWrShows) + '</th>' + LV.map(([l]) => '<td>' + esc(p[l].shows) + '</td>').join('') + '</tr>'
     + '<tr><th>' + esc(ui.tpWrExample) + '</th>' + LV.map(([l]) => '<td class="ex">' + esc(p[l].example) + '</td>').join('') + '</tr>'
     + '<tr><th>' + esc(ui.tpWrNext) + '</th>' + LV.map(([l]) => '<td>' + esc(p.next[l]) + '</td>').join('') + '</tr>'
     + '</tbody></table></div>';
@@ -113,10 +121,10 @@ function html(c) {
   const lessonOf = (n) => u.lessons.find((l) => l.n === n);
   const W = c.writing || null, R = W ? RUBRICS[c.unit] : null;
   if (W && !R) throw new Error(c.unit + ': the check has a writing part and rubrics/' + loc + '.json has no entry for it');
-  if (W && W.observe && ui === uiK && ui.tpObsLead_K) W.ui = Object.assign({ tpHow3Observe: ui.tpHow3Observe, tpObsLead: ui.tpObsLead, tpObsPart: ui.tpObsPart, obsScoreTitle: ui.obsScoreTitle }, R.ui);   // (förskoleklass texts, `_K`)
+  if (W && W.observe && String(c.grade) === 'K' && ui.tpObsLead_K) W.ui = Object.assign({ tpHow3Observe: ui.tpHow3Observe, tpObsLead: ui.tpObsLead, tpObsPart: ui.tpObsPart, obsScoreTitle: ui.obsScoreTitle }, ui.tpObsGridKey ? { tpObsGridKey: ui.tpObsGridKey } : {}, R.ui);   // (förskoleklass texts, `_K`)
   if (W && W.observe && R.ui && !W.ui) W.ui = R.ui;   // (F-5 review) the part's own heads, from its rubric
   const total = c.sections.reduce((k, s) => k + s.cards, 0) + (W ? W.max : 0);
-  const score = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td><b>' + esc(fill(ui.lessonRef, { n: s.lesson })) + '</b> ' + esc(s.lessonTitle) + '</td><td>' + esc(s.typeTitle) + '</td><td class="n">' + s.cards + '</td></tr>').join('')
+  const score = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td><b>' + esc(fill(ui.lessonRef, { n: s.lesson })) + '</b> ' + esc(s.lessonTitle) + '</td><td>' + esc(/\{[A-Za-z_]+\}/.test(s.typeTitle) ? ((lessonOf(s.lesson).paper || []).find((x) => x.type === s.type) || {}).title || s.lessonTitle : s.typeTitle) + '</td><td class="n">' + s.cards + '</td></tr>').join('')
     + (W ? writingRows(W) : '') + '<tr class="sum"><td></td><td><b>' + esc(ui.tpTotal) + '</b></td><td></td><td class="n">' + total + '</td></tr>';
   // the class record: one pair of narrow columns (A, B) per part, then the totals
   const head = '<tr><th class="name" rowspan="2">' + esc(ui.tpColName) + '</th>' + c.sections.map((s) => '<th colspan="2">' + s.part + '<small> /' + s.cards + '</small></th>').join('') + (W ? W.points.map((p, i) => '<th colspan="2" class="w">' + esc(pointRef(i)) + '<small> /' + p.max + '</small></th>').join('') : '') + '<th colspan="2">' + esc(ui.tpTotal) + '<small> /' + total + '</small></th></tr>'
@@ -132,7 +140,7 @@ function html(c) {
     const easy = p && p.hard ? fill(ui.tpEasyHarder, { title: p.title }) : ui.tpEasyOn;
     return '<tr><td class="p">' + s.part + '</td><td><b>' + esc(fill(ui.lessonRef, { n: s.lesson })) + '</b> ' + esc(s.lessonTitle) + '</td><td>' + esc(still) + '</td><td>' + esc(easy) + '</td><td>' + esc(l.screen && l.screen.title ? l.screen.title : ui.tpNone) + '</td></tr>';
   }).join('');
-  const left = c.notCovered.length ? '<p class="left">' + esc(fill(ui.tpNotCovered, { lessons: c.notCovered.map((n) => fill(ui.lessonRef, { n })).join(', ') })) + '</p>' : '';
+  const left = c.notCovered.length ? '<p class="left">' + esc(fill(ui['tpNotCovered_' + c.unit] || ui.tpNotCovered, { lessons: c.notCovered.map((n) => fill(ui.lessonRef, { n })).join(', ') })) + '</p>' : '';
   return '<!doctype html><html lang="' + loc + '"><head><meta charset="utf-8"><title>' + esc(fill(ui.tpTitle, { unit: c.title })) + '</title>'
     + '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">'
     + '<style>' + CSS + '</style></head><body>'
@@ -140,10 +148,10 @@ function html(c) {
     + '<section><h2>' + esc(ui.tpHowTitle) + '</h2><ul class="how"><li>' + (W ? [ui.tpHow1, ui.tpHow2, ui.tpHow3Plain, wui(W, 'tpHow3Writing')] : [ui.tpHow1, ui.tpHow2, ui.tpHow3]).map(esc).join('</li><li>') + '</li></ul><p class="honest">' + esc(ui.tpHonest) + '</p></section>'
     + '<section><h2>' + esc(ui.tpScoreTitle) + '</h2><table class="score"><thead><tr><th>' + esc(ui.tpColPart) + '</th><th>' + esc(ui.tpColLesson) + '</th><th>' + esc(ui.tpColFrom) + '</th><th class="n">' + esc(ui.tpColPoints) + '</th></tr></thead><tbody>' + score + '</tbody></table>' + left + '</section>'
     + readAloud(c)
-    + (W ? rubricSection(W, R) : '')
+    + (W ? rubricSection(W, R, ui) : '')
     + '<section class="newpage"><h2>' + esc(ui.tpNextTitle) + '</h2><p class="lead">' + esc(ui.tpNextLead) + '</p><table class="next"><thead><tr><th>' + esc(ui.tpColPart) + '</th><th>' + esc(ui.tpColLesson) + '</th><th>' + esc(ui.tpColStill) + '</th><th>' + esc(ui.tpColEasy) + '</th><th>' + esc(ui.tpColScreen) + '</th></tr></thead><tbody>' + next + '</tbody></table>'
     + '<p class="where">' + esc(HOST + '/' + loc + '/units/' + c.slug) + '</p></section>'
-    + '<section class="newpage"><h2>' + esc(ui.tpGridTitle) + '</h2><p class="lead">' + esc(ui.tpGridLead) + '</p>' + (W ? '<p class="lead">' + esc(fill(wui(W, 'tpWrGridKey'), { list: W.points.map((p, i) => pointRef(i) + ' ' + p.name).join('; ') })) + '</p>' : '') + '<table class="grid"><thead>' + head + '</thead><tbody>' + Array.from({ length: ROWS }, () => line).join('') + '</tbody></table></section>'
+    + '<section class="newpage"><h2>' + esc(ui.tpGridTitle) + '</h2><p class="lead">' + esc(ui.tpGridLead) + '</p>' + (W ? '<p class="lead">' + esc(fill(wui(W, 'tpWrGridKey'), { list: W.points.map((p, i) => pointRef(i) + ' ' + p.name).join(loc === 'fr' ? ' ; ' : '; ') })) + '</p>' : '') + '<table class="grid"><thead>' + head + '</thead><tbody>' + Array.from({ length: ROWS }, () => line).join('') + '</tbody></table></section>'
     + '</body></html>';
 }
 
@@ -213,7 +221,7 @@ tr.sum { break-before: avoid; page-break-before: avoid; }
   const only = arg('unit', '') ? arg('unit', '').split(',') : null;
   for (const c of checks.filter((x) => !only || only.includes(x.unit))) {
     const page = await browser.newPage();
-    await page.setContent(PLACEMENT ? placementHtml(c, { ui: uiOf(c), loc, esc, fill, HOST, CSS, ROWS, readAloud, writingRows, rubricSection, RUBRICS }) : YEAR ? yearHtml(c, { ui: uiOf(c), loc, esc, fill, HOST, CSS, ROWS, readAloud }) : html(c), { waitUntil: 'networkidle0', timeout: 120000 });
+    await page.setContent(PLACEMENT ? placementHtml(c, { ui: uiOf(c), loc, esc, fill, HOST, CSS, ROWS, readAloud, writingRows, rubricSection, RUBRICS }) : YEAR ? yearHtml(c, { ui: uiOf(c), loc, esc, fill, HOST, CSS, ROWS, readAloud, units }) : html(c), { waitUntil: 'networkidle0', timeout: 120000 });
     await page.evaluate(() => document.fonts.ready);
     const dir = path.join(REPO, 'out', 'teacher-files', loc, 'checks', c.unit);
     fs.mkdirSync(dir, { recursive: true });

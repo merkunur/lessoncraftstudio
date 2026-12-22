@@ -752,11 +752,11 @@
    ]
   },
   "fr1-lit-bienvenue-au-cp": {
-   "of": "5f15c334c4a6785a",
+   "of": "312329d616c5b965",
    "A": [
     [
-     "55274b5fa8011789",
-     "2e99e8f3ab812efb"
+     "2e99e8f3ab812efb",
+     "a12b3a523658982f"
     ],
     [
      "44b4519b915387fe",
@@ -767,17 +767,17 @@
      "38f9591244f4c58d"
     ],
     [
-     "5d7fdb274a464e2e",
+     "91cebd544b3daf3e",
      "46e3e652f9146254"
     ]
    ],
    "B": [
     [
-     "3b335d6dd6a8ca38",
-     "46233d19f2b8cf45"
+     "0783c7f117277781",
+     "79891c5f6f037902"
     ],
     [
-     "af06809593ec4cf2",
+     "f49b0debf70cc7f5",
      "3aa5d3cf836e8c93"
     ],
     [
@@ -791,10 +791,10 @@
    ]
   },
   "fr1-lit-premiers-sons": {
-   "of": "411b5f2afb378db9",
+   "of": "d1ca1e6b371f0ba2",
    "A": [
     [
-     "82cab5f29af12d01",
+     "2f46662079b9f6b4",
      "735fb8226371afc5"
     ],
     [
@@ -806,9 +806,9 @@
      "8a10ed4bbc9cadf8"
     ],
     [
-     "4a4f99c9b6d44765",
-     "a49b779d50da787b",
-     "39b3c0cf2157faff"
+     "13723dd9ae9fd255",
+     "9ec067e73a13b2f5",
+     "faec6a0a3f38d8e4"
     ]
    ],
    "B": [
@@ -818,37 +818,37 @@
     ],
     [
      "1e62ad9babd0212e",
-     "be2f5b21918c8abc"
+     "87f0575dbe64de36"
     ],
     [
-     "82fdd1b333019b27",
+     "555f89e35e337129",
      "9f48ced21e80e4b6"
     ],
     [
-     "da7bb3aca709b27d",
-     "1cde40adfeba35dd",
-     "78d2b3ab8a42c289"
+     "a1c0accba69240bb",
+     "68430a3da73d28c5",
+     "4e060cc4795c2abf"
     ]
    ]
   },
   "fr1-lit-sons-n-p-t-d-b-on-an": {
-   "of": "5ff81f52c24cf6c1",
+   "of": "6f7b9108a29c60c0",
    "A": [
     [
      "e40036bea4ec1058",
-     "0c2c5420d0861b0e"
+     "b560d575fc661bd1"
     ],
     [
-     "af6a0d691cbfa695",
-     "bd6463c628ac47bd"
+     "23cbc712e6d67a0b",
+     "c67cac5ee6839f55"
     ],
     [
-     "563aaf75c3ba7133",
-     "a0fd628cfa320e9e"
+     "89635a171bb4605b",
+     "50fb8747a36ce887"
     ],
     [
-     "c7e94205898ea1fe",
-     "64495888ef0c00fe"
+     "0cfda6120ce49782",
+     "bdfdb6452bf2781d"
     ]
    ],
    "B": [
@@ -857,56 +857,56 @@
      "2ea63374e89d0a72"
     ],
     [
-     "ef13a49421a7bedc",
+     "3fcdf44826a2d967",
      "382f66746ec29f1f"
     ],
     [
-     "915fc62ca086ef08",
+     "e4bf7d86abca62d0",
      "143558d69431642c"
     ],
     [
-     "5f6f218b952ff981",
-     "84c2e752a171aaa1"
+     "68dfdf3eb82cab4a",
+     "fe17abb58a17d4d8"
     ]
    ]
   },
   "fr1-lit-cursive-et-copie": {
-   "of": "99f7cb18401e5973",
+   "of": "33eea38a4b14c9ba",
    "A": [
     [
      "3442fa996380bbc6",
      "684fa0167a778bb8"
     ],
     [
-     "f3a80f861ee397e9",
-     "4841095f5c738d9a"
+     "6b4e1a4fcca92bdd",
+     "6e9f020e37943501"
     ],
     [
-     "4ef6112cf78fb11b",
-     "8ca27d7157626b89"
+     "3d3426f34ca5a1dd",
+     "36b077ed876f4350"
     ]
    ],
    "B": [
     [
-     "1247174ccfc2ac1d",
+     "d639c8d94e5c2be2",
      "324e2dda22bced0e"
     ],
     [
-     "4c04595001f89e19",
-     "e33ade107d4b6307"
+     "86b71ebb421e96b1",
+     "86362c356f61282f"
     ],
     [
-     "b3d0a564727fbfba",
-     "1518609c4f1a3d38"
+     "282d975174050b85",
+     "d1838091e7ddf19c"
     ]
    ]
   },
   "fr1-lit-sons-c-g-e-oi-eu-z": {
-   "of": "c01a1836ee1edf23",
+   "of": "ef224276e67c8372",
    "A": [
     [
-     "d0a2ad87d8f76735",
-     "c16ea3e360644ece"
+     "43defd073809ff64",
+     "de0cff95af0aee00"
     ],
     [
      "cbcb9e2c4de970e7",
@@ -917,8 +917,8 @@
      "ff2db3b788a3e7f2"
     ],
     [
-     "291a6b1c092c33ea",
-     "1ab0d2132894201d"
+     "6127105a1d620039",
+     "4b27a0375c11106c"
     ]
    ],
    "B": [
@@ -927,21 +927,21 @@
      "e70870abcda92572"
     ],
     [
-     "ed05e211ed0f9d15",
-     "ebe23537a1fb9709"
+     "ebe23537a1fb9709",
+     "1d704a5c0a7ab363"
     ],
     [
      "8fc5b1e7e7d338a0",
      "cae05473c13faac4"
     ],
     [
-     "9b0551da760765a3",
-     "7cda4c82e6d2f552"
+     "ce88f7f3ceb2ef0c",
+     "2ce46ae6b386493f"
     ]
    ]
   },
   "fr1-lit-sons-in-au-en-ai-c-g-doux": {
-   "of": "7198984733392264",
+   "of": "abbd8dcd80ff8189",
    "A": [
     [
      "c95b6fa70bcc82a1",
@@ -952,12 +952,12 @@
      "4a54674dc2564ffc"
     ],
     [
-     "4f5951b8dee38dda",
-     "b7f05b6906cfcd0a"
+     "8890c35e0f2f2e69",
+     "d65df57c024bd4ce"
     ],
     [
      "41afa6097a8e3cc0",
-     "7b74186dc1a1fb2f"
+     "a1eb7ccd9e4bd420"
     ]
    ],
    "B": [
@@ -967,11 +967,11 @@
     ],
     [
      "0b006b8c716b4f41",
-     "a35bf2131f539101"
+     "e6cb82e5ac89b804"
     ],
     [
-     "dc7ca97955306a19",
-     "006fd66ca816ed2b"
+     "1188191a1998212c",
+     "667f93052f4e0b77"
     ],
     [
      "7a19f104b6781a7d",
@@ -980,7 +980,7 @@
    ]
   },
   "fr1-lit-nom-determinant-accords": {
-   "of": "8129b79163fc7e6b",
+   "of": "c651ffab86d744f7",
    "A": [
     [
      "ce6f2dfa2fdd64c1"
@@ -999,11 +999,11 @@
    ],
    "B": [
     [
-     "e1c56cde5f635113"
+     "c8cea85c0be2e8f7"
     ],
     [
-     "54f02ebd2fd8488d",
-     "7cacada726938f84"
+     "b72df475e935dc85",
+     "432bac9535931efd"
     ],
     [
      "38ecdff96dd52194",
@@ -1015,48 +1015,48 @@
    ]
   },
   "fr1-lit-sons-er-gn-ill-ail-ien": {
-   "of": "574228cbb28233ec",
+   "of": "725f8b9b0f2812f6",
    "A": [
     [
      "e3e83e9d54eee42b",
-     "406b64c7af69688c"
+     "d59619a0f9303046"
     ],
     [
      "a3ed0339cf056a93",
      "7be54acb297f4219"
     ],
     [
-     "503c1bd3a22217bb",
-     "a1e5e0e917e85157"
+     "2f4e952f7ce0f8bc",
+     "c15d982ce8234ab5"
     ],
     [
-     "0d318eb15cdda2a8",
-     "2124868def9a2894",
-     "90e88e0a5d851858"
+     "cee91fda43c06234",
+     "e8572878157c8051",
+     "62f6dea57d329f60"
     ]
    ],
    "B": [
     [
      "e86536db78e6433b",
-     "571b1f32b75b3327"
+     "5d30ef789ec2089a"
     ],
     [
      "c698e1ea4f7fc5e8",
      "73c3f1b001c3f87b"
     ],
     [
-     "e71d7a34d563bdc8",
-     "d4997b39fac03bd0"
+     "649f4428aff14672",
+     "f0be78e5bef174cc"
     ],
     [
-     "f2f7d0bd0bafd3b6",
-     "da48c1199cbbe03c",
-     "b2b05287665e838a"
+     "162c24764fd2f86c",
+     "dd6a900ac129f8ee",
+     "a31ff175bd083dee"
     ]
    ]
   },
   "fr1-lit-comprendre-des-histoires": {
-   "of": "5f9814d528ade728",
+   "of": "49abcb80fb671379",
    "A": [
     [
      "af1d559f78d196a3",
@@ -1077,16 +1077,16 @@
    ],
    "B": [
     [
-     "0c3bf326c104f590",
-     "54c1623ca5ba9690"
+     "54c1623ca5ba9690",
+     "0c3bf326c104f590"
     ],
     [
      "01e9e9069ea1ce66",
-     "48f1688ec9bf9273"
+     "adb1c15e76fef262"
     ],
     [
      "153133f02deaac66",
-     "d728c022489fcc2c"
+     "798e4ef59a4820c7"
     ],
     [
      "5674d26208a4fd38",
@@ -1109,8 +1109,8 @@
      "e91aa67cab226d72"
     ],
     [
-     "8fa4b184f478c37d",
-     "eaf898364fc1988b"
+     "610b82f824a57664",
+     "a55b494ae34f262b"
     ]
    ],
    "B": [
@@ -1126,20 +1126,20 @@
      "9c3b68f56f115ce3"
     ],
     [
-     "8c0913eb8b54b6b8",
-     "c6657b294e4ff833"
+     "dbfeac3250722744",
+     "043210fa82cd7980"
     ]
    ]
   },
   "fr1-lit-lire-des-phrases": {
-   "of": "9fc94692f02a0ae8",
+   "of": "860f45c8e8930ac2",
    "A": [
     [
      "8a15793826d77102",
      "776fb93518953789"
     ],
     [
-     "747972ce0300cd14",
+     "cd85fb42e17b4fef",
      "3a2db143a4a14a5b"
     ],
     [
@@ -1148,12 +1148,12 @@
     ],
     [
      "de0cff95af0aee00",
-     "440011b94b5b2767"
+     "f2c584e0c958b70f"
     ]
    ],
    "B": [
     [
-     "6a169909af6031ee",
+     "c0844093c700cd7b",
      "5997f25c644127cd"
     ],
     [
@@ -1161,7 +1161,7 @@
      "73f5ffea21d8575b"
     ],
     [
-     "3debdfa7e17b3dbb",
+     "d152d34acb1a127b",
      "12bec71fdb19a3c5"
     ],
     [
@@ -1171,7 +1171,7 @@
    ]
   },
   "fr1-lit-verbe-et-phrase": {
-   "of": "2636e2d589a7ba7a",
+   "of": "51ad540bcfef3a6b",
    "A": [
     [
      "de9f4e2e3169679f",
@@ -1182,8 +1182,8 @@
      "51d46e3daef1e20a"
     ],
     [
-     "0bd64a86606f6814",
-     "515e068fbbb2d0a0"
+     "660d67a6bad7eb20",
+     "e5ec55fe79b9014a"
     ],
     [
      "106b5e7694ac8163",
@@ -1196,7 +1196,7 @@
      "e4290ad92c56ef5e"
     ],
     [
-     "2eb53b7b1400ea2e",
+     "7e26a050680ea0b0",
      "5e1277bbfa8e0986"
     ],
     [
@@ -1204,17 +1204,17 @@
      "27cb98c20c837621"
     ],
     [
-     "9412692e84701253",
+     "d87183068993666b",
      "44f3d5a764be78e5"
     ]
    ]
   },
   "fr1-lit-ecrire-ses-textes": {
-   "of": "e2b20e71b8f559fe",
+   "of": "7386e3133805b58e",
    "A": [
     [
-     "20709ed24b2e3daf",
-     "3f0688696a8c5bdb"
+     "3a9b5ffea2c07d29",
+     "2bbb6e9679feb7ce"
     ],
     [
      "e7d053f8b5aadb9f",
@@ -1227,8 +1227,8 @@
    ],
    "B": [
     [
-     "5fb51f25cf365aee",
-     "57ef0fa6641eb2ce"
+     "f3d775afaa8c1ee0",
+     "c791561ebdfc1633"
     ],
     [
      "ba072e8b8c88ce19",
@@ -1241,7 +1241,7 @@
    ]
   },
   "fr1-lit-livres-poesie-parole": {
-   "of": "afe7efde50d1639e",
+   "of": "a2f931a171c95c0c",
    "A": [
     [
      "911421ec49c239cc",
@@ -1262,12 +1262,587 @@
      "7ed783cfa6d53b53"
     ],
     [
-     "87bb90609bfac51b",
-     "79ab7a982b04bdac"
+     "79ab7a982b04bdac",
+     "99337600548b101b"
     ],
     [
      "5878ca8f3071e470",
-     "266b05c59e4a4e6c"
+     "ef54f81436b0fd73"
+    ]
+   ]
+  },
+  "fr2-lit-reviser-les-sons": {
+   "of": "581efcf012ec370f",
+   "A": [
+    [
+     "e4bd3c02a0f41fd6",
+     "28793c900dd6a31e",
+     "538980a9e9bf3f64"
+    ],
+    [
+     "004a369dfc5af3e7",
+     "a06b7fb2c73521f2"
+    ],
+    [
+     "2ab9faea2f5e265a",
+     "bc07d3173c06e4ff"
+    ],
+    [
+     "6646329552eda445",
+     "fcc7b867b6dc4efe",
+     "9b61184f7aec0aa1"
+    ]
+   ],
+   "B": [
+    [
+     "956ca6d9bb7eb629",
+     "b2042c3bb48c13c8",
+     "b991837aac4d0181"
+    ],
+    [
+     "a8f1684c0c5c090e",
+     "6e728e3a73c4c6cf"
+    ],
+    [
+     "81a92b171b5b8e8a",
+     "61af9914f6378ff7"
+    ],
+    [
+     "5b99cfd527d80ec9",
+     "25beae410114ebeb",
+     "e6588e7daa089d43"
+    ]
+   ]
+  },
+  "fr2-lit-phrase-et-ponctuation": {
+   "of": "4778665fb2b51e9c",
+   "A": [
+    [
+     "9223057c5f1b09af",
+     "b353494f08cf9ae3"
+    ],
+    [
+     "ed05e2f79db730b9",
+     "418fbf6936eaf608",
+     "652f000ce11c948d"
+    ],
+    [
+     "7d34da64a1a7baaf",
+     "89b45a703c5b656f"
+    ],
+    [
+     "f3f9a56af6966ae5",
+     "e6c21d49eacac4f1"
+    ]
+   ],
+   "B": [
+    [
+     "5d60fec16a1940af",
+     "79cb2aefa763e984"
+    ],
+    [
+     "3d43609d0abfe523",
+     "d58c3c5bf373834a",
+     "a181c7beb170e21d"
+    ],
+    [
+     "48f74340ef6d8f32",
+     "fbd3cf33e206beeb"
+    ],
+    [
+     "6b05f32198a3ec15",
+     "30247f9b5dfb2472"
+    ]
+   ]
+  },
+  "fr2-lit-lire-et-comprendre-des-recits": {
+   "of": "c570c250b13e8d50",
+   "A": [
+    [
+     "2d56d8e7e1398f71",
+     "d630ba894eddc573"
+    ],
+    [
+     "65390f35d29494a2",
+     "d92a9651c1fa2d01"
+    ],
+    [
+     "aea976ef9593e1c3",
+     "5a7d2feded84c314"
+    ],
+    [
+     "d196b220246a6aed",
+     "dfddeccb161763d5"
+    ]
+   ],
+   "B": [
+    [
+     "478a21b48960b7c2",
+     "5e64436d83e66098"
+    ],
+    [
+     "1d479553e3c56284",
+     "826f03b57f06baf2"
+    ],
+    [
+     "f0b71197453f061c",
+     "7cc8acb4c2495d9f"
+    ],
+    [
+     "20d17ba116a2f77e",
+     "56e8dd29e4aa47ec"
+    ]
+   ]
+  },
+  "fr2-lit-classes-de-mots": {
+   "of": "f3d9814621a73fb4",
+   "A": [
+    [
+     "d800b607f17b6d1b",
+     "b91716fe1dc2b80e",
+     "be2a892b57c1ddde"
+    ],
+    [
+     "73969e463ba3c3ae",
+     "1768150290ef5ef5"
+    ],
+    [
+     "99a072968723fc92",
+     "52c98a66a03f1f46"
+    ],
+    [
+     "11e6f0798447a413",
+     "07eee4b34e8d6f25"
+    ]
+   ],
+   "B": [
+    [
+     "f70f24056004419b",
+     "8b17beac181bd04d",
+     "4fc81e550448c6ec"
+    ],
+    [
+     "495fc4e8634a527c",
+     "2b03a4cc878c1ad1"
+    ],
+    [
+     "e34c6921382e719f",
+     "bf23143699330270"
+    ],
+    [
+     "a7d8286fd6b106f9",
+     "a65ddd8562e5888b"
+    ]
+   ]
+  },
+  "fr2-lit-cursive-et-copie": {
+   "of": "32aa0c352f3c5643",
+   "A": [
+    [
+     "761f3cf815028c78",
+     "a8e996b9ba82a561",
+     "2aebb7bbcec9533c"
+    ],
+    [
+     "553636ef5884937b",
+     "4951f351b1b6c3d9"
+    ],
+    [
+     "1072a26cfeff98fa",
+     "72b7a5c0fbb3b888"
+    ]
+   ],
+   "B": [
+    [
+     "27a336e46211aba8",
+     "b17e786aed054ef7",
+     "0ffa7ca41b917f11"
+    ],
+    [
+     "72610f3fa7a67c75",
+     "7773ace4cc9191d0"
+    ],
+    [
+     "2f38a24c1ca7df40",
+     "b2900b6816a7b763"
+    ]
+   ]
+  },
+  "fr2-lit-verbe-au-present": {
+   "of": "358452168acd7f80",
+   "A": [
+    [
+     "7ad22acc03596300",
+     "a9e8b3a520c4ddd9"
+    ],
+    [
+     "b3319e3eef4e5a68",
+     "84b545e1c362ec74",
+     "ca69a273d12ffe72"
+    ],
+    [
+     "c00783bcacd28caf",
+     "02d135f13b8e322f"
+    ],
+    [
+     "da10bb0d166556f3",
+     "c76ffde175bdbc2e"
+    ]
+   ],
+   "B": [
+    [
+     "3d207e90654e10b4",
+     "2da43910eac65740"
+    ],
+    [
+     "ed826cf9b7fc26ec",
+     "34a442702c00aeb2",
+     "cad9046515e93bc8"
+    ],
+    [
+     "8409bac01b2ff0bc",
+     "84d64e3206c36777"
+    ],
+    [
+     "617d9ef28bfaa225",
+     "1e2590ef572502a3"
+    ]
+   ]
+  },
+  "fr2-lit-accords-groupe-nominal": {
+   "of": "b6113021ffb04641",
+   "A": [
+    [
+     "691c93fc4a211086",
+     "4310a147589a9cb5"
+    ],
+    [
+     "55d5eb4d85689eb0",
+     "0f62e1319e5af1e8",
+     "752a3dc8bd8f9025"
+    ],
+    [
+     "53f58705cb0915f5",
+     "1ce3a9b88eaf8e61"
+    ],
+    [
+     "5fab88fa215d5589",
+     "2fd30b922c9bd091",
+     "d4f4fc3dacd6ff92"
+    ]
+   ],
+   "B": [
+    [
+     "37e1482a0510741f",
+     "383df22c24a9ba7c"
+    ],
+    [
+     "e5912938587b14a1",
+     "302952f0281003b2",
+     "2ff5066499344e92"
+    ],
+    [
+     "93c61f2926de188a",
+     "b6e63a4c01e7672b"
+    ],
+    [
+     "f651afc84828663c",
+     "3a45a4c8e6891cae",
+     "76e92269b7d5db93"
+    ]
+   ]
+  },
+  "fr2-lit-ecrire-a-partir-d-images": {
+   "of": "071edbde2d637bd5",
+   "A": [
+    [
+     "716b7aa00180fe9f",
+     "7c00a4d8549791f6"
+    ],
+    [
+     "2dfc3731dc3d6185",
+     "aaa10856ebd8170a"
+    ],
+    [
+     "6145fb98080c45bd",
+     "7bebb36bb2775c3b"
+    ]
+   ],
+   "B": [
+    [
+     "b7aecd7732a7dcac",
+     "2d968c99ee584c46"
+    ],
+    [
+     "c24413d0db1974fa",
+     "9e105591e017bca4"
+    ],
+    [
+     "a5d15deaa710ab7c",
+     "dd6e4622a83dda5c"
+    ]
+   ]
+  },
+  "fr2-lit-contes-fables-poesie": {
+   "of": "dc74440949adc190",
+   "A": [
+    [
+     "61e20e34977b9c0d",
+     "95d05df99b04ca40"
+    ],
+    [
+     "1c1c2b284c45174a",
+     "4321524e1fcfd03c"
+    ],
+    [
+     "0dedd7bdb1d6f0d6",
+     "ac987d055b547045"
+    ],
+    [
+     "290409f6f99ac391",
+     "756796ec0f8072aa"
+    ]
+   ],
+   "B": [
+    [
+     "e4265db6b29f9629",
+     "50dcb014a3f4113b"
+    ],
+    [
+     "ef66109b56b3ced3",
+     "09c10564621bc151"
+    ],
+    [
+     "0a79b7f2b1d5af9d",
+     "242cb1fa10b5777e"
+    ],
+    [
+     "2ede2efa569add15",
+     "fb1dbc7d169140a6"
+    ]
+   ]
+  },
+  "fr2-lit-familles-prefixes-suffixes": {
+   "of": "381781606e6dad8e",
+   "A": [
+    [
+     "ed3d5f481fcb5996",
+     "751dc44f9f2909fe",
+     "d144e65b7fd3bd27"
+    ],
+    [
+     "ddf51caab1185b95",
+     "2ad83a302ea097d5"
+    ],
+    [
+     "06026be4276de613",
+     "43e4222823e7af4c"
+    ],
+    [
+     "188839804f06106f",
+     "58b938466b2ba5f7"
+    ]
+   ],
+   "B": [
+    [
+     "0490674dc4237dbb",
+     "3394e7c8af46158c",
+     "b49d5c41acedcaec"
+    ],
+    [
+     "c2583da1873dc317",
+     "82f8477535edec43"
+    ],
+    [
+     "8d7cd4553656cf24",
+     "2fe4e499f4b54702"
+    ],
+    [
+     "15444e002422332b",
+     "8f6cf012a304bcbe"
+    ]
+   ]
+  },
+  "fr2-lit-futur-et-imparfait": {
+   "of": "4315064555507d9c",
+   "A": [
+    [
+     "706e5ced1270862e",
+     "2081e1974d57f058",
+     "517b21f704a29d1d"
+    ],
+    [
+     "1e4c44a421da7662",
+     "37e083fcc8f7ce51"
+    ],
+    [
+     "1c4c0c51d5d9ac6d",
+     "996cdb7e3cbcc1bf"
+    ],
+    [
+     "9c550c045fbd1f94",
+     "1bb08595cc8e7eff"
+    ]
+   ],
+   "B": [
+    [
+     "1c748424d964b059",
+     "2d3c6617a679ab3f",
+     "945fe42a99475878"
+    ],
+    [
+     "5e7440127c8c5061",
+     "821c2e8d3a8e1da0"
+    ],
+    [
+     "f4298b8b6bfeefb2",
+     "4001f7dbfb8a54a4"
+    ],
+    [
+     "cac3dd2d986445df",
+     "7927391440519d92"
+    ]
+   ]
+  },
+  "fr2-lit-lire-un-documentaire": {
+   "of": "278779f56395b971",
+   "A": [
+    [
+     "ada49bdc2a556718",
+     "7d4be8bac5c14156"
+    ],
+    [
+     "9f1810723cd16c86",
+     "7c51eefc78b9472b"
+    ],
+    [
+     "ff7c2664a49e7cc9",
+     "c49303ea3d8e4303"
+    ],
+    [
+     "33673a0e9b25cf1d",
+     "c3402e9c31993204"
+    ]
+   ],
+   "B": [
+    [
+     "d7b84d5155c9293f",
+     "01bf3addb0fe9b86"
+    ],
+    [
+     "2ccca453237c9cd2",
+     "434da7c8f1fe1a03"
+    ],
+    [
+     "e986985b37575874",
+     "d185df760b470f7e"
+    ],
+    [
+     "fa413aca754414f9",
+     "acf0ba425e77aade"
+    ]
+   ]
+  },
+  "fr2-lit-le-sens-des-mots": {
+   "of": "9284a3c825c8d165",
+   "A": [
+    [
+     "849fb0d48e37bafe",
+     "8cc3abb742530a70",
+     "a741c68e7d371dc7"
+    ],
+    [
+     "06bff3810f0e633e",
+     "6137254abf4be3a8"
+    ],
+    [
+     "d6c834bb8822ec5a",
+     "82efcfb9d3bb6a4f"
+    ],
+    [
+     "17daee5c7b8473b1",
+     "69c7326da5ef54e2"
+    ]
+   ],
+   "B": [
+    [
+     "3a7d629d81ad9db7",
+     "c591826aaa6e764f",
+     "7b5d563e3a1b765f"
+    ],
+    [
+     "dc2c7ff6915ff730",
+     "9c264527da3c71a8"
+    ],
+    [
+     "007a095ff7bdc20a",
+     "fc8f3bab4aa064b2"
+    ],
+    [
+     "72228b5c377b8d7d",
+     "f40c811791f8e41a"
+    ]
+   ]
+  },
+  "fr2-lit-passe-compose": {
+   "of": "54893d084f620e88",
+   "A": [
+    [
+     "4eb207221c974218",
+     "54b92238bf862ac4"
+    ],
+    [
+     "33652ec4b30431f4",
+     "bbb393d8e4997722"
+    ],
+    [
+     "84f8ee3b90f59a81",
+     "c7d6c0bdb3bb6ccf"
+    ]
+   ],
+   "B": [
+    [
+     "23820156e3cfaa69",
+     "6e3fc11042950d50"
+    ],
+    [
+     "29fdfcca05ce15b4",
+     "510c9427ba6e3a96"
+    ],
+    [
+     "53f6e3b5723a1ec2",
+     "33b8579afad9267a"
+    ]
+   ]
+  },
+  "fr2-lit-ecrire-et-parler-pour-quelqu-un": {
+   "of": "ba6e391f29e8c4a9",
+   "A": [
+    [
+     "bd4fc528deb62900",
+     "1bdf381c9c049214"
+    ],
+    [
+     "7093437c3f35912e",
+     "ff5103ce7ef423cf"
+    ],
+    [
+     "9fafb421ed020a5f",
+     "34bdb9c7cb279c19"
+    ]
+   ],
+   "B": [
+    [
+     "7eef2b8d5b178d64",
+     "3a8d730b9e41618a"
+    ],
+    [
+     "04e56311c380ddd3",
+     "1bbfa61cf2943e58"
+    ],
+    [
+     "c3c99787d596a279",
+     "dcdee798b9b3aebb"
     ]
    ]
   },

@@ -3755,29 +3755,29 @@
    ],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
-       "c7cfc9ec264333d0",
-       "3adf11744748e664"
+       "83d73435eb6ca617",
+       "1833282048b2d6fb"
       ],
       [
        "daf219944009f4e4",
        "14a1f342e87f59eb"
       ],
       [
-       "ba46aa4a349024fc",
-       "59bc5ca8994df320"
+       "dd08ef6278535381",
+       "1591924620e35906"
       ],
       [
-       "87d51acdb0241a94",
+       "5c6c1cdd1e83d095",
        "d33e849487decb9c"
       ]
      ],
      "pos": [
       [
-       0,
-       1
+       1,
+       2
       ],
       [
        1,
@@ -3788,26 +3788,26 @@
        2
       ],
       [
-       0,
-       1
+       1,
+       2
       ]
      ],
      "kinds": [
       [
-       "·l0",
-       "·l1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·syl",
-       "·syl"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -3830,19 +3830,19 @@
      ]
     },
     "B": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
-       "b54846e0f375bc69",
-       "1a557fb083c357c5"
+       "34184bbc6d77a6c9",
+       "6e2d5f745b56c1be"
       ],
       [
-       "ceb9f2d000e6c447",
+       "8c654ce4f9696cd2",
        "b50271ec61bdfca6"
       ],
       [
-       "b1478341aa0dbacb",
-       "63b634c5aca7b1d3"
+       "8d7359e7a4f1a5b8",
+       "e67c16c29f049919"
       ],
       [
        "2bac11dc7fd5b69d",
@@ -3851,11 +3851,11 @@
      ],
      "pos": [
       [
-       0,
-       1
+       2,
+       0
       ],
       [
-       1,
+       2,
        0
       ],
       [
@@ -3864,25 +3864,25 @@
       ],
       [
        2,
-       2
+       1
       ]
      ],
      "kinds": [
       [
-       "·l0",
-       "·l1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·syl",
-       "·syl"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -3954,7 +3954,7 @@
      "pages": 2,
      "cards": [
       [
-       "05a5584c7d4dfb51",
+       "e1f6a1b109c6d6f3",
        "3200196cb7518325"
       ],
       [
@@ -3966,9 +3966,9 @@
        "a773def2d82a9719"
       ],
       [
-       "3402db465a566403",
-       "59f252f1138b31de",
-       "fc6bce32d6fd1ba1"
+       "f5a3751e8b050e82",
+       "ebbae914a0be1c83",
+       "08c1f8a168528469"
       ]
      ],
      "pos": [
@@ -3992,21 +3992,21 @@
      ],
      "kinds": [
       [
-       "·ou",
-       "·ch"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "?",
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4019,8 +4019,8 @@
        0
       ],
       [
-       4,
-       3
+       0,
+       0
       ],
       [
        0,
@@ -4038,16 +4038,16 @@
       ],
       [
        "ae904b6cecf9af6a",
-       "984e8a96808119c8"
+       "b749fbf4797df765"
       ],
       [
-       "6e534054561c43ec",
+       "1361ffabe9a9c11e",
        "c5585e3dd7cb9c4b"
       ],
       [
-       "5da110c096118cc4",
-       "22db82e67b78b78d",
-       "c1642718d99c6a27"
+       "89c363dac98c654c",
+       "d736c706acbb60d4",
+       "b33162ac716e3e31"
       ]
      ],
      "pos": [
@@ -4057,7 +4057,7 @@
       ],
       [
        0,
-       0
+       1
       ],
       [
        null,
@@ -4071,21 +4071,21 @@
      ],
      "kinds": [
       [
-       "·ou",
-       "·ch"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "?",
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4098,8 +4098,8 @@
        0
       ],
       [
-       3,
-       4
+       0,
+       0
       ],
       [
        0,
@@ -4157,11 +4157,11 @@
      "cards": [
       [
        "73db9ad67d478c61",
-       "496870f43d5389a7"
+       "476c49c4db75d4b8"
       ],
       [
-       "0d18ac829af53c16",
-       "aeb26e41b7d63ae2"
+       "3dc2bec95cf25810",
+       "a1d0c34b6aaebc35"
       ],
       [
        "8408b9b5dca1e4c9",
@@ -4178,8 +4178,8 @@
        2
       ],
       [
-       0,
-       1
+       1,
+       0
       ],
       [
        0,
@@ -4192,20 +4192,20 @@
      ],
      "kinds": [
       [
-       "·on",
-       "·on"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4239,48 +4239,48 @@
        "af7ac4318e7fe454"
       ],
       [
-       "fae6ce84c0b4dcfe",
+       "4b2b3565342272ed",
        "a0fbdec3ed12fc0e"
       ],
       [
        "bb7e8b323fb7682d",
-       "f83d9506d140bed2"
+       "28ad7eb9fbe239ef"
       ]
      ],
      "pos": [
       [
-       0,
-       2
+       2,
+       1
       ],
       [
        0,
-       0
+       1
       ],
       [
-       0,
+       1,
        2
       ],
       [
        1,
-       1
+       2
       ]
      ],
      "kinds": [
       [
-       "·on",
-       "·on"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4368,16 +4368,16 @@
      ],
      "kinds": [
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4399,7 +4399,7 @@
      "pages": 2,
      "cards": [
       [
-       "149a6d3cad925644",
+       "ec03c9e3bc85bffc",
        "2b7caac608891f07"
       ],
       [
@@ -4408,12 +4408,12 @@
       ],
       [
        "15e973f27aa86a61",
-       "3701b70621157afe"
+       "6e1372a655f45ffb"
       ]
      ],
      "pos": [
       [
-       1,
+       0,
        2
       ],
       [
@@ -4422,21 +4422,21 @@
       ],
       [
        1,
-       1
+       0
       ]
      ],
      "kinds": [
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4527,8 +4527,8 @@
      "pages": 1,
      "cards": [
       [
-       "ceb1470e74e95c2b",
-       "c50a71ec2692d99c"
+       "8d78e4e31a9c6532",
+       "b78330fff5fb4804"
       ],
       [
        "e1264fbf0d49d84a",
@@ -4539,14 +4539,14 @@
        "6cf5eac7f2867f5c"
       ],
       [
-       "6fae958ef5da9ae2",
-       "a6b8a48baee92daa"
+       "57b8e91beaaa5cb4",
+       "86aaa2d053ea8746"
       ]
      ],
      "pos": [
       [
-       1,
-       2
+       2,
+       0
       ],
       [
        0,
@@ -4563,20 +4563,20 @@
      ],
      "kinds": [
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·bd",
-       "·bd"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·s1",
-       "·s0"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4606,16 +4606,16 @@
        "0ceb0e98d77f16a9"
       ],
       [
-       "a78f5bddf69d9e2b",
-       "f5941690924019e8"
+       "f5941690924019e8",
+       "59c5cbe85fdc48ce"
       ],
       [
        "86cd95ba134b6d1d",
        "f2b75089511dcb1e"
       ],
       [
-       "7263bcf63e2f8773",
-       "14b4a78d7b2c7cd1"
+       "7c978bd707dbcc3a",
+       "0382911b2490314b"
       ]
      ],
      "pos": [
@@ -4624,34 +4624,34 @@
        2
       ],
       [
-       0,
-       1
+       1,
+       2
       ],
       [
        0,
        2
       ],
       [
-       1,
-       0
+       0,
+       1
       ]
      ],
      "kinds": [
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·bd",
-       "·bd"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·s1",
-       "·s0"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4732,12 +4732,12 @@
        "ddc74f6123ae2728"
       ],
       [
-       "8b14715b9cdee3af",
-       "bc4238d2695130f8"
+       "18aca45c233390ee",
+       "8ad3f9e33776028b"
       ],
       [
        "4d3fc1e740817ad5",
-       "953964d8e0d20cd9"
+       "f49b275ec47da034"
       ]
      ],
      "pos": [
@@ -4760,20 +4760,20 @@
      ],
      "kinds": [
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·s",
-       "·g"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "write 1",
-       "write 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·aigu",
-       "·grave"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4804,11 +4804,11 @@
       ],
       [
        "daaa63652b87f009",
-       "d4403f475f6da043"
+       "e863e33fa646527f"
       ],
       [
-       "13a544aad89c26e7",
-       "1029daf0d83c9ec5"
+       "31fe951ebe868d82",
+       "0d751df3406fa0cc"
       ],
       [
        "7a8ad759b6ff9674",
@@ -4817,12 +4817,12 @@
      ],
      "pos": [
       [
-       0,
+       2,
        1
       ],
       [
        2,
-       2
+       0
       ],
       [
        null,
@@ -4835,20 +4835,20 @@
      ],
      "kinds": [
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·s",
-       "·g"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "write 1",
-       "write 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·aigu",
-       "·grave"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4948,18 +4948,18 @@
      ],
      "kinds": [
       [
-       "write 4"
+       "own · 4"
       ],
       [
-       "write 2",
-       "write 2"
+       "own · 2",
+       "own · 2"
       ],
       [
-       "·acc",
-       "·acc"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 3"
+       "own · 3"
       ]
      ],
      "sizes": [
@@ -4983,11 +4983,11 @@
      "pages": 2,
      "cards": [
       [
-       "b75e5e65af59fadb"
+       "15d192e66d63ff81"
       ],
       [
-       "f190bdba6aae87a9",
-       "a159ff67ab7999f1"
+       "341a9595411bd2fb",
+       "8c8d14d9ccff0b1d"
       ],
       [
        "da2608feaa1ba5aa",
@@ -5015,18 +5015,18 @@
      ],
      "kinds": [
       [
-       "write 4"
+       "own · 4"
       ],
       [
-       "write 2",
-       "write 2"
+       "own · 2",
+       "own · 2"
       ],
       [
-       "·acc",
-       "·acc"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 3"
+       "own · 3"
       ]
      ],
      "sizes": [
@@ -5098,7 +5098,7 @@
      "cards": [
       [
        "0503b81cb01e312f",
-       "d63b6f71264bb455"
+       "6c6b2e70444942f9"
       ],
       [
        "e7f1ee4e074d6649",
@@ -5109,15 +5109,15 @@
        "7e482badc1a9baaf"
       ],
       [
-       "51b7dc17a0880f22",
-       "cac110e9fed2885f",
-       "ac53fee89b3face8"
+       "dd73a5dd388fc61c",
+       "7d24cd2901812b79",
+       "0f0f647c6c21d855"
       ]
      ],
      "pos": [
       [
        2,
-       1
+       0
       ],
       [
        0,
@@ -5135,21 +5135,21 @@
      ],
      "kinds": [
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·ooo",
-       "·ooo"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "write 1",
-       "write 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -5177,20 +5177,20 @@
      "cards": [
       [
        "8dafe216264ebc56",
-       "709fc5cee3225208"
+       "1355bd83819a3ad7"
       ],
       [
        "1cf811cc863e09cd",
        "54a83611efe7b914"
       ],
       [
-       "a9179bc285336391",
-       "30aa272024464ef8"
+       "30aa272024464ef8",
+       "a9179bc285336391"
       ],
       [
-       "1a3cd8940331b077",
-       "1f84dd824dab023f",
-       "9e68794cc1d9dadf"
+       "ad354e2516924b21",
+       "37bc67dcf3d91eea",
+       "cfdaefb7d1c052d6"
       ]
      ],
      "pos": [
@@ -5214,21 +5214,21 @@
      ],
      "kinds": [
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·ooo",
-       "·ooo"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "write 1",
-       "write 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -5333,20 +5333,20 @@
      ],
      "kinds": [
       [
-       "·p0",
-       "·p1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -5372,16 +5372,16 @@
      "pages": 2,
      "cards": [
       [
-       "e48c696d12553d5f",
-       "f22454ac762ef742"
+       "f22454ac762ef742",
+       "e48c696d12553d5f"
       ],
       [
        "5c34a5508db1d7af",
-       "d52413c9b6b82855"
+       "a0d0871911e4c62c"
       ],
       [
        "c2a5cc625c672d9d",
-       "153b08856093657c"
+       "82f2d6d76c9992f3"
       ],
       [
        "d0aaa93b014f8ce2",
@@ -5390,16 +5390,16 @@
      ],
      "pos": [
       [
+       1,
+       0
+      ],
+      [
        0,
        1
       ],
       [
        0,
-       0
-      ],
-      [
-       0,
-       0
+       2
       ],
       [
        1,
@@ -5408,20 +5408,20 @@
      ],
      "kinds": [
       [
-       "·p0",
-       "·p1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -5524,19 +5524,19 @@
      ],
      "kinds": [
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w w w w w w w w w w w w w w w w w w w w w w w w w ? w ? w ? w ?"
+       "own · 4"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -5589,25 +5589,25 @@
        null
       ],
       [
-       0,
-       1
+       1,
+       0
       ]
      ],
      "kinds": [
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w w w w w w w w w w w w w w w w w w w w w w w w w ? w ? w ? w ?"
+       "own · 4"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -5680,7 +5680,7 @@
        "be5ab6187bf7f5a0"
       ],
       [
-       "53c701448787687e",
+       "c66f8d21914cc280",
        "17b4607c1a0f2af4"
       ],
       [
@@ -5689,7 +5689,7 @@
       ],
       [
        "db7c08ef4c6a29c3",
-       "c635f0abf3c24800"
+       "c7bc18eda02706de"
       ]
      ],
      "pos": [
@@ -5712,20 +5712,20 @@
      ],
      "kinds": [
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·q1",
-       "·q0"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -5751,7 +5751,7 @@
      "pages": 2,
      "cards": [
       [
-       "59924d88c9471d27",
+       "017a9203ec01558b",
        "3ce8e18af68ed5e0"
       ],
       [
@@ -5759,7 +5759,7 @@
        "3dfb46e566a53b0f"
       ],
       [
-       "8330dfa9d9d35ca9",
+       "c2c3a1175a136ae4",
        "4d603a2c529ebefd"
       ],
       [
@@ -5769,7 +5769,7 @@
      ],
      "pos": [
       [
-       2,
+       1,
        0
       ],
       [
@@ -5777,7 +5777,7 @@
        2
       ],
       [
-       1,
+       2,
        0
       ],
       [
@@ -5787,20 +5787,20 @@
      ],
      "kinds": [
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·q1",
-       "·q0"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -5874,8 +5874,8 @@
        "faf881f6123e8727"
       ],
       [
-       "8b15e9178cc03c7a",
-       "3799e6fde13081e9"
+       "427460f9a7fb64c4",
+       "d3a1421305f576e7"
       ],
       [
        "b1d2f9631e6cbc51",
@@ -5892,8 +5892,8 @@
        2
       ],
       [
-       1,
-       0
+       0,
+       1
       ],
       [
        1,
@@ -5902,20 +5902,20 @@
      ],
      "kinds": [
       [
-       "·Demain",
-       "·En"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -5945,7 +5945,7 @@
        "87db2cdf4194cb8b"
       ],
       [
-       "cb1a14326b81e981",
+       "2bd7ab091e753b3e",
        "20539af689390987"
       ],
       [
@@ -5953,7 +5953,7 @@
        "f632d512b73b853d"
       ],
       [
-       "f2960f2fd3041401",
+       "839d56b9ec0ac90c",
        "09efcf50c2032ab8"
       ]
      ],
@@ -5963,7 +5963,7 @@
        2
       ],
       [
-       0,
+       1,
        2
       ],
       [
@@ -5971,26 +5971,26 @@
        0
       ],
       [
-       1,
+       0,
        2
       ]
      ],
      "kinds": [
       [
-       "·Demain",
-       "·En"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -6052,8 +6052,8 @@
      "pages": 2,
      "cards": [
       [
-       "e0a9280626e9c306",
-       "b6612e0fe6dca344"
+       "cd48b3ddde34edde",
+       "410444323654b563"
       ],
       [
        "c870c8ebfe67d079",
@@ -6080,16 +6080,16 @@
      ],
      "kinds": [
       [
-       "·qui",
-       "·pour"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -6111,8 +6111,8 @@
      "pages": 2,
      "cards": [
       [
-       "6d28f0b598042f5b",
-       "53102d0b6ac9bab3"
+       "a42211bd7f6da434",
+       "000f7200e06e7c1b"
       ],
       [
        "890842657c0de202",
@@ -6139,16 +6139,16 @@
      ],
      "kinds": [
       [
-       "·qui",
-       "·pour"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -6256,16 +6256,16 @@
      ],
      "kinds": [
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·r0",
-       "·r1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·avis",
-       "·qui"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -6291,12 +6291,12 @@
        "262a02dfc1e8f32f"
       ],
       [
-       "e8eeb4de5c707a69",
-       "75f0cbb58d9d0fa6"
+       "75f0cbb58d9d0fa6",
+       "ad1beeb5b77cb736"
       ],
       [
        "859f598cc1fdaeca",
-       "df491bc1c9dc5f13"
+       "151123e390fa7ebb"
       ]
      ],
      "pos": [
@@ -6305,26 +6305,26 @@
        0
       ],
       [
-       0,
-       1
+       1,
+       2
       ],
       [
        0,
-       0
+       1
       ]
      ],
      "kinds": [
       [
-       "·un",
-       "·un"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·r0",
-       "·r1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "·avis",
-       "·qui"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -6367,6 +6367,2915 @@
      }
     ],
     "observe": true
+   }
+  },
+  {
+   "unit": "fr2-lit-reviser-les-sons",
+   "slug": "un-son-plusieurs-ecritures-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "[é] ou [è] : é, er, ez ; è, ê, ai, ei, et",
+     "type": "G2-051",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "m devant m, b, p",
+     "type": "G2-315",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Poison ou poisson : s ou ss ?",
+     "type": "G2-326",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "c ou ç, g, ge ou gu ?",
+     "type": "G2-052",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "c708f1803f0fea47",
+       "721c0440d0909a0c",
+       "72a724bc74357365"
+      ],
+      [
+       "9aa24e73071ff140",
+       "e8244d124e2e80ff"
+      ],
+      [
+       "8a393341b7a16ae7",
+       "8e403d065f3cef6e"
+      ],
+      [
+       "c060efdfbb9de9f0",
+       "91e4210f6525cc53",
+       "94accdbbac4ac590"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·o",
+       "·e",
+       "·z"
+      ],
+      [
+       "·m",
+       "·n"
+      ],
+      [
+       "·s",
+       "·ss"
+      ],
+      [
+       "·d",
+       "·g",
+       "·c"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "8449f5d929a4f4b5",
+       "03549942529d681d",
+       "7ccc73b35dedded2"
+      ],
+      [
+       "88b41c5e27d8116f",
+       "d74a484ccf069c0c"
+      ],
+      [
+       "d5c14b493610f48a",
+       "e32af9d62ef34153"
+      ],
+      [
+       "844547946e45da08",
+       "987695bc2963f7c2",
+       "def5efb8a885816f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·o",
+       "·e",
+       "·z"
+      ],
+      [
+       "·m",
+       "·n"
+      ],
+      [
+       "·s",
+       "·ss"
+      ],
+      [
+       "·d",
+       "·g",
+       "·c"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr2-lit-phrase-et-ponctuation",
+   "slug": "phrase-ponctuation-types-de-phrases-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Où commence la phrase ? Où finit-elle ?",
+     "type": "G2-274",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Je raconte, je demande, j’ordonne : les types de phrases",
+     "type": "G2-062",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "J’écris une question : qui, que, où, quand, comment, pourquoi",
+     "type": "G2-356",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Forme négative, forme exclamative",
+     "type": "G2-054",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f38e827e7b705e63",
+       "db23bfa63c0bd189"
+      ],
+      [
+       "d2515a36432d1496",
+       "fd1d8f6faa034966",
+       "f19879ce044fe159"
+      ],
+      [
+       "38600f511065b6aa",
+       "4311d58b2550d5f2"
+      ],
+      [
+       "e4a4ebfd852a181c",
+       "050d3a2c2c1938c4"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·i",
+       "·d",
+       "·o"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0fea70a9607b2b42",
+       "3c3bc2dfd52bda6e"
+      ],
+      [
+       "1d4830df6b8c8215",
+       "4db70b09c7d2b257",
+       "1b5c809c23bcd4a7"
+      ],
+      [
+       "e4b3ee4e772d8968",
+       "28a1404bf3b4b573"
+      ],
+      [
+       "d2680d09042340cf",
+       "5ae3146ab184b8ea"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·i",
+       "·d",
+       "·o"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr2-lit-lire-et-comprendre-des-recits",
+   "slug": "lire-et-comprendre-un-recit-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Je lis et je réponds aux questions",
+     "type": "G2-254",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Il, elle, ils, elles : de qui parle-t-on ?",
+     "type": "G2-353",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "C’est écrit ou c’est à deviner ?",
+     "type": "G2-714",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "J’enquête sur un mot difficile",
+     "type": "G2-712",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f97c5fc66cb1166f",
+       "31c77573ad2ae893"
+      ],
+      [
+       "d2a0df104fb03c61",
+       "535180ce16c0623d"
+      ],
+      [
+       "993dbdb3c9633ca6",
+       "4b3587827f09c7b9"
+      ],
+      [
+       "36f54a821b125421",
+       "89c3d73c26a70992"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·des"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·c",
+       "·f"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "4022a70e712e8232",
+       "9952901bdb3b898b"
+      ],
+      [
+       "b04db45a20ac80be",
+       "f6c91e41c756570b"
+      ],
+      [
+       "7f02d13ea6655a5a",
+       "4cd848dcd3e46b0b"
+      ],
+      [
+       "a12836926898155c",
+       "196836c0c3ccfa54"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·des"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·c",
+       "·f"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr2-lit-classes-de-mots",
+   "slug": "classes-de-mots-nom-verbe-determinant-adjectif-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Nom, verbe, adjectif",
+     "type": "G2-275",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Nom commun, nom propre",
+     "type": "G2-726",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Le, un, mon, ce, trois : les déterminants",
+     "type": "G2-639",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Son, sa ou leur ?",
+     "type": "G2-354",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "ebe978793f9de008",
+       "6f2de2d3aa3aa3e4",
+       "52db0db0f22bd54a"
+      ],
+      [
+       "0d5e75f21f269806",
+       "b4a7c316db864da8"
+      ],
+      [
+       "f0f8ad9c74aeb5ab",
+       "92d4faf706ccd8f9"
+      ],
+      [
+       "371f6ff7ba5a5ac9",
+       "b59f3401151252f5"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·n",
+       "·a",
+       "·v"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·p",
+       "·m"
+      ],
+      [
+       "·2",
+       "·1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "8122ee98505581ec",
+       "02b3159cb2c8e373",
+       "1322ff55e0b8797e"
+      ],
+      [
+       "a5d1edfff7acaa06",
+       "e4edfad7503963e7"
+      ],
+      [
+       "559963ad48234360",
+       "ae92d08f4dcb5b20"
+      ],
+      [
+       "3a64882bddd5e033",
+       "3000d2153c9a4fbf"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·n",
+       "·a",
+       "·v"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·p",
+       "·m"
+      ],
+      [
+       "·2",
+       "·1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr2-lit-cursive-et-copie",
+   "slug": "majuscules-cursives-et-copie-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Les majuscules en cursive",
+     "type": "G2-384",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Je copie par groupes de mots",
+     "type": "G2-642",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Je recopie un texte et je le présente bien",
+     "type": "G2-919",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "690b2af544c1d7f1",
+       "30855126039dd0ae",
+       "aadefc0c3a70f593"
+      ],
+      [
+       "bdcb74239d61001a",
+       "205bb95aed19412b"
+      ],
+      [
+       "81664d2fa23e23ea",
+       "fe1be24f5357487a"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·o",
+       "·m"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "08036c45534ecc77",
+       "273a6ac5ad7e8978",
+       "55f58f43666adbba"
+      ],
+      [
+       "db98f4ba09ff32cc",
+       "9d9213465f8a4224"
+      ],
+      [
+       "c67a9449e087406a",
+       "954637944eeb6fe3"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·o",
+       "·m"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-642",
+    "level": 2,
+    "taskA": "copie:mer",
+    "taskB": "copie:bois",
+    "points": [
+     {
+      "id": "copie-exacte",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "cursive-majuscules",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "espaces-points",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "fr2-lit-verbe-au-present",
+   "slug": "present-etre-avoir-verbes-en-er-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Être et avoir au présent",
+     "type": "G2-336",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "J’écris la bonne terminaison dans la phrase",
+     "type": "G2-337",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Qui est-ce qui ? Le groupe sujet et le verbe",
+     "type": "G3-661",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Le chien aboie, les chiens aboient",
+     "type": "G2-056",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "26cd450ef197ca5d",
+       "3b6a0e4be52df34e"
+      ],
+      [
+       "e1d01241a1185795",
+       "975a5001ce26d534",
+       "d8d9ac1b132d4152"
+      ],
+      [
+       "ffd64c1a82f78378",
+       "541ddcf1c35de233"
+      ],
+      [
+       "942111e74fd37d71",
+       "c6c8f767068e7b40"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·e",
+       "·a"
+      ],
+      [
+       "·je",
+       "·ils",
+       "·tu"
+      ],
+      [
+       "·p",
+       "·d"
+      ],
+      [
+       "·s",
+       "·p"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3d226df2d67e443e",
+       "4eccac8ae960105d"
+      ],
+      [
+       "94ab429bbf621ed8",
+       "196e42279a7f2e77",
+       "aabf67d8bb1e9965"
+      ],
+      [
+       "71e3158d66c9be30",
+       "fea1e7584f05a87b"
+      ],
+      [
+       "39dbb859608b5fdd",
+       "85e1933585bf3707"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·e",
+       "·a"
+      ],
+      [
+       "·je",
+       "·ils",
+       "·tu"
+      ],
+      [
+       "·p",
+       "·d"
+      ],
+      [
+       "·s",
+       "·p"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr2-lit-accords-groupe-nominal",
+   "slug": "accords-dans-le-groupe-nominal-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Un cousin blond, une cousine blonde : le féminin",
+     "type": "G2-057",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Le pluriel en -x : bateau, bateaux",
+     "type": "G2-328",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "La chaîne d’accords complète",
+     "type": "G2-057",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Grand, grande : je trouve la lettre muette",
+     "type": "G2-643",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3a1b9047241c9518",
+       "7b48ec246e283e73"
+      ],
+      [
+       "3a31e549d5217a16",
+       "a9fdc57d934771dc",
+       "af7df389b19c4788"
+      ],
+      [
+       "d6478511ff6cce17",
+       "4ea586f2b3e4ff99"
+      ],
+      [
+       "67c03083c965d2e4",
+       "aaed03a10d615e39",
+       "11815eef56b512ff"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·ou",
+       "·eau",
+       "·al"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "7edd6491565d5069",
+       "55a5b3a2f6f5831b"
+      ],
+      [
+       "8aa0c04802fcd62d",
+       "6cf092c114fd3b01",
+       "2426f343ea727a2c"
+      ],
+      [
+       "162abc30c84586e1",
+       "0787a192a372cf6a"
+      ],
+      [
+       "bd4ca2947860b63f",
+       "64502fea9fc7735c",
+       "e25b0451bd6c83c9"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·ou",
+       "·eau",
+       "·al"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr2-lit-ecrire-a-partir-d-images",
+   "slug": "production-d-ecrit-a-partir-d-images-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "D’abord, ensuite, puis, enfin",
+     "type": "G2-378",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Et, mais, parce que : je relie deux idées",
+     "type": "G1-594",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Le portrait d’un personnage",
+     "type": "G2-734",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b64848656378afa0",
+       "4dad7fecc6074449"
+      ],
+      [
+       "6376ff9566c0fdd2",
+       "114bef045730e234"
+      ],
+      [
+       "a680f75b97117814",
+       "df6fca89f2d5f492"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·p",
+       "·m"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "28280a4cea59be18",
+       "da2396628585f13b"
+      ],
+      [
+       "99054e4850df35a8",
+       "1c75e92d32bc2d8b"
+      ],
+      [
+       "75210ca138ab8b84",
+       "9ab6cf8a60233aad"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·p",
+       "·m"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-278",
+    "level": 2,
+    "taskA": "image:chien",
+    "taskB": "image:lapin",
+    "points": [
+     {
+      "id": "trois-phrases",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "mots-precis",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "majuscules-points-mots",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "fr2-lit-contes-fables-poesie",
+   "slug": "contes-fables-poesies-lecture-a-voix-haute-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Il était une fois : les marques d’un conte",
+     "type": "G2-666",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Vers, strophe, rime : lire un poème",
+     "type": "G2-674",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Je lis par groupes de souffle",
+     "type": "G2-653",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Je mets le ton : une scène à deux voix",
+     "type": "G2-930",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    6,
+    8,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f276bba92db753fe",
+       "82bd310a672ca534"
+      ],
+      [
+       "567cc2bc0e6fdabb",
+       "a44883d473071f12"
+      ],
+      [
+       "f9d0f00b28e9dee8",
+       "ef8b86ccce1f10ca"
+      ],
+      [
+       "3f38f7fa9cfac8e4",
+       "00c1c72e1f274264"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·d",
+       "·p"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·f",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ebc69e2e15545090",
+       "b2e87ec8ac587b51"
+      ],
+      [
+       "3f861041111900b9",
+       "1ae1f474ca94e87e"
+      ],
+      [
+       "16fdf637f20e8a1d",
+       "7d68c6d4576e4313"
+      ],
+      [
+       "ac5f4b47347ba393",
+       "244642e602c436e0"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·d",
+       "·p"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·f",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G2-654",
+    "level": 2,
+    "taskA": "lecture:lune",
+    "taskB": "lecture:vent",
+    "points": [
+     {
+      "id": "mots-exacts",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "groupes-souffle",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "mettre-ton",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "fr2-lit-familles-prefixes-suffixes",
+   "slug": "familles-de-mots-prefixes-suffixes-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Le radical commun d’une famille",
+     "type": "G2-375",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Les suffixes : -ier, -ette, -iste, -ière",
+     "type": "G2-316",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Le préfixe qui dit le contraire : in-, im-, mal-, dé-",
+     "type": "G2-320",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "re-, pré-, sur- : un préfixe change le sens",
+     "type": "G2-376",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d8d3df7ded63b52a",
+       "326bfd438550705b",
+       "822915de5a6722e4"
+      ],
+      [
+       "01a7c45c9d90b495",
+       "7e64134786ffc56f"
+      ],
+      [
+       "45230a04403fca0a",
+       "24e31d1c8d6d46d3"
+      ],
+      [
+       "91b1722b21ec81e4",
+       "6234408461d838b7"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un",
+       "·un"
+      ],
+      [
+       "·m",
+       "·p"
+      ],
+      [
+       "·q",
+       "·v"
+      ],
+      [
+       "·pre",
+       "·re"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "70ca79465899ea4e",
+       "e85101674aa84c6f",
+       "e37afa2d580af758"
+      ],
+      [
+       "cb2a6b8c384a0755",
+       "fcf27184134646d1"
+      ],
+      [
+       "23ce69ccbb8ff1ba",
+       "0f558c4b91b4784a"
+      ],
+      [
+       "d0cc0c0069ff2b9a",
+       "024d79b698de62a8"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un",
+       "·un"
+      ],
+      [
+       "·m",
+       "·p"
+      ],
+      [
+       "·q",
+       "·v"
+      ],
+      [
+       "·pre",
+       "·re"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr2-lit-futur-et-imparfait",
+   "slug": "imparfait-et-futur-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Passé, présent ou futur ?",
+     "type": "G3-261",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "L’imparfait des verbes en -er",
+     "type": "G2-059",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Le futur des verbes en -er",
+     "type": "G2-059",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Je change le temps de la phrase",
+     "type": "G2-060",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a2e06fb93dff10b5",
+       "40b7e9f016955f8b",
+       "4a02ecf59998c5d2"
+      ],
+      [
+       "2b7a75a9f5353909",
+       "20957d66aef45035"
+      ],
+      [
+       "492d049d4ec7e854",
+       "33f564b1d67067e2"
+      ],
+      [
+       "61adf5ef610c9998",
+       "c62d9250d4331ea8"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·f",
+       "·p",
+       "·n"
+      ],
+      [
+       "·n",
+       "·s"
+      ],
+      [
+       "·p",
+       "·s"
+      ],
+      [
+       "·f",
+       "·i"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "235b4574c1cdfa9d",
+       "807e0df931adcb63",
+       "fdf02d80c2a501be"
+      ],
+      [
+       "9dd1eeb5a029234b",
+       "9dec784f1c96993f"
+      ],
+      [
+       "9d320e751ad36e8f",
+       "fe1c86f8b1fc2681"
+      ],
+      [
+       "377f3c36bf9cbec8",
+       "1e9366eb7dfed78a"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·f",
+       "·p",
+       "·n"
+      ],
+      [
+       "·n",
+       "·s"
+      ],
+      [
+       "·p",
+       "·s"
+      ],
+      [
+       "·f",
+       "·i"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr2-lit-lire-un-documentaire",
+   "slug": "lire-un-texte-documentaire-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Histoire ou documentaire ?",
+     "type": "G2-887",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Les titres et les images m’aident à comprendre",
+     "type": "G2-660",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Qui suis-je ? L’animal mystère",
+     "type": "G2-343",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Je lis et je suis un mode d’emploi",
+     "type": "G2-740",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "339c15da64d53213",
+       "88a656b433733e19"
+      ],
+      [
+       "f73c0a80548232fc",
+       "04651ce6551f7d26"
+      ],
+      [
+       "490f6725085d97b3",
+       "17c9bd60856456eb"
+      ],
+      [
+       "f73e3cf7984a26e0",
+       "ce8e72a35086498c"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·h",
+       "·d"
+      ],
+      [
+       "·c",
+       "·m"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "eefc1304887467a6",
+       "03975ebb89ffeafc"
+      ],
+      [
+       "ef5a6a38fa492dd7",
+       "f5381ccc899bd850"
+      ],
+      [
+       "2a44c604462e12e9",
+       "067ca5ed02169b02"
+      ],
+      [
+       "a250443af124e31f",
+       "e42691444d3e0e96"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·h",
+       "·d"
+      ],
+      [
+       "·c",
+       "·m"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr2-lit-le-sens-des-mots",
+   "slug": "synonymes-sens-figure-dictionnaire-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Les synonymes",
+     "type": "G2-358",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Du mot général au mot précis : les mots-étiquettes",
+     "type": "G3-442",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Je cherche un mot dans le dictionnaire",
+     "type": "G3-772",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 8,
+     "title": "Familier, courant, soutenu : à qui est-ce que je parle ?",
+     "type": "G2-061",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "206b53deb9ef3c15",
+       "8f3111b1069495fb",
+       "72058bbf0ee5f308"
+      ],
+      [
+       "11bd3e27295a0307",
+       "ac07616a23e43db9"
+      ],
+      [
+       "c00cfa1bd0165e86",
+       "6a539ae7baf355f5"
+      ],
+      [
+       "de90645f3425a63e",
+       "20d2f1a7848314dd"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un",
+       "·un"
+      ],
+      [
+       "·g",
+       "·g"
+      ],
+      [
+       "·c",
+       "·b"
+      ],
+      [
+       "·a",
+       "·m"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "276a0ef4364cb521",
+       "102ccc4d9d60200c",
+       "0e07a3c5e21ad6aa"
+      ],
+      [
+       "4e86ebbd9477fc9d",
+       "9a939ef6cd7e12a6"
+      ],
+      [
+       "1a886715febe081a",
+       "725fcd409360d58a"
+      ],
+      [
+       "de882c4070dbeddc",
+       "20c2dfda7daa6082"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un",
+       "·un"
+      ],
+      [
+       "·g",
+       "·g"
+      ],
+      [
+       "·c",
+       "·b"
+      ],
+      [
+       "·a",
+       "·m"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr2-lit-passe-compose",
+   "slug": "passe-compose-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Le passé composé : un temps en deux mots",
+     "type": "G2-059",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "J’ai été, j’ai eu : être et avoir au passé composé",
+     "type": "G2-059",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Du présent au passé composé",
+     "type": "G2-060",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "f348f1b144774fad",
+       "4c109d3b23dbfaf8"
+      ],
+      [
+       "5355ef047eaec89d",
+       "b490d65ec3513753"
+      ],
+      [
+       "75ac2cdbddf68897",
+       "8cd5a1cd9882aa6b"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·p",
+       "·s"
+      ],
+      [
+       "·a",
+       "·e"
+      ],
+      [
+       "·h",
+       "·m"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "ab3508fab2258299",
+       "4a805f66b296fa88"
+      ],
+      [
+       "a46e4944e7497ee0",
+       "3aa4d7dc7f4b8f48"
+      ],
+      [
+       "9a327b924c0ac411",
+       "90663cb59cb613d0"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·p",
+       "·s"
+      ],
+      [
+       "·a",
+       "·e"
+      ],
+      [
+       "·h",
+       "·m"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fr2-lit-ecrire-et-parler-pour-quelqu-un",
+   "slug": "ecrire-une-lettre-un-recit-parler-ce1",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "J’écris une lettre",
+     "type": "G2-673",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Je prépare mon récit : personnage, lieu, problème, solution",
+     "type": "G2-735",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Je relis à voix haute et je corrige mon texte",
+     "type": "G2-670",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "69f7c6b13976caa9",
+       "72e20d1d431e6119"
+      ],
+      [
+       "b355d9d383fb7a59",
+       "e3356caf6b3fa1b1"
+      ],
+      [
+       "d3ff0e15d5089650",
+       "0c7609fb8afe8542"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·p"
+      ],
+      [
+       "·s",
+       "·p"
+      ],
+      [
+       "·s",
+       "·d"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "a93563581b5113d9",
+       "801a7aa4f773e5cd"
+      ],
+      [
+       "9316baeff6459fe1",
+       "7a62e7df4b25caea"
+      ],
+      [
+       "29894dac2425293f",
+       "a489c9b4b3971b68"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·p"
+      ],
+      [
+       "·s",
+       "·p"
+      ],
+      [
+       "·s",
+       "·d"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-736",
+    "level": 2,
+    "taskA": "recit:cle",
+    "taskB": "recit:ballon",
+    "points": [
+     {
+      "id": "recit-complet",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "phrases-reliees",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "langue-relecture",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
    }
   },
   {

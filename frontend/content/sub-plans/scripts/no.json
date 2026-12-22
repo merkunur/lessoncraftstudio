@@ -4,17 +4,24 @@
   "1:add-three-addends": {
    "say": "«Her er det tre grupper. Legg først sammen to av dem, og ta så med den tredje. Skriv hvor mange det er til sammen.»",
    "first": "Skriv 2 + 3 + 1 på tavla. «To pluss tre er fem, og én til er seks.» Gjør så første oppgave sammen, og skriv mellomsvaret ved siden av.",
-   "stuck": "La eleven skrive antallet over hver gruppe. Så legger eleven sammen to av tallene, skriver svaret og legger til det siste tallet."
+   "stuck": "La eleven skrive antallet over hver gruppe. Så legger eleven sammen to av tallene, skriver svaret og legger til det siste tallet.",
+   "byType": {
+    "G1-570": {
+     "say": "«I hver fortelling er det tre tall. Tegn det som skjer, og skriv de tre tallene. To av dem blir 10 til sammen. Finn dem først, så er resten lett.»",
+     "first": "Les den første fortellingen høyt, og la elevene si de tre tallene. Skriv 4 + 7 + 6 på tavla: «Hvilke to blir ti? Fire og seks. Ti og sju er sytten.» Finn så tiervennene i den første fortellingen.",
+     "stuck": "Skriv tiervennene på tavla: 9 og 1, 8 og 2, 7 og 3, 6 og 4, 5 og 5. Eleven setter strek under to av tallene i fortellingen som står der, og legger til det tredje til slutt."
+    }
+   }
   },
   "1:coins": {
-   "say": "«I hver pung ligger det mynter. Begynn med dem som er mest verdt, og legg til de andre. Skriv hvor mange kroner det er til sammen.»",
-   "first": "Tegn fem mynter på tavla: 10, 10, 5, 1 og 1. Tell sammen: «Ti, tjue, tjuefem, tjueseks, tjuesju.» Skriv 27 kr. Gjør så den første pungen på samme måte.",
-   "stuck": "La eleven krysse av hver mynt som er telt, og skrive hvor langt summen er kommet. Si: «Se på tallet på mynten, ikke på hvor mange mynter det er.»"
+   "say": "«I hver lommebok ligger det mynter. Begynn med dem som er mest verdt, og legg til de andre. Skriv hvor mange kroner det er til sammen.»",
+   "first": "Tegn fem mynter på tavla: 10, 10, 5, 1 og 1. Tell sammen: «Ti, tjue, tjuefem, tjueseks, tjuesju.» Skriv 27 kr. Gjør så den første lommeboka på samme måte.",
+   "stuck": "Eleven kan krysse av hver mynt som er telt, og skrive hvor langt summen er kommet. Si: «Se på tallet på mynten, ikke på hvor mange mynter det er.»"
   },
   "1:compare-order-two-digit": {
    "say": "«Sammenlign de to tallene. Hvilket tegn passer imellom? Den åpne siden av tegnet er alltid mot det største tallet. Er tallene like, velger du likhetstegnet.»",
    "first": "Skriv 34 og 52 på tavla. Spør: «Hvor mange tiere har hvert tall? Hvilket er størst?» Sett tegnet imellom, og les sammen: «Trettifire er mindre enn femtito.»",
-   "stuck": "La eleven sette en liten strek under det største tallet først, og så velge tegnet som åpner seg mot det. Er tierne like, ser dere på enerne.",
+   "stuck": "Be eleven sette en liten strek under det største tallet først, og så velge tegnet som åpner seg mot det. Er tierne like, ser dere på enerne.",
    "byType": {
     "G1-114": {
      "say": "«Tell til venstre, og tell til høyre. Er det flere, færre eller like mange? Sett ring rundt tegnet som skal stå imellom. Den åpne siden er mot den største gruppa.»",
@@ -30,8 +37,8 @@
   },
   "1:doubles-halves": {
    "say": "«Å doble er å ta like mange en gang til. Det er like mange på begge sider av den stiplede streken. Hvor mange er det til sammen?»",
-   "first": "Hold opp tre fingre på hver hand: «Tre og tre til er seks. Det dobbelte av tre er seks.» Gjør første oppgave sammen.",
-   "stuck": "La eleven telle den ene siden, huske tallet og telle videre på den andre. For tall større enn fem hjelper det å vite at 5 + 5 er 10.",
+   "first": "Hold opp tre fingre på hver hand: «Tre og tre til er seks. Det dobbelte av tre er seks.» Løs så nummer 1 på tavla, og la elevene fortelle hvordan.",
+   "stuck": "Eleven kan telle den ene siden, huske tallet og telle videre på den andre. For tall større enn fem hjelper det å vite at 5 + 5 er 10.",
    "byType": {
     "G1-298": {
      "say": "«Å doble er å ta det samme tallet en gang til. Her er det ingen bilder å telle. Regn i hodet, og skriv svaret.»",
@@ -41,7 +48,7 @@
     "G1-451": {
      "say": "«Den ene maskinen dobler alle tall, og den andre halverer dem. Hva kommer ut? Noen steder mangler tallet som gikk inn. Da må du tenke baklengs.»",
      "first": "Tegn en maskin på tavla og skriv «det dobbelte» over. «Fire går inn. Hva kommer ut?» Spør så: «Fjorten kom ut. Hva gikk inn?» Gjør den første raden sammen.",
-     "stuck": "La eleven lese raden høyt: «Det dobbelte av … er …» Mangler tallet foran, bytter eleven om: Å doble baklengs er å halvere, og å halvere baklengs er å doble."
+     "stuck": "Be eleven lese raden høyt: «Det dobbelte av … er …» Mangler tallet foran, bytter eleven om: Å doble baklengs er å halvere, og å halvere baklengs er å doble."
     }
    }
   },
@@ -65,22 +72,22 @@
   "1:find-the-differences": {
    "say": "«Se godt på begge bildene. I det nederste er noe forandret, og noe kan være borte eller ha kommet til. Sett ring rundt hver feil, og skriv hvor mange du fant.»",
    "first": "Se på det øverste i begge bildene sammen, og si hva dere ser. Sett ring rundt den første feilen. Ikke si hvor mange det er. Det skal elevene finne ut selv.",
-   "stuck": "La eleven dele bildet i tre: venstre side, midten og høyre side. Pek på noe i det øverste bildet, og finn det nederst: Er det der, er det like stort, og står det på samme sted?",
+   "stuck": "Eleven kan dele bildet i tre: venstre side, midten og høyre side. Pek på noe i det øverste bildet, og finn det nederst: Er det der, er det like stort, og står det på samme sted?",
    "byType": {
     "G1-412": {
      "say": "«Her er det to bildepar. Til venstre er det fire feil, og til høyre er det tre. Sett ring rundt dem, og kryss av i en rute for hver feil.»",
      "first": "Finn én feil sammen i det venstre paret. Sett ring rundt den, og kryss av i den første ruta. Spør: «Hvor mange er det igjen å finne her?»",
-     "stuck": "La eleven ta ett par om gangen og dekke til det andre. Sammenlign først det øverste i bildet, så midten og til slutt bakken."
+     "stuck": "Be eleven ta ett par om gangen og dekke til det andre. Sammenlign først det øverste i bildet, så midten og til slutt bakken."
     },
     "G1-415": {
-     "say": "«Bilde 2 er speilvendt, så alt ser den andre veien. Det er ingen feil. Finn de fire tingene som virkelig er annerledes eller borte.»",
-     "first": "Hold et ark med en tegning mot vinduet og snu det: Tegningen ser den andre veien. Finn så den første feilen sammen. Brett arket langs linja først når alle er ferdige, for å sjekke.",
+     "say": "«Bilde 2 er speilvendt, så alt vender den andre veien. Det skal det gjøre. Finn de fire tingene som virkelig er annerledes eller borte.»",
+     "first": "Hold et ark med en tegning mot vinduet og snu det: Tegningen vender den andre veien. Finn så den første feilen sammen. Brett arket langs linja først når alle er ferdige, for å sjekke.",
      "stuck": "La eleven begynne ved den stiplede linja og gå utover med en finger på hver side. Se først på det som er nærmest linja, og så på det som er lenger unna."
     },
     "G1-414": {
      "say": "«I det nederste bildet er tre ting forandret. Sett ring rundt dem. Finn så ordene for de tre tingene, og kryss av.»",
      "first": "Les ordene på lista sammen, og pek på hver ting i det øverste bildet. Finn den første feilen sammen og ordet som hører til.",
-     "stuck": "La eleven ta ett ord om gangen og spørre: «Er denne lik i begge bildene?» Da blir alt på lista sjekket."
+     "stuck": "Eleven kan ta ett ord om gangen og spørre: «Er denne lik i begge bildene?» Da blir alt på lista sjekket."
     }
    }
   },
@@ -91,15 +98,27 @@
    "byType": {
     "G1-556": {
      "say": "«Her går vi bakover forbi 10. Hopp først tilbake til 10, og så det som er igjen. Skriv de to hoppene i rutene, og skriv svaret.»",
-     "first": "Tegn en tallinje fra 0 til 20 på tavla, og regn ut 13 − 5 sammen: «Tre tilbake til ti, og så to til. Vi lander på åtte.» Skriv 13 − 3 − 2 = 8. Gjør første oppgave sammen.",
+     "first": "Tegn en tallinje fra 0 til 20 på tavla, og regn ut 13 − 5 sammen: «Tre tilbake til ti, og så to til. Vi lander på åtte.» Skriv 13 − 3 − 2 = 8. Spør så hvordan nummer 1 kan løses, og gjør den sammen.",
      "stuck": "Spør: «Hvor langt er det ned til 10?» Det er enerne i det første tallet. La eleven sette en strek på tallinja for hvert steg og se hvor mye som er igjen å trekke fra."
+    },
+    "G1-216": {
+     "say": "«Alle disse er pluss, og svaret er aldri mer enn 20. Regn i hodet, og skriv tallet.»",
+     "first": "Skriv 12 + 4 på tavla. «To pluss fire er seks. Tieren blir stående: seksten.» Skriv så 8 + 7, og hør hvordan elevene tenker. Det er ingen konkurranse.",
+     "stuck": "Begynn med det største tallet, også når det står bakerst. Er det mer enn ti, regner eleven bare med enerne først. En tallinje til 20 er lov å bruke."
     }
    }
   },
   "1:hundreds-chart": {
    "say": "«Her står tallene fra 1 til 50 i rader på ti. Noen tall har gjemt seg. Hvilke? Skriv dem i de tomme rutene.»",
    "first": "Les den øverste raden høyt sammen. Pek på en tom rute, og spør: «Hvilket tall er foran? Hvilket er etter?» Se også på tallet rett over: Det er ti mindre.",
-   "stuck": "La eleven lese raden høyt fra begynnelsen og si tallet som mangler. Alle tallene i samme kolonne slutter på det samme sifferet."
+   "stuck": "Be eleven lese raden høyt fra begynnelsen og si tallet som mangler. Alle tallene i samme kolonne slutter på det samme sifferet.",
+   "byType": {
+    "G1-310": {
+     "say": "«Dette er biter klippet ut av hundrerruta. Ett tall står der. Finn naboene: til høyre er det 1 mer, til venstre 1 mindre, under 10 mer og over 10 mindre. Fyll ut hele biten.»",
+     "first": "Tegn fem ruter på tavla som et stort plusstegn, og skriv 34 i midten. «Hva står til høyre? Til venstre? Under? Over?» Skriv 35, 33, 44 og 24. Fyll så ut den første biten på arket.",
+     "stuck": "Ta ett steg om gangen fra tallet som står der, og bare til ruta ved siden av. Heng gjerne opp ei hundrerrute, så eleven kan sjekke."
+    }
+   }
   },
   "1:make-10": {
    "say": "«Hjelp dyret over steinene. Du kan bare gå på en stein der summen er 10. Regn ut steinen før du går på den.»",
@@ -108,7 +127,7 @@
    "byType": {
     "K-457": {
      "say": "«Tallet i sirkelen er 10. Så mange er det i alt. Noen av dem ser du. Resten gjemmer seg under koppen. Hvor mange er det? Skriv tallet.»",
-     "first": "Legg ti klosser på bordet, og dekk til fire av dem med en kopp. «Jeg ser seks. Hvor mange skjuler koppen?» Tell videre fra seks til ti sammen. Gjør så første oppgave.",
+     "first": "Legg ti klosser på bordet, og dekk til fire av dem med en kopp. «Jeg ser seks. Hvor mange skjuler koppen?» Tell videre fra seks til ti sammen. Så er dere klare for nummer 1 på arket.",
      "stuck": "La barnet holde opp så mange fingre som det ser bilder. De fingrene som er bøyd ned, viser hvor mange som mangler til ti."
     }
    }
@@ -116,12 +135,12 @@
   "1:mazes": {
    "say": "«Se på hele labyrinten først. Finn veien fra start til mål med fingeren. Så tegner du streken.»",
    "first": "Les oppgaven høyt, og pek sammen på start og mål. La alle lete med fingeren i et minutt. Spør: «Hvor måtte du velge?»",
-   "stuck": "La eleven begynne ved målet og lete seg bakover. Blindveier stenges med et lite kryss.",
+   "stuck": "Eleven kan begynne ved målet og lete seg bakover. Blindveier stenges med et lite kryss.",
    "byType": {
     "G1-422": {
      "say": "«Mange veier fører fram, men vi skal finne den korteste. En gatebit går fra prikk til prikk. Tegn den korteste veien, og skriv hvor mange gatebiter det er.»",
      "first": "Se nederst på arket hva én gatebit er. Følg en vei med fingeren, og tell gatebitene sammen. Spør: «Finnes det en kortere vei?» En gate med gjerde er stengt.",
-     "stuck": "La eleven prøve to veier, telle gatebitene i begge og skrive ned tallene. Den veien som har det minste tallet, er den korteste av de to."
+     "stuck": "Be eleven prøve to veier, telle gatebitene i begge og skrive ned tallene. Den veien som har det minste tallet, er den korteste av de to."
     },
     "G1-421": {
      "say": "«Denne labyrinten er under jorda. Gangene går ned, og noen ganger opp igjen. Finn veien fram til målet, og tegn en strek.»",
@@ -129,14 +148,14 @@
      "stuck": "La eleven begynne ved målet og lete seg tilbake til start. Ganger som stopper, får et kryss."
     },
     "G1-423": {
-     "say": "«Hvert dyr holder i en snor. Snorene går i kryss. Følg hver snor oppover, og skriv dyrets nummer i ruta øverst.»",
-     "first": "Følg snora til dyr nummer 1 sakte med fingeren sammen. Der snorene krysser hverandre, går vi rett fram. Skriv tallet i ruta.",
-     "stuck": "La eleven tegne over hver snor med sin egen farge. Da blir det lett å se hvor den fortsetter i krysset."
+     "say": "«Nederst er det fire som holder i hver sin snor. Snorene går i kryss. Følg hver snor oppover, og skriv nummeret i ruta øverst.»",
+     "first": "Følg snora til nummer 1 sakte med fingeren sammen. Der snorene krysser hverandre, går vi rett fram. Skriv tallet i ruta.",
+     "stuck": "Eleven kan tegne over hver snor med sin egen farge. Da blir det lett å se hvor den fortsetter i krysset."
     },
     "G1-424": {
      "say": "«Finn veien til målet, og ta med alt du skal samle på veien. Du kan bare gå hver vei én gang. Kryss av i en sirkel nederst for hver ting du får med.»",
      "first": "Les oppgaven høyt. Finn start, mål og tingene som skal samles. Nederst står det hvor mange det er. La alle prøve med fingeren først, og så tegne streken.",
-     "stuck": "La eleven begynne ved målet og lete seg bakover. Er det noe som ikke ble med, går eleven tilbake til et veiskille og prøver den andre veien."
+     "stuck": "Be eleven begynne ved målet og lete seg bakover. Er det noe som ikke ble med, går eleven tilbake til et veiskille og prøver den andre veien."
     },
     "G1-425": {
      "say": "«Finn en trygg vei fram til målet. Noen veier er sperret av noe du ikke skal gå forbi. Velg en vei der det ikke er noe i veien.»",
@@ -147,72 +166,103 @@
   },
   "1:measure-length-units": {
    "say": "«Under hver ting ligger det ruter. De fargede rutene viser hvor lang tingen er. Tell dem, og skriv tallet.»",
-   "first": "Legg klosser under en blyant på pulten, fra den ene enden til den andre og uten mellomrom. Tell sammen: «Blyanten er … klosser lang.» Gjør så første oppgave.",
-   "stuck": "La eleven sette en prikk i hver farget rute mens hun eller han teller. De hvite rutene er ikke med."
+   "first": "Legg klosser under en blyant på pulten, fra den ene enden til den andre og uten mellomrom. Tell sammen: «Blyanten er … klosser lang.» Prøv det samme på nummer 1.",
+   "stuck": "Eleven kan sette en prikk i hver farget rute etter hvert som den er telt. De hvite rutene er ikke med."
   },
   "1:mental-math-to-100": {
    "say": "«Her regner vi bare med hele tiere. Enerne blir som de er. Se på tegnet, regn i hodet, og skriv svaret.»",
    "first": "Skriv 47 − 20 på tavla. «Fire tiere minus to tiere er to tiere. Sjutallet blir stående: tjuesju.» Gjør så første oppgave sammen.",
-   "stuck": "La eleven sette en strek under tierne i begge tallene og regne bare med dem. Etterpå kommer enerne på plass igjen.",
+   "stuck": "Be eleven sette en strek under tierne i begge tallene og regne bare med dem. Etterpå kommer enerne på plass igjen.",
    "byType": {
     "G1-559": {
      "say": "«Her regner vi bare med enere. Tierne blir som de er. Se på tegnet, regn i hodet, og skriv svaret.»",
-     "first": "Skriv 47 − 3 på tavla. «Sju minus tre er fire. De fire tierne blir stående: førtifire.» Gjør så første oppgave sammen.",
+     "first": "Skriv 47 − 3 på tavla. «Sju minus tre er fire. De fire tierne blir stående: førtifire.» Ta så den første i fellesskap.",
      "stuck": "La eleven dekke til tieren med en finger, regne ut enerne og ta fingeren bort igjen. Det går også an å telle ett og ett steg."
     },
     "G1-565": {
      "say": "«Hver stav er en tier. Stryk over så mange staver som skal bort. Hvor mange tiere er igjen? Skriv tallet.»",
-     "first": "Tegn fire streker på tavla: «Fire tiere er førti.» Stryk over én: «Førti minus ti er tretti.» Gjør så første oppgave sammen.",
-     "stuck": "La eleven si regnestykket med tiere: «Fire tiere minus én tier.» Stavene som er igjen, teller eleven slik: ti, tjue, tretti."
+     "first": "Tegn fire streker på tavla: «Fire tiere er førti.» Stryk over én: «Førti minus ti er tretti.» Løs så nummer 1 på tavla, og la elevene fortelle hvordan.",
+     "stuck": "Eleven kan si regnestykket med tiere: «Fire tiere minus én tier.» Stavene som er igjen, teller eleven slik: ti, tjue, tretti."
     },
     "G1-446": {
      "say": "«Regn i hodet. Se først om det er pluss eller minus. Er det enere som kommer til, eller er det tiere som skal bort?»",
-     "first": "Skriv 47 + 5 på tavla: «Først tre opp til femti, og så to til: femtito.» Skriv også 57 − 20: «Bare tierne endrer seg.» Gjør så første oppgave sammen.",
-     "stuck": "La eleven tegne en kort tallinje og hoppe på den: først til neste hele tier og så resten. Når det er tiere som skal bort, hopper eleven ti om gangen."
+     "first": "Skriv 47 + 5 på tavla: «Først tre opp til femti, og så to til: femtito.» Skriv også 57 − 20: «Bare tierne endrer seg.» Spør så hvordan nummer 1 kan løses, og gjør den sammen.",
+     "stuck": "Be eleven tegne en kort tallinje og hoppe på den: først til neste hele tier og så resten. Når det er tiere som skal bort, hopper eleven ti om gangen."
     }
    }
   },
   "1:missing-number-equations": {
    "say": "«I hvert regnestykke er det en tom rute. Se hvor den står: først, i midten eller til slutt. Hvilket tall gjør at regnestykket stemmer?»",
-   "first": "Skriv 12 + ▢ = 15 på tavla, og tell videre sammen. Ta også ett med minus: ▢ − 3 = 7. «Vi hadde flere fra starten av: Sju pluss tre er ti.» Gjør så første oppgave.",
+   "first": "Skriv 12 + ▢ = 15 på tavla, og tell videre sammen. Ta også ett med minus: ▢ − 3 = 7. «Vi hadde flere til å begynne med: Sju pluss tre er ti.» Ta så nummer 1 på arket.",
    "stuck": "La eleven spørre seg selv: Hvilket tall er det hele, og hvilke er delene? Skriv tallet i ruta, og les hele regnestykket høyt for å sjekke.",
    "byType": {
     "G1-218": {
      "say": "«I hvert regnestykke er det en tom rute. Se godt hvor den står, og finn tallet som gjør at regnestykket stemmer.»",
      "first": "Skriv 3 + ▢ = 7 på tavla. «Tre … hvor mange til for å få sju?» Tell videre på fingrene sammen. Gjør så første oppgave, og les den høyt med tallet på plass.",
-     "stuck": "La eleven lese regnestykket lavt og si «hvor mange» der ruta er. Etterpå sjekker eleven: Stemmer det med dette tallet?"
+     "stuck": "Eleven kan lese regnestykket lavt og si «hvor mange» der ruta er. Etterpå sjekker eleven: Stemmer det med dette tallet?"
     }
    }
   },
   "1:near-doubles": {
    "say": "«Disse regnestykkene er nesten en dobling. Finn doblingen først, for eksempel 6 + 6, og legg til én. Skriv doblingen og så svaret.»",
-   "first": "Tegn to rader med prikker på tavla: to i den øverste og én i den nederste. «En og en er to, og én til er tre.» Skriv 2 + 1 = 1 + 1 + 1 = 3. Gjør så første oppgave sammen.",
-   "stuck": "La eleven sette ring rundt det minste av de to tallene. Det tallet skal skrives to ganger, og + 1 står der allerede."
+   "first": "Tegn to rader med prikker på tavla: to i den øverste og én i den nederste. «En og en er to, og én til er tre.» Skriv 2 + 1 = 1 + 1 + 1 = 3. La så en elev forklare nummer 1 for de andre.",
+   "stuck": "Be eleven sette ring rundt det minste av de to tallene. Det tallet skal skrives to ganger, og + 1 står der allerede."
   },
   "1:number-line-placement": {
    "say": "«På tallinja står bare 0, 10 og 20. Hver strek er én mer. Tell fra det nærmeste tallet fram til pila, og skriv tallet i ruta.»",
    "first": "Tegn en tallinje fra 0 til 20 på tavla med bare 0, 10 og 20. Sett en pil ved 14, og tell sammen: «Ti … elleve, tolv, tretten, fjorten.» Gjør så den første tallinja.",
-   "stuck": "Er pila like før 10 eller 20, kan eleven telle bakover. Ellers hjelper det å skrive inn 5 og 15. De ligger midt mellom de andre tallene."
+   "stuck": "Er pila like før 10 eller 20, kan eleven telle bakover. Ellers hjelper det å skrive inn 5 og 15. De ligger midt mellom de andre tallene.",
+   "byType": {
+    "G1-138": {
+     "say": "«Over hver tallinje står det et tall. Hvor på linja bor det? Finn stedet, og sett ring rundt prikken som er akkurat der. De andre prikkene lar du være.»",
+     "first": "Tegn en tallinje fra 0 til 20 på tavla med tallet ved annenhver strek. Spør: «Her er 6, og her er 8. Hvilket tall bor på streken imellom?» Finn så det første tallet på arket sammen.",
+     "stuck": "Ved annenhver strek står det ikke noe tall. Pek på et tall som står der, og ta én strek om gangen med eleven: «Fjorten … femten.»"
+    },
+    "G1-276": {
+     "say": "«Denne tallinja går fra 0 til 30, og hvert femte tall står der. Hver strek er én mer. Finn tallet rett før pila, og tell videre. Skriv tallet i ruta.»",
+     "first": "Les tallene på den øverste linja i kor: 0, 5, 10, 15 og videre til 30. Sett fingeren på tallet før den første pila, og tell strekene fram til den.",
+     "stuck": "Spør: «Hvilket tall ser du rett før pila?» Tell derfra med blyantspissen på strekene. Er pila nærmere tallet som kommer etter, går det fortere å telle bakover."
+    },
+    "G1-277": {
+     "say": "«På denne tallinja står bare 0, 10, 20 og videre til 50. Hver strek er én mer. Finn tieren før pila, og tell videre derfra. Skriv tallet i ruta.»",
+     "first": "Tegn en tallinje fra 20 til 40 på tavla med bare 20, 30 og 40, og sett en pil ved 26. «Tjue … tjueen, tjueto …» Vis også snarveien: Den litt lengre streken midt imellom er 25.",
+     "stuck": "Strekene står tett. Pek på streken midt mellom to tiere: Den er 5, 15, 25 og så videre. Derfra er det bare noen få steg til pila."
+    }
+   }
   },
   "1:number-of-the-day": {
    "say": "«I den store ruta står dagens tall. I de andre rutene gjør du noe med det: skriver, tegner, lager tellestreker og teller videre. Begynn øverst.»",
    "first": "Les dagens tall sammen, og så overskriften i hver rute. Gjør ruta med før og etter sammen. Da skjønner elevene at alle rutene handler om det samme tallet.",
-   "stuck": "Pek på én rute om gangen, og les høyt hva som står der. La eleven begynne med tierrutene: først ti prikker og så resten. Det hjelper også med tiere og enere."
+   "stuck": "Pek på én rute om gangen, og les høyt hva som står der. La eleven begynne med tierrutene: først ti prikker og så resten. Det hjelper også med tiere og enere.",
+   "byType": {
+    "G1-256": {
+     "say": "«Dagens tall står i den store ruta. Finn ut mye om det: Hvordan skrives det? Hvilke tall er rett før og etter? Hva er 10 mer, og hva er 10 mindre?»",
+     "first": "Les dagens tall i kor, og så overskriften i hver rute. Ta «10 mer, 10 mindre» på tavla med et annet tall, for eksempel 14: «Tjuefire og fire. Bare tierne endrer seg.»",
+     "stuck": "Tegn tallet først: en strek for tieren og en prikk for hver ener. Én strek til er ti mer. Ingen strek igjen er ti mindre."
+    }
+   }
   },
   "1:one-ten-more-less": {
    "say": "«I midten står det et tall. Til venstre skriver du tallet som er 1 mindre, og til høyre tallet som er 1 mer.»",
    "first": "Skriv 40 på tavla med plass på begge sider. «Én mindre er trettini, én mer er førtien.» Gjør første rad sammen, og si de tre tallene etter hverandre.",
-   "stuck": "La eleven telle fram til tallet fra noen tall før. Slutter tallet på 0 eller 9, bytter også tieren på den ene siden: Si tallene høyt sammen."
+   "stuck": "La eleven telle fram til tallet fra noen tall før. Slutter tallet på 0 eller 9, bytter også tieren på den ene siden: Si tallene høyt sammen.",
+   "byType": {
+    "G1-132": {
+     "say": "«I midten står det et tall. Til venstre skriver du tallet som er 10 mindre, og til høyre tallet som er 10 mer.»",
+     "first": "Skriv 47 på tavla. «Ti mindre er trettisju, ti mer er femtisju. Hvilket siffer er det samme hele veien?» Ta så den øverste raden i fellesskap.",
+     "stuck": "Dekk eneren med en finger. Tieren blir én mindre på den ene siden og én mer på den andre. Så kommer eneren fram igjen."
+    }
+   }
   },
   "1:open-number-line": {
    "say": "«Skriv det første tallet helt til høyre på linja. Vi trekker fra, så vi hopper mot venstre: først tierne og så enerne. Hvor lander du?»",
    "first": "Tegn en tom tallinje på tavla, og regn ut 62 − 25 sammen: fra 62 til 52 og 42, så 2 tilbake til 40 og 3 til, ned til 37. Gjør så første oppgave.",
-   "stuck": "La eleven skrive over hvert hopp hvor langt det er, og under linja hvor det lander. Legg sammen hoppene til slutt: Er alt som skulle bort, tatt med?"
+   "stuck": "Eleven kan skrive over hvert hopp hvor langt det er, og under linja hvor det lander. Legg sammen hoppene til slutt: Er alt som skulle bort, tatt med?"
   },
   "1:ordinal-numbers": {
    "say": "«Dyrene står på rekke. Begynn å telle ved flagget: første, andre, tredje. Noen plasser er skrevet. Skriv de andre.»",
    "first": "La fem elever stå på rekke, og pek: «Første, andre, tredje …» Skriv 1., 2. og 3. på tavla, og vis punktumet etter tallet. Fyll ut den første tomme ruta sammen.",
-   "stuck": "La eleven telle 1, 2, 3 fra flagget med fingeren på hvert bilde. Husk punktumet: 4. leser vi som «fjerde»."
+   "stuck": "Be eleven telle 1, 2, 3 fra flagget med fingeren på hvert bilde. Husk punktumet: 4. leser vi som «fjerde»."
   },
   "1:picture-graphs-sort-count": {
    "say": "«Her er flere slags bilder blandet sammen. Tell ett slag om gangen, og skriv antallet i tabellen.»",
@@ -220,26 +270,31 @@
    "stuck": "La eleven telle rad for rad fra venstre og bruke en farge til hvert slag. Til slutt teller dere om alle bildene har fått strek."
   },
   "1:shape-attributes": {
-   "say": "«Over hver rad står det et navn. Sett ring rundt bare de figurene som virkelig heter det. Se etter: Er figuren lukket? Er sidene rette? Er det riktig antall sider?»",
+   "say": "«Over hver rad står det et navn. Sett ring rundt bare de figurene som virkelig heter det. Se nøye etter: Noen ligner, men er ikke riktige.»",
    "first": "Tegn en trekant på tavla, og ved siden av en som ikke er lukket. Spør: «Er dette også en trekant? Hvorfor ikke?» Gjør så den første figuren i første rad sammen.",
-   "stuck": "Gi eleven tre spørsmål: Er figuren lukket? Er alle sidene rette? Hvor mange er det? For kvadratet må alle sidene også være like lange. At en figur er snudd, betyr ingenting."
+   "stuck": "Et kvadrat har fire like lange sider og fire rette hjørner. Et rektangel har også fire rette hjørner. En sirkel er helt rund. Det gjør ingenting om figuren er snudd."
   },
   "1:skip-counting": {
    "say": "«Vi teller med ti om gangen. Se på tallene som står der, og skriv dem som mangler.»",
    "first": "Tell sammen fra 0 til 100 med ti om gangen, og klapp for hvert tall. Gjør så første rad sammen.",
-   "stuck": "La eleven begynne først i raden hver gang og si tallene lavt. Se på sifrene sammen: Bare det første sifferet endrer seg.",
+   "stuck": "Eleven kan begynne først i raden hver gang og si tallene lavt. Se på sifrene sammen: Bare det første sifferet endrer seg.",
    "byType": {
     "G1-285": {
      "say": "«Begynn på den oransje prikken, på 2. Tell med to om gangen, og trekk strek til neste prikk, helt til 20. Da blir tegningen ferdig.»",
      "first": "Tell sammen med to om gangen til 20. Finn den oransje prikken og så 4, og tegn den første streken i lufta.",
      "stuck": "Nederst på arket står tallene i rekkefølge. Eleven stryker hvert tall som er brukt, og ser hvilket som kommer nå."
+    },
+    "G1-124": {
+     "say": "«Nå teller vi med fem om gangen. Les tallene som står der, og skriv dem som mangler.»",
+     "first": "Tell i kor fra 0 til 100 med fem om gangen. Den ene halvdelen av klassen sier 5, den andre 10, og så videre. Fyll så ut den øverste raden på tavla.",
+     "stuck": "Se på siste siffer: Det er 5 og 0 annenhver gang. Eleven kan også vise en hel hand med fingre for hvert steg."
     }
    }
   },
   "1:subtract-cross-out": {
-   "say": "«Noen bilder er streket over. De er borte. Hvor mange er igjen? Skriv tallet etter likhetstegnet.»",
+   "say": "«Noen bilder har kryss over seg. De er borte. Hvor mange er igjen? Skriv tallet etter likhetstegnet.»",
    "first": "Hold opp seks fingre og bøy ned to: «Seks minus to er fire.» Les så det første regnestykket sammen, og pek på bildene som er borte.",
-   "stuck": "La eleven telle bare de bildene som ikke har kryss. Les så regnestykket en gang til: først alle, så de som er borte."
+   "stuck": "Be eleven telle bare de bildene som ikke har kryss. Les så regnestykket en gang til: først alle, så de som er borte."
   },
   "1:tens-and-ones": {
    "say": "«Her er det én tierstav og noen løse enere. Tell enerne, og skriv hvor mange det er. Så skriver du hele tallet.»",
@@ -254,66 +309,73 @@
     "G1-149": {
      "say": "«På disse klokkene er det alltid halv noe. Den lange viseren peker på 6, og den korte står midt mellom to tall. Sett ring rundt riktig tid.»",
      "first": "Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire.» Skriv 3:30 ved siden av: Slik står det på arket. Gjør så den første klokka.",
-     "stuck": "La eleven se hvilket tall den korte viseren sist gikk forbi. Det tallet skriver vi først: Har den passert 3, er det 3:30, og det heter halv fire."
+     "stuck": "Eleven kan se hvilket tall den korte viseren sist gikk forbi. Det tallet skriver vi først: Har den passert 3, er det 3:30, og det heter halv fire."
     },
     "G1-477": {
      "say": "«Her er det klokker, og tiden står med ord. Les hver klokke, og trekk en strek til riktige ord. Pass på: Det er én tid for mye.»",
      "first": "Tegn en klokke som viser halv tre, på tavla, og si tiden sammen. Tegn også en som viser kvart over tre. Gjør så den første klokka på arket.",
-     "stuck": "La eleven se på den lange viseren først: Peker den på 12, 3, 6 eller 9? Da vet vi om det er hel time, kvart over, halv eller kvart på. Så ser eleven på den korte viseren."
+     "stuck": "Be eleven se på den lange viseren først: Peker den på 12, 3, 6 eller 9? Da vet vi om det er hel time, kvart over, halv eller kvart på. Så ser eleven på den korte viseren."
     }
    }
   },
   "1:true-false-equations": {
    "say": "«Her står svaret allerede. Men stemmer det? Regn etter. Sett ring rundt haken hvis det stemmer, og rundt krysset hvis det ikke stemmer.»",
-   "first": "Skriv 4 + 3 = 8 på tavla, og spør: «Stemmer det?» Skriv også 7 = 5 + 2, og fortell at regnestykket kan stå på høyre side. Gjør så første oppgave sammen.",
+   "first": "Skriv 4 + 3 = 8 på tavla, og spør: «Stemmer det?» Skriv også 7 = 5 + 2, og fortell at regnestykket kan stå på høyre side. Ta så den første i fellesskap.",
    "stuck": "La eleven regne ut selv og skrive svaret ved siden av. Er det like mye på begge sider av likhetstegnet, stemmer det."
   },
   "1:word-problems": {
    "say": "«Les fortellingen, og se på bildene. Blir det flere, eller blir det færre? Regn ut, og skriv svaret.»",
    "first": "Les den første fortellingen høyt to ganger. Spør: «Hva skjer her? Skal vi legge sammen eller trekke fra?» Si regnestykket sammen, og skriv det på tavla.",
-   "stuck": "Les fortellingen en gang til. La eleven vise den med klosser eller tegne den i feltet med prikker."
+   "stuck": "Les fortellingen en gang til. La eleven vise den med klosser eller tegne den i feltet med prikker.",
+   "byType": {
+    "G1-238": {
+     "say": "«Les fortellingen, og se på bildene. Hver gang kommer det flere til. Skriv hvor mange det er til sammen. Du kan tegne eller skrive regnestykket i feltet med prikker.»",
+     "first": "Les den første fortellingen høyt to ganger. La elevene fortelle med egne ord hva som skjer. Spør: «Hvilke to tall skal vi legge sammen?» Skriv plusstykket på tavla.",
+     "stuck": "Les fortellingen en gang til, og bruk klosser: først det første tallet, så det andre. Eleven begynner med den største haugen og teller videre."
+    }
+   }
   },
   "1:write-the-equation": {
-   "say": "«Se på bildene. De som er streket over, er borte. Skriv først hvor mange det var, så hvor mange som er borte, og til slutt hvor mange som er igjen.»",
-   "first": "Tegn seks prikker på tavla, og stryk over to. Spør: «Hvor mange var det? Hvor mange er borte?» Skriv 6 − 2 = 4 sammen. Gjør så første oppgave.",
-   "stuck": "La eleven telle alle bildene først, også dem som er streket over. Det tallet kommer først. Så teller eleven kryssene."
+   "say": "«Se på bildene. De som har kryss over seg, er borte. Skriv først hvor mange det var, så hvor mange som er borte, og til slutt hvor mange som er igjen.»",
+   "first": "Tegn seks prikker på tavla, og stryk over to. Spør: «Hvor mange var det? Hvor mange er borte?» Skriv 6 − 2 = 4 sammen. Så er dere klare for nummer 1 på arket.",
+   "stuck": "Eleven kan telle alle bildene først, også dem med kryss over. Det tallet kommer først. Så teller eleven kryssene."
   },
   "2:2d-attributes": {
    "say": "«Tell sidene på hver figur. På kassene nederst står det et tall. Trekk en strek fra figuren til kassa med riktig antall sider.»",
    "first": "Tegn en skjev firkant på tavla, og tell sidene sammen med en liten strek på hver side. Spør: «Hvilken kasse hører den til i?» Gjør så den første figuren på arket.",
-   "stuck": "La eleven skrive antall sider med blyant inni figuren først, og trekke streken etterpå. Det betyr ingenting om figuren er skjev eller flat."
+   "stuck": "Be eleven skrive antall sider med blyant inni figuren først, og trekke streken etterpå. Det betyr ingenting om figuren er skjev eller flat."
   },
   "2:3d-faces-edges-vertices": {
    "say": "«En kant er der to flater møtes. Tell kantene på hver romfigur. De stiplede linjene er også kanter. De er på baksiden.»",
-   "first": "Ta en eske og følg kantene med fingeren: fire nede, fire oppe og fire som står rett opp. Tell høyt sammen. Spør: «Har en ball noen kanter?» Gjør så første oppgave.",
+   "first": "Ta en eske og følg kantene med fingeren: fire nede, fire oppe og fire som står rett opp. Tell høyt sammen. Spør: «Har en ball noen kanter?» Prøv det samme på nummer 1.",
    "stuck": "La eleven telle kantene nederst først, så dem som går oppover, og til slutt dem øverst. Hver kant som er telt, får en liten strek."
   },
   "2:add-sub-within-100-practice": {
    "say": "«Den nederste raden i hver pyramide er ferdig. Legg sammen to steiner som ligger ved siden av hverandre, og skriv summen i steinen over. Fortsett helt til toppen.»",
    "first": "Tegn tre steiner på tavla med 8, 5 og 7, og regn oppover sammen: 13 og 12, og så 25. Bygg den første raden i den første pyramiden sammen.",
-   "stuck": "La eleven gjøre én rad helt ferdig før neste rad. Mellomregning kan stå ved siden av pyramiden.",
+   "stuck": "Eleven kan gjøre én rad helt ferdig før neste rad. Mellomregning kan stå ved siden av pyramiden.",
    "byType": {
     "G2-393": {
      "say": "«Du begynner med ett tall. På hvert skilt står det hva du skal gjøre: legge til eller trekke fra. Skriv det nye tallet i ruta. Finn veien som slutter på riktig tall.»",
      "first": "Les oppgaven høyt, og finn start, mål og de to tallene sammen. Regn ut de to første skiltene. Fortell at det er lov å prøve: Stemmer det ikke til slutt, går vi tilbake til et veiskille.",
-     "stuck": "La eleven bruke blyant og si høyt hva som skjer: «Trettisju, minus ti, tjuesju.» En vei som ikke ender på riktig tall, får et lite kryss."
+     "stuck": "Be eleven bruke blyant og si høyt hva som skjer: «Trettisju, minus ti, tjuesju.» En vei som ikke ender på riktig tall, får et lite kryss."
     }
    }
   },
   "2:add-with-blocks": {
    "say": "«Tegn begge tallene: en strek for hver tier og en prikk for hver ener. Har du ti prikker? Sett ring rundt dem, og tegn én ny strek. Så skriver du hva du har.»",
-   "first": "Vis 27 + 15 på tavla: to streker og sju prikker, og så én strek og fem prikker. Sett ring rundt ti prikker og tegn en strek. «Fire streker og to prikker: førtito.» Gjør så første oppgave sammen.",
+   "first": "Vis 27 + 15 på tavla: to streker og sju prikker, og så én strek og fem prikker. Sett ring rundt ti prikker og tegn en strek. «Fire streker og to prikker: førtito.» La så en elev forklare nummer 1 for de andre.",
    "stuck": "La eleven tegne prikkene i rader på fem. Da er det lett å se når det er ti. Prikkene med ring rundt er ikke med lenger, men den nye streken er med."
   },
   "2:arrays": {
    "say": "«Bildene står i rader. Tell radene, og tell hvor mange det er i hver rad. Da har du gangestykket. Regn det ut.»",
    "first": "Tegn 2 rader med 4 prikker på tavla. «To rader med fire: 2 · 4. Fire pluss fire er åtte.» Gjør så første oppgave sammen.",
-   "stuck": "La eleven sette ring rundt hver rad, skrive antallet bak og legge sammen tallene.",
+   "stuck": "Eleven kan sette ring rundt hver rad, skrive antallet bak og legge sammen tallene.",
    "byType": {
     "G2-212": {
      "say": "«Først i raden står et gangestykke. Det første tallet sier hvor mange rader det er, og det andre hvor mange det er i hver rad. Sett ring rundt rutenettet som passer.»",
-     "first": "Tegn 3 rader med 2 prikker og 2 rader med 3 prikker på tavla. «Hvilken passer til 2 · 3? Den med to rader og tre i hver.» Gjør så første oppgave sammen.",
-     "stuck": "La eleven skrive ved siden av hvert rutenett hvor mange rader det har, og hvor mange det er i hver rad. Da har hvert rutenett sitt eget gangestykke."
+     "first": "Tegn 3 rader med 2 prikker og 2 rader med 3 prikker på tavla. «Hvilken passer til 2 · 3? Den med to rader og tre i hver.» Ta så den første i fellesskap.",
+     "stuck": "Be eleven skrive ved siden av hvert rutenett hvor mange rader det har, og hvor mange det er i hver rad. Da har hvert rutenett sitt eget gangestykke."
     }
    }
   },
@@ -324,8 +386,8 @@
   },
   "2:bundle-ten-ones": {
    "say": "«Her er det mange løse enere. Sett ring rundt ti om gangen. Det er en tier. Skriv hvor mange tiere du får, og hvor mange enere som er igjen.»",
-   "first": "Tegn tjuetre prikker på tavla. Sett ring rundt ti av dem, og så ti til. «To tiere og tre enere: tjuetre.» Gjør så første oppgave sammen.",
-   "stuck": "La eleven sette en prikk i hver ener mens den blir telt, og tegne ringen med en gang det er ti. Så begynner eleven på én igjen."
+   "first": "Tegn tjuetre prikker på tavla. Sett ring rundt ti av dem, og så ti til. «To tiere og tre enere: tjuetre.» Løs så nummer 1 på tavla, og la elevene fortelle hvordan.",
+   "stuck": "Eleven kan sette en prikk i hver ener mens den blir telt, og tegne ringen med en gang det er ti. Så begynner eleven på én igjen."
   },
   "2:calendar": {
    "say": "«Øverst er det en kalender for én måned. Les de fire spørsmålene, og finn svarene i kalenderen.»",
@@ -335,7 +397,7 @@
     "G2-297": {
      "say": "«Denne måneden skjer det mye. Bildene viser på hvilke datoer. Les spørsmålene, og finn svarene i kalenderen.»",
      "first": "Se på måneden sammen, og finn det første bildet. «Hvilken dato er det? Hvilken ukedag?» Vis også at én uke senere er ruta rett under.",
-     "stuck": "La eleven legge fingeren på datoen. En uke senere er én rute ned. Skal eleven telle dager, begynner tellingen på dagen etter."
+     "stuck": "Be eleven legge fingeren på datoen. En uke senere er én rute ned. Skal eleven telle dager, begynner tellingen på dagen etter."
     },
     "G2-298": {
      "say": "«Alle spørsmålene handler om ukedagene. Finn datoen i kalenderen, og la fingeren gå rett opp til dagen. Skriv svaret.»",
@@ -346,42 +408,42 @@
   },
   "2:column-method": {
    "say": "«Her står tallene under hverandre. Begynn til høyre, med enerne. Legg dem sammen, og skriv svaret under. Så tar du tierne.»",
-   "first": "Skriv 34 + 25 oppstilt på tavla. «Fire pluss fem er ni. Tre pluss to er fem. Det blir femtini.» Gjør så første oppgave sammen.",
+   "first": "Skriv 34 + 25 oppstilt på tavla. «Fire pluss fem er ni. Tre pluss to er fem. Det blir femtini.» Spør så hvordan nummer 1 kan løses, og gjør den sammen.",
    "stuck": "La eleven dekke til tierne med et papir og regne enerne først. Så flytter eleven papiret og tar tierne."
   },
   "2:compare-lengths": {
    "say": "«I hver oppgave er det to ting. Under hver av dem er det ruter. Tell hvor mange ruter de er. Hvor mange ruter lengre er den ene?»",
-   "first": "Legg to blyanter på rutepapir, og tell rutene til hver av dem. «Åtte og fem. Forskjellen er tre.» Gjør så første oppgave sammen.",
-   "stuck": "La eleven skrive hvor mange fargede ruter hver ting har. Så trekker eleven det minste tallet fra det største.",
+   "first": "Legg to blyanter på rutepapir, og tell rutene til hver av dem. «Åtte og fem. Forskjellen er tre.» La så en elev forklare nummer 1 for de andre.",
+   "stuck": "Eleven kan skrive hvor mange fargede ruter hver ting har. Så trekker eleven det minste tallet fra det største.",
    "byType": {
     "G2-518": {
-     "say": "«Les fortellingen. Hvilke to lengder vet du? Hvilken skal du finne? Skriv dem i blokkene, med spørsmålstegn for den du ikke vet. Så lager du regnestykket.»",
+     "say": "«Les fortellingen. Hvilke to lengder kjenner du? Hvilken skal du finne? Skriv dem i blokkene, med spørsmålstegn for den du ikke kjenner. Så lager du regnestykket.»",
      "first": "Les den første fortellingen høyt to ganger. Spør: «Hva er lengst her?» Det skal stå i den øverste blokka. Fyll ut de to andre sammen, og lag regnestykket.",
-     "stuck": "La eleven tegne fortellingen som to streker, en lang og en kort. Leter vi etter den lengste, legger vi sammen. Leter vi etter en del, trekker vi fra."
+     "stuck": "Be eleven tegne fortellingen som to streker, en lang og en kort. Leter vi etter den lengste, legger vi sammen. Leter vi etter en del, trekker vi fra."
     }
    }
   },
   "2:equal-groups-times": {
-   "say": "«Det er like mange i hver ring. Se hvor mange ringer det er, og hvor mange det er i hver. Regn ut plusstykket under.»",
-   "first": "Tegn tre ringer med to prikker i hver på tavla. «Tre ganger to: to pluss to pluss to er seks.» Gjør så første oppgave sammen.",
-   "stuck": "La eleven skrive tallet ved hver ring og legge sammen én om gangen, med mellomsvaret ved siden av."
+   "say": "«Det er like mange i hver ramme. Se hvor mange rammer det er, og hvor mange det er i hver. Regn ut plusstykket under.»",
+   "first": "Tegn tre rammer med to prikker i hver på tavla. «Tre ganger to: to pluss to pluss to er seks.» Gjør så første oppgave sammen.",
+   "stuck": "La eleven skrive tallet ved hver ramme og legge sammen én om gangen, med mellomsvaret ved siden av."
   },
   "2:find-differences": {
    "say": "«I bilde 2 er tre ting annerledes. Sett ring rundt dem. Så skriver du én setning om hver feil. Ordene i de to stripene hjelper deg.»",
    "first": "Les ordene i de to stripene sammen. Finn én feil, og lag en setning om den: «Bilde 2: … har blitt mindre.» Skriv den på tavla.",
-   "stuck": "La eleven si høyt hva som er annerledes først. Så finner eleven ordet for tingen i den øverste stripa og det som har skjedd, i den nederste.",
+   "stuck": "Eleven kan si høyt hva som er annerledes først. Så finner eleven ordet for tingen i den øverste stripa og det som har skjedd, i den nederste.",
    "byType": {
     "G2-388": {
      "say": "«Denne er vanskelig: fem feil i hvert bildepar. Sett ring rundt dem, og kryss av i en rute for hver. Se også etter små ting og ting som har flyttet seg.»",
      "first": "Finn én feil i det første paret sammen, og kryss av. Spør: «Hvor mange er det igjen i dette paret?» Avtal at ingen røper hvor feilene er.",
-     "stuck": "La eleven ta ett par og dekke til det andre. Del bildet i fire, og sammenlign én del om gangen, øverst og nederst."
+     "stuck": "Be eleven ta ett par og dekke til det andre. Del bildet i fire, og sammenlign én del om gangen, øverst og nederst."
     }
    }
   },
   "2:flat-or-solid": {
    "say": "«Noen figurer er flate, som noe du tegner på papir. Andre er romfigurer, som noe du kan holde i handa. Trekk en strek fra hver figur til riktig kurv.»",
-   "first": "Legg fram et ark og en boks. «Hva er flatt? Hva fyller opp handa?» Se på merkene på de to kurvene på arket, og gjør så den første figuren sammen.",
-   "stuck": "Spør: «Kunne du ha holdt rundt den?» Romfigurene er tegnet slik at du ser flere sider eller en skygge. De flate har bare én flate."
+   "first": "Legg fram et ark og en boks. «Hva er flatt? Hva kan du holde rundt?» Se på merkene på de to kurvene på arket, og gjør så den første figuren sammen.",
+   "stuck": "Spør: «Kan du holde rundt den, eller ligger den flatt på papiret?» Romfigurene er tegnet slik at du ser flere sider eller en skygge. De flate har bare én flate."
   },
   "2:hundred-more-less": {
    "say": "«I midten står det et tall. Til venstre skriver du tallet som er 100 mindre, og til høyre tallet som er 100 mer.»",
@@ -389,14 +451,14 @@
    "stuck": "La eleven sette en strek under hundreren. Bare det sifferet blir én mer eller én mindre."
   },
   "2:hundreds-chart-moves": {
-   "say": "«Tenk på hundrerutenettet. En pil ned er 10 mer, og en pil opp er 10 mindre. Til høyre er 1 mer, og til venstre er 1 mindre. Begynn på tallet, og følg pilene. Hvor lander du?»",
+   "say": "«Tenk på hundrerruta. En pil ned er 10 mer, og en pil opp er 10 mindre. Til høyre er 1 mer, og til venstre er 1 mindre. Begynn på tallet, og følg pilene. Hvor lander du?»",
    "first": "Skriv 45 på tavla med tre piler etter: ned, ned, til høyre. Regn sammen: 55, 65, 66. Gjør så første oppgave på arket.",
-   "stuck": "La eleven skrive tallet etter hver pil. Øverst på arket står det hva pilene betyr. Heng gjerne opp et hundrerutenett.",
+   "stuck": "Eleven kan skrive tallet etter hver pil. Øverst på arket står det hva pilene betyr. Heng gjerne opp ei hundrerrute.",
    "byType": {
     "G2-322": {
-     "say": "«To tall og to piler, men de peker på den samme ruta i hundrerutenettet. Finn det hemmelige tallet med den ene pila, og sjekk med den andre.»",
+     "say": "«To tall og to piler, men de peker på det samme tallet på hundrerruta. Finn det hemmelige tallet med den ene pila, og sjekk med den andre.»",
      "first": "Skriv 34 med en pil til høyre og 45 med en pil opp på tavla. «Begge peker på 35.» Gjør så første oppgave på arket sammen.",
-     "stuck": "La eleven ta én pil om gangen. Øverst på arket står det hva den betyr. Gir de to pilene hvert sitt tall, regner eleven begge en gang til."
+     "stuck": "Be eleven ta én pil om gangen. Øverst på arket står det hva den betyr. Gir de to pilene hvert sitt tall, regner eleven begge en gang til."
     }
    }
   },
@@ -414,18 +476,18 @@
   },
   "2:mass-grams": {
    "say": "«Hver skålvekt er i balanse. Da er tingen like tung som loddene på den andre siden. Legg sammen loddene, og skriv hvor mange gram det er.»",
-   "first": "Tegn en skålvekt på tavla med to lodd på den ene siden: 100 g og 20 g. «Hvor tung er tingen på den andre siden? 120 gram.» Gjør så første oppgave.",
+   "first": "Tegn en skålvekt på tavla med to lodd på den ene siden: 100 g og 20 g. «Hvor tung er tingen på den andre siden? 120 gram.» Ta så nummer 1 på arket.",
    "stuck": "La eleven skrive loddene som et plusstykke. Er det bare ett lodd, står svaret på det."
   },
   "2:number-line-not-from-zero": {
    "say": "«Denne tallinja begynner ikke på 0, men på 40. Hver strek er én mer. Finn tallet som er nærmest pila, og tell videre derfra. Skriv tallet i ruta.»",
    "first": "Tegn en tallinje fra 40 til 50 på tavla med bare 40, 45 og 50. Pek på en strek, og tell sammen fra 45. Gjør så den første tallinja.",
-   "stuck": "La eleven sette ring rundt tallet rett før pila og si ett tall for hver strek derfra. Er pila rett før et tall, kan eleven telle bakover.",
+   "stuck": "Eleven kan sette ring rundt tallet rett før pila og si ett tall for hver strek derfra. Er pila rett før et tall, kan eleven telle bakover.",
    "byType": {
     "G2-395": {
      "say": "«Hver tallinje teller med sine egne hopp. Finn ut hvor store de er: Se på to tall, og tell hoppene mellom dem. Så skriver du tallene som mangler.»",
      "first": "Tegn en tallinje på tavla med 10, en tom strek og 20. «To hopp er ti mer. Hvor langt er da ett hopp?» Finn hoppet på den første tallinja sammen.",
-     "stuck": "La eleven prøve med et hopp fra det første tallet. Lander det akkurat på det neste tallet som står der, er hoppet riktig."
+     "stuck": "Be eleven prøve med et hopp fra det første tallet. Lander det akkurat på det neste tallet som står der, er hoppet riktig."
     },
     "G2-310": {
      "say": "«Denne tallinja går fra 60 til 100. Hver strek er én mer. Finn tallet som er nærmest pila, tell videre, og skriv tallet i ruta.»",
@@ -442,12 +504,12 @@
   "2:read-jugs": {
    "say": "«Det er vann i alle litermålene. Hvor høyt står det? Les av skalaen, og skriv hvor mange milliliter det er.»",
    "first": "Les tallene på det første litermålet sammen: 200, 400, 600. Spør: «Hva er streken midt imellom?» Se så hvor høyt vannet står.",
-   "stuck": "La eleven legge en linjal langs vannflata bort til skalaen. En strek midt mellom to tall er 100 mer enn tallet under."
+   "stuck": "Eleven kan legge en linjal langs vannflata bort til skalaen. En strek midt mellom to tall er 100 mer enn tallet under."
   },
   "2:round-to-ten": {
    "say": "«Rund av hvert tall til nærmeste tier. Se på eneren: Er den 0, 1, 2, 3 eller 4, runder du ned. Er den 5 eller mer, runder du opp.»",
    "first": "Se på eksempelet øverst sammen. Skriv så 62 og 38 på tavla, og rund av begge. Gjør så første oppgave på arket.",
-   "stuck": "La eleven sette en strek under eneren og finne den i eksempelet øverst. Spør: «Hvilke to tiere ligger tallet mellom?»",
+   "stuck": "Be eleven sette en strek under eneren og finne den i eksempelet øverst. Spør: «Hvilke to tiere ligger tallet mellom?»",
    "byType": {
     "G2-221": {
      "say": "«På hver tallinje er det en prikk. Hvilken tier er den nærmest? Sett ring rundt den tieren.»",
@@ -459,12 +521,12 @@
   "2:share-and-group": {
    "say": "«Del haugen likt mellom kurvene: én i hver kurv etter tur. Hvor mange får hver kurv? Skriv tallet.»",
    "first": "Del seks blyanter mellom to elever: «Én til deg, én til deg.» Spør: «Hvor mange fikk hver?» Gjør så første oppgave, og tegn en prikk i en kurv for hvert bilde.",
-   "stuck": "La eleven stryke et bilde og med en gang tegne en prikk i den neste kurven. Til slutt skal det være like mange prikker i alle kurvene."
+   "stuck": "Eleven kan stryke et bilde og med en gang tegne en prikk i den neste kurven. Til slutt skal det være like mange prikker i alle kurvene."
   },
   "2:shopping-money": {
    "say": "«Øverst ser du ting med prislapp. Noen kjøper én ting og betaler med mynter. Myntene er verdt mer enn prisen. Hvor mye får de igjen?»",
-   "first": "Skriv på tavla: Noe koster 13 kr, og du betaler med 20 kr. Tell videre fra 13 sammen, eller regn ut 20 − 13: «Du får 7 kroner igjen.» Gjør så første oppgave.",
-   "stuck": "La eleven skrive prisen ved bildet og telle hvor mye myntene er verdt. Så teller eleven videre fra prisen til det beløpet. En tallinje hjelper.",
+   "first": "Skriv på tavla: Noe koster 13 kr, og du betaler med 20 kr. Tell videre fra 13 sammen, eller regn ut 20 − 13: «Du får 7 kroner igjen.» Så er dere klare for nummer 1 på arket.",
+   "stuck": "Be eleven skrive prisen ved bildet og telle hvor mye myntene er verdt. Så teller eleven videre fra prisen til det beløpet. En tallinje hjelper.",
    "byType": {
     "G2-292": {
      "say": "«Øverst ser du ting med prislapp. I hver oppgave kjøper noen tre ting. Finn de tre prisene, og legg dem sammen. Hvor mange kroner blir det?»",
@@ -474,12 +536,12 @@
     "G2-291": {
      "say": "«Øverst ser du ting med prislapp. I hver oppgave tar noen med seg to ting. Finn prisene, og legg dem sammen. Hvor mange kroner koster det?»",
      "first": "Les prisene øverst sammen. Les den første oppgaven høyt, og skriv de to prisene på tavla. Regn ut sammen.",
-     "stuck": "La eleven skrive prisen under hvert bilde i oppgaven. Så tegner eleven i feltet eller legger sammen tiere og enere hver for seg."
+     "stuck": "Eleven kan skrive prisen under hvert bilde i oppgaven. Så tegner eleven i feltet eller legger sammen tiere og enere hver for seg."
     },
     "G2-472": {
      "say": "«Til venstre står en pris. Finn mynter som til sammen er akkurat så mye, verken mer eller mindre. Sett ring rundt dem.»",
      "first": "Skriv 26 kr på tavla og tegn mynter: 20, 10, 5, 5 og 1. «Tjue, tjuefem, tjueseks. Vi trenger ikke alle.» Gjør så første oppgave. Det kan være flere måter å betale på.",
-     "stuck": "La eleven begynne med den største mynten som passer, og skrive summen underveis. Blir det for mye, bytter eleven ut den siste mynten med en mindre."
+     "stuck": "Be eleven begynne med den største mynten som passer, og skrive summen underveis. Blir det for mye, bytter eleven ut den siste mynten med en mindre."
     }
    }
   },
@@ -497,18 +559,18 @@
   },
   "2:subtract-with-blocks": {
    "say": "«Det første tallet er tegnet: Streker er tiere, og prikker er enere. Er det nok prikker å ta bort? Hvis ikke, veksler du én strek i ti prikker. Så stryker du det som skal bort.»",
-   "first": "Vis 32 − 15 på tavla: tre streker og to prikker. «Kan vi ta bort fem prikker? Nei.» Stryk én strek, og tegn ti prikker for den. Ta så bort fem prikker og én strek. Gjør første oppgave sammen.",
+   "first": "Vis 32 − 15 på tavla: tre streker og to prikker. «Kan vi ta bort fem prikker? Nei.» Stryk én strek, og tegn ti prikker for den. Ta så bort fem prikker og én strek. Ta så den første i fellesskap.",
    "stuck": "La eleven ta enerne først og tierne etterpå. Tell prikkene etter vekslingen: Det skal være ti flere enn før."
   },
   "2:symmetry-complete": {
    "say": "«Hver tegning er bare halvferdig. Den stiplede linja er speilet. Fargelegg de samme rutene på den andre siden, like langt fra linja.»",
    "first": "Se på den øverste raden i det første bildet. «Hvor mange ruter fra linja er fargelagt?» Tell like mange på den andre siden, og fargelegg dem sammen.",
-   "stuck": "La eleven ta én rad om gangen og alltid telle fra linja. Sett en liten prikk i rutene først, og fargelegg etterpå. Tomme ruter er tomme på begge sider.",
+   "stuck": "Eleven kan ta én rad om gangen og alltid telle fra linja. Sett en liten prikk i rutene først, og fargelegg etterpå. Tomme ruter er tomme på begge sider.",
    "byType": {
     "G1-432": {
      "say": "«Den ene halvdelen av hver tegning er ferdig. Den andre er stiplet. Tegn over de stiplede strekene i ro og mak, så blir begge sidene like. Så kan du fargelegge.»",
      "first": "Brett et ark, klipp ut en form og brett det ut: «Begge sidene er like.» Pek på linja i midten på arket, og tegn den første biten sammen.",
-     "stuck": "La eleven begynne øverst ved midtlinja og snu arket litt underveis. Den ferdige siden viser hvordan streken skal gå."
+     "stuck": "Be eleven begynne øverst ved midtlinja og snu arket litt underveis. Den ferdige siden viser hvordan streken skal gå."
     }
    }
   },
@@ -526,34 +588,39 @@
   },
   "3:area-model": {
    "say": "«Hvert rektangel er delt i ruter. Tell hvor mange rader det er, og hvor mange ruter det er i hver rad. Da har du gangestykket. Regn det ut.»",
-   "first": "Tegn et rektangel med 3 rader og 4 ruter i hver rad på tavla. «Tre rader med fire: 3 · 4 er 12.» Gjør så første oppgave sammen.",
-   "stuck": "La eleven skrive antallet bak hver rad og legge til én rad om gangen. Gangestykket under viser hvor mange rader det skal være."
+   "first": "Tegn et rektangel med 3 rader og 4 ruter i hver rad på tavla. «Tre rader med fire: 3 · 4 er 12.» Løs så nummer 1 på tavla, og la elevene fortelle hvordan.",
+   "stuck": "Eleven kan skrive antallet bak hver rad og legge til én rad om gangen. Gangestykket under viser hvor mange rader det skal være."
   },
   "3:arithmetic-patterns": {
-   "say": "«I hver rad øker tallene like mye hver gang. Finn to tall som står ved siden av hverandre: Hva er forskjellen? Det er regelen. Så skriver du tallene som mangler.»",
+   "say": "«I hver rad øker eller minker tallene like mye hver gang. Finn to tall som står ved siden av hverandre: Hva er forskjellen? Det er regelen. Så skriver du tallene som mangler.»",
    "first": "Skriv 10, 14, 18, … på tavla, og spør: «Hvor mye øker det hver gang?» Skriv + 4 over hoppene og fortsett. Finn så regelen i første rad sammen.",
-   "stuck": "La eleven skrive pluss og tallet over hvert hopp. Det går alltid an å sjekke: Stemmer det med det neste tallet som står der?",
+   "stuck": "Be eleven skrive pluss eller minus og tallet over hvert hopp. Det går alltid an å sjekke: Stemmer det med det neste tallet som står der?",
    "byType": {
     "G3-327": {
      "say": "«I hver rad minker tallene like mye hver gang. Finn to tall som står ved siden av hverandre: Hva er forskjellen? Trekk fra like mye, og skriv tallene som mangler.»",
      "first": "Skriv 50, 44, 38, … på tavla, og spør: «Hvor mye minker det hver gang?» Skriv − 6 over hoppene og fortsett. Gjør så første rad sammen.",
      "stuck": "La eleven trekke fra i to steg: først ned til hel tier og så resten. Står det et tall etter den tomme ruta, kan eleven også legge til derfra."
+    },
+    "G3-329": {
+     "say": "«Her er hoppene store. Finn to tall som står ved siden av hverandre: Hvor langt er det mellom dem? Så langt er hvert hopp i raden. Skriv tallene som mangler.»",
+     "first": "Tell i kor fra 100 til 500 med 50 om gangen: hundre, hundre og femti, to hundre. Spør hvilket hopp de ser i den øverste raden på arket, og fyll den ut på tavla.",
+     "stuck": "To hopp på 50 er en hel hundrer. Annethvert tall slutter altså på 50 og annethvert på 00. Står det bare tall på hver side av hullet, er tallet midt imellom."
     }
    }
   },
   "3:balance-equations": {
    "say": "«Dette er en skålvekt. Det skal være like mye på begge sider. Regn ut den siden der alt står. Hvilket tall må da stå i den tomme ruta?»",
-   "first": "Tegn en skålvekt på tavla med 6 + 4 til venstre og 7 + ▢ til høyre. «Til venstre er det ti. Sju og hvor mye er også ti?» Gjør så første oppgave sammen.",
-   "stuck": "La eleven skrive svaret over den siden som er ferdig. Så teller eleven videre på den andre siden til det blir like mye."
+   "first": "Tegn en skålvekt på tavla med 6 + 4 til venstre og 7 + ▢ til høyre. «Til venstre er det ti. Sju og hvor mye er også ti?» Spør så hvordan nummer 1 kan løses, og gjør den sammen.",
+   "stuck": "Eleven kan skrive svaret over den siden som er ferdig. Så teller eleven videre på den andre siden til det blir like mye."
   },
   "3:classify-quadrilaterals": {
    "say": "«Et rektangel har fire rette vinkler. Se på hjørnene i hver figur, og trekk en strek til riktig boks. Husk: Et kvadrat er også et rektangel.»",
    "first": "Vis hjørnet på et ark: Det er en rett vinkel. Tegn et kvadrat og en skjev firkant på tavla, og spør: «Er alle vinklene rette?» Gjør så den første figuren sammen.",
-   "stuck": "La eleven legge hjørnet på et ark i hvert hjørne av figuren. Passer det akkurat fire ganger, er det et rektangel, også når figuren er snudd."
+   "stuck": "Be eleven legge hjørnet på et ark i hvert hjørne av figuren. Passer det akkurat fire ganger, er det et rektangel, også når figuren er snudd."
   },
   "3:column-regrouping": {
    "say": "«Regn oppstilt, og begynn til høyre med enerne. Blir det ti eller mer? Skriv eneren under, og skriv 1 i minnetallsruta over neste plass. Husk å ta den med.»",
-   "first": "Skriv 247 + 125 oppstilt på tavla. «Sju pluss fem er tolv: Skriv to, og én i minne.» Fortsett med tierne og så hundrerne: 372. Gjør så første oppgave sammen.",
+   "first": "Skriv 247 + 125 oppstilt på tavla. «Sju pluss fem er tolv: Skriv to, og én i minne.» Fortsett med tierne og så hundrerne: 372. La så en elev forklare nummer 1 for de andre.",
    "stuck": "Se etter sammen om minnetallet står på riktig plass, og om det er regnet med. I noen kolonner er det ikke noe minnetall. Da skal ruta være tom."
   },
   "3:division-repeated-subtraction": {
@@ -564,7 +631,7 @@
   "3:division-sharing": {
    "say": "«Del bildene likt mellom kurvene: én i hver kurv etter tur. Hvor mange får hver kurv? Skriv svaret på delestykket.»",
    "first": "Del femten klosser mellom tre elever, én om gangen. «Femten delt på tre er fem.» Gjør så første oppgave sammen, og tegn prikker i kurvene.",
-   "stuck": "La eleven stryke et bilde og med en gang tegne en prikk i neste kurv. Et gangestykke hjelper når eleven skal sjekke: 3 · 5 = 15."
+   "stuck": "Eleven kan stryke et bilde og med en gang tegne en prikk i neste kurv. Et gangestykke hjelper når eleven skal sjekke: 3 · 5 = 15."
   },
   "3:input-output": {
    "say": "«Dette er maskiner. Øverst står det hva maskinen gjør. Et tall går inn, og et annet kommer ut. Fyll inn det som mangler. Pass på: Noen ganger mangler tallet som gikk inn!»",
@@ -574,22 +641,22 @@
   "3:logic-grids": {
    "say": "«Fire barn og fire bilder. Hvert barn har ett. Les ledetrådene, og stryk det som ikke kan stemme. Er det bare én rute igjen i en rad? Da skal haken stå der.»",
    "first": "Les de to første ledetrådene høyt, og stryk rutene i tabellen sammen. Spør: «Vet vi noe sikkert nå?» Fortell at en hake også gir kryss: Ingen andre kan ha det bildet.",
-   "stuck": "La eleven sette et merke ved hver ledetråd som er brukt. Når en hake er satt, stryker eleven resten av raden og kolonnen. Let så etter en rad med tre kryss."
+   "stuck": "Be eleven sette et merke ved hver ledetråd som er brukt. Når en hake er satt, stryker eleven resten av raden og kolonnen. Let så etter en rad med tre kryss."
   },
   "3:mult-div-relationship": {
    "say": "«Bildene står i rader. Du vet hvor mange det er i hver rad, og hvor mange det er i alt. Hvor mange rader er det? Skriv tallet som mangler.»",
-   "first": "Tegn 3 rader med 4 prikker på tavla, og skriv ▢ · 4 = 12. «Hvor mange rader? Tre. Da er 12 : 4 = 3.» Gjør så første oppgave sammen.",
+   "first": "Tegn 3 rader med 4 prikker på tavla, og skriv ▢ · 4 = 12. «Hvor mange rader? Tre. Da er 12 : 4 = 3.» Ta så den første i fellesskap.",
    "stuck": "La eleven gi hver rad et nummer. Eleven kan også si gangetabellen til den er framme ved svaret, og holde styr på hvor mange ganger på fingrene."
   },
   "3:mult-equal-groups": {
-   "say": "«I hver ring er det like mange. Tell ringene, og tell hvor mange det er i én av dem. Da har du gangestykket. Regn det ut.»",
-   "first": "Tegn to ringer med fem prikker i hver på tavla. «To grupper med fem: 2 · 5 er 10.» Gjør så første oppgave sammen, og pek på hvilket tall som er ringene.",
-   "stuck": "La eleven skrive antallet over hver ring og legge sammen én om gangen. For store grupper er det lurt å dele: 3 · 8 er 3 · 5 og 3 · 3."
+   "say": "«I hver ramme er det like mange. Tell rammene, og tell hvor mange det er i én av dem. Da har du gangestykket. Regn det ut.»",
+   "first": "Tegn to rammer med fem prikker i hver på tavla. «To grupper med fem: 2 · 5 er 10.» Gjør så første oppgave sammen, og pek på hvilket tall som er rammene.",
+   "stuck": "Eleven kan skrive antallet over hver ramme og legge sammen én om gangen. For store grupper er det lurt å dele: 3 · 8 er 3 · 5 og 3 · 3."
   },
   "3:mult-number-line": {
    "say": "«På hver tallinje er det like lange hopp. Begynn på null. Hvilket tall lander du på etter hvert hopp? Skriv tallene i rutene.»",
    "first": "Tegn en tallinje på tavla med tre hopp på 2 fra 0. «To, fire, seks: Tre ganger to er seks.» Gjør så den første tallinja sammen.",
-   "stuck": "La eleven følge hver bue med fingeren og lese tallet der den lander. Tallene til sammen er en gangetabell."
+   "stuck": "Be eleven følge hver bue med fingeren og lese tallet der den lander. Tallene du lander på, er svarene i en gangetabell."
   },
   "3:muldiv-word-problems": {
    "say": "«Les fortellingen. På bildet er det grupper med like mange i hver. Lag gangestykket, regn det ut, og skriv en svarsetning på linja.»",
@@ -598,13 +665,13 @@
   },
   "3:parity-of-sums": {
    "say": "«Blir summen et partall eller et oddetall? Du trenger ikke regne den ut. Se bare på sifrene med strek under, og bruk regelen øverst.»",
-   "first": "Les de fire reglene sammen. Skriv 43 + 25 på tavla: «Tre er et oddetall, og fem er et oddetall. Oddetall pluss oddetall er partall.» Gjør så første oppgave.",
-   "stuck": "La eleven skrive P eller O over hvert siffer med strek under. Partallene er 0, 2, 4, 6 og 8. Så finner eleven riktig regel."
+   "first": "Les de fire reglene sammen. Skriv 43 + 25 på tavla: «Tre er et oddetall, og fem er et oddetall. Oddetall pluss oddetall er partall.» Prøv det samme på nummer 1.",
+   "stuck": "Eleven kan skrive P eller O over hvert siffer med strek under. Partallene er 0, 2, 4, 6 og 8. Så finner eleven riktig regel."
   },
   "3:perimeter": {
    "say": "«Omkretsen er hvor langt det er å gå rundt hele figuren. Tell rutekantene langs alle de fire sidene, og skriv tallet.»",
    "first": "Tegn et rektangel på 3 ganger 2 ruter på tavla, og gå rundt det med fingeren: «Tre, fem, åtte, ti.» Gjør så det første rektangelet sammen.",
-   "stuck": "La eleven skrive lengden ved hver side og legge sammen de fire tallene. En rute i et hjørne er med på to sider, for vi går langs to av kantene."
+   "stuck": "Be eleven skrive lengden ved hver side og legge sammen de fire tallene. En rute i et hjørne er med på to sider, for vi går langs to av kantene."
   },
   "3:right-angles": {
    "say": "«En rett vinkel passer akkurat i hjørnet på et ark. Hvilke av disse er rette? Sett ring rundt dem. Det kan være flere, og en rett vinkel kan også være snudd.»",
@@ -613,18 +680,18 @@
   },
   "3:rounding": {
    "say": "«Rund av hvert tall til nærmeste hundrer. Se på tieren: Er den 0, 1, 2, 3 eller 4, runder du ned. Er den 5 eller mer, runder du opp.»",
-   "first": "Se på eksempelet øverst sammen. Skriv så 340 og 380 på tavla, og rund av begge. Spør: «Hvilket siffer så dere på?» Gjør så første oppgave.",
+   "first": "Se på eksempelet øverst sammen. Skriv så 340 og 380 på tavla, og rund av begge. Spør: «Hvilket siffer så dere på?» Ta så nummer 1 på arket.",
    "stuck": "La eleven sette en strek under sifferet i midten og finne det i eksempelet øverst. Spør: «Hvilke to hundrere ligger tallet mellom?»"
   },
   "3:same-perimeter": {
    "say": "«Tenk deg at hvert rektangel er en hage med gjerde rundt. Hvor langt er gjerdet til den første hagen? Hvilken annen hage har et like langt gjerde? Sett ring rundt den.»",
-   "first": "Tegn et rektangel på 5 ganger 1 ruter og et kvadrat på 3 ganger 3 på tavla. Gå rundt begge: tolv og tolv. «En annen hage, men et like langt gjerde.» Gjør så første oppgave.",
-   "stuck": "La eleven skrive lengden ved hver side og legge sammen de fire tallene. Pass på: Det er kanten vi teller, ikke rutene inni."
+   "first": "Tegn et rektangel på 4 ganger 1 ruter og et på 3 ganger 2 på tavla. Gå rundt begge: ti og ti. «En annen hage, men et like langt gjerde.» Gjør så første oppgave.",
+   "stuck": "Eleven kan skrive lengden ved hver side og legge sammen de fire tallene. Pass på: Det er kanten vi teller, ikke rutene inni."
   },
   "3:scaled-graphs": {
    "say": "«Se på tallene på siden først. De øker med fem om gangen. Finn så toppen av hver søyle, og les av tallet. Skriv det.»",
    "first": "Les tallene på siden nedenfra og opp sammen: 0, 5, 10, 15. La fingeren gå fra toppen av den første søylen bort til tallene, og les av.",
-   "stuck": "La eleven legge en linjal langs toppen av søylen, helt bort til tallene."
+   "stuck": "Be eleven legge en linjal langs toppen av søylen, helt bort til tallene."
   },
   "3:time-to-minute": {
    "say": "«Se hvilken time den korte viseren sist gikk forbi. Se så på den lange. Tell fem og fem til det siste tallet, og legg til én for hver lille strek. Sett ring rundt riktig tid.»",
@@ -633,20 +700,25 @@
   },
   "3:times-tables": {
    "say": "«Dette er 5-gangen. Regn ut hvert gangestykke i hodet, og skriv svaret.»",
-   "first": "Si 5-gangen høyt sammen, og hold opp én finger for hvert svar. Spør: «Hva slutter svarene på?» Gjør så første oppgave.",
+   "first": "Si 5-gangen høyt sammen, og hold opp én finger for hvert svar. Spør: «Hva slutter svarene på?» Så er dere klare for nummer 1 på arket.",
    "stuck": "Eleven teller med fem om gangen og holder styr på antallet på fingrene. Kan eleven 10 · 5, er 5 · 5 halvparten og 9 · 5 fem mindre.",
    "byType": {
     "G3-358": {
      "say": "«Her er det gangestykker fra flere gangetabeller om hverandre. Regn dem ut i hodet, og skriv svaret.»",
-     "first": "Si en gangetabell klassen kan godt. Skriv 6 · 4 på tavla, og spør: «Hva gjør vi hvis vi ikke husker svaret? Fem ganger fire er tjue, og én firer til er tjuefire.» Gjør så første oppgave.",
+     "first": "Si en gangetabell klassen kan godt. Skriv 6 · 4 på tavla, og spør: «Hva gjør vi hvis vi ikke husker svaret? Fem ganger fire er tjue, og én firer til er tjuefire.» Prøv det samme på nummer 1.",
      "stuck": "La eleven ta dem som er lette, først. Ved de andre kan eleven bytte om på tallene eller begynne med et gangestykke som ligger nær."
+    },
+    "G3-403": {
+     "say": "«Dette er 7-gangen, en av de vanskelige. Bruk de gangestykkene du kan, og finn de andre derfra. Skriv svarene.»",
+     "first": "Si 7-gangen i kor fra tavla: 7, 14, 21 og videre til 70. Skriv 6 · 7: «Fem ganger sju er trettifem, og én sjuer til er førtito.» Så begynner alle.",
+     "stuck": "Start med dem som er greie: 1, 2, 5 og 10 ganger 7. De andre ligger like ved: 9 · 7 er sju mindre enn 70, og 4 · 7 er det dobbelte av 2 · 7."
     }
    }
   },
   "3:two-attribute-sort": {
    "say": "«Her er to sirkler som overlapper. Les hva som står over dem. Passer et bilde i begge sirklene, skal nummeret stå i midten. Passer det ikke i noen, skal det stå utenfor.»",
-   "first": "Tegn to sirkler som overlapper, på tavla. Skriv «har noe blått på seg» og «har skolisser» over, og plasser noen elever sammen. Gjør så nummer 1 på arket.",
-   "stuck": "La eleven svare på to spørsmål for hvert bilde: Hører det til i den venstre sirkelen? Er det et stort bilde? To ganger ja er midten, og to ganger nei er utenfor."
+   "first": "Tegn to sirkler som overlapper, på tavla. Skriv «kan skrive» og «er rød» over. La elevene finne ting på pultene, og bli enige om hvor de hører til. Gjør så nummer 1 på arket.",
+   "stuck": "Eleven kan svare på to spørsmål for hvert bilde: Hører det til i den venstre sirkelen? Er det et stort bilde? To ganger ja er midten, og to ganger nei er utenfor."
   },
   "K:before-after-back": {
    "say": "«Midt på raden står et tall. Hvilket tall kommer rett før det når vi teller? Og hvilket kommer rett etter? Skriv begge tallene i rutene.»",
@@ -656,29 +728,34 @@
     "K-022": {
      "say": "«Her mangler tallet i midten. Les det første tallet og det siste. Hvilket tall kommer imellom? Skriv det i den tomme ruta.»",
      "first": "Skriv 2, en tom rute og 4 på tavla. Tell sammen: «En, to, tre, fire.» Spør: «Hvilket tall sa vi mellom to og fire?» Gjør så første rad på arket sammen.",
-     "stuck": "La barnet telle videre fra det første tallet, ett steg om gangen, og stoppe før det siste. Tallrekka på tavla er god hjelp."
+     "stuck": "Barnet kan telle videre fra det første tallet, ett steg om gangen, og stoppe før det siste. Tallrekka på tavla er god hjelp."
     }
    }
   },
   "K:combine-groups": {
    "say": "«Her er det to grupper. Hvor mange er det når vi legger dem sammen? Tell alle, og skriv tallet i ruta.»",
    "first": "Hold opp to fingre på den ene handa og tre på den andre. Før hendene sammen og tell: «En, to, tre, fire, fem.» Gjør første oppgave på samme måte: Pek på bildene mens dere teller.",
-   "stuck": "La barnet røre ved hvert bilde: først hele den ene gruppa, så videre i den andre uten å begynne på 1 igjen. Bruk gjerne klosser ved siden av arket."
+   "stuck": "Be barnet røre ved hvert bilde: først hele den ene gruppa, så videre i den andre uten å begynne på 1 igjen. Klosser ved siden av arket er god hjelp."
   },
   "K:compare-groups": {
    "say": "«Se på de to gruppene. Hvor er det FLEST? Sett ring rundt den gruppa.»",
-   "first": "Tegn to prikker til venstre på tavla og fire til høyre. Trekk strek fra én prikk til én prikk: «Her blir det prikker til overs. Da er det flest her.» Gjør så første oppgave sammen.",
+   "first": "Tegn to prikker til venstre på tavla og fire til høyre. Trekk strek fra én prikk til én prikk: «Her blir det prikker til overs. Da er det flest her.» Så gjør dere det samme på arket.",
    "stuck": "La barnet trekke strek fra ett bilde i den ene gruppa til ett bilde i den andre. Der noe blir til overs, er det flest. Det går også fint å telle.",
    "byType": {
     "K-606": {
      "say": "«I hver rute står det to tall. Hvilket tall er størst? Fargelegg det. Det andre lar du være hvitt.»",
      "first": "Skriv 3 og 5 på tavla. Tegn tre prikker under 3 og fem prikker under 5. Spør: «Hvor er det flest?» Sett ring rundt 5, og gjør første rute sammen.",
-     "stuck": "La barnet telle fra 1. Det tallet det kommer til sist, er størst. Eller legg tallene med klosser i to rader ved siden av hverandre."
+     "stuck": "Barnet kan telle fra 1. Det tallet det kommer til sist, er størst. Eller legg tallene med klosser i to rader ved siden av hverandre."
     },
     "K-010": {
      "say": "«I hver oppgave er det tre grupper. To av dem har like mange. Tell, og sett ring rundt de to gruppene.»",
-     "first": "Tegn tre grupper med prikker på tavla: tre, fem og tre. Tell hver gruppe sammen og skriv tallet over. «Hvilke to har like mange?» Gjør så første oppgave.",
-     "stuck": "La barnet skrive antallet over hver gruppe og se etter to tall som er like. Bildene kan være store eller små. Det er antallet som teller."
+     "first": "Tegn tre grupper med prikker på tavla: tre, fem og tre. Tell hver gruppe sammen og skriv tallet over. «Hvilke to har like mange?» Ta så den øverste i fellesskap.",
+     "stuck": "Be barnet skrive antallet over hver gruppe og se etter to tall som er like. Bildene kan være store eller små. Det er antallet som teller."
+    },
+    "K-009": {
+     "say": "«Se på de to gruppene. Denne gangen leter vi etter den med FÆRREST. Sett ring rundt den.»",
+     "first": "Legg to klosser i en haug og fem i en annen. «Hvor er det flest? Og hvor er det færrest?» La barna peke. Ta så den øverste oppgaven i fellesskap.",
+     "stuck": "Barnet teller hver gruppe og sier tallene høyt: Hvilket tall kommer først når vi teller? Der er det færrest. Bryr barnet seg om hvor store bildene er, minner du om å telle."
     }
    }
   },
@@ -689,35 +766,35 @@
    "byType": {
     "K-079": {
      "say": "«I hver rad er det samme figur i forskjellige størrelser. Finn den STØRSTE figuren, og sett ring rundt den.»",
-     "first": "Tegn tre firkanter i ulik størrelse på tavla. Spør: «Hvilken er størst? Hvilken er minst?» Sett ring rundt den største. Gjør første rad sammen.",
+     "first": "Tegn tre firkanter i ulik størrelse på tavla. Spør: «Hvilken er størst? Hvilken er minst?» Sett ring rundt den største. Se så på den øverste raden i fellesskap.",
      "stuck": "La barnet holde en finger på den største det har funnet så langt, og sammenligne den med den neste figuren."
     },
     "K-035": {
      "say": "«Nå ser vi på hvor høyt noe er. Hva når HØYEST opp i hver rad? Sett ring rundt det.»",
-     "first": "La tre barn stille seg ved siden av hverandre. Spør: «Hvem når høyest?» Fortell at alle må stå på det samme gulvet for at det skal bli rettferdig. Gjør første rad sammen.",
+     "first": "Bygg tre tårn av klosser: ett høyt, ett lavt og ett midt imellom. Spør: «Hvilket tårn er høyest?» Alle tårnene står på det samme gulvet, ellers blir det ikke rettferdig. Se så på den øverste raden i fellesskap.",
      "stuck": "Hold en linjal vannrett over raden og før den sakte nedover. Det bildet linjalen treffer først, er høyest."
     },
     "K-037": {
      "say": "«Nå ser vi på hvor langt noe er. Hva er LENGST i hver rad? Sett ring rundt det.»",
-     "first": "Legg tre blyanter med ulik lengde under hverandre, så de begynner på samme sted. Spør: «Hvilken er lengst? Hvordan ser dere det?» Gjør første rad sammen.",
+     "first": "Legg tre blyanter med ulik lengde under hverandre, så de begynner på samme sted. Spør: «Hvilken er lengst? Hvordan ser dere det?» Se så på den øverste raden i fellesskap.",
      "stuck": "Klipp en papirstrimmel. Barnet legger den under det ene bildet, setter et merke der bildet slutter, og prøver merket på de andre bildene."
     },
     "K-040": {
      "say": "«Noen bilder er store, og noen er små. Sett ring rundt alle de STORE. De små lar du være i fred.»",
      "first": "Legg fram en stor og en liten bok. Spør: «Hvilken er stor?» Pek så på to bilder på arket, og la barna si «stor» eller «liten». Finn det første store bildet sammen.",
-     "stuck": "La barnet ta én rad om gangen og si «stor» eller «liten» høyt til hvert bilde. Ringen kommer når det sier «stor»."
+     "stuck": "Barnet kan ta én rad om gangen og si «stor» eller «liten» høyt til hvert bilde. Ringen kommer når det sier «stor»."
     }
    }
   },
   "K:conservation": {
    "say": "«Tell den øverste gruppa og skriv tallet. Gjør det samme med gruppa under. Er det like mange? Sett ring rundt haken for ja eller krysset for nei.»",
-   "first": "Legg fem klosser tett sammen og fem klosser spredt utover. Spør: «Er det flere her, siden rekka er lengre?» Tell begge rekkene: «Fem og fem. Det er like mange.» Gjør første oppgave sammen.",
+   "first": "Legg fem klosser tett sammen og fem klosser spredt utover. Spør: «Er det flere her, siden rekka er lengre?» Tell begge rekkene: «Fem og fem. Det er like mange.» La et barn vise hvordan det blir i den første oppgaven.",
    "stuck": "Si: «Ikke se på hvor langt det er mellom dem. Tell dem.» Barnet setter en liten strek på hvert bilde det har telt, og sammenligner så de to tallene."
   },
   "K:count-how-many": {
    "say": "«Tell bildene i ruta, og pek på hvert bilde. Det siste tallet du sier, forteller hvor mange det er. Finn tallet under bildene, og sett ring rundt det.»",
    "first": "Tell bildene i første rute sammen, med en finger på hvert bilde. Spør: «Hvor mange er det altså?» Les tallene under, og sett ring rundt det riktige.",
-   "stuck": "La barnet sette en liten strek på hvert bilde det har telt. Kjenner det ikke igjen tallet, teller det seg fram på tallrekka på tavla.",
+   "stuck": "Be barnet sette en liten strek på hvert bilde det har telt. Kjenner det ikke igjen tallet, teller det seg fram på tallrekka på tavla.",
    "byType": {
     "K-004": {
      "say": "«Bildene står i en tierrute. Den øverste raden har plass til fem. Hvor mange bilder er det? Skriv tallet.»",
@@ -732,14 +809,19 @@
     "K-006": {
      "say": "«Bildene ligger hulter til bulter. Tell dem uten å hoppe over noen, og skriv tallet i ruta.»",
      "first": "Tell bildene i første rute sammen, og sett en liten strek på hvert bilde dere har telt. Spør: «Hvor mange er det?» Skriv tallet på tavla, og la alle skrive det selv i ruta.",
-     "stuck": "La barnet krysse av hvert bilde det har telt. Husker det ikke hvordan tallet skrives, ser det på tallrekka på tavla."
+     "stuck": "Barnet kan krysse av hvert bilde det har telt. Husker det ikke hvordan tallet skrives, ser det på tallrekka på tavla."
+    },
+    "K-640": {
+     "say": "«Her er det mange bilder, mer enn ti. De står i rader på fem. Tell dem, og skriv hvor mange det er.»",
+     "first": "Tell den første gruppa høyt i fellesskap, rad for rad. Tegn en strek etter to hele rader: «Så langt er det ti.» Tell videre: elleve, tolv … Skriv tallet på tavla.",
+     "stuck": "To hele rader er alltid ti. Dekk dem til med et papir, si «ti» og tell videre på bildene som er igjen."
     }
    }
   },
   "K:count-on": {
    "say": "«Oppi esken er det gjemt noen. Tallet på esken sier hvor mange. Begynn på det tallet, og tell videre med bildene ved siden av. Skriv hvor mange det er til sammen.»",
-   "first": "Legg tre klosser i en boks, lukk den og legg to ved siden av. «Tre i boksen … fire, fem.» Vi teller altså ikke de i boksen på nytt. Gjør første oppgave sammen.",
-   "stuck": "La barnet legge handa på esken, si tallet høyt og så peke på ett og ett bilde mens det teller videre. Begynner det på 1 igjen, minner du om tallet på esken."
+   "first": "Legg tre klosser i en boks, lukk den og legg to ved siden av. «Tre i boksen … fire, fem.» Vi teller altså ikke de i boksen på nytt. Ta så den øverste i fellesskap.",
+   "stuck": "Be barnet legge handa på esken, si tallet høyt og så peke på ett og ett bilde mens det teller videre. Begynner det på 1 igjen, minner du om tallet på esken."
   },
   "K:count-out-n": {
    "say": "«Foran hver rad står et tall. Fargelegg nøyaktig så mange bilder, verken flere eller færre. Resten skal være hvite.»",
@@ -749,14 +831,14 @@
     "K-005": {
      "say": "«Over hver tierrute står et tall. Tegn så mange prikker, én i hver rute. Begynn øverst til venstre.»",
      "first": "Tegn en tierrute på tavla og skriv 6 over. Tegn prikker mens dere teller høyt, først den øverste raden og så én til. Gjør første oppgave på arket sammen.",
-     "stuck": "La barnet si tallet, tegne én prikk for hvert tall det teller, og stoppe. Tell prikkene en gang til sammen før dere går videre."
+     "stuck": "Barnet kan si tallet, tegne én prikk for hvert tall det teller, og stoppe. Tell prikkene en gang til sammen før dere går videre."
     }
    }
   },
   "K:count-sides": {
    "say": "«En side er en rett kant på figuren. Følg kanten med fingeren, og tell sidene. Skriv tallet i ruta.»",
    "first": "Tegn en firkant på tavla, og sett en liten strek på hver side mens dere teller: «En, to, tre, fire.» Gjør så den første figuren på arket sammen.",
-   "stuck": "La barnet sette en strek på den siden det begynner med. Da ser det når det er kommet rundt, og ingen side blir telt to ganger.",
+   "stuck": "Be barnet sette en strek på den siden det begynner med. Da ser det når det er kommet rundt, og ingen side blir telt to ganger.",
    "byType": {
     "K-076": {
      "say": "«Tell sidene på hver figur. Hver kasse nederst har et tall. Trekk en strek fra figuren til kassa med riktig antall sider.»",
@@ -779,8 +861,8 @@
   },
   "K:draw-shapes": {
    "say": "«Over hver rute står navnet på en figur. Tegn den: Trekk rette streker fra prikk til prikk til figuren er lukket. Er det en tykk strek der fra før, begynner du med den.»",
-   "first": "Les navnet over den første ruta høyt. Spør: «Hvor mange sider har den figuren?» Tegn prikker på tavla. Vis hvordan du velger hjørnene først og trekker rette streker mellom dem.",
-   "stuck": "La barnet sette en liten ring rundt prikkene som skal være hjørner, og så trekke strekene med linjal. I et kvadrat er alle sidene like lange: Tell mellomrommene mellom prikkene."
+   "first": "Les navnet over hver rute høyt; barna leser ikke selv. Spør: «Hvor mange sider har den første figuren?» Tegn prikker på tavla. Vis hvordan du velger hjørnene først og trekker rette streker mellom dem.",
+   "stuck": "Barnet kan sette en liten ring rundt prikkene som skal være hjørner, og så trekke strekene med linjal. I et kvadrat er alle sidene like lange: Tell mellomrommene mellom prikkene."
   },
   "K:heavy-light": {
    "say": "«Tenk på hvordan det er på ordentlig. Hva er tungt å løfte, og hva er lett? Hør godt etter hva du skal finne på arket ditt, og sett ring rundt det i hver rute.»",
@@ -800,7 +882,7 @@
     "K-413": {
      "say": "«Finn veien fram til målet, og tegn en strek. Er streken riktig? Da fargelegger du hele veien, og etterpå resten av tegningen.»",
      "first": "Les oppgaven høyt, og finn starten og målet sammen. La alle følge veien med fingeren først. Avtal at ingen fargelegger før streken er ferdig.",
-     "stuck": "La barnet begynne ved målet og lete seg bakover. Blindveiene stenger det med et lite kryss. Da står den riktige veien igjen."
+     "stuck": "Barnet kan begynne ved målet og lete seg bakover. Blindveiene stenger det med et lite kryss. Da står den riktige veien igjen."
     },
     "K-411": {
      "say": "«Her følger du tallene: 1, 2, 3 og videre til 20. Se ved hvert veiskille hvilket tall som kommer nå, og gå dit.»",
@@ -810,7 +892,7 @@
     "K-406": {
      "say": "«Her er veien god og brei. Tegn en strek helt fram til målet, og hold deg innenfor kantene.»",
      "first": "Les tittelen høyt. Finn dyret og målet sammen, og følg veien med fingeren: «Hvor kan vi velge?» Så tegner barna streken sin i ro og mak.",
-     "stuck": "La barnet tegne sakte og gjerne ta en pause uten å løfte blyanten. Stopper veien, går det tilbake til veiskillet."
+     "stuck": "Be barnet tegne sakte og gjerne ta en pause uten å løfte blyanten. Stopper veien, går det tilbake til veiskillet."
     },
     "K-408": {
      "say": "«Her er det tre dyreunger. Hver av dem skal finne mammaen sin. Følg veien fra én unge om gangen, og tegn en strek helt fram.»",
@@ -820,19 +902,19 @@
     "K-242": {
      "say": "«Begynn øverst og finn veien helt ned til målet. Du kan ikke gå gjennom strekene.»",
      "first": "Finn starten øverst og målet nederst sammen. La alle følge veien med fingeren først. Spør: «Hvor stopper veien, så vi må snu?»",
-     "stuck": "La barnet sette et lite kryss i hver blindvei. Eller la det begynne ved målet og finne veien opp."
+     "stuck": "Barnet kan sette et lite kryss i hver blindvei. Eller la det begynne ved målet og finne veien opp."
     }
    }
   },
   "K:mirror-image": {
    "say": "«Se på bildet først i raden. Hvordan ser det ut i et speil? Finn speilbildet til høyre, og sett ring rundt det.»",
-   "first": "Stå rett overfor et barn og løft en arm. Barnet gjør det samme, som et speil. Fortell: «I speilet ser bildet den andre veien, men det står ikke på hodet.» Gjør første rad sammen.",
-   "stuck": "Spør: «Hvilken vei ser det på bildet? Hvilken vei ser det i speilet?» Barnet stryker først det som står på hodet, og så det som er helt likt det første bildet."
+   "first": "Stå rett overfor et barn og løft en arm. Barnet gjør det samme, som et speil. Fortell: «I speilet vender bildet den andre veien, men det står ikke på hodet.» Gjør første rad sammen.",
+   "stuck": "Spør: «Hvilken vei vender det på bildet? Hvilken vei vender det i speilet?» Barnet stryker først det som står på hodet, og så det som er helt likt det første bildet."
   },
   "K:number-bonds-k": {
    "say": "«Øverst står hele tallet. Under står de to delene. Den ene delen mangler. Hvilket tall skal stå i den stiplede sirkelen?»",
-   "first": "Hold opp fem fingre og gjem to av dem bak ryggen. «Fem er tre og …?» Tegn det på tavla: 5 øverst, 3 og 2 under. Gjør første oppgave sammen.",
-   "stuck": "La barnet ta så mange klosser som det øverste tallet sier, skyve bort den delen som står der, og telle dem som er igjen."
+   "first": "Hold opp fem fingre og gjem to av dem bak ryggen. «Fem er tre og …?» Tegn det på tavla: 5 øverst, 3 og 2 under. Så gjør dere det samme på arket.",
+   "stuck": "Be barnet ta så mange klosser som det øverste tallet sier, skyve bort den delen som står der, og telle dem som er igjen."
   },
   "K:odd-even-pairing": {
    "say": "«Her står tingene to og to. Har alle en makker? Da er tallet et partall. Er det én til overs? Da er det et oddetall. Sett ring rundt det riktige ordet.»",
@@ -842,12 +924,24 @@
   "K:one-more-one-less": {
    "say": "«Tell bildene, og se på merket. Står det ‘1 til’, tegner du én til i den tomme ruta. Står det ‘1 færre’, krysser du ut én. Hvor mange er det nå? Skriv tallet.»",
    "first": "Hold opp fire fingre: «Fire.» Så én til: «Nå er det fem.» Les merket i første oppgave sammen, gjør det som står der, og tell på nytt.",
-   "stuck": "La barnet si hvor mange det var først. Én til er det neste tallet når vi teller, og én færre er tallet rett før. Skal barnet tegne, er en prikk nok."
+   "stuck": "Barnet kan si hvor mange det var først. Én til er det neste tallet når vi teller, og én færre er tallet rett før. Skal barnet tegne, er en prikk nok.",
+   "byPage": {
+    "telle-bilder-hjem-sh-k443-3": {
+     "say": "«Tell bildene. På merket står det ‘1 til’. Tegn én til i den tomme ruta. Hvor mange er det nå? Skriv tallet.»",
+     "first": "Hold opp fire fingre: «Fire.» Så én til: «Nå er det fem.» Gjør det samme med den første oppgaven: Tell, tegn én til, og tell på nytt.",
+     "stuck": "Spør hvor mange det var først. Én til er det neste tallet når vi teller. En prikk er nok når barnet skal tegne."
+    },
+    "telle-bilder-frukter-k443-4": {
+     "say": "«Tell bildene. På merket står det ‘1 til’. Tegn én til i den tomme ruta. Hvor mange er det nå? Skriv tallet.»",
+     "first": "Hold opp fire fingre: «Fire.» Så én til: «Nå er det fem.» Gjør det samme med den første oppgaven: Tell, tegn én til, og tell på nytt.",
+     "stuck": "Spør hvor mange det var først. Én til er det neste tallet når vi teller. En prikk er nok når barnet skal tegne."
+    }
+   }
   },
   "K:one-to-one": {
    "say": "«Øverst er det en rad med bilder, og nederst er det en til. Gi hvert bilde en makker: Trekk en strek fra ett bilde øverst til ett bilde nederst.»",
    "first": "Del ut fem blyanter til fem barn: «Alle får hver sin.» Trekk så den første streken sammen og si: «Nå har denne fått en makker.»",
-   "stuck": "La barnet begynne til venstre og trekke én strek fra hvert bilde. Spør for hver gang: «Hvem har ikke fått en makker ennå?»"
+   "stuck": "Be barnet begynne til venstre og trekke én strek fra hvert bilde. Spør for hver gang: «Hvem har ikke fått en makker ennå?»"
   },
   "K:order-by-size": {
    "say": "«I hver rad er det samme bilde i fem størrelser. Det minste får tallet 1. Så kommer 2, og det største får 5.»",
@@ -857,12 +951,12 @@
   "K:ordinal-position": {
    "say": "«Finn flagget først. Der begynner vi å telle: første, andre, tredje. Les tallet på brikka nederst, og lag merket fra brikka på den plassen.»",
    "first": "La sju barn stå på rekke, og hold opp noe i den ene enden: «Her er flagget. Hvem er nummer tre?» Gå til den andre enden og spør igjen. Gjør så første rad sammen.",
-   "stuck": "La barnet skrive 1, 2, 3 med blyant under bildene, fra flagget og bortover. Pila viser hvilken vei vi teller."
+   "stuck": "Barnet kan skrive 1, 2, 3 med blyant under bildene, fra flagget og bortover. Pila viser hvilken vei vi teller."
   },
   "K:patterns": {
    "say": "«Bildene kommer i en fast rekkefølge som gjentar seg. Hva hører til der spørsmålstegnet står? Sett ring rundt det.»",
    "first": "Lag et mønster med kroppen: klapp, tramp, klapp, tramp. «Hva kommer nå?» Si så bildene i første rad høyt sammen, og stopp ved spørsmålstegnet.",
-   "stuck": "La barnet si raden høyt med en finger på hvert bilde, og sette en liten strek hver gang mønsteret begynner på nytt.",
+   "stuck": "Be barnet si raden høyt med en finger på hvert bilde, og sette en liten strek hver gang mønsteret begynner på nytt.",
    "byType": {
     "K-077": {
      "say": "«Figurene kommer i en fast rekkefølge som gjentar seg. Hvilken figur kommer til slutt? Sett ring rundt den.»",
@@ -872,7 +966,7 @@
     "K-052": {
      "say": "«Her er det samme bilde hele veien. Noen står rett, og noen står på hodet. Hvordan skal det siste stå? Sett ring rundt det.»",
      "first": "La barna løfte armene og ta dem ned igjen: «Opp, ned, opp, ned. Hva kommer nå?» Si så første rad sammen, og stopp ved spørsmålstegnet.",
-     "stuck": "La barnet si «opp» eller «ned» til hvert bilde med fingeren på. Tegn gjerne piler på tavla: opp, ned, opp, ned."
+     "stuck": "Barnet kan si «opp» eller «ned» til hvert bilde med fingeren på. Tegn gjerne piler på tavla: opp, ned, opp, ned."
     }
    }
   },
@@ -894,7 +988,7 @@
     "K-067": {
      "say": "«Midt på arket er det en stor figur. Noen bilder er inni den, og noen er utenfor. Sett ring rundt alt som er INNI.»",
      "first": "Legg et tau i ring på gulvet. La ett barn stå inni og ett utenfor. Se så på arket sammen: «Hva er inni?»",
-     "stuck": "La barnet følge kanten på den store figuren med fingeren. Spør så om ett og ett bilde: «Er det inni eller utenfor?»"
+     "stuck": "Be barnet følge kanten på den store figuren med fingeren. Spør så om ett og ett bilde: «Er det inni eller utenfor?»"
     }
    }
   },
@@ -906,12 +1000,22 @@
     "K-058": {
      "say": "«Hvert bilde har en tvilling et annet sted på arket. Finn to som er helt like, og trekk en strek mellom dem.»",
      "first": "Pek på det første bildet, og spør hva det er. Let sammen etter et som er helt likt. Vis hvordan streken går fra det ene til det andre.",
-     "stuck": "La barnet legge en finger på ett bilde og lete rad for rad med den andre handa. De som har fått en strek, er ferdige."
+     "stuck": "Barnet kan legge en finger på ett bilde og lete rad for rad med den andre handa. De som har fått en strek, er ferdige."
     },
     "K-062": {
      "say": "«På arket er det mange forskjellige bilder, men to er helt like: tvillinger. Finn dem, og sett ring rundt begge.»",
      "first": "Legg fram fem ting fra klasserommet der to er helt like. «Hvilke to er tvillinger?» Si så sammen hva dere ser i den øverste raden på arket.",
-     "stuck": "La barnet velge ett bilde og sammenligne det med alle de andre. Finner det ingen tvilling, setter det en liten strek på bildet og tar det neste."
+     "stuck": "Be barnet velge ett bilde og sammenligne det med alle de andre. Finner det ingen tvilling, setter det en liten strek på bildet og tar det neste."
+    },
+    "K-044": {
+     "say": "«I hver rad er det samme ting mange ganger. Én av dem har en annen størrelse enn de andre. Finn den, og sett ring rundt den.»",
+     "first": "Legg fram fire like blyanter og én kort. Spør: «Hvilken er ikke som de andre? Hva er annerledes?» Noen ganger er den større, og noen ganger er den mindre. Finn den i første rad sammen.",
+     "stuck": "Legg to fingre på hver side av det første bildet for å måle det, og flytt fingrene bortover. Der de ikke passer, er det en annen størrelse."
+    },
+    "K-080": {
+     "say": "«I hver rad er alle figurene like, bortsett fra én. Hvilken passer ikke inn? Sett ring rundt den.»",
+     "first": "Tegn tre trekanter og en sirkel på tavla. «Hvilken er ikke som de andre? Hva er det med den?» Se så på første rad, og la barna peke samtidig.",
+     "stuck": "Følg kanten på den første figuren med fingeren: Er den rund, eller har den hjørner? Så ser barnet etter den som ikke er sånn."
     }
    }
   },
@@ -935,14 +1039,14 @@
     "K-265": {
      "say": "«Øverst ser du hvilken farge hver figur skal ha. Finn figuren i koden, og fargelegg den med riktig farge.»",
      "first": "Se på koden sammen: Si navnet på hver figur og fargen dens. La barna holde opp riktig fargeblyant. Fargelegg den første figuren sammen.",
-     "stuck": "La barnet velge én figur og fargelegge den alle steder på arket, før det tar den neste figuren i koden."
+     "stuck": "Barnet kan velge én figur og fargelegge den alle steder på arket, før det tar den neste figuren i koden."
     }
    }
   },
   "K:spot-the-difference": {
    "say": "«De to bildene ligner, men i det nederste er det fem ting som er annerledes. Se godt på fargene også. Sett ring rundt det du finner, og kryss av i en rute.»",
    "first": "Velg ett sted sammen, for eksempel øverst, og se der i begge bildene. Er alt med? Har det samme farge? Sett ring rundt den første feilen sammen, og kryss av.",
-   "stuck": "La barnet peke på én ting i det øverste bildet og finne den samme i det nederste. Still tre spørsmål: Er den der? Er den like stor? Har den samme farge?",
+   "stuck": "Be barnet peke på én ting i det øverste bildet og finne den samme i det nederste. Still tre spørsmål: Er den der? Er den like stor? Har den samme farge?",
    "byType": {
     "K-399": {
      "say": "«I det nederste bildet er tre ting borte. Se godt på det øverste først. Let så etter de tomme stedene nederst, sett ring rundt dem, og kryss av.»",
@@ -957,14 +1061,14 @@
     "K-061": {
      "say": "«Til venstre og til høyre er det nesten de samme bildene. Noen er byttet ut til høyre. Sammenlign samme sted, og sett ring rundt det som er endret til høyre.»",
      "first": "Legg en finger på det første bildet til venstre og en på samme sted til høyre. «Er det likt?» Gå gjennom den øverste raden på denne måten sammen.",
-     "stuck": "La barnet ta én rad om gangen og dekke til resten med et ark."
+     "stuck": "Barnet kan ta én rad om gangen og dekke til resten med et ark."
     }
    }
   },
   "K:take-away": {
    "say": "«I hver tierrute er det prikker. Prikkene med kryss er tatt bort. Hvor mange er igjen? Skriv tallet.»",
    "first": "Hold opp seks fingre og bøy ned to: «Seks, ta bort to, da er det fire igjen.» Les så det første regnestykket sammen, og tell prikkene uten kryss.",
-   "stuck": "La barnet dekke til prikkene med kryss og telle resten. Regnestykket under sier det samme: først hvor mange det var, så hvor mange som er tatt bort."
+   "stuck": "Be barnet dekke til prikkene med kryss og telle resten. Regnestykket under sier det samme: først hvor mange det var, så hvor mange som er tatt bort."
   },
   "K:tally-marks": {
    "say": "«Tell bildene. Tegn én strek i ruta for hvert bilde. Den femte streken går på skrå over de fire andre.»",
@@ -974,24 +1078,58 @@
     "K-015": {
      "say": "«Hvor mange tellestreker er det? En bunt med en skrå strek er fem. Tell videre med resten, og skriv tallet.»",
      "first": "Tegn en bunt på fem og to streker til på tavla. «Fem … seks, sju.» Gjør første oppgave på arket sammen.",
-     "stuck": "La barnet telle strekene i én bunt og se at det alltid er fem. Så sier det «fem» og teller videre på de løse strekene."
+     "stuck": "Barnet kan telle strekene i én bunt og se at det alltid er fem. Så sier det «fem» og teller videre på de løse strekene."
     },
     "K-025": {
      "say": "«Til venstre står tallene, og til høyre står tellestrekene. Trekk en strek fra tallet til riktig antall. En bunt er fem.»",
      "first": "Tegn en bunt på fem og én strek til på tavla. «Fem … seks.» Les så det øverste tallet på arket, og let etter tellestrekene sammen.",
-     "stuck": "La barnet skrive tallet ved siden av hver gruppe med tellestreker først. Så er det lett å se hvilke som hører sammen."
+     "stuck": "Be barnet skrive tallet ved siden av hver gruppe med tellestreker først. Så er det lett å se hvilke som hører sammen."
     }
    }
   },
   "K:grid-copy": {
    "say": "«Til venstre er det et bilde i et rutenett. Til høyre er rutene tomme. Fargelegg de samme rutene der, så blir bildet likt.»",
    "first": "Se på den øverste raden til venstre sammen: «Hvor mange ruter er tomme? Hvilke er fargelagt?» Finn den samme raden til høyre, og fargelegg de første rutene sammen.",
-   "stuck": "La barnet dekke til alle radene under den det arbeider med, på begge sider. Barnet setter en prikk i de riktige rutene først og fargelegger etterpå."
+   "stuck": "Be barnet dekke til alle radene under den det arbeider med, på begge sider. Barnet setter en prikk i de riktige rutene først og fargelegger etterpå.",
+   "byType": {
+    "K-502": {
+     "say": "«Øverst er det et lite bilde. Nå skal det bli stort. Fargelegg de samme rutene i det store rutenettet, én rute for én rute.»",
+     "first": "Tell rutene bortover i den øverste raden i det lille bildet: Hvilke er fargelagt? Tell på samme måte i den store. «Like mange ruter, men hver rute er større.» Fargelegg den raden først.",
+     "stuck": "Dekk til radene under den eleven holder på med, både oppe og nede. En liten prikk i rutene først gjør det lett å se om alt stemmer."
+    }
+   }
   },
   "K:scene-search": {
    "say": "«Se på det første bildet. Hvilken form har tingen? Er den rund som en sirkel, eller har den fire hjørner som et rektangel? Ved siden av bildet er begge figurene tegnet. Fargelegg den som ligner.»",
-   "first": "Hold opp en rund ting og en ting med fire hjørner, for eksempel en tallerken og en bok. La barna tegne formen i lufta med fingeren: «Rundt og rundt er en sirkel. Fire hjørner er et rektangel.» Gjør så det første bildet sammen.",
-   "stuck": "La barnet følge kanten av bildet med fingeren og lete etter hjørner. Finner det ingen hjørner, er det en sirkel."
+   "first": "Hold opp en rund ting og en ting med fire hjørner, for eksempel en mynt og en bok. La barna tegne formen i lufta med fingeren: «Rundt og rundt er en sirkel. Fire hjørner er et rektangel.» Gjør så det første bildet sammen.",
+   "stuck": "La barnet følge kanten av bildet med fingeren og lete etter hjørner. Finner det ingen hjørner, er det en sirkel.",
+   "byType": {
+    "K-059": {
+     "say": "«I ruta øverst er det ett bilde. Det samme bildet finnes mange steder nedenfor. Finn alle, og sett ring rundt dem.»",
+     "first": "Si sammen hva som er i ruta øverst. Let etter det første som er likt, og sett ring. Spør: «Er det flere?» Ikke si hvor mange det er.",
+     "stuck": "Gå rad for rad med fingeren fra venstre. Ved hvert bilde spør barnet: «Er du lik den i ruta?» Til slutt teller dere ringene sammen."
+    },
+    "K-070": {
+     "say": "«I ruta øverst er det en figur. Finn alle som ligner den. Noen er snudd litt på skrå. Sett ring rundt hver av dem.»",
+     "first": "Pek på figuren øverst. «Hva heter den? Har den hjørner?» Finn den første som ligner sammen, gjerne en som ligger på skrå.",
+     "stuck": "Legg en finger på figuren i ruta og en på en figur nedenfor. Har de like mange hjørner? Fargen er også god hjelp."
+    }
+   }
+  },
+  "2:scaled-pictograph": {
+   "say": "«Nederst på diagrammet står det at hvert bilde betyr 2. Tell bildene i hver rad med to om gangen, og skriv hvor mange det er.»",
+   "first": "Tegn tre sirkler på rad på tavla, og skriv «én sirkel = 2» under. «To, fire, seks: Tre sirkler betyr seks.» Les så forklaringen under diagrammet, og ta den øverste raden.",
+   "stuck": "Skriv 2 under hvert bilde i raden, og legg sammen: 2 + 2 + 2. Får eleven bare antallet bilder, pek på forklaringen en gang til."
+  },
+  "K:subitize": {
+   "say": "«Se på hver rute. Kan du se hvor mange det er uten å peke? Er det mange, teller du to og to eller fem om gangen. Sett ring rundt tallet.»",
+   "first": "Hold opp tre fingre et kort øyeblikk, og spør hvor mange det var. Gjør det samme med fem og med sju. Fortell at fem og to er lett å se som sju. Se så på den første ruta.",
+   "stuck": "Dekk til den nederste raden. Hvor mange er det øverst? Ta bort papiret, og tell videre derfra."
+  },
+  "K:count-forward-missing": {
+   "say": "«Tallene står i riktig rekkefølge, men noen er borte. Si raden lavt for deg selv, og skriv tallene som mangler.»",
+   "first": "Tell i kor til 20. Skriv 6, 7, _, 9 på tavla, og spør hva som mangler. Vis at vi ser på tallet foran og tallet etter. Fyll så ut den øverste raden.",
+   "stuck": "Begynn på det første tallet i raden og tell høyt med en finger på hver rute. Tallrekka fra 1 til 20 på tavla er god hjelp."
   }
  }
 }

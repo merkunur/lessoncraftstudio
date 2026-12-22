@@ -199,62 +199,18 @@
        "type": "K-448"
       }
      ]
-    },
+    }
+   ],
+   "ruledOut": [
     {
      "unit": "nok-legge-til-og-trekke-fra",
      "lesson": "K:take-away",
-     "n": 2,
-     "title": "Ta bort: hvor mange er igjen?",
-     "type": "K-451",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "K:combine-groups",
-       "n": 1,
-       "title": "Hvor mange til sammen?",
-       "type": "K-028"
-      },
-      {
-       "lesson": "1:word-problems#legge-til-og-trekke-fra-2",
-       "n": 3,
-       "title": "Regnefortellinger: hvor mange i alt?",
-       "type": "K-643"
-      },
-      {
-       "lesson": "1:word-problems#legge-til-og-trekke-fra-3",
-       "n": 4,
-       "title": "Tegn og løs regnefortellinger",
-       "type": "K-642"
-      }
-     ]
+     "reason": "A number sentence with signs on paper is work of 1. trinn; the last year of the barnehage meets adding and taking away with things and stories (the unit check and the observation of the unit see it)."
     },
     {
      "unit": "nok-tallvenner",
      "lesson": "K:number-bonds-k#tallvenner-6",
-     "n": 8,
-     "title": "Tallvenner: finn det hele",
-     "type": "K-276",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "K:number-bonds-k",
-       "n": 1,
-       "title": "Femmervenner og tallvenner til 10",
-       "type": "K-273"
-      },
-      {
-       "lesson": "K:number-bonds-k#tallvenner-4",
-       "n": 5,
-       "title": "Hvor mange gjemmer seg?",
-       "type": "K-635"
-      },
-      {
-       "lesson": "K:number-bonds-k#tallvenner-5",
-       "n": 7,
-       "title": "Tiervenner",
-       "type": "K-277"
-      }
-     ]
+     "reason": "The number house on paper is work of 1. trinn; seven short parts are enough for a small group."
     }
    ]
   },
@@ -897,6 +853,12 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "1:doubles-halves#regnestrategier-til-20",
+       "n": 3,
+       "title": "Det dobbelte og halvparten til 20",
+       "type": "G1-296"
+      },
+      {
        "lesson": "1:fluency-within-20#regnestrategier-til-20",
        "n": 1,
        "title": "Pluss over tieren: først til hel tier",
@@ -1001,7 +963,7 @@
       {
        "lesson": "2:two-step-word-problems#regnefortellinger-til-100",
        "n": 3,
-       "title": "Hvor mange var det fra starten?",
+       "title": "Hvor mange var det til å begynne med?",
        "type": "G2-510"
       },
       {
@@ -1151,16 +1113,16 @@
        "type": "G2-218"
       },
       {
-       "lesson": "1:odd-even-pairs#partall-oddetall-halvparten",
-       "n": 3,
-       "title": "Partall og oddetall: hvilket hus?",
-       "type": "G1-351"
-      },
-      {
        "lesson": "2:equal-shares-shapes",
        "n": 4,
        "title": "Halvparten og like deler",
        "type": "G2-232"
+      },
+      {
+       "lesson": "1:odd-even-pairs#partall-oddetall-halvparten",
+       "n": 3,
+       "title": "Partall og oddetall: hvilket hus?",
+       "type": "G1-351"
       }
      ]
     }
@@ -1176,12 +1138,18 @@
    "parts": [
     {
      "unit": "no2-regnestrategier-til-20",
-     "lesson": "1:fluency-within-20#regnestrategier-til-20",
-     "n": 1,
-     "title": "Pluss over tieren: først til hel tier",
-     "type": "G1-439",
-     "rank": 2,
+     "lesson": "1:near-doubles",
+     "n": 2,
+     "title": "Det dobbelte og nesten dobbelt",
+     "type": "G1-449",
+     "rank": 1,
      "alts": [
+      {
+       "lesson": "1:fluency-within-20#regnestrategier-til-20",
+       "n": 1,
+       "title": "Pluss over tieren: først til hel tier",
+       "type": "G1-439"
+      },
       {
        "lesson": "1:fluency-within-20#regnestrategier-til-20-3",
        "n": 5,
@@ -1198,12 +1166,18 @@
     },
     {
      "unit": "no2-regnestrategier-til-20",
-     "lesson": "1:near-doubles",
-     "n": 2,
-     "title": "Det dobbelte og nesten dobbelt",
-     "type": "G1-449",
-     "rank": 1,
+     "lesson": "1:doubles-halves#regnestrategier-til-20",
+     "n": 3,
+     "title": "Det dobbelte og halvparten til 20",
+     "type": "G1-296",
+     "rank": 2,
      "alts": [
+      {
+       "lesson": "1:fluency-within-20#regnestrategier-til-20",
+       "n": 1,
+       "title": "Pluss over tieren: først til hel tier",
+       "type": "G1-439"
+      },
       {
        "lesson": "1:fluency-within-20#regnestrategier-til-20-3",
        "n": 5,
@@ -1670,7 +1644,7 @@
      "lesson": "3:times-tables#gangetabellen-3",
      "n": 6,
      "title": "Fyll ut gangetabellen",
-     "type": "G3-358",
+     "type": "G3-407",
      "rank": null,
      "placed": "The end check asks facts from the whole multiplication table, not only 2 and 5.",
      "alts": [
@@ -2064,6 +2038,12 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "1:doubles-halves#regnestrategier-til-20",
+       "n": 3,
+       "title": "Det dobbelte og halvparten til 20",
+       "type": "G1-296"
+      },
+      {
        "lesson": "1:fluency-within-20#regnestrategier-til-20",
        "n": 1,
        "title": "Pluss over tieren: først til hel tier",
@@ -2168,7 +2148,7 @@
       {
        "lesson": "2:two-step-word-problems#regnefortellinger-til-100",
        "n": 3,
-       "title": "Hvor mange var det fra starten?",
+       "title": "Hvor mange var det til å begynne med?",
        "type": "G2-510"
       },
       {
@@ -2336,6 +2316,18 @@
       "K:patterns#monstre-og-ukedager-2"
      ],
      "reason": "The unit is about patterns; the drafter chose odd and even numbers because that part has the most tasks."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "nok-legge-til-og-trekke-fra",
+     "lesson": "K:take-away",
+     "reason": "A number sentence with signs on paper is work of 1. trinn; the last year of the barnehage meets adding and taking away with things and stories (the unit check and the observation of the unit see it)."
+    },
+    {
+     "unit": "nok-tallvenner",
+     "lesson": "K:number-bonds-k#tallvenner-6",
+     "reason": "The number house on paper is work of 1. trinn; seven short parts are enough for a small group."
     }
    ]
   },

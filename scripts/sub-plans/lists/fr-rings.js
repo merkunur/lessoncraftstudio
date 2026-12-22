@@ -55,7 +55,7 @@ const closing = [
 ];
 const BANK = { morning, closing }, AT = { early: 5, middle: 18, late: 34 };
 /** the game of a week: among those the units have reached, the one used least, and of these the newest */
-const PLAN = Object.fromEntries(Object.entries(BANK).map(([key, list]) => {
+const planOf = (bank) => Object.fromEntries(Object.entries(bank).map(([key, list]) => {
   const uses = list.map(() => 0), at = {};
   const take = (w, not) => { let best = -1; list.forEach(([from], i) => { if (from <= w && i !== not && (best < 0 || uses[i] < uses[best] || (uses[i] === uses[best] && from > list[best][0]))) best = i; }); return best; };
   let last = -1;
@@ -63,5 +63,7 @@ const PLAN = Object.fromEntries(Object.entries(BANK).map(([key, list]) => {
   for (const [p, w] of Object.entries(AT)) { const i = take(w, -1); uses[i]++; at[p] = list[i][1]; }
   return [key, at];
 }));
-module.exports = (grade, subject, at, key) => (grade === 'K' && subject === 'literacy' && PLAN[key] ? PLAN[key][at] || null : null);
+// (fr-units-1, 2026-12-22) the CP has its own games: fr-rings-cp.js
+const PLANS = { K: planOf(BANK), 1: planOf(require('./fr-rings-cp.js')) };
+module.exports = (grade, subject, at, key) => (subject === 'literacy' && PLANS[grade] && PLANS[grade][key] ? PLANS[grade][key][at] || null : null);
 module.exports.BANK = BANK;

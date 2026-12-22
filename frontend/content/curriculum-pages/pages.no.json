@@ -22,7 +22,7 @@
    "metaDescription": "Kompetansemålene i matematikk etter 2. og 3. trinn i LK20: hvor mange av målene øktene våre dekker, og alle økter og arbeidsark ordnet etter emne.",
    "counts": {
     "objectives": 27,
-    "taught": 21,
+    "taught": 23,
     "near": 0,
     "open": 0,
     "lessons": 154,
@@ -511,7 +511,7 @@
           },
           {
            "n": 3,
-           "title": "Hvor mange var det fra starten?"
+           "title": "Hvor mange var det til å begynne med?"
           },
           {
            "n": 4,
@@ -768,9 +768,50 @@
        "state": "taught",
        "counts": {
         "objectives": 12,
-        "taught": 8
+        "taught": 10
        },
        "units": [
+        {
+         "unit": "addisjon-og-subtraksjon-til-10-1-trinn",
+         "unitTitle": "Addisjon og subtraksjon til 10",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Regnefamilier til 10"
+          }
+         ]
+        },
+        {
+         "unit": "det-dobbelte-tre-tall-og-tallpyramider-1-trinn",
+         "unitTitle": "Det dobbelte, tre tall og tallpyramider",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Tenk addisjon når du subtraherer"
+          },
+          {
+           "n": 5,
+           "title": "Regnefamilier til 20"
+          }
+         ]
+        },
+        {
+         "unit": "regnestrategier-til-20-2-trinn",
+         "unitTitle": "Regnestrategier til 20",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Det dobbelte og nesten dobbelt"
+          },
+          {
+           "n": 6,
+           "title": "Tenk pluss når du regner minus"
+          }
+         ]
+        },
         {
          "unit": "addisjon-og-subtraksjon-til-1000-3-trinn",
          "unitTitle": "Addisjon og subtraksjon til 1000",
@@ -836,6 +877,10 @@
           {
            "n": 3,
            "title": "3-gangen og 4-gangen"
+          },
+          {
+           "n": 4,
+           "title": "Dobling og halvering"
           },
           {
            "n": 5,
@@ -935,17 +980,17 @@
    "year": "2017",
    "officialDocument": "https://www.udir.no/contentassets/7c4387bb50314f33b828789ed767329e/rammeplan-for-barnehagen---bokmal-pdf.pdf",
    "grade": "P",
-   "gradeLabel": "førskole",
+   "gradeLabel": "barnehagens siste år",
    "subject": "math",
-   "title": "Antall, rom og form i rammeplanen, med våre økter til førskolen",
-   "metaTitle": "Antall, rom og form: rammeplanen med økter til førskolen",
+   "title": "Antall, rom og form i rammeplanen, med våre økter til de eldste barna i barnehagen",
+   "metaTitle": "Antall, rom og form i rammeplanen: økter til barnehagen",
    "metaDescription": "Fagområdet antall, rom og form i Rammeplan for barnehagen: hvor mange av punktene øktene våre arbeider med, og alle økter og arbeidsark til de eldste barna.",
    "counts": {
-    "objectives": 9,
-    "taught": 9,
+    "objectives": 7,
+    "taught": 7,
     "near": 0,
     "open": 0,
-    "lessons": 82,
+    "lessons": 78,
     "parts": 1,
     "partsTaught": 1
    },
@@ -959,8 +1004,8 @@
        "key": "part-rp-9-5",
        "state": "taught",
        "counts": {
-        "objectives": 9,
-        "taught": 9
+        "objectives": 7,
+        "taught": 7
        },
        "units": [
         {
@@ -1120,10 +1165,6 @@
           {
            "n": 8,
            "title": "Romfigurer rundt oss"
-          },
-          {
-           "n": 9,
-           "title": "Speilbilder"
           }
          ]
         },
@@ -1378,18 +1419,6 @@
          "unitTitle": "Se nøye og tenk",
          "unitGrade": "K",
          "lessons": [
-          {
-           "n": 1,
-           "title": "Likt og ulikt: finn den som er annerledes"
-          },
-          {
-           "n": 2,
-           "title": "Hva er forandret? Tre feil og tre tomme steder"
-          },
-          {
-           "n": 3,
-           "title": "Skygger og deler av bilder"
-          },
           {
            "n": 4,
            "title": "Labyrint: finn veien fram"

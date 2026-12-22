@@ -140,7 +140,7 @@ function blok(k, x, y, u, H, ghost) {
 /** a building [[kind, x, y] …]; gap = index of the block that is missing */
 function bouw(B, u, o = {}) {
   const w = Math.max(...B.map(([k, x]) => x + KL[k][0])), h = Math.max(...B.map(([k, , y]) => y + KL[k][1])), H = h * u + 3, W = Math.max(o.w || 0, w * u + 16), off = (W - w * u) / 2;
-  return svg(W, H + 8, `<g transform="translate(${f1(off)} 0)">${B.map(([k, x, y], i) => blok(k, x, y, u, H, o.gap === i)).join('')}</g>` + (o.floor === false ? '' : line(2, H + 3, W - 2, H + 3, { c: '#B08A5B', w: 5 })), `data-nlg-build="${B.filter((_, i) => i !== o.gap).map((b) => b[0]).join('')}"`);
+  return svg(W, H + 8, `<g transform="translate(${f1(off)} 0)">${B.map(([k, x, y], i) => blok(k, x, y, u, H, o.gap === i)).join('')}</g>` + (o.floor === false ? '' : line(2, H + 3, W - 2, H + 3, { c: '#B08A5B', w: 5 })), `data-nlg-build="${B.filter((_, i) => i !== o.gap).map((b) => b[0]).join('')}"${o.gap === undefined ? '' : ` data-nlg-missing="${B[o.gap][0]}"`}`);
 }
 const los = (k, u) => { const [w, h] = KL[k]; return svg(w * u + 4, h * u + 4, `<g transform="translate(2 0)">${blok(k, 0, 0, u, h * u + 2)}</g>`, `data-nlg-block="${k}"`); };
 

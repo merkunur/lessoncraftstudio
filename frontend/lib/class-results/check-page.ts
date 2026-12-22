@@ -151,12 +151,16 @@ const SCRIPT = `
 
   /* the @font-face rules of the form's CSS go to the page (a shadow root does not load fonts); the rest stays with the cards */
   var cardCss = '';
-  function prepareCss() {
-    var css = (F.css || []).join('\\n'), faces = [];
-    css = css.replace(/@font-face\\s*\\{[^}]*\\}/g, function (f) { faces.push(f); return ''; });
+  /* a part brings fonts of its own (French cursive, 2026-12-22: it stood there as print letters): its @font-face rules
+     go to the page too, each once */
+  var facesSeen = {};
+  function facesToPage(css) {
+    var faces = [];
+    css = css.replace(/@font-face\\s*\\{[^}]*\\}/g, function (f) { if (!facesSeen[f]) { facesSeen[f] = 1; faces.push(f); } return ''; });
     if (faces.length) { var st = document.createElement('style'); st.textContent = faces.join('\\n'); document.head.appendChild(st); }
-    cardCss = css + '\\n' + OVERLAY;
+    return css;
   }
+  function prepareCss() { cardCss = facesToPage((F.css || []).join('\\n')) + '\\n' + OVERLAY; }
 
   /* ---- the keys ---- */
   var pad = document.getElementById('k-pad'), active = null, upper = false;
@@ -217,7 +221,7 @@ const SCRIPT = `
     host.style.width = Math.round(look.w * s) + 'px'; host.style.height = Math.round(look.h * s) + 'px';
     wrap.appendChild(host);
     var root = host.attachShadow ? host.attachShadow({ mode: 'open' }) : host;
-    var styles = '<style>' + cardCss + '</style>' + (look.styles || []).join('');
+    var styles = '<style>' + cardCss + '</style>' + facesToPage((look.styles || []).join(''));
     root.innerHTML = styles + '<div class="sc-in" style="width:' + look.w + 'px;height:' + look.h + 'px;grid-template-columns:' + look.w + 'px;grid-auto-rows:' + look.h + 'px;transform:scale(' + s + ')">' + look.html + '<div class="sc-ov"></div></div>';
     var inner = root.querySelector('.sc-in'), ov = root.querySelector('.sc-ov');
     function place() {

@@ -68,7 +68,7 @@ const THEME_KEYS = ['subject_theme', 'strand_literacy', 'strand_math', 'strand_s
 for (const k of THEME_KEYS) NEEDED_KEYS[k] = (plans) => plans.some((p) => p.subject === 'theme');
 // the sub-plan strings of the week days and the sub binder pages (Part 5.4), which exist in English only so far
 // (2026-12-14: the versions of a day, ver…, and the preschool theme days, pk…, block_circle … position_theme)
-const SUB_ENGLISH_FIRST = /^(week[A-Z]|hubWeek|binder[A-Z]|block_(social|sprache)$|ver[A-Z]|pk[A-Z]|block_(circle|story|table|movement|art|calm)$|position_theme$)/;
+const SUB_ENGLISH_FIRST = /^(week[A-Z]|hubWeek|binder[A-Z]|block_(social|sprache)$|ver[A-Z]|pk[A-Z]|block_(circle|story|table|movement|art|calm)$|position_theme$|gradeName_K$)/;
 // words by which a plan would claim to fill the school year (a plan of ours fills some weeks of it)
 const WHOLE_YEAR = { en: /(?<!not a )\b(whole|full|entire|complete)[- ](school[- ])?year\b|\byear[- ]long\b|\b(36|40) weeks\b/i,
   de: /(?<!kein )(?<!keinem )\b(ganze[sn]?|gesamte[sn]?|komplette[sn]?|volle[sn]?) (Schul)?jahr\b|\bfürs ganze Jahr\b|\b(36|38|40) Wochen\b/i,

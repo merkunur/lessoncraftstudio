@@ -6055,13 +6055,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : début d'année",
    "metaTitle": "Séance de remplacement français CP : début d'année",
-   "metaDescription": "Séance de remplacement en français pour le CP en début d'année : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes.",
+   "metaDescription": "Séance de remplacement en français pour le CP en début d'année : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:count-syllables",
-     "type": "K-233"
+     "type": "K-233",
+     "spare": true,
+     "together": "La lettre qui se montre peu à peu : tracez au tableau une lettre que la classe connaît, un trait après l’autre, sans rien dire. Qui la reconnaît dit son nom, le bruit qu’elle fait et un mot où on l’entend. Faites cinq lettres."
     },
     {
      "key": "phonics",
@@ -6079,7 +6081,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
-     "type": "K-247"
+     "type": "K-247",
+     "spare": true,
+     "together": "Le mot chuchoté : dites une petite phrase à l’oreille d’un élève, il la passe à son voisin, et ainsi de suite. Le dernier la dit tout haut. A-t-elle changé en route ? Recommencez avec la phrase d’un élève."
     }
    ]
   },
@@ -6093,13 +6097,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : milieu d'année",
    "metaTitle": "Séance de remplacement français CP : milieu d'année",
-   "metaDescription": "Séance de remplacement en français pour le CP en milieu d'année : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes.",
+   "metaDescription": "Séance de remplacement en français pour le CP en milieu d'année : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:letter-case",
-     "type": "K-222"
+     "type": "K-222",
+     "spare": true,
+     "together": "Deux mots sur l’ardoise : dites « moto », puis « tapis ». Chacun écrit, on lève les ardoises ensemble. Demandez : « Comment avez-vous fait ? Qu’est-ce que l’on n’entend pas ? » Écrivez le mot au tableau ; chacun corrige le sien."
     },
     {
      "key": "phonics",
@@ -6117,7 +6123,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:alphabet-order",
-     "type": "K-309"
+     "type": "K-309",
+     "spare": true,
+     "together": "Le personnage : ouvrez un livre que la classe connaît, sans montrer la page. Décrivez un personnage en trois phrases. La classe trouve qui c’est. Un élève choisit ensuite une page et décrit à son tour."
     }
    ]
   },
@@ -6131,13 +6139,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : fin d'année",
    "metaTitle": "Séance de remplacement français CP : fin d'année",
-   "metaDescription": "Séance de remplacement en français pour le CP en fin d'année : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes.",
+   "metaDescription": "Séance de remplacement en français pour le CP en fin d'année : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:word-picture-match",
-     "type": "K-225"
+     "type": "K-225",
+     "spare": true,
+     "together": "Hier, aujourd’hui, demain : faites un geste et dites « Je marche ». Demandez : « Et hier ? Et demain ? » La classe répond « Hier, j’ai marché. Demain, je marcherai. » Continuez avec « chanter » et « sauter »."
     },
     {
      "key": "reading",
@@ -6155,7 +6165,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:read-and-follow",
-     "type": "G1-252"
+     "type": "G1-252",
+     "spare": true,
+     "together": "L’histoire lue à plusieurs : prenez un livre court. Vous lisez, et à chaque page un élève volontaire lit une phrase. À la fin, la classe raconte l’histoire en trois phrases : le début, le problème, la fin."
     }
    ]
   },
@@ -6170,13 +6182,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 1",
    "metaTitle": "Séance de remplacement français CP : semaine 1",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 1 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 1 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:count-syllables",
-     "type": "K-233"
+     "type": "K-233",
+     "spare": true,
+     "together": "Les syllabes frappées : « Je dis un mot, vous le découpez en syllabes avec les mains, puis vous dites un autre mot qui commence pareil. » Commencez par « moto », « lapin », « salade ». Un élève donne ensuite le mot, et vous frappez avec la classe."
     },
     {
      "key": "phonics",
@@ -6194,7 +6208,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-421"
+     "type": "G1-421",
+     "spare": true,
+     "together": "L’histoire : « Je vous lis une histoire. À la fin, chacun dit ce qu’il a préféré. » Prenez un livre de la classe et lisez-le en entier, en montrant les images. Pour finir, trois ou quatre élèves parlent ; les autres lèvent la main s’ils sont d’accord."
     }
    ]
   },
@@ -6209,13 +6225,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 2",
    "metaTitle": "Séance de remplacement français CP : semaine 2",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 2 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 2 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:letter-case",
-     "type": "K-222"
+     "type": "K-222",
+     "spare": true,
+     "together": "La devinette : « C’est dans la classe. On s’en sert pour écrire. Il faut le tailler. » La classe écoute les trois indices avant de répondre. Trois élèves choisissent ensuite un objet et préparent leurs indices dans leur tête."
     },
     {
      "key": "phonics",
@@ -6233,7 +6251,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:find-the-differences",
-     "type": "G1-415"
+     "type": "G1-415",
+     "spare": true,
+     "together": "« Une poule sur un mur » : dites la comptine une fois, la classe la reprend avec vous. Redites-la en chuchotant, puis seulement avec les lèvres. Au dernier vers, « et puis s’en va », chacun va ranger ses affaires."
     }
    ]
   },
@@ -6248,19 +6268,21 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 3",
    "metaTitle": "Séance de remplacement français CP : semaine 3",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 3 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 3 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:alphabet-order",
-     "type": "K-223"
+     "type": "K-223",
+     "spare": true,
+     "together": "Ça rime ? Dites « bateau, gâteau » : la fin est la même, les élèves se lèvent. Dites « lapin, vélo » : ils restent assis. Après cinq ou six paires, c’est un élève qui propose deux mots."
     },
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "K:rhyme",
-     "type": "K-352"
+     "point": "K:beginning-sounds",
+     "type": "K-535"
     },
     {
      "key": "writing",
@@ -6272,7 +6294,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
-     "type": "G1-433"
+     "type": "G1-433",
+     "spare": true,
+     "together": "Le mot de la séance : chacun choisit dans sa tête un mot qu’il a lu ou entendu et dit pourquoi il lui plaît. Écrivez-en cinq au tableau. La classe les relit ensemble, tout bas, avant de ranger."
     }
    ]
   },
@@ -6287,13 +6311,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 4",
    "metaTitle": "Séance de remplacement français CP : semaine 4",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 4 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 4 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:letter-identification",
-     "type": "K-229"
+     "type": "K-229",
+     "spare": true,
+     "together": "Le même début : dites « moto » en faisant durer le premier son, mmm. Quels mots commencent ainsi ? Main, mouton, maman… Continuez avec fff, puis avec rrr. Qui a un prénom qui commence par l’un de ces sons ?"
     },
     {
      "key": "phonics",
@@ -6304,16 +6330,18 @@
      "title": "Je lis avec a, i, o"
     },
     {
-     "key": "logic",
+     "key": "reading",
      "minutes": 10,
-     "point": "K:category-odd-one-out",
-     "type": "K-043"
+     "point": "K:story-sequencing",
+     "type": "K-379"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:grid-copy",
-     "type": "K-286"
+     "type": "K-286",
+     "spare": true,
+     "together": "Le mot chuchoté : dites une petite phrase à l’oreille d’un élève, il la passe à son voisin, et ainsi de suite. Le dernier la dit tout haut. A-t-elle changé en route ? Recommencez avec la phrase d’un élève."
     }
    ]
   },
@@ -6328,13 +6356,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 5",
    "metaTitle": "Séance de remplacement français CP : semaine 5",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 5 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 5 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:vowels-consonants",
-     "type": "K-230"
+     "type": "K-230",
+     "spare": true,
+     "together": "La lettre qui se montre peu à peu : tracez au tableau une lettre que la classe connaît, un trait après l’autre, sans rien dire. Qui la reconnaît dit son nom, le bruit qu’elle fait et un mot où on l’entend. Faites cinq lettres."
     },
     {
      "key": "phonics",
@@ -6343,16 +6373,18 @@
      "type": "G1-305"
     },
     {
-     "key": "logic",
+     "key": "reading",
      "minutes": 10,
-     "point": "K:category-sort",
-     "type": "K-235"
+     "point": "K:story-questions",
+     "type": "G1-687"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "1:picture-sudoku",
-     "type": "G1-158"
+     "type": "G1-158",
+     "spare": true,
+     "together": "« Une poule sur un mur » : dites la comptine une fois, la classe la reprend avec vous. Redites-la en chuchotant, puis seulement avec les lèvres. Au dernier vers, « et puis s’en va », chacun va ranger ses affaires."
     }
    ]
   },
@@ -6367,13 +6399,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 6",
    "metaTitle": "Séance de remplacement français CP : semaine 6",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 6 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 6 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:sound-position",
-     "type": "K-226"
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "spare": true,
+     "together": "Ça rime ? Dites « bateau, gâteau » : la fin est la même, les élèves se lèvent. Dites « lapin, vélo » : ils restent assis. Après cinq ou six paires, c’est un élève qui propose deux mots."
     },
     {
      "key": "phonics",
@@ -6393,7 +6427,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:transport-flying",
-     "type": "K-210"
+     "type": "K-210",
+     "spare": true,
+     "together": "La fin de l’histoire : lisez un livre de la classe et arrêtez-vous deux pages avant la fin. Chacun dit à son voisin ce qui va se passer. Écoutez deux idées, puis lisez la fin. Laquelle préférez-vous ?"
     }
    ]
   },
@@ -6408,13 +6444,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 7",
    "metaTitle": "Séance de remplacement français CP : semaine 7",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 7 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 7 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-syllables",
-     "type": "K-233"
+     "point": "K:letter-case",
+     "type": "K-222",
+     "spare": true,
+     "together": "Des syllabes au tableau : écrivez « mo, to, vé, lo, ra, mi ». La classe les lit ensemble, dans l’ordre puis dans le désordre, en suivant votre doigt. Qui trouve deux syllabes qui font un vrai mot ? Moto, vélo, ami… Tout le monde relit le mot."
     },
     {
      "key": "phonics",
@@ -6433,7 +6471,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:find-the-differences",
-     "type": "G1-415"
+     "type": "G1-415",
+     "spare": true,
+     "together": "Le mot chuchoté : dites une petite phrase à l’oreille d’un élève, il la passe à son voisin, et ainsi de suite. Le dernier la dit tout haut. A-t-elle changé en route ? Recommencez avec la phrase d’un élève."
     }
    ]
   },
@@ -6448,13 +6488,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 8",
    "metaTitle": "Séance de remplacement français CP : semaine 8",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 8 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 8 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:letter-case",
-     "type": "K-222"
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "spare": true,
+     "together": "La lettre qui se montre peu à peu : tracez au tableau une lettre que la classe connaît, un trait après l’autre, sans rien dire. Qui la reconnaît dit son nom, le bruit qu’elle fait et un mot où on l’entend. Faites cinq lettres."
     },
     {
      "key": "phonics",
@@ -6475,7 +6517,9 @@
      "minutes": 10,
      "point": "K:pre-writing-strokes",
      "type": "G1-433",
-     "title": "Qui se cache dans le parc ?"
+     "title": "Qui se cache dans le parc ?",
+     "spare": true,
+     "together": "« Dans sa maison, un grand cerf » : chantez-la avec les gestes, assis. Au deuxième tour, enlevez la voix sur un vers et gardez le geste, puis sur deux vers. À la fin, il ne reste que les gestes et le silence."
     }
    ]
   },
@@ -6490,7 +6534,7 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 9",
    "metaTitle": "Séance de remplacement français CP : semaine 9",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 9 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 9 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
@@ -6498,7 +6542,9 @@
      "point": "K:sight-words-reading",
      "type": "K-392",
      "pin": "-est$",
-     "title": "Trouve le mot : est"
+     "title": "Trouve le mot : est",
+     "spare": true,
+     "together": "La chasse au son : « Levez la main quand vous entendez ou. » Dites lentement « loup, lune, poule, vélo, mouton, bouche ». Recommencez avec ch : « chat, sac, vache, moto, cheval ». Un élève cherche ensuite un mot pour la classe."
     },
     {
      "key": "phonics",
@@ -6507,16 +6553,19 @@
      "type": "G1-305"
     },
     {
-     "key": "logic",
+     "key": "reading",
      "minutes": 10,
-     "point": "1:picture-sudoku",
-     "type": "G1-158"
+     "point": "K:story-sequencing",
+     "type": "K-379"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:alphabet-order",
-     "type": "K-309"
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Aide le ver de terre à rejoindre la feuille",
+     "spare": true,
+     "together": "La fin de l’histoire : lisez un livre de la classe et arrêtez-vous deux pages avant la fin. Chacun dit à son voisin ce qui va se passer. Écoutez deux idées, puis lisez la fin. Laquelle préférez-vous ?"
     }
    ]
   },
@@ -6531,13 +6580,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 10",
    "metaTitle": "Séance de remplacement français CP : semaine 10",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 10 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 10 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:rhyme",
-     "type": "K-232"
+     "type": "K-232",
+     "spare": true,
+     "together": "Des syllabes au tableau : écrivez « mo, to, vé, lo, ra, mi ». La classe les lit ensemble, dans l’ordre puis dans le désordre, en suivant votre doigt. Qui trouve deux syllabes qui font un vrai mot ? Moto, vélo, ami… Tout le monde relit le mot."
     },
     {
      "key": "writing",
@@ -6559,7 +6610,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:grid-copy",
-     "type": "K-286"
+     "type": "K-286",
+     "spare": true,
+     "together": "Je me souviens : les yeux fermés, chacun repense à la séance. « Qu’avez-vous réussi ? Qu’est-ce qui était difficile ? » Quatre élèves répondent. Notez leurs réponses pour l’enseignant de la classe."
     }
    ]
   },
@@ -6574,13 +6627,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 11",
    "metaTitle": "Séance de remplacement français CP : semaine 11",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 11 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 11 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:digraphs-k",
-     "type": "K-378"
+     "point": "K:vowels-consonants",
+     "type": "K-230",
+     "spare": true,
+     "together": "Le petit mot caché : écrivez au tableau cinq mots que la classe sait lire, par exemple « le, la, un, une, est ». On les lit ensemble. Les élèves ferment les yeux, vous en effacez un : lequel manque ? Celui qui trouve le dit dans une phrase."
     },
     {
      "key": "writing",
@@ -6591,14 +6646,16 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "K:sound-position",
-     "type": "K-226"
+     "point": "K:segment-phonemes",
+     "type": "K-329"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:transport-flying",
-     "type": "K-210"
+     "type": "K-210",
+     "spare": true,
+     "together": "« Dans sa maison, un grand cerf » : chantez-la avec les gestes, assis. Au deuxième tour, enlevez la voix sur un vers et gardez le geste, puis sur deux vers. À la fin, il ne reste que les gestes et le silence."
     }
    ]
   },
@@ -6613,13 +6670,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 12",
    "metaTitle": "Séance de remplacement français CP : semaine 12",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 12 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 12 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:vowels-consonants",
-     "type": "K-230"
+     "point": "K:letter-case",
+     "type": "K-222",
+     "spare": true,
+     "together": "La chasse au son : « Levez la main quand vous entendez ou. » Dites lentement « loup, lune, poule, vélo, mouton, bouche ». Recommencez avec ch : « chat, sac, vache, moto, cheval ». Un élève cherche ensuite un mot pour la classe."
     },
     {
      "key": "reading",
@@ -6630,14 +6689,18 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "K:segment-phonemes",
-     "type": "K-329"
+     "point": "1:letter-sound-intro",
+     "type": "G1-052",
+     "pin": "-np$",
+     "title": "Je lis avec n, p"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:alphabet-order",
-     "type": "K-309"
+     "type": "K-309",
+     "spare": true,
+     "together": "Le personnage : ouvrez un livre que la classe connaît, sans montrer la page. Décrivez un personnage en trois phrases. La classe trouve qui c’est. Un élève choisit ensuite une page et décrit à son tour."
     }
    ]
   },
@@ -6652,7 +6715,7 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 13",
    "metaTitle": "Séance de remplacement français CP : semaine 13",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 13 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 13 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
@@ -6660,25 +6723,30 @@
      "point": "K:sight-words-reading",
      "type": "K-392",
      "pin": "-dans$",
-     "title": "Trouve le mot : dans"
+     "title": "Trouve le mot : dans",
+     "spare": true,
+     "together": "La phrase qui grandit : écrivez « Le chat dort. » La classe lit. Ajoutez un mot à la fois : « Le petit chat dort. », « Le petit chat dort sur le lit. » On relit à chaque fois, sans se presser. Qui veut ajouter un mot ?"
     },
     {
      "key": "writing",
      "minutes": 15,
-     "point": "K:spaces-between-words",
-     "type": "G1-730"
+     "point": "2:cursive-writing",
+     "type": "G2-377",
+     "title": "Écriture cursive : les lettres i, u et t"
     },
     {
-     "key": "logic",
+     "key": "phonics",
      "minutes": 10,
-     "point": "1:picture-sudoku",
-     "type": "G1-158"
+     "point": "K:segment-phonemes",
+     "type": "K-329"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
-     "type": "G1-429"
+     "type": "G1-429",
+     "spare": true,
+     "together": "Je me souviens : les yeux fermés, chacun repense à la séance. « Qu’avez-vous réussi ? Qu’est-ce qui était difficile ? » Quatre élèves répondent. Notez leurs réponses pour l’enseignant de la classe."
     }
    ]
   },
@@ -6693,13 +6761,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 14",
    "metaTitle": "Séance de remplacement français CP : semaine 14",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 14 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 14 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:sound-position",
-     "type": "K-226"
+     "type": "K-226",
+     "spare": true,
+     "together": "Le petit mot caché : écrivez au tableau cinq mots que la classe sait lire, par exemple « le, la, un, une, est ». On les lit ensemble. Les élèves ferment les yeux, vous en effacez un : lequel manque ? Celui qui trouve le dit dans une phrase."
     },
     {
      "key": "writing",
@@ -6721,7 +6791,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:animal-babies",
-     "type": "K-205"
+     "type": "K-205",
+     "spare": true,
+     "together": "Le personnage : ouvrez un livre que la classe connaît, sans montrer la page. Décrivez un personnage en trois phrases. La classe trouve qui c’est. Un élève choisit ensuite une page et décrit à son tour."
     }
    ]
   },
@@ -6736,13 +6808,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 15",
    "metaTitle": "Séance de remplacement français CP : semaine 15",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 15 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 15 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:digraphs-k",
-     "type": "K-378"
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "spare": true,
+     "together": "La phrase en désordre : écrivez au tableau « dort · bébé · Le · . ». La classe la remet dans l’ordre à voix haute. Où est la majuscule ? Où va le point ? Recommencez avec une phrase que donne un élève."
     },
     {
      "key": "writing",
@@ -6760,7 +6834,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:grid-copy",
-     "type": "K-286"
+     "type": "K-286",
+     "spare": true,
+     "together": "Trois mots, une histoire : la classe donne trois mots, par exemple « lune, chat, gâteau ». Commencez : « Un soir… » Chacun ajoute une phrase, il faut placer les trois mots. Vous dites la dernière phrase."
     }
    ]
   },
@@ -6775,13 +6851,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 16",
    "metaTitle": "Séance de remplacement français CP : semaine 16",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 16 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 16 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:letter-identification",
-     "type": "G1-726"
+     "type": "G1-726",
+     "spare": true,
+     "together": "La phrase qui grandit : écrivez « Le chat dort. » La classe lit. Ajoutez un mot à la fois : « Le petit chat dort. », « Le petit chat dort sur le lit. » On relit à chaque fois, sans se presser. Qui veut ajouter un mot ?"
     },
     {
      "key": "writing",
@@ -6792,16 +6870,20 @@
      "title": "Dictée : syllabes et petits mots"
     },
     {
-     "key": "logic",
+     "key": "phonics",
      "minutes": 10,
-     "point": "1:picture-sudoku",
-     "type": "G1-158"
+     "point": "1:letter-sound-intro",
+     "type": "G1-052",
+     "pin": "-ckqu$",
+     "title": "Je lis avec c, k, qu"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:community-helpers",
-     "type": "K-213"
+     "type": "K-213",
+     "spare": true,
+     "together": "L’histoire : « Je vous lis une histoire. À la fin, chacun dit ce qu’il a préféré. » Prenez un livre de la classe et lisez-le en entier, en montrant les images. Pour finir, trois ou quatre élèves parlent ; les autres lèvent la main s’ils sont d’accord."
     }
    ]
   },
@@ -6816,7 +6898,7 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 17",
    "metaTitle": "Séance de remplacement français CP : semaine 17",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 17 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 17 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
@@ -6824,7 +6906,9 @@
      "point": "K:sight-words-reading",
      "type": "K-392",
      "pin": "-avec$",
-     "title": "Trouve le mot : avec"
+     "title": "Trouve le mot : avec",
+     "spare": true,
+     "together": "La phrase en désordre : écrivez au tableau « dort · bébé · Le · . ». La classe la remet dans l’ordre à voix haute. Où est la majuscule ? Où va le point ? Recommencez avec une phrase que donne un élève."
     },
     {
      "key": "phonics",
@@ -6837,13 +6921,15 @@
      "minutes": 10,
      "point": "2:cursive-writing",
      "type": "G2-377",
-     "title": "Écriture cursive : les lettres i, u et t"
+     "title": "Écriture cursive : les lettres h, k et f"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:transport-flying",
-     "type": "K-210"
+     "type": "K-210",
+     "spare": true,
+     "together": "Trois mots, une histoire : la classe donne trois mots, par exemple « lune, chat, gâteau ». Commencez : « Un soir… » Chacun ajoute une phrase, il faut placer les trois mots. Vous dites la dernière phrase."
     }
    ]
   },
@@ -6858,13 +6944,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 18",
    "metaTitle": "Séance de remplacement français CP : semaine 18",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 18 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 18 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:sound-position",
-     "type": "K-226"
+     "type": "K-226",
+     "spare": true,
+     "together": "Deux mots sur l’ardoise : dites « moto », puis « tapis ». Chacun écrit, on lève les ardoises ensemble. Demandez : « Comment avez-vous fait ? Qu’est-ce que l’on n’entend pas ? » Écrivez le mot au tableau ; chacun corrige le sien."
     },
     {
      "key": "reading",
@@ -6884,7 +6972,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-409"
+     "type": "K-409",
+     "spare": true,
+     "together": "Une ligne pour toi : chacun choisit sur sa fiche un mot ou une ligne et la lit tout bas à son voisin. Le voisin dit ce qu’il a compris. On échange, puis on range les fiches."
     }
    ]
   },
@@ -6899,13 +6989,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 19",
    "metaTitle": "Séance de remplacement français CP : semaine 19",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 19 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 19 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:word-picture-match",
-     "type": "K-225"
+     "point": "K:letter-identification",
+     "type": "G1-726",
+     "spare": true,
+     "together": "Les syllabes frappées : « Je dis un mot, vous le découpez en syllabes avec les mains, puis vous dites un autre mot qui commence pareil. » Commencez par « moto », « lapin », « salade ». Un élève donne ensuite le mot, et vous frappez avec la classe."
     },
     {
      "key": "writing",
@@ -6924,7 +7016,9 @@
      "minutes": 10,
      "point": "K:pre-writing-strokes",
      "type": "G1-429",
-     "title": "À l'aéroport"
+     "title": "À l'aéroport",
+     "spare": true,
+     "together": "Le mot de la séance : chacun choisit dans sa tête un mot qu’il a lu ou entendu et dit pourquoi il lui plaît. Écrivez-en cinq au tableau. La classe les relit ensemble, tout bas, avant de ranger."
     }
    ]
   },
@@ -6939,13 +7033,17 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 20",
    "metaTitle": "Séance de remplacement français CP : semaine 20",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 20 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 20 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:digraphs-k",
-     "type": "K-378"
+     "point": "K:sight-words-reading",
+     "type": "K-392",
+     "pin": "-pour$",
+     "title": "Trouve le mot : pour",
+     "spare": true,
+     "together": "La voix change : écrivez « Il pleut. », « Il pleut ? », « Il pleut ! ». La classe lit les trois phrases et fait entendre le signe. Un élève en lit une, dos tourné : les autres disent quel signe il a lu."
     },
     {
      "key": "reading",
@@ -6965,7 +7063,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:seasons",
-     "type": "K-207"
+     "type": "K-207",
+     "spare": true,
+     "together": "Une ligne pour toi : chacun choisit sur sa fiche un mot ou une ligne et la lit tout bas à son voisin. Le voisin dit ce qu’il a compris. On échange, puis on range les fiches."
     }
    ]
   },
@@ -6980,13 +7080,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 21",
    "metaTitle": "Séance de remplacement français CP : semaine 21",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 21 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 21 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:articles",
-     "type": "K-306"
+     "type": "K-306",
+     "spare": true,
+     "together": "Deux mots sur l’ardoise : dites « moto », puis « tapis ». Chacun écrit, on lève les ardoises ensemble. Demandez : « Comment avez-vous fait ? Qu’est-ce que l’on n’entend pas ? » Écrivez le mot au tableau ; chacun corrige le sien."
     },
     {
      "key": "phonics",
@@ -7004,7 +7106,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:animal-babies",
-     "type": "K-205"
+     "type": "K-205",
+     "spare": true,
+     "together": "« À la claire fontaine » : chantez-la à la classe. Au deuxième couplet, les élèves reprennent « Il y a longtemps que je t’aime, jamais je ne t’oublierai ». Au dernier, on chante bouche fermée."
     }
    ]
   },
@@ -7019,13 +7123,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 22",
    "metaTitle": "Séance de remplacement français CP : semaine 22",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 22 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 22 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:letter-identification",
-     "type": "G1-726"
+     "type": "G1-726",
+     "spare": true,
+     "together": "La voix change : écrivez « Il pleut. », « Il pleut ? », « Il pleut ! ». La classe lit les trois phrases et fait entendre le signe. Un élève en lit une, dos tourné : les autres disent quel signe il a lu."
     },
     {
      "key": "phonics",
@@ -7043,7 +7149,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:picture-sudoku",
-     "type": "G1-158"
+     "type": "G1-158",
+     "spare": true,
+     "together": "Une ligne pour toi : chacun choisit sur sa fiche un mot ou une ligne et la lit tout bas à son voisin. Le voisin dit ce qu’il a compris. On échange, puis on range les fiches."
     }
    ]
   },
@@ -7058,13 +7166,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 23",
    "metaTitle": "Séance de remplacement français CP : semaine 23",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 23 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 23 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "1:pronouns",
-     "type": "G1-352"
+     "type": "G1-352",
+     "spare": true,
+     "together": "Un ou une ? Dites un nom : pour « un », les élèves lèvent un doigt ; pour « une », ils ouvrent la main. Continuez avec « lapin, table, livre, école ». Ajoutez ensuite un mot : un petit lapin, une petite table. Qu’est-ce qui change ?"
     },
     {
      "key": "phonics",
@@ -7082,7 +7192,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:community-helpers",
-     "type": "K-213"
+     "type": "K-213",
+     "spare": true,
+     "together": "« À la claire fontaine » : chantez-la à la classe. Au deuxième couplet, les élèves reprennent « Il y a longtemps que je t’aime, jamais je ne t’oublierai ». Au dernier, on chante bouche fermée."
     }
    ]
   },
@@ -7097,13 +7209,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 24",
    "metaTitle": "Séance de remplacement français CP : semaine 24",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 24 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 24 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "1:articles",
-     "type": "G1-292"
+     "type": "G1-292",
+     "spare": true,
+     "together": "La devinette : « C’est dans la classe. On s’en sert pour écrire. Il faut le tailler. » La classe écoute les trois indices avant de répondre. Trois élèves choisissent ensuite un objet et préparent leurs indices dans leur tête."
     },
     {
      "key": "reading",
@@ -7124,7 +7238,9 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-409",
-     "title": "De A à Z, emmène l'hélicoptère jusqu'à la montagne"
+     "title": "De A à Z, emmène l'hélicoptère jusqu'à la montagne",
+     "spare": true,
+     "together": "La même phrase, une autre voix : écrivez « Le loup est là. » Un élève la lit comme s’il avait peur, un autre comme s’il était content, un autre en secret. La classe devine le sentiment."
     }
    ]
   },
@@ -7139,7 +7255,7 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 25",
    "metaTitle": "Séance de remplacement français CP : semaine 25",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 25 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 25 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
@@ -7147,7 +7263,9 @@
      "point": "K:sight-words-reading",
      "type": "K-392",
      "pin": "-mais$",
-     "title": "Trouve le mot : mais"
+     "title": "Trouve le mot : mais",
+     "spare": true,
+     "together": "Un seul ou plusieurs ? Dites « le chat » : la classe répond « les chats ». Continuez avec « la fleur », « un ballon », « mon livre ». Écrivez deux de ces réponses au tableau : quelle lettre a-t-on ajoutée ? L’entend-on ?"
     },
     {
      "key": "reading",
@@ -7165,7 +7283,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:seasons",
-     "type": "K-207"
+     "type": "K-207",
+     "spare": true,
+     "together": "« À la claire fontaine » : chantez-la à la classe. Au deuxième couplet, les élèves reprennent « Il y a longtemps que je t’aime, jamais je ne t’oublierai ». Au dernier, on chante bouche fermée."
     }
    ]
   },
@@ -7180,13 +7300,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 26",
    "metaTitle": "Séance de remplacement français CP : semaine 26",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 26 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 26 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "1:digraphs",
-     "type": "G1-393"
+     "type": "G1-393",
+     "spare": true,
+     "together": "Un ou une ? Dites un nom : pour « un », les élèves lèvent un doigt ; pour « une », ils ouvrent la main. Continuez avec « lapin, table, livre, école ». Ajoutez ensuite un mot : un petit lapin, une petite table. Qu’est-ce qui change ?"
     },
     {
      "key": "phonics",
@@ -7204,7 +7326,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
-     "type": "G1-431"
+     "type": "G1-431",
+     "spare": true,
+     "together": "La même phrase, une autre voix : écrivez « Le loup est là. » Un élève la lit comme s’il avait peur, un autre comme s’il était content, un autre en secret. La classe devine le sentiment."
     }
    ]
   },
@@ -7219,13 +7343,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 27",
    "metaTitle": "Séance de remplacement français CP : semaine 27",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 27 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 27 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:word-picture-match",
-     "type": "K-225"
+     "type": "K-225",
+     "spare": true,
+     "together": "Un seul ou plusieurs ? Dites « le chat » : la classe répond « les chats ». Continuez avec « la fleur », « un ballon », « mon livre ». Écrivez deux de ces réponses au tableau : quelle lettre a-t-on ajoutée ? L’entend-on ?"
     },
     {
      "key": "reading",
@@ -7243,7 +7369,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:animal-babies",
-     "type": "K-205"
+     "type": "K-205",
+     "spare": true,
+     "together": "Le poème : les élèves qui le veulent disent une poésie apprise avec la classe, seuls ou à deux. Les autres ferment les yeux et écoutent. Pour finir, dites-en une vous-même ou lisez-en une dans un livre de la classe."
     }
    ]
   },
@@ -7258,13 +7386,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 28",
    "metaTitle": "Séance de remplacement français CP : semaine 28",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 28 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 28 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:articles",
-     "type": "K-306"
+     "type": "K-306",
+     "spare": true,
+     "together": "La lecture éclair : écrivez six mots au tableau, cachez-les avec une feuille. Découvrez-en un pendant que vous comptez jusqu’à trois dans votre tête, puis cachez-le. La classe chuchote le mot. Terminez en lisant toute la liste, un élève par mot."
     },
     {
      "key": "reading",
@@ -7284,7 +7414,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:word-sentence-tracing",
-     "type": "G1-430"
+     "type": "G1-430",
+     "spare": true,
+     "together": "La même phrase, une autre voix : écrivez « Le loup est là. » Un élève la lit comme s’il avait peur, un autre comme s’il était content, un autre en secret. La classe devine le sentiment."
     }
    ]
   },
@@ -7299,13 +7431,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 29",
    "metaTitle": "Séance de remplacement français CP : semaine 29",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 29 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 29 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "K:singular-plural",
-     "type": "K-302"
+     "type": "K-302",
+     "spare": true,
+     "together": "Le même début : dites « moto » en faisant durer le premier son, mmm. Quels mots commencent ainsi ? Main, mouton, maman… Continuez avec fff, puis avec rrr. Qui a un prénom qui commence par l’un de ces sons ?"
     },
     {
      "key": "reading",
@@ -7323,7 +7457,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:read-and-follow",
-     "type": "G1-409"
+     "type": "G1-409",
+     "spare": true,
+     "together": "Le poème : les élèves qui le veulent disent une poésie apprise avec la classe, seuls ou à deux. Les autres ferment les yeux et écoutent. Pour finir, dites-en une vous-même ou lisez-en une dans un livre de la classe."
     }
    ]
   },
@@ -7338,13 +7474,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 30",
    "metaTitle": "Séance de remplacement français CP : semaine 30",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 30 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 30 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "1:opposites",
-     "type": "G1-336"
+     "type": "G1-336",
+     "spare": true,
+     "together": "Le contraire : vous dites « grand », la classe répond « petit ». Continuez avec « chaud », « ouvert », « monter », « le jour ». Un élève devient le meneur. À la fin, choisissez deux contraires et mettez-les dans la même phrase."
     },
     {
      "key": "reading",
@@ -7362,7 +7500,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:picture-sudoku",
-     "type": "G1-158"
+     "type": "G1-158",
+     "spare": true,
+     "together": "Le livre à prêter : chacun prend un livre au coin lecture et le regarde pendant cinq minutes. Trois élèves montrent la couverture, lisent le titre et disent à qui ils le prêteraient, et pourquoi."
     }
    ]
   },
@@ -7377,13 +7517,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 31",
    "metaTitle": "Séance de remplacement français CP : semaine 31",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 31 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 31 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "1:alphabetical-order",
-     "type": "G1-245"
+     "type": "G1-245",
+     "spare": true,
+     "together": "La lecture éclair : écrivez six mots au tableau, cachez-les avec une feuille. Découvrez-en un pendant que vous comptez jusqu’à trois dans votre tête, puis cachez-le. La classe chuchote le mot. Terminez en lisant toute la liste, un élève par mot."
     },
     {
      "key": "reading",
@@ -7401,7 +7543,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:community-helpers",
-     "type": "K-213"
+     "type": "K-213",
+     "spare": true,
+     "together": "Le poème : les élèves qui le veulent disent une poésie apprise avec la classe, seuls ou à deux. Les autres ferment les yeux et écoutent. Pour finir, dites-en une vous-même ou lisez-en une dans un livre de la classe."
     }
    ]
   },
@@ -7416,13 +7560,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 32",
    "metaTitle": "Séance de remplacement français CP : semaine 32",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 32 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 32 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "1:spell-picture-words",
-     "type": "G1-291"
+     "type": "G1-291",
+     "spare": true,
+     "together": "Le contraire : vous dites « grand », la classe répond « petit ». Continuez avec « chaud », « ouvert », « monter », « le jour ». Un élève devient le meneur. À la fin, choisissez deux contraires et mettez-les dans la même phrase."
     },
     {
      "key": "reading",
@@ -7441,7 +7587,9 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-409",
-     "title": "De A à Z, emmène le vélo jusqu'à l'aire de jeux"
+     "title": "De A à Z, emmène le vélo jusqu'à l'aire de jeux",
+     "spare": true,
+     "together": "Le livre à prêter : chacun prend un livre au coin lecture et le regarde pendant cinq minutes. Trois élèves montrent la couverture, lisent le titre et disent à qui ils le prêteraient, et pourquoi."
     }
    ]
   },
@@ -7456,13 +7604,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 33",
    "metaTitle": "Séance de remplacement français CP : semaine 33",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 33 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 33 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "1:shades-of-meaning",
-     "type": "G1-396"
+     "type": "G1-396",
+     "spare": true,
+     "together": "Hier, aujourd’hui, demain : faites un geste et dites « Je marche ». Demandez : « Et hier ? Et demain ? » La classe répond « Hier, j’ai marché. Demain, je marcherai. » Continuez avec « chanter » et « sauter »."
     },
     {
      "key": "reading",
@@ -7482,7 +7632,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:seasons",
-     "type": "K-207"
+     "type": "K-207",
+     "spare": true,
+     "together": "L’histoire lue à plusieurs : prenez un livre court. Vous lisez, et à chaque page un élève volontaire lit une phrase. À la fin, la classe raconte l’histoire en trois phrases : le début, le problème, la fin."
     }
    ]
   },
@@ -7497,13 +7649,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 34",
    "metaTitle": "Séance de remplacement français CP : semaine 34",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 34 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 34 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
      "point": "1:synonyms",
-     "type": "G1-395"
+     "type": "G1-395",
+     "spare": true,
+     "together": "Le contraire : vous dites « grand », la classe répond « petit ». Continuez avec « chaud », « ouvert », « monter », « le jour ». Un élève devient le meneur. À la fin, choisissez deux contraires et mettez-les dans la même phrase."
     },
     {
      "key": "reading",
@@ -7523,7 +7677,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:word-sentence-tracing",
-     "type": "G1-430"
+     "type": "G1-430",
+     "spare": true,
+     "together": "Le livre à prêter : chacun prend un livre au coin lecture et le regarde pendant cinq minutes. Trois élèves montrent la couverture, lisent le titre et disent à qui ils le prêteraient, et pourquoi."
     }
    ]
   },
@@ -7538,15 +7694,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 35",
    "metaTitle": "Séance de remplacement français CP : semaine 35",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 35 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 35 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:word-families-syllable-reading",
-     "type": "G1-330",
-     "pin": "g1330",
-     "title": "Entoure la bonne syllabe : ma me mi mo mu"
+     "point": "1:pronouns",
+     "type": "G1-352",
+     "spare": true,
+     "together": "Hier, aujourd’hui, demain : faites un geste et dites « Je marche ». Demandez : « Et hier ? Et demain ? » La classe répond « Hier, j’ai marché. Demain, je marcherai. » Continuez avec « chanter » et « sauter »."
     },
     {
      "key": "writing",
@@ -7564,7 +7720,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:read-and-follow",
-     "type": "G1-409"
+     "type": "G1-409",
+     "spare": true,
+     "together": "L’histoire lue à plusieurs : prenez un livre court. Vous lisez, et à chaque page un élève volontaire lit une phrase. À la fin, la classe raconte l’histoire en trois phrases : le début, le problème, la fin."
     }
    ]
   },
@@ -7579,13 +7737,15 @@
    "subject": "literacy",
    "title": "Séance de remplacement en français, CP : semaine 36",
    "metaTitle": "Séance de remplacement français CP : semaine 36",
-   "metaDescription": "Séance de remplacement en français pour le CP, semaine 36 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 36 : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:pronouns",
-     "type": "G1-352"
+     "point": "1:articles",
+     "type": "G1-292",
+     "spare": true,
+     "together": "La lecture éclair : écrivez six mots au tableau, cachez-les avec une feuille. Découvrez-en un pendant que vous comptez jusqu’à trois dans votre tête, puis cachez-le. La classe chuchote le mot. Terminez en lisant toute la liste, un élève par mot."
     },
     {
      "key": "writing",
@@ -7603,7 +7763,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:alphabetical-order",
-     "type": "G1-426"
+     "type": "G1-426",
+     "spare": true,
+     "together": "Trois mots, une histoire : la classe donne trois mots, par exemple « lune, chat, gâteau ». Commencez : « Un soir… » Chacun ajoute une phrase, il faut placer les trois mots. Vous dites la dernière phrase."
     }
    ]
   },
@@ -7764,7 +7926,8 @@
      "key": "logic",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-405"
+     "type": "K-405",
+     "title": "Aide la souris à rejoindre la citrouille"
     },
     {
      "key": "closing",
@@ -7844,13 +8007,15 @@
      "key": "reading",
      "minutes": 15,
      "point": "K:greet-ask-and-tell",
-     "type": "K-922"
+     "type": "K-922",
+     "title": "Tu ou vous : je choisis le bon mot"
     },
     {
      "key": "logic",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-405"
+     "type": "K-405",
+     "title": "Aide le chameau à rejoindre le palmier"
     },
     {
      "key": "closing",
@@ -8152,7 +8317,8 @@
      "key": "reading",
      "minutes": 10,
      "point": "K:book-parts",
-     "type": "K-925"
+     "type": "K-925",
+     "title": "La couverture : titre, auteur, illustration"
     },
     {
      "key": "closing",
@@ -8238,7 +8404,8 @@
      "key": "phonics",
      "minutes": 10,
      "point": "K:same-syllable",
-     "type": "K-111"
+     "type": "K-111",
+     "title": "Ça finit pareil : la dernière syllabe"
     },
     {
      "key": "closing",
@@ -8410,7 +8577,8 @@
      "key": "reading",
      "minutes": 10,
      "point": "K:book-parts",
-     "type": "K-925"
+     "type": "K-925",
+     "title": "La couverture : titre, auteur, illustration"
     },
     {
      "key": "closing",
@@ -8632,6 +8800,7 @@
      "minutes": 10,
      "point": "K:pre-writing-strokes",
      "type": "K-418",
+     "title": "Le matin à la ferme",
      "spare": true,
      "together": "« Promenons-nous dans les bois » : vous êtes le loup et vous vous habillez très lentement, les chaussettes, la chemise, les bottes. À la fin, le loup a sommeil : il bâille, s'assoit, et toute la classe s'endort avec lui."
     }
@@ -8791,7 +8960,8 @@
      "key": "reading",
      "minutes": 15,
      "point": "K:tale-characters",
-     "type": "K-121"
+     "type": "K-121",
+     "title": "Les objets des contes : à qui sont-ils ?"
     },
     {
      "key": "phonics",
@@ -8847,6 +9017,7 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-410",
+     "title": "De a à z, emmène l'escargot jusqu'à la salade",
      "spare": true,
      "together": "« Sur le pont d'Avignon » : les musiciens font comme ça, les jardiniers font comme ça ; les élèves inventent les gestes sans quitter leur place. Le dernier métier est celui de veilleur de nuit : on marche sur la pointe des pieds et l'on s'assoit."
     }
@@ -8933,6 +9104,7 @@
      "minutes": 10,
      "point": "K:pre-writing-strokes",
      "type": "K-418",
+     "title": "Les bateaux du port",
      "spare": true,
      "together": "« Sur le pont d'Avignon » : les musiciens font comme ça, les jardiniers font comme ça ; les élèves inventent les gestes sans quitter leur place. Le dernier métier est celui de veilleur de nuit : on marche sur la pointe des pieds et l'on s'assoit."
     }
@@ -8963,7 +9135,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "K:push-the-sounds",
-     "type": "K-916"
+     "type": "K-916",
+     "title": "Où est le son ? Début ou fin du mot"
     },
     {
      "key": "reading",
@@ -9006,7 +9179,8 @@
      "key": "reading",
      "minutes": 15,
      "point": "K:story-reminds-me-of",
-     "type": "K-832"
+     "type": "K-832",
+     "title": "Cette histoire me rappelle : ma vie ou un livre ?"
     },
     {
      "key": "writing",
@@ -9055,7 +9229,8 @@
      "key": "phonics",
      "minutes": 10,
      "point": "K:push-the-sounds",
-     "type": "K-916"
+     "type": "K-916",
+     "title": "Où est le son ? Début ou fin du mot"
     },
     {
      "key": "closing",
@@ -9105,6 +9280,7 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-412",
+     "title": "Les images qui commencent comme tigre",
      "spare": true,
      "together": "Un mot de plus : montrez un objet de la classe. « Il est en bois. Il est lourd. Il est vieux. » Chaque élève qui trouve un mot nouveau et vrai se lève et va ranger une chose. On finit quand tout est en place."
     }
@@ -9234,6 +9410,7 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-412",
+     "title": "Les images qui commencent comme panda",
      "spare": true,
      "together": "Le livre choisi : chacun prend un livre au coin lecture et le regarde seul pendant cinq minutes. Deux élèves montrent ensuite leur image préférée et disent pourquoi. Les livres retournent à leur place."
     }
@@ -9279,6 +9456,1696 @@
      "type": "K-425",
      "spare": true,
      "together": "« Savez-vous planter les choux » : on plante avec le doigt, la main, le coude, le pied. Deux élèves proposent la suite. Le dernier chou se plante avec le nez, sans bruit, et tout le monde s'assoit."
+    }
+   ]
+  },
+  {
+   "id": "fr2-early",
+   "slug": "seance-de-remplacement-francais-ce1-debut-d-annee",
+   "status": "live",
+   "grade": "2",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : début d'année",
+   "metaTitle": "Séance de remplacement français CE1 : début d'année",
+   "metaDescription": "Séance de remplacement en français pour le CE1 en début d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336",
+     "spare": true,
+     "together": "Le son [s] a plusieurs habits : dictez sur l’ardoise « poisson », puis « garçon », « cerise », « salade ». Après chaque mot, comparez les ardoises et cherchez les lettres qui font ce son. Gardez une liste au tableau pour la classe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-key-details",
+     "type": "G1-739"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:agreement-chain",
+     "type": "G1-057"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Le téléphone des mots : chuchotez une courte phrase à un élève, qui la passe à son voisin. Le dernier la dit à voix haute. On compare avec la phrase du départ, puis un élève en choisit une autre."
+    }
+   ]
+  },
+  {
+   "id": "fr2-middle",
+   "slug": "seance-de-remplacement-francais-ce1-milieu-d-annee",
+   "status": "live",
+   "grade": "2",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : milieu d'année",
+   "metaTitle": "Séance de remplacement français CE1 : milieu d'année",
+   "metaDescription": "Séance de remplacement en français pour le CE1 en milieu d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "spare": true,
+     "together": "Point, question ou exclamation ? Lisez une phrase avec votre voix. Les élèves dessinent le signe dans l’air : « Tu viens ? », « Tu viens. », « Tu viens ! » Un élève dit à son tour « Il pleut » de trois façons, et la classe trouve le signe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:questions-on-and-between-lines",
+     "type": "G2-714"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-337"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-409",
+     "spare": true,
+     "together": "Merci : chacun pense à une aide reçue pendant la séance et le dit en une phrase entière, « Merci, Lou, de m’avoir prêté ta gomme ». Commencez en remerciant la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr2-late",
+   "slug": "seance-de-remplacement-francais-ce1-fin-d-annee",
+   "status": "live",
+   "grade": "2",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : fin d'année",
+   "metaTitle": "Séance de remplacement français CE1 : fin d'année",
+   "metaDescription": "Séance de remplacement en français pour le CE1 en fin d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-375",
+     "spare": true,
+     "together": "Ni oui ni non : un volontaire s’assoit face à la classe. On lui pose des questions pendant une minute ; il répond par des phrases entières, sans dire oui ni non. La classe vérifie que chaque question en est bien une."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-or-information",
+     "type": "G2-887"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:past-tense-verbs",
+     "type": "G3-261"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "spare": true,
+     "together": "Le petit mot pour l’enseignant : la classe dicte trois phrases, « Chère… » ou « Cher… », puis « Aujourd’hui, nous avons… » Écrivez-les au tableau ou sur une feuille, avec le bonjour, la fin et la signature. Un élève pose la lettre sur le bureau."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-1",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-1",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 1",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 1",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 1 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336",
+     "spare": true,
+     "together": "Bonjour à tous : écrivez votre nom au tableau et présentez-vous en deux phrases. Chacun se présente à son tour : son prénom, puis un mot qu’il aime dire. La classe écoute sans rire des mots choisis, même si l’un d’eux est « chaussette »."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letters-that-change-sound",
+     "type": "G1-056"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:story-key-details",
+     "type": "G1-739"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "À qui est chaque fil ?",
+     "spare": true,
+     "together": "Lecture offerte : prenez un album ou un livre de poésies de la classe et lisez pendant cinq minutes, sans poser de question. Les élèves peuvent poser la tête sur leurs bras. Montrez une image à la fin, puis on range les cahiers."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-2",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-2",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 2",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 2",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 2 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:synonyms",
+     "type": "G1-395",
+     "spare": true,
+     "together": "La dictée sans crayon : dites une phrase courte, « Le chat dort sur le lit. » La classe compte les mots sur ses doigts, puis épelle ensemble les petits mots : le, sur. Continuez avec deux phrases inventées par des élèves."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:accents",
+     "type": "G1-059"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:clues-and-smart-guesses",
+     "type": "G1-887"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-409",
+     "spare": true,
+     "together": "Respirez avec la main : on suit le contour de ses doigts avec l’index de l’autre main. On monte en inspirant, on descend en soufflant. Faites-le deux fois, puis rangez les trousses sans bruit."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-3",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-3",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 3",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 3",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 3 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "spare": true,
+     "together": "Cherchez l’intrus : dites « cerise, pomme, carotte, poire ». Les élèves écrivent l’intrus sur l’ardoise et disent pourquoi. Parfois, deux réponses se défendent : celui qui explique bien a raison. Un élève prépare la liste suivante."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:silent-final-letters",
+     "type": "G1-058"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-353"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Ce que j’ai appris : chacun dit à son voisin une chose qu’il sait faire et une chose à revoir. Écoutez en passant dans les rangs. Notez deux phrases pour l’enseignant de la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-4",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-4",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 4",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 4",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 4 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:pronouns",
+     "type": "G1-352",
+     "spare": true,
+     "together": "Le mot caché, sur l’ardoise : choisissez un mot simple, « chocolat ». Dites : « Il a trois syllabes. On le mange. Il commence comme chaussure. » Les élèves écrivent leur idée à chaque indice et peuvent la changer. On montre les ardoises à la fin."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:cloze",
+     "type": "G1-368"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:to-be-and-to-have",
+     "type": "G1-062",
+     "pin": "-etre$",
+     "title": "Le verbe être au présent"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "Le téléphone des mots : chuchotez une courte phrase à un élève, qui la passe à son voisin. Le dernier la dit à voix haute. On compare avec la phrase du départ, puis un élève en choisit une autre."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-5",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-5",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 5",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 5",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 5 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:two-meanings",
+     "type": "G2-652",
+     "spare": true,
+     "together": "Le son [s] a plusieurs habits : dictez sur l’ardoise « poisson », puis « garçon », « cerise », « salade ». Après chaque mot, comparez les ardoises et cherchez les lettres qui font ce son. Gardez une liste au tableau pour la classe."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:spelling-rules",
+     "type": "G2-052"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-with-punctuation",
+     "type": "G1-055"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "À qui est chaque fil ?",
+     "spare": true,
+     "together": "Le mot du jour : chacun choisit un mot rencontré pendant la séance et l’écrit dans l’air, en cursive, avec le doigt. Trois élèves disent le leur et pourquoi ils l’ont choisi."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-6",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-6",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 6",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 6",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 6 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:words-by-category",
+     "type": "G2-651",
+     "spare": true,
+     "together": "m ou n ? Dites « jambe ». Levez un doigt pour n, deux pour m. Un élève rappelle la règle : devant m, b, p, on écrit m. Continuez avec « lampe », « danse », « chambre », « montre », « timbre ». Terminez par le mot rebelle : « bonbon »."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:negative-sentences",
+     "type": "G1-063"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letters-that-change-sound",
+     "type": "G1-056"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-409",
+     "spare": true,
+     "together": "La question de la fin : chaque élève prépare une question sur l’histoire ou les phrases de la séance. Trois élèves la posent, la classe répond. On écoute bien : entend-on que c’est une question ?"
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-7",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-7",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 7",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 7",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 7 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:shades-of-meaning",
+     "type": "G1-396",
+     "spare": true,
+     "together": "Point, question ou exclamation ? Lisez une phrase avec votre voix. Les élèves dessinent le signe dans l’air : « Tu viens ? », « Tu viens. », « Tu viens ! » Un élève dit à son tour « Il pleut » de trois façons, et la classe trouve le signe."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:question-words",
+     "type": "G2-356"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:clues-and-smart-guesses",
+     "type": "G1-887"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-426",
+     "spare": true,
+     "together": "Le bouquet de silences : écoutez les bruits pendant trente secondes, les yeux fermés. Chacun nomme un bruit entendu, dans la classe ou dehors. Recommencez : entend-on quelque chose de nouveau ?"
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-8",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-8",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 8",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 8",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 8 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:root-words",
+     "type": "G1-397",
+     "spare": true,
+     "together": "Ni oui ni non : un volontaire s’assoit face à la classe. On lui pose des questions pendant une minute ; il répond par des phrases entières, sans dire oui ni non. La classe vérifie que chaque question en est bien une."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:negative-exclamative",
+     "type": "G2-054"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:silent-final-letters",
+     "type": "G1-058"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Dessin sans un mot : décrivez une image en trois phrases, « Il y a une colline. Sur la colline, un arbre. Sous l’arbre, un chat. » Les élèves dessinent sur l’ardoise. On montre les dessins : ils sont tous différents, et tous justes."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-9",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-9",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 9",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 9",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 9 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336",
+     "spare": true,
+     "together": "De qui parle-t-on ? Dites : « Awa appelle Hugo. Il arrive. » Qui arrive ? Écrivez les réponses sur l’ardoise. Recommencez avec : « Les chiens suivent la fermière. Elle court. » Un élève invente la suivante avec deux prénoms de la classe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:questions-on-and-between-lines",
+     "type": "G2-714"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:agreement-chain",
+     "type": "G1-057"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "La question de la fin : chaque élève prépare une question sur l’histoire ou les phrases de la séance. Trois élèves la posent, la classe répond. On écoute bien : entend-on que c’est une question ?"
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-10",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-10",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 10",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 10",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 10 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:synonyms",
+     "type": "G1-395",
+     "spare": true,
+     "together": "Les indices : « Elle porte un casque. Elle entend une sirène. Elle glisse le long d’une barre. » Qui est-ce ? Demandez à chaque fois : « Quel mot te l’a dit ? » Les élèves préparent ensuite trois indices avec leur voisin."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:check-statements-against-text",
+     "type": "G3-465"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:spelling-rules",
+     "type": "G2-052"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "spare": true,
+     "together": "Lecture au calme : chacun prend un livre du coin lecture et lit seul cinq minutes. À la fin, deux élèves lisent à voix haute la phrase qu’ils ont préférée."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-11",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-11",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 11",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 11",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 11 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:pronouns",
+     "type": "G1-352",
+     "spare": true,
+     "together": "Le contraire en deux mots : dites « Je suis assis », la classe répond « Je ne suis pas assis ». Continuez avec « Il fait chaud », « Nous dormons ». Demandez que l’on entende bien le petit mot « ne » : à l’oral, on l’oublie souvent."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:cloze-context",
+     "type": "G2-350"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:question-words",
+     "type": "G2-356"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "spare": true,
+     "together": "Dessin sans un mot : décrivez une image en trois phrases, « Il y a une colline. Sur la colline, un arbre. Sous l’arbre, un chat. » Les élèves dessinent sur l’ardoise. On montre les dessins : ils sont tous différents, et tous justes."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-12",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-12",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 12",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 12",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 12 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:two-meanings",
+     "type": "G2-652",
+     "spare": true,
+     "together": "Nom, verbe, adjectif : dites un mot. Si c’est un nom, on touche la table ; un verbe, on se lève ; un adjectif, on ouvre les bras. « Chaise, courir, petit, nuage, chanter, bleu. » Quand la classe hésite, on fait une phrase avec le mot."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-639"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:negative-exclamative",
+     "type": "G2-054"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-426",
+     "title": "Saute sur la banquise dans l'ordre alphabétique",
+     "spare": true,
+     "together": "L’adjectif du jour : « Aujourd’hui, le ciel est… » Chacun cherche un adjectif et le garde dans sa tête. On les dit à tour de rôle, sans commentaire. Écrivez les trois plus rares au tableau."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-13",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-13",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 13",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 13",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 13 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:words-by-category",
+     "type": "G2-651",
+     "spare": true,
+     "together": "Un groupe qui grandit : écrivez « un chat ». Un élève ajoute un adjectif, un autre change le déterminant : « un gros chat », « ce gros chat noir ». On relit à chaque fois. Combien de mots avant que le groupe devienne trop long ?"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:describe-precisely-with-adjectives",
+     "type": "G2-983"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:questions-on-and-between-lines",
+     "type": "G2-714"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Lecture au calme : chacun prend un livre du coin lecture et lit seul cinq minutes. À la fin, deux élèves lisent à voix haute la phrase qu’ils ont préférée."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-14",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-14",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 14",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 14",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 14 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:shades-of-meaning",
+     "type": "G1-396",
+     "spare": true,
+     "together": "Les syllabes à la suite : un élève dit un mot de deux syllabes, « lapin ». Le suivant dit un mot qui commence par le dernier son ou la dernière syllabe entendue. Si la classe cale, elle a droit à deux aides, puis on repart d’un mot nouveau."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:spelling-rules",
+     "type": "G2-052"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:check-statements-against-text",
+     "type": "G3-465"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "L’adjectif du jour : « Aujourd’hui, le ciel est… » Chacun cherche un adjectif et le garde dans sa tête. On les dit à tour de rôle, sans commentaire. Écrivez les trois plus rares au tableau."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-15",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-15",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 15",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 15",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 15 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:root-words",
+     "type": "G1-397",
+     "spare": true,
+     "together": "Nom, verbe, adjectif : dites un mot. Si c’est un nom, on touche la table ; un verbe, on se lève ; un adjectif, on ouvre les bras. « Chaise, courir, petit, nuage, chanter, bleu. » Quand la classe hésite, on fait une phrase avec le mot."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:cloze-context",
+     "type": "G2-350"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:question-words",
+     "type": "G2-356"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Ramène le poisson sans danger jusqu'au corail",
+     "spare": true,
+     "together": "La ligne tranquille : montrez au tableau une phrase courte écrite en cursive. Les élèves la recopient une seule fois, le mieux possible, puis montrent du doigt le mot dont ils sont fiers."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-16",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-16",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 16",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 16",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 16 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:silent-final-letters",
+     "type": "G1-058",
+     "spare": true,
+     "together": "Le chef d’orchestre des verbes : dites « danser », puis montrez un ou plusieurs élèves. La classe dit « il danse », « elles dansent », « nous dansons ». Changez de verbe : parler, sauter, chanter. Un élève prend votre place."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:subject",
+     "type": "G3-661"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-337"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:synonyms",
+     "type": "G1-395",
+     "spare": true,
+     "together": "Le téléphone des mots : chuchotez une courte phrase à un élève, qui la passe à son voisin. Le dernier la dit à voix haute. On compare avec la phrase du départ, puis un élève en choisit une autre."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-17",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-17",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 17",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 17",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 17 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336",
+     "spare": true,
+     "together": "Être ou avoir ? Dites la phrase avec un trou : « Tu … faim », « Nous … en classe ». Les élèves écrivent le verbe sur l’ardoise. Comparez : « Quel verbe est-ce ? » Finissez par trois phrases que des élèves proposent."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:subject-verb-agreement",
+     "type": "G2-056"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-639"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "spare": true,
+     "together": "La ligne tranquille : montrez au tableau une phrase courte écrite en cursive. Les élèves la recopient une seule fois, le mieux possible, puis montrent du doigt le mot dont ils sont fiers."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-18",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-18",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 18",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 18",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 18 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "spare": true,
+     "together": "Le chef d’orchestre des verbes : dites « danser », puis montrez un ou plusieurs élèves. La classe dit « il danse », « elles dansent », « nous dansons ». Changez de verbe : parler, sauter, chanter. Un élève prend votre place."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:negative-exclamative",
+     "type": "G2-054"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:check-statements-against-text",
+     "type": "G3-465"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Ramène le papillon sans danger jusqu'à la rose",
+     "spare": true,
+     "together": "Merci : chacun pense à une aide reçue pendant la séance et le dit en une phrase entière, « Merci, Lou, de m’avoir prêté ta gomme ». Commencez en remerciant la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-19",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-19",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 19",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 19",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 19 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:two-meanings",
+     "type": "G2-652",
+     "spare": true,
+     "together": "Être ou avoir ? Dites la phrase avec un trou : « Tu … faim », « Nous … en classe ». Les élèves écrivent le verbe sur l’ardoise. Comparez : « Quel verbe est-ce ? » Finissez par trois phrases que des élèves proposent."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:describe-precisely-with-adjectives",
+     "type": "G2-983"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:cloze-context",
+     "type": "G2-350"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "spare": true,
+     "together": "Ce que j’ai appris : chacun dit à son voisin une chose qu’il sait faire et une chose à revoir. Écoutez en passant dans les rangs. Notez deux phrases pour l’enseignant de la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-20",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-20",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 20",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 20",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 20 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:words-by-category",
+     "type": "G2-651",
+     "spare": true,
+     "together": "Un, deux, plusieurs : dites « un petit garçon », les élèves écrivent sur l’ardoise « les petits garçons ». Combien de lettres a-t-on ajoutées que l’on n’entend pas ? Continuez avec « une feuille verte », puis « un gâteau rond »."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:lengthen-to-spell",
+     "type": "G2-643"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:question-words",
+     "type": "G2-356"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Ramène la petite voiture sans danger jusqu'au garage",
+     "spare": true,
+     "together": "Merci : chacun pense à une aide reçue pendant la séance et le dit en une phrase entière, « Merci, Lou, de m’avoir prêté ta gomme ». Commencez en remerciant la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-21",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-21",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 21",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 21",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 21 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:shades-of-meaning",
+     "type": "G1-396",
+     "spare": true,
+     "together": "L’histoire à la chaîne : « D’abord, un hérisson trouve un parapluie. » Chaque élève ajoute une phrase courte qui commence par un petit mot : ensuite, puis, mais, alors. Le dernier dit « Enfin ». Choisissez ensemble un titre."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:describe-a-character",
+     "type": "G2-734"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-337"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-426",
+     "title": "Saute sur les cases en bonbon dans l'ordre alphabétique",
+     "spare": true,
+     "together": "Le titre : relisez une histoire courte de la séance. Chacun écrit un nouveau titre sur l’ardoise. On lit les titres, et la classe dit lesquels donnent envie de lire l’histoire."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-22",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-22",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 22",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 22",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 22 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336",
+     "spare": true,
+     "together": "Un, deux, plusieurs : dites « un petit garçon », les élèves écrivent sur l’ardoise « les petits garçons ». Combien de lettres a-t-on ajoutées que l’on n’entend pas ? Continuez avec « une feuille verte », puis « un gâteau rond »."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:rewrite-with-a-constraint",
+     "type": "G2-058"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:subject",
+     "type": "G3-661"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-384",
+     "title": "Majuscules en écriture cursive : E, F, G et H",
+     "spare": true,
+     "together": "Respirez avec la main : on suit le contour de ses doigts avec l’index de l’autre main. On monte en inspirant, on descend en soufflant. Faites-le deux fois, puis rangez les trousses sans bruit."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-23",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-23",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 23",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 23",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 23 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:words-by-category",
+     "type": "G2-651",
+     "spare": true,
+     "together": "L’histoire à la chaîne : « D’abord, un hérisson trouve un parapluie. » Chaque élève ajoute une phrase courte qui commence par un petit mot : ensuite, puis, mais, alors. Le dernier dit « Enfin ». Choisissez ensemble un titre."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-639"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:subject-verb-agreement",
+     "type": "G2-056"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-410",
+     "spare": true,
+     "together": "Le titre : relisez une histoire courte de la séance. Chacun écrit un nouveau titre sur l’ardoise. On lit les titres, et la classe dit lesquels donnent envie de lire l’histoire."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-24",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-24",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 24",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 24",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 24 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-375",
+     "spare": true,
+     "together": "La grande famille : écrivez « dent » au milieu du tableau. Les élèves cherchent des mots de sa famille : dentiste, dentifrice, édenté. « Dedans » est-il de la famille ? On cherche le sens avant de décider. Recommencez avec « jardin »."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:negative-exclamative",
+     "type": "G2-054"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:lengthen-to-spell",
+     "type": "G2-643"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-384",
+     "title": "Majuscules en écriture cursive : I, J, K et L",
+     "spare": true,
+     "together": "Les mots en réserve : la classe a deux minutes pour retrouver, sans regarder, les mots nouveaux de la séance. Écrivez-les au tableau, puis laissez la liste à l’enseignant de la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-25",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-25",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 25",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 25",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 25 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "spare": true,
+     "together": "Un groupe qui grandit : écrivez « un chat ». Un élève ajoute un adjectif, un autre change le déterminant : « un gros chat », « ce gros chat noir ». On relit à chaque fois. Combien de mots avant que le groupe devienne trop long ?"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:prefixes",
+     "type": "G2-376"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:describe-a-character",
+     "type": "G2-734"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-410",
+     "spare": true,
+     "together": "Lecture offerte : prenez un album ou un livre de poésies de la classe et lisez pendant cinq minutes, sans poser de question. Les élèves peuvent poser la tête sur leurs bras. Montrez une image à la fin, puis on range les cahiers."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-26",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-26",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 26",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 26",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 26 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:shades-of-meaning",
+     "type": "G1-396",
+     "spare": true,
+     "together": "Hier, demain : dites « Je saute » et sautez. La classe redit la phrase avec « hier », puis avec « demain ». Un élève mime une autre action de son choix. Écrivez au tableau une série complète et entourez ce qui change."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:change-the-tense",
+     "type": "G2-060",
+     "pin": "futur",
+     "title": "Je change le temps de la phrase : imparfait et futur"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:subject",
+     "type": "G3-661"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-384",
+     "title": "Majuscules en écriture cursive : M, N, O et P",
+     "spare": true,
+     "together": "Les mots en réserve : la classe a deux minutes pour retrouver, sans regarder, les mots nouveaux de la séance. Écrivez-les au tableau, puis laissez la liste à l’enseignant de la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-27",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-27",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 27",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 27",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 27 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336",
+     "spare": true,
+     "together": "La grande famille : écrivez « dent » au milieu du tableau. Les élèves cherchent des mots de sa famille : dentiste, dentifrice, édenté. « Dedans » est-il de la famille ? On cherche le sens avant de décider. Recommencez avec « jardin »."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:past-tense-verbs",
+     "type": "G3-261"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-639"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-410",
+     "spare": true,
+     "together": "La prochaine fois, je… : chacun dit une chose qu’il fera au prochain jour de classe, avec un verbe au futur : « La prochaine fois, je lirai la suite. » Deux élèves écrivent leur phrase au tableau."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-28",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-28",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 28",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 28",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 28 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:words-by-category",
+     "type": "G2-651",
+     "spare": true,
+     "together": "Hier, demain : dites « Je saute » et sautez. La classe redit la phrase avec « hier », puis avec « demain ». Un élève mime une autre action de son choix. Écrivez au tableau une série complète et entourez ce qui change."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:describe-precisely-with-adjectives",
+     "type": "G2-983"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:lengthen-to-spell",
+     "type": "G2-643"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-299",
+     "spare": true,
+     "together": "Le mot du jour : chacun choisit un mot rencontré pendant la séance et l’écrit dans l’air, en cursive, avec le doigt. Trois élèves disent le leur et pourquoi ils l’ont choisi."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-29",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-29",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 29",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 29",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 29 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-375",
+     "spare": true,
+     "together": "Vrai ou inventé ? Dites une phrase : « La chouette voit bien la nuit. » « La chouette prépare une tarte. » Vrai : on lève la main ; inventé : on touche son nez. Les élèves inventent deux phrases sur l’escargot avec leur voisin."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:steps-in-order",
+     "type": "G2-740"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-337"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "La prochaine fois, je… : chacun dit une chose qu’il fera au prochain jour de classe, avec un verbe au futur : « La prochaine fois, je lirai la suite. » Deux élèves écrivent leur phrase au tableau."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-30",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 30",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 30",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 30 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:shades-of-meaning",
+     "type": "G1-396",
+     "spare": true,
+     "together": "De qui parle-t-on ? Dites : « Awa appelle Hugo. Il arrive. » Qui arrive ? Écrivez les réponses sur l’ardoise. Recommencez avec : « Les chiens suivent la fermière. Elle court. » Un élève invente la suivante avec deux prénoms de la classe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-or-information",
+     "type": "G2-887"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:rewrite-with-a-constraint",
+     "type": "G2-058"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-337",
+     "spare": true,
+     "together": "Le bouquet de silences : écoutez les bruits pendant trente secondes, les yeux fermés. Chacun nomme un bruit entendu, dans la classe ou dehors. Recommencez : entend-on quelque chose de nouveau ?"
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-31",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 31",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 31",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 31 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-375",
+     "spare": true,
+     "together": "À la fin du vers : dites « Dans la forêt, un petit loup… » La classe cherche un mot qui rime : hibou, genou, caillou. Écrivez deux vers avec les meilleures idées et lisez-les ensemble, une fois tout bas, une fois avec une grosse voix."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:subject-verb-agreement",
+     "type": "G2-056"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:describe-a-character",
+     "type": "G2-734"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-299",
+     "spare": true,
+     "together": "La lecture à deux voix : écrivez un court dialogue, « Tu viens ? — Attends-moi ! — Dépêche-toi, il pleut ! » Une moitié de la classe lit la première voix, l’autre répond. On échange les rôles, puis on relit tout bas."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-32",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 32",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 32",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 32 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:shades-of-meaning",
+     "type": "G1-396",
+     "spare": true,
+     "together": "Vrai ou inventé ? Dites une phrase : « La chouette voit bien la nuit. » « La chouette prépare une tarte. » Vrai : on lève la main ; inventé : on touche son nez. Les élèves inventent deux phrases sur l’escargot avec leur voisin."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:prefixes",
+     "type": "G2-376"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:subject",
+     "type": "G3-661"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "La prochaine fois, je… : chacun dit une chose qu’il fera au prochain jour de classe, avec un verbe au futur : « La prochaine fois, je lirai la suite. » Deux élèves écrivent leur phrase au tableau."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-33",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 33",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 33",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 33 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:question-words",
+     "type": "G2-357",
+     "spare": true,
+     "together": "À la fin du vers : dites « Dans la forêt, un petit loup… » La classe cherche un mot qui rime : hibou, genou, caillou. Écrivez deux vers avec les meilleures idées et lisez-les ensemble, une fois tout bas, une fois avec une grosse voix."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:change-the-tense",
+     "type": "G2-060",
+     "pin": "futur",
+     "title": "Je change le temps de la phrase : imparfait et futur"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:lengthen-to-spell",
+     "type": "G2-643"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-337",
+     "spare": true,
+     "together": "La lecture à deux voix : écrivez un court dialogue, « Tu viens ? — Attends-moi ! — Dépêche-toi, il pleut ! » Une moitié de la classe lit la première voix, l’autre répond. On échange les rôles, puis on relit tout bas."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-34",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-34",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 34",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 34",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 34 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-334",
+     "spare": true,
+     "together": "Hier, j’ai… : chacun complète la phrase avec une chose faite à l’école, « J’ai dessiné un bateau ». On n’est pas obligé de parler de la maison. Écrivez deux phrases au tableau et soulignez les deux mots du verbe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:steps-in-order",
+     "type": "G2-740"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:rewrite-with-a-constraint",
+     "type": "G2-058"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Le petit mot pour l’enseignant : la classe dicte trois phrases, « Chère… » ou « Cher… », puis « Aujourd’hui, nous avons… » Écrivez-les au tableau ou sur une feuille, avec le bonjour, la fin et la signature. Un élève pose la lettre sur le bureau."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-35",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-35",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 35",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 35",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 35 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:question-words",
+     "type": "G2-357",
+     "spare": true,
+     "together": "Les indices : « Elle porte un casque. Elle entend une sirène. Elle glisse le long d’une barre. » Qui est-ce ? Demandez à chaque fois : « Quel mot te l’a dit ? » Les élèves préparent ensuite trois indices avec leur voisin."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:past-tense-verbs",
+     "type": "G3-261"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:story-or-information",
+     "type": "G2-887"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-299",
+     "spare": true,
+     "together": "La lecture à deux voix : écrivez un court dialogue, « Tu viens ? — Attends-moi ! — Dépêche-toi, il pleut ! » Une moitié de la classe lit la première voix, l’autre répond. On échange les rôles, puis on relit tout bas."
+    }
+   ]
+  },
+  {
+   "id": "fr2-semaine-36",
+   "slug": "seance-de-remplacement-francais-ce1-semaine-36",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : semaine 36",
+   "metaTitle": "Séance de remplacement français CE1 : semaine 36",
+   "metaDescription": "Séance de remplacement en français pour le CE1, semaine 36 : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-334",
+     "spare": true,
+     "together": "Hier, j’ai… : chacun complète la phrase avec une chose faite à l’école, « J’ai dessiné un bateau ». On n’est pas obligé de parler de la maison. Écrivez deux phrases au tableau et soulignez les deux mots du verbe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:dictionary-glossary",
+     "type": "G3-772"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:prefixes",
+     "type": "G2-376"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-337",
+     "spare": true,
+     "together": "Le petit mot pour l’enseignant : la classe dicte trois phrases, « Chère… » ou « Cher… », puis « Aujourd’hui, nous avons… » Écrivez-les au tableau ou sur une feuille, avec le bonjour, la fin et la signature. Un élève pose la lettre sur le bureau."
     }
    ]
   }

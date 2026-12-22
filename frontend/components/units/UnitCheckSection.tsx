@@ -25,7 +25,7 @@ export default function UnitCheckSection({ locale, check, ui, planName }: { loca
         ))}
         {check.writing && ui.writingLine ? <li><span>{fill((check.writing.observe && ((check.writing.ui && check.writing.ui.observeLine) || ui.observeLine)) || ui.writingLine, { part: check.writing.part, n: check.writing.points.length })}</span></li> : null}
       </ul>
-      {check.notCovered.length ? <p className="un-check-left">{fill(ui.notCovered, { lessons: check.notCovered.map((n) => fill(ui.lessonRef, { n })).join(', ') })}</p> : null}
+      {check.notCovered.length ? <p className="un-check-left">{fill(ui[`notCovered_${check.unit}`] ?? ui.notCovered, { lessons: check.notCovered.map((n) => fill(ui.lessonRef, { n })).join(', ') })}</p> : null}
       <div className="un-check-files">
         <a className="un-check-btn" href={checkFormHref(locale, check.unit, 'a')} rel="nofollow">{ui.formA} · {pages(check.forms.A.pages)}</a>
         <a className="un-check-btn" href={checkFormHref(locale, check.unit, 'b')} rel="nofollow">{ui.formB} · {pages(check.forms.B.pages)}</a>

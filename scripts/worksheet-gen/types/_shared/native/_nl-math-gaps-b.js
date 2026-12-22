@@ -98,7 +98,7 @@ const glas = {
     const verslag = (d, s) => `<div data-dk-box style="display:flex;gap:10px;align-items:center;width:${W}px;height:142px;box-sizing:border-box;border:2.5px solid ${T.tealSoft};border-radius:16px;padding:8px;background:#FFFFFF">${N.svgSign(s, 50)}${N.pic(d[0], 108)}<div style="display:flex;flex-direction:column;gap:14px">${[denk, meet].map((x) => N.flex([x, N.rings(8, 42)], 8)).join('')}</div></div>`;
     return {
       html: N.rows(L.map((x, i) => ({ sign: sg[i], opts: x.V.map((k, j) => ({ w: VAT[k], right: j === at[i], html: (w, h) => N.colm([N.box(inhoud(k, x.q[j], h - 50), w, h - 40), A.bekers(x.q[j], { s: 0.8, per: 5 })], 6) })) })), { avail: 372 }) + ding.map((d, i) => verslag(d, sg[2 + i])).join(''),
-      say: N.zeg(sg, L.map(() => 'Tel de bekers. Waar zit het meeste water in?').concat(ding.map((d) => `Zet een echte ${d[1]} klaar. Hoeveel bekers passen erin? Kleur eerst wat je denkt. Meet dan en kleur wat het echt is.`))), key: N.zeg(sg, L.map((x, i) => `${VAT[x.V[at[i]]]} (${x.q.join(', ')} bekers)`).concat(ding.map(() => 'eigen meting; gaan er meer dan acht bekers in, neem dan een grotere beker'))), meta: { rij: L.map((x) => x.V.map((k, j) => k + x.q[j]).join('/')), ding: ding.map((d) => d[1]) },
+      say: N.zeg(sg, L.map(() => 'Tel de bekers. Waar zit het meeste water in?').concat(ding.map((d) => `Zet een echte ${d[1]} klaar. Hoeveel bekers passen erin? Kleur eerst wat je denkt. Meet dan en kleur wat het echt is.`))), key: N.zeg(sg, L.map((x, i) => `${VAT[x.V[at[i]]]} (${x.q.join(', ').replace(/, (\d+)$/, ' en $1')})`).concat(ding.map(() => 'eigen meting; gaan er meer dan acht bekers in, neem dan een grotere beker'))), meta: { rij: L.map((x) => x.V.map((k, j) => k + x.q[j]).join('/')), ding: ding.map((d) => d[1]) },
     };
   },
 };
@@ -129,7 +129,7 @@ const wegen = {
     }
     if (lv === 2) {
       const n = 4, sg = N.signsOf(n, ctx, 'weeg2'), at = N.spots(n, 3, ctx, 'weeg2'), ev = N.no(ctx) % n, V = N.walk(VERRAS, n, ctx, 'weeg2'), same = N.nthOf([['toys/dice', 'dobbelstenen'], ['classroom/pencil', 'potloden'], ['accessories/sock', 'sokken'], ['classroom/book', 'boeken'], ['toys/balloon', 'ballonnen']], ctx);
-      const L = V.map(([li, zw], i) => { if (i === ev) return { l: same[0], r: same[0], t: 0, q: `Links en rechts liggen twee dezelfde ${same[1]}. Welke balans klopt?`, k: 'de balans die recht staat: allebei even zwaar' }; const a = gw(li), b = gw(zw), sw = R.next() < 0.5, [l, r] = sw ? [b, a] : [a, b]; return { l: l[0], r: r[0], t: sw ? -1 : 1, q: `Links ligt ${l[1]}, rechts ${r[1]}. Welke balans klopt?`, k: `${b[1]} is zwaarder en gaat omlaag` }; });
+      const L = V.map(([li, zw], i) => { if (i === ev) return { l: same[0], r: same[0], t: 0, q: `Links en rechts liggen twee dezelfde ${same[1]}. Welke balans klopt?`, k: 'die staat recht: allebei even zwaar' }; const a = gw(li), b = gw(zw), sw = R.next() < 0.5, [l, r] = sw ? [b, a] : [a, b]; return { l: l[0], r: r[0], t: sw ? -1 : 1, q: `Links ligt ${l[1]}, rechts ${r[1]}. Welke balans klopt?`, k: `${b[1]} is zwaarder en gaat omlaag` }; });
       return {
         html: N.rows(L.map((x, i) => { const w3 = R.shuffle([-1, 0, 1].filter((t) => t !== x.t)); return { sign: sg[i], opts: N.seat(x.t, w3, at[i]).map((t) => ({ w: t ? (t < 0 ? 'links omlaag' : 'rechts omlaag') : 'recht', right: t === x.t, html: (w, h) => A.weeg(x.l, x.r, t, { w: Math.min(w, 190), h: Math.min(h, 136), pic: 50 }) })) }; }), { avail: 690 }),
         say: N.zeg(sg, L.map((x) => x.q)), key: N.zeg(sg, L.map((x, i) => `de ${plek(at[i], 3)} balans; ${x.k}`)), meta: { rij: L.map((x) => `${x.l}|${x.r}`) },
@@ -141,7 +141,7 @@ const wegen = {
     return {
       html: N.rows(B.map((b, i) => ({ sign: sg[i], lead: (w, h) => A.weeg(b[0], { cubes: b[2] }, 0, { w: 250, h: Math.min(h, 112), pic: 54, cube: 19 }), opts: N.numOpts(R, b[2], 3, at[i], 1, 10) })).concat([{ sign: sg[2], lead: (w, h) => N.flex(pairs.map(([p, q]) => A.weeg(tr[p][0], tr[q][0], p < q ? -1 : 1, { w: 142, h: Math.min(h, 106), pic: 40 })), 4), opts: N.seat(z, R.shuffle([0, 1, 2].filter((q) => q !== z)), at[2]).map((q) => N.pOpt(tr[q][0], tr[q][1], q === z, 84)) }]), { avail: 456, leadW: 296 })
         + `<div class="vk-draw" data-dk-box data-vk-draw="1" style="display:flex;align-items:flex-end;justify-content:center;width:${W}px;height:222px;box-sizing:border-box;padding:8px;position:relative"><div style="position:absolute;left:14px;top:10px">${N.svgSign(sg[3], 50)}</div>${leeg}</div>`,
-      say: N.zeg(sg, B.map((b) => `Hoeveel blokjes zijn even zwaar als ${b[1]}?`).concat([`Kijk naar de twee balansen. Wat is het ${z ? 'lichtst' : 'zwaarst'} van alle drie?`, 'Kies zelf twee dingen. Voel, denk en weeg. Teken ze op de balans en zet een kring om het zwaarste.'])), key: N.zeg(sg, B.map((b) => `${b[2]} blokjes`).concat([`${tr[z][1]} (${tr[0][1]} is zwaarder dan ${tr[1][1]}, en ${tr[1][1]} is zwaarder dan ${tr[2][1]})`, 'eigen onderzoek'])), meta: { rij: B.map((b) => b[1]), drie: tr.map((q) => q[1]), vraag: String(z) },
+      say: N.zeg(sg, B.map((b) => `Hoeveel blokjes zijn even zwaar als ${b[1]}?`).concat([`Kijk naar de twee balansen. Wat is het ${z ? 'lichtst' : 'zwaarst'} van alle drie?`, 'Kies zelf twee dingen. Voel, denk en weeg. Teken ze op de balans en zet een kring om het zwaarste.'])), key: N.zeg(sg, B.map((b) => `${b[2]} ${b[2] === 1 ? 'blokje' : 'blokjes'}`).concat([`${tr[z][1]} (${tr[0][1]} is zwaarder dan ${tr[1][1]}, en ${tr[1][1]} is zwaarder dan ${tr[2][1]})`, 'eigen onderzoek'])), meta: { rij: B.map((b) => b[1]), drie: tr.map((q) => q[1]), vraag: String(z) },
     };
   },
 };
@@ -186,7 +186,7 @@ const uren = {
 
 /* ------------------------------------------------------------------ K-137 de kalender (13.7) */
 const DAG = ['maandag', 'dinsdag', 'woensdag', 'donderdag', 'vrijdag', 'zaterdag', 'zondag'], DK = ['ma', 'di', 'wo', 'do', 'vr', 'za', 'zo'];
-const FEEST = [['At the Supermarket/cake', 'het feest', 'any'], ['vehicles/bus', 'het schoolreisje', 'school'], ['classroom/book', 'de bibliotheek', 'school'], ['toys/ball', 'de sportdag', 'school'], ['zoo animals/elephant', 'de dierentuin', 'any'], ['christmas/present', 'de verjaardag', 'any'], ['toys/kite', 'het vliegerfeest', 'any'], ['pets/dog', 'de dierendag', 'x']].filter((x) => x[2] !== 'x');
+const FEEST = [['At the Supermarket/cake', 'het feest', 'any'], ['vehicles/bus', 'het schoolreisje', 'school'], ['classroom/book', 'de voorleesdag', 'school'], ['toys/ball', 'de sportdag', 'school'], ['zoo animals/elephant', 'het uitje naar de dierentuin', 'any'], ['christmas/present', 'de verjaardag', 'any'], ['toys/kite', 'het vliegerfeest', 'any'], ['pets/dog', 'de dierendag', 'x']].filter((x) => x[2] !== 'x');
 const FE = (() => { let L = null; return () => L || (L = FEEST.filter(([p]) => { try { return !!A.src(p); } catch (e) { return false; } })); })();
 const vandaag = (w, h) => rect(2, 2, w - 4, h - 4, { f: 'none', c: C.red, w: 4, r: 8 });
 /** a strip of one week: today in a red frame, the feast with its picture */
@@ -196,7 +196,7 @@ const MAAND = [['januari', 31], ['februari', 28], ['maart', 31], ['april', 30], 
 function maand(m, start, ev, t, w, o = {}) {
   const n = Math.ceil((start + m[1]) / 7), s = w / 7, r = o.r || 46, h = 62 + n * r; let b = rect(1, 1, w - 2, h - 2, { f: '#FFFFFF', c: T.teal, w: 2.4, r: 12 }) + rect(1, 1, w - 2, 34, { f: '#D9EEEA', c: T.teal, w: 2.4, r: 12 }) + txt(w / 2, 18, m[0], 23) + DK.map((k, i) => txt((i + 0.5) * s, 48, k, 16, { fill: T.teal })).join('');
   for (let d = 1; d <= m[1]; d++) { const q = start + d - 1, x = (q % 7) * s, y = 60 + Math.floor(q / 7) * r; b += rect(x + 3, y, s - 6, r - 3, { f: q % 7 > 4 ? '#FFF3D6' : '#FBFDFC', c: '#C9D9D6', w: 1.2, r: 5 }) + txt(ev[d] ? x + 18 : x + s / 2, y + (r - 3) / 2, String(d), 20) + (ev[d] ? A.im(ev[d], x + s - r - 1, y + 2, r - 7) : '') + (d === t ? `<g transform="translate(${A.f1(x + 1)} ${y - 2})">${vandaag(s - 2, r + 1)}</g>` : ''); }
-  return svg(w, h, b, `data-nlg-month="${m[0]}" data-nlg-today="${t || ''}"`);
+  return svg(w, h, b, `data-nlg-month="${m[0]}" data-nlg-today="${t || ''}" data-nlg-start="${start}" data-nlg-events="${Object.entries(ev || {}).map(([d, p]) => d + '=' + p).join(';')}"`);
 }
 const kalender = {
   mode: 'kalender', title: 'De kalender: nog hoeveel nachtjes slapen?',
@@ -295,7 +295,7 @@ const winkel = {
       const n = 4, sg = N.signsOf(n, ctx, 'win1'), S = until2(R, () => { const s = R.shuffle(WAAR.filter((w) => w[2] < 6)).slice(0, n); return new Set(s.map((w) => w[2])).size === n ? s : null; });
       return {
         html: S.map((s, i) => `<div data-dk-box style="display:flex;gap:12px;align-items:center;width:${W}px;height:162px;box-sizing:border-box;border:2.5px solid ${T.tealSoft};border-radius:16px;padding:8px 10px;background:#F4FAF9">${N.svgSign(sg[i], 50)}${N.pic(s[0], 118)}${A.prijs(s[2], 112)}<div data-nlg-colour="${s[2]}" data-nlg-of="6" style="display:grid;grid-template-columns:repeat(3,76px);gap:8px;justify-content:center;flex:1 1 auto;line-height:0">${Array.from({ length: 6 }, () => svg(66, 66, circ(33, 33, 30, { f: '#FFFFFF', c: '#7A7468', w: 2.6 }) + circ(33, 33, 21, { f: '#FFFFFF', c: '#B5AE9F', w: 1.6 }) + txt(33, 34, '1 €', 21), 'data-nlg-coin="1"')).join('')}</div></div>`).join(''),
-        say: ['Dit zijn munten van 1 euro. Kleur de munten die je nodig hebt.'].concat(N.zeg(sg, S.map((s) => `Je koopt ${s[1]}. Dat kost ${lees(s[2])}.`))), key: N.zeg(sg, S.map((s) => `${s[2]} ${s[2] === 1 ? 'munt' : 'munten'}`)), meta: { rij: S.map((s) => s[1]) },
+        say: ['Dit zijn munten van 1 euro. Kleur de munten die je nodig hebt.'].concat(N.zeg(sg, S.map((s) => `Je koopt ${s[1]}. De prijs is ${lees(s[2])}.`))), key: N.zeg(sg, S.map((s) => `${s[2]} ${s[2] === 1 ? 'munt' : 'munten'}`)), meta: { rij: S.map((s) => s[1]) },
       };
     }
     const som = (l) => l.reduce((a, b) => a + b, 0), LEG = { 2: [[2], [1, 1]], 3: [[2, 1], [1, 1, 1]], 4: [[2, 2], [2, 1, 1]], 5: [[2, 2, 1], [2, 1, 1, 1], [5]], 6: [[2, 2, 2], [2, 2, 1, 1], [5, 1]], 7: [[5, 2], [5, 1, 1]], 8: [[5, 2, 1], [5, 1, 1, 1]], 9: [[5, 2, 2], [5, 2, 1, 1]], 10: [[10], [5, 5]], 11: [[10, 1]], 12: [[10, 2], [10, 1, 1]], 13: [[10, 2, 1]], 15: [[10, 5], [10, 2, 2, 1]], 1: [[1]], 14: [[10, 2, 2]], 16: [[10, 5, 1]], 17: [[10, 5, 2]] };
@@ -311,7 +311,7 @@ const winkel = {
     const L = S.slice(0, 3).map((s) => { const p = s[2], good = R.pick(LEG[p]), bad = R.shuffle([p - 1, p + 1, p + 2, p - 2].filter((x) => LEG[x] && x > 4)).slice(0, 2); return { s, good, bad: bad.map((x) => R.pick(LEG[x])) }; });
     const G = S.slice(3).map((s, i) => { const p = s[2], q = until2(R, () => { const d = ok[i] ? R.int(0, 2) : -R.int(1, 2); return LEG[p + d] ? p + d : null; }), l = LEG[q].slice().sort((a, b) => (ok[i] ? a.length - b.length : b.length - a.length))[0]; return { s, q, l }; });
     return {
-      html: N.rows(L.map((x, i) => ({ sign: sg[i], lead: (w, h) => N.colm([N.pic(x.s[0], 70), A.prijs(x.s[2], 78)], 2), opts: N.seat({ l: x.good, right: true }, x.bad.map((l) => ({ l, right: false })), at[i]).map((o) => ({ w: o.l.join('+'), right: o.right, html: (w, h) => A.beurs(o.l, w, h, { s: 0.72 }) })) })), { avail: 436, leadW: 150 })
+      html: N.rows(L.map((x, i) => ({ sign: sg[i], lead: (w, h) => N.colm([N.pic(x.s[0], 70), A.prijs(x.s[2], 78)], 2), opts: N.seat({ l: x.good, right: true }, x.bad.map((l) => ({ l, right: false })), at[i]).map((o) => ({ w: o.l.join('+'), right: o.right, html: (w, h) => A.beurs(o.l, w, h, { s: 0.65 }) })) })), { avail: 436, leadW: 150 })
         + N.rows(G.map((x, i) => ({ sign: sg[3 + i], lead: (w, h) => N.flex([N.kid(v0 + i, 74), A.beurs(x.l, 170, h, { s: 0.74 }), N.pic(x.s[0], 78), A.prijs(x.s[2], 78)], 6), opts: N.thumbs(ok[i]) })), { avail: 248, leadW: 424, first: 3 }),
       say: N.zeg(sg, L.map((x) => `${N.up(x.s[1])} kost ${lees(x.s[2])}. Waarmee betaal je precies?`).concat(G.map((x, i) => `${who[i]} wil ${x.s[1]} kopen voor ${lees(x.s[2])}. Is er genoeg geld?`))), key: N.zeg(sg, L.map((x, i) => `het ${plek(at[i], 3)} vak: ${x.good.join(' en ')} is ${x.s[2]}`).concat(G.map((x, i) => (ok[i] ? `ja, duim omhoog: ${x.q} euro${x.q > x.s[2] ? `, er blijft ${x.q - x.s[2]} euro over` : ' is precies genoeg'}` : `nee, duim omlaag: ${x.q} euro, dat is ${x.s[2] - x.q} euro te weinig`)))), meta: { rij: L.map((x) => `${x.s[1]}:${x.good.join('+')}`), genoeg: G.map((x) => `${x.s[1]}:${x.q}`) },
     };

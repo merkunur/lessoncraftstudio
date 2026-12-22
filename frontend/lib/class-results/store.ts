@@ -97,8 +97,9 @@ export type CheckFamily = 'unit' | 'year' | 'placement';
 /** one part of a form: its cards, whether it is on paper, and (a placement step of one task) the other form's matching card */
 export interface CheckLayoutPart { part: number; n: number; paper: boolean; alt?: boolean }
 export interface CheckLayout { parts: CheckLayoutPart[] }
-/** what a write box or a choice expects (build-checks.js --screen, lib/screen-form.js) */
-export type CheckBox = { k: 'w'; a: string } | { k: 'c'; n: number; right: number[] };
+/** what a write box or a choice expects (build-checks.js --screen, lib/screen-form.js); `swap`: the number of the box this
+ *  one may change places with (the two factors of an area: 6 · 8 = 48 and 8 · 6 = 48 are both right) */
+export type CheckBox = { k: 'w'; a: string; swap?: number } | { k: 'c'; n: number; right: number[] };
 /** the look of a card on screen (its markup with the answers taken out, and its size on the paper form) */
 export interface CheckCardLook { html: string; w: number; h: number }
 export interface CheckPad { digits: boolean; lower: boolean; upper: boolean; letters: string; extra: string; space: boolean }
@@ -159,8 +160,14 @@ function writeRight(v: string, key: string): boolean {
   const first = k.charAt(0);
   return first !== first.toUpperCase() && a === first.toUpperCase() + k.slice(1);
 }
-/** one card: right when every write box holds its answer (writeRight) and every choice marks exactly the right options */
+/** one card: right when every write box holds its answer (writeRight) and every choice marks exactly the right options;
+ *  two boxes that may change places are right in both orders */
 export function gradeCard(boxes: CheckBox[], r: CardResponse): boolean {
+  if (boxes.some((b) => b.k === 'w' && b.swap !== undefined)) {
+    const plain = boxes.map((b): CheckBox => (b.k === 'w' ? { k: 'w', a: b.a } : b));
+    const turned = r.map((v, i) => { const b = boxes[i]; return b && b.k === 'w' && b.swap !== undefined ? r[b.swap] : v; });
+    return gradeCard(plain, r) || gradeCard(plain, turned);
+  }
   return boxes.every((b, i) => {
     const v = r[i];
     if (b.k === 'w') return typeof v === 'string' && writeRight(v, b.a);

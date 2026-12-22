@@ -57,12 +57,12 @@ const T = {};
 // the same label among names that begin with the same letter
 T['K-921'] = { items: D.SETS.flatMap((s) => s.slice(0, 2).map((a) => ({ q: 'Où est la même étiquette ?', lead: { html: `<span style="display:block;padding:3px 4px">${tag(a)}</span>`, key: a }, r: { w: a, html: tag(a) }, x: s.filter((b) => b !== a).map((b) => ({ w: b, html: tag(b) })) }))) };
 // tu or vous
-const TUV = [{ w: 'tu', html: K.pic('d:head-malo', 54), under: 'tu' }, { w: 'vous', html: K.pic('d:gens-1', 54), under: 'vous' }];
+const TUV = [{ w: 'tu', get html() { return K.pic('d:head-malo', 54); }, under: 'tu' }, { w: 'vous', get html() { return K.pic('d:gens-1', 54); }, under: 'vous' }];
 T['K-922'] = { items: [['tu', D.TU], ['vous', D.VOUS]].flatMap(([r, l]) => l.map((o) => ({ q: o.say.replace('Que dis-tu ?', 'Lui dis-tu « tu » ou « vous » ?'), lead: o.pic, r, signs: TUV }))) };
 // a rule kept or not
 T['K-923'] = { items: [['oui', D.BONNE], ['non', D.MAUVAISE]].flatMap(([r, l]) => l.map((id) => ({ q: 'Que font les enfants ? Est-ce qu’ils respectent la règle ?', lead: 's:' + id, r, signs: [{ w: 'oui', html: K.thumb(true, 46) }, { w: 'non', html: K.thumb(false, 46) }] }))) };
 T['K-903'] = { items: D.BRUITS.map((b) => ({ q: `Ferme les yeux et écoute : « ${b.say} » Qu’est-ce qui fait ce bruit ?`, r: [b.w, b.pic], x: pics(D.BRUITS.filter((o) => o.g !== b.g && o.kind === b.kind)) })) };
-const VOIX = ['chuchoter', 'parler', 'crier'].map((id) => ({ w: id, html: K.pic('d:voix-' + id, 54), under: id }));
+const VOIX = ['chuchoter', 'parler', 'crier'].map((id) => ({ w: id, get html() { return K.pic('d:voix-' + id, 54); }, under: id }));
 T['K-930'] = { cols: 1, items: VOIX.flatMap((v) => D.VOIX[v.w].map(([p, say]) => ({ q: say + ' Quelle voix faut-il ?', lead: D.P(p), r: v.w, signs: VOIX }))) };
 // syllables
 T['K-904'] = { items: D.LONGS.map((l, i) => ({ q: 'Quel est le mot le plus long : {N} ?', r: [l.w, l.pic], x: pics([D.COURTS[i % D.COURTS.length], D.MOYENS[i % D.MOYENS.length]]) })) };
@@ -73,7 +73,7 @@ T['K-111'] = { items: Object.values(D.FINALE).map((l) => l.split(',')).filter((l
 T['K-912'] = { items: D.SYL.map((s) => ({ q: `Dis « ${s.w} ». Enlève « ${s.gone.replace(/-/g, '')} » ${s.at === 'fin' ? 'à la fin' : 'au début'}. Que reste-t-il : {N} ?`, lead: s.pic, r: s.r, x: D.SYLX.filter((o) => o[1] !== s.r[1] && !(s.r[0] === 'gant' && o[0] === 'main')) })) };
 // verbs, noises of words
 T['K-935'] = { items: D.VERBES.map((v) => ({ q: v.say.replace(/^.*?! /, ''), r: v.r, x: v.x })) };
-T['K-113'] = { cols: 1, items: ['joie', 'tristesse', 'colere', 'peur'].flatMap((e) => X.MOMENTS[e].slice(4).map(([say, p]) => ({ q: say + ' Que ressent l’enfant ?', lead: p[1], r: X.E[e][0], signs: ['joie', 'tristesse', 'colere', 'peur'].map((o) => ({ w: X.E[o][0], html: K.pic(X.E[o][1], 48) })) }))) };
+T['K-113'] = { cols: 1, items: ['joie', 'tristesse', 'colere', 'peur'].flatMap((e) => X.MOMENTS[e].slice(4).map(([say, p]) => ({ q: say + ' Que ressent l’enfant ?', lead: p[1], r: X.E[e][0], signs: ['joie', 'tristesse', 'colere', 'peur'].map((o) => ({ w: X.E[o][0], get html() { return K.pic(X.E[o][1], 48); } })) }))) };
 const F = (o) => D.RIMEF.includes(o[0]);
 T['K-910'] = { items: D.RIMES.map((v) => ({ q: `Écoute : « ${v.v[0]} ${v.v[1]} » Quel mot va à la fin et rime avec « ${v.lead[0]} » : {N} ?`, lead: v.lead[1], r: v.ans, x: D.RIMES.filter((o) => o.r !== v.r && F(o.ans) === F(v.ans)).map((o) => o.ans).concat(D.RIMEX[F(v.ans) ? 'f' : 'm']) })) };
 T['K-914'] = { items: D.TROIS.flatMap((t) => t.slice(0, 2).map((a) => ({ q: `Écoute bien et répète : « ${a} ». Entoure son image.`, r: D.w(a), x: t.filter((o) => o !== a).map(D.w) }))) };
@@ -81,7 +81,7 @@ T['K-914'] = { items: D.TROIS.flatMap((t) => t.slice(0, 2).map((a) => ({ q: `Éc
 const cur = (s) => `<span style="display:block;padding:0 4px 9px">${K.cur(s, 22)}</span>`;
 T['K-115'] = { font: true, items: D.ECRITURES.mots.map(([m, x]) => ({ q: `Voici le mot « ${m} ». Où est-il écrit en cursive ?`, lead: { html: tag(m), key: m }, r: { w: m, html: cur(m) }, x: x.map((o) => ({ w: o, html: cur(o) })) })) };
 // where the sound is
-const PLACE = [{ w: 'au début', html: FA.place('debut', 60), under: 'au début' }, { w: 'à la fin', html: FA.place('fin', 60), under: 'à la fin' }], long = (s) => (s === 'ch' ? 'ch' : D.LONGSON[s] || s);
+const PLACE = [{ w: 'au début', get html() { return FA.place('debut', 60); }, under: 'au début' }, { w: 'à la fin', get html() { return FA.place('fin', 60); }, under: 'à la fin' }], long = (s) => (s === 'ch' ? 'ch' : D.LONGSON[s] || s);
 // as many sounds at the end as at the start, and consonants that can be held on both sides: the kind of sound does not give the answer away
 const DEB = { lune: 'l', moto: 'm', sac: 's', vélo: 'v', fée: 'f', roue: 'r', nez: 'n', souris: 's', chat: 'ch', mouton: 'm', lapin: 'l' }, FIN = { bus: 's', vase: 'z', bol: 'l', four: 'r', tasse: 's', poule: 'l', vache: 'ch', luge: 'j', rose: 'z', cerf: 'r', chaise: 'z' };
 const ou = (w, s, r) => ({ q: `Dis « ${w} » lentement. Où entends-tu « ${long(s)} » ?`, lead: D.P(w), r, signs: PLACE });
@@ -97,25 +97,25 @@ const WHO = ['il', 'elle', 'ils', 'elles'], says = (w, a) => maj(w) + ' ' + (/s$
 T['K-120'] = { cols: 1, items: Object.keys(FA.HOLD).filter((a) => !/dor/.test(FA.HOLD[a].one)).flatMap((a) => WHO.map((w) => ({ q: `Écoute la phrase : « ${says(w, a)}. » De qui parle-t-on ?`, r: [w, `s:qui-${w}-${a}`], x: WHO.filter((o) => o !== w).map((o) => [o, `s:qui-${o}-${a}`]) }))) };
 // the parts of a book
 const VUES = { couverture: ['la couverture', 'Où voit-on la couverture, avec le titre ?'], quatrieme: ['quatrième de couverture', 'Où voit-on l’arrière du livre, la quatrième de couverture ?'], dos: ['le dos', 'Où voit-on le dos du livre, celui que l’on voit sur l’étagère ?'], pages: ['les pages', 'Où voit-on les pages du livre ouvert ?'] };
-T['K-925'] = { cols: 1, items: X.ALBUMS.slice(0, 5).flatMap((c) => Object.keys(VUES).map((v) => { const f = (id) => ({ w: VUES[id][0], html: FA.livre(id, c, 100, 120) }); return { q: `Voici le livre « ${c.title} ». ${VUES[v][1]}`, r: f(v), part: v, x: Object.keys(VUES).filter((o) => o !== v).map(f) }; })) };
+T['K-925'] = { cols: 1, items: X.ALBUMS.slice(0, 5).flatMap((c) => Object.keys(VUES).map((v) => { const f = (id) => ({ w: VUES[id][0], get html() { return FA.livre(id, c, 100, 120); } }); return { q: `Voici le livre « ${c.title} ». ${VUES[v][1]}`, r: f(v), part: v, x: Object.keys(VUES).filter((o) => o !== v).map(f) }; })) };
 // tales
 T['K-121'] = { items: X.OBJETS.map((o) => ({ q: o.say, lead: o.lead, r: o.r, x: o.x })) };
 T['K-940'] = { cols: 2, items: X.PREVOIR.filter((a) => a.lv < 3).map((a) => ({ q: a.say, r: a.r, x: a.x })) };
 // (three words at most: an answer of four words counts as a sentence of its own, build-checks.js saOf, and could stand in one form only)
-const QUI = { loup: 'le loup', paille: 'cochon de paille', briques: 'cochon de briques' }, ACT = Object.keys(QUI).map((id) => ({ w: QUI[id], html: K.pic('d:actor-' + id, 58) }));
+const QUI = { loup: 'le loup', paille: 'cochon de paille', briques: 'cochon de briques' }, ACT = Object.keys(QUI).map((id) => ({ w: QUI[id], get html() { return K.pic('d:actor-' + id, 58); } }));
 T['K-944'] = { cols: 1, items: Object.keys(QUI).flatMap((id) => X.REPLIQUES[id].flat().map((s) => ({ q: `Dans « Les Trois Petits Cochons », qui dit : « ${s} » ?`, r: QUI[id], signs: ACT }))) };
-const DEUX = [{ w: 'Petit Chaperon rouge', html: K.pic('d:rouge-1', 54) }, { w: 'sept chevreaux', html: K.pic('farm animals/goat', 54) }];
+const DEUX = [{ w: 'Petit Chaperon rouge', get html() { return K.pic('d:rouge-1', 54); } }, { w: 'sept chevreaux', get html() { return K.pic('farm animals/goat', 54); } }];
 T['K-943'] = { items: ['C', 'V'].flatMap((c, i) => X.COMPARER.filter((o) => o.in === c).map((o) => ({ q: `${maj(o.w)} : dans quel conte ? Le Petit Chaperon rouge, ou Le Loup et les sept chevreaux ?`, lead: o.pic, r: DEUX[i].w, signs: DEUX }))) };
 // writing around us
 const PAS = { pieton: ['stop'], stop: ['pieton'], farine: ['lait'], lait: ['farine'], sortie: ['ascenseur', 'metro', 'velo'], metro: ['pieton', 'velo', 'stop'], velo: ['pieton'], ascenseur: ['sortie'] };
 const EC = X.AUTOUR.map(([id, say]) => ({ id, say, r: [FA.wrName(id), 'd:wr-' + id] }));
 T['K-905'] = { items: EC.map((e) => ({ q: e.say, r: e.r, x: EC.filter((o) => o !== e && !(PAS[e.id] || []).includes(o.id)).map((o) => o.r) })) };
-const GEN = [['album', 'une histoire', 'conte'], ['poesie', 'une poésie', 'poesie'], ['documentaire', 'un documentaire', 'documentaire']], GS = GEN.map(([, w, d]) => ({ w, html: K.pic('d:txt-' + d, 56), under: w }));
+const GEN = [['album', 'une histoire', 'conte'], ['poesie', 'une poésie', 'poesie'], ['documentaire', 'un documentaire', 'documentaire']], GS = GEN.map(([, w, d]) => ({ w, get html() { return K.pic('d:txt-' + d, 56); }, under: w }));
 T['K-938'] = { cols: 1, items: GEN.flatMap(([id, w]) => X.EXTRAITS[id].map((s) => ({ q: `Écoute : ${s} Qu’est-ce que c’est ?`, r: w, signs: GS }))) };
 // the displays of the classroom, texts by their look, for whom one writes (what fits nearly as well is never offered beside the answer)
 const BADT = { prenoms: ['alphabet', 'services'], alphabet: ['prenoms', 'boites'], services: ['prenoms'], calendrier: ['meteo'], meteo: ['calendrier'], boites: ['alphabet'] }, tool = (id) => [FA.TOOL[id].w, 'd:tool-' + id];
 T['K-123'] = { items: Object.keys(X.OUTILS).flatMap((id) => X.OUTILS[id].map((s) => ({ q: s + ' Où trouves-tu la réponse ?', r: tool(id), x: Object.keys(X.OUTILS).filter((o) => o !== id && !BADT[id].includes(o)).map(tool) }))) };
-const ENV = ['carte', 'message', 'affiche'].map((id) => ({ w: X.ENVOIW[id], html: K.pic('d:txt-' + id, 56), under: X.ENVOIW[id] }));
+const ENV = ['carte', 'message', 'affiche'].map((id) => ({ w: X.ENVOIW[id], get html() { return K.pic('d:txt-' + id, 56); }, under: X.ENVOIW[id] }));
 T['K-739'] = { cols: 1, items: ['carte', 'message', 'affiche'].flatMap((id) => X.ENVOI[id].map((s) => ({ q: s + ` ${id === 'carte' && s.startsWith('Awa') ? 'Qu’écrit-elle' : 'Que faut-il écrire'} ?`, r: X.ENVOIW[id], signs: ENV }))) };
 // first words
 // (no misspelt word is ever shown to a child of five: one wrong word has the same first letter, the other another first letter and the same end)
@@ -123,7 +123,7 @@ const ECRIT = { vélo: 'vase moto', moto: 'mare vélo', lama: 'lune papa', béb�
 T['K-125'] = { items: D.MOTS2.concat(D.MOTS3).map(([m]) => ({ q: `Dis « ${m} » lentement. Où est écrit « ${m} » ?`, lead: D.P(m), r: { w: m, html: tag(m) }, x: ECRIT[m].split(' ').map((o) => ({ w: o, html: tag(o) })) })) };
 const CONS = ['l', 'm', 'r', 't', 'b', 'v', 'n', 's', 'p', 'd'], VOYL = ['a', 'i', 'o', 'u', 'é'], CLOSE = { b: 'pdvm', d: 'tbn', p: 'btd', t: 'dp', m: 'nb', n: 'mdl', v: 'fb', l: 'rn', r: 'l', s: 'zc', c: 'sgk', j: 's', é: 'i', o: 'u', u: 'oi', i: 'éu', a: 'é' };
 T['K-837'] = { items: D.MOTS2.concat(D.MOTS3).map(([m], i) => { const at = m.length > 4 ? 2 : i % 2 ? 1 : 2, c = m[at], set = VOYL.concat('e').includes(c) ? VOYL : CONS; return c === 'e' ? null : { q: `Dis « ${m} » lentement. Quelle lettre manque ?`, lead: { html: `<span style="display:block;padding:3px 4px">${tag(m.slice(0, at) + '_' + m.slice(at + 1))}</span>`, key: m }, r: { w: c, html: tag(c) }, x: set.filter((o) => o !== c && !(CLOSE[c] || '').includes(o) && !m.includes(o)).map((o) => ({ w: o, html: tag(o) })) }; }).filter(Boolean) };
-T['K-951'] = { cols: 1, items: X.LECTEURS.map((g) => { const f = (i) => ({ w: X.ALBUMS[i].title, html: FA.cover(X.ALBUMS[i], 100, 128) }); return { q: g.say + ' Quel livre choisit-on ?', lead: 'd:head-' + g.who, r: f(g.r), x: g.x.map(f) }; }) };
+T['K-951'] = { cols: 1, items: X.LECTEURS.map((g) => { const f = (i) => ({ w: X.ALBUMS[i].title, get html() { return FA.cover(X.ALBUMS[i], 100, 128); } }); return { q: g.say + ' Quel livre choisit-on ?', lead: 'd:head-' + g.who, r: f(g.r), x: g.x.map(f) }; }) };
 
 const entry = (id, def) => ({ chain(spec) {
   const own = typeof spec.checkPage === 'function' ? spec.checkPage : null;

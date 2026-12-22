@@ -60,8 +60,8 @@ const beertelt = {
       };
     }
     if (lv === 2) {
-      const n = 4, sg = N.signsOf(n, ctx, 'telt2'), at = N.spots(n, 4, ctx, 'telt2'), back = N.no(ctx) % n;
-      const L = N.many(n, (i) => { const a = R.int(1, 7), g = [0, 1, 2, 3, 4, 5].map((x) => a + x); if (i === back) g.reverse(); const m = at[i] + 1, bad = N.until(() => { const x = R.int(1, 15); return g.includes(x) || [g[m] - 1, g[m] + 1].includes(x) ? null : x; }, 'fout'), l = g.slice(); l[m] = bad; return { g, l, m, a }; }, (x) => x.a, 'telt2');
+      const n = 4, sg = N.signsOf(n, ctx, 'telt2'), at = N.walk([0, 1, 2, 3, 4, 5], n, ctx, 'telt2', 1), back = N.no(ctx) % n;
+      const L = N.many(n, (i) => { const a = R.int(1, 7), g = [0, 1, 2, 3, 4, 5].map((x) => a + x); if (i === back) g.reverse(); const m = at[i], bad = N.until(() => { const x = R.int(1, 15); return g.includes(x) || [g[m] - 1, g[m] + 1].includes(x) ? null : x; }, 'fout'), l = g.slice(); l[m] = bad; return { g, l, m, a }; }, (x) => x.a, 'telt2');
       return {
         html: N.rows(L.map((x, i) => ({ sign: sg[i], opts: x.l.map((v, j) => N.nOpt(v, j === x.m, 0.72)), need: 1 })), { avail: 660 }),
         say: ['In elke rij ligt één kaartje verkeerd. Tel de rij en omcirkel het kaartje dat niet klopt.', `Bij de rij met ${N.SIGNW[sg[back]]} telt Beer terug.`],
@@ -103,7 +103,7 @@ const kloptdat = {
         return { a, b, claim, good };
       }, (x) => `${x.a}/${x.b}`, 'klopt');
       const line2 = (x, d) => (w, h) => { const s = lv === 1 ? 56 : 42, step = lv === 1 ? 74 : Math.min(66, Math.floor((w - 50) / 6)), tight = 46; let pa = step, pb = step; if (lv === 2) { if (x.a === x.b) { if (R.next() < 0.5) pb = tight; else pa = tight; } else if (x.a > x.b) { pa = tight; pb = Math.min(74, Math.floor((w - 56) / Math.max(1, x.b - 1))); } else { pb = tight; pa = Math.min(74, Math.floor((w - 56) / Math.max(1, x.a - 1))); } } return N.colm([A.spread(dp(d), x.a, w, pa, s), A.spread(dp(d), x.b, w, pb, s)], lv === 1 ? 14 : 12); };
-      const zin = { even: 'Er liggen er boven en onder evenveel.', meer: 'Boven liggen er meer.', minder: 'Boven liggen er minder.' };
+      const zin = { even: 'Boven en onder liggen er evenveel.', meer: 'Boven liggen er meer.', minder: 'Boven liggen er minder.' };
       return {
         html: N.rows(L.map((x, i) => ({ sign: sg[i], lead: line2(x, D[i]), opts: N.thumbs(x.good) })), { avail: 676, leadW: 390 }),
         say: N.zeg(sg, L.map((x) => `Beer zegt: ‘${zin[x.claim]}’ Klopt dat?`)), key: N.zeg(sg, L.map((x) => `boven ${x.a}, onder ${x.b}: ${x.good ? 'dat klopt, duim omhoog' : 'dat klopt niet, duim omlaag'}`)), meta: { rij: L.map((x, i) => `${D[i]}:${x.a}/${x.b}:${x.claim}`) },
@@ -212,7 +212,7 @@ const SPUL = [['furniture/bed', 'bed', 'bed'], ['kitchen tools/bowl', 'kom', 'ko
 const HET = ['bed', 'cakeje'], art = (w) => (w === 'laarzen' ? 'Welke laarzen' : HET.includes(w) ? `Welk ${w}` : `Welke ${w}`);
 const MAAT = ['kleine', 'middelste', 'grote'], SC = [0.46, 0.7, 1];
 const pizza = (n, px, o = {}) => { const c = px / 2, r = c - 3; let b = circ(c, c, r, { f: '#F2C76B', c: '#A9743F', w: 4 }) + circ(c, c, r * 0.82, { f: '#F7DD8E', c: '#D98C3A', w: 1.4 }); for (const [a, q] of [[0.4, 0.5], [1.2, 0.6], [2.0, 0.45], [2.8, 0.62], [3.6, 0.5], [4.4, 0.62], [5.2, 0.48], [6.0, 0.62]]) b += circ(c + Math.cos(a) * r * q, c + Math.sin(a) * r * q, r * 0.1, { f: '#D9483B', c: '#A8342A', w: 1.2 }); for (let i = 0; i < n; i++) { const a = (i / n) * 2 * Math.PI - Math.PI / 2; b += line(c, c, c + Math.cos(a) * r, c + Math.sin(a) * r, { c: '#FFFFFF', w: 6 }) + line(c, c, c + Math.cos(a) * r, c + Math.sin(a) * r, { c: '#6B4A24', w: 2 }); } return svg(px, px, b, `data-nlg-parts="${n}"`); };
-const GROEI = [['Als jij groeit, worden je schoenen te klein.', true], ['Als jij groeit, worden je schoenen te groot.', false], ['Als er meer kinderen komen eten, heb je meer borden nodig.', true], ['Als er meer kinderen komen eten, heb je minder borden nodig.', false], ['Een grote deur past in een heel klein poppenhuis.', false], ['Een groot dier heeft meer plek nodig om te slapen dan een klein dier.', true], ['Een baby past in de jas van papa. De jas is dan veel te groot.', true], ['Als je meer pannenkoeken bakt, heb je minder melk nodig.', false], ['Als je een grotere toren bouwt, heb je meer blokken nodig.', true], ['Een lange slang past in een kleiner doosje dan een korte slang.', false]];
+const GROEI = [['Als jij groeit, worden je schoenen te klein.', true], ['Als jij groeit, worden je schoenen te groot.', false], ['Als er meer kinderen komen eten, heb je meer borden nodig.', true], ['Als er meer kinderen komen eten, heb je minder borden nodig.', false], ['Een grote deur past in een heel klein poppenhuis.', false], ['Een groot dier heeft meer plek nodig om te slapen dan een klein dier.', true], ['De jas van papa is voor een baby veel te groot.', true], ['Als je meer pannenkoeken bakt, heb je minder melk nodig.', false], ['Als je een grotere toren bouwt, heb je meer blokken nodig.', true], ['Een groot konijn heeft een kleiner hok nodig dan een klein konijn.', false]];
 const groeit = {
   mode: 'groeit', title: 'Groot, groter: groeit alles mee?',
   need: 'Schoenen, jassen en mutsen van een pop, een kind en een volwassene.',
@@ -230,7 +230,7 @@ const groeit = {
       const n = 4, sg = N.signsOf(n, ctx, 'groeit' + lv), at = N.spots(n, k.length, ctx, 'groeit' + lv), z = lv === 1 ? N.yesNo(4, ctx, 'groei1').map((x) => (x ? 0 : 2)) : R.shuffle([0, 1, 2, R.int(0, 2)]);
       return {
         html: lijn + N.rows(S.map(([p, w0], i) => ({ sign: sg[i], lead: (w, h) => stand(dp0, z[i], w, h), opts: N.seat(z[i], R.shuffle(k.filter((q) => q !== z[i])), at[i]).map((q) => ({ w: `${MAAT[q]} ${w0}`, right: q === z[i], html: (w, h) => stand(p, q, Math.min(w, 118), h) })) })), { avail: 560, leadW: 122 }),
-        say: N.zeg(sg, S.map(([, w0], i) => `Hier staat de ${MAAT[z[i]]} ${dn}. ${art(w0)} ${w0 === 'laarzen' ? 'passen' : 'past'} daarbij?`)), key: N.zeg(sg, S.map(([, w0], i) => `${w0 === 'laarzen' ? 'de' : HET.includes(w0) ? 'het' : 'de'} ${MAAT[z[i]]} ${w0}`)), meta: { dier: dn, rij: S.map(([, w0], i) => w0 + z[i]) },
+        say: N.zeg(sg, S.map(([, w0], i) => `Hier staat ${dn === 'konijn' ? 'het' : 'de'} ${MAAT[z[i]]} ${dn}. ${art(w0)} ${w0 === 'laarzen' ? 'passen' : 'past'} daarbij?`)), key: N.zeg(sg, S.map(([, w0], i) => `${w0 === 'laarzen' ? 'de' : HET.includes(w0) ? 'het' : 'de'} ${MAAT[z[i]]} ${w0}`)), meta: { dier: dn, rij: S.map(([, w0], i) => w0 + z[i]) },
       };
     }
     const sg = N.signsOf(5, ctx, 'groeit3'), at = N.spots(3, 3, ctx, 'groeit3'), z = R.shuffle([0, 1, 2]).slice(0, 2), most = R.next() < 0.5, PZ = [2, 4, 8], pr = most ? 2 : 8, ok = N.yesNo(2, ctx, 'groeit3'), Z = ok.map((o, i) => N.walk(GROEI.filter((g) => g[1] === o), 2, ctx, 'groei3z' + o)[i]);
@@ -238,7 +238,7 @@ const groeit = {
       html: lijn + N.rows(z.map((q, i) => ({ sign: sg[i], lead: (w, h) => stand(S[i][0], q, w, h), opts: N.seat(q, R.shuffle(k.filter((x) => x !== q)), at[i]).map((x) => ({ w: `${MAAT[x]} ${dn}`, right: x === q, html: (w, h) => stand(dp0, x, Math.min(w, 110), h) })) })).concat([{ sign: sg[2], lead: (w, h) => N.colm([A.num(1, 40), N.kid(R.int(0, 30), h - 50)], 0), opts: N.seat(pr, R.shuffle(PZ.filter((x) => x !== pr)), at[2]).map((x) => ({ w: `pizza in ${x} stukken`, right: x === pr, html: (w, h) => pizza(x, Math.min(w, h, 112)) })) }]), { avail: 348, leadW: 116 })
         + N.rows(Z.map((g, i) => ({ sign: sg[3 + i], lead: (w, h) => N.beer(Math.min(h, 80)), opts: N.thumbs(g[1]) })), { avail: 194, leadW: 200, first: 3 }),
       say: N.zeg(sg, z.map((q, i) => `Van wie ${S[i][1] === 'laarzen' ? 'zijn deze laarzen' : `is ${HET.includes(S[i][1]) ? 'dit' : 'deze'} ${S[i][1]}`}?`).concat([`Elke pizza is eerlijk verdeeld. Je krijgt één stuk. Bij welke pizza krijg je het ${most ? 'grootste' : 'kleinste'} stuk?`]).concat(Z.map((g) => `Beer zegt: ‘${g[0]}’ Klopt dat?`))),
-      key: N.zeg(sg, z.map((q) => `van de ${MAAT[q]} ${dn}`).concat([`de pizza in ${pr} stukken`]).concat(Z.map((g) => (g[1] ? 'dat klopt, duim omhoog' : 'dat klopt niet, duim omlaag')))), meta: { dier: dn, rij: z.map((q, i) => S[i][1] + q), pizza: String(pr), zin: Z.map((g) => g[0]) },
+      key: N.zeg(sg, z.map((q) => `van ${dn === 'konijn' ? 'het' : 'de'} ${MAAT[q]} ${dn}`).concat([`de pizza in ${pr} stukken`]).concat(Z.map((g) => (g[1] ? 'dat klopt, duim omhoog' : 'dat klopt niet, duim omlaag')))), meta: { dier: dn, rij: z.map((q, i) => S[i][1] + q), pizza: String(pr), zin: Z.map((g) => g[0]) },
     };
   },
 };
@@ -267,7 +267,7 @@ const recept = {
     if (lv === 1) {
       const n = 3, sg = N.signsOf(n, ctx, 'rec1'), G0 = N.walk(GERECHT, n, ctx, 'rec1', 1), at = N.spots(n, 3, ctx, 'rec1'), v = R.shuffle([1, 2, R.int(2, 3)]);
       const Q = G0.map((x, i) => ({ g: x, k: x[3][(N.no(ctx) + i) % 3], v: v[i] }));
-      const wr = (q) => (q === 1 ? [1, 3] : q === 2 ? [2, 3] : [3, 5]);
+      const wr = (q) => (q === 1 ? [1, 3] : q === 2 ? [2, 3] : [3, R.pick([5, 7])]);
       return {
         html: N.rows(Q.map((x, i) => ({ sign: sg[i], lead: (w, h) => N.colm([N.flex([x.g[2](84), ings(x.k, x.v, { per: 3, s: 38 })], 10), N.flex([x.g[2](70), x.g[2](70)], 8, `border-top:2px dashed ${T.teal};padding-top:12px;width:${w - 10}px`)], 12), opts: N.seat(2 * x.v, R.shuffle(wr(x.v)), at[i]).map((q) => ({ w: String(q), right: q === 2 * x.v, html: (w, h) => ings(x.k, q, { per: 2, s: 36 }) })) })), { avail: 680, leadW: 234 }),
         say: N.zeg(sg, Q.map((x) => `Voor één ${x.g[0]} heb je ${tw[x.v]} ${x.v === 1 ? ING[x.k][0] : ING[x.k][1]} nodig. Hoeveel voor twee ${x.g[1]}?`)), key: N.zeg(sg, Q.map((x) => `${2 * x.v} ${ING[x.k][1]} (${x.v} en ${x.v})`)), need: { 1: recept.need }, meta: { rij: Q.map((x) => x.g[0] + x.k + x.v) },
@@ -279,10 +279,10 @@ const recept = {
     // the last row: how many of the dish can be made
     const back = lv === 3 ? ks.find((k) => am[k] === 3) || ks[0] : null, times = R.int(1, 3), L = Q.filter(Boolean).map(([k, t]) => ({ k, t, z: am[k] * t }));
     const bad = R.next() < 0.5, who = N.walk(NAMES, 1, ctx, 'rec')[0], kk = ks.find((k) => am[k] > 1) || ks[0];
-    const wrong = (x) => { const c = [...new Set([am[x.k], x.z + 1, x.z - 1, x.z + 2, am[x.k] + x.t].filter((q) => q > 0 && q !== x.z && q <= 9))]; return R.shuffle(c).slice(0, 2); };
+    const wrong = (x) => { const c = [...new Set([am[x.k], x.z + 1, x.z - 1, x.z + 2, am[x.k] + x.t].filter((q) => q > 0 && q !== x.z && q <= 9))]; const k = R.shuffle(c.filter((q) => q < x.z)), g = R.shuffle(c.filter((q) => q > x.z)), w = R.int(0, 2); return w === 0 && g.length > 1 ? g.slice(0, 2) : w === 2 && k.length > 1 ? k.slice(0, 2) : [k[0], g[0]].filter((q) => q !== undefined).concat(k.slice(1), g.slice(1)).slice(0, 2); };
     const list = L.map((x, i) => ({ sign: sg[i], lead: (w, h) => N.flex(Array.from({ length: x.t }, () => G[2](x.t === 3 ? 62 : 80)), 6), opts: N.seat(x.z, wrong(x), at[i]).map((q) => ({ w: String(q), right: q === x.z, html: (w, h) => (lv === 2 ? ings(x.k, q, { per: q > 6 ? 4 : 3, s: q > 6 ? 26 : 34 }) : N.flex([A.num(q, 66), ings(x.k, 1, { s: 38 })], 2)) })) }));
     if (lv === 3) list.push({ sign: sg[3], lead: (w, h) => ings(back, am[back] * times, { per: 5, s: 34 }), opts: N.seat(times, [1, 2, 3].filter((q) => q !== times), at[3]).map((q) => ({ w: String(q), right: q === times, html: (w, h) => N.flex(Array.from({ length: q }, () => N.box(G[2](q === 3 ? 34 : 48), q === 3 ? 34 : 48, 50)), 2) })) });
-    else list.push({ sign: sg[3], lead: (w, h) => N.flex([G[2](70), G[2](70), ings(kk, bad ? am[kk] : 2 * am[kk], { per: 3, s: 24 })], 5), opts: N.thumbs(!bad) });
+    else list.push({ sign: sg[3], lead: (w, h) => N.flex([G[2](60), G[2](60), ings(kk, bad ? am[kk] : 2 * am[kk], { per: 3, s: 24 })], 5), opts: N.thumbs(!bad) });
     const g = (k, q) => `${q} ${q === 1 ? ING[k][0] : ING[k][1]}`;
     return {
       html: kaart + N.rows(list, { avail: 560, leadW: 218 }),

@@ -14,7 +14,7 @@ const byType = {
   },
   'K:beginning-sounds': {
     'K-535': T('« Dites les deux mots et écoutez le tout début. Si c’est le même son, entourez la coche. Si ce n’est pas le même, entourez la croix. »',
-      'Dites « moto, main » en faisant durer le début : mmm. Demandez : « Est-ce que ma bouche fait la même chose ? » Puis « moto, lune ». Faites la première case ensemble.',
+      'Dites « farine, fumée » en faisant durer le début : fff. Demandez : « Est-ce que ma bouche fait la même chose ? » Puis « farine, lune ». Faites la première case ensemble.',
       'Dites vous-même les deux mots à l’élève en allongeant le premier son. Il regarde votre bouche avant de répondre.'),
   },
   'K:story-sequencing': {
@@ -100,7 +100,7 @@ const byType = {
   },
   'K:rhyme': {
     'K-352': T('« Dites les deux mots et écoutez la fin. Si la fin est la même, ils riment : entourez la coche. Sinon, entourez la croix. »',
-      'Dites « souris, tapis », puis « souris, lapin ». La classe lève la main quand ça rime. Faites la première case ensemble.',
+      'Dites « matin, jardin », puis « matin, cheval ». La classe lève la main quand ça rime. Faites la première case ensemble.',
       'Dites les deux mots à l’élève en appuyant sur la fin. Il répète seulement la fin des deux mots et compare.'),
     'K-232': T('« Dites le nom de chaque image. Reliez les deux images dont les noms finissent pareil : ils riment. »',
       'Nommez toutes les images avec la classe. Prenez la première à gauche et essayez-la avec chaque image de droite, à voix haute, jusqu’à trouver la rime.',
@@ -142,7 +142,7 @@ const byType = {
   'K:sound-position': {
     'K-226': T('« Dites le nom de l’image. Quelle lettre écrit-on à la fin de ce mot ? Écrivez-la dans la case. »',
       'Dites les noms des images avec la classe. Faites la première ensemble : écrivez le mot au tableau, un élève entoure la dernière lettre.',
-      'Dites le mot en faisant durer la fin. Si la dernière lettre ne s’entend pas, comme le t de chat, montrez-la à l’élève sur le mot écrit.'),
+      'Dites le mot en faisant durer la fin : « ourssss ». Quelle lettre fait ce bruit ? L’élève la cherche sur l’alphabet de la classe, puis il l’écrit.'),
   },
   'K:same-syllable': {
     'K-111': T('« Dites le mot de la première image. Un autre mot a la même syllabe, au même endroit. Entourez son image. »',
@@ -244,7 +244,7 @@ const byType = {
   '1:articles': {
     'G1-292': T('« Il n’y a pas d’image ici. Lisez chaque mot et dites-le avec un, puis avec une. Écrivez-le dans la bonne colonne. »',
       'Dites « un chaise, une chaise » : la classe entend ce qui va. Lisez ensemble les mots de la feuille, puis placez le premier.',
-      'L’élève essaie aussi avec « petit » ou « petite » : une petite pomme. Il barre chaque mot dès qu’il est rangé.'),
+      'L’élève essaie aussi avec « petit » ou « petite » : une petite chaise. Il barre chaque mot dès qu’il est rangé.'),
   },
   '1:story-sequencing': {
     'G1-400': T('« Regardez les trois images de l’histoire. Qu’est-ce qui va se passer après ? Cherchez la suite dans les images du dessous et entourez-la. »',

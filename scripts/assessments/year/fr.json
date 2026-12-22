@@ -2534,6 +2534,636 @@
    ]
   },
   {
+   "id": "year-2-literacy-end",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "evaluations-francais-ce1",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "fr2-lit-reviser-les-sons",
+     "lesson": "2:one-sound-several-spellings#e-ferme-e-ouvert",
+     "n": 2,
+     "title": "[é] ou [è] : é, er, ez ; è, ê, ai, ei, et",
+     "type": "G2-051",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:spelling-rules#c-cedille-g-ge-gu",
+       "n": 7,
+       "title": "c ou ç, g, ge ou gu ?",
+       "type": "G2-052"
+      },
+      {
+       "lesson": "2:spelling-rules#m-devant-m-b-p",
+       "n": 5,
+       "title": "m devant m, b, p",
+       "type": "G2-315"
+      },
+      {
+       "lesson": "2:spelling-rules#s-ou-ss",
+       "n": 6,
+       "title": "Poison ou poisson : s ou ss ?",
+       "type": "G2-326"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-phrase-et-ponctuation",
+     "lesson": "2:sentence-types#les-trois-types-de-phrases",
+     "n": 3,
+     "title": "Je raconte, je demande, j’ordonne : les types de phrases",
+     "type": "G2-062",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:sentence-boundaries#majuscule-et-point",
+       "n": 1,
+       "title": "Où commence la phrase ? Où finit-elle ?",
+       "type": "G2-274"
+      },
+      {
+       "lesson": "2:question-words#ecrire-une-question",
+       "n": 4,
+       "title": "J’écris une question : qui, que, où, quand, comment, pourquoi",
+       "type": "G2-356"
+      },
+      {
+       "lesson": "2:negative-exclamative#forme-negative-et-exclamative",
+       "n": 5,
+       "title": "Forme négative, forme exclamative",
+       "type": "G2-054"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-lire-et-comprendre-des-recits",
+     "lesson": "2:read-and-answer#lecture-et-questions",
+     "n": 2,
+     "title": "Je lis et je réponds aux questions",
+     "type": "G2-254",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:pronouns#de-qui-parle-t-on",
+       "n": 3,
+       "title": "Il, elle, ils, elles : de qui parle-t-on ?",
+       "type": "G2-353"
+      },
+      {
+       "lesson": "2:questions-on-and-between-lines#ecrit-ou-a-deviner",
+       "n": 4,
+       "title": "C’est écrit ou c’est à deviner ?",
+       "type": "G2-714"
+      },
+      {
+       "lesson": "2:hard-words-detective#un-mot-difficile",
+       "n": 6,
+       "title": "J’enquête sur un mot difficile",
+       "type": "G2-712"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-classes-de-mots",
+     "lesson": "2:word-classes#nom-verbe-adjectif",
+     "n": 1,
+     "title": "Nom, verbe, adjectif",
+     "type": "G2-275",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:capitals-special-names#nom-commun-nom-propre",
+       "n": 2,
+       "title": "Nom commun, nom propre",
+       "type": "G2-726"
+      },
+      {
+       "lesson": "2:articles-definite-indefinite#les-determinants",
+       "n": 3,
+       "title": "Le, un, mon, ce, trois : les déterminants",
+       "type": "G2-639"
+      },
+      {
+       "lesson": "2:pronouns#son-sa-leur",
+       "n": 4,
+       "title": "Son, sa ou leur ?",
+       "type": "G2-354"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-verbe-au-present",
+     "lesson": "2:verb-forms#la-bonne-terminaison",
+     "n": 5,
+     "title": "J’écris la bonne terminaison dans la phrase",
+     "type": "G2-337",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:verb-forms#etre-et-avoir-au-present",
+       "n": 4,
+       "title": "Être et avoir au présent",
+       "type": "G2-336"
+      },
+      {
+       "lesson": "3:subject#groupe-sujet-et-verbe",
+       "n": 6,
+       "title": "Qui est-ce qui ? Le groupe sujet et le verbe",
+       "type": "G3-661"
+      },
+      {
+       "lesson": "3:subject-verb-agreement#l-accord-du-verbe",
+       "n": 7,
+       "title": "Le chien aboie, les chiens aboient",
+       "type": "G2-056"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-accords-groupe-nominal",
+     "lesson": "2:noun-group-agreement#la-chaine-d-accords",
+     "n": 5,
+     "title": "La chaîne d’accords complète",
+     "type": "G2-057",
+     "rank": null,
+     "placed": "The whole chain of agreement (determiner, noun, adjective) is the goal of the end of CE1.",
+     "alts": [
+      {
+       "lesson": "2:noun-group-agreement#le-feminin",
+       "n": 1,
+       "title": "Un cousin blond, une cousine blonde : le féminin",
+       "type": "G2-057"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-familles-prefixes-suffixes",
+     "lesson": "2:root-words#le-radical-commun",
+     "n": 1,
+     "title": "Le radical commun d’une famille",
+     "type": "G2-375",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:compound-words#les-suffixes",
+       "n": 3,
+       "title": "Les suffixes : -ier, -ette, -iste, -ière",
+       "type": "G2-316"
+      },
+      {
+       "lesson": "2:prefixes#le-prefixe-du-contraire",
+       "n": 4,
+       "title": "Le préfixe qui dit le contraire : in-, im-, mal-, dé-",
+       "type": "G2-320"
+      },
+      {
+       "lesson": "2:prefixes#re-pre-sur",
+       "n": 5,
+       "title": "re-, pré-, sur- : un préfixe change le sens",
+       "type": "G2-376"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-futur-et-imparfait",
+     "lesson": "2:change-the-tense#changer-le-temps",
+     "n": 6,
+     "title": "Je change le temps de la phrase",
+     "type": "G2-060",
+     "rank": null,
+     "placed": "Changing the tense of a sentence asks both tenses at once.",
+     "alts": [
+      {
+       "lesson": "2:verb-tenses#futur-verbes-en-er",
+       "n": 4,
+       "title": "Le futur des verbes en -er",
+       "type": "G2-059"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-lire-un-documentaire",
+     "lesson": "2:text-features#titres-et-images",
+     "n": 2,
+     "title": "Les titres et les images m’aident à comprendre",
+     "type": "G2-660",
+     "rank": null,
+     "placed": "Using the headings of a text to find an answer, not only naming the kind of text.",
+     "alts": [
+      {
+       "lesson": "2:steps-in-order#suivre-un-mode-d-emploi",
+       "n": 6,
+       "title": "Je lis et je suis un mode d’emploi",
+       "type": "G2-740"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-le-sens-des-mots",
+     "lesson": "3:dictionary-glossary#chercher-dans-le-dictionnaire",
+     "n": 7,
+     "title": "Je cherche un mot dans le dictionnaire",
+     "type": "G3-772",
+     "rank": null,
+     "placed": "Finding a word in the dictionary is the goal of the end of CE1 (programme 2024).",
+     "alts": [
+      {
+       "lesson": "2:synonyms#les-synonymes",
+       "n": 1,
+       "title": "Les synonymes",
+       "type": "G2-358"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-passe-compose",
+     "lesson": "2:verb-tenses#un-temps-en-deux-mots",
+     "n": 1,
+     "title": "Le passé composé : un temps en deux mots",
+     "type": "G2-059",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:verb-tenses#j-ai-ete-j-ai-eu",
+       "n": 2,
+       "title": "J’ai été, j’ai eu : être et avoir au passé composé",
+       "type": "G2-059"
+      },
+      {
+       "lesson": "2:change-the-tense#du-present-au-passe-compose",
+       "n": 3,
+       "title": "Du présent au passé composé",
+       "type": "G2-060"
+      }
+     ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fr2-lit-cursive-et-copie",
+     "lesson": "2:cursive-writing#majuscules-cursives",
+     "reason": "Handwriting is seen every day in the notebooks at the end of CE1; reading a first name in cursive is a task of the beginning of the year."
+    },
+    {
+     "unit": "fr2-lit-ecrire-a-partir-d-images",
+     "lesson": "2:retell-with-starters#d-abord-ensuite-enfin",
+     "reason": "The writing of a text is judged in the unit check with its rubric; a card alone says little about it, and eleven parts are enough."
+    },
+    {
+     "unit": "fr2-lit-contes-fables-poesie",
+     "lesson": "2:fairy-tale-features#il-etait-une-fois",
+     "reason": "The first and last words of a tale are not a goal of the end of CE1; reading aloud is heard in the unit check."
+    },
+    {
+     "unit": "fr2-lit-ecrire-et-parler-pour-quelqu-un",
+     "lesson": "2:friendly-letter#ecrire-une-lettre",
+     "reason": "The parts of a letter are not a goal of the end of CE1; the written story is judged in the unit check with its rubric."
+    }
+   ]
+  },
+  {
+   "id": "year-2-literacy-middle",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "evaluations-francais-ce1",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "fr2-lit-reviser-les-sons",
+     "lesson": "2:spelling-rules#c-cedille-g-ge-gu",
+     "n": 7,
+     "title": "c ou ç, g, ge ou gu ?",
+     "type": "G2-052",
+     "rank": null,
+     "placed": "c, g and their neighbours are the spelling rules of the first half of the year; é and è are asked at its end.",
+     "alts": [
+      {
+       "lesson": "2:spelling-rules#m-devant-m-b-p",
+       "n": 5,
+       "title": "m devant m, b, p",
+       "type": "G2-315"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-phrase-et-ponctuation",
+     "lesson": "2:question-words#ecrire-une-question",
+     "n": 4,
+     "title": "J’écris une question : qui, que, où, quand, comment, pourquoi",
+     "type": "G2-356",
+     "rank": null,
+     "placed": "Finding the question that goes with an answer; the types of sentences are asked at the end of the year.",
+     "alts": [
+      {
+       "lesson": "2:negative-exclamative#forme-negative-et-exclamative",
+       "n": 5,
+       "title": "Forme négative, forme exclamative",
+       "type": "G2-054"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-lire-et-comprendre-des-recits",
+     "lesson": "2:pronouns#de-qui-parle-t-on",
+     "n": 3,
+     "title": "Il, elle, ils, elles : de qui parle-t-on ?",
+     "type": "G2-353",
+     "rank": null,
+     "placed": "Who is he, who are they: the pronoun is what stops readers in the middle of CE1; questions on a text are asked at the end of the year.",
+     "alts": [
+      {
+       "lesson": "2:questions-on-and-between-lines#ecrit-ou-a-deviner",
+       "n": 4,
+       "title": "C’est écrit ou c’est à deviner ?",
+       "type": "G2-714"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-classes-de-mots",
+     "lesson": "2:articles-definite-indefinite#les-determinants",
+     "n": 3,
+     "title": "Le, un, mon, ce, trois : les déterminants",
+     "type": "G2-639",
+     "rank": null,
+     "placed": "Choosing the determiner; noun, verb and adjective are asked at the end of the year.",
+     "alts": [
+      {
+       "lesson": "2:capitals-special-names#nom-commun-nom-propre",
+       "n": 2,
+       "title": "Nom commun, nom propre",
+       "type": "G2-726"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-cursive-et-copie",
+     "lesson": "2:copy-correctly#copier-par-groupes-de-mots",
+     "n": 3,
+     "title": "Je copie par groupes de mots",
+     "type": "G2-642",
+     "rank": null,
+     "placed": "Finding the copy without a mistake.",
+     "alts": [
+      {
+       "lesson": "2:fair-copy#recopier-un-texte",
+       "n": 4,
+       "title": "Je recopie un texte et je le présente bien",
+       "type": "G2-919"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-verbe-au-present",
+     "lesson": "2:verb-forms#etre-et-avoir-au-present",
+     "n": 4,
+     "title": "Être et avoir au présent",
+     "type": "G2-336",
+     "rank": null,
+     "placed": "Être and avoir come back in every text; the endings of the verbs in -er are asked at the end of the year.",
+     "alts": [
+      {
+       "lesson": "3:subject#groupe-sujet-et-verbe",
+       "n": 6,
+       "title": "Qui est-ce qui ? Le groupe sujet et le verbe",
+       "type": "G3-661"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-accords-groupe-nominal",
+     "lesson": "2:noun-group-agreement#le-feminin",
+     "n": 1,
+     "title": "Un cousin blond, une cousine blonde : le féminin",
+     "type": "G2-057",
+     "rank": null,
+     "placed": "The feminine is learnt first; the whole chain of agreement is asked at the end of the year.",
+     "alts": [
+      {
+       "lesson": "2:spelling-rules#pluriel-en-x",
+       "n": 3,
+       "title": "Le pluriel en -x : bateau, bateaux",
+       "type": "G2-328"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 124,
+    "of": 248,
+    "units": [
+     {
+      "unit": "fr2-lit-reviser-les-sons",
+      "lastDay": 19
+     },
+     {
+      "unit": "fr2-lit-phrase-et-ponctuation",
+      "lastDay": 34
+     },
+     {
+      "unit": "fr2-lit-lire-et-comprendre-des-recits",
+      "lastDay": 51
+     },
+     {
+      "unit": "fr2-lit-classes-de-mots",
+      "lastDay": 68
+     },
+     {
+      "unit": "fr2-lit-cursive-et-copie",
+      "lastDay": 79
+     },
+     {
+      "unit": "fr2-lit-verbe-au-present",
+      "lastDay": 96
+     },
+     {
+      "unit": "fr2-lit-accords-groupe-nominal",
+      "lastDay": 113
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-literacy-beginning",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "evaluations-francais-ce1",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "fr1-lit-cursive-et-copie",
+     "lesson": "2:cursive-writing#minuscules-cursives",
+     "n": 1,
+     "title": "Les minuscules cursives sur les lignes Seyès",
+     "type": "G2-377",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:spaces-between-words#l-espace-entre-les-mots",
+       "n": 5,
+       "title": "Un espace entre les mots",
+       "type": "G1-730"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-lit-sons-c-g-e-oi-eu-z",
+     "lesson": "1:letter-sound-intro#son-eu",
+     "n": 5,
+     "title": "Le son « eu » : eu, œu",
+     "type": "G1-052",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#son-b-ou-d",
+       "n": 6,
+       "title": "b ou d ? Je ne les confonds plus",
+       "type": "G1-051"
+      },
+      {
+       "lesson": "1:silent-final-letters#lettres-finales-muettes",
+       "n": 8,
+       "title": "chat, chaton : la lettre que je n’entends pas",
+       "type": "G1-058"
+      },
+      {
+       "lesson": "2:sentence-types#point-question-exclamation",
+       "n": 9,
+       "title": "Point, point d’interrogation, point d’exclamation",
+       "type": "G2-638"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-lit-sons-in-au-en-ai-c-g-doux",
+     "lesson": "1:accents#les-accents",
+     "n": 11,
+     "title": "Accent aigu, accent grave, accent circonflexe",
+     "type": "G1-059",
+     "rank": null,
+     "placed": "The accents are what the first weeks of CE1 (é, è, ê) build on."
+    },
+    {
+     "unit": "fr1-lit-nom-determinant-accords",
+     "lesson": "1:agreement-chain#la-chaine-d-accords",
+     "n": 6,
+     "title": "La chaîne d’accords : un petit chat, les petits chats",
+     "type": "G1-057",
+     "rank": null,
+     "placed": "The plural of determiner, adjective and noun: the first agreement of the CE1 year builds on it."
+    },
+    {
+     "unit": "fr1-lit-sons-er-gn-ill-ail-ien",
+     "lesson": "1:dictation#dictee-de-mots",
+     "n": 12,
+     "title": "Écrire des mots sous la dictée",
+     "type": "G1-053",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#son-ail-eil-euil",
+       "n": 4,
+       "title": "soleil, travail, feuille : ail, eil, euil, ouil",
+       "type": "G1-052"
+      },
+      {
+       "lesson": "1:digraphs#ou-on-oi",
+       "n": 9,
+       "title": "ou, on ou oi ?",
+       "type": "G1-380"
+      },
+      {
+       "lesson": "1:syllables-split#mots-longs",
+       "n": 10,
+       "title": "Je lis les mots longs syllabe par syllabe",
+       "type": "G1-326"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-lit-comprendre-des-histoires",
+     "lesson": "1:story-key-details#je-retourne-au-texte",
+     "n": 5,
+     "title": "Je retourne au texte pour trouver la réponse",
+     "type": "G1-739",
+     "rank": null,
+     "ruled": "Reading a short story and answering is the first thing a CE1 teacher wants to know."
+    },
+    {
+     "unit": "fr1-lit-lire-des-phrases",
+     "lesson": "1:read-and-follow#vrai-ou-faux",
+     "n": 4,
+     "title": "Vrai ou faux ? Je relis pour vérifier",
+     "type": "G1-341",
+     "rank": null,
+     "ruled": "Reading a sentence alone, on arrival in CE1."
+    },
+    {
+     "unit": "fr1-lit-verbe-et-phrase",
+     "lesson": "1:to-be-and-to-have#etre-au-present",
+     "n": 3,
+     "title": "Le verbe être au présent",
+     "type": "G1-062",
+     "rank": null,
+     "ruled": "The verb être in the present is in every text and is known at the end of CP."
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "fr1-lit-comprendre-des-histoires",
+     "lesson": "1:pronouns#qui-est-il",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fr1-lit-vocabulaire",
+     "lesson": "1:words-by-category#ranger-et-justifier",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fr1-lit-lire-des-phrases",
+     "lesson": "1:read-and-follow#vrai-ou-faux",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fr1-lit-verbe-et-phrase",
+     "lesson": "1:who-does-the-action#le-verbe-change",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fr1-lit-ecrire-ses-textes",
+     "lesson": "1:list-and-note#une-liste-un-mot",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fr1-lit-livres-poesie-parole",
+     "lesson": "2:listen-and-comment#je-m-ecoute-je-progresse",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fr1-lit-bienvenue-au-cp",
+     "lesson": "K:spoken-written-words#lettre-mot-phrase",
+     "reason": "Letter, word, sentence belong to the first days of CP."
+    },
+    {
+     "unit": "fr1-lit-premiers-sons",
+     "lesson": "1:dictation#dictee-de-syllabes",
+     "reason": "Syllables of two letters belong to the first months of CP."
+    },
+    {
+     "unit": "fr1-lit-sons-n-p-t-d-b-on-an",
+     "lesson": "1:letter-sound-intro#son-on",
+     "reason": "The sound « on » is learnt early in CP; two later sounds are asked."
+    }
+   ]
+  },
+  {
    "id": "year-3-math-end",
    "grade": "3",
    "subject": "math",
@@ -3532,6 +4162,176 @@
       "1:silent-final-letters#lettres-finales-muettes"
      ],
      "reason": "[fr-units-1] Reading words is asked in the short text of part 4; the silent letter is the new thing of this unit for reading and spelling."
+    }
+   ]
+  },
+  "year-2-literacy-end": {
+   "drop": [
+    {
+     "unit": "fr2-lit-cursive-et-copie",
+     "lesson": "2:cursive-writing#majuscules-cursives",
+     "reason": "Handwriting is seen every day in the notebooks at the end of CE1; reading a first name in cursive is a task of the beginning of the year."
+    },
+    {
+     "unit": "fr2-lit-ecrire-a-partir-d-images",
+     "lesson": "2:retell-with-starters#d-abord-ensuite-enfin",
+     "reason": "The writing of a text is judged in the unit check with its rubric; a card alone says little about it, and eleven parts are enough."
+    },
+    {
+     "unit": "fr2-lit-contes-fables-poesie",
+     "lesson": "2:fairy-tale-features#il-etait-une-fois",
+     "reason": "The first and last words of a tale are not a goal of the end of CE1; reading aloud is heard in the unit check."
+    },
+    {
+     "unit": "fr2-lit-ecrire-et-parler-pour-quelqu-un",
+     "lesson": "2:friendly-letter#ecrire-une-lettre",
+     "reason": "The parts of a letter are not a goal of the end of CE1; the written story is judged in the unit check with its rubric."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fr2-lit-accords-groupe-nominal",
+     "lessons": [
+      "2:noun-group-agreement#la-chaine-d-accords",
+      "2:noun-group-agreement#le-feminin"
+     ],
+     "reason": "The whole chain of agreement (determiner, noun, adjective) is the goal of the end of CE1."
+    },
+    {
+     "unit": "fr2-lit-futur-et-imparfait",
+     "lessons": [
+      "2:change-the-tense#changer-le-temps",
+      "2:verb-tenses#futur-verbes-en-er"
+     ],
+     "reason": "Changing the tense of a sentence asks both tenses at once."
+    },
+    {
+     "unit": "fr2-lit-le-sens-des-mots",
+     "lessons": [
+      "3:dictionary-glossary#chercher-dans-le-dictionnaire",
+      "2:synonyms#les-synonymes"
+     ],
+     "reason": "Finding a word in the dictionary is the goal of the end of CE1 (programme 2024)."
+    },
+    {
+     "unit": "fr2-lit-lire-un-documentaire",
+     "lessons": [
+      "2:text-features#titres-et-images",
+      "2:steps-in-order#suivre-un-mode-d-emploi"
+     ],
+     "reason": "Using the headings of a text to find an answer, not only naming the kind of text."
+    }
+   ]
+  },
+  "year-2-literacy-middle": {
+   "place": [
+    {
+     "unit": "fr2-lit-reviser-les-sons",
+     "lessons": [
+      "2:spelling-rules#c-cedille-g-ge-gu",
+      "2:spelling-rules#m-devant-m-b-p"
+     ],
+     "reason": "c, g and their neighbours are the spelling rules of the first half of the year; é and è are asked at its end."
+    },
+    {
+     "unit": "fr2-lit-phrase-et-ponctuation",
+     "lessons": [
+      "2:question-words#ecrire-une-question",
+      "2:negative-exclamative#forme-negative-et-exclamative"
+     ],
+     "reason": "Finding the question that goes with an answer; the types of sentences are asked at the end of the year."
+    },
+    {
+     "unit": "fr2-lit-lire-et-comprendre-des-recits",
+     "lessons": [
+      "2:pronouns#de-qui-parle-t-on",
+      "2:questions-on-and-between-lines#ecrit-ou-a-deviner"
+     ],
+     "reason": "Who is he, who are they: the pronoun is what stops readers in the middle of CE1; questions on a text are asked at the end of the year."
+    },
+    {
+     "unit": "fr2-lit-classes-de-mots",
+     "lessons": [
+      "2:articles-definite-indefinite#les-determinants",
+      "2:capitals-special-names#nom-commun-nom-propre"
+     ],
+     "reason": "Choosing the determiner; noun, verb and adjective are asked at the end of the year."
+    },
+    {
+     "unit": "fr2-lit-cursive-et-copie",
+     "lessons": [
+      "2:copy-correctly#copier-par-groupes-de-mots",
+      "2:fair-copy#recopier-un-texte"
+     ],
+     "reason": "Finding the copy without a mistake."
+    },
+    {
+     "unit": "fr2-lit-verbe-au-present",
+     "lessons": [
+      "2:verb-forms#etre-et-avoir-au-present",
+      "3:subject#groupe-sujet-et-verbe"
+     ],
+     "reason": "Être and avoir come back in every text; the endings of the verbs in -er are asked at the end of the year."
+    },
+    {
+     "unit": "fr2-lit-accords-groupe-nominal",
+     "lessons": [
+      "2:noun-group-agreement#le-feminin",
+      "2:spelling-rules#pluriel-en-x"
+     ],
+     "reason": "The feminine is learnt first; the whole chain of agreement is asked at the end of the year."
+    }
+   ]
+  },
+  "year-2-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "fr1-lit-bienvenue-au-cp",
+     "lesson": "K:spoken-written-words#lettre-mot-phrase",
+     "reason": "Letter, word, sentence belong to the first days of CP."
+    },
+    {
+     "unit": "fr1-lit-premiers-sons",
+     "lesson": "1:dictation#dictee-de-syllabes",
+     "reason": "Syllables of two letters belong to the first months of CP."
+    },
+    {
+     "unit": "fr1-lit-sons-n-p-t-d-b-on-an",
+     "lesson": "1:letter-sound-intro#son-on",
+     "reason": "The sound « on » is learnt early in CP; two later sounds are asked."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fr1-lit-comprendre-des-histoires",
+     "lesson": "1:story-key-details#je-retourne-au-texte",
+     "reason": "Reading a short story and answering is the first thing a CE1 teacher wants to know."
+    },
+    {
+     "unit": "fr1-lit-lire-des-phrases",
+     "lesson": "1:read-and-follow#vrai-ou-faux",
+     "reason": "Reading a sentence alone, on arrival in CE1."
+    },
+    {
+     "unit": "fr1-lit-verbe-et-phrase",
+     "lesson": "1:to-be-and-to-have#etre-au-present",
+     "reason": "The verb être in the present is in every text and is known at the end of CP."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fr1-lit-sons-in-au-en-ai-c-g-doux",
+     "lessons": [
+      "1:accents#les-accents"
+     ],
+     "reason": "The accents are what the first weeks of CE1 (é, è, ê) build on."
+    },
+    {
+     "unit": "fr1-lit-nom-determinant-accords",
+     "lessons": [
+      "1:agreement-chain#la-chaine-d-accords"
+     ],
+     "reason": "The plural of determiner, adjective and noun: the first agreement of the CE1 year builds on it."
     }
    ]
   }

@@ -109,11 +109,11 @@ export const CHECK_STRINGS: Record<string, CheckStrings> = {
   },
   no: {
     next: 'Neste', back: 'Tilbake', finish: 'Jeg er ferdig',
-    doneTitle: 'Ferdig!', doneBody: 'Takk. Læreren din ser på arbeidet ditt.', toClass: 'Tilbake til klassen min',
+    doneTitle: 'Ferdig!', doneBody: 'Takk! Nå er du ferdig.', toClass: 'Tilbake',
     hintWrite: 'Trykk på en rute, og skriv.', hintTap: 'Trykk på svaret ditt.',
     erase: 'Visk ut', ok: 'OK', space: 'Mellomrom', partOf: 'Del {n} av {m}',
     loading: 'Et øyeblikk …', error: 'Det virket ikke. Trykk for å prøve igjen.',
-    notOpen: 'Denne kartleggingen er ikke åpen akkurat nå.', askTeacher: 'Spør læreren din.',
+    notOpen: 'Denne kartleggingen er ikke åpen akkurat nå.', askTeacher: 'Si fra til en voksen.',
   },
   fi: {
     next: 'Seuraava', back: 'Takaisin', finish: 'Olen valmis',

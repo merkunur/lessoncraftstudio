@@ -3880,7 +3880,7 @@
     "taught": 65,
     "near": 0,
     "open": 0,
-    "lessons": 101,
+    "lessons": 116,
     "parts": 17,
     "partsTaught": 17
    },
@@ -4341,6 +4341,17 @@
            "title": "Je lis trois fois : de mieux en mieux"
           }
          ]
+        },
+        {
+         "unit": "phrase-ponctuation-types-de-phrases-ce1",
+         "unitTitle": "La phrase : ponctuation, types et formes",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Je raconte, je demande, j’ordonne : les types de phrases"
+          }
+         ]
         }
        ]
       },
@@ -4391,6 +4402,17 @@
            "title": "Un mot que je ne connais pas : que faire ?"
           }
          ]
+        },
+        {
+         "unit": "classes-de-mots-nom-verbe-determinant-adjectif-ce1",
+         "unitTitle": "Les classes de mots",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Il, elle, ils, elles : les pronoms sujets"
+          }
+         ]
         }
        ]
       },
@@ -4431,6 +4453,17 @@
           {
            "n": 5,
            "title": "Mon carnet de lecteur : les livres de l’année"
+          }
+         ]
+        },
+        {
+         "unit": "contes-fables-poesies-lecture-a-voix-haute-ce1",
+         "unitTitle": "Contes, fables, poésies : lire à voix haute",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Mon carnet de lecteur"
           }
          ]
         }
@@ -4634,6 +4667,21 @@
           {
            "n": 6,
            "title": "Des lettres rares : y, x, w et tion"
+          }
+         ]
+        },
+        {
+         "unit": "majuscules-cursives-et-copie-ce1",
+         "unitTitle": "Majuscules cursives et copie",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les majuscules en cursive"
+          },
+          {
+           "n": 2,
+           "title": "Je lis en scripte, j’écris en cursive"
           }
          ]
         }
@@ -4915,6 +4963,17 @@
            "title": "Je relis, je corrige, j’améliore"
           }
          ]
+        },
+        {
+         "unit": "phrase-ponctuation-types-de-phrases-ce1",
+         "unitTitle": "La phrase : ponctuation, types et formes",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Je reconstruis la phrase et je change des mots"
+          }
+         ]
         }
        ]
       }
@@ -5104,6 +5163,25 @@
            "title": "Les synonymes : deux mots pour le même sens"
           }
          ]
+        },
+        {
+         "unit": "synonymes-sens-figure-dictionnaire-ce1",
+         "unitTitle": "Le sens des mots",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les synonymes"
+          },
+          {
+           "n": 2,
+           "title": "Au lieu de « dit »"
+          },
+          {
+           "n": 3,
+           "title": "Les contraires, à ne pas confondre avec les synonymes"
+          }
+         ]
         }
        ]
       },
@@ -5198,6 +5276,36 @@
            "title": "Dictée muette : j’écris le nom de l’image"
           }
          ]
+        },
+        {
+         "unit": "un-son-plusieurs-ecritures-ce1",
+         "unitTitle": "Bien lire et bien écrire : un son, plusieurs écritures",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "m devant m, b, p"
+          },
+          {
+           "n": 6,
+           "title": "Poison ou poisson : s ou ss ?"
+          },
+          {
+           "n": 7,
+           "title": "c ou ç, g, ge ou gu ?"
+          }
+         ]
+        },
+        {
+         "unit": "accords-dans-le-groupe-nominal-ce1",
+         "unitTitle": "Le groupe nominal et ses accords",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Le pluriel en -x : bateau, bateaux"
+          }
+         ]
         }
        ]
       }
@@ -5271,6 +5379,29 @@
            "title": "Il pleut. Il ne pleut pas. Quelle pluie !"
           }
          ]
+        },
+        {
+         "unit": "phrase-ponctuation-types-de-phrases-ce1",
+         "unitTitle": "La phrase : ponctuation, types et formes",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Où commence la phrase ? Où finit-elle ?"
+          },
+          {
+           "n": 2,
+           "title": "Le bon signe à la fin : point ou point d’interrogation ?"
+          },
+          {
+           "n": 3,
+           "title": "Je raconte, je demande, j’ordonne : les types de phrases"
+          },
+          {
+           "n": 6,
+           "title": "Je reconstruis la phrase et je change des mots"
+          }
+         ]
         }
        ]
       },
@@ -5327,6 +5458,1038 @@
           {
            "n": 4,
            "title": "Le verbe avoir au présent"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "francais-ce1",
+   "slug": "attendus-francais-ce1",
+   "status": "pilot",
+   "mode": "parts",
+   "partBy": "domain",
+   "registry": "fr",
+   "framework": "programme-2024-francais-cycle2",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme de français du cycle 2",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2024",
+   "officialDocument": "https://www.education.gouv.fr/bo/2024/Hebdo41/MENE2415135A",
+   "grade": "2",
+   "gradeLabel": "CE1",
+   "subject": "ela",
+   "title": "Attendus de CE1 en français : le programme 2024 avec nos leçons",
+   "metaTitle": "Attendus CE1 en français : programme 2024 et leçons",
+   "metaDescription": "Les attendus de CE1 en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons.",
+   "counts": {
+    "objectives": 60,
+    "taught": 52,
+    "near": 0,
+    "open": 0,
+    "lessons": 97,
+    "parts": 17,
+    "partsTaught": 17
+   },
+   "groups": [
+    {
+     "title": "Lecture",
+     "items": [
+      {
+       "code": "",
+       "title": "Identifier les mots de manière de plus en plus aisée",
+       "key": "part-lecture-identifier-les-mots-de-maniere-de-plus-en-plus-aisee",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "lire-et-construire-des-phrases-cp",
+         "unitTitle": "Lire et construire des phrases",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Je lis un mot écrit en cursive"
+          }
+         ]
+        },
+        {
+         "unit": "un-son-plusieurs-ecritures-ce1",
+         "unitTitle": "Bien lire et bien écrire : un son, plusieurs écritures",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "ou, ch, an : je retrouve un son du CP dans des phrases"
+          },
+          {
+           "n": 2,
+           "title": "[é] ou [è] : é, er, ez ; è, ê, ai, ei, et"
+          },
+          {
+           "n": 3,
+           "title": "[o] et [in] : o, au, eau ; in, ain, ein, im"
+          },
+          {
+           "n": 4,
+           "title": "ail ou aille, eil ou eille ?"
+          }
+         ]
+        },
+        {
+         "unit": "contes-fables-poesies-lecture-a-voix-haute-ce1",
+         "unitTitle": "Contes, fables, poésies : lire à voix haute",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Mots éclair : je lis d’un coup d’œil"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Lire à voix haute",
+       "key": "part-lecture-lire-a-voix-haute",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "contes-fables-poesies-lecture-a-voix-haute-ce1",
+         "unitTitle": "Contes, fables, poésies : lire à voix haute",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Je lis par groupes de souffle"
+          },
+          {
+           "n": 6,
+           "title": "Lire à deux : lecture répétée"
+          },
+          {
+           "n": 7,
+           "title": "Je mets le ton : une scène à deux voix"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Comprendre un texte",
+       "key": "part-lecture-comprendre-un-texte",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "lire-et-comprendre-un-recit-ce1",
+         "unitTitle": "Lire et comprendre un récit",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Je lis et je réponds aux questions"
+          },
+          {
+           "n": 3,
+           "title": "Il, elle, ils, elles : de qui parle-t-on ?"
+          },
+          {
+           "n": 4,
+           "title": "C’est écrit ou c’est à deviner ?"
+          },
+          {
+           "n": 5,
+           "title": "Vrai, faux ou on ne sait pas ? Je prouve ma réponse"
+          },
+          {
+           "n": 6,
+           "title": "J’enquête sur un mot difficile"
+          },
+          {
+           "n": 7,
+           "title": "Trois petits textes à compléter"
+          }
+         ]
+        },
+        {
+         "unit": "classes-de-mots-nom-verbe-determinant-adjectif-ce1",
+         "unitTitle": "Les classes de mots",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Son, sa ou leur ?"
+          }
+         ]
+        },
+        {
+         "unit": "lire-un-texte-documentaire-ce1",
+         "unitTitle": "Lire un documentaire et suivre un mode d’emploi",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Les titres et les images m’aident à comprendre"
+          },
+          {
+           "n": 4,
+           "title": "Qui suis-je ? L’animal mystère"
+          },
+          {
+           "n": 6,
+           "title": "Je lis et je suis un mode d’emploi"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Devenir lecteur",
+       "key": "part-lecture-devenir-lecteur",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "contes-fables-poesies-lecture-a-voix-haute-ce1",
+         "unitTitle": "Contes, fables, poésies : lire à voix haute",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Il était une fois : les marques d’un conte"
+          },
+          {
+           "n": 2,
+           "title": "Deux versions d’un même conte"
+          },
+          {
+           "n": 3,
+           "title": "Vers, strophe, rime : lire un poème"
+          },
+          {
+           "n": 9,
+           "title": "Ce livre, un autre livre et moi"
+          }
+         ]
+        },
+        {
+         "unit": "lire-un-texte-documentaire-ce1",
+         "unitTitle": "Lire un documentaire et suivre un mode d’emploi",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Histoire ou documentaire ?"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Écriture",
+     "items": [
+      {
+       "code": "",
+       "title": "Apprendre à écrire en écriture cursive",
+       "key": "part-ecriture-apprendre-a-ecrire-en-ecriture-cursive",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "ecriture-cursive-et-copie-cp",
+         "unitTitle": "Écrire en cursive et copier",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les minuscules cursives sur les lignes Seyès"
+          },
+          {
+           "n": 2,
+           "title": "J’écris les lettres attachées : on, ou, ch"
+          }
+         ]
+        },
+        {
+         "unit": "sons-in-ain-au-eau-en-ai-cp",
+         "unitTitle": "Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 12,
+           "title": "J’attache les lettres : ou, on, ch, br"
+          }
+         ]
+        },
+        {
+         "unit": "lire-et-construire-des-phrases-cp",
+         "unitTitle": "Lire et construire des phrases",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Je lis un mot écrit en cursive"
+          }
+         ]
+        },
+        {
+         "unit": "majuscules-cursives-et-copie-ce1",
+         "unitTitle": "Majuscules cursives et copie",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les majuscules en cursive"
+          },
+          {
+           "n": 2,
+           "title": "Je lis en scripte, j’écris en cursive"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Encoder puis écrire sous dictée",
+       "key": "part-ecriture-encoder-puis-ecrire-sous-dictee",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "un-son-plusieurs-ecritures-ce1",
+         "unitTitle": "Bien lire et bien écrire : un son, plusieurs écritures",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Ma première dictée préparée"
+          }
+         ]
+        },
+        {
+         "unit": "present-etre-avoir-verbes-en-er-ce1",
+         "unitTitle": "Le verbe au présent : être, avoir, les verbes en -er",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Le chien aboie, les chiens aboient"
+          }
+         ]
+        },
+        {
+         "unit": "accords-dans-le-groupe-nominal-ce1",
+         "unitTitle": "Le groupe nominal et ses accords",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Un cousin blond, une cousine blonde : le féminin"
+          },
+          {
+           "n": 2,
+           "title": "La petite poule, les petites poules : le pluriel"
+          },
+          {
+           "n": 4,
+           "title": "J’écris les noms au pluriel dans des phrases"
+          },
+          {
+           "n": 5,
+           "title": "La chaîne d’accords complète"
+          },
+          {
+           "n": 7,
+           "title": "Dictée préparée : je pense aux accords"
+          }
+         ]
+        },
+        {
+         "unit": "passe-compose-ce1",
+         "unitTitle": "Le passé composé",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "La dictée du bout de l’année"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Copier et acquérir des stratégies de copie",
+       "key": "part-ecriture-copier-et-acquerir-des-strategies-de-copie",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "majuscules-cursives-et-copie-ce1",
+         "unitTitle": "Majuscules cursives et copie",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Je copie par groupes de mots"
+          },
+          {
+           "n": 4,
+           "title": "Je recopie un texte et je le présente bien"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Produire des écrits",
+       "key": "part-ecriture-produire-des-ecrits",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "production-d-ecrit-a-partir-d-images-ce1",
+         "unitTitle": "Écrire à partir d’images",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Trois phrases pour une image"
+          },
+          {
+           "n": 2,
+           "title": "À toi d’écrire !"
+          },
+          {
+           "n": 3,
+           "title": "D’abord, ensuite, puis, enfin"
+          },
+          {
+           "n": 4,
+           "title": "Et, mais, parce que : je relie deux idées"
+          },
+          {
+           "n": 5,
+           "title": "Le portrait d’un personnage"
+          },
+          {
+           "n": 6,
+           "title": "Je réécris un texte avec une contrainte"
+          }
+         ]
+        },
+        {
+         "unit": "ecrire-une-lettre-un-recit-parler-ce1",
+         "unitTitle": "Écrire et parler pour quelqu’un",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "J’écris une lettre"
+          },
+          {
+           "n": 2,
+           "title": "J’écris une recette"
+          },
+          {
+           "n": 3,
+           "title": "Je prépare mon récit : personnage, lieu, problème, solution"
+          },
+          {
+           "n": 4,
+           "title": "J’écris mon récit en six phrases"
+          },
+          {
+           "n": 5,
+           "title": "Je relis à voix haute et je corrige mon texte"
+          }
+         ]
+        },
+        {
+         "unit": "indices-et-raisons-ce1",
+         "unitTitle": "Indices et raisonnements",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Trouver 10 différences et les décrire"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Oral",
+     "items": [
+      {
+       "code": "",
+       "title": "Écouter pour comprendre",
+       "key": "part-oral-ecouter-pour-comprendre",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "lire-un-texte-documentaire-ce1",
+         "unitTitle": "Lire un documentaire et suivre un mode d’emploi",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "J’écoute un exposé et je retiens"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Dire pour être compris",
+       "key": "part-oral-dire-pour-etre-compris",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "imparfait-et-futur-ce1",
+         "unitTitle": "Hier, demain : l’imparfait et le futur",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Je raconte hier, je raconte demain"
+          }
+         ]
+        },
+        {
+         "unit": "ecrire-une-lettre-un-recit-parler-ce1",
+         "unitTitle": "Écrire et parler pour quelqu’un",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Mon exposé : je présente un animal"
+          },
+          {
+           "n": 8,
+           "title": "Un point fort, un conseil"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Participer à des échanges",
+       "key": "part-oral-participer-a-des-echanges",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "synonymes-sens-figure-dictionnaire-ce1",
+         "unitTitle": "Le sens des mots",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Familier, courant, soutenu : à qui est-ce que je parle ?"
+          }
+         ]
+        },
+        {
+         "unit": "ecrire-une-lettre-un-recit-parler-ce1",
+         "unitTitle": "Écrire et parler pour quelqu’un",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Les rôles dans un échange"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Vocabulaire",
+     "items": [
+      {
+       "code": "",
+       "title": "Enrichir son vocabulaire dans toutes les disciplines",
+       "key": "part-vocabulaire-enrichir-son-vocabulaire-dans-toutes-les-disciplines",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "familles-de-mots-prefixes-suffixes-ce1",
+         "unitTitle": "Familles de mots, préfixes et suffixes",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le radical commun d’une famille"
+          },
+          {
+           "n": 2,
+           "title": "Mot simple ou mot construit ?"
+          },
+          {
+           "n": 3,
+           "title": "Les suffixes : -ier, -ette, -iste, -ière"
+          },
+          {
+           "n": 4,
+           "title": "Le préfixe qui dit le contraire : in-, im-, mal-, dé-"
+          },
+          {
+           "n": 5,
+           "title": "re-, pré-, sur- : un préfixe change le sens"
+          }
+         ]
+        },
+        {
+         "unit": "synonymes-sens-figure-dictionnaire-ce1",
+         "unitTitle": "Le sens des mots",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Je cherche un mot dans le dictionnaire"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Établir des relations entre les mots",
+       "key": "part-vocabulaire-etablir-des-relations-entre-les-mots",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "familles-de-mots-prefixes-suffixes-ce1",
+         "unitTitle": "Familles de mots, préfixes et suffixes",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le radical commun d’une famille"
+          },
+          {
+           "n": 4,
+           "title": "Le préfixe qui dit le contraire : in-, im-, mal-, dé-"
+          },
+          {
+           "n": 5,
+           "title": "re-, pré-, sur- : un préfixe change le sens"
+          }
+         ]
+        },
+        {
+         "unit": "synonymes-sens-figure-dictionnaire-ce1",
+         "unitTitle": "Le sens des mots",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Du mot général au mot précis : les mots-étiquettes"
+          },
+          {
+           "n": 6,
+           "title": "Donner sa langue au chat : le sens figuré"
+          },
+          {
+           "n": 8,
+           "title": "Familier, courant, soutenu : à qui est-ce que je parle ?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Réemployer le vocabulaire étudié",
+       "key": "part-vocabulaire-reemployer-le-vocabulaire-etudie",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "synonymes-sens-figure-dictionnaire-ce1",
+         "unitTitle": "Le sens des mots",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les synonymes"
+          },
+          {
+           "n": 2,
+           "title": "Au lieu de « dit »"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Mémoriser l’orthographe des mots",
+       "key": "part-vocabulaire-memoriser-l-orthographe-des-mots",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "un-son-plusieurs-ecritures-ce1",
+         "unitTitle": "Bien lire et bien écrire : un son, plusieurs écritures",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "m devant m, b, p"
+          },
+          {
+           "n": 6,
+           "title": "Poison ou poisson : s ou ss ?"
+          },
+          {
+           "n": 7,
+           "title": "c ou ç, g, ge ou gu ?"
+          },
+          {
+           "n": 8,
+           "title": "Ma première dictée préparée"
+          }
+         ]
+        },
+        {
+         "unit": "accords-dans-le-groupe-nominal-ce1",
+         "unitTitle": "Le groupe nominal et ses accords",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Le pluriel en -x : bateau, bateaux"
+          },
+          {
+           "n": 6,
+           "title": "Grand, grande : je trouve la lettre muette"
+          },
+          {
+           "n": 7,
+           "title": "Dictée préparée : je pense aux accords"
+          }
+         ]
+        },
+        {
+         "unit": "familles-de-mots-prefixes-suffixes-ce1",
+         "unitTitle": "Familles de mots, préfixes et suffixes",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "J’apprends mes mots de la semaine"
+          }
+         ]
+        },
+        {
+         "unit": "passe-compose-ce1",
+         "unitTitle": "Le passé composé",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "La dictée du bout de l’année"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Grammaire et orthographe",
+     "items": [
+      {
+       "code": "",
+       "title": "Se repérer dans la phrase simple",
+       "key": "part-grammaire-et-orthographe-se-reperer-dans-la-phrase-simple",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "sons-c-qu-g-oi-eu-z-cp",
+         "unitTitle": "Encore des sons : c, qu, g, è, oi, eu, z",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Point, point d’interrogation, point d’exclamation"
+          }
+         ]
+        },
+        {
+         "unit": "phrase-ponctuation-types-de-phrases-ce1",
+         "unitTitle": "La phrase : ponctuation, types et formes",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Où commence la phrase ? Où finit-elle ?"
+          },
+          {
+           "n": 2,
+           "title": "Le bon signe à la fin : point ou point d’interrogation ?"
+          },
+          {
+           "n": 3,
+           "title": "Je raconte, je demande, j’ordonne : les types de phrases"
+          },
+          {
+           "n": 4,
+           "title": "J’écris une question : qui, que, où, quand, comment, pourquoi"
+          },
+          {
+           "n": 5,
+           "title": "Forme négative, forme exclamative"
+          }
+         ]
+        },
+        {
+         "unit": "lire-et-comprendre-un-recit-ce1",
+         "unitTitle": "Lire et comprendre un récit",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Il, elle, ils, elles : de qui parle-t-on ?"
+          }
+         ]
+        },
+        {
+         "unit": "classes-de-mots-nom-verbe-determinant-adjectif-ce1",
+         "unitTitle": "Les classes de mots",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Nom, verbe, adjectif"
+          },
+          {
+           "n": 2,
+           "title": "Nom commun, nom propre"
+          },
+          {
+           "n": 3,
+           "title": "Le, un, mon, ce, trois : les déterminants"
+          },
+          {
+           "n": 4,
+           "title": "Son, sa ou leur ?"
+          },
+          {
+           "n": 7,
+           "title": "Je classe tous les mots, sans image"
+          }
+         ]
+        },
+        {
+         "unit": "present-etre-avoir-verbes-en-er-ce1",
+         "unitTitle": "Le verbe au présent : être, avoir, les verbes en -er",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je trouve le verbe et son infinitif"
+          },
+          {
+           "n": 3,
+           "title": "Danser, chanter, marcher : le présent des verbes en -er"
+          },
+          {
+           "n": 4,
+           "title": "Être et avoir au présent"
+          },
+          {
+           "n": 5,
+           "title": "J’écris la bonne terminaison dans la phrase"
+          },
+          {
+           "n": 6,
+           "title": "Qui est-ce qui ? Le groupe sujet et le verbe"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Découvrir, comprendre et mettre en œuvre l’orthographe grammaticale",
+       "key": "part-grammaire-et-orthographe-decouvrir-comprendre-et-mettre-en-oeuvre-l-orthographe-grammaticale",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "present-etre-avoir-verbes-en-er-ce1",
+         "unitTitle": "Le verbe au présent : être, avoir, les verbes en -er",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je trouve le verbe et son infinitif"
+          },
+          {
+           "n": 2,
+           "title": "Radical et terminaison : chant-e, chant-ons"
+          },
+          {
+           "n": 3,
+           "title": "Danser, chanter, marcher : le présent des verbes en -er"
+          },
+          {
+           "n": 4,
+           "title": "Être et avoir au présent"
+          },
+          {
+           "n": 5,
+           "title": "J’écris la bonne terminaison dans la phrase"
+          },
+          {
+           "n": 6,
+           "title": "Qui est-ce qui ? Le groupe sujet et le verbe"
+          },
+          {
+           "n": 7,
+           "title": "Le chien aboie, les chiens aboient"
+          }
+         ]
+        },
+        {
+         "unit": "accords-dans-le-groupe-nominal-ce1",
+         "unitTitle": "Le groupe nominal et ses accords",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Un cousin blond, une cousine blonde : le féminin"
+          },
+          {
+           "n": 2,
+           "title": "La petite poule, les petites poules : le pluriel"
+          },
+          {
+           "n": 5,
+           "title": "La chaîne d’accords complète"
+          }
+         ]
+        },
+        {
+         "unit": "imparfait-et-futur-ce1",
+         "unitTitle": "Hier, demain : l’imparfait et le futur",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "L’imparfait des verbes en -er"
+          },
+          {
+           "n": 3,
+           "title": "Être et avoir à l’imparfait"
+          },
+          {
+           "n": 4,
+           "title": "Le futur des verbes en -er"
+          },
+          {
+           "n": 5,
+           "title": "Être et avoir au futur"
+          },
+          {
+           "n": 6,
+           "title": "Je change le temps de la phrase"
+          }
+         ]
+        },
+        {
+         "unit": "passe-compose-ce1",
+         "unitTitle": "Le passé composé",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le passé composé : un temps en deux mots"
+          },
+          {
+           "n": 2,
+           "title": "J’ai été, j’ai eu : être et avoir au passé composé"
+          },
+          {
+           "n": 3,
+           "title": "Du présent au passé composé"
           }
          ]
         }

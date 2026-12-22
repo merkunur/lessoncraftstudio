@@ -114,14 +114,6 @@
      "grade": "K"
     },
     {
-     "unit": "nlk-erbij-en-eraf",
-     "lesson": "K:take-away",
-     "n": 2,
-     "title": "Weghalen in het tienraam",
-     "type": "K-451",
-     "grade": "K"
-    },
-    {
      "unit": "nlk-splitsen",
      "lesson": "K:number-bonds-k",
      "n": 1,
@@ -150,19 +142,11 @@
      ]
     },
     {
-     "unit": "nl1-splitsen-tot-10",
-     "lesson": "1:make-10#splitsen-tot-10",
-     "n": 4,
-     "title": "Maak er 10 van: verliefde harten",
-     "type": "G1-106",
-     "grade": "1"
-    },
-    {
-     "unit": "nl1-verdubbelen-en-halveren",
-     "lesson": "1:near-doubles",
-     "n": 4,
-     "title": "Bijna-dubbelsommen",
-     "type": "G1-449",
+     "unit": "nl1-optellen-aftrekken-tot-10",
+     "lesson": "1:missing-number-equations",
+     "n": 6,
+     "title": "Stipsommen tot 10",
+     "type": "G1-218",
      "grade": "1"
     },
     {
@@ -174,11 +158,21 @@
      "grade": "1",
      "alts": [
       {
-       "lesson": "1:fluency-within-20#rekenen-tot-20-2",
-       "n": 2,
-       "title": "Aftrekken over het tiental",
-       "type": "G1-556"
-      },
+       "lesson": "1:fluency-within-20#rekenen-tot-20-3",
+       "n": 7,
+       "title": "Plus- en minsommen tot 20 uit het hoofd",
+       "type": "G1-216"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-rekenen-tot-20",
+     "lesson": "1:fluency-within-20#rekenen-tot-20-2",
+     "n": 2,
+     "title": "Aftrekken over het tiental",
+     "type": "G1-556",
+     "grade": "1",
+     "alts": [
       {
        "lesson": "1:fluency-within-20#rekenen-tot-20-3",
        "n": 7,
@@ -188,20 +182,12 @@
      ]
     },
     {
-     "unit": "nl2-herhaling-tot-20",
-     "lesson": "1:fluency-within-20#herhaling-tot-20",
-     "n": 1,
-     "title": "Hoofdrekenen tot 20",
-     "type": "G1-208",
-     "grade": "2",
-     "alts": [
-      {
-       "lesson": "1:fluency-within-20#herhaling-tot-20-2",
-       "n": 2,
-       "title": "Kleine som, grote som",
-       "type": "G1-561"
-      }
-     ]
+     "unit": "nl2-lege-getallenlijn",
+     "lesson": "1:mental-math-to-100#lege-getallenlijn",
+     "n": 4,
+     "title": "Hoofdrekenen tot 100",
+     "type": "G1-446",
+     "grade": "2"
     }
    ]
   },
@@ -251,26 +237,10 @@
     },
     {
      "unit": "nl3-getallen-tot-1000",
-     "lesson": "2:expanded-form-digit-value",
-     "n": 3,
-     "title": "Wat is het cijfer waard?",
-     "type": "G2-223",
-     "grade": "3"
-    },
-    {
-     "unit": "nl3-getallen-tot-1000",
      "lesson": "2:compare-order-3-digit",
      "n": 5,
      "title": "Getallen tot 1000 vergelijken en ordenen",
      "type": "G2-219",
-     "grade": "3"
-    },
-    {
-     "unit": "nl3-afronden-en-schatten",
-     "lesson": "2:round-to-ten",
-     "n": 1,
-     "title": "Afronden op tientallen",
-     "type": "G2-221",
      "grade": "3"
     }
    ]
@@ -300,23 +270,21 @@
      "n": 8,
      "title": "De tafel van 10",
      "type": "G3-366",
-     "grade": "2"
-    },
-    {
-     "unit": "nl2-keersommen-en-tafels",
-     "lesson": "3:times-tables#keersommen-en-tafels-3",
-     "n": 10,
-     "title": "De tafel van 3",
-     "type": "G3-367",
-     "grade": "2"
-    },
-    {
-     "unit": "nl2-keersommen-en-tafels",
-     "lesson": "3:times-tables#keersommen-en-tafels-4",
-     "n": 11,
-     "title": "De tafel van 4",
-     "type": "G3-368",
-     "grade": "2"
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "3:times-tables#keersommen-en-tafels-3",
+       "n": 10,
+       "title": "De tafel van 3",
+       "type": "G3-367"
+      },
+      {
+       "lesson": "3:times-tables#keersommen-en-tafels-4",
+       "n": 11,
+       "title": "De tafel van 4",
+       "type": "G3-368"
+      }
+     ]
     },
     {
      "unit": "nl3-de-tafels",
@@ -327,26 +295,26 @@
      "grade": "3",
      "alts": [
       {
-       "lesson": "3:times-tables#de-tafels-9",
-       "n": 10,
-       "title": "Keer tientallen: 4 × 30",
-       "type": "G3-491"
+       "lesson": "3:times-tables#de-tafels-6",
+       "n": 7,
+       "title": "De tafel van 9",
+       "type": "G3-405"
       }
      ]
     },
     {
      "unit": "nl3-de-tafels",
-     "lesson": "3:times-tables#de-tafels-6",
-     "n": 7,
-     "title": "De tafel van 9",
-     "type": "G3-405",
+     "lesson": "3:times-tables#de-tafels-9",
+     "n": 10,
+     "title": "Keer tientallen: 4 × 30",
+     "type": "G3-491",
      "grade": "3",
      "alts": [
       {
-       "lesson": "3:times-tables#de-tafels-9",
-       "n": 10,
-       "title": "Keer tientallen: 4 × 30",
-       "type": "G3-491"
+       "lesson": "3:times-tables#de-tafels-6",
+       "n": 7,
+       "title": "De tafel van 9",
+       "type": "G3-405"
       }
      ]
     },

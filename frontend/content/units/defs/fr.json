@@ -4804,6 +4804,2377 @@
    ]
   },
   {
+   "id": "fr2-lit-reviser-les-sons",
+   "slug": "un-son-plusieurs-ecritures-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Bien lire et bien écrire : un son, plusieurs écritures",
+   "metaTitle": "Orthographe CE1 : un son, plusieurs écritures | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour choisir entre é, er, ez, o, au, eau, s, ss, c, ç, g, ge, écrire m devant m, b, p, faire une dictée.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:digraphs",
+     "id": "2:digraphs#le-son-ou-dans-les-phrases",
+     "types": [
+      "G2-372"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "id": "2:one-sound-several-spellings#e-ferme-e-ouvert",
+     "types": [
+      "G2-051"
+     ],
+     "titles": {
+      "G2-051": "Un son, plusieurs écritures : [é] ou [è]"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "regles-d-orthographe-g2051-efermeeouvert",
+      "regles-d-orthographe-g2051-2-efermeeouvert",
+      "regles-d-orthographe-g2051-3-efermeeouvert",
+      "regles-d-orthographe-g2051-4-efermeeouvert",
+      "regles-d-orthographe-g2051-5-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-6-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-7-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-8-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-9-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-10-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-11-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-12-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-13-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-14-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-15-efermeeouvert"
+     ],
+     "avoid": [
+      "regles-d-orthographe-g2051-2-aileileuil",
+      "regles-d-orthographe-g2051-2-oetin",
+      "regles-d-orthographe-g2051-3-aileileuil",
+      "regles-d-orthographe-g2051-3-oetin",
+      "regles-d-orthographe-g2051-4-aileileuil",
+      "regles-d-orthographe-g2051-4-oetin",
+      "regles-d-orthographe-g2051-5-aileileuil",
+      "regles-d-orthographe-g2051-5-oetin",
+      "regles-d-orthographe-g2051-aileileuil",
+      "regles-d-orthographe-g2051-oetin",
+      "regles-d-orthographe-facile-g2051-10-aileileuil",
+      "regles-d-orthographe-facile-g2051-10-oetin",
+      "regles-d-orthographe-facile-g2051-6-aileileuil",
+      "regles-d-orthographe-facile-g2051-6-oetin",
+      "regles-d-orthographe-facile-g2051-7-aileileuil",
+      "regles-d-orthographe-facile-g2051-7-oetin",
+      "regles-d-orthographe-facile-g2051-8-aileileuil",
+      "regles-d-orthographe-facile-g2051-8-oetin",
+      "regles-d-orthographe-facile-g2051-9-aileileuil",
+      "regles-d-orthographe-facile-g2051-9-oetin",
+      "regles-d-orthographe-difficile-g2051-11-aileileuil",
+      "regles-d-orthographe-difficile-g2051-11-oetin",
+      "regles-d-orthographe-difficile-g2051-12-aileileuil",
+      "regles-d-orthographe-difficile-g2051-12-oetin",
+      "regles-d-orthographe-difficile-g2051-13-aileileuil",
+      "regles-d-orthographe-difficile-g2051-13-oetin",
+      "regles-d-orthographe-difficile-g2051-14-aileileuil",
+      "regles-d-orthographe-difficile-g2051-14-oetin",
+      "regles-d-orthographe-difficile-g2051-15-aileileuil",
+      "regles-d-orthographe-difficile-g2051-15-oetin"
+     ]
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "id": "2:one-sound-several-spellings#o-et-in",
+     "types": [
+      "G2-051"
+     ],
+     "titles": {
+      "G2-051": "Un son, plusieurs écritures : [o] et [in]"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "regles-d-orthographe-g2051-oetin",
+      "regles-d-orthographe-g2051-2-oetin",
+      "regles-d-orthographe-g2051-3-oetin",
+      "regles-d-orthographe-g2051-4-oetin",
+      "regles-d-orthographe-g2051-5-oetin",
+      "regles-d-orthographe-facile-g2051-6-oetin",
+      "regles-d-orthographe-facile-g2051-7-oetin",
+      "regles-d-orthographe-facile-g2051-8-oetin",
+      "regles-d-orthographe-facile-g2051-9-oetin",
+      "regles-d-orthographe-facile-g2051-10-oetin",
+      "regles-d-orthographe-difficile-g2051-11-oetin",
+      "regles-d-orthographe-difficile-g2051-12-oetin",
+      "regles-d-orthographe-difficile-g2051-13-oetin",
+      "regles-d-orthographe-difficile-g2051-14-oetin",
+      "regles-d-orthographe-difficile-g2051-15-oetin"
+     ],
+     "avoid": [
+      "regles-d-orthographe-g2051-2-aileileuil",
+      "regles-d-orthographe-g2051-2-efermeeouvert",
+      "regles-d-orthographe-g2051-3-aileileuil",
+      "regles-d-orthographe-g2051-3-efermeeouvert",
+      "regles-d-orthographe-g2051-4-aileileuil",
+      "regles-d-orthographe-g2051-4-efermeeouvert",
+      "regles-d-orthographe-g2051-5-aileileuil",
+      "regles-d-orthographe-g2051-5-efermeeouvert",
+      "regles-d-orthographe-g2051-aileileuil",
+      "regles-d-orthographe-g2051-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-10-aileileuil",
+      "regles-d-orthographe-facile-g2051-10-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-6-aileileuil",
+      "regles-d-orthographe-facile-g2051-6-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-7-aileileuil",
+      "regles-d-orthographe-facile-g2051-7-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-8-aileileuil",
+      "regles-d-orthographe-facile-g2051-8-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-9-aileileuil",
+      "regles-d-orthographe-facile-g2051-9-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-11-aileileuil",
+      "regles-d-orthographe-difficile-g2051-11-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-12-aileileuil",
+      "regles-d-orthographe-difficile-g2051-12-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-13-aileileuil",
+      "regles-d-orthographe-difficile-g2051-13-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-14-aileileuil",
+      "regles-d-orthographe-difficile-g2051-14-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-15-aileileuil",
+      "regles-d-orthographe-difficile-g2051-15-efermeeouvert"
+     ]
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "id": "2:one-sound-several-spellings#ail-eil-euil",
+     "types": [
+      "G2-051"
+     ],
+     "titles": {
+      "G2-051": "Un son, plusieurs écritures : ail, eil, euil"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "regles-d-orthographe-g2051-aileileuil",
+      "regles-d-orthographe-g2051-2-aileileuil",
+      "regles-d-orthographe-g2051-3-aileileuil",
+      "regles-d-orthographe-g2051-4-aileileuil",
+      "regles-d-orthographe-g2051-5-aileileuil",
+      "regles-d-orthographe-facile-g2051-6-aileileuil",
+      "regles-d-orthographe-facile-g2051-7-aileileuil",
+      "regles-d-orthographe-facile-g2051-8-aileileuil",
+      "regles-d-orthographe-facile-g2051-9-aileileuil",
+      "regles-d-orthographe-facile-g2051-10-aileileuil",
+      "regles-d-orthographe-difficile-g2051-11-aileileuil",
+      "regles-d-orthographe-difficile-g2051-12-aileileuil",
+      "regles-d-orthographe-difficile-g2051-13-aileileuil",
+      "regles-d-orthographe-difficile-g2051-14-aileileuil",
+      "regles-d-orthographe-difficile-g2051-15-aileileuil"
+     ],
+     "avoid": [
+      "regles-d-orthographe-g2051-2-efermeeouvert",
+      "regles-d-orthographe-g2051-2-oetin",
+      "regles-d-orthographe-g2051-3-efermeeouvert",
+      "regles-d-orthographe-g2051-3-oetin",
+      "regles-d-orthographe-g2051-4-efermeeouvert",
+      "regles-d-orthographe-g2051-4-oetin",
+      "regles-d-orthographe-g2051-5-efermeeouvert",
+      "regles-d-orthographe-g2051-5-oetin",
+      "regles-d-orthographe-g2051-efermeeouvert",
+      "regles-d-orthographe-g2051-oetin",
+      "regles-d-orthographe-facile-g2051-10-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-10-oetin",
+      "regles-d-orthographe-facile-g2051-6-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-6-oetin",
+      "regles-d-orthographe-facile-g2051-7-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-7-oetin",
+      "regles-d-orthographe-facile-g2051-8-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-8-oetin",
+      "regles-d-orthographe-facile-g2051-9-efermeeouvert",
+      "regles-d-orthographe-facile-g2051-9-oetin",
+      "regles-d-orthographe-difficile-g2051-11-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-11-oetin",
+      "regles-d-orthographe-difficile-g2051-12-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-12-oetin",
+      "regles-d-orthographe-difficile-g2051-13-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-13-oetin",
+      "regles-d-orthographe-difficile-g2051-14-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-14-oetin",
+      "regles-d-orthographe-difficile-g2051-15-efermeeouvert",
+      "regles-d-orthographe-difficile-g2051-15-oetin"
+     ]
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#m-devant-m-b-p",
+     "types": [
+      "G2-315",
+      "G2-327"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "G2-315": "m devant m, b, p : complète le mot",
+      "G2-327": "m devant m, b, p : écris le mot entier"
+     },
+     "prefer": [
+      "regles-d-orthographe-g2315",
+      "regles-d-orthographe-g2315-2-mdevantmbp",
+      "regles-d-orthographe-g2315-3-mdevantmbp",
+      "regles-d-orthographe-facile-g2315-7",
+      "regles-d-orthographe-facile-g2315-8",
+      "regles-d-orthographe-difficile-g2315-11",
+      "regles-d-orthographe-difficile-g2315-12-mdevantmbp",
+      "regles-d-orthographe-g2327",
+      "regles-d-orthographe-g2327-2",
+      "regles-d-orthographe-g2327-3-mdevantmbp",
+      "regles-d-orthographe-facile-g2327-6",
+      "regles-d-orthographe-facile-g2327-7-mdevantmbp",
+      "regles-d-orthographe-difficile-g2327-9"
+     ]
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#s-ou-ss",
+     "types": [
+      "G2-326",
+      "G2-325"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "G2-326": "s ou ss : trie les mots",
+      "G2-325": "s ou ss : entoure la règle"
+     },
+     "prefer": [
+      "regles-d-orthographe-g2326-3-souss",
+      "regles-d-orthographe-g2326-4-souss",
+      "regles-d-orthographe-facile-g2326-8-souss",
+      "regles-d-orthographe-difficile-g2326-10-souss",
+      "regles-d-orthographe-difficile-g2326-11-souss",
+      "regles-d-orthographe-g2325-5-souss",
+      "regles-d-orthographe-g2325-6-souss",
+      "regles-d-orthographe-facile-g2325-10-souss",
+      "regles-d-orthographe-difficile-g2325-14-souss",
+      "regles-d-orthographe-difficile-g2325-15-souss"
+     ]
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#c-cedille-g-ge-gu",
+     "types": [
+      "G2-052"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:dictation",
+     "id": "2:dictation#dictee-preparee-de-mots",
+     "types": [
+      "G2-053"
+     ],
+     "titles": {
+      "G2-053": "Dictée préparée : les mots"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "dictee-muette-g2053-mots",
+      "dictee-muette-g2053-2-mots",
+      "dictee-muette-g2053-3-mots",
+      "dictee-muette-g2053-4-mots",
+      "dictee-muette-g2053-5-mots",
+      "dictee-muette-facile-g2053-6-mots",
+      "dictee-muette-facile-g2053-7-mots",
+      "dictee-muette-facile-g2053-8-mots",
+      "dictee-muette-facile-g2053-9-mots",
+      "dictee-muette-facile-g2053-10-mots",
+      "dictee-muette-difficile-g2053-11-mots",
+      "dictee-muette-difficile-g2053-12-mots",
+      "dictee-muette-difficile-g2053-13-mots",
+      "dictee-muette-difficile-g2053-14-mots",
+      "dictee-muette-difficile-g2053-15-mots"
+     ],
+     "avoid": [
+      "dictee-muette-g2053-2-accords",
+      "dictee-muette-g2053-2-bilan",
+      "dictee-muette-g2053-3-accords",
+      "dictee-muette-g2053-3-bilan",
+      "dictee-muette-g2053-4-accords",
+      "dictee-muette-g2053-4-bilan",
+      "dictee-muette-g2053-5-accords",
+      "dictee-muette-g2053-5-bilan",
+      "dictee-muette-g2053-accords",
+      "dictee-muette-g2053-bilan",
+      "dictee-muette-facile-g2053-10-accords",
+      "dictee-muette-facile-g2053-10-bilan",
+      "dictee-muette-facile-g2053-6-accords",
+      "dictee-muette-facile-g2053-6-bilan",
+      "dictee-muette-facile-g2053-7-accords",
+      "dictee-muette-facile-g2053-7-bilan",
+      "dictee-muette-facile-g2053-8-accords",
+      "dictee-muette-facile-g2053-8-bilan",
+      "dictee-muette-facile-g2053-9-accords",
+      "dictee-muette-facile-g2053-9-bilan",
+      "dictee-muette-difficile-g2053-11-accords",
+      "dictee-muette-difficile-g2053-11-bilan",
+      "dictee-muette-difficile-g2053-12-accords",
+      "dictee-muette-difficile-g2053-12-bilan",
+      "dictee-muette-difficile-g2053-13-accords",
+      "dictee-muette-difficile-g2053-13-bilan",
+      "dictee-muette-difficile-g2053-14-accords",
+      "dictee-muette-difficile-g2053-14-bilan",
+      "dictee-muette-difficile-g2053-15-accords",
+      "dictee-muette-difficile-g2053-15-bilan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-phrase-et-ponctuation",
+   "slug": "phrase-ponctuation-types-de-phrases-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "La phrase : ponctuation, types et formes",
+   "metaTitle": "Grammaire CE1 : types et formes de phrases | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour ponctuer, reconnaître les trois types de phrases, passer à la forme négative ou exclamative.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:sentence-boundaries",
+     "id": "2:sentence-boundaries#majuscule-et-point",
+     "types": [
+      "G2-274",
+      "G2-307"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "majuscules-et-ponctuation-noel-n-b-2-g2274-4",
+      "majuscules-et-ponctuation-facile-paques-g2274-5",
+      "majuscules-et-ponctuation-facile-noel-n-b-g2307-4"
+     ]
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "id": "2:sentence-boundaries#le-bon-signe-a-la-fin",
+     "types": [
+      "G2-282",
+      "G2-311"
+     ],
+     "tool": null,
+     "activity": "sentence-clinic.fix-it.l-2-1",
+     "avoid": [
+      "majuscules-et-ponctuation-4-juillet-g2282-3",
+      "majuscules-et-ponctuation-paques-nb-g2311-4"
+     ]
+    },
+    {
+     "point": "2:sentence-types",
+     "id": "2:sentence-types#les-trois-types-de-phrases",
+     "types": [
+      "G2-062"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:question-words",
+     "id": "2:question-words#ecrire-une-question",
+     "types": [
+      "G2-356",
+      "G2-357"
+     ],
+     "tool": null,
+     "activity": "wren-question-window.question-words.l-k-1-d"
+    },
+    {
+     "point": "2:negative-exclamative",
+     "id": "2:negative-exclamative#forme-negative-et-exclamative",
+     "types": [
+      "G2-054"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "id": "1:unscramble-sentence#reconstruire-une-phrase",
+     "types": [
+      "G1-283",
+      "G1-302"
+     ],
+     "tool": null,
+     "activity": "sentence-builder.build-a-sentence.l-1-1-j",
+     "prefer": [
+      "phrases-melangees-accessoires-g1283-3",
+      "phrases-melangees-facile-vetements-nb-g1283-2",
+      "phrases-melangees-difficile-autour-de-la-maison-g1283",
+      "phrases-melangees-outils-g1302-3",
+      "phrases-melangees-facile-legumes-nb-g1302-2",
+      "phrases-melangees-difficile-outils-g1302"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-lire-et-comprendre-des-recits",
+   "slug": "lire-et-comprendre-un-recit-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Lire et comprendre un récit",
+   "metaTitle": "Lecture compréhension CE1 : le récit | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour lire un récit, répondre avec le texte, savoir qui est « elle », deviner, élucider un mot.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:predict-and-check",
+     "id": "2:predict-and-check#je-devine-je-verifie",
+     "types": [
+      "G2-711"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "2:read-and-answer#lecture-et-questions",
+     "types": [
+      "G2-254",
+      "G2-270"
+     ],
+     "tool": null,
+     "activity": "marlo-magnifier.trait-evidence.rl-1-3"
+    },
+    {
+     "point": "2:pronouns",
+     "id": "2:pronouns#de-qui-parle-t-on",
+     "types": [
+      "G2-353",
+      "G2-355"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:questions-on-and-between-lines",
+     "id": "2:questions-on-and-between-lines#ecrit-ou-a-deviner",
+     "types": [
+      "G2-714"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:check-statements-against-text",
+     "id": "3:check-statements-against-text#je-prouve-ma-reponse",
+     "types": [
+      "G3-465"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:hard-words-detective",
+     "id": "2:hard-words-detective#un-mot-difficile",
+     "types": [
+      "G2-712"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:cloze-context",
+     "id": "2:cloze-context#texte-a-trous",
+     "types": [
+      "G2-350"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-classes-de-mots",
+   "slug": "classes-de-mots-nom-verbe-determinant-adjectif-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Les classes de mots",
+   "metaTitle": "Grammaire CE1 : les classes de mots | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour reconnaître nom commun, nom propre, déterminant, adjectif, verbe et pronom personnel sujet.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:word-classes",
+     "id": "2:word-classes#nom-verbe-adjectif",
+     "types": [
+      "G2-275",
+      "G2-285"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "nature-des-mots-facile-paques-g2275-5",
+      "nature-des-mots-facile-4-juillet-g2285-3"
+     ]
+    },
+    {
+     "point": "2:capitals-special-names",
+     "id": "2:capitals-special-names#nom-commun-nom-propre",
+     "types": [
+      "G2-726"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:articles-definite-indefinite",
+     "id": "2:articles-definite-indefinite#les-determinants",
+     "types": [
+      "G2-639"
+     ],
+     "tool": "picture-word-wall",
+     "activity": null
+    },
+    {
+     "point": "2:pronouns",
+     "id": "2:pronouns#son-sa-leur",
+     "types": [
+      "G2-354"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:describe-precisely-with-adjectives",
+     "id": "2:describe-precisely-with-adjectives#l-adjectif-precise",
+     "types": [
+      "G2-983"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:pronouns",
+     "id": "1:pronouns#pronoms-personnels-sujets",
+     "types": [
+      "G1-371",
+      "G1-352"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "pronoms-personnels-sujets-g1371",
+      "pronoms-personnels-sujets-g1371-2",
+      "pronoms-personnels-sujets-g1371-3",
+      "pronoms-personnels-sujets-facile-g1371-7",
+      "pronoms-personnels-sujets-difficile-g1371-12",
+      "pronoms-personnels-sujets-g1352",
+      "pronoms-personnels-sujets-g1352-2",
+      "pronoms-personnels-sujets-g1352-3",
+      "pronoms-personnels-sujets-facile-g1352-7",
+      "pronoms-personnels-sujets-difficile-g1352-12"
+     ]
+    },
+    {
+     "point": "2:word-classes",
+     "id": "2:word-classes#je-classe-tous-les-mots",
+     "types": [
+      "G2-286",
+      "G2-287"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "nature-des-mots-paques-g2286-2",
+      "nature-des-mots-4-juillet-g2286-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-cursive-et-copie",
+   "slug": "majuscules-cursives-et-copie-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Majuscules cursives et copie",
+   "metaTitle": "Écriture CE1 : majuscules cursives, copie | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour tracer les majuscules cursives, passer de la scripte à la cursive, copier un texte sans erreur.",
+   "weeks": 8,
+   "lessons": [
+    {
+     "point": "2:cursive-writing",
+     "id": "2:cursive-writing#majuscules-cursives",
+     "types": [
+      "G2-384"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:cursive-writing",
+     "id": "2:cursive-writing#de-la-scripte-a-la-cursive",
+     "types": [
+      "G2-386"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "ecriture-cursive-g2386",
+      "ecriture-cursive-facile-g2386-7"
+     ]
+    },
+    {
+     "point": "2:copy-correctly",
+     "id": "2:copy-correctly#copier-par-groupes-de-mots",
+     "types": [
+      "G2-642"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:fair-copy",
+     "id": "2:fair-copy#recopier-un-texte",
+     "types": [
+      "G2-919"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-verbe-au-present",
+   "slug": "present-etre-avoir-verbes-en-er-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Le verbe au présent : être, avoir, les verbes en -er",
+   "metaTitle": "Conjugaison CE1 : le présent | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour trouver l'infinitif, conjuguer être, avoir et les verbes en -er, accorder le verbe avec le sujet.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#trouver-le-verbe-et-l-infinitif",
+     "types": [
+      "G2-338"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:verb-stem-ending",
+     "id": "2:verb-stem-ending#radical-et-terminaison",
+     "types": [
+      "G2-055"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#present-des-verbes-en-er",
+     "types": [
+      "G2-317",
+      "G2-334"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#etre-et-avoir-au-present",
+     "types": [
+      "G2-336"
+     ],
+     "tool": null,
+     "activity": "vera-verb-match.be-agreement.l-1-1-c"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#la-bonne-terminaison",
+     "types": [
+      "G2-337",
+      "G2-335"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:subject",
+     "id": "3:subject#groupe-sujet-et-verbe",
+     "types": [
+      "G3-661"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:subject-verb-agreement",
+     "id": "3:subject-verb-agreement#l-accord-du-verbe",
+     "types": [
+      "G2-056"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-accords-groupe-nominal",
+   "slug": "accords-dans-le-groupe-nominal-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Le groupe nominal et ses accords",
+   "metaTitle": "Orthographe CE1 : accords du groupe nominal | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour former le féminin et le pluriel, écrire bateaux, accorder déterminant, nom et adjectif.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "2:noun-group-agreement",
+     "id": "2:noun-group-agreement#le-feminin",
+     "types": [
+      "G2-057"
+     ],
+     "titles": {
+      "G2-057": "Les accords : le féminin"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "singulier-et-pluriel-g2057-feminin",
+      "singulier-et-pluriel-g2057-2-feminin",
+      "singulier-et-pluriel-g2057-3-feminin",
+      "singulier-et-pluriel-g2057-4-feminin",
+      "singulier-et-pluriel-g2057-5-feminin",
+      "singulier-et-pluriel-facile-g2057-6-feminin",
+      "singulier-et-pluriel-facile-g2057-7-feminin",
+      "singulier-et-pluriel-facile-g2057-8-feminin",
+      "singulier-et-pluriel-facile-g2057-9-feminin",
+      "singulier-et-pluriel-facile-g2057-10-feminin",
+      "singulier-et-pluriel-difficile-g2057-11-feminin",
+      "singulier-et-pluriel-difficile-g2057-12-feminin",
+      "singulier-et-pluriel-difficile-g2057-13-feminin",
+      "singulier-et-pluriel-difficile-g2057-14-feminin",
+      "singulier-et-pluriel-difficile-g2057-15-feminin"
+     ],
+     "avoid": [
+      "singulier-et-pluriel-g2057-2-chaine",
+      "singulier-et-pluriel-g2057-2-pluriel",
+      "singulier-et-pluriel-g2057-3-chaine",
+      "singulier-et-pluriel-g2057-3-pluriel",
+      "singulier-et-pluriel-g2057-4-chaine",
+      "singulier-et-pluriel-g2057-4-pluriel",
+      "singulier-et-pluriel-g2057-5-chaine",
+      "singulier-et-pluriel-g2057-5-pluriel",
+      "singulier-et-pluriel-g2057-chaine",
+      "singulier-et-pluriel-g2057-pluriel",
+      "singulier-et-pluriel-facile-g2057-10-chaine",
+      "singulier-et-pluriel-facile-g2057-10-pluriel",
+      "singulier-et-pluriel-facile-g2057-6-chaine",
+      "singulier-et-pluriel-facile-g2057-6-pluriel",
+      "singulier-et-pluriel-facile-g2057-7-chaine",
+      "singulier-et-pluriel-facile-g2057-7-pluriel",
+      "singulier-et-pluriel-facile-g2057-8-chaine",
+      "singulier-et-pluriel-facile-g2057-8-pluriel",
+      "singulier-et-pluriel-facile-g2057-9-chaine",
+      "singulier-et-pluriel-facile-g2057-9-pluriel",
+      "singulier-et-pluriel-difficile-g2057-11-chaine",
+      "singulier-et-pluriel-difficile-g2057-11-pluriel",
+      "singulier-et-pluriel-difficile-g2057-12-chaine",
+      "singulier-et-pluriel-difficile-g2057-12-pluriel",
+      "singulier-et-pluriel-difficile-g2057-13-chaine",
+      "singulier-et-pluriel-difficile-g2057-13-pluriel",
+      "singulier-et-pluriel-difficile-g2057-14-chaine",
+      "singulier-et-pluriel-difficile-g2057-14-pluriel",
+      "singulier-et-pluriel-difficile-g2057-15-chaine",
+      "singulier-et-pluriel-difficile-g2057-15-pluriel"
+     ]
+    },
+    {
+     "point": "2:noun-group-agreement",
+     "id": "2:noun-group-agreement#le-pluriel",
+     "types": [
+      "G2-057"
+     ],
+     "titles": {
+      "G2-057": "Les accords : le pluriel"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "singulier-et-pluriel-g2057-pluriel",
+      "singulier-et-pluriel-g2057-2-pluriel",
+      "singulier-et-pluriel-g2057-3-pluriel",
+      "singulier-et-pluriel-g2057-4-pluriel",
+      "singulier-et-pluriel-g2057-5-pluriel",
+      "singulier-et-pluriel-facile-g2057-6-pluriel",
+      "singulier-et-pluriel-facile-g2057-7-pluriel",
+      "singulier-et-pluriel-facile-g2057-8-pluriel",
+      "singulier-et-pluriel-facile-g2057-9-pluriel",
+      "singulier-et-pluriel-facile-g2057-10-pluriel",
+      "singulier-et-pluriel-difficile-g2057-11-pluriel",
+      "singulier-et-pluriel-difficile-g2057-12-pluriel",
+      "singulier-et-pluriel-difficile-g2057-13-pluriel",
+      "singulier-et-pluriel-difficile-g2057-14-pluriel",
+      "singulier-et-pluriel-difficile-g2057-15-pluriel"
+     ],
+     "avoid": [
+      "singulier-et-pluriel-g2057-2-chaine",
+      "singulier-et-pluriel-g2057-2-feminin",
+      "singulier-et-pluriel-g2057-3-chaine",
+      "singulier-et-pluriel-g2057-3-feminin",
+      "singulier-et-pluriel-g2057-4-chaine",
+      "singulier-et-pluriel-g2057-4-feminin",
+      "singulier-et-pluriel-g2057-5-chaine",
+      "singulier-et-pluriel-g2057-5-feminin",
+      "singulier-et-pluriel-g2057-chaine",
+      "singulier-et-pluriel-g2057-feminin",
+      "singulier-et-pluriel-facile-g2057-10-chaine",
+      "singulier-et-pluriel-facile-g2057-10-feminin",
+      "singulier-et-pluriel-facile-g2057-6-chaine",
+      "singulier-et-pluriel-facile-g2057-6-feminin",
+      "singulier-et-pluriel-facile-g2057-7-chaine",
+      "singulier-et-pluriel-facile-g2057-7-feminin",
+      "singulier-et-pluriel-facile-g2057-8-chaine",
+      "singulier-et-pluriel-facile-g2057-8-feminin",
+      "singulier-et-pluriel-facile-g2057-9-chaine",
+      "singulier-et-pluriel-facile-g2057-9-feminin",
+      "singulier-et-pluriel-difficile-g2057-11-chaine",
+      "singulier-et-pluriel-difficile-g2057-11-feminin",
+      "singulier-et-pluriel-difficile-g2057-12-chaine",
+      "singulier-et-pluriel-difficile-g2057-12-feminin",
+      "singulier-et-pluriel-difficile-g2057-13-chaine",
+      "singulier-et-pluriel-difficile-g2057-13-feminin",
+      "singulier-et-pluriel-difficile-g2057-14-chaine",
+      "singulier-et-pluriel-difficile-g2057-14-feminin",
+      "singulier-et-pluriel-difficile-g2057-15-chaine",
+      "singulier-et-pluriel-difficile-g2057-15-feminin"
+     ]
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#pluriel-en-x",
+     "types": [
+      "G2-328"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "G2-328": "Le pluriel en -x : bateau, bateaux"
+     }
+    },
+    {
+     "point": "2:plural-nouns",
+     "id": "2:plural-nouns#le-pluriel-dans-la-phrase",
+     "types": [
+      "G2-349"
+     ],
+     "tool": null,
+     "activity": "daisy-plate-stack.plurals.l-k-1-c"
+    },
+    {
+     "point": "2:noun-group-agreement",
+     "id": "2:noun-group-agreement#la-chaine-d-accords",
+     "types": [
+      "G2-057"
+     ],
+     "titles": {
+      "G2-057": "La chaîne d’accords"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "singulier-et-pluriel-g2057-chaine",
+      "singulier-et-pluriel-g2057-2-chaine",
+      "singulier-et-pluriel-g2057-3-chaine",
+      "singulier-et-pluriel-g2057-4-chaine",
+      "singulier-et-pluriel-g2057-5-chaine",
+      "singulier-et-pluriel-facile-g2057-6-chaine",
+      "singulier-et-pluriel-facile-g2057-7-chaine",
+      "singulier-et-pluriel-facile-g2057-8-chaine",
+      "singulier-et-pluriel-facile-g2057-9-chaine",
+      "singulier-et-pluriel-facile-g2057-10-chaine",
+      "singulier-et-pluriel-difficile-g2057-11-chaine",
+      "singulier-et-pluriel-difficile-g2057-12-chaine",
+      "singulier-et-pluriel-difficile-g2057-13-chaine",
+      "singulier-et-pluriel-difficile-g2057-14-chaine",
+      "singulier-et-pluriel-difficile-g2057-15-chaine"
+     ],
+     "avoid": [
+      "singulier-et-pluriel-g2057-2-feminin",
+      "singulier-et-pluriel-g2057-2-pluriel",
+      "singulier-et-pluriel-g2057-3-feminin",
+      "singulier-et-pluriel-g2057-3-pluriel",
+      "singulier-et-pluriel-g2057-4-feminin",
+      "singulier-et-pluriel-g2057-4-pluriel",
+      "singulier-et-pluriel-g2057-5-feminin",
+      "singulier-et-pluriel-g2057-5-pluriel",
+      "singulier-et-pluriel-g2057-feminin",
+      "singulier-et-pluriel-g2057-pluriel",
+      "singulier-et-pluriel-facile-g2057-10-feminin",
+      "singulier-et-pluriel-facile-g2057-10-pluriel",
+      "singulier-et-pluriel-facile-g2057-6-feminin",
+      "singulier-et-pluriel-facile-g2057-6-pluriel",
+      "singulier-et-pluriel-facile-g2057-7-feminin",
+      "singulier-et-pluriel-facile-g2057-7-pluriel",
+      "singulier-et-pluriel-facile-g2057-8-feminin",
+      "singulier-et-pluriel-facile-g2057-8-pluriel",
+      "singulier-et-pluriel-facile-g2057-9-feminin",
+      "singulier-et-pluriel-facile-g2057-9-pluriel",
+      "singulier-et-pluriel-difficile-g2057-11-feminin",
+      "singulier-et-pluriel-difficile-g2057-11-pluriel",
+      "singulier-et-pluriel-difficile-g2057-12-feminin",
+      "singulier-et-pluriel-difficile-g2057-12-pluriel",
+      "singulier-et-pluriel-difficile-g2057-13-feminin",
+      "singulier-et-pluriel-difficile-g2057-13-pluriel",
+      "singulier-et-pluriel-difficile-g2057-14-feminin",
+      "singulier-et-pluriel-difficile-g2057-14-pluriel",
+      "singulier-et-pluriel-difficile-g2057-15-feminin",
+      "singulier-et-pluriel-difficile-g2057-15-pluriel"
+     ]
+    },
+    {
+     "point": "2:lengthen-to-spell",
+     "id": "2:lengthen-to-spell#la-lettre-muette-a-la-fin",
+     "types": [
+      "G2-643"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:dictation",
+     "id": "2:dictation#dictee-de-phrases",
+     "types": [
+      "G2-053"
+     ],
+     "titles": {
+      "G2-053": "Dictée préparée : les accords"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "dictee-muette-g2053-accords",
+      "dictee-muette-g2053-2-accords",
+      "dictee-muette-g2053-3-accords",
+      "dictee-muette-g2053-4-accords",
+      "dictee-muette-g2053-5-accords",
+      "dictee-muette-facile-g2053-6-accords",
+      "dictee-muette-facile-g2053-7-accords",
+      "dictee-muette-facile-g2053-8-accords",
+      "dictee-muette-facile-g2053-9-accords",
+      "dictee-muette-facile-g2053-10-accords",
+      "dictee-muette-difficile-g2053-11-accords",
+      "dictee-muette-difficile-g2053-12-accords",
+      "dictee-muette-difficile-g2053-13-accords",
+      "dictee-muette-difficile-g2053-14-accords",
+      "dictee-muette-difficile-g2053-15-accords"
+     ],
+     "avoid": [
+      "dictee-muette-g2053-2-bilan",
+      "dictee-muette-g2053-2-mots",
+      "dictee-muette-g2053-3-bilan",
+      "dictee-muette-g2053-3-mots",
+      "dictee-muette-g2053-4-bilan",
+      "dictee-muette-g2053-4-mots",
+      "dictee-muette-g2053-5-bilan",
+      "dictee-muette-g2053-5-mots",
+      "dictee-muette-g2053-bilan",
+      "dictee-muette-g2053-mots",
+      "dictee-muette-facile-g2053-10-bilan",
+      "dictee-muette-facile-g2053-10-mots",
+      "dictee-muette-facile-g2053-6-bilan",
+      "dictee-muette-facile-g2053-6-mots",
+      "dictee-muette-facile-g2053-7-bilan",
+      "dictee-muette-facile-g2053-7-mots",
+      "dictee-muette-facile-g2053-8-bilan",
+      "dictee-muette-facile-g2053-8-mots",
+      "dictee-muette-facile-g2053-9-bilan",
+      "dictee-muette-facile-g2053-9-mots",
+      "dictee-muette-difficile-g2053-11-bilan",
+      "dictee-muette-difficile-g2053-11-mots",
+      "dictee-muette-difficile-g2053-12-bilan",
+      "dictee-muette-difficile-g2053-12-mots",
+      "dictee-muette-difficile-g2053-13-bilan",
+      "dictee-muette-difficile-g2053-13-mots",
+      "dictee-muette-difficile-g2053-14-bilan",
+      "dictee-muette-difficile-g2053-14-mots",
+      "dictee-muette-difficile-g2053-15-bilan",
+      "dictee-muette-difficile-g2053-15-mots"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-ecrire-a-partir-d-images",
+   "slug": "production-d-ecrit-a-partir-d-images-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Écrire à partir d'images",
+   "metaTitle": "Production d'écrit CE1 : décrire, raconter | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour décrire une image, relier ses phrases avec d'abord, ensuite, enfin, réécrire un petit texte.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "2:describe-a-picture",
+     "id": "2:describe-a-picture#trois-phrases-pour-une-image",
+     "types": [
+      "G2-278",
+      "G2-299"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "production-d-ecrit-4-juillet-g2278-100",
+      "production-d-ecrit-noel-n-b-g2278-102",
+      "production-d-ecrit-noel-n-b-2-g2278-103",
+      "production-d-ecrit-paques-nb-g2278-104",
+      "production-d-ecrit-paques-nb-2-g2278-105",
+      "production-d-ecrit-noel-g2278-128",
+      "production-d-ecrit-paques-g2278-137",
+      "production-d-ecrit-saint-valentin-nb-g2278-186",
+      "production-d-ecrit-saint-valentin-nb-2-g2278-187",
+      "production-d-ecrit-facile-4-juillet-g2278",
+      "production-d-ecrit-facile-noel-n-b-g2278-3",
+      "production-d-ecrit-facile-noel-n-b-2-g2278-4",
+      "production-d-ecrit-facile-paques-nb-g2278-5",
+      "production-d-ecrit-facile-paques-nb-2-g2278-6",
+      "production-d-ecrit-facile-noel-g2278-29",
+      "production-d-ecrit-facile-paques-g2278-38",
+      "production-d-ecrit-facile-saint-valentin-nb-g2278-87",
+      "production-d-ecrit-facile-saint-valentin-nb-2-g2278-88",
+      "production-d-ecrit-difficile-4-juillet-g2278-198",
+      "production-d-ecrit-difficile-noel-n-b-g2278-200",
+      "production-d-ecrit-difficile-noel-n-b-2-g2278-201",
+      "production-d-ecrit-difficile-paques-nb-g2278-202",
+      "production-d-ecrit-difficile-paques-nb-2-g2278-203",
+      "production-d-ecrit-difficile-noel-g2278-226",
+      "production-d-ecrit-difficile-paques-g2278-235",
+      "production-d-ecrit-difficile-saint-valentin-nb-g2278-284",
+      "production-d-ecrit-difficile-saint-valentin-nb-2-g2278-285",
+      "production-d-ecrit-facile-4-juillet-g2299-3",
+      "production-d-ecrit-difficile-saint-valentin-nb-2-g2299-2",
+      "production-d-ecrit-difficile-noel-n-b-2-g2299-4"
+     ]
+    },
+    {
+     "point": "2:describe-a-picture",
+     "id": "2:describe-a-picture#a-toi-d-ecrire",
+     "types": [
+      "G2-300"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "production-d-ecrit-4-juillet-g2300-3"
+     ]
+    },
+    {
+     "point": "2:retell-with-starters",
+     "id": "2:retell-with-starters#d-abord-ensuite-enfin",
+     "types": [
+      "G2-378"
+     ],
+     "tool": "story-line",
+     "activity": null
+    },
+    {
+     "point": "1:joining-words",
+     "id": "1:joining-words#et-mais-parce-que",
+     "types": [
+      "G1-594"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:describe-a-character",
+     "id": "2:describe-a-character#le-portrait",
+     "types": [
+      "G2-734"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:rewrite-with-a-constraint",
+     "id": "2:rewrite-with-a-constraint#reecrire-avec-une-contrainte",
+     "types": [
+      "G2-058"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-contes-fables-poesie",
+   "slug": "contes-fables-poesies-lecture-a-voix-haute-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Contes, fables, poésies : lire à voix haute",
+   "metaTitle": "Lecture CE1 : contes, poésie, voix haute | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour reconnaître conte et poème, lire par groupes de souffle, gagner en vitesse, mettre le ton.",
+   "weeks": 14,
+   "lessons": [
+    {
+     "point": "2:fairy-tale-features",
+     "id": "2:fairy-tale-features#il-etait-une-fois",
+     "types": [
+      "G2-666"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:two-versions-of-a-tale",
+     "id": "2:two-versions-of-a-tale#deux-versions-d-un-conte",
+     "types": [
+      "G2-889"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:poem-parts",
+     "id": "2:poem-parts#vers-strophe-rime",
+     "types": [
+      "G2-674"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:flash-words",
+     "id": "1:flash-words#mots-eclair",
+     "types": [
+      "G1-967"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:reading-in-phrases",
+     "id": "2:reading-in-phrases#groupes-de-souffle",
+     "types": [
+      "G2-653"
+     ],
+     "tool": "reading-easel",
+     "activity": null
+    },
+    {
+     "point": "2:partner-reading",
+     "id": "2:partner-reading#lire-a-deux",
+     "types": [
+      "G2-654"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:read-aloud-with-marks",
+     "id": "2:read-aloud-with-marks#mettre-le-ton",
+     "types": [
+      "G2-930"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:reading-journal",
+     "id": "2:reading-journal#carnet-de-lecteur",
+     "types": [
+      "G2-665"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "lecture-comprehension-g2665",
+      "lecture-comprehension-g2665-2",
+      "lecture-comprehension-facile-g2665-6",
+      "lecture-comprehension-difficile-g2665-11"
+     ]
+    },
+    {
+     "point": "2:self-text-world-connections",
+     "id": "2:self-text-world-connections#un-livre-et-moi",
+     "types": [
+      "G2-876"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-familles-prefixes-suffixes",
+   "slug": "familles-de-mots-prefixes-suffixes-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Familles de mots, préfixes et suffixes",
+   "metaTitle": "Vocabulaire CE1 : familles de mots | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour trouver le radical commun, trier une famille de mots, employer in-, dé-, re- et des suffixes.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:root-words",
+     "id": "2:root-words#le-radical-commun",
+     "types": [
+      "G2-375",
+      "G2-359"
+     ],
+     "tool": null,
+     "activity": "sage-root-garden.roots.l-2-4-c"
+    },
+    {
+     "point": "2:compound-words",
+     "id": "2:compound-words#mot-simple-ou-mot-construit",
+     "types": [
+      "G2-332"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:compound-words",
+     "id": "2:compound-words#les-suffixes",
+     "types": [
+      "G2-316",
+      "G2-330"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:prefixes",
+     "id": "2:prefixes#le-prefixe-du-contraire",
+     "types": [
+      "G2-320"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:prefixes",
+     "id": "2:prefixes#re-pre-sur",
+     "types": [
+      "G2-376"
+     ],
+     "tool": null,
+     "activity": "affix.apply.l-2-4-b"
+    },
+    {
+     "point": "2:practise-learning-words",
+     "id": "2:practise-learning-words#apprendre-ses-mots",
+     "types": [
+      "G2-920"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-futur-et-imparfait",
+   "slug": "imparfait-et-futur-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Hier, demain : l'imparfait et le futur",
+   "metaTitle": "Conjugaison CE1 : futur et imparfait | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour situer dans le temps, conjuguer être, avoir et les verbes en -er à l'imparfait et au futur.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "3:past-tense-verbs",
+     "id": "3:past-tense-verbs#passe-present-futur",
+     "types": [
+      "G3-261"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "2:verb-tenses#imparfait-verbes-en-er",
+     "types": [
+      "G2-059"
+     ],
+     "titles": {
+      "G2-059": "L’imparfait des verbes en -er"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g2059-imparfaitverbesener",
+      "conjugaison-au-present-g2059-2-imparfaitverbesener",
+      "conjugaison-au-present-g2059-3-imparfaitverbesener",
+      "conjugaison-au-present-g2059-4-imparfaitverbesener",
+      "conjugaison-au-present-g2059-5-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-6-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-7-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-8-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-9-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-10-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitverbesener"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g2059-2-futuretreavoir",
+      "conjugaison-au-present-g2059-2-futurverbesener",
+      "conjugaison-au-present-g2059-2-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-2-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-2-passecomposeverbesener",
+      "conjugaison-au-present-g2059-3-futuretreavoir",
+      "conjugaison-au-present-g2059-3-futurverbesener",
+      "conjugaison-au-present-g2059-3-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-3-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-3-passecomposeverbesener",
+      "conjugaison-au-present-g2059-4-futuretreavoir",
+      "conjugaison-au-present-g2059-4-futurverbesener",
+      "conjugaison-au-present-g2059-4-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-4-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-4-passecomposeverbesener",
+      "conjugaison-au-present-g2059-5-futuretreavoir",
+      "conjugaison-au-present-g2059-5-futurverbesener",
+      "conjugaison-au-present-g2059-5-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-5-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-5-passecomposeverbesener",
+      "conjugaison-au-present-g2059-futuretreavoir",
+      "conjugaison-au-present-g2059-futurverbesener",
+      "conjugaison-au-present-g2059-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-10-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-10-futurverbesener",
+      "conjugaison-au-present-facile-g2059-10-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-10-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-10-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-6-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-6-futurverbesener",
+      "conjugaison-au-present-facile-g2059-6-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-6-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-6-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-7-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-7-futurverbesener",
+      "conjugaison-au-present-facile-g2059-7-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-7-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-7-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-8-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-8-futurverbesener",
+      "conjugaison-au-present-facile-g2059-8-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-8-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-8-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-9-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-9-futurverbesener",
+      "conjugaison-au-present-facile-g2059-9-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-9-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-9-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-11-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-11-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-12-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-12-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-13-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-13-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-14-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-14-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-15-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-15-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeverbesener"
+     ]
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "2:verb-tenses#imparfait-etre-avoir",
+     "types": [
+      "G2-059"
+     ],
+     "titles": {
+      "G2-059": "Être et avoir à l’imparfait"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g2059-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-2-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-3-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-4-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-5-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-6-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-7-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-8-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-9-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-10-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitetreavoir"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g2059-2-futuretreavoir",
+      "conjugaison-au-present-g2059-2-futurverbesener",
+      "conjugaison-au-present-g2059-2-imparfaitverbesener",
+      "conjugaison-au-present-g2059-2-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-2-passecomposeverbesener",
+      "conjugaison-au-present-g2059-3-futuretreavoir",
+      "conjugaison-au-present-g2059-3-futurverbesener",
+      "conjugaison-au-present-g2059-3-imparfaitverbesener",
+      "conjugaison-au-present-g2059-3-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-3-passecomposeverbesener",
+      "conjugaison-au-present-g2059-4-futuretreavoir",
+      "conjugaison-au-present-g2059-4-futurverbesener",
+      "conjugaison-au-present-g2059-4-imparfaitverbesener",
+      "conjugaison-au-present-g2059-4-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-4-passecomposeverbesener",
+      "conjugaison-au-present-g2059-5-futuretreavoir",
+      "conjugaison-au-present-g2059-5-futurverbesener",
+      "conjugaison-au-present-g2059-5-imparfaitverbesener",
+      "conjugaison-au-present-g2059-5-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-5-passecomposeverbesener",
+      "conjugaison-au-present-g2059-futuretreavoir",
+      "conjugaison-au-present-g2059-futurverbesener",
+      "conjugaison-au-present-g2059-imparfaitverbesener",
+      "conjugaison-au-present-g2059-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-10-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-10-futurverbesener",
+      "conjugaison-au-present-facile-g2059-10-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-10-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-10-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-6-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-6-futurverbesener",
+      "conjugaison-au-present-facile-g2059-6-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-6-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-6-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-7-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-7-futurverbesener",
+      "conjugaison-au-present-facile-g2059-7-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-7-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-7-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-8-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-8-futurverbesener",
+      "conjugaison-au-present-facile-g2059-8-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-8-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-8-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-9-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-9-futurverbesener",
+      "conjugaison-au-present-facile-g2059-9-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-9-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-9-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-11-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-11-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-12-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-12-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-13-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-13-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-14-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-14-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-15-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-15-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeverbesener"
+     ]
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "2:verb-tenses#futur-verbes-en-er",
+     "types": [
+      "G2-059"
+     ],
+     "titles": {
+      "G2-059": "Le futur des verbes en -er"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g2059-futurverbesener",
+      "conjugaison-au-present-g2059-2-futurverbesener",
+      "conjugaison-au-present-g2059-3-futurverbesener",
+      "conjugaison-au-present-g2059-4-futurverbesener",
+      "conjugaison-au-present-g2059-5-futurverbesener",
+      "conjugaison-au-present-facile-g2059-6-futurverbesener",
+      "conjugaison-au-present-facile-g2059-7-futurverbesener",
+      "conjugaison-au-present-facile-g2059-8-futurverbesener",
+      "conjugaison-au-present-facile-g2059-9-futurverbesener",
+      "conjugaison-au-present-facile-g2059-10-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-11-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-12-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-13-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-14-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-15-futurverbesener"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g2059-2-futuretreavoir",
+      "conjugaison-au-present-g2059-2-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-2-imparfaitverbesener",
+      "conjugaison-au-present-g2059-2-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-2-passecomposeverbesener",
+      "conjugaison-au-present-g2059-3-futuretreavoir",
+      "conjugaison-au-present-g2059-3-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-3-imparfaitverbesener",
+      "conjugaison-au-present-g2059-3-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-3-passecomposeverbesener",
+      "conjugaison-au-present-g2059-4-futuretreavoir",
+      "conjugaison-au-present-g2059-4-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-4-imparfaitverbesener",
+      "conjugaison-au-present-g2059-4-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-4-passecomposeverbesener",
+      "conjugaison-au-present-g2059-5-futuretreavoir",
+      "conjugaison-au-present-g2059-5-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-5-imparfaitverbesener",
+      "conjugaison-au-present-g2059-5-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-5-passecomposeverbesener",
+      "conjugaison-au-present-g2059-futuretreavoir",
+      "conjugaison-au-present-g2059-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-imparfaitverbesener",
+      "conjugaison-au-present-g2059-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-10-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-10-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-10-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-10-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-10-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-6-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-6-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-6-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-6-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-6-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-7-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-7-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-7-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-7-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-7-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-8-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-8-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-8-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-8-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-8-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-9-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-9-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-9-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-9-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-9-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-11-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-12-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-13-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-14-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-15-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeverbesener"
+     ]
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "2:verb-tenses#futur-etre-avoir",
+     "types": [
+      "G2-059"
+     ],
+     "titles": {
+      "G2-059": "Être et avoir au futur"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g2059-futuretreavoir",
+      "conjugaison-au-present-g2059-2-futuretreavoir",
+      "conjugaison-au-present-g2059-3-futuretreavoir",
+      "conjugaison-au-present-g2059-4-futuretreavoir",
+      "conjugaison-au-present-g2059-5-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-6-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-7-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-8-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-9-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-10-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-11-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-12-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-13-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-14-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-15-futuretreavoir"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g2059-2-futurverbesener",
+      "conjugaison-au-present-g2059-2-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-2-imparfaitverbesener",
+      "conjugaison-au-present-g2059-2-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-2-passecomposeverbesener",
+      "conjugaison-au-present-g2059-3-futurverbesener",
+      "conjugaison-au-present-g2059-3-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-3-imparfaitverbesener",
+      "conjugaison-au-present-g2059-3-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-3-passecomposeverbesener",
+      "conjugaison-au-present-g2059-4-futurverbesener",
+      "conjugaison-au-present-g2059-4-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-4-imparfaitverbesener",
+      "conjugaison-au-present-g2059-4-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-4-passecomposeverbesener",
+      "conjugaison-au-present-g2059-5-futurverbesener",
+      "conjugaison-au-present-g2059-5-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-5-imparfaitverbesener",
+      "conjugaison-au-present-g2059-5-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-5-passecomposeverbesener",
+      "conjugaison-au-present-g2059-futurverbesener",
+      "conjugaison-au-present-g2059-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-imparfaitverbesener",
+      "conjugaison-au-present-g2059-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-10-futurverbesener",
+      "conjugaison-au-present-facile-g2059-10-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-10-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-10-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-10-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-6-futurverbesener",
+      "conjugaison-au-present-facile-g2059-6-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-6-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-6-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-6-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-7-futurverbesener",
+      "conjugaison-au-present-facile-g2059-7-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-7-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-7-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-7-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-8-futurverbesener",
+      "conjugaison-au-present-facile-g2059-8-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-8-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-8-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-8-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-9-futurverbesener",
+      "conjugaison-au-present-facile-g2059-9-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-9-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-9-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-9-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-11-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-12-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-13-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-14-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-15-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeverbesener"
+     ]
+    },
+    {
+     "point": "2:change-the-tense",
+     "id": "2:change-the-tense#changer-le-temps",
+     "types": [
+      "G2-060"
+     ],
+     "titles": {
+      "G2-060": "Je change le temps : imparfait et futur"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g2060-imparfaitfutur",
+      "conjugaison-au-present-g2060-2-imparfaitfutur",
+      "conjugaison-au-present-g2060-3-imparfaitfutur",
+      "conjugaison-au-present-g2060-4-imparfaitfutur",
+      "conjugaison-au-present-g2060-5-imparfaitfutur",
+      "conjugaison-au-present-facile-g2060-6-imparfaitfutur",
+      "conjugaison-au-present-facile-g2060-7-imparfaitfutur",
+      "conjugaison-au-present-facile-g2060-8-imparfaitfutur",
+      "conjugaison-au-present-facile-g2060-9-imparfaitfutur",
+      "conjugaison-au-present-facile-g2060-10-imparfaitfutur",
+      "conjugaison-au-present-difficile-g2060-11-imparfaitfutur",
+      "conjugaison-au-present-difficile-g2060-12-imparfaitfutur",
+      "conjugaison-au-present-difficile-g2060-13-imparfaitfutur",
+      "conjugaison-au-present-difficile-g2060-14-imparfaitfutur",
+      "conjugaison-au-present-difficile-g2060-15-imparfaitfutur"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g2060-2-presentpassecompose",
+      "conjugaison-au-present-g2060-3-presentpassecompose",
+      "conjugaison-au-present-g2060-4-presentpassecompose",
+      "conjugaison-au-present-g2060-5-presentpassecompose",
+      "conjugaison-au-present-g2060-presentpassecompose",
+      "conjugaison-au-present-facile-g2060-10-presentpassecompose",
+      "conjugaison-au-present-facile-g2060-6-presentpassecompose",
+      "conjugaison-au-present-facile-g2060-7-presentpassecompose",
+      "conjugaison-au-present-facile-g2060-8-presentpassecompose",
+      "conjugaison-au-present-facile-g2060-9-presentpassecompose",
+      "conjugaison-au-present-difficile-g2060-11-presentpassecompose",
+      "conjugaison-au-present-difficile-g2060-12-presentpassecompose",
+      "conjugaison-au-present-difficile-g2060-13-presentpassecompose",
+      "conjugaison-au-present-difficile-g2060-14-presentpassecompose",
+      "conjugaison-au-present-difficile-g2060-15-presentpassecompose"
+     ]
+    },
+    {
+     "point": "2:tell-an-event-orally",
+     "id": "2:tell-an-event-orally#raconter-hier-et-demain",
+     "types": [
+      "G2-728"
+     ],
+     "tool": "story-line",
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-lire-un-documentaire",
+   "slug": "lire-un-texte-documentaire-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Lire un documentaire et suivre un mode d'emploi",
+   "metaTitle": "Lecture CE1 : le texte documentaire | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour distinguer histoire et documentaire, lire une fiche d'identité, suivre un mode d'emploi.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "1:story-or-information",
+     "id": "1:story-or-information#histoire-ou-documentaire",
+     "types": [
+      "G2-887"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:text-features",
+     "id": "2:text-features#titres-et-images",
+     "types": [
+      "G2-660"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:animal-fact-file",
+     "id": "2:animal-fact-file#la-fiche-d-identite",
+     "types": [
+      "G2-339",
+      "G2-340"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:mystery-animal",
+     "id": "2:mystery-animal#qui-suis-je",
+     "types": [
+      "G2-343"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:compare-two-animals",
+     "id": "2:compare-two-animals#comparer-deux-animaux",
+     "types": [
+      "G2-342"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:steps-in-order",
+     "id": "2:steps-in-order#suivre-un-mode-d-emploi",
+     "types": [
+      "G2-740"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:listen-with-a-purpose",
+     "id": "2:listen-with-a-purpose#ecouter-pour-retenir",
+     "types": [
+      "G2-656"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-le-sens-des-mots",
+   "slug": "synonymes-sens-figure-dictionnaire-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Le sens des mots",
+   "metaTitle": "Vocabulaire CE1 : le sens des mots | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour trouver synonymes et contraires, comprendre le sens figuré, chercher dans le dictionnaire.",
+   "weeks": 8,
+   "lessons": [
+    {
+     "point": "2:synonyms",
+     "id": "2:synonyms#les-synonymes",
+     "types": [
+      "G2-358",
+      "G2-373"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:synonyms~doing-stage",
+     "id": "2:synonyms~doing-stage#le-verbe-dire",
+     "types": [
+      "G2-374"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:opposites",
+     "id": "1:opposites#les-contraires-ce1",
+     "types": [
+      "G1-336",
+      "G1-337"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:superordinate-words",
+     "id": "3:superordinate-words#mots-etiquettes",
+     "types": [
+      "G3-442"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:word-fields",
+     "id": "3:word-fields#les-mots-d-un-meme-theme",
+     "types": [
+      "G3-397"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "synonymes-g3397-2",
+      "synonymes-facile-g3397-8"
+     ]
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "id": "3:literal-nonliteral#sens-propre-sens-figure",
+     "types": [
+      "G3-970"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "id": "3:dictionary-glossary#chercher-dans-le-dictionnaire",
+     "types": [
+      "G3-772"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:language-levels",
+     "id": "2:language-levels#familier-courant-soutenu",
+     "types": [
+      "G2-061"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-passe-compose",
+   "slug": "passe-compose-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Le passé composé",
+   "metaTitle": "Conjugaison CE1 : le passé composé | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour conjuguer être, avoir et les verbes en -er au passé composé, et réussir la dictée bilan.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:verb-tenses",
+     "id": "2:verb-tenses#un-temps-en-deux-mots",
+     "types": [
+      "G2-059"
+     ],
+     "titles": {
+      "G2-059": "Le passé composé des verbes en -er"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g2059-passecomposeverbesener",
+      "conjugaison-au-present-g2059-2-passecomposeverbesener",
+      "conjugaison-au-present-g2059-3-passecomposeverbesener",
+      "conjugaison-au-present-g2059-4-passecomposeverbesener",
+      "conjugaison-au-present-g2059-5-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-6-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-7-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-8-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-9-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-10-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeverbesener"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g2059-2-futuretreavoir",
+      "conjugaison-au-present-g2059-2-futurverbesener",
+      "conjugaison-au-present-g2059-2-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-2-imparfaitverbesener",
+      "conjugaison-au-present-g2059-2-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-3-futuretreavoir",
+      "conjugaison-au-present-g2059-3-futurverbesener",
+      "conjugaison-au-present-g2059-3-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-3-imparfaitverbesener",
+      "conjugaison-au-present-g2059-3-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-4-futuretreavoir",
+      "conjugaison-au-present-g2059-4-futurverbesener",
+      "conjugaison-au-present-g2059-4-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-4-imparfaitverbesener",
+      "conjugaison-au-present-g2059-4-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-5-futuretreavoir",
+      "conjugaison-au-present-g2059-5-futurverbesener",
+      "conjugaison-au-present-g2059-5-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-5-imparfaitverbesener",
+      "conjugaison-au-present-g2059-5-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-futuretreavoir",
+      "conjugaison-au-present-g2059-futurverbesener",
+      "conjugaison-au-present-g2059-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-imparfaitverbesener",
+      "conjugaison-au-present-g2059-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-10-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-10-futurverbesener",
+      "conjugaison-au-present-facile-g2059-10-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-10-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-10-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-6-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-6-futurverbesener",
+      "conjugaison-au-present-facile-g2059-6-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-6-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-6-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-7-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-7-futurverbesener",
+      "conjugaison-au-present-facile-g2059-7-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-7-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-7-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-8-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-8-futurverbesener",
+      "conjugaison-au-present-facile-g2059-8-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-8-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-8-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-9-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-9-futurverbesener",
+      "conjugaison-au-present-facile-g2059-9-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-9-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-9-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-11-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-12-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-13-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-14-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-15-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeetreavoir"
+     ]
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "2:verb-tenses#j-ai-ete-j-ai-eu",
+     "types": [
+      "G2-059"
+     ],
+     "titles": {
+      "G2-059": "Être et avoir au passé composé"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g2059-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-2-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-3-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-4-passecomposeetreavoir",
+      "conjugaison-au-present-g2059-5-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-6-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-7-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-8-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-9-passecomposeetreavoir",
+      "conjugaison-au-present-facile-g2059-10-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeetreavoir"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g2059-2-futuretreavoir",
+      "conjugaison-au-present-g2059-2-futurverbesener",
+      "conjugaison-au-present-g2059-2-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-2-imparfaitverbesener",
+      "conjugaison-au-present-g2059-2-passecomposeverbesener",
+      "conjugaison-au-present-g2059-3-futuretreavoir",
+      "conjugaison-au-present-g2059-3-futurverbesener",
+      "conjugaison-au-present-g2059-3-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-3-imparfaitverbesener",
+      "conjugaison-au-present-g2059-3-passecomposeverbesener",
+      "conjugaison-au-present-g2059-4-futuretreavoir",
+      "conjugaison-au-present-g2059-4-futurverbesener",
+      "conjugaison-au-present-g2059-4-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-4-imparfaitverbesener",
+      "conjugaison-au-present-g2059-4-passecomposeverbesener",
+      "conjugaison-au-present-g2059-5-futuretreavoir",
+      "conjugaison-au-present-g2059-5-futurverbesener",
+      "conjugaison-au-present-g2059-5-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-5-imparfaitverbesener",
+      "conjugaison-au-present-g2059-5-passecomposeverbesener",
+      "conjugaison-au-present-g2059-futuretreavoir",
+      "conjugaison-au-present-g2059-futurverbesener",
+      "conjugaison-au-present-g2059-imparfaitetreavoir",
+      "conjugaison-au-present-g2059-imparfaitverbesener",
+      "conjugaison-au-present-g2059-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-10-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-10-futurverbesener",
+      "conjugaison-au-present-facile-g2059-10-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-10-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-10-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-6-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-6-futurverbesener",
+      "conjugaison-au-present-facile-g2059-6-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-6-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-6-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-7-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-7-futurverbesener",
+      "conjugaison-au-present-facile-g2059-7-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-7-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-7-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-8-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-8-futurverbesener",
+      "conjugaison-au-present-facile-g2059-8-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-8-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-8-passecomposeverbesener",
+      "conjugaison-au-present-facile-g2059-9-futuretreavoir",
+      "conjugaison-au-present-facile-g2059-9-futurverbesener",
+      "conjugaison-au-present-facile-g2059-9-imparfaitetreavoir",
+      "conjugaison-au-present-facile-g2059-9-imparfaitverbesener",
+      "conjugaison-au-present-facile-g2059-9-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-11-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-11-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-11-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-11-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-12-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-12-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-12-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-12-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-13-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-13-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-13-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-13-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-14-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-14-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-14-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-14-passecomposeverbesener",
+      "conjugaison-au-present-difficile-g2059-15-futuretreavoir",
+      "conjugaison-au-present-difficile-g2059-15-futurverbesener",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitetreavoir",
+      "conjugaison-au-present-difficile-g2059-15-imparfaitverbesener",
+      "conjugaison-au-present-difficile-g2059-15-passecomposeverbesener"
+     ]
+    },
+    {
+     "point": "2:change-the-tense",
+     "id": "2:change-the-tense#du-present-au-passe-compose",
+     "types": [
+      "G2-060"
+     ],
+     "titles": {
+      "G2-060": "Je change le temps : du présent au passé composé"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conjugaison-au-present-g2060-presentpassecompose",
+      "conjugaison-au-present-g2060-2-presentpassecompose",
+      "conjugaison-au-present-g2060-3-presentpassecompose",
+      "conjugaison-au-present-g2060-4-presentpassecompose",
+      "conjugaison-au-present-g2060-5-presentpassecompose",
+      "conjugaison-au-present-facile-g2060-6-presentpassecompose",
+      "conjugaison-au-present-facile-g2060-7-presentpassecompose",
+      "conjugaison-au-present-facile-g2060-8-presentpassecompose",
+      "conjugaison-au-present-facile-g2060-9-presentpassecompose",
+      "conjugaison-au-present-facile-g2060-10-presentpassecompose",
+      "conjugaison-au-present-difficile-g2060-11-presentpassecompose",
+      "conjugaison-au-present-difficile-g2060-12-presentpassecompose",
+      "conjugaison-au-present-difficile-g2060-13-presentpassecompose",
+      "conjugaison-au-present-difficile-g2060-14-presentpassecompose",
+      "conjugaison-au-present-difficile-g2060-15-presentpassecompose"
+     ],
+     "avoid": [
+      "conjugaison-au-present-g2060-2-imparfaitfutur",
+      "conjugaison-au-present-g2060-3-imparfaitfutur",
+      "conjugaison-au-present-g2060-4-imparfaitfutur",
+      "conjugaison-au-present-g2060-5-imparfaitfutur",
+      "conjugaison-au-present-g2060-imparfaitfutur",
+      "conjugaison-au-present-facile-g2060-10-imparfaitfutur",
+      "conjugaison-au-present-facile-g2060-6-imparfaitfutur",
+      "conjugaison-au-present-facile-g2060-7-imparfaitfutur",
+      "conjugaison-au-present-facile-g2060-8-imparfaitfutur",
+      "conjugaison-au-present-facile-g2060-9-imparfaitfutur",
+      "conjugaison-au-present-difficile-g2060-11-imparfaitfutur",
+      "conjugaison-au-present-difficile-g2060-12-imparfaitfutur",
+      "conjugaison-au-present-difficile-g2060-13-imparfaitfutur",
+      "conjugaison-au-present-difficile-g2060-14-imparfaitfutur",
+      "conjugaison-au-present-difficile-g2060-15-imparfaitfutur"
+     ]
+    },
+    {
+     "point": "2:dictation",
+     "id": "2:dictation#dictee-bilan",
+     "types": [
+      "G2-053"
+     ],
+     "titles": {
+      "G2-053": "Dictée bilan"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "dictee-muette-g2053-bilan",
+      "dictee-muette-g2053-2-bilan",
+      "dictee-muette-g2053-3-bilan",
+      "dictee-muette-g2053-4-bilan",
+      "dictee-muette-g2053-5-bilan",
+      "dictee-muette-facile-g2053-6-bilan",
+      "dictee-muette-facile-g2053-7-bilan",
+      "dictee-muette-facile-g2053-8-bilan",
+      "dictee-muette-facile-g2053-9-bilan",
+      "dictee-muette-facile-g2053-10-bilan",
+      "dictee-muette-difficile-g2053-11-bilan",
+      "dictee-muette-difficile-g2053-12-bilan",
+      "dictee-muette-difficile-g2053-13-bilan",
+      "dictee-muette-difficile-g2053-14-bilan",
+      "dictee-muette-difficile-g2053-15-bilan"
+     ],
+     "avoid": [
+      "dictee-muette-g2053-2-accords",
+      "dictee-muette-g2053-2-mots",
+      "dictee-muette-g2053-3-accords",
+      "dictee-muette-g2053-3-mots",
+      "dictee-muette-g2053-4-accords",
+      "dictee-muette-g2053-4-mots",
+      "dictee-muette-g2053-5-accords",
+      "dictee-muette-g2053-5-mots",
+      "dictee-muette-g2053-accords",
+      "dictee-muette-g2053-mots",
+      "dictee-muette-facile-g2053-10-accords",
+      "dictee-muette-facile-g2053-10-mots",
+      "dictee-muette-facile-g2053-6-accords",
+      "dictee-muette-facile-g2053-6-mots",
+      "dictee-muette-facile-g2053-7-accords",
+      "dictee-muette-facile-g2053-7-mots",
+      "dictee-muette-facile-g2053-8-accords",
+      "dictee-muette-facile-g2053-8-mots",
+      "dictee-muette-facile-g2053-9-accords",
+      "dictee-muette-facile-g2053-9-mots",
+      "dictee-muette-difficile-g2053-11-accords",
+      "dictee-muette-difficile-g2053-11-mots",
+      "dictee-muette-difficile-g2053-12-accords",
+      "dictee-muette-difficile-g2053-12-mots",
+      "dictee-muette-difficile-g2053-13-accords",
+      "dictee-muette-difficile-g2053-13-mots",
+      "dictee-muette-difficile-g2053-14-accords",
+      "dictee-muette-difficile-g2053-14-mots",
+      "dictee-muette-difficile-g2053-15-accords",
+      "dictee-muette-difficile-g2053-15-mots"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr2-lit-ecrire-et-parler-pour-quelqu-un",
+   "slug": "ecrire-une-lettre-un-recit-parler-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Écrire et parler pour quelqu'un",
+   "metaTitle": "Écrit et oral CE1 : lettre, récit, exposé | Séquence",
+   "metaDescription": "Français CE1 : {L} leçons en {W} semaines pour écrire une lettre, une recette et un récit, réviser son texte, présenter un exposé.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "2:friendly-letter",
+     "id": "2:friendly-letter#ecrire-une-lettre",
+     "types": [
+      "G2-673"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:write-an-instruction",
+     "id": "2:write-an-instruction#ecrire-une-recette",
+     "types": [
+      "G2-741"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:plan-story-map",
+     "id": "2:plan-story-map#je-planifie-mon-recit",
+     "types": [
+      "G2-735"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:write-story-three-parts",
+     "id": "2:write-story-three-parts#j-ecris-mon-recit",
+     "types": [
+      "G2-736"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:revise-edit-story",
+     "id": "2:revise-edit-story#je-revise-mon-texte",
+     "types": [
+      "G2-670"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:discussion-roles",
+     "id": "2:discussion-roles#les-roles-dans-l-echange",
+     "types": [
+      "G2-657"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:present-with-cue-cards",
+     "id": "2:present-with-cue-cards#mon-expose",
+     "types": [
+      "G2-662"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "id": "3:feedback-on-a-talk#je-m-evalue",
+     "types": [
+      "G2-978"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
    "id": "fr1-nombres-jusqu-a-10",
    "slug": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
    "status": "live",
@@ -6832,6 +9203,32 @@
     "fr1-calculer-jusqu-a-100",
     "fr1-problemes",
     "fr1-solides-suites-donnees"
+   ]
+  },
+  {
+   "id": "plan-2-literacy",
+   "slug": "progression-francais-ce1",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Français CE1 : progression sur {weeks} semaines",
+   "metaTitle": "Français CE1 : progression annuelle en {units} séquences",
+   "metaDescription": "Progression de français au CE1 : {units} séquences sur {weeks} semaines ; lecture, grammaire, conjugaison, orthographe et écriture avancent côte à côte.",
+   "units": [
+    "fr2-lit-reviser-les-sons",
+    "fr2-lit-phrase-et-ponctuation",
+    "fr2-lit-lire-et-comprendre-des-recits",
+    "fr2-lit-classes-de-mots",
+    "fr2-lit-cursive-et-copie",
+    "fr2-lit-verbe-au-present",
+    "fr2-lit-accords-groupe-nominal",
+    "fr2-lit-ecrire-a-partir-d-images",
+    "fr2-lit-contes-fables-poesie",
+    "fr2-lit-familles-prefixes-suffixes",
+    "fr2-lit-futur-et-imparfait",
+    "fr2-lit-lire-un-documentaire",
+    "fr2-lit-le-sens-des-mots",
+    "fr2-lit-passe-compose",
+    "fr2-lit-ecrire-et-parler-pour-quelqu-un"
    ]
   },
   {

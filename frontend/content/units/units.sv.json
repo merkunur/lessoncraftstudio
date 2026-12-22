@@ -6665,7 +6665,7 @@
      "tool": {
       "key": "heart-words",
       "slug": "hjarteord",
-      "name": "Hjärteord"
+      "name": "Hjärtord"
      },
      "note": {
       "mistake": "Eleverna ljudar och bokstav för bokstav, o-c-h, och känner inte igen ordet de säger hela dagarna. Jag och det läser de med g och t, så som det står. I rutnätet färgläggs ord som liknar, och är tror många går att ljuda fast ä inte är infört än.",
@@ -7298,7 +7298,7 @@
      "tool": {
       "key": "heart-words",
       "slug": "hjarteord",
-      "name": "Hjärteord"
+      "name": "Hjärtord"
      },
      "note": {
       "mistake": "Eleverna läser de som det står och som med o som i sol. När de skriver blir de ”dom”, och till skrivs med ett l. I luckorna väljer de ord efter bilden eller sätter de först i varje mening.",
@@ -7721,7 +7721,7 @@
      "tool": {
       "key": "heart-words",
       "slug": "hjarteord",
-      "name": "Hjärteord"
+      "name": "Hjärtord"
      },
      "note": {
       "mistake": "Eleverna skriver ”mej” och ”dej” som de säger, och ”me” och ”va”. Mig och dig blandas ihop i luckorna. Hon läser de med långt o, som i sol, och vad och var förväxlas när de läser snabbt.",
@@ -7905,7 +7905,7 @@
      "tool": {
       "key": "heart-words",
       "slug": "hjarteord",
-      "name": "Hjärteord"
+      "name": "Hjärtord"
      },
      "screen": {
       "kind": "activity",
@@ -8450,7 +8450,7 @@
      "tool": {
       "key": "heart-words",
       "slug": "hjarteord",
-      "name": "Hjärteord"
+      "name": "Hjärtord"
      },
      "exit": {
       "slug": "hogfrekventa-ord-g1728-2",

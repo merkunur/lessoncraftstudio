@@ -371,7 +371,7 @@ export default async function UnitPage({ locale, unit, ui: texts, plan }: { loca
         <h2 className="un-lessons-title">{ui.lessonsTitle}</h2>
         {unit.lessons.map((l) => <Lesson key={l.n} lesson={l} locale={locale} ui={ui} codeLinks={codeLinks} readers={readerLinks[l.n]} />)}
 
-        {check && checkUi ? <UnitCheckSection locale={locale} check={check} ui={uiForGrade(checkUi, unit.grade)} planName={planName} /> : null}
+        {check && checkUi ? <UnitCheckSection locale={locale} check={check} ui={uiForGrade(checkUi, unit.grade, unit.subject)} planName={planName} /> : null}
 
         {prev || next ? (
           <nav className="un-around" aria-label={plan ? plan.title : undefined}>

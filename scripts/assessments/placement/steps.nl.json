@@ -36,28 +36,24 @@
    "K:combine-groups"
   ],
   [
-   "nlk-erbij-en-eraf",
-   "K:take-away"
-  ],
-  [
    "nlk-splitsen",
    "K:number-bonds-k"
   ],
   [
-   "nl1-splitsen-tot-10",
-   "1:make-10#splitsen-tot-10"
-  ],
-  [
-   "nl1-verdubbelen-en-halveren",
-   "1:near-doubles"
+   "nl1-optellen-aftrekken-tot-10",
+   "1:missing-number-equations"
   ],
   [
    "nl1-rekenen-tot-20",
    "1:fluency-within-20#rekenen-tot-20"
   ],
   [
-   "nl2-herhaling-tot-20",
-   "1:fluency-within-20#herhaling-tot-20"
+   "nl1-rekenen-tot-20",
+   "1:fluency-within-20#rekenen-tot-20-2"
+  ],
+  [
+   "nl2-lege-getallenlijn",
+   "1:mental-math-to-100#lege-getallenlijn"
   ]
  ],
  "place-value": [
@@ -79,15 +75,7 @@
   ],
   [
    "nl3-getallen-tot-1000",
-   "2:expanded-form-digit-value"
-  ],
-  [
-   "nl3-getallen-tot-1000",
    "2:compare-order-3-digit"
-  ],
-  [
-   "nl3-afronden-en-schatten",
-   "2:round-to-ten"
   ]
  ],
  "multiplication-facts": [
@@ -100,20 +88,12 @@
    "3:times-tables#keersommen-en-tafels"
   ],
   [
-   "nl2-keersommen-en-tafels",
-   "3:times-tables#keersommen-en-tafels-3"
-  ],
-  [
-   "nl2-keersommen-en-tafels",
-   "3:times-tables#keersommen-en-tafels-4"
-  ],
-  [
    "nl3-de-tafels",
    "3:times-tables#de-tafels-3"
   ],
   [
    "nl3-de-tafels",
-   "3:times-tables#de-tafels-6"
+   "3:times-tables#de-tafels-9"
   ],
   [
    "nl3-delen",

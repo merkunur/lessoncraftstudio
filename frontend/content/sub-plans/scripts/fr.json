@@ -1057,7 +1057,7 @@
   },
   "K:beginning-sounds": {
    "say": "« Dites les deux mots et écoutez le tout début. Si c’est le même son, entourez la coche. Si ce n’est pas le même, entourez la croix. »",
-   "first": "Dites « moto, main » en faisant durer le début : mmm. Demandez : « Est-ce que ma bouche fait la même chose ? » Puis « moto, lune ». Faites la première case ensemble.",
+   "first": "Dites « farine, fumée » en faisant durer le début : fff. Demandez : « Est-ce que ma bouche fait la même chose ? » Puis « farine, lune ». Faites la première case ensemble.",
    "stuck": "Dites vous-même les deux mots à l’élève en allongeant le premier son. Il regarde votre bouche avant de répondre.",
    "byType": {
     "K-535": {
@@ -1259,6 +1259,11 @@
      "say": "« Dans chaque case, il y a deux phrases. Lisez la première, coloriez, puis lisez la deuxième. Coloriez seulement ce que les phrases demandent. »",
      "first": "Lisez ensemble les deux phrases de la première case. Demandez après chaque phrase : « Quoi ? Combien ? Quelle couleur ? »",
      "stuck": "Cachez la deuxième phrase avec une règle : l’élève fait d’abord ce que dit la première."
+    },
+    "G1-410": {
+     "say": "« Tout se passe dans la grande case. Lisez une phrase, cherchez les images dont elle parle, coloriez, puis passez à la phrase suivante. »",
+     "first": "Lisez la première phrase ensemble. « Quoi ? Combien ? Quelle couleur ? » Un élève montre les images du doigt avant que la classe colorie.",
+     "stuck": "L’élève coche une phrase terminée avant de lire la suivante. Il entoure le nombre et la couleur pour ne rien oublier."
     }
    }
   },
@@ -1293,7 +1298,7 @@
   },
   "K:rhyme": {
    "say": "« Dites les deux mots et écoutez la fin. Si la fin est la même, ils riment : entourez la coche. Sinon, entourez la croix. »",
-   "first": "Dites « souris, tapis », puis « souris, lapin ». La classe lève la main quand ça rime. Faites la première case ensemble.",
+   "first": "Dites « matin, jardin », puis « matin, cheval ». La classe lève la main quand ça rime. Faites la première case ensemble.",
    "stuck": "Dites les deux mots à l’élève en appuyant sur la fin. Il répète seulement la fin des deux mots et compare.",
    "byType": {
     "K-352": {
@@ -1393,12 +1398,12 @@
   "K:sound-position": {
    "say": "« Dites le nom de l’image. Quelle lettre écrit-on à la fin de ce mot ? Écrivez-la dans la case. »",
    "first": "Dites les noms des images avec la classe. Faites la première ensemble : écrivez le mot au tableau, un élève entoure la dernière lettre.",
-   "stuck": "Dites le mot en faisant durer la fin. Si la dernière lettre ne s’entend pas, comme le t de chat, montrez-la à l’élève sur le mot écrit.",
+   "stuck": "Dites le mot en faisant durer la fin : « ourssss ». Quelle lettre fait ce bruit ? L’élève la cherche sur l’alphabet de la classe, puis il l’écrit.",
    "byType": {
     "K-226": {
      "say": "« Dites le nom de l’image. Quelle lettre écrit-on à la fin de ce mot ? Écrivez-la dans la case. »",
      "first": "Dites les noms des images avec la classe. Faites la première ensemble : écrivez le mot au tableau, un élève entoure la dernière lettre.",
-     "stuck": "Dites le mot en faisant durer la fin. Si la dernière lettre ne s’entend pas, comme le t de chat, montrez-la à l’élève sur le mot écrit."
+     "stuck": "Dites le mot en faisant durer la fin : « ourssss ». Quelle lettre fait ce bruit ? L’élève la cherche sur l’alphabet de la classe, puis il l’écrit."
     }
    }
   },
@@ -1481,6 +1486,11 @@
      "say": "« Les lettres se donnent la main : on les attache sans lever le crayon. Repassez les lettres grises et le mot, puis écrivez-les sur la ligne vide. »",
      "first": "Écrivez au tableau la première paire de lettres sans lever la craie. Montrez où l’une finit et où l’autre commence. La classe suit avec le doigt en l’air.",
      "stuck": "L’élève repasse plusieurs fois la même paire avec le doigt, puis au crayon. Il écrit le mot seulement après."
+    },
+    "G2-384": {
+     "say": "« Repassez d’abord les lettres grises, en commençant au bon endroit. Écrivez ensuite les prénoms en cursive sur la ligne vide. Prenez votre temps. »",
+     "first": "Tracez au tableau une majuscule de la fiche, lentement, en disant le geste. La classe la fait dans l’air, puis sur la table avec le doigt.",
+     "stuck": "L’élève écrit la majuscule trois fois, en grand, sur une ardoise. Il revient ensuite à la ligne et ne cherche pas à aller vite."
     }
    }
   },
@@ -1634,12 +1644,12 @@
   "1:articles": {
    "say": "« Il n’y a pas d’image ici. Lisez chaque mot et dites-le avec un, puis avec une. Écrivez-le dans la bonne colonne. »",
    "first": "Dites « un chaise, une chaise » : la classe entend ce qui va. Lisez ensemble les mots de la feuille, puis placez le premier.",
-   "stuck": "L’élève essaie aussi avec « petit » ou « petite » : une petite pomme. Il barre chaque mot dès qu’il est rangé.",
+   "stuck": "L’élève essaie aussi avec « petit » ou « petite » : une petite chaise. Il barre chaque mot dès qu’il est rangé.",
    "byType": {
     "G1-292": {
      "say": "« Il n’y a pas d’image ici. Lisez chaque mot et dites-le avec un, puis avec une. Écrivez-le dans la bonne colonne. »",
      "first": "Dites « un chaise, une chaise » : la classe entend ce qui va. Lisez ensemble les mots de la feuille, puis placez le premier.",
-     "stuck": "L’élève essaie aussi avec « petit » ou « petite » : une petite pomme. Il barre chaque mot dès qu’il est rangé."
+     "stuck": "L’élève essaie aussi avec « petit » ou « petite » : une petite chaise. Il barre chaque mot dès qu’il est rangé."
     }
    }
   },
@@ -1718,6 +1728,14 @@
      "first": "Lisez l’histoire à voix haute une fois, les élèves suivent du doigt. Ils la relisent seuls. Répondez ensemble à la première question et cherchez la ligne.",
      "stuck": "L’élève cherche dans le texte un mot de la question. La réponse est sur cette ligne ou juste à côté."
     }
+   },
+   "byPack": {
+    "fr2-early": {
+     "say": "« Lisez l’histoire. Les lignes ont un numéro. Quand vous répondez à une question, retournez dans le texte et écrivez le numéro de la ligne qui le dit. Votre histoire a huit ou dix lignes, regardez les numéros. »"
+    },
+    "fr2-semaine-1": {
+     "say": "« Lisez l’histoire. Les lignes ont un numéro. Quand vous répondez à une question, retournez dans le texte et écrivez le numéro de la ligne qui le dit. Votre histoire a huit ou dix lignes, regardez les numéros. »"
+    }
    }
   },
   "1:repeated-reading": {
@@ -1742,6 +1760,23 @@
      "first": "Écrivez « pomme, poire, chaise, banane » au tableau. Demandez l’intrus, puis le nom du groupe : les fruits. Faites la première ligne ensemble.",
      "stuck": "Lisez les mots à l’élève. Il cherche deux mots qui vont bien ensemble, dit ce qu’ils sont, puis vérifie les deux autres."
     }
+   },
+   "byPack": {
+    "fr2-semaine-6": {
+     "first": "Écrivez « lundi, jeudi, rouge, samedi » au tableau. Demandez l’intrus, puis le nom du groupe : les jours de la semaine. Faites la première ligne ensemble."
+    },
+    "fr2-semaine-13": {
+     "first": "Écrivez « lundi, jeudi, rouge, samedi » au tableau. Demandez l’intrus, puis le nom du groupe : les jours de la semaine. Faites la première ligne ensemble."
+    },
+    "fr2-semaine-20": {
+     "first": "Écrivez « lundi, jeudi, rouge, samedi » au tableau. Demandez l’intrus, puis le nom du groupe : les jours de la semaine. Faites la première ligne ensemble."
+    },
+    "fr2-semaine-23": {
+     "first": "Écrivez « lundi, jeudi, rouge, samedi » au tableau. Demandez l’intrus, puis le nom du groupe : les jours de la semaine. Faites la première ligne ensemble."
+    },
+    "fr2-semaine-28": {
+     "first": "Écrivez « lundi, jeudi, rouge, samedi » au tableau. Demandez l’intrus, puis le nom du groupe : les jours de la semaine. Faites la première ligne ensemble."
+    }
    }
   },
   "1:opposites": {
@@ -1753,6 +1788,11 @@
      "say": "« Dans la liste, chaque mot a son contraire. Trouvez les deux et écrivez-les sur la même ligne, de chaque côté de la flèche. »",
      "first": "Jouez une minute : vous dites « grand », la classe répond « petit ». Lisez toute la liste ensemble, puis trouvez la première paire et barrez-la.",
      "stuck": "L’élève commence par le mot qu’il connaît le mieux. Il dit « le contraire de… » à voix haute et cherche la réponse dans la liste."
+    },
+    "G1-337": {
+     "say": "« Un seul mot veut dire le contraire. Attention, un autre veut dire presque la même chose : c’est le piège. Lisez tous les mots avant d’entourer. »",
+     "first": "Dites « grand ». La classe propose le contraire, puis un mot qui veut dire presque la même chose. Écrivez les deux et entourez le contraire.",
+     "stuck": "L’élève dit « Il n’est pas …, il est … » avec chaque mot. La phrase qui a du sens donne le contraire."
     }
    }
   },
@@ -2232,6 +2272,285 @@
    "say": "« Deux dessins, deux phrases. Je lis le début de chaque phrase. Dessinez votre idée, puis dites la phrase entière : j'écrirai la fin. »",
    "first": "Lisez à la classe les deux débuts de phrase de la fiche et donnez une idée à vous, avec trois traits au tableau. Chaque élève dit d'abord son idée à son voisin. Passez parmi eux pour écrire sous leur dictée.",
    "stuck": "Demandez : « Où ? Avec qui ? Avec quoi ? » L'élève peut partir de la récréation de ce matin. S'il ne trouve pas ses mots, il dessine et vous lui prêtez la phrase."
+  },
+  "2:spelling-rules": {
+   "say": "« La lettre c et la lettre g changent de son selon la voyelle qui vient après. Avant d’écrire, posez le doigt sur cette voyelle. Ensuite, choisissez. »",
+   "first": "Écrivez « facile » et « façade » au tableau. Demandez : « Quelle voyelle suit le c ? » Lisez la règle de la fiche à voix haute, puis faites le premier mot avec la classe.",
+   "stuck": "L’élève entoure la voyelle qui suit le trou, puis relit la règle : cette voyelle est-elle dans la liste ? Il lit enfin le mot entier pour entendre s’il sonne juste.",
+   "byType": {
+    "G2-052": {
+     "say": "« La lettre c et la lettre g changent de son selon la voyelle qui vient après. Avant d’écrire, posez le doigt sur cette voyelle. Ensuite, choisissez. »",
+     "first": "Écrivez « facile » et « façade » au tableau. Demandez : « Quelle voyelle suit le c ? » Lisez la règle de la fiche à voix haute, puis faites le premier mot avec la classe.",
+     "stuck": "L’élève entoure la voyelle qui suit le trou, puis relit la règle : cette voyelle est-elle dans la liste ? Il lit enfin le mot entier pour entendre s’il sonne juste."
+    }
+   }
+  },
+  "2:question-words": {
+   "say": "« Vous avez la réponse, vous cherchez la question. Regardez les mots en couleur : c’est à cela que votre question doit mener. »",
+   "first": "Dites : « Léa mange à midi. » Demandez : « Quelle question pose-t-on pour entendre “à midi” ? » Écrivez « Quand Léa mange-t-elle ? » et montrez la majuscule et le point d’interrogation.",
+   "stuck": "L’élève cherche si les mots en couleur disent une personne, un lieu, un moment ou un nombre. Il choisit alors le mot : qui, où, quand, combien.",
+   "byType": {
+    "G2-356": {
+     "say": "« Vous avez la réponse, vous cherchez la question. Regardez les mots en couleur : c’est à cela que votre question doit mener. »",
+     "first": "Dites : « Léa mange à midi. » Demandez : « Quelle question pose-t-on pour entendre “à midi” ? » Écrivez « Quand Léa mange-t-elle ? » et montrez la majuscule et le point d’interrogation.",
+     "stuck": "L’élève cherche si les mots en couleur disent une personne, un lieu, un moment ou un nombre. Il choisit alors le mot : qui, où, quand, combien."
+    },
+    "G2-357": {
+     "say": "« Regardez bien l’image. Qu’avez-vous envie de savoir ? Écrivez une question par ligne, avec le mot demandé au début et le point d’interrogation à la fin. »",
+     "first": "Laissez une minute pour regarder sans écrire. Deux élèves posent une question à voix haute ; la classe vérifie que c’est bien une question. Écrivez-en une au tableau.",
+     "stuck": "L’élève dit d’abord ce qu’il voit, avec une phrase. Aidez-le à la tourner : « Il court. Pourquoi court-il ? »"
+    }
+   }
+  },
+  "2:negative-exclamative": {
+   "say": "« Pour dire non, il faut deux petits mots, un de chaque côté du verbe : ne et pas. Trouvez d’abord le verbe, puis lisez la consigne de chaque exercice. »",
+   "first": "Dites « Il pleut » et faites dire le contraire. Écrivez « Il ne pleut pas » et entourez les deux petits mots. Rappelez « n’ » devant une voyelle : « Il n’est pas là. »",
+   "stuck": "L’élève souligne le verbe et pose un doigt de chaque côté : c’est la place de ne et de pas. Il relit la phrase à voix basse.",
+   "byType": {
+    "G2-054": {
+     "say": "« Pour dire non, il faut deux petits mots, un de chaque côté du verbe : ne et pas. Trouvez d’abord le verbe, puis lisez la consigne de chaque exercice. »",
+     "first": "Dites « Il pleut » et faites dire le contraire. Écrivez « Il ne pleut pas » et entourez les deux petits mots. Rappelez « n’ » devant une voyelle : « Il n’est pas là. »",
+     "stuck": "L’élève souligne le verbe et pose un doigt de chaque côté : c’est la place de ne et de pas. Il relit la phrase à voix basse."
+    }
+   }
+  },
+  "2:questions-on-and-between-lines": {
+   "say": "« Lisez l’histoire deux fois. Pour certaines questions, vous pourrez montrer la réponse du doigt. Pour d’autres, il faudra réfléchir avec les indices. »",
+   "first": "Lisez le texte à voix haute pendant que la classe suit. Dites : « J’arrive tout mouillé et je secoue mes cheveux. Quel temps fait-il ? Je ne l’ai pas dit, vous l’avez deviné. » Faites la première question ensemble.",
+   "stuck": "Demandez : « Peux-tu me montrer la ligne ? » Si oui, la réponse est écrite. Si non, l’élève souligne deux indices et dit ce qu’ils lui font penser.",
+   "byType": {
+    "G2-714": {
+     "say": "« Lisez l’histoire deux fois. Pour certaines questions, vous pourrez montrer la réponse du doigt. Pour d’autres, il faudra réfléchir avec les indices. »",
+     "first": "Lisez le texte à voix haute pendant que la classe suit. Dites : « J’arrive tout mouillé et je secoue mes cheveux. Quel temps fait-il ? Je ne l’ai pas dit, vous l’avez deviné. » Faites la première question ensemble.",
+     "stuck": "Demandez : « Peux-tu me montrer la ligne ? » Si oui, la réponse est écrite. Si non, l’élève souligne deux indices et dit ce qu’ils lui font penser."
+    }
+   }
+  },
+  "3:check-statements-against-text": {
+   "say": "« Les lignes du texte sont numérotées. Lisez chaque phrase, puis cherchez la ligne qui en parle. C’est le texte qui décide, même si vous savez déjà beaucoup de choses sur l’animal. »",
+   "first": "Lisez le texte ensemble. Faites chercher une information : « Quelle ligne le dit ? » Si la page propose « ? », expliquez : on l’entoure quand le texte n’en dit rien.",
+   "stuck": "L’élève suit les lignes avec une règle, une par une. Il compare un seul mot à la fois : est-ce exactement ce que dit la phrase ?",
+   "byType": {
+    "G3-465": {
+     "say": "« Les lignes du texte sont numérotées. Lisez chaque phrase, puis cherchez la ligne qui en parle. C’est le texte qui décide, même si vous savez déjà beaucoup de choses sur l’animal. »",
+     "first": "Lisez le texte ensemble. Faites chercher une information : « Quelle ligne le dit ? » Si la page propose « ? », expliquez : on l’entoure quand le texte n’en dit rien.",
+     "stuck": "L’élève suit les lignes avec une règle, une par une. Il compare un seul mot à la fois : est-ce exactement ce que dit la phrase ?"
+    }
+   }
+  },
+  "2:cloze-context": {
+   "say": "« Lisez tout le texte une première fois sans écrire. Regardez ensuite les images : elles montrent les mots qui manquent. Recopiez chaque mot depuis la boîte. »",
+   "first": "Nommez les images avec la classe, sans dire où vont les mots. Complétez la première ligne ensemble et barrez le mot utilisé. Prévenez : il peut rester des mots dans la boîte.",
+   "stuck": "L’élève lit la phrase en disant « hum » à la place du trou. Il essaie deux mots et garde celui qui a du sens.",
+   "byType": {
+    "G2-350": {
+     "say": "« Lisez tout le texte une première fois sans écrire. Regardez ensuite les images : elles montrent les mots qui manquent. Recopiez chaque mot depuis la boîte. »",
+     "first": "Nommez les images avec la classe, sans dire où vont les mots. Complétez la première ligne ensemble et barrez le mot utilisé. Prévenez : il peut rester des mots dans la boîte.",
+     "stuck": "L’élève lit la phrase en disant « hum » à la place du trou. Il essaie deux mots et garde celui qui a du sens."
+    }
+   }
+  },
+  "2:articles-definite-indefinite": {
+   "say": "« Le déterminant est le petit mot placé devant le nom. Regardez le nom : est-il masculin ou féminin ? Y en a-t-il un ou plusieurs ? Choisissez ensuite. »",
+   "first": "Montrez un cahier et dites : « un cahier, le cahier, mon cahier, ce cahier ». Puis montrez plusieurs cahiers. La classe dit ce qui change. Faites la première ligne ensemble.",
+   "stuck": "L’élève dit le nom avec chaque petit mot proposé et écoute celui qui va. Il vérifie avec la fin du nom : un s dit souvent qu’il y en a plusieurs.",
+   "byType": {
+    "G2-639": {
+     "say": "« Le déterminant est le petit mot placé devant le nom. Regardez le nom : est-il masculin ou féminin ? Y en a-t-il un ou plusieurs ? Choisissez ensuite. »",
+     "first": "Montrez un cahier et dites : « un cahier, le cahier, mon cahier, ce cahier ». Puis montrez plusieurs cahiers. La classe dit ce qui change. Faites la première ligne ensemble.",
+     "stuck": "L’élève dit le nom avec chaque petit mot proposé et écoute celui qui va. Il vérifie avec la fin du nom : un s dit souvent qu’il y en a plusieurs."
+    }
+   }
+  },
+  "2:describe-precisely-with-adjectives": {
+   "say": "« Un adjectif dit comment est la personne, l’animal ou la chose. Il s’accorde avec le nom. Lisez toute la phrase avant de choisir ou d’écrire. »",
+   "first": "Dites « Je pense à un endroit de l’école » et laissez chercher. Ajoutez : « un endroit calme », puis « un petit endroit calme ». Quels mots nous aident à trouver ? Ce sont les adjectifs.",
+   "stuck": "L’élève cherche le nom, puis demande : « Comment est-il ? » Pour l’accord, il dit le groupe à voix haute, une fois au masculin, une fois au féminin : un long moment, une longue journée.",
+   "byType": {
+    "G2-983": {
+     "say": "« Un adjectif dit comment est la personne, l’animal ou la chose. Il s’accorde avec le nom. Lisez toute la phrase avant de choisir ou d’écrire. »",
+     "first": "Dites « Je pense à un endroit de l’école » et laissez chercher. Ajoutez : « un endroit calme », puis « un petit endroit calme ». Quels mots nous aident à trouver ? Ce sont les adjectifs.",
+     "stuck": "L’élève cherche le nom, puis demande : « Comment est-il ? » Pour l’accord, il dit le groupe à voix haute, une fois au masculin, une fois au féminin : un long moment, une longue journée."
+    }
+   }
+  },
+  "3:subject": {
+   "say": "« Trouvez le verbe, puis posez la question : qui est-ce qui, ou qu’est-ce qui ? La réponse est le groupe sujet, avec tous ses mots. »",
+   "first": "Écrivez « Ma grande sœur chante. » Demandez : « Qui est-ce qui chante ? » La classe répond en entier : « ma grande sœur », pas seulement « sœur ». Entourez le groupe.",
+   "stuck": "L’élève essaie « C’est … qui … » avec un groupe de mots de la phrase. Si la phrase reste juste, il a trouvé le sujet.",
+   "byType": {
+    "G3-661": {
+     "say": "« Trouvez le verbe, puis posez la question : qui est-ce qui, ou qu’est-ce qui ? La réponse est le groupe sujet, avec tous ses mots. »",
+     "first": "Écrivez « Ma grande sœur chante. » Demandez : « Qui est-ce qui chante ? » La classe répond en entier : « ma grande sœur », pas seulement « sœur ». Entourez le groupe.",
+     "stuck": "L’élève essaie « C’est … qui … » avec un groupe de mots de la phrase. Si la phrase reste juste, il a trouvé le sujet."
+    }
+   }
+  },
+  "3:subject-verb-agreement": {
+   "say": "« À l’oreille, on n’entend pas la différence. C’est le sujet qui vous le dit : s’il y en a plusieurs, le verbe se termine par e, n, t. Cherchez donc le sujet en premier. »",
+   "first": "Écrivez « Mon voisin chante » et « Mes voisins chantent ». Faites lire : à la fin, chante et chantent se disent de la même façon. La classe trouve ce qui a changé à l’écrit. Faites la première phrase ensemble.",
+   "stuck": "L’élève souligne le sujet et écrit 1 ou + au-dessus. Il regarde ce signe avant d’écrire la fin du verbe.",
+   "byType": {
+    "G2-056": {
+     "say": "« À l’oreille, on n’entend pas la différence. C’est le sujet qui vous le dit : s’il y en a plusieurs, le verbe se termine par e, n, t. Cherchez donc le sujet en premier. »",
+     "first": "Écrivez « Mon voisin chante » et « Mes voisins chantent ». Faites lire : à la fin, chante et chantent se disent de la même façon. La classe trouve ce qui a changé à l’écrit. Faites la première phrase ensemble.",
+     "stuck": "L’élève souligne le sujet et écrit 1 ou + au-dessus. Il regarde ce signe avant d’écrire la fin du verbe."
+    }
+   }
+  },
+  "2:lengthen-to-spell": {
+   "say": "« Certains mots se terminent par une lettre que l’on n’entend pas. Dites le féminin ou un mot de la même famille : la lettre se met à chanter. »",
+   "first": "Écrivez « petit » et dites « petite » : on entend le t. Faites pareil avec « gros, grosse ». La classe explique le truc avec ses mots, puis on fait la première ligne.",
+   "stuck": "Donnez vous-même le mot de la famille et faites durer sa fin. L’élève dit le son qu’il entend, puis écrit la lettre.",
+   "byType": {
+    "G2-643": {
+     "say": "« Certains mots se terminent par une lettre que l’on n’entend pas. Dites le féminin ou un mot de la même famille : la lettre se met à chanter. »",
+     "first": "Écrivez « petit » et dites « petite » : on entend le t. Faites pareil avec « gros, grosse ». La classe explique le truc avec ses mots, puis on fait la première ligne.",
+     "stuck": "Donnez vous-même le mot de la famille et faites durer sa fin. L’élève dit le son qu’il entend, puis écrit la lettre."
+    }
+   }
+  },
+  "2:verb-forms": {
+   "say": "« Le verbe est écrit de plusieurs façons sous chaque phrase. Cherchez qui fait l’action. C’est ce mot qui choisit la terminaison. »",
+   "first": "Écrivez au tableau « je chante, tu chantes, nous chantons, vous chantez, ils chantent » et lisez avec la classe. Cette aide peut rester affichée. Faites la première phrase ensemble.",
+   "stuck": "L’élève remplace le prénom ou le groupe par il, elle, ils ou elles. Il cherche ensuite la même terminaison au tableau.",
+   "byType": {
+    "G2-337": {
+     "say": "« Le verbe est écrit de plusieurs façons sous chaque phrase. Cherchez qui fait l’action. C’est ce mot qui choisit la terminaison. »",
+     "first": "Écrivez au tableau « je chante, tu chantes, nous chantons, vous chantez, ils chantent » et lisez avec la classe. Cette aide peut rester affichée. Faites la première phrase ensemble.",
+     "stuck": "L’élève remplace le prénom ou le groupe par il, elle, ils ou elles. Il cherche ensuite la même terminaison au tableau."
+    },
+    "G2-334": {
+     "say": "« Lisez le verbe de chaque tableau. Reliez chaque pronom à la forme qui va avec lui, puis complétez les phrases. »",
+     "first": "Faites réciter ensemble un verbe en -er : je danse, tu danses… Montrez au tableau comment relier deux mots d’un trait droit. On fait le premier pronom ensemble.",
+     "stuck": "L’élève commence par nous et vous : leurs terminaisons se reconnaissent tout de suite. Il relie les autres ensuite."
+    }
+   }
+  },
+  "2:root-words": {
+   "say": "« Les trois mots de chaque groupe sont de la même famille. Ils ont un morceau en commun, le radical. Entourez-le dans les trois mots, puis écrivez-le. »",
+   "first": "Écrivez « long, longueur, allonger » l’un sous l’autre. Un élève vient entourer ce qui est pareil. Demandez ce que ces mots ont en commun dans leur sens.",
+   "stuck": "L’élève compare les mots lettre après lettre, depuis le début. S’il y a un petit morceau devant, comme re-, il le cache avec un doigt.",
+   "byType": {
+    "G2-375": {
+     "say": "« Les trois mots de chaque groupe sont de la même famille. Ils ont un morceau en commun, le radical. Entourez-le dans les trois mots, puis écrivez-le. »",
+     "first": "Écrivez « long, longueur, allonger » l’un sous l’autre. Un élève vient entourer ce qui est pareil. Demandez ce que ces mots ont en commun dans leur sens.",
+     "stuck": "L’élève compare les mots lettre après lettre, depuis le début. S’il y a un petit morceau devant, comme re-, il le cache avec un doigt."
+    }
+   }
+  },
+  "1:story-or-information": {
+   "say": "« Vous allez lire deux textes courts sur le même animal. L’un est inventé, l’autre dit des choses vraies. Prouvez votre réponse avec un mot du texte. »",
+   "first": "Montrez deux livres de la classe, un album et un documentaire. « Lequel lirait-on pour savoir ce que mange une chouette ? » Lisez ensuite les deux textes à voix haute.",
+   "stuck": "Demandez : « Est-ce que l’animal parle ou porte des vêtements ? » L’élève souligne ce détail, puis il choisit.",
+   "byType": {
+    "G2-887": {
+     "say": "« Vous allez lire deux textes courts sur le même animal. L’un est inventé, l’autre dit des choses vraies. Prouvez votre réponse avec un mot du texte. »",
+     "first": "Montrez deux livres de la classe, un album et un documentaire. « Lequel lirait-on pour savoir ce que mange une chouette ? » Lisez ensuite les deux textes à voix haute.",
+     "stuck": "Demandez : « Est-ce que l’animal parle ou porte des vêtements ? » L’élève souligne ce détail, puis il choisit."
+    }
+   }
+  },
+  "3:past-tense-verbs": {
+   "say": "« Est-ce déjà fini, est-ce maintenant, ou est-ce pour plus tard ? Cherchez un petit mot du temps. S’il n’y en a pas, regardez le verbe. »",
+   "first": "Dites trois phrases sur votre journée : « Ce matin, j’ai marché vite. Maintenant, je parle. Ce soir, je lirai. » La classe montre derrière, le sol ou devant. Faites la première phrase.",
+   "stuck": "L’élève dit la phrase en ajoutant hier, maintenant ou demain. Un seul de ces mots va bien avec le verbe.",
+   "byType": {
+    "G3-261": {
+     "say": "« Est-ce déjà fini, est-ce maintenant, ou est-ce pour plus tard ? Cherchez un petit mot du temps. S’il n’y en a pas, regardez le verbe. »",
+     "first": "Dites trois phrases sur votre journée : « Ce matin, j’ai marché vite. Maintenant, je parle. Ce soir, je lirai. » La classe montre derrière, le sol ou devant. Faites la première phrase.",
+     "stuck": "L’élève dit la phrase en ajoutant hier, maintenant ou demain. Un seul de ces mots va bien avec le verbe."
+    }
+   }
+  },
+  "2:describe-a-character": {
+   "say": "« Le physique, c’est ce que l’on peut dessiner. Le caractère, ce sont les actions du personnage qui le montrent. Lisez le portrait, puis cherchez les deux. »",
+   "first": "Pensez à un personnage d’album que la classe connaît. « Comment est-il à voir ? Et comment est-il avec les autres ? » Faites deux colonnes au tableau, puis lisez le portrait ensemble.",
+   "stuck": "Pour chaque détail, l’élève se demande : « Est-ce que je peux le dessiner ? » Si oui, c’est le physique. Sinon, il cherche ce que cette action dit du personnage.",
+   "byType": {
+    "G2-734": {
+     "say": "« Le physique, c’est ce que l’on peut dessiner. Le caractère, ce sont les actions du personnage qui le montrent. Lisez le portrait, puis cherchez les deux. »",
+     "first": "Pensez à un personnage d’album que la classe connaît. « Comment est-il à voir ? Et comment est-il avec les autres ? » Faites deux colonnes au tableau, puis lisez le portrait ensemble.",
+     "stuck": "Pour chaque détail, l’élève se demande : « Est-ce que je peux le dessiner ? » Si oui, c’est le physique. Sinon, il cherche ce que cette action dit du personnage."
+    }
+   }
+  },
+  "2:rewrite-with-a-constraint": {
+   "say": "« Le texte est déjà écrit, mais on y change une chose. Lisez bien laquelle. Avant d’écrire, cherchez tous les mots qui vont changer avec elle. »",
+   "first": "Écrivez « Il est petit. Il joue. » Transformez la phrase avec la classe : « Elle est petite. Elle joue. » Comptez les mots qui ont changé. Lisez ensuite la consigne de la fiche deux fois.",
+   "stuck": "L’élève souligne d’abord les mots à changer, sans rien écrire. Il réécrit une phrase à la fois et la relit à voix basse.",
+   "byType": {
+    "G2-058": {
+     "say": "« Le texte est déjà écrit, mais on y change une chose. Lisez bien laquelle. Avant d’écrire, cherchez tous les mots qui vont changer avec elle. »",
+     "first": "Écrivez « Il est petit. Il joue. » Transformez la phrase avec la classe : « Elle est petite. Elle joue. » Comptez les mots qui ont changé. Lisez ensuite la consigne de la fiche deux fois.",
+     "stuck": "L’élève souligne d’abord les mots à changer, sans rien écrire. Il réécrit une phrase à la fois et la relit à voix basse."
+    }
+   }
+  },
+  "2:prefixes": {
+   "say": "« Un petit morceau placé devant un mot change son sens. Lisez ce que veut dire le mot nouveau, puis choisissez le préfixe dans la clé. »",
+   "first": "Dites « lire, relire » et demandez ce que re- a changé. Lisez la clé de la fiche ensemble : chaque préfixe y est expliqué. Faites la première case avec la classe.",
+   "stuck": "L’élève cherche dans la phrase un indice : encore une fois, avant, trop, au-dessus. Il retrouve cet indice dans la clé.",
+   "byType": {
+    "G2-376": {
+     "say": "« Un petit morceau placé devant un mot change son sens. Lisez ce que veut dire le mot nouveau, puis choisissez le préfixe dans la clé. »",
+     "first": "Dites « lire, relire » et demandez ce que re- a changé. Lisez la clé de la fiche ensemble : chaque préfixe y est expliqué. Faites la première case avec la classe.",
+     "stuck": "L’élève cherche dans la phrase un indice : encore une fois, avant, trop, au-dessus. Il retrouve cet indice dans la clé."
+    }
+   }
+  },
+  "2:change-the-tense": {
+   "say": "« Le petit mot du temps a changé, alors le verbe change aussi. Dites la nouvelle phrase dans votre tête avant d’écrire ou d’entourer. »",
+   "first": "Lisez le modèle en haut de la fiche. Dites : « Maintenant, je joue. » La classe la redit avec un autre petit mot du temps qui se trouve sur la page.",
+   "stuck": "L’élève cherche l’infinitif du verbe, puis retrouve la bonne ligne dans son cahier ou sur l’affiche de conjugaison.",
+   "byType": {
+    "G2-060": {
+     "say": "« Le petit mot du temps a changé, alors le verbe change aussi. Dites la nouvelle phrase dans votre tête avant d’écrire ou d’entourer. »",
+     "first": "Lisez le modèle en haut de la fiche. Dites : « Maintenant, je joue. » La classe la redit avec un autre petit mot du temps qui se trouve sur la page.",
+     "stuck": "L’élève cherche l’infinitif du verbe, puis retrouve la bonne ligne dans son cahier ou sur l’affiche de conjugaison."
+    }
+   }
+  },
+  "2:describe-a-picture": {
+   "say": "« Regardez l’image. Les phrases sont commencées, c’est à vous de les finir. Les mots de la fiche sont là pour vous aider. »",
+   "first": "Lisez les mots de la boîte ensemble. Deux élèves terminent la première phrase à voix haute, de deux façons différentes. Les deux sont bonnes : chacun écrit la sienne.",
+   "stuck": "L’élève montre du doigt une chose de l’image et la nomme. Il ajoute ensuite un mot : comment est-elle, où est-elle ?",
+   "byType": {
+    "G2-299": {
+     "say": "« Regardez l’image. Les phrases sont commencées, c’est à vous de les finir. Les mots de la fiche sont là pour vous aider. »",
+     "first": "Lisez les mots de la boîte ensemble. Deux élèves terminent la première phrase à voix haute, de deux façons différentes. Les deux sont bonnes : chacun écrit la sienne.",
+     "stuck": "L’élève montre du doigt une chose de l’image et la nomme. Il ajoute ensuite un mot : comment est-elle, où est-elle ?"
+    },
+    "G2-300": {
+     "say": "« Aujourd’hui, vous écrivez votre petite histoire. Regardez l’image, choisissez des mots dans la boîte et faites des phrases entières. »",
+     "first": "Lisez la boîte à mots. Donnez deux minutes pour raconter l’histoire à son voisin. On écrit après, et chacun peut changer d’idée en route.",
+     "stuck": "Posez trois questions : « Qui est là ? Que se passe-t-il ? Et à la fin ? » L’élève écrit une phrase pour chaque réponse."
+    }
+   }
+  },
+  "2:steps-in-order": {
+   "say": "« Un mode d’emploi se lit du début à la fin avant de commencer. Regardez le matériel, puis les étapes. Chacune prépare la suivante. »",
+   "first": "Demandez à la classe comment on se lave les mains, dans l’ordre. Donnez l’étape du savon avant celle de l’eau : les élèves vous corrigent. Lisez ensuite le titre et le matériel.",
+   "stuck": "L’élève mime chaque étape. Quand il ne peut pas faire un geste, c’est qu’une autre étape doit venir avant.",
+   "byType": {
+    "G2-740": {
+     "say": "« Un mode d’emploi se lit du début à la fin avant de commencer. Regardez le matériel, puis les étapes. Chacune prépare la suivante. »",
+     "first": "Demandez à la classe comment on se lave les mains, dans l’ordre. Donnez l’étape du savon avant celle de l’eau : les élèves vous corrigent. Lisez ensuite le titre et le matériel.",
+     "stuck": "L’élève mime chaque étape. Quand il ne peut pas faire un geste, c’est qu’une autre étape doit venir avant."
+    }
+   }
+  },
+  "3:dictionary-glossary": {
+   "say": "« Dans un dictionnaire, les mots suivent l’ordre de l’alphabet. Si la première lettre est la même, on regarde la deuxième. L’alphabet de la fiche vous aide. »",
+   "first": "Rangez trois prénoms de la classe avec les élèves, puis deux prénoms qui commencent par la même lettre. Lisez ensuite la consigne du premier exercice.",
+   "stuck": "L’élève souligne la lettre à comparer dans chaque mot. Il pose le doigt sur l’alphabet : quelle lettre vient en premier ?",
+   "byType": {
+    "G3-772": {
+     "say": "« Dans un dictionnaire, les mots suivent l’ordre de l’alphabet. Si la première lettre est la même, on regarde la deuxième. L’alphabet de la fiche vous aide. »",
+     "first": "Rangez trois prénoms de la classe avec les élèves, puis deux prénoms qui commencent par la même lettre. Lisez ensuite la consigne du premier exercice.",
+     "stuck": "L’élève souligne la lettre à comparer dans chaque mot. Il pose le doigt sur l’alphabet : quelle lettre vient en premier ?"
+    }
+   }
   }
  }
 }

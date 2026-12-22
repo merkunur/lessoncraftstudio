@@ -12,13 +12,18 @@
 const GRADES = ['K', '1', '2', '3'];
 
 function yearHtml(c, h) {
-  const { ui, loc, esc, fill, HOST, CSS, ROWS, readAloud } = h;
+  const { ui, loc, esc, fill, HOST, CSS, ROWS, readAloud, units } = h;
   const g = String(c.grade), time = c.year.time;
   // the entry check of the first grade of a language (English: Kindergarten; German: Klasse 1): a beginning check whose
   // parts are all lessons of its own grade (the beginning of a later grade asks the year before)
   const entry = time === 'beginning' && c.sections.every((s) => gradeOf(s.unit) === g);
   const prev = GRADES[GRADES.indexOf(g) - 1];
-  const how = entry ? ui.tpYearHow_entry : time === 'beginning' ? fill(ui.tpYearHow_beginning, { prev: ui['yearGrade_' + prev] }) : ui['tpYearHow_' + time + '_' + g] || ui['tpYearHow_' + time];
+  const how0 = entry ? ui.tpYearHow_entry : time === 'beginning' ? fill(ui['tpYearHow_beginning_' + g] || ui.tpYearHow_beginning, { prev: ui['yearGrade_' + prev] }) : ui['tpYearHow_' + time + '_' + g] || ui['tpYearHow_' + time];
+  // (fr-units-1, 2026-12-22) an end-of-year text may say what the check does not hold: {n} parts from {u} of {m} units, {list} = the
+  // units without a part ([[…]] stands only when there is one); tpYearNote_<time>_<grade>_<subject> = what the teacher checks besides
+  const all = units ? [...units.values()].filter((x) => String(x.grade) === g && x.subject === c.subject) : [], used = new Set(c.sections.map((s) => s.unit)), none = all.filter((x) => !used.has(x.id));
+  const how = fill(how0.replace(/\[\[(.*?)\]\]/g, (_, t) => (none.length ? t : '')), { n: c.sections.length, u: all.length - none.length, m: all.length, list: none.map((x) => x.title).join(' ; ') });
+  const note = ui['tpYearNote_' + time + '_' + g + '_' + c.subject];
   // a unit of another grade (the beginning of Grades 1-3 asks the year before) carries its grade after its title
   const unitName = (s) => s.unitTitle + (gradeOf(s.unit) !== g ? ' ' + fill(ui.yearPartGrade, { grade: ui['yearGrade_' + gradeOf(s.unit)] }) : '');
   const from = (s) => '<b>' + esc(unitName(s)) + '</b>, ' + esc(fill(ui.lessonIn || ui.lessonRef, { n: s.unitLesson })) + (ui.lessonColon || ': ') + esc(s.lessonTitle);
@@ -34,7 +39,7 @@ function yearHtml(c, h) {
     + '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">'
     + '<style>' + CSS + YEAR_CSS + '</style></head><body>'
     + '<header><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc(ui.tpYearEyebrow) + '</p><h1>' + esc(title) + '</h1></header>'
-    + '<section><h2>' + esc(ui.tpHowTitle) + '</h2><ul class="how"><li>' + [how, ui.yearFormsUse, ui.tpHow2, ui.tpHow3].map(esc).join('</li><li>') + '</li></ul><p class="honest">' + esc(ui.tpYearHonest) + '</p></section>'
+    + '<section><h2>' + esc(ui.tpHowTitle) + '</h2><ul class="how"><li>' + [how, ui.yearFormsUse, ui.tpHow2, ui.tpHow3].concat(note || []).map(esc).join('</li><li>') + '</li></ul><p class="honest">' + esc(ui.tpYearHonest) + '</p></section>'
     + '<section><h2>' + esc(ui.tpScoreTitle) + '</h2><table class="score"><thead><tr><th>' + esc(ui.tpColPart) + '</th><th>' + esc(ui.tpYearColFrom) + '</th><th>' + esc(ui.tpColFrom) + '</th><th class="n">' + esc(ui.tpColPoints) + '</th></tr></thead><tbody>' + score + '</tbody></table></section>'
     + readAloud(c)
     + '<section class="newpage"><h2>' + esc(ui.tpNextTitle) + '</h2><p class="lead">' + esc(ui.tpYearNextLead) + '</p><table class="next"><thead><tr><th>' + esc(ui.tpColPart) + '</th><th>' + esc(ui.tpYearColFrom) + '</th><th>' + esc(ui.tpYearColNext) + '</th><th>' + esc(ui.tpYearColPage) + '</th></tr></thead><tbody>' + next + '</tbody></table></section>'
@@ -46,5 +51,6 @@ const YEAR_CSS = `
 .next td.url { font-size: 8.5pt; color: #46625b; word-break: break-all; width: 52mm; }
 .next td:nth-child(2) { width: 50mm; }
 .grid th.ab, .grid td.ab { width: 12mm; }
+.grid th:last-child { width: 15mm; }
 `;
 module.exports = { yearHtml };

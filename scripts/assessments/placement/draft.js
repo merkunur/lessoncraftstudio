@@ -165,7 +165,8 @@ for (const [pathId, list] of Object.entries(STEPS)) {
       else startAt = { unit: su.id, unitSlug: su.slug, unitTitle: su.title, lesson: keyOf(sl), n: sl.n, title: sl.title, grade: String(su.grade), reason: opt.reason }; }
     steps.push(Object.assign({ unit: unitId, lesson: keyOf(l), n: l.n, title: l.title, type: (opt && opt.type) || part.type, grade: String(u.grade) }, alts.length ? { alts } : {}, startAt ? { startAt } : {}));
   }
-  steps.sort((a, b) => (GRADES.indexOf(a.grade) - GRADES.indexOf(b.grade)) || ((planAt.get(a.unit) ?? 99) - (planAt.get(b.unit) ?? 99)) || (a.n - b.n));
+  // (no, 2026-12-22) steps.<loc>.json may name paths whose order it rules itself ("$keepOrder": [path, …]): a ladder within one grade, the easy tables before the mixed ones
+  if (!(fs.existsSync(STEPS_FILE) && !STEPS_OF[loc] && (readJson(STEPS_FILE).$keepOrder || []).includes(pathId))) steps.sort((a, b) => (GRADES.indexOf(a.grade) - GRADES.indexOf(b.grade)) || ((planAt.get(a.unit) ?? 99) - (planAt.get(b.unit) ?? 99)) || (a.n - b.n));
   const grades = [...new Set(steps.map((s) => s.grade))];
   out.push({ id: 'placement-' + pathId, path: pathId, subject: SUBJECT[pathId] || 'literacy', slug: SLUG[pathId], grades, grade: steps[0] && steps[0].grade, parts: steps, ...(pathId === 'sentence-writing' && WRITING ? { writing: WRITING } : {}) });
 }

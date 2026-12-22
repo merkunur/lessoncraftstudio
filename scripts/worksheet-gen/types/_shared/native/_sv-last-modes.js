@@ -1,0 +1,85 @@
+/**
+ * _sv-last-modes.js: the seven pages in bild (åk 2 and 3) of batch sv-units-last, each a page() of _sv-world-3-kit.js.
+ * make(bank, K): another language can print the same tasks with its own bank.
+ */
+'use strict';
+const X = require('./_sv-last-art.js');
+function make(B, K) {
+  const { page, W, esc } = K, M = {}, WHO = ['bara flickor', 'bara pojkar', 'alla barn'], bare = (L) => L.map(([l, r]) => [{ text: l, key: l.replace(/\.$/, '') }, r]), S2 = 'Stämmer det? Kryssa.', KR = 'Svara på frågorna. Kryssa.';
+  const mid = (html) => `<div style="display:flex;justify-content:center;width:${W}px">${html}</div>`;
+
+  M.sagobild = page('sagobild', (g, b = B.SAGA) => {
+    const s = g.nth(b.stunder), [nf, nn, ff, fn] = g.nth(b.djup), flip = g.no % 2 === 0, at = Math.floor((g.no - 1) / 2) % 2 ? ['B', 'A'] : ['A', 'B'], tx = () => g.text(`Ur sagan om ${s.namn}.`, s.t);
+    return { words: [s.namn], how: { 1: 'Läs stycket högt två gånger. Eleverna blundar och ser bilden framför sig. Sedan kryssar de och ritar.', 2: 'Titta först på bilden med djup: samma papper, men en sak är nära och en är långt bort. Sedan ritar eleverna sagan på samma sätt.', 3: 'Eleverna läser själva, planerar med stödord och ritar. Samla teckningarna och låt klassen gissa var i sagan de hör hemma.' },
+      know: { 1: 'En bild till en saga visar ett ögonblick. Välj ett enda ögonblick: det gör bilden tydlig.', 2: 'Förgrunden är det som är närmast den som tittar, bakgrunden det som är längst bort. Saker långt bort ritas mindre och högre upp på marken.', 3: 'Färger kan visa känsla. Mörka färger kan göra bilden spännande, ljusa kan göra den glad. Det finns inget rätt svar.' },
+      key: { 1: `Ritbilden: ${s.k} ska synas.`, 2: `Teckningen: ${s.k} ska synas, något stort nära och något litet långt bort.`, 3: `Teckningen: ${s.k} ska synas och planen ska gå att känna igen.` },
+      1: () => [tx(), g.pick('Vad måste synas i bilden? Kryssa tre saker.', s.ja, s.nej, 3, 3, { cols: 3, min: 40, max: 52 }), g.draw('Rita bilden till sagan.', '', { min: 250, max: 440 })],
+      2: () => [g.art('Titta på bilden. Skriv rätt bokstav.', () => mid(X.depth([nf.pic, ff.pic], at, flip, 420, 176)), { min: 178 }), g.raw.letters('', [...(g.no % 2 ? [0, 1] : [1, 0]).map((i) => ({ text: ['i förgrunden, närmast oss', 'i bakgrunden, längst bort'][i], short: [nn, fn][i], ans: at[i] }))], { cols: 2, min: 44, max: 50 }), tx(), g.draw('Rita sagan. Rita något nära och något långt bort.', '', { min: 200, max: 330 })],
+      3: () => [tx(), g.form('Planera bilden. Skriv stödord.', ['', 'Min plan'], ['I förgrunden', 'I bakgrunden', 'Färger och känsla'], { rh: 42, w0: 190 }), g.draw('Rita bilden till sagan.', '', { min: 200, max: 300 }), g.write('Skriv en mening till bilden.', 1)] };
+  });
+
+  M.material = page('material', (g, b = B.MATERIAL) => {
+    const m = g.nth(b.prova);
+    return { how: { 1: 'Lägg fram sakerna om de finns i klassrummet. Eleverna känner på dem, säger vad de heter och drar streck.', 2: 'Prata om orden teckna, måla, forma och fotografera. Eleverna kryssar och jämför med en kamrat.', 3: 'Lägg fram de tre materialen. Eleverna ritar samma sak tre gånger och jämför hur det blev.' },
+      know: { 1: 'Med ett verktyg arbetar man, till exempel med en pensel eller en sax. Ett material blir en del av bilden, till exempel färg, lera eller papper.', 2: 'Att forma i lera kallas också att modellera. Kol och krita räknas till teckning, vattenfärg till måleri.', 3: 'Blyerts ger tunna streck, krita breda och ojämna, vattenfärg mjuka ytor. Därför passar de till olika bilder.' }, safe: { 1: 'Saxen lämnas över med handtaget först.' },
+      key: { 3: 'Skrivuppgiften: valet är fritt, men eleven ska säga varför, till exempel att kritan gav breda streck.' }, words: { 3: [m] },
+      1: () => [g.match('Vad gör man med saken? Dra streck.', b.gor, 5, { lw: 300, rw: 260, min: 62, max: 84 }), g.tf(S2, b, 5)],
+      2: () => [g.sort('Vad använder man det till? Kryssa.', ['teckna', 'måla', 'forma', 'fotografera'], [b.teckna, b.mala, b.forma, b.foto], 6, { colW: 100, min: 56, max: 66 }), g.ask(KR, b.fraga, 2)],
+      3: () => [g.draw(`Rita ${m} tre gånger, med tre olika material.`, ['blyertspenna', 'krita', 'vattenfärg'], { min: 200, max: 270 }), g.form('Hur blev det? Skriv.', ['Material', 'Så ser strecken ut', 'Bra till'], ['blyertspenna', 'krita', 'vattenfärg'], { rh: 44, w0: 150 }), g.write('Vilken bild blev bäst? Skriv varför.', 2)] };
+  });
+
+  M.kollage = page('kollage', (g, b = B.KOLLAGE) => {
+    const kind = g.nth(['fisk', 'fagel', 'hus', 'fisk', 'fagel']), r = g.rng('papper'), P = r.shuffle(Object.keys(b.papper)), m = { a: P[0], b: P[1], c: P[2], d: P[3] }, at = r.shuffle(['A', 'B', 'C', 'D']), L = { a: at[0], b: at[1], c: at[2], d: at[3] }, rows = r.shuffle(['a', 'b', 'c', 'd']).map((k) => ({ f: { own: 'l-p-' + m[k] }, text: b.papper[m[k]], ans: L[k] }));
+    const strip = r.shuffle(Object.keys(X.SHAPE)).slice(0, 6).map((s, i) => [s, P[i % 6]]), tema = g.nth(b.tema), N3 = g.lv === 3 ? g.take(b.nytt, 3) : [];
+    return { how: { 1: 'Titta på kollaget: varje del kommer från ett annat papper. Eleverna skriver bokstäverna. Sedan klipper de ut bitarna längst ner och gör en egen bild.', 2: 'Visa ett kollage. Eleverna skriver ordningen, svarar och planerar ett eget kollage.', 3: 'Prata om att en bild berättar något nytt när den hamnar på en ny plats. Eleverna skriver och planerar.' },
+      know: { 1: 'Ordet kollage kommer från det franska ordet för att klistra. Bitarna får sticka utanför varandra och vändas upp och ner.', 2: 'Lägg först, klistra sist. Då kan man prova flera lösningar. Det som ska ligga underst klistras först.', 3: 'Att använda en gammal bild på ett nytt sätt är vanligt i konst och reklam. I klassrummet klipper vi i papper som läraren har delat ut.' }, safe: 'Klipp bara i papper och bilder som läraren har sagt att ni får klippa i.',
+      key: { 3: 'Skrivuppgiften har flera svar. Den nya bilden berättar något annat, till exempel en saga om ett djur på fel plats.' }, words: { 1: strip.map((x) => x.join(' ')).concat([tema]), 2: [tema] },
+      1: () => [g.art(`Det här är ett kollage. Vilken del av ${b.delar[kind]} är av vilket papper? Skriv bokstaven.`, () => mid(X.collage(kind, m, L, 158)), { min: 160 }), g.raw.letters('', rows, { cols: 2, min: 52, max: 56, figMax: 48 }), g.draw(`Klipp ut bitarna. Gör ${tema}. Rita till det som saknas.`, '', { min: 140, max: 230 }), g.art('', () => `<div style="display:flex;justify-content:space-between;width:${W}px;box-sizing:border-box;border-top:2px dashed #8C857A;padding:7px 6px 0">${strip.map(([s, p]) => X.cut(s, p, 92)).join('')}</div>`, { min: 102 })],
+      2: () => [g.steps('Så gör man ett kollage. Skriv 1 till 5.', b.steg, { min: 40, max: 52 }), g.ask(KR, b.fraga, 2), g.form(`Planera ett eget kollage: ${tema}.`, ['', 'Min plan'], ['Papper och bilder', 'Underst', 'Överst'], { rh: 44, w0: 190 })],
+      3: () => [g.art('En gammal bild på en ny plats. Läs och titta.', () => `<div style="display:flex;justify-content:space-between;width:${W}px">${N3.map(([f, t]) => `<div style="width:215px;display:flex;flex-direction:column;align-items:center;gap:5px">${X.pasted(f.pic, f.g, 208)}<div class="w3-cap" data-dk-box style="width:210px;font-size:16px;line-height:19px">${esc(t)}</div></div>`).join('')}</div>`, { min: 222, words: N3.map((x) => x[2]) }), g.form('Vad berättar den nya bilden? Skriv.', ['Bilden', 'I den nya bilden …'], N3.map((x) => x[2]), { rh: 44, w0: 130 }), g.draw('Rita hur ditt eget kollage ska se ut.', '', { min: 150, max: 230 })] };
+  });
+
+  M.foto = page('foto', (g, b = B.FOTO) => {
+    const s = g.nth(b.serie), jakt = g.lv === 1 ? g.take(b.jakt, 6) : [];
+    return { how: { 1: 'Titta på fotona och säg hur de är tagna. Sedan går eleverna på fotojakt i par med en surfplatta.', 2: 'Visa hur ni sparar foton i er mapp. Eleverna skriver ordningen, drar streck och skriver om två egna foton.', 3: 'Eleverna planerar tre foton som berättar något. De fotar, för över bilderna till datorn och väljer.' },
+      know: { 1: 'Avståndet ändrar vad vi ser. På nära håll syns små saker, på långt håll syns platsen.', 2: 'Att föra över foton betyder att flytta eller kopiera dem från kameran till en annan plats, till exempel klassens mapp.', 3: 'Tre foton räcker till en berättelse: början, mitten och slutet.' }, safe: 'Använd skolans surfplattor eller kameror. Fråga alltid den som ska synas på fotot, och fota inte i omklädningsrum eller på toaletten.',
+      key: { 1: 'Fotojakten: alla foton som passar är rätt.', 2: 'Tabellen: eleven beskriver sina egna foton.', 3: 'Planen är fri. Fotona ska hänga ihop.' }, words: { 1: jakt, 3: [s] },
+      1: () => [g.sort('Hur är fotot taget? Kryssa.', ['på nära håll', 'på långt håll', 'uppifrån'], [b.nara, b.langt, b.upp], 5, { colW: 116, min: 66, max: 78 }), g.check('Fotojakt! Kryssa när du har tagit fotot.', jakt, { cols: 2, min: 38, max: 50 })],
+      2: () => [g.steps('Från kameran till klassens mapp. Skriv 1 till 6.', b.steg, { cols: 2, min: 48, max: 58 }), g.match('Vad kan man göra åt det? Dra streck.', bare(b.fel), 4, { lw: 300, rw: 330, min: 50, max: 58 }), g.form('Skriv om två av dina foton.', ['', 'Vad visar det?', 'Hur tog du det?'], ['Foto 1', 'Foto 2'], { rh: 40, w0: 90 })],
+      3: () => [g.ask('Svara på frågan. Kryssa.', b.fraga, 1), g.draw(`Planera tre foton: ${s}. Rita.`, ['början', 'mitten', 'slutet'], { min: 150, max: 230 }), g.form('Hur ska du ta fotona? Skriv.', ['', 'Det syns på fotot', 'Nära, långt ifrån eller uppifrån?'], ['Foto 1', 'Foto 2', 'Foto 3'], { rh: 40, w0: 90 }), g.write('Vilket foto blev bäst? Skriv varför.', 2)] };
+  });
+
+  M.danu = page('danu', (g, b = B.DANU) => {
+    const order = { 1: [0, 1, 2, 3, 0], 2: [2, 0, 3, 1, 2], 3: [0, 1, 2, 3, 1] }[g.lv], p = b.par[g.nth(order)], bild = (h = 168) => g.art('Titta noga på bilderna.', () => X.pair(p.a, p.b, W, esc, h), { min: h + 28 });
+    const R = { l: 'den gamla', r: 'den nya' };
+    return { words: [p.id], how: { 1: 'Täck först över texten. Vad ser eleverna? Sedan läser ni meningarna och letar i bilderna.', 2: 'Skilj på det som syns och det man bara tror. Eleverna kryssar och skriver egna tankar.', 3: 'Läs förklaringen och jämför de två bilderna. Ta gärna fram en bild ur en tidning och en målning ur en bok och prata om dem på samma sätt.' },
+      know: { 1: b.om[p.id], 2: b.om[p.id], 3: 'En dokumentär bild ska visa något som har funnits eller hänt. Ändå har någon valt vad som är med. En konstbild får visa en känsla, en dröm eller något påhittat.' }, safe: { 1: 'Bilderna är tecknade efter hur gamla bilder kan se ut. Visa gärna ett äkta gammalt foto också.', 2: 'Bilderna är tecknade efter hur gamla bilder kan se ut. Ingen elev måste ta med ett familjefoto.' },
+      key: { 1: 'Den sista uppgiften: frågan ska handla om något i den gamla bilden.', 2: 'Tabellen: det vi ser går att peka på. Det vi tror behöver ett därför.', 3: 'Skrivuppgiften: till exempel att natten kan kännas stor och levande, eller att huset känns varmt och tryggt.' },
+      1: () => [bild(), g.sort('Vilken bild stämmer det på? Kryssa.', [R.l, R.r, 'båda'], [p.gammal, p.ny, p.bada], 5, { colW: 96, size: p.bada.length > 1 ? [2, 2, 1] : [2, 2, 1] }), g.write('Vad undrar du om den gamla bilden? Skriv en fråga.', 1)],
+      2: () => [bild(160), g.sort('Ser vi det, eller tror vi det? Kryssa.', ['vi ser det', 'vi tror det'], [p.ser, p.tror], 4, { colW: 104, min: 36 }), g.form('Välj en av bilderna. Skriv.', ['', 'Mina tankar'], ['Jag ser', 'Jag tror', 'Jag undrar'], { rh: 42, w0: 130 })],
+      3: () => [g.art('En konstbild och en dokumentär bild av ett hus.', () => X.pair(['l-malning', 'En målning av ett hus på natten'], ['l-husfoto', 'Ett foto av ett hus'], W, esc, 134), { min: 164 }), g.text('', b.skillnad), g.sort('Konstbild eller dokumentär bild? Kryssa.', ['konstbild', 'dokumentär bild'], [b.konst, b.dok], 5, { colW: 118, min: 34 }), g.write('Hur känns natten på målningen? Skriv varför.', 2)] };
+  });
+
+  M.norm = page('norm', (g, b = B.NORM) => {
+    const rows = g.lv === 1 ? K.T(b.annons, 3, g.ctx, 'norm-annons', [1, 1, 1]) : [], bild = g.nth(b.bilder), [fa, fs, pa, ps] = g.nth(b.rakna), girls = /docka|nalle/.test(bild);
+    return { words: { 1: rows.map((r) => r.x), 2: [String(fa * 100 + pa)], 3: [bild] },
+      how: { 1: 'Titta på de tre påhittade reklambilderna. Vilka barn är med? Eleverna kryssar och svarar.', 2: 'Läs om klassen i Växjö. Räkna sedan i tabellen, som visar en påhittad katalog. Ta gärna fram en riktig katalog och räkna på samma sätt.', 3: 'Eleverna undersöker en reklambild och gör en ny som bjuder in alla.' },
+      know: { 1: 'Normer finns om mycket: leksaker, kläder, färger, idrotter. En stereotyp bild visar en hel grupp som om alla vore likadana.', 2: 'Klassen gick i sexan. De anmälde julkatalogen från 2008, och 2009 fällde Reklamombudsmannens nämnd den. Reklamombudsmannen är näringslivets egen granskare, inte en myndighet.', 3: 'Bilder i spel, filmer och reklam är valda av någon. Det går att välja annorlunda.' }, safe: 'Prata om bilderna, inte om eleverna i klassen. Alla får tycka om vad de vill, också det som reklamen visar.',
+      key: { 2: `Skrivuppgiften: till exempel att de flesta flickorna är stilla (${fs} av ${fa + fs}) och de flesta pojkarna rör sig (${pa} av ${pa + ps}).`, 3: `Bilden visar bara ${girls ? 'flickor' : 'pojkar'}. ${girls ? 'Pojkarna' : 'Flickorna'} saknas. Den nya bilden ska visa olika barn och ha en text som gäller alla.` },
+      1: () => [g.art('Titta på reklamen. Den är påhittad.', () => X.annonser(rows.map((r) => r.x), W), { min: 188 }), { ...g.raw.sort('Vilka vänder sig reklamen till? Kryssa.', WHO, rows.map((r, i) => ({ text: `Reklam ${'ABC'[i]}`, key: r.c, noLetter: true })), { colW: 116, min: 34, max: 50 }), key: rows.map((r, i) => `Reklam ${'ABC'[i]}: ${WHO[r.c]}`).join(' · ') }, g.text('Läs.', b.text), g.ask('Svara på frågan. Kryssa.', b.fraga, 1)],
+      2: () => [g.text('Läs.', b.katalog), g.ask('Svara på frågan. Kryssa.', b.kfraga, 1, { min: 50 }), g.table('En klass räknade barnen i en annan katalog.', ['', 'rör sig', 'är stilla'], [['flickor', String(fa), String(fs)], ['pojkar', String(pa), String(ps)]]), g.raw.nums('Räkna.', [g.no % 2 ? { q: 'Hur många fler pojkar än flickor rör sig?', a: String(pa - fa), unit: 'pojkar' } : { q: 'Hur många fler flickor än pojkar är stilla?', a: String(fs - ps), unit: 'flickor' }], { min: 42 }), g.write('Vad lägger du märke till? Skriv.', 2)],
+      3: () => [g.art('Titta på reklamen. Den är påhittad.', () => mid(K.ART.scene(bild, 220, 165)), { min: 165 }), g.form('Undersök reklamen. Skriv.', ['Fråga', 'Mitt svar'], ['Vilka syns?', 'Vad får vi veta av texten?', 'Vilka saknas?'], { rh: 42, w0: 230 }), g.draw('Gör om reklamen så att alla barn känner sig välkomna. Rita och skriv en ny text.', '', { min: 180, max: 270 })] };
+  });
+
+  M.lov = page('lov', (g, b = B.LOV) => {
+    const k = g.nth(b.kalla), k2 = g.nth(b.kalla.slice(2).concat(b.kalla.slice(0, 2))), y = g.nth(b.dog), brev = g.nth(b.brev);
+    return { how: { 1: 'Prata om reglerna i klassen: när frågar vi innan vi tar en bild eller visar den för andra? Eleverna kryssar.', 2: 'Läs texten högt. Eleverna skriver orden och drar streck.', 3: 'Visa hur en källa kan se ut under en bild i en bok. Eleverna skriver källor och en fråga om lov.' }, words: { 3: [k[2], String(y), brev] },
+      know: { 1: 'Den som har skapat en bild bestämmer över den. Den som syns på en bild har också rätt att bli tillfrågad.', 2: 'Upphovsrätten finns från det att bilden är gjord. Man behöver inte anmäla den. Bara den som skapat bilden, eller den som har fått rätten, kan ge lov.', 3: 'Upphovsrätten till ett konstverk gäller till och med det sjuttionde året efter det år då konstnären dog (43 § upphovsrättslagen). Enkla vardagsfoton skyddas i 50 år.' }, safe: 'Bilder på barn läggs bara ut om barnet vill och vårdnadshavarna har sagt ja. Känner sig en elev utsatt av en bild: hjälp till att få bort den.',
+      key: { 3: `Källorna: ${k[2]}. ${k2[2]}. Brevet: vem du är, vilken bild du vill använda och till vad.` },
+      1: () => [g.sort('Går det bra direkt, eller måste du fråga först? Kryssa.', ['det går bra', 'fråga först'], [b.okej, b.fraga], 6, { colW: 110 }), g.tf(S2, b, 4)],
+      2: () => [g.text('Läs.', b.text), g.gaps('Skriv rätt ord.', b.ord, 3, { extra: [] }), g.match('Vem ska du fråga? Dra streck.', bare(b.vem), 4, { lw: 330, rw: 290, min: 50, max: 64 })],
+      3: () => [g.text('Läs.', ['Källan talar om vad det är för bild, vem som har gjort den och var den finns.', 'Foto: Mia Åberg, ur boken Skogens djur.']), g.form('Skriv källan till bilderna.', ['Det här vet du', 'Källa'], [{ f: k[0], text: k[1] }, { f: k2[0], text: k2[1] }], { rh: 72, w0: 340, figs: 52 }), g.raw.nums('Räkna.', [{ q: `En konstnär dog år ${y}. Upphovsrätten gäller i 70 år till. Vilket år är det sista?`, a: String(y + 70), unit: '' }], { min: 48 }), g.write(`Du vill ha med ${brev} i skoltidningen. Skriv och fråga om lov.`, 3, { start: 'Hej!' })] };
+  });
+  return M;
+}
+module.exports = { make };

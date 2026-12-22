@@ -12913,5 +12913,113 @@
   "G2-168": {
     "title": "Addition Tables Both Ways (French)",
     "instruction": "Write the missing number."
+  },
+  "K-126": {
+    "title": "Near or Far? Numbers on the Number Line (Dutch)",
+    "instruction": "Count the steps. Circle the number closest to the yellow card."
+  },
+  "K-127": {
+    "title": "Is Bear Counting Right? Find the Mistake (Dutch)",
+    "instruction": "Count the row. Circle the card that is wrong."
+  },
+  "K-128": {
+    "title": "Is That True? More, Fewer or the Same (Dutch)",
+    "instruction": "Do not trust the long row: count! Is Bear right?"
+  },
+  "K-129": {
+    "title": "Zero: Not a Single One (Dutch)",
+    "instruction": "How many are there? Circle the number."
+  },
+  "K-130": {
+    "title": "Is That Shared Fairly? (Dutch)",
+    "instruction": "One plate has too many. Circle that plate."
+  },
+  "K-131": {
+    "title": "Big, Bigger: Does Everything Grow Along? (Dutch)",
+    "instruction": "Small, middle or big: circle what fits the animal."
+  },
+  "K-132": {
+    "title": "The Recipe: for One and for Two (Dutch)",
+    "instruction": "Look at the recipe. How many do you need in all? Circle."
+  },
+  "K-133": {
+    "title": "Which Rug Is the Biggest? Comparing Area (Dutch)",
+    "instruction": "Count the tiles. Write 1 by the smallest rug, then 2 and 3."
+  },
+  "K-134": {
+    "title": "Tall Glass, Wide Glass: Where Is the Most Water? (Dutch)",
+    "instruction": "The water goes into another glass. Is it true what you hear?"
+  },
+  "K-135": {
+    "title": "Heavy or Light? Weighing with a Balance (Dutch)",
+    "instruction": "Think first. Which balance is right? Circle."
+  },
+  "K-136": {
+    "title": "What Time Is It? Full Hours on the Clock (Dutch)",
+    "instruction": "Look at the hands. Circle the alarm clock with the same time."
+  },
+  "K-137": {
+    "title": "The Calendar: How Many More Sleeps? (Dutch)",
+    "instruction": "Find the picture on the calendar. Which date? How many sleeps?"
+  },
+  "K-138": {
+    "title": "How Long Does It Take? Measuring Time (Dutch)",
+    "instruction": "Count the claps. For whom does it take longer or shorter?"
+  },
+  "K-139": {
+    "title": "Playing Shop: Pay with Whole Euros (Dutch)",
+    "instruction": "Which coins pay the exact price? Circle."
+  },
+  "K-140": {
+    "title": "The Toy Cupboard: What Is in the Wrong Place? (Dutch)",
+    "instruction": "Two things have changed places. Circle both on the right."
+  },
+  "K-106": {
+    "title": "Building Card: Build It with Blocks (Dutch)",
+    "instruction": "What comes first? Write 1, 2, 3, 4 and build it."
+  },
+  "K-107": {
+    "title": "Folding and Cutting a Paper Square (Dutch)",
+    "instruction": "Cut and unfold. Which shape do you see? Circle."
+  },
+  "K-108": {
+    "title": "Mirror Images: Look with a Little Mirror (Dutch)",
+    "instruction": "Is it a true mirror image? Look with the mirror. Circle the thumb."
+  },
+  "K-109": {
+    "title": "Shape Puzzles: Which Piece Fits and Which Does Not? (Dutch)",
+    "instruction": "Make the shadow. Which piece is left over? Circle."
+  },
+  "K-110": {
+    "title": "The Day Plan: What Are We Doing Today? (Dutch)",
+    "instruction": "Follow the arrow: what comes before or after? Circle."
+  },
+  "G2-037": {
+    "title": "Draw a Picture for the Story (Swedish)",
+    "instruction": "What is near and what is far away? Write the letter. Read and draw the tale."
+  },
+  "G2-038": {
+    "title": "Which Art Material Fits the Picture? (Swedish)",
+    "instruction": "Draw, paint, model or photograph? Tick. Answer the question."
+  },
+  "G2-039": {
+    "title": "Collage: Old Pictures Become a New One (Swedish)",
+    "instruction": "Write 1 to 5. Answer the question. Plan a collage of your own."
+  },
+  "G3-009": {
+    "title": "Photo Assignment: Near, Far and from Above (Swedish)",
+    "instruction": "Write 1 to 6. Draw lines. Write about two of your photographs."
+  },
+  "G3-010": {
+    "title": "Pictures Tell: Then and Now (Swedish)",
+    "instruction": "Do we see it or do we think it? Tick. Write what you see, think and wonder."
+  },
+  "G3-011": {
+    "title": "Pictures and Norms: Who Is in the Picture? (Swedish)",
+    "instruction": "Read about the class in Växjö. Answer and count. Write what you see."
+  },
+  "G3-012": {
+    "title": "May I Use the Picture? (Swedish)",
+    "instruction": "Read. Write the right word. Whom must you ask? Draw lines."
   }
 }

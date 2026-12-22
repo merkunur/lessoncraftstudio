@@ -46,7 +46,9 @@ const thin = (taught, lines) => taught < MIN_TAUGHT && !(taught >= MIN_COMPLETE 
 // a page of numbered goals (the Dutch kerndoelen: 15 to 20 broad goals for the whole primary school) is measured by the
 // goals we teach AND the lessons that stand under them
 const MIN_NUMBERED = 6, MIN_LESSONS = 30;
-const thinParts = (partBy, c) => (partBy === 'label' ? c.taught < MIN_NUMBERED || c.lessons < MIN_LESSONS : thin(c.taught, c.objectives));
+const thinParts = (partBy, c) => (partBy === 'label' ? c.taught < MIN_NUMBERED || c.lessons < MIN_LESSONS 
+  // (no, 2026-12-22) … or a whole area of a document that has few points: every one of its points has lessons (the fagområde of the Rammeplan: 7 of 7)
+  : thin(c.taught, c.objectives) && !(c.objectives >= 7 && c.taught === c.objectives && c.lessons >= MIN_LESSONS));
 // the strand names of the Common Core ELA standards by the letters their codes begin with (the site's own strand
 // labels, frontend/lib/seo/strand-names.ts, where the same names are keys)
 const ELA_STRANDS = { RL: 'Reading: Literature', RI: 'Reading: Informational Text', RF: 'Reading: Foundational Skills', W: 'Writing', SL: 'Speaking and Listening', L: 'Language' };
@@ -151,7 +153,9 @@ function assemble(loc, opts = {}) {
   const partKey = (id) => 'part-' + id.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const partsPage = (d, R, meta, where) => {
     const grades = (d.grades || [d.grade]).map(String);
-    const nodes = R.fw.nodes.filter((n) => n.f === d.framework && grades.includes(String(n.grade)));
+    // (no, 2026-12-22) `notGoals`: { id: why }: lines of the registry that are no goal of the document (a sentence of its introduction)
+    for (const k of Object.keys(d.notGoals || {})) if (!R.byId.has(k) || !d.notGoals[k]) bad(where + ': notGoals names ' + k + ', which is not in the registry, or gives no reason');
+    const nodes = R.fw.nodes.filter((n) => n.f === d.framework && grades.includes(String(n.grade)) && !(d.notGoals || {})[n.id]);
     const up = (n) => (n.parent ? R.byId.get(n.parent) : null);
     const headOf = (n) => { for (let x = up(n), g = 0; x && g < 12; x = up(x), g++) if (HEADINGS.has(x.kind)) return x; return null; };
     const topOf = (n) => { let t = n; for (let g = 0; up(t) && g < 12; g++) t = up(t); return t; };

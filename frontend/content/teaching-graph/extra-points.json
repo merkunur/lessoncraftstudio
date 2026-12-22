@@ -16,6 +16,9 @@
   "K:spaces-between-words": [
    "K-918",
    "K-907"
+  ],
+  "K:healthy-food": [
+   "K-969"
   ]
  },
  "points": [
@@ -10477,6 +10480,181 @@
    "strand": "Operations & Algebraic Thinking",
    "code": "2.OA.B.2",
    "skill": "Know the addition tables both ways: 8 + 6 = 14, 14 is 8 + 6, 8 and how many make 14"
+  },
+  {
+   "tp": "K:near-and-far-numbers",
+   "grade": "K",
+   "strand": "Counting & Cardinality",
+   "code": "K.CC.A.2",
+   "skill": "See on a number line to 20 which number is close to a given number and which is far away"
+  },
+  {
+   "tp": "K:find-the-counting-mistake",
+   "grade": "K",
+   "strand": "Counting & Cardinality",
+   "code": "K.CC.A.2",
+   "skill": "Hear and see what goes wrong when someone counts (a number left out, two numbers swapped) and put it right"
+  },
+  {
+   "tp": "K:check-more-fewer-same",
+   "grade": "K",
+   "strand": "Counting & Cardinality",
+   "code": "K.CC.C.6",
+   "skill": "Check a statement about two sets (more, fewer, the same) by pairing or counting, also when the longer row has fewer"
+  },
+  {
+   "tp": "K:zero",
+   "grade": "K",
+   "strand": "Counting & Cardinality",
+   "code": "K.CC.A.3",
+   "skill": "Use zero for a set with nothing in it, for what is left when all are taken away and at the end of a countdown"
+  },
+  {
+   "tp": "K:fair-shares",
+   "grade": "K",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "K.OA.A.3",
+   "skill": "Share up to ten things fairly among two or three children and say when a share is not fair"
+  },
+  {
+   "tp": "K:grows-along",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "K.MD.A.1",
+   "skill": "Say what changes along when something gets bigger, and that more children make smaller pieces"
+  },
+  {
+   "tp": "K:recipe-for-two",
+   "grade": "K",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "K.OA.A.2",
+   "skill": "Find how much is needed when a recipe is made two or three times"
+  },
+  {
+   "tp": "K:compare-area",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "K.MD.A.2",
+   "skill": "Compare the area of two or three rugs by counting equal tiles, also when their shapes differ"
+  },
+  {
+   "tp": "K:pour-and-compare",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "K.MD.A.2",
+   "skill": "Know that the amount of water stays the same when it is poured into a taller or wider glass, and measure with cups"
+  },
+  {
+   "tp": "K:weigh-with-a-balance",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "K.MD.A.2",
+   "skill": "Read a balance (heavier, lighter, the same) and weigh a thing with blocks"
+  },
+  {
+   "tp": "K:tell-full-hours",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "1.MD.B.3",
+   "skill": "Tell full hours from a clock with hands and from a digital clock"
+  },
+  {
+   "tp": "K:simple-calendar",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "K.MD.A.1",
+   "skill": "Find today, a day and a date on a week and month calendar and count how many sleeps are left"
+  },
+  {
+   "tp": "K:how-long-does-it-take",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "K.MD.A.1",
+   "skill": "Compare how long two things take, with claps in a steady beat and with a sand timer"
+  },
+  {
+   "tp": "K:pay-with-whole-euros",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "2.MD.C.8",
+   "skill": "Pay a price of whole units exactly with coins and notes and see whether there is enough money"
+  },
+  {
+   "tp": "K:what-is-in-the-wrong-place",
+   "grade": "K",
+   "strand": "Geometry",
+   "code": "K.G.A.1",
+   "skill": "Compare two cupboards and say what stands in the wrong place with above, below and next to"
+  },
+  {
+   "tp": "K:build-by-steps",
+   "grade": "K",
+   "strand": "Geometry",
+   "code": "K.G.B.5",
+   "skill": "Build a construction of blocks from a card, step by step, and say which blocks are needed"
+  },
+  {
+   "tp": "K:fold-and-cut-shapes",
+   "grade": "K",
+   "strand": "Geometry",
+   "code": "K.G.B.6",
+   "skill": "Predict which shape comes out when a paper square is folded, or folded and cut, and unfolded"
+  },
+  {
+   "tp": "K:read-a-day-plan",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "K.MD.B.3",
+   "skill": "Read a day plan and a simple week table: what comes first, what comes next, on which day"
+  },
+  {
+   "tp": "2:draw-a-story-picture",
+   "grade": "2",
+   "strand": "Art",
+   "code": "READINESS:draw-a-story-picture",
+   "skill": "Draw a narrative picture for a moment of a tale and place things in the foreground and the background"
+  },
+  {
+   "tp": "2:art-materials-what-for",
+   "grade": "2",
+   "strand": "Art",
+   "code": "READINESS:art-materials-what-for",
+   "skill": "Name tools and materials for drawing, painting, modelling and photography, try three and choose one for a purpose"
+  },
+  {
+   "tp": "2:collage-from-old-pictures",
+   "grade": "2",
+   "strand": "Art",
+   "code": "READINESS:collage-from-old-pictures",
+   "skill": "Use old pictures and papers again in a collage and tell what an old picture says in a new place"
+  },
+  {
+   "tp": "3:photo-assignment",
+   "grade": "3",
+   "strand": "Art",
+   "code": "READINESS:photo-assignment",
+   "skill": "Take photographs on purpose from near, far and above, move them to the class folder and choose the best"
+  },
+  {
+   "tp": "3:pictures-then-and-now",
+   "grade": "3",
+   "strand": "Art",
+   "code": "READINESS:pictures-then-and-now",
+   "skill": "Read old and new pictures: tell what is seen from what is believed, a documentary picture from a work of art"
+  },
+  {
+   "tp": "3:pictures-and-norms",
+   "grade": "3",
+   "strand": "Art",
+   "code": "READINESS:pictures-and-norms",
+   "skill": "Find norms and stereotypes in advertisements, games and films and make a picture that includes everyone"
+  },
+  {
+   "tp": "3:may-i-use-the-picture",
+   "grade": "3",
+   "strand": "Art",
+   "code": "READINESS:may-i-use-the-picture",
+   "skill": "Decide when to ask before using a picture, know what copyright is and name the source of a picture"
   }
  ]
 }

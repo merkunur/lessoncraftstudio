@@ -47,9 +47,9 @@ module.exports = {
   SJEKK: [
     { t: 'Snømannen', s: [['i går lagde vi en snømann.', 'I går lagde vi en snømann.', 'stor'], ['Han fikk en gammel hat.', 'Han fikk en gammel hatt.', 'dobbel'], ['Nesa var en gulrot', 'Nesa var en gulrot.', 'tegn'], ['Nå drypper han.', '', '']] },
     { t: 'Hunden vår', s: [['Hunden vår heter bella.', 'Hunden vår heter Bella.', 'stor'], ['Hun spiser alt', 'Hun spiser alt.', 'tegn'], ['En gang tok hun en sok.', 'En gang tok hun en sokk.', 'dobbel'], ['Den fant vi i hagen.', '', '']] },
-    { t: 'På hytta', s: [['Vi var på hyta.', 'Vi var på hytta.', 'dobbel'], ['det var kaldt inne.', 'Det var kaldt inne.', 'stor'], ['Mamma fyrte i ovnen', 'Mamma fyrte i ovnen.', 'tegn'], ['Så spiste vi suppe.', '', '']] },
-    { t: 'Bussturen', s: [['Jeg tok busen alene.', 'Jeg tok bussen alene.', 'dobbel'], ['Jeg satt helt foran', 'Jeg satt helt foran.', 'tegn'], ['onkel ventet på meg.', 'Onkel ventet på meg.', 'stor'], ['Vi gikk på kino.', '', '']] },
-    { t: 'Soppen', s: [['I skogen fant vi sop.', 'I skogen fant vi sopp.', 'dobbel'], ['noen kan man ikke spise.', 'Noen kan man ikke spise.', 'stor'], ['Soppkontrollen så på alle', 'Soppkontrollen så på alle.', 'tegn'], ['Vi stekte dem i smør.', '', '']] },
+    { t: 'I helga', s: [['Vi var på hyta.', 'Vi var på hytta.', 'dobbel'], ['det var kaldt inne.', 'Det var kaldt inne.', 'stor'], ['Mamma fyrte i ovnen', 'Mamma fyrte i ovnen.', 'tegn'], ['Så spiste vi suppe.', '', '']] },
+    { t: 'Alene i byen', s: [['Jeg tok busen alene.', 'Jeg tok bussen alene.', 'dobbel'], ['Jeg satt helt foran', 'Jeg satt helt foran.', 'tegn'], ['onkel ventet på meg.', 'Onkel ventet på meg.', 'stor'], ['Vi gikk på kino.', '', '']] },
+    { t: 'Middag fra skogen', s: [['I skogen fant vi sop.', 'I skogen fant vi sopp.', 'dobbel'], ['noen kan man ikke spise.', 'Noen kan man ikke spise.', 'stor'], ['En ekspert så på alle', 'En ekspert så på alle.', 'tegn'], ['Vi stekte dem i smør.', '', '']] },
   ],
   SKRIVOM: ['noe du har laget', 'et dyr du kjenner', 'en tur', 'noe du er god til', 'en gang du lo'],
 

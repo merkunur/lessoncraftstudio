@@ -5862,13 +5862,15 @@
     },
     {
      "id": "snohula",
-     "title": "Snøhula",
+     "title": "En borg av snø",
      "pictureWords": [
       "skuffe",
       "kakao",
       "hunden"
      ],
-     "newWords": [],
+     "newWords": [
+      "borg"
+     ],
      "pages": {
       "book": "smaboker-k629-snohula",
       "color": null,

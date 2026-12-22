@@ -60,15 +60,17 @@ const figurNavn = [
 
 /* ------------------------------------------------ merker på arkets egne kort: hva slags oppgave kortet er (data-lcs-nckind), så en del
  * av kartleggingen tar to ulike: svaret til venstre og til høyre, mønsteret som fortsetter med det første og det andre bildet.
- * `fn(kort)` gir merket, eller { kind, html } der kortet er endret, eller null der kortet ikke skal brukes. Bare norsk, bare kartleggingen. */
+ * `fn(kort, nummer, fasit)` gir merket, eller { kind, html } der kortet er endret (html alene: bare teksten er rettet), eller null der kortet er som arkets. Bare norsk, bare kartleggingen. */
 const KORT = /<section class="ws-card"[^]*?<\/section>/g;
+// (et ark der oppgavene ikke er <section class="ws-card">, men flater under hverandre: bare ordene blir rettet, oppgave for oppgave)
+const FLATE = /(?=<div class="ws-card-stage")/;
 const merk = (fn) => ({ chain(spec) {
   const own = typeof spec.checkPage === 'function' ? spec.checkPage : null, id = spec.id;
   return { checkPage(args, ctx) {
     const a = args || {}, x = ctx || {}, b = own ? own.call(this, a, x) : this.build(a, x.answerKey ? Object.assign({}, x, { check: false }) : x);
     if (String(a.locale || 'en').slice(0, 2) !== 'no' || (this && this.id && this.id !== id)) return b;
     let i = 0;
-    return Object.assign({}, b, { bodyHtml: b.bodyHtml.replace(KORT, (c) => { const r = fn(c, i++); if (!r) return c; const o = typeof r === 'string' ? { kind: r } : r; return (o.html || c).replace('<section class="ws-card"', '<section class="ws-card" data-lcs-nckind="' + o.kind + '"'); }) });
+    return Object.assign({}, b, { bodyHtml: b.bodyHtml.replace(KORT, (c) => { const r = fn(c, i++, !!x.answerKey); if (!r) return c; const o = typeof r === 'string' ? { kind: r } : r; return o.kind ? (o.html || c).replace('<section class="ws-card"', '<section class="ws-card" data-lcs-nckind="' + o.kind + '"') : o.html || c; }).split(FLATE).map((h, k) => (k || !i ? rett(h) : h)).join('') });
   } };
 } });
 // hvilken av to som er svaret: den første (venstre) eller den siste (høyre)
@@ -98,7 +100,38 @@ const hopp = (c) => { const a = Number((/data-lcs-a="(\d+)"/.exec(c) || [])[1]),
 const delOpp = (c) => { const m = /data-lcs-expanded="([cd]):(\d+)=/.exec(c); if (!m) throw new Error('no.math-checks: G2-401 uten tall'); const null0 = m[2].includes('0'); return m[1] === 'c' ? (null0 ? 'settsammen' : 'x') : null0 ? 'x' : 'delopp'; };
 // minusstykket (G2-256) står i samme del som plusstykket (G2-255): et skjult element foran de to rutene, ellers regnes de to kortene som like svarplasser
 const minus = (c) => { const h = c.replace('margin:2px 0"></div><div style="display:flex;gap:6px">', (m) => m + '<i hidden></i>'); if (h === c) throw new Error('no.math-checks: G2-256 uten svarrad'); return { kind: 'minus', html: h }; };
-const merker = { 'G2-256': merk(minus), 'G2-401': merk(delOpp), 'G1-118': merk(hopp), 'G2-509': merk(fortelling(['addChange'])), 'G2-510': merk(fortelling(['subStart'])), 'G2-518': merk((c) => (/data-lcs-regroup="\w+-new"/.test(c) ? fortelling(['add', 'cmpDiff'])(c) : 'x')), 'G2-221': merk(avrund), 'G3-323': merk(avrund), 'K-008': merk(sideAv(/<div class="ws-subgroup"[^>]*>/g)), 'K-606': merk(sideAv(/<span [^>]*data-lcs-choice="[^>]*>/g)), 'K-046': merk(nesteB), 'K-048': merk(nesteB), 'K-052': merk(nesteB), 'G1-232': merk(rikest) };
+// ord på kortene (gjennomlesingen av kartleggingene, 2026-12-22): regnefortellingene, gåten og målingene sier det slik en lærer sier det
+const FRUKT = /^(?:epler|pærer|bananer|sitroner|appelsiner|klementiner|plommer|ferskener|kiwier|mangoer|limer|meloner|vannmeloner|druer|fikener|grapefrukter|ananaser|papayaer|aprikoser|nektariner|kokosnøtter)$/;
+const RETT = [
+  // ingen finner sitroner om morgenen: en frukt som ikke plukkes her, blir solgt (bær finner vi i skogen)
+  (h) => { const m = />?finner \d+ ([a-zæøå]+)/.exec(h); return m && FRUKT.test(m[1]) ? h.replace(/\bfinner\b/g, 'selger') : h; },
+  (h) => h.replace(/( la [A-ZÆØÅ][a-zæøå]+) i\?/g, '$1 oppi?'),
+  (h) => h.replace(/fra starten/g, 'til å begynne med'),
+  (h) => h.replace(/\b([Dd]en) (grønne|svarte|røde|blå|gule|hvite|oransje|brune|grå|lange|korte) slangen/g, '$1 $2 hageslangen'),
+  (h) => h.replace(/Jeg er rund hele veien rundt og har ingen hjørner/g, 'Jeg er helt rund og har ingen hjørner'),
+  (h) => h.replace(/Den lengden det er flest av/g, 'Lengden det er flest av'),
+];
+const rett = (h) => RETT.reduce((t, f) => f(t), h);
+const tekst = (c) => { const h = rett(c); return h === c ? null : { html: h }; };
+/** merket fra `fn`, og ordene rettet */
+const medTekst = (fn) => (c, i, k) => { const r = fn(c, i, k), o = typeof r === 'string' ? { kind: r } : r || {}, h = rett(o.html || c); return { kind: o.kind, html: h }; };
+// punktdiagrammene: over tallinja står det hva tallene er (lengden på blyantene), og fasiten tegner kryssene (G2-516)
+const BLYANT = 'Lengden på blyantene';
+const plott = (c, i, k) => {
+  const m = /data-lcs-plotcard="([\d,]+)\|/.exec(c); if (!m) throw new Error('no.math-checks: G2-516 uten lengder'); const vals = m[1].split(',').map(Number);
+  let h = rett(c).replace(/(<div style="display:flex;justify-content:center">)(<svg )/, (_, a, b) => '<div style="text-align:center;font:800 15px/1.2 Nunito,sans-serif;color:#146B5E;padding-top:4px">' + BLYANT + '</div>' + a + b);
+  if (!h.includes(BLYANT)) throw new Error('no.math-checks: G2-516 uten tallinje');
+  if (k) h = h.replace(/<line x1="([\d.]+)" y1="([\d.]+)" [^>]*data-lcs-tick="(\d+)"\/>/g, (t, x, y, v) => t + vals.filter((z) => z === Number(v)).map((_, j) => `<path d="M${Number(x) - 7} ${Number(y) + 9 - 22 - j * 22} l14 -14 m0 14 l-14 -14" stroke="#C9552E" stroke-width="3" stroke-linecap="round" data-lcs-key-sample="1"/>`).join(''));
+  return { html: h };
+};
+const linjeMed = (id, ord) => (c) => { const h = c.replace(/(<div class="ws-graph" data-lcs-frame[^>]*display:flex;)(justify-content:center">)/, (_, a, b) => a + 'flex-direction:column;align-items:center;' + b + '<div style="font:800 15px/1.2 Nunito,sans-serif;color:#146B5E">' + ord + '</div>'); if (h === c) throw new Error('no.math-checks: ' + id + ' uten tallinje'); return { html: h }; };
+const linje = linjeMed('G3-335', 'Lengden på viskelærene (cm)');
+// tallene 1 til 6 på linja: øynene på en terning, ett kryss for hvert kast
+const terning = linjeMed('G2-240', 'Terningkast: ett kryss for hvert kast'), kast = (c) => { const n = Math.max(...[...c.matchAll(/data-lcs-qv="(\d+)"/g)].map((m) => Number(m[1]))); if (!(n <= 6)) throw new Error('no.math-checks: G2-240 med tall over 6'); return terning(c); };
+// like deler (G2-232): ett kort om halvdeler og ett om tredjedeler eller firedeler
+const deler = (c) => { const d = (/data-lcs-d="(\d)"/.exec(c) || [])[1]; if (!d) throw new Error('no.math-checks: G2-232 uten deler'); return d === '2' ? 'halve' : 'flere'; };
+const merker = { 'G2-256': merk(minus), 'G2-401': merk(delOpp), 'G1-118': merk(hopp), 'G2-509': merk(medTekst(fortelling(['addChange']))), 'G2-510': merk(medTekst(fortelling(['subStart']))), 'G2-518': merk(medTekst((c) => (/data-lcs-regroup="\w+-new"/.test(c) ? fortelling(['add', 'cmpDiff'])(c) : 'x'))),
+  'K-642': merk(tekst), 'G1-511': merk(tekst), 'G1-570': merk(tekst), 'G1-240': merk(tekst), 'G1-238': merk(tekst), 'G1-567': merk(tekst), 'G1-383': merk(tekst), 'G2-516': merk(plott), 'G3-335': merk(linje), 'G2-240': merk(kast), 'G2-232': merk(deler), 'G2-221': merk(avrund), 'G3-323': merk(avrund), 'K-008': merk(sideAv(/<div class="ws-subgroup"[^>]*>/g)), 'K-606': merk(sideAv(/<span [^>]*data-lcs-choice="[^>]*>/g)), 'K-046': merk(nesteB), 'K-048': merk(nesteB), 'K-052': merk(nesteB), 'G1-232': merk(rikest) };
 
 /* ------------------------------------------------ 1. trinn */
 const N = { 1: 'ett bilde', 2: 'to bilder', 3: 'tre bilder' };
@@ -145,7 +178,7 @@ const husItems = [['partall', [14, 28], [14, 27], [13, 28]], ['oddetall', [17, 2
   return { q: 'Hvilke to tall hører hjemme i huset for ' + hus + '?', right: t(r), wrong: w.map(t) };
 });
 // datoene følger kalenderen: ukedagen stemmer med datoen i samme år
-const dagItems = [['mandag 4. mai', 'klasseturen', '8. mai', 4], ['onsdag 10. juni', 'sommerfesten', '13. juni', 3], ['tirsdag 6. oktober', 'bursdagen til Noah', '14. oktober', 8], ['fredag 13. mars', 'forestillingen', '20. mars', 7], ['torsdag 5. november', 'idrettsdagen', '11. november', 6], ['lørdag 18. april', 'besøket hos bestemor', '23. april', 5], ['mandag 2. februar', 'skidagen', '12. februar', 10], ['tirsdag 15. september', 'turen til biblioteket', '24. september', 9]].map(([v, w, d, n]) => {
+const dagItems = [['mandag 4. mai', 'klasseturen', '8. mai', 4], ['onsdag 10. juni', 'sommerfesten', '13. juni', 3], ['tirsdag 6. oktober', 'bursdagen til Noah', '14. oktober', 8], ['fredag 13. mars', 'forestillingen', '20. mars', 7], ['torsdag 5. november', 'klassefesten', '11. november', 6], ['lørdag 18. april', 'besøket hos bestemor', '23. april', 5], ['mandag 2. februar', 'skidagen', '12. februar', 10], ['tirsdag 15. september', 'turen til biblioteket', '24. september', 9]].map(([v, w, d, n]) => {
   const a = Number(/\d+/.exec(v)[0]), b = Number(/\d+/.exec(d)[0]); if (b - a !== n) throw new Error('no.math-checks: dager ' + v + ' ' + d);
   const M = ['januar', 'februar', 'mars', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'desember'], D = ['søndag', 'mandag', 'tirsdag', 'onsdag', 'torsdag', 'fredag', 'lørdag'], [day, , month] = v.split(' ');
   if (D[new Date(2026, M.indexOf(month), a).getDay()] !== day) throw new Error('no.math-checks: ' + v + ' er ingen ' + day + ' i 2026');
@@ -202,7 +235,7 @@ const TIME = ['', 'ett', 'to', 'tre', 'fire', 'fem', 'seks', 'sju', 'åtte', 'ni
 // klokka viser kvart over eller kvart på; de gale svarene er den andre siden av samme time og kvarteret en time unna
 const kvartItems = [[3, 1], [5, 0], [8, 1], [10, 0], [2, 0], [7, 1], [11, 1], [4, 0], [9, 0], [6, 1], [1, 1], [12, 0]].map(([t, over]) => {
   const h = over ? t : (t === 1 ? 12 : t - 1), m = over ? 15 : 45, ved = over ? (t === 12 ? 1 : t + 1) : (t === 1 ? 12 : t - 1), ord = (o, x) => 'kvart ' + (o ? 'over ' : 'på ') + TIME[x];
-  return { q: 'Hva er klokka?', fig: { key: 'kvart ' + h + ':' + m, html: () => '<div style="align-self:center">' + clock({ h: h % 12, m, size: 168 }, {}).svg + '</div>' }, right: ord(over, t), wrong: [ord(!over, t), ord(over, ved)] };
+  return { q: 'Hva er klokka?', kind: over ? 'over' : 'paa', fig: { key: 'kvart ' + h + ':' + m, html: () => '<div style="align-self:center">' + clock({ h: h % 12, m, size: 168 }, {}).svg + '</div>' }, right: ord(over, t), wrong: [ord(!over, t), ord(over, ved)] };
 });
 const DAG = ['mandag', 'tirsdag', 'onsdag', 'torsdag', 'fredag', 'lørdag', 'søndag'];
 // en måned som kalender: uka begynner på mandag; svaret er ukedagen, og de gale svarene er dagen før og dagen etter
@@ -259,7 +292,7 @@ const hvem = (sol, i, x) => Object.keys(sol).find((k) => sol[k][i] === x);
 const SKAL = 'Nora, Jonas og Aisha har hvert sitt kjæledyr, og hvert dyr har sin egen matskål. Dyrene er en hund, en katt og en kanin. Én skål er rød, én er blå, og én er gul. Nora har hunden. Kaninen har den gule skåla. Jonas har ikke kaninen. Skåla til hunden er ikke rød.';
 const skal = (z) => z.Nora[0] === 'hund' && z[hvem(z, 0, 'kanin')][1] === 'gul' && z.Jonas[0] !== 'kanin' && z.Nora[1] !== 'rød';
 const g3b = [
-  to2(SKAL, ['Nora', 'Jonas', 'Aisha'], ['hund', 'katt', 'kanin'], ['rød', 'blå', 'gul'], skal, 'Hvilken farge har skåla til dyret Jonas har?', (z) => ({ right: z.Jonas[1], all: ['rød', 'blå', 'gul'] })),
+  to2(SKAL, ['Nora', 'Jonas', 'Aisha'], ['hund', 'katt', 'kanin'], ['rød', 'blå', 'gul'], skal, 'Hvilken farge har matskåla til dyret til Jonas?', (z) => ({ right: z.Jonas[1], all: ['rød', 'blå', 'gul'] })),
   to2(SKAL, ['Nora', 'Jonas', 'Aisha'], ['hund', 'katt', 'kanin'], ['rød', 'blå', 'gul'], skal, 'Hvem har kaninen?', (z) => ({ right: hvem(z, 0, 'kanin'), all: ['Nora', 'Jonas', 'Aisha'] })),
   to2('Emil, Sara og Oskar har med seg hver sin ting til lekeplassen: en sykkel, en sparkesykkel og et rullebrett. Én av tingene er grønn, én er rød, og én er hvit. Sara har sparkesykkelen. Sykkelen er grønn. Oskar har ikke sykkelen. Sparkesykkelen er ikke hvit.', ['Emil', 'Sara', 'Oskar'], ['sykkel', 'sparkesykkel', 'rullebrett'], ['grønn', 'rød', 'hvit'], (z) => z.Sara[0] === 'sparkesykkel' && z[hvem(z, 0, 'sykkel')][1] === 'grønn' && z.Oskar[0] !== 'sykkel' && z[hvem(z, 0, 'sparkesykkel')][1] !== 'hvit', 'Hvilken farge er det på rullebrettet?', (z) => ({ right: z[hvem(z, 0, 'rullebrett')][1], all: ['grønn', 'rød', 'hvit'] })),
   to2('Selma, Mikkel og Leah har hver sin brødskive og hver sin ting å drikke. På brødskivene er det brunost, syltetøy og hummus. De drikker melk, vann og te. Mikkel spiser brunost. Den som spiser syltetøy, drikker melk. Leah spiser ikke syltetøy. Mikkel drikker ikke vann.', ['Selma', 'Mikkel', 'Leah'], ['brunost', 'syltetøy', 'hummus'], ['melk', 'vann', 'te'], (z) => z.Mikkel[0] === 'brunost' && z[hvem(z, 0, 'syltetøy')][1] === 'melk' && z.Leah[0] !== 'syltetøy' && z.Mikkel[1] !== 'vann', 'Hva drikker Leah?', (z) => ({ right: z.Leah[1], all: ['melk', 'vann', 'te'] })),
@@ -267,7 +300,7 @@ const g3b = [
   to2('Tiril, Omar og Ella planter hver sin blomst i hver sin potte. Blomstene er en tulipan, en rose og en solsikke. Én potte er stor, én er middels, og én er liten. Omar planter rosa. Solsikka står i den store potta. Ella planter ikke solsikka. Rosa står ikke i den lille potta.', ['Tiril', 'Omar', 'Ella'], ['tulipan', 'rose', 'solsikke'], ['stor', 'middels', 'liten'], (z) => z.Omar[0] === 'rose' && z[hvem(z, 0, 'solsikke')][1] === 'stor' && z.Ella[0] !== 'solsikke' && z.Omar[1] !== 'liten', 'Hvor stor er potta til Ella?', (z) => ({ right: z.Ella[1], all: ['stor', 'middels', 'liten'] })),
 ];
 const eller = [
-  gaate('Nora, Tobias og Samira kommer til plassen på hver sin ting: en sykkel, en sparkesykkel og et rullebrett. Tobias har rullebrettet. Nora har sykkelen eller rullebrettet.', ['Nora', 'Tobias', 'Samira'], ['sykkelen', 'sparkesykkelen', 'rullebrettet'], [['Tobias', 'ja', 'rullebrettet'], ['Nora', 'eller', 'sykkelen', 'rullebrettet']], 'Hvem har sparkesykkelen?', 'sparkesykkelen'),
+  gaate('Nora, Tobias og Samira har med seg hver sin ting til lekeplassen: en sykkel, en sparkesykkel og et rullebrett. Tobias har rullebrettet. Nora har sykkelen eller rullebrettet.', ['Nora', 'Tobias', 'Samira'], ['sykkelen', 'sparkesykkelen', 'rullebrettet'], [['Tobias', 'ja', 'rullebrettet'], ['Nora', 'eller', 'sykkelen', 'rullebrettet']], 'Hvem har sparkesykkelen?', 'sparkesykkelen'),
   gaate('Oskar, Zara og Even har hver sin sekk: en rød, en grønn og en blå. Zara har den blå. Even har den blå eller den røde.', ['Oskar', 'Zara', 'Even'], ['rød', 'grønn', 'blå'], [['Zara', 'ja', 'blå'], ['Even', 'eller', 'blå', 'rød']], 'Hvilken farge har sekken til Oskar?', 'Oskar'),
   gaate('Emil, Hanna og Ahmed tar hver sin frukt: et eple, en pære og en klementin. Emil tar eplet. Ahmed tar eplet eller klementinen.', ['Emil', 'Hanna', 'Ahmed'], ['eplet', 'pæra', 'klementinen'], [['Emil', 'ja', 'eplet'], ['Ahmed', 'eller', 'eplet', 'klementinen']], 'Hvem tar pæra?', 'pæra'),
   gaate('Maja, Elias og Liv tegner hvert sitt dyr: et pinnsvin, ei ugle og en rev. Liv tegner pinnsvinet. Elias tegner pinnsvinet eller reven.', ['Maja', 'Elias', 'Liv'], ['pinnsvinet', 'ugla', 'reven'], [['Liv', 'ja', 'pinnsvinet'], ['Elias', 'eller', 'pinnsvinet', 'reven']], 'Hvilket dyr tegner Maja?', 'Maja'),

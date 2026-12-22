@@ -111,6 +111,11 @@ const CALENDAR = {
   'frk-lit-ecouter-des-histoires': [9, 16], 'frk-lit-comptines-rimes': [9, 17], 'frk-lit-alphabet-trois-ecritures': [12, 19], 'frk-lit-ecrire-en-cursive': [17, 27],
   'frk-lit-entendre-les-sons': [20, 34], 'frk-lit-dire-raconter': [18, 23], 'frk-lit-contes-et-personnages': [24, 29], 'frk-lit-a-quoi-servent-les-ecrits': [28, 34],
   'frk-lit-premiers-ecrits': [30, 36],
+  // French CE1, français (fr-units-2, 2026-12-22): first and last school week; units of a period run side by side; the year ends in week 36
+  'fr2-lit-reviser-les-sons': [1, 4], 'fr2-lit-phrase-et-ponctuation': [3, 6], 'fr2-lit-lire-et-comprendre-des-recits': [5, 8], 'fr2-lit-cursive-et-copie': [8, 15],
+  'fr2-lit-classes-de-mots': [8, 11], 'fr2-lit-verbe-au-present': [12, 15], 'fr2-lit-accords-groupe-nominal': [15, 19], 'fr2-lit-ecrire-a-partir-d-images': [16, 20], 'fr2-lit-contes-fables-poesie': [17, 30],
+  'fr2-lit-familles-prefixes-suffixes': [20, 23], 'fr2-lit-futur-et-imparfait': [21, 25], 'fr2-lit-lire-un-documentaire': [24, 28], 'fr2-lit-le-sens-des-mots': [28, 35], 'fr2-lit-passe-compose': [30, 33],
+  'fr2-lit-ecrire-et-parler-pour-quelqu-un': [31, 36],
 };
 const unitWeeks = (grade, lessons, ctx) => ctx && ctx.id && CALENDAR[ctx.id] ? CALENDAR[ctx.id][1] - CALENDAR[ctx.id][0] + 1 : Math.max(1, Math.round(unitDays(grade, lessons, ctx) / sessionsAWeek(grade, ctx)));
 // A PRESCHOOL THEME unit (Stage D-4, 2026-11-25; plan decision 5) is a theme WEEK, or two: its four lessons (literacy,

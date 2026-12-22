@@ -359,6 +359,23 @@
    "title": "Attendus de CP en français : le programme 2024 avec nos leçons",
    "metaTitle": "Attendus CP en français : programme 2024 et leçons",
    "metaDescription": "Les attendus de CP en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons."
+  },
+  {
+   "id": "francais-ce1",
+   "status": "pilot",
+   "registry": "fr",
+   "framework": "programme-2024-francais-cycle2",
+   "partBy": "domain",
+   "partsTitle": "Lecture, écriture, oral et langue",
+   "subject": "ela",
+   "grades": [
+    "2"
+   ],
+   "gradeLabel": "CE1",
+   "slug": "attendus-francais-ce1",
+   "title": "Attendus de CE1 en français : le programme 2024 avec nos leçons",
+   "metaTitle": "Attendus CE1 en français : programme 2024 et leçons",
+   "metaDescription": "Les attendus de CE1 en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons."
   }
  ]
 }

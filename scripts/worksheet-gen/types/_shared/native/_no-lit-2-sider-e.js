@@ -30,7 +30,7 @@ function nylyd({ level, v }, rng) {
     h += X.sec('Skriv en setning med to av ordene.', () => X.lines(1, { h: 54 }));
   } else {
     const q = step(B.NYSETN, v, 4, 2, 'n7'), d = [X.nth(['kikke', 'kyst', 'kysse', 'kilde'], v), X.nth(['skole', 'skatt', 'skål', 'skap', 'skuldre'], v), X.nth(['gikk', 'gynge', 'gitt', 'gyllen'], v), X.nth(['skitt', 'skyve', 'skitten', 'skygge'], v)];
-    h += X.sec('Hva er regelen? Skriv bokstavene som mangler.', () => X.cream(X.row(X.t('k, g og sk får ny lyd foran', 19) + X.ans('i', { w: 44, h: 38, calc: 'regel:i' }) + X.t('og', 19) + X.ans('y', { w: 44, h: 38, calc: 'regel:y' }), 9), W, 54, 'justify-content:center;') + X.row([['kylling', 1], ['kinn', 1], ['ski', 2], ['sky', 2]].map(([w, k]) => X.row(pc(w, 42) + X.t(w, 18, { html: co(w, k) }), 5)).join(''), 26), { gap: 5 });
+    h += X.sec('Fortell regelen til en venn. Skriv to ord til som følger den.', () => X.row([['kylling', 1], ['kinn', 1], ['ski', 2], ['sky', 2]].map(([w, k]) => X.row(pc(w, 42) + X.t(w, 18, { html: co(w, k) }), 5)).join(''), 26) + X.row(X.lines(1, { w: H2, h: 54 }) + X.lines(1, { w: H2, h: 54 }), 10), { gap: 5 }); X.pushKey(`${X.page().sec}a`, 'k, g og sk får ny lyd foran i og y. Ord til er for eksempel kiste, gynge og skitt.');
     h += X.sec('Skriv ordet som mangler.', () => bank(abc(q.map((x) => x[1]).concat([X.nth(['kiste', 'gutt', 'skinke', 'kikkert', 'skuffe'], v)]))) + hullskriv(q, { calc: 'nysetn', h: 54, lw: 150 }), { gap: 6 });
     h += X.sec('Læreren leser fire ord. Skriv dem.', () => X.grid(d.map((w, i) => X.row(X.num(i) + X.open(w, X.lines(1, { w: H2 - 34, h: 52, write: w }), 'diktat:' + w), 8)), 2, 4));
     X.readAloud('Les hvert ord to ganger, og si det i en setning', d.map((w, i) => `${i + 1}. ${w}`).join('\n'));

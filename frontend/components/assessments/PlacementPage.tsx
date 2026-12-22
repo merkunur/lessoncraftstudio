@@ -30,7 +30,7 @@ export default async function PlacementPage({ locale, ui, check, units }: { loca
     getTeacherGate(locale),
   ]);
   const planName = tTier('name');
-  const gradeLabel = (g: string) => (LEVEL_KEY[g] ? tLevel(LEVEL_KEY[g]) : g);
+  const gradeLabel = (g: string) => ui[`gradeName_${g}`] ?? (LEVEL_KEY[g] ? tLevel(LEVEL_KEY[g]) : g);
   const title = ui[`placeMetaTitle_${check.path}`];
   const crumb = ui[`placePath_${check.path}`];
   const url = canonicalUrl(localePath(locale, 'assessments', 'placement', check.slug));

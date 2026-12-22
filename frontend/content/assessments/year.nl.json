@@ -3257,6 +3257,17 @@
     },
     {
      "part": 7,
+     "slot": 7,
+     "unit": "nl2-keersommen-en-tafels",
+     "unitSlug": "keersommen-en-de-tafels-van-1-tot-en-met-5-en-10-groep-4",
+     "lesson": 11,
+     "key": "3:times-tables#keersommen-en-tafels-4",
+     "title": "De tafel van 4",
+     "type": "G3-368",
+     "tasks": 1
+    },
+    {
+     "part": 8,
      "slot": 8,
      "unit": "nl2-meten",
      "unitSlug": "meten-in-centimeter-en-meter-groep-4",
@@ -3267,7 +3278,7 @@
      "tasks": 1
     },
     {
-     "part": 8,
+     "part": 9,
      "slot": 9,
      "unit": "nl2-eerlijk-delen-en-breuken",
      "unitSlug": "eerlijk-verdelen-even-en-oneven-helften-en-kwarten-groep-4",
@@ -3278,7 +3289,7 @@
      "tasks": 2
     },
     {
-     "part": 9,
+     "part": 10,
      "slot": 10,
      "unit": "nl2-klok-kalender-geld",
      "unitSlug": "klok-kalender-en-geld-groep-4",
@@ -3289,7 +3300,7 @@
      "tasks": 1
     },
     {
-     "part": 10,
+     "part": 11,
      "slot": 11,
      "unit": "nl2-grafieken-en-roosters",
      "unitSlug": "grafieken-en-roosters-groep-4",
@@ -3300,18 +3311,9 @@
      "tasks": 1
     }
    ],
-   "notBuilt": [
-    {
-     "slot": 7,
-     "unit": "nl2-keersommen-en-tafels",
-     "lesson": 11,
-     "key": "3:times-tables#keersommen-en-tafels-4",
-     "title": "De tafel van 4"
-    }
-   ],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "1cf028c43b99b722",
@@ -3333,6 +3335,9 @@
       ],
       [
        "43811b89f4bdb179"
+      ],
+      [
+       "23de8cf336f45098"
       ],
       [
        "489584b022e69437"
@@ -3369,6 +3374,9 @@
       ],
       [
        "093998dea126e148"
+      ],
+      [
+       "cd1719d69fd95769"
       ],
       [
        "d04167d89ce1f5ef"
@@ -3422,6 +3430,11 @@
       [
        [
         "tk:fad6db69a21bc548"
+       ]
+      ],
+      [
+       [
+        "tk:f04c28357c2825e7"
        ]
       ],
       [
@@ -3480,6 +3493,9 @@
        null
       ],
       [
+       null
+      ],
+      [
        2,
        1
       ],
@@ -3511,6 +3527,9 @@
       ],
       [
        "w w w w w w w w w w w w"
+      ],
+      [
+       "w × ? = w"
       ],
       [
        "w w w w w w w w w w w ?"
@@ -3549,6 +3568,9 @@
        6
       ],
       [
+       28
+      ],
+      [
        10
       ],
       [
@@ -3564,7 +3586,7 @@
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "2c61e99c5109c341",
@@ -3586,6 +3608,9 @@
       ],
       [
        "ebfee45d3058ef74"
+      ],
+      [
+       "810d45829ad731e6"
       ],
       [
        "9bbc27a15d90a215"
@@ -3622,6 +3647,9 @@
       ],
       [
        "339d27ca38f8a13c"
+      ],
+      [
+       "108a7947297d8a21"
       ],
       [
        "7f0373bcab46e8ff"
@@ -3675,6 +3703,11 @@
       [
        [
         "tk:96551f71b15144ad"
+       ]
+      ],
+      [
+       [
+        "tk:3d176ba4f6c51090"
        ]
       ],
       [
@@ -3733,6 +3766,9 @@
        null
       ],
       [
+       null
+      ],
+      [
        2,
        1
       ],
@@ -3764,6 +3800,9 @@
       ],
       [
        "w w w w w w w w w w w w"
+      ],
+      [
+       "w × ? = w"
       ],
       [
        "w w w w w w w w w w w ?"
@@ -3800,6 +3839,9 @@
       ],
       [
        6
+      ],
+      [
+       24
       ],
       [
        10

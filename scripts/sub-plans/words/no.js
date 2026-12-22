@@ -29,6 +29,7 @@ module.exports = {
   homographs: new Set(['skje', 'timer', 'pass', 'rør', 'lime', 'koster', 'husker', 'huske', 'elev', 'elever', 'regn', 'telt', 'ender', 'høy']),
   examples: {
     'K:position-words': { tau: 'a rope laid in a ring on the floor, used before the page' },
+    '1:coins': { lommebok: 'the frame round each group of coins; the page itself says «pung», which no Norwegian teacher reads aloud (review 2026-12-22)' },
     '1:make-10': { kopp: 'the cup that hides some of ten blocks on the table; the page prints the word too' },
     'K:shadow-closure': { lampe: 'the lamp of the classroom that makes the shadow of a hand' },
   },

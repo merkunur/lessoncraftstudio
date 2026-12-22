@@ -83,10 +83,10 @@ const hasPage = (used, type, pin) => { const pg = pages.get(type); return !!pg &
 const out = [], plan = [], report = {};
 const TYPES_TAKEN = new Set(), POINTS_TAKEN = new Set(), REUSE = Number((process.argv.find((a) => a.startsWith('--reuse=')) || '=40').split('=')[1]);
 const YEAR = new Map();
-const yearOf = (grade) => { if (!YEAR.has(grade)) YEAR.set(grade, { used: new Set(), kindTypeUses: new Map() }); return YEAR.get(grade); };
+const yearOf = (grade) => { if (!YEAR.has(grade)) YEAR.set(grade, { used: new Set(), kindTypeUses: new Map(), typeUses: new Map() }); return YEAR.get(grade); };
 for (const [what, grade, subject] of ORDER) {
   if (!planOf(grade, subject)) { console.log('note  ' + what + ' ' + grade + ' ' + subject + ': no plan in units.' + loc + '.json yet, skipped'); continue; }
-  const { used, kindTypeUses } = yearOf(grade);
+  const { used, kindTypeUses, typeUses } = yearOf(grade);
   SCOPE = grade + ' ' + subject;
   const S = SUBJECTS[subject], G = GRADES[grade];
   if (what === 'fixed') {
@@ -95,6 +95,7 @@ for (const [what, grade, subject] of ORDER) {
         const pg = takePages(used, b.type, b.level, b.pin, b.spare);
         if (!pg) { problems.push(d.id + ' ' + b.key + ': no page of ' + b.type + ' is left'); continue; }
         kindTypeUses.set(b.key + ' ' + b.type, (kindTypeUses.get(b.key + ' ' + b.type) || 0) + 1);
+        typeUses.set(b.type, (typeUses.get(b.type) || 0) + 1);
         TYPES_TAKEN.add(b.type); POINTS_TAKEN.add(b.point);
         plan.push({ grade, subject, id: d.id, position: d.position, key: b.key, minutes: b.minutes, point: b.point, type: b.type, ...pg });
       }
@@ -141,6 +142,8 @@ for (const [what, grade, subject] of ORDER) {
         if (e.once && entryUses.get(e)) continue;
         const ktu = kindTypeUses.get(e.kind + ' ' + e.type) || 0;
         if (e.kind === 'closing' && ktu >= CAP_CLOSING) continue;
+        // (no, 2026-12-22) cfg.typeCap: a worksheet type at most this many times a school year, so a class does not hear the same speech week after week
+        if (cfg.typeCap && (typeUses.get(e.type) || 0) >= cfg.typeCap) continue;
         if (grade === '3' && !e.type.startsWith('G3-') && ktu >= CAP_LOWER_G3) continue;
         const clash = familyClash(e.type, todayTypes);
         if (typeof clash === 'string') { problems.push(grade + ' pool: ' + clash); continue; }
@@ -164,6 +167,7 @@ for (const [what, grade, subject] of ORDER) {
       const pg = takePages(used, e.type, null, e.pin, !!together);
       today.add(e.point); todayTypes.push(e.type); todayKinds.add(e.kind); lastUse.set(e.point, w); entryUses.set(e, (entryUses.get(e) || 0) + 1);
       kindTypeUses.set(e.kind + ' ' + e.type, (kindTypeUses.get(e.kind + ' ' + e.type) || 0) + 1);
+      typeUses.set(e.type, (typeUses.get(e.type) || 0) + 1);
       const printed = PAGE_TITLES[pg.core];
       blocks.push({ key: e.kind, minutes, point: e.point, type: e.type, ...(e.pin ? { pin: e.pin } : {}), ...(printed ? { title: printed } : {}), ...(together ? { spare: true, together } : {}) });
       plan.push({ grade, subject, id, week: w, key: e.kind, minutes, point: e.point, type: e.type, ...pg });

@@ -14870,6 +14870,154 @@
    ],
    "why": "The child recognises the word parts be-, ge-, ver-, -je, -ig and -lijk and reads the word fluently.",
    "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:v-f-z-s-at-the-start": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing v or f, z or s at the start of a word is klankzuivere spelling: K6.B (regels en procedures voor spelling, points b and c).",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:three-consonants": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing and writing three consonants in a row is klankzuivere spelling: K6.B (regels en procedures voor spelling, points b and c).",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:write-aai-eeuw-words": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "aai, ooi, oei, eeuw, ieuw and uw are written by rule and by heart: K6.B (regels en procedures voor spelling, points b and c).",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:cht-words": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The cht rule and its exceptions with gt: K6.B (regels en procedures voor spelling, points b and c).",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:long-vowel-at-the-end": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The rule for a long vowel at the end of a word: K6.B (regels en procedures voor spelling, points b and c).",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:end-of-the-sound-group": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hearing what a klankgroep ends in is the base of the open and closed syllable: K6.B (regels en procedures voor spelling, points b and c).",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:open-syllable-one-vowel": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The rule for one vowel in an open syllable: K6.B (regels en procedures voor spelling, points b and c).",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:double-consonant-after-short-vowel": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The rule for two consonants after a short vowel: K6.B (regels en procedures voor spelling, points b and c).",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:open-or-closed": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses between the two syllable rules and explains the choice: K6.B (regels en procedures voor spelling, points b and c).",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:dictation-sound-groups": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes sentences with the two syllable rules and checks them: K6.B (regels en procedures voor spelling, points b and c).",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:au-or-ou": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words with au and ou are learned by heart (weetwoorden): K6.B (regels en procedures voor spelling, points b and c).",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:prefixes-ge-be-ver-ont": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The voiceless e in be-, ge-, ver-, te- is written by rule: K6.B (regels en procedures voor spelling, points b and c).",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:diminutives-je-tje": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "K6.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The diminutive with -je and -tje, and het as its article: K6.B (regels en procedures voor spelling, points b and c); K6.A point b (opbouw van basale woorden).",
+   "review": "nl-2, 2026-12-22"
+  },
+  "2:plural-en-or-s": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "K6.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The plural with -en or -s: K6.B (regels en procedures voor spelling, points b and c); K6.A point b (opbouw van basale woorden).",
+   "review": "nl-2, 2026-12-22"
   }
  }
 }

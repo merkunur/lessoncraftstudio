@@ -6855,6 +6855,62 @@
    ],
    "by": "authored"
   },
+  "2:v-f-z-s-at-the-start": {
+   "none": "a point of Dutch spelling: v or f and z or s at the start of a Dutch word",
+   "by": "authored"
+  },
+  "2:three-consonants": {
+   "none": "a point of Dutch spelling: consonant clusters practised with Dutch words",
+   "by": "authored"
+  },
+  "2:write-aai-eeuw-words": {
+   "none": "a point of Dutch spelling: the Dutch letter groups aai, ooi, oei, eeuw, ieuw and uw",
+   "by": "authored"
+  },
+  "2:cht-words": {
+   "none": "a point of Dutch spelling: the Dutch rule for cht and gt",
+   "by": "authored"
+  },
+  "2:long-vowel-at-the-end": {
+   "none": "a point of Dutch spelling: the Dutch rule for a long vowel at the end of a word",
+   "by": "authored"
+  },
+  "2:end-of-the-sound-group": {
+   "none": "a point of Dutch spelling: the Dutch sound group (klankgroep)",
+   "by": "authored"
+  },
+  "2:open-syllable-one-vowel": {
+   "none": "a point of Dutch spelling: the Dutch rule for one vowel in an open syllable",
+   "by": "authored"
+  },
+  "2:double-consonant-after-short-vowel": {
+   "none": "a point of Dutch spelling: the double consonant practised with Dutch words",
+   "by": "authored"
+  },
+  "2:open-or-closed": {
+   "none": "a point of Dutch spelling: the two Dutch syllable rules side by side",
+   "by": "authored"
+  },
+  "2:dictation-sound-groups": {
+   "none": "a point of Dutch spelling: a dictation of Dutch sentences",
+   "by": "authored"
+  },
+  "2:au-or-ou": {
+   "none": "a point of Dutch spelling: Dutch words with au and ou that are learned by heart",
+   "by": "authored"
+  },
+  "2:prefixes-ge-be-ver-ont": {
+   "none": "a point of Dutch spelling: Dutch prefixes with a voiceless e",
+   "by": "authored"
+  },
+  "2:diminutives-je-tje": {
+   "none": "a point of Dutch spelling: the Dutch diminutive",
+   "by": "authored"
+  },
+  "2:plural-en-or-s": {
+   "none": "a point of Dutch spelling: the Dutch plural with -en or -s",
+   "by": "authored"
+  },
   "2:vowel-teams-long-a-e-o": {
    "none": "not yet read against this curriculum",
    "by": "authored"

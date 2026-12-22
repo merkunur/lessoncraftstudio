@@ -2968,3 +2968,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - HELD until a member of the group has read them: samisk-vardag (sv), samenes-nasjonaldag, ravna-og-reinflokken (no), licht-voor-divali (nl); each replaced in the 300.
 - Traps: one folder per upload (`pubq-own.sh`); `after-publish.sh` DELETES the upload folder of its prefix (for readers use the prefix `rdx`, the folder `rdr` waits for the owner's word); a "wait until done" check must not match the output of the job before.
 - Next: HANDOFF item 0.
+
+**2026-12-22 (3) — PARALLEL ROUND 4: ALL FOUR LANGUAGES HAVE THEIR 300 READING BOOKS (sv, fr, no, nl).**
+- 612 more reader pages (fr 2b + 2c, no 2b + 2c, nl 2c); every batch: one native + pedagogical review, one fix round, every fact with a source. 1,200 books in four languages since 2026-12-21.
+- Swedish NO/SO/idrott pages for förskoleklass (855) and the code + calendar pages (27) published; French CP français (1,575 sheets, 37 types) built, reviewed, published after this entry.
+- 102 new teaching points mapped in all 15 curricula (`crosswalk-new-1.js`, `-2.js`); Swedish förskola year planned (36 themes, 234 lessons: `year/YEAR-ADAPT.sv.themes.md`).
+- FOUND AND FIXED: K-050 "Big and Small Patterns" (22 live pages, 11 languages, and one German check) showed both sizes alike; now two clear sizes, varied answers and places, and a check that measures it.
+- A unit lesson of one class period says so in one line; new worksheet kinds need a place in `level-set-pathways/sequence.json` (else the deploy stops).
+- Traps: publish-bulk refuses descriptions under 120 characters; the session scratchpad is shared by all agents (keep own files in `stage-p`); 6 render places since today.
+- Next: HANDOFF item 0.

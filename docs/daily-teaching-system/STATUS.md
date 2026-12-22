@@ -67,11 +67,11 @@ Prepared work in lcs-stage-d/stage-f: batch-sv-2a, batch-sv-2b, batch-sv-3a, bat
 
 ## French (fr)
 
-**Not complete. Open: Readers (180 of 300 books online) · Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Sub plans · Checklist / curriculum pages · Year coverage**
+**Not complete. Open: Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Sub plans · Checklist / curriculum pages · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
-| Readers (Part 8): 300 books | 180 of 300 books online, hubs live | ❌ |
+| Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
 | Units (live, by subject) | math 42, thinking 4 | ✅ |
 | Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 46 of 203 units, 280 of 1327 lessons; short (lessons, band subject): K literacy 0/96, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
 | Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 137 of 1031 objectives taught or ruled out in 10 frameworks; no units: programme-2024-maternelle-langage, programme-2024-francais-cycle2, programme-2026-histoire-geographie-cycle2, programme-2020-questionner-le-monde, programme-2024-emc-cycle2, programme-2025-evar, programme-2026-sciences-technologie-cycle2 | ❌ |
@@ -87,11 +87,11 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Norwegian (no)
 
-**Not complete. Open: Readers (180 of 300 books online) · Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Sub plans · Checklist / curriculum pages · Year coverage**
+**Not complete. Open: Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Sub plans · Checklist / curriculum pages · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
-| Readers (Part 8): 300 books | 180 of 300 books online, hubs live | ❌ |
+| Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
 | Units (live, by subject) | math 38, thinking 4 | ✅ |
 | Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 42 of 203 units, 275 of 1327 lessons; short (lessons, band subject): K literacy 0/96, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
 | Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 32 of 210 objectives taught or ruled out in 7 frameworks; no units: lk20-norsk, lk20-naturfag, lk20-samfunnsfag, lk20-mat-og-helse, lk20-krle | ❌ |
@@ -107,11 +107,11 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Dutch (nl)
 
-**Not complete. Open: Readers (237 of 300 books online) · Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Sub plans · Checklist / curriculum pages · Year coverage**
+**Not complete. Open: Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Sub plans · Checklist / curriculum pages · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
-| Readers (Part 8): 300 books | 237 of 300 books online, hubs live | ❌ |
+| Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
 | Units (live, by subject) | math 43, thinking 4 | ✅ |
 | Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 47 of 203 units, 296 of 1327 lessons; short (lessons, band subject): K literacy 0/96, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
 | Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 61 of 620 objectives taught or ruled out in 4 frameworks; no units: kerndoelen-2026-nederlands, kerndoelen-2006-orientatie | ❌ |

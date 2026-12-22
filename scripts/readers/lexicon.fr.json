@@ -6064,6 +6064,1950 @@
   "parse": "w:v a:a g:g on:on s:_",
   "stage": 18
  },
+ "aboient": {
+  "parse": "a:a b:b oi:oi ent:_",
+  "stage": 16
+ },
+ "abord": {
+  "parse": "a:a b:b o:o r:r d:_",
+  "stage": 6
+ },
+ "accroche": {
+  "parse": "a:a cc:k r:r o:o ch:ch e:_",
+  "stage": 7
+ },
+ "achète": {
+  "parse": "a:a ch:ch è:è t:t e:_",
+  "stage": 8
+ },
+ "acier": {
+  "parse": "a:a c:s i:i er:é",
+  "stage": 15
+ },
+ "actifs": {
+  "parse": "a:a c:k t:t i:i f:f s:_",
+  "stage": 7
+ },
+ "affaisse": {
+  "parse": "a:a ff:f ai:è ss:s e:_",
+  "stage": 13
+ },
+ "âge": {
+  "parse": "â:a g:j e:_",
+  "stage": 14
+ },
+ "aigle": {
+  "parse": "ai:è g:g l:l e:_",
+  "stage": 13
+ },
+ "aimaient": {
+  "parse": "ai:è m:m ai:è ent:_",
+  "stage": 16
+ },
+ "aiment": {
+  "parse": "ai:è m:m ent:_",
+  "stage": 16
+ },
+ "ainsi": {
+  "parse": "ain:in s:s i:i",
+  "stage": 11
+ },
+ "air": {
+  "parse": "ai:è r:r",
+  "stage": 13
+ },
+ "ait": {
+  "parse": "ai:è t:_",
+  "stage": 13
+ },
+ "algues": {
+  "parse": "a:a l:l gu:g e:_ s:_",
+  "stage": 7
+ },
+ "allait": {
+  "parse": "a:a ll:l ai:è t:_",
+  "stage": 13
+ },
+ "allô": {
+  "parse": "a:a ll:l ô:o",
+  "stage": 8
+ },
+ "allument": {
+  "parse": "a:a ll:l u:u m:m ent:_",
+  "stage": 16
+ },
+ "amène": {
+  "parse": "a:a m:m è:è n:n e:_",
+  "stage": 8
+ },
+ "amer": {
+  "parse": "a:a m:m e:è r:r",
+  "stage": 8
+ },
+ "amis": {
+  "parse": "a:a m:m i:i s:_",
+  "stage": 5
+ },
+ "ancêtres": {
+  "parse": "an:an c:s ê:è t:t r:r e:_ s:_",
+  "stage": 14
+ },
+ "anneau": {
+  "parse": "a:a nn:n eau:o",
+  "stage": 12
+ },
+ "années": {
+  "parse": "a:a nn:n é:é e:_ s:_",
+  "stage": 5
+ },
+ "apparaît": {
+  "parse": "a:a pp:p a:a r:r aî:è t:_",
+  "stage": 13
+ },
+ "apprend": {
+  "parse": "a:a pp:p r:r en:an d:_",
+  "stage": 12
+ },
+ "apprends": {
+  "parse": "a:a pp:p r:r en:an d:_ s:_",
+  "stage": 12
+ },
+ "appris": {
+  "parse": "a:a pp:p r:r i:i s:_",
+  "stage": 5
+ },
+ "arches": {
+  "parse": "a:a r:r ch:ch e:_ s:_",
+  "stage": 5
+ },
+ "armure": {
+  "parse": "a:a r:r m:m u:u r:r e:_",
+  "stage": 5
+ },
+ "arracher": {
+  "parse": "a:a rr:r a:a ch:ch er:é",
+  "stage": 15
+ },
+ "arrosé": {
+  "parse": "a:a rr:r o:o s:z é:é",
+  "stage": 10
+ },
+ "attendrais": {
+  "parse": "a:a tt:t en:an d:d r:r ai:è s:_",
+  "stage": 13
+ },
+ "attire": {
+  "parse": "a:a tt:t i:i r:r e:_",
+  "stage": 4
+ },
+ "attrapent": {
+  "parse": "a:a tt:t r:r a:a p:p ent:_",
+  "stage": 16
+ },
+ "aucun": {
+  "parse": "au:o c:k un:un",
+  "stage": 12
+ },
+ "aucune": {
+  "parse": "au:o c:k u:u n:n e:_",
+  "stage": 12
+ },
+ "aura": {
+  "parse": "au:o r:r a:a",
+  "stage": 12
+ },
+ "aurais": {
+  "parse": "au:o r:r ai:è s:_",
+  "stage": 13
+ },
+ "aurait": {
+  "parse": "au:o r:r ai:è t:_",
+  "stage": 13
+ },
+ "avaient": {
+  "parse": "a:a v:v ai:è ent:_",
+  "stage": 16
+ },
+ "avaler": {
+  "parse": "a:a v:v a:a l:l er:é",
+  "stage": 15
+ },
+ "ayez": {
+  "parse": "ay:èy ez:é",
+  "stage": 18
+ },
+ "balcon": {
+  "parse": "b:b a:a l:l c:k on:on",
+  "stage": 7
+ },
+ "barre": {
+  "parse": "b:b a:a rr:r e:_",
+  "stage": 6
+ },
+ "bateaux": {
+  "parse": "b:b a:a t:t eau:o x:_",
+  "stage": 12
+ },
+ "bâtiment": {
+  "parse": "b:b â:a t:t i:i m:m en:an t:_",
+  "stage": 12
+ },
+ "bâtit": {
+  "parse": "b:b â:a t:t i:i t:_",
+  "stage": 8
+ },
+ "battait": {
+  "parse": "b:b a:a tt:t ai:è t:_",
+  "stage": 13
+ },
+ "battu": {
+  "parse": "b:b a:a tt:t u:u",
+  "stage": 6
+ },
+ "beaux": {
+  "parse": "b:b eau:o x:_",
+  "stage": 12
+ },
+ "bêtes": {
+  "parse": "b:b ê:è t:t e:_ s:_",
+  "stage": 8
+ },
+ "bientôt": {
+  "parse": "b:b ien:ien t:t ô:o t:_",
+  "stage": 17
+ },
+ "bijoux": {
+  "parse": "b:b i:i j:j ou:ou x:_",
+  "stage": 6
+ },
+ "blague": {
+  "parse": "b:b l:l a:a gu:g e:_",
+  "stage": 7
+ },
+ "blancs": {
+  "parse": "b:b l:l an:an c:_ s:_",
+  "stage": 6
+ },
+ "blop": {
+  "parse": "b:b l:l o:o p:_",
+  "stage": 6
+ },
+ "bœuf": {
+  "parse": "b:b œu:eu f:f",
+  "stage": 9
+ },
+ "bols": {
+  "parse": "b:b o:o l:l s:_",
+  "stage": 6
+ },
+ "bonbons": {
+  "parse": "b:b on:on b:b on:on s:_",
+  "stage": 6
+ },
+ "bondit": {
+  "parse": "b:b on:on d:d i:i t:_",
+  "stage": 6
+ },
+ "bonnes": {
+  "parse": "b:b o:o nn:n e:_ s:_",
+  "stage": 6
+ },
+ "bouchait": {
+  "parse": "b:b ou:ou ch:ch ai:è t:_",
+  "stage": 13
+ },
+ "bougez": {
+  "parse": "b:b ou:ou g:j ez:é",
+  "stage": 15
+ },
+ "bouillon": {
+  "parse": "b:b ou:ou ill:y on:on",
+  "stage": 16
+ },
+ "boulanger": {
+  "parse": "b:b ou:ou l:l an:an g:j er:é",
+  "stage": 15
+ },
+ "boulangerie": {
+  "parse": "b:b ou:ou l:l an:an g:j e:e r:r i:i e:_",
+  "stage": 14
+ },
+ "bracelet": {
+  "parse": "b:b r:r a:a c:s e:e l:l et:è",
+  "stage": 15
+ },
+ "brebis": {
+  "parse": "b:b r:r e:e b:b i:i s:_",
+  "stage": 6
+ },
+ "brillante": {
+  "parse": "b:b r:r ill:iy an:an t:t e:_",
+  "stage": 16
+ },
+ "briller": {
+  "parse": "b:b r:r ill:iy er:é",
+  "stage": 16
+ },
+ "brune": {
+  "parse": "b:b r:r u:u n:n e:_",
+  "stage": 6
+ },
+ "bu": {
+  "parse": "b:b u:u",
+  "stage": 6
+ },
+ "bue": {
+  "parse": "b:b u:u e:_",
+  "stage": 6
+ },
+ "buvait": {
+  "parse": "b:b u:u v:v ai:è t:_",
+  "stage": 13
+ },
+ "cachait": {
+  "parse": "c:k a:a ch:ch ai:è t:_",
+  "stage": 13
+ },
+ "cachée": {
+  "parse": "c:k a:a ch:ch é:é e:_",
+  "stage": 7
+ },
+ "catastrophe": {
+  "parse": "c:k a:a t:t a:a s:s t:t r:r o:o ph:f e:_",
+  "stage": 17
+ },
+ "cela": {
+  "parse": "c:s e:e l:l a:a",
+  "stage": 14
+ },
+ "centaines": {
+  "parse": "c:s en:an t:t ai:è n:n e:_ s:_",
+  "stage": 14
+ },
+ "cents": {
+  "parse": "c:s en:an t:_ s:_",
+  "stage": 14
+ },
+ "chaises": {
+  "parse": "ch:ch ai:è s:z e:_ s:_",
+  "stage": 13
+ },
+ "champs": {
+  "parse": "ch:ch am:an p:_ s:_",
+  "stage": 6
+ },
+ "change": {
+  "parse": "ch:ch an:an g:j e:_",
+  "stage": 14
+ },
+ "changé": {
+  "parse": "ch:ch an:an g:j é:é",
+  "stage": 14
+ },
+ "changée": {
+  "parse": "ch:ch an:an g:j é:é e:_",
+  "stage": 14
+ },
+ "changent": {
+  "parse": "ch:ch an:an g:j ent:_",
+  "stage": 16
+ },
+ "chansons": {
+  "parse": "ch:ch an:an s:s on:on s:_",
+  "stage": 6
+ },
+ "chassaient": {
+  "parse": "ch:ch a:a ss:s ai:è ent:_",
+  "stage": 16
+ },
+ "chassé": {
+  "parse": "ch:ch a:a ss:s é:é",
+  "stage": 3
+ },
+ "châtaignes": {
+  "parse": "ch:ch â:a t:t ai:è gn:gn e:_ s:_",
+  "stage": 15
+ },
+ "chauffe": {
+  "parse": "ch:ch au:o ff:f e:_",
+  "stage": 12
+ },
+ "chevaux": {
+  "parse": "ch:ch e:e v:v au:o x:_",
+  "stage": 12
+ },
+ "chocolat": {
+  "parse": "ch:ch o:o c:k o:o l:l a:a t:_",
+  "stage": 7
+ },
+ "ci": {
+  "parse": "c:s i:i",
+  "stage": 14
+ },
+ "claire": {
+  "parse": "c:k l:l ai:è r:r e:_",
+  "stage": 13
+ },
+ "cloches": {
+  "parse": "c:k l:l o:o ch:ch e:_ s:_",
+  "stage": 7
+ },
+ "coince": {
+  "parse": "c:k oin:oin c:s e:_",
+  "stage": 17
+ },
+ "coincé": {
+  "parse": "c:k oin:oin c:s é:é",
+  "stage": 17
+ },
+ "collent": {
+  "parse": "c:k o:o ll:l ent:_",
+  "stage": 16
+ },
+ "comprend": {
+  "parse": "c:k om:on p:p r:r en:an d:_",
+  "stage": 12
+ },
+ "connaît": {
+  "parse": "c:k o:o nn:n aî:è t:_",
+  "stage": 13
+ },
+ "connaître": {
+  "parse": "c:k o:o nn:n aî:è t:t r:r e:_",
+  "stage": 13
+ },
+ "construire": {
+  "parse": "c:k on:on s:s t:t r:r u:u i:i r:r e:_",
+  "stage": 7
+ },
+ "construit": {
+  "parse": "c:k on:on s:s t:t r:r u:u i:i t:_",
+  "stage": 7
+ },
+ "copie": {
+  "parse": "c:k o:o p:p i:i e:_",
+  "stage": 7
+ },
+ "côte": {
+  "parse": "c:k ô:o t:t e:_",
+  "stage": 8
+ },
+ "coulé": {
+  "parse": "c:k ou:ou l:l é:é",
+  "stage": 7
+ },
+ "coupes": {
+  "parse": "c:k ou:ou p:p e:_ s:_",
+  "stage": 7
+ },
+ "couple": {
+  "parse": "c:k ou:ou p:p l:l e:_",
+  "stage": 7
+ },
+ "courir": {
+  "parse": "c:k ou:ou r:r i:i r:r",
+  "stage": 7
+ },
+ "couver": {
+  "parse": "c:k ou:ou v:v er:é",
+  "stage": 15
+ },
+ "couvrez": {
+  "parse": "c:k ou:ou v:v r:r ez:é",
+  "stage": 15
+ },
+ "crache": {
+  "parse": "c:k r:r a:a ch:ch e:_",
+  "stage": 7
+ },
+ "craie": {
+  "parse": "c:k r:r ai:è e:_",
+  "stage": 13
+ },
+ "creux": {
+  "parse": "c:k r:r eu:eu x:_",
+  "stage": 9
+ },
+ "cric": {
+  "parse": "c:k r:r i:i c:k",
+  "stage": 7
+ },
+ "croc": {
+  "parse": "c:k r:r o:o c:_",
+  "stage": 7
+ },
+ "croit": {
+  "parse": "c:k r:r oi:oi t:_",
+  "stage": 9
+ },
+ "croquait": {
+  "parse": "c:k r:r o:o qu:k ai:è t:_",
+  "stage": 13
+ },
+ "cubes": {
+  "parse": "c:k u:u b:b e:_ s:_",
+  "stage": 7
+ },
+ "cuits": {
+  "parse": "c:k u:u i:i t:_ s:_",
+  "stage": 7
+ },
+ "danger": {
+  "parse": "d:d an:an g:j er:é",
+  "stage": 15
+ },
+ "dansait": {
+  "parse": "d:d an:an s:s ai:è t:_",
+  "stage": 13
+ },
+ "demandait": {
+  "parse": "d:d e:e m:m an:an d:d ai:è t:_",
+  "stage": 13
+ },
+ "demandent": {
+  "parse": "d:d e:e m:m an:an d:d ent:_",
+  "stage": 16
+ },
+ "demander": {
+  "parse": "d:d e:e m:m an:an d:d er:é",
+  "stage": 15
+ },
+ "demi": {
+  "parse": "d:d e:e m:m i:i",
+  "stage": 5
+ },
+ "dépasse": {
+  "parse": "d:d é:é p:p a:a ss:s e:_",
+  "stage": 5
+ },
+ "déplace": {
+  "parse": "d:d é:é p:p l:l a:a c:s e:_",
+  "stage": 14
+ },
+ "déplacer": {
+  "parse": "d:d é:é p:p l:l a:a c:s er:é",
+  "stage": 15
+ },
+ "déplie": {
+  "parse": "d:d é:é p:p l:l i:i e:_",
+  "stage": 5
+ },
+ "dernières": {
+  "parse": "d:d e:è r:r n:n i:i è:è r:r e:_ s:_",
+  "stage": 8
+ },
+ "dessinent": {
+  "parse": "d:d e:è ss:s i:i n:n ent:_",
+  "stage": 16
+ },
+ "détective": {
+  "parse": "d:d é:é t:t e:è c:k t:t i:i v:v e:_",
+  "stage": 8
+ },
+ "devenait": {
+  "parse": "d:d e:e v:v e:e n:n ai:è t:_",
+  "stage": 13
+ },
+ "devenu": {
+  "parse": "d:d e:e v:v e:e n:n u:u",
+  "stage": 5
+ },
+ "devenus": {
+  "parse": "d:d e:e v:v e:e n:n u:u s:_",
+  "stage": 5
+ },
+ "disait": {
+  "parse": "d:d i:i s:z ai:è t:_",
+  "stage": 13
+ },
+ "doit": {
+  "parse": "d:d oi:oi t:_",
+  "stage": 9
+ },
+ "doivent": {
+  "parse": "d:d oi:oi v:v ent:_",
+  "stage": 16
+ },
+ "donnez": {
+  "parse": "d:d o:o nn:n ez:é",
+  "stage": 15
+ },
+ "dormi": {
+  "parse": "d:d o:o r:r m:m i:i",
+  "stage": 5
+ },
+ "dormir": {
+  "parse": "d:d o:o r:r m:m i:i r:r",
+  "stage": 5
+ },
+ "drelin": {
+  "parse": "d:d r:r e:e l:l in:in",
+  "stage": 11
+ },
+ "dressait": {
+  "parse": "d:d r:r e:è ss:s ai:è t:_",
+  "stage": 13
+ },
+ "dressé": {
+  "parse": "d:d r:r e:è ss:s é:é",
+  "stage": 8
+ },
+ "droit": {
+  "parse": "d:d r:r oi:oi t:_",
+  "stage": 9
+ },
+ "droits": {
+  "parse": "d:d r:r oi:oi t:_ s:_",
+  "stage": 9
+ },
+ "dure": {
+  "parse": "d:d u:u r:r e:_",
+  "stage": 5
+ },
+ "éclate": {
+  "parse": "é:é c:k l:l a:a t:t e:_",
+  "stage": 7
+ },
+ "écoutent": {
+  "parse": "é:é c:k ou:ou t:t ent:_",
+  "stage": 16
+ },
+ "écran": {
+  "parse": "é:é c:k r:r an:an",
+  "stage": 7
+ },
+ "écrits": {
+  "parse": "é:é c:k r:r i:i t:_ s:_",
+  "stage": 7
+ },
+ "effacé": {
+  "parse": "e:è ff:f a:a c:s é:é",
+  "stage": 14
+ },
+ "eh": {
+  "parse": "e:è h:_",
+  "stage": 13
+ },
+ "empoisonné": {
+  "parse": "em:an p:p oi:oi s:z o:o nn:n é:é",
+  "stage": 12
+ },
+ "encre": {
+  "parse": "en:an c:k r:r e:_",
+  "stage": 12
+ },
+ "enfonce": {
+  "parse": "en:an f:f on:on c:s e:_",
+  "stage": 14
+ },
+ "énorme": {
+  "parse": "é:é n:n o:o r:r m:m e:_",
+  "stage": 5
+ },
+ "entendre": {
+  "parse": "en:an t:t en:an d:d r:r e:_",
+  "stage": 12
+ },
+ "entières": {
+  "parse": "en:an t:t i:i è:è r:r e:_ s:_",
+  "stage": 12
+ },
+ "entraîne": {
+  "parse": "en:an t:t r:r aî:è n:n e:_",
+  "stage": 13
+ },
+ "entrer": {
+  "parse": "en:an t:t r:r er:é",
+  "stage": 15
+ },
+ "envers": {
+  "parse": "en:an v:v e:è r:r s:_",
+  "stage": 12
+ },
+ "envie": {
+  "parse": "en:an v:v i:i e:_",
+  "stage": 12
+ },
+ "envolent": {
+  "parse": "en:an v:v o:o l:l ent:_",
+  "stage": 16
+ },
+ "épervier": {
+  "parse": "é:é p:p e:è r:r v:v i:i er:é",
+  "stage": 15
+ },
+ "esclave": {
+  "parse": "e:è s:s c:k l:l a:a v:v e:_",
+  "stage": 8
+ },
+ "esclaves": {
+  "parse": "e:è s:s c:k l:l a:a v:v e:_ s:_",
+  "stage": 8
+ },
+ "espace": {
+  "parse": "e:è s:s p:p a:a c:s e:_",
+  "stage": 14
+ },
+ "espagnols": {
+  "parse": "e:è s:s p:p a:a gn:gn o:o l:l s:_",
+  "stage": 15
+ },
+ "essaie": {
+  "parse": "e:è ss:s ai:è e:_",
+  "stage": 13
+ },
+ "essayer": {
+  "parse": "e:è ss:s ay:èy er:é",
+  "stage": 18
+ },
+ "étages": {
+  "parse": "é:é t:t a:a g:j e:_ s:_",
+  "stage": 14
+ },
+ "étaient": {
+  "parse": "é:é t:t ai:è ent:_",
+  "stage": 16
+ },
+ "étais": {
+  "parse": "é:é t:t ai:è s:_",
+  "stage": 13
+ },
+ "éteignez": {
+  "parse": "é:é t:t ei:è gn:gn ez:é",
+  "stage": 15
+ },
+ "éteins": {
+  "parse": "é:é t:t ein:in s:_",
+  "stage": 11
+ },
+ "étire": {
+  "parse": "é:é t:t i:i r:r e:_",
+  "stage": 4
+ },
+ "euro": {
+  "parse": "eu:eu r:r o:o",
+  "stage": 9
+ },
+ "eux": {
+  "parse": "eu:eu x:_",
+  "stage": 9
+ },
+ "exemple": {
+  "parse": "e:è x:gz em:an p:p l:l e:_",
+  "stage": 18
+ },
+ "existe": {
+  "parse": "e:è x:gz i:i s:s t:t e:_",
+  "stage": 18
+ },
+ "exprès": {
+  "parse": "e:è x:ks p:p r:r è:è s:_",
+  "stage": 18
+ },
+ "fabriquer": {
+  "parse": "f:f a:a b:b r:r i:i qu:k er:é",
+  "stage": 15
+ },
+ "face": {
+  "parse": "f:f a:a c:s e:_",
+  "stage": 14
+ },
+ "fallu": {
+  "parse": "f:f a:a ll:l u:u",
+  "stage": 2
+ },
+ "familles": {
+  "parse": "f:f a:a m:m ill:iy e:_ s:_",
+  "stage": 16
+ },
+ "fatigue": {
+  "parse": "f:f a:a t:t i:i gu:g e:_",
+  "stage": 7
+ },
+ "faudra": {
+  "parse": "f:f au:o d:d r:r a:a",
+  "stage": 12
+ },
+ "fausse": {
+  "parse": "f:f au:o ss:s e:_",
+  "stage": 12
+ },
+ "faux": {
+  "parse": "f:f au:o x:_",
+  "stage": 12
+ },
+ "femelles": {
+  "parse": "f:f e:e m:m e:è ll:l e:_ s:_",
+  "stage": 8
+ },
+ "fêterait": {
+  "parse": "f:f ê:è t:t e:e r:r ai:è t:_",
+  "stage": 13
+ },
+ "février": {
+  "parse": "f:f é:é v:v r:r i:i er:é",
+  "stage": 15
+ },
+ "finalement": {
+  "parse": "f:f i:i n:n a:a l:l e:e m:m en:an t:_",
+  "stage": 12
+ },
+ "finit": {
+  "parse": "f:f i:i n:n i:i t:_",
+  "stage": 5
+ },
+ "flamme": {
+  "parse": "f:f l:l a:a mm:m e:_",
+  "stage": 5
+ },
+ "flammes": {
+  "parse": "f:f l:l a:a mm:m e:_ s:_",
+  "stage": 5
+ },
+ "formel": {
+  "parse": "f:f o:o r:r m:m e:è l:l",
+  "stage": 8
+ },
+ "forte": {
+  "parse": "f:f o:o r:r t:t e:_",
+  "stage": 5
+ },
+ "frais": {
+  "parse": "f:f r:r ai:è s:_",
+  "stage": 13
+ },
+ "française": {
+  "parse": "f:f r:r an:an ç:s ai:è s:z e:_",
+  "stage": 14
+ },
+ "freine": {
+  "parse": "f:f r:r ei:è n:n e:_",
+  "stage": 13
+ },
+ "froisse": {
+  "parse": "f:f r:r oi:oi ss:s e:_",
+  "stage": 9
+ },
+ "frou": {
+  "parse": "f:f r:r ou:ou",
+  "stage": 5
+ },
+ "fruit": {
+  "parse": "f:f r:r u:u i:i t:_",
+  "stage": 5
+ },
+ "gardé": {
+  "parse": "g:g a:a r:r d:d é:é",
+  "stage": 7
+ },
+ "gauchère": {
+  "parse": "g:g au:o ch:ch è:è r:r e:_",
+  "stage": 12
+ },
+ "géante": {
+  "parse": "g:j é:é an:an t:t e:_",
+  "stage": 14
+ },
+ "gestes": {
+  "parse": "g:j e:è s:s t:t e:_ s:_",
+  "stage": 14
+ },
+ "gifle": {
+  "parse": "g:j i:i f:f l:l e:_",
+  "stage": 14
+ },
+ "gîte": {
+  "parse": "g:j î:i t:t e:_",
+  "stage": 14
+ },
+ "glissent": {
+  "parse": "g:g l:l i:i ss:s ent:_",
+  "stage": 16
+ },
+ "gorge": {
+  "parse": "g:g o:o r:r g:j e:_",
+  "stage": 14
+ },
+ "graine": {
+  "parse": "g:g r:r ai:è n:n e:_",
+  "stage": 13
+ },
+ "graines": {
+  "parse": "g:g r:r ai:è n:n e:_ s:_",
+  "stage": 13
+ },
+ "grandi": {
+  "parse": "g:g r:r an:an d:d i:i",
+  "stage": 7
+ },
+ "grenier": {
+  "parse": "g:g r:r e:e n:n i:i er:é",
+  "stage": 15
+ },
+ "grignote": {
+  "parse": "g:g r:r i:i gn:gn o:o t:t e:_",
+  "stage": 15
+ },
+ "gronde": {
+  "parse": "g:g r:r on:on d:d e:_",
+  "stage": 7
+ },
+ "grotte": {
+  "parse": "g:g r:r o:o tt:t e:_",
+  "stage": 7
+ },
+ "grues": {
+  "parse": "g:g r:r u:u e:_ s:_",
+  "stage": 7
+ },
+ "guerriers": {
+  "parse": "gu:g e:è rr:r i:i er:é s:_",
+  "stage": 15
+ },
+ "hangar": {
+  "parse": "h:_ an:an g:g a:a r:r",
+  "stage": 13
+ },
+ "hélas": {
+  "parse": "h:_ é:é l:l a:a s:s",
+  "stage": 13
+ },
+ "horloge": {
+  "parse": "h:_ o:o r:r l:l o:o g:j e:_",
+  "stage": 14
+ },
+ "humide": {
+  "parse": "h:_ u:u m:m i:i d:d e:_",
+  "stage": 13
+ },
+ "huttes": {
+  "parse": "h:_ u:u tt:t e:_ s:_",
+  "stage": 13
+ },
+ "idées": {
+  "parse": "i:i d:d é:é e:_ s:_",
+  "stage": 5
+ },
+ "immense": {
+  "parse": "i:i mm:m en:an s:s e:_",
+  "stage": 12
+ },
+ "imprimé": {
+  "parse": "im:in p:p r:r i:i m:m é:é",
+  "stage": 11
+ },
+ "interdite": {
+  "parse": "in:in t:t e:è r:r d:d i:i t:t e:_",
+  "stage": 11
+ },
+ "inventé": {
+  "parse": "in:in v:v en:an t:t é:é",
+  "stage": 12
+ },
+ "invitée": {
+  "parse": "in:in v:v i:i t:t é:é e:_",
+  "stage": 11
+ },
+ "jaillit": {
+  "parse": "j:j a:a ill:y i:i t:_",
+  "stage": 16
+ },
+ "jardinière": {
+  "parse": "j:j a:a r:r d:d i:i n:n i:i è:è r:r e:_",
+  "stage": 8
+ },
+ "jette": {
+  "parse": "j:j e:è tt:t e:_",
+  "stage": 8
+ },
+ "jeune": {
+  "parse": "j:j eu:eu n:n e:_",
+  "stage": 9
+ },
+ "jouée": {
+  "parse": "j:j ou:ou é:é e:_",
+  "stage": 3
+ },
+ "jumelle": {
+  "parse": "j:j u:u m:m e:è ll:l e:_",
+  "stage": 8
+ },
+ "jusque": {
+  "parse": "j:j u:u s:s qu:k e:_",
+  "stage": 7
+ },
+ "kilomètres": {
+  "parse": "k:k i:i l:l o:o m:m è:è t:t r:r e:_ s:_",
+  "stage": 8
+ },
+ "kilos": {
+  "parse": "k:k i:i l:l o:o s:_",
+  "stage": 7
+ },
+ "krou": {
+  "parse": "k:k r:r ou:ou",
+  "stage": 7
+ },
+ "lacs": {
+  "parse": "l:l a:a c:k s:_",
+  "stage": 7
+ },
+ "langues": {
+  "parse": "l:l an:an gu:g e:_ s:_",
+  "stage": 7
+ },
+ "lavait": {
+  "parse": "l:l a:a v:v ai:è t:_",
+  "stage": 13
+ },
+ "lèche": {
+  "parse": "l:l è:è ch:ch e:_",
+  "stage": 8
+ },
+ "lentes": {
+  "parse": "l:l en:an t:t e:_ s:_",
+  "stage": 12
+ },
+ "leurs": {
+  "parse": "l:l eu:eu r:r s:_",
+  "stage": 9
+ },
+ "libre": {
+  "parse": "l:l i:i b:b r:r e:_",
+  "stage": 6
+ },
+ "libres": {
+  "parse": "l:l i:i b:b r:r e:_ s:_",
+  "stage": 6
+ },
+ "lumières": {
+  "parse": "l:l u:u m:m i:i è:è r:r e:_ s:_",
+  "stage": 8
+ },
+ "lus": {
+  "parse": "l:l u:u s:_",
+  "stage": 5
+ },
+ "maisons": {
+  "parse": "m:m ai:è s:z on:on s:_",
+  "stage": 13
+ },
+ "mâles": {
+  "parse": "m:m â:a l:l e:_ s:_",
+  "stage": 8
+ },
+ "mangeaient": {
+  "parse": "m:m an:an ge:j ai:è ent:_",
+  "stage": 16
+ },
+ "mangera": {
+  "parse": "m:m an:an g:j e:e r:r a:a",
+  "stage": 14
+ },
+ "manges": {
+  "parse": "m:m an:an g:j e:_ s:_",
+  "stage": 14
+ },
+ "manivelle": {
+  "parse": "m:m a:a n:n i:i v:v e:è ll:l e:_",
+  "stage": 8
+ },
+ "mat": {
+  "parse": "m:m a:a t:t",
+  "stage": 4
+ },
+ "mauvais": {
+  "parse": "m:m au:o v:v ai:è s:_",
+  "stage": 13
+ },
+ "meilleur": {
+  "parse": "m:m e:è ill:y eu:eu r:r",
+  "stage": 16
+ },
+ "mélange": {
+  "parse": "m:m é:é l:l an:an g:j e:_",
+  "stage": 14
+ },
+ "mêmes": {
+  "parse": "m:m ê:è m:m e:_ s:_",
+  "stage": 8
+ },
+ "menhirs": {
+  "parse": "m:m e:è n:n h:_ i:i r:r s:_",
+  "stage": 13
+ },
+ "messages": {
+  "parse": "m:m e:è ss:s a:a g:j e:_ s:_",
+  "stage": 14
+ },
+ "mètres": {
+  "parse": "m:m è:è t:t r:r e:_ s:_",
+  "stage": 8
+ },
+ "mettait": {
+  "parse": "m:m e:è tt:t ai:è t:_",
+  "stage": 13
+ },
+ "mettent": {
+  "parse": "m:m e:è tt:t ent:_",
+  "stage": 16
+ },
+ "miaou": {
+  "parse": "m:m i:i a:a ou:ou",
+  "stage": 3
+ },
+ "miau": {
+  "parse": "m:m i:i au:o",
+  "stage": 12
+ },
+ "milliers": {
+  "parse": "m:m i:i ll:l i:i er:é s:_",
+  "stage": 15
+ },
+ "millimètres": {
+  "parse": "m:m i:i ll:l i:i m:m è:è t:t r:r e:_ s:_",
+  "stage": 8
+ },
+ "millions": {
+  "parse": "m:m i:i ll:l i:i on:on s:_",
+  "stage": 6
+ },
+ "mince": {
+  "parse": "m:m in:in c:s e:_",
+  "stage": 14
+ },
+ "minuscules": {
+  "parse": "m:m i:i n:n u:u s:s c:k u:u l:l e:_ s:_",
+  "stage": 7
+ },
+ "moitié": {
+  "parse": "m:m oi:oi t:t i:i é:é",
+  "stage": 9
+ },
+ "montée": {
+  "parse": "m:m on:on t:t é:é e:_",
+  "stage": 6
+ },
+ "montent": {
+  "parse": "m:m on:on t:t ent:_",
+  "stage": 16
+ },
+ "morts": {
+  "parse": "m:m o:o r:r t:_ s:_",
+  "stage": 5
+ },
+ "mouillée": {
+  "parse": "m:m ou:ou ill:y é:é e:_",
+  "stage": 16
+ },
+ "murs": {
+  "parse": "m:m u:u r:r s:_",
+  "stage": 5
+ },
+ "nageant": {
+  "parse": "n:n a:a ge:j an:an t:_",
+  "stage": 14
+ },
+ "nager": {
+  "parse": "n:n a:a g:j er:é",
+  "stage": 15
+ },
+ "naissent": {
+  "parse": "n:n ai:è ss:s ent:_",
+  "stage": 16
+ },
+ "naîtront": {
+  "parse": "n:n aî:è t:t r:r on:on t:_",
+  "stage": 13
+ },
+ "né": {
+  "parse": "n:n é:é",
+  "stage": 4
+ },
+ "née": {
+  "parse": "n:n é:é e:_",
+  "stage": 4
+ },
+ "neuve": {
+  "parse": "n:n eu:eu v:v e:_",
+  "stage": 9
+ },
+ "normal": {
+  "parse": "n:n o:o r:r m:m a:a l:l",
+  "stage": 5
+ },
+ "nôtre": {
+  "parse": "n:n ô:o t:t r:r e:_",
+  "stage": 8
+ },
+ "nouvelle": {
+  "parse": "n:n ou:ou v:v e:è ll:l e:_",
+  "stage": 8
+ },
+ "nouvelles": {
+  "parse": "n:n ou:ou v:v e:è ll:l e:_ s:_",
+  "stage": 8
+ },
+ "nue": {
+  "parse": "n:n u:u e:_",
+  "stage": 4
+ },
+ "nulle": {
+  "parse": "n:n u:u ll:l e:_",
+  "stage": 4
+ },
+ "nuque": {
+  "parse": "n:n u:u qu:k e:_",
+  "stage": 7
+ },
+ "obéit": {
+  "parse": "o:o b:b é:é i:i t:_",
+  "stage": 6
+ },
+ "océan": {
+  "parse": "o:o c:s é:é an:an",
+  "stage": 14
+ },
+ "oiseau": {
+  "parse": "oi:oi s:z eau:o",
+  "stage": 12
+ },
+ "os": {
+  "parse": "o:o s:s",
+  "stage": 2
+ },
+ "ouaf": {
+  "parse": "ou:ou a:a f:f",
+  "stage": 3
+ },
+ "oubliés": {
+  "parse": "ou:ou b:b l:l i:i é:é s:_",
+  "stage": 6
+ },
+ "ouille": {
+  "parse": "ou:ou ill:y e:_",
+  "stage": 16
+ },
+ "oups": {
+  "parse": "ou:ou p:_ s:_",
+  "stage": 5
+ },
+ "ouvres": {
+  "parse": "ou:ou v:v r:r e:_ s:_",
+  "stage": 5
+ },
+ "paf": {
+  "parse": "p:p a:a f:f",
+  "stage": 4
+ },
+ "pages": {
+  "parse": "p:p a:a g:j e:_ s:_",
+  "stage": 14
+ },
+ "papas": {
+  "parse": "p:p a:a p:p a:a s:_",
+  "stage": 5
+ },
+ "paraît": {
+  "parse": "p:p a:a r:r aî:è t:_",
+  "stage": 13
+ },
+ "partagent": {
+  "parse": "p:p a:a r:r t:t a:a g:j ent:_",
+  "stage": 16
+ },
+ "partent": {
+  "parse": "p:p a:a r:r t:t ent:_",
+  "stage": 16
+ },
+ "passent": {
+  "parse": "p:p a:a ss:s ent:_",
+  "stage": 16
+ },
+ "passer": {
+  "parse": "p:p a:a ss:s er:é",
+  "stage": 15
+ },
+ "peignent": {
+  "parse": "p:p ei:è gn:gn ent:_",
+  "stage": 16
+ },
+ "penche": {
+  "parse": "p:p en:an ch:ch e:_",
+  "stage": 12
+ },
+ "pend": {
+  "parse": "p:p en:an d:_",
+  "stage": 12
+ },
+ "personnes": {
+  "parse": "p:p e:è r:r s:s o:o nn:n e:_ s:_",
+  "stage": 8
+ },
+ "peux": {
+  "parse": "p:p eu:eu x:_",
+  "stage": 9
+ },
+ "pfou": {
+  "parse": "p:p f:f ou:ou",
+  "stage": 5
+ },
+ "phare": {
+  "parse": "ph:f a:a r:r e:_",
+  "stage": 17
+ },
+ "phares": {
+  "parse": "ph:f a:a r:r e:_ s:_",
+  "stage": 17
+ },
+ "photos": {
+  "parse": "ph:f o:o t:t o:o s:_",
+  "stage": 17
+ },
+ "pièce": {
+  "parse": "p:p i:i è:è c:s e:_",
+  "stage": 14
+ },
+ "pièces": {
+  "parse": "p:p i:i è:è c:s e:_ s:_",
+  "stage": 14
+ },
+ "pierres": {
+  "parse": "p:p i:i e:è rr:r e:_ s:_",
+  "stage": 8
+ },
+ "pion": {
+  "parse": "p:p i:i on:on",
+  "stage": 6
+ },
+ "pions": {
+  "parse": "p:p i:i on:on s:_",
+  "stage": 6
+ },
+ "piquait": {
+  "parse": "p:p i:i qu:k ai:è t:_",
+  "stage": 13
+ },
+ "piquants": {
+  "parse": "p:p i:i qu:k an:an t:_ s:_",
+  "stage": 7
+ },
+ "pis": {
+  "parse": "p:p i:i s:_",
+  "stage": 5
+ },
+ "planètes": {
+  "parse": "p:p l:l a:a n:n è:è t:t e:_ s:_",
+  "stage": 8
+ },
+ "plic": {
+  "parse": "p:p l:l i:i c:k",
+  "stage": 7
+ },
+ "poches": {
+  "parse": "p:p o:o ch:ch e:_ s:_",
+  "stage": 5
+ },
+ "poèmes": {
+  "parse": "p:p o:o è:è m:m e:_ s:_",
+  "stage": 8
+ },
+ "pompon": {
+  "parse": "p:p om:on p:p on:on",
+  "stage": 6
+ },
+ "pond": {
+  "parse": "p:p on:on d:_",
+  "stage": 6
+ },
+ "portaient": {
+  "parse": "p:p o:o r:r t:t ai:è ent:_",
+  "stage": 16
+ },
+ "portait": {
+  "parse": "p:p o:o r:r t:t ai:è t:_",
+  "stage": 13
+ },
+ "posait": {
+  "parse": "p:p o:o s:z ai:è t:_",
+  "stage": 13
+ },
+ "posée": {
+  "parse": "p:p o:o s:z é:é e:_",
+  "stage": 10
+ },
+ "posent": {
+  "parse": "p:p o:o s:z ent:_",
+  "stage": 16
+ },
+ "pourtant": {
+  "parse": "p:p ou:ou r:r t:t an:an t:_",
+  "stage": 6
+ },
+ "pratique": {
+  "parse": "p:p r:r a:a t:t i:i qu:k e:_",
+  "stage": 7
+ },
+ "préau": {
+  "parse": "p:p r:r é:é au:o",
+  "stage": 12
+ },
+ "premiers": {
+  "parse": "p:p r:r e:e m:m i:i er:é s:_",
+  "stage": 15
+ },
+ "prenait": {
+  "parse": "p:p r:r e:e n:n ai:è t:_",
+  "stage": 13
+ },
+ "prends": {
+  "parse": "p:p r:r en:an d:_ s:_",
+  "stage": 12
+ },
+ "prennent": {
+  "parse": "p:p r:r e:è nn:n ent:_",
+  "stage": 16
+ },
+ "prêtent": {
+  "parse": "p:p r:r ê:è t:t ent:_",
+  "stage": 16
+ },
+ "prêtez": {
+  "parse": "p:p r:r ê:è t:t ez:é",
+  "stage": 15
+ },
+ "promène": {
+  "parse": "p:p r:r o:o m:m è:è n:n e:_",
+  "stage": 8
+ },
+ "promets": {
+  "parse": "p:p r:r o:o m:m et:è s:_",
+  "stage": 15
+ },
+ "protège": {
+  "parse": "p:p r:r o:o t:t è:è g:j e:_",
+  "stage": 14
+ },
+ "protéger": {
+  "parse": "p:p r:r o:o t:t é:é g:j er:é",
+  "stage": 15
+ },
+ "pschitt": {
+  "parse": "p:p s:s ch:ch i:i tt:t",
+  "stage": 5
+ },
+ "pu": {
+  "parse": "p:p u:u",
+  "stage": 4
+ },
+ "racontais": {
+  "parse": "r:r a:a c:k on:on t:t ai:è s:_",
+  "stage": 13
+ },
+ "range": {
+  "parse": "r:r an:an g:j e:_",
+  "stage": 14
+ },
+ "rangées": {
+  "parse": "r:r an:an g:j é:é e:_ s:_",
+  "stage": 14
+ },
+ "rapporter": {
+  "parse": "r:r a:a pp:p o:o r:r t:t er:é",
+  "stage": 15
+ },
+ "ras": {
+  "parse": "r:r a:a s:_",
+  "stage": 5
+ },
+ "rayures": {
+  "parse": "r:r ay:èy u:u r:r e:_ s:_",
+  "stage": 18
+ },
+ "recommençait": {
+  "parse": "r:r e:e c:k o:o mm:m en:an ç:s ai:è t:_",
+  "stage": 14
+ },
+ "recousue": {
+  "parse": "r:r e:e c:k ou:ou s:z u:u e:_",
+  "stage": 10
+ },
+ "récré": {
+  "parse": "r:r é:é c:k r:r é:é",
+  "stage": 7
+ },
+ "réfléchit": {
+  "parse": "r:r é:é f:f l:l é:é ch:ch i:i t:_",
+  "stage": 5
+ },
+ "refroidi": {
+  "parse": "r:r e:e f:f r:r oi:oi d:d i:i",
+  "stage": 9
+ },
+ "regardent": {
+  "parse": "r:r e:e g:g a:a r:r d:d ent:_",
+  "stage": 16
+ },
+ "regardes": {
+  "parse": "r:r e:e g:g a:a r:r d:d e:_ s:_",
+  "stage": 7
+ },
+ "relance": {
+  "parse": "r:r e:e l:l an:an c:s e:_",
+  "stage": 14
+ },
+ "remet": {
+  "parse": "r:r e:e m:m et:è",
+  "stage": 15
+ },
+ "rend": {
+  "parse": "r:r en:an d:_",
+  "stage": 12
+ },
+ "rends": {
+  "parse": "r:r en:an d:_ s:_",
+  "stage": 12
+ },
+ "renverse": {
+  "parse": "r:r en:an v:v e:è r:r s:s e:_",
+  "stage": 12
+ },
+ "replié": {
+  "parse": "r:r e:e p:p l:l i:i é:é",
+  "stage": 5
+ },
+ "reposent": {
+  "parse": "r:r e:e p:p o:o s:z ent:_",
+  "stage": 16
+ },
+ "ressemblait": {
+  "parse": "r:r e:è ss:s em:an b:b l:l ai:è t:_",
+  "stage": 13
+ },
+ "rester": {
+  "parse": "r:r e:è s:s t:t er:é",
+  "stage": 15
+ },
+ "retraite": {
+  "parse": "r:r e:e t:t r:r ai:è t:t e:_",
+  "stage": 13
+ },
+ "réveille": {
+  "parse": "r:r é:é v:v e:è ill:y e:_",
+  "stage": 16
+ },
+ "reviens": {
+  "parse": "r:r e:e v:v ien:ien s:_",
+  "stage": 17
+ },
+ "revoit": {
+  "parse": "r:r e:e v:v oi:oi t:_",
+  "stage": 9
+ },
+ "rhume": {
+  "parse": "r:r h:_ u:u m:m e:_",
+  "stage": 13
+ },
+ "ride": {
+  "parse": "r:r i:i d:d e:_",
+  "stage": 5
+ },
+ "rires": {
+  "parse": "r:r i:i r:r e:_ s:_",
+  "stage": 5
+ },
+ "rôde": {
+  "parse": "r:r ô:o d:d e:_",
+  "stage": 8
+ },
+ "romains": {
+  "parse": "r:r o:o m:m ain:in s:_",
+  "stage": 11
+ },
+ "rongent": {
+  "parse": "r:r on:on g:j ent:_",
+  "stage": 16
+ },
+ "rues": {
+  "parse": "r:r u:u e:_ s:_",
+  "stage": 5
+ },
+ "sales": {
+  "parse": "s:s a:a l:l e:_ s:_",
+  "stage": 5
+ },
+ "saleté": {
+  "parse": "s:s a:a l:l e:e t:t é:é",
+  "stage": 4
+ },
+ "sang": {
+  "parse": "s:s an:an g:_",
+  "stage": 6
+ },
+ "sanglier": {
+  "parse": "s:s an:an g:g l:l i:i er:é",
+  "stage": 15
+ },
+ "sauras": {
+  "parse": "s:s au:o r:r a:a s:_",
+  "stage": 12
+ },
+ "sauvé": {
+  "parse": "s:s au:o v:v é:é",
+  "stage": 12
+ },
+ "sauver": {
+  "parse": "s:s au:o v:v er:é",
+  "stage": 15
+ },
+ "savaient": {
+  "parse": "s:s a:a v:v ai:è ent:_",
+  "stage": 16
+ },
+ "savante": {
+  "parse": "s:s a:a v:v an:an t:t e:_",
+  "stage": 6
+ },
+ "savants": {
+  "parse": "s:s a:a v:v an:an t:_ s:_",
+  "stage": 6
+ },
+ "savoir": {
+  "parse": "s:s a:a v:v oi:oi r:r",
+  "stage": 9
+ },
+ "secoue": {
+  "parse": "s:s e:e c:k ou:ou e:_",
+  "stage": 7
+ },
+ "secours": {
+  "parse": "s:s e:e c:k ou:ou r:r s:_",
+  "stage": 7
+ },
+ "sens": {
+  "parse": "s:s en:an s:s",
+  "stage": 12
+ },
+ "serrée": {
+  "parse": "s:s e:è rr:r é:é e:_",
+  "stage": 8
+ },
+ "servaient": {
+  "parse": "s:s e:è r:r v:v ai:è ent:_",
+  "stage": 16
+ },
+ "seulement": {
+  "parse": "s:s eu:eu l:l e:e m:m en:an t:_",
+  "stage": 12
+ },
+ "seules": {
+  "parse": "s:s eu:eu l:l e:_ s:_",
+  "stage": 9
+ },
+ "seuls": {
+  "parse": "s:s eu:eu l:l s:_",
+  "stage": 9
+ },
+ "siffle": {
+  "parse": "s:s i:i ff:f l:l e:_",
+  "stage": 5
+ },
+ "signé": {
+  "parse": "s:s i:i gn:gn é:é",
+  "stage": 15
+ },
+ "silence": {
+  "parse": "s:s i:i l:l en:an c:s e:_",
+  "stage": 14
+ },
+ "soignent": {
+  "parse": "s:s oi:oi gn:gn ent:_",
+  "stage": 16
+ },
+ "soixante": {
+  "parse": "s:s oi:oi x:s an:an t:t e:_",
+  "stage": 14
+ },
+ "sommeil": {
+  "parse": "s:s o:o mm:m e:è il:y",
+  "stage": 16
+ },
+ "sors": {
+  "parse": "s:s o:o r:r s:_",
+  "stage": 5
+ },
+ "sortent": {
+  "parse": "s:s o:o r:r t:t ent:_",
+  "stage": 16
+ },
+ "sortir": {
+  "parse": "s:s o:o r:r t:t i:i r:r",
+  "stage": 5
+ },
+ "soudain": {
+  "parse": "s:s ou:ou d:d ain:in",
+  "stage": 11
+ },
+ "spécial": {
+  "parse": "s:s p:p é:é c:s i:i a:a l:l",
+  "stage": 14
+ },
+ "statue": {
+  "parse": "s:s t:t a:a t:t u:u e:_",
+  "stage": 5
+ },
+ "sucre": {
+  "parse": "s:s u:u c:k r:r e:_",
+  "stage": 7
+ },
+ "sud": {
+  "parse": "s:s u:u d:d",
+  "stage": 5
+ },
+ "tant": {
+  "parse": "t:t an:an t:_",
+  "stage": 6
+ },
+ "tchac": {
+  "parse": "t:t ch:ch a:a c:k",
+  "stage": 7
+ },
+ "teignait": {
+  "parse": "t:t ei:è gn:gn ai:è t:_",
+  "stage": 15
+ },
+ "tendent": {
+  "parse": "t:t en:an d:d ent:_",
+  "stage": 16
+ },
+ "texte": {
+  "parse": "t:t e:è x:ks t:t e:_",
+  "stage": 18
+ },
+ "tiennent": {
+  "parse": "t:t i:i e:è nn:n ent:_",
+  "stage": 16
+ },
+ "tomber": {
+  "parse": "t:t om:on b:b er:é",
+  "stage": 15
+ },
+ "tonnerre": {
+  "parse": "t:t o:o nn:n e:è rr:r e:_",
+  "stage": 8
+ },
+ "tonnes": {
+  "parse": "t:t o:o nn:n e:_ s:_",
+  "stage": 5
+ },
+ "touché": {
+  "parse": "t:t ou:ou ch:ch é:é",
+  "stage": 4
+ },
+ "touchée": {
+  "parse": "t:t ou:ou ch:ch é:é e:_",
+  "stage": 4
+ },
+ "toucher": {
+  "parse": "t:t ou:ou ch:ch er:é",
+  "stage": 15
+ },
+ "touches": {
+  "parse": "t:t ou:ou ch:ch e:_ s:_",
+  "stage": 5
+ },
+ "touchez": {
+  "parse": "t:t ou:ou ch:ch ez:é",
+  "stage": 15
+ },
+ "touristes": {
+  "parse": "t:t ou:ou r:r i:i s:s t:t e:_ s:_",
+  "stage": 5
+ },
+ "tournait": {
+  "parse": "t:t ou:ou r:r n:n ai:è t:_",
+  "stage": 13
+ },
+ "tourner": {
+  "parse": "t:t ou:ou r:r n:n er:é",
+  "stage": 15
+ },
+ "tournoi": {
+  "parse": "t:t ou:ou r:r n:n oi:oi",
+  "stage": 9
+ },
+ "trait": {
+  "parse": "t:t r:r ai:è t:_",
+  "stage": 13
+ },
+ "travaille": {
+  "parse": "t:t r:r a:a v:v a:a ill:y e:_",
+  "stage": 16
+ },
+ "travaillé": {
+  "parse": "t:t r:r a:a v:v a:a ill:y é:é",
+  "stage": 16
+ },
+ "travers": {
+  "parse": "t:t r:r a:a v:v e:è r:r s:_",
+  "stage": 8
+ },
+ "trembler": {
+  "parse": "t:t r:r em:an b:b l:l er:é",
+  "stage": 15
+ },
+ "trempe": {
+  "parse": "t:t r:r em:an p:p e:_",
+  "stage": 12
+ },
+ "trempé": {
+  "parse": "t:t r:r em:an p:p é:é",
+  "stage": 12
+ },
+ "troisième": {
+  "parse": "t:t r:r oi:oi s:z i:i è:è m:m e:_",
+  "stage": 10
+ },
+ "tronc": {
+  "parse": "t:t r:r on:on c:_",
+  "stage": 6
+ },
+ "trouvent": {
+  "parse": "t:t r:r ou:ou v:v ent:_",
+  "stage": 16
+ },
+ "trouver": {
+  "parse": "t:t r:r ou:ou v:v er:é",
+  "stage": 15
+ },
+ "unis": {
+  "parse": "u:u n:n i:i s:_",
+  "stage": 5
+ },
+ "vas": {
+  "parse": "v:v a:a s:_",
+  "stage": 5
+ },
+ "veillaient": {
+  "parse": "v:v e:è ill:y ai:è ent:_",
+  "stage": 16
+ },
+ "veiller": {
+  "parse": "v:v e:è ill:y er:é",
+  "stage": 16
+ },
+ "venait": {
+  "parse": "v:v e:e n:n ai:è t:_",
+  "stage": 13
+ },
+ "venir": {
+  "parse": "v:v e:e n:n i:i r:r",
+  "stage": 4
+ },
+ "vérifie": {
+  "parse": "v:v é:é r:r i:i f:f i:i e:_",
+  "stage": 3
+ },
+ "verrait": {
+  "parse": "v:v e:è rr:r ai:è t:_",
+  "stage": 13
+ },
+ "veulent": {
+  "parse": "v:v eu:eu l:l ent:_",
+  "stage": 16
+ },
+ "viande": {
+  "parse": "v:v i:i an:an d:d e:_",
+  "stage": 6
+ },
+ "vides": {
+  "parse": "v:v i:i d:d e:_ s:_",
+  "stage": 5
+ },
+ "vieil": {
+  "parse": "v:v i:i e:è il:y",
+  "stage": 16
+ },
+ "vieilles": {
+  "parse": "v:v i:i e:è ill:y e:_ s:_",
+  "stage": 16
+ },
+ "villes": {
+  "parse": "v:v i:i ll:l e:_ s:_",
+  "stage": 5
+ },
+ "vis": {
+  "parse": "v:v i:i s:s",
+  "stage": 3
+ },
+ "visiter": {
+  "parse": "v:v i:i s:z i:i t:t er:é",
+  "stage": 15
+ },
+ "visites": {
+  "parse": "v:v i:i s:z i:i t:t e:_ s:_",
+  "stage": 10
+ },
+ "vivaient": {
+  "parse": "v:v i:i v:v ai:è ent:_",
+  "stage": 16
+ },
+ "vivait": {
+  "parse": "v:v i:i v:v ai:è t:_",
+  "stage": 13
+ },
+ "vivante": {
+  "parse": "v:v i:i v:v an:an t:t e:_",
+  "stage": 6
+ },
+ "vivent": {
+  "parse": "v:v i:i v:v ent:_",
+  "stage": 16
+ },
+ "vivre": {
+  "parse": "v:v i:i v:v r:r e:_",
+  "stage": 5
+ },
+ "vlan": {
+  "parse": "v:v l:l an:an",
+  "stage": 6
+ },
+ "voient": {
+  "parse": "v:v oi:oi ent:_",
+  "stage": 16
+ },
+ "voilier": {
+  "parse": "v:v oi:oi l:l i:i er:é",
+  "stage": 15
+ },
+ "vote": {
+  "parse": "v:v o:o t:t e:_",
+  "stage": 4
+ },
+ "votez": {
+  "parse": "v:v o:o t:t ez:é",
+  "stage": 15
+ },
+ "vôtres": {
+  "parse": "v:v ô:o t:t r:r e:_ s:_",
+  "stage": 8
+ },
+ "voulais": {
+  "parse": "v:v ou:ou l:l ai:è s:_",
+  "stage": 13
+ },
+ "voulait": {
+  "parse": "v:v ou:ou l:l ai:è t:_",
+  "stage": 13
+ },
+ "voyagé": {
+  "parse": "v:v oy:oiy a:a g:j é:é",
+  "stage": 18
+ },
+ "voyages": {
+  "parse": "v:v oy:oiy a:a g:j e:_ s:_",
+  "stage": 18
+ },
  "lola": {
   "parse": "l:l o:o l:l a:a",
   "stage": 1,
@@ -6438,5 +8382,190 @@
   "parse": "g:g a:a s:s t:t on:on",
   "stage": 7,
   "name": "Gaston"
+ },
+ "lascaux": {
+  "parse": "l:l a:a s:s c:k au:o x:_",
+  "stage": 12,
+  "name": "Lascaux"
+ },
+ "loire": {
+  "parse": "l:l oi:oi r:r e:_",
+  "stage": 9,
+  "name": "Loire"
+ },
+ "mexique": {
+  "parse": "m:m e:è x:ks i:i qu:k e:_",
+  "stage": 18,
+  "name": "Mexique"
+ },
+ "marseille": {
+  "parse": "m:m a:a r:r s:s e:è ill:y e:_",
+  "stage": 16,
+  "name": "Marseille"
+ },
+ "uzès": {
+  "parse": "u:u z:z è:è s:s",
+  "stage": 10,
+  "name": "Uzès"
+ },
+ "nîmes": {
+  "parse": "n:n î:i m:m e:_ s:_",
+  "stage": 8,
+  "name": "Nîmes"
+ },
+ "gard": {
+  "parse": "g:g a:a r:r d:_",
+  "stage": 7,
+  "name": "Gard"
+ },
+ "jupiter": {
+  "parse": "j:j u:u p:p i:i t:t e:è r:r",
+  "stage": 8,
+  "name": "Jupiter"
+ },
+ "neptune": {
+  "parse": "n:n e:è p:p t:t u:u n:n e:_",
+  "stage": 8,
+  "name": "Neptune"
+ },
+ "saturne": {
+  "parse": "s:s a:a t:t u:u r:r n:n e:_",
+  "stage": 5,
+  "name": "Saturne"
+ },
+ "alpes": {
+  "parse": "a:a l:l p:p e:_ s:_",
+  "stage": 5,
+  "name": "Alpes"
+ },
+ "aubin": {
+  "parse": "au:o b:b in:in",
+  "stage": 12,
+  "name": "Aubin"
+ },
+ "berlin": {
+  "parse": "b:b e:è r:r l:l in:in",
+  "stage": 11,
+  "name": "Berlin"
+ },
+ "bièvre": {
+  "parse": "b:b i:i è:è v:v r:r e:_",
+  "stage": 8,
+  "name": "Bièvre"
+ },
+ "cordouan": {
+  "parse": "c:k o:o r:r d:d ou:ou an:an",
+  "stage": 7,
+  "name": "Cordouan"
+ },
+ "corée": {
+  "parse": "c:k o:o r:r é:é e:_",
+  "stage": 7,
+  "name": "Corée"
+ },
+ "corse": {
+  "parse": "c:k o:o r:r s:s e:_",
+  "stage": 7,
+  "name": "Corse"
+ },
+ "curie": {
+  "parse": "c:k u:u r:r i:i e:_",
+  "stage": 7,
+  "name": "Curie"
+ },
+ "espagne": {
+  "parse": "e:è s:s p:p a:a gn:gn e:_",
+  "stage": 15,
+  "name": "Espagne"
+ },
+ "europe": {
+  "parse": "eu:eu r:r o:o p:p e:_",
+  "stage": 9,
+  "name": "Europe"
+ },
+ "gutenberg": {
+  "parse": "g:g u:u t:t en:an b:b e:è r:r g:g",
+  "stage": 12,
+  "name": "Gutenberg"
+ },
+ "jikji": {
+  "parse": "j:j i:i k:k j:j i:i",
+  "stage": 7,
+  "name": "Jikji"
+ },
+ "madrid": {
+  "parse": "m:m a:a d:d r:r i:i d:_",
+  "stage": 5,
+  "name": "Madrid"
+ },
+ "marianne": {
+  "parse": "m:m a:a r:r i:i a:a nn:n e:_",
+  "stage": 4,
+  "name": "Marianne"
+ },
+ "marie": {
+  "parse": "m:m a:a r:r i:i e:_",
+  "stage": 2,
+  "name": "Marie"
+ },
+ "méditerranée": {
+  "parse": "m:m é:é d:d i:i t:t e:è rr:r a:a n:n é:é e:_",
+  "stage": 8,
+  "name": "Méditerranée"
+ },
+ "nobel": {
+  "parse": "n:n o:o b:b e:è l:l",
+  "stage": 8,
+  "name": "Nobel"
+ },
+ "pasteur": {
+  "parse": "p:p a:a s:s t:t eu:eu r:r",
+  "stage": 9,
+  "name": "Pasteur"
+ },
+ "perrine": {
+  "parse": "p:p e:è rr:r i:i n:n e:_",
+  "stage": 8,
+  "name": "Perrine"
+ },
+ "pologne": {
+  "parse": "p:p o:o l:l o:o gn:gn e:_",
+  "stage": 15,
+  "name": "Pologne"
+ },
+ "réunion": {
+  "parse": "r:r é:é u:u n:n i:i on:on",
+  "stage": 6,
+  "name": "Réunion"
+ },
+ "rome": {
+  "parse": "r:r o:o m:m e:_",
+  "stage": 2,
+  "name": "Rome"
+ },
+ "sirius": {
+  "parse": "s:s i:i r:r i:i u:u s:_",
+  "stage": 5,
+  "name": "Sirius"
+ },
+ "strasbourg": {
+  "parse": "s:s t:t r:r a:a s:s b:b ou:ou r:r g:g",
+  "stage": 7,
+  "name": "Strasbourg"
+ },
+ "antilles": {
+  "parse": "an:an t:t ill:iy e:_ s:_",
+  "stage": 16,
+  "name": "Antilles"
+ },
+ "allemagne": {
+  "parse": "a:a ll:l e:e m:m a:a gn:gn e:_",
+  "stage": 15,
+  "name": "Allemagne"
+ },
+ "indien": {
+  "parse": "in:in d:d ien:ien",
+  "stage": 17,
+  "name": "Indien"
  }
 }

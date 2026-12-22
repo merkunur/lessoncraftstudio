@@ -27,7 +27,7 @@ function deal(pool, k, v, salt = '') { const l = X.deal(pool, pool.length, 1, sa
 const nth = X.nth;
 /** the three levels of one copy take three different entries of a list of five */
 const at = (list, v, level) => nth(list, v + 2 * (level - 1));
-const up = (s) => { const i = s.search(/\p{L}/u); return s.slice(0, i) + s.charAt(i).toUpperCase() + s.slice(i + 1); };
+const up = (s) => { const i = s.search(/\p{L}/u); if (s.slice(i, i + 2) === 'ij') return s.slice(0, i) + 'IJ' + s.slice(i + 2); return s.slice(0, i) + (s.charAt(i) === 'é' && s.slice(i, i + 3) === 'één' ? 'E' : s.charAt(i).toUpperCase()) + s.slice(i + 1); }; // Eén: no accent on a capital
 /** rows mixed: never three of a kind in a row, the first kind moves on from copy to copy */
 function mix(rng, rows, kindOf = (x) => x[1]) {
   const kinds = [...new Set(rows.map(kindOf))].sort(), want = kinds[(PG().v + PG().sec) % kinds.length]; let best = rows;
@@ -111,7 +111,7 @@ const velden = (list, o = {}) => col(list.map(([lab, n]) => card(`<div style="wi
 const teken = (label, h = 110) => `<div data-lc-open="1" style="display:flex;flex:.1 1 auto">${K.drawBox(W, h, fix(label))}</div>`;
 /** columns to fill: heads, keys per column */
 const kolommen = (heads, keys, n, o = {}) => { const w = Math.floor((W - (heads.length - 1) * 9) / heads.length); return row(heads.map((s, i) => geschrevenKol(s, keys[i], n, w, o)), 9, 'align-items:stretch;'); };
-function geschrevenKol(s, keys, n, w, o) { const lab = X.nextLab(); pushKey(lab, `${plain(s)}: ${keys.join(', ')}`); return `<div data-c3-item="${lab}" data-c3-key="${esc(plain(keys.join(', ')))}" data-nl-calc="${esc('kolom:' + plain(s))}" style="display:flex;width:${w}px;flex-shrink:0">${card(`<div style="display:flex;flex-direction:column;flex:${n} 1 auto"><div style="text-align:center">${t(s, o.fs || 17, { teal: true })}</div>${lijnen(n)}</div>`, { w, pad: '5px 12px 9px' })}</div>`; }
+function geschrevenKol(s, keys, n, w, o) { const lab = X.nextLab(); pushKey(lab, `${plain(s)}${/[.?!]$/.test(plain(s)) ? "" : ":"} ${keys.join(', ')}`); return `<div data-c3-item="${lab}" data-c3-key="${esc(plain(keys.join(', ')))}" data-nl-calc="${esc('kolom:' + plain(s))}" style="display:flex;width:${w}px;flex-shrink:0">${card(`<div style="display:flex;flex-direction:column;flex:${n} 1 auto"><div style="text-align:center">${t(s, o.fs || 17, { teal: true })}</div>${lijnen(n)}</div>`, { w, pad: '5px 12px 9px' })}</div>`; }
 
 /* ------------------------------------------------------------------ closed exercises */
 const wd = (s, fs) => plain(s).length * fs * 0.535;
@@ -152,12 +152,12 @@ const gatTekst = (s, o = {}) => { const list = [].concat(s), w = o.w || boxW(lis
 /** short items in cards of two or three columns: cells = [html] */
 const vakjes = (list, f, o = {}) => { const c = o.cols || 2, w = Math.floor((W - (c - 1) * 8) / c); return grid(list.map((x, i) => card(num(i) + f(x, i), { w, pad: o.pad || '4px 11px', gap: o.gap2 || 8 })), c, o.gap || 6); };
 /** word → box with the whole word: rows [given, key, pic?] */
-const woordvak = (rows, o = {}) => { const w = o.w || Math.max(118, boxW(rows.map((r) => r[1]))); return vakjes(rows, ([a, k, p]) => `${p ? pic(p, 42) : ''}${a ? t(a, o.fs || 18) : ''}<span style="margin-left:auto">${X.ans(k, { w, h: 32, calc: `${o.calc || 'woord'}:${plain(a || k)}` })}</span>`, o); };
+const woordvak = (rows, o = {}) => { const w = o.w || Math.max(118, boxW(rows.map((r) => r[1]))); return vakjes(rows, ([a, k, p]) => `${p ? pic(p, 42) : ''}${a ? t(a, o.fs || 18) : ''}<span style="margin-left:auto">${X.ans(k, { w, h: 32, calc: `${o.calc || 'woord'}:${plain(a || k)}`, keyText: (o.ook && o.ook[k]) || undefined })}</span>`, o); };
 /** two lists to join with a line */
 function verbind(rng, pairs, o = {}) {
   const n = pairs.length, L = rng.shuffle(pairs.slice()); let R = rng.shuffle(pairs.slice()); for (let k = 0; k < 80 && R.some((x, i) => x === L[i]); k++) R = rng.shuffle(pairs.slice());
   const dot = '<span class="s1-dot" data-dk-box></span>', lw = o.lw || 300, rw = W - lw - (o.mid || 74), side = (x) => txt(x, { fs: o.fs || 16.5, lh: 21 });
-  void n; return col(L.map((x, i) => { const nr = num(i), lab = X.nextLab(); pushKey(lab, `${plain(x[0])}: ${plain(x[1])}`); return `<div data-c3-item="${lab}" data-c3-key="${esc(plain(x[1]))}" data-nl-calc="${esc('verbind:' + plain(x[0]))}" style="display:flex;justify-content:space-between;align-items:stretch;flex:.1 1 auto">${card(nr + side(x[0]) + dot, { w: lw })}${card(dot + side(R[i][1]), { w: rw })}</div>`; }), o.gap || 5);
+  void n; return col(L.map((x, i) => { const nr = num(i), lab = X.nextLab(); pushKey(lab, `${plain(x[0])}${/[.?!]$/.test(plain(x[0])) ? "" : ":"} ${plain(x[1])}`); return `<div data-c3-item="${lab}" data-c3-key="${esc(plain(x[1]))}" data-nl-calc="${esc('verbind:' + plain(x[0]))}" style="display:flex;justify-content:space-between;align-items:stretch;flex:.1 1 auto">${card(nr + side(x[0]) + dot, { w: lw })}${card(dot + side(R[i][1]), { w: rw })}</div>`; }), o.gap || 5);
 }
 /** sentences in a mixed order, a number box in front */
 function orde(rng, list, calc = 'orde', o = {}) { let l; for (let k = 0; k < 90; k++) { l = rng.shuffle(list.map((s, i) => [s, i])); if (l[0][1] === (PG().v + PG().sec) % list.length && l.filter((x, i) => x[1] === i).length <= 1 && !l.every((x, i) => x[1] === list.length - 1 - i)) break; } return col(l.map(([s, k], i) => { const nr = num(i); return card(nr + X.ans(String(k + 1), { w: 38, h: 31, calc: calc + ':' + plain(s) }) + txt(s, { fs: o.fs || 17 })); }), 5); }
@@ -179,6 +179,8 @@ const lees = (label, s) => X.readAloud(plain(label), [].concat(s).map(plain).joi
 function page(def, B, args, ctx) {
   const level = args.difficulty, v = Number(ctx.seedVariant || ctx.variant || 1); X.start(level, ctx.rng, { variant: v });
   const inner = [].concat(def.fn({ level, v }, ctx.rng, B)).filter(Boolean).join(''), pg = PG(), keys = pg.keys.map((k) => k.slice()), read = pg.read.map((r) => r.text), words = [...new Set(pg.printed.map(plain))], f = (x) => fix(typeof x === 'object' ? x[level] : x);
+  // the keys of one letter read as one text: no comma after a sentence with its own end mark
+  pg.keys = pg.keys.reduce((l, [L, k, r]) => { const z = l[l.length - 1]; if (r && z && z[2] === r && z[0].replace(/[a-z]+\d*$/, '') === L.replace(/[a-z]+\d*$/, '')) z[1] += (/[.!?…][’”)]?$/.test(z[1]) ? ' ' : ', ') + k; else l.push([L, k, r]); return l; }, []);
   const extraPages = X.teacher(fix(def.title), f(def.aim), f(def.hint));
   const root = `<div class="dk-root" data-ws-content data-dk="c3-nl1-g5-${def.mode}" data-lc-band="${def.band || 'G3'}" data-nl-stage="20" lang="nl" style="display:flex;flex-direction:column;justify-content:space-between;gap:${def.gap || 10}px;width:${W}px;min-height:${def.minH || 722}px"><style>${X.CSS}${CSS}</style>${inner}</div>`;
   return { bodyHtml: root, extraPages, meta: { mode: (def.band === 'K' ? 'nl-k-' : 'nl-g5-') + def.mode, level, variant: v, keys, read, words } };
@@ -188,5 +190,8 @@ const makeType = (def, d) => ({ id: d.id, slug: d.slug, gradeBand: 'G3', assetCl
 
 /** a bank without the rows whose words already stand in the title or the rule box of the page */
 const zonder = (o, re, keep = []) => Object.fromEntries(Object.entries(o).map(([k, l]) => [k, Array.isArray(l) && !keep.includes(k) ? l.filter((x) => !re.test(JSON.stringify(x))) : l]));
-module.exports = { zonder, X, P, K, W, H2, T, NB, esc, CSS, PG, deal, dealKinds, nth, at, up, mix, gro, col, row, sec, card, cream, grid, half, fix, rich, plain, say, txt, t, teal, num, regel, blok, flow, tekst, vers, pic, names, lijnen, begin, geschreven, pushKey, vraag, maak, veld, velden, teken, kolommen,
+/** the rows of a pool whose words (f) do not stand in another task of the same sheet */
+const vrij = (pool, weg, f = (x) => x[0]) => { const s = new Set(weg.flat()); return pool.filter((x) => ![].concat(f(x)).some((w) => s.has(w))); };
+const inHaak = (s) => [...s.matchAll(/\[([^\]]+)\]/g)].map((m) => m[1]);
+module.exports = { vrij, inHaak, zonder, X, P, K, W, H2, T, NB, esc, CSS, PG, deal, dealKinds, nth, at, up, mix, gro, col, row, sec, card, cream, grid, half, fix, rich, plain, say, txt, t, teal, num, regel, blok, flow, tekst, vers, pic, names, lijnen, begin, geschreven, pushKey, vraag, maak, veld, velden, teken, kolommen,
   kies, kiesLos, zinkeus, soort, zoek, gat, gatTekst, vakjes, woordvak, verbind, orde, bank, hok, vinkhok, vinkjes, raster, tabel, plaats, note, lees, page, makeType, verify: X.verifyAll, levelSetWords: X.levelSetWords, hash: X.hash };

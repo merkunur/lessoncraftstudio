@@ -3370,6 +3370,11 @@
      "grade": "1"
     },
     {
+     "id": "ML.M5.9",
+     "rel": "prepares",
+     "grade": "M5"
+    },
+    {
      "id": "C1.0.7",
      "rel": "prepares",
      "grade": "P"
@@ -3540,6 +3545,16 @@
      "grade": "1"
     },
     {
+     "id": "ML.M5.32",
+     "rel": "prepares",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M5.33",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
      "id": "ML.M3.24",
      "rel": "teaches",
      "grade": "P"
@@ -3558,6 +3573,11 @@
      "id": "F.CP.33",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M5.38",
+     "rel": "teaches",
+     "grade": "M5"
     }
    ],
    "by": "authored"
@@ -3612,6 +3632,11 @@
     {
      "id": "ML.M4.7",
      "rel": "prepares",
+     "grade": "M4"
+    },
+    {
+     "id": "ML.M4.13",
+     "rel": "teaches",
      "grade": "M4"
     },
     {
@@ -3703,6 +3728,11 @@
      "id": "F.CP.51",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M4.2",
+     "rel": "teaches",
+     "grade": "M4"
     },
     {
      "id": "ML.M3.2",
@@ -3938,6 +3968,11 @@
      "grade": "1"
     },
     {
+     "id": "ML.M4.19",
+     "rel": "teaches",
+     "grade": "M4"
+    },
+    {
      "id": "ML.M3.11",
      "rel": "prepares",
      "grade": "P"
@@ -4000,6 +4035,11 @@
      "id": "F.CP.47",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M5.8",
+     "rel": "teaches",
+     "grade": "M5"
     }
    ],
    "by": "authored"
@@ -4019,6 +4059,11 @@
      "id": "F.CP.49",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M5.17",
+     "rel": "teaches",
+     "grade": "M5"
     }
    ],
    "by": "authored"
@@ -4192,6 +4237,16 @@
      "grade": "1"
     },
     {
+     "id": "ML.M5.25",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M5.13",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
      "id": "ML.M3.20",
      "rel": "prepares",
      "grade": "P"
@@ -4328,6 +4383,11 @@
      "grade": "1"
     },
     {
+     "id": "ML.M4.12",
+     "rel": "teaches",
+     "grade": "M4"
+    },
+    {
      "id": "C1.0.6",
      "rel": "teaches",
      "grade": "P"
@@ -4446,6 +4506,11 @@
      "grade": "1"
     },
     {
+     "id": "ML.M5.10",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
      "id": "C1.5.1.M4.4",
      "rel": "prepares",
      "grade": "P"
@@ -4554,6 +4619,11 @@
      "id": "F.CP.35",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M4.32",
+     "rel": "teaches",
+     "grade": "M4"
     },
     {
      "id": "ML.M3.24",
@@ -4812,6 +4882,11 @@
      "grade": "M5"
     },
     {
+     "id": "ML.M4.5",
+     "rel": "teaches",
+     "grade": "M4"
+    },
+    {
      "id": "ML.M3.5",
      "rel": "teaches",
      "grade": "P"
@@ -4895,6 +4970,16 @@
      "id": "F.CP.27",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M5.32",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M4.33",
+     "rel": "teaches",
+     "grade": "M4"
     }
    ],
    "by": "authored"
@@ -4905,6 +4990,16 @@
      "id": "F.CP.2",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M5.1",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M4.1",
+     "rel": "teaches",
+     "grade": "M4"
     }
    ],
    "by": "authored"
@@ -5289,6 +5384,11 @@
      "id": "F.CP.61",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M5.5",
+     "rel": "prepares",
+     "grade": "M5"
     }
    ],
    "by": "authored"
@@ -5424,6 +5524,11 @@
     },
     {
      "id": "ML.M4.28",
+     "rel": "teaches",
+     "grade": "M4"
+    },
+    {
+     "id": "ML.M4.29",
      "rel": "teaches",
      "grade": "M4"
     }

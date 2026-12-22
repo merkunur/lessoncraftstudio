@@ -5576,7 +5576,7 @@
   },
   "G3-108": {
     "title": "Maakte of speelde? Verleden tijd met te of de",
-    "instruction": "Schrijf de verleden tijd voor ik en voor wij."
+    "instruction": "Schrijf de verleden tijd voor ik en voor we."
   },
   "G3-109": {
     "title": "Balletje, bloempje, kettinkje: verkleinwoorden",
@@ -5655,7 +5655,7 @@
     "instruction": "Vul de andere tijd in. Kijk ook naar het eerste woord van de zin."
   },
   "G3-655": {
-    "title": "Liep, zag en at: sterke werkwoorden",
+    "title": "Sterke werkwoorden: de klank verandert",
     "instruction": "Schrijf de verleden tijd en zet het verhaal in de verleden tijd."
   },
   "G3-984": {
@@ -5724,7 +5724,7 @@
   },
   "G3-262": {
     "title": "Fries, streektaal en Vlaams: hoe zeg jij het?",
-    "instruction": "Schrijf het woord op dat iedereen kent en zeg waar je het hoort."
+    "instruction": "Schrijf hoe een kind in Nederland het meestal zegt. Kies daarna waar je het woord hoort."
   },
   "G3-707": {
     "title": "Praten en schrijven: wat is anders?",
@@ -5804,7 +5804,7 @@
   },
   "G3-941": {
     "title": "Hoofdpersoon en bijfiguren",
-    "instruction": "Vul in wie de hoofdpersoon en de bijfiguur zijn en wat zij doen."
+    "instruction": "Vul in wie de hoofdpersoon en de bijfiguur zijn en wat ze doen."
   },
   "G3-574": {
     "title": "Wie vertelt het verhaal?",
@@ -5816,7 +5816,7 @@
   },
   "G3-980": {
     "title": "Bos, zee of kasteel: de plek maakt het verhaal",
-    "instruction": "Zoek de plek en bedenk wat daar kan gebeuren."
+    "instruction": "Schrijf waar het verhaal speelt en bedenk wat daar kan gebeuren."
   },
   "G3-978": {
     "title": "De les van de fabel",
@@ -5847,7 +5847,7 @@
     "instruction": "Teken drie beelden van het verhaal en speel ze."
   },
   "G3-689": {
-    "title": "Een klein toneelstuk: De leeuw en de muis",
+    "title": "Een klein toneelstuk",
     "instruction": "Kies hoe je de zin zegt en wat je erbij doet."
   },
   "G3-674": {
@@ -5883,7 +5883,7 @@
     "instruction": "Kies wat je tekent en wat er in de ballon staat."
   },
   "G3-439": {
-    "title": "Wat lezen wij graag? Een enquête",
+    "title": "Wat lezen we graag? Een enquête",
     "instruction": "Tel de streepjes, reken uit en schrijf een boekentip."
   },
   "G3-976": {
@@ -5976,6 +5976,6 @@
   },
   "G3-690": {
     "title": "Mijn leerkaart: dit kan ik nu",
-    "instruction": "Kleur elk eiland en maak de zinnen over dit jaar af."
+    "instruction": "Kleur het rondje bij elke zin en maak de zinnen over dit jaar af."
   }
 }

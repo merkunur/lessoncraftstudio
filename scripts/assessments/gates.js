@@ -346,8 +346,15 @@ const typeOf = (id) => {
   if (!TYPES.has(id)) { let t = null; try { const f = TYPE_FILES.get(id); t = f ? require(path.join(WG, 'lib', 'native-pages.js')).apply(require(f)) : null; } catch (e) { t = null; } TYPES.set(id, t); }
   return TYPES.get(id);
 };
-const writes = (id) => { const t = typeOf(id); return !!t && typeof t.checkWrite === 'function'; };
-const isWritingUnit = (u) => u.subject === 'literacy' && u.lessons.some((l) => (l.paper || []).some((p) => writes(p.type)));
+// (sv-units-k, 2026-12-22) a writing part that one language brought to a shared type (native/*.js) returns no task for the others: it makes no writing unit of theirs
+const WRITES = new Map();
+const writes = (id, loc) => {
+  const t = typeOf(id), k = loc + '|' + id;
+  if (!t || typeof t.checkWrite !== 'function') return false;
+  if (!WRITES.has(k)) WRITES.set(k, [1, 2, 3].some((difficulty) => { try { const r = t.checkWrite({ theme: null, difficulty, locale: loc, unit: null }, { check: true }); return !r || !r.tasks || r.tasks.length > 0; } catch (e) { return true; } }));
+  return WRITES.get(k);
+};
+const isWritingUnit = (u, loc) => u.subject === 'literacy' && u.lessons.some((l) => (l.paper || []).some((p) => writes(p.type, loc)));
 const LEVELS3 = ['notYet', 'nearly', 'secure'];
 const wordSet = (s) => new Set(String(s || '').toLowerCase().replace(/[^\p{L}\p{N}' ]+/gu, ' ').split(/\s+/).filter(Boolean));
 /** two "shows" a teacher cannot tell apart: the same words, or nearly (at least 80 % of their words in common) */
@@ -395,9 +402,9 @@ function run(d) {
     // (fix round 2026-11-23) T19: the no-repeat rule between related checks
     if (L.year) relatedFails(loc, L, fail);
     if (!LANG[loc]) { fail('T6', loc + ': lib/lang.js has no entry for this language (its forbidden words, its honest sentence)'); continue; }
-    const { banned, standardized, notStandardized } = langOf(loc);
+    const { banned, standardized, notStandardized, notReplaces } = langOf(loc);
     for (const [k, v] of Object.entries(L.ui)) {
-      if (banned.test(v)) fail('T6', loc + ' ui.' + k + ' uses a word a check must not use');
+      if (banned.test(notReplaces ? v.replace(notReplaces, '') : v)) fail('T6', loc + ' ui.' + k + ' uses a word a check must not use');
       { const all = (v.match(standardized) || []).length; const neg = notStandardized.test(v) ? 1 : 0; if (all > neg) fail('T6', loc + ' ui.' + k + ' says standardized outside "not a standardized test"'); }
     }
     for (const k of ['sectionHonest', 'tpHonest', 'hubHonest']) if (!notStandardized.test(L.ui[k] || '')) fail('T6', loc + ' ui.' + k + ' does not say that the check is not a standardized test');
@@ -416,7 +423,7 @@ function run(d) {
       if (c.parts.length + (c.writing ? 1 : 0) < 3) fail('T1', w + ': ' + c.parts.length + ' part(s)' + (c.writing ? ' and a writing part' : ''));
       // (Wave 4) T10: a writing unit's check has its writing part, built from its rubric
       { const R = (L.rubrics || {})[c.unit];
-        if ((isWritingUnit(u) || c.writing) && (!R || !c.writing)) fail('T10', w + ': a writing unit check without its rubric and its writing part');
+        if ((isWritingUnit(u, loc) || c.writing) && (!R || !c.writing)) fail('T10', w + ': a writing unit check without its rubric and its writing part');
         else if (c.writing && (c.writing.taskA !== R.taskA || c.writing.taskB !== R.taskB || (c.writing.points || []).map((p) => p.id + ':' + p.kind + ':' + p.max).join() !== (R.points || []).map((p) => p.id + ':' + p.kind + ':2').join())) fail('T10', w + ': the writing part was not built from its rubric (rebuild the check)'); }
       const lessons = new Set(u.lessons.map((l) => l.n));
       const used = new Set();
@@ -496,6 +503,7 @@ const POISONS = wordPoisons.concat([
   // Swedish (Part 7.5): the same wording rules in Swedish words, the name the Swedish reader ruled out, a missing string
   ['a Swedish string that names an official material', 'T6', (d) => { if (d.sv) d.sv.ui.hubLead += ' Den förbereder för de nationella proven.'; else d.en.ui.sectionLead += ' It shows mastery.'; }],
   ['the Swedish name of Skolverket\'s points (Avstämning A)', 'T6', (d) => { if (d.sv) d.sv.ui.formA = 'Avstämning A (PDF)'; else d.en.ui.sectionLead += ' It shows mastery.'; }],
+  ['a Swedish förskoleklass text that calls itself the kartläggning', 'T6', (d) => { if (d.sv) d.sv.ui.tpHonest_K += ' Kollen är en kartläggning.'; else d.en.ui.sectionLead += ' It shows mastery.'; }],
   ['a Swedish string that says gratis', 'T6', (d) => { if (d.sv) d.sv.ui.formsNote += ' Gratis.'; else d.en.ui.sectionLead += ' It shows mastery.'; }],
   ['the Swedish honest sentence taken out', 'T6', (d) => { if (d.sv) d.sv.ui.tpHonest = 'Det här är en kunskapskoll som hör till lektionerna i arbetsområdet.'; else d.en.ui.sectionHonest = 'x'; }],
   ['a Swedish claim to be standardized', 'T6', (d) => { if (d.sv) d.sv.ui.tpHow1 += ' Kunskapskollen är standardiserad.'; else d.en.ui.tpHow1 += ' The check is standardized.'; }],

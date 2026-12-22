@@ -89,7 +89,7 @@ module.exports = {
     { t: 'Op de boerderij', z: ['Milan helpt op de boerderij.', 'De {kipen=kippen} zoeken wormen.', 'De {schaapen=schapen} staan in de wei.', 'Milan vult de {emers=emmers} met {waater=water}.', 'De {katen=katten} eten brokjes uit {komen=kommen}.'] },
     { t: 'De moestuin', z: ['Opa en Elif werken in de tuin.', 'Elif geeft de {boonen=bonen} water.', 'Zij vindt vijf {slaken=slakken}.', 'De {peeren=peren} zijn nog hard.', 'Opa zet {poten=potten} op de {muuren=muren}.', 'Dan gaan zij koekjes {baken=bakken}.'] },
     { t: 'Naar zwemles', z: ['Bilal pakt twee {tasen=tassen}.', 'Hij stopt er {soken=sokken} in.', 'In het bad kun je {zwemen=zwemmen}.', 'Bilal gaat op zijn {teenen=tenen} staan.', 'Na de les mag hij nog {speelen=spelen}.', 'Dan {loopen=lopen} zij naar huis.'] },
-    { t: 'Een dag aan zee', z: ['Fenna is in Zandvoort.', 'Zij ziet {booten=boten} op het water.', 'Er liggen {kraben=krabben} in een {emer=emmer}.', 'De meeuwen {paken=pakken} een broodje.', '’s Avonds schijnen er wel honderd {steren=sterren}.', 'Fenna mag later gaan {slaapen=slapen}.'] },
+    { t: 'Een dag aan zee', z: ['Fenna is in Zandvoort.', 'Zij ziet {booten=boten} op het water.', 'Er liggen {kraben=krabben} in een {emer=emmer}.', 'De meeuwen {paken=pakken} een broodje.', '’s Avonds schijnen er wel honderd {steren=sterren}.', 'Fenna mag later gaan {slaapen=slapen}.'] },
   ],
 
   /* G2-110 sentences for dictation: [zin, words of the rule] ; gap = the word that is missing at level 1 */
@@ -114,7 +114,7 @@ module.exports = {
     ge: ['geluk|Wat een …: ik heb gewonnen!', 'gezin|Wij zijn thuis een … van vier.', 'gebak|Bij de koffie eten zij …', 'gezicht', 'gebouw|De toren is een hoog …', 'geheim|Niet doorvertellen, het is een …!', 'gevaar|Op de weg is er …', 'geduld|Wachten kost veel …', 'gezond|Groente eten is …', 'gewoon|Doe maar …', 'geluid|De trein maakt veel …', 'gebaar|Met je hand maak je een …'],
     ver: ['verhaal|De juf leest een … voor.', 'verkeer|In de stad is veel …', 'verdriet', 'vergeet|Ik … steeds mijn gymtas.', 'verjaardag|Vandaag is mijn …', 'vertel|Ik … over mijn weekend.', 'verstop|Ik … mij achter de deur.', 'verdwaal|In het grote bos … ik snel.', 'verbeter|Ik … de fout.', 'verkoop|Ik … mijn oude boeken.', 'verlies|Soms win ik, soms … ik.'],
     te: ['tevreden|De baby lacht, hij is …', 'tegelijk|Wij springen …', 'terug|Ik geef het boek …', 'tegen|De fiets staat … de muur.', 'tekort|Er is één stoel …'],
-    ont: ['ontbijt|’s Ochtends eet ik mijn …', 'ontdek|Ik … een nest in de boom.', 'ontmoet|Ik … mijn nieuwe buurman.', 'ontsnap|Ik … uit het doolhof.', 'ontwerp|Ik … een toren van blokken.'],
+    ont: ['ontbijt|’s Ochtends eet ik mijn …', 'ontdek|Ik … een nest in de boom.', 'ontmoet|Ik … mijn nieuwe buurman.', 'ontsnap|Ik … uit het doolhof.', 'ontwerp|Ik … een toren van blokken.'],
   },
 
   /* G2-113 verkleinwoorden with -je and -tje only (no -pje, -kje, -etje, no word that changes) */

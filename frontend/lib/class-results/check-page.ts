@@ -124,7 +124,10 @@ const SCRIPT = `
     fetch(path, { method: 'POST', credentials: 'omit', cache: 'no-store', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
       .then(function (r) { return r.json().then(function (j) { cb(r.status, j); }, function () { cb(r.status, null); }); }, function () { cb(0, null); });
   }
+  /* a change of the window size draws the PART again, never a message (2026-12-22: turning the phone brought the last part back over "done") */
+  var partShown = false;
   function message(icon, title, body, btn, act) {
+    partShown = false;
     closePad(); clear(); dots.innerHTML = '';
     var c = el('div', 'k-cardmsg');
     c.innerHTML = icon;
@@ -255,6 +258,7 @@ const SCRIPT = `
 
   /* ---- one part ---- */
   function partView() {
+    partShown = true;
     closePad(); clear();
     var sec = F.sections[at], showAlt = !!altOn[sec.part];
     dots.innerHTML = '';
@@ -369,7 +373,7 @@ const SCRIPT = `
     });
   }
   var rt = 0;
-  window.addEventListener('resize', function () { if (!F || !F.sections) return; clearTimeout(rt); rt = setTimeout(function () { if (!active) partView(); }, 200); });
+  window.addEventListener('resize', function () { if (!F || !F.sections) return; clearTimeout(rt); rt = setTimeout(function () { if (!active && partShown) partView(); }, 200); });
   load();
 })();
 `;

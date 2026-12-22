@@ -6154,7 +6154,7 @@
   },
   "K-160": {
     "title": "Le jeu de l’oie : avancer, reculer",
-    "instruction": "Trouve l’arrivée ou le déplacement.",
+    "instruction": "L’oie avance ou recule. Où arrive-t-elle ?",
     "printTitle": "Le jeu de l’oie"
   },
   "K-161": {
@@ -6163,9 +6163,9 @@
     "printTitle": "Avant, après"
   },
   "K-162": {
-    "title": "Deux de plus, deux de moins, et des assiettes pareilles",
-    "instruction": "Dessine ce qu’il faut, puis compte les biscuits.",
-    "printTitle": "Deux de plus, deux de moins"
+    "title": "De plus, de moins, en tout : billes et biscuits",
+    "instruction": "Dessine les billes, puis compte les biscuits.",
+    "printTitle": "De plus, de moins, en tout"
   },
   "K-163": {
     "title": "Ma première règle : je trace des traits droits",
@@ -6204,7 +6204,7 @@
   },
   "G1-905": {
     "title": "Le rang : si je suis 5e, combien sont devant moi ?",
-    "instruction": "Trouve le rang dans la file, puis dans la suite.",
+    "instruction": "Trouve le rang ou le nombre d’élèves devant.",
     "printTitle": "Le rang"
   },
   "G1-906": {
@@ -6279,7 +6279,7 @@
   },
   "G1-920": {
     "title": "Le robot : avancer, pivoter à droite, pivoter à gauche",
-    "instruction": "Trouve où le robot s’arrête.",
+    "instruction": "Trouve le bon programme et la case d’arrivée.",
     "printTitle": "Le robot"
   },
   "G2-151": {
@@ -6293,8 +6293,8 @@
     "printTitle": "Supérieur, inférieur, compris entre"
   },
   "G2-153": {
-    "title": "Le 48e, le 60e, le 100e : les nombres ordinaux",
-    "instruction": "Trouve le 22e signe ou la 40e lettre d’une suite.",
+    "title": "Le rang : les nombres ordinaux jusqu’à cent",
+    "instruction": "Trouve un signe ou une lettre plus loin dans la suite.",
     "printTitle": "Les nombres ordinaux"
   },
   "G2-154": {
@@ -6304,7 +6304,7 @@
   },
   "G2-155": {
     "title": "Doubles, moitiés et multiples de 25 à savoir par cœur",
-    "instruction": "Trouve doubles, moitiés et multiples de 25.",
+    "instruction": "Compte avec 25, 50, 75, 100.",
     "printTitle": "Doubles, moitiés, 25"
   },
   "G2-156": {
@@ -6374,7 +6374,7 @@
   },
   "G2-962": {
     "title": "Le plan de l’école, le plan du quartier",
-    "instruction": "Lis le plan du quartier et place un bâtiment.",
+    "instruction": "Lis le plan du quartier et place un lieu.",
     "printTitle": "Se repérer sur un plan"
   },
   "G2-967": {
@@ -6384,12 +6384,12 @@
   },
   "G2-633": {
     "title": "Combien de temps dure… ? Heures et minutes",
-    "instruction": "Calcule la durée entre deux horloges.",
+    "instruction": "Calcule la durée entre deux heures.",
     "printTitle": "Combien de temps dure… ?"
   },
   "G3-170": {
     "title": "De grandes collections : milliers, centaines, dizaines",
-    "instruction": "Écris le nombre, même dans le désordre.",
+    "instruction": "Écris le nombre : les groupes sont dans le désordre.",
     "printTitle": "De grandes collections"
   },
   "G3-171": {
@@ -6403,8 +6403,8 @@
     "printTitle": "Comparer et ranger"
   },
   "G3-173": {
-    "title": "Ajouter ou soustraire 18, 19, 28, 29, 38, 39",
-    "instruction": "Soustrais, puis mélange les deux.",
+    "title": "Ajouter 18, 19, 28, 29… et soustraire 19, 29, 39",
+    "instruction": "Soustrais, puis choisis : + ou − ?",
     "printTitle": "Passer par la dizaine"
   },
   "G3-174": {
@@ -6463,9 +6463,9 @@
     "printTitle": "À savoir par cœur"
   },
   "G3-912": {
-    "title": "Ajouter et soustraire des fractions",
+    "title": "Additionner et soustraire des fractions",
     "instruction": "Écris d’abord avec le même dénominateur.",
-    "printTitle": "Ajouter des fractions"
+    "printTitle": "Additionner, soustraire des fractions"
   },
   "G3-989": {
     "title": "La multiplication posée : par un chiffre, par deux chiffres",
@@ -6484,7 +6484,7 @@
   },
   "G3-910": {
     "title": "« Fois plus », « fois moins » : comparer en multipliant",
-    "instruction": "De plus ou fois plus ? Choisis et calcule.",
+    "instruction": "De plus ou fois plus ? Lis bien, puis calcule.",
     "printTitle": "Fois plus, fois moins"
   },
   "G3-646": {
@@ -6521,5 +6521,25 @@
     "title": "Terme, somme, différence : les mots du calcul",
     "instruction": "Choisis le calcul qui va avec la phrase.",
     "printTitle": "Terme, somme, différence"
+  },
+  "G1-921": {
+    "title": "La monnaie : comparer et composer des sommes en euros",
+    "instruction": "Compare les deux porte-monnaie.",
+    "printTitle": "Composer une somme"
+  },
+  "G1-922": {
+    "title": "Des groupes égaux : problèmes jusqu’à 30",
+    "instruction": "Dessine ou additionne, puis réponds.",
+    "printTitle": "Des groupes égaux"
+  },
+  "G1-923": {
+    "title": "Poser une addition avec une retenue",
+    "instruction": "Regarde s’il y a une retenue, puis calcule.",
+    "printTitle": "L’addition avec une retenue"
+  },
+  "G2-168": {
+    "title": "Les tables d’addition dans les deux sens",
+    "instruction": "Écris le nombre qui manque.",
+    "printTitle": "Les tables d’addition"
   }
 }

@@ -29,18 +29,6 @@
     {
      "step": 2,
      "slot": 2,
-     "unit": "sv-f-ma-antal-0-10",
-     "unitSlug": "antal-och-siffror-0-10-forskoleklass",
-     "lesson": 3,
-     "key": "K:count-out-n",
-     "title": "Lika många som talet visar",
-     "type": "K-011",
-     "grade": "K",
-     "tasks": 1
-    },
-    {
-     "step": 3,
-     "slot": 3,
      "unit": "sv-f-ma-talraden-20",
      "unitSlug": "talraden-till-20-och-ordningstal-forskoleklass",
      "lesson": 1,
@@ -51,8 +39,8 @@
      "tasks": 1
     },
     {
-     "step": 4,
-     "slot": 4,
+     "step": 3,
+     "slot": 3,
      "unit": "sv-f-ma-talraden-20",
      "unitSlug": "talraden-till-20-och-ordningstal-forskoleklass",
      "lesson": 2,
@@ -63,8 +51,8 @@
      "tasks": 1
     },
     {
-     "step": 5,
-     "slot": 5,
+     "step": 4,
+     "slot": 4,
      "unit": "sv-1-ma-tal-0-20",
      "unitSlug": "talen-0-20-dubbelt-halften-udda-och-jamnt-ak-1",
      "lesson": 1,
@@ -75,8 +63,8 @@
      "tasks": 1
     },
     {
-     "step": 6,
-     "slot": 6,
+     "step": 5,
+     "slot": 5,
      "unit": "sv-2-ma-tal-0-100",
      "unitSlug": "talen-0-100-tiotal-och-ental-ak-2",
      "lesson": 4,
@@ -87,8 +75,8 @@
      "tasks": 2
     },
     {
-     "step": 7,
-     "slot": 7,
+     "step": 6,
+     "slot": 6,
      "unit": "sv-2-ma-tal-0-100",
      "unitSlug": "talen-0-100-tiotal-och-ental-ak-2",
      "lesson": 6,
@@ -101,14 +89,11 @@
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
        "5978ca39e2035172",
        "fc7ecd9b9d6fcef2"
-      ],
-      [
-       "416ce38531631f19"
       ],
       [
        "4edd43dc4d2fb632"
@@ -131,9 +116,6 @@
       [
        "f4234e915904a8a1",
        "6a53fdccd025977f"
-      ],
-      [
-       "560ad345dd51f2ba"
       ],
       [
        "e733f48c15553a68"
@@ -159,13 +141,6 @@
        ],
        [
         "tk:edd8f7c7920fbb9d"
-       ]
-      ],
-      [
-       [
-        "tk:3c29d3df02d0ecaa",
-        "pa:f55ebf896bbaa7ce",
-        "pf:c4b65200533c8b69"
        ]
       ],
       [
@@ -199,9 +174,6 @@
        null
       ],
       [
-       0
-      ],
-      [
        null
       ],
       [
@@ -222,9 +194,6 @@
       [
        "?",
        "?"
-      ],
-      [
-       "w"
       ],
       [
        "w w w w w w w ? ? ?"
@@ -249,9 +218,6 @@
        6
       ],
       [
-       5
-      ],
-      [
        10
       ],
       [
@@ -270,17 +236,14 @@
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
        "db6335ad535940ed",
        "46043571bcc3909a"
       ],
       [
-       "c11a6de1c38b4734"
-      ],
-      [
-       "aa5530fdf93cdbe9"
+       "2fbe8b9315514ad8"
       ],
       [
        "a4f69ba692b9fecd"
@@ -302,10 +265,7 @@
        "8ece1d3ca8cc7e6e"
       ],
       [
-       "c6a0f1545a5aa889"
-      ],
-      [
-       "76e3d1c62f4d1827"
+       "4e73d4f8f8807f04"
       ],
       [
        "38cf2404f6529aab"
@@ -332,14 +292,7 @@
       ],
       [
        [
-        "tk:9204609df7f55b15",
-        "pa:d65ad0378b0f53da",
-        "pf:dd2a317461be5b03"
-       ]
-      ],
-      [
-       [
-        "tk:66149ae263727feb"
+        "tk:48ce49c7211afdb3"
        ]
       ],
       [
@@ -368,9 +321,6 @@
        null
       ],
       [
-       0
-      ],
-      [
        null
       ],
       [
@@ -393,9 +343,6 @@
        "?"
       ],
       [
-       "w"
-      ],
-      [
        "w w w w w w w ? ? ?"
       ],
       [
@@ -416,9 +363,6 @@
       [
        10,
        5
-      ],
-      [
-       6
       ],
       [
        10
@@ -550,13 +494,13 @@
      "pages": 3,
      "cards": [
       [
-       "ae88e89557ccf196"
+       "62204e6ade1c94da"
       ],
       [
        "4f5f910cd323bc3e"
       ],
       [
-       "c1bcf4d6bf2022af"
+       "d850d4cc63b65065"
       ],
       [
        "ad9754026e918932"
@@ -574,13 +518,13 @@
      ],
      "tasks": [
       [
-       "8f1d13e1b5985154"
+       "074c4af90a63118d"
       ],
       [
        "de29ccd2e5cb2671"
       ],
       [
-       "dbc71fdac6522832"
+       "2e1c46633d77d2cd"
       ],
       [
        "f9abca0065016e10"
@@ -599,7 +543,7 @@
      "more": [
       [
        [
-        "tk:f7e5235c94b7e032"
+        "tk:9a9a44eb84501864"
        ]
       ],
       [
@@ -609,7 +553,7 @@
       ],
       [
        [
-        "tk:2848697e5038ea29"
+        "tk:5af762c50c37c816"
        ]
       ],
       [
@@ -662,7 +606,7 @@
      ],
      "kinds": [
       [
-       "+ = ?"
+       "own · 1"
       ],
       [
        "w + w = ?"
@@ -686,13 +630,13 @@
      ],
      "sizes": [
       [
-       7
+       0
       ],
       [
        12
       ],
       [
-       10
+       9
       ],
       [
        8
@@ -713,13 +657,13 @@
      "pages": 3,
      "cards": [
       [
-       "91504a237510ceb4"
+       "0afc52f8212e13b5"
       ],
       [
        "75aca71d2af1ea28"
       ],
       [
-       "75326a230b1a494d"
+       "5003c137f3845f4d"
       ],
       [
        "47e19efe58796ad1"
@@ -737,13 +681,13 @@
      ],
      "tasks": [
       [
-       "b52c5ed18cc96391"
+       "95b3a86df0d72e1e"
       ],
       [
        "a973b84f219e2db9"
       ],
       [
-       "6ee5b1f12c78dd44"
+       "3413a423b9737ad9"
       ],
       [
        "53f1efacfdedd3b5"
@@ -762,7 +706,7 @@
      "more": [
       [
        [
-        "tk:9822eafe98289e89"
+        "tk:600c293ee7f46d2d"
        ]
       ],
       [
@@ -772,7 +716,7 @@
       ],
       [
        [
-        "tk:40ffaddf4f108c28"
+        "tk:5df7c983a923333a"
        ]
       ],
       [
@@ -825,7 +769,7 @@
      ],
      "kinds": [
       [
-       "+ = ?"
+       "own · 1"
       ],
       [
        "w + w = ?"
@@ -849,13 +793,13 @@
      ],
      "sizes": [
       [
-       8
+       0
       ],
       [
        11
       ],
       [
-       8
+       10
       ],
       [
        10
@@ -1649,16 +1593,16 @@
      "pages": 4,
      "cards": [
       [
-       "786279eb198ce7fa",
-       "3b0e763636d65d6f",
-       "456cc8b8749fa9b7"
+       "92dbecdecc715bdc",
+       "467382c6052b8131",
+       "8cabb82fabcec03a"
       ],
       [
        "5e06d2da42938af7",
        "8bf21be0da4f3c9a"
       ],
       [
-       "c0973cd43da4e623",
+       "3fdd70d60b6cee37",
        "8de89aa13333e636"
       ],
       [
@@ -1669,26 +1613,26 @@
        "3404f3aeadb858e9"
       ],
       [
-       "bcfc10c9063b9782",
+       "b03539d13a1a2a65",
        "319c45c7e62187eb"
       ],
       [
-       "46687b3445252a62",
-       "8cd37ddb5649dbfc"
+       "8cd37ddb5649dbfc",
+       "46b5b356cdf3b248"
       ]
      ],
      "tasks": [
       [
-       "ed10a60a165198ec",
-       "11548157d72c36f4",
-       "e5ef96111ec4ed06"
+       "82834b4a937c584a",
+       "a22d562d15160c8c",
+       "c436225c4b192b7d"
       ],
       [
        "b3b41c02e66965bc",
        "e58090b31223422e"
       ],
       [
-       "8758d0e9099c639b",
+       "4a7768175e9756b6",
        "390c3c5dabe5f0f1"
       ],
       [
@@ -1699,24 +1643,33 @@
        "5cc17ec1fd497832"
       ],
       [
-       "c7a3511098d06fb7",
+       "aeeafb2e51077726",
        "cc42d1c11515a857"
       ],
       [
-       "e63691e9b8110b00",
-       "374b9aac14d9ed42"
+       "374b9aac14d9ed42",
+       "44fd5afba9cd7b0e"
       ]
      ],
      "more": [
       [
        [
-        "tk:13299b1e5e10ed0d"
+        "wa:0260a4a680290aaf",
+        "tk:400b92f14b89f12e",
+        "pa:d94cbbfb2310669f",
+        "pf:05eb707e779de8e1"
        ],
        [
-        "tk:babd612a28a79aae"
+        "wa:f003499348918634",
+        "tk:7b763b9274953e94",
+        "pa:43cad58cdc5dad72",
+        "pf:1220584bc471faa1"
        ],
        [
-        "tk:1ea2f92c902399fd"
+        "wa:28218b65710446a8",
+        "tk:303fbb8ad0a8063a",
+        "pa:27b22183aa6f7635",
+        "pf:e4944a63fa51e2b9"
        ]
       ],
       [
@@ -1729,7 +1682,7 @@
       ],
       [
        [
-        "tk:aed4c5a6658444bc"
+        "tk:458ecf78bf871b68"
        ],
        [
         "tk:a7b81c373b276bc9"
@@ -1750,7 +1703,7 @@
       ],
       [
        [
-        "tk:ffb7f3fa7ded4c10"
+        "tk:c49bc9f4c817406b"
        ],
        [
         "tk:70b281db0339f2ea"
@@ -1758,18 +1711,18 @@
       ],
       [
        [
-        "tk:c31bf5d2a1b31024"
+        "tk:04cb786176f619a1"
        ],
        [
-        "tk:04cb786176f619a1"
+        "tk:db53ed2ff5400516"
        ]
       ]
      ],
      "pos": [
       [
-       null,
-       null,
-       null
+       1,
+       2,
+       0
       ],
       [
        7,
@@ -1797,9 +1750,9 @@
      ],
      "kinds": [
       [
-       "write 1",
-       "write 1",
-       "write 1"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
        "choose 3",
@@ -1860,17 +1813,17 @@
      "pages": 4,
      "cards": [
       [
-       "5be96d7da4470e6f",
-       "9149dabb06978929",
-       "6f8ab047e245a508"
+       "72fe0348c2f3304f",
+       "c0b9bf432bfda330",
+       "fd820f206d83da30"
       ],
       [
        "9d6524f8397d5135",
        "a7f5e4b8e7487edd"
       ],
       [
-       "eeedd9a3ca70f17e",
-       "5cccfd3c43e8d4a6"
+       "911b4a431897bf72",
+       "1a40d7efe27c544e"
       ],
       [
        "3362ed42721cbdc6",
@@ -1890,17 +1843,17 @@
      ],
      "tasks": [
       [
-       "fa13d35b57b9db69",
-       "5f00518bacb3bbcc",
-       "a68bb782b4f60a5e"
+       "60ab0116e328942b",
+       "fe9b4d98ce8b5d81",
+       "497f03bcaa7c8245"
       ],
       [
        "2ca5c8048564d9d7",
        "3e9ad526a5f0ccc7"
       ],
       [
-       "8e69a91d378b6d1d",
-       "221d9015aa8fda5e"
+       "734198b673655844",
+       "36032f9a5868e058"
       ],
       [
        "6921edac3340f117",
@@ -1921,13 +1874,22 @@
      "more": [
       [
        [
-        "tk:11238be451701d2f"
+        "wa:96440227e0a49697",
+        "tk:5c63ff885322b577",
+        "pa:b53066ad764e7ec4",
+        "pf:826ae9445c48a8bd"
        ],
        [
-        "tk:e273c5c716df4e84"
+        "wa:8fca487be71fe691",
+        "tk:f6096359c29d637b",
+        "pa:e5ce63142209479c",
+        "pf:25a9c9df430cfa5e"
        ],
        [
-        "tk:54eb85e1eb47a773"
+        "wa:da1bd03064170528",
+        "tk:4fea88965c9ff94d",
+        "pa:0ac004c70446205a",
+        "pf:a6f8adb772c78dc5"
        ]
       ],
       [
@@ -1940,10 +1902,10 @@
       ],
       [
        [
-        "tk:69dbc29693f01a74"
+        "tk:53e32100b60e9680"
        ],
        [
-        "tk:28822aa06e4d44b9"
+        "tk:69dbc29693f01a74"
        ]
       ],
       [
@@ -1978,16 +1940,16 @@
      ],
      "pos": [
       [
-       null,
-       null,
-       null
+       0,
+       2,
+       1
       ],
       [
        0,
        0
       ],
       [
-       2,
+       1,
        0
       ],
       [
@@ -2008,9 +1970,9 @@
      ],
      "kinds": [
       [
-       "write 1",
-       "write 1",
-       "write 1"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
        "choose 3",

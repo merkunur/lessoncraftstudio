@@ -132,39 +132,36 @@ function folg({ level, v }, rng) {
     h += X.sec('Hva kan gå galt hvis du bytter om på to steg?', () => X.lines(2, { h: 54 }));
     h += X.sec('Prøv selv. Skriv et godt råd til den neste.', () => X.lines(1, { h: 54 }));
   }
-  X.note('En oppskrift gjelder ikke bare mat: Den forteller hvordan vi gjør noe, steg for steg. Les ett steg, gjør det, og les det neste. Spør om matallergi før dere smaker, og la elevene bruke rund saks.');
+  X.note('En oppskrift gjelder ikke bare mat: Den forteller hvordan vi gjør noe, steg for steg. Les ett steg, gjør det, og les det neste. Spør om matallergi før dere smaker, og la elevene bruke saks med butt spiss.');
   return h;
 }
 
 /* ================================================================ G2-741 */
 const SO = ['Først', 'Så', 'Etterpå', 'Til slutt'];
 function oppskrift({ level, v }, rng) {
-  const G = B.GJOR[(v + 1) % 5], q = step(B.BYDE, v, 5, 2, 'by'); let h = '';
+  const G = B.GJOR[(v + 1) % 5], q = step(B.BYDE.filter((x) => !G.st.join(' ').toLowerCase().split(/[^a-zæøå]+/).includes(x[1].toLowerCase())), v, 5, 2, 'by'); let h = '';
   if (level === 1) {
-    h += X.sec('En oppskrift sier hva du skal gjøre: Rør! Klipp!', () => { const pos = X.positions(rng, 5, 2); return q.map(([s, r, x], i) => rowCard(i, `<div style="width:340px;margin-right:auto">${X.t(s.replace('_', '____'), 18.5)}</div>` + wpick(rng, r, x, pos[i], { fs: 18, h: 36, minW: 74, calc: 'byde:' + s }), 50)).join(''); }, { gap: 6 });
-    h += X.sec('Skriv ord som viser rekkefølgen. Bruk hvert ord en gang.', () => bank(SO.map((s) => s.toLowerCase()), { h: 40, fs: 19 }) + G.st.map((s, i) => X.row(teg(G.id, i, 0.56) + X.lines(1, { w: 140, h: 52 }) + `<div style="width:${W - 236}px">${X.p(bak(s), W - 236, 17.5, { lh: 22 })}</div>`, 10)).join(''), { gap: 4 }); X.pushKey(`${X.page().sec}a`, 'Først, Så, Etterpå, Til slutt. (Så og Etterpå kan bytte plass.)');
+    h += X.sec('Hvilket ord sier hva du skal gjøre? Sett ring rundt.', () => { const pos = X.positions(rng, 5, 2); return q.map(([s, r, x], i) => rowCard(i, `<div style="width:340px;margin-right:auto">${X.t(s.replace('_', '____'), 18.5)}</div>` + wpick(rng, r, x, pos[i], { fs: 18, h: 36, minW: 74, calc: 'byde:' + s }), 50)).join(''); }, { gap: 6 });
+    h += X.sec('Skriv ord som viser rekkefølgen. Bruk hvert ord én gang.', () => bank(SO, { h: 40, fs: 19 }) + G.st.map((s, i) => X.row(teg(G.id, i, 0.56) + X.lines(1, { w: 140, h: 52 }) + X.t(':', 21) + `<div style="width:${W - 252}px">${X.p(s, W - 252, 17.5, { lh: 22 })}</div>`, 8)).join(''), { gap: 4 }); X.pushKey(`${X.page().sec}a`, 'Først, Så, Etterpå, Til slutt. (Så og Etterpå kan bytte plass.)');
     h += X.sec('Skriv et steg til noe du kan lage.', () => X.lines(1, { h: 54 }));
   } else if (level === 2) {
     h += X.sec('Se på bildene. Hva lager vi?', () => X.row(G.st.map((_, i) => X.card(X.col(teg(G.id, i) + lab(String(i + 1)), 1, 'align-items:center'), fourth, 124, 'justify-content:center;')).join(''), 8));
     h += X.sec('Skriv tittel og hva du trenger.', () => linje('Tittel', { lw: 100, h: 52 }) + linje('Du trenger', { lw: 100, h: 52 }), { gap: 1 }); X.pushKey(`${X.page().sec}a`, `${G.t}. Du trenger ${G.du}.`);
-    h += X.sec('Skriv oppskriften. Ordene i ruta kan hjelpe deg.', () => bank(G.v.concat(['først', 'så', 'til slutt']), { h: 42, fs: 19 }) + [1, 2, 3, 4].map((n) => X.row(nr(n, 28) + X.lines(1, { w: W - 38, h: 53 }), 10)).join(''), { gap: 2 }); X.pushKey(`${X.page().sec}a`, G.st.join(' '));
+    h += X.sec('Skriv oppskriften. Ordene i ruta kan hjelpe deg.', () => bank(G.v.concat(['Først:', 'Så:', 'Til slutt:']), { h: 42, fs: 19 }) + [1, 2, 3, 4].map((n) => X.row(nr(n, 28) + X.lines(1, { w: W - 38, h: 53 }), 10)).join(''), { gap: 2 }); X.pushKey(`${X.page().sec}a`, G.st.join(' '));
     h += X.sec('La en venn lese. Forsto vennen alle stegene?', () => sjekk(['Ja, alle.', 'Nei, jeg endret et steg.'], 48));
   } else {
     h += X.sec('Velg noe du kan lage. Skriv tittel og hva du trenger.', () => X.small(`Forslag: ${X.nth(B.EGNE, v)}, ${X.nth(B.EGNE, v + 2)}`) + X.lines(1, { h: 52 }) + linje('Du trenger', { lw: 100, h: 52 }), { gap: 2 });
-    h += X.sec('Skriv oppskriften steg for steg.', () => bank(['først', 'så', 'deretter', 'etterpå', 'til slutt'], { h: 40, fs: 18 }) + [1, 2, 3, 4, 5].map((n) => X.row(nr(n, 28) + X.lines(1, { w: W - 38, h: 53 }), 10)).join(''), { gap: 2 });
+    h += X.sec('Skriv oppskriften steg for steg.', () => bank(['Først:', 'Så:', 'Deretter:', 'Etterpå:', 'Til slutt:'], { h: 40, fs: 18 }) + [1, 2, 3, 4, 5].map((n) => X.row(nr(n, 28) + X.lines(1, { w: W - 38, h: 53 }), 10)).join(''), { gap: 2 });
     h += X.sec('Tegn det ferdige.', () => X.draw('', 96), { grow: true });
     h += X.sec('Sjekk oppskriften din. Kryss av.', () => huskeliste(['Stegene står i riktig rekkefølge.', 'Jeg skriver rør, klipp eller brett.'], { h: 42 }));
   }
-  X.note('Verbformen i en oppskrift heter imperativ eller bydeform: å røre – rør, å klippe – klipp, å brette – brett. Den er som regel verbet uten e til slutt. Skriver elevene «du rører», er det forståelig, men ikke slik oppskrifter er skrevet.');
+  X.note('Verbformen i en oppskrift heter imperativ eller bydeform: å røre – rør, å klippe – klipp, å brette – brett. Den er som regel verbet uten e til slutt. Skriver elevene «du rører», kan vi forstå det, men oppskrifter er ikke skrevet slik. Etter ord som «først» og «så» bruker vi kolon: Først: Hell litt saft i et glass. Uten kolon står verbet først: Hell først litt saft i et glass.');
   return h;
 }
-/** the sentence of a step after an order word: the verb first, small letter */
-const bak = (s) => s[0].toLowerCase() + s.slice(1);
-
 /* ================================================================ G2-672 */
 function invitasjon({ level, v }, rng) {
   const I = X.nth(B.INVIT, v); let h = '';
-  const kort = (l = I.l) => X.cream(X.row(X.col([I.til, ...l].map((s, i) => X.t(s, 19, { style: `line-height:27px;${i === 0 ? `color:${T.teal}` : ''}` })).join('') + X.t(I.fra, 19, { style: 'line-height:27px;margin-top:6px' }), 0) + '<span style="flex:1"></span>' + pc(I.p, 92), 10, 'width:100%'), W, (l.length + 2) * 27 + 26, 'padding:0 20px;', ' data-no-text="1"');
+  const tt = level === 2, lh = tt ? 22 : 27, kort = (l = I.l) => X.cream(X.row(X.col([I.til, ...l].map((s, i) => X.t(s, tt ? 17.5 : 19, { style: `line-height:${lh}px;${i === 0 ? `color:${T.teal}` : ''}` })).join('') + X.t(I.fra, tt ? 17.5 : 19, { style: `line-height:${lh}px;margin-top:${tt ? 3 : 6}px` }), 0) + '<span style="flex:1"></span>' + pc(I.p, 92), 10, 'width:100%'), W, (l.length + 2) * lh + (tt ? 18 : 26), 'padding:0 20px;', ' data-no-text="1"');
   if (level === 1) {
     h += X.sec('Les invitasjonen.', () => kort());
     h += X.sec('Finn svarene i invitasjonen. Sett ring rundt.', () => { const pos = X.positions(rng, 5, 2); return B.INVSP.map((q, i) => rowCard(i, `<div style="width:170px">${X.t(q, 18.5)}</div>` + wpick(rng, I.a[i], [I.x[i]], pos[i], { fs: 17, h: 36, minW: 90, gap: 12, calc: 'inv:' + q }), 52)).join(''); }, { gap: 6 });
@@ -172,15 +169,15 @@ function invitasjon({ level, v }, rng) {
   } else if (level === 2) {
     const e = X.nth(B.INVIDE, v);
     h += X.sec('Les invitasjonen.', () => kort());
-    h += X.sec('Planlegg din egen. Skriv kort.', () => bank(e, { h: 42, fs: 18 }) + X.grid(['Hva?', 'Hvem?', 'Når?', 'Hvor?'].map((q) => linje(q, { w: H2, lw: 66, h: 52 })), 2, 2), { gap: 4 });
-    h += X.sec('Skriv invitasjonen.', () => start('Hei,', { h: 54 }) + start('Vil dere komme på', { h: 54 }) + X.lines(1, { h: 54 }) + start('Hilsen', { h: 54 }), { gap: 2 });
+    h += X.sec('Planlegg din egen. Skriv kort.', () => X.small('Forslag: ' + e.join(', ')) + X.grid(['Hva?', 'Hvem?', 'Når?', 'Hvor?'].map((q) => linje(q, { w: H2, lw: 66, h: 50 })), 2, 1) + linje('Svar innen', { lw: 100, h: 50 }), { gap: 4 });
+    h += X.sec('Skriv invitasjonen.', () => start('Hei,', { h: 50 }) + start('Vil dere komme på', { h: 50 }) + X.lines(3, { h: 49 }) + start('Hilsen', { h: 48 }), { gap: 2 });
   } else {
     const m = [3, 4, 2, 3, 4][(v - 1) % 5], l = m === 2 ? I.l.filter((_, i) => i !== 2) : I.l.filter((_, i) => i !== m), navn = m === 2 ? 'hvor' : m === 3 ? 'når' : 'svar innen';
     h += X.sec('Noe viktig mangler i invitasjonen. Hva?', () => kort(l.map((s) => (m === 2 && s === I.l[3] ? s[0].toUpperCase() + s.slice(1) : m === 3 && s === I.l[2] ? s + '.' : s))) + X.card(X.row(X.t('Her mangler', 18.5) + X.pick(['når', 'hvor', 'svar innen'], ['når', 'hvor', 'svar innen'].indexOf(navn), { fs: 18, h: 36, gap: 12, calc: 'invmangler:' + I.hva }), 16), W, 52, 'padding:0 16px;'), { gap: 7 });
     h += X.sec('Skriv din egen invitasjon til hele klassen.', () => X.small('Husk: hva, hvem, når, hvor og svar innen') + X.lines(6, { h: 53 }), { gap: 2 });
     h += X.sec('Kryss av når det er med.', () => X.row(['hva', 'hvem', 'når', 'hvor', 'svar innen'].map((s) => X.cream(X.row(ring(26) + X.small(s), 6), (W - 32) / 5, 44, 'justify-content:center;')).join(''), 8));
   }
-  X.note('I norsk er det komma i «Hei, alle i 2A!» fordi vi snakker til noen. Dagen og måneden skrives med liten bokstav: lørdag 5. juni kl. 14. Datoene passer med kalenderen for 2027; bytt dem gjerne ut. La alle i gruppa stå på listen når dere lager ekte invitasjoner.');
+  X.note('I norsk er det komma i «Hei, alle i 2A!» fordi vi snakker til noen. Dagen og måneden skrives med liten bokstav: lørdag 5. juni kl. 14. Datoene passer med kalenderen for 2027; bytt dem gjerne ut. La alle i gruppa stå på lista når dere lager ekte invitasjoner.');
   return h;
 }
 
@@ -211,7 +208,7 @@ const FEIL3 = [[2, 0, 1], [1, 2, 0], [2, 1, 0], [0, 2, 1], [1, 0, 2]];
 
 /* ================================================================ G2-661 */
 function plakat({ level, v }, rng) {
-  const L = X.nth(B.PLAKAT, v), nav = { gaupe: 'gaupe', ekorn: 'ekorn', bever: 'bever', piggsvin: 'piggsvin', hare: 'hare' }[L.w]; let h = '';
+  const L = X.nth(B.PLAKAT, v), L2 = X.nth(B.PLAKAT, v + 2), nav = { gaupe: 'gaupe', ekorn: 'ekorn', bever: 'bever', piggsvin: 'piggsvin', hare: 'hare' }[L.w]; let h = '';
   const cw = Math.floor((W - 48) / 2), par = (a, g) => X.col([0, 2].map((k) => X.row(a[k] + a[k + 1], 10)).join(''), g);
   const felt4 = (fn, hh) => par(L.f.map((f, i) => X.cream(X.col(lab(f[0]) + fn(f, i), 1), cw, hh, 'padding:4px 12px;')), 7);
   const ramme = (inn, hh) => `<div data-dk-box style="width:${W}px;height:${hh}px;border:3px solid ${T.ink};border-radius:10px;background:#FFFFFF;box-sizing:border-box;padding:10px 13px;display:flex;flex-direction:column;align-items:center;gap:7px" data-no-text="1">${inn}</div>`;
@@ -220,7 +217,7 @@ function plakat({ level, v }, rng) {
   if (level === 1) {
     h += X.sec('Se på plakaten. Les det som står.', () => ramme(X.row(nr(1, 26) + `<span class="no-t" data-dk-box data-no-read="1" style="font-size:27px;line-height:34px;color:${T.teal}">${esc(L.o)}</span>`, 10) + X.row(pc(L.w, 86) + navnelapp(true), 14) + X.row(nr(3, 26) + X.small('Fire felt med få ord'), 6) + felt4((f) => X.t(f[1], 17.5), 56), 336));
     h += X.sec('Hva heter delene? Skriv nummeret.', () => X.row(X.rot([0, 1, 2], v).map((i) => X.card(X.row(X.t(DEL[i], 18.5) + X.ans(i + 1, { w: 44, h: 36, calc: 'plakat:' + DEL[i] }), 10), third, 54, 'justify-content:center;')).join(''), 8));
-    h += X.sec('Hvilken overskrift er best på en plakat? Sett ring.', () => X.card(wpick(rng, L.o, L.x, (v + 1) % 3, { fs: 17, h: 34, vertical: true, gap: 6, cls: 'no-pos', calc: 'overskrift:' + L.w }), W, 130, 'padding:0 16px;'));
+    h += X.sec(`Hvilken overskrift er best på en plakat om ${{ gaupe: 'gaupa', ekorn: 'ekornet', bever: 'beveren', piggsvin: 'piggsvinet', hare: 'haren' }[L2.w]}?`, () => X.card(wpick(rng, L2.o, L2.x, (v + 1) % 3, { fs: 17, h: 34, vertical: true, gap: 6, cls: 'no-pos', calc: 'overskrift:' + L2.w }), W, 130, 'padding:0 16px;'));
     h += X.sec('Hvilket dyr vil du lage plakat om?', () => X.lines(1, { h: 54 }));
   } else if (level === 2) {
     h += X.sec('Les stikkordene. Hvor skal de stå? Skriv dem.', () => X.grid(mix(rng, L.f).map((f) => X.cream(X.t(f[1], 18), H2, 40, 'justify-content:center;')), 2, 6));
@@ -254,7 +251,7 @@ function forfatter({ level, v }, rng) {
   } else {
     h += X.sec('Velg en bok du har lånt. Fyll ut kortet.', () => X.row(felt('forsiden', 170, 230) + X.col(['Tittel', 'Forfatter', 'Illustratør'].map((s) => X.col(lab(s) + X.lines(1, { w: W - 184, h: 50 }), 0)).join(''), 4), 14));
     h += X.sec('Hva forteller bildene som ikke står i teksten?', () => X.lines(2, { h: 54 }));
-    h += X.sec('Kjenner du flere bøker av den samme? Skriv en.', () => X.lines(1, { h: 54 }));
+    h += X.sec('Kjenner du flere bøker av samme forfatter? Skriv en.', () => X.lines(1, { h: 54 }));
     h += X.sec(X.nth(['Hva vil du spørre den som laget boka, om?', 'Hvem vil du lese boka for? Skriv hvorfor.', 'Hvilket bilde liker du best? Fortell hva det viser.', 'Hva ville du tegnet på forsiden? Skriv.', 'Hva lærte du av boka, eller hva var gøy?'], v), () => X.lines(2, { h: 54 }));
   }
   X.note('Bøkene på forsidene er oppdiktet. Den som skriver, heter forfatter, og den som tegner, heter illustratør. Noen ganger er det samme person. Navnene står på forsiden eller på de første sidene i boka. Klassen trenger bøker fra biblioteket til denne siden.');
@@ -267,7 +264,7 @@ const STEG5 = [['les', `<path d="M3 20 Q22 2 41 20 Q22 38 3 20 Z" fill="#FFFFFF"
 function skrivav({ level, v }, rng) {
   const L = level === 1 ? step(B.AV2, v, 6, 3, 'av1') : level === 2 ? step(B.AV3, v, 5, 2, 'av2') : step(B.AVS, v, 4, 2, 'av3'); let h = '';
   h += X.sec('Skriv av på denne måten.', () => X.row(STEG5.map(([s, i], n) => X.cream(X.col(ikon(i) + X.small(`${n + 1} ${s}`), 2, 'align-items:center'), (W - 32) / 5, 78, 'justify-content:center;')).join(''), 8));
-  h += X.sec(level === 1 ? 'Les ordene, dekk dem til, og skriv.' : level === 2 ? 'Les hele linja, dekk til, og skriv alt på en gang.' : 'Les setningen, dekk til, og skriv.', () => L.map((s) => (level === 1 ? X.row(`<div style="width:238px">${X.p(s, 238, 19.5, { lh: 24 })}</div>` + X.open(s, X.lines(1, { w: W - 290, h: 53, write: s }), 'avskrift:' + s) + ring(30), 10) : X.row(`<div style="width:${W - 50}px">${X.t(s, 20)}</div>` + ring(30), 10) + X.open(s, X.lines(1, { h: 54, write: s }), 'avskrift:' + s))).join(''), { gap: level === 1 ? 4 : 1 });
+  h += X.sec(level === 1 ? 'Les ordene, dekk dem til, og skriv.' : level === 2 ? 'Les hele linja, dekk til, og skriv alt på én gang.' : 'Les setningen, dekk til, og skriv.', () => L.map((s) => (level === 1 ? X.row(`<div style="width:238px">${X.p(s, 238, 19.5, { lh: 24 })}</div>` + X.open(s, X.lines(1, { w: W - 290, h: 53, write: s }), 'avskrift:' + s) + ring(30), 10) : X.row(`<div style="width:${W - 50}px">${X.t(s, 20)}</div>` + ring(30), 10) + X.open(s, X.lines(1, { h: 54, write: s }), 'avskrift:' + s))).join(''), { gap: level === 1 ? 4 : 1 });
   if (level === 1) h += X.sec('Hvilket ord var vanskeligst? Skriv det tre ganger.', () => X.row([1, 2, 3].map(() => X.lines(1, { w: third, h: 54 })).join(''), 8));
   if (level === 2) h += X.sec('Hvor mange linjer hadde ingen feil?', () => X.card(X.row(X.t('uten feil', 18.5) + X.open('elevens eget tall', `<div data-dk-box style="width:50px;height:38px;border:2.5px solid ${T.ink};border-radius:8px;background:#FFFFFF;box-sizing:border-box"></div>`), 12), W, 52, 'padding:0 16px;'));
   if (level === 3) h += X.sec('Lag en vanskelig setning til en venn. Skriv den.', () => X.lines(2, { h: 54 }));
@@ -287,4 +284,4 @@ const PAGES = {
   'G2-716': { fn: forfatter, mode: 'forfatter', short: 'forfatter og illustratør', stage: 17, aim: 'Eleven vet hva en forfatter og en illustratør gjør, og finner navnene på en bok.', hint: 'Les navnene høyt hver gang dere starter på en ny bok.' },
   'G2-642': { fn: skrivav, mode: 'skrivav', short: 'å skrive av riktig', stage: 17, aim: 'Eleven husker ord og setninger og skriver dem av uten feil.', hint: 'Vis de fem stegene på tavla med en setning først.' },
 };
-module.exports = { PAGES, build: D.builder(PAGES), TEGN, bak };
+module.exports = { PAGES, build: D.builder(PAGES), TEGN };

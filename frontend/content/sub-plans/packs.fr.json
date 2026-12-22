@@ -26,8 +26,8 @@
      "hard": "discrimination-visuelle-difficile-insectes-et-bestioles-k039",
      "easy": "discrimination-visuelle-facile-choses-qui-volent-k039",
      "script": {
-      "say": "« Dans chaque rangée, toutes les images sont pareilles, sauf une. Regardez-les une par une et entourez celle qui est différente. »",
-      "first": "Dessinez au tableau quatre ronds et un carré. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
+      "say": "« Dans chaque rangée, une image n'a pas la même taille que les autres. Regardez-les une par une et entourez-la. »",
+      "first": "Dessinez au tableau trois petits ronds et un grand. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
       "stuck": "L'élève suit la rangée avec le doigt et nomme chaque image. S'il hésite, il compare la première image à chacune des autres."
      }
     },
@@ -965,8 +965,8 @@
      "hard": "discrimination-visuelle-difficile-vetements-nb-k039-2",
      "easy": "discrimination-visuelle-facile-cuisine-nb-k039-2",
      "script": {
-      "say": "« Dans chaque rangée, toutes les images sont pareilles, sauf une. Regardez-les une par une et entourez celle qui est différente. »",
-      "first": "Dessinez au tableau quatre ronds et un carré. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
+      "say": "« Dans chaque rangée, une image n'a pas la même taille que les autres. Regardez-les une par une et entourez-la. »",
+      "first": "Dessinez au tableau trois petits ronds et un grand. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
       "stuck": "L'élève suit la rangée avec le doigt et nomme chaque image. S'il hésite, il compare la première image à chacune des autres."
      }
     },
@@ -1117,8 +1117,8 @@
      "hard": "discrimination-visuelle-difficile-formes-k039-3",
      "easy": "discrimination-visuelle-facile-parties-du-corps-k039-3",
      "script": {
-      "say": "« Dans chaque rangée, toutes les images sont pareilles, sauf une. Regardez-les une par une et entourez celle qui est différente. »",
-      "first": "Dessinez au tableau quatre ronds et un carré. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
+      "say": "« Dans chaque rangée, une image n'a pas la même taille que les autres. Regardez-les une par une et entourez-la. »",
+      "first": "Dessinez au tableau trois petits ronds et un grand. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
       "stuck": "L'élève suit la rangée avec le doigt et nomme chaque image. S'il hésite, il compare la première image à chacune des autres."
      }
     },
@@ -1273,8 +1273,8 @@
      "hard": "discrimination-visuelle-difficile-salle-de-classe-n-b-k039-4",
      "easy": "discrimination-visuelle-facile-outils-nb-k039-4",
      "script": {
-      "say": "« Dans chaque rangée, toutes les images sont pareilles, sauf une. Regardez-les une par une et entourez celle qui est différente. »",
-      "first": "Dessinez au tableau quatre ronds et un carré. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
+      "say": "« Dans chaque rangée, une image n'a pas la même taille que les autres. Regardez-les une par une et entourez-la. »",
+      "first": "Dessinez au tableau trois petits ronds et un grand. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
       "stuck": "L'élève suit la rangée avec le doigt et nomme chaque image. S'il hésite, il compare la première image à chacune des autres."
      }
     },
@@ -1428,8 +1428,8 @@
      "core": "discrimination-visuelle-vetements-nb-k039-6",
      "hard": "discrimination-visuelle-difficile-meteo-k039-5",
      "script": {
-      "say": "« Dans chaque rangée, toutes les images sont pareilles, sauf une. Regardez-les une par une et entourez celle qui est différente. »",
-      "first": "Dessinez au tableau quatre ronds et un carré. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
+      "say": "« Dans chaque rangée, une image n'a pas la même taille que les autres. Regardez-les une par une et entourez-la. »",
+      "first": "Dessinez au tableau trois petits ronds et un grand. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
       "stuck": "L'élève suit la rangée avec le doigt et nomme chaque image. S'il hésite, il compare la première image à chacune des autres."
      }
     },
@@ -12123,7 +12123,7 @@
      "easy": "sons-initiaux-facile-k535-6",
      "script": {
       "say": "« Dites les deux mots et écoutez le tout début. Si c’est le même son, entourez la coche. Si ce n’est pas le même, entourez la croix. »",
-      "first": "Dites « moto, main » en faisant durer le début : mmm. Demandez : « Est-ce que ma bouche fait la même chose ? » Puis « moto, lune ». Faites la première case ensemble.",
+      "first": "Dites « farine, fumée » en faisant durer le début : fff. Demandez : « Est-ce que ma bouche fait la même chose ? » Puis « farine, lune ». Faites la première case ensemble.",
       "stuck": "Dites vous-même les deux mots à l’élève en allongeant le premier son. Il regarde votre bouche avant de répondre."
      }
     },
@@ -12355,7 +12355,7 @@
      "easy": "sons-initiaux-facile-k535-7",
      "script": {
       "say": "« Dites les deux mots et écoutez le tout début. Si c’est le même son, entourez la coche. Si ce n’est pas le même, entourez la croix. »",
-      "first": "Dites « moto, main » en faisant durer le début : mmm. Demandez : « Est-ce que ma bouche fait la même chose ? » Puis « moto, lune ». Faites la première case ensemble.",
+      "first": "Dites « farine, fumée » en faisant durer le début : fff. Demandez : « Est-ce que ma bouche fait la même chose ? » Puis « farine, lune ». Faites la première case ensemble.",
       "stuck": "Dites vous-même les deux mots à l’élève en allongeant le premier son. Il regarde votre bouche avant de répondre."
      }
     },
@@ -12511,7 +12511,7 @@
      "easy": "mots-qui-riment-facile-k352-10-eau",
      "script": {
       "say": "« Dites les deux mots et écoutez la fin. Si la fin est la même, ils riment : entourez la coche. Sinon, entourez la croix. »",
-      "first": "Dites « souris, tapis », puis « souris, lapin ». La classe lève la main quand ça rime. Faites la première case ensemble.",
+      "first": "Dites « matin, jardin », puis « matin, cheval ». La classe lève la main quand ça rime. Faites la première case ensemble.",
       "stuck": "Dites les deux mots à l’élève en appuyant sur la fin. Il répète seulement la fin des deux mots et compare."
      }
     },
@@ -15136,6 +15136,3121 @@
       "say": "« Avancez de lettre en lettre, dans l’ordre de l’alphabet. Coloriez à chaque fois la lettre suivante, qui touche la dernière. »",
       "first": "Lisez la consigne : elle dit où commencer et à quelle lettre s’arrêter. Trouvez ensemble les trois premières lettres du chemin.",
       "stuck": "L’élève récite l’alphabet depuis a pour trouver la lettre suivante. S’il est bloqué, il revient en arrière : une même lettre peut se trouver à plusieurs endroits."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-early",
+   "slug": "seance-de-remplacement-francais-grande-section-debut-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : début d'année",
+   "metaTitle": "Séance de remplacement français GS : début d'année",
+   "metaDescription": "Séance de remplacement en français pour la grande section en début d'année : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-042",
+     "title": "Faire le tri",
+     "instruction": "Trace un trait de chaque image vers le bac où elle va.",
+     "core": "trier-par-categories-jouets-k042",
+     "spare": true,
+     "together": "Devine à quoi je pense : « C'est un animal. Il est petit et gris. Il aime le fromage. » La classe attend le dernier indice, puis chuchote la réponse tous ensemble. Continuez avec un fruit, un objet de la classe, un métier.",
+     "script": {
+      "say": "« Regardez chaque image. Dans quel bac va-t-elle ? Tracez un trait jusqu'au bac. »",
+      "first": "Nommez les bacs, puis cherchez dans la classe deux objets qui iraient ensemble : un crayon et un feutre. « Pourquoi ? Ils servent à écrire. » Placez la première image à voix haute.",
+      "stuck": "L'élève dit la phrase : « C'est un… » Il suit le chemin avec le doigt avant de tracer. Il peut barrer d'un petit trait les images déjà rangées."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:how-many-words",
+     "type": "K-911",
+     "title": "Combien de mots ? Un jeton pour chaque mot",
+     "instruction": "Écoute la phrase. Colorie un rond pour chaque mot, même pour les petits.",
+     "core": "conscience-phonologique-k911",
+     "hard": "conscience-phonologique-difficile-k911-11",
+     "easy": "conscience-phonologique-facile-k911-6",
+     "script": {
+      "say": "« Je lis une phrase. Vous coloriez un rond pour chaque mot, même pour les tout petits. »",
+      "first": "Donnez sept jetons à chacun. Dites « La porte grince » normalement, puis mot par mot : un jeton avance pour chaque mot. « Trois mots : la, porte, grince. » Les phrases à lire sont sur la page de l'enseignant.",
+      "stuck": "L'élève avance ses jetons en répétant la phrase avec vous, puis il colorie autant de ronds. S'il compte les syllabes, redites le mot entier : « éléphant, c'est un seul mot »."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:voice-that-fits",
+     "type": "K-930",
+     "title": "Je parle, je chuchote, je crie : quelle voix ?",
+     "instruction": "Quelle voix faut-il ? Colorie le rond.",
+     "core": "les-contraires-k930",
+     "hard": "les-contraires-difficile-k930-11",
+     "easy": "les-contraires-facile-k930-6",
+     "script": {
+      "say": "« Écoutez ce qui se passe. Faut-il chuchoter, parler ou crier ? Coloriez le rond de la bonne voix. »",
+      "first": "Dites « bonjour » en chuchotant, puis avec votre voix de tous les jours. La classe répond de la même façon. Lisez la première situation et essayez les voix avant de colorier.",
+      "stuck": "L'élève joue la scène avec vous et essaie les trois voix. Laquelle va bien ici ? Il colorie quand il l'a trouvée."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-422",
+     "title": "Debout, couché, penché",
+     "instruction": "Repasse d'abord les traits qui descendent, puis ceux qui vont de côté, puis les traits penchés.",
+     "core": "dessins-a-repasser-k422",
+     "spare": true,
+     "together": "La pluie : un doigt tape dans la paume, puis deux, puis toute la main, il pleut de plus en plus fort. L'averse s'éloigne, il ne reste qu'un doigt, puis plus rien. Un élève conduit la deuxième averse.",
+     "script": {
+      "say": "« Repassez d'abord les traits qui descendent, puis ceux qui vont de côté, et à la fin les traits penchés. »",
+      "first": "Tracez au tableau un trait debout, un trait couché, un trait penché. Les élèves les font avec le bras tendu. Cherchez ensemble sur la page un trait de chaque sorte.",
+      "stuck": "L'élève prend une couleur par sorte de traits et termine les traits debout avant de changer de couleur."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-middle",
+   "slug": "seance-de-remplacement-francais-grande-section-milieu-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : milieu d'année",
+   "metaTitle": "Séance de remplacement français GS : milieu d'année",
+   "metaDescription": "Séance de remplacement en français pour la grande section en milieu d'année : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229",
+     "title": "Trouve la lettre",
+     "instruction": "Entoure chaque lettre identique à celle de la case.",
+     "core": "connaissance-des-lettres-k229",
+     "spare": true,
+     "together": "Les familles de mots : lancez « les animaux de la ferme ». Un élève en donne un, un autre continue, et la classe compte sur ses doigts jusqu'à dix. Changez de famille : ce qui roule, ce qui se boit, ce que l'on met quand il pleut.",
+     "script": {
+      "say": "« Regardez la lettre de la case. Cherchez la même sur chaque ligne et entourez-la chaque fois que vous la voyez. »",
+      "first": "Dites le nom de la lettre et tracez-la au tableau. Cherchez ensemble dans la première ligne, en suivant avec le doigt de gauche à droite.",
+      "stuck": "L’élève pose une règle sous la ligne et compare chaque lettre avec le modèle. Il fait une ligne à la fois."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-who-where",
+     "type": "K-742",
+     "title": "Qui, où, quoi ? J’écoute une histoire",
+     "instruction": "Écoute l’histoire. Sur chaque ligne, entoure l’image qui répond.",
+     "core": "lecture-comprehension-k742",
+     "hard": "lecture-comprehension-difficile-k742-11",
+     "easy": "lecture-comprehension-facile-k742-6",
+     "script": {
+      "say": "« J'ai une histoire à vous lire. Écoutez jusqu'au bout. Ensuite, à chaque question, vous entourez une image. »",
+      "first": "Lisez l'histoire de la page de l'enseignant une première fois sans montrer les images. Demandez seulement : « De qui ça parle ? » Relisez-la, puis posez les questions une par une.",
+      "stuck": "Relisez la phrase qui donne la réponse, pas toute l'histoire. L'élève montre l'image avec le doigt avant de l'entourer."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-352",
+     "title": "Les rimes en maternelle : ça rime ou pas ?",
+     "instruction": "Dis les deux mots à voix haute. S'ils riment, entoure la coche. S'ils ne riment pas, entoure la croix.",
+     "core": "mots-qui-riment-k352",
+     "hard": "mots-qui-riment-difficile-k352-13-eau",
+     "easy": "mots-qui-riment-facile-k352-10-eau",
+     "script": {
+      "say": "« Dites les deux mots et écoutez la fin. Si la fin est la même, ils riment : entourez la coche. Sinon, entourez la croix. »",
+      "first": "Dites « matin, jardin », puis « matin, cheval ». La classe lève la main quand ça rime. Faites la première case ensemble.",
+      "stuck": "Dites les deux mots à l’élève en appuyant sur la fin. Il répète seulement la fin des deux mots et compare."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "title": "La galerie des spirales",
+     "instruction": "Repasse les boucles et les spirales : l'escargot, la sucette, le nœud, le bretzel et le moulin à vent.",
+     "core": "dessins-a-repasser-k424",
+     "spare": true,
+     "together": "Un album en entier : choisissez-en un que la classe aime et lisez-le sans vous arrêter, en montrant les images. À la fin, une seule question : « Quelle image gardes-tu dans ta tête ? » Chacun répond à son voisin, tout bas.",
+     "script": {
+      "say": "« Repassez les boucles et les spirales. Suivez bien le chemin : le crayon tourne, il ne fait pas demi-tour. »",
+      "first": "Tracez au tableau une spirale, puis une boucle. Dites où vous partez et de quel côté vous tournez. La classe tourne avec le doigt dans l'air.",
+      "stuck": "L'élève suit le chemin avec le doigt jusqu'au bout avant de prendre le crayon. Il peut faire tourner un peu sa feuille."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-late",
+   "slug": "seance-de-remplacement-francais-grande-section-fin-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : fin d'année",
+   "metaTitle": "Séance de remplacement français GS : fin d'année",
+   "metaDescription": "Séance de remplacement en français pour la grande section en fin d'année : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "title": "Lettres manquantes",
+     "instruction": "Écris les lettres manquantes pour compléter l'alphabet.",
+     "core": "connaissance-des-lettres-k223",
+     "spare": true,
+     "together": "Long ou court ? Dites deux noms : « bus », « parapluie ». Bras écartés pour le mot le plus long à dire, mains serrées pour le plus court. Gardez un piège pour la fin : « train » et « coccinelle ». Le train est grand, son nom est tout petit.",
+     "script": {
+      "say": "« Il manque des lettres dans l’alphabet. Récitez-le tout bas en suivant du doigt, et écrivez les lettres qui manquent. »",
+      "first": "Récitez l’alphabet ensemble. Écrivez au tableau a, b, une case vide, d. « Quelle lettre manque ? » Faites ensuite la première case de la feuille.",
+      "stuck": "L’élève repart de la lettre a, ou d’un endroit qu’il connaît bien, et récite jusqu’à la case vide."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535",
+     "title": "Le même son au début ?",
+     "instruction": "Dis le nom des deux images. Si leurs noms commencent par le même son, entoure la coche. Sinon, entoure la croix.",
+     "core": "sons-initiaux-k535",
+     "hard": "sons-initiaux-difficile-k535-11",
+     "easy": "sons-initiaux-facile-k535-6",
+     "script": {
+      "say": "« Dites les deux mots et écoutez le tout début. Si c’est le même son, entourez la coche. Si ce n’est pas le même, entourez la croix. »",
+      "first": "Dites « farine, fumée » en faisant durer le début : fff. Demandez : « Est-ce que ma bouche fait la même chose ? » Puis « farine, lune ». Faites la première case ensemble.",
+      "stuck": "Dites vous-même les deux mots à l’élève en allongeant le premier son. Il regarde votre bouche avant de répondre."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:retell-beginning-middle-end",
+     "type": "K-941",
+     "title": "Les Trois Petits Cochons : je raconte",
+     "instruction": "Écoute le conte. Écris 1, 2, 3 et 4 sous les images et raconte.",
+     "core": "images-sequentielles-k941",
+     "hard": "images-sequentielles-difficile-k941-11",
+     "easy": "images-sequentielles-facile-k941-6",
+     "script": {
+      "say": "« Vous connaissez peut-être ce conte. Écoutez-le, puis écrivez 1, 2, 3 et 4 sous les images. À la fin, vous le raconterez. »",
+      "first": "Demandez à la classe ce qu'elle sait du conte, puis lisez le texte de la page de l'enseignant. Cherchez ensemble l'image du début et écrivez 1.",
+      "stuck": "L'élève pose le doigt sur chaque image pendant que vous relisez. Il écrit ensuite les nombres. Pour raconter, donnez-lui le premier mot : « Il était une fois… »"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "title": "La galerie des spirales",
+     "instruction": "Repasse les boucles et les spirales : l'escargot, la sucette, le nœud, le bretzel et le moulin à vent.",
+     "core": "dessins-a-repasser-k424-7",
+     "spare": true,
+     "together": "« Un, deux, trois, nous irons au bois » : les doigts se lèvent un par un, jusqu'à neuf, « dans mon panier neuf ». Dites-la debout, puis assis, puis en chuchotant. À la fin, les neuf doigts se couchent l'un après l'autre.",
+     "script": {
+      "say": "« Repassez les boucles et les spirales. Suivez bien le chemin : le crayon tourne, il ne fait pas demi-tour. »",
+      "first": "Tracez au tableau une spirale, puis une boucle. Dites où vous partez et de quel côté vous tournez. La classe tourne avec le doigt dans l'air.",
+      "stuck": "L'élève suit le chemin avec le doigt jusqu'au bout avant de prendre le crayon. Il peut faire tourner un peu sa feuille."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-1",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-1",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 1",
+   "metaTitle": "Séance de remplacement français GS : semaine 1",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 1 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "La taille différente",
+     "instruction": "Regarde chaque rangée. Entoure l'image qui n'a pas la même taille.",
+     "core": "discrimination-visuelle-animaux-k044",
+     "spare": true,
+     "together": "Le prénom qui voyage : chacun dit son prénom, la classe le répète avec la même voix, grave, aiguë ou toute petite. Au deuxième tour, on frappe les syllabes en même temps. Celui qui préfère se taire fait un signe, et la classe dit son prénom pour lui.",
+     "script": {
+      "say": "« Dans chaque rangée, une image n'a pas la même taille que les autres. Regardez-les une par une et entourez-la. »",
+      "first": "Dessinez au tableau trois petits ronds et un grand. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
+      "stuck": "L'élève suit la rangée avec le doigt et nomme chaque image. S'il hésite, il compare la première image à chacune des autres."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:feelings",
+     "type": "K-331",
+     "title": "Comment te sens-tu ? Entoure le visage",
+     "instruction": "Regarde l'image, pense à ce que tu ressentirais, puis entoure le visage qui correspond.",
+     "core": "les-emotions-k331",
+     "hard": "les-emotions-difficile-k331-13",
+     "easy": "les-emotions-facile-k331-7",
+     "script": {
+      "say": "« Regardez ce qui arrive sur l'image. Comment vous sentiriez-vous ? Entourez le visage qui va avec. »",
+      "first": "Montrez la joie, la peur et la colère avec votre visage. La classe les nomme. Regardez la première image et écoutez deux ou trois réponses.",
+      "stuck": "L'élève raconte l'image, puis il fait le visage lui-même. S'il en choisit un autre que son voisin et l'explique, gardez sa réponse."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aide le hérisson à rejoindre le pommier",
+     "instruction": "Aide le hérisson à aller jusqu'au pommier. Trace une ligne le long du chemin.",
+     "core": "jeux-de-labyrinthe-k405-15",
+     "hard": "jeux-de-labyrinthe-difficile-k405-27",
+     "easy": "jeux-de-labyrinthe-facile-k405-5",
+     "script": {
+      "say": "« Il faut trouver le chemin. Suivez-le d'abord avec le doigt, du départ jusqu'à l'arrivée. Quand vous êtes sûrs, tracez-le au crayon sans toucher les bords. »",
+      "first": "Lisez la consigne et montrez le départ, avec la flèche, puis l'arrivée, avec le petit drapeau. Dites : « Si le chemin est fermé, on revient au dernier croisement. » Faites le début ensemble avec le doigt.",
+      "stuck": "L'élève lève le crayon et repart avec le doigt. Il peut aussi partir de l'arrivée et revenir vers le départ."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fruit-vegetable",
+     "type": "K-202",
+     "title": "Fruits et légumes",
+     "instruction": "Relie chaque aliment au groupe auquel il appartient.",
+     "core": "tri-en-sciences-k202",
+     "spare": true,
+     "together": "Chantez « Frère Jacques » une fois à voix normale, une fois tout bas, une dernière fois rien qu'avec les lèvres. Un élève la connaît dans une autre langue ? On l'écoute. Restez ensuite dix secondes sans un bruit.",
+     "script": {
+      "say": "« Chaque aliment va avec les fruits ou avec les légumes. Dites son nom, puis reliez-le à son groupe. »",
+      "first": "Demandez : « Qu'avez-vous mangé hier comme fruit ? Et comme légume ? » Nommez toutes les images avec leur article. Reliez ensemble la première.",
+      "stuck": "L'élève dit quand on le mange, en dessert ou dans la soupe. Expliquez-lui que c'est la façon de ranger de la cuisine."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-2",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-2",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 2",
+   "metaTitle": "Séance de remplacement français GS : semaine 2",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 2 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Qu'est-ce qui manque dans l'image du bas ?",
+     "instruction": "Entoure les 3 endroits vides de l'image du bas où il manque quelque chose de l'image du haut, puis coche une case pour chacun.",
+     "core": "jeu-des-differences-k399-11",
+     "spare": true,
+     "together": "Les règles du regroupement : demandez à la classe de vous les apprendre, puisque vous venez d'arriver. Trompez-vous exprès : parlez en même temps qu'un élève, tournez le dos. Les élèves disent ce qu'il faut faire, puis on le fait.",
+     "script": {
+      "say": "« Dans l'image du bas, des choses ont disparu. Cherchez ce qui est en haut et n'est plus en bas. Entourez l'endroit vide et cochez une case. »",
+      "first": "Choisissez une chose de l'image du haut, nommez-la et cherchez-la en bas. « Elle est là ? Alors on continue. » Cherchez ensemble le premier endroit vide.",
+      "stuck": "L'élève pose un doigt sur l'image du haut et l'autre au même endroit en bas, puis avance de gauche à droite. Comptez les cases qui restent à cocher."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:listening-to-noises",
+     "type": "K-903",
+     "title": "Quel est ce bruit ? J’écoute les yeux fermés",
+     "instruction": "Écoute bien. Laquelle de ces images fait ce bruit ? Entoure-la.",
+     "core": "les-5-sens-k903",
+     "hard": "les-5-sens-difficile-k903-11",
+     "easy": "les-5-sens-facile-k903-6",
+     "script": {
+      "say": "« Fermez les yeux et écoutez. Je fais un bruit. Ouvrez les yeux : quelle image fait ce bruit ? Entourez-la. »",
+      "first": "Lisez d'abord la page de l'enseignant : les bruits à imiter y sont écrits. Commencez par un bruit facile, hors de la fiche : frottez vos mains, tapez du pied. Puis faites la première ligne ensemble.",
+      "stuck": "Refaites le bruit deux fois, plus lentement. L'élève cache les images et les découvre une par une : « Est-ce que ça fait ce bruit ? »"
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:talk-rules",
+     "type": "K-923",
+     "title": "Je lève le doigt, j’écoute, j’attends mon tour",
+     "instruction": "Est-ce que les enfants respectent la règle ? Colorie le rond.",
+     "core": "imagier-k923",
+     "hard": "imagier-difficile-k923-11",
+     "easy": "imagier-facile-k923-6",
+     "script": {
+      "say": "« Sur chaque ligne, des enfants parlent ou écoutent. Est-ce qu'ils respectent la règle ? Coloriez le rond qui répond. »",
+      "first": "Demandez à la classe ses règles de parole : elle les connaît mieux que vous. Faites semblant de couper la parole à un élève : « Est-ce que je respecte la règle ? » Coloriez ensemble le premier rond.",
+      "stuck": "L'élève mime l'image avec un camarade, puis il dit ce qu'il a fait : parler, écouter, attendre. Il choisit le rond après."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-209",
+     "title": "Animaux de la ferme et animaux sauvages",
+     "instruction": "Relie chaque animal au groupe auquel il appartient.",
+     "core": "tri-en-sciences-k209",
+     "spare": true,
+     "together": "« Un, deux, trois, nous irons au bois » : les doigts se lèvent un par un, jusqu'à neuf, « dans mon panier neuf ». Dites-la debout, puis assis, puis en chuchotant. À la fin, les neuf doigts se couchent l'un après l'autre.",
+     "script": {
+      "say": "« Cet animal vit-il à la ferme ou dans la nature ? Dites son nom et reliez-le à son groupe. »",
+      "first": "Faites deviner un animal de la ferme par son cri. Nommez toutes les images, puis placez la première en disant pourquoi.",
+      "stuck": "L'élève répond d'abord à une question : « Est-ce qu'un fermier lui donne à manger ? »"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-3",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-3",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 3",
+   "metaTitle": "Séance de remplacement français GS : semaine 3",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 3 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-385",
+     "title": "Graphisme : traits verticaux, obliques et croix",
+     "instruction": "Repasse chaque trait avec ton crayon. Pars du point orange et suis la flèche.",
+     "core": "graphisme-jouets-nb-2-k385",
+     "spare": true,
+     "together": "Qu'est-ce qui fait ce bruit ? Derrière un grand livre ouvert, agitez des clés, froissez une feuille, frappez deux crayons. Les yeux fermés, les élèves écoutent, puis nomment l'objet. Un élève vient ensuite faire un bruit à votre place.",
+     "script": {
+      "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
+      "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
+      "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:greet-ask-and-tell",
+     "type": "K-922",
+     "title": "Je salue, je remercie : bonjour, pardon, merci",
+     "instruction": "Dis-tu « tu » ou « vous » ? Colorie le rond.",
+     "core": "c-est-moi-k922",
+     "hard": "c-est-moi-difficile-k922-11",
+     "easy": "c-est-moi-facile-k922-6",
+     "script": {
+      "say": "« Regardez la personne à qui l'enfant parle. Est-ce qu'il lui dit « tu » ou « vous » ? Dites la phrase, puis coloriez le rond. »",
+      "first": "Saluez un élève, puis faites-vous saluer comme si vous étiez une dame que l'on rencontre au marché. « Bonjour madame, comment allez-vous ? » À vous, la classe dit peut-être tu : précisez que la fiche parle des adultes que l'on ne connaît pas.",
+      "stuck": "L'élève dit les deux phrases à voix haute et écoute laquelle va avec la personne. Demandez : « Est-ce que tu joues avec elle à la récréation ? »"
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aide le hérisson à rejoindre le pommier",
+     "instruction": "Aide le hérisson à aller jusqu'au pommier. Trace une ligne le long du chemin.",
+     "core": "jeux-de-labyrinthe-k405-16",
+     "hard": "jeux-de-labyrinthe-difficile-k405-28",
+     "easy": "jeux-de-labyrinthe-facile-k405-6",
+     "script": {
+      "say": "« Il faut trouver le chemin. Suivez-le d'abord avec le doigt, du départ jusqu'à l'arrivée. Quand vous êtes sûrs, tracez-le au crayon sans toucher les bords. »",
+      "first": "Lisez la consigne et montrez le départ, avec la flèche, puis l'arrivée, avec le petit drapeau. Dites : « Si le chemin est fermé, on revient au dernier croisement. » Faites le début ensemble avec le doigt.",
+      "stuck": "L'élève lève le crayon et repart avec le doigt. Il peut aussi partir de l'arrivée et revenir vers le départ."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fruit-vegetable",
+     "type": "K-202",
+     "title": "Fruits et légumes",
+     "instruction": "Relie chaque aliment au groupe auquel il appartient.",
+     "core": "tri-en-sciences-k202-2",
+     "spare": true,
+     "together": "Un album en entier : choisissez-en un que la classe aime et lisez-le sans vous arrêter, en montrant les images. À la fin, une seule question : « Quelle image gardes-tu dans ta tête ? » Chacun répond à son voisin, tout bas.",
+     "script": {
+      "say": "« Chaque aliment va avec les fruits ou avec les légumes. Dites son nom, puis reliez-le à son groupe. »",
+      "first": "Demandez : « Qu'avez-vous mangé hier comme fruit ? Et comme légume ? » Nommez toutes les images avec leur article. Reliez ensemble la première.",
+      "stuck": "L'élève dit quand on le mange, en dessert ou dans la soupe. Expliquez-lui que c'est la façon de ranger de la cuisine."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-4",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-4",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 4",
+   "metaTitle": "Séance de remplacement français GS : semaine 4",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 4 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "La taille différente",
+     "instruction": "Regarde chaque rangée. Entoure l'image qui n'a pas la même taille.",
+     "core": "discrimination-visuelle-formes-k044",
+     "spare": true,
+     "together": "Les syllabes sautées : dites « lapin » et frappez deux fois avec la classe. Continuez avec « chat », « moto », « pantalon », « éléphant ». Les élèves sautent ensuite sur place, un saut par syllabe. Un élève propose le mot suivant.",
+     "script": {
+      "say": "« Dans chaque rangée, une image n'a pas la même taille que les autres. Regardez-les une par une et entourez-la. »",
+      "first": "Dessinez au tableau trois petits ronds et un grand. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
+      "stuck": "L'élève suit la rangée avec le doigt et nomme chaque image. S'il hésite, il compare la première image à chacune des autres."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:how-many-words",
+     "type": "K-911",
+     "title": "Combien de mots ? Un jeton pour chaque mot",
+     "instruction": "Écoute la phrase. Colorie un rond pour chaque mot, même pour les petits.",
+     "core": "conscience-phonologique-k911-2",
+     "hard": "conscience-phonologique-difficile-k911-12",
+     "easy": "conscience-phonologique-facile-k911-7",
+     "script": {
+      "say": "« Je lis une phrase. Vous coloriez un rond pour chaque mot, même pour les tout petits. »",
+      "first": "Donnez sept jetons à chacun. Dites « La porte grince » normalement, puis mot par mot : un jeton avance pour chaque mot. « Trois mots : la, porte, grince. » Les phrases à lire sont sur la page de l'enseignant.",
+      "stuck": "L'élève avance ses jetons en répétant la phrase avec vous, puis il colorie autant de ronds. S'il compte les syllabes, redites le mot entier : « éléphant, c'est un seul mot »."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:voice-that-fits",
+     "type": "K-930",
+     "title": "Je parle, je chuchote, je crie : quelle voix ?",
+     "instruction": "Quelle voix faut-il ? Colorie le rond.",
+     "core": "les-contraires-k930-2",
+     "hard": "les-contraires-difficile-k930-12",
+     "easy": "les-contraires-facile-k930-7",
+     "script": {
+      "say": "« Écoutez ce qui se passe. Faut-il chuchoter, parler ou crier ? Coloriez le rond de la bonne voix. »",
+      "first": "Dites « bonjour » en chuchotant, puis avec votre voix de tous les jours. La classe répond de la même façon. Lisez la première situation et essayez les voix avant de colorier.",
+      "stuck": "L'élève joue la scène avec vous et essaie les trois voix. Laquelle va bien ici ? Il colorie quand il l'a trouvée."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-209",
+     "title": "Animaux de la ferme et animaux sauvages",
+     "instruction": "Relie chaque animal au groupe auquel il appartient.",
+     "core": "tri-en-sciences-k209-2",
+     "spare": true,
+     "together": "La pluie : un doigt tape dans la paume, puis deux, puis toute la main, il pleut de plus en plus fort. L'averse s'éloigne, il ne reste qu'un doigt, puis plus rien. Un élève conduit la deuxième averse.",
+     "script": {
+      "say": "« Cet animal vit-il à la ferme ou dans la nature ? Dites son nom et reliez-le à son groupe. »",
+      "first": "Faites deviner un animal de la ferme par son cri. Nommez toutes les images, puis placez la première en disant pourquoi.",
+      "stuck": "L'élève répond d'abord à une question : « Est-ce qu'un fermier lui donne à manger ? »"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-5",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-5",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 5",
+   "metaTitle": "Séance de remplacement français GS : semaine 5",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 5 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-042",
+     "title": "Faire le tri",
+     "instruction": "Trace un trait de chaque image vers le bac où elle va.",
+     "core": "trier-par-categories-vehicules-k042",
+     "spare": true,
+     "together": "Devine à quoi je pense : « C'est un animal. Il est petit et gris. Il aime le fromage. » La classe attend le dernier indice, puis chuchote la réponse tous ensemble. Continuez avec un fruit, un objet de la classe, un métier.",
+     "script": {
+      "say": "« Regardez chaque image. Dans quel bac va-t-elle ? Tracez un trait jusqu'au bac. »",
+      "first": "Nommez les bacs, puis cherchez dans la classe deux objets qui iraient ensemble : un crayon et un feutre. « Pourquoi ? Ils servent à écrire. » Placez la première image à voix haute.",
+      "stuck": "L'élève dit la phrase : « C'est un… » Il suit le chemin avec le doigt avant de tracer. Il peut barrer d'un petit trait les images déjà rangées."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:sit-and-hold-the-pencil",
+     "type": "G1-964",
+     "title": "Bien assis, le crayon bien tenu : je suis prêt",
+     "instruction": "Peut-on bien écrire comme cela ? Colorie le rond.",
+     "core": "graphisme-g1964",
+     "hard": "graphisme-difficile-g1964-11",
+     "easy": "graphisme-facile-g1964-6",
+     "script": {
+      "say": "« Pour bien écrire, il faut être bien installé. Regardez chaque image : est-ce que cet enfant peut bien écrire comme cela ? Coloriez le rond oui ou le rond non. »",
+      "first": "Tout le monde s’installe : les deux pieds au sol, le dos droit, l’autre main sur la feuille. Regardez la première image et essayez la même position. « Est-ce que l’on peut écrire ainsi ? »",
+      "stuck": "L’élève prend la position de l’image avec son corps et son crayon, puis il répond. Les gauchers penchent leur feuille de l’autre côté : c’est très bien ainsi."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:listening-to-noises",
+     "type": "K-903",
+     "title": "Quel est ce bruit ? J’écoute les yeux fermés",
+     "instruction": "Écoute bien. Laquelle de ces images fait ce bruit ? Entoure-la.",
+     "core": "les-5-sens-k903-2",
+     "hard": "les-5-sens-difficile-k903-12",
+     "easy": "les-5-sens-facile-k903-7",
+     "script": {
+      "say": "« Fermez les yeux et écoutez. Je fais un bruit. Ouvrez les yeux : quelle image fait ce bruit ? Entourez-la. »",
+      "first": "Lisez d'abord la page de l'enseignant : les bruits à imiter y sont écrits. Commencez par un bruit facile, hors de la fiche : frottez vos mains, tapez du pied. Puis faites la première ligne ensemble.",
+      "stuck": "Refaites le bruit deux fois, plus lentement. L'élève cache les images et les découvre une par une : « Est-ce que ça fait ce bruit ? »"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "title": "Le chemin de la maison",
+     "instruction": "Repasse tous les pointillés pour finir le jardin, du soleil et du nuage jusqu'au chemin et au lapin.",
+     "core": "dessins-a-repasser-k418",
+     "spare": true,
+     "together": "« Ainsi font, font, font les petites marionnettes » : les mains tournent, saluent et partent derrière le dos. Recommencez trois fois, de plus en plus lentement, jusqu'à ce que toutes les mains se posent sur les genoux.",
+     "script": {
+      "say": "« Le dessin n'est pas fini. Repassez tous les pointillés, un morceau après l'autre. »",
+      "first": "Lisez le titre de la page et cherchez ensemble tout ce que l'on reconnaît déjà dans les pointillés. Montrez dans l'air comment on suit une ligne qui tourne.",
+      "stuck": "L'élève termine un dessin avant d'en commencer un autre. Il choisit lui-même par lequel il continue."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-6",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-6",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 6",
+   "metaTitle": "Séance de remplacement français GS : semaine 6",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 6 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "title": "Compte les syllabes",
+     "instruction": "Écris combien de syllabes tu entends dans chaque mot.",
+     "core": "conscience-phonologique-k233",
+     "spare": true,
+     "together": "Long ou court ? Dites deux noms : « bus », « parapluie ». Bras écartés pour le mot le plus long à dire, mains serrées pour le plus court. Gardez un piège pour la fin : « train » et « coccinelle ». Le train est grand, son nom est tout petit.",
+     "script": {
+      "say": "« Dites le mot de chaque image tout bas en frappant dans vos mains. Combien de fois avez-vous frappé ? Écrivez ce nombre dans la case. »",
+      "first": "Frappez ensemble deux prénoms de la classe, un court et un long, et comptez sur les doigts. Dites les mots de la première ligne d’images, puis faites la première case avec la classe.",
+      "stuck": "L’élève pose la main sous son menton : elle descend à chaque syllabe. S’il ne sait pas le nom d’une image, dites-le-lui ; l’exercice porte sur les syllabes, pas sur le vocabulaire."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:long-and-short-words",
+     "type": "K-904",
+     "title": "Mots longs et mots courts : j’écoute, je frappe",
+     "instruction": "Frappe les syllabes des trois mots. Lequel est le plus long ? Entoure-le.",
+     "core": "decouper-les-mots-en-syllabes-k904",
+     "hard": "decouper-les-mots-en-syllabes-difficile-k904-11",
+     "easy": "decouper-les-mots-en-syllabes-facile-k904-6",
+     "script": {
+      "say": "« Dites les trois mots et frappez leurs syllabes. Lequel est le plus long à dire ? Entourez son image. »",
+      "first": "Dites « mur » et « coccinelle ». « Le mur est grand, mais son nom est court ! » Frappez les deux mots. Nommez ensuite les images de la première ligne et faites-la ensemble.",
+      "stuck": "L'élève aligne un jeton par syllabe sous chaque image. La file la plus longue gagne, même si l'animal est tout petit."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:voice-that-fits",
+     "type": "K-930",
+     "title": "Je parle, je chuchote, je crie : quelle voix ?",
+     "instruction": "Quelle voix faut-il ? Colorie le rond.",
+     "core": "les-contraires-k930-3",
+     "hard": "les-contraires-difficile-k930-13",
+     "easy": "les-contraires-facile-k930-8",
+     "script": {
+      "say": "« Écoutez ce qui se passe. Faut-il chuchoter, parler ou crier ? Coloriez le rond de la bonne voix. »",
+      "first": "Dites « bonjour » en chuchotant, puis avec votre voix de tous les jours. La classe répond de la même façon. Lisez la première situation et essayez les voix avant de colorier.",
+      "stuck": "L'élève joue la scène avec vous et essaie les trois voix. Laquelle va bien ici ? Il colorie quand il l'a trouvée."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210",
+     "title": "Transports sur terre, sur l'eau et dans l'air",
+     "instruction": "Relie chaque véhicule à l'endroit où il se déplace.",
+     "core": "tri-en-sciences-k210",
+     "spare": true,
+     "together": "« Savez-vous planter les choux » : on plante avec le doigt, la main, le coude, le pied. Deux élèves proposent la suite. Le dernier chou se plante avec le nez, sans bruit, et tout le monde s'assoit.",
+     "script": {
+      "say": "« Dites le nom de chaque véhicule. Roule-t-il sur la terre, va-t-il sur l’eau, ou vole-t-il dans l’air ? Reliez-le à la bonne boîte. »",
+      "first": "Lisez les noms des boîtes à la classe. Demandez à un élève comment il est déjà venu à l’école ou parti en voyage. Placez ensuite le premier véhicule.",
+      "stuck": "Relisez les mots des boîtes. L’élève prend une couleur par boîte et cherche d’abord tout ce qui vole."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-7",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-7",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 7",
+   "metaTitle": "Séance de remplacement français GS : semaine 7",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 7 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-odd-one-out",
+     "type": "K-043",
+     "title": "Lequel est différent ?",
+     "instruction": "Regarde chaque rangée. Entoure l'image qui n'a pas sa place.",
+     "core": "discrimination-visuelle-formes-k043",
+     "spare": true,
+     "together": "Les syllabes sautées : dites « lapin » et frappez deux fois avec la classe. Continuez avec « chat », « moto », « pantalon », « éléphant ». Les élèves sautent ensuite sur place, un saut par syllabe. Un élève propose le mot suivant.",
+     "script": {
+      "say": "« Dans chaque rangée, une image n’est pas comme les autres. Trouvez-la, entourez-la et préparez-vous à dire pourquoi. »",
+      "first": "Regardez la première rangée ensemble. Demandez : « Qu’est-ce qui est pareil sur les autres ? » L’élève qui répond doit donner sa raison.",
+      "stuck": "L’élève cache la première image avec un doigt et regarde si les autres vont bien ensemble. Il recommence avec l’image suivante."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-syllable",
+     "type": "K-111",
+     "title": "Ça finit pareil : la dernière syllabe",
+     "instruction": "Dis le mot. Quel mot finit pareil ? Entoure son image.",
+     "core": "decouper-les-mots-en-syllabes-k111",
+     "hard": "decouper-les-mots-en-syllabes-difficile-k111-11",
+     "easy": "decouper-les-mots-en-syllabes-facile-k111-6",
+     "script": {
+      "say": "« Dites le mot de la première image. Un autre mot a la même syllabe, au même endroit. Entourez son image. »",
+      "first": "Le titre dit s’il faut écouter le début ou la fin des mots : dites-le à la classe. Nommez les images de la première ligne et frappez-les, puis cherchez ensemble.",
+      "stuck": "L’élève dit seulement la syllabe demandée du premier mot, puis il la cherche dans chacun des autres mots."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:talk-rules",
+     "type": "K-923",
+     "title": "Je lève le doigt, j’écoute, j’attends mon tour",
+     "instruction": "Est-ce que les enfants respectent la règle ? Colorie le rond.",
+     "core": "imagier-k923-2",
+     "hard": "imagier-difficile-k923-12",
+     "easy": "imagier-facile-k923-7",
+     "script": {
+      "say": "« Sur chaque ligne, des enfants parlent ou écoutent. Est-ce qu'ils respectent la règle ? Coloriez le rond qui répond. »",
+      "first": "Demandez à la classe ses règles de parole : elle les connaît mieux que vous. Faites semblant de couper la parole à un élève : « Est-ce que je respecte la règle ? » Coloriez ensemble le premier rond.",
+      "stuck": "L'élève mime l'image avec un camarade, puis il dit ce qu'il a fait : parler, écouter, attendre. Il choisit le rond après."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "title": "Les métiers et leurs outils",
+     "instruction": "Relie chaque personne à l'outil qu'elle utilise.",
+     "core": "associations-en-sciences-k213",
+     "spare": true,
+     "together": "La fleur et la bougie : on respire une fleur par le nez, puis on souffle sur une flamme pour la faire danser sans l'éteindre. Cinq fois. Les yeux fermés ou baissés, on écoute ensuite dehors. Trois élèves disent ce qu'ils ont entendu.",
+     "script": {
+      "say": "« Que fait cette personne dans son métier ? De quoi a-t-elle besoin ? Reliez chaque personne à l’objet qu’elle utilise. »",
+      "first": "Nommez les métiers et les objets avec la classe. Pour la première personne, demandez : « Que fait-elle avec cet objet ? »",
+      "stuck": "L’élève mime le métier : le geste lui donne souvent l’objet."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-8",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-8",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 8",
+   "metaTitle": "Séance de remplacement français GS : semaine 8",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 8 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "title": "Compte les syllabes",
+     "instruction": "Écris combien de syllabes tu entends dans chaque mot.",
+     "core": "conscience-phonologique-k233-2",
+     "spare": true,
+     "together": "Les familles de mots : lancez « les animaux de la ferme ». Un élève en donne un, un autre continue, et la classe compte sur ses doigts jusqu'à dix. Changez de famille : ce qui roule, ce qui se boit, ce que l'on met quand il pleut.",
+     "script": {
+      "say": "« Dites le mot de chaque image tout bas en frappant dans vos mains. Combien de fois avez-vous frappé ? Écrivez ce nombre dans la case. »",
+      "first": "Frappez ensemble deux prénoms de la classe, un court et un long, et comptez sur les doigts. Dites les mots de la première ligne d’images, puis faites la première case avec la classe.",
+      "stuck": "L’élève pose la main sous son menton : elle descend à chaque syllabe. S’il ne sait pas le nom d’une image, dites-le-lui ; l’exercice porte sur les syllabes, pas sur le vocabulaire."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:syllable-blend-take-away-swap",
+     "type": "K-912",
+     "title": "J’enlève une syllabe : que reste-t-il ?",
+     "instruction": "Dis le mot. Enlève le début ou la fin. Que reste-t-il ? Entoure l’image.",
+     "core": "decouper-les-mots-en-syllabes-k912",
+     "hard": "decouper-les-mots-en-syllabes-difficile-k912-11",
+     "easy": "decouper-les-mots-en-syllabes-facile-k912-6",
+     "script": {
+      "say": "« Dites le mot. On enlève un morceau. Que reste-t-il ? Entourez l'image qui le montre. »",
+      "first": "Posez deux cubes côte à côte, un pour chaque syllabe de « rideau ». Retirez le second : il reste « riz ». Remettez-le et retirez le premier : il reste « dos ». Faites la première ligne avec les cubes.",
+      "stuck": "L'élève met un cube pour chaque syllabe et enlève lui-même le cube demandé. Il dit tout haut ce qui reste."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:opposites",
+     "type": "K-351",
+     "title": "Les contraires en images : relie chaque paire",
+     "instruction": "Relie chaque image à l'image et au mot qui montrent son contraire.",
+     "core": "les-contraires-k351",
+     "hard": "les-contraires-difficile-k351-5",
+     "easy": "les-contraires-facile-k351-2",
+     "script": {
+      "say": "« Regardez l'image. Quelle autre image montre le contraire ? Reliez les deux. »",
+      "first": "Levez les bras : « haut ». La classe fait le contraire et le dit : « bas ». Jouez encore avec « ouvert » et « lent », puis lisez à voix haute tous les mots de la fiche.",
+      "stuck": "L'élève mime la première image, puis son contraire. Il cherche ensuite l'image qui ressemble à son deuxième geste."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-204",
+     "title": "Animaux domestiques et animaux sauvages",
+     "instruction": "Relie chaque animal au groupe auquel il appartient.",
+     "core": "tri-en-sciences-k204",
+     "spare": true,
+     "together": "Le bonhomme de neige : debout, bien droits, les élèves sont des bonshommes de neige. Le soleil arrive : la tête penche, les bras tombent, le dos s'arrondit, et chacun fond jusqu'au sol. On écoute le silence, puis on se relève un par un.",
+     "script": {
+      "say": "« Cet animal vit-il avec les gens ou dans la nature ? Dites son nom et reliez-le à son groupe. »",
+      "first": "Demandez quels animaux vivent chez les élèves. Nommez toutes les images, puis placez la première en disant pourquoi.",
+      "stuck": "L'élève répond d'abord à une question : « Est-ce que quelqu'un s'occupe de lui tous les jours ? »"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-9",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-9",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 9",
+   "metaTitle": "Séance de remplacement français GS : semaine 9",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 9 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-odd-one-out",
+     "type": "K-043",
+     "title": "Lequel est différent ?",
+     "instruction": "Regarde chaque rangée. Entoure l'image qui n'a pas sa place.",
+     "core": "discrimination-visuelle-jouets-k043",
+     "spare": true,
+     "together": "« Une souris verte » : dites la comptine une fois ensemble, puis en chuchotant, puis en marchant sur place. Arrêtez-vous juste avant la fin d'un vers : la classe dit le mot qui manque. Quels mots sonnent pareil ? Queue et messieurs.",
+     "script": {
+      "say": "« Dans chaque rangée, une image n’est pas comme les autres. Trouvez-la, entourez-la et préparez-vous à dire pourquoi. »",
+      "first": "Regardez la première rangée ensemble. Demandez : « Qu’est-ce qui est pareil sur les autres ? » L’élève qui répond doit donner sa raison.",
+      "stuck": "L’élève cache la première image avec un doigt et regarde si les autres vont bien ensemble. Il recommence avec l’image suivante."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:act-out-verbs",
+     "type": "K-935",
+     "title": "Ramper, bondir, galoper : je mime les verbes",
+     "instruction": "Bouge, puis écoute la question. Entoure le bon animal.",
+     "core": "synonymes-k935",
+     "hard": "synonymes-difficile-k935-11",
+     "easy": "synonymes-facile-k935-6",
+     "script": {
+      "say": "« On bouge d'abord, puis j'ai une question. Écoutez et entourez l'animal qui répond. »",
+      "first": "Faites ramper deux doigts sur la table, puis faites-les bondir. La classe imite et dit le verbe. Lisez ensuite la première question, écrite sur la page de l'enseignant.",
+      "stuck": "L'élève fait le mouvement avec ses doigts et montre l'animal qui se déplace ainsi. Dites le verbe avec lui : « il rampe »."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:long-and-short-words",
+     "type": "K-904",
+     "title": "Mots longs et mots courts : j’écoute, je frappe",
+     "instruction": "Frappe les syllabes des trois mots. Lequel est le plus long ? Entoure-le.",
+     "core": "decouper-les-mots-en-syllabes-k904-2",
+     "hard": "decouper-les-mots-en-syllabes-difficile-k904-12",
+     "easy": "decouper-les-mots-en-syllabes-facile-k904-7",
+     "script": {
+      "say": "« Dites les trois mots et frappez leurs syllabes. Lequel est le plus long à dire ? Entourez son image. »",
+      "first": "Dites « mur » et « coccinelle ». « Le mur est grand, mais son nom est court ! » Frappez les deux mots. Nommez ensuite les images de la première ligne et faites-la ensemble.",
+      "stuck": "L'élève aligne un jeton par syllabe sous chaque image. La file la plus longue gagne, même si l'animal est tout petit."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208",
+     "title": "Le jour et la nuit",
+     "instruction": "Relie chaque image au groupe auquel elle appartient.",
+     "core": "tri-en-sciences-k208",
+     "spare": true,
+     "together": "« Meunier, tu dors » : les bras tournent comme les ailes du moulin, lentement, puis vite, puis très lentement. Quand le moulin s'arrête, le meunier pose la tête sur ses mains, et la classe aussi.",
+     "script": {
+      "say": "« Est-ce que cela va avec le jour ou avec la nuit ? Dites le nom de l'image, puis reliez-la. »",
+      "first": "Demandez ce que l'on voit dans le ciel quand on joue dans la cour, puis quand on va se coucher. Nommez toutes les images et placez ensemble la première.",
+      "stuck": "Demandez à l'élève : « Quand est-ce qu'on le voit dehors : à la récréation, ou quand tu dors ? » Il répond, puis il relie."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-10",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-10",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 10",
+   "metaTitle": "Séance de remplacement français GS : semaine 10",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 10 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244",
+     "title": "Graphisme : lignes droites et zigzags",
+     "instruction": "Repasse chaque ligne avec ton crayon. Pars du point orange et suis la flèche.",
+     "core": "graphisme-animaux-k244",
+     "spare": true,
+     "together": "Le monde à l'envers : vous dites « grand », les élèves se font tout petits ; « lent », ils marchent vite sur place ; « bruyant », plus un son. Demandez ensuite le mot : « Le contraire de grand, c'est… » Un élève devient le meneur.",
+     "script": {
+      "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
+      "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
+      "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910",
+     "title": "Comptines et rimes : quel mot rime ?",
+     "instruction": "Dis la comptine de trois façons. Puis entoure l’image qui rime.",
+     "core": "mots-qui-riment-k910",
+     "hard": "mots-qui-riment-difficile-k910-11",
+     "easy": "mots-qui-riment-facile-k910-6",
+     "script": {
+      "say": "« Je dis la comptine et vous la répétez : tout bas, puis normalement, puis en frappant. Ensuite, entourez l'image dont le nom rime. »",
+      "first": "Dites deux vers en marquant bien la fin. « Quels mots finissent pareil ? » Si la classe connaît la comptine, laissez-la la dire. Faites la première rime ensemble.",
+      "stuck": "Dites le mot de la comptine, puis le nom de chaque image, l'un après l'autre. L'élève lève le pouce quand la fin est pareille."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:book-parts",
+     "type": "K-925",
+     "title": "Le livre : couverture, titre, auteur, pages",
+     "instruction": "Que montre le trait orange ? Entoure l’image qui répond.",
+     "core": "vocabulaire-en-images-k925",
+     "hard": "vocabulaire-en-images-difficile-k925-11",
+     "easy": "vocabulaire-en-images-facile-k925-6",
+     "script": {
+      "say": "« C'est trois fois le même livre, mais le trait orange n'est pas au même endroit. Écoutez la question et entourez la bonne image. »",
+      "first": "Prenez un album de la classe et montrez la couverture, le titre, le dos et une page. Les élèves disent les mots avec vous. Lisez la première question et répondez ensemble.",
+      "stuck": "Laissez l'élève tenir l'album et montrer ce que l'on cherche. Il retrouve ensuite le même endroit sur la fiche."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210",
+     "title": "Transports sur terre, sur l'eau et dans l'air",
+     "instruction": "Relie chaque véhicule à l'endroit où il se déplace.",
+     "core": "tri-en-sciences-k210-2",
+     "spare": true,
+     "together": "Le bonhomme de neige : debout, bien droits, les élèves sont des bonshommes de neige. Le soleil arrive : la tête penche, les bras tombent, le dos s'arrondit, et chacun fond jusqu'au sol. On écoute le silence, puis on se relève un par un.",
+     "script": {
+      "say": "« Dites le nom de chaque véhicule. Roule-t-il sur la terre, va-t-il sur l’eau, ou vole-t-il dans l’air ? Reliez-le à la bonne boîte. »",
+      "first": "Lisez les noms des boîtes à la classe. Demandez à un élève comment il est déjà venu à l’école ou parti en voyage. Placez ensuite le premier véhicule.",
+      "stuck": "Relisez les mots des boîtes. L’élève prend une couleur par boîte et cherche d’abord tout ce qui vole."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-11",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-11",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 11",
+   "metaTitle": "Séance de remplacement français GS : semaine 11",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 11 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "title": "Classe par catégorie",
+     "instruction": "Relie chaque image au groupe auquel elle appartient.",
+     "core": "vocabulaire-en-images-k235",
+     "spare": true,
+     "together": "Ça rime ? Dites « bateau, gâteau » : la fin sonne pareil, les bras se lèvent. Dites « lapin, vélo » : les bras se croisent. Continuez avec « souris, radis », « chat, loup », « ballon, melon », puis cherchez ensemble un mot qui rime avec « chapeau ».",
+     "script": {
+      "say": "« Dites le nom de chaque image. À quel groupe appartient-elle ? Tracez un trait de l’image à la boîte de son groupe. »",
+      "first": "Lisez les noms des boîtes : les élèves ne peuvent pas encore les lire seuls. Placez la première image ensemble et demandez : « Comment le sais-tu ? »",
+      "stuck": "Relisez les noms des groupes à l’élève. Il cherche d’abord toutes les images d’un même groupe, avec une seule couleur de crayon."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-352",
+     "title": "Les rimes en maternelle : ça rime ou pas ?",
+     "instruction": "Dis les deux mots à voix haute. S'ils riment, entoure la coche. S'ils ne riment pas, entoure la croix.",
+     "core": "mots-qui-riment-k352-2-eau",
+     "hard": "mots-qui-riment-difficile-k352-14-eau",
+     "easy": "mots-qui-riment-facile-k352-11-eau",
+     "script": {
+      "say": "« Dites les deux mots et écoutez la fin. Si la fin est la même, ils riment : entourez la coche. Sinon, entourez la croix. »",
+      "first": "Dites « matin, jardin », puis « matin, cheval ». La classe lève la main quand ça rime. Faites la première case ensemble.",
+      "stuck": "Dites les deux mots à l’élève en appuyant sur la fin. Il répète seulement la fin des deux mots et compare."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:left-to-right",
+     "type": "K-917",
+     "title": "De gauche à droite : le chemin de l’écriture",
+     "instruction": "Quel est le chemin sur deux lignes ? Entoure la bonne image.",
+     "core": "connaissance-des-lettres-k917",
+     "hard": "connaissance-des-lettres-difficile-k917-11",
+     "easy": "connaissance-des-lettres-facile-k917-6",
+     "script": {
+      "say": "« Quand on écrit en français, on suit toujours le même chemin. Quelle image le montre ? Entourez-la. »",
+      "first": "Écrivez au tableau une phrase sur deux lignes et suivez-la du doigt. Au bout de la première ligne : « Et maintenant, où va mon doigt ? » Un élève montre.",
+      "stuck": "L'élève suit chaque flèche avec le doigt, en partant du point. Il compare avec la phrase du tableau."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205",
+     "title": "Les bébés animaux",
+     "instruction": "Relie chaque animal adulte à son petit.",
+     "core": "associations-en-sciences-k205",
+     "spare": true,
+     "together": "« Au clair de la lune » : chantez le premier couplet assis, à mi-voix, en mimant la plume, la chandelle et la porte. Demandez ce que cherche celui qui chante. Une dernière fois, bouche fermée.",
+     "script": {
+      "say": "« À gauche, il y a des animaux adultes. À droite, des petits. Trouvez le petit de chaque animal et reliez-les. »",
+      "first": "Nommez les animaux de gauche. Demandez à la classe si elle connaît le nom du petit : le veau, l’agneau, le poulain… Reliez les deux premiers ensemble.",
+      "stuck": "Certains petits ne ressemblent pas à leurs parents. L’élève relie d’abord ceux dont il est sûr ; il regarde ensuite ceux qui restent."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-12",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-12",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 12",
+   "metaTitle": "Séance de remplacement français GS : semaine 12",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 12 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "title": "Compte les syllabes",
+     "instruction": "Écris combien de syllabes tu entends dans chaque mot.",
+     "core": "conscience-phonologique-k233-3",
+     "spare": true,
+     "together": "Le monde à l'envers : vous dites « grand », les élèves se font tout petits ; « lent », ils marchent vite sur place ; « bruyant », plus un son. Demandez ensuite le mot : « Le contraire de grand, c'est… » Un élève devient le meneur.",
+     "script": {
+      "say": "« Dites le mot de chaque image tout bas en frappant dans vos mains. Combien de fois avez-vous frappé ? Écrivez ce nombre dans la case. »",
+      "first": "Frappez ensemble deux prénoms de la classe, un court et un long, et comptez sur les doigts. Dites les mots de la première ligne d’images, puis faites la première case avec la classe.",
+      "stuck": "L’élève pose la main sous son menton : elle descend à chaque syllabe. S’il ne sait pas le nom d’une image, dites-le-lui ; l’exercice porte sur les syllabes, pas sur le vocabulaire."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-who-where",
+     "type": "K-742",
+     "title": "Qui, où, quoi ? J’écoute une histoire",
+     "instruction": "Écoute l’histoire. Sur chaque ligne, entoure l’image qui répond.",
+     "core": "lecture-comprehension-k742-2",
+     "hard": "lecture-comprehension-difficile-k742-12",
+     "easy": "lecture-comprehension-facile-k742-7",
+     "script": {
+      "say": "« J'ai une histoire à vous lire. Écoutez jusqu'au bout. Ensuite, à chaque question, vous entourez une image. »",
+      "first": "Lisez l'histoire de la page de l'enseignant une première fois sans montrer les images. Demandez seulement : « De qui ça parle ? » Relisez-la, puis posez les questions une par une.",
+      "stuck": "Relisez la phrase qui donne la réponse, pas toute l'histoire. L'élève montre l'image avec le doigt avant de l'entourer."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:same-syllable",
+     "type": "K-111",
+     "title": "La même syllabe : au début ou à la fin",
+     "instruction": "Dis le mot. Quel mot finit pareil ? Entoure son image.",
+     "core": "decouper-les-mots-en-syllabes-k111-2",
+     "hard": "decouper-les-mots-en-syllabes-difficile-k111-12",
+     "easy": "decouper-les-mots-en-syllabes-facile-k111-7",
+     "script": {
+      "say": "« Dites le mot de la première image. Un autre mot a la même syllabe, au même endroit. Entourez son image. »",
+      "first": "Le titre dit s’il faut écouter le début ou la fin des mots : dites-le à la classe. Nommez les images de la première ligne et frappez-les, puis cherchez ensemble.",
+      "stuck": "L’élève dit seulement la syllabe demandée du premier mot, puis il la cherche dans chacun des autres mots."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "title": "Les métiers et leurs outils",
+     "instruction": "Relie chaque personne à l'outil qu'elle utilise.",
+     "core": "associations-en-sciences-k213-2",
+     "spare": true,
+     "together": "Le message : une phrase de cinq mots fait le tour du banc, de bouche à oreille. Le dernier la dit tout haut. A-t-elle changé en route ? On en rit, puis on recommence dans l'autre sens.",
+     "script": {
+      "say": "« Que fait cette personne dans son métier ? De quoi a-t-elle besoin ? Reliez chaque personne à l’objet qu’elle utilise. »",
+      "first": "Nommez les métiers et les objets avec la classe. Pour la première personne, demandez : « Que fait-elle avec cet objet ? »",
+      "stuck": "L’élève mime le métier : le geste lui donne souvent l’objet."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-13",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-13",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 13",
+   "metaTitle": "Séance de remplacement français GS : semaine 13",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 13 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244",
+     "title": "Graphisme : lignes droites et zigzags",
+     "instruction": "Repasse chaque ligne avec ton crayon. Pars du point orange et suis la flèche.",
+     "core": "graphisme-cuisine-nb-k244-2",
+     "spare": true,
+     "together": "La couverture : montrez un album de la classe sans l'ouvrir. Qui voit-on ? Que pourrait-il arriver ? Écoutez trois idées, puis lisez jusqu'au premier problème. Qui avait trouvé ? Gardez la suite pour un autre moment de la journée.",
+     "script": {
+      "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
+      "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
+      "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-that-repeats",
+     "type": "K-112",
+     "title": "Le conte qui grandit : qui arrive ensuite ?",
+     "instruction": "Écoute le conte. Écris 1, 2, 3 et 4 sous les animaux. Ajoute un animal.",
+     "core": "images-sequentielles-k112",
+     "hard": "images-sequentielles-difficile-k112-11",
+     "easy": "images-sequentielles-facile-k112-6",
+     "script": {
+      "say": "« Écoutez le conte. Un animal arrive, puis un autre. Écrivez 1, 2, 3 et 4 sous les animaux, dans l'ordre où ils arrivent. »",
+      "first": "Lisez le conte ; à chaque retour de la même phrase, la classe la dit avec vous. Demandez : « Qui arrive en premier ? » Écrivez 1 ensemble.",
+      "stuck": "Relisez jusqu'au premier animal et arrêtez-vous. L'élève met un jeton sur l'image, puis vous continuez. Il écrit les nombres à la fin."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:how-many-words",
+     "type": "K-911",
+     "title": "Combien de mots ? Un jeton pour chaque mot",
+     "instruction": "Écoute la phrase. Colorie un rond pour chaque mot, même pour les petits.",
+     "core": "conscience-phonologique-k911-3",
+     "hard": "conscience-phonologique-difficile-k911-13",
+     "easy": "conscience-phonologique-facile-k911-8",
+     "script": {
+      "say": "« Je lis une phrase. Vous coloriez un rond pour chaque mot, même pour les tout petits. »",
+      "first": "Donnez sept jetons à chacun. Dites « La porte grince » normalement, puis mot par mot : un jeton avance pour chaque mot. « Trois mots : la, porte, grince. » Les phrases à lire sont sur la page de l'enseignant.",
+      "stuck": "L'élève avance ses jetons en répétant la phrase avec vous, puis il colorie autant de ronds. S'il compte les syllabes, redites le mot entier : « éléphant, c'est un seul mot »."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208",
+     "title": "Le jour et la nuit",
+     "instruction": "Relie chaque image au groupe auquel elle appartient.",
+     "core": "tri-en-sciences-k208-2",
+     "spare": true,
+     "together": "« Au clair de la lune » : chantez le premier couplet assis, à mi-voix, en mimant la plume, la chandelle et la porte. Demandez ce que cherche celui qui chante. Une dernière fois, bouche fermée.",
+     "script": {
+      "say": "« Est-ce que cela va avec le jour ou avec la nuit ? Dites le nom de l'image, puis reliez-la. »",
+      "first": "Demandez ce que l'on voit dans le ciel quand on joue dans la cour, puis quand on va se coucher. Nommez toutes les images et placez ensemble la première.",
+      "stuck": "Demandez à l'élève : « Quand est-ce qu'on le voit dehors : à la récréation, ou quand tu dors ? » Il répond, puis il relie."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-14",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-14",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 14",
+   "metaTitle": "Séance de remplacement français GS : semaine 14",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 14 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "title": "Classe par catégorie",
+     "instruction": "Relie chaque image au groupe auquel elle appartient.",
+     "core": "vocabulaire-en-images-k235-2",
+     "spare": true,
+     "together": "Les visages : sans parler, montrez la joie, la colère, la peur, la surprise. La classe nomme ce qu'elle voit, puis le montre à son tour. Cherchez un personnage d'album qui a ressenti cela : que lui était-il arrivé ?",
+     "script": {
+      "say": "« Dites le nom de chaque image. À quel groupe appartient-elle ? Tracez un trait de l’image à la boîte de son groupe. »",
+      "first": "Lisez les noms des boîtes : les élèves ne peuvent pas encore les lire seuls. Placez la première image ensemble et demandez : « Comment le sais-tu ? »",
+      "stuck": "Relisez les noms des groupes à l’élève. Il cherche d’abord toutes les images d’un même groupe, avec une seule couleur de crayon."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-or-different-words",
+     "type": "K-914",
+     "title": "Pareil ou pas pareil ? J’écoute deux mots",
+     "instruction": "Écoute bien : est-ce le même mot ou un mot presque pareil ? Colorie le rond.",
+     "core": "conscience-phonologique-k914",
+     "hard": "conscience-phonologique-difficile-k914-11",
+     "easy": "conscience-phonologique-facile-k914-6",
+     "script": {
+      "say": "« Je dis deux mots. Est-ce le même mot deux fois, ou deux mots presque pareils ? Coloriez le rond. »",
+      "first": "Tournez-vous de profil ou cachez votre bouche. Dites « fer, verre », puis « fer, fer ». La classe lève le pouce si c'est pareil. Les mots à dire sont sur la page de l'enseignant.",
+      "stuck": "Redites les deux mots plus lentement, bouche visible cette fois. L'élève les répète, puis décide."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379",
+     "title": "Images séquentielles : remets l'histoire dans l'ordre",
+     "instruction": "Regarde ce qui change dans chaque histoire, puis écris les numéros dans les cases pour remettre les images dans l'ordre.",
+     "core": "images-sequentielles-k379",
+     "hard": "images-sequentielles-difficile-k379-12",
+     "easy": "images-sequentielles-facile-k379-7",
+     "script": {
+      "say": "« Les images d’une histoire sont mélangées. Regardez ce qui change de l’une à l’autre. Écrivez 1 sous la première, puis 2, puis 3… jusqu’à la fin. »",
+      "first": "Faites raconter la première histoire à voix haute : « Qu’est-ce qui se passe d’abord ? Et ensuite ? » On n’écrit les numéros qu’une fois l’histoire racontée.",
+      "stuck": "L’élève cherche d’abord le tout début et la toute fin. Il place ensuite ce qui se passe entre les deux."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-206",
+     "title": "Ce qui vole",
+     "instruction": "Relie chaque image au groupe auquel elle appartient.",
+     "core": "tri-en-sciences-k206",
+     "spare": true,
+     "together": "« Aujourd'hui, j'ai aimé… » Commencez vous-même, puis trois ou quatre élèves finissent la phrase. Les autres lèvent la main s'ils ont aimé cela aussi. Celui qui ne parle pas montre l'objet, la fiche ou le coin.",
+     "script": {
+      "say": "« Est-ce que cela vole ? Dites le nom de l'image et reliez-la à son groupe. »",
+      "first": "Jouez à « pigeon vole » : la classe lève la main quand la chose vole. Nommez ensuite les images de la page.",
+      "stuck": "L'élève dit une phrase entière : « L'avion vole », « La table ne vole pas ». Il relie après."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-15",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-15",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 15",
+   "metaTitle": "Séance de remplacement français GS : semaine 15",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 15 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "title": "Compte les syllabes",
+     "instruction": "Écris combien de syllabes tu entends dans chaque mot.",
+     "core": "conscience-phonologique-k233-4",
+     "spare": true,
+     "together": "La couverture : montrez un album de la classe sans l'ouvrir. Qui voit-on ? Que pourrait-il arriver ? Écoutez trois idées, puis lisez jusqu'au premier problème. Qui avait trouvé ? Gardez la suite pour un autre moment de la journée.",
+     "script": {
+      "say": "« Dites le mot de chaque image tout bas en frappant dans vos mains. Combien de fois avez-vous frappé ? Écrivez ce nombre dans la case. »",
+      "first": "Frappez ensemble deux prénoms de la classe, un court et un long, et comptez sur les doigts. Dites les mots de la première ligne d’images, puis faites la première case avec la classe.",
+      "stuck": "L’élève pose la main sous son menton : elle descend à chaque syllabe. S’il ne sait pas le nom d’une image, dites-le-lui ; l’exercice porte sur les syllabes, pas sur le vocabulaire."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:character-feelings",
+     "type": "K-113",
+     "title": "Que ressent l’enfant ? Que veut-il ?",
+     "instruction": "Écoute. Que ressent l’enfant de l’histoire ? Colorie le rond.",
+     "core": "les-emotions-k113",
+     "hard": "les-emotions-difficile-k113-11",
+     "easy": "les-emotions-facile-k113-6",
+     "script": {
+      "say": "« J'ai une petite histoire à lire. Comment se sent l'enfant ? Coloriez le rond sous le bon visage. »",
+      "first": "Nommez les émotions dessinées sur la fiche et montrez-les avec votre visage. La classe les refait. Lisez la première histoire et demandez : « Qu'est-ce qui lui arrive ? Alors, comment se sent-il ? »",
+      "stuck": "L'élève fait lui-même le visage. Relisez ce qui est arrivé à l'enfant. S'il donne un autre sentiment et l'explique bien, dites-lui que cela peut arriver aussi, puis cherchez celui de l'histoire."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-115",
+     "title": "Un mot, trois écritures : je le reconnais",
+     "instruction": "Regarde le mot en script. Entoure le même mot en cursive.",
+     "core": "connaissance-des-lettres-k115",
+     "hard": "connaissance-des-lettres-difficile-k115-11",
+     "easy": "connaissance-des-lettres-facile-k115-6",
+     "script": {
+      "say": "« Je lis le mot modèle, vous le répétez. Où est-il écrit en cursive ? Entourez-le. »",
+      "first": "Écrivez un mot au tableau en scripte, puis en cursive. Comparez : la première lettre, la dernière, les lettres qui montent. Faites la première ligne de la même façon.",
+      "stuck": "L'élève compare seulement la première lettre, puis la dernière. Montrez-lui dans la classe l'affichage des lettres en plusieurs écritures."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205",
+     "title": "Les bébés animaux",
+     "instruction": "Relie chaque animal adulte à son petit.",
+     "core": "associations-en-sciences-k205-2",
+     "spare": true,
+     "together": "Le message : une phrase de cinq mots fait le tour du banc, de bouche à oreille. Le dernier la dit tout haut. A-t-elle changé en route ? On en rit, puis on recommence dans l'autre sens.",
+     "script": {
+      "say": "« À gauche, il y a des animaux adultes. À droite, des petits. Trouvez le petit de chaque animal et reliez-les. »",
+      "first": "Nommez les animaux de gauche. Demandez à la classe si elle connaît le nom du petit : le veau, l’agneau, le poulain… Reliez les deux premiers ensemble.",
+      "stuck": "Certains petits ne ressemblent pas à leurs parents. L’élève relie d’abord ceux dont il est sûr ; il regarde ensuite ceux qui restent."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-16",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-16",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 16",
+   "metaTitle": "Séance de remplacement français GS : semaine 16",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 16 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245",
+     "title": "Graphisme : vagues et ponts",
+     "instruction": "Repasse chaque ligne avec ton crayon. Pars du point orange et suis la flèche.",
+     "core": "graphisme-fruits-k245",
+     "spare": true,
+     "together": "Les visages : sans parler, montrez la joie, la colère, la peur, la surprise. La classe nomme ce qu'elle voit, puis le montre à son tour. Cherchez un personnage d'album qui a ressenti cela : que lui était-il arrivé ?",
+     "script": {
+      "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
+      "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
+      "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-or-different-words",
+     "type": "K-914",
+     "title": "Pareil ou pas pareil ? J’écoute deux mots",
+     "instruction": "Écoute bien : est-ce le même mot ou un mot presque pareil ? Colorie le rond.",
+     "core": "conscience-phonologique-k914-2",
+     "hard": "conscience-phonologique-difficile-k914-12",
+     "easy": "conscience-phonologique-facile-k914-7",
+     "script": {
+      "say": "« Je dis deux mots. Est-ce le même mot deux fois, ou deux mots presque pareils ? Coloriez le rond. »",
+      "first": "Tournez-vous de profil ou cachez votre bouche. Dites « fer, verre », puis « fer, fer ». La classe lève le pouce si c'est pareil. Les mots à dire sont sur la page de l'enseignant.",
+      "stuck": "Redites les deux mots plus lentement, bouche visible cette fois. L'élève les répète, puis décide."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:book-parts",
+     "type": "K-925",
+     "title": "Le livre : couverture, titre, auteur, pages",
+     "instruction": "Que montre le trait orange ? Entoure l’image qui répond.",
+     "core": "vocabulaire-en-images-k925-2",
+     "hard": "vocabulaire-en-images-difficile-k925-12",
+     "easy": "vocabulaire-en-images-facile-k925-7",
+     "script": {
+      "say": "« C'est trois fois le même livre, mais le trait orange n'est pas au même endroit. Écoutez la question et entourez la bonne image. »",
+      "first": "Prenez un album de la classe et montrez la couverture, le titre, le dos et une page. Les élèves disent les mots avec vous. Lisez la première question et répondez ensemble.",
+      "stuck": "Laissez l'élève tenir l'album et montrer ce que l'on cherche. Il retrouve ensuite le même endroit sur la fiche."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "title": "Les métiers et leurs outils",
+     "instruction": "Relie chaque personne à l'outil qu'elle utilise.",
+     "core": "associations-en-sciences-k213-3",
+     "spare": true,
+     "together": "Le dessin dans le dos : par deux, l'un trace du doigt un rond, une croix ou une vague dans le dos de l'autre, qui devine. On change après trois dessins. Celui qui n'en a pas envie trace dans sa propre main.",
+     "script": {
+      "say": "« Que fait cette personne dans son métier ? De quoi a-t-elle besoin ? Reliez chaque personne à l’objet qu’elle utilise. »",
+      "first": "Nommez les métiers et les objets avec la classe. Pour la première personne, demandez : « Que fait-elle avec cet objet ? »",
+      "stuck": "L’élève mime le métier : le geste lui donne souvent l’objet."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-17",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-17",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 17",
+   "metaTitle": "Séance de remplacement français GS : semaine 17",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 17 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-232",
+     "title": "Les rimes",
+     "instruction": "Relie chaque image à celle qui rime avec elle.",
+     "core": "conscience-phonologique-k232",
+     "spare": true,
+     "together": "Ça rime ? Dites « bateau, gâteau » : la fin sonne pareil, les bras se lèvent. Dites « lapin, vélo » : les bras se croisent. Continuez avec « souris, radis », « chat, loup », « ballon, melon », puis cherchez ensemble un mot qui rime avec « chapeau ».",
+     "script": {
+      "say": "« Dites le nom de chaque image. Reliez les deux images dont les noms finissent pareil : ils riment. »",
+      "first": "Nommez toutes les images avec la classe. Prenez la première à gauche et essayez-la avec chaque image de droite, à voix haute, jusqu’à trouver la rime.",
+      "stuck": "L’élève garde le premier mot en tête et le redit devant chaque image de droite. Il relie d’abord les paires dont il est sûr."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:character-feelings",
+     "type": "K-113",
+     "title": "Que ressent l’enfant ? Que veut-il ?",
+     "instruction": "Écoute. Que ressent l’enfant de l’histoire ? Colorie le rond.",
+     "core": "les-emotions-k113-2",
+     "hard": "les-emotions-difficile-k113-12",
+     "easy": "les-emotions-facile-k113-7",
+     "script": {
+      "say": "« J'ai une petite histoire à lire. Comment se sent l'enfant ? Coloriez le rond sous le bon visage. »",
+      "first": "Nommez les émotions dessinées sur la fiche et montrez-les avec votre visage. La classe les refait. Lisez la première histoire et demandez : « Qu'est-ce qui lui arrive ? Alors, comment se sent-il ? »",
+      "stuck": "L'élève fait lui-même le visage. Relisez ce qui est arrivé à l'enfant. S'il donne un autre sentiment et l'explique bien, dites-lui que cela peut arriver aussi, puis cherchez celui de l'histoire."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "G1-726",
+     "title": "b, d, p, q : je ne les confonds plus",
+     "instruction": "Sur chaque ligne, entoure les trois lettres pareilles à la lettre bleue.",
+     "core": "connaissance-des-lettres-g1726",
+     "hard": "connaissance-des-lettres-difficile-g1726-11",
+     "easy": "connaissance-des-lettres-facile-g1726-6",
+     "script": {
+      "say": "« Quatre lettres se ressemblent : b, d, p et q. Regardez la lettre du début de la ligne et entourez les trois lettres pareilles. »",
+      "first": "Écrivez b, d, p, q au tableau. Montrez où est la barre et où est le rond. Tracez-les en l’air avec la classe, puis faites la première ligne.",
+      "stuck": "L’élève repasse avec le doigt la lettre du début, puis compare : la barre monte ou descend ? le rond est de quel côté ?"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208",
+     "title": "Le jour et la nuit",
+     "instruction": "Relie chaque image au groupe auquel elle appartient.",
+     "core": "tri-en-sciences-k208-3",
+     "spare": true,
+     "together": "« Aujourd'hui, j'ai aimé… » Commencez vous-même, puis trois ou quatre élèves finissent la phrase. Les autres lèvent la main s'ils ont aimé cela aussi. Celui qui ne parle pas montre l'objet, la fiche ou le coin.",
+     "script": {
+      "say": "« Est-ce que cela va avec le jour ou avec la nuit ? Dites le nom de l'image, puis reliez-la. »",
+      "first": "Demandez ce que l'on voit dans le ciel quand on joue dans la cour, puis quand on va se coucher. Nommez toutes les images et placez ensemble la première.",
+      "stuck": "Demandez à l'élève : « Quand est-ce qu'on le voit dehors : à la récréation, ou quand tu dors ? » Il répond, puis il relie."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-18",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-18",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 18",
+   "metaTitle": "Séance de remplacement français GS : semaine 18",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 18 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "title": "Compte les syllabes",
+     "instruction": "Écris combien de syllabes tu entends dans chaque mot.",
+     "core": "conscience-phonologique-k233-5",
+     "spare": true,
+     "together": "Avant, pendant, après : dites « Je vais fermer la porte », fermez-la en disant « Je ferme la porte », revenez : « J'ai fermé la porte. » Un élève choisit une action, la fait et dit les trois phrases ; la classe l'aide.",
+     "script": {
+      "say": "« Dites le mot de chaque image tout bas en frappant dans vos mains. Combien de fois avez-vous frappé ? Écrivez ce nombre dans la case. »",
+      "first": "Frappez ensemble deux prénoms de la classe, un court et un long, et comptez sur les doigts. Dites les mots de la première ligne d’images, puis faites la première case avec la classe.",
+      "stuck": "L’élève pose la main sous son menton : elle descend à chaque syllabe. S’il ne sait pas le nom d’une image, dites-le-lui ; l’exercice porte sur les syllabes, pas sur le vocabulaire."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910",
+     "title": "Comptines et rimes : quel mot rime ?",
+     "instruction": "Dis la comptine de trois façons. Puis entoure l’image qui rime.",
+     "core": "mots-qui-riment-k910-2",
+     "hard": "mots-qui-riment-difficile-k910-12",
+     "easy": "mots-qui-riment-facile-k910-7",
+     "script": {
+      "say": "« Je dis la comptine et vous la répétez : tout bas, puis normalement, puis en frappant. Ensuite, entourez l'image dont le nom rime. »",
+      "first": "Dites deux vers en marquant bien la fin. « Quels mots finissent pareil ? » Si la classe connaît la comptine, laissez-la la dire. Faites la première rime ensemble.",
+      "stuck": "Dites le mot de la comptine, puis le nom de chaque image, l'un après l'autre. L'élève lève le pouce quand la fin est pareille."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-who-where",
+     "type": "K-742",
+     "title": "Qui, où, quoi ? J’écoute une histoire",
+     "instruction": "Écoute l’histoire. Sur chaque ligne, entoure l’image qui répond.",
+     "core": "lecture-comprehension-k742-3",
+     "hard": "lecture-comprehension-difficile-k742-13",
+     "easy": "lecture-comprehension-facile-k742-8",
+     "script": {
+      "say": "« J'ai une histoire à vous lire. Écoutez jusqu'au bout. Ensuite, à chaque question, vous entourez une image. »",
+      "first": "Lisez l'histoire de la page de l'enseignant une première fois sans montrer les images. Demandez seulement : « De qui ça parle ? » Relisez-la, puis posez les questions une par une.",
+      "stuck": "Relisez la phrase qui donne la réponse, pas toute l'histoire. L'élève montre l'image avec le doigt avant de l'entourer."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309",
+     "title": "Points à relier de a à t",
+     "instruction": "Suis les lettres, de a à t, pas les nombres.",
+     "core": "points-a-relier-k309",
+     "spare": true,
+     "together": "« Promenons-nous dans les bois » : vous êtes le loup et vous vous habillez très lentement, les chaussettes, la chemise, les bottes. À la fin, le loup a sommeil : il bâille, s'assoit, et toute la classe s'endort avec lui.",
+     "script": {
+      "say": "« Suivez les lettres dans l’ordre de l’alphabet. Tracez un trait d’un point au suivant et regardez le dessin apparaître. »",
+      "first": "Récitez l’alphabet ensemble en montrant l’affiche de la classe. Cherchez tous le a sur la feuille, puis tracez le trait jusqu’au b.",
+      "stuck": "L’élève récite l’alphabet depuis a tout bas et s’arrête à la lettre qu’il cherche. L’alphabet peut rester sous ses yeux."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-19",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-19",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 19",
+   "metaTitle": "Séance de remplacement français GS : semaine 19",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 19 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245",
+     "title": "Graphisme : vagues et ponts",
+     "instruction": "Repasse chaque ligne avec ton crayon. Pars du point orange et suis la flèche.",
+     "core": "graphisme-education-nb-k245-2",
+     "spare": true,
+     "together": "« Une souris verte » : dites la comptine une fois ensemble, puis en chuchotant, puis en marchant sur place. Arrêtez-vous juste avant la fin d'un vers : la classe dit le mot qui manque. Quels mots sonnent pareil ? Queue et messieurs.",
+     "script": {
+      "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
+      "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
+      "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:say-what-i-did",
+     "type": "K-118",
+     "title": "Je vais faire, je fais, j’ai fait",
+     "instruction": "Écoute l’enfant. Est-ce avant, pendant ou après ? Entoure l’image.",
+     "core": "conjugaison-au-present-k118",
+     "hard": "conjugaison-au-present-difficile-k118-11",
+     "easy": "conjugaison-au-present-facile-k118-6",
+     "script": {
+      "say": "« Écoutez l'enfant. Est-ce avant, pendant ou après ? Entourez l'image. »",
+      "first": "Allez vers la porte : « Je vais ouvrir la porte. » Ouvrez : « J'ouvre la porte. » Revenez : « J'ai ouvert la porte. » La classe dit quand c'était. Lisez ensuite la première phrase de la fiche.",
+      "stuck": "L'élève joue les trois moments : il va boire, il boit, il a bu. Relisez la phrase, il montre le moment."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-115",
+     "title": "Un mot, trois écritures : je le reconnais",
+     "instruction": "Regarde le mot en script. Entoure le même mot en cursive.",
+     "core": "connaissance-des-lettres-k115-2",
+     "hard": "connaissance-des-lettres-difficile-k115-12",
+     "easy": "connaissance-des-lettres-facile-k115-7",
+     "script": {
+      "say": "« Je lis le mot modèle, vous le répétez. Où est-il écrit en cursive ? Entourez-le. »",
+      "first": "Écrivez un mot au tableau en scripte, puis en cursive. Comparez : la première lettre, la dernière, les lettres qui montent. Faites la première ligne de la même façon.",
+      "stuck": "L'élève compare seulement la première lettre, puis la dernière. Montrez-lui dans la classe l'affichage des lettres en plusieurs écritures."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "title": "Envole-toi vers la lune de A à Z",
+     "instruction": "Aide la fusée à voler jusqu'à la lune. À chaque croisement, va vers la pierre avec la lettre suivante de l'alphabet.",
+     "core": "jeux-de-labyrinthe-k409",
+     "spare": true,
+     "together": "Le dessin dans le dos : par deux, l'un trace du doigt un rond, une croix ou une vague dans le dos de l'autre, qui devine. On change après trois dessins. Celui qui n'en a pas envie trace dans sa propre main.",
+     "script": {
+      "say": "« Dans ce labyrinthe, on avance avec l’alphabet. Partez de A, cherchez B, puis C. À chaque croisement, prenez le chemin de la lettre suivante. »",
+      "first": "Lisez la consigne et montrez le départ, puis le A. Dites ensemble A, B, C et suivez ce début avec le doigt. Au croisement, demandez : « Quelle lettre vient après ? »",
+      "stuck": "L’élève récite l’alphabet depuis A pour trouver la lettre suivante. L’affiche de la classe peut l’aider. S’il est bloqué, il revient au dernier croisement."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-20",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-20",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 20",
+   "metaTitle": "Séance de remplacement français GS : semaine 20",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 20 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229",
+     "title": "Trouve la lettre",
+     "instruction": "Entoure chaque lettre identique à celle de la case.",
+     "core": "connaissance-des-lettres-k229-2",
+     "spare": true,
+     "together": "Le même début : dites « moto » en allongeant le premier son, mmm. Quels autres mots commencent ainsi ? Main, mouton, maman, et peut-être un prénom de la classe. Recommencez avec fff : feu, fée, fourmi. On écoute, on n'écrit rien.",
+     "script": {
+      "say": "« Regardez la lettre de la case. Cherchez la même sur chaque ligne et entourez-la chaque fois que vous la voyez. »",
+      "first": "Dites le nom de la lettre et tracez-la au tableau. Cherchez ensemble dans la première ligne, en suivant avec le doigt de gauche à droite.",
+      "stuck": "L’élève pose une règle sous la ligne et compare chaque lettre avec le modèle. Il fait une ligne à la fois."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:say-when",
+     "type": "K-119",
+     "title": "Hier, aujourd’hui, demain : j’écoute le verbe",
+     "instruction": "Écoute le verbe. Est-ce hier, aujourd’hui ou demain ? Colorie le rond.",
+     "core": "conjugaison-au-present-k119",
+     "hard": "conjugaison-au-present-difficile-k119-11",
+     "easy": "conjugaison-au-present-facile-k119-6",
+     "script": {
+      "say": "« J'ai des phrases à lire. Le verbe vous dit quand : hier, aujourd'hui ou demain. Coloriez le rond. »",
+      "first": "Dites « Hier, j'ai mangé une pomme », puis « Demain, je vais manger une poire ». Montrez derrière vous pour hier, devant vous pour demain. La classe refait le geste.",
+      "stuck": "Relisez la phrase ; l'élève fait le geste avant de colorier. Il peut aussi essayer de dire « hier » devant : est-ce que ça sonne juste ?"
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:same-or-different-words",
+     "type": "K-914",
+     "title": "Pareil ou pas pareil ? J’écoute deux mots",
+     "instruction": "Écoute bien : est-ce le même mot ou un mot presque pareil ? Colorie le rond.",
+     "core": "conscience-phonologique-k914-3",
+     "hard": "conscience-phonologique-difficile-k914-13",
+     "easy": "conscience-phonologique-facile-k914-8",
+     "script": {
+      "say": "« Je dis deux mots. Est-ce le même mot deux fois, ou deux mots presque pareils ? Coloriez le rond. »",
+      "first": "Tournez-vous de profil ou cachez votre bouche. Dites « fer, verre », puis « fer, fer ». La classe lève le pouce si c'est pareil. Les mots à dire sont sur la page de l'enseignant.",
+      "stuck": "Redites les deux mots plus lentement, bouche visible cette fois. L'élève les répète, puis décide."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309",
+     "title": "Points à relier de a à t",
+     "instruction": "Suis les lettres, de a à t, pas les nombres.",
+     "core": "points-a-relier-k309-2",
+     "spare": true,
+     "together": "Le film de la matinée : les yeux fermés, chacun revoit ce qu'il a fait depuis son arrivée, le manteau, le regroupement, l'atelier. Deux élèves racontent ensuite, dans l'ordre. La classe ajoute ce qui a été oublié.",
+     "script": {
+      "say": "« Suivez les lettres dans l’ordre de l’alphabet. Tracez un trait d’un point au suivant et regardez le dessin apparaître. »",
+      "first": "Récitez l’alphabet ensemble en montrant l’affiche de la classe. Cherchez tous le a sur la feuille, puis tracez le trait jusqu’au b.",
+      "stuck": "L’élève récite l’alphabet depuis a tout bas et s’arrête à la lettre qu’il cherche. L’alphabet peut rester sous ses yeux."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-21",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-21",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 21",
+   "metaTitle": "Séance de remplacement français GS : semaine 21",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 21 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-232",
+     "title": "Les rimes",
+     "instruction": "Relie chaque image à celle qui rime avec elle.",
+     "core": "conscience-phonologique-k232-2",
+     "spare": true,
+     "together": "Avant, pendant, après : dites « Je vais fermer la porte », fermez-la en disant « Je ferme la porte », revenez : « J'ai fermé la porte. » Un élève choisit une action, la fait et dit les trois phrases ; la classe l'aide.",
+     "script": {
+      "say": "« Dites le nom de chaque image. Reliez les deux images dont les noms finissent pareil : ils riment. »",
+      "first": "Nommez toutes les images avec la classe. Prenez la première à gauche et essayez-la avec chaque image de droite, à voix haute, jusqu’à trouver la rime.",
+      "stuck": "L’élève garde le premier mot en tête et le redit devant chaque image de droite. Il relie d’abord les paires dont il est sûr."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:say-who",
+     "type": "K-120",
+     "title": "Il, elle, ils, elles : qui fait quoi ?",
+     "instruction": "Écoute la phrase. Une ou deux personnes ? Entoure la bonne image.",
+     "core": "pronoms-personnels-sujets-k120",
+     "hard": "pronoms-personnels-sujets-difficile-k120-11",
+     "easy": "pronoms-personnels-sujets-facile-k120-6",
+     "script": {
+      "say": "« Qui fait l'action ? Écoutez « il », « elle », « ils » ou « elles » et entourez la bonne image. »",
+      "first": "Montrez un garçon qui s'est levé : « Il saute. » Puis deux filles : « Elles sautent. » Demandez à la classe ce qui a changé. Lisez la première phrase de la fiche.",
+      "stuck": "Demandez deux choses, l'une après l'autre : « Une personne ou plusieurs ? » puis « Un garçon ou une fille ? ». Certaines langues n'ont qu'un mot pour il et elle : redites la phrase sans vous presser."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:beginning-sounds",
+     "type": "K-535",
+     "title": "Le même son au début ?",
+     "instruction": "Dis le nom des deux images. Si leurs noms commencent par le même son, entoure la coche. Sinon, entoure la croix.",
+     "core": "sons-initiaux-k535-2",
+     "hard": "sons-initiaux-difficile-k535-12",
+     "easy": "sons-initiaux-facile-k535-7",
+     "script": {
+      "say": "« Dites les deux mots et écoutez le tout début. Si c’est le même son, entourez la coche. Si ce n’est pas le même, entourez la croix. »",
+      "first": "Dites « farine, fumée » en faisant durer le début : fff. Demandez : « Est-ce que ma bouche fait la même chose ? » Puis « farine, lune ». Faites la première case ensemble.",
+      "stuck": "Dites vous-même les deux mots à l’élève en allongeant le premier son. Il regarde votre bouche avant de répondre."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "title": "Le chemin de la maison",
+     "instruction": "Repasse tous les pointillés pour finir le jardin, du soleil et du nuage jusqu'au chemin et au lapin.",
+     "core": "dessins-a-repasser-k418-7",
+     "spare": true,
+     "together": "« Promenons-nous dans les bois » : vous êtes le loup et vous vous habillez très lentement, les chaussettes, la chemise, les bottes. À la fin, le loup a sommeil : il bâille, s'assoit, et toute la classe s'endort avec lui.",
+     "script": {
+      "say": "« Le dessin n'est pas fini. Repassez tous les pointillés, un morceau après l'autre. »",
+      "first": "Lisez le titre de la page et cherchez ensemble tout ce que l'on reconnaît déjà dans les pointillés. Montrez dans l'air comment on suit une ligne qui tourne.",
+      "stuck": "L'élève termine un dessin avant d'en commencer un autre. Il choisit lui-même par lequel il continue."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-22",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-22",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 22",
+   "metaTitle": "Séance de remplacement français GS : semaine 22",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 22 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-234",
+     "title": "Classe par syllabes",
+     "instruction": "Relie chaque image à son nombre de syllabes.",
+     "core": "conscience-phonologique-k234",
+     "spare": true,
+     "together": "Qui est-ce ? Décrivez les vêtements d'un élève, et seulement les vêtements : « Cet enfant porte un pull rouge avec une poche. » La classe trouve. Un élève décrit à son tour, avec des phrases entières : la couleur, les boutons, la capuche.",
+     "script": {
+      "say": "« Frappez le nom de l'image. Une, deux ou trois syllabes ? Reliez l'image à ce nombre. »",
+      "first": "Dessinez au tableau un, deux et trois points. Frappez « mur », « ballon », « pantalon » et montrez chaque fois les points. Nommez toutes les images avant de commencer.",
+      "stuck": "L'élève prépare un, deux ou trois jetons pour le mot, puis il cherche le même nombre sur la fiche avant de tracer son trait."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:articles",
+     "type": "K-288",
+     "title": "Le ou la, un ou une : entoure l'article",
+     "instruction": "Dis le nom de l'image à voix haute. Entoure l'article qui se place devant ce nom.",
+     "core": "le-ou-la-animaux-k288",
+     "easy": "le-ou-la-facile-choses-qui-volent-k288",
+     "script": {
+      "say": "« Dites le nom de l'image. Quel petit mot met-on devant ? Entourez-le. »",
+      "first": "Dites « le ballon », puis « la ballon » : la classe corrige. Nommez toutes les images avec leur article, d'une voix calme, puis faites la première ensemble.",
+      "stuck": "Dites les deux façons à l'élève et laissez-le choisir à l'oreille. S'il débute en français, donnez la réponse et faites-lui répéter : c'est ainsi qu'il l'apprendra."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-115",
+     "title": "Un mot, trois écritures : je le reconnais",
+     "instruction": "Regarde le mot en script. Entoure le même mot en cursive.",
+     "core": "connaissance-des-lettres-k115-3",
+     "hard": "connaissance-des-lettres-difficile-k115-13",
+     "easy": "connaissance-des-lettres-facile-k115-8",
+     "script": {
+      "say": "« Je lis le mot modèle, vous le répétez. Où est-il écrit en cursive ? Entourez-le. »",
+      "first": "Écrivez un mot au tableau en scripte, puis en cursive. Comparez : la première lettre, la dernière, les lettres qui montent. Faites la première ligne de la même façon.",
+      "stuck": "L'élève compare seulement la première lettre, puis la dernière. Montrez-lui dans la classe l'affichage des lettres en plusieurs écritures."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207",
+     "title": "Vêtements d'été et d'hiver",
+     "instruction": "Relie chaque vêtement au bon groupe.",
+     "core": "tri-en-sciences-k207",
+     "spare": true,
+     "together": "« À la claire fontaine » : chantez-la à la classe, sans rien demander. Au deuxième couplet, les élèves reprennent avec vous « Il y a longtemps que je t'aime, jamais je ne t'oublierai ». Finissez bouche fermée.",
+     "script": {
+      "say": "« Quand a-t-on besoin de cela : en été ou en hiver ? Reliez chaque image à la bonne saison. »",
+      "first": "Lisez les mots des boîtes. Demandez comment les élèves sont habillés aujourd’hui et pourquoi. Placez la première image ensemble.",
+      "stuck": "Demandez à l’élève : « Quand tu mets cela, est-ce que tu as chaud ou froid dehors ? »"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-23",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-23",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 23",
+   "metaTitle": "Séance de remplacement français GS : semaine 23",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 23 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229",
+     "title": "Trouve la lettre",
+     "instruction": "Entoure chaque lettre identique à celle de la case.",
+     "core": "connaissance-des-lettres-k229-3",
+     "spare": true,
+     "together": "Le même début : dites « moto » en allongeant le premier son, mmm. Quels autres mots commencent ainsi ? Main, mouton, maman, et peut-être un prénom de la classe. Recommencez avec fff : feu, fée, fourmi. On écoute, on n'écrit rien.",
+     "script": {
+      "say": "« Regardez la lettre de la case. Cherchez la même sur chaque ligne et entourez-la chaque fois que vous la voyez. »",
+      "first": "Dites le nom de la lettre et tracez-la au tableau. Cherchez ensemble dans la première ligne, en suivant avec le doigt de gauche à droite.",
+      "stuck": "L’élève pose une règle sous la ligne et compare chaque lettre avec le modèle. Il fait une ligne à la fois."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:describe-and-say-more",
+     "type": "K-928",
+     "title": "Devinettes : je décris, les autres devinent",
+     "instruction": "Écoute tous les indices et vérifie-les. Entoure la réponse.",
+     "core": "devine-le-mot-k928",
+     "hard": "devine-le-mot-difficile-k928-11",
+     "easy": "devine-le-mot-facile-k928-6",
+     "script": {
+      "say": "« J'ai des devinettes à lire. Écoutez tous les indices avant de choisir. Entourez la réponse. »",
+      "first": "Jouez avec un objet de la classe : « C'est rond, ça roule, on le lance. » La classe attend le dernier indice pour répondre. Lisez ensuite la première devinette.",
+      "stuck": "Relisez un indice à la fois. L'élève barre légèrement l'image qui ne va pas. Celle qui reste est la réponse."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-352",
+     "title": "Les rimes en maternelle : ça rime ou pas ?",
+     "instruction": "Dis les deux mots à voix haute. S'ils riment, entoure la coche. S'ils ne riment pas, entoure la croix.",
+     "core": "mots-qui-riment-k352-3-eau",
+     "hard": "mots-qui-riment-difficile-k352-15-eau",
+     "easy": "mots-qui-riment-facile-k352-8-eau",
+     "script": {
+      "say": "« Dites les deux mots et écoutez la fin. Si la fin est la même, ils riment : entourez la coche. Sinon, entourez la croix. »",
+      "first": "Dites « matin, jardin », puis « matin, cheval ». La classe lève la main quand ça rime. Faites la première case ensemble.",
+      "stuck": "Dites les deux mots à l’élève en appuyant sur la fin. Il répète seulement la fin des deux mots et compare."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Rentre à la maison à la nage, de a à z",
+     "instruction": "Aide le poisson-clown à nager jusqu'au corail. À chaque croisement, va vers la bulle avec la minuscule suivante.",
+     "core": "jeux-de-labyrinthe-k410",
+     "spare": true,
+     "together": "Le film de la matinée : les yeux fermés, chacun revoit ce qu'il a fait depuis son arrivée, le manteau, le regroupement, l'atelier. Deux élèves racontent ensuite, dans l'ordre. La classe ajoute ce qui a été oublié.",
+     "script": {
+      "say": "« Suivez le chemin de l'alphabet. À chaque croisement, cherchez la lettre qui vient après et avancez jusqu'à elle. »",
+      "first": "Récitez l'alphabet ensemble. Les lettres de la page sont des minuscules : montrez-les sur la frise. Trouvez le départ, puis la première lettre.",
+      "stuck": "Écrivez a, b, c, d au tableau, en minuscules. L'élève pose le doigt dessus et compare avec les lettres du chemin."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-24",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-24",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 24",
+   "metaTitle": "Séance de remplacement français GS : semaine 24",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 24 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-246",
+     "title": "Graphisme : boucles et spirales",
+     "instruction": "Repasse chaque ligne avec ton crayon. Pars du point orange et suis la flèche.",
+     "core": "graphisme-vehicules-k246",
+     "spare": true,
+     "together": "Les objets des contes : « J'ai une galette et un petit pot de beurre. » « J'ai construit ma maison en paille. » « J'ai un balai et un chapeau pointu. » Les élèves nomment le personnage, puis le jouent : sa façon de marcher, sa voix, un geste.",
+     "script": {
+      "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
+      "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
+      "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:digraphs-k",
+     "type": "K-378",
+     "title": "Sons complexes en maternelle : trier « ou » et « on »",
+     "instruction": "Dis le nom de chaque image et relie-la par un trait au son que tu entends.",
+     "core": "sons-complexes-k378",
+     "hard": "sons-complexes-difficile-k378-17",
+     "easy": "sons-complexes-facile-k378-9",
+     "script": {
+      "say": "« Dites le nom de chaque image. Quel son entendez-vous ? Tracez un trait de l’image jusqu’à ce son. »",
+      "first": "Lisez les deux sons écrits sur la feuille et dites un mot de la classe pour chacun. Nommez toutes les images, puis faites la première ensemble.",
+      "stuck": "L’élève dit le mot, puis chacun des deux sons, puis encore le mot. Dites le mot lentement avec lui s’il hésite."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:make-the-sentence-longer",
+     "type": "K-937",
+     "title": "Parce que, pour, quand : j’allonge ma phrase",
+     "instruction": "Écoute le début de la phrase. Quelle image finit bien la phrase ? Entoure-la.",
+     "core": "mots-interrogatifs-k937",
+     "hard": "mots-interrogatifs-difficile-k937-11",
+     "easy": "mots-interrogatifs-facile-k937-6",
+     "script": {
+      "say": "« Je commence une phrase. Quelle image la finit bien ? Entourez-la et dites la phrase entière. »",
+      "first": "Dites : « Je mets mon manteau parce que… » Écoutez plusieurs fins. Toutes celles qui ont du sens sont bonnes. Lisez le premier début de la fiche.",
+      "stuck": "Dites la phrase avec chaque image. L'élève garde celle qui a du sens, puis il redit tout, du début à la fin."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309",
+     "title": "Points à relier de a à t",
+     "instruction": "Suis les lettres, de a à t, pas les nombres.",
+     "core": "points-a-relier-k309-3",
+     "spare": true,
+     "together": "La fin du conte : lisez ou racontez un conte de la classe jusqu'à l'avant-dernière page. Chacun dit à son voisin comment il le finirait. Lisez la fin. Une autre fin était-elle aussi belle ?",
+     "script": {
+      "say": "« Suivez les lettres dans l’ordre de l’alphabet. Tracez un trait d’un point au suivant et regardez le dessin apparaître. »",
+      "first": "Récitez l’alphabet ensemble en montrant l’affiche de la classe. Cherchez tous le a sur la feuille, puis tracez le trait jusqu’au b.",
+      "stuck": "L’élève récite l’alphabet depuis a tout bas et s’arrête à la lettre qu’il cherche. L’alphabet peut rester sous ses yeux."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-25",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-25",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 25",
+   "metaTitle": "Séance de remplacement français GS : semaine 25",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 25 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-258",
+     "title": "Mes premières lettres : A B C D",
+     "instruction": "Repasse chaque lettre, puis essaie de l'écrire au bout de la ligne. Pars du point orange et suis les flèches.",
+     "core": "ecriture-des-lettres-k258",
+     "spare": true,
+     "together": "Qui est-ce ? Décrivez les vêtements d'un élève, et seulement les vêtements : « Cet enfant porte un pull rouge avec une poche. » La classe trouve. Un élève décrit à son tour, avec des phrases entières : la couleur, les boutons, la capuche.",
+     "script": {
+      "say": "« Repassez la lettre en partant du point orange. Suivez les flèches. Au bout de la ligne, essayez de l'écrire seul. »",
+      "first": "Tracez la lettre au tableau en disant chaque trait : où il commence, où il va. La classe la trace dans l'air, puis sur la table avec le doigt.",
+      "stuck": "L'élève repasse deux fois avec le doigt. Il choisit ensuite la plus belle lettre de sa ligne et n'en refait qu'une."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:tale-characters",
+     "type": "K-121",
+     "title": "Personnages de contes : qui est-ce ?",
+     "instruction": "Regarde l’objet et écoute la question. Entoure le personnage.",
+     "core": "vocabulaire-en-images-k121",
+     "hard": "vocabulaire-en-images-difficile-k121-11",
+     "easy": "vocabulaire-en-images-facile-k121-6",
+     "script": {
+      "say": "« Un objet, une question : quel personnage de conte est-ce ? Entourez-le. »",
+      "first": "Demandez quels personnages de contes la classe connaît. Donnez un indice sur l'un d'eux : « Elle perd sa pantoufle au bal. » Lisez la première question.",
+      "stuck": "Redites l'indice et ajoutez-en un : ce qu'il mange, où il habite. Si l'élève ne connaît pas le conte, un camarade le raconte en deux phrases."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:beginning-sounds",
+     "type": "K-535",
+     "title": "Le même son au début ?",
+     "instruction": "Dis le nom des deux images. Si leurs noms commencent par le même son, entoure la coche. Sinon, entoure la croix.",
+     "core": "sons-initiaux-k535-3",
+     "hard": "sons-initiaux-difficile-k535-13",
+     "easy": "sons-initiaux-facile-k535-8",
+     "script": {
+      "say": "« Dites les deux mots et écoutez le tout début. Si c’est le même son, entourez la coche. Si ce n’est pas le même, entourez la croix. »",
+      "first": "Dites « farine, fumée » en faisant durer le début : fff. Demandez : « Est-ce que ma bouche fait la même chose ? » Puis « farine, lune ». Faites la première case ensemble.",
+      "stuck": "Dites vous-même les deux mots à l’élève en allongeant le premier son. Il regarde votre bouche avant de répondre."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207",
+     "title": "Vêtements d'été et d'hiver",
+     "instruction": "Relie chaque vêtement au bon groupe.",
+     "core": "tri-en-sciences-k207-2",
+     "spare": true,
+     "together": "« À la claire fontaine » : chantez-la à la classe, sans rien demander. Au deuxième couplet, les élèves reprennent avec vous « Il y a longtemps que je t'aime, jamais je ne t'oublierai ». Finissez bouche fermée.",
+     "script": {
+      "say": "« Quand a-t-on besoin de cela : en été ou en hiver ? Reliez chaque image à la bonne saison. »",
+      "first": "Lisez les mots des boîtes. Demandez comment les élèves sont habillés aujourd’hui et pourquoi. Placez la première image ensemble.",
+      "stuck": "Demandez à l’élève : « Quand tu mets cela, est-ce que tu as chaud ou froid dehors ? »"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-26",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-26",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 26",
+   "metaTitle": "Séance de remplacement français GS : semaine 26",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 26 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-234",
+     "title": "Classe par syllabes",
+     "instruction": "Relie chaque image à son nombre de syllabes.",
+     "core": "conscience-phonologique-k234-2",
+     "spare": true,
+     "together": "Le robot : parlez son après son, « ch… a », « r… ou », « v… é… l… o ». La classe colle les sons et dit le mot. Allez de plus en plus lentement. Un élève devient le robot ; soufflez-lui un mot court à l'oreille.",
+     "script": {
+      "say": "« Frappez le nom de l'image. Une, deux ou trois syllabes ? Reliez l'image à ce nombre. »",
+      "first": "Dessinez au tableau un, deux et trois points. Frappez « mur », « ballon », « pantalon » et montrez chaque fois les points. Nommez toutes les images avant de commencer.",
+      "stuck": "L'élève prépare un, deux ou trois jetons pour le mot, puis il cherche le même nombre sur la fiche avant de tracer son trait."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:predict-and-find-clues",
+     "type": "K-940",
+     "title": "Que va-t-il se passer ? Je cherche les indices",
+     "instruction": "Écoute le début et cherche les indices. Entoure la suite de l’histoire.",
+     "core": "images-sequentielles-k940",
+     "hard": "images-sequentielles-difficile-k940-11",
+     "easy": "images-sequentielles-facile-k940-6",
+     "script": {
+      "say": "« Écoutez le début de l'histoire. Que va-t-il se passer ? Cherchez les indices et entourez la suite. »",
+      "first": "Prenez une craie et tournez-vous vers le tableau : « Que vais-je faire ? À quoi le voyez-vous ? » Lisez le premier début, puis demandez l'indice avant la réponse.",
+      "stuck": "Relisez la phrase qui contient l'indice. L'élève dit « parce que… » pour chaque image possible et garde la plus sûre."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:digraphs-k",
+     "type": "K-378",
+     "title": "Sons complexes en maternelle : trier « ou » et « on »",
+     "instruction": "Dis le nom de chaque image et relie-la par un trait au son que tu entends.",
+     "core": "sons-complexes-k378-2",
+     "hard": "sons-complexes-difficile-k378-18",
+     "easy": "sons-complexes-facile-k378-10",
+     "script": {
+      "say": "« Dites le nom de chaque image. Quel son entendez-vous ? Tracez un trait de l’image jusqu’à ce son. »",
+      "first": "Lisez les deux sons écrits sur la feuille et dites un mot de la classe pour chacun. Nommez toutes les images, puis faites la première ensemble.",
+      "stuck": "L’élève dit le mot, puis chacun des deux sons, puis encore le mot. Dites le mot lentement avec lui s’il hésite."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Rentre à la maison à la nage, de a à z",
+     "instruction": "Aide le poisson-clown à nager jusqu'au corail. À chaque croisement, va vers la bulle avec la minuscule suivante.",
+     "core": "jeux-de-labyrinthe-k410-5",
+     "spare": true,
+     "together": "« Sur le pont d'Avignon » : les musiciens font comme ça, les jardiniers font comme ça ; les élèves inventent les gestes sans quitter leur place. Le dernier métier est celui de veilleur de nuit : on marche sur la pointe des pieds et l'on s'assoit.",
+     "script": {
+      "say": "« Suivez le chemin de l'alphabet. À chaque croisement, cherchez la lettre qui vient après et avancez jusqu'à elle. »",
+      "first": "Récitez l'alphabet ensemble. Les lettres de la page sont des minuscules : montrez-les sur la frise. Trouvez le départ, puis la première lettre.",
+      "stuck": "Écrivez a, b, c, d au tableau, en minuscules. L'élève pose le doigt dessus et compare avec les lettres du chemin."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-27",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-27",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 27",
+   "metaTitle": "Séance de remplacement français GS : semaine 27",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 27 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-222",
+     "title": "Majuscules et minuscules",
+     "instruction": "Relie chaque lettre majuscule à sa minuscule.",
+     "core": "connaissance-des-lettres-k222",
+     "spare": true,
+     "together": "Les objets des contes : « J'ai une galette et un petit pot de beurre. » « J'ai construit ma maison en paille. » « J'ai un balai et un chapeau pointu. » Les élèves nomment le personnage, puis le jouent : sa façon de marcher, sa voix, un geste.",
+     "script": {
+      "say": "« À gauche, il y a les lettres majuscules. À droite, les mêmes lettres en minuscules, mais dans le désordre. Reliez chaque majuscule à sa minuscule. »",
+      "first": "Écrivez au tableau trois majuscules et leurs minuscules mélangées. Un élève vient les relier en disant le nom de la lettre. Faites ensuite la première ensemble.",
+      "stuck": "L’élève relie d’abord les lettres qui se ressemblent dans les deux écritures. Il cherche les autres sur l’alphabet de la classe."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:retell-beginning-middle-end",
+     "type": "K-941",
+     "title": "Les Trois Petits Cochons : je raconte",
+     "instruction": "Écoute le conte. Écris 1, 2, 3 et 4 sous les images et raconte.",
+     "core": "images-sequentielles-k941-2",
+     "hard": "images-sequentielles-difficile-k941-12",
+     "easy": "images-sequentielles-facile-k941-7",
+     "script": {
+      "say": "« Vous connaissez peut-être ce conte. Écoutez-le, puis écrivez 1, 2, 3 et 4 sous les images. À la fin, vous le raconterez. »",
+      "first": "Demandez à la classe ce qu'elle sait du conte, puis lisez le texte de la page de l'enseignant. Cherchez ensemble l'image du début et écrivez 1.",
+      "stuck": "L'élève pose le doigt sur chaque image pendant que vous relisez. Il écrit ensuite les nombres. Pour raconter, donnez-lui le premier mot : « Il était une fois… »"
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-352",
+     "title": "Les rimes en maternelle : ça rime ou pas ?",
+     "instruction": "Dis les deux mots à voix haute. S'ils riment, entoure la coche. S'ils ne riment pas, entoure la croix.",
+     "core": "mots-qui-riment-k352-4-eau",
+     "hard": "mots-qui-riment-difficile-k352-16-eau",
+     "easy": "mots-qui-riment-facile-k352-9-eau",
+     "script": {
+      "say": "« Dites les deux mots et écoutez la fin. Si la fin est la même, ils riment : entourez la coche. Sinon, entourez la croix. »",
+      "first": "Dites « matin, jardin », puis « matin, cheval ». La classe lève la main quand ça rime. Faites la première case ensemble.",
+      "stuck": "Dites les deux mots à l’élève en appuyant sur la fin. Il répète seulement la fin des deux mots et compare."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211",
+     "title": "Chaud et froid",
+     "instruction": "Relie chaque image au groupe auquel elle appartient.",
+     "core": "tri-en-sciences-k211",
+     "spare": true,
+     "together": "La fin du conte : lisez ou racontez un conte de la classe jusqu'à l'avant-dernière page. Chacun dit à son voisin comment il le finirait. Lisez la fin. Une autre fin était-elle aussi belle ?",
+     "script": {
+      "say": "« Est-ce chaud ou froid ? Dites le nom de l'image et reliez-la à son groupe. »",
+      "first": "Demandez une chose très froide et une chose très chaude. La classe fait semblant de les toucher. Nommez ensuite les images.",
+      "stuck": "L'élève imagine sa main dessus : la retire-t-il parce que cela brûle, ou parce que c'est glacé ?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-28",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-28",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 28",
+   "metaTitle": "Séance de remplacement français GS : semaine 28",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 28 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229",
+     "title": "Trouve la lettre",
+     "instruction": "Entoure chaque lettre identique à celle de la case.",
+     "core": "connaissance-des-lettres-k229-4",
+     "spare": true,
+     "together": "Les écrits de la classe : « Comment savoir quel jour on est, qui distribue les gobelets, ce que l'on mange à midi ? » Un élève va montrer l'affichage qui répond, un autre explique. Cachez ensuite le calendrier : que ne sait-on plus ?",
+     "script": {
+      "say": "« Regardez la lettre de la case. Cherchez la même sur chaque ligne et entourez-la chaque fois que vous la voyez. »",
+      "first": "Dites le nom de la lettre et tracez-la au tableau. Cherchez ensemble dans la première ligne, en suivant avec le doigt de gauche à droite.",
+      "stuck": "L’élève pose une règle sous la ligne et compare chaque lettre avec le modèle. Il fait une ligne à la fois."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:characters-in-a-play",
+     "type": "K-944",
+     "title": "Qui parle ? Je joue le conte en marionnettes",
+     "instruction": "Écoute la phrase. Qui parle ? Colorie le rond sous le personnage.",
+     "core": "appariement-k944",
+     "hard": "appariement-difficile-k944-11",
+     "easy": "appariement-facile-k944-6",
+     "script": {
+      "say": "« Je dis une phrase du conte. Qui parle ? Coloriez le rond sous ce personnage. »",
+      "first": "Racontez le conte en quelques phrases, ou faites-le raconter. Lisez ensuite la première réplique d'une voix neutre : une grosse voix donnerait la réponse. C'est la classe qui la rejoue avec la bonne voix.",
+      "stuck": "L'élève répète la phrase avec la voix du personnage qu'il choisit. Est-ce que ce personnage dirait cela ?"
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:beginning-sounds",
+     "type": "K-535",
+     "title": "Le même son au début ?",
+     "instruction": "Dis le nom des deux images. Si leurs noms commencent par le même son, entoure la coche. Sinon, entoure la croix.",
+     "core": "sons-initiaux-k535-4",
+     "hard": "sons-initiaux-difficile-k535-14",
+     "easy": "sons-initiaux-facile-k535-9",
+     "script": {
+      "say": "« Dites les deux mots et écoutez le tout début. Si c’est le même son, entourez la coche. Si ce n’est pas le même, entourez la croix. »",
+      "first": "Dites « farine, fumée » en faisant durer le début : fff. Demandez : « Est-ce que ma bouche fait la même chose ? » Puis « farine, lune ». Faites la première case ensemble.",
+      "stuck": "Dites vous-même les deux mots à l’élève en allongeant le premier son. Il regarde votre bouche avant de répondre."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "title": "Le chemin de la maison",
+     "instruction": "Repasse tous les pointillés pour finir le jardin, du soleil et du nuage jusqu'au chemin et au lapin.",
+     "core": "dessins-a-repasser-k418-8",
+     "spare": true,
+     "together": "« Sur le pont d'Avignon » : les musiciens font comme ça, les jardiniers font comme ça ; les élèves inventent les gestes sans quitter leur place. Le dernier métier est celui de veilleur de nuit : on marche sur la pointe des pieds et l'on s'assoit.",
+     "script": {
+      "say": "« Le dessin n'est pas fini. Repassez tous les pointillés, un morceau après l'autre. »",
+      "first": "Lisez le titre de la page et cherchez ensemble tout ce que l'on reconnaît déjà dans les pointillés. Montrez dans l'air comment on suit une ligne qui tourne.",
+      "stuck": "L'élève termine un dessin avant d'en commencer un autre. Il choisit lui-même par lequel il continue."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-29",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-29",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 29",
+   "metaTitle": "Séance de remplacement français GS : semaine 29",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 29 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "title": "Lettres manquantes",
+     "instruction": "Écris les lettres manquantes pour compléter l'alphabet.",
+     "core": "connaissance-des-lettres-k223-2",
+     "spare": true,
+     "together": "Le robot : parlez son après son, « ch… a », « r… ou », « v… é… l… o ». La classe colle les sons et dit le mot. Allez de plus en plus lentement. Un élève devient le robot ; soufflez-lui un mot court à l'oreille.",
+     "script": {
+      "say": "« Il manque des lettres dans l’alphabet. Récitez-le tout bas en suivant du doigt, et écrivez les lettres qui manquent. »",
+      "first": "Récitez l’alphabet ensemble. Écrivez au tableau a, b, une case vide, d. « Quelle lettre manque ? » Faites ensuite la première case de la feuille.",
+      "stuck": "L’élève repart de la lettre a, ou d’un endroit qu’il connaît bien, et récite jusqu’à la case vide."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:push-the-sounds",
+     "type": "K-916",
+     "title": "Les sons dans les mots : un jeton par son",
+     "instruction": "Dis le mot. Où entends-tu le son ? Colorie le rond.",
+     "core": "boites-a-sons-k916",
+     "hard": "boites-a-sons-difficile-k916-11",
+     "easy": "boites-a-sons-facile-k916-6",
+     "script": {
+      "say": "« Dites le mot très lentement. Écoutez où est le son demandé et coloriez le rond. »",
+      "first": "Posez trois jetons. Dites « s-o-l » en poussant un jeton par son, puis rapprochez-les : « sol ». Demandez : « Où est le son o ? » Faites la première ligne de la même façon.",
+      "stuck": "Reprenez les jetons : l'élève les pousse pendant que vous parlez. Il montre ensuite celui du son cherché."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:compare-two-stories",
+     "type": "K-943",
+     "title": "Deux contes avec un loup : pareil, pas pareil",
+     "instruction": "Dans un conte, dans l’autre ou dans les deux ? Colorie le rond.",
+     "core": "trier-par-categories-k943",
+     "hard": "trier-par-categories-difficile-k943-11",
+     "easy": "trier-par-categories-facile-k943-6",
+     "script": {
+      "say": "« Deux contes, un loup dans chacun. Ce que je montre, est-ce dans le premier, dans le deuxième ou dans les deux ? Coloriez le rond. »",
+      "first": "Demandez à la classe de raconter les deux contes. Si l'un est oublié, lisez-le : les deux textes sont sur la page de l'enseignant. Faites la première ligne ensemble.",
+      "stuck": "Posez deux questions simples : « Est-ce que c'est dans le premier ? Et dans le deuxième ? » Deux fois oui : c'est dans les deux."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-412",
+     "title": "Les images qui commencent comme lion",
+     "instruction": "Dis le nom de chaque image. Marche seulement sur les images qui commencent par le même son que lion.",
+     "core": "jeux-de-labyrinthe-k412",
+     "spare": true,
+     "together": "Un mot de plus : montrez un objet de la classe. « Il est en bois. Il est lourd. Il est vieux. » Chaque élève qui trouve un mot nouveau et vrai se lève et va ranger une chose. On finit quand tout est en place.",
+     "script": {
+      "say": "« On marche seulement sur les images qui commencent par le même son que l'animal du départ. Dites chaque nom avant d'avancer. »",
+      "first": "Dites lentement le nom de l'animal du départ et faites entendre son début. Nommez toutes les images du labyrinthe avec la classe, puis choisissez la première ensemble.",
+      "stuck": "L'élève dit le nom de l'animal, puis celui de l'image, l'un après l'autre. Le début est-il le même ?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-30",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-30",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 30",
+   "metaTitle": "Séance de remplacement français GS : semaine 30",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 30 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-234",
+     "title": "Classe par syllabes",
+     "instruction": "Relie chaque image à son nombre de syllabes.",
+     "core": "conscience-phonologique-k234-3",
+     "spare": true,
+     "together": "La phrase en marche : « Le chat dort sur le lit. » Six élèves viennent, chacun est un mot et le dit quand vous touchez son épaule. Le mot « gros » veut entrer : où se place-t-il ? Recommencez avec une phrase inventée par la classe.",
+     "script": {
+      "say": "« Frappez le nom de l'image. Une, deux ou trois syllabes ? Reliez l'image à ce nombre. »",
+      "first": "Dessinez au tableau un, deux et trois points. Frappez « mur », « ballon », « pantalon » et montrez chaque fois les points. Nommez toutes les images avant de commencer.",
+      "stuck": "L'élève prépare un, deux ou trois jetons pour le mot, puis il cherche le même nombre sur la fiche avant de tracer son trait."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-reminds-me-of",
+     "type": "K-832",
+     "title": "Cette histoire me rappelle quelque chose",
+     "instruction": "L’enfant parle-t-il de sa vie ou d’un livre ? Colorie le rond.",
+     "core": "lecture-comprehension-k832",
+     "hard": "lecture-comprehension-difficile-k832-11",
+     "easy": "lecture-comprehension-facile-k832-6",
+     "script": {
+      "say": "« Un enfant parle. Est-ce qu'il raconte sa vie, ou ce qu'il y a dans un livre ? Coloriez le rond. »",
+      "first": "Dites « Moi aussi, j'ai eu peur du noir », puis « Dans le livre, l'ours a peur du noir ». La classe trouve la différence. Lisez l'histoire de la page de l'enseignant, puis ce que dit le premier enfant.",
+      "stuck": "Demandez : « Est-ce que cela lui est arrivé à lui ? » Relisez en montrant l'enfant ou le livre."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-115",
+     "title": "Un mot, trois écritures : je le reconnais",
+     "instruction": "Regarde le mot en script. Entoure le même mot en cursive.",
+     "core": "connaissance-des-lettres-k115-4",
+     "hard": "connaissance-des-lettres-difficile-k115-14",
+     "easy": "connaissance-des-lettres-facile-k115-9",
+     "script": {
+      "say": "« Je lis le mot modèle, vous le répétez. Où est-il écrit en cursive ? Entourez-le. »",
+      "first": "Écrivez un mot au tableau en scripte, puis en cursive. Comparez : la première lettre, la dernière, les lettres qui montent. Faites la première ligne de la même façon.",
+      "stuck": "L'élève compare seulement la première lettre, puis la dernière. Montrez-lui dans la classe l'affichage des lettres en plusieurs écritures."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211",
+     "title": "Chaud et froid",
+     "instruction": "Relie chaque image au groupe auquel elle appartient.",
+     "core": "tri-en-sciences-k211-2",
+     "spare": true,
+     "together": "« Meunier, tu dors » : les bras tournent comme les ailes du moulin, lentement, puis vite, puis très lentement. Quand le moulin s'arrête, le meunier pose la tête sur ses mains, et la classe aussi.",
+     "script": {
+      "say": "« Est-ce chaud ou froid ? Dites le nom de l'image et reliez-la à son groupe. »",
+      "first": "Demandez une chose très froide et une chose très chaude. La classe fait semblant de les toucher. Nommez ensuite les images.",
+      "stuck": "L'élève imagine sa main dessus : la retire-t-il parce que cela brûle, ou parce que c'est glacé ?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-31",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-31",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 31",
+   "metaTitle": "Séance de remplacement français GS : semaine 31",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 31 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "title": "Lettres manquantes",
+     "instruction": "Écris les lettres manquantes pour compléter l'alphabet.",
+     "core": "connaissance-des-lettres-k223-3",
+     "spare": true,
+     "together": "Les écrits de la classe : « Comment savoir quel jour on est, qui distribue les gobelets, ce que l'on mange à midi ? » Un élève va montrer l'affichage qui répond, un autre explique. Cachez ensuite le calendrier : que ne sait-on plus ?",
+     "script": {
+      "say": "« Il manque des lettres dans l’alphabet. Récitez-le tout bas en suivant du doigt, et écrivez les lettres qui manquent. »",
+      "first": "Récitez l’alphabet ensemble. Écrivez au tableau a, b, une case vide, d. « Quelle lettre manque ? » Faites ensuite la première case de la feuille.",
+      "stuck": "L’élève repart de la lettre a, ou d’un endroit qu’il connaît bien, et récite jusqu’à la case vide."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:class-tools",
+     "type": "K-123",
+     "title": "Les outils de la classe : je cherche la réponse",
+     "instruction": "Où trouves-tu la réponse ? Entoure le bon affichage.",
+     "core": "appariement-k123",
+     "hard": "appariement-difficile-k123-11",
+     "easy": "appariement-facile-k123-6",
+     "script": {
+      "say": "« Il nous faut une réponse. Dans quel affichage la trouve-t-on ? Entourez-le. »",
+      "first": "Demandez : « Quel jour sommes-nous ? Où puis-je regarder ? » Un élève vous montre l'affichage. Lisez la première question de la fiche.",
+      "stuck": "L'élève se lève et va voir l'affichage de la classe. Il revient et cherche celui qui lui ressemble sur la fiche."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:push-the-sounds",
+     "type": "K-916",
+     "title": "Les sons dans les mots : un jeton par son",
+     "instruction": "Dis le mot. Où entends-tu le son ? Colorie le rond.",
+     "core": "boites-a-sons-k916-2",
+     "hard": "boites-a-sons-difficile-k916-12",
+     "easy": "boites-a-sons-facile-k916-7",
+     "script": {
+      "say": "« Dites le mot très lentement. Écoutez où est le son demandé et coloriez le rond. »",
+      "first": "Posez trois jetons. Dites « s-o-l » en poussant un jeton par son, puis rapprochez-les : « sol ». Demandez : « Où est le son o ? » Faites la première ligne de la même façon.",
+      "stuck": "Reprenez les jetons : l'élève les pousse pendant que vous parlez. Il montre ensuite celui du son cherché."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-422",
+     "title": "Debout, couché, penché",
+     "instruction": "Repasse d'abord les traits qui descendent, puis ceux qui vont de côté, puis les traits penchés.",
+     "core": "dessins-a-repasser-k422-7",
+     "spare": true,
+     "together": "Merci : chacun pense à quelqu'un qui l'a aidé aujourd'hui et le lui dit : « Merci de m'avoir prêté la colle. » Commencez par la classe : « Merci de m'avoir montré où sont les crayons. »",
+     "script": {
+      "say": "« Repassez d'abord les traits qui descendent, puis ceux qui vont de côté, et à la fin les traits penchés. »",
+      "first": "Tracez au tableau un trait debout, un trait couché, un trait penché. Les élèves les font avec le bras tendu. Cherchez ensemble sur la page un trait de chaque sorte.",
+      "stuck": "L'élève prend une couleur par sorte de traits et termine les traits debout avant de changer de couleur."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-32",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-32",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 32",
+   "metaTitle": "Séance de remplacement français GS : semaine 32",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 32 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-234",
+     "title": "Classe par syllabes",
+     "instruction": "Relie chaque image à son nombre de syllabes.",
+     "core": "conscience-phonologique-k234-4",
+     "spare": true,
+     "together": "Au début ou à la fin ? On écoute le son sss. « Souris » : les mains sur la tête, il est au début. « Bus » : les mains sur les pieds, il est à la fin. Continuez avec « sapin », « ours », « sac », « tasse », puis avec lll : « lune », « bol », « poule ».",
+     "script": {
+      "say": "« Frappez le nom de l'image. Une, deux ou trois syllabes ? Reliez l'image à ce nombre. »",
+      "first": "Dessinez au tableau un, deux et trois points. Frappez « mur », « ballon », « pantalon » et montrez chaque fois les points. Nommez toutes les images avant de commencer.",
+      "stuck": "L'élève prépare un, deux ou trois jetons pour le mot, puis il cherche le même nombre sur la fiche avant de tracer son trait."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:segment-phonemes",
+     "type": "K-329",
+     "title": "Compte les sons",
+     "instruction": "Dis le nom de l'image lentement. Dessine un point dans la longue case pour chaque son entendu, puis écris le nombre de sons dans la petite case.",
+     "core": "boites-a-sons-autour-de-la-maison-k329",
+     "hard": "boites-a-sons-difficile-creatures-de-la-foret-k329",
+     "script": {
+      "say": "« Dites le mot lentement et écoutez tous ses sons. Dessinez un point pour chaque son. Comptez les points et écrivez le nombre dans la petite case. »",
+      "first": "Dites « vache » lentement : v, a, ch. Dessinez trois points au tableau. Précisez que « ch » s’écrit avec deux lettres, mais que l’on n’entend qu’un son. Faites la première case.",
+      "stuck": "L’élève pousse un jeton ou plie un doigt à chaque son. Dites le mot avec lui, sans ajouter de « e » après les consonnes."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:types-of-texts",
+     "type": "K-938",
+     "title": "Histoire, poésie ou documentaire ? J’écoute",
+     "instruction": "Écoute. Est-ce une histoire, une poésie ou un documentaire ? Colorie le rond.",
+     "core": "trier-par-categories-k938",
+     "hard": "trier-par-categories-difficile-k938-11",
+     "easy": "trier-par-categories-facile-k938-6",
+     "script": {
+      "say": "« J'ai plusieurs textes à lire. Est-ce une histoire, une poésie ou un documentaire ? Coloriez le rond. »",
+      "first": "Dites « La petite girafe avait mal au cou et ne voulait plus le dire », puis « La girafe est le plus haut des animaux ». La classe dit lequel raconte et lequel explique. Lisez le premier texte.",
+      "stuck": "Demandez : « Est-ce que ça raconte ? Est-ce que ça rime ? Est-ce que ça nous apprend quelque chose de vrai ? » Relisez le début du texte."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-412",
+     "title": "Les images qui commencent comme lion",
+     "instruction": "Dis le nom de chaque image. Marche seulement sur les images qui commencent par le même son que lion.",
+     "core": "jeux-de-labyrinthe-k412-4",
+     "spare": true,
+     "together": "Un mot de plus : montrez un objet de la classe. « Il est en bois. Il est lourd. Il est vieux. » Chaque élève qui trouve un mot nouveau et vrai se lève et va ranger une chose. On finit quand tout est en place.",
+     "script": {
+      "say": "« On marche seulement sur les images qui commencent par le même son que l'animal du départ. Dites chaque nom avant d'avancer. »",
+      "first": "Dites lentement le nom de l'animal du départ et faites entendre son début. Nommez toutes les images du labyrinthe avec la classe, puis choisissez la première ensemble.",
+      "stuck": "L'élève dit le nom de l'animal, puis celui de l'image, l'un après l'autre. Le début est-il le même ?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-33",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-33",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 33",
+   "metaTitle": "Séance de remplacement français GS : semaine 33",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 33 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-310",
+     "title": "Repasser les mots en capitales",
+     "instruction": "Repasse les capitales, puis écris.",
+     "core": "ecriture-des-mots-fruits-k310",
+     "spare": true,
+     "together": "Dictez-moi : la classe invente une phrase sur sa matinée. Écrivez-la au tableau, lentement, en disant chaque mot, puis relisez en suivant du doigt. « C'est bien ce que vous m'avez dit ? » On change un mot, on relit. Laissez la phrase pour l'enseignant de la classe.",
+     "script": {
+      "say": "« Je lis le mot, vous le répétez. Repassez les lettres, puis écrivez-le à côté. »",
+      "first": "Écrivez un mot de la fiche au tableau en capitales. Dites où commence chaque trait. La classe trace la première lettre dans l'air.",
+      "stuck": "L'élève repasse le mot et n'écrit que la première lettre seul. Il continue s'il le souhaite."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:text-layouts",
+     "type": "K-124",
+     "title": "Lettre, recette, conte : je les reconnais",
+     "instruction": "Regarde les trois écrits. Lequel va avec les indices ? Entoure-le.",
+     "core": "trier-par-categories-k124",
+     "hard": "trier-par-categories-difficile-k124-11",
+     "easy": "trier-par-categories-facile-k124-6",
+     "script": {
+      "say": "« Regardez trois écrits sans les lire. Lequel va avec les indices que je donne ? Entourez-le. »",
+      "first": "Dessinez au tableau une liste, puis quelques lignes avec une signature. « Où est la recette ? Où est la lettre ? À quoi le voyez-vous ? » Lisez les premiers indices.",
+      "stuck": "L'élève cherche un seul indice à la fois : la liste, la signature, le dessin. Il montre où il l'a vu."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:spoken-written-words",
+     "type": "K-918",
+     "title": "Un mot dit, un mot écrit : je suis avec le doigt",
+     "instruction": "Écoute la phrase et montre chaque mot. Colorie le rond du mot demandé.",
+     "core": "connaissance-des-lettres-k918",
+     "hard": "connaissance-des-lettres-difficile-k918-11",
+     "easy": "connaissance-des-lettres-facile-k918-6",
+     "script": {
+      "say": "« Je lis la phrase et votre doigt suit les mots. Coloriez le rond du mot que je demande. »",
+      "first": "Écrivez au tableau « La porte grince ». Lisez en montrant chaque mot, puis demandez : « Où est écrit porte ? » Lisez la première phrase de la fiche deux fois.",
+      "stuck": "Prenez le doigt de l'élève et relisez la phrase depuis le début, un mot, un pas. Arrêtez-vous sur le mot demandé."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211",
+     "title": "Chaud et froid",
+     "instruction": "Relie chaque image au groupe auquel elle appartient.",
+     "core": "tri-en-sciences-k211-3",
+     "spare": true,
+     "together": "Le livre choisi : chacun prend un livre au coin lecture et le regarde seul pendant cinq minutes. Deux élèves montrent ensuite leur image préférée et disent pourquoi. Les livres retournent à leur place.",
+     "script": {
+      "say": "« Est-ce chaud ou froid ? Dites le nom de l'image et reliez-la à son groupe. »",
+      "first": "Demandez une chose très froide et une chose très chaude. La classe fait semblant de les toucher. Nommez ensuite les images.",
+      "stuck": "L'élève imagine sa main dessus : la retire-t-il parce que cela brûle, ou parce que c'est glacé ?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-34",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-34",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 34",
+   "metaTitle": "Séance de remplacement français GS : semaine 34",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 34 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "title": "Lettres manquantes",
+     "instruction": "Écris les lettres manquantes pour compléter l'alphabet.",
+     "core": "connaissance-des-lettres-k223-4",
+     "spare": true,
+     "together": "Au début ou à la fin ? On écoute le son sss. « Souris » : les mains sur la tête, il est au début. « Bus » : les mains sur les pieds, il est à la fin. Continuez avec « sapin », « ours », « sac », « tasse », puis avec lll : « lune », « bol », « poule ».",
+     "script": {
+      "say": "« Il manque des lettres dans l’alphabet. Récitez-le tout bas en suivant du doigt, et écrivez les lettres qui manquent. »",
+      "first": "Récitez l’alphabet ensemble. Écrivez au tableau a, b, une case vide, d. « Quelle lettre manque ? » Faites ensuite la première case de la feuille.",
+      "stuck": "L’élève repart de la lettre a, ou d’un endroit qu’il connaît bien, et récite jusqu’à la case vide."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:numbered-steps-how-to",
+     "type": "K-947",
+     "title": "Je suis une recette, une étape après l’autre",
+     "instruction": "Mets les étapes dans l’ordre : écris 1, 2, 3 et 4.",
+     "core": "lecture-de-consignes-k947",
+     "hard": "lecture-de-consignes-difficile-k947-11",
+     "easy": "lecture-de-consignes-facile-k947-6",
+     "script": {
+      "say": "« Cette fiche dit quoi faire, une étape après l'autre. Retrouvez l'ordre et écrivez 1, 2, 3 et 4. »",
+      "first": "Demandez à la classe comment on met une chaussure et faites exactement ce qu'elle dit : on ne ferme pas la chaussure avant d'y mettre le pied. Trouvez ensemble la première étape de la fiche.",
+      "stuck": "L'élève cherche d'abord la première étape, puis la dernière. Il ne reste que le milieu à ranger."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-125",
+     "title": "J’écris moto, vélo, tulipe : les lettres mobiles",
+     "instruction": "Dis le mot. Remets les lettres dans l’ordre et écris-les.",
+     "core": "construction-de-mots-k125",
+     "hard": "construction-de-mots-difficile-k125-11",
+     "easy": "construction-de-mots-facile-k125-6",
+     "script": {
+      "say": "« Dites le mot lentement. Les lettres sont mélangées : remettez-les dans l'ordre et écrivez-les. »",
+      "first": "Écrivez au tableau d, o, d, o. Dites « dodo » en frappant : do, do. « Qu'est-ce que j'entends d'abord ? » Écrivez le mot avec l'aide de la classe.",
+      "stuck": "Dites une syllabe à la fois. L'élève cherche les lettres de ce morceau, les écrit et les barre dans la réserve."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-422",
+     "title": "Debout, couché, penché",
+     "instruction": "Repasse d'abord les traits qui descendent, puis ceux qui vont de côté, puis les traits penchés.",
+     "core": "dessins-a-repasser-k422-8",
+     "spare": true,
+     "together": "Merci : chacun pense à quelqu'un qui l'a aidé aujourd'hui et le lui dit : « Merci de m'avoir prêté la colle. » Commencez par la classe : « Merci de m'avoir montré où sont les crayons. »",
+     "script": {
+      "say": "« Repassez d'abord les traits qui descendent, puis ceux qui vont de côté, et à la fin les traits penchés. »",
+      "first": "Tracez au tableau un trait debout, un trait couché, un trait penché. Les élèves les font avec le bras tendu. Cherchez ensemble sur la page un trait de chaque sorte.",
+      "stuck": "L'élève prend une couleur par sorte de traits et termine les traits debout avant de changer de couleur."
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-35",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-35",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 35",
+   "metaTitle": "Séance de remplacement français GS : semaine 35",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 35 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-310",
+     "title": "Repasser les mots en capitales",
+     "instruction": "Repasse les capitales, puis écris.",
+     "core": "ecriture-des-mots-vetements-nb-k310-104",
+     "spare": true,
+     "together": "Dictez-moi : la classe invente une phrase sur sa matinée. Écrivez-la au tableau, lentement, en disant chaque mot, puis relisez en suivant du doigt. « C'est bien ce que vous m'avez dit ? » On change un mot, on relit. Laissez la phrase pour l'enseignant de la classe.",
+     "script": {
+      "say": "« Je lis le mot, vous le répétez. Repassez les lettres, puis écrivez-le à côté. »",
+      "first": "Écrivez un mot de la fiche au tableau en capitales. Dites où commence chaque trait. La classe trace la première lettre dans l'air.",
+      "stuck": "L'élève repasse le mot et n'écrit que la première lettre seul. Il continue s'il le souhaite."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:ways-to-send-a-message",
+     "type": "K-739",
+     "title": "À qui est-ce que j’écris ? Carte, message, affiche",
+     "instruction": "Pour qui écrit-on ? Colorie le rond sous l’écrit qui convient.",
+     "core": "trier-par-categories-k739",
+     "hard": "trier-par-categories-difficile-k739-11",
+     "easy": "trier-par-categories-facile-k739-6",
+     "script": {
+      "say": "« À qui écrit-on ? Quel écrit convient : une carte, un message, une affiche ? Coloriez le rond. »",
+      "first": "Demandez : « Comment prévenir tous les habitants d'un immeuble ? Et comment dire merci à une seule personne ? » Écoutez les idées, puis lisez la première situation.",
+      "stuck": "Posez deux questions : « C'est pour une personne ou pour tout le monde ? Elle est près ou loin ? »"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:spell-first-words",
+     "type": "K-837",
+     "title": "Je cache le mot et je l’écris de mémoire",
+     "instruction": "Complète le mot. Cache-le et écris-le en entier. Vérifie.",
+     "core": "mots-outils-k837",
+     "hard": "mots-outils-difficile-k837-11",
+     "easy": "mots-outils-facile-k837-6",
+     "script": {
+      "say": "« Complétez le mot. Regardez-le bien, cachez-le avec la main et écrivez-le. Ensuite, découvrez et comparez. »",
+      "first": "Écrivez « papa » au tableau. La classe le lit, dit ses lettres, ferme les yeux. Effacez une lettre : « Laquelle manque ? » Montrez comment on cache le modèle sur la fiche.",
+      "stuck": "L'élève cache seulement la moitié du mot. S'il s'est trompé, il montre la lettre à changer et la corrige lui-même."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-412",
+     "title": "Les images qui commencent comme lion",
+     "instruction": "Dis le nom de chaque image. Marche seulement sur les images qui commencent par le même son que lion.",
+     "core": "jeux-de-labyrinthe-k412-5",
+     "spare": true,
+     "together": "Le livre choisi : chacun prend un livre au coin lecture et le regarde seul pendant cinq minutes. Deux élèves montrent ensuite leur image préférée et disent pourquoi. Les livres retournent à leur place.",
+     "script": {
+      "say": "« On marche seulement sur les images qui commencent par le même son que l'animal du départ. Dites chaque nom avant d'avancer. »",
+      "first": "Dites lentement le nom de l'animal du départ et faites entendre son début. Nommez toutes les images du labyrinthe avec la classe, puis choisissez la première ensemble.",
+      "stuck": "L'élève dit le nom de l'animal, puis celui de l'image, l'un après l'autre. Le début est-il le même ?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-36",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-36",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 36",
+   "metaTitle": "Séance de remplacement français GS : semaine 36",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 36 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-234",
+     "title": "Classe par syllabes",
+     "instruction": "Relie chaque image à son nombre de syllabes.",
+     "core": "conscience-phonologique-k234-5",
+     "spare": true,
+     "together": "La phrase en marche : « Le chat dort sur le lit. » Six élèves viennent, chacun est un mot et le dit quand vous touchez son épaule. Le mot « gros » veut entrer : où se place-t-il ? Recommencez avec une phrase inventée par la classe.",
+     "script": {
+      "say": "« Frappez le nom de l'image. Une, deux ou trois syllabes ? Reliez l'image à ce nombre. »",
+      "first": "Dessinez au tableau un, deux et trois points. Frappez « mur », « ballon », « pantalon » et montrez chaque fois les points. Nommez toutes les images avant de commencer.",
+      "stuck": "L'élève prépare un, deux ou trois jetons pour le mot, puis il cherche le même nombre sur la fiche avant de tracer son trait."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:choose-a-book-and-read",
+     "type": "K-951",
+     "title": "Mon livre préféré : je choisis et je dis pourquoi",
+     "instruction": "Regarde les trois couvertures. Quel livre faut-il choisir ? Entoure-le.",
+     "core": "appariement-k951",
+     "hard": "appariement-difficile-k951-11",
+     "easy": "appariement-facile-k951-6",
+     "script": {
+      "say": "« Un enfant cherche un livre. Regardez les trois couvertures : laquelle est pour lui ? Entourez-la. »",
+      "first": "Prenez deux albums de la classe : « J'aime les animaux. Lequel prendre ? Pourquoi ? » La classe regarde la couverture pour répondre. Lisez le premier souhait.",
+      "stuck": "Relisez ce que l'enfant aime. L'élève dit ce qu'il voit sur chaque couverture, puis choisit."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:small-moment-draw-write",
+     "type": "K-920",
+     "title": "Mon dessin et ma phrase : j’ai vu, j’ai fait",
+     "instruction": "Fais deux dessins. Dis une phrase pour chacun. Un adulte écrit la fin.",
+     "core": "images-sequentielles-k920",
+     "hard": "images-sequentielles-difficile-k920-11",
+     "easy": "images-sequentielles-facile-k920-6",
+     "script": {
+      "say": "« Deux dessins, deux phrases. Je lis le début de chaque phrase. Dessinez votre idée, puis dites la phrase entière : j'écrirai la fin. »",
+      "first": "Lisez à la classe les deux débuts de phrase de la fiche et donnez une idée à vous, avec trois traits au tableau. Chaque élève dit d'abord son idée à son voisin. Passez parmi eux pour écrire sous leur dictée.",
+      "stuck": "Demandez : « Où ? Avec qui ? Avec quoi ? » L'élève peut partir de la récréation de ce matin. S'il ne trouve pas ses mots, il dessine et vous lui prêtez la phrase."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-425",
+     "title": "Le pique-nique",
+     "instruction": "Repasse les dessins du pique-nique. Puis colorie-les avec les couleurs que tu veux.",
+     "core": "dessins-a-repasser-k425",
+     "spare": true,
+     "together": "« Savez-vous planter les choux » : on plante avec le doigt, la main, le coude, le pied. Deux élèves proposent la suite. Le dernier chou se plante avec le nez, sans bruit, et tout le monde s'assoit.",
+     "script": {
+      "say": "« Repassez les dessins du pique-nique. Coloriez-les ensuite avec les couleurs que vous voulez. »",
+      "first": "Demandez ce que l'on emporte pour un pique-nique, puis retrouvez ces choses sur la page. Repassez ensemble la première, avec le doigt.",
+      "stuck": "L'élève repasse trois dessins, les colorie, et revient aux autres s'il reste du temps."
      }
     }
    ]

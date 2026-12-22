@@ -18,6 +18,16 @@
     "K:story-questions#j-ecoute-une-histoire",
     "K:spoken-written-words#lettre-mot-phrase"
    ]
+  },
+  "K": {
+   "literacy": [
+    "K:listening-to-noises#loto-sonore",
+    "K:count-syllables#scander-et-compter",
+    "K:long-and-short-words#mot-long-mot-court",
+    "K:category-sort#ranger-par-categorie",
+    "K:opposites#les-contraires",
+    "K:act-out-verbs#mimer-les-verbes"
+   ]
   }
  }
 }

@@ -684,6 +684,12 @@
      "placed": "The end of the school year asks the harder step of this unit.",
      "alts": [
       {
+       "lesson": "1:number-walls",
+       "n": 7,
+       "title": "Rekenpiramides tot 10",
+       "type": "G1-266"
+      },
+      {
        "lesson": "1:doubles-halves",
        "n": 1,
        "title": "Verdubbelen en halveren met plaatjes",
@@ -755,18 +761,18 @@
     },
     {
      "unit": "nl1-klok-kalender-geld",
-     "lesson": "1:time-read",
-     "n": 1,
-     "title": "Klokkijken: hele en halve uren",
-     "type": "G1-148",
+     "lesson": "1:time-set-hands",
+     "n": 2,
+     "title": "Wijzers tekenen: hele en halve uren",
+     "type": "G1-233",
      "rank": null,
      "placed": "The end of the school year asks the harder step of this unit.",
      "alts": [
       {
-       "lesson": "1:time-set-hands",
-       "n": 2,
-       "title": "Wijzers tekenen: hele en halve uren",
-       "type": "G1-233"
+       "lesson": "1:time-read",
+       "n": 1,
+       "title": "Klokkijken: hele en halve uren",
+       "type": "G1-148"
       }
      ]
     },
@@ -1383,6 +1389,7 @@
      "type": "G3-368",
      "rank": null,
      "placed": "The end of the school year asks the harder step of this unit.",
+     "level": 3,
      "alts": [
       {
        "lesson": "3:times-tables#keersommen-en-tafels-3",
@@ -1456,18 +1463,18 @@
     },
     {
      "unit": "nl2-klok-kalender-geld",
-     "lesson": "1:time-set-hands#klok-kalender-geld",
-     "n": 2,
-     "title": "Wijzers tekenen: kwart over en kwart voor",
-     "type": "G1-235",
+     "lesson": "2:time-5-min-quarter",
+     "n": 1,
+     "title": "Kwart over en kwart voor",
+     "type": "G2-250",
      "rank": null,
      "placed": "The end of the school year asks the harder step of this unit.",
      "alts": [
       {
-       "lesson": "1:coins#klok-kalender-geld-2",
-       "n": 5,
-       "title": "Munten tellen in centen",
-       "type": "G1-229"
+       "lesson": "1:time-set-hands#klok-kalender-geld",
+       "n": 2,
+       "title": "Wijzers tekenen: kwart over en kwart voor",
+       "type": "G1-235"
       }
      ]
     },
@@ -2738,13 +2745,14 @@
       "3:times-tables#keersommen-en-tafels-4",
       "3:times-tables#keersommen-en-tafels-3"
      ],
-     "reason": "The end of the school year asks the harder step of this unit."
+     "reason": "The end of the school year asks the harder step of this unit.",
+     "level": 3
     },
     {
      "unit": "nl2-klok-kalender-geld",
      "lessons": [
-      "1:time-set-hands#klok-kalender-geld",
-      "1:coins#klok-kalender-geld-2"
+      "2:time-5-min-quarter",
+      "1:time-set-hands#klok-kalender-geld"
      ],
      "reason": "The end of the school year asks the harder step of this unit."
     }
@@ -2756,6 +2764,7 @@
      "unit": "nl1-verdubbelen-en-halveren",
      "lessons": [
       "1:near-doubles",
+      "1:number-walls",
       "1:doubles-halves"
      ],
      "reason": "The end of the school year asks the harder step of this unit."
@@ -2779,8 +2788,8 @@
     {
      "unit": "nl1-klok-kalender-geld",
      "lessons": [
-      "1:time-read",
-      "1:time-set-hands"
+      "1:time-set-hands",
+      "1:time-read"
      ],
      "reason": "The end of the school year asks the harder step of this unit."
     }

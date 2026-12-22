@@ -327,6 +327,23 @@
    ]
   },
   {
+   "id": "langage-gs",
+   "status": "pilot",
+   "registry": "fr",
+   "framework": "programme-2024-maternelle-langage",
+   "partBy": "domain",
+   "partsTitle": "Langage oral, sons et lettres, premiers écrits",
+   "subject": "ela",
+   "grades": [
+    "M5"
+   ],
+   "gradeLabel": "grande section",
+   "slug": "attendus-francais-grande-section",
+   "title": "Attendus de grande section en langage oral et écrit : le programme et nos séances",
+   "metaTitle": "Attendus grande section en français : programme et séances",
+   "metaDescription": "Les attendus de grande section en langage oral et écrit, depuis la rentrée 2025 : syllabes, sons, lettres, cursive, récits, et nos séances pour chacun."
+  },
+  {
    "id": "francais-cp",
    "status": "pilot",
    "registry": "fr",

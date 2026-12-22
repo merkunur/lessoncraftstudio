@@ -2580,5 +2580,36 @@
  },
  "needRegroup": [
   "G3-357"
- ]
+ ],
+ "listenMark": "^(nok-|year-k-|year-1-math-beginning$|placement-(counting-number-sense|addition-subtraction-facts)$)",
+ "placement": {
+  "$comment": "Rulings for the placement checks only (as lists/en.json placement): types whose boxes the unit checks and the checks of the year had taken; one box a form from a wider pool. sharesOk: the numbers are small, any two tasks share one.",
+  "sharesOk": [
+   "K-451",
+   "G1-218"
+  ],
+  "seeds": {
+   "K-451": 24,
+   "G1-218": 24,
+   "G2-223": 24,
+   "G2-210": 24
+  },
+  "take": {
+   "K-451": 1,
+   "G1-218": 1,
+   "G2-223": 1
+  }
+ },
+ "year": {
+  "$comment": "Rulings for the checks of the year only: pyramids from a wider pool, the unit check had taken the first ones.",
+  "sharesOk": [
+   "G1-266"
+  ],
+  "seeds": {
+   "G1-266": 40
+  },
+  "take": {
+   "G1-266": 1
+  }
+ }
 }

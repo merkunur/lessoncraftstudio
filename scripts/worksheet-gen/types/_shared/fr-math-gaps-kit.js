@@ -98,14 +98,18 @@ function root(def, inner) {
 /** 6e, 1er, 1re → the ending is raised, as a French schoolbook prints it (outside pictures) */
 const SUP = '<span style="font-size:.64em;line-height:0;position:relative;top:-.42em">';
 const text = (h, f) => h.split(/(<svg[\s\S]*?<\/svg>|<style[\s\S]*?<\/style>)/).map((p, i) => (i % 2 ? p : p.replace(/>([^<]+)</g, (m, s) => `>${f(s)}<`))).join('');
-/** what never breaks at the end of a line: « a) 6 », « 5 km », « rond : », « oui » */
-const nobreak = (h) => text(h, (s) => s.replace(/(\d) (?=[\p{Ll}€])/gu, `$1${NB}`).replace(/(^|[^\p{L}])([a-l]\)) /gu, `$1$2${NB}`).replace(/ (?=[:;?!»])/g, NB).replace(/« /g, `«${NB}`));
+/** a short calculation (three signs at most) stays on one line, also when a part of it is printed bold */
+const CALC = /(?:^ ?[+−×÷=] )?\d[\d\u202f]*(?: [+−×÷=] \d[\d\u202f]*)*(?: [+−×÷=] ?$)?/gu, oneLine = (s) => s.replace(CALC, (m) => { const n = (m.match(/[+−×÷=]/g) || []).length; return n && n <= 3 ? m.replace(/ /g, NB) : m; });
+/** what never breaks at the end of a line: « a) 6 », « 5 km », « rond : », « oui », « 60 − 7 = 53 » */
+const nobreak = (h) => text(h, (s) => oneLine(s).replace(/(\d) (?=[\p{Ll}€])/gu, `$1${NB}`).replace(/(^|[^\p{L}])([a-l]\)) /gu, `$1$2${NB}`).replace(/ (?=[:;?!»])/g, NB).replace(/« /g, `«${NB}`));
 const raise = (h) => h.split(/(<svg[\s\S]*?<\/svg>|<style[\s\S]*?<\/style>)/).map((p, i) => (i % 2 ? p : p.replace(/>([^<]+)</g, (m, s) => `>${s.replace(/(\d)(ers?|res?|es?)(?![\p{L}\d])/gu, `$1${SUP}$2</span>`)}<`))).join('');
+/** an exercise of three or more answers that are all the same, or a row to put in order that already stands in order: the copy is drawn again */
+const bland = (secs) => secs.some((h) => { const k = [...String(h).matchAll(/data-c3-key="([^"]*)"/g)].map((m) => m[1]); return k.length > 2 && (new Set(k).size === 1 || k.some((x, i) => x === '1' && k[i + 1] === '2' && k[i + 2] === '3' && (i + 3 === k.length || k[i + 3] === '4' || k[i + 3] === '1'))); });
 /** def = { mode, band, title, aim, hint: {1,2,3} | text, fn({ level, v }, rng), gap? } → what a type's build returns */
 function page(def, args, ctx) {
   const { difficulty } = args, v = Number(ctx.seedVariant || ctx.variant || 1), sign = def.band === 'K';
-  X.X.start(difficulty, ctx.rng, { variant: v, sign });
-  const inner = [].concat(def.fn({ level: difficulty, v }, ctx.rng)).join(''), pg = X.page(), keys = pg.keys.map((k) => k.slice()), read = pg.read.map((r) => r.text), words = [...new Set(pg.printed)];
+  let secs; for (let go = 0; go < 30; go++) { X.X.start(difficulty, ctx.rng, { variant: v, sign }); secs = [].concat(def.fn({ level: difficulty, v }, ctx.rng)); if (!bland(secs)) break; }
+  const inner = secs.join(''), pg = X.page(), keys = pg.keys.map((k) => k.slice()), read = pg.read.map((r) => r.text), words = [...new Set(pg.printed)];
   const by = (h) => (h && typeof h === 'object' ? h[difficulty] : h || ''), extraPages = X.X.teacher(ty(def.title), ty(by(def.aim)), ty(pg.tip || by(def.hint))).map((x) => ({ ...x, bodyHtml: nobreak(x.bodyHtml.replace('Ce que la page apprend', 'Objectif de la fiche')) }));
   return { bodyHtml: raise(nobreak(root(def, inner)).replace(/>([^<{]+)</g, (m, s) => `>${s.replace(/ ([?!:;»])/g, NB + '$1').replace(/« /g, '«' + NB)}<`)), extraPages: extraPages.map((x) => (typeof x === 'string' ? raise(x) : { ...x, bodyHtml: x.bodyHtml ? raise(x.bodyHtml) : x.bodyHtml })), meta: { mode: `fm-${def.mode}`, level: difficulty, variant: v, keys, read, words } };
 }

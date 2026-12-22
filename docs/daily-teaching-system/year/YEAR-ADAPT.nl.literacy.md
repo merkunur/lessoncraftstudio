@@ -642,7 +642,7 @@ Groep 3 to 5 together: 303 (asked: at least 226). Each band fills 40 school week
 | 5 | 3:stem-on-d | nl-literacy-43 | NEEDS | Ik word, hij wordt: werkwoorden met een d | K6.B | T4 |
 | 6 | 3:past-tense-verbs | G3-654 | sibling (de) | Nu of vroeger? Tegenwoordige en verleden tijd | K6.B | T4 T2 |
 | 7 | 3:past-tense-te-de | nl-literacy-44 | NEEDS | Maakte of speelde? Verleden tijd met te of de | K6.B | T4 |
-| 8 | 3:past-tense-verbs | G3-655 | sibling (de) | Liep, zag en at: sterke werkwoorden | K6.B | T4 |
+| 8 | 3:past-tense-verbs | G3-655 | sibling (de) | Sterke werkwoorden: de klank verandert | K6.B | T4 |
 
 #### 8. nl3-taal-gedichten-en-toneel · «Gedichten, een elfje en toneel» · 6 lessen, 2 weken (jan-feb (Poëzieweek))
 
@@ -769,7 +769,7 @@ Groep 3 to 5 together: 303 (asked: at least 226). Each band fills 40 school week
 |---|---|---|---|---|---|---|
 | 1 | 3:comics-and-picture-books | G3-758 | sibling (sv) | Strips lezen: tekstballon, denkwolkje, geluidswoord | K9.B | L3 |
 | 2 | 3:comics-and-picture-books | G3-266 | sibling (de) | Een fabel als strip tekenen | K3.B | S1 L3 |
-| 3 | 3:class-survey | G3-439 | sibling (de) | Wat lezen wij graag? Een enquête | K8.A | L1 M1 |
+| 3 | 3:class-survey | G3-439 | sibling (de) | Wat lezen we graag? Een enquête | K8.A | L1 M1 |
 | 4 | 3:reflect-on-learning | G3-690 | sibling (de) | Mijn leerkaart: dit kan ik nu | K5.A | S2 M1 |
 
 ## 3. English and German lessons not taken, with the reason
@@ -1310,7 +1310,7 @@ Everything a child reads, hears or sees is written new in Dutch: the title given
 | G3-978 | de | Fables: What Do We Learn? | De les van de fabel | een fabel van Aesopus in eigen Nederlandse woorden: De raaf en de vos (De leeuw en de muis is al het toneelstuk) |
 | G3-979 | de | Fairy Tale, Fable or Legend? | Sprookje, fabel of volksverhaal? | Nederlands volksverhaal: Het vrouwtje van Stavoren; kenmerken die per soort echt kloppen |
 | G3-654 | de | Present and Simple Past: Now and Then | Nu of vroeger? Tegenwoordige en verleden tijd | termen tegenwoordige tijd, verleden tijd; enkelvoud en meervoud: ik speel – ik speelde, wij lopen – wij liepen |
-| G3-655 | de | Irregular Verbs in the Simple Past | Liep, zag en at: sterke werkwoorden | memorie en verhaal: lopen – liep, zien – zag, eten – at, komen – kwam, schrijven – schreef, geven – gaf, slapen – sliep |
+| G3-655 | de | Irregular Verbs in the Simple Past | Sterke werkwoorden: de klank verandert | memorie en verhaal: lopen – liep, zien – zag, eten – at, komen – kwam, schrijven – schreef, geven – gaf, slapen – sliep |
 | G3-685 | de | Exploring Poems: Rhyme, Simile and Repetition | Gedichten ontdekken: rijm, vergelijking, herhaling | twee nieuwe gedichten: gepaard rijm (aabb) en gekruist rijm (abab); vergelijking met als |
 | G3-983 | de | Writing an Elfchen Poem | Schrijf een elfje | het Nederlandse elfje: 1 – 2 – 3 – 4 – 1 woorden; nieuwe voorbeelden, één met een fout in het aantal woorden |
 | G3-686 | de | Preparing a Text for Reading Aloud | Een tekst voorbereiden om voor te lezen | nieuwe tekst; pauze, klemtoon, harder, zachter; aansluitend bij een voorleeswedstrijd in de klas |
@@ -1364,7 +1364,7 @@ Everything a child reads, hears or sees is written new in Dutch: the title given
 | G3-682 | de | Giving Feedback on a Talk | Luisteren naar een spreekbeurt: top en tip | eerst een top, dan een tip over hoe iemand vertelt, nooit over de persoon |
 | G3-758 | sv | Comics and Picture Books | Strips lezen: tekstballon, denkwolkje, geluidswoord | geluidswoorden van Nederlandse strips: boem, krak, plof, zoef; geen bestaande stripfiguur |
 | G3-266 | de | A Fable as a Comic: Four Pictures and Speech Bubbles | Een fabel als strip tekenen | De haas en de schildpad in vier plaatjes |
-| G3-439 | de | What Do You Like to Read? Survey and Book Tip | Wat lezen wij graag? Een enquête | soorten boeken die Nederlandse kinderen kennen: strip, moppenboek, avontuur, informatieboek, gedichten; vakantietip |
+| G3-439 | de | What Do You Like to Read? Survey and Book Tip | Wat lezen we graag? Een enquête | soorten boeken die Nederlandse kinderen kennen: strip, moppenboek, avontuur, informatieboek, gedichten; vakantietip |
 | G3-690 | de | My Learning Map: What I Learned in Grade 3 | Mijn leerkaart: dit kan ik nu | eilanden met de onderdelen van dit jaar: lezen, spelling, werkwoorden, schrijven, praten; een doel voor groep 6 |
 
 ## 7. draft-defs (`--loc=nl --repeat --routines`, report only)

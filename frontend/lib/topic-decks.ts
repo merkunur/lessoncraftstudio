@@ -1,7 +1,7 @@
 import { prisma } from './prisma';
 import { Axis, levelKeyToAgeRanges, listAxisKeys, listExerciseModeKeys, exerciseTypeKeysForSubject } from './taxonomy';
 import { INTERACTIVE_EXERCISE_TYPES, INTERACTIVE_PRINTABLE_FAMILIES } from '@/config/interactive-exercise-types';
-import { INTERACTIVE_LEVEL_SET_TYPES, LEVEL_SET_PRINT_ONLY_VARIATIONS } from '@/config/interactive-level-set-types';
+import { INTERACTIVE_LEVEL_SET_TYPES, printOnlyCodesOf } from '@/config/interactive-level-set-types';
 
 export interface TopicDeckSummary {
   id: string;
@@ -407,12 +407,13 @@ export async function countDecksForIntersection(
 function buildSubjectLevelWhere(
   subjectKey: string,
   levelKey: string,
+  locale: string,
   playable = false
 ): Record<string, unknown> | null {
   const types = exerciseTypeKeysForSubject(subjectKey);
   const ageRanges = levelKeyToAgeRanges(levelKey);
   if (types.length === 0 || ageRanges.length === 0) return null;
-  if (playable) return { ageRange: { in: ageRanges }, ...playableWhere(types) };
+  if (playable) return { ageRange: { in: ageRanges }, ...playableWhere(types, locale) };
   return { exerciseType: { in: types }, ageRange: { in: ageRanges } };
 }
 
@@ -426,10 +427,10 @@ function buildSubjectLevelWhere(
  * EVERY page of the subject and grade; measured that day, 40 % of those pages were PDF only, and the science
  * hubs promised interactive exercises where not one page played.
  */
-function playableWhere(types: string[]): Record<string, unknown> {
+function playableWhere(types: string[], locale: string): Record<string, unknown> {
   const indexed = types.filter((t) => INTERACTIVE_EXERCISE_TYPES.has(t) || INTERACTIVE_PRINTABLE_FAMILIES.has(t));
   const sets = types.filter((t) => INTERACTIVE_LEVEL_SET_TYPES.has(t));
-  const codesOf = (t: string) => LEVEL_SET_PRINT_ONLY_VARIATIONS[t] || [];
+  const codesOf = (t: string) => printOnlyCodesOf(t, locale);
   return {
     OR: [
       { indexable: true, exerciseType: { in: indexed } },
@@ -450,7 +451,7 @@ export async function fetchDecksForSubjectLevel(
   locale: string,
   options?: { take?: number; playable?: boolean }
 ): Promise<TopicDeckSummary[]> {
-  const w = buildSubjectLevelWhere(subjectKey, levelKey, options?.playable);
+  const w = buildSubjectLevelWhere(subjectKey, levelKey, locale, options?.playable);
   if (!w) return [];
   const where = { language: locale, status: 'published', contentLanguage: null, ...w };
   const take = options?.take ?? 24;
@@ -476,7 +477,7 @@ export async function latestDeckUpdateForSubjectLevel(
   levelKey: string,
   locale: string
 ): Promise<Date | null> {
-  const w = buildSubjectLevelWhere(subjectKey, levelKey);
+  const w = buildSubjectLevelWhere(subjectKey, levelKey, locale);
   if (!w) return null;
   const r = await prisma.deck.aggregate({
     where: { language: locale, status: 'published', contentLanguage: null, ...w },
@@ -495,7 +496,7 @@ export async function fetchLeadDeckForSubjectLevel(
   levelKey: string,
   locale: string
 ): Promise<Pick<TopicDeckSummary, 'slug' | 'exerciseType' | 'ageRange' | 'subjectTags' | 'title'> | null> {
-  const w = buildSubjectLevelWhere(subjectKey, levelKey);
+  const w = buildSubjectLevelWhere(subjectKey, levelKey, locale);
   if (!w) return null;
   return prisma.deck.findFirst({
     where: { language: locale, status: 'published', ...MONOLINGUAL_WHERE, ...w },
@@ -510,7 +511,7 @@ export async function countDecksForSubjectLevel(
   locale: string,
   options?: { playable?: boolean }
 ): Promise<number> {
-  const w = buildSubjectLevelWhere(subjectKey, levelKey, options?.playable);
+  const w = buildSubjectLevelWhere(subjectKey, levelKey, locale, options?.playable);
   if (!w) return 0;
   return prisma.deck.count({
     where: { language: locale, status: 'published', contentLanguage: null, ...w },

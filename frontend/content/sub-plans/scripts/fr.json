@@ -842,6 +842,16 @@
      "say": "« Dans ce labyrinthe, on avance avec l’alphabet. Partez de A, cherchez B, puis C. À chaque croisement, prenez le chemin de la lettre suivante. »",
      "first": "Lisez la consigne et montrez le départ, puis le A. Dites ensemble A, B, C et suivez ce début avec le doigt. Au croisement, demandez : « Quelle lettre vient après ? »",
      "stuck": "L’élève récite l’alphabet depuis A pour trouver la lettre suivante. L’affiche de la classe peut l’aider. S’il est bloqué, il revient au dernier croisement."
+    },
+    "K-410": {
+     "say": "« Suivez le chemin de l'alphabet. À chaque croisement, cherchez la lettre qui vient après et avancez jusqu'à elle. »",
+     "first": "Récitez l'alphabet ensemble. Les lettres de la page sont des minuscules : montrez-les sur la frise. Trouvez le départ, puis la première lettre.",
+     "stuck": "Écrivez a, b, c, d au tableau, en minuscules. L'élève pose le doigt dessus et compare avec les lettres du chemin."
+    },
+    "K-412": {
+     "say": "« On marche seulement sur les images qui commencent par le même son que l'animal du départ. Dites chaque nom avant d'avancer. »",
+     "first": "Dites lentement le nom de l'animal du départ et faites entendre son début. Nommez toutes les images du labyrinthe avec la classe, puis choisissez la première ensemble.",
+     "stuck": "L'élève dit le nom de l'animal, puis celui de l'image, l'un après l'autre. Le début est-il le même ?"
     }
    }
   },
@@ -934,8 +944,8 @@
    }
   },
   "K:same-different-visual": {
-   "say": "« Dans chaque rangée, toutes les images sont pareilles, sauf une. Regardez-les une par une et entourez celle qui est différente. »",
-   "first": "Dessinez au tableau quatre ronds et un carré. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
+   "say": "« Dans chaque rangée, une image n'a pas la même taille que les autres. Regardez-les une par une et entourez-la. »",
+   "first": "Dessinez au tableau trois petits ronds et un grand. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
    "stuck": "L'élève suit la rangée avec le doigt et nomme chaque image. S'il hésite, il compare la première image à chacune des autres.",
    "byType": {
     "K-062": {
@@ -1037,6 +1047,11 @@
      "say": "« Dites le mot de chaque image tout bas en frappant dans vos mains. Combien de fois avez-vous frappé ? Écrivez ce nombre dans la case. »",
      "first": "Frappez ensemble deux prénoms de la classe, un court et un long, et comptez sur les doigts. Dites les mots de la première ligne d’images, puis faites la première case avec la classe.",
      "stuck": "L’élève pose la main sous son menton : elle descend à chaque syllabe. S’il ne sait pas le nom d’une image, dites-le-lui ; l’exercice porte sur les syllabes, pas sur le vocabulaire."
+    },
+    "K-234": {
+     "say": "« Frappez le nom de l'image. Une, deux ou trois syllabes ? Reliez l'image à ce nombre. »",
+     "first": "Dessinez au tableau un, deux et trois points. Frappez « mur », « ballon », « pantalon » et montrez chaque fois les points. Nommez toutes les images avant de commencer.",
+     "stuck": "L'élève prépare un, deux ou trois jetons pour le mot, puis il cherche le même nombre sur la fiche avant de tracer son trait."
     }
    }
   },
@@ -1047,7 +1062,7 @@
    "byType": {
     "K-535": {
      "say": "« Dites les deux mots et écoutez le tout début. Si c’est le même son, entourez la coche. Si ce n’est pas le même, entourez la croix. »",
-     "first": "Dites « moto, main » en faisant durer le début : mmm. Demandez : « Est-ce que ma bouche fait la même chose ? » Puis « moto, lune ». Faites la première case ensemble.",
+     "first": "Dites « farine, fumée » en faisant durer le début : fff. Demandez : « Est-ce que ma bouche fait la même chose ? » Puis « farine, lune ». Faites la première case ensemble.",
      "stuck": "Dites vous-même les deux mots à l’élève en allongeant le premier son. Il regarde votre bouche avant de répondre."
     }
    }
@@ -1088,6 +1103,46 @@
      "say": "« Repassez d’abord tout le dessin en pointillés. Lisez ensuite la consigne : il reste quelque chose à dessiner vous-mêmes. »",
      "first": "Lisez la consigne deux fois. Faites dire à deux ou trois élèves ce qu’ils ont envie de dessiner ; toutes les idées sont bonnes si elles suivent la consigne.",
      "stuck": "Si l’élève n’a pas d’idée, posez-lui une question sur l’image : « Qu’est-ce qui pourrait se trouver là ? »"
+    },
+    "K-422": {
+     "say": "« Repassez d'abord les traits qui descendent, puis ceux qui vont de côté, et à la fin les traits penchés. »",
+     "first": "Tracez au tableau un trait debout, un trait couché, un trait penché. Les élèves les font avec le bras tendu. Cherchez ensemble sur la page un trait de chaque sorte.",
+     "stuck": "L'élève prend une couleur par sorte de traits et termine les traits debout avant de changer de couleur."
+    },
+    "K-424": {
+     "say": "« Repassez les boucles et les spirales. Suivez bien le chemin : le crayon tourne, il ne fait pas demi-tour. »",
+     "first": "Tracez au tableau une spirale, puis une boucle. Dites où vous partez et de quel côté vous tournez. La classe tourne avec le doigt dans l'air.",
+     "stuck": "L'élève suit le chemin avec le doigt jusqu'au bout avant de prendre le crayon. Il peut faire tourner un peu sa feuille."
+    },
+    "K-418": {
+     "say": "« Le dessin n'est pas fini. Repassez tous les pointillés, un morceau après l'autre. »",
+     "first": "Lisez le titre de la page et cherchez ensemble tout ce que l'on reconnaît déjà dans les pointillés. Montrez dans l'air comment on suit une ligne qui tourne.",
+     "stuck": "L'élève termine un dessin avant d'en commencer un autre. Il choisit lui-même par lequel il continue."
+    },
+    "K-425": {
+     "say": "« Repassez les dessins du pique-nique. Coloriez-les ensuite avec les couleurs que vous voulez. »",
+     "first": "Demandez ce que l'on emporte pour un pique-nique, puis retrouvez ces choses sur la page. Repassez ensemble la première, avec le doigt.",
+     "stuck": "L'élève repasse trois dessins, les colorie, et revient aux autres s'il reste du temps."
+    },
+    "K-385": {
+     "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
+     "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
+     "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
+    },
+    "K-244": {
+     "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
+     "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
+     "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
+    },
+    "K-245": {
+     "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
+     "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
+     "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
+    },
+    "K-246": {
+     "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
+     "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
+     "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
     }
    }
   },
@@ -1100,6 +1155,11 @@
      "say": "« À gauche, il y a les lettres majuscules. À droite, les mêmes lettres en minuscules, mais dans le désordre. Reliez chaque majuscule à sa minuscule. »",
      "first": "Écrivez au tableau trois majuscules et leurs minuscules mélangées. Un élève vient les relier en disant le nom de la lettre. Faites ensuite la première ensemble.",
      "stuck": "L’élève relie d’abord les lettres qui se ressemblent dans les deux écritures. Il cherche les autres sur l’alphabet de la classe."
+    },
+    "K-115": {
+     "say": "« Je lis le mot modèle, vous le répétez. Où est-il écrit en cursive ? Entourez-le. »",
+     "first": "Écrivez un mot au tableau en scripte, puis en cursive. Comparez : la première lettre, la dernière, les lettres qui montent. Faites la première ligne de la même façon.",
+     "stuck": "L'élève compare seulement la première lettre, puis la dernière. Montrez-lui dans la classe l'affichage des lettres en plusieurs écritures."
     }
    }
   },
@@ -1238,7 +1298,7 @@
    "byType": {
     "K-352": {
      "say": "« Dites les deux mots et écoutez la fin. Si la fin est la même, ils riment : entourez la coche. Sinon, entourez la croix. »",
-     "first": "Dites « souris, tapis », puis « souris, lapin ». La classe lève la main quand ça rime. Faites la première case ensemble.",
+     "first": "Dites « matin, jardin », puis « matin, cheval ». La classe lève la main quand ça rime. Faites la première case ensemble.",
      "stuck": "Dites les deux mots à l’élève en appuyant sur la fin. Il répète seulement la fin des deux mots et compare."
     },
     "K-232": {
@@ -1310,6 +1370,11 @@
      "say": "« Dites le nom de chaque image. À quel groupe appartient-elle ? Tracez un trait de l’image à la boîte de son groupe. »",
      "first": "Lisez les noms des boîtes : les élèves ne peuvent pas encore les lire seuls. Placez la première image ensemble et demandez : « Comment le sais-tu ? »",
      "stuck": "Relisez les noms des groupes à l’élève. Il cherche d’abord toutes les images d’un même groupe, avec une seule couleur de crayon."
+    },
+    "K-042": {
+     "say": "« Regardez chaque image. Dans quel bac va-t-elle ? Tracez un trait jusqu'au bac. »",
+     "first": "Nommez les bacs, puis cherchez dans la classe deux objets qui iraient ensemble : un crayon et un feutre. « Pourquoi ? Ils servent à écrire. » Placez la première image à voix haute.",
+     "stuck": "L'élève dit la phrase : « C'est un… » Il suit le chemin avec le doigt avant de tracer. Il peut barrer d'un petit trait les images déjà rangées."
     }
    }
   },
@@ -1476,6 +1541,11 @@
      "say": "« Dites le nom de l’animal ou de l’objet. Est-ce que l’on dit le ou la ? Entourez le bon petit mot. »",
      "first": "Prenez deux objets de la classe : le stylo, la gomme. Dites aussi « la stylo » : la classe entend que cela ne va pas. Faites la première image ensemble.",
      "stuck": "L’élève dit les deux possibilités à voix haute et choisit celle qu’il a l’habitude d’entendre. Dites-lui la réponse s’il apprend encore le français, et faites-la répéter."
+    },
+    "K-288": {
+     "say": "« Dites le nom de l'image. Quel petit mot met-on devant ? Entourez-le. »",
+     "first": "Dites « le ballon », puis « la ballon » : la classe corrige. Nommez toutes les images avec leur article, d'une voix calme, puis faites la première ensemble.",
+     "stuck": "Dites les deux façons à l'élève et laissez-le choisir à l'oreille. S'il débute en français, donnez la réponse et faites-lui répéter : c'est ainsi qu'il l'apprendra."
     }
    }
   },
@@ -1606,6 +1676,11 @@
      "say": "« Dites le nom de l’image. Une lettre manque dans le mot. Trouvez-la et écrivez-la dans la case. »",
      "first": "Dites les noms des images. Écrivez le premier mot au tableau avec sa case vide. Lisez ce qui est écrit : « Quel son manque ? »",
      "stuck": "L’élève lit ce qui est écrit de chaque côté de la case, puis redit le mot entier. Certains sons s’écrivent avec deux lettres, dont une est déjà là : aidez-le à trouver l’autre."
+    },
+    "K-125": {
+     "say": "« Dites le mot lentement. Les lettres sont mélangées : remettez-les dans l'ordre et écrivez-les. »",
+     "first": "Écrivez au tableau d, o, d, o. Dites « dodo » en frappant : do, do. « Qu'est-ce que j'entends d'abord ? » Écrivez le mot avec l'aide de la classe.",
+     "stuck": "Dites une syllabe à la fois. L'élève cherche les lettres de ce morceau, les écrit et les barre dans la réserve."
     }
    }
   },
@@ -1863,6 +1938,11 @@
      "say": "« Dites le nom de chaque véhicule. Roule-t-il sur la terre, va-t-il sur l’eau, ou vole-t-il dans l’air ? Reliez-le à la bonne boîte. »",
      "first": "Lisez les noms des boîtes à la classe. Demandez à un élève comment il est déjà venu à l’école ou parti en voyage. Placez ensuite le premier véhicule.",
      "stuck": "Relisez les mots des boîtes. L’élève prend une couleur par boîte et cherche d’abord tout ce qui vole."
+    },
+    "K-206": {
+     "say": "« Est-ce que cela vole ? Dites le nom de l'image et reliez-la à son groupe. »",
+     "first": "Jouez à « pigeon vole » : la classe lève la main quand la chose vole. Nommez ensuite les images de la page.",
+     "stuck": "L'élève dit une phrase entière : « L'avion vole », « La table ne vole pas ». Il relie après."
     }
    }
   },
@@ -1911,6 +1991,11 @@
      "say": "« Repassez le dessin en pointillés et dites son nom. Lisez ensuite le mot écrit dessous et repassez ses lettres. »",
      "first": "Nommez les dessins avec la classe et lisez les mots ensemble : ils sont écrits en majuscules. Montrez au tableau comment repasser une lettre, de haut en bas.",
      "stuck": "L’élève repasse d’abord le mot avec le doigt en disant chaque son. Il finit un cadre avant de passer au suivant."
+    },
+    "K-310": {
+     "say": "« Je lis le mot, vous le répétez. Repassez les lettres, puis écrivez-le à côté. »",
+     "first": "Écrivez un mot de la fiche au tableau en capitales. Dites où commence chaque trait. La classe trace la première lettre dans l'air.",
+     "stuck": "L'élève repasse le mot et n'écrit que la première lettre seul. Il continue s'il le souhaite."
     }
    }
   },
@@ -1925,6 +2010,228 @@
      "stuck": "L'élève suit le contour de la forme avec le doigt et compte les côtés. Il avance ensuite rangée par rangée."
     }
    }
+  },
+  "K:how-many-words": {
+   "say": "« Je lis une phrase. Vous coloriez un rond pour chaque mot, même pour les tout petits. »",
+   "first": "Donnez sept jetons à chacun. Dites « La porte grince » normalement, puis mot par mot : un jeton avance pour chaque mot. « Trois mots : la, porte, grince. » Les phrases à lire sont sur la page de l'enseignant.",
+   "stuck": "L'élève avance ses jetons en répétant la phrase avec vous, puis il colorie autant de ronds. S'il compte les syllabes, redites le mot entier : « éléphant, c'est un seul mot »."
+  },
+  "K:voice-that-fits": {
+   "say": "« Écoutez ce qui se passe. Faut-il chuchoter, parler ou crier ? Coloriez le rond de la bonne voix. »",
+   "first": "Dites « bonjour » en chuchotant, puis avec votre voix de tous les jours. La classe répond de la même façon. Lisez la première situation et essayez les voix avant de colorier.",
+   "stuck": "L'élève joue la scène avec vous et essaie les trois voix. Laquelle va bien ici ? Il colorie quand il l'a trouvée."
+  },
+  "K:story-who-where": {
+   "say": "« J'ai une histoire à vous lire. Écoutez jusqu'au bout. Ensuite, à chaque question, vous entourez une image. »",
+   "first": "Lisez l'histoire de la page de l'enseignant une première fois sans montrer les images. Demandez seulement : « De qui ça parle ? » Relisez-la, puis posez les questions une par une.",
+   "stuck": "Relisez la phrase qui donne la réponse, pas toute l'histoire. L'élève montre l'image avec le doigt avant de l'entourer."
+  },
+  "K:retell-beginning-middle-end": {
+   "say": "« Vous connaissez peut-être ce conte. Écoutez-le, puis écrivez 1, 2, 3 et 4 sous les images. À la fin, vous le raconterez. »",
+   "first": "Demandez à la classe ce qu'elle sait du conte, puis lisez le texte de la page de l'enseignant. Cherchez ensemble l'image du début et écrivez 1.",
+   "stuck": "L'élève pose le doigt sur chaque image pendant que vous relisez. Il écrit ensuite les nombres. Pour raconter, donnez-lui le premier mot : « Il était une fois… »"
+  },
+  "K:feelings": {
+   "say": "« Regardez ce qui arrive sur l'image. Comment vous sentiriez-vous ? Entourez le visage qui va avec. »",
+   "first": "Montrez la joie, la peur et la colère avec votre visage. La classe les nomme. Regardez la première image et écoutez deux ou trois réponses.",
+   "stuck": "L'élève raconte l'image, puis il fait le visage lui-même. S'il en choisit un autre que son voisin et l'explique, gardez sa réponse."
+  },
+  "K:fruit-vegetable": {
+   "say": "« Chaque aliment va avec les fruits ou avec les légumes. Dites son nom, puis reliez-le à son groupe. »",
+   "first": "Demandez : « Qu'avez-vous mangé hier comme fruit ? Et comme légume ? » Nommez toutes les images avec leur article. Reliez ensemble la première.",
+   "stuck": "L'élève dit quand on le mange, en dessert ou dans la soupe. Expliquez-lui que c'est la façon de ranger de la cuisine."
+  },
+  "K:listening-to-noises": {
+   "say": "« Fermez les yeux et écoutez. Je fais un bruit. Ouvrez les yeux : quelle image fait ce bruit ? Entourez-la. »",
+   "first": "Lisez d'abord la page de l'enseignant : les bruits à imiter y sont écrits. Commencez par un bruit facile, hors de la fiche : frottez vos mains, tapez du pied. Puis faites la première ligne ensemble.",
+   "stuck": "Refaites le bruit deux fois, plus lentement. L'élève cache les images et les découvre une par une : « Est-ce que ça fait ce bruit ? »"
+  },
+  "K:talk-rules": {
+   "say": "« Sur chaque ligne, des enfants parlent ou écoutent. Est-ce qu'ils respectent la règle ? Coloriez le rond qui répond. »",
+   "first": "Demandez à la classe ses règles de parole : elle les connaît mieux que vous. Faites semblant de couper la parole à un élève : « Est-ce que je respecte la règle ? » Coloriez ensemble le premier rond.",
+   "stuck": "L'élève mime l'image avec un camarade, puis il dit ce qu'il a fait : parler, écouter, attendre. Il choisit le rond après."
+  },
+  "K:animal-groups-homes": {
+   "say": "« Cet animal vit-il à la ferme ou dans la nature ? Dites son nom et reliez-le à son groupe. »",
+   "first": "Faites deviner un animal de la ferme par son cri. Nommez toutes les images, puis placez la première en disant pourquoi.",
+   "stuck": "L'élève répond d'abord à une question : « Est-ce qu'un fermier lui donne à manger ? »",
+   "byType": {
+    "K-204": {
+     "say": "« Cet animal vit-il avec les gens ou dans la nature ? Dites son nom et reliez-le à son groupe. »",
+     "first": "Demandez quels animaux vivent chez les élèves. Nommez toutes les images, puis placez la première en disant pourquoi.",
+     "stuck": "L'élève répond d'abord à une question : « Est-ce que quelqu'un s'occupe de lui tous les jours ? »"
+    }
+   }
+  },
+  "K:greet-ask-and-tell": {
+   "say": "« Regardez la personne à qui l'enfant parle. Est-ce qu'il lui dit « tu » ou « vous » ? Dites la phrase, puis coloriez le rond. »",
+   "first": "Saluez un élève, puis faites-vous saluer comme si vous étiez une dame que l'on rencontre au marché. « Bonjour madame, comment allez-vous ? » À vous, la classe dit peut-être tu : précisez que la fiche parle des adultes que l'on ne connaît pas.",
+   "stuck": "L'élève dit les deux phrases à voix haute et écoute laquelle va avec la personne. Demandez : « Est-ce que tu joues avec elle à la récréation ? »"
+  },
+  "K:long-and-short-words": {
+   "say": "« Dites les trois mots et frappez leurs syllabes. Lequel est le plus long à dire ? Entourez son image. »",
+   "first": "Dites « mur » et « coccinelle ». « Le mur est grand, mais son nom est court ! » Frappez les deux mots. Nommez ensuite les images de la première ligne et faites-la ensemble.",
+   "stuck": "L'élève aligne un jeton par syllabe sous chaque image. La file la plus longue gagne, même si l'animal est tout petit."
+  },
+  "K:syllable-blend-take-away-swap": {
+   "say": "« Dites le mot. On enlève un morceau. Que reste-t-il ? Entourez l'image qui le montre. »",
+   "first": "Posez deux cubes côte à côte, un pour chaque syllabe de « rideau ». Retirez le second : il reste « riz ». Remettez-le et retirez le premier : il reste « dos ». Faites la première ligne avec les cubes.",
+   "stuck": "L'élève met un cube pour chaque syllabe et enlève lui-même le cube demandé. Il dit tout haut ce qui reste."
+  },
+  "K:opposites": {
+   "say": "« Regardez l'image. Quelle autre image montre le contraire ? Reliez les deux. »",
+   "first": "Levez les bras : « haut ». La classe fait le contraire et le dit : « bas ». Jouez encore avec « ouvert » et « lent », puis lisez à voix haute tous les mots de la fiche.",
+   "stuck": "L'élève mime la première image, puis son contraire. Il cherche ensuite l'image qui ressemble à son deuxième geste."
+  },
+  "K:act-out-verbs": {
+   "say": "« On bouge d'abord, puis j'ai une question. Écoutez et entourez l'animal qui répond. »",
+   "first": "Faites ramper deux doigts sur la table, puis faites-les bondir. La classe imite et dit le verbe. Lisez ensuite la première question, écrite sur la page de l'enseignant.",
+   "stuck": "L'élève fait le mouvement avec ses doigts et montre l'animal qui se déplace ainsi. Dites le verbe avec lui : « il rampe »."
+  },
+  "K:day-night": {
+   "say": "« Est-ce que cela va avec le jour ou avec la nuit ? Dites le nom de l'image, puis reliez-la. »",
+   "first": "Demandez ce que l'on voit dans le ciel quand on joue dans la cour, puis quand on va se coucher. Nommez toutes les images et placez ensemble la première.",
+   "stuck": "Demandez à l'élève : « Quand est-ce qu'on le voit dehors : à la récréation, ou quand tu dors ? » Il répond, puis il relie."
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "say": "« Je dis la comptine et vous la répétez : tout bas, puis normalement, puis en frappant. Ensuite, entourez l'image dont le nom rime. »",
+   "first": "Dites deux vers en marquant bien la fin. « Quels mots finissent pareil ? » Si la classe connaît la comptine, laissez-la la dire. Faites la première rime ensemble.",
+   "stuck": "Dites le mot de la comptine, puis le nom de chaque image, l'un après l'autre. L'élève lève le pouce quand la fin est pareille."
+  },
+  "K:book-parts": {
+   "say": "« C'est trois fois le même livre, mais le trait orange n'est pas au même endroit. Écoutez la question et entourez la bonne image. »",
+   "first": "Prenez un album de la classe et montrez la couverture, le titre, le dos et une page. Les élèves disent les mots avec vous. Lisez la première question et répondez ensemble.",
+   "stuck": "Laissez l'élève tenir l'album et montrer ce que l'on cherche. Il retrouve ensuite le même endroit sur la fiche."
+  },
+  "K:left-to-right": {
+   "say": "« Quand on écrit en français, on suit toujours le même chemin. Quelle image le montre ? Entourez-la. »",
+   "first": "Écrivez au tableau une phrase sur deux lignes et suivez-la du doigt. Au bout de la première ligne : « Et maintenant, où va mon doigt ? » Un élève montre.",
+   "stuck": "L'élève suit chaque flèche avec le doigt, en partant du point. Il compare avec la phrase du tableau."
+  },
+  "K:story-that-repeats": {
+   "say": "« Écoutez le conte. Un animal arrive, puis un autre. Écrivez 1, 2, 3 et 4 sous les animaux, dans l'ordre où ils arrivent. »",
+   "first": "Lisez le conte ; à chaque retour de la même phrase, la classe la dit avec vous. Demandez : « Qui arrive en premier ? » Écrivez 1 ensemble.",
+   "stuck": "Relisez jusqu'au premier animal et arrêtez-vous. L'élève met un jeton sur l'image, puis vous continuez. Il écrit les nombres à la fin."
+  },
+  "K:same-or-different-words": {
+   "say": "« Je dis deux mots. Est-ce le même mot deux fois, ou deux mots presque pareils ? Coloriez le rond. »",
+   "first": "Tournez-vous de profil ou cachez votre bouche. Dites « fer, verre », puis « fer, fer ». La classe lève le pouce si c'est pareil. Les mots à dire sont sur la page de l'enseignant.",
+   "stuck": "Redites les deux mots plus lentement, bouche visible cette fois. L'élève les répète, puis décide."
+  },
+  "K:character-feelings": {
+   "say": "« J'ai une petite histoire à lire. Comment se sent l'enfant ? Coloriez le rond sous le bon visage. »",
+   "first": "Nommez les émotions dessinées sur la fiche et montrez-les avec votre visage. La classe les refait. Lisez la première histoire et demandez : « Qu'est-ce qui lui arrive ? Alors, comment se sent-il ? »",
+   "stuck": "L'élève fait lui-même le visage. Relisez ce qui est arrivé à l'enfant. S'il donne un autre sentiment et l'explique bien, dites-lui que cela peut arriver aussi, puis cherchez celui de l'histoire."
+  },
+  "K:say-what-i-did": {
+   "say": "« Écoutez l'enfant. Est-ce avant, pendant ou après ? Entourez l'image. »",
+   "first": "Allez vers la porte : « Je vais ouvrir la porte. » Ouvrez : « J'ouvre la porte. » Revenez : « J'ai ouvert la porte. » La classe dit quand c'était. Lisez ensuite la première phrase de la fiche.",
+   "stuck": "L'élève joue les trois moments : il va boire, il boit, il a bu. Relisez la phrase, il montre le moment."
+  },
+  "K:say-when": {
+   "say": "« J'ai des phrases à lire. Le verbe vous dit quand : hier, aujourd'hui ou demain. Coloriez le rond. »",
+   "first": "Dites « Hier, j'ai mangé une pomme », puis « Demain, je vais manger une poire ». Montrez derrière vous pour hier, devant vous pour demain. La classe refait le geste.",
+   "stuck": "Relisez la phrase ; l'élève fait le geste avant de colorier. Il peut aussi essayer de dire « hier » devant : est-ce que ça sonne juste ?"
+  },
+  "K:say-who": {
+   "say": "« Qui fait l'action ? Écoutez « il », « elle », « ils » ou « elles » et entourez la bonne image. »",
+   "first": "Montrez un garçon qui s'est levé : « Il saute. » Puis deux filles : « Elles sautent. » Demandez à la classe ce qui a changé. Lisez la première phrase de la fiche.",
+   "stuck": "Demandez deux choses, l'une après l'autre : « Une personne ou plusieurs ? » puis « Un garçon ou une fille ? ». Certaines langues n'ont qu'un mot pour il et elle : redites la phrase sans vous presser."
+  },
+  "K:describe-and-say-more": {
+   "say": "« J'ai des devinettes à lire. Écoutez tous les indices avant de choisir. Entourez la réponse. »",
+   "first": "Jouez avec un objet de la classe : « C'est rond, ça roule, on le lance. » La classe attend le dernier indice pour répondre. Lisez ensuite la première devinette.",
+   "stuck": "Relisez un indice à la fois. L'élève barre légèrement l'image qui ne va pas. Celle qui reste est la réponse."
+  },
+  "K:make-the-sentence-longer": {
+   "say": "« Je commence une phrase. Quelle image la finit bien ? Entourez-la et dites la phrase entière. »",
+   "first": "Dites : « Je mets mon manteau parce que… » Écoutez plusieurs fins. Toutes celles qui ont du sens sont bonnes. Lisez le premier début de la fiche.",
+   "stuck": "Dites la phrase avec chaque image. L'élève garde celle qui a du sens, puis il redit tout, du début à la fin."
+  },
+  "K:letter-formation": {
+   "say": "« Repassez la lettre en partant du point orange. Suivez les flèches. Au bout de la ligne, essayez de l'écrire seul. »",
+   "first": "Tracez la lettre au tableau en disant chaque trait : où il commence, où il va. La classe la trace dans l'air, puis sur la table avec le doigt.",
+   "stuck": "L'élève repasse deux fois avec le doigt. Il choisit ensuite la plus belle lettre de sa ligne et n'en refait qu'une."
+  },
+  "K:tale-characters": {
+   "say": "« Un objet, une question : quel personnage de conte est-ce ? Entourez-le. »",
+   "first": "Demandez quels personnages de contes la classe connaît. Donnez un indice sur l'un d'eux : « Elle perd sa pantoufle au bal. » Lisez la première question.",
+   "stuck": "Redites l'indice et ajoutez-en un : ce qu'il mange, où il habite. Si l'élève ne connaît pas le conte, un camarade le raconte en deux phrases."
+  },
+  "K:predict-and-find-clues": {
+   "say": "« Écoutez le début de l'histoire. Que va-t-il se passer ? Cherchez les indices et entourez la suite. »",
+   "first": "Prenez une craie et tournez-vous vers le tableau : « Que vais-je faire ? À quoi le voyez-vous ? » Lisez le premier début, puis demandez l'indice avant la réponse.",
+   "stuck": "Relisez la phrase qui contient l'indice. L'élève dit « parce que… » pour chaque image possible et garde la plus sûre."
+  },
+  "K:weather-temperature": {
+   "say": "« Est-ce chaud ou froid ? Dites le nom de l'image et reliez-la à son groupe. »",
+   "first": "Demandez une chose très froide et une chose très chaude. La classe fait semblant de les toucher. Nommez ensuite les images.",
+   "stuck": "L'élève imagine sa main dessus : la retire-t-il parce que cela brûle, ou parce que c'est glacé ?"
+  },
+  "K:characters-in-a-play": {
+   "say": "« Je dis une phrase du conte. Qui parle ? Coloriez le rond sous ce personnage. »",
+   "first": "Racontez le conte en quelques phrases, ou faites-le raconter. Lisez ensuite la première réplique d'une voix neutre : une grosse voix donnerait la réponse. C'est la classe qui la rejoue avec la bonne voix.",
+   "stuck": "L'élève répète la phrase avec la voix du personnage qu'il choisit. Est-ce que ce personnage dirait cela ?"
+  },
+  "K:push-the-sounds": {
+   "say": "« Dites le mot très lentement. Écoutez où est le son demandé et coloriez le rond. »",
+   "first": "Posez trois jetons. Dites « s-o-l » en poussant un jeton par son, puis rapprochez-les : « sol ». Demandez : « Où est le son o ? » Faites la première ligne de la même façon.",
+   "stuck": "Reprenez les jetons : l'élève les pousse pendant que vous parlez. Il montre ensuite celui du son cherché."
+  },
+  "K:compare-two-stories": {
+   "say": "« Deux contes, un loup dans chacun. Ce que je montre, est-ce dans le premier, dans le deuxième ou dans les deux ? Coloriez le rond. »",
+   "first": "Demandez à la classe de raconter les deux contes. Si l'un est oublié, lisez-le : les deux textes sont sur la page de l'enseignant. Faites la première ligne ensemble.",
+   "stuck": "Posez deux questions simples : « Est-ce que c'est dans le premier ? Et dans le deuxième ? » Deux fois oui : c'est dans les deux."
+  },
+  "K:story-reminds-me-of": {
+   "say": "« Un enfant parle. Est-ce qu'il raconte sa vie, ou ce qu'il y a dans un livre ? Coloriez le rond. »",
+   "first": "Dites « Moi aussi, j'ai eu peur du noir », puis « Dans le livre, l'ours a peur du noir ». La classe trouve la différence. Lisez l'histoire de la page de l'enseignant, puis ce que dit le premier enfant.",
+   "stuck": "Demandez : « Est-ce que cela lui est arrivé à lui ? » Relisez en montrant l'enfant ou le livre."
+  },
+  "K:class-tools": {
+   "say": "« Il nous faut une réponse. Dans quel affichage la trouve-t-on ? Entourez-le. »",
+   "first": "Demandez : « Quel jour sommes-nous ? Où puis-je regarder ? » Un élève vous montre l'affichage. Lisez la première question de la fiche.",
+   "stuck": "L'élève se lève et va voir l'affichage de la classe. Il revient et cherche celui qui lui ressemble sur la fiche."
+  },
+  "K:types-of-texts": {
+   "say": "« J'ai plusieurs textes à lire. Est-ce une histoire, une poésie ou un documentaire ? Coloriez le rond. »",
+   "first": "Dites « La petite girafe avait mal au cou et ne voulait plus le dire », puis « La girafe est le plus haut des animaux ». La classe dit lequel raconte et lequel explique. Lisez le premier texte.",
+   "stuck": "Demandez : « Est-ce que ça raconte ? Est-ce que ça rime ? Est-ce que ça nous apprend quelque chose de vrai ? » Relisez le début du texte."
+  },
+  "K:text-layouts": {
+   "say": "« Regardez trois écrits sans les lire. Lequel va avec les indices que je donne ? Entourez-le. »",
+   "first": "Dessinez au tableau une liste, puis quelques lignes avec une signature. « Où est la recette ? Où est la lettre ? À quoi le voyez-vous ? » Lisez les premiers indices.",
+   "stuck": "L'élève cherche un seul indice à la fois : la liste, la signature, le dessin. Il montre où il l'a vu."
+  },
+  "K:spoken-written-words": {
+   "say": "« Je lis la phrase et votre doigt suit les mots. Coloriez le rond du mot que je demande. »",
+   "first": "Écrivez au tableau « La porte grince ». Lisez en montrant chaque mot, puis demandez : « Où est écrit porte ? » Lisez la première phrase de la fiche deux fois.",
+   "stuck": "Prenez le doigt de l'élève et relisez la phrase depuis le début, un mot, un pas. Arrêtez-vous sur le mot demandé."
+  },
+  "K:numbered-steps-how-to": {
+   "say": "« Cette fiche dit quoi faire, une étape après l'autre. Retrouvez l'ordre et écrivez 1, 2, 3 et 4. »",
+   "first": "Demandez à la classe comment on met une chaussure et faites exactement ce qu'elle dit : on ne ferme pas la chaussure avant d'y mettre le pied. Trouvez ensemble la première étape de la fiche.",
+   "stuck": "L'élève cherche d'abord la première étape, puis la dernière. Il ne reste que le milieu à ranger."
+  },
+  "K:ways-to-send-a-message": {
+   "say": "« À qui écrit-on ? Quel écrit convient : une carte, un message, une affiche ? Coloriez le rond. »",
+   "first": "Demandez : « Comment prévenir tous les habitants d'un immeuble ? Et comment dire merci à une seule personne ? » Écoutez les idées, puis lisez la première situation.",
+   "stuck": "Posez deux questions : « C'est pour une personne ou pour tout le monde ? Elle est près ou loin ? »"
+  },
+  "K:spell-first-words": {
+   "say": "« Complétez le mot. Regardez-le bien, cachez-le avec la main et écrivez-le. Ensuite, découvrez et comparez. »",
+   "first": "Écrivez « papa » au tableau. La classe le lit, dit ses lettres, ferme les yeux. Effacez une lettre : « Laquelle manque ? » Montrez comment on cache le modèle sur la fiche.",
+   "stuck": "L'élève cache seulement la moitié du mot. S'il s'est trompé, il montre la lettre à changer et la corrige lui-même."
+  },
+  "K:choose-a-book-and-read": {
+   "say": "« Un enfant cherche un livre. Regardez les trois couvertures : laquelle est pour lui ? Entourez-la. »",
+   "first": "Prenez deux albums de la classe : « J'aime les animaux. Lequel prendre ? Pourquoi ? » La classe regarde la couverture pour répondre. Lisez le premier souhait.",
+   "stuck": "Relisez ce que l'enfant aime. L'élève dit ce qu'il voit sur chaque couverture, puis choisit."
+  },
+  "K:small-moment-draw-write": {
+   "say": "« Deux dessins, deux phrases. Je lis le début de chaque phrase. Dessinez votre idée, puis dites la phrase entière : j'écrirai la fin. »",
+   "first": "Lisez à la classe les deux débuts de phrase de la fiche et donnez une idée à vous, avec trois traits au tableau. Chaque élève dit d'abord son idée à son voisin. Passez parmi eux pour écrire sous leur dictée.",
+   "stuck": "Demandez : « Où ? Avec qui ? Avec quoi ? » L'élève peut partir de la récréation de ce matin. S'il ne trouve pas ses mots, il dessine et vous lui prêtez la phrase."
   }
  }
 }

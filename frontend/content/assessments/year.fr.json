@@ -31,17 +31,17 @@
      "key": "K:shape-naming",
      "title": "Reconnaître et nommer les formes",
      "type": "K-368",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 3,
      "slot": 3,
      "unit": "frk-comparer-des-quantites",
      "unitSlug": "comparer-des-quantites-grande-section",
-     "lesson": 1,
-     "key": "K:compare-groups",
-     "title": "Faire des paires : plus, moins ou autant",
-     "type": "K-641",
+     "lesson": 5,
+     "key": "K:compare-groups#comparer-des-quantites-3",
+     "title": "Colorier le plus grand nombre",
+     "type": "K-606",
      "tasks": 2
     },
     {
@@ -53,7 +53,7 @@
      "key": "K:compare-size-extremes",
      "title": "Le plus grand, le plus haut",
      "type": "K-032",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 5,
@@ -75,7 +75,7 @@
      "key": "K:patterns",
      "title": "Qu’est-ce qui suit ?",
      "type": "K-046",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 7,
@@ -97,7 +97,7 @@
      "key": "2:share-and-group",
      "title": "Partager équitablement",
      "type": "K-639",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 9,
@@ -124,79 +124,87 @@
    ],
    "forms": {
     "A": {
-     "pages": 5,
+     "pages": 4,
      "cards": [
       [
        "3cfc40a12c0f3000",
-       "259f7792a4f97a81"
+       "0fdfd96b7684ef62"
       ],
       [
-       "a1da23071c9d422b"
+       "c8d4deb129275270",
+       "0880775c5242ae63"
       ],
       [
-       "306257440eac739c",
-       "39a4435880e35a1d"
+       "b2919e4531eb1875",
+       "eabde5e5ae742dda"
       ],
       [
-       "89c478f4840f12a7"
+       "095b8d2f59d447a8",
+       "e8de5b80e8c8dfbd"
       ],
       [
        "2de57e4886634962",
        "c7567a7a87cff221"
       ],
       [
-       "1f749d23c56e8a95"
+       "33de4f0bb6f06a0c",
+       "740bad556827b39d"
       ],
       [
-       "09e5e3ea5bd0b719",
-       "68578cebb10ee4a1"
+       "6aa77e7349672084",
+       "a7cc3d0f99a702ca"
       ],
       [
-       "e6b97ae4ad7854b1"
+       "31e3d1cf33a638ee",
+       "f50b11d5a733cfdd"
       ],
       [
-       "121dc7ca5b458d0f",
-       "1c95f602eddd6b5f"
+       "91733aef1dada446",
+       "7cbdc856ef85557e"
       ],
       [
-       "d1a074f315e7d522"
+       "d2c21351ee110700"
       ]
      ],
      "tasks": [
       [
        "28be1d9b3ae1d938",
-       "a86351c2646fe70a"
+       "303e61f57c314bf9"
       ],
       [
-       "5fa9202c7daf6d81"
+       "e85a6088fa2e0723",
+       "edb0fda53ac744e3"
       ],
       [
-       "0db169685d33ed40",
-       "9f7478b7e3c590c6"
+       "0689f5d767dfbb02",
+       "04ac9ff8326d0504"
       ],
       [
-       "af4e86244bb27638"
+       "ba3a8a749c4bec10",
+       "ed1a6f9f29352000"
       ],
       [
        "c0574f41b0af652c",
        "4dfadf8373e28bb4"
       ],
       [
-       "bb43fda99bdc2d68"
+       "76d70f7570cd5864",
+       "2c4d4cf095662612"
       ],
       [
-       "b3683e53a98b7e97",
-       "66929c229edac12c"
+       "5b9b5e0466ca99fd",
+       "0eef11ca0f7bb4ab"
       ],
       [
-       "d80474873ad8639e"
+       "9cc448be48b79550",
+       "a3f0ae3395fb9f4b"
       ],
       [
-       "eaeb7fec0d8ec480",
-       "d72463aec662c55d"
+       "8f5d60dd13229ee8",
+       "e264566b2cb6ca31"
       ],
       [
-       "8a6e574bfd606f77"
+       "316c3b88418cb6ee"
       ]
      ],
      "more": [
@@ -205,32 +213,7 @@
         "tk:e743bf5eafa91740"
        ],
        [
-        "tk:551b21a585f56531"
-       ]
-      ],
-      [
-       [
-        "wa:ae87f11c79f748ff",
-        "tk:adf3198640b712ff"
-       ]
-      ],
-      [
-       [
-        "tk:f7eae4d616ba9b53",
-        "pa:6ae851d0e02a16eb",
-        "pf:5e05b4b94225f9c1"
-       ],
-       [
-        "tk:8bf112272bc23d78",
-        "pa:612e4e2eae1500fe",
-        "pf:fe7fba1d7c76490b"
-       ]
-      ],
-      [
-       [
-        "tk:7ddf7c086752dbc1",
-        "pa:e73c5bdccc207643",
-        "pf:40ac724b6bf26ebe"
+        "tk:478c6a333c875ff0"
        ]
       ],
       [
@@ -239,51 +222,91 @@
       ],
       [
        [
-        "tk:78fb4f00e5752b0d",
-        "pa:287f97655daec422",
-        "pf:017238d040e8dff7"
-       ]
-      ],
-      [
-       [
-        "tk:b09e4a2f0dccde3f"
+        "tk:6c5baca732ff3d41"
        ],
        [
-        "tk:72ca4d68ab5f8732"
+        "tk:78ce7d41d028430a"
        ]
       ],
       [
        [
-        "tk:5f6f51733f549fd3"
-       ]
-      ],
-      [
-       [
-        "tk:42765275c0cc9574"
+        "tk:b7dae7927b336231",
+        "pa:7b71764e58e22811",
+        "pf:96ed4447d2e4e4ec"
        ],
        [
-        "tk:88b85be64899f53a"
+        "tk:6a51cd131e1c3182",
+        "pa:4820d3a51fe6dc19",
+        "pf:3d3fbbc3e0e97bce"
+       ]
+      ],
+      [
+       [],
+       []
+      ],
+      [
+       [
+        "tk:40c9682780e13f9e",
+        "pa:3e862ffa3b93e192",
+        "pf:5d9a7ad5bd724da8"
+       ],
+       [
+        "tk:8461e386341fc82e",
+        "pa:21fabf535b60c8f7",
+        "pf:65a803d82515d23f"
        ]
       ],
       [
        [
-        "tk:e4e117878f69e343"
+        "tk:0b20e48fc008e8e2"
+       ],
+       [
+        "tk:071dc559bc1760b8"
        ]
+      ],
+      [
+       [
+        "tk:c62f38f6fc261546"
+       ],
+       [
+        "tk:bb701d5b0da6efa8"
+       ]
+      ],
+      [
+       [
+        "tk:5cbaae052f0cfb77"
+       ],
+       [
+        "tk:ffa475bf1256809b"
+       ]
+      ],
+      [
+       []
       ]
      ],
      "pos": [
       [
        2,
-       1
+       0
       ],
       [
-       2
+       3,
+       1
       ],
       [
        0,
        1
       ],
       [
+       2,
+       3
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
        1
       ],
       [
@@ -291,13 +314,7 @@
        null
       ],
       [
-       2
-      ],
-      [
        null,
-       null
-      ],
-      [
        null
       ],
       [
@@ -305,7 +322,7 @@
        null
       ],
       [
-       6
+       1
       ]
      ],
      "kinds": [
@@ -314,43 +331,72 @@
        "w w w"
       ],
       [
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       ""
+       "own · 1",
+       "own · 1"
       ],
       [
        "w ? w",
        "w ? w"
       ],
       [
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "? w ?",
-       "? w ?"
+       "own · 2",
+       "own · 2"
       ],
       [
-       "? ·3"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "?",
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1"
+       "own · 3"
       ]
      ],
      "sizes": [
       [
        9,
+       7
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
        6
       ],
       [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -359,67 +405,50 @@
       ],
       [
        0
-      ],
-      [
-       8,
-       6
-      ],
-      [
-       0
-      ],
-      [
-       14,
-       10
-      ],
-      [
-       3
-      ],
-      [
-       8,
-       7
-      ],
-      [
-       0
       ]
      ]
     },
     "B": {
-     "pages": 5,
+     "pages": 4,
      "cards": [
       [
        "9a063e008506f5a1",
        "346417871ad84c5d"
       ],
       [
-       "37fca49054d6b13c"
+       "b095f652129a705f",
+       "61b78382d3488dd1"
       ],
       [
-       "57d7413091737ec6",
-       "5bd89d36d45cbb37"
+       "bd5e188a7b6042b0",
+       "9ca87a59f00cd267"
       ],
       [
-       "182d4b6266428d36"
+       "ffbda1a5571d1b23",
+       "74754bf987fac563"
       ],
       [
        "4ee814b810c99b1d",
        "ec5f52d6c6d1943f"
       ],
       [
-       "b82495e9fae172f5"
+       "27b7dcb75392373a",
+       "d4ba948d18592860"
       ],
       [
-       "3b0b709e0b49812e",
-       "ecdeaff6780af5b4"
+       "93482b0d75a5529f",
+       "9d7fcc81dd53a6af"
       ],
       [
-       "9822fccc8a722078"
+       "d9e63b6b0f04a9ca",
+       "4ae6e182d0520161"
       ],
       [
-       "7f2ef7b1d3db40a7",
-       "65d3e72cb8971bc3"
+       "0937c6f889fa7a67",
+       "49d1229a8e2293fe"
       ],
       [
-       "d46517bf7e774df7"
+       "32d118f4e3c21095"
       ]
      ],
      "tasks": [
@@ -428,35 +457,39 @@
        "bf8a35ecfdb77fef"
       ],
       [
-       "9af1d3709714ac2d"
+       "07ee82a6adbf17d4",
+       "b8c4fd0d1c834ae0"
       ],
       [
-       "4cfae05690259e84",
-       "e05483a71dd6e4bc"
+       "d4a2988bbc5e4716",
+       "ba4ec4f185358493"
       ],
       [
-       "ff2f3f61a43608b8"
+       "f3cf3a60f4a1d6fe",
+       "2069212024409b4e"
       ],
       [
        "5a721da0fe9ca03c",
        "d6ca78182a40e451"
       ],
       [
-       "2733a2e458a8cffb"
+       "48a3669c57436fa7",
+       "858eaed71352a2f6"
       ],
       [
-       "0bbe689d2e7bc698",
-       "5cfeecce082faa05"
+       "0c39a6a49c55efe8",
+       "7583ea91f1616729"
       ],
       [
-       "834b26d8ca91186a"
+       "a13626c30e6f0fb1",
+       "348b08fdbd43e61d"
       ],
       [
-       "a965deeb88c8be54",
-       "1ac9b4ba7c97e6c2"
+       "ab93e4de213505e1",
+       "f8a0c5c61935c966"
       ],
       [
-       "536bec57d1cb9495"
+       "b88e1c1a707d5c3c"
       ]
      ],
      "more": [
@@ -469,28 +502,27 @@
        ]
       ],
       [
-       [
-        "wa:5ec1d46209fb2827",
-        "tk:d3ac20d5ee2e8e71"
-       ]
+       [],
+       []
       ],
       [
        [
-        "tk:828cc053c5f3660e",
-        "pa:6937a6a28f68a416",
-        "pf:e1495ce9482dbb6e"
+        "tk:12fbd29167553dcc"
        ],
        [
-        "tk:dcd6f499db9e4b1a",
-        "pa:5789418cfcbd3aa3",
-        "pf:51c8eaa54d60c254"
+        "tk:3f6739b16f9463cd"
        ]
       ],
       [
        [
-        "tk:73c98ad7ad5462ad",
-        "pa:cc14347253a186a3",
-        "pf:1c5fbd3ca67fc8cc"
+        "tk:242e19d7644d032b",
+        "pa:22e3edb8e2d4796e",
+        "pf:9a51bdd907cccbcf"
+       ],
+       [
+        "tk:e7ec8a52b89b1e40",
+        "pa:ab00220aa682864e",
+        "pf:42a22f9387f57fa6"
        ]
       ],
       [
@@ -499,36 +531,42 @@
       ],
       [
        [
-        "tk:80134488a7926ce1",
-        "pa:19dbf0e239865127",
-        "pf:dc4a4eb4368d3b82"
-       ]
-      ],
-      [
-       [
-        "tk:36994ef89737e070"
+        "tk:e2248b614c57e5b2",
+        "pa:88a2a179d676f10c",
+        "pf:b4022c144abcdbc0"
        ],
        [
-        "tk:2a470ed047437beb"
+        "tk:6b16a388ef3526e3",
+        "pa:f762ac69406283a7",
+        "pf:64a784c290988779"
        ]
       ],
       [
        [
-        "tk:01c3fbc8443a22e1"
-       ]
-      ],
-      [
-       [
-        "tk:292ce4293fb6c9e9"
+        "tk:0e8c08a3a99b0328"
        ],
        [
-        "tk:0e90b5478564e806"
+        "tk:6fe477077edbbf4b"
        ]
       ],
       [
        [
-        "tk:2e1196eca9f084b2"
+        "tk:674099134abb65b5"
+       ],
+       [
+        "tk:fe5974621c3caaee"
        ]
+      ],
+      [
+       [
+        "tk:b084d8b47b9857f1"
+       ],
+       [
+        "tk:120781a2e6c008d4"
+       ]
+      ],
+      [
+       []
       ]
      ],
      "pos": [
@@ -537,20 +575,15 @@
        2
       ],
       [
+       2,
+       0
+      ],
+      [
+       1,
        0
       ],
       [
        0,
-       2
-      ],
-      [
-       0
-      ],
-      [
-       null,
-       null
-      ],
-      [
        1
       ],
       [
@@ -558,6 +591,11 @@
        null
       ],
       [
+       2,
+       0
+      ],
+      [
+       null,
        null
       ],
       [
@@ -565,7 +603,11 @@
        null
       ],
       [
-       6
+       null,
+       null
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -574,35 +616,39 @@
        "w w w"
       ],
       [
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       ""
+       "own · 1",
+       "own · 1"
       ],
       [
        "w ? w",
        "w ? w"
       ],
       [
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "? w ?",
-       "? w ?"
+       "own · 2",
+       "own · 2"
       ],
       [
-       "? ·3"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "?",
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1"
+       "own · 3"
       ]
      ],
      "sizes": [
@@ -611,6 +657,7 @@
        6
       ],
       [
+       0,
        0
       ],
       [
@@ -618,6 +665,7 @@
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -625,18 +673,20 @@
        6
       ],
       [
+       0,
        0
       ],
       [
-       17,
-       11
+       0,
+       0
       ],
       [
-       4
+       0,
+       0
       ],
       [
-       9,
-       7
+       0,
+       0
       ],
       [
        0
@@ -670,10 +720,10 @@
      "slot": 2,
      "unit": "frk-denombrer-jusqu-a-10",
      "unitSlug": "denombrer-jusqu-a-10-grande-section",
-     "lesson": 5,
-     "key": "K:count-how-many#denombrer-jusqu-a-10",
-     "title": "Compter et écrire combien",
-     "type": "K-006",
+     "lesson": 4,
+     "key": "K:subitize#denombrer-jusqu-a-10",
+     "title": "Coup d’œil rapide : voir sans compter",
+     "type": "K-017",
      "tasks": 2
     },
     {
@@ -685,7 +735,7 @@
      "key": "K:shape-naming",
      "title": "Reconnaître et nommer les formes",
      "type": "K-368",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 4,
@@ -696,17 +746,17 @@
      "key": "K:scene-search#formes-planes",
      "title": "Les formes planes autour de nous",
      "type": "K-371",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 5,
      "slot": 5,
      "unit": "frk-comparer-des-quantites",
      "unitSlug": "comparer-des-quantites-grande-section",
-     "lesson": 1,
-     "key": "K:compare-groups",
-     "title": "Faire des paires : plus, moins ou autant",
-     "type": "K-641",
+     "lesson": 5,
+     "key": "K:compare-groups#comparer-des-quantites-3",
+     "title": "Colorier le plus grand nombre",
+     "type": "K-606",
      "tasks": 2
     },
     {
@@ -718,7 +768,7 @@
      "key": "K:compare-size-extremes",
      "title": "Le plus grand, le plus haut",
      "type": "K-032",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "forms": {
@@ -727,47 +777,53 @@
      "cards": [
       [
        "3d538cba8cf70747",
+       "a1e5fc766b0ab138"
+      ],
+      [
+       "e18143bf5aee8cca",
        "ca25da864db06fad"
       ],
       [
-       "058b1593256d4166",
-       "503c88cc200bfedf"
+       "e6fc8f8b956ba117",
+       "efdfdeb17c6e75d1"
       ],
       [
-       "9911ef0f4423027b"
+       "b71a19231549dd1d",
+       "abf64385d85e72e0"
       ],
       [
-       "a695b13515acc341"
+       "7f39dfda611931ed",
+       "77eefd57e33ada4a"
       ],
       [
-       "618108578ae4ab14",
-       "476123c633e554f6"
-      ],
-      [
-       "f847765b91234f6e"
+       "2bdbac3ac0e3510c",
+       "ebe74712f851fc86"
       ]
      ],
      "tasks": [
       [
        "9beeff0a68983cd1",
-       "d72ae8fcbbef328f"
+       "54d4c55e61fe7830"
       ],
       [
-       "bbf17f106d6459f4",
-       "e84f722959f86629"
+       "1cf20e8c91131968",
+       "3a453f1f5ed29300"
       ],
       [
-       "4b3d55d0c6640bcb"
+       "fd38848617333b20",
+       "8b8f9b6caee8538f"
       ],
       [
-       "9be3b20cdec693f9"
+       "3246dca3b00080f0",
+       "bfb30ddfc3c87af9"
       ],
       [
-       "deafb7bf7108814f",
-       "fe3562489a15d3db"
+       "836355e7880d019e",
+       "9e05b64f1a1614d9"
       ],
       [
-       "fa39a3b57c2e3a8e"
+       "ede401ee9d06d13e",
+       "6fa9f78265a0b701"
       ]
      ],
      "more": [
@@ -776,70 +832,75 @@
         "tk:be62529924995f5c"
        ],
        [
+        "tk:9676b9850b142d32"
+       ]
+      ],
+      [
+       [
+        "tk:37b0e37a78bca795"
+       ],
+       [
         "tk:550d851c929f98f0"
        ]
       ],
       [
+       [],
+       []
+      ],
+      [
        [
-        "tk:8edb2eb57ed8c30b"
+        "tk:1cf5143a708b73e0",
+        "pa:c8b9023e5163d2f5"
        ],
        [
-        "tk:18328e04672bbd67"
+        "tk:a40ecb46f43beaf6",
+        "pa:71a85532507f68f0"
        ]
       ],
       [
        [
-        "wa:42243ef47e9ad394",
-        "tk:51dafb0e4631c0ab"
-       ]
-      ],
-      [
-       [
-        "wa:631fded467c52f5b",
-        "tk:50bc2ebbd7f3984d",
-        "pa:caaf8dec39f6cb8b"
-       ]
-      ],
-      [
-       [
-        "tk:5f493c407ad9916a",
-        "pa:144600c337288241",
-        "pf:00f3726e1bf85b05"
+        "tk:3e203475076a6faf"
        ],
        [
-        "tk:aa1314c38dbf8073",
-        "pa:d8d3ebc2b26d6b60",
-        "pf:f34d3ef43c36c4c6"
+        "tk:ba2a66c5bab114b5"
        ]
       ],
       [
        [
-        "tk:ab65dcc6fad63d98",
-        "pa:0a5f336a9d34c5fe",
-        "pf:b36f38d253e621d2"
+        "tk:06db41c77e63a028",
+        "pa:da4a4867a7675f1a",
+        "pf:f6674df0e48bfbb9"
+       ],
+       [
+        "tk:49da694e554e79db",
+        "pa:15c02ed54c7e1a53",
+        "pf:52a6281f39258965"
        ]
       ]
      ],
      "pos": [
       [
        0,
-       2
-      ],
-      [
-       null,
-       null
-      ],
-      [
-       2
-      ],
-      [
-       null
+       1
       ],
       [
        0,
        2
       ],
       [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       3,
        1
       ]
      ],
@@ -849,36 +910,37 @@
        "w w w"
       ],
       [
-       "?",
-       "?"
+       "w w w",
+       "w w w"
       ],
       [
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "write 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       ""
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
       [
        9,
+       8
+      ],
+      [
+       7,
        6
       ],
       [
-       8,
-       7
-      ],
-      [
-       0
-      ],
-      [
+       0,
        0
       ],
       [
@@ -886,6 +948,11 @@
        0
       ],
       [
+       0,
+       0
+      ],
+      [
+       0,
        0
       ]
      ]
@@ -895,47 +962,53 @@
      "cards": [
       [
        "7dc07f48d17513be",
-       "0fdfd96b7684ef62"
+       "b1270ad3bd365d1d"
       ],
       [
-       "b8349a3e15128a3e",
-       "f9d60a1daa74d7a2"
+       "cb347a2a40332065",
+       "8a04c57dee7b9320"
       ],
       [
-       "f5948c6ed2614c75"
+       "3c0a820736543617",
+       "1dfff2f9777fca59"
       ],
       [
-       "ad5f2d86c6849011"
+       "7ff9011d440ebb38",
+       "b44b38b4a6a74fe7"
       ],
       [
-       "3e1cdb85295d9e5d",
-       "e902ca9cae9bf127"
+       "7f6907aa8420b8f8",
+       "38ba9cb57011f9ff"
       ],
       [
-       "0ffabbd0624e9c97"
+       "6effe1ceb13640d0",
+       "79be241b4defd196"
       ]
      ],
      "tasks": [
       [
        "907f06a43620bdf8",
-       "659dfde33b845264"
+       "792e251d6299a233"
       ],
       [
-       "683f0ec92acc0e8d",
-       "c064e1f9c9eda6a6"
+       "dd0264dcdb241781",
+       "362ad41732f915d0"
       ],
       [
-       "2f559a12b147d0f7"
+       "6ba8df9f2ea3ebf2",
+       "0b6e5919970a420f"
       ],
       [
-       "ac7d8aaf324c0f2e"
+       "94cd8d94aee50d02",
+       "c6a1ffbe759bf6bd"
       ],
       [
-       "f4336192b36d61be",
-       "cea7abcf64913284"
+       "ae2d69275444bf19",
+       "5f04b1a250e653c9"
       ],
       [
-       "88604f934a63e1f2"
+       "cdd01efc727b319d",
+       "b1f5ff70628aece2"
       ]
      ],
      "more": [
@@ -944,71 +1017,76 @@
         "tk:8c708efff86e3903"
        ],
        [
-        "tk:478c6a333c875ff0"
+        "tk:8789697a3d83c945"
        ]
       ],
       [
        [
-        "tk:d952af006275ca49"
+        "tk:da8f9368039c5722"
        ],
        [
-        "tk:987c9f6d74cd67a3"
+        "tk:1aa2c67341a069a7"
        ]
       ],
       [
-       [
-        "wa:65ad5e1ae3b03573",
-        "tk:f495d93e8818346f"
-       ]
+       [],
+       []
       ],
       [
        [
-        "wa:eeb8fbd7720ff7f7",
-        "tk:30329a576a5afd85",
-        "pa:68e8054cd2545e68"
-       ]
-      ],
-      [
-       [
-        "tk:9a1a2bb6853d6455",
-        "pa:1df4b198ee8a028e",
-        "pf:21a5f8d48f8dfba4"
+        "tk:1e236d663d0ad5cd",
+        "pa:b8b768fb216e8895"
        ],
        [
-        "tk:8c8519305e46773c",
-        "pa:7b700903137dc482",
-        "pf:c7152eadd9881f48"
+        "tk:1c38bb751ae480b5",
+        "pa:9cb5632a7fde070b"
        ]
       ],
       [
        [
-        "tk:8532ccf3cc37ac29",
-        "pa:d2e552a193d03cc8",
-        "pf:a0572cee4f32bd04"
+        "tk:2c1fb9ddd2c5a342"
+       ],
+       [
+        "tk:8e1e83dea27f2793"
+       ]
+      ],
+      [
+       [
+        "tk:6abbee7f042e3d60",
+        "pa:3aa9adf19dcc8bc3",
+        "pf:fa849aebd1f32e15"
+       ],
+       [
+        "tk:0409132755293e72",
+        "pa:dc39ba74f2a76cb3",
+        "pf:aabe96448bfb28e5"
        ]
       ]
      ],
      "pos": [
       [
        1,
-       1
+       0
       ],
       [
-       null,
-       null
+       1,
+       0
       ],
       [
-       1
+       1,
+       3
       ],
       [
-       null
+       0,
+       2
       ],
       [
        0,
        1
       ],
       [
-       0
+       0,
+       2
       ]
      ],
      "kinds": [
@@ -1017,21 +1095,24 @@
        "w w w"
       ],
       [
-       "?",
-       "?"
+       "w w w",
+       "w w w"
       ],
       [
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "write 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       ""
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -1040,13 +1121,11 @@
        7
       ],
       [
-       9,
-       6
+       8,
+       4
       ],
       [
-       0
-      ],
-      [
+       0,
        0
       ],
       [
@@ -1054,6 +1133,11 @@
        0
       ],
       [
+       0,
+       0
+      ],
+      [
+       0,
        0
       ]
      ]
@@ -1089,7 +1173,7 @@
      "key": "K:shape-naming",
      "title": "Reconnaître et nommer les formes",
      "type": "K-368",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 3,
@@ -1111,7 +1195,7 @@
      "key": "K:compare-size-extremes",
      "title": "Le plus grand, le plus haut",
      "type": "K-032",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 5,
@@ -1134,17 +1218,19 @@
        "4b0398e694c04490"
       ],
       [
-       "20369c26aa05eb37"
+       "e3b22ccf4e80b5a6",
+       "3297a6e68e1f2644"
       ],
       [
        "50a9720b261e7836",
        "4cd89d10ed98c9ce"
       ],
       [
-       "6798f1d7b5503522"
+       "24b98054c3a7b29e",
+       "2ccef3348145c255"
       ],
       [
-       "55aefe0187f1ccef"
+       "c19d51fc0f444865"
       ]
      ],
      "tasks": [
@@ -1153,17 +1239,19 @@
        "53d7b26dace6ad5e"
       ],
       [
-       "24318aa52540f096"
+       "419a3f6055b73473",
+       "eb37a926215f3903"
       ],
       [
        "76d5658fb153c9d3",
        "957acd980e249717"
       ],
       [
-       "e84ec08389abd2de"
+       "41365b12055625d5",
+       "c3d2006546c9c660"
       ],
       [
-       "1cda00ba3c12b392"
+       "a5d4d37f8fa896ee"
       ]
      ],
      "more": [
@@ -1176,10 +1264,8 @@
        ]
       ],
       [
-       [
-        "wa:6e73cb0cae975abb",
-        "tk:ae8aeb1e85749469"
-       ]
+       [],
+       []
       ],
       [
        [
@@ -1195,16 +1281,21 @@
       ],
       [
        [
-        "tk:47c556b98b690ce4",
-        "pa:3ee0895c5b2c54fc",
-        "pf:ec9b37c6e7bcc0a4"
+        "tk:b234ded56bee7f4a",
+        "pa:f5059286cc0df4ca",
+        "pf:b8a502d50daf9c8f"
+       ],
+       [
+        "tk:e320f5cf54aab5fc",
+        "pa:8df214fa4fd1363e",
+        "pf:3f2f8107817ad63c"
        ]
       ],
       [
        [
-        "tk:6388e90ab63db1fe",
-        "pa:dcd02507dd1e8f14",
-        "pf:a7fa80ca0bfbf025"
+        "tk:25657c3fc611f45f",
+        "pa:6d6b53d8db48a21c",
+        "pf:215d2dd864d5deb3"
        ]
       ]
      ],
@@ -1214,17 +1305,19 @@
        0
       ],
       [
-       0
+       1,
+       2
       ],
       [
        1,
        2
       ],
       [
-       3
+       1,
+       0
       ],
       [
-       2
+       0
       ]
      ],
      "kinds": [
@@ -1233,17 +1326,19 @@
        "w w w"
       ],
       [
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       ""
+       "own · 1",
+       "own · 1"
       ],
       [
-       "?"
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -1252,6 +1347,7 @@
        4
       ],
       [
+       0,
        0
       ],
       [
@@ -1259,6 +1355,7 @@
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -1270,101 +1367,110 @@
      "pages": 3,
      "cards": [
       [
-       "45e7e4e0a05491eb",
-       "8a04c57dee7b9320"
+       "58c9ecd07d734c4f",
+       "2763cc0dd652cb6f"
       ],
       [
-       "5aa09e692b9cff42"
+       "da5b907f184e047a",
+       "472dae8da20e0d38"
       ],
       [
-       "f0d2c909eb64ead1",
-       "59bd8b881a1749cf"
+       "59bd8b881a1749cf",
+       "3d8b1de7ede92c19"
       ],
       [
-       "25fb98b9403327b1"
+       "72f548c09d36dd7e",
+       "2b81afe025ebec2b"
       ],
       [
-       "44132e332e02f048"
+       "61f471dddf89fd22"
       ]
      ],
      "tasks": [
       [
-       "1c66f4c19e3e12db",
-       "1e98c3ac9392c68b"
+       "200d311b5d5d34db",
+       "36a7373df86c4175"
       ],
       [
-       "f02a2112d8df842e"
+       "d68d07ecf8b66f24",
+       "af0f4c81c9febbaf"
       ],
       [
-       "33754e84fce7cff8",
-       "ddf8a5f1856b5157"
+       "ddf8a5f1856b5157",
+       "917451119bbc514c"
       ],
       [
-       "dc90798369280e63"
+       "47647b7a4d996c6f",
+       "e627c7df993f005d"
       ],
       [
-       "6d9b766439ae8793"
+       "7f2d1b7b265fa682"
       ]
      ],
      "more": [
       [
        [
-        "tk:824d3a327ed6c2fa"
+        "tk:da40ad328272721b"
        ],
        [
-        "tk:629761a2d7868ed5"
+        "tk:b5c0f5f1a3b199c2"
        ]
       ],
       [
-       [
-        "wa:e63fa99d527e36a7",
-        "tk:5c801a13c2e234b4"
-       ]
+       [],
+       []
       ],
       [
-       [
-        "tk:88aef41788ab4606",
-        "pa:06bcb0b27c5595d9",
-        "pf:e276cd7e74bff431"
-       ],
        [
         "tk:0e54f3a2e55952e5",
         "pa:ad2741e2dfa348c7",
         "pf:be15839a6081684f"
+       ],
+       [
+        "tk:1137d162a829e0cb",
+        "pa:69668400af005f75",
+        "pf:12d4f6e23c76d8cf"
        ]
       ],
       [
        [
-        "tk:707d285eb0f5ec73",
-        "pa:cc26f14bf0a2ccde",
-        "pf:6a36e8c1b074f52f"
+        "tk:9679d116864aa375",
+        "pa:8598bd9ae18461cd",
+        "pf:53a9bca50e8ae982"
+       ],
+       [
+        "tk:5b37e06787d50180",
+        "pa:eea5ceff68c4c557",
+        "pf:0683e5655bd4deca"
        ]
       ],
       [
        [
-        "tk:04fe4d65dcd58b05",
-        "pa:449ec6cff237c8e7",
-        "pf:ac61a25ead59ae7a"
+        "tk:dc5543c1d1d752d9",
+        "pa:e3259e98ede0ce55",
+        "pf:256b1fdba536e565"
        ]
       ]
      ],
      "pos": [
       [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
        2,
-       0
-      ],
-      [
        1
       ],
       [
-       1,
-       0
-      ],
-      [
-       1
-      ],
-      [
-       1
+       2
       ]
      ],
      "kinds": [
@@ -1373,17 +1479,19 @@
        "w w w"
       ],
       [
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       ""
+       "own · 1",
+       "own · 1"
       ],
       [
-       "?"
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -1392,6 +1500,7 @@
        4
       ],
       [
+       0,
        0
       ],
       [
@@ -1399,6 +1508,7 @@
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -1422,21 +1532,21 @@
      "slot": 1,
      "unit": "fr1-nombres-jusqu-a-10",
      "unitSlug": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
-     "lesson": 3,
-     "key": "1:add-within-10-models#nombres-jusqu-a-10",
-     "title": "Ajouter : réunir deux collections, le signe +",
-     "type": "G1-110",
-     "tasks": 1
+     "lesson": 6,
+     "key": "1:make-10#nombres-jusqu-a-10",
+     "title": "Faire 10 : les compléments à 10",
+     "type": "G1-106",
+     "tasks": 2
     },
     {
      "part": 2,
      "slot": 2,
      "unit": "fr1-espace-figures-planes",
      "unitSlug": "se-reperer-et-reconnaitre-les-figures-planes-cp",
-     "lesson": 1,
-     "key": "K:position-words",
-     "title": "Sur, sous, à côté, dedans, dehors",
-     "type": "K-064",
+     "lesson": 4,
+     "key": "1:shape-attributes#espace-figures-planes",
+     "title": "Décrire une figure : sommets et côtés",
+     "type": "G1-383",
      "tasks": 2
     },
     {
@@ -1444,10 +1554,10 @@
      "slot": 3,
      "unit": "fr1-nombres-jusqu-a-20",
      "unitSlug": "nombres-jusqu-a-20-la-dizaine-cp",
-     "lesson": 5,
-     "key": "1:tens-and-ones",
-     "title": "Une dizaine et des unités : de 11 à 19",
-     "type": "G1-564",
+     "lesson": 8,
+     "key": "1:number-line-placement#nombres-jusqu-a-20",
+     "title": "La droite graduée jusqu’à 30",
+     "type": "G1-275",
      "tasks": 1
     },
     {
@@ -1455,22 +1565,22 @@
      "slot": 4,
      "unit": "fr1-calculer-jusqu-a-20",
      "unitSlug": "calculer-jusqu-a-20-doubles-et-complements-cp",
-     "lesson": 3,
-     "key": "1:count-on-back-hops",
-     "title": "Avancer et reculer sur la droite graduée",
-     "type": "G1-116",
-     "tasks": 1
+     "lesson": 1,
+     "key": "1:doubles-halves",
+     "title": "Doubles et moitiés",
+     "type": "G1-287",
+     "tasks": 2
     },
     {
      "part": 5,
      "slot": 5,
      "unit": "fr1-tables-addition",
      "unitSlug": "tables-d-addition-et-soustraction-cp",
-     "lesson": 2,
-     "key": "1:fact-families",
-     "title": "Familles d’opérations et maisons des nombres",
-     "type": "G1-219",
-     "tasks": 2
+     "lesson": 1,
+     "key": "1:fluency-within-20#tables-addition",
+     "title": "D’abord jusqu’à la dizaine",
+     "type": "G1-439",
+     "tasks": 4
     },
     {
      "part": 6,
@@ -1488,10 +1598,10 @@
      "slot": 7,
      "unit": "fr1-nombres-jusqu-a-100",
      "unitSlug": "nombres-jusqu-a-100-cp",
-     "lesson": 5,
-     "key": "1:skip-counting",
-     "title": "Compter de 10 en 10, de 5 en 5, de 2 en 2",
-     "type": "G1-123",
+     "lesson": 2,
+     "key": "1:tens-and-ones#nombres-jusqu-a-100-2",
+     "title": "Dizaines et unités",
+     "type": "G1-120",
      "tasks": 2
     },
     {
@@ -1499,21 +1609,21 @@
      "slot": 8,
      "unit": "fr1-monnaie",
      "unitSlug": "la-monnaie-euros-pieces-et-billets-cp",
-     "lesson": 3,
-     "key": "2:shopping-money",
-     "title": "Payer le prix exact",
-     "type": "G2-472",
-     "tasks": 1
+     "lesson": 1,
+     "key": "1:coins",
+     "title": "Compter la monnaie",
+     "type": "G1-228",
+     "tasks": 2
     },
     {
      "part": 9,
      "slot": 9,
      "unit": "fr1-calculer-jusqu-a-100",
      "unitSlug": "calculer-jusqu-a-100-calcul-en-ligne-et-pose-cp",
-     "lesson": 1,
-     "key": "1:mental-math-to-100",
-     "title": "Ajouter et retirer des dizaines",
-     "type": "G1-558",
+     "lesson": 8,
+     "key": "2:column-method",
+     "title": "Poser une addition en colonnes",
+     "type": "G2-255",
      "tasks": 2
     },
     {
@@ -1532,119 +1642,123 @@
      "slot": 11,
      "unit": "fr1-solides-suites-donnees",
      "unitSlug": "solides-suites-et-donnees-cp",
-     "lesson": 3,
-     "key": "1:patterns-missing",
-     "title": "Suites : il en manque deux",
-     "type": "G1-155",
+     "lesson": 6,
+     "key": "1:bar-graphs",
+     "title": "Lire et construire un diagramme en barres",
+     "type": "G1-143",
      "tasks": 1
     }
    ],
    "forms": {
     "A": {
-     "pages": 5,
+     "pages": 4,
      "cards": [
       [
-       "75326a230b1a494d"
+       "89a2d554d31ed67d",
+       "3c976fbfbf8154b2"
       ],
       [
-       "d05b272aea6b5341",
-       "536ccbeebc00937c"
+       "a6efc20043266353",
+       "3d85da28be9824a5"
       ],
       [
-       "36b6a8edafd05fd4"
+       "8eb923ece70cf654"
       ],
       [
-       "e1400aafcd7aaf91"
+       "9cf9ff082f1fbdb7",
+       "c7dde60c51dac0fb"
       ],
       [
-       "4ee814b810c99b1d",
-       "ad9754026e918932"
+       "e8374c32421ff71a",
+       "849d15a898b29dc9",
+       "a738631d2ce4bf23",
+       "be34ce0b845f83d5"
       ],
       [
        "c44fe32b81f0150d",
        "093dcc78b98cf771"
       ],
       [
-       "b3c5fcac53893427",
-       "2838b69b3afbc9ee"
+       "341bef834108ba0e",
+       "88de4c74504d3ac8"
       ],
       [
-       "2ed09f1c2195e8f7"
+       "f368944e1c457ef4",
+       "87e1a90551837cf8"
       ],
       [
-       "75219d1fb41739ec",
-       "e9dd7673b495cf36"
+       "8020e406ae4a4370",
+       "c0ef17fa15168186"
       ],
       [
-       "6ccfdf6a49a75d18"
+       "2a4404fe009ffa54"
       ],
       [
-       "7c7ac84ab1ccd45a"
+       "d36ce84711101c80"
       ]
      ],
      "tasks": [
       [
-       "1cb9b63c5353cd53"
+       "7971d31677b37163",
+       "215ca1e39c9e484b"
       ],
       [
-       "cae0d1f90ccedad4",
-       "57437014f947fced"
+       "125ea833a21bad32",
+       "5657642c1695b79c"
       ],
       [
-       "5d0116c0e0b72e5d"
+       "9da873dbc29c92e7"
       ],
       [
-       "d11da5e095a87e9e"
+       "ee16eefaf5a40506",
+       "066e697b026de571"
       ],
       [
-       "7d93e00d4b3cf8b6",
-       "f9abca0065016e10"
+       "06c2b0c18aa83759",
+       "1dac5dbac86a14e2",
+       "1e39e644a635b320",
+       "956a39350ec9c5f7"
       ],
       [
        "bff7c32050a5b7a5",
        "8f67cce8be67bb9f"
       ],
       [
-       "1bdb5ae62e81e09e",
-       "5908355aaff41223"
+       "bb5a1107f0d7dba3",
+       "d187ba6e7ca3a0fe"
       ],
       [
-       "54aa1476c85df461"
+       "18697e8a2039c9c3",
+       "08c9771811c8efc7"
       ],
       [
-       "28b3870f962f18d1",
-       "889975d06d2f0057"
+       "e691f5404444570a",
+       "b38e67f43cdaa435"
       ],
       [
-       "c2d5c79a083f9692"
+       "b85e099faa5ced25"
       ],
       [
-       "998472d7c78234b3"
+       "7ee1b9c732f509ff"
       ]
      ],
      "more": [
       [
        [
-        "tk:7b12c01cc92c84f6"
-       ]
-      ],
-      [
-       [
-        "wa:89508ee444f0e107",
-        "tk:8d5715d142ce3031",
-        "pa:019b609abc6be228",
-        "pf:60fd208425fd347d"
+        "tk:1f7a82082f42ae31"
        ],
        [
-        "wa:e0c1795212b972f5",
-        "tk:e55565b7c336b27d",
-        "pa:6eaccc8665465df6",
-        "pf:e786c9f69c54053a"
+        "tk:2848697e5038ea29"
        ]
       ],
       [
        [
-        "tk:3de2c0fe36905ec6"
+        "wa:2fb23ba779255934",
+        "tk:07c84ad8a5436430"
+       ],
+       [
+        "wa:01d88a30435a0e60",
+        "tk:6070a7955916a586"
        ]
       ],
       [
@@ -1652,10 +1766,24 @@
       ],
       [
        [
-        "tk:a653e9e50fb08f3a"
+        "tk:41839030cb4b9319"
        ],
        [
-        "tk:de207221e6f5d3be"
+        "tk:d5a6b94c2634f358"
+       ]
+      ],
+      [
+       [
+        "tk:f90a12cce1d833d5"
+       ],
+       [
+        "tk:6761786c0cb929cc"
+       ],
+       [
+        "tk:74ac121548646d40"
+       ],
+       [
+        "tk:9fa6549a66fe7a7f"
        ]
       ],
       [
@@ -1667,152 +1795,162 @@
        ]
       ],
       [
+       [],
+       []
+      ],
+      [
+       [],
+       []
+      ],
+      [
        [
-        "tk:1b59daa7017fc111"
+        "tk:247dc43fafa2796c"
        ],
        [
-        "tk:a5ba99c9246cde1c"
+        "tk:a5c1a37c530536cb"
        ]
       ],
       [
        [
-        "tk:20a8cf988e6b0d30"
+        "tk:a5dca854473c1a7c"
        ]
       ],
       [
        [
-        "tk:5e797ec535024987"
-       ],
-       [
-        "tk:bf7bbfdc5f62a0e6"
-       ]
-      ],
-      [
-       [
-        "tk:38be2c4230fd95e4"
-       ]
-      ],
-      [
-       [
-        "tk:612e3d6e6e102262"
+        "tk:15aa37224ceabb23"
        ]
       ]
      ],
      "pos": [
       [
-       null
-      ],
-      [
-       3,
-       2
-      ],
-      [
-       null
-      ],
-      [
-       null
-      ],
-      [
        null,
        null
       ],
       [
-       null,
-       null
-      ],
-      [
-       null,
-       null
-      ],
-      [
-       1
-      ],
-      [
-       null,
-       null
-      ],
-      [
-       null
-      ],
-      [
+       2,
        0
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
       ]
      ],
      "kinds": [
       [
-       "w + w = ?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w w w",
-       "w w w"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w ? = ?"
+       "own · 3"
       ],
       [
-       "w w w w w w w w w w w → ?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w w + w = ? w + w = ? w − w = ? w − w = ?",
-       "w w w w + w = ? w + w = ? w − w = ? w − w = ?"
+       "own + 1/1 r1 · 1",
+       "own + 1/1 r1 · 1",
+       "own + 1/1 r1 · 1",
+       "own + 1/1 r1 · 1"
       ],
       [
        "write 1",
        "write 1"
       ],
       [
-       "w w w w w ? ? ?",
-       "w w w w w ? ? ?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 4"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w − w = ?",
-       "w − w = ?"
+       "own + 2/2 r1 · 2",
+       "own + 2/2 r0 · 2"
       ],
       [
-       "w w w w w w w w. w w w w. w w w w w-⁠w-⁠w ? = ?"
+       "own · 1"
       ],
       [
-       "? ?"
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       8
+       0,
+       0
       ],
       [
        0,
        0
       ],
       [
-       15
-      ],
-      [
-       20
-      ],
-      [
-       9,
-       8
+       0
       ],
       [
        0,
        0
       ],
       [
-       100,
-       90
-      ],
-      [
+       0,
+       0,
+       0,
        0
       ],
       [
-       69,
-       46
+       0,
+       0
       ],
       [
-       14
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
       ],
       [
        0
@@ -1820,110 +1958,114 @@
      ]
     },
     "B": {
-     "pages": 5,
+     "pages": 4,
      "cards": [
       [
-       "78d17935e94e6f18"
+       "8481a4ceace65766",
+       "0abc16dd45c734a3"
       ],
       [
-       "2a73df07016e77c9",
-       "cc1a80a990b8dc29"
+       "d2fa7864aa9ee8b0",
+       "41a37cf462b2197f"
       ],
       [
-       "5f6d7ccbdbfc0eac"
+       "2aafa0845631cddb"
       ],
       [
-       "67cb6a637b027bce"
+       "57632b7542829af0",
+       "24fb0b7e54e4de2f"
       ],
       [
-       "47e19efe58796ad1",
-       "b1270ad3bd365d1d"
+       "0324b880cf492bdc",
+       "457f4b5ed4fba0ca",
+       "3e8a21a8b2644243",
+       "42e8c22c9f6d8ed0"
       ],
       [
        "c1a5030f809a7b7e",
        "4b988dd2846ed881"
       ],
       [
-       "4ba4d4e438676d32",
-       "251ca790fe6961b3"
+       "9f07f4453a712b8a",
+       "c949f3d0ef9af9ff"
       ],
       [
-       "5a72b6d99112a8f8"
+       "632d354862354720",
+       "eaeb058aa70afb00"
       ],
       [
-       "6436fa12ca32bb7c",
-       "6a5b1e107c7fd331"
+       "78b880b920962267",
+       "3763707bef8b2cfd"
       ],
       [
-       "9e9176fbc54bc64d"
+       "3ebf77f4ed14d0cc"
       ],
       [
-       "a2d3ad12feb26da7"
+       "3df63eb6a9e63b71"
       ]
      ],
      "tasks": [
       [
-       "c8457f965ce0e53e"
+       "def4f8fc27ed12ab",
+       "5a1d1b696f9ccc8a"
       ],
       [
-       "f39886d4da9bae72",
-       "74ebae05e4128403"
+       "611de91423ebd093",
+       "b97a85c4685c4119"
       ],
       [
-       "1e018b34ffd33330"
+       "5af11cf6820174df"
       ],
       [
-       "23c41442abe4bb1e"
+       "cef2aa66a7c64bf5",
+       "0df389d1e32077e6"
       ],
       [
-       "53f1efacfdedd3b5",
-       "543fad7d2340fec0"
+       "e12167396fa09b72",
+       "0f18830098797876",
+       "dc867c49105b98c6",
+       "474a8bbeb3f1cafa"
       ],
       [
        "ed11e0328970da1a",
        "b8887e4f5959441e"
       ],
       [
-       "55304cbc142090c7",
-       "6c2ece9c0f74bdfc"
+       "50935a0ab90af8a0",
+       "444bedb1bfa9aa89"
       ],
       [
-       "8d61a36224fa02c7"
+       "0674edbee40705d0",
+       "5c405c73fc5e8b25"
       ],
       [
-       "c50fb2c0b86a82d0",
-       "5984ee2fc09d09e7"
+       "76d91cda7fbe2147",
+       "a706637e78612bc1"
       ],
       [
-       "00b064c1ebcf088a"
+       "f2fa8fc58b713446"
       ],
       [
-       "1e1a4aa3d49f9944"
+       "df0f92b865937bd5"
       ]
      ],
      "more": [
       [
        [
-        "tk:4c24f5b6d7973dda"
-       ]
-      ],
-      [
-       [
-        "wa:c1bebbfdbee58357",
-        "tk:4929ed08bc743cb6",
-        "pa:214eb126abdb14e4",
-        "pf:46742e846ae3dc26"
+        "tk:93a7743807ee46d9"
        ],
        [
-        "wa:fa0efefc4fe3e8af",
-        "tk:e194ffbe1224e853",
-        "pa:12bd683638b7350c",
-        "pf:a7121d1e46595558"
+        "tk:172917886a1a66d9"
        ]
       ],
       [
        [
-        "tk:cd85ca4b15a7448a"
+        "wa:777051a88bf9f936",
+        "tk:73f339bfba47bc66"
+       ],
+       [
+        "wa:7869f1c4535a8122",
+        "tk:38ae8e369282b9df"
        ]
       ],
       [
@@ -1931,10 +2073,24 @@
       ],
       [
        [
-        "tk:3b4e2be48ea41cc3"
+        "tk:c1c263734d72a426"
        ],
        [
-        "tk:764b9899c52e19f0"
+        "tk:442e68c6e231f150"
+       ]
+      ],
+      [
+       [
+        "tk:c8bae042a8044dca"
+       ],
+       [
+        "tk:9908e927e649c3c2"
+       ],
+       [
+        "tk:273b7f6849081b3e"
+       ],
+       [
+        "tk:1fee938c42e34fa8"
        ]
       ],
       [
@@ -1946,52 +2102,51 @@
        ]
       ],
       [
+       [],
+       []
+      ],
+      [
+       [],
+       []
+      ],
+      [
        [
-        "tk:f6cc67e6156df2bc"
+        "tk:d914ffbdd0fc45fe"
        ],
        [
-        "tk:e987971697509200"
+        "tk:90378bc8a8168cf4"
        ]
       ],
       [
        [
-        "tk:224feca4ab2e209e"
+        "tk:d7e549ba7e327251"
        ]
       ],
       [
        [
-        "tk:db65cab562f52af6"
-       ],
-       [
-        "tk:5b476a4405f1f5f1"
-       ]
-      ],
-      [
-       [
-        "tk:42951d08cf9a0143"
-       ]
-      ],
-      [
-       [
-        "tk:aaaba8a7db0b3c16"
+        "tk:a1b5ef10a152e48f"
        ]
       ]
      ],
      "pos": [
       [
+       null,
        null
       ],
       [
-       3,
+       0,
        1
       ],
       [
        null
       ],
       [
+       null,
        null
       ],
       [
+       null,
+       null,
        null,
        null
       ],
@@ -2004,7 +2159,8 @@
        null
       ],
       [
-       0
+       null,
+       null
       ],
       [
        null,
@@ -2014,84 +2170,94 @@
        null
       ],
       [
-       1
+       null
       ]
      ],
      "kinds": [
       [
-       "w + w = ?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w w w",
-       "w w w"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w ? = ?"
+       "own · 3"
       ],
       [
-       "w w w w w w w w w w w → ?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w w + w = ? w + w = ? w − w = ? w − w = ?",
-       "w w w w + w = ? w + w = ? w − w = ? w − w = ?"
+       "own + 1/1 r1 · 1",
+       "own + 1/1 r1 · 1",
+       "own + 1/1 r1 · 1",
+       "own + 1/1 r1 · 1"
       ],
       [
        "write 1",
        "write 1"
       ],
       [
-       "w w w w w ? ? ?",
-       "w w w w w ? ? ?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 4"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w − w = ?",
-       "w − w = ?"
+       "own + 2/2 r1 · 2",
+       "own + 2/2 r0 · 2"
       ],
       [
-       "w w w w w w w w. w w w w. w w w w w-⁠w-⁠w ? = ?"
+       "own · 1"
       ],
       [
-       "? ?"
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       9
+       0,
+       0
       ],
       [
        0,
        0
       ],
       [
-       14
-      ],
-      [
-       20
-      ],
-      [
-       10,
-       7
+       0
       ],
       [
        0,
        0
       ],
       [
-       90,
-       80
-      ],
-      [
+       0,
+       0,
+       0,
        0
       ],
       [
-       70,
-       45
+       0,
+       0
       ],
       [
-       13
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
       ],
       [
        0
@@ -2136,11 +2302,11 @@
      "slot": 3,
      "unit": "fr1-espace-figures-planes",
      "unitSlug": "se-reperer-et-reconnaitre-les-figures-planes-cp",
-     "lesson": 1,
-     "key": "K:position-words",
-     "title": "Sur, sous, à côté, dedans, dehors",
-     "type": "K-064",
-     "tasks": 2
+     "lesson": 3,
+     "key": "1:shape-attributes",
+     "title": "Reconnaître et nommer les figures planes",
+     "type": "G1-381",
+     "tasks": 1
     },
     {
      "part": 4,
@@ -2162,7 +2328,7 @@
      "key": "1:count-on-back-hops",
      "title": "Avancer et reculer sur la droite graduée",
      "type": "G1-116",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 6,
@@ -2178,27 +2344,175 @@
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
-       "b1270ad3bd365d1d"
+       "91c2c0cd8e56849f"
       ],
       [
        "78d17935e94e6f18"
       ],
       [
-       "14ab0d770ab4399b",
-       "fc552a8e525082e7"
+       "3ac09ee9e60eb7f8"
       ],
       [
-       "76228917251975e4"
+       "36b6a8edafd05fd4"
       ],
       [
-       "8c320c7004583c23"
+       "30c69c9c1951599b",
+       "abe3ac6a7ae1df81"
       ],
       [
-       "d850d4cc63b65065",
-       "851c626c8407fe48"
+       "d6a35b9c408cccb2",
+       "1748d38a578aa3bf"
+      ]
+     ],
+     "tasks": [
+      [
+       "7e12db1c0f31a6f6"
+      ],
+      [
+       "a8532a4abc3aeb01"
+      ],
+      [
+       "c70123460dbd0207"
+      ],
+      [
+       "5d0116c0e0b72e5d"
+      ],
+      [
+       "d95cd44c973c493e",
+       "a45bbefe00b7960a"
+      ],
+      [
+       "80c7ec84499430bb",
+       "5d82b3684c8fa6b5"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:8b823fbc674f526d"
+       ]
+      ],
+      [
+       [
+        "tk:676853a831b2a06f"
+       ]
+      ],
+      [
+       [
+        "wa:f40bfdbbd666cd10",
+        "tk:caf2ac4f5822f6ca"
+       ]
+      ],
+      [
+       [
+        "tk:3de2c0fe36905ec6"
+       ]
+      ],
+      [
+       [],
+       []
+      ],
+      [
+       [
+        "tk:0196b9d3603cf641"
+       ],
+       [
+        "tk:fc63635832272279"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       1
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w + w = ?"
+      ],
+      [
+       "w − w = ?"
+      ],
+      [
+       "choose 2"
+      ],
+      [
+       "w ? = ?"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       0
+      ],
+      [
+       15
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b1270ad3bd365d1d"
+      ],
+      [
+       "5003c137f3845f4d"
+      ],
+      [
+       "7a1d104b00d2afba"
+      ],
+      [
+       "5f6d7ccbdbfc0eac"
+      ],
+      [
+       "d09669d895ddad2a",
+       "2e42ed23f34d6a72"
+      ],
+      [
+       "9a813563a9dbc116",
+       "0247a13d09bc9102"
       ]
      ],
      "tasks": [
@@ -2206,21 +2520,21 @@
        "acf11090a0fb881d"
       ],
       [
-       "a8532a4abc3aeb01"
+       "815219d62ab964ed"
       ],
       [
-       "8686b6fe8811385a",
-       "e5c46c279a5a488f"
+       "b0ccd95e37cd56cf"
       ],
       [
-       "7cfb530f99f7474d"
+       "1e018b34ffd33330"
       ],
       [
-       "797d868f5e1b03a1"
+       "866512ac9b7626cb",
+       "7b1a0c7b0c976806"
       ],
       [
-       "eef048957060d94b",
-       "72ca332bddf158e9"
+       "8268e6f3280c757d",
+       "f4eb659235d7bd2c"
       ]
      ],
      "more": [
@@ -2231,37 +2545,30 @@
       ],
       [
        [
-        "tk:676853a831b2a06f"
+        "tk:5df7c983a923333a"
        ]
       ],
       [
        [
-        "wa:dc6eda693d8d15a0",
-        "tk:b47abd15787fa75b",
-        "pa:7f43c22765007625",
-        "pf:079abb63bd2ceabc"
-       ],
-       [
-        "wa:4e7fb65e5d939aa9",
-        "tk:e1ce037b5f52b26f",
-        "pa:8970bb5cf7822aad",
-        "pf:3e96ff8539d412cc"
+        "wa:ed64ca98aa34e9ab",
+        "tk:f1332090283bca79"
        ]
       ],
       [
        [
-        "tk:9880b904e428d015"
+        "tk:cd85ca4b15a7448a"
        ]
       ],
       [
+       [],
        []
       ],
       [
        [
-        "tk:4e68e42de6105ed8"
+        "tk:b437fb0a8757c5c7"
        ],
        [
-        "tk:bf92bf6e8cf00552"
+        "tk:4db4e3dac735c5f9"
        ]
       ]
      ],
@@ -2273,168 +2580,13 @@
        null
       ],
       [
-       1,
-       2
-      ],
-      [
-       null
-      ],
-      [
-       null
-      ],
-      [
-       null,
-       null
-      ]
-     ],
-     "kinds": [
-      [
-       "w + w = ?"
-      ],
-      [
-       "w − w = ?"
-      ],
-      [
-       "w w w",
-       "w w w"
-      ],
-      [
-       "w ? = ?"
-      ],
-      [
-       "w w w w w w w w w w w → ?"
-      ],
-      [
-       "one",
-       "one"
-      ]
-     ],
-     "sizes": [
-      [
-       7
-      ],
-      [
-       9
-      ],
-      [
-       0,
        0
       ],
       [
-       13
-      ],
-      [
-       20
-      ],
-      [
-       9,
-       7
-      ]
-     ]
-    },
-    "B": {
-     "pages": 3,
-     "cards": [
-      [
-       "b3dfd80127d3ed5f"
-      ],
-      [
-       "984e6d549befda83"
-      ],
-      [
-       "2516defd1dea1bc3",
-       "22aa0c9ec0654ff9"
-      ],
-      [
-       "7e1ebc7149ba2f59"
-      ],
-      [
-       "b3413bd1264e5740"
-      ],
-      [
-       "c1bcf4d6bf2022af",
-       "c7567a7a87cff221"
-      ]
-     ],
-     "tasks": [
-      [
-       "036816e9811cc1fc"
-      ],
-      [
-       "2369d79cd3886af6"
-      ],
-      [
-       "c973afece6b66dd7",
-       "c53db8cdb7202d56"
-      ],
-      [
-       "0f031df4a587e278"
-      ],
-      [
-       "e8dafbfbe0e2c343"
-      ],
-      [
-       "215ca1e39c9e484b",
-       "25d46cc977c73d22"
-      ]
-     ],
-     "more": [
-      [
-       [
-        "tk:a4fb508ac59c8b3c"
-       ]
-      ],
-      [
-       [
-        "tk:93a7743807ee46d9"
-       ]
-      ],
-      [
-       [
-        "wa:9d7d8ccd5063df8c",
-        "tk:299db814dee8cb48",
-        "pa:869c1187eaed81f7",
-        "pf:0002a6405ede9e0e"
-       ],
-       [
-        "wa:a9dc221b94315e48",
-        "tk:f542edce425dfd45",
-        "pa:d7d1099d94179b7a",
-        "pf:3be1a512799bc872"
-       ]
-      ],
-      [
-       [
-        "tk:510d0de09aabd16c"
-       ]
-      ],
-      [
-       []
-      ],
-      [
-       [
-        "tk:2848697e5038ea29"
-       ],
-       [
-        "tk:4a302fbc2ae46d00"
-       ]
-      ]
-     ],
-     "pos": [
-      [
        null
       ],
       [
-       null
-      ],
-      [
-       2,
-       1
-      ],
-      [
-       null
-      ],
-      [
+       null,
        null
       ],
       [
@@ -2450,40 +2602,40 @@
        "w − w = ?"
       ],
       [
-       "w w w",
-       "w w w"
+       "choose 2"
       ],
       [
        "w ? = ?"
       ],
       [
-       "w w w w w w w w w w w → ?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "one",
-       "one"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       6
+       7
       ],
       [
        10
       ],
       [
+       0
+      ],
+      [
+       14
+      ],
+      [
        0,
        0
       ],
       [
-       12
-      ],
-      [
-       20
-      ],
-      [
-       10,
-       6
+       0,
+       0
       ]
      ]
     }
@@ -2518,7 +2670,7 @@
      "key": "K:shape-naming",
      "title": "Reconnaître et nommer les formes",
      "type": "K-368",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 3,
@@ -2540,7 +2692,7 @@
      "key": "K:compare-size-extremes",
      "title": "Le plus grand, le plus haut",
      "type": "K-032",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 5,
@@ -2562,7 +2714,7 @@
      "key": "K:patterns",
      "title": "Qu’est-ce qui suit ?",
      "type": "K-046",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 7,
@@ -2580,11 +2732,11 @@
      "slot": 8,
      "unit": "frk-problemes",
      "unitSlug": "problemes-ajouter-retirer-partager-grande-section",
-     "lesson": 1,
-     "key": "K:combine-groups",
-     "title": "Combien en tout ?",
-     "type": "K-028",
-     "tasks": 1
+     "lesson": 2,
+     "key": "K:take-away",
+     "title": "Enlever : combien en reste-t-il ?",
+     "type": "K-451",
+     "tasks": 2
     }
    ],
    "forms": {
@@ -2592,96 +2744,79 @@
      "pages": 4,
      "cards": [
       [
-       "013a6f31c453e8a4",
-       "2f8fd7dc7f83df33"
+       "68578cebb10ee4a1",
+       "4ca4efb150d950e7"
       ],
       [
-       "53c8667fa054db52"
+       "ea5c13c28a805a9b",
+       "fd8d6c6c503090c6"
       ],
       [
        "f1fca6fb2f1ec790",
-       "c3437c755a3092de"
+       "1f33d77f84f30192"
       ],
       [
-       "03c31b38e0a8f524"
+       "ab471b40df0b135a",
+       "9efcbe16cc753867"
       ],
       [
        "0d00285b5c95ab18",
        "75326a230b1a494d"
       ],
       [
-       "472c79a0a48aff65"
+       "32709a40fd4f746b",
+       "58d67e73e0ce451b"
       ],
       [
-       "3b0eeb4d03f8e20d",
-       "ca25da864db06fad"
+       "5617efce6649cfb4",
+       "dd78379143dc1c61"
       ],
       [
-       "7857ebb9c518ffb2"
+       "ad9754026e918932",
+       "b3dfd80127d3ed5f"
       ]
      ],
      "tasks": [
       [
-       "255c7613fd9c1282",
-       "16ea04af72dff4a4"
+       "3dc5992f7decb18f",
+       "216229b5486a8625"
       ],
       [
-       "a9589f8a1fc04a59"
+       "32b1269e23b07cc0",
+       "a481f74192b9fcd4"
       ],
       [
        "f21fa91597ed51d0",
-       "0e38de2bffa42e8f"
+       "270cf55b347536ba"
       ],
       [
-       "96eb1d8bc3e292a9"
+       "0b3af1d73819f210",
+       "f9d5ed762c60c6a2"
       ],
       [
        "d59d3c6aba4cf269",
        "31454ee7003da7aa"
       ],
       [
-       "1d26e7be6a1341f8"
+       "1a3527509f6f877c",
+       "e352d35ee794d4af"
       ],
       [
-       "fcf694a9313b62fd",
-       "0c39a6a49c55efe8"
+       "b5d916f245bff4de",
+       "3942d0d52925b124"
       ],
       [
-       "3b04d465b9bb4ae1"
+       "992e56d26ca8ea59",
+       "4134c7e7efdde6b4"
       ]
      ],
      "more": [
       [
        [
-        "tk:e9f9043b3bce7e27"
+        "tk:5e8b93dfc6e1db3d"
        ],
        [
-        "tk:d758c5d9654e19cf"
-       ]
-      ],
-      [
-       [
-        "wa:28e730e13412df57",
-        "tk:0721dfd8f9df721d"
-       ]
-      ],
-      [
-       [
-        "tk:03d29bbf45302172",
-        "pa:e5bc1f99a06649eb",
-        "pf:9e1419b3403dd1d9"
-       ],
-       [
-        "tk:8904f8f6cf7bbf4b",
-        "pa:0540c4c0cde76eb9",
-        "pf:da4aaf5e9fb5f08a"
-       ]
-      ],
-      [
-       [
-        "tk:06eb144788a954ab",
-        "pa:03f66fba72bab95b",
-        "pf:97288b63377d355b"
+        "tk:abf3664892e110e8"
        ]
       ],
       [
@@ -2690,52 +2825,92 @@
       ],
       [
        [
-        "tk:0eb419ef379a9f74",
-        "pa:6bc7ad4d541b4bb8",
-        "pf:3996a6d5a9b7b3ba"
-       ]
-      ],
-      [
-       [
-        "tk:021c49c5d3dc5d08"
+        "tk:03d29bbf45302172",
+        "pa:e5bc1f99a06649eb",
+        "pf:9e1419b3403dd1d9"
        ],
        [
-        "tk:0e8c08a3a99b0328"
+        "tk:a4e636ce56213ab3",
+        "pa:6203e21689eef091",
+        "pf:b23c86addb4e2abd"
        ]
       ],
       [
        [
-        "tk:fc1d4a760e0191ba"
+        "tk:4a54e7c89a97bcfc",
+        "pa:189802d2e8c18f73",
+        "pf:0a8418a19cbfbfcd"
+       ],
+       [
+        "tk:46f20f615d2f2b86",
+        "pa:d199a779f18c4122",
+        "pf:30bbfeb583f71bc7"
+       ]
+      ],
+      [
+       [],
+       []
+      ],
+      [
+       [
+        "tk:0db58043c5ee3097",
+        "pa:614eb9fe9868ca5e",
+        "pf:1fa23327fa2192bf"
+       ],
+       [
+        "tk:1e2513b135908188",
+        "pa:a97609ea8ea3ca7f",
+        "pf:8adcb6bfdeae5661"
+       ]
+      ],
+      [
+       [
+        "tk:9f84a86e86cf1a66"
+       ],
+       [
+        "tk:7cb2a4190fa7b03c"
+       ]
+      ],
+      [
+       [
+        "tk:d29626dceb3339c3"
+       ],
+       [
+        "tk:191a460bbd9405ef"
        ]
       ]
      ],
      "pos": [
       [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
        1,
        2
       ],
       [
-       2
+       2,
+       0
+      ],
+      [
+       null,
+       null
       ],
       [
        1,
        0
       ],
       [
-       3
-      ],
-      [
        null,
        null
       ],
       [
-       1
-      ],
-      [
        null,
-       null
-      ],
-      [
        null
       ]
      ],
@@ -2745,36 +2920,41 @@
        "w w w"
       ],
       [
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       ""
+       "own · 1",
+       "own · 1"
       ],
       [
        "w ? w",
        "w ? w"
       ],
       [
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "? w ?",
-       "? w ?"
+       "own · 2",
+       "own · 2"
       ],
       [
-       "+ = ?"
+       "one",
+       "one"
       ]
      ],
      "sizes": [
       [
-       9,
-       6
+       10,
+       7
       ],
       [
+       0,
        0
       ],
       [
@@ -2782,6 +2962,7 @@
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -2789,14 +2970,16 @@
        8
       ],
       [
+       0,
        0
       ],
       [
-       16,
-       6
+       0,
+       0
       ],
       [
-       8
+       8,
+       6
       ]
      ]
     },
@@ -2804,84 +2987,90 @@
      "pages": 4,
      "cards": [
       [
-       "68578cebb10ee4a1",
-       "12991ad8bf4b8278"
+       "1e05eb1c316f1845",
+       "ef3c6b3aee2fcc07"
       ],
       [
-       "41be1e2e521fd289"
+       "73a9e873f9065f6b",
+       "52ebf3272ee1b8bf"
       ],
       [
-       "9f19a529076258cc",
+       "51c93ac858784d77",
        "6399fcfc761fde9b"
       ],
       [
-       "cbf7ab5581eda3d4"
+       "4e242af0895974fd",
+       "a21f03cf6c979eea"
       ],
       [
        "5003c137f3845f4d",
        "b1270ad3bd365d1d"
       ],
       [
-       "f3da428d243198d8"
+       "90c0a59851b69759",
+       "6967aae9894993a5"
       ],
       [
-       "d3a564a7e447b8d4",
-       "e18143bf5aee8cca"
+       "2afec0016f796c94",
+       "68cfa793c5748f4d"
       ],
       [
-       "f97b4c82c1292498"
+       "d850d4cc63b65065",
+       "c7567a7a87cff221"
       ]
      ],
      "tasks": [
       [
-       "0264d4fc9b96533a",
-       "ac010dc937cd99a4"
+       "7249dac2264c3bc6",
+       "38bfb1d93b65f24b"
       ],
       [
-       "e63f41fc882baf30"
+       "c67fc55ffa0c9194",
+       "9727c39c14807f06"
       ],
       [
-       "40b7839c2115685c",
+       "1a75b0e3990c900a",
        "373780c86f4ede18"
       ],
       [
-       "ae5ecc12141a1aad"
+       "5e3f5f42e4e43f0f",
+       "df83f7374978502d"
       ],
       [
        "1783fe2ac42b9432",
        "eb146fd71b7ff213"
       ],
       [
-       "95aacee8b96ec99c"
+       "60efcd3ab1f2f2e7",
+       "e1fbdc4cb036ccfc"
       ],
       [
-       "59e422b8acf8039c",
-       "5b9b5e0466ca99fd"
+       "12a3ef8986fd927b",
+       "fe7757d093d184ec"
       ],
       [
-       "90156be15b28e937"
+       "57155f0428209962",
+       "ae6ba88d7e80aa2a"
       ]
      ],
      "more": [
       [
        [
-        "tk:5e8b93dfc6e1db3d"
+        "tk:d6a7ceb9b049797c"
        ],
        [
-        "tk:268a266cede77eac"
+        "tk:db907950d13004c9"
        ]
       ],
       [
-       [
-        "wa:8a21cdd5ecf0d3f5",
-        "tk:7033d359689fe870"
-       ]
+       [],
+       []
       ],
       [
        [
-        "tk:7c93bc3a20d3f1dd",
-        "pa:7972ff2cfbe1d866",
-        "pf:03dcc1283f9a4294"
+        "tk:4da7d52d626a8c77",
+        "pa:5a46d4de8943f55d",
+        "pf:45115ed2a8e0400d"
        ],
        [
         "tk:7f345ced820d49bb",
@@ -2891,9 +3080,14 @@
       ],
       [
        [
-        "tk:57e90689d57ac945",
-        "pa:3a83395782656284",
-        "pf:43a1720f6fd0bf3f"
+        "tk:b5705cf57397a000",
+        "pa:5ce665073ffb589a",
+        "pf:36935a68bc01bcc9"
+       ],
+       [
+        "tk:c64f03a2585712fb",
+        "pa:982a54eef8b5d2fc",
+        "pf:30d204b27661c722"
        ]
       ],
       [
@@ -2902,52 +3096,64 @@
       ],
       [
        [
-        "tk:275dd4e76339b963",
-        "pa:a31af9abd8319f36",
-        "pf:a3a3647738300958"
-       ]
-      ],
-      [
-       [
-        "tk:8fc03a4e2d696abb"
+        "tk:aa9bd745dbb54b72",
+        "pa:683c7c3c8ad02bfc",
+        "pf:c89b8f7cbe7fde17"
        ],
        [
-        "tk:0b20e48fc008e8e2"
+        "tk:409a2b3da9a0d872",
+        "pa:557aea1607646c34",
+        "pf:6f1909b2b866ec66"
        ]
       ],
       [
        [
-        "tk:4ced0c053d918b29"
+        "tk:0902c40d139f1c0f"
+       ],
+       [
+        "tk:b09de8fca59ed55a"
+       ]
+      ],
+      [
+       [
+        "tk:5af762c50c37c816"
+       ],
+       [
+        "tk:cd9031fbfaaa33a0"
        ]
       ]
      ],
      "pos": [
       [
-       0,
+       1,
        0
       ],
       [
-       0
+       0,
+       2
+      ],
+      [
+       0,
+       2
       ],
       [
        1,
-       2
-      ],
-      [
-       2
+       3
       ],
       [
        null,
        null
       ],
       [
-       2
+       2,
+       0
       ],
       [
        null,
        null
       ],
       [
+       null,
        null
       ]
      ],
@@ -2957,36 +3163,41 @@
        "w w w"
       ],
       [
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       ""
+       "own · 1",
+       "own · 1"
       ],
       [
        "w ? w",
        "w ? w"
       ],
       [
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "? w ?",
-       "? w ?"
+       "own · 2",
+       "own · 2"
       ],
       [
-       "+ = ?"
+       "one",
+       "one"
       ]
      ],
      "sizes": [
       [
        10,
-       6
+       7
       ],
       [
+       0,
        0
       ],
       [
@@ -2994,6 +3205,7 @@
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -3001,14 +3213,1650 @@
        7
       ],
       [
+       0,
        0
       ],
       [
-       19,
-       7
+       0,
+       0
       ],
       [
-       7
+       9,
+       6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-literacy-end",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "evaluations-francais-cp",
+   "plan": "plan-1-literacy",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "fr1-lit-sons-n-p-t-d-b-on-an",
+     "unitSlug": "sons-n-p-t-d-b-on-an-cp",
+     "lesson": 8,
+     "key": "K:read-decodable-text#je-lis-une-petite-histoire",
+     "title": "Je lis tout seul une petite histoire",
+     "type": "G1-052",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "fr1-lit-cursive-et-copie",
+     "unitSlug": "ecriture-cursive-et-copie-cp",
+     "lesson": 5,
+     "key": "K:spaces-between-words#l-espace-entre-les-mots",
+     "title": "Un espace entre les mots",
+     "type": "G1-730",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "fr1-lit-sons-c-g-e-oi-eu-z",
+     "unitSlug": "sons-c-qu-g-oi-eu-z-cp",
+     "lesson": 8,
+     "key": "1:silent-final-letters#lettres-finales-muettes",
+     "title": "chat, chaton : la lettre que je n’entends pas",
+     "type": "G1-058",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "fr1-lit-sons-in-au-en-ai-c-g-doux",
+     "unitSlug": "sons-in-ain-au-eau-en-ai-cp",
+     "lesson": 9,
+     "key": "1:letters-that-change-sound#s-c-g-selon-la-lettre",
+     "title": "s, c, g : je regarde les lettres d’à côté",
+     "type": "G1-056",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "fr1-lit-nom-determinant-accords",
+     "unitSlug": "nom-determinant-genre-et-nombre-cp",
+     "lesson": 6,
+     "key": "1:agreement-chain#la-chaine-d-accords",
+     "title": "La chaîne d’accords : un petit chat, les petits chats",
+     "type": "G1-057",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "fr1-lit-sons-er-gn-ill-ail-ien",
+     "unitSlug": "sons-er-gn-ill-ail-ien-ph-cp",
+     "lesson": 12,
+     "key": "1:dictation#dictee-de-mots",
+     "title": "Écrire des mots sous la dictée",
+     "type": "G1-053",
+     "tasks": 3
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "fr1-lit-comprendre-des-histoires",
+     "unitSlug": "comprendre-une-histoire-cp",
+     "lesson": 5,
+     "key": "1:story-key-details#je-retourne-au-texte",
+     "title": "Je retourne au texte pour trouver la réponse",
+     "type": "G1-739",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "fr1-lit-vocabulaire",
+     "unitSlug": "vocabulaire-cp-familles-contraires-synonymes-cp",
+     "lesson": 3,
+     "key": "1:opposites#les-contraires",
+     "title": "Les contraires",
+     "type": "G1-307",
+     "tasks": 2
+    },
+    {
+     "part": 9,
+     "slot": 9,
+     "unit": "fr1-lit-lire-des-phrases",
+     "unitSlug": "lire-et-construire-des-phrases-cp",
+     "lesson": 4,
+     "key": "1:read-and-follow#vrai-ou-faux",
+     "title": "Vrai ou faux ? Je relis pour vérifier",
+     "type": "G1-341",
+     "tasks": 2
+    },
+    {
+     "part": 10,
+     "slot": 10,
+     "unit": "fr1-lit-verbe-et-phrase",
+     "unitSlug": "verbe-et-phrase-etre-et-avoir-cp",
+     "lesson": 3,
+     "key": "1:to-be-and-to-have#etre-au-present",
+     "title": "Le verbe être au présent",
+     "type": "G1-062",
+     "tasks": 2
+    },
+    {
+     "part": 11,
+     "slot": 11,
+     "unit": "fr1-lit-ecrire-ses-textes",
+     "unitSlug": "production-d-ecrit-cp-premiers-textes-cp",
+     "lesson": 7,
+     "key": "1:revise-and-edit-checklist#je-relis-j-ameliore",
+     "title": "Je relis, je corrige, j’améliore",
+     "type": "G1-742",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "e07ab924f0c27bac",
+       "c4bbc0889017fbb5"
+      ],
+      [
+       "d9c8eb740899d4dd",
+       "8c5562a4046a4c82"
+      ],
+      [
+       "0a2980af4791a3ac",
+       "74f977b2395e8dc5"
+      ],
+      [
+       "d02e4eef0171a2fe",
+       "46caf242c7075ea7"
+      ],
+      [
+       "afb179c17fb25b1b",
+       "b5445798dcfc424b"
+      ],
+      [
+       "9e9064af16108ff8",
+       "f9265eaa57db3bdf",
+       "716452b0b8ba3ee4"
+      ],
+      [
+       "15d2bee6b5860dfd",
+       "49a54d25f54f5037"
+      ],
+      [
+       "d3c4b993ea54ec14",
+       "9657c8c667baef82"
+      ],
+      [
+       "62f5a122c83d19f1",
+       "3fe1fbc5bbc72592"
+      ],
+      [
+       "2b660b640396a7c6",
+       "c2b5c7851f73d445"
+      ],
+      [
+       "8435e01b116af81d",
+       "443a5ec94ac2d577"
+      ]
+     ],
+     "tasks": [
+      [
+       "6585458ee85108f9",
+       "c78eff38199cae44"
+      ],
+      [
+       "a2ad29cbb9935888",
+       "af8e7432d8521a77"
+      ],
+      [
+       "bfbb353f8f5457a6",
+       "8c1b60325972ef09"
+      ],
+      [
+       "a80dbb0643303f33",
+       "78710d1285dc0d4c"
+      ],
+      [
+       "29a40291d902be6e",
+       "02cabb19b353a01a"
+      ],
+      [
+       "3b7285227d0e72e7",
+       "0952c52c0a5434cf",
+       "83c64dd3b40267bb"
+      ],
+      [
+       "52441290a979edef",
+       "724cdfa0525ac85a"
+      ],
+      [
+       "353ea7a9b09fafd2",
+       "324156520f30e0e5"
+      ],
+      [
+       "8c83b60be5494055",
+       "d097db0f1748a4d7"
+      ],
+      [
+       "6b9dfd2ce1ea6c72",
+       "6f2ed7f64a98e655"
+      ],
+      [
+       "0a68ca8fec374319",
+       "c4c26e526ff66f90"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:5ccce7f1b5655aea",
+        "tk:21d8a5ad13791c45"
+       ],
+       [
+        "wa:f347c7fbe836dbd2",
+        "tk:a0a81763f35f294b"
+       ]
+      ],
+      [
+       [
+        "tk:487fb9aba3ca4746",
+        "sa:732616e3e8799228"
+       ],
+       [
+        "tk:85ea2a3a197aa277"
+       ]
+      ],
+      [
+       [
+        "tk:79972975acf824c0"
+       ],
+       [
+        "tk:a2c09c311758f0cd"
+       ]
+      ],
+      [
+       [
+        "wa:4b7fd1e0a5ced483",
+        "tk:9d615cbf122cef34"
+       ],
+       [
+        "wa:e037cfe950a21423",
+        "tk:570b3562fe70eebe"
+       ]
+      ],
+      [
+       [
+        "wa:116b7605ae4918e4",
+        "tk:219023cef8d180a6",
+        "pa:3fb28134b0e1466d",
+        "pf:1d53f1e3e1ee877b"
+       ],
+       [
+        "wa:1aaeb786b868e114",
+        "tk:3c42676b63cc865c",
+        "pa:d68959489d927a29",
+        "pf:9b63879511751921"
+       ]
+      ],
+      [
+       [],
+       [],
+       []
+      ],
+      [
+       [
+        "wa:45716719bafdcf61",
+        "tk:db3f2072886abb1c"
+       ],
+       [
+        "wa:b6528109f40237cd",
+        "tk:c0be07e8424fb5ed"
+       ]
+      ],
+      [
+       [
+        "wa:379e433e78a6e9b4",
+        "tk:9a33c9eae0a17f6e"
+       ],
+       [
+        "wa:243d1b7d54cce948",
+        "tk:84973e16e9d9410b"
+       ]
+      ],
+      [
+       [
+        "wa:0849793ce1c6d08a",
+        "tk:225f8e6cf55d92b8",
+        "sa:9f8038b8f98b5111",
+        "pa:f68f57065291496d"
+       ],
+       [
+        "wa:83c118c2d04bca40",
+        "tk:cc201f029c29bfb3",
+        "sa:031dea2b0bc59951",
+        "pa:11c99c6bf40eb92f"
+       ]
+      ],
+      [
+       [
+        "wa:b27ceb9d7e60cbc0",
+        "tk:4674e86aefebe40d"
+       ],
+       [
+        "wa:94431b2c8e2a4f65",
+        "tk:e2245d6408d6e654"
+       ]
+      ],
+      [
+       [
+        "tk:4353a35db62229c0",
+        "sa:1c8c4acfee72451b"
+       ],
+       [
+        "tk:87d6b51a27c212d8",
+        "sa:b3d53ba653e31f4b"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·g",
+       "·c"
+      ],
+      [
+       "·acc",
+       "·acc"
+      ],
+      [
+       "·un",
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "ca82d2e7affa69fa",
+       "016a7e53b0c46ade"
+      ],
+      [
+       "6b4e495716b293da",
+       "4ea6bcc5a8f8a8a3"
+      ],
+      [
+       "e5962a38e46f6e02",
+       "4d44ca28bb4d6bef"
+      ],
+      [
+       "aae0ab8e666c7224",
+       "69d86362255ffcfd"
+      ],
+      [
+       "5d1ab472ecda470c",
+       "3e92b69c1b48724a"
+      ],
+      [
+       "42662dbf8573ad3e",
+       "b487337e6bf09d56",
+       "5dd3c4df844f73cd"
+      ],
+      [
+       "67dafef1dda4c9c9",
+       "0af493b1a9b31d12"
+      ],
+      [
+       "5d95e518caba9f68",
+       "45684a6a12f1d7c5"
+      ],
+      [
+       "d83729342f13f87a",
+       "9e3ca960bf16c39b"
+      ],
+      [
+       "6df3fbfec1653194",
+       "d48cc259a477663b"
+      ],
+      [
+       "1929b0c20469fa40",
+       "0140cf22c04b0430"
+      ]
+     ],
+     "tasks": [
+      [
+       "a6f276868d2374b1",
+       "7a0d8410116d3002"
+      ],
+      [
+       "710e7bddc9d959ea",
+       "0dcc544b5086dc48"
+      ],
+      [
+       "50a60354a7383848",
+       "85cbbe598e95b3b8"
+      ],
+      [
+       "b375626602e2c496",
+       "ade34134ed2ada3b"
+      ],
+      [
+       "ffee69b93e03a371",
+       "446c8674b1e7d90e"
+      ],
+      [
+       "9d7d2fece4975115",
+       "1106ef75a31704b7",
+       "906cf9f4265a0d21"
+      ],
+      [
+       "1290fed866d09e89",
+       "460eb9a0dfb025eb"
+      ],
+      [
+       "d2898440210c0563",
+       "9aa8d3bc3bf3251d"
+      ],
+      [
+       "01f3da7e62f90671",
+       "5959986532e8689c"
+      ],
+      [
+       "eb919054a14845ed",
+       "a81c0f554673d903"
+      ],
+      [
+       "454a711ac0f1b222",
+       "c6f774b8f2fb0e4b"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:a5e58b2fd8e24d06",
+        "tk:6fcea0eca6de9263"
+       ],
+       [
+        "wa:3f224cd2be8ce8a1",
+        "tk:ecbfa42c13371f19"
+       ]
+      ],
+      [
+       [
+        "tk:bce21d906ab7858f",
+        "sa:1c7f2799cf2650a0"
+       ],
+       [
+        "tk:ba8eb594e8c1c5f3",
+        "sa:782e440a688b766e"
+       ]
+      ],
+      [
+       [
+        "tk:bfe90848cab358fa"
+       ],
+       [
+        "tk:ed633c572a40c1c6"
+       ]
+      ],
+      [
+       [
+        "wa:0a4302a988190f41",
+        "tk:e289185df3b48332"
+       ],
+       [
+        "wa:29ad1b572aeb4b6c",
+        "tk:4d70953c2b312cb4"
+       ]
+      ],
+      [
+       [
+        "wa:3133cbe6253e17ef",
+        "tk:4aae5152e8c7873c",
+        "pa:4bd1bbb6b2878bad",
+        "pf:4e92c2e5348af4c8"
+       ],
+       [
+        "wa:bccf148ce7efd13d",
+        "tk:08f79a8c6750b844",
+        "pa:7a4240e767bb2298",
+        "pf:efc7badc41b1dd61"
+       ]
+      ],
+      [
+       [],
+       [],
+       []
+      ],
+      [
+       [
+        "wa:2cc44f03749efd37",
+        "tk:668f6ec7358a9af6"
+       ],
+       [
+        "wa:02b9ffc136851934",
+        "tk:868e3317846e26df",
+        "sa:1d63b2ebe3eb1e41"
+       ]
+      ],
+      [
+       [
+        "wa:91c145170f69896b",
+        "tk:36f73e0f8643ed10"
+       ],
+       [
+        "wa:691354d1aae12943",
+        "tk:ce668c8d56bb986b"
+       ]
+      ],
+      [
+       [
+        "wa:db7e9001c73deae6",
+        "tk:74b5939e1f62de45",
+        "pa:2b7ffc8f05dba18a"
+       ],
+       [
+        "wa:a0b79a268c0cb22a",
+        "tk:8aec6b8a7b138a97",
+        "sa:db72a914886f249c",
+        "pa:f014bf162f7607a4"
+       ]
+      ],
+      [
+       [
+        "wa:f9ef76e7fb3bff3b",
+        "tk:aa91c8d749b0b477"
+       ],
+       [
+        "tk:54c423987ab4b75b"
+       ]
+      ],
+      [
+       [
+        "tk:110676a8e4b53382",
+        "sa:64952df4b978ba93"
+       ],
+       [
+        "tk:8b8f5f7b346b419d",
+        "sa:d4ac6672359bf67e"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·g",
+       "·c"
+      ],
+      [
+       "·acc",
+       "·acc"
+      ],
+      [
+       "·un",
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-literacy-middle",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "evaluations-francais-cp",
+   "plan": "plan-1-literacy",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "fr1-lit-premiers-sons",
+     "unitSlug": "premiers-sons-et-syllabes-cp",
+     "lesson": 6,
+     "key": "1:letter-sound-intro#son-ch-ou",
+     "title": "Les sons « ch » et « ou » : chou, roue",
+     "type": "G1-051",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "fr1-lit-premiers-sons",
+     "unitSlug": "premiers-sons-et-syllabes-cp",
+     "lesson": 10,
+     "key": "1:dictation#dictee-de-syllabes",
+     "title": "Dictée de syllabes et de petits mots",
+     "type": "G1-053",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "fr1-lit-sons-n-p-t-d-b-on-an",
+     "unitSlug": "sons-n-p-t-d-b-on-an-cp",
+     "lesson": 4,
+     "key": "1:letter-sound-intro#son-on",
+     "title": "Le son « on » : on, om",
+     "type": "G1-051",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "fr1-lit-sons-n-p-t-d-b-on-an",
+     "unitSlug": "sons-n-p-t-d-b-on-an-cp",
+     "lesson": 8,
+     "key": "K:read-decodable-text#je-lis-une-petite-histoire",
+     "title": "Je lis tout seul une petite histoire",
+     "type": "G1-052",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "fr1-lit-cursive-et-copie",
+     "unitSlug": "ecriture-cursive-et-copie-cp",
+     "lesson": 1,
+     "key": "2:cursive-writing#minuscules-cursives",
+     "title": "Les minuscules cursives sur les lignes Seyès",
+     "type": "G2-377",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "fr1-lit-sons-c-g-e-oi-eu-z",
+     "unitSlug": "sons-c-qu-g-oi-eu-z-cp",
+     "lesson": 8,
+     "key": "1:silent-final-letters#lettres-finales-muettes",
+     "title": "chat, chaton : la lettre que je n’entends pas",
+     "type": "G1-058",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f21e850de5d7a9e0",
+       "3ffd7efe857dede9"
+      ],
+      [
+       "da755b270be1a671",
+       "d4c95d2696ceb09f",
+       "4286d082c18b29f0"
+      ],
+      [
+       "4033b576ea2b892a",
+       "8e51340ac6f5c0ff"
+      ],
+      [
+       "a4c722222878e8a9",
+       "80741b8b8e9cf722"
+      ],
+      [
+       "0ad96a59c2ac7101",
+       "bc7678b87d7672b5"
+      ],
+      [
+       "412c0c6eb0c7be57",
+       "a76b4dc62d5db73a"
+      ]
+     ],
+     "tasks": [
+      [
+       "f1e786808add3a95",
+       "fb84069868c4117d"
+      ],
+      [
+       "c6047f25143cfcaf",
+       "ba219635239c649c",
+       "a300303a045469fe"
+      ],
+      [
+       "fec22955970a1a64",
+       "e7545cf863da375e"
+      ],
+      [
+       "b9b9350f44abdf43",
+       "4bdba5baedc37b97"
+      ],
+      [
+       "aa7aeb432063dd06",
+       "218bd1c529dc8dfc"
+      ],
+      [
+       "0e60294dfe3a492c",
+       "e6bd1520158800e6"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:c59d6b3038a50fc9",
+        "tk:90933e0234c60529",
+        "pa:43b0b70a0755f2b2",
+        "pf:a243f67a297f117c"
+       ],
+       [
+        "wa:c41684acaa49975c",
+        "tk:c08f7cecdb42ba20",
+        "pa:c86c4a0aa896befa",
+        "pf:f8ac22f52445bbfe"
+       ]
+      ],
+      [
+       [],
+       [],
+       []
+      ],
+      [
+       [
+        "wa:4754b7887fab370c",
+        "tk:7641b828a6fea07b",
+        "pa:272294dc5863ed29",
+        "pf:d529fce1a1fef195"
+       ],
+       [
+        "wa:ee52506a2c7d658f",
+        "tk:7a44a89ff2f0146d",
+        "pa:5823b15ad37e8e66",
+        "pf:9a28575e420c00e3"
+       ]
+      ],
+      [
+       [
+        "wa:9600611f99de5831",
+        "tk:bb2f3520ad46e94e"
+       ],
+       [
+        "wa:9b2f426143c67007",
+        "tk:35b87f700bf0c99f"
+       ]
+      ],
+      [
+       [
+        "tk:6c011508a187ea47"
+       ],
+       [
+        "tk:470fda38b69d5ea7"
+       ]
+      ],
+      [
+       [
+        "tk:f02b63894c546712"
+       ],
+       [
+        "tk:66216cecac7d69f4"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·ou",
+       "·ch"
+      ],
+      [
+       "·un",
+       "·un",
+       "·un"
+      ],
+      [
+       "·on",
+       "·on"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a0d9ef871941bdc0",
+       "abfdde2c85569931"
+      ],
+      [
+       "f8337785ec787ae8",
+       "8fbd03650a1683ce",
+       "e3118327822b4d83"
+      ],
+      [
+       "389cbe9dd84eac99",
+       "99f026ac2cfe2804"
+      ],
+      [
+       "7226c32876ba7ee6",
+       "18ec989bf20002eb"
+      ],
+      [
+       "f1b58a0b2b26a059",
+       "c1aab01289b65122"
+      ],
+      [
+       "425002d42190c3ff",
+       "e7387f4d3885a5a9"
+      ]
+     ],
+     "tasks": [
+      [
+       "144e6c3694a3f36b",
+       "a9e9945218265dff"
+      ],
+      [
+       "ceabdc3a81c6fd8b",
+       "09b290c47044d123",
+       "ad8b22bcbab10eea"
+      ],
+      [
+       "f12180b24e44a581",
+       "4c43a4bc1cc3f9d2"
+      ],
+      [
+       "6b3b9c16fc20ad90",
+       "172d39654120ad9b"
+      ],
+      [
+       "43e79a84d6d5d0fa",
+       "2104898b2a8ce17b"
+      ],
+      [
+       "b6d6fa6694a78155",
+       "c9ff7bedbc619bb9"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:f2ec5a0ba8272d1f",
+        "tk:8d9b518500fdfe74",
+        "pa:52bd3bf2dc88b93c",
+        "pf:535f15b9e87a607b"
+       ],
+       [
+        "wa:17c806c1c1015979",
+        "tk:4afa28533dbf21a2",
+        "pa:65ce82b464d3ee61",
+        "pf:3e40eec0da77f352"
+       ]
+      ],
+      [
+       [],
+       [],
+       []
+      ],
+      [
+       [
+        "wa:870afc9831b94e21",
+        "tk:0b6a155e3e9a7195",
+        "pa:c657067b671f2d61",
+        "pf:d23c20c724942fc9"
+       ],
+       [
+        "wa:869525f0d9f6ddb8",
+        "tk:5e5f33769cd80095",
+        "pa:fbdb7fe1b2c8e3d4",
+        "pf:ea9c0e33c3427e94"
+       ]
+      ],
+      [
+       [
+        "wa:97fd5f484eb21bdd",
+        "tk:f81ee9f1ab7f67c1"
+       ],
+       [
+        "wa:f45e5eb8f1e57022",
+        "tk:804531b16de2d13c"
+       ]
+      ],
+      [
+       [
+        "tk:5fe09b4f8e7a45c2"
+       ],
+       [
+        "tk:839e40295688d67d"
+       ]
+      ],
+      [
+       [
+        "tk:29d3423888b94a61"
+       ],
+       [
+        "tk:c3258584d6f0cf2f"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       2
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·ou",
+       "·ch"
+      ],
+      [
+       "·un",
+       "·un",
+       "·un"
+      ],
+      [
+       "·on",
+       "·on"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-literacy-beginning",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "evaluations-francais-cp",
+   "plan": "plan-1-literacy",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "fr1-lit-bienvenue-au-cp",
+     "unitSlug": "bienvenue-au-cp-ecouter-parler-cp",
+     "lesson": 2,
+     "key": "K:spoken-written-words#lettre-mot-phrase",
+     "title": "Une lettre, un mot, une phrase",
+     "type": "G1-685",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "fr1-lit-bienvenue-au-cp",
+     "unitSlug": "bienvenue-au-cp-ecouter-parler-cp",
+     "lesson": 3,
+     "key": "K:vowels-consonants#voyelles-et-consonnes",
+     "title": "Voyelles et consonnes",
+     "type": "K-230",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "fr1-lit-bienvenue-au-cp",
+     "unitSlug": "bienvenue-au-cp-ecouter-parler-cp",
+     "lesson": 4,
+     "key": "1:syllables-split#les-syllabes-du-mot",
+     "title": "J’entends et je découpe les syllabes",
+     "type": "G1-305",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "fr1-lit-bienvenue-au-cp",
+     "unitSlug": "bienvenue-au-cp-ecouter-parler-cp",
+     "lesson": 5,
+     "key": "K:story-questions#j-ecoute-une-histoire",
+     "title": "J’écoute une histoire et je retiens l’essentiel",
+     "type": "G1-687",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "ac82266d5131f33d",
+       "e6b8524b390540d6"
+      ],
+      [
+       "91e500319ce16bd7",
+       "66cfb5fa46d38157"
+      ],
+      [
+       "235d673412bcb6a3",
+       "3d1d377881f88ec5"
+      ],
+      [
+       "de7c6180e7927f8d",
+       "3daffef46aced8fa"
+      ]
+     ],
+     "tasks": [
+      [
+       "bfcbbc39bbc367f2",
+       "6141ea321e61bb29"
+      ],
+      [
+       "e0d5f523e456e9ca",
+       "ffdf0a067eedd415"
+      ],
+      [
+       "1a5049128abc45fa",
+       "1f0e1c183cdd1e34"
+      ],
+      [
+       "5f6e61f9c9fb6e35",
+       "e31034e679c42392"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:e451fab1979350b8",
+        "tk:de256cbef725aff9"
+       ],
+       [
+        "wa:b98d53173043ca25",
+        "tk:46ced98a15f78057"
+       ]
+      ],
+      [
+       [
+        "tk:836fdf9f8291c1d3"
+       ],
+       [
+        "tk:ebcc0f4be1af36f2"
+       ]
+      ],
+      [
+       [
+        "tk:7446e2136a2c1a54"
+       ],
+       [
+        "tk:951f9d939d392402"
+       ]
+      ],
+      [
+       [
+        "tk:1704db08bc903dde",
+        "pa:7142b8ae82329dba",
+        "pf:7f291ad56cabbf87"
+       ],
+       [
+        "tk:e63fdc64affa1472",
+        "pa:53b37a9547d269e9",
+        "pf:a0b05fff2251287d"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·l2",
+       "·l1"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·syl",
+       "·syl"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "10d0ac5072ac1e74",
+       "589da4353f3affff"
+      ],
+      [
+       "705d34e92502148d",
+       "0782f408dcbd2b01"
+      ],
+      [
+       "8a94937a1abf6785",
+       "e072e10d8cbf0987"
+      ],
+      [
+       "dc0a2e9a09c82ae2",
+       "d96a8fb3d7ac02b6"
+      ]
+     ],
+     "tasks": [
+      [
+       "57843aeca8233f1e",
+       "d23354f1b127271e"
+      ],
+      [
+       "3b0337a024f18176",
+       "eba2eb654c4edc17"
+      ],
+      [
+       "298387ac0e4c243f",
+       "450ad035e3370731"
+      ],
+      [
+       "0b43975f586bff2f",
+       "9ff2374532684706"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:fda8bd2239ebe1a3",
+        "tk:9e5b6f36fab7bb88"
+       ],
+       [
+        "wa:7fa26559a696acd6",
+        "tk:d33085948ca6fab0"
+       ]
+      ],
+      [
+       [
+        "tk:55b5c59ca0f0439e"
+       ],
+       [
+        "tk:f971139e52d10b6c"
+       ]
+      ],
+      [
+       [
+        "tk:5b6adfa2bdad0b1b"
+       ],
+       [
+        "tk:9ecd83131281f2b9"
+       ]
+      ],
+      [
+       [
+        "tk:11293b9471a865ea",
+        "pa:e2397947cb2be237",
+        "pf:34e64031802b0236"
+       ],
+       [
+        "tk:ad8533629eff14d0",
+        "pa:c84d17e00e58b425",
+        "pf:71b92dad3886ffa9"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·l2",
+       "·l1"
+      ],
+      [
+       "·un",
+       "·un"
+      ],
+      [
+       "·syl",
+       "·syl"
+      ],
+      [
+       "·un",
+       "·un"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
@@ -3032,7 +4880,7 @@
      "key": "1:fluency-within-20#tables-addition-2",
      "title": "Calcul mental : additions et soustractions jusqu’à 20",
      "type": "G1-216",
-     "tasks": 2
+     "tasks": 4
     },
     {
      "part": 2,
@@ -3048,17 +4896,6 @@
     {
      "part": 3,
      "slot": 3,
-     "unit": "fr2-additionner-soustraire-100",
-     "unitSlug": "additionner-et-soustraire-jusqu-a-100-ce1",
-     "lesson": 1,
-     "key": "2:hundreds-chart-moves",
-     "title": "Les sauts dans le tableau des nombres",
-     "type": "G2-321",
-     "tasks": 2
-    },
-    {
-     "part": 4,
-     "slot": 4,
      "unit": "fr2-problemes-100",
      "unitSlug": "resoudre-des-problemes-jusqu-a-100-ce1",
      "lesson": 1,
@@ -3068,8 +4905,8 @@
      "tasks": 1
     },
     {
-     "part": 5,
-     "slot": 5,
+     "part": 4,
+     "slot": 4,
      "unit": "fr2-calcul-pose-1000",
      "unitSlug": "calcul-pose-jusqu-a-1000-ce1",
      "lesson": 4,
@@ -3079,41 +4916,41 @@
      "tasks": 2
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 5,
+     "slot": 5,
      "unit": "fr2-figures-solides",
      "unitSlug": "figures-planes-angle-droit-et-solides-ce1",
-     "lesson": 1,
-     "key": "2:2d-attributes",
-     "title": "Trier les figures selon leurs côtés",
-     "type": "G2-241",
-     "tasks": 1
+     "lesson": 5,
+     "key": "3:volume-cubes",
+     "title": "Compter les cubes d’un assemblage",
+     "type": "G3-346",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "fr2-multiplication",
+     "unitSlug": "la-multiplication-tables-de-2-5-et-10-ce1",
+     "lesson": 7,
+     "key": "3:times-tables",
+     "title": "Les tables de 2, de 5 et de 10",
+     "type": "G3-364",
+     "tasks": 4
     },
     {
      "part": 7,
      "slot": 7,
-     "unit": "fr2-multiplication",
-     "unitSlug": "la-multiplication-tables-de-2-5-et-10-ce1",
-     "lesson": 6,
-     "key": "2:skip-count-3-4",
-     "title": "Compter de 3 en 3, de 4 en 4",
-     "type": "G2-207",
-     "tasks": 2
-    },
-    {
-     "part": 8,
-     "slot": 8,
      "unit": "fr2-pair-impair-fractions",
      "unitSlug": "pair-impair-moities-et-fractions-ce1",
      "lesson": 9,
      "key": "3:compare-fractions",
      "title": "Comparer des fractions",
      "type": "G3-319",
-     "tasks": 1
+     "tasks": 2
     },
     {
-     "part": 9,
-     "slot": 9,
+     "part": 8,
+     "slot": 8,
      "unit": "fr2-longueurs-masses",
      "unitSlug": "longueurs-et-masses-ce1",
      "lesson": 4,
@@ -3123,8 +4960,8 @@
      "tasks": 1
     },
     {
-     "part": 10,
-     "slot": 10,
+     "part": 9,
+     "slot": 9,
      "unit": "fr2-heure-monnaie",
      "unitSlug": "lire-l-heure-et-rendre-la-monnaie-ce1",
      "lesson": 2,
@@ -3132,6 +4969,17 @@
      "title": "Placer les aiguilles : et demie, et quart, moins le quart",
      "type": "G1-234",
      "tasks": 2
+    },
+    {
+     "part": 10,
+     "slot": 10,
+     "unit": "fr2-heure-monnaie",
+     "unitSlug": "lire-l-heure-et-rendre-la-monnaie-ce1",
+     "lesson": 6,
+     "key": "2:shopping-money#heure-monnaie",
+     "title": "Problèmes de monnaie : le total",
+     "type": "G2-291",
+     "tasks": 1
     },
     {
      "part": 11,
@@ -3150,40 +4998,45 @@
      "pages": 5,
      "cards": [
       [
-       "2742e9323072feef",
-       "f488bcfb201d993a"
+       "6c444f7f4cad2cdb",
+       "f8cfeef48894c900",
+       "226cedd420c139a4",
+       "9fff71f00eff1b8c"
       ],
       [
-       "3127e2e2dcd01e58",
-       "57b7efd98fb39fa6"
+       "15756b01dbb31ac6",
+       "9e91c159182adef4"
       ],
       [
-       "b202f12ed04af3af",
-       "966f34de509f8e73"
+       "bc318e7a29919d6c"
       ],
       [
-       "6e9909eef241c9d7"
+       "79865bf203d2261f",
+       "58f620b3e5b347f3"
       ],
       [
-       "8fa636232a865c21",
-       "529266f6cb31cf59"
+       "6254f8930186cd4f",
+       "9e9598204e2e6f4b"
       ],
       [
-       "43811b89f4bdb179"
+       "8ab52b474a5dbaed",
+       "977f2609e75fc70f",
+       "cd54570bf0d58d04",
+       "c0c27fcc923044d4"
       ],
       [
-       "1a163fcd6f11fe76",
-       "6d1267a9b8459e97"
-      ],
-      [
-       "346417871ad84c5d"
+       "7454e59d7a1d6082",
+       "86f8300222174c4e"
       ],
       [
        "2563df3f8da6065e"
       ],
       [
-       "81f3cb12acc27284",
-       "1bdf487c3edbecc3"
+       "19293d460fdd8ad2",
+       "774046eeb238dabd"
+      ],
+      [
+       "b5bcfcb12dd7df31"
       ],
       [
        "e2586e910f6d21bd"
@@ -3191,40 +5044,45 @@
      ],
      "tasks": [
       [
-       "0757e980e298e437",
-       "0e52428eb1eff531"
+       "e12167396fa09b72",
+       "21620f029796e1d3",
+       "a80937fa279e078e",
+       "ced9495814e6cfbb"
       ],
       [
-       "4ce8bd544bac84dd",
-       "b7501dc309dd3de0"
+       "3708667f0ff7e1ab",
+       "401f24911327f87d"
       ],
       [
-       "71d0430e02e4c0cb",
-       "4eaa6f821f71e0e2"
+       "c94b296d83216114"
       ],
       [
-       "9d594f41369326a1"
+       "2945e029dfdfce70",
+       "4250bf72f782a5b5"
       ],
       [
-       "d6ff3be2152c5992",
-       "89033681f2f105dd"
+       "892de0d5e56e4881",
+       "597e42c32586b895"
       ],
       [
-       "093998dea126e148"
+       "86023c31b9a836f1",
+       "4cad90cf4b9b9aa6",
+       "5d7d6d9344cb4c96",
+       "48b9d7eabafab44a"
       ],
       [
-       "0bcc54385b0649ce",
-       "359f95a2f4d3a489"
-      ],
-      [
-       "f4f9a3d79547f4ff"
+       "c7cde248ee7c0455",
+       "303ded6c10590088"
       ],
       [
        "de5c70993d84e49a"
       ],
       [
-       "910c4d133d75ac3c",
-       "fa94eaac2646b951"
+       "18f4a577881fbbfb",
+       "26bfa7dc399be636"
+      ],
+      [
+       "38e935fdf40bac13"
       ],
       [
        "88cdae256d10ed94"
@@ -3233,57 +5091,67 @@
      "more": [
       [
        [
-        "tk:6636b7b37b7b2aad"
+        "tk:c8bae042a8044dca"
        ],
        [
-        "tk:6761786c0cb929cc"
-       ]
-      ],
-      [
-       [
-        "tk:2e28845d700bfe11"
+        "tk:3c3bdedce5feae97"
        ],
        [
-        "tk:556efe90d0b4c54e"
-       ]
-      ],
-      [
-       [
-        "tk:e710be6abca2f1fe"
+        "tk:9fa6549a66fe7a7f"
        ],
        [
-        "tk:7fa711d9182941a2"
+        "tk:9462f5f74950d5ba"
        ]
       ],
       [
        [
-        "tk:b381acdcc44d1a66"
-       ]
-      ],
-      [
-       [
-        "tk:8fa45383ccb6a859"
+        "tk:e06ab0ad6842611e"
        ],
        [
-        "tk:15256b40010703db"
+        "tk:e7551828b1353c58"
        ]
       ],
       [
        [
-        "tk:fad6db69a21bc548"
+        "tk:014cfb778b3bc910"
        ]
       ],
       [
        [
-        "tk:ecfe6caf3f590b51"
+        "tk:ee2f2f4cfc346379"
        ],
        [
-        "tk:5058516844c832e0"
+        "tk:908b2ef89fa09ce7"
        ]
       ],
       [
        [
-        "tk:2535a2ada7c9e3d8"
+        "tk:69a304b6b8abe696"
+       ],
+       [
+        "tk:54b5e46fc13fce84"
+       ]
+      ],
+      [
+       [
+        "tk:87e96a61fc2d7578"
+       ],
+       [
+        "tk:8b5c23c4d123c43a"
+       ],
+       [
+        "tk:fbcf7c4eb9218def"
+       ],
+       [
+        "tk:1dd5a2b53cd1a307"
+       ]
+      ],
+      [
+       [
+        "tk:aba26fdd31547526"
+       ],
+       [
+        "tk:bb6d57d0810d6bd8"
        ]
       ],
       [
@@ -3293,10 +5161,15 @@
       ],
       [
        [
-        "tk:50df01bd6c10ae12"
+        "tk:df94f4bfb52c3d26"
        ],
        [
-        "tk:9ad441f143c6b83e"
+        "tk:600962fc2aa513b9"
+       ]
+      ],
+      [
+       [
+        "tk:24e0b795e3eb171f"
        ]
       ],
       [
@@ -3308,6 +5181,15 @@
      "pos": [
       [
        null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
        null
       ],
       [
@@ -3317,29 +5199,25 @@
       [
        null,
        null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       1,
+       0
       ],
       [
        null
       ],
       [
        0,
-       1
+       0
       ],
       [
-       2
-      ],
-      [
-       null,
-       null
-      ],
-      [
-       1
-      ],
-      [
-       null
-      ],
-      [
-       null,
        null
       ],
       [
@@ -3348,40 +5226,45 @@
      ],
      "kinds": [
       [
-       "w + w = ?",
-       "w + w = ?"
+       "own + 1/1 r1 · 1",
+       "own − 2/1 r1 · 1",
+       "own + 1/1 r1 · 1",
+       "own − 2/1 r1 · 1"
       ],
       [
-       "w + w + w = ?",
-       "w + w + w = ?"
+       "own · 2",
+       "own + + + · 1"
       ],
       [
-       "−w +w −w +w ? w ?",
-       "−w +w −w +w ? w ?"
+       "own · 1"
       ],
       [
-       "w w w w w w w w. w w w w'w. w, w w w w w w w w. w w w w w ? = ?"
+       "own + 3/3 r2 · 3",
+       "own − 3/3 r1 · 3"
       ],
       [
-       "w w w − w w",
-       "w w w − w w w"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w w w w w w w w w w"
+       "own × 1/1 · 1",
+       "own × 1/1 · 1",
+       "own × 2/1 · 1",
+       "own × 1/1 · 1"
       ],
       [
-       "w w w w w ? ? ?",
-       "w w w w w ? ? ?"
-      ],
-      [
-       "w w w w ·top"
+       "own · 1",
+       "own · 1"
       ],
       [
        "one"
       ],
       [
-       "write 1",
-       "write 1"
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 2"
       ],
       [
        "w w w w w w w w w ? ?"
@@ -3389,39 +5272,44 @@
      ],
      "sizes": [
       [
-       17,
-       13
+       0,
+       0,
+       0,
+       0
       ],
       [
-       758,
-       486
+       0,
+       0
       ],
       [
-       85,
-       54
+       0
       ],
       [
-       80
+       0,
+       0
       ],
       [
-       7,
-       9
+       0,
+       0
       ],
       [
-       6
+       0,
+       0,
+       0,
+       0
       ],
       [
-       51,
-       36
-      ],
-      [
-       6
+       0,
+       0
       ],
       [
        350
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -3433,40 +5321,45 @@
      "pages": 5,
      "cards": [
       [
-       "426f2b2c218a3ac6",
-       "09bf8de9583d360f"
+       "fde3006af2d292e4",
+       "b958c809e9259610",
+       "92cc1e5d8ed96360",
+       "24de1a1987c4a77d"
       ],
       [
-       "f4fe3ea5bb903519",
-       "a16a79174fe1bea7"
+       "d81c9d82c15a702b",
+       "fac808dd22b42008"
       ],
       [
-       "d85b07d6a702289e",
-       "d0608b67f73f332d"
+       "d306c63d295ae4f7"
       ],
       [
-       "6c320083fac83f42"
+       "a8ab15c08b709c08",
+       "5b2089ad2baa1958"
       ],
       [
-       "ad73625a5034d7a2",
-       "d7ae4ed4f36c9923"
+       "8855d27dcca12008",
+       "7bdd6b4cae2eba00"
       ],
       [
-       "ebfee45d3058ef74"
+       "bd70605fbe144a28",
+       "07fba021d70b12e4",
+       "7eec7d3b26955571",
+       "32a8d53d4aebe53e"
       ],
       [
-       "0b0c1c93e38b0b9a",
-       "6fd2cfa013576600"
-      ],
-      [
-       "5af0691c74e7a244"
+       "cff686d81bfcf132",
+       "8a965207da1c4110"
       ],
       [
        "e7b2caf7547a69e2"
       ],
       [
-       "88ccb3a80380545f",
-       "9ee6fdb2df37d0b4"
+       "2dc569d4b8ef1c7e",
+       "c2212e0885e4057c"
+      ],
+      [
+       "1dd2011af5e975b4"
       ],
       [
        "ac938df37bc5791a"
@@ -3474,40 +5367,45 @@
      ],
      "tasks": [
       [
-       "11b9466eacbddfd9",
-       "ca6bcdae7e16044d"
+       "1bb470918a9d0ce7",
+       "82100cf1fabacba2",
+       "b28112ca01cc9e30",
+       "57ac735c8bf94e28"
       ],
       [
-       "9ad486c7c7ab3259",
-       "cf60fbf94e15ae36"
+       "a0b9cde81e605057",
+       "e6190c095096a645"
       ],
       [
-       "882c3413c944ec3a",
-       "9256afb70c18b330"
+       "56dbe2ff77b1d501"
       ],
       [
-       "5fbc3a1a2b40f2c2"
+       "ada9d66ea1cf0cfb",
+       "00e0820ff3a729a2"
       ],
       [
-       "0c6231629701b6a4",
-       "85b0036718698e91"
+       "4c0755b67a21ba06",
+       "8b6ea2dcb75cb85b"
       ],
       [
-       "339d27ca38f8a13c"
+       "d8b36fb17ff5e09a",
+       "6172dbe937e4e5e4",
+       "26d447542ac93acd",
+       "d20ef307be066034"
       ],
       [
-       "3244e08526f36a72",
-       "2ece2699320f65cf"
-      ],
-      [
-       "2e0a1ae0d2ddf454"
+       "cfde408fc15c476d",
+       "a4f42bf750e5f91e"
       ],
       [
        "1c30ab294ca50c70"
       ],
       [
-       "4f964378c62a78c4",
-       "1ec4ba6dff73b18e"
+       "3576a372bc70ade6",
+       "cbcd9b702b90d9a4"
+      ],
+      [
+       "d53fccf06e3d8337"
       ],
       [
        "026732d233e1db5a"
@@ -3516,57 +5414,67 @@
      "more": [
       [
        [
-        "tk:1c320ed8f4f7e35c"
+        "tk:ac6603090db11fc5"
        ],
        [
-        "tk:a36c835964f1a912"
-       ]
-      ],
-      [
-       [
-        "tk:8ea3b76acba86c43"
+        "tk:0f8fb028a0f98944"
        ],
        [
-        "tk:574d1bfea9ec3e04"
-       ]
-      ],
-      [
-       [
-        "tk:faab148b97e261e9"
+        "tk:bdb1d5936f614de9"
        ],
        [
-        "tk:dfbd59cd9dc54177"
+        "tk:285cd9fda0949c84"
        ]
       ],
       [
        [
-        "tk:da0b5e374086746c"
-       ]
-      ],
-      [
-       [
-        "tk:6bb3a3abb56079e5"
+        "tk:bfb2371b571a805a"
        ],
        [
-        "tk:e3959af36fbfd602"
+        "tk:2c6548f5f98ac1e6"
        ]
       ],
       [
        [
-        "tk:96551f71b15144ad"
+        "tk:ccf7508f7c7041eb"
        ]
       ],
       [
        [
-        "tk:352a62b3a6ead18a"
+        "tk:ae3fb7c762cb313a"
        ],
        [
-        "tk:28c0ed65d23bceda"
+        "tk:75ac91231388c85f"
        ]
       ],
       [
        [
-        "tk:196a66a143463169"
+        "tk:57ee827ba17891ce"
+       ],
+       [
+        "tk:da3f1183e6eb3222"
+       ]
+      ],
+      [
+       [
+        "tk:2ba43ec64bc6c10b"
+       ],
+       [
+        "tk:e095b7e9c2ddf875"
+       ],
+       [
+        "tk:3348d8f84458c7f6"
+       ],
+       [
+        "tk:5ae1e307af3d41d8"
+       ]
+      ],
+      [
+       [
+        "tk:c70536e6da8ec841"
+       ],
+       [
+        "tk:9bc7b6c3cb42dc40"
        ]
       ],
       [
@@ -3576,10 +5484,15 @@
       ],
       [
        [
-        "tk:a4c1a3d63136ba37"
+        "tk:80e277afa11b497c"
        ],
        [
-        "tk:de6c052f02b74252"
+        "tk:fd87a8ff11f70dfb"
+       ]
+      ],
+      [
+       [
+        "tk:38be866740c87110"
        ]
       ],
       [
@@ -3591,6 +5504,15 @@
      "pos": [
       [
        null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
        null
       ],
       [
@@ -3600,6 +5522,16 @@
       [
        null,
        null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       0,
+       1
       ],
       [
        null
@@ -3609,20 +5541,6 @@
        0
       ],
       [
-       1
-      ],
-      [
-       null,
-       null
-      ],
-      [
-       1
-      ],
-      [
-       null
-      ],
-      [
-       null,
        null
       ],
       [
@@ -3631,40 +5549,45 @@
      ],
      "kinds": [
       [
-       "w + w = ?",
-       "w + w = ?"
+       "own + 1/1 r1 · 1",
+       "own − 2/1 r1 · 1",
+       "own + 1/1 r1 · 1",
+       "own − 2/1 r1 · 1"
       ],
       [
-       "w + w + w = ?",
-       "w + w + w = ?"
+       "own · 2",
+       "own + + + · 1"
       ],
       [
-       "−w +w −w +w ? w ?",
-       "−w +w −w +w ? w ?"
+       "own · 1"
       ],
       [
-       "w w w w w w w w. w w w w'w. w, w w w w w w w w. w w w w w ? = ?"
+       "own + 3/3 r2 · 3",
+       "own − 3/3 r1 · 3"
       ],
       [
-       "w w w − w w",
-       "w w w − w w w"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w w w w w w w w w w"
+       "own × 1/1 · 1",
+       "own × 1/1 · 1",
+       "own × 2/1 · 1",
+       "own × 1/1 · 1"
       ],
       [
-       "w w w w w ? ? ?",
-       "w w w w w ? ? ?"
-      ],
-      [
-       "w w w w ·top"
+       "own · 1",
+       "own · 1"
       ],
       [
        "one"
       ],
       [
-       "write 1",
-       "write 1"
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 2"
       ],
       [
        "w w w w w w w w w ? ?"
@@ -3672,39 +5595,44 @@
      ],
      "sizes": [
       [
-       18,
-       12
+       0,
+       0,
+       0,
+       0
       ],
       [
-       821,
-       541
+       0,
+       0
       ],
       [
-       86,
-       53
+       0
       ],
       [
-       82
+       0,
+       0
       ],
       [
-       8,
-       9
+       0,
+       0
       ],
       [
-       6
+       0,
+       0,
+       0,
+       0
       ],
       [
-       51,
-       36
-      ],
-      [
-       8
+       0,
+       0
       ],
       [
        400
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -3732,7 +5660,7 @@
      "key": "1:fluency-within-20#tables-addition-2",
      "title": "Calcul mental : additions et soustractions jusqu’à 20",
      "type": "G1-216",
-     "tasks": 2
+     "tasks": 4
     },
     {
      "part": 2,
@@ -3787,43 +5715,49 @@
      "key": "2:2d-attributes",
      "title": "Trier les figures selon leurs côtés",
      "type": "G2-241",
-     "tasks": 1
+     "tasks": 3
     }
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
-       "2826ca24f2fabeb1",
-       "8e1bd14ec3e93e76"
+       "cee3adf25d4746df",
+       "3455a32e6ecb4450",
+       "218d970c73f1d39c",
+       "507bd4392d0b729f"
       ],
       [
-       "c52a608e812f3d99",
-       "13a78e60c3d4c236"
+       "227130b276a02ef4",
+       "ae59fe548d9de1f2"
       ],
       [
        "09939c743ab2653a",
        "eb5b98da7d769b54"
       ],
       [
-       "80cc15cc76715c4c"
+       "94d46dce6c6ea6ef"
       ],
       [
-       "d1a8855aaec41909",
-       "9dc1c3d9ecb3b4d7"
+       "70079e6a6a51f716",
+       "e8fc355f64ff748f"
       ],
       [
-       "408050514aba3987"
+       "af2989ca6972d410",
+       "a4de8a9570cb170f",
+       "6b3c7513e63e8905"
       ]
      ],
      "tasks": [
       [
-       "3236e609e4aca259",
-       "f5d1053d0f58c79e"
+       "633aaac969e31a22",
+       "2c7eabd01011c5f0",
+       "0e52428eb1eff531",
+       "52315addbd2455f2"
       ],
       [
-       "54cb4d0a0c38cfae",
+       "df66df283f876359",
        "2b7a112c5e8737b9"
       ],
       [
@@ -3831,28 +5765,36 @@
        "b5d93e2ed16cc8f4"
       ],
       [
-       "d32247600372dfde"
+       "365e580e4a3fbb75"
       ],
       [
-       "87b0c8d7ec635b1e",
-       "a6a499943d546d3e"
+       "d2e328f409751241",
+       "851e4259806b4579"
       ],
       [
-       "d9f8a9fd8179c4a9"
+       "0b0671eaf283d5ac",
+       "57cf15060496dff3",
+       "9af5c220f8e93e46"
       ]
      ],
      "more": [
       [
        [
-        "tk:aee8aed3d565fc06"
+        "tk:f90a12cce1d833d5"
        ],
        [
-        "tk:a939662f5383fbc3"
+        "tk:8f875c3ee853fd11"
+       ],
+       [
+        "tk:6761786c0cb929cc"
+       ],
+       [
+        "tk:722a97281469b398"
        ]
       ],
       [
        [
-        "tk:7ef72cf2d483b57b"
+        "tk:7b7ba1000d721ea4"
        ],
        [
         "tk:31448202c26ef0e1"
@@ -3868,29 +5810,33 @@
       ],
       [
        [
-        "tk:037e623004b67b06"
+        "tk:ea5116c16581a593"
        ]
       ],
       [
        [
-        "tk:66d63448a6689819"
+        "tk:51fc7a1cb4ec4f54"
        ],
        [
-        "tk:4ece519537c3c013"
+        "tk:688447295d5b2d13"
        ]
       ],
       [
        [
-        "tk:8a760b3fb5ceca4d"
+        "tk:29514fc3015275ff"
+       ],
+       [
+        "tk:101922b31edcff41"
+       ],
+       [
+        "tk:f515d09545fdbd12"
        ]
       ]
      ],
      "pos": [
       [
        null,
-       null
-      ],
-      [
+       null,
        null,
        null
       ],
@@ -3899,98 +5845,118 @@
        null
       ],
       [
+       null,
        null
       ],
       [
-       0,
-       1
+       null
       ],
       [
-       2
+       null,
+       null
+      ],
+      [
+       1,
+       3,
+       0
       ]
      ],
      "kinds": [
       [
-       "w + w = ?",
-       "w + w = ?"
+       "own + 1/1 r1 · 1",
+       "own − 2/1 r1 · 1",
+       "own + 1/1 r1 · 1",
+       "own − 2/1 r1 · 1"
       ],
       [
-       "w + w + w = ?",
-       "w + w + w = ?"
+       "own · 2",
+       "own + + + · 1"
       ],
       [
        "−w +w −w +w ? w ?",
        "−w +w −w +w ? w ?"
       ],
       [
-       "w w w w w w w w. w w w w w w w w. w w w w w w w. w w w w w ? = ?"
+       "own · 1"
       ],
       [
-       "w w w − w w w",
-       "w w w − w w w"
+       "own + 3/3 r1 · 3",
+       "own − 3/3 r1 · 3"
       ],
       [
-       "w w w w w w w w w w w w"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       17,
-       13
+       0,
+       0,
+       0,
+       0
       ],
       [
-       753,
-       389
+       0,
+       0
       ],
       [
        87,
        48
       ],
       [
-       76
+       0
       ],
       [
-       7,
-       9
+       0,
+       0
       ],
       [
-       6
+       0,
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
-       "fa52881fe2ac911a",
-       "446e195eaf413358"
+       "d5b3184a28a06d7f",
+       "f1f2b96f65c8b364",
+       "3481978de834bf17",
+       "894ca9b033f39615"
       ],
       [
-       "eefdd045bd94b2e7",
-       "5d22f44b97c769e6"
+       "0affc4a4c56b8397",
+       "371f2b1a17f5b268"
       ],
       [
        "b5b243dec0c32af5",
        "16ded9f703c45cef"
       ],
       [
-       "01afea8a59a35b17"
+       "c8e8eb6f755397fd"
       ],
       [
-       "70aab83e9919abf7",
-       "ba18f66babbe825d"
+       "48cb8f74f404e3fa",
+       "d859b2ff98c9575e"
       ],
       [
-       "365a5b307f0f00a1"
+       "81a8c1f2fb1d270b",
+       "a635c9f364b82923",
+       "3eb9d13fe35ffb8e"
       ]
      ],
      "tasks": [
       [
-       "002857815a33ba66",
-       "c063c79a230287c5"
+       "564b82ba00d2e46b",
+       "048a7eea6470572a",
+       "bd20385046e5c9fe",
+       "a32b500187979940"
       ],
       [
-       "bd4fc52c81a063ff",
+       "ec8cfffcb5ba27c5",
        "25c7d7a4ed4b8aca"
       ],
       [
@@ -3998,28 +5964,36 @@
        "32eb4a409421af5c"
       ],
       [
-       "bde7416d359b0f49"
+       "4ba623aba049d9c6"
       ],
       [
-       "8168960731de3fb3",
-       "cc887ad4226b42bf"
+       "24965d4c1cdaca1a",
+       "b89b5fa537df2de1"
       ],
       [
-       "b4e649bcce229c91"
+       "2735f64267a7c8c3",
+       "c73a0a670b942808",
+       "d9359c1a70401f41"
       ]
      ],
      "more": [
       [
        [
-        "tk:9b9a6689150b8631"
+        "tk:35aea8ff0b95a27a"
        ],
        [
-        "tk:9ade34e5d9c5790c"
+        "tk:21e500ec86f62cb1"
+       ],
+       [
+        "tk:1fee938c42e34fa8"
+       ],
+       [
+        "tk:c0496a83c7c79cd4"
        ]
       ],
       [
        [
-        "tk:8448e0e101dcdd5b"
+        "tk:82b6f27da8bf5a0d"
        ],
        [
         "tk:88fa776cb9a4bccf"
@@ -4035,29 +6009,33 @@
       ],
       [
        [
-        "tk:4124a6612cf44e6d"
+        "tk:0a69852a3ee7c842"
        ]
       ],
       [
        [
-        "tk:6a35ca082072da0a"
+        "tk:1ef713a7def7e3a2"
        ],
        [
-        "tk:6dc5675a720abdd8"
+        "tk:a6f929de12fe1e91"
        ]
       ],
       [
        [
-        "tk:f0c64509c1becbef"
+        "tk:60b6d96656a62238"
+       ],
+       [
+        "tk:c277f5d10e269e9d"
+       ],
+       [
+        "tk:63c16ba99862e600"
        ]
       ]
      ],
      "pos": [
       [
        null,
-       null
-      ],
-      [
+       null,
        null,
        null
       ],
@@ -4066,62 +6044,76 @@
        null
       ],
       [
+       null,
        null
       ],
       [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
        1,
-       0
-      ],
-      [
-       3
+       2
       ]
      ],
      "kinds": [
       [
-       "w + w = ?",
-       "w + w = ?"
+       "own + 1/1 r1 · 1",
+       "own − 2/1 r1 · 1",
+       "own + 1/1 r1 · 1",
+       "own − 2/1 r1 · 1"
       ],
       [
-       "w + w + w = ?",
-       "w + w + w = ?"
+       "own · 2",
+       "own + + + · 1"
       ],
       [
        "−w +w −w +w ? w ?",
        "−w +w −w +w ? w ?"
       ],
       [
-       "w w w w w w w w. w w w w w w w w. w w w w w w w. w w w w w ? = ?"
+       "own · 1"
       ],
       [
-       "w w w − w w w",
-       "w w w − w w w"
+       "own + 3/3 r1 · 3",
+       "own − 3/3 r1 · 3"
       ],
       [
-       "w w w w w w w w w w w w"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       18,
-       16
+       0,
+       0,
+       0,
+       0
       ],
       [
-       823,
-       434
+       0,
+       0
       ],
       [
        86,
        46
       ],
       [
-       70
+       0
       ],
       [
-       8,
-       9
+       0,
+       0
       ],
       [
-       6
+       0,
+       0,
+       0
       ]
      ]
     }
@@ -4141,10 +6133,10 @@
      "slot": 1,
      "unit": "fr1-espace-figures-planes",
      "unitSlug": "se-reperer-et-reconnaitre-les-figures-planes-cp",
-     "lesson": 1,
-     "key": "K:position-words",
-     "title": "Sur, sous, à côté, dedans, dehors",
-     "type": "K-064",
+     "lesson": 3,
+     "key": "1:shape-attributes",
+     "title": "Reconnaître et nommer les figures planes",
+     "type": "G1-381",
      "tasks": 2
     },
     {
@@ -4152,10 +6144,10 @@
      "slot": 2,
      "unit": "fr1-nombres-jusqu-a-20",
      "unitSlug": "nombres-jusqu-a-20-la-dizaine-cp",
-     "lesson": 5,
-     "key": "1:tens-and-ones",
-     "title": "Une dizaine et des unités : de 11 à 19",
-     "type": "G1-564",
+     "lesson": 8,
+     "key": "1:number-line-placement#nombres-jusqu-a-20",
+     "title": "La droite graduée jusqu’à 30",
+     "type": "G1-275",
      "tasks": 1
     },
     {
@@ -4167,7 +6159,7 @@
      "key": "1:count-on-back-hops",
      "title": "Avancer et reculer sur la droite graduée",
      "type": "G1-116",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 4,
@@ -4189,7 +6181,7 @@
      "key": "1:measure-length-units#longueurs-et-heures",
      "title": "Mesurer sans trou ni chevauchement",
      "type": "G1-139",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 6,
@@ -4218,136 +6210,129 @@
      "slot": 8,
      "unit": "fr1-problemes",
      "unitSlug": "resoudre-des-problemes-cp",
-     "lesson": 1,
-     "key": "1:word-problems#problemes-2",
-     "title": "Petits problèmes jusqu’à 10",
-     "type": "G1-240",
+     "lesson": 2,
+     "key": "1:word-problems#problemes-3",
+     "title": "Trouver la partie manquante",
+     "type": "G1-567",
      "tasks": 1
     }
    ],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 3,
      "cards": [
       [
-       "1f93fc3e9f73f65b",
-       "042a17e4385af32a"
+       "60ec5448d1eb174b",
+       "4ea02ec99bdd7f41"
       ],
       [
-       "9ff717a4eff71de4"
+       "7cce56f89e00404e"
       ],
       [
-       "eb07db7aa6c27a43"
+       "03d7a7d64b0f4732",
+       "cbbec4b5811dc989"
       ],
       [
-       "ad9754026e918932",
-       "b3dfd80127d3ed5f"
+       "c1cf62e66da1a54d",
+       "117e904a6e70fcac"
       ],
       [
-       "f97f725719d8f95f"
+       "482d977c9373b61f",
+       "33022b934ce30ba2"
       ],
       [
-       "849d324b8b7a896a",
-       "7c0619086589d3d6"
+       "1bf7511e6f11a7ac",
+       "7dd7300e7bf9e851"
       ],
       [
-       "5da9d2917295d941"
+       "a46e010375d3acd3"
       ],
       [
-       "5cf345dadd36575a"
+       "8cb853cad01b4196"
       ]
      ],
      "tasks": [
       [
-       "f494bb09415ea518",
-       "cb586d48b426c90d"
+       "89ad2541acfa8623",
+       "a9fda6686fa866fa"
       ],
       [
-       "2fd6488662f85edb"
+       "a2fae033e12167a9"
       ],
       [
-       "e54aa343e6e4cef2"
+       "a4edf30f76403cb4",
+       "564f54fd683b23ab"
       ],
       [
-       "34bd596e8ba5a7a1",
-       "e412f72caf4ef694"
+       "941cc2f81bd6b4ca",
+       "c9f0ad6f7522534d"
       ],
       [
-       "42c4bc94c435f306"
+       "d0c344b1c789630c",
+       "9d4323b9cbfce786"
       ],
       [
-       "fe66deadf05d7d33",
-       "633cf66ed806fe49"
+       "7d8e592894059745",
+       "fc5ab4a10c5ab3dd"
       ],
       [
-       "59f6355947af5961"
+       "03643a24640483e6"
       ],
       [
-       "07bec7f55f9cef06"
+       "d9fcc8b711f410b0"
       ]
      ],
      "more": [
       [
-       [
-        "wa:5401779c63d67d76",
-        "tk:48522d717a4310e8",
-        "pa:d2ae8d9109f043f6",
-        "pf:c3cca42a0be607b7"
-       ],
-       [
-        "wa:d9e5c3c89635e9ff",
-        "tk:6930ea527604bd2e",
-        "pa:ed62a5086c5fef68",
-        "pf:20b5187305cd32e6"
-       ]
-      ],
-      [
-       [
-        "tk:350847f009567cd6"
-       ]
+       [],
+       []
       ],
       [
        []
       ],
       [
+       [],
+       []
+      ],
+      [
        [
-        "tk:d29626dceb3339c3"
+        "tk:cad504985562ba6b"
        ],
        [
-        "tk:191a460bbd9405ef"
+        "tk:a36c835964f1a912"
        ]
       ],
       [
        [
-        "tk:6dac29d6ed64c3b1"
-       ]
-      ],
-      [
-       [
-        "tk:9b65a89465451193"
+        "tk:c4e82eb876703909"
        ],
        [
-        "tk:f1a5572827ab71af"
+        "tk:f1e5b090ff1bab74"
        ]
       ],
       [
        [
-        "tk:cbf31bcebabf5d3f"
+        "tk:3f8557f71b872afc"
+       ],
+       [
+        "tk:d0e135aa4153572f"
        ]
       ],
       [
        [
-        "tk:b0aad4791f076891"
+        "tk:8930ed03726790ee"
+       ]
+      ],
+      [
+       [
+        "tk:9d3952be81019efd"
        ]
       ]
      ],
      "pos": [
       [
-       3,
-       2
-      ],
-      [
-       null
+       2,
+       0
       ],
       [
        null
@@ -4357,6 +6342,7 @@
        null
       ],
       [
+       null,
        null
       ],
       [
@@ -4364,193 +6350,194 @@
        null
       ],
       [
-       2
-      ],
-      [
+       null,
        null
-      ]
-     ],
-     "kinds": [
-      [
-       "w w w w w",
-       "w w w"
       ],
       [
-       "w ? = ?"
-      ],
-      [
-       "w w w w w w w w w w w → ?"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "?"
-      ],
-      [
-       "w w w w w ? ? ?",
-       "w w w w w ? ? ?"
-      ],
-      [
-       "choose 2"
-      ],
-      [
-       "w w w w w w w w w w'w-w. w w w w w w w ? + ?"
-      ]
-     ],
-     "sizes": [
-      [
-       0,
-       0
-      ],
-      [
-       18
-      ],
-      [
-       20
-      ],
-      [
-       8,
-       6
-      ],
-      [
-       7
-      ],
-      [
-       100,
-       90
-      ],
-      [
-       0
-      ],
-      [
-       8
-      ]
-     ]
-    },
-    "B": {
-     "pages": 4,
-     "cards": [
-      [
-       "a7d7ffd119bee8b8",
-       "333d059a86e66bd9"
-      ],
-      [
-       "d01f570c18ec7823"
-      ],
-      [
-       "42769c774132778e"
-      ],
-      [
-       "91c2c0cd8e56849f",
-       "d2b3b1ab82d83876"
-      ],
-      [
-       "04c73cca1bd945c3"
-      ],
-      [
-       "dd2a3b2ecdd2912e",
-       "9f6eca5a069413d1"
-      ],
-      [
-       "940b1e1a5f662d47"
-      ],
-      [
-       "db2ba961799bc078"
-      ]
-     ],
-     "tasks": [
-      [
-       "a0c8d5a18860b0d9",
-       "502385482c4ca175"
-      ],
-      [
-       "2680dc24d63faa4c"
-      ],
-      [
-       "76c3e637c78b4a32"
-      ],
-      [
-       "f8fc3c18e70308dd",
-       "007d1a69abd42bdf"
-      ],
-      [
-       "a377961acae40349"
-      ],
-      [
-       "4cb73e55f63f6beb",
-       "2d84c655c63627be"
-      ],
-      [
-       "e2e9c3d691af0f54"
-      ],
-      [
-       "9d084e3ed409a743"
-      ]
-     ],
-     "more": [
-      [
-       [
-        "wa:b91335663dd15cf1",
-        "tk:589ed4e155c256b4",
-        "pa:f4e892e960aabb4c",
-        "pf:4d94332398b004ff"
-       ],
-       [
-        "wa:83d1807e977eae79",
-        "tk:ed9264263d642f88",
-        "pa:1244c78535142f30",
-        "pf:526e0c1e2233b3b3"
-       ]
-      ],
-      [
-       [
-        "tk:241cfc14580d02aa"
-       ]
-      ],
-      [
-       []
-      ],
-      [
-       [
-        "tk:7945768200b0a17d"
-       ],
-       [
-        "tk:76891021a365caf6"
-       ]
-      ],
-      [
-       [
-        "tk:5ac6f768378cb530"
-       ]
-      ],
-      [
-       [
-        "tk:5f458e4dfa45dee9"
-       ],
-       [
-        "tk:6eb4c779cab15eb0"
-       ]
-      ],
-      [
-       [
-        "tk:4eb717b3ec0d04e8"
-       ]
-      ],
-      [
-       [
-        "tk:05d82769452e67eb"
-       ]
-      ]
-     ],
-     "pos": [
-      [
-       3,
        1
       ],
       [
        null
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 3"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 3",
+       "own · 3"
+      ],
+      [
+       "own · 3"
+      ],
+      [
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "cffa3d229c03e2d8",
+       "3357e18684d0e853"
+      ],
+      [
+       "8fc00e707153f44f"
+      ],
+      [
+       "72b848b7ebb7b9f4",
+       "b846714e15e081e8"
+      ],
+      [
+       "5a37b5c488a28c5c",
+       "4d19b15cdc09c226"
+      ],
+      [
+       "ffaca224bf2d42da",
+       "af28072adb8d9ae6"
+      ],
+      [
+       "27e9b06685b4e9b0",
+       "1bb5d914fae9410b"
+      ],
+      [
+       "81fee902ffff2d24"
+      ],
+      [
+       "ab3eab3ec91f6c11"
+      ]
+     ],
+     "tasks": [
+      [
+       "c7f8bd09c1ef1098",
+       "5ac79800ce4257a8"
+      ],
+      [
+       "a5b04d70c5839b53"
+      ],
+      [
+       "c025e7d4c94476e7",
+       "500a40824dcaba30"
+      ],
+      [
+       "0e16b76c8b909abc",
+       "350fc03f2c0ba2c8"
+      ],
+      [
+       "d51c0a7f81e25129",
+       "2b84cfb676e70f65"
+      ],
+      [
+       "d44fe75ea82160d1",
+       "325c162d4413ee65"
+      ],
+      [
+       "9508eda66c2e3cb5"
+      ],
+      [
+       "84da7c78131ba66a"
+      ]
+     ],
+     "more": [
+      [
+       [],
+       []
+      ],
+      [
+       []
+      ],
+      [
+       [],
+       []
+      ],
+      [
+       [
+        "tk:fc1f4a33e4a63961"
+       ],
+       [
+        "tk:466f4a2d02161525"
+       ]
+      ],
+      [
+       [
+        "tk:4d98a48d5985c929"
+       ],
+       [
+        "tk:4f1159ad4f63d83c"
+       ]
+      ],
+      [
+       [
+        "tk:c108a560a1febc0d"
+       ],
+       [
+        "tk:c38cc086c3d73fab"
+       ]
+      ],
+      [
+       [
+        "tk:5f9aa40905e39aa9"
+       ]
+      ],
+      [
+       [
+        "tk:42166c6f263106ca"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       3
       ],
       [
        null
@@ -4560,6 +6547,11 @@
        null
       ],
       [
+       null,
+       null
+      ],
+      [
+       null,
        null
       ],
       [
@@ -4575,31 +6567,33 @@
      ],
      "kinds": [
       [
-       "w w w w w",
-       "w w w"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w ? = ?"
+       "own · 3"
       ],
       [
-       "w w w w w w w w w w w → ?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "one",
-       "one"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w w w ? ? ?",
-       "w w w w w ? ? ?"
+       "own · 3",
+       "own · 3"
       ],
       [
-       "choose 2"
+       "own · 3"
       ],
       [
-       "w w w w w w w w w w'w-w. w w w w w w w ? + ?"
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4608,27 +6602,29 @@
        0
       ],
       [
-       19
+       0
       ],
       [
-       20
+       0,
+       0
       ],
       [
-       8,
-       5
+       0,
+       0
       ],
       [
-       8
+       0,
+       0
       ],
       [
-       90,
-       80
+       0,
+       0
       ],
       [
        0
       ],
       [
-       7
+       0
       ]
      ]
     }
@@ -4663,33 +6659,44 @@
      "key": "3:column-regrouping#calcul-pose",
      "title": "Additions et soustractions posées avec retenue",
      "type": "G3-357",
-     "tasks": 3
+     "tasks": 2
     },
     {
      "part": 3,
      "slot": 3,
      "unit": "fr3-tables-multiplication",
      "unitSlug": "les-tables-de-multiplication-ce2",
-     "lesson": 7,
-     "key": "3:times-tables#tables-multiplication-5",
-     "title": "Multiplier par 10 et par des dizaines entières",
-     "type": "G3-491",
-     "tasks": 2
+     "lesson": 4,
+     "key": "3:times-tables#tables-multiplication-3",
+     "title": "Les tables de 8 et de 9",
+     "type": "G3-405",
+     "tasks": 3
     },
     {
      "part": 4,
      "slot": 4,
-     "unit": "fr3-division",
-     "unitSlug": "la-division-ce2",
-     "lesson": 3,
-     "key": "3:mult-div-relationship",
-     "title": "Le facteur manquant et les familles",
-     "type": "G3-312",
+     "unit": "fr3-tables-multiplication",
+     "unitSlug": "les-tables-de-multiplication-ce2",
+     "lesson": 8,
+     "key": "3:times-tables#tables-multiplication-6",
+     "title": "Décomposer une multiplication difficile",
+     "type": "G3-483",
      "tasks": 1
     },
     {
      "part": 5,
      "slot": 5,
+     "unit": "fr3-division",
+     "unitSlug": "la-division-ce2",
+     "lesson": 1,
+     "key": "3:division-sharing",
+     "title": "Partager équitablement : la division",
+     "type": "G3-309",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
      "unit": "fr3-problemes-donnees",
      "unitSlug": "problemes-quatre-operations-et-diagrammes-ce2",
      "lesson": 3,
@@ -4699,8 +6706,8 @@
      "tasks": 1
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 7,
+     "slot": 7,
      "unit": "fr3-heure-durees",
      "unitSlug": "l-heure-et-les-durees-ce2",
      "lesson": 1,
@@ -4710,19 +6717,19 @@
      "tasks": 2
     },
     {
-     "part": 7,
-     "slot": 7,
+     "part": 8,
+     "slot": 8,
      "unit": "fr3-grandeurs-monnaie",
      "unitSlug": "masses-contenances-et-monnaie-ce2",
      "lesson": 1,
      "key": "3:thermometer",
      "title": "Lire un thermomètre",
      "type": "G3-345",
-     "tasks": 1
+     "tasks": 2
     },
     {
-     "part": 8,
-     "slot": 8,
+     "part": 9,
+     "slot": 9,
      "unit": "fr3-perimetre-figures",
      "unitSlug": "perimetre-et-figures-planes-ce2",
      "lesson": 1,
@@ -4732,19 +6739,19 @@
      "tasks": 2
     },
     {
-     "part": 9,
-     "slot": 9,
+     "part": 10,
+     "slot": 10,
      "unit": "fr3-symetrie",
      "unitSlug": "la-symetrie-ce2",
      "lesson": 1,
      "key": "2:symmetry-line",
      "title": "Axe de symétrie ou pas ?",
-     "type": "G2-248",
-     "tasks": 1
+     "type": "G2-247",
+     "tasks": 2
     },
     {
-     "part": 10,
-     "slot": 10,
+     "part": 11,
+     "slot": 11,
      "unit": "fr3-fractions",
      "unitSlug": "les-fractions-ce2",
      "lesson": 2,
@@ -4756,121 +6763,141 @@
    ],
    "forms": {
     "A": {
-     "pages": 5,
+     "pages": 4,
      "cards": [
       [
-       "2797b4e3cf58e645",
-       "a310c2c9404701df"
+       "46c9e7febea0c7e4",
+       "02a3aa6526c822e4"
       ],
       [
-       "72117b33b30fd003",
-       "fadc6ac50995bdb7",
-       "97861c11cf4bc40d"
+       "465716c6dea09ba0",
+       "527a9ceebbfe6172"
       ],
       [
-       "abed6534482ce1ad",
-       "4a98322aa08bf327"
+       "310a1e5c8917668c",
+       "14cff78fd99b5b1c",
+       "f76eacf0d9e893fd"
       ],
       [
-       "3f63d9dc06e4e7b0"
+       "048f26edb247981d"
       ],
       [
-       "cbc6986d3b29506e"
+       "90fa48b52b09ba58",
+       "3fdb8bcaff33142d"
+      ],
+      [
+       "979cf49679848356"
       ],
       [
        "d06904b0b8d98db5",
        "832c322c74aee7f0"
       ],
       [
-       "12ad348037505a7a"
+       "ff7ca710e8e0b42a",
+       "7eda76a5e14b30ea"
       ],
       [
-       "e633d6f636e0663b",
-       "c151dcce309c7a1f"
+       "d789a3bcc732e679",
+       "53699732edc34fc9"
       ],
       [
-       "2d6b25689db19a81"
+       "59b520bdf86c2a42",
+       "c5c13e1791f7f3df"
       ],
       [
-       "80a0ff19824e0084",
-       "665e26650fb4b2c3"
+       "00db3f89e6527013",
+       "d8f115d1c54b9366"
       ]
      ],
      "tasks": [
       [
-       "8328a28eafc4e75b",
-       "f41f550ca7fe43a4"
+       "a5b9158f0130622a",
+       "eeb172051a0a6ef7"
       ],
       [
-       "099a82bb4d46086e",
-       "b52c55511722fee1",
-       "de25aad398fb3e1a"
+       "b1ff6acadbb3a3e6",
+       "8e5bc9895c670e61"
       ],
       [
-       "842e37d19cf9cfed",
-       "3f823446083b6e02"
+       "91fba681de13f416",
+       "bacfbdca2a80b034",
+       "c3562bc9a9f5c532"
       ],
       [
-       "6659a002dec2c1e4"
+       "2b36007363106984"
       ],
       [
-       "3bf3e5482284d087"
+       "499f4ad654e21826",
+       "265794f678eb298b"
+      ],
+      [
+       "fe93fd5a8cc86570"
       ],
       [
        "622a56d15ca10a8c",
        "1db32e11975c8df9"
       ],
       [
-       "a5e284e4b0b514b8"
+       "c5871a0a684b06a3",
+       "5c1bb21f36b21bd9"
       ],
       [
-       "d3536d94ffb0205a",
-       "24403b00399d6866"
+       "ecbc538a56349ada",
+       "e2acd5de669f4a4c"
       ],
       [
-       "95a9082e2de501d3"
+       "a3e55a0b72ce2d70",
+       "871e7ba1def8a825"
       ],
       [
-       "242dcd75cac3f281",
-       "3906e40548b26658"
+       "64049671897cd6e3",
+       "3b66043d29d320ac"
       ]
      ],
      "more": [
       [
        [
-        "tk:aff3905a82fa7b7a"
+        "tk:2965def512b2ad5b"
        ],
        [
-        "tk:beedbeed434a0db6"
+        "tk:fc8da9687ba8ff6d"
        ]
       ],
       [
        [
-        "tk:32809fb8e774f769"
+        "tk:3659b56281fa5118"
        ],
        [
-        "tk:ace43d58a2c1157d"
-       ],
-       [
-        "tk:e2704657de54c20c"
+        "tk:ab9b5051ccf428e5"
        ]
       ],
       [
        [
-        "tk:9f4cb223273f20ae"
+        "tk:d30de0793ccd4072"
        ],
        [
-        "tk:d18d07386b3be87e"
+        "tk:87ccf378efaf2d0b"
+       ],
+       [
+        "tk:6fa0e392f6da6070"
        ]
       ],
       [
        [
-        "tk:840b079a94b318c4"
+        "tk:e904c9cb4a3a8001"
        ]
       ],
       [
        [
-        "tk:5ec026dba837fe7b"
+        "tk:49daa987e041fb99"
+       ],
+       [
+        "tk:9c19e1e7abaa650f"
+       ]
+      ],
+      [
+       [
+        "tk:dc96aa3aee495f25"
        ]
       ],
       [
@@ -4883,19 +6910,23 @@
       ],
       [
        [
-        "tk:b28958e11f53b0c6"
+        "tk:35eeaa7f705200cb"
+       ],
+       [
+        "tk:a007e2dafad39fcf"
+       ]
+      ],
+      [
+       [
+        "tk:d217b9470064e304"
+       ],
+       [
+        "tk:1b416ac77f15eca1"
        ]
       ],
       [
        [],
        []
-      ],
-      [
-       [
-        "tk:f9f5d3d2444e5b0b",
-        "pa:f6cffcca6a767428",
-        "pf:5c6ac393599bf3f7"
-       ]
       ],
       [
        [],
@@ -4904,11 +6935,6 @@
      ],
      "pos": [
       [
-       2,
-       0
-      ],
-      [
-       null,
        null,
        null
       ],
@@ -4917,6 +6943,15 @@
        null
       ],
       [
+       null,
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
        null
       ],
       [
@@ -4927,6 +6962,7 @@
        2
       ],
       [
+       null,
        null
       ],
       [
@@ -4934,7 +6970,8 @@
        null
       ],
       [
-       2
+       2,
+       0
       ],
       [
        null,
@@ -4943,199 +6980,231 @@
      ],
      "kinds": [
       [
-       "w w < = > w w",
-       "w w < = > w w"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w + w w ? ? ? ·r2",
-       "w w + w w ? ? ? ·r2",
-       "w w + w w ? ? ? ·r1"
+       "own + 3/3 r3 · 4",
+       "own − 3/3 r2 · 3"
       ],
       [
-       "w × w = w × w w = w w × w =",
-       "w × w = w × w w = w w × w ="
+       "own × 1/1 · 1",
+       "own × 1/1 · 1",
+       "own × 1/1 · 1"
       ],
       [
-       "? × w = w"
+       "own × 1/1 × 2/1 × 2/1 · 3"
       ],
       [
-       "write 8"
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1"
       ],
       [
        "choose 1 ·1",
        "choose 1 ·0"
       ],
       [
-       "°w w w w w w w w w w ? °w"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "?",
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       ""
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w ? ?",
-       "w w ? ?"
+       "own · 2",
+       "own · 2"
       ]
      ],
      "sizes": [
       [
-       793,
-       585
-      ],
-      [
-       8,
-       9,
-       5
-      ],
-      [
-       70,
-       50
-      ],
-      [
-       24
-      ],
-      [
-       598
+       0,
+       0
       ],
       [
        0,
        0
       ],
       [
-       40
-      ],
-      [
-       24,
-       16
+       0,
+       0,
+       0
       ],
       [
        0
       ],
       [
-       6,
-       4
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 5,
+     "pages": 4,
      "cards": [
       [
-       "93179c2c0d67a432",
-       "b326b7f0f423246a"
+       "32234bec8d8f254b",
+       "f9408553ef7bcf55"
       ],
       [
-       "3e402aa934b8ecbc",
-       "1c825fa611c23d81",
-       "b1b27a27006bf7f9"
+       "b46d4cd68534dd49",
+       "2dc22fb8828da801"
       ],
       [
-       "c358daf26c1a23e3",
-       "460d3e7e04575770"
+       "e32ef775de89ff36",
+       "49352cf848b1e85e",
+       "a75f03ffbd213a0b"
       ],
       [
-       "c58b5a0130fc53b0"
+       "dc5bea59b7f0d574"
       ],
       [
-       "6f497032ef47882b"
+       "12f27c3de32b10e6",
+       "012cfc807cceb049"
+      ],
+      [
+       "ae6db5cc9d5cd46d"
       ],
       [
        "f7ece88bc0450352",
        "7ff5b85f2de8f3d6"
       ],
       [
-       "4db91576cb10c6ec"
+       "c8c03d4f1fec7869",
+       "a1159368f6461226"
       ],
       [
-       "f8d55b0ae7e06af1",
-       "deb55bce1d619e9e"
+       "4457c6f706729dec",
+       "044c1bfbee5ac8b2"
       ],
       [
-       "106eaf3f6a53be4c"
+       "f5f1ca50d8e2afb1",
+       "a7eba019c2025c2a"
       ],
       [
-       "6dbebcd12ba7d87c",
-       "4693014fa6eb57f0"
+       "f9c5ebeaca3cb7ed",
+       "4e03cf41da933f4a"
       ]
      ],
      "tasks": [
       [
-       "82eb675a72039e8a",
-       "32845e275f439930"
+       "f381054304ba4ac4",
+       "2c3d4a0112d65ade"
       ],
       [
-       "b3ee2459ac7e750b",
-       "7a2cdae3fbf11d02",
-       "db7898bd23e26b5b"
+       "e07310fba538e169",
+       "0a9d56f8265a9317"
       ],
       [
-       "ae16ac6ba3060896",
-       "9d1af5d5b9b3c331"
+       "4483c11efd846cb8",
+       "86023c31b9a836f1",
+       "fe7710fa30de01de"
       ],
       [
-       "c64a49c26c282761"
+       "21f4d5633be971f0"
       ],
       [
-       "c4f194b35734a22f"
+       "80c2b9f97f601a92",
+       "fbc9dee33eb04cca"
+      ],
+      [
+       "8c6d506578032910"
       ],
       [
        "a922e3a3f5c792f6",
        "bd3f5a62acbf8cf6"
       ],
       [
-       "837437f94d29d03f"
+       "7a4c11c6b810dbb0",
+       "b25ffe60cc98bed2"
       ],
       [
-       "56f05ccb7af99281",
-       "41f0f65870fceb14"
+       "a6d9dc0bcaf69f0a",
+       "ed5f9b0977148fc0"
       ],
       [
-       "ea85fb1814d5630f"
+       "358e7f3b92bee35d",
+       "fd68a7cc949cf66c"
       ],
       [
-       "e74827fa0ba5a0ef",
-       "6460484d9e09e57a"
+       "aa80af1e17109fc0",
+       "912da356cb393c0b"
       ]
      ],
      "more": [
       [
        [
-        "tk:c2b48b5a3aa1849d"
+        "tk:95b97d5e294a035b"
        ],
        [
-        "tk:24841cfe3cad1078"
+        "tk:e120eb8dcb43082b"
        ]
       ],
       [
        [
-        "tk:9f4e6b72849cec22"
+        "tk:4e9b87c28cbf7aad"
        ],
        [
-        "tk:33ab565fe34d902a"
-       ],
-       [
-        "tk:f6bafae10610ea31"
+        "tk:b9d971cd519dcb92"
        ]
       ],
       [
        [
-        "tk:8a9224a19da64a83"
+        "tk:21a132c80252c112"
        ],
        [
-        "tk:ebc1944ee77aad4a"
+        "tk:87e96a61fc2d7578"
+       ],
+       [
+        "tk:ff606caeeca5db46"
        ]
       ],
       [
        [
-        "tk:23cf8629154b023f"
+        "tk:102de32eb305b89d"
        ]
       ],
       [
        [
-        "tk:40a8957828be67ee"
+        "tk:52e4d96920c5f114"
+       ],
+       [
+        "tk:e5f21c4f7d6ce7fc"
+       ]
+      ],
+      [
+       [
+        "tk:5e2f589ee19e130a"
        ]
       ],
       [
@@ -5148,19 +7217,23 @@
       ],
       [
        [
-        "tk:316e4b0fa0e4230b"
+        "tk:dad494285436711e"
+       ],
+       [
+        "tk:dcbd93973ab27315"
+       ]
+      ],
+      [
+       [
+        "tk:76249781f95d27e9"
+       ],
+       [
+        "tk:6928b5d1b1419e2d"
        ]
       ],
       [
        [],
        []
-      ],
-      [
-       [
-        "tk:209eac89a1a60519",
-        "pa:171858dd429394ff",
-        "pf:bf53dbdc6a5f3276"
-       ]
       ],
       [
        [],
@@ -5169,11 +7242,6 @@
      ],
      "pos": [
       [
-       1,
-       2
-      ],
-      [
-       null,
        null,
        null
       ],
@@ -5182,6 +7250,15 @@
        null
       ],
       [
+       null,
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
        null
       ],
       [
@@ -5192,6 +7269,7 @@
        1
       ],
       [
+       null,
        null
       ],
       [
@@ -5199,7 +7277,8 @@
        null
       ],
       [
-       1
+       0,
+       2
       ],
       [
        null,
@@ -5208,80 +7287,92 @@
      ],
      "kinds": [
       [
-       "w w < = > w w",
-       "w w < = > w w"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w + w w ? ? ? ·r2",
-       "w w + w w ? ? ? ·r2",
-       "w w + w w ? ? ? ·r1"
+       "own + 3/3 r3 · 4",
+       "own − 3/3 r2 · 3"
       ],
       [
-       "w × w = w × w w = w w × w =",
-       "w × w = w × w w = w w × w ="
+       "own × 1/1 · 1",
+       "own × 1/1 · 1",
+       "own × 1/1 · 1"
       ],
       [
-       "? × w = w"
+       "own × 1/1 × 2/1 × 2/1 · 3"
       ],
       [
-       "write 8"
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1"
       ],
       [
        "choose 1 ·1",
        "choose 1 ·0"
       ],
       [
-       "°w w w w w w w w w w ? °w"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "?",
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       ""
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w ? ?",
-       "w w ? ?"
+       "own · 2",
+       "own · 2"
       ]
      ],
      "sizes": [
       [
-       891,
-       634
-      ],
-      [
-       8,
-       9,
-       7
-      ],
-      [
-       70,
-       50
-      ],
-      [
-       21
-      ],
-      [
-       651
+       0,
+       0
       ],
       [
        0,
        0
       ],
       [
-       40
-      ],
-      [
-       26,
-       14
+       0,
+       0,
+       0
       ],
       [
        0
       ],
       [
-       8,
-       3
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
@@ -5327,7 +7418,7 @@
      "key": "3:column-regrouping#calcul-pose",
      "title": "Additions et soustractions posées avec retenue",
      "type": "G3-357",
-     "tasks": 3
+     "tasks": 2
     },
     {
      "part": 4,
@@ -5338,88 +7429,92 @@
      "key": "3:column-regrouping#calcul-pose-2",
      "title": "Soustractions posées avec des zéros",
      "type": "G3-362",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 5,
      "slot": 5,
      "unit": "fr3-tables-multiplication",
      "unitSlug": "les-tables-de-multiplication-ce2",
-     "lesson": 7,
-     "key": "3:times-tables#tables-multiplication-5",
-     "title": "Multiplier par 10 et par des dizaines entières",
-     "type": "G3-491",
-     "tasks": 2
+     "lesson": 3,
+     "key": "3:times-tables#tables-multiplication-2",
+     "title": "Les tables de 6 et de 7, avec des astuces",
+     "type": "G3-402",
+     "tasks": 3
     },
     {
      "part": 6,
      "slot": 6,
      "unit": "fr3-division",
      "unitSlug": "la-division-ce2",
-     "lesson": 3,
-     "key": "3:mult-div-relationship",
-     "title": "Le facteur manquant et les familles",
-     "type": "G3-312",
-     "tasks": 1
+     "lesson": 1,
+     "key": "3:division-sharing",
+     "title": "Partager équitablement : la division",
+     "type": "G3-309",
+     "tasks": 2
     }
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
-       "26a1b98d0694cc38",
-       "6916027852159975"
+       "f4e8841e337f32ca",
+       "235632a9661fee21"
       ],
       [
-       "140ac2e4fcf9be37",
-       "1243c193288f7386"
+       "a7ae095101691bc8",
+       "7e468cef94621387"
       ],
       [
-       "268efcfff76b0a55",
-       "0a0c09c6b1c861d3",
-       "02ee3468685408c6"
+       "75c4c9fc7bb8e3fe",
+       "2635e0e90ffa38bc"
       ],
       [
-       "37919b918f9f8976"
+       "56de4daec71878ae",
+       "63ebe657879ad713"
       ],
       [
-       "29700bb7f3d9f99a",
-       "7b61c9f1de820f8b"
+       "b9a9a27b5953a401",
+       "0e711d7c5c9b3ca7",
+       "66d142445f31daf2"
       ],
       [
-       "aeb514081cd61c0c"
+       "a4deeb41b2d9b65e",
+       "8ea273b6f8b1a082"
       ]
      ],
      "tasks": [
       [
-       "5272b9935c318706",
-       "4c4e6bcbdf9b34f3"
+       "3f2fae2f1a2a031c",
+       "db1613340eb4ce2d"
       ],
       [
-       "fe31231fa406048e",
-       "14307ba34d33b0e1"
+       "bb2c89ec2e7a6c72",
+       "9987b6ec72230111"
       ],
       [
-       "274d345546234108",
-       "58d520f97598a42b",
-       "8a75e041a058f0bc"
+       "49025840d64d00cf",
+       "e3436f7352ce158c"
       ],
       [
-       "d6979a6200ddca16"
+       "75857d65a5de2666",
+       "d8b9ab7dffd24f71"
       ],
       [
-       "dbbb178d24895c33",
-       "d6885ad0c8d38384"
+       "7f5e4c276275b8e9",
+       "3843c2506d7670ae",
+       "6172dbe937e4e5e4"
       ],
       [
-       "f9274b34a1537f78"
+       "3e6fe6436a39ae13",
+       "138c13837882f3aa"
       ]
      ],
      "more": [
       [
        [
-        "tk:5b94d7421eb4db23"
+        "tk:5bf464d694850a12"
        ],
        [
         "tk:b9ab0db8300c34f7"
@@ -5427,46 +7522,60 @@
       ],
       [
        [
-        "tk:5416ecf65cf3caf7"
+        "tk:6ce406bca377cf5c"
        ],
        [
-        "tk:33fd0e07243f0c9d"
+        "tk:fb60930c71392525"
        ]
       ],
       [
        [
-        "tk:d582bb9e5d9d889e"
+        "tk:348eacb3becb5c21"
        ],
        [
-        "tk:682b93db3870b6b9"
-       ],
-       [
-        "tk:55d0fb9c68b9b86e"
+        "tk:67c605621b9ca251"
        ]
       ],
       [
        [
-        "tk:44cdb3ee8419b340"
-       ]
-      ],
-      [
-       [
-        "tk:d8a6b04550816e29"
+        "tk:df9f489ba990ff57"
        ],
        [
-        "tk:76d293a94b0ec019"
+        "tk:23cd25d1624698a7"
        ]
       ],
       [
        [
-        "tk:8e9769a1ce9bd5b6"
+        "tk:e0653ac4cc8663ed"
+       ],
+       [
+        "tk:7587f567ef9931e8"
+       ],
+       [
+        "tk:e095b7e9c2ddf875"
+       ]
+      ],
+      [
+       [
+        "tk:3d176ba4f6c51090"
+       ],
+       [
+        "tk:c55c49cade20edf8"
        ]
       ]
      ],
      "pos": [
       [
-       0,
-       2
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
       ],
       [
        null,
@@ -5478,170 +7587,186 @@
        null
       ],
       [
-       null
-      ],
-      [
        null,
-       null
-      ],
-      [
        null
       ]
      ],
      "kinds": [
       [
-       "w w < = > w w",
-       "w w < = > w w"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w w ? ? ? ·0",
-       "w w w w ? ? ? ·1"
+       "own · 3",
+       "own · 3"
       ],
       [
-       "w w + w w ? ? ? ·r1",
-       "w w + w w ? ? ? ·r2",
-       "w w + w w ? ? ? ·r1"
+       "own + 3/3 r2 · 3",
+       "own − 3/3 r2 · 3"
       ],
       [
-       "w w w − w w w ? ? ? ·r2"
+       "own − 3/3 r2 · 3",
+       "own − 3/3 r2 · 3"
       ],
       [
-       "w × w = w × w w = w w × w =",
-       "w × w = w × w w = w w × w ="
+       "own × 1/1 · 1",
+       "own × 1/1 · 1",
+       "own × 1/1 · 1"
       ],
       [
-       "? × w = w"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       806,
-       549
+       0,
+       0
       ],
       [
-       96,
-       76
+       0,
+       0
       ],
       [
-       8,
-       9,
-       5
+       0,
+       0
       ],
       [
-       7
+       0,
+       0
       ],
       [
-       70,
-       50
+       0,
+       0,
+       0
       ],
       [
-       18
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
-       "cb3aff814dce7f34",
-       "c3351c9b489379da"
+       "f8556c503daac6b5",
+       "666ae45cafab4da4"
       ],
       [
-       "0791ee958d453f8f",
-       "85322ac67b3c336b"
+       "07a77a0edde4bdc8",
+       "3c4f346bf7c3ff1d"
       ],
       [
-       "82a744dc68158519",
-       "057c40e7fc7c6fb5",
-       "be77444863921f3b"
+       "1a06da49eddd5c19",
+       "b80ca0d13d4a79c4"
       ],
       [
-       "739c9a7b61984b43"
+       "f716c47eb03ee28a",
+       "afc363cdd627b754"
       ],
       [
-       "4d19463cd255b7fd",
-       "263aef7292e9c7fd"
+       "cda902dae65cb288",
+       "6898113ae3b142a1",
+       "65d84ede71eb841f"
       ],
       [
-       "6e1564cd2ff2c226"
+       "ba0e29b725d3db18",
+       "46567f2a7559e32b"
       ]
      ],
      "tasks": [
       [
-       "9672905a05fba8e0",
-       "5d9eb9b517504bd5"
+       "96ef21c9cc5846cf",
+       "b0ddc115a0c7a7d1"
       ],
       [
-       "042a9f313b068753",
-       "a550c2b215c65367"
+       "e3213d54ac5d5968",
+       "dea1ad198efb1931"
       ],
       [
-       "caff584f60bc7b3d",
-       "d631d0652e38500e",
-       "6e8c284cc3977510"
+       "196f478334f74481",
+       "3652933cbbd755e5"
       ],
       [
-       "f68d824dec811675"
+       "e629c8acecb0b72b",
+       "fa440f11d11581d5"
       ],
       [
-       "332c3276bb024300",
-       "e936731ce03ea993"
+       "e6cacd4ec791cb9d",
+       "25ee75be69085ebd",
+       "12b943f6c150ed71"
       ],
       [
-       "0f3f2212179e066c"
+       "03999937938fc0d8",
+       "97b21766e4c25248"
       ]
      ],
      "more": [
       [
        [
-        "tk:7a5bb268b3188981"
+        "tk:2c977418c44621bf"
        ],
        [
-        "tk:b1d76cd6001a214c"
+        "tk:bdfb070f4aca30bc"
        ]
       ],
       [
        [
-        "tk:94243bd7a3d5e8e2"
+        "tk:c639dd76bd1f15e6"
        ],
        [
-        "tk:25090fc5017bc1f9"
+        "tk:0b2fc548f1a912a1"
        ]
       ],
       [
        [
-        "tk:494d848b8970bcc1"
+        "tk:93aeda0b975034be"
        ],
        [
-        "tk:bb5358d5f7e34891"
-       ],
-       [
-        "tk:24d4b459b48bc32a"
+        "tk:ade3ddd440dc8d70"
        ]
       ],
       [
        [
-        "tk:90a5fade844ba856"
-       ]
-      ],
-      [
-       [
-        "tk:b7bc1c221a2e14fb"
+        "tk:a200aa8a1f735c45"
        ],
        [
-        "tk:10b899fec195ca0a"
+        "tk:af1b12eff4fb7c43"
        ]
       ],
       [
        [
-        "tk:7827c4b8e2c83b0f"
+        "tk:9cdd996c56a5f488"
+       ],
+       [
+        "tk:863c2c45be7017a9"
+       ],
+       [
+        "tk:69546a9efa3d764d"
+       ]
+      ],
+      [
+       [
+        "tk:f04c28357c2825e7"
+       ],
+       [
+        "tk:b0bbe92db7507699"
        ]
       ]
      ],
      "pos": [
       [
-       2,
-       1
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
       ],
       [
        null,
@@ -5653,64 +7778,62 @@
        null
       ],
       [
-       null
-      ],
-      [
        null,
-       null
-      ],
-      [
        null
       ]
      ],
      "kinds": [
       [
-       "w w < = > w w",
-       "w w < = > w w"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w w ? ? ? ·0",
-       "w w w w ? ? ? ·1"
+       "own · 3",
+       "own · 3"
       ],
       [
-       "w w + w w ? ? ? ·r1",
-       "w w + w w ? ? ? ·r2",
-       "w w + w w ? ? ? ·r1"
+       "own + 3/3 r2 · 3",
+       "own − 3/3 r2 · 3"
       ],
       [
-       "w w w − w w w ? ? ? ·r2"
+       "own − 3/3 r2 · 3",
+       "own − 3/3 r2 · 3"
       ],
       [
-       "w × w = w × w w = w w × w =",
-       "w × w = w × w w = w w × w ="
+       "own × 1/1 · 1",
+       "own × 1/1 · 1",
+       "own × 1/1 · 1"
       ],
       [
-       "? × w = w"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       740,
-       600
+       0,
+       0
       ],
       [
-       114,
-       75
+       0,
+       0
       ],
       [
-       8,
-       9,
-       5
+       0,
+       0
       ],
       [
-       7
+       0,
+       0
       ],
       [
-       70,
-       40
+       0,
+       0,
+       0
       ],
       [
-       14
+       0,
+       0
       ]
      ]
     }
@@ -5734,7 +7857,7 @@
      "key": "1:fluency-within-20#tables-addition-2",
      "title": "Calcul mental : additions et soustractions jusqu’à 20",
      "type": "G1-216",
-     "tasks": 2
+     "tasks": 4
     },
     {
      "part": 2,
@@ -5789,7 +7912,7 @@
      "key": "2:2d-attributes",
      "title": "Trier les figures selon leurs côtés",
      "type": "G2-241",
-     "tasks": 1
+     "tasks": 3
     },
     {
      "part": 7,
@@ -5811,7 +7934,7 @@
      "key": "3:compare-fractions",
      "title": "Comparer des fractions",
      "type": "G3-319",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "forms": {
@@ -5819,73 +7942,89 @@
      "pages": 3,
      "cards": [
       [
-       "a0028498d43db4e7",
-       "7fcee162e66068d2"
+       "00e9ac2a103ef9cc",
+       "74566fbbf31bb1b6",
+       "816ee81f9a252b8d",
+       "09d7b854d114c172"
       ],
       [
-       "85d1d5f5f48873e1",
-       "95c46845ff2999ea"
+       "c4cdca1f4e5e9619",
+       "766a3d56c88686fc"
       ],
       [
        "1482c38d9209a81b",
        "91a01c883434df3e"
       ],
       [
-       "3863b308dc00bede"
+       "eac15c80c2d11de3"
       ],
       [
-       "85391469c73d443e",
-       "f3105d1f9cb4df45"
+       "37787d56305f276f",
+       "0a51487ba07387df"
       ],
       [
-       "83e5ca033ffee48a"
+       "3e0e0086a4aaf6b8",
+       "a427b7961480beee",
+       "d855f44513d0ecc9"
       ],
       [
-       "325acbde170ea7d9",
-       "bd3cf6116aadf9db"
+       "9c4c28cd0f9e7029",
+       "caaca58885673aab"
       ],
       [
-       "8a04c57dee7b9320"
+       "6f42f28174006b03",
+       "3c279ec89f40181d"
       ]
      ],
      "tasks": [
       [
-       "a80937fa279e078e",
-       "89916c7a3eef59b5"
+       "eca6079c363775db",
+       "daf3467dae8b20fb",
+       "4e7be86137815881",
+       "49b4aabe59f0bf97"
       ],
       [
        "963950458df5d4a8",
-       "454250dcfa3c5db9"
+       "c544ecf705980614"
       ],
       [
        "b69f07e396480361",
        "77f8c0a59df45033"
       ],
       [
-       "2115c36e6d6c27a0"
+       "7f11f46799cdab49"
       ],
       [
-       "c992480d05d8e789",
-       "bbca3b28aab5b9ae"
+       "d0e1f150851c192d",
+       "7cada03716d3a5eb"
       ],
       [
-       "720a8ca67f93a149"
+       "70864ee5aac5405c",
+       "a80c9b3244d7eb27",
+       "f4529b2d7fe3cd9e"
       ],
       [
-       "b5c6127e02ab18ab",
-       "9c27b537b9370d5a"
+       "194aa1aed3971973",
+       "e1f99e84e6b7b12d"
       ],
       [
-       "f273d0e4eaa84267"
+       "7ce10ec0f301748e",
+       "e037c54bce27ced4"
       ]
      ],
      "more": [
       [
        [
-        "tk:9fa6549a66fe7a7f"
+        "tk:9908e927e649c3c2"
        ],
        [
-        "tk:b96cc1acda16e2ba"
+        "tk:94ea5b3ddd03cbd6"
+       ],
+       [
+        "tk:273b7f6849081b3e"
+       ],
+       [
+        "tk:c0f04c68fff2f279"
        ]
       ],
       [
@@ -5893,7 +8032,7 @@
         "tk:fe7932dee72e9e2b"
        ],
        [
-        "tk:e0004a69733b4295"
+        "tk:5aae5002d587715e"
        ]
       ],
       [
@@ -5906,42 +8045,49 @@
       ],
       [
        [
-        "tk:3104d56472d94d03"
+        "tk:26db2d67089543b6"
        ]
       ],
       [
        [
-        "tk:73cb0480c6ff4d0e"
+        "tk:d9845be8eb5350fd"
        ],
        [
-        "tk:a8d69e28f771b171"
+        "tk:d9cf76a1d8fac1d5"
        ]
       ],
       [
        [
-        "tk:783b58d059f1afed"
-       ]
-      ],
-      [
-       [
-        "tk:097033ef73858bb3"
+        "tk:11de0a1583531a85"
        ],
        [
-        "tk:0ca04d0f955aa113"
+        "tk:66487c9584b5c8a7"
+       ],
+       [
+        "tk:c2cf0d06873d69d3"
        ]
       ],
       [
        [
-        "tk:ecd086bfc1239ea5"
+        "tk:467044a19fab1b75"
+       ],
+       [
+        "tk:5ba70852ffe3726b"
+       ]
+      ],
+      [
+       [
+        "tk:f8cac71f32c2800b"
+       ],
+       [
+        "tk:fbe7f1678961b6a2"
        ]
       ]
      ],
      "pos": [
       [
        null,
-       null
-      ],
-      [
+       null,
        null,
        null
       ],
@@ -5950,83 +8096,100 @@
        null
       ],
       [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       null,
        null
       ],
       [
        0,
        1
-      ],
-      [
-       2
-      ],
-      [
-       null,
-       null
-      ],
-      [
-       1
       ]
      ],
      "kinds": [
       [
-       "w + w = ?",
-       "w + w = ?"
+       "own + 1/1 r1 · 1",
+       "own − 2/1 r1 · 1",
+       "own + 1/1 r1 · 1",
+       "own − 2/1 r1 · 1"
       ],
       [
-       "w + w + w = ?",
-       "w + w + w = ?"
+       "own + + + · 1",
+       "own · 2"
       ],
       [
        "−w +w −w +w ? w ?",
        "−w +w −w +w ? w ?"
       ],
       [
-       "w w w w w w w w. w w w w. w, w w w w w w w w. w w w w w-⁠w w w w w w ? = ?"
+       "own · 1"
       ],
       [
-       "w w w − w w w",
-       "w w w − w w w"
+       "own + 3/3 r1 · 3",
+       "own − 3/3 r1 · 3"
       ],
       [
-       "w w w w w w w w w w w w"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w w w ? ? ?",
-       "w w w w w ? ? ?"
+       "own · 3",
+       "own · 3"
       ],
       [
-       "w w w w ·top"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       17,
-       13
+       0,
+       0,
+       0,
+       0
       ],
       [
-       687,
-       473
+       0,
+       0
       ],
       [
        76,
        49
       ],
       [
-       80
+       0
       ],
       [
-       6,
-       8
+       0,
+       0
       ],
       [
-       6
+       0,
+       0,
+       0
       ],
       [
-       51,
-       36
+       0,
+       0
       ],
       [
-       4
+       0,
+       0
       ]
      ]
     },
@@ -6034,81 +8197,97 @@
      "pages": 3,
      "cards": [
       [
-       "1175a6550d585ba1",
-       "80c8c1dca50f6ca5"
+       "00cbfe62621108f5",
+       "333513a92f2fabd4",
+       "d053c39aefa8145f",
+       "b6a6ced4e85f8a61"
       ],
       [
-       "6b14b1a1a2852596",
-       "a476540b48dd7759"
+       "fa59121c267661f2",
+       "4c46740be84e99af"
       ],
       [
        "9f5e819b0bb27682",
        "d07250d94c86c9b6"
       ],
       [
-       "e20386c51e0b2dd5"
+       "9e12670148dd2332"
       ],
       [
-       "76fc9285d6901ec1",
-       "6d7eb40aff263472"
+       "bad1176f330a2c51",
+       "c7d58a5f5d80d708"
       ],
       [
-       "0c6eb3a95e700e1f"
+       "04416dc1f071c35a",
+       "2630dee479faddcc",
+       "7f8beabe78c3e996"
       ],
       [
-       "c088ac56913d4ceb",
-       "0868d5d15a24e401"
+       "caf4ff79665466d2",
+       "d6d388e68b37ec9c"
       ],
       [
-       "4b0398e694c04490"
+       "835578a5a677e924",
+       "13a030265699a198"
       ]
      ],
      "tasks": [
       [
-       "b28112ca01cc9e30",
-       "02eb9283e775c55b"
+       "9678ecceeb575a9c",
+       "886200a2b0372fd8",
+       "e3505882a125e20e",
+       "7b88301771af9ffa"
       ],
       [
-       "51b78592f447d6e5",
-       "efd5a0c13080fca2"
+       "efd5a0c13080fca2",
+       "814d044648550f94"
       ],
       [
        "87d178740acc2f3e",
        "4a328e0414a23e94"
       ],
       [
-       "c10ab121369f4cd8"
+       "a52ec53030a16ef4"
       ],
       [
-       "a273bcb527db695f",
-       "46ff5c869ce98842"
+       "0a8c1c8f01996823",
+       "097468abc43f6384"
       ],
       [
-       "5a4c7f1d07f61bc0"
+       "be12e952fa2bddb0",
+       "7d8e883ee0f90aa1",
+       "9adabb1b388bd6db"
       ],
       [
-       "e2b4c87d6b8a0f20",
-       "22ee11a4a74c7c00"
+       "5eecdc17bae420bf",
+       "67a1f55674106760"
       ],
       [
-       "03c763d20a958d16"
+       "819f9249d4112ffe",
+       "e0f683602a96d152"
       ]
      ],
      "more": [
       [
        [
-        "tk:bdb1d5936f614de9"
+        "tk:263c71d14b65d824"
        ],
        [
-        "tk:4cb686b6d8ab9eff"
+        "tk:052ade15ffa5a40c"
+       ],
+       [
+        "tk:07662de429015e79"
+       ],
+       [
+        "tk:c26dd08eecf2d336"
        ]
       ],
       [
        [
-        "tk:d40866595052614b"
+        "tk:a42ca24e1afbf002"
        ],
        [
-        "tk:a42ca24e1afbf002"
+        "tk:a141e600858cc9c8"
        ]
       ],
       [
@@ -6121,42 +8300,49 @@
       ],
       [
        [
-        "tk:0a131a9464f20828"
+        "tk:a9bd19b5dfdc2aec"
        ]
       ],
       [
        [
-        "tk:91376fcfb0d503a0"
+        "tk:52f253da6cabcb37"
        ],
        [
-        "tk:980b48b01d3f021b"
+        "tk:b0526132dcb903dc"
        ]
       ],
       [
        [
-        "tk:12b51ccc126ce648"
-       ]
-      ],
-      [
-       [
-        "tk:fb446bbd90643fef"
+        "tk:6ae1d048304c5bdd"
        ],
        [
-        "tk:073788c3b5423da2"
+        "tk:1fc7dabc4a9dea11"
+       ],
+       [
+        "tk:9229e258603874c0"
        ]
       ],
       [
        [
-        "tk:7bd24d374c9c7507"
+        "tk:675e07ba1566df18"
+       ],
+       [
+        "tk:2920f11235f5bb2a"
+       ]
+      ],
+      [
+       [
+        "tk:228cba56219be95a"
+       ],
+       [
+        "tk:12d001083f189a5b"
        ]
       ]
      ],
      "pos": [
       [
        null,
-       null
-      ],
-      [
+       null,
        null,
        null
       ],
@@ -6165,83 +8351,100 @@
        null
       ],
       [
+       null,
        null
       ],
       [
-       2,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
        0
-      ],
-      [
-       3
-      ],
-      [
-       null,
-       null
-      ],
-      [
-       1
       ]
      ],
      "kinds": [
       [
-       "w + w = ?",
-       "w + w = ?"
+       "own + 1/1 r1 · 1",
+       "own − 2/1 r1 · 1",
+       "own + 1/1 r1 · 1",
+       "own − 2/1 r1 · 1"
       ],
       [
-       "w + w + w = ?",
-       "w + w + w = ?"
+       "own + + + · 1",
+       "own · 2"
       ],
       [
        "−w +w −w +w ? w ?",
        "−w +w −w +w ? w ?"
       ],
       [
-       "w w w w w w w w. w w w w. w, w w w w w w w w. w w w w w-⁠w w w w w w ? = ?"
+       "own · 1"
       ],
       [
-       "w w w − w w w",
-       "w w w − w w w"
+       "own + 3/3 r1 · 3",
+       "own − 3/3 r1 · 3"
       ],
       [
-       "w w w w w w w w w w w w"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w w w ? ? ?",
-       "w w w w w ? ? ?"
+       "own · 3",
+       "own · 3"
       ],
       [
-       "w w w w ·top"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       18,
-       14
+       0,
+       0,
+       0,
+       0
       ],
       [
-       751,
-       519
+       0,
+       0
       ],
       [
        75,
        50
       ],
       [
-       90
+       0
       ],
       [
-       7,
-       8
+       0,
+       0
       ],
       [
-       6
+       0,
+       0,
+       0
       ],
       [
-       51,
-       36
+       0,
+       0
       ],
       [
-       4
+       0,
+       0
       ]
      ]
     }

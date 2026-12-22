@@ -28,9 +28,12 @@ const IDS = Object.keys(SHAPE);
 const svg = (id, px) => `<svg width="${px}" height="${px}" viewBox="0 0 40 40" data-ns-markid="${id}" aria-hidden="true" style="display:block"><g stroke="${INK}" stroke-width="2.2" stroke-linejoin="round">${SHAPE[id]}</g></svg>`;
 const SLOT = /<span class="ns-mark">[^]*?<\/span>/;
 /** the words of a card's own thing, by mark: a card about a boat never carries the boat */
-const CLASH = { star: /stjärn|stjern/i, heart: /hjärt|hjert/i, leaf: /\blöv|\bblad|\bløv/i, boat: /båt|segel/i, crown: /kron|kung|drottning/i, key: /nyckel|nycklar|nøkkel|nøkler/i };
+const CLASH = { star: /stjärn|stjern|étoile/i, heart: /hjärt|hjert|cœur/i, leaf: /\blöv|\bblad|\bløv|feuille/i, boat: /båt|segel|bateau|voilier/i, crown: /kron|kung|drottning|couronne/i, key: /nyckel|nycklar|nøkkel|nøkler|\bcl(?:é|ef)s?(?![a-zà-ÿ])/i };
+// (nl-math-checks, 2026-12-22) the Dutch words of the same things
+const CLASH_NL = { star: /\bster(?:ren)?\b/i, heart: /\bhart(?:en|je|jes)?\b/i, leaf: /\bblad/i, boat: /\bboot|\bboten|zeil/i, crown: /kroon|koning/i, key: /sleutel/i };
+for (const k of Object.keys(CLASH_NL)) CLASH[k] = new RegExp(CLASH[k].source + '|' + CLASH_NL[k].source, 'i');
 const plain = (h) => h.replace(/<style[^]*?<\/style>/g, ' ').replace(/<(svg|img)[^>]*(?:aria-label|alt)="([^"]*)"[^>]*>/g, ' $2 ').replace(/data-lcs-choice="([^"]*)"/g, '>$1<').replace(/<[^>]+>/g, ' ');
-const unesc = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const unesc = (s) => s.replace(/&nbsp;/g, '\u00a0').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const listens = (c, readsOf) => SLOT.test(c.html) || !!readsOf(c);
 function assign(sections, readsOf) {
   let at = 0, last = null;
@@ -52,4 +55,4 @@ function saysOf(html, reads) {
   const said = [/<div class="n[sc]-s">([^]*?)<\/div>/.exec(html), /<div class="n[sc]-q"[^>]*>[^]*?<\/span><span>([^]*?)<\/span>/.exec(html)].filter(Boolean).map((m) => unesc(m[1]).trim());
   return said.join(' ');
 }
-module.exports = { IDS, SLO
+module.exports = { IDS, SLOT, svg, assign, dress, saysOf, listens };

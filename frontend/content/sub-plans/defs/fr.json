@@ -7606,6 +7606,1681 @@
      "type": "G1-426"
     }
    ]
+  },
+  {
+   "id": "frgs-early",
+   "slug": "seance-de-remplacement-francais-grande-section-debut-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : début d'année",
+   "metaTitle": "Séance de remplacement français GS : début d'année",
+   "metaDescription": "Séance de remplacement en français pour la grande section en début d'année : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-042",
+     "spare": true,
+     "together": "Devine à quoi je pense : « C'est un animal. Il est petit et gris. Il aime le fromage. » La classe attend le dernier indice, puis chuchote la réponse tous ensemble. Continuez avec un fruit, un objet de la classe, un métier."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:how-many-words",
+     "type": "K-911"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:voice-that-fits",
+     "type": "K-930"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-422",
+     "spare": true,
+     "together": "La pluie : un doigt tape dans la paume, puis deux, puis toute la main, il pleut de plus en plus fort. L'averse s'éloigne, il ne reste qu'un doigt, puis plus rien. Un élève conduit la deuxième averse."
+    }
+   ]
+  },
+  {
+   "id": "frgs-middle",
+   "slug": "seance-de-remplacement-francais-grande-section-milieu-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : milieu d'année",
+   "metaTitle": "Séance de remplacement français GS : milieu d'année",
+   "metaDescription": "Séance de remplacement en français pour la grande section en milieu d'année : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229",
+     "spare": true,
+     "together": "Les familles de mots : lancez « les animaux de la ferme ». Un élève en donne un, un autre continue, et la classe compte sur ses doigts jusqu'à dix. Changez de famille : ce qui roule, ce qui se boit, ce que l'on met quand il pleut."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-who-where",
+     "type": "K-742"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "spare": true,
+     "together": "Un album en entier : choisissez-en un que la classe aime et lisez-le sans vous arrêter, en montrant les images. À la fin, une seule question : « Quelle image gardes-tu dans ta tête ? » Chacun répond à son voisin, tout bas."
+    }
+   ]
+  },
+  {
+   "id": "frgs-late",
+   "slug": "seance-de-remplacement-francais-grande-section-fin-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : fin d'année",
+   "metaTitle": "Séance de remplacement français GS : fin d'année",
+   "metaDescription": "Séance de remplacement en français pour la grande section en fin d'année : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "spare": true,
+     "together": "Long ou court ? Dites deux noms : « bus », « parapluie ». Bras écartés pour le mot le plus long à dire, mains serrées pour le plus court. Gardez un piège pour la fin : « train » et « coccinelle ». Le train est grand, son nom est tout petit."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:retell-beginning-middle-end",
+     "type": "K-941"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "spare": true,
+     "together": "« Un, deux, trois, nous irons au bois » : les doigts se lèvent un par un, jusqu'à neuf, « dans mon panier neuf ». Dites-la debout, puis assis, puis en chuchotant. À la fin, les neuf doigts se couchent l'un après l'autre."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-1",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-1",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 1",
+   "metaTitle": "Séance de remplacement français GS : semaine 1",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 1 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Le prénom qui voyage : chacun dit son prénom, la classe le répète avec la même voix, grave, aiguë ou toute petite. Au deuxième tour, on frappe les syllabes en même temps. Celui qui préfère se taire fait un signe, et la classe dit son prénom pour lui."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:feelings",
+     "type": "K-331"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fruit-vegetable",
+     "type": "K-202",
+     "spare": true,
+     "together": "Chantez « Frère Jacques » une fois à voix normale, une fois tout bas, une dernière fois rien qu'avec les lèvres. Un élève la connaît dans une autre langue ? On l'écoute. Restez ensuite dix secondes sans un bruit."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-2",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-2",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 2",
+   "metaTitle": "Séance de remplacement français GS : semaine 2",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 2 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Les règles du regroupement : demandez à la classe de vous les apprendre, puisque vous venez d'arriver. Trompez-vous exprès : parlez en même temps qu'un élève, tournez le dos. Les élèves disent ce qu'il faut faire, puis on le fait."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:listening-to-noises",
+     "type": "K-903"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:talk-rules",
+     "type": "K-923"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-209",
+     "spare": true,
+     "together": "« Un, deux, trois, nous irons au bois » : les doigts se lèvent un par un, jusqu'à neuf, « dans mon panier neuf ». Dites-la debout, puis assis, puis en chuchotant. À la fin, les neuf doigts se couchent l'un après l'autre."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-3",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-3",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 3",
+   "metaTitle": "Séance de remplacement français GS : semaine 3",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 3 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-385",
+     "spare": true,
+     "together": "Qu'est-ce qui fait ce bruit ? Derrière un grand livre ouvert, agitez des clés, froissez une feuille, frappez deux crayons. Les yeux fermés, les élèves écoutent, puis nomment l'objet. Un élève vient ensuite faire un bruit à votre place."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:greet-ask-and-tell",
+     "type": "K-922"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fruit-vegetable",
+     "type": "K-202",
+     "spare": true,
+     "together": "Un album en entier : choisissez-en un que la classe aime et lisez-le sans vous arrêter, en montrant les images. À la fin, une seule question : « Quelle image gardes-tu dans ta tête ? » Chacun répond à son voisin, tout bas."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-4",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-4",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 4",
+   "metaTitle": "Séance de remplacement français GS : semaine 4",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 4 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Les syllabes sautées : dites « lapin » et frappez deux fois avec la classe. Continuez avec « chat », « moto », « pantalon », « éléphant ». Les élèves sautent ensuite sur place, un saut par syllabe. Un élève propose le mot suivant."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:how-many-words",
+     "type": "K-911"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:voice-that-fits",
+     "type": "K-930"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-209",
+     "spare": true,
+     "together": "La pluie : un doigt tape dans la paume, puis deux, puis toute la main, il pleut de plus en plus fort. L'averse s'éloigne, il ne reste qu'un doigt, puis plus rien. Un élève conduit la deuxième averse."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-5",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-5",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 5",
+   "metaTitle": "Séance de remplacement français GS : semaine 5",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 5 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-042",
+     "spare": true,
+     "together": "Devine à quoi je pense : « C'est un animal. Il est petit et gris. Il aime le fromage. » La classe attend le dernier indice, puis chuchote la réponse tous ensemble. Continuez avec un fruit, un objet de la classe, un métier."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:sit-and-hold-the-pencil",
+     "type": "G1-964"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:listening-to-noises",
+     "type": "K-903"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "spare": true,
+     "together": "« Ainsi font, font, font les petites marionnettes » : les mains tournent, saluent et partent derrière le dos. Recommencez trois fois, de plus en plus lentement, jusqu'à ce que toutes les mains se posent sur les genoux."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-6",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-6",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 6",
+   "metaTitle": "Séance de remplacement français GS : semaine 6",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 6 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "spare": true,
+     "together": "Long ou court ? Dites deux noms : « bus », « parapluie ». Bras écartés pour le mot le plus long à dire, mains serrées pour le plus court. Gardez un piège pour la fin : « train » et « coccinelle ». Le train est grand, son nom est tout petit."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:long-and-short-words",
+     "type": "K-904"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:voice-that-fits",
+     "type": "K-930"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210",
+     "spare": true,
+     "together": "« Savez-vous planter les choux » : on plante avec le doigt, la main, le coude, le pied. Deux élèves proposent la suite. Le dernier chou se plante avec le nez, sans bruit, et tout le monde s'assoit."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-7",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-7",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 7",
+   "metaTitle": "Séance de remplacement français GS : semaine 7",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 7 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-odd-one-out",
+     "type": "K-043",
+     "spare": true,
+     "together": "Les syllabes sautées : dites « lapin » et frappez deux fois avec la classe. Continuez avec « chat », « moto », « pantalon », « éléphant ». Les élèves sautent ensuite sur place, un saut par syllabe. Un élève propose le mot suivant."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-syllable",
+     "type": "K-111",
+     "title": "Ça finit pareil : la dernière syllabe"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:talk-rules",
+     "type": "K-923"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "spare": true,
+     "together": "La fleur et la bougie : on respire une fleur par le nez, puis on souffle sur une flamme pour la faire danser sans l'éteindre. Cinq fois. Les yeux fermés ou baissés, on écoute ensuite dehors. Trois élèves disent ce qu'ils ont entendu."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-8",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-8",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 8",
+   "metaTitle": "Séance de remplacement français GS : semaine 8",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 8 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "spare": true,
+     "together": "Les familles de mots : lancez « les animaux de la ferme ». Un élève en donne un, un autre continue, et la classe compte sur ses doigts jusqu'à dix. Changez de famille : ce qui roule, ce qui se boit, ce que l'on met quand il pleut."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:syllable-blend-take-away-swap",
+     "type": "K-912"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:opposites",
+     "type": "K-351"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-204",
+     "spare": true,
+     "together": "Le bonhomme de neige : debout, bien droits, les élèves sont des bonshommes de neige. Le soleil arrive : la tête penche, les bras tombent, le dos s'arrondit, et chacun fond jusqu'au sol. On écoute le silence, puis on se relève un par un."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-9",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-9",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 9",
+   "metaTitle": "Séance de remplacement français GS : semaine 9",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 9 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-odd-one-out",
+     "type": "K-043",
+     "spare": true,
+     "together": "« Une souris verte » : dites la comptine une fois ensemble, puis en chuchotant, puis en marchant sur place. Arrêtez-vous juste avant la fin d'un vers : la classe dit le mot qui manque. Quels mots sonnent pareil ? Queue et messieurs."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:act-out-verbs",
+     "type": "K-935"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:long-and-short-words",
+     "type": "K-904"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208",
+     "spare": true,
+     "together": "« Meunier, tu dors » : les bras tournent comme les ailes du moulin, lentement, puis vite, puis très lentement. Quand le moulin s'arrête, le meunier pose la tête sur ses mains, et la classe aussi."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-10",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-10",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 10",
+   "metaTitle": "Séance de remplacement français GS : semaine 10",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 10 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244",
+     "spare": true,
+     "together": "Le monde à l'envers : vous dites « grand », les élèves se font tout petits ; « lent », ils marchent vite sur place ; « bruyant », plus un son. Demandez ensuite le mot : « Le contraire de grand, c'est… » Un élève devient le meneur."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:book-parts",
+     "type": "K-925"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210",
+     "spare": true,
+     "together": "Le bonhomme de neige : debout, bien droits, les élèves sont des bonshommes de neige. Le soleil arrive : la tête penche, les bras tombent, le dos s'arrondit, et chacun fond jusqu'au sol. On écoute le silence, puis on se relève un par un."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-11",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-11",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 11",
+   "metaTitle": "Séance de remplacement français GS : semaine 11",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 11 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "spare": true,
+     "together": "Ça rime ? Dites « bateau, gâteau » : la fin sonne pareil, les bras se lèvent. Dites « lapin, vélo » : les bras se croisent. Continuez avec « souris, radis », « chat, loup », « ballon, melon », puis cherchez ensemble un mot qui rime avec « chapeau »."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:left-to-right",
+     "type": "K-917"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205",
+     "spare": true,
+     "together": "« Au clair de la lune » : chantez le premier couplet assis, à mi-voix, en mimant la plume, la chandelle et la porte. Demandez ce que cherche celui qui chante. Une dernière fois, bouche fermée."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-12",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-12",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 12",
+   "metaTitle": "Séance de remplacement français GS : semaine 12",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 12 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "spare": true,
+     "together": "Le monde à l'envers : vous dites « grand », les élèves se font tout petits ; « lent », ils marchent vite sur place ; « bruyant », plus un son. Demandez ensuite le mot : « Le contraire de grand, c'est… » Un élève devient le meneur."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-who-where",
+     "type": "K-742"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:same-syllable",
+     "type": "K-111"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "spare": true,
+     "together": "Le message : une phrase de cinq mots fait le tour du banc, de bouche à oreille. Le dernier la dit tout haut. A-t-elle changé en route ? On en rit, puis on recommence dans l'autre sens."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-13",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-13",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 13",
+   "metaTitle": "Séance de remplacement français GS : semaine 13",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 13 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244",
+     "spare": true,
+     "together": "La couverture : montrez un album de la classe sans l'ouvrir. Qui voit-on ? Que pourrait-il arriver ? Écoutez trois idées, puis lisez jusqu'au premier problème. Qui avait trouvé ? Gardez la suite pour un autre moment de la journée."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-that-repeats",
+     "type": "K-112"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:how-many-words",
+     "type": "K-911"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208",
+     "spare": true,
+     "together": "« Au clair de la lune » : chantez le premier couplet assis, à mi-voix, en mimant la plume, la chandelle et la porte. Demandez ce que cherche celui qui chante. Une dernière fois, bouche fermée."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-14",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-14",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 14",
+   "metaTitle": "Séance de remplacement français GS : semaine 14",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 14 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "spare": true,
+     "together": "Les visages : sans parler, montrez la joie, la colère, la peur, la surprise. La classe nomme ce qu'elle voit, puis le montre à son tour. Cherchez un personnage d'album qui a ressenti cela : que lui était-il arrivé ?"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-or-different-words",
+     "type": "K-914"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-206",
+     "spare": true,
+     "together": "« Aujourd'hui, j'ai aimé… » Commencez vous-même, puis trois ou quatre élèves finissent la phrase. Les autres lèvent la main s'ils ont aimé cela aussi. Celui qui ne parle pas montre l'objet, la fiche ou le coin."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-15",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-15",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 15",
+   "metaTitle": "Séance de remplacement français GS : semaine 15",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 15 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "spare": true,
+     "together": "La couverture : montrez un album de la classe sans l'ouvrir. Qui voit-on ? Que pourrait-il arriver ? Écoutez trois idées, puis lisez jusqu'au premier problème. Qui avait trouvé ? Gardez la suite pour un autre moment de la journée."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:character-feelings",
+     "type": "K-113"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-115"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205",
+     "spare": true,
+     "together": "Le message : une phrase de cinq mots fait le tour du banc, de bouche à oreille. Le dernier la dit tout haut. A-t-elle changé en route ? On en rit, puis on recommence dans l'autre sens."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-16",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-16",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 16",
+   "metaTitle": "Séance de remplacement français GS : semaine 16",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 16 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245",
+     "spare": true,
+     "together": "Les visages : sans parler, montrez la joie, la colère, la peur, la surprise. La classe nomme ce qu'elle voit, puis le montre à son tour. Cherchez un personnage d'album qui a ressenti cela : que lui était-il arrivé ?"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-or-different-words",
+     "type": "K-914"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:book-parts",
+     "type": "K-925"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "spare": true,
+     "together": "Le dessin dans le dos : par deux, l'un trace du doigt un rond, une croix ou une vague dans le dos de l'autre, qui devine. On change après trois dessins. Celui qui n'en a pas envie trace dans sa propre main."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-17",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-17",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 17",
+   "metaTitle": "Séance de remplacement français GS : semaine 17",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 17 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-232",
+     "spare": true,
+     "together": "Ça rime ? Dites « bateau, gâteau » : la fin sonne pareil, les bras se lèvent. Dites « lapin, vélo » : les bras se croisent. Continuez avec « souris, radis », « chat, loup », « ballon, melon », puis cherchez ensemble un mot qui rime avec « chapeau »."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:character-feelings",
+     "type": "K-113"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "G1-726"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208",
+     "spare": true,
+     "together": "« Aujourd'hui, j'ai aimé… » Commencez vous-même, puis trois ou quatre élèves finissent la phrase. Les autres lèvent la main s'ils ont aimé cela aussi. Celui qui ne parle pas montre l'objet, la fiche ou le coin."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-18",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-18",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 18",
+   "metaTitle": "Séance de remplacement français GS : semaine 18",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 18 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "spare": true,
+     "together": "Avant, pendant, après : dites « Je vais fermer la porte », fermez-la en disant « Je ferme la porte », revenez : « J'ai fermé la porte. » Un élève choisit une action, la fait et dit les trois phrases ; la classe l'aide."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-who-where",
+     "type": "K-742"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309",
+     "spare": true,
+     "together": "« Promenons-nous dans les bois » : vous êtes le loup et vous vous habillez très lentement, les chaussettes, la chemise, les bottes. À la fin, le loup a sommeil : il bâille, s'assoit, et toute la classe s'endort avec lui."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-19",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-19",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 19",
+   "metaTitle": "Séance de remplacement français GS : semaine 19",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 19 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245",
+     "spare": true,
+     "together": "« Une souris verte » : dites la comptine une fois ensemble, puis en chuchotant, puis en marchant sur place. Arrêtez-vous juste avant la fin d'un vers : la classe dit le mot qui manque. Quels mots sonnent pareil ? Queue et messieurs."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:say-what-i-did",
+     "type": "K-118"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-115"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "spare": true,
+     "together": "Le dessin dans le dos : par deux, l'un trace du doigt un rond, une croix ou une vague dans le dos de l'autre, qui devine. On change après trois dessins. Celui qui n'en a pas envie trace dans sa propre main."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-20",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-20",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 20",
+   "metaTitle": "Séance de remplacement français GS : semaine 20",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 20 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229",
+     "spare": true,
+     "together": "Le même début : dites « moto » en allongeant le premier son, mmm. Quels autres mots commencent ainsi ? Main, mouton, maman, et peut-être un prénom de la classe. Recommencez avec fff : feu, fée, fourmi. On écoute, on n'écrit rien."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:say-when",
+     "type": "K-119"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:same-or-different-words",
+     "type": "K-914"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309",
+     "spare": true,
+     "together": "Le film de la matinée : les yeux fermés, chacun revoit ce qu'il a fait depuis son arrivée, le manteau, le regroupement, l'atelier. Deux élèves racontent ensuite, dans l'ordre. La classe ajoute ce qui a été oublié."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-21",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-21",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 21",
+   "metaTitle": "Séance de remplacement français GS : semaine 21",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 21 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-232",
+     "spare": true,
+     "together": "Avant, pendant, après : dites « Je vais fermer la porte », fermez-la en disant « Je ferme la porte », revenez : « J'ai fermé la porte. » Un élève choisit une action, la fait et dit les trois phrases ; la classe l'aide."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:say-who",
+     "type": "K-120"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:beginning-sounds",
+     "type": "K-535"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "spare": true,
+     "together": "« Promenons-nous dans les bois » : vous êtes le loup et vous vous habillez très lentement, les chaussettes, la chemise, les bottes. À la fin, le loup a sommeil : il bâille, s'assoit, et toute la classe s'endort avec lui."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-22",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-22",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 22",
+   "metaTitle": "Séance de remplacement français GS : semaine 22",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 22 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-234",
+     "spare": true,
+     "together": "Qui est-ce ? Décrivez les vêtements d'un élève, et seulement les vêtements : « Cet enfant porte un pull rouge avec une poche. » La classe trouve. Un élève décrit à son tour, avec des phrases entières : la couleur, les boutons, la capuche."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:articles",
+     "type": "K-288"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-115"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207",
+     "spare": true,
+     "together": "« À la claire fontaine » : chantez-la à la classe, sans rien demander. Au deuxième couplet, les élèves reprennent avec vous « Il y a longtemps que je t'aime, jamais je ne t'oublierai ». Finissez bouche fermée."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-23",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-23",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 23",
+   "metaTitle": "Séance de remplacement français GS : semaine 23",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 23 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229",
+     "spare": true,
+     "together": "Le même début : dites « moto » en allongeant le premier son, mmm. Quels autres mots commencent ainsi ? Main, mouton, maman, et peut-être un prénom de la classe. Recommencez avec fff : feu, fée, fourmi. On écoute, on n'écrit rien."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:describe-and-say-more",
+     "type": "K-928"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "spare": true,
+     "together": "Le film de la matinée : les yeux fermés, chacun revoit ce qu'il a fait depuis son arrivée, le manteau, le regroupement, l'atelier. Deux élèves racontent ensuite, dans l'ordre. La classe ajoute ce qui a été oublié."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-24",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-24",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 24",
+   "metaTitle": "Séance de remplacement français GS : semaine 24",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 24 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-246",
+     "spare": true,
+     "together": "Les objets des contes : « J'ai une galette et un petit pot de beurre. » « J'ai construit ma maison en paille. » « J'ai un balai et un chapeau pointu. » Les élèves nomment le personnage, puis le jouent : sa façon de marcher, sa voix, un geste."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:digraphs-k",
+     "type": "K-378"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:make-the-sentence-longer",
+     "type": "K-937"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309",
+     "spare": true,
+     "together": "La fin du conte : lisez ou racontez un conte de la classe jusqu'à l'avant-dernière page. Chacun dit à son voisin comment il le finirait. Lisez la fin. Une autre fin était-elle aussi belle ?"
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-25",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-25",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 25",
+   "metaTitle": "Séance de remplacement français GS : semaine 25",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 25 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-258",
+     "spare": true,
+     "together": "Qui est-ce ? Décrivez les vêtements d'un élève, et seulement les vêtements : « Cet enfant porte un pull rouge avec une poche. » La classe trouve. Un élève décrit à son tour, avec des phrases entières : la couleur, les boutons, la capuche."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:tale-characters",
+     "type": "K-121"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:beginning-sounds",
+     "type": "K-535"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207",
+     "spare": true,
+     "together": "« À la claire fontaine » : chantez-la à la classe, sans rien demander. Au deuxième couplet, les élèves reprennent avec vous « Il y a longtemps que je t'aime, jamais je ne t'oublierai ». Finissez bouche fermée."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-26",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-26",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 26",
+   "metaTitle": "Séance de remplacement français GS : semaine 26",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 26 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-234",
+     "spare": true,
+     "together": "Le robot : parlez son après son, « ch… a », « r… ou », « v… é… l… o ». La classe colle les sons et dit le mot. Allez de plus en plus lentement. Un élève devient le robot ; soufflez-lui un mot court à l'oreille."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:predict-and-find-clues",
+     "type": "K-940"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:digraphs-k",
+     "type": "K-378"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "spare": true,
+     "together": "« Sur le pont d'Avignon » : les musiciens font comme ça, les jardiniers font comme ça ; les élèves inventent les gestes sans quitter leur place. Le dernier métier est celui de veilleur de nuit : on marche sur la pointe des pieds et l'on s'assoit."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-27",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-27",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 27",
+   "metaTitle": "Séance de remplacement français GS : semaine 27",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 27 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-222",
+     "spare": true,
+     "together": "Les objets des contes : « J'ai une galette et un petit pot de beurre. » « J'ai construit ma maison en paille. » « J'ai un balai et un chapeau pointu. » Les élèves nomment le personnage, puis le jouent : sa façon de marcher, sa voix, un geste."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:retell-beginning-middle-end",
+     "type": "K-941"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211",
+     "spare": true,
+     "together": "La fin du conte : lisez ou racontez un conte de la classe jusqu'à l'avant-dernière page. Chacun dit à son voisin comment il le finirait. Lisez la fin. Une autre fin était-elle aussi belle ?"
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-28",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-28",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 28",
+   "metaTitle": "Séance de remplacement français GS : semaine 28",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 28 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229",
+     "spare": true,
+     "together": "Les écrits de la classe : « Comment savoir quel jour on est, qui distribue les gobelets, ce que l'on mange à midi ? » Un élève va montrer l'affichage qui répond, un autre explique. Cachez ensuite le calendrier : que ne sait-on plus ?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:characters-in-a-play",
+     "type": "K-944"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:beginning-sounds",
+     "type": "K-535"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "spare": true,
+     "together": "« Sur le pont d'Avignon » : les musiciens font comme ça, les jardiniers font comme ça ; les élèves inventent les gestes sans quitter leur place. Le dernier métier est celui de veilleur de nuit : on marche sur la pointe des pieds et l'on s'assoit."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-29",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-29",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 29",
+   "metaTitle": "Séance de remplacement français GS : semaine 29",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 29 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "spare": true,
+     "together": "Le robot : parlez son après son, « ch… a », « r… ou », « v… é… l… o ». La classe colle les sons et dit le mot. Allez de plus en plus lentement. Un élève devient le robot ; soufflez-lui un mot court à l'oreille."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:push-the-sounds",
+     "type": "K-916"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:compare-two-stories",
+     "type": "K-943"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-412",
+     "spare": true,
+     "together": "Un mot de plus : montrez un objet de la classe. « Il est en bois. Il est lourd. Il est vieux. » Chaque élève qui trouve un mot nouveau et vrai se lève et va ranger une chose. On finit quand tout est en place."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-30",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-30",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 30",
+   "metaTitle": "Séance de remplacement français GS : semaine 30",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 30 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-234",
+     "spare": true,
+     "together": "La phrase en marche : « Le chat dort sur le lit. » Six élèves viennent, chacun est un mot et le dit quand vous touchez son épaule. Le mot « gros » veut entrer : où se place-t-il ? Recommencez avec une phrase inventée par la classe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-reminds-me-of",
+     "type": "K-832"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-115"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211",
+     "spare": true,
+     "together": "« Meunier, tu dors » : les bras tournent comme les ailes du moulin, lentement, puis vite, puis très lentement. Quand le moulin s'arrête, le meunier pose la tête sur ses mains, et la classe aussi."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-31",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-31",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 31",
+   "metaTitle": "Séance de remplacement français GS : semaine 31",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 31 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "spare": true,
+     "together": "Les écrits de la classe : « Comment savoir quel jour on est, qui distribue les gobelets, ce que l'on mange à midi ? » Un élève va montrer l'affichage qui répond, un autre explique. Cachez ensuite le calendrier : que ne sait-on plus ?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:class-tools",
+     "type": "K-123"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:push-the-sounds",
+     "type": "K-916"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-422",
+     "spare": true,
+     "together": "Merci : chacun pense à quelqu'un qui l'a aidé aujourd'hui et le lui dit : « Merci de m'avoir prêté la colle. » Commencez par la classe : « Merci de m'avoir montré où sont les crayons. »"
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-32",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-32",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 32",
+   "metaTitle": "Séance de remplacement français GS : semaine 32",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 32 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-234",
+     "spare": true,
+     "together": "Au début ou à la fin ? On écoute le son sss. « Souris » : les mains sur la tête, il est au début. « Bus » : les mains sur les pieds, il est à la fin. Continuez avec « sapin », « ours », « sac », « tasse », puis avec lll : « lune », « bol », « poule »."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:segment-phonemes",
+     "type": "K-329"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:types-of-texts",
+     "type": "K-938"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-412",
+     "spare": true,
+     "together": "Un mot de plus : montrez un objet de la classe. « Il est en bois. Il est lourd. Il est vieux. » Chaque élève qui trouve un mot nouveau et vrai se lève et va ranger une chose. On finit quand tout est en place."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-33",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-33",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 33",
+   "metaTitle": "Séance de remplacement français GS : semaine 33",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 33 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-310",
+     "spare": true,
+     "together": "Dictez-moi : la classe invente une phrase sur sa matinée. Écrivez-la au tableau, lentement, en disant chaque mot, puis relisez en suivant du doigt. « C'est bien ce que vous m'avez dit ? » On change un mot, on relit. Laissez la phrase pour l'enseignant de la classe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:text-layouts",
+     "type": "K-124"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:spoken-written-words",
+     "type": "K-918"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211",
+     "spare": true,
+     "together": "Le livre choisi : chacun prend un livre au coin lecture et le regarde seul pendant cinq minutes. Deux élèves montrent ensuite leur image préférée et disent pourquoi. Les livres retournent à leur place."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-34",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-34",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 34",
+   "metaTitle": "Séance de remplacement français GS : semaine 34",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 34 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "spare": true,
+     "together": "Au début ou à la fin ? On écoute le son sss. « Souris » : les mains sur la tête, il est au début. « Bus » : les mains sur les pieds, il est à la fin. Continuez avec « sapin », « ours », « sac », « tasse », puis avec lll : « lune », « bol », « poule »."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:numbered-steps-how-to",
+     "type": "K-947"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-125"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-422",
+     "spare": true,
+     "together": "Merci : chacun pense à quelqu'un qui l'a aidé aujourd'hui et le lui dit : « Merci de m'avoir prêté la colle. » Commencez par la classe : « Merci de m'avoir montré où sont les crayons. »"
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-35",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-35",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 35",
+   "metaTitle": "Séance de remplacement français GS : semaine 35",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 35 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-310",
+     "spare": true,
+     "together": "Dictez-moi : la classe invente une phrase sur sa matinée. Écrivez-la au tableau, lentement, en disant chaque mot, puis relisez en suivant du doigt. « C'est bien ce que vous m'avez dit ? » On change un mot, on relit. Laissez la phrase pour l'enseignant de la classe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:ways-to-send-a-message",
+     "type": "K-739"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:spell-first-words",
+     "type": "K-837"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-412",
+     "spare": true,
+     "together": "Le livre choisi : chacun prend un livre au coin lecture et le regarde seul pendant cinq minutes. Deux élèves montrent ensuite leur image préférée et disent pourquoi. Les livres retournent à leur place."
+    }
+   ]
+  },
+  {
+   "id": "frgs-semaine-36",
+   "slug": "seance-de-remplacement-francais-grande-section-semaine-36",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, grande section : semaine 36",
+   "metaTitle": "Séance de remplacement français GS : semaine 36",
+   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 36 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-234",
+     "spare": true,
+     "together": "La phrase en marche : « Le chat dort sur le lit. » Six élèves viennent, chacun est un mot et le dit quand vous touchez son épaule. Le mot « gros » veut entrer : où se place-t-il ? Recommencez avec une phrase inventée par la classe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:choose-a-book-and-read",
+     "type": "K-951"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:small-moment-draw-write",
+     "type": "K-920"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-425",
+     "spare": true,
+     "together": "« Savez-vous planter les choux » : on plante avec le doigt, la main, le coude, le pied. Deux élèves proposent la suite. Le dernier chou se plante avec le nez, sans bruit, et tout le monde s'assoit."
+    }
+   ]
   }
  ]
 }

@@ -127,7 +127,7 @@ const ou = [
 void E1;
 
 module.exports = Object.assign(hours(['G3-325'], milliers), hours(['K-371'], tuile), hours(['K-643'], serre), hours(['G2-503', 'G2-252', 'G2-262'], (h) => h.replace(/>(\s*)([dcm])l(\s*)</g, '>$1$2L$3<').replace(/(\d[ \u00a0])([dcm])l\b/g, '$1$2L')), hours(['G1-148', 'G1-149', 'G1-233', 'G1-234', 'G1-235', 'G1-236', 'G2-249', 'G2-250']), batch({
-  'K-039': { say: true, items: diff }, 'K-397': { say: true, items: fresh },
+  'K-039': { say: 'f', items: diff }, 'K-397': { say: 'f', items: fresh },
   'G1-413': { say: true, items: count1 }, 'G1-415': { say: true, items: mir }, 'G1-423': { say: true, items: fils },
   'G2-388': { items: rows2.concat(more2) }, 'G1-422': { items: routes }, 'G2-319': { items: g2 },
   'G3-353': { items: g3v }, 'G2-344': { items: ou }, 'G3-378': { items: g3a }, 'G3-379': { items: g3b },

@@ -9,12 +9,12 @@
 module.exports = {
   lang: 'nl',
   t: { choose: 'Welk plaatje rijmt?', draw: 'Teken het woord dat rijmt.', own: 'Maak zelf een rijm. Teken en zeg het.', read: 'versje' },
-  own: ['huis', 'boom', 'beer', 'kat', 'bal'],
+  own: ['vis', 'boom', 'hand', 'kat', 'bal'],
   v: [
     { a: '‘Piep!’ zegt een kleine muis.', b: 'Kom maar binnen in mijn', s: 'muis', r: 'huis', n: 'peer', f: 'tent' },
-    { a: 'Buiten zit een bruine beer.', b: 'Hij eet een lekkere, zoete', s: 'beer', r: 'peer', n: 'sok', f: 'aardbei' },
+    { a: 'Buiten zit een grote beer.', b: 'Hij eet een lekkere, zoete', s: 'beer', r: 'peer', n: 'sok', f: 'aardbei' },
     { a: 'Op het dak daar staat een haan.', b: 'Hij kijkt heel lang naar de', s: 'haan', r: 'maan', n: 'trui', f: 'zon' },
-    { a: 'Oma bakt een grote koek.', b: 'Daarna leest zij in een', s: 'koek', r: 'boek', n: 'lamp', f: 'brief' },
+    { a: 'Oma bakt een grote koek.', b: 'Daarna leest ze in een', s: 'koek', r: 'boek', n: 'lamp', f: 'brief' },
     { a: 'Aan de lijn daar hangt een rok.', b: 'Op de grond daar ligt een', s: 'rok', r: 'sok', n: 'giraf', f: 'schoen' },
     { a: 'Op het water vaart een schip.', b: 'Op het dek daar loopt een', s: 'schip', r: 'kip', n: 'wortel', f: 'hond' },
     { a: 'In de wei daar loopt een schaap.', b: 'In de boom daar zit een', s: 'schaap', r: 'aap', n: 'auto', f: 'eekhoorn' },

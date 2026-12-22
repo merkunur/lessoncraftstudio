@@ -99,6 +99,7 @@ let rules = baseRules;
 // (fr-math-checks, 2026-12-22) cards a language wrote itself where a review asks for exact numbers (authored/<loc>.js; authored/kit.js):
 // a language without that file builds as before
 const AUTHORED = fs.existsSync(path.join(__dirname, 'authored', loc + '.js')) ? { kit: require('./authored/kit.js'), P: require('./authored/' + loc + '.js').P } : null;
+const LEVEL = AUTHORED ? require('./authored/level.js') : null;
 const matching = (pool, res, why) => { const out = []; for (const re of res) { const c = pool.find((x) => !out.includes(x) && new RegExp(re).test(textOf(x) + ' → ' + x.ans)); if (!c) { why.push('no card like ' + re); return []; } out.push(c); } return out; };
 // (Wave 4, 2026-11-19) the WRITING PART of a writing unit (scripts/assessments/rubrics/<loc>.json, one entry per unit):
 // ONE part after the cut parts. Its direction is the entry's instruction; each form prints the task the entry names
@@ -140,6 +141,8 @@ const STYLE = `<style>
 .tc-keynote{margin:-2px 0 8px 38px;font-family:'Nunito',sans-serif;font-weight:700;font-size:12.5px;line-height:1.3;color:#C9552E}
 .tc-key [data-tc-says]{position:relative}
 .tc-key [data-tc-says]::before{content:attr(data-tc-says);position:absolute;right:8px;top:5px;z-index:3;font-family:'Nunito',sans-serif;font-weight:800;font-size:12.5px;color:#C9552E;background:#FFFFFFCC;border-radius:6px;padding:0 5px}
+.tc-key [data-tc-row][data-tc-says]::before{content:attr(data-tc-row);left:6px;right:auto;top:50%;padding:0;border-radius:50%;background:#fff;color:#146B5E;font:800 14px/22px 'Nunito',sans-serif}
+.tc-key [data-tc-row][data-tc-says]::after{content:attr(data-tc-says);position:absolute;right:8px;top:5px;z-index:3;font-family:'Nunito',sans-serif;font-weight:800;font-size:12.5px;color:#C9552E;background:#FFFFFFCC;border-radius:6px;padding:0 5px}
 .tc-wrap [data-lcs-crossed] svg path{stroke:#3A3530}
 .tc-key .ws-pattern-chip[data-lcs-key-badge]{position:relative}
 .tc-key .ws-pattern-chip[data-lcs-key-badge]::after{content:attr(data-lcs-key-badge);position:absolute;right:-7px;top:-9px;min-width:22px;height:22px;box-sizing:border-box;padding:0 5px;border-radius:11px;background:#C9552E;color:#fff;font-family:'Baloo 2',cursive;font-weight:800;font-size:14px;line-height:22px;text-align:center}
@@ -155,7 +158,7 @@ const wordOf = (c) => { const own = (/data-lcs-(?:word|chunks)="([^"]*)"/.exec(c
 const said = (c) => (/^p:/.test(c.key) && !/[\p{L}\d]/u.test(textOf(c)) ? (loc === 'en' ? allPics(c).map((p) => p.split('/')[1].replace(/_/g, ' ')).join(', ') : vocab ? wordOf(c) : '') : '');
 /** (2026-11-19) the words the teacher reads aloud before a card (a Kindergarten story or fact text): a card's root may carry
  *  data-lcs-teacher-reads. They stand on the key and on the teacher pages, never on the child's form. */
-const unesc = (s) => String(s).replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const unesc = (s) => String(s).replace(/&nbsp;/g, '\u00a0').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const readsOf = (c) => { const m = /data-lcs-teacher-reads="([^"]*)"/.exec(c.html); return m && m[1].trim() ? unesc(m[1]).trim() : null; };
 // a story the cards of a part share is printed once, then what each card adds (lib/reads.js, 2026-11-19)
 // (sv-units-k review, 2026-12-22) a language whose list names `listenMark` (a pattern of check ids) prints a picture mark on every card
@@ -644,7 +647,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     };
     // (a part's alternates: the other parts of its unit's check, best first, tried in its place when it gives no part)
     const lessons = c.parts.map((p, i) => Object.assign(copy(p, i + 1), { alts: (p.alts || []).map((a) => copy(Object.assign({ unit: p.unit }, a), i + 1)) }));
-    const title = PLACEMENT ? fill(ui.placeCheckTitle, { path: ui['placePath_' + c.path] }) : fill(ui.yearCheckTitle, { grade: ui['yearGrade_' + c.grade], subject: ui['yearSubject_' + c.subject], time: ui['yearTime_' + c.time] });
+    const title = PLACEMENT ? fill(ui.placeCheckTitle, { path: ui['placePath_' + c.path] }) : fill(ui.yearCheckTitle, { grade: ui['yearGrade_' + c.grade], subject: ui['yearSubject_' + c.subject], time: ui['yearTime_' + c.time + '_' + c.grade] || ui['yearTime_' + c.time] });
     return { id: c.id, slug: c.slug, title, grade: c.grade, subject: c.subject, status: 'live', year: c, lessons };
   };
   const units = YEAR ? blueprint.checks.filter((c) => (!only || c.id === only) && (!subject || c.subject === subject) && (!grades || grades.includes(String(c.grade)))).map(yearUnit)
@@ -671,7 +674,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
   const yearPrintsBefore = YEAR ? (() => { const f = path.join(outRoot, 'checks.json'); return fs.existsSync(f) ? new Map(JSON.parse(fs.readFileSync(f, 'utf8')).checks.map((c) => [c.unit, ['A', 'B'].flatMap((k) => c.forms[k].tasks.flat().concat(typedSigs(c.sections.map((s) => s.type), c.forms[k].sigs), (c.forms[k].more || []).flat(2)))])) : new Map(); })() : null;
   // (--screen) the committed checks of this kind: a screen form is written only for a live one, from its own cards
   const committed = SCREEN ? (() => { const f = path.join(REPO, 'frontend', 'content', 'assessments', (PLACEMENT ? 'placement' : YEAR ? 'year' : 'checks') + '.' + loc + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).checks : []; })() : [];
-  const published = (id) => committed.find((c) => (c.id || c.unit) === id && c.status === 'live') || null;
+  const published = (id) => committed.find((c) => (c.id || c.unit) === id && (c.status === 'live' || (has('pilot') && c.status === 'pilot'))) || null;   // (fr-units-1) --screen --pilot: also the checks that wait for their review, so their screen forms are ready the day they go live
   const screenStats = { written: 0, mismatch: [], parts: 0, onScreen: 0, why: {} };
   if (!SCREEN) fs.mkdirSync(outRoot, { recursive: true });
   const browser = await puppeteer.launch({ headless: 'new' });
@@ -888,6 +891,11 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
         if (own) {
           for (const [form, x] of [['A', a], ['B', b]]) { if (own.A) { if (x.cards.length < own[form].length) why.push(p.type + ' ' + form + ': an authored box stands in another check already'); } else x.cards = matching(x.cards, own['pick' + form], why); }
           if (a.cards.length !== (own.A || own.pickA).length || b.cards.length !== a.cards.length) { console.log('      [authored] ' + u.id + ' lesson ' + l.n + ' ' + p.type + (YEAR_EXCLUDE === YEAR_STRICT ? ' (first pass)' : '') + ': ' + why.slice(-2).join('; ')); continue; }
+          // … its kind is its level (authored/level.js: its calculations with their digits and carries, its answers), form B
+          // stands in the order that faces each card of form A with one of its level, and a drawing without words is told apart by its lines
+          for (const c of a.cards.concat(b.cards)) { c.kind = LEVEL.levelOf(textOf(c), c.ans); c.mag = 0; }
+          if (own.A) { const both = new Set(a.cards.map((c) => c.key).filter((k) => b.cards.some((y) => y.key === k))); for (const c of a.cards.concat(b.cards)) if (both.has(c.key)) c.key += '|' + crypto.createHash('sha1').update(c.html.replace(/\s(?:id|style)="[^"]*"|ws-card-badge"[^>]*>\d*/g, '')).digest('hex').slice(0, 10); }   // (the same box in both forms keeps one key and is refused)
+          { const turned = LEVEL.inOrder(a.cards, b.cards); if (turned) b.cards = turned; else console.log('      [authored] ' + u.id + ' lesson ' + l.n + ' ' + p.type + ': the cards of form B are not at the level of form A: ' + [a, b].map((x) => x.cards.map((c) => c.kind).join(' ; ')).join(' <> ')); }
         }
         // (Stage C-2) a check of the year whose pool is emptied by the boxes of other checks has no part of this type
         if (YEAR_EXCLUDE && (a.cards.length < 1 || b.cards.length < 1)) { why.push(p.type + ': no box is left once the boxes of the unit checks (and of the earlier checks of the year) and the rulings are taken out'); continue; }
@@ -902,6 +910,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
           if (all.every((c) => one(c) > 0) && new Set(all.map(one)).size >= 2) for (const c of all) c.mag = one(c); }
         { const all = a.cards.concat(b.cards); if (all.every((c) => c.chunkCount) && new Set(all.map((c) => c.chunkCount)).size >= 2) for (const c of all) c.mag = c.chunkCount; }
         { const all = a.cards.concat(b.cards); if (all.every((c) => /^[tp]:/.test(c.key) && c.mag > 0 && c.mag === all[0].mag)) for (const c of all) c.mag = 0; }
+        if (own) for (const c of a.cards.concat(b.cards)) c.mag = 0;   // (its level stands in its kind)
         if (listed('parity')) for (const c of a.cards.concat(b.cards)) if (c.mag > 0 && !/ (odd|even)$/.test(c.kind)) c.kind += c.mag % 2 ? ' odd' : ' even';
         // a task of words whose cards carry a count that differs from card to card (the syllables of the word to scoop):
         // the count is the size of the task, so that a part does not ask two words of one syllable and form B asks alike
@@ -1048,6 +1057,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       const off = mA.cutOff || mB.cutOff;
       if (off) {
         // (the part goes; its lesson joins the lessons that are not in the check)
+        if (has('debug')) console.log('      cut off: ' + JSON.stringify(await page.evaluate(() => [...document.querySelectorAll('[data-tc-unit]')].filter((c) => c.scrollHeight > c.clientHeight + 2 || c.scrollWidth > c.clientWidth + 2).map((c) => [c.textContent.slice(0, 90), c.scrollHeight, c.clientHeight, c.scrollWidth, c.clientWidth]))));
         for (const i of off.slice().sort((x, y) => y - x)) { const gone = sections.A[i]; if (has('debug')) console.log('      lesson ' + gone.lesson + ' has no section: a box of ' + gone.type + ' is cut off inside its card even at the size it has on its worksheet'); left.push(gone.lesson); sections.A.splice(i, 1); sections.B.splice(i, 1); }
         left.sort((x, y) => x - y);
         if (sections.A.length < minCut) break;

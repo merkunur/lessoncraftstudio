@@ -105,6 +105,12 @@ const CALENDAR = {
   'fr1-lit-sons-c-g-e-oi-eu-z': [13, 17], 'fr1-lit-sons-in-au-en-ai-c-g-doux': [18, 22], 'fr1-lit-nom-determinant-accords': [18, 22], 'fr1-lit-sons-er-gn-ill-ail-ien': [23, 27],
   'fr1-lit-comprendre-des-histoires': [23, 27], 'fr1-lit-vocabulaire': [28, 31], 'fr1-lit-lire-des-phrases': [28, 32], 'fr1-lit-verbe-et-phrase': [32, 34],
   'fr1-lit-ecrire-ses-textes': [33, 36], 'fr1-lit-livres-poesie-parole': [35, 36],
+  // French grande section, français (2026-12-22, 88 lessons in 13 units, 215 sessions): sounds, rhymes and handwriting run for months
+  // beside the stories and the talk, so the units overlap; between five and seven sessions in every week of the 36.
+  'frk-lit-rentree-ecouter-parler': [1, 3], 'frk-lit-geste-graphisme': [1, 8], 'frk-lit-syllabes': [4, 8], 'frk-lit-mots-categories': [4, 11],
+  'frk-lit-ecouter-des-histoires': [9, 16], 'frk-lit-comptines-rimes': [9, 17], 'frk-lit-alphabet-trois-ecritures': [12, 19], 'frk-lit-ecrire-en-cursive': [17, 27],
+  'frk-lit-entendre-les-sons': [20, 34], 'frk-lit-dire-raconter': [18, 23], 'frk-lit-contes-et-personnages': [24, 29], 'frk-lit-a-quoi-servent-les-ecrits': [28, 34],
+  'frk-lit-premiers-ecrits': [30, 36],
 };
 const unitWeeks = (grade, lessons, ctx) => ctx && ctx.id && CALENDAR[ctx.id] ? CALENDAR[ctx.id][1] - CALENDAR[ctx.id][0] + 1 : Math.max(1, Math.round(unitDays(grade, lessons, ctx) / sessionsAWeek(grade, ctx)));
 // A PRESCHOOL THEME unit (Stage D-4, 2026-11-25; plan decision 5) is a theme WEEK, or two: its four lessons (literacy,

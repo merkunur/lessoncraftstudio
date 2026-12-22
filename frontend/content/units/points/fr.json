@@ -3641,6 +3641,886 @@
     "watch": "Le carnet est à l'enfant : on ne le corrige pas au stylo rouge, on y répond. Pour l'un, un titre recopié et un dessin ; pour l'autre, une phrase de résumé en plus. Gardez les carnets, ils passeront au CE1 avec leur auteur."
    },
    "routine": "Séance 1 : lisez deux avis opposés sur un album que tous connaissent. Qui a raison ? Les deux, s'ils disent pourquoi. Remplissez une fiche commune : la date, le titre, l'auteur, un avis avec « parce que ». Séance 2 : chacun choisit un livre de l'année et fait la sienne ; ceux qui ont lu les petits livres de la classe y retrouvent aussi leur premier, « Sami mime », lu à l'automne ; quel chemin ! Fête des livres pour finir l'année de lecture : les carnets sont ouverts sur les tables, on circule, on laisse un petit signet dans celui qui donne envie, et chacun repart avec une liste pour l'été."
+  },
+  "K:all-about-me-personal#c-est-moi": {
+   "title": "C'est moi : mon prénom, mon âge, ce que j'aime",
+   "objective": "Les élèves disent leur prénom, leur âge et ce qu'ils aiment, en une phrase que toute la classe comprend, puis ils se dessinent.",
+   "note": {
+    "mistake": "Il répond par un mot, « bleu », ou reprend la phrase du voisin. Sur le dessin, les bras partent de la tête : c'est courant à cinq ans, et le miroir aide plus qu'une remarque.",
+    "words": "« Regarde-toi : qu'est-ce qu'il y a entre ta tête et tes bras ? » Pour un mot seul : « Bleu ? Raconte-moi avec toute la phrase : moi, j'aime… »",
+    "watch": "Celui qui ne parle pas encore en classe montre l'image, vous dites la phrase, il fait oui de la tête : il s'est présenté. Aucune question sur une personne absente du dessin. Le regroupement dure 10 minutes en septembre, l'atelier un quart d'heure avec six enfants, la fiche après le jeu. On entoure ; recopier le mot attendra le printemps. Pour les photos et les enregistrements de l'année, vérifiez l'autorisation des familles et prenez l'appareil de l'école."
+   },
+   "routine": "Séance 1 : au regroupement, un petit miroir en plastique passe de voisin en voisin. Chacun s'y regarde et se présente : « Je m'appelle Noé, j'ai cinq ans, j'aime les trains. » Vous prenez une photo de chaque enfant pour le mur des portraits. Séance 2 : six enfants s'installent devant une glace posée debout. Où sont les sourcils, d'où partent les bras ? Ils se dessinent dans le cadre de la première fiche, montrent leur âge avec les doigts, et vous écrivez dessous la phrase qu'ils vous dictent. Dans « ma famille », chacun met qui il veut. L'autre fiche se fait à deux : on entoure son image préférée et on dit son choix à l'autre."
+  },
+  "K:write-my-name#mon-prenom": {
+   "title": "Mon prénom : les lettres qui sont à moi",
+   "objective": "Les élèves retrouvent l'étiquette de leur prénom parmi d'autres et nomment les lettres qui le composent.",
+   "note": {
+    "mistake": "La première lettre lui suffit : Jules prend l'étiquette de Jade. Dans l'alphabet, l'enfant qui a deux N cherche le second et ne le trouve pas : la lettre n'y est qu'une fois.",
+    "words": "« Oui, ça commence pareil. Continue : qu'est-ce qui vient après ? » Donnez toujours le nom de la lettre : « C'est un J, le J de Jules. »",
+    "watch": "L'accent d'Élise reste sur l'étiquette ; il ne change pas le nom de la lettre à chercher. Une famille qui écrit avec un autre alphabet peut donner le prénom dans cette écriture : on l'affiche à côté. Dans le carnet de suivi : il trouve son prénom parmi tous ceux de la classe."
+   },
+   "routine": "Séance 1 : en arrivant, chacun accroche son étiquette en capitales au tableau de présence. Au regroupement, vous découvrez un prénom lentement, lettre après lettre, sous un cache : N, NO… Noé ou Noah ? On ne répond qu'à la dernière lettre. Séance 2 : avec des lettres mobiles, l'enfant refait son prénom sous l'étiquette et vous nommez ensemble chaque lettre. Sur la fiche, vous écrivez son modèle en haut ; il entoure les étiquettes pareilles, puis ses lettres dans l'alphabet. Par deux, on cherche une lettre qui nous appartient à tous les deux."
+  },
+  "K:greet-ask-and-tell#bonjour-je-m-appelle": {
+   "title": "Bonjour, je m'appelle… : saluer, demander, répondre",
+   "objective": "Les élèves saluent, posent une question, y répondent et choisissent « tu » ou « vous » selon la personne.",
+   "note": {
+    "mistake": "« Bonjour docteur, tu vas bien ? » Il ne manque pas de politesse : il dit tu à tout le monde, comme chez lui et souvent comme à l'école.",
+    "words": "« Cette dame, tu la connais ? Non ? Alors dis-lui vous. » Quand on n'a pas compris : « Pardon, vous pouvez répéter ? »",
+    "watch": "Si vos élèves vous tutoient, dites-le : le « vous » de la fiche est pour les grandes personnes que l'on ne connaît pas. Apprenez bonjour dans les langues de la classe, l'enfant qui débute en français devient celui qui enseigne. Un signe de la main est aussi un bonjour."
+   },
+   "routine": "Séance 1 : la mascotte de la classe salue de travers : trop bas, le dos tourné, sans attendre la réponse. Les enfants lui montrent comment on fait. Le bonjour voyage ensuite dans la ronde, chacun regarde son voisin et le nomme. Séance 2 : au coin marchande, un chapeau change tout : je suis le facteur, le docteur, un copain. « Bonjour, madame, avez-vous des pommes ? » « Salut, Inès, tu joues avec moi ? » La fiche reprend ces rencontres : à chaque image, on dit la phrase, puis on colorie tu ou vous."
+  },
+  "K:talk-rules#regles-de-parole": {
+   "title": "Nos règles de parole au coin regroupement",
+   "objective": "Les élèves écoutent celui qui parle, demandent la parole et attendent leur tour ; ils disent pourquoi ces règles servent.",
+   "note": {
+    "mistake": "Il lève le doigt et parle en même temps. Sur la fiche, il juge la mine de l'enfant dessiné, « il n'est pas content », au lieu de regarder ce qu'il fait.",
+    "words": "« Est-ce que les autres peuvent entendre celle qui parle ? » À celui qui attend : « J'ai vu ton doigt. C'est à Awa, puis à toi. »",
+    "watch": "Vingt-cinq enfants, c'est trop pour un tour de parole : prenez-en la moitié, pendant que l'ATSEM accompagne les autres en ateliers. L'enfant silencieux peut garder le galet un moment et le passer ; revenez vers lui plus tard, en petit groupe. Cochez sur une liste qui a parlé aujourd'hui."
+   },
+   "routine": "Séance 1 : pendant dix secondes, tout le monde raconte son plus beau jeu en même temps. Qu'avez-vous entendu ? Rien ! La classe cherche ce qu'il faudrait, et trois règles suffisent : j'écoute, je lève le doigt, j'attends mon tour. Un galet peint circule : qui le tient a la parole. Séance 2 : vous accrochez près du banc trois photos des enfants en train de suivre les règles. Sur la fiche, une seule ligne visible à la fois : que se passe-t-il ici ? Pouce levé ou pouce baissé, et pourquoi ? Pour un pouce baissé, deux élèves rejouent la scène comme il faudrait."
+  },
+  "K:listening-to-noises#loto-sonore": {
+   "title": "Loto sonore : quel bruit entends-tu ?",
+   "objective": "Les élèves écoutent un bruit jusqu'au bout, le reconnaissent et le décrivent : fort ou doux, long ou court.",
+   "note": {
+    "mistake": "Il entoure avant la fin du bruit, souvent l'image qu'il aime. Tambour et marteau se mélangent aussi, parce que tous deux cognent.",
+    "words": "« Attends que ce soit fini. C'était une fois ou plusieurs fois ? Est-ce que ça durait ? »",
+    "watch": "Un bruit soudain fait sursauter certains enfants : montrez-leur l'objet avant. Si l'un d'eux fait toujours répéter ou regarde vos lèvres, parlez-en à la famille et au médecin scolaire, l'audition se vérifie. Un élève allophone gagne ici comme les autres : le bruit n'a pas besoin de mots."
+   },
+   "routine": "Séance 1 : derrière un paravent, vous agitez un trousseau de clés, froissez une feuille, versez de l'eau, frappez deux cubes. Les yeux se ferment, puis l'on nomme la chose et le bruit : ça tinte, ça crisse, ça coule. Un enfant prend votre place. Séance 2 : une minute de silence dans la cour, tournés vers le portail : qu'est-ce qui arrive jusqu'à nos oreilles ? En petit groupe ensuite, vous imitez le bruit de chaque ligne de la fiche et l'enfant entoure l'image. Dernière manche : deux bruits se suivent, lequel est venu le premier ?"
+  },
+  "K:voice-that-fits#chuchoter-parler-chanter": {
+   "title": "Chuchoter, parler, chanter : jouer avec sa voix",
+   "objective": "Les élèves règlent leur voix sur le lieu et le moment : chuchoter, parler, chanter, appeler de loin.",
+   "note": {
+    "mistake": "Pour « fort », il hurle ; pour « chuchoter », il remue les lèvres sans qu'un son sorte. La voix du milieu, celle de tous les jours, est la plus difficile à nommer.",
+    "words": "« Dis-le comme à ton voisin de table. Et maintenant, comme si le bébé dormait. » « Crier, c'est pour un danger ou pour quelqu'un de loin. »",
+    "watch": "Arrêtez dès qu'une gorge gratte. La fiche facile n'oppose que deux voix, chuchoter et crier. Un enfant qui ne parle pas encore à l'école accepte souvent de chuchoter à l'oreille d'une marionnette : c'est sa première phrase en classe."
+   },
+   "routine": "Séance 1 : un chef d'orchestre monte ou descend la main et la classe chante « Frère Jacques » de tout doux à bien fort. On recommence en voix de souris, puis en voix d'ours. La main posée sur la gorge sent la différence : ça vibre quand je parle, plus rien quand je chuchote. Séance 2 : trois moments à jouer : le bébé dort, on achète du pain, un copain est au bout de la cour. Pour chaque ligne de la fiche, vous lisez la situation ; l'enfant colorie sa voix, puis dit la phrase avec elle. Au retour, on passe devant le dortoir des petits en chuchotant pour de vrai."
+  },
+  "1:sit-and-hold-the-pencil#je-m-installe-pour-ecrire": {
+   "title": "Je m'installe pour écrire : le dos, la feuille, la pince",
+   "objective": "Les élèves s'assoient, tiennent leur feuille et prennent le crayon entre le pouce et l'index, posé sur le majeur.",
+   "note": {
+    "mistake": "Le crayon est serré si fort que l'index se plie et blanchit. La feuille reste bien droite, et c'est l'enfant qui se tord.",
+    "words": "« Penche la feuille, pas toi. » « Tes doigts pincent doucement, le crayon doit pouvoir glisser si je le tire. »",
+    "watch": "Cinq minutes suffisent pour réveiller le bras ; comptez ensuite 10 à 15 minutes par groupe de six, la feuille en dernier. Pour un gaucher, la feuille penche vers la droite, la main reste sous la ligne, et il s'assoit à gauche de son voisin droitier : les coudes ne se gênent plus. On ne change jamais la main d'un enfant. Celui qui hésite encore reçoit le crayon au milieu de la table ; notez la main qui vient."
+   },
+   "routine": "Séance 1 : on réveille le bras du haut vers le bas. Les épaules montent et tombent, les coudes tournent, les poignets font les marionnettes, les doigts pianotent sur la table. Chacun essaie ensuite plusieurs chaises et garde celle où ses deux pieds touchent le sol. Séance 2 : pouce et index attrapent des pompons avec une pince à linge et remplissent un pot ; les mêmes doigts prennent le crayon, le majeur sert d'oreiller. Sur la fiche, l'enfant dit si l'on peut bien écrire comme cela, colorie, puis se met lui-même dans la bonne position. Son voisin contrôle : pieds, dos, feuille, crayon."
+  },
+  "K:pre-writing-strokes#lignes-droites-et-obliques": {
+   "title": "Verticales, horizontales, obliques",
+   "objective": "Les élèves tracent des traits debout, couchés et penchés, dans le sens de la flèche, et s'arrêtent au bout.",
+   "note": {
+    "mistake": "Le trait vertical part du bas, l'oblique se redresse en chemin, et la main continue quand le pointillé est fini.",
+    "words": "« Pose ton crayon sur le point orange. Descends. Stop. » Puis : « Debout, couché ou penché, celui que tu viens de faire ? »",
+    "watch": "Le gaucher pousse son trait horizontal au lieu de le tirer : laissez-le aller doucement et glissez le modèle au-dessus de sa main, il doit rester visible. Un support vertical, tableau ou chevalet, détend l'épaule. À noter dans le carnet : il s'arrête où il voulait."
+   },
+   "routine": "Séance 1 : en motricité, le corps fait la ligne : debout comme un poteau, couché comme une bûche, penché comme un mât dans le vent. Dehors, un gros pinceau et un seau d'eau : on descend, on va de côté, on penche, et le soleil efface tout. Séance 2 : au tableau, chacun trace un grand trait au feutre et le nomme. À table, la première fiche se fait colonne par colonne, en suivant la flèche du haut ; on trouve les traits debout de l'armoire, les traits couchés du banc, les traits penchés de l'enveloppe. La seconde ajoute les croix : deux traits, deux départs."
+  },
+  "K:pre-writing-strokes#lignes-brisees": {
+   "title": "Lignes brisées : les montagnes en zigzag",
+   "objective": "Les élèves tracent une ligne brisée de gauche à droite, avec un arrêt net à chaque pointe.",
+   "note": {
+    "mistake": "Il ne marque pas l'arrêt, les pointes s'arrondissent et la montagne devient une vague.",
+    "words": "« Je monte, stop, je descends, stop. » Au bout de la ligne : « Compte tes sommets. Ils sont bien pointus ? »",
+    "watch": "Un tracé tremblé demande plus de place, pas plus de lignes : une feuille de paperboard, un gros feutre, le bras entier. La dernière ligne de la fiche, en créneaux, tourne à angle droit ; proposez-la à qui en a envie."
+   },
+   "routine": "Séance 1 : un grand zigzag de ruban adhésif traverse la salle. On marche dessus, on s'arrête à chaque pointe, on tourne les épaules, on repart. Puis le doigt fait le même voyage dans un plateau de semoule. Dans les livres de la classe, où se cachent d'autres zigzags ? Un toit, un sapin, les dents d'une scie. Séance 2 : une bande de papier pliée en accordéon et posée debout montre les pointes en haut et en bas. Première fiche, une ligne après l'autre, crayon posé jusqu'au bout. « L'orage sur le camping » reste sur la table d'autonomie : les montagnes un jour, les sapins le lendemain."
+  },
+  "K:pre-writing-strokes#vagues-et-ponts": {
+   "title": "Vagues et ponts, de gauche à droite",
+   "objective": "Les élèves enchaînent des vagues et des ponts de gauche à droite sans lever le crayon.",
+   "note": {
+    "mistake": "Entre deux ponts, le crayon se lève et le suivant se pose à côté. D'autres font des bosses de plus en plus petites en arrivant au bord.",
+    "words": "« Au pied du pont, ton crayon remonte par le même chemin. » « Regarde où tu vas, pas où tu es. »",
+    "watch": "Ces ponts reviendront dans n et m, ces creux dans u : la qualité du geste compte plus que la quantité. Une seule ligne réussie s'entoure et se garde. Pour un gaucher, repassez aussi le modèle au bout droit de la ligne, sa main cache le premier."
+   },
+   "routine": "Séance 1 : avec un ruban de gymnastique, le bras dessine de grandes vagues devant soi, d'abord lentes comme un jour calme, puis plus hautes. En pâte à modeler, on bâtit une file de ponts et une petite voiture passe dessous : elle entre à gauche, elle sort à droite. Séance 2 : au pinceau, sur une longue feuille au mur, chaque enfant prolonge la vague du précédent. À table, la fiche fait voir quatre rythmes : on suit la ligne du doigt avant de prendre le crayon. La carte postale de la mer se trace dans l'ordre dit par la consigne : les vagues, puis le bateau et la plage. Une fois coloriée, elle part à la maison."
+  },
+  "K:how-many-words#les-mots-de-la-phrase": {
+   "title": "Combien de mots dans la phrase ?",
+   "objective": "Les élèves séparent à l'oral les mots d'une phrase et les comptent, les petits mots aussi.",
+   "note": {
+    "mistake": "« Sur le lit » ne reçoit qu'un jeton : il colle les petits mots au suivant. D'autres avancent un jeton par syllabe et la girafe leur en prend deux.",
+    "words": "« Je redis lentement : le… chat… dort… Où est ton jeton pour sur ? » « Gre-nouille : ta bouche s'ouvre deux fois, mais c'est un seul mot, donc un seul jeton. »",
+    "watch": "Durée : 10 minutes tous ensemble pour les jeux d'oreille, 15 minutes à table avec six élèves, jetons d'abord, fiche ensuite. Commencez par des phrases de trois mots, « La vache broute ». Gardez « l'ami » et « j'aime » pour plus tard : l'oreille n'y entend pas deux mots. L'enfant qui apprend le français mime la phrase avant de la compter, il doit savoir de quoi elle parle."
+   },
+   "routine": "Séance 1 : une phrase devient une file d'enfants. « Le chat dort sur le lit » : six enfants, chacun est un mot et le dit quand vous touchez son épaule. Le mot « gros » veut entrer : où se place-t-il ? La file s'écarte, la phrase a sept mots. Séance 2 : à table, sept jetons par enfant. Vous dites la phrase normalement, puis mot à mot ; un jeton avance à chaque mot. On colorie sur la fiche autant de ronds, en partant de la gauche. Au moment de sortir, chaque groupe invente une phrase de trois mots et la marche : un pas, un mot."
+  },
+  "K:count-syllables#scander-et-compter": {
+   "title": "Je frappe et je compte les syllabes",
+   "objective": "Les élèves disent un mot en frappant une fois par syllabe et annoncent le nombre de syllabes.",
+   "note": {
+    "mistake": "Les mains vont plus vite que la bouche : « bébé » reçoit trois coups. L'image du visage lui fait dire « garçon » ; c'est le nez que le doigt montre.",
+    "words": "« Dis-le d'abord, puis dis-le avec tes mains. Combien de fois ont-elles frappé ? »",
+    "watch": "Acceptez deux petits traits au lieu du chiffre 2 : on observe l'oreille, pas l'écriture des nombres. Pour un mot comme « table », comptez ce que votre classe prononce ; les mots de la fiche ne posent pas la question. Une minute chaque matin vaut mieux qu'une longue séance."
+   },
+   "routine": "Séance 1 : l'appel se joue au tambourin : « A-dam », deux coups ; « Zoé », deux aussi ; « Fa-tou-ma-ta », quatre. Trois cerceaux en file attendent un volontaire : il saute d'un cerceau par syllabe. Avec « nez », il reste dans le premier. Séance 2 : l'outil « Frappe les syllabes » affiche une image, la classe dit le mot, tape sur ses genoux, et un arc apparaît pour chaque syllabe. En atelier, vous nommez les huit images de la fiche ; l'enfant frappe, compte, puis écrit le nombre dans la case en s'aidant de la bande numérique."
+  },
+  "K:count-syllables#classer-par-syllabes": {
+   "title": "Une, deux ou trois syllabes : je classe",
+   "objective": "Les élèves classent des mots selon leur nombre de syllabes, sans tenir compte de ce que les objets ont en commun.",
+   "note": {
+    "mistake": "Panda et papillon partent ensemble « parce que ce sont des animaux » : il trie les choses, pas les mots.",
+    "words": "« D'accord, ce sont deux animaux. Maintenant écoute seulement le mot : pan-da. Et pa-pi-llon ? »",
+    "watch": "Demandez à chacun de frapper avant de tracer, même quand il est sûr. Si les traits se croisent trop, l'enfant colorie un, deux ou trois ronds à côté de l'image, le résultat est le même. À noter : les mots d'une syllabe, souvent les derniers à être bien classés."
+   },
+   "routine": "Séance 1 : un sac d'objets passe de main en main : clé, ballon, dé, pantalon de poupée, citron. L'enfant tire, nomme, frappe et dépose l'objet dans la caisse à un, deux ou trois points. Les autres ferment les yeux, frappent à leur tour et disent s'ils sont d'accord. Séance 2 : l'outil à l'écran sert d'arbitre pour deux mots disputés. Sur la fiche, on nomme d'abord les neuf images ensemble ; chacun relie ensuite, une couleur par bac pour suivre ses traits. En autonomie, le sac reste ouvert avec les caisses et un camarade joue le contrôleur."
+  },
+  "K:long-and-short-words#mot-long-mot-court": {
+   "title": "Mot long, mot court : le train et la coccinelle",
+   "objective": "Les élèves comparent la longueur de deux mots à l'oreille et ne la confondent pas avec la taille des choses.",
+   "note": {
+    "mistake": "Il entoure la plus grande chose, « parce que le train, c'est très long ».",
+    "words": "« Tu as raison, le train est long. Et son nom ? Dis-le : train. Déjà fini ! Dis coccinelle. »",
+    "watch": "Les prénoms marchent très bien : Léo est peut-être plus grand que Mariama, mais son nom est plus court. Un élève qui parle une autre langue apporte un mot de chez lui et la classe en frappe les syllabes. Trois mots à la fois, c'est beaucoup : la fiche facile en compare deux."
+   },
+   "routine": "Séance 1 : un train et une coccinelle sont sur le tapis. Lequel est le plus grand ? Le train. Lequel a le nom le plus long ? On découpe une bande de papier, une case par syllabe : une seule case pour « train », trois pour « coccinelle ». La classe éclate de rire et cherche d'autres paires : ours et papillon, loup et souris. Séance 2 : vous dites deux mots ; on s'étire comme un chat pour le plus long, on se roule en boule pour le plus court. Fiche en petit groupe : trois mots par ligne, on frappe chacun, on entoure le plus long. Les bandes collées au mur forment peu à peu un escalier de mots."
+  },
+  "K:same-syllable#la-meme-syllabe": {
+   "title": "La même syllabe au début, la même à la fin",
+   "objective": "Les élèves repèrent la syllabe que deux mots ont en commun et disent si elle est au début ou à la fin.",
+   "note": {
+    "mistake": "Il cherche ce qui va ensemble dans la vie, « le poussin et le chat », ou écoute le début alors qu'on demande la fin.",
+    "words": "« Écoute seulement le bout : pou-SSIN. Cou… ? » « Ça commence pareil ou ça finit pareil ? Montre-moi avec ta main, devant ou derrière. »",
+    "watch": "Le début s'entend mieux : la fiche facile ne travaille que la première syllabe, commencez par là si besoin. La difficile mélange les deux places. Ne montrez pas les mots écrits : « moto » et « bateau » finissent pareil à l'oreille, pas sur le papier."
+   },
+   "routine": "Séance 1 : on chante la ronde « Trois p'tits chats, chapeau de paille, paillasson… ». Au ralenti, la classe découvre le secret : la fin d'un mot ouvre le suivant. Vous relancez avec « lapin » : quel mot finit comme lui ? Sapin, copain, chacun essaie. Séance 2 : la dernière syllabe se dit plus fort, avec un pied qui tape : ba-TEAU, gâ-TEAU. Sur la fiche, l'enfant dit le mot de gauche, puis les trois images, et entoure celle qui finit pareil. Les bonnes trouvailles entrent dans la boîte à syllabes, qu'on rouvre quand il reste deux minutes avant la cantine."
+  },
+  "K:syllable-blend-take-away-swap#enlever-ajouter-inverser": {
+   "title": "J'enlève, j'ajoute, j'inverse une syllabe",
+   "objective": "Les élèves enlèvent, ajoutent ou retournent une syllabe à l'oral et disent le mot obtenu.",
+   "note": {
+    "mistake": "Il répète le mot entier, ou enlève la bonne syllabe au mauvais bout : pour « parapluie » sans « para », il répond « para ».",
+    "words": "« Para dans cette main, pluie dans celle-ci. Je ferme para. Qu'est-ce que tu vois encore ? Dis-le. »",
+    "watch": "La fiche facile enlève toujours la fin ; la difficile ajoute devant ou remet à l'endroit. Tout se passe à l'oreille : « toboggan » laisse « gant » et l'orthographe n'a rien à y voir. Un enfant qui n'y arrive pas encore garde les mots de deux syllabes et y revient dans un mois."
+   },
+   "routine": "Séance 1 : deux enfants portent le mot « citron » : l'un dit ci, l'autre tron. « Tron » s'assoit. Qu'est-ce qui reste debout ? Une scie ! On essaie « chaton », « fourmi », « poisson ». La marionnette parle ensuite à l'envers et demande du « teau-gâ » : qui la comprend ? Séance 2 : chaque syllabe est dans une main ; vous refermez la main de celle qui part. Sur la fiche, l'enfant dit le mot, enlève ce que vous demandez et entoure l'image du mot qui reste. Pour finir, on enlève la première syllabe de quelques noms d'animaux : « cochon » donne « chon », qui ne veut rien dire, et c'est permis."
+  },
+  "K:word-picture-match#l-imagier-de-la-semaine": {
+   "title": "L'imagier de la semaine : dire et réemployer les mots",
+   "objective": "Les élèves nomment les fruits du corpus avec leur article et les réutilisent dans une phrase, plusieurs jours de suite.",
+   "note": {
+    "mistake": "Il dit « ça » ou « le truc jaune », ou nomme sans article : « citron ». Le jour même, le mot est su ; trois jours plus tard, il a disparu.",
+    "words": "« Comment s'appelle-t-il ? Un citron. Tu me donnes le citron ? » Puis : « Raconte ce que tu en fais : je presse le citron. »",
+    "watch": "Au tapis, 15 minutes au plus ; en atelier, 20 minutes à six, et l'on manipule avant de prendre la fiche. Recommencez avec un nouveau corpus toutes les deux semaines : trois par période. Avant de goûter, vérifiez les allergies et les PAI. Vous lisez les étiquettes ; l'enfant les reconnaît à leur première lettre ou à leur longueur. Pour un élève qui arrive en français, quatre cartes suffisent, dites et redites, avec le vrai fruit dans la main."
+   },
+   "routine": "Séance 1 : un panier couvert d'un torchon. La main touche, la bouche raconte : c'est lisse, c'est rond, il y a une queue. Une poire ! L'« Imagier de la classe » projeté redit chaque mot avec son article. On coupe les fruits et on compare les pépins et les noyaux. Séance 2 : chacun découpe ses cartes et les garde dans une enveloppe à son nom. À deux, le memory commence cartes visibles : « J'ai le citron, il me manque son étiquette. » Le lendemain, cinq cartes au tableau, on ferme les yeux, une disparaît : laquelle ? Les mots reviennent au goûter, à la peinture, dans une devinette avant la sortie."
+  },
+  "K:category-sort#ranger-par-categorie": {
+   "title": "Je range les mots par catégorie",
+   "objective": "Les élèves regroupent des images par famille et donnent le mot qui nomme toute la famille.",
+   "note": {
+    "mistake": "Il range par couleur ou par histoire, « le chien monte dans l'ambulance ». Le nom de la famille lui manque : « c'est les manger ».",
+    "words": "« Ton idée se défend. Et si je veux un seul mot pour tous ceux-là ? Ce sont des… » « La banane est un fruit ; tous les fruits sont-ils des bananes ? »",
+    "watch": "L'avocat étonne : il pousse sur un arbre, il a un gros noyau, c'est un fruit, même s'il se mange en salade. Affichez les familles au mur avec un titre lu ensemble, chaque nouveau mot y trouve sa place toute l'année."
+   },
+   "routine": "Séance 1 : c'est jour de rangement. Une caisse mélangée arrive au milieu du tapis : fruits de la dînette, animaux en plastique, petites voitures. Chaque groupe fait ses tas et explique sa règle, même si elle surprend. On cherche ensuite un nom pour chaque tas : ce sont tous des véhicules. Séance 2 : les « Cerceaux de tri » se projettent et la classe discute du milieu, là où un objet va dans les deux cerceaux. Sur la fiche, neuf images à relier aux animaux, aux fruits et aux véhicules. L'autre page, deux bacs et deux images, attend dans le casier d'autonomie."
+  },
+  "K:category-sort#decouper-et-trier": {
+   "title": "Je découpe, je trie, je justifie",
+   "objective": "Les élèves trient des images découpées, les disposent avant de les coller et expliquent leur choix en une phrase.",
+   "note": {
+    "mistake": "Il colle chaque image dès qu'elle est coupée, puis découvre qu'il n'y a plus de case. À la question « pourquoi ? », il répond « parce que ».",
+    "words": "« Pose tout. Tu colleras quand ton voisin sera d'accord. » « Je les ai mis ensemble parce qu'ils ont tous… Continue ma phrase. »",
+    "watch": "Donnez de vrais ciseaux de gaucher à qui en a besoin : avec les autres, il ne voit pas la ligne qu'il coupe. Si découper prend toute l'énergie, l'ATSEM prédécoupe les bandes, et l'enfant garde ses forces pour parler."
+   },
+   "routine": "Séance 1 : dans la cour, chacun ramasse cinq feuilles d'arbre. Sur un drap, on trie : par forme, puis tout se mélange et l'on trie autrement, par couleur. Les mêmes feuilles, deux rangements, deux explications. Séance 2 : avant la fiche, le geste des ciseaux : le pouce regarde le plafond, l'autre main tourne le papier. Les bandes sont coupées, les images posées, rien n'est encore collé. L'enfant présente son tri à un camarade, qui a le droit de dire non. Alors seulement, la colle. Les images des deux pages réunies servent à inventer un nouveau tri : ceux qui volent, ceux qui ont une carapace."
+  },
+  "K:category-odd-one-out#chercher-l-intrus": {
+   "title": "Je cherche l'intrus et je dis pourquoi",
+   "objective": "Les élèves désignent l'élément qui ne va pas avec les autres et donnent leur raison.",
+   "note": {
+    "mistake": "Il montre du doigt sans rien dire, ou donne une raison qui ne parle que de lui : « je l'aime pas ».",
+    "words": "« Les trois autres, qu'est-ce qu'ils ont en commun ? Alors lui, il n'est pas un… » « C'est l'intrus parce que… »",
+    "watch": "L'activité en ligne est prévue pour le CP : jouez-y avec un petit groupe et lisez la consigne à voix haute. Annoncez la règle du jour : à l'écran, plusieurs réponses se défendent ; sur la feuille, il n'y en a qu'une. Pour les formes, « celle qui n'a pas de coins » vaut un nom savant. Un enfant qui parle peu montre d'abord ce que les trois autres ont en commun."
+   },
+   "routine": "Séance 1 : quatre objets sur un plateau : une pomme, une poire, un camion rouge, une banane. Qui doit partir ? Le camion, il ne se mange pas. On remplace la poire par un ballon rouge et rien n'est plus si simple : la discussion peut durer. Séance 2 : « Quel est l'intrus ? » s'affiche en grand : quatre cases, et chacune peut être la réponse si l'on sait dire pourquoi. Sur la fiche, en revanche, une seule image par rangée est différente : on la cherche des yeux, on l'entoure, on la nomme. Un élève prépare le plateau du lendemain et garde son secret jusqu'au regroupement."
+  },
+  "K:opposites#les-contraires": {
+   "title": "Les contraires en images",
+   "objective": "Les élèves associent deux mots de sens contraire et les emploient en comparant des choses.",
+   "note": {
+    "mistake": "Pour « grand », il répond « pas grand ». Il relie le soleil à la neige parce que l'un fait fondre l'autre.",
+    "words": "« Pas grand, ça porte un nom. Le chien n'est pas grand, il est… » « Plus lourd que quoi ? Prends les deux dans tes mains. »",
+    "watch": "Beaucoup diront « salé » pour « sucré », et c'est juste ; sur la fiche, le citron montre « acide », l'autre réponse possible. Le jeu à l'écran vient du CP : quelques enfants autour de vous, et c'est vous qui lisez. Rappelez que grand et petit se disent en comparant : la souris est grande à côté de la fourmi."
+   },
+   "routine": "Séance 1 : des boîtes à toucher font parler les doigts : l'éponge est molle, le galet est dur ; le sac de plumes est léger, le sac de sable est lourd. Dans la salle de motricité, à mon signal, on passe au contraire : grand devient petit, lent devient rapide, debout devient couché. Séance 2 : par deux, l'un dit un mot, l'autre répond le contraire avec le geste. Sur la fiche, on regarde ce que chaque image veut dire avant de relier : le feu parle de chaud, l'éléphant parle de lourd. Dans un album connu, on part ensuite à la chasse aux grands et aux petits."
+  },
+  "K:act-out-verbs#mimer-les-verbes": {
+   "title": "Marcher, ramper, bondir : je mime les verbes",
+   "objective": "Les élèves comprennent des verbes de mouvement précis, les exécutent et les emploient dans une phrase.",
+   "note": {
+    "mistake": "« Il va », « il fait comme ça » : un seul verbe sert pour tout. Bondir et sauter, ramper et glisser se confondent encore.",
+    "words": "« Il va sous le banc, oui. Mais comment ? Sur le ventre… il rampe. » « Bondir, c'est sauter très loin d'un coup. »",
+    "watch": "Un tapis sous ce qui se grimpe, un adulte à côté, un seul enfant à la fois. L'élève qui ne parle pas encore français montre ici tout ce qu'il a compris : filmez-le avec l'appareil de la classe, revoyez les images avec lui et mettez les mots dessus."
+   },
+   "routine": "Séance 1 : un parcours attend dans la salle de motricité : un tunnel où l'on rampe, une rivière de tapis qu'on franchit d'un bond, un espalier où l'on grimpe avec un adulte. À chaque atelier, on annonce ce que l'on fait : « Je rampe. » La moitié de la classe regarde et raconte : « Ils bondissent. » Séance 2 : un verbe soufflé à l'oreille, un enfant le joue, les autres le trouvent. La fiche demande d'abord de bouger, puis d'écouter la devinette et d'entourer l'animal. On garde le verbe du jour pour quitter la salle : aujourd'hui, on trottine jusqu'au portemanteau."
+  },
+  "K:bilingual-cards#un-mot-plusieurs-langues": {
+   "title": "Un mot, plusieurs langues : le jeu de cartes",
+   "objective": "Les élèves découvrent qu'une même chose porte un autre nom dans une autre langue et en retiennent quelques-uns par le jeu.",
+   "note": {
+    "mistake": "Il croit que « bear » est un autre animal, ou que sa langue de la maison n'a pas sa place à l'école, et se tait.",
+    "words": "« C'est le même mouton. En anglais, il s'appelle sheep. Et chez toi, comment l'appelle-t-on ? Tu nous l'apprends ? »",
+    "watch": "N'obligez jamais un enfant à traduire devant les autres. Si vous n'êtes pas sûr d'un mot, faites-le écouter, dit par quelqu'un qui parle cette langue. Pour l'arabe, le turc ou le wolof, la classe dessine ses propres cartes et un parent enregistre les mots."
+   },
+   "routine": "Séance 1 : une maman, un grand-père ou un élève apprend à la classe un jeu de doigts ou une ronde de sa langue. On le refait trois jours de suite, d'abord les gestes, puis les mots. Séance 2 : les cartes montrent un animal, son nom en français et son nom en anglais. Vous dites les deux ; les enfants répètent, sautent si c'est l'anglais, s'assoient si c'est le français. En atelier, on ne gagne la carte qu'en disant les deux noms. D'autres pages existent en portugais, en italien, en espagnol : choisissez celle qui se parle dans votre classe."
+  },
+  "K:book-parts#je-decouvre-un-album": {
+   "title": "Je découvre un album : titre, auteur, illustrateur",
+   "objective": "Les élèves montrent la couverture, le titre et l'illustration d'un album et disent qui a écrit et qui a dessiné.",
+   "note": {
+    "mistake": "« L'auteur, c'est lui », et il montre le loup de la couverture. Le personnage et la personne qui l'a inventé ne font qu'un.",
+    "words": "« Le loup est dans l'histoire. Qui a eu l'idée du loup ? Son nom est écrit là. » « L'illustrateur, c'est celui qui dessine. »",
+    "watch": "Une histoire et l'échange qui la suit tiennent en 15 minutes ; la fiche se fait à un autre moment, en atelier de six, un quart d'heure. Un livre en arabe ou en hébreu s'ouvre de l'autre côté : si une famille en prête un, faites-en une découverte. La fiche difficile fait inventer sa propre couverture ; écrivez le titre sous la dictée. À noter : il prend un livre et l'ouvre au début."
+   },
+   "routine": "Séance 1 : trois albums sont posés n'importe comment, l'un à l'envers, l'autre sur le dos. Un enfant les remet dans le bon sens et explique à quoi il l'a vu. Devant une couverture inconnue, chacun parie : de quoi ça va parler ? Vous lisez, puis on revient aux paris. Séance 2 : la visite guidée d'un album : la couverture, le dos qu'on voit sur l'étagère, le titre, le nom de celle qui a écrit. La fiche entoure à chaque fois une partie différente du même livre. Un enfant devient bibliothécaire de la semaine et présente trois livres à la classe."
+  },
+  "K:left-to-right#de-gauche-a-droite": {
+   "title": "De gauche à droite, de haut en bas",
+   "objective": "Les élèves suivent du doigt le chemin de l'écriture : de gauche à droite, puis à gauche, une ligne plus bas.",
+   "note": {
+    "mistake": "Au bout de la ligne, il repart de la droite en marche arrière, comme un serpent. D'autres posent le doigt au milieu, sur le mot qu'ils reconnaissent.",
+    "words": "« Je suis au bout. Où est-ce que je saute pour continuer ? » « Montre-moi l'endroit où ça commence. »",
+    "watch": "Une gommette verte dans la marge de gauche aide celui qui cherche encore. Un enfant qui voit lire l'arabe à la maison connaît un chemin dans l'autre sens : il a raison aussi, dites-le. Le gaucher commence volontiers à droite ; même repère pour lui."
+   },
+   "routine": "Séance 1 : une phrase écrite en grand sur deux lignes, un petit train sous les mots. Vous lisez, le train avance ; au bout de la voie, que fait-il ? Il ne descend pas tout droit, il revient à gauche, une ligne plus bas. Chacun conduit le train une fois. Séance 2 : pendant la lecture d'un grand album, un enfant tient la baguette et montre où commencer. La fiche propose trois flèches pour la même phrase, une seule fait le chemin de votre doigt. On finit dans la cour, à la craie, sur deux lignes géantes que l'on parcourt en marchant."
+  },
+  "K:story-who-where#qui-ou-quoi": {
+   "title": "Qui ? Où ? Que se passe-t-il ?",
+   "objective": "Les élèves écoutent une histoire courte et disent qui est là, où cela se passe et ce qui arrive.",
+   "note": {
+    "mistake": "Il part dans sa propre histoire : « Moi aussi, j'ai un poisson. » Ou il répond d'après l'image qui lui plaît, pas d'après ce qu'il a entendu.",
+    "words": "« Tu me parleras de ton poisson tout à l'heure. Dans l'histoire, qui a l'idée de regarder dans la boîte ? »",
+    "watch": "Relisez avec exactement les mêmes mots. Celui qui débute en français peut suivre avec trois figurines que vous déplacez ; montrer l'image est une vraie réponse. Six enfants à la fois : au-delà, ce sont toujours les mêmes qui parlent."
+   },
+   "routine": "Séance 1 : vous lisez un album sans montrer les images. Trois affiches attendent : une silhouette pour « qui », une maison pour « où », un éclair pour « il arrive quelque chose ». Les enfants dessinent ce qu'ils ont imaginé et accrochent leur dessin sous la bonne affiche ; après seulement, on ouvre le livre et l'on compare. Séance 2 : par six, au calme, « Lundi matin, la porte est fermée ». Une lecture entière, les questions, une deuxième lecture pour vérifier, puis chacun entoure une image par ligne. Pour finir, un enfant raconte l'histoire à quelqu'un qui n'était pas là."
+  },
+  "K:story-that-repeats#le-conte-en-randonnee": {
+   "title": "Le conte en randonnée : qui arrive ensuite ?",
+   "objective": "Les élèves repèrent la phrase qui revient et l'ordre des personnages, et devinent ce qui va suivre.",
+   "note": {
+    "mistake": "Il retient le premier et le dernier, et mélange ceux du milieu. L'animal inventé prend toute la place du dessin, sans rien dire.",
+    "words": "« Qui était déjà là quand la chèvre arrive ? Reprenons depuis le début, en montrant avec les doigts. »",
+    "watch": "D'autres contes sont bâtis ainsi, « La moufle » ou « Le gros navet » par exemple : lisez-en un sans rien annoncer, un enfant finira par dire que c'est pareil. Le refrain est une porte d'entrée pour les élèves allophones, ils y prennent la parole avec le groupe."
+   },
+   "routine": "Séance 1 : lisez « La pomme trop haute » et gardez toujours la même voix pour « À plusieurs, on y arrive ! ». Au troisième animal, les enfants la disent avec vous. On rejoue le conte avec des peluches que l'on empile, une par animal ; personne ne grimpe sur personne. Séance 2 : les images des animaux sont mélangées au tableau, la classe les range en redisant le refrain. Sur la fiche, chacun écrit l'ordre d'arrivée, puis dessine un animal de plus et prépare sa réplique. Au regroupement suivant, le conte se raconte avec tous les animaux ajoutés : il devient très long."
+  },
+  "K:story-sequencing#dans-l-ordre": {
+   "title": "Je remets l'histoire dans l'ordre",
+   "objective": "Les élèves ordonnent des images d'après ce qui change de l'une à l'autre et racontent la suite obtenue.",
+   "note": {
+    "mistake": "Il écrit 1, 2, 3, 4 de gauche à droite sans regarder les images. D'autres commencent par l'image la plus remplie.",
+    "words": "« Qu'est-ce qu'il fallait faire avant ? Tu peux manger la banane si la peau est encore fermée ? »",
+    "watch": "Un enfant qui raconte une marelle que l'on efface aura tout rangé à l'envers, et son histoire se tient : écoutez-le avant de corriger. Celui qui connaît l'ordre mais pas encore les chiffres pose des jetons, un, deux, trois."
+   },
+   "routine": "Séance 1 : vous épluchez et mangez une banane devant la classe, et vous prenez quatre photos. Imprimées et mélangées, elles pendent à une corde à linge ; les enfants les déplacent en racontant. Deux élèves ne sont pas d'accord ? Chacun raconte sa version. Séance 2 : « La corde à histoires » se projette, une pince à la fois. Sur la fiche, on observe avant d'écrire : qu'est-ce qui a changé entre ces deux images ? Les numéros viennent ensuite, 1 sous le début. L'atelier photo reste ouvert : construire une tour, la photographier trois fois, donner le puzzle à un camarade."
+  },
+  "K:story-sequencing#d-abord-ensuite-enfin": {
+   "title": "D'abord, ensuite, enfin",
+   "objective": "Les élèves racontent une suite d'actions en l'organisant avec « d'abord », « ensuite » et « enfin ».",
+   "note": {
+    "mistake": "« Et après, et après, et après… » Tout est dans l'ordre, sur un seul fil. Le mot « enfin » est posé au milieu parce qu'il sonne bien.",
+    "words": "« Pour le tout début, on dit d'abord. Et pour ce qui termine ? » « Si j'entends enfin, l'histoire est finie. »",
+    "watch": "La fiche facile n'a qu'une histoire, la difficile glisse « puis » entre « ensuite » et « enfin ». Reprenez ces mots quand vous donnez une consigne en motricité. À noter dans le carnet : il raconte trois étapes à quelqu'un qui n'a pas vu."
+   },
+   "routine": "Séance 1 : on écrit à la classe voisine. Vous dessinez la lettre, la pliez, la glissez dans l'enveloppe et collez le timbre ; un enfant raconte en même temps, trois cartes à la main : d'abord, ensuite, enfin. Puis chacun raconte à son tour comment il se lave les mains. Séance 2 : la fiche se fait en deux temps. On découpe les images et l'on parle, les cartes bougent encore ; quand les trois mots sont passés, on colle. À l'écran, les petites histoires de Dot ajoutent une idée : au début tout va bien, puis il y a un problème, enfin quelqu'un le règle."
+  },
+  "K:character-feelings#que-ressent-le-personnage": {
+   "title": "Que ressent le personnage ? Que veut-il ?",
+   "objective": "Les élèves nomment l'émotion d'un personnage, montrent l'indice qui la fait deviner et disent ce qu'il voudrait.",
+   "note": {
+    "mistake": "Tout le monde est « content » ou « pas content ». Celui qui crie est forcément en colère, même quand il a peur.",
+    "words": "« Qu'est-ce qui te le dit ? Ses mains, sa bouche, ce qu'il fait ? » « Et s'il pouvait parler, il demanderait quoi ? »",
+    "watch": "On parle des personnages ; personne n'est obligé de raconter ses chagrins. Si un enfant confie quelque chose qui vous inquiète, écoutez sans le questionner et parlez-en le jour même à la directrice ou au directeur. Certains lisent mal les visages : aidez-les par les gestes et par l'histoire."
+   },
+   "routine": "Séance 1 : devant un miroir, on fait la joie, la colère, la peur, la tristesse. Où est-ce que ça change ? Les sourcils, la bouche, les épaules. En lisant un album, arrêtez-vous sur une image : que veut-il, ce renard ? Qu'est-ce qui te le fait croire ? Séance 2 : les quatre visages sont nommés en haut de la fiche, puis vous lisez les petites scènes d'une voix égale. L'enfant colorie et donne son indice : « Il tremble. » On joue ensuite une scène sans un mot, et la classe cherche l'émotion. Un mot nouveau entre à chaque lecture : inquiet, déçu, fier."
+  },
+  "K:story-questions#j-ecoute-et-je-reponds": {
+   "title": "J'écoute une histoire et je réponds",
+   "objective": "Les élèves écoutent une histoire de deux minutes, répondent à des questions et reviennent au texte pour vérifier.",
+   "note": {
+    "mistake": "Il répond ce qui serait logique : l'escargot est posé « dans l'assiette ». Il n'invente pas, il complète ce qu'il n'a pas entendu.",
+    "words": "« C'est possible. Est-ce que l'histoire le dit ? Je relis, ferme les yeux et lève la main quand tu l'entends. »",
+    "watch": "Expliquez deux ou trois mots avant de lire, pas dix. Les niveaux plus avancés de cette fiche font lire des phrases, ils sont pour le CP. L'élève qui parle peu se rattrape souvent dans le dessin : demandez-lui de vous y montrer l'escargot."
+   },
+   "routine": "Séance 1 : avant de lire, une salade verte bien lavée est sur la table : qu'est-ce qui pourrait s'y cacher ? Lisez « Une drôle de salade » d'une traite. Les enfants racontent d'abord ce qui les a fait rire, vous ne posez aucune question. Séance 2 : deuxième lecture, avec une mission : lever la main quand l'escargot change de place. La fiche vient ensuite, quatre questions lues par vous, trois images à chaque fois. Quand deux réponses s'affrontent, on relit la phrase et le texte tranche. En bas, chacun dessine son moment préféré et le raconte à la table."
+  },
+  "K:rhyme-and-beat-in-poems#dire-des-comptines": {
+   "title": "Dire et frapper des comptines",
+   "objective": "Les élèves disent une comptine par cœur, en frappent la pulsation et complètent un vers par un mot qui rime.",
+   "note": {
+    "mistake": "Il dit un mot qui a du sens mais ne rime pas, « Le facteur a mis sa bague tout en haut d'une montagne ». En frappant, il suit les syllabes et non la pulsation.",
+    "words": "« Écoute la fin : ba-gue, va-gue. Et ba-gue, mon-tre ? » « Marche, et tape quand ton pied se pose. »",
+    "watch": "Dix minutes de comptines chaque jour valent mieux qu'une demi-heure le vendredi ; les images à entourer viennent après, un quart d'heure à six. Une comptine se sait après dix fois, pas après deux : dites-la en rang, aux lavabos, au moment du manteau. Celui qui se tait en groupe la connaît souvent très bien ; la famille vous le dira, ou un enregistrement fait avec lui, à l'écart."
+   },
+   "routine": "Séance 1 : « Une souris verte » se dit en chuchotant, se parle, puis se chante, pendant que les pieds marchent sur place. Une moitié de la classe frappe la pulsation sur les cuisses, l'autre dit les paroles, et l'on échange. Que veut dire « messieurs » ? On joue la scène une fois avec des chapeaux. Séance 2 : au coin d'écoute, vous dites un petit vers sans son dernier mot. Les enfants nomment les images de la ligne, essaient chacune à voix haute et gardent celle qui sonne juste. Un cahier de comptines commence : le texte collé, un dessin en face, et l'enfant le « lit » à la maison en suivant du doigt."
+  },
+  "K:rhyme#ca-rime-ou-pas": {
+   "title": "Ça rime ou pas ?",
+   "objective": "Les élèves écoutent deux mots et décident s'ils finissent par le même son.",
+   "note": {
+    "mistake": "« Tabouret et table, ça rime ! » : c'est le début qui est pareil. Ou bien tout ce qui va ensemble rime, l'écureuil et le hibou, puisqu'ils vivent dans la forêt.",
+    "words": "« Ferme les yeux et garde le bout des mots : râ-teau, mar-teau. Tu entends eau, deux fois ? »",
+    "watch": "Dites les mots de la même voix, sans appuyer quand ça rime : ils lisent votre visage. Une oreille qui hésite a besoin de mots très différents, loup et tomate, avant les pièges. Un élève allophone apprend d'abord ce que montrent les images, puis on écoute."
+   },
+   "routine": "Séance 1 : une rivière de craie coupe la salle. Vous dites « casquette, abeille » : si ça rime, on saute par-dessus ; sinon, on reste les pieds dans l'herbe. « Marteau, râteau » : tout le monde saute. Un élève reprend la maîtrise du jeu avec des cartes images. Séance 2 : le jeu des rimes passe à l'écran pour la classe entière, et chacun répond à son tour. En atelier, l'enfant dit les deux mots de chaque case à son voisin avant d'entourer la coche ou la croix. On garde les paires qui riment pour en faire une phrase : « Le râteau tombe sur le marteau. »"
+  },
+  "K:rhyme#relier-les-rimes": {
+   "title": "Je relie les mots qui riment",
+   "objective": "Les élèves cherchent, parmi plusieurs mots, celui qui rime avec un mot donné.",
+   "note": {
+    "mistake": "Il tire un trait droit vers l'image d'en face, parce qu'elle est à côté. D'autres oublient le mot de départ avant d'arriver au bout de la colonne.",
+    "words": "« Garde-le en bouche : abeille, abeille… et maintenant essaie : abeille-poupée, abeille-carte, abeille-soleil. »",
+    "watch": "Mettez-vous d'accord sur les noms avant de chercher : « planisphère » ou « navette » feraient perdre la rime, ici on dit « carte » et « fusée ». Tenir un trait d'un bord à l'autre est un vrai travail de main ; s'il se perd, deux ronds de la même couleur disent la même chose."
+   },
+   "routine": "Séance 1 : dix enfants reçoivent chacun une image et la gardent contre leur ventre. Ils se promènent en répétant leur mot et cherchent leur jumeau de rime : « tarte » marche à côté de « carte ». Les autres vérifient, l'oreille tendue. Séance 2 : au tableau, bateau, fusée et abeille attendent leur partenaire, et l'on essaie toutes les images avant de choisir. Sur la fiche, cinq traits à tirer : on commence par la paire dont on est sûr, il en reste moins pour les autres. Une ficelle tendue dans le couloir reçoit toutes les paires trouvées, avec des pinces."
+  },
+  "K:rhyme#memory-des-rimes": {
+   "title": "Le memory des rimes",
+   "objective": "Les élèves jouent à un memory où deux cartes vont ensemble quand leurs noms riment.",
+   "note": {
+    "mistake": "Il cherche deux images identiques, comme au memory de la maison, et s'étonne qu'il n'y en ait pas. Ou il retourne sans nommer et la rime reste muette.",
+    "words": "« Dis les deux noms, sinon personne ne peut savoir. Bouée, cheminée : ça marche ? »",
+    "watch": "La version facile porte les mots écrits sous les images ; la version moyenne n'a que les images, plus proche de l'oreille. Collez les cartes sur du carton avant de découper, elles serviront jusqu'en juin. Quatre paires au lieu de huit si l'attente devient longue."
+   },
+   "routine": "Séance 1 : on ne commence pas par retourner. Les cartes sont visibles, chacun prend un mot et demande à la table : « Qui a une image qui rime avec guitare ? » Une fois les paires connues, on parle de la règle : deux cartes par tour, on nomme à voix haute, on garde seulement si ça rime. Séance 2 : trois ou quatre joueurs, cartes retournées. Vous jouez la première partie et vous vous trompez exprès pour qu'on vous corrige. À la fin, personne ne compte ses paires contre les autres : on les étale toutes et on les redit comme une comptine."
+  },
+  "K:same-or-different-words#pareil-ou-pas": {
+   "title": "Poule ou boule ? Pareil ou pas pareil",
+   "objective": "Les élèves entendent si deux mots sont identiques ou s'ils diffèrent par un seul son.",
+   "note": {
+    "mistake": "« Dent, gant : pareil ! » Il a entendu la fin. Ou il colorie « pareil » dès que les deux mots se ressemblent un peu.",
+    "words": "« Pareil, c'est le même mot, dit deux fois. Rose, rose. Et rose, chose : tu mets une chose dans un vase ? »",
+    "watch": "Certaines différences n'existent pas dans la langue de la maison : p et b en arabe, b et v en espagnol. Ce n'est pas un trouble, l'oreille apprend. Si un enfant qui parle français à la maison confond encore beaucoup de paires, parlez-en à la famille : l'audition se vérifie d'abord, par le médecin ou l'infirmière de PMI ou de l'école ; le RASED peut ensuite aider."
+   },
+   "routine": "Séance 1 : l'enfant-écho se tient dos à la classe et répète ce que vous dites : « poule », puis « boule ». A-t-il entendu un ou deux mots ? On pose une boule de pétanque en mousse et une poule en plastique, il montre la bonne. Séance 2 : par six, vous derrière eux ou la bouche cachée par une feuille. Deux mots tombent : « bain, pain ». Chacun ferme le poing si c'est pareil, ouvre la main sinon, et l'on découvre toutes les mains en même temps. La fiche garde la trace, un rond colorié par paire. Entre deux lignes, demandez ce que veut dire chaque mot."
+  },
+  "K:say-close-sounds#consonnes-proches": {
+   "title": "Bain ou pain, fou ou vous : des consonnes proches",
+   "objective": "Les élèves distinguent deux consonnes proches, les articulent et reconnaissent celle qu'ils entendent dans un mot.",
+   "note": {
+    "mistake": "Pour « cheval », il cherche au début et ne trouve ni f ni v. Pour « phare », certains, qui connaissent déjà les lettres, attendent un p.",
+    "words": "« On ne regarde pas les lettres, on écoute. Che-vvval : ta gorge vibre où ? » « Dis fer. Dis ver. Qu'est-ce qui a changé ? »",
+    "watch": "Ne faites jamais répéter un enfant seul devant tous parce qu'il prononce mal : redites le mot juste dans votre réponse, il l'entendra. En chuchotant, la vibration disparaît ; demandez donc la voix normale. À noter : quels couples sont acquis à l'oreille, lesquels à la bouche."
+   },
+   "routine": "Séance 1 : petit miroir et main sur la gorge. « fff », comme une bougie que l'on souffle ; « vvv », et la gorge se met à trembler. Un avion passe, un pneu se dégonfle : chacun choisit son bruit, les autres devinent. Séance 2 : la fusée d'un côté de la table, le vélo de l'autre. Vous dites « voiture », l'enfant le répète en se touchant la gorge et pose un jeton du bon côté, puis colorie. La même page existe pour s et z, p et b, t et d, k et g : prenez le couple que votre classe confond. Au moment du départ, un mot de passe chaque jour : « vingt », ou bien « fin »."
+  },
+  "K:say-close-sounds#s-ch-j-et-br-cr-bl": {
+   "title": "Le serpent siffle, le train fait ch : s, ch, j, br, cr, bl",
+   "objective": "Les élèves articulent s, ch et j ainsi que des groupes comme br, cr et bl, et les reconnaissent dans des mots.",
+   "note": {
+    "mistake": "« Seval », « sapeau », « crain » pour « train » : l'oreille entend juste, la bouche ne suit pas encore. Un « r » disparaît souvent : « le bas » pour « le bras ».",
+    "words": "« Fais un bisou avec tes lèvres et souffle : chhh-apeau. » « Tu m'as montré ton bras. Oui, ton bras droit. »",
+    "watch": "S et ch se mettent en place chez beaucoup d'enfants entre quatre et six ans, et sans les dents de devant, c'est encore plus dur. Quand on ne comprend pas un élève hors de la classe, proposez à la famille d'en parler au médecin, qui dira s'il faut voir une orthophoniste."
+   },
+   "routine": "Séance 1 : dans le jardin des bruits, le serpent fait « sss » avec un sourire, la maîtresse demande le calme, « ch », les lèvres en avant. On passe de l'un à l'autre au doigt et à l'œil. Un grillon fait « cri-cri », un moteur « brrr », une fontaine « bl-bl-bl » : la langue travaille. Séance 2 : « chou, sou », « cache, casse » : dites les deux, l'enfant montre la bonne grimace. Fiche en atelier : chat ou soleil pour chaque image. D'autres exemplaires reprennent ch et j, ch et z, br et cr, bl et pl : un seul couple par semaine. Terminez avec une phrase à dire de plus en plus vite sans se tromper : « Six souris sous un sapin. »"
+  },
+  "K:letter-identification#retrouver-une-lettre": {
+   "title": "Je retrouve une lettre parmi les autres",
+   "objective": "Les élèves nomment une lettre et la reconnaissent parmi d'autres, en capitale et en minuscule.",
+   "note": {
+    "mistake": "Il entoure e ou o, rond comme c. Il s'arrête aussi à la première trouvée, alors qu'une ligne peut en cacher deux, et qu'une autre n'en a pas.",
+    "words": "« Le c reste ouvert, comme une bouche. Celui-ci est-il ouvert ? » « Va jusqu'au bout de la ligne, même si tu en as déjà une. »",
+    "watch": "Prévoyez 10 minutes de jeu avec toute la classe et 15 à 20 minutes par groupe de six, la fiche en fin d'atelier. Dites aux enfants qu'une ligne vide existe : c'est une réponse, pas un oubli. Une lettre se retient mieux quand elle appartient à quelqu'un, le C de Camille. À noter pour chacun : les lettres qu'il nomme sans hésiter, à regarder de nouveau en février, puis en juin."
+   },
+   "routine": "Séance 1 : la lettre C part en promenade dans l'école. Appareil photo à la main, un groupe la cherche sur les portes, les affiches de la cantine, le calendrier, et rapporte ses trouvailles. Au tableau, on compare : grand C, petit c, c'est la même forme. Séance 2 : par deux, l'un pose un doigt sur la ligne et avance de lettre en lettre, l'autre dit « stop » quand la bonne passe dessous. L'enfant entoure ensuite seul. L'autre fiche cache des a dans six mots, en petit et en grand : on les entoure et on les compte. Les lettres rencontrées cette semaine vont dans une boîte que l'on rouvre avant la récréation."
+  },
+  "K:letter-case#capitales-et-minuscules": {
+   "title": "Capitales et minuscules vont ensemble",
+   "objective": "Les élèves associent la capitale et la minuscule d'une même lettre.",
+   "note": {
+    "mistake": "O, V et W se marient tout seuls. B et b, D et d, H et h se ressemblent si peu que l'enfant relie au hasard ce qui reste.",
+    "words": "« Elle a changé de costume, elle garde son nom. Dis-le pour les deux : D, d. » « Montre-moi d'abord celles que tu connais. »",
+    "watch": "On nomme les écritures par leur vrai nom : capitales, scripte, cursive. Le « i » a un point quand il est minuscule, cela aide. Ne demandez pas d'écrire en scripte : il se lit dans les livres, la main, elle, apprendra la cursive."
+   },
+   "routine": "Séance 1 : chaque enfant porte une lettre autour du cou, capitale rouge ou minuscule bleue. Une musique douce, on marche ; elle s'arrête, on rejoint sa moitié et l'on dit ensemble le nom de la lettre. B cherche b, et R a bien du mal à reconnaître r. Séance 2 : le jeu en ligne des capitales et des minuscules occupe un groupe sur la tablette pendant que vous suivez trois enfants à la table. Eux posent les lettres mobiles deux à deux avant de tirer les traits de la fiche. Les paires difficiles restent au mur, côte à côte, avec un prénom de la classe sous chacune."
+  },
+  "K:letter-case#trois-ecritures": {
+   "title": "Un mot, trois écritures : capitales, scripte, cursive",
+   "objective": "Les élèves reconnaissent un même mot écrit en capitales, en scripte et en cursive.",
+   "note": {
+    "mistake": "La première lettre suffit : il entoure « lune » pour « loup ». En cursive, les lettres se tiennent, il voit un dessin et ne sait plus où finit le l.",
+    "words": "« Ça commence bien comme loup. Regarde la fin du mot : est-ce que tu retrouves le p qui descend ? »",
+    "watch": "Écrivez au tableau devant eux, tous les jours : la cursive se comprend en la voyant naître. L'enfant déjà lecteur prend la fiche difficile, deux étiquettes à trouver pour un mot. Pour les e, f, r et s, mettez les trois formes sous ses yeux, il ne peut pas les deviner."
+   },
+   "routine": "Séance 1 : écrivez « loup » devant la classe en cursive, sans lever la main ; ouvrez un album, le voilà en scripte ; sur l'affiche, il est en capitales. Est-ce trois mots ou un seul ? On suit chaque lettre d'une écriture à l'autre avec des fils de laine. Séance 2 : jeu de cartes au tapis, trois cartes par prénom, une par écriture : on rassemble les familles. La fiche montre un mot en scripte et propose trois mots en cursive ; l'enfant regarde la première lettre, puis celle d'après. Le mot trouvé est montré sur la frise, lettre par lettre, à un camarade."
+  },
+  "K:beginning-sounds#nom-et-son-de-la-lettre": {
+   "title": "Le nom de la lettre et le bruit qu'elle fait",
+   "objective": "Les élèves disent le nom d'une lettre et le son qu'on entend quand on lit un mot où elle se trouve.",
+   "note": {
+    "mistake": "Il dit « le » ou « elle » pour le son, et lit « elle-a » devant la. Il pense aussi que « éléphant » commence par la lettre L, puisqu'il entend « elle ».",
+    "words": "« Son nom, c'est elle. Fais-moi son bruit, longtemps, sans rien derrière : lllll. »",
+    "watch": "Avec un son qui dure, l, m, s, f, l'oreille a le temps ; profitez-en. Une autre langue peut nommer la lettre autrement, dites que les deux noms existent. En juin, on vise le nom de toutes les lettres et le son de celles que l'on peut tenir ; p, t, k et leurs voisines peuvent attendre le CP."
+   },
+   "routine": "Séance 1 : « elle », c'est comme cela qu'elle s'appelle ; « lll », c'est ce qu'elle fait dans « lampe ». Un cochon s'appelle cochon et fait « groin » : les enfants comprennent très vite. On cherche au fond d'un sac ce qui commence par « lll » : une lampe, un lutin, une lanterne. Séance 2 : la lettre de la semaine, crayon en main ; on entoure les images qui chantent « lll » au début et l'on écarte tigre et renard. Le jeu en ligne des sons du début reprend la question avec d'autres lettres. Une affiche se remplit jusqu'au vendredi : tout ce que la classe a trouvé qui commence pareil."
+  },
+  "K:letter-formation#ecrire-en-capitales": {
+   "title": "J'écris en capitales, dans le bon sens",
+   "objective": "Les élèves tracent des lettres capitales en respectant le point de départ et l'ordre des traits.",
+   "note": {
+    "mistake": "Le L part du bas, le B se dessine en un seul tour, comme un huit. Beaucoup commencent là où finit la main, à droite.",
+    "words": "« En haut, je descends. Stop. Je vais vers la droite. » « Pour le B, un bâton d'abord, puis deux ventres. »",
+    "watch": "La capitale est l'écriture des premiers essais, elle ne prépare pas la main à la cursive : quelques lettres par séance, et de vrais mots dès que possible. Pour le gaucher, la feuille se pose un peu à gauche du corps, penchée vers la droite ; il tracera la barre du A de droite à gauche, c'est admis."
+   },
+   "routine": "Séance 1 : une lettre se construit : des bâtons et des demi-lunes de carton sont au milieu de la table. L, un grand, un petit ; A, deux grands penchés, un petit en travers. Puis on trace dans l'air : vous leur tournez le dos, le bras levé, pour que tous partent du même côté que vous. Séance 2 : l'« Atelier des lettres » montre l'ordre des traits, un enfant suit avec un doigt mouillé sur l'ardoise. À table, une première page avec A, B, C et D ; l'autre ne travaille qu'une seule lettre et peut attendre le lendemain. Chacun choisit sa plus belle lettre et la marque d'un point vert."
+  },
+  "K:letter-identification#b-d-p-q": {
+   "title": "b, d, p, q : de quel côté est le rond ?",
+   "objective": "Les élèves distinguent des lettres de même forme en regardant où est le rond et où va la barre.",
+   "note": {
+    "mistake": "b et d s'échangent, et un enfant sûr de lui à la première ligne se trompe à la quatrième. Rien d'inquiétant : jusqu'ici, un objet gardait son nom dans tous les sens.",
+    "words": "« Suis-la du doigt : la barre d'abord, elle monte ou elle descend ? Et le rond, où est-il ? »",
+    "watch": "Le mot dyslexie n'a pas sa place ici : confondre ces lettres est normal à cinq ans, et encore au CP. N'apprenez pas les quatre le même jour. En cursive, le geste les sépare bien mieux : b commence par une boucle, d par un rond."
+   },
+   "routine": "Séance 1 : une grande lettre en carton, un bâton et un rond, change de nom quand on la tourne. Une chaise reste une chaise même renversée, une lettre non : cette découverte mérite un silence. Debout, bras tendu en l'air ou vers le sol, on devient b, d, p ou q avec un cerceau tenu du bon côté, le dos tourné à ceux qui lisent, sinon la lettre se retourne. Séance 2 : au chevalet, vous cachez la lettre, vous découvrez d'abord la barre, puis le rond ; on nomme quand on est sûr. La fiche montre un modèle bleu par ligne, que l'on suit du doigt avant d'entourer. Une minute le lendemain, et le surlendemain."
+  },
+  "K:alphabet-order#la-frise-alphabetique": {
+   "title": "La frise alphabétique et la chanson de l'alphabet",
+   "objective": "Les élèves récitent l'alphabet en montrant chaque lettre et retrouvent une lettre grâce à ses voisines.",
+   "note": {
+    "mistake": "La chanson va plus vite que le doigt, qui arrive à P quand la voix dit T. Pour savoir ce qui vient après J, il repart toujours de A.",
+    "words": "« Pose ton doigt, et chante seulement quand il a avancé. » « Pas besoin de tout chanter : commence à G. »",
+    "watch": "Savoir réciter n'est pas connaître les lettres ; vérifiez en en montrant une au hasard. L'ordre alphabétique sert pour de bon : ranger les étiquettes de présence, trouver un livre. Pour les cases vides, acceptez la capitale. Celui qui a une autre écriture à la maison peut apporter son alphabet : combien de lettres a-t-il ?"
+   },
+   "routine": "Séance 1 : en chantant l'alphabet, un enfant marche le long de la frise posée au sol et met le pied sur chaque lettre. Trop vite, « elle-emme-enne » devient un seul mot : on ralentit. Le train des prénoms se forme ensuite, de A à Z, et chacun trouve son wagon. Séance 2 : une lettre a quitté la frise pendant la nuit. Laquelle ? Il suffit d'écouter celle d'avant et celle d'après. À table, un dessin apparaît quand on relie les points de a en t ; l'autre fiche a des cases vides, où l'on pose des lettres mobiles avant d'écrire, la frise sous les yeux."
+  },
+  "K:pre-writing-strokes#boucles-et-spirales": {
+   "title": "Boucles et spirales",
+   "objective": "Les élèves tracent des boucles qui avancent et des spirales qui tournent, sans lever le crayon.",
+   "note": {
+    "mistake": "Il tourne dans l'autre sens et ses boucles se couchent en arrière. La spirale devient une cible : des ronds fermés, posés les uns dans les autres.",
+    "words": "« Ton escargot n'a pas de porte : on ne peut pas entrer. Fais-le plutôt en une seule ligne, sans fermer. »",
+    "watch": "Pour la cursive, 15 minutes par groupe de six, toujours sous vos yeux, après 5 à 10 minutes de grands gestes ; mieux vaut quatre fois par semaine que longtemps. Le sens contraire des aiguilles d'une montre prépare c, a, o et d : c'est lui qu'il faut installer, chez le gaucher comme chez le droitier. Regardez faire, un tracé terminé ne dit pas par où il a commencé. Une grande feuille au sol aide celui dont le poignet reste raide."
+   },
+   "routine": "Séance 1 : l'escargot se dessine d'abord dehors, à la craie, assez grand pour qu'un enfant marche dedans du bord jusqu'au centre, puis ressorte. Avec une ficelle, on enroule des coquilles ; avec la main levée, on fait tourner un ruban toujours dans le même sens. Séance 2 : au tableau, vous tracez des boucles en parlant : « Je monte, je tourne, je redescends, je repars. » Les enfants suivent dans l'air, puis sur la première fiche, une ligne à la fois. L'escargot et la sucette de l'autre page se colorient après avoir été tracés ; ils peuvent attendre l'après-midi."
+  },
+  "K:cursive-letters#les-boucles-e-l": {
+   "title": "Les lettres à boucles : e, l",
+   "objective": "Les élèves tracent e et l en cursive d'un seul geste et respectent la différence de hauteur.",
+   "note": {
+    "mistake": "Le e part du haut et devient un c barré. Le l ne monte pas assez et l'on ne sait plus si c'est l'un ou l'autre.",
+    "words": "« Ton crayon part de la ligne, il monte en tournant et il redescend. Jusqu'où va celui-là ? Un e qui reste en bas ou un l qui monte ? »",
+    "watch": "Trois lettres bien commencées valent mieux que deux lignes. Pour un gaucher, tournez la feuille vers la droite et recopiez le modèle au bout de la ligne : sa main couvre celui de gauche. La lettre finit par un petit trait qui remonte, c'est lui qui attrapera la suivante."
+   },
+   "routine": "Séance 1 : on compare deux boucles de ruban collées au tableau, une petite, une grande : c'est le même voyage, l'une monte trois fois plus haut. Chacun les suit du doigt en disant le geste à voix haute, puis les refait dans la peinture épaisse, sur un plateau. Séance 2 : six enfants, un adulte, pas plus. Vous écrivez devant eux, ils regardent d'où part le crayon. Sur la fiche, on retrouve la lettre parmi les autres, on repasse, puis on écrit seul à partir de chaque point orange. Quand la ligne est finie, chacun entoure sa lettre la mieux réussie et explique pourquoi."
+  },
+  "K:cursive-letters#les-pointes-i-u-t": {
+   "title": "Les lettres à pointes : i, u, t",
+   "objective": "Les élèves tracent i, u et t en cursive : descendre droit, tourner en bas, remonter ; le point et la barre à la fin.",
+   "note": {
+    "mistake": "Il met le point ou la barre avant d'avoir fini la lettre, et l'élan se perd. Le u se referme en haut et ressemble à un a.",
+    "words": "« D'abord toute la lettre, son point après, comme la cerise sur le gâteau. » « Ton t dépasse la ligne du milieu, ton i s'y arrête. »",
+    "watch": "Le t français monte moins haut que le l : montrez les deux côte à côte. Un enfant gaucher trace la barre du t de droite à gauche ; ne corrigez pas, le résultat est le même. Si la main se crispe, on pose le crayon, on secoue, on reprend trois lettres."
+   },
+   "routine": "Séance 1 : debout, les bras deviennent un toboggan : je descends tout droit, je tourne en bas, je remonte un peu. Dans un bac de sable fin, le doigt fait un i, puis deux de suite sans quitter le sable : tiens, c'est un u ! Séance 2 : « Quel chapeau manque ? » Au tableau, un i sans point et un t sans barre attendent que quelqu'un les termine. Les élèves font ensuite les premières lignes de la fiche avec vous, la dernière seuls. On regarde les pointes : piquent-elles la ligne du milieu ? Un crayon bien taillé change tout, l'atelier commence donc par la taille."
+  },
+  "K:cursive-letters#les-rondes-c-a-o-d": {
+   "title": "Les lettres rondes : c, a, o, d",
+   "objective": "Les élèves tracent c, a, o et d en cursive en commençant en haut et en tournant vers la gauche.",
+   "note": {
+    "mistake": "Le rond est fermé d'abord, comme une bulle, puis la canne du a est collée à côté : deux gestes au lieu d'un. D'autres tournent dans le sens des aiguilles.",
+    "words": "« Ton crayon ne quitte pas la feuille : il fait le rond, il remonte, il redescend contre lui. »",
+    "watch": "Écrivez cette famille avec le même mot chaque jour, « je tourne vers la gauche » n'aide que ceux qui connaissent leur gauche ; un point vert suffit aux autres. Le d de cette page est droit et haut, sans boucle. Reprenez c avant tout le reste s'il n'est pas sûr."
+   },
+   "routine": "Séance 1 : une horloge de carton sans aiguilles ; le crayon part d'une heure et s'en va à l'envers, vers midi, puis neuf heures. C'est ainsi que naissent quatre lettres. En motricité, le ruban tourne dans ce sens-là et la classe dit : « Je pars, je tourne vers la fenêtre… » avec le repère de votre salle. Séance 2 : c d'abord, sans rien fermer. On ajoute de quoi en faire un a, puis un d plus grand ; o reste rond. La fiche en atelier dirigé se fait en deux fois, deux lettres par jour. Les enfants cherchent ensuite dans leur prénom écrit en cursive combien de rondes s'y cachent."
+  },
+  "K:cursive-letters#les-ponts-m-n-p": {
+   "title": "Les lettres à ponts : m, n, p",
+   "objective": "Les élèves tracent n, m et p en cursive en remontant par le même chemin avant chaque pont.",
+   "note": {
+    "mistake": "Trop de ponts : quatre pour m, trois pour n, la main prend de la vitesse. Ou bien le crayon se lève entre deux et les ponts se détachent.",
+    "words": "« Compte en écrivant : un, deux, stop. C'est un n. » « Remonte sur ton trait, comme sur une échelle. »",
+    "watch": "n et u s'inversent : même geste, l'un a la porte en bas, l'autre en haut. Le jambage du p doit passer sous la ligne, sinon tout le mot grimpe. Quand un enfant réussit m, écrivez « maman » avec lui le jour même : sa lettre sert à quelque chose."
+   },
+   "routine": "Séance 1 : la main saute comme une balle sur la table : un rebond, deux rebonds, trois. Sur une bande de papier, on trace en grand des ponts qui se tiennent, comme en début d'année ; deux ponts, c'est n, trois ponts, c'est m. Combien en ont Emma et Naïm ? Séance 2 : vous écrivez m en comptant tout haut, un enfant vérifie avec les doigts. La fiche fait passer de n à m, puis à p, qui descend dans la cave. Pour finir, un jeu : l'un écrit du doigt une lettre à ponts dans le dos de l'autre, qui la devine."
+  },
+  "K:cursive-joins#attacher-deux-lettres": {
+   "title": "J'attache deux lettres : ma, il, ou, lu",
+   "objective": "Les élèves écrivent deux lettres attachées en cursive, sans lever le crayon entre les deux.",
+   "note": {
+    "mistake": "Il écrit une lettre, lève, regarde, écrit la suivante : elles se frôlent sans se tenir. Après o, il redescend jusqu'à la ligne et le u se transforme.",
+    "words": "« Le o donne la main en haut, pas en bas. » « Regarde le modèle avant, pas pendant : ta main sait déjà. »",
+    "watch": "Dites l'enchaînement comme une seule phrase : « grande boucle, petite boucle ». L'enfant qui n'a pas encore les lettres sûres continue avec elles, l'attache viendra au CP, où l'on reprend tout. Dix minutes suffisent ; la main d'un enfant de cinq ans se fatigue vraiment."
+   },
+   "routine": "Séance 1 : deux enfants se donnent la main : l'un est l, l'autre e, et le bras de l'un touche déjà l'autre. En cursive, les lettres font pareil. Au tableau, vous écrivez « le » sans vous arrêter et la classe retient son souffle jusqu'au bout. On essaie au doigt, sur la table, les yeux fermés. Séance 2 : la fiche demande d'abord de retrouver « ma » puis « il » en cursive, ensuite d'écrire les paires. Vous circulez avec une seule question : où ton crayon s'est-il levé ? Une syllabe réussie se découpe et rejoint celle d'un voisin pour former un mot, vrai ou inventé."
+  },
+  "K:cursive-joins#mon-prenom-en-cursive": {
+   "title": "Mon prénom et mes premiers mots en cursive",
+   "objective": "Les élèves écrivent leur prénom en cursive en regardant le modèle, puis un mot court.",
+   "note": {
+    "mistake": "Il connaît son prénom en capitales et les mélange aux lettres attachées. Le point du i et la barre du t arrivent au milieu du mot, qui se casse en deux.",
+    "words": "« D'où part ton crayon ? Montre-moi. » « Va jusqu'au bout du mot, tu mettras le point après. »",
+    "watch": "La majuscule cursive est pour plus tard : un J ou un A d'imprimerie convient très bien. Maximilienne a quatre fois plus à écrire que Léo ; laissez-la s'arrêter à « Maxi » et finir demain. La vitesse n'entre jamais en compte. Au carnet : il écrit son prénom sans modèle."
+   },
+   "routine": "Séance 1 : écrivez le prénom de chacun devant lui, lentement, en disant ce que fait votre main ; c'est un moment à deux, pendant que les autres sont en ateliers avec l'ATSEM. L'enfant repasse avec le doigt et raconte le chemin à son tour. Séance 2 : le modèle est en haut de la fiche, il écrit dessous. Viennent après « lune », « moto », « ami » : on s'arrête au deuxième mot si la main est lasse. Ce prénom-là signera désormais les dessins, les cartes et le cahier. En juin, collez côte à côte le prénom de septembre et celui d'aujourd'hui, et laissez l'enfant commenter."
+  },
+  "K:beginning-sounds#le-meme-premier-son": {
+   "title": "Ça commence pareil : le même premier son",
+   "objective": "Les élèves disent si deux mots commencent par le même son.",
+   "note": {
+    "mistake": "Pour « cœur » et « clé », il répond non, puis regarde l'image et pense aux lettres. D'autres attendent la même syllabe entière et refusent lit et lion.",
+    "words": "« Juste le tout premier bruit : mmm. Est-ce que main le fait aussi ? » « On écoute avec les oreilles, les lettres se reposent. »",
+    "watch": "L'oreille se fatigue vite : 10 minutes au regroupement, 15 minutes avec six enfants, et la fiche seulement quand le jeu est compris. Dites les sons sans ajouter de « e » : « p », pas « peu ». Les prénoms sont le meilleur matériel : Chloé commence comme Karim, et Charlie comme Chahinez. Un enfant qui échoue ici reprend les syllabes pendant une semaine, rien n'est perdu."
+   },
+   "routine": "Séance 1 : vous parlez comme un disque qui ralentit : « mmmmoto ». On allonge le début de plusieurs mots, fff, sss, lll, et la bouche sent ce qu'elle fait. Une valise s'ouvre pour partir en « mmm » : la main y va, la moto aussi, la jupe reste sur le quai. Séance 2 : huit paires attendent sur la fiche. L'enfant dit les deux noms à son voisin, écoute le début, entoure la coche ou la croix. Quand une paire fait débat, on ferme les yeux et l'on redit. Le mot de passe de midi : un mot qui commence comme le prénom du chef de rang."
+  },
+  "K:beginning-sounds#l-ou-r": {
+   "title": "l ou r ? Écoute la différence",
+   "objective": "Les élèves entendent si un mot commence par l ou par r et entourent la lettre correspondante.",
+   "note": {
+    "mistake": "Le râteau devient un balai, la luge un traîneau, et la réponse change avec le nom. D'autres écoutent le milieu du mot : dans « radis », ils entendent le d et oublient le début.",
+    "words": "« Comment l'as-tu appelé ? Ici, on dit râteau. Garde le début : rrr… Et ta langue, où est-elle ? »",
+    "watch": "En japonais ou en coréen, l et r ne séparent pas les mots : un élève qui parle ces langues a besoin de sentir le geste avant d'entendre. Le r de votre région, roulé ou non, est un bon r. Repassez le L en haut de page sans insister, l'écoute est le vrai travail."
+   },
+   "routine": "Séance 1 : la langue touche derrière les dents pour « lll », elle se couche pour « rrr » et la gorge gratte comme un petit moteur. Deux coins de la salle, le lac et la route : vous dites « lune », tout le monde va au lac, « renard », tout le monde roule. Séance 2 : les images se rangent d'abord sous les deux lettres du tableau. Sur la fiche, l'enfant dit chaque nom, sent où se place sa langue, puis entoure l ou r. Avec les mêmes images, on invente une phrase remplie de l : « La lune luit sur le lit de Lila. »"
+  },
+  "K:digraphs-k#ou-ou-on": {
+   "title": "ou ou on ? Deux lettres pour un son",
+   "objective": "Les élèves distinguent « ou » et « on » dans des mots et remarquent que ces sons s'écrivent avec deux lettres.",
+   "note": {
+    "mistake": "Il voit o et u, et veut entendre « o… u ». Dans « mouton », les deux sons sont là, et c'est lui qui a raison de protester.",
+    "words": "« Tout seul, le o fait o. Avec le u, ils se mettent d'accord : ou. » « Pince ton nez. Est-ce que ça coince ? »",
+    "watch": "C'est une première rencontre ; lire « ou » dans les mots sera l'affaire du CP. Gardez pour un autre jour les mots comme mouton ou bouton, qui contiennent les deux. « On » manque dans plusieurs langues, l'espagnol ou l'arabe par exemple : laissez du temps à l'oreille."
+   },
+   "routine": "Séance 1 : le loup appelle « ouuu », les lèvres toutes rondes ; la cloche répond « dong », et l'on garde « on » en se pinçant le nez : le son se bouche. La classe se partage en loups et en cloches et chacun répond à son mot : poussin, avion, mouche, melon. Séance 2 : montrez « ou » et « on » écrits en grand : deux lettres se tiennent la main et ne font qu'un bruit. On relie ensuite les images de la fiche à l'un des deux. Dans la comptine de la semaine, un enfant lève une main au loup, l'autre à la cloche, dès qu'il les entend."
+  },
+  "K:say-close-sounds#a-ou-an-o-ou-on": {
+   "title": "a ou an, o ou on : le nez s'en mêle",
+   "objective": "Les élèves distinguent et prononcent a et an, o et on, dans des mots proches.",
+   "note": {
+    "mistake": "« Canard » part avec « gant » : il a entendu a suivi de n et les a collés. « Lampe » devient « lape » dans sa bouche.",
+    "words": "« Ca-nard. Je coupe : ca, et nard. Le nez parle dans ca ? » « Pince-toi le nez et dis lampe : ça bloque ! »",
+    "watch": "Dans le Midi, on entend un petit « n » après « an » : l'opposition reste la même, gardez votre accent. Pour l'enfant qui nasalise tout parce qu'il est enrhumé, remettez à la semaine suivante. À noter : la paire qu'il distingue, celle qui attend encore."
+   },
+   "routine": "Séance 1 : un petit miroir froid juste sous les narines, on dit « a », puis « an » : cette fois, la buée arrive. Le nez a travaillé ! « Chat, chant », « beau, bon » : la classe dit les paires en se touchant l'aile du nez. Séance 2 : par six, deux boîtes, l'une avec un chat, l'autre avec un gant. Vous dites « serpent », l'enfant le répète, cherche si le nez parle et choisit. La fiche s'appuie sur ces deux images. Une autre fois, le vélo et le ballon remplacent le chat et le gant. Dans le rang, chacun souffle à son voisin un mot qui rime avec « blanc »."
+  },
+  "K:sound-position#je-l-entends-dans-le-mot": {
+   "title": "Je l'entends, je ne l'entends pas",
+   "objective": "Les élèves cherchent un son dans un mot entier et ne s'arrêtent pas au début.",
+   "note": {
+    "mistake": "Il répond d'après la première syllabe : « clé ? non, ça commence par k ». Pour « brocoli », il trouve enfin le l en ajoutant une syllabe : « broco-lili ».",
+    "words": "« Le début ne suffit pas. Promène-toi dans le mot : bro… co… li. Il était où ? »",
+    "watch": "Un l muet ne compte pas : « fusil » n'a rien à faire dans ce jeu, l'oreille décide. Évitez « feuille » et « fille ». Un enfant qui dit toujours « oui » se protège : donnez-lui le rôle de celui qui pose la question, vous verrez ce qu'il entend."
+   },
+   "routine": "Séance 1 : le son « lll » joue à cache-cache. Il n'est pas toujours à la porte : dans « vélo », il s'est glissé au milieu, dans « bol », tout au fond. Chacun a un carton vert et un rouge ; vous dites « robe », les cartons se lèvent ensemble. Séance 2 : annoncez la règle du jour : sur la fiche, quatre images cachent un l, et aucune au début. On répète le mot très lentement, comme un escargot, en se demandant à chaque syllabe s'il est là. Les plus rapides cherchent dans la classe d'autres mots où il se cache, et les dictent à l'adulte."
+  },
+  "K:push-the-sounds#fusionner-avec-des-jetons": {
+   "title": "Je colle les sons : ch… a, chat !",
+   "objective": "Les élèves entendent des sons dits l'un après l'autre et reconnaissent le mot ; ils situent un son au début ou à la fin.",
+   "note": {
+    "mistake": "« lll, ou… lune ! » Il devine à partir du premier son. Dans « seau », il cherche la lettre e et ne comprend plus rien.",
+    "words": "« Je rapproche : lll… ou, ll-ou, lou… Dis-le plus vite. » « On écoute les sons, on ne pense pas aux lettres. »",
+    "watch": "Commencez par des sons que l'on peut tenir ; « t… é », thé, viendra après « f… ée ». Deux sons d'abord, trois quand c'est solide. Le robot plaît aux enfants qui parlent peu : la voix bizarre n'est pas la leur, ils osent. Trois minutes par jour, jusqu'aux grandes vacances."
+   },
+   "routine": "Séance 1 : un robot parle, un son à la fois : « lll… ou ». Que veut-il ? Un loup ! Il demande « f… eu », puis « m… ain ». Deux jetons glissent sur la table et se touchent quand le mot est trouvé. Un enfant devient robot et choisit sa demande dans une boîte d'images. Séance 2 : une petite locomotive et un petit wagon devant chacun : où se cache le son, à l'avant ou à l'arrière ? On le dit, on pose le doigt, puis on colorie le rond de la bonne colonne. Au moment des manteaux, le robot appelle par le premier son : tous les « mmm » vont s'habiller."
+  },
+  "K:sound-position#debut-milieu-fin": {
+   "title": "Au début, au milieu ou à la fin du mot ?",
+   "objective": "Les élèves disent si un son est au début, au milieu ou à la fin d'un mot, puis retrouvent la lettre à cette place.",
+   "note": {
+    "mistake": "Tout ce qui n'est pas au début est « à la fin ». Dans « éléphant », il montre le début, puisque le mot commence par « él ».",
+    "words": "« Est-ce la toute première chose que tu dis ? Avant lll, il y a é. Alors il est où ? »",
+    "watch": "Début, milieu, fin sont des mots difficiles en eux-mêmes : dites-les aussi pour la file, pour l'histoire, pour la journée. Ne choisissez que des mots où le son paraît une seule fois. Si la case du milieu résiste, restez à deux places et rouvrez la troisième en juin."
+   },
+   "routine": "Séance 1 : trois cerceaux, trois places : la tête, le ventre, la queue du mot. Vous dites « loup » en étirant tout, un enfant saute dans le cerceau où il entend « lll ». Pour « bocal », il court à l'autre bout. L'activité « Boîtes à sons » rejoue la scène sur la tablette. Séance 2 : les mots de la fiche sont écrits ; on les dit d'abord, on décide à l'oreille, et la lettre confirme : dans « téléphone », le l est bien au milieu. On colorie la case. Celui qui hésite glisse un doigt le long d'un ruban pendant qu'il dit le mot, début à gauche, fin à droite."
+  },
+  "K:segment-phonemes#un-point-par-son": {
+   "title": "Un point par son : je découpe le mot",
+   "objective": "Les élèves découpent un mot court en sons et marquent un point pour chacun.",
+   "note": {
+    "mistake": "Il revient aux syllabes : « ba-teau, deux ! » Dans « train », t et r ne font qu'un jeton, et c'est l'erreur la plus répandue.",
+    "words": "« Ça, ce sont les syllabes. Ouvre la première : b… et encore ? » « Dis-le au ralenti, ta bouche change combien de fois ? »",
+    "watch": "C'est le plus difficile de l'année et tous n'y arriveront pas en juin : la réussite, c'est deux ou trois sons, dits avec vous. Les mots de deux sons, seau, lit, riz, d'abord. Selon l'accent, « table » ou « robe » a un son de plus : validez ce que vous entendez."
+   },
+   "routine": "Séance 1 : l'outil « Boîtes à sons » est projeté : pour « lit », deux cases ; un jeton monte quand on dit « lll », un autre quand on dit « i ». Avec les doigts maintenant : pouce, index, et l'on referme la main pour redire le mot entier. Séance 2 : l'enfant étire chaque mot de la fiche, pose ses jetons, les échange contre des points dans la longue case, compte, écrit le nombre. Vous restez près de lui pour les deux premiers. « Train » étonne la table : cinq lettres quand vous l'écrivez, trois sons à l'oreille. Le mot le plus court du jour gagne une place au tableau."
+  },
+  "K:tell-an-experience#je-raconte": {
+   "title": "Je raconte ce que j'ai vécu : où, quand, quoi",
+   "objective": "Les élèves racontent un moment vécu à quelqu'un qui n'y était pas, en disant qui, où et ce qui s'est passé.",
+   "note": {
+    "mistake": "« On a été là-bas et il est tombé. » Lui sait de qui il parle, nous non. Souvent aussi, tout arrive en même temps, sans début.",
+    "words": "« Je n'étais pas avec vous : c'est qui, il ? C'est où, là-bas ? » « Donne-nous envie : qu'est-ce qui t'a surpris ? »",
+    "watch": "Un quart d'heure avec toute la classe, c'est deux ou trois récits ; les autres parlent en atelier, à six, pendant 15 à 20 minutes, avant la fiche. Proposez toujours un souvenir de classe : celui qui n'a pas de vacances à raconter a autant à dire. Ne demandez pas « qu'as-tu fait dimanche ? » à tout le monde. Un enfant qui apprend le français raconte avec les photos, une image, un mot, et vous reliez."
+   },
+   "routine": "Séance 1 : partez de ce que la classe a vécu : la visite de la caserne, le gâteau trop cuit, l'oiseau entré dans la salle. Trois photos au tableau, un volontaire raconte à la mascotte qui dormait dans l'armoire ; elle pose des questions, car elle n'a rien vu. Séance 2 : vous lisez les récits de Léa et de Malo, et la fiche demande où, quoi, et ce que chacun a ressenti. Trois élèves racontent ensuite un moment à eux, avec un objet ou un dessin apporté. Les autres posent deux questions, et le conteur s'explique mieux. Ce qui a été dit s'écrit en une phrase, sous le dessin."
+  },
+  "K:say-what-i-did#avant-pendant-apres": {
+   "title": "Je vais faire, je fais, j'ai fait",
+   "objective": "Les élèves disent ce qu'ils vont faire, ce qu'ils font et ce qu'ils ont fait, avec le verbe qui convient.",
+   "note": {
+    "mistake": "« J'ai prendu », « je vais peindu » : il fabrique la règle, c'est bon signe. Plus gênant, le présent sert à tout : « Je fais un dessin », alors qu'il est affiché depuis hier.",
+    "words": "« Tu as pris la colle, et qu'as-tu fait ensuite ? » Redites la forme juste dans votre question, sans la souligner.",
+    "watch": "Posez la question du milieu pendant qu'il travaille, accroupi à sa hauteur, puis taisez-vous et attendez. Dans plusieurs langues, le verbe ne change pas avec le temps : photo et geste vers l'arrière ou vers l'avant aident plus qu'une explication."
+   },
+   "routine": "Séance 1 : on sème des haricots, et l'on parle à chaque pas. Le pot est vide : « Je vais planter. » Les mains sont dans la terre : « Je plante. » La graine est couverte : « J'ai planté. » Un appareil photo garde les trois moments. Séance 2 : les photos sont au tableau ; vous dites une phrase, les enfants cherchent laquelle va avec. La fiche joue le même jeu avec quatre activités : on entoure, puis on dit les phrases manquantes. Chaque atelier de la semaine s'ouvre alors par « Que vas-tu faire ? » et se ferme par « Qu'as-tu fait ? »"
+  },
+  "K:say-when#hier-aujourd-hui-demain": {
+   "title": "Hier, aujourd'hui, demain : j'écoute le verbe",
+   "objective": "Les élèves comprennent, au verbe entendu, si une action est faite, en cours ou à venir, et le disent à leur tour.",
+   "note": {
+    "mistake": "« Hier, on va aller à la piscine. » Hier veut dire pour lui « pas maintenant ». Il répond aussi d'après l'image, qui est la même pour tous les jours.",
+    "words": "« Est-ce que c'est déjà fait ? Alors : hier, elle a… » « Écoute : elle va sauter. Elle a sauté ? »",
+    "watch": "« Demain, je vais courir » et « demain, je courrai » se valent. Le temps se construit lentement ; à cinq ans, dire « avant-hier » pour « le mois dernier » n'est pas une faute grave. Notez ce que l'enfant dit spontanément dans la cour, c'est là que l'on voit ce qui est acquis."
+   },
+   "routine": "Séance 1 : devant le calendrier de la classe, trois chaises : hier, aujourd'hui, demain. On s'assoit sur la bonne pour parler : « Hier, nous avons peint. » « Demain, nous irons à la bibliothèque. » L'erreur fait rire : « Demain, j'ai mangé des pâtes. » Séance 2 : une image, trois phrases possibles : seul le verbe change. Vous lisez sans dire le jour, et l'enfant colorie sa colonne, puis redit la phrase complète. Au fil de la semaine, le responsable du calendrier annonce chaque matin une chose faite et une chose à faire, et la classe dit si c'était bien vrai."
+  },
+  "K:say-who#il-elle-ils-elles": {
+   "title": "Il, elle, ils, elles : de qui parle-t-on ?",
+   "objective": "Les élèves comprennent et emploient il, elle, ils et elles, et accordent le verbe qu'on entend changer.",
+   "note": {
+    "mistake": "« Ils sontaient », « elles boit », ou « il » pour tout le monde. À l'oreille, il joue et ils jouent sont pareils : ne posez pas la question sur ce verbe.",
+    "words": "« Elles boivent, toutes les deux. Et elle, toute seule ? » « Tu dis il : tu parles de Malo ou de Jade ? »",
+    "watch": "Une fille et un garçon ensemble, on dit « ils ». Le turc et le finnois n'ont qu'un seul mot pour il et elle : un enfant qui parle l'une de ces langues confond longtemps, sans rien ignorer de la personne. Reformulez, n'arrêtez pas son récit."
+   },
+   "routine": "Séance 1 : à la fenêtre du castelet, une marionnette dort, puis deux. « Il dort. » « Ils dorment. » La classe raconte ce qu'elle voit, vous ne dites rien. On ajoute une fille, on enlève un garçon, la phrase doit suivre. Séance 2 : écoutez d'abord le verbe : « boit », « boivent ». Pour chaque ligne de la fiche, quatre images presque pareilles : un seul enfant ou deux, des filles ou des garçons ? On entoure, puis on parle des autres images. La même question sert pour l'album du jour : dans cette page, « elle », c'est qui ?"
+  },
+  "K:articles#le-ou-la": {
+   "title": "Le ou la ? Le petit mot devant",
+   "objective": "Les élèves emploient le bon article devant un nom connu et apprennent chaque mot nouveau avec le sien.",
+   "note": {
+    "mistake": "« Le chauve-souris », « la l'avion ». Il met « le » partout, ou choisit d'après la chose : une moto serait « le », parce que c'est son frère qui en rêve.",
+    "words": "« On dit une moto rouge, donc la moto. » « Tu as dit le girafe, moi je dis la girafe. Donne à manger à la girafe. »",
+    "watch": "Aucune règle à trouver : la mouette et le pivert sont tous deux des oiseaux. Un mot peut être féminin en français et masculin en arabe ou en espagnol ; l'enfant n'a pas oublié, il compare. Affichez toujours les mots avec leur article et une couleur pour chacun."
+   },
+   "routine": "Séance 1 : deux valises, l'une pour « le », l'autre pour « la ». Un objet sort du sac : une cuillère ? la cuillère ! Une phrase ne suffit pas : « Je mets la cuillère dans la valise. » L'éponge arrive et ne veut aller nulle part, « l'éponge » cache son secret ; « une éponge » le révèle. Séance 2 : la première fiche montre six animaux : on dit le nom à voix haute, on essaie les deux et l'on écoute lequel va ; vous redites le bon avec le nom. Les huit cartes de l'autre page se découpent pour jouer au marchand : « Je voudrais le voilier, s'il vous plaît. » Sans l'article, pas de voilier."
+  },
+  "K:describe-and-say-more#devinettes": {
+   "title": "Devinettes : je décris, les autres devinent",
+   "objective": "Les élèves décrivent une chose avec plusieurs indices précis et retrouvent celle que décrit un camarade.",
+   "note": {
+    "mistake": "Il répond au premier indice : « Je saute et je nage ? Un poisson ! » Quand il décrit, il donne le nom tout de suite, ou dit seulement « c'est beau ».",
+    "words": "« Garde ta réponse dans ta bouche fermée, écoute encore. » « Beau comment ? Rond, lisse, brillant ? Où l'as-tu vu ? »",
+    "watch": "Une petite carte aide à penser à tout : un œil, une main, un point d'interrogation pour « à quoi ça sert ». Une autre réponse qui va avec tous les indices est juste. L'enfant qui parle peu décrit en touchant : dur, froid, pointu, trois mots font une devinette."
+   },
+   "routine": "Séance 1 : un objet se cache dans une chaussette. Une main dedans, l'enfant décrit sans nommer : à quoi ça ressemble, à quoi ça sert, de quoi c'est fait. Les autres attendent trois indices avant de lever le doigt. Séance 2 : lisez la devinette en entier, puis un indice à la fois : quelle image peut-on éliminer ? À la fin de la ligne, une seule résiste. Chacun prépare enfin sa propre devinette avec un dessin secret et la pose à un adulte de l'école, à la cuisinière ou au gardien. Les meilleures deviennent un livre à rabats."
+  },
+  "K:make-the-sentence-longer#j-allonge-ma-phrase": {
+   "title": "J'allonge ma phrase : parce que, pour, quand",
+   "objective": "Les élèves prolongent une phrase avec « parce que », « pour » ou « quand » et une suite qui a du sens.",
+   "note": {
+    "mistake": "« Parce que » tout court, puis plus rien. Ou les raisons se renversent : « Il neige parce que Malo met ses gants. »",
+    "words": "« Parce que… Je t'écoute, prends ton temps. » « Il met ses gants pour quoi faire ? Et quand les met-il ? »",
+    "watch": "Demandez « pourquoi » dans la vie vraie, mais pas pour un reproche : « Pourquoi as-tu renversé l'eau ? » ferme la bouche. Offrez des débuts tout prêts à celui qui ne se lance pas. À noter mot pour mot : la phrase la plus longue que vous avez entendue de lui."
+   },
+   "routine": "Séance 1 : une phrase commence, courte comme une chenille : « Le chien aboie. » Un anneau de papier par morceau ajouté : quand ? parce que quoi ? La chenille s'allonge autour de la salle et l'on relit tout d'un seul souffle. Séance 2 : dans la fiche, le début est donné et trois images proposent une suite. Léa allume la lampe quand… le chien aboie ? Une seule tient debout, et l'on dit la phrase entière avant d'entourer. Terminez à l'envers, avec la suite la plus bête possible : la classe se tord de rire et sait expliquer pourquoi ça ne va pas."
+  },
+  "K:tale-characters#portraits-de-personnages": {
+   "title": "Le loup, la sorcière, l'ogre : portraits de personnages",
+   "objective": "Les élèves reconnaissent les personnages des contes à leurs objets, à leur lieu et à leur caractère, et en font le portrait.",
+   "note": {
+    "mistake": "« Il est méchant » et le portrait est fini. Un autre refuse que la princesse répare un toit ou qu'un loup soit gentil : dans son livre, c'était différent.",
+    "words": "« Méchant, qu'est-ce qu'il fait ? Où habite-t-il ? À quoi le reconnais-tu, de dos ? »",
+    "watch": "Le conte et les questions prennent 15 minutes au regroupement ; la fiche attend l'atelier, 15 à 20 minutes à six. L'ogre ou le loup peuvent faire peur : laissez le livre à portée de main, l'enfant qui a peur le rouvrira quand il l'aura décidé. Chaque famille a ses personnages, Nasreddine, Leuk le lièvre, Baba Yaga ; demandez qui faisait frissonner les grands-parents."
+   },
+   "routine": "Séance 1 : une malle est arrivée. Dedans, un balai, une baguette, une paire d'énormes bottes, un peu de paille. À qui tout cela peut-il bien appartenir ? On ressort les contes lus depuis septembre et l'on cherche la preuve dans les images. Séance 2 : un objet par ligne, trois personnages en face : la fiche est une enquête. L'enfant entoure et raconte ce que le personnage en fait. Une grande silhouette attend au mur : cette semaine le loup, avec les mots qui lui vont, rusé, affamé, gris, et ceux que la classe invente. La semaine suivante, à la sorcière."
+  },
+  "K:predict-and-find-clues#que-va-t-il-se-passer": {
+   "title": "Que va-t-il se passer ? Je cherche des indices",
+   "objective": "Les élèves imaginent la suite d'une histoire en s'appuyant sur des indices entendus ou vus.",
+   "note": {
+    "mistake": "Il dit ce qu'il aimerait : « Il y a un dinosaure qui arrive. » L'histoire n'en avait rien laissé voir. Ou il connaît déjà le livre et raconte la fin.",
+    "words": "« Ça pourrait être drôle ! Quel mot de l'histoire te fait penser à lui ? » « Toi qui connais la fin, aide-nous : où était l'indice ? »",
+    "watch": "Une suite inattendue mais bien défendue est bonne, même si la fiche en entoure une autre. Laissez quelques secondes de silence avant la première réponse : d'autres mains se lèvent. L'enfant qui dessine sa suite au lieu de la dire a répondu."
+   },
+   "routine": "Séance 1 : l'album s'arrête au bord d'une page, juste avant. Qu'est-ce qui va arriver ? Chaque idée reçoit une question : qu'est-ce qui te le fait dire ? Vous notez trois idées au tableau, puis l'on tourne la page. Avoir deviné juste compte moins que d'avoir trouvé un indice. Séance 2 : les enfants deviennent détectives, une loupe de carton par groupe. Lisez le début, « les volets sont fermés, on chuchote, il y a six bougies » ; on lève la loupe à chaque indice, on entoure la suite. L'après-midi, un élève commence une histoire et le voisin l'achève."
+  },
+  "K:retell-beginning-middle-end#je-raconte-le-conte": {
+   "title": "Je raconte « Les Trois Petits Cochons »",
+   "objective": "Les élèves racontent un conte connu dans l'ordre, du début à la fin, avec leurs mots et quelques phrases du conte.",
+   "note": {
+    "mistake": "Il commence par le loup, son moment préféré, et la maison de paille tombe avant d'avoir été construite. Les cochons se retrouvent tous chez le troisième sans que l'on sache comment.",
+    "words": "« Attends, moi je ne sais pas encore qui sont ces cochons. Que faisaient-ils au tout début ? »",
+    "watch": "L'histoire en ligne est écrite pour le CP : à quatre ou cinq autour de vous, vous lisez la consigne à voix haute. Raconter ne veut pas dire réciter. Laissez les objets : ils retiennent l'ordre à la place de la mémoire. Un élève allophone tient d'abord le refrain et le souffle du loup, puis une scène. Écoutez-en trois par jour, pas vingt-cinq à la suite."
+   },
+   "routine": "Séance 1 : trois jours de suite, vous racontez sans livre, avec de la paille, des bâtonnets et une brique. Les enfants soufflent, frappent à la porte, disent « Non, non, non ! » ; au troisième jour, ce sont eux qui déplacent les cochons. Séance 2 : les quatre images de la fiche se rangent d'abord par la parole, puis avec les numéros. Un paravent, un tabouret de conteur, une lampe : chacun s'y installe quand il est prêt, et raconte à quatre copains. En ligne, l'histoire de Pip se remet elle aussi en ordre. Enregistrez, réécoutez : l'enfant entend ce qu'il a oublié."
+  },
+  "K:characters-in-a-play#theatre-de-marottes": {
+   "title": "Je joue le conte avec des marottes",
+   "objective": "Les élèves reconnaissent qui parle, prêtent leur voix à un personnage et jouent une courte scène à plusieurs.",
+   "note": {
+    "mistake": "La marotte se balance et personne ne parle, ou tout le monde parle à la fois. L'acteur raconte : « il dit qu'il va souffler », au lieu de souffler.",
+    "words": "« Tu es le loup, maintenant. Dis-le-lui, à lui, à travers la porte. »",
+    "watch": "Un enfant qui ne parle pas en classe parle parfois derrière un castelet, parce qu'on regarde la marotte et pas lui ; n'en faites pas un événement. Deux loups peuvent jouer ensemble. Pour les bruits, la paille qui vole ou la marmite, il faut aussi des artistes."
+   },
+   "routine": "Séance 1 : quelle voix a le loup quand il a faim, et quand il veut se faire passer pour un ami ? On essaie, à plusieurs puis seul. Chacun fabrique ensuite sa marotte : un dessin, un bâtonnet à bout rond, un peu de colle. Séance 2 : lisez les répliques de la fiche sans changer de ton ; qui a bien pu dire cela ? L'enfant colorie, puis la redit comme il l'entend. Une table renversée sert de castelet, quatre acteurs passent, le public souffle avec le loup. La représentation du vendredi se joue devant les moyens, sans texte appris."
+  },
+  "K:compare-two-stories#comparer-deux-contes": {
+   "title": "Deux contes avec un loup : pareil, pas pareil",
+   "objective": "Les élèves comparent deux contes et disent ce qui est dans l'un, dans l'autre ou dans les deux.",
+   "note": {
+    "mistake": "« C'est pareil, il y a un loup. » La comparaison s'arrête là. D'autres mélangent tout et mettent la galette chez les chevreaux.",
+    "words": "« Le loup trompe tout le monde les deux fois. Comment s'y prend-il ici ? Et là ? » « Qu'est-ce qui n'arrive que dans celui-ci ? »",
+    "watch": "Séparez les deux lectures d'au moins une nuit. Le conte de Perrault finit mal, celui des Grimm envoie un chasseur ; la fiche a choisi le chasseur, prévenez si votre album est différent. Des images des deux contes, posées sur la table, soulagent la mémoire."
+   },
+   "routine": "Séance 1 : lundi « Le Petit Chaperon rouge », mardi « Le Loup et les sept chevreaux ». Posez deux grands cerceaux qui se croisent, un par conte. Le panier, l'horloge, la farine, le loup : où vont-ils ? Le loup tombe dans la partie commune, et la discussion commence : est-ce le même ? Séance 2 : cinq images reprennent la question sur la fiche, avec trois colonnes ; pour « les deux », l'enfant raconte les deux moments. À l'écran, Willow compare deux autres histoires. Votez pour le loup le plus malin et vous écrivez la raison sous leur dictée."
+  },
+  "K:same-tale-two-languages#la-meme-histoire-en-deux-langues": {
+   "title": "La même histoire en deux langues",
+   "objective": "Les élèves écoutent un conte connu dans une autre langue, le suivent grâce à ce qu'ils savent et y repèrent des mots.",
+   "note": {
+    "mistake": "« Je comprends rien », et l'écoute s'éteint au bout d'une minute. D'autres rient des sons nouveaux ; ce rire peut blesser celui dont c'est la langue.",
+    "words": "« Tu n'as pas besoin de tous les mots. Qui vient d'arriver, à ton avis ? » « Rose, rose : en anglais et en français, tu entends ? »",
+    "watch": "La page se vit dans la langue que vous voulez : gardez les images et demandez les mots à la famille. L'élève qui parle cette langue peut être fier ou gêné, demandez-lui avant, en privé. Pour préparer l'anglais, écoutez la prononciation dans un dictionnaire en ligne."
+   },
+   "routine": "Séance 1 : un parent, une collègue ou un enregistrement raconte un conte que la classe sait déjà par cœur, dans sa langue. Personne ne traduit. Où en est-on ? Le souffle du loup et le « toc toc toc » suffisent, et les enfants déplacent les marottes au bon moment. Séance 2 : cinq mots d'anglais avec leur image : « wolf », « flower », « forest »… on les dit, on les joue, on entoure ceux que l'on entend. Puis on pose les deux mots côte à côte : lesquels se ressemblent ? Le conte a désormais deux titres sur sa couverture."
+  },
+  "K:story-reminds-me-of#cette-histoire-me-rappelle": {
+   "title": "Cette histoire me rappelle…",
+   "objective": "Les élèves relient une histoire à un souvenir ou à un autre livre et disent ce qui se ressemble.",
+   "note": {
+    "mistake": "Un seul mot fait le lien : « Il y a un roi. Moi, j'ai mangé la galette des rois. » D'autres mélangent le souvenir et le livre : « Moi aussi, je suis allé chez le loup. »",
+    "words": "« Le roi s'ennuyait avec tous ses jouets. Est-ce que cela t'est arrivé, à toi ? » « C'était pour de vrai ou dans une histoire ? »",
+    "watch": "« Rien » est une réponse : proposez alors un autre livre de la classe. Un souvenir triste peut venir ; accueillez-le en une phrase et reparlez-en à deux, plus tard. Écrivez au dos du dessin les mots exacts de l'enfant, le carnet de suivi les attend."
+   },
+   "routine": "Séance 1 : lisez « Le roi qui s'ennuyait », puis sortez de votre poche un simple bout de ficelle. Qu'est-ce qu'on peut en faire ? On joue d'abord. Ensuite seulement : et toi, à quoi cette histoire te fait-elle penser ? Vous donnez l'exemple avec un souvenir à vous. Séance 2 : quatre enfants de papier parlent sur la fiche : est-ce leur vie ou un livre ? On colorie, puis on dessine dans le cadre. Les dessins partent en voyage au coin bibliothèque, chacun glissé dans l'album qu'il a réveillé, et on les découvre en ouvrant le livre."
+  },
+  "K:print-around-us#les-ecrits-autour-de-nous": {
+   "title": "Les écrits autour de nous : à quoi servent-ils ?",
+   "objective": "Les élèves repèrent des écrits du quotidien et disent à qui et à quoi ils servent.",
+   "note": {
+    "mistake": "Il dit ce que c'est, « un panneau », sans dire à quoi il sert. Une croix verte veut dire « docteur » pour lui, et l'arrêt de bus est « là où il y a des gens ».",
+    "words": "« Si tu ne savais pas lire du tout, comment trouverais-tu la sortie ? » « Qui a besoin de cet écrit ? »",
+    "watch": "Hors de la sortie, comptez 10 à 15 minutes au regroupement et 15 à 20 minutes en atelier de six ; on trie de vrais écrits avant d'ouvrir la fiche. Prévenez les accompagnateurs : la main du côté du mur, un arrêt loin du bord pour photographier. Des boîtes et des journaux écrits dans d'autres langues ont leur place dans la collection : on devine très bien qu'il s'agit de thé ou de riz."
+   },
+   "routine": "Séance 1 : une promenade dans la rue ou dans l'école, gilets jaunes et carnet en main. Tout ce qui est écrit se photographie : la plaque de la rue, la porte des toilettes, le menu, la bouche d'incendie. De retour, chaque photo reçoit une phrase : « Ça sert à… » Séance 2 : que se passerait-il si toutes les enseignes disparaissaient cette nuit ? On ne saurait plus où acheter le pain. Sur la fiche, vous lisez une situation, l'enfant cherche l'écrit qui aide et montre ce qui l'a guidé, une couleur, un dessin, une lettre. Un panneau manque dans la classe : lequel ? On l'invente."
+  },
+  "K:class-tools#les-outils-de-la-classe": {
+   "title": "Les outils de la classe : où trouver la réponse ?",
+   "objective": "Les élèves savent quel affichage consulter pour répondre à une question ou écrire un mot.",
+   "note": {
+    "mistake": "Il demande à l'adulte sans lever les yeux, ou cherche le mot « lundi » sur la frise des lettres, parce qu'il y a des lettres dessus.",
+    "words": "« Tu veux savoir qui balaie : est-ce qu'on le lit sur le calendrier ou sur le tableau des services ? »",
+    "watch": "Accrochez les outils à la hauteur des yeux d'un enfant, et peu à la fois. Un sous-main avec la frise et les mots utiles rend le même service à celui qui voit mal de loin ou qui perd le fil en se déplaçant. Félicitez le regard vers le mur, même quand la réponse est fausse."
+   },
+   "routine": "Séance 1 : ce matin, à chaque question, vous répondez la même chose : « Où peux-tu le trouver ? » Quel jour sommes-nous, qui arrose les plantes, comment s'écrit « maman » : on se lève et l'on va voir. La classe fait la liste de ses murs qui parlent. Séance 2 : la fiche pose quatre questions et montre des affichages en réduction ; on entoure, puis on court vérifier sur le vrai. Deux enfants deviennent guides et font visiter la classe à des élèves de moyenne section. Un affichage que personne n'a consulté depuis un mois descend du mur."
+  },
+  "K:types-of-texts#album-poesie-documentaire": {
+   "title": "Une histoire, une poésie ou un documentaire ?",
+   "objective": "Les élèves reconnaissent à l'écoute si un texte raconte, chante ou explique, et justifient leur réponse.",
+   "note": {
+    "mistake": "Il classe d'après l'animal : un escargot, donc un documentaire. Ou tout ce qui est écrit dans un livre devient « une histoire ».",
+    "words": "« Est-ce qu'une fourmi porte un petit sac pour de vrai ? » « Tu as entendu ces deux bouts qui sonnent pareil ? Ça chante. »",
+    "watch": "Une question se pose avec chacun : pourquoi ouvre-t-on ce livre ? Pour rêver, pour savoir, pour jouer avec les mots. L'escargot retourne au jardin le soir même et l'on se lave les mains. L'enfant peu parleur choisit le geste, il a tout dit."
+   },
+   "routine": "Séance 1 : une semaine avec l'escargot : lundi une poésie, mardi une histoire, jeudi un documentaire, vendredi un vrai, dans un bocal au couvercle percé. Qu'est-ce que chacun nous a apporté ? On a ri, on a rêvé, on sait qu'il a des tentacules. Séance 2 : fermez les yeux et écoutez l'extrait : raconter, chanter, expliquer, un geste pour chacun. Puis vient la fiche, un rond par extrait. L'après-midi, on range un rayon de la bibliothèque : trois caisses, trois étiquettes faites par les enfants, et l'on peut discuter longtemps du livre qui va dans deux."
+  },
+  "K:text-layouts#reconnaitre-a-la-mise-en-page": {
+   "title": "Lettre, recette, conte : je les reconnais à leur forme",
+   "objective": "Les élèves reconnaissent un écrit à sa présentation, sans le lire, et montrent ce qui les a aidés.",
+   "note": {
+    "mistake": "Il se fie à l'image : un gâteau sur la page, donc une recette, alors que c'est une affiche de fête. Et « lettre » veut dire a ou b, pas ce que l'on poste.",
+    "words": "« Le mot lettre a deux vies : la lettre A, et la lettre à Mamie. » « Plisse les yeux : ça monte en colonne ou ça va jusqu'au bord ? »",
+    "watch": "Cachez les données privées : pas de facture ni d'ordonnance vraie dans la corbeille. Un message de téléphone est un écrit comme les autres, les enfants le connaissent mieux que la lettre. À noter : deux types d'écrits reconnus, avec l'indice que l'enfant a donné."
+   },
+   "routine": "Séance 1 : une corbeille à papier renversée au milieu du tapis : journal, ticket, recette, carte postale, page de conte, notice. On fait des tas et l'on nomme chaque tas. Posez ensuite un calque blanc sur une recette : on ne voit plus un mot, on devine encore. À quoi ? Séance 2 : lisez l'indice, « une seule chose par ligne, avec une case à cocher » ; l'enfant le cherche sur chaque image de la fiche. Pour finir, il dessine avec des traits, sans aucune lettre, une lettre ou une liste, et son voisin doit deviner laquelle."
+  },
+  "K:numbered-steps-how-to#suivre-une-recette": {
+   "title": "Je suis une recette, étape par étape",
+   "objective": "Les élèves mettent dans l'ordre les étapes d'une recette et la suivent en se servant des numéros et des images.",
+   "note": {
+    "mistake": "Il numérote de gauche à droite, ou commence par le gâteau doré, ce qu'il préfère. Pendant la cuisine, il mélange avant que tout soit dans le saladier.",
+    "words": "« Regarde le numéro : où en sommes-nous ? » « Peut-on le mettre au four, si la farine est encore dans le paquet ? »",
+    "watch": "Allergies et PAI vérifiés la veille : œuf, lait et blé sont dans la recette. Mains lavées avant de commencer, et l'on ne goûte pas la pâte crue : l'œuf et la farine doivent cuire. Celui qui ne veut pas goûter emporte sa part. Cuisinez par six, avec l'ATSEM, et laissez casser les œufs dans un bol à part."
+   },
+   "routine": "Séance 1 : la recette du gâteau au yaourt est affichée en grand, avec des images. Un lecteur montre l'étape, les cuisiniers font, un contrôleur coche. Le pot de yaourt sert de mesure. Seul l'adulte touche au four. Séance 2 : le gâteau est mangé, l'ordre reste. L'enfant raconte ce que montre chaque image avant d'écrire les numéros, puis vous relisez pour vérifier. Et si l'on avait mis le yaourt en dernier ? La fiche emportée à la maison permet de refaire le gâteau le samedi ; ceux qui le veulent rapportent une recette de leur famille."
+  },
+  "K:ways-to-send-a-message#a-qui-j-ecris": {
+   "title": "À qui est-ce que j'écris ? Carte, message, affiche",
+   "objective": "Les élèves choisissent la forme d'un écrit selon la personne à qui il s'adresse et ce qu'on veut lui dire.",
+   "note": {
+    "mistake": "Il choisit la carte parce qu'elle est jolie, même quand il faut répondre dans la minute. L'affiche s'adresse à « Mamie ».",
+    "words": "« Le match commence dans dix minutes et il est annulé : le facteur arrivera-t-il à temps ? » « Pour combien de gens est-ce écrit ? »",
+    "watch": "Écrivez à quelqu'un qui répondra : une autre classe, la maison de retraite voisine, l'auteur d'un album. Attendre la réponse fait partie du plaisir. L'enfant dicte, signe avec son prénom, colle le timbre ; personne n'a besoin de savoir écrire pour envoyer du courrier."
+   },
+   "routine": "Séance 1 : la classe a quelque chose à annoncer : le spectacle, une porte ouverte, un chat perdu. À qui ? Aux parents, à tout le quartier, à la directrice ? On essaie : un petit mot collé sur la grille de l'école, qui le lira depuis la rue ? Séance 2 : six situations sont lues à voix haute, et l'enfant colorie sous le message, l'affiche ou la carte. Est-ce pressé ? Combien de personnes doivent le lire ? Ces deux questions suffisent presque toujours. Puis on écrit pour de bon : une carte, un timbre, une adresse, et une marche jusqu'à la boîte jaune."
+  },
+  "K:dictate-a-story#je-dicte-tu-ecris": {
+   "title": "Je dicte, tu écris",
+   "objective": "Les élèves dictent une courte histoire en ralentissant pour qu'on puisse l'écrire et reconnaissent leurs mots à la relecture.",
+   "note": {
+    "mistake": "Il raconte au lieu de dicter, d'un seul flot, et ne reconnaît plus sa phrase. Certains s'arrêtent après chaque syllabe, comme pour vous aider.",
+    "words": "« Donne-moi un petit morceau. Je l'écris. Et après ? » « Y a le chien il court : comment est-ce que ce serait dans un livre ? »",
+    "watch": "Vos élèves dictent depuis la rentrée, sous un dessin, une photo, pour le cahier de vie ; ici, ils apprennent à construire, relire et corriger ce qu'ils dictent. La phrase commune occupe 10 minutes au regroupement ; les ateliers de lettres, 15 à 20 minutes à six. N'arrangez pas la phrase en cachette : proposez deux façons de dire, l'enfant choisit. Cinq minutes par enfant, deux ou trois enfants par jour, et le tour de la classe est fait en trois semaines. Un enfant allophone dicte un mot sous chaque dessin ; vous relisez tout, il est auteur."
+   },
+   "routine": "Séance 1 : écrivez une phrase devant la classe et dites chaque mot pendant que votre main le trace. Un enfant dicte à son tour ; il parle trop vite, vous levez le stylo : « Attends, j'en suis à… » Tout le monde voit alors que l'écrit va à pas de tortue. Séance 2 : la fiche a trois cadres : qui, que se passe-t-il, à la fin ? L'enfant dessine une journée de pluie, la raconte, puis dicte, à deux avec vous pendant que les autres sont en autonomie. Vous relisez en suivant du doigt et il colorie : c'est bien ce que j'ai dit, ou il faut changer un mot."
+  },
+  "K:spoken-written-words#un-mot-dit-un-mot-ecrit": {
+   "title": "Un mot dit, un mot écrit : je suis avec le doigt",
+   "objective": "Les élèves suivent du doigt une phrase connue pendant qu'elle est lue et retrouvent un mot grâce à sa place.",
+   "note": {
+    "mistake": "La voix a fini, le doigt est encore au milieu ; ou le doigt saute une fois par syllabe et tombe du bout de la ligne en disant « tortue ».",
+    "words": "« Tor-tue, c'est un seul mot : garde ton doigt posé. » « Le mot faim est à la fin. Comment as-tu fait pour le trouver ? »",
+    "watch": "Personne ne demande de déchiffrer : l'enfant se sert de sa mémoire et de l'ordre des mots, et c'est exactement ce qu'il faut. Les blancs entre les mots doivent être larges sur vos bandes. Reprenez une phrase de trois mots si le doigt et la voix se séparent."
+   },
+   "routine": "Séance 1 : la phrase du jour, dictée la veille, est écrite en gros sur une bande. On la lit ensemble, une baguette saute d'un mot à l'autre. Coupez la bande entre les mots : combien de morceaux ? Mélangez-les, recomposez-les, relisez. Séance 2 : « La poule a faim » : l'enfant montre pendant que vous dites, un doigt par mot, et s'arrête sur celui que vous demandez. Il colorie le rond qui est dessous. Au coin lecture, la comptine que tout le monde sait par cœur attend avec un petit pointeur : on peut enfin la « lire » seul."
+  },
+  "K:cvc-build#j-ecris-moto-velo": {
+   "title": "J'écris moto et vélo avec les lettres mobiles",
+   "objective": "Les élèves composent un mot simple avec des lettres mobiles, syllabe après syllabe, en disant les sons.",
+   "note": {
+    "mistake": "Il pose MTO : dans « mo », il n'a entendu que le premier son. Les lettres justes arrivent parfois dans le désordre.",
+    "words": "« Lis-moi ce que tu as posé, avec ton doigt. M, t, o… il manque quelque chose entre les deux ? Dis mo, lentement. »",
+    "watch": "« Bato » est une belle réussite, dites-le, puis donnez la vraie orthographe à côté. Choisissez des mots où chaque lettre s'entend ; château et oiseau attendront. Peu de lettres dans la boîte, seulement celles du mot et deux intruses. La fiche facile ne demande que les voyelles. À l'écran, l'activité est celle du CP : jouez-y en petit groupe, vous dites les consignes."
+   },
+   "routine": "Séance 1 : une petite moto est sur la table, et elle n'a pas d'étiquette. Mo-to : on frappe deux fois, on prend la première syllabe dans la bouche, mmm, o. Les « Lettres magnétiques » projetées glissent à leur place, un enfant relit avec le doigt. Et maintenant, le vélo. Séance 2 : par deux, une boîte de lettres, un mot de la fiche. On dit, on cherche, on pose, on relit ; écrire dans les cases vient à la fin. La lettre grise au bout de « banane » est donnée, on ne l'entend presque pas. Un mot composé tout seul se photographie et rentre à la maison."
+  },
+  "K:spell-first-words#je-memorise-un-mot": {
+   "title": "Je cache le mot et je l'écris de mémoire",
+   "objective": "Les élèves observent un mot, le cachent, l'écrivent de mémoire et vérifient eux-mêmes.",
+   "note": {
+    "mistake": "Il soulève le cache toutes les deux lettres, ce qui revient à copier. Ou il connaît toutes les lettres et en oublie l'ordre : « cabnae ».",
+    "words": "« Regarde longtemps, j'attends. Dis-moi quand tu l'as dans la tête. » « Qu'est-ce qui est déjà bien placé ? »",
+    "watch": "Les mots viennent de la vie de la classe : un prénom, « maman », « loup », pas une liste. Lettres mobiles autorisées pour qui la main ne suit pas : la mémoire travaille autant. Ni dictée, ni note, ni mot à revoir le soir ; l'essai du lendemain dit ce qui est resté."
+   },
+   "routine": "Séance 1 : le mot « cabane » est au tableau. Combien de lettres, quelle est la première, laquelle revient deux fois ? On ferme les yeux, on le voit encore. Vous effacez une lettre, puis deux ; à la fin, la classe dicte un mot qui n'est plus là. Séance 2 : la feuille se plie comme un éventail : je complète, je cache, j'écris, je vérifie. L'enfant déplie et compare lettre par lettre, un doigt en haut, un doigt en bas. Deux mots suffisent. Le lendemain matin, sans rien annoncer, vous demandez l'un des deux ; un mot su sert aussitôt de légende à un dessin."
+  },
+  "K:word-sentence-tracing#copier-en-capitales": {
+   "title": "Je copie un mot en capitales",
+   "objective": "Les élèves copient un mot en capitales, lettre après lettre, de gauche à droite, sans en oublier.",
+   "note": {
+    "mistake": "PÊCHE perd son E de la fin, POMME n'a plus qu'un M. Le mot commence trop à droite et ses dernières lettres s'empilent au bord.",
+    "words": "« Où en es-tu ? Montre-le sur le modèle. Alors, laquelle vient maintenant ? » « Le petit chapeau du E fait partie du mot. »",
+    "watch": "Le modèle se place au-dessus pour tous, et à droite de la feuille pour un gaucher. Dites les noms des lettres en copiant : P, O, M… la mémoire tient mieux. S'arrêter après un mot propre est permis. Pour qui le tracé est trop dur, le tampon ou l'étiquette font la pancarte."
+   },
+   "routine": "Séance 1 : un vrai besoin d'abord : le stand de fruits de la classe n'a pas ses pancartes. Au tableau, vous copiez POMME avec un oubli, et l'on vous arrête. Comment ne pas se perdre ? On barre du doigt la lettre que l'on vient d'écrire. Séance 2 : la première fiche fait repasser avant de copier, la seconde donne seulement le modèle ; chacun commence par la première, quelques-uns iront à l'autre le lendemain. Un mot terminé se compare au modèle, un jeton posé sur chaque lettre retrouvée. Les pancartes sont découpées et vont au stand."
+  },
+  "K:spaces-between-words#la-phrase-ecrite": {
+   "title": "Les mots et les espaces : je dicte ma phrase",
+   "objective": "Les élèves voient que les mots écrits sont séparés par un espace, comptent les mots d'une phrase et dictent la leur.",
+   "note": {
+    "mistake": "Il compte les lettres, ou prend le petit « a » pour une miette et ne le compte pas. En dictant, il ne dit plus que les mots importants : « papa marché pommes ».",
+    "words": "« Montre-moi un endroit où il n'y a rien. À quoi sert ce rien ? » « Un mot peut n'avoir qu'une lettre : la poule a faim. »",
+    "watch": "Reprenez les jetons de l'automne : un jeton par mot dit, un rond par mot écrit, les deux se répondent. « L'escargot » pose une question savante, évitez-le aujourd'hui. Dans certaines écritures, le chinois par exemple, les mots ne sont pas séparés : une famille peut le montrer."
+   },
+   "routine": "Séance 1 : « LASOUPEESTCHAUDE » : que se passe-t-il quand on oublie les espaces ? Des élèves tiennent les mots, d'autres se glissent entre eux, les bras ouverts : ce sont les blancs. On relit, et cette fois l'œil respire. Séance 2 : une phrase écrite, un rond sous chaque mot ; l'enfant suit, compte, colorie celui qu'on demande. L'autre page est la sienne : il dessine le marché, dicte, et regarde vos blancs se poser. Avec un petit bâton de couleur entre deux mots, il vérifie que vous n'en avez oublié aucun. Où est la grande lettre du début, où est le point ?"
+  },
+  "K:small-moment-draw-write#mon-dessin-et-ma-phrase": {
+   "title": "Mon dessin et ma phrase : j'ai vu, j'ai fait",
+   "objective": "Les élèves dessinent un moment vécu, disent une phrase complète et essaient d'en écrire un mot.",
+   "note": {
+    "mistake": "Le dessin raconte dix choses et la phrase n'en trouve plus une : « C'est moi et y a tout. » Pour écrire, il réclame le modèle, de peur de se tromper.",
+    "words": "« Montre-moi l'endroit le plus important de ton dessin. Que s'y passe-t-il ? » « Écris-le à ta façon, j'arrive à lire les essais. »",
+    "watch": "Des lettres au hasard, puis des lettres choisies, puis des syllabes : gardez les essais avec leur date, ils racontent l'année mieux que tout. Écrivez votre version dessous, sans barrer la sienne. Un élève qui ne parle pas encore français dicte d'abord dans sa langue, si quelqu'un peut l'aider."
+   },
+   "routine": "Séance 1 : partez de l'après-midi d'hier : la pluie sous le préau, le ver de terre. Chacun ferme les yeux et retrouve une image, une seule. Il la dessine avec un détail qui la rend vraie : la botte pleine d'eau. Séance 2 : « J'ai vu… » : le début est déjà écrit sur la fiche, l'enfant termine la phrase à voix haute et vous l'écrivez. Ensuite, il choisit un mot et l'écrit lui-même, comme il l'entend, à côté du vôtre. Rien n'est effacé. Les pages reliées forment le carnet de la classe, que l'on relit sur le banc, chacun lisant la sienne avec le doigt."
+  },
+  "K:choose-a-book-and-read#mon-livre-prefere": {
+   "title": "Mon livre préféré : je le choisis et je dis pourquoi",
+   "objective": "Les élèves choisissent un livre pour eux ou pour quelqu'un d'autre et expliquent leur choix.",
+   "note": {
+    "mistake": "« Je l'aime parce qu'il est bien. » Ou il prend le livre du voisin, qui est aussi son ami. Présenter devient raconter tout, jusqu'à la dernière page.",
+    "words": "« Bien comment ? Il t'a fait rire, il t'a fait peur, tu as appris quelque chose ? » « Ne dis pas la fin, donne envie. »",
+    "watch": "Ne pas aimer un livre se dit aussi, avec une raison. Un album en deux langues ou sans texte est un choix comme un autre. Prêtez pour les vacances, avec l'aide de la bibliothèque du quartier : au CP, un enfant qui sait quel livre il veut a déjà une bonne raison d'apprendre à lire."
+   },
+   "routine": "Séance 1 : tous les albums de l'année sont étalés, couverture visible. On circule en silence et l'on pose une gommette sur celui qu'on voudrait entendre encore. Le gagnant est relu l'après-midi même. Pourquoi lui ? Séance 2 : on choisit d'abord pour les autres, sur la fiche : Léa rêve d'espace, Karim aime ce qui ronronne. Chacun présente ensuite son livre à trois camarades, debout, la couverture vers eux : le titre, un moment, une raison. Avant l'été, on fabrique une étagère de recommandations pour les futurs élèves de grande section, avec le portrait du conseilleur."
   }
  }
 }

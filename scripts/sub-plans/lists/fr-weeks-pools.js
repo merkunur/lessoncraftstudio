@@ -210,5 +210,31 @@ module.exports = {
         + 'K:patterns K-052 from21; K:colour-by-number K-266 from32; K:mazes K-411 from28; K:mazes K-242; K:spot-the-difference K-400;'
         + 'K:grid-copy K-286; K:shadow-closure K-069; K:grid-copy K-502',
     },
+    // français (fr-units-k, 2026-12-22): from<n> = the week in which the type's own lesson is done. Left out: cards and scissors (K-324, K-347,
+    // K-350, K-348, K-240, K-264, K-381, K-537), the class's own names or families (K-921, K-323, K-342), dictation one by one (K-907), two
+    // languages of the class (K-122), each child's pronunciation (K-114), titles with a placeholder (K-327, K-317, K-325, K-326, K-116)
+    literacy: {
+    morning: 'K:same-different-visual K-044 to4; K:shadow-closure K-057 to4; K:matrix-logic K-068 to4; K:mazes K-406 to2; K:mazes K-405 to2; K:spot-the-difference K-399 to2; K:pre-writing-strokes K-385 from3 to7; K:pre-writing-strokes K-244 from9 to13; K:pre-writing-strokes K-245 from15 to19; K:pre-writing-strokes K-246 from21 to25;'
+      + 'K:category-odd-one-out K-043 from7 to30; K:category-sort K-042 from5 to8; K:category-sort K-235 from10 to15; K:count-syllables K-233 from6 to18; K:count-syllables K-234 from16;'
+      + 'K:letter-identification K-229 from18 to28; K:letter-case K-222 from24 to33; K:letter-formation K-258 from25 to33; K:alphabet-order K-223 from27;'
+      + 'K:rhyme K-232 from17 to24; K:word-sentence-tracing K-310 from33',
+    logic: 'K:mazes K-405 to3; K:mazes K-407 to3; K:spot-the-difference K-398 to3; K:spot-the-difference K-399 to3',
+    phonics: 'K:listening-to-noises K-903 from2 to7; K:how-many-words K-911 from4 to14; K:long-and-short-words K-904 from6 to16; K:same-syllable K-111 from7 to18;'
+      + 'K:syllable-blend-take-away-swap K-912 from7 to17; K:rhyme-and-beat-in-poems K-910 from10 to18; K:rhyme K-352 from11 to28; K:same-or-different-words K-914 from14 to21;'
+      + 'K:letter-identification G1-726 from17; K:beginning-sounds K-535 from21 to30; K:beginning-sounds K-328 from23; K:digraphs-k K-378 from24 to29;'
+      + 'K:push-the-sounds K-916 from29 to33; K:segment-phonemes K-329 from32',
+    reading: 'K:feelings K-331 to3; K:animal-groups-homes K-209 to3; K:fruit-vegetable K-202 to3; K:talk-rules K-923 from2 to8; K:greet-ask-and-tell K-922 from2 to9; K:voice-that-fits K-930 from3 to12; K:opposites K-351 from8 to20; K:act-out-verbs K-935 from9 to14; K:book-parts K-925 from9 to22;'
+      + 'K:left-to-right K-917 from10 to15; K:story-who-where K-742 from11 to24; K:story-that-repeats K-112 from12 to22; K:story-sequencing K-379 from13 to24; K:character-feelings K-113 from14 to24;'
+      + 'K:say-what-i-did K-118 from19 to24; K:say-when K-119 from20 to26; K:say-who K-120 from20 to30; K:articles K-288 from21 to31; K:describe-and-say-more K-928 from22 to32; K:make-the-sentence-longer K-937 from22 to33;'
+      + 'K:tale-characters K-121 from24; K:predict-and-find-clues K-940 from25; K:retell-beginning-middle-end K-941 from26; K:characters-in-a-play K-944 from26; K:compare-two-stories K-943 from27;'
+      + 'K:story-reminds-me-of K-832 from28; K:print-around-us K-905 from28; K:class-tools K-123 from29; K:types-of-texts K-938 from30; K:text-layouts K-124 from31; K:numbered-steps-how-to K-947 from32;'
+      + 'K:ways-to-send-a-message K-739 from33; K:choose-a-book-and-read K-951 from35',
+    writing: '1:sit-and-hold-the-pencil G1-964 from2 to5; K:letter-case K-115 from14; K:spoken-written-words K-918 from31; K:cvc-build K-125 from32;'
+      + 'K:spell-first-words K-837 from32; K:word-sentence-tracing K-315 from33; K:small-moment-draw-write K-920 from35',
+    closing: 'K:fruit-vegetable K-202 to5; K:animal-groups-homes K-209 to5; K:transport-flying K-210 from6 to10; K:day-night K-208 from9 to17; K:seasons K-207 from22 to27; K:weather-temperature K-211 from27; K:animal-babies K-205 from11 to16; K:community-helpers K-213 from7 to20;'
+      + 'K:animal-groups-homes K-204 from8 to12; K:transport-flying K-206 from14 to17; K:pre-writing-strokes K-418 from3; K:pre-writing-strokes K-422 from3; K:pre-writing-strokes K-425 from3; K:pre-writing-strokes K-427 from9;'
+      + 'K:pre-writing-strokes K-423 from5; K:pre-writing-strokes K-431 from6; K:pre-writing-strokes K-386 from4; K:pre-writing-strokes K-387 from4; K:pre-writing-strokes K-428 from3;'
+      + 'K:pre-writing-strokes K-430 from5; K:pre-writing-strokes K-432 from4; K:pre-writing-strokes K-424 from18; K:mazes K-409 from18 to22; K:mazes K-410 from23 to27; K:mazes K-412 from28; K:alphabet-order K-309 from18',
+  },
   },
 };

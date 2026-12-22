@@ -2381,6 +2381,10 @@
     {
      "id": "F.CP.42",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.9",
+     "rel": "prepares"
     }
    ],
    "why": "Draws and tells the class what she or he can do and likes.",
@@ -2419,6 +2423,10 @@
     {
      "id": "F.CP.51",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M4.2",
+     "rel": "teaches"
     }
    ],
    "why": "'Organiser les mots en catégorie et en réseau' is exactly sorting named pictures into categories; it comes before 'Savoir proposer et justifier une catégorisation du corpus de mots étudié' in CP.",
@@ -2535,6 +2543,10 @@
     {
      "id": "F.CP.1",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M4.19",
+     "rel": "teaches"
     }
    ],
    "why": "Sorting pictures by their first sound is « Entendre, discriminer [...] des phonèmes », and doing it under a letter (letter of the week, m or n) uses the « valeur sonore » of letters named in ML.M5.20. These grande section objectives are the home; the CP objective stays as the step after.",
@@ -2583,6 +2595,10 @@
     {
      "id": "F.CP.49",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.17",
+     "rel": "teaches"
     }
    ],
    "why": "« Se repérer dans l’alphabet pour retrouver l’écriture d’une lettre » needs the order of the alphabet that the sheets practise, but the objective is about using it while writing, so 'prepares'. Added beside the CP dictionary objective because it is the same year as the sheets.",
@@ -2729,6 +2745,14 @@
     {
      "id": "F.CP.27",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.32",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.33",
+     "rel": "teaches"
     }
    ],
    "why": "Building a regular three-letter word from letters is a first use of the alphabetic principle to write: « Réinvestir ses premières connaissances relatives au principe alphabétique pour produire un écrit ». This grande section objective is now the home; CP encoding stays as the step after.",
@@ -2749,6 +2773,14 @@
     {
      "id": "F.CP.2",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.1",
+     "rel": "teaches"
     }
    ],
    "why": "Matching a written word to its picture is a first reading of words before 'Déchiffrer des syllabes, des mots puis des phrases', which the programme places in CP.",
@@ -2858,6 +2890,10 @@
     },
     {
      "id": "F.CP.61",
+     "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.5",
      "rel": "prepares"
     }
    ],
@@ -5059,6 +5095,14 @@
     {
      "id": "F.CP.14",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.25",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M5.13",
+     "rel": "teaches"
     }
    ],
    "why": "Listens to a story read twice, says what is true and what is not, puts three moments in order and draws the end.",
@@ -5123,6 +5167,10 @@
    "rows": [
     {
      "id": "ML.M5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.5",
      "rel": "teaches"
     }
    ],
@@ -5457,6 +5505,14 @@
     {
      "id": "F.CP.60",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.32",
+     "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.33",
+     "rel": "teaches"
     }
    ],
    "why": "Tells a letter, a word and a sentence apart and counts the words of a sentence that is read to the class: the first step to the notion of sentence.",
@@ -5471,6 +5527,10 @@
     {
      "id": "F.CP.33",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.38",
+     "rel": "teaches"
     }
    ],
    "why": "Separates the words of a sentence with strokes, counts them, chooses the sentence with the right spaces and writes it.",
@@ -6923,6 +6983,10 @@
     {
      "id": "F.CP.47",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.8",
+     "rel": "teaches"
     }
    ],
    "why": "acts out verbs of close meaning and tells how they differ",
@@ -7133,6 +7197,10 @@
     {
      "id": "F.CP.42",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.10",
+     "rel": "teaches"
     }
    ],
    "why": "tells the class something lived so that one who was not there understands it",
@@ -10660,6 +10728,10 @@
     {
      "id": "F.CP.46",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M4.12",
+     "rel": "teaches"
     }
    ],
    "why": "uses a whisper, an inside voice and an outside voice where each fits",
@@ -10678,6 +10750,10 @@
     {
      "id": "ML.M4.7",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M4.13",
+     "rel": "teaches"
     }
    ],
    "why": "hears whether two spoken words that sound close are the same or different",
@@ -11147,6 +11223,10 @@
     {
      "id": "F.CP.35",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M4.32",
+     "rel": "teaches"
     }
    ],
    "why": "dictates a story to the teacher and follows with the eyes when it is read back",
@@ -11179,6 +11259,10 @@
     },
     {
      "id": "ML.M4.28",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.29",
      "rel": "teaches"
     }
    ],

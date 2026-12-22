@@ -4,15 +4,16 @@
  */
 'use strict';
 const D = require('./_no-lit-2-deler.js');
-const { X, W, T, esc, H2, pc, third, step, bank, kolonner, velg, hull, hullskriv, skriv, rett, linje, huskeliste, rowCard, wpick, sjekk, start, mix } = D;
+const { X, W, T, esc, H2, pc, third, step, fri, bank, kolonner, velg, hull, hullskriv, skriv, rett, linje, huskeliste, rowCard, wpick, sjekk, start, mix } = D;
 const B = require('../../../data/literacy/no-lit-2-ord.js');
 const cap = (s) => s[0].toUpperCase() + s.slice(1);
 
 const strek = '<svg width="44" height="20" viewBox="0 0 44 20" style="display:block"><path d="M4 10 H40" stroke="#1F6F78" stroke-width="5" stroke-linecap="round"/></svg>'.replace('#1F6F78', T.teal), prikk = `<svg width="44" height="20" viewBox="0 0 44 20" style="display:block"><circle cx="22" cy="10" r="4.6" fill="${T.teal}"/></svg>`;
 const lk = (long, o = {}) => X.pick([{ html: strek, text: 'lang' }, { html: prikk, text: 'kort' }], long ? 0 : 1, { h: 34, minW: 62, pad: 6, gap: 8, cls: 'no-pos', ...o });
-const lkhode = () => X.row([[strek, 'lang vokal, som i båt'], [prikk, 'kort vokal, som i katt']].map(([s, t]) => X.cream(X.row(s + X.small(t), 14), H2, 44, 'justify-content:center;')).join(''), 10);
+const lkhode = () => X.row([[strek, 'lang vokal, som i tak'], [prikk, 'kort vokal, som i takk']].map(([s, t]) => X.cream(X.row(s + X.small(t), 14), H2, 44, 'justify-content:center;')).join(''), 10);
 /** letters of a word with one or two boxes for what is missing */
 const hulord = (g, key, o = {}) => { const [a, b] = g.split('_'); const f = o.fs || 28; return X.row((a ? X.t(a, f, { read: false }) : '') + X.ans(key, { w: o.w || 58, h: 42, calc: 'bokst:' + g, keyText: a + key + (b || ''), write: undefined }) + (b ? X.t(b, f, { read: false }) : ''), 3); };
+const fylle2 = (items) => { X.names(items.map((x) => x[0])); return X.grid(items.map(([w, , k, g]) => X.card(X.row(pc(w, 60) + hulord(g, k, {}), 16), H2, 74, 'padding:0 20px;')), 2, 8); };
 const fylle = (items, o = {}) => { X.names(items.map((x) => x[0])); return X.grid(items.map(([w, , k, g]) => X.card(X.row(pc(w, o.sz || 58) + hulord(g, k, o), 12), third, o.h || 74, 'padding:0 10px;')), 3, 8); };
 
 /* ================================================================ G2-703 */
@@ -25,11 +26,11 @@ function langkort({ level, v }, rng) {
   } else if (level === 2) {
     const it = X.unpat(rng, L.slice(0, 5).concat(S.slice(0, 5)), (w) => L.includes(w)), is = (w) => L.includes(w); X.names(it);
     h += X.sec('Si ordene. Skriv dem under riktig tegn.', () => X.cream(it.map((w) => pc(w, 56)).join(''), W, 74, 'justify-content:space-between;padding:0 12px;') + kolonner([['strek (lang)', it.filter(is), `<div data-dk-box>${strek}</div>`], ['prikk (kort)', it.filter((w) => !is(w)), `<div data-dk-box>${prikk}</div>`]], 5, { h: 50 }));
-    h += X.sec('Hva ser du etter den korte vokalen? Fortell.', () => X.cream(X.t('katt', 24) + X.t('fisk', 24) + X.t('buss', 24) + X.t('hest', 24), W, 48, 'justify-content:space-around;'));
+    h += X.sec('Hva ser du etter den korte vokalen? Fortell.', () => X.cream(X.t('takk', 24) + X.t('fest', 24) + X.t('hopp', 24) + X.t('post', 24), W, 48, 'justify-content:space-around;'));
   } else {
-    const a = step(B.LESLANG, v, 5, 3, 'a'), b = step(B.LESKORT.filter((w) => !/ /.test(w)), v, 5, 3, 'b'), it = X.unpat(rng, a.concat(b), (w) => a.includes(w));
+    const a = step(B.LESLANG, v, 5, 3, 'a', 6), b = step(B.LESKORT, v, 5, 3, 'b', 6), it = X.unpat(rng, a.concat(b), (w) => a.includes(w));
     h += X.sec('Les ordene. Sett strek eller prikk under vokalen du hører først.', () => X.grid(it.map((w) => X.card(X.open(`${w}: ${a.includes(w) ? 'strek' : 'prikk'}`, X.t(w, 26, { style: 'height:46px;letter-spacing:2px' }), 'lkles:' + w), (W - 32) / 5, 64, 'justify-content:center;')), 5, 8));
-    h += X.sec('Hvilket ord passer ikke? Sett ring rundt det, og fortell hvorfor.', () => { const pos = X.positions(rng, 3, 4), l2 = step(B.LESLANG, v + 1, 6, 3, 'a'), s2 = step(B.LESKORT.filter((w) => !/ /.test(w)), v + 1, 6, 3, 'b'); return [[s2[0], l2.slice(0, 3)], [l2[3], s2.slice(1, 4)], [s2[4], step(B.LANG, v, 3, 3, 'q')]].map(([r, x], i) => rowCard(i, wpick(rng, r, x, pos[i], { fs: 20, h: 38, minW: 110, gap: 14, calc: 'ikkelik:' + x.join('-') }), 50)).join(''); }, { gap: 6 });
+    h += X.sec('Ett ord har en annen vokallengde enn de andre. Sett ring rundt det.', () => { const pos = X.positions(rng, 3, 4), l2 = step(B.LESLANG, v + 1, 6, 3, 'a'), s2 = step(B.LESKORT, v + 1, 6, 3, 'b'); return [[s2[0], l2.slice(0, 3)], [l2[3], s2.slice(1, 4)], [s2[4], step(B.LANG, v, 3, 3, 'q')]].map(([r, x], i) => rowCard(i, wpick(rng, r, x, pos[i], { fs: 20, h: 38, minW: 110, gap: 14, calc: 'ikkelik:' + x.join('-') }), 50)).join(''); }, { gap: 6 });
     h += X.sec('Skriv tre ord med lang vokal og tre med kort.', () => X.row([strek, prikk].map((s) => X.col(`<div data-dk-box style="align-self:center">${s}</div>` + X.lines(3, { w: H2, h: 50 }), 4)).join(''), 10));
   }
   X.note('Vokalene er a, e, i, o, u, y, æ, ø og å. Si ordet to ganger: først med lang vokal, så med kort. Bare en av måtene blir et ord vi kjenner. I noen dialekter er enkelte vokaler lange der andre har kort; hør på hvordan eleven selv sier ordet.');
@@ -39,7 +40,7 @@ function langkort({ level, v }, rng) {
 /* ================================================================ G2-704 */
 function dobbel({ level, v }, rng) {
   const D2 = step(B.DOBBEL, v, 9, 3, 'd'), E = step(B.ENKEL, v, 4, 2, 'e'), one = (w) => E.some((x) => x[0] === w[0]); let h = '';
-  const regel = X.cream(X.col(X.row(X.t('ha', 26, { read: false }) + X.t('tt', 26, { read: false, style: `color:${T.coral}` }) + X.small('Kort vokal: Vi skriver ofte konsonanten to ganger.', null, 'margin-left:14px'), 2) + X.row(X.t('bå', 26, { read: false }) + X.t('t', 26, { read: false, style: `color:${T.coral}` }) + X.small('Lang vokal: Vi skriver én konsonant.', null, 'margin-left:20px'), 2), 2), W, 84, 'padding:0 18px;');
+  const regel = X.cream(X.col(X.row(X.t('ne', 26, { read: false }) + X.t('tt', 26, { read: false, style: D.RM }) + X.small('Kort vokal: Vi skriver ofte konsonanten to ganger.', null, 'margin-left:14px'), 2) + X.row(X.t('ma', 26, { read: false }) + X.t('t', 26, { read: false, style: D.RM }) + X.small('Lang vokal: Vi skriver én konsonant.', null, 'margin-left:20px'), 2), 2), W, 84, 'padding:0 18px;');
   if (level === 1) {
     h += X.sec('Les regelen.', () => regel);
     const it = X.unpat(rng, D2.slice(0, 5).concat(E.slice(0, 3)), one).map(([w, x]) => [w, w, [x]]);
@@ -47,7 +48,7 @@ function dobbel({ level, v }, rng) {
     h += X.sec('Skriv to av ordene med to like konsonanter.', () => X.row(X.lines(1, { w: H2, h: 54 }) + X.lines(1, { w: H2, h: 54 }), 10));
   } else if (level === 2) {
     h += X.sec('Én konsonant eller to? Skriv det som mangler.', () => fylle(X.unpat(rng, D2.slice(0, 6).concat(E.slice(0, 3)), one)));
-    h += X.sec('Hvilket ord passer? Sett ring rundt det.', () => hull(rng, step(B.PAR, v, 3, 2, 'p').map(([a, b, s, t], i) => ((i + v) % 2 ? [s, a, [b]] : [t, b, [a]])), { calc: 'par', h: 50 }), { gap: 6 });
+    h += X.sec('Hvilket ord passer? Sett ring rundt det.', () => hull(rng, step(fri(B.PAR, D2.map((x) => x[0]), E.map((x) => x[0])), v, 3, 2, 'p').map(([a, b, s, t], i) => ((i + v) % 2 ? [s, a, [b]] : [t, b, [a]])), { calc: 'par', h: 50 }), { gap: 6 });
     h += X.sec('Skriv av ordene uten å se. Sjekk etterpå.', () => X.grid(D2.slice(6, 8).map(([w]) => X.row(`<div style="width:86px">${X.t(w, 23)}</div>` + X.lines(1, { w: H2 - 98, h: 52 }), 12)), 2, 6));
   } else {
     X.names([]); const it = D2.slice(0, 5).concat(E.slice(0, 3));
@@ -63,22 +64,22 @@ function dobbel({ level, v }, rng) {
 function toulike({ level, v }, rng) {
   const U = step(B.ULIKE, v, 6, 3, 'u'), L = step(B.LIKE, v, 6, 3, 'l'); let h = '';
   const par = (w) => (w.match(/([bdfgklmnprst])\1/) || w.match(/(?<=[aeiouyæøå])(?:ng|[bdfgklmnprstv]{2,3})/) || [''])[0];
-  const regel = X.row([['katt', 'tt', 'to like'], ['fisk', 'sk', 'to ulike']].map(([w, p, s]) => X.cream(X.row(X.t(w, 26, { read: true, html: esc(w).replace(p, `<span style="color:${T.coral}">${p}</span>`) }) + X.small(`${s} etter kort vokal`), 14), H2, 50, 'justify-content:center;')).join(''), 10);
+  const regel = X.row([['hopp', 'pp', 'to like'], ['fest', 'st', 'to ulike']].map(([w, p, s]) => X.cream(X.row(X.t(w, 26, { read: true, html: esc(w).replace(p, `<span style="${D.RM}">${p}</span>`) }) + X.small(`${s} etter kort vokal`), 14), H2, 50, 'justify-content:center;')).join(''), 10);
   if (level === 1) {
     h += X.sec('Etter en kort vokal kommer det to konsonanter.', () => regel);
     h += X.sec('Hvordan skriver vi ordet? Sett ring rundt.', () => velg(rng, X.unpat(rng, U.slice(0, 4).concat(L.slice(0, 4)), (x) => U.includes(x)).map(([w, x]) => [w, w, [x]]), { sz: 58, h: 72, calc: 'skrives' }));
     h += X.sec('Fargelegg de to konsonantene etter vokalen.', () => D.farge(X.unpat(rng, [U[4], L[4], U[5]], (x) => U.includes(x)).map(([w]) => [w, par(w)]), { h: 62 }));
   } else if (level === 2) {
     const it = X.unpat(rng, U.slice(0, 5).concat(L.slice(0, 5)), (x) => U.includes(x)).map((x) => x[0]), is = (w) => U.some((x) => x[0] === w); X.names(it);
-    h += X.sec('Skriv ordene der de hører til.', () => X.cream(it.map((w) => pc(w, 56)).join(''), W, 74, 'justify-content:space-between;padding:0 12px;') + kolonner([['to like, som i katt', it.filter((w) => !is(w))], ['to ulike, som i fisk', it.filter(is)]], 5, { h: 50 }));
+    h += X.sec('Skriv ordene der de hører til.', () => X.cream(it.map((w) => pc(w, 56)).join(''), W, 74, 'justify-content:space-between;padding:0 12px;') + kolonner([['to like, som i hopp', it.filter((w) => !is(w))], ['to ulike, som i fest', it.filter(is)]], 5, { h: 50 }));
     h += X.sec('Les ordene. Sett strek under de to konsonantene etter vokalen.', () => X.grid(X.unpat(rng, step(B.ULIKELES, v, 4, 3, 'x').concat(step(B.LIKELES, v, 4, 3, 'y')), (w) => B.ULIKELES.includes(w)).map((w) => X.card(X.open(`${w}: ${par(w)}`, X.t(w, 23, { style: 'letter-spacing:2px' }), 'konspar'), (W - 24) / 4, 52, 'justify-content:center;')), 4, 7));
   } else {
     h += X.sec('Skriv ordet til bildet.', () => skriv(X.unpat(rng, U.slice(0, 3).concat(L.slice(0, 3)), (x) => U.includes(x)).map((x) => x[0]), { h: 72 }));
-    const f = X.unpat(rng, step(B.ULIKE, v + 1, 2, 3, 'f').map((x) => [x[1], x[0]]).concat(step(B.LIKE, v + 1, 2, 3, 'g').map((x) => [x[1], x[0]])), (x) => B.ULIKE.some((q) => q[0] === x[1]));
+    const f = X.unpat(rng, step(B.ULIKE.filter((x) => !U.slice(0, 3).includes(x)), v + 1, 2, 3, 'f').map((x) => [x[1], x[0]]).concat(step(B.LIKE.filter((x) => !L.slice(0, 3).includes(x)), v + 1, 2, 3, 'g').map((x) => [x[1], x[0]])), (x) => B.ULIKE.some((q) => q[0] === x[1]));
     h += X.sec('Her er ordene skrevet feil. Skriv dem riktig.', () => rett(f));
     h += X.sec('Skriv ord du kan med to like og med to ulike konsonanter.', () => X.row(['to like', 'to ulike'].map((s) => X.col(X.t(s, 18, { style: `color:${T.teal}` }) + X.lines(3, { w: H2, h: 50 }), 3)).join(''), 10));
   }
-  X.note('Vi dobler bare når vi hører én konsonant etter den korte vokalen. Hører vi to ulike, som s og k i fisk, skriver vi hver av dem én gang. Noen ord følger ikke regelen, for eksempel når en endelse kommer til: full – fullt.');
+  X.note('Vi dobler bare når vi hører én konsonant etter den korte vokalen. Hører vi to ulike, som s og k i fisk, skriver vi hver av dem én gang. Noen ord følger ikke regelen, for eksempel når en endelse kommer til: full – fullt. I «kart» og «slange» hører mange én lyd der vi skriver to bokstaver; slike ord er ikke med på arket.');
   return h;
 }
 
@@ -99,24 +100,24 @@ function ordpar({ level, v }, rng) {
     h += X.sec('Lag en morsom setning der begge ordene i et par er med.', () => X.lines(2, { h: 54 }));
     X.note(`Eksempel til oppgave 3: ${[['tak', '«Takk for at du kom opp på taket!»'], ['x', '«En pen penn er best.»']][v % 2][1]}`);
   }
-  X.note('Si begge ordene i paret rett etter hverandre. Vokalen er lang i det første og kort i det andre. Da hører elevene hvorfor vi trenger to konsonanter. «Lette» betyr her å ta av fra bakken.');
+  X.note('Si begge ordene i paret rett etter hverandre. Vokalen er lang i det første og kort i det andre. Da hører elevene hvorfor vi trenger to konsonanter. I «våt» og «vott» er lyden den samme, men vi skriver å i det ene og o i det andre. «Lette» betyr her å ta av fra bakken.');
   return h;
 }
 
 /* ================================================================ G2-707 */
 function kkk({ level, v }, rng) {
-  const A = step(B.KK, v, 6, 2, 'kk'), K1 = step(B.K1.filter((x) => !['fisk', 'melk'].includes(x[0])), v, 4, 1, 'k1'), en = (x) => K1.includes(x); let h = '';
+  const mod = level === 1 ? ['sokk', 'bok', 'sekk', 'pannekake'] : level === 2 ? ['sekk', 'reke', 'pannekake'] : ['sekk'], A = step(B.KK.filter((x) => !mod.includes(x[0])), v, level === 1 ? 5 : 6, 2, 'kk'), K9 = B.K1.filter((x) => !['fisk', 'melk', ...mod].includes(x[0])), K1 = step(K9, v, 4, 1, 'k1'), en = (x) => K1.includes(x); let h = '';
   if (level === 1) {
-    h += X.sec('Si ordet, og se på bokstavene.', () => X.row([['sokk', 'kk', 'kort vokal: kk'], ['bok', 'k', 'lang vokal: k']].map(([w, p, s]) => X.cream(X.row(pc(w, 46) + X.t(w, 26, { html: w.replace(new RegExp(p + '$'), `<span style="color:${T.coral}">${p}</span>`) }) + X.small(s), 12), H2, 60, 'justify-content:center;')).join(''), 10));
-    h += X.sec('Hvordan skriver vi ordet? Sett ring rundt.', () => velg(rng, X.unpat(rng, A.slice(0, 4).concat(K1.slice(0, 4)), en).map(([w, x]) => [w, w, [x]]), { sz: 60, h: 74, calc: 'skrives' }));
-    h += X.sec('Skriv ordene en gang til.', () => X.row([A[4], K1[0]].map(([w]) => X.row(`<div style="width:92px">${X.t(w, 23)}</div>` + X.lines(1, { w: H2 - 102, h: 54 }), 10)).join(''), 10));
+    h += X.sec('Si ordet, og se på bokstavene.', () => X.row([['sokk', 'kk', 'kort vokal: kk'], ['bok', 'k', 'lang vokal: k']].map(([w, p, s]) => X.cream(X.row(pc(w, 46) + X.t(w, 26, { html: w.replace(new RegExp(p + '$'), `<span style="${D.RM}">${p}</span>`) }) + X.small(s), 12), H2, 60, 'justify-content:center;')).join(''), 10));
+    h += X.sec('Hvordan skriver vi ordet? Sett ring rundt.', () => velg(rng, X.unpat(rng, A.slice(0, 4).concat(K1.slice(0, 4)), en).map(([w, x]) => [w, w, [x]]), { sz: 52, h: 74, fs: 18, calc: 'skrives' }));
+    h += X.sec('Skriv ordene en gang til.', () => X.row([A[4], X.nth(K9.filter((x) => !K1.includes(x)), v)].map(([w]) => X.row(`<div style="width:92px">${X.t(w, 23)}</div>` + X.lines(1, { w: H2 - 102, h: 54 }), 10)).join(''), 10));
   } else if (level === 2) {
-    h += X.sec('Skriv k eller kk.', () => fylle(X.unpat(rng, A.slice(0, 5).concat(K1.slice(0, 4)), en)));
-    h += X.sec('Hvilket ord passer? Sett ring rundt det.', () => hull(rng, step(B.KSETN.filter((x) => !['se'].includes(x[1])), v, 4, 2, 'ks'), { calc: 'kset', h: 50 }), { gap: 6 });
+    h += X.sec('Skriv k eller kk.', () => fylle2(X.unpat(rng, A.slice(0, 3).concat(K1.slice(0, 3)), en)));
+    h += X.sec('Hvilket ord passer? Sett ring rundt det.', () => hull(rng, step(fri(B.KSETN.filter((x) => !['se', 'tak', 'takk'].includes(x[1])), A.slice(0, 3).map((x) => x[0]), K1.slice(0, 3).map((x) => x[0])), v, 8, 2, 'ks').filter((x, i, l) => l.findIndex((y) => [y[1], y[2][0]].includes(x[1])) === i).slice(0, 4), { calc: 'kset', h: 50 }), { gap: 6 });
     h += X.sec('Hvilke ord fra oppgave 1 har kort vokal? Skriv to.', () => X.row(X.lines(1, { w: H2, h: 52 }) + X.lines(1, { w: H2, h: 52 }), 10));
   } else {
     h += X.sec('Skriv ordet til bildet.', () => skriv(X.unpat(rng, A.slice(0, 5).concat(K1.slice(0, 3)), en).map((x) => x[0]), { h: 70 }));
-    h += X.sec('Skriv ordet som mangler.', () => hullskriv(step(B.KSETN.filter((x) => !['se', 'buken'].includes(x[1])), v + 1, 3, 2, 'ks').map(([s, r]) => [s, r]), { calc: 'kset', h: 54, lw: 160 }) + X.small('Velg blant: ' + step(B.KSETN.filter((x) => !['se', 'buken'].includes(x[1])), v + 1, 3, 2, 'ks').flatMap((x) => [x[1], x[2][0]]).sort((a, b) => a.localeCompare(b, 'no')).join(', ')), { gap: 6 });
+    h += X.sec('Skriv ordet som mangler.', () => { const KS = step(B.KSETN.filter((x) => x[1] !== 'se' && !A.concat(K1).some((a) => [x[1], x[2][0]].includes(a[0]))), v + 1, 3, 2, 'ks'); return hullskriv(KS.map(([s, r]) => [s, r]), { calc: 'kset', h: 54, lw: 160 }) + X.small('Velg blant: ' + [...new Set(KS.flatMap((x) => [x[1], x[2][0]]))].sort((a, b) => a.localeCompare(b, 'no')).join(', ')); }, { gap: 6 });
     h += X.sec('Skriv en setning med et ord som har kk.', () => X.lines(1, { h: 52 }));
   }
   X.note('k og kk høres like ut. Det er vokalen foran som avgjør. Etter en konsonant, som i melk og fisk, skriver vi alltid bare én k. «Kok» og «kokke» i valgene er feil skrevet eller et annet ord.');
@@ -126,21 +127,23 @@ function kkk({ level, v }, rng) {
 /* ================================================================ G2-708 */
 function emm({ level, v }, rng) {
   const L = step(B.M, v, 6, 2, 'm'); let h = '';
-  const regel = X.cream(X.row(X.t('rom', 27, { html: `ro<span style="color:${T.coral}">m</span>` }) + X.small('m sist i ordet: alltid én') + '<span style="width:26px"></span>' + X.t('rommet', 27, { html: `ro<span style="color:${T.coral}">mm</span>et` }) + X.small('m mellom to vokaler: to'), 12), W, 56, 'justify-content:center;');
+  const regel = X.cream(X.col([['skum', `sku${D.merk('m')}`, 'm sist i ordet: alltid én'], ['skummet', `sku${D.merk('mm')}et`, 'mm når vokalen er kort og det kommer en vokal etter']].map(([w, html, s]) => X.row(`<div style="width:112px">${X.t(w, 25, { html })}</div>` + X.small(s), 12)).join(''), 2), W, 80, 'padding:0 18px;');
   if (level === 1) {
     h += X.sec('m er litt spesiell. Les regelen.', () => regel);
     h += X.sec('Fargelegg m eller mm i ordene.', () => X.grid(L.slice(0, 3).flatMap(([a, b]) => [X.card(X.open(`${a}: m`, X.t(a, 27, { style: 'letter-spacing:3px;color:#8A857C' }), 'farge:' + a), H2, 54, 'justify-content:center;'), X.card(X.open(`${b}: mm`, X.t(b, 27, { style: 'letter-spacing:3px;color:#8A857C' }), 'farge:' + b), H2, 54, 'justify-content:center;')]), 2, 6));
     h += X.sec('Hvilket ord passer? Sett ring rundt det.', () => hull(rng, X.unpat(rng, L.slice(0, 5).map(([a, b, s, t], i) => ((i + v) % 2 ? [s, a, [b]] : [t, b, [a]])).map(([s, r, x]) => (s.startsWith('_') ? [s, cap(r), x.map(cap)] : [s, r, x])), (x) => /mm/.test(x[1])), { calc: 'emm', h: 52, w: 360 }), { gap: 6 });
   } else if (level === 2) {
-    h += X.sec('Skriv ordet som mangler. Velg fra paret.', () => L.slice(0, 5).map(([a, b, s, t], i) => { const one = (i + v) % 2, q = one ? s : t, r0 = one ? a : b, r = q.startsWith('_') ? cap(r0) : r0; return rowCard(i, `<div style="width:142px">${X.t(`${a} – ${b}`, 17, { style: `color:${T.teal}` })}</div><div style="width:290px">${X.p(q.replace('_', '____'), 290, 18, { lh: 23 })}</div>` + X.open(r, X.lines(1, { w: 156, h: 48, write: r }), 'emm:' + q), 58, W, 'justify-content:space-between'); }).join(''), { gap: 6 });
-    h += X.sec('Her er ordene skrevet feil. Skriv dem riktig.', () => rett(step(B.MFEIL, v, 4, 2, 'mf')));
-    h += X.sec('Hvorfor skriver vi rom med én m? Fortell det til en venn.', () => sjekk(['Jeg har fortalt det.'], 44));
+    h += X.sec('Skriv ordet som mangler. Velg fra paret.', () => L.slice(0, 4).map(([a, b, s, t], i) => { const one = (i + v) % 2, q = one ? s : t, r0 = one ? a : b, r = q.startsWith('_') ? cap(r0) : r0; return rowCard(i, `<div style="width:182px">${X.t(`${a} – ${b}`, 16, { style: `color:${T.teal}` })}</div><div style="width:262px">${X.p(q.replace('_', '____'), 262, 18, { lh: 23 })}</div>` + X.open(r, X.lines(1, { w: 150, h: 48, write: r }), 'emm:' + q), 58, W, 'justify-content:space-between'); }).join(''), { gap: 6 });
+    h += X.sec('Her er ordene skrevet feil. Skriv dem riktig.', () => rett(step(fri(B.MFEIL, L.slice(0, 4), 'skum rom hjem'), v, 4, 2, 'mf')));
+    h += X.sec('Hvorfor skriver vi skum med én m? Fortell det til en venn.', () => sjekk(['Jeg har fortalt det.'], 44));
   } else {
-    h += X.sec('Lag det lange ordet og det korte ordet.', () => X.grid(L.slice(0, 6).map(([a, b], i) => { const k = (i + v) % 2; return X.card(X.row(`<div style="width:104px">${X.t(k ? a : b, 22)}</div>` + D.arrow + X.open(k ? b : a, X.lines(1, { w: H2 - 176, h: 48, write: k ? b : a }), 'embytt'), 8), H2, 60, 'padding:0 12px;'); }), 2, 7) + X.small('rom → rommet, drømmen → drøm'), { gap: 5 });
-    h += X.sec('Skriv ordet som mangler.', () => hullskriv(L.slice(2, 5).map(([a, b, s, t], i) => ((i + v) % 2 ? [t, t.startsWith('_') ? cap(b) : b] : [s, s.startsWith('_') ? cap(a) : a])), { calc: 'emm', h: 54, lw: 160 }) + X.small('Ordene: ' + L.slice(2, 5).flatMap((x) => x.slice(0, 2)).join(', ')), { gap: 6 });
+    h += X.sec('Lag det lange ordet og det korte ordet.', () => X.grid(L.slice(0, 6).map(([a, b], i) => { const k = (i + v) % 2; return X.card(X.row(`<div style="width:104px">${X.t(k ? a : b, 22)}</div>` + D.arrow + X.open(k ? b : a, X.lines(1, { w: H2 - 176, h: 48, write: k ? b : a }), 'embytt'), 8), H2, 60, 'padding:0 12px;'); }), 2, 7) + X.small('skum → skummet, strømmen → strøm'), { gap: 5 });
+    const N3 = step(B.M.filter((x) => !L.includes(x)), v, 3, 2, 'm3');
+    h += X.sec('Skriv ordet som mangler.', () => hullskriv(N3.map(([a, b, s, t], i) => ((i + v) % 2 ? [t, t.startsWith('_') ? cap(b) : b] : [s, s.startsWith('_') ? cap(a) : a])), { calc: 'emm', h: 54, lw: 160 }) + X.small('Ordene: ' + N3.flatMap((x) => x.slice(0, 2)).join(', ')), { gap: 6 });
     h += X.sec('Skriv om en drøm. Bruk minst to ord med m eller mm.', () => X.lines(3, { h: 52 }));
+    X.note('Oppgave 1: Godta også andre former med mm, for eksempel kommer og svømmer.');
   }
-  X.note('Dette er et særtrekk ved norsk rettskriving: Selv om vokalen er kort, skriver vi bare én m sist i ordet: hjem, rom, lam, drøm, kom. Kommer det en vokal etter, skriver vi mm: hjemme, rommet, drømmen.');
+  X.note('M har en egen regel i norsk: Selv om vokalen er kort, skriver vi bare én m sist i ordet: hjem, rom, lam, drøm, kom. Kommer det en vokal etter, skriver vi mm: hjemme, rommet, drømmen.');
   return h;
 }
 
@@ -176,7 +179,7 @@ function tegn({ level, v }, rng) {
   const by = (m) => step(B.TEGN.filter((x) => x[1] === m), v, 3, 1, 't' + m), al = [by('.'), by('?'), by('!')], S = al.map((l) => l[0]).concat(al.map((l) => l[1]), al.map((l) => l[2])); let h = '';
   const hode = X.row([['.', 'punktum', 'Vi forteller noe.'], ['?', 'spørsmålstegn', 'Vi spør om noe.'], ['!', 'utropstegn', 'Vi roper eller mener det sterkt.']].map(([a, b, c]) => X.cream(X.row(X.t(a, 34, { read: false, style: `color:${T.coral}` }) + X.col(X.small(b, third - 60, 'font-weight:800') + X.small(c, third - 60), 0), 12), third, 66, 'padding:0 12px;')).join(''), 8);
   if (level === 1) {
-    h += X.sec('Tre tegn slutter en setning.', () => hode);
+    h += X.sec('Ett av disse tre tegnene står sist i setningen.', () => hode);
     const it = mix(rng, S.slice(0, 7)); h += X.sec('Les setningen. Hvilket tegn passer? Sett ring rundt det.', () => it.map(([s, m], i) => rowCard(i, `<div style="width:420px">${X.t(s, 20)}</div>` + tegnPick(m, { calc: 'tegn:' + s }), 50, W, 'justify-content:space-between')).join(''), { gap: 6 });
     h += X.sec('Si setningene høyt. Hør hva stemmen gjør.', () => sjekk(['Jeg har sagt dem.', 'Vennen min hørte tegnet.'], 46));
   } else if (level === 2) {
@@ -209,7 +212,7 @@ function storbokstav({ level, v }, rng) {
     h += X.sec('Skriv setningene riktig.', () => S.slice(0, 4).map(([s, r]) => { const low = r.map((x) => x.toLowerCase()), good = s.split(' ').map((w, j) => (low.includes(w.replace('.', '')) && (j === 0 || w !== 'i') ? cap(w) : w)).join(' '); return X.t(s, 20) + X.open(good, X.lines(1, { h: 54, write: good }), 'storsetn'); }).join(''), { gap: 4 });
     h += X.sec('Skriv om deg selv. Svar med hele setninger.', () => ['Hvem er du, og hvor bor du?', 'Hvem vil du besøke, og hvor bor de?', 'Hvilken dag er best, og hvorfor?'].map((s) => X.t(s, 18, { style: `color:${T.teal}` }) + X.lines(1, { h: 54 })).join(''), { gap: 3 });
   }
-  X.note('På norsk skriver vi dager, måneder, språk og høytider med liten bokstav: mandag, juli, norsk, jul. På engelsk har slike ord stor bokstav. Navnet Dagros er et kunavn, og Balder er et hundenavn.');
+  X.note('På norsk skriver vi dager, måneder, språk og høytider med liten bokstav: mandag, juli, norsk, jul. På engelsk har slike ord stor bokstav. Dagros er et kunavn, Bella er en hund, og Pus er en katt.');
   return h;
 }
 
@@ -229,7 +232,7 @@ function bindeord({ level, v }, rng) {
     const q = mix(rng, all.map((l) => l[1])); h += X.sec('Velg bindeord selv. Skriv de to setningene som én.', () => q.map(([a, b, r]) => X.t(`${a}. ${cap(b)}.`, 19) + X.open(`${a}, ${r} ${b}.`, X.lines(1, { h: 54 }), 'binds')).join(''), { gap: 4 });
     h += X.sec('Skriv ferdig setningene.', () => step(B.SLUTT, v, 3, 2, 'sl').map(([a, w]) => start(`${a}, ${w}`, { h: 52 }) + X.lines(1, { h: 50 })).join(''), { gap: 2 });
   }
-  X.note('Foran bindeordet setter vi komma når det binder sammen to hele setninger. Kommaet er trykt på arket; elevene skal legge merke til det, ikke lære regelen. I skrift bruker vi oftere «fordi» enn «for»: Jeg fryser fordi jeg glemte jakka (uten komma).');
+  X.note('Foran bindeordet setter vi komma når det binder sammen to hele setninger. På nivå 1 er kommaet trykt. På nivå 2 og 3 skriver eleven det selv; minn om det, men rett det ikke som feil. I skrift bruker vi oftere «fordi» enn «for»: Jeg fryser fordi jeg glemte jakka (uten komma).');
   return h;
 }
 
@@ -245,7 +248,7 @@ function utvid({ level, v }, rng) {
   } else if (level === 2) {
     h += X.sec('Gjør setningen lengre. Svar på spørsmålene, og skriv hele setningen.', () => U.slice(0, 2).map((u) => X.card(X.col(X.row(pc(u.p, 58) + X.t(u.s, 23), 14) + X.row(['hvor', 'når'].map((k) => linje(k + '?', { lw: 52, w: H2 - 18, h: 50 })).join(''), 8) + X.lines(1, { w: W - 34, h: 54 }), 4), W, 190, 'padding:0 14px;')).join(''));
     h += X.sec('Begynn med når. Skriv ferdig setningen.', () => { X.pushKey(`${X.page().sec}a`, full(U[2])); return X.cream(X.t(`${cap(U[2].hvem)} ${U[2].v} ${U[2].hvor} ${U[2].naar}.`, 20), W, 42, 'justify-content:center;') + start(cap(U[2].naar), { h: 56 }); }, { gap: 5 });
-    h += X.sec('Hvilket ord kom på plass nummer to? Skriv det.', () => X.open(U[2].v, X.lines(1, { h: 52, write: U[2].v }), 'plass2'));
+    h += X.sec(`Hvilket ord kom rett etter «${cap(U[2].naar)}»? Skriv det.`, () => X.open(U[2].v, X.lines(1, { h: 52, write: U[2].v }), 'plass2'));
   } else {
     h += X.sec('Flytt på ordene: Begynn med når. Skriv hele setningen.', () => U.slice(0, 2).map((u) => X.t(`${cap(u.hvem)} ${u.v} ${u.hvor} ${u.naar}.`, 20) + X.open(full(u), X.lines(1, { h: 54, write: full(u) }), 'flytt')).join(''), { gap: 4 });
     h += X.sec('Hva er feil? Skriv setningen riktig.', () => X.t(`${cap(U[2].naar)} ${U[2].hvem} ${U[2].v} ${U[2].hvor}.`, 20, { style: 'text-decoration:underline wavy #D9694F 2px;text-underline-offset:5px' }) + X.open(full(U[2]), X.lines(1, { h: 54, write: full(U[2]) }), 'flytt'), { gap: 4 });
@@ -262,7 +265,7 @@ const PAGES = {
   'G2-705': { fn: toulike, mode: 'toulike', short: 'to like eller to ulike', stage: 13, aim: 'Eleven hører om det kommer én eller to ulike konsonanter etter en kort vokal, og skriver ordet riktig.', hint: 'Legg en brikke for hver lyd: f-i-s-k får fire, k-a-t får tre.' },
   'G2-706': { fn: ordpar, mode: 'ordpar', short: 'tak eller takk', stage: 13, aim: 'Eleven skiller ordpar der bare lengden på vokalen og antall konsonanter er ulikt.', hint: 'Si det ene ordet, og la elevene peke på riktig ordkort.' },
   'G2-707': { fn: kkk, mode: 'kkk', short: 'k eller kk', stage: 13, aim: 'Eleven velger k etter lang vokal og kk etter kort vokal.', hint: 'Lag en vegg med to spalter og heng opp nye ord gjennom uka.' },
-  'G2-708': { fn: emm, mode: 'emm', short: 'm eller mm', stage: 13, aim: 'Eleven skriver én m sist i ordet og mm når det kommer en vokal etter.', hint: 'Lag en liten sang av regelen: Sist i ordet, bare én!' },
+  'G2-708': { fn: emm, mode: 'emm', short: 'm eller mm', stage: 13, aim: 'Eleven skriver én m sist i ordet og mm når vokalen er kort og det kommer en vokal etter.', hint: 'Lag en liten sang av regelen: Sist i ordet, bare én!' },
   'G2-709': { fn: diktat, mode: 'diktat2', short: 'diktat: lang og kort vokal', stage: 13, aim: 'Eleven skriver ord med lang og kort vokal etter det den hører, og retter selv.', hint: 'La elevene velge om de vil skrive fem eller ti ord første gang.' },
   'G2-725': { fn: tegn, mode: 'tegn3', short: 'punktum, spørsmålstegn og utropstegn', stage: 13, aim: 'Eleven velger tegnet som passer til slutt i setningen.', hint: 'Les den samme setningen med tre ulike tegn: «Du kommer.» «Du kommer?» «Du kommer!»' },
   'G2-726': { fn: storbokstav, mode: 'storbokstav', short: 'stor bokstav i navn', stage: 13, aim: 'Eleven skriver stor bokstav først i setningen og i navn, og liten bokstav i dager, måneder og språk.', hint: 'Gå på jakt etter store bokstaver i en bok dere leser.' },

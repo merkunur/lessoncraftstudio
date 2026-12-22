@@ -61,6 +61,10 @@ module.exports = {
       early: [['morning', 10, 'K:same-different-visual', 'K-039'], ['math', 15, 'K:count-how-many', 'K-006'], ['numbers', 10, 'K:shape-naming', 'K-265'], ['closing', 10, 'K:mazes', 'K-405']],
       middle: [['morning', 10, 'K:numeral-formation', 'K-237'], ['math', 15, 'K:number-bonds-k', 'K-274'], ['numbers', 10, 'K:compare-groups', 'K-606'], ['closing', 10, 'K:mazes', 'K-413']],
       late: [['morning', 10, 'K:dot-to-dot-sequence', 'K-294'], ['math', 15, 'K:combine-groups', 'K-028'], ['numbers', 10, 'K:count-sides', 'K-075'], ['closing', 10, 'K:patterns', 'K-049']],
+    }, literacy: {
+      early: [['morning', 10, 'K:category-sort', 'K-042'], ['phonics', 15, 'K:how-many-words', 'K-911'], ['reading', 10, 'K:voice-that-fits', 'K-930'], ['closing', 10, 'K:pre-writing-strokes', 'K-422']],
+      middle: [['morning', 10, 'K:letter-identification', 'K-229'], ['reading', 15, 'K:story-who-where', 'K-742'], ['phonics', 10, 'K:rhyme', 'K-352'], ['closing', 10, 'K:pre-writing-strokes', 'K-424']],
+      late: [['morning', 10, 'K:alphabet-order', 'K-223'], ['phonics', 15, 'K:beginning-sounds', 'K-535'], ['reading', 10, 'K:retell-beginning-middle-end', 'K-941'], ['closing', 10, 'K:pre-writing-strokes', 'K-424']],
     } },
     1: { math: {
       early: [['morning', 10, '1:fluency-within-20', 'G1-214'], ['math', 15, 'K:teen-numbers', 'K-448'], ['numbers', 10, 'K:position-words', 'K-065'], ['closing', 10, 'K:mazes', 'K-411']],

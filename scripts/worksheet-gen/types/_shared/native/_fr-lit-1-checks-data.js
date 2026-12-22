@@ -64,15 +64,15 @@ add('G1-052', 'texte-b', 13, [
   ['Simon a mis sa montre dans une botte. Il a mis sa balle dans une moufle.', 'Où est la montre ?', 'dans une botte', 'dans une moufle', 'sur la table'],
   ['Le panda avale un melon. Puis il avale une banane. Le panda dort sur le dos.', 'Que mange le panda en premier ?', 'un melon', 'une banane', 'un bonbon'],
   ['Tante Lili a un panda. Il porte des patates. Le panda adore les pommes !', 'Que porte le panda ?', 'des patates', 'des pommes', 'des tomates'],
-  ['Mamie a une boule de laine. Le chat vole la boule. Il court dans la rue !', 'Qui vole la boule ?', 'le chat', 'la souris', 'la poule'],
-  ['Lundi, Sami a perdu une dent. Papa a mis la dent dans une boîte.', 'Où est la dent ?', 'dans une boîte', 'dans la bouche', 'sur la table'],
-  ['Léa a une moto rouge. Papi répare la moto. Il a une tache sur la joue !', 'Que répare Papi ?', 'la moto', 'le vélo', 'la montre'],
-  ['La tortue monte sur le talus. Le lapin dort. La tortue a gagné !', 'Qui dort ?', 'le lapin', 'la tortue', 'le mouton'],
-  ['Marion danse avec son papa. Son petit chat danse sur le tapis.', 'Où danse le chat ?', 'sur le tapis', 'sur la table', 'dans la rue'],
-  ['Un pirate a une malle. Dans la malle, il y a une banane. Il adore ça !', 'Que cache la malle ?', 'une banane', 'une robe', 'une montre'],
-  ['Le dragon a mal à une dent. La souris apporte une potion. Le dragon rit.', 'Qui apporte la potion ?', 'la souris', 'le dragon', 'le mouton'],
-  ['Adam a un ballon vert. Paf ! Le ballon tombe sur un cactus. Adam pleure.', 'Où tombe le ballon ?', 'sur un cactus', 'dans la mare', 'sur la moto'],
-].map(([s, q, ...o]) => ({ top: { txt: s }, q, opts: o })));
+  ['Mamie a une poule. La poule vole une tomate. Mamie rit !', 'Que vole la poule ?', 'une tomate', 'une patate', 'une banane'],
+  ['Papa a une malle. Le pantalon est dans la malle. La lampe est sur la table.', 'Où est la lampe ?', 'sur la table', 'dans la malle', 'sur le lit'],
+  ['Léa a une moto. Papi répare la moto. Il a une tache sur la joue !', 'Que répare Papi ?', 'la moto', 'le vélo', 'la montre'],
+  ['La tortue monte sur le mur. Le mouton dort. La tortue rit !', 'Qui dort ?', 'le mouton', 'la tortue', 'le panda'],
+  ['Adam danse dans la rue. Son petit chat danse sur le tapis.', 'Où danse le chat ?', 'sur le tapis', 'dans la rue', 'sur la table'],
+  ['Un pirate a une malle. Dans la malle, il y a une banane. Miam !', 'Qu’y a-t-il dans la malle ?', 'une banane', 'une robe', 'une montre'],
+  ['Un ballon tombe dans la mare. La poule rit. La tortue ramasse le ballon.', 'Qui ramasse le ballon ?', 'la tortue', 'la poule', 'le mouton'],
+  ['Rémi a mal à la jambe. Simon porte Rémi. Nina porte la balle.', 'Qui porte la balle ?', 'Nina', 'Simon', 'Rémi'],
+].map(([s, q, ...o]) => ({ top: { txt: s }, q, opts: o, col: 1 })));
 
 /* ================================================= dictées (l'adulte dit, l'enfant écrit) */
 add('G1-053', 'syllabes', 7, 'li ra fou ché mo su vé jou lé ri chou sa mi fé va rou lu cha vi jo'.split(' ').map((s) => ({ write: s, says: `« ${s} »`, w: 118 })));
@@ -94,7 +94,7 @@ add('G1-730', 'espaces', 13, [
 ].map((o) => ({ opts: o, col: 1 })));
 
 // (no word with a silent e at the end, no « li-on »: their number of syllables depends on the accent)
-add('G1-305', 'nbsyl', 2, [['chat', '1'], ['lapin', '2'], ['éléphant', '3'], ['mouton', '2'], ['kangourou', '3'], ['loup', '1'], ['escargot', '3'], ['canard', '2'], ['pantalon', '3'], ['ours', '1'], ['chapeau', '2'], ['perroquet', '3'], ['lit', '1'], ['papillon', '3'], ['ballon', '2'], ['pain', '1'], ['bateau', '2'], ['chien', '1'], ['dent', '1'], ['main', '1'], ['sac', '1'], ['bol', '1'], ['cochon', '2'], ['hibou', '2'], ['gâteau', '2'], ['citron', '2'], ['panda', '2'], ['poisson', '2'], ['marteau', '2'], ['vélo', '2'], ['robot', '2'], ['champignon', '3'], ['hérisson', '3'], ['parasol', '3'], ['abricot', '3'], ['écureuil', '3'], ['koala', '3'], ['ananas', '3'], ['domino', '3']].map(([pic, n]) => ({ top: { pic }, opts: [n, ...['1', '2', '3'].filter((x) => x !== n)], order: ['1', '2', '3'], kind: 'syl', big: 1 })));
+add('G1-305', 'nbsyl', 2, [['chat', '1'], ['lapin', '2'], ['éléphant', '3'], ['mouton', '2'], ['kangourou', '3'], ['loup', '1'], ['escargot', '3'], ['canard', '2'], ['pantalon', '3'], ['ours', '1'], ['chapeau', '2'], ['perroquet', '3'], ['lit', '1'], ['papillon', '3'], ['ballon', '2'], ['pain', '1'], ['bateau', '2'], ['chien', '1'], ['dent', '1'], ['main', '1'], ['sac', '1'], ['bol', '1'], ['cochon', '2'], ['hibou', '2'], ['gâteau', '2'], ['citron', '2'], ['panda', '2'], ['poisson', '2'], ['marteau', '2'], ['vélo', '2'], ['robot', '2'], ['champignon', '3'], ['hérisson', '3'], ['pélican', '3'], ['toboggan', '3'], ['écureuil', '3'], ['koala', '3'], ['ananas', '3'], ['domino', '3']].map(([pic, n]) => ({ top: { pic }, opts: ['●'.repeat(n), ...['●', '●●', '●●●'].filter((x) => x.length !== +n)], order: ['●', '●●', '●●●'], kind: 'syl', big: 1 })));
 /* ================================================= b ou d, lettres muettes, ponctuation */
 add('G1-051', 'b-ou-d', 19, [['', 'anane', 'b', 'banane'], ['', 'omino', 'd', 'domino'], ['', 'ol', 'b', 'bol'], ['ro', 'e', 'b', 'robe'], ['', 'ouche', 'b', 'bouche'], ['ra', 'is', 'd', 'radis'], ['ta', 'le', 'b', 'table'], ['pan', 'a', 'd', 'panda'], ['', 'allon', 'b', 'ballon'], ['', 'ragon', 'd', 'dragon'], ['ar', 're', 'b', 'arbre'], ['', 'é', 'd', 'dé'], ['', 'oigt', 'd', 'doigt'], ['san', 'ales', 'd', 'sandales'], ['', 'eurre', 'b', 'beurre']]
   .map(([a, z, r, pic]) => ({ top: { trou: [a, z], pic }, opts: [r, ...['b', 'd', 'p'].filter((x) => x !== r)], order: ['b', 'd', 'p'], kind: 'bd', big: 1 })));
@@ -231,4 +231,14 @@ const fiche = (t, p, a, q, ...o) => ({ top: { fiche: [['Titre', t], ['Personnage
 add('G2-665', 'carnet', 32, [
   fiche('Le loup qui aimait la soupe', 'un loup et une fermière', 'J’ai aimé, le loup est drôle.', 'Qui est dans cette histoire ?', 'un loup', 'un ours', 'un roi'), fiche('Le bateau de papier', 'un marin et son chat', 'J’ai aimé, il y a une tempête.', 'Pourquoi l’élève a-t-il aimé ce livre ?', 'Il y a une tempête.', 'Il y a un trésor.', 'Le chat parle.'),
   fiche('La nuit de la chouette', 'une chouette et un hérisson', 'J’ai aimé, les images sont belles.', 'Qui est dans cette histoire ?', 'un hérisson', 'une souris', 'une sorcière'), fiche('Un robot à l’école', 'un robot et deux enfants', 'Je n’ai pas aimé, c’est trop long.', 'Pourquoi l’élève n’a-t-il pas aimé ce livre ?', 'C’est trop long.', 'Ça fait peur.', 'Il n’y a pas d’images.'),
-  fiche('Mamie et le crocodile', 'une mamie et un crocodile', 'J’ai aimé, Mamie n’a peur de rien.', 'Qui est dans cette histoire ?', 'un crocodile', 'un éléphant', 'un canard'), fiche('Le géant qui pleure', 'un géant et une petite fille', 'J’ai aimé, la fin est gentille.', 'Pour
+  fiche('Mamie et le crocodile', 'une mamie et un crocodile', 'J’ai aimé, Mamie n’a peur de rien.', 'Qui est dans cette histoire ?', 'un crocodile', 'un éléphant', 'un canard'), fiche('Le géant qui pleure', 'un géant et une petite fille', 'J’ai aimé, la fin est gentille.', 'Pourquoi l’élève a-t-il aimé ce livre ?', 'La fin est gentille.', 'Le livre est petit.', 'Il y a des dinosaures.'),
+  fiche('Trois souris au cirque', 'trois souris et un magicien', 'J’ai aimé, le magicien tombe tout le temps.', 'Qui est dans cette histoire ?', 'un magicien', 'un tigre', 'un pompier'), fiche('La clé perdue', 'une reine et un renard', 'J’ai aimé, je cherchais la clé, moi aussi.', 'Pourquoi l’élève a-t-il aimé ce livre ?', 'Il cherchait la clé, lui aussi.', 'Le renard chante.', 'La reine est méchante.')]);
+
+/* ================================================= les tâches d'écriture et de parole (grille de l'enseignant) */
+const WRITE = {
+  'G1-679': [],   // (la causerie d’accueil : pas de tâche d’écriture dans l’évaluation)
+  'G1-054': [['copie:mouton', 'Le mouton dort dans le pré.'], ['copie:souris', 'La souris est sous le lit.']],
+  'G1-708': [['phrase:cheval', 'Regarde l’image. Écris une phrase.', 'animals/horse'], ['phrase:chien', 'Regarde l’image. Écris une phrase.', 'animals/dog']],
+  'G1-692': [['poesie:libre', 'Récite la poésie que tu as choisie.'], ['poesie:classe', 'Récite une poésie apprise avec la classe.']],
+};
+module.exports = { ITEMS: D, WRITE };

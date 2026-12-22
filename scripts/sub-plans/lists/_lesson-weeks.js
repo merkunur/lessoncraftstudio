@@ -62,13 +62,16 @@ const planOf = (grade, subject) => unitsFile.plans.find((p) => p.id === 'plan-' 
 const SKIP_IN = (() => { const f = path.join(__dirname, '..', 'skip-pages-lessons.json'); const out = {}; if (!fs.existsSync(f)) return out; for (const [scope, list] of Object.entries(readJson(f)[loc] || {})) out[scope] = new Set(list.map((x) => x.slug)); return out; })();
 let SCOPE = '';
 const free = (used) => (y) => !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
+// (fr-units-2, 2026-12-22) the planner hands out the copy assemble.js will: no copy of a lesson, where fresh-copies.json says so
+const FRESH = readJson(path.join(__dirname, '..', 'fresh-copies.json')), LESSON_COPIES = require('../assemble.js').lessonPages(unitsFile.units);
+const freshHere = () => FRESH.locales.includes(loc) || (FRESH.years || []).includes(loc + ' ' + SCOPE);
 // (fr-units-1, 2026-12-22) pin: the block hands out only pages whose address ends like this (pool: pg:-chou$ = the page of one sound)
 const pinned = (pin) => { const re = pin ? new RegExp(pin) : null; return (y) => !re || re.test(y.slug); };
 // (fr-units-k, 2026-12-22) cfg.oral(grade, subject, week or time of year, key): what the class does together in a moment without a
 // sheet (the French grande section); the sheet of that moment is a spare one, one page and no easier or harder one, as in assemble.js
 function takePages(used, type, level, pin, spare) {
   const pg = pages.get(type);
-  const pick = (r) => { const x = pg[r].filter(pinned(pin)).find(free(used)); if (x) used.add(x.slug); return x ? x.slug : null; };
+  const pick = (r) => { const all = pg[r].filter(pinned(pin)), x = (freshHere() && all.find((y) => free(used)(y) && !LESSON_COPIES.has(y.slug))) || all.find(free(used)); if (x) used.add(x.slug); return x ? x.slug : null; };
   const up = level === 'hard';
   const core = pick(up ? 'hard' : 'core');
   if (!core) return null;

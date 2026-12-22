@@ -3221,8 +3221,38 @@
   "K-111": {
    "family": "syllable-split"
   },
+  "K-112": {
+   "family": "story-sequencing"
+  },
+  "K-113": {
+   "family": "feelings"
+  },
+  "K-115": {
+   "family": "letter-knowledge"
+  },
   "K-116": {
    "family": "cursive-writing"
+  },
+  "K-118": {
+   "family": "verb-forms"
+  },
+  "K-119": {
+   "family": "verb-forms"
+  },
+  "K-120": {
+   "family": "pronouns"
+  },
+  "K-121": {
+   "family": "picture-vocabulary"
+  },
+  "K-123": {
+   "family": "matching"
+  },
+  "K-124": {
+   "family": "sorting-categories"
+  },
+  "K-125": {
+   "family": "word-building"
   },
   "K-201": {
    "family": "science-sort"
@@ -3359,6 +3389,9 @@
   "K-257": {
    "family": "letter-tracing"
   },
+  "K-258": {
+   "family": "letter-tracing"
+  },
   "K-265": {
    "family": "color-by-number"
   },
@@ -3410,6 +3443,9 @@
   "K-287": {
    "family": "singular-plural"
   },
+  "K-288": {
+   "family": "articles"
+  },
   "K-289": {
    "family": "word-tracing"
   },
@@ -3449,11 +3485,17 @@
   "K-309": {
    "family": "dot-to-dot"
   },
+  "K-310": {
+   "family": "word-tracing"
+  },
   "K-311": {
    "family": "word-tracing"
   },
   "K-314": {
    "family": "singular-plural"
+  },
+  "K-315": {
+   "family": "word-tracing"
   },
   "K-318": {
    "family": "sound-boxes"
@@ -3994,6 +4036,13 @@
   "K-808": {
    "family": "healthy-habits"
   },
+  "K-832": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "K-837": {
+   "family": "sight-words"
+  },
   "K-854": {
    "family": "healthy-habits"
   },
@@ -4027,8 +4076,14 @@
   "K-910": {
    "family": "rhyming-words"
   },
+  "K-911": {
+   "family": "phonological-awareness"
+  },
   "K-912": {
    "family": "syllable-split"
+  },
+  "K-914": {
+   "family": "phonological-awareness"
   },
   "K-915": {
    "family": "compound-words"
@@ -4036,11 +4091,26 @@
   "K-916": {
    "family": "sound-boxes"
   },
+  "K-917": {
+   "family": "letter-knowledge"
+  },
   "K-918": {
    "family": "letter-knowledge"
   },
+  "K-920": {
+   "family": "story-sequencing"
+  },
+  "K-922": {
+   "family": "all-about-me"
+  },
+  "K-923": {
+   "family": "picture-word-cards"
+  },
   "K-924": {
    "family": "five-senses"
+  },
+  "K-925": {
+   "family": "picture-vocabulary"
   },
   "K-926": {
    "family": "picture-vocabulary"
@@ -4054,6 +4124,9 @@
   "K-929": {
    "family": "question-words"
   },
+  "K-930": {
+   "family": "opposites"
+  },
   "K-932": {
    "family": "matching"
   },
@@ -4063,8 +4136,17 @@
   "K-934": {
    "family": "read-and-do"
   },
+  "K-935": {
+   "family": "synonyms"
+  },
   "K-936": {
    "family": "opposites"
+  },
+  "K-937": {
+   "family": "question-words"
+  },
+  "K-938": {
+   "family": "sorting-categories"
   },
   "K-940": {
    "family": "story-sequencing"
@@ -4094,6 +4176,9 @@
    "family": "sorting-categories"
   },
   "K-949": {
+   "family": "matching"
+  },
+  "K-951": {
    "family": "matching"
   },
   "K-954": {

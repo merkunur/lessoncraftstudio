@@ -6,6 +6,7 @@
 module.exports = {
   ...require('./nl-lit-2-prent.js'),
   "riem": undefined, // the library picture is the collar of a dog, not a belt
+  "boom": { p: "tree/oak", a: 'de' }, // an ordinary tree, not the one with snow
   "cirkel": { p: "shapes/circle", a: 'de' },
   "baby": { p: "toys/baby", a: 'de' },
   "limonade": { p: "summer/lemonade", a: 'de' },

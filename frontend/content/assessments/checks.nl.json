@@ -46,12 +46,12 @@
        "5c4be2e26bc0c5e7"
       ],
       [
-       "56fa28d6c7c34ef8",
-       "95ad85f7082ad7d4"
+       "35913debb52e90fe",
+       "56fa28d6c7c34ef8"
       ],
       [
-       "cb08ec08500a8c2c",
-       "1c991be77b08d192"
+       "1c991be77b08d192",
+       "cb08ec08500a8c2c"
       ],
       [
        "6ba73c7987348265"
@@ -63,8 +63,8 @@
        2
       ],
       [
-       1,
-       0
+       2,
+       1
       ],
       [
        1,
@@ -117,12 +117,12 @@
        "203f6b542d6d63a7"
       ],
       [
-       "35913debb52e90fe",
-       "f69487ec4672ea5f"
+       "95ad85f7082ad7d4",
+       "b99d565300c40f5c"
       ],
       [
-       "5625fa399cfc98f0",
-       "b0d82beaf7e930a4"
+       "1fe87b81d7234f9d",
+       "1ec2f98d387d7a51"
       ],
       [
        "73df789f8b5f289e"
@@ -134,12 +134,12 @@
        3
       ],
       [
-       1,
+       2,
        0
       ],
       [
-       1,
-       2
+       2,
+       0
       ],
       [
        1
@@ -872,8 +872,8 @@
        "50a70fa058b9f1ab"
       ],
       [
-       "83b40a6730e7203a",
-       "8e5f06f3cf5e6f18"
+       "765ffc237c068014",
+       "5bf8a36484ff3c4d"
       ]
      ],
      "pos": [
@@ -886,8 +886,8 @@
        null
       ],
       [
-       1,
-       2
+       2,
+       0
       ]
      ],
      "kinds": [
@@ -931,8 +931,8 @@
        "f97453607ad8f394"
       ],
       [
-       "bed6d6bbf5488f2e",
-       "b9be1d5d7ac41961"
+       "8e5f06f3cf5e6f18",
+       "8455ef4dbfc71646"
       ]
      ],
      "pos": [
@@ -945,8 +945,8 @@
        null
       ],
       [
-       1,
-       2
+       2,
+       0
       ]
      ],
      "kinds": [
@@ -1186,16 +1186,16 @@
      "pages": 2,
      "cards": [
       [
-       "fc333c88937b168f",
+       "9341f24f2b4d42ca",
        "aef2983ab7287195"
       ],
       [
-       "8d585f260c112c88",
-       "7d73591bd5a497a4"
+       "22ccec1b791826a1",
+       "adbde8594be21230"
       ],
       [
-       "2f90c7dc3570c8e1",
-       "fe9d7ed0b6190a2f"
+       "e08bfc8ecb99f0d5",
+       "76529a1b57b5c6bc"
       ],
       [
        "4ff049d8fb982533"
@@ -1203,16 +1203,16 @@
      ],
      "pos": [
       [
-       1,
-       0
-      ],
-      [
-       1,
-       0
+       0,
+       2
       ],
       [
        0,
        1
+      ],
+      [
+       1,
+       0
       ],
       [
        1
@@ -1224,12 +1224,12 @@
        "·tweede"
       ],
       [
-       "·aabb",
-       "·abc"
+       "·abc",
+       "·aabb"
       ],
       [
-       "·tweede",
-       "·eerste"
+       "·eerste",
+       "·tweede"
       ],
       [
        "? ?"
@@ -1257,16 +1257,16 @@
      "pages": 2,
      "cards": [
       [
-       "9fda36857c472ce8",
-       "741f270482353625"
+       "f9475bce1825e3a0",
+       "e3d7cc5c050ba317"
       ],
       [
-       "2a2b86d6f23f0569",
-       "22ccec1b791826a1"
+       "a92f94b9df12daed",
+       "8d585f260c112c88"
       ],
       [
-       "76529a1b57b5c6bc",
-       "f8f09edc464d303f"
+       "75e04ca1931df484",
+       "2f90c7dc3570c8e1"
       ],
       [
        "b17eb2c0d6c61d2c"
@@ -1275,15 +1275,15 @@
      "pos": [
       [
        2,
+       2
+      ],
+      [
+       0,
        1
       ],
       [
        0,
        0
-      ],
-      [
-       1,
-       1
       ],
       [
        0
@@ -1295,12 +1295,12 @@
        "·tweede"
       ],
       [
-       "·aabb",
-       "·abc"
+       "·abc",
+       "·aabb"
       ],
       [
-       "·tweede",
-       "·eerste"
+       "·eerste",
+       "·tweede"
       ],
       [
        "? ?"
@@ -5195,27 +5195,34 @@
    "parts": [
     {
      "part": 1,
+     "lesson": 1,
+     "title": "Kwart over en kwart voor",
+     "type": "G2-250",
+     "tasks": 1
+    },
+    {
+     "part": 2,
      "lesson": 2,
      "title": "Wijzers tekenen: kwart over en kwart voor",
      "type": "G1-235",
      "tasks": 2
     },
     {
-     "part": 2,
+     "part": 3,
      "lesson": 4,
      "title": "Hoeveel dagen ertussen?",
      "type": "G2-312",
      "tasks": 2
     },
     {
-     "part": 3,
+     "part": 4,
      "lesson": 5,
      "title": "Munten tellen in centen",
      "type": "G1-229",
      "tasks": 2
     },
     {
-     "part": 4,
+     "part": 5,
      "lesson": 7,
      "title": "Gepast betalen",
      "type": "G2-472",
@@ -5223,7 +5230,6 @@
     }
    ],
    "notCovered": [
-    1,
     3,
     6,
     8,
@@ -5232,8 +5238,11 @@
    ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
+      [
+       "cfdb14643f0f0a18"
+      ],
       [
        "bc03382fa3d79b43",
        "90618109ef94d89c"
@@ -5252,6 +5261,9 @@
      ],
      "pos": [
       [
+       2
+      ],
+      [
        null,
        null
       ],
@@ -5269,6 +5281,9 @@
      ],
      "kinds": [
       [
+       "·kwart voor"
+      ],
+      [
        "write 1",
        "write 1"
       ],
@@ -5285,6 +5300,9 @@
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
       [
        0,
        0
@@ -5303,8 +5321,11 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
+      [
+       "624420a141cb12d1"
+      ],
       [
        "35bcf19772754ed9",
        "7b2b03e5fd039c3f"
@@ -5323,6 +5344,9 @@
      ],
      "pos": [
       [
+       0
+      ],
+      [
        null,
        null
       ],
@@ -5340,6 +5364,9 @@
      ],
      "kinds": [
       [
+       "·kwart voor"
+      ],
+      [
        "write 1",
        "write 1"
       ],
@@ -5356,6 +5383,9 @@
       ]
      ],
      "sizes": [
+      [
+       0
+      ],
       [
        0,
        0

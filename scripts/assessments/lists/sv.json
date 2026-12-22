@@ -356,7 +356,8 @@
  "theme": {
   "K-063": "animals",
   "G1-155": "animals",
-  "G1-260": "animals"
+  "G1-260": "animals",
+  "K-289": "animals"
  },
  "avoidEcho": [
   "G3-312"
@@ -3147,5 +3148,9 @@
    }
   }
  },
- "listenMark": "^(sv-f-|year-k-|placement-(counting-number-sense|addition-subtraction-facts|letters-sounds)$)"
+ "listenMark": "^(sv-f-|year-k-|placement-(counting-number-sense|addition-subtraction-facts|letters-sounds)$)",
+ "instructionLesson": {
+  "K-329@K:segment-phonemes": "Säg ordet till bilden långsamt. Rita en prick för varje ljud du hör. Din lärare skriver siffran i rutan.",
+  "G1-139@1:measure-length-units#mata-langd-med-klossar": "Hur lång är bilden? Räkna rutorna under den, från den ena änden till den andra, och säg hur många rutor lång den är. Din lärare skriver talet i rutan."
+ }
 }

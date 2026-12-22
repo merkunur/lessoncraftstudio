@@ -487,6 +487,554 @@
    ]
   },
   {
+   "id": "year-k-literacy-end",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "evaluations-francais-grande-section",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "frk-lit-rentree-ecouter-parler",
+     "lesson": "K:write-my-name#mon-prenom",
+     "n": 2,
+     "title": "Mon prénom : les lettres qui sont à moi",
+     "type": "K-921",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:greet-ask-and-tell#bonjour-je-m-appelle",
+       "n": 3,
+       "title": "Bonjour, je m’appelle… : saluer, demander, répondre",
+       "type": "K-922"
+      },
+      {
+       "lesson": "K:listening-to-noises#loto-sonore",
+       "n": 5,
+       "title": "Loto sonore : quel bruit entends-tu ?",
+       "type": "K-903"
+      },
+      {
+       "lesson": "K:voice-that-fits#chuchoter-parler-chanter",
+       "n": 6,
+       "title": "Chuchoter, parler, chanter : jouer avec sa voix",
+       "type": "K-930"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-syllabes",
+     "lesson": "K:count-syllables#scander-et-compter",
+     "n": 2,
+     "title": "Je frappe et je compte les syllabes",
+     "type": "K-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:long-and-short-words#mot-long-mot-court",
+       "n": 4,
+       "title": "Mot long, mot court : le train et la coccinelle",
+       "type": "K-904"
+      },
+      {
+       "lesson": "K:same-syllable#la-meme-syllabe",
+       "n": 5,
+       "title": "La même syllabe au début, la même à la fin",
+       "type": "K-111"
+      },
+      {
+       "lesson": "K:syllable-blend-take-away-swap#enlever-ajouter-inverser",
+       "n": 6,
+       "title": "J’enlève, j’ajoute, j’inverse une syllabe",
+       "type": "K-912"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-mots-categories",
+     "lesson": "K:category-sort#ranger-par-categorie",
+     "n": 2,
+     "title": "Je range les mots par catégorie",
+     "type": "K-042",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:act-out-verbs#mimer-les-verbes",
+       "n": 6,
+       "title": "Marcher, ramper, bondir : je mime les verbes",
+       "type": "K-935"
+      },
+      {
+       "lesson": "K:opposites#les-contraires",
+       "n": 5,
+       "title": "Les contraires en images",
+       "type": "K-351"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-ecouter-des-histoires",
+     "lesson": "K:book-parts#je-decouvre-un-album",
+     "n": 1,
+     "title": "Je découvre un album : titre, auteur, illustrateur",
+     "type": "K-925",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:character-feelings#que-ressent-le-personnage",
+       "n": 7,
+       "title": "Que ressent le personnage ? Que veut-il ?",
+       "type": "K-113"
+      },
+      {
+       "lesson": "K:story-sequencing#dans-l-ordre",
+       "n": 5,
+       "title": "Je remets l’histoire dans l’ordre",
+       "type": "K-379"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-comptines-rimes",
+     "lesson": "K:rhyme-and-beat-in-poems#dire-des-comptines",
+     "n": 1,
+     "title": "Dire et frapper des comptines",
+     "type": "K-910",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:rhyme#ca-rime-ou-pas",
+       "n": 2,
+       "title": "Ça rime ou pas ?",
+       "type": "K-352"
+      },
+      {
+       "lesson": "K:same-or-different-words#pareil-ou-pas",
+       "n": 5,
+       "title": "Poule ou boule ? Pareil ou pas pareil",
+       "type": "K-914"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-alphabet-trois-ecritures",
+     "lesson": "K:letter-identification#retrouver-une-lettre",
+     "n": 1,
+     "title": "Je retrouve une lettre parmi les autres",
+     "type": "K-229",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:letter-case#capitales-et-minuscules",
+       "n": 2,
+       "title": "Capitales et minuscules vont ensemble",
+       "type": "K-222"
+      },
+      {
+       "lesson": "K:letter-case#trois-ecritures",
+       "n": 3,
+       "title": "Un mot, trois écritures : capitales, scripte, cursive",
+       "type": "K-115"
+      },
+      {
+       "lesson": "K:alphabet-order#la-frise-alphabetique",
+       "n": 7,
+       "title": "La frise alphabétique et la chanson de l’alphabet",
+       "type": "K-223"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-dire-raconter",
+     "lesson": "K:say-who#il-elle-ils-elles",
+     "n": 4,
+     "title": "Il, elle, ils, elles : de qui parle-t-on ?",
+     "type": "K-120",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:articles#le-ou-la",
+       "n": 5,
+       "title": "Le ou la ? Le petit mot devant",
+       "type": "K-288"
+      },
+      {
+       "lesson": "K:describe-and-say-more#devinettes",
+       "n": 6,
+       "title": "Devinettes : je décris, les autres devinent",
+       "type": "K-928"
+      },
+      {
+       "lesson": "K:make-the-sentence-longer#j-allonge-ma-phrase",
+       "n": 7,
+       "title": "J’allonge ma phrase : parce que, pour, quand",
+       "type": "K-937"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-entendre-les-sons",
+     "lesson": "K:beginning-sounds#le-meme-premier-son",
+     "n": 1,
+     "title": "Ça commence pareil : le même premier son",
+     "type": "K-535",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:digraphs-k#ou-ou-on",
+       "n": 3,
+       "title": "ou ou on ? Deux lettres pour un son",
+       "type": "K-378"
+      },
+      {
+       "lesson": "K:push-the-sounds#fusionner-avec-des-jetons",
+       "n": 6,
+       "title": "Je colle les sons : ch… a, chat !",
+       "type": "K-916"
+      },
+      {
+       "lesson": "K:segment-phonemes#un-point-par-son",
+       "n": 8,
+       "title": "Un point par son : je découpe le mot",
+       "type": "K-329"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-contes-et-personnages",
+     "lesson": "K:tale-characters#portraits-de-personnages",
+     "n": 1,
+     "title": "Le loup, la sorcière, l’ogre : portraits de personnages",
+     "type": "K-121",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:predict-and-find-clues#que-va-t-il-se-passer",
+       "n": 2,
+       "title": "Que va-t-il se passer ? Je cherche des indices",
+       "type": "K-940"
+      },
+      {
+       "lesson": "K:characters-in-a-play#theatre-de-marottes",
+       "n": 4,
+       "title": "Je joue le conte avec des marottes",
+       "type": "K-944"
+      },
+      {
+       "lesson": "K:compare-two-stories#comparer-deux-contes",
+       "n": 5,
+       "title": "Deux contes avec un loup : pareil, pas pareil",
+       "type": "K-943"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-a-quoi-servent-les-ecrits",
+     "lesson": "K:print-around-us#les-ecrits-autour-de-nous",
+     "n": 1,
+     "title": "Les écrits autour de nous : à quoi servent-ils ?",
+     "type": "K-905",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:class-tools#les-outils-de-la-classe",
+       "n": 2,
+       "title": "Les outils de la classe : où trouver la réponse ?",
+       "type": "K-123"
+      },
+      {
+       "lesson": "K:ways-to-send-a-message#a-qui-j-ecris",
+       "n": 6,
+       "title": "À qui est-ce que j’écris ? Carte, message, affiche",
+       "type": "K-739"
+      },
+      {
+       "lesson": "K:types-of-texts#album-poesie-documentaire",
+       "n": 3,
+       "title": "Une histoire, une poésie ou un documentaire ?",
+       "type": "K-938"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-premiers-ecrits",
+     "lesson": "K:cvc-build#j-ecris-moto-velo",
+     "n": 3,
+     "title": "J’écris moto et vélo avec les lettres mobiles",
+     "type": "K-125",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:spell-first-words#je-memorise-un-mot",
+       "n": 4,
+       "title": "Je cache le mot et je l’écris de mémoire",
+       "type": "K-837"
+      },
+      {
+       "lesson": "K:choose-a-book-and-read#mon-livre-prefere",
+       "n": 8,
+       "title": "Mon livre préféré : je le choisis et je dis pourquoi",
+       "type": "K-951"
+      }
+     ]
+    }
+   ],
+   "left": [
+    {
+     "unit": "frk-lit-geste-graphisme",
+     "reason": "the unit has no unit check with a part"
+    },
+    {
+     "unit": "frk-lit-ecrire-en-cursive",
+     "reason": "the unit has no unit check with a part"
+    }
+   ]
+  },
+  {
+   "id": "year-k-literacy-middle",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "evaluations-francais-grande-section",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "frk-lit-rentree-ecouter-parler",
+     "lesson": "K:write-my-name#mon-prenom",
+     "n": 2,
+     "title": "Mon prénom : les lettres qui sont à moi",
+     "type": "K-921",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:listening-to-noises#loto-sonore",
+       "n": 5,
+       "title": "Loto sonore : quel bruit entends-tu ?",
+       "type": "K-903"
+      },
+      {
+       "lesson": "K:voice-that-fits#chuchoter-parler-chanter",
+       "n": 6,
+       "title": "Chuchoter, parler, chanter : jouer avec sa voix",
+       "type": "K-930"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-rentree-ecouter-parler",
+     "lesson": "K:greet-ask-and-tell#bonjour-je-m-appelle",
+     "n": 3,
+     "title": "Bonjour, je m’appelle… : saluer, demander, répondre",
+     "type": "K-922",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:listening-to-noises#loto-sonore",
+       "n": 5,
+       "title": "Loto sonore : quel bruit entends-tu ?",
+       "type": "K-903"
+      },
+      {
+       "lesson": "K:voice-that-fits#chuchoter-parler-chanter",
+       "n": 6,
+       "title": "Chuchoter, parler, chanter : jouer avec sa voix",
+       "type": "K-930"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-syllabes",
+     "lesson": "K:count-syllables#scander-et-compter",
+     "n": 2,
+     "title": "Je frappe et je compte les syllabes",
+     "type": "K-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:long-and-short-words#mot-long-mot-court",
+       "n": 4,
+       "title": "Mot long, mot court : le train et la coccinelle",
+       "type": "K-904"
+      },
+      {
+       "lesson": "K:same-syllable#la-meme-syllabe",
+       "n": 5,
+       "title": "La même syllabe au début, la même à la fin",
+       "type": "K-111"
+      },
+      {
+       "lesson": "K:syllable-blend-take-away-swap#enlever-ajouter-inverser",
+       "n": 6,
+       "title": "J’enlève, j’ajoute, j’inverse une syllabe",
+       "type": "K-912"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-mots-categories",
+     "lesson": "K:category-sort#ranger-par-categorie",
+     "n": 2,
+     "title": "Je range les mots par catégorie",
+     "type": "K-042",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:act-out-verbs#mimer-les-verbes",
+       "n": 6,
+       "title": "Marcher, ramper, bondir : je mime les verbes",
+       "type": "K-935"
+      },
+      {
+       "lesson": "K:opposites#les-contraires",
+       "n": 5,
+       "title": "Les contraires en images",
+       "type": "K-351"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-ecouter-des-histoires",
+     "lesson": "K:book-parts#je-decouvre-un-album",
+     "n": 1,
+     "title": "Je découvre un album : titre, auteur, illustrateur",
+     "type": "K-925",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:character-feelings#que-ressent-le-personnage",
+       "n": 7,
+       "title": "Que ressent le personnage ? Que veut-il ?",
+       "type": "K-113"
+      },
+      {
+       "lesson": "K:story-sequencing#dans-l-ordre",
+       "n": 5,
+       "title": "Je remets l’histoire dans l’ordre",
+       "type": "K-379"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-comptines-rimes",
+     "lesson": "K:rhyme-and-beat-in-poems#dire-des-comptines",
+     "n": 1,
+     "title": "Dire et frapper des comptines",
+     "type": "K-910",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:rhyme#ca-rime-ou-pas",
+       "n": 2,
+       "title": "Ça rime ou pas ?",
+       "type": "K-352"
+      },
+      {
+       "lesson": "K:same-or-different-words#pareil-ou-pas",
+       "n": 5,
+       "title": "Poule ou boule ? Pareil ou pas pareil",
+       "type": "K-914"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 107.5,
+    "of": 215,
+    "units": [
+     {
+      "unit": "frk-lit-rentree-ecouter-parler",
+      "lastDay": 15
+     },
+     {
+      "unit": "frk-lit-geste-graphisme",
+      "lastDay": 26
+     },
+     {
+      "unit": "frk-lit-syllabes",
+      "lastDay": 41
+     },
+     {
+      "unit": "frk-lit-mots-categories",
+      "lastDay": 58
+     },
+     {
+      "unit": "frk-lit-ecouter-des-histoires",
+      "lastDay": 77
+     },
+     {
+      "unit": "frk-lit-comptines-rimes",
+      "lastDay": 94
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-k-literacy-beginning",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "evaluations-francais-grande-section",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "frk-lit-rentree-ecouter-parler",
+     "lesson": "K:listening-to-noises#loto-sonore",
+     "n": 5,
+     "title": "Loto sonore : quel bruit entends-tu ?",
+     "type": "K-903",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "frk-lit-syllabes",
+     "lesson": "K:count-syllables#scander-et-compter",
+     "n": 2,
+     "title": "Je frappe et je compte les syllabes",
+     "type": "K-233",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "frk-lit-syllabes",
+     "lesson": "K:long-and-short-words#mot-long-mot-court",
+     "n": 4,
+     "title": "Mot long, mot court : le train et la coccinelle",
+     "type": "K-904",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "frk-lit-mots-categories",
+     "lesson": "K:category-sort#ranger-par-categorie",
+     "n": 2,
+     "title": "Je range les mots par catégorie",
+     "type": "K-042",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "frk-lit-mots-categories",
+     "lesson": "K:opposites#les-contraires",
+     "n": 5,
+     "title": "Les contraires en images",
+     "type": "K-351",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "frk-lit-mots-categories",
+     "lesson": "K:act-out-verbs#mimer-les-verbes",
+     "n": 6,
+     "title": "Marcher, ramper, bondir : je mime les verbes",
+     "type": "K-935",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
+  },
+  {
    "id": "year-1-math-end",
    "grade": "1",
    "subject": "math",
@@ -1250,31 +1798,12 @@
     },
     {
      "unit": "fr1-lit-sons-c-g-e-oi-eu-z",
-     "lesson": "1:letter-sound-intro#son-eu",
-     "n": 5,
-     "title": "Le son « eu » : eu, œu",
-     "type": "G1-052",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "1:letter-sound-intro#son-b-ou-d",
-       "n": 6,
-       "title": "b ou d ? Je ne les confonds plus",
-       "type": "G1-051"
-      },
-      {
-       "lesson": "1:silent-final-letters#lettres-finales-muettes",
-       "n": 8,
-       "title": "chat, chaton : la lettre que je n’entends pas",
-       "type": "G1-058"
-      },
-      {
-       "lesson": "2:sentence-types#point-question-exclamation",
-       "n": 9,
-       "title": "Point, point d’interrogation, point d’exclamation",
-       "type": "G2-638"
-      }
-     ]
+     "lesson": "1:silent-final-letters#lettres-finales-muettes",
+     "n": 8,
+     "title": "chat, chaton : la lettre que je n’entends pas",
+     "type": "G1-058",
+     "rank": null,
+     "placed": "[fr-units-1] Reading words is asked in the short text of part 4; the silent letter is the new thing of this unit for reading and spelling."
     }
    ],
    "taughtBy": {
@@ -1329,44 +1858,230 @@
    "plan": "plan-1-literacy",
    "parts": [
     {
-     "unit": "fr1-lit-bienvenue-au-cp",
-     "lesson": "K:spoken-written-words#lettre-mot-phrase",
+     "unit": "frk-lit-rentree-ecouter-parler",
+     "lesson": "K:write-my-name#mon-prenom",
      "n": 2,
-     "title": "Une lettre, un mot, une phrase",
-     "type": "G1-685",
-     "rank": null,
-     "level": 1
+     "title": "Mon prénom : les lettres qui sont à moi",
+     "type": "K-921",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:greet-ask-and-tell#bonjour-je-m-appelle",
+       "n": 3,
+       "title": "Bonjour, je m’appelle… : saluer, demander, répondre",
+       "type": "K-922"
+      },
+      {
+       "lesson": "K:listening-to-noises#loto-sonore",
+       "n": 5,
+       "title": "Loto sonore : quel bruit entends-tu ?",
+       "type": "K-903"
+      },
+      {
+       "lesson": "K:voice-that-fits#chuchoter-parler-chanter",
+       "n": 6,
+       "title": "Chuchoter, parler, chanter : jouer avec sa voix",
+       "type": "K-930"
+      }
+     ]
     },
     {
-     "unit": "fr1-lit-bienvenue-au-cp",
-     "lesson": "K:vowels-consonants#voyelles-et-consonnes",
-     "n": 3,
-     "title": "Voyelles et consonnes",
-     "type": "K-230",
-     "rank": null,
-     "level": 1
+     "unit": "frk-lit-syllabes",
+     "lesson": "K:count-syllables#scander-et-compter",
+     "n": 2,
+     "title": "Je frappe et je compte les syllabes",
+     "type": "K-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:long-and-short-words#mot-long-mot-court",
+       "n": 4,
+       "title": "Mot long, mot court : le train et la coccinelle",
+       "type": "K-904"
+      },
+      {
+       "lesson": "K:same-syllable#la-meme-syllabe",
+       "n": 5,
+       "title": "La même syllabe au début, la même à la fin",
+       "type": "K-111"
+      },
+      {
+       "lesson": "K:syllable-blend-take-away-swap#enlever-ajouter-inverser",
+       "n": 6,
+       "title": "J’enlève, j’ajoute, j’inverse une syllabe",
+       "type": "K-912"
+      }
+     ]
     },
     {
-     "unit": "fr1-lit-bienvenue-au-cp",
-     "lesson": "1:syllables-split#les-syllabes-du-mot",
+     "unit": "frk-lit-mots-categories",
+     "lesson": "K:category-sort#ranger-par-categorie",
+     "n": 2,
+     "title": "Je range les mots par catégorie",
+     "type": "K-042",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:act-out-verbs#mimer-les-verbes",
+       "n": 6,
+       "title": "Marcher, ramper, bondir : je mime les verbes",
+       "type": "K-935"
+      },
+      {
+       "lesson": "K:opposites#les-contraires",
+       "n": 5,
+       "title": "Les contraires en images",
+       "type": "K-351"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-ecouter-des-histoires",
+     "lesson": "K:book-parts#je-decouvre-un-album",
+     "n": 1,
+     "title": "Je découvre un album : titre, auteur, illustrateur",
+     "type": "K-925",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:character-feelings#que-ressent-le-personnage",
+       "n": 7,
+       "title": "Que ressent le personnage ? Que veut-il ?",
+       "type": "K-113"
+      },
+      {
+       "lesson": "K:story-sequencing#dans-l-ordre",
+       "n": 5,
+       "title": "Je remets l’histoire dans l’ordre",
+       "type": "K-379"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-comptines-rimes",
+     "lesson": "K:rhyme-and-beat-in-poems#dire-des-comptines",
+     "n": 1,
+     "title": "Dire et frapper des comptines",
+     "type": "K-910",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:rhyme#ca-rime-ou-pas",
+       "n": 2,
+       "title": "Ça rime ou pas ?",
+       "type": "K-352"
+      },
+      {
+       "lesson": "K:same-or-different-words#pareil-ou-pas",
+       "n": 5,
+       "title": "Poule ou boule ? Pareil ou pas pareil",
+       "type": "K-914"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-alphabet-trois-ecritures",
+     "lesson": "K:letter-identification#retrouver-une-lettre",
+     "n": 1,
+     "title": "Je retrouve une lettre parmi les autres",
+     "type": "K-229",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:letter-case#capitales-et-minuscules",
+       "n": 2,
+       "title": "Capitales et minuscules vont ensemble",
+       "type": "K-222"
+      },
+      {
+       "lesson": "K:letter-case#trois-ecritures",
+       "n": 3,
+       "title": "Un mot, trois écritures : capitales, scripte, cursive",
+       "type": "K-115"
+      },
+      {
+       "lesson": "K:alphabet-order#la-frise-alphabetique",
+       "n": 7,
+       "title": "La frise alphabétique et la chanson de l’alphabet",
+       "type": "K-223"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-dire-raconter",
+     "lesson": "K:say-who#il-elle-ils-elles",
      "n": 4,
-     "title": "J’entends et je découpe les syllabes",
-     "type": "G1-305",
-     "rank": null,
-     "level": 1
+     "title": "Il, elle, ils, elles : de qui parle-t-on ?",
+     "type": "K-120",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:articles#le-ou-la",
+       "n": 5,
+       "title": "Le ou la ? Le petit mot devant",
+       "type": "K-288"
+      },
+      {
+       "lesson": "K:describe-and-say-more#devinettes",
+       "n": 6,
+       "title": "Devinettes : je décris, les autres devinent",
+       "type": "K-928"
+      },
+      {
+       "lesson": "K:make-the-sentence-longer#j-allonge-ma-phrase",
+       "n": 7,
+       "title": "J’allonge ma phrase : parce que, pour, quand",
+       "type": "K-937"
+      }
+     ]
     },
     {
-     "unit": "fr1-lit-bienvenue-au-cp",
-     "lesson": "K:story-questions#j-ecoute-une-histoire",
-     "n": 5,
-     "title": "J’écoute une histoire et je retiens l’essentiel",
-     "type": "G1-687",
-     "rank": null,
-     "level": 1
+     "unit": "frk-lit-entendre-les-sons",
+     "lesson": "K:beginning-sounds#le-meme-premier-son",
+     "n": 1,
+     "title": "Ça commence pareil : le même premier son",
+     "type": "K-535",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:digraphs-k#ou-ou-on",
+       "n": 3,
+       "title": "ou ou on ? Deux lettres pour un son",
+       "type": "K-378"
+      },
+      {
+       "lesson": "K:push-the-sounds#fusionner-avec-des-jetons",
+       "n": 6,
+       "title": "Je colle les sons : ch… a, chat !",
+       "type": "K-916"
+      },
+      {
+       "lesson": "K:segment-phonemes#un-point-par-son",
+       "n": 8,
+       "title": "Un point par son : je découpe le mot",
+       "type": "K-329"
+      }
+     ]
     }
    ],
-   "from": "entry",
-   "firstWeeks": 12
+   "from": "end-of-K",
+   "cut": [
+    {
+     "unit": "frk-lit-contes-et-personnages",
+     "lesson": "K:tale-characters#portraits-de-personnages",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "frk-lit-a-quoi-servent-les-ecrits",
+     "lesson": "K:print-around-us#les-ecrits-autour-de-nous",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "frk-lit-premiers-ecrits",
+     "lesson": "K:cvc-build#j-ecris-moto-velo",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    }
+   ]
   },
   {
    "id": "year-2-math-end",
@@ -2808,6 +3523,15 @@
      "unit": "fr1-lit-sons-n-p-t-d-b-on-an",
      "lesson": "K:read-decodable-text#je-lis-une-petite-histoire",
      "reason": "[fr-units-1] Reading a short text alone: the goal of the first half of the year."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fr1-lit-sons-c-g-e-oi-eu-z",
+     "lessons": [
+      "1:silent-final-letters#lettres-finales-muettes"
+     ],
+     "reason": "[fr-units-1] Reading words is asked in the short text of part 4; the silent letter is the new thing of this unit for reading and spelling."
     }
    ]
   }

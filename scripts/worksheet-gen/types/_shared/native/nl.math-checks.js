@@ -28,16 +28,21 @@ const LINKS = 'Welk plaatje staat links van de lijn?', RECHTS = 'Welk plaatje st
 const kant = [
   ['animals/cat', 'toys/ball', 'vehicles/car', 0], ['fruits/apple', 'animals/dog', 'toys/robot', 0], ['vehicles/bus', 'flowers/tulip', 'animals/duck', 0], ['toys/kite', 'fruits/banana', 'animals/pig', 0],
   ['vehicles/train', 'fruits/pear', 'animals/sheep', 1], ['flowers/rose', 'vehicles/boat', 'toys/doll', 1], ['animals/horse', 'fruits/lemon', 'vehicles/bicycle', 1], ['toys/blocks', 'flowers/sunflower', 'vehicles/truck', 1],
+  ['animals/elephant', 'fruits/orange', 'vehicles/airplane', 0], ['fruits/pineapple', 'toys/teddy_bear', 'animals/cat', 0], ['flowers/sunflower', 'vehicles/car', 'fruits/strawberry', 0], ['vehicles/helicopter', 'animals/sheep', 'toys/ball', 0],
+  ['fruits/banana', 'animals/duck', 'toys/teddy_bear', 1], ['vehicles/truck', 'fruits/orange', 'animals/elephant', 1], ['toys/robot', 'flowers/tulip', 'fruits/pineapple', 1], ['animals/pig', 'vehicles/airplane', 'flowers/rose', 1],
 ].map(([a, b, c, rechts]) => (rechts ? { q: RECHTS, fig: lijn([a, b], [c]), pics: pics(c, a, b) } : { q: LINKS, fig: lijn([a], [b, c]), pics: pics(a, b, c) }));
 const HOOG = ['Welk plaatje staat bovenaan?', 'Welk plaatje staat in het midden?', 'Welk plaatje staat onderaan?'];
 const rijen = [
   ['fruits/apple', 'animals/cat', 'toys/ball', 1], ['vehicles/car', 'flowers/tulip', 'animals/duck', 1], ['toys/robot', 'fruits/pear', 'vehicles/bus', 1], ['animals/pig', 'vehicles/boat', 'fruits/banana', 1],
   ['toys/kite', 'animals/dog', 'vehicles/train', 0], ['flowers/rose', 'fruits/orange', 'toys/doll', 0], ['animals/sheep', 'vehicles/bicycle', 'fruits/lemon', 2], ['fruits/strawberry', 'toys/blocks', 'animals/horse', 2],
+  ['animals/elephant', 'vehicles/truck', 'fruits/pineapple', 1], ['toys/teddy_bear', 'flowers/sunflower', 'vehicles/airplane', 1], ['vehicles/helicopter', 'animals/dog', 'fruits/pear', 0], ['fruits/banana', 'toys/ball', 'animals/cat', 0],
+  ['flowers/tulip', 'vehicles/car', 'animals/pig', 2], ['toys/kite', 'fruits/apple', 'vehicles/boat', 2],
 ].map(([a, b, c, at]) => { const l = [a, b, c]; return { q: HOOG[at], fig: grid([[a], [b], [c]], 38), pics: pics(l[at], ...l.filter((x, i) => i !== at)) }; });
 
 // tel de plaatjes en kies het cijfer (les: tellen en getallen natrekken tot 10); de twee andere getallen lijken op het goede of liggen ernaast
 const cijfer = (n) => ({ html: '<span style="font-family:Nunito,sans-serif;font-weight:800;font-size:30px;line-height:1.25;min-width:34px;text-align:center;display:inline-block">' + n + '</span>', choice: 'het getal ' + n });
-const telItems = [['fruits/apple', 6, 9, 5], ['animals/duck', 4, 7, 5], ['toys/ball', 7, 1, 8], ['vehicles/car', 3, 8, 4], ['flowers/tulip', 9, 6, 8], ['animals/cat', 8, 3, 7], ['fruits/banana', 5, 2, 6], ['vehicles/boat', 10, 9, 1]]
+const telItems = [['fruits/apple', 6, 9, 5], ['animals/duck', 4, 7, 5], ['toys/ball', 7, 1, 8], ['vehicles/car', 3, 8, 4], ['flowers/tulip', 9, 6, 8], ['animals/cat', 8, 3, 7], ['fruits/banana', 5, 2, 6], ['vehicles/boat', 10, 9, 1],
+  ['animals/dog', 7, 4, 8], ['fruits/pear', 3, 8, 5], ['toys/robot', 9, 6, 7], ['animals/pig', 6, 5, 9], ['fruits/lemon', 8, 9, 3], ['vehicles/bicycle', 5, 6, 2], ['flowers/rose', 4, 1, 7], ['toys/kite', 10, 1, 8]]
   .map(([p, n, a, b]) => { const rows = []; for (let i = 0; i < n; i += 5) rows.push(Array(Math.min(5, n - i)).fill(p)); return { q: 'Tel de plaatjes. Welk getal hoort erbij?', fig: grid(rows, 30), opts: [n, a, b].map(cijfer) }; });
 // de kleurcode: elk getal heeft een kleur; het woord staat erbij, zodat het blad ook in zwart-wit werkt
 const TINT = { rood: '#D93A2B', blauw: '#2F6FC4', geel: '#F2C230', groen: '#3F9A4A' };
@@ -206,19 +211,22 @@ const of = [
 /* ------------------------------------------------ groep 2: reeksen (het vervolg is niet altijd het eerste plaatje van de reeks) */
 const REEKS = 'Kijk naar de reeks. Wat komt erna?';
 const ab = (a, b, foil, kind) => ({ q: REEKS, kind, fig: grid([[...(kind === 'eerste' ? [a, b, a, b] : [a, b, a, b, a]), '?']], 34), pics: kind === 'eerste' ? pics(a, b, foil) : pics(b, a, foil) });
-const reeksItems = [['animals/cat', 'toys/ball', 'vehicles/car'], ['fruits/apple', 'fruits/banana', 'animals/dog'], ['vehicles/bus', 'flowers/tulip', 'animals/duck'], ['animals/pig', 'toys/robot', 'fruits/pear']].map((l) => ab(...l, 'eerste'))
-  .concat([['animals/sheep', 'vehicles/boat', 'fruits/lemon'], ['toys/kite', 'animals/horse', 'flowers/rose'], ['fruits/strawberry', 'vehicles/train', 'toys/doll'], ['flowers/sunflower', 'toys/blocks', 'animals/elephant']].map((l) => ab(...l, 'tweede')));
+const reeksItems = [['animals/cat', 'toys/ball', 'vehicles/car'], ['fruits/apple', 'fruits/banana', 'animals/dog'], ['vehicles/bus', 'flowers/tulip', 'animals/duck'], ['animals/pig', 'toys/robot', 'fruits/pear'], ['animals/elephant', 'fruits/orange', 'toys/kite'], ['vehicles/truck', 'flowers/rose', 'animals/horse'], ['toys/teddy_bear', 'fruits/lemon', 'vehicles/boat'], ['vehicles/bicycle', 'animals/sheep', 'flowers/sunflower']].map((l) => ab(...l, 'eerste'))
+  .concat([['animals/sheep', 'vehicles/boat', 'fruits/lemon'], ['toys/kite', 'animals/horse', 'flowers/rose'], ['fruits/strawberry', 'vehicles/train', 'toys/doll'], ['flowers/sunflower', 'toys/blocks', 'animals/elephant'], ['fruits/pineapple', 'animals/dog', 'vehicles/bus'], ['vehicles/airplane', 'fruits/pear', 'toys/robot'], ['animals/duck', 'toys/ball', 'fruits/apple'], ['vehicles/car', 'flowers/tulip', 'animals/cat']].map((l) => ab(...l, 'tweede')));
 const abc = (l, n) => ({ q: REEKS, kind: 'abc', fig: grid([[...Array.from({ length: 6 + n }, (_, i) => l[i % 3]), '?']], n === 2 ? 23 : 27), pics: pics(l[n], ...l.filter((x, i) => i !== n)) });
 const aabb = (a, b, n) => { const l = [a, a, b, b]; return { q: REEKS, kind: 'aabb', fig: grid([[...Array.from({ length: n }, (_, i) => l[i % 4]), '?']], n === 8 ? 23 : 27), pics: pics(l[n % 4], l[n % 4] === a ? b : a) }; };
 const abcItems = [abc(['animals/dog', 'fruits/apple', 'vehicles/car'], 1), abc(['toys/ball', 'animals/duck', 'flowers/tulip'], 2), abc(['fruits/banana', 'vehicles/boat', 'animals/cat'], 1), abc(['vehicles/bus', 'fruits/pear', 'toys/robot'], 2), abc(['flowers/rose', 'animals/pig', 'toys/kite'], 1),
-  aabb('animals/horse', 'fruits/lemon', 6), aabb('vehicles/bicycle', 'toys/doll', 8), aabb('fruits/orange', 'animals/sheep', 7), aabb('toys/teddy_bear', 'vehicles/truck', 6), aabb('flowers/sunflower', 'fruits/strawberry', 8)];
+  abc(['animals/elephant', 'vehicles/truck', 'fruits/lemon'], 2), abc(['toys/teddy_bear', 'flowers/sunflower', 'animals/horse'], 1), abc(['fruits/pineapple', 'vehicles/bicycle', 'toys/doll'], 2), abc(['animals/sheep', 'fruits/orange', 'vehicles/train'], 1),
+  aabb('animals/horse', 'fruits/lemon', 6), aabb('vehicles/bicycle', 'toys/doll', 8), aabb('fruits/orange', 'animals/sheep', 7), aabb('toys/teddy_bear', 'vehicles/truck', 6), aabb('flowers/sunflower', 'fruits/strawberry', 8),
+  aabb('animals/dog', 'toys/ball', 6), aabb('vehicles/car', 'fruits/pear', 7), aabb('flowers/tulip', 'animals/duck', 8), aabb('fruits/banana', 'vehicles/boat', 6)];
 const { picImg } = require('../de-check-kit.js');
 const GROOT = 42, KLEIN = 21;
 const stap = (p, px) => '<div class="fc-cell" style="width:46px;height:46px">' + picImg(p, px) + '</div>';
 const maat = (p, s) => ({ pic: [p, s === 'grote' ? 46 : 23], choice: W[p].replace(' ', ' ' + s + ' ') });
 const grootKlein = (p, start, kind) => { const other = start === GROOT ? KLEIN : GROOT, n = kind === 'eerste' ? 4 : 5, px = (i) => (i % 2 ? other : start), w = (x) => (x === GROOT ? 'grote' : 'kleine');
   return { q: REEKS, kind, fig: { key: 'groot-klein ' + [p, start, n].join('-'), html: () => '<div class="fc-grid"><div class="fc-row">' + Array.from({ length: n }, (_, i) => stap(p, px(i))).join('') + '<div class="fc-cell fc-gap" style="width:46px;height:46px;font-size:20px">?</div></div></div>' }, opts: [maat(p, w(px(n))), maat(p, w(px(n + 1)))] }; };
-const maatItems = [['animals/cat', GROOT, 'eerste'], ['toys/ball', KLEIN, 'eerste'], ['fruits/apple', GROOT, 'eerste'], ['animals/duck', KLEIN, 'eerste'], ['vehicles/car', GROOT, 'tweede'], ['flowers/tulip', KLEIN, 'tweede'], ['animals/pig', GROOT, 'tweede'], ['fruits/pear', KLEIN, 'tweede']].map((l) => grootKlein(...l));
+const maatItems = [['animals/cat', GROOT, 'eerste'], ['toys/ball', KLEIN, 'eerste'], ['fruits/apple', GROOT, 'eerste'], ['animals/duck', KLEIN, 'eerste'], ['vehicles/car', GROOT, 'tweede'], ['flowers/tulip', KLEIN, 'tweede'], ['animals/pig', GROOT, 'tweede'], ['fruits/pear', KLEIN, 'tweede'],
+  ['animals/elephant', GROOT, 'eerste'], ['toys/teddy_bear', KLEIN, 'eerste'], ['fruits/orange', GROOT, 'eerste'], ['animals/horse', KLEIN, 'eerste'], ['vehicles/truck', GROOT, 'tweede'], ['flowers/sunflower', KLEIN, 'tweede'], ['animals/dog', GROOT, 'tweede'], ['fruits/lemon', KLEIN, 'tweede']].map((l) => grootKlein(...l));
 
 /* ------------------------------------------------ groep 5: de stip op de getallenlijn (een kaart naar boven, een kaart naar beneden); de klok op de minuut */
 const lijnFig = (n, van, tot) => { const x = (v) => 24 + (v - van) / (tot - van) * 240, t = (s, cx) => '<text x="' + cx + '" y="58" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="15" fill="#3A3530">' + s + '</text>';
@@ -231,10 +239,13 @@ const wijzers = (u, m) => { const p = (deg, r) => { const a = (deg - 90) * Math.
 const digi = (u, m) => (u > 12 ? u - 12 : u) + ':' + String(m).padStart(2, '0');
 const minuutItems = [[7, 23], [2, 48], [10, 7], [4, 36], [8, 52], [1, 14], [11, 41], [5, 18], [9, 33], [3, 57], [1, 38], [2, 16], [3, 22], [4, 9], [5, 47], [6, 13], [6, 51], [7, 39], [8, 24], [9, 8], [10, 42], [11, 19]].map(([u, m]) => ({ q: 'Hoe laat is het?', kind: m < 30 ? 'voor half' : 'na half', fig: wijzers(u, m), right: digi(u, m), wrong: [m < 30 ? digi(u, m + 5) : digi(u + 1, m), digi(u, m < 30 ? m + 30 : m - 30)] }));
 
+// groep 4: kwart over en kwart voor (bij kwart voor staat de kleine wijzer al bijna op het volgende uur)
+const kwartItems = Array.from({ length: 12 }, (_, i) => i + 1).flatMap((u) => [15, 45].map((m) => ({ q: 'Hoe laat is het?', kind: m === 15 ? 'kwart over' : 'kwart voor', fig: wijzers(u, m), right: digi(u, m), wrong: m === 15 ? [digi(u, 45), digi(u + 1, 15)] : [digi(u + 1, 45), digi(u, 15)] })));
+
 module.exports = batch({
   'K-046': { say: true, items: reeksItems }, 'K-047': { say: true, items: abcItems }, 'K-050': { say: true, items: maatItems },
   'G2-221': { items: stipItems([37, 48, 26, 69, 18, 87, 43, 62, 74, 31, 53, 92], 10, 'tiental') }, 'G3-323': { items: stipItems([270, 480, 160, 690, 380, 820, 540, 710, 230, 620], 100, 'honderdtal') },
-  'G3-354': { items: minuutItems },
+  'G3-354': { items: minuutItems }, 'G2-250': { items: kwartItems },
   'K-467': { say: true, items: telItems }, 'K-266': { say: true, items: kleurItems },
   'G1-574': { say: true, items: meetItems },
   'G3-371': { items: keerItems }, 'G3-356': { items: tijdItems },

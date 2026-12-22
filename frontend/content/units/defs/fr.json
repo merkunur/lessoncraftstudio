@@ -1,6 +1,1367 @@
 {
  "units": [
   {
+   "id": "frk-lit-rentree-ecouter-parler",
+   "slug": "se-presenter-ecouter-parler-grande-section",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "La rentrée : se présenter, écouter, parler",
+   "metaTitle": "Langage oral GS : se présenter, écouter, parler | Séquence",
+   "metaDescription": "Français GS : 12 séances en {W} semaines pour se présenter, reconnaître son prénom, écouter les bruits, jouer avec sa voix, fixer les règles de parole.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#c-est-moi",
+     "types": [
+      "K-323",
+      "K-342"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-323": "C’est moi : mon prénom, mon âge, ma famille",
+      "K-342": "Mes choses préférées"
+     }
+    },
+    {
+     "point": "K:write-my-name",
+     "id": "K:write-my-name#mon-prenom",
+     "types": [
+      "K-921"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:greet-ask-and-tell",
+     "id": "K:greet-ask-and-tell#bonjour-je-m-appelle",
+     "types": [
+      "K-922"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:talk-rules",
+     "id": "K:talk-rules#regles-de-parole",
+     "types": [
+      "K-923"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:listening-to-noises",
+     "id": "K:listening-to-noises#loto-sonore",
+     "types": [
+      "K-903"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:voice-that-fits",
+     "id": "K:voice-that-fits#chuchoter-parler-chanter",
+     "types": [
+      "K-930"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-geste-graphisme",
+   "slug": "geste-d-ecriture-et-graphisme-grande-section",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Le geste d'écriture : bien tenir son crayon, tracer des lignes",
+   "metaTitle": "Graphisme GS : tenue du crayon, lignes et ponts | Séquence",
+   "metaDescription": "Français GS : 8 séances en {W} semaines pour s'installer, tenir son crayon, puis tracer lignes droites, lignes brisées, vagues et ponts.",
+   "weeks": 8,
+   "lessons": [
+    {
+     "point": "1:sit-and-hold-the-pencil",
+     "id": "1:sit-and-hold-the-pencil#je-m-installe-pour-ecrire",
+     "types": [
+      "G1-964"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#lignes-droites-et-obliques",
+     "types": [
+      "K-422",
+      "K-385"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-422": "Debout, couché, penché",
+      "K-385": "Graphisme : traits verticaux, obliques et croix"
+     }
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#lignes-brisees",
+     "types": [
+      "K-244",
+      "K-423"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-244": "Graphisme : lignes droites et zigzags",
+      "K-423": "L’orage sur le camping"
+     },
+     "prefer": [
+      "graphisme-facile-meubles-nb-k244-4"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#vagues-et-ponts",
+     "types": [
+      "K-245",
+      "K-431"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-245": "Graphisme : vagues et ponts",
+      "K-431": "Une carte postale de la mer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-syllabes",
+   "slug": "jouer-avec-les-syllabes-grande-section",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Jouer avec les mots et les syllabes",
+   "metaTitle": "Phonologie GS : les syllabes | Séquence",
+   "metaDescription": "Français GS : 12 séances en {W} semaines pour compter les mots, scander et classer les syllabes, puis en enlever, en ajouter, en inverser une.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "K:how-many-words",
+     "id": "K:how-many-words#les-mots-de-la-phrase",
+     "types": [
+      "K-911"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:count-syllables",
+     "id": "K:count-syllables#scander-et-compter",
+     "types": [
+      "K-233"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null
+    },
+    {
+     "point": "K:count-syllables",
+     "id": "K:count-syllables#classer-par-syllabes",
+     "types": [
+      "K-234"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null
+    },
+    {
+     "point": "K:long-and-short-words",
+     "id": "K:long-and-short-words#mot-long-mot-court",
+     "types": [
+      "K-904"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:same-syllable",
+     "id": "K:same-syllable#la-meme-syllabe",
+     "types": [
+      "K-111"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "id": "K:syllable-blend-take-away-swap#enlever-ajouter-inverser",
+     "types": [
+      "K-912"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-mots-categories",
+   "slug": "vocabulaire-categories-et-contraires-grande-section",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Des mots pour parler : catégories, contraires, intrus",
+   "metaTitle": "Vocabulaire GS : catégories et contraires | Séquence",
+   "metaDescription": "Français GS : 14 séances en {W} semaines pour dire les mots du corpus, les ranger par catégorie, trouver l'intrus et les contraires, mimer des verbes.",
+   "weeks": 8,
+   "lessons": [
+    {
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#l-imagier-de-la-semaine",
+     "types": [
+      "K-324",
+      "K-347"
+     ],
+     "tool": "picture-word-wall",
+     "activity": null,
+     "prefer": [
+      "imagier-fruits-k324-148",
+      "imagier-facile-fruits-k324-50",
+      "imagier-difficile-fruits-k324-242",
+      "imagier-fruits-nb-k324-149",
+      "imagier-facile-animaux-du-zoo-k347-3",
+      "imagier-difficile-animaux-de-compagnie-k347-5"
+     ]
+    },
+    {
+     "point": "K:category-sort",
+     "id": "K:category-sort#ranger-par-categorie",
+     "types": [
+      "K-235",
+      "K-042"
+     ],
+     "tool": "sorting-hoops",
+     "activity": "mims-baskets.category-sort.l-k-5-a",
+     "titles": {
+      "K-042": "Faire le tri : deux bacs"
+     }
+    },
+    {
+     "point": "K:category-sort",
+     "id": "K:category-sort#decouper-et-trier",
+     "types": [
+      "K-240",
+      "K-264"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:category-odd-one-out",
+     "id": "K:category-odd-one-out#chercher-l-intrus",
+     "types": [
+      "K-043"
+     ],
+     "tool": "wodb",
+     "activity": "ziggy-odd-one-out.category.l-1-5-a"
+    },
+    {
+     "point": "K:opposites",
+     "id": "K:opposites#les-contraires",
+     "types": [
+      "K-351"
+     ],
+     "tool": null,
+     "activity": "opposites.antonyms.k-l-5-b"
+    },
+    {
+     "point": "K:act-out-verbs",
+     "id": "K:act-out-verbs#mimer-les-verbes",
+     "types": [
+      "K-935"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:bilingual-cards",
+     "id": "K:bilingual-cards#un-mot-plusieurs-langues",
+     "types": [
+      "K-350"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-350": "Imagier bilingue : français et une autre langue"
+     },
+     "prefer": [
+      "imagier-animaux-du-zoo-k350",
+      "imagier-vetements-nb-k350-6-es",
+      "imagier-facile-accessoires-k350-pt",
+      "imagier-difficile-plage-nb-k350-2-it"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-ecouter-des-histoires",
+   "slug": "ecouter-et-comprendre-une-histoire-grande-section",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Écouter et comprendre une histoire",
+   "metaTitle": "Compréhension GS : écouter une histoire | Séquence",
+   "metaDescription": "Français GS : 16 séances en {W} semaines pour ouvrir un album, dire qui fait quoi, ordonner les images, nommer les émotions des personnages.",
+   "weeks": 8,
+   "lessons": [
+    {
+     "point": "K:book-parts",
+     "id": "K:book-parts#je-decouvre-un-album",
+     "types": [
+      "K-925"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:left-to-right",
+     "id": "K:left-to-right#de-gauche-a-droite",
+     "types": [
+      "K-917"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:story-who-where",
+     "id": "K:story-who-where#qui-ou-quoi",
+     "types": [
+      "K-742"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:story-that-repeats",
+     "id": "K:story-that-repeats#le-conte-en-randonnee",
+     "types": [
+      "K-112"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:story-sequencing",
+     "id": "K:story-sequencing#dans-l-ordre",
+     "types": [
+      "K-379"
+     ],
+     "tool": "story-line",
+     "activity": null
+    },
+    {
+     "point": "K:story-sequencing",
+     "id": "K:story-sequencing#d-abord-ensuite-enfin",
+     "types": [
+      "K-381"
+     ],
+     "tool": null,
+     "activity": "story-spine.role.rl-k-3",
+     "titles": {
+      "K-381": "D’abord, ensuite, enfin : les images à découper"
+     }
+    },
+    {
+     "point": "K:character-feelings",
+     "id": "K:character-feelings#que-ressent-le-personnage",
+     "types": [
+      "K-113"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:story-questions",
+     "id": "K:story-questions#j-ecoute-et-je-reponds",
+     "types": [
+      "G1-687"
+     ],
+     "tool": null,
+     "activity": "picture-story.read.rl-k-1",
+     "core": {
+      "G1-687": 1
+     },
+     "noHard": [
+      "G1-687"
+     ],
+     "prefer": [
+      "lecture-comprehension-facile-g1687-7",
+      "lecture-comprehension-facile-g1687-10"
+     ],
+     "titles": {
+      "G1-687": "J’écoute une histoire et j’entoure les images"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-comptines-rimes",
+   "slug": "comptines-et-rimes-grande-section",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Comptines, rimes et mots bien prononcés",
+   "metaTitle": "Phonologie GS : comptines et rimes | Séquence",
+   "metaDescription": "Français GS : 14 séances en {W} semaines pour dire des comptines, trouver des rimes, distinguer poule et boule et bien prononcer s, ch, br, bl.",
+   "weeks": 9,
+   "lessons": [
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "K:rhyme-and-beat-in-poems#dire-des-comptines",
+     "types": [
+      "K-910"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#ca-rime-ou-pas",
+     "types": [
+      "K-352"
+     ],
+     "tool": null,
+     "activity": "rhyme-shop.rhyme.rf-k-2-a",
+     "titles": {
+      "K-352": "Ça rime ou pas ?"
+     }
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#relier-les-rimes",
+     "types": [
+      "K-232"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#memory-des-rimes",
+     "types": [
+      "K-537"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:same-or-different-words",
+     "id": "K:same-or-different-words#pareil-ou-pas",
+     "types": [
+      "K-914"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:say-close-sounds",
+     "id": "K:say-close-sounds#consonnes-proches",
+     "types": [
+      "K-114"
+     ],
+     "titles": {
+      "K-114": "Deux sons proches : f ou v, s ou z, p ou b, t ou d, k ou g"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conscience-phonologique-k114-consonnesproches",
+      "conscience-phonologique-k114-2-consonnesproches",
+      "conscience-phonologique-k114-3-consonnesproches",
+      "conscience-phonologique-k114-4-consonnesproches",
+      "conscience-phonologique-k114-5-consonnesproches",
+      "conscience-phonologique-facile-k114-6-consonnesproches",
+      "conscience-phonologique-facile-k114-7-consonnesproches",
+      "conscience-phonologique-facile-k114-8-consonnesproches",
+      "conscience-phonologique-facile-k114-9-consonnesproches",
+      "conscience-phonologique-facile-k114-10-consonnesproches",
+      "conscience-phonologique-difficile-k114-11-consonnesproches",
+      "conscience-phonologique-difficile-k114-12-consonnesproches",
+      "conscience-phonologique-difficile-k114-13-consonnesproches",
+      "conscience-phonologique-difficile-k114-14-consonnesproches",
+      "conscience-phonologique-difficile-k114-15-consonnesproches"
+     ]
+    },
+    {
+     "point": "K:say-close-sounds",
+     "id": "K:say-close-sounds#s-ch-j-et-br-cr-bl",
+     "types": [
+      "K-114"
+     ],
+     "titles": {
+      "K-114": "Deux sons proches : ch ou s, ch ou j, br ou cr, bl ou pl"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conscience-phonologique-k114-schjetbrcrbl",
+      "conscience-phonologique-k114-2-schjetbrcrbl",
+      "conscience-phonologique-k114-3-schjetbrcrbl",
+      "conscience-phonologique-k114-4-schjetbrcrbl",
+      "conscience-phonologique-k114-5-schjetbrcrbl",
+      "conscience-phonologique-facile-k114-6-schjetbrcrbl",
+      "conscience-phonologique-facile-k114-7-schjetbrcrbl",
+      "conscience-phonologique-facile-k114-8-schjetbrcrbl",
+      "conscience-phonologique-facile-k114-9-schjetbrcrbl",
+      "conscience-phonologique-facile-k114-10-schjetbrcrbl",
+      "conscience-phonologique-difficile-k114-11-schjetbrcrbl",
+      "conscience-phonologique-difficile-k114-12-schjetbrcrbl",
+      "conscience-phonologique-difficile-k114-13-schjetbrcrbl",
+      "conscience-phonologique-difficile-k114-14-schjetbrcrbl",
+      "conscience-phonologique-difficile-k114-15-schjetbrcrbl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-alphabet-trois-ecritures",
+   "slug": "alphabet-et-trois-ecritures-grande-section",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Les lettres : leur nom, leur son, leurs trois écritures",
+   "metaTitle": "GS : l'alphabet et les trois écritures | Séquence",
+   "metaDescription": "Français GS : 14 séances en {W} semaines pour nommer les lettres, relier capitale, scripte et cursive, ne plus confondre b et d.",
+   "weeks": 8,
+   "lessons": [
+    {
+     "point": "K:letter-identification",
+     "id": "K:letter-identification#retrouver-une-lettre",
+     "types": [
+      "K-229",
+      "K-327"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-327": "La lettre cachée dans les mots"
+     },
+     "prefer": [
+      "lettre-de-la-semaine-k327-2-a",
+      "lettre-de-la-semaine-facile-k327-20-i",
+      "lettre-de-la-semaine-difficile-k327-32-e"
+     ]
+    },
+    {
+     "point": "K:letter-case",
+     "id": "K:letter-case#capitales-et-minuscules",
+     "types": [
+      "K-222"
+     ],
+     "tool": null,
+     "activity": "choice-board.letter-case.rf-k-1-d"
+    },
+    {
+     "point": "K:letter-case",
+     "id": "K:letter-case#trois-ecritures",
+     "types": [
+      "K-115"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#nom-et-son-de-la-lettre",
+     "types": [
+      "K-317"
+     ],
+     "tool": null,
+     "activity": "choice-board.beginning-sound.rf-k-3-a",
+     "titles": {
+      "K-317": "La lettre de la semaine"
+     },
+     "prefer": [
+      "lettre-de-la-semaine-k317",
+      "lettre-de-la-semaine-k317-13-m",
+      "lettre-de-la-semaine-facile-k317-20-a",
+      "lettre-de-la-semaine-difficile-k317-51-s"
+     ]
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#ecrire-en-capitales",
+     "types": [
+      "K-258",
+      "K-238"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "exitType": "K-238",
+     "prefer": [
+      "ecriture-des-lettres-k238-13-l",
+      "ecriture-des-lettres-k238-21-t",
+      "ecriture-des-lettres-facile-k238-43-l",
+      "ecriture-des-lettres-difficile-k238-73-l"
+     ]
+    },
+    {
+     "point": "K:letter-identification",
+     "id": "K:letter-identification#b-d-p-q",
+     "types": [
+      "G1-726"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:alphabet-order",
+     "id": "K:alphabet-order#la-frise-alphabetique",
+     "types": [
+      "K-309",
+      "K-223"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-309": "Points à relier dans l’ordre de l’alphabet"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-ecrire-en-cursive",
+   "slug": "ecriture-cursive-grande-section",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Écrire en cursive : des boucles aux premiers mots",
+   "metaTitle": "Écriture cursive GS : lettres et premiers mots | Séquence",
+   "metaDescription": "Français GS : 14 séances en {W} semaines pour tracer des boucles, puis e, l, i, u, t, c, a, o, m, n, attacher deux lettres, écrire son prénom.",
+   "weeks": 11,
+   "lessons": [
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#boucles-et-spirales",
+     "types": [
+      "K-246",
+      "K-424"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-246": "Graphisme : boucles et spirales",
+      "K-424": "L’escargot, la sucette et le nœud"
+     }
+    },
+    {
+     "point": "K:cursive-letters",
+     "id": "K:cursive-letters#les-boucles-e-l",
+     "types": [
+      "K-116"
+     ],
+     "titles": {
+      "K-116": "J’écris les lettres à boucles : e, l"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ecriture-cursive-k116-lesbouclesel",
+      "ecriture-cursive-k116-2-lesbouclesel",
+      "ecriture-cursive-k116-3-lesbouclesel",
+      "ecriture-cursive-k116-4-lesbouclesel",
+      "ecriture-cursive-k116-5-lesbouclesel",
+      "ecriture-cursive-facile-k116-6-lesbouclesel",
+      "ecriture-cursive-facile-k116-7-lesbouclesel",
+      "ecriture-cursive-facile-k116-8-lesbouclesel",
+      "ecriture-cursive-facile-k116-9-lesbouclesel",
+      "ecriture-cursive-facile-k116-10-lesbouclesel",
+      "ecriture-cursive-difficile-k116-11-lesbouclesel",
+      "ecriture-cursive-difficile-k116-12-lesbouclesel",
+      "ecriture-cursive-difficile-k116-13-lesbouclesel",
+      "ecriture-cursive-difficile-k116-14-lesbouclesel",
+      "ecriture-cursive-difficile-k116-15-lesbouclesel"
+     ]
+    },
+    {
+     "point": "K:cursive-letters",
+     "id": "K:cursive-letters#les-pointes-i-u-t",
+     "types": [
+      "K-116"
+     ],
+     "titles": {
+      "K-116": "J’écris les lettres à pointes : i, u, t"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ecriture-cursive-k116-lespointesiut",
+      "ecriture-cursive-k116-2-lespointesiut",
+      "ecriture-cursive-k116-3-lespointesiut",
+      "ecriture-cursive-k116-4-lespointesiut",
+      "ecriture-cursive-k116-5-lespointesiut",
+      "ecriture-cursive-facile-k116-6-lespointesiut",
+      "ecriture-cursive-facile-k116-7-lespointesiut",
+      "ecriture-cursive-facile-k116-8-lespointesiut",
+      "ecriture-cursive-facile-k116-9-lespointesiut",
+      "ecriture-cursive-facile-k116-10-lespointesiut",
+      "ecriture-cursive-difficile-k116-11-lespointesiut",
+      "ecriture-cursive-difficile-k116-12-lespointesiut",
+      "ecriture-cursive-difficile-k116-13-lespointesiut",
+      "ecriture-cursive-difficile-k116-14-lespointesiut",
+      "ecriture-cursive-difficile-k116-15-lespointesiut"
+     ]
+    },
+    {
+     "point": "K:cursive-letters",
+     "id": "K:cursive-letters#les-rondes-c-a-o-d",
+     "types": [
+      "K-116"
+     ],
+     "titles": {
+      "K-116": "J’écris les lettres rondes : c, a, o, d"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ecriture-cursive-k116-lesrondescaod",
+      "ecriture-cursive-k116-2-lesrondescaod",
+      "ecriture-cursive-k116-3-lesrondescaod",
+      "ecriture-cursive-k116-4-lesrondescaod",
+      "ecriture-cursive-k116-5-lesrondescaod",
+      "ecriture-cursive-facile-k116-6-lesrondescaod",
+      "ecriture-cursive-facile-k116-7-lesrondescaod",
+      "ecriture-cursive-facile-k116-8-lesrondescaod",
+      "ecriture-cursive-facile-k116-9-lesrondescaod",
+      "ecriture-cursive-facile-k116-10-lesrondescaod",
+      "ecriture-cursive-difficile-k116-11-lesrondescaod",
+      "ecriture-cursive-difficile-k116-12-lesrondescaod",
+      "ecriture-cursive-difficile-k116-13-lesrondescaod",
+      "ecriture-cursive-difficile-k116-14-lesrondescaod",
+      "ecriture-cursive-difficile-k116-15-lesrondescaod"
+     ]
+    },
+    {
+     "point": "K:cursive-letters",
+     "id": "K:cursive-letters#les-ponts-m-n-p",
+     "types": [
+      "K-116"
+     ],
+     "titles": {
+      "K-116": "J’écris les lettres à ponts : m, n, p"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ecriture-cursive-k116-lespontsmnp",
+      "ecriture-cursive-k116-2-lespontsmnp",
+      "ecriture-cursive-k116-3-lespontsmnp",
+      "ecriture-cursive-k116-4-lespontsmnp",
+      "ecriture-cursive-k116-5-lespontsmnp",
+      "ecriture-cursive-facile-k116-6-lespontsmnp",
+      "ecriture-cursive-facile-k116-7-lespontsmnp",
+      "ecriture-cursive-facile-k116-8-lespontsmnp",
+      "ecriture-cursive-facile-k116-9-lespontsmnp",
+      "ecriture-cursive-facile-k116-10-lespontsmnp",
+      "ecriture-cursive-difficile-k116-11-lespontsmnp",
+      "ecriture-cursive-difficile-k116-12-lespontsmnp",
+      "ecriture-cursive-difficile-k116-13-lespontsmnp",
+      "ecriture-cursive-difficile-k116-14-lespontsmnp",
+      "ecriture-cursive-difficile-k116-15-lespontsmnp"
+     ]
+    },
+    {
+     "point": "K:cursive-joins",
+     "id": "K:cursive-joins#attacher-deux-lettres",
+     "types": [
+      "K-117"
+     ],
+     "titles": {
+      "K-117": "J’attache deux lettres"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ecriture-cursive-k117-attacherdeuxlettres",
+      "ecriture-cursive-k117-2-attacherdeuxlettres",
+      "ecriture-cursive-k117-3-attacherdeuxlettres",
+      "ecriture-cursive-k117-4-attacherdeuxlettres",
+      "ecriture-cursive-k117-5-attacherdeuxlettres",
+      "ecriture-cursive-facile-k117-6-attacherdeuxlettres",
+      "ecriture-cursive-facile-k117-7-attacherdeuxlettres",
+      "ecriture-cursive-facile-k117-8-attacherdeuxlettres",
+      "ecriture-cursive-facile-k117-9-attacherdeuxlettres",
+      "ecriture-cursive-facile-k117-10-attacherdeuxlettres",
+      "ecriture-cursive-difficile-k117-11-attacherdeuxlettres",
+      "ecriture-cursive-difficile-k117-12-attacherdeuxlettres",
+      "ecriture-cursive-difficile-k117-13-attacherdeuxlettres",
+      "ecriture-cursive-difficile-k117-14-attacherdeuxlettres",
+      "ecriture-cursive-difficile-k117-15-attacherdeuxlettres"
+     ]
+    },
+    {
+     "point": "K:cursive-joins",
+     "id": "K:cursive-joins#mon-prenom-en-cursive",
+     "types": [
+      "K-117"
+     ],
+     "titles": {
+      "K-117": "Mon prénom et mes premiers mots attachés"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ecriture-cursive-k117-monprenomencursive",
+      "ecriture-cursive-k117-2-monprenomencursive",
+      "ecriture-cursive-k117-3-monprenomencursive",
+      "ecriture-cursive-k117-4-monprenomencursive",
+      "ecriture-cursive-k117-5-monprenomencursive",
+      "ecriture-cursive-facile-k117-6-monprenomencursive",
+      "ecriture-cursive-facile-k117-7-monprenomencursive",
+      "ecriture-cursive-facile-k117-8-monprenomencursive",
+      "ecriture-cursive-facile-k117-9-monprenomencursive",
+      "ecriture-cursive-facile-k117-10-monprenomencursive",
+      "ecriture-cursive-difficile-k117-11-monprenomencursive",
+      "ecriture-cursive-difficile-k117-12-monprenomencursive",
+      "ecriture-cursive-difficile-k117-13-monprenomencursive",
+      "ecriture-cursive-difficile-k117-14-monprenomencursive",
+      "ecriture-cursive-difficile-k117-15-monprenomencursive"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-dire-raconter",
+   "slug": "dire-decrire-raconter-grande-section",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Dire, décrire, raconter : construire ses phrases",
+   "metaTitle": "Langage oral GS : dire, décrire, raconter | Séquence",
+   "metaDescription": "Français GS : 14 séances en {W} semaines pour raconter, dire avant, pendant et après, décrire, employer il, elle, ils, elles, allonger ses phrases.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "K:tell-an-experience",
+     "id": "K:tell-an-experience#je-raconte",
+     "types": [
+      "K-927"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:say-what-i-did",
+     "id": "K:say-what-i-did#avant-pendant-apres",
+     "types": [
+      "K-118"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:say-when",
+     "id": "K:say-when#hier-aujourd-hui-demain",
+     "types": [
+      "K-119"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:say-who",
+     "id": "K:say-who#il-elle-ils-elles",
+     "types": [
+      "K-120"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:articles",
+     "id": "K:articles#le-ou-la",
+     "types": [
+      "K-288",
+      "K-348"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "id": "K:describe-and-say-more#devinettes",
+     "types": [
+      "K-928"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:make-the-sentence-longer",
+     "id": "K:make-the-sentence-longer#j-allonge-ma-phrase",
+     "types": [
+      "K-937"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-entendre-les-sons",
+   "slug": "entendre-les-sons-des-mots-grande-section",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Entendre les sons dans les mots",
+   "metaTitle": "Phonologie GS : les sons dans les mots | Séquence",
+   "metaDescription": "Français GS : 16 séances en {W} semaines pour entendre le premier son, distinguer ou et on, situer un son dans le mot, compter les sons.",
+   "weeks": 15,
+   "lessons": [
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#le-meme-premier-son",
+     "types": [
+      "K-535"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#l-ou-r",
+     "types": [
+      "K-328"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-328": "Écoute le début : deux lettres, deux sons"
+     },
+     "prefer": [
+      "lettre-de-la-semaine-k328",
+      "lettre-de-la-semaine-k328-4-t"
+     ]
+    },
+    {
+     "point": "K:digraphs-k",
+     "id": "K:digraphs-k#ou-ou-on",
+     "types": [
+      "K-378"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-378": "Deux sons : ou, on"
+     },
+     "prefer": [
+      "sons-complexes-k378",
+      "sons-complexes-k378-7",
+      "sons-complexes-facile-k378-9",
+      "sons-complexes-difficile-k378-17"
+     ]
+    },
+    {
+     "point": "K:say-close-sounds",
+     "id": "K:say-close-sounds#a-ou-an-o-ou-on",
+     "types": [
+      "K-114"
+     ],
+     "titles": {
+      "K-114": "Deux sons proches : a ou an, o ou on, é ou in"
+     },
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "conscience-phonologique-k114-aouanoouon",
+      "conscience-phonologique-k114-2-aouanoouon",
+      "conscience-phonologique-k114-3-aouanoouon",
+      "conscience-phonologique-k114-4-aouanoouon",
+      "conscience-phonologique-k114-5-aouanoouon",
+      "conscience-phonologique-facile-k114-6-aouanoouon",
+      "conscience-phonologique-facile-k114-7-aouanoouon",
+      "conscience-phonologique-facile-k114-8-aouanoouon",
+      "conscience-phonologique-facile-k114-9-aouanoouon",
+      "conscience-phonologique-facile-k114-10-aouanoouon",
+      "conscience-phonologique-difficile-k114-11-aouanoouon",
+      "conscience-phonologique-difficile-k114-12-aouanoouon",
+      "conscience-phonologique-difficile-k114-13-aouanoouon",
+      "conscience-phonologique-difficile-k114-14-aouanoouon",
+      "conscience-phonologique-difficile-k114-15-aouanoouon"
+     ]
+    },
+    {
+     "point": "K:sound-position",
+     "id": "K:sound-position#je-l-entends-dans-le-mot",
+     "types": [
+      "K-325"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-325": "Le son caché dans le mot"
+     },
+     "prefer": [
+      "lettre-de-la-semaine-k325",
+      "lettre-de-la-semaine-k325-12-i",
+      "lettre-de-la-semaine-facile-k325-24-l",
+      "lettre-de-la-semaine-difficile-k325-36-l"
+     ]
+    },
+    {
+     "point": "K:push-the-sounds",
+     "id": "K:push-the-sounds#fusionner-avec-des-jetons",
+     "types": [
+      "K-916"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:sound-position",
+     "id": "K:sound-position#debut-milieu-fin",
+     "types": [
+      "K-326"
+     ],
+     "tool": null,
+     "activity": "sound-boxes.phoneme-position.rf-k-2-d",
+     "titles": {
+      "K-326": "Au début, au milieu ou à la fin ?"
+     },
+     "prefer": [
+      "lettre-de-la-semaine-k326",
+      "lettre-de-la-semaine-k326-2-a",
+      "lettre-de-la-semaine-facile-k326-11-l",
+      "lettre-de-la-semaine-difficile-k326-19-l"
+     ]
+    },
+    {
+     "point": "K:segment-phonemes",
+     "id": "K:segment-phonemes#un-point-par-son",
+     "types": [
+      "K-329"
+     ],
+     "tool": "sound-boxes",
+     "activity": null,
+     "noHard": [
+      "K-329"
+     ],
+     "titles": {
+      "K-329": "Un point pour chaque son"
+     },
+     "prefer": [
+      "boites-a-sons-jouets-k329-2",
+      "boites-a-sons-animaux-du-zoo-k329-4",
+      "boites-a-sons-animaux-de-la-ferme-k329-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-contes-et-personnages",
+   "slug": "contes-et-personnages-grande-section",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Contes et personnages : le loup, l'ogre, la sorcière, le renard",
+   "metaTitle": "Contes GS : personnages et histoires | Séquence",
+   "metaDescription": "Français GS : 14 séances en {W} semaines pour faire le portrait du loup et de l'ogre, imaginer la suite, raconter, comparer deux contes.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "K:tale-characters",
+     "id": "K:tale-characters#portraits-de-personnages",
+     "types": [
+      "K-121"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "id": "K:predict-and-find-clues#que-va-t-il-se-passer",
+     "types": [
+      "K-940"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "id": "K:retell-beginning-middle-end#je-raconte-le-conte",
+     "types": [
+      "K-941"
+     ],
+     "tool": null,
+     "activity": "wake-up-pip.retell-story.rl-k-2"
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "id": "K:characters-in-a-play#theatre-de-marottes",
+     "types": [
+      "K-944"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:compare-two-stories",
+     "id": "K:compare-two-stories#comparer-deux-contes",
+     "types": [
+      "K-943"
+     ],
+     "tool": null,
+     "activity": "willow-story-corner.compare-tales.rl-k-9"
+    },
+    {
+     "point": "K:same-tale-two-languages",
+     "id": "K:same-tale-two-languages#la-meme-histoire-en-deux-langues",
+     "types": [
+      "K-122"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:story-reminds-me-of",
+     "id": "K:story-reminds-me-of#cette-histoire-me-rappelle",
+     "types": [
+      "K-832"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-a-quoi-servent-les-ecrits",
+   "slug": "a-quoi-servent-les-ecrits-grande-section",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "À quoi servent les écrits ?",
+   "metaTitle": "GS : à quoi servent les écrits ? | Séquence",
+   "metaDescription": "Français GS : 12 séances en {W} semaines pour reconnaître lettre, recette, conte et documentaire, et savoir à qui et pourquoi on écrit.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "K:print-around-us",
+     "id": "K:print-around-us#les-ecrits-autour-de-nous",
+     "types": [
+      "K-905"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:class-tools",
+     "id": "K:class-tools#les-outils-de-la-classe",
+     "types": [
+      "K-123"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:types-of-texts",
+     "id": "K:types-of-texts#album-poesie-documentaire",
+     "types": [
+      "K-938"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:text-layouts",
+     "id": "K:text-layouts#reconnaitre-a-la-mise-en-page",
+     "types": [
+      "K-124"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "id": "K:numbered-steps-how-to#suivre-une-recette",
+     "types": [
+      "K-947"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:ways-to-send-a-message",
+     "id": "K:ways-to-send-a-message#a-qui-j-ecris",
+     "types": [
+      "K-739"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "frk-lit-premiers-ecrits",
+   "slug": "dictee-a-l-adulte-et-premiers-ecrits-grande-section",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "De la dictée à l'adulte aux premiers mots écrits",
+   "metaTitle": "GS : dictée à l'adulte, premiers écrits | Séquence",
+   "metaDescription": "Français GS : 16 séances en {W} semaines pour dicter un texte à l'adulte, encoder moto ou vélo, mémoriser un mot, finir sa phrase.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "K:dictate-a-story",
+     "id": "K:dictate-a-story#je-dicte-tu-ecris",
+     "types": [
+      "K-907"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "production-d-ecrit-k907",
+      "production-d-ecrit-facile-k907-6",
+      "production-d-ecrit-difficile-k907-11",
+      "production-d-ecrit-k907-2",
+      "production-d-ecrit-facile-k907-7",
+      "production-d-ecrit-difficile-k907-12"
+     ],
+     "avoid": [
+      "production-d-ecrit-k907-3",
+      "production-d-ecrit-k907-4",
+      "production-d-ecrit-k907-5",
+      "production-d-ecrit-facile-k907-8",
+      "production-d-ecrit-facile-k907-9",
+      "production-d-ecrit-facile-k907-10",
+      "production-d-ecrit-difficile-k907-13",
+      "production-d-ecrit-difficile-k907-14",
+      "production-d-ecrit-difficile-k907-15"
+     ]
+    },
+    {
+     "point": "K:spoken-written-words",
+     "id": "K:spoken-written-words#un-mot-dit-un-mot-ecrit",
+     "types": [
+      "K-918"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "connaissance-des-lettres-k918",
+      "connaissance-des-lettres-facile-k918-6",
+      "connaissance-des-lettres-difficile-k918-11",
+      "connaissance-des-lettres-k918-2",
+      "connaissance-des-lettres-facile-k918-7",
+      "connaissance-des-lettres-difficile-k918-12"
+     ],
+     "avoid": [
+      "connaissance-des-lettres-k918-3",
+      "connaissance-des-lettres-k918-4",
+      "connaissance-des-lettres-k918-5",
+      "connaissance-des-lettres-facile-k918-8",
+      "connaissance-des-lettres-facile-k918-9",
+      "connaissance-des-lettres-facile-k918-10",
+      "connaissance-des-lettres-difficile-k918-13",
+      "connaissance-des-lettres-difficile-k918-14",
+      "connaissance-des-lettres-difficile-k918-15"
+     ]
+    },
+    {
+     "point": "K:cvc-build",
+     "id": "K:cvc-build#j-ecris-moto-velo",
+     "types": [
+      "K-125"
+     ],
+     "tool": "letter-tiles",
+     "activity": "cvc-builder.build-cvc-word.rf-k-3"
+    },
+    {
+     "point": "K:spell-first-words",
+     "id": "K:spell-first-words#je-memorise-un-mot",
+     "types": [
+      "K-837"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "K:word-sentence-tracing#copier-en-capitales",
+     "types": [
+      "K-310",
+      "K-315"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:spaces-between-words",
+     "id": "K:spaces-between-words#la-phrase-ecrite",
+     "types": [
+      "K-918",
+      "K-907"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "connaissance-des-lettres-k918-3",
+      "connaissance-des-lettres-facile-k918-8",
+      "connaissance-des-lettres-difficile-k918-13",
+      "connaissance-des-lettres-k918-4",
+      "connaissance-des-lettres-facile-k918-9",
+      "connaissance-des-lettres-difficile-k918-14",
+      "production-d-ecrit-k907-3",
+      "production-d-ecrit-facile-k907-8",
+      "production-d-ecrit-difficile-k907-13",
+      "production-d-ecrit-k907-4",
+      "production-d-ecrit-facile-k907-9",
+      "production-d-ecrit-difficile-k907-14"
+     ],
+     "avoid": [
+      "connaissance-des-lettres-k918",
+      "connaissance-des-lettres-k918-2",
+      "connaissance-des-lettres-k918-5",
+      "connaissance-des-lettres-facile-k918-6",
+      "connaissance-des-lettres-facile-k918-7",
+      "connaissance-des-lettres-facile-k918-10",
+      "connaissance-des-lettres-difficile-k918-11",
+      "connaissance-des-lettres-difficile-k918-12",
+      "connaissance-des-lettres-difficile-k918-15",
+      "production-d-ecrit-k907",
+      "production-d-ecrit-k907-2",
+      "production-d-ecrit-k907-5",
+      "production-d-ecrit-facile-k907-6",
+      "production-d-ecrit-facile-k907-7",
+      "production-d-ecrit-facile-k907-10",
+      "production-d-ecrit-difficile-k907-11",
+      "production-d-ecrit-difficile-k907-12",
+      "production-d-ecrit-difficile-k907-15"
+     ]
+    },
+    {
+     "point": "K:small-moment-draw-write",
+     "id": "K:small-moment-draw-write#mon-dessin-et-ma-phrase",
+     "types": [
+      "K-920"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:choose-a-book-and-read",
+     "id": "K:choose-a-book-and-read#mon-livre-prefere",
+     "types": [
+      "K-951"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
    "id": "frk-denombrer-jusqu-a-10",
    "slug": "denombrer-jusqu-a-10-grande-section",
    "status": "live",
@@ -5381,6 +6742,30 @@
   }
  ],
  "plans": [
+  {
+   "id": "plan-k-literacy",
+   "slug": "progression-francais-grande-section",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Français grande section : progression sur {weeks} semaines",
+   "metaTitle": "Français GS : progression annuelle en {units} séquences",
+   "metaDescription": "Progression de français en GS : {units} séquences sur {weeks} semaines ; langage oral, phonologie, geste d’écriture, cursive et histoires avancent côte à côte.",
+   "units": [
+    "frk-lit-rentree-ecouter-parler",
+    "frk-lit-geste-graphisme",
+    "frk-lit-syllabes",
+    "frk-lit-mots-categories",
+    "frk-lit-ecouter-des-histoires",
+    "frk-lit-comptines-rimes",
+    "frk-lit-alphabet-trois-ecritures",
+    "frk-lit-ecrire-en-cursive",
+    "frk-lit-dire-raconter",
+    "frk-lit-entendre-les-sons",
+    "frk-lit-contes-et-personnages",
+    "frk-lit-a-quoi-servent-les-ecrits",
+    "frk-lit-premiers-ecrits"
+   ]
+  },
   {
    "id": "plan-k-math",
    "slug": "progression-maths-grande-section",

@@ -94,7 +94,7 @@
      "lesson": "1:compare-order-two-digit",
      "n": 7,
      "title": "Comparer et ranger les nombres à deux chiffres",
-     "type": "G1-135",
+     "type": "G1-137",
      "grade": "1"
     },
     {
@@ -305,6 +305,12 @@
        "n": 4,
        "title": "Les tables de 8 et de 9",
        "type": "G3-405"
+      },
+      {
+       "lesson": "3:times-tables#tables-multiplication-6",
+       "n": 8,
+       "title": "Décomposer une multiplication difficile",
+       "type": "G3-483"
       }
      ]
     },

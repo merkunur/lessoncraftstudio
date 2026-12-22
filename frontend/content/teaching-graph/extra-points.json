@@ -10448,7 +10448,7 @@
    "grade": "2",
    "strand": "Speaking and Listening",
    "code": "READINESS:dialects-ikke",
-   "skill": "Listen to one sentence in five Norwegian dialects and compare it with the two written forms"
+   "skill": "Listen to one sentence in several Norwegian dialects and compare it with the two written forms"
   },
   {
    "tp": "2:read-nynorsk-text",
@@ -10456,6 +10456,27 @@
    "strand": "Reading: Literature",
    "code": "READINESS:read-nynorsk-text",
    "skill": "Listen to and read a short text in nynorsk, answer questions and find words with a twin in bokmål"
+  },
+  {
+   "tp": "1:equal-group-stories",
+   "grade": "1",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "2.OA.C.4",
+   "skill": "Solve one-step stories with equal groups up to 30 (how many in all, how many groups) by drawing or repeated addition, without the times sign"
+  },
+  {
+   "tp": "1:column-addition-with-a-carry",
+   "grade": "1",
+   "strand": "Number & Operations in Base Ten",
+   "code": "1.NBT.C.4",
+   "skill": "Set out and work an addition of two or three numbers under 100 in columns, with a carry"
+  },
+  {
+   "tp": "2:addition-tables-both-ways",
+   "grade": "2",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "2.OA.B.2",
+   "skill": "Know the addition tables both ways: 8 + 6 = 14, 14 is 8 + 6, 8 and how many make 14"
   }
  ]
 }

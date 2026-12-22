@@ -165,10 +165,10 @@
     },
     {
      "unit": "no1-addisjon-og-subtraksjon-til-10",
-     "lesson": "1:make-10#addisjon-og-subtraksjon-til-10",
-     "n": 5,
-     "title": "Tiervenner: lag 10",
-     "type": "G1-106",
+     "lesson": "1:missing-number-equations",
+     "n": 8,
+     "title": "Finn tallet som mangler",
+     "type": "G1-218",
      "grade": "1"
     },
     {
@@ -177,14 +177,6 @@
      "n": 1,
      "title": "Pluss over tieren: først til hel tier",
      "type": "G1-439",
-     "grade": "2"
-    },
-    {
-     "unit": "no2-regnestrategier-til-20",
-     "lesson": "1:near-doubles",
-     "n": 2,
-     "title": "Det dobbelte og nesten dobbelt",
-     "type": "G1-449",
      "grade": "2"
     },
     {
@@ -234,14 +226,6 @@
      ]
     },
     {
-     "unit": "no2-hundrerruta-og-tallinja",
-     "lesson": "1:one-ten-more-less",
-     "n": 2,
-     "title": "1 mer, 1 mindre, 10 mer, 10 mindre",
-     "type": "G1-131",
-     "grade": "2"
-    },
-    {
      "unit": "no3-tallene-til-1000",
      "lesson": "2:read-build-3-digit",
      "n": 3,
@@ -278,7 +262,7 @@
      "lesson": "2:round-to-ten",
      "n": 1,
      "title": "Avrund til nærmeste tier",
-     "type": "G2-221",
+     "type": "G2-346",
      "grade": "3"
     }
    ]
@@ -307,23 +291,21 @@
      "n": 1,
      "title": "2-gangen og 5-gangen",
      "type": "G3-364",
-     "grade": "3"
-    },
-    {
-     "unit": "no3-gangetabellen",
-     "lesson": "3:times-tables#gangetabellen",
-     "n": 2,
-     "title": "10-gangen",
-     "type": "G3-366",
-     "grade": "3"
-    },
-    {
-     "unit": "no3-gangetabellen",
-     "lesson": "3:times-tables#gangetabellen-2",
-     "n": 3,
-     "title": "3-gangen og 4-gangen",
-     "type": "G3-367",
-     "grade": "3"
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:times-tables#gangetabellen",
+       "n": 2,
+       "title": "10-gangen",
+       "type": "G3-366"
+      },
+      {
+       "lesson": "3:times-tables#gangetabellen-2",
+       "n": 3,
+       "title": "3-gangen og 4-gangen",
+       "type": "G3-367"
+      }
+     ]
     },
     {
      "unit": "no3-gangetabellen",
@@ -331,7 +313,21 @@
      "n": 6,
      "title": "Fyll ut gangetabellen",
      "type": "G3-358",
-     "grade": "3"
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:times-tables#gangetabellen",
+       "n": 2,
+       "title": "10-gangen",
+       "type": "G3-366"
+      },
+      {
+       "lesson": "3:times-tables#gangetabellen-2",
+       "n": 3,
+       "title": "3-gangen og 4-gangen",
+       "type": "G3-367"
+      }
+     ]
     },
     {
      "unit": "no3-divisjon",

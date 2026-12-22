@@ -82,6 +82,13 @@ const wordsIn = (s) => String(s).replace(/[«».,!?:;…–()"/_]/g, ' ').split(
 
 /* ------------------------------------------------ 3. what the gate knows by itself */
 const build = (id, lv, v) => types[id].build({ theme: null, difficulty: lv, locale: 'no', unit: null }, { rng: makeRng(instanceSeed({ typeId: id, theme: null, difficulty: lv, seedEpoch: 1, variant: v, unit: null })), variant: v, seedVariant: v });
+/** the comparison of the words that children mix up, written out by hand */
+const IRR = { mye: ['mer', 'mest'], mange: ['flere', 'flest'], lang: ['lengre', 'lengst'], ung: ['yngre', 'yngst'], tung: ['tyngre', 'tyngst'], stor: ['større', 'størst'], liten: ['mindre', 'minst'], god: ['bedre', 'best'], gammel: ['eldre', 'eldst'], få: ['færre', 'færrest'], ille: ['verre', 'verst'], vond: ['verre', 'verst'], dårlig: ['dårligere', 'dårligst'] };
+const inflection = () => { for (const x of [...SN.GRAD, ...SN.UREG]) if (IRR[x[0]]) ok(x[1] === IRR[x[0]][0] && x[2] === IRR[x[0]][1], `the forms of «${x[0]}»: ${x[1]}, ${x[2]}`); };
+const wrongForm = (t) => (/(?:^|[^\p{L}])(lengre (?:borte|unna|vekk|nede?|oppe?|fram|framme|inne?|bak|sør|nord|øst|vest)|lenger (?:hår|hale|hals|bein|tau|vei|arm\p{L}*|navn)|(?:mye|mer) (?:epler|barn|folk som|biler|bøker|venner|egg|dyr som|biter|ord som|kroner|ganger|dager)|flere (?:vann|melk|snø|mat|saft|tid)|like mye (?:epler|barn))(?!\p{L})/iu.exec(t) || [])[1];
+/** the words that tell somebody what to do on the pages, and the order words that never stand right before them */
+const BYD = [...new Set([...FA.GJOR.flatMap((g) => [...g.v, ...g.st.map((s) => s.split(' ')[0])]), ...FA.BYDE.map((x) => x[1])].map((x) => x.toLowerCase()))];
+const ORDERWORD = new RegExp(`(?:^|[^\\p{L}])(først|så|etterpå|deretter|til slutt) (${BYD.join('|')})(?!\\p{L})`, 'iu');
 /** a vowel before two consonants is short, before one it is long; the words with one m and the small words are the exceptions */
 const SHORT1 = new Set(['kam', 'lam', 'rom', 'fem', 'klem', 'tom', 'kom', 'om', 'drøm', 'dum', 'svøm']);
 const isShort = (w) => { const q = w.split(' ')[0]; if (SHORT1.has(q)) return true; const m = /^[^aeiouyæøå]*([aeiouyæøå]+)([^aeiouyæøå]*)/.exec(q); return m[2].length > 1; };
@@ -150,7 +157,7 @@ function calc(id, c, key, $e, w, ctx) {
     case 'eig': return is(EGN(a)); case 'eiskriv': return is(a);
     case 'setnhull': return yes(new RegExp(`(^|\\s)${key}[.?! ]`, 'i').test(a), 'not in the sentence');
     case 'rim': { const t = new Set(opts.filter((o) => tail(o) === tail(a) || RHYME.has(`${a} – ${o}`))); return yes(tail(key) === tail(a) || RHYME.has(`${a} – ${key}`), 'does not rhyme') && (opts.length === 0 || yes(t.size === 1, `${t.size} options rhyme`)); }
-    case 'ref': return yes(POEM(a).ref === key, 'not the line that comes back'); case 'ganger': return is(POEM(a).v.length);
+    case 'ref': return yes(POEM(a).ref === key, 'not the line that comes back'); case 'ganger': return is(ctx.text.split(POEM(a).ref).length - 2); case 'reflinje': { const [t, n] = a.split(':'), P = POEM(t), L = P.v.flatMap((x) => [...x, P.ref]); return is(L.map((x, j) => (x === P.ref ? j + 1 : 0)).filter(Boolean)[Number(n)]); }
     case 'antall': return ctx.poem ? is(a === 'vers' ? ctx.poem.v.length : ctx.poem.v[0].length) : true;
     case 'sisteord': return is(a.split(' ').pop().replace(/[^a-zæøå]/gi, ''));
     case 'tale': return is((LY.SIER.find((x) => x[0] === a) || [])[1]); case 'talesetn': return is((LY.SIERSETN.find((x) => x[0] === a) || [])[1]);
@@ -168,15 +175,15 @@ function calc(id, c, key, $e, w, ctx) {
     case 'bok': return yes(FA.FORF.some((x) => x[{ Forfatter: 'a', Illustratør: 'i', Tittel: 't' }[a]] === key && ctx.text.includes(x.t)), 'not on the cover');
     case 'jobb': return is(FA.JOBB.find((x) => x[0] === a)[1] ? 'illustratøren' : 'forfatteren');
     case 'avskrift': return is(a) && yes([...FA.AV2, ...FA.AV3, ...FA.AVS].includes(a), 'not in the bank');
-    case 'linje': { const q = LE.REPORTER.flatMap((x) => [...x.linja, ...x.mellom]).find((x) => x[0] === a); return is(q[q.length - 1]); }
+    case 'linje': { const q = LE.REPORTER.flatMap((x) => [...x.linja, ...x.mellom]).find((x) => x[0] === a); return is(String(q[q.length - 1]).split(' (')[0]); }
     case 'hvorsvar': { const r = LE.REPORTER; return yes(r.some((x) => (x.linja || []).some((q) => q[0] === a)) === (key === 'på linja'), 'the wrong kind of question'); }
     case 'spm': case 'svar': case 'brev': return a === '0' ? yes(LE.REPORTER.some((x) => x.mellom.some((q) => q[1] === key)), 'not in the bank') : a === 'Hvilken side begynner det på?' || /om boka\?$/.test(a) || id === 'G2-673' ? true : bank2(a, key.replace(/ \(egne ord\)$/, ''), w);
     case 'tone': return is((SN.TONER.find((x) => x[0] === a) || [])[1] ? 'lei seg' : 'glad');
     case 'figur': return is((SK.FOLK.find((x) => x[0] === a) || [])[1] === 'u' ? 'ser ut' : 'er');
     case 'kort': return is(SN.KORT4[(SN.DYR.flatMap((x) => x.s).find((x) => x[0] === a) || [])[1]]);
-    case 'versjon': return is((BO.EVENTYR.ulikt.find((x) => x[1] === a) ? 'Ruth' : BO.EVENTYR.ulikt.find((x) => x[2] === a) ? 'Mons' : '')); case 'replikk': return is(HVEM[(BO.ROLLE.find((x) => x.s === a) || {}).h]); case 'del': case 'slutt': case 'plan': case 'starte': case 'tror': case 'best': case 'nytt': case 'nettdel': case 'trykk': case 'nettord': case 'tekst': case 'sbet': return yes(!opts.length || ALLTEXT.includes(norm(key).replace(/ \/ /g, '|').slice(0, 40).replace(/"/g, '\\"')) || k === 'nettdel' || k === 'del', 'not in a bank');
+    case 'versjon': { const U = BO.EVENTYR.flatMap((e) => e.ulikt); return is(U.find((x) => x[1] === a) ? 'Ruth' : U.find((x) => x[2] === a) ? 'Mons' : ''); } case 'replikk': return is(HVEM[(BO.ROLLE.find((x) => x.s === a) || {}).h]); case 'del': case 'slutt': case 'plan': case 'starte': case 'tror': case 'best': case 'nytt': case 'nettdel': case 'trykk': case 'nettord': case 'tekst': case 'sbet': return yes(!opts.length || ALLTEXT.includes(norm(key).replace(/ \/ /g, '|').slice(0, 40).replace(/"/g, '\\"')) || k === 'nettdel' || k === 'del', 'not in a bank');
     case 'be': return yes(SN.BE.some((x) => x[1] === key && x[0] === a), 'not the friendly one');
-    case 'beskjed': case 'tilbake': case 'bygg': case 'hylle': case 'leter': case 'trekk': case 'betyr': case 'betyr2': case 'tobet': case 'felt': case 'scene': return k === 'hylle' ? is(BO.BOKER.find((x) => x[0] === a)[2]) : k === 'tilbake' ? is(a) : bank2(a, key, w);
+    case 'beskjed': case 'tilbake': case 'bygg': case 'hylle': case 'leter': case 'trekk': case 'betyr': case 'betyr2': case 'tobet': case 'felt': case 'scene': return k === 'hylle' ? is(BO.BOKER.find((x) => x[0] === a)[2]) : k === 'tilbake' ? is(a) && yes(SN.TALE.some((t) => ctx.text.includes(t.l[0]) && t.k.some((x) => x[0] === key)), 'not a comment on this talk') : bank2(a, key, w);
     case 'avsnitt': return is((FA.DYR.flatMap((x) => x.a).find((x) => x[1].includes(a)) || [])[0]);
     case 'tohull': return is(a);
     case 'plass2': return yes(ALLTEXT.includes(norm(key)), 'not in a sentence');
@@ -188,7 +195,7 @@ const NEAR = (() => { const m = new Map(); const go = (x) => { if (Array.isArray
 const bank2 = (q, key, w) => { const r = NEAR.get(norm(q)); ok(!!r && r.includes(norm(key)), `${w}: «${q}»: key ${key}, the bank says ${r ? r.slice(0, 3).join(' / ') : 'nothing'}`); return true; };
 /** pairs that rhyme for the ear and are written a little differently */
 const RHYME = new Set([].concat(...LY.KLANG.map((x) => x.rim || []), ...LY.VERS.map((x) => x.rim || [])).map((p) => (Array.isArray(p) ? `${p[0]} – ${p[1]}` : p)));
-const HVEM = { troll: 'trollet', mus: 'musa', rev: 'reven', bjørn: 'bjørnen', due: 'dua', Askeladden: 'Askeladden' };
+const HVEM = { troll: 'trollet', mus: 'musa', rev: 'reven', bjørn: 'bjørnen', due: 'dua', katt: 'katten', geit: 'geita', Askeladden: 'Askeladden' };
 const PLAIN = '';
 const NAMES = new Set(OR.NAVN.filter((x) => x[1]).map((x) => norm(x[0])).concat(OR.STOR.flatMap((x) => x[1].filter((y) => !norm(x[0]).startsWith(norm(y) + ' ')).map(norm)), OR.STOR.filter((x) => /^(ida|omar|selma|balder|dagros|mormor)/.test(x[0]) && !/^mormor/.test(x[0])).map((x) => x[0].split(' ')[0])));
 
@@ -210,7 +217,7 @@ const nakedAdj = (t) => { const m = ADJ.exec(t); return m && !/^(meg|en|et|ei|de
 
 const BAD = /undefined|NaN|\[object|null|�/;
 /** Sámi life, method names and brands have no place on these pages */
-const FORBID = /\b(lappisk|sameland|salto|zeppelin|ordriket|fabel 8|lego|disney|langsom(?=\s*,\s*sakte))\b/i;
+const FORBID = /(?<!\p{L})(kilt\w*|snø-?(?:hule|tunnel|grotte)\p{L}*|(?:grave?r?|krype?r?|krøp) (?:seg )?(?:inn |ned )?(?:i|under) snø\p{L}*)|\b(lappisk|sameland|salto|zeppelin|ordriket|fabel 8|lego|disney|langsom(?=\s*,\s*sakte))\b/iu;
 const NYNORSK = new Set(['G2-183', 'G2-182']);
 /** a two-way task whose answers are all of one kind can be done without reading */
 const KIND = { lengde: (k) => k, sjkj: (k) => k, hord: (k) => k, tone: (k) => k, figur: (k) => k, art: (k) => k, hvorsvar: (k) => k, jobb: (k) => k, nylyd: (k) => k };
@@ -227,13 +234,17 @@ function checkPage(id, lv, v, html, extra, T) {
   ok(!/kommer etter (?!at |dere |skolen)/.test(tips), `${w}: «kommer etter»: everyone later in the story fits; say «rett etter»`);
   $c('*').contents().each((i, e) => { if (e.type === 'text') ok(!/[a-zæøå] I [a-zA-ZÆØÅæøå]/.test(e.data.replace(/boka I fjæra/g, '')), `${w}: the small word i with a capital inside a sentence`); });
   const ctx = { $, text: txt, perm: {}, permN: {}, dictated: id === 'G2-709', bang: (a) => (OR.TEGN.find((x) => x[0] === a) || OR.SAMTALE.flat().find((x) => x[0] === a) || [])[1] === '!', poem: id === 'G2-674' ? LY.VERS.find((x) => txt.includes(x.v[0][0].slice(0, 25)) || txt.includes(x.t)) : null };
+  const inst = withLevelInstruction(resolveStrings(id, 'no', types[id]), id, lv, 'no');
+  for (const [where, s] of [['the page', `${txt} ${inst.instruction}`], ['the teacher page', tips]]) { ok(!/[.!?…][,;](?!\d)/.test(s), `${w}: «.,» on ${where}: ${(/.{0,25}[.!?…][,;](?!\d).{0,10}/.exec(s) || [])[0]}`); const m = ORDERWORD.exec(s); ok(!m, `${w}: an order word before a command on ${where}: «${m && m[0].trim()}»`); const f = wrongForm(s); ok(!f, `${w}: a wrong form on ${where}: «${f}»`); }
+  $('[style*="#C2161C"]').each((i, e) => ok(/text-decoration:\s*underline|border/.test($(e).attr('style')), `${w}: red letters without a line under them: ${$(e).text()}`));
+  leaks(id, lv, w, $, inst); if (T && v <= 5) T.same(id, lv, v, $);
   const kinds = {}, order = [];
   $('[data-c3-item]').each((i, e) => {
     const $e = $(e), key = $e.attr('data-c3-key'), o = $e.find('[data-c3-opt]'), r = o.filter((j, x) => $(x).attr('data-c3-right') === '1'), names = o.map((j, x) => $(x).attr('data-c3-opt')).get(), c = $e.attr('data-no-calc');
     if (o.length && !$e.attr('data-c3-multi')) {
       ok(r.length === 1, `${w}: ${r.length} right options (${key})`); ok(new Set(names).size === names.length, `${w}: an option twice: ${names.join(' | ')}`); ok(r.length !== 1 || norm($(r[0]).attr('data-c3-opt')) === norm(key), `${w}: key ${key} is not the right option`);
       const at = o.index(r[0]); order.push(at);
-      if (T) { const g = `${id}|${lv}|${(c || '').split(':')[0]}|${o.length}`; (T.pos[g] = T.pos[g] || Array(o.length).fill(0))[at]++; if (o.length > 2 && names.every((x) => /[a-zæøå]{2}/i.test(x)) && !$e.find('img, svg').length) { const L = names.map((x) => x.length), mx = Math.max(...L); const q = T.len[g] = T.len[g] || [0, 0]; q[1]++; if (L[at] === mx && L.filter((x) => x === mx).length === 1) q[0]++; } }
+      if (T) { const g = `${id}|${lv}|${(c || '').split(':')[0]}|${o.length}`; (T.pos[g] = T.pos[g] || Array(o.length).fill(0))[at]++; if (o.length > 1 && names.every((x) => /[a-zæøå]{2}/i.test(x)) && !!KIND[(c || '').split(':')[0]] && $e.find('img, svg').length < 2) { const L = names.map((x) => x.length), mx = Math.max(...L); const q = T.len[g] = T.len[g] || [0, 0]; q[1]++; if (L[at] === mx && L.filter((x) => x === mx).length === 1) q[0]++; } }
     } else if (o.length) ok(/1/.test(key) && names.every((x, j) => (key[j] === '1') === ($(o[j]).attr('data-c3-right') === '1')), `${w}: marks ${key}`);
     ok(key !== undefined && key !== '', `${w}: an item without a key`);
     if (c) { const own = calc(id, c, key, $e, w, ctx), ck = c.split(':')[0]; if (T) (own ? T.own : T.free).add(ck); if (KIND[ck]) (kinds[ck] = kinds[ck] || []).push(String(KIND[ck](key))); }
@@ -246,20 +257,40 @@ function checkPage(id, lv, v, html, extra, T) {
   ok(!FORBID.test(tips), `${w}: a forbidden word on the teacher page`); ok(!BAD.test(tips), `${w}: broken text on the teacher page`);
   return order.join(' ');
 }
+/* ------------------------------------------------ 4. the answer is read nowhere else on the sheet */
+const LEAK = { skrives: 1, staves: 1, bokst: 1, lydst: 1, tale: 1, talesetn: 1, rett: 1, diktat: 1, overskrift: 1, tobet: 1, byde: 1, eig: 1, kset: 1, dset: 1, betyr: 0 /* the text of the page explains the word: finding it there is the task */, skilt: 1, replikk: 0, sset: 1, form1: 1, form2: 1, form3: 1, bform: 1, bgrad: 1, stum: 1, mangler: 1, steg: 0, sisteord: 0 };
+const LEAK_OK = { 'G2-737|1|mangler': 'three fixed answers in every row', 'G2-707|3|kset': 'the words to choose from stand under the sentences' };
+function leaks(id, lv, w, $, inst) {
+  $('[data-c3-item][data-no-calc]').each((i, e) => {
+    const c = $(e).attr('data-no-calc'), k = c.split(':')[0], a = c.slice(k.length + 1); if (!LEAK[k] || LEAK_OK[`${id}|${lv}|${k}`]) return;
+    const key = $(e).attr('data-c3-key'); let q = ['bokst', 'lydst', 'eig'].includes(k) ? (k === 'lydst' || k === 'eig' ? a : a.includes('_') ? a.replace('_', key) : '') : key; q = norm(q).replace(/[.!?]$/, ''); if (q.length < 3) return;
+    const own = $(e).closest('.l2-card'), rest = $.root().clone(); rest.find('style, script').remove();
+    rest.find('[data-c3-item]').each((j, x) => { if (j === i) $(x).attr('data-out', '1'); }); const me = rest.find('[data-out]'); (me.closest('.l2-card').length ? me.closest('.l2-card') : me).remove(); void own;
+    const t = norm(`${rest.html().replace(/<[^>]*>/g, ' ')} | ${inst.title || ''} | ${inst.instruction || ''}`).replace(/&[a-z]+;/g, ' ').replace(/\s+/g, ' ');
+    ok(!new RegExp(`(^|[^\\p{L}])${q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?!\\p{L})`, 'u').test(t), `${w}: the answer «${q}» (${k}) can be read elsewhere on the sheet`);
+  });
+  $('[data-c3-item]').each((i, e) => { const o = $(e).find('[data-c3-opt]'), r = o.filter((j, x) => $(x).attr('data-c3-right') === '1'), f = o.not(r); if (r.length !== 1 || !f.length) return; const st = (x) => String($(x).attr('style') || '').replace(/(min-)?width:[^;]*;?|\s/g, '') + '|' + ($(x).attr('class') || ''); ok(f.toArray().some((x) => st(x) === st(r[0])), `${w}: the right option looks different from the others`); });
+}
+/** what two copies after each other share: the questions of the items */
+function sameness() { const m = {}; const f = (id, lv, v, $) => { (m[`${id} L${lv}`] = m[`${id} L${lv}`] || {})[v] = new Set($('[data-c3-item][data-no-calc]').map((i, e) => $(e).attr('data-no-calc')).get().filter((c) => !FAST.has(c.split(':')[0]))); }; f.m = m; return f; }
+const FAST = new Set(['regel', 'antall', 'plakat', 'nettdel', 'nettord', 'inv', 'konv', 'steg', 'stegnr', 'tre', 'del', 'bok', 'jobb', 'side', 'alfabet', 'mangler', 'abc', 'linjenr', 'felt']);
+/** pages on a sound that few pictures have: how much two copies may share there */
+const FEW = { 'G2-719': 0.45, 'G2-707': 0.4, 'G2-872': 0.4, 'G2-720': 0.4, 'G2-721': 0.67, 'G2-176': 0.6, 'G2-182': 0.67, 'G2-183': 0.4 };
+function sameCheck(m) { for (const [k, c] of Object.entries(m)) for (const v of [1, 2, 3, 4]) { const a = c[v], b = c[v + 1]; if (!a || !b || a.size < 3) continue; const s = [...a].filter((x) => b.has(x)).length / Math.min(a.size, b.size); ok(s <= (FEW[k.split(' ')[0]] || 0.34), `${k}: copies ${v} and ${v + 1} share ${Math.round(s * 100)} % of the questions`); } }
 function tells(T) {
   for (const [k, l] of Object.entries(T.pos)) { const n = l.reduce((a, b) => a + b, 0); if (n >= 200) ok(Math.max(...l) / n < (l.length === 2 ? 0.66 : 1 / l.length + 0.22), `tell of place: ${k}: ${l.join('/')}`); }
   for (const [k, [a, n]] of Object.entries(T.len)) if (n >= 200 && !/ikkeord/.test(k) /* the options are the words of the bubble itself */) ok(a / n < 0.72, `the right option is the only longest one: ${k}: ${a} of ${n}`);
 }
 
 (async () => {
-  registry(); texts(); const T = { pos: {}, len: {}, own: new Set(), free: new Set() }; let built = 0;
+  registry(); texts(); inflection(); const T = { same: sameness(), pos: {}, len: {}, own: new Set(), free: new Set() }; let built = 0;
   for (const id of IDS) for (const lv of [1, 2, 3]) {
     if (!types[id]) continue; const copies = new Set(), ord = [];
     for (let v = 1; v <= SEEDS; v++) { let r; try { r = build(id, lv, v); } catch (e) { ok(false, `${id} L${lv} copy ${v}: ${e.message}`); continue; } built++; let o = ''; try { o = checkPage(id, lv, v, r.bodyHtml, r.extraPages, T); } catch (e) { ok(false, `${id} L${lv} copy ${v}: the gate stops: ${e.message}`); } if (v <= 5) copies.add(r.bodyHtml); if (v <= 2) ord.push(o); }
     if (SEEDS >= 5) ok(copies.size === 5, `${id} L${lv}: only ${copies.size} of five copies differ`);
     if (ord.length === 2 && ord[0].split(' ').length >= 3) ok(ord[0] !== ord[1], `${id} L${lv}: copies 1 and 2 share the answer order ${ord[0]}`);
   }
-  if (SEEDS >= 100) tells(T); console.log(`pages: ${built} built, ${pass} checks, ${fails} faults; ${T.own.size} kinds of items checked by a rule${T.free.size ? ', by the option check only: ' + [...T.free].join(' ') : ''}`);
+  if (SEEDS >= 5) sameCheck(T.same.m); if (SEEDS >= 100) tells(T); console.log(`pages: ${built} built, ${pass} checks, ${fails} faults; ${T.own.size} kinds of items checked by a rule${T.free.size ? ', by the option check only: ' + [...T.free].join(' ') : ''}`);
 
   let poisons = 0, killed = 0, controls = 0, clean = 0;
   const judge = (name, fn, re) => { sink = []; fn(); const got = sink; sink = null; if (re === null) { controls++; if (!got.length) clean++; else { fails++; console.log(`FAIL control ${name}: ${got[0]}`); } } else { poisons++; if (got.some((m) => re.test(m))) killed++; else { fails++; console.log(`FAIL poison not killed: ${name}${got.length ? ' (' + got[0] + ')' : ''}`); } } };
@@ -298,6 +329,17 @@ function tells(T) {
     SW('talk for writing', 'G2-729', 1, 'tale'); SW('a wrong word for not', 'G2-182', 1, 'ikkeord'); SW('a wrong twin', 'G2-183', 1, 'tvilling'); SW('a wrong picture in the nynorsk text', 'G2-183', 1, 'spm');
     KEY('a wrong page', 'G2-738', 1, 'side', '99'); KEY('a wrong page in the register', 'G2-738', 3, 'register', '99'); SW('a wrong heading', 'G2-739', 1, 'avsnitt'); KEY('a wrong step', 'G2-740', 1, 'steg', (k) => String((Number(k) % 4) + 1), /the numbers/); SW('rører for rør', 'G2-741', 1, 'byde');
     SW('a wrong fact of the invitation', 'G2-672', 1, 'inv', /not in the invitation|: key /); SW('the wrong thing missing', 'G2-672', 3, 'invmangler', /missing on the page/); KEY('a wrong line on the envelope', 'G2-673', 1, 'konv', '9'); KEY('a wrong part of the poster', 'G2-661', 1, 'plakat', '7'); SW('a wrong heading of the poster', 'G2-661', 1, 'overskrift'); SW('author for illustrator', 'G2-716', 1, 'bok'); SW('a wrong job', 'G2-716', 1, 'jobb'); KEY('a wrong copy', 'G2-642', 1, 'avskrift', 'et runt bor');
+    const add = (s) => ($) => { $('[data-no-stage]').append(`<span>${s}</span>`); };
+    P('the answer in a caption', 'G2-704', 1, ($) => { add(c1($, 'skrives').attr('data-c3-key'))($); }, /can be read elsewhere/); P('the answer in the box of another task', 'G2-722', 1, ($) => { add('Fargelegg ' + c1($, 'staves').attr('data-c3-key') + '.')($); }, /can be read elsewhere/); P('the heading of the poster read above', 'G2-661', 1, ($) => { add(c1($, 'overskrift').attr('data-c3-key'))($); }, /can be read elsewhere/);
+    P('the right option in another colour', 'G2-703', 1, ($) => { const e = c1($, 'lengde').find('[data-c3-right="1"]'); e.attr('style', (e.attr('style') || '') + ';color:#C2161C;text-decoration:underline'); }, /looks different/);
+    P('red letters without a line', 'G2-703', 1, ($) => { $('[data-no-stage]').append('<span style="color:#C2161C">kk</span>'); }, /without a line under them/);
+    P('a full stop and a comma', 'G2-727', 1, add('Vi leser., og vi skriver.'), /«\.,»/); P('a full stop and a comma in the key', 'G2-727', 1, () => [{ bodyHtml: '<p>Hva lærer eleven?</p><p>1a: Hun ler., Han gråter.</p>' + 'x'.repeat(260) }], /«\.,» on the teacher page/);
+    P('an order word before a command', 'G2-741', 1, add('Først hell litt saft i et glass.'), /order word before a command/); P('mer for flere', 'G2-718', 1, add('Jeg har mer epler enn deg.'), /a wrong form/); P('lengre for lenger', 'G2-718', 1, add('Han bor lengre borte.'), /a wrong form/); P('lenger for lengre', 'G2-718', 1, add('Hun har lenger hår.'), /a wrong form/); P('mye for mange', 'G2-718', 1, add('Vi har mye bøker.'), /a wrong form/);
+    P('a snow cave', 'G2-733', 1, add('De bygde en snøhule.'), /forbidden/); P('a snow tunnel', 'G2-728', 1, add('Mia krøp inn i snøen.'), /forbidden/); P('kilt', 'G2-723', 1, add('en kilt'), /forbidden/);
+    judge('right forms', () => ['Først: Hell litt saft.', 'Hell først litt saft.', 'Hun har lengre hår.', 'Han bor lenger borte.', 'Så legger vi osten på.'].forEach((s) => { ok(!wrongForm(s) && !ORDERWORD.exec(s), 'form ' + s); }), null);
+    judge('forms of mye', () => { const x = SN.UREG.find((y) => IRR[y[0]]), old = x[1]; x[1] = 'xx'; inflection(); x[1] = old; }, /the forms of/);
+    judge('copies alike', () => sameCheck({ 'G2-703 L1': { 1: new Set(['a', 'b', 'c']), 2: new Set(['a', 'b', 'd']) } }), /share 67 %/); judge('copies not alike', () => sameCheck({ 'G2-703 L1': { 1: new Set(['a', 'b', 'c']), 2: new Set(['a', 'e', 'd']) } }), null);
+    judge('tell of length, two options', () => tells({ pos: {}, len: { 'x|1|a|2': [800, 1000] } }), /only longest/);
     judge('a wrong weekday', () => dates('lørdag 6. juni', 2027).forEach((d) => ok(false, 'weekday ' + d)), /weekday/); judge('a right weekday', () => dates('lørdag 5. juni', 2027).forEach((d) => ok(false, 'weekday ' + d)), null);
     judge('a title half too long', () => ok(!longHalf('K og g: to\u00a0lyder\u00a0som\u00a0hører\u00a0sammen\u00a0med\u00a0alle').length, 'too long'), /too long/);
     judge('a page before its lesson', () => { const l = [...LESSONS.filter((p) => pagesOf(p).includes('G2-872')), ...LESSONS]; ok(stegOf('G2-872', l) === 17 && stegOf('G2-721', [...LESSONS].reverse()) < 15, 'moved'); }, /moved/);

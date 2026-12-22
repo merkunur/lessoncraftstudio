@@ -70,7 +70,7 @@ const HUB_RAIL_WORDS: Record<string, { heading: string; more: string }> = {
 const HUB_RAIL_HEAD = 8;
 import { collapsedSheetSlugs, expandHubRows, levelSetRows, rowIsPrintOnly, variationCode, type HubRow, type DeckFacts } from '@/lib/worksheets-sheets';
 import { isPrintOnlyType } from '@/config/interactive-exercise-types';
-import { INTERACTIVE_LEVEL_SET_TYPES, LEVEL_SET_PRINT_ONLY_VARIATIONS } from '@/config/interactive-level-set-types';
+import { INTERACTIVE_LEVEL_SET_TYPES, printOnlyCodesOf } from '@/config/interactive-level-set-types';
 import { RUNGS, setHref, wholeAddressCodeOf, type Ladder, type LadderDeckRow } from '@/lib/level-sets';
 import { laddersFromRows, teacherSheetExists } from '@/lib/level-sets-db';
 import type { LevelSetsT } from '@/lib/level-sets-view';
@@ -319,7 +319,7 @@ export default async function AllWorksheetsPage({
             exerciseMode: d.exerciseMode,
             hasAnswerKey: d.answerKeyUrl != null,
             interactive: INTERACTIVE_LEVEL_SET_TYPES.has(type)
-              && !(LEVEL_SET_PRINT_ONLY_VARIATIONS[type] || []).includes(wholeAddressCodeOf(d.slug) || ''),
+              && !printOnlyCodesOf(type, locale).includes(wholeAddressCodeOf(d.slug) || ''),
           };
         }),
         (slug) => deckAssets(locale, slug).deckDir,

@@ -46,6 +46,13 @@ const BLOCKS = ['morning', 'reading', 'phonics', 'writing', 'math', 'numbers', '
 // 2026-12-13): a page with a defect queued for the content-fix session that older lessons already hand out, so the
 // global SKIP_PAGE would move their pages; the new lessons take the next copy instead
 const SKIP_IN = (() => { const f = path.join(__dirname, 'skip-pages-lessons.json'); const out = {}; if (!fs.existsSync(f)) return out; const j = JSON.parse(fs.readFileSync(f, 'utf8')); for (const [loc, scopes] of Object.entries(j)) if (loc[0] !== '$') for (const [scope, list] of Object.entries(scopes)) out[loc + ' ' + scope] = new Set(list.map((x) => x.slug)); return out; })();
+// (2026-12-22, the French CE1 reviewer) about half of the sheets of the substitute days were the very copy a lesson of the
+// year hands out: the class had done it. In the languages of fresh-copies.json a pack takes a copy no lesson uses, the
+// lessons' copy only when the type has no other. A language is switched on when its spoken texts (scripts, byPage) have
+// been read against the new copies; the others keep their packs byte for byte.
+const FRESH = new Set(readJson(path.join(__dirname, 'fresh-copies.json')).locales);
+const FRESH_YEARS = new Set(readJson(path.join(__dirname, 'fresh-copies.json')).years || []);   // one year of a language: "fr 2 literacy"
+const lessonPages = (units) => { const out = new Set(); const add = (v) => { const x = v && (v.slug || v); if (typeof x === 'string') out.add(x); }; for (const u of units || []) for (const l of u.lessons || []) { for (const p of l.paper || []) for (const r of ['core', 'easy', 'hard']) add(p[r]); add(l.exit); } return out; };
 const skippedIn = (loc, grade, subject, slug) => { const s = SKIP_IN[loc + ' ' + grade + ' ' + subject]; return !!(s && s.has(slug)); };
 
 function assemble(loc, opt = {}) {
@@ -63,6 +70,7 @@ function assemble(loc, opt = {}) {
   const weeks = planWeeks(unitsFile);
   const unitById = new Map((unitsFile.units || []).map((u) => [u.id, u]));
   const packs = [], seen = new Set();
+  const lessonCopies = (opt.fresh || FRESH.has(loc) || [...FRESH_YEARS].some((x) => x.startsWith(loc + ' '))) ? lessonPages(unitsFile.units) : null;
   // --units=<file> --out=<file>: a trial run, the Swedish NO and SO lessons judged by the units of a year being placed
   const trial = loc === 'sv' && opt.units ? readJson(opt.units) : unitsFile, weeksTrial = trial === unitsFile ? weeks : planWeeks(trial);
   const SV = loc === 'sv' ? require('./sv-taught.js') : null, svTaught = SV && SV.taught(trial);
@@ -147,7 +155,9 @@ function assemble(loc, opt = {}) {
       if (!b.title && /\{[A-Za-z_]+\}/.test(s.printTitle || s.title)) { bad(bw + ': the title of type ' + b.type + ' carries a placeholder (' + (s.printTitle || s.title) + ')'); continue; }
       // (fr-units-1) pin: the block's page is one of a sound or a word taught by then (lists/<loc>-weeks-pools.js pg:)
       const pin = b.pin ? new RegExp(b.pin) : null;
-      const pick = (r) => { const x = pg[r].find((y) => (!pin || pin.test(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !skippedIn(loc, String(d.grade), d.subject, y.slug)); if (x) used.add(x.slug); return x ? x.slug : null; };
+      const free = (y) => (!pin || pin.test(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !skippedIn(loc, String(d.grade), d.subject, y.slug);
+      const inLessons = (opt.fresh || FRESH.has(loc) || FRESH_YEARS.has(loc + ' ' + d.grade + ' ' + d.subject)) ? lessonCopies : null;
+      const pick = (r) => { const x = (inLessons && pg[r].find((y) => free(y) && !inLessons.has(y.slug))) || pg[r].find(free); if (x) used.add(x.slug); return x ? x.slug : null; };
       const core = pick(up ? 'hard' : 'core');
       if (!core) { bad(bw + ': every published page of type ' + b.type + ' is already in another pack of this grade'); continue; }
       // byPage: what is true of ONE page of the type (the picture words of a sound task, Part 5.4), over the type's script
@@ -200,4 +210,4 @@ if (require.main === module) {
     console.log(loc + ': ' + file.packs.length + ' pack(s), ' + file.packs.reduce((n, p) => n + p.blocks.length, 0) + ' blocks → ' + path.relative(REPO, out));
   }
 }
-module.exports = { assemble, fileText };
+module.exports = { assemble, fileText, lessonPages };

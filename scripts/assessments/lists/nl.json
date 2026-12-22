@@ -72,7 +72,6 @@
   "K-251": "^[5-9]",
   "K-237": "^[0-4]",
   "G1-223": "^(één|twee|drie|vier|vijf|zes|zeven|acht|negen|tien)$",
-  "G2-250": ":(00|30)$",
   "G1-236": ":(00|15|30|45)$"
  },
  "pairKind": [
@@ -98,7 +97,6 @@
   "G1-558": "[−-] \\d+ =",
   "G1-559": "[−-] \\d+ =",
   "G1-446": "[−-] \\d+ =",
-  "G2-250": ":15$",
   "G3-357": "\\d − \\d"
  },
  "mixKinds": [
@@ -1845,7 +1843,8 @@
   "K-050": "nckind",
   "G2-221": "nckind",
   "G3-323": "nckind",
-  "G3-354": "nckind"
+  "G3-354": "nckind",
+  "G2-250": "nckind"
  },
  "shapesOk": [
   "K-066",
@@ -2594,5 +2593,6 @@
  },
  "needRegroup": [
   "G1-208"
- ]
+ ],
+ "listenMark": "^(nlk-|year-k-|year-1-math-beginning$|placement-(counting-number-sense|addition-subtraction-facts)$)"
 }

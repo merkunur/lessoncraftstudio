@@ -58,10 +58,10 @@ function spaa({ level, v }, rng) {
 /** the form of the word in the text, where it is not the form in the task */
 const FORM = { seter: 'setra', yste: 'yster', loden: 'lodne', flo: 'floa', 'såle': 'sålen' };
 function oppklare({ level, v }, rng) {
-  const F = X.nth(B.ORD, v), sterk = (s) => esc(s).replace(new RegExp(`(^|[^\\p{L}])(${F.ord.map((o) => FORM[o[0]] || o[0]).join('|')})(?!\\p{L})`, 'giu'), (m, a, b) => `${a}<span style="color:${T.coral}">${b}</span>`); let h = '';
-  h += X.sec(level === 1 ? 'Les. De tre vanskelige ordene er røde.' : 'Les. Stopp når du møter et vanskelig ord.', () => tekst(F.l, { t: F.t, p: F.p, sz: 88, fs: 18, html: level === 1 ? sterk : undefined }));
+  const F = X.nth(B.ORD, v), sterk = (s) => esc(s).replace(new RegExp(`(^|[^\\p{L}])(${F.ord.map((o) => FORM[o[0]] || o[0]).join('|')})(?!\\p{L})`, 'giu'), (m, a, b) => `${a}<span style="${D.RM}">${b}</span>`); let h = '';
+  h += X.sec(level === 1 ? 'Les. De tre vanskelige ordene har strek under.' : 'Les. Stopp når du møter et vanskelig ord.', () => tekst(F.l, { t: F.t, p: F.p, sz: 88, fs: 18, html: level === 1 ? sterk : undefined }));
   if (level === 1) {
-    h += X.sec('Hva betyr ordet? Teksten hjelper deg. Sett ring rundt svaret.', () => { const pos = X.positions(rng, 3, 2); return F.ord.map((o, i) => rowCard(i, `<div style="width:112px">${X.t(o[0], 21, { style: `color:${T.coral}` })}</div>` + wpick(rng, o[1], [o[2]], pos[i], { fs: 16, h: 36, calc: 'betyr:' + o[0], cls: 'no-pos' }), 54)).join(''); });
+    h += X.sec('Hva betyr ordet? Teksten hjelper deg. Sett ring rundt svaret.', () => { const pos = X.positions(rng, 3, 2); return F.ord.map((o, i) => rowCard(i, `<div style="width:112px">${X.t(o[0], 21, { style: D.RM })}</div>` + wpick(rng, o[1], [o[2]], pos[i], { fs: 16, h: 36, calc: 'betyr:' + o[0], cls: 'no-pos' }), 54)).join(''); });
     h += X.sec('Velg ett av de tre ordene. Tegn det, og skriv det under.', () => X.row(felt('', H2, 118) + X.lines(2, { w: H2, h: 56 }), 10));
   } else if (level === 2) {
     h += X.sec('Hva betyr ordet? Sett ring rundt svaret.', () => { const pos = X.positions(rng, 3, 3); return F.ord.map((o, i) => X.card(X.row(X.num(i) + `<div style="width:92px">${X.t(o[0], 20, { style: `color:${T.teal}` })}</div>` + wpick(rng, o[1], [o[2], o[3]], pos[i], { fs: 15, h: 34, pad: 8, gap: 6, wrap: true, calc: 'betyr:' + o[0], cls: 'no-pos', style: `width:${W - 170}px` }), 10), W, 84, 'padding:4px 12px;')).join(''); });
@@ -77,7 +77,7 @@ function oppklare({ level, v }, rng) {
 
 /* ================================================================ G2-713 pictures in the head */
 function maler({ level, v }, rng) {
-  const F = X.nth(B.MAL, v), under = (s) => s.split(' ').map((w) => { const q = w.replace(/[.,]/g, '').toLowerCase(); return F.ord.includes(q) ? `<span style="border-bottom:3px solid ${T.coral}">${esc(w)}</span>` : esc(w); }).join(' '); let h = '';
+  const F = X.nth(B.MAL, v), re = new RegExp(`(^|[^\\p{L}])(${F.ord.slice().sort((a, b) => b.length - a.length).join('|')})(?!\\p{L})`, 'giu'), under = (s) => esc(s).replace(re, (m, a, b) => `${a}<span style="border-bottom:3px solid ${T.coral}">${b}</span>`); let h = '';
   if (level === 1) {
     h += X.sec('Les. Ordene med strek sier noe om farge, størrelse og sted.', () => tekst(F.l, { t: F.t, fs: 20, lh: 32, html: under }));
     h += X.sec('Tegn bildet du ser i hodet.', () => X.draw('', 250), { grow: true });
@@ -92,7 +92,7 @@ function maler({ level, v }, rng) {
     h += X.sec('Les det for en venn. Vennen tegner her.', () => X.draw('', 150), { grow: true });
   }
   X.readAloud('Dette skal være med i tegningen', F.tegn.join('\n'));
-  X.note('Teksten har ikke noe bilde, så elevene må lage det selv. To tegninger kan se ulike ut og begge være riktige, så lenge alt som står i teksten, er med.');
+  X.note('Teksten har ikke noe bilde, så elevene må lage det selv. To tegninger kan se ulike ut og begge være riktige, så lenge alt som står i teksten, er med. Små ord som «i» og «til» kan også få strek når eleven kan si at de forteller hvor.');
   return h;
 }
 
@@ -109,7 +109,7 @@ function reporter({ level, v }, rng) {
     const it = X.unpat(rng, [F.linja[(v) % 3], F.linja[(v + 1) % 3], F.mellom[0], F.mellom[1]], (q) => F.mellom.includes(q)), pos = X.positions(rng, 4, 3);
     h += X.sec('Hvor finner du svaret? Sett ring rundt svaret og riktig tegn.', () => forkl + it.map((q, i) => { const k = F.mellom.includes(q) ? 1 : 0; return X.card(X.row(X.col(X.row(X.num(i) + X.t(q[0], 17), 8) + `<div style="padding-left:28px">${wpick(rng, q[1], [q[2], q[3]], pos[i], { fs: 15, h: 31, pad: 7, gap: 5, calc: 'spm:' + q[0] })}</div>`, 4) + X.pick([{ html: linjeTegn(0), text: 'på linja' }, { html: linjeTegn(1), text: 'mellom linjene' }], k, { h: 38, minW: 56, pad: 1, gap: 4, cls: 'no-pos', calc: 'hvorsvar:' + q[0] }), 6, 'width:100%;justify-content:space-between'), W, 74, 'padding:0 10px;'); }).join(''), { gap: 6 });
   } else {
-    h += X.sec('Svaret står ikke rett ut. Skriv det, og skriv linja som hjelper deg.', () => F.mellom.map((q, i) => X.card(X.col(X.row(X.num(i) + X.t(q[0], 19), 8) + X.row(X.open(q[1] + ' (egne ord)', X.lines(1, { w: W - 170, h: 50 }), 'svar:' + q[0]) + X.small('linje') + X.ans(q[4], { w: 42, h: 38, calc: 'linje:' + q[0] }), 8), 3), W, 88, 'padding:0 14px;')).join(''));
+    h += X.sec('Svaret står ikke rett ut. Skriv det, og skriv linja som hjelper deg.', () => F.mellom.map((q, i) => X.card(X.col(X.row(X.num(i) + X.t(q[0], 19), 8) + X.row(X.open(q[1] + ' (egne ord)', X.lines(1, { w: W - 170, h: 50 }), 'svar:' + q[0]) + X.small('linje') + X.ans(q[4], { w: 42, h: 38, calc: 'linje:' + q[0], ...(q[5] ? { keyText: q[5] } : {}) }), 8), 3), W, 88, 'padding:0 14px;')).join(''));
     h += X.sec(F.ny, () => X.lines(1, { h: 50 }));
     h += X.sec('Lag et spørsmål til teksten. Still det til en annen.', () => X.lines(1, { h: 52 }));
   }
@@ -131,7 +131,7 @@ function kort({ level, v }, rng) {
     h += X.sec('Fortell det viktigste med tre setninger.', () => TRE.map((s, i) => { X.pushKey(`${X.page().sec}${'abc'[i]}`, F.tre[i] + ' (egne ord)'); return X.t(s, 18, { style: `color:${T.teal}` }) + X.lines(i === 1 ? 2 : 1, { h: 52 }); }).join(''), { gap: 3 });
     h += X.sec('Finn på en ny overskrift som passer.', () => X.lines(1, { h: 52 }));
   }
-  X.note('Tenk på et lasso: Vi fanger bare det viktigste. En detalj kan være morsom uten å være viktig. Prøv å ta bort en setning: Forstår vi fortellingen likevel?');
+  X.note('Tenk på en lasso: Vi fanger bare det viktigste. En detalj kan være morsom uten å være viktig. Prøv å ta bort en setning: Forstår vi fortellingen likevel?');
   return h;
 }
 
@@ -143,7 +143,7 @@ function makkere({ level, v }, rng) {
   const linjer = () => X.cream(X.col(`<span class="no-t" data-dk-box data-no-read="1" data-no-title="1" style="font-size:21px;line-height:30px;color:${T.teal}">${esc(F.t)}</span>` + F.l.map((s, i) => X.row((level === 3 ? '' : mrk(ab(i))) + X.t(s, 20, { style: 'line-height:31px' }), 10)).join(''), 0), W, F.l.length * 31 + 52, 'padding:0 18px;', ' data-no-text="1"');
   if (level === 1) {
     h += X.sec('Slik leser vi sammen. Pek på hver regel.', () => X.grid(REGEL.map(([a, b], i) => X.cream(X.row(X.shape(i + 3, 26, T.coral) + X.col(X.small(a, H2 - 62, 'font-weight:800') + X.small(b, H2 - 62), 0), 10), H2, 56, 'padding:0 12px;')), 2, 6));
-    h += X.sec('Les for hverandre. En er A, og en er B.', linjer);
+    h += X.sec('Les to linjer hver, og bytt. En er A, og en er B.', linjer);
     h += X.sec('Bytt: Den som var A, er nå B. Fargelegg når dere er ferdige.', () => sjekk(['Vi har lest en gang.', 'Vi har byttet og lest igjen.', 'Det gikk lettere.'], 48));
   } else if (level === 2) {
     h += X.sec('Les annenhver linje. En er A, og en er B.', linjer);
@@ -160,7 +160,7 @@ function makkere({ level, v }, rng) {
 
 /* ================================================================ G2-889 two versions of a tale */
 function toeventyr({ level, v }, rng) {
-  const E = K.EVENTYR, A = E.a, C = E.b, rot = X.rot(E.ulikt, v - 1), pp = (F, lab) => X.card(X.col(X.t(lab, 17, { read: false, style: `color:${T.coral}` }) + [F.slice(0, 5), F.slice(5)].map((q) => X.p(q.join(' '), H2 - 30, 17, { lh: 23 })).join(''), 5), H2, 324, 'padding:8px 14px;align-items:flex-start;', ' data-no-text="1"'); let h = '';
+  const E = K.EVENTYR[(v + 1) % 2], A = E.a, C = E.b, rot = X.rot(E.ulikt, v - 1), pp = (F, lab) => X.card(X.col(X.t(lab, 17, { read: false, style: `color:${T.coral}` }) + [F.slice(0, 5), F.slice(5)].map((q) => X.p(q.join(' '), H2 - 30, 17, { lh: 23 })).join(''), 5), H2, 324, 'padding:8px 14px;align-items:flex-start;', ' data-no-text="1"'); let h = '';
   h += X.sec('Les begge. Det er samme eventyr, men ikke alt er likt.', () => X.row(pp(A, 'Slik forteller Ruth') + pp(C, 'Slik forteller Mons'), 10));
   if (level === 1) {
     h += X.sec('Hvem forteller det slik? Sett ring rundt navnet.', () => { const it = X.unpat(rng, rot.slice(0, 3).map((u, i) => (i + v) % 2 ? [u[1], 'Ruth'] : [u[2], 'Mons']), (x) => x[1] === 'Ruth'); return it.map(([s, r], i) => rowCard(i, `<div style="width:440px">${X.p(s, 440, 18, { lh: 23 })}</div>` + X.pick(['Ruth', 'Mons'], r === 'Ruth' ? 0 : 1, { fs: 18, h: 36, calc: 'versjon:' + s }), 46)).join(''); }, { gap: 5 });
@@ -169,10 +169,10 @@ function toeventyr({ level, v }, rng) {
     h += X.sec('Hva er ulikt? Skriv det som mangler.', () => X.row(['', 'Ruth', 'Mons'].map((s, i) => `<div style="width:${i ? 230 : 195}px">${X.t(s || ' ', 18, { read: false, style: `color:${T.coral}` })}</div>`).join(''), 10) + rot.slice(0, 3).map((u, i) => X.row(X.num(i) + `<div style="width:167px">${X.p(u[0], 167, 17, { lh: 21 })}</div>` + X.open(u[3], X.lines(1, { w: 230, h: 48 }), 'ulikt') + X.open(u[4], X.lines(1, { w: 230, h: 48 }), 'ulikt'), 10)).join(''), { gap: 5 });
     h += X.sec('Hva er likt i begge? Sett ring rundt det som stemmer.', () => X.card(X.multi(X.unpat(rng, X.rot(E.likt, v).slice(0, 2).map((s) => ({ text: s, right: true })).concat(X.rot(E.ikkelikt, v).slice(0, 1).map((s) => ({ text: s, right: false }))), (c) => c.right), { h: 32, fs: 16, pad: 9, gap: 6, calc: 'likt' }), W, 54, 'padding:4px 12px;'));
   } else {
-    h += X.sec('Hvilken liker du best? Skriv hvorfor.', () => start('Jeg liker best utgaven til', { h: 52 }) + start('fordi', { h: 52 }), { gap: 3 });
-    h += X.sec(`Fortell denne delen på din egen måte: ${E.deler[(v - 1) % 5]}.`, () => X.lines(2, { h: 52 }));
+    h += X.sec('Hvem forteller best? Fargelegg ringen, og skriv hvorfor.', () => X.row(['Ruth', 'Mons'].map((s) => X.cream(X.row(D.ring(26) + X.t(s, 18), 8), 106, 46, 'justify-content:center;')).join('') + D.linje('fordi', { w: W - 232, lw: 52, h: 54 }), 10));
+    h += X.sec(`Fortell denne delen på din egen måte: ${E.deler[(v - 1) % 5]}.`, () => X.lines(4, { h: 53 }));
   }
-  X.note('Folkeeventyr ble fortalt muntlig lenge før de ble skrevet ned. Derfor finnes de i mange versjoner. Begge tekstene er fritt gjenfortalt etter «Askeladden som kappåt med trollet» hos Asbjørnsen og Moe. Forskjeller er ikke feil: Fortelleren velger.');
+  X.note('Folkeeventyr ble fortalt muntlig lenge før de ble skrevet ned. Derfor finnes de i mange versjoner. Begge tekstene er fritt gjenfortalt etter «' + E.k + '» hos Asbjørnsen og Moe. Forskjeller er ikke feil: Fortelleren velger.');
   return h;
 }
 
@@ -180,7 +180,7 @@ function toeventyr({ level, v }, rng) {
 const SK = [['høy', 'lav'], ['rask', 'langsom'], ['lys', 'mørk']];
 function rolle({ level, v }, rng) {
   const R = K.ROLLE, it = step(R, v, 4, 1, 'ro'); let h = '';
-  const hvem = { troll: 'trollet', Askeladden: 'Askeladden', rev: 'reven', mus: 'musa', bjørn: 'bjørnen', due: 'dua' };
+  const hvem = { troll: 'trollet', Askeladden: 'Askeladden', rev: 'reven', mus: 'musa', bjørn: 'bjørnen', due: 'dua', katt: 'katten', geit: 'geita' };
   if (level === 1) {
     h += X.sec('Hvem sier det? Les replikken, og sett ring rundt navnet.', () => { const pos = X.positions(rng, 4, 3); return it.map((r, i) => X.card(X.col(X.row(X.num(i) + X.t(r.s, 19), 8) + `<div style="padding-left:28px">${wpick(rng, hvem[r.h], r.x.map((x) => hvem[x]), pos[i], { fs: 17, h: 32, calc: 'replikk:' + r.s })}</div>`, 5), W, 78, 'padding:0 12px;')).join(''); }, { gap: 6 });
     h += X.sec('Si replikkene slik du tror figuren snakker. Fargelegg når du har prøvd.', () => sjekk(['høyt og lavt', 'raskt og sakte', 'med lys og mørk stemme'], 50));
@@ -202,11 +202,13 @@ function rolle({ level, v }, rng) {
 
 /* ================================================================ G2-663 the library */
 const HYL = [['skjønnlitteratur', 'fortellinger'], ['fakta', 'bøker om virkeligheten'], ['tegneserier', 'bilder og bobler']];
+/** the cover of a comic: two panels with a figure and a speech bubble */
+const RUTER = `<svg width="76" height="50" viewBox="0 0 76 50" style="position:absolute;right:5px;top:5px"><g fill="#FFFFFF" stroke="${T.ink}" stroke-width="2" stroke-linejoin="round"><rect x="1.5" y="1.5" width="34" height="47"/><rect x="40.5" y="1.5" width="34" height="47"/><path d="M6 6 H31 V17 H21 L17 23 L16 17 H6 Z"/><path d="M45 6 H70 V17 H63 L62 23 L58 17 H45 Z"/><circle cx="13" cy="32" r="5"/><path d="M6 47 Q13 32 20 47"/><circle cx="63" cy="32" r="5"/><path d="M56 47 Q63 32 70 47"/></g><path d="M10 11.5 H27 M49 11.5 H66" stroke="${T.ink}" stroke-width="2"/></svg>`;
 function bibliotek({ level, v }, rng) {
-  const BK = step(K.BOKER, v, 6, 3, 'bk'), rygg = (b, w = 118) => `<div data-dk-box style="width:${w}px;height:98px;box-sizing:border-box;border:2px solid ${T.ink};border-left-width:9px;border-left-color:${[T.teal, T.coral, '#E9B44C'][K.SLAG.indexOf(b[2]) % 3]};border-radius:4px;background:#FFFFFF;padding:6px 6px;display:flex;flex-direction:column;justify-content:space-between"><div class="no-p" data-dk-box data-c3-fit="1" data-no-read="1" style="font-size:15px;line-height:18px">${esc(b[0])}</div><div class="no-small" data-dk-box>${esc(b[1])}</div></div>`; let h = '';
+  const BK = step(K.BOKER, v, 4, 3, 'bk'), rygg = (b, w = 118) => `<div data-dk-box style="width:${w}px;height:98px;box-sizing:border-box;border:2px solid ${T.ink};border-left-width:9px;border-left-color:${T.teal};border-radius:4px;background:#FFFFFF;padding:6px ${b[2] === 'tegneserier' ? 84 : 6}px 6px 6px;display:flex;position:relative;flex-direction:column;justify-content:space-between">${b[2] === 'tegneserier' ? RUTER : ''}<div class="no-p" data-dk-box data-c3-fit="1" data-no-read="1" style="font-size:15px;line-height:18px">${esc(b[0])}</div><div class="no-small" data-dk-box>${esc(b[1])}</div></div>`; let h = '';
   if (level === 1) {
     h += X.sec('Hva er på biblioteket? Les skiltene.', () => X.row(K.HYLLER.map(([a, b]) => X.cream(X.col(X.t(a, 18, { style: `color:${T.teal}` }) + X.small(b, third - 26, 'text-align:center'), 2, 'align-items:center'), third, 66, 'justify-content:center;')).join(''), 8));
-    h += X.sec('Hvilken hylle hører boka til? Sett ring rundt.', () => { const it = X.unpat(rng, BK.slice(0, 4), (b) => b[2] === 'fakta'); return it.map((b, i) => rowCard(i, rygg(b, 210).replace('height:98px', 'height:64px') + X.pick(['fortellinger', 'fakta', 'tegneserier'], K.SLAG.indexOf(b[2]), { fs: 17, h: 36, calc: 'hylle:' + b[0] }), 78, W, 'justify-content:space-between')).join(''); }, { gap: 6 });
+    h += X.sec('Hvilken hylle hører boka til? Sett ring rundt.', () => { const it = X.unpat(rng, BK, (b) => b[2] === 'fakta'); return it.map((b, i) => rowCard(i, rygg(b, 230).replace('height:98px', 'height:76px') + X.pick(['fortellinger', 'fakta', 'tegneserier'], K.SLAG.indexOf(b[2]), { fs: 17, h: 36, calc: 'hylle:' + b[0] }), 84, W, 'justify-content:space-between')).join(''); }, { gap: 6 });
     h += X.sec('Hvilken bok vil du låne? Tegn forsiden.', () => X.draw('', 100), { grow: true });
   } else if (level === 2) {
     const f = X.rot(X.deal(K.BOKER.filter((b) => b[2] === 'fortellinger'), 99, 1, 'f'), v - 1).slice(0, 4), ord = f.slice().sort((a, b) => a[1].split(' ').pop().localeCompare(b[1].split(' ').pop(), 'no'));

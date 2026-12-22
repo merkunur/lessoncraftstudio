@@ -323,7 +323,7 @@ export default async function UnitPage({ locale, unit, ui: texts, plan }: { loca
         {unit.status === 'pilot' ? <p className="un-pilot" role="note">{ui.pilotBanner}</p> : null}
 
         <header className="un-head">
-          <p className="un-eyebrow">{[gradeLabel, subjectLabel, ui.unitWord].join(' · ')}</p>
+          <p className="un-eyebrow">{[gradeLabel, ...(unit.subject === 'theme' ? [] : [subjectLabel]), ui.unitWord].join(' · ')}</p>
           <h1 className="un-title">{unit.title}</h1>
           <p className="un-facts">
             <span>{fill(ui.factLessons, { n: count.lessons })}</span>

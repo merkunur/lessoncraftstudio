@@ -1,0 +1,111 @@
+'use strict';
+// Teacher texts of the French grande section, français, units 4 and 5 (2026-12-22, batch fr-units-k)
+module.exports = { loc: 'fr', points: {
+// 4. Des mots pour parler
+'K:word-picture-match#l-imagier-de-la-semaine': {
+  title: `L'imagier de la semaine : dire et réemployer les mots`,
+  objective: `Les élèves nomment les fruits du corpus avec leur article et les réutilisent dans une phrase, plusieurs jours de suite.`,
+  routine: `Séance 1 : un panier couvert d'un torchon. La main touche, la bouche raconte : c'est lisse, c'est rond, il y a une queue. Une poire ! L'« Imagier de la classe » projeté redit chaque mot avec son article. On coupe les fruits et on compare les pépins et les noyaux. Séance 2 : chacun découpe ses cartes et les garde dans une enveloppe à son nom. À deux, le memory commence cartes visibles : « J'ai le citron, il me manque son étiquette. » Le lendemain, cinq cartes au tableau, on ferme les yeux, une disparaît : laquelle ? Les mots reviennent au goûter, à la peinture, dans une devinette avant la sortie.`,
+  note: { mistake: `Il dit « ça » ou « le truc jaune », ou nomme sans article : « citron ». Le jour même, le mot est su ; trois jours plus tard, il a disparu.`,
+    words: `« Comment s'appelle-t-il ? Un citron. Tu me donnes le citron ? » Puis : « Raconte ce que tu en fais : je presse le citron. »`,
+    watch: `Au tapis, 15 minutes au plus ; en atelier, 20 minutes à six, et l'on manipule avant de prendre la fiche. Recommencez avec un nouveau corpus toutes les deux semaines : trois par période. Avant de goûter, vérifiez les allergies et les PAI. Vous lisez les étiquettes ; l'enfant les reconnaît à leur première lettre ou à leur longueur. Pour un élève qui arrive en français, quatre cartes suffisent, dites et redites, avec le vrai fruit dans la main.` } },
+'K:category-sort#ranger-par-categorie': {
+  title: `Je range les mots par catégorie`,
+  objective: `Les élèves regroupent des images par famille et donnent le mot qui nomme toute la famille.`,
+  routine: `Séance 1 : c'est jour de rangement. Une caisse mélangée arrive au milieu du tapis : fruits de la dînette, animaux en plastique, petites voitures. Chaque groupe fait ses tas et explique sa règle, même si elle surprend. On cherche ensuite un nom pour chaque tas : ce sont tous des véhicules. Séance 2 : les « Cerceaux de tri » se projettent et la classe discute du milieu, là où un objet va dans les deux cerceaux. Sur la fiche, neuf images à relier aux animaux, aux fruits et aux véhicules. L'autre page, deux bacs et deux images, attend dans le casier d'autonomie.`,
+  note: { mistake: `Il range par couleur ou par histoire, « le chien monte dans l'ambulance ». Le nom de la famille lui manque : « c'est les manger ».`,
+    words: `« Ton idée se défend. Et si je veux un seul mot pour tous ceux-là ? Ce sont des… » « La banane est un fruit ; tous les fruits sont-ils des bananes ? »`,
+    watch: `L'avocat étonne : il pousse sur un arbre, il a un gros noyau, c'est un fruit, même s'il se mange en salade. Affichez les familles au mur avec un titre lu ensemble, chaque nouveau mot y trouve sa place toute l'année.` } },
+'K:category-sort#decouper-et-trier': {
+  title: `Je découpe, je trie, je justifie`,
+  objective: `Les élèves trient des images découpées, les disposent avant de les coller et expliquent leur choix en une phrase.`,
+  routine: `Séance 1 : dans la cour, chacun ramasse cinq feuilles d'arbre. Sur un drap, on trie : par forme, puis tout se mélange et l'on trie autrement, par couleur. Les mêmes feuilles, deux rangements, deux explications. Séance 2 : avant la fiche, le geste des ciseaux : le pouce regarde le plafond, l'autre main tourne le papier. Les bandes sont coupées, les images posées, rien n'est encore collé. L'enfant présente son tri à un camarade, qui a le droit de dire non. Alors seulement, la colle. Les images des deux pages réunies servent à inventer un nouveau tri : ceux qui volent, ceux qui ont une carapace.`,
+  note: { mistake: `Il colle chaque image dès qu'elle est coupée, puis découvre qu'il n'y a plus de case. À la question « pourquoi ? », il répond « parce que ».`,
+    words: `« Pose tout. Tu colleras quand ton voisin sera d'accord. » « Je les ai mis ensemble parce qu'ils ont tous… Continue ma phrase. »`,
+    watch: `Donnez de vrais ciseaux de gaucher à qui en a besoin : avec les autres, il ne voit pas la ligne qu'il coupe. Si découper prend toute l'énergie, l'ATSEM prédécoupe les bandes, et l'enfant garde ses forces pour parler.` } },
+'K:category-odd-one-out#chercher-l-intrus': {
+  title: `Je cherche l'intrus et je dis pourquoi`,
+  objective: `Les élèves désignent l'élément qui ne va pas avec les autres et donnent leur raison.`,
+  routine: `Séance 1 : quatre objets sur un plateau : une pomme, une poire, un camion rouge, une banane. Qui doit partir ? Le camion, il ne se mange pas. On remplace la poire par un ballon rouge et rien n'est plus si simple : la discussion peut durer. Séance 2 : « Quel est l'intrus ? » s'affiche en grand : quatre cases, et chacune peut être la réponse si l'on sait dire pourquoi. Sur la fiche, en revanche, une seule image par rangée est différente : on la cherche des yeux, on l'entoure, on la nomme. Un élève prépare le plateau du lendemain et garde son secret jusqu'au regroupement.`,
+  note: { mistake: `Il montre du doigt sans rien dire, ou donne une raison qui ne parle que de lui : « je l'aime pas ».`,
+    words: `« Les trois autres, qu'est-ce qu'ils ont en commun ? Alors lui, il n'est pas un… » « C'est l'intrus parce que… »`,
+    watch: `L'activité en ligne est prévue pour le CP : jouez-y avec un petit groupe et lisez la consigne à voix haute. Annoncez la règle du jour : à l'écran, plusieurs réponses se défendent ; sur la feuille, il n'y en a qu'une. Pour les formes, « celle qui n'a pas de coins » vaut un nom savant. Un enfant qui parle peu montre d'abord ce que les trois autres ont en commun.` } },
+'K:opposites#les-contraires': {
+  title: `Les contraires en images`,
+  objective: `Les élèves associent deux mots de sens contraire et les emploient en comparant des choses.`,
+  routine: `Séance 1 : des boîtes à toucher font parler les doigts : l'éponge est molle, le galet est dur ; le sac de plumes est léger, le sac de sable est lourd. Dans la salle de motricité, à mon signal, on passe au contraire : grand devient petit, lent devient rapide, debout devient couché. Séance 2 : par deux, l'un dit un mot, l'autre répond le contraire avec le geste. Sur la fiche, on regarde ce que chaque image veut dire avant de relier : le feu parle de chaud, l'éléphant parle de lourd. Dans un album connu, on part ensuite à la chasse aux grands et aux petits.`,
+  note: { mistake: `Pour « grand », il répond « pas grand ». Il relie le soleil à la neige parce que l'un fait fondre l'autre.`,
+    words: `« Pas grand, ça porte un nom. Le chien n'est pas grand, il est… » « Plus lourd que quoi ? Prends les deux dans tes mains. »`,
+    watch: `Beaucoup diront « salé » pour « sucré », et c'est juste ; sur la fiche, le citron montre « acide », l'autre réponse possible. Le jeu à l'écran vient du CP : quelques enfants autour de vous, et c'est vous qui lisez. Rappelez que grand et petit se disent en comparant : la souris est grande à côté de la fourmi.` } },
+'K:act-out-verbs#mimer-les-verbes': {
+  title: `Marcher, ramper, bondir : je mime les verbes`,
+  objective: `Les élèves comprennent des verbes de mouvement précis, les exécutent et les emploient dans une phrase.`,
+  routine: `Séance 1 : un parcours attend dans la salle de motricité : un tunnel où l'on rampe, une rivière de tapis qu'on franchit d'un bond, un espalier où l'on grimpe avec un adulte. À chaque atelier, on annonce ce que l'on fait : « Je rampe. » La moitié de la classe regarde et raconte : « Ils bondissent. » Séance 2 : un verbe soufflé à l'oreille, un enfant le joue, les autres le trouvent. La fiche demande d'abord de bouger, puis d'écouter la devinette et d'entourer l'animal. On garde le verbe du jour pour quitter la salle : aujourd'hui, on trottine jusqu'au portemanteau.`,
+  note: { mistake: `« Il va », « il fait comme ça » : un seul verbe sert pour tout. Bondir et sauter, ramper et glisser se confondent encore.`,
+    words: `« Il va sous le banc, oui. Mais comment ? Sur le ventre… il rampe. » « Bondir, c'est sauter très loin d'un coup. »`,
+    watch: `Un tapis sous ce qui se grimpe, un adulte à côté, un seul enfant à la fois. L'élève qui ne parle pas encore français montre ici tout ce qu'il a compris : filmez-le avec l'appareil de la classe, revoyez les images avec lui et mettez les mots dessus.` } },
+'K:bilingual-cards#un-mot-plusieurs-langues': {
+  title: `Un mot, plusieurs langues : le jeu de cartes`,
+  objective: `Les élèves découvrent qu'une même chose porte un autre nom dans une autre langue et en retiennent quelques-uns par le jeu.`,
+  routine: `Séance 1 : une maman, un grand-père ou un élève apprend à la classe un jeu de doigts ou une ronde de sa langue. On le refait trois jours de suite, d'abord les gestes, puis les mots. Séance 2 : les cartes montrent un animal, son nom en français et son nom en anglais. Vous dites les deux ; les enfants répètent, sautent si c'est l'anglais, s'assoient si c'est le français. En atelier, on ne gagne la carte qu'en disant les deux noms. D'autres pages existent en portugais, en italien, en espagnol : choisissez celle qui se parle dans votre classe.`,
+  note: { mistake: `Il croit que « bear » est un autre animal, ou que sa langue de la maison n'a pas sa place à l'école, et se tait.`,
+    words: `« C'est le même mouton. En anglais, il s'appelle sheep. Et chez toi, comment l'appelle-t-on ? Tu nous l'apprends ? »`,
+    watch: `N'obligez jamais un enfant à traduire devant les autres. Si vous n'êtes pas sûr d'un mot, faites-le écouter, dit par quelqu'un qui parle cette langue. Pour l'arabe, le turc ou le wolof, la classe dessine ses propres cartes et un parent enregistre les mots.` } },
+// 5. Écouter et comprendre une histoire
+'K:book-parts#je-decouvre-un-album': {
+  title: `Je découvre un album : titre, auteur, illustrateur`,
+  objective: `Les élèves montrent la couverture, le titre et l'illustration d'un album et disent qui a écrit et qui a dessiné.`,
+  routine: `Séance 1 : trois albums sont posés n'importe comment, l'un à l'envers, l'autre sur le dos. Un enfant les remet dans le bon sens et explique à quoi il l'a vu. Devant une couverture inconnue, chacun parie : de quoi ça va parler ? Vous lisez, puis on revient aux paris. Séance 2 : la visite guidée d'un album : la couverture, le dos qu'on voit sur l'étagère, le titre, le nom de celle qui a écrit. La fiche entoure à chaque fois une partie différente du même livre. Un enfant devient bibliothécaire de la semaine et présente trois livres à la classe.`,
+  note: { mistake: `« L'auteur, c'est lui », et il montre le loup de la couverture. Le personnage et la personne qui l'a inventé ne font qu'un.`,
+    words: `« Le loup est dans l'histoire. Qui a eu l'idée du loup ? Son nom est écrit là. » « L'illustrateur, c'est celui qui dessine. »`,
+    watch: `Une histoire et l'échange qui la suit tiennent en 15 minutes ; la fiche se fait à un autre moment, en atelier de six, un quart d'heure. Un livre en arabe ou en hébreu s'ouvre de l'autre côté : si une famille en prête un, faites-en une découverte. La fiche difficile fait inventer sa propre couverture ; écrivez le titre sous la dictée. À noter : il prend un livre et l'ouvre au début.` } },
+'K:left-to-right#de-gauche-a-droite': {
+  title: `De gauche à droite, de haut en bas`,
+  objective: `Les élèves suivent du doigt le chemin de l'écriture : de gauche à droite, puis à gauche, une ligne plus bas.`,
+  routine: `Séance 1 : une phrase écrite en grand sur deux lignes, un petit train sous les mots. Vous lisez, le train avance ; au bout de la voie, que fait-il ? Il ne descend pas tout droit, il revient à gauche, une ligne plus bas. Chacun conduit le train une fois. Séance 2 : pendant la lecture d'un grand album, un enfant tient la baguette et montre où commencer. La fiche propose trois flèches pour la même phrase, une seule fait le chemin de votre doigt. On finit dans la cour, à la craie, sur deux lignes géantes que l'on parcourt en marchant.`,
+  note: { mistake: `Au bout de la ligne, il repart de la droite en marche arrière, comme un serpent. D'autres posent le doigt au milieu, sur le mot qu'ils reconnaissent.`,
+    words: `« Je suis au bout. Où est-ce que je saute pour continuer ? » « Montre-moi l'endroit où ça commence. »`,
+    watch: `Une gommette verte dans la marge de gauche aide celui qui cherche encore. Un enfant qui voit lire l'arabe à la maison connaît un chemin dans l'autre sens : il a raison aussi, dites-le. Le gaucher commence volontiers à droite ; même repère pour lui.` } },
+'K:story-who-where#qui-ou-quoi': {
+  title: `Qui ? Où ? Que se passe-t-il ?`,
+  objective: `Les élèves écoutent une histoire courte et disent qui est là, où cela se passe et ce qui arrive.`,
+  routine: `Séance 1 : vous lisez un album sans montrer les images. Trois affiches attendent : une silhouette pour « qui », une maison pour « où », un éclair pour « il arrive quelque chose ». Les enfants dessinent ce qu'ils ont imaginé et accrochent leur dessin sous la bonne affiche ; après seulement, on ouvre le livre et l'on compare. Séance 2 : par six, au calme, « Lundi matin, la porte est fermée ». Une lecture entière, les questions, une deuxième lecture pour vérifier, puis chacun entoure une image par ligne. Pour finir, un enfant raconte l'histoire à quelqu'un qui n'était pas là.`,
+  note: { mistake: `Il part dans sa propre histoire : « Moi aussi, j'ai un poisson. » Ou il répond d'après l'image qui lui plaît, pas d'après ce qu'il a entendu.`,
+    words: `« Tu me parleras de ton poisson tout à l'heure. Dans l'histoire, qui a l'idée de regarder dans la boîte ? »`,
+    watch: `Relisez avec exactement les mêmes mots. Celui qui débute en français peut suivre avec trois figurines que vous déplacez ; montrer l'image est une vraie réponse. Six enfants à la fois : au-delà, ce sont toujours les mêmes qui parlent.` } },
+'K:story-that-repeats#le-conte-en-randonnee': {
+  title: `Le conte en randonnée : qui arrive ensuite ?`,
+  objective: `Les élèves repèrent la phrase qui revient et l'ordre des personnages, et devinent ce qui va suivre.`,
+  routine: `Séance 1 : lisez « La pomme trop haute » et gardez toujours la même voix pour « À plusieurs, on y arrive ! ». Au troisième animal, les enfants la disent avec vous. On rejoue le conte avec des peluches que l'on empile, une par animal ; personne ne grimpe sur personne. Séance 2 : les images des animaux sont mélangées au tableau, la classe les range en redisant le refrain. Sur la fiche, chacun écrit l'ordre d'arrivée, puis dessine un animal de plus et prépare sa réplique. Au regroupement suivant, le conte se raconte avec tous les animaux ajoutés : il devient très long.`,
+  note: { mistake: `Il retient le premier et le dernier, et mélange ceux du milieu. L'animal inventé prend toute la place du dessin, sans rien dire.`,
+    words: `« Qui était déjà là quand la chèvre arrive ? Reprenons depuis le début, en montrant avec les doigts. »`,
+    watch: `D'autres contes sont bâtis ainsi, « La moufle » ou « Le gros navet » par exemple : lisez-en un sans rien annoncer, un enfant finira par dire que c'est pareil. Le refrain est une porte d'entrée pour les élèves allophones, ils y prennent la parole avec le groupe.` } },
+'K:story-sequencing#dans-l-ordre': {
+  title: `Je remets l'histoire dans l'ordre`,
+  objective: `Les élèves ordonnent des images d'après ce qui change de l'une à l'autre et racontent la suite obtenue.`,
+  routine: `Séance 1 : vous épluchez et mangez une banane devant la classe, et vous prenez quatre photos. Imprimées et mélangées, elles pendent à une corde à linge ; les enfants les déplacent en racontant. Deux élèves ne sont pas d'accord ? Chacun raconte sa version. Séance 2 : « La corde à histoires » se projette, une pince à la fois. Sur la fiche, on observe avant d'écrire : qu'est-ce qui a changé entre ces deux images ? Les numéros viennent ensuite, 1 sous le début. L'atelier photo reste ouvert : construire une tour, la photographier trois fois, donner le puzzle à un camarade.`,
+  note: { mistake: `Il écrit 1, 2, 3, 4 de gauche à droite sans regarder les images. D'autres commencent par l'image la plus remplie.`,
+    words: `« Qu'est-ce qu'il fallait faire avant ? Tu peux manger la banane si la peau est encore fermée ? »`,
+    watch: `Un enfant qui raconte une marelle que l'on efface aura tout rangé à l'envers, et son histoire se tient : écoutez-le avant de corriger. Celui qui connaît l'ordre mais pas encore les chiffres pose des jetons, un, deux, trois.` } },
+'K:story-sequencing#d-abord-ensuite-enfin': {
+  title: `D'abord, ensuite, enfin`,
+  objective: `Les élèves racontent une suite d'actions en l'organisant avec « d'abord », « ensuite » et « enfin ».`,
+  routine: `Séance 1 : on écrit à la classe voisine. Vous dessinez la lettre, la pliez, la glissez dans l'enveloppe et collez le timbre ; un enfant raconte en même temps, trois cartes à la main : d'abord, ensuite, enfin. Puis chacun raconte à son tour comment il se lave les mains. Séance 2 : la fiche se fait en deux temps. On découpe les images et l'on parle, les cartes bougent encore ; quand les trois mots sont passés, on colle. À l'écran, les petites histoires de Dot ajoutent une idée : au début tout va bien, puis il y a un problème, enfin quelqu'un le règle.`,
+  note: { mistake: `« Et après, et après, et après… » Tout est dans l'ordre, sur un seul fil. Le mot « enfin » est posé au milieu parce qu'il sonne bien.`,
+    words: `« Pour le tout début, on dit d'abord. Et pour ce qui termine ? » « Si j'entends enfin, l'histoire est finie. »`,
+    watch: `La fiche facile n'a qu'une histoire, la difficile glisse « puis » entre « ensuite » et « enfin ». Reprenez ces mots quand vous donnez une consigne en motricité. À noter dans le carnet : il raconte trois étapes à quelqu'un qui n'a pas vu.` } },
+'K:character-feelings#que-ressent-le-personnage': {
+  title: `Que ressent le personnage ? Que veut-il ?`,
+  objective: `Les élèves nomment l'émotion d'un personnage, montrent l'indice qui la fait deviner et disent ce qu'il voudrait.`,
+  routine: `Séance 1 : devant un miroir, on fait la joie, la colère, la peur, la tristesse. Où est-ce que ça change ? Les sourcils, la bouche, les épaules. En lisant un album, arrêtez-vous sur une image : que veut-il, ce renard ? Qu'est-ce qui te le fait croire ? Séance 2 : les quatre visages sont nommés en haut de la fiche, puis vous lisez les petites scènes d'une voix égale. L'enfant colorie et donne son indice : « Il tremble. » On joue ensuite une scène sans un mot, et la classe cherche l'émotion. Un mot nouveau entre à chaque lecture : inquiet, déçu, fier.`,
+  note: { mistake: `Tout le monde est « content » ou « pas content ». Celui qui crie est forcément en colère, même quand il a peur.`,
+    words: `« Qu'est-ce qui te le dit ? Ses mains, sa bouche, ce qu'il fait ? » « Et s'il pouvait parler, il demanderait quoi ? »`,
+    watch: `On parle des personnages ; personne n'est obligé de raconter ses chagrins. Si un enfant confie quelque chose qui vous inquiète, écoutez sans le questionner et parlez-en le jour même à la directrice ou au directeur. Certains lisent mal les visages : aidez-les par les gestes et par l'histoire.` } },
+'K:story-questions#j-ecoute-et-je-reponds': {
+  title: `J'écoute une histoire et je réponds`,
+  objective: `Les élèves écoutent une histoire de deux minutes, répondent à des questions et reviennent au texte pour vérifier.`,
+  routine: `Séance 1 : avant de lire, une salade verte bien lavée est sur la table : qu'est-ce qui pourrait s'y cacher ? Lisez « Une drôle de salade » d'une traite. Les enfants racontent d'abord ce qui les a fait rire, vous ne posez aucune question. Séance 2 : deuxième lecture, avec une mission : lever la main quand l'escargot change de place. La fiche vient ensuite, quatre questions lues par vous, trois images à chaque fois. Quand deux réponses s'affrontent, on relit la phrase et le texte tranche. En bas, chacun dessine son moment préféré et le raconte à la table.`,
+  note: { mistake: `Il répond ce qui serait logique : l'escargot est posé « dans l'assiette ». Il n'invente pas, il complète ce qu'il n'a pas entendu.`,
+    words: `« C'est possible. Est-ce que l'histoire le dit ? Je relis, ferme les yeux et lève la main quand tu l'entends. »`,
+    watch: `Expliquez deux ou trois mots avant de lire, pas dix. Les niveaux plus avancés de cette fiche font lire des phrases, ils sont pour le CP. L'élève qui parle peu se rattrape souvent dans le dessin : demandez-lui de vous y montrer l'escargot.` } },
+} };

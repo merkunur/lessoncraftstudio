@@ -7532,6 +7532,10 @@
     "K-671",
     "K-672"
    ],
+   "sharedTypes": [
+    "K-918",
+    "K-907"
+   ],
    "families": [
     "capitals-punctuation",
     "sentence-building"

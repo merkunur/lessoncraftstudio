@@ -38,7 +38,7 @@ const SKILL = {
   'G2-889': ["Eleven leser to korte utgaver av det samme eventyret og finner hva som er likt og hva som er fortalt på en helt annen måte.", "Sammenligne to utgaver av et eventyr."],
   'G2-982': ["Eleven leser replikker fra kjente eventyr, finner ut hvem som snakker, og viser hvem det er, med stemme, kropp og bevegelse.", "Spille en figur med stemme og kropp."],
   'G2-663': ["Eleven finner fram blant bøkene på biblioteket, vet at fortellinger står etter forfatterens etternavn, og velger selv en bok å låne.", "Finne fram og velge bok på biblioteket."],
-  'G2-665': ["Eleven fører en liten dagbok om bøkene den leser i: hvilken bok det er, hva som hendte i den, og hva eleven synes om det.", "Skrive litt om bøkene du leser."],
+  'G2-665': ["Eleven fører en leselogg, en liten dagbok om lesingen: hvilken bok det er, hva som hendte i den, og hva eleven synes om det.", "Skrive litt om bøkene du leser."],
   'G2-733': ["Eleven kjenner igjen de tre delene i en fortelling, velger en slutt som passer, og planlegger og skriver en egen fortelling.", "Bruke begynnelse, hendelse og slutt."],
   'G2-734': ["Eleven finner ut hva en setning sier om hvordan noen ser ut og hvordan de er, og beskriver en figur så andre ser den for seg.", "Beskrive en person i en fortelling."],
   'G2-735': ["Eleven planlegger en fortelling med fire spørsmål: hvem er med, hvor er de, hva er problemet, og hvordan løser de det til slutt?", "Planlegge en fortelling med stikkord."],
@@ -46,7 +46,7 @@ const SKILL = {
   'G2-737': ["Eleven leser en tekst på nytt, retter store bokstaver, punktum og ord som mangler, og hører hva en venn forstår og lurer på.", "Lese over og forbedre en tekst."],
   'G2-722': ["Eleven hører j-lyden først i ord som jakke, gjøre, hjul og geit, og skriver den på riktig måte: med j, gj, hj eller bare g.", "Skrive ord med j, gj, hj og g."],
   'G2-872': ["Eleven leser og skriver ord der vi ikke hører d-en, som land, hånd og rød, og finner det korte ordet igjen i lengre ord.", "Lese og skrive ord med stum d."],
-  'G2-921': ["Eleven øver på vanlige småord som ikke skrives slik de høres ut, som jeg, hun, det og også, og bruker dem i egne setninger.", "Skrive vanlige småord riktig."],
+  'G2-921': ["Eleven øver på småord vi skriver ofte. Noen skrives ikke slik de høres ut, som hvorfor og også, og andre er lette å blande, som noe og noen.", "Skrive vanlige småord riktig."],
   'G2-727': ["Eleven øver på å si hva den mener og hvorfor, å bygge videre på det andre sier, og å spørre når det er noe den ikke forstår.", "Snakke sammen og bygge videre på andre."],
   'G2-728': ["Eleven finner hvem, hvor, når, hva som skjedde, og hvordan det gikk i en liten nyhet, og forteller en egen med stikkord.", "Fortelle en nyhet så andre forstår den."],
   'G2-730': ["Eleven ordner fakta om et dyr på fire kort, skriver korte stikkord og øver på å fortelle for andre uten å lese opp alt som står der.", "Fortelle om et dyr med stikkord."],
@@ -78,7 +78,7 @@ const REPLACES = new Set(['G1-594']);
 // the types whose own Norwegian page stands in types/g2 (G2-176 to G2-183) are not listed here
 const OWN = new Set(require('../no-lit-2-new.js').IDS);
 // every page of the batch is a 2. trinn page, also where the type carries another grade's number
-const skill = (id, full, short) => (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), no: { full, short } }, ageRangeByLocale: { ...(spec.ageRangeByLocale || {}), no: '6-8' } });
+const skill = (id, full, short) => (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), no: { full, short } }, ageRangeByLocale: { ...(spec.ageRangeByLocale || {}), no: '7-9' } });
 const entry = (id, build) => [id, { build, ...(REPLACES.has(id) ? { replaces: true } : {}), verify: X.verifyAll, levelSetWords: X.levelSetWords, chain: skill(id, ...SKILL[id]) }];
 const desc = (id, full, short) => [id, { chain: (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), no: { full, short } } }) }];
 module.exports = {

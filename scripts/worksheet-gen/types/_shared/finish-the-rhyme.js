@@ -13,7 +13,7 @@ module.exports = function finishTheRhyme(K, B) {
   const picture = (w, size) => ({ text: w, html: pic(w, size) });
   const fn = ({ level, v }, rng) => {
     const rows = deal(B.v, level === 2 ? 4 : 3, v + 2 * (level - 1), 'r' + level), size = level === 1 ? 132 : 80;
-    const verse = (x) => `<div style="flex:1 1 0;min-width:0;display:flex;align-items:center;gap:12px">${pic(x.s, [0, 110, 56, 84][level])}<div style="flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:3px">${txt(x.a, { fs: level === 2 ? 16.5 : 17, style: 'flex:0 0 auto;' })}${txt(x.b + ' …', { fs: level === 2 ? 16.5 : 17, style: 'flex:0 0 auto;' })}</div></div>`;
+    const verse = (x) => `<div style="flex:1 1 0;min-width:0;display:flex;align-items:center;gap:12px">${pic(x.s, [0, 110, 56, 84][level])}<div style="flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:3px">${txt(x.a, { fs: level === 2 ? 16.5 : 17, style: 'flex:0 0 auto;' })}${txt(x.b + '\u00a0…', { fs: level === 2 ? 16.5 : 17, style: 'flex:0 0 auto;' })}</div></div>`;
     const card = (html) => K.card(html, { pad: ['', '21px 14px', '23px 10px', '9px 14px'][level], gap: 10 });
     const spot = rng.shuffle(level === 1 ? [0, 1, v % 2] : [0, 1, 2, v % 3]);
     if (level < 3) return [sec(B.t.choose, () => col(rows.map((x, i) => { const wrong = level === 1 ? [x.n] : rng.shuffle([x.n, x.f]), o = wrong.slice(); o.splice(spot[i], 0, x.r); return card(verse(x) + X.pick(o.map((w) => picture(w, size)), o.indexOf(x.r), { h: size + 14, pad: level === 1 ? 7 : 4, gap: 8, calc: 'rijm:' + x.s })); }), 14))];

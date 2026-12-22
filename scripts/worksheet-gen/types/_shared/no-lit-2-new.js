@@ -10,7 +10,7 @@ function makeType(def) {
   const M = SIDER.find((s) => s.PAGES[def.id]);
   if (!M) throw new Error('no page for ' + def.id);
   return {
-    id: def.id, slug: def.slug, gradeBand: 'G2', assetClass: 'worksheet', exerciseType: def.exerciseType, themeAxis: { applicable: false }, onlyLocales: ['no'], ageRangeByLocale: { no: '6-8' },
+    id: def.id, slug: def.slug, gradeBand: 'G2', assetClass: 'worksheet', exerciseType: def.exerciseType, themeAxis: { applicable: false }, onlyLocales: ['no'], ageRangeByLocale: { no: '7-9' },
     difficulty: { 1: {}, 2: {}, 3: {} }, i18n: def.i18n, skillSentence: def.skillSentence,
     build: (args, ctx) => M.build(def.id, args, ctx), verify: X.verifyAll, levelSetWords: X.levelSetWords,
   };

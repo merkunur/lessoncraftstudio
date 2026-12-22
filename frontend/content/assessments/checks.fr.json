@@ -3,6 +3,1942 @@
  "locale": "fr",
  "checks": [
   {
+   "unit": "frk-lit-rentree-ecouter-parler",
+   "slug": "se-presenter-ecouter-parler-grande-section",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Mon prénom : les lettres qui sont à moi",
+     "type": "K-921",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Bonjour, je m’appelle… : saluer, demander, répondre",
+     "type": "K-922",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Loto sonore : quel bruit entends-tu ?",
+     "type": "K-903",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Chuchoter, parler, chanter : jouer avec sa voix",
+     "type": "K-930",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "414ccd21557736de",
+       "2e92fa4154a114d7"
+      ],
+      [
+       "41ee6a6b2b3e81ac",
+       "740e93dc6f1ccaf3"
+      ],
+      [
+       "e9a2a75f5fa61411",
+       "6e93b19865cfcdf2"
+      ],
+      [
+       "24b4d6282d383a26",
+       "94ff9e2a5749fabf"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ff26677c6b20f6ec",
+       "2985ce49e3557ba5"
+      ],
+      [
+       "21a00bfce750bf9e",
+       "1e2182840e808cbc"
+      ],
+      [
+       "eb6b4f65e59bf70e",
+       "f442032321947bf5"
+      ],
+      [
+       "b08d144b719f0397",
+       "8bd5738c817bcc62"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-lit-syllabes",
+   "slug": "jouer-avec-les-syllabes-grande-section",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Je frappe et je compte les syllabes",
+     "type": "K-233",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Mot long, mot court : le train et la coccinelle",
+     "type": "K-904",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "La même syllabe au début, la même à la fin",
+     "type": "K-111",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "J’enlève, j’ajoute, j’inverse une syllabe",
+     "type": "K-912",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e5e723c66c6a049a",
+       "c498224f70f8aaf7",
+       "3c51d3e57b243418"
+      ],
+      [
+       "f40907588555a3d7",
+       "fb5cca474117e75b"
+      ],
+      [
+       "059fd939503c5621",
+       "8ca72d78cb35faab"
+      ],
+      [
+       "8b24bfc9b7a8b2fa",
+       "73f979a59e23c4e1"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c0cc5d3ce65c41b5",
+       "2588f36dae081f71",
+       "dfe719ccfbd34239"
+      ],
+      [
+       "f806233bffb4455e",
+       "1028ddc26cd1316d"
+      ],
+      [
+       "1072e06ae61617ad",
+       "31ca63f6998a8589"
+      ],
+      [
+       "9bc1d24091f612c0",
+       "d1b2d1e8d6736dc0"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       3,
+       1,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-lit-mots-categories",
+   "slug": "vocabulaire-categories-et-contraires-grande-section",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Je range les mots par catégorie",
+     "type": "K-042",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Les contraires en images",
+     "type": "K-351",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Marcher, ramper, bondir : je mime les verbes",
+     "type": "K-935",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "2ebdea150230ed98",
+       "de218b7b259f6a90"
+      ],
+      [
+       "3336f56b66467b6f"
+      ],
+      [
+       "58a11289c04e656e",
+       "f7ee233b5c6386b5"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a17a2f938e29b3d5",
+       "b51b1977ba23e044"
+      ],
+      [
+       "166300c9ca4425e4"
+      ],
+      [
+       "7a2ee6ff70c38e1a",
+       "9dcb5dc8643fd2d0"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-lit-ecouter-des-histoires",
+   "slug": "ecouter-et-comprendre-une-histoire-grande-section",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Je découvre un album : titre, auteur, illustrateur",
+     "type": "K-925",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Je remets l’histoire dans l’ordre",
+     "type": "K-379",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Que ressent le personnage ? Que veut-il ?",
+     "type": "K-113",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b2935b9ab83df2a1",
+       "11b0cb73a0f1f841"
+      ],
+      [
+       "62fdbe44f777b724"
+      ],
+      [
+       "67aeefd97b28c22e",
+       "2df5755753ead6d4"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       null
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·couverture",
+       "choose 1 ·dos"
+      ],
+      [
+       "? ? ? ?"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       4
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e7984f83c1128600",
+       "d0890aeba2dc2016"
+      ],
+      [
+       "e3212f66e934c000"
+      ],
+      [
+       "ba6c5a98f54c77c3",
+       "f5528c8c79e04ae2"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       null
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·couverture",
+       "choose 1 ·dos"
+      ],
+      [
+       "? ? ? ?"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       4
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-lit-comptines-rimes",
+   "slug": "comptines-et-rimes-grande-section",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Dire et frapper des comptines",
+     "type": "K-910",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Ça rime ou pas ?",
+     "type": "K-352",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Poule ou boule ? Pareil ou pas pareil",
+     "type": "K-914",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "fd4cb0512e7dc156",
+       "d168feaa2ba40cd5"
+      ],
+      [
+       "46542ca449277a0e",
+       "0af0639f02fd0780"
+      ],
+      [
+       "16be5c03c5486e90",
+       "7c84e39f3ce7ea2e"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "124d5908241a4741",
+       "4deaeabb78586a46"
+      ],
+      [
+       "6774a02f4d0a833e",
+       "90caea3872ac69ac"
+      ],
+      [
+       "2dc7fb4b17e903bc",
+       "ccf3fd731177edcf"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-lit-alphabet-trois-ecritures",
+   "slug": "alphabet-et-trois-ecritures-grande-section",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Je retrouve une lettre parmi les autres",
+     "type": "K-229",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Capitales et minuscules vont ensemble",
+     "type": "K-222",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Un mot, trois écritures : capitales, scripte, cursive",
+     "type": "K-115",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "La frise alphabétique et la chanson de l’alphabet",
+     "type": "K-223",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "08722f6ea2ef260f",
+       "b348d89ba44cbcf8"
+      ],
+      [
+       "bfcaa531c86dff06",
+       "b509c49a58f715f3"
+      ],
+      [
+       "bc180049b8572dec",
+       "cc98db51de1793de"
+      ],
+      [
+       "ce6d849592825cd9",
+       "427f3c63e9657711"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 3",
+       "choose 3"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "write 2",
+       "write 2"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "fd4503576158b91a",
+       "f443991742937fee"
+      ],
+      [
+       "594f065470377503",
+       "effc76b38090670e"
+      ],
+      [
+       "dc08ee901e553cd8",
+       "73e040a934b4b4ce"
+      ],
+      [
+       "52ce00e89e99332d",
+       "54fb4e031f7267ac"
+      ]
+     ],
+     "pos": [
+      [
+       3,
+       3
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 3",
+       "choose 3"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "write 2",
+       "write 2"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-lit-dire-raconter",
+   "slug": "dire-decrire-raconter-grande-section",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Il, elle, ils, elles : de qui parle-t-on ?",
+     "type": "K-120",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Le ou la ? Le petit mot devant",
+     "type": "K-288",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Devinettes : je décris, les autres devinent",
+     "type": "K-928",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "J’allonge ma phrase : parce que, pour, quand",
+     "type": "K-937",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7a459dfe90528681",
+       "1c8b663ec35fde51"
+      ],
+      [
+       "9e3f4ad774363147",
+       "b1471ce12dd31c35"
+      ],
+      [
+       "152a4ad5161ce71b",
+       "cf22b8096eeee503"
+      ],
+      [
+       "f6ae43cc20052afe",
+       "28e4703438b6402c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d5f26131f9040c13",
+       "e938624481e34cdf"
+      ],
+      [
+       "fc82c637779c9fdb",
+       "1ec027c72e9e3f24"
+      ],
+      [
+       "31c03866f8cd3aee",
+       "f48683b1f3aaed6e"
+      ],
+      [
+       "f43cea6804e1060a",
+       "0e7909f96b22cb44"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-lit-entendre-les-sons",
+   "slug": "entendre-les-sons-des-mots-grande-section",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ça commence pareil : le même premier son",
+     "type": "K-535",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "ou ou on ? Deux lettres pour un son",
+     "type": "K-378",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Je colle les sons : ch… a, chat !",
+     "type": "K-916",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 8,
+     "title": "Un point par son : je découpe le mot",
+     "type": "K-329",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4743969b44ac7e8c",
+       "7bbc171c3c88d45e"
+      ],
+      [
+       "8efb02bfce40b708",
+       "12ec801909057034"
+      ],
+      [
+       "d3e9784b30a1ae99",
+       "4adeb0a598fa707b"
+      ],
+      [
+       "a773def2d82a9719",
+       "16b2b1f189bd966f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "",
+       ""
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f81a8fa83d590362",
+       "a8c9e17e403dc16b"
+      ],
+      [
+       "917feff0c49c92af",
+       "dcec6e317a33e6f3"
+      ],
+      [
+       "1edebd51ec5181ba",
+       "a52c4326897b9573"
+      ],
+      [
+       "69d571018be8d729",
+       "6e534054561c43ec"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "",
+       ""
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-lit-contes-et-personnages",
+   "slug": "contes-et-personnages-grande-section",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Le loup, la sorcière, l’ogre : portraits de personnages",
+     "type": "K-121",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Que va-t-il se passer ? Je cherche des indices",
+     "type": "K-940",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Je joue le conte avec des marottes",
+     "type": "K-944",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Deux contes avec un loup : pareil, pas pareil",
+     "type": "K-943",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "aa516f8c0e48d435",
+       "fd298b2e13a0902a"
+      ],
+      [
+       "b875c2fae2837dab",
+       "d02e154b6c3e66c3"
+      ],
+      [
+       "c48e803f0cbe5216",
+       "9f0eb7afd306fe02"
+      ],
+      [
+       "759f2dee478478fe",
+       "c9ee887bf04fa770"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b4053a6723da41c8",
+       "16224bc2ecec03d1"
+      ],
+      [
+       "b70c8dada2681429",
+       "82bd158c7cfff6e3"
+      ],
+      [
+       "7f9349a8c2dbf086",
+       "88546c4314793814"
+      ],
+      [
+       "555936803f648111",
+       "f061e67f8110efa2"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-lit-a-quoi-servent-les-ecrits",
+   "slug": "a-quoi-servent-les-ecrits-grande-section",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Les écrits autour de nous : à quoi servent-ils ?",
+     "type": "K-905",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Les outils de la classe : où trouver la réponse ?",
+     "type": "K-123",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Une histoire, une poésie ou un documentaire ?",
+     "type": "K-938",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "À qui est-ce que j’écris ? Carte, message, affiche",
+     "type": "K-739",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8bf1953b03417792",
+       "9dd691ac0eb949de"
+      ],
+      [
+       "93cc3a6f70e2fa31",
+       "d60f96b4ebd3d436"
+      ],
+      [
+       "efb0b8027b08c99f"
+      ],
+      [
+       "146b1a6cfd31df05",
+       "c0b1e568253bb95e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "686694d70aa1951b",
+       "cfc19813323e46f5"
+      ],
+      [
+       "5037a374fc8edd4e",
+       "5270ad67bbc750e8"
+      ],
+      [
+       "3b45327aef44aaaf"
+      ],
+      [
+       "f42c4680769ac05a",
+       "401bdf2d9b20c1db"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-lit-premiers-ecrits",
+   "slug": "dictee-a-l-adulte-et-premiers-ecrits-grande-section",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "J’écris moto et vélo avec les lettres mobiles",
+     "type": "K-125",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Je cache le mot et je l’écris de mémoire",
+     "type": "K-837",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 8,
+     "title": "Mon livre préféré : je le choisis et je dis pourquoi",
+     "type": "K-951",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "2472be96533f0675",
+       "f31c502e881b148b"
+      ],
+      [
+       "a4648a3c602a4611",
+       "3bae86342dd4946d"
+      ],
+      [
+       "9d833eea33f01f02"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ad07b3bd740a1443",
+       "7b9701e111ff3d27"
+      ],
+      [
+       "4caa86ac0a14ba78",
+       "79ab1a2e9ec702e4"
+      ],
+      [
+       "f9432fed5fabcd14"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
    "unit": "frk-denombrer-jusqu-a-10",
    "slug": "denombrer-jusqu-a-10-grande-section",
    "status": "pilot",
@@ -86,15 +2022,15 @@
        "w w w"
       ],
       [
-       "w w w",
-       "w w w"
+       "own · 1",
+       "own · 1"
       ],
       [
        "?",
        "?"
       ],
       [
-       "w"
+       "own · many"
       ]
      ],
      "sizes": [
@@ -103,15 +2039,15 @@
        6
       ],
       [
-       4,
-       6
+       0,
+       0
       ],
       [
        8,
        7
       ],
       [
-       5
+       0
       ]
      ]
     },
@@ -157,15 +2093,15 @@
        "w w w"
       ],
       [
-       "w w w",
-       "w w w"
+       "own · 1",
+       "own · 1"
       ],
       [
        "?",
        "?"
       ],
       [
-       "w"
+       "own · many"
       ]
      ],
      "sizes": [
@@ -174,15 +2110,15 @@
        5
       ],
       [
-       6,
-       5
+       0,
+       0
       ],
       [
        9,
        6
       ],
       [
-       6
+       0
       ]
      ]
     }
@@ -256,18 +2192,18 @@
      ],
      "kinds": [
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
-       "?",
-       "?"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -282,8 +2218,8 @@
        0
       ],
       [
-       4,
-       5
+       0,
+       0
       ]
      ]
     },
@@ -323,18 +2259,18 @@
      ],
      "kinds": [
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
-       "?",
-       "?"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -349,8 +2285,8 @@
        0
       ],
       [
-       6,
-       3
+       0,
+       0
       ]
      ]
     }
@@ -408,8 +2344,8 @@
        "6965dd393d4c65aa"
       ],
       [
-       "cac9d9a177da6531",
-       "e45841cde1a71057"
+       "f29d40e4ea5fb978",
+       "a33ddfdfdbf4fc84"
       ],
       [
        "e8228b4ff370ff92",
@@ -441,16 +2377,16 @@
        "choose 1"
       ],
       [
-       ""
+       "own · 1"
       ],
       [
-       "w w w ?",
-       "w w w ?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w",
-       "w w",
-       "w w"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -459,16 +2395,16 @@
        0
       ],
       [
-       10
+       0
       ],
       [
-       7,
-       8
+       0,
+       0
       ],
       [
-       9,
-       6,
-       7
+       0,
+       0,
+       0
       ]
      ]
     },
@@ -483,8 +2419,8 @@
        "51d0de6bf73b6424"
       ],
       [
-       "e45841cde1a71057",
-       "cac9d9a177da6531"
+       "856d4ea2398ee079",
+       "4ffffb586e1111bb"
       ],
       [
        "a899f761d3b0c973",
@@ -516,16 +2452,16 @@
        "choose 1"
       ],
       [
-       ""
+       "own · 1"
       ],
       [
-       "w w w ?",
-       "w w w ?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w",
-       "w w",
-       "w w"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -534,16 +2470,16 @@
        0
       ],
       [
-       9
+       0
       ],
       [
-       6,
-       9
+       0,
+       0
       ],
       [
-       7,
-       9,
-       5
+       0,
+       0,
+       0
       ]
      ]
     }
@@ -630,21 +2566,21 @@
      ],
      "kinds": [
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "? ? ?"
+       "own · 3"
       ],
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -709,21 +2645,21 @@
      ],
      "kinds": [
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "? ? ?"
+       "own · 3"
       ],
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -1003,19 +2939,19 @@
      ],
      "kinds": [
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "?"
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -1074,19 +3010,19 @@
      ],
      "kinds": [
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "?"
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -1192,12 +3128,12 @@
        "w w w w w w w ? ? ?"
       ],
       [
-       "? w ?",
-       "? w ?"
+       "own · 2",
+       "own · 2"
       ],
       [
-       "w ?",
-       "w ?"
+       "own · 1",
+       "own · 1"
       ],
       [
        "w"
@@ -1208,12 +3144,12 @@
        10
       ],
       [
-       5,
-       9
+       0,
+       0
       ],
       [
-       9,
-       8
+       0,
+       0
       ],
       [
        5
@@ -1259,12 +3195,12 @@
        "w w w w w w w ? ? ?"
       ],
       [
-       "? w ?",
-       "? w ?"
+       "own · 2",
+       "own · 2"
       ],
       [
-       "w ?",
-       "w ?"
+       "own · 1",
+       "own · 1"
       ],
       [
        "w"
@@ -1275,12 +3211,12 @@
        10
       ],
       [
-       10,
-       4
+       0,
+       0
       ],
       [
-       7,
-       10
+       0,
+       0
       ],
       [
        6
@@ -1364,8 +3300,8 @@
        "+ = ?"
       ],
       [
-       "w w w ? .",
-       "w w w ? ."
+       "own · 1",
+       "own · 1"
       ],
       [
        "w w w, w w w w w w w w w w . w w w w w-⁠w-⁠w w w w ? w , w w"
@@ -1379,8 +3315,8 @@
        7
       ],
       [
-       7,
-       3
+       0,
+       0
       ],
       [
        5
@@ -1427,8 +3363,8 @@
        "+ = ?"
       ],
       [
-       "w w w ? .",
-       "w w w ? ."
+       "own · 1",
+       "own · 1"
       ],
       [
        "w w w, w w w w w w w w w w . w w w w w-⁠w-⁠w w w w ? w , w w"
@@ -1442,8 +3378,8 @@
        8
       ],
       [
-       4,
-       6
+       0,
+       0
       ],
       [
        5
@@ -1539,8 +3475,8 @@
        "?"
       ],
       [
-       "w w w",
-       "w w w"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -1555,8 +3491,8 @@
        5
       ],
       [
-       20,
-       10
+       0,
+       0
       ]
      ]
     },
@@ -1606,8 +3542,8 @@
        "?"
       ],
       [
-       "w w w",
-       "w w w"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -1622,8 +3558,8 @@
        4
       ],
       [
-       12,
-       18
+       0,
+       0
       ]
      ]
     }
@@ -1668,8 +3604,8 @@
       ],
       [
        "7dc4c147f08a590e",
-       "47522b5a5c5dd6c8",
-       "7796aaaa89f17192"
+       "62145c0290bae4ee",
+       "cc9d9b936b5ac58e"
       ],
       [
        "5f248139621f34ba",
@@ -1692,16 +3628,16 @@
      ],
      "kinds": [
       [
-       "choose 3"
+       "own · 3"
       ],
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -1726,9 +3662,9 @@
        "484658215d301b08"
       ],
       [
-       "47522b5a5c5dd6c8",
+       "677cf9e4cdd2e843",
        "466b01c260988633",
-       "7796aaaa89f17192"
+       "3cba1bca2e4f766d"
       ],
       [
        "b53fd2568875c40e",
@@ -1751,16 +3687,16 @@
      ],
      "kinds": [
       [
-       "choose 3"
+       "own · 3"
       ],
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -1804,7 +3740,7 @@
      "lesson": 4,
      "title": "J’entends et je découpe les syllabes",
      "type": "G1-305",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 4,
@@ -1830,7 +3766,8 @@
        "14a1f342e87f59eb"
       ],
       [
-       "7405b24c2d9dc958"
+       "ba46aa4a349024fc",
+       "59bc5ca8994df320"
       ],
       [
        "87d51acdb0241a94",
@@ -1847,6 +3784,7 @@
        0
       ],
       [
+       0,
        2
       ],
       [
@@ -1864,6 +3802,7 @@
        "·un"
       ],
       [
+       "·syl",
        "·syl"
       ],
       [
@@ -1881,7 +3820,8 @@
        0
       ],
       [
-       3
+       0,
+       0
       ],
       [
        0,
@@ -1901,7 +3841,8 @@
        "b50271ec61bdfca6"
       ],
       [
-       "b1478341aa0dbacb"
+       "b1478341aa0dbacb",
+       "63b634c5aca7b1d3"
       ],
       [
        "2bac11dc7fd5b69d",
@@ -1918,7 +3859,8 @@
        0
       ],
       [
-       1
+       1,
+       0
       ],
       [
        2,
@@ -1935,6 +3877,7 @@
        "·un"
       ],
       [
+       "·syl",
        "·syl"
       ],
       [
@@ -1952,7 +3895,8 @@
        0
       ],
       [
-       3
+       0,
+       0
       ],
       [
        0,
@@ -2014,8 +3958,8 @@
        "3200196cb7518325"
       ],
       [
-       "647004f1a8bb84d3",
-       "3d7ca193d8d8e12b"
+       "ac008aac7ae0ea7e",
+       "34ed7ed38b02f236"
       ],
       [
        "ed047f5a42150b2e",
@@ -2033,8 +3977,8 @@
        1
       ],
       [
-       0,
-       1
+       1,
+       2
       ],
       [
        null,
@@ -2093,8 +4037,8 @@
        "b50498646cb78d30"
       ],
       [
-       "f7e760fed28d4f22",
-       "971a0a5572ef9aad"
+       "ae904b6cecf9af6a",
+       "984e8a96808119c8"
       ],
       [
        "6e534054561c43ec",
@@ -2113,7 +4057,7 @@
       ],
       [
        0,
-       2
+       0
       ],
       [
        null,
@@ -2216,16 +4160,16 @@
        "496870f43d5389a7"
       ],
       [
-       "c4c46b9f6264bc30",
-       "2e6c429cdf7279a8"
+       "0d18ac829af53c16",
+       "aeb26e41b7d63ae2"
       ],
       [
-       "05ca27bb3a2ff819",
-       "fae6ce84c0b4dcfe"
+       "8408b9b5dca1e4c9",
+       "d1e1607822d7dc78"
       ],
       [
-       "5c86024f45380e34",
-       "871311b2e359db11"
+       "4b7d230c03811c07",
+       "a1907ac3ac2b0847"
       ]
      ],
      "pos": [
@@ -2235,11 +4179,11 @@
       ],
       [
        0,
-       2
+       1
       ],
       [
-       2,
-       0
+       0,
+       1
       ],
       [
        0,
@@ -2287,34 +4231,34 @@
      "pages": 2,
      "cards": [
       [
-       "389cbe9dd84eac99",
+       "6fa38a2858552aac",
        "5d506f4a0e10aa29"
       ],
       [
-       "9503bea4668365de",
-       "ade5aff25de7d23a"
+       "c4c46b9f6264bc30",
+       "af7ac4318e7fe454"
       ],
       [
-       "928d5f3cf5ae2dc3",
-       "d1e1607822d7dc78"
+       "fae6ce84c0b4dcfe",
+       "a0fbdec3ed12fc0e"
       ],
       [
-       "892373b66ad04d35",
-       "80a38176fee1e23e"
+       "bb7e8b323fb7682d",
+       "f83d9506d140bed2"
       ]
      ],
      "pos": [
-      [
-       1,
-       2
-      ],
       [
        0,
        2
       ],
       [
-       2,
-       1
+       0,
+       0
+      ],
+      [
+       0,
+       2
       ],
       [
        1,
@@ -4506,7 +6450,7 @@
        "w + ? = w"
       ],
       [
-       "w w w w, w w w. w w w w w-⁠w-⁠w w w w ? = ? w"
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4520,7 +6464,7 @@
        10
       ],
       [
-       8
+       0
       ]
      ]
     },
@@ -4565,7 +6509,7 @@
        "w + ? = w"
       ],
       [
-       "w w w w, w w w. w w w w w-⁠w-⁠w w w w ? = ? w"
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4579,7 +6523,7 @@
        10
       ],
       [
-       9
+       0
       ]
      ]
     }
@@ -4654,13 +6598,13 @@
        "w w w"
       ],
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4717,13 +6661,13 @@
        "w w w"
       ],
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -4987,15 +6931,15 @@
        "w w w + w = ?"
       ],
       [
-       "w w w w w ?",
-       "w w w w w ?"
+       "own · 1",
+       "own · 1"
       ],
       [
        "w ? w"
       ],
       [
-       "w + w + w = ?",
-       "w + w + w = ?"
+       "own + + + · 1",
+       "own + + + · 1"
       ]
      ],
      "sizes": [
@@ -5004,15 +6948,15 @@
        8
       ],
       [
-       20,
-       20
+       0,
+       0
       ],
       [
        20
       ],
       [
-       15,
-       12
+       0,
+       0
       ]
      ]
     },
@@ -5058,15 +7002,15 @@
        "w w w + w = ?"
       ],
       [
-       "w w w w w ?",
-       "w w w w w ?"
+       "own · 1",
+       "own · 1"
       ],
       [
        "w ? w"
       ],
       [
-       "w + w + w = ?",
-       "w + w + w = ?"
+       "own + + + · 1",
+       "own + + + · 1"
       ]
      ],
      "sizes": [
@@ -5075,15 +7019,15 @@
        6
       ],
       [
-       20,
-       20
+       0,
+       0
       ],
       [
        20
       ],
       [
-       13,
-       14
+       0,
+       0
       ]
      ]
     }
@@ -5156,12 +7100,12 @@
        "w + w = w + ? + ? = ? w w w w w"
       ],
       [
-       "w w w w + w = ? w + w = ? w − w = ? w − w = ?",
-       "w w w w + w = ? w + w = ? w − w = ? w − w = ?"
+       "own + 1/1 r1 + 1/1 r1 − 2/1 r1 − 2/1 r1 · 4",
+       "own + 1/1 r1 + 1/1 r1 − 2/1 r1 − 2/1 r1 · 4"
       ],
       [
-       "? − w = w",
-       "w + ? = w"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -5169,12 +7113,12 @@
        20
       ],
       [
-       13,
-       15
+       0,
+       0
       ],
       [
-       12,
-       11
+       0,
+       0
       ]
      ]
     },
@@ -5211,12 +7155,12 @@
        "w + w = w + ? + ? = ? w w w w w"
       ],
       [
-       "w w w w + w = ? w + w = ? w − w = ? w − w = ?",
-       "w w w w + w = ? w + w = ? w − w = ? w − w = ?"
+       "own + 1/1 r1 + 1/1 r1 − 2/1 r1 − 2/1 r1 · 4",
+       "own + 1/1 r1 + 1/1 r1 − 2/1 r1 − 2/1 r1 · 4"
       ],
       [
-       "w + ? = w",
-       "? − w = w"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -5224,12 +7168,12 @@
        20
       ],
       [
-       13,
-       15
+       0,
+       0
       ],
       [
-       12,
-       11
+       0,
+       0
       ]
      ]
     }
@@ -5271,8 +7215,8 @@
      "pages": 2,
      "cards": [
       [
-       "0dad7b3716d269b8",
-       "1c4ecb491fd3fa85"
+       "24c57b35a8d2f5a7",
+       "5706d7efd48825b5"
       ],
       [
        "60b5f2b4e776592b"
@@ -5297,8 +7241,8 @@
      ],
      "kinds": [
       [
-       "w w : ? w",
-       "w w : ? w"
+       "own · 1",
+       "own · 1"
       ],
       [
        "one"
@@ -5310,8 +7254,8 @@
      ],
      "sizes": [
       [
-       6,
-       7
+       0,
+       0
       ],
       [
        30
@@ -5326,8 +7270,8 @@
      "pages": 2,
      "cards": [
       [
-       "0dad7b3716d269b8",
-       "1c4ecb491fd3fa85"
+       "ae80ad0c798ac207",
+       "6de608875bfe3562"
       ],
       [
        "74b95f5ff90c2039"
@@ -5352,8 +7296,8 @@
      ],
      "kinds": [
       [
-       "w w : ? w",
-       "w w : ? w"
+       "own · 1",
+       "own · 1"
       ],
       [
        "one"
@@ -5365,8 +7309,8 @@
      ],
      "sizes": [
       [
-       7,
-       6
+       0,
+       0
       ],
       [
        30
@@ -5456,34 +7400,34 @@
      ],
      "kinds": [
       [
-       "?",
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
        "w w w w w w w w w w w w w w w w w w w w w w w w w w w ? ? ?"
       ],
       [
-       "w w ? w ? ? w",
-       "w w ? ? w ? w"
+       "own · 3",
+       "own · 3"
       ],
       [
-       "w ? w ? w ?"
+       "own · 3"
       ]
      ],
      "sizes": [
       [
-       74,
-       96
+       0,
+       0
       ],
       [
        70
       ],
       [
-       74,
-       90
+       0,
+       0
       ],
       [
-       96
+       0
       ]
      ]
     },
@@ -5523,34 +7467,34 @@
      ],
      "kinds": [
       [
-       "?",
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
        "w w w w w w w w w w w w w w w w w w w w w w w w w w w ? ? ?"
       ],
       [
-       "w w ? ? w ? w",
-       "w w ? w ? ? w"
+       "own · 3",
+       "own · 3"
       ],
       [
-       "w ? w ? w ?"
+       "own · 3"
       ]
      ],
      "sizes": [
       [
-       92,
-       78
+       0,
+       0
       ],
       [
        80
       ],
       [
-       80,
-       76
+       0,
+       0
       ],
       [
-       94
+       0
       ]
      ]
     }
@@ -5619,22 +7563,22 @@
      ],
      "kinds": [
       [
-       "w € w € w € ? €",
-       "w € w € w € ? €"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 3",
-       "choose 3"
+       "own · 3",
+       "own · 3"
       ]
      ],
      "sizes": [
       [
-       9,
-       13
+       0,
+       0
       ],
       [
        0,
@@ -5678,22 +7622,22 @@
      ],
      "kinds": [
       [
-       "w € w € w € ? €",
-       "w € w € w € ? €"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 3",
-       "choose 3"
+       "own · 3",
+       "own · 3"
       ]
      ],
      "sizes": [
       [
-       14,
-       8
+       0,
+       0
       ],
       [
        0,
@@ -5746,16 +7690,16 @@
      "pages": 1,
      "cards": [
       [
-       "a466776d2dbd5a11",
-       "18b0d34d3ab09f9d"
+       "d3dba9df3d607f0b",
+       "303d49e8f155ce9b"
       ],
       [
-       "89cc883ba8b2f7c0",
-       "9406e8e83fceda9c"
+       "aa6fa2f28d01512a",
+       "f7c88fa4012ccf94"
       ],
       [
-       "e9290262947bd2cc",
-       "9cb70243e84440a0"
+       "46dab378aa416bd0",
+       "e08658cf8e3c6c63"
       ]
      ],
      "pos": [
@@ -5774,30 +7718,30 @@
      ],
      "kinds": [
       [
-       "w + w = ?",
-       "w − w = ?"
+       "own + 2/2 r0 · 1",
+       "own − 2/2 r0 · 1"
       ],
       [
-       "w − w = ?",
-       "w + w = ?"
+       "own − 2/1 r0 · 1",
+       "own + 2/1 r0 · 1"
       ],
       [
-       "w w + w w ? ? ?",
-       "w w + w w ? ? ?"
+       "own + 2/2 r1 · 2",
+       "own + 2/2 r0 · 2"
       ]
      ],
      "sizes": [
       [
-       73,
-       86
+       0,
+       0
       ],
       [
-       58,
-       79
+       0,
+       0
       ],
       [
-       8,
-       7
+       0,
+       0
       ]
      ]
     },
@@ -5805,16 +7749,16 @@
      "pages": 1,
      "cards": [
       [
-       "47e84e9e254a2eb4",
-       "c56bdb0c83ed8fca"
+       "aa6f6863f202bd1d",
+       "6edd49774e81e220"
       ],
       [
-       "af16df86e90c6a53",
-       "9fc7a337bc438168"
+       "682d0f25fdbfa627",
+       "b7fbd899a4fdffe8"
       ],
       [
-       "ae79dbcccf032ef7",
-       "cd34d3d73d37a089"
+       "19aac17c96ae2af0",
+       "ef337b787729ef2f"
       ]
      ],
      "pos": [
@@ -5833,30 +7777,30 @@
      ],
      "kinds": [
       [
-       "w − w = ?",
-       "w + w = ?"
+       "own + 2/2 r0 · 1",
+       "own − 2/2 r0 · 1"
       ],
       [
-       "w + w = ?",
-       "w − w = ?"
+       "own − 2/1 r0 · 1",
+       "own + 2/1 r0 · 1"
       ],
       [
-       "w w + w w ? ? ?",
-       "w w + w w ? ? ?"
+       "own + 2/2 r1 · 2",
+       "own + 2/2 r0 · 2"
       ]
      ],
      "sizes": [
       [
-       95,
-       92
+       0,
+       0
       ],
       [
-       69,
-       79
+       0,
+       0
       ],
       [
-       8,
-       8
+       0,
+       0
       ]
      ]
     }
@@ -5923,26 +7867,26 @@
      ],
      "kinds": [
       [
-       "w w w w. w w w w. w w'w w w-⁠w-⁠w ? = ? w"
+       "own · 1"
       ],
       [
-       "w w w w w w w w w w. w w w w, w w w w w. w w w w w-⁠w-⁠w w w w w ? = ? w"
+       "own · 1"
       ],
       [
-       "? w w",
-       "? w w"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       9
+       0
       ],
       [
-       15
+       0
       ],
       [
-       80,
-       63
+       0,
+       0
       ]
      ]
     },
@@ -5974,26 +7918,26 @@
      ],
      "kinds": [
       [
-       "w w w w. w w w w. w w w w w-⁠w-⁠w ? = ? w"
+       "own · 1"
       ],
       [
-       "w w w w w w w w w w. w w w w, w w w w w. w w w w w-⁠w-⁠w w w w w ? = ? w"
+       "own · 1"
       ],
       [
-       "? w w",
-       "? w w"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       10
+       0
       ],
       [
-       16
+       0
       ],
       [
-       90,
-       56
+       0,
+       0
       ]
      ]
     }
@@ -6070,7 +8014,7 @@
      ],
      "kinds": [
       [
-       "? w ? w"
+       "own · 2"
       ],
       [
        "? ?"
@@ -6129,7 +8073,7 @@
      ],
      "kinds": [
       [
-       "? w ? w"
+       "own · 2"
       ],
       [
        "? ?"
@@ -6239,8 +8183,8 @@
        "w − w = w − ? − ? = ? w w w w w"
       ],
       [
-       "w w w w : ?",
-       "w w w w : ?"
+       "own · 1",
+       "own · 1"
       ],
       [
        "w w w w + w = ? w + w = ? w − w = ? w − w = ?",
@@ -6256,8 +8200,8 @@
        20
       ],
       [
-       14,
-       18
+       0,
+       0
       ],
       [
        14,
@@ -6310,8 +8254,8 @@
        "w − w = w − ? − ? = ? w w w w w"
       ],
       [
-       "w w w w : ?",
-       "w w w w : ?"
+       "own · 1",
+       "own · 1"
       ],
       [
        "w w w w + w = ? w + w = ? w − w = ? w − w = ?",
@@ -6327,8 +8271,8 @@
        20
       ],
       [
-       16,
-       12
+       0,
+       0
       ],
       [
        15,
@@ -6390,12 +8334,12 @@
      "pages": 2,
      "cards": [
       [
-       "2a4f5328ee6b52cc",
-       "a87c7c8cbe9615d4"
+       "59a9acdbd789759b",
+       "4d21be2beedf56d3"
       ],
       [
-       "74368f8886634539",
-       "defd814e880110aa"
+       "977fb58c79e61230",
+       "9572aa97e4899c0a"
       ],
       [
        "be49cd3b8be51669",
@@ -6405,8 +8349,8 @@
        "9926f3c7a14d7a18"
       ],
       [
-       "68a88b363f9f07c2",
-       "396d205236466692"
+       "21cf5e0df651fb8d",
+       "f1606e85f72ef502"
       ]
      ],
      "pos": [
@@ -6432,12 +8376,12 @@
      ],
      "kinds": [
       [
-       "?",
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w + w + w = ?",
-       "w = ? + ?"
+       "own + + + · 1",
+       "own · 2"
       ],
       [
        "w < = > w",
@@ -6447,18 +8391,18 @@
        "w w w w w ? ?"
       ],
       [
-       "? w ?",
-       "? w ?"
+       "own · 2",
+       "own · 2"
       ]
      ],
      "sizes": [
       [
-       246,
-       305
+       0,
+       0
       ],
       [
-       645,
-       608
+       0,
+       0
       ],
       [
        757,
@@ -6468,8 +8412,8 @@
        60
       ],
       [
-       50,
-       640
+       0,
+       0
       ]
      ]
     },
@@ -6477,12 +8421,12 @@
      "pages": 2,
      "cards": [
       [
-       "5c2a6cdeba6f6f87",
-       "028704e33638a117"
+       "84d4199d7c119bab",
+       "7b2a110e64bc2a97"
       ],
       [
-       "ea47c47f2e8acbc4",
-       "4cf5bf4f2e9ea8f6"
+       "7e9f02a2cb76ddd8",
+       "5b5ef369990b0836"
       ],
       [
        "48fc997bfe7cb9bf",
@@ -6492,8 +8436,8 @@
        "cc20a7b14b9ecaf5"
       ],
       [
-       "3ea21ef8b9947fda",
-       "37ad202b0947f7e3"
+       "466effcbd9c36834",
+       "513c38dfcdcc521e"
       ]
      ],
      "pos": [
@@ -6519,12 +8463,12 @@
      ],
      "kinds": [
       [
-       "?",
-       "?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w = ? + ?",
-       "w + w + w = ?"
+       "own + + + · 1",
+       "own · 2"
       ],
       [
        "w < = > w",
@@ -6534,18 +8478,18 @@
        "w w w w w ? ?"
       ],
       [
-       "? w ?",
-       "? w ?"
+       "own · 2",
+       "own · 2"
       ]
      ],
      "sizes": [
       [
-       354,
-       207
+       0,
+       0
       ],
       [
-       740,
-       372
+       0,
+       0
       ],
       [
        871,
@@ -6555,8 +8499,8 @@
        60
       ],
       [
-       70,
-       460
+       0,
+       0
       ]
      ]
     }
@@ -6626,8 +8570,8 @@
        "5fd75e71320aea17"
       ],
       [
-       "bdb4b6cc937ce1eb",
-       "67da14db26ee8117"
+       "18d07083b471af91",
+       "e43862ee074da878"
       ]
      ],
      "pos": [
@@ -6666,8 +8610,8 @@
        "choose 1"
       ],
       [
-       "w w + w w ? ? ?",
-       "w w − w w ? ?"
+       "own + 2/2 r1 · 2",
+       "own − 2/2 r1 · 2"
       ]
      ],
      "sizes": [
@@ -6686,8 +8630,8 @@
        57
       ],
       [
-       8,
-       7
+       0,
+       0
       ]
      ]
     },
@@ -6709,8 +8653,8 @@
        "cd41ec6be77b991f"
       ],
       [
-       "a2055c6618bd8de7",
-       "993e9fdf3c26d5d8"
+       "53ebf733f775863c",
+       "431aeb08d0b4aff1"
       ]
      ],
      "pos": [
@@ -6749,8 +8693,8 @@
        "choose 1"
       ],
       [
-       "w w − w w ? ?",
-       "w w + w w ? ? ?"
+       "own + 2/2 r1 · 2",
+       "own − 2/2 r1 · 2"
       ]
      ],
      "sizes": [
@@ -6769,8 +8713,8 @@
        56
       ],
       [
-       9,
-       8
+       0,
+       0
       ]
      ]
     }
@@ -6846,30 +8790,30 @@
      ],
      "kinds": [
       [
-       "w w w w w w w w. w w w w w. w w w w w w w. w w w w w-⁠w-⁠w w ? = ? w"
+       "own · 1"
       ],
       [
-       "w w w w w w w w. w w w w. w, w w w w. w w w w w-⁠w w w ? = ? w"
+       "own · 1"
       ],
       [
        "w w w w. w w w w. w w w w-⁠w-⁠w w w w w w w w w ? w w ?"
       ],
       [
-       "w w w w w w w w. w w w w. w w w w w. w w'w w w-⁠w-⁠w w w w w ? w) = w) = ? w"
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       74
+       0
       ],
       [
-       63
+       0
       ],
       [
        13
       ],
       [
-       78
+       0
       ]
      ]
     },
@@ -6905,30 +8849,30 @@
      ],
      "kinds": [
       [
-       "w w w w w w w w. w w w w w. w w w w w w w. w w w w w-⁠w-⁠w w ? = ? w"
+       "own · 1"
       ],
       [
-       "w w w w w w w w. w w w w. w, w w w w. w w w w w-⁠w w w ? = ? w"
+       "own · 1"
       ],
       [
        "w w w w. w w w w. w w w w-⁠w-⁠w w w w w w w w w ? w w ?"
       ],
       [
-       "w w w w w w w w w. w w w w. w w w w w. w w w w w w-⁠w-⁠w w w w w ? w) = w) = ? w"
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       81
+       0
       ],
       [
-       66
+       0
       ],
       [
        12
       ],
       [
-       84
+       0
       ]
      ]
     }
@@ -6978,16 +8922,16 @@
        "ac0247a74230e9a8"
       ],
       [
-       "f40ce59ae6a21cba",
-       "e278d5136ef3d925"
+       "c149bd25e2fc57cf",
+       "a22f658a8ea46948"
       ],
       [
-       "2d7afa6f76bf21ee",
-       "1664d04d0226863d"
+       "6d5fe3118ab47a38",
+       "b53124b16022cb90"
       ],
       [
-       "80d2f5760ae24047",
-       "d4ce71a2cb2816f3"
+       "5bf21fa4c18e2c32",
+       "f6f1756ddca33935"
       ]
      ],
      "pos": [
@@ -7014,16 +8958,16 @@
        "? −w w +w ?"
       ],
       [
-       "w w w + w w w ? ? ? ?",
-       "w w w + w w w ? ? ? ?"
+       "own + 3/3 r1 · 3",
+       "own + 3/3 r2 · 3"
       ],
       [
-       "w w w − w w w ? ? ?",
-       "w w w − w w w ? ? ?"
+       "own − 3/3 r1 · 3",
+       "own − 3/3 r1 · 3"
       ],
       [
-       "w w w + w w w ? ? ? ?",
-       "w w w − w w w ? ? ?"
+       "own + 3/3 r2 · 3",
+       "own − 3/3 r1 · 3"
       ]
      ],
      "sizes": [
@@ -7032,16 +8976,16 @@
        576
       ],
       [
-       9,
-       8
+       0,
+       0
       ],
       [
-       8,
-       7
+       0,
+       0
       ],
       [
-       8,
-       8
+       0,
+       0
       ]
      ]
     },
@@ -7053,16 +8997,16 @@
        "6028c6bdab6875c2"
       ],
       [
-       "7df53e3197d7d420",
-       "b2990658f8c6d826"
+       "949d01693473a8aa",
+       "5a64ea7a9ca45233"
       ],
       [
-       "3d1a0e9513717a32",
-       "d808ba0e9a835d49"
+       "685418372e57f84a",
+       "18832bf22961eb87"
       ],
       [
-       "83a07fc46c3558c2",
-       "bfa9ca10744e8457"
+       "0b84d58cefeb5d43",
+       "a920a0708399680e"
       ]
      ],
      "pos": [
@@ -7089,16 +9033,16 @@
        "? −w w +w ?"
       ],
       [
-       "w w w + w w w ? ? ? ?",
-       "w w w + w w w ? ? ? ?"
+       "own + 3/3 r1 · 3",
+       "own + 3/3 r2 · 3"
       ],
       [
-       "w w w − w w w ? ? ?",
-       "w w w − w w w ? ? ?"
+       "own − 3/3 r1 · 3",
+       "own − 3/3 r1 · 3"
       ],
       [
-       "w w w − w w w ? ? ?",
-       "w w w + w w w ? ? ? ?"
+       "own + 3/3 r2 · 3",
+       "own − 3/3 r1 · 3"
       ]
      ],
      "sizes": [
@@ -7107,16 +9051,16 @@
        609
       ],
       [
-       8,
-       9
+       0,
+       0
       ],
       [
-       7,
-       8
+       0,
+       0
       ],
       [
-       8,
-       9
+       0,
+       0
       ]
      ]
     }
@@ -7201,38 +9145,38 @@
      ],
      "kinds": [
       [
-       "w w w w",
-       "w w w w",
-       "w w w w"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
        ""
       ],
       [
-       "? w ? w",
-       "? w ? w"
+       "own · 2",
+       "own · 2"
       ],
       [
-       "? w",
-       "? w"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       6,
-       6,
-       6
+       0,
+       0,
+       0
       ],
       [
        0
       ],
       [
-       8,
-       12
+       0,
+       0
       ],
       [
-       12,
-       8
+       0,
+       0
       ]
      ]
     },
@@ -7276,38 +9220,38 @@
      ],
      "kinds": [
       [
-       "w w w w",
-       "w w w w",
-       "w w w w"
+       "own · 1",
+       "own · 1",
+       "own · 1"
       ],
       [
        ""
       ],
       [
-       "? w ? w",
-       "? w ? w"
+       "own · 2",
+       "own · 2"
       ],
       [
-       "? w",
-       "? w"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       6,
-       6,
-       6
+       0,
+       0,
+       0
       ],
       [
        0
       ],
       [
-       12,
-       8
+       0,
+       0
       ],
       [
-       8,
-       12
+       0,
+       0
       ]
      ]
     }
@@ -7370,13 +9314,13 @@
        "574cd0961994a110"
       ],
       [
-       "e5cec82e496fac90",
-       "0be87bd0382c2038"
+       "553358ae68abb3e0",
+       "71d5c7a41043c901"
       ],
       [
-       "a2408ada11841808",
-       "0b99a4d6e9dfc94d",
-       "1331d93d6d4fe86b"
+       "12445a531c453e21",
+       "8530777850f3a587",
+       "af958d3e9b1949d5"
       ],
       [
        "24ad9bec1effb5a7"
@@ -7404,42 +9348,42 @@
      ],
      "kinds": [
       [
-       "w + w + w = ? w × w = ?"
+       "own + + + × 1/1 · 2"
       ],
       [
        "w × w"
       ],
       [
-       "w w ? ? w ? w",
-       "w w ? w ? ? w"
+       "own · 3",
+       "own · 3"
       ],
       [
-       "w × w = ?",
-       "w × w = ?",
-       "w × w = ?"
+       "own × 1/1 · 1",
+       "own × 1/1 · 1",
+       "own × 2/1 · 1"
       ],
       [
-       "w w w : ?"
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       12
+       0
       ],
       [
        5
       ],
       [
-       24,
-       32
+       0,
+       0
       ],
       [
-       16,
-       35,
-       60
+       0,
+       0,
+       0
       ],
       [
-       4
+       0
       ]
      ]
     },
@@ -7453,13 +9397,13 @@
        "957c46f0f5d3e4b4"
       ],
       [
-       "b32523c24c791530",
-       "54693865cdcdf77b"
+       "5283a2e583536243",
+       "b97a6b9c394920d3"
       ],
       [
-       "eb2b43ba9ee773c9",
-       "339c92326d8f5675",
-       "33b8d454f7d8d123"
+       "c15f063d7939c3a5",
+       "09ebed121b3b421a",
+       "3656caceb19e7667"
       ],
       [
        "2a5df3e7a7ddcd14"
@@ -7487,42 +9431,42 @@
      ],
      "kinds": [
       [
-       "w + w + w = ? w × w = ?"
+       "own + + + × 1/1 · 2"
       ],
       [
        "w × w"
       ],
       [
-       "w w ? w ? ? w",
-       "w w ? ? w ? w"
+       "own · 3",
+       "own · 3"
       ],
       [
-       "w × w = ?",
-       "w × w = ?",
-       "w × w = ?"
+       "own × 1/1 · 1",
+       "own × 1/1 · 1",
+       "own × 2/1 · 1"
       ],
       [
-       "w w w : ?"
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       15
+       0
       ],
       [
        5
       ],
       [
-       36,
-       27
+       0,
+       0
       ],
       [
-       30,
-       40,
-       18
+       0,
+       0,
+       0
       ],
       [
-       5
+       0
       ]
      ]
     }
@@ -7623,28 +9567,28 @@
      ],
      "kinds": [
       [
-       "w w w w"
+       "own · 2"
       ],
       [
        "w w ?",
        "w w ?"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
        "? ? ·1",
        "? ? ·0"
       ],
       [
-       "w w w w",
-       "w w w w"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       51
+       0
       ],
       [
        4,
@@ -7659,8 +9603,8 @@
        4
       ],
       [
-       5,
-       4
+       0,
+       0
       ]
      ]
     },
@@ -7710,28 +9654,28 @@
      ],
      "kinds": [
       [
-       "w w w w"
+       "own · 2"
       ],
       [
        "w w ?",
        "w w ?"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
        "? ? ·1",
        "? ? ·0"
       ],
       [
-       "w w w w",
-       "w w w w"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       72
+       0
       ],
       [
        4,
@@ -7746,8 +9690,8 @@
        3
       ],
       [
-       8,
-       6
+       0,
+       0
       ]
      ]
     }
@@ -7816,7 +9760,7 @@
        "choose 1"
       ],
       [
-       "w w w w w w. w w w w w w. w w w w w w w w-⁠w w w ? = ? w"
+       "own · 1"
       ],
       [
        "one"
@@ -7828,7 +9772,7 @@
        0
       ],
       [
-       92
+       0
       ],
       [
        450
@@ -7867,7 +9811,7 @@
        "choose 1"
       ],
       [
-       "w w w w w w. w w w w w w. w w w w w w w w-⁠w w w ? = ? w"
+       "own · 1"
       ],
       [
        "one"
@@ -7879,7 +9823,7 @@
        0
       ],
       [
-       85
+       0
       ],
       [
        400
@@ -7978,22 +9922,22 @@
      ],
      "kinds": [
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w € w € w w ? € ? w",
-       "w € w w w w w w ? € ? w"
+       "own · 2",
+       "own · 2"
       ],
       [
-       "w w w w €. w w w w € w w. w w-⁠w w w w ? ? € ? w"
+       "own · 2"
       ],
       [
-       "w w w w w. w w w w w w w w. w w w ? w."
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -8006,11 +9950,11 @@
        0
       ],
       [
-       50,
-       50
+       0,
+       0
       ],
       [
-       50
+       0
       ],
       [
        0
@@ -8061,22 +10005,22 @@
      ],
      "kinds": [
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w € w € w w w w ? € ? w",
-       "w € w w w w ? € ? w"
+       "own · 2",
+       "own · 2"
       ],
       [
-       "w w-w w w €. w w w w € w w. w w-⁠w w w w ? ? € ? w"
+       "own · 2"
       ],
       [
-       "w w w w w. w w w w w w w w. w w w ? w."
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -8089,11 +10033,11 @@
        0
       ],
       [
-       40,
-       70
+       0,
+       0
       ],
       [
-       20
+       0
       ],
       [
        0
@@ -8294,16 +10238,16 @@
      ],
      "kinds": [
       [
-       "write 1",
-       "write 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "write 3",
-       "write 3"
+       "own · 3",
+       "own · 3"
       ],
       [
-       "w w w",
-       "w w w"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -8316,8 +10260,8 @@
        0
       ],
       [
-       700,
-       300
+       0,
+       0
       ]
      ]
     },
@@ -8353,16 +10297,16 @@
      ],
      "kinds": [
       [
-       "write 1",
-       "write 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "write 3",
-       "write 3"
+       "own · 3",
+       "own · 3"
       ],
       [
-       "w w w",
-       "w w w"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -8375,8 +10319,8 @@
        0
       ],
       [
-       800,
-       500
+       0,
+       0
       ]
      ]
     }
@@ -8424,15 +10368,15 @@
      "pages": 2,
      "cards": [
       [
-       "2c0e157c7460cb5f",
-       "01f8edd6cd2041bb"
+       "9f0309bb6817c604",
+       "a74571102a117c2e"
       ],
       [
-       "ccf51174340da1e6",
-       "f6eff2d0ffc09665"
+       "8387aa130e6620e8",
+       "fc954906fe205784"
       ],
       [
-       "ca06d0302a17d121"
+       "d38f7ad8be597472"
       ],
       [
        "8e82be4805687ee7",
@@ -8460,38 +10404,38 @@
      ],
      "kinds": [
       [
-       "w w w + w w w ? ? ? ?",
-       "w w w + w w w ? ? ? ?"
+       "own + 3/3 r2 · 3",
+       "own + 3/3 r1 · 3"
       ],
       [
-       "w w w − w w w ? ? ?",
-       "w w w − w w w ? ? ?"
+       "own − 3/3 r2 · 3",
+       "own − 3/3 r1 · 3"
       ],
       [
-       "w + w w + ?"
+       "own + 2/2 r0 · 1"
       ],
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
+       "own + 3/3 r1 · 1",
+       "own + 3/3 r0 · 1",
+       "own + 3/3 r0 · 1"
       ]
      ],
      "sizes": [
       [
-       8,
-       9
+       0,
+       0
       ],
       [
-       8,
-       8
+       0,
+       0
       ],
       [
-       40
+       0
       ],
       [
-       393,
-       305,
-       156
+       0,
+       0,
+       0
       ]
      ]
     },
@@ -8499,19 +10443,19 @@
      "pages": 2,
      "cards": [
       [
-       "e9ad8ea6fc3d1d6c",
-       "4854aa930e45fefa"
+       "45212ba650350c7e",
+       "f1501e8032847f0d"
       ],
       [
-       "04fbbd2f7cb7b5ff",
-       "61fe4f2824a4e0b6"
+       "a8d5429101c54716",
+       "a80ef370d2d8fb7b"
       ],
       [
-       "413b92afb7659411"
+       "691d48ebf988253e"
       ],
       [
-       "51eee960d3225163",
        "b0f79e99f7274894",
+       "51eee960d3225163",
        "cd6eacacfca4c694"
       ]
      ],
@@ -8528,45 +10472,45 @@
        null
       ],
       [
-       0,
        1,
+       0,
        1
       ]
      ],
      "kinds": [
       [
-       "w w w + w w w ? ? ? ?",
-       "w w w + w w w ? ? ? ?"
+       "own + 3/3 r2 · 3",
+       "own + 3/3 r1 · 3"
       ],
       [
-       "w w w − w w w ? ? ?",
-       "w w w − w w w ? ? ?"
+       "own − 3/3 r2 · 3",
+       "own − 3/3 r1 · 3"
       ],
       [
-       "w + w w + ?"
+       "own + 2/2 r0 · 1"
       ],
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
+       "own + 3/3 r1 · 1",
+       "own + 3/3 r0 · 1",
+       "own + 3/3 r0 · 1"
       ]
      ],
      "sizes": [
       [
-       9,
-       9
+       0,
+       0
       ],
       [
-       8,
-       7
+       0,
+       0
       ],
       [
-       50
+       0
       ],
       [
-       241,
-       383,
-       393
+       0,
+       0,
+       0
       ]
      ]
     }
@@ -8663,7 +10607,7 @@
        "w × w = w × w w = w w × w ="
       ],
       [
-       "w × w = ? w × w = ? w × w = ?"
+       "own × 1/1 × 2/1 × 2/1 · 3"
       ]
      ],
      "sizes": [
@@ -8680,7 +10624,7 @@
        50
       ],
       [
-       92
+       0
       ]
      ]
     },
@@ -8734,7 +10678,7 @@
        "w × w = w × w w = w w × w ="
       ],
       [
-       "w × w = ? w × w = ? w × w = ?"
+       "own × 1/1 × 2/1 × 2/1 · 3"
       ]
      ],
      "sizes": [
@@ -8751,7 +10695,7 @@
        50
       ],
       [
-       78
+       0
       ]
      ]
     }
@@ -8996,24 +10940,24 @@
      ],
      "kinds": [
       [
-       "w w w w w. w w'w w w-⁠w-⁠w w w w ? = ? w"
+       "own · 1"
       ],
       [
-       "w w w w w. w w w w w w w. w w w w w w. w w'w w w w-⁠w-⁠w w ? w) = w) = ? w"
+       "own · 1"
       ],
       [
-       "w w w w w w w w w w w w w w w. w w w w w w w w w w. w w w w w w-⁠w ? w) = w) = ? w"
+       "own · 1"
       ],
       [
-       "w w w w w w w w w w w w w w w w w w-⁠w-⁠w w w w w w ? ? w"
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       42
+       0
       ],
       [
-       627
+       0
       ],
       [
        0
@@ -9055,24 +10999,24 @@
      ],
      "kinds": [
       [
-       "w w w w w. w w w w w-⁠w-⁠w w w w ? = ? w"
+       "own · 1"
       ],
       [
-       "w w w w w. w w w w. w w w w w. w w w w-⁠w-⁠w w w w ? w) = w) = ? w"
+       "own · 1"
       ],
       [
-       "w w w w w w w w w w. w w w w w w w w, w w w w. w w w w w-⁠w-⁠w w w w ? w) = w) = ? w"
+       "own · 1"
       ],
       [
-       "w w w w w w w w w w w w w w w w w w-⁠w-⁠w w w w w w ? ? w"
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       48
+       0
       ],
       [
-       548
+       0
       ],
       [
        0
@@ -9131,8 +11075,8 @@
        "a8d1d59c7f835ac4"
       ],
       [
-       "b66881cafe35cdd2",
-       "981b5a9ff7111924"
+       "3b89dea8e2532ce3",
+       "a2a9828ae4893987"
       ],
       [
        "efdbcdec74293692",
@@ -9165,12 +11109,12 @@
        "choose 1 ·1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w → w w w ? w",
-       "w w w → w w w ? w ? w"
+       "own · 1",
+       "own · 2"
       ],
       [
        "write 1 ·1"
@@ -9186,8 +11130,8 @@
        0
       ],
       [
-       55,
-       45
+       0,
+       0
       ],
       [
        0
@@ -9202,12 +11146,12 @@
        "d49ad4d4835f9722"
       ],
       [
-       "fee28fcc6ff93645",
-       "657e3327db3590df"
+       "e73c8ddd1978859c",
+       "b01c81c53a42912b"
       ],
       [
-       "32c584b2ce54749f",
-       "6861c46c0014a0f2"
+       "6861c46c0014a0f2",
+       "32c584b2ce54749f"
       ],
       [
        "3d19f4f15e1a88c6"
@@ -9236,12 +11180,12 @@
        "choose 1 ·1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w w w → w w w ? w ? w",
-       "w w w → w w w ? w"
+       "own · 1",
+       "own · 2"
       ],
       [
        "write 1 ·1"
@@ -9257,8 +11201,8 @@
        0
       ],
       [
-       45,
-       55
+       0,
+       0
       ],
       [
        0
@@ -9339,8 +11283,8 @@
      ],
      "kinds": [
       [
-       "w w w w w ? °w",
-       "w w w w w ? °w"
+       "own · 1",
+       "own · 1"
       ],
       [
        "w w w w w ? w"
@@ -9349,13 +11293,13 @@
        "w w w w w w ? w"
       ],
       [
-       "w w w w w w € w w w w w w w € w w. w w-⁠w-⁠w w w ? ? € ? w"
+       "own · 2"
       ]
      ],
      "sizes": [
       [
-       40,
-       40
+       0,
+       0
       ],
       [
        750
@@ -9364,7 +11308,7 @@
        10
       ],
       [
-       80
+       0
       ]
      ]
     },
@@ -9402,8 +11346,8 @@
      ],
      "kinds": [
       [
-       "w w w w w ? °w",
-       "w w w w w ? °w"
+       "own · 1",
+       "own · 1"
       ],
       [
        "w w w w w ? w"
@@ -9412,13 +11356,13 @@
        "w w w w w w ? w"
       ],
       [
-       "w w w w w w € w w w w w w w € w w. w w-⁠w-⁠w w w ? ? € ? w"
+       "own · 2"
       ]
      ],
      "sizes": [
       [
-       40,
-       40
+       0,
+       0
       ],
       [
        850
@@ -9427,7 +11371,7 @@
        10
       ],
       [
-       90
+       0
       ]
      ]
     }
@@ -9473,8 +11417,8 @@
      "pages": 2,
      "cards": [
       [
-       "daa8a826c7b8e1f5",
-       "7406c29281057b91"
+       "84e6fac72dc6ada0",
+       "935ad029e5a03a51"
       ],
       [
        "ca87bdfbe14f0ac1"
@@ -9503,8 +11447,8 @@
      ],
      "kinds": [
       [
-       "w : ? w",
-       "w : ? w"
+       "own · 1",
+       "own · 1"
       ],
       [
        "=?"
@@ -9518,8 +11462,8 @@
      ],
      "sizes": [
       [
-       16,
-       16
+       0,
+       0
       ],
       [
        0
@@ -9536,8 +11480,8 @@
      "pages": 2,
      "cards": [
       [
-       "daa8a826c7b8e1f5",
-       "7406c29281057b91"
+       "9164737bb9a1f5a9",
+       "c63c9664c3fbba65"
       ],
       [
        "52fafc7ed6973634"
@@ -9566,8 +11510,8 @@
      ],
      "kinds": [
       [
-       "w : ? w",
-       "w : ? w"
+       "own · 1",
+       "own · 1"
       ],
       [
        "=?"
@@ -9581,8 +11525,8 @@
      ],
      "sizes": [
       [
-       16,
-       18
+       0,
+       0
       ],
       [
        0
@@ -9673,8 +11617,8 @@
      ],
      "kinds": [
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
        "w"
@@ -9744,8 +11688,8 @@
      ],
      "kinds": [
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
        "w"
@@ -9824,8 +11768,8 @@
        "cb3b15750a6084ee"
       ],
       [
-       "3c5227592d828543",
-       "b833d39a9b14f86f"
+       "00b524352da4e017",
+       "1ab11eba362390a4"
       ],
       [
        "c3c555c8334fa4a1"
@@ -9854,11 +11798,11 @@
        "w w w w w w w w"
       ],
       [
-       "? ? w w",
-       "? ? w w"
+       "own · 2",
+       "own · 2"
       ],
       [
-       "? + w w ? + w w w w w w w w"
+       "own + + + · 2"
       ],
       [
        "write 3"
@@ -9869,11 +11813,11 @@
        4
       ],
       [
-       4,
-       6
+       0,
+       0
       ],
       [
-       5
+       0
       ],
       [
        0
@@ -9917,11 +11861,11 @@
        "w w w w w w w w"
       ],
       [
-       "? ? w w",
-       "? ? w w"
+       "own · 2",
+       "own · 2"
       ],
       [
-       "? + w w ? + w w w w w w w w"
+       "own + + + · 2"
       ],
       [
        "write 3"
@@ -9932,11 +11876,11 @@
        4
       ],
       [
-       3,
-       8
+       0,
+       0
       ],
       [
-       5
+       0
       ],
       [
        0
@@ -10016,8 +11960,8 @@
        "one"
       ],
       [
-       "",
-       ""
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -10075,8 +12019,8 @@
        "one"
       ],
       [
-       "",
-       ""
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -10162,8 +12106,8 @@
        "one"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -10213,8 +12157,8 @@
        "one"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [

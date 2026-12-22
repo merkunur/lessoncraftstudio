@@ -19,8 +19,22 @@ const third = (W - 16) / 3, fourth = (W - 24) / 4;
 
 const pc = (w, sz = 56) => (P[w] ? X.fig(P[w].p, sz) : X.fig(w, sz));
 const ppick = (rng, right, wrongs, pos, o = {}) => { const q = X.place(rng, right, wrongs, pos), sz = o.sz || 52, nm = (w) => (o.name && o.name[w]) || w; return X.pick(q.opts.map((w) => ({ html: pc(w, sz), text: nm(w) })), q.right, { h: sz + 10, minW: sz + 22, pad: 2, gap: 10, cls: 'no-pos', ...o }); };
-/** n entries of a bank for copy v, starting k further each copy */
-const step = (list, v, n, k = n, salt = 's') => X.rot(X.deal(list, 99, 1, salt), (v - 1) * k).slice(0, n);
+/** how far the next copy starts, so that copies that follow each other share as few entries as the bank allows, and no two of the five are the same */
+const GAA = {};
+function gaa(L, n, k) {
+  const key = L + ',' + n + ',' + k; if (GAA[key] !== undefined) return GAA[key]; if (L <= n) return (GAA[key] = k);
+  const sett = (q, v) => new Set(Array.from({ length: n }, (_, j) => (v * q + j) % L)), felles = (a, b) => [...a].filter((x) => b.has(x)).length; let best = null;
+  for (let q = 1; q < L; q++) { const s = Array.from({ length: 5 }, (_, v) => sett(q, v)); let nabo = 0, like = 0, alle = 0; for (let a = 0; a < 5; a++) for (let b = a + 1; b < 5; b++) { const f = felles(s[a], s[b]); alle += f; if (b === a + 1) nabo = Math.max(nabo, f); if (f === n) like++; } const c = like * 1000 + nabo * 100 + alle + (q === k ? 0 : 0.5); if (!best || c < best.c) best = { q, c }; }
+  return (GAA[key] = best.q);
+}
+/** n entries of a bank for copy v. plan = the number the start is reckoned with, where two exercises share one order */
+/** the entries of a bank that hold none of the words already printed on the sheet */
+const ordI = (x) => JSON.stringify(x).toLowerCase().split(/[^a-zæøåéò]+/).filter(Boolean);
+const fri = (list, ...seen) => { const S = new Set(ordI(seen)); return list.filter((x) => !ordI(x).some((w) => w.length > 2 && S.has(w))); };
+const step = (list, v, n, k = n, salt = 's', plan = n) => { if (step.logg) step.logg(list, n, salt); return X.rot(X.deal(list, 99, 1, salt), (v - 1) * gaa(list.length, plan, k)).slice(0, n); };
+/** letters or words the child must find again: real red and a line under them, so that they show in black and white too */
+const RM = 'color:#C2161C;text-decoration:underline;text-decoration-thickness:2.5px;text-underline-offset:4px;text-decoration-skip-ink:none';
+const merk = (s) => `<span style="${RM}">${s}</span>`;
 const pen = (s) => s.replace(/ - /g, ' – ');
 
 /* ---------------------------------------------------------------- texts */
@@ -104,6 +118,9 @@ const builder = (PAGES) => (id, args, ctx) => {
   Z.t = args.tett === undefined ? (TETT[id] || [0, 0, 0])[args.difficulty - 1] || 0 : args.tett;
   const fn = (a, rng) => { const h = M.fn(a, rng); return (M.stage < 17 && !M.noFrame ? sammen(nye(h, M.stage)) : '') + h; };
   const r = X.buildPage(M.mode, { sign: true, hj: 4, ...M, fn, root: { minH: 690, ...(M.root || {}) } }, args, ctx, {});
-  r.bodyHtml = r.bodyHtml.replace('data-lc-band="G1"', 'data-lc-band="G2"'); return r;
+  r.bodyHtml = r.bodyHtml.replace('data-lc-band="G1"', 'data-lc-band="G2"');
+  /* the key: «Safta er god nå (mellom linjene)», and a point between answers that end with a full stop */
+  for (const p of r.extraPages || []) p.bodyHtml = p.bodyHtml.replace(/\.?, (på linja|mellom linjene)(?=[,\s<·])/g, ' ($1)').replace(/([.!?…]), /g, '$1 · ');
+  return r;
 };
-module.exports = { ...D, X, start, Z, P, pc, ppick, third, fourth, step, pen, bryt, tekst, spm, spm2, bank, hode, kolonner, velg, hull, hullskriv, skriv, farge, rett, skrivsetn, valg, runder, nummer, felt, linje, huskeliste, nye, sammen, wordsIn, builder };
+module.exports = { ...D, X, start, Z, P, pc, ppick, third, fourth, step, fri, gaa, RM, merk, pen, bryt, tekst, spm, spm2, bank, hode, kolonner, velg, hull, hullskriv, skriv, farge, rett, skrivsetn, valg, runder, nummer, felt, linje, huskeliste, nye, sammen, wordsIn, builder };

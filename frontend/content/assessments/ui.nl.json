@@ -206,5 +206,14 @@
  "tpPlaceForms": "Houd beide versies bij de hand. Neem versie A af; versie B heeft voor elke stap met maar één opgave dezelfde soort opgave. Je kunt versie B later ook gebruiken voor een kind dat er niet was, of om de toets na het herhalen nog eens af te nemen.",
  "tpPlaceStartTitle": "Waar het kind begint",
  "yearFormTitle": "{unit}, versie {form}",
- "placeFormTitle": "{unit}, versie {form}"
+ "placeFormTitle": "{unit}, versie {form}",
+ "markTitle": "Wat je bij elke kaart zegt",
+ "markLead": "Op elke kaart staat een plaatje als merkteken. Noem eerst het merkteken, wacht tot iedereen het heeft gevonden en lees dan voor, gerust twee keer. De kinderen omcirkelen hun antwoord zonder het hardop te zeggen.",
+ "markSay": "Leg je vinger op {mark}. Luister: {text}",
+ "mark_star": "de ster",
+ "mark_heart": "het hart",
+ "mark_leaf": "het blaadje",
+ "mark_boat": "de boot",
+ "mark_crown": "de kroon",
+ "mark_key": "de sleutel"
 }

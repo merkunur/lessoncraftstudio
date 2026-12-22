@@ -276,8 +276,8 @@ const eller = [
 ];
 
 module.exports = Object.assign(merker, batch({
-  'K-065': { say: true, items: side }, 'K-368': { say: true, items: figurNavn }, 'K-371': { say: true, items: formItems },
-  'K-039': { say: true, items: ulik }, 'K-397': { say: true, items: nytt },
+  'K-065': { say: 'f', items: side }, 'K-368': { say: 'f', items: figurNavn }, 'K-371': { say: 'f', items: formItems },
+  'K-039': { say: 'f', items: ulik }, 'K-397': { say: 'f', items: nytt },
   'G1-413': { say: true, items: tell1 }, 'G1-415': { say: true, items: speil }, 'G1-423': { say: true, items: snorer },
   'G2-250': { items: kvartItems }, 'G2-296': { items: kalItems }, 'G2-293': { items: igjenItems },
   'G2-218': { items: oddeItems }, 'G1-351': { items: husItems },

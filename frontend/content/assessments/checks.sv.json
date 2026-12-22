@@ -63,11 +63,11 @@
    ],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 3,
      "cards": [
       [
-       "4cd411b9ff4d9381",
-       "74a5c2ca2ce9609c"
+       "23f7c04519a0352f",
+       "d7cc9238efb8404a"
       ],
       [
        "c22576ac8b08672f"
@@ -76,16 +76,16 @@
        "b37f889ce1e80510"
       ],
       [
-       "4684b93cfb4d4b12"
+       "4f4690e1ad81a848"
       ],
       [
        "a74c35b3cf68db87"
       ],
       [
-       "ff7a2fa851203f9e"
+       "35076b2df53bbb58"
       ],
       [
-       "3e626b685fdab8d8"
+       "50682a4e13edf822"
       ]
      ],
      "pos": [
@@ -114,8 +114,8 @@
      ],
      "kinds": [
       [
-       "w w",
-       "w w"
+       "own · 1",
+       "own · 1"
       ],
       [
        "choose 3"
@@ -124,16 +124,16 @@
        ""
       ],
       [
-       "? ? ?"
+       "own · 3"
       ],
       [
        "?"
       ],
       [
-       ""
+       "own · 1"
       ],
       [
-       "?"
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -148,7 +148,7 @@
        0
       ],
       [
-       3
+       0
       ],
       [
        6
@@ -162,38 +162,38 @@
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 3,
      "cards": [
       [
-       "f02daf259f93d6c1",
-       "c3616d1b8931e4cc"
+       "3bbbb51c95395f66",
+       "14dd06cabc0a4e4d"
       ],
       [
-       "100b524951c8fe20"
+       "036b362a3a8a053d"
       ],
       [
        "a22ac177cf5edc28"
       ],
       [
-       "0abbba9f57e5c3e9"
+       "2f7739cae5560f20"
       ],
       [
        "25e935920668b53a"
       ],
       [
-       "27436931f5525103"
+       "61e0f8d1153db892"
       ],
       [
-       "8ee8893610201048"
+       "a0170cca632cb198"
       ]
      ],
      "pos": [
       [
        1,
-       2
+       3
       ],
       [
-       5
+       4
       ],
       [
        0
@@ -208,13 +208,13 @@
        0
       ],
       [
-       0
+       1
       ]
      ],
      "kinds": [
       [
-       "w w",
-       "w w"
+       "own · 1",
+       "own · 1"
       ],
       [
        "choose 3"
@@ -223,16 +223,16 @@
        ""
       ],
       [
-       "? ? ?"
+       "own · 3"
       ],
       [
        "?"
       ],
       [
-       ""
+       "own · 1"
       ],
       [
-       "?"
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -247,7 +247,7 @@
        0
       ],
       [
-       3
+       0
       ],
       [
        7
@@ -316,11 +316,11 @@
        "47bfec30132366be"
       ],
       [
-       "f630110750e49b8f"
+       "7c73961d99723c1f"
       ],
       [
-       "a78d89dc6d3533e3",
-       "77d44acc8b68d143"
+       "77d44acc8b68d143",
+       "b23ac66e39bcbb8e"
       ],
       [
        "fb373fbb0aa1af6e"
@@ -339,8 +339,8 @@
        0
       ],
       [
-       1,
-       2
+       2,
+       0
       ],
       [
        0
@@ -356,11 +356,11 @@
        "?"
       ],
       [
-       "w"
+       "own · 1"
       ],
       [
-       "w w w",
-       "w w w"
+       "own · 1",
+       "own · 1"
       ],
       [
        ""
@@ -376,11 +376,11 @@
        6
       ],
       [
-       3
+       0
       ],
       [
-       9,
-       6
+       0,
+       0
       ],
       [
        8
@@ -399,11 +399,11 @@
        "7613a906bf3eef2e"
       ],
       [
-       "7c73961d99723c1f"
+       "416ce38531631f19"
       ],
       [
-       "383da09c9c22a47f",
-       "491007d72929bab9"
+       "162ee3f8f5302375",
+       "fc3a08b235cd11cb"
       ],
       [
        "497170efb8b8ad66"
@@ -422,7 +422,7 @@
        0
       ],
       [
-       0,
+       1,
        0
       ],
       [
@@ -439,11 +439,11 @@
        "?"
       ],
       [
-       "w"
+       "own · 1"
       ],
       [
-       "w w w",
-       "w w w"
+       "own · 1",
+       "own · 1"
       ],
       [
        ""
@@ -459,11 +459,11 @@
        5
       ],
       [
-       4
+       0
       ],
       [
-       9,
-       6
+       0,
+       0
       ],
       [
        7
@@ -501,10 +501,16 @@
      "title": "Bygga figurer av två och tre bitar",
      "type": "K-358",
      "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Spegelbilder",
+     "type": "K-063",
+     "tasks": 1
     }
    ],
    "notCovered": [
-    4,
     5
    ],
    "forms": {
@@ -512,8 +518,8 @@
      "pages": 2,
      "cards": [
       [
-       "6e4debb9826762e6",
-       "e8aa593a75c6bd6d"
+       "d209928f0cafdd66",
+       "0abc6cd2c1cc0368"
       ],
       [
        "e3b3dd4fd4e83f4e",
@@ -521,13 +527,16 @@
        "384b29f52be42ec5"
       ],
       [
-       "337211081b4f7679"
+       "09618a20401fd630"
+      ],
+      [
+       "df81d7cf5173ced2"
       ]
      ],
      "pos": [
       [
-       2,
-       1
+       1,
+       0
       ],
       [
        null,
@@ -536,12 +545,15 @@
       ],
       [
        1
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
       [
-       "choose 1 ·0",
-       "choose 1 ·1"
+       "own · 1",
+       "own · 1"
       ],
       [
        "?",
@@ -549,7 +561,10 @@
        "?"
       ],
       [
-       "choose 1"
+       "own · 1"
+      ],
+      [
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -564,6 +579,9 @@
       ],
       [
        0
+      ],
+      [
+       0
       ]
      ]
     },
@@ -571,8 +589,8 @@
      "pages": 2,
      "cards": [
       [
-       "46d16664a7086cfc",
-       "f4a572f86e65449f"
+       "9e1c84e4304d62b9",
+       "23097625c68b2e20"
       ],
       [
        "5ff5032a160a5f87",
@@ -580,12 +598,15 @@
        "aae98e4dc2ad7797"
       ],
       [
-       "faf2f484f5689c14"
+       "c416e8b9dc453e6c"
+      ],
+      [
+       "a7297ccba674cb14"
       ]
      ],
      "pos": [
       [
-       0,
+       2,
        1
       ],
       [
@@ -594,13 +615,16 @@
        null
       ],
       [
-       1
+       0
+      ],
+      [
+       2
       ]
      ],
      "kinds": [
       [
-       "choose 1 ·0",
-       "choose 1 ·1"
+       "own · 1",
+       "own · 1"
       ],
       [
        "?",
@@ -608,7 +632,10 @@
        "?"
       ],
       [
-       "choose 1"
+       "own · 1"
+      ],
+      [
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -620,6 +647,9 @@
        5,
        7,
        3
+      ],
+      [
+       0
       ],
       [
        0
@@ -638,7 +668,7 @@
      "lesson": 1,
      "title": "Tal som saknas i talraden",
      "type": "K-019",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 2,
@@ -663,17 +693,19 @@
      "pages": 1,
      "cards": [
       [
-       "2fbe8b9315514ad8"
+       "e6696aa4571d93ab",
+       "12238ede17acfc7b"
       ],
       [
-       "05d32f340a6c8c77"
+       "b35928b34cda7abd"
       ],
       [
-       "416ce38531631f19"
+       "8d3708e78a1d6382"
       ]
      ],
      "pos": [
       [
+       null,
        null
       ],
       [
@@ -685,24 +717,26 @@
      ],
      "kinds": [
       [
-       "w w w w w w w ? ? ?"
+       "own · 3",
+       "own · 3"
       ],
       [
-       "w w w w w w w ? ? ?"
+       "own · 3"
       ],
       [
-       "w:w"
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       10
+       0,
+       0
       ],
       [
-       10
+       0
       ],
       [
-       5
+       0
       ]
      ]
     },
@@ -710,17 +744,19 @@
      "pages": 1,
      "cards": [
       [
-       "9a26cf2d44cf0e9e"
+       "0ba720635f65632d",
+       "5e7f90c11c6bfe1a"
       ],
       [
-       "0e5e0f50ddceb304"
+       "69c4a0fe0c69dfac"
       ],
       [
-       "c11a6de1c38b4734"
+       "a5dd6b73fc72d9a5"
       ]
      ],
      "pos": [
       [
+       null,
        null
       ],
       [
@@ -732,24 +768,26 @@
      ],
      "kinds": [
       [
-       "w w w w w w w ? ? ?"
+       "own · 3",
+       "own · 3"
       ],
       [
-       "w w w w w w w ? ? ?"
+       "own · 3"
       ],
       [
-       "w:w"
+       "own · 1"
       ]
      ],
      "sizes": [
       [
-       10
+       0,
+       0
       ],
       [
-       10
+       0
       ],
       [
-       6
+       0
       ]
      ]
     }
@@ -1021,17 +1059,17 @@
      "pages": 2,
      "cards": [
       [
-       "2adefbc8c53d2e15"
+       "d658b480ac254069"
       ],
       [
-       "440e9a674861b950"
+       "7a3f8ee2d1b661c4"
       ],
       [
        "a9fdafe829edfc77",
        "9e6144a90111f063"
       ],
       [
-       "4c395a4fec713dc4"
+       "28a6ad145bf8a94c"
       ]
      ],
      "pos": [
@@ -1051,22 +1089,22 @@
      ],
      "kinds": [
       [
-       "w w w w w w w w w w w. w w w w w w? ?"
+       "w w w w w w w w. w w w w w w? ?"
       ],
       [
-       "w w w w. w w w w w. w w w w w? ?"
+       "w w w w. w w w w. w w w w w? ?"
       ],
       [
        "? ·2",
        "? ·3"
       ],
       [
-       "w w w w w w. w w w w w w. w w w w w w w? ?"
+       "w w w w w w. w w w w w. w w w w w w? ?"
       ]
      ],
      "sizes": [
       [
-       5
+       0
       ],
       [
        8
@@ -1084,17 +1122,17 @@
      "pages": 2,
      "cards": [
       [
-       "7543be898259b321"
+       "cf5e831e2891eebc"
       ],
       [
-       "eb0015d5d0351281"
+       "bf55742d0929b3a7"
       ],
       [
        "3789f8a7a63631d6",
        "13b5afcbc78a3b56"
       ],
       [
-       "b6b22bb1657d09cc"
+       "16165e5cee90a762"
       ]
      ],
      "pos": [
@@ -1114,22 +1152,22 @@
      ],
      "kinds": [
       [
-       "w w w w w w w w w w w. w w w w w w? ?"
+       "w w w w w w w w. w w w w w w? ?"
       ],
       [
-       "w w w w. w w w w w. w w w w w? ?"
+       "w w w w. w w w w. w w w w w? ?"
       ],
       [
        "? ·2",
        "? ·3"
       ],
       [
-       "w w w w w w. w w w w w w. w w w w w w w? ?"
+       "w w w w w w. w w w w w. w w w w w w? ?"
       ]
      ],
      "sizes": [
       [
-       5
+       0
       ],
       [
        9
@@ -1293,8 +1331,8 @@
     "part": 4,
     "type": "K-737",
     "level": 1,
-    "taskA": "helg",
-    "taskB": "lek",
+    "taskA": "gjort",
+    "taskB": "lekt",
     "points": [
      {
       "id": "handelse",
@@ -1314,7 +1352,7 @@
     ],
     "observe": true,
     "ui": {
-     "observeLine": "Del {part}: Berätta i ringen, läraren lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)"
+     "observeLine": "Del {part}: Berätta i ringen, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)"
     }
    }
   },
@@ -1325,86 +1363,95 @@
    "parts": [
     {
      "part": 1,
+     "lesson": 1,
+     "title": "Höra rim",
+     "type": "K-352",
+     "tasks": 2
+    },
+    {
+     "part": 2,
      "lesson": 2,
      "title": "Klappa stavelser",
      "type": "K-233",
      "tasks": 3
     },
     {
-     "part": 2,
+     "part": 3,
      "lesson": 3,
      "title": "Första ljudet i ordet",
      "type": "K-221",
-     "tasks": 3
-    },
-    {
-     "part": 3,
-     "lesson": 4,
-     "title": "Sista ljudet och ljudet i mitten",
-     "type": "K-226",
-     "tasks": 3
+     "tasks": 2
     },
     {
      "part": 4,
+     "lesson": 4,
+     "title": "Sista ljudet och ljudet i mitten",
+     "type": "K-226",
+     "tasks": 2
+    },
+    {
+     "part": 5,
      "lesson": 5,
      "title": "Räkna ljuden i ordet",
      "type": "K-329",
      "tasks": 2
     },
     {
-     "part": 5,
+     "part": 6,
      "lesson": 6,
      "title": "Ljuda ihop ett ord",
      "type": "K-729",
      "tasks": 2
     }
    ],
-   "notCovered": [
-    1
-   ],
+   "notCovered": [],
    "forms": {
     "A": {
      "pages": 2,
      "cards": [
       [
-       "bb03074b63c853ac",
-       "7bbd2d77e697a9ba",
-       "7bcce6dc7e1daed5"
+       "fe58879ed26f890d",
+       "b2cec05b535e51f0"
       ],
       [
-       "2590911554de7b64",
-       "45216967c274d479",
-       "5a77b577b2436e0c"
+       "cac1403022b57542",
+       "c4279a46f3a33308",
+       "3a683d82858c801d"
       ],
       [
-       "2a8d7e2af90a3c78",
-       "7ba02d0be7c991ed",
-       "f9a74ff95b2a70ac"
+       "e0300ae1af984259",
+       "25299ea30665f09b"
       ],
       [
-       "973a4b5edbf01891",
-       "ed047f5a42150b2e"
+       "50814ca433a34a64",
+       "ad1fa40eac66f726"
       ],
       [
-       "a2a472605d38152a",
-       "380991c8677b4af4"
+       "32ca00d49bab8204",
+       "6e534054561c43ec"
+      ],
+      [
+       "889b34ba99819458",
+       "0a5ac71b797e5909"
       ]
      ],
      "pos": [
       [
-       null,
-       null,
-       null
+       1,
+       0
       ],
       [
-       null,
-       null,
-       null
+       1,
+       2,
+       0
       ],
       [
-       null,
-       null,
-       null
+       2,
+       0
+      ],
+      [
+       2,
+       0
       ],
       [
        null,
@@ -1417,19 +1464,21 @@
      ],
      "kinds": [
       [
-       "",
-       "",
-       ""
+       "choose 1",
+       "choose 1"
       ],
       [
-       "write 1",
-       "write 1",
-       "write 1"
+       "choose 1",
+       "choose 1",
+       "choose 1"
       ],
       [
-       "write 1",
-       "write 1",
-       "write 1"
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ],
       [
        "?",
@@ -1442,9 +1491,8 @@
      ],
      "sizes": [
       [
-       2,
-       3,
-       1
+       0,
+       0
       ],
       [
        0,
@@ -1453,6 +1501,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0,
        0
       ],
@@ -1470,44 +1521,48 @@
      "pages": 2,
      "cards": [
       [
-       "41a615332b7a2b3e",
-       "5a0833fc396546f2",
-       "cd3dfa45239235d6"
+       "0b2f4d1f7ede3f6a",
+       "339a91e110c45159"
       ],
       [
-       "6927d0b25644a798",
-       "85cccfacd226d5e0",
-       "196836878f0f7b6d"
+       "d8c42dd8018d9a02",
+       "2fdf17d1060fed64",
+       "f146bd50eb1c5400"
       ],
       [
-       "fb24fce3ea1e5179",
-       "c1a85cf29ad49c0b",
-       "8dd9aa529e9b4eba"
+       "82b1df2cc08e1561",
+       "c64aac595d0bc940"
       ],
       [
-       "a773def2d82a9719",
-       "6a21ce172d4c7077"
+       "f33b50dbd8e2eefa",
+       "f3f6274bd21d933a"
       ],
       [
-       "938a95df8346e416",
+       "ed047f5a42150b2e",
+       "fa787470acc67f78"
+      ],
+      [
+       "a2a472605d38152a",
        "3f0c9f5c66d5a959"
       ]
      ],
      "pos": [
       [
-       null,
-       null,
-       null
+       2,
+       1
       ],
       [
-       null,
-       null,
-       null
+       2,
+       0,
+       1
       ],
       [
-       null,
-       null,
-       null
+       1,
+       2
+      ],
+      [
+       1,
+       2
       ],
       [
        null,
@@ -1520,19 +1575,21 @@
      ],
      "kinds": [
       [
-       "",
-       "",
-       ""
+       "choose 1",
+       "choose 1"
       ],
       [
-       "write 1",
-       "write 1",
-       "write 1"
+       "choose 1",
+       "choose 1",
+       "choose 1"
       ],
       [
-       "write 1",
-       "write 1",
-       "write 1"
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ],
       [
        "?",
@@ -1545,9 +1602,8 @@
      ],
      "sizes": [
       [
-       3,
-       1,
-       2
+       0,
+       0
       ],
       [
        0,
@@ -1556,6 +1612,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0,
        0
       ],
@@ -1615,7 +1674,7 @@
        "817996a0d32a096f"
       ],
       [
-       "77a5a2326169cc5c"
+       "77d5d7acd0ebec35"
       ]
      ],
      "pos": [
@@ -1639,7 +1698,7 @@
        "choose 1"
       ],
       [
-       "? ? ? ?"
+       "own · 4"
       ]
      ],
      "sizes": [
@@ -1651,7 +1710,7 @@
        0
       ],
       [
-       4
+       0
       ]
      ]
     },
@@ -1666,7 +1725,7 @@
        "517f8a61561008fb"
       ],
       [
-       "142ecfe6e39afab9"
+       "d6d591b8ac71030d"
       ]
      ],
      "pos": [
@@ -1690,7 +1749,7 @@
        "choose 1"
       ],
       [
-       "? ? ? ?"
+       "own · 4"
       ]
      ],
      "sizes": [
@@ -1702,7 +1761,7 @@
        0
       ],
       [
-       4
+       0
       ]
      ]
     }
@@ -1812,11 +1871,11 @@
        "write 1"
       ],
       [
-       "write 1"
+       "own · 1"
       ],
       [
-       "write 2",
-       "write 2"
+       "own · 2",
+       "own · 2"
       ]
      ],
      "sizes": [
@@ -1857,11 +1916,11 @@
        "d1978e3a46b96896"
       ],
       [
-       "277f448402bb4cc7"
+       "04fac1a7acd878c8"
       ],
       [
-       "ffbfb09da699c8d6",
-       "f824e7232b051188"
+       "cff46be4151d4f00",
+       "985d28ebf8de5c5a"
       ]
      ],
      "pos": [
@@ -1899,11 +1958,11 @@
        "write 1"
       ],
       [
-       "write 1"
+       "own · 1"
       ],
       [
-       "write 2",
-       "write 2"
+       "own · 2",
+       "own · 2"
       ]
      ],
      "sizes": [
@@ -1979,7 +2038,7 @@
       ],
       [
        "1470170f02f56f2c",
-       "980865b6ccf803ac"
+       "d59ac3c8226bd9e5"
       ],
       [
        "b9e11e18bb7d79d0",
@@ -1997,7 +2056,7 @@
       ],
       [
        0,
-       1
+       2
       ],
       [
        1,
@@ -2050,7 +2109,7 @@
       ],
       [
        "9fe2f647abae7ddc",
-       "692440d8a1f47931"
+       "5e11b3bedc497eee"
       ],
       [
        "c0a2b0f41592797f",
@@ -2058,7 +2117,7 @@
       ],
       [
        "898cb71c2db194ef",
-       "5a123e5f07ac1aba"
+       "87b7a10478a68383"
       ]
      ],
      "pos": [
@@ -2068,7 +2127,7 @@
       ],
       [
        2,
-       1
+       2
       ],
       [
        0,
@@ -2161,7 +2220,7 @@
      "pages": 2,
      "cards": [
       [
-       "6191769819096a23",
+       "9bf087c6b7b7ff78",
        "53dd6599951981dd"
       ],
       [
@@ -2237,7 +2296,7 @@
      "cards": [
       [
        "139c020851168244",
-       "c9cfa1ab592f6cdc"
+       "fcd886982351a2b4"
       ],
       [
        "049a076f6b55d392",
@@ -11852,7 +11911,7 @@
      "cards": [
       [
        "1d07441690933354",
-       "e9d96a57af5a28fd"
+       "d6b3713c991f29b9"
       ],
       [
        "db17eee28db92eed",
@@ -11978,7 +12037,7 @@
        "a27d87077ff62050"
       ],
       [
-       "67c5a344ebcdcb1c",
+       "ed6b895119cb316d",
        "327033ea04a53e3a"
       ]
      ],
@@ -12128,8 +12187,8 @@
        "e896b60167744151"
       ],
       [
-       "074ab10c42c9e219",
-       "2254586f3bdc1d80"
+       "cf9ebc93fabd31e8",
+       "e50adb9f362b3913"
       ],
       [
        "47436350dec1f7af",
@@ -12154,8 +12213,8 @@
        1
       ],
       [
-       1,
-       0
+       0,
+       1
       ],
       [
        0,
@@ -12235,8 +12294,8 @@
        "a1bde877e45c987b"
       ],
       [
-       "e19db1a6b858044b",
-       "8400677976a3389d"
+       "a903253e9ee14479",
+       "4946eb743af14e44"
       ],
       [
        "07c111b86a098109",
@@ -12261,8 +12320,8 @@
        0
       ],
       [
-       1,
-       0
+       0,
+       1
       ],
       [
        0,
@@ -12410,7 +12469,7 @@
       ],
       [
        "e9c7a077771bbb38",
-       "fa02d2a489302db8"
+       "d3ac10c020d4ab79"
       ]
      ],
      "pos": [
@@ -12508,7 +12567,7 @@
        "1e17970be0754446"
       ],
       [
-       "e35444da5c44e20a",
+       "0c25724bdfedd63a",
        "efb9bf8f64923c27"
       ],
       [
@@ -12625,7 +12684,7 @@
     ],
     "observe": true,
     "ui": {
-     "observeLine": "Del {part}: Bygg och berätta, läraren tittar och lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)"
+     "observeLine": "Del {part}: Bygg och berätta, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)"
     }
    }
   },
@@ -17605,7 +17664,7 @@
        "9f6abed8b7a55496"
       ],
       [
-       "a83e8bfe3337a3fe",
+       "298ecdfe1fac4b21",
        "3a16e6a29c5ad30a"
       ],
       [
@@ -17762,7 +17821,7 @@
     ],
     "observe": true,
     "ui": {
-     "observeLine": "Del {part}: Spela upp hur en bra kompis gör, läraren tittar och lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)"
+     "observeLine": "Del {part}: Spela upp hur en bra kompis gör, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)"
     }
    }
   },
@@ -17934,11 +17993,11 @@
       ],
       [
        "b276a8885508efb2",
-       "dd34e07d3f3a7313"
+       "7e6fda9924235e9a"
       ],
       [
        "d9e9a28c8edb441e",
-       "71265e014f4e1a20"
+       "0c473b25c49a9fbc"
       ],
       [
        "71a5b96e71b935a7",
@@ -18104,7 +18163,7 @@
       ],
       [
        "a5257b5d605ee3ef",
-       "5d8ddeb0b79b161d"
+       "d4113cb2f861cb54"
       ],
       [
        "341e2454d72b0c99",
@@ -18218,8 +18277,8 @@
        "be911bba77cda903"
       ],
       [
-       "43ff80748dbd4644",
-       "546fb75f37dbf0a2"
+       "053b350074e5f92f",
+       "c3c6dddb8d6fb9c8"
       ]
      ],
      "pos": [
@@ -23444,7 +23503,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "e0bddf055bb55820",
@@ -23452,11 +23511,11 @@
       ],
       [
        "7894db6d0f4dc22f",
-       "919e6a537762cf86"
+       "6981cf46261446b7"
       ],
       [
        "4a8c5ad2233e204b",
-       "039d4961bd924f23"
+       "18a7a764185ecffc"
       ]
      ],
      "pos": [
@@ -23503,19 +23562,19 @@
      ]
     },
     "B": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "0454e83106f33a49",
        "7ae9802a340f0280"
       ],
       [
-       "b6efa0fb60b9759e",
-       "275324808fc40d82"
+       "ed67559d1015e70b",
+       "47a1fd1af041e701"
       ],
       [
-       "752990b3f88bc77a",
-       "3df081cb46976619"
+       "26d63b384e4a8bbf",
+       "e5be5c9c74773ae7"
       ]
      ],
      "pos": [
@@ -23525,7 +23584,7 @@
       ],
       [
        1,
-       1
+       0
       ],
       [
        1,
@@ -23614,19 +23673,19 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "d7271e7dbbb8b9d0",
        "ee8e3600069d3daa"
       ],
       [
-       "2e5e7e95ba8dc968",
-       "3aca8f54a1abbc10"
+       "dca82a60f49b52e1",
+       "fa96b54108ba4f47"
       ],
       [
        "fbc2ef9ebf5b5169",
-       "bfdaf8f897defcce"
+       "61e58d3f9ce39188"
       ],
       [
        "09d929d9ef0f5060",
@@ -23634,7 +23693,7 @@
       ],
       [
        "83f9950517724463",
-       "99a46a24d4d3685b"
+       "97e68ea47cee191c"
       ],
       [
        "4b7e3291023a8a8f",
@@ -23721,7 +23780,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "9871c1ea625cf6c2",
@@ -23736,11 +23795,11 @@
        "f4930900dd08fb65"
       ],
       [
-       "5397b95ce03b6281",
+       "4ce97c575ecb5f03",
        "ce1c173242e9fb18"
       ],
       [
-       "8c0e5a89659c83d7",
+       "99a46a24d4d3685b",
        "33a7d349dad36b0a"
       ],
       [
@@ -23827,6 +23886,34 @@
       ]
      ]
     }
+   },
+   "writing": {
+    "part": 7,
+    "type": "K-387",
+    "level": 2,
+    "taskA": "linjer",
+    "taskB": "kryss",
+    "points": [
+     {
+      "id": "linjer",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "styra",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "grepp",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Rita på ett papper, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)"
+    }
    }
   },
   {
@@ -23880,11 +23967,11 @@
        "1186852fb9ee8f92"
       ],
       [
-       "19da733268adee17",
+       "91c981494a9f0dd1",
        "19e28faa01e8b54d"
       ],
       [
-       "343c5b436b951d10",
+       "d2d4814c8e9e783b",
        "9898f2f753003544"
       ],
       [
@@ -23892,7 +23979,7 @@
        "78967b231287d9f6"
       ],
       [
-       "0441bd69141bc0f9",
+       "415b8a9a2ea4e03b",
        "fb9a3cd058324eb8"
       ]
      ],
@@ -23976,7 +24063,7 @@
       ],
       [
        "8df38cf0a673de84",
-       "8b59c9c85f2fb210"
+       "da815e5d75b14c27"
       ],
       [
        "a3a89b55163a6919",
@@ -24105,7 +24192,7 @@
      "pages": 2,
      "cards": [
       [
-       "14010983a4a423a3",
+       "79f42dbdf740eb1e",
        "c98800d003985e7e"
       ],
       [
@@ -24121,8 +24208,8 @@
        "a870cb59a92ebec4"
       ],
       [
-       "c197ab2465f83b98",
-       "633d5b20ce9c4597"
+       "5a05860b9d18bc0e",
+       "7feb786832bb3e1c"
       ]
      ],
      "pos": [
@@ -24197,23 +24284,23 @@
      "cards": [
       [
        "285f0d315380775b",
-       "a625c74e2922abc3"
+       "1eb4497210a9cf47"
       ],
       [
        "32e2126d66011391",
        "c96982901d13d132"
       ],
       [
-       "d4a728bea8cd0bb1",
+       "2a653acc1baee6d8",
        "e16d5f45055f394f"
       ],
       [
        "934992c5f41269d3",
-       "366256d2583de16a"
+       "aeaaf3e9e8a0b242"
       ],
       [
-       "91a5dd0b249e783f",
-       "e24751bb2197cf84"
+       "dd15b0f2130b470e",
+       "6b4cc8e4545f1bbd"
       ]
      ],
      "pos": [
@@ -24226,16 +24313,16 @@
        0
       ],
       [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
        1,
-       1
-      ],
-      [
-       0,
-       1
-      ],
-      [
-       0,
-       2
+       0
       ]
      ],
      "kinds": [
@@ -24477,15 +24564,15 @@
      "cards": [
       [
        "789c58c37a2ef45e",
-       "1f78ddda315576ad"
+       "55e07d96ced2eb2a"
       ],
       [
        "4b3e5fb6125a9169",
        "202faf662050f867"
       ],
       [
-       "66cfe498b78d4a74",
-       "ec24d2552ebb1799"
+       "b02bab40b72b00fd",
+       "a498d4fdff43cfe0"
       ],
       [
        "ac73e76d0b47441e",
@@ -24551,7 +24638,7 @@
      "pages": 2,
      "cards": [
       [
-       "0c70ad627eb8b834",
+       "b464813d4669a470",
        "f6c0303cbaea1deb"
       ],
       [
@@ -24622,6 +24709,34 @@
       ]
      ]
     }
+   },
+   "writing": {
+    "part": 5,
+    "type": "K-929",
+    "level": 2,
+    "taskA": "lek",
+    "taskB": "djur",
+    "points": [
+     {
+      "id": "lyssna",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fraga",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ord",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Lyssna och fråga vidare, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)"
+    }
    }
   },
   {
@@ -24645,35 +24760,26 @@
     },
     {
      "part": 3,
-     "lesson": 3,
-     "title": "Bok, film eller ljudbok?",
-     "type": "K-948",
-     "tasks": 2
-    },
-    {
-     "part": 4,
      "lesson": 4,
      "title": "Vad vill affischen att vi ska göra?",
      "type": "K-949",
      "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    3
+   ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 1,
      "cards": [
       [
        "d152628dd5c10abd",
        "21eb84f66f8b7335"
       ],
       [
-       "3a7ba1c8e7cc9bc0",
-       "fa520576a98d5bb9"
-      ],
-      [
-       "07b9c1adee8229bc",
-       "8b3400e755ebc865"
+       "44d8eb01fba68aef",
+       "62478340d0e04b62"
       ],
       [
        "370118cd1527bdd0",
@@ -24686,12 +24792,8 @@
        1
       ],
       [
-       1,
-       0
-      ],
-      [
-       1,
-       0
+       2,
+       1
       ],
       [
        0,
@@ -24710,17 +24812,9 @@
       [
        "choose 1",
        "choose 1"
-      ],
-      [
-       "choose 1",
-       "choose 1"
       ]
      ],
      "sizes": [
-      [
-       0,
-       0
-      ],
       [
        0,
        0
@@ -24736,19 +24830,15 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 1,
      "cards": [
       [
        "e7daa993ce8b7528",
        "ae2593a8a81e82c2"
       ],
       [
-       "47bf8c4fc6cc2712",
+       "d0169b4402cc4be3",
        "bafbd7e0f61dc8ad"
-      ],
-      [
-       "7597fbf407bc5b91",
-       "2740f8e9c6e175a9"
       ],
       [
        "d1121d279e170f70",
@@ -24761,12 +24851,8 @@
        2
       ],
       [
-       1,
+       0,
        0
-      ],
-      [
-       2,
-       1
       ],
       [
        0,
@@ -24785,17 +24871,9 @@
       [
        "choose 1",
        "choose 1"
-      ],
-      [
-       "choose 1",
-       "choose 1"
       ]
      ],
      "sizes": [
-      [
-       0,
-       0
-      ],
       [
        0,
        0
@@ -25223,7 +25301,7 @@
        "2b7cc2782afb5e77"
       ],
       [
-       "3b87d588131d5f70",
+       "b01eb1745fa3bb8f",
        "f4b4b6c8432600e3"
       ],
       [
@@ -25298,6 +25376,34 @@
       ]
      ]
     }
+   },
+   "writing": {
+    "part": 6,
+    "type": "K-935",
+    "level": 2,
+    "taskA": "klossar",
+    "taskB": "lera",
+    "points": [
+     {
+      "id": "ide",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "material",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "beratta",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Skapa och berätta, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)"
+    }
    }
   },
   {
@@ -25339,8 +25445,8 @@
        "726ce9212b452de6"
       ],
       [
-       "a3b6cc0dfa8c6df9",
-       "22e5fc62473e4d1e"
+       "dfb397af95bb3f50",
+       "a5aa1e439d0f3056"
       ],
       [
        "16ca98fde3112868",
@@ -25399,7 +25505,7 @@
       ],
       [
        "e13526aeb252bbc5",
-       "c67865bb09319f11"
+       "0f9c6e1cc975f3f2"
       ],
       [
        "be7862b67200bcce",
@@ -25475,7 +25581,7 @@
      "lesson": 3,
      "title": "En till och en färre",
      "type": "K-443",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 4,
@@ -25495,14 +25601,15 @@
        "9b0cba188750e54a"
       ],
       [
-       "826e0d1d0f963e83"
+       "779f85e73d95db1c"
       ],
       [
-       "a71a1ba28960dd4d"
+       "55d41e6689f96135",
+       "0faa8f6ac30cc4b1"
       ],
       [
-       "866e293d67501919",
-       "66dcfa6211600786"
+       "8b35d5d72498eb38",
+       "2627fe48aa754d89"
       ]
      ],
      "pos": [
@@ -25511,9 +25618,10 @@
        2
       ],
       [
-       1
+       0
       ],
       [
+       null,
        null
       ],
       [
@@ -25523,18 +25631,19 @@
      ],
      "kinds": [
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "? ? w w? w w"
+       "own · 3"
       ],
       [
-       "w w → ?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "",
-       ""
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -25543,10 +25652,11 @@
        0
       ],
       [
-       6
+       0
       ],
       [
-       7
+       0,
+       0
       ],
       [
        0,
@@ -25558,29 +25668,31 @@
      "pages": 2,
      "cards": [
       [
-       "dd18997cb2c3ca6f",
-       "6c2edadabbb137d2"
+       "87711c551015ecd5",
+       "e53c595456757c23"
       ],
       [
-       "497170efb8b8ad66"
+       "e6116a99c5dac164"
       ],
       [
-       "c70eebc4aa5df0a4"
+       "a71a1ba28960dd4d",
+       "2c18e96bf860ffc9"
       ],
       [
-       "57dd8fa786dfe40f",
-       "55283d0f03d409a6"
+       "b02b7629c9adf748",
+       "63e45cfa9ab4be86"
       ]
      ],
      "pos": [
       [
-       0,
-       1
+       1,
+       2
       ],
       [
        1
       ],
       [
+       null,
        null
       ],
       [
@@ -25590,18 +25702,19 @@
      ],
      "kinds": [
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "? ? w w? w w"
+       "own · 3"
       ],
       [
-       "w w → ?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "",
-       ""
+       "own · 1",
+       "own · 1"
       ]
      ],
      "sizes": [
@@ -25610,10 +25723,11 @@
        0
       ],
       [
-       7
+       0
       ],
       [
-       8
+       0,
+       0
       ],
       [
        0,
@@ -25660,13 +25774,13 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
-       "9710ca51b6a76cde"
+       "08ee54ba5dcb0027"
       ],
       [
-       "af53ad99a4400894"
+       "64b5384d1f834ad1"
       ],
       [
        "2ef1b1cf7184a7ff",
@@ -25679,7 +25793,7 @@
      ],
      "pos": [
       [
-       0
+       1
       ],
       [
        2
@@ -25690,12 +25804,12 @@
       ],
       [
        2,
-       0
+       1
       ]
      ],
      "kinds": [
       [
-       "?"
+       "choose 1"
       ],
       [
        "?"
@@ -25727,42 +25841,42 @@
      ]
     },
     "B": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
-       "5972ad7ffb322948"
+       "9bd3339daa8c9669"
       ],
       [
-       "63e27a4b52180838"
+       "8fd14b041b68d597"
       ],
       [
        "fb1d08bf74946f9d",
        "8a0c2172cce3b4b6"
       ],
       [
-       "f5df38cf3ace7a98",
+       "61964b9de9d34264",
        "bf6497493a7b5c6f"
       ]
      ],
      "pos": [
       [
-       1
+       2
       ],
       [
-       1
-      ],
-      [
-       1,
-       1
+       0
       ],
       [
        1,
+       1
+      ],
+      [
+       0,
        0
       ]
      ],
      "kinds": [
       [
-       "?"
+       "choose 1"
       ],
       [
        "?"
@@ -25850,13 +25964,13 @@
        "be6b72026d7f372f"
       ],
       [
+       "91131707e5d11f9d"
+      ],
+      [
        "446e195eaf413358"
       ],
       [
-       "2742e9323072feef"
-      ],
-      [
-       "d2e912eae28ada85"
+       "ac2350ac455ff285"
       ]
      ],
      "pos": [
@@ -25910,10 +26024,10 @@
        16
       ],
       [
-       17
+       16
       ],
       [
-       8
+       12
       ]
      ]
     },
@@ -25929,13 +26043,13 @@
        "6649296222489de5"
       ],
       [
-       "d98733734f503aeb"
+       "b582bb2c76b2a1b3"
       ],
       [
-       "a99c22743fc8f8cf"
+       "2742e9323072feef"
       ],
       [
-       "0456ac6bccf5ad0e"
+       "1e7296aa7723e0f8"
       ]
      ],
      "pos": [
@@ -25989,10 +26103,10 @@
        15
       ],
       [
-       18
+       17
       ],
       [
-       9
+       11
       ]
      ]
     }
@@ -26083,7 +26197,7 @@
      ],
      "sizes": [
       [
-       8
+       0
       ],
       [
        8
@@ -26101,7 +26215,7 @@
      "pages": 2,
      "cards": [
       [
-       "5dd41a3d48205b48"
+       "f35c313182612712"
       ],
       [
        "91c2c0cd8e56849f"
@@ -26146,7 +26260,7 @@
      ],
      "sizes": [
       [
-       9
+       0
       ],
       [
        8
@@ -26202,7 +26316,7 @@
      "pages": 2,
      "cards": [
       [
-       "5a5ed5b42fa03310"
+       "cdf4b23708904bef"
       ],
       [
        "b4d5ce3d0440f554",
@@ -26210,7 +26324,7 @@
       ],
       [
        "7ded676d51c6918d",
-       "44d7db089d639aca"
+       "359e0ec757f29bdb"
       ],
       [
        "65e2851c276b6c4e",
@@ -26219,7 +26333,7 @@
      ],
      "pos": [
       [
-       0
+       1
       ],
       [
        0,
@@ -26273,14 +26387,14 @@
      "pages": 2,
      "cards": [
       [
-       "504b8299d40b723f"
+       "abe592414282c80b"
       ],
       [
        "cb106f8c74c472ef",
        "7bf247488571f6b5"
       ],
       [
-       "e980e20d6426d3d5",
+       "5ae0f78ef7256252",
        "3825ca777380322f"
       ],
       [
@@ -26408,7 +26522,7 @@
       ],
       [
        "b52684b050657403",
-       "1bb2d1ff4c1d13d0"
+       "44dbd43154d05c64"
       ],
       [
        "7e5049aa507864ae",
@@ -26511,14 +26625,14 @@
       ],
       [
        "a032c58667990700",
-       "4ce9522c215acf6a"
+       "6912bcbe943a967a"
       ],
       [
        "b0c66ab7924418eb",
        "4e94b5d9243933be"
       ],
       [
-       "5975cfe562c1744f",
+       "7c0acac2d3fef90a",
        "03e9c1de257e5fea"
       ]
      ],
@@ -26543,7 +26657,7 @@
        0
       ],
       [
-       0,
+       2,
        1
       ]
      ],
@@ -26660,8 +26774,8 @@
        "c5a422759bd39419"
       ],
       [
-       "47436350dec1f7af",
-       "cb3f764645e45377"
+       "396ae9c66d5b30aa",
+       "92049556c2550e9e"
       ],
       [
        "89abe1b9f8af7394",
@@ -26676,7 +26790,7 @@
        "d908ea480081eb30"
       ],
       [
-       "92282b5463b91fcf",
+       "7b1f39d508264a6f",
        "0b79214299238d30"
       ]
      ],
@@ -26763,12 +26877,12 @@
      "pages": 2,
      "cards": [
       [
-       "7d2f0a348ec53caf",
+       "f9269a473dadcad6",
        "b181b7dbc6069442"
       ],
       [
        "5a4c42f44eb7ee00",
-       "3335c532352d83c4"
+       "4d72438708653192"
       ],
       [
        "51ed3e9c1fb82226",
@@ -26776,15 +26890,15 @@
       ],
       [
        "b50f96f560432893",
-       "29552ba4f58fd800"
+       "fe7e1a0918557150"
       ],
       [
        "7456897c144f905f",
-       "1d6b0ffb4b46cdf1"
+       "d9ea9a5a2a263801"
       ],
       [
        "3abc8031839b162e",
-       "99dcbe95f4211c93"
+       "551b0f204f687b0e"
       ]
      ],
      "pos": [
@@ -26810,7 +26924,7 @@
       ],
       [
        2,
-       0
+       2
       ]
      ],
      "kinds": [
@@ -26995,7 +27109,7 @@
        "31d11d670ed78410"
       ],
       [
-       "70af99fb3f83de25",
+       "287867322cbb0f28",
        "257698bd9362a255"
       ]
      ],
@@ -27118,15 +27232,15 @@
        "bf344d3f1109f746"
       ],
       [
-       "2691a8eda8013676",
-       "348f9ca0edfb54f8"
+       "81aed066ea8d043a",
+       "63d85702242f257c"
       ],
       [
-       "5d19383d4d065c69",
+       "d3f522aef4b4364c",
        "965d855fbf270f41"
       ],
       [
-       "50d4bbb64fb15e02",
+       "5ed1ac0418aee7dc",
        "9611aaeb5fe5a8b1"
       ],
       [
@@ -27225,12 +27339,12 @@
        "925441e5a2bf6b0c"
       ],
       [
-       "b91354b6dacbc3e2",
+       "1d06a2af723d190d",
        "f0b4cfea6b9f66f8"
       ],
       [
        "adff9f4165516dd6",
-       "6e7c1a3f95bf3a49"
+       "4b2d5049b344d50e"
       ],
       [
        "69f87d02f01bff0f",
@@ -27355,11 +27469,11 @@
    ],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
-       "66622029f207612a",
-       "5fe09f5f8d1f0289"
+       "7efb27db7f3b40e5",
+       "bf8b7a37f4c47728"
       ],
       [
        "a241baf9c7266168",
@@ -27414,7 +27528,7 @@
      ]
     },
     "B": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "e7ee9a40271bde28",
@@ -27471,6 +27585,34 @@
        0
       ]
      ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-778",
+    "level": 2,
+    "taskA": "linjen",
+    "taskB": "repet",
+    "points": [
+     {
+      "id": "balans",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hoppa",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "stopp",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Rör dig på banan, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)"
     }
    }
   },
@@ -27574,7 +27716,7 @@
       ],
       [
        "5166e0280e684f2d",
-       "1b29866d9af4c82d"
+       "b11dc2365256d12f"
       ],
       [
        "0a872b94209223fa",
@@ -27686,11 +27828,11 @@
       ],
       [
        "81580aa7a7a4d935",
-       "a49480af8f7b473e"
+       "ad37685a5f56f886"
       ],
       [
        "ba6f9f41fe9ce13f",
-       "15e90919deb7d7e9"
+       "446c4339a4e5ce5a"
       ],
       [
        "3103a181c106d507",
@@ -27712,7 +27854,7 @@
       ],
       [
        1,
-       0
+       1
       ],
       [
        1,
@@ -27721,8 +27863,8 @@
      ],
      "kinds": [
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
        "choose 1",
@@ -27733,8 +27875,8 @@
        "choose 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
        "choose 1",
@@ -27768,7 +27910,7 @@
      "pages": 2,
      "cards": [
       [
-       "c1bf550ea6b38fed",
+       "ef6d48ec94afe69a",
        "a5b04d354571f5c5"
       ],
       [
@@ -27780,17 +27922,17 @@
        "5f75d94a528723a0"
       ],
       [
-       "ded040a0b556922d",
+       "de7c1506472c25a6",
        "087cadd8071f1ae9"
       ],
       [
        "3f966387e9023998",
-       "dead2295a5bc7afe"
+       "04f5f30eea422d36"
       ]
      ],
      "pos": [
       [
-       1,
+       0,
        0
       ],
       [
@@ -27812,8 +27954,8 @@
      ],
      "kinds": [
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
        "choose 1",
@@ -27824,8 +27966,8 @@
        "choose 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "own · 1",
+       "own · 1"
       ],
       [
        "choose 1",
@@ -27854,6 +27996,34 @@
        0
       ]
      ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "K-808",
+    "level": 2,
+    "taskA": "fara",
+    "taskB": "brand",
+    "points": [
+     {
+      "id": "nummer",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "adress",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vuxen",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Prata om att vara trygg, läraren tittar och lyssnar och antecknar i sin egen guide ({n} saker att titta efter)"
     }
    }
   },

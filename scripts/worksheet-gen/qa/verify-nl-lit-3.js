@@ -12,6 +12,8 @@
  *                from the rule (stem, stem + t, past tense, plural, diminutive, sound group, order of the alphabet, quotation marks,
  *                inversion …), one question never has two answers, the teacher page has a key, a dictated word is never printed;
  *                copies 1-5 differ; copies 1 and 2 share no answer order
+ *   3b classes  (native review, 2026-12-22) an answer readable elsewhere on the sheet or in the rule box; the levels or the copies with
+ *                the same sentences; key punctuation; wij, zij, mij, jou without stress; de and het before a noun of the banks
  *   4 tells      the place of the right option over all copies, the right option the only longest or only shortest one
  *   5 render     levels 1-3 x copies 1-5 through the print pipeline: lints, the type's verify, text cut off
  *   6 poisons    every check fed a broken page must fail; a clean page must pass
@@ -81,6 +83,7 @@ const SAMEQ = new Map();
 const CTX = new Set(['G3-103 gat', 'G3-112 gat', 'G3-443 effect', 'G3-829 tekstvraag', 'G3-934 voorzetsels', 'G3-454 onzin', 'G3-442 trapeigen', 'G3-781 typfout', 'G3-671 alinea', 'G3-671 sleutel', 'G3-672 kopje', 'G3-676 genre', 'G3-676 pastbij', 'G3-679 gevoel', 'G3-941 hoofdpersoon', 'G3-941 figuur', 'G3-697 boog', 'G3-685 vergelijking', 'G3-688 gevoel', 'G3-674 bron', 'G3-469 zoekwoorden', 'G3-469 pagina', 'G3-468 geloof', 'G3-758 strip', 'G3-439 turf', 'G3-439 enquete', 'G3-439 reken', 'G3-692 ik', 'G3-263 bedoeld', 'G3-700 controle', 'G3-703 verbind', 'G3-457 brief', 'G3-694 burger', 'G3-694 sterkst', 'G3-705 voorwerp', 'G3-705 beschrijf', 'G3-705 raad', 'G3-705 bericht', 'G3-705 verbeter']);
 let ruled = 0;
 function keyCheck(where, id, calc, key, o, $it, $) {
+  key = key.replace(/^(Vraag|Bevel)(:|, (?=bijvoorbeeld)) ?/, '');
   const i0 = calc.indexOf(':'), k = i0 < 0 ? calc : calc.slice(0, i0), a = i0 < 0 ? '' : calc.slice(i0 + 1), others = o.filter((x) => x !== key), bad = (m) => ok(false, `${where}: ${k} « ${a} » key « ${key} »: ${m}`);
   const is = (want) => { ruled++; return want === undefined || want === null || Number.isNaN(want) ? bad('the gate finds nothing') : String(want) === String(key) ? pass++ : bad(`the gate finds ${want}`); };
   if (k !== 'kolom' && !CTX.has(id + ' ' + k)) { const q = id + '|' + calc; if (!SAMEQ.has(q)) { if (!sink) SAMEQ.set(q, key); } else ok(SAMEQ.get(q) === key, `${where}: ${k} « ${a} » has two answers: ${SAMEQ.get(q)} / ${key}: the gate finds the first`); }
@@ -141,7 +144,43 @@ const up = (s) => s.charAt(0).toUpperCase() + s.slice(1), LASTT = (s) => s.repla
 const FORBID = /\b(coca-cola|lego|disney|youtube|tiktok|playmobil|pokémon|nintendo|hema|albert heijn|kut|verdomme|god)\b/i;
 /** each question once more in other words, or the same question about the two halves of a page */
 const TWICE = /^(waarom|zin|kolom|onzin|soort|gat|alinea|bewijs|vorm|controle|verschil|toptip|verbeter|gevoel|uitleg|sleutel)/;
-function checkPage(id, lv, v, html, extra, T) {
+/** (a) kinds whose answer may stand on the sheet: a label from the rule or the title, a word looked up in the text, the schedule or the bank
+ *  above, the given word itself. Every other answer, written or chosen, may stand in its own card only */
+const SEEN = { ...Object.fromEntries('101 klankgroep;105 schema;106 proef;107 schema;110 klemtoon;113 oudnieuw;113 verbind;444 kaart;444 soort;668 fout;443 zinsoort;971 verbind;829 signaal;829 signaalwoord;829 tekstvraag;829 kolom;654 tijd;654 gat;112 gat;659 zinsdeel;661 vervang;536 past;984 iglijk;450 voor;450 achter;530 woordsoort;530 soort;657 danals;934 voorzetsel;934 waarwanneer;658 gevoel;658 lidwoord;658 gevoelzin;658 gat;454 onzinvraag;454 onzinwaarom;449 dehet;665 opzoeken;665 opzoekvorm;986 fries;986 engels;262 waarhoor;262 klopt;707 praatschrijf;977 tijdwoord;664 hoe;439 enquete;439 tip'.split(';').map((k) => ['G3-' + k, 1])) };
+const READING = new Set('781 459 670 671 973 672 465 676 981 780 502 678 679 941 697 574 980 978 979 685 983 686 684 688 689 674 469 763 468 673 975 758 266 976 696 693 691 692 698 700 701 704 703 457 694 683 681 682 705 974 675 677 690 695 699 702 263 458 982'.split(' ').map((n) => 'G3-' + n));
+const rx = (w) => new RegExp('(?<![\\p{L}])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\p{L}])', 'iu');
+function leak(where, id, $) {
+  if (READING.has(id)) return; const title = norm((STR[id] || {}).title);
+  $('[data-c3-item]').each((i, e) => {
+    const kind = ($(e).attr('data-nl-calc') || '').split(':')[0], key = norm($(e).attr('data-c3-key')).replace(/^(de|het|een|ik) /, ''); if (SEEN[id + ' ' + kind] || key.length < 3 || /^[\d m]+$/.test(key) || /^bijvoorbeeld/.test(key)) return;
+    const c = $.root().clone(); c.find('style').remove(); const me = c.find('[data-c3-item]').eq(i), card = me.closest('.l2-card'); (card.length ? card : me.parent()).replaceWith(' '); c.find('[data-c3-opt]').remove(); c.find('*').append(' ');
+    ok(!rx(key).test(title + ' ' + norm(c.text())), `${where}: the answer « ${key} » (${kind}) is readable elsewhere on the sheet`);
+  });
+}
+/** the letter in front of an answer = the letter in front of the item on the sheet; an exercise begins at a) and leaves no letter out */
+function letters(where, x) { const m = /Antwoorden (.*)$/.exec(x); if (!m) return; for (const s of m[1].split(/Opdracht \d+: /).slice(1)) { const l = [...s.split(/ Let op | Tip /)[0].matchAll(/(?:^| · )([a-l])\) /g)].map((q) => q[1]); if (/ · [b-l]\) |^[a-l]\) /.test(s)) ok(/^a\) /.test(s) && l.every((c, i) => c === 'abcdefghijkl'[i]), `${where}: the answers do not begin at a) or leave a letter out: ${s.slice(0, 60)}`); } }
+function rowLetters(where, $, keys) {
+  const isNum = (e) => /^[a-l]$/.test($(e).text()) && /width:14px/.test($(e).attr('style') || ''), page = {}; let cur = '', sec = null;
+  for (const e of $('.n3-sec *').toArray()) { const s = $(e).closest('.n3-sec')[0]; if (s !== sec) { sec = s; cur = ''; } if (isNum(e)) cur = $(e).text(); const l = $(e).attr('data-c3-item'); if (l !== undefined) { const n = $(e).find('span').toArray().find(isNum); page[l] = n ? $(n).text() : cur; } }
+  for (const [l, k, r] of keys || []) ok(!page[l] || page[l] === String(r || '').replace(/[^a-l]/g, ''), `${where}: the key says ${r || 'no letter'}, the sheet ${page[l]}: ${k.slice(0, 40)}`);
+}
+/** (f) wij, zij, mij, jou are for contrast and rows of verb forms; everywhere else we, ze, me, je */
+/** 105-108 rows of verb forms, 661 the pronouns themselves, 696 je and u */
+const STRESS = [/^G3-(105|106|107|108|661|696)$/], FREE = [/(ik|jij|jullie|gisteren\)|…|→|·|\/|,|of|en|dan|als|maar|zeggen|zo staan|die|nu|is|Kies|zeggen:|proef:) ?(wij|zij|mij|jou)\b/i, /\b(voor|met|tegen|op|van|bij|naar|aan|in|om|over) (mij|jou)\b/i, /\b(wij|zij) (\(|en|of|\/|·|→|,)/i, /zeggen wij nu/, /help ik jou/, /wij s staat/, /Mij helpen/];
+function stressed(where, id, t) { if (STRESS[0].test(id)) return; for (const m of t.matchAll(/.{0,16}(?<![\p{L}])([WwZz]ij|[Mm]ij|[Jj]ou)(?![\p{L}]).{0,9}/gu)) ok(FREE.some((r) => r.test(m[0])), `${where}: stressed without a reason: « ${m[0]} »`); }
+/** (g) nouns with their article, from the banks of this batch */
+const LIDW = (() => { const T = require(path.join(WG, 'data', 'literacy', 'nl-lit-3-taal.js')), S = require(path.join(WG, 'data', 'literacy', 'nl-lit-3-spel.js')), m = new Map(); for (const [a, n] of [...S.BIJV.woord, ...T.GEVOEL.w, ...T.WOORDENBOEK.blz.flat().map(([w, a]) => [a, w]), ['de', 'letter'], ['het', 'woord'], ['de', 'zin'], ['het', 'verhaal'], ['de', 'tekst'], ['het', 'werkwoord'], ['het', 'kind'], ['het', 'gedicht'], ['de', 'vraag'], ['het', 'antwoord'], ['het', 'boek'], ['de', 'brief'], ['het', 'kopje'], ['de', 'alinea'], ['het', 'schema'], ['de', 'kaart'], ['het', 'weiland'], ['de', 'sloot'], ['het', 'wad'], ['de', 'molen'], ['het', 'kasteel']]) if (a === 'de' || a === 'het') { if (m.has(n) && m.get(n) !== a) m.set(n, ''); else m.set(n, a); } return m; })();
+function article(where, t) { t = t.replace(/het spijt/gi, ''); for (const m of t.matchAll(/(?<![\p{L}])(de|het|dit|dat|deze|die|welk|welke|elk|elke|ieder|iedere|ons|onze) (\p{Ll}{3,})(?![\p{L}])/giu)) { const a = LIDW.get(m[2]), w = m[1].toLowerCase(), h = /^(het|dit|dat|welk|elk|ieder|ons)$/.test(w); if (a) ok(h === (a === 'het') || /^(dat|die|het)$/.test(w) && STACK.test(m[2]), `${where}: article « ${m[0]} »`); } }
+const STACK = /^(raad|slot|bank|bloem|slang)$/;
+/** (d) what the page asks, for the comparison of levels and copies: the question with its text and its options */
+const asks = ($) => new Set($('[data-c3-item]').map((i, e) => `${$(e).attr('data-nl-calc')}|${norm($(e).text())}|${$(e).attr('data-c3-key') || ''}`).get());
+const share = (a, b) => (a.size < 4 || b.size < 4 ? 0 : [...a].filter((x) => b.has(x)).length / Math.min(a.size, b.size));
+/** labels and fixed lists: the same question about another text */
+const LEVELOK = new Set(['G3-671', 'G3-439', 'G3-700', 'G3-673', 'G3-574', 'G3-694', 'G3-695']), COPYOK = new Set(['G3-671', 'G3-439', 'G3-459', 'G3-684', 'G3-829', 'G3-701', 'G3-704', 'G3-457', 'G3-694', 'G3-705', 'G3-266']);
+function sameLevels(id, A) { for (let v = 1; v <= 5; v++) for (const [a, b] of [[1, 2], [2, 3], [1, 3]]) if (A[a + '/' + v] && A[b + '/' + v] && !LEVELOK.has(id)) ok(share(A[a + '/' + v], A[b + '/' + v]) <= 0.5, `${id} v${v}: levels ${a} and ${b} ask the same`); for (const l of [1, 2, 3]) for (let v = 1; v < 5; v++) for (let w = v + 1; w <= 5; w++) if (A[l + '/' + v] && A[l + '/' + w] && !COPYOK.has(id)) ok(share(A[l + '/' + v], A[l + '/' + w]) <= (w === 2 ? 0.5 : 0.85), `${id} L${l}: copies ${v} and ${w} ask the same`); }
+/** (c) on the five copies a class gets: the right option the only longest one in at most six of ten */
+function longest(L) { for (const [k, [a, n]] of Object.entries(L)) if (n >= 5) ok(a / n <= 0.6, `${k}: the right option is the only longest one in ${a} of ${n} on the five copies`); }
+function checkPage(id, lv, v, html, extra, T, metaKeys) {
   const where = `${id} L${lv} v${v}`, $ = cheerio.load(html, null, false), root = $('[data-dk]').first(); ok(root.length && /-g5-/.test(root.attr('data-dk')), `${where}: no Dutch page root`);
   ok(!$('[data-s1-slot]').length, `${where}: an open picture slot`);
   const vis = $.root().clone(); vis.find('style').remove(); vis.find('*').append(' '); const face = norm(vis.text());
@@ -158,12 +197,15 @@ function checkPage(id, lv, v, html, extra, T) {
     if (o.length && !$it.attr('data-c3-multi')) {
       ok(right.length === 1, `${where}: ${right.length} right options (${calc})`); ok(new Set(o.map((x) => x.toLowerCase())).size === o.length || /hoofdletter|aanhaling|foutloos/.test(calc), `${where}: an option twice: ${o.join(' | ')}`); ok(right.attr('data-c3-opt') === key || key.startsWith(right.attr('data-c3-opt')), `${where}: the key ${key} is not the right option`);
       order.push(o.indexOf(right.attr('data-c3-opt')));
-      if (T && o.length > 1) { const f = `${id}|${lv}|${calc.split(':')[0]}|${o.length}`, r = right.attr('data-c3-opt') || '', p = (T.pos[f] = T.pos[f] || Array(o.length).fill(0)); p[o.indexOf(r)]++; const q = (T.len[f] = T.len[f] || [0, 0, 0]); q[1]++; if (o.every((x) => x === r || x.length < r.length - 2)) q[0]++; if (o.every((x) => x === r || x.length > r.length + 2)) q[2]++; }
+      if (T && o.length > 1) { const f = `${id}|${lv}|${calc.split(':')[0]}|${o.length}`, r = right.attr('data-c3-opt') || '', p = (T.pos[f] = T.pos[f] || Array(o.length).fill(0)); p[o.indexOf(r)]++; const q = (T.len[f] = T.len[f] || [0, 0, 0]); if (v <= 5 && T.vijf) { const y = (T.vijf[f] = T.vijf[f] || [0, 0]); y[1]++; if (o.every((x) => x === r || x.length < r.length - 2)) y[0]++; } q[1]++; if (o.every((x) => x === r || x.length < r.length - 2)) q[0]++; if (o.every((x) => x === r || x.length > r.length + 2)) q[2]++; }
     } else if ($it.attr('data-c3-multi')) { ok(right.length >= 1 && right.length < o.length, `${where}: ${right.length} of ${o.length} right (${calc})`); order.push('m' + key); } else if (/^\S{1,2}$/.test(key)) order.push(key);
     const s = calc + '|' + o.slice().sort().join('|'); ok(!sig.has(s) || TWICE.test(calc), `${where}: the same item twice (${calc})`); sig.add(s);
     keyCheck(where, id, calc, key, o, $it, $);
   });
   const xt = (extra || []).map((p) => p.bodyHtml).join('\n'), $x = cheerio.load(xt, null, false); $x('style').remove(); $x('*').append(' '); const x = norm($x.root().text()); ok(x.length > 80, `${where}: no teacher page`);
+  letters(where, x); rowLetters(where, $, metaKeys); leak(where, id, $); stressed(where, id, face); stressed(where + ' teacher', id, x); article(where, face); article(where + ' teacher', x);
+  ok(!/(?<!\p{L})Ij\p{L}/u.test(face + x), `${where}: Ij must be IJ: ${(/Ij\p{L}+/u.exec(face + x) || [''])[0]}`);
+  ok(!/[\p{L}\d][.?!][.,;:](?=\s|$)/u.test(x.replace(/\.\.\./g, '')), `${where}: two marks after each other in the key: ${(/.{0,24}[\p{L}\d][.?!][.,;:](?=\s|$)/u.exec(x) || [''])[0]}`); ok(!/[\p{L}\d][.?!][.,;:](?=\s|$)/u.test(face), `${where}: two marks after each other on the sheet`);
   if (keys.length) ok(/Antwoorden/.test(x), `${where}: teacher page without the key`);
   ok(!/undefined|NaN|\[object|\{[A-Za-z]+[=}]|\*\*|__/.test(x), `${where}: broken text on the teacher page`); ok(!FORBID.test(x), `${where}: forbidden word on the teacher page`);
   lexicon(where + ' teacher', [x], id);
@@ -182,13 +224,16 @@ function tells(T) {
 
 (async () => {
   registry(); console.log(`registry: ${IDS.length} types, ${fails} faults`);
-  const T = { pos: {}, len: {} }; let built = 0;
+  for (const id of IDS) if (STR[id] && types[id]) { const s = STR[id]; stressed(id + ' strings', id, [s.title, ...[1, 2, 3].map((l) => withLevelInstruction(resolveStrings(id, 'nl', types[id]), id, l, 'nl').instruction), (types[id].skillSentence || {}).nl.full].join(' ')); }
+  const T = { pos: {}, len: {}, vijf: {} }; let built = 0, A = {}, last = '';
   for (const id of IDS) if (types[id]) for (const lv of [1, 2, 3]) {
+    if (last !== id) { if (last) sameLevels(last, A); A = {}; last = id; }
     const copies = new Set(), ord = [];
-    for (let v = 1; v <= SEEDS; v++) { let r; try { r = build(id, lv, v); } catch (e) { ok(false, `${id} L${lv} v${v}: ${e.message}`); continue; } built++; const c = checkPage(id, lv, v, r.bodyHtml, r.extraPages, T); if (v <= 5) copies.add(r.bodyHtml.replace(/<style>[^]*?<\/style>/, '')); if (v <= 2) ord.push(c.order.join(' ')); }
+    for (let v = 1; v <= SEEDS; v++) { let r; try { r = build(id, lv, v); } catch (e) { ok(false, `${id} L${lv} v${v}: ${e.message}`); continue; } built++; const c = checkPage(id, lv, v, r.bodyHtml, r.extraPages, T, r.meta.keys); if (v <= 5) A[lv + '/' + v] = asks(cheerio.load(r.bodyHtml, null, false)); if (v <= 5) copies.add(r.bodyHtml.replace(/<style>[^]*?<\/style>/, '')); if (v <= 2) ord.push(c.order.join(' ')); }
     if (SEEDS >= 5) ok(copies.size === 5, `${id} L${lv}: only ${copies.size} of five copies differ`);
     if (ord.length === 2 && new Set(ord[0].split(' ')).size > 1 && ord[0].split(' ').length >= 3) ok(ord[0] !== ord[1], `${id} L${lv}: copies 1 and 2 share the answer order ${ord[0]}`);
   }
+  if (last) sameLevels(last, A); if (SEEDS >= 5) longest(T.vijf);
   tells(T); console.log(`pages: ${built} built, ${pass} checks, ${ruled} answers worked out by the gate, ${SAMEQ.size} questions with one answer each, ${fails} faults`);
   if (WORDS) { fs.writeFileSync(WORDS, JSON.stringify([...USED].sort((a, b) => a[0].localeCompare(b[0], 'nl')).map(([w, s]) => [w, [...s]]))); console.log(`${USED.size} words written`); }
 
@@ -214,6 +259,15 @@ function tells(T) {
     Pz('a dictated word on the sheet', 'G3-110', lvOf('G3-110', '[data-nl-calc^="dictee:"]'), ($) => { const w = it($, 'dictee').attr('data-c3-key'); $('[data-dk]').append(`<span> ${w} </span>`); }, /dictated and printed/); Pz('a dictated sentence on the sheet', 'G3-103', lvOf('G3-103', '[data-nl-calc^="dicteezin:"]'), ($) => { const w = it($, 'dicteezin').attr('data-c3-key'); $('[data-dk]').append(`<span> ${w} </span>`); }, /dictated and printed/);
     Pz('broken text', F, 1, ($) => { $('[data-dk]').append('<span>undefined</span>'); }, /broken text/); Pz('a forbidden word', F, 1, ($) => { $('[data-dk]').append('<span> lego </span>'); }, /forbidden/); Pz('low opening quotation marks', F, 1, ($) => { $('[data-dk]').append('<span> „Ja” </span>'); }, /quotation mark/); Pz('an item twice', 'G3-104', lvOf('G3-104', '[data-nl-calc^="ikvorm:"]'), ($) => { it($, 'ikvorm', 1).attr('data-nl-calc', it($, 'ikvorm').attr('data-nl-calc')); }, /same item twice/); Pz('an item without a question', F, 1, ($) => { $('[data-c3-item]').first().removeAttr('data-nl-calc'); }, /without its question/); Pz('an item without a key', F, 1, ($) => { $('[data-c3-item]').first().attr('data-c3-key', ''); }, /without a key/);
     Pz('no teacher page', F, 1, () => [{ bodyHtml: '' }], /no teacher page/); Pz('a teacher page without key', F, 1, () => [{ bodyHtml: '<p>' + 'Het kind schrijft een tekst. '.repeat(5) + '</p>' }], /without the key/); Pz('an open slot', F, 1, ($) => { $('[data-dk]').append('<div data-s1-slot="x"></div>'); }, /slot/);
+    const put = (t) => ($) => { $('[data-dk]').append('<span> ' + t + ' </span>'); };
+    Pz('an answer in another box', 'G3-104', 1, ($) => put(it($, 'ikvorm').attr('data-c3-key'))($), /readable elsewhere/); Pz('a tested word in the rule box', 'G3-117', lvOf('G3-117', '[data-nl-calc^="meervoud:"]'), ($) => { $('[data-dk]').children().not('style').first().append('<span> ' + it($, 'meervoud').attr('data-c3-key') + ' </span>'); }, /readable elsewhere/);
+    Pz('wij without stress', F, 1, put('Morgen gaan wij zwemmen.'), /stressed/); Pz('mij without stress', F, 1, put('Oma gaf mij een appel.'), /stressed/); Pz('zij without stress', F, 1, put('Gisteren had zij koorts.'), /stressed/); Pz('de woord', F, 1, put('Schrijf de woord op.'), /article/); Pz('welk zin', F, 1, put('Uit welk zin komt het?'), /article/);
+    Pz('Ij with one capital', F, 1, () => [{ bodyHtml: build(F, 1, 1).extraPages.map((p) => p.bodyHtml).join('') + '<p>Ijsbaan</p>' }], /Ij must be IJ/);
+    Pz('two marks in a key', F, 1, () => [{ bodyHtml: build(F, 1, 1).extraPages.map((p) => p.bodyHtml).join('') + '<p>a) De kat slaapt., b) ja</p>' }], /two marks/); Pz('a question mark and a comma', F, 1, () => [{ bodyHtml: build(F, 1, 1).extraPages.map((p) => p.bodyHtml).join('') + '<p>a) Wie komt er?, b) ja</p>' }], /two marks/);
+    Pz('answer letters one place off', 'G3-104', 1, () => build('G3-104', 1, 1).extraPages.map((p) => ({ bodyHtml: p.bodyHtml.replace('a) ', '') })), /do not begin at a/);
+    judge('a key with the letter of the next row', () => { const r = build('G3-695', 2, 1), $ = cheerio.load(r.bodyHtml, null, false); rowLetters('x', $, r.meta.keys.map(([l, k, c]) => [l, k, c && String.fromCharCode(c.charCodeAt(0) + 1)])); }, /the key says b/);
+    const vier = new Set(['a', 'b', 'c', 'd']), vijf = new Set(['e', 'f', 'g', 'h']); judge('two levels with the same sentences', () => sameLevels('x', { '1/1': vier, '2/1': vier }), /levels 1 and 2/); judge('two copies with the same sentences', () => sameLevels('x', { '1/1': vier, '1/2': vier }), /copies 1 and 2/); judge('other sentences', () => sameLevels('x', { '1/1': vier, '2/1': vijf, '1/2': vijf }), null);
+    judge('the right option always the longest', () => longest({ x: [4, 5] }), /only longest one in 4 of 5/); judge('the right option not the longest', () => longest({ x: [3, 5] }), null);
     judge('tell of place', () => tells({ pos: { 'x|1|a|3': [900, 50, 50] }, len: {} }), /tell of place/); judge('tell of length', () => tells({ pos: {}, len: { 'x|1|a|3': [800, 1000, 0] } }), /only longest/); judge('tell of shortness', () => tells({ pos: {}, len: { 'x|1|a|3': [0, 1000, 800] } }), /only shortest/); judge('no tell', () => tells({ pos: { 'x|1|a|3': [340, 330, 330] }, len: { 'x|1|a|3': [300, 1000, 300] } }), null);
   }
 

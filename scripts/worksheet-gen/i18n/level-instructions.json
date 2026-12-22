@@ -10290,12 +10290,12 @@
       "fr": "Trouve la durée sur la ligne du temps."
     },
     "2": {
-      "fr": "Calcule la durée entre deux horloges."
+      "fr": "Calcule la durée entre deux heures."
     },
     "3": {
       "en": "Write the time in words under each clock. Write how many hours and minutes it takes from the start to the end. Then circle the unit that fits best: seconds, minutes or hours.",
       "sv": "Skriv klockslaget med ord under varje klocka. Skriv hur många timmar och minuter det tar från start till slut. Ringa sedan in den enhet som passar bäst: sekunder, minuter eller timmar.",
-      "fr": "Trouve l’heure de fin ou la durée."
+      "fr": "Compare des durées, puis calcule une durée."
     }
   },
   "G3-632": {
@@ -10493,7 +10493,7 @@
     "1": {
       "en": "Read the lengths of the roads on the town map and add them. Fill up to 1 km. Remember: 1 km = 1000 m. Below, match each distance to the right card.",
       "de": "Lies die Längen der Wege auf dem Ortsplan ab und rechne. Ergänze bis 1 km. Denke daran: 1 km = 1000 m. Verbinde unten jede Strecke mit der passenden Karte.",
-      "fr": "Écris en mètres et trouve un repère."
+      "fr": "Écris en mètres, puis compare avec 1 km."
     },
     "2": {
       "en": "Read the lengths of the roads on the town map and add them. Fill up to 1 km. Remember: 1 km = 1000 m. Below, match each distance to the right card.",
@@ -11811,7 +11811,7 @@
       "de": "Schreibe jede Wortgruppe in fünf Schritten ab: lesen, merken, abdecken, aufschreiben, vergleichen. Findest du einen Fehler, streiche das Wort durch und schreibe es richtig daneben. Hake jede Wortgruppe ab, die ohne Fehler ist. Zähle zum Schluss.",
       "fr": "Copie tout le texte et compte tes regards.",
       "nl": "Lees, onthoud, dek af, schrijf en kijk na. Doe dat bij elk groepje woorden.",
-      "no": "Husk hele linja, og skriv den på en gang."
+      "no": "Husk hele linja, og skriv den på én gang."
     },
     "3": {
       "en": "Copy each sentence in joined handwriting in five steps: read, remember, cover, write, compare. If you find a mistake, cross the word out and write it correctly next to it. Tick every sentence without a mistake. Count at the end.",
@@ -12011,7 +12011,7 @@
       "de": "Lest den Text im Lesetandem nach den vier Regeln. Die bunten Silben helfen beim Lesen. Tragt nach jedem Durchgang ein, wie viele Wörter das Lesekind in einer Minute geschafft hat.",
       "fr": "Lis pendant une minute et compte tes mots.",
       "nl": "Lees de tekst met je maatje. De een leest, de ander wijst mee en helpt.",
-      "no": "Les annenhver linje med en venn."
+      "no": "Les to linjer hver, og bytt."
     },
     "2": {
       "en": "Read the text as a reading tandem by the four rules. After each round, write down how many words the reader read in one minute and circle a face.",
@@ -13642,17 +13642,17 @@
     "1": {
       "en": "Color each island in the color that fits you: green, yellow or red. Write down what you are proud of and what you enjoyed most.",
       "de": "Male jede Insel in der Farbe an, die zu dir passt: grün, gelb oder rot. Schreibe auf, worauf du stolz bist und was dir am meisten Spaß gemacht hat.",
-      "nl": "Kleur elk eiland en schrijf op waar je trots op bent."
+      "nl": "Kleur het rondje bij elke zin en schrijf op waar je trots op bent."
     },
     "2": {
       "en": "Color each island in the color that fits you. Then finish the sentence starters.",
       "de": "Male jede Insel in der Farbe an, die zu dir passt. Schreibe dann zu den Satzanfängen.",
-      "nl": "Kleur elk eiland en maak de zinnen over dit jaar af."
+      "nl": "Kleur het rondje bij elke zin en maak de zinnen over dit jaar af."
     },
     "3": {
       "en": "Color each island in the matching color and finish the sentence starters. Write a tip for the children in the new third grade.",
       "de": "Male jede Insel in der passenden Farbe an und schreibe zu den Satzanfängen. Schreibe einen Tipp für die Kinder der neuen 3. Klasse.",
-      "nl": "Kleur elk eiland, geef een tip en kies wat je nog oefent."
+      "nl": "Kleur het rondje bij elke zin, geef een tip en kies wat je nog oefent."
     }
   },
   "G3-691": {
@@ -13676,7 +13676,7 @@
     "1": {
       "en": "Read the you-message in each scene. Turn it into an I-message: write a feeling word on the line, and in the boxes the letter and the number of the matching sentence parts.",
       "de": "Lies die Du-Botschaft in jeder Szene. Mach daraus eine Ich-Botschaft: Schreibe ein Gefühlswort auf die Linie und in die Kästchen den Buchstaben und die Zahl der passenden Bausteine.",
-      "nl": "Zoek de ik-boodschap en schrijf er zelf twee af."
+      "nl": "Zoek de ik-boodschap en maak er zelf twee af."
     },
     "2": {
       "en": "Read the you-message in each scene. Write an I-message: How do you feel, why, and what would you like?",
@@ -13894,7 +13894,7 @@
       "en": "Look at the pictures and read the note. Write keywords for the question words and the consequences. On page 2, write a report for the school newspaper.",
       "de": "Schau die Bilder an und lies die Notiz. Schreibe Stichwörter zu den W-Fragen und zu den Folgen. Schreibe auf Seite 2 einen Bericht für die Schülerzeitung.",
       "fr": "Écris le compte rendu d’une sortie.",
-      "nl": "Schrijf een verslag over iets wat jij meemaakte."
+      "nl": "Schrijf een verslag over iets wat je meemaakte."
     }
   },
   "G3-704": {
@@ -15447,7 +15447,7 @@
       "sv": "Skriv en rubrik och vad man behöver. Skriv tre steg i rätt ordning och rita en bild till varje steg. Orden i rutan hjälper dig.",
       "fr": "Choisis le bon mot pour chaque étape.",
       "nl": "Welke zin is een stap? Omcirkel. Schrijf dan een plan met drie stappen.",
-      "no": "Velg riktig ord: rør eller rører?"
+      "no": "Velg ordet som sier hva du skal gjøre."
     },
     "2": {
       "en": "Write a title and what you need. Write five steps in the right order and draw a picture for each step.",
@@ -15478,7 +15478,7 @@
     "3": {
       "en": "Read the word aloud. Listen to the first vowel. Put a stroke under it if it is long and a dot under it if it is short. Then write the word in the right box.",
       "sv": "Läs ordet högt. Lyssna på den första vokalen. Sätt ett streck under den om den är lång och en prick under om den är kort. Skriv sedan ordet i rätt ruta.",
-      "no": "Les ordene, og finn det som ikke passer."
+      "no": "Les ordene, og finn det som har en annen vokallengde."
     }
   },
   "G2-704": {
@@ -15625,7 +15625,7 @@
       "en": "Read the text. Look at the marked words and at the pictures. Ring clues in the text and tick the explanation that fits. Write a new word in your word list.",
       "sv": "Läs texten. Titta på de markerade orden och på bilderna. Ringa in ledtrådar i texten och kryssa i den förklaring som passar. Skriv ett nytt ord i din ordlista.",
       "fr": "Cherche ce qui t’aide et entoure le bon sens.",
-      "no": "Les, og finn ut hva de røde ordene betyr."
+      "no": "Les, og finn ut hva ordene med strek under betyr."
     },
     "2": {
       "en": "Read the text. Ring clues around the marked words and tick the explanation that fits. Write a new word in your word list.",
@@ -15814,7 +15814,7 @@
     "2": {
       "en": "Say the word. Write j, g, gj, hj, dj or lj in the gap. Last, draw a line from the word to the right picture and write the word in the right sentence.",
       "sv": "Säg ordet. Skriv j, g, gj, hj, dj eller lj i luckan. Dra till sist ett streck från ordet till rätt bild och skriv ordet i rätt mening.",
-      "no": "Sorter ordene, og finn det som er riktig skrevet."
+      "no": "Sorter ordene, og finn det som passer i setningen."
     },
     "3": {
       "en": "Listen as your teacher reads the words and the sentences. Write them. Think about how the j sound is spelled.",
@@ -18246,7 +18246,7 @@
   "G3-829": {
     "1": {
       "en": "How are the sentences connected? Check compare, cause and effect, or order. Circle the signal word.",
-      "nl": "Kijk naar het signaalwoord. Wat komt er: een reden, een gevolg of iets anders?"
+      "nl": "Kijk naar het signaalwoord. Hoort het bij tijd, oorzaak of tegenstelling?"
     },
     "2": {
       "en": "Check how the sentences are connected and circle the signal word. Then check the cause.",
@@ -20390,7 +20390,7 @@
     },
     "2": {
       "en": "Choose the expression and what it means.",
-      "fr": "De plus ou fois plus ? Choisis et calcule."
+      "fr": "De plus ou fois plus ? Lis bien, puis calcule."
     },
     "3": {
       "en": "Draw the bars, choose the expression and find the value.",
@@ -21018,7 +21018,7 @@
     "2": {
       "en": "Circle the silent letters. Then write three words from the pictures.",
       "fr": "Écris la lettre muette avec un mot de la famille.",
-      "no": "Velg riktig ord, og finn det korte ordet i det lange."
+      "no": "Velg riktig ord, og finn ordet med stum d i det lange ordet."
     },
     "3": {
       "en": "Circle the silent letters. Then write four words from the clues.",
@@ -21251,7 +21251,7 @@
     },
     "2": {
       "en": "Read the story. Check two answers. Then fill in the character web.",
-      "nl": "Vul in wie de hoofdpersoon en de bijfiguur zijn en wat zij doen."
+      "nl": "Vul in wie de hoofdpersoon en de bijfiguur zijn en wat ze doen."
     },
     "3": {
       "en": "Read the story. Check one answer. Then fill in the whole character web.",
@@ -24220,7 +24220,7 @@
       "en": "Tick the joining word that fits. Join two sentences with weil.",
       "de": "Kreuze das passende Bindewort an. Verbinde zwei Sätze mit weil.",
       "sv": "Bind ihop två meningar på två sätt: med eftersom och med därför.",
-      "nl": "Verbind de zinnen met omdat, als, maar of toen en maak ze af."
+      "nl": "Kies zelf omdat, als, maar, toen of terwijl en maak er één zin van."
     }
   },
   "G3-972": {
@@ -24328,7 +24328,7 @@
       "en": "Put the four sentence starters into the story where they fit.",
       "de": "Setze die vier Satzanfänge passend in die Geschichte ein.",
       "fr": "Choisis le mot qui relie les phrases.",
-      "nl": "Kies een ander tijdwoord dan en toen."
+      "nl": "Kies een ander tijdwoord dan ‘en toen’."
     },
     "2": {
       "en": "Put in the sentence starters. Rewrite a «Dann» text with other starters.",
@@ -24340,7 +24340,7 @@
       "en": "Put in the sentence starters. Carry on the story, starting each sentence differently.",
       "de": "Setze die Satzanfänge ein. Erzähle weiter und beginne jeden Satz anders.",
       "fr": "Continue l’histoire avec des mots de liaison.",
-      "nl": "Schrijf het verhaal verder zonder steeds en toen."
+      "nl": "Schrijf het verhaal verder zonder steeds ‘en toen’."
     }
   },
   "G3-978": {
@@ -24395,7 +24395,7 @@
     "2": {
       "en": "Circle the place. Tick what could happen at a place.",
       "de": "Kreise den Ort ein. Kreuze an, was an einem Ort passieren könnte.",
-      "nl": "Zoek de plek en bedenk wat daar kan gebeuren."
+      "nl": "Schrijf waar het verhaal speelt en bedenk wat daar kan gebeuren."
     },
     "3": {
       "en": "Read the story. Tell it again at another place.",
@@ -25110,7 +25110,7 @@
     "2": {
       "en": "Read the way and circle where you arrive. Tick the sentence that describes the red way.",
       "de": "Lies den Weg und kreise ein, wo du ankommst. Kreuze an, welcher Satz den roten Weg beschreibt.",
-      "fr": "Lis le plan du quartier et place un bâtiment."
+      "fr": "Lis le plan du quartier et place un lieu."
     },
     "3": {
       "en": "Read the way and circle the goal. Tick the matching sentence. Draw a sketch of your way to school.",
@@ -27304,7 +27304,7 @@
       "en": "Circle the word that is spelt right. Read, cover, write and check.",
       "de": "Kreise das richtig geschriebene Wort ein. Lies, deck ab, schreib und prüfe.",
       "fr": "Trouve ce qui est bizarre dans le mot.",
-      "no": "Se på bokstavene i rødt, og velg ordet som passer."
+      "no": "Se på bokstavene med strek under, og velg ordet som passer."
     },
     "2": {
       "en": "Circle, fill the gap with the word that fits and practise with read, cover, write, check.",
@@ -27689,12 +27689,12 @@
     "2": {
       "en": "Circle the standard word for each dialect word and sort.",
       "de": "Kreise zu jedem Dialektwort das Wort der Standardsprache ein und ordne zu.",
-      "nl": "Schrijf het woord op dat iedereen kent en zeg waar je het hoort."
+      "nl": "Schrijf hoe een kind in Nederland het meestal zegt. Kies daarna waar je het woord hoort."
     },
     "3": {
       "en": "Sort, circle, tick where standard German matters and write words from your family.",
       "de": "Ordne zu, kreise ein, kreuze an, wo Standardsprache wichtig ist, und schreib Wörter aus deiner Familie auf.",
-      "nl": "Verzamel woorden in je familie of buurt en denk na over taal."
+      "nl": "Verbeter wat niet klopt en verzamel woorden in je familie of buurt."
     }
   },
   "G3-263": {
@@ -27711,7 +27711,7 @@
     "3": {
       "en": "Tick which question clears up the misunderstanding and write how the children clear it up.",
       "de": "Kreuze an, welche Frage das Missverständnis klärt, und schreib, wie die Kinder es klären.",
-      "nl": "Schrijf op wat er bedoeld wordt en hoe zij het oplossen."
+      "nl": "Schrijf op wat er bedoeld wordt en hoe ze het oplossen."
     }
   },
   "G3-264": {
@@ -28229,7 +28229,7 @@
     "1": {
       "en": "Solve word problems with whole kilograms and invent one yourself.",
       "de": "Löse Sachaufgaben mit ganzen Kilogramm und erfinde selbst eine Aufgabe.",
-      "fr": "Réchauffe-toi, puis résous deux problèmes."
+      "fr": "Échauffe-toi, puis résous deux problèmes."
     },
     "2": {
       "en": "Solve word problems with kilograms and grams and invent one yourself.",
@@ -31817,16 +31817,16 @@
   },
   "K-160": {
     "1": {
-      "en": "Move forward or back. Where does the goose land?",
-      "fr": "Avance ou recule. Où arrive l’oie ?"
+      "en": "Move forward. Where does the goose land?",
+      "fr": "Avance. Où arrive l’oie ?"
     },
     "2": {
-      "en": "Find the landing square or the move.",
-      "fr": "Trouve l’arrivée ou le déplacement."
+      "en": "The goose moves forward or back. Where does it land?",
+      "fr": "L’oie avance ou recule. Où arrive-t-elle ?"
     },
     "3": {
-      "en": "Find the square the goose started from.",
-      "fr": "Trouve la case de départ de l’oie."
+      "en": "Find where the goose started, then how many squares it moved.",
+      "fr": "Trouve le départ de l’oie, puis le nombre de cases."
     }
   },
   "K-161": {
@@ -31849,12 +31849,12 @@
       "fr": "Dessine une ou deux billes de plus."
     },
     "2": {
-      "en": "Draw what is needed, then count the biscuits.",
-      "fr": "Dessine ce qu’il faut, puis compte les biscuits."
+      "en": "Draw the marbles, then count the biscuits.",
+      "fr": "Dessine les billes, puis compte les biscuits."
     },
     "3": {
-      "en": "Find the quantity, then the total.",
-      "fr": "Trouve la quantité, puis le tout."
+      "en": "Draw the marbles, then the biscuits. Write how many.",
+      "fr": "Dessine les billes, puis les biscuits. Écris combien."
     }
   },
   "K-163": {
@@ -31915,8 +31915,8 @@
   },
   "K-167": {
     "1": {
-      "en": "Turn the bar round. How many in all?",
-      "fr": "Retourne la barre. Combien en tout ?"
+      "en": "The bar is turned round. Find the right one.",
+      "fr": "On retourne la barre. Trouve la bonne."
     },
     "2": {
       "en": "Write the two parts, then turn the bar round.",
@@ -31938,7 +31938,7 @@
     },
     "3": {
       "en": "There are not enough packs: find another way.",
-      "fr": "Les paquets manquent : trouve une autre façon."
+      "fr": "Complète la collection, puis trouve une autre façon."
     }
   },
   "G1-905": {
@@ -31947,12 +31947,12 @@
       "fr": "Écris le rang et combien sont devant."
     },
     "2": {
-      "en": "Find the rank in the line, then in the pattern.",
-      "fr": "Trouve le rang dans la file, puis dans la suite."
+      "en": "Find the rank or the number of pupils in front.",
+      "fr": "Trouve le rang ou le nombre d’élèves devant."
     },
     "3": {
-      "en": "Find a distant rank without drawing everything.",
-      "fr": "Trouve un rang éloigné sans tout dessiner."
+      "en": "Find a sign further on in the pattern.",
+      "fr": "Trouve un signe plus loin dans la suite."
     }
   },
   "G1-906": {
@@ -31971,8 +31971,8 @@
   },
   "G1-907": {
     "1": {
-      "en": "Open a ten, then calculate.",
-      "fr": "Ouvre une dizaine, puis calcule."
+      "en": "Break up a ten, then calculate.",
+      "fr": "Casse une dizaine, puis calcule."
     },
     "2": {
       "en": "Calculate in your head: 60 − 4, 80 − 7.",
@@ -31985,16 +31985,16 @@
   },
   "G1-908": {
     "1": {
-      "en": "Answer the first question first.",
-      "fr": "Réponds d’abord à la première question."
+      "en": "Make the first calculation, then the second.",
+      "fr": "Fais le premier calcul, puis le deuxième."
     },
     "2": {
       "en": "Make two calculations, then answer.",
       "fr": "Fais deux calculs, puis réponds."
     },
     "3": {
-      "en": "Find the hidden question, then answer.",
-      "fr": "Trouve la question cachée, puis réponds."
+      "en": "Find the first calculation, then solve the problem.",
+      "fr": "Trouve le premier calcul, puis résous le problème."
     }
   },
   "G1-909": {
@@ -32007,8 +32007,8 @@
       "fr": "Trouve la longueur possible et complète 1 m."
     },
     "3": {
-      "en": "Order the lengths, then search the classroom.",
-      "fr": "Range les longueurs, puis cherche en classe."
+      "en": "True or false? Order the lengths, then solve.",
+      "fr": "Vrai ou faux ? Range les longueurs, puis résous."
     }
   },
   "G1-910": {
@@ -32021,8 +32021,8 @@
       "fr": "Mesure les segments avec ta règle."
     },
     "3": {
-      "en": "Find the segments of the same length.",
-      "fr": "Trouve les segments de même longueur."
+      "en": "Measure, then draw segments.",
+      "fr": "Mesure, puis trace des segments."
     }
   },
   "G1-911": {
@@ -32105,8 +32105,8 @@
       "fr": "Construis, puis compte les cubes."
     },
     "3": {
-      "en": "Read the tower and place the solids.",
-      "fr": "Lis la tour et place les solides."
+      "en": "Look at the tower and name the solids.",
+      "fr": "Regarde la tour et nomme les solides."
     }
   },
   "G1-917": {
@@ -32119,8 +32119,8 @@
       "fr": "Entoure les points alignés avec A et B."
     },
     "3": {
-      "en": "Draw, extend and place points.",
-      "fr": "Trace, prolonge et place des points."
+      "en": "Draw lines with a ruler and place a point.",
+      "fr": "Trace des traits à la règle et place un point."
     }
   },
   "G1-918": {
@@ -32157,8 +32157,8 @@
       "fr": "Suis le programme du robot."
     },
     "2": {
-      "en": "Find where the robot stops.",
-      "fr": "Trouve où le robot s’arrête."
+      "en": "Find the right program and the landing square.",
+      "fr": "Trouve le bon programme et la case d’arrivée."
     },
     "3": {
       "en": "Write the robot’s program.",
@@ -32199,12 +32199,12 @@
       "fr": "Lis et écris les nombres ordinaux."
     },
     "2": {
-      "en": "Find the 22nd sign or the 40th letter of a pattern.",
-      "fr": "Trouve le 22e signe ou la 40e lettre d’une suite."
+      "en": "Find a sign or a letter further on in the pattern.",
+      "fr": "Trouve un signe ou une lettre plus loin dans la suite."
     },
     "3": {
-      "en": "Find a distant rank in a pattern.",
-      "fr": "Trouve un rang éloigné dans une suite."
+      "en": "Continue a number pattern and solve.",
+      "fr": "Continue une suite de nombres et résous."
     }
   },
   "G2-154": {
@@ -32227,8 +32227,8 @@
       "fr": "Complète les tableaux, puis relie."
     },
     "2": {
-      "en": "Find doubles, halves and multiples of 25.",
-      "fr": "Trouve doubles, moitiés et multiples de 25."
+      "en": "Count with 25, 50, 75, 100.",
+      "fr": "Compte avec 25, 50, 75, 100."
     },
     "3": {
       "en": "Recall a double or a half quickly.",
@@ -32265,8 +32265,8 @@
   },
   "G2-158": {
     "1": {
-      "en": "Look at the two rectangles, then calculate.",
-      "fr": "Regarde les deux rectangles, puis calcule."
+      "en": "Look at the rectangle cut in two, then calculate.",
+      "fr": "Regarde le rectangle coupé en deux, puis calcule."
     },
     "2": {
       "en": "Split the number and add the two products.",
@@ -32307,16 +32307,16 @@
   },
   "G2-161": {
     "1": {
-      "en": "Choose between g and kg, then complete.",
-      "fr": "Choisis entre g et kg, puis complète."
+      "en": "Choose between g and kg, then find the right mass.",
+      "fr": "Choisis entre g et kg, puis trouve la bonne masse."
     },
     "2": {
       "en": "Read the weights on the scales.",
       "fr": "Lis les poids sur la balance."
     },
     "3": {
-      "en": "Compare weights and choose the masses.",
-      "fr": "Compare des masses et choisis les poids."
+      "en": "Compare masses and solve problems.",
+      "fr": "Compare des masses et résous des problèmes."
     }
   },
   "G2-162": {
@@ -32349,30 +32349,30 @@
   },
   "G2-164": {
     "1": {
-      "en": "Name the solids and show their parts.",
-      "fr": "Nomme les solides et montre leurs parties."
+      "en": "Name the solids, then describe their faces.",
+      "fr": "Nomme les solides, puis décris leurs faces."
     },
     "2": {
       "en": "Complete the table of solids.",
       "fr": "Complète le tableau des solides."
     },
     "3": {
-      "en": "Build with sticks and balls.",
-      "fr": "Construis avec des tiges et des boules."
+      "en": "Build with straws and modelling clay.",
+      "fr": "Construis avec des pailles et de la pâte à modeler."
     }
   },
   "G2-165": {
     "1": {
-      "en": "Choose the right word for each drawing.",
-      "fr": "Choisis le mot juste pour chaque dessin."
+      "en": "Complete the sentences, measure and compare angles.",
+      "fr": "Complète les phrases, mesure et compare des angles."
     },
     "2": {
       "en": "Read the codes and name the shapes.",
       "fr": "Lis les codes et nomme les figures."
     },
     "3": {
-      "en": "Check with a set square and correct the sentences.",
-      "fr": "Vérifie avec l’équerre et corrige les phrases."
+      "en": "True or false? Read the marks and look for right angles.",
+      "fr": "Vrai ou faux ? Lis le codage et cherche les angles droits."
     }
   },
   "G2-166": {
@@ -32409,8 +32409,8 @@
       "fr": "Compte les cubes, puis décompose."
     },
     "2": {
-      "en": "Write the number, even in a mixed order.",
-      "fr": "Écris le nombre, même dans le désordre."
+      "en": "Write the number: the groups are in a mixed order.",
+      "fr": "Écris le nombre : les groupes sont dans le désordre."
     },
     "3": {
       "en": "Find how many packs of 100.",
@@ -32451,8 +32451,8 @@
       "fr": "Suis les deux sauts, puis calcule."
     },
     "2": {
-      "en": "Subtract, then mix both.",
-      "fr": "Soustrais, puis mélange les deux."
+      "en": "Subtract, then choose: + or −?",
+      "fr": "Soustrais, puis choisis : + ou − ?"
     },
     "3": {
       "en": "Find the hidden number and the right path.",
@@ -32595,8 +32595,8 @@
       "fr": "Trouve les nombres manquants et les totaux."
     },
     "3": {
-      "en": "Build a table from a text.",
-      "fr": "Construis un tableau à partir d’un texte."
+      "en": "Fill in a table from a text.",
+      "fr": "Remplis un tableau à partir d’un texte."
     }
   },
   "G3-184": {
@@ -32717,8 +32717,8 @@
       "nl": "Zeg de zin hardop en kies het woord met te of de."
     },
     "2": {
-      "en": "Write the past tense for ik and for wij.",
-      "nl": "Schrijf de verleden tijd voor ik en voor wij."
+      "en": "Write the past tense for ik and for we.",
+      "nl": "Schrijf de verleden tijd voor ik en voor we."
     },
     "3": {
       "en": "Look at the whole verb and write the past tense.",
@@ -32872,7 +32872,7 @@
     },
     "2": {
       "en": "Write the word with its ending, and words with -ig.",
-      "no": "Skriv ordet i bestemt form, og skriv ord på -ig."
+      "no": "Skriv ordet i bestemt form, og fyll inn ord med stum g."
     },
     "3": {
       "en": "Write the words and correct the mistakes.",
@@ -32941,8 +32941,8 @@
       "no": "Finn ordet for ikke i boblene, og skriv det av."
     },
     "2": {
-      "en": "Find the word for not in all five bubbles.",
-      "no": "Finn ordet for ikke hos alle fem."
+      "en": "Find the word for not in all four bubbles.",
+      "no": "Finn ordet for ikke hos alle fire."
     },
     "3": {
       "en": "Ask three people and write what you hear.",
@@ -32961,6 +32961,62 @@
     "3": {
       "en": "Read the text and find the words in nynorsk.",
       "no": "Les teksten, og finn ordene på nynorsk."
+    }
+  },
+  "G1-921": {
+    "1": {
+      "en": "Ten 1-euro coins: which note is that? Swap and count.",
+      "fr": "Dix pièces de 1 €, c’est quel billet ? Échange et compte."
+    },
+    "2": {
+      "en": "Compare the two purses.",
+      "fr": "Compare les deux porte-monnaie."
+    },
+    "3": {
+      "en": "Make an amount in two ways, then pay.",
+      "fr": "Compose une somme de deux façons, puis paie."
+    }
+  },
+  "G1-922": {
+    "1": {
+      "en": "Count the groups, then write how many in all.",
+      "fr": "Compte les groupes, puis écris combien en tout."
+    },
+    "2": {
+      "en": "Draw or add, then answer.",
+      "fr": "Dessine ou additionne, puis réponds."
+    },
+    "3": {
+      "en": "Find the right addition, then the number of groups.",
+      "fr": "Trouve la bonne addition, puis le nombre de groupes."
+    }
+  },
+  "G1-923": {
+    "1": {
+      "en": "Make a ten and write the carry.",
+      "fr": "Fais une dizaine et écris la retenue."
+    },
+    "2": {
+      "en": "See whether there is a carry, then calculate.",
+      "fr": "Regarde s’il y a une retenue, puis calcule."
+    },
+    "3": {
+      "en": "Add three numbers and check additions.",
+      "fr": "Ajoute trois nombres et vérifie des additions."
+    }
+  },
+  "G2-168": {
+    "1": {
+      "en": "Find the hidden part, then calculate in your head.",
+      "fr": "Trouve la partie cachée, puis calcule de tête."
+    },
+    "2": {
+      "en": "Write the missing number.",
+      "fr": "Écris le nombre qui manque."
+    },
+    "3": {
+      "en": "Complete the addition table with gaps.",
+      "fr": "Complète la table d’addition à trous."
     }
   }
 }

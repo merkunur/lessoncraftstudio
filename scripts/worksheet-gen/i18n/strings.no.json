@@ -5351,7 +5351,7 @@
   },
   "G2-712": {
     "title": "Når et ord er vanskelig",
-    "instruction": "Les, og finn ut hva de røde ordene betyr."
+    "instruction": "Les, og finn ut hva ordene med strek under betyr."
   },
   "G2-713": {
     "title": "Bilder i hodet: les og tegn",
@@ -5369,7 +5369,7 @@
   },
   "G2-654": {
     "title": "Lesemakkere: vi leser sammen",
-    "instruction": "Les annenhver linje med en venn.",
+    "instruction": "Les to linjer hver, og bytt.",
     "printTitle": "Lesemakkere: vi leser sammen"
   },
   "G2-703": {
@@ -5495,7 +5495,7 @@
   },
   "G2-921": {
     "title": "Huskeord: små ord jeg skriver ofte",
-    "instruction": "Se på bokstavene i rødt, og velg ordet som passer.",
+    "instruction": "Se på bokstavene med strek under, og velg ordet som passer.",
     "printTitle": "Huskeord: små ord jeg skriver ofte"
   },
   "G2-727": {
@@ -5581,7 +5581,7 @@
   },
   "G2-741": {
     "title": "Skriv en oppskrift: slik gjør du",
-    "instruction": "Velg riktig ord: rør eller rører?",
+    "instruction": "Velg ordet som sier hva du skal gjøre.",
     "printTitle": "Skriv en oppskrift: slik gjør du"
   },
   "G2-672": {

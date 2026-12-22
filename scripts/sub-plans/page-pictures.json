@@ -44619,6 +44619,1867 @@
     "whale"
    ],
    "words": []
+  },
+  "discrimination-visuelle-animaux-k044": {
+   "pictures": [
+    "hippopotamus",
+    "leopard",
+    "turtle"
+   ],
+   "words": []
+  },
+  "les-emotions-k331": {
+   "pictures": [
+    "bed",
+    "happy",
+    "medal",
+    "moon",
+    "pajamas",
+    "present",
+    "sad",
+    "scared",
+    "surprised",
+    "syringe",
+    "tired"
+   ],
+   "words": []
+  },
+  "jeux-de-labyrinthe-k405-15": {
+   "pictures": [
+    "corn",
+    "crow",
+    "mouse",
+    "pumpkin",
+    "scarecrow"
+   ],
+   "words": [
+    "citrouille",
+    "souris"
+   ]
+  },
+  "tri-en-sciences-k202": {
+   "pictures": [
+    "banana",
+    "carrot",
+    "lettuce",
+    "onion",
+    "orange"
+   ],
+   "words": [
+    "légumes"
+   ]
+  },
+  "jeu-des-differences-k399-11": {
+   "pictures": [],
+   "words": []
+  },
+  "les-5-sens-k903": {
+   "pictures": [
+    "car",
+    "cat",
+    "clock",
+    "cow",
+    "duck",
+    "frog",
+    "hammer",
+    "motorcycle",
+    "rooster",
+    "sheep",
+    "telephone",
+    "train"
+   ],
+   "words": [
+    "aspirateur",
+    "ballon",
+    "canard",
+    "chat",
+    "chien",
+    "coq",
+    "feuille",
+    "grenouille",
+    "hibou",
+    "horloge",
+    "lune",
+    "marteau",
+    "moto",
+    "mouton",
+    "nuage",
+    "oiseau",
+    "réveil",
+    "tambour",
+    "téléphone",
+    "vache",
+    "voiture",
+    "yeux"
+   ]
+  },
+  "imagier-k923": {
+   "pictures": [],
+   "words": [
+    "doigt",
+    "feuille",
+    "juge",
+    "pouce",
+    "règle"
+   ]
+  },
+  "tri-en-sciences-k209": {
+   "pictures": [
+    "chicken",
+    "elephant",
+    "giraffe",
+    "goat",
+    "zebra"
+   ],
+   "words": []
+  },
+  "graphisme-jouets-nb-2-k385": {
+   "pictures": [
+    "dog",
+    "helicopter",
+    "puzzle",
+    "rocket",
+    "trumpet"
+   ],
+   "words": [
+    "crayon"
+   ]
+  },
+  "c-est-moi-k922": {
+   "pictures": [
+    "doctor",
+    "firefighter"
+   ],
+   "words": [
+    "joues",
+    "pain",
+    "policier",
+    "pompier"
+   ]
+  },
+  "jeux-de-labyrinthe-k405-16": {
+   "pictures": [
+    "camel",
+    "coconut",
+    "gecko"
+   ],
+   "words": [
+    "chameau",
+    "palmier"
+   ]
+  },
+  "tri-en-sciences-k202-2": {
+   "pictures": [
+    "banana",
+    "broccoli",
+    "carrot",
+    "lettuce",
+    "pear"
+   ],
+   "words": [
+    "légumes"
+   ]
+  },
+  "discrimination-visuelle-formes-k044": {
+   "pictures": [
+    "cylinder",
+    "moon",
+    "parallelogram",
+    "pentagon"
+   ],
+   "words": []
+  },
+  "conscience-phonologique-k911-2": {
+   "pictures": [
+    "bicycle",
+    "doll",
+    "horse",
+    "turtle"
+   ],
+   "words": [
+    "chat",
+    "cheval",
+    "loup",
+    "poisson",
+    "poupée",
+    "tortue",
+    "vélo"
+   ]
+  },
+  "les-contraires-k930-2": {
+   "pictures": [
+    "bed",
+    "bicycle",
+    "pencil",
+    "slide"
+   ],
+   "words": [
+    "oreilles",
+    "pain",
+    "table",
+    "verre",
+    "vélo"
+   ]
+  },
+  "tri-en-sciences-k209-2": {
+   "pictures": [
+    "chicken",
+    "giraffe",
+    "horse",
+    "lion",
+    "monkey",
+    "pig"
+   ],
+   "words": []
+  },
+  "trier-par-categories-vehicules-k042": {
+   "pictures": [
+    "airplane",
+    "car"
+   ],
+   "words": []
+  },
+  "les-5-sens-k903-2": {
+   "pictures": [
+    "bee",
+    "bell",
+    "cat",
+    "clock",
+    "cow",
+    "donkey",
+    "frog",
+    "motorcycle",
+    "rooster",
+    "scissors",
+    "sheep",
+    "train"
+   ],
+   "words": [
+    "abeille",
+    "ballon",
+    "chat",
+    "chien",
+    "ciseaux",
+    "cloche",
+    "cochon",
+    "coq",
+    "feuille",
+    "grenouille",
+    "hibou",
+    "horloge",
+    "lune",
+    "moto",
+    "mouton",
+    "nuage",
+    "oiseau",
+    "pluie",
+    "serpent",
+    "vache",
+    "yeux",
+    "âne"
+   ]
+  },
+  "dessins-a-repasser-k418": {
+   "pictures": [],
+   "words": [
+    "jardin",
+    "lapin",
+    "nuage",
+    "soleil"
+   ]
+  },
+  "conscience-phonologique-k233": {
+   "pictures": [
+    "avocado",
+    "baby",
+    "broccoli",
+    "dice",
+    "nose",
+    "rooster",
+    "stool",
+    "vest"
+   ],
+   "words": []
+  },
+  "decouper-les-mots-en-syllabes-k904": {
+   "pictures": [
+    "bowl",
+    "broom",
+    "carpet",
+    "cat",
+    "foot",
+    "lemon",
+    "medicine",
+    "radish",
+    "robot",
+    "stool",
+    "train",
+    "umbrella"
+   ],
+   "words": [
+    "balai",
+    "bol",
+    "chat",
+    "citron",
+    "domino",
+    "mains",
+    "médicament",
+    "pain",
+    "parapluie",
+    "pied",
+    "pluie",
+    "radis",
+    "robot",
+    "tabouret",
+    "tapis",
+    "télévision"
+   ]
+  },
+  "les-contraires-k930-3": {
+   "pictures": [
+    "bed",
+    "bicycle",
+    "boat",
+    "bus",
+    "pencil"
+   ],
+   "words": [
+    "bateau",
+    "bus",
+    "oreilles",
+    "poussin",
+    "vélo",
+    "œuf"
+   ]
+  },
+  "imagier-k923-2": {
+   "pictures": [
+    "car"
+   ],
+   "words": [
+    "doigt",
+    "feuille",
+    "juge",
+    "pouce",
+    "règle"
+   ]
+  },
+  "decouper-les-mots-en-syllabes-k912": {
+   "pictures": [
+    "bag",
+    "bell",
+    "book",
+    "bowl",
+    "bus",
+    "cat",
+    "cube",
+    "cup",
+    "firefighter",
+    "foot",
+    "glove",
+    "hand",
+    "handsaw",
+    "heart",
+    "lemon",
+    "slide",
+    "umbrella"
+   ],
+   "words": [
+    "bol",
+    "bus",
+    "chat",
+    "citron",
+    "cloche",
+    "gant",
+    "livre",
+    "main",
+    "oreille",
+    "parapluie",
+    "pied",
+    "pluie",
+    "pompier",
+    "sac",
+    "tasse"
+   ]
+  },
+  "les-contraires-k351": {
+   "pictures": [
+    "campfire",
+    "candy",
+    "elephant",
+    "feather",
+    "lemon",
+    "moon",
+    "pillow",
+    "snowflake"
+   ],
+   "words": []
+  },
+  "tri-en-sciences-k204": {
+   "pictures": [
+    "elephant",
+    "gerbil",
+    "goldfish",
+    "hamster",
+    "lion",
+    "zebra"
+   ],
+   "words": []
+  },
+  "discrimination-visuelle-jouets-k043": {
+   "pictures": [
+    "balloon",
+    "cards",
+    "dinosaur",
+    "doll",
+    "robot",
+    "scooter",
+    "slide",
+    "train"
+   ],
+   "words": []
+  },
+  "synonymes-k935": {
+   "pictures": [
+    "bunny",
+    "butterfly",
+    "cow",
+    "duck",
+    "elephant",
+    "frog",
+    "giraffe",
+    "hedgehog",
+    "kangaroo",
+    "rooster",
+    "sheep",
+    "squirrel",
+    "turtle"
+   ],
+   "words": [
+    "ballon",
+    "canard",
+    "cochon",
+    "coq",
+    "dauphin",
+    "feuille",
+    "fleur",
+    "girafe",
+    "grenouille",
+    "hérisson",
+    "kangourou",
+    "lapin",
+    "lune",
+    "mains",
+    "mouton",
+    "nuage",
+    "oiseau",
+    "papillon",
+    "pieds",
+    "poisson",
+    "porte",
+    "serpent",
+    "tables",
+    "tortue",
+    "vache",
+    "écureuil",
+    "éléphant"
+   ]
+  },
+  "decouper-les-mots-en-syllabes-k904-2": {
+   "pictures": [
+    "bag",
+    "bear",
+    "cake",
+    "hand",
+    "hat",
+    "hedgehog",
+    "kangaroo",
+    "scarecrow"
+   ],
+   "words": [
+    "chapeau",
+    "cochon",
+    "escargot",
+    "gâteau",
+    "hérisson",
+    "kangourou",
+    "loup",
+    "main",
+    "mains",
+    "ours",
+    "perroquet",
+    "poisson",
+    "pont",
+    "pou",
+    "sac",
+    "souris",
+    "épouvantail"
+   ]
+  },
+  "tri-en-sciences-k208": {
+   "pictures": [
+    "bat",
+    "comet",
+    "kite",
+    "rainbow",
+    "star"
+   ],
+   "words": []
+  },
+  "graphisme-animaux-k244": {
+   "pictures": [
+    "camel",
+    "orangutan",
+    "raccoon",
+    "swan"
+   ],
+   "words": [
+    "crayon"
+   ]
+  },
+  "mots-qui-riment-k910": {
+   "pictures": [
+    "banana",
+    "bee",
+    "car",
+    "carpet",
+    "cheese",
+    "cloud",
+    "cube",
+    "doll",
+    "fireplace",
+    "frog",
+    "giraffe",
+    "jam",
+    "pie",
+    "ring",
+    "skirt",
+    "sun",
+    "tomato",
+    "watch"
+   ],
+   "words": [
+    "abeille",
+    "bague",
+    "banane",
+    "cabane",
+    "cheminée",
+    "confiture",
+    "facteur",
+    "fromage",
+    "girafe",
+    "grenouille",
+    "herbe",
+    "jupe",
+    "montre",
+    "nuage",
+    "poupée",
+    "singe",
+    "soleil",
+    "souris",
+    "tapis",
+    "tarte",
+    "tomate",
+    "vague",
+    "voiture"
+   ]
+  },
+  "vocabulaire-en-images-k925": {
+   "pictures": [
+    "ladybug"
+   ],
+   "words": [
+    "auteur",
+    "coccinelle",
+    "couverture",
+    "doigt",
+    "livre",
+    "montre"
+   ]
+  },
+  "mots-qui-riment-k352-2-eau": {
+   "pictures": [
+    "basket",
+    "bee",
+    "brain",
+    "cheese",
+    "flower",
+    "fork",
+    "garage",
+    "glue",
+    "heart",
+    "igloo",
+    "ladybug",
+    "llama",
+    "piano",
+    "squirrel",
+    "violin",
+    "wolf"
+   ],
+   "words": []
+  },
+  "connaissance-des-lettres-k917": {
+   "pictures": [
+    "chicken",
+    "fox",
+    "motorcycle",
+    "sweater"
+   ],
+   "words": [
+    "doigt",
+    "montre",
+    "moto",
+    "poule",
+    "pull",
+    "renard"
+   ]
+  },
+  "lecture-comprehension-k742-2": {
+   "pictures": [
+    "banana",
+    "garage",
+    "rainbow",
+    "snowflake",
+    "strawberry"
+   ],
+   "words": [
+    "arc en ciel",
+    "ballon",
+    "banane",
+    "bottes",
+    "chat",
+    "cuisine",
+    "escalier",
+    "fraise",
+    "fraises",
+    "garage",
+    "gâteau",
+    "lune",
+    "nuage",
+    "orage",
+    "pain",
+    "pluie",
+    "porte",
+    "table",
+    "vélos",
+    "œufs"
+   ]
+  },
+  "decouper-les-mots-en-syllabes-k111-2": {
+   "pictures": [
+    "ant",
+    "doll",
+    "faucet",
+    "hammer",
+    "horse",
+    "melon",
+    "necklace",
+    "onion",
+    "piano",
+    "squirrel",
+    "stairs"
+   ],
+   "words": [
+    "champignon",
+    "cheval",
+    "collier",
+    "domino",
+    "escalier",
+    "fourmi",
+    "lapin",
+    "marteau",
+    "melon",
+    "oignon",
+    "pantalon",
+    "piano",
+    "poisson",
+    "poupée",
+    "rideau",
+    "robinet",
+    "serpent",
+    "stylo",
+    "vélo",
+    "écureuil"
+   ]
+  },
+  "graphisme-cuisine-nb-k244-2": {
+   "pictures": [
+    "glass",
+    "refrigerator",
+    "spatula",
+    "spoon"
+   ],
+   "words": [
+    "crayon"
+   ]
+  },
+  "images-sequentielles-k112": {
+   "pictures": [
+    "apple",
+    "fox",
+    "goat",
+    "sheep",
+    "squirrel"
+   ],
+   "words": [
+    "chèvre",
+    "herbe",
+    "mouton",
+    "oiseau",
+    "pomme",
+    "pommier",
+    "renard",
+    "écureuil"
+   ]
+  },
+  "conscience-phonologique-k911-3": {
+   "pictures": [
+    "butterfly",
+    "firefighter",
+    "gardener",
+    "giraffe",
+    "train"
+   ],
+   "words": [
+    "chat",
+    "feuilles",
+    "fleurs",
+    "fromage",
+    "girafe",
+    "jardinier",
+    "main",
+    "papillon",
+    "pompier",
+    "pont",
+    "souris"
+   ]
+  },
+  "tri-en-sciences-k208-2": {
+   "pictures": [
+    "bat",
+    "comet",
+    "rainbow",
+    "star"
+   ],
+   "words": []
+  },
+  "vocabulaire-en-images-k235-2": {
+   "pictures": [
+    "ambulance",
+    "apricot",
+    "avocado",
+    "banana",
+    "bicycle"
+   ],
+   "words": []
+  },
+  "conscience-phonologique-k914": {
+   "pictures": [],
+   "words": [
+    "ballon",
+    "bouche",
+    "dent",
+    "feuille",
+    "gant",
+    "lune",
+    "lèvres",
+    "nuage",
+    "pain",
+    "sapin"
+   ]
+  },
+  "images-sequentielles-k379": {
+   "pictures": [],
+   "words": []
+  },
+  "tri-en-sciences-k206": {
+   "pictures": [
+    "airplane",
+    "butterfly",
+    "cat",
+    "fish",
+    "rabbit"
+   ],
+   "words": []
+  },
+  "conscience-phonologique-k233-4": {
+   "pictures": [
+    "baby",
+    "bucket",
+    "candle",
+    "dice",
+    "elephant",
+    "nose",
+    "slide"
+   ],
+   "words": []
+  },
+  "les-emotions-k113": {
+   "pictures": [
+    "angry",
+    "apple",
+    "bag",
+    "beanie",
+    "bee",
+    "happy",
+    "medal",
+    "sad",
+    "scared"
+   ],
+   "words": [
+    "abeille",
+    "bonnet",
+    "médaille",
+    "pied",
+    "piscine",
+    "pomme",
+    "sac",
+    "scène",
+    "table",
+    "terre",
+    "tremble",
+    "yeux"
+   ]
+  },
+  "connaissance-des-lettres-k115": {
+   "pictures": [],
+   "words": [
+    "bras",
+    "lama",
+    "lapin",
+    "lilas",
+    "loup",
+    "luge",
+    "lune",
+    "main",
+    "montre",
+    "poule",
+    "sable",
+    "âne"
+   ]
+  },
+  "graphisme-fruits-k245": {
+   "pictures": [
+    "avocado",
+    "nectarine",
+    "peach",
+    "pineapple"
+   ],
+   "words": [
+    "crayon",
+    "ponts",
+    "vagues"
+   ]
+  },
+  "conscience-phonologique-k914-2": {
+   "pictures": [],
+   "words": [
+    "bague",
+    "ballon",
+    "bouche",
+    "feuille",
+    "gâteau",
+    "lune",
+    "lèvres",
+    "mouton",
+    "nuage",
+    "poisson",
+    "vague"
+   ]
+  },
+  "vocabulaire-en-images-k925-2": {
+   "pictures": [
+    "boat"
+   ],
+   "words": [
+    "auteur",
+    "couverture",
+    "doigt",
+    "livre",
+    "montre"
+   ]
+  },
+  "les-emotions-k113-2": {
+   "pictures": [
+    "angry",
+    "bed",
+    "boat",
+    "happy",
+    "marker",
+    "sad",
+    "scared"
+   ],
+   "words": [
+    "bateau",
+    "couverture",
+    "escargot",
+    "fleur",
+    "mains",
+    "pique nique",
+    "scène",
+    "sourcils",
+    "tête",
+    "yeux"
+   ]
+  },
+  "tri-en-sciences-k208-3": {
+   "pictures": [
+    "bat",
+    "comet",
+    "kite",
+    "star"
+   ],
+   "words": []
+  },
+  "conscience-phonologique-k233-5": {
+   "pictures": [
+    "acorn",
+    "bus",
+    "cake",
+    "chocolate",
+    "kiwi"
+   ],
+   "words": []
+  },
+  "mots-qui-riment-k910-2": {
+   "pictures": [
+    "bicycle",
+    "cap",
+    "carpet",
+    "cloud",
+    "doll",
+    "duck",
+    "fireplace",
+    "fox",
+    "frog",
+    "jam",
+    "key",
+    "pear",
+    "pie",
+    "skirt",
+    "sock",
+    "tractor",
+    "vase"
+   ],
+   "words": [
+    "cabane",
+    "canard",
+    "casquette",
+    "chaussette",
+    "cheminée",
+    "confiture",
+    "fleur",
+    "grenouille",
+    "jupe",
+    "nuage",
+    "poire",
+    "poupée",
+    "renard",
+    "tapis",
+    "tarte",
+    "tracteur",
+    "vase",
+    "vélo"
+   ]
+  },
+  "lecture-comprehension-k742-3": {
+   "pictures": [
+    "bed",
+    "book",
+    "doll",
+    "glove",
+    "piano",
+    "robot",
+    "train",
+    "wardrobe"
+   ],
+   "words": [
+    "armoire",
+    "ballon",
+    "bras",
+    "feuille",
+    "gant",
+    "livre",
+    "main",
+    "musée",
+    "piano",
+    "poupée",
+    "poupées",
+    "robot",
+    "terre"
+   ]
+  },
+  "points-a-relier-k309": {
+   "pictures": [],
+   "words": []
+  },
+  "graphisme-education-nb-k245-2": {
+   "pictures": [
+    "calculator",
+    "palette",
+    "pen",
+    "scissors"
+   ],
+   "words": [
+    "crayon",
+    "ponts",
+    "vagues"
+   ]
+  },
+  "conjugaison-au-present-k118": {
+   "pictures": [
+    "apple",
+    "banana",
+    "orange",
+    "strawberry"
+   ],
+   "words": [
+    "chat",
+    "oreilles",
+    "salade"
+   ]
+  },
+  "connaissance-des-lettres-k115-2": {
+   "pictures": [],
+   "words": [
+    "girafe",
+    "main",
+    "montre",
+    "moto",
+    "robe",
+    "robot",
+    "valise",
+    "vase",
+    "vélo"
+   ]
+  },
+  "connaissance-des-lettres-k229-2": {
+   "pictures": [],
+   "words": []
+  },
+  "conjugaison-au-present-k119": {
+   "pictures": [
+    "baking",
+    "reading"
+   ],
+   "words": [
+    "livre",
+    "petits pains"
+   ]
+  },
+  "conscience-phonologique-k914-3": {
+   "pictures": [],
+   "words": [
+    "ballon",
+    "bouche",
+    "feuille",
+    "lune",
+    "lèvres",
+    "mouton",
+    "nuage",
+    "poule"
+   ]
+  },
+  "conscience-phonologique-k232-2": {
+   "pictures": [
+    "bed",
+    "belt",
+    "car",
+    "chair",
+    "map",
+    "mouse",
+    "pie",
+    "plate",
+    "strawberry"
+   ],
+   "words": []
+  },
+  "pronoms-personnels-sujets-k120": {
+   "pictures": [],
+   "words": [
+    "ballon",
+    "oreille"
+   ]
+  },
+  "dessins-a-repasser-k418-7": {
+   "pictures": [],
+   "words": []
+  },
+  "conscience-phonologique-k234": {
+   "pictures": [
+    "desk",
+    "heart",
+    "hedgehog",
+    "llama",
+    "nest",
+    "pineapple",
+    "rake",
+    "spider",
+    "tooth"
+   ],
+   "words": []
+  },
+  "le-ou-la-animaux-k288": {
+   "pictures": [
+    "giraffe",
+    "leopard",
+    "penguin",
+    "tiger",
+    "whale",
+    "woodpecker"
+   ],
+   "words": []
+  },
+  "connaissance-des-lettres-k115-3": {
+   "pictures": [],
+   "words": [
+    "bras",
+    "loup",
+    "lune",
+    "main",
+    "montre",
+    "moto",
+    "poule",
+    "robe",
+    "robot",
+    "sable",
+    "âne"
+   ]
+  },
+  "connaissance-des-lettres-k229-3": {
+   "pictures": [],
+   "words": []
+  },
+  "devine-le-mot-k928": {
+   "pictures": [
+    "ant",
+    "book",
+    "candle",
+    "door",
+    "frog",
+    "ladder",
+    "ladybug",
+    "moon",
+    "pencil",
+    "spider",
+    "sun",
+    "table"
+   ],
+   "words": [
+    "araignée",
+    "bougie",
+    "coccinelle",
+    "couverture",
+    "crayon",
+    "dauphin",
+    "escalier",
+    "feuille",
+    "fourmi",
+    "grenouille",
+    "livre",
+    "lune",
+    "nuage",
+    "poisson",
+    "porte",
+    "soleil",
+    "table",
+    "télévision",
+    "tête",
+    "échelle"
+   ]
+  },
+  "mots-qui-riment-k352-3-eau": {
+   "pictures": [
+    "armchair",
+    "church",
+    "hat",
+    "igloo",
+    "lion",
+    "mirror",
+    "ostrich",
+    "owl",
+    "pajamas",
+    "pool",
+    "robot",
+    "squirrel",
+    "star",
+    "telephone",
+    "tooth",
+    "violin"
+   ],
+   "words": []
+  },
+  "jeux-de-labyrinthe-k410": {
+   "pictures": [
+    "clownfish",
+    "coral",
+    "crab",
+    "jellyfish",
+    "octopus",
+    "pufferfish",
+    "ray",
+    "seaweed",
+    "starfish"
+   ],
+   "words": [
+    "corail",
+    "poisson clown"
+   ]
+  },
+  "graphisme-vehicules-k246": {
+   "pictures": [
+    "bicycle",
+    "bus",
+    "forklift"
+   ],
+   "words": [
+    "crayon"
+   ]
+  },
+  "mots-interrogatifs-k937": {
+   "pictures": [
+    "airplane",
+    "baby",
+    "bathtub",
+    "bell",
+    "bus",
+    "duck",
+    "glove",
+    "lamp",
+    "moon",
+    "motorcycle",
+    "snowflake",
+    "strawberry",
+    "whale"
+   ],
+   "words": [
+    "avion",
+    "baleine",
+    "bus",
+    "canard",
+    "champignons",
+    "chien",
+    "cloche",
+    "fraise",
+    "gants",
+    "lampe",
+    "montre",
+    "moto",
+    "panier",
+    "pêcher",
+    "soupe"
+   ]
+  },
+  "ecriture-des-lettres-k258": {
+   "pictures": [],
+   "words": []
+  },
+  "vocabulaire-en-images-k121": {
+   "pictures": [
+    "broom",
+    "fox",
+    "wand"
+   ],
+   "words": [
+    "baguette",
+    "baguette magique",
+    "balai",
+    "bottes",
+    "corbeau",
+    "fontaine",
+    "fromage",
+    "loup",
+    "paille",
+    "renard"
+   ]
+  },
+  "sons-initiaux-k535-3": {
+   "pictures": [
+    "acorn",
+    "bag",
+    "bed",
+    "bench",
+    "bicycle",
+    "bowl",
+    "bucket",
+    "key",
+    "nest",
+    "skirt",
+    "star",
+    "vase",
+    "xylophone"
+   ],
+   "words": []
+  },
+  "conscience-phonologique-k234-2": {
+   "pictures": [
+    "bag",
+    "bowl",
+    "broccoli",
+    "dice",
+    "faucet",
+    "hedgehog",
+    "house",
+    "pen",
+    "rocket"
+   ],
+   "words": []
+  },
+  "images-sequentielles-k940": {
+   "pictures": [
+    "bed",
+    "candle",
+    "cat",
+    "chicken",
+    "cow",
+    "garage",
+    "moon",
+    "pajamas",
+    "rocket",
+    "slide",
+    "train"
+   ],
+   "words": [
+    "bougies",
+    "chat",
+    "dents",
+    "football",
+    "fusée",
+    "garage",
+    "lune",
+    "pont",
+    "poule",
+    "pyjama",
+    "souris",
+    "vache"
+   ]
+  },
+  "jeux-de-labyrinthe-k410-5": {
+   "pictures": [
+    "ladybug",
+    "lettuce",
+    "snail",
+    "tulip",
+    "worm"
+   ],
+   "words": [
+    "escargot",
+    "salade"
+   ]
+  },
+  "connaissance-des-lettres-k222": {
+   "pictures": [],
+   "words": []
+  },
+  "images-sequentielles-k941-2": {
+   "pictures": [],
+   "words": [
+    "cheminée",
+    "cochon",
+    "cochons",
+    "loup",
+    "montre",
+    "paille"
+   ]
+  },
+  "mots-qui-riment-k352-4-eau": {
+   "pictures": [
+    "bee",
+    "belt",
+    "carrot",
+    "chocolate",
+    "fox",
+    "glass",
+    "hat",
+    "ladybug",
+    "owl",
+    "pool",
+    "rake",
+    "shoe",
+    "wolf",
+    "xylophone"
+   ],
+   "words": []
+  },
+  "tri-en-sciences-k211": {
+   "pictures": [
+    "grill",
+    "icicle",
+    "popsicle",
+    "snowflake",
+    "toaster"
+   ],
+   "words": []
+  },
+  "connaissance-des-lettres-k229-4": {
+   "pictures": [],
+   "words": []
+  },
+  "appariement-k944": {
+   "pictures": [],
+   "words": [
+    "ballon",
+    "cheminée",
+    "cochon",
+    "cochons",
+    "feuille",
+    "loup",
+    "lune",
+    "nuage",
+    "paille"
+   ]
+  },
+  "sons-initiaux-k535-4": {
+   "pictures": [
+    "acorn",
+    "bag",
+    "bench",
+    "bowl",
+    "donkey",
+    "dress",
+    "grater",
+    "heart",
+    "key",
+    "lion",
+    "milk",
+    "orange",
+    "sweater",
+    "xylophone",
+    "zebra"
+   ],
+   "words": []
+  },
+  "dessins-a-repasser-k418-8": {
+   "pictures": [],
+   "words": [
+    "bateaux"
+   ]
+  },
+  "connaissance-des-lettres-k223-2": {
+   "pictures": [],
+   "words": []
+  },
+  "boites-a-sons-k916": {
+   "pictures": [
+    "bucket",
+    "monkey"
+   ],
+   "words": [
+    "cochon",
+    "loup",
+    "seau",
+    "singe",
+    "souris",
+    "vague"
+   ]
+  },
+  "trier-par-categories-k943": {
+   "pictures": [
+    "goat"
+   ],
+   "words": [
+    "beurre",
+    "boire",
+    "chèvre",
+    "dents",
+    "fleur",
+    "forêt",
+    "grand mère",
+    "herbe",
+    "horloge",
+    "loup",
+    "mère",
+    "panier",
+    "porte"
+   ]
+  },
+  "jeux-de-labyrinthe-k412": {
+   "pictures": [
+    "barbecue",
+    "basket",
+    "broccoli",
+    "elephant",
+    "gazelle",
+    "lantern",
+    "leopard",
+    "lion",
+    "lizard",
+    "milk",
+    "pigeon",
+    "rabbit",
+    "seashell",
+    "sled",
+    "toucan",
+    "tulip",
+    "turtle",
+    "woodpecker"
+   ],
+   "words": [
+    "lion"
+   ]
+  },
+  "conscience-phonologique-k234-3": {
+   "pictures": [
+    "bench",
+    "candle",
+    "hamburger",
+    "hand",
+    "nose",
+    "onion",
+    "pajamas",
+    "slide"
+   ],
+   "words": []
+  },
+  "lecture-comprehension-k832": {
+   "pictures": [
+    "book"
+   ],
+   "words": [
+    "ballon",
+    "cabane",
+    "feuille",
+    "livre",
+    "nuage",
+    "pluie",
+    "pont",
+    "serpent"
+   ]
+  },
+  "connaissance-des-lettres-k115-4": {
+   "pictures": [],
+   "words": [
+    "girafe",
+    "lama",
+    "lapin",
+    "lilas",
+    "luge",
+    "lune",
+    "main",
+    "montre",
+    "valise",
+    "vase",
+    "vélo"
+   ]
+  },
+  "tri-en-sciences-k211-2": {
+   "pictures": [
+    "campfire",
+    "icicle",
+    "igloo",
+    "snowflake",
+    "toaster"
+   ],
+   "words": []
+  },
+  "connaissance-des-lettres-k223-3": {
+   "pictures": [],
+   "words": []
+  },
+  "appariement-k123": {
+   "pictures": [
+    "bell",
+    "broom"
+   ],
+   "words": [
+    "calendrier",
+    "colle",
+    "feuille",
+    "lune",
+    "montre",
+    "nuage"
+   ]
+  },
+  "boites-a-sons-k916-2": {
+   "pictures": [
+    "cow",
+    "metal-nail",
+    "moon",
+    "skirt"
+   ],
+   "words": [
+    "ballon",
+    "clou",
+    "jupe",
+    "lune",
+    "nez",
+    "vache",
+    "vague"
+   ]
+  },
+  "dessins-a-repasser-k422-7": {
+   "pictures": [],
+   "words": []
+  },
+  "conscience-phonologique-k234-4": {
+   "pictures": [
+    "acorn",
+    "bear",
+    "bicycle",
+    "broccoli",
+    "chocolate",
+    "desk",
+    "heart",
+    "lemon",
+    "pajamas"
+   ],
+   "words": []
+  },
+  "trier-par-categories-k938": {
+   "pictures": [
+    "tulip"
+   ],
+   "words": [
+    "ballon",
+    "bottes",
+    "chapeau",
+    "chaussons",
+    "chauve souris",
+    "cuisine",
+    "escargot",
+    "fauteuil",
+    "feuille",
+    "jardin",
+    "lune",
+    "nuage",
+    "oiseau",
+    "plage",
+    "tête"
+   ]
+  },
+  "jeux-de-labyrinthe-k412-4": {
+   "pictures": [
+    "ant",
+    "avocado",
+    "banana",
+    "jasmine",
+    "leaf",
+    "monkey",
+    "penguin",
+    "raspberry",
+    "robot",
+    "rocket",
+    "rose",
+    "sailboat",
+    "sleigh",
+    "slide",
+    "squirrel",
+    "sun",
+    "tent",
+    "tiger",
+    "tulip"
+   ],
+   "words": [
+    "tigre"
+   ]
+  },
+  "ecriture-des-mots-fruits-k310": {
+   "pictures": [
+    "apple",
+    "kiwi",
+    "peach"
+   ],
+   "words": []
+  },
+  "trier-par-categories-k124": {
+   "pictures": [
+    "balloon",
+    "pie"
+   ],
+   "words": [
+    "ballon",
+    "doigt",
+    "feuille",
+    "montre",
+    "nuage",
+    "téléphone"
+   ]
+  },
+  "connaissance-des-lettres-k918": {
+   "pictures": [
+    "chicken",
+    "fox",
+    "monkey",
+    "turtle"
+   ],
+   "words": [
+    "banane",
+    "chien",
+    "doigt",
+    "montre",
+    "poule",
+    "renard",
+    "singe",
+    "tortue"
+   ]
+  },
+  "tri-en-sciences-k211-3": {
+   "pictures": [
+    "campfire",
+    "fireplace",
+    "icicle",
+    "popsicle",
+    "snowflake",
+    "toaster"
+   ],
+   "words": []
+  },
+  "connaissance-des-lettres-k223-4": {
+   "pictures": [],
+   "words": []
+  },
+  "lecture-de-consignes-k947": {
+   "pictures": [],
+   "words": [
+    "couteau",
+    "four",
+    "gâteau",
+    "huile",
+    "mains",
+    "yaourt",
+    "yeux",
+    "œufs"
+   ]
+  },
+  "construction-de-mots-k125": {
+   "pictures": [
+    "banana",
+    "couch",
+    "lemonade",
+    "lettuce"
+   ],
+   "words": [
+    "banane",
+    "canapé",
+    "limonade",
+    "moto",
+    "salade",
+    "tulipe",
+    "vélo"
+   ]
+  },
+  "dessins-a-repasser-k422-8": {
+   "pictures": [],
+   "words": []
+  },
+  "ecriture-des-mots-vetements-nb-k310-104": {
+   "pictures": [
+    "coat",
+    "hat",
+    "jacket"
+   ],
+   "words": []
+  },
+  "trier-par-categories-k739": {
+   "pictures": [
+    "balloon"
+   ],
+   "words": [
+    "ballon",
+    "bibliothèque",
+    "boîte aux lettres",
+    "colle",
+    "entraîneur",
+    "feuille",
+    "livres",
+    "lune",
+    "mains",
+    "nuage",
+    "porte",
+    "ski"
+   ]
+  },
+  "mots-outils-k837": {
+   "pictures": [
+    "couch",
+    "koala",
+    "tomato"
+   ],
+   "words": [
+    "cabane",
+    "canapé",
+    "feuille",
+    "koala",
+    "tomate",
+    "tête",
+    "yeux"
+   ]
+  },
+  "jeux-de-labyrinthe-k412-5": {
+   "pictures": [
+    "airplane",
+    "azalea",
+    "elephant",
+    "grasshopper",
+    "jeep",
+    "llama",
+    "panda",
+    "peacock",
+    "pear",
+    "pizza",
+    "pool",
+    "rice",
+    "saxophone",
+    "shampoo",
+    "umbrella",
+    "violin",
+    "yacht"
+   ],
+   "words": [
+    "panda"
+   ]
+  },
+  "conscience-phonologique-k234-5": {
+   "pictures": [
+    "avocado",
+    "broccoli",
+    "bucket",
+    "hedgehog",
+    "lemon",
+    "nose",
+    "shorts"
+   ],
+   "words": []
+  },
+  "appariement-k951": {
+   "pictures": [
+    "boat",
+    "cake",
+    "cat",
+    "drum",
+    "ladybug",
+    "rocket",
+    "train"
+   ],
+   "words": [
+    "bibliothèque",
+    "boulanger",
+    "chat",
+    "coccinelle",
+    "couverture",
+    "couvertures",
+    "cuisine",
+    "fusée",
+    "jardin",
+    "livre",
+    "livres"
+   ]
+  },
+  "images-sequentielles-k920": {
+   "pictures": [
+    "cake",
+    "crab",
+    "lion",
+    "puzzle",
+    "snowman"
+   ],
+   "words": []
+  },
+  "dessins-a-repasser-k425": {
+   "pictures": [],
+   "words": [
+    "pique nique"
+   ]
   }
  }
 }

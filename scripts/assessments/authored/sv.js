@@ -25,7 +25,7 @@ const option = (o, ok, style = '') => `<span class="fa-o"${ok ? ' data-lcs-corre
 /** a listening card: the question, a figure or none, options in a given order (the right one's index) */
 const ask = (q, options, right, o = {}) => {
   if (!options[right] || new Set(options.map((x) => x.name + x.html)).size !== options.length) throw new Error('authored sv: ' + q);
-  return () => card(`${q ? line(q) : ''}<div style="display:flex;align-items:center;gap:${o.gap || 14}px;justify-content:${o.just || 'flex-start'};width:100%">${o.fig ? `<div style="flex:0 0 auto;line-height:0">${o.fig}</div>` : ''}<div style="display:flex;gap:9px;align-items:center;flex-wrap:nowrap">${options.map((x, i) => option(x, i === right, o.style || 'padding:5px 7px')).join('')}</div></div>`, 'style="width:100%"');
+  return () => card(`${q ? line(q) : ''}<div style="display:flex;align-items:center;gap:${o.gap || 14}px;justify-content:${o.just || 'flex-start'};width:100%">${o.fig ? `<div style="flex:0 0 auto;line-height:0">${o.fig}</div>` : ''}<div style="display:flex;gap:9px;align-items:center;flex-wrap:nowrap">${options.map((x, i) => option(x, i === right, o.style || 'padding:5px 7px')).join('')}</div></div>`, `style="width:100%${o.pad ? ';padding:' + o.pad : ''}"`);
 };
 const im = (p, name, px = 56) => ({ name, html: pic(p, px) });
 /** things of a dice pattern: up to six are seen at one look */
@@ -78,6 +78,8 @@ const THINGS = [['accessories/party_hat', 'partyhatt'], ['toys/ball', 'boll'], [
 const solidLike = (kind, order, right) => ask('', order.map((i) => im(THINGS[i][0], THINGS[i][1], 66)), order.indexOf(right), { fig: solidSvg(kind, 'up', 84, '#BFE0D8'), gap: 34, style: 'padding:7px 9px' });
 /** the rooms of a story in a mixed order; the child numbers them */
 const story = (id, order) => () => { const { storyPanel } = require(path.join(WG, 'primitives', 'story-panel.js')); return card(`<div style="display:flex;gap:14px;justify-content:center;width:100%">${order.map((r) => `<span style="display:flex;flex-direction:column;align-items:center;gap:7px">${storyPanel({ story: id, rank: r, w: 146, uid: 'chk' }).svg}<span class="fa-box" data-lcs-answer="${r}" style="width:52px;height:46px"></span></span>`).join('')}</div>`, 'style="width:100%"'); };
+/** one picture in three sizes, a box under each: 1 the smallest … 3 the biggest */
+const sizes = (p, order) => () => card(`<div style="display:flex;gap:44px;justify-content:center;align-items:flex-end;width:100%">${order.map((r) => `<span style="display:flex;flex-direction:column;align-items:center;gap:7px">${pic(p, [0, 44, 82, 124][r])}<span class="fa-box" data-lcs-answer="${r}" style="width:72px;height:46px"></span></span>`).join('')}</div>`, 'style="width:100%"');
 /** two things as they are drawn: which is the heavier one */
 const heavy = (a, b, right) => choose([im(a[0], a[1], 92), im(b[0], b[1], 92)], right, { gap: 26, style: 'padding:10px 14px;border-radius:50%' });
 const EEL = `<svg width="56" height="56" viewBox="0 0 100 100"><path d="M6 62 C18 40 34 42 46 54 C58 66 70 64 82 46 C86 40 95 42 94 51 C92 60 82 78 64 78 C44 78 38 62 28 62 C20 62 14 70 6 62 Z" fill="#5E6F52" stroke="${INK}" stroke-width="2.6" stroke-linejoin="round"/><path d="M28 48 C40 42 50 58 62 58 C70 58 76 52 80 46 C72 44 66 52 60 50 C48 46 44 36 28 48 Z" fill="#7E8F6E" stroke="${INK}" stroke-width="2"/><circle cx="88" cy="48" r="2.6" fill="${INK}"/><path d="M84 57 Q90 58 93 54" fill="none" stroke="${INK}" stroke-width="2"/></svg>`;
@@ -96,7 +98,9 @@ const D = (n, p, options) => choose(options, options.indexOf(n), { fig: () => di
 const Dd = (n, p, options) => choose(options.map(dotCard), options.indexOf(n), { fig: () => dice(n, (px) => pic(p, px), 40), gap: 10, style: 'padding:3px' });
 const countDots = (n, p, options, perRow = 3) => choose(options.map(dotCard), options.indexOf(n), { fig: () => K.many(p, n, 40, perRow), gap: 10, style: 'padding:3px' });
 const clap = (p, word, n) => ask(word + '.', [1, 2, 3].map(rowDots), n - 1, { fig: pic(p, 60), style: 'padding:3px 6px;min-width:0' });
-const sound = (p, word, opts, right) => ask(word + '. Vilken bild börjar med samma ljud?', opts.map(([q, n]) => (q === 'EEL' ? { name: n, html: EEL } : im(q, n, 52))), right, { fig: pic(p, 60) });
+// (pad: on the placement page the 8px of another kit's rule would make the card taller than it was measured)
+const LIKA = 'Vilken börjar likadant?';
+const sound = (p, word, opts, right, q1 = 'Vilken bild börjar med samma ljud?') => ask(word + '. ' + q1, opts.map(([q, n]) => (q === 'EEL' ? { name: n, html: EEL } : im(q, n, 52))), right, { fig: pic(p, 60), pad: q1 === LIKA ? '4px' : '' });
 const rhyme = (p, word, opts, right) => ask('Vad rimmar på ' + word + '?', opts.map(([q, n]) => im(q, n, 52)), right, { fig: pic(p, 60) });
 const ends = (p, word, opts, right) => ask(word + '. Vilken bild slutar på samma ljud?', opts.map(([q, n]) => im(q, n, 52)), right, { fig: pic(p, 60) });
 const shape = (q, names, right) => ask(q, names.map(([n, rot, c]) => ({ name: K.shape(n).name === 'disque' ? 'cirkel' : { carré: 'kvadrat', rectangle: 'rektangel', triangle: 'triangel' }[K.shape(n).name], html: K.shape(n, { rot, c, px: 62 }).html })), right);
@@ -109,7 +113,7 @@ const POS = 'sv-f-ma-lage-storlek-monster', ANT = 'sv-f-ma-antal-0-10', JMF = 's
 P[POS + '|K:position-words'] = { type: 'K-064', cols: 2, instr: PLACE,
   A: [place('Under lådan.', { på: [A + 'rabbit', 'kanin'], under: [A + 'elephant', 'elefant'], bredvid: [A + 'orangutan', 'orangutang'] }, 'under'), place('Bredvid lådan.', { på: [A + 'whale', 'val'], under: [A + 'antelope', 'antilop'], bredvid: [A + 'jaguar', 'jaguar'] }, 'bredvid')],
   B: [place('På lådan.', { på: [F + 'orange', 'apelsin'], under: [F + 'lemon', 'citron'], bredvid: [F + 'pear', 'päron'] }, 'på'), place('Bredvid lådan.', { på: [F + 'apple', 'äpple'], under: [F + 'strawberry', 'jordgubbe'], bredvid: [F + 'banana', 'banan'] }, 'bredvid')] };
-P[POS + '|K:order-by-size'] = { type: 'K-033', seeds: 12, pickA: ['→ 3\\|1\\|2$'], pickB: ['→ 2\\|3\\|1$'] };
+P[POS + '|K:order-by-size'] = { type: 'K-033', cols: 1, instr: 'Rita en prick under den minsta bilden, två prickar under den mellersta och tre prickar under den största.', A: [sizes(A + 'duck', [3, 1, 2])], B: [sizes(F + 'pear', [2, 3, 1])] };
 P[POS + '|K:heavy-light'] = { type: 'K-038', cols: 1, instr: 'Tänk på hur de är i verkligheten. Ringa in den som är tyngre.',
   A: [heavy([A + 'duck', 'anka'], [A + 'panda', 'panda'], 1)], B: [heavy([F + 'watermelon', 'vattenmelon'], [F + 'strawberry', 'jordgubbe'], 0)] };
 P[POS + '|K:patterns'] = { type: 'K-046', cols: 1,
@@ -127,7 +131,8 @@ P['sv-f-ma-talraden-20|K:ordinal-position'] = { type: 'K-030', cols: 1, instr: L
 P[JMF + '|K:compare-groups#para-ihop-och-jamfor'] = { type: 'K-641', seeds: 12, pickA: ['→ top$', '→ same$'], pickB: ['→ bottom$', '→ same$'] };
 P[JMF + '|K:conservation'] = { type: 'K-445', cols: 1, instr: 'Räkna varje rad och skriv hur många det är. Är det lika många i båda raderna? Ringa in bocken för ja och krysset för nej.',
   A: [same(A + 'turtle', 6, 6, 12, 26)], B: [same(F + 'kiwi', 7, 6, 8, 26)] };
-P[JMF + '|K:one-more-one-less'] = { type: 'K-443', seeds: 12, instr: MORE1, pickA: ['1 till', '1 färre'], pickB: ['1 färre', '1 till'] };
+P[ANT + '|K:count-out-n'] = { type: 'K-011', seeds: 12, instr: 'Lyssna på talet. Måla precis så många bilder.', pickA: ['→ 4:'], pickB: ['→ 5:'] };
+P[JMF + '|K:one-more-one-less'] = { type: 'K-443', seeds: 24, level: 3, instr: MORE1, pickA: ['1 till.*→ (?:6|8)$', '1 färre.*→ (?:3|5)$'], pickB: ['1 färre.*→ (?:4|7)$', '1 till.*→ (?:3|9|10)$'] };
 P[JMF + '|K:compare-groups#vilket-tal-ar-storst'] = { type: 'K-606', cols: 2, instr: 'Titta på de två talen i varje ruta. Ringa in det större talet.', A: [bigger(2, 12), bigger(8, 5)], B: [bigger(13, 3), bigger(6, 9)] };
 P['sv-f-ma-monster-former|K:patterns#monster-med-bilder-och-figurer'] = { type: 'K-048', cols: 1,
   A: [pattern([A + 'seagull', A + 'fox', A + 'whale'], 'AABBAABBA', 8, 'BAC')], B: [pattern([F + 'raspberry', F + 'watermelon', F + 'pear'], 'AABBAAB', 6, 'ACB')] };
@@ -144,7 +149,7 @@ P['sv-f-ma-lagga-till-ta-bort|1:word-problems#los-problemet-rita'] = { type: 'K-
 P[S + 'spraklekar|K:rhyme'] = { type: 'K-352', cols: 2, instr: L_PIC,
   A: [rhyme('clothing/hat', 'hatt', [[A + 'dog', 'hund'], [A + 'cat', 'katt'], ['vehicles/car', 'bil']], 1), rhyme('weather/sun', 'sol', [['furniture/chair', 'stol'], ['clothing/shoe', 'sko'], ['toys/ball', 'boll']], 0)],
   B: [rhyme('pets/mouse', 'mus', [['classroom/book', 'bok'], ['vehicles/boat', 'båt'], ['miscellaneous/house', 'hus']], 2), rhyme(A + 'reindeer', 'ren', [['body parts/hand', 'hand'], ['body parts/leg', 'ben'], ['furniture/bed', 'säng']], 1)] };
-P[S + 'spraklekar|K:count-syllables'] = { type: 'K-233', cols: 3, instr: CLAP,
+P[S + 'spraklekar|K:count-syllables'] = { type: 'K-233', cols: 2, instr: CLAP,
   A: [clap(F + 'banana', 'Banan', 2), clap(F + 'pineapple', 'Ananas', 3), clap(A + 'whale', 'Val', 1)], B: [clap(A + 'elephant', 'Elefant', 3), clap('flowers/rose', 'Ros', 1), clap(A + 'panda', 'Panda', 2)] };
 P[S + 'spraklekar|K:beginning-sounds'] = { type: 'K-221', cols: 2, instr: SAMESOUND,
   A: [sound('weather/sun', 'Sol', [['classroom/book', 'bok'], [A + 'fish', 'fisk'], ['furniture/bed', 'säng']], 2), sound('space/moon', 'Måne', [['pets/mouse', 'mus'], ['vehicles/boat', 'båt'], ['around the house/key', 'nyckel']], 0)],
@@ -152,8 +157,8 @@ P[S + 'spraklekar|K:beginning-sounds'] = { type: 'K-221', cols: 2, instr: SAMESO
 P[S + 'spraklekar|K:sound-position'] = { type: 'K-226', cols: 2, instr: 'Lyssna på ordet. Ringa in bilden som slutar på samma ljud.',
   A: [ends('clothing/hat', 'Hatt', [['farm animals/cow', 'ko'], ['weather/sun', 'sol'], ['body parts/foot', 'fot']], 2), ends('vehicles/car', 'Bil', [['toys/ball', 'boll'], [A + 'dog', 'hund'], ['pets/mouse', 'mus']], 0)],
   B: [ends(A + 'dog', 'Hund', [[A + 'cat', 'katt'], ['At the Supermarket/bread', 'bröd'], ['weather/sun', 'sol']], 1), ends('miscellaneous/house', 'Hus', [['clothing/shoe', 'sko'], ['classroom/book', 'bok'], ['flowers/rose', 'ros']], 2)] };
-P[S + 'ord-berattande|K:story-sequencing'] = { type: 'K-379', cols: 1, A: [story('snowman', [3, 1, 4, 2])], B: [story('sandwich', [2, 4, 1, 3])] };
-P[S + 'bokstaver|K:word-sentence-tracing'] = { type: 'K-289', seeds: 48, pickA: ['→ val$'], pickB: ['→ sol$'] };
+P[S + 'ord-berattande|K:story-sequencing'] = { type: 'K-379', cols: 1, instr: 'Titta på vad som ändras i berättelsen. Rita en prick i rutan under det som händer först, två prickar under det som händer sedan, och så vidare till fyra. Den som vill skriver siffran.', A: [story('snowman', [3, 1, 4, 2])], B: [story('sandwich', [2, 4, 1, 3])] };
+P[S + 'bokstaver|K:word-sentence-tracing'] = { type: 'K-289', seeds: 48, pickA: ['→ val$'], pickB: ['→ (?:räv|säl|får|mus|lo)$'] };
 P[S + 'bokstaver|K:alphabet-order'] = { type: 'K-223', cols: 1, A: [letters('ghijkl', 'ij'), letters('lmnopq', 'mp')], B: [letters('klmnop', 'mn'), letters('rstuvw', 'tu')] };
 
 const pin = (key, a, b, x = {}) => { P[key] = Object.assign({ seeds: 3, pickA: a, pickB: b }, x); };
@@ -174,14 +179,14 @@ P[Y('math-end', POS, 'K:position-words')] = { type: 'K-064', cols: 2, instr: PLA
 P[Y('math-beginning', ANT, 'K:count-how-many')] = { type: 'K-006', cols: 2, instr: 'Räkna bilderna. Ringa in rutan med lika många prickar.', A: [countDots(5, A + 'horse', [4, 5, 6]), countDots(4, A + 'rabbit', [4, 3, 5])], B: [countDots(5, F + 'apple', [6, 4, 5]), countDots(3, F + 'banana', [2, 3, 4])] };
 P[Y('math-beginning', ANT, 'K:count-out-n')] = { type: 'K-011', seeds: 12, instr: 'Lyssna på talet. Måla precis så många bilder.', pickA: ['→ 3:'], pickB: ['→ 2:'] };
 P[Y('math-beginning', ANT, 'K:subitize')] = { type: 'K-018', cols: 2, instr: 'Titta snabbt. Ringa in rutan med lika många prickar.', A: [Dd(3, A + 'koala', [3, 5, 4]), Dd(2, A + 'fish', [1, 3, 2])], B: [Dd(2, F + 'cherry', [2, 4, 3]), Dd(4, F + 'orange', [3, 4, 5])] };
-P[Y('math-middle', ANT, 'K:subitize')] = { type: 'K-018', cols: 2, instr: LOOK, A: [D(6, A + 'swan', [5, 6, 4]), D(4, A + 'sheep', [4, 3, 5])], B: [D(6, F + 'plum', [6, 5, 4]), D(4, F + 'kiwi', [3, 5, 4])] };
+P[Y('math-middle', ANT, 'K:subitize')] = { type: 'K-018', cols: 2, instr: LOOK, A: [D(6, A + 'swan', [4, 6, 3]), D(4, A + 'sheep', [5, 2, 4])], B: [D(6, F + 'plum', [6, 2, 5]), D(4, F + 'kiwi', [2, 4, 3])] };
 P[Y('math-middle', JMF, 'K:compare-groups#para-ihop-och-jamfor')] = { type: 'K-641', seeds: 24, pickA: ['→ top$', '→ same$'], pickB: ['→ bottom$', '→ same$'] };
-P[Y('math-middle', JMF, 'K:one-more-one-less')] = { type: 'K-443', seeds: 24, instr: MORE1, pickA: ['1 till', '1 färre'], pickB: ['1 färre', '1 till'] };
+P[Y('math-middle', JMF, 'K:one-more-one-less')] = { type: 'K-443', seeds: 48, level: 3, instr: MORE1, pickA: ['1 till.*→ 9$', '1 färre.*→ 2$'], pickB: ['1 färre.*→ 8$', '1 till.*→ 4$'] };
 P[Y('math-end', 'sv-f-ma-talraden-20', 'K:count-forward-missing')] = { type: 'K-019', cols: 1, instr: ROW, A: [numbers(1, 1, [2, 4, 7]), numbers(11, 1, [13, 15, 19])], B: [numbers(1, 1, [3, 7, 9]), numbers(11, 1, [12, 16, 18])] };
-P[Y('math-end', 'sv-f-ma-dela-upp-tal', 'K:take-away')] = { type: 'K-451', seeds: 48, pickA: ['9 − 3 = ?→ 6$', '7 − 2 = ?→ 5$'], pickB: ['10 − 4 = ?→ 6$', '8 − 2 = ?→ 6$'] };
+P[Y('math-end', 'sv-f-ma-dela-upp-tal', 'K:take-away')] = { type: 'K-451', seeds: 48, pickA: ['10 − 3 = ?→ 7$', '9 − 1 = ?→ 8$'], pickB: ['10 − 1 = ?→ 9$', '8 − 3 = ?→ 5$'] };
 P[Y('math-end', 'sv-f-ma-lagga-till-ta-bort', '1:word-problems#nagra-kommer-till')] = { type: 'K-642', cols: 1, instr: TELL, A: [tell(F + 'strawberry', 'Elias plockar 3 jordgubbar och sedan 4 till. Hur många jordgubbar har han nu?', [3, '+', 4, 7])], B: [tell(F + 'pear', 'Alma plockar 5 päron och sedan 2 till. Hur många päron har hon nu?', [5, '+', 2, 7])] };
 
-P[Y('literacy-beginning', S + 'spraklekar', 'K:count-syllables')] = { type: 'K-233', cols: 3, instr: CLAP,
+P[Y('literacy-beginning', S + 'spraklekar', 'K:count-syllables')] = { type: 'K-233', cols: 2, instr: CLAP,
   A: [clap('furniture/couch', 'Soffa', 2), clap('vegetables/potato', 'Potatis', 3), clap('toys/boat', 'Båt', 1)], B: [clap('vegetables/tomato', 'Tomat', 2), clap('miscellaneous/house', 'Hus', 1), clap('forest creatures/squirrel', 'Ekorre', 3)] };
 P[Y('literacy-beginning', S + 'spraklekar', 'K:beginning-sounds')] = { type: 'K-221', cols: 2, instr: SAMESOUND,
   A: [sound('toys/doll', 'Docka', [['weather/sun', 'sol'], ['around the house/door', 'dörr'], [A + 'cat', 'katt']], 1), sound('forest creatures/hedgehog', 'Igelkott', [['winter/ice', 'is'], ['classroom/book', 'bok'], [A + 'dog', 'hund']], 0), sound('body parts/leg', 'Ben', [[A + 'fish', 'fisk'], ['miscellaneous/house', 'hus'], ['toys/ball', 'boll']], 2)],
@@ -195,14 +200,17 @@ const NAT = 'sv-f-no-naturen-runt-oss', MAT = 'sv-f-no-mat-och-halsa';
 pin(Y('science-beginning', NAT, 'K:living-nonliving'), ['inte lever.*sten', 'Fågeln lever'], ['Leksaksbilen lever', 'Vad växer och blir större'], { type: 'K-201' });
 pin(Y('science-middle', NAT, 'K:fruit-vegetable'), ['grönsak.*morot', 'Päronet är en grönsak'], ['ska bort.*broccoli', 'visar en frukt.*→ .*päron'], { type: 'K-202' });
 pin(Y('science-middle', MAT, 'K:shared-meal'), ['Vi skrapar', 'knuffas i kön'], ['Vi tar lagom', 'mjölk ur'], { type: 'K-969' });
+pin(Y('social-end', 'sv-f-so-trygg-ute-och-hemma', 'K:road-safety#trafikljuset-rod-gul-gron'), ['du får gå', 'röda lampan sitter'], ['bilarna ska stå stilla', 'lyser gult'], { type: 'K-373' });
+pin(Y('social-end', 'sv-f-so-nara-och-langt-borta', 'K:sami-national-day'), ['Vilken färg finns inte', 'har egna språk'], ['flagga har en ring', 'Den blå delen'], { type: 'K-104' });
+pin('sv-f-so-trygg-ute-och-hemma|K:road-safety#trafikljuset-rod-gul-gron', ['bilarna får köra', 'där det finns ett trafikljus'], ['Jag tittar åt båda', 'du ska vänta'], { type: 'K-373' });
 pin(Y('science-end', 'sv-f-no-sma-forskare', 'K:scientist-tools'), ['Vad visar vilken sak', 'Ett måttband'], ['Hur mycket vatten', 'En linjal visar'], { type: 'K-896' });
 
 // ================================================================================ placement
 // four true statements in one form: one that is not true instead
 P['sv-f-so-trygg-ute-och-hemma|K:bullying-say-stop-help-tell'] = { type: 'K-808', seeds: 24, pickA: ['→ ställer sig bredvid$', 'har gjort fel'], pickB: ['hemligt', '→ berättar för en vuxen$'] };
 P['placement-letters-sounds|' + S + 'spraklekar|K:beginning-sounds'] = { type: 'K-221', cols: 2, instr: 'Säg vad bilderna heter. Ringa in den som börjar med samma ljud.',
-  A: [sound('miscellaneous/house', 'Hus', [['classroom/book', 'bok'], [A + 'dog', 'hund'], ['toys/ball', 'boll']], 1), sound('around the house/key', 'Nyckel', [['weather/sun', 'sol'], [A + 'cat', 'katt'], ['body parts/nose', 'näsa']], 2), sound('vehicles/train', 'Tåg', [['vegetables/tomato', 'tomat'], ['forest creatures/bear', 'björn'], ['clothing/shoe', 'sko']], 0)],
-  B: [sound('vegetables/cucumber', 'Gurka', [[A + 'pig', 'gris'], [A + 'fish', 'fisk'], ['miscellaneous/house', 'hus']], 0), sound('pets/mouse', 'Mus', [['toys/ball', 'boll'], ['around the house/key', 'nyckel'], ['space/moon', 'måne']], 2), sound('farm animals/cow', 'Ko', [['furniture/bed', 'säng'], [A + 'rabbit', 'kanin'], ['vehicles/boat', 'båt']], 1)] };
+  A: [sound('miscellaneous/house', 'Hus', [['classroom/book', 'bok'], [A + 'dog', 'hund'], ['toys/ball', 'boll']], 1, LIKA), sound('around the house/key', 'Nyckel', [['weather/sun', 'sol'], [A + 'cat', 'katt'], ['body parts/nose', 'näsa']], 2, LIKA), sound('vehicles/train', 'Tåg', [['vegetables/tomato', 'tomat'], ['forest creatures/bear', 'björn'], ['clothing/shoe', 'sko']], 0, LIKA)],
+  B: [sound('vegetables/cucumber', 'Gurka', [[A + 'pig', 'gris'], [A + 'fish', 'fisk'], ['miscellaneous/house', 'hus']], 0, LIKA), sound('pets/mouse', 'Mus', [['toys/ball', 'boll'], ['around the house/key', 'nyckel'], ['space/moon', 'måne']], 2, LIKA), sound('farm animals/cow', 'Ko', [['furniture/bed', 'säng'], [A + 'rabbit', 'kanin'], ['vehicles/boat', 'båt']], 1, LIKA)] };
 P['placement-addition-subtraction-facts|sv-f-ma-sortera-dela-upp|K:combine-groups'] = { type: 'K-028', cols: 1, A: [together(A + 'cat', 3, 2, 3)], B: [together(F + 'apple', 2, 4, 3)] };
 
 module.exports = { P };

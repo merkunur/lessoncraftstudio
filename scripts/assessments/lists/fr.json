@@ -250,6 +250,65 @@
   },
   "fr3-grandeurs-monnaie": {
    "2:shopping-money#grandeurs-monnaie-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "frk-lit-rentree-ecouter-parler": {
+   "K:all-about-me-personal#c-est-moi": "[fr-units-k] A child talks about himself: every answer is right. The adult listens and writes it down.",
+   "K:talk-rules#regles-de-parole": "[fr-units-k] Keeping the rules of talk is seen in the circle, not on a sheet."
+  },
+  "frk-lit-syllabes": {
+   "K:how-many-words#les-mots-de-la-phrase": "[fr-units-k] A printed sentence shows how many words it has; the child must count them by ear.",
+   "K:count-syllables#classer-par-syllabes": "[fr-units-k] Length: a check of the grande section has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "frk-lit-mots-categories": {
+   "K:word-picture-match#l-imagier-de-la-semaine": "[fr-units-k] Cards to cut out and to name aloud.",
+   "K:category-sort#decouper-et-trier": "[fr-units-k] A sheet to cut and glue; sorting is asked in another part.",
+   "K:category-odd-one-out#chercher-l-intrus": "[fr-units-k] The pages of this type do not give two forms with different tasks.",
+   "K:bilingual-cards#un-mot-plusieurs-langues": "[fr-units-k] The languages of the children of this class: there is no key for them."
+  },
+  "frk-lit-ecouter-des-histoires": {
+   "K:left-to-right#de-gauche-a-droite": "[fr-units-k] Seen when the child follows a line with the finger.",
+   "K:story-who-where#qui-ou-quoi": "[fr-units-k] The story is too long for a card; it is told in the lesson.",
+   "K:story-that-repeats#le-conte-en-randonnee": "[fr-units-k] The tale is told and played; the animals are put in order there.",
+   "K:story-sequencing#d-abord-ensuite-enfin": "[fr-units-k] A sheet to cut and glue; the order of pictures is asked in another part.",
+   "K:story-questions#j-ecoute-et-je-reponds": "[fr-units-k] The story is too long for a card; the child answers aloud."
+  },
+  "frk-lit-comptines-rimes": {
+   "K:rhyme#relier-les-rimes": "[fr-units-k] The pictures to join stand in one frame for the whole page; rhymes are asked in two other parts.",
+   "K:rhyme#memory-des-rimes": "[fr-units-k] A game with cards to cut out.",
+   "K:say-close-sounds#consonnes-proches": "[fr-units-k] The child has to say the sounds; the adult listens.",
+   "K:say-close-sounds#s-ch-j-et-br-cr-bl": "[fr-units-k] The child has to say the sounds; the adult listens."
+  },
+  "frk-lit-alphabet-trois-ecritures": {
+   "K:beginning-sounds#nom-et-son-de-la-lettre": "[fr-units-k] Length: a check of the grande section has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:letter-formation#ecrire-en-capitales": "[fr-units-k] The course of the letter is seen while the hand writes.",
+   "K:letter-identification#b-d-p-q": "[fr-units-k] Length: a check of the grande section has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "frk-lit-dire-raconter": {
+   "K:tell-an-experience#je-raconte": "[fr-units-k] Telling is heard, not circled.",
+   "K:say-what-i-did#avant-pendant-apres": "[fr-units-k] Length: a check of the grande section has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:say-when#hier-aujourd-hui-demain": "[fr-units-k] « Elle a sauté » can be this morning as well as yesterday: a card has two right answers unless the adult sets the scene."
+  },
+  "frk-lit-entendre-les-sons": {
+   "K:beginning-sounds#l-ou-r": "[fr-units-k] Length: a check of the grande section has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:say-close-sounds#a-ou-an-o-ou-on": "[fr-units-k] The child has to say the sounds; the adult listens.",
+   "K:sound-position#je-l-entends-dans-le-mot": "[fr-units-k] Length: a check of the grande section has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:sound-position#debut-milieu-fin": "[fr-units-k] Length: a check of the grande section has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "frk-lit-contes-et-personnages": {
+   "K:retell-beginning-middle-end#je-raconte-le-conte": "[fr-units-k] Retelling is heard, not circled.",
+   "K:same-tale-two-languages#la-meme-histoire-en-deux-langues": "[fr-units-k] The languages of the children of this class.",
+   "K:story-reminds-me-of#cette-histoire-me-rappelle": "[fr-units-k] What a story reminds a child of has no key."
+  },
+  "frk-lit-a-quoi-servent-les-ecrits": {
+   "K:text-layouts#reconnaitre-a-la-mise-en-page": "[fr-units-k] Length: a check of the grande section has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:numbered-steps-how-to#suivre-une-recette": "[fr-units-k] Length: a check of the grande section has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "frk-lit-premiers-ecrits": {
+   "K:dictate-a-story#je-dicte-tu-ecris": "[fr-units-k] Dictation to the adult: a text, not a card.",
+   "K:spoken-written-words#un-mot-dit-un-mot-ecrit": "[fr-units-k] Seen when the child points word by word.",
+   "K:word-sentence-tracing#copier-en-capitales": "[fr-units-k] The course of the letters is seen while the hand writes.",
+   "K:spaces-between-words#la-phrase-ecrite": "[fr-units-k] Seen when the child points word by word.",
+   "K:small-moment-draw-write#mon-dessin-et-ma-phrase": "[fr-units-k] A drawing and a sentence of the child: no key."
   }
  },
  "instruction": {
@@ -430,9 +489,55 @@
   "G2-261": "Regarde les masses marquées sur la balance. Écris combien de grammes pèse l'objet.",
   "G2-239": "Lis le tableau. Colorie une barre pour chaque ligne du tableau.",
   "G2-268": "L'axe est horizontal. Colorie les cases sous l'axe pour que le dessin soit symétrique.",
-  "G1-305": "Dis le mot de l’image. Combien de syllabes entends-tu ? Entoure le nombre."
+  "G1-305": "Dis le mot de l’image. Combien de syllabes entends-tu ? Entoure la case qui a autant de points.",
+  "K-921": "Regarde l'étiquette du haut. Entoure la même.",
+  "K-922": "Écoute. Dis-tu « tu » ou « vous » ? Entoure l'image.",
+  "K-923": "Regarde l'image. Entoure le pouce levé ou le pouce baissé.",
+  "K-903": "Écoute le bruit, les yeux fermés. Entoure ce qui fait ce bruit.",
+  "K-930": "Écoute. Entoure la voix qu'il faut.",
+  "K-233": "Dis le mot et frappe les syllabes. Écris combien il y en a.",
+  "K-904": "Frappe les syllabes des trois mots. Entoure le plus long.",
+  "K-111": "Dis le mot. Entoure l'image du mot qui finit par la même syllabe.",
+  "K-912": "Dis le mot et enlève la syllabe. Entoure ce qui reste.",
+  "K-042": "Trace un trait de chaque image vers le bac où elle va.",
+  "K-043": "Entoure l'image qui n'a pas sa place.",
+  "K-351": "Relie l'image à son contraire.",
+  "K-935": "Écoute la question. Entoure le bon animal.",
+  "K-925": "Écoute le nom d'une partie du livre. Entoure l'image qui la montre.",
+  "K-379": "Regarde bien les images. Écris les numéros dans l'ordre de l'histoire.",
+  "K-113": "Écoute. Entoure le visage qui montre ce que ressent l'enfant.",
+  "K-910": "Écoute la comptine. Entoure l'image du mot qui rime.",
+  "K-352": "Dis les deux mots. S'ils riment, entoure la coche. Sinon, entoure la croix.",
+  "K-232": "Relie chaque image à celle qui rime avec elle.",
+  "K-914": "Écoute bien le mot. Entoure son image.",
+  "K-229": "Regarde la lettre de la case. Entoure chaque lettre pareille.",
+  "K-222": "Regarde la capitale. Entoure la même lettre en minuscule.",
+  "K-115": "Regarde le mot du haut. Entoure le même mot en cursive.",
+  "K-223": "Écris les lettres qui manquent dans l'alphabet.",
+  "K-535": "Dis les deux mots. Même son au début : entoure la coche. Sinon, entoure la croix.",
+  "K-378": "Dis le mot. Entoure le son que tu entends.",
+  "K-916": "Dis le mot lentement. Entoure l'endroit où tu entends le son.",
+  "K-329": "Dis le mot lentement. Fais un point pour chaque son, puis écris combien il y en a.",
+  "K-120": "Écoute la phrase. Entoure l'image des enfants dont on parle.",
+  "K-288": "Dis le nom de l'image. Entoure le petit mot qui va devant.",
+  "K-928": "Écoute tous les indices. Entoure la réponse.",
+  "K-937": "Écoute le début de la phrase. Entoure l'image qui la finit bien.",
+  "K-121": "Regarde l'objet et écoute la question. Entoure le personnage.",
+  "K-940": "Écoute l'histoire. Entoure ce qui arrive ensuite.",
+  "K-944": "Écoute la phrase. Entoure le personnage qui parle.",
+  "K-943": "Écoute. Entoure l'image du bon conte.",
+  "K-905": "Écoute la question. Entoure la bonne image.",
+  "K-123": "Écoute la question. Entoure l'affichage où tu trouves la réponse.",
+  "K-938": "Écoute le texte. Entoure ce que c'est.",
+  "K-739": "Écoute. Entoure ce qu'il faut écrire.",
+  "K-125": "Dis le mot lentement. Cherche où il est écrit et entoure-le.",
+  "K-837": "Dis le mot lentement. Entoure la lettre qui manque.",
+  "K-951": "Écoute ce que l'enfant aime. Entoure le livre à choisir."
  },
- "noCheck": {},
+ "noCheck": {
+  "frk-lit-geste-graphisme": "[fr-units-k] What this unit teaches is a gesture: posture, grip, the direction of the stroke. It is seen while the child draws, not on the finished sheet; the unit text says what to watch and to write in the carnet de suivi.",
+  "frk-lit-ecrire-en-cursive": "[fr-units-k] The course of each cursive letter is seen only while the hand writes it; a finished letter can look right and be drawn the wrong way round. The unit text says what to watch, letter by letter."
+ },
  "dropType": {
   "G1-477": "[fr-math-checks] A page of clocks and words joined by lines: the cutter takes rows apart that belong together, so a clock can stand beside words that do not name it.",
   "G1-140": "[fr-math-checks] The cutter makes one card of one object; the child can only number three objects that stand together.",
@@ -557,7 +662,8 @@
   "G1-061",
   "G2-663",
   "G2-665",
-  "G1-741"
+  "G1-741",
+  "K-925"
  ],
  "avoidPicturesOf": {
   "G3-342": [
@@ -690,6 +796,16 @@
   "G1-331": [
    "flag",
    "flags"
+  ],
+  "K-535": [
+   "camel"
+  ],
+  "K-233": [
+   "camel",
+   "train"
+  ],
+  "K-042": [
+   "camel"
   ]
  },
  "avoidNums": {
@@ -802,7 +918,10 @@
   "G2-252": 1,
   "G2-264": 1,
   "G2-268": 1,
-  "G2-253": 1
+  "G2-253": 1,
+  "K-930": 2,
+  "K-925": 2,
+  "K-739": 2
  },
  "onlyText": {
   "G2-223": "([1-9]00 \\+.*){2}",
@@ -835,7 +954,8 @@
   "G3-344": "dunit",
   "G2-518": "regroup",
   "G2-291": "regroup",
-  "G1-229": "denoms"
+  "G1-229": "denoms",
+  "K-925": "part"
  },
  "kindOps": [
   "K-268"
@@ -845,7 +965,11 @@
   "G2-291"
  ],
  "turnB": [
-  "K-033"
+  "K-033",
+  "K-352",
+  "K-943",
+  "K-916",
+  "K-378"
  ],
  "askAgain": [
   "K-064"
@@ -923,7 +1047,19 @@
   "K-066",
   "K-067",
   "K-065",
-  "K-308"
+  "K-308",
+  "K-352",
+  "K-535",
+  "K-378",
+  "K-922",
+  "K-923",
+  "K-930",
+  "K-916",
+  "K-944",
+  "K-943",
+  "K-938",
+  "K-739",
+  "K-113"
  ],
  "kindRegroup": [
   "G3-357",
@@ -1052,6 +1188,16 @@
    "mixKinds": [
     "G1-051"
    ]
+  },
+  "frk-lit-dire-raconter": {
+   "turnB": [
+    "K-288"
+   ]
+  },
+  "frk-lit-entendre-les-sons": {
+   "avoidAns": {
+    "K-329": "^[4-9]$"
+   }
   }
  },
  "onlyPictures": {
@@ -1270,5 +1416,10 @@
   "G2-731": 1,
   "K-230": 1,
   "G1-305": 1
+ },
+ "listenMark": "^(frk-observer-et-reflechir$|frk-lit-|year-k-literacy)",
+ "keyNote": {
+  "K-125": "Reconnaître n'est pas exigé en fin de GS : observez si l'enfant s'appuie sur une ou deux lettres.",
+  "K-943": "Racontez de nouveau les deux contes dans la semaine, avant ce bilan."
  }
 }

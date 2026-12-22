@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * verify-fr-math-gaps.js — the gate of Batch fr-math-gaps (Daily Teaching System, French maths GS to CE2, 2026-12-22): 57 new
+ * verify-fr-math-gaps.js — the gate of Batch fr-math-gaps (Daily Teaching System, French maths GS to CE2, 2026-12-22): 61 new
  * types and the French pages of 17 existing types (types/_shared/native/fr.math-gaps.js).
  *
  *   1 registry   every type loads with its French page, exercise type in the taxonomy, title <= 70 and unique in French, three
@@ -10,6 +10,9 @@
  *                nets, balances); French typography; numbers inside the limits of the grade (CP 100, CE1 1 000, CE2 10 000, no ×
  *                in CP, no ÷ before CE2 except as a sign in CE1 stories); five copies that differ; three levels that differ
  *   3 tells      the place of the right option over all copies, the right option the only longest one
+ *   3b review  what the native reviewer found by eye, measured on every copy: an answer printed further on, one order of answers
+ *                on all copies, keys of the teacher = boxes of the child, a level line that names something the level does not ask,
+ *                a colon after a calculation, elision before names, tips with numbers that are not on the copy, answers all the same, a row already in order, the same calculation twice, a calculation that the example of the page already does
  *   4 render     levels 1-3 x copies 1-2 through the print pipeline: lints, the type's verify, text cut off
  *   5 poisons    every check fed a broken page must fail; a clean page must pass
  *
@@ -41,7 +44,7 @@ const G = path.join(REPO, 'frontend', 'content', 'teaching-graph');
 function registry() {
   const STR = J(path.join(WG, 'i18n', 'strings.fr.json')), ADD = J(path.join(G, 'type-additions.json')).types, PTS = new Set([...J(path.join(G, 'extra-points.json')).points, ...J(path.join(G, 'points.json')).points].map((p) => p.tp || p.id));
   const TAX = fs.readFileSync(path.join(REPO, 'frontend', 'config', 'topics-taxonomy.json'), 'utf8'), titles = new Map(); for (const [id, s] of Object.entries(STR)) { const t = norm(s.title).toLowerCase(); titles.set(t, (titles.get(t) || []).concat(id)); }
-  if (!ONLY.length) ok(NEW.length === 57 && SIB.length === 17, `${NEW.length} new types and ${SIB.length} French pages of existing types, 57 and 17 wanted`);
+  if (!ONLY.length) ok(NEW.length === 61 && SIB.length === 17, `${NEW.length} new types and ${SIB.length} French pages of existing types, 61 and 17 wanted`);
   for (const id of IDS) {
     const t = types[id]; if (!t) continue; const s = STR[id]; if (!ok(!!s, `${id}: no French strings`)) continue;
     ok(s.title.length <= 70 && titles.get(norm(s.title).toLowerCase()).length === 1, `${id}: title too long or used twice: ${s.title}`);
@@ -258,7 +261,7 @@ function keyCheck(where, id, calc, key, opts, $it, $, rows) {
     case 'fsa2': { const m = /^(Le|La) (cube|pavé|pyramide) a \[(\d+)\] (faces?|sommets?|arêtes?) de (plus|moins) que (?:le|la) (cube|pavé|pyramide)/.exec(rest); if (!F(!!m, 'the sentence')) return; const i = /^f/.test(m[4]) ? 0 : /^s/.test(m[4]) ? 1 : 2, d = SOL[m[2]][i] - SOL[m[6]][i]; F(d * (m[5] === 'plus' ? 1 : -1) === +m[3], 'the difference'); return; }
     case 'billet': F(val(K) === 100 * sum(n) && opts.length === 3, 'the note of the same value'); return;
     case 'echange': { const m = /(\d+) €, c’est .*? de (\d+) €/.exec(rest); num(Number(m[1]) / Number(m[2])); return; }
-    case 'manque': F(n[0] + n[2] === n[1], 'the euros that are missing'); return;
+    case 'manqueuro': F(n[0] + n[2] === n[1], 'the euros that are missing'); return;
     case 'sacs': F($it.closest('.l2-card').find('[data-fm-bag]').length === n[0] && Number($it.closest('.l2-card').find('[data-fm-bag]').attr('data-fm-bag')) === n[1], 'the bags of the picture'); return;
     case 'parts': F(n[0] === n[1] * n[2] && Number(A('data-fm-loose')) === n[0], 'equal groups'); return;
     case 'rep': F(K === Array(n[0]).fill(n[1]).join(' + ') && opts.filter((o) => val(o) === n[0] * n[1]).length === 1, 'the repeated addition'); return;
@@ -353,11 +356,63 @@ function checkPage(id, lv, v, html, extra, T) {
     try { keyCheck(where, id, calc, key, o, $it, $, rows); } catch (e) { ok(false, `${where}: ${norm(calc)}: the gate stops: ${e.message}`); }
   });
   const x = norm(cheerio.load((extra || []).map((p) => p.bodyHtml).join(' '), null, false).root().text()); ok(x.length > 80, `${where}: no teacher page`); if (items.length) ok(/Corrigé/.test(x), `${where}: teacher page without the key`);
-  ok(!/undefined|NaN|\[object|\{[A-Z]+\}|\*\*/.test(x), `${where}: broken text on the teacher page`);
+  ok(!/undefined|NaN|\[object|\{[A-Z]+\}|\*\*/.test(x), `${where}: broken text on the teacher page`); { const p1 = /(^|[^\d,.E])1 (?!fois|bras|sous|dans)\p{Ll}{3,}s(?!\p{L})/u.exec(x); ok(!p1, `${where}: 1 with a plural on the teacher page: ${p1 && p1[0]}`); }
   // an answer written before its letter was drawn stands under the letter of the row above
   for (const e of (((/Corrigé(.*?)(?:Ce qui compte|Conseil|$)/.exec(x) || [])[1]) || '').split(/(?=Exercice \d : )/)) { const l = e.replace(/^\s*Exercice \d : /, '').split(' · ').map((q) => /^\s*([a-l]\)|(rond|carré|triangle|étoile|losange) :)/.test(q)); ok(l.every(Boolean) || !l.some(Boolean), `${where}: the key has an answer without its letter: ${e.trim().slice(0, 60)}`); }
   return { keys, pos };
 }
+/* ------------------------------------------------ the seven checks of the native review (22 Dec) */
+const VOWNAME = /(^|[\s«(])(de|que|ne|se|jusque|lorsque|puisque) (?=[AEIOUÉÈÊÎ]\p{Ll})/u, CALCOLON = /[+−×÷=]\s?\d[\d\s\u202f,]*\s?:(?!\d)/u;
+const plainNums = (s) => (s.replace(/(\d)[\u202f\u00a0](?=\d{3}(?!\d))/g, '$1').match(/\d+(?:,\d+)?/g) || []);
+const leafs = ($, root) => $(root).find('*').addBack().contents().filter((i, e) => e.type === 'text' && !$(e).closest('style').length).get();
+/** words of a level line and what the page must have for them */
+const LINE = [
+  [/vrai|faux/i, ($, t) => /vrai/.test(t)], [/(?<!\p{L})relie/iu, ($, t) => /relie/i.test(t)], [/tableau/i, ($, t, h) => /data-fm-table|tableau/i.test(h)], [/horloge/i, ($, t) => /horloge/i.test(t)], [/problème|résou/i, ($, t) => /\?/.test(t)],
+  [/durée|heure de fin/i, ($, t) => /(combien de temps|durée|\d h|finit)/i.test(t)], [/(?<!\p{L})rang/iu, ($, t) => /range|rang|numérote|écris 1 |\d(e|er|re)\b/i.test(t)], [/poids/i, ($, t) => /poids|pesée|balance/i.test(t)], [/(?<!\p{L})recul/iu, ($, t) => /recul|en arrière/i.test(t)],
+  [/déplacement|(?<!\p{L})chemin/iu, ($, t) => /avance|pivote|chemin|tourne/i.test(t)], [/corrige/i, ($, t) => /corrige|fausse/i.test(t)], [/(?<!\p{L})place/iu, ($, t) => /place|repérer|écris son nom/i.test(t)], [/(?<!\p{L})trace/iu, ($, t) => /trace|dessine|termine|avec ta règle/i.test(t)], [/prolonge|continue/i, ($, t) => /continue|prolonge|avance de/i.test(t)],
+  [/compare/i, ($, t) => /compar|<|plus (?:grand|lourd|long|court|cher|petit|de|élevé)|le plus|autant|on a ajouté/i.test(t)], [/choisis/i, ($, t) => $('[data-c3-opt]').length > 0 || /choisis| ou /i.test(t)], [/mesure/i, ($, t) => /mesure/i.test(t)], [/équerre/i, ($, t) => /équerre/i.test(t)], [/dessine/i, ($, t) => /dessine/i.test(t)], [/colorie/i, ($, t) => /colori/i.test(t)], [/estime/i, ($, t) => /estim|à peu près|environ|repère/i.test(t)], [/phrase/i, ($, t) => /\p{L}{3,} [^|]*…|\p{L}{3,} \p{L}+/u.test(t)], [/lettre/i, ($, t) => /lettre/i.test(t)], [/fraction/i, ($, t) => /fraction|\d/.test(t)], [/indice|devin/i, ($, t) => /je suis|suis-je|devin|indice/i.test(t)],
+];
+/** a number of a tip that is not printed on the copy must follow from numbers that are: a sum, a product, a rounding, tens and hundreds in it */
+const ROUND = [0, 1, 2, 3, 5, 10, 60, 100, 1000];
+function derived(n0, tip, have, leaf) {
+  const N = (s) => Number(String(s).replace(',', '.')), n = N(n0); if (ROUND.includes(n)) return true;
+  const pairs = (l) => l.some((a, i) => l.some((b, j) => (i !== j || a <= 1000) && [a + b, a - b, a * b].some((x) => Math.abs(x - n) < 1e-9)));
+  const T0 = plainNums(tip); let known = T0.filter((x) => have.has(x)).map(N); for (let k = 0; k < 3; k++) known = [...new Set([...known, ...T0.map(N).filter((x) => ROUND.includes(x) || [...known, ...ROUND].some((a) => [...known, ...ROUND].some((b) => (known.includes(a) || known.includes(b)) && [a + b, a - b, a * b, b ? a / b : 0].some((y) => Math.abs(y - x) < 1e-9))) || known.some((a) => [10, 100, 1000].some((d) => Math.floor(a / d) === x || Math.round(a / d) * d === x || Math.ceil(a / d) * d === x) || Math.ceil(a) === x || Math.floor(a) === x))])];
+  return known.includes(n) || leaf.some((s) => { const l = plainNums(s).map(N); return l.length > 1 && l.length < 5 && pairs(l); });
+}
+function reviewChecks(id, lv, v, html, extra, keys, line) {
+  const $ = cheerio.load(html, null, false), out = [], secs = $('.fm-s').toArray();
+  // 1. an answer that is printed further on
+  const body = norm($('[data-dk]').clone().find('style').remove().end().text()), flat = (s) => norm(s).replace(/\s/g, '');
+  $('[data-c3-item]').each((i, e) => { const calc = $(e).attr('data-fr-calc') || '', key = $(e).attr('data-c3-key') || ''; if ($(e).find('[data-c3-opt]').length) return;
+    const line1 = calc.replace(/^[a-z0-9]+:/i, '').split('|')[0]; if (/\[/.test(line1) && /=/.test(line1) && !/ (le|la|les|une?) /.test(line1)) { const f = flat(line1.replace(/[[\]]/g, '')); if (f.length > 4 && flat($('.fr-t').map((j, x) => ($(x).children().length ? '' : $(x).text() + '|')).get().join('')).includes(f)) out.push(`printed elsewhere: ${norm(line1)}`); }
+    const kn = plainNums(key); if (kn.length !== 1 || kn[0].length < 2 || kn[0] === '10' || !/^[\d\s\u202f,]+$/.test(key)) return;
+    const card = $(e).closest('.l2-card'); if (!card.length) return; const all = card.find('*').addBack().contents().toArray(), at = all.findIndex((x) => $(x).closest('[data-c3-item]').is($(e))); let near = 0;
+    const nodes = []; const walk = (x) => { if (x === e) { nodes.push('@'); return; } if (x.type === 'text') { nodes.push(x.data); return; } if (x.name === 'style' || x.name === 'svg') return; (x.children || []).forEach(walk); }; walk(card[0]); void all; void at; void near;
+    const p = nodes.indexOf('@'); const after = nodes.slice(p + 1).join(' '), before = nodes.slice(0, p).join(' '); if (p >= 0 && plainNums(after).includes(kn[0]) && !plainNums(before).includes(kn[0]) && !/^(rang|chiffre|cmp)/.test(calc)) out.push(`printed further on in the same card: ${kn[0]} (${norm(calc).slice(0, 60)})`); });
+  // 3. keys of the teacher = boxes of the child
+  const perSec = secs.map((s) => { const items = $(s).find('[data-c3-item]').toArray(), g = new Set(); items.forEach((e) => { const o = $(e).closest('[data-fm-onekey]'), f = $(e).closest('[data-fm-frac]'); g.add(o.length ? o[0] : f.length ? f[0] : e); }); return g.size; });
+  const kSec = secs.map((s, i) => (keys || []).filter((k) => parseInt(k[0], 10) === i + 1).length); if (perSec.join() !== kSec.join()) out.push(`keys and boxes: ${kSec.join('+')} keys, ${perSec.join('+')} answers`);
+  // 8. an exercise whose answers are all the same, a row to put in order that already stands in order
+  secs.forEach((s, i) => { const k = $(s).find('[data-c3-item]').map((j, e) => $(e).attr('data-c3-key')).get(); if (k.length > 2 && new Set(k).size === 1) out.push(`exercise ${i + 1}: every answer is « ${k[0]} »`); if (/^1\|2\|3(\|4)*$/.test(k.join('|'))) out.push(`exercise ${i + 1}: already in order`); });
+  // 9. the same calculation asked twice on a page (the first answer gives the second); G1-907 level 1 builds 50 − 7 on 10 − 7 on purpose, two stories may share a step
+  if (!['G1-907', 'G1-908', 'G2-159'].includes(id)) { const seen = {}; $('[data-fr-whole]').each((i, e) => { const k = norm($(e).attr('data-fr-whole')), a = /^(\S+) ([+−×÷]) (\S+) = .*?(\S+)$/.exec(k), b = a ? null : /^(\S+) = (\S+) ([+−×÷]) (\S+)$/.exec(k), q = a ? a.slice(1) : b ? [b[2], b[3], b[4], b[1]] : null; if (!q || /^[12]$/.test(q[2])) return; const w = q.join(' '); if (seen[w]) out.push(`the same calculation twice: ${w}`); seen[w] = 1; }); }
+  // 10. a calculation of the page that its own example already does
+  { const ex = ` ${norm($('.fr-p[data-fr-read]').filter((i, e) => !$(e).closest('.fm-s').length).map((i, e) => $(e).text()).get().join(' '))} `; $('[data-fr-calc]').each((i, e) => { const m = /^(?:eq|pb):\[?(\d+)\]?(?: €)? ([+−×÷]) \[?(\d+)\]?(?![\d,])/.exec(norm($(e).attr('data-fr-calc')).replace(/(\d) (?=\d{3})/g, '$1')); if (m && new RegExp(`${/[×÷]/.test(m[2]) ? '[^\\d,×÷]' : '[^\\d,+−×÷]'} ${m[1]} ${m[2] === '+' ? '[+]' : m[2]} ${m[3]} (?!${/[×÷]/.test(m[2]) ? '[×÷]' : '[+−×÷]'})`).test(ex)) out.push(`the example already does ${m[1]} ${m[2]} ${m[3]}`); }); }
+  // 5, 6
+  const x = norm(cheerio.load((extra || []).map((p) => p.bodyHtml).join(' '), null, false).root().text()), leaf = $('.fr-t, .fr-p').map((i, e) => ($(e).find('.fr-t, .fr-p').length ? '' : $(e).text())).get();
+  for (const s of leaf.concat(x)) { if (CALCOLON.test(s)) out.push(`a colon after a calculation: ${s.match(CALCOLON)[0]}`); const m = VOWNAME.exec(s); if (m) out.push(`elision before a name: ${s.substr(m.index, 24)}`); }
+  // 7
+  const tip = ((/Conseil(.*?)(?:Corrigé|Ce qui compte|Objectif de|$)/.exec(x) || [])[1] || ''), have = new Set(plainNums(leaf.join(' | ') + ' | ' + $('svg text').map((i, e) => $(e).text()).get().join(' | ') + ' | ' + (keys || []).map((k) => k[1]).join(' | ') + ' | ' + $('[data-c3-opt]').map((i, e) => $(e).attr('data-c3-opt')).get().join(' | ')));
+  const bad = plainNums(tip.replace(/(à peu près|environ) [\d\s]+|\d+ minutes environ/g, '')).filter((n) => !have.has(n) && !derived(n, tip, have, leaf)); if (bad.length) out.push(`tip with numbers that are not on the copy: ${bad.join(', ')} « ${tip.trim().slice(0, 90)} »`);
+  // 4
+  if (line) for (const [re, f] of LINE) if (re.test(line) && !f($, body, html)) out.push(`the level line says « ${line} », nothing on the page for ${re}`);
+  return out;
+}
+/** 2. one order of answers on every copy: the keys of each exercise, copy by copy */
+const secKeys = (html) => { const $ = cheerio.load(html, null, false); return $('.fm-s').toArray().map((s) => $(s).find('[data-c3-item]').map((i, e) => $(e).attr('data-c3-key')).get().join('|')); };
+const frozen = (l) => (l[0] || []).map((k, i) => (k && k.includes('|') && l.every((c) => c[i] === k) ? `exercise ${i + 1}: ${k.slice(0, 60)}` : '')).filter(Boolean);
+const levelLine = (id, lv) => { const s = withLevelInstruction(resolveStrings(id, 'fr', types[id]), id, lv, 'fr'); return s.instruction || ''; };
 const build = (id, lv, v) => (types[id] || loadType(id)).build({ theme: null, difficulty: lv, locale: 'fr', unit: null }, { rng: makeRng(instanceSeed({ typeId: id, theme: null, difficulty: lv, seedEpoch: 1, variant: v, unit: null })), variant: v, seedVariant: v });
 /** labels that always stand in the same order (vrai / faux, units from small to large, positions of a strip): the place says nothing */
 const fixedSet = (T, f) => T.sets && T.sets[f] && T.sets[f].size === 1;
@@ -386,7 +441,8 @@ function poisons() {
   }
   const base = IDS.includes('G1-909') ? ['G1-909', 1] : [IDS[0], 1], r0 = build(base[0], base[1], 1), H = r0.bodyHtml, on = (name, h, re, ex = r0.extraPages, id = base[0]) => want(name, judge(() => checkPage(id, base[1], 1, h, ex, null)), re), put = (s) => H.replace(/<\/div>\s*$/, `<span class="fr-t">${s}</span></div>`);
   for (const [s, re] of [['Où est-il?', /no space before/], ['Où est-il ?', /can break before \? !/], ["l'arbre", /straight quote/], ['« oui »', /inside « »/], ['Attends...', /three full stops/], ['5 €', /before €/], ['1234', /thin space/], ['Combien de élèves', /apostrophe/], ['1 jetons', /1 with a plural/], ['une pipe', /forbidden/], ['undefined', /broken text/], ['un [mot]', /in brackets/], ['101', /beyond 100/], ['3\u00a0×\u00a02', /× or ÷/]]) on(`text « ${s} »`, put(s), re);
-  on('no teacher page', H, /no teacher page/, []); on('key moved by one letter', H, /without its letter/, r0.extraPages.map((p) => ({ ...p, bodyHtml: p.bodyHtml.replace(/a\) /, '') }))); on('open slot', put('<b data-s1-slot="x"></b>'), /open picture slot/);
+  on('1 with a plural on the teacher page', H, /1 with a plural on the teacher/, r0.extraPages.map((p) => ({ ...p, bodyHtml: p.bodyHtml.replace(/Conseil/, 'Conseil 1 groupes ') })));
+  on('no teacher page', H, /no teacher page/, []); on('key moved by one letter', H, /without its letter/, r0.extraPages.map((p) => ({ ...p, bodyHtml: p.bodyHtml.replace(/a\)\s/, '') }))); on('open slot', put('<b data-s1-slot="x"></b>'), /open picture slot/);
   { const $ = cheerio.load(H, null, false), it = $('[data-c3-item]').filter((i, e) => $(e).find('[data-c3-opt]').length > 1).first(), o = it.find('[data-c3-opt]'); o.attr('data-c3-right', '1'); on('two right options', $.html(), /right options/); }
   { const $ = cheerio.load(H, null, false), o = $('[data-c3-item]').filter((i, e) => $(e).find('[data-c3-opt]').length > 1).first().find('[data-c3-opt]'); o.eq(0).attr('data-c3-opt', o.eq(1).attr('data-c3-opt')); on('an option twice', $.html(), /option twice/); }
   { const $ = cheerio.load(H, null, false), it = $('[data-c3-item]').filter((i, e) => $(e).find('[data-c3-opt]').length > 1).first(); it.after(it.clone()); on('an item twice', $.html(), /same item twice/); }
@@ -395,6 +451,21 @@ function poisons() {
   want('tell: always first', judge(() => tells({ pos: { x: [300, 20, 20] }, len: {} })), /stands at/); want('tell: the longest', judge(() => tells({ pos: {}, len: { x: [250, 300] }, sets: { x: new Set(['a', 'b']) } })), /only longest/);
   n++; if (judge(() => tells({ pos: { x: [100, 95, 105] }, len: { x: [90, 300] }, sets: {} })).length) { missed++; ok(false, 'clean control of the tells'); }
   n++; if (!sameOrder({ pos: { a: [0, 1, 2, 0] } }, { pos: { a: [0, 1, 2, 0] } }).length || sameOrder({ pos: { a: [0, 1, 2, 0] } }, { pos: { a: [0, 1, 1, 0] } }).length) { missed++; ok(false, 'poison: same places'); }
+  { // the seven checks of the review: each on a page of its own, broken in one place
+    const P = (name, id, lv, re, f) => { if (!types[id]) return; const r = build(id, lv, 1), o = { html: r.bodyHtml, extra: r.extraPages, keys: r.meta.keys, line: levelLine(id, lv) }, run = (q) => reviewChecks(id, lv, 1, q.html, q.extra, q.keys, q.line); n++; const c = run(o); if (c.length) { missed++; ok(false, `clean control ${id} L${lv}: ${c[0]}`); } const q = f({ ...o }); want(name, run(q), re); };
+    const body2 = (o, s) => ({ ...o, html: o.html.replace(/<\/div>\s*$/, `${s}</div>`) }), tail = (o, a, b) => ({ ...o, extra: o.extra.map((p) => ({ ...p, bodyHtml: p.bodyHtml.replace(a, b) })) });
+    P('the answer printed further on', 'G3-173', 1, /printed (elsewhere|further on)/, (o) => { const $ = cheerio.load(o.html, null, false), it = $('[data-c3-item]').filter((i, e) => /^\d{2,}$/.test($(e).attr('data-c3-key'))).first(); it.closest('.l2-card').append(`<span class="fr-t">${it.attr('data-c3-key')} − 2</span>`); return { ...o, html: $.html() }; });
+    P('an answer missing on the key', 'G3-173', 1, /keys and boxes/, (o) => ({ ...o, keys: o.keys.slice(1) }));
+    P('a level line that names something else', 'G3-173', 1, /level line says/, (o) => ({ ...o, line: 'Mesure les segments avec ta règle.' }));
+    P('a colon after a calculation', 'G3-173', 1, /a colon after a calculation/, (o) => body2(o, '<span class="fr-t">12 + 5 : il y en a 17</span>'));
+    P('no elision before a name', 'G3-173', 1, /elision before a name/, (o) => body2(o, '<span class="fr-t">la note de Inès</span>'));
+    P('a tip with a number that is not on the copy', 'G3-173', 1, /numbers that are not on the copy/, (o) => tail(o, /Conseil/, 'Conseil 8 713 '));
+    P('every answer the same', 'G3-173', 1, /every answer is/, (o) => ({ ...o, html: o.html.replace(/data-c3-key="[^"]*"/g, 'data-c3-key="7"') }));
+    P('the same calculation twice', 'G2-158', 2, /same calculation twice/, (o) => { let f = null; return { ...o, html: o.html.replace(/data-fr-whole="([^"]*)"/g, (m, k) => { f = f || k; return `data-fr-whole="${f}"`; }) }; });
+    P('the calculation of the example', 'G2-158', 1, /the example already does/, (o) => ({ ...o, html: o.html.replace(/data-fr-calc="eq:[^"]*"/, 'data-fr-calc="eq:10 × 4 = [40]"') }));
+    P('already in order', 'G3-182', 3, /already in order/, (o) => { let i = 0; return { ...o, html: o.html.replace(/data-c3-key="[^"]*"/g, () => `data-c3-key="${++i}"`) }; });
+    n++; if (!frozen([['1|2'], ['1|2'], ['1|2']]).length || frozen([['1|2'], ['2|1'], ['1|2']]).length) { missed++; ok(false, 'poison: one order of answers on every copy'); }
+  }
   console.log(`poisons: ${n} (${kinds.size} wrong keys, clean pages between), ${missed} missed`);
 }
 
@@ -402,8 +473,9 @@ function poisons() {
   registry(); console.log(`registry: ${IDS.length} types, ${fails} faults`);
   const T = { pos: {}, len: {}, sets: {} }; let built = 0;
   for (const id of IDS) { if (!types[id]) continue; const face = {};
-    for (const lv of [1, 2, 3]) { const copies = new Set(), kk = [];
-      for (let v = 1; v <= SEEDS; v++) { let r; try { r = build(id, lv, v); } catch (e) { ok(false, `${id} L${lv} v${v}: ${e.message}`); continue; } built++; const c = checkPage(id, lv, v, r.bodyHtml, r.extraPages, T), t = norm(r.bodyHtml.replace(/<style[\s\S]*?<\/style>/g, '')); if (v <= 5) { copies.add(t); kk.push(c); } if (v === 1) face[lv] = t; }
+    for (const lv of [1, 2, 3]) { const copies = new Set(), kk = [], sk = [], line0 = levelLine(id, lv);
+      for (let v = 1; v <= SEEDS; v++) { let r; try { r = build(id, lv, v); } catch (e) { ok(false, `${id} L${lv} v${v}: ${e.message}`); continue; } built++; const c = checkPage(id, lv, v, r.bodyHtml, r.extraPages, T), t = norm(r.bodyHtml.replace(/<style[\s\S]*?<\/style>/g, '')); const rv = reviewChecks(id, lv, v, r.bodyHtml, r.extraPages, r.meta.keys, line0); pass += 7; for (const m of rv) ok(false, `${id} L${lv} v${v}: ${m}`); if (v <= 5) { copies.add(t); kk.push(c); sk.push(secKeys(r.bodyHtml)); } if (v === 1) face[lv] = t; }
+      for (const m of frozen(sk)) ok(false, `${id} L${lv}: the same answers in the same order on every copy, ${m}`);
       ok(copies.size === 5, `${id} L${lv}: only ${copies.size} of five copies differ`); for (let i = 1; i < kk.length; i++) { const q = sameOrder(kk[i - 1], kk[i]); ok(!q.length, `${id} L${lv}: copies ${i} and ${i + 1} have the right options at the same places (${q})`); ok(!kk[i].keys.length || kk[i - 1].keys.join() !== kk[i].keys.join(), `${id} L${lv}: copies ${i} and ${i + 1} have the same key`); } }
     ok(new Set(Object.values(face)).size === 3, `${id}: two levels alike`); }
   tells(T); console.log(`pages: ${built} built, ${pass} checks, ${fails} faults`);

@@ -2207,6 +2207,10 @@
   "G2-180": "2:sentence-dictation",
   "G2-181": "2:words-do-something",
   "G2-182": "2:dialects-ikke",
-  "G2-183": "2:read-nynorsk-text"
+  "G2-183": "2:read-nynorsk-text",
+  "G1-921": "1:coins",
+  "G1-922": "1:equal-group-stories",
+  "G1-923": "1:column-addition-with-a-carry",
+  "G2-168": "2:addition-tables-both-ways"
  }
 }

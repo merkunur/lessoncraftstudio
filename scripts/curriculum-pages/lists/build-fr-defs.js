@@ -65,6 +65,12 @@ const PAGES = [
   maths('cp', '1', 'CP', 'cp', C2, 2024),
   maths('ce1', '2', 'CE1', 'ce1', C2, 2024),
   maths('ce2', '3', 'CE2', 'ce2', C2, 2024),
+  // français of the grande section (fr-units-k, 2026-12-22): the programme calls it « développement et structuration du langage oral et écrit »
+  { id: 'langage-gs', registry: 'fr', framework: 'programme-2024-maternelle-langage', partBy: 'domain', partsTitle: 'Langage oral, sons et lettres, premiers écrits', subject: 'ela', grades: ['M5'], gradeLabel: 'grande section',
+    slug: 'attendus-francais-grande-section',
+    title: 'Attendus de grande section en langage oral et écrit : le programme et nos séances',
+    metaTitle: 'Attendus grande section en français : programme et séances',
+    metaDescription: 'Les attendus de grande section en langage oral et écrit, depuis la rentrée 2025 : syllabes, sons, lettres, cursive, récits, et nos séances pour chacun.' },
   francais('cp', '1', 'CP', 'cp'),
 ];
 module.exports = PAGES;

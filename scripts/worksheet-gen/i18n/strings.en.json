@@ -12572,15 +12572,15 @@
   },
   "K-160": {
     "title": "Goose Game: Moving Forward and Back (French)",
-    "instruction": "Find the landing square or the move."
+    "instruction": "The goose moves forward or back. Where does it land?"
   },
   "K-161": {
     "title": "Before and After: What Changed? (French)",
     "instruction": "How many objects were added or taken away?"
   },
   "K-162": {
-    "title": "Two More, Two Fewer, Equal Plates (French)",
-    "instruction": "Draw what is needed, then count the biscuits."
+    "title": "More, Fewer, How Many in All? (French)",
+    "instruction": "Draw the marbles, then count the biscuits."
   },
   "K-163": {
     "title": "My First Ruler: Drawing Straight Lines (French)",
@@ -12608,7 +12608,7 @@
   },
   "G1-905": {
     "title": "Ordinal Numbers: How Many Come Before? (French)",
-    "instruction": "Find the rank in the line, then in the pattern."
+    "instruction": "Find the rank or the number of pupils in front."
   },
   "G1-906": {
     "title": "Adding 9: Add 10, Take Away 1 (French)",
@@ -12668,7 +12668,7 @@
   },
   "G1-920": {
     "title": "The Robot: Forward, Turn Right, Turn Left (French)",
-    "instruction": "Find where the robot stops."
+    "instruction": "Find the right program and the landing square."
   },
   "G2-151": {
     "title": "Hundreds, Tens and Ones: Big Collections (French)",
@@ -12680,7 +12680,7 @@
   },
   "G2-153": {
     "title": "Ordinal Numbers up to 100th (French)",
-    "instruction": "Find the 22nd sign or the 40th letter of a pattern."
+    "instruction": "Find a sign or a letter further on in the pattern."
   },
   "G2-154": {
     "title": "Fractions with the Same Denominator (French)",
@@ -12688,7 +12688,7 @@
   },
   "G2-155": {
     "title": "Doubles, Halves and Multiples of 25 (French)",
-    "instruction": "Find doubles, halves and multiples of 25."
+    "instruction": "Count with 25, 50, 75, 100."
   },
   "G2-156": {
     "title": "Multiplying by 10: The Digits Slide (French)",
@@ -12740,7 +12740,7 @@
   },
   "G3-170": {
     "title": "Big Collections: Thousands, Hundreds, Tens (French)",
-    "instruction": "Write the number, even in a mixed order."
+    "instruction": "Write the number: the groups are in a mixed order."
   },
   "G3-171": {
     "title": "One Number, Many Forms: up to 10,000 (French)",
@@ -12751,8 +12751,8 @@
     "instruction": "Bracket, sort and order the numbers."
   },
   "G3-173": {
-    "title": "Adding or Subtracting 18, 19, 28, 29, 38, 39 (French)",
-    "instruction": "Subtract, then mix both."
+    "title": "Adding 18, 19, 28, 29 and Subtracting 19, 29, 39 (French)",
+    "instruction": "Subtract, then choose: + or −?"
   },
   "G3-174": {
     "title": "Multiplying by 4 and 8 by Doubling (French)",
@@ -12897,5 +12897,21 @@
   "G2-183": {
     "title": "Reading a Short Text in Nynorsk (Norwegian)",
     "instruction": "Listen to a short text in nynorsk and answer the questions."
+  },
+  "G1-921": {
+    "title": "Money: Comparing and Making Amounts in Euros (French)",
+    "instruction": "Compare the two purses."
+  },
+  "G1-922": {
+    "title": "Equal Groups: Word Problems to 30 (French)",
+    "instruction": "Draw or add, then answer."
+  },
+  "G1-923": {
+    "title": "Column Addition with a Carry (French)",
+    "instruction": "See whether there is a carry, then calculate."
+  },
+  "G2-168": {
+    "title": "Addition Tables Both Ways (French)",
+    "instruction": "Write the missing number."
   }
 }

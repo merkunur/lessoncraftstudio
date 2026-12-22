@@ -75,6 +75,10 @@ function registry() {
 /* ------------------------------------------------ 2. weeks: the steg of a lesson, from the order of the list */
 const LETTERS = { 'G1-710': 1, 'G1-711': 2, 'G1-714': 3, 'G1-716': 4, 'G1-719': 5, 'G1-720': 6, 'G1-724': 7, 'G1-725': 8, 'G1-727': 9, 'G1-729': 10, 'G1-806': 11, 'G1-702': 12, 'G1-706': 13 };
 function stegOf(id, lessons = LESSONS) { let n = 0; for (const p of lessons) { const l = pagesOf(p); for (const q of l) if (LETTERS[q]) n = Math.max(n, LETTERS[q]); if (l.includes(id)) return n; } return 0; }
+/** (no-units-1, 2026-12-22) the talk unit comes first in the year (weeks 1 to 3, before any letter), so its six pages stand at steg 0. The
+ *  teacher says every task aloud and the child points, draws or circles a picture or a number; their root carries steg 2 from an earlier
+ *  order of the list. Exempt from that ONE mark, by name; a word to read or write alone on them still fails (steg 1 at the most). */
+const ORAL = new Set(['G1-732', 'G1-737', 'G1-738', 'G1-680', 'G1-795', 'G2-668']);
 /** lim has a long vowel, kost is said like ost: both are written as they sound; the rule of the readers puts them at steg 10 */
 const steg = (w) => { const q = w.toLowerCase(); if (q === 'sommerfugl') return 17; if (q === 'lim') return 2; if (q === 'kost') return 5; const h = RG.heartStage.get(q); if (h) return h; if (LEX[q]) return LEX[q].stage; const p = RG.parse(q); return p && p.parse ? RG.stageOfParse(p.parse) : 99; };
 const LETTER = new Map([['s o l i', 1], ['e r m', 2], ['a t n', 3], ['å v b', 4], ['u f k', 5], ['d g ø', 6], ['h j p', 7], ['y æ', 8], ['c q w x z', 9]].flatMap(([l, n]) => l.split(' ').map((x) => [x, n])));
@@ -170,7 +174,7 @@ const openings = (l) => { const m = {}; for (const [s, a] of l) { const o = s.to
 const longHalf = (s) => String(s || '').split(' ').filter((h) => h.length > 28);
 function checkPage(id, lv, v, html, extra, T) {
   const w = `${id} L${lv} copy ${v}`, $ = cheerio.load(html, null, false), root = $('[data-no-stage]').first(), lessonSteg = stegOf(id), pageSteg = Number(root.attr('data-no-stage'));
-  ok(root.length === 1, `${w}: no root`); ok(pageSteg <= Math.max(lessonSteg, 1), `${w}: the page counts on steg ${pageSteg}, the list gives ${lessonSteg}`);
+  ok(root.length === 1, `${w}: no root`); ok(pageSteg <= Math.max(lessonSteg, 1) || (ORAL.has(id) && lessonSteg === 0), `${w}: the page counts on steg ${pageSteg}, the list gives ${lessonSteg}`);
   const together = new Set($('[data-no-together]').map((i, e) => norm($(e).attr('data-no-together'))).get());
   const readable = (q, how) => { const n = steg(q); ok(n <= Math.max(lessonSteg, 1) || together.has(norm(q)) || (id === 'G1-727' && RARE.has(norm(q))), `${w}: the child ${how} «${q}» (steg ${n}, the lesson is at ${lessonSteg})`); };
   if (!HEARDONLY.has(id)) $('[data-no-read="1"]').each((i, e) => wordsIn($(e).text()).filter((q) => q.length > 1 || /[iåø]/i.test(q)).forEach((q) => readable(q, 'reads')));
@@ -234,7 +238,8 @@ function tells(T) {
     P('no right option', 'G1-582', 1, ($) => { c1($, 'folelse').find('[data-c3-right="1"]').attr('data-c3-right', '0'); }, /0 right options/);
     P('an option twice', 'G1-582', 2, ($) => { const it = c1($, 'folelse').find('[data-c3-right="0"]'); it.eq(1).attr('data-c3-opt', it.eq(0).attr('data-c3-opt')); }, /option twice/);
     P('a letter not yet taught', 'G1-711', 2, ($) => { $('[data-no-read="1"]').first().text('båt'); }, /reads «båt»/);
-    P('a double consonant before its lesson', 'G1-718', 1, ($) => { $('[data-no-read="1"]').first().text('Katten sover.'); }, /reads «Katten»/);
+    P('a double consonant before its lesson', 'G1-724', 1, ($) => { $('[data-no-read="1"]').first().text('Katten sover.'); }, /reads «Katten»/);
+    P('a word to read alone in the talk unit', 'G1-732', 1, ($) => { $('[data-no-stage]').append('<p data-no-read="1">Mor er her.</p>'); }, /reads «(Mor|er|her)»/);
     P('a silent letter', 'G1-745', 1, ($) => { $('[data-no-read="1"]').first().text('Under bordet er det kaldt.'); }, /reads «(Under|bordet|kaldt)»/);
     P('a word written too early', 'G1-714', 3, ($) => { $('[data-no-stage]').append('<div data-no-write="hest"></div>'); }, /writes «hest»/);
     P('an open slot', 'G1-737', 1, ($) => { $('[data-no-stage]').append('<div data-s1-slot="x"></div>'); }, /slot/);

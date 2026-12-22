@@ -112,6 +112,8 @@ function labelSafeNouns(theme) {
 function sourceFile(theme, noun) {
   const entry = themeEntry(theme).nouns[noun];
   if (!entry) throw new Error('resolve: noun not cached: ' + theme + '/' + noun);
+  const lp = require('../lib/colour-art.js').localPicture(theme, noun);   // (a language's own picture, lib/colour-art.js LOC_PICTURES)
+  if (lp) return lp.page ? path.join(CACHE, 'overlay', 'themes', lp.theme, lp.file) : sourceFile(lp.theme, lp.noun);
   if (entry.overlay && platform.kind === 'node') return path.join(CACHE, 'overlay', 'themes', theme, entry.files[0]);
   if (entry.overlay) return overlayPath(theme, noun, entry.files[0]);
   return path.join(CACHE, 'themes', theme, entry.files[0]);
@@ -134,6 +136,8 @@ function fileUri(theme, noun, variantIndex, opts) {
   const t = themeEntry(theme);
   const entry = t.nouns[noun];
   if (!entry) throw new Error('resolve: noun not cached: ' + theme + '/' + noun);
+  const C = require('../lib/colour-art.js'), lp = C.localPicture(theme, noun);
+  if (lp) return lp.page ? C.pageArtUri(lp.theme, lp.noun, !!(opts && opts.full)) : fileUri(lp.theme, lp.noun, 0, opts);
   const file = entry.files[variantIndex || 0];
   // an overlay drawing (round 10, lib/colour-art.js) reads ONLY its overlay render in Node — never the old file. In a maker
   // it is served from its own path (overlayPath above).

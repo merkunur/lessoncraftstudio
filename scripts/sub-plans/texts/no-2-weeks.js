@@ -82,7 +82,7 @@ module.exports = {
           'Be eleven ta ett par og dekke til det andre. Del bildet i fire, og sammenlign én del om gangen, øverst og nederst.'),
       },
     },
-    '2:flat-or-solid': T('«Noen figurer er flate, som noe du tegner på papir. Andre er romfigurer, som noe du kan holde i handa. Trekk en strek fra hver figur til riktig kurv.»',
+    '2:flat-or-solid': T('«Noen figurer er flate, som noe du tegner på papir. Andre er romfigurer, som noe du kan holde i hånda. Trekk en strek fra hver figur til riktig kurv.»',
       'Legg fram et ark og en boks. «Hva er flatt? Hva kan du holde rundt?» Se på merkene på de to kurvene på arket, og gjør så den første figuren sammen.',
       'Spør: «Kan du holde rundt den, eller ligger den flatt på papiret?» Romfigurene er tegnet slik at du ser flere sider eller en skygge. De flate har bare én flate.'),
     '2:hundred-more-less': T('«I midten står det et tall. Til venstre skriver du tallet som er 100 mindre, og til høyre tallet som er 100 mer.»',

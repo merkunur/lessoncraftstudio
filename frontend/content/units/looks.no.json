@@ -20,7 +20,7 @@
    "plan": {
     "slug": "arsplan-matematikk-1-trinn",
     "title": "Matematikk 1. trinn: årsplan for 36 uker",
-    "src": "/teaching-looks/no/g1-plan.cbeb9bed.webp",
+    "src": "/teaching-looks/no/g1-plan.abddeff3.webp",
     "width": 640,
     "height": 906
    },
@@ -30,6 +30,13 @@
     "src": "/teaching-looks/no/g1-check.ff4ce016.webp",
     "width": 640,
     "height": 906
+   },
+   "standards": {
+    "slug": "kompetansemal-matematikk-1-3-trinn",
+    "title": "Kompetansemål i matematikk etter 2. og 3. trinn, med våre økter",
+    "src": "/teaching-looks/no/standards-kompetansemal-matematikk-1-3-trinn.909d2555.webp",
+    "width": 640,
+    "height": 828
    }
   },
   "2": {
@@ -50,7 +57,7 @@
    "plan": {
     "slug": "arsplan-matematikk-2-trinn",
     "title": "Matematikk 2. trinn: årsplan for 37 uker",
-    "src": "/teaching-looks/no/g2-plan.3941d818.webp",
+    "src": "/teaching-looks/no/g2-plan.23d65c9f.webp",
     "width": 640,
     "height": 906
    },
@@ -60,6 +67,13 @@
     "src": "/teaching-looks/no/g2-check.fb8711d9.webp",
     "width": 640,
     "height": 906
+   },
+   "standards": {
+    "slug": "kompetansemal-matematikk-1-3-trinn",
+    "title": "Kompetansemål i matematikk etter 2. og 3. trinn, med våre økter",
+    "src": "/teaching-looks/no/standards-kompetansemal-matematikk-1-3-trinn.909d2555.webp",
+    "width": 640,
+    "height": 828
    }
   },
   "3": {
@@ -80,7 +94,7 @@
    "plan": {
     "slug": "arsplan-matematikk-3-trinn",
     "title": "Matematikk 3. trinn: årsplan for 40 uker",
-    "src": "/teaching-looks/no/g3-plan.b7a96dc4.webp",
+    "src": "/teaching-looks/no/g3-plan.c180afbc.webp",
     "width": 640,
     "height": 906
    },
@@ -90,6 +104,13 @@
     "src": "/teaching-looks/no/g3-check.b442fd45.webp",
     "width": 640,
     "height": 906
+   },
+   "standards": {
+    "slug": "kompetansemal-matematikk-1-3-trinn",
+    "title": "Kompetansemål i matematikk etter 2. og 3. trinn, med våre økter",
+    "src": "/teaching-looks/no/standards-kompetansemal-matematikk-1-3-trinn.909d2555.webp",
+    "width": 640,
+    "height": 828
    }
   },
   "K": {
@@ -110,7 +131,7 @@
    "plan": {
     "slug": "arsplan-matematikk-skolestart",
     "title": "Matematikk Skolestart: årsplan for 34 uker",
-    "src": "/teaching-looks/no/gk-plan.63d2ab97.webp",
+    "src": "/teaching-looks/no/gk-plan.bf5a3c2c.webp",
     "width": 640,
     "height": 906
    },
@@ -120,6 +141,13 @@
     "src": "/teaching-looks/no/gk-check.2cfe0c38.webp",
     "width": 640,
     "height": 906
+   },
+   "standards": {
+    "slug": "kompetansemal-matematikk-1-3-trinn",
+    "title": "Kompetansemål i matematikk etter 2. og 3. trinn, med våre økter",
+    "src": "/teaching-looks/no/standards-kompetansemal-matematikk-1-3-trinn.909d2555.webp",
+    "width": 640,
+    "height": 828
    }
   }
  }

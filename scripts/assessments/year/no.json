@@ -837,6 +837,406 @@
    "firstWeeks": 12
   },
   {
+   "id": "year-1-literacy-end",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "kartlegging-norsk-1-trinn",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "no1-nor-rim-stavelser",
+     "lesson": "1:syllables-split",
+     "n": 3,
+     "title": "Klapp stavelsene",
+     "type": "G1-305",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:phoneme-boxes",
+       "n": 6,
+       "title": "Lydstripe: hvor mange lyder har ordet?",
+       "type": "G1-312"
+      },
+      {
+       "lesson": "1:rhyming",
+       "n": 1,
+       "title": "Rim: ord som slutter likt",
+       "type": "G1-309"
+      },
+      {
+       "lesson": "1:syllables-split#stavelsen-som-mangler",
+       "n": 5,
+       "title": "Stavelsen som mangler",
+       "type": "G1-326"
+      }
+     ]
+    },
+    {
+     "unit": "no1-nor-bokstaver-3",
+     "lesson": "K:letter-identification#b-d-og-p-lette-a",
+     "n": 4,
+     "title": "B, d og p: lette å blande",
+     "type": "G1-726",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#h-j-og-p",
+       "n": 2,
+       "title": "H, J og P",
+       "type": "G1-724"
+      },
+      {
+       "lesson": "1:word-families-syllable-reading",
+       "n": 6,
+       "title": "Lydrette ord: les på leseteppet",
+       "type": "G1-330"
+      },
+      {
+       "lesson": "K:alphabet-order",
+       "n": 8,
+       "title": "Alfabetet i rekkefølge",
+       "type": "K-223"
+      }
+     ]
+    },
+    {
+     "unit": "no1-nor-vokal-diftong",
+     "lesson": "1:letter-sound-intro#ei-oy-og-au-to-vokaler",
+     "n": 4,
+     "title": "Ei, øy og au: to vokaler sammen",
+     "type": "G1-702",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#ng-og-nk-seng-og-benk",
+       "n": 5,
+       "title": "Ng og nk: seng og benk",
+       "type": "G1-706"
+      },
+      {
+       "lesson": "1:long-or-short-vowel",
+       "n": 1,
+       "title": "Er vokalen lang eller kort?",
+       "type": "G1-729"
+      },
+      {
+       "lesson": "1:first-double-consonants",
+       "n": 2,
+       "title": "Katt, ball og hytte: to like bokstaver",
+       "type": "G1-806"
+      }
+     ]
+    },
+    {
+     "unit": "no1-nor-ord",
+     "lesson": "1:spell-picture-words#diktat-skriv-ordene-du-horer",
+     "n": 8,
+     "title": "Diktat: skriv ordene du hører",
+     "type": "G1-723",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-setninger",
+     "lesson": "1:cloze",
+     "n": 5,
+     "title": "Hvilket ord mangler?",
+     "type": "G1-350",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-fortellinger",
+     "lesson": "1:story-key-details",
+     "n": 3,
+     "title": "Les en kort fortelling, og finn svaret",
+     "type": "G1-739",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-skrive",
+     "lesson": "1:revise-and-edit-checklist",
+     "n": 6,
+     "title": "Les høyt og legg til",
+     "type": "G1-742",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-fakta",
+     "lesson": "1:info-text-key-details",
+     "n": 2,
+     "title": "Les en faktatekst om et dyr",
+     "type": "G1-745",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-ordene",
+     "lesson": "K:singular-plural",
+     "n": 5,
+     "title": "Én og flere",
+     "type": "K-302",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:opposites",
+       "n": 1,
+       "title": "Motsetninger",
+       "type": "G1-307"
+      },
+      {
+       "lesson": "1:words-by-category",
+       "n": 4,
+       "title": "Fellesord: hva hører sammen?",
+       "type": "G2-651"
+      },
+      {
+       "lesson": "K:articles",
+       "n": 6,
+       "title": "En eller et?",
+       "type": "K-288"
+      }
+     ]
+    }
+   ],
+   "left": [
+    {
+     "unit": "no1-nor-snakke-lytte",
+     "reason": "the unit has no unit check with a part"
+    },
+    {
+     "unit": "no1-nor-handskrift",
+     "reason": "the unit has no unit check with a part"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "no1-nor-bokstaver-1",
+     "lesson": "1:letter-sound-intro",
+     "reason": "A check of 1. trinn stays at nine short parts; the first letters are asked in the check of the middle of the year and in every word the child reads here."
+    },
+    {
+     "unit": "no1-nor-bokstaver-2",
+     "lesson": "1:letter-sound-intro#a-t-og-n",
+     "reason": "A check of 1. trinn stays at nine short parts; the first letters are asked in the check of the middle of the year and in every word the child reads here."
+    },
+    {
+     "unit": "no1-nor-hoytlesing",
+     "lesson": "1:book-talk",
+     "reason": "Listening is asked in the check of the middle of the year; at the end the child reads the stories itself."
+    }
+   ]
+  },
+  {
+   "id": "year-1-literacy-middle",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "kartlegging-norsk-1-trinn",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "no1-nor-bokstaver-1",
+     "lesson": "K:beginning-sounds#hvilken-lyd-begynner-ordet-med",
+     "n": 5,
+     "title": "Hvilken lyd begynner ordet med?",
+     "type": "K-328",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro",
+       "n": 1,
+       "title": "S, O, L og I",
+       "type": "G1-710"
+      },
+      {
+       "lesson": "K:segment-phonemes#trekk-lydene-sammen-sol-ris-og",
+       "n": 6,
+       "title": "Trekk lydene sammen: sol, ris og mel",
+       "type": "K-732"
+      },
+      {
+       "lesson": "K:word-picture-match#les-de-forste-ordene",
+       "n": 7,
+       "title": "Les de første ordene",
+       "type": "G1-713"
+      }
+     ]
+    },
+    {
+     "unit": "no1-nor-bokstaver-2",
+     "lesson": "1:letter-sound-intro#a-t-og-n",
+     "n": 1,
+     "title": "A, T og N",
+     "type": "G1-714",
+     "rank": null,
+     "ruled": "The first sounds a and t in place of s and l."
+    },
+    {
+     "unit": "no1-nor-bokstaver-2",
+     "lesson": "1:letter-sound-intro#u-f-og-k",
+     "n": 5,
+     "title": "U, F og K",
+     "type": "G1-719",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-rim-stavelser",
+     "lesson": "1:syllables-split",
+     "n": 3,
+     "title": "Klapp stavelsene",
+     "type": "G1-305",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:phoneme-boxes",
+       "n": 6,
+       "title": "Lydstripe: hvor mange lyder har ordet?",
+       "type": "G1-312"
+      },
+      {
+       "lesson": "1:rhyming",
+       "n": 1,
+       "title": "Rim: ord som slutter likt",
+       "type": "G1-309"
+      },
+      {
+       "lesson": "1:syllables-split#stavelsen-som-mangler",
+       "n": 5,
+       "title": "Stavelsen som mangler",
+       "type": "G1-326"
+      }
+     ]
+    },
+    {
+     "unit": "no1-nor-bokstaver-3",
+     "lesson": "1:word-families-syllable-reading",
+     "n": 6,
+     "title": "Lydrette ord: les på leseteppet",
+     "type": "G1-330",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-hoytlesing",
+     "lesson": "1:book-talk",
+     "n": 1,
+     "title": "Boksamtale: før, under og etter lesingen",
+     "type": "G1-733",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:characters-setting-events",
+       "n": 2,
+       "title": "Personene i fortellingen",
+       "type": "G1-734"
+      },
+      {
+       "lesson": "1:story-sequencing",
+       "n": 3,
+       "title": "Lytt og fortell igjen: Høna som skulle til Dovre",
+       "type": "G1-735"
+      },
+      {
+       "lesson": "1:listen-to-nynorsk",
+       "n": 6,
+       "title": "Høyr på ei forteljing på nynorsk",
+       "type": "G1-805"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 126,
+    "of": 252,
+    "units": [
+     {
+      "unit": "no1-nor-snakke-lytte",
+      "lastDay": 15
+     },
+     {
+      "unit": "no1-nor-bokstaver-1",
+      "lastDay": 34
+     },
+     {
+      "unit": "no1-nor-bokstaver-2",
+      "lastDay": 51
+     },
+     {
+      "unit": "no1-nor-rim-stavelser",
+      "lastDay": 70
+     },
+     {
+      "unit": "no1-nor-bokstaver-3",
+      "lastDay": 92
+     },
+     {
+      "unit": "no1-nor-hoytlesing",
+      "lastDay": 111
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "no1-nor-bokstaver-1",
+     "lesson": "1:letter-sound-intro",
+     "reason": "The first sound s or l was asked in August; in January the child hears later letters."
+    }
+   ]
+  },
+  {
+   "id": "year-1-literacy-beginning",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "kartlegging-norsk-1-trinn",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "no1-nor-rim-stavelser",
+     "lesson": "1:rhyming",
+     "n": 1,
+     "title": "Rim: ord som slutter likt",
+     "type": "G1-309",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "no1-nor-rim-stavelser",
+     "lesson": "1:syllables-split",
+     "n": 3,
+     "title": "Klapp stavelsene",
+     "type": "G1-305",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "no1-nor-bokstaver-1",
+     "lesson": "1:letter-sound-intro",
+     "n": 1,
+     "title": "S, O, L og I",
+     "type": "G1-710",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "no1-nor-rim-stavelser",
+     "lesson": "1:phoneme-boxes",
+     "n": 6,
+     "title": "Lydstripe: hvor mange lyder har ordet?",
+     "type": "G1-312",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 13
+  },
+  {
    "id": "year-2-math-end",
    "grade": "2",
    "subject": "math",
@@ -2461,6 +2861,105 @@
       "3:column-regrouping"
      ],
      "reason": "The written method with plus and minus, carrying and exchange: the middle of the year comes after these lessons."
+    }
+   ]
+  },
+  "year-1-literacy-beginning": {
+   "order": {
+    "reason": "What a child has met before school first: rhyme, syllables, then the first sound as listening, then two or three sounds.",
+    "lessons": [
+     "1:rhyming",
+     "1:syllables-split",
+     "1:letter-sound-intro",
+     "1:phoneme-boxes"
+    ]
+   }
+  },
+  "year-1-literacy-end": {
+   "drop": [
+    {
+     "unit": "no1-nor-bokstaver-1",
+     "lesson": "1:letter-sound-intro",
+     "reason": "A check of 1. trinn stays at nine short parts; the first letters are asked in the check of the middle of the year and in every word the child reads here."
+    },
+    {
+     "unit": "no1-nor-bokstaver-2",
+     "lesson": "1:letter-sound-intro#a-t-og-n",
+     "reason": "A check of 1. trinn stays at nine short parts; the first letters are asked in the check of the middle of the year and in every word the child reads here."
+    },
+    {
+     "unit": "no1-nor-hoytlesing",
+     "lesson": "1:book-talk",
+     "reason": "Listening is asked in the check of the middle of the year; at the end the child reads the stories itself."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no1-nor-ord",
+     "lessons": [
+      "1:spell-picture-words#diktat-skriv-ordene-du-horer"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-setninger",
+     "lessons": [
+      "1:cloze"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-fortellinger",
+     "lessons": [
+      "1:story-key-details"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-skrive",
+     "lessons": [
+      "1:revise-and-edit-checklist"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-fakta",
+     "lessons": [
+      "1:info-text-key-details"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    }
+   ]
+  },
+  "year-1-literacy-middle": {
+   "drop": [
+    {
+     "unit": "no1-nor-bokstaver-1",
+     "lesson": "1:letter-sound-intro",
+     "reason": "The first sound s or l was asked in August; in January the child hears later letters."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no1-nor-bokstaver-2",
+     "lesson": "1:letter-sound-intro#a-t-og-n",
+     "reason": "The first sounds a and t in place of s and l."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no1-nor-bokstaver-2",
+     "lessons": [
+      "1:letter-sound-intro#u-f-og-k"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "no1-nor-bokstaver-3",
+     "lessons": [
+      "1:word-families-syllable-reading"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
     }
    ]
   }

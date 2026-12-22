@@ -19,7 +19,7 @@ const strings = JSON.parse(fs.readFileSync(path.join(REPO, 'scripts', 'worksheet
 const packs = JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'sub-plans', 'packs.en.json'), 'utf8')).packs.filter((p) => !p.week);
 const in24 = new Set(packs.flatMap((p) => p.blocks.map((b) => b.point + ' ' + b.type + (b.level ? '+' : ''))));
 const SPEC = /page for everyone|own reference|they are |pairs on|answers? (is|are)|for example,? the|On this page/i;
-const clip = (t, n) => t.replace(/Made with LessonCraftStudio[.]com/g, '').replace(/\s+/g, ' ').trim().slice(0, n);
+const clip = (t, n) => t.replace(/(?:Made with|Créé avec) LessonCraftStudio[.]com/g, '').replace(/\s+/g, ' ').trim().slice(0, n);
 const groups = new Map();
 for (const b of plan) { const k = b.point + ' ' + b.type + (b.level ? '+' : ''); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(b); }
 let last = '';

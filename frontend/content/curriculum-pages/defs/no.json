@@ -70,6 +70,22 @@
    ]
   },
   {
+   "id": "lk20-norsk",
+   "status": "live",
+   "registry": "no",
+   "framework": "lk20-norsk",
+   "partsTitle": "Norsk",
+   "subject": "ela",
+   "grades": [
+    "1-2"
+   ],
+   "gradeLabel": "1. trinn",
+   "slug": "kompetansemal-norsk-1-2-trinn",
+   "title": "Kompetansemål i norsk etter 2. trinn, med øktene våre til 1. trinn",
+   "metaTitle": "Kompetansemål norsk etter 2. trinn (LK20), med økter",
+   "metaDescription": "Kompetansemålene i norsk etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. trinn: bokstaver, lesing, skriving og samtale."
+  },
+  {
    "id": "rammeplan-antall-rom-form",
    "status": "live",
    "registry": "no",

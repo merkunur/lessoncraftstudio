@@ -129,7 +129,7 @@ function checks() {
     tied++; if (!/rock: \{[^}]*fi: 'kivi'/.test(so)) f.push('W1 sink-or-float: the fi rock is not «kivi»');
   }
   // (non-vacuity: the walk reads the entries this round fixed — a lost bank or a broken key lookup fails here, never a count)
-  const KNOWN = ['data/b3/letter-of-the-week-levelset.json|sv|sled', 'data/b3/letter-of-the-week-levelset.json|da|sled', 'data/b3/locales/letter-of-the-week.da.json|da|sled',
+  const KNOWN = ['data/b3/letter-of-the-week-levelset.json|sv|sled', 'data/b3/letter-of-the-week-levelset.json|da|sled',   // (the da base bank dropped its sled in round 10b, commit e71ee6ef3)
     'data/hm/sound-pools.json|fi|rock', 'data/hm/sound-pools.json|fi|earmuffs', 'data/hm/sound-pools.json|en|biscuit', 'data/hmx/sound-pools.json|sv|sled', 'data/hmx/sound-pools.json|da|sled',
     'data/b3/locales/compound-words.fi.json|fi|earmuffs', 'data/b3/locales/syllable-reading.de.json|de|evergreen', 'i18n/.draft-b3-fi.json|fi|earmuffs',
     // (round 10b) the woman singer, the pt log

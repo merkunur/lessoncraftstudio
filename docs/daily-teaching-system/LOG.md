@@ -3015,3 +3015,13 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - A picture read when a card table is BUILT stops the server's load test: give such entries a getter (`get html() { … }`, fr.lit-k-checks.js).
 - Curricula builds in the clean copy need `out/curricula` (sources cache), else they fetch from the web and change dates; gates-10: 4 failures, all PC-only.
 - In fix round: nl maths checks (years 46-47 weeks → 40), nl groep 3 taal year. In review: nl groep 2 maths pages, fr CE2 year. Building: fr GS + CP world, nl groep 2 taal, sv last lessons.
+
+## 2026-12-22 (9) — PARALLEL ROUND 11 (the French GS, CP and CE1 years online)
+
+- Readers: 300 live in sv, fr, no, nl (nothing open). LIVE with df4c378a7: French 88 units (682 lessons), 86 unit checks, 21 checks of the year, 4 placement checks, 271 substitute lessons, 7 checklist pages; teacher files (925) and screen forms (98) uploaded.
+- Pages published: yie (fr maths gaps, 1,170), yqm (sv bild åk 2-3, 105), yif (nl groep 2 maths, 435); yjd (nl groep 5 taal, 1,620) follows the Norwegian release.
+- 83 new teaching goals have rows in all 15 registries (crosswalk-new-4). French side registries (preschool, EVAR) know only teaches/prepares: no "extends" there.
+- General release tool `stage-p/publish/mkrel.js <locales>` (HALF = batches still being written) + `cwrel.js <locale>` (new goals only in the other registries).
+- A new language's curriculum card on the homepage shows the year plan until its checklist page can be photographed: run `build-looks.js --loc=<l>` again after the deploy, the picture goes with the next release.
+- The page-height check only runs in the wave: a batch gate needs `--heights` too (verify-nl-lit-3.js has it).
+- Open: French maths years 42/43 weeks → 36 (fr-math-gaps); norsk 1. trinn and nl maths checks in their fix round.

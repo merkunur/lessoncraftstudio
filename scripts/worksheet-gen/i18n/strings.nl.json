@@ -6332,9 +6332,9 @@
     "printTitle": "Zeg het goed: één ei, twee eieren"
   },
   "K-935": {
-    "title": "Lopen, sluipen, huppelen: doe het voor",
+    "title": "Sluipen, stampen, waggelen: doe het voor",
     "instruction": "Luister en doe mee. Wie ben je? Zet een kring om het dier.",
-    "printTitle": "Lopen, sluipen, huppelen: doe het voor"
+    "printTitle": "Sluipen, stampen, waggelen: doe het voor"
   },
   "K-937": {
     "title": "Maak de zin langer: waar, wanneer, waarom?",
@@ -6384,5 +6384,80 @@
     "title": "Dit heb ik meegemaakt: tekenen en schrijven",
     "instruction": "Wie waren erbij, waar was het en wat gebeurde er? Teken en schrijf.",
     "printTitle": "Dit heb ik meegemaakt: tekenen en schrijven"
+  },
+  "K-185": {
+    "title": "Luister naar de uitleg: wat heb je nodig?",
+    "instruction": "Zet een kring om wat je nodig hebt. Wat doe je het eerst?",
+    "printTitle": "Luister naar de uitleg: wat heb je nodig?"
+  },
+  "K-186": {
+    "title": "Mondgymnastiek: zo maak je de klank",
+    "instruction": "Kijk naar de mond en doe hem na. Welk plaatje heeft die klank? Zet een kring.",
+    "printTitle": "Mondgymnastiek: zo maak je de klank"
+  },
+  "K-188": {
+    "title": "Praatplaat: gebruik het nieuwe woord",
+    "instruction": "Vertel over de plaat met de nieuwe woorden. Kleur bij elke zin een stip.",
+    "printTitle": "Praatplaat: gebruik het nieuwe woord"
+  },
+  "K-189": {
+    "title": "Ik maak een lijstje",
+    "instruction": "Teken elk ding en schrijf de eerste letter erbij.",
+    "printTitle": "Ik maak een lijstje"
+  },
+  "K-190": {
+    "title": "Dit heb ik geschreven: mijn eigen bericht",
+    "instruction": "Maak een bericht met drie tekens en een letter. Vertel wat er staat.",
+    "printTitle": "Dit heb ik geschreven: mijn eigen bericht"
+  },
+  "K-191": {
+    "title": "Versier het woord",
+    "instruction": "Versier de twee woorden. Kun je het verschil zien?",
+    "printTitle": "Versier het woord"
+  },
+  "K-192": {
+    "title": "Kan dat echt? Fantasie of echt gebeurd",
+    "instruction": "Kan dit echt of is het bedacht? Kleur het rondje en zeg waarom.",
+    "printTitle": "Kan dat echt? Fantasie of echt gebeurd"
+  },
+  "K-193": {
+    "title": "Hoe voelt de kleine eend zich nu?",
+    "instruction": "Hoe voelt de kleine eend zich nu? Zet in elke rij een kring om het gezicht.",
+    "printTitle": "Hoe voelt de kleine eend zich nu?"
+  },
+  "K-194": {
+    "title": "Blijf bij je verhaal: wat hoort erbij?",
+    "instruction": "Zet een kring om wat bij het verhaal hoort. Teken het op de strook en vertel.",
+    "printTitle": "Blijf bij je verhaal: wat hoort erbij?"
+  },
+  "K-195": {
+    "title": "Snappen ze mij? Kijken naar je luisteraars",
+    "instruction": "Wat helpt de luisteraar? Kleur het rondje.",
+    "printTitle": "Snappen ze mij? Kijken naar je luisteraars"
+  },
+  "K-196": {
+    "title": "Waarom praten we? Vragen en goedmaken",
+    "instruction": "Is het om te lachen, uit te leggen, te vragen of goed te maken? Kleur het rondje.",
+    "printTitle": "Waarom praten we? Vragen en goedmaken"
+  },
+  "K-197": {
+    "title": "Wat vind jij? Wat vindt de ander?",
+    "instruction": "Vraag het ook aan twee kinderen. Wie vindt hetzelfde?",
+    "printTitle": "Wat vind jij? Wat vindt de ander?"
+  },
+  "K-198": {
+    "title": "Hoe ging het in de kring? Terugkijken",
+    "instruction": "Wat is gelukt? Wat wil je nog oefenen? Kleur het rondje.",
+    "printTitle": "Hoe ging het in de kring? Terugkijken"
+  },
+  "K-199": {
+    "title": "Waar zit de poes? Op, onder en naast",
+    "instruction": "Luister naar elk woord. Welk plaatje klopt precies? Zet een kring.",
+    "printTitle": "Waar zit de poes? Op, onder en naast"
+  },
+  "K-187": {
+    "title": "Zelf rijmen: maak het versje af",
+    "instruction": "Luister goed. Eén plaatje past wel, maar rijmt niet. Welk plaatje rijmt?",
+    "printTitle": "Zelf rijmen: maak het versje af"
   }
 }

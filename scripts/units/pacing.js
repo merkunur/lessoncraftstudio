@@ -125,6 +125,14 @@ const CALENDAR = {
   'fr2-lit-classes-de-mots': [8, 11], 'fr2-lit-verbe-au-present': [12, 15], 'fr2-lit-accords-groupe-nominal': [15, 19], 'fr2-lit-ecrire-a-partir-d-images': [16, 20], 'fr2-lit-contes-fables-poesie': [17, 30],
   'fr2-lit-familles-prefixes-suffixes': [20, 23], 'fr2-lit-futur-et-imparfait': [21, 25], 'fr2-lit-lire-un-documentaire': [24, 28], 'fr2-lit-le-sens-des-mots': [28, 35], 'fr2-lit-passe-compose': [30, 33],
   'fr2-lit-ecrire-et-parler-pour-quelqu-un': [31, 36],
+  // Norwegian 1. trinn, norsk (2026-12-22, batch no-units-1): 38 school weeks from the middle of August. The holidays (their dates differ by
+  // county and year) fall after about week 7 (høst), 17 (jul), 24 (vinter) and 29 to 31 (påske, moves). Talk first, while the class gets to
+  // know school; the first letter in week 3, all letters by week 14; short vowel, double consonants, ei, øy, au and ng straight after
+  // Christmas, so that the pages of the spring print only what has been taught. Facts begin beside the last own texts in week 34.
+  'no1-nor-snakke-lytte': [1, 3], 'no1-nor-bokstaver-1': [3, 5], 'no1-nor-bokstaver-2': [6, 8], 'no1-nor-rim-stavelser': [9, 11], 'no1-nor-bokstaver-3': [12, 14],
+  'no1-nor-hoytlesing': [15, 17], 'no1-nor-vokal-diftong': [18, 20], 'no1-nor-ord': [21, 23], 'no1-nor-handskrift': [24, 25], 'no1-nor-setninger': [26, 28],
+  'no1-nor-fortellinger': [29, 31], 'no1-nor-skrive': [32, 34], 'no1-nor-fakta': [34, 36], 'no1-nor-ordene': [36, 38],
+  // Dutch groep 3, taal (2026-12-22, batch nl-units-1, weeks set again after the review): 40 school weeks. The holidays (their dates differ by
 };
 const unitWeeks = (grade, lessons, ctx) => ctx && ctx.id && CALENDAR[ctx.id] ? CALENDAR[ctx.id][1] - CALENDAR[ctx.id][0] + 1 : Math.max(1, Math.round(unitDays(grade, lessons, ctx) / sessionsAWeek(grade, ctx)));
 // A PRESCHOOL THEME unit (Stage D-4, 2026-11-25; plan decision 5) is a theme WEEK, or two: its four lessons (literacy,

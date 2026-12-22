@@ -81,7 +81,7 @@
   "hubPlanNote": "Alle kan lese hvert undervisningsopplegg. Uten betalt abonnement er antallet arbeidsark du kan skrive ut, begrenset. Hele emnet som PDF, lærerveiledningen som PDF og årsplanen til utskrift er med i det betalte {plan}abonnementet.",
   "planEyebrow": "Årsplan",
   "planLead": "{units} emner i den rekkefølgen du underviser: {lessons} økter, omtrent {weeks} uker til sammen.",
-  "planHonest": "Disse emnene fyller ikke et helt skoleår. Bruk rekkefølgen og antallet uker til å legge dem inn i din egen årsplan.",
+  "planHonest": "Ukene er skoleuker, uten ferier. Turer, prosjekter og temadager tar også tid, så tilpass rekkefølgen og tempoet til din egen årsplan.",
   "planTableTitle": "Emnene uke for uke",
   "planColWeeks": "Uker",
   "planColUnit": "Emne",

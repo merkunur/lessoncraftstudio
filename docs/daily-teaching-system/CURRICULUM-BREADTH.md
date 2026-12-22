@@ -53,59 +53,59 @@ row or a new teaching point before a lesson can teach it).
 
 Breadth against English: every band and subject group ≥ 80 %.
 
-## sv — 178 units, 1124 lessons
+## sv — 194 units, 1208 lessons
 
 | registry / framework | subject | owed | units | objectives (P-3) | taught | near | ruled out | open | mapped |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
 | sv / lgr22-forskoleklass | preschool-class | yes | yes | 30 | 30 (100 %) | 0 | 0 | 0 | 30 |
-| sv / lgr22-matematik | math | yes | yes | 27 | 22 (81 %) | 1 | 0 | 4 | 27 |
-| sv / lgr22-svenska | ela | yes | yes | 26 | 25 (96 %) | 1 | 0 | 0 | 26 |
+| sv / lgr22-matematik | math | yes | yes | 27 | 27 (100 %) | 0 | 0 | 0 | 27 |
+| sv / lgr22-svenska | ela | yes | yes | 26 | 26 (100 %) | 0 | 0 | 0 | 26 |
 | sv / lgr22-no | science | yes | yes | 14 | 14 (100 %) | 0 | 0 | 0 | 14 |
 | sv / lgr22-so | social | yes | yes | 27 | 27 (100 %) | 0 | 0 | 0 | 27 |
 | sv / lgr22-teknik | science | yes | yes | 9 | 9 (100 %) | 0 | 0 | 0 | 9 |
-| sv / lgr22-idrott | health | yes | yes | 10 | 9 (90 %) | 1 | 0 | 0 | 10 |
-| sv / lgr22-bild | arts | no | **NO** | 9 | 0 (0 %) | 4 | 0 | 5 | 5 |
-| sv / lpfo18-forskolan | preschool | yes | yes | 43 | 40 (93 %) | 1 | 2 | 0 | 41 |
+| sv / lgr22-idrott | health | yes | yes | 10 | 9 (90 %) | 0 | 1 | 0 | 10 |
+| sv / lgr22-bild | arts | no | **NO** | 9 | 9 (100 %) | 0 | 0 | 0 | 9 |
+| sv / lpfo18-forskolan | preschool | yes | yes | 43 | 40 (93 %) | 0 | 3 | 0 | 41 |
 | sv / lpfo18-forskolan-arts | arts | no | **NO** | 1 | 1 (100 %) | 0 | 0 | 0 | 1 |
 | sv / lpfo18-forskolan-pe | pe | no | **NO** | 2 | 1 (50 %) | 1 | 0 | 0 | 2 |
 
-Breadth against English, short (lessons in band and subject group): 1-3 literacy 176/282, 1-3 thinking 0/14
+Breadth against English: every band and subject group ≥ 80 %.
 
-## fr — 88 units, 581 lessons
+## fr — 105 units, 765 lessons
 
 | registry / framework | subject | owed | units | objectives (P-3) | taught | near | ruled out | open | mapped |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
 | fr / programme-2024-maternelle-langage | ela | yes | yes | 103 | 81 (79 %) | 15 | 0 | 7 | 100 |
-| fr / programme-2024-maternelle-mathematiques | math | yes | yes | 80 | 31 (39 %) | 6 | 0 | 43 | 47 |
-| fr / programme-2024-francais-cycle2 | ela | yes | yes | 182 | 126 (69 %) | 16 | 0 | 40 | 175 |
-| fr / programme-2024-mathematiques-cycle2 | math | yes | yes | 226 | 97 (43 %) | 14 | 0 | 115 | 118 |
-| fr / programme-2026-histoire-geographie-cycle2 | social | yes | **NO** | 86 | 1 (1 %) | 1 | 0 | 84 | 43 |
+| fr / programme-2024-maternelle-mathematiques | math | yes | yes | 80 | 48 (60 %) | 4 | 0 | 28 | 60 |
+| fr / programme-2024-francais-cycle2 | ela | yes | yes | 182 | 173 (95 %) | 9 | 0 | 0 | 182 |
+| fr / programme-2024-mathematiques-cycle2 | math | yes | yes | 226 | 226 (100 %) | 0 | 0 | 0 | 226 |
+| fr / programme-2026-histoire-geographie-cycle2 | social | yes | **NO** | 86 | 1 (1 %) | 1 | 0 | 84 | 44 |
 | fr / programme-2020-questionner-le-monde | science | yes | **NO** | 45 | 2 (4 %) | 0 | 0 | 43 | 39 |
-| fr / programme-2026-maternelle | preschool | yes | yes | 129 | 13 (10 %) | 13 | 0 | 103 | 107 |
-| fr / programme-2026-maternelle-arts | arts | no | **NO** | 76 | 3 (4 %) | 1 | 0 | 72 | 16 |
+| fr / programme-2026-maternelle | preschool | yes | yes | 129 | 13 (10 %) | 13 | 0 | 103 | 108 |
+| fr / programme-2026-maternelle-arts | arts | no | **NO** | 76 | 5 (7 %) | 1 | 0 | 70 | 16 |
 | fr / programme-2026-maternelle-pe | pe | no | **NO** | 39 | 0 (0 %) | 0 | 0 | 39 | 6 |
 | fr / programme-2024-emc-cycle2 | social | yes | **NO** | 35 | 1 (3 %) | 0 | 0 | 34 | 28 |
 | fr / programme-2025-evar | social | yes | **NO** | 68 | 4 (6 %) | 1 | 0 | 63 | 58 |
-| fr / programme-2026-sciences-technologie-cycle2 | science | yes | **NO** | 77 | 1 (1 %) | 0 | 0 | 76 | 49 |
+| fr / programme-2026-sciences-technologie-cycle2 | science | yes | **NO** | 77 | 2 (3 %) | 0 | 0 | 75 | 49 |
 
-Breadth against English, short (lessons in band and subject group): 1-3 literacy 213/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6
+Breadth against English, short (lessons in band and subject group): K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6
 
-## no — 42 units, 275 lessons
+## no — 56 units, 376 lessons
 
 | registry / framework | subject | owed | units | objectives (P-3) | taught | near | ruled out | open | mapped |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
 | no / lk20-matematikk | math | yes | yes | 27 | 21 (78 %) | 6 | 0 | 0 | 27 |
-| no / lk20-norsk | ela | yes | **NO** | 30 | 1 (3 %) | 0 | 0 | 29 | 30 |
+| no / lk20-norsk | ela | yes | yes | 30 | 12 (40 %) | 6 | 0 | 12 | 30 |
 | no / lk20-naturfag | science | yes | **NO** | 27 | 0 (0 %) | 2 | 0 | 25 | 26 |
-| no / lk20-samfunnsfag | social | yes | **NO** | 26 | 0 (0 %) | 1 | 0 | 25 | 26 |
+| no / lk20-samfunnsfag | social | yes | **NO** | 26 | 0 (0 %) | 2 | 0 | 24 | 26 |
 | no / lk20-mat-og-helse | health | yes | **NO** | 9 | 0 (0 %) | 1 | 0 | 8 | 8 |
-| no / lk20-kunst-og-handverk | arts | no | **NO** | 19 | 0 (0 %) | 0 | 0 | 19 | 7 |
+| no / lk20-kunst-og-handverk | arts | no | **NO** | 19 | 0 (0 %) | 0 | 0 | 19 | 10 |
 | no / lk20-krle | social | yes | **NO** | 13 | 0 (0 %) | 0 | 0 | 13 | 13 |
-| no / rammeplan-barnehagen | preschool | yes | yes | 78 | 10 (13 %) | 0 | 0 | 68 | 76 |
+| no / rammeplan-barnehagen | preschool | yes | yes | 78 | 16 (21 %) | 2 | 0 | 60 | 76 |
 | no / rammeplan-barnehagen-arts | arts | no | **NO** | 7 | 0 (0 %) | 0 | 0 | 7 | 5 |
 | no / rammeplan-barnehagen-pe | pe | no | **NO** | 3 | 0 (0 %) | 1 | 0 | 2 | 3 |
 
-Breadth against English, short (lessons in band and subject group): K literacy 0/96, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6
+Breadth against English, short (lessons in band and subject group): K literacy 0/96, 1-3 literacy 101/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6
 
 ## nl — 47 units, 296 lessons
 
@@ -114,8 +114,8 @@ Breadth against English, short (lessons in band and subject group): K literacy 0
 | nl / kerndoelen-2026-nederlands | ela | yes | **NO** | 19 | 1 (5 %) | 1 | 0 | 17 | 17 |
 | nl / kerndoelen-2026-rekenen-wiskunde | math | yes | yes | 15 | 11 (73 %) | 0 | 0 | 4 | 14 |
 | nl / kerndoelen-2006-orientatie | science-social | yes | **NO** | 20 | 1 (5 %) | 0 | 0 | 19 | 19 |
-| nl / kerndoelen-2006-kunstzinnige-orientatie | arts | no | **NO** | 3 | 0 (0 %) | 0 | 0 | 3 | 2 |
-| nl / slo-jonge-kind | preschool | yes | yes | 566 | 56 (10 %) | 12 | 0 | 498 | 403 |
+| nl / kerndoelen-2006-kunstzinnige-orientatie | arts | no | **NO** | 3 | 0 (0 %) | 0 | 0 | 3 | 3 |
+| nl / slo-jonge-kind | preschool | yes | yes | 566 | 56 (10 %) | 12 | 0 | 498 | 426 |
 | nl / slo-jonge-kind-arts | arts | no | **NO** | 114 | 0 (0 %) | 0 | 0 | 114 | 7 |
 | nl / slo-jonge-kind-pe | pe | no | **NO** | 56 | 0 (0 %) | 0 | 0 | 56 | 0 |
 

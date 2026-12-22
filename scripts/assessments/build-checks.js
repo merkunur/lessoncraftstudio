@@ -95,7 +95,7 @@ for (const f of fs.existsSync(path.dirname(rulesFile)) ? fs.readdirSync(path.dir
     if (had === undefined) baseRules[k] = v;
     else if (Array.isArray(had) && Array.isArray(v)) baseRules[k] = [...new Set([...had, ...v])];
     else if (had && v && typeof had === 'object' && typeof v === 'object') baseRules[k] = { ...had, ...v };
-    else if (['listenMark', 'balancePages', 'otherOrder'].includes(k)) baseRules[k] = '(?:' + had + ')|(?:' + v + ')';
+    else if (['listenMark', 'balancePages', 'otherOrder', 'otherKinds'].includes(k)) baseRules[k] = '(?:' + had + ')|(?:' + v + ')';
     else if (had !== v) throw new Error('lists/' + f + ': ' + k + ' has another value in lists/' + loc + '.json');
   }
 }
@@ -173,9 +173,10 @@ const vocab = loc === 'en' || !rules.sayWords ? null : require(path.join(WG, 'li
 const wordOf = (c) => { const own = (/data-lcs-(?:word|chunks)="([^"]*)"/.exec(c.html) || [])[1]; if (own) return own.split('|').join(''); return allPics(c).map((p) => { const n = p.split('/')[1]; const e = vocab[n] || vocab[n.replace(/_/g, ' ')] || vocab[n.replace(/_/g, '-')]; return e && e[loc] ? e[loc][0] : ''; }).filter(Boolean).join(', '); };
 // (nl-math-checks review, 2026-12-22) list `saysBelow`: the words stand under the cards on one grey line («Plaatjes: broek, aardbei, …»), not in
 // red over the picture a child sorts; `sayAs`: another word than the vocabulary's ({ "Hen": "kip" })
-const saidBelow = (c) => { const m = /data-lcs-names="([^"]*)"/.exec(c.html); if (m && m[1]) return m[1]; if (!baseRules.saysBelow) return ''; const t = saidOf(c); return t ? esc([...new Set(t.split(', ').map((x) => (baseRules.sayAs || {})[x] || (loc === 'de' ? x : x.toLowerCase())))].join(', ')) : ''; };
+// (a page of shapes keeps its own table in the same attribute, {"circle": …}: no words for the teacher)
+const saidBelow = (c) => { const m = /data-lcs-names="([^"{]*)"/.exec(c.html); if (m && m[1]) return m[1]; if (!baseRules.saysBelow) return ''; const t = saidOf(c); return t ? esc([...new Set(t.split(', ').map((x) => (baseRules.sayAs || {})[x] || (loc === 'de' ? x : x.toLowerCase())))].join(', ')) : ''; };
 const said = (c) => (baseRules.saysBelow && ui.keyPictures ? '' : saidOf(c));
-const saidOf = (c) => (ui.keyPictures && /data-lcs-names="[^"]/.test(c.html) ? '' : /^p:/.test(c.key) && !/[\p{L}\d]/u.test(textOf(c)) ? (loc === 'en' ? allPics(c).map((p) => p.split('/')[1].replace(/_/g, ' ')).join(', ') : vocab ? wordOf(c) : '') : '');
+const saidOf = (c) => (ui.keyPictures && /data-lcs-names="[^"{]/.test(c.html) ? '' : /^p:/.test(c.key) && !/[\p{L}\d]/u.test(textOf(c)) ? (loc === 'en' ? allPics(c).map((p) => p.split('/')[1].replace(/_/g, ' ')).join(', ') : vocab ? wordOf(c) : '') : '');
 /** (2026-11-19) the words the teacher reads aloud before a card (a Kindergarten story or fact text): a card's root may carry
  *  data-lcs-teacher-reads. They stand on the key and on the teacher pages, never on the child's form. */
 const unesc = (s) => String(s).replace(/&nbsp;/g, '\u00a0').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
@@ -784,7 +785,8 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       // (a check of the year) the rulings for the checks of the year only (lists/<loc>.json → year), laid over the source
       // unit's as a unit's own are laid over the language's: a unit check never reads them
       // (Stage C-3: and for a placement check, the rulings for the placement checks only, lists/<loc>.json → placement)
-      for (const extra of [YEAR && baseRules.year, PLACEMENT && baseRules.placement]) if (extra) { const own = rules; rules = { ...own }; for (const [kind, v] of Object.entries(extra)) if (!kind.startsWith('$')) rules[kind] = Array.isArray(v) ? [...(own[kind] || []), ...v] : (v && typeof v === 'object') ? { ...(own[kind] || {}), ...v } : v; }
+      // (no-units-1, 2026-12-22: and for ONE check of the year or placement check, lists/<loc>.json → checks: { "<check id>": { … } }: the check of August asks the first sound by ear)
+      for (const extra of [YEAR && baseRules.year, PLACEMENT && baseRules.placement, YEAR && (baseRules.checks || {})[u.id]]) if (extra) { const own = rules; rules = { ...own }; for (const [kind, v] of Object.entries(extra)) if (!kind.startsWith('$')) rules[kind] = Array.isArray(v) ? [...(own[kind] || []), ...v] : (v && typeof v === 'object') ? { ...(own[kind] || {}), ...v } : v; }
       // a ruling names a lesson by its key (its id, or its teaching point): the number of a lesson moves when lessons are added
       const dropWhy = (rules.drop[l.unitId || u.id] || {})[l.id || l.point];
       if (dropWhy) { if (l === l0) { dropped = true; if (has('debug')) console.log('      lesson ' + l.n + ' is left out by a ruling: ' + dropWhy); } continue; }
@@ -995,6 +997,23 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       else if (plan.turnPos && cardsB.length === plan.cardsA.length && cardsB.length >= 2 && cardsB.every((c, i) => c.pos === plan.cardsA[i].pos)) cardsB = cardsB.slice(1).concat(cardsB[0]);
       else if (plan.turnB && cardsB.length === plan.cardsA.length && cardsB.length >= 2) { const seq = (cs) => cs.map((c) => String(c.ans)).join('¦'); if (seq(cardsB) === seq(plan.cardsA)) cardsB = cardsB.slice(1).concat(cardsB[0]); }
       else if (cardsB.length === plan.cardsA.length && cardsB.length >= 2 && /^[tp]:/.test(cardsB[0].key)) { const turned = cardsB.slice(1).concat(cardsB[0]); if (turned.every((c, i) => c.kind === plan.cardsA[i].kind && near(c, plan.cardsA[i])) && !(plan.turnPos && turned.every((c, i) => c.pos === plan.cardsA[i].pos))) cardsB = turned; }
+      // (no-units-1, 2026-12-22) list otherKinds (a pattern of check ids): form B asks the KINDS of tasks of a part in another order than
+      // form A too (the sound s, then l; one thing, then several), with other answers one after the other and the right option in other
+      // places where that can be had; list kindOrder { "<check id>|<type>": { A: [kinds], B: [kinds] } }: an order laid down by hand (two
+      // checks of one year must not both clap 2, 3, 1). A part with several kinds that cannot be turned stops the build.
+      if (!forcedB && cardsB.length === plan.cardsA.length && cardsB.length >= 2 && baseRules.otherKinds && new RegExp(baseRules.otherKinds).test(u.id)) {
+        const kindOf = (c) => String(c.kind).replace(/^·/, '').replace(/ \d$/, ''), kinds = (cs) => cs.map(kindOf).join('¦'), answers = (cs) => cs.map((c) => String(c.ans)).join('¦');
+        const laid = (cs, order) => { const rest = cs.slice(), out = order.map((k) => { const i = rest.findIndex((c) => kindOf(c) === k); if (i < 0) throw new Error(u.id + ' ' + plan.type + ': kindOrder asks for a card of kind ' + k + '; the form has ' + kinds(cs)); return rest.splice(i, 1)[0]; }); return out.concat(rest); };
+        const by = (baseRules.kindOrder || {})[u.id + '|' + plan.type] || {};
+        if (by.A) plan.cardsA = laid(plan.cardsA, by.A);
+        if (by.B) cardsB = laid(cardsB, by.B);
+        else {
+          const orders = (l) => (l.length < 2 ? [l] : l.flatMap((x, i) => orders(l.filter((_, j) => j !== i)).map((r) => [x].concat(r))));
+          const cost = (cs) => (kinds(cs) === kinds(plan.cardsA) && new Set(cs.map(kindOf)).size > 1 ? 100 : 0) + (answers(cs) === answers(plan.cardsA) ? 50 : 0) + (cs.every((c, i) => c.pos != null && c.pos === plan.cardsA[i].pos) ? 5 : 0);
+          cardsB = orders(cardsB).reduce((best, cs) => (cost(cs) < cost(best) ? cs : best));
+        }
+        if (new Set(cardsB.map(kindOf)).size > 1 && kinds(cardsB) === kinds(plan.cardsA)) throw new Error(u.id + ' ' + plan.type + ': form B asks the kinds in the order of form A: ' + kinds(cardsB));
+      }
       if (cardsB.length < plan.cardsA.length) { left.push(plan.lesson); left.sort((x, y) => x - y); failedB.push(plan); if (has('debug')) console.log('      lesson ' + plan.lesson + ' has no section: form B cannot be filled once every task of form A is known'); continue; }
       for (const c of cardsB) { for (const k of itemKeys(c, plan.type)) ITEMS_B.add(k); for (const k of facts(c)) usedB.add(k); if (solo(c)) soloB.add(solo(c)); for (const p of picsOf(c)) PICS_B.add(p); if (textId(c)) TEXTS_B.add(textId(c)); if (plan.disjointForm) for (const w of wordsOf(c)) WORDS_B.add(w); }
       const meta = { styles: [...new Set(plan.a.styles.concat(plan.b.styles))], keyStyles: [...new Set(plan.a.keyStyles.concat(plan.b.keyStyles))], lesson: plan.lesson, lessonTitle: plan.lessonTitle, point: plan.point, type: plan.type, types: plan.types, typeTitle: plan.typeTitle, instruction: plan.instruction, perRow: plan.perRow, cols: plan.cols };

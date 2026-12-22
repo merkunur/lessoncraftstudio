@@ -43,7 +43,7 @@ const CASES = [
     ok(h.includes('>Title : x ?</h1>') && h.includes('>Do it : now !</p>'), `${loc}: the chrome is not plain esc() (frTypo leaked outside fr)`);
   }
   const hf = shell.buildPage({ title: 'Titre : x ?', instruction: 'Fais-le : maintenant !', bodyHtml: '', locale: 'fr', pageSize: 'a4' });
-  ok(hf.includes('>Titre : x ?</h1>') && hf.includes('>Fais-le : maintenant !</p>'), 'fr: buildPage did not apply frTypo to the title + instruction');
+  ok(hf.includes('>Titre : x ?</h1>') && />Fais-le\u00a0: maintenant\u00a0!<\/p>/.test(hf), 'fr: buildPage did not apply frTypo to the title + instruction');
 }
 
 // RENDER
@@ -79,6 +79,23 @@ function badLines(lines) {
   const browser = await puppeteer.launch({ headless: 'new' });
   const page = await browser.newPage();
   try {
+    // the typographic apostrophe and the held hyphen (lib/fr-print.js, native review 2026-12-22): on the picture and in the PDF only; an
+    // attribute never changes, a compound word keeps its hyphen, and before and after the picture the page keeps the text of the source
+    const { frPrint, asPrinted, curl } = require('../lib/fr-print.js');
+    const BODY = `<b data-lcs-answer="l'eau">l'eau, qu'il s'arrête : arrête-toi, colorie-les, peut-être, arc-en-ciel, celui-là</b><script>var a="l'eau"</script>`;
+    const PRINTED = 'l\u2019eau, qu\u2019il s\u2019arrête : arrête-\u2060toi, colorie-\u2060les, peut-être, arc-en-ciel, celui-là';
+    const read = () => page.evaluate(() => { const b = document.querySelector('b'); return { t: b.textContent, a: b.getAttribute('data-lcs-answer'), s: document.querySelector('script').textContent }; });
+    const judge = (r) => r.t === PRINTED && r.a === "l'eau" && r.s === 'var a="l\'eau"';
+    await page.setContent(BODY);
+    const before = await read();
+    ok(judge(await asPrinted(page, 'fr', read)), 'fr-print: the printed text is not the typographic one');
+    ok(!judge(before), 'POISON SILENT: the check passes the straight apostrophe');
+    ok(!judge({ ...(await asPrinted(page, 'fr', read)), a: 'l\u2019eau' }), 'POISON SILENT: the check passes a changed answer');
+    ok(JSON.stringify(await read()) === JSON.stringify(before), 'fr-print: the page does not get its own text back');
+    ok(JSON.stringify(await asPrinted(page, 'it', read)) === JSON.stringify(before) && frPrint(page, 'it') === page, 'fr-print: another language is touched');
+    const shotOf = async (p, h) => { await page.setContent(h); return Buffer.from(await p.screenshot()).toString('base64'); };
+    const fp = frPrint(page, 'fr'), P = (t) => `<p style="font:40px Georgia">${t}</p>`;
+    ok(await shotOf(fp, P("l'eau")) === await shotOf(page, P(curl("l'eau"))) && await shotOf(page, P("l'eau")) !== await shotOf(fp, P("l'eau")), 'fr-print: the picture does not show the typographic apostrophe');
     let ctlBad = 0, poisonBad = 0, poisonHy = 0;
     for (const s of CASES) for (let w = 180; w <= 640; w += 4) {
       const good = badLines(await lineStarts(page, shell.frTypo(esc(s)), w));

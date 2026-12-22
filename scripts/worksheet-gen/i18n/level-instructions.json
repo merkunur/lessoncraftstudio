@@ -1973,7 +1973,7 @@
       "en": "Say the picture word slowly. Write one sound in each box.",
       "de": "Sprich das Bildwort langsam. Schreibe in jedes Kästchen einen Laut.",
       "es": "Di despacio el nombre del dibujo, sonido por sonido. Escribe un sonido en cada caja.",
-      "fr": "Dis le nom de l'image lentement. Écris un son dans chaque case.",
+      "fr": "Dis le nom de l’image lentement. Écris un son dans chaque case. La case large, avec un arc dessous, reçoit plusieurs lettres pour un seul son.",
       "it": "Di' la parola piano piano e scrivi un suono in ogni casella.",
       "pt": "Fale o nome da figura bem devagar. Escreva um som em cada caixinha.",
       "nl": "Zeg het woord bij het plaatje langzaam. Schrijf in elk hokje één klank.",
@@ -8541,15 +8541,18 @@
     "1": {
       "en": "Cut out the pictures and glue them in the frog’s home. Then draw the frog.",
       "de": "Schneide die Bilder aus und klebe sie in das Zuhause vom Frosch. Male dann den Frosch.",
-      "sv": "Klipp ut bilderna. Klistra in dem vid grodans damm."
+      "sv": "Klipp ut bilderna. Klistra in dem vid grodans damm.",
+      "fr": "Découpe les images. Colle-les à la mare."
     },
     "2": {
-      "sv": "Vad hör hemma vid dammen? Ringa in tre saker."
+      "sv": "Vad hör hemma vid dammen? Ringa in tre saker.",
+      "fr": "Que trouve-t-on à la mare ? Entoure trois choses."
     },
     "3": {
       "en": "Draw a home where a frog could live, with food, water, and a hiding place. Draw a line from each word to that part.",
       "de": "Male ein Zuhause, in dem ein Frosch leben kann, mit Futter, Wasser und einem Versteck. Verbinde jedes Wort mit dem Teil im Bild.",
-      "sv": "Rita en damm åt grodan."
+      "sv": "Rita en damm åt grodan.",
+      "fr": "Dessine une mare pour la grenouille."
     }
   },
   "K-693": {
@@ -8623,7 +8626,7 @@
     "1": {
       "en": "Circle the things that floated in our test, and draw other things we tested in the empty boxes. Color the boat for our bear.",
       "de": "Kreise ein, was bei unserem Versuch geschwommen ist, und male andere Dinge, die wir getestet haben, in die leeren Felder. Male das Boot für unseren Teddy aus.",
-      "fr": "Avec quoi peut-on faire un bateau ? Entoure les quatre choses qui flottent. Dessine-le."
+      "fr": "Entoure les quatre choses qui flottent. Puis dessine ton bateau."
     },
     "2": {
       "fr": "Dessine ton plan. Écoute la question et entoure. Puis construis."
@@ -8692,7 +8695,7 @@
     "3": {
       "en": "Circle what you will use (or draw something else in the empty box), and draw your shade. After the test, color how much ice was left under each shade. Then draw a better shade.",
       "de": "Kreise ein, was du nimmst (oder male etwas anderes in das leere Feld), und male deinen Schatten. Male nach dem Test aus, wie viel Eis unter jedem Schatten übrig ist. Male dann einen besseren Schatten.",
-      "fr": "Écoute. Entoure le numéro de la bonne réponse. Dessine ton abri."
+      "fr": "Écoute la question. Entoure le numéro de la réponse. Puis dessine ton abri."
     }
   },
   "K-705": {
@@ -8734,11 +8737,11 @@
       "en": "Circle each grown-up who could help you if you need help. Then read the line at the bottom together.",
       "de": "Kreise jeden Erwachsenen ein, der dir helfen kann, wenn du Hilfe brauchst. Sprecht dann den Satz unten gemeinsam nach.",
       "sv": "Vilka vuxna litar du på? Rita eller skriv en vuxen på varje finger.",
-      "fr": "Un doigt, un adulte de confiance. Dessine-en trois sur la main."
+      "fr": "Un doigt, un adulte de confiance. Dessines-en un, deux ou trois."
     },
     "2": {
       "sv": "Sätt en vuxen på varje finger. Lyssna: är det rätt? Ringa in tummen.",
-      "fr": "Dessine cinq adultes de confiance. Puis écoute et entoure le pouce."
+      "fr": "Dessine tes adultes de confiance. Puis écoute et entoure le pouce."
     },
     "3": {
       "en": "Circle each grown-up who could help you if you need help. Read the line at the bottom together. Then draw your own trusted grown-up and the safe place where you would find them.",
@@ -8780,7 +8783,7 @@
       "en": "Circle what a kind friend does. Then circle the face that shows how the child feels after the kind help.",
       "de": "Kreise ein, was ein guter Freund macht. Kreise dann das Gesicht ein, das zeigt, wie sich das Kind nach der Hilfe fühlt.",
       "sv": "Ringa in tummen. Vad säger du? Ringa in siffran. Rita något snällt.",
-      "fr": "Le mot est parti et il a blessé. Que fais-tu ? Entoure. Dessine un mot doux."
+      "fr": "Que dis-tu ? Que fais-tu ? Écoute et entoure le numéro. Dessine un mot doux."
     }
   },
   "K-710": {
@@ -8792,7 +8795,7 @@
     },
     "2": {
       "sv": "Vill båda? Titta på kroppen och ansiktet. Ringa in tummen.",
-      "fr": "Comment dire bonjour ? Relie. Puis choisis ta façon à toi."
+      "fr": "Que se passe-t-il ? Relie. Puis choisis ta façon de dire bonjour."
     },
     "3": {
       "en": "Circle the hello your friend picks, and what you do when a friend says “Stop, please.” If someone does not stop when you say it, circle what you do.",
@@ -9119,15 +9122,18 @@
     "1": {
       "en": "Test each roof. Circle “wet” or “dry” to show what happened to the toy.",
       "de": "Teste jedes Dach. Kreise „nass“ oder „trocken“ ein: Was ist mit dem Spielzeug passiert?",
-      "sv": "Gissa och pröva tre material. Kryssa. Rita en regnjacka."
+      "sv": "Gissa och pröva tre material. Kryssa. Rita en regnjacka.",
+      "fr": "L’eau traverse-t-elle ? Lis le test et coche."
     },
     "2": {
-      "sv": "Gissa och pröva fyra material. Kryssa. Svara på frågorna."
+      "sv": "Gissa och pröva fyra material. Kryssa. Svara på frågorna.",
+      "fr": "Lis le graphique des gouttes. Quel matériau protège le mieux ?"
     },
     "3": {
       "en": "Test each roof and record the drops. Then finish the sentences about the best umbrella and the best towel.",
       "de": "Teste jedes Dach und schreibe die Tropfen auf. Schreibe dann die Sätze über den besten Regenschirm und das beste Handtuch zu Ende.",
-      "sv": "Ordna stegen. Gissa och pröva. Skriv vilket tyg du väljer och varför."
+      "sv": "Ordna stegen. Gissa och pröva. Skriv vilket tyg du väljer och varför.",
+      "fr": "Choisis le bon matériau pour chaque objet et explique."
     }
   },
   "G2-586": {
@@ -9159,15 +9165,18 @@
     "1": {
       "en": "Circle each landform you made in your model. Then draw your model.",
       "de": "Kreise ein, was du in deinem Modell gebaut hast. Male dann dein Modell.",
-      "sv": "Vad heter det? Dra streck. Bygg ett landskap i sand och rita det."
+      "sv": "Vad heter det? Dra streck. Bygg ett landskap i sand och rita det.",
+      "fr": "Range les étapes de la maquette."
     },
     "2": {
-      "sv": "Läs och dra streck. Skriv 1 till 4 och bygg. Rita er modell."
+      "sv": "Läs och dra streck. Skriv 1 till 4 och bygg. Rita er modell.",
+      "fr": "Choisis le bon matériel et légende ta maquette."
     },
     "3": {
       "en": "Draw your model from the side and from above. Label five landforms and make a key.",
       "de": "Male dein Modell von der Seite und von oben. Beschrifte fünf Formen und mach eine Legende.",
-      "sv": "Kryssa. Rita er modell uppifrån. Skriv vad som inte stämmer."
+      "sv": "Kryssa. Rita er modell uppifrån. Skriv vad som inte stämmer.",
+      "fr": "Dessine ta maquette vue de côté et vue de dessus."
     }
   },
   "G2-589": {
@@ -9227,29 +9236,46 @@
     }
   },
   "G2-595": {
+    "1": {
+      "fr": "Lis les temps mesurés. Numérote les endroits, du plus rapide au plus lent."
+    },
+    "2": {
+      "fr": "Lis le relevé de la classe et réponds aux questions."
+    },
     "3": {
       "en": "Color the ice that is left every 10 minutes. Circle the fastest and slowest. Then finish the sentence.",
       "de": "Male alle 10 Minuten das Eis an, das noch übrig ist. Kreise den schnellsten und den langsamsten Ort ein. Schreibe dann den Satz zu Ende.",
-      "sv": "Färglägg isen som finns kvar var tionde minut. Ringa in fortast och långsammast. Skriv klart meningen."
+      "sv": "Färglägg isen som finns kvar var tionde minut. Ringa in fortast och långsammast. Skriv klart meningen.",
+      "fr": "Lis la deuxième expérience. Prévois, puis explique."
     }
   },
   "G2-596": {
     "1": {
-      "sv": "Vad blir det när det smälter? Dra streck. Rita före, varmt och kallt igen."
+      "sv": "Vad blir det när det smälter? Dra streck. Rita före, varmt och kallt igen.",
+      "fr": "Solide ou liquide ? Coche."
     },
     "2": {
-      "sv": "Rita före, varmt och kallt igen. Kryssa vad som händer."
+      "sv": "Rita före, varmt och kallt igen. Kryssa vad som händer.",
+      "fr": "Fusion ou solidification ? Coche, puis complète le texte."
     },
     "3": {
       "en": "Draw each one before, warmed, and cooled. Circle if it changed back. Then finish the sentence.",
       "de": "Male jedes Ding vorher, erwärmt und abgekühlt. Kreise ein, ob es wieder fest wurde. Schreibe dann den Satz zu Ende.",
-      "sv": "Kan det bli som förut? Kryssa. Rita försöket. Skriv vad som skiljer."
+      "sv": "Kan det bli som förut? Kryssa. Rita försöket. Skriv vad som skiljer.",
+      "fr": "Lis le journal de la flaque, réponds et explique."
     }
   },
   "G2-597": {
+    "1": {
+      "fr": "Peut-on revenir en arrière ? Coche."
+    },
+    "2": {
+      "fr": "Trie les changements. Puis complète la règle."
+    },
     "3": {
       "en": "Circle “can change back” or “cannot change back.” Then finish the sentence with a word from the word bank.",
-      "de": "Kreise ein: kann sich zurückverwandeln oder nicht. Schreibe dann den Satz mit einem Wort aus dem Wörterkasten zu Ende."
+      "de": "Kreise ein: kann sich zurückverwandeln oder nicht. Schreibe dann den Satz mit einem Wort aus dem Wörterkasten zu Ende.",
+      "fr": "Lis chaque histoire, coche et explique."
     }
   },
   "G2-598": {
@@ -9281,10 +9307,17 @@
     }
   },
   "G2-601": {
+    "1": {
+      "fr": "Range les images de la visite de l’abeille."
+    },
+    "2": {
+      "fr": "Numérote les étapes. Puis complète le texte."
+    },
     "3": {
       "en": "Draw the bee’s path and color the circles. Draw the pollen and write the word pollen. Then finish the sentence.",
       "sv": "Rita biets väg och måla ringarna. Rita pollen och skriv ordet pollen. Skriv sedan klart meningen.",
-      "de": "Zeichne den Weg der Biene und male die Kreise an. Male den Pollen und schreibe das Wort Pollen. Schreibe dann den Satz zu Ende."
+      "de": "Zeichne den Weg der Biene und male die Kreise an. Male den Pollen und schreibe das Wort Pollen. Schreibe dann den Satz zu Ende.",
+      "fr": "Lis l’expérience de la classe, réponds et explique."
     }
   },
   "G2-602": {
@@ -9381,9 +9414,16 @@
     }
   },
   "G2-612": {
+    "1": {
+      "fr": "Pour le grand soleil ou pour le grand froid ? Coche."
+    },
+    "2": {
+      "fr": "Il fait très chaud. Quel est le bon geste ? Coche."
+    },
     "3": {
       "en": "Draw lines from each weather to everything that protects you. Then finish the sentence.",
-      "de": "Verbinde jedes Wetter mit allem, was dich schützt. Schreibe dann den Satz zu Ende."
+      "de": "Verbinde jedes Wetter mit allem, was dich schützt. Schreibe dann den Satz zu Ende.",
+      "fr": "Lis la carte de vigilance et coche ce que fait la classe."
     }
   },
   "G2-613": {
@@ -9586,10 +9626,15 @@
   },
   "G3-600": {
     "1": {
-      "en": "Look at each fossil. Circle what lived there and what the place was like long ago."
+      "en": "Look at each fossil. Circle what lived there and what the place was like long ago.",
+      "fr": "Relie chaque fossile à ce qu’il était. Que raconte-t-il ?"
+    },
+    "2": {
+      "fr": "Range les étapes : comment devient-on un fossile ?"
     },
     "3": {
-      "en": "Fill in the fossil chart. Then tell how one place changed."
+      "en": "Fill in the fossil chart. Then tell how one place changed.",
+      "fr": "Lis comme un paléontologue et explique."
     }
   },
   "G3-601": {
@@ -9770,7 +9815,7 @@
       "en": "Draw a line from each long-ago thing to the thing that does the same job today. Then ask a grown-up at home about a toy they played with long ago, and draw it.",
       "de": "Verbinde jedes Ding von früher mit dem Ding, das heute dieselbe Arbeit macht. Frag dann einen Erwachsenen zu Hause nach einem Spielzeug von früher und male es.",
       "sv": "Dra ett streck från varje sak från förr till den sak vi använder till samma sak i dag. Fråga sedan en vuxen hemma om en leksak från förr och rita den.",
-      "fr": "Écoute mamie Jeanne. Entoure le bon numéro. Dessine une question pour elle."
+      "fr": "Écoute mamie Rose. Entoure le bon numéro. Dessine une question pour elle."
     }
   },
   "K-717": {
@@ -9842,7 +9887,7 @@
   "K-724": {
     "1": {
       "sv": "Lyssna på barnet. Är det varmt eller kallt där? Färglägg ringen. Rita ert väder.",
-      "fr": "Vit-il là où il fait très chaud ou très froid ? Colorie le rond."
+      "fr": "Où le trouve-t-on : là où il fait très chaud ou très froid ? Colorie le rond."
     },
     "2": {
       "sv": "Lyssna på barnet. Vad passar att ha på sig där? Ringa in det. Rita ert väder.",
@@ -10053,15 +10098,18 @@
     "1": {
       "en": "Pick the rule you think matters most and write its number. Ask your partner for theirs. Finish the sentences, then write a word in each part of the circles.",
       "de": "Wähle die Regel, die dir am wichtigsten ist, und schreibe ihre Nummer. Frag dein Partnerkind nach seiner. Schreibe die Sätze zu Ende und dann in jeden Teil der Kreise ein Wort.",
-      "sv": "Passar det i er överenskommelse? Kryssa. Rita hur ni lyssnar."
+      "sv": "Passar det i er överenskommelse? Kryssa. Rita hur ni lyssnar.",
+      "fr": "J’ai le droit de… ou je dois… ? Coche."
     },
     "2": {
-      "sv": "Passar det? Kryssa. Skriv två förslag till er överenskommelse."
+      "sv": "Passar det? Kryssa. Skriv två förslag till er överenskommelse.",
+      "fr": "Relie chaque règle à sa raison. Puis complète la charte."
     },
     "3": {
       "en": "Write both views and fill in the circles. Then write one sentence for our class agreement that uses both ideas.",
       "de": "Schreibe beide Meinungen auf und fülle die Kreise aus. Schreibe dann einen Satz für unsere Klassenvereinbarung, in dem beide Ideen stecken.",
-      "sv": "Kryssa. Skriv vad du tycker och varför. Skriv en regel."
+      "sv": "Kryssa. Skriv vad du tycker och varför. Skriv en regel.",
+      "fr": "Écris une règle pour la classe et défends ton avis."
     }
   },
   "G2-615": {
@@ -10157,12 +10205,17 @@
     "1": {
       "en": "Look closely at the old photograph. Find and circle the five things. Then write one question you wonder about.",
       "sv": "Titta noga på den gamla bilden. Hitta och ringa in de fem sakerna. Skriv sedan en fråga du undrar över.",
-      "de": "Schau dir das alte Bild genau an. Finde die fünf Dinge und kreise sie ein. Schreibe dann eine Frage, die du dir stellst."
+      "de": "Schau dir das alte Bild genau an. Finde die fünf Dinge und kreise sie ein. Schreibe dann eine Frage, die du dir stellst.",
+      "fr": "Regarde bien la photo. Vrai ou faux ?"
+    },
+    "2": {
+      "fr": "Je le vois ou je le pense ? Trie, puis compare avec aujourd’hui."
     },
     "3": {
       "en": "Write what you see and think, and three questions you wonder about. Then write how we could find out an answer.",
       "sv": "Skriv vad du ser och tror och tre frågor du undrar över. Skriv sedan hur vi kan ta reda på ett svar.",
-      "de": "Schreibe, was du siehst und was du glaubst, und drei Fragen. Schreibe dann, wie wir eine Antwort herausfinden könnten."
+      "de": "Schreibe, was du siehst und was du glaubst, und drei Fragen. Schreibe dann, wie wir eine Antwort herausfinden könnten.",
+      "fr": "Enquête : je vois, je pense, je me demande."
     }
   },
   "G2-626": {
@@ -12760,19 +12813,22 @@
       "en": "Read both sentences for each picture. Which one is a polite request? Draw a friendly face in the circle next to it. Draw an angry face next to the order.",
       "de": "Lies beide Sätze zu jedem Bild. Welcher Satz ist eine höfliche Bitte? Male in den Kreis daneben ein freundliches Gesicht. Male neben den Befehl ein ärgerliches Gesicht.",
       "nl": "Lees de twee zinnen hardop. Omcirkel de vriendelijke vraag.",
-      "no": "Hvilken setning er vennlig og tydelig?"
+      "no": "Hvilken setning er vennlig og tydelig?",
+      "fr": "Quel mot poli dit-on ? Lis la situation et coche."
     },
     "2": {
       "en": "Read both sentences for each picture. Draw a friendly face next to the polite request and an angry face next to the order. Copy one request at the bottom.",
       "de": "Lies beide Sätze zu jedem Bild. Male neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Schreibe unten eine Bitte ab.",
       "nl": "Omcirkel de vriendelijke vraag. Kies daarna alsjeblieft of alstublieft.",
-      "no": "Velg den beste setningen, og si det vennlig selv."
+      "no": "Velg den beste setningen, og si det vennlig selv.",
+      "fr": "On dit tu ou vous ? Lis et complète les phrases."
     },
     "3": {
       "en": "Draw a friendly face next to the polite request and an angry face next to the order. At the bottom, turn each order into a polite request. The building blocks help you.",
       "de": "Male neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Mach unten aus jedem Befehl eine höfliche Bitte. Die Bausteine helfen dir.",
       "nl": "Kies de vriendelijke zin en maak van een bevel zelf een vriendelijke vraag.",
-      "no": "Si det samme vennlig, og spill en samtale."
+      "no": "Si det samme vennlig, og spill en samtale.",
+      "fr": "Transforme les demandes brusques en demandes polies."
     }
   },
   "G2-660": {
@@ -14119,32 +14175,38 @@
   "G1-752": {
     "1": {
       "en": "How do you brush the KAI way? Write 1, 2, 3 in the boxes. Then check what is good for your teeth.",
-      "de": "Wie putzt du nach KAI? Schreibe 1, 2, 3 in die Kästchen. Kreuze dann an, was gut für die Zähne ist."
+      "de": "Wie putzt du nach KAI? Schreibe 1, 2, 3 in die Kästchen. Kreuze dann an, was gut für die Zähne ist.",
+      "fr": "Où passe la brosse ? Relie. Puis coche les bons gestes."
     },
     "2": {
       "en": "Which surfaces of the teeth are being brushed? Check and write 1, 2, 3. Then check what is good for your teeth.",
-      "de": "Welche Zahnflächen werden geputzt? Kreuze an und schreibe 1, 2, 3. Kreuze dann an, was gut für die Zähne ist."
+      "de": "Welche Zahnflächen werden geputzt? Kreuze an und schreibe 1, 2, 3. Kreuze dann an, was gut für die Zähne ist.",
+      "fr": "Lis la méthode de la classe et numérote les gestes."
     },
     "3": {
       "en": "Write K, A or I and the number 1, 2 or 3 for each picture. Then check whether each sentence is true.",
-      "de": "Schreibe zu jedem Bild K, A oder I und die Zahl 1, 2 oder 3. Kreuze dann an, ob der Satz stimmt."
+      "de": "Schreibe zu jedem Bild K, A oder I und die Zahl 1, 2 oder 3. Kreuze dann an, ob der Satz stimmt.",
+      "fr": "Complète la méthode et prépare ton suivi de la semaine."
     }
   },
   "G1-753": {
     "1": {
       "en": "Does the animal fly away in the fall or stay here in winter? Check. Then check the answer to the question.",
       "de": "Fliegt das Tier im Herbst weg oder bleibt es im Winter hier? Kreuze an. Kreuze dann die Antwort auf die Frage an.",
-      "sv": "Hur klarar djuret vintern? Kryssa."
+      "sv": "Hur klarar djuret vintern? Kryssa.",
+      "fr": "L’animal hiberne-t-il ou reste-t-il actif ? Coche."
     },
     "2": {
       "en": "How does the animal spend the winter? Check. Then check the answer to the question.",
       "de": "Wie verbringt das Tier den Winter? Kreuze an. Kreuze dann die Antwort auf die Frage an.",
-      "sv": "Hur klarar djuret vintern? Kryssa."
+      "sv": "Hur klarar djuret vintern? Kryssa.",
+      "fr": "Lis ce que fait chaque animal. Coche la bonne colonne."
     },
     "3": {
       "en": "How does the animal spend the winter? Check in each row: flies away, hibernates, winter rest or stays awake.",
       "de": "Wie verbringt das Tier den Winter? Kreuze in jeder Reihe an: zieht weg, Winterschlaf, Winterruhe oder bleibt wach.",
-      "sv": "Hur klarar djuret vintern? Kryssa. Skriv sedan hur ett djur klarar kylan."
+      "sv": "Hur klarar djuret vintern? Kryssa. Skriv sedan hur ett djur klarar kylan.",
+      "fr": "Lis le texte sur le hérisson, réponds et explique."
     }
   },
   "G1-754": {
@@ -14438,17 +14500,20 @@
     "1": {
       "en": "What is the medium called? Draw a line. Then check each day which media you used.",
       "de": "Wie heißt das Medium? Verbinde. Kreuze dann jeden Tag an, welche Medien du benutzt hast.",
-      "sv": "Är det reklam? Kryssa. Hitta på en vara och rita reklam för den."
+      "sv": "Är det reklam? Kryssa. Hitta på en vara och rita reklam för den.",
+      "fr": "Information ou publicité ? Lis et coche."
     },
     "2": {
       "en": "Ad detective: can the promise be true? Check. Then check whether each sentence is true, and draw your favorite medium.",
       "de": "Werbedetektiv: Kann das Versprechen stimmen? Kreuze an. Kreuze dann an, ob der Satz stimmt, und male dein Lieblingsmedium.",
-      "sv": "Är det reklam? Kryssa. Svara på frågan."
+      "sv": "Är det reklam? Kryssa. Svara på frågan.",
+      "fr": "Vrai ou exagéré ? Mène l’enquête sur la promesse."
     },
     "3": {
       "en": "Ad detective: can each promise be true? Check. Check whether each sentence is true, and write what ads want from you.",
       "de": "Werbedetektiv: Kann das Versprechen stimmen? Kreuze bei jedem an. Kreuze dann an, ob der Satz stimmt, und schreibe, was Werbung von dir will.",
-      "sv": "Vilket knep använder reklamen? Dra streck. Kryssa. Skriv om den."
+      "sv": "Vilket knep använder reklamen? Dra streck. Kryssa. Skriv om den.",
+      "fr": "Démonte une publicité, puis écris une annonce honnête."
     }
   },
   "G2-678": {
@@ -14471,32 +14536,38 @@
   "G2-679": {
     "1": {
       "en": "Look at the village and the town. Where would you more likely find it? Check. Then draw what there is where you live.",
-      "de": "Schau dir das Dorf und die Stadt an. Wo gibt es das eher? Kreuze an. Male dann, was es in deinem Ort gibt."
+      "de": "Schau dir das Dorf und die Stadt an. Wo gibt es das eher? Kreuze an. Male dann, was es in deinem Ort gibt.",
+      "fr": "Village ou grande ville ? Lis et coche."
     },
     "2": {
       "en": "Where would you more likely find it: in a village or in a town? Check. Then match each place with what happens there.",
-      "de": "Wo gibt es das eher: im Dorf oder in der Stadt? Kreuze an. Verbinde dann jeden Ort mit dem, was dort passiert."
+      "de": "Wo gibt es das eher: im Dorf oder in der Stadt? Kreuze an. Verbinde dann jeden Ort mit dem, was dort passiert.",
+      "fr": "Trie, puis complète la comparaison."
     },
     "3": {
       "en": "What happens at this place? Draw a line. Check where you live, write what there is where you live, and draw your favorite place.",
-      "de": "Was passiert an diesem Ort? Verbinde. Kreuze an, wo du wohnst, schreibe, was es in deinem Ort gibt, und male deinen Lieblingsort."
+      "de": "Was passiert an diesem Ort? Verbinde. Kreuze an, wo du wohnst, schreibe, was es in deinem Ort gibt, und male deinen Lieblingsort.",
+      "fr": "Compare les deux lieux et dis où tu aimerais vivre."
     }
   },
   "G2-680": {
     "1": {
       "en": "Which sign shows a bus stop? Check. Then check whether each sentence is true, and draw yourself at the bus stop.",
       "de": "Welches Schild zeigt eine Haltestelle? Kreuze an. Kreuze dann an, ob der Satz stimmt, und male dich an der Haltestelle.",
-      "sv": "Vad är säkert? Kryssa. Rita dig själv när du väntar på bussen."
+      "sv": "Vad är säkert? Kryssa. Rita dig själv när du väntar på bussen.",
+      "fr": "Prudent ou dangereux ? Lis et coche."
     },
     "2": {
       "en": "In what order? Write 1 to 4. Then check when you cross the street, and whether each sentence is true.",
       "de": "In welcher Reihenfolge? Schreibe 1 bis 4. Kreuze dann an, wann du über die Straße gehst und ob der Satz stimmt.",
-      "sv": "Skriv 1 till 5: från hållplatsen till skolan. Är det säkert? Kryssa."
+      "sv": "Skriv 1 till 5: från hållplatsen till skolan. Är det säkert? Kryssa.",
+      "fr": "Avant, pendant, après : trie les bons gestes."
     },
     "3": {
       "en": "In what order? Write 1 to 5. Then check whether each sentence is true.",
       "de": "In welcher Reihenfolge? Schreibe 1 bis 5. Kreuze dann an, ob der Satz stimmt.",
-      "sv": "Vad gör du? Kryssa. Skriv två regler för en säker bussresa."
+      "sv": "Vad gör du? Kryssa. Skriv två regler för en säker bussresa.",
+      "fr": "Explique les règles à un élève plus jeune."
     }
   },
   "G2-681": {
@@ -14520,17 +14591,20 @@
     "1": {
       "en": "Do the experiment. First check what you predict, then what you observe. Draw it, and check whether each sentence is true.",
       "de": "Mach den Versuch. Kreuze zuerst an, was du vermutest, dann, was du beobachtest. Male es und kreuze an, ob der Satz stimmt.",
-      "sv": "Titta på försöket och kryssa. Kryssa om meningarna stämmer och rita ditt försök."
+      "sv": "Titta på försöket och kryssa. Kryssa om meningarna stämmer och rita ditt försök.",
+      "fr": "Le mouchoir reste-t-il sec ? Regarde et réponds."
     },
     "2": {
       "en": "Do both experiments. First check what you predict, then what you observe. Then check whether each sentence is true.",
       "de": "Mach die beiden Versuche. Kreuze zuerst an, was du vermutest, dann, was du beobachtest. Kreuze dann an, ob der Satz stimmt.",
-      "sv": "Titta på försöken, kryssa och skriv vad försöken visar om luft."
+      "sv": "Titta på försöken, kryssa och skriv vad försöken visar om luft.",
+      "fr": "Lis l’expérience. Numérote les étapes, puis complète."
     },
     "3": {
       "en": "Do all three experiments. Each time, first check what you predict, then what you observe. Then check whether each sentence is true.",
       "de": "Mach alle drei Versuche. Kreuze jedes Mal zuerst an, was du vermutest, dann, was du beobachtest. Kreuze dann an, ob der Satz stimmt.",
-      "sv": "Kryssa om meningarna stämmer, kryssa svaret och skriv hur du vet att luft tar plats."
+      "sv": "Kryssa om meningarna stämmer, kryssa svaret och skriv hur du vet att luft tar plats.",
+      "fr": "Lis les trois essais, réponds et explique."
     }
   },
   "G2-683": {
@@ -14585,17 +14659,20 @@
     "1": {
       "en": "Which number do you call? Check. Then match what helps, and draw the phone with 112.",
       "de": "Welche Nummer wählst du? Kreuze an. Verbinde dann, was hilft, und male das Telefon mit der 112.",
-      "sv": "Kryssa när du ska ringa 112 och vad du gör som första hjälp."
+      "sv": "Kryssa när du ska ringa 112 och vad du gör som första hjälp.",
+      "fr": "Relie chaque numéro à celui qui répond."
     },
     "2": {
       "en": "What goes with the W questions of an emergency call? Draw a line. Then check which number you call.",
       "de": "Was passt zu den W-Fragen beim Notruf? Verbinde. Kreuze dann an, welche Nummer du wählst.",
-      "sv": "Kryssa rätt nummer och skriv vad du svarar när du ringer 112."
+      "sv": "Kryssa rätt nummer och skriv vad du svarar när du ringer 112.",
+      "fr": "Quel numéro appelles-tu ? Que dis-tu ?"
     },
     "3": {
       "en": "Is each sentence true? Check. Check the number. Then practice the emergency call and write: Where? What? How many?",
       "de": "Stimmt der Satz? Kreuze an. Kreuze die Nummer an. Übe dann den Notruf und schreibe auf: Wo? Was? Wie viele?",
-      "sv": "Skriv vad du säger till 112 och vad du gör medan du väntar."
+      "sv": "Skriv vad du säger till 112 och vad du gör medan du väntar.",
+      "fr": "Prépare un appel : qui, où, quoi ?"
     }
   },
   "G2-687": {
@@ -14664,17 +14741,20 @@
     "1": {
       "en": "Stir each substance into water. Does it dissolve? Check. Then check where the oil stays, and draw the salt water.",
       "de": "Rühre jeden Stoff in Wasser. Löst er sich? Kreuze an. Kreuze dann an, wo das Öl bleibt, und male das Salzwasser.",
-      "sv": "Gissa först och kryssa sedan om det löser sig i vatten."
+      "sv": "Gissa först och kryssa sedan om det löser sig i vatten.",
+      "fr": "La matière se dissout-elle dans l’eau ? Coche."
     },
     "2": {
       "en": "Stir all six substances into water. Does the substance dissolve? Check. Then check where the oil stays.",
       "de": "Rühre alle sechs Stoffe in Wasser. Löst sich der Stoff? Kreuze an. Kreuze dann an, wo das Öl bleibt.",
-      "sv": "Kryssa om det löser sig i vatten och om meningarna stämmer."
+      "sv": "Kryssa om det löser sig i vatten och om meningarna stämmer.",
+      "fr": "Lis ce que la classe a vu. Où va chaque matière ?"
     },
     "3": {
       "en": "Does the substance dissolve in water? Check. Then check how you get the salt back, and draw it.",
       "de": "Löst sich der Stoff in Wasser? Kreuze an. Kreuze dann an, wie du das Salz zurückbekommst, und male es.",
-      "sv": "Kryssa om det löser sig, kryssa om meningarna stämmer och skriv var sockret finns när det har löst sig."
+      "sv": "Kryssa om det löser sig, kryssa om meningarna stämmer och skriv var sockret finns när det har löst sig.",
+      "fr": "Lis l’histoire du sucre, réponds et explique."
     }
   },
   "G2-692": {
@@ -14694,15 +14774,18 @@
   "G2-693": {
     "1": {
       "en": "What avoids trash at snack time? Check. Then draw your snack with no trash.",
-      "de": "Was vermeidet Müll in der Pause? Kreuze an. Male dann dein Pausenbrot ohne Müll."
+      "de": "Was vermeidet Müll in der Pause? Kreuze an. Male dann dein Pausenbrot ohne Müll.",
+      "fr": "Ce goûter laisse-t-il un déchet ? Coche."
     },
     "2": {
       "en": "What avoids trash at snack time? Check. Then check which bin the empty juice carton goes in.",
-      "de": "Was vermeidet Müll in der Pause? Kreuze an. Kreuze dann an, in welche Tonne der leere Saftkarton kommt."
+      "de": "Was vermeidet Müll in der Pause? Kreuze an. Kreuze dann an, in welche Tonne der leere Saftkarton kommt.",
+      "fr": "Compte les déchets des deux goûters et compare."
     },
     "3": {
       "en": "What avoids trash? Check. Check whether each sentence is true, and write three ideas for less trash.",
-      "de": "Was vermeidet Müll? Kreuze an. Kreuze an, ob der Satz stimmt, und schreibe drei Ideen für weniger Müll auf."
+      "de": "Was vermeidet Müll? Kreuze an. Kreuze an, ob der Satz stimmt, und schreibe drei Ideen für weniger Müll auf.",
+      "fr": "Prépare un goûter sans déchets et trie ceux qui restent."
     }
   },
   "G2-694": {
@@ -14746,17 +14829,20 @@
     "1": {
       "en": "What is the plant called? Draw a line. Look at the warning box, and check what you do about poisonous plants.",
       "de": "Wie heißt die Pflanze? Verbinde. Schau dir das Warnfeld an und kreuze an, was du bei giftigen Pflanzen machst.",
-      "sv": "Vad heter blomman? Dra streck. Rita en blomma från ängen."
+      "sv": "Vad heter blomman? Dra streck. Rita en blomma från ängen.",
+      "fr": "Relie chaque plante à sa description."
     },
     "2": {
       "en": "What is the plant called? Draw a line. Then look closely at the warning box with the poisonous plants.",
       "de": "Wie heißt die Pflanze? Verbinde. Schau dir dann das Warnfeld mit den giftigen Pflanzen genau an.",
-      "sv": "Läs. Vilken blomma är det? Dra streck. Svara på frågan."
+      "sv": "Läs. Vilken blomma är det? Dra streck. Svara på frågan.",
+      "fr": "Qui suis-je ? Lis et coche."
     },
     "3": {
       "en": "Is each sentence true? Check. Match each plant with its name, and check what you do about poisonous plants.",
       "de": "Stimmt der Satz? Kreuze an. Verbinde jede Pflanze mit ihrem Namen und kreuze an, was du bei giftigen Pflanzen machst.",
-      "sv": "Skriv vad blommorna heter. Kryssa. Beskriv en blomma för en kompis."
+      "sv": "Skriv vad blommorna heter. Kryssa. Beskriv en blomma för en kompis.",
+      "fr": "Suis la clé pour trouver le nom de la plante. Puis dessine."
     }
   },
   "G2-697": {
@@ -14794,17 +14880,20 @@
     "1": {
       "en": "What do you do with the tool? Draw a line. Then check how you carry scissors, and draw a tool you know.",
       "de": "Was macht man mit dem Werkzeug? Verbinde. Kreuze dann an, wie du eine Schere trägst, und male ein Werkzeug, das du kennst.",
-      "sv": "Vad gör man med verktyget? Dra streck. Vad är säkert? Kryssa."
+      "sv": "Vad gör man med verktyget? Dra streck. Vad är säkert? Kryssa.",
+      "fr": "Relie chaque outil à ce qu’il fait."
     },
     "2": {
       "en": "What do you need the tool for? Draw a line. Then read the question and check.",
       "de": "Wozu braucht man das Werkzeug? Verbinde. Lies dann die Frage und kreuze an.",
-      "sv": "Vad gör man med verktyget? Dra streck. Är det säkert? Kryssa."
+      "sv": "Vad gör man med verktyget? Dra streck. Är det säkert? Kryssa.",
+      "fr": "Bon geste ou geste dangereux ? Coche."
     },
     "3": {
       "en": "Is each sentence true? Check. Then read both questions and check.",
       "de": "Stimmt der Satz? Kreuze an. Lies dann die beiden Fragen und kreuze an.",
-      "sv": "Hur gör man när man täljer? Skriv 1 till 4. Skriv två regler."
+      "sv": "Hur gör man när man täljer? Skriv 1 till 4. Skriv två regler.",
+      "fr": "Lis chaque situation, choisis, puis écris une règle pour la classe."
     }
   },
   "G2-700": {
@@ -14844,15 +14933,18 @@
   "G2-702": {
     "1": {
       "en": "Which step of the building instructions comes first? Write 1 to 4. Check what the building is made of, and draw your model from the front.",
-      "de": "Welcher Schritt der Bauanleitung kommt zuerst? Schreibe 1 bis 4. Kreuze an, woraus das Bauwerk ist, und male dein Modell von vorn."
+      "de": "Welcher Schritt der Bauanleitung kommt zuerst? Schreibe 1 bis 4. Kreuze an, woraus das Bauwerk ist, und male dein Modell von vorn.",
+      "fr": "Regarde les schémas. Numérote les étapes."
     },
     "2": {
       "en": "Put the steps of the building instructions in the right order: 1 to 4. Then check what each building is made of.",
-      "de": "Bringe die Schritte der Bauanleitung in die richtige Reihenfolge: 1 bis 4. Kreuze dann an, woraus jedes Bauwerk gebaut ist."
+      "de": "Bringe die Schritte der Bauanleitung in die richtige Reihenfolge: 1 bis 4. Kreuze dann an, woraus jedes Bauwerk gebaut ist.",
+      "fr": "Coche le matériel. Puis relie chaque schéma à sa phrase."
     },
     "3": {
       "en": "Write 1 to 4: which step comes first? Check what each building is made of, and draw your own model in the grid.",
-      "de": "Schreibe 1 bis 4: Welcher Schritt kommt zuerst? Kreuze an, woraus das Bauwerk ist, und zeichne dein eigenes Modell in das Raster."
+      "de": "Schreibe 1 bis 4: Welcher Schritt kommt zuerst? Kreuze an, woraus das Bauwerk ist, und zeichne dein eigenes Modell in das Raster.",
+      "fr": "Le poisson ne saute pas. Lis, trouve la panne et explique."
     }
   },
   "G3-708": {
@@ -15090,34 +15182,40 @@
     "1": {
       "en": "Match each circuit symbol to its name. Then check whether the bulb lights up.",
       "de": "Verbinde jedes Schaltzeichen mit seinem Namen. Kreuze dann an, ob das Lämpchen leuchtet.",
-      "sv": "Lyser lampan? Titta på bilderna och kryssa."
+      "sv": "Lyser lampan? Titta på bilderna och kryssa.",
+      "fr": "L’ampoule va-t-elle s’allumer ? Suis le fil avec ton doigt et coche."
     },
     "2": {
       "en": "Check whether the bulb lights up. Then match each circuit symbol to its name.",
       "de": "Kreuze an, ob das Lämpchen leuchtet. Verbinde dann jedes Schaltzeichen mit seinem Namen.",
-      "sv": "Lyser lampan? Kryssa. Leder det ström? Gissa, pröva och kryssa."
+      "sv": "Lyser lampan? Kryssa. Leder det ström? Gissa, pröva och kryssa.",
+      "fr": "Le circuit est-il fermé ou ouvert ? Coche."
     },
     "3": {
       "en": "Check: does it conduct electricity? Then check whether each sentence is true.",
       "de": "Kreuze an: Leitet das den Strom? Kreuze dann an, ob der Satz stimmt.",
-      "sv": "Leder det ström? Pröva och kryssa. Skriv vad strömbrytaren gör."
+      "sv": "Leder det ström? Pröva och kryssa. Skriv vad strömbrytaren gör.",
+      "fr": "Trouve la panne de chaque circuit. Puis explique une réparation."
     }
   },
   "G3-724": {
     "1": {
       "en": "Find the four dangers in the picture and circle them. Then match each danger to the rule that fits.",
       "de": "Suche die vier Gefahren im Bild und kreise sie ein. Verbinde dann jede Gefahr mit der passenden Regel.",
-      "sv": "Kryssa om det är säkert eller farligt med el och på nätet. Rita hur man gör rätt."
+      "sv": "Kryssa om det är säkert eller farligt med el och på nätet. Rita hur man gör rätt.",
+      "fr": "Est-ce dangereux ? Coche."
     },
     "2": {
       "en": "Find the four dangers in the picture and circle them. Match each danger to its rule, and check whether the sentence is true.",
       "de": "Suche die vier Gefahren im Bild und kreise sie ein. Verbinde jede Gefahr mit ihrer Regel und kreuze an, ob der Satz stimmt.",
-      "sv": "Dra streck från faran till rätt regel. Kryssa vad som är säkert på nätet. Skriv två egna regler."
+      "sv": "Dra streck från faran till rätt regel. Kryssa vad som är säkert på nätet. Skriv två egna regler.",
+      "fr": "Pourquoi est-ce dangereux ? Relie."
     },
     "3": {
       "en": "Find the four dangers in the picture and circle them. Check whether each sentence is true, and write an answer.",
       "de": "Suche die vier Gefahren im Bild und kreise sie ein. Kreuze an, ob der Satz stimmt, und schreibe eine Antwort.",
-      "sv": "Kryssa om det är säkert och skriv varför el och vatten aldrig ska blandas."
+      "sv": "Kryssa om det är säkert och skriv varför el och vatten aldrig ska blandas.",
+      "fr": "Lis chaque situation et coche ce qu’il faut faire."
     }
   },
   "G3-725": {
@@ -15205,15 +15303,18 @@
   "G3-730": {
     "1": {
       "en": "Write the number of the area for each word. Then check the right answer.",
-      "de": "Schreibe die Nummer des Feldes zu jedem Wort. Kreuze dann die richtige Antwort an."
+      "de": "Schreibe die Nummer des Feldes zu jedem Wort. Kreuze dann die richtige Antwort an.",
+      "fr": "Écris la lettre de chaque nom."
     },
     "2": {
       "en": "Write the number of the area for each word. Then check: German state, neighboring country or continent?",
-      "de": "Schreibe die Nummer des Feldes zu jedem Wort. Kreuze dann an: Bundesland, Nachbarland oder Kontinent?"
+      "de": "Schreibe die Nummer des Feldes zu jedem Wort. Kreuze dann an: Bundesland, Nachbarland oder Kontinent?",
+      "fr": "Sept noms : écris la lettre et le continent."
     },
     "3": {
       "en": "Put them in order from smallest to biggest. Check whether each sentence is true, and check: German state, neighboring country or continent?",
-      "de": "Ordne vom Kleinsten zum Größten. Kreuze an, ob der Satz stimmt, und kreuze an: Bundesland, Nachbarland oder Kontinent?"
+      "de": "Ordne vom Kleinsten zum Größten. Kreuze an, ob der Satz stimmt, und kreuze an: Bundesland, Nachbarland oder Kontinent?",
+      "fr": "Lis la carte et écris tes propres devinettes."
     }
   },
   "G3-731": {
@@ -15288,34 +15389,40 @@
     "1": {
       "en": "Check: is it made up in a legend, or does a source show it? Then write about and draw something old where you live.",
       "de": "Kreuze an: Ist das in einer Sage erfunden, oder zeigt es eine Quelle? Schreibe und male dann etwas Altes aus deinem Ort.",
-      "sv": "Vad kan källan berätta? Dra streck. Kryssa."
+      "sv": "Vad kan källan berätta? Dra streck. Kryssa.",
+      "fr": "Objet, image ou monument ? Regarde et coche."
     },
     "2": {
       "en": "Check what kind of source it is. Then check whether it is made up in a legend or a source shows it.",
       "de": "Kreuze an, was für eine Quelle das ist. Kreuze dann an, ob das in einer Sage erfunden ist oder eine Quelle zeigt.",
-      "sv": "Är källan från den tiden eller gjord senare? Kryssa."
+      "sv": "Är källan från den tiden eller gjord senare? Kryssa.",
+      "fr": "Écris la famille de chaque trace."
     },
     "3": {
       "en": "Is each sentence true? Check. Then check what kind of source it is, and fill in the source card.",
       "de": "Stimmt der Satz? Kreuze an. Kreuze dann an, was für eine Quelle das ist, und fülle die Quellenkarte aus.",
-      "sv": "Läs två förklaringar. Sägen eller forskning? Kryssa och skriv."
+      "sv": "Läs två förklaringar. Sägen eller forskning? Kryssa och skriv.",
+      "fr": "Que peut-on savoir avec cette seule trace ?"
     }
   },
   "G3-736": {
     "1": {
       "en": "Number from 1 to 4: from the first bicycle to today. Then check what people used to wash clothes with, and write.",
       "de": "Nummeriere von 1 bis 4: vom ersten Fahrrad bis heute. Kreuze dann an, womit man früher die Wäsche wusch, und schreibe auf, was mit der Waschmaschine leichter geworden ist.",
-      "sv": "Vilken är äldst? Skriv 1, 2 och 3 i varje rad."
+      "sv": "Vilken är äldst? Skriv 1, 2 och 3 i varje rad.",
+      "fr": "Range les inventions : 1 pour la plus ancienne."
     },
     "2": {
       "en": "Number from 1 to 4: from the first bicycle to today. Then match what makes work easier, and check the answer.",
       "de": "Nummeriere von 1 bis 4: vom ersten Fahrrad bis heute. Verbinde dann, was die Arbeit erleichtert, und kreuze die Antwort an.",
-      "sv": "Vilken är äldst? Skriv 1, 2 och 3 i varje rad. Skriv vad som har blivit bättre."
+      "sv": "Vilken är äldst? Skriv 1, 2 och 3 i varje rad. Skriv vad som har blivit bättre.",
+      "fr": "Lis les dates et numérote les inventions."
     },
     "3": {
       "en": "Is each sentence true? Check. Then number from 1 to 4, and write what the e-bike has made easier.",
       "de": "Stimmt der Satz? Kreuze an. Nummeriere dann von 1 bis 4 und schreibe auf, was mit dem Elektrofahrrad leichter geworden ist.",
-      "sv": "Vilken är äldst? Skriv 1, 2 och 3 i varje rad. Skriv en förändring och varför det blev bättre."
+      "sv": "Vilken är äldst? Skriv 1, 2 och 3 i varje rad. Skriv en förändring och varför det blev bättre.",
+      "fr": "Qu’est-ce que l’invention a changé ? Relie et écris."
     }
   },
   "G2-725": {
@@ -16745,19 +16852,19 @@
       "en": "Listen as your teacher reads the words. Check what you find on the walk. Draw the nicest thing you found.",
       "sv": "Lyssna när läraren läser orden. Pricka av det du hittar på promenaden. Rita det finaste du hittade.",
       "de": "Hör zu, wenn die Wörter vorgelesen werden. Kreuze an, was du beim Spaziergang findest. Male das Schönste, was du gefunden hast.",
-      "fr": "C’est une feuille, ou une graine ou un fruit ? Colorie le rond."
+      "fr": "Feuille, ou bien graine ou fruit ? Colorie le rond."
     },
     "2": {
       "en": "Check what you find. Then check: is it a leaf, a seed or a cone?",
       "sv": "Pricka av det du hittar. Kryssa sedan vid löv eller vid frön och kottar.",
       "de": "Kreuze an, was du findest. Kreuze dann an: Blatt oder Samen und Zapfen?",
-      "fr": "Une feuille, une graine ou un fruit, ou autre chose ? Colorie le rond."
+      "fr": "Feuille, graine ou fruit, ou bien autre chose ? Colorie le rond."
     },
     "3": {
       "en": "Check: is it a leaf, a seed or a cone? Then draw a line from each find to the tree it comes from.",
       "sv": "Kryssa vid löv eller vid frön och kottar. Dra sedan streck från varje fynd till trädet det kommer från.",
       "de": "Kreuze an: Blatt oder Samen und Zapfen? Verbinde dann jeden Fund mit dem Baum, von dem er kommt.",
-      "fr": "Quel fruit ou quelle graine vient du même arbre ? Relie. Dessine ta trouvaille."
+      "fr": "Relie ce qui vient du même arbre. Puis dessine une trouvaille de la cour."
     }
   },
   "K-746": {
@@ -16838,17 +16945,20 @@
     "1": {
       "en": "Draw yourself, your favorite thing and something you can do. Draw something you and a friend have in common.",
       "sv": "Rita dig själv, din favoritsak och något du kan. Rita något du och en kompis har gemensamt.",
-      "de": "Male dich selbst, dein Lieblingsding und etwas, das du kannst. Male etwas, das du und ein Freund gemeinsam habt."
+      "de": "Male dich selbst, dein Lieblingsding und etwas, das du kannst. Male etwas, das du und ein Freund gemeinsam habt.",
+      "fr": "Coloriez le cœur de ce que vous aimez tous les deux."
     },
     "2": {
       "en": "Draw yourself. Circle the color of your hair and your eyes. Draw something you and a friend have in common.",
       "sv": "Rita dig själv. Ringa in färgen på ditt hår och dina ögon. Rita något du och en kompis har gemensamt.",
-      "de": "Male dich selbst. Kreise die Farbe deiner Haare und deiner Augen ein. Male etwas, das du und ein Freund gemeinsam habt."
+      "de": "Male dich selbst. Kreise die Farbe deiner Haare und deiner Augen ein. Male etwas, das du und ein Freund gemeinsam habt.",
+      "fr": "Chacun sa couleur : colorie ton rond si tu aimes ça."
     },
     "3": {
       "en": "Draw yourself and write your name. Finish the sentences.",
       "sv": "Rita dig själv och skriv ditt namn. Skriv klart meningarna.",
-      "de": "Male dich selbst und schreibe deinen Namen. Sag die Sätze zu Ende; ein Erwachsener schreibt sie auf."
+      "de": "Male dich selbst und schreibe deinen Namen. Sag die Sätze zu Ende; ein Erwachsener schreibt sie auf.",
+      "fr": "Dessine-toi, ton camarade se dessine. Puis dessinez votre jeu."
     }
   },
   "K-751": {
@@ -16923,17 +17033,20 @@
     "1": {
       "en": "Who walked here? Draw a line from the track to the animal. Draw a track you have seen.",
       "sv": "Vem har gått här? Dra streck från spåret till djuret. Rita ett spår du har sett.",
-      "de": "Wer ist hier gelaufen? Verbinde die Spur mit dem Tier. Male eine Spur, die du gesehen hast."
+      "de": "Wer ist hier gelaufen? Verbinde die Spur mit dem Tier. Male eine Spur, die du gesehen hast.",
+      "fr": "À qui est cette empreinte ? Relie."
     },
     "2": {
       "en": "Who walked here? Draw a line from the track to the animal.",
       "sv": "Vem har gått här? Dra streck från spåret till djuret.",
-      "de": "Wer ist hier gelaufen? Verbinde die Spur mit dem Tier."
+      "de": "Wer ist hier gelaufen? Verbinde die Spur mit dem Tier.",
+      "fr": "Relie chaque empreinte à l’animal. Puis coche le bon indice."
     },
     "3": {
       "en": "Who walked here? Draw a line from the track to the animal. Choose a track and write where you think the animal was going.",
       "sv": "Vem har gått här? Dra streck från spåret till djuret. Välj ett spår och skriv vart du tror att djuret var på väg.",
-      "de": "Wer ist hier gelaufen? Verbinde die Spur mit dem Tier. Wähle eine Spur und schreibe, wohin das Tier wohl wollte."
+      "de": "Wer ist hier gelaufen? Verbinde die Spur mit dem Tier. Wähle eine Spur und schreibe, wohin das Tier wohl wollte.",
+      "fr": "Lis les indices et trouve l’animal. Puis dessine une trace."
     }
   },
   "G1-773": {
@@ -17056,17 +17169,20 @@
     "1": {
       "en": "Tick the small animals you find, count the legs and draw an animal you saw in the magnifier.",
       "sv": "Pricka av de smådjur du hittar, räkna benen och rita ett djur du såg i luppen.",
-      "de": "Hake die Kleintiere ab, die du findest, schreibe, wie viele Beine sie haben, und male ein Tier aus der Becherlupe."
+      "de": "Hake die Kleintiere ab, die du findest, schreibe, wie viele Beine sie haben, und male ein Tier aus der Becherlupe.",
+      "fr": "A-t-elle six pattes ? Regarde bien et coche."
     },
     "2": {
       "en": "Count the legs and write how many. Check whether the animal is an insect.",
       "sv": "Räkna benen och skriv hur många. Kryssa om djuret är en insekt, en spindel eller ett annat smådjur.",
-      "de": "Schreibe, wie viele Beine jedes Tier hat. Kreuze an, ob es ein Insekt, eine Spinne oder ein anderes Kleintier ist."
+      "de": "Schreibe, wie viele Beine jedes Tier hat. Kreuze an, ob es ein Insekt, eine Spinne oder ein anderes Kleintier ist.",
+      "fr": "Compte les pattes et coche la bonne colonne."
     },
     "3": {
       "en": "Count the legs, check whether the sentences are true and write how you know the ant is an insect.",
       "sv": "Räkna benen, kryssa om meningarna stämmer och skriv hur du vet att myran är en insekt.",
-      "de": "Schreibe die Zahl der Beine, kreuze an, ob die Sätze stimmen, und schreibe, woran du erkennst, dass die Ameise ein Insekt ist."
+      "de": "Schreibe die Zahl der Beine, kreuze an, ob die Sätze stimmen, und schreibe, woran du erkennst, dass die Ameise ein Insekt ist.",
+      "fr": "Lis les indices et trouve la petite bête. Puis note ton observation."
     }
   },
   "G2-744": {
@@ -17141,17 +17257,20 @@
     "1": {
       "en": "Check true or false. Draw when you help a friend.",
       "sv": "Kryssa sant eller falskt. Rita när du hjälper en kompis.",
-      "de": "Kreuze an: richtig oder falsch. Male, wie du einem anderen Kind hilfst."
+      "de": "Kreuze an: richtig oder falsch. Male, wie du einem anderen Kind hilfst.",
+      "fr": "Juste ou injuste ? Lis et coche."
     },
     "2": {
       "en": "Check true or false and check the best thing you can do.",
       "sv": "Kryssa sant eller falskt och kryssa det bästa du kan göra.",
-      "de": "Kreuze an: richtig oder falsch. Kreuze dann das Beste an, was du tun kannst."
+      "de": "Kreuze an: richtig oder falsch. Kreuze dann das Beste an, was du tun kannst.",
+      "fr": "Trie, puis choisis ce que tu peux faire."
     },
     "3": {
       "en": "Check the best thing you can do and write what you can say when someone is treated badly.",
       "sv": "Kryssa det bästa du kan göra och skriv vad du kan säga när någon blir illa behandlad.",
-      "de": "Kreuze das Beste an, was du tun kannst, und schreibe, was du sagen kannst, wenn jemand schlecht behandelt wird."
+      "de": "Kreuze das Beste an, was du tun kannst, und schreibe, was du sagen kannst, wenn jemand schlecht behandelt wird.",
+      "fr": "Lis la scène, explique et propose une solution."
     }
   },
   "G2-749": {
@@ -17214,17 +17333,20 @@
     "1": {
       "en": "Check natural or cultural and draw something around the school that people built.",
       "sv": "Kryssa natur eller kultur och rita något runt skolan som människor har byggt.",
-      "de": "Kreuze an: Natur oder von Menschen gemacht. Male etwas rund um die Schule, das Menschen gebaut haben."
+      "de": "Kreuze an: Natur oder von Menschen gemacht. Male etwas rund um die Schule, das Menschen gebaut haben.",
+      "fr": "Écris la lettre de chaque élément. Près ou loin ?"
     },
     "2": {
       "en": "Check natural or cultural and check whether the sentences are true.",
       "sv": "Kryssa natur eller kultur och kryssa om meningarna stämmer.",
-      "de": "Kreuze an: Natur oder von Menschen gemacht. Kreuze an, ob die Sätze stimmen."
+      "de": "Kreuze an: Natur oder von Menschen gemacht. Kreuze an, ob die Sätze stimmen.",
+      "fr": "Dans quel plan se trouve chaque élément ? Écris et complète."
     },
     "3": {
       "en": "Check natural or cultural, check whether the sentences are true and write two things in the cultural landscape.",
       "sv": "Kryssa natur eller kultur, kryssa om meningarna stämmer och skriv två saker i kulturlandskapet.",
-      "de": "Kreuze an: Natur oder von Menschen gemacht. Kreuze an, ob die Sätze stimmen, und schreibe zwei Dinge auf, die Menschen gemacht haben."
+      "de": "Kreuze an: Natur oder von Menschen gemacht. Kreuze an, ob die Sätze stimmen, und schreibe zwei Dinge auf, die Menschen gemacht haben.",
+      "fr": "Décris le paysage, puis fais un croquis avec une légende."
     }
   },
   "G2-754": {
@@ -17344,15 +17466,18 @@
   "G3-790": {
     "1": {
       "en": "Read the choice. For each card, circle the choice it goes with, then benefit or cost.",
-      "de": "Lies, wofür man sich entscheiden kann. Kreise bei jeder Karte die Wahl ein, dann Nutzen oder Kosten."
+      "de": "Lies, wofür man sich entscheiden kann. Kreise bei jeder Karte die Wahl ein, dann Nutzen oder Kosten.",
+      "fr": "Est-ce une vraie raison ? Lis et coche. Puis choisis."
     },
     "2": {
       "en": "For each card, circle the choice, then benefit or cost. Write what you would choose and give up.",
-      "de": "Kreise bei jeder Karte die Wahl ein, dann Nutzen oder Kosten. Schreibe, was du wählen würdest und worauf du verzichtest."
+      "de": "Kreise bei jeder Karte die Wahl ein, dann Nutzen oder Kosten. Schreibe, was du wählen würdest und worauf du verzichtest.",
+      "fr": "Fais un choix pour chaque question et écris « parce que »."
     },
     "3": {
       "en": "For each card, circle the choice, then benefit or cost. Write what you would choose and give up.",
-      "de": "Kreise bei jeder Karte die Wahl ein, dann Nutzen oder Kosten. Schreibe, was du wählen würdest und worauf du verzichtest."
+      "de": "Kreise bei jeder Karte die Wahl ein, dann Nutzen oder Kosten. Schreibe, was du wählen würdest und worauf du verzichtest.",
+      "fr": "Écris une raison pour chaque choix, même celui des autres."
     }
   },
   "G3-791": {
@@ -18578,15 +18703,18 @@
   "K-768": {
     "1": {
       "en": "Look at the three pictures and say their names. Fold the top under. Which picture is gone? Circle it.",
-      "de": "Schau die drei Bilder an und sag ihre Namen. Falte den oberen Teil nach hinten. Welches Bild ist weg? Kreise es ein."
+      "de": "Schau die drei Bilder an und sag ihre Namen. Falte den oberen Teil nach hinten. Welches Bild ist weg? Kreise es ein.",
+      "fr": "Un jouet a disparu. Entoure-le."
     },
     "2": {
       "en": "Look at the four pictures and remember them. Fold the top under. Which picture is gone? Circle it.",
-      "de": "Schau die vier Bilder an und merk sie dir. Falte den oberen Teil nach hinten. Welches Bild ist weg? Kreise es ein."
+      "de": "Schau die vier Bilder an und merk sie dir. Falte den oberen Teil nach hinten. Welches Bild ist weg? Kreise es ein.",
+      "fr": "Regarde bien les jouets. Lequel a disparu ? Entoure-le."
     },
     "3": {
       "en": "Remember the four pictures. Fold the top under. Circle the picture that is gone. Then circle the two that changed places.",
-      "de": "Merk dir die vier Bilder. Falte den oberen Teil nach hinten. Kreise das Bild ein, das weg ist. Kreise dann die zwei ein, die die Plätze getauscht haben."
+      "de": "Merk dir die vier Bilder. Falte den oberen Teil nach hinten. Kreise das Bild ein, das weg ist. Kreise dann die zwei ein, die die Plätze getauscht haben.",
+      "fr": "Deux jouets ont disparu. Entoure-les."
     }
   },
   "K-769": {
@@ -18607,17 +18735,20 @@
     "1": {
       "en": "What could each shape be? Draw on it to make it into something. Tell your teacher what it is.",
       "de": "Was könnte jede Form sein? Male etwas daraus. Erzähl einem Erwachsenen, was es ist.",
-      "sv": "Vad kan cirkeln bli? Rita."
+      "sv": "Vad kan cirkeln bli? Rita.",
+      "fr": "Voici un rond. Que peut-il devenir ? Dessine."
     },
     "2": {
       "en": "Turn each of the four shapes into a picture of your own. Tell your teacher what each one is.",
       "de": "Mach aus jeder der vier Formen ein eigenes Bild. Erzähl einem Erwachsenen, was jedes Bild ist.",
-      "sv": "Vad kan cirklarna bli? Rita."
+      "sv": "Vad kan cirklarna bli? Rita.",
+      "fr": "Voici deux ronds. Que peuvent-ils devenir ? Dessine."
     },
     "3": {
       "en": "Turn each shape into a picture. The first two shapes are the same: make them into two different things!",
       "de": "Mach aus jeder Form ein Bild. Die ersten zwei Formen sind gleich: Mach zwei verschiedene Dinge daraus!",
-      "sv": "Vad kan alla cirklarna bli? Rita."
+      "sv": "Vad kan alla cirklarna bli? Rita.",
+      "fr": "Voici quatre ronds. Fais-en une image."
     }
   },
   "K-771": {
@@ -18712,15 +18843,18 @@
   "G2-777": {
     "1": {
       "en": "Find the three places on the map and read their cards. Circle the letter of the place each sentence tells about.",
-      "de": "Sucht die drei Orte auf der Weltkarte. Lies die Ortskarten und kreise zu jedem Satz den Buchstaben ein."
+      "de": "Sucht die drei Orte auf der Weltkarte. Lies die Ortskarten und kreise zu jedem Satz den Buchstaben ein.",
+      "fr": "Écoute les deux histoires. Relie, puis réponds."
     },
     "2": {
       "en": "Read the place cards. Write the letter of the place each sentence tells about.",
-      "de": "Lies die Ortskarten. Schreibe zu jedem Satz den Buchstaben des Ortes."
+      "de": "Lies die Ortskarten. Schreibe zu jedem Satz den Buchstaben des Ortes.",
+      "fr": "Lis et complète le tableau."
     },
     "3": {
       "en": "Read the place cards and write the letter for each sentence. Then finish the because sentence.",
-      "de": "Lies die Ortskarten und schreibe zu jedem Satz den Buchstaben. Beende dann den weil-Satz."
+      "de": "Lies die Ortskarten und schreibe zu jedem Satz den Buchstaben. Beende dann den weil-Satz.",
+      "fr": "Compare une vie avec la tienne et écris une question."
     }
   },
   "G2-778": {
@@ -18809,13 +18943,13 @@
       "en": "Listen to the box. Circle the right picture for each question.",
       "de": "Hör gut zu, was im Kasten steht. Kreise bei jeder Frage das richtige Bild ein.",
       "sv": "Vad skyddar dig? Ringa in det.",
-      "fr": "De quoi a-t-il besoin pour être protégé ? Entoure."
+      "fr": "De quoi a-t-on besoin pour être protégé ? Entoure."
     },
     "2": {
       "en": "Circle the right pictures. Then circle a face for each card.",
       "de": "Kreise die richtigen Bilder ein. Kreise dann bei jeder Karte ein Gesicht ein.",
       "sv": "Vad skyddar dig? Titta på alla tre bilderna och ringa in det som passar.",
-      "fr": "Est-il bien protégé ? Entoure le pouce."
+      "fr": "Est-ce la bonne façon de se protéger ? Entoure le pouce."
     },
     "3": {
       "en": "Circle a face for each card. Then number the steps.",
@@ -18841,7 +18975,7 @@
       "en": "Circle a face for each place. Then draw a safe place.",
       "de": "Kreise bei jedem Ort ein Gesicht ein. Male dann einen sicheren Ort.",
       "sv": "Är det tryggt? Titta, lyssna och ringa in. Rita var du helst leker.",
-      "fr": "Regarde et écoute. Entoure. Dessine l’endroit où tu aimes jouer."
+      "fr": "Que faut-il changer pour que l’endroit soit sûr ? Entoure le numéro. Puis dessine-le."
     }
   },
   "K-805": {
@@ -19093,17 +19227,20 @@
     "1": {
       "en": "Read the box. Does it spread germs or stop germs? Circle one.",
       "de": "Lies den Kasten. Verbreitet es Keime oder hält es Keime auf? Kreise ein.",
-      "sv": "Sprider eller stoppar det smitta? Kryssa. Svara på två frågor."
+      "sv": "Sprider eller stoppar det smitta? Kryssa. Svara på två frågor.",
+      "fr": "Range les gestes du lavage des mains."
     },
     "2": {
       "en": "Sort the cards. Then check the best answer to each problem.",
       "de": "Sortiere die Karten. Kreuze dann bei jeder Aufgabe die beste Antwort an.",
-      "sv": "Sprider eller stoppar det smitta? Kryssa. Svara på frågorna."
+      "sv": "Sprider eller stoppar det smitta? Kryssa. Svara på frågorna.",
+      "fr": "Comment le microbe voyage-t-il ? Relie, puis coche les bons gestes."
     },
     "3": {
       "en": "Sort the cards, check the best answers, and write.",
       "de": "Sortiere die Karten, kreuze die besten Antworten an und schreibe.",
-      "sv": "Stämmer meningarna? Kryssa. Skriv hur du skyddar andra från smitta."
+      "sv": "Stämmer meningarna? Kryssa. Skriv hur du skyddar andra från smitta.",
+      "fr": "Lis le texte sur le vaccin, réponds et explique."
     }
   },
   "G2-801": {
@@ -19135,17 +19272,20 @@
     "1": {
       "en": "Read the box. Circle the nutrient each food gives you most.",
       "de": "Lies den Kasten. Kreise ein, welchen Nährstoff jedes Lebensmittel vor allem gibt.",
-      "sv": "Läs rutan. Vad har maten mycket av? Kryssa. Rita en lunch."
+      "sv": "Läs rutan. Vad har maten mycket av? Kryssa. Rita en lunch.",
+      "fr": "Relie chaque aliment à ce qu’il apporte surtout."
     },
     "2": {
       "en": "Circle the nutrient of each food. Then circle the healthier choice in each food group.",
       "de": "Kreise den Nährstoff ein. Kreuze dann die gesündere Wahl an.",
-      "sv": "Läs rutan. Vad har maten mycket av? Kryssa. Svara på frågan."
+      "sv": "Läs rutan. Vad har maten mycket av? Kryssa. Svara på frågan.",
+      "fr": "Qu’apporte surtout cet aliment ? Coche."
     },
     "3": {
       "en": "Sort the foods, circle the healthier choices, and write.",
       "de": "Sortiere die Lebensmittel, kreuze die gesünderen Wahlen an und schreibe.",
-      "sv": "Vad har maten mycket av? Kryssa. Rita en lunch ur tre grupper."
+      "sv": "Vad har maten mycket av? Kryssa. Rita en lunch ur tre grupper.",
+      "fr": "Trouve ce qui manque à chaque repas. Puis explique."
     }
   },
   "G2-804": {
@@ -19212,32 +19352,38 @@
   "G2-809": {
     "1": {
       "en": "Read the box and the clues. Circle how each person feels.",
-      "de": "Lies den Kasten und die Hinweise. Verbinde: Wie fühlt sich jeder?"
+      "de": "Lies den Kasten und die Hinweise. Verbinde: Wie fühlt sich jeder?",
+      "fr": "Regarde chaque visage et écris le nom de l’émotion."
     },
     "2": {
       "en": "Read the clues. Circle the feeling. Then check what you could do.",
-      "de": "Lies die Hinweise und verbinde das Gefühl. Kreuze dann die beste Antwort an."
+      "de": "Lies die Hinweise und verbinde das Gefühl. Kreuze dann die beste Antwort an.",
+      "fr": "Lis les indices : quelle émotion est possible ?"
     },
     "3": {
       "en": "Read the clues, check what you could do, and write.",
-      "de": "Lies die Hinweise, kreuze die beste Antwort an und schreibe."
+      "de": "Lies die Hinweise, kreuze die beste Antwort an und schreibe.",
+      "fr": "Une même situation, deux émotions : lis et explique."
     }
   },
   "G2-810": {
     "1": {
       "en": "Read the box. Circle a good friend or not a good friend.",
       "de": "Lies den Kasten. Kreise ein: ein guter Freund oder kein guter Freund.",
-      "sv": "Gör en bra vän så? Kryssa. Rita något ni tycker om att göra."
+      "sv": "Gör en bra vän så? Kryssa. Rita något ni tycker om att göra.",
+      "fr": "Bon pour l’amitié ou non ? Lis et coche."
     },
     "2": {
       "en": "Sort the cards. Then check how to keep or fix the friendship.",
       "de": "Sortiere die Karten. Kreuze dann an, wie man eine Freundschaft erhält oder wieder gut macht.",
-      "sv": "Skriv 1 till 4: så lagar man en vänskap. Kryssa vad en vän gör."
+      "sv": "Skriv 1 till 4: så lagar man en vänskap. Kryssa vad en vän gör.",
+      "fr": "Remets la dispute dans l’ordre, puis complète."
     },
     "3": {
       "en": "Sort the cards, number the steps, check the best answer, and write.",
       "de": "Sortiere die Karten, nummeriere die Schritte, kreuze die beste Antwort an und schreibe.",
-      "sv": "Kryssa. Skriv 1 till 4. Skriv ett förlåt som lagar."
+      "sv": "Kryssa. Skriv 1 till 4. Skriv ett förlåt som lagar.",
+      "fr": "Aide deux amis à réparer leur dispute."
     }
   },
   "G2-811": {
@@ -19265,15 +19411,18 @@
   "G2-813": {
     "1": {
       "en": "Read the box. Safe or unsafe? Circle one for each card.",
-      "de": "Lies den Kasten. Sicher oder nicht sicher? Kreise bei jeder Karte ein."
+      "de": "Lies den Kasten. Sicher oder nicht sicher? Kreise bei jeder Karte ein.",
+      "fr": "Normal ou bizarre ? Écoute ton ventre et coche."
     },
     "2": {
       "en": "Sort the cards. Then check what to do in each problem.",
-      "de": "Sortiere die Karten. Kreuze dann bei jeder Aufgabe an, was zu tun ist."
+      "de": "Sortiere die Karten. Kreuze dann bei jeder Aufgabe an, was zu tun ist.",
+      "fr": "Que fais-tu ? Choisis et complète la règle."
     },
     "3": {
       "en": "Sort the cards, check what to do, and write.",
-      "de": "Sortiere die Karten, kreuze an, was zu tun ist, und schreibe."
+      "de": "Sortiere die Karten, kreuze an, was zu tun ist, und schreibe.",
+      "fr": "Écris ta réponse et la liste de tes adultes de confiance."
     }
   },
   "G2-814": {
@@ -19322,17 +19471,20 @@
     "1": {
       "en": "Read the box. Reporting or tattling? Circle one for each card.",
       "de": "Lies den Kasten. Hilfe holen oder petzen? Kreise bei jeder Karte ein.",
-      "sv": "Vad gör du? Kryssa. Rita en vuxen som du kan berätta för."
+      "sv": "Vad gör du? Kryssa. Rita en vuxen som du kan berätta för.",
+      "fr": "Faut-il prévenir un adulte ? Lis et coche."
     },
     "2": {
       "en": "Sort the cards. Then check the best answer to each problem.",
       "de": "Sortiere die Karten. Kreuze dann bei jeder Aufgabe die beste Antwort an.",
-      "sv": "Vad gör du? Kryssa. Svara på frågan."
+      "sv": "Vad gör du? Kryssa. Svara på frågan.",
+      "fr": "Dispute ou harcèlement ? Lis, coche et complète."
     },
     "3": {
       "en": "Sort the cards, check the best answers, and write.",
       "de": "Sortiere die Karten, kreuze die besten Antworten an und schreibe.",
-      "sv": "Kryssa. Skriv vem du kan berätta för och hur du kan börja."
+      "sv": "Kryssa. Skriv vem du kan berätta för och hur du kan börja.",
+      "fr": "Écris ce que tu dirais pour alerter et pour soutenir."
     }
   },
   "G3-870": {
@@ -19693,7 +19845,7 @@
       "en": "Look at the map. Circle the right place. Then write where things are with place words.",
       "de": "Schau dir den Plan an. Kreise den richtigen Platz ein. Schreibe dann mit Lagewörtern, wo etwas ist.",
       "sv": "Titta på kartan och kryssa. Skriv var du sitter i ert klassrum.",
-      "fr": "Où est-ce ? Coche. Dessine les objets au bon endroit. Écris où tu es assis."
+      "fr": "Où est-ce ? Coche. Dessine les objets au bon endroit. Écris où est ta place."
     }
   },
   "G1-853": {
@@ -19711,17 +19863,20 @@
     "1": {
       "en": "Read the box. Circle landform, water or weather.",
       "de": "Hör zu, was im Kasten steht. Kreise „Landschaft“, „Gewässer“ oder „Wetter“ ein.",
-      "sv": "Är det land, vatten eller väder? Kryssa."
+      "sv": "Är det land, vatten eller väder? Kryssa.",
+      "fr": "Écris la lettre de chaque relief. Haut ou bas ?"
     },
     "2": {
       "en": "Circle landform, water or weather. Then circle the best answers.",
       "de": "Kreise „Landschaft“, „Gewässer“ oder „Wetter“ ein. Kreuze dann die besten Antworten an.",
-      "sv": "Är det land, vatten eller väder? Kryssa. Svara på frågorna."
+      "sv": "Är det land, vatten eller väder? Kryssa. Svara på frågorna.",
+      "fr": "Nomme les reliefs et relie les définitions."
     },
     "3": {
       "en": "Circle the best answers. Then describe our place.",
       "de": "Kreuze die besten Antworten an. Beschreibe dann unseren Ort.",
-      "sv": "Kryssa i båda delarna. Skriv hur det ser ut där du bor."
+      "sv": "Kryssa i båda delarna. Skriv hur det ser ut där du bor.",
+      "fr": "Lis le profil et trace la route la plus facile."
     }
   },
   "G1-855": {
@@ -19770,13 +19925,16 @@
   },
   "G2-823": {
     "1": {
-      "en": "Read the box. Circle good citizenship or not."
+      "en": "Read the box. Circle good citizenship or not.",
+      "fr": "À qui sert chaque action ? Relie, puis choisis la tienne."
     },
     "2": {
-      "en": "Read the box. Number the steps of a service project."
+      "en": "Read the box. Number the steps of a service project.",
+      "fr": "Lis la fiche du nichoir et complète le plan de la classe."
     },
     "3": {
-      "en": "Number the steps. Then plan a service project."
+      "en": "Number the steps. Then plan a service project.",
+      "fr": "Prépare le suivi et écris la lettre à la mairie."
     }
   },
   "G2-824": {
@@ -19852,17 +20010,20 @@
     "1": {
       "en": "Read the box. Circle communication, transportation or recreation.",
       "de": "Lies den Kasten. Kreise ein: Nachrichten, unterwegs sein oder Freizeit.",
-      "sv": "Vad använder vi i stället i dag? Dra streck. Rita en sak."
+      "sv": "Vad använder vi i stället i dag? Dra streck. Rita en sak.",
+      "fr": "Autrefois ou aujourd’hui ? Regarde l’objet et coche."
     },
     "2": {
       "en": "Circle what each is used for. Then check how it helps meet needs.",
       "de": "Kreise ein, wofür man es braucht. Verbinde dann, wie es hilft.",
-      "sv": "Dra streck från förr till nu. Vad använder man det till? Kryssa."
+      "sv": "Dra streck från förr till nu. Vad använder man det till? Kryssa.",
+      "fr": "Relie l’objet d’autrefois à celui d’aujourd’hui. À quoi sert-il ?"
     },
     "3": {
       "en": "Check the best answers. Then write how an invention changed life.",
       "de": "Kreuze die besten Antworten an. Schreibe dann, wie eine Erfindung das Leben verändert hat.",
-      "sv": "Dra streck och kryssa. Skriv vad som blev lättare och vad som var bättre."
+      "sv": "Dra streck och kryssa. Skriv vad som blev lättare och vad som var bättre.",
+      "fr": "Lis le souvenir et compare avec ta vie."
     }
   },
   "G2-831": {
@@ -19992,13 +20153,16 @@
   },
   "G3-893": {
     "1": {
-      "en": "Read the timeline. Find the year, the decade or the event."
+      "en": "Read the timeline. Find the year, the decade or the event.",
+      "fr": "Relie chaque durée à son nombre d’années."
     },
     "2": {
-      "en": "Read the timeline. Find the year, the decade or the century."
+      "en": "Read the timeline. Find the year, the decade or the century.",
+      "fr": "Lis la bande du siècle et complète les phrases."
     },
     "3": {
-      "en": "Read the timeline. Count the years between. Name the decade and the century."
+      "en": "Read the timeline. Count the years between. Name the decade and the century.",
+      "fr": "Combien de temps ? Choisis la bonne durée."
     }
   },
   "G3-894": {
@@ -20501,13 +20665,16 @@
   },
   "G2-857": {
     "1": {
-      "en": "Check how each animal’s body part helps it."
+      "en": "Check how each animal’s body part helps it.",
+      "fr": "Relie chaque animal à sa façon de manger."
     },
     "2": {
-      "en": "Check what each body part helps the animal get."
+      "en": "Check what each body part helps the animal get.",
+      "fr": "Relie chaque animal à sa façon de manger. Puis complète."
     },
     "3": {
-      "en": "Check the answers, then compare two animals in writing."
+      "en": "Check the answers, then compare two animals in writing.",
+      "fr": "Lis la description et déduis la nourriture. Puis invente un animal."
     }
   },
   "G2-858": {
@@ -21856,7 +22023,7 @@
     "3": {
       "en": "Circle the foods that help you grow. Then draw your growing plate.",
       "de": "Kreise das Essen ein, das dich wachsen lässt. Male dann deinen Teller zum Großwerden.",
-      "fr": "Goûte, puis colorie la tête qui te ressemble. Dessine ton goûter."
+      "fr": "Goûte, puis colorie la tête qui dit ce que tu en penses. Dessine ton goûter."
     }
   },
   "K-854": {
@@ -22147,7 +22314,7 @@
     "3": {
       "en": "Circle one or more, say yesterday’s words, then circle her or his, and he or they.",
       "de": "Kreise eins oder mehrere ein, sag die Sätze von gestern und kreise das Bild ein, das passt.",
-      "nl": "Eén koe, twee …? Zet een kring om het cijfer van het goede woord."
+      "nl": "Eén huis, twee …? Zet een kring om het cijfer van het goede woord."
     }
   },
   "K-876": {
@@ -22274,17 +22441,20 @@
     "1": {
       "en": "Look at two things. Circle the one that holds more.",
       "de": "Schau zwei Dinge an. Kreise das ein, wo mehr hineinpasst.",
-      "sv": "Vilken rymmer mest i varje rad? Ringa in den."
+      "sv": "Vilken rymmer mest i varje rad? Ringa in den.",
+      "fr": "Dans lequel peut-on mettre le plus d’eau ? Entoure."
     },
     "2": {
       "en": "Circle the one that holds more in each of four pairs.",
       "de": "Kreise bei jedem der vier Paare das ein, wo mehr hineinpasst.",
-      "sv": "Titta på en rad i taget. Vilken rymmer mest? Ringa in den."
+      "sv": "Titta på en rad i taget. Vilken rymmer mest? Ringa in den.",
+      "fr": "Devine, entoure, puis essaie avec de l’eau."
     },
     "3": {
       "en": "Circle the one that holds more. Then put three in order, 1 to 3.",
       "de": "Kreise das ein, wo mehr hineinpasst. Ordne dann drei Dinge: 1, 2, 3.",
-      "sv": "Hur många muggar ryms? Häll och färglägg ringarna."
+      "sv": "Hur många muggar ryms? Häll och färglägg ringarna.",
+      "fr": "Combien de tasses dans chaque récipient ? Verse et colorie les ronds."
     }
   },
   "K-886": {
@@ -22620,7 +22790,7 @@
     "3": {
       "en": "Circle the happy face or the sad face. Then draw something only a grown-up uses.",
       "de": "Kreise das lachende oder das traurige Gesicht ein. Male dann etwas, das nur ein Erwachsener benutzt.",
-      "fr": "Seul ou avec un adulte ? Colorie. Écoute et entoure le pouce."
+      "fr": "Sans adulte ou avec un adulte ? Colorie. Puis écoute et entoure le pouce."
     }
   },
   "G1-898": {
@@ -22873,7 +23043,7 @@
       "de": "Mach deinen eigenen Einkaufszettel: Male, was du kaufen willst, und schreib es daneben, so wie du kannst.",
       "sv": "Ringa in skylten du behöver. Rita sedan en egen skylt till klassrummet.",
       "fr": "Entoure l’écrit qui t’aide. Invente ensuite un panneau pour ta classe.",
-      "nl": "Welke borden zie jij buiten? Kleur het rondje. Maak zelf een bord."
+      "nl": "Welke heb jij weleens gezien? Kleur het rondje. Maak zelf een bord."
     }
   },
   "K-906": {
@@ -22881,7 +23051,7 @@
       "en": "Say each word in German and then in your language. A grown-up writes your word down.",
       "de": "Sag jedes Wort auf Deutsch und dann in deiner Sprache. Ein Erwachsener schreibt dein Wort auf.",
       "sv": "Säg det svenska ordet. Vad heter saken på ditt språk?",
-      "nl": "Hoe noem je dit bij jou thuis? Zeg het. Een groot mens schrijft het op."
+      "nl": "Hoe noem je dit bij jou thuis? Zeg het. Een volwassene schrijft het op."
     },
     "2": {
       "en": "Say each word in German and then in your language. A grown-up writes your word down.",
@@ -22902,7 +23072,7 @@
       "de": "Male ein Erlebnis oder eine Geschichte. Erzähle dazu. Ein Erwachsener schreibt auf, was du sagst.",
       "sv": "Rita något du har varit med om. Berätta, så skriver en vuxen dina ord.",
       "fr": "Dessine et raconte. Dicte ton histoire à un adulte, une phrase à la fois.",
-      "nl": "Teken en vertel één zin. Een groot mens schrijft hem op."
+      "nl": "Teken en vertel één zin. Een volwassene schrijft hem op."
     },
     "2": {
       "en": "Draw two pictures: what came first, what came next? Tell it. A grown-up writes it down.",
@@ -22923,7 +23093,7 @@
     "1": {
       "en": "The robot speaks very slowly. Put the word together and circle the picture.",
       "de": "Der Roboter spricht ganz langsam. Setz das Wort zusammen und kreise das Bild ein.",
-      "nl": "De robot praat: m … uis. Welk woord is het? Zet een kring."
+      "nl": "De robot praat: p … op. Welk woord is het? Zet een kring."
     },
     "2": {
       "en": "The robot speaks very slowly. Put the word together and circle the picture.",
@@ -22996,7 +23166,7 @@
       "en": "Listen to the sentence and clap for each word. Color one box for each word.",
       "de": "Hör den Satz und klatsche bei jedem Wort. Male für jedes Wort ein Kästchen an.",
       "fr": "Colorie un rond pour chaque mot. Dessine ta propre phrase et compte ses mots.",
-      "nl": "Welke zin heeft de meeste woorden? Zet een kring om het plaatje."
+      "nl": "Welke zin heeft meer woorden? Zet een kring om het plaatje."
     }
   },
   "K-912": {
@@ -23134,7 +23304,7 @@
       "en": "Point along. Fill in a dot under each word, from left to right.",
       "de": "Zeig mit dem Finger mit, wenn der Erwachsene liest. Male unter jedes Wort einen Punkt aus, von links nach rechts.",
       "fr": "Écoute la phrase et suis-la avec le doigt. Entoure le mot demandé.",
-      "nl": "Kijk naar de zin. Wat staat er vooraan, achteraan of ernaast? Zet een kring."
+      "nl": "Kijk naar de zin. Wat staat er vooraan, achteraan of op de volgende regel?"
     }
   },
   "K-918": {
@@ -23344,7 +23514,7 @@
       "en": "Match each tree to its season. Draw our tree in each season and check what you see.",
       "de": "Verbinde jeden Baum mit seiner Jahreszeit. Male unseren Baum zu jeder Jahreszeit und kreuze an, was du siehst.",
       "sv": "Lyssna på årstiden. Vilket träd passar? Ringa in det. Rita ert träd i dag.",
-      "fr": "Remets les saisons de l’arbre dans l’ordre : écris 1, 2, 3, 4."
+      "fr": "L’automne est le numéro 1. Écris la suite des saisons : 2, 3, 4."
     },
     "3": {
       "en": "Match each tree to its season. Draw our tree in each season and check what you see. Then draw an animal you saw at our tree.",
@@ -23364,7 +23534,7 @@
       "en": "What does the animal do in winter? Draw a line. Then check the animals that stay here in winter.",
       "de": "Was macht das Tier im Winter? Verbinde. Kreuze dann an, welche Tiere im Winter bei uns bleiben.",
       "sv": "Sover djuret, flyger det bort eller är det ute? Färglägg ringen.",
-      "fr": "En hiver, il dort, il s’en va ou il reste dehors ? Colorie le rond."
+      "fr": "En hiver, dort-il, part-il ou reste-t-il actif ? Colorie le rond."
     },
     "3": {
       "en": "What does the animal do in winter? Draw a line. Then draw where the hedgehog sleeps in winter.",
@@ -23390,7 +23560,7 @@
       "en": "Where did it grow? Check one. Then draw what you bring for the harvest festival.",
       "de": "Wo ist es gewachsen? Kreuze an. Male dann, was du zum Erntedank mitbringst.",
       "sv": "Var växte maten? Färglägg ringen under rätt bild. Rita något ni har skördat.",
-      "fr": "Trois poussent au même endroit, un pousse ailleurs. Entoure celui-là."
+      "fr": "Lequel ne pousse pas au même endroit que les autres ? Entoure-le."
     }
   },
   "K-965": {
@@ -23435,7 +23605,7 @@
       "en": "Where does the shadow fall? Check the right picture.",
       "de": "Wo fällt der Schatten hin? Kreuze das richtige Bild an.",
       "sv": "Vilken skugga hör till bilden? Ringa in den.",
-      "fr": "À qui est cette ombre ? Entoure l’ombre du même objet."
+      "fr": "Où est son ombre ? Entoure-la."
     },
     "2": {
       "en": "Draw the shadow on the wall. Check which side it is on.",
@@ -23647,7 +23817,7 @@
       "en": "Do you cross the street here? Check yes or no. What do you do first at the curb? Write 1 to 4.",
       "de": "Gehst du hier über die Straße? Kreuze ja oder nein an. Was machst du am Bordstein zuerst? Schreibe die Zahlen 1 bis 4.",
       "sv": "Skriv 1 till 4. Ringa in barnet som syns bäst. Rita din väg till skolan.",
-      "fr": "Trace le chemin le plus sûr. Entoure où l’on traverse."
+      "fr": "Trace le chemin le plus sûr et entoure son signe."
     }
   },
   "K-921": {
@@ -24304,17 +24474,20 @@
     "1": {
       "en": "Count what is in each basket. Circle the number.",
       "de": "Zähle, wie viele im Korb liegen. Kreise die Zahl ein.",
-      "sv": "Hur många är det? Färglägg lika många ringar."
+      "sv": "Hur många är det? Färglägg lika många ringar.",
+      "fr": "Compte. Colorie autant de ronds."
     },
     "2": {
       "en": "Count only the kind you are asked about. Circle the number.",
       "de": "Zähle nur die Sorte, nach der gefragt wird. Kreise die Zahl ein.",
-      "sv": "Räkna sakerna på bordet. Färglägg lika många ringar."
+      "sv": "Räkna sakerna på bordet. Färglägg lika många ringar.",
+      "fr": "Compte chaque sorte. Colorie autant de ronds."
     },
     "3": {
       "en": "Which basket holds more? Check that basket.",
       "de": "In welchem Korb liegt mehr? Kreuze den Korb an.",
-      "sv": "Räkna en sort i taget. Färglägg lika många ringar."
+      "sv": "Räkna en sort i taget. Färglägg lika många ringar.",
+      "fr": "Tout est mélangé. Compte chaque sorte et colorie autant de ronds."
     }
   },
   "K-985": {
@@ -24335,17 +24508,20 @@
     "1": {
       "en": "Which lantern comes next? Check it and draw it in the question mark.",
       "de": "Welche Laterne kommt als Nächstes? Kreuze sie an und male sie in das Fragezeichen.",
-      "sv": "Vilken färg kommer sedan? Färglägg den vita lyktan."
+      "sv": "Vilken färg kommer sedan? Färglägg den vita lyktan.",
+      "fr": "Quelle couleur vient après ? Colorie."
     },
     "2": {
       "en": "Which lantern comes next? These patterns use three lanterns. Check it and draw it in the question mark.",
       "de": "Welche Laterne kommt als Nächstes? Hier ist das Muster länger. Kreuze an und male sie in das Fragezeichen.",
-      "sv": "Vad kommer sedan? Färglägg de vita lyktorna."
+      "sv": "Vad kommer sedan? Färglägg de vita lyktorna.",
+      "fr": "Dis les couleurs. Continue chaque guirlande."
     },
     "3": {
       "en": "Which lantern comes next? Check it. Then make up your own lantern pattern.",
       "de": "Welche Laterne kommt als Nächstes? Kreuze sie an. Erfinde dann dein eigenes Laternen-Muster.",
-      "sv": "Fortsätt mönstret. Färglägg de vita lyktorna."
+      "sv": "Fortsätt mönstret. Färglägg de vita lyktorna.",
+      "fr": "Trois lanternes se répètent. Continue chaque guirlande."
     }
   },
   "K-987": {
@@ -24365,7 +24541,7 @@
       "en": "Glue the five pictures in order. Then count the biscuits on the tray.",
       "de": "Klebe die fünf Bilder der Reihe nach auf. Zähle dann die Plätzchen auf dem Blech.",
       "sv": "Klipp ut bilderna. Klistra in alla steg i ordning.",
-      "fr": "On le mange ou on s’en sert ? Colorie. Puis remets la fin de la recette dans l’ordre."
+      "fr": "Dans la pâte, ou bien on s’en sert ? Colorie. Puis remets la recette dans l’ordre."
     }
   },
   "K-988": {
@@ -24389,65 +24565,77 @@
     "1": {
       "en": "Which boots belong together? Join the three pairs.",
       "de": "Welche Stiefel gehören zusammen? Verbinde die drei Paare.",
-      "sv": "Vilka två hör ihop? Dra ett streck."
+      "sv": "Vilka två hör ihop? Dra ett streck.",
+      "fr": "Retrouve les paires. Relie."
     },
     "2": {
       "en": "Join the five pairs of boots. Look at the color and the pattern.",
       "de": "Verbinde die fünf Stiefelpaare. Schau auf Farbe und Muster.",
-      "sv": "Titta på färg och mönster. Vilka två hör ihop? Dra streck."
+      "sv": "Titta på färg och mönster. Vilka två hör ihop? Dra streck.",
+      "fr": "Les couleurs se ressemblent : regarde aussi le dessin. Relie."
     },
     "3": {
       "en": "Join the six pairs of boots. Count the stars, dots or hearts and look at the top edge.",
       "de": "Verbinde die sechs Stiefelpaare. Zähle die Sterne, Punkte oder Herzen und schau auf den Rand.",
-      "sv": "Titta noga på mönstret. Vilka två hör ihop? Dra streck."
+      "sv": "Titta noga på mönstret. Vilka två hör ihop? Dra streck.",
+      "fr": "Beaucoup de paires sont mélangées. Relie."
     }
   },
   "K-990": {
     "1": {
       "en": "Who was here? Join each track to the animal or the child.",
       "de": "Wer war das? Verbinde jede Spur mit dem Tier oder dem Kind.",
-      "sv": "Vem har gått här? Dra ett streck."
+      "sv": "Vem har gått här? Dra ett streck.",
+      "fr": "Qui a laissé cette trace ? Relie."
     },
     "2": {
       "en": "Who was here? Join the five tracks to the animals and the child.",
       "de": "Wer war das? Verbinde die fünf Spuren mit den Tieren und dem Kind.",
-      "sv": "Titta på spåren i snön. Vem har gått här? Dra streck."
+      "sv": "Titta på spåren i snön. Vem har gått här? Dra streck.",
+      "fr": "Regarde bien les traces. Relie chacune à celui qui l’a laissée."
     },
     "3": {
       "en": "Who was here? Join each track. Then follow three trails: where do they lead?",
       "de": "Wer war das? Verbinde jede Spur. Fahre dann drei Spuren nach: Wohin führen sie?",
-      "sv": "Titta noga på alla spår. Vem har gått här? Dra streck."
+      "sv": "Titta noga på alla spår. Vem har gått här? Dra streck.",
+      "fr": "Cinq traces dans la neige. Qui est passé ? Relie."
     }
   },
   "K-991": {
     "1": {
       "en": "What do you put on first? Draw 1, 2 or 3 dots in the box. Check what you wear when it is cold.",
       "de": "Was ziehst du zuerst an? Male 1, 2 oder 3 Punkte in das Kästchen. Kreuze an, was du anziehst, wenn es kalt ist.",
-      "sv": "Vad tar du på dig först? Ringa in en sak i varje rad."
+      "sv": "Vad tar du på dig först? Ringa in en sak i varje rad.",
+      "fr": "Que mets-tu en premier ? Entoure à chaque ligne."
     },
     "2": {
       "en": "What do you put on first? Write the order for the top half and for your feet.",
       "de": "Was ziehst du zuerst an? Schreib die Reihenfolge für oben herum und für die Füße.",
-      "sv": "Vad tar du på dig först? Klipp och klistra i ordning."
+      "sv": "Vad tar du på dig först? Klipp och klistra i ordning.",
+      "fr": "Que mets-tu en premier ? Découpe et colle dans l’ordre."
     },
     "3": {
       "en": "In winter: write the order for the top half (1 to 4) and for your feet (1 and 2).",
       "de": "Im Winter: Schreib die Reihenfolge für oben herum (1 bis 4) und für die Füße (1 und 2).",
-      "sv": "Klipp ut kläderna. Klistra in dem i den ordning du klär på dig."
+      "sv": "Klipp ut kläderna. Klistra in dem i den ordning du klär på dig.",
+      "fr": "Découpe les habits. Colle-les dans l’ordre où tu les mets."
     }
   },
   "K-992": {
     "1": {
       "en": "Which half fits? Check it. Color the other half of the mask the same way.",
-      "de": "Welche Hälfte passt? Kreuze sie an. Male die andere Hälfte der Maske genauso an."
+      "de": "Welche Hälfte passt? Kreuze sie an. Male die andere Hälfte der Maske genauso an.",
+      "fr": "Colorie l’autre côté pareil."
     },
     "2": {
       "en": "Which half fits? Look where the shapes are. Check it and draw the other half the same way.",
-      "de": "Welche Hälfte passt? Schau, wo die Formen sitzen. Kreuze an und male die andere Hälfte genauso an."
+      "de": "Welche Hälfte passt? Schau, wo die Formen sitzen. Kreuze an und male die andere Hälfte genauso an.",
+      "fr": "Dessine les mêmes formes de l’autre côté."
     },
     "3": {
       "en": "Which half fits? Check it. Color the squares of the other half the same way.",
-      "de": "Welche Hälfte passt? Kreuze sie an. Male die Kästchen der anderen Hälfte genauso an."
+      "de": "Welche Hälfte passt? Kreuze sie an. Male die Kästchen der anderen Hälfte genauso an.",
+      "fr": "Il manque la moitié du masque. Dessine-la."
     }
   },
   "K-993": {
@@ -24468,34 +24656,40 @@
     "1": {
       "en": "What does the fire brigade need? Check.",
       "de": "Was braucht die Feuerwehr? Kreuze an.",
-      "sv": "Vad använder brandkåren? Ringa in två saker."
+      "sv": "Vad använder brandkåren? Ringa in två saker.",
+      "fr": "Qu’est-ce qui sert aux pompiers ? Entoure deux choses."
     },
     "2": {
       "en": "Who does it belong to: the firefighter or the baker? Check.",
       "de": "Zu wem gehört das: zum Feuerwehrmann oder zum Bäcker? Kreuze an.",
-      "sv": "Vad använder brandkåren? Ringa in tre saker."
+      "sv": "Vad använder brandkåren? Ringa in tre saker.",
+      "fr": "Qu’est-ce qui sert aux pompiers ? Entoure trois choses."
     },
     "3": {
       "en": "Who does it belong to? Check. Then finish the fire engine.",
       "de": "Zu wem gehört das? Kreuze an. Male dann das Feuerwehrauto fertig.",
-      "sv": "Vad behöver brandbilen? Rita."
+      "sv": "Vad behöver brandbilen? Rita.",
+      "fr": "Le camion est vide. Dessine ce qu’il faut."
     }
   },
   "K-995": {
     "1": {
       "en": "What comes on the next egg? Check it and draw it on the empty egg.",
       "de": "Was kommt auf das nächste Ei? Kreuze an und male es auf das leere Ei.",
-      "sv": "Vilken färg kommer sedan? Färglägg de vita ränderna."
+      "sv": "Vilken färg kommer sedan? Färglägg de vita ränderna.",
+      "fr": "Quelle couleur vient après ? Colorie."
     },
     "2": {
       "en": "What comes on the next egg? Look closely, the patterns are longer. Check it and draw it on the empty egg.",
       "de": "Was kommt auf das nächste Ei? Schau genau, die Muster sind länger. Kreuze an und male es auf das leere Ei.",
-      "sv": "Fortsätt mönstret. Gör ett eget mönster på det tomma ägget."
+      "sv": "Fortsätt mönstret. Gör ett eget mönster på det tomma ägget.",
+      "fr": "Continue les rayures. Sur le dernier œuf, invente."
     },
     "3": {
       "en": "Find the two eggs that are the same and check both. Then make up your own pattern.",
       "de": "Finde die zwei gleichen Eier und kreuze beide an. Erfinde dann dein eigenes Muster.",
-      "sv": "Fortsätt mönstret på äggen. Gör ett eget på det tomma ägget."
+      "sv": "Fortsätt mönstret på äggen. Gör ett eget på det tomma ägget.",
+      "fr": "Trois bandes se répètent. Continue, puis invente ton œuf."
     }
   },
   "K-996": {
@@ -24522,17 +24716,20 @@
     "1": {
       "en": "Who does the driver see better in the dark? Check.",
       "de": "Wen sieht die Autofahrerin im Dunkeln besser? Kreuze an.",
-      "sv": "Vem syns bäst i mörkret? Ringa in."
+      "sv": "Vem syns bäst i mörkret? Ringa in.",
+      "fr": "Qui voit-on le mieux ? Entoure."
     },
     "2": {
       "en": "Who does the driver see better in the dark? Check. Then check what helps you be seen.",
       "de": "Wen sieht die Autofahrerin im Dunkeln besser? Kreuze an. Kreuze dann an, was hilft, gesehen zu werden.",
-      "sv": "Vad gör att du syns i mörkret? Ringa in tre saker."
+      "sv": "Vad gör att du syns i mörkret? Ringa in tre saker.",
+      "fr": "Qu’est-ce qui brille quand une lumière l’éclaire ? Entoure trois choses."
     },
     "3": {
       "en": "Check what helps you be seen in the dark. Draw reflective stripes on the jacket.",
       "de": "Kreuze an, was hilft, im Dunkeln gesehen zu werden. Male Leuchtstreifen auf die Jacke.",
-      "sv": "Hjälp barnet att synas. Rita reflexer."
+      "sv": "Hjälp barnet att synas. Rita reflexer.",
+      "fr": "Dessine ce qui brille, pour qu’on voie bien l’enfant."
     }
   },
   "K-998": {
@@ -25052,17 +25249,20 @@
     "1": {
       "en": "Does the bird fly away in autumn or stay here? Check. Then check where the birds fly.",
       "de": "Fliegt der Vogel im Herbst fort oder bleibt er hier? Kreuze an. Kreuze dann an, wohin die Zugvögel fliegen.",
-      "sv": "Flyttar fågeln söderut eller stannar den? Kryssa. Rita en fågel som du har sett."
+      "sv": "Flyttar fågeln söderut eller stannar den? Kryssa. Rita en fågel som du har sett.",
+      "fr": "Lis la phrase sous chaque oiseau. Part-il ou reste-t-il ?"
     },
     "2": {
       "en": "Does the bird fly away in autumn or stay here? Check.",
       "de": "Fliegt der Vogel im Herbst fort oder bleibt er hier? Kreuze an.",
-      "sv": "Flyttar fågeln söderut eller stannar den? Kryssa. Stämmer meningarna? Kryssa."
+      "sv": "Flyttar fågeln söderut eller stannar den? Kryssa. Stämmer meningarna? Kryssa.",
+      "fr": "Trie les oiseaux. Puis complète le texte sur la migration."
     },
     "3": {
       "en": "Does the bird fly away in autumn or stay here? Check. Then write why the swallow cannot stay.",
       "de": "Fliegt der Vogel im Herbst fort oder bleibt er hier? Kreuze an. Kreuze an, ob die Sätze stimmen. Schreibe, was die Vögel im Winter fressen, die hierbleiben.",
-      "sv": "Kryssa i båda delarna. Skriv varför många fåglar flyttar."
+      "sv": "Kryssa i båda delarna. Skriv varför många fåglar flyttar.",
+      "fr": "Lis le voyage de l’hirondelle, réponds et explique."
     }
   },
   "G1-953": {
@@ -25140,17 +25340,20 @@
     "1": {
       "en": "Use the bird key. Check which bird it is and which food is good in winter.",
       "de": "Schau dir den Vogel-Schlüssel an. Kreuze an, welcher Vogel es ist und was gutes Winterfutter ist.",
-      "sv": "Läs och dra streck till rätt fågel. Räkna fåglar i tio minuter."
+      "sv": "Läs och dra streck till rätt fågel. Räkna fåglar i tio minuter.",
+      "fr": "Relie chaque oiseau à sa description."
     },
     "2": {
       "en": "Use the bird key. Check which bird it is. Count the birds at the feeder.",
       "de": "Schau dir den Vogel-Schlüssel an. Kreuze an, welcher Vogel es ist. Zähle die Vögel am Futterhaus.",
-      "sv": "Läs och dra streck. Vad kan ni lägga på fågelbordet? Räkna fåglar i tio minuter."
+      "sv": "Läs och dra streck. Vad kan ni lägga på fågelbordet? Räkna fåglar i tio minuter.",
+      "fr": "Reconnais les oiseaux. Puis lis le comptage de la classe."
     },
     "3": {
       "en": "Check which bird it is. Count the birds at the feeder. Write which bird came most often.",
       "de": "Kreuze an, welcher Vogel es ist. Zähle die Vögel am Futterhaus. Schreibe, welcher Vogel am häufigsten kam.",
-      "sv": "Vad kan ni lägga på fågelbordet? Räkna fåglarna. Skriv vad ni såg."
+      "sv": "Vad kan ni lägga på fågelbordet? Räkna fåglarna. Skriv vad ni såg.",
+      "fr": "Fais le graphique du comptage et prépare le vôtre."
     }
   },
   "G1-958": {
@@ -25158,13 +25361,13 @@
       "en": "Is it to listen to, to read on paper or with a screen? Check for six media.",
       "de": "Ist es zum Hören, zum Lesen auf Papier oder mit Bildschirm? Kreuze bei jedem Medium an.",
       "sv": "Läser, lyssnar eller tittar man? Kryssa. Svara på frågan.",
-      "fr": "Je lis, j’écoute ou je regarde ? Coche. Quand éteint-on les écrans ? Coche."
+      "fr": "Que fais-tu surtout ? Coche. Quand éteint-on les écrans ? Coche."
     },
     "2": {
       "en": "Is it to listen to, to read on paper or with a screen? Check for all eight media.",
       "de": "Ist es zum Hören, zum Lesen auf Papier oder mit Bildschirm? Kreuze bei allen acht Medien an.",
       "sv": "Läser, lyssnar eller tittar man? Kryssa. Hur länge i går? Kryssa.",
-      "fr": "Je lis, j’écoute ou je regarde ? Coche. Quel est le bon choix ? Coche."
+      "fr": "Que fais-tu surtout ? Coche. Quel est le bon choix ? Coche."
     },
     "3": {
       "en": "Check what each medium is. Check what you used yesterday. Write which one you like best.",
@@ -25214,34 +25417,40 @@
     "1": {
       "en": "Read the box. Circle past, present or future.",
       "de": "Lies den Kasten. Kreise ein: Vergangenheit, Gegenwart oder Zukunft.",
-      "sv": "När händer det? Kryssa. Rita något från i går, i dag och i morgon."
+      "sv": "När händer det? Kryssa. Rita något från i går, i dag och i morgon.",
+      "fr": "Passé proche ou passé lointain ? Coche."
     },
     "2": {
       "en": "Circle past, present or future. Then circle historical or present times.",
       "de": "Kreise ein: Vergangenheit, Gegenwart oder Zukunft. Kreuze dann die besten Antworten an.",
-      "sv": "När händer det? Kryssa. Skriv färdigt meningen om i går."
+      "sv": "När händer det? Kryssa. Skriv färdigt meningen om i går.",
+      "fr": "Trie les phrases, puis complète avec le bon mot de temps."
     },
     "3": {
       "en": "Number the events in order. Then write about past, present and future.",
       "de": "Nummeriere die Ereignisse der Reihe nach. Schreibe dann über früher, heute und morgen.",
-      "sv": "När händer det? Kryssa. Skriv färdigt. Skriv egna meningar."
+      "sv": "När händer det? Kryssa. Skriv färdigt. Skriv egna meningar.",
+      "fr": "Range du plus proche au plus lointain, puis écris au passé."
     }
   },
   "G2-912": {
     "1": {
       "en": "Read the timeline. Mark the right answers.",
       "de": "Lies die Zeitleiste. Kreuze die richtigen Antworten an.",
-      "sv": "Titta på årtalen och skriv 1 till 4. Rita din egen tidslinje."
+      "sv": "Titta på årtalen och skriv 1 till 4. Rita din egen tidslinje.",
+      "fr": "Lis la frise et réponds aux questions."
     },
     "2": {
       "en": "Read the timeline. Find the answers and how many years apart.",
       "de": "Lies die Zeitleiste. Finde die Antworten und wie viele Jahre dazwischen liegen.",
-      "sv": "Vad hände när? Skriv rätt bokstav. Gör en egen tidslinje."
+      "sv": "Vad hände när? Skriv rätt bokstav. Gör en egen tidslinje.",
+      "fr": "Place les évènements de l’école : écris la bonne lettre."
     },
     "3": {
       "en": "Read the timeline. Circle the answers. Then make a timeline of your own.",
       "de": "Lies die Zeitleiste und kreuze die Antworten an. Lege dann deine eigene Zeitleiste an.",
-      "sv": "Läs och fyll i årtalen. Räkna och kryssa. Gör en egen tidslinje."
+      "sv": "Läs och fyll i årtalen. Räkna och kryssa. Gör en egen tidslinje.",
+      "fr": "Range les dates et construis ta propre frise."
     }
   },
   "G2-913": {
@@ -25285,29 +25494,35 @@
   "G2-900": {
     "1": {
       "en": "Check what makes the air dirty and what keeps it clean. Draw your way to school.",
-      "de": "Kreuze an, was die Luft schmutzig macht und was sie sauber hält. Male deinen Schulweg."
+      "de": "Kreuze an, was die Luft schmutzig macht und was sie sauber hält. Male deinen Schulweg.",
+      "fr": "Est-ce que cela salit l’air ? Coche."
     },
     "2": {
       "en": "Check what makes the air dirty and what keeps it clean. Then check true or false.",
-      "de": "Kreuze an, was die Luft schmutzig macht und was sie sauber hält. Kreuze dann richtig oder falsch an."
+      "de": "Kreuze an, was die Luft schmutzig macht und was sie sauber hält. Kreuze dann richtig oder falsch an.",
+      "fr": "Dehors ou à la maison : que faire pour un air plus propre ?"
     },
     "3": {
       "en": "Sort the sentences, check true or false and write what you can do for clean air.",
-      "de": "Kreuze an, was die Luft schmutzig oder sauber macht, dann richtig oder falsch. Schreibe, was du für saubere Luft tun kannst."
+      "de": "Kreuze an, was die Luft schmutzig oder sauber macht, dann richtig oder falsch. Schreibe, was du für saubere Luft tun kannst.",
+      "fr": "Lis le tableau de la semaine et réponds."
     }
   },
   "G2-901": {
     "1": {
       "en": "Match each old building to what it was for. Draw an old building you know.",
-      "de": "Verbinde jedes Bauwerk mit dem, wofür es gebaut wurde. Male ein altes Bauwerk, das du kennst."
+      "de": "Verbinde jedes Bauwerk mit dem, wofür es gebaut wurde. Male ein altes Bauwerk, das du kennst.",
+      "fr": "Relie chaque bâtiment à son usage."
     },
     "2": {
       "en": "Match each old building to what it was for. Check what a castle had.",
-      "de": "Verbinde jedes Bauwerk mit dem, wofür es gebaut wurde. Kreuze an, was eine Burg früher hatte."
+      "de": "Verbinde jedes Bauwerk mit dem, wofür es gebaut wurde. Kreuze an, was eine Burg früher hatte.",
+      "fr": "Écris le nom du bâtiment à partir de son usage."
     },
     "3": {
       "en": "Check true or false, match the buildings and write the name of an old building in your town.",
-      "de": "Kreuze richtig oder falsch an, verbinde die Bauwerke und schreibe ein altes Bauwerk aus deinem Ort auf."
+      "de": "Kreuze richtig oder falsch an, verbinde die Bauwerke und schreibe ein altes Bauwerk aus deinem Ort auf.",
+      "fr": "Observe un bâtiment, devine son usage et explique."
     }
   },
   "G2-902": {
@@ -25334,17 +25549,20 @@
     "1": {
       "en": "Compare two cress cups and check what one of them lacked.",
       "de": "Vergleiche zwei Kressebecher und kreuze an, was einem gefehlt hat.",
-      "sv": "Vilken kruka får den grönaste krassen? Kryssa. Rita efter en vecka."
+      "sv": "Vilken kruka får den grönaste krassen? Kryssa. Rita efter en vecka.",
+      "fr": "Regarde les quatre pots. Coche ce que chaque pot reçoit."
     },
     "2": {
       "en": "Compare four cress cups: light or dark, watered or not. Check the answers.",
       "de": "Vergleiche vier Kressebecher: hell oder dunkel, gegossen oder nicht. Kreuze an.",
-      "sv": "Mät krassen tre gånger och skriv i tabellen. Svara på frågorna."
+      "sv": "Mät krassen tre gånger och skriv i tabellen. Svara på frågorna.",
+      "fr": "Lis le tableau de la classe et réponds aux questions."
     },
     "3": {
       "en": "Read the growing table in centimetres, write one height and check the answers.",
       "de": "Lies die Tabelle mit den Zentimetern, schreibe eine Höhe auf und kreuze an.",
-      "sv": "Vad är ett rättvist försök? Kryssa. Mät krassen och skriv vad ni ser."
+      "sv": "Vad är ett rättvist försök? Kryssa. Mät krassen och skriv vad ni ser.",
+      "fr": "Compare deux pots à la fois et explique le résultat."
     }
   },
   "G2-904": {
@@ -26095,9 +26313,16 @@
     }
   },
   "G3-860": {
+    "1": {
+      "fr": "Relie chaque personnage à sa période."
+    },
+    "2": {
+      "fr": "Écris la période de chacun, puis compare : avant ou après ?"
+    },
     "3": {
       "en": "Place each event on its timeline and join the events that happened within five years of each other. Then add two events from our town.",
-      "de": "Trage jedes Ereignis auf seiner Zeitleiste ein und verbinde die Ereignisse, die höchstens fünf Jahre auseinander liegen. Schreibe dann zwei Ereignisse aus unserem Ort dazu."
+      "de": "Trage jedes Ereignis auf seiner Zeitleiste ein und verbinde die Ereignisse, die höchstens fünf Jahre auseinander liegen. Schreibe dann zwei Ereignisse aus unserem Ort dazu.",
+      "fr": "Ont-ils pu se rencontrer ? Cherche sur la frise et explique."
     }
   },
   "G3-862": {
@@ -26152,17 +26377,20 @@
     "1": {
       "en": "Read the values of three places. Check the climate.",
       "de": "Lies die Werte von drei Orten. Kreuze an, wie das Klima dort ist.",
-      "sv": "Hur är klimatet? Dra streck. Stämmer meningarna?"
+      "sv": "Hur är klimatet? Dra streck. Stämmer meningarna?",
+      "fr": "Lis la carte des zones et relie chaque zone à un paysage."
     },
     "2": {
       "en": "Read the values of four places. Check the climate and answer the questions.",
       "de": "Lies die Werte von vier Orten. Kreuze das Klima an und beantworte die Fragen.",
-      "sv": "Läs tabellen om värme, kyla och regn. Leta upp svaren och kryssa."
+      "sv": "Läs tabellen om värme, kyla och regn. Leta upp svaren och kryssa.",
+      "fr": "Lis la carte, puis complète les phrases."
     },
     "3": {
       "en": "Check the climate, answer the question and write about the climate in Germany.",
       "de": "Kreuze das Klima an, beantworte die Frage und schreibe, wie das Klima in Deutschland ist.",
-      "sv": "Läs tabellen, färglägg staplarna, räkna och skriv."
+      "sv": "Läs tabellen, färglägg staplarna, räkna och skriv.",
+      "fr": "Trouve la zone de chaque lieu et explique le rôle du Soleil."
     }
   },
   "G3-866": {
@@ -26469,15 +26697,18 @@
   "G3-417": {
     "1": {
       "en": "Check: museum or archive.",
-      "de": "Kreuze an: Museum oder Archiv."
+      "de": "Kreuze an: Museum oder Archiv.",
+      "fr": "Relie chaque métier à son travail."
     },
     "2": {
       "en": "Check museum or archive. Check why objects lie behind glass.",
-      "de": "Kreuze an: Museum oder Archiv. Kreuze an, warum Dinge hinter Glas liegen."
+      "de": "Kreuze an: Museum oder Archiv. Kreuze an, warum Dinge hinter Glas liegen.",
+      "fr": "Complète le tableau des métiers du passé."
     },
     "3": {
       "en": "Check and write three questions for a visit to the local museum.",
-      "de": "Kreuze an und schreibe drei Fragen für einen Besuch im Heimatmuseum."
+      "de": "Kreuze an und schreibe drei Fragen für einen Besuch im Heimatmuseum.",
+      "fr": "Une découverte sous le parking : qui intervient, et quand ?"
     }
   },
   "G3-418": {
@@ -26841,7 +27072,7 @@
       "en": "Listen. Tick what you need for three instruments.",
       "de": "Hör zu. Kreuze für drei Instrumente an, was du brauchst.",
       "sv": "Vad blir det? Dra streck från sakerna till instrumentet.",
-      "fr": "Écoute. Que faut-il prendre pour l’instrument ? Entoure. Dessine le tien."
+      "fr": "Que faut-il pour fabriquer l’instrument ? Entoure. Puis dessine ton instrument."
     },
     "3": {
       "en": "Listen. Tick what you need for three instruments. Which rubber band sounds lower or higher?",
@@ -26875,7 +27106,7 @@
       "en": "Listen. Tick what helps. Draw how you help someone.",
       "de": "Hör zu. Kreuze an, was hilft. Male, wie du jemandem hilfst.",
       "sv": "Vad behövs? Ringa in det som hjälper.",
-      "fr": "De quoi a-t-il besoin ? Entoure l’image."
+      "fr": "De quoi a-t-on besoin ? Entoure l’image."
     },
     "2": {
       "en": "Listen. Tick what helps and count the tally for the animal shelter.",
@@ -27597,17 +27828,20 @@
     "1": {
       "en": "Listen to the song. Tick the picture that is missing on the song card.",
       "de": "Hör das Lied. Kreuze an, welches Bild auf der Liedkarte fehlt.",
-      "sv": "Vi sjunger! Färglägg ringen när vi har sjungit."
+      "sv": "Vi sjunger! Färglägg ringen när vi har sjungit.",
+      "fr": "Chante. Colorie le rond après chaque chanson."
     },
     "2": {
       "en": "Listen to the song. Tick the missing picture and what comes next in the song.",
       "de": "Hör das Lied. Kreuze an, welches Bild fehlt und was im Lied danach kommt.",
-      "sv": "Hur gjorde du när vi sjöng? Ringa in."
+      "sv": "Hur gjorde du när vi sjöng? Ringa in.",
+      "fr": "Chante et bouge. Entoure ce que ton corps a fait."
     },
     "3": {
       "en": "Tick the missing picture and what comes next. Draw a song card for a song from your family.",
       "de": "Kreuze an, welches Bild fehlt und was danach kommt. Male eine Liedkarte für ein Lied aus deiner Familie.",
-      "sv": "Rita ett kort till en sång som du tycker om."
+      "sv": "Rita ett kort till en sång som du tycker om.",
+      "fr": "Dessine ta carte de chanson."
     }
   },
   "K-792": {
@@ -27673,17 +27907,20 @@
     "1": {
       "en": "Count the ingredients in the picture recipe. Tick the matching dot card.",
       "de": "Zähle die Zutaten im Bildrezept. Kreuze die passende Punktekarte an.",
-      "sv": "Färglägg en ring varje gång vi lägger något i grytan."
+      "sv": "Färglägg en ring varje gång vi lägger något i grytan.",
+      "fr": "Colorie un rond chaque fois qu’on ajoute quelque chose."
     },
     "2": {
       "en": "Count the ingredients, tick the dot card and tick what is heavier.",
       "de": "Zähle die Zutaten, kreuze die Punktekarte an und kreuze an, was schwerer ist.",
-      "sv": "Följ receptet. Färglägg en ring varje gång vi lägger något i grytan."
+      "sv": "Följ receptet. Färglägg en ring varje gång vi lägger något i grytan.",
+      "fr": "Suis la recette. Colorie un rond à chaque ajout."
     },
     "3": {
       "en": "Count, tick what is heavier and how much we need for twice as much dough, and draw the dough.",
       "de": "Zähle, kreuze an, was schwerer ist, wie viel wir für doppelt so viel Teig brauchen, und male den Teig.",
-      "sv": "Vad gör vi först? Klipp och klistra i ordning."
+      "sv": "Vad gör vi först? Klipp och klistra i ordning.",
+      "fr": "Découpe les images. Colle la recette dans l’ordre."
     }
   },
   "G1-966": {
@@ -28493,15 +28730,18 @@
   "G2-940": {
     "1": {
       "en": "Name the parts of a table and a chart and answer questions about the data.",
-      "de": "Benenne die Teile von Tabelle und Diagramm und beantworte Fragen zu den Daten."
+      "de": "Benenne die Teile von Tabelle und Diagramm und beantworte Fragen zu den Daten.",
+      "fr": "Lis le graphique des pointures et réponds aux questions."
     },
     "2": {
       "en": "Name the parts of the table, tell column charts from bar charts and ask your own question.",
-      "de": "Benenne die Teile der Tabelle, unterscheide Säulen- und Balkendiagramm und stelle eine eigene Frage."
+      "de": "Benenne die Teile der Tabelle, unterscheide Säulen- und Balkendiagramm und stelle eine eigene Frage.",
+      "fr": "Range les douze pointures dans le graphique. Puis lis-le."
     },
     "3": {
       "en": "Name the parts of the chart, answer questions and ask two questions of your own.",
-      "de": "Benenne die Teile des Diagramms, beantworte Fragen und stelle zwei eigene Fragen."
+      "de": "Benenne die Teile des Diagramms, beantworte Fragen und stelle zwei eigene Fragen.",
+      "fr": "Compare les pointures d’un CP et d’un CE1. Écris ce qui change."
     }
   },
   "G2-941": {
@@ -28982,15 +29222,18 @@
   "G2-416": {
     "1": {
       "en": "Connect each hazard with what you do. Tick all accident sources.",
-      "de": "Verbinde jede Stolperfalle mit dem, was du tust. Kreuze alle Unfallquellen an."
+      "de": "Verbinde jede Stolperfalle mit dem, was du tust. Kreuze alle Unfallquellen an.",
+      "fr": "Dangereux ou non ? Lis et coche."
     },
     "2": {
       "en": "Connect. Tick who removes the accident source.",
-      "de": "Verbinde. Kreuze an, wer die Unfallquelle beseitigt."
+      "de": "Verbinde. Kreuze an, wer die Unfallquelle beseitigt.",
+      "fr": "Qui agit : moi ou un adulte ? Trie."
     },
     "3": {
       "en": "Tick the accident sources and who removes them. Do the check at home.",
-      "de": "Kreuze die Unfallquellen an und wer sie beseitigt. Mache den Check zu Hause."
+      "de": "Kreuze die Unfallquellen an und wer sie beseitigt. Mache den Check zu Hause.",
+      "fr": "Mène l’enquête dans la classe et écris un conseil."
     }
   },
   "G2-417": {
@@ -29027,15 +29270,18 @@
   "G3-201": {
     "1": {
       "en": "Connect each kind of memory with its description. Tick what the street name remembers.",
-      "de": "Verbinde jede Form der Erinnerung mit ihrer Beschreibung. Kreuze an, woran der Straßenname erinnert."
+      "de": "Verbinde jede Form der Erinnerung mit ihrer Beschreibung. Kreuze an, woran der Straßenname erinnert.",
+      "fr": "Relie chaque lieu à ce qu’il rappelle."
     },
     "2": {
       "en": "Connect, tick what the name remembers, and true or false.",
-      "de": "Verbinde, kreuze an, woran der Name erinnert, und richtig oder falsch."
+      "de": "Verbinde, kreuze an, woran der Name erinnert, und richtig oder falsch.",
+      "fr": "Que rappelle le nom de la rue ? Lis et complète."
     },
     "3": {
       "en": "Tick. Write what a monument, plaque or name in your town remembers.",
-      "de": "Kreuze an. Schreibe, woran ein Denkmal, eine Tafel oder ein Name in deinem Ort erinnert."
+      "de": "Kreuze an. Schreibe, woran ein Denkmal, eine Tafel oder ein Name in deinem Ort erinnert.",
+      "fr": "Enquête dans ta commune et propose une plaque."
     }
   },
   "G3-202": {
@@ -29669,15 +29915,18 @@
   "K-086": {
     "1": {
       "en": "How do you play hide and seek? Write 1, 2 and 3. Draw your hiding place.",
-      "sv": "Hur leker man kurragömma? Skriv 1, 2 och 3. Rita ditt gömställe."
+      "sv": "Hur leker man kurragömma? Skriv 1, 2 och 3. Rita ditt gömställe.",
+      "fr": "On joue ! Puis on colorie les ronds."
     },
     "2": {
       "en": "How do you play hide and seek? Write 1 to 4. What do the other games need? Colour the ring.",
-      "sv": "Kurragömma: skriv 1 till 4. Vad behövs i de andra lekarna? Färglägg ringen."
+      "sv": "Kurragömma: skriv 1 till 4. Vad behövs i de andra lekarna? Färglägg ringen.",
+      "fr": "Que faut-il pour chaque jeu ? Relie."
     },
     "3": {
       "en": "Draw your own game: how many you are, what you need and what you do.",
-      "sv": "Rita din egen lek: hur många ni är, vad som behövs och hur man gör."
+      "sv": "Rita din egen lek: hur många ni är, vad som behövs och hur man gör.",
+      "fr": "Dessine ton jeu pour l’expliquer aux autres."
     }
   },
   "K-087": {
@@ -29697,15 +29946,18 @@
   "K-088": {
     "1": {
       "en": "Roll the die. Do the move that many times. Colour one box for each time.",
-      "sv": "Slå tärningen. Gör rörelsen så många gånger. Färglägg en ruta för varje gång."
+      "sv": "Slå tärningen. Gör rörelsen så många gånger. Färglägg en ruta för varje gång.",
+      "fr": "Regarde, compte et bouge."
     },
     "2": {
       "en": "Roll the die and go outside. Do the move that many times. Colour and write the number.",
-      "sv": "Slå tärningen. Gör rörelsen ute. Färglägg rutorna och skriv talet."
+      "sv": "Slå tärningen. Gör rörelsen ute. Färglägg rutorna och skriv talet.",
+      "fr": "Compte sur les images et bouge en même temps."
     },
     "3": {
       "en": "Roll two dice. Write the number and do the move. Circle the one you did most often.",
-      "sv": "Slå två tärningar, skriv talet och gör rörelsen. Ringa in den du gjorde mest."
+      "sv": "Slå två tärningar, skriv talet och gör rörelsen. Ringa in den du gjorde mest.",
+      "fr": "À toi d’inventer : dessine, puis bouge."
     }
   },
   "G2-001": {
@@ -30135,12 +30387,12 @@
     "1": {
       "en": "Listen. Is it fair to everyone? Circle thumbs up or thumbs down.",
       "sv": "Lyssna. Är det rättvist att säga så? Ringa in tummen upp eller tummen ner.",
-      "fr": "Ces jeux sont pour qui ? Écoute et entoure le pouce."
+      "fr": "Regarde l’image. Est-ce vrai ? Écoute et entoure le pouce."
     },
     "2": {
       "en": "Listen. Is it fair to everyone? Look, listen and circle the thumb.",
       "sv": "Lyssna på vad de säger. Är det rättvist att säga så? Ringa in tummen.",
-      "fr": "Tous les enfants font-ils cela ? Écoute et entoure le pouce."
+      "fr": "Est-ce vrai ? Écoute et entoure le pouce."
     },
     "3": {
       "en": "Is it fair to everyone? Circle the thumb. Draw what you like best.",
@@ -30179,15 +30431,18 @@
   "G1-011": {
     "1": {
       "en": "Draw your spot exactly as it looks. Tick what you find. Come back in the next season.",
-      "sv": "Rita marken precis som den ser ut. Kryssa vad ni hittar."
+      "sv": "Rita marken precis som den ser ut. Kryssa vad ni hittar.",
+      "fr": "Lis le carnet de la classe. Fais une croix pour chaque espèce vue."
     },
     "2": {
       "en": "Fill in the record, draw your spot and tick what you find. Finish the sentence.",
-      "sv": "Fyll i och rita marken. Kryssa vad ni hittar. Skriv färdigt."
+      "sv": "Fyll i och rita marken. Kryssa vad ni hittar. Skriv färdigt.",
+      "fr": "Fais une croix pour chaque espèce vue. Puis réponds aux questions."
     },
     "3": {
       "en": "Fill in the record and draw. Tick what you find. Write about what changes in your spot.",
-      "sv": "Fyll i, rita och kryssa. Skriv om det som ändras i rutan."
+      "sv": "Fyll i, rita och kryssa. Skriv om det som ändras i rutan.",
+      "fr": "Explique ce qui change dans le relevé et prépare le suivant."
     }
   },
   "G1-012": {
@@ -30319,15 +30574,18 @@
   "G1-021": {
     "1": {
       "en": "Who can do it? Tick. What does a good friend say? Tick.",
-      "sv": "Vem får göra det? Kryssa. Vad säger en bra kompis? Kryssa."
+      "sv": "Vem får göra det? Kryssa. Vad säger en bra kompis? Kryssa.",
+      "fr": "À qui sont ces jouets ? Lis, coche et choisis."
     },
     "2": {
       "en": "Who can do it? Tick. What does a good friend say? Read and tick.",
-      "sv": "Vem får göra det? Kryssa. Läs vad en bra kompis säger och kryssa."
+      "sv": "Vem får göra det? Kryssa. Läs vad en bra kompis säger och kryssa.",
+      "fr": "Stéréotype ou non ? Trie et donne un exemple contraire."
     },
     "3": {
       "en": "Who can do it? Tick. Write an unfair sentence again so that it becomes fair.",
-      "sv": "Vem får göra det? Kryssa. Skriv om meningen så att den blir rättvis."
+      "sv": "Vem får göra det? Kryssa. Skriv om meningen så att den blir rättvis.",
+      "fr": "Regarde la page du catalogue et corrige-la."
     }
   },
   "G1-022": {
@@ -31824,29 +32082,35 @@
   "K-144": {
     "1": {
       "en": "Look in the box. Cross out the same thing on the tree.",
-      "sv": "Titta i lådan. Kryssa över samma sak i granen."
+      "sv": "Titta i lådan. Kryssa över samma sak i granen.",
+      "fr": "Regarde dans la caisse. Barre la même décoration dans le sapin."
     },
     "2": {
       "en": "Cross out what is in the box. How many are left on the tree? Colour the rings.",
-      "sv": "Kryssa över det som ligger i lådan. Räkna resten och färglägg ringarna."
+      "sv": "Kryssa över det som ligger i lådan. Räkna resten och färglägg ringarna.",
+      "fr": "Barre la décoration déjà rangée. Combien en reste-t-il ?"
     },
     "3": {
       "en": "Cross out everything that is in the box. How many are left on the tree? Colour the rings.",
-      "sv": "Kryssa över allt som ligger i lådan. Räkna resten och färglägg ringarna."
+      "sv": "Kryssa över allt som ligger i lådan. Räkna resten och färglägg ringarna.",
+      "fr": "Barre tout ce qui est déjà rangé. Combien en reste-t-il ?"
     }
   },
   "K-145": {
     "1": {
       "en": "Who do we show the mushroom to? Circle.",
-      "sv": "Vem visar vi svampen för? Ringa in."
+      "sv": "Vem visar vi svampen för? Ringa in.",
+      "fr": "À qui montre-t-on le champignon ? Entoure."
     },
     "2": {
       "en": "What do we do when we find a mushroom? Circle one picture in each row.",
-      "sv": "Vad gör vi när vi hittar en svamp? Ringa in en bild i varje rad."
+      "sv": "Vad gör vi när vi hittar en svamp? Ringa in en bild i varje rad.",
+      "fr": "Que fait-on ? Entoure une image à chaque ligne."
     },
     "3": {
       "en": "What do we do first? What do we do next? Cut and glue in order.",
-      "sv": "Vad gör vi först? Vad gör vi sedan? Klipp och klistra i ordning."
+      "sv": "Vad gör vi först? Vad gör vi sedan? Klipp och klistra i ordning.",
+      "fr": "Découpe les images. Colle-les dans l’ordre."
     }
   },
   "K-146": {
@@ -31866,15 +32130,18 @@
   "K-147": {
     "1": {
       "en": "What is missing in the wreath? Draw in the empty rings.",
-      "sv": "Vad saknas i kransen? Rita i de tomma ringarna."
+      "sv": "Vad saknas i kransen? Rita i de tomma ringarna.",
+      "fr": "Que manque-t-il dans la couronne ? Dessine."
     },
     "2": {
       "en": "Continue the pattern. Draw what is missing.",
-      "sv": "Fortsätt mönstret. Rita det som saknas."
+      "sv": "Fortsätt mönstret. Rita det som saknas.",
+      "fr": "Suis la couronne du doigt. Dessine ce qui manque."
     },
     "3": {
       "en": "The pattern has three kinds. Draw what is missing.",
-      "sv": "Mönstret har tre sorter. Rita det som saknas."
+      "sv": "Mönstret har tre sorter. Rita det som saknas.",
+      "fr": "Trois choses se répètent. Dessine ce qui manque."
     }
   },
   "K-148": {
@@ -31894,99 +32161,120 @@
   "K-149": {
     "1": {
       "en": "Where is the right hook? Draw a line.",
-      "sv": "Var är rätt krok? Dra ett streck."
+      "sv": "Var är rätt krok? Dra ett streck.",
+      "fr": "Où accroches-tu ton manteau ? Relie."
     },
     "2": {
       "en": "Find the hook with the same mark. Draw lines.",
-      "sv": "Hitta kroken med samma märke. Dra streck."
+      "sv": "Hitta kroken med samma märke. Dra streck.",
+      "fr": "À chaque image son portemanteau. Relie."
     },
     "3": {
       "en": "Look closely at the marks. Draw lines to the right hook.",
-      "sv": "Titta noga på märkena. Dra streck till rätt krok."
+      "sv": "Titta noga på märkena. Dra streck till rätt krok.",
+      "fr": "Quatre images sont mélangées. Relie chacune à son portemanteau."
     }
   },
   "K-150": {
     "1": {
       "en": "Where are there more birds? Circle.",
-      "sv": "Var är det flest fåglar? Ringa in."
+      "sv": "Var är det flest fåglar? Ringa in.",
+      "fr": "Où y a-t-il le plus d’oiseaux ? Entoure."
     },
     "2": {
       "en": "Count the birds. Circle the table with the most.",
-      "sv": "Räkna fåglarna. Ringa in bordet med flest."
+      "sv": "Räkna fåglarna. Ringa in bordet med flest.",
+      "fr": "Compte les oiseaux. Où y en a-t-il le plus ? Entoure."
     },
     "3": {
       "en": "Count at all three tables. Circle the table with the most birds.",
-      "sv": "Räkna vid alla tre borden. Ringa in bordet med flest fåglar."
+      "sv": "Räkna vid alla tre borden. Ringa in bordet med flest fåglar.",
+      "fr": "Compare les trois mangeoires. Entoure celle où il y a le plus d’oiseaux."
     }
   },
   "K-151": {
     "1": {
       "en": "What happens to the peel? Cut and glue in order.",
-      "sv": "Vad händer med skalet? Klipp och klistra i ordning."
+      "sv": "Vad händer med skalet? Klipp och klistra i ordning.",
+      "fr": "Découpe les images. Colle-les dans l’ordre."
     },
     "2": {
       "en": "What happens to the peel? Cut and glue in order.",
-      "sv": "Från skal till ny planta. Klipp och klistra i ordning."
+      "sv": "Från skal till ny planta. Klipp och klistra i ordning.",
+      "fr": "Que devient l’épluchure ? Découpe et colle dans l’ordre."
     },
     "3": {
       "en": "One picture does not belong. Cut and glue the others in order.",
-      "sv": "En bild ska inte vara med. Klipp och klistra de andra i ordning."
+      "sv": "En bild ska inte vara med. Klipp och klistra de andra i ordning.",
+      "fr": "Que devient l’épluchure ? Colle dans l’ordre. Une image est en trop."
     }
   },
   "K-152": {
     "1": {
       "en": "Choose three cards. Cut and glue your course.",
-      "sv": "Välj tre kort. Klipp och klistra din bana."
+      "sv": "Välj tre kort. Klipp och klistra din bana.",
+      "fr": "Choisis trois obstacles. Colle ton parcours."
     },
     "2": {
       "en": "Choose four cards. Cut and glue your course.",
-      "sv": "Välj fyra kort. Klipp och klistra din bana."
+      "sv": "Välj fyra kort. Klipp och klistra din bana.",
+      "fr": "Choisis quatre obstacles. Colle ton parcours, puis fais-le."
     },
     "3": {
       "en": "Choose five cards. Cut and glue your course.",
-      "sv": "Välj fem kort. Klipp och klistra din bana."
+      "sv": "Välj fem kort. Klipp och klistra din bana.",
+      "fr": "Choisis cinq obstacles. Tu peux en inventer un."
     }
   },
   "K-153": {
     "1": {
       "en": "Build it with three blocks.",
-      "sv": "Bygg likadant med tre klossar."
+      "sv": "Bygg likadant med tre klossar.",
+      "fr": "Construis la même chose avec tes cubes."
     },
     "2": {
       "en": "Look at the picture. Build the same.",
-      "sv": "Titta på bilden. Bygg likadant."
+      "sv": "Titta på bilden. Bygg likadant.",
+      "fr": "Regarde bien l’ordre des pièces. Construis la même chose."
     },
     "3": {
       "en": "Look closely at the bridge. Build the same.",
-      "sv": "Titta noga på bron. Bygg likadant."
+      "sv": "Titta noga på bron. Bygg likadant.",
+      "fr": "Regarde les ponts et les toits. Construis la même chose."
     }
   },
   "K-154": {
     "1": {
       "en": "What comes next? Put it in the empty box.",
-      "sv": "Vad kommer sedan? Lägg det i den tomma rutan."
+      "sv": "Vad kommer sedan? Lägg det i den tomma rutan.",
+      "fr": "Pose les trésors sur les images. Continue."
     },
     "2": {
       "en": "Continue the pattern in the empty boxes.",
-      "sv": "Fortsätt mönstret i de tomma rutorna."
+      "sv": "Fortsätt mönstret i de tomma rutorna.",
+      "fr": "Pose les trésors sur les images. Que vient-il après ? Continue."
     },
     "3": {
       "en": "Three kinds make the pattern. Continue in the empty boxes.",
-      "sv": "Tre sorter är med. Fortsätt mönstret i de tomma rutorna."
+      "sv": "Tre sorter är med. Fortsätt mönstret i de tomma rutorna.",
+      "fr": "Trois trésors qui se répètent. Continue le tapis."
     }
   },
   "K-155": {
     "1": {
       "en": "What happens first? Cut and glue in order.",
-      "sv": "Vad händer först? Klipp och klistra i ordning."
+      "sv": "Vad händer först? Klipp och klistra i ordning.",
+      "fr": "Chante. Découpe les images. Colle-les dans l’ordre."
     },
     "2": {
       "en": "What happens next? Cut and glue in order.",
-      "sv": "Vad händer sedan? Klipp och klistra i ordning."
+      "sv": "Vad händer sedan? Klipp och klistra i ordning.",
+      "fr": "Que se passe-t-il d’abord dans la chanson ? Colle dans l’ordre."
     },
     "3": {
       "en": "Cut and glue in order. Draw what happens after that.",
-      "sv": "Klipp och klistra i ordning. Rita vad som händer sedan."
+      "sv": "Klipp och klistra i ordning. Rita vad som händer sedan.",
+      "fr": "Colle la chanson dans l’ordre. Invente la suite."
     }
   },
   "K-156": {
@@ -32006,43 +32294,52 @@
   "K-157": {
     "1": {
       "en": "Colour one figure for each child who is here.",
-      "sv": "Färglägg en figur för varje barn som är här."
+      "sv": "Färglägg en figur för varje barn som är här.",
+      "fr": "Colorie un bonhomme pour chaque enfant présent."
     },
     "2": {
       "en": "Count the children. Colour one figure for each child.",
-      "sv": "Räkna barnen. Färglägg en figur för varje barn."
+      "sv": "Räkna barnen. Färglägg en figur för varje barn.",
+      "fr": "Compte les enfants. Colorie un bonhomme pour chacun."
     },
     "3": {
       "en": "Count everyone who is here. Colour as many figures.",
-      "sv": "Räkna alla som är här. Färglägg lika många figurer."
+      "sv": "Räkna alla som är här. Färglägg lika många figurer.",
+      "fr": "Compte tous les enfants présents. Colorie autant de bonshommes."
     }
   },
   "K-158": {
     "1": {
       "en": "Does the bird fly away or stay? Draw a line.",
-      "sv": "Flyger fågeln bort eller är den kvar? Dra ett streck."
+      "sv": "Flyger fågeln bort eller är den kvar? Dra ett streck.",
+      "fr": "L’oiseau part-il ou reste-t-il ? Relie."
     },
     "2": {
       "en": "Which birds fly away and which stay? Draw lines.",
-      "sv": "Vilka fåglar flyger bort och vilka är kvar? Dra streck."
+      "sv": "Vilka fåglar flyger bort och vilka är kvar? Dra streck.",
+      "fr": "Quels oiseaux partent, quels oiseaux restent ? Relie."
     },
     "3": {
       "en": "Which birds fly away and which stay? Draw lines. Draw a bird of your own.",
-      "sv": "Vilka fåglar flyger bort och vilka är kvar? Dra streck. Rita en egen fågel."
+      "sv": "Vilka fåglar flyger bort och vilka är kvar? Dra streck. Rita en egen fågel.",
+      "fr": "Relie chaque oiseau. Dessine aussi le tien."
     }
   },
   "K-159": {
     "1": {
       "en": "Who is ready? Circle.",
-      "sv": "Vem är redo? Ringa in."
+      "sv": "Vem är redo? Ringa in.",
+      "fr": "Qui est prêt ? Entoure."
     },
     "2": {
       "en": "Who is ready? Circle one picture in each row.",
-      "sv": "Vem är redo? Ringa in en bild i varje rad."
+      "sv": "Vem är redo? Ringa in en bild i varje rad.",
+      "fr": "Qui est prêt ? Entoure une image à chaque ligne."
     },
     "3": {
       "en": "The jetty, the boat and the ice: who is ready? Circle.",
-      "sv": "Bryggan, båten och isen: vem är redo? Ringa in."
+      "sv": "Bryggan, båten och isen: vem är redo? Ringa in.",
+      "fr": "Le ponton, le bateau, la plage : qui est prêt ? Entoure."
     }
   },
   "G2-036": {
@@ -33964,6 +34261,228 @@
     "3": {
       "en": "Write the source of the pictures. Work it out. Write and ask for leave.",
       "sv": "Skriv källan till bilderna. Räkna. Skriv och fråga om lov."
+    }
+  },
+  "K-185": {
+    "1": {
+      "en": "Listen. Which two things do you need? Circle them.",
+      "nl": "Luister. Welke twee dingen heb je nodig? Zet er een kring om."
+    },
+    "2": {
+      "en": "Circle what you need. What do you do first?",
+      "nl": "Zet een kring om wat je nodig hebt. Wat doe je het eerst?"
+    },
+    "3": {
+      "en": "Circle what you need. Then write 1, 2, 3 in order.",
+      "nl": "Zet een kring om wat je nodig hebt. Schrijf dan 1, 2 en 3."
+    }
+  },
+  "K-186": {
+    "1": {
+      "en": "Copy the mouth. Say the sound. In which word do you hear it? Circle.",
+      "nl": "Doe de mond na. Zeg de klank. In welk woord hoor je hem? Zet een kring."
+    },
+    "2": {
+      "en": "Copy the mouth. Which picture has this sound? Circle.",
+      "nl": "Kijk naar de mond en doe hem na. Welk plaatje heeft die klank? Zet een kring."
+    },
+    "3": {
+      "en": "Two sounds that are alike. Which one do you hear? Color the circle.",
+      "nl": "Deze twee klanken lijken op elkaar. Welke hoor je? Kleur het rondje."
+    }
+  },
+  "K-188": {
+    "1": {
+      "en": "Look at the picture. Say a sentence with each word. Color a dot.",
+      "nl": "Kijk naar de plaat. Zeg een zin met elk woord en kleur een stip."
+    },
+    "2": {
+      "en": "Talk about the picture with the new words. Color a dot for each sentence.",
+      "nl": "Vertel over de plaat met de nieuwe woorden. Kleur bij elke zin een stip."
+    },
+    "3": {
+      "en": "Make up a story together with the new words. Color the dots.",
+      "nl": "Maak samen een verhaaltje met de nieuwe woorden. Kleur de stippen."
+    }
+  },
+  "K-189": {
+    "1": {
+      "en": "Draw three things on your list. Write something next to them.",
+      "nl": "Teken drie dingen op je lijstje. Schrijf er iets bij."
+    },
+    "2": {
+      "en": "Draw each thing and write its first letter.",
+      "nl": "Teken elk ding en schrijf de eerste letter erbij."
+    },
+    "3": {
+      "en": "Make your own list of five things. Then read it out.",
+      "nl": "Maak een eigen lijstje met vijf dingen. Lees het daarna voor."
+    }
+  },
+  "K-190": {
+    "1": {
+      "en": "Make a message with two signs. Tell what it says.",
+      "nl": "Maak een bericht met twee tekens. Vertel wat er staat."
+    },
+    "2": {
+      "en": "Make a message with three signs and a letter. Tell what it says.",
+      "nl": "Maak een bericht met drie tekens en een letter. Vertel wat er staat."
+    },
+    "3": {
+      "en": "What does the message say? Guess. Then make your own.",
+      "nl": "Wat zou er in het bericht staan? Raad het. Maak dan zelf een bericht."
+    }
+  },
+  "K-191": {
+    "1": {
+      "en": "Color and decorate the letters so that you can see what it says.",
+      "nl": "Kleur en versier de letters. Kun je zien wat er staat?"
+    },
+    "2": {
+      "en": "Decorate the two words. Can you see the difference?",
+      "nl": "Versier de twee woorden. Kun je het verschil zien?"
+    },
+    "3": {
+      "en": "Write your name in thick letters. Decorate it with what suits you.",
+      "nl": "Schrijf je naam met dikke letters. Versier hem met wat bij jou past."
+    }
+  },
+  "K-192": {
+    "1": {
+      "en": "Can this really happen? Color the circle.",
+      "nl": "Kan dit echt? Kleur het rondje."
+    },
+    "2": {
+      "en": "Real or made up? Color the circle and say how you know.",
+      "nl": "Kan dit echt of is het bedacht? Kleur het rondje en zeg waarom."
+    },
+    "3": {
+      "en": "Listen. Can it really happen? Color the circle.",
+      "nl": "Luister naar de zin. Kan dat echt? Kleur het rondje. Teken er zelf iets bij."
+    }
+  },
+  "K-193": {
+    "1": {
+      "en": "Listen to the story. How does the little duck feel? Circle the face.",
+      "nl": "Luister naar het verhaal. Hoe voelt de kleine eend zich? Zet een kring."
+    },
+    "2": {
+      "en": "How does the little duck feel each time? Circle the face.",
+      "nl": "Hoe voelt de kleine eend zich nu? Zet in elke rij een kring om het gezicht."
+    },
+    "3": {
+      "en": "How does he feel, and why? Circle the face. Draw what you would tell him.",
+      "nl": "Hoe voelt hij zich, en waarom? Zet een kring. Teken wat jij tegen hem zegt."
+    }
+  },
+  "K-194": {
+    "1": {
+      "en": "What does not belong in the story? Circle it.",
+      "nl": "Wat hoort niet bij het verhaal? Zet een kring."
+    },
+    "2": {
+      "en": "Circle what belongs in the story. Draw it on the strip and tell it.",
+      "nl": "Zet een kring om wat bij het verhaal hoort. Teken het op de strook en vertel."
+    },
+    "3": {
+      "en": "Draw three moments of one story. Tell it and stay with it.",
+      "nl": "Teken drie stukjes van één verhaal. Vertel het en blijf erbij."
+    }
+  },
+  "K-195": {
+    "1": {
+      "en": "Look at the face. What can you do? Circle the picture.",
+      "nl": "Kijk naar het gezicht. Wat kun jij doen? Zet een kring."
+    },
+    "2": {
+      "en": "What helps the listener? Color the circle.",
+      "nl": "Wat helpt de luisteraar? Kleur het rondje."
+    },
+    "3": {
+      "en": "Who are you talking to? Circle the number of the sentence that fits.",
+      "nl": "Aan wie vertel je het? Kies de zin die past. Zet een kring om het cijfer."
+    }
+  },
+  "K-196": {
+    "1": {
+      "en": "Why does the child say that? Circle the sign.",
+      "nl": "Waarom zegt het kind dat? Zet een kring om het teken."
+    },
+    "2": {
+      "en": "To laugh, explain, ask or make up? Color the circle.",
+      "nl": "Is het om te lachen, uit te leggen, te vragen of goed te maken? Kleur het rondje."
+    },
+    "3": {
+      "en": "Which sentence helps in the quarrel? Circle the number.",
+      "nl": {
+        "title": "Ruzie om de bal: los het op met woorden",
+        "instruction": "Welke zin helpt bij de ruzie? Zet een kring om het cijfer."
+      }
+    }
+  },
+  "K-197": {
+    "1": {
+      "en": "What do you think of the story? Color the circle. Then ask one child.",
+      "nl": "Wat vind jij van het verhaal? Kleur het rondje. Vraag het ook aan een ander."
+    },
+    "2": {
+      "en": "Ask two children too. Who thinks the same?",
+      "nl": "Vraag het ook aan twee kinderen. Wie vindt hetzelfde?"
+    },
+    "3": {
+      "en": "Ask three children. Why does one of them think that? Draw it.",
+      "nl": "Vraag het aan drie kinderen. Waarom vindt een van hen dat? Teken het."
+    }
+  },
+  "K-198": {
+    "1": {
+      "en": "How did it go in the circle? Color the circle. Draw yourself.",
+      "nl": "Hoe ging het in de kring? Kleur het rondje. Teken jezelf."
+    },
+    "2": {
+      "en": "What went well? What do you want to practice? Color the circle.",
+      "nl": "Wat is gelukt? Wat wil je nog oefenen? Kleur het rondje."
+    },
+    "3": {
+      "en": "Look back. Draw what you said and what your partner heard.",
+      "nl": "Kijk terug. Teken wat jij zei en wat je maatje heeft gehoord."
+    }
+  },
+  "K-199": {
+    "1": {
+      "en": "Listen. Where is the cat? Circle the picture.",
+      "nl": "Luister. Waar zit de poes? Zet een kring om het plaatje."
+    },
+    "2": {
+      "en": "Listen to every word. Which picture is right? Circle.",
+      "nl": "Luister naar elk woord. Welk plaatje klopt precies? Zet een kring."
+    },
+    "3": {
+      "en": "Is that right? Color the circle under the thumb.",
+      "nl": "Klopt de zin bij het plaatje? Kleur het rondje onder de duim."
+    }
+  },
+  "K-187": {
+    "1": {
+      "en": "Listen to the verse. Which picture rhymes? Circle it.",
+      "nl": "Luister naar het versje. Welk plaatje rijmt? Zet er een kring om."
+    },
+    "2": {
+      "en": "Listen closely. One picture fits but does not rhyme. Circle the one that rhymes.",
+      "nl": "Luister goed. Eén plaatje past wel, maar rijmt niet. Welk plaatje rijmt?"
+    },
+    "3": {
+      "en": "Listen to the verse and draw the word that rhymes.",
+      "nl": "Luister naar het versje en teken het woord dat rijmt."
+    }
+  },
+  "G2-311": {
+    "3": {
+      "fr": {
+        "title": "Phrases collées : . ? ou !",
+        "printTitle": "Phrases collées : . ? ou !",
+        "instruction": "Sépare les deux phrases et termine chacune par le bon signe : un point, un point d’interrogation ou un point d’exclamation."
+      }
     }
   }
 }

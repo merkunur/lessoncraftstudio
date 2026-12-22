@@ -46,6 +46,9 @@ const CHROME = {
 };
 
 const ATTRIBUTION = 'Made with LessonCraftStudio.com';
+// (2026-12-22) the footer speaks the language of the page: it was the only English line of a page
+const ATTRIBUTION_BY_LOC = { fr: 'Créé avec LessonCraftStudio.com', sv: 'Skapat med LessonCraftStudio.com', no: 'Laget med LessonCraftStudio.com', nl: 'Gemaakt met LessonCraftStudio.com', de: 'Erstellt mit LessonCraftStudio.com' };
+const attribution = (locale) => ATTRIBUTION_BY_LOC[String(locale || '').slice(0, 2)] || ATTRIBUTION;
 
 // Small white star inside the coral instruction badge (a friendly "look here").
 const INSTRUCTION_BADGE_SVG =
@@ -64,6 +67,7 @@ function frTypo(html) {
   return html
     .replace(/[ \u202F]+([:;?!»])/g, '\u00A0$1')
     .replace(/«[ \u202F]+/g, '«\u00A0')
+    // (the typographic apostrophe and the hyphen of «arrête-toi», «colorie-les»: lib/fr-print.js, in the PDF and the pictures only)
     .replace(/(^|[^\p{L}])(\p{L}+)-t-(il|elle|on|ils|elles)(?![\p{L}-])/gu, '$1$2-\u2060t-\u2060$3');
 }
 /** The same rules over a BODY's text nodes only (never inside a tag, a <style> or a <script>): the fr landing
@@ -114,7 +118,7 @@ ${isFr(locale) ? frTypoHtml(x.bodyHtml) : x.bodyHtml}
   </main>
   <footer class="ws-foot">
     <span class="ws-foot-rule"></span>
-    <span>${esc(ATTRIBUTION)}</span>
+    <span>${esc(attribution(locale))}</span>
     <span class="ws-foot-rule"></span>
   </footer>
 </div>`).join('');
@@ -148,7 +152,7 @@ ${isFr(locale) ? frTypoHtml(bodyHtml) : bodyHtml}
   </main>
   <footer class="ws-foot">
     <span class="ws-foot-rule"></span>
-    <span>${esc(ATTRIBUTION)}</span>
+    <span>${esc(attribution(locale))}</span>
     <span class="ws-foot-rule"></span>
   </footer>
 </div>${extra}

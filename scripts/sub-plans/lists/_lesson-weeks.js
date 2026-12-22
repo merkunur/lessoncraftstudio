@@ -127,7 +127,7 @@ for (const [what, grade, subject] of ORDER) {
   if (problems.length > had) continue;
   const firstWeek = new Map();
   for (const e of pool) if (!firstWeek.has(e.point)) { let f = null; for (let w = 1; w <= N; w++) if (!refused(points.get(e.point), grade, 'week', weeksOf, w)) { f = w; break; } firstWeek.set(e.point, f); }
-  const lastUse = new Map(), entryUses = new Map();
+  const lastUse = new Map(), entryUses = new Map(), perSubject = (v) => (typeof v === 'function' ? v(grade, subject) : v);
   let prev = new Set();
   for (let w = 1; w <= N; w++) {
     const today = new Set(), todayTypes = [], todayKinds = new Set(), blocks = [];
@@ -147,7 +147,8 @@ for (const [what, grade, subject] of ORDER) {
         const ktu = kindTypeUses.get(e.kind + ' ' + e.type) || 0;
         if (e.kind === 'closing' && ktu >= CAP_CLOSING) continue;
         // (no, 2026-12-22) cfg.typeCap: a worksheet type at most this many times a school year, so a class does not hear the same speech week after week
-        if (cfg.typeCap && (typeUses.get(e.type) || 0) >= cfg.typeCap) continue;
+        // (nl-units-1, 2026-12-22) typeCap and preferFresh may be a function of the subject: the rulings of one subject's review do not move another's weeks
+        if (perSubject(cfg.typeCap) && (typeUses.get(e.type) || 0) >= perSubject(cfg.typeCap)) continue;
         if (grade === '3' && !e.type.startsWith('G3-') && ktu >= CAP_LOWER_G3) continue;
         const clash = familyClash(e.type, todayTypes);
         if (typeof clash === 'string') { problems.push(grade + ' pool: ' + clash); continue; }
@@ -157,7 +158,7 @@ for (const [what, grade, subject] of ORDER) {
         const taughtIn = (weeksOf.get(e.point) || {}).grade || points.get(e.point).grade;
         const fresh = w - f <= 3 && taughtIn === grade && f > 1;
         // a type that already has its script comes before a new one: fewer scripts, each read from its pages
-        const score = (main ? (fresh ? 200 : 0) : (fresh ? 8 : 0)) + Math.min(gap, 14) * 3 + (lastUse.has(e.point) ? 0 : 6) + ((TYPES_TAKEN.has(e.type) ? REUSE : 0) + (POINTS_TAKEN.has(e.point) ? REUSE : 0)) * (main ? 1 : 2) - e.order * 0.01 + (keep && keep === e.type ? 10000 : 0) - (cfg.preferFresh && !hasOwnPage(used, e.type, e.pin, grade) ? cfg.preferFresh : 0);
+        const score = (main ? (fresh ? 200 : 0) : (fresh ? 8 : 0)) + Math.min(gap, 14) * 3 + (lastUse.has(e.point) ? 0 : 6) + ((TYPES_TAKEN.has(e.type) ? REUSE : 0) + (POINTS_TAKEN.has(e.point) ? REUSE : 0)) * (main ? 1 : 2) - e.order * 0.01 + (keep && keep === e.type ? 10000 : 0) - (perSubject(cfg.preferFresh) && !hasOwnPage(used, e.type, e.pin, grade) ? perSubject(cfg.preferFresh) : 0);
         if (!best || score > best.score) best = { e, score, fresh };
       }
       if (!best) {

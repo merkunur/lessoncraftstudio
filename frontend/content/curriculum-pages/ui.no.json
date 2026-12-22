@@ -1,7 +1,7 @@
 {
  "hubCrumb": "Kompetansemål",
- "hubMetaTitle": "Kompetansemål i matematikk etter 2. og 3. trinn (LK20)",
- "hubMetaDescription": "Kompetansemålene i matematikk etter 2. og 3. trinn i LK20 og fagområdet antall, rom og form i rammeplanen: økter og arbeidsark, og hvor mange mål de dekker.",
+ "hubMetaTitle": "Kompetansemål i norsk og matematikk i LK20, med økter",
+ "hubMetaDescription": "Kompetansemålene i norsk og matematikk i LK20 og fagområdet antall, rom og form i rammeplanen: økter og arbeidsark, og hvor mange mål de dekker.",
  "hubEyebrow": "LK20 og rammeplanen",
  "hubTitle": "Kompetansemål og rammeplan med øktene våre",
  "hubLead": "Hver side hører til én læreplan i LK20 eller ett fagområde i Rammeplan for barnehagen. Målene står samlet, med øktene og arbeidsarkene våre under, ordnet etter emne. Du ser hvor mange av målene vi har økter til, og hvor mange som mangler.",
@@ -54,5 +54,7 @@
  "moreTitle": "Flere oversikter",
  "allPages": "Alle oversikter",
  "unitsLink": "Alle emnene",
- "pilotBanner": "Forhåndsvisning av formatet. Ingen andre sider lenker hit, og søkemotorer blir bedt om å ikke ta med siden."
+ "pilotBanner": "Forhåndsvisning av formatet. Ingen andre sider lenker hit, og søkemotorer blir bedt om å ikke ta med siden.",
+ "lead_lk20-norsk": "Kompetansemålene i norsk etter 2. trinn, med øktene og arbeidsarkene våre til 1. trinn: bokstaver og lyder, lesing, skriving, samtale og høytlesing. Målene gjelder ved utgangen av 2. trinn. På 1. trinn begynner arbeidet med dem.",
+ "howText_lk20-norsk": "Målene er samlet etter 2. trinn. Under står øktene våre til 1. trinn, ordnet etter emne. Tallet viser hvor mange av målene vi har minst én økt til. At en økt står her, betyr at elevene arbeider mot målet, ikke at de har nådd det. Ordlyden i målene er ikke gjengitt her."
 }

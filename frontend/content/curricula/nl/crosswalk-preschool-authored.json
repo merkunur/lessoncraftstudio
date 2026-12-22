@@ -5559,6 +5559,44 @@
     }
    ],
    "why": "The child reads a day plan and a simple week table: what comes first, what comes next and on which day. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:compare-capacity": {
+   "rows": [
+    {
+     "id": "JK.K.REK.10.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.10.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.10.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.10.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.10.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Cups are filled and emptied, named full, half full, nearly empty and empty, put in order from little to much, and a jug is measured in cups."
+  },
+  "K:name-the-coins": {
+   "rows": [
+    {
+     "id": "JK.K.REK.14.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.14.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The coins of 1 and 2 euro and the notes of 5 and 10 euro are named, and what is dear, what is cheap and where most money lies."
   }
  }
 }

@@ -1,0 +1,579 @@
+{
+ "$comment": "Norsk 1. trinn (no-units-1, 2026-12-22): the rulings of the 12 unit checks, the three checks of the year and the placement check; laid over lists/no.json by build-checks.js. otherKinds, otherOrder: form B asks the kinds, and has the answers, in another order than form A. checks: rulings of one check of the year.",
+ "drop": {
+  "no1-nor-bokstaver-1": {
+   "1:sit-and-hold-the-pencil": "[no-units-1] How a child sits and holds the pencil is seen, not circled.",
+   "1:handwriting-start-and-line": "[no-units-1] The course of a letter is seen while the hand writes.",
+   "1:letter-sound-intro#e-r-og-m": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
+   "1:tricky-words-said-was-of-could": "[no-units-1] Reading a word at a glance is heard, not circled."
+  },
+  "no1-nor-bokstaver-2": {
+   "1:letter-sound-intro#a-v-og-b": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
+   "1:tricky-words-said-was-of-could#hjerteordene-det-pa-her-ikke-har": "[no-units-1] Reading a word at a glance is heard, not circled.",
+   "K:segment-phonemes#en-lyd-i-hver-rute": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most."
+  },
+  "no1-nor-rim-stavelser": {
+   "1:rhyming#rimkjeder": "[no-units-1] Finding many rhymes is open: every word that rhymes is right. It is heard in the circle.",
+   "1:syllable-vowel": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
+   "1:rhyming#regler-og-sma-dikt": "[no-units-1] Saying a rhyme together is heard, not circled."
+  },
+  "no1-nor-bokstaver-3": {
+   "1:letter-sound-intro#d-g-og-o": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
+   "1:letter-sound-intro#y-og-ae": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
+   "1:tricky-words-said-was-of-could#hjerteordene-han-hun-hva-hvor-vil": "[no-units-1] Reading a word at a glance is heard, not circled.",
+   "1:letter-sound-intro#c-q-w-x-og-z": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
+   "K:vowels-consonants": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most."
+  },
+  "no1-nor-hoytlesing": {
+   "1:borrow-a-library-book": "[no-units-1] Borrowing a book is done, not circled.",
+   "1:show-a-story-your-way": "[no-units-1] A play, a drawing or a model of the child: no key.",
+   "1:my-reading-story": "[no-units-1] The child tells about itself: no key.",
+   "1:connections-and-comments": "[no-units-1] The child tells about itself: no key."
+  },
+  "no1-nor-vokal-diftong": {
+   "1:word-families-syllable-reading#leseteppet-konsonanter-som-horer-sammen": "[no-units-1] Reading aloud is heard, not circled.",
+   "1:tricky-words-said-was-of-could#hjerteordene-meg-deg-seg-hvem-god": "[no-units-1] Reading a word at a glance is heard, not circled."
+  },
+  "no1-nor-ord": {
+   "1:spell-picture-words#skriv-ordet-til-bildet": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
+   "K:sight-words-reading": "[no-units-1] Reading a word at a glance is heard, not circled.",
+   "K:word-sentence-tracing#dagens-ord-les-spor-og-skriv": "[no-units-1] Reading a word at a glance is heard, not circled.",
+   "1:flash-words": "[no-units-1] Reading a word at a glance is heard, not circled."
+  },
+  "no1-nor-setninger": {
+   "1:read-and-follow": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
+   "1:read-and-follow#les-og-gjor-to-steg": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
+   "1:unscramble-sentence": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
+   "K:place-words#pa-under-ved-siden-av-les": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
+   "K:read-decodable-text": "[no-units-1] Reading aloud with flow is heard, not circled."
+  },
+  "no1-nor-fortellinger": {
+   "1:repeated-reading": "[no-units-1] Fluency is heard, not circled.",
+   "1:retell-and-lesson": "[no-units-1] What a fable teaches has more than one good answer; it is talked about.",
+   "1:characters-and-setting-in-a-play": "[no-units-1] Reading a part aloud is heard, not circled.",
+   "K:read-picture-book": "[no-units-1] Reading a book aloud and talking about it is heard, not circled."
+  },
+  "no1-nor-skrive": {
+   "1:write-about-myself": "[no-units-1] A text of the child: no key; it is judged with the points in the unit text.",
+   "1:story-writing": "[no-units-1] A text of the child: no key; it is judged with the points in the unit text.",
+   "1:keyboard-writing": "[no-units-1] Finding the keys is seen at the keyboard."
+  },
+  "no1-nor-fakta": {
+   "1:fix-up-strategies": "[no-units-1] What a child does when a word stops it is seen while it reads.",
+   "1:all-about-a-topic": "[no-units-1] A text of the child: no key; it is judged with the points in the unit text.",
+   "1:writing-tells-something": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most."
+  },
+  "no1-nor-ordene": {
+   "1:synonyms": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
+   "1:shades-of-meaning": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most."
+  }
+ },
+ "noCheck": {
+  "no1-nor-snakke-lytte": "[no-units-1] These are the first weeks of school, and what the unit teaches (taking turns, showing and telling, following and asking for a spoken message, giving a reason) is seen and heard while the children do it; a paper card would ask something else. The unit text says what to watch.",
+  "no1-nor-handskrift": "[no-units-1] What this unit teaches is a gesture: where a letter starts, which way the pencil goes, how it sits on the line. It is seen while the hand writes, not on a finished word; the unit text says what to watch, letter group by letter group."
+ },
+ "onlyHtmlLesson": {
+  "G1-710@1:letter-sound-intro": "data-nu=\"s-l\"",
+  "K-328@K:beginning-sounds#hvilken-lyd-begynner-ordet-med": "data-nu=\"lyd\"",
+  "K-732@K:segment-phonemes#trekk-lydene-sammen-sol-ris-og": "data-nu=\"trekk\"",
+  "G1-713@K:word-picture-match#les-de-forste-ordene": "data-nu=\"les\"",
+  "G1-714@1:letter-sound-intro#a-t-og-n": "data-nu=\"a-t-n\"",
+  "G1-715@1:blends-start": "data-nu=\"to\"",
+  "K-732@K:cvc-build": "data-nu=\"bygg\"",
+  "G1-719@1:letter-sound-intro#u-f-og-k": "data-nu=\"setning\"",
+  "G1-309@1:rhyming": "data-nu=\"rim\"",
+  "G1-305@1:syllables-split": "data-nu=\"klapp\"",
+  "G1-326@1:syllables-split#stavelsen-som-mangler": "data-nu=\"mangler\"",
+  "G1-312@1:phoneme-boxes": "data-nu=\"stripe\"",
+  "G1-726@K:letter-identification#b-d-og-p-lette-a": "data-nu=\"b-d-p\"",
+  "G1-330@1:word-families-syllable-reading": "data-nu=\"lydrett\"",
+  "G1-724@1:letter-sound-intro#h-j-og-p": "data-nu=\"setning\"",
+  "K-223@K:alphabet-order": "data-nu=\"alfabet\"",
+  "G1-734@1:characters-setting-events": "data-nu=\"hvem\"",
+  "G1-735@1:story-sequencing": "data-nu=\"forst-sist\"",
+  "G1-733@1:book-talk": "data-nu=\"tittel\"",
+  "G1-805@1:listen-to-nynorsk": "data-nu=\"nynorsk\"",
+  "G1-729@1:long-or-short-vowel": "data-nu=\"lengde\"",
+  "G1-806@1:first-double-consonants": "data-nu=\"dobbel\"",
+  "G1-702@1:letter-sound-intro#ei-oy-og-au-to-vokaler": "data-nu=\"ei-oy-au\"",
+  "G1-706@1:letter-sound-intro#ng-og-nk-seng-og-benk": "data-nu=\"ng-nk\"",
+  "K-225@K:word-picture-match#koble-ord-og-bilde": "data-nu=\"koble\"",
+  "G1-331@1:word-families-syllable-reading#les-ord-i-deler": "data-nu=\"deler\"",
+  "G1-301@1:spell-picture-words": "data-nu=\"ruter\"",
+  "G1-723@1:spell-picture-words#diktat-skriv-ordene-du-horer": "data-nu=\"diktat\"",
+  "G1-718@K:capital-letter": "data-nu=\"stor\"",
+  "G1-341@1:read-and-follow#stemmer-det-les-og-svar": "data-nu=\"sant\"",
+  "G1-350@1:cloze": "data-nu=\"mangler\"",
+  "G1-353@1:question-words": "data-nu=\"sporreord\"",
+  "G1-400@1:story-sequencing#hva-skjer-etterpa": "data-nu=\"etterpa\"",
+  "G1-401@1:story-sequencing#begynnelse-midt-og-slutt": "data-nu=\"forst-sist\"",
+  "G1-739@1:story-key-details": "data-nu=\"svar\"",
+  "G1-582@1:feeling-and-sense-words": "data-nu=\"folelse\"",
+  "G1-730@K:spaces-between-words": "data-nu=\"mellomrom\"",
+  "G1-708@1:write-a-sentence": "data-nu=\"bilde\"",
+  "G1-741@1:list-and-note": "data-nu=\"lapp\"",
+  "G1-742@1:revise-and-edit-checklist": "data-nu=\"rett\"",
+  "G1-744@1:story-or-fact-text": "data-nu=\"slag\"",
+  "G1-745@1:info-text-key-details": "data-nu=\"svar\"",
+  "G1-746@1:text-features": "data-nu=\"overskrift\"",
+  "G1-749@1:read-picture-instructions": "data-nu=\"steg\"",
+  "G1-307@1:opposites": "data-nu=\"motsatt\"",
+  "G2-651@1:words-by-category": "data-nu=\"felles\"",
+  "K-302@K:singular-plural": "data-nu=\"flere\"",
+  "K-288@K:articles": "data-nu=\"en-et\""
+ },
+ "instructionLesson": {
+  "G1-710@1:letter-sound-intro": "Si ordet til hvert bilde. Hvilket ord begynner med lyden til bokstaven i ruta? Sett ring rundt bildet.",
+  "K-328@K:beginning-sounds#hvilken-lyd-begynner-ordet-med": "Si ordet til bildet. Hvilken lyd hører du først? Sett ring rundt bokstaven.",
+  "K-732@K:segment-phonemes#trekk-lydene-sammen-sol-ris-og": "Si lydene i rutene, og trekk dem sammen til et ord. Sett ring rundt bildet eller ordet som passer.",
+  "G1-713@K:word-picture-match#les-de-forste-ordene": "Læreren sier et ord. Les ordene i raden, og sett ring rundt ordet du hørte.",
+  "G1-714@1:letter-sound-intro#a-t-og-n": "Si ordet til bildet. Hvilken lyd hører du først? Sett ring rundt bokstaven.",
+  "G1-715@1:blends-start": "Si ordet sakte. Hvilke to bokstaver begynner ordet med? Sett ring rundt dem.",
+  "K-732@K:cvc-build": "Bokstavene i ordet ligger hulter til bulter. Se på bildet, og skriv ordet riktig.",
+  "G1-719@1:letter-sound-intro#u-f-og-k": "Les setningen. Sett ring rundt bildet som passer.",
+  "G1-309@1:rhyming": "Si ordet til det øverste bildet. Hvilket ord under rimer på det? Sett ring rundt bildet.",
+  "G1-305@1:syllables-split": "Si ordet, og klapp stavelsene. Sett ring rundt ruta med like mange prikker som klapp.",
+  "G1-326@1:syllables-split#stavelsen-som-mangler": "Si ordet til bildet. Hvilken stavelse mangler? Sett ring rundt den.",
+  "G1-312@1:phoneme-boxes": "Si ordet lyd for lyd. Sett ring rundt stripa med like mange ruter som lyder.",
+  "G1-726@K:letter-identification#b-d-og-p-lette-a": "Si ordet til bildet. Begynner det med b, d eller p? Sett ring rundt bokstaven.",
+  "G1-330@1:word-families-syllable-reading": "Se på bildet, og les ordene. Sett ring rundt ordet som passer.",
+  "G1-724@1:letter-sound-intro#h-j-og-p": "Les setningen. Sett ring rundt bildet som passer.",
+  "K-223@K:alphabet-order": "Si alfabetet. Hvilken bokstav mangler i den tomme ruta? Sett ring rundt den.",
+  "G1-734@1:characters-setting-events": "Lytt til den lille fortellingen og spørsmålet. Sett ring rundt bildet som svarer.",
+  "G1-735@1:story-sequencing": "Lytt etter rekkefølgen: først, så og til slutt. Sett ring rundt bildet som svarer på spørsmålet.",
+  "G1-733@1:book-talk": "Lytt til tittelen på en bok. Hva tror du boka handler om? Sett ring rundt bildet som passer best.",
+  "G1-805@1:listen-to-nynorsk": "Nå kommer det gåter på nynorsk. Lytt, og sett ring rundt svaret.",
+  "G1-729@1:long-or-short-vowel": "Si ordet til hvert bilde. Hvilket ord har lang vokal? Sett ring rundt bildet.",
+  "G1-806@1:first-double-consonants": "Si ordet til bildet. Skal det være én eller to like bokstaver? Sett ring rundt det som mangler.",
+  "G1-702@1:letter-sound-intro#ei-oy-og-au-to-vokaler": "Si ordet til bildet. Hva mangler: ei, øy eller au? Sett ring rundt det.",
+  "G1-706@1:letter-sound-intro#ng-og-nk-seng-og-benk": "Si ordet til bildet. Hva mangler: ng, nk eller n? Sett ring rundt det.",
+  "K-225@K:word-picture-match#koble-ord-og-bilde": "Les ordet. Sett ring rundt bildet som passer.",
+  "G1-331@1:word-families-syllable-reading#les-ord-i-deler": "Les delene, og sett dem sammen til et ord. Sett ring rundt bildet som passer.",
+  "G1-301@1:spell-picture-words": "Si ordet til bildet lyd for lyd. Skriv én bokstav i hver rute.",
+  "G1-723@1:spell-picture-words#diktat-skriv-ordene-du-horer": "Lytt til ordet. Si det lyd for lyd, og skriv det.",
+  "G1-718@K:capital-letter": "Hvilken setning har både stor bokstav først og punktum til slutt? Sett ring rundt den.",
+  "G1-341@1:read-and-follow#stemmer-det-les-og-svar": "Se på bildene, og les setningen. Er den sann eller usann? Sett ring rundt ordet.",
+  "G1-350@1:cloze": "Les setningen. Hvilket ord passer på den tomme plassen? Sett ring rundt det.",
+  "G1-353@1:question-words": "Les spørsmålet og svaret. Hvilket ord begynner spørsmålet med? Sett ring rundt det.",
+  "G1-400@1:story-sequencing#hva-skjer-etterpa": "Les fortellingen. Hva skjer rett etterpå? Sett ring rundt setningen.",
+  "G1-401@1:story-sequencing#begynnelse-midt-og-slutt": "Tre setninger fra en fortelling står hulter til bulter. Les spørsmålet, og sett ring rundt den riktige setningen.",
+  "G1-739@1:story-key-details": "Les fortellingen og spørsmålet. Sett ring rundt svaret.",
+  "G1-582@1:feeling-and-sense-words": "Les fortellingen. Hvordan har barnet det? Sett ring rundt ordet som passer.",
+  "G1-730@K:spaces-between-words": "Hvilken setning har mellomrom på de riktige stedene? Sett ring rundt den.",
+  "G1-708@1:write-a-sentence": "Se på de to bildene. Sett ring rundt setningen som passer til begge.",
+  "G1-741@1:list-and-note": "Les lappen og spørsmålet. Sett ring rundt navnet.",
+  "G1-742@1:revise-and-edit-checklist": "Les setningen. Den mangler stor bokstav eller punktum. Skriv den riktig.",
+  "G1-744@1:story-or-fact-text": "Les teksten. Er det en fortelling, eller er det fakta? Sett ring rundt ordet.",
+  "G1-745@1:info-text-key-details": "Les teksten og spørsmålet. Sett ring rundt svaret.",
+  "G1-746@1:text-features": "Les teksten. Hvilken overskrift passer? Sett ring rundt den.",
+  "G1-749@1:read-picture-instructions": "Tre steg i en oppskrift står hulter til bulter. Les spørsmålet, og sett ring rundt det riktige steget.",
+  "G1-307@1:opposites": "Les ordet i ruta. Sett ring rundt ordet som betyr det motsatte.",
+  "G2-651@1:words-by-category": "Hva kan vi kalle alle tre med ett ord? Sett ring rundt fellesordet.",
+  "K-302@K:singular-plural": "Se hvor mange det er. Sett ring rundt ordet som passer.",
+  "K-288@K:articles": "Les ordet i ruta: en eller et. Si så ordene til bildene. Hvilket ord passer sammen med det i ruta? Sett ring rundt bildet."
+ },
+ "seeds": {
+  "G1-710": 1,
+  "K-328": 1,
+  "K-732": 1,
+  "G1-713": 1,
+  "G1-714": 1,
+  "G1-715": 1,
+  "G1-719": 1,
+  "G1-309": 1,
+  "G1-305": 1,
+  "G1-326": 1,
+  "G1-312": 1,
+  "G1-726": 1,
+  "G1-330": 1,
+  "G1-724": 1,
+  "K-223": 1,
+  "G1-734": 1,
+  "G1-735": 1,
+  "G1-733": 1,
+  "G1-805": 1,
+  "G1-729": 1,
+  "G1-806": 1,
+  "G1-702": 1,
+  "G1-706": 1,
+  "K-225": 1,
+  "G1-331": 1,
+  "G1-301": 1,
+  "G1-723": 1,
+  "G1-718": 1,
+  "G1-341": 1,
+  "G1-350": 1,
+  "G1-353": 1,
+  "G1-400": 1,
+  "G1-401": 1,
+  "G1-739": 1,
+  "G1-582": 1,
+  "G1-730": 1,
+  "G1-708": 1,
+  "G1-741": 1,
+  "G1-742": 1,
+  "G1-744": 1,
+  "G1-745": 1,
+  "G1-746": 1,
+  "G1-749": 1,
+  "G1-307": 1,
+  "G2-651": 1,
+  "K-302": 1,
+  "K-288": 1
+ },
+ "kindOnly": {
+  "G1-710": "nk",
+  "K-328": "nk",
+  "K-732": "nk",
+  "G1-713": "nk",
+  "G1-714": "nk",
+  "G1-715": "nk",
+  "G1-719": "nk",
+  "G1-309": "nk",
+  "G1-305": "nk",
+  "G1-326": "nk",
+  "G1-312": "nk",
+  "G1-726": "nk",
+  "G1-330": "nk",
+  "G1-724": "nk",
+  "K-223": "nk",
+  "G1-734": "nk",
+  "G1-735": "nk",
+  "G1-733": "nk",
+  "G1-805": "nk",
+  "G1-729": "nk",
+  "G1-806": "nk",
+  "G1-702": "nk",
+  "G1-706": "nk",
+  "K-225": "nk",
+  "G1-331": "nk",
+  "G1-301": "nk",
+  "G1-723": "nk",
+  "G1-718": "nk",
+  "G1-341": "nk",
+  "G1-350": "nk",
+  "G1-353": "nk",
+  "G1-400": "nk",
+  "G1-401": "nk",
+  "G1-739": "nk",
+  "G1-582": "nk",
+  "G1-730": "nk",
+  "G1-708": "nk",
+  "G1-741": "nk",
+  "G1-742": "nk",
+  "G1-744": "nk",
+  "G1-745": "nk",
+  "G1-746": "nk",
+  "G1-749": "nk",
+  "G1-307": "nk",
+  "G2-651": "nk",
+  "K-302": "nk",
+  "K-288": "nk"
+ },
+ "take": {
+  "G1-710": 2,
+  "K-328": 2,
+  "K-732": 2,
+  "G1-713": 2,
+  "G1-714": 3,
+  "G1-715": 2,
+  "G1-719": 2,
+  "G1-309": 2,
+  "G1-305": 3,
+  "G1-326": 2,
+  "G1-312": 3,
+  "G1-726": 3,
+  "G1-330": 2,
+  "G1-724": 2,
+  "K-223": 2,
+  "G1-734": 2,
+  "G1-735": 2,
+  "G1-733": 2,
+  "G1-805": 2,
+  "G1-729": 2,
+  "G1-806": 2,
+  "G1-702": 3,
+  "G1-706": 3,
+  "K-225": 2,
+  "G1-331": 2,
+  "G1-301": 2,
+  "G1-723": 2,
+  "G1-718": 2,
+  "G1-341": 2,
+  "G1-350": 2,
+  "G1-353": 3,
+  "G1-400": 2,
+  "G1-401": 2,
+  "G1-739": 2,
+  "G1-582": 2,
+  "G1-730": 2,
+  "G1-708": 2,
+  "G1-741": 2,
+  "G1-742": 2,
+  "G1-744": 2,
+  "G1-745": 2,
+  "G1-746": 2,
+  "G1-749": 2,
+  "G1-307": 2,
+  "G2-651": 2,
+  "K-302": 3,
+  "K-288": 2
+ },
+ "mixKinds": [
+  "G1-710",
+  "K-328",
+  "K-732",
+  "G1-713",
+  "G1-714",
+  "G1-715",
+  "G1-305",
+  "G1-326",
+  "G1-312",
+  "G1-726",
+  "G1-330",
+  "K-223",
+  "G1-735",
+  "G1-806",
+  "G1-702",
+  "G1-706",
+  "G1-331",
+  "G1-301",
+  "G1-723",
+  "G1-341",
+  "G1-353",
+  "G1-401",
+  "G1-739",
+  "G1-741",
+  "G1-742",
+  "G1-744",
+  "G1-749",
+  "K-302",
+  "K-288"
+ ],
+ "shapesOk": [
+  "G1-710",
+  "K-328",
+  "K-732",
+  "G1-713",
+  "G1-714",
+  "G1-715",
+  "G1-719",
+  "G1-309",
+  "G1-305",
+  "G1-326",
+  "G1-312",
+  "G1-726",
+  "G1-724",
+  "G1-330",
+  "K-223",
+  "G1-734",
+  "G1-735",
+  "G1-733",
+  "G1-805",
+  "G1-729",
+  "G1-806",
+  "G1-702",
+  "G1-706",
+  "K-225",
+  "G1-301",
+  "G1-331",
+  "G1-723",
+  "G1-718",
+  "G1-341",
+  "G1-350",
+  "G1-353",
+  "G1-400",
+  "G1-401",
+  "G1-739",
+  "G1-582",
+  "G1-730",
+  "G1-708",
+  "G1-742",
+  "G1-741",
+  "G1-744",
+  "G1-745",
+  "G1-746",
+  "G1-749",
+  "G1-307",
+  "G2-651",
+  "K-302",
+  "K-288"
+ ],
+ "listenMark": "^(no1-nor-|year-1-literacy|placement-blending-decoding)",
+ "otherKinds": "^(no1-nor-|year-1-literacy|placement-blending-decoding)",
+ "otherOrder": "^(no1-nor-|year-1-literacy|placement-blending-decoding)",
+ "balancePages": "^(no1-nor-|year-1-literacy|placement-blending-decoding)",
+ "kindOrder": {
+  "no1-nor-rim-stavelser|G1-305": {
+   "A": [
+    "k2",
+    "k3",
+    "k1"
+   ],
+   "B": [
+    "k3",
+    "k1",
+    "k2"
+   ]
+  },
+  "no1-nor-rim-stavelser|G1-312": {
+   "A": [
+    "k3",
+    "k4",
+    "k2"
+   ],
+   "B": [
+    "k4",
+    "k2",
+    "k3"
+   ]
+  },
+  "year-1-literacy-beginning|G1-305": {
+   "A": [
+    "k2",
+    "k3",
+    "k1"
+   ],
+   "B": [
+    "k3",
+    "k1",
+    "k2"
+   ]
+  },
+  "year-1-literacy-beginning|G1-312": {
+   "A": [
+    "k2",
+    "k3"
+   ],
+   "B": [
+    "k3",
+    "k2"
+   ]
+  },
+  "year-1-literacy-middle|G1-305": {
+   "A": [
+    "k1",
+    "k3",
+    "k2"
+   ],
+   "B": [
+    "k2",
+    "k1",
+    "k3"
+   ]
+  },
+  "year-1-literacy-end|G1-305": {
+   "A": [
+    "k3",
+    "k2",
+    "k1"
+   ],
+   "B": [
+    "k1",
+    "k3",
+    "k2"
+   ]
+  }
+ },
+ "checks": {
+  "year-1-literacy-beginning": {
+   "onlyHtmlLesson": {
+    "G1-710@1:letter-sound-intro": "data-nu=\"lytt\"",
+    "G1-312@1:phoneme-boxes": "data-nu=\"lett\""
+   },
+   "takeYear": {
+    "G1-312": 2
+   },
+   "instructionLesson": {
+    "G1-710@1:letter-sound-intro": "Læreren sier en lyd. Si ordet til hvert bilde. Hvilket ord begynner med lyden? Sett ring rundt bildet."
+   },
+   "keyNote": {
+    "G1-710": "Bokstavene er ikke lært i august. Si lyden høyt til alle, sss og lll, ikke navnet på bokstaven. Svaret viser om barnet hører den første lyden, ikke om det kjenner bokstaven.",
+    "G1-312": "Tell lydene barnet sier. Ingen bokstaver trengs: Barnet kan løfte en finger for hver lyd."
+   }
+  },
+  "year-1-literacy-middle": {
+   "onlyHtmlLesson": {
+    "G1-714@1:letter-sound-intro#a-t-og-n": "data-nu=\"a-t-n\" data-lcs-nk=\"[at]\""
+   },
+   "takeYear": {
+    "G1-714": 2
+   }
+  },
+  "placement-blending-decoding": {
+   "kindOnly": {
+    "G1-706": "*"
+   },
+   "instructionLesson": {
+    "G1-706@1:letter-sound-intro#ng-og-nk-seng-og-benk": "Si ordet til bildet. Hva mangler: ng, nk eller k? Sett ring rundt det."
+   },
+   "onlyHtmlLesson": {
+    "G1-706@1:letter-sound-intro#ng-og-nk-seng-og-benk": "data-nu=\"ng-nk-steg\""
+   }
+  }
+ },
+ "spreadPos": [
+  "G1-710",
+  "K-328",
+  "K-732",
+  "G1-713",
+  "G1-714",
+  "G1-715",
+  "G1-719",
+  "G1-309",
+  "G1-305",
+  "G1-326",
+  "G1-312",
+  "G1-726",
+  "G1-724",
+  "G1-330",
+  "K-223",
+  "G1-734",
+  "G1-735",
+  "G1-733",
+  "G1-805",
+  "G1-729",
+  "G1-806",
+  "G1-702",
+  "G1-706",
+  "K-225",
+  "G1-301",
+  "G1-331",
+  "G1-723",
+  "G1-718",
+  "G1-341",
+  "G1-350",
+  "G1-353",
+  "G1-400",
+  "G1-401",
+  "G1-739",
+  "G1-582",
+  "G1-730",
+  "G1-708",
+  "G1-742",
+  "G1-741",
+  "G1-744",
+  "G1-745",
+  "G1-746",
+  "G1-749",
+  "G1-307",
+  "G2-651",
+  "K-302",
+  "K-288"
+ ],
+ "sharesOk": [
+  "G1-734",
+  "G1-735",
+  "G1-733",
+  "G1-805",
+  "K-732",
+  "G1-713"
+ ],
+ "keyNote": {
+  "G1-710": "Kjenner ikke barnet bokstaven, sier du lyden høyt: sss eller lll. Skriv en liten merknad på arket. Da viser svaret at barnet hører lyden, men ikke om det kjenner bokstaven.",
+  "G1-305": "Tell klappene i barnets egen uttale. På noen dialekter har kake og lampe bare én stavelse, og da er det riktig svar.",
+  "G1-312": "Tell lydene barnet sier, ikke bokstavene: Egg skrives med tre bokstaver, men har to lyder.",
+  "G1-742": "Setningen er riktig når den store bokstaven og punktumet er på plass og det er mellomrom mellom ordene. En skrivefeil inne i et ord teller ikke her.",
+  "G1-729": "Si ordene slik dere pleier å si dem. Lengden kan være ulik i dialektene; godta svaret som passer til måten eleven sier ordet på."
+ }
+}

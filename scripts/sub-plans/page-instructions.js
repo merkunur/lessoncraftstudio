@@ -24,7 +24,7 @@ const out = {}, bad = [];
 for (const b of plan) {
   const f = path.join(REPO, 'out', 'sub-plans', 'thumbs', 'text', textName(loc, b.core) + '.txt');
   if (out[b.core] || !fs.existsSync(f)) continue;
-  const own = flat(strings[b.type].instruction), text = flat(fs.readFileSync(f, 'utf8')).replace(/ Made with .*$/, '');
+  const own = flat(strings[b.type].instruction), text = flat(fs.readFileSync(f, 'utf8')).replace(/ (?:Made with|Créé avec) .*$/, '');
   if (text.includes(own)) continue;
   // the sentences after the name and date lines, or after the title: from a capital to the last full stop before the first exercise
   let best = null;

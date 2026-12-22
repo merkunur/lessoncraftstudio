@@ -32,7 +32,7 @@ module.exports = {
       },
     },
     'K:combine-groups': T('«Her er det to grupper. Hvor mange er det når vi legger dem sammen? Tell alle, og skriv tallet i ruta.»',
-      'Hold opp to fingre på den ene handa og tre på den andre. Før hendene sammen og tell: «En, to, tre, fire, fem.» Gjør første oppgave på samme måte: Pek på bildene mens dere teller.',
+      'Hold opp to fingre på den ene hånda og tre på den andre. Før hendene sammen og tell: «En, to, tre, fire, fem.» Gjør første oppgave på samme måte: Pek på bildene mens dere teller.',
       'Be barnet røre ved hvert bilde: først hele den ene gruppa, så videre i den andre uten å begynne på 1 igjen. Klosser ved siden av arket er god hjelp.'),
     'K:compare-groups': {
       ...T('«Se på de to gruppene. Hvor er det FLEST? Sett ring rundt den gruppa.»',
@@ -93,7 +93,7 @@ module.exports = {
     },
     'K:count-on': T('«Oppi esken er det gjemt noen. Tallet på esken sier hvor mange. Begynn på det tallet, og tell videre med bildene ved siden av. Skriv hvor mange det er til sammen.»',
       'Legg tre klosser i en boks, lukk den og legg to ved siden av. «Tre i boksen … fire, fem.» Vi teller altså ikke de i boksen på nytt. Ta så den øverste i fellesskap.',
-      'Be barnet legge handa på esken, si tallet høyt og så peke på ett og ett bilde mens det teller videre. Begynner det på 1 igjen, minner du om tallet på esken.'),
+      'Be barnet legge hånda på esken, si tallet høyt og så peke på ett og ett bilde mens det teller videre. Begynner det på 1 igjen, minner du om tallet på esken.'),
     'K:count-out-n': {
       ...T('«Foran hver rad står et tall. Fargelegg nøyaktig så mange bilder, verken flere eller færre. Resten skal være hvite.»',
           'Les tallet foran første rad sammen. Pek på ett og ett bilde mens dere teller, og stopp når dere er kommet til tallet: «Så mange fargelegger vi.» Så gjør alle det.',
@@ -128,7 +128,7 @@ module.exports = {
       'Les navnet over hver rute høyt; barna leser ikke selv. Spør: «Hvor mange sider har den første figuren?» Tegn prikker på tavla. Vis hvordan du velger hjørnene først og trekker rette streker mellom dem.',
       'Barnet kan sette en liten ring rundt prikkene som skal være hjørner, og så trekke strekene med linjal. I et kvadrat er alle sidene like lange: Tell mellomrommene mellom prikkene.'),
     'K:heavy-light': T('«Tenk på hvordan det er på ordentlig. Hva er tungt å løfte, og hva er lett? Hør godt etter hva du skal finne på arket ditt, og sett ring rundt det i hver rute.»',
-      'La et barn holde ei bok i den ene handa og en blyant i den andre. «Hvilken er tyngst? Hvordan kjenner du det?» Les så oppgaven på arket høyt: Skal dere finne den tyngste eller den letteste? Gjør første rute sammen.',
+      'La et barn holde ei bok i den ene hånda og en blyant i den andre. «Hvilken er tyngst? Hvordan kjenner du det?» Les så oppgaven på arket høyt: Skal dere finne den tyngste eller den letteste? Gjør første rute sammen.',
       'Spør: «Hvilken kunne du ha løftet? Hvilken er for tung?» Fortell at bildene er like store på arket, så her må vi tenke på hvordan det er i virkeligheten.'),
     'K:matrix-logic': T('«I hver rad er alle bildene like. I én rad mangler det et bilde. Hva passer i den tomme ruta? Sett ring rundt det til høyre.»',
       'Si navnet på hvert bilde i den øverste raden sammen. Gjør det samme med raden der spørsmålstegnet står. Spør: «Hva mangler her?» Let så blant bildene til høyre.',
@@ -211,7 +211,7 @@ module.exports = {
     },
     'K:position-words': {
       ...T('«Midt på arket går det en strek. På den ene siden er det venstre, og på den andre er det høyre. Sett ring rundt alt på VENSTRE side.»',
-          'Stå med ryggen til barna, og la alle løfte venstre hand. Legg så den handa på arket, til venstre for streken. Finn det første bildet sammen.',
+          'Stå med ryggen til barna, og la alle løfte venstre hand. Legg så den hånda på arket, til venstre for streken. Finn det første bildet sammen.',
           'Sett et lite kryss øverst på venstre side av arket. Alt på den siden får ring. Den andre siden skal være som den er.'),
       byType: {
         'K-066': T('«Arket er delt i tre rader: øverst, i midten og nederst. Sett ring rundt alt i den MIDTERSTE raden.»',
@@ -219,7 +219,7 @@ module.exports = {
           'Dekk til den øverste og den nederste raden med hvert sitt papir. Det som er synlig nå, er i midten.'),
         'K-064': T('«I hver rute er det en eske med tre bilder rundt. Under står det et sted: PÅ, UNDER eller VED SIDEN AV esken. Sett ring rundt bildet som er der.»',
           'Legg en blyant på en boks, så under og så ved siden av. Barna sier hvor den er. Les så ordet i den første ruta høyt, og finn bildet sammen.',
-          'Les ordet en gang til, og la barnet vise med handa hvor det er. Barnet trenger ikke lese ordet selv.'),
+          'Les ordet en gang til, og la barnet vise med hånda hvor det er. Barnet trenger ikke lese ordet selv.'),
         'K-067': T('«Midt på arket er det en stor figur. Noen bilder er inni den, og noen er utenfor. Sett ring rundt alt som er INNI.»',
           'Legg et tau i ring på gulvet. La ett barn stå inni og ett utenfor. Se så på arket sammen: «Hva er inni?»',
           'Be barnet følge kanten på den store figuren med fingeren. Spør så om ett og ett bilde: «Er det inni eller utenfor?»'),
@@ -238,7 +238,7 @@ module.exports = {
           'Følg kanten på den første figuren med fingeren: Er den rund, eller har den hjørner? Så ser barnet etter den som ikke er sånn.'),
         'K-058': T('«Hvert bilde har en tvilling et annet sted på arket. Finn to som er helt like, og trekk en strek mellom dem.»',
           'Pek på det første bildet, og spør hva det er. Let sammen etter et som er helt likt. Vis hvordan streken går fra det ene til det andre.',
-          'Barnet kan legge en finger på ett bilde og lete rad for rad med den andre handa. De som har fått en strek, er ferdige.'),
+          'Barnet kan legge en finger på ett bilde og lete rad for rad med den andre hånda. De som har fått en strek, er ferdige.'),
         'K-062': T('«På arket er det mange forskjellige bilder, men to er helt like: tvillinger. Finn dem, og sett ring rundt begge.»',
           'Legg fram fem ting fra klasserommet der to er helt like. «Hvilke to er tvillinger?» Si så sammen hva dere ser i den øverste raden på arket.',
           'Be barnet velge ett bilde og sammenligne det med alle de andre. Finner det ingen tvilling, setter det en liten strek på bildet og tar det neste.'),
@@ -250,7 +250,7 @@ module.exports = {
           'Spør om fargen og om én ting barnet legger merke til. Så stryker barnet det til høyre som det helt sikkert ikke kan være.'),
       byType: {
         'K-057': T('«Hver ting har mistet skyggen sin. Se godt på formen, og trekk en strek fra bildet til riktig skygge.»',
-          'Hold handa foran en lampe eller mot vinduet, så barna ser formen av den. Fortell at en skygge ikke har farger, bare form. Finn skyggen til det første bildet sammen.',
+          'Hold hånda foran en lampe eller mot vinduet, så barna ser formen av den. Fortell at en skygge ikke har farger, bare form. Finn skyggen til det første bildet sammen.',
           'La barnet følge kanten av bildet med fingeren og lete etter noe spesielt: noe som stikker ut, er spisst eller er rundt. Har skyggen det også?'),
       },
     },
@@ -271,7 +271,7 @@ module.exports = {
       byType: {
         'K-399': T('«I det nederste bildet er tre ting borte. Se godt på det øverste først. Let så etter de tomme stedene nederst, sett ring rundt dem, og kryss av.»',
           'Si sammen hva dere ser i det øverste bildet. Let så i det nederste: «Er denne der fortsatt?» Sett ring rundt det første tomme stedet sammen, og kryss av.',
-          'La barnet peke på én ting i det øverste bildet og på samme sted i det nederste med den andre handa. Er det ingenting der, er den borte.'),
+          'La barnet peke på én ting i det øverste bildet og på samme sted i det nederste med den andre hånda. Er det ingenting der, er den borte.'),
         'K-400': T('«I hver rad er det to små bilder som ligner. I bildet til høyre er én ting annerledes. Sett ring rundt den, og kryss av i ruta.»',
           'Legg en finger på det venstre bildet og en på samme sted i det høyre. «Er det likt?» Flytt fingrene sammen til dere finner forskjellen i første rad.',
           'Dekk til de andre radene. La barnet se på ett hjørne om gangen, først i bildet til venstre og så i bildet til høyre.'),

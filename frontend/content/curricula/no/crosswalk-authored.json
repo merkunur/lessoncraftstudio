@@ -2240,10 +2240,10 @@
     },
     {
      "id": "KM14147",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Spelling a pictured word is 'trekke bokstavlyder sammen til ord under ... skriving', written by hand.",
+   "why": "Spelling a pictured word is 'trekke bokstavlyder sammen til ord under ... skriving', written by hand. KM14147 (writes texts by hand and on a keyboard) only prepared: the child writes single words here (review of the lessons 2026-12-22).",
    "review": "author-all"
   },
   "1:syllables-split": {
@@ -3951,10 +3951,10 @@
     },
     {
      "id": "KM14146",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Hears whether the vowel is short or long and how that makes another word (tak, takk).",
+   "why": "Hears whether the vowel is short or long and how that makes another word (tak, takk). KM14146 only prepared: the child listens for the length, it does not blend sounds into a word (review 2026-12-22).",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:short-or-long-vowel": {
@@ -4069,14 +4069,14 @@
    "rows": [
     {
      "id": "KM14146",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "KM14140",
      "rel": "prepares"
     }
    ],
-   "why": "Sounds out the regular part of a frequent word, marks the part to remember and reads and writes it.",
+   "why": "Sounds out the regular part of a frequent word, marks the part to remember and reads and writes it. KM14146 only prepared: a word learned by heart is not sounded out (review 2026-12-22).",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:closed-open-syllables": {
@@ -4259,10 +4259,10 @@
     },
     {
      "id": "KM14147",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Sees the spaces between words, counts the words and writes a sentence with a space between them; taught in the first grade.",
+   "why": "Sees the spaces between words, counts the words and writes a sentence with a space between them; taught in the first grade. KM14147 only prepared: one sentence with spaces is not yet a text of the child (review 2026-12-22).",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:opinion-and-reasons": {
@@ -14763,6 +14763,76 @@
   "K:what-is-in-the-wrong-place": {
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
    "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:make-a-list": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
+   "review": "crosswalk-new-5 2026-12-22"
+  },
+  "K:finish-the-rhyme": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
+   "review": "crosswalk-new-5 2026-12-22"
+  },
+  "K:make-the-sounds": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
+   "review": "crosswalk-new-5 2026-12-22"
+  },
+  "K:decorate-a-word": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
+   "review": "crosswalk-new-5 2026-12-22"
+  },
+  "K:feel-with-a-character": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
+   "review": "crosswalk-new-5 2026-12-22"
+  },
+  "K:real-or-made-up": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
+   "review": "crosswalk-new-5 2026-12-22"
+  },
+  "K:listen-to-an-explanation": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
+   "review": "crosswalk-new-5 2026-12-22"
+  },
+  "K:opinions-i-hear": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
+   "review": "crosswalk-new-5 2026-12-22"
+  },
+  "K:look-back-on-a-talk": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
+   "review": "crosswalk-new-5 2026-12-22"
+  },
+  "K:why-we-talk": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
+   "review": "crosswalk-new-5 2026-12-22"
+  },
+  "K:stay-on-topic": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
+   "review": "crosswalk-new-5 2026-12-22"
+  },
+  "K:use-new-words-in-talk": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
+   "review": "crosswalk-new-5 2026-12-22"
+  },
+  "K:watch-your-listeners": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
+   "review": "crosswalk-new-5 2026-12-22"
+  },
+  "K:my-own-message": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
+   "review": "crosswalk-new-5 2026-12-22"
   }
  }
 }

@@ -3976,6 +3976,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:make-a-list": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:spoken-written-words": {
    "rows": [
     {
@@ -4025,12 +4029,20 @@
    ],
    "by": "authored"
   },
+  "K:finish-the-rhyme": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:same-or-different-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:say-close-sounds": {
    "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "by": "authored"
+  },
+  "K:make-the-sounds": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:how-many-words": {
@@ -4188,6 +4200,10 @@
    "none": "„Teekesselchen: ein Wort, zwei Bedeutungen“ is polysemy (Hahn/Wasserhahn); objective 1 is „untersuchen, welche sprachlichen Mittel genutzt werden, um bestimmte Wirkungen zu erreichen (z. B. Werbung, Spendenappelle, Geschichten)“. No effect of language is examined.",
    "by": "authored"
   },
+  "K:decorate-a-word": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:act-out-verbs": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4229,6 +4245,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "K:feel-with-a-character": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:story-who-where": {
@@ -4288,6 +4308,10 @@
    ],
    "by": "authored"
   },
+  "K:real-or-made-up": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:tale-characters": {
    "rows": [
     {
@@ -4330,7 +4354,19 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:listen-to-an-explanation": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:talk-rules": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:opinions-i-hear": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:look-back-on-a-talk": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4339,6 +4375,10 @@
    "by": "authored"
   },
   "K:keep-a-conversation-going": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:why-we-talk": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4365,6 +4405,10 @@
    "by": "authored"
   },
   "K:tell-an-experience": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:stay-on-topic": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4409,7 +4453,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:use-new-words-in-talk": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:speak-clearly": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:watch-your-listeners": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4736,6 +4788,10 @@
    "by": "authored"
   },
   "K:ways-to-send-a-message": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:my-own-message": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

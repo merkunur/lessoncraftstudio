@@ -773,8 +773,20 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:name-the-coins": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "JK.K.REK.14.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.14.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:pay-with-whole-euros": {
    "rows": [
@@ -1240,8 +1252,35 @@
    "by": "authored"
   },
   "K:compare-capacity": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "JK.K.REK.10.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.10.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.10.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.10.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.10.5",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:draw-shapes": {
    "rows": [
@@ -4298,6 +4337,10 @@
    ],
    "by": "authored"
   },
+  "K:make-a-list": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:spoken-written-words": {
    "rows": [
     {
@@ -4394,6 +4437,10 @@
    ],
    "by": "authored"
   },
+  "K:finish-the-rhyme": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:same-or-different-words": {
    "rows": [
     {
@@ -4437,6 +4484,10 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "K:make-the-sounds": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:how-many-words": {
@@ -4904,6 +4955,10 @@
    ],
    "by": "authored"
   },
+  "K:decorate-a-word": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:act-out-verbs": {
    "rows": [
     {
@@ -5018,6 +5073,10 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "K:feel-with-a-character": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:story-who-where": {
@@ -5183,6 +5242,10 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "K:real-or-made-up": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:tale-characters": {
@@ -5358,6 +5421,10 @@
    ],
    "by": "authored"
   },
+  "K:listen-to-an-explanation": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:talk-rules": {
    "rows": [
     {
@@ -5391,6 +5458,14 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "K:opinions-i-hear": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:look-back-on-a-talk": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:voice-that-fits": {
@@ -5451,6 +5526,10 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "K:why-we-talk": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:greet-ask-and-tell": {
@@ -5548,6 +5627,10 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "K:stay-on-topic": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:say-what-i-did": {
@@ -5697,6 +5780,10 @@
    ],
    "by": "authored"
   },
+  "K:use-new-words-in-talk": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:speak-clearly": {
    "rows": [
     {
@@ -5725,6 +5812,10 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "K:watch-your-listeners": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:pictures-and-words": {
@@ -6611,6 +6702,10 @@
    "by": "authored"
   },
   "K:ways-to-send-a-message": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:my-own-message": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

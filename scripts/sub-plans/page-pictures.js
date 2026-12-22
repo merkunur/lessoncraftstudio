@@ -27,7 +27,7 @@ for (const p of packs) for (const b of p.blocks) {
   if (pages[b.core]) continue;
   const f = path.join(T, b.core + '.json'), t = path.join(T, require('./text-file.js')(p.loc, b.core) + '.txt');
   if (!fs.existsSync(f) || !fs.existsSync(t)) { missing++; console.log('FAIL  no manifest or text for ' + b.core + ' (node scripts/sub-plans/fetch-pages.js --text --manifest)'); continue; }
-  const printed = fs.readFileSync(t, 'utf8').replace(/Made with LessonCraftStudio\.com/g, ' ');
+  const printed = fs.readFileSync(t, 'utf8').replace(/(?:Made with|Créé avec) LessonCraftStudio\.com/g, ' ');
   pages[b.core] = { pictures: (JSON.parse(fs.readFileSync(f, 'utf8')).vocabulary || []).slice().sort(), words: named(printed, p.loc).sort() };
 }
 const sorted = Object.fromEntries(Object.keys(pages).sort().map((k) => [k, pages[k]]));

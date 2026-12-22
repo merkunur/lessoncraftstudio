@@ -2,87 +2,6 @@
  "$comment": "1. trinn, Norsk: the Norwegian year authored 2026-12-21 from the Swedish, German and English pages. See docs/daily-teaching-system/year/YEAR-ADAPT.no.literacy.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Norwegian page yet waits for the sibling (sibling list there).",
  "units": [
   {
-   "id": "no1-nor-bokstaver-1",
-   "slug": "bokstavene-s-o-l-i-e-r-m-1-trinn",
-   "title": "Bokstavene s, o, l, i, e, r og m",
-   "grade": "1",
-   "subject": "literacy",
-   "metaTitle": "Bokstavinnlæring 1. trinn: s, o, l, i, e, r, m | Opplegg",
-   "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker med de sju første bokstavene, blyantgrep, trekke lyder sammen, de første ordene og hjerteordene og, en, er, jeg.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "1:letter-sound-intro",
-     "types": [
-      "G1-710"
-     ],
-     "title": "S, O, L og I",
-     "line": "KM14146 KM14147"
-    },
-    {
-     "point": "K:beginning-sounds",
-     "id": "hvilken-lyd-begynner-ordet-med",
-     "types": [
-      "K-221",
-      "K-328"
-     ],
-     "title": "Hvilken lyd begynner ordet med?",
-     "line": "KM14145"
-    },
-    {
-     "point": "1:sit-and-hold-the-pencil",
-     "types": [
-      "G1-964"
-     ],
-     "title": "Slik sitter jeg, og slik holder jeg blyanten",
-     "line": "KM14147"
-    },
-    {
-     "point": "1:handwriting-start-and-line",
-     "types": [
-      "G1-731"
-     ],
-     "title": "Håndskrift: begynn riktig og følg linja",
-     "line": "KM14147"
-    },
-    {
-     "point": "1:letter-sound-intro",
-     "id": "e-r-og-m",
-     "types": [
-      "G1-711"
-     ],
-     "title": "E, R og M",
-     "line": "KM14146 KM14147"
-    },
-    {
-     "point": "K:segment-phonemes",
-     "id": "trekk-lydene-sammen-sol-ris-og",
-     "types": [
-      "K-732"
-     ],
-     "title": "Trekk lydene sammen: sol, ris og mel",
-     "line": "KM14146 KM14145"
-    },
-    {
-     "point": "K:word-picture-match",
-     "id": "les-de-forste-ordene",
-     "types": [
-      "G1-713"
-     ],
-     "title": "Les de første ordene",
-     "line": "KM14146 KM14140"
-    },
-    {
-     "point": "1:tricky-words-said-was-of-could",
-     "types": [
-      "G1-712"
-     ],
-     "title": "Hjerteordene og, en, er og jeg",
-     "line": "KM14146 KM14140"
-    }
-   ]
-  },
-  {
    "id": "no1-nor-snakke-lytte",
    "slug": "samtale-og-lytting-1-trinn",
    "title": "Vi snakker sammen og lytter",
@@ -90,7 +9,7 @@
    "subject": "literacy",
    "metaTitle": "Muntlig norsk 1. trinn: Samtale og lytting | Opplegg",
    "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker der elevene venter på tur, forteller med planleggingskort, følger muntlige beskjeder og sier hva de mener og hvorfor.",
-   "weeks": 2,
+   "weeks": 3,
    "points": [
     {
      "point": "1:talk-rules",
@@ -143,6 +62,86 @@
    ]
   },
   {
+   "id": "no1-nor-bokstaver-1",
+   "slug": "bokstavene-s-o-l-i-e-r-m-1-trinn",
+   "title": "Bokstavene s, o, l, i, e, r og m",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Bokstavinnlæring 1. trinn: s, o, l, i, e, r, m | Opplegg",
+   "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker med de sju første bokstavene, blyantgrep, trekke lyder sammen, de første ordene og hjerteordene og, en, er, jeg.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "types": [
+      "G1-710"
+     ],
+     "title": "S, O, L og I",
+     "line": "KM14146 KM14147"
+    },
+    {
+     "point": "1:sit-and-hold-the-pencil",
+     "types": [
+      "G1-964"
+     ],
+     "title": "Slik sitter jeg, og slik holder jeg blyanten",
+     "line": "KM14147"
+    },
+    {
+     "point": "1:handwriting-start-and-line",
+     "types": [
+      "G1-731"
+     ],
+     "title": "Håndskrift: begynn riktig og følg linja",
+     "line": "KM14147"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "e-r-og-m",
+     "types": [
+      "G1-711"
+     ],
+     "title": "E, R og M",
+     "line": "KM14146 KM14147"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "hvilken-lyd-begynner-ordet-med",
+     "types": [
+      "K-328"
+     ],
+     "title": "Hvilken lyd begynner ordet med?",
+     "line": "KM14145"
+    },
+    {
+     "point": "K:segment-phonemes",
+     "id": "trekk-lydene-sammen-sol-ris-og",
+     "types": [
+      "K-732"
+     ],
+     "title": "Trekk lydene sammen: sol, ris og mel",
+     "line": "KM14146 KM14145"
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "les-de-forste-ordene",
+     "types": [
+      "G1-713"
+     ],
+     "title": "Les de første ordene",
+     "line": "KM14146 KM14140"
+    },
+    {
+     "point": "1:tricky-words-said-was-of-could",
+     "types": [
+      "G1-712"
+     ],
+     "title": "Hjerteordene og, en, er og jeg",
+     "line": "KM14146 KM14140"
+    }
+   ]
+  },
+  {
    "id": "no1-nor-bokstaver-2",
    "slug": "bokstavene-a-t-n-aa-v-b-u-f-k-1-trinn",
    "title": "Bokstavene a, t, n, å, v, b, u, f og k",
@@ -164,8 +163,7 @@
     {
      "point": "K:cvc-build",
      "types": [
-      "K-231",
-      "K-224"
+      "K-732"
      ],
      "title": "Bygg ord med tre lyder",
      "line": "KM14146"
@@ -214,15 +212,6 @@
      ],
      "title": "Én lyd i hver rute",
      "line": "KM14145 KM14146"
-    },
-    {
-     "point": "1:word-families-syllable-reading",
-     "types": [
-      "G1-330",
-      "G1-306"
-     ],
-     "title": "Lydrette ord: les og skriv",
-     "line": "KM14146"
     }
    ]
   },
@@ -258,8 +247,7 @@
     {
      "point": "1:syllables-split",
      "types": [
-      "G1-305",
-      "G1-325"
+      "G1-305"
      ],
      "title": "Del ord i stavelser",
      "line": "KM14145"
@@ -276,8 +264,7 @@
      "point": "1:syllables-split",
      "id": "stavelsen-som-mangler",
      "types": [
-      "G1-326",
-      "G1-327"
+      "G1-326"
      ],
      "title": "Stavelsen som mangler",
      "line": "KM14145"
@@ -331,15 +318,6 @@
      "line": "KM14146 KM14147"
     },
     {
-     "point": "K:letter-identification",
-     "id": "b-d-og-p-lette-a",
-     "types": [
-      "G1-726"
-     ],
-     "title": "B, d og p: lette å blande",
-     "line": "KM14146"
-    },
-    {
      "point": "1:letter-sound-intro",
      "id": "y-og-ae",
      "types": [
@@ -349,6 +327,15 @@
      "line": "KM14146 KM14147"
     },
     {
+     "point": "K:letter-identification",
+     "id": "b-d-og-p-lette-a",
+     "types": [
+      "G1-726"
+     ],
+     "title": "B, d og p: lette å blande",
+     "line": "KM14146"
+    },
+    {
      "point": "1:tricky-words-said-was-of-could",
      "id": "hjerteordene-han-hun-hva-hvor-vil",
      "types": [
@@ -356,6 +343,15 @@
      ],
      "title": "Hjerteordene han, hun, hva, hvor, vil, kan og de",
      "line": "KM14146 KM14140"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "types": [
+      "G1-330",
+      "G1-306"
+     ],
+     "title": "Lydrette ord: les og skriv",
+     "line": "KM14146"
     },
     {
      "point": "1:letter-sound-intro",
@@ -428,7 +424,7 @@
     {
      "point": "1:show-a-story-your-way",
      "needs": "no-literacy-5",
-     "title": "Vis boka: tegn, lek, syng eller bygg",
+     "title": "Vis boka på din egen måte",
      "line": "KM14141"
     },
     {
@@ -456,13 +452,76 @@
    ]
   },
   {
+   "id": "no1-nor-vokal-diftong",
+   "slug": "kort-vokal-dobbel-konsonant-diftonger-1-trinn",
+   "title": "Kort vokal, dobbel konsonant, diftonger og ng",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Diftonger og dobbel konsonant 1. trinn | Opplegg",
+   "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker med lang og kort vokal, to like konsonanter i katt og ball, diftongene ei, øy og au, ng og nk og seks nye hjerteord.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:long-or-short-vowel",
+     "types": [
+      "G1-729"
+     ],
+     "title": "Er vokalen lang eller kort?",
+     "line": "KM14145 KM14146"
+    },
+    {
+     "point": "1:first-double-consonants",
+     "needs": "no-literacy-7",
+     "title": "Katt, ball og hytte: to like bokstaver",
+     "line": "KM14146"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "leseteppet-konsonanter-som-horer-sammen",
+     "types": [
+      "G1-333",
+      "G1-332"
+     ],
+     "title": "Leseteppet: konsonanter som hører sammen",
+     "line": "KM14146"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "ei-oy-og-au-to-vokaler",
+     "types": [
+      "G1-702"
+     ],
+     "title": "Ei, øy og au: to vokaler sammen",
+     "line": "KM14146 KM14145"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "ng-og-nk-seng-og-benk",
+     "types": [
+      "G1-706"
+     ],
+     "title": "Ng og nk: seng og benk",
+     "line": "KM14146 KM14145"
+    },
+    {
+     "point": "1:tricky-words-said-was-of-could",
+     "id": "hjerteordene-meg-deg-seg-hvem-god",
+     "types": [
+      "G1-728"
+     ],
+     "title": "Hjerteordene meg, deg, seg, hvem, god og gjør",
+     "line": "KM14146 KM14140"
+    }
+   ]
+  },
+  {
    "id": "no1-nor-ord",
    "slug": "lese-og-stave-ord-1-trinn",
    "title": "Lese og stave ord",
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Lese og skrive ord 1. trinn | Undervisningsopplegg",
-   "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker der elevene kobler ord og bilde, skriver ord med og uten ordbank, øver høyfrekvente ord og skriver sin første diktat.",
+   "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker der elevene kobler ord og bilde, skriver ord med og uten ordbank, øver blinkord og høyfrekvente ord og skriver diktat.",
    "weeks": 3,
    "points": [
     {
@@ -506,7 +565,6 @@
      "point": "K:word-sentence-tracing",
      "id": "dagens-ord-les-spor-og-skriv",
      "types": [
-      "K-239",
       "K-388"
      ],
      "title": "Dagens ord: les, spor og skriv",
@@ -523,14 +581,12 @@
      "line": "KM14146 KM14145"
     },
     {
-     "point": "1:word-families-syllable-reading",
-     "id": "leseteppet-konsonanter-som-horer-sammen",
+     "point": "1:flash-words",
      "types": [
-      "G1-333",
-      "G1-332"
+      "G1-967"
      ],
-     "title": "Leseteppet: konsonanter som hører sammen",
-     "line": "KM14146"
+     "title": "Blinkord: les raskt og finn igjen",
+     "line": "KM14140"
     },
     {
      "point": "1:spell-picture-words",
@@ -550,7 +606,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Håndskrift 1. trinn: Skriv bokstavene | Undervisningsopplegg",
-   "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker med små og store bokstaver på linja, vokalene med æ, ø og å, avskrift av ord og hele setninger for hånd.",
+   "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker med små og store bokstaver på linja, bokstavene æ, ø og å, avskrift av ord og hele setninger for hånd.",
    "weeks": 2,
    "points": [
     {
@@ -614,7 +670,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Leseforståelse 1. trinn: Lese setninger | Opplegg",
-   "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker der elevene leser setninger og fargelegger, svarer, tegner, ordner ord og finner svar på hvem, hva og hvor.",
+   "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker der elevene leser setninger og fargelegger, svarer, tegner, ordner ord og leser en liten tekst til den flyter.",
    "weeks": 3,
    "points": [
     {
@@ -689,76 +745,15 @@
      ],
      "title": "På, under, ved siden av: les og tegn",
      "line": "KM14140 KM14148"
-    }
-   ]
-  },
-  {
-   "id": "no1-nor-vokal-diftong",
-   "slug": "kort-vokal-dobbel-konsonant-diftonger-1-trinn",
-   "title": "Kort vokal, dobbel konsonant, diftonger og ng",
-   "grade": "1",
-   "subject": "literacy",
-   "metaTitle": "Diftonger og dobbel konsonant 1. trinn | Opplegg",
-   "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker med lang og kort vokal, katt og ball, diftongene ei, øy og au, ng og nk, nye hjerteord og en liten tekst med flyt.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "1:long-or-short-vowel",
-     "types": [
-      "G1-729",
-      "G1-495"
-     ],
-     "title": "Lang eller kort vokal?",
-     "line": "KM14145 KM14146"
-    },
-    {
-     "point": "1:first-double-consonants",
-     "needs": "no-literacy-7",
-     "title": "Katt, ball og hytte: to like bokstaver",
-     "line": "KM14146"
-    },
-    {
-     "point": "1:letter-sound-intro",
-     "id": "ei-oy-og-au-to-vokaler",
-     "types": [
-      "G1-702"
-     ],
-     "title": "Ei, øy og au: to vokaler som hører sammen",
-     "line": "KM14146 KM14145"
-    },
-    {
-     "point": "1:letter-sound-intro",
-     "id": "ng-og-nk-seng-og-benk",
-     "types": [
-      "G1-706"
-     ],
-     "title": "Ng og nk: seng og benk",
-     "line": "KM14146 KM14145"
-    },
-    {
-     "point": "1:tricky-words-said-was-of-could",
-     "id": "hjerteordene-meg-deg-seg-hvem-god",
-     "types": [
-      "G1-728"
-     ],
-     "title": "Hjerteordene meg, deg, seg, hvem, god og gjør",
-     "line": "KM14146 KM14140"
     },
     {
      "point": "K:read-decodable-text",
      "types": [
-      "G1-722"
+      "G1-722",
+      "K-628"
      ],
      "title": "Les en liten tekst med flyt",
      "line": "KM14140 KM14146"
-    },
-    {
-     "point": "1:flash-words",
-     "types": [
-      "G1-967"
-     ],
-     "title": "Blinkord: les raskt og finn igjen",
-     "line": "KM14140"
     }
    ]
   },
@@ -769,7 +764,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Lese fortellinger 1. trinn | Undervisningsopplegg",
-   "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker der elevene leser små fortellinger flere ganger, finner følelsesord, gjenforteller en fabel og leser et lite skuespill.",
+   "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker der elevene leser små fortellinger, finner følelsesord, gjenforteller en fabel, spiller et lite skuespill og leser en småbok.",
    "weeks": 3,
    "points": [
     {
@@ -849,7 +844,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Skrive tekster 1. trinn | Undervisningsopplegg",
-   "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker der elevene lager mellomrom, skriver setninger, lapper, postkort og en fortelling i tre bilder, for hånd og på tastatur.",
+   "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker der elevene lager mellomrom, skriver setninger, lister og lapper og en fortelling i tre bilder, for hånd og på tastatur.",
    "weeks": 3,
    "points": [
     {
@@ -893,15 +888,6 @@
      "line": "KM14143 KM14152"
     },
     {
-     "point": "1:story-writing",
-     "id": "skriv-et-postkort",
-     "types": [
-      "G1-510"
-     ],
-     "title": "Skriv et postkort",
-     "line": "KM14143 KM14152"
-    },
-    {
      "point": "1:revise-and-edit-checklist",
      "types": [
       "G1-742"
@@ -927,7 +913,7 @@
    "subject": "literacy",
    "metaTitle": "Faktatekster 1. trinn: Lese og skrive fakta | Opplegg",
    "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker der elevene skiller fortelling og fakta, leser om et dyr, bruker overskrift og bildetekst og skriver egne fakta.",
-   "weeks": 2,
+   "weeks": 3,
    "points": [
     {
      "point": "1:story-or-fact-text",
@@ -995,7 +981,7 @@
    "subject": "literacy",
    "metaTitle": "Motsetninger og flertall 1. trinn | Undervisningsopplegg",
    "metaDescription": "Norsk 1. trinn: {L} økter over {W} uker om motsetninger, ord som betyr det samme, fra litt til mye, fellesord, én og flere og de små ordene en og et.",
-   "weeks": 2,
+   "weeks": 3,
    "points": [
     {
      "point": "1:opposites",
@@ -1053,16 +1039,16 @@
  ],
  "plans": {
   "1": [
-   "no1-nor-bokstaver-1",
    "no1-nor-snakke-lytte",
+   "no1-nor-bokstaver-1",
    "no1-nor-bokstaver-2",
    "no1-nor-rim-stavelser",
    "no1-nor-bokstaver-3",
    "no1-nor-hoytlesing",
+   "no1-nor-vokal-diftong",
    "no1-nor-ord",
    "no1-nor-handskrift",
    "no1-nor-setninger",
-   "no1-nor-vokal-diftong",
    "no1-nor-fortellinger",
    "no1-nor-skrive",
    "no1-nor-fakta",

@@ -144,8 +144,9 @@ function sectionBuild() {
       }
     }
   }
-  ok(retiredN === 9 && checked > 0, `retired words in the lists: ${retiredN} (want 9: hot / kalt / frio × 3 lists), ${checked} page words checked`);
-  console.log(`  retired: ${retiredN} list entries (hot · kalt · frio × word-build, build-word, vocab-match); ${checked} printed words checked, none retired`);
+  // + jet (fr, build-word only, 2026-12-22): a French child says « avion » for the picture
+  ok(retiredN === 10 && checked > 0, `retired words in the lists: ${retiredN} (want 10: hot / kalt / frio × 3 lists + the French jet), ${checked} page words checked`);
+  console.log(`  retired: ${retiredN} list entries (hot · kalt · frio × word-build, build-word, vocab-match + fr jet); ${checked} printed words checked, none retired`);
   ok(pages === 2 * LOCALES.length * 15, `pages built ${pages} ≠ ${2 * LOCALES.length * 15}`);
   ok(deNouns > 0 && deCapGaps > 0 && deCapBank > 0, `non-vacuity: de nouns ${deNouns}, capital gaps ${deCapGaps}, capital bank tiles ${deCapBank}`);
 }

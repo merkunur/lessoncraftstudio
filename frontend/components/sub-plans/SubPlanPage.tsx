@@ -162,7 +162,7 @@ export default async function SubPlanPage({ locale, pack, ui: baseUi, others = [
               </thead>
               <tbody>
                 {pack.blocks.map((b, i) => (
-                  <tr key={b.key}>
+                  <tr key={`${i}-${b.key}`}>
                     <th scope="row"><span className="sp-day-no">{i + 1}</span>{ui[`block_${b.key}`]}</th>
                     <td>
                       <p className="sp-day-title">{b.spare ? (b.key === 'morning' && ui.verRingPage) || ui.verTogetherPage : b.title}</p>
@@ -187,7 +187,7 @@ export default async function SubPlanPage({ locale, pack, ui: baseUi, others = [
             <h2 id="sp-samples-title" className="un-lessons-title">{ui.samplesTitle}</h2>
             <ul className="sp-samples">
               {samples.map((b) => (
-                <li key={b.key}>
+                <li key={b.core as string}>
                   <a href={pageHref(locale, b.core as string)} className="sp-sample">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={pageThumb(locale, b.core as string)} alt="" width={360} height={466} loading="lazy" decoding="async" />

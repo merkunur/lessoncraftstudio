@@ -7,7 +7,7 @@
  * teacher note, lines for the teacher's own notes) and a class record to fill in by hand. No sentence in it is written
  * for the guide alone.
  *
- *   node scripts/units/build-guide.js --loc=en [--unit=<id>]
+ *   node scripts/units/build-guide.js --loc=en [--unit=<id>]   (--with-pilot: a check still on 'pilot' counts, for guides built just before the lead sets it live)
  *     → out/teacher-files/<loc>/units/<id>/teacher-guide.pdf   (uploaded by scripts/units/upload-teacher-files.sh;
  *       never committed, never inside a folder the web server serves)
  *
@@ -31,7 +31,7 @@ let ui = uiAll;
 const textsFor = (unit) => { ui = unit.subject === 'theme' ? { ...uiAll, ...Object.fromEntries(Object.entries(uiAll).filter(([k]) => /_P$/.test(k)).map(([k, v]) => [k.slice(0, -2), v])) } : uiAll; };
 // the units that have a live unit check (Part 7): only their guide names "the unit check" as the end of the unit
 const checksFile = path.join(REPO, 'frontend', 'content', 'assessments', 'checks.' + loc + '.json');
-const liveChecks = new Set(fs.existsSync(checksFile) ? JSON.parse(fs.readFileSync(checksFile, 'utf8')).checks.filter((c) => c.status === 'live').map((c) => c.unit) : []);
+const liveChecks = new Set(fs.existsSync(checksFile) ? JSON.parse(fs.readFileSync(checksFile, 'utf8')).checks.filter((c) => c.status === 'live' || process.argv.includes('--with-pilot')).map((c) => c.unit) : []);
 const hasCheck = (id) => liveChecks.has(id);
 const messages = JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'messages', loc + '.json'), 'utf8'));
 const LEVEL_KEY = { P: 'preschool', K: 'kindergarten', 1: 'grade_1', 2: 'grade_2', 3: 'grade_3', 4: 'grade_4', 5: 'grade_5' };

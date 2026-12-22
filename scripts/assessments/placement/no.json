@@ -326,6 +326,82 @@
      "grade": "3"
     }
    ]
+  },
+  {
+   "id": "placement-blending-decoding",
+   "path": "blending-decoding",
+   "subject": "literacy",
+   "slug": "nivakartlegging-lese-ord",
+   "grades": [
+    "1"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "no1-nor-bokstaver-1",
+     "lesson": "1:letter-sound-intro",
+     "n": 1,
+     "title": "S, O, L og I",
+     "type": "G1-710",
+     "grade": "1"
+    },
+    {
+     "unit": "no1-nor-bokstaver-1",
+     "lesson": "K:segment-phonemes#trekk-lydene-sammen-sol-ris-og",
+     "n": 6,
+     "title": "Trekk lydene sammen: sol, ris og mel",
+     "type": "K-732",
+     "grade": "1"
+    },
+    {
+     "unit": "no1-nor-bokstaver-3",
+     "lesson": "1:word-families-syllable-reading",
+     "n": 6,
+     "title": "Lydrette ord: les på leseteppet",
+     "type": "G1-330",
+     "grade": "1"
+    },
+    {
+     "unit": "no1-nor-vokal-diftong",
+     "lesson": "1:letter-sound-intro#ng-og-nk-seng-og-benk",
+     "n": 5,
+     "title": "Ng og nk: seng og benk",
+     "type": "G1-706",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#ei-oy-og-au-to-vokaler",
+       "n": 4,
+       "title": "Ei, øy og au: to vokaler sammen",
+       "type": "G1-702"
+      }
+     ]
+    },
+    {
+     "unit": "no1-nor-ord",
+     "lesson": "K:word-picture-match#koble-ord-og-bilde",
+     "n": 1,
+     "title": "Koble ord og bilde",
+     "type": "K-225",
+     "grade": "1"
+    },
+    {
+     "unit": "no1-nor-setninger",
+     "lesson": "1:cloze",
+     "n": 5,
+     "title": "Hvilket ord mangler?",
+     "type": "G1-350",
+     "grade": "1"
+    },
+    {
+     "unit": "no1-nor-fortellinger",
+     "lesson": "1:story-key-details",
+     "n": 3,
+     "title": "Les en kort fortelling, og finn svaret",
+     "type": "G1-739",
+     "grade": "1"
+    }
+   ]
   }
  ],
  "rulings": {}

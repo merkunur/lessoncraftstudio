@@ -13,38 +13,38 @@ module.exports = {
     // ---------- Skolestart: Se nøye og tenk ----------
     'K:same-different-visual': {
       title: 'Likt og ulikt: finn den som er annerledes',
-      objective: 'Elevene ser på alle bildene i en rad og setter ring rundt det ene som er annerledes, og trekker en strek mellom de 6 bildeparene som er helt like.',
+      objective: 'Barna ser på alle bildene i en rad og setter ring rundt det ene som er annerledes, og trekker en strek mellom de 6 bildeparene som er helt like.',
       note: {
-        mistake: 'Elevene setter ring rundt det første bildet som ser litt rart ut, uten å se på hele raden, eller de setter to ringer i samme rad. Alle bildene på et ark er fra samme tema, for eksempel dyr eller vær, så bildet som er annerledes, kan ligne mye på de andre; den som ser for raskt, finner det ikke.',
-        words: 'La elevene føre fingeren langs raden før de setter ring: «Se på alle bildene først. Hvilket er ikke likt de andre?» Spør så: «Hva er det på dette bildet, og hva er det på de andre?» På «Finn parene»: «Ta ett bilde og let etter tvillingen. Når du har funnet den, trekker du en strek.»',
-        watch: 'Riktig: én ring i hver rad, på bildet som skiller seg ut, og hvert bilde i «Finn parene» koblet til tvillingen sin én gang. Den som setter to ringer, gjetter: spør «Hvorfor akkurat det?» og vent på et ord som sier forskjellen. Den som kobler to figurer som bare ligner hverandre, for eksempel en sirkel og en oval eller en sekskant og en åttekant, har ikke sett godt nok etter ennå: la eleven telle hjørnene; den som begrunner uten å nøle, kan forklare en rad for en makker.',
+        mistake: 'Barna setter ring rundt det første bildet som ser litt rart ut, uten å se på hele raden, eller de setter to ringer i samme rad. Alle bildene på et ark er fra samme tema, for eksempel dyr eller vær, så bildet som er annerledes, kan ligne mye på de andre; den som ser for raskt, finner det ikke.',
+        words: 'La barna føre fingeren langs raden før de setter ring: «Se på alle bildene først. Hvilket er ikke likt de andre?» Spør så: «Hva er det på dette bildet, og hva er det på de andre?» På «Finn parene»: «Ta ett bilde og let etter tvillingen. Når du har funnet den, trekker du en strek.»',
+        watch: 'Riktig: én ring i hver rad, på bildet som skiller seg ut, og hvert bilde i «Finn parene» koblet til tvillingen sin én gang. Den som setter to ringer, gjetter: spør «Hvorfor akkurat det?» og vent på et ord som sier forskjellen. Den som kobler to figurer som bare ligner hverandre, for eksempel en sirkel og en oval eller en sekskant og en åttekant, har ikke sett godt nok etter ennå: la barnet telle hjørnene; den som begrunner uten å nøle, kan forklare en rad for en makker.',
       },
     },
     'K:spot-the-difference': {
       title: 'Hva er forandret? Tre feil og tre tomme steder',
-      objective: 'Elevene sammenligner bildet øverst og bildet nederst del for del, setter ring rundt de 3 store feilene og rundt de 3 tomme stedene der noe mangler, og krysser av i en rute for hver.',
+      objective: 'Barna sammenligner bildet øverst og bildet nederst del for del, setter ring rundt de 3 store feilene og rundt de 3 tomme stedene der noe mangler, og krysser av i en rute for hver.',
       note: {
-        mistake: 'Elevene leter hulter til bulter i det nederste bildet, setter ring rundt samme feil to ganger eller rundt noe som er likt i begge bildene. På «Hva mangler i bildet?» setter de ring rundt en ting som fortsatt står der, ikke rundt den tomme plassen.',
+        mistake: 'Barna leter hulter til bulter i det nederste bildet, setter ring rundt samme feil to ganger eller rundt noe som er likt i begge bildene. På «Hva mangler i bildet?» setter de ring rundt en ting som fortsatt står der, ikke rundt den tomme plassen.',
         words: 'Si: «Sett én finger på en del av bildet øverst og den andre fingeren på samme sted nederst. Likt eller forandret?» «Sett ring, og kryss av i en rute. Tre ruter, tre feil.» Forklar at en feil kan være noe som er borte, noe som har kommet til, noe som er byttet ut, eller noe som har blitt større eller mindre. På manglerarket: «Finn den tomme plassen. Hva sto der i bildet øverst?»',
-        watch: 'Riktig: 3 ringer i det nederste bildet og 3 kryss i rutene; på manglerarket står hver ring på et tomt sted. Den som har funnet to og står fast, legger en finger over det som er funnet, og ser på resten av bildet. Fasiten nummererer feilene: la elevene si hver feil høyt («Sola er borte»).',
+        watch: 'Riktig: 3 ringer i det nederste bildet og 3 kryss i rutene; på manglerarket står hver ring på et tomt sted. Den som har funnet to og står fast, legger en finger over det som er funnet, og ser på resten av bildet. Fasiten nummererer feilene: la barna si hver feil høyt («Sola er borte»).',
       },
     },
     'K:shadow-closure': {
       title: 'Skygger og deler av bilder',
-      objective: 'Elevene kobler hvert bilde til skyggen med samme omriss (4 til 6 par), og ser på den øverste delen av et bilde og setter ring rundt det hele bildet den hører til, blant tre bilder.',
+      objective: 'Barna kobler hvert bilde til skyggen med samme omriss (4 til 6 par), og ser på den øverste delen av et bilde og setter ring rundt det hele bildet den hører til, blant tre bilder.',
       note: {
-        mistake: 'Elevene trekker streken til skyggen rett overfor bildet eller til en skygge som er like stor, ikke til den med samme omriss, så to lange, tynne skygger blir byttet om. På «Hva er det?» velger de bildet som har samme farge som delen, ikke bildet som har akkurat den formen øverst.',
+        mistake: 'Barna trekker streken til skyggen rett overfor bildet eller til en skygge som er like stor, ikke til den med samme omriss, så to lange, tynne skygger blir byttet om. På «Hva er det?» velger de bildet som har samme farge som delen, ikke bildet som har akkurat den formen øverst.',
         words: 'Si: «Følg kanten av skyggen med fingeren. Hvilket bilde har den samme kanten?» «Er den spiss? Rund? Har den hjul, bein eller blader?» Til delbildet: «Hva kan dette være toppen av? Hvilket helt bilde har akkurat denne toppen?»',
-        watch: 'Riktig: hvert bilde koblet til én skygge og hver skygge brukt én gang; på det andre arket én ring i hver rad, rundt det hele bildet som passer. Den som har trukket to streker fra samme bilde, teller strekene: én strek fra hvert bilde. Klipp gjerne ut en skygge i svart papir og la eleven legge den oppå bildet; det overbeviser bedre enn en forklaring.',
+        watch: 'Riktig: hvert bilde koblet til én skygge og hver skygge brukt én gang; på det andre arket én ring i hver rad, rundt det hele bildet som passer. Den som har trukket to streker fra samme bilde, teller strekene: én strek fra hvert bilde. Klipp gjerne ut en skygge i svart papir og la barnet legge den oppå bildet; det overbeviser bedre enn en forklaring.',
       },
     },
     'K:mazes': {
       title: 'Labyrint: finn veien fram',
-      objective: 'Elevene ser over labyrinten før de starter, tegner én sammenhengende strek langs veien fra starten til målet og går tilbake når veien stopper.',
+      objective: 'Barna ser over labyrinten før de starter, tegner én sammenhengende strek langs veien fra starten til målet og går tilbake når veien stopper.',
       note: {
-        mistake: 'Elevene tegner rett mot målet over gresset mellom veiene, kjører videre inn i en blindvei i stedet for å snu, eller begynner ved flagget. Noen løfter blyanten og starter på nytt et sted som ser nærmere ut.',
+        mistake: 'Barna tegner rett mot målet over gresset mellom veiene, kjører videre inn i en blindvei i stedet for å snu, eller begynner ved flagget. Noen løfter blyanten og starter på nytt et sted som ser nærmere ut.',
         words: 'Si: «Finn starten: den blågrønne sirkelen med den hvite pilen. Finn målet: flagget.» «Gå veien med fingeren først. Stopper veien, går du tilbake dit den delte seg, og prøver den andre veien.» «Blyanten blir på veien hele tiden.» På alle arkene skal pinnsvinet til epletreet, men veiene og blindveiene er nye på hvert ark.',
-        watch: 'Riktig: én sammenhengende strek inne på veien fra starten til flagget, aldri over gresset. Den som hopper over, gjetter: la eleven gå veien med fingeren igjen og si hver sving høyt («til venstre», «rett fram»). På skjermversjonen drar eleven langs veien og sjekker svaret; fasiten viser veien.',
+        watch: 'Riktig: én sammenhengende strek inne på veien fra starten til flagget, aldri over gresset. Den som hopper over, gjetter: la barnet gå veien med fingeren igjen og si hver sving høyt («til venstre», «rett fram»). På skjermversjonen drar barnet langs veien og sjekker svaret; fasiten viser veien.',
       },
     },
 

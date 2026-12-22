@@ -248,6 +248,14 @@ for (const [id, r] of Object.entries(rulings)) {
     const plan = planOf(c.time === 'beginning' && !isEntry(c.grade, c.subject) ? GRADES[GRADES.indexOf(c.grade) - 1] : c.grade, c.subject);
     c.parts.sort(order(plan));
   }
+  // (no-units-1, 2026-12-22) order: { reason, lessons: [keys] }: the parts of a check stand in this order, not in the order of the
+  // plan (an entry check goes from what a child has met before school to what is new); it names every part
+  if (r.order) {
+    if (!r.order.reason) problems.push(id + ': an order without a reason');
+    const at = (p) => r.order.lessons.indexOf(p.lesson);
+    for (const p of c.parts) if (at(p) < 0) problems.push(id + ': the order names no place for ' + p.unit + ' ' + p.lesson);
+    c.parts.sort((a, b) => at(a) - at(b));
+  }
 }
 // ---- a MIDDLE check below its minimum after a ruling is topped up again with the second-best parts of its taught units
 // (never of a unit a ruling took out of it: what made the ruling holds for the unit's other lessons too)

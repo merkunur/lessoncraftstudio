@@ -21,7 +21,8 @@
    "K-969"
   ],
   "K:cvc-build": [
-   "G1-332"
+   "G1-332",
+   "K-732"
   ],
   "1:word-families-syllable-reading": [
    "G1-314"
@@ -10664,6 +10665,104 @@
    "strand": "Art",
    "code": "READINESS:may-i-use-the-picture",
    "skill": "Decide when to ask before using a picture, know what copyright is and name the source of a picture"
+  },
+  {
+   "tp": "K:listen-to-an-explanation",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:listen-to-an-explanation",
+   "skill": "Listen to an explanation of a game or a task, pick what one needs for it, and say what one is going to do first"
+  },
+  {
+   "tp": "K:make-the-sounds",
+   "grade": "K",
+   "strand": "Foundational Skills",
+   "code": "READINESS:make-the-sounds",
+   "skill": "Make the sounds of Dutch clearly: see what the lips, teeth and tongue do, say the sound in front of a mirror and in a word"
+  },
+  {
+   "tp": "K:use-new-words-in-talk",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:use-new-words-in-talk",
+   "skill": "Use new theme words oneself while talking about a picture: choose the word that says it exactly"
+  },
+  {
+   "tp": "K:make-a-list",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "READINESS:make-a-list",
+   "skill": "Make a list with drawings, marks and first letters, and read it out to someone"
+  },
+  {
+   "tp": "K:my-own-message",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "READINESS:my-own-message",
+   "skill": "Write a message with drawings, marks and letters of one’s own, and tell what each sign means"
+  },
+  {
+   "tp": "K:decorate-a-word",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "READINESS:decorate-a-word",
+   "skill": "Draw and decorate a word so that its picture shows what it means"
+  },
+  {
+   "tp": "K:real-or-made-up",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "READINESS:real-or-made-up",
+   "skill": "Tell a made-up story from something that can really happen, and say what gives it away"
+  },
+  {
+   "tp": "K:feel-with-a-character",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "READINESS:feel-with-a-character",
+   "skill": "Say how a character feels at each moment of a story, show it with one’s own face, and tell when one felt like that"
+  },
+  {
+   "tp": "K:stay-on-topic",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:stay-on-topic",
+   "skill": "Tell about one thing and stay with it, with a picture or an object to hold on to"
+  },
+  {
+   "tp": "K:watch-your-listeners",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:watch-your-listeners",
+   "skill": "See from the faces of the listeners whether they follow the story, and choose what to do: louder, show it, explain"
+  },
+  {
+   "tp": "K:why-we-talk",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:why-we-talk",
+   "skill": "Tell what a talk is for: to make others laugh, to explain, to ask for something, to solve a quarrel"
+  },
+  {
+   "tp": "K:opinions-i-hear",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:opinions-i-hear",
+   "skill": "Listen to what others think of a story, give one’s own opinion and say who thinks the same"
+  },
+  {
+   "tp": "K:look-back-on-a-talk",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:look-back-on-a-talk",
+   "skill": "Look back on one’s own part in a circle talk: I listened, I waited, I said something, I want to try next"
+  },
+  {
+   "tp": "K:finish-the-rhyme",
+   "grade": "K",
+   "strand": "Foundational Skills",
+   "code": "READINESS:finish-the-rhyme",
+   "skill": "Finish a two-line rhyme with a word that rhymes and make up a rhyme of one’s own"
   }
  ]
 }

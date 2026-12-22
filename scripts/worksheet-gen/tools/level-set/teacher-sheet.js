@@ -196,7 +196,8 @@ async function measure(page) {
   });
 }
 
-async function renderOne(page, l, locale, outDir) {
+async function renderOne(page0, l, locale, outDir) {
+  const page = require('../../lib/fr-print.js').frPrint(page0, locale);   // (the typographic apostrophe of a French sheet, on the picture only)
   const base = path.join(outDir, `${l.code}-teacher-sheet`);
   const htmlPath = base + '.html';
   let titleSize = null;

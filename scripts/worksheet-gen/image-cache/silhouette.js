@@ -10,6 +10,7 @@
 const path = require('path');
 const platform = require('../lib/platform/index.js');
 const { themeEntry, sourceFile } = require('./resolve.js');
+const { localPicture } = require('../lib/colour-art.js');
 
 const CACHE = path.join(__dirname, '..', 'cache');
 const INK = { r: 0x3A, g: 0x35, b: 0x30 }; // tokens.color.ink
@@ -19,10 +20,12 @@ async function silhouetteUri(theme, noun) {
   if (!entry) throw new Error('silhouette: noun not cached: ' + theme + '/' + noun);
   // (round 10: an overlay drawing's silhouette is cut from its overlay render and cached beside it — never the old one)
   const src = sourceFile(theme, noun);
-  const dest = path.join(CACHE, entry.overlay ? path.join('overlay', 'silhouettes') : 'silhouettes', theme, noun + '.png');
+  const lp = localPicture(theme, noun);   // a language's own picture has its own silhouette
+  const dest = lp ? path.join(CACHE, 'overlay', 'silhouettes', lp.theme, lp.noun + '.png') : path.join(CACHE, entry.overlay ? path.join('overlay', 'silhouettes') : 'silhouettes', theme, noun + '.png');
   return platform.picture.silhouette(src, dest, INK);
 }
 
+const keyOf = (theme, noun) => { const lp = localPicture(theme, noun); return lp ? lp.theme + '/' + lp.noun : theme + '/' + noun; };
 const _maskCache = new Map();
 
 /**
@@ -31,7 +34,7 @@ const _maskCache = new Map();
  * make near-identical, ambiguous shadows).
  */
 async function maskSignature(theme, noun) {
-  const key = theme + '/' + noun;
+  const key = keyOf(theme, noun);
   if (_maskCache.has(key)) return _maskCache.get(key);
   const src = sourceFile(theme, noun);   // (round 10: an overlay drawing measures its overlay render)
   const buf = await platform.picture.alphaMask24(src);
@@ -82,7 +85,7 @@ const _extentCache = new Map();
  * Returns { widthFrac, leftFrac } from sharp's trim bounding box.
  */
 async function artExtent(theme, noun) {
-  const key = theme + '//' + noun;
+  const key = keyOf(theme, noun);
   if (_extentCache.has(key)) return _extentCache.get(key);
   const src = sourceFile(theme, noun);   // (round 10: an overlay drawing measures its overlay render)
   const ext = await platform.picture.extent(src);
@@ -97,8 +100,8 @@ let _extentFile = null;
 function artExtentSync(theme, noun) {
   if (!_extentFile) _extentFile = platform.readJson(path.join(__dirname, '..', 'data', 'art-extents.json'));
   // (round 10: an overlay drawing's extent was measured on its overlay render — tools/colour-art.js install)
-  const d = require('../lib/colour-art.js').derived(theme, noun);
-  const e = (d && d.extent) || _extentFile[theme + '//' + noun];
+  const lp = localPicture(theme, noun), d = require('../lib/colour-art.js').derived(theme, noun);
+  const e = (d && d.extent) || _extentFile[(lp && !lp.page ? lp.theme + '//' + lp.noun : theme + '//' + noun)];
   if (!e) throw new Error('artExtentSync: no extent for ' + theme + '/' + noun + ' (run tools/build-art-extents.js)');
   return { widthFrac: e[0], leftFrac: e[1], heightFrac: e[2], topFrac: e[3] };
 }

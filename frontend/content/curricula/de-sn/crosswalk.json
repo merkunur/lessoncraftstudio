@@ -4782,6 +4782,10 @@
    ],
    "by": "authored"
   },
+  "K:make-a-list": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:spoken-written-words": {
    "rows": [
     {
@@ -4858,6 +4862,10 @@
    ],
    "by": "authored"
   },
+  "K:finish-the-rhyme": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:same-or-different-words": {
    "rows": [
     {
@@ -4884,6 +4892,10 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:make-the-sounds": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
   },
   "K:how-many-words": {
    "rows": [
@@ -5185,6 +5197,10 @@
    ],
    "by": "authored"
   },
+  "K:decorate-a-word": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:act-out-verbs": {
    "rows": [
     {
@@ -5260,6 +5276,10 @@
      "grade": "P"
     }
    ],
+   "by": "authored"
+  },
+  "K:feel-with-a-character": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:story-who-where": {
@@ -5353,6 +5373,10 @@
      "grade": "P"
     }
    ],
+   "by": "authored"
+  },
+  "K:real-or-made-up": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:tale-characters": {
@@ -5473,6 +5497,10 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "K:listen-to-an-explanation": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:talk-rules": {
    "rows": [
     {
@@ -5488,6 +5516,14 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:opinions-i-hear": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:look-back-on-a-talk": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
   },
   "K:voice-that-fits": {
    "rows": [
@@ -5515,6 +5551,10 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:why-we-talk": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
   },
   "K:greet-ask-and-tell": {
    "rows": [
@@ -5571,6 +5611,10 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:tell-an-experience": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:stay-on-topic": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5658,6 +5702,10 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "K:use-new-words-in-talk": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:speak-clearly": {
    "rows": [
     {
@@ -5668,6 +5716,10 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:watch-your-listeners": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
   },
   "K:pictures-and-words": {
    "rows": [
@@ -6210,6 +6262,10 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:ways-to-send-a-message": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:my-own-message": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

@@ -968,6 +968,439 @@
    ]
   },
   {
+   "id": "lk20-norsk",
+   "slug": "kompetansemal-norsk-1-2-trinn",
+   "status": "live",
+   "mode": "parts",
+   "registry": "no",
+   "framework": "lk20-norsk",
+   "frameworkShort": "LK20",
+   "frameworkTitle": "Læreplan i norsk (NOR01-08)",
+   "publisher": "Utdanningsdirektoratet (fastsatt som forskrift av Kunnskapsdepartementet)",
+   "year": "2026",
+   "officialDocument": "https://www.udir.no/lk20/nor01-08",
+   "grade": "1-2",
+   "gradeLabel": "1. trinn",
+   "subject": "ela",
+   "title": "Kompetansemål i norsk etter 2. trinn, med øktene våre til 1. trinn",
+   "metaTitle": "Kompetansemål norsk etter 2. trinn (LK20), med økter",
+   "metaDescription": "Kompetansemålene i norsk etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. trinn: bokstaver, lesing, skriving og samtale.",
+   "counts": {
+    "objectives": 14,
+    "taught": 12,
+    "near": 0,
+    "open": 0,
+    "lessons": 72,
+    "parts": 1,
+    "partsTaught": 1
+   },
+   "groups": [
+    {
+     "title": "Norsk",
+     "items": [
+      {
+       "code": "",
+       "title": "Kompetansemål etter 2. trinn",
+       "key": "part-nor-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 14,
+        "taught": 12
+       },
+       "units": [
+        {
+         "unit": "samtale-og-lytting-1-trinn",
+         "unitTitle": "Vi snakker sammen og lytter",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lytte, vente på tur og bygge videre"
+          },
+          {
+           "n": 2,
+           "title": "Vis og fortell"
+          },
+          {
+           "n": 6,
+           "title": "Hva syntes du om boka? Jeg synes … fordi …"
+          }
+         ]
+        },
+        {
+         "unit": "bokstavene-s-o-l-i-e-r-m-1-trinn",
+         "unitTitle": "Bokstavene s, o, l, i, e, r og m",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "S, O, L og I"
+          },
+          {
+           "n": 4,
+           "title": "E, R og M"
+          }
+         ]
+        },
+        {
+         "unit": "bokstavene-a-t-n-aa-v-b-u-f-k-1-trinn",
+         "unitTitle": "Bokstavene a, t, n, å, v, b, u, f og k",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "A, T og N"
+          },
+          {
+           "n": 3,
+           "title": "Å, V og B"
+          },
+          {
+           "n": 4,
+           "title": "To konsonanter først: tre, stol og bra"
+          },
+          {
+           "n": 5,
+           "title": "U, F og K"
+          }
+         ]
+        },
+        {
+         "unit": "rim-og-stavelser-1-trinn",
+         "unitTitle": "Rim, stavelser og lydstriper",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Rim: ord som slutter likt"
+          },
+          {
+           "n": 2,
+           "title": "Rimkjeder og små vers"
+          },
+          {
+           "n": 3,
+           "title": "Klapp stavelsene"
+          },
+          {
+           "n": 4,
+           "title": "Vokalen er kongen i stavelsen"
+          },
+          {
+           "n": 5,
+           "title": "Stavelsen som mangler"
+          },
+          {
+           "n": 6,
+           "title": "Lydstripe: hvor mange lyder har ordet?"
+          },
+          {
+           "n": 7,
+           "title": "Regler og små dikt"
+          }
+         ]
+        },
+        {
+         "unit": "alfabetet-1-trinn-d-g-o-h-j-p-y-ae",
+         "unitTitle": "Bokstavene d, g, ø, h, j, p, y, æ og hele alfabetet",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "D, G og Ø"
+          },
+          {
+           "n": 2,
+           "title": "H, J og P"
+          },
+          {
+           "n": 3,
+           "title": "Y og Æ"
+          },
+          {
+           "n": 6,
+           "title": "Lydrette ord: les på leseteppet"
+          },
+          {
+           "n": 7,
+           "title": "C, Q, W, X og Z"
+          }
+         ]
+        },
+        {
+         "unit": "hoytlesing-og-boksamtale-1-trinn",
+         "unitTitle": "Høytlesing, boksamtale og bibliotek",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Boksamtale: før, under og etter lesingen"
+          },
+          {
+           "n": 2,
+           "title": "Personene i fortellingen"
+          },
+          {
+           "n": 3,
+           "title": "Lytt og fortell igjen: Høna som skulle til Dovre"
+          },
+          {
+           "n": 4,
+           "title": "Jeg låner en bok på biblioteket"
+          },
+          {
+           "n": 5,
+           "title": "Vis boka på din egen måte"
+          },
+          {
+           "n": 6,
+           "title": "Høyr på ei forteljing på nynorsk"
+          },
+          {
+           "n": 7,
+           "title": "Lesehistorien min: bildebok, lydbok og film"
+          },
+          {
+           "n": 8,
+           "title": "Det minner meg om noe jeg har opplevd"
+          }
+         ]
+        },
+        {
+         "unit": "kort-vokal-dobbel-konsonant-diftonger-1-trinn",
+         "unitTitle": "Kort vokal, dobbel konsonant, diftonger og ng",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Er vokalen lang eller kort?"
+          },
+          {
+           "n": 2,
+           "title": "Katt, ball og hytte: to like bokstaver"
+          },
+          {
+           "n": 3,
+           "title": "Leseteppet: to konsonanter etter hverandre"
+          },
+          {
+           "n": 4,
+           "title": "Ei, øy og au: to vokaler sammen"
+          },
+          {
+           "n": 5,
+           "title": "Ng og nk: seng og benk"
+          }
+         ]
+        },
+        {
+         "unit": "lese-og-stave-ord-1-trinn",
+         "unitTitle": "Lese og stave ord",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Skriv ordet: ordbank og bokstavruter"
+          },
+          {
+           "n": 3,
+           "title": "Skriv ordet til bildet"
+          },
+          {
+           "n": 6,
+           "title": "Les ord i deler"
+          },
+          {
+           "n": 8,
+           "title": "Diktat: skriv ordene du hører"
+          }
+         ]
+        },
+        {
+         "unit": "lese-setninger-1-trinn",
+         "unitTitle": "Lese setninger og gjøre det som står",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Setninger med stor bokstav og punktum"
+          },
+          {
+           "n": 2,
+           "title": "Les og fargelegg"
+          },
+          {
+           "n": 3,
+           "title": "Stemmer det? Les og svar"
+          },
+          {
+           "n": 4,
+           "title": "Les og gjør: to steg"
+          },
+          {
+           "n": 5,
+           "title": "Hvilket ord mangler?"
+          },
+          {
+           "n": 6,
+           "title": "Sett ordene i rekkefølge"
+          },
+          {
+           "n": 7,
+           "title": "Hvem, hva og hvor?"
+          },
+          {
+           "n": 9,
+           "title": "Les en liten tekst med flyt"
+          }
+         ]
+        },
+        {
+         "unit": "lese-fortellinger-1-trinn",
+         "unitTitle": "Lese små fortellinger",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hva skjer etterpå?"
+          },
+          {
+           "n": 2,
+           "title": "Begynnelse, midt og slutt"
+          },
+          {
+           "n": 3,
+           "title": "Les en kort fortelling, og finn svaret"
+          },
+          {
+           "n": 4,
+           "title": "Les tre ganger: med flyt og innlevelse"
+          },
+          {
+           "n": 5,
+           "title": "En fabel: hva lærer vi av den?"
+          },
+          {
+           "n": 6,
+           "title": "Følelsesord i fortellingen"
+          },
+          {
+           "n": 7,
+           "title": "Vi leser et lite skuespill"
+          },
+          {
+           "n": 8,
+           "title": "Les en småbok, og snakk om den"
+          }
+         ]
+        },
+        {
+         "unit": "skrive-egne-tekster-1-trinn",
+         "unitTitle": "Skrive egne tekster",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Skriv en setning til bildet"
+          },
+          {
+           "n": 3,
+           "title": "Skriv om deg selv"
+          },
+          {
+           "n": 4,
+           "title": "Skriv en liste og en lapp"
+          },
+          {
+           "n": 5,
+           "title": "Fortellingen min i tre bilder"
+          },
+          {
+           "n": 6,
+           "title": "Les høyt og legg til"
+          },
+          {
+           "n": 7,
+           "title": "Skriv på tastatur"
+          }
+         ]
+        },
+        {
+         "unit": "lese-og-skrive-fakta-1-trinn",
+         "unitTitle": "Lese og skrive fakta",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Fortelling eller faktatekst?"
+          },
+          {
+           "n": 2,
+           "title": "Les en faktatekst om et dyr"
+          },
+          {
+           "n": 3,
+           "title": "Overskrift, bilde og bildetekst"
+          },
+          {
+           "n": 4,
+           "title": "Lesetriks: lyd for lyd, les om igjen, se på bildet"
+          },
+          {
+           "n": 5,
+           "title": "Skriv fakta om et dyr"
+          },
+          {
+           "n": 6,
+           "title": "Les en bildeoppskrift"
+          },
+          {
+           "n": 7,
+           "title": "Skilt og lapper: skrift som sier noe"
+          }
+         ]
+        },
+        {
+         "unit": "motsetninger-synonymer-og-flertall-1-trinn",
+         "unitTitle": "Ordene betyr noe",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Motsetninger"
+          },
+          {
+           "n": 2,
+           "title": "To ord for det samme"
+          },
+          {
+           "n": 3,
+           "title": "Fra litt til mye"
+          },
+          {
+           "n": 4,
+           "title": "Fellesord: hva hører sammen?"
+          }
+         ]
+        },
+        {
+         "unit": "ledetrader-og-grunner-2-trinn",
+         "unitTitle": "Ledetråder og grunner",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Finn ti feil og skriv hva som er annerledes"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "rammeplan-antall-rom-form",
    "slug": "rammeplan-antall-rom-og-form",
    "status": "live",
@@ -990,7 +1423,7 @@
     "taught": 7,
     "near": 0,
     "open": 0,
-    "lessons": 78,
+    "lessons": 79,
     "parts": 1,
     "partsTaught": 1
    },
@@ -1328,6 +1761,17 @@
           {
            "n": 8,
            "title": "Tallvenner: finn det hele"
+          }
+         ]
+        },
+        {
+         "unit": "lese-setninger-1-trinn",
+         "unitTitle": "Lese setninger og gjøre det som står",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "På, under, ved siden av: les og tegn"
           }
          ]
         },

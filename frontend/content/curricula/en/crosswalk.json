@@ -3810,6 +3810,10 @@
    "by": "review",
    "noneSchool": "Writing with marks or letters for many purposes is a goal of the Head Start ELOF (P-LIT 6, P-LIT 2); the Kindergarten writing standards (W.K.1 to W.K.3) ask for a whole opinion, fact or story text."
   },
+  "K:make-a-list": {
+   "none": "not yet read against this curriculum",
+   "by": "review"
+  },
   "K:spoken-written-words": {
    "rows": [
     {
@@ -3844,6 +3848,10 @@
    ],
    "by": "code"
   },
+  "K:finish-the-rhyme": {
+   "none": "not yet read against this curriculum",
+   "by": "review"
+  },
   "K:same-or-different-words": {
    "rows": [
     {
@@ -3867,6 +3875,10 @@
    ],
    "by": "review",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:make-the-sounds": {
+   "none": "not yet read against this curriculum",
+   "by": "review"
   },
   "K:how-many-words": {
    "rows": [
@@ -4099,6 +4111,10 @@
    ],
    "by": "code"
   },
+  "K:decorate-a-word": {
+   "none": "not yet read against this curriculum",
+   "by": "review"
+  },
   "K:act-out-verbs": {
    "rows": [
     {
@@ -4165,6 +4181,10 @@
      "by": "authored"
     }
    ],
+   "by": "review"
+  },
+  "K:feel-with-a-character": {
+   "none": "not yet read against this curriculum",
    "by": "review"
   },
   "K:story-who-where": {
@@ -4242,6 +4262,10 @@
      "by": "authored"
     }
    ],
+   "by": "review"
+  },
+  "K:real-or-made-up": {
+   "none": "not yet read against this curriculum",
    "by": "review"
   },
   "K:tale-characters": {
@@ -4337,6 +4361,10 @@
    "by": "review",
    "noneSchool": "Following spoken directions of one to three steps is a goal of the Head Start ELOF (P-LC 2); the Common Core names no Kindergarten standard for it."
   },
+  "K:listen-to-an-explanation": {
+   "none": "not yet read against this curriculum",
+   "by": "review"
+  },
   "K:talk-rules": {
    "rows": [
     {
@@ -4351,6 +4379,14 @@
      "by": "authored"
     }
    ],
+   "by": "review"
+  },
+  "K:opinions-i-hear": {
+   "none": "not yet read against this curriculum",
+   "by": "review"
+  },
+  "K:look-back-on-a-talk": {
+   "none": "not yet read against this curriculum",
    "by": "review"
   },
   "K:voice-that-fits": {
@@ -4373,6 +4409,10 @@
      "grade": "K"
     }
    ],
+   "by": "review"
+  },
+  "K:why-we-talk": {
+   "none": "not yet read against this curriculum",
    "by": "review"
   },
   "K:greet-ask-and-tell": {
@@ -4429,6 +4469,10 @@
   "K:tell-an-experience": {
    "none": "the point names no standard of these documents (\"READINESS:tell-an-experience\")",
    "by": "code"
+  },
+  "K:stay-on-topic": {
+   "none": "not yet read against this curriculum",
+   "by": "review"
   },
   "K:say-what-i-did": {
    "rows": [
@@ -4498,6 +4542,10 @@
    "by": "review",
    "noneSchool": "Using new words from a read-aloud is a goal of the Head Start ELOF (P-LC 6); the Common Core asks it of Kindergarten (L.K.6)."
   },
+  "K:use-new-words-in-talk": {
+   "none": "not yet read against this curriculum",
+   "by": "review"
+  },
   "K:speak-clearly": {
    "rows": [
     {
@@ -4506,6 +4554,10 @@
      "grade": "K"
     }
    ],
+   "by": "review"
+  },
+  "K:watch-your-listeners": {
+   "none": "not yet read against this curriculum",
    "by": "review"
   },
   "K:pictures-and-words": {
@@ -5067,6 +5119,10 @@
   "K:ways-to-send-a-message": {
    "none": "the point names no standard of these documents (\"READINESS:ways-to-send-a-message\")",
    "by": "code"
+  },
+  "K:my-own-message": {
+   "none": "not yet read against this curriculum",
+   "by": "review"
   },
   "K:what-to-share-online": {
    "none": "the point names no standard of these documents (\"READINESS:what-to-share-online\")",

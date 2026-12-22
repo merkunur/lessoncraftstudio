@@ -6169,7 +6169,7 @@
   },
   "K-163": {
     "title": "Ma première règle : je trace des traits droits",
-    "instruction": "Relie les points avec la règle.",
+    "instruction": "Relie les croix avec la règle.",
     "printTitle": "Ma première règle"
   },
   "K-164": {
@@ -6239,7 +6239,7 @@
   },
   "G1-912": {
     "title": "La monnaie : compter, payer et rendre des euros",
-    "instruction": "Entoure ce qu’il faut pour payer.",
+    "instruction": "Dessine ce qu’il faut pour payer.",
     "printTitle": "Payer en euros"
   },
   "G1-913": {
@@ -6269,12 +6269,12 @@
   },
   "G1-918": {
     "title": "Tracer un carré, un rectangle et un triangle sur quadrillage",
-    "instruction": "Termine chaque figure avec ta règle.",
+    "instruction": "Complète un carré, un rectangle, un triangle.",
     "printTitle": "Tracer sur quadrillage"
   },
   "G1-919": {
     "title": "Le plan de la classe : où est assis chacun ?",
-    "instruction": "Écoute les indices et place les élèves.",
+    "instruction": "Place un élève, puis réponds aux questions.",
     "printTitle": "Le plan de la classe"
   },
   "G1-920": {

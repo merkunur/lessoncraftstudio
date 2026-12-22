@@ -18,14 +18,14 @@ function yearHtml(c, h) {
   // parts are all lessons of its own grade (the beginning of a later grade asks the year before)
   const entry = time === 'beginning' && c.sections.every((s) => gradeOf(s.unit) === g);
   const prev = GRADES[GRADES.indexOf(g) - 1];
-  const how = entry ? ui.tpYearHow_entry : time === 'beginning' ? fill(ui.tpYearHow_beginning, { prev: ui['yearGrade_' + prev] }) : ui['tpYearHow_' + time];
+  const how = entry ? ui.tpYearHow_entry : time === 'beginning' ? fill(ui.tpYearHow_beginning, { prev: ui['yearGrade_' + prev] }) : ui['tpYearHow_' + time + '_' + g] || ui['tpYearHow_' + time];
   // a unit of another grade (the beginning of Grades 1-3 asks the year before) carries its grade after its title
   const unitName = (s) => s.unitTitle + (gradeOf(s.unit) !== g ? ' ' + fill(ui.yearPartGrade, { grade: ui['yearGrade_' + gradeOf(s.unit)] }) : '');
   const from = (s) => '<b>' + esc(unitName(s)) + '</b>, ' + esc(fill(ui.lessonIn || ui.lessonRef, { n: s.unitLesson })) + (ui.lessonColon || ': ') + esc(s.lessonTitle);
   const total = c.sections.reduce((k, s) => k + s.cards, 0);
   const score = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td>' + from(s) + '</td><td>' + esc(s.typeTitle) + '</td><td class="n">' + s.cards + '</td></tr>').join('')
     + '<tr class="sum"><td></td><td><b>' + esc(ui.tpTotal) + '</b></td><td></td><td class="n">' + total + '</td></tr>';
-  const next = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td>' + from(s) + '</td><td>' + esc(fill(entry ? ui.tpYearTeach : ui.tpYearReteach, { unit: unitName(s), n: s.unitLesson, title: s.lessonTitle })) + '</td><td class="url">' + esc(HOST + '/' + loc + '/units/' + s.unitSlug + '#lesson-' + s.unitLesson) + '</td></tr>').join('');
+  const next = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td>' + from(s) + '</td><td>' + esc(fill(entry ? ui.tpYearTeach : ui.tpYearReteach, { unit: unitName(s), n: s.unitLesson, title: s.lessonTitle }).replace(loc === 'sv' ? /([?!])\.$/ : /$^/, '$1')) + '</td><td class="url">' + esc(HOST + '/' + loc + '/units/' + s.unitSlug + '#lesson-' + s.unitLesson) + '</td></tr>').join('');
   // the class record: the name, the form a child took, one column per part, the total
   const head = '<tr><th class="name">' + esc(ui.tpColName) + '</th><th class="ab">' + esc(ui.tpYearColForm) + '</th>' + c.sections.map((s) => '<th>' + s.part + '<small> /' + s.cards + '</small></th>').join('') + '<th>' + esc(ui.tpTotal) + '<small> /' + total + '</small></th></tr>';
   const line = '<tr><td class="name"></td><td class="ab"></td>' + c.sections.map(() => '<td></td>').join('') + '<td class="b"></td></tr>';

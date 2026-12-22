@@ -45,7 +45,7 @@ export default async function YearChecksPage({ locale, ui, page, units }: { loca
   const isEntry = (c: YearCheck) => page.grade === 'K' || c.parts.every((p) => unitOf(p.unit)?.grade === page.grade);
   const lead = (c: YearCheck) => (c.time === 'beginning'
     ? (isEntry(c) ? (ui[`yearLeadEntry_${page.grade}_${page.subject}`] ?? ui[`yearLeadEntry_${page.subject}`]) : fill(ui.yearLead_beginning, { prev: gradeLabel(prevGrade) }))
-    : ui[`yearLead_${c.time}`]);
+    : (ui[`yearLead_${c.time}_${page.grade}`] ?? ui[`yearLead_${c.time}`]));
   const unitOf = (id: string) => units.find((u) => u.id === id) ?? null;
   const file = (c: YearCheck, name: string) => teacherFileHref(locale, `checks/${c.id}/${name}`);
 

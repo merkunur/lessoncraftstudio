@@ -73,6 +73,7 @@ function corner(p, q, r, s = 11, c = C.red) { const u = (a, b) => { const l = Ma
 function ticks(p, q, n = 1, c = C.blue) { const mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2, l = Math.hypot(q[0] - p[0], q[1] - p[1]), ux = (q[0] - p[0]) / l, uy = (q[1] - p[1]) / l; let b = ''; for (let i = 0; i < n; i++) { const k = (i - (n - 1) / 2) * 5, x = mx + ux * k, y = my + uy * k; b += line(x - uy * 6 - ux * 2, y + ux * 6 - uy * 2, x + uy * 6 + ux * 2, y - ux * 6 + uy * 2, { c, w: 2 }); } return `<g data-fm-tick="${n}">${b}</g>`; }
 /** fig { pts: [[x,y]..] in units of s px, names?, right?: [i..], equal?: [[side, n]..], fill?, circle?: { c: [x,y], r }, segs?: [[p,q]..], dots?: [[x,y,name]] } */
 function figure(F, s, o = {}) {
+  const LB = [], tag = (x, y, t, fs, q) => { LB.push([x, y, String(t).length * fs * 0.3 + 3, fs * 0.62]); return txt(x, y, t, fs, q); };
   const pad = o.pad === undefined ? 20 : o.pad, all = [...(F.pts || []), ...(F.dots || []).map((d) => [d[0], d[1]]), ...(F.segs || []).flatMap((z) => [z[0], z[1]])]; if (F.circle) { const { c, r } = F.circle; all.push([c[0] - r, c[1] - r], [c[0] + r, c[1] + r]); }
   const x0 = Math.min(...all.map((p) => p[0])), y0 = Math.min(...all.map((p) => p[1])), w = (Math.max(...all.map((p) => p[0])) - x0) * s + 2 * pad, h = (Math.max(...all.map((p) => p[1])) - y0) * s + 2 * pad, P = ([x, y]) => [(x - x0) * s + pad, (y - y0) * s + pad];
   let b = ''; const pts = (F.pts || []).map(P), n = pts.length; if (n) b += poly(pts, { f: F.fill || 'none', w: 2.4 });
@@ -82,10 +83,12 @@ function figure(F, s, o = {}) {
   for (const i of F.right || []) b += corner(pts[(i + n - 1) % n], pts[i], pts[(i + 1) % n]);
   for (const [i, k] of F.equal || []) b += ticks(pts[i], pts[(i + 1) % n], k);
   const cx = pts.reduce((q, p) => q + p[0], 0) / (n || 1), cy = pts.reduce((q, p) => q + p[1], 0) / (n || 1);
-  (F.names || []).forEach((nm, i) => { if (!nm) return; const [x, y] = pts[i], l = Math.hypot(x - cx, y - cy) || 1; b += txt(x + (x - cx) / l * 12, y + (y - cy) / l * 12, nm, 16); });
-  for (const [x, y, nm, dx = 0, dy = -13] of F.dots || []) { const [X, Y] = P([x, y]); b += line(X - 5, Y - 5, X + 5, Y + 5, { w: 2, c: C.redD }) + line(X - 5, Y + 5, X + 5, Y - 5, { w: 2, c: C.redD }); if (nm) b += txt(X + dx, Y + dy, nm, 16); }
-  for (const [p, q, tx] of F.dims || []) { const a = P(p), c = P(q), m = [(a[0] + c[0]) / 2, (a[1] + c[1]) / 2], l = Math.hypot(c[0] - a[0], c[1] - a[1]), nx = -(c[1] - a[1]) / l, ny = (c[0] - a[0]) / l, si = o.dimSide || 1; b += txt(m[0] + nx * (Math.abs(nx) > 0.7 ? 25 : 15) * si, m[1] + ny * 13 * si, tx, 14, { fill: T.teal }); }
-  return svg(w, h, b, o.attrs || 'data-fm-figure="1"');
+  (F.names || []).forEach((nm, i) => { if (!nm) return; const [x, y] = pts[i], l = Math.hypot(x - cx, y - cy) || 1; b += tag(x + (x - cx) / l * 12, y + (y - cy) / l * 12, nm, 16); });
+  for (const [x, y, nm, dx = 0, dy = -13] of F.dots || []) { const [X, Y] = P([x, y]); b += line(X - 5, Y - 5, X + 5, Y + 5, { w: 2, c: C.redD }) + line(X - 5, Y + 5, X + 5, Y - 5, { w: 2, c: C.redD }); if (nm) b += tag(X + dx, Y + dy, nm, 16); }
+  for (const [p, q, tx] of F.dims || []) { const a = P(p), c = P(q), m = [(a[0] + c[0]) / 2, (a[1] + c[1]) / 2], l = Math.hypot(c[0] - a[0], c[1] - a[1]), nx = -(c[1] - a[1]) / l, ny = (c[0] - a[0]) / l, si = o.dimSide || 1; b += tag(m[0] + nx * (Math.abs(nx) > 0.7 ? 25 : 15) * si, m[1] + ny * 13 * si, tx, 14, { fill: T.teal }); }
+  // no label is cut at the edge of the drawing: the frame grows on the side that needs room
+  const l = Math.max(0, ...LB.map((t) => t[2] - t[0])), r = Math.max(0, ...LB.map((t) => t[0] + t[2] - w)), u = Math.max(0, ...LB.map((t) => t[3] - t[1])), d = Math.max(0, ...LB.map((t) => t[1] + t[3] - h));
+  return svg(w + l + r, h + u + d, l || u ? `<g transform="translate(${f1(l)} ${f1(u)})">${b}</g>` : b, o.attrs || 'data-fm-figure="1"');
 }
 /** squared or dotted paper cols x rows of s px, with things on it: figs [[pts], {dash,c,close}], marks [[x,y,name]], right [[p,q,r]] */
 function paper(cols, rows, s, o = {}) {

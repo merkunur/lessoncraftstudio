@@ -67,7 +67,7 @@ function drie({ level, v }, rng) {
   if (level === 1) {
     const l = even(rng, D3B.filter((x) => x.g === 'voor'), 6, v, 'd1');
     h += regel(['Hak het woord: s - t - r - i - k. Hoor je drie medeklinkers? Schrijf er dan drie.']);
-    h += bak(l, 'Schrijf vooraan de drie letters. In elk hokje één letter.');
+    h += bak(l, 'Schrijf vooraan de drie letters. In elk hokje één letter.', 86);
     h += X.sec('Lees de woorden. Tel de letters vóór de klinker en schrijf het cijfer.', () => X.row(mix(rng, [[X.nth(['spring', 'straat', 'strooi'], v), 3], [X.nth(['stoel', 'slak', 'trein', 'brood'], v), 2], [X.nth(['strik', 'sprong', 'streep'], v + 1), 3], [X.nth(['vis', 'boom', 'pen'], v), 1]]).map(([w, n]) => X.card(X.row(X.t(w, 20) + X.ans(n, { w: 36, h: 36, calc: 'telvoor:' + w, keyText: `${w} ${n}` }), 10), 161, 54, 'justify-content:center;')).join(''), 10));
     h += X.sec('Schrijf de zes woorden van opdracht 1 nog een keer. Vergeet geen letter.', () => { X.pushKey('3a', l.map((x) => x.w).join(', ')); return X.grid(l.map((x, i) => X.row(numDot(i + 1) + line1(H2 - 30, x.w, 50), 6)), 2, 5); });
   } else if (level === 2) {
@@ -228,8 +228,8 @@ function kiesgroep({ level, v }, rng) {
     h += X.sec('Kies een paar van dit blad. Schrijf met elk woord een zin.', () => LN(2, 50));
   } else {
     const f = X.nth(S.fout, v), mis = f.z.flatMap((s) => [...s.matchAll(/\{([^=]+)=([^}]+)\}/g)].map((m) => [m[1], m[2]]));
-    h += K.verhaal(f.t, f.z.map((s) => s.replace(/\{([^=]+)=[^}]+\}/g, '$1')), { numbers: false, fs: 19, lh: 31 }).replace(/ data-nl-read="1"/g, '');
-    h += X.sec(`In de tekst staan ${['nul', 'één', 'twee', 'drie', 'vier', 'vijf', 'zes'][mis.length]} fouten. Zet er een streep onder. Schrijf elk woord goed op.`, () => X.grid(mis.map((m, i) => X.row(numDot(i + 1) + X.ans(m[1], { w: H2 - 40, h: 44, write: m[1], calc: 'herstel:' + m[0], keyText: `${m[0]} → ${m[1]}` }), 8)), 2, 7));
+    h += K.verhaal(f.t, f.z.map((s) => s.replace(/\{([^=]+)=[^}]+\}/g, '$1')), { numbers: false, fs: 19, lh: 34 }).replace(/ data-nl-read="1"/g, '');
+    h += X.sec(`In de tekst staan ${['nul', 'één', 'twee', 'drie', 'vier', 'vijf', 'zes'][mis.length]} fouten. Zet er een streep onder. Schrijf elk woord goed op.`, () => X.grid(mis.map((m, i) => X.row(numDot(i + 1) + X.ans(m[1], { w: H2 - 40, h: 50, write: m[1], calc: 'herstel:' + m[0], keyText: `${m[0]} → ${m[1]}` }), 8)), 2, 7));
     h += X.sec('Maak de regel af in je eigen woorden.', () => ['Je schrijft één klinker als', 'Je schrijft twee medeklinkers als'].map((s) => X.col(X.t(s, 18) + LN(1, 50), 1)).join(''));
   }
   X.note('Laat het kind elk woord hardop in klankgroepen zeggen voordat het kiest. De woorden zonder betekenis bij de plaatjes (zoals “panen”) laten zien wat je leest als de regel niet klopt.'); return h;
@@ -315,7 +315,7 @@ function klein({ level, v }, rng) {
     h += X.sec('Schrijf de zes kleine woorden op, met “het” ervoor.', () => { X.pushKey('2a', l.map((x) => 'het ' + x.k).join(', ')); return X.grid(l.map((x, i) => X.row(numDot(i + 1) + line1(H2 - 30, 'het ' + x.k, 50), 6)), 2, 5); });
   } else if (level === 2) {
     const l = even(rng, KJ, 12, v, 'j2'), g = (k) => l.filter((x) => x.g === k);
-    h += X.sec('Maak elk woord klein. Schrijf het in het goede vak.', () => { ['je', 'tje'].forEach((k, i) => X.pushKey(`1${'ab'[i]}`, `${k}: ${g(k).map((x) => x.k).join(', ')}`)); return X.cream(`<div style="display:flex;flex-wrap:wrap;gap:4px 26px;width:${W - 32}px">${l.map((x) => X.t(x.w, 19)).join('')}</div>`, W, 66, 'padding:0 16px;') + X.row(['je', 'tje'].map((k) => X.card(X.col(X.t(`met ${k}`, 18, { style: `color:${T.teal}` }) + X.lines(6, { w: H2 - 28, h: 46, gap: 1 }), 3), H2, 322, 'padding:6px 14px;', ` data-nl-sort="klein ${k}:${g(k).map((x) => x.k).join(',')}"`)).join(''), 10); });
+    h += X.sec('Maak elk woord klein. Schrijf het in het goede vak.', () => { ['je', 'tje'].forEach((k, i) => X.pushKey(`1${'ab'[i]}`, `${k}: ${g(k).map((x) => x.k).join(', ')}`)); return X.cream(`<div style="display:flex;flex-wrap:wrap;gap:4px 26px;width:${W - 32}px">${l.map((x) => X.t(x.w, 19)).join('')}</div>`, W, 66, 'padding:0 16px;') + X.row(['je', 'tje'].map((k) => X.card(X.col(X.t(`met ${k}`, 18, { style: `color:${T.teal}` }) + X.lines(6, { w: H2 - 28, h: 50, gap: 1 }), 3), H2, 346, 'padding:6px 14px;', ` data-nl-sort="klein ${k}:${g(k).map((x) => x.k).join(',')}"`)).join(''), 10); });
     const z = X.deal(KJ.filter((x) => !l.includes(x)), 3, v, 'j2z'); const pos = X.positions(rng, 3, 2);
     h += X.sec('Zeg je de of het? Omcirkel.', () => X.row(z.map((x, i) => X.card(X.row(wpick(rng, 'het', ['de'], pos[i], { fs: 17, h: 32, minW: 38, pad: 6, gap: 5, calc: 'lidklein:' + x.k, keyText: `het ${x.k}` }) + X.t(x.k, 18), 8), 218, 50, 'justify-content:center;')).join(''), 10));
   } else {
@@ -341,7 +341,7 @@ function meervoud({ level, v }, rng) {
     h += X.sec('Kies twee woorden. Schrijf er een zin mee over meer dan één.', () => LN(1, 52));
   } else {
     const l = X.deal(S.meer.raar, 6, v, 'm3', 2), z = X.deal(S.meer.zin, 3, v, 'm3z', 3), pos = X.positions(rng, 6, 2); void pos;
-    h += X.sec('Deze woorden zijn anders. Zeg ze samen en schrijf het woord voor meer dan één.', () => cards(l, (x, i) => { X.pushKey(`1${'abcdef'[i]}`, x[1]); return spread(X.row(X.t(x[0], 19) + arrow, 8) + line1(200, x[1], 48)); }, { h: 60 }));
+    h += X.sec('Deze woorden zijn anders. Schrijf het woord voor meer dan één.', () => cards(l, (x, i) => { X.pushKey(`1${'abcdef'[i]}`, x[1]); return spread(X.row(X.t(x[0], 19) + arrow, 8) + line1(200, x[1], 48)); }, { h: 60 }));
     h += X.sec('Maak er meer dan één van. Let op: ook het woord met wat zij doen verandert.', () => z.map((r, i) => { X.pushKey(`2${'abc'[i]}`, r[1]); return X.col(X.row(X.num(i) + X.t(r[0], 19), 10) + line1(W, r[1], 52), 1); }).join(''));
     h += X.sec('Schrijf zelf een zin over meer dan één dier.', () => LN(1, 50));
   }

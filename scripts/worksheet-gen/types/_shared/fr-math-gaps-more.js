@@ -42,7 +42,7 @@ function timeline(a, b, o = {}) {
 const pvt = (heads, rows, o = {}) => M.table([heads, ...rows], heads.map(() => o.w || 92), { h: o.h || 34, hh: 30, fs: o.fs || 17 });
 
 /** a quarter with streets: 4 × 3 blocks, names of streets, a building in each block; path along the crossings */
-const VS = ['rue des Lilas', 'rue du Moulin', 'rue Victor-Hugo', 'rue des Écoles', 'rue de la Poste', 'rue du Pont'], HS = ['avenue de la Gare', 'rue du Stade', 'rue de la Mairie', 'avenue des Tilleuls'];
+const VS = ['rue des Lilas', 'rue du Moulin', 'rue du Château', 'rue des Écoles', 'rue de la Poste', 'rue du Pont'], HS = ['avenue de la Gare', 'rue du Stade', 'rue de la Mairie', 'avenue des Tilleuls'];
 const BATS = [['l’école', '#F6D77A'], ['la mairie', '#F0C3B8'], ['la boulangerie', '#EBD3AE'], ['la piscine', '#BFDDF0'], ['le parc', '#BFE0B6'], ['la gare', '#D9D2C6'], ['la bibliothèque', '#E0CDEB'], ['le stade', '#CDE5BF'], ['le musée', '#F3D9B0'], ['la poste', '#F6E08A'], ['la pharmacie', '#C9E8DA'], ['le cinéma', '#E7C4D4'], ['l’hôpital', '#E3ECF2'], ['le marché', '#F8D2A4']];
 const T0 = { cols: 4, rows: 3, bw: 132, bh: 70, st: 42 };
 /** a street name on two short lines, to be read from the side */

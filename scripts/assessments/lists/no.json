@@ -54,6 +54,12 @@
   ],
   "G2-255": [
    "G2-256"
+  ],
+  "G1-148": [
+   "G1-149"
+  ],
+  "G1-233": [
+   "G1-234"
   ]
  },
  "sameGiven": [],
@@ -73,7 +79,8 @@
   "K-606": "^(1\\d|20)$",
   "G2-260": "^(200|400|500|600|800|1000|1500)$",
   "G3-355": "^0\\d:",
-  "G1-266": "^4\\|4\\|8$"
+  "G1-266": "^4\\|4\\|8$",
+  "G1-574": "^1:"
  },
  "pairKind": [],
  "sameLook": [
@@ -90,7 +97,6 @@
   "K-632": "→ (\\d+\\|)*\\d*0(\\||$)",
   "G2-502": "\\d \\d (0 − \\d \\d [1-9]|1 − \\d \\d [2-9]|2 − \\d \\d [3-9]|3 − \\d \\d [4-9]|4 − \\d \\d [5-9]|5 − \\d \\d [6-9]|6 − \\d \\d [7-9]|7 − \\d \\d [89]|8 − \\d \\d 9)",
   "G3-389": "^[^→]*(^|\\D)\\d*5(\\D|$)",
-  "G1-148": "→ \\d+:30$",
   "G1-237": "→ \\d+:(15|45)$"
  },
  "mixKinds": [
@@ -104,7 +110,6 @@
   "K-065",
   "G2-352",
   "G3-376",
-  "G1-148",
   "G1-237"
  ],
  "avoidPicturesOf": {
@@ -1600,7 +1605,8 @@
   "G3-309": 1,
   "G3-310": 1,
   "G3-376": 2,
-  "G1-237": 2
+  "G1-237": 2,
+  "G1-574": 1
  },
  "onlyText": {
   "G2-223": "([1-9]00 \\+.*){2}",
@@ -1642,6 +1648,7 @@
   "G3-342": "data-lcs-shape=\"(pentagon|square|diamond|triangle)\"",
   "G2-518": "data-lcs-regroup=\"(join|join-new|apart|compare)\"",
   "G2-262": "webp",
+  "G1-383": "grid-column:1 / -1",
   "G2-252": "^(?![^]*webp)"
  },
  "otherNums": [
@@ -1687,7 +1694,11 @@
   "G3-376": "nckind",
   "G3-310": "*",
   "G2-216": "*",
-  "G2-217": "*"
+  "G2-217": "*",
+  "G1-228": "*",
+  "G1-231": "*",
+  "G1-232": "*",
+  "G1-574": "*"
  },
  "shapesOk": [
   "K-066",
@@ -1754,7 +1765,10 @@
   "G1-148",
   "G3-310",
   "G2-216",
-  "G3-371"
+  "G3-371",
+  "G1-228",
+  "G1-231",
+  "G1-232"
  ],
  "otherWords": [
   "G2-518",
@@ -2230,7 +2244,7 @@
   "G1-383": "Les gåten. Sett ring rundt navnet på figuren.",
   "G1-432": "Tegn over den stiplede streken, så de to sidene blir like.",
   "G1-155": "To bilder mangler. Tegn en strek fra hvert bilde til den tomme ruta der det hører til.",
-  "G1-160": "Tegn en strek fra hvert bilde til boksen der det hører til.",
+  "G1-160": "Tegn en strek fra bildet til boksen der det hører til.",
   "G1-146": "Tell hver sort. Skriv i tabellen hvor mange det er.",
   "G1-141": "Tell bildene i hver rad. Skriv hvor mange det er.",
   "G1-143": "Les av hvor høy hver søyle er. Skriv tallet.",
@@ -2247,14 +2261,14 @@
   "G1-563": "Tell tierstavene. Skriv hvor mange tiere det er. Skriv så tallet.",
   "G1-120": "Tell tierne og enerne. Skriv tallet.",
   "G1-121": "Les tallet. Sett ring rundt klossene som viser tallet.",
-  "G1-122": "Tell tierstavene og enerne. Skriv tallene som mangler i regnestykket.",
+  "G1-122": "Tell tierstavene. Skriv tallene som mangler i regnestykket.",
   "G1-133": "Se på klossene. Sett ring rundt regnestykket som viser tierne og enerne.",
   "G1-135": "Skriv 1 ved det minste tallet, 2 ved det mellomste og 3 ved det største.",
   "G1-136": "Skriv 1 ved det største tallet, 2 ved det mellomste og 3 ved det minste.",
   "G1-257": "Fyll ut alle de tomme rutene om dagens tall.",
   "G1-256": "Fyll ut alle de tomme rutene om dagens tall.",
   "G1-310": "Dette er en bit av hundrerruta. Ett tall står der allerede. Skriv tallene som mangler.",
-  "G1-131": "Skriv tallet som er 1 mindre, og tallet som er 1 mer.",
+  "G1-131": "Skriv tallene som mangler. Se hvor mye du skal trekke fra, og hvor mye du skal legge til.",
   "G1-132": "Skriv tallet som er 10 mindre, og tallet som er 10 mer.",
   "G2-321": "Begynn på tallet, og følg pilene i hundrerruta: opp er 10 mindre, ned er 10 mer, til venstre er 1 mindre, til høyre er 1 mer. Skriv hvor du lander.",
   "G2-322": "De to pilene peker på samme rute i hundrerruta. Skriv det hemmelige tallet.",
@@ -2431,6 +2445,9 @@
   "G3-310": 24,
   "K-368": 24,
   "G2-216": 24,
-  "G2-217": 24
+  "G2-217": 24,
+  "G1-228": 24,
+  "G1-232": 24,
+  "G1-574": 32
  }
 }

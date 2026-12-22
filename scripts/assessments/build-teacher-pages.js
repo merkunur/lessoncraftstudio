@@ -36,6 +36,12 @@ const checks = JSON.parse(fs.readFileSync(path.join(REPO, 'out', 'assessments', 
 const { yearHtml } = require('./lib/year-pages');
 const { placementHtml } = require('./lib/placement-pages');
 const units = new Map(JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'units', 'units.' + loc + '.json'), 'utf8')).units.map((u) => [u.id, u]));
+// (2026-12-22) a type made per letter or per word group carries a placeholder in its title ("Veckans bokstav: {U} {L}"):
+// the page names the worksheet as the lesson does. Swedish first; the other languages follow with their next build.
+if (loc === 'sv') for (const c of checks) for (const s of c.sections) if (/\{[A-Za-z_]+\}/.test(s.typeTitle || '')) {
+  const u = units.get(s.unit || c.unit), l = u && u.lessons.find((x) => x.n === (s.unitLesson || s.lesson)), p = l && (l.paper || []).find((x) => x.type === s.type);
+  s.typeTitle = p ? p.title : s.typeTitle.replace(/\s*:?\s*\{[A-Za-z_]+\}.*$/, '');
+}
 const { frSpaces } = require('../daily/fr-spaces.js');
 const esc = (s) => String(frSpaces(loc, s)).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : '{' + k + '}'));

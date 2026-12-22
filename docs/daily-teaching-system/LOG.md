@@ -2992,3 +2992,10 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - German unit pages showed "{L} Angebote in {W} Wochen" raw in 125 descriptions: assemble.js now fills them, gate P1 refuses any unfilled placeholder.
 - Curricula: every topic of the year plans read against the goal texts (sv 193, fr 327, nl 556, no 499 points; 2,450 rows). Goals still without a lesson: `lcs-stage-d/stage-p/crosswalk-3/open-goals-<l>.tsv`; French maths 129 is the biggest gap (brief MATH-GAPS.md).
 - French CP year: 14 units, 112 lessons, notes and guides ready, native review running.
+
+## 2026-12-22 (6) — PARALLEL ROUNDS 7-8 (pages; corrected Norwegian sources)
+- Readers: 300 live in each of sv, fr, no, nl (unchanged). Live pages: French grande section (yic, 855), Swedish NO/SO/idrott åk 2 (yha, 855), Dutch groep 3 taal (yja, 930). 2ca0a88dc pushed; its deploy also brings the printed-only list for yha and yja.
+- FOUND: title and description took the grade from the type's NUMBER, so 48 Swedish preschool types said "Förskoleklass" (the six-year-olds). Each batch now sets `ageRangeByLocale` in its native entry (rule in BUILD-PAGES.md). yhe (sv förskola, 720) made again before publishing; 22 types already live (330 hidden pages: yfz, yha, yia, yib, yic, yja) are remade and renewed in place (`stage-p/publish/age-fix.txt`).
+- Swedish förskoleklass year (41 units, 525 sub packs, unit checks) written; förskola theme year (36 weeks, 234 activities) reviewed: 45 must, 73 should, in its one fix round. The faults of all four unit reviews stand in BUILD-UNITS.md so the next languages avoid them.
+- Render places 12 (measured with 10: about 53 % CPU, 38 GB free).
+- Next: publish yhe and yka, renew the 330 pages, place Swedish NO/SO units (sv-units-noso), then the förskola year; HANDOFF item 0.

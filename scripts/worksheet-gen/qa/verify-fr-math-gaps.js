@@ -277,7 +277,7 @@ function keyCheck(where, id, calc, key, opts, $it, $, rows) {
     case 'x8': for (const o of opts) { const m = /^le double de (\d+) × (\d+)$/.exec(norm(o)), v = m ? 2 * m[1] * m[2] : val(o); F((v === 8 * n[0]) === (norm(o) === K), `« ${norm(o)} »`); } return;
     case 'mesurecm': num(Math.floor(n[0] / 10)); return;
     case 'mesuremm': num(n[0] % 10); return;
-    case 'unitephrase': F({ 'Le trajet en train de Lille à Lyon : 690': 'km', 'La hauteur d’une bouteille : 30': 'cm', 'La mine d’un crayon : 2': 'mm', 'La longueur d’un autobus : 12': 'm', 'La hauteur d’une montagne : 2500': 'm', 'La largeur d’une main d’enfant : 6': 'cm', 'Une pomme pèse 150': 'g', 'Un chat pèse 4': 'kg', 'Un biscuit pèse 8': 'g', 'Une chaise pèse 3': 'kg', 'Une lettre pèse 20': 'g', 'Un chien pèse 18': 'kg' }[rest.replace(/ \[.*$/, '')] === K, 'the unit'); return;
+    case 'unitephrase': F({ 'Le trajet en voiture de Lille à Lyon : 690': 'km', 'La hauteur d’une bouteille : 30': 'cm', 'La mine d’un crayon : 2': 'mm', 'La longueur d’un autobus : 12': 'm', 'La hauteur d’une montagne : 2500': 'm', 'La largeur d’une main d’enfant : 6': 'cm', 'Une pomme pèse 150': 'g', 'Un chat pèse 4': 'kg', 'Un biscuit pèse 8': 'g', 'Une chaise pèse 3': 'kg', 'Une lettre pèse 20': 'g', 'Un chien pèse 18': 'kg' }[rest.replace(/ \[.*$/, '')] === K, 'the unit'); return;
     case 'perim': { const v = perim(pt(raw)); num(v); return; }
     case 'plusper': { const [a, b] = raw.split('|').map((x) => perim(pt(x))); is(a > b ? 'A' : 'B'); F(Math.abs(a - b) > 0.8, `the two outlines differ by ${Math.abs(a - b).toFixed(1)} cm only`); return; }
     case 'grad': { num(n[0]); const f = Number($c.find('[data-fm-vessel]').attr('data-fm-fill')); F(same(f, 10 * n[0]), `the jug is drawn at ${f} %`); return; }
@@ -399,7 +399,7 @@ function poisons() {
     const puppeteer = require(require.resolve('puppeteer', { paths: [WG] })), { renderInstance } = require(path.join(WG, 'render', 'render-instance.js')), { runLints } = require(path.join(WG, 'qa', 'lints.js'));
     const OUTD = path.join(require('os').tmpdir(), 'verify-fr-math-gaps'); fs.mkdirSync(OUTD, { recursive: true });
     let browser = await puppeteer.launch({ headless: 'new' }), pg = await browser.newPage(), rendered = 0;
-    const clipped = () => pg.evaluate(() => { const out = []; for (const el of document.querySelectorAll('main.ws-body *')) { if (el.closest('svg')) continue; const cs = getComputedStyle(el); if (cs.whiteSpace !== 'nowrap' || cs.display === 'inline' || !el.clientWidth) continue; if (el.scrollWidth > el.clientWidth + 2) out.push(`a one-line text cut off: "${(el.textContent || '').trim().slice(0, 50)}"`); } return out.slice(0, 3); });
+    const clipped = () => pg.evaluate(() => { const out = []; for (const el of document.querySelectorAll('main.ws-body *')) { if (el.closest('svg')) continue; const cs = getComputedStyle(el); if (cs.whiteSpace !== 'nowrap' || cs.display === 'inline' || !el.clientWidth) continue; if (el.scrollWidth > el.clientWidth + 2) out.push(`a one-line text cut off: "${(el.textContent || '').trim().slice(0, 50)}"`); } for (const e of document.querySelectorAll('main.ws-body svg text')) { const s = e.ownerSVGElement.getBoundingClientRect(), b = e.getBoundingClientRect(); if (b.left < s.left - 1.5 || b.right > s.right + 1.5 || b.top < s.top - 3 || b.bottom > s.bottom + 3) out.push(`a label cut at the edge of its drawing: "${e.textContent}"`); } for (const e of document.querySelectorAll('[data-fm-table]')) { const h = [...e.children].reduce((q, c) => q + c.getBoundingClientRect().height, 0); if (e.clientHeight > h + 3) out.push('a table taller than its rows'); } return out.slice(0, 3); });
     const strs = (id, lv) => withLevelInstruction(resolveStrings(id, 'fr', types[id]), id, lv, 'fr');
     const shot = async (id, lv, v) => renderInstance({ type: types[id], theme: null, unit: null, difficulty: lv, locale: 'fr', strings: strs(id, lv), variant: v, page: pg, outDir: OUTD, baseName: 'page' });
     try {
@@ -418,7 +418,8 @@ function poisons() {
         await PR('stack too short', () => { const r = document.querySelector('[data-dk]'); r.style.minHeight = '0'; [...r.children].filter((c) => c.tagName !== 'STYLE').slice(1).forEach((c) => c.remove()); }, /stack/);
         await PR('a text out of its card', () => { const c = document.querySelector('.l2-card .fr-t'); c.textContent = 'un texte beaucoup trop long pour tenir dans cette petite carte de la page de CE2, vraiment beaucoup trop long pour elle et pour toutes les autres'; }, /out of|cut off|overflow|clip/);
         await PR('a colour outside the palette', () => { document.querySelector('[data-dk] .fr-t').insertAdjacentHTML('beforeend', '<svg width="6" height="6" viewBox="0 0 6 6"><rect width="6" height="6" fill="#12AB56"/></svg>'); }, /palette|colou?r/);
-        console.log(`poisons of the rendered page: ${killed} of 4 caught`);
+        await PR('a label cut at the edge', () => { document.querySelector('[data-dk] .fr-t').insertAdjacentHTML('beforeend', '<svg width="30" height="20" viewBox="0 0 30 20"><text x="1" y="14" font-size="14" text-anchor="middle">24</text></svg>'); }, /label cut/);
+        console.log(`poisons of the rendered page: ${killed} of 5 caught`);
       }
     } finally { try { await browser.close(); } catch (e) { /* closed */ } }
   }

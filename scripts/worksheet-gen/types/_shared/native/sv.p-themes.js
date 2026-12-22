@@ -12,7 +12,8 @@ const entry = ({ mode, full, short }) => ({
   build: ({ difficulty }, ctx) => K.buildMode(mode, MODES[mode], difficulty, ctx),
   verify: K.verify,
   levelSetWords: K.levelSetWords,
-  chain: (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), sv: { full, short } } }),
+  // förskola, 3 to 5 years: without the age the title would say "Förskoleklass", the class of the six-year-olds
+  chain: (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), sv: { full, short } }, ageRangeByLocale: { ...(spec.ageRangeByLocale || {}), sv: '3-5' } }),
 });
 module.exports = Object.fromEntries(Object.entries(PAGES).map(([id, p]) => [id, entry(p)]));
 // these name no languages of their own, and their Swedish page was never published: the native page takes its place

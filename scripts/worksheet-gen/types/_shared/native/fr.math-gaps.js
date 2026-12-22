@@ -17,7 +17,7 @@ const SKILL = {
   'G3-635': ["35 × 100 = 3 500 et 9 × 40 = 360 : l’élève de CE2 comprend comment les chiffres changent de rang et multiplie de tête par des dizaines entières.", "Multiplier par 10, 100 et des dizaines."],
   'G3-636': ["23 × 7, c’est 20 × 7 et 3 × 7 : l’élève de CE2 coupe le nombre en dizaines et unités, ajoute les deux produits et découvre le passage par un nombre rond.", "Multiplier en décomposant en dizaines et unités."],
   'G3-910': ["Une trottinette quatre fois plus chère qu’un casque : l’élève de CE2 dessine des barres, distingue « 3 de plus » de « 3 fois plus » et résout des problèmes.", "Comprendre « fois plus » et « fois moins »."],
-  'G3-646': ["3 pantalons et 4 teeshirts, combien de tenues ? L’élève de CE2 range toutes les combinaisons dans un tableau ou un arbre et trouve la multiplication.", "Trouver toutes les combinaisons."],
+  'G3-646': ["3 pantalons et 4 tee-shirts, combien de tenues ? L’élève de CE2 range toutes les combinaisons dans un tableau ou un arbre et trouve la multiplication.", "Trouver toutes les combinaisons."],
   'G3-639': ["5 km 750 m, c’est 5 750 m : l’élève de CE2 relie le kilomètre au mètre, compare des distances et calcule la longueur d’une promenade à vélo.", "Relier et comparer des km et des m."],
   'G3-294': ["Un trombone pèse 1 g, une brique de lait 1 kg : l’élève de CE2 s’appuie sur des repères, lit une pesée sur la balance et estime avant de peser.", "Estimer, peser et écrire une masse."],
   'G3-295': ["Un colis, une recette, un sac à dos : l’élève de CE2 additionne, compare ou répète des masses, choisit la bonne unité et adapte une recette.", "Résoudre des problèmes de masses."],

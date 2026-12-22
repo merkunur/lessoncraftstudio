@@ -33,7 +33,7 @@
      "unitSlug": "comparer-des-quantites-grande-section",
      "lesson": 1,
      "key": "K:compare-groups",
-     "title": "Faire des paires : plus, moins ou autant",
+     "title": "Faire des paires : plus, moins ou autant",
      "type": "K-641",
      "grade": "K",
      "tasks": 2
@@ -57,7 +57,7 @@
      "unitSlug": "nombres-jusqu-a-20-la-dizaine-cp",
      "lesson": 7,
      "key": "K:count-forward-missing#nombres-jusqu-a-20",
-     "title": "Les nombres manquants jusqu'à 20",
+     "title": "Les nombres manquants jusqu’à 20",
      "type": "K-020",
      "grade": "1",
      "tasks": 1
@@ -69,7 +69,7 @@
      "unitSlug": "nombres-jusqu-a-100-cp",
      "lesson": 4,
      "key": "1:hundreds-chart#nombres-jusqu-a-100",
-     "title": "Le tableau des nombres jusqu'à 99",
+     "title": "Le tableau des nombres jusqu’à 99",
      "type": "G1-129",
      "grade": "1",
      "tasks": 1
@@ -594,18 +594,6 @@
     },
     {
      "step": 5,
-     "slot": 5,
-     "unit": "fr1-tables-addition",
-     "unitSlug": "tables-d-addition-et-soustraction-cp",
-     "lesson": 4,
-     "key": "1:missing-number-equations",
-     "title": "Le nombre manquant",
-     "type": "G1-218",
-     "grade": "1",
-     "tasks": 2
-    },
-    {
-     "step": 6,
      "slot": 6,
      "unit": "fr2-tables-addition",
      "unitSlug": "calcul-mental-tables-d-addition-ce1",
@@ -617,7 +605,7 @@
      "tasks": 2
     },
     {
-     "step": 7,
+     "step": 6,
      "slot": 7,
      "unit": "fr2-tables-addition",
      "unitSlug": "calcul-mental-tables-d-addition-ce1",
@@ -629,7 +617,7 @@
      "tasks": 1
     },
     {
-     "step": 8,
+     "step": 7,
      "slot": 8,
      "unit": "fr2-tables-addition",
      "unitSlug": "calcul-mental-tables-d-addition-ce1",
@@ -641,67 +629,68 @@
      "tasks": 2
     }
    ],
+   "notBuilt": [
+    {
+     "slot": 5,
+     "unit": "fr1-tables-addition",
+     "lesson": 4,
+     "key": "1:missing-number-equations",
+     "title": "Le nombre manquant"
+    }
+   ],
    "forms": {
     "A": {
      "pages": 3,
      "cards": [
       [
-       "4ee814b810c99b1d",
-       "b1270ad3bd365d1d"
+       "47e19efe58796ad1",
+       "ad9754026e918932"
       ],
       [
        "4f857feb5a16795d"
       ],
       [
-       "78d17935e94e6f18"
+       "d850d4cc63b65065"
       ],
       [
        "2e52528230f3fdf1"
       ],
       [
-       "ad9754026e918932",
-       "c7567a7a87cff221"
-      ],
-      [
        "325eb22007516b41",
-       "8e1bd14ec3e93e76"
+       "cd1793634f488536"
       ],
       [
        "fff3e9d88cf9c7c7"
       ],
       [
        "6f1ba5f67e290e15",
-       "47e19efe58796ad1"
+       "b1270ad3bd365d1d"
       ]
      ],
      "tasks": [
       [
-       "5a721da0fe9ca03c",
-       "eb146fd71b7ff213"
+       "c039aec3b7ed7a81",
+       "44e31b4f5dee3e6b"
       ],
       [
        "04e724b6b67cb244"
       ],
       [
-       "ec7d655e025af17c"
+       "2e1c46633d77d2cd"
       ],
       [
        "b1b835efa27ee908"
       ],
       [
-       "116ba23da8a0d28f",
-       "ee00a900d75360c4"
-      ],
-      [
        "caa86076d9d4a2c8",
-       "1f2c0550c51daa46"
+       "59d6086db80d5136"
       ],
       [
        "a9ed0d7da59d2083"
       ],
       [
        "bd161fb4983e98b7",
-       "2cb86a0494f53082"
+       "7bdef1ecfe939672"
       ]
      ],
      "more": [
@@ -716,7 +705,7 @@
       ],
       [
        [
-        "tk:0196b9d3603cf641"
+        "tk:5af762c50c37c816"
        ]
       ],
       [
@@ -726,18 +715,10 @@
       ],
       [
        [
-        "tk:d29626dceb3339c3"
-       ],
-       [
-        "tk:ad24d34d274ae0ef"
-       ]
-      ],
-      [
-       [
         "tk:a44dc038b2982348"
        ],
        [
-        "tk:a939662f5383fbc3"
+        "tk:ac6603090db11fc5"
        ]
       ],
       [
@@ -750,7 +731,7 @@
         "tk:1cf47467ab5443b8"
        ],
        [
-        "tk:27a47362984c1d82"
+        "tk:86d5036aad811730"
        ]
       ]
      ],
@@ -766,10 +747,6 @@
        null
       ],
       [
-       null
-      ],
-      [
-       null,
        null
       ],
       [
@@ -799,10 +776,6 @@
        "w + w = w + ? + ? = ? w w w w w"
       ],
       [
-       "one",
-       "one"
-      ],
-      [
        "w + w = ?",
        "w + w = ?"
       ],
@@ -816,8 +789,8 @@
      ],
      "sizes": [
       [
-       9,
-       7
+       10,
+       8
       ],
       [
        8
@@ -829,10 +802,6 @@
        20
       ],
       [
-       8,
-       6
-      ],
-      [
        17,
        13
       ],
@@ -841,7 +810,7 @@
       ],
       [
        12,
-       10
+       7
       ]
      ]
     },
@@ -849,62 +818,54 @@
      "pages": 3,
      "cards": [
       [
-       "0d00285b5c95ab18",
-       "27f2ed8773742b25"
+       "c1bcf4d6bf2022af",
+       "91c2c0cd8e56849f"
       ],
       [
        "32a7946f62a24d66"
       ],
       [
-       "75326a230b1a494d"
+       "5003c137f3845f4d"
       ],
       [
        "15eed3b7cff9d5bb"
       ],
       [
-       "c1bcf4d6bf2022af",
-       "d2b3b1ab82d83876"
-      ],
-      [
-       "fa52881fe2ac911a",
-       "3c14bec136e656ae"
+       "fca3d083167eaf6d",
+       "3dac45f0a89956ad"
       ],
       [
        "2b87abb48e766d3c"
       ],
       [
        "984e6d549befda83",
-       "eec9912c0c4ee2d1"
+       "851c626c8407fe48"
       ]
      ],
      "tasks": [
       [
-       "d59d3c6aba4cf269",
-       "7c09fc49b4f1867d"
+       "bd920432fe1a7ec9",
+       "be882c80fcaca780"
       ],
       [
        "5f196a2be8a0b6fd"
       ],
       [
-       "6ee5b1f12c78dd44"
+       "3413a423b9737ad9"
       ],
       [
        "fcdecd8a5b55624f"
       ],
       [
-       "215ca1e39c9e484b",
-       "19f44ee8d25fbeb5"
-      ],
-      [
-       "002857815a33ba66",
-       "b0a632e96b90cdc3"
+       "4e2d1efd90d8614b",
+       "dc867c49105b98c6"
       ],
       [
        "1e220c59dbe76e8d"
       ],
       [
        "be70caf01614d82c",
-       "0e8f6af9b5988a6f"
+       "b78a55cedb30618b"
       ]
      ],
      "more": [
@@ -919,7 +880,7 @@
       ],
       [
        [
-        "tk:40ffaddf4f108c28"
+        "tk:5df7c983a923333a"
        ]
       ],
       [
@@ -929,18 +890,10 @@
       ],
       [
        [
-        "tk:2848697e5038ea29"
+        "tk:2300ac20e57bb15a"
        ],
        [
-        "tk:d595b47723d2cdcb"
-       ]
-      ],
-      [
-       [
-        "tk:9b9a6689150b8631"
-       ],
-       [
-        "tk:dc7702ddfb5a7fc4"
+        "tk:273b7f6849081b3e"
        ]
       ],
       [
@@ -953,7 +906,7 @@
         "tk:7eaae9684dae60e7"
        ],
        [
-        "tk:1673a945af86dd2b"
+        "tk:91fc96f888999bb1"
        ]
       ]
      ],
@@ -969,10 +922,6 @@
        null
       ],
       [
-       null
-      ],
-      [
-       null,
        null
       ],
       [
@@ -1002,10 +951,6 @@
        "w + w = w + ? + ? = ? w w w w w"
       ],
       [
-       "one",
-       "one"
-      ],
-      [
        "w + w = ?",
        "w + w = ?"
       ],
@@ -1019,32 +964,28 @@
      ],
      "sizes": [
       [
-       9,
-       7
+       10,
+       8
       ],
       [
        9
       ],
       [
-       8
+       10
       ],
       [
        20
-      ],
-      [
-       10,
-       5
       ],
       [
        18,
-       16
+       12
       ],
       [
        20
       ],
       [
        10,
-       11
+       7
       ]
      ]
     }
@@ -1064,18 +1005,6 @@
    "steps": [
     {
      "step": 1,
-     "slot": 1,
-     "unit": "fr1-nombres-jusqu-a-20",
-     "unitSlug": "nombres-jusqu-a-20-la-dizaine-cp",
-     "lesson": 5,
-     "key": "1:tens-and-ones",
-     "title": "Une dizaine et des unités : de 11 à 19",
-     "type": "G1-564",
-     "grade": "1",
-     "tasks": 1
-    },
-    {
-     "step": 2,
      "slot": 2,
      "unit": "fr1-nombres-jusqu-a-100",
      "unitSlug": "nombres-jusqu-a-100-cp",
@@ -1087,7 +1016,7 @@
      "tasks": 1
     },
     {
-     "step": 3,
+     "step": 2,
      "slot": 3,
      "unit": "fr2-nombres-jusqu-a-1000",
      "unitSlug": "nombres-jusqu-a-1000-ce1",
@@ -1099,7 +1028,7 @@
      "tasks": 1
     },
     {
-     "step": 4,
+     "step": 3,
      "slot": 4,
      "unit": "fr2-nombres-jusqu-a-1000",
      "unitSlug": "nombres-jusqu-a-1000-ce1",
@@ -1111,7 +1040,7 @@
      "tasks": 2
     },
     {
-     "step": 5,
+     "step": 4,
      "slot": 5,
      "unit": "fr2-nombres-jusqu-a-1000",
      "unitSlug": "nombres-jusqu-a-1000-ce1",
@@ -1123,7 +1052,7 @@
      "tasks": 1
     },
     {
-     "step": 6,
+     "step": 5,
      "slot": 6,
      "unit": "fr2-calcul-pose-1000",
      "unitSlug": "calcul-pose-jusqu-a-1000-ce1",
@@ -1135,7 +1064,7 @@
      "tasks": 2
     },
     {
-     "step": 7,
+     "step": 6,
      "slot": 7,
      "unit": "fr3-nombres-jusqu-a-10000",
      "unitSlug": "nombres-jusqu-a-10000-ce2",
@@ -1147,13 +1076,19 @@
      "tasks": 2
     }
    ],
+   "notBuilt": [
+    {
+     "slot": 1,
+     "unit": "fr1-nombres-jusqu-a-20",
+     "lesson": 5,
+     "key": "1:tens-and-ones",
+     "title": "Une dizaine et des unités : de 11 à 19"
+    }
+   ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
-      [
-       "9ff717a4eff71de4"
-      ],
       [
        "c9c5ca53441238c1"
       ],
@@ -1178,9 +1113,6 @@
      ],
      "tasks": [
       [
-       "2fd6488662f85edb"
-      ],
-      [
        "f86797264c355310"
       ],
       [
@@ -1203,11 +1135,6 @@
       ]
      ],
      "more": [
-      [
-       [
-        "tk:350847f009567cd6"
-       ]
-      ],
       [
        []
       ],
@@ -1252,9 +1179,6 @@
        null
       ],
       [
-       null
-      ],
-      [
        null,
        null
       ],
@@ -1271,9 +1195,6 @@
       ]
      ],
      "kinds": [
-      [
-       "w ? = ?"
-      ],
       [
        "?"
       ],
@@ -1298,9 +1219,6 @@
      ],
      "sizes": [
       [
-       18
-      ],
-      [
        61
       ],
       [
@@ -1324,11 +1242,8 @@
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
-      [
-       "d01f570c18ec7823"
-      ],
       [
        "d9bf5138386dee89"
       ],
@@ -1353,9 +1268,6 @@
      ],
      "tasks": [
       [
-       "2680dc24d63faa4c"
-      ],
-      [
        "238b03dc32a6528c"
       ],
       [
@@ -1378,11 +1290,6 @@
       ]
      ],
      "more": [
-      [
-       [
-        "tk:241cfc14580d02aa"
-       ]
-      ],
       [
        []
       ],
@@ -1427,9 +1334,6 @@
        null
       ],
       [
-       null
-      ],
-      [
        null,
        null
       ],
@@ -1446,9 +1350,6 @@
       ]
      ],
      "kinds": [
-      [
-       "w ? = ?"
-      ],
       [
        "?"
       ],
@@ -1472,9 +1373,6 @@
       ]
      ],
      "sizes": [
-      [
-       19
-      ],
       [
        58
       ],
@@ -1572,7 +1470,7 @@
        "d587c1473ab7d804"
       ],
       [
-       "4d19463cd255b7fd",
+       "9b9ae4bf471b8b4c",
        "529a95fcd0d86abe"
       ],
       [
@@ -1588,7 +1486,7 @@
        "d8b36fb17ff5e09a"
       ],
       [
-       "332c3276bb024300",
+       "f349ba77189bf4ba",
        "3466461b9f5c8b5c"
       ],
       [
@@ -1613,7 +1511,7 @@
       ],
       [
        [
-        "tk:b7bc1c221a2e14fb"
+        "tk:405a61d34db65d12"
        ],
        [
         "tk:11c6b9324fd1b33f"

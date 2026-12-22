@@ -22,7 +22,8 @@ const CSS = `
 `;
 
 /* ------------------------------------------------------------------ choosing from the banks */
-const deal = (pool, k, v, salt = '', step) => X.deal(pool, k, v, salt, step);
+/** k entries for copy v: copies 1 and 2 are neighbours without a shared entry, the later ones start in between, so no copy repeats another */
+function deal(pool, k, v, salt = '') { const l = X.deal(pool, pool.length, 1, salt), n = l.length, h = n >= 5 * k ? 0 : Math.max(1, Math.floor(k / 3)), s = (v - 1) * k + Math.floor((v - 1) / 2) * h; return Array.from({ length: Math.min(k, n) }, (_, i) => l[(((s + i) % n) + n) % n]); }
 const nth = X.nth;
 /** the three levels of one copy take three different entries of a list of five */
 const at = (list, v, level) => nth(list, v + 2 * (level - 1));

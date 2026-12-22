@@ -11856,7 +11856,14 @@
      "point": "2:short-or-long-vowel",
      "title": "Lång eller kort vokal? Lyssna och markera",
      "objective": "Eleverna säger orden högt, lyssnar på den första vokalen och sätter ett streck under den om den är lång och en prick under den om den är kort. Sedan skriver de ordet i rutan Lång vokal eller Kort vokal.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G2-703",
@@ -12890,7 +12897,14 @@
      "point": "2:sentence-types",
      "title": "Punkt, frågetecken och utropstecken",
      "objective": "Eleverna avgör om en mening berättar något, frågar något eller ropar något och skriver punkt, frågetecken eller utropstecken i rutan. De läser meningarna högt med rätt röst: lugnt, frågande eller starkt.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G2-725",
@@ -12917,7 +12931,14 @@
      "point": "2:capitals-special-names",
      "title": "Stor bokstav i namn",
      "objective": "Eleverna lär sig att namn på personer, djur, städer och länder skrivs med stor bokstav. De ringar in namnen bland vanliga ord, skriver dem rätt och rättar namnen i meningar.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G2-726",
@@ -12958,7 +12979,14 @@
      "point": "2:reading-in-phrases",
      "title": "Läsa med flyt: läsa om och läsa i bågar",
      "objective": "Eleverna läser en kort text flera gånger och läser meningarna i läsbågar, ett par ord i taget, i stället för ord för ord. De märker att läsningen går lättare och låter mer som när man pratar.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G2-710",
@@ -13151,7 +13179,14 @@
      "point": "2:book-profile",
      "title": "Författare och illustratör: vem gjorde boken?",
      "objective": "Eleverna lär känna en svensk barnboksförfattare eller illustratör, avgör om personen skriver, ritar eller gör både och. De samtalar också om vad som gör böckerna lätta att känna igen.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Texter"
+      }
+     ],
      "paper": [
       {
        "type": "G2-716",
@@ -13435,7 +13470,14 @@
      "point": "2:articles-definite-indefinite",
      "title": "Obestämd och bestämd form: en katt och katten",
      "objective": "Eleverna lär sig att ett substantiv står i obestämd form, en hund och ett barn, eller bestämd form, hunden och barnet, och att ändelsen hänger ihop med en och ett. De skriver den bestämda formen till bilder och i meningar.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G2-717",
@@ -13729,7 +13771,14 @@
      "point": "2:build-on-others-talk",
      "title": "Samtal i grupp: bygga vidare och fråga",
      "objective": "Eleverna samtalar i grupper om fyra om frågan Vad är en bra kompis? De använder samtalsfraser för att hålla med, tänka annorlunda och fråga vidare, turas om att leda samtalet och ser till att alla får komma till tals.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Tala, lyssna och samtala"
+      }
+     ],
      "paper": [
       {
        "type": "G2-727",
@@ -13816,7 +13865,14 @@
      "point": "2:present-with-cue-cards",
      "title": "Min första presentation: mitt favoritdjur",
      "objective": "Eleverna förbereder en kort muntlig presentation om ett djur med en bild och stödord om var det bor, vad det äter och hur det ser ut. De övar med en kompis, talar tydligt till klassen och svarar på en fråga.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Tala, lyssna och samtala"
+      }
+     ],
      "paper": [
       {
        "type": "G2-730",
@@ -13921,7 +13977,20 @@
      "point": "2:story-beginning-ending",
      "title": "Berättelsens tre delar",
      "objective": "Eleverna lägger styckena i en kort berättelse i rätt ordning, inledning, händelse och avslutning, och samtalar om vad varje del gör för läsaren.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Texter"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G2-733",
@@ -14034,7 +14103,14 @@
      "point": "2:revise-edit-story",
      "title": "Läsa för en kompis och förbättra texten",
      "objective": "Eleverna läser sin berättelse för en kompis, får respons med två stjärnor och en önskan och förbättrar texten. De kryssar i en checklista före och efter ändringen.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G2-737",
@@ -14153,7 +14229,20 @@
      "point": "2:text-features",
      "title": "Hitta fakta i en faktabok",
      "objective": "Eleverna använder innehållsförteckningen i en liten faktabok för att hitta rätt sida, skriver sidnumret och svaret på frågan.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Texter"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Informationssökning och källkritik"
+      }
+     ],
      "paper": [
       {
        "type": "G2-738",
@@ -14180,7 +14269,20 @@
      "point": "2:draft-facts-closing",
      "title": "Faktatext i stycken",
      "objective": "Eleverna skriver en faktatext om ett djur, till exempel räven eller igelkotten, i tre stycken, ett om utseendet, ett om maten och ett om var det lever, med en rubrik, en bild och en bildtext.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Texter"
+      }
+     ],
      "paper": [
       {
        "type": "G2-739",
@@ -14203,7 +14305,14 @@
      "point": "2:steps-in-order",
      "title": "Läsa och följa en instruktion",
      "objective": "Eleverna läser en instruktion med en lista på vad de behöver och numrerade steg med bilder, viker till exempel en pappershatt eller en hund efter stegen och samtalar om hur en instruktion är uppbyggd.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Texter"
+      }
+     ],
      "paper": [
       {
        "type": "G2-740",
@@ -17091,7 +17200,14 @@
      "point": "3:prepare-reading-aloud",
      "title": "Läsa med flyt och inlevelse",
      "objective": "Eleverna läser en berättelse med repliker högt flera gånger, först själva och sedan för en kompis. De läser orden under en läsbåge i ett andetag, gör en liten paus vid punkt och läser replikerna så som personen säger dem.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G3-737",
@@ -17123,7 +17239,20 @@
      "point": "3:story-evidence",
      "title": "Svaret står i texten eller mellan raderna",
      "objective": "Eleverna svarar på frågor om en berättelse och avgör för varje fråga om svaret står i texten eller om de måste tänka själva och läsa mellan raderna. De stryker under ledtråden i texten med samma färg som frågan.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G3-738",
@@ -17150,7 +17279,20 @@
      "point": "3:characters-actions",
      "title": "Vad känner huvudpersonen?",
      "objective": "Eleverna följer hur huvudpersonen i en berättelse känner sig i början, i mitten och i slutet. De ritar ett ansikte för varje del, väljer ett känsloord och visar vilken mening i texten som berättar det.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Texter"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G3-739",
@@ -17173,7 +17315,20 @@
      "point": "3:central-message",
      "title": "Budskapet i berättelsen",
      "objective": "Eleverna läser en fabel och tar ställning till vad den vill lära oss. De jämför budskapet med något de själva har varit med om och skriver och ritar det.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Texter"
+      }
+     ],
      "paper": [
       {
        "type": "G3-740",
@@ -17515,7 +17670,20 @@
      "point": "3:parts-of-speech",
      "title": "Jaga ordklasser i en text",
      "objective": "Eleverna letar ordklasser i en sammanhängande text och färgar substantiv blå, verb röda, adjektiv gröna och pronomen gula. De använder ett test för varje ordklass och kan säga hur de vet.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G3-743",
@@ -17620,7 +17788,20 @@
      "point": "3:time-words-in-stories",
      "title": "Sambandsord som för berättelsen framåt",
      "objective": "Eleverna binder ihop meningar i en berättelse med sambandsord som först, sedan, plötsligt, efter en stund och till slut. De skriver om en text där alla meningar börjar med Sedan.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G3-746",
@@ -17643,7 +17824,20 @@
      "point": "3:dialogue-and-description",
      "title": "Repliker: när personerna pratar",
      "objective": "Eleverna gör om pratbubblor i en serie till repliker i en berättelse. Varje replik börjar på en ny rad med ett pratminus och får ett passande ord som sa, frågade, ropade, viskade eller svarade.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G3-747",
@@ -17700,7 +17894,14 @@
      "point": "3:revise-a-story",
      "title": "Bearbeta texten: lägga till, ta bort och byta ord",
      "objective": "Eleverna gör en text bättre med tre verktyg: de lägger till det läsaren behöver veta, tar bort det som upprepas och byter vanliga ord mot ord som säger mer. Till sist använder de verktygen på en egen text.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G3-749",
@@ -17727,7 +17928,14 @@
      "point": "3:revise-a-story",
      "title": "Respons: två stjärnor och en önskan",
      "objective": "Eleverna läser en berättelse och går igenom en checklista. De skriver två stjärnor, det som är bra, och en önskan, och skribenten bestämmer vad hen ska ändra. Sedan ger de respons på varandras egna berättelser.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G3-750",
@@ -17885,7 +18093,14 @@
      "point": "3:poem-rhyme-simile-repetition",
      "title": "Dikter: rim, rytm och bilder",
      "objective": "Eleverna läser dikter som rimmar och dikter som inte rimmar. De ringar in rimord, klappar rytmen och samtalar om vilken bild dikten ger dem, till exempel med en liknelse som vit som socker eller ord som upprepas som sakta, sakta.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Texter"
+      }
+     ],
      "paper": [
       {
        "type": "G3-755",
@@ -18442,7 +18657,20 @@
      "point": "3:answer-with-evidence",
      "title": "Läsa och förstå en faktatext",
      "objective": "Eleverna läser en faktatext med rubrik och mellanrubriker och letar svar på frågor. För varje svar kryssar de i under vilken mellanrubrik de hittade det.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Texter"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G3-760",
@@ -18469,7 +18697,20 @@
      "point": "3:text-features-search-tools",
      "title": "Hitta i en faktabok: innehållsförteckning och register",
      "objective": "Eleverna letar i en faktabok med innehållsförteckning och register och skriver på vilken sida svaret finns. De lär sig att man söker ett helt kapitel i innehållsförteckningen och ett enskilt ord i registret.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Informationssökning och källkritik"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Texter"
+      }
+     ],
      "paper": [
       {
        "type": "G3-761",
@@ -18564,7 +18805,20 @@
      "point": "3:take-notes-and-sort",
      "title": "Stödord: anteckna det viktigaste",
      "objective": "Eleverna läser en faktatext stycke för stycke och skriver två eller tre stödord för varje stycke i en tankekarta. Med hjälp av stödorden berättar de innehållet för en kompis.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Språkbruk"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G3-764",
@@ -18591,7 +18845,20 @@
      "point": "3:maps-diagrams-photos",
      "title": "Tabeller och diagram i faktatexter",
      "objective": "Eleverna hämtar fakta ur en text, en tabell och ett diagram om samma ämne. För varje fråga avgör de var svaret står och skriver det.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Texter"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Sannolikhet och statistik"
+      }
+     ],
      "paper": [
       {
        "type": "G3-765",
@@ -18700,7 +18967,14 @@
      "point": "3:commas-in-lists",
      "title": "Kommatecken i uppräkningar",
      "objective": "Eleverna sätter kommatecken mellan sakerna i en uppräkning och lär sig att det inte står något kommatecken före och. De skriver en egen mening om vad de packar i ryggsäcken.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G3-768",
@@ -18821,7 +19095,26 @@
      "point": "3:dictionary-glossary",
      "title": "Slå upp ord i en ordlista",
      "objective": "Eleverna ordnar ord i bokstavsordning efter första, andra och tredje bokstaven och använder kolumnorden överst på sidan. De slår upp ord i en ordlista för att se hur de stavas.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Informationssökning och källkritik"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G3-772",
@@ -18892,7 +19185,14 @@
      "point": "3:ask-and-summarize",
      "title": "Lyssna aktivt och återberätta",
      "objective": "Eleverna lyssnar på en text som läraren läser och skriver stödord medan de lyssnar. Med hjälp av stödorden återberättar de det viktigaste för en kompis.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Tala, lyssna och samtala"
+      }
+     ],
      "paper": [
       {
        "type": "G3-774",
@@ -18949,7 +19249,14 @@
      "point": "3:short-talk",
      "title": "Förbereda en presentation med stödord och bild",
      "objective": "Eleverna väljer ett ämne, samlar fakta och skriver stödord på tre kort: inledning, innehåll och avslutning. De väljer en bild eller en sak att visa och övar presentationen högt.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Tala, lyssna och samtala"
+      }
+     ],
      "paper": [
       {
        "type": "G3-776",
@@ -18972,7 +19279,26 @@
      "point": "3:feedback-on-a-talk",
      "title": "Hålla presentationen: röst, blick och kroppsspråk",
      "objective": "Eleverna håller sin presentation för klassen och tänker på röst, blick och kropp. De som lyssnar fyller i ett lyssnarkort, och den som presenterade bedömer sig själv.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Tala, lyssna och samtala"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Tala, lyssna och samtala"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Språkbruk"
+      }
+     ],
      "paper": [
       {
        "type": "G3-777",
@@ -19129,7 +19455,14 @@
      "point": "3:final-copy",
      "title": "Handstil: läsligt och jämnt",
      "objective": "Eleverna skriver av en kort text som renskrift med läslig och jämn handstil: bokstäverna står på linjen, är lika stora och har mellanrum mellan orden. De bedömer själva hur det blev.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G3-782",
@@ -19190,7 +19523,20 @@
      "point": "3:write-for-a-reader",
      "title": "Tänk på mottagaren när du skriver på nätet",
      "objective": "Eleverna läser meddelanden från en klassblogg och en klasschatt och avgör om de är vänliga och tydliga, kan missförstås eller är sårande. De skriver om meddelanden så att de blir vänliga och tydliga.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Språkbruk"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Lgr22",
+       "code": null,
+       "title": "Läsa och skriva"
+      }
+     ],
      "paper": [
       {
        "type": "G3-784",

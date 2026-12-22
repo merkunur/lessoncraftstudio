@@ -705,7 +705,7 @@
      "unitSlug": "comparer-des-quantites-grande-section",
      "lesson": 1,
      "key": "K:compare-groups",
-     "title": "Faire des paires : plus, moins ou autant",
+     "title": "Faire des paires : plus, moins ou autant",
      "type": "K-641",
      "tasks": 2
     },
@@ -727,11 +727,11 @@
      "cards": [
       [
        "3d538cba8cf70747",
-       "259f7792a4f97a81"
+       "ca25da864db06fad"
       ],
       [
        "058b1593256d4166",
-       "7295ee44a09eeaa0"
+       "503c88cc200bfedf"
       ],
       [
        "9911ef0f4423027b"
@@ -750,11 +750,11 @@
      "tasks": [
       [
        "9beeff0a68983cd1",
-       "e9805f087fbee66f"
+       "d72ae8fcbbef328f"
       ],
       [
        "bbf17f106d6459f4",
-       "0fa8474f95da62be"
+       "e84f722959f86629"
       ],
       [
        "4b3d55d0c6640bcb"
@@ -776,7 +776,7 @@
         "tk:be62529924995f5c"
        ],
        [
-        "tk:3f3d08fb201b0c9a"
+        "tk:550d851c929f98f0"
        ]
       ],
       [
@@ -784,7 +784,7 @@
         "tk:8edb2eb57ed8c30b"
        ],
        [
-        "tk:56f017d5bab3fde9"
+        "tk:18328e04672bbd67"
        ]
       ],
       [
@@ -873,7 +873,7 @@
       ],
       [
        8,
-       6
+       7
       ],
       [
        0
@@ -894,15 +894,15 @@
      "pages": 3,
      "cards": [
       [
-       "3cfc40a12c0f3000",
-       "b1270ad3bd365d1d"
+       "7dc07f48d17513be",
+       "0fdfd96b7684ef62"
       ],
       [
        "b8349a3e15128a3e",
-       "f45a8cd885c21aa6"
+       "f9d60a1daa74d7a2"
       ],
       [
-       "a1da23071c9d422b"
+       "f5948c6ed2614c75"
       ],
       [
        "ad5f2d86c6849011"
@@ -917,15 +917,15 @@
      ],
      "tasks": [
       [
-       "e0e72f1240d94094",
-       "792e251d6299a233"
+       "907f06a43620bdf8",
+       "659dfde33b845264"
       ],
       [
        "683f0ec92acc0e8d",
-       "2cc0cabaf32017e9"
+       "c064e1f9c9eda6a6"
       ],
       [
-       "fa362161f959a1c0"
+       "2f559a12b147d0f7"
       ],
       [
        "ac7d8aaf324c0f2e"
@@ -941,10 +941,10 @@
      "more": [
       [
        [
-        "tk:b97adfd854dcb25f"
+        "tk:8c708efff86e3903"
        ],
        [
-        "tk:8789697a3d83c945"
+        "tk:478c6a333c875ff0"
        ]
       ],
       [
@@ -952,7 +952,7 @@
         "tk:d952af006275ca49"
        ],
        [
-        "tk:66aedd55681d015f"
+        "tk:987c9f6d74cd67a3"
        ]
       ],
       [
@@ -990,15 +990,15 @@
      ],
      "pos": [
       [
-       2,
-       0
+       1,
+       1
       ],
       [
        null,
        null
       ],
       [
-       0
+       1
       ],
       [
        null
@@ -1036,12 +1036,12 @@
      ],
      "sizes": [
       [
-       9,
+       10,
        7
       ],
       [
        9,
-       5
+       6
       ],
       [
        0
@@ -1098,7 +1098,7 @@
      "unitSlug": "comparer-des-quantites-grande-section",
      "lesson": 1,
      "key": "K:compare-groups",
-     "title": "Faire des paires : plus, moins ou autant",
+     "title": "Faire des paires : plus, moins ou autant",
      "type": "K-641",
      "tasks": 2
     },
@@ -1120,7 +1120,7 @@
      "unitSlug": "motifs-et-suites-organisees-grande-section",
      "lesson": 1,
      "key": "K:patterns",
-     "title": "Qu'est-ce qui suit ?",
+     "title": "Qu’est-ce qui suit ?",
      "type": "K-046",
      "tasks": 1
     }
@@ -1141,7 +1141,7 @@
        "4cd89d10ed98c9ce"
       ],
       [
-       "cb069708ce36be68"
+       "6798f1d7b5503522"
       ],
       [
        "55aefe0187f1ccef"
@@ -1160,7 +1160,7 @@
        "957acd980e249717"
       ],
       [
-       "af4e86244bb27638"
+       "e84ec08389abd2de"
       ],
       [
        "1cda00ba3c12b392"
@@ -1195,9 +1195,9 @@
       ],
       [
        [
-        "tk:7ddf7c086752dbc1",
-        "pa:e73c5bdccc207643",
-        "pf:40ac724b6bf26ebe"
+        "tk:47c556b98b690ce4",
+        "pa:3ee0895c5b2c54fc",
+        "pf:ec9b37c6e7bcc0a4"
        ]
       ],
       [
@@ -1221,7 +1221,7 @@
        2
       ],
       [
-       0
+       3
       ],
       [
        2
@@ -1424,7 +1424,7 @@
      "unitSlug": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
      "lesson": 3,
      "key": "1:add-within-10-models#nombres-jusqu-a-10",
-     "title": "Ajouter : réunir deux collections, le signe +",
+     "title": "Ajouter : réunir deux collections, le signe +",
      "type": "G1-110",
      "tasks": 1
     },
@@ -1446,7 +1446,7 @@
      "unitSlug": "nombres-jusqu-a-20-la-dizaine-cp",
      "lesson": 5,
      "key": "1:tens-and-ones",
-     "title": "Une dizaine et des unités : de 11 à 19",
+     "title": "Une dizaine et des unités : de 11 à 19",
      "type": "G1-564",
      "tasks": 1
     },
@@ -1468,7 +1468,7 @@
      "unitSlug": "tables-d-addition-et-soustraction-cp",
      "lesson": 2,
      "key": "1:fact-families",
-     "title": "Familles d'opérations et maisons des nombres",
+     "title": "Familles d’opérations et maisons des nombres",
      "type": "G1-219",
      "tasks": 2
     },
@@ -1479,7 +1479,7 @@
      "unitSlug": "mesurer-des-longueurs-et-lire-l-heure-cp",
      "lesson": 5,
      "key": "1:time-set-hands",
-     "title": "Placer les aiguilles : les heures entières",
+     "title": "Placer les aiguilles : les heures entières",
      "type": "G1-233",
      "tasks": 2
     },
@@ -1534,7 +1534,7 @@
      "unitSlug": "solides-suites-et-donnees-cp",
      "lesson": 3,
      "key": "1:patterns-missing",
-     "title": "Suites : il en manque deux",
+     "title": "Suites : il en manque deux",
      "type": "G1-155",
      "tasks": 1
     }
@@ -2580,11 +2580,11 @@
      "slot": 8,
      "unit": "frk-problemes",
      "unitSlug": "problemes-ajouter-retirer-partager-grande-section",
-     "lesson": 2,
-     "key": "K:take-away",
-     "title": "Enlever : combien en reste-t-il ?",
-     "type": "K-451",
-     "tasks": 2
+     "lesson": 1,
+     "key": "K:combine-groups",
+     "title": "Combien en tout ?",
+     "type": "K-028",
+     "tasks": 1
     }
    ],
    "forms": {
@@ -2593,7 +2593,7 @@
      "cards": [
       [
        "013a6f31c453e8a4",
-       "ca25da864db06fad"
+       "2f8fd7dc7f83df33"
       ],
       [
        "53c8667fa054db52"
@@ -2614,17 +2614,16 @@
       ],
       [
        "3b0eeb4d03f8e20d",
-       "45e7e4e0a05491eb"
+       "ca25da864db06fad"
       ],
       [
-       "ad9754026e918932",
-       "b3dfd80127d3ed5f"
+       "7857ebb9c518ffb2"
       ]
      ],
      "tasks": [
       [
        "255c7613fd9c1282",
-       "184d6b3b985d15ad"
+       "16ea04af72dff4a4"
       ],
       [
        "a9589f8a1fc04a59"
@@ -2645,11 +2644,10 @@
       ],
       [
        "fcf694a9313b62fd",
-       "bd9b0a4ff572de6f"
+       "0c39a6a49c55efe8"
       ],
       [
-       "992e56d26ca8ea59",
-       "4134c7e7efdde6b4"
+       "3b04d465b9bb4ae1"
       ]
      ],
      "more": [
@@ -2658,7 +2656,7 @@
         "tk:e9f9043b3bce7e27"
        ],
        [
-        "tk:83436b05186b5140"
+        "tk:d758c5d9654e19cf"
        ]
       ],
       [
@@ -2702,22 +2700,19 @@
         "tk:021c49c5d3dc5d08"
        ],
        [
-        "tk:f8538cae1c9eeefb"
+        "tk:0e8c08a3a99b0328"
        ]
       ],
       [
        [
-        "tk:d29626dceb3339c3"
-       ],
-       [
-        "tk:191a460bbd9405ef"
+        "tk:fc1d4a760e0191ba"
        ]
       ]
      ],
      "pos": [
       [
        1,
-       0
+       2
       ],
       [
        2
@@ -2741,7 +2736,6 @@
        null
       ],
       [
-       null,
        null
       ]
      ],
@@ -2772,8 +2766,7 @@
        "? w ?"
       ],
       [
-       "one",
-       "one"
+       "+ = ?"
       ]
      ],
      "sizes": [
@@ -2800,11 +2793,10 @@
       ],
       [
        16,
-       5
+       6
       ],
       [
-       8,
-       6
+       8
       ]
      ]
     },
@@ -2813,7 +2805,7 @@
      "cards": [
       [
        "68578cebb10ee4a1",
-       "36e71f7aae1616ca"
+       "12991ad8bf4b8278"
       ],
       [
        "41be1e2e521fd289"
@@ -2834,17 +2826,16 @@
       ],
       [
        "d3a564a7e447b8d4",
-       "8a04c57dee7b9320"
+       "e18143bf5aee8cca"
       ],
       [
-       "d850d4cc63b65065",
-       "c7567a7a87cff221"
+       "f97b4c82c1292498"
       ]
      ],
      "tasks": [
       [
        "0264d4fc9b96533a",
-       "d7dc83866360ba06"
+       "ac010dc937cd99a4"
       ],
       [
        "e63f41fc882baf30"
@@ -2865,11 +2856,10 @@
       ],
       [
        "59e422b8acf8039c",
-       "de01025cf038c4eb"
+       "5b9b5e0466ca99fd"
       ],
       [
-       "57155f0428209962",
-       "ae6ba88d7e80aa2a"
+       "90156be15b28e937"
       ]
      ],
      "more": [
@@ -2878,7 +2868,7 @@
         "tk:5e8b93dfc6e1db3d"
        ],
        [
-        "tk:c7cb683ed1ce4543"
+        "tk:268a266cede77eac"
        ]
       ],
       [
@@ -2922,22 +2912,19 @@
         "tk:8fc03a4e2d696abb"
        ],
        [
-        "tk:956f6df15d8f2662"
+        "tk:0b20e48fc008e8e2"
        ]
       ],
       [
        [
-        "tk:5af762c50c37c816"
-       ],
-       [
-        "tk:cd9031fbfaaa33a0"
+        "tk:4ced0c053d918b29"
        ]
       ]
      ],
      "pos": [
       [
        0,
-       1
+       0
       ],
       [
        0
@@ -2961,7 +2948,6 @@
        null
       ],
       [
-       null,
        null
       ]
      ],
@@ -2992,14 +2978,13 @@
        "? w ?"
       ],
       [
-       "one",
-       "one"
+       "+ = ?"
       ]
      ],
      "sizes": [
       [
        10,
-       5
+       6
       ],
       [
        0
@@ -3020,11 +3005,10 @@
       ],
       [
        19,
-       4
+       7
       ],
       [
-       9,
-       6
+       7
       ]
      ]
     }
@@ -3046,7 +3030,7 @@
      "unitSlug": "calcul-mental-tables-d-addition-ce1",
      "lesson": 1,
      "key": "1:fluency-within-20#tables-addition-2",
-     "title": "Calcul mental : additions et soustractions jusqu'à 20",
+     "title": "Calcul mental : additions et soustractions jusqu’à 20",
      "type": "G1-216",
      "tasks": 2
     },
@@ -3079,7 +3063,7 @@
      "unitSlug": "resoudre-des-problemes-jusqu-a-100-ce1",
      "lesson": 1,
      "key": "2:two-step-word-problems",
-     "title": "Problèmes jusqu'à 100 avec un schéma en barres",
+     "title": "Problèmes jusqu’à 100 avec un schéma en barres",
      "type": "G2-509",
      "tasks": 1
     },
@@ -3090,7 +3074,7 @@
      "unitSlug": "calcul-pose-jusqu-a-1000-ce1",
      "lesson": 4,
      "key": "2:column-method#calcul-pose-1000-2",
-     "title": "Opérations posées : révision",
+     "title": "Opérations posées : révision",
      "type": "G2-259",
      "tasks": 2
     },
@@ -3145,7 +3129,7 @@
      "unitSlug": "lire-l-heure-et-rendre-la-monnaie-ce1",
      "lesson": 2,
      "key": "1:time-set-hands#heure-monnaie",
-     "title": "Placer les aiguilles : et demie, et quart, moins le quart",
+     "title": "Placer les aiguilles : et demie, et quart, moins le quart",
      "type": "G1-234",
      "tasks": 2
     },
@@ -3746,7 +3730,7 @@
      "unitSlug": "calcul-mental-tables-d-addition-ce1",
      "lesson": 1,
      "key": "1:fluency-within-20#tables-addition-2",
-     "title": "Calcul mental : additions et soustractions jusqu'à 20",
+     "title": "Calcul mental : additions et soustractions jusqu’à 20",
      "type": "G1-216",
      "tasks": 2
     },
@@ -3779,7 +3763,7 @@
      "unitSlug": "resoudre-des-problemes-jusqu-a-100-ce1",
      "lesson": 1,
      "key": "2:two-step-word-problems",
-     "title": "Problèmes jusqu'à 100 avec un schéma en barres",
+     "title": "Problèmes jusqu’à 100 avec un schéma en barres",
      "type": "G2-509",
      "tasks": 1
     },
@@ -3790,7 +3774,7 @@
      "unitSlug": "calcul-pose-jusqu-a-1000-ce1",
      "lesson": 4,
      "key": "2:column-method#calcul-pose-1000-2",
-     "title": "Opérations posées : révision",
+     "title": "Opérations posées : révision",
      "type": "G2-259",
      "tasks": 2
     },
@@ -3812,7 +3796,7 @@
      "cards": [
       [
        "2826ca24f2fabeb1",
-       "09bf8de9583d360f"
+       "8e1bd14ec3e93e76"
       ],
       [
        "c52a608e812f3d99",
@@ -3836,7 +3820,7 @@
      "tasks": [
       [
        "3236e609e4aca259",
-       "816e7c406989bd8e"
+       "f5d1053d0f58c79e"
       ],
       [
        "54cb4d0a0c38cfae",
@@ -3863,7 +3847,7 @@
         "tk:aee8aed3d565fc06"
        ],
        [
-        "tk:a36c835964f1a912"
+        "tk:a939662f5383fbc3"
        ]
       ],
       [
@@ -3952,7 +3936,7 @@
      "sizes": [
       [
        17,
-       12
+       13
       ],
       [
        753,
@@ -3978,8 +3962,8 @@
      "pages": 3,
      "cards": [
       [
-       "446e195eaf413358",
-       "cd1793634f488536"
+       "fa52881fe2ac911a",
+       "446e195eaf413358"
       ],
       [
        "eefdd045bd94b2e7",
@@ -4002,8 +3986,8 @@
      ],
      "tasks": [
       [
-       "c063c79a230287c5",
-       "59d6086db80d5136"
+       "002857815a33ba66",
+       "c063c79a230287c5"
       ],
       [
        "bd4fc52c81a063ff",
@@ -4027,10 +4011,10 @@
      "more": [
       [
        [
-        "tk:9ade34e5d9c5790c"
+        "tk:9b9a6689150b8631"
        ],
        [
-        "tk:ac6603090db11fc5"
+        "tk:9ade34e5d9c5790c"
        ]
       ],
       [
@@ -4118,8 +4102,8 @@
      ],
      "sizes": [
       [
-       16,
-       13
+       18,
+       16
       ],
       [
        823,
@@ -4170,7 +4154,7 @@
      "unitSlug": "nombres-jusqu-a-20-la-dizaine-cp",
      "lesson": 5,
      "key": "1:tens-and-ones",
-     "title": "Une dizaine et des unités : de 11 à 19",
+     "title": "Une dizaine et des unités : de 11 à 19",
      "type": "G1-564",
      "tasks": 1
     },
@@ -4236,7 +4220,7 @@
      "unitSlug": "resoudre-des-problemes-cp",
      "lesson": 1,
      "key": "1:word-problems#problemes-2",
-     "title": "Petits problèmes jusqu'à 10",
+     "title": "Petits problèmes jusqu’à 10",
      "type": "G1-240",
      "tasks": 1
     }
@@ -4246,21 +4230,21 @@
      "pages": 4,
      "cards": [
       [
-       "1c70bfd33297af0b",
-       "1f93fc3e9f73f65b"
+       "1f93fc3e9f73f65b",
+       "042a17e4385af32a"
       ],
       [
-       "76228917251975e4"
+       "9ff717a4eff71de4"
       ],
       [
-       "8c320c7004583c23"
+       "eb07db7aa6c27a43"
       ],
       [
-       "d850d4cc63b65065",
-       "851c626c8407fe48"
+       "ad9754026e918932",
+       "b3dfd80127d3ed5f"
       ],
       [
-       "a74c35b3cf68db87"
+       "f97f725719d8f95f"
       ],
       [
        "849d324b8b7a896a",
@@ -4275,21 +4259,21 @@
      ],
      "tasks": [
       [
-       "2a912ebf59ebb0b9",
-       "f494bb09415ea518"
+       "f494bb09415ea518",
+       "cb586d48b426c90d"
       ],
       [
-       "7cfb530f99f7474d"
+       "2fd6488662f85edb"
       ],
       [
-       "797d868f5e1b03a1"
+       "e54aa343e6e4cef2"
       ],
       [
-       "096f70ac8e7c9525",
-       "0edbbdb316f9d456"
+       "34bd596e8ba5a7a1",
+       "e412f72caf4ef694"
       ],
       [
-       "dff25c724e84e89b"
+       "42c4bc94c435f306"
       ],
       [
        "fe66deadf05d7d33",
@@ -4305,21 +4289,21 @@
      "more": [
       [
        [
-        "wa:8b6d3d0eac530c04",
-        "tk:4285b4cb08c7ef22",
-        "pa:485223a801b5629e",
-        "pf:079abb63bd2ceabc"
-       ],
-       [
         "wa:5401779c63d67d76",
         "tk:48522d717a4310e8",
         "pa:d2ae8d9109f043f6",
         "pf:c3cca42a0be607b7"
+       ],
+       [
+        "wa:d9e5c3c89635e9ff",
+        "tk:6930ea527604bd2e",
+        "pa:ed62a5086c5fef68",
+        "pf:20b5187305cd32e6"
        ]
       ],
       [
        [
-        "tk:9880b904e428d015"
+        "tk:350847f009567cd6"
        ]
       ],
       [
@@ -4327,15 +4311,15 @@
       ],
       [
        [
-        "tk:5af762c50c37c816"
+        "tk:d29626dceb3339c3"
        ],
        [
-        "tk:bf92bf6e8cf00552"
+        "tk:191a460bbd9405ef"
        ]
       ],
       [
        [
-        "tk:d10cf4ac03ba000c"
+        "tk:6dac29d6ed64c3b1"
        ]
       ],
       [
@@ -4359,8 +4343,8 @@
      ],
      "pos": [
       [
-       1,
-       3
+       3,
+       2
       ],
       [
        null
@@ -4388,8 +4372,8 @@
      ],
      "kinds": [
       [
-       "w w w",
-       "w w w w w"
+       "w w w w w",
+       "w w w"
       ],
       [
        "w ? = ?"
@@ -4398,8 +4382,8 @@
        "w w w w w w w w w w w → ?"
       ],
       [
-       "? + w = w",
-       "? + w = w"
+       "one",
+       "one"
       ],
       [
        "?"
@@ -4421,17 +4405,17 @@
        0
       ],
       [
-       13
+       18
       ],
       [
        20
       ],
       [
-       9,
-       7
+       8,
+       6
       ],
       [
-       6
+       7
       ],
       [
        100,
@@ -4449,21 +4433,21 @@
      "pages": 4,
      "cards": [
       [
-       "838536ae3391a003",
-       "a7d7ffd119bee8b8"
+       "a7d7ffd119bee8b8",
+       "333d059a86e66bd9"
       ],
       [
-       "7e1ebc7149ba2f59"
+       "d01f570c18ec7823"
       ],
       [
-       "b3413bd1264e5740"
+       "42769c774132778e"
       ],
       [
-       "78d17935e94e6f18",
-       "b3dfd80127d3ed5f"
+       "91c2c0cd8e56849f",
+       "d2b3b1ab82d83876"
       ],
       [
-       "9dfe6dd08af13926"
+       "04c73cca1bd945c3"
       ],
       [
        "dd2a3b2ecdd2912e",
@@ -4478,21 +4462,21 @@
      ],
      "tasks": [
       [
-       "2c7c28b0172c077f",
-       "a0c8d5a18860b0d9"
+       "a0c8d5a18860b0d9",
+       "502385482c4ca175"
       ],
       [
-       "0f031df4a587e278"
+       "2680dc24d63faa4c"
       ],
       [
-       "e8dafbfbe0e2c343"
+       "76c3e637c78b4a32"
       ],
       [
-       "45a7495595392195",
-       "e412f72caf4ef694"
+       "f8fc3c18e70308dd",
+       "007d1a69abd42bdf"
       ],
       [
-       "a896c6985b88e374"
+       "a377961acae40349"
       ],
       [
        "4cb73e55f63f6beb",
@@ -4508,21 +4492,21 @@
      "more": [
       [
        [
-        "wa:5b1e59204e0632bd",
-        "tk:e24007be1576f2f0",
-        "pa:35ff047d905075e1",
-        "pf:a8c232e4e0c2bde3"
-       ],
-       [
         "wa:b91335663dd15cf1",
         "tk:589ed4e155c256b4",
         "pa:f4e892e960aabb4c",
         "pf:4d94332398b004ff"
+       ],
+       [
+        "wa:83d1807e977eae79",
+        "tk:ed9264263d642f88",
+        "pa:1244c78535142f30",
+        "pf:526e0c1e2233b3b3"
        ]
       ],
       [
        [
-        "tk:510d0de09aabd16c"
+        "tk:241cfc14580d02aa"
        ]
       ],
       [
@@ -4530,15 +4514,15 @@
       ],
       [
        [
-        "tk:676853a831b2a06f"
+        "tk:7945768200b0a17d"
        ],
        [
-        "tk:191a460bbd9405ef"
+        "tk:76891021a365caf6"
        ]
       ],
       [
        [
-        "tk:f012a1da114da343"
+        "tk:5ac6f768378cb530"
        ]
       ],
       [
@@ -4562,8 +4546,8 @@
      ],
      "pos": [
       [
-       2,
-       3
+       3,
+       1
       ],
       [
        null
@@ -4591,8 +4575,8 @@
      ],
      "kinds": [
       [
-       "w w w",
-       "w w w w w"
+       "w w w w w",
+       "w w w"
       ],
       [
        "w ? = ?"
@@ -4601,8 +4585,8 @@
        "w w w w w w w w w w w → ?"
       ],
       [
-       "? + w = w",
-       "? + w = w"
+       "one",
+       "one"
       ],
       [
        "?"
@@ -4624,17 +4608,17 @@
        0
       ],
       [
-       12
+       19
       ],
       [
        20
       ],
       [
-       9,
-       6
+       8,
+       5
       ],
       [
-       5
+       8
       ],
       [
        90,
@@ -4710,7 +4694,7 @@
      "unitSlug": "problemes-quatre-operations-et-diagrammes-ce2",
      "lesson": 3,
      "key": "3:two-step-word-problems",
-     "title": "Problèmes en deux étapes jusqu'à 1 000",
+     "title": "Problèmes en deux étapes jusqu’à 1 000",
      "type": "G3-485",
      "tasks": 1
     },
@@ -4721,7 +4705,7 @@
      "unitSlug": "l-heure-et-les-durees-ce2",
      "lesson": 1,
      "key": "2:time-5-min-quarter#heure-durees",
-     "title": "Lire l'heure de 5 en 5 minutes",
+     "title": "Lire l’heure de 5 en 5 minutes",
      "type": "G2-249",
      "tasks": 2
     },
@@ -4743,7 +4727,7 @@
      "unitSlug": "perimetre-et-figures-planes-ce2",
      "lesson": 1,
      "key": "3:perimeter",
-     "title": "Le tour du contour : le périmètre",
+     "title": "Le tour du contour : le périmètre",
      "type": "G3-337",
      "tasks": 2
     },
@@ -4754,7 +4738,7 @@
      "unitSlug": "la-symetrie-ce2",
      "lesson": 1,
      "key": "2:symmetry-line",
-     "title": "Axe de symétrie ou pas ?",
+     "title": "Axe de symétrie ou pas ?",
      "type": "G2-248",
      "tasks": 1
     },
@@ -5049,8 +5033,8 @@
        "b1b27a27006bf7f9"
       ],
       [
-       "e3116caf977c7bb6",
-       "41f3aaa66d33e52a"
+       "c358daf26c1a23e3",
+       "460d3e7e04575770"
       ],
       [
        "c58b5a0130fc53b0"
@@ -5088,8 +5072,8 @@
        "db7898bd23e26b5b"
       ],
       [
-       "7937b9e5b1fc4d87",
-       "72f0c14f5ae5153f"
+       "ae16ac6ba3060896",
+       "9d1af5d5b9b3c331"
       ],
       [
        "c64a49c26c282761"
@@ -5138,10 +5122,10 @@
       ],
       [
        [
-        "tk:97ff9e71dd49ae5d"
+        "tk:8a9224a19da64a83"
        ],
        [
-        "tk:931cc734dc58d961"
+        "tk:ebc1944ee77aad4a"
        ]
       ],
       [
@@ -5272,8 +5256,8 @@
        7
       ],
       [
-       80,
-       40
+       70,
+       50
       ],
       [
        21
@@ -5330,7 +5314,7 @@
      "unitSlug": "nombres-jusqu-a-10000-ce2",
      "lesson": 3,
      "key": "3:arithmetic-patterns",
-     "title": "Trouver la règle d'une suite de nombres",
+     "title": "Trouver la règle d’une suite de nombres",
      "type": "G3-326",
      "tasks": 2
     },
@@ -5400,11 +5384,11 @@
        "37919b918f9f8976"
       ],
       [
-       "abed6534482ce1ad",
+       "29700bb7f3d9f99a",
        "7b61c9f1de820f8b"
       ],
       [
-       "c58b5a0130fc53b0"
+       "aeb514081cd61c0c"
       ]
      ],
      "tasks": [
@@ -5425,11 +5409,11 @@
        "d6979a6200ddca16"
       ],
       [
-       "842e37d19cf9cfed",
+       "dbbb178d24895c33",
        "d6885ad0c8d38384"
       ],
       [
-       "7663464067a3f9d6"
+       "f9274b34a1537f78"
       ]
      ],
      "more": [
@@ -5467,7 +5451,7 @@
       ],
       [
        [
-        "tk:9f4cb223273f20ae"
+        "tk:d8a6b04550816e29"
        ],
        [
         "tk:76d293a94b0ec019"
@@ -5475,7 +5459,7 @@
       ],
       [
        [
-        "tk:23cf8629154b023f"
+        "tk:8e9769a1ce9bd5b6"
        ]
       ]
      ],
@@ -5551,7 +5535,7 @@
        50
       ],
       [
-       21
+       18
       ]
      ]
     },
@@ -5575,11 +5559,11 @@
        "739c9a7b61984b43"
       ],
       [
-       "c65faa7ceb0ffec5",
+       "4d19463cd255b7fd",
        "263aef7292e9c7fd"
       ],
       [
-       "aeb514081cd61c0c"
+       "6e1564cd2ff2c226"
       ]
      ],
      "tasks": [
@@ -5600,11 +5584,11 @@
        "f68d824dec811675"
       ],
       [
-       "d9218500f36f6ad6",
+       "332c3276bb024300",
        "e936731ce03ea993"
       ],
       [
-       "037ebb03058606a5"
+       "0f3f2212179e066c"
       ]
      ],
      "more": [
@@ -5642,7 +5626,7 @@
       ],
       [
        [
-        "tk:15f5e9c4d1d1b25e"
+        "tk:b7bc1c221a2e14fb"
        ],
        [
         "tk:10b899fec195ca0a"
@@ -5650,7 +5634,7 @@
       ],
       [
        [
-        "tk:8e9769a1ce9bd5b6"
+        "tk:7827c4b8e2c83b0f"
        ]
       ]
      ],
@@ -5722,11 +5706,11 @@
        7
       ],
       [
-       80,
+       70,
        40
       ],
       [
-       18
+       14
       ]
      ]
     }
@@ -5748,7 +5732,7 @@
      "unitSlug": "calcul-mental-tables-d-addition-ce1",
      "lesson": 1,
      "key": "1:fluency-within-20#tables-addition-2",
-     "title": "Calcul mental : additions et soustractions jusqu'à 20",
+     "title": "Calcul mental : additions et soustractions jusqu’à 20",
      "type": "G1-216",
      "tasks": 2
     },
@@ -5781,7 +5765,7 @@
      "unitSlug": "resoudre-des-problemes-jusqu-a-100-ce1",
      "lesson": 2,
      "key": "2:two-step-word-problems#problemes-100",
-     "title": "Combien au début ?",
+     "title": "Combien au début ?",
      "type": "G2-510",
      "tasks": 1
     },
@@ -5792,7 +5776,7 @@
      "unitSlug": "calcul-pose-jusqu-a-1000-ce1",
      "lesson": 4,
      "key": "2:column-method#calcul-pose-1000-2",
-     "title": "Opérations posées : révision",
+     "title": "Opérations posées : révision",
      "type": "G2-259",
      "tasks": 2
     },

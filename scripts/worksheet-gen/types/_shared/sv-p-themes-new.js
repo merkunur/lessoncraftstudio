@@ -11,7 +11,7 @@ function makeSvPThemesType(id) {
   const p = NEW[id];
   if (!p) throw new Error('sv-p-themes-new: unknown type ' + id);
   return {
-    id, slug: p.slug, gradeBand: 'K', assetClass: 'icon-placement', exerciseType: p.exerciseType,
+    id, slug: p.slug, gradeBand: 'K', ageRangeByLocale: { sv: '3-5' }, assetClass: 'icon-placement', exerciseType: p.exerciseType,
     themeAxis: { applicable: false },
     onlyLocales: ['sv'],
     difficulty: { 1: {}, 2: {}, 3: {} },

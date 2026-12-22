@@ -11970,7 +11970,7 @@
       "en": "Read the text quietly. Where a sentence goes on at the line end, draw an arc to the next line start. Circle each full stop in red. Read each phrase between two strokes in one go. Then read aloud.",
       "de": "Lies den Text leise. Geht der Satz am Zeilenende weiter, zieh einen Bogen zum nächsten Zeilenanfang. Kreise jeden Punkt rot ein. Lies jeden Sinnschritt zwischen zwei Strichen in einem Zug. Lies dann vor.",
       "fr": "Trace les barres, puis lis sans t’arrêter au bout de la ligne.",
-      "nl": "Zet een boogje als de zin doorgaat. Lees de woorden tussen twee strepen in één keer."
+      "nl": "Zet een boogje als de zin doorgaat. Lees de woordgroepjes in één keer."
     },
     "3": {
       "en": "Read the text quietly. Draw an arc at every line end where the sentence goes on. Circle each full stop in red. Set small strokes between the phrases. Then read to your partner.",
@@ -11996,7 +11996,7 @@
       "en": "Read the text as a reading tandem by the four rules. The reader reads with expression, as if telling it to someone. After each round, write down the words and circle two faces.",
       "de": "Lest den Text im Lesetandem nach den vier Regeln. Das Lesekind liest mit Betonung, so als ob es jemandem etwas erzählt. Tragt nach jedem Durchgang die Wörter ein und kreist zwei Gesichter ein.",
       "fr": "Lis tout le texte et reçois un conseil.",
-      "nl": "Lees de tekst om de beurt, met een mooie stem. Schrijf op wat je maatje goed deed."
+      "nl": "Lees om de beurt met een mooie stem. Wat deed je maatje goed?"
     }
   },
   "K-735": {
@@ -20054,7 +20054,7 @@
   "G3-910": {
     "1": {
       "en": "Use the bar model. Choose the expression.",
-      "fr": "Regarde les barres, puis calcule."
+      "fr": "Utilise les barres pour comparer."
     },
     "2": {
       "en": "Choose the expression and what it means.",
@@ -24999,7 +24999,7 @@
     "1": {
       "en": "Circle whether the net folds into a cube.",
       "de": "Kreise ein, ob man aus dem Netz einen Würfel falten kann.",
-      "fr": "Est-ce le patron d’un cube ?"
+      "fr": "Imagine le pliage et réponds."
     },
     "2": {
       "en": "Find the opposite face. Write the missing number of dots.",
@@ -27818,7 +27818,7 @@
     "3": {
       "en": "Name and calculate with all the technical words and solve number riddles.",
       "de": "Benenne und rechne mit allen Fachwörtern und löse Zahlenrätsel.",
-      "fr": "Trouve le terme qui manque."
+      "fr": "Cherche le nombre inconnu."
     }
   },
   "G3-298": {
@@ -31384,8 +31384,8 @@
       "fr": "Combien d’objets ont été ajoutés ou enlevés ?"
     },
     "3": {
-      "en": "Part of it is hidden: find what changed.",
-      "fr": "Une partie est cachée : trouve ce qui a changé."
+      "en": "Count before, count after: write the difference.",
+      "fr": "Compte avant, compte après : écris la différence."
     }
   },
   "K-162": {
@@ -31408,18 +31408,18 @@
       "fr": "Pose la règle et trace les traits."
     },
     "2": {
-      "en": "Join the dots with the ruler.",
-      "fr": "Relie les points avec la règle."
+      "en": "Join the crosses with the ruler.",
+      "fr": "Relie les croix avec la règle."
     },
     "3": {
-      "en": "Finish the drawings with your ruler.",
-      "fr": "Termine les dessins avec ta règle."
+      "en": "Draw the rain, then join the crosses as you like.",
+      "fr": "Trace la pluie, puis relie comme tu veux."
     }
   },
   "K-164": {
     "1": {
-      "en": "Compare each object with the strip.",
-      "fr": "Compare chaque objet avec la bande."
+      "en": "Cut out the strip and compare the ribbons.",
+      "fr": "Découpe la bande et compare les rubans."
     },
     "2": {
       "en": "Find the longest ribbon with a paper strip.",
@@ -31590,8 +31590,8 @@
       "fr": "Compte les pièces et les billets."
     },
     "2": {
-      "en": "Circle what you need to pay.",
-      "fr": "Entoure ce qu’il faut pour payer."
+      "en": "Draw what you need to pay.",
+      "fr": "Dessine ce qu’il faut pour payer."
     },
     "3": {
       "en": "Give the change.",
@@ -31674,8 +31674,8 @@
       "fr": "Reproduis les figures sur le quadrillage."
     },
     "2": {
-      "en": "Finish each shape with your ruler.",
-      "fr": "Termine chaque figure avec ta règle."
+      "en": "Complete a square, a rectangle, a triangle.",
+      "fr": "Complète un carré, un rectangle, un triangle."
     },
     "3": {
       "en": "Copy a picture made of shapes.",
@@ -31688,12 +31688,12 @@
       "fr": "Lis le plan : qui est assis où ?"
     },
     "2": {
-      "en": "Use the clues to place the pupils.",
-      "fr": "Écoute les indices et place les élèves."
+      "en": "Place a pupil, then answer the questions.",
+      "fr": "Place un élève, puis réponds aux questions."
     },
     "3": {
-      "en": "Draw and describe a path on the plan.",
-      "fr": "Trace et décris un chemin sur le plan."
+      "en": "Read the plan, then draw a path.",
+      "fr": "Lis le plan, puis trace un chemin."
     }
   },
   "G1-920": {
@@ -31726,8 +31726,8 @@
   },
   "G2-152": {
     "1": {
-      "en": "Write the sign and choose the expression.",
-      "fr": "Écris le signe et choisis l’expression."
+      "en": "Choose between less than and greater than.",
+      "fr": "Choisis entre « inférieur » et « supérieur »."
     },
     "2": {
       "en": "Find the numbers between two numbers.",
@@ -31782,8 +31782,8 @@
   },
   "G2-156": {
     "1": {
-      "en": "Slide the digits in the table.",
-      "fr": "Fais glisser les chiffres dans le tableau."
+      "en": "Use the table to multiply by 10.",
+      "fr": "Utilise le tableau pour multiplier par 10."
     },
     "2": {
       "en": "Multiply by 10 in your head.",
@@ -32020,8 +32020,8 @@
   },
   "G3-175": {
     "1": {
-      "en": "Read, look at the bar model, then calculate.",
-      "fr": "Lis, regarde le schéma, puis calcule."
+      "en": "Use the bar model to solve the problem.",
+      "fr": "Aide-toi du schéma pour résoudre."
     },
     "2": {
       "en": "Draw a model, then answer.",
@@ -32140,8 +32140,8 @@
       "fr": "Trouve les nombres manquants et les totaux."
     },
     "3": {
-      "en": "Read the text and fill in the table.",
-      "fr": "Lis le texte et remplis le tableau."
+      "en": "Build a table from a text.",
+      "fr": "Construis un tableau à partir d’un texte."
     }
   },
   "G3-184": {

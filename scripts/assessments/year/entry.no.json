@@ -10,5 +10,11 @@
    "K:shape-naming"
   ]
  },
- "byGrade": {}
+ "byGrade": {
+  "1": {
+   "math": [
+    "1:add-within-10-models"
+   ]
+  }
+ }
 }

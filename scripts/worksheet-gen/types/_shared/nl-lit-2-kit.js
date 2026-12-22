@@ -39,7 +39,8 @@ function writeWords(items, title, o = {}) {
 }
 /** picture or sentence, the word with a gap for the letters that matter */
 function gapWords(items, title, cut, o = {}) {
-  named(items); say(items); return X.sec(L(items, title), () => cards(items, (x) => { const [a, k, b] = cut(x); return spread(ask(x, 50, o.cw || 158) + gap(a, k, b, { calc: `${o.calc || 'woord'}:${x.w}`, keyText: `${k} (${x.w})` })); }, { h: o.h || 62 }));
+  const gw = 20 + Math.max(...items.map((x) => cut(x)[1].length)) * 15; // the box never tells how many letters it wants
+  named(items); say(items); return X.sec(L(items, title), () => cards(items, (x) => { const [a, k, b] = cut(x); return spread(ask(x, 50, o.cw || 158) + gap(a, k, b, { w: gw, calc: `${o.calc || 'woord'}:${x.w}`, keyText: `${k} (${x.w})` })); }, { h: o.h || 62 }));
 }
 /** picture or sentence, the word with a gap and the letters to choose from */
 function gapPick(rng, items, title, cut, opts, o = {}) {
@@ -94,7 +95,7 @@ const geom = (X0, cap) => (G[X0 + '-' + cap] = G[X0 + '-' + cap] || rulingGeomet
 /** a ruled line; words = [[text, x, 'model'|'grijs']] */
 function schrift(words, o = {}) {
   const g = geom(o.X || 15, o.cap), w = Math.round(o.w || W);
-  const tx = words.map(([t, x, kind]) => `<text x="${x}" y="${g.yB}" font-family="'LCS Cursive nl'" font-size="${g.fs}" fill="${kind === 'grijs' ? T.grid : T.ink}">${esc(t)}</text>`).join('');
+  const tx = words.map(([t, x, kind]) => `<text x="${x}" y="${g.yB}" font-family="'LCS Cursive nl'" font-size="${g.fs}" style="word-spacing:0.3em" fill="${kind === 'grijs' ? T.grid : T.ink}">${esc(t)}</text>`).join('');
   return `<div data-dk-box data-lc-open="1" data-nl-schrift="${esc(words.map((q) => q[0]).join(' '))}"${o.attrs || ''} style="position:relative;width:${w}px;height:${g.rowH}px;flex-shrink:0;overflow:hidden">${schoolRuling({ kind: 'lin4', w, geom: g, marginX: 1, dashHelpers: true })}<svg width="${w}" height="${g.rowH}" viewBox="0 0 ${w} ${g.rowH}" style="position:absolute;left:0;top:0;display:block">${tx}</svg></div>`;
 }
 

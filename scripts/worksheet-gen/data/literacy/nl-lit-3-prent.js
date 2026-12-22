@@ -5,6 +5,7 @@
 'use strict';
 module.exports = {
   ...require('./nl-lit-2-prent.js'),
+  "riem": undefined,
   "cirkel": { p: "shapes/circle", a: 'de' },
   "baby": { p: "toys/baby", a: 'de' },
   "limonade": { p: "summer/lemonade", a: 'de' },

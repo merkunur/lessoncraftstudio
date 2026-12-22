@@ -172,14 +172,6 @@
      "grade": "1"
     },
     {
-     "unit": "fr1-tables-addition",
-     "lesson": "1:missing-number-equations",
-     "n": 4,
-     "title": "Le nombre manquant",
-     "type": "G1-218",
-     "grade": "1"
-    },
-    {
      "unit": "fr2-tables-addition",
      "lesson": "1:fluency-within-20#tables-addition-2",
      "n": 1,
@@ -217,14 +209,6 @@
    ],
    "grade": "1",
    "parts": [
-    {
-     "unit": "fr1-nombres-jusqu-a-20",
-     "lesson": "1:tens-and-ones",
-     "n": 5,
-     "title": "Une dizaine et des unités : de 11 à 19",
-     "type": "G1-564",
-     "grade": "1"
-    },
     {
      "unit": "fr1-nombres-jusqu-a-100",
      "lesson": "1:tens-and-ones#nombres-jusqu-a-100-2",

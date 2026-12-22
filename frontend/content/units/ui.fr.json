@@ -105,6 +105,7 @@
   "pilotBanner": "Aperçu du format. Cette page n'est liée nulle part, et les moteurs de recherche sont priés de ne pas l'indexer.",
   "dayWord": "Jour {n}",
   "lessonDays": "{n} jours de classe",
+  "lessonDay1": "1 séance",
   "dayRespond": "Exploitez les fiches bilan : reprenez la notion avec les élèves qui ne la maîtrisent pas encore, avec l'outil et une nouvelle fiche du générateur ; les autres prennent une fiche plus difficile.",
   "unitEnd": "La séquence se termine par trois jours de plus : un jour de révision, l'évaluation de la séquence et un jour pour exploiter ce que l'évaluation a montré.",
   "dayRole1": "Découvrir",

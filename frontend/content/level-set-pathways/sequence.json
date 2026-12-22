@@ -10,7 +10,7 @@
         "counting-frames",
         "comparing-groups",
         "comparing-numbers",
-        "number-words",
+        "number-words", "color-by-number",
         "find-objects",
         "ordinal-numbers"
       ]
@@ -54,7 +54,7 @@
     {
       "strand": "Measurement & Data",
       "types": [
-        "measurement",
+        "comparing-sizes", "measurement",
         "days-and-months",
         "calendar",
         "telling-time",
@@ -141,7 +141,7 @@
         "compound-words",
         "spelling-rules",
         "word-parts",
-        "cryptogram"
+        "cryptogram", "secret-code"
       ]
     },
     {

@@ -7717,6 +7717,1338 @@
       "talk": "petits-livres-k631-lesgateauxdelaid"
      },
      "cover": null
+    },
+    {
+     "id": "la-fete-de-la-musique",
+     "title": "La fête de la musique",
+     "pictureWords": [
+      "accordéon",
+      "trompette",
+      "casserole"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-lafetedelamusique",
+      "color": null,
+      "talk": "petits-livres-k631-lafetedelamusique"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "accordion"
+     }
+    },
+    {
+     "id": "une-carotte-blanche",
+     "title": "Une carotte blanche ?",
+     "pictureWords": [
+      "chou",
+      "panais",
+      "soupe"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-unecarotteblanche",
+      "color": null,
+      "talk": "petits-livres-k631-unecarotteblanche"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "parsnip"
+     }
+    }
+   ]
+  },
+  {
+   "level": "F",
+   "slug": "niveau-f",
+   "hasPage": true,
+   "grades": [
+    1,
+    2
+   ],
+   "metaTitle": "Petits livres illustrés CP et CE1 à imprimer, niveau F",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau F : des histoires et des documentaires plus longs, jusqu'à trois phrases par page. Lecture pour le CP et le CE1.",
+   "books": [
+    {
+     "id": "feu-d-artifice",
+     "title": "Feu d’artifice !",
+     "pictureWords": [
+      "tambour",
+      "feu d’artifice",
+      "lit"
+     ],
+     "newWords": [
+      "nationale"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-feudartifice",
+      "color": null,
+      "talk": "petits-livres-k631-feudartifice"
+     },
+     "cover": null
+    },
+    {
+     "id": "chez-les-pompiers",
+     "title": "Chez les pompiers",
+     "pictureWords": [
+      "camion",
+      "bottes",
+      "brancard"
+     ],
+     "newWords": [
+      "prêt"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-chezlespompiers",
+      "color": null,
+      "talk": "petits-livres-k631-chezlespompiers"
+     },
+     "cover": null
+    },
+    {
+     "id": "le-clin-d-oeil-du-phare",
+     "title": "Le clin d’œil du phare",
+     "pictureWords": [
+      "phare",
+      "l’escalier",
+      "bateau"
+     ],
+     "newWords": [
+      "clin"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-leclindoeilduphare",
+      "color": null,
+      "talk": "petits-livres-k631-leclindoeilduphare"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "lighthouse"
+     }
+    },
+    {
+     "id": "retour-d-afrique",
+     "title": "Retour d’Afrique",
+     "pictureWords": [
+      "l’hirondelle",
+      "flaque",
+      "moustique"
+     ],
+     "newWords": [
+      "Afrique"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-retourdafrique",
+      "color": null,
+      "talk": "petits-livres-k631-retourdafrique"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "swallow"
+     }
+    },
+    {
+     "id": "le-loup-est-revenu",
+     "title": "Le loup est revenu",
+     "pictureWords": [
+      "loup",
+      "montagne",
+      "moutons"
+     ],
+     "newWords": [
+      "passeport"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-leloupestrevenu",
+      "color": null,
+      "talk": "petits-livres-k631-leloupestrevenu"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "wolf"
+     }
+    },
+    {
+     "id": "en-classe-verte",
+     "title": "En classe verte",
+     "pictureWords": [
+      "sac",
+      "chèvre",
+      "lettre"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-enclasseverte",
+      "color": null,
+      "talk": "petits-livres-k631-enclasseverte"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "goat"
+     }
+    },
+    {
+     "id": "qui-est-la-dame-de-fer",
+     "title": "Qui est la dame de fer ?",
+     "pictureWords": [
+      "pinceau",
+      "thermomètre",
+      "l’escalier"
+     ],
+     "newWords": [
+      "Eiffel"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-quiestladamedefer",
+      "color": null,
+      "talk": "petits-livres-k631-quiestladamedefer"
+     },
+     "cover": {
+      "theme": "tools",
+      "noun": "paint_brush"
+     }
+    },
+    {
+     "id": "dans-la-queue-du-dragon",
+     "title": "Dans la queue du dragon",
+     "pictureWords": [
+      "lampion",
+      "tambour",
+      "basket"
+     ],
+     "newWords": [
+      "Nouvel An",
+      "lunaire"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-danslaqueuedudragon",
+      "color": null,
+      "talk": "petits-livres-k631-danslaqueuedudragon"
+     },
+     "cover": null
+    },
+    {
+     "id": "qui-a-fait-les-trous",
+     "title": "Qui a fait les trous ?",
+     "pictureWords": [
+      "vache",
+      "lait",
+      "fromage"
+     ],
+     "newWords": [
+      "bulles"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-quiafaitlestrous",
+      "color": null,
+      "talk": "petits-livres-k631-quiafaitlestrous"
+     },
+     "cover": {
+      "theme": "breakfast",
+      "noun": "cheese"
+     }
+    },
+    {
+     "id": "les-vendanges",
+     "title": "Les vendanges",
+     "pictureWords": [
+      "raisin",
+      "seau",
+      "guêpe"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-lesvendanges",
+      "color": null,
+      "talk": "petits-livres-k631-lesvendanges"
+     },
+     "cover": {
+      "theme": "breakfast",
+      "noun": "grapes"
+     }
+    },
+    {
+     "id": "la-goutte-d-eau",
+     "title": "La goutte d’eau",
+     "pictureWords": [
+      "goutte",
+      "rivière",
+      "nuage"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-lagouttedeau",
+      "color": null,
+      "talk": "petits-livres-k631-lagouttedeau"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "raindrop"
+     }
+    },
+    {
+     "id": "le-cerisier",
+     "title": "Le cerisier",
+     "pictureWords": [
+      "cerisier",
+      "cerises",
+      "l’automne",
+      "automne"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-lecerisier",
+      "color": null,
+      "talk": "petits-livres-k631-lecerisier"
+     },
+     "cover": {
+      "theme": "tree",
+      "noun": "cherry"
+     }
+    },
+    {
+     "id": "la-soupe-de-papier",
+     "title": "La soupe de papier",
+     "pictureWords": [
+      "papier",
+      "fouet",
+      "crayon"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-lasoupedepapier",
+      "color": null,
+      "talk": "petits-livres-k631-lasoupedepapier"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "whisk"
+     }
+    },
+    {
+     "id": "qui-creuse-ici",
+     "title": "Qui creuse ici ?",
+     "pictureWords": [
+      "pelle",
+      "ver",
+      "taupe"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-quicreuseici",
+      "color": null,
+      "talk": "petits-livres-k631-quicreuseici"
+     },
+     "cover": null
+    },
+    {
+     "id": "clac-clac-clac",
+     "title": "Clac, clac, clac !",
+     "pictureWords": [
+      "cigogne",
+      "nid",
+      "souris"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-clacclacclac",
+      "color": null,
+      "talk": "petits-livres-k631-clacclacclac"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "stork"
+     }
+    },
+    {
+     "id": "hibou-ou-chouette",
+     "title": "Hibou ou chouette ?",
+     "pictureWords": [
+      "hibou",
+      "lune",
+      "souris"
+     ],
+     "newWords": [
+      "chouette"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-hibououchouette",
+      "color": null,
+      "talk": "petits-livres-k631-hibououchouette"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "owl"
+     }
+    },
+    {
+     "id": "rien-ne-pousse",
+     "title": "Rien ne pousse !",
+     "pictureWords": [
+      "pelle",
+      "calendrier",
+      "radis"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-riennepousse",
+      "color": null,
+      "talk": "petits-livres-k631-riennepousse"
+     },
+     "cover": null
+    },
+    {
+     "id": "un-volcan-en-classe",
+     "title": "Un volcan en classe",
+     "pictureWords": [
+      "bouteille",
+      "cuillère",
+      "l’éponge"
+     ],
+     "newWords": [
+      "volcan",
+      "vinaigre"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-unvolcanenclasse",
+      "color": null,
+      "talk": "petits-livres-k631-unvolcanenclasse"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "bottle"
+     }
+    },
+    {
+     "id": "un-message-secret",
+     "title": "Un message secret",
+     "pictureWords": [
+      "citron",
+      "feuille",
+      "fer"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-unmessagesecret",
+      "color": null,
+      "talk": "petits-livres-k631-unmessagesecret"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "paper"
+     }
+    },
+    {
+     "id": "l-orage-arrive",
+     "title": "L’orage arrive",
+     "pictureWords": [
+      "l’orage",
+      "piscine",
+      "maison"
+     ],
+     "newWords": [
+      "abri"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-loragearrive",
+      "color": null,
+      "talk": "petits-livres-k631-loragearrive"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "thunderstorm"
+     }
+    },
+    {
+     "id": "ou-habite-celia",
+     "title": "Où habite Célia ?",
+     "pictureWords": [
+      "canard",
+      "vélo",
+      "corde"
+     ],
+     "newWords": [
+      "péniche"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-ouhabitecelia",
+      "color": null,
+      "talk": "petits-livres-k631-ouhabitecelia"
+     },
+     "cover": null
+    },
+    {
+     "id": "trop-calme",
+     "title": "Trop calme !",
+     "pictureWords": [
+      "ville",
+      "village",
+      "coq"
+     ],
+     "newWords": [
+      "Cocorico"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-tropcalme",
+      "color": null,
+      "talk": "petits-livres-k631-tropcalme"
+     },
+     "cover": null
+    },
+    {
+     "id": "le-chateau-de-sable",
+     "title": "Le château de sable",
+     "pictureWords": [
+      "seau",
+      "seaux",
+      "château",
+      "vague"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-lechateaudesable",
+      "color": null,
+      "talk": "petits-livres-k631-lechateaudesable"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "sandcastle"
+     }
+    },
+    {
+     "id": "le-cross",
+     "title": "Le cross",
+     "pictureWords": [
+      "basket",
+      "court",
+      "chien"
+     ],
+     "newWords": [
+      "lacet"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-lecross",
+      "color": null,
+      "talk": "petits-livres-k631-lecross"
+     },
+     "cover": null
+    },
+    {
+     "id": "pierre-feuille-ciseaux",
+     "title": "Pierre, feuille, ciseaux",
+     "pictureWords": [
+      "pierre",
+      "feuille",
+      "ciseaux"
+     ],
+     "newWords": [
+      "enveloppe"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-pierrefeuilleciseaux",
+      "color": null,
+      "talk": "petits-livres-k631-pierrefeuilleciseaux"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "scissors"
+     }
+    }
+   ]
+  },
+  {
+   "level": "G",
+   "slug": "niveau-g",
+   "hasPage": true,
+   "grades": [
+    2,
+    2
+   ],
+   "metaTitle": "Petits livres illustrés CE1 à imprimer, niveau G",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau G : des livres de sept pages, avec des dialogues et jusqu'à trois phrases par page. Lecture pour le CE1.",
+   "books": [
+    {
+     "id": "comment-prendre-un-chateau",
+     "title": "Comment prendre un château ?",
+     "pictureWords": [
+      "château",
+      "porte",
+      "l’échelle",
+      "bouclier",
+      "pelle",
+      "pain",
+      "clé"
+     ],
+     "newWords": [
+      "duc"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-commentprendreunchateau",
+      "color": null,
+      "talk": "petits-livres-k631-commentprendreunchateau"
+     },
+     "cover": null
+    },
+    {
+     "id": "qui-dort-sous-les-feuilles",
+     "title": "Qui dort sous les feuilles ?",
+     "pictureWords": [
+      "feuilles",
+      "hérisson",
+      "ver",
+      "pomme",
+      "lait",
+      "chien",
+      "feuille"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-quidortsouslesfeuilles",
+      "color": null,
+      "talk": "petits-livres-k631-quidortsouslesfeuilles"
+     },
+     "cover": null
+    },
+    {
+     "id": "le-pain-chante",
+     "title": "Le pain chante",
+     "pictureWords": [
+      "blé",
+      "moissonneuse",
+      "moulin",
+      "pâte",
+      "pain",
+      "moineau"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-lepainchante",
+      "color": null,
+      "talk": "petits-livres-k631-lepainchante"
+     },
+     "cover": null
+    },
+    {
+     "id": "le-geant-des-pyrenees",
+     "title": "Le géant des Pyrénées",
+     "pictureWords": [
+      "montagne",
+      "ours",
+      "myrtilles",
+      "tanière",
+      "camion",
+      "mouton",
+      "photo"
+     ],
+     "newWords": [
+      "Pyrénées",
+      "Slovénie"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-legeantdespyrenees",
+      "color": null,
+      "talk": "petits-livres-k631-legeantdespyrenees"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "mountain"
+     }
+    },
+    {
+     "id": "trois-droles-de-passagers",
+     "title": "Trois drôles de passagers",
+     "pictureWords": [
+      "papier",
+      "ballon",
+      "roi",
+      "mouton",
+      "canard",
+      "coq",
+      "l’herbe"
+     ],
+     "newWords": [
+      "Versailles"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-troisdrolesdepassagers",
+      "color": null,
+      "talk": "petits-livres-k631-troisdrolesdepassagers"
+     },
+     "cover": {
+      "theme": "Things That Fly",
+      "noun": "hot_air_balloon"
+     }
+    },
+    {
+     "id": "le-metro-la-nuit",
+     "title": "Le métro la nuit",
+     "pictureWords": [
+      "métro",
+      "heures",
+      "lampe",
+      "souris",
+      "clés",
+      "clé",
+      "balai"
+     ],
+     "newWords": [
+      "équipe"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-lemetrolanuit",
+      "color": null,
+      "talk": "petits-livres-k631-lemetrolanuit"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "flashlight"
+     }
+    },
+    {
+     "id": "que-font-les-abeilles-en-hiver",
+     "title": "Que font les abeilles en hiver ?",
+     "pictureWords": [
+      "neige",
+      "oreille",
+      "abeilles",
+      "thermomètre",
+      "écharpe",
+      "miel",
+      "soleil"
+     ],
+     "newWords": [
+      "apicultrice"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-quefontlesabeillesenhiver",
+      "color": null,
+      "talk": "petits-livres-k631-quefontlesabeillesenhiver"
+     },
+     "cover": null
+    },
+    {
+     "id": "elles-traversent",
+     "title": "Elles traversent !",
+     "pictureWords": [
+      "pleut",
+      "grenouilles",
+      "camion",
+      "gilet",
+      "seau",
+      "lampe",
+      "mare"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-ellestraversent",
+      "color": null,
+      "talk": "petits-livres-k631-ellestraversent"
+     },
+     "cover": null
+    },
+    {
+     "id": "au-fond-de-la-mine",
+     "title": "Au fond de la mine",
+     "pictureWords": [
+      "charbon",
+      "lampe",
+      "pelle",
+      "cheval",
+      "main",
+      "papi",
+      "soleil"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-aufonddelamine",
+      "color": null,
+      "talk": "petits-livres-k631-aufonddelamine"
+     },
+     "cover": null
+    },
+    {
+     "id": "dix-pommes-ont-disparu",
+     "title": "Dix pommes ont disparu",
+     "pictureWords": [
+      "pommes",
+      "carnet",
+      "banane",
+      "souris",
+      "peinture",
+      "porte",
+      "cœur"
+     ],
+     "newWords": [
+      "cantine",
+      "affaire"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-dixpommesontdisparu",
+      "color": null,
+      "talk": "petits-livres-k631-dixpommesontdisparu"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "apple"
+     }
+    },
+    {
+     "id": "une-nuit-au-musee",
+     "title": "Une nuit au musée",
+     "pictureWords": [
+      "duvet",
+      "baleine",
+      "tigre",
+      "lampe",
+      "l’éléphant",
+      "balai",
+      "croissant"
+     ],
+     "newWords": [
+      "empaillé"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-unenuitaumusee",
+      "color": null,
+      "talk": "petits-livres-k631-unenuitaumusee"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "whale"
+     }
+    },
+    {
+     "id": "la-soupe-au-caillou",
+     "title": "La soupe au caillou",
+     "pictureWords": [
+      "caillou",
+      "marmite",
+      "carotte",
+      "poireau",
+      "pomme de terre",
+      "cuillère",
+      "soupe"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-lasoupeaucaillou",
+      "color": null,
+      "talk": "petits-livres-k631-lasoupeaucaillou"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "pot"
+     }
+    },
+    {
+     "id": "le-mystere-du-jardin",
+     "title": "Le mystère du jardin",
+     "pictureWords": [
+      "salade",
+      "l’escargot",
+      "lapin",
+      "rouge-gorge",
+      "lampe",
+      "limace",
+      "hérisson"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-lemysteredujardin",
+      "color": null,
+      "talk": "petits-livres-k631-lemysteredujardin"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "lettuce"
+     }
+    },
+    {
+     "id": "l-arracheur-de-dents",
+     "title": "L’arracheur de dents",
+     "pictureWords": [
+      "dents",
+      "bouche",
+      "main",
+      "théâtre",
+      "yeux",
+      "chaussette"
+     ],
+     "newWords": [
+      "Guignol",
+      "marionnette",
+      "Laurent"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-larracheurdedents",
+      "color": null,
+      "talk": "petits-livres-k631-larracheurdedents"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "tooth"
+     }
+    },
+    {
+     "id": "la-foret-en-hiver",
+     "title": "La forêt en hiver",
+     "pictureWords": [
+      "sapin",
+      "chevreuil",
+      "l’écureuil",
+      "mésange",
+      "renard",
+      "souris",
+      "chatons"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-laforetenhiver",
+      "color": null,
+      "talk": "petits-livres-k631-laforetenhiver"
+     },
+     "cover": null
+    },
+    {
+     "id": "vous-signez",
+     "title": "Vous signez ?",
+     "pictureWords": [
+      "plâtre",
+      "docteur",
+      "tablette",
+      "soupe",
+      "brancard",
+      "soleil",
+      "main"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-voussignez",
+      "color": null,
+      "talk": "petits-livres-k631-voussignez"
+     },
+     "cover": {
+      "theme": "hospital",
+      "noun": "cast"
+     }
+    },
+    {
+     "id": "le-bateau-couche",
+     "title": "Le bateau couché",
+     "pictureWords": [
+      "sable",
+      "moules",
+      "crabe",
+      "montre",
+      "vague",
+      "bottes",
+      "bateau"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-lebateaucouche",
+      "color": null,
+      "talk": "petits-livres-k631-lebateaucouche"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "watch"
+     }
+    },
+    {
+     "id": "allez-fusee",
+     "title": "Allez, Fusée !",
+     "pictureWords": [
+      "escargot",
+      "mètre",
+      "salade",
+      "montre",
+      "eau",
+      "papier"
+     ],
+     "newWords": [
+      "Fusée"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-allezfusee",
+      "color": null,
+      "talk": "petits-livres-k631-allezfusee"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "snail"
+     }
+    },
+    {
+     "id": "qui-me-vole-ma-queue",
+     "title": "Qui me vole ma queue ?",
+     "pictureWords": [
+      "têtard",
+      "larve",
+      "nénuphar",
+      "calendrier",
+      "miroir",
+      "nez",
+      "grenouille"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-quimevolemaqueue",
+      "color": null,
+      "talk": "petits-livres-k631-quimevolemaqueue"
+     },
+     "cover": null
+    },
+    {
+     "id": "la-lettre-oubliee",
+     "title": "La lettre oubliée",
+     "pictureWords": [
+      "l’étagère",
+      "lettre",
+      "mamie",
+      "samedi",
+      "vélo",
+      "chêne",
+      "papi"
+     ],
+     "newWords": [
+      "Lucette",
+      "Marcel"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-lalettreoubliee",
+      "color": null,
+      "talk": "petits-livres-k631-lalettreoubliee"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "letter"
+     }
+    },
+    {
+     "id": "cherche-flocon",
+     "title": "Cherche, Flocon !",
+     "pictureWords": [
+      "montagne",
+      "sifflet",
+      "chien",
+      "montre",
+      "pelle",
+      "bonnet",
+      "corde"
+     ],
+     "newWords": [
+      "Flocon"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-chercheflocon",
+      "color": null,
+      "talk": "petits-livres-k631-chercheflocon"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "whistle"
+     }
+    },
+    {
+     "id": "papi-attend-le-tour",
+     "title": "Papi attend le Tour",
+     "pictureWords": [
+      "chaise",
+      "soleil",
+      "l’hélicoptère",
+      "vélos",
+      "vélo",
+      "lanterne",
+      "main"
+     ],
+     "newWords": [
+      "maillot"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-papiattendletour",
+      "color": null,
+      "talk": "petits-livres-k631-papiattendletour"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "camping_chair"
+     }
+    },
+    {
+     "id": "trois-grains-de-ble",
+     "title": "Trois grains de blé",
+     "pictureWords": [
+      "poule",
+      "poussin",
+      "bocal",
+      "terre",
+      "neige",
+      "épi",
+      "pelle"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-troisgrainsdeble",
+      "color": null,
+      "talk": "petits-livres-k631-troisgrainsdeble"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "chick"
+     }
+    },
+    {
+     "id": "quand-les-poules-auront-des-dents",
+     "title": "Quand les poules auront des dents",
+     "pictureWords": [
+      "castor",
+      "requin",
+      "l’escargot",
+      "l’éléphant",
+      "narval",
+      "dents",
+      "poule"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-quandlespoulesaurontdesdents",
+      "color": null,
+      "talk": "petits-livres-k631-quandlespoulesaurontdesdents"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "shark"
+     }
+    },
+    {
+     "id": "plus-de-lumiere",
+     "title": "Plus de lumière !",
+     "pictureWords": [
+      "l’interrupteur",
+      "interrupteur",
+      "l’escalier",
+      "lampe",
+      "frigo",
+      "glace",
+      "guitare",
+      "lumière"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-plusdelumiere",
+      "color": null,
+      "talk": "petits-livres-k631-plusdelumiere"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "light_switch"
+     }
+    },
+    {
+     "id": "le-cerf-volant",
+     "title": "Le cerf-volant",
+     "pictureWords": [
+      "cerf-volant",
+      "plume",
+      "chapeau",
+      "nuages",
+      "main",
+      "mouette",
+      "fille"
+     ],
+     "newWords": [
+      "dune"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-lecerfvolant",
+      "color": null,
+      "talk": "petits-livres-k631-lecerfvolant"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "kite"
+     }
+    },
+    {
+     "id": "le-nouveau",
+     "title": "Le nouveau",
+     "pictureWords": [
+      "chaise",
+      "crayon",
+      "ballon",
+      "salade",
+      "lit",
+      "panier",
+      "tortue"
+     ],
+     "newWords": [
+      "Gaston"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-lenouveau",
+      "color": null,
+      "talk": "petits-livres-k631-lenouveau"
+     },
+     "cover": {
+      "theme": "furniture",
+      "noun": "chair"
+     }
+    },
+    {
+     "id": "qui-mange-la-lune",
+     "title": "Qui mange la Lune ?",
+     "pictureWords": [
+      "Lune",
+      "nuage",
+      "lampe",
+      "orange",
+      "main"
+     ],
+     "newWords": [
+      "ombre"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-quimangelalune",
+      "color": null,
+      "talk": "petits-livres-k631-quimangelalune"
+     },
+     "cover": null
+    },
+    {
+     "id": "le-jardin-de-sel",
+     "title": "Le jardin de sel",
+     "pictureWords": [
+      "fleur",
+      "mer",
+      "soleil",
+      "nuage",
+      "chapeau",
+      "sel",
+      "œuf"
+     ],
+     "newWords": [
+      "paludier",
+      "canal"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-lejardindesel",
+      "color": null,
+      "talk": "petits-livres-k631-lejardindesel"
+     },
+     "cover": null
+    },
+    {
+     "id": "la-premiere-sortie",
+     "title": "La première sortie",
+     "pictureWords": [
+      "gilet",
+      "bateau",
+      "vague",
+      "mer",
+      "phoque",
+      "yeux",
+      "lettre"
+     ],
+     "newWords": [
+      "moniteur"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-lapremieresortie",
+      "color": null,
+      "talk": "petits-livres-k631-lapremieresortie"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "life_jacket"
+     }
+    }
+   ]
+  },
+  {
+   "level": "H",
+   "slug": "niveau-h",
+   "hasPage": true,
+   "grades": [
+    2,
+    2
+   ],
+   "metaTitle": "Petits livres illustrés CE1 à imprimer, niveau H",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau H : des livres de sept pages, avec des histoires plus longues et des documentaires. Lecture pour le CE1.",
+   "books": [
+    {
+     "id": "le-mont-saint-michel",
+     "title": "Le mont Saint-Michel",
+     "pictureWords": [
+      "rocher",
+      "mer",
+      "cheval",
+      "pieds",
+      "escaliers",
+      "cloche"
+     ],
+     "newWords": [
+      "abbaye",
+      "marées"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-lemontsaintmichel",
+      "color": null,
+      "talk": "petits-livres-k631-lemontsaintmichel"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "rock"
+     }
+    },
+    {
+     "id": "qui-a-pris-le-sucre",
+     "title": "Qui a pris le sucre ?",
+     "pictureWords": [
+      "sucre",
+      "fourmi",
+      "lettre",
+      "montre",
+      "doigt",
+      "voiture",
+      "fourmilière"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "petits-livres-k629-quiaprislesucre",
+      "color": null,
+      "talk": "petits-livres-k631-quiaprislesucre"
+     },
+     "cover": null
+    },
+    {
+     "id": "la-dictee-du-chat",
+     "title": "La dictée du chat",
+     "pictureWords": [
+      "cahier",
+      "chat",
+      "souris",
+      "un s",
+      "lait",
+      "un t",
+      "poisson",
+      "deux s",
+      "stylo",
+      "chien"
+     ],
+     "newWords": [
+      "poison",
+      "faute"
+     ],
+     "pages": {
+      "book": "petits-livres-k629-ladicteeduchat",
+      "color": null,
+      "talk": "petits-livres-k631-ladicteeduchat"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "notebook"
+     }
     }
    ]
   }

@@ -102,7 +102,7 @@ function html(unit) {
     const stds = l.standards.map((s) => '<span class="std"><i>' + esc(rel[s.rel]) + '</i> <b>' + esc([s.framework, s.code].filter(Boolean).join(' ')) + '</b>' + (s.title ? ' ' + esc(s.title) : '') + '</span>').join('');
     const days = (ui.weekdays || '').split('|');
     // (a preschool theme block's five day lines stand on the week-at-a-glance grid, weekGrids below, not on its sheet)
-    const no = l.strand ? (ui['strand_' + l.strand] || '') : fill(ui.lessonWord, { n: l.n }) + (l.days && ui.lessonDays ? ' · ' + fill(ui.lessonDays, { n: l.days }) : '');
+    const no = l.strand ? (ui['strand_' + l.strand] || '') : fill(ui.lessonWord, { n: l.n }) + (l.days && ui.lessonDays ? ' · ' + (l.days === 1 && ui.lessonDay1 ? ui.lessonDay1 : fill(ui.lessonDays, { n: l.days })) : '');
     return '<section class="page lesson' + (l.week ? ' theme' : '') + '"><header><p class="no">' + esc(no) + '</p><h2>' + esc(l.title) + '</h2><p class="obj">' + esc(l.objective) + '</p><p class="stds">' + stds + '</p></header>'
       + '<div class="cols' + (pics ? '' : ' one') + '"><div><h3>' + esc(ui.guideNeed) + '</h3><ul class="need">' + need.join('') + '</ul></div><div class="pics">' + pics + '</div></div>'
       + '<div class="note"><h3>' + esc(ui.noteTitle) + '</h3><dl><dt>' + esc(ui.noteMistake) + '</dt><dd>' + esc(l.note.mistake) + '</dd><dt>' + esc(ui.noteWords) + '</dt><dd>' + esc(l.note.words) + '</dd><dt>' + esc(ui.noteWatch) + '</dt><dd>' + esc(l.note.watch) + '</dd></dl></div>'

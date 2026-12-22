@@ -105,6 +105,7 @@
   "pilotBanner": "Forhåndsvisning av formatet. Siden er ikke lenket noe sted, og søkemotorer blir bedt om ikke å ta den med.",
   "dayWord": "Dag {n}",
   "lessonDays": "{n} skoledager",
+  "lessonDay1": "1 økt",
   "dayRespond": "Følg opp kontrollarkene: elevene som ikke er sikre ennå, arbeider en gang til med verktøyet på storskjermen og et nytt ark fra generatoren; de andre får et vanskeligere ark.",
   "unitEnd": "Emnet avsluttes med tre dager til: en dag med repetisjon, kartleggingen til emnet og en dag til å følge opp det kartleggingen viste.",
   "dayRole1": "Gjennomgang",

@@ -5859,6 +5859,1342 @@
       "theme": "miscellaneous",
       "noun": "acorn"
      }
+    },
+    {
+     "id": "snohula",
+     "title": "Snøhula",
+     "pictureWords": [
+      "skuffe",
+      "kakao",
+      "hunden"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-snohula",
+      "color": null,
+      "talk": "smaboker-k631-snohula"
+     },
+     "cover": null
+    },
+    {
+     "id": "dinosauren-pa-museet",
+     "title": "Dinosauren på museet",
+     "pictureWords": [
+      "dinosaur",
+      "hånda",
+      "dinosauren"
+     ],
+     "newWords": [
+      "museet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-dinosaurenpamuseet",
+      "color": null,
+      "talk": "smaboker-k631-dinosaurenpamuseet"
+     },
+     "cover": {
+      "theme": "dinosaurs",
+      "noun": "tyrannosaurus_rex"
+     }
+    }
+   ]
+  },
+  {
+   "level": "F",
+   "slug": "niva-f",
+   "hasPage": true,
+   "grades": [
+    1,
+    2
+   ],
+   "metaTitle": "Småbøker med bilder til utskrift, nivå F | 1. og 2. trinn",
+   "metaDescription": "Småbøker med bilder til utskrift, nivå F: lengre fortellinger og faktabøker, opptil tre setninger på siden. For lesetrening på 1. og 2. trinn.",
+   "books": [
+    {
+     "id": "syttende-mai",
+     "title": "Syttende mai",
+     "pictureWords": [
+      "flagget",
+      "trompet",
+      "is"
+     ],
+     "newWords": [
+      "syttende"
+     ],
+     "pages": {
+      "book": "smaboker-k629-syttendemai",
+      "color": null,
+      "talk": "smaboker-k631-syttendemai"
+     },
+     "cover": null
+    },
+    {
+     "id": "elgen",
+     "title": "Elgen",
+     "pictureWords": [
+      "elg",
+      "snøen",
+      "vannet"
+     ],
+     "newWords": [
+      "geviret"
+     ],
+     "pages": {
+      "book": "smaboker-k629-elgen",
+      "color": null,
+      "talk": "smaboker-k631-elgen"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "moose"
+     }
+    },
+    {
+     "id": "reven-lytter",
+     "title": "Reven lytter",
+     "pictureWords": [
+      "reven",
+      "mus",
+      "snøen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-revenlytter",
+      "color": "smaboker-k630-revenlytter",
+      "talk": "smaboker-k631-revenlytter"
+     },
+     "cover": null
+    },
+    {
+     "id": "meitemarken",
+     "title": "Meitemarken",
+     "pictureWords": [
+      "meitemarken",
+      "blader",
+      "gresset"
+     ],
+     "newWords": [
+      "skolegården",
+      "jorda",
+      "regnet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-meitemarken",
+      "color": null,
+      "talk": "smaboker-k631-meitemarken"
+     },
+     "cover": null
+    },
+    {
+     "id": "ferga-over-fjorden",
+     "title": "Ferga over fjorden",
+     "pictureWords": [
+      "ferga",
+      "hatten",
+      "sel"
+     ],
+     "newWords": [
+      "fjorden"
+     ],
+     "pages": {
+      "book": "smaboker-k629-fergaoverfjorden",
+      "color": null,
+      "talk": "smaboker-k631-fergaoverfjorden"
+     },
+     "cover": null
+    },
+    {
+     "id": "fyret",
+     "title": "Fyret",
+     "pictureWords": [
+      "fyret",
+      "lampa",
+      "bryteren"
+     ],
+     "newWords": [
+      "fyret",
+      "lyset"
+     ],
+     "pages": {
+      "book": "smaboker-k629-fyret",
+      "color": null,
+      "talk": "smaboker-k631-fyret"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "lighthouse"
+     }
+    },
+    {
+     "id": "vikingskipet",
+     "title": "Vikingskipet",
+     "pictureWords": [
+      "skip",
+      "åre",
+      "hesten"
+     ],
+     "newWords": [
+      "Island"
+     ],
+     "pages": {
+      "book": "smaboker-k629-vikingskipet",
+      "color": null,
+      "talk": "smaboker-k631-vikingskipet"
+     },
+     "cover": null
+    },
+    {
+     "id": "skidagen",
+     "title": "Skidagen",
+     "pictureWords": [
+      "ski",
+      "læreren",
+      "Selma"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-skidagen",
+      "color": null,
+      "talk": "smaboker-k631-skidagen"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "skiing"
+     }
+    },
+    {
+     "id": "fra-melk-til-ost",
+     "title": "Fra melk til ost",
+     "pictureWords": [
+      "melk",
+      "gryta",
+      "brunost"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-framelktilost",
+      "color": null,
+      "talk": "smaboker-k631-framelktilost"
+     },
+     "cover": null
+    },
+    {
+     "id": "vaermeldingen",
+     "title": "Værmeldingen",
+     "pictureWords": [
+      "sol",
+      "kneet",
+      "paraply"
+     ],
+     "newWords": [
+      "værmeldingen"
+     ],
+     "pages": {
+      "book": "smaboker-k629-vaermeldingen",
+      "color": null,
+      "talk": "smaboker-k631-vaermeldingen"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "sun"
+     }
+    },
+    {
+     "id": "sankthans",
+     "title": "Sankthans",
+     "pictureWords": [
+      "bål",
+      "gitar",
+      "sola"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-sankthans",
+      "color": null,
+      "talk": "smaboker-k631-sankthans"
+     },
+     "cover": {
+      "theme": "miscellaneous",
+      "noun": "bonfire"
+     }
+    },
+    {
+     "id": "laksen-pa-langtur",
+     "title": "Laksen på langtur",
+     "pictureWords": [
+      "elva",
+      "sjøen",
+      "laksen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-laksenpalangtur",
+      "color": null,
+      "talk": "smaboker-k631-laksenpalangtur"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "river"
+     }
+    },
+    {
+     "id": "hvilket-tre-er-jeg",
+     "title": "Hvilket tre er jeg?",
+     "pictureWords": [
+      "bjørk",
+      "gran",
+      "furu"
+     ],
+     "newWords": [
+      "hvilket"
+     ],
+     "pages": {
+      "book": "smaboker-k629-hvilkettreerjeg",
+      "color": null,
+      "talk": "smaboker-k631-hvilkettreerjeg"
+     },
+     "cover": null
+    },
+    {
+     "id": "lunden",
+     "title": "Lunden",
+     "pictureWords": [
+      "lunden",
+      "fisk",
+      "egg"
+     ],
+     "newWords": [
+      "lunden",
+      "nebbet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-lunden",
+      "color": null,
+      "talk": "smaboker-k631-lunden"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "puffin"
+     }
+    },
+    {
+     "id": "hunder-pa-jobb",
+     "title": "Hunder på jobb",
+     "pictureWords": [
+      "sauene",
+      "snøen",
+      "hund"
+     ],
+     "newWords": [
+      "hunder"
+     ],
+     "pages": {
+      "book": "smaboker-k629-hunderpajobb",
+      "color": "smaboker-k630-hunderpajobb",
+      "talk": "smaboker-k631-hunderpajobb"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "dog"
+     }
+    },
+    {
+     "id": "vi-bygger-fuglekasse",
+     "title": "Vi bygger fuglekasse",
+     "pictureWords": [
+      "saga",
+      "bjørka",
+      "meis"
+     ],
+     "newWords": [
+      "fuglekasse"
+     ],
+     "pages": {
+      "book": "smaboker-k629-vibyggerfuglekasse",
+      "color": null,
+      "talk": "smaboker-k631-vibyggerfuglekasse"
+     },
+     "cover": {
+      "theme": "tools",
+      "noun": "handsaw"
+     }
+    },
+    {
+     "id": "den-smarte-kraka",
+     "title": "Den smarte kråka",
+     "pictureWords": [
+      "kråka",
+      "skjellet",
+      "stein"
+     ],
+     "newWords": [
+      "skjellet",
+      "nebbet",
+      "lukket"
+     ],
+     "pages": {
+      "book": "smaboker-k629-densmartekraka",
+      "color": null,
+      "talk": "smaboker-k631-densmartekraka"
+     },
+     "cover": null
+    },
+    {
+     "id": "manen",
+     "title": "Månen",
+     "pictureWords": [
+      "sola",
+      "astronauter",
+      "månen"
+     ],
+     "newWords": [
+      "tolv"
+     ],
+     "pages": {
+      "book": "smaboker-k629-manen",
+      "color": "smaboker-k630-manen",
+      "talk": "smaboker-k631-manen"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "moon"
+     }
+    },
+    {
+     "id": "kart-og-kompass",
+     "title": "Kart og kompass",
+     "pictureWords": [
+      "poster",
+      "kompasset",
+      "ekorn"
+     ],
+     "newWords": [
+      "nord",
+      "kartet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-kartogkompass",
+      "color": null,
+      "talk": "smaboker-k631-kartogkompass"
+     },
+     "cover": null
+    },
+    {
+     "id": "postbudet",
+     "title": "Postbudet",
+     "pictureWords": [
+      "postbudet",
+      "pakke",
+      "brev"
+     ],
+     "newWords": [
+      "postbudet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-postbudet",
+      "color": null,
+      "talk": "smaboker-k631-postbudet"
+     },
+     "cover": null
+    },
+    {
+     "id": "svala-er-tilbake",
+     "title": "Svala er tilbake",
+     "pictureWords": [
+      "svala",
+      "låven",
+      "mygg"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-svalaertilbake",
+      "color": null,
+      "talk": "smaboker-k631-svalaertilbake"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "swallow"
+     }
+    },
+    {
+     "id": "isbreen",
+     "title": "Isbreen",
+     "pictureWords": [
+      "isbreen",
+      "vannet",
+      "tau"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-isbreen",
+      "color": null,
+      "talk": "smaboker-k631-isbreen"
+     },
+     "cover": null
+    },
+    {
+     "id": "boka-om-meg",
+     "title": "Boka om meg",
+     "pictureWords": [
+      "bok",
+      "hånda",
+      "blyanten"
+     ],
+     "newWords": [
+      "tegnet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-bokaommeg",
+      "color": null,
+      "talk": "smaboker-k631-bokaommeg"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "notebook"
+     }
+    },
+    {
+     "id": "garden-til-oldemor",
+     "title": "Gården til oldemor",
+     "pictureWords": [
+      "kuer",
+      "kongle",
+      "gjerde"
+     ],
+     "newWords": [
+      "oldemor"
+     ],
+     "pages": {
+      "book": "smaboker-k629-gardentiloldemor",
+      "color": "smaboker-k630-gardentiloldemor",
+      "talk": "smaboker-k631-gardentiloldemor"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "pinecone"
+     }
+    },
+    {
+     "id": "ae-heter-vetle",
+     "title": "Æ heter Vetle",
+     "pictureWords": [
+      "gutt",
+      "tavla",
+      "ball"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-aehetervetle",
+      "color": null,
+      "talk": "smaboker-k631-aehetervetle"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "student"
+     }
+    }
+   ]
+  },
+  {
+   "level": "G",
+   "slug": "niva-g",
+   "hasPage": true,
+   "grades": [
+    2,
+    2
+   ],
+   "metaTitle": "Småbøker med bilder til utskrift, nivå G | 2. trinn",
+   "metaDescription": "Småbøker med bilder til utskrift, nivå G: bøker på sju sider med replikker og opptil tre setninger på siden. For lesetrening på 2. trinn.",
+   "books": [
+    {
+     "id": "natt-i-teltet",
+     "title": "Natt i teltet",
+     "pictureWords": [
+      "teltet",
+      "lommelykt",
+      "stjerner",
+      "soveposen",
+      "ugle",
+      "puta",
+      "sola"
+     ],
+     "newWords": [
+      "teltet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-nattiteltet",
+      "color": null,
+      "talk": "smaboker-k631-nattiteltet"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "tent"
+     }
+    },
+    {
+     "id": "bjornens-ar",
+     "title": "Bjørnens år",
+     "pictureWords": [
+      "bjørnen",
+      "smør",
+      "gress",
+      "maurtue",
+      "blåbær",
+      "gran",
+      "snøen"
+     ],
+     "newWords": [
+      "hiet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-bjornensar",
+      "color": null,
+      "talk": "smaboker-k631-bjornensar"
+     },
+     "cover": null
+    },
+    {
+     "id": "fra-korn-til-brod",
+     "title": "Fra korn til brød",
+     "pictureWords": [
+      "korn",
+      "strå",
+      "åkeren",
+      "skurtreskeren",
+      "deig",
+      "ovnen",
+      "brød"
+     ],
+     "newWords": [
+      "jorda",
+      "bonden"
+     ],
+     "pages": {
+      "book": "smaboker-k629-frakorntilbrod",
+      "color": null,
+      "talk": "smaboker-k631-frakorntilbrod"
+     },
+     "cover": null
+    },
+    {
+     "id": "kjemper-i-havet",
+     "title": "Kjemper i havet",
+     "pictureWords": [
+      "blåhvalen",
+      "reker",
+      "spekkhoggeren",
+      "håkjerringa",
+      "kjempeblekkspruten",
+      "båt",
+      "blåhval"
+     ],
+     "newWords": [
+      "silda",
+      "fjorden"
+     ],
+     "pages": {
+      "book": "smaboker-k629-kjemperihavet",
+      "color": null,
+      "talk": "smaboker-k631-kjemperihavet"
+     },
+     "cover": null
+    },
+    {
+     "id": "et-hus-blir-til",
+     "title": "Et hus blir til",
+     "pictureWords": [
+      "gravemaskin",
+      "betongbilen",
+      "snekkeren",
+      "krana",
+      "verktøykassa",
+      "lampe",
+      "bil"
+     ],
+     "newWords": [
+      "taket",
+      "gjerdet",
+      "vinduer"
+     ],
+     "pages": {
+      "book": "smaboker-k629-ethusblirtil",
+      "color": null,
+      "talk": "smaboker-k631-ethusblirtil"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "excavator"
+     }
+    },
+    {
+     "id": "kalven-pa-vidda",
+     "title": "Kalven på vidda",
+     "pictureWords": [
+      "kalven",
+      "time",
+      "fjellet",
+      "elva",
+      "mygg",
+      "isbreen",
+      "mora"
+     ],
+     "newWords": [
+      "vidda",
+      "mora",
+      "iskaldt"
+     ],
+     "pages": {
+      "book": "smaboker-k629-kalvenpavidda",
+      "color": null,
+      "talk": "smaboker-k631-kalvenpavidda"
+     },
+     "cover": null
+    },
+    {
+     "id": "askeladden-og-osten",
+     "title": "Askeladden og osten",
+     "pictureWords": [
+      "ost",
+      "trollet",
+      "osten",
+      "vannet",
+      "stein",
+      "veden",
+      "sola"
+     ],
+     "newWords": [
+      "trollet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-askeladdenogosten",
+      "color": null,
+      "talk": "smaboker-k631-askeladdenogosten"
+     },
+     "cover": {
+      "theme": "breakfast",
+      "noun": "cheese"
+     }
+    },
+    {
+     "id": "hvor-er-eggene",
+     "title": "Hvor er eggene?",
+     "pictureWords": [
+      "egg",
+      "skåla",
+      "gjerdet",
+      "hanen",
+      "høna",
+      "kylling"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-hvorereggene",
+      "color": "smaboker-k630-hvorereggene",
+      "talk": "smaboker-k631-hvorereggene"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "egg"
+     }
+    },
+    {
+     "id": "den-ene-votten",
+     "title": "Den ene votten",
+     "pictureWords": [
+      "vott",
+      "detektiv",
+      "gulrot",
+      "hunden",
+      "bordet",
+      "sokk",
+      "lua"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-denenevotten",
+      "color": null,
+      "talk": "smaboker-k631-denenevotten"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "mitten"
+     }
+    },
+    {
+     "id": "sykkelturen",
+     "title": "Sykkelturen",
+     "pictureWords": [
+      "sykle",
+      "kartet",
+      "flaska",
+      "bakken",
+      "solbriller",
+      "vannet",
+      "elsykkel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-sykkelturen",
+      "color": null,
+      "talk": "smaboker-k631-sykkelturen"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "lake"
+     }
+    },
+    {
+     "id": "noe-rasler-i-hagen",
+     "title": "Noe rasler i hagen",
+     "pictureWords": [
+      "pinnsvin",
+      "melk",
+      "skål",
+      "vinduet",
+      "riva",
+      "løvhaugen",
+      "papir"
+     ],
+     "newWords": [
+      "lyset",
+      "pinnsvinet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-noeraslerihagen",
+      "color": null,
+      "talk": "smaboker-k631-noeraslerihagen"
+     },
+     "cover": null
+    },
+    {
+     "id": "pa-brannstasjonen",
+     "title": "På brannstasjonen",
+     "pictureWords": [
+      "brannbilen",
+      "Amir",
+      "støvlene",
+      "slangen",
+      "døra",
+      "bilen",
+      "brødrister"
+     ],
+     "newWords": [
+      "gulvet",
+      "holde",
+      "110"
+     ],
+     "pages": {
+      "book": "smaboker-k629-pabrannstasjonen",
+      "color": null,
+      "talk": "smaboker-k631-pabrannstasjonen"
+     },
+     "cover": null
+    },
+    {
+     "id": "kommer-nordlyset",
+     "title": "Kommer nordlyset?",
+     "pictureWords": [
+      "hytta",
+      "sola",
+      "klokka",
+      "kakao",
+      "lua",
+      "nordlyset",
+      "kameraet"
+     ],
+     "newWords": [
+      "nordlyset",
+      "nordlys",
+      "nord"
+     ],
+     "pages": {
+      "book": "smaboker-k629-kommernordlyset",
+      "color": null,
+      "talk": "smaboker-k631-kommernordlyset"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "cabin"
+     }
+    },
+    {
+     "id": "skolehagen",
+     "title": "Skolehagen",
+     "pictureWords": [
+      "spade",
+      "reddiker",
+      "kanna",
+      "blad",
+      "salat",
+      "sola",
+      "gresskar"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-skolehagen",
+      "color": null,
+      "talk": "smaboker-k631-skolehagen"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "radish"
+     }
+    },
+    {
+     "id": "ikke-av-sukker",
+     "title": "Ikke av sukker",
+     "pictureWords": [
+      "regner",
+      "læreren",
+      "tau",
+      "matpakke",
+      "blad",
+      "hånd",
+      "sola"
+     ],
+     "newWords": [
+      "laget"
+     ],
+     "pages": {
+      "book": "smaboker-k629-ikkeavsukker",
+      "color": null,
+      "talk": "smaboker-k631-ikkeavsukker"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "rainy"
+     }
+    },
+    {
+     "id": "epletreet",
+     "title": "Epletreet",
+     "pictureWords": [
+      "epletre",
+      "blomst",
+      "bia",
+      "blåbær",
+      "eple",
+      "snøen",
+      "kvisten"
+     ],
+     "newWords": [
+      "epletreet",
+      "klatret",
+      "dødt"
+     ],
+     "pages": {
+      "book": "smaboker-k629-epletreet",
+      "color": null,
+      "talk": "smaboker-k631-epletreet"
+     },
+     "cover": {
+      "theme": "tree",
+      "noun": "apple"
+     }
+    },
+    {
+     "id": "byen-i-skogen",
+     "title": "Byen i skogen",
+     "pictureWords": [
+      "maurtue",
+      "grana",
+      "krone",
+      "maur",
+      "sola",
+      "hakkespett",
+      "øret"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-byeniskogen",
+      "color": null,
+      "talk": "smaboker-k631-byeniskogen"
+     },
+     "cover": null
+    },
+    {
+     "id": "gipsen-til-samir",
+     "title": "Gipsen til Samir",
+     "pictureWords": [
+      "ballen",
+      "klokka",
+      "legen",
+      "skjelett",
+      "gips",
+      "tusj",
+      "armen"
+     ],
+     "newWords": [
+      "sykehuset",
+      "bilde"
+     ],
+     "pages": {
+      "book": "smaboker-k629-gipsentilsamir",
+      "color": null,
+      "talk": "smaboker-k631-gipsentilsamir"
+     },
+     "cover": null
+    },
+    {
+     "id": "pa-flyplassen",
+     "title": "På flyplassen",
+     "pictureWords": [
+      "flyet",
+      "tusj",
+      "døra",
+      "klokka",
+      "bamse",
+      "sko",
+      "plakaten"
+     ],
+     "newWords": [
+      "flyet",
+      "mistet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-paflyplassen",
+      "color": null,
+      "talk": "smaboker-k631-paflyplassen"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "airplane"
+     }
+    },
+    {
+     "id": "isbjornen-pa-svalbard",
+     "title": "Isbjørnen på Svalbard",
+     "pictureWords": [
+      "isbjørnen",
+      "isen",
+      "selen",
+      "snøen",
+      "havet",
+      "kikkert"
+     ],
+     "newWords": [
+      "Svalbard",
+      "hullet",
+      "hold"
+     ],
+     "pages": {
+      "book": "smaboker-k629-isbjornenpasvalbard",
+      "color": null,
+      "talk": "smaboker-k631-isbjornenpasvalbard"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "polar_bear"
+     }
+    },
+    {
+     "id": "boka-som-var-et-tre",
+     "title": "Boka som var et tre",
+     "pictureWords": [
+      "boka",
+      "grana",
+      "stokk",
+      "grøt",
+      "kjevle",
+      "papir",
+      "frø"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-bokasomvarettre",
+      "color": null,
+      "talk": "smaboker-k631-bokasomvarettre"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "paper"
+     }
+    },
+    {
+     "id": "nar-sjoen-gar-ut",
+     "title": "Når sjøen går ut",
+     "pictureWords": [
+      "støvler",
+      "tangen",
+      "krabbe",
+      "sjøstjerne",
+      "bøtta",
+      "sjøen",
+      "stranda"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-narsjoengarut",
+      "color": null,
+      "talk": "smaboker-k631-narsjoengarut"
+     },
+     "cover": null
+    },
+    {
+     "id": "da-strommen-gikk",
+     "title": "Da strømmen gikk",
+     "pictureWords": [
+      "lampa",
+      "kjøleskapet",
+      "lommelykta",
+      "radioen",
+      "gryte",
+      "terning",
+      "bryteren"
+     ],
+     "newWords": [
+      "lyset",
+      "ferdige"
+     ],
+     "pages": {
+      "book": "smaboker-k629-dastrommengikk",
+      "color": null,
+      "talk": "smaboker-k631-dastrommengikk"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "light_switch"
+     }
+    },
+    {
+     "id": "groten-til-nissen",
+     "title": "Grøten til nissen",
+     "pictureWords": [
+      "stjerne",
+      "saksa",
+      "havre",
+      "grøt",
+      "månen",
+      "skåla",
+      "katten"
+     ],
+     "newWords": [
+      "vasket"
+     ],
+     "pages": {
+      "book": "smaboker-k629-grotentilnissen",
+      "color": null,
+      "talk": "smaboker-k631-grotentilnissen"
+     },
+     "cover": null
+    },
+    {
+     "id": "en-drape-pa-reise",
+     "title": "En dråpe på reise",
+     "pictureWords": [
+      "dråpe",
+      "sola",
+      "sky",
+      "fjell",
+      "elv",
+      "glass",
+      "dinosaur"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-endrapepareise",
+      "color": null,
+      "talk": "smaboker-k631-endrapepareise"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "raindrop"
+     }
+    },
+    {
+     "id": "ta-kvelden-skrue",
+     "title": "Ta kvelden, Skrue!",
+     "pictureWords": [
+      "skrutrekkeren",
+      "glass",
+      "bokhylla",
+      "søppeldunken",
+      "blyant",
+      "kloss",
+      "roboten"
+     ],
+     "newWords": [
+      "kvelden",
+      "riktig"
+     ],
+     "pages": {
+      "book": "smaboker-k629-takveldenskrue",
+      "color": null,
+      "talk": "smaboker-k631-takveldenskrue"
+     },
+     "cover": {
+      "theme": "tools",
+      "noun": "screwdriver"
+     }
+    },
+    {
+     "id": "et-tre-pa-scenen",
+     "title": "Et tre på scenen",
+     "pictureWords": [
+      "drage",
+      "tre",
+      "teppet",
+      "krona",
+      "klokka",
+      "kake",
+      "scenen"
+     ],
+     "newWords": [
+      "ordene"
+     ],
+     "pages": {
+      "book": "smaboker-k629-ettrepascenen",
+      "color": null,
+      "talk": "smaboker-k631-ettrepascenen"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "theater"
+     }
+    },
+    {
+     "id": "ugla-om-natta",
+     "title": "Ugla om natta",
+     "pictureWords": [
+      "ugla",
+      "månen",
+      "mus",
+      "garn",
+      "grana",
+      "gresset"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-uglaomnatta",
+      "color": null,
+      "talk": "smaboker-k631-uglaomnatta"
+     },
+     "cover": {
+      "theme": "Things That Fly",
+      "noun": "owl"
+     }
+    },
+    {
+     "id": "de-tre-bukkene-bruse",
+     "title": "De tre bukkene Bruse",
+     "pictureWords": [
+      "bukker",
+      "troll",
+      "bukken",
+      "elva",
+      "gress"
+     ],
+     "newWords": [
+      "trollet",
+      "knaket",
+      "stanget"
+     ],
+     "pages": {
+      "book": "smaboker-k629-detrebukkenebruse",
+      "color": null,
+      "talk": "smaboker-k631-detrebukkenebruse"
+     },
+     "cover": null
+    },
+    {
+     "id": "toget-over-fjellet",
+     "title": "Toget over fjellet",
+     "pictureWords": [
+      "paraply",
+      "shorts",
+      "hånda",
+      "fjellet",
+      "snø",
+      "fløyta",
+      "solbriller"
+     ],
+     "newWords": [
+      "toget"
+     ],
+     "pages": {
+      "book": "smaboker-k629-togetoverfjellet",
+      "color": null,
+      "talk": "smaboker-k631-togetoverfjellet"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "mountain"
+     }
+    }
+   ]
+  },
+  {
+   "level": "H",
+   "slug": "niva-h",
+   "hasPage": true,
+   "grades": [
+    2,
+    2
+   ],
+   "metaTitle": "Småbøker med bilder til utskrift, nivå H | 2. trinn",
+   "metaDescription": "Småbøker med bilder til utskrift, nivå H: bøker på sju sider med lengre fortellinger og faktabøker. For lesetrening på 2. trinn.",
+   "books": [
+    {
+     "id": "hjemme-hos-vikingene",
+     "title": "Hjemme hos vikingene",
+     "pictureWords": [
+      "langhus",
+      "ilden",
+      "grøt",
+      "kam",
+      "hesten",
+      "troll",
+      "oksen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-hjemmehosvikingene",
+      "color": null,
+      "talk": "smaboker-k631-hjemmehosvikingene"
+     },
+     "cover": null
+    },
+    {
+     "id": "skreien-kommer",
+     "title": "Skreien kommer",
+     "pictureWords": [
+      "torsken",
+      "havet",
+      "båtene",
+      "kniv",
+      "hjell",
+      "vikingene",
+      "gryta"
+     ],
+     "newWords": [
+      "Barentshavet"
+     ],
+     "pages": {
+      "book": "smaboker-k629-skreienkommer",
+      "color": null,
+      "talk": "smaboker-k631-skreienkommer"
+     },
+     "cover": null
+    },
+    {
+     "id": "vindmolla",
+     "title": "Vindmølla",
+     "pictureWords": [
+      "vindhjul",
+      "vindmølla",
+      "kabel",
+      "lampa",
+      "kraftverk",
+      "ørna",
+      "drage"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smaboker-k629-vindmolla",
+      "color": null,
+      "talk": "smaboker-k631-vindmolla"
+     },
+     "cover": null
     }
    ]
   }

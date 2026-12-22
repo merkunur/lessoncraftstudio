@@ -105,6 +105,7 @@
  "pilotBanner": "Voorbeeld van de opmaak. Deze pagina staat nergens in een lijst, en zoekmachines wordt gevraagd haar niet te indexeren.",
  "dayWord": "Dag {n}",
  "lessonDays": "{n} lesdagen",
+ "lessonDay1": "1 les",
  "dayRespond": "Ga aan de slag met de controlebladen: geef de kinderen die er nog niet zijn verlengde instructie, met het hulpmiddel en een nieuw blad uit de maker; de anderen nemen een moeilijker blad.",
  "unitEnd": "Het blok sluit af met nog drie dagen: een herhalingsdag, de toets van het blok en een dag om te doen wat de toets liet zien.",
  "dayRole1": "Instructie",

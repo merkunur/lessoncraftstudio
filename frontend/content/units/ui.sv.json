@@ -104,6 +104,7 @@
  "pilotBanner": "Förhandsvisning av formatet. Sidan är inte länkad någonstans, och sökmotorer ombeds att inte ta med den.",
  "dayWord": "Dag {n}",
  "lessonDays": "{n} dagar",
+ "lessonDay1": "1 pass",
  "dayRole1": "Genomgång",
  "dayRole2": "Öva och stäm av",
  "dayRole3": "Följ upp",

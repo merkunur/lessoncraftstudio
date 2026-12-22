@@ -105,6 +105,7 @@
  "pilotBanner": "Vorschau des Formats. Diese Seite ist nirgends verlinkt, und Suchmaschinen werden gebeten, sie nicht aufzunehmen.",
  "dayWord": "Tag {n}",
  "lessonDays": "{n} Unterrichtstage",
+ "lessonDay1": "1 Unterrichtsstunde",
  "dayRole1": "Einführen",
  "dayRole2": "Üben und kontrollieren",
  "dayRole3": "Fördern und fordern",

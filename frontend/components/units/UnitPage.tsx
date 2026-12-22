@@ -73,6 +73,16 @@ function LessonDays({ lesson, ui }: { lesson: UnitLesson; ui: UnitUi }) {
   // an investigation lesson of a content area: its third session is the rest of the investigation (pacing.js)
   const day3 = lesson.days >= 3 ? [lesson.writeDays ? (ui.dayWrite || ui.slotPaper) : lesson.investigateDays ? (ui.dayInvestigate || ui.slotRoutine) : (ui.dayRespond || ui.slotMaker)] : [];
   const rows = [day1, day2.length ? day2 : [lesson.led ? (ui.dayRoutine || ui.slotRoutine) : ui.slotPaper], day3].filter((d) => d.length);
+  // one class period (health, and NO/SO in the Swedish förskoleklass, 2026-12-22): one line, no day names
+  if (lesson.days === 1) {
+    const all = [...new Set([...day1, ...day2])];
+    return (
+      <div className="un-days un-days-one" data-lesson-days={1}>
+        <p className="un-days-count">{ui.lessonDay1 || fill(ui.lessonDays, { n: 1 })}</p>
+        <p className="un-days-line">{all.join(' · ')}</p>
+      </div>
+    );
+  }
   // what each day is for; the second day is named for its check only where the lesson has a check-up page
   const role = (i: number) => (i === 2 && lesson.writeDays ? ui.dayRole3Write : i === 2 && lesson.investigateDays ? ui.dayRole3Investigate : i === 1 && !lesson.exit ? ui.dayRole2NoCheck : ui[`dayRole${i + 1}`]);
   return (

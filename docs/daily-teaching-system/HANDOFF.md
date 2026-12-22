@@ -10,7 +10,7 @@
    - **Readers: COMPLETE, 300 live in each of sv, fr, no, nl.** Publishing recipe (also for Finnish): `stage-p/publish/pubq-own.sh "<name> <loc> <READY-ids> <zip folder>"` (own server folder, trial, then live only when
      the trial is clean; in place: `updman.js` + `pub-upd-own.sh`; `wait-idle.sh` before every queue) → in the clean copy `C:/Users/rkgen/lcs-wt` `after-publish.sh rdx k628,k629,k630,k631` (NOT the prefix rdr) → `live-list.sh <loc>`
      → `build-hubs.js <live> --locale=` → `gate-hubs.js --live= --locale=` → deploy. To do then: `stage-p/progress/publish-todo.md`.
-   - **Pages:** ONLINE, in no lesson yet: sv förskoleklass (yfw, yhc, yfy, yhd), sv åk 1-3 language (yfx), fr CP français (yia). Being built: sv world åk 1 (yfz, fix round), åk 2 (yha), åk 3 (yhb); fr CE1 (yib), GS (yic), CE2 (yid);
+   - **Pages:** ONLINE, in no lesson yet: sv förskoleklass (yfw, yhc, yfy, yhd), sv åk 1-3 language (yfx), fr CP français (yia). Being built: sv world åk 1 (yfz, fix round), åk 2 (yha); built and in review: åk 3 (yhb, `sv/world-3/REVIEW.tsv`); fr CE1 (yib), GS (yic), CE2 (yid);
      nl groep 3 (yja); the Swedish page-fault batch (`sv/defects`). Next: nl K/2/3, no all, fr/nl/no world, the förskola themes (29 types to make Swedish, 19 new).
    - **Units:** sv förskoleklass year placed and reviewed (a9831c9e6837a9dd1 resumes after the NO/SO checks' fix round), then sv åk 1-3, then fr CP.
    - **Checks:** sv NO/SO being finished; fr maths checks, sub days, checklists and the French interface texts started (`progress/fr-math-checks.md`); nl and no the same way after it.

@@ -54,7 +54,7 @@ Prepared work in lcs-stage-d/stage-f: batch-de-1, batch-de-2a, batch-de-2b, batc
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
 | Units (live, by subject) | math 32, literacy 33, science 18, social 19 | ✅ |
 | Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 102 of 203 units, 565 of 1327 lessons; short (lessons, band subject): K literacy 35/96, K math 34/64, 1-3 literacy 176/282, K world 24/100, 1-3 world 134/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 152 of 186 objectives taught or ruled out in 8 frameworks | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 154 of 186 objectives taught or ruled out in 8 frameworks | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 65 of 102 | ❌ |
 | Checks of the year | math 12, literacy 12 | ✅ |
 | Placement checks | 8 | ✅ |

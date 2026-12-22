@@ -86,7 +86,11 @@
  */
 'use strict';
 const { bank: loadBank } = require('../../lib/b4-common.js');
-const { fileUri } = require('../../lib/b2-common.js');
+const libUri = require('../../lib/b2-common.js').fileUri;
+/** a library picture, or the drawing of a language's own extra item (sv: primitives/recycling-art-sv.js) */
+const fileUri = (theme, noun) => (theme === 'recycling-art-sv' ? require('../../primitives/recycling-art-sv.js').artUri(noun) : libUri(theme, noun));
+/** a language's own extra things (bank `extraItems`, only on the types in `extraItemsOn`), after the global ones, so no other page's draw moves */
+const withExtra = (global, block, id) => (block && Array.isArray(block.extraItems) && (block.extraItemsOn || []).includes(id) ? { ...global, items: [...global.items, ...block.extraItems] } : global);
 const C4 = require('../../templates/components-b4.js');
 const C2 = require('../../templates/components-b2.js');   // wordBank (F2)
 const GLOBAL = require('../../data/b4/recycling.json');
@@ -128,12 +132,15 @@ module.exports = {
 
   build({ difficulty, locale }, ctx) {
     const loc = (locale || 'en').slice(0, 2);
-    return this._buildWith({ global: GLOBAL, block: loadBank(BANK, loc) }, { difficulty, locale: loc }, ctx);
+    const block = loadBank(BANK, loc);
+    return this._buildWith({ global: withExtra(GLOBAL, block, this.id), block }, { difficulty, locale: loc }, ctx);
   },
 
   /* ------------------------------------------------------------ helper contract (design §5; the gate's node cross-checks read these too) */
   binWidth,
   MATERIALS,
+  /** The items a language draws from on this type: the global bank plus its own extra things. */
+  _globalFor(block, id) { return withExtra(GLOBAL, block, id || this.id); },
   /** The bin key of an item in a locale block, or null = excluded for this locale (pure; route > first match in page order). */
   _bin(item, block) {
     if (!block || !Array.isArray(block.bins)) throw new Error('K-357: no bins in the locale block (refuse)');
@@ -1086,7 +1093,8 @@ module.exports = {
         const parts = decodeURIComponent(im.src).split('/');
         const dir = parts[parts.length - 2] || '', file = parts[parts.length - 1].replace(/@\dx\.webp$/, '').replace(/\.\w+$/, '');
         if (BW.test(dir)) fails.push(`${what}: picture from a B&W directory "${dir}"`);
-        if (dir !== el.dataset.lcsTheme || file !== el.dataset.lcsNoun) fails.push(`${what}: picture ${dir}/${file} ≠ the stamped ${el.dataset.lcsTheme}/${el.dataset.lcsNoun} (src is not the opened picture)`);
+        // (a language's own drawing is a data: URI built from its id, it has no folder and file name to compare)
+        if (!(/^data:image\/svg/.test(im.src) && el.dataset.lcsTheme === 'recycling-art-sv') && (dir !== el.dataset.lcsTheme || file !== el.dataset.lcsNoun)) fails.push(`${what}: picture ${dir}/${file} ≠ the stamped ${el.dataset.lcsTheme}/${el.dataset.lcsNoun} (src is not the opened picture)`);
         const r = im.getBoundingClientRect();
         if (Math.min(r.width, r.height) < minIcon - 0.6) fails.push(`${what}: icon ${Math.round(Math.min(r.width, r.height))} px < ${minIcon}`);
         const tr = el.getBoundingClientRect();

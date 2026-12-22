@@ -136,7 +136,7 @@ const SPEAKER = {
 const ANSWER = {
   'Vad heter morfars båt?': ['Måsen', 'text'], 'Vilken fisk fick Lisa?': ['en abborre', 'text'], 'Vad gjorde de med fisken på kvällen?': ['De stekte den i smör.', 'text'],
   'Vad ritade Lisa på vykortet?': ['en fisk', 'text'], 'Varför ville morfar stanna på land på måndagen?': ['Han såg att det skulle blåsa.', 'think'],
-  'Vad förstod Lisa på eftermiddagen?': ['Varför de inte åkte ut och fiskade.', 'think'], 'Hur kände sig Lisa när hon fick fisken?': ['glad', 'think'],
+  'Vad förstod Lisa på eftermiddagen?': ['Att det blåste för mycket för att fiska.', 'think'], 'Hur kände sig Lisa när hon fick fisken?': ['glad', 'think'],
   'Varför smakade fisken så gott, tror morfar?': ['Lisa hade fångat den själv.', 'think'],
   'Vem fick Amir sitta bredvid?': ['Vera', 'text'], 'Vilken färg hade bågarna på Veras glasögon?': ['röd', 'text'], 'Hur många mål gjorde Amir på rasten?': ['tre', 'text'],
   'Vem väntade på Amir i porten?': ['mamma', 'text'], 'Hur kände sig Amir utanför klassrummet?': ['nervös', 'think'],

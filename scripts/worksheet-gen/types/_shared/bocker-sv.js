@@ -316,7 +316,7 @@ PAGES.berattelse = (lv, rng, ctx) => {
   }).join('')}</div>`;
   html += card(row(label('Slutet:', 17) + ['glad', 'mellan', 'ledsen'].map((f) => art(A.smiley(f, 46), `data-svb-face="${f}"`)).join('') + writeRows(1, 250, 50, 'data-svb-endword="1"'), 14, 'width:100%;justify-content:flex-start'), W, 'auto', 'data-svb-ending="1"', 'padding:6px 12px');
   const teach = [
-    { b: 'Texten:', t: `${idx.length} meningar med bokstäverna till och med h, j och d och hjärteorden till och med hon, mig och dig. Barnet läser först tyst, sedan högt för en kompis.` },
+    { b: 'Texten:', t: `${idx.length} meningar med bokstäverna till och med h, j och d och hjärtorden till och med hon, mig och dig. Barnet läser först tyst, sedan högt för en kompis.` },
     { b: 'Svaren:', t: st.q.map((q) => `${q.q} ${q.ans}`).join(' · '), off: true },
   ];
   return { html, teach, meta: { read: [st.title, text].concat(st.q.map((q) => q.q)), items: st.q.map((q) => q.q), story: st.id } };

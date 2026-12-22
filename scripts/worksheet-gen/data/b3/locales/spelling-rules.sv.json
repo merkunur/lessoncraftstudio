@@ -250,19 +250,19 @@
           "pluralGap": null
         },
         {
-          "theme": "accessories",
-          "noun": "headband",
-          "vocabKey": "headband",
-          "word": "pannband",
+          "theme": "furniture",
+          "noun": "sofa",
+          "vocabKey": "sofa",
+          "word": "soffa",
           "gaps": [
             {
               "from": 2,
               "len": 2
             }
           ],
-          "g": "nn",
+          "g": "ff",
           "side": "rule",
-          "plural": "pannband",
+          "plural": "soffor",
           "pluralGap": null
         },
         {
@@ -1603,7 +1603,7 @@
           "pluralGap": null
         },
         {
-          "theme": "camping",
+          "theme": "vehicles",
           "noun": "canoe",
           "vocabKey": "canoe",
           "word": "kanot",
@@ -1715,19 +1715,19 @@
           "pluralGap": null
         },
         {
-          "theme": "zoo animals",
-          "noun": "otter",
-          "vocabKey": "otter",
-          "word": "utter",
+          "theme": "forest creatures",
+          "noun": "hedgehog",
+          "vocabKey": "hedgehog",
+          "word": "igelkott",
           "gaps": [
             {
-              "from": 1,
+              "from": 6,
               "len": 2
             }
           ],
           "g": "tt",
           "side": "rule",
-          "plural": "uttrar",
+          "plural": "igelkottar",
           "pluralGap": null
         }
       ],

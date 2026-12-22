@@ -1245,7 +1245,7 @@
     "taught": 22,
     "near": 0,
     "open": 0,
-    "lessons": 138,
+    "lessons": 172,
     "parts": 5,
     "partsTaught": 5
    },
@@ -1515,6 +1515,10 @@
          "unitGrade": "2",
          "lessons": [
           {
+           "n": 1,
+           "title": "Lång eller kort vokal? Lyssna och markera"
+          },
+          {
            "n": 2,
            "title": "Dubbelteckning: kort vokal och dubbel konsonant"
           },
@@ -1607,6 +1611,14 @@
           {
            "n": 7,
            "title": "Ett faktablad om ett djur"
+          },
+          {
+           "n": 8,
+           "title": "Punkt, frågetecken och utropstecken"
+          },
+          {
+           "n": 9,
+           "title": "Stor bokstav i namn"
           }
          ]
         },
@@ -1615,6 +1627,10 @@
          "unitTitle": "Lässtrategier med läsfixarna",
          "unitGrade": "2",
          "lessons": [
+          {
+           "n": 1,
+           "title": "Läsa med flyt: läsa om och läsa i bågar"
+          },
           {
            "n": 2,
            "title": "Spågumman: gissa vad som ska hända"
@@ -1649,6 +1665,10 @@
           {
            "n": 5,
            "title": "Substantiv, verb och adjektiv"
+          },
+          {
+           "n": 6,
+           "title": "Obestämd och bestämd form: en katt och katten"
           },
           {
            "n": 7,
@@ -1693,8 +1713,16 @@
          "unitGrade": "2",
          "lessons": [
           {
+           "n": 1,
+           "title": "Berättelsens tre delar"
+          },
+          {
            "n": 4,
            "title": "Skriva en berättelse med inledning, händelse och avslutning"
+          },
+          {
+           "n": 5,
+           "title": "Läsa för en kompis och förbättra texten"
           }
          ]
         },
@@ -1708,8 +1736,31 @@
            "title": "Vem är jag? Gåtor om djur"
           },
           {
+           "n": 4,
+           "title": "Faktatext i stycken"
+          },
+          {
            "n": 6,
            "title": "Skriva en instruktion: så gör du"
+          }
+         ]
+        },
+        {
+         "unit": "lasa-och-forsta-berattelser-ak-3",
+         "unitTitle": "Läsa och förstå berättelser",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Läsa med flyt och inlevelse"
+          },
+          {
+           "n": 2,
+           "title": "Svaret står i texten eller mellan raderna"
+          },
+          {
+           "n": 4,
+           "title": "Budskapet i berättelsen"
           }
          ]
         },
@@ -1737,6 +1788,10 @@
           {
            "n": 5,
            "title": "Verb i futurum: ska och kommer att"
+          },
+          {
+           "n": 6,
+           "title": "Jaga ordklasser i en text"
           }
          ]
         },
@@ -1746,8 +1801,24 @@
          "unitGrade": "3",
          "lessons": [
           {
+           "n": 3,
+           "title": "Sambandsord som för berättelsen framåt"
+          },
+          {
+           "n": 4,
+           "title": "Repliker: när personerna pratar"
+          },
+          {
            "n": 5,
            "title": "Skriva en berättelse från plan till text"
+          },
+          {
+           "n": 6,
+           "title": "Bearbeta texten: lägga till, ta bort och byta ord"
+          },
+          {
+           "n": 7,
+           "title": "Respons: två stjärnor och en önskan"
           }
          ]
         },
@@ -1807,6 +1878,10 @@
          "unitGrade": "3",
          "lessons": [
           {
+           "n": 1,
+           "title": "Läsa och förstå en faktatext"
+          },
+          {
            "n": 7,
            "title": "Skriva en faktatext med egna ord"
           }
@@ -1822,6 +1897,10 @@
            "title": "Punkt, frågetecken och utropstecken i egna texter"
           },
           {
+           "n": 2,
+           "title": "Kommatecken i uppräkningar"
+          },
+          {
            "n": 3,
            "title": "Stor eller liten bokstav? Namn, dagar och månader"
           },
@@ -1832,6 +1911,10 @@
           {
            "n": 5,
            "title": "Ord som låter lika: jul och hjul"
+          },
+          {
+           "n": 6,
+           "title": "Slå upp ord i en ordlista"
           }
          ]
         },
@@ -1851,6 +1934,10 @@
           {
            "n": 3,
            "title": "Skriva och redigera på dator"
+          },
+          {
+           "n": 4,
+           "title": "Handstil: läsligt och jämnt"
           }
          ]
         },
@@ -1928,8 +2015,16 @@
          "unitGrade": "2",
          "lessons": [
           {
+           "n": 1,
+           "title": "Samtal i grupp: bygga vidare och fråga"
+          },
+          {
            "n": 2,
            "title": "Berätta om en händelse så att andra förstår"
+          },
+          {
+           "n": 4,
+           "title": "Min första presentation: mitt favoritdjur"
           },
           {
            "n": 5,
@@ -1951,8 +2046,20 @@
            "title": "Åsikt och skäl i samtal"
           },
           {
+           "n": 2,
+           "title": "Lyssna aktivt och återberätta"
+          },
+          {
            "n": 3,
            "title": "Vägbeskrivning: ge och ta emot instruktioner"
+          },
+          {
+           "n": 4,
+           "title": "Förbereda en presentation med stödord och bild"
+          },
+          {
+           "n": 5,
+           "title": "Hålla presentationen: röst, blick och kroppsspråk"
           }
          ]
         }
@@ -2060,13 +2167,43 @@
          ]
         },
         {
+         "unit": "lasstrategier-med-lasfixarna-ak-2",
+         "unitTitle": "Lässtrategier med läsfixarna",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Författare och illustratör: vem gjorde boken?"
+          }
+         ]
+        },
+        {
          "unit": "berattande-text-inledning-handelse-och-avslutning-ak-2",
          "unitTitle": "Berättande text: inledning, händelse och avslutning",
          "unitGrade": "2",
          "lessons": [
           {
+           "n": 1,
+           "title": "Berättelsens tre delar"
+          },
+          {
            "n": 2,
            "title": "Personbeskrivning: hur ser hen ut och hur är hen?"
+          }
+         ]
+        },
+        {
+         "unit": "faktatexter-och-instruktioner-ak-2",
+         "unitTitle": "Faktatexter och instruktioner",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hitta fakta i en faktabok"
+          },
+          {
+           "n": 5,
+           "title": "Läsa och följa en instruktion"
           }
          ]
         },
@@ -2075,6 +2212,14 @@
          "unitTitle": "Läsa och förstå berättelser",
          "unitGrade": "3",
          "lessons": [
+          {
+           "n": 3,
+           "title": "Vad känner huvudpersonen?"
+          },
+          {
+           "n": 4,
+           "title": "Budskapet i berättelsen"
+          },
           {
            "n": 5,
            "title": "Kapitelbok och läslogg"
@@ -2114,12 +2259,31 @@
            "title": "Nordiska myter: Tor, Oden och Loke"
           },
           {
+           "n": 5,
+           "title": "Dikter: rim, rytm och bilder"
+          },
+          {
            "n": 7,
            "title": "Barnboksförfattare: Astrid Lindgren och Elsa Beskow"
           },
           {
            "n": 8,
            "title": "Serier och bilderböcker: ord och bild tillsammans"
+          }
+         ]
+        },
+        {
+         "unit": "faktatexter-och-informationssokning-ak-3",
+         "unitTitle": "Faktatexter och informationssökning",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Läsa och förstå en faktatext"
+          },
+          {
+           "n": 6,
+           "title": "Tabeller och diagram i faktatexter"
           }
          ]
         },
@@ -2236,6 +2400,17 @@
          ]
         },
         {
+         "unit": "faktatexter-och-informationssokning-ak-3",
+         "unitTitle": "Faktatexter och informationssökning",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Stödord: anteckna det viktigaste"
+          }
+         ]
+        },
+        {
          "unit": "muntliga-presentationer-och-samtal-ak-3",
          "unitTitle": "Muntliga presentationer och samtal",
          "unitGrade": "3",
@@ -2243,6 +2418,17 @@
           {
            "n": 6,
            "title": "Samma mening på olika sätt: tonfall och kroppsspråk"
+          }
+         ]
+        },
+        {
+         "unit": "texter-for-olika-mottagare-ak-3",
+         "unitTitle": "Texter för olika mottagare",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Tänk på mottagaren när du skriver på nätet"
           }
          ]
         }
@@ -2263,6 +2449,10 @@
          "unitTitle": "Faktatexter och informationssökning",
          "unitGrade": "3",
          "lessons": [
+          {
+           "n": 2,
+           "title": "Hitta i en faktabok: innehållsförteckning och register"
+          },
           {
            "n": 3,
            "title": "Söka på nätet med bra sökord"

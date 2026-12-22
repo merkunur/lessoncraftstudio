@@ -10,6 +10,7 @@ module.exports = {
   id: 'G2-368',
   slug: 'why-do-we-have-day-and-night',
   difficulty: { 1: D, 2: D, 3: D },
+  skillSentence: { sv: {"short": "Var på jorden är det dag och var är det natt? Titta var solen är och ringa in.", "full": ""} },   // (the family sentence names things this page does not show; native review 2026-12-22)
   i18n: { en: { title: "Why Do We Have Day and Night?", instruction: "Look where the Sun is. At each numbered pin, is it day or night? Circle the word in the table." } },
   gradeBand: "G2",
 };

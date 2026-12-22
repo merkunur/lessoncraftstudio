@@ -561,6 +561,196 @@
     }
    ],
    "why": "Children's rights rest on the human dignity the aim asks pupils to talk about."
+  },
+  "1:easter-story-and-customs": {
+   "rows": [
+    {
+     "id": "KM14597",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child orders the Easter story of the Bible and matches the symbols and customs of the festival."
+  },
+  "1:ramadan-and-eid": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14598",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child learns what Muslims do during Ramadan and at Eid al-Fitr and matches words and symbols of the festival."
+  },
+  "2:moses-and-pesach": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child orders the story of Moses and the exodus and matches the food and symbols of Pesach with their meaning."
+  },
+  "1:philosophical-circle": {
+   "rows": [
+    {
+     "id": "KM14590",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14592",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In a circle the child agrees or disagrees with statements about friendship, gives reasons and answers the thoughts of others."
+  },
+  "1:everyone-can": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tests ideas about what girls and boys can do, gives fair answers and rewrites sentences so that they hold for everyone."
+  },
+  "K:things-for-everyone": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone."
+  },
+  "2:abraham-three-religions": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14596",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads and orders the story of Abraham and connects the Torah, the Bible and the Quran, which all tell it, with their religions."
+  },
+  "2:golden-rule": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads the same rule from three religions and from people without religion, finds what is alike and uses it in situations of the school day."
+  },
+  "2:when-someone-has-died": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a calm text about a grandfather who has died, talks about the many ways grief can feel and about how to remember someone, and writes what one can say to a friend."
+  },
+  "3:good-samaritan": {
+   "rows": [
+    {
+     "id": "KM14597",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14591",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the parable of the good Samaritan, puts it in order, says why the help was unexpected and tells how it could happen in a school yard."
+  },
+  "3:muhammad-and-the-quran": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads what Muslims tell about Muhammad and how the Quran came to be, orders the events and names people that both the Bible and the Quran tell of."
+  },
+  "3:dilemma-cards": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a dilemma with more than one possible answer, writes reasons for and against each choice, listens to someone who thinks otherwise and then decides."
+  },
+  "2:how-did-it-feel": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses words for how dancing, ball games, balancing, swimming and a walk in the forest felt, tells a friend and listens to the friend’s answer."
+  },
+  "2:equal-worth": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tells that every person has equal worth and chooses what to do when someone is treated badly."
+  },
+  "3:norse-myths": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reads a Norse myth, tells the gods apart and says what the myth explains."
+  },
+  "3:food-waste": {
+   "rows": [
+    {
+     "id": "KM14593",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tells food that can still be eaten from food that must go and gives tips against waste."
+  },
+  "3:norse-and-greek-gods": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reads what was told of Norse and Greek gods and compares how the stories explain nature."
+  },
+  "3:sami-stories-and-beliefs": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tells that the Sami are an indigenous people, finds Sápmi on the map and learns about drum and holy places."
   }
  }
 }

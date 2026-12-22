@@ -149,8 +149,9 @@ function checkSign(svg, want, tag) {
   if (want.glyph && !['none', 'text', 'bar'].includes(want.glyph)) ok(!!gm, `${tag}: glyph "${want.glyph}" not drawn`);
   // text >= 9 px
   for (const t of svg.matchAll(/<text [^>]*>/g)) ok(+attr(t[0], 'font-size') >= 9, `${tag}: text at ${attr(t[0], 'font-size')} px < 9`);
-  // tokens only
-  for (const m of svg.matchAll(/ (?:fill|stroke)="(#[0-9A-Fa-f]{6})"/g)) ok(PALETTE.has(m[1].toUpperCase()), `${tag}: off-palette ${m[1]}`);
+  // tokens only; the authority's own drawing (data-lcs-sign-official) keeps the colours of the authority
+  const OFFICIAL = / data-lcs-sign-official=/.test(svg) ? new Set(['#141414', '#D9222F', '#005596', '#FFD300', '#00835F']) : new Set();
+  for (const m of svg.matchAll(/ (?:fill|stroke)="(#[0-9A-Fa-f]{6})"/g)) ok(PALETTE.has(m[1].toUpperCase()) || OFFICIAL.has(m[1].toUpperCase()), `${tag}: off-palette ${m[1]}`);
   return key;
 }
 

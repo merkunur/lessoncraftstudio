@@ -39,7 +39,7 @@ function faktabok(level, rng, c) {
     html: toc + `<div style="display:flex;flex-direction:column;justify-content:space-between;flex:1 1 auto;gap:4px">${qs.map(qRow).join('')}</div>` + own,
     pages: book,
     teach: [{ b: 'Så gör ni:', t: 'skriv ut faktaboken (de två sidorna efter den här).' },
-      { b: 'Faktaboken:', t: 'klipp isär de sex sidorna och häfta ihop dem i sidordning till en liten bok. Då behöver barnen innehållet för att hitta rätt sida.', off: true },
+      { b: 'Faktaboken:', t: 'låt de två arken vara hela. Varje ruta är en sida i boken, och sidans nummer står uppe till höger.', off: true },
       { b: 'Prata om:', t: 'i en faktabok behöver man inte läsa allt. Innehållet visar var man ska leta. Leta efter ett viktigt ord i frågan, till exempel ugglan, och läs bara den sidan.', off: true },
       facit(qs.map((q, i) => `${i + 1} sidan ${q[1]}, ${q[2]}`).join('; ') + '.')],
     meta: { words: [BK.title], text: BK.title, pages: qs.map((q) => q[1]) },

@@ -106,11 +106,11 @@
     ]
   },
   "reasons": {
-    "wash-hands": "Då försvinner bakterierna som vi fick på oss när vi tog i olika saker.",
-    "brush-teeth": "Då blir leendet rent och fint.",
+    "wash-hands": "Då försvinner de flesta bakterierna som vi fick på oss när vi tog i olika saker.",
+    "brush-teeth": "Då får tänderna inte hål lika lätt.",
     "sleep": "Kroppen och hjärnan vilar och blir redo för en ny dag.",
     "move-body": "Det gör oss pigga, snabba och starka.",
-    "sun-protect": "Då bränner vi oss inte en varm och solig dag.",
+    "sun-protect": "Då bränner vi oss inte lika lätt en varm och solig dag.",
     "drink-water": "Kroppen behöver det för att fungera bra.",
     "blow-nose": "Då kan vi andas lätt igen."
   },

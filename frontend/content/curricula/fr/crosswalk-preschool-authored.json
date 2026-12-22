@@ -1716,6 +1716,258 @@
     }
    ],
    "why": "A short puppet play is listened to and its characters are told: a work of the stage made for this age."
+  },
+  "K:our-place-long-ago": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares a picture of the same square long ago and now, finds what is new and what remains, and looks for something old in its own place."
+  },
+  "K:lost-in-the-forest": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.1.M5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child learns to stay by a tree, to be seen and heard when lost in the forest, chooses what to take along and practises it outdoors."
+  },
+  "K:invent-a-game": {
+   "rows": [
+    {
+     "id": "C1.2.4.M4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children invent a game from a place, a thing, a movement and one rule, try it and teach it to another group."
+  },
+  "K:sound-story": {
+   "rows": [
+    {
+     "id": "C1.3.2.M5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children play a story with body sounds, voice and instruments, loud and soft, fast and slow."
+  },
+  "K:film-storyboard": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders the frames of a story, plans a film of four frames and films it with a tablet in the group."
+  },
+  "K:art-materials-and-tools": {
+   "rows": [
+    {
+     "id": "C1.3.1.M5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tries chalk, brush, clay, scissors and glue, chooses a tool for a purpose and makes a picture with it."
+  },
+  "K:picture-talk": {
+   "rows": [
+    {
+     "id": "C1.3.1.M5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says who is in a picture, where and when it is, points to what shows it and compares two pictures."
+  },
+  "K:things-for-everyone": {
+   "rows": [
+    {
+     "id": "C1.0.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone."
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "C1.0.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says how somebody feels on hearing certain words, chooses the kind way to say something and names an adult to talk to."
+  },
+  "K:slippery-or-rough": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child guesses, tests and compares how a block slides on smooth and on rough surfaces and meets the word friction."
+  },
+  "K:move-in-all-weathers": {
+   "rows": [
+    {
+     "id": "C1.2.1.M5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child runs, jumps and balances outdoors in different weather, feels its heart beat and says what made it warm."
+  },
+  "K:harvest-festival": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "sorts harvest foods by where they grew: on a tree, in the ground, on a plant"
+  },
+  "K:animals-prepare-for-winter": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.1.M5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells how animals get through the winter: store, sleep or fly away"
+  },
+  "1:my-timeline": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "puts the pictures of the own life in order on a timeline"
+  },
+  "K:say-what-i-did": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells what it is going to do, what it is doing and what it has done."
+  },
+  "K:say-when": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears from the verb whether something was yesterday, is today or will be tomorrow."
+  },
+  "P:build-like-the-picture": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child builds with real blocks after a picture (three to six blocks) and tells what lies on top and below."
+  },
+  "P:birds-that-leave": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells which birds fly to warmer countries and which are seen at the bird table all winter."
+  },
+  "P:peel-to-soil": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way from peel to soil in order (peel, compost with worms, soil, a new plant) and tells that plastic does not turn into soil."
+  },
+  "P:mushroom-show-an-adult": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child knows what to do with a mushroom: look, show an adult, never taste it, wash its hands."
+  },
+  "P:bonfire-distance": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.2.2.M4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child follows the rope round a bonfire, finds what has ended up inside it and draws itself outside the rope with an adult."
+  },
+  "P:safe-at-the-water": {
+   "rows": [
+    {
+     "id": "C1.2.2.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells who is ready for the jetty, the boat and the ice: an adult within reach, a life jacket, never alone."
+  },
+  "P:movement-course": {
+   "rows": [
+    {
+     "id": "C1.2.2.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.2.M5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child plans an obstacle course: it chooses three to five ways to move, puts them in an order of its own and moves through it."
+  },
+  "P:song-in-pictures": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the pictures of a singing game in order: the bear sleeps, the children tiptoe, the bear wakes up, the bear chases."
   }
  }
 }

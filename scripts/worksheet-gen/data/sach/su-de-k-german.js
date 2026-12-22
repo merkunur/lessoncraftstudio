@@ -151,7 +151,7 @@ Object.assign(GERMAN, {
     'Plocka inga svampar. Smaka inte på bär.': 'Pflücke keine Pilze. Iss keine Beeren.',
     'Gå en höstpromenad. Läs varje ord högt. Barnen prickar av det de hittar och ritar det finaste fyndet.': 'Einen Herbstspaziergang machen. Jedes Wort vorlesen. Die Kinder kreuzen an, was sie finden, und malen ihren schönsten Fund.',
     Säkerhet: 'Sicherheit', 'Barnen plockar inga svampar och smakar inte på bär.': 'Die Kinder pflücken keine Pilze und essen keine Beeren.',
-    'Till läraren: Samlarblad': 'Für die Erwachsenen: Sammelblatt', 'Är det ett löv, ett frö eller en kotte? Kryssa.': 'Blatt oder Samen und Zapfen? Kreuze an.',
+    'Till läraren: Samlarblad': 'Für die Erwachsenen: Sammelblatt', 'Vad är det? Kryssa vid löv eller vid frön och kottar.': 'Blatt oder Samen und Zapfen? Kreuze an.',
     löv: 'Blätter', 'frön och kottar': 'Samen und Zapfen',
     'Efter promenaden sorterar barnen fynden i två grupper: löv och sådant som har frön i sig (frön, nötter och kottar).': 'Nach dem Spaziergang sortieren die Kinder ihre Funde in zwei Gruppen: Blätter und alles, was Samen in sich hat (Samen, Nüsse und Zapfen).',
     Facit: 'Lösung', 'Vilket träd kommer det från? Dra streck.': 'Von welchem Baum kommt es? Verbinde.',

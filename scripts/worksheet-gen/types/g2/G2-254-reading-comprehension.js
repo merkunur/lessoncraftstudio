@@ -215,6 +215,12 @@ module.exports = {
 
   /** A copy with a new story on a face prints that story's own title (the face titles name their story). */
   copyStrings(strings, { locale, difficulty, seedVariant }) {
+    // Swedish: every page of the five story faces is named after its story, the published story too (its live heading; the
+    // list of titles calls the template "korta berättelser 2")
+    if (locale === 'sv' && this.id !== 'G2-254') {
+      const d = this.difficulty[difficulty], p = seedVariant ? this._storyFor(difficulty, 'sv', seedVariant) : d && READING_PASSAGES.sv[d.idx];
+      return p && (p.pageTitle || p.title) ? { ...strings, title: p.pageTitle || 'Läsförståelse: ' + p.title } : strings;
+    }
     if (!seedVariant) return strings;
     const s = this._storyFor(difficulty, (locale || 'en').slice(0, 2), seedVariant);
     return s.pageTitle ? { ...strings, title: s.pageTitle } : strings;

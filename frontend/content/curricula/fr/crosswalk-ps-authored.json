@@ -567,6 +567,86 @@
     }
    ],
    "why": "Telling a letter and a word from a scribble leads to making signs that are meant as letters."
+  },
+  "P:lucia-procession-count": {
+   "rows": [
+    {
+     "id": "MM.M3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child counts the candles or the stars in a Lucia procession (1 to 5) and colours as many rings."
+  },
+  "P:how-many-are-we": {
+   "rows": [
+    {
+     "id": "MM.M3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child counts the children of the group and colours one figure for each child who is here."
+  },
+  "P:bird-table-count": {
+   "rows": [
+    {
+     "id": "MM.M3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child counts the birds at two or three bird tables (1 to 5) and circles the table with the most."
+  },
+  "P:tree-coming-down": {
+   "rows": [
+    {
+     "id": "MM.M3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "MM.M3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child crosses out the ornaments that have been taken down and counts how many are left on the tree."
+  },
+  "P:flower-wreath-pattern": {
+   "rows": [
+    {
+     "id": "MM.M3.17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child continues a pattern of flowers round a midsummer wreath (AB, then ABB, then ABC)."
+  },
+  "P:nature-pattern-mat": {
+   "rows": [
+    {
+     "id": "MM.M3.17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child lays a pattern with real cones, leaves and stones on a mat and continues it (AB, then AAB, then ABC)."
+  },
+  "P:build-like-the-picture": {
+   "rows": [
+    {
+     "id": "MM.M3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child builds with real blocks after a picture (three to six blocks) and tells what lies on top and below."
+  },
+  "P:my-coat-hook": {
+   "rows": [
+    {
+     "id": "ML.M3.17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the coat hook that carries the same picture mark as its own."
   }
  }
 }

@@ -5066,5 +5066,1090 @@
   "K-631": {
     "title": "Lire et en parler : {U}",
     "instruction": "Relis le petit livre. Puis parles-en avec un adulte."
+  },
+  "G1-051": {
+    "title": "Fiche de son : {UNIT}",
+    "instruction": "Écoute les sons, cherche les lettres, puis écris.",
+    "printTitle": "Fiche de son : {UNIT}"
+  },
+  "G1-052": {
+    "title": "Je lis avec {UNIT}",
+    "instruction": "Lis à voix haute, puis écris ce que tu entends.",
+    "printTitle": "Je lis avec {UNIT}"
+  },
+  "G1-053": {
+    "title": "Dictée : {UNIT}",
+    "instruction": "Écoute et écris les mots, puis relis-toi.",
+    "printTitle": "Dictée : {UNIT}"
+  },
+  "G1-054": {
+    "title": "Copier sans erreur : {UNIT}",
+    "instruction": "Lis, découpe, cache, puis écris en cursive.",
+    "printTitle": "Copier sans erreur : {L}"
+  },
+  "G1-055": {
+    "title": "Ma voix suit la ponctuation",
+    "instruction": "Regarde le signe de la fin, puis lis avec le bon ton.",
+    "printTitle": "Ma voix suit la ponctuation"
+  },
+  "G1-056": {
+    "title": "s, c, g : je regarde les lettres d’à côté",
+    "instruction": "Regarde les lettres autour de « g » et « s », puis lis.",
+    "printTitle": "s, c, g : je regarde les lettres d’à côté"
+  },
+  "G1-057": {
+    "title": "La chaîne d’accords : un petit chat, les petits chats",
+    "instruction": "Accorde les mots : un seul ou plusieurs.",
+    "printTitle": "La chaîne d’accords : un petit chat, les petits chats"
+  },
+  "G1-058": {
+    "title": "chat, chaton : la lettre que je n’entends pas",
+    "instruction": "Trouve la lettre muette avec un mot de la famille.",
+    "printTitle": "chat, chaton : la lettre muette"
+  },
+  "G1-059": {
+    "title": "Accent aigu, accent grave, accent circonflexe",
+    "instruction": "Écoute le mot et écris « é » ou « è ».",
+    "printTitle": "Accent aigu, accent grave, accent circonflexe"
+  },
+  "G1-060": {
+    "title": "Salut ou bonjour ? Tu ou vous ?",
+    "instruction": "Choisis « tu » ou « vous » selon la personne.",
+    "printTitle": "Salut ou bonjour ? Tu ou vous ?"
+  },
+  "G1-061": {
+    "title": "Autour du verbe : {UNIT}",
+    "instruction": "Lis et compare les phrases, puis copie.",
+    "printTitle": "Autour du verbe : {L}"
+  },
+  "G1-062": {
+    "title": "Le verbe {UNIT} au présent",
+    "instruction": "Avec toutes les personnes : écris le verbe.",
+    "printTitle": "Le verbe {UNIT} au présent"
+  },
+  "G1-063": {
+    "title": "Il pleut. Il ne pleut pas. Quelle pluie !",
+    "instruction": "Encadre le verbe avec « ne » et « pas ».",
+    "printTitle": "Il pleut. Il ne pleut pas. Quelle pluie !"
+  },
+  "G1-064": {
+    "title": "J’écris à la façon de… : une ritournelle de plus",
+    "instruction": "Lis la ritournelle et ajoute une ligne.",
+    "printTitle": "J’écris à la façon de… : une ritournelle de plus"
+  },
+  "G1-679": {
+    "title": "Nos règles pour parler et écouter en classe",
+    "instruction": "Dis si la règle est respectée, puis choisis ce qu’il faut dire.",
+    "printTitle": "Nos règles pour parler et écouter en classe"
+  },
+  "G1-685": {
+    "title": "Une lettre, un mot, une phrase",
+    "instruction": "Dis si c’est une lettre, un mot ou une phrase, puis compte les mots.",
+    "printTitle": "Une lettre, un mot, une phrase"
+  },
+  "G1-687": {
+    "title": "J’écoute une histoire et je retiens l’essentiel",
+    "instruction": "Écoute l’histoire, puis dis ce qui est vrai et ce qui vient d’abord.",
+    "printTitle": "J’écoute une histoire et je retiens l’essentiel"
+  },
+  "G1-730": {
+    "title": "Un espace entre les mots",
+    "instruction": "Sépare les mots, choisis la phrase bien écrite, puis copie.",
+    "printTitle": "Un espace entre les mots"
+  },
+  "G2-638": {
+    "title": "Point, point d’interrogation, point d’exclamation",
+    "instruction": "Écris le signe qui manque, puis pose une question.",
+    "printTitle": "Point, point d’interrogation, point d’exclamation"
+  },
+  "G1-734": {
+    "title": "Les personnages : le rusé, le peureux, le courageux",
+    "instruction": "Écoute le conte et trouve ce qui montre le caractère.",
+    "printTitle": "Les personnages : le rusé, le peureux, le courageux"
+  },
+  "G1-887": {
+    "title": "Le texte ne le dit pas, mais je peux le deviner",
+    "instruction": "Lis, devine et souligne les mots qui t’aident.",
+    "printTitle": "Le texte ne le dit pas, mais je peux le deviner"
+  },
+  "G1-739": {
+    "title": "Je lis dix lignes et je prouve ma réponse",
+    "instruction": "Lis huit lignes, réponds et trouve la ligne qui le prouve.",
+    "printTitle": "Je lis dix lignes et je prouve ma réponse"
+  },
+  "G1-747": {
+    "title": "Un mot que je ne connais pas : que faire ?",
+    "instruction": "Lis toute la phrase pour trouver le sens du mot.",
+    "printTitle": "Un mot inconnu : que faire ?"
+  },
+  "G1-886": {
+    "title": "Cette histoire me fait penser à…",
+    "instruction": "Lis l’histoire et trouve les phrases qui vont avec.",
+    "printTitle": "Cette histoire me fait penser à…"
+  },
+  "G2-651": {
+    "title": "Je range les mots et j’explique mon tri",
+    "instruction": "Entoure l’intrus, puis trouve le nom du groupe.",
+    "printTitle": "Je range les mots et j’explique mon tri"
+  },
+  "G2-652": {
+    "title": "Un mot, deux sens : la souris, la glace",
+    "instruction": "Relie chaque phrase à son image, puis écris.",
+    "printTitle": "Un mot, deux sens : la souris, la glace"
+  },
+  "G1-786": {
+    "title": "Trois lectures : je lis mieux, je lis plus vite",
+    "instruction": "Lis le texte trois fois et mets le ton.",
+    "printTitle": "Trois lectures : mieux et plus vite"
+  },
+  "G1-708": {
+    "title": "J’écris une phrase pour l’image",
+    "instruction": "Regarde l’image et écris toute la phrase.",
+    "printTitle": "J’écris une phrase pour l’image"
+  },
+  "G1-740": {
+    "title": "J’écris sur moi : je m’appelle, j’aime, je sais",
+    "instruction": "Termine cinq phrases sur toi, puis relis-les.",
+    "printTitle": "J’écris sur moi : je m’appelle, j’aime, je sais"
+  },
+  "G1-741": {
+    "title": "Une liste, un petit mot pour la maison",
+    "instruction": "Lis un petit mot, puis écris une liste.",
+    "printTitle": "Une liste, un petit mot pour la maison"
+  },
+  "G1-750": {
+    "title": "Mon histoire en trois images",
+    "instruction": "Dessine ton histoire, puis écris une phrase par image.",
+    "printTitle": "Mon histoire en trois images"
+  },
+  "G1-742": {
+    "title": "Je relis, je corrige, j’améliore",
+    "instruction": "Ajoute les points et les majuscules, puis place l’adjectif.",
+    "printTitle": "Je relis, je corrige, j’améliore"
+  },
+  "G1-692": {
+    "title": "Je récite une poésie",
+    "instruction": "Trouve les mots qui manquent, puis récite.",
+    "printTitle": "Je récite une poésie"
+  },
+  "G1-737": {
+    "title": "Quoi de neuf ? Je présente un objet",
+    "instruction": "Remplis ta fiche avec des mots, puis présente.",
+    "printTitle": "Quoi de neuf ? Je présente un objet"
+  },
+  "G2-731": {
+    "title": "J’écoute un exposé et je donne mon avis",
+    "instruction": "Écoute l’exposé et reconnais les sortes de remarques.",
+    "printTitle": "J’écoute un exposé et je donne mon avis"
+  },
+  "G2-663": {
+    "title": "À la bibliothèque : je choisis mon livre",
+    "instruction": "Lis les titres et trouve leur rayon.",
+    "printTitle": "À la bibliothèque : je choisis mon livre"
+  },
+  "G2-665": {
+    "title": "Mon carnet de lecteur",
+    "instruction": "Lis une fiche, puis écris pourquoi tu as aimé ton livre.",
+    "printTitle": "Mon carnet de lecteur"
+  },
+  "G2-051": {
+    "title": "Un son, plusieurs écritures : {UNIT}",
+    "instruction": "Range les mots, puis choisis la bonne écriture.",
+    "printTitle": "Un son, plusieurs écritures : {L}"
+  },
+  "G2-052": {
+    "title": "c ou ç ? g, ge ou gu ? La lettre qui suit décide",
+    "instruction": "Écris « c » ou « ç » : regarde la voyelle qui suit.",
+    "printTitle": "c ou ç ? g, ge ou gu ? La lettre qui suit décide"
+  },
+  "G2-053": {
+    "title": "La dictée préparée : {UNIT}",
+    "instruction": "Écoute et complète, puis relis-toi.",
+    "printTitle": "La dictée préparée : {L}"
+  },
+  "G2-054": {
+    "title": "Forme négative, forme exclamative",
+    "instruction": "Trouve « ne … pas », puis complète les phrases.",
+    "printTitle": "Forme négative, forme exclamative"
+  },
+  "G2-055": {
+    "title": "Radical et terminaison du verbe : chant-e, chant-ons",
+    "instruction": "Sépare le verbe en deux parties.",
+    "printTitle": "Radical et terminaison du verbe"
+  },
+  "G2-056": {
+    "title": "Le chien aboie, les chiens aboient : le « nt » du pluriel",
+    "instruction": "Cherche le sujet : un seul ou plusieurs ?",
+    "printTitle": "Le chien aboie, les chiens aboient : le « nt » du pluriel"
+  },
+  "G2-057": {
+    "title": "Accorder le groupe nominal : {UNIT}",
+    "instruction": "Écris les marques qui manquent.",
+    "printTitle": "Accorder le groupe nominal : {L}"
+  },
+  "G2-058": {
+    "title": "Je réécris un texte avec une contrainte",
+    "instruction": "Change le personnage et complète le texte.",
+    "printTitle": "Je réécris un texte avec une contrainte"
+  },
+  "G2-059": {
+    "title": "Conjuguer : {UNIT}",
+    "instruction": "Lis le modèle et choisis la bonne forme.",
+    "printTitle": "Conjuguer : {L}"
+  },
+  "G2-060": {
+    "title": "Je change le temps de la phrase : {UNIT}",
+    "instruction": "Choisis le verbe qui va avec le mot du temps.",
+    "printTitle": "Je change le temps de la phrase : {L}"
+  },
+  "G2-061": {
+    "title": "Familier, courant ou soutenu ? À qui est-ce que je parle ?",
+    "instruction": "Mot familier ou mot courant ? Choisis selon la personne.",
+    "printTitle": "Familier, courant ou soutenu ?"
+  },
+  "G2-062": {
+    "title": "Je raconte, je demande, j’ordonne : les types de phrases",
+    "instruction": "Lis la phrase et dis ce que fait la personne qui parle.",
+    "printTitle": "Je raconte, je demande, j’ordonne : les types de phrases"
+  },
+  "G2-711": {
+    "title": "Je devine, je lis, je vérifie : prédire la suite d’une histoire",
+    "instruction": "Cache la suite, coche ton idée, puis lis.",
+    "printTitle": "Je devine, je lis, je vérifie"
+  },
+  "G2-714": {
+    "title": "C’est écrit ou c’est à deviner ? Lire entre les lignes au CE1",
+    "instruction": "Lis l’histoire : la réponse est-elle écrite ou à deviner ?",
+    "printTitle": "C’est écrit ou c’est à deviner ?"
+  },
+  "G3-465": {
+    "title": "Vrai, faux ou on ne sait pas ? Je prouve ma réponse",
+    "instruction": "Lis le texte, puis entoure vrai ou faux.",
+    "printTitle": "Vrai, faux ou on ne sait pas ?"
+  },
+  "G2-712": {
+    "title": "J’enquête sur un mot difficile : la famille et le contexte",
+    "instruction": "Cherche ce qui t’aide et entoure le bon sens.",
+    "printTitle": "J’enquête sur un mot difficile"
+  },
+  "G2-734": {
+    "title": "Le portrait d’un personnage : physique et caractère",
+    "instruction": "Trouve le physique et le caractère.",
+    "printTitle": "Le portrait d’un personnage"
+  },
+  "G2-887": {
+    "title": "Histoire ou documentaire ? Deux textes sur le même animal",
+    "instruction": "Lis les deux textes : lequel est inventé ?",
+    "printTitle": "Histoire ou documentaire ?"
+  },
+  "G2-660": {
+    "title": "Les titres et les images m’aident à comprendre un documentaire",
+    "instruction": "Regarde les titres et cherche dans la bonne partie.",
+    "printTitle": "Les titres et les images m’aident à comprendre"
+  },
+  "G2-656": {
+    "title": "J’écoute un exposé et je retiens les informations",
+    "instruction": "Écoute deux fois, puis entoure ce que tu as entendu.",
+    "printTitle": "J’écoute un exposé et je retiens"
+  },
+  "G2-666": {
+    "title": "Il était une fois : reconnaître les marques d’un conte",
+    "instruction": "Lis le conte et cherche ses marques.",
+    "printTitle": "Il était une fois : reconnaître un conte"
+  },
+  "G2-889": {
+    "title": "Deux versions d’un même conte : Perrault et Grimm",
+    "instruction": "Lis les deux versions : qu’est-ce qui change ?",
+    "printTitle": "Deux versions d’un même conte"
+  },
+  "G2-674": {
+    "title": "Vers, strophe, rime : lire un poème au CE1",
+    "instruction": "Lis le poème, compte les vers et trouve les rimes.",
+    "printTitle": "Vers, strophe, rime : lire un poème"
+  },
+  "G1-967": {
+    "title": "Mots éclair : lire les mots outils d’un coup d’œil",
+    "instruction": "Retrouve le même mot dans la ligne.",
+    "printTitle": "Mots éclair : je les lis d’un coup d’œil"
+  },
+  "G2-653": {
+    "title": "Lire par groupes de souffle : ne pas s’arrêter au bout de la ligne",
+    "instruction": "Lis d’un seul souffle jusqu’à la barre.",
+    "printTitle": "Je lis par groupes de souffle"
+  },
+  "G2-654": {
+    "title": "Lire à deux : 70 mots par minute à la fin du CE1",
+    "instruction": "Lis pendant une minute et compte tes mots.",
+    "printTitle": "Lire à deux : 70 mots par minute"
+  },
+  "G2-930": {
+    "title": "Je mets le ton : lire une petite scène à deux voix",
+    "instruction": "Lis la scène avec le ton indiqué.",
+    "printTitle": "Je mets le ton : lecture théâtralisée"
+  },
+  "G2-876": {
+    "title": "Ce livre, un autre livre et moi : faire des liens",
+    "instruction": "Lis et trouve à quoi l’enfant pense.",
+    "printTitle": "Ce livre, un autre livre et moi"
+  },
+  "G2-726": {
+    "title": "Nom commun, nom propre : la ville, Marseille",
+    "instruction": "Range les noms et mets les majuscules.",
+    "printTitle": "Nom commun, nom propre"
+  },
+  "G2-639": {
+    "title": "Le, un, mon, ce, trois : les déterminants au CE1",
+    "instruction": "Choisis « un », « une », puis « le », « la », « l’ ».",
+    "printTitle": "Le, un, mon, ce, trois : les déterminants"
+  },
+  "G2-983": {
+    "title": "L’adjectif précise le nom : un petit chat noir",
+    "instruction": "Entoure les adjectifs et choisis le bon accord.",
+    "printTitle": "L’adjectif précise : un petit chat noir"
+  },
+  "G3-661": {
+    "title": "Qui est-ce qui ? Trouver le groupe sujet et le verbe",
+    "instruction": "Pose la question et entoure le groupe sujet.",
+    "printTitle": "Qui est⁠-⁠ce qui ? Le groupe sujet et le verbe"
+  },
+  "G2-642": {
+    "title": "Copier par groupes de mots, sans erreur",
+    "instruction": "Copie groupe par groupe sous le modèle.",
+    "printTitle": "Copier par groupes de mots, sans erreur"
+  },
+  "G2-919": {
+    "title": "Recopier un texte de dix lignes, bien présenté",
+    "instruction": "Trouve la page bien présentée, puis recopie trois phrases.",
+    "printTitle": "Un texte de dix lignes, bien présenté"
+  },
+  "G2-643": {
+    "title": "grand, grande : trouver la lettre muette à la fin d’un mot",
+    "instruction": "Dis le féminin et entoure la lettre muette.",
+    "printTitle": "grand, grande : je trouve la lettre muette"
+  },
+  "G2-920": {
+    "title": "J’apprends mes mots de la semaine : huit mots et leurs pièges",
+    "instruction": "Cherche le piège de chaque mot et range les mots.",
+    "printTitle": "J’apprends mes mots de la semaine"
+  },
+  "G1-594": {
+    "title": "Et, mais, parce que : relier deux idées",
+    "instruction": "Entoure « et » ou « mais », puis finis les phrases.",
+    "printTitle": "Et, mais, parce que : je relie deux idées"
+  },
+  "G3-261": {
+    "title": "Passé, présent ou futur ? Quand cela se passe-t-il ?",
+    "instruction": "Cherche le mot du temps et entoure.",
+    "printTitle": "Passé, présent ou futur ?"
+  },
+  "G2-728": {
+    "title": "Je raconte hier, je raconte demain : un petit récit oral",
+    "instruction": "Hier ou demain ? Choisis, dessine et raconte.",
+    "printTitle": "Je raconte hier, je raconte demain"
+  },
+  "G3-442": {
+    "title": "Fruit, pomme, reinette : du mot général au mot précis",
+    "instruction": "Trouve l’intrus et le mot général.",
+    "printTitle": "Fruit, pomme, reinette : du général au précis"
+  },
+  "G3-970": {
+    "title": "Donner sa langue au chat : les expressions au sens figuré",
+    "instruction": "Trouve le sens de l’expression, puis dessine-la.",
+    "printTitle": "Donner sa langue au chat : le sens figuré"
+  },
+  "G3-772": {
+    "title": "Je cherche un mot dans le dictionnaire au CE1",
+    "instruction": "Range les mots dans l’ordre alphabétique.",
+    "printTitle": "Je cherche un mot dans le dictionnaire"
+  },
+  "G2-740": {
+    "title": "Lire et suivre un mode d’emploi, étape par étape",
+    "instruction": "Trouve le matériel et numérote les étapes.",
+    "printTitle": "Je lis et je suis un mode d’emploi"
+  },
+  "G2-741": {
+    "title": "J’écris une recette : ingrédients, puis préparation",
+    "instruction": "Choisis le bon mot pour chaque étape.",
+    "printTitle": "J’écris une recette"
+  },
+  "G2-673": {
+    "title": "J’écris une lettre : les cinq parties et l’adresse",
+    "instruction": "Lis la lettre et trouve ses cinq parties.",
+    "printTitle": "J’écris une lettre"
+  },
+  "G2-735": {
+    "title": "Je prépare mon récit : personnage, lieu, problème, solution",
+    "instruction": "Trouve les quatre parties du plan.",
+    "printTitle": "Je prépare mon récit"
+  },
+  "G2-736": {
+    "title": "J’écris mon récit en six phrases : un jour, soudain, enfin",
+    "instruction": "Remets le récit dans l’ordre.",
+    "printTitle": "J’écris mon récit en six phrases"
+  },
+  "G2-670": {
+    "title": "Je relis à voix haute et je corrige mon texte",
+    "instruction": "Trouve l’erreur de chaque phrase.",
+    "printTitle": "Je relis à voix haute et je corrige"
+  },
+  "G2-657": {
+    "title": "Donneur de parole, gardien du temps : les rôles du débat",
+    "instruction": "Relie chaque phrase à son rôle.",
+    "printTitle": "Donneur de parole, gardien du temps : les rôles du débat"
+  },
+  "G2-662": {
+    "title": "Je présente mon animal à la classe : ma fiche et mes mots-clés",
+    "instruction": "Choisis des mots-clés et de bonnes habitudes.",
+    "printTitle": "Je présente mon animal à la classe"
+  },
+  "G2-978": {
+    "title": "J’évalue une présentation : un point fort, un conseil",
+    "instruction": "Point fort ou conseil ? Entoure.",
+    "printTitle": "J’évalue une présentation : un point fort, un conseil"
+  },
+  "K-921": {
+    "title": "Mon prénom : les lettres qui sont à moi",
+    "instruction": "Entoure l’étiquette pareille. Cherche les lettres de ton prénom dans l’alphabet.",
+    "printTitle": "Mon prénom : les lettres qui sont à moi"
+  },
+  "K-922": {
+    "title": "Je salue, je remercie : bonjour, pardon, merci",
+    "instruction": "Dis-tu « tu » ou « vous » ? Colorie le rond.",
+    "printTitle": "Je salue, je remercie : bonjour, pardon, merci"
+  },
+  "K-923": {
+    "title": "Je lève le doigt, j’écoute, j’attends mon tour",
+    "instruction": "Est-ce que les enfants respectent la règle ? Colorie le rond.",
+    "printTitle": "Je lève le doigt, j’écoute, j’attends mon tour"
+  },
+  "K-903": {
+    "title": "Quel est ce bruit ? J’écoute les yeux fermés",
+    "instruction": "Écoute bien. Laquelle de ces images fait ce bruit ? Entoure-la.",
+    "printTitle": "Quel est ce bruit ? J’écoute les yeux fermés"
+  },
+  "K-930": {
+    "title": "Je parle, je chuchote, je crie : quelle voix ?",
+    "instruction": "Quelle voix faut-il ? Colorie le rond.",
+    "printTitle": "Je parle, je chuchote, je crie : quelle voix ?"
+  },
+  "G1-964": {
+    "title": "Bien assis, le crayon bien tenu : je suis prêt",
+    "instruction": "Peut-on bien écrire comme cela ? Colorie le rond.",
+    "printTitle": "Bien assis, le crayon bien tenu : je suis prêt"
+  },
+  "K-911": {
+    "title": "Combien de mots ? Un jeton pour chaque mot",
+    "instruction": "Écoute la phrase. Colorie un rond pour chaque mot, même pour les petits.",
+    "printTitle": "Combien de mots ? Un jeton pour chaque mot"
+  },
+  "K-904": {
+    "title": "Mots longs et mots courts : j’écoute, je frappe",
+    "instruction": "Frappe les syllabes des trois mots. Lequel est le plus long ? Entoure-le.",
+    "printTitle": "Mots longs et mots courts : j’écoute, je frappe"
+  },
+  "K-912": {
+    "title": "J’enlève une syllabe : que reste-t-il ?",
+    "instruction": "Dis le mot. Enlève le début ou la fin. Que reste-t-il ? Entoure l’image.",
+    "printTitle": "J’enlève une syllabe : que reste-t-il ?"
+  },
+  "K-935": {
+    "title": "Ramper, bondir, galoper : je mime les verbes",
+    "instruction": "Bouge, puis écoute la question. Entoure le bon animal.",
+    "printTitle": "Ramper, bondir, galoper : je mime les verbes"
+  },
+  "K-925": {
+    "title": "Le livre : couverture, titre, auteur, pages",
+    "instruction": "Que montre le trait orange ? Entoure l’image qui répond.",
+    "printTitle": "Le livre : couverture, titre, auteur, pages"
+  },
+  "K-917": {
+    "title": "De gauche à droite : le chemin de l’écriture",
+    "instruction": "Quel est le chemin sur deux lignes ? Entoure la bonne image.",
+    "printTitle": "De gauche à droite : le chemin de l’écriture"
+  },
+  "K-742": {
+    "title": "Qui, où, quoi ? J’écoute une histoire",
+    "instruction": "Écoute l’histoire. Sur chaque ligne, entoure l’image qui répond.",
+    "printTitle": "Qui, où, quoi ? J’écoute une histoire"
+  },
+  "K-910": {
+    "title": "Comptines et rimes : quel mot rime ?",
+    "instruction": "Dis la comptine de trois façons. Puis entoure l’image qui rime.",
+    "printTitle": "Comptines et rimes : quel mot rime ?"
+  },
+  "K-914": {
+    "title": "Pareil ou pas pareil ? J’écoute deux mots",
+    "instruction": "Écoute bien : est-ce le même mot ou un mot presque pareil ? Colorie le rond.",
+    "printTitle": "Pareil ou pas pareil ? J’écoute deux mots"
+  },
+  "G1-726": {
+    "title": "b, d, p, q : je ne les confonds plus",
+    "instruction": "Sur chaque ligne, entoure les trois lettres pareilles à la lettre bleue.",
+    "printTitle": "b, d, p, q : je ne les confonds plus"
+  },
+  "K-916": {
+    "title": "Les sons dans les mots : un jeton par son",
+    "instruction": "Dis le mot. Où entends-tu le son ? Colorie le rond.",
+    "printTitle": "Les sons dans les mots : un jeton par son"
+  },
+  "K-927": {
+    "title": "Je raconte ce que j’ai vécu : où, quand, quoi",
+    "instruction": "Écoute les deux récits. Sur chaque ligne, entoure l’image qui répond.",
+    "printTitle": "Je raconte ce que j’ai vécu : où, quand, quoi"
+  },
+  "K-928": {
+    "title": "Devinettes : je décris, les autres devinent",
+    "instruction": "Écoute tous les indices et vérifie-les. Entoure la réponse.",
+    "printTitle": "Devinettes : je décris, les autres devinent"
+  },
+  "K-937": {
+    "title": "Parce que, pour, quand : j’allonge ma phrase",
+    "instruction": "Écoute le début de la phrase. Quelle image finit bien la phrase ? Entoure-la.",
+    "printTitle": "Parce que, pour, quand : j’allonge ma phrase"
+  },
+  "K-940": {
+    "title": "Que va-t-il se passer ? Je cherche les indices",
+    "instruction": "Écoute le début et cherche les indices. Entoure la suite de l’histoire.",
+    "printTitle": "Que va-t-il se passer ? Je cherche les indices"
+  },
+  "K-941": {
+    "title": "Les Trois Petits Cochons : je raconte",
+    "instruction": "Écoute le conte. Écris 1, 2, 3 et 4 sous les images et raconte.",
+    "printTitle": "Les Trois Petits Cochons : je raconte"
+  },
+  "K-944": {
+    "title": "Qui parle ? Je joue le conte en marionnettes",
+    "instruction": "Écoute la phrase. Qui parle ? Colorie le rond sous le personnage.",
+    "printTitle": "Qui parle ? Je joue le conte en marionnettes"
+  },
+  "K-943": {
+    "title": "Deux contes avec un loup : pareil, pas pareil",
+    "instruction": "Dans un conte, dans l’autre ou dans les deux ? Colorie le rond.",
+    "printTitle": "Deux contes avec un loup : pareil, pas pareil"
+  },
+  "K-832": {
+    "title": "Cette histoire me rappelle quelque chose",
+    "instruction": "L’enfant parle-t-il de sa vie ou d’un livre ? Colorie le rond.",
+    "printTitle": "Cette histoire me rappelle quelque chose"
+  },
+  "K-905": {
+    "title": "Les écrits autour de moi : panneaux et enseignes",
+    "instruction": "Quel panneau, quelle enseigne ou quel paquet faut-il ? Entoure-le.",
+    "printTitle": "Les écrits autour de moi : panneaux et enseignes"
+  },
+  "K-938": {
+    "title": "Histoire, poésie ou documentaire ? J’écoute",
+    "instruction": "Écoute. Est-ce une histoire, une poésie ou un documentaire ? Colorie le rond.",
+    "printTitle": "Histoire, poésie ou documentaire ? J’écoute"
+  },
+  "K-947": {
+    "title": "Je suis une recette, une étape après l’autre",
+    "instruction": "Mets les étapes dans l’ordre : écris 1, 2, 3 et 4.",
+    "printTitle": "Je suis une recette, une étape après l’autre"
+  },
+  "K-739": {
+    "title": "À qui est-ce que j’écris ? Carte, message, affiche",
+    "instruction": "Pour qui écrit-on ? Colorie le rond sous l’écrit qui convient.",
+    "printTitle": "À qui est-ce que j’écris ? Carte, message, affiche"
+  },
+  "K-907": {
+    "title": "Je dicte, tu écris : voici mon premier texte",
+    "instruction": "Dessine qui, ce qui se passe et la fin. Dicte ton texte à un adulte.",
+    "printTitle": "Je dicte, tu écris : voici mon premier texte"
+  },
+  "K-918": {
+    "title": "Un mot dit, un mot écrit : je suis avec le doigt",
+    "instruction": "Écoute la phrase et montre chaque mot. Colorie le rond du mot demandé.",
+    "printTitle": "Un mot dit, un mot écrit : je suis avec le doigt"
+  },
+  "K-837": {
+    "title": "Je cache le mot et je l’écris de mémoire",
+    "instruction": "Complète le mot. Cache-le et écris-le en entier. Vérifie.",
+    "printTitle": "Je cache le mot et je l’écris de mémoire"
+  },
+  "K-920": {
+    "title": "Mon dessin et ma phrase : j’ai vu, j’ai fait",
+    "instruction": "Fais deux dessins. Dis une phrase pour chacun. Un adulte écrit la fin.",
+    "printTitle": "Mon dessin et ma phrase : j’ai vu, j’ai fait"
+  },
+  "K-951": {
+    "title": "Mon livre préféré : je choisis et je dis pourquoi",
+    "instruction": "Regarde les trois couvertures. Quel livre faut-il choisir ? Entoure-le.",
+    "printTitle": "Mon livre préféré : je choisis et je dis pourquoi"
+  },
+  "K-111": {
+    "title": "La même syllabe : au début ou à la fin",
+    "instruction": "Dis le mot. Quel mot finit pareil ? Entoure son image.",
+    "printTitle": "La même syllabe : au début ou à la fin"
+  },
+  "K-112": {
+    "title": "Le conte qui grandit : qui arrive ensuite ?",
+    "instruction": "Écoute le conte. Écris 1, 2, 3 et 4 sous les animaux. Ajoute un animal.",
+    "printTitle": "Le conte qui grandit : qui arrive ensuite ?"
+  },
+  "K-113": {
+    "title": "Que ressent l’enfant ? Que veut-il ?",
+    "instruction": "Écoute. Que ressent l’enfant de l’histoire ? Colorie le rond.",
+    "printTitle": "Que ressent l’enfant ? Que veut-il ?"
+  },
+  "K-114": {
+    "title": "J’entends {UNIT}",
+    "instruction": "Quel son entends-tu dans le mot ? Colorie le rond sous la bonne image.",
+    "printTitle": "Deux sons proches : {UNIT}"
+  },
+  "K-115": {
+    "title": "Un mot, trois écritures : je le reconnais",
+    "instruction": "Regarde le mot en script. Entoure le même mot en cursive.",
+    "printTitle": "Un mot, trois écritures : je le reconnais"
+  },
+  "K-116": {
+    "title": "J’écris en cursive : {UNIT}",
+    "instruction": "Entoure la lettre demandée. Écris ensuite à partir de chaque point.",
+    "printTitle": "J’écris en cursive : {UNIT}"
+  },
+  "K-117": {
+    "title": "J’attache mes lettres : {UNIT}",
+    "instruction": "Retrouve le modèle en cursive et entoure-le. Écris ensuite à partir des points.",
+    "printTitle": "J’attache mes lettres : {UNIT}"
+  },
+  "K-118": {
+    "title": "Je vais faire, je fais, j’ai fait",
+    "instruction": "Écoute l’enfant. Est-ce avant, pendant ou après ? Entoure l’image.",
+    "printTitle": "Je vais faire, je fais, j’ai fait"
+  },
+  "K-119": {
+    "title": "Hier, aujourd’hui, demain : j’écoute le verbe",
+    "instruction": "Écoute le verbe. Est-ce hier, aujourd’hui ou demain ? Colorie le rond.",
+    "printTitle": "Hier, aujourd’hui, demain : j’écoute le verbe"
+  },
+  "K-120": {
+    "title": "Il, elle, ils, elles : qui fait quoi ?",
+    "instruction": "Écoute la phrase. Une ou deux personnes ? Entoure la bonne image.",
+    "printTitle": "Il, elle, ils, elles : qui fait quoi ?"
+  },
+  "K-121": {
+    "title": "Personnages de contes : qui est-ce ?",
+    "instruction": "Regarde l’objet et écoute la question. Entoure le personnage.",
+    "printTitle": "Personnages de contes : qui est-ce ?"
+  },
+  "K-122": {
+    "title": "La même histoire en deux langues",
+    "instruction": "Écoute le mot dans une autre langue. Entoure son image.",
+    "printTitle": "La même histoire en deux langues"
+  },
+  "K-123": {
+    "title": "Les outils de la classe : je cherche la réponse",
+    "instruction": "Où trouves-tu la réponse ? Entoure le bon affichage.",
+    "printTitle": "Les outils de la classe : je cherche la réponse"
+  },
+  "K-124": {
+    "title": "Lettre, recette, conte : je les reconnais",
+    "instruction": "Regarde les trois écrits. Lequel va avec les indices ? Entoure-le.",
+    "printTitle": "Lettre, recette, conte : je les reconnais"
+  },
+  "K-125": {
+    "title": "J’écris moto, vélo, tulipe : les lettres mobiles",
+    "instruction": "Dis le mot. Remets les lettres dans l’ordre et écris-les.",
+    "printTitle": "J’écris moto, vélo, tulipe : les lettres mobiles"
+  },
+  "G3-051": {
+    "title": "Je fais les liaisons : les amis, un ours, petit enfant",
+    "instruction": "Dis si l’on fait la liaison et quel son on entend.",
+    "printTitle": "Je fais les liaisons"
+  },
+  "G3-052": {
+    "title": "Ne… jamais, ne… plus, ne… rien ; Quelle chance !",
+    "instruction": "Choisis la bonne négation et transforme les phrases.",
+    "printTitle": "Ne… jamais, ne… plus, ne… rien"
+  },
+  "G3-053": {
+    "title": "Le renard, il, l’animal, le rusé : qui est-ce ?",
+    "instruction": "Dis de qui parle chaque mot souligné.",
+    "printTitle": "Le renard, il, l’animal : qui est-ce ?"
+  },
+  "G3-054": {
+    "title": "Je conjugue : {UNIT}",
+    "instruction": "Complète le tableau, puis écris les verbes.",
+    "printTitle": "Je conjugue : {L}"
+  },
+  "G3-055": {
+    "title": "La dictée préparée au CE2 : {UNIT}",
+    "instruction": "Prépare les mots, puis écris quatre phrases.",
+    "printTitle": "La dictée préparée : {L}"
+  },
+  "G3-056": {
+    "title": "L’adverbe : lentement, souvent, ici",
+    "instruction": "Forme les adverbes en -ment.",
+    "printTitle": "L’adverbe : lentement, souvent, ici"
+  },
+  "G3-057": {
+    "title": "Pluriels et féminins difficiles : {UNIT}",
+    "instruction": "Range les mots selon leur marque.",
+    "printTitle": "Pluriels et féminins difficiles"
+  },
+  "G3-058": {
+    "title": "Copier un poème, une lettre, un tableau",
+    "instruction": "Copie la lettre avec la même mise en page.",
+    "printTitle": "Copier un poème, une lettre, un tableau"
+  },
+  "G3-059": {
+    "title": "Pourquoi n’y a-t-il pas d’accent dans « belle » ?",
+    "instruction": "Regarde la fin de la syllabe : accent ou pas ?",
+    "printTitle": "Pourquoi pas d’accent dans « belle » ?"
+  },
+  "G3-060": {
+    "title": "Je transpose un texte : un autre temps, une autre personne",
+    "instruction": "Récris le texte avec « nous ».",
+    "printTitle": "Je transpose un texte"
+  },
+  "G3-061": {
+    "title": "J’accorde le verbe avec son sujet : {UNIT}",
+    "instruction": "Trouve le sujet, puis écris le verbe.",
+    "printTitle": "J’accorde le verbe avec son sujet"
+  },
+  "G3-062": {
+    "title": "Homophones : {UNIT}",
+    "instruction": "Trouve le mot témoin et écris le bon mot.",
+    "printTitle": "Homophones : {L}"
+  },
+  "G3-063": {
+    "title": "Je change de niveau de langue : au copain, au directeur",
+    "instruction": "Récris les phrases familières en langage courant.",
+    "printTitle": "Je change de niveau de langue"
+  },
+  "G3-064": {
+    "title": "Une minute, un thème : le plus de mots possible",
+    "instruction": "Écris vite, puis range tes mots en trois colonnes.",
+    "printTitle": "Une minute, un thème"
+  },
+  "G3-267": {
+    "title": "Fluence CE2 : je mesure ma vitesse de lecture",
+    "instruction": "Lis trois fois le texte et note tes progrès.",
+    "printTitle": "Je mesure ma vitesse de lecture"
+  },
+  "G3-268": {
+    "title": "Lire en tandem : le lecteur et l’entraîneur",
+    "instruction": "Lisez à deux et choisissez une phrase qui aide.",
+    "printTitle": "Lire en tandem"
+  },
+  "G3-686": {
+    "title": "Je prépare une lecture expressive",
+    "instruction": "Place les pauses et les flèches, puis lis.",
+    "printTitle": "Je prépare une lecture expressive"
+  },
+  "G3-679": {
+    "title": "Dans la peau du personnage : ce qu’il ressent, ce qu’il pense",
+    "instruction": "Lis, nomme l’émotion et cite un indice.",
+    "printTitle": "Dans la peau du personnage"
+  },
+  "G3-738": {
+    "title": "C’est dans le texte ou entre les lignes ?",
+    "instruction": "Lis entre les lignes et donne tes indices.",
+    "printTitle": "C’est dans le texte ou entre les lignes ?"
+  },
+  "G3-973": {
+    "title": "Un mot inconnu ? Le texte m’aide",
+    "instruction": "Trouve le sens du mot et dis ce qui t’a aidé.",
+    "printTitle": "Un mot inconnu ? Le texte m’aide"
+  },
+  "G3-826": {
+    "title": "Ça n’a pas de sens ! Je relis et je corrige",
+    "instruction": "Barre le mot faux et écris le bon.",
+    "printTitle": "Ça n’a pas de sens ! Je relis et je corrige"
+  },
+  "G3-466": {
+    "title": "Où est-ce que ça bloque ? Je choisis ma stratégie",
+    "instruction": "Trouve ce qui bloque, puis réponds.",
+    "printTitle": "Où est-ce que ça bloque ?"
+  },
+  "G3-978": {
+    "title": "La morale de la fable : La Fontaine au CE2",
+    "instruction": "Lis la fable, retrouve l’histoire et explique la morale.",
+    "printTitle": "La morale de la fable"
+  },
+  "G3-673": {
+    "title": "Raconter, informer ou dire de faire ?",
+    "instruction": "Lis les textes et trouve l’indice qui montre leur but.",
+    "printTitle": "Raconter, informer ou dire de faire ?"
+  },
+  "G3-670": {
+    "title": "Avant de lire : ce que je sais déjà",
+    "instruction": "Écris ce que tu sais, lis, puis corrige.",
+    "printTitle": "Avant de lire : ce que je sais déjà"
+  },
+  "G3-672": {
+    "title": "Je trouve l’essentiel de chaque paragraphe",
+    "instruction": "Écris un titre et l’idée importante.",
+    "printTitle": "L’essentiel de chaque paragraphe"
+  },
+  "G3-975": {
+    "title": "Je relie le texte, la carte et le graphique",
+    "instruction": "Réponds avec la carte, le graphique et le texte.",
+    "printTitle": "Je relie le texte, la carte et le graphique"
+  },
+  "G3-976": {
+    "title": "J’écoute et je relie les informations",
+    "instruction": "Écoute, remets dans l’ordre et explique.",
+    "printTitle": "J’écoute et je relie les informations"
+  },
+  "G3-974": {
+    "title": "Je prends des notes et je les trie",
+    "instruction": "Souligne les mots importants et prends des notes.",
+    "printTitle": "Je prends des notes et je les trie"
+  },
+  "G3-684": {
+    "title": "Récit, poème ou pièce de théâtre ?",
+    "instruction": "Reconnais chaque texte et donne une preuve.",
+    "printTitle": "Récit, poème ou pièce de théâtre ?"
+  },
+  "G3-685": {
+    "title": "Rimes, répétitions et comparaisons",
+    "instruction": "Trouve les rimes, une répétition et une comparaison.",
+    "printTitle": "Rimes, répétitions et comparaisons"
+  },
+  "G3-689": {
+    "title": "Je joue une saynète : Le Lion et le Rat",
+    "instruction": "Prépare ton rôle : le ton et les gestes.",
+    "printTitle": "Je joue une saynète"
+  },
+  "G3-979": {
+    "title": "Conte, fable ou légende ?",
+    "instruction": "Reconnais chaque récit et trouve son indice.",
+    "printTitle": "Conte, fable ou légende ?"
+  },
+  "G3-752": {
+    "title": "Contes d’ici et d’ailleurs : deux histoires à comparer",
+    "instruction": "Trouve ce qui est pareil et ce qui change.",
+    "printTitle": "Contes d’ici et d’ailleurs"
+  },
+  "G3-269": {
+    "title": "À la médiathèque : la cote et le rayon",
+    "instruction": "Trouve le rayon et la place du livre.",
+    "printTitle": "À la médiathèque : la cote et le rayon"
+  },
+  "G3-982": {
+    "title": "Je lis un roman : mon carnet de lecteur",
+    "instruction": "Raconte ta lecture et dessine un personnage.",
+    "printTitle": "Je lis un roman : mon carnet de lecteur"
+  },
+  "G2-873": {
+    "title": "Lire les mots longs sans hésiter",
+    "instruction": "Assemble les syllabes et écris le mot.",
+    "printTitle": "Lire les mots longs sans hésiter"
+  },
+  "G2-872": {
+    "title": "Les lettres muettes : t, d, s, x, p et h",
+    "instruction": "Écris la lettre muette avec un mot de la famille.",
+    "printTitle": "Les lettres muettes"
+  },
+  "G3-659": {
+    "title": "Je découpe et je déplace les groupes de la phrase",
+    "instruction": "Sépare les groupes et change leur ordre.",
+    "printTitle": "Je découpe et je déplace les groupes"
+  },
+  "G2-892": {
+    "title": "Où ? Quand ? Comment ? Quoi ? Les compléments",
+    "instruction": "Enrichis les phrases avec des compléments.",
+    "printTitle": "Où ? Quand ? Comment ? Quoi ?"
+  },
+  "G3-451": {
+    "title": "Phrase déclarative, interrogative ou impérative ?",
+    "instruction": "Transforme la phrase en question, puis en ordre.",
+    "printTitle": "Déclarative, interrogative ou impérative ?"
+  },
+  "G3-663": {
+    "title": "Les guillemets : qui parle ?",
+    "instruction": "Écris les deux-points et les guillemets.",
+    "printTitle": "Les guillemets : qui parle ?"
+  },
+  "G3-666": {
+    "title": "Quel mot chercher dans le dictionnaire ?",
+    "instruction": "Écris la classe du mot et sa forme du dictionnaire.",
+    "printTitle": "Quel mot chercher dans le dictionnaire ?"
+  },
+  "G3-743": {
+    "title": "La chasse aux mots : les classes de mots au CE2",
+    "instruction": "Cherche cinq classes de mots dans le texte.",
+    "printTitle": "La chasse aux mots"
+  },
+  "G3-452": {
+    "title": "J’accorde tout le groupe : ces grandes maisons blanches",
+    "instruction": "Écris le groupe au pluriel, puis au singulier.",
+    "printTitle": "J’accorde tout le groupe"
+  },
+  "G3-668": {
+    "title": "Le détective des accords : je corrige un texte",
+    "instruction": "Trouve toutes les erreurs du texte.",
+    "printTitle": "Le détective des accords"
+  },
+  "G3-459": {
+    "title": "Mon écriture est-elle lisible ?",
+    "instruction": "Donne un conseil, puis recopie mieux.",
+    "printTitle": "Mon écriture est-elle lisible ?"
+  },
+  "G3-436": {
+    "title": "Toujours, beaucoup, longtemps : les mots invariables",
+    "instruction": "Complète les phrases de mémoire.",
+    "printTitle": "Toujours, beaucoup, longtemps : les mots invariables"
+  },
+  "G3-450": {
+    "title": "Préfixe, radical, suffixe : je démonte le mot",
+    "instruction": "Démonte les mots en trois morceaux.",
+    "printTitle": "Préfixe, radical, suffixe"
+  },
+  "G3-398": {
+    "title": "Danseur, danseuse : les noms de métiers",
+    "instruction": "Écris les métiers au féminin et au masculin.",
+    "printTitle": "Danseur, danseuse : les noms de métiers"
+  },
+  "G3-653": {
+    "title": "Gentil, gentillesse : je fabrique un nom",
+    "instruction": "Écris le nom avec son déterminant.",
+    "printTitle": "Gentil, gentillesse : je fabrique un nom"
+  },
+  "G3-516": {
+    "title": "Lavable, maisonnette, pommier : le sens des suffixes",
+    "instruction": "Écris le mot qui a ce sens.",
+    "printTitle": "Lavable, maisonnette, pommier"
+  },
+  "G3-446": {
+    "title": "Dent, dentiste : la famille m’aide à écrire",
+    "instruction": "Complète le mot grâce à sa famille.",
+    "printTitle": "Dent, dentiste : la famille m’aide à écrire"
+  },
+  "G3-771": {
+    "title": "La mer, la mère, le maire : le sens décide",
+    "instruction": "Écris le mot qui convient.",
+    "printTitle": "La mer, la mère, le maire"
+  },
+  "G2-921": {
+    "title": "Monsieur, femme, longtemps : les mots irréguliers",
+    "instruction": "Lis, cache, écris, puis vérifie.",
+    "printTitle": "Monsieur, femme, longtemps"
+  },
+  "G3-576": {
+    "title": "Avoir un cœur d’or : sens propre et sens figuré",
+    "instruction": "Trouve ce que veut dire l’expression.",
+    "printTitle": "Avoir un cœur d’or"
+  },
+  "G2-724": {
+    "title": "Une feuille, une pièce : un mot, plusieurs sens",
+    "instruction": "Écris le numéro du bon sens.",
+    "printTitle": "Un mot, plusieurs sens"
+  },
+  "G3-665": {
+    "title": "Je lis un article de dictionnaire",
+    "instruction": "Trouve le bon sens du mot dans l’article.",
+    "printTitle": "Je lis un article de dictionnaire"
+  },
+  "G3-444": {
+    "title": "Mon carnet de mots",
+    "instruction": "Complète les fiches du carnet.",
+    "printTitle": "Mon carnet de mots"
+  },
+  "G3-656": {
+    "title": "Le passé composé : avoir ou être ?",
+    "instruction": "Écris l’auxiliaire, puis la phrase au passé composé.",
+    "printTitle": "Le passé composé : avoir ou être ?"
+  },
+  "G3-458": {
+    "title": "Je cherche mes idées et mes mots",
+    "instruction": "Remplis ta fleur d’idées et ta boîte à mots.",
+    "printTitle": "Je cherche mes idées et mes mots"
+  },
+  "G3-698": {
+    "title": "Le plan du récit : début, problème, solution, fin",
+    "instruction": "Complète le plan d’une histoire.",
+    "printTitle": "Le plan du récit"
+  },
+  "G3-745": {
+    "title": "Je décris le lieu : ce qu’on voit, entend et sent",
+    "instruction": "Décris le lieu avec tes sens.",
+    "printTitle": "Je décris le lieu"
+  },
+  "G3-664": {
+    "title": "Je fais parler mes personnages",
+    "instruction": "Place « dit-il » et change les verbes.",
+    "printTitle": "Je fais parler mes personnages"
+  },
+  "G3-977": {
+    "title": "Soudain, pendant ce temps, enfin : je relie mes phrases",
+    "instruction": "Remplace « et puis » par d’autres mots.",
+    "printTitle": "Soudain, pendant ce temps, enfin"
+  },
+  "G3-700": {
+    "title": "Ma grille de relecture pour un récit",
+    "instruction": "Relis le texte avec toute la grille.",
+    "printTitle": "Ma grille de relecture"
+  },
+  "G3-701": {
+    "title": "Je révise mon récit avec un camarade",
+    "instruction": "Écris un compliment, une question, un conseil.",
+    "printTitle": "Je révise mon récit avec un camarade"
+  },
+  "G3-702": {
+    "title": "Je mets mon récit au propre : titre, marge, paragraphes",
+    "instruction": "Trouve où commence chaque paragraphe.",
+    "printTitle": "Je mets mon récit au propre"
+  },
+  "G3-681": {
+    "title": "Je prépare mon exposé",
+    "instruction": "Prépare tes questions et tes mots-clés.",
+    "printTitle": "Je prépare mon exposé"
+  },
+  "G3-766": {
+    "title": "J’écris une page documentaire",
+    "instruction": "Écris trois parties avec des intertitres.",
+    "printTitle": "J’écris une page documentaire"
+  },
+  "G3-703": {
+    "title": "Je raconte la sortie de classe au passé composé",
+    "instruction": "Réponds aux questions, puis écris.",
+    "printTitle": "Je raconte la sortie de classe"
+  },
+  "G3-756": {
+    "title": "J’écris un poème avec un vers qui revient",
+    "instruction": "Écris deux strophes à partir du modèle.",
+    "printTitle": "J’écris un poème avec un vers qui revient"
+  },
+  "G3-704": {
+    "title": "À qui j’écris ? Je pense à mon lecteur",
+    "instruction": "Écris la même nouvelle à deux personnes.",
+    "printTitle": "À qui j’écris ? Je pense à mon lecteur"
+  },
+  "G3-457": {
+    "title": "Une lettre à la mairie : je demande poliment",
+    "instruction": "Trouve la demande et ses raisons, puis écris.",
+    "printTitle": "Une lettre à la mairie"
+  },
+  "G3-706": {
+    "title": "J’écris une fiche de fabrication",
+    "instruction": "Écris les étapes à l’infinitif.",
+    "printTitle": "J’écris une fiche de fabrication"
+  },
+  "G3-780": {
+    "title": "Ma critique de livre",
+    "instruction": "Écris ta critique avec les débuts de phrases.",
+    "printTitle": "Ma critique de livre"
+  },
+  "G3-694": {
+    "title": "Un avis, des arguments",
+    "instruction": "Donne ton avis avec deux arguments.",
+    "printTitle": "Un avis, des arguments"
+  },
+  "G3-693": {
+    "title": "Le débat : je tiens compte de ce qui a été dit",
+    "instruction": "Relie ta réponse à ce qui a été dit.",
+    "printTitle": "Le débat : je tiens compte des autres"
+  },
+  "G3-683": {
+    "title": "Je mène une interview",
+    "instruction": "Prépare tes questions avec « vous ».",
+    "printTitle": "Je mène une interview"
+  },
+  "G3-682": {
+    "title": "Garder l’attention de son public",
+    "instruction": "Observe un camarade et donne un conseil.",
+    "printTitle": "Garder l’attention de son public"
   }
 }

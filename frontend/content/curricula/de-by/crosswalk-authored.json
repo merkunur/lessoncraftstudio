@@ -13718,6 +13718,1434 @@
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "K:move-and-count": {
+   "rows": [
+    {
+     "id": "M1/2.1.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child throws a die, does that many jumps or claps while counting aloud, and adds the dots of two dice.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:whole-and-half": {
+   "rows": [
+    {
+     "id": "M1/2.1.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds and colours one of two equal halves of a shape or a thing and shares a small number of things equally between two.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "2:guess-and-check": {
+   "rows": [
+    {
+     "id": "M1/2.1.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A word problem is solved by trying a number, writing in a table whether it gives too much or too little, and trying again.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:choose-a-strategy": {
+   "rows": [
+    {
+     "id": "M3/4.1.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.1.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "M3/4.1.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses a way to solve a word problem, solves it, writes the answer as a sentence, judges whether it is reasonable and compares two ways.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:always-sometimes-never": {
+   "rows": [
+    {
+     "id": "M3/4.1.2.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A statement about numbers is tested with several examples, judged always, sometimes or never true, and the judgement is explained.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:four-representations": {
+   "rows": [
+    {
+     "id": "M3/4.1.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One calculation is shown with blocks, as a drawing, in words and with symbols, and the child goes from one form to another.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:teach-a-game": {
+   "rows": [
+    {
+     "id": "D1/2.1.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the steps of a game in order, explains the game and its rules to others and plays it with them.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:letters-that-change-sound": {
+   "none": "a point of French spelling: c, g and s, which change their sound with the letters around them",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:copy-words-and-sentences": {
+   "rows": [
+    {
+     "id": "D1/2.4.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child copies words and short sentences in joined handwriting without a mistake and compares them with the model.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:dictation": {
+   "rows": [
+    {
+     "id": "D1/2.4.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.4.4.a.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes dictated syllables, words and a short sentence and checks them.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:read-with-punctuation": {
+   "rows": [
+    {
+     "id": "D1/2.2.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a short text aloud and lets the voice follow the full stop, the question mark and the exclamation mark.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:tu-or-vous": {
+   "rows": [
+    {
+     "id": "D1/2.1.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child decides whom one addresses with tu and whom with vous and chooses the fitting sentence.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:write-in-the-style-of": {
+   "rows": [
+    {
+     "id": "D1/2.3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child takes the pattern of a short text and writes new lines of its own on it.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:accents": {
+   "none": "a point of French spelling: the accents and the cedilla",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:who-does-the-action": {
+   "rows": [
+    {
+     "id": "D3/4.4.3.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the verb in a short sentence and who does the action.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:to-be-and-to-have": {
+   "rows": [
+    {
+     "id": "D1/2.4.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child completes sentences with the present forms of être and avoir.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:agreement-chain": {
+   "none": "a point of French grammar: article, noun and adjective that agree in number",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:negative-sentences": {
+   "none": "a point of French grammar: the negative sentence with ne … pas",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:silent-final-letters": {
+   "none": "a point of French spelling: final letters that are written and not heard",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "2:compound-or-two-words": {
+   "rows": [
+    {
+     "id": "D1/2.4.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child decides whether two words are written together or apart by their meaning and corrects wrongly divided compounds.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:group-discussion": {
+   "rows": [
+    {
+     "id": "D3/4.1.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In a small group the child gives an opinion with reasons, listens, asks a question and comments on what others say.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:mind-map": {
+   "rows": [
+    {
+     "id": "D3/4.2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.2.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts the key words of a factual text into the branches of a mind map, makes a map of its own and retells the text from it.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:sin-or-hans": {
+   "none": "a point of Swedish grammar: sin, sitt, sina beside hans, hennes, deras",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:de-or-dem": {
+   "none": "a point of Swedish grammar and spelling: de and dem, which sound alike in speech",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:paragraphs": {
+   "rows": [
+    {
+     "id": "D3/4.3.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds where a new paragraph begins in a factual text, gives the paragraphs headings and writes two paragraphs of its own.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:sky-objects": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the sun, the earth, the moon and the stars and draws the sky by day and by night.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:moon-watch": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child looks at the moon on several evenings, draws its lit part with the date and finds when it was roundest.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:slippery-or-rough": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child guesses, tests and compares how a block slides on smooth and on rough surfaces and meets the word friction.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:same-spot-four-seasons": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.4.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child looks at one spot outdoors in each season, counts and draws what is there and compares the four pictures.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:farm-animal-families": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.i4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child gives the farm animals their names for mother, father and young and guesses them from riddles.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:hinge-lock-zipper": {
+   "rows": [
+    {
+     "id": "HSU1/2.6.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds out how a hinge, a lock and a zipper work and matches everyday things to the mechanism that opens them.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:deposit-return": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.2.i4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child follows a can from the shop to the new can, sorts what carries a deposit and works out the deposit in kronor.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:our-place-long-ago": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares a picture of the same square long ago and now, finds what is new and what remains, and looks for something old in its own place.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:things-for-everyone": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:sami-national-day": {
+   "none": "the Sami national day: no goal of the documents registered here names national minorities or their festivals",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:sweden-first-map": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.i1",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU3/4.5.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds four cities on a map of Sweden and uses the four directions of the compass on it.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:places-that-matter": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells about and draws a place that matters to it, says why, and finds it on a map.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:home-hundred-years-ago": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.2.i2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.4.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches the things of a home a hundred years ago with those that do the same work now and compares what children did.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:easter-story-and-customs": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders the Easter story of the Bible and matches the symbols and customs of the festival.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:ramadan-and-eid": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU3/4.1.1.i5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child learns what Muslims do during Ramadan and at Eid al-Fitr and matches words and symbols of the festival.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:valborg-to-midsummer": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches four days of the Swedish spring and early summer with their dates and customs.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:flag-and-national-symbols": {
+   "none": "the symbols of the Swedish state: no goal of this curriculum names them",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:everyone-can": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tests ideas about what girls and boys can do, gives fair answers and rewrites sentences so that they hold for everyone.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:philosophical-circle": {
+   "rows": [
+    {
+     "id": "D1/2.1.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In a circle the child agrees or disagrees with statements about friendship, gives reasons and answers the thoughts of others.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "2:moses-and-pesach": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.i5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child orders the story of Moses and the exodus and matches the food and symbols of Pesach with their meaning.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:move-in-all-weathers": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child runs, jumps and balances outdoors in different weather, feels its heart beat and says what made it warm.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:lost-in-the-forest": {
+   "none": "no goal of the documents registered here names safety on ice, in the gym or outdoors",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:invent-a-game": {
+   "none": "physical education is not among the subjects registered for this curriculum",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:ice-on-the-lake": {
+   "none": "no goal of the documents registered here names safety on ice, in the gym or outdoors",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:movement-course": {
+   "none": "physical education is not among the subjects registered for this curriculum",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:safe-in-the-gym": {
+   "none": "physical education is not among the subjects registered for this curriculum",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:rhythm-cards": {
+   "none": "physical education is not among the subjects registered for this curriculum",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:pack-for-a-trip": {
+   "none": "no goal of this curriculum for these grades names it closely enough to claim",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:sound-story": {
+   "none": "art, music and film are not among the subjects registered for this curriculum",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:film-storyboard": {
+   "none": "art, music and film are not among the subjects registered for this curriculum",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:art-materials-and-tools": {
+   "none": "art, music and film are not among the subjects registered for this curriculum",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:picture-talk": {
+   "none": "art, music and film are not among the subjects registered for this curriculum",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "D1/2.4.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "D1/2.1.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says how somebody feels on hearing certain words, chooses the kind way to say something and names an adult to talk to.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "2:organs-in-my-body": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.i1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the brain, the heart, the lungs, the stomach and the intestines on a picture of the body, writes their names and says what each one does.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:forest-berries": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child recognises five wild berries by their leaves and the place where they grow, and the two poisonous plants that are left alone.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:animal-signs-in-the-forest": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU3/4.3.1.i1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads gnawed and hacked cones, droppings and a gnawed tree, says which animal has been there, and looks for such signs outdoors and draws one.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:moving-picture-card": {
+   "rows": [
+    {
+     "id": "HSU1/2.6.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.6.1.i1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child follows a drawing step by step, builds a card with a lever and a paper fastener, marks the turning point, moves the fastener and writes what changed.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:joining-materials": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses glue, thread, nails, string or a fastener for joining two materials, joins two pieces, pulls to test the joint and says what can be taken apart again.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:what-rots": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.2.i1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child predicts what will rot, buries leaves, an apple core, paper and plastic, digs them up after six weeks, records it and draws how a leaf becomes soil and a new plant.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:dance-program": {
+   "none": "no goal of the documents registered here for these grades names programming or dance",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:polar-night-midnight-sun": {
+   "rows": [
+    {
+     "id": "M1/2.4.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.4.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a table of the hours of sunlight in the north and the south of the country through the year, colours the bars and compares summer with winter.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:lungs-and-breathing": {
+   "rows": [
+    {
+     "id": "M3/4.4.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names the way of the air to the lungs, counts breaths at rest and after running, writes the numbers down and explains the difference.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:linnaeus": {
+   "none": "the Swedish botanist Linnaeus and his way of naming plants: no goal of this curriculum for these grades asks for it",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:five-large-predators": {
+   "none": "the five large predators of Sweden: no goal of this curriculum for these grades asks for the animals of another country",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:species-that-came-back": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders how poisons in the water reached the sea eagle and the otter through the fish, and how the ban and people helped the animals back.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:improve-the-school-bag": {
+   "rows": [
+    {
+     "id": "HSU3/4.6.2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches the parts of a school bag to the need they meet, asks two people what is a nuisance, draws two solutions with their parts named and says why one is chosen.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:mixing-substances": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.3.i1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child predicts what happens when salt, oil and sand are mixed with water and baking soda with vinegar, mixes them, writes down the result and explains it.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:separate-a-mixture": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.3.i1",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU1/2.3.2.1",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child separates paper clips, sand and salt with a magnet, water, a filter and evaporation and says which property each step uses.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:my-mental-map": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child draws a map of familiar places from memory, compares it with a real map and says what was left out and what became too big.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:nordic-neighbours": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.i3",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU3/4.5.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the five Nordic countries on a map and knows their flags and capitals and which of their languages are alike.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:landscapes-and-animals": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds landscapes of Sweden on a map, connects them with their animals and tells the old landscape from the county that governs.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:abraham-three-religions": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:school-hundred-years-ago": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.2.i2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.4.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sorts what was done in school a hundred years ago, today or both, draws the old classroom and writes what has become better and why.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:five-national-minorities": {
+   "none": "the national minorities of Sweden: no goal of the documents registered here names national minorities",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:golden-rule": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:when-someone-has-died": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a calm text about a grandfather who has died, talks about the many ways grief can feel and about how to remember someone, and writes what one can say to a friend.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:land-that-rises": {
+   "none": "no goal of this curriculum for these grades names the ice age or the rising of the land",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:landscape-types-of-sweden": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU3/4.5.1.i3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds mountain, forest, plain, archipelago, lake and river on a map of the country and tells how people use each kind of nature and why the fields lie on the plain.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:riksdag-government-king": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what the parliament, the government and the king do, orders how a law is made and writes why it is good that those who decide are elected.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:taxes-pay-together": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.i2",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU3/4.1.1.i3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what is paid with taxes and what one buys oneself, reads how a town shares 100 crowns, and shares a sum between four common needs with a reason.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:megalith-graves": {
+   "rows": [
+    {
+     "id": "HSU3/4.4.2.i2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.4.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the parts of a grave of large stones, reads what has been found in it and tells what the finds let us know from what we only guess.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:creation-myths-norse-greek": {
+   "rows": [
+    {
+     "id": "D3/4.2.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a Norse and a Greek story of how the world began, orders the events and compares the two.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:thor-gets-his-hammer-back": {
+   "rows": [
+    {
+     "id": "D3/4.2.3.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "D3/4.2.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads the myth of the stolen hammer, puts its events in order, matches weekdays to the gods and writes why the plan worked.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:greek-myth-icarus": {
+   "rows": [
+    {
+     "id": "D3/4.2.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the myth of Daedalus and Icarus, puts its events in order, explains what it wants to teach and gives an example of its own.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:human-rights-why": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads why the countries of the world wrote down the human rights in 1948, matches rights to everyday examples and writes what happens to someone without one.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:freedom-of-opinion": {
+   "rows": [
+    {
+     "id": "D3/4.1.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells an opinion from an insult or a threat, also online, rewrites a mean sentence so that only the opinion is left, and gives an opinion with a reason.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:good-samaritan": {
+   "rows": [
+    {
+     "id": "D3/4.2.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the parable of the good Samaritan, puts it in order, says why the help was unexpected and tells how it could happen in a school yard.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:muhammad-and-the-quran": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:dilemma-cards": {
+   "rows": [
+    {
+     "id": "D3/4.1.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a dilemma with more than one possible answer, writes reasons for and against each choice, listens to someone who thinks otherwise and then decides.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:emigration-to-america": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders the journey of Swedish emigrants, sorts what drove them away and what drew them, reads a letter of 1882 and writes the answer.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:water-skills": {
+   "none": "physical education is not among the subjects registered for this curriculum",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:why-we-sleep": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.i2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M1/2.4.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child colours the hours it has slept every night for a week, compares the nights and learns what the body and the brain do while we sleep.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:playground-games": {
+   "rows": [
+    {
+     "id": "D1/2.3.2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a card about a playground game, plays it, writes a card of its own with players, place, start, rules and end, and changes a rule so that everyone can join in.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:how-did-it-feel": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.2.2.i1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses words for how dancing, ball games, balancing, swimming and a walk in the forest felt, tells a friend and listens to the friend’s answer.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:orienteering-schoolyard": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child learns the signs of an orienteering map, turns the map to fit the ground, finds the controls outdoors and counts the steps between them.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:plan-an-outing": {
+   "rows": [
+    {
+     "id": "HSU3/4.2.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses a place from a table, plans time, clothes, food, games and what to do in rain or after an accident, and sorts what one may do in nature.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:emergency-at-the-water": {
+   "rows": [
+    {
+     "id": "HSU3/4.2.1.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU3/4.2.1.i4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child orders how to help somebody in the water without going in: call, lie down, reach out something long and hold on, and writes what to say to the emergency number.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:dictation": {
+   "rows": [
+    {
+     "id": "D1/2.4.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.4.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child prepares a short text, writes it from dictation and checks capitals, full stops, agreements and learned words with a list.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:dictation": {
+   "rows": [
+    {
+     "id": "D3/4.4.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child prepares a short text, writes it from dictation and checks words, agreements, verbs and accents with a list.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:one-sound-several-spellings": {
+   "none": "a point of French spelling: one sound that is written in several ways",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:negative-exclamative": {
+   "none": "a point of French grammar: the negative and the exclamative form of the sentence",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:verb-stem-ending": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:verb-tenses": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:change-the-tense": {
+   "rows": [
+    {
+     "id": "D3/4.4.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child rewrites a sentence or a short text in another tense that fits the time word.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:noun-group-agreement": {
+   "none": "a point of French grammar: determiner, noun and adjective that agree in gender and number",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:rewrite-with-a-constraint": {
+   "none": "a point of French grammar: one word of a text changes and every word that agrees with it changes too",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:language-levels": {
+   "rows": [
+    {
+     "id": "D3/4.1.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses between informal, everyday and formal words for the person it speaks or writes to.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:liaisons": {
+   "none": "a point of French reading aloud: the liaison between two words",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:negative-and-exclamative": {
+   "none": "a point of French grammar: the negative and the exclamative form of the sentence",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:who-is-it-chain": {
+   "none": "no goal of this curriculum for these grades names it closely enough to claim",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:third-group-verbs": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:adverbs": {
+   "none": "no goal of this curriculum for these grades names the adverb",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:copy-with-layout": {
+   "rows": [
+    {
+     "id": "D3/4.4.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child copies a poem, a letter or a page with a list and a table without mistakes and keeps the layout.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:accents-in-closed-syllables": {
+   "none": "a point of French spelling: the accent on e and the end of the syllable",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:transform-a-text": {
+   "rows": [
+    {
+     "id": "D3/4.4.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child rewrites a short text in another tense or person and changes every word that depends on it.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:word-fluency": {
+   "rows": [
+    {
+     "id": "D3/4.4.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds as many words of a theme as it can in one minute, sorts them by word class and uses them in a text.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:sound-dictation": {
+   "rows": [
+    {
+     "id": "D1/2.4.4.a.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child listens to a word, chops it into sounds and writes it, with words that are spelled as they sound.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:melk-arm-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:sch-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:ng-and-nk": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:aai-ooi-oei": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:eer-oor-eur": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:eeuw-ieuw-uw": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:two-syllable-words-soft-e": {
+   "none": "a point of Dutch reading: the soft e of words like bakker, water and geluk",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:borrow-a-library-book": {
+   "rows": [
+    {
+     "id": "D1/2.2.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts in order what one does at the library: choose, borrow, read and bring back a book, and chooses a book.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:show-a-story-your-way": {
+   "rows": [
+    {
+     "id": "D1/2.2.4.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child shows a moment of a story by drawing, acting, singing, building or dancing.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:listen-to-nynorsk": {
+   "none": "a point of Norwegian: nynorsk, the second written form of the language",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:first-double-consonants": {
+   "rows": [
+    {
+     "id": "D1/2.4.4.a.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads and writes the first words with a double consonant after a short vowel, like katt, ball and hytte.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:same-syllable": {
+   "rows": [
+    {
+     "id": "D1/2.4.4.a.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears that two words share their first or their last syllable.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:story-that-repeats": {
+   "rows": [
+    {
+     "id": "D1/2.2.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child follows a cumulative tale, joins in with its refrain and tells who comes next.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:character-feelings": {
+   "rows": [
+    {
+     "id": "D1/2.2.4.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells how a character feels and what it wants, and names the clue in the story.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:say-close-sounds": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:cursive-letters": {
+   "rows": [
+    {
+     "id": "D1/2.3.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child writes the first cursive letters, family by family, with the right gesture.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:cursive-joins": {
+   "rows": [
+    {
+     "id": "D1/2.3.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child joins two cursive letters and writes the first name and short words without lifting the pencil.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:say-what-i-did": {
+   "rows": [
+    {
+     "id": "D1/2.1.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells what it is going to do, what it is doing and what it has done.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:say-when": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:say-who": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:tale-characters": {
+   "rows": [
+    {
+     "id": "D1/2.2.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child knows the wolf, the ogre, the witch, the fox and other characters of tales by what they do and own.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:same-tale-two-languages": {
+   "rows": [
+    {
+     "id": "D1/2.4.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child recognises a known tale, its title and some words when they are said in another language.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:class-tools": {
+   "rows": [
+    {
+     "id": "D1/2.2.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child knows which display on the classroom wall answers a question (the calendar, the job chart, the timetable) and uses it.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:text-layouts": {
+   "rows": [
+    {
+     "id": "D1/2.2.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child recognises a letter, a recipe, a tale and other texts by the way they look.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:lucia-procession-count": {
+   "rows": [
+    {
+     "id": "M1/2.1.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child counts the candles or the stars in a Lucia procession (1 to 5) and colours as many rings.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:how-many-are-we": {
+   "rows": [
+    {
+     "id": "M1/2.1.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child counts the children of the group and colours one figure for each child who is here.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:bird-table-count": {
+   "rows": [
+    {
+     "id": "M1/2.1.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child counts the birds at two or three bird tables (1 to 5) and circles the table with the most.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:tree-coming-down": {
+   "rows": [
+    {
+     "id": "M1/2.1.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child crosses out the ornaments that have been taken down and counts how many are left on the tree.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:flower-wreath-pattern": {
+   "rows": [
+    {
+     "id": "M1/2.2.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child continues a pattern of flowers round a midsummer wreath (AB, then ABB, then ABC).",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:nature-pattern-mat": {
+   "rows": [
+    {
+     "id": "M1/2.2.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child lays a pattern with real cones, leaves and stones on a mat and continues it (AB, then AAB, then ABC).",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:build-like-the-picture": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:birds-that-leave": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells which birds fly to warmer countries and which are seen at the bird table all winter.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:reindeer-year": {
+   "none": "the year of the reindeer: no goal of this curriculum for these grades asks for the animals of another country",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:peel-to-soil": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way from peel to soil in order (peel, compost with worms, soil, a new plant) and tells that plastic does not turn into soil.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:my-coat-hook": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:mushroom-show-an-adult": {
+   "none": "no goal of the documents registered here for this age names safety outdoors",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:bonfire-distance": {
+   "none": "no goal of the documents registered here for this age names safety outdoors",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:safe-at-the-water": {
+   "none": "no goal of the documents registered here for this age names safety outdoors",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:movement-course": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:song-in-pictures": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:our-flag": {
+   "none": "the symbols of the Swedish state: no goal of this curriculum names them",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:ch-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:final-d-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:final-b-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:auw-ouw-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:be-ge-ver-je-ig-lijk": {
+   "none": "a point of Dutch reading: the word parts be-, ge-, ver-, -je, -ig and -lijk",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
   }
  }
 }

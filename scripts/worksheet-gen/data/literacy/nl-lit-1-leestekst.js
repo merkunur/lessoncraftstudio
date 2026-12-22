@@ -1,0 +1,37 @@
+/**
+ * nl-lit-1-leestekst.js: the short texts of the Dutch groep 3 pages G1-171 to G1-174 (Batch nl-lit-1, Daily Teaching System,
+ * 2026-12-22): z = the sentences, p = the picture, q = [question, right answer, wrong, wrong, number of the sentence that proves it].
+ * The texts of ch, d and b stand before the lesson on capitals: small letters only and no names. Written for these pages; the gate
+ * qa/verify-nl-lit-1.js parses every word.
+ */
+'use strict';
+module.exports = { TEKST: {
+  ch: [
+    { p: 'nacht', z: ['het is nacht.', 'er is nog licht in het huis.', 'een uil zit op het dak.', 'hij roept heel zacht.'], q: [['waar is nog licht?', 'in het huis', 'in het bos', 'op zee', 2], ['wie zit er op het dak?', 'een uil', 'een kat', 'een mus', 3], ['hoe roept de uil?', 'heel zacht', 'heel vaak', 'niet', 4]] },
+    { p: 'soep', z: ['opa is ziek en hij kucht.', 'oma kookt soep.', 'opa neemt een hap.', 'dan lacht hij weer.'], q: [['wie is er ziek?', 'opa', 'oma', 'de juf', 1], ['wat kookt oma?', 'soep', 'vis', 'melk', 2], ['opa neemt een hap. wat doet hij dan?', 'hij lacht', 'hij kucht', 'hij slaapt', 4]] },
+    { p: 'bus', z: ['de bus is weg. wat een pech!', 'wij gaan met de fiets langs het bos.', 'dan zien we licht in een huis.', 'dat is het huis van oma.'], q: [['wat is er weg?', 'de bus', 'de trein', 'mijn jas', 1], ['hoe gaan wij naar oma?', 'met de fiets', 'met de trein', 'met een boot', 2], ['van wie is het huis?', 'van oma', 'van opa', 'van de juf', 4]] },
+    { p: 'specht', z: ['een specht zit op een tak.', 'tok, tok, tok! hij hakt in de boom.', 'nu is er een gat in de boom.', 'dicht bij het gat zit een rups.'], q: [['waar zit de specht?', 'op een tak', 'in het gras', 'op het dak', 1], ['wat is er nu in de boom?', 'een gat', 'een bal', 'een nest', 3], ['wie zit er dicht bij het gat?', 'een rups', 'een slak', 'een muis', 4]] },
+    { p: 'draak', z: ['de draak vecht met de reus.', 'dan zucht de draak: ik ben moe.', 'de reus lacht en pakt een taart.', 'hap, hap! nu lacht de draak ook.'], q: [['met wie vecht de draak?', 'met de reus', 'met de kat', 'met de kok', 1], ['wie is er moe?', 'de draak', 'de reus', 'de kok', 2], ['wat pakt de reus?', 'een taart', 'een ei', 'een vis', 3]] },
+  ],
+  d: [
+    { p: 'hond', z: ['de hond zit in de mand.', 'er zit zand op zijn kop.', 'een kind wast de hond.', 'de hond wordt nat.', 'nu ligt hij in het gras.'], q: [['wat zit er op zijn kop?', 'zand', 'een hoed', 'brood', 2], ['wie wast de hond?', 'een kind', 'een paard', 'oma', 3], ['waar ligt de hond nu?', 'in het gras', 'in de mand', 'in bed', 5]] },
+    { p: 'paard', z: ['het paard staat in het land.', 'er is veel wind.', 'het paard heeft een hoed op.', 'wat een raar paard!', 'het houdt van brood.'], q: [['waar staat het paard?', 'in het land', 'op het strand', 'in huis', 1], ['wat heeft het paard op?', 'een hoed', 'een pet', 'een muts', 3], ['waar houdt het paard van?', 'van brood', 'van vis', 'van soep', 5]] },
+    { p: 'eend', z: ['een eend zit op het strand.', 'een kind ziet de eend.', 'het houdt een stuk brood in zijn hand.', 'de eend pikt in het brood.', 'dat vindt de eend goed!'], q: [['waar zit de eend?', 'op het strand', 'in het bos', 'op het dak', 1], ['wie ziet de eend?', 'een kind', 'een hond', 'opa', 2], ['wat pikt de eend?', 'brood', 'zand', 'vis', 4]] },
+    { p: 'brood', z: ['opa bakt een brood.', 'het brood is rond.', 'ik krijg een stuk op mijn bord.', 'in mijn mond is het zacht.', 'wat is dat goed!'], q: [['wat bakt opa?', 'een brood', 'een vis', 'een taart', 1], ['hoe is het brood?', 'rond', 'plat', 'nat', 2], ['waar ligt mijn stuk?', 'op mijn bord', 'in mijn hand', 'in de mand', 3]] },
+    { p: 'bed', z: ['ik lig in bed.', 'er is veel wind.', 'het wordt koud.', 'dan komt mijn hond bij mij.', 'nu is het warm in bed.'], q: [['waar lig ik?', 'in bed', 'op het strand', 'in het gras', 1], ['wie komt er bij mij?', 'mijn hond', 'mijn kat', 'een kind', 4], ['hoe is het nu in bed?', 'warm', 'nat', 'koud', 5]] },
+  ],
+  b: [
+    { p: 'krab', z: ['een krab loopt op het strand.', 'hij ziet een web bij een rots.', 'in het web zit een spin.', 'de krab loopt snel weg.'], q: [['waar loopt de krab?', 'op het strand', 'in het bos', 'op het dak', 1], ['wat ziet de krab?', 'een web', 'een schep', 'een boot', 2], ['wie zit er in het web?', 'een spin', 'een krab', 'een hond', 3]] },
+    { p: 'soep', z: ['ik heb een slab om.', 'de soep is heet.', 'kijk, een vlek op de slab!', 'ik schrob de slab schoon.'], q: [['wat heb ik om?', 'een slab', 'een sjaal', 'een das', 1], ['hoe is de soep?', 'heet', 'koud', 'zout', 2], ['wat zit er op de slab?', 'een vlek', 'een krab', 'een spin', 3]] },
+    { p: 'glas', z: ['mam is in het lab.', 'zij heeft een bril op.', 'in een glas staat een plant.', 'mam schrijft op wat zij ziet.'], q: [['waar is mam?', 'in het lab', 'in bed', 'op het strand', 1], ['wat heeft zij op?', 'een bril', 'een hoed', 'een pet', 2], ['wat staat er in het glas?', 'een plant', 'een krab', 'een lamp', 3]] },
+    { p: 'trap', z: ['ik val van de trap.', 'nu is mijn rib stuk.', 'ik lig stil in bed.', 'pap brengt soep en brood.'], q: [['waar val ik van?', 'van de trap', 'van het bed', 'van het dak', 1], ['wat is er stuk?', 'mijn rib', 'mijn bord', 'mijn bed', 2], ['wat brengt pap?', 'soep en brood', 'een krab', 'een boek', 4]] },
+    { p: 'tent', z: ['ik slaap in een tent.', 'een spin maakt een web.', 'het web glimt in het licht.', 'dan doe ik de lamp uit.'], q: [['waar slaap ik?', 'in een tent', 'in het lab', 'op een boot', 1], ['wat maakt de spin?', 'een web', 'een nest', 'een bed', 2], ['wat doe ik uit?', 'de lamp', 'mijn jas', 'mijn schoen', 4]] },
+  ],
+  auw: [
+    { p: 'pauw', z: ['De pauw is blauw en groen.', 'Hij is van een vrouw.', 'Zij houdt een touw vast.', 'De pauw trekt aan het touw.', 'Au, zegt de vrouw, niet zo snel!'], q: [['Van wie is de pauw?', 'van een vrouw', 'van een boer', 'van de juf', 2], ['Wat houdt de vrouw vast?', 'een touw', 'een tas', 'een stok', 3], ['Wie trekt er aan het touw?', 'de pauw', 'de hond', 'een kind', 4]] },
+    { p: 'strand', z: ['Daan sjouwt een zak zand.', 'Hij bouwt een dam bij de zee.', 'Zijn mouw is nat.', 'Zijn broek is ook nat.', 'Gauw naar huis, zegt pap.'], q: [['Wat sjouwt Daan?', 'een zak zand', 'een touw', 'een boom', 1], ['Wat bouwt Daan?', 'een dam', 'een hut', 'een boot', 2], ['Wie wil gauw naar huis?', 'pap', 'oma', 'de juf', 5]] },
+    { p: 'kat', z: ['Een vrouw bouwt een hok.', 'Het hok is blauw.', 'Het is voor haar kat.', 'Er hangt een touw aan het dak.', 'De kat slaat met zijn klauw op het touw.'], q: [['Wat bouwt de vrouw?', 'een hok', 'een boot', 'een brug', 1], ['Hoe is het hok?', 'blauw', 'rood', 'wit', 2], ['Wat hangt er aan het dak?', 'een touw', 'een lamp', 'een bel', 4]] },
+    { p: 'pan', z: ['Mam kookt soep.', 'De soep is lauw en flauw.', 'Mam doet er zout in.', 'Dan wordt de soep heet.', 'Ik kauw op een stuk brood.'], q: [['Hoe is de soep eerst?', 'lauw en flauw', 'heet en zout', 'dik en rood', 2], ['Wat doet mam in de soep?', 'zout', 'melk', 'kaas', 3], ['Waar kauw ik op?', 'op brood', 'op vlees', 'op prei', 5]] },
+    { p: 'touw', z: ['Sem maakt een vrouw van sneeuw.', 'Hij doet haar een blauw touw om.', 'Dan komt de zon.', 'Gauw, zegt Sem, haal meer sneeuw!', 'Sem is trouw: hij blijft bij haar.'], q: [['Waar is de vrouw van?', 'van sneeuw', 'van zand', 'van hout', 1], ['Wat doet Sem haar om?', 'een blauw touw', 'een sjaal', 'een das', 2], ['Wat komt er dan?', 'de zon', 'de wind', 'de maan', 3]] },
+  ],
+} };

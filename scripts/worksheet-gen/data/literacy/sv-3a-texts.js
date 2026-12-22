@@ -95,7 +95,7 @@ const QSTORY = [
       { kind: 'text', q: 'Vad gjorde de med fisken på kvällen?', right: 'De stekte den i smör.', wrong: ['De släppte ut den i havet.', 'De gav den till en katt.'], clue: 'På kvällen stekte de abborren i smör.' },
       { kind: 'text', q: 'Vad ritade Lisa på vykortet?', right: 'en fisk', wrong: ['morfars båt', 'en mås'], clue: 'Hon ritade en fisk på kortet.' },
       { kind: 'think', q: 'Varför ville morfar stanna på land på måndagen?', right: 'Han såg att det skulle blåsa.', wrong: ['Båten hade ingen bensin kvar.', 'Han ville aldrig fiska.'], clue: 'Morfar tittade upp mot himlen och rynkade pannan.' },
-      { kind: 'think', q: 'Vad förstod Lisa på eftermiddagen?', right: 'Varför de inte åkte ut och fiskade.', wrong: ['Hur man styr en båt med motor.', 'Vilken fisk som var godast i havet.'], clue: '– Nu förstår jag, sa Lisa.' },
+      { kind: 'think', q: 'Vad förstod Lisa på eftermiddagen?', right: 'Att det blåste för mycket för att fiska.', wrong: ['Att man måste träna länge för att styra båten.', 'Att det finns mest fisk i havet på kvällen.'], clue: '– Nu förstår jag, sa Lisa.' },
       { kind: 'think', q: 'Hur kände sig Lisa när hon fick fisken?', right: 'glad', wrong: ['rädd', 'arg'], clue: '– Jag har fått något! skrek hon.' },
       { kind: 'think', q: 'Varför smakade fisken så gott, tror morfar?', right: 'Lisa hade fångat den själv.', wrong: ['Morfar hade köpt den i en affär.', 'Den var stekt i mycket olja.'], clue: '– Det beror nog på vem som har fångat den, sa han.' },
     ],
@@ -346,21 +346,21 @@ const TALES = [
   {
     title: 'Bordet duka dig',
     text: [
-      'Det var en gång en skräddare som hade tre söner. Den äldste sonen blev snickare. Av sin mästare fick han ett litet bord. När han ställde ner bordet sa han de magiska orden.',
+      'Det var en gång en skräddare som hade tre söner. Den äldsta sonen blev snickare. Av sin mästare fick han ett litet bord. När han ställde ner bordet sa han de magiska orden.',
       '– Bordet, duka dig!',
-      'Då blev bordet fullt av god mat. På vägen hem sov sonen på ett värdshus. Den elake värden bytte i hemlighet bordet mot ett vanligt bord.',
-      'Den mellersta sonen fick en åsna som spottade guldpengar. Men samma elake värd bytte bort åsnan.',
-      'Den yngste sonen fick en säck med en käpp i. På natten försökte värden stjäla säcken. Då ropade sonen.',
+      'Då blev bordet fullt av god mat. På vägen hem sov sonen på ett värdshus. Den elaka värden bytte i hemlighet bordet mot ett vanligt bord.',
+      'Den mellersta sonen fick en åsna som spottade guldpengar. Men samma elaka värd bytte bort åsnan.',
+      'Den yngsta sonen fick en säck med en käpp i. På natten försökte värden stjäla säcken. Då ropade sonen.',
       '– Käpp, ut ur säcken!',
       'Käppen hoppade ut och slog värden tills han lämnade tillbaka bordet och åsnan. Sedan levde skräddaren och hans söner lyckligt i alla sina dagar.',
     ],
-    traits: { gang: 'Det var en gång en skräddare som hade tre söner.', tre: ['Den äldste sonen blev snickare.', 'Den mellersta sonen fick en åsna som spottade guldpengar.', 'Den yngste sonen fick en säck med en käpp i.'], gottont: 'Den elake värden bytte i hemlighet bordet mot ett vanligt bord.', trolldom: 'Då blev bordet fullt av god mat.', slut: 'Sedan levde skräddaren och hans söner lyckligt i alla sina dagar.' },
-    three: 'tre söner', magic: 'ett bord som dukar sig själv', evil: 'den elake värden',
+    traits: { gang: 'Det var en gång en skräddare som hade tre söner.', tre: ['Den äldsta sonen blev snickare.', 'Den mellersta sonen fick en åsna som spottade guldpengar.', 'Den yngsta sonen fick en säck med en käpp i.'], gottont: 'Den elaka värden bytte i hemlighet bordet mot ett vanligt bord.', trolldom: 'Då blev bordet fullt av god mat.', slut: 'Sedan levde skräddaren och hans söner lyckligt i alla sina dagar.' },
+    three: 'tre söner', magic: 'ett bord som dukar sig själv', evil: 'den elaka värden',
   },
   {
     title: 'De tre fjädrarna',
     text: [
-      'Det var en gång en kung som hade tre söner. Den yngste kallades Dumbom av de andra. Kungen var gammal och ville veta vem som skulle få riket. Han blåste tre fjädrar upp i luften.',
+      'Det var en gång en kung som hade tre söner. Den yngsta kallades Dumbom av de andra. Kungen var gammal och ville veta vem som skulle få riket. Han blåste tre fjädrar upp i luften.',
       '– Den som hittar den finaste mattan får riket, sa han.',
       'En fjäder flög åt öster och en flög åt väster. Men Dumboms fjäder föll rakt ner på marken. Där fanns en lucka. Dumbom gick ner för en trappa. Där nere bodde en stor, tjock padda. Den gav honom en matta som var vackrare än något annat.',
       'De elaka bröderna skrattade åt Dumbom och tog bara med sig gamla trasor. Två gånger till gav kungen sönerna nya uppdrag, och båda gångerna hjälpte paddan Dumbom.',
@@ -435,7 +435,7 @@ const POEMS = [
     fri: { title: 'Snöflingan', lines: ['En snöflinga faller', 'sakta, sakta', 'ner på min vante.', 'Vit som socker,', 'liten som en myra.', 'Jag blåser,', 'och den är borta.'] },
   },
   {
-    rim: { title: 'Snögubben', lines: ['Vi byggde en snögubbe stor', 'vid huset där mormor bor.', 'Hans näsa var en morot röd,', 'hans ögon två bitar av bröd.', 'Till sist låg där bara en hatt,', 'och moroten tog vår katt.'], pairs: [['stor', 'bor'], ['röd', 'bröd'], ['hatt', 'katt']], claps: 8 },
+    rim: { title: 'Snögubben', lines: ['Vi byggde en snögubbe stor', 'vid huset där mormor bor.', 'Hans näsa var en morot röd,', 'hans ögon två bitar av bröd.', 'Till sist låg där bara en hatt.', 'Haren tog moroten i natt.'], pairs: [['stor', 'bor'], ['röd', 'bröd'], ['hatt', 'natt']], claps: 8 },
     fri: { title: 'Morgon vid sjön', lines: ['Dimman ligger', 'som en filt', 'över sjön.', 'En and simmar', 'tyst, tyst.', 'Solen kommer', 'och dimman går hem.'] },
   },
 ];

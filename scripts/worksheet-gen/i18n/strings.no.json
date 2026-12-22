@@ -5071,5 +5071,273 @@
   "K-631": {
     "title": "{U}: Les og snakk",
     "instruction": "Les boka en gang til. Snakk så om den med en voksen."
+  },
+  "G1-710": {
+    "title": "S, O, L og I: bokstav og lyd",
+    "instruction": "Hør lyden, skriv bokstavene og les ordene."
+  },
+  "G1-711": {
+    "title": "E, R og M: bokstav og lyd",
+    "instruction": "Hør lyden, skriv bokstavene og les ordene."
+  },
+  "G1-714": {
+    "title": "A, T og N: bokstav og lyd",
+    "instruction": "Hør lyden, skriv bokstavene og les ordene."
+  },
+  "G1-716": {
+    "title": "Å, V og B: bokstav og lyd",
+    "instruction": "Hør lyden, skriv bokstavene og les ordene."
+  },
+  "G1-719": {
+    "title": "U, F og K: bokstav og lyd",
+    "instruction": "Hør lyden, skriv bokstavene og les ordene."
+  },
+  "G1-720": {
+    "title": "D, G og Ø: bokstav og lyd",
+    "instruction": "Hør lyden, skriv bokstavene og les ordene."
+  },
+  "G1-724": {
+    "title": "H, J og P: bokstav og lyd",
+    "instruction": "Hør lyden, skriv bokstavene og les ordene."
+  },
+  "G1-725": {
+    "title": "Y og Æ: bokstav og lyd",
+    "instruction": "Hør lyden, skriv bokstavene og les ordene."
+  },
+  "G1-727": {
+    "title": "C, Q, W, X og Z: de sjeldne bokstavene",
+    "instruction": "Finn og skriv bokstavene vi sjelden bruker.",
+    "printTitle": "C, Q, W, X og Z: de sjeldne bokstavene"
+  },
+  "G1-702": {
+    "title": "Ei, øy og au: to vokaler sammen",
+    "instruction": "Hør lyden, og finn ei, øy og au.",
+    "printTitle": "Ei, øy og au: to vokaler sammen"
+  },
+  "G1-706": {
+    "title": "Ng og nk: seng og benk",
+    "instruction": "Hør godt etter. Finn ng og nk."
+  },
+  "G1-712": {
+    "title": "Hjerteordene og, en, er og jeg",
+    "instruction": "Les ordene, finn dem og skriv dem."
+  },
+  "G1-717": {
+    "title": "Hjerteordene det, på, her, ikke, har, med og til",
+    "instruction": "Les ordene, finn dem og skriv dem."
+  },
+  "G1-721": {
+    "title": "Hjerteordene han, hun, hva, hvor, vil, kan og de",
+    "instruction": "Les ordene, finn dem og skriv dem."
+  },
+  "G1-728": {
+    "title": "Hjerteordene meg, deg, seg, hvem, god og gjør",
+    "instruction": "Les ordene, finn dem og skriv dem."
+  },
+  "G1-964": {
+    "title": "Slik sitter jeg, og slik holder jeg blyanten",
+    "instruction": "Se på bildene. Sitt godt, og hold blyanten lett."
+  },
+  "G1-731": {
+    "title": "Håndskrift: begynn riktig og følg linja",
+    "instruction": "Begynn ved prikken, og skriv på linja.",
+    "printTitle": "Håndskrift: begynn riktig og følg linja"
+  },
+  "K-732": {
+    "title": "Trekk lydene sammen: sol, ris og mel",
+    "instruction": "Si lydene, trekk dem sammen og finn bildet.",
+    "printTitle": "Trekk lydene sammen: sol, ris og mel"
+  },
+  "G1-713": {
+    "title": "Les de første ordene",
+    "instruction": "Les ordet, og finn bildet."
+  },
+  "G1-715": {
+    "title": "To konsonanter først: tre, stol og bra",
+    "instruction": "Hør de to første lydene, og finn dem.",
+    "printTitle": "To konsonanter først: tre, stol og bra"
+  },
+  "G1-726": {
+    "title": "B, d og p: lette å blande",
+    "instruction": "Finn b, d og p, og skriv dem."
+  },
+  "G1-723": {
+    "title": "Diktat: skriv ordene du hører",
+    "instruction": "Si ordet lyd for lyd, og skriv det.",
+    "printTitle": "Diktat: skriv ordene du hører"
+  },
+  "G1-729": {
+    "title": "Er vokalen lang eller kort?",
+    "instruction": "Si ordet, og velg strek eller prikk."
+  },
+  "G1-732": {
+    "title": "Lytte, vente på tur og bygge videre",
+    "instruction": "Lytt. Hvem bygger videre på det den andre sier?"
+  },
+  "G1-737": {
+    "title": "Vis og fortell",
+    "instruction": "Tegn noe du vil vise, og fortell om det."
+  },
+  "G1-738": {
+    "title": "Gjør som jeg sier: muntlige beskjeder",
+    "instruction": "Lytt til beskjeden, og gjør det.",
+    "printTitle": "Gjør som jeg sier: muntlige beskjeder"
+  },
+  "G1-680": {
+    "title": "Språkene mine: språkportrettet",
+    "instruction": "Fargelegg figuren med språkene dine.",
+    "printTitle": "Språkene mine: språkportrettet"
+  },
+  "G1-795": {
+    "title": "Hva mener du? Spør når noe er uklart",
+    "instruction": "Lytt. Hva kan du spørre om?",
+    "printTitle": "Hva mener du? Spør når noe er uklart"
+  },
+  "G2-668": {
+    "title": "Hva syntes du om boka? Jeg synes … fordi …",
+    "instruction": "Vis hva du syntes om boka, og si hvorfor.",
+    "printTitle": "Hva syntes du om boka? Jeg synes … fordi …"
+  },
+  "G1-736": {
+    "title": "Regler og små dikt",
+    "instruction": "Lytt til regla, og finn ordene som rimer."
+  },
+  "G1-733": {
+    "title": "Boksamtale: før, under og etter lesingen",
+    "instruction": "Tegn hva du tror boka handler om.",
+    "printTitle": "Boksamtale: før, under og etter lesingen"
+  },
+  "G1-734": {
+    "title": "Personene i fortellingen",
+    "instruction": "Lytt. Hvem er med i fortellingen?"
+  },
+  "G1-735": {
+    "title": "Lytt og fortell igjen",
+    "instruction": "Lytt, og sett bildene i rekkefølge."
+  },
+  "G1-966": {
+    "title": "Lesehistorien min: bildebok, lydbok og film",
+    "instruction": "Hvordan har du møtt fortellinger? Vis det.",
+    "printTitle": "Lesehistorien min: bildebok, lydbok og film"
+  },
+  "G1-886": {
+    "title": "Det minner meg om noe jeg har opplevd",
+    "instruction": "Lytt. Hva minner fortellingen deg om?"
+  },
+  "G1-718": {
+    "title": "Setninger med stor bokstav og punktum",
+    "instruction": "Begynn med stor bokstav, og sett punktum."
+  },
+  "G1-722": {
+    "title": "Les en liten tekst med flyt",
+    "instruction": "Les teksten tre ganger, og svar."
+  },
+  "G1-967": {
+    "title": "Blinkord: les raskt og finn igjen",
+    "instruction": "Les ordene, og finn dem i raden.",
+    "printTitle": "Blinkord: les raskt og finn igjen"
+  },
+  "G1-739": {
+    "title": "Les en kort fortelling, og finn svaret",
+    "instruction": "Les fortellingen, og sett ring rundt svaret."
+  },
+  "G1-786": {
+    "title": "Les tre ganger: med flyt og innlevelse",
+    "instruction": "Les teksten tre ganger, og se på tegnene.",
+    "printTitle": "Les tre ganger: med flyt og innlevelse"
+  },
+  "G1-581": {
+    "title": "En fabel: hva lærer vi av den?",
+    "instruction": "Lytt til fabelen. Hva lærer vi?",
+    "printTitle": "En fabel: hva lærer vi av den?"
+  },
+  "G1-582": {
+    "title": "Følelsesord i fortellingen",
+    "instruction": "Les fortellingen. Hvordan har de det?"
+  },
+  "G1-888": {
+    "title": "Vi leser et lite skuespill",
+    "instruction": "Velg en rolle, og les skuespillet sammen."
+  },
+  "G1-730": {
+    "title": "Mellomrom mellom ordene",
+    "instruction": "Sett strek mellom ordene, og tell dem."
+  },
+  "G1-708": {
+    "title": "Skriv en setning til bildet",
+    "instruction": "Finn setningen som passer til bildet."
+  },
+  "G1-740": {
+    "title": "Skriv om deg selv",
+    "instruction": "Tegn deg selv, og skriv ferdig setningene."
+  },
+  "G1-741": {
+    "title": "Skriv en liste og en lapp",
+    "instruction": "Skriv en pakkeliste til tur, og les lappen."
+  },
+  "G1-750": {
+    "title": "Fortellingen min i tre bilder",
+    "instruction": "Fortell til bildene, og skriv tre setninger."
+  },
+  "G1-742": {
+    "title": "Les høyt og legg til",
+    "instruction": "Les teksten høyt. Hva mer vil du vite?"
+  },
+  "G1-743": {
+    "title": "Skriv på tastatur",
+    "instruction": "Finn tastene, og skriv ordene."
+  },
+  "G1-744": {
+    "title": "Fortelling eller faktatekst?",
+    "instruction": "Les to tekster. Hvilken er en fortelling?"
+  },
+  "G1-745": {
+    "title": "Les en faktatekst om et dyr",
+    "instruction": "Les teksten, og finn svaret."
+  },
+  "G1-746": {
+    "title": "Overskrift, bilde og bildetekst",
+    "instruction": "Finn overskriften, bildet og bildeteksten."
+  },
+  "G1-747": {
+    "title": "Lesetriks: lyd for lyd, les om igjen, se på bildet",
+    "instruction": "Finn ordet som er lest feil.",
+    "printTitle": "Lesetriks: lyd for lyd, les om igjen, se på bildet"
+  },
+  "G1-748": {
+    "title": "Skriv fakta om et dyr",
+    "instruction": "Hva er sant om dyret? Skriv to setninger."
+  },
+  "G1-749": {
+    "title": "Les en bildeoppskrift",
+    "instruction": "Følg bildene, og lag det sammen."
+  },
+  "G1-970": {
+    "title": "Skilt og lapper: skrift som sier noe",
+    "instruction": "Les skiltet. Hva betyr det?",
+    "printTitle": "Skilt og lapper: skrift som sier noe"
+  },
+  "G2-651": {
+    "title": "Fellesord: hva hører sammen?",
+    "instruction": "Finn bildet som ikke hører hjemme.",
+    "printTitle": "Fellesord: hva hører sammen?"
+  },
+  "G1-803": {
+    "title": "Jeg låner en bok på biblioteket",
+    "instruction": "Sett bildene i rekkefølge, og tegn boka di."
+  },
+  "G1-804": {
+    "title": "Vis boka på din egen måte",
+    "instruction": "Velg en måte, og vis noe som skjer.",
+    "printTitle": "Vis boka på din egen måte"
+  },
+  "G1-805": {
+    "title": "Høyr på ei forteljing på nynorsk",
+    "instruction": "Høyr på forteljinga. Kva er med i forteljinga?"
+  },
+  "G1-806": {
+    "title": "Katt, ball og hytte: to like bokstaver",
+    "instruction": "Finn de to like bokstavene i ordet.",
+    "printTitle": "Katt, ball og hytte: to like bokstaver"
   }
 }

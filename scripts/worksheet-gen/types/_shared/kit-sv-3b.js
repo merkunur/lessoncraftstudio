@@ -11,7 +11,7 @@
  *   ringGroup        a closed group of options in pills, in a row (ring the right one)
  *   plainRows        writing rows with one baseline only (handwriting on plain lines)
  *   drawn signs      a wheel (hjul), six faces (glad, arg, ledsen, rädd, förvånad, trött), the keys of a keyboard (skift,
- *                    mellanslag, retur, sudda, spara), a voice, an eye, a card with keywords
+ *                    mellanslag, retur, backsteg, spara), a voice, an eye, a card with keywords
  *   makeType         the type of a page family; s3bVerifyInPage the batch's own page check, run with the Batch K and SV-B
  *                    checks
  * Nothing here reads a picture or the cache while the module loads (pictures resolve at build time).
@@ -113,7 +113,7 @@ function faceSign(kind, px = 70) {
   if (!eyes[kind]) throw new Error('sv-3b: no face ' + kind);
   return S(px, `<circle cx="50" cy="50" r="44" fill="${fill}" ${ink}/>${eyes[kind]}${mouth[kind]}`, 'face-' + kind);
 }
-/** a key of a keyboard: skift (an arrow up), mellanslag (a long key), retur (an arrow down and left), sudda (an arrow
+/** a key of a keyboard: skift (an arrow up), mellanslag (a long key), retur (an arrow down and left), backsteg (an arrow
  * left with a cross), spara (a floppy disk) */
 function keySign(kind, h = 54) {
   const w = kind === 'mellanslag' ? h * 3 : kind === 'retur' || kind === 'skift' ? h * 1.6 : h;
@@ -121,7 +121,7 @@ function keySign(kind, h = 54) {
   let g = '';
   if (kind === 'skift') g = `<path d="M ${f1(cx)} ${f1(cy - 16)} L ${f1(cx + 14)} ${f1(cy)} L ${f1(cx + 6)} ${f1(cy)} L ${f1(cx + 6)} ${f1(cy + 14)} L ${f1(cx - 6)} ${f1(cy + 14)} L ${f1(cx - 6)} ${f1(cy)} L ${f1(cx - 14)} ${f1(cy)} Z" fill="none" stroke="${T.ink}" stroke-width="2.6" stroke-linejoin="round"/>`;
   else if (kind === 'retur') g = `<path d="M ${f1(cx + 16)} ${f1(cy - 14)} L ${f1(cx + 16)} ${f1(cy + 4)} L ${f1(cx - 12)} ${f1(cy + 4)}" fill="none" stroke="${T.ink}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M ${f1(cx - 4)} ${f1(cy - 4)} L ${f1(cx - 14)} ${f1(cy + 4)} L ${f1(cx - 4)} ${f1(cy + 12)}" fill="none" stroke="${T.ink}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>`;
-  else if (kind === 'sudda') g = `<path d="M ${f1(cx - 16)} ${f1(cy)} L ${f1(cx - 6)} ${f1(cy - 10)} L ${f1(cx + 16)} ${f1(cy - 10)} L ${f1(cx + 16)} ${f1(cy + 10)} L ${f1(cx - 6)} ${f1(cy + 10)} Z" fill="none" stroke="${T.ink}" stroke-width="2.6" stroke-linejoin="round"/><path d="M ${f1(cx)} ${f1(cy - 4)} L ${f1(cx + 8)} ${f1(cy + 4)} M ${f1(cx + 8)} ${f1(cy - 4)} L ${f1(cx)} ${f1(cy + 4)}" stroke="${T.ink}" stroke-width="2.6" stroke-linecap="round"/>`;
+  else if (kind === 'backsteg') g = `<path d="M ${f1(cx - 16)} ${f1(cy)} L ${f1(cx - 6)} ${f1(cy - 10)} L ${f1(cx + 16)} ${f1(cy - 10)} L ${f1(cx + 16)} ${f1(cy + 10)} L ${f1(cx - 6)} ${f1(cy + 10)} Z" fill="none" stroke="${T.ink}" stroke-width="2.6" stroke-linejoin="round"/><path d="M ${f1(cx)} ${f1(cy - 4)} L ${f1(cx + 8)} ${f1(cy + 4)} M ${f1(cx + 8)} ${f1(cy - 4)} L ${f1(cx)} ${f1(cy + 4)}" stroke="${T.ink}" stroke-width="2.6" stroke-linecap="round"/>`;
   else if (kind === 'spara') g = `<rect x="${f1(cx - 15)}" y="${f1(cy - 15)}" width="30" height="30" rx="3" fill="${C.codeBlue}" stroke="${T.ink}" stroke-width="2.4"/><rect x="${f1(cx - 9)}" y="${f1(cy - 15)}" width="18" height="10" fill="#FFFFFF" stroke="${T.ink}" stroke-width="2"/><rect x="${f1(cx - 10)}" y="${f1(cy + 3)}" width="20" height="12" fill="#FFFFFF" stroke="${T.ink}" stroke-width="2"/>`;
   else if (kind !== 'mellanslag') throw new Error('sv-3b: no key ' + kind);
   return `<div class="s3b-key" data-dk-box data-s3b-key="${kind}" style="width:${f1(w)}px;height:${h}px;line-height:0">${svg(w - 5, h - 5, `<g transform="translate(-2.5 -2.5)">${g}</g>`)}</div>`;

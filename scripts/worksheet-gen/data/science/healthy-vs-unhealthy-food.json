@@ -11,7 +11,7 @@
         "it": "Sano",
         "pt": "Saudável",
         "nl": "Gezond",
-        "sv": "Nyttigt",
+        "sv": "Mat vi äter ofta",
         "da": "Sund",
         "no": "Sunn",
         "fi": "Terveellinen"
@@ -27,7 +27,7 @@
         "it": "Poco sano",
         "pt": "Não saudável",
         "nl": "Ongezond",
-        "sv": "Onyttigt",
+        "sv": "Mat till fest",
         "da": "Usund",
         "no": "Usunn",
         "fi": "Epäterveellinen"
@@ -63,7 +63,8 @@
     {
       "theme": "At the Supermarket",
       "noun": "water",
-      "bin": "healthy"
+      "bin": "healthy",
+      "picFor": { "sv": ["kitchen tools", "pitcher"] }
     },
     {
       "theme": "fruits",

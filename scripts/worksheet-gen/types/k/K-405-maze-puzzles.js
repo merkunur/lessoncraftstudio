@@ -275,9 +275,9 @@ module.exports = {
     // denser jungle left the toucan no room; one refusal failed the whole page)
     const key = !!(ctx && ctx.answerKey);
     let sc, m, out, lastMissing = [];
-    for (let a = 0; a < 12; a++) {
+    for (let a = 0; a < 24; a++) {   // (mazes 13-24: the pass that may move or shrink a drawing, lib/hm-scene.js relax)
       ({ sc, m } = mazeFor(scene, rng, 12, locale));
-      out = sc.maze.gen === 'strands' ? composeStrands(sc, m, { key, screen: !!(ctx && ctx.interactive) }) : sc.maze.gen === 'hex' ? composeHex(sc, m, { key }) : composeScene(sc, m, { key, rnd: rng.next, screen: !!(ctx && ctx.interactive) });
+      out = sc.maze.gen === 'strands' ? composeStrands(sc, m, { key, screen: !!(ctx && ctx.interactive) }) : sc.maze.gen === 'hex' ? composeHex(sc, m, { key }) : composeScene(sc, m, { key, rnd: rng.next, screen: !!(ctx && ctx.interactive), relax: a >= 12 });
       if (!out.missing.length) break;
       lastMissing = out.missing;
     }

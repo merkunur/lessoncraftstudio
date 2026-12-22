@@ -188,14 +188,19 @@ function guard(spec, ids, opts) {
     // one redraw: every shared pool refuses askPics (and, withExtra, the family's own list; with clash, the look-alikes)
     const printCtx = { answerKey: false, interactive: false, screen: false, keyFill: false, slotsOut: null };
     // (cx: the build's own ctx, or for a teacher's swap the unedited page's — the same slotsOut object either way)
-    const tryWith = (cx, withExtra, asPrint) => {
+    const tryWith0 = (cx, withExtra, asPrint, clashNow) => {
       if (!asPrint && before) for (const k of Object.keys(ctx.slotsOut)) if (!before.has(k)) delete ctx.slotsOut[k];
-      B2.askOff(loc, true, withExtra ? extra : null, clashOn);
+      B2.askOff(loc, true, withExtra ? extra : null, clashNow);
       let r2;
       const c2 = { ...cx, ...(seed ? { rng: makeRng(seed + '|ask') } : {}), ...(asPrint ? printCtx : {}) };
       try { r2 = build0.call(this, params, c2); } catch (e) { B2.askOff(loc, false); throw e; }
       const off = (x) => { B2.askOff(loc, false); return x; };
       return r2 && typeof r2.then === 'function' ? r2.then(off, (e) => { B2.askOff(loc, false); throw e; }) : off(r2);
+    };
+    // (2026-12-22, the Swedish defect batch) the redraw drops EVERY picture that has a look-alike in its theme; a Swedish page that
+    // then runs short of words is drawn once more with them, and done() still refuses it when two look-alikes meet on the page
+    const tryWith = (cx, withExtra, asPrint) => {
+      try { return tryWith0(cx, withExtra, asPrint, clashOn); } catch (e) { if (loc !== 'sv' || !clashOn) throw e; return tryWith0(cx, withExtra, asPrint, false); }
     };
     const tryOnce = (withExtra, asPrint) => tryWith(ctx, withExtra, asPrint);
     const done = (x) => {

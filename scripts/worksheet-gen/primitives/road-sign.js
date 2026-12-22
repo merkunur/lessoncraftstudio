@@ -143,14 +143,17 @@ function glyphUnits(glyph, ink) {
 }
 
 /* ---------------------------------------------------------------- the sign */
-function roadSign({ shape, rim = null, field = 'white', glyph = 'none', slash = false, text = '', s = 76, post = null, role = '' } = {}) {
+/** official (sv): the code of the authority's own drawing (road-sign-sv.js). That drawing is what the child sees; the generic
+ *  parts stay in the markup, invisible, because the page checks read shape, field and glyph from them. */
+function roadSign({ shape, rim = null, field = 'white', glyph = 'none', slash = false, text = '', s = 76, post = null, role = '', official = null } = {}) {
   if (!SHAPES.includes(shape)) throw new Error(`road-sign: shape "${shape}" is not one of ${SHAPES.join(' | ')}`);
   if (!GLYPHS.includes(glyph)) throw new Error(`road-sign: glyph "${glyph}" is not in the closed set (${GLYPHS.join(' | ')})`);
   if (!FIELDS[field]) throw new Error(`road-sign: field "${field}" is not one of ${Object.keys(FIELDS).join(' | ')}`);
   if (text && glyph !== 'text' && !(shape === 'circle' && field === 'red')) throw new Error(`road-sign: text "${text}" on glyph "${glyph}" (text only on glyph:'text')`);
   if (!(s > 0)) throw new Error(`road-sign: s ${s}`);
   const P = [];
-  const H = shapeHeight(shape, s);
+  const art = official ? require('./road-sign-sv.js').svSign(official) : null;
+  const H = art ? s * art.h / 1000 : shapeHeight(shape, s);
   const edge = { stroke: T.ink, 'stroke-width': 1.5, 'stroke-linejoin': 'round' };
   let glyphBox = null, glyphInk = T.ink;           // {x, y, size} px
   const texts = [];                                  // {x, y, size, str, fill}
@@ -248,6 +251,10 @@ function roadSign({ shape, rim = null, field = 'white', glyph = 'none', slash = 
   for (const t of texts) {
     if (t.size < TEXT_FLOOR) throw new Error(`road-sign: text "${t.str}" at s ${s} would print ${t.size.toFixed(1)} px < ${TEXT_FLOOR} (drop the role from this page)`);
     P.push(`<text x="${fmt(t.x)}" y="${fmt(t.y)}" font-family="'Baloo 2'" font-weight="700" font-size="${fmt(t.size)}" fill="${t.fill}" text-anchor="middle" dominant-baseline="central" data-lcs-sign-part="text" data-lcs-fit="${fmt(shape === 'octagon' ? 0.64 * s : shape === 'triDown' ? 0.62 * s : 0.62 * s)}">${esc(t.str)}</text>`);
+  }
+  if (art) {
+    const generic = P.splice(0).join('');
+    P.push(`<g visibility="hidden">${generic}</g><g data-lcs-sign-official="${official}" transform="scale(${fmt(s) / 1000})">${art.inner}</g>`);
   }
   const signH = H;
   let W = s, HH = signH;

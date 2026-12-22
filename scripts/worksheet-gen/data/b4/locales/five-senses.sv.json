@@ -30,7 +30,7 @@
     },
     "G1-357": {
       "title": "Våra sinnen: sortera efter sinne",
-      "instruction": "Titta på varje bild och dra ett streck från dess punkt till lådan för det sinne du använder."
+      "instruction": "Titta på varje bild. Dra ett streck från punkten vid bilden till rutan för det sinne du använder."
     },
     "G1-358": {
       "title": "Våra sinnen: vilket sinne använder du?",
@@ -42,7 +42,7 @@
     },
     "G1-360": {
       "title": "Sinnesorganen: skriv ordet för sinnet",
-      "instruction": "Skriv varje ord från ordlistan på linjen bredvid den kroppsdel som gör det."
+      "instruction": "Vad gör vi med kroppsdelen? Skriv rätt ord ur listan på linjen."
     },
     "G1-361": {
       "title": "Våra sinnen: jag hör ...",

@@ -72,7 +72,7 @@
 const SETS = {
   distinct: {
     pets: ['dog', 'cat', 'rabbit', 'fish', 'parrot', 'frog', 'hamster', 'turtle', 'mouse'],
-    fruits: ['apple', 'banana', 'pear', 'strawberry', 'lemon', 'watermelon', 'pineapple', 'cherry', 'kiwi'],
+    fruits: ['apple', 'banana', 'pear', 'strawberry', 'lemon', 'watermelon', 'pineapple', 'kiwi'],
     toys: ['ball', 'doll', 'kite', 'robot', 'train', 'dinosaur', 'rocket', 'blocks', 'dice'],
     vehicles: ['bus', 'car', 'train', 'boat', 'airplane', 'tractor', 'helicopter', 'motorcycle', 'bicycle', 'rocket', 'submarine'],
     'farm animals': ['cow', 'pig', 'sheep', 'horse', 'duck', 'goat', 'rabbit', 'turkey', 'rooster', 'bee', 'chicken'],

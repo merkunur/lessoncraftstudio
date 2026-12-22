@@ -754,6 +754,234 @@
     }
    ],
    "why": "A town council meeting is acted out: elected people decide for the town."
+  },
+  "1:ice-on-the-lake": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child learns when and where ice is dangerous, that one never goes out alone, and what to do when somebody falls in."
+  },
+  "1:safe-in-the-gym": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds what is dangerous in a drawn gym and says what one does to keep oneself and others safe."
+  },
+  "1:everyone-can": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tests ideas about what girls and boys can do, gives fair answers and rewrites sentences so that they hold for everyone."
+  },
+  "2:golden-rule": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE1.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads the same rule from three religions and from people without religion, finds what is alike and uses it in situations of the school day."
+  },
+  "2:when-someone-has-died": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a calm text about a grandfather who has died, talks about the many ways grief can feel and about how to remember someone, and writes what one can say to a friend."
+  },
+  "3:taxes-pay-together": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EMC.CE2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what is paid with taxes and what one buys oneself, reads how a town shares 100 crowns, and shares a sum between four common needs with a reason."
+  },
+  "2:water-skills": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads and orders the steps of getting used to water, names front and back position and sorts what is safe and unsafe at the pool."
+  },
+  "2:how-did-it-feel": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses words for how dancing, ball games, balancing, swimming and a walk in the forest felt, tells a friend and listens to the friend’s answer."
+  },
+  "1:caring-for-places": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "finds what people changed in the yard and decides how the class looks after it"
+  },
+  "1:pet-care": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells what a pet needs and how often and keeps a care plan for a week"
+  },
+  "1:dog-cat-body-language": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "reads what a dog or a cat shows and chooses how to behave safely with it"
+  },
+  "1:mushrooms-look-never-taste": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "names the parts of a mushroom and keeps to looking without tasting"
+  },
+  "1:common-food-allergies": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "names common food allergies and does not share food with a friend who has one"
+  },
+  "2:save-water-energy": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "tells what needs electricity or water at home and how to use less"
+  },
+  "2:sun-heat-cold": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "chooses what protects one from sun, heat and great cold"
+  },
+  "2:meadow-plants": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "names the plants of the wayside and those one must not touch or eat"
+  },
+  "2:clean-air": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "sorts what makes the air dirty from what keeps it clean"
+  },
+  "3:electricity-safety": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "finds the dangers of electricity at home and the rule against each"
+  },
+  "3:media-safety": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "decides what one does not give away online and what to do when something feels wrong"
+  },
+  "3:water-pollution": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "sorts what may go down the drain and follows the way of waste water"
+  },
+  "3:weigh-food-waste": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "weighs the food waste of a week, draws the bars and proposes how to waste less"
+  },
+  "3:class-environment-plan": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "decides with the class what each does for the environment and follows it up"
+  },
+  "3:what-our-place-remembers": {
+   "rows": [
+    {
+     "id": "EMC.CE1.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "finds the monument, the plaque and the street names of the place and tells what they recall"
+  },
+  "3:news-five-questions": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "reads a piece of news, answers who, what, where, when and why and writes one"
   }
  }
 }

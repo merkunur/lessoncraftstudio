@@ -2,11 +2,11 @@
  * skriva-sv-3b.js — the writing pages of Batch SV-3b (Daily Teaching System Stage F-3, 2026-12-09), Swedish årskurs 3,
  * unit Texter för olika mottagare. One mode each:
  *   G3-779 brev       a letter or an invitation with its marked places (datum, hälsning, innehåll, avslutning, namn) and
- *                     three receivers (kompisen, mormor, rektorn). 1: an invitation with given rows (Vad? När? Var?), 2: a
+ *                     three receivers (kompisen, mormor and a neighbour; for the class party the headteacher). 1: an invitation with given rows (Vad? När? Var?), 2: a
  *                     letter with sentence starters, 3: one invitation to two different receivers
  *   G3-780 recension  a book review (titel, författare, framsidan, Boken handlar om, Jag tyckte, Jag tipsar, stars).
  *                     1: sentence starters, 2: the headings only, 3: compared with another book by the same author
- *   G3-781 dator      writing on a computer: the keys (skift, mellanslag, retur, sudda, spara) and a checklist. 1: three
+ *   G3-781 dator      writing on a computer: the keys (skift, mellanslag, retur, backsteg, spara) and a checklist. 1: three
  *                     sentences to copy, 2: a text with errors to copy and correct, 3: an own text and a sentence moved
  *   G3-782 handstil   a short poem to copy as a fair copy and a self-assessment. 1: lines with guide lines, 2: plain lines,
  *                     3: the child's own revised story on plain lines
@@ -22,8 +22,7 @@ const K = require('./kit-sv-3b.js');
 const { B, hw, tickTable, SVA, W, T, C, esc, f1, label, readLine, writeRows, tickBox, tickLabel, art, head, soft, facit, vpick, gapBox, pic, picBox, ringGroup, svg, drawBox, labelRow, starterRow, plainRows } = K;
 
 /* ================================================================ G3-779 Brev eller inbjudan */
-const RECEIVERS = ['kompisen', 'mormor', 'rektorn'];
-const receiverCards = () => soft(`<div style="display:flex;align-items:center;justify-content:space-around;width:100%">${label('Mottagare:', 15, { color: T.teal })}${RECEIVERS.map((r) => `<div style="display:flex;align-items:center;gap:6px">${tickBox(26)}${readLine(r, 18)}</div>`).join('')}</div>`, 'flex-shrink:0;padding:6px 12px');
+const receiverCards = (to) => soft(`<div style="display:flex;align-items:center;justify-content:space-around;width:100%">${label('Mottagare:', 15, { color: T.teal })}${to.map((r) => `<div style="display:flex;align-items:center;gap:6px">${tickBox(26)}${readLine(r, 18)}</div>`).join('')}</div>`, 'flex-shrink:0;padding:6px 12px');
 const hints = () => `<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">${label('Börja med:', 14, { color: T.teal })}${['Hej', 'Kära'].map((h) => K.pill(h, 16)).join('')}${label('Sluta med:', 14, { color: T.teal })}${['Hälsningar', 'Många kramar'].map((h) => K.pill(h, 16)).join('')}</div>`;
 function invitation(w, rowsTo, given) {
   const r = (t, ww) => labelRow(t, ww, 14, 46);
@@ -36,16 +35,16 @@ function brev(level, rng, c) {
   if (level === 1) {
     body = `<div style="display:flex;flex-direction:column;gap:6px;width:${W}px;flex:1 1 auto">${label(`Skriv en inbjudan till ${L.what === 'kalas' ? 'ditt kalas' : L.what}. Välj en mottagare.`, 15, { color: T.teal })}${invitation(W, 0, true)}</div>`;
   } else if (level === 2) {
-    const starters = vpick([false, true], c) ? ['Hej', 'Hur har du det?', 'I skolan har vi', 'Snart ska jag', 'Många kramar'] : ['Hej', 'Hur mår du?', 'Jag vill berätta att', 'Det roligaste just nu är', 'Kram'];
-    body = `<div class="s3a-soft" data-dk-box data-s3b-letter="brev" style="width:${W}px;padding:6px 12px;display:flex;flex-direction:column;align-items:flex-start;gap:1px;background:#FFFFFF;flex:1 1 auto;justify-content:space-around">${head(vpick([false, true], c) ? 'Brev till en kompis som har flyttat' : 'Brev till mormor', 18)}${labelRow('Datum:', 300, 14, 46)}${starters.map((s, i) => starterRow(s, W - 30, 46, 18) + (i === 2 || i === 3 ? writeRows(1, W - 30, 46) : '')).join('')}${labelRow('Namn:', 300, 14, 46)}</div>`;
+    const starters = vpick([false, true], c) ? ['Hur har du det?', 'I skolan har vi', 'Snart ska jag'] : ['Hur mår du?', 'Jag vill berätta att', 'Det roligaste just nu är'];
+    body = `<div class="s3a-soft" data-dk-box data-s3b-letter="brev" style="width:${W}px;padding:6px 12px;display:flex;flex-direction:column;align-items:flex-start;gap:1px;background:#FFFFFF;flex:1 1 auto;justify-content:space-around">${head(vpick([false, true], c) ? 'Brev till en kompis som har flyttat' : 'Brev till mormor', 18)}${labelRow('Datum:', 300, 14, 46)}${labelRow('Börja med:', 380, 14, 46)}${starters.map((s, i) => starterRow(s, W - 30, 46, 18) + (i > 0 ? writeRows(1, W - 30, 46) : '')).join('')}${labelRow('Sluta med:', 380, 14, 46)}${labelRow('Namn:', 300, 14, 46)}</div>`;
   } else {
     const two = vpick([false, true], c) ? ['mormor', 'rektorn'] : ['kompisen', 'rektorn'];
     body = `${label('Bjud in till klassens vårfest.', 16, { color: T.teal })}<div style="display:flex;justify-content:space-between;width:${W}px;flex:1 1 auto">${two.map((rc) => `<div style="display:flex;flex-direction:column;align-items:flex-start;gap:4px;width:332px"><div style="display:flex;align-items:center;gap:6px">${label('Till', 15, { color: T.teal })}${readLine(rc, 18)}</div>${invitation(332, 0, false)}</div>`).join('')}</div>${label('Samma inbjudan till två mottagare: välj olika hälsning, avslutning och ord.', 14, { color: T.teal })}`;
   }
   return {
-    html: (level === 1 ? receiverCards() : '') + soft(hints(), 'flex-shrink:0;padding:5px 12px') + body,
-    teach: [{ b: 'Så gör ni:', t: 'prata om hur man skriver till en kompis, till mormor och till rektorn. Till en kompis kan man skriva Hej och Många kramar, till rektorn Hej och Hälsningar. En inbjudan berättar vad, när och var.' }],
-    meta: { words: RECEIVERS.concat(L.what) },
+    html: (level === 1 ? receiverCards(L.to) : '') + soft(hints(), 'flex-shrink:0;padding:5px 12px') + body,
+    teach: [{ b: 'Så gör ni:', t: level === 2 ? 'prata om hur ett brev börjar och slutar. Barnen väljer hälsning och avslutning i rutan och skriver dem på linjerna. Till mormor passar Kära mormor och Många kramar.' : level === 1 && L.to.includes('grannen') ? 'prata om hur man skriver till en kompis, till mormor och till en granne. Till mormor kan man skriva Kära mormor och Många kramar, till grannen Hej och Hälsningar. En inbjudan berättar vad, när och var.' : 'prata om hur man skriver till en kompis, till mormor och till rektorn. Till en kompis kan man skriva Hej och Många kramar, till rektorn Hej och Hälsningar. En inbjudan berättar vad, när och var.' }],
+    meta: { words: L.to.concat(L.what) },
   };
 }
 
@@ -68,7 +67,7 @@ function recension(level, rng, c) {
 }
 
 /* ================================================================ G3-781 Skriva och redigera på dator */
-const KEYS = [['skift', 'gör en stor bokstav'], ['mellanslag', 'gör mellanrum mellan orden'], ['retur', 'gör en ny rad'], ['sudda', 'tar bort en bokstav'], ['spara', 'sparar texten']];
+const KEYS = [['skift', 'gör en stor bokstav'], ['mellanslag', 'gör mellanrum mellan orden'], ['retur', 'gör en ny rad'], ['backsteg', 'tar bort en bokstav'], ['spara', 'sparar texten']];
 function dator(level, rng, c) {
   const d = vpick(B.DATOR, c);
   const keys = soft(`${head('Tangenter och knappar', 16)}<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 10px;width:100%">${KEYS.map(([k, t]) => `<div data-s3b-keyrow="${k}" style="display:flex;align-items:center;gap:8px;width:${k === 'mellanslag' ? 640 : 310}px">${K.keySign(k, 46)}<div style="display:flex;flex-direction:column;align-items:flex-start;gap:0">${readLine(k, 17)}${label(t, 14)}</div></div>`).join('')}</div>`, 'flex-shrink:0;align-items:flex-start;gap:4px;padding:6px 12px');

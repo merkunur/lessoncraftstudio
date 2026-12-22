@@ -66,8 +66,145 @@
     "saucepan": "en kastrull är ingen metallförpackning; den lämnas till metallskrot på återvinningscentralen",
     "bolt": "en skruv är löst metallskrot, inte en metallförpackning; den lämnas på återvinningscentralen",
     "nut": "en mutter är löst metallskrot, inte en metallförpackning; den lämnas på återvinningscentralen",
-    "water": "pantflaska: en PET-flaska med pant lämnas tillbaka i butikens pantautomat, den läggs inte i plastförpackningar"
+    "water": "pantflaska: en PET-flaska med pant lämnas tillbaka i butikens pantautomat, den läggs inte i plastförpackningar",
+    "envelope": "kuvert är restavfall (limmet stör återvinningen), inte papper: sopor.nu",
+    "letter": "brevet sitter i ett kuvert, och kuvert är restavfall: sopor.nu",
+    "notebook": "boken på bilden är inbunden; inbundna böcker sorteras inte som papper",
+    "paper": "det vita blocket på en skrivplatta: läses inte som ett papper",
+    "package": "ett paket med snöre och frimärke är på väg till någon, det är inte tomt",
+    "honey": "bilden visar en vaxkaka med honung, ingen glasburk",
+    "jam": "burken på bilden är full av sylt; allt på bladet är tomt",
+    "cereal": "paketet på bilden är fullt av flingor; allt på bladet är tomt",
+    "glue": "limflaskan har korken av ett annat material och ser full ut",
+    "can": "burken på bilden är stängd; den tomma, öppna konservburken används i stället"
   },
+  "extraItemsOn": [
+    "K-357",
+    "K-366"
+  ],
+  "extraItems": [
+    {
+      "id": "tidning",
+      "theme": "recycling-art-sv",
+      "noun": "tidning",
+      "vocabKey": "own:tidning",
+      "material": "paper",
+      "packaging": false,
+      "family": "sv-tidning",
+      "picOpened": true,
+      "note": "en dagstidning"
+    },
+    {
+      "id": "ritpapper",
+      "theme": "recycling-art-sv",
+      "noun": "ritpapper",
+      "vocabKey": "own:ritpapper",
+      "material": "paper",
+      "packaging": false,
+      "family": "sv-ritpapper",
+      "picOpened": true,
+      "note": "en barnteckning på ett löst papper"
+    },
+    {
+      "id": "aggkartong",
+      "theme": "recycling-art-sv",
+      "noun": "aggkartong",
+      "vocabKey": "own:aggkartong",
+      "material": "cardboard",
+      "packaging": true,
+      "family": "sv-aggkartong",
+      "picOpened": true,
+      "note": "en äggkartong av papper"
+    },
+    {
+      "id": "mjolkkartong",
+      "theme": "recycling-art-sv",
+      "noun": "mjolkkartong",
+      "vocabKey": "own:mjolkkartong",
+      "material": "cardboard",
+      "packaging": true,
+      "family": "sv-mjolkkartong",
+      "picOpened": true,
+      "note": "en tom mjölkkartong"
+    },
+    {
+      "id": "toarulle",
+      "theme": "recycling-art-sv",
+      "noun": "toarulle",
+      "vocabKey": "own:toarulle",
+      "material": "cardboard",
+      "packaging": true,
+      "family": "sv-toarulle",
+      "picOpened": true,
+      "note": "en tom toalettrulle"
+    },
+    {
+      "id": "glasburk",
+      "theme": "recycling-art-sv",
+      "noun": "glasburk",
+      "vocabKey": "own:glasburk",
+      "material": "glass",
+      "packaging": true,
+      "family": "sv-glasburk",
+      "picOpened": true,
+      "note": "en tom glasburk"
+    },
+    {
+      "id": "glasflaska",
+      "theme": "recycling-art-sv",
+      "noun": "glasflaska",
+      "vocabKey": "own:glasflaska",
+      "material": "glass",
+      "packaging": true,
+      "family": "sv-glasflaska",
+      "picOpened": true,
+      "note": "en tom glasflaska"
+    },
+    {
+      "id": "yoghurtburk",
+      "theme": "recycling-art-sv",
+      "noun": "yoghurtburk",
+      "vocabKey": "own:yoghurtburk",
+      "material": "plastic",
+      "packaging": true,
+      "family": "sv-yoghurtburk",
+      "picOpened": true,
+      "note": "en tom yoghurtburk"
+    },
+    {
+      "id": "plastpase",
+      "theme": "recycling-art-sv",
+      "noun": "plastpase",
+      "vocabKey": "own:plastpase",
+      "material": "plastic",
+      "packaging": true,
+      "family": "sv-plastpase",
+      "picOpened": true,
+      "note": "en plastpåse"
+    },
+    {
+      "id": "konservburk",
+      "theme": "recycling-art-sv",
+      "noun": "konservburk",
+      "vocabKey": "own:konservburk",
+      "material": "metal",
+      "packaging": true,
+      "family": "sv-konservburk",
+      "picOpened": true,
+      "note": "en tom, öppnad konservburk"
+    },
+    {
+      "id": "folieform",
+      "theme": "recycling-art-sv",
+      "noun": "folieform",
+      "vocabKey": "own:folieform",
+      "material": "metal",
+      "packaging": true,
+      "family": "sv-folieform",
+      "picOpened": true,
+      "note": "en tom folieform"
+    }
+  ],
   "materialWords": {
     "paper": "papper",
     "cardboard": "kartong",
@@ -85,11 +222,11 @@
   "strings": {
     "K-357": {
       "title": "Källsortering",
-      "instruction": "Allt är tomt eller slut. Dra ett streck från varje sak till tunnan där den hör hemma."
+      "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Dra ett streck från varje sak till rätt tunna. Tunnorna kan se annorlunda ut där ni bor."
     },
     "K-366": {
       "title": "Källsortering: vilken tunna?",
-      "instruction": "Titta på varje sak och ringa in tunnan där den hör hemma när den är tom eller slut."
+      "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Ringa in rätt tunna. Tunnorna kan se annorlunda ut där ni bor."
     },
     "G1-364": {
       "title": "Källsortering: vad är det gjort av?",

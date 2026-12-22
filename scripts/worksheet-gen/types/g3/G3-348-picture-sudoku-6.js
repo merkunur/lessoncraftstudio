@@ -3,7 +3,8 @@
  * same brute-force counter as the 4×4 (generalized).
  */
 'use strict';
-const { labelSafeNouns, fileUri } = require('../../image-cache/resolve.js');
+const { labelSafeNouns, fileUri: libUri } = require('../../image-cache/resolve.js');
+const COLOUR_THINGS = [['fruits', 'strawberry'], ['fruits', 'banana'], ['spring', 'leaf'], ['clothing', 'jeans'], ['vegetables', 'carrot'], ['farm animals', 'pig'], ['forest creatures', 'bear'], ['vegetables', 'eggplant']].map(([theme, noun]) => ({ theme, noun, vocabKey: noun }));
 const slot = require('../../lib/slot.js');
 
 const N = 6, BR = 2, BC = 3;   // 6x6 grid, boxes 2 rows × 3 cols
@@ -77,11 +78,15 @@ module.exports = {
     en: { title: 'Big Picture Sudoku', instruction: 'Every row, column, and box needs all six pictures — fill the empty cells.' },
   },
 
-  build({ theme, difficulty }, ctx) {
+  build({ theme, difficulty, locale }, ctx) {
     const d = this.difficulty[difficulty];
     const rng = ctx.rng;
     // tap-to-edit (lib/slot.js): a teacher may swap a picture of the puzzle — its legend tile is the tap target
-    const nouns = slot.pictures(ctx, rng.sample(labelSafeNouns(theme), 6), labelSafeNouns(theme), theme);
+    // sv, 2026-12-22 (native review): the colour theme is one drop in many colours, so the puzzle could not be solved on a grey
+    // print; Swedish shows one thing per colour, each with its own shape (the other languages follow with their own batch)
+    const things = String(locale || '').startsWith('sv') && theme === 'colors' ? COLOUR_THINGS : null;
+    const fileUri = (t, n) => libUri((things && (things.find((x) => x.noun === n) || {}).theme) || t, n);
+    const nouns = things ? rng.sample(things, 6) : slot.pictures(ctx, rng.sample(labelSafeNouns(theme), 6), labelSafeNouns(theme), theme);
     const solution = buildSolution(rng);
     const grid = solution.slice();
     let remaining = N * N;

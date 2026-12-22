@@ -3235,9 +3235,21 @@
     {
      "id": "JK.P.SEO.10.3",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.13.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.13.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.9.2",
+     "rel": "prepares"
     }
    ],
-   "why": "The child chooses a corner, says its choice and tells afterwards how it went."
+   "why": "The child chooses a corner, says its choice and tells afterwards how it went. Chooses on the board what to do, does it and tells whether the plan worked."
   },
   "K:put-materials-back": {
    "rows": [
@@ -3337,9 +3349,29 @@
     {
      "id": "JK.P.OJW.1.3",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.10.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.10.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.8.4",
+     "rel": "prepares"
     }
    ],
-   "why": "Children see that two people feel differently and choose what helps with a big feeling."
+   "why": "Children see that two people feel differently and choose what helps with a big feeling. Tells how two children feel about the same moment and why, and chooses what helps with a big feeling."
   },
   "K:my-day": {
    "rows": [
@@ -3406,9 +3438,21 @@
     {
      "id": "JK.P.SEO.10.4",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.9.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.14.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.14.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The child tries again, tries another way or says that it needs help."
+   "why": "The child tries again, tries another way or says that it needs help. Says \"not yet\", tries again or another way and tells of something hard it kept at."
   },
   "K:say-it-right": {
    "rows": [
@@ -3419,9 +3463,17 @@
     {
      "id": "JK.P.TAAL.2.3",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.5.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Forms such as one and more, today and yesterday are formed aloud."
+   "why": "Forms such as one and more, today and yesterday are formed aloud. Says the right form aloud: one egg, two eggs; today and yesterday."
   },
   "K:class-thank-you-note": {
    "rows": [
@@ -3474,9 +3526,21 @@
     {
      "id": "JK.P.TAAL.7.2",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.10.5",
+     "rel": "prepares"
     }
    ],
-   "why": "The first sound of a picture word is heard and written with its letter."
+   "why": "The first sound of a picture word is heard and written with its letter. Hears the first sound of a picture word and writes that letter as a label, also on its own drawing."
   },
   "K:digital-tools-safely": {
    "rows": [
@@ -3530,9 +3594,25 @@
     {
      "id": "JK.P.TAAL.8.7",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.10.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.10.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.10.5",
+     "rel": "prepares"
     }
    ],
-   "why": "Children scribble or write a card, a list or a sign and tell what it says."
+   "why": "Children scribble or write a card, a list or a sign and tell what it says. Writes a card, sign or list in marks or letters for a real reason and tells what it says."
   },
   "K:solve-a-toy-problem": {
    "rows": [
@@ -3547,9 +3627,21 @@
     {
      "id": "JK.P.SEO.6.6",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.5.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Two children want one toy and find a fair way together."
+   "why": "Two children want one toy and find a fair way together. Finds a fair way when two children want the same thing and acts it out."
   },
   "K:two-words-make-one": {
    "rows": [
@@ -3620,9 +3712,21 @@
     {
      "id": "JK.P.TAAL.1.4",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.1.4",
+     "rel": "prepares"
     }
    ],
-   "why": "New words from the read-aloud are understood, then used in a sentence and in play."
+   "why": "New words from the read-aloud are understood, then used in a sentence and in play. Learns new words from the book of the week, finds their pictures and uses them in a sentence and in play."
   },
   "K:we-found-out": {
    "rows": [
@@ -3633,9 +3737,17 @@
     {
      "id": "JK.P.TAAL.4.4",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.9.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.13.1",
+     "rel": "prepares"
     }
    ],
-   "why": "An answer is looked up in a book, on a tablet or with a person: different kinds of sources."
+   "why": "An answer is looked up in a book, on a tablet or with a person: different kinds of sources. Looks up the answer to a question with the teacher, draws what it found and tells the class."
   },
   "K:push-the-sounds": {
    "rows": [
@@ -4411,9 +4523,17 @@
     {
      "id": "JK.P.REK.10.2",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.18.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.13.4",
+     "rel": "teaches"
     }
    ],
-   "why": "The steps of baking are put in order: how our food is made."
+   "why": "The steps of baking are put in order: how our food is made. Puts the steps of baking in order and says why only a grown-up opens the oven."
   },
   "P:advent-wreath-count": {
    "rows": [
@@ -4459,9 +4579,13 @@
     {
      "id": "JK.P.SEO.10.5",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.9.5",
+     "rel": "teaches"
     }
    ],
-   "why": "Clothes are chosen for the cold and put on in the order that works."
+   "why": "Clothes are chosen for the cold and put on in the order that works. Puts clothes on in the order that works and dresses itself."
   },
   "P:pictures-of-the-great": {
    "rows": [
@@ -4503,9 +4627,17 @@
     {
      "id": "JK.P.OJW.2.3",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.1.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Children see that people eat in different ways and that every way is good."
+   "why": "Children see that people eat in different ways and that every way is good. Sees that people eat with spoon, chopsticks or fingers and that each way is right."
   },
   "P:fire-brigade-kit": {
    "rows": [
@@ -4559,6 +4691,555 @@
     }
    ],
    "why": "Children look for and name many plants, animals and mushrooms in the wood."
+  },
+  "K:move-and-count": {
+   "rows": [
+    {
+     "id": "JK.K.REK.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child throws a die, does that many jumps or claps while counting aloud, and adds the dots of two dice."
+  },
+  "K:whole-and-half": {
+   "rows": [
+    {
+     "id": "JK.K.REK.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds and colours one of two equal halves of a shape or a thing and shares a small number of things equally between two."
+  },
+  "K:teach-a-game": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the steps of a game in order, explains the game and its rules to others and plays it with them."
+  },
+  "K:sky-objects": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.11.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the sun, the earth, the moon and the stars and draws the sky by day and by night."
+  },
+  "K:moon-watch": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.11.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child looks at the moon on several evenings, draws its lit part with the date and finds when it was roundest."
+  },
+  "K:slippery-or-rough": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.23.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.22.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child guesses, tests and compares how a block slides on smooth and on rough surfaces and meets the word friction."
+  },
+  "K:our-place-long-ago": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.21.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares a picture of the same square long ago and now, finds what is new and what remains, and looks for something old in its own place."
+  },
+  "K:things-for-everyone": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone."
+  },
+  "K:sami-national-day": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.9.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child meets the Sami national day on 6 February, the Sami flag with its ring of sun and moon, and a greeting in a Sami language."
+  },
+  "K:move-in-all-weathers": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.11.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child runs, jumps and balances outdoors in different weather, feels its heart beat and says what made it warm."
+  },
+  "K:lost-in-the-forest": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.14.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child learns to stay by a tree, to be seen and heard when lost in the forest, chooses what to take along and practises it outdoors."
+  },
+  "K:invent-a-game": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children invent a game from a place, a thing, a movement and one rule, try it and teach it to another group."
+  },
+  "K:sound-story": {
+   "rows": [
+    {
+     "id": "JK.K.KO.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.KO.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children play a story with body sounds, voice and instruments, loud and soft, fast and slow."
+  },
+  "K:film-storyboard": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.10.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders the frames of a story, plans a film of four frames and films it with a tablet in the group."
+  },
+  "K:art-materials-and-tools": {
+   "rows": [
+    {
+     "id": "JK.K.KO.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.KO.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tries chalk, brush, clay, scissors and glue, chooses a tool for a purpose and makes a picture with it."
+  },
+  "K:picture-talk": {
+   "rows": [
+    {
+     "id": "JK.K.KO.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says who is in a picture, where and when it is, points to what shows it and compares two pictures."
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.10.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says how somebody feels on hearing certain words, chooses the kind way to say something and names an adult to talk to."
+  },
+  "1:patterns-missing": {
+   "rows": [
+    {
+     "id": "JK.K.REK.16.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The two empty places in a row of pictures are filled by going on with the pattern."
+  },
+  "1:sort-three-groups": {
+   "rows": [
+    {
+     "id": "JK.K.REK.17.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Every picture is sorted into one of three trays by one feature."
+  },
+  "1:picture-graphs-sort-count": {
+   "rows": [
+    {
+     "id": "JK.K.REK.18.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.18.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The amounts of each kind go into a table and the child reads in a picture graph which kind has the most."
+  },
+  "2:share-and-group": {
+   "rows": [
+    {
+     "id": "JK.K.REK.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A pile is shared out fairly over trays, one by one, until every tray has the same number."
+  },
+  "1:my-timeline": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.21.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.20.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.18.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Puts pictures of its life from baby to today in order on a timeline."
+  },
+  "K:same-syllable": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.7.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child hears that two words share their first or their last syllable."
+  },
+  "K:story-that-repeats": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child follows a cumulative tale, joins in with its refrain and tells who comes next."
+  },
+  "K:character-feelings": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.6.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells how a character feels and what it wants, and names the clue in the story."
+  },
+  "K:say-close-sounds": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child hears and pronounces two sounds that are close to each other."
+  },
+  "K:cursive-letters": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.10.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes the first cursive letters, family by family, with the right gesture."
+  },
+  "K:cursive-joins": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.10.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child joins two cursive letters and writes the first name and short words without lifting the pencil."
+  },
+  "K:say-what-i-did": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells what it is going to do, what it is doing and what it has done."
+  },
+  "K:say-when": {
+   "rows": [
+    {
+     "id": "JK.K.REK.13.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears from the verb whether something was yesterday, is today or will be tomorrow."
+  },
+  "K:say-who": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child understands and uses the little words that tell who does something: I, you, he, she, we, they."
+  },
+  "K:tale-characters": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child knows the wolf, the ogre, the witch, the fox and other characters of tales by what they do and own."
+  },
+  "K:same-tale-two-languages": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.9.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child recognises a known tale, its title and some words when they are said in another language."
+  },
+  "K:class-tools": {
+   "rows": [
+    {
+     "id": "JK.K.REK.13.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.9.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child knows which display on the classroom wall answers a question (the calendar, the job chart, the timetable) and uses it."
+  },
+  "K:text-layouts": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.8.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child recognises a letter, a recipe, a tale and other texts by the way they look."
+  },
+  "P:lucia-procession-count": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child counts the candles or the stars in a Lucia procession (1 to 5) and colours as many rings."
+  },
+  "P:how-many-are-we": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child counts the children of the group and colours one figure for each child who is here."
+  },
+  "P:bird-table-count": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child counts the birds at two or three bird tables (1 to 5) and circles the table with the most."
+  },
+  "P:tree-coming-down": {
+   "rows": [
+    {
+     "id": "JK.P.REK.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child crosses out the ornaments that have been taken down and counts how many are left on the tree."
+  },
+  "P:flower-wreath-pattern": {
+   "rows": [
+    {
+     "id": "JK.P.REK.13.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child continues a pattern of flowers round a midsummer wreath (AB, then ABB, then ABC)."
+  },
+  "P:nature-pattern-mat": {
+   "rows": [
+    {
+     "id": "JK.P.REK.13.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child lays a pattern with real cones, leaves and stones on a mat and continues it (AB, then AAB, then ABC)."
+  },
+  "P:build-like-the-picture": {
+   "rows": [
+    {
+     "id": "JK.P.REK.13.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.12.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child builds with real blocks after a picture (three to six blocks) and tells what lies on top and below."
+  },
+  "P:birds-that-leave": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.16.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells which birds fly to warmer countries and which are seen at the bird table all winter."
+  },
+  "P:peel-to-soil": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.12.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way from peel to soil in order (peel, compost with worms, soil, a new plant) and tells that plastic does not turn into soil."
+  },
+  "P:my-coat-hook": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.7.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the coat hook that carries the same picture mark as its own."
+  },
+  "P:mushroom-show-an-adult": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child knows what to do with a mushroom: look, show an adult, never taste it, wash its hands."
+  },
+  "P:bonfire-distance": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child follows the rope round a bonfire, finds what has ended up inside it and draws itself outside the rope with an adult."
+  },
+  "P:safe-at-the-water": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells who is ready for the jetty, the boat and the ice: an adult within reach, a life jacket, never alone."
+  },
+  "P:song-in-pictures": {
+   "rows": [
+    {
+     "id": "JK.P.REK.10.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the pictures of a singing game in order: the bear sleeps, the children tiptoe, the bear wakes up, the bear chases."
   }
  }
 }

@@ -137,7 +137,9 @@ const puppeteer = require('puppeteer');
 const { renderInstance } = require('../render/render-instance.js');
 const { makeRng, instanceSeed } = require('../lib/rng.js');
 const { bankModule, bank: loadBank } = require('../lib/b4-common.js');
-const { excluded, fileUri, entriesFor } = require('../lib/b2-common.js');
+const { excluded, fileUri: libUri, entriesFor } = require('../lib/b2-common.js');
+/** the drawing of a language's own extra item (sv, 2026-12-22) is a data: URI, never a library file */
+const fileUri = (theme, noun) => (theme === 'recycling-art-sv' ? require('../primitives/recycling-art-sv.js').artUri(noun) : libUri(theme, noun));
 const { hasPicture } = require('../lib/b3-picture-index.js');
 const resolve = require('../image-cache/resolve.js');
 const tokens = require('../primitives/_tokens.js');
@@ -171,7 +173,7 @@ const ZONE_SPARSE = ZONE_MAX + 5 + 0.6;         // a measured dot-to-pill zone a
 // listed here MUST throw (checked below), and any cell NOT listed MUST build — the list may only
 // shrink. The waves ship d2, so a d1/d3 entry costs no deck.
 const LEVEL_REFUSALS = {
-  'sv|3': 'the honest Metallförpackningar bin holds ONE item family (can); saucepan/bolt/nut are non-packaging (återvinningscentralen), so 10 items cannot be dealt two per bin',
+  // sv|3 builds since 2026-12-22: sv has its own can and foil tray (primitives/recycling-art-sv.js), two families of metal
 };
 const STAGE_TOP_MAX = 8;                         // the stage sits under the instruction; the slack falls BELOW the bins
 const STAGE_MIN_D2 = 630;                        // reviewer ruling 2 (2026-09-21): the apparatus fills a K page — d2 strip -> bins-bottom >= 630 (built 645)
@@ -505,7 +507,7 @@ function effLevel(type, lv, block) {
   return lo ? Object.assign({}, type.difficulty[lv], lo) : type.difficulty[lv];
 }
 function nodeGate(name, r, block, loc, d) {
-  const IDS = byId(GLOBAL);
+  const IDS = byId(TYPE._globalFor(block, block.extraItemsOn && block.extraItemsOn[0]));
   const per = {};
   for (const t of r.m.tiles) {
     const it = IDS[t.lcsItem];
@@ -717,7 +719,7 @@ const wantSrc = (it) => srcPair(fileUri(it.theme, it.noun));
 
 /** The gate's own assertions per face (beyond verify + lints): stamps, floors, the stage vs the body, the pins, the node cross-checks with the bank. Returns a one-line note. */
 function assertFace(name, r, d, face, { block, loc, oneLine }) {
-  const IDS = byId(GLOBAL);
+  const IDS = byId(TYPE._globalFor(block, block.extraItemsOn && block.extraItemsOn[0]));
   ok(r.verify.length === 0, `${name}: verify() ${JSON.stringify(r.verify)}`);
   ok(r.lints.length === 0, `${name}: lints ${JSON.stringify(r.lints)}`);
   ok(r.m.stamps && r.m.stamps.lcsLayout === face, `${name}: root layout stamp ${r.m.stamps && r.m.stamps.lcsLayout} ≠ ${face}`);
@@ -884,7 +886,7 @@ async function main() {
     console.log(`global: ${GLOBAL.items.length} items; per class ${Object.entries(per).map(([c, n]) => `${c} ${n}`).join(' · ')}`);
   }
   for (const loc of locales) {
-    const f = validateBank(mod[loc], loc);
+    const f = validateBank(mod[loc], loc, TYPE._globalFor(mod[loc], mod[loc] && mod[loc].extraItemsOn && mod[loc].extraItemsOn[0]));
     ok(f.length === 0, `bank ${loc}: ${f.length} findings\n    ` + f.slice(0, 12).join('\n    '));
     const w = bankWarnings(mod[loc], loc);
     console.log(`bank ${loc}: bins ${mod[loc].bins.map((b) => `${b.key}(${TYPE._poolFor(b.key, mod[loc]).length})`).join(' · ')}; refuse ${JSON.stringify(mod[loc].refuse)}; strand "${mod[loc].strand}"${w.length ? '\n  WARN ' + w.join('\n  WARN ') : ''}`);
@@ -937,7 +939,7 @@ async function main() {
     // 3. seed sweep (build only)
     if (!QUICK) {
       const sets = new Set(), perBin = {};
-      const IDS = byId(GLOBAL);
+      const IDS = byId(TYPE._globalFor(block, block.extraItemsOn && block.extraItemsOn[0]));
       const rules = GLOBAL.pageRules;
       for (let k = 1; k <= 20; k++) {
         const rng = makeRng(instanceSeed({ typeId: BASE_ID, theme: null, difficulty: 2, seedEpoch: k }));

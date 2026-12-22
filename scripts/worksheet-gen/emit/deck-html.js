@@ -34,6 +34,7 @@ const TAXONOMY_JSON = require('../../../frontend/config/topics-taxonomy.json');
 const TITLE_CONFIG = require('../../publish-cli/seo-title-config.json');
 const { buildInteractive } = require('./interactive-runtime.js');
 const { insertShareRow } = require('./deck-share.js');
+const svHead = require('../lib/sv-head.js');
 
 // Per-family skill sentences (the printable analogue of publish-cli's
 // seo-skill-sentences.json): join bandedDescription's middle pool so
@@ -170,7 +171,7 @@ function buildDeckHtml(o) {
   assertNoUnitTokens(strings, 'deck-html strings');   // unit tokens resolve upstream (render-instance / cli); none may reach the head
   const themeKey = manifest.theme;
   const typeAxis = typeAxisFor(spec.exerciseType, locale);
-  const themeName = themeNameFor(themeKey, locale);
+  const themeName = locale === 'sv' ? svHead.themeName(themeKey, themeNameFor(themeKey, locale)) : themeNameFor(themeKey, locale);
   const levelLocalized = levelFor(manifest.age_range, locale);
   const modeName = seoHead.deriveExerciseModeName(manifest.exercise_mode, locale, TAXONOMY_JSON);
   // a type may carry its own skill sentence when its family's sentence does not say what the page teaches (G3-956, 2026-12-16)
@@ -184,7 +185,13 @@ function buildDeckHtml(o) {
   const variantN = manifest.variant && manifest.variant > 1 ? manifest.variant : null;
   const setWord = word(locale, 'set', 'Set');
 
+  // Swedish composes its own title and description (lib/sv-head.js); a book and a type with its own title rule keep theirs
+  const own = locale === 'sv' && !spec.noWorksheetWord
+    ? svHead.svHead({ title: (spec.seoName && spec.seoName(strings.title, locale)) || strings.title, theme: themeName, mode: modeName, grade: levelLocalized, set: variantN,
+      instruction: strings.instruction, full: (manifest.indexable === false && skill.levelSetFull) || skill.full, short: (manifest.indexable === false && skill.levelSetShort) || skill.short, own: !!(spec.skillSentence && spec.skillSentence[locale]) })
+    : null;
   const seoFor = (mode, wWord, omitWorksheetWord) => seoHead.buildSeoHead({
+    ...(own ? { titleText: own.title, descriptionText: own.description } : {}),
     // a type may drop the worksheet word and name itself for the title (a reader is a book, no "worksheet"); absent = as before
     omitWorksheetWord: !!omitWorksheetWord || !!spec.noWorksheetWord,
     noWorksheetWordInDescription: !!spec.noWorksheetWord,

@@ -126,7 +126,7 @@ MODES.skelett = (lv, rng) => {
   const ws = unsorted(rng, names, (w) => names.indexOf(w));
   if (lv === 1) {
     const arm = (bent) => K.card(N.word(bent ? 'Armen böjs.' : 'Armen sträcks.') + armHtml(bent, 240), (W - 12) / 2, 200, '', 'display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:6px 8px;');
-    return { html: page(N.part(1, 'Skriv rätt nummer vid varje ord.'), N.rowOf(fig(360) + wordBoxes(ws, ws.map((w) => names.indexOf(w) + 1), 'd', 250, 54, 10), 24, 'align-items:center;justify-content:center'), N.part(2, 'Färga muskeln som drar på varje bild.'), N.rowOf(arm(true) + arm(false), 12)),
+    return { html: page(N.part(1, 'Skriv rätt nummer vid varje ord.'), N.rowOf(fig(360) + wordBoxes(ws, ws.map((w) => names.indexOf(w) + 1), 'd', 250, 54, 10), 24, 'align-items:center;justify-content:center'), N.part(2, 'Färglägg muskeln som drar på varje bild.'), N.rowOf(arm(true) + arm(false), 12)),
       meta: { ben: names }, extraPages: [tp('Skelettet och musklerna', [facit(key + ' · Armen böjs: biceps drar. Armen sträcks: triceps drar.'), ...T])] };
   }
   if (lv === 2) {
@@ -148,18 +148,18 @@ MODES.puls = (lv, rng) => {
   const tbl = (rows) => S3.grid({ head: ['när', 'slag på 15 s', axisHtml(10, 5, 35)], rows: rows.map((r) => [N.word(r), box(64), stripHtml(10, 0, 35)]), widths: [165, 115, 371], rowH: 46, headH: 34 });
   if (lv === 1) {
     const q = askPart(rng, turn(b.PULS_FRAGOR), 'q1', 'col', 420);
-    return { html: page(N.part(1, 'Räkna pulsslagen i 15 sekunder. Färga en ruta för varje femte slag.'), N.sent('Känn med två fingrar på sidan av halsen.', W), tbl(['i vila', 'efter 1 minuts hopp']), safe, N.part(2, 'Färga hjärtat rött och lungorna blå. Rita pilar från hjärtat ut i kroppen.'),
+    return { html: page(N.part(1, 'Räkna pulsslagen i 15 sekunder. Färglägg en ruta för vart femte slag.'), N.sent('Känn med två fingrar på sidan av halsen.', W), tbl(['i vila', 'efter 1 minuts hopp']), safe, N.part(2, 'Färglägg hjärtat rött och lungorna blå. Rita pilar från hjärtat ut i kroppen.'),
       N.rowOf(lungBody(312) + `<div style="display:flex;flex-direction:column;gap:12px">${N.sent('Kryssa.', 200)}${q.html}${N.drawBox(420, 170, 'Rita något du gör som får hjärtat att slå fort.')}</div>`, 18, 'align-items:center')),
       meta: { matning: 2, fraga: q.key }, extraPages: [tp('Hjärtat och pulsen', [facit(q.key + ' · Pilarna går från hjärtat ut mot huvudet, armarna och benen.'), ...T])] };
   }
   const R3 = ['i vila', 'efter 1 minuts hopp', 'efter 2 minuters vila'];
   if (lv === 2) {
     const st = steps(rng, b.BLODETS_VAG, 48);
-    return { html: page(N.part(1, 'Räkna pulsslagen i 15 sekunder. Skriv och färga. En ruta är 5 slag.'), N.sent('Känn med två fingrar på sidan av halsen.', W), tbl(R3), safe, N.part(2, 'Räkna ut skillnaden.'), K.card(`<div style="flex:1">${N.sent('Hur många fler slag var det efter hoppet än i vila?', 480)}</div>${box(64, 36)}${N.word('slag')}`, W, 52, '', 'display:flex;align-items:center;gap:8px;padding:0 14px;'), N.part(3, 'Hur kommer syret till musklerna? Börja i lungorna. Skriv 1 till 4.'), st.html),
+    return { html: page(N.part(1, 'Räkna pulsslagen i 15 sekunder. Skriv och färglägg. En ruta är 5 slag.'), N.sent('Känn med två fingrar på sidan av halsen.', W), tbl(R3), safe, N.part(2, 'Räkna ut skillnaden.'), K.card(`<div style="flex:1">${N.sent('Hur många fler slag var det efter hoppet än i vila?', 480)}</div>${box(64, 36)}${N.word('slag')}`, W, 52, '', 'display:flex;align-items:center;gap:8px;padding:0 14px;'), N.part(3, 'Hur kommer syret till musklerna? Börja i lungorna. Skriv 1 till 4.'), st.html),
       meta: { matning: 3, steg: 4 }, extraPages: [tp('Hjärtat och pulsen', [facit(st.key), ...T])] };
   }
   const t = tfPart(rng, b.PULS_SANT, 4);
-  return { html: page(N.part(1, 'Räkna pulsslagen i 15 sekunder. Skriv och färga. En ruta är 5 slag.'), N.sent('Känn med två fingrar på sidan av halsen.', W), tbl(R3), safe, N.part(2, SF), t.html, N.part(3, 'Varför slog hjärtat snabbare när du hoppade? Skriv.'), lines(2)),
+  return { html: page(N.part(1, 'Räkna pulsslagen i 15 sekunder. Skriv och färglägg. En ruta är 5 slag.'), N.sent('Känn med två fingrar på sidan av halsen.', W), tbl(R3), safe, N.part(2, SF), t.html, N.part(3, 'Varför slog hjärtat snabbare när du hoppade? Skriv.'), lines(2)),
     meta: { matning: 3, meningar: t.rows.map((r) => r[0]) }, extraPages: [tp('Hjärtat och pulsen', [facit(t.key + ' · Musklerna behöver mer syre när de arbetar. Hjärtat pumpar då runt blodet snabbare, och vi andas snabbare.'), ...T])] };
 };
 
@@ -419,7 +419,7 @@ MODES.havning = (lv, rng) => {
 // G3-227 Matsvinn (sv-so-3-078)
 MODES.matsvinn = (lv, rng) => {
   const b = B(), d = turn(b.SVINN), D = b.DAGAR, mx = d.kg.indexOf(Math.max(...d.kg)), mn = d.kg.indexOf(Math.min(...d.kg));
-  const T = [{ text: 'Ställ en hink på en våg i matsalen och väg det som skrapas av tallrikarna varje dag i en vecka. Dra bort hinkens vikt. Prata om siffrorna utan att peka ut någon: den som är mätt är mätt. En ruta i stapeln är 2 kilo. Färga en halv ruta för 1 kilo och avrunda till hela kilo. Slänger skolan mer kan ni bestämma att en ruta är 5 eller 10 kilo.' }];
+  const T = [{ text: 'Ställ en hink på en våg i matsalen och väg det som skrapas av tallrikarna varje dag i en vecka. Dra bort hinkens vikt. Prata om siffrorna utan att peka ut någon: den som är mätt är mätt. En ruta i stapeln är 2 kilo. Färglägg en halv ruta för 1 kilo och avrunda till hela kilo. Slänger skolan mer kan ni bestämma att en ruta är 5 eller 10 kilo.' }];
   const chart = S3.grid({ head: ['dag', axisHtml(10, 2, 44)], rows: D.map((x, i) => [N.word(x), stripHtml(10, d.kg[i] / 2, 44, 24)]), widths: [155, 496], rowH: 36, headH: 32 });
   const own = (cw) => S3.grid({ head: ['dag', 'kg', axisHtml(10, 2, cw)], rows: D.map((x) => [N.word(x), box(60, 30), stripHtml(10, 0, cw, 24)]), widths: [135, 90, 426], rowH: 40, headH: 32 });
   const ask = (big) => askPart(rng, { q: `Vilken dag slängde ${d.skola} ${big ? 'mest' : 'minst'} mat?`, opts: rng.shuffle(D.filter((x, i) => i !== mx && i !== mn)).slice(0, 2).concat(D[mx], D[mn]), right: big ? 2 : 3 }, 'q1', 'row');
@@ -427,12 +427,12 @@ MODES.matsvinn = (lv, rng) => {
   const a = rng.pick([0, 1, 2, 3, 4].filter((i) => i !== mx)), tot = d.kg.reduce((x, y) => x + y, 0);
   if (lv === 1) {
     const q = ask(true);
-    return { html: page(N.part(1, `Läs diagrammet: så mycket mat slängde ${d.skola} (kilo).`), chart, q.html, kgRow(a, 'c1'), N.part(2, 'Väg maten som ni slänger varje dag. En ruta är 2 kilo. Färga.'), S3.grid({ head: ['dag', axisHtml(10, 2, 44)], rows: D.map((x) => [N.word(x), stripHtml(10, 0, 44, 24)]), widths: [155, 496], rowH: 40, headH: 32 })),
+    return { html: page(N.part(1, `Läs diagrammet: så mycket mat slängde ${d.skola} (kilo).`), chart, q.html, kgRow(a, 'c1'), N.part(2, 'Väg maten som ni slänger varje dag. En ruta är 2 kilo. Färglägg.'), S3.grid({ head: ['dag', axisHtml(10, 2, 44)], rows: D.map((x) => [N.word(x), stripHtml(10, 0, 44, 24)]), widths: [155, 496], rowH: 40, headH: 32 })),
       meta: { skola: d.skola, dag: a }, extraPages: [tp('Matsvinn', [facit(`${q.key} · ${D[a]}: ${d.kg[a]} kg`), ...T])] };
   }
   if (lv === 2) {
     const q = ask(false), diff = d.kg[mx] - d.kg[a];
-    return { html: page(N.part(1, `Läs diagrammet: så mycket mat slängde ${d.skola} (kilo).`), chart, q.html, S3.letterRow(`Hur mycket mer slängde de på ${D[mx]}en än på ${D[a]}en?`, diff, 'c1', 46, 60, 'kg'), N.part(2, 'Väg maten som ni slänger. Skriv vikten och färga. En ruta är 2 kilo.'), own(39)),
+    return { html: page(N.part(1, `Läs diagrammet: så mycket mat slängde ${d.skola} (kilo).`), chart, q.html, S3.letterRow(`Hur mycket mer slängde de på ${D[mx]}en än på ${D[a]}en?`, diff, 'c1', 46, 60, 'kg'), N.part(2, 'Väg maten som ni slänger. Skriv vikten och färglägg. En ruta är 2 kilo.'), own(39)),
       meta: { skola: d.skola, dag: a }, extraPages: [tp('Matsvinn', [facit(`${q.key} · ${diff} kg mer`), ...T])] };
   }
   const t = tfPart(rng, b.SVINN_SANT, 3);
@@ -521,14 +521,14 @@ MODES.friktion = (lv, rng) => {
   const own = (cols) => S3.grid({ head: ['underlag', 'gissa: 1 till 4', 'cm', axisHtml(10, 10, 27)], rows: U.map((x) => [N.word(x), box(44, 34), box(60, 34), stripHtml(10, 0, 27, 24)]), widths: [135, 125, 100, 291], rowH: 42, headH: 32 });
   if (lv === 1) {
     const s = sortPart(rng, b.FRIKTION, C, 4, (x) => x.k, { colW: 100, rowH: 56, figSize: 48, long: true, headH: 46 });
-    return { html: page(N.part(1, 'Gissa först: 1 är längst, 4 är kortast. Knuffa klossen lika hårt varje gång. Mät och färga. En ruta är 10 cm.'), own(), N.part(2, 'Behöver du mycket eller lite friktion? Kryssa.'), s.html, fill('Rita en plats på vintern där det är halt.')),
+    return { html: page(N.part(1, 'Gissa först: 1 är längst, 4 är kortast. Knuffa klossen lika hårt varje gång. Mät och färglägg. En ruta är 10 cm.'), own(), N.part(2, 'Behöver du mycket eller lite friktion? Kryssa.'), s.html, fill('Rita en plats på vintern där det är halt.')),
       meta: { lagen: s.rows.map((r) => r.text) }, extraPages: [tp('Friktion', [facit(s.key), ...T])] };
   }
   const d = turn(b.GLED), srt = U.map((x, i) => [x, d.cm[i]]).sort((a, c) => c[1] - a[1]), namn = d.namn + 's';
   const done = S3.grid({ head: ['underlag', ...U], rows: [[N.word('cm'), ...d.cm.map((x) => val(String(x)))]], widths: [111, 135, 135, 135, 135], rowH: 40, headH: 34 });
   if (lv === 2) {
     const s = sortPart(rng, b.FRIKTION, C, 5, (x) => x.k, { colW: 100, rowH: 56, figSize: 48, long: true, headH: 46 });
-    return { html: page(N.part(1, 'Gissa först: 1 är längst, 4 är kortast. Knuffa klossen lika hårt varje gång. Mät och färga. En ruta är 10 cm.'), own(), N.field('Klossen gled kortast på', W, 44), N.part(2, 'Behöver du mycket eller lite friktion? Kryssa.'), s.html),
+    return { html: page(N.part(1, 'Gissa först: 1 är längst, 4 är kortast. Knuffa klossen lika hårt varje gång. Mät och färglägg. En ruta är 10 cm.'), own(), N.field('Klossen gled kortast på', W, 44), N.part(2, 'Behöver du mycket eller lite friktion? Kryssa.'), s.html),
       meta: { lagen: s.rows.map((r) => r.text) }, extraPages: [tp('Friktion', [facit(s.key), ...T])] };
   }
   const q = askPart(rng, { q: `På vilket underlag var friktionen störst i ${namn} test?`, opts: U.slice(), right: U.indexOf(srt[3][0]) }, 'q1', 'row'), t = tfPart(rng, b.FRIKTION_SANT, 3), pr = turn([[0, 3], [1, 2], [0, 2], [1, 3]]), diff = d.cm[pr[0]] - d.cm[pr[1]];

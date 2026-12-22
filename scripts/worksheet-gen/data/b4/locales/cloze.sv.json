@@ -497,8 +497,8 @@
       "id": "hens-garden",
       "noun": "hen",
       "form": "pl",
-      "text": "Många {gap} pickar korn på gården.",
-      "clones": 3,
+      "text": "Två {gap} pickar korn på gården.",
+      "clones": 2,
       "fits": [
         "hen",
         "chicken",

@@ -348,7 +348,8 @@ function checkBook(b, lex) {
         bad.push('T1 ' + (i ? 'page ' + i : 'title') + ': "' + t + '" is no mot-outil of level ' + b.level + ', not readable by stage ' + L.stage + ', not shown by the picture and no new word');
       }
     }
-    for (const w of nw) if (!usedNew.has(w)) bad.push('T1: the new word "' + w + '" stands nowhere in the book');
+    const flatBook = [b.title, ...(b.pages || [])].map((t) => ' ' + tokens(t).map(norm).join(' ') + ' ').join('|');
+    for (const w of nw) if (!usedNew.has(w) && !(tokens(w).length > 1 && flatBook.includes(' ' + tokens(w).map(norm).join(' ') + ' '))) bad.push('T1: the new word "' + w + '" stands nowhere in the book');
   } else bad.push('series ' + b.series);
   return bad;
 }
@@ -363,7 +364,23 @@ function checkLexicon(lex, L = LISTS) {
   }
   return bad;
 }
+/** names of the book that no name list holds (le Soleil, le Tour): a word the book prints with a capital inside a sentence and never
+ *  small keeps it. Not for the first 60 books: what their pages print is fixed. */
+function capitalNames(b) {
+  const out = new Map(); const small = new Set();
+  for (const text of [b.title, ...b.pages]) {
+    const flat = plain(text).replace(/\s+/g, ' ').trim();
+    for (const m of flat.matchAll(/\p{L}[\p{L}\p{M}]*/gu)) {
+      const w = m[0]; if (w === w.toLowerCase()) { small.add(w); continue; }
+      const before = flat.slice(0, m.index).trimEnd();
+      if (before && !/[.!?:…«»–]$/u.test(before)) out.set(w.toLowerCase(), w);
+    }
+  }
+  for (const w of small) out.delete(w);
+  return out;
+}
 function wordsOf(b, lex) {
+  const proper = isLive(b) ? new Map() : capitalNames(b);
   if (isLive(b)) lex = LIVE_LEX;
   const seen = new Set(); const out = { decodable: [], heart: [], sight: [], picture: [], new: [] };
   const stage = b.series === 'first' ? b.stage : LEVELS[b.level].stage; const sight = b.series === 'theme' ? sightOf(b.level) : new Set();
@@ -371,6 +388,8 @@ function wordsOf(b, lex) {
   // a word of several words that a picture carries stands once, whole (pomme de terre, arc-en-ciel)
   const whole = new Map(); if (b.series === 'theme') for (const p of [...b.pics, b.cover]) for (const x of p.words || []) if (tokens(x).length > 1) whole.set(x, tokens(x).map(norm));
   for (const x of whole.keys()) if (b.pages.some((t) => (' ' + tokens(t).map(norm).join(' ') + ' ').includes(' ' + whole.get(x).join(' ') + ' '))) { out.picture.push(x); }
+  // a new word of several words (Nouvel An) stands once, whole, as the book types it
+  if (!isLive(b)) for (const x of b.newWords || []) if (tokens(x).length > 1 && !whole.has(x)) { whole.set(x, tokens(x).map(norm)); out.new.push(x); }
   // the words of a page without the whole picture words: "le ver de terre creuse la terre" keeps le, creuse, la, terre
   const rest = (text) => { const ts = tokens(text).map(norm); for (const seq of whole.values()) for (let k = 0; k + seq.length <= ts.length; k++) if (seq.every((x, n) => ts[k + n] === x)) ts.splice(k, seq.length); return ts; };
   const small = new Set([b.title, ...b.pages].flatMap(tokens).filter((t) => t === norm(t)));
@@ -381,7 +400,7 @@ function wordsOf(b, lex) {
       // an elided word (l’, d’) belongs to the word after it: no chip of its own
       if (ELIDED[w]) continue;
       // a name that is a word too (Rose, rose) prints as the book prints it
-      const shown = (!small.has(w) && lex[w] && lex[w].name) || w;
+      const shown = (!small.has(w) && lex[w] && lex[w].name) || proper.get(w) || w;
       const carried = b.series === 'theme' && carriedOf((i > 0 ? b.pics[i - 1].words : b.pics.flatMap((p) => p.words)).filter((x) => !whole.has(x))).has(w);
       if (b.series === 'first') (heartStage.has(w) && !(lex[w] && lex[w].stage <= stage) ? out.heart : out.decodable).push(w === 'c’' ? 'c’est' : shown);
       else if (nw.has(w)) out.new.push(shown); else if (carried) out.picture.push(b.pics.flatMap((p) => p.words).find((x) => norm(x) === w) || shown); else if (sight.has(w)) out.sight.push(w === 'c’' ? 'c’est' : shown); else out.decodable.push(shown);
@@ -469,6 +488,7 @@ if (require.main === module) {
       ['picture reader: too many words at level A', 'T3', () => { const b = theme(); b.pages[2] = 'Et je vois le la les un une petit.'; return checkBook(b, lex); }],
       ['picture reader: four new words', 'T1', () => { const b = theme(); b.newWords = ['six', 'sept', 'huit', 'neuf']; return checkBook(b, lex); }],
       ['picture reader: long lines leave a booklet no picture', 'T4', () => { const b = theme(); b.level = 'G'; b.pages = Array(7).fill('je vois | je vois | je vois | je vois | je vois'); return checkBook(b, lex); }],
+      ['picture reader: a new word of two words that stands nowhere', 'stands nowhere', () => { const b = theme(); b.newWords = ['Nouvel An']; return checkBook(b, lex); }],
       ['a word that needs care where the book does not allow it', 'F5', () => { const b = early(); b.pages[0] = 'Lola a une lame.'; return checkBook(b, lex); }],
       ['lexicon: a correspondence the scope lacks', 'L2', () => checkLexicon(Object.assign(clone(lex), { lune: { parse: 'l:l u:ou n:n e:_', stage: 1 } }))],
       ['lexicon: a parse that spells another word', 'L2', () => checkLexicon(Object.assign(clone(lex), { lune: { parse: 'l:l a:a n:n e:_', stage: 1 } }))],
@@ -508,6 +528,8 @@ if (require.main === module) {
       ['va-t-elle is two words', () => (tokens('Où va-t-elle ?').join() === 'Où,va,elle' ? [] : [tokens('Où va-t-elle ?').join()])],
       ['the t of fait-elle is heard and stays black', () => { const m = mute({ id: 'x', series: 'first', stage: 13, title: 'La pluie', pages: ['Que fait-elle ?', 'Un chat dort.', 'Il fait froid.'] }, lex); const n = mute({ id: 'x', series: 'first', stage: 13, title: 'La pluie', pages: ['Il fait froid.', 'Un chat dort.', 'Il dort.'] }, lex); return !m.fait && n.fait && n.fait.join() === '3' && m.chat ? [] : [JSON.stringify([m, n]).slice(0, 80)]; }],
       ['a picture word of several words stands whole, its parts are not listed as pictures', () => { const p = (words) => ({ theme: 'x', noun: 'y', words }); const w = wordsOf({ id: 'x', series: 'theme', level: 'C', title: 'La terre', cover: p(['ver de terre']), pics: [p(['ver de terre']), p(['ver de terre']), p(['ver de terre'])], pages: ['Le ver de terre | aime la terre.', 'Il est petit.', 'Il est l\u00e0.'] }, lex); return w.picture.join() === 'ver de terre' && w.decodable.includes('terre') && !w.sight.includes('de') ? [] : [JSON.stringify(w)]; }],
+      ['a name no list holds keeps its capital (le Soleil), a word that also stands small loses it (la Lune, une lune)', () => { const p = (words) => ({ theme: 'x', noun: 'y', words }); const w = wordsOf({ id: 'x', series: 'theme', level: 'C', title: 'La nuit', cover: p(['nuit']), pics: [p(['nuit']), p(['nuit']), p(['nuit'])], pages: ['Voil\u00e0 le Soleil.', 'Je vois la Lune.', 'Une lune. Un chat.'] }, lex); const all = Object.values(w).flat(); return all.includes('Soleil') && all.includes('lune') && !all.includes('Lune') && all.includes('chat') && !all.includes('Chat') ? [] : [JSON.stringify(w)]; }],
+      ['a new word of two words stands whole (Nouvel An)', () => { const p = (words) => ({ theme: 'x', noun: 'y', words }); const w = wordsOf({ id: 'x', series: 'theme', level: 'F', title: 'La nuit', newWords: ['Nouvel An'], cover: p(['nuit']), pics: [p(['nuit']), p(['nuit']), p(['nuit'])], pages: ['Voil\u00e0 le Nouvel An.', 'Il est l\u00e0.', 'Il dort.'] }, lex); return w.new.join() === 'Nouvel An' && !w.decodable.concat(w.sight).some((x) => /^(nouvel|an)$/i.test(x)) ? [] : [JSON.stringify(w)]; }],
       ['the silent letters of petites are its last two', () => (muteOf(parse('petites').parse).join() === '5,6' ? [] : [muteOf(parse('petites').parse).join()])],
       ['« On danse ? » dit le lion. is one sentence; Ouf ! Il dort. two', () => (sentences('« On danse ? » dit le lion.') === 1 && sentences('Ouf ! Il dort.') === 2 && sentences('« Coucou ! » Il dort.') === 2 ? [] : ['counted wrong'])],
       ['every real book passes', () => books.flatMap((b) => checkBook(b, lex))],

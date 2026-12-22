@@ -4932,10 +4932,7 @@
       "color": null,
       "talk": "smabocker-k631-spindelnibadkaret"
      },
-     "cover": {
-      "theme": "insects and bugs",
-      "noun": "spider"
-     }
+     "cover": null
     },
     {
      "id": "var-ar-solglasogonen",
@@ -5414,10 +5411,7 @@
       "color": null,
       "talk": "smabocker-k631-sjostjarnan"
      },
-     "cover": {
-      "theme": "beach",
-      "noun": "starfish"
-     }
+     "cover": null
     },
     {
      "id": "den-starka-myran",
@@ -5467,7 +5461,7 @@
      "pictureWords": [
       "sten",
       "klocka",
-      "snö"
+      "is"
      ],
      "newWords": [],
      "pages": {
@@ -5605,10 +5599,7 @@
       "color": null,
       "talk": "smabocker-k631-tagetsomstodstill"
      },
-     "cover": {
-      "theme": "vehicles",
-      "noun": "subway"
-     }
+     "cover": null
     },
     {
      "id": "flaskposten",
@@ -5708,7 +5699,7 @@
       "detektiv",
       "fönster",
       "räv",
-      "skogen",
+      "skor",
       "rävunge"
      ],
      "newWords": [],
@@ -5983,10 +5974,7 @@
       "color": null,
       "talk": "smabocker-k631-midnattssolen"
      },
-     "cover": {
-      "theme": "spring",
-      "noun": "sun"
-     }
+     "cover": null
     },
     {
      "id": "sa-blir-en-bok-till",
@@ -6198,6 +6186,1582 @@
      "cover": {
       "theme": "forest creatures",
       "noun": "beaver"
+     }
+    }
+   ]
+  },
+  {
+   "level": "H",
+   "slug": "niva-h",
+   "hasPage": true,
+   "grades": [
+    2,
+    2
+   ],
+   "metaTitle": "Lättlästa böcker, nivå H | åk 2 | att skriva ut",
+   "metaDescription": "Småböcker med bilder på nivå H att skriva ut: häften med sju sidor text och upp till fyra meningar på varje sida. Lättlästa texter för åk 2.",
+   "books": [
+    {
+     "id": "bollen-pa-taket",
+     "title": "Bollen på taket",
+     "pictureWords": [
+      "bollen",
+      "sko",
+      "skon",
+      "frisbee",
+      "kvast",
+      "stege",
+      "bänk",
+      "vaktmästaren"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-bollenpataket",
+      "color": null,
+      "talk": "smabocker-k631-bollenpataket"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "ball"
+     }
+    },
+    {
+     "id": "natt-i-skolan",
+     "title": "Natt i skolan",
+     "pictureWords": [
+      "sovsäck",
+      "ficklampa",
+      "fladdermus",
+      "läraren",
+      "lampa",
+      "fönstret",
+      "månen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-nattiskolan",
+      "color": null,
+      "talk": "smabocker-k631-nattiskolan"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "bat"
+     }
+    },
+    {
+     "id": "tilde-rymmer",
+     "title": "Tilde rymmer",
+     "pictureWords": [
+      "ryggsäck",
+      "tält",
+      "nalle",
+      "droppe",
+      "stekpannan",
+      "paraply",
+      "pannkakor"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-tilderymmer",
+      "color": null,
+      "talk": "smabocker-k631-tilderymmer"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "tent"
+     }
+    },
+    {
+     "id": "hodans-vackarmaskin",
+     "title": "Hodans väckarmaskin",
+     "pictureWords": [
+      "säng",
+      "hammare",
+      "klockan",
+      "boll",
+      "brödrosten",
+      "vattenkannan",
+      "mackan"
+     ],
+     "newWords": [
+      "väckarmaskin"
+     ],
+     "pages": {
+      "book": "smabocker-k629-hodansvackarmaskin",
+      "color": null,
+      "talk": "smabocker-k631-hodansvackarmaskin"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "alarm_clock"
+     }
+    },
+    {
+     "id": "fel-buss",
+     "title": "Fel buss",
+     "pictureWords": [
+      "bussen",
+      "fönstret",
+      "bro",
+      "rädd",
+      "klockan",
+      "keps",
+      "bulle"
+     ],
+     "newWords": [
+      "hållplats",
+      "chauffören"
+     ],
+     "pages": {
+      "book": "smabocker-k629-felbuss",
+      "color": null,
+      "talk": "smabocker-k631-felbuss"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bus"
+     }
+    },
+    {
+     "id": "gokotta",
+     "title": "Gökotta",
+     "pictureWords": [
+      "klockan",
+      "choklad",
+      "skogen",
+      "gran",
+      "munnen",
+      "öra",
+      "bulle"
+     ],
+     "newWords": [
+      "gökotta",
+      "västergök",
+      "bästergök"
+     ],
+     "pages": {
+      "book": "smabocker-k629-gokotta",
+      "color": null,
+      "talk": "smabocker-k631-gokotta"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "ear"
+     }
+    },
+    {
+     "id": "en-lapp-till-nasta-barn",
+     "title": "En lapp till nästa barn",
+     "pictureWords": [
+      "bokhylla",
+      "fönstret",
+      "penna",
+      "ekorre",
+      "garderoben",
+      "nyckel",
+      "hallon"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-enlapptillnastabarn",
+      "color": null,
+      "talk": "smabocker-k631-enlapptillnastabarn"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "wardrobe"
+     }
+    },
+    {
+     "id": "bandet-soker-trummis",
+     "title": "Bandet söker trummis",
+     "pictureWords": [
+      "gitarr",
+      "papper",
+      "piano",
+      "sked",
+      "glas",
+      "trumma",
+      "scen"
+     ],
+     "newWords": [
+      "trummis"
+     ],
+     "pages": {
+      "book": "smabocker-k629-bandetsokertrummis",
+      "color": null,
+      "talk": "smabocker-k631-bandetsokertrummis"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "drum"
+     }
+    },
+    {
+     "id": "vasen-lacker",
+     "title": "Vasen läcker",
+     "pictureWords": [
+      "vas",
+      "lim",
+      "tulpan",
+      "droppe",
+      "katten",
+      "kinder",
+      "burk"
+     ],
+     "newWords": [
+      "läcker"
+     ],
+     "pages": {
+      "book": "smabocker-k629-vasenlacker",
+      "color": null,
+      "talk": "smabocker-k631-vasenlacker"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "vase"
+     }
+    },
+    {
+     "id": "sten",
+     "title": "Sten",
+     "pictureWords": [
+      "sten",
+      "kudde",
+      "dagbok",
+      "hink",
+      "stranden",
+      "hund",
+      "mössa"
+     ],
+     "newWords": [
+      "allergiska"
+     ],
+     "pages": {
+      "book": "smabocker-k629-sten",
+      "color": null,
+      "talk": "smabocker-k631-sten"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "rock"
+     }
+    },
+    {
+     "id": "salta-kakor",
+     "title": "Salta kakor",
+     "pictureWords": [
+      "kaka",
+      "skålen",
+      "salt",
+      "munnen",
+      "lemonad",
+      "plånbok",
+      "ugnen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-saltakakor",
+      "color": null,
+      "talk": "smabocker-k631-saltakakor"
+     },
+     "cover": {
+      "theme": "bakery",
+      "noun": "cookie"
+     }
+    },
+    {
+     "id": "vem-ringer-pa",
+     "title": "Vem ringer på?",
+     "pictureWords": [
+      "dörren",
+      "trappan",
+      "klockan",
+      "örat",
+      "papegoja",
+      "dammsugare",
+      "brevbäraren"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-vemringerpa",
+      "color": null,
+      "talk": "smabocker-k631-vemringerpa"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "parrot"
+     }
+    },
+    {
+     "id": "snogubben-i-frysen",
+     "title": "Snögubben i frysen",
+     "pictureWords": [
+      "snögubbe",
+      "ärtor",
+      "glass",
+      "påsklilja",
+      "solen",
+      "pöl",
+      "solros"
+     ],
+     "newWords": [
+      "snögubben"
+     ],
+     "pages": {
+      "book": "smabocker-k629-snogubbenifrysen",
+      "color": null,
+      "talk": "smabocker-k631-snogubbenifrysen"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "snowman"
+     }
+    },
+    {
+     "id": "luggen",
+     "title": "Luggen",
+     "pictureWords": [
+      "sax",
+      "spegeln",
+      "mössan",
+      "kam",
+      "pall",
+      "fotografen",
+      "ram"
+     ],
+     "newWords": [
+      "storasyster"
+     ],
+     "pages": {
+      "book": "smabocker-k629-luggen",
+      "color": null,
+      "talk": "smabocker-k631-luggen"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "scissors"
+     }
+    },
+    {
+     "id": "mormor-pa-cykel",
+     "title": "Mormor på cykel",
+     "pictureWords": [
+      "traktor",
+      "cykel",
+      "syren",
+      "plåster",
+      "hand",
+      "duva",
+      "mormor"
+     ],
+     "newWords": [
+      "hjälmar"
+     ],
+     "pages": {
+      "book": "smabocker-k629-mormorpacykel",
+      "color": null,
+      "talk": "smabocker-k631-mormorpacykel"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bicycle"
+     }
+    },
+    {
+     "id": "paddla-med-stekpanna",
+     "title": "Paddla med stekpanna",
+     "pictureWords": [
+      "kanot",
+      "bäver",
+      "and",
+      "ryggsäcken",
+      "stekpannan",
+      "älg",
+      "korv"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-paddlamedstekpanna",
+      "color": null,
+      "talk": "smabocker-k631-paddlamedstekpanna"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "canoe"
+     }
+    },
+    {
+     "id": "paketets-resa",
+     "title": "Paketets resa",
+     "pictureWords": [
+      "paket",
+      "vågen",
+      "lastbil",
+      "dator",
+      "månen",
+      "brevbärare",
+      "nalle"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-paketetsresa",
+      "color": null,
+      "talk": "smabocker-k631-paketetsresa"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "package"
+     }
+    },
+    {
+     "id": "vattnet-i-kranen",
+     "title": "Vattnet i kranen",
+     "pictureWords": [
+      "kranen",
+      "sjö",
+      "fisk",
+      "sand",
+      "glas",
+      "hus",
+      "tandborsten"
+     ],
+     "newWords": [
+      "vattenverket"
+     ],
+     "pages": {
+      "book": "smabocker-k629-vattnetikranen",
+      "color": null,
+      "talk": "smabocker-k631-vattnetikranen"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "faucet"
+     }
+    },
+    {
+     "id": "vargen",
+     "title": "Vargen",
+     "pictureWords": [
+      "vargen",
+      "månen",
+      "hund",
+      "älg",
+      "skogen",
+      "smör",
+      "får"
+     ],
+     "newWords": [
+      "revir"
+     ],
+     "pages": {
+      "book": "smabocker-k629-vargen",
+      "color": null,
+      "talk": "smabocker-k631-vargen"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "wolf"
+     }
+    },
+    {
+     "id": "salar-i-sverige",
+     "title": "Sälar i Sverige",
+     "pictureWords": [
+      "sälar",
+      "fisk",
+      "isen",
+      "vikaren",
+      "sten",
+      "stranden",
+      "kikare"
+     ],
+     "newWords": [
+      "gråsäl",
+      "vikare",
+      "knubbsäl"
+     ],
+     "pages": {
+      "book": "smabocker-k629-salarisverige",
+      "color": null,
+      "talk": "smabocker-k631-salarisverige"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "seal"
+     }
+    },
+    {
+     "id": "ingen-har-din-tumme",
+     "title": "Ingen har din tumme",
+     "pictureWords": [
+      "tumme",
+      "bebis",
+      "ansikte",
+      "koalan",
+      "detektiv",
+      "penna",
+      "tejp"
+     ],
+     "newWords": [
+      "mönster"
+     ],
+     "pages": {
+      "book": "smabocker-k629-ingenhardintumme",
+      "color": null,
+      "talk": "smabocker-k631-ingenhardintumme"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "thumb"
+     }
+    },
+    {
+     "id": "de-mots-aldrig",
+     "title": "De möts aldrig",
+     "pictureWords": [
+      "isbjörnen",
+      "pingvin",
+      "jordglob",
+      "fisk",
+      "säl",
+      "bok"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-demotsaldrig",
+      "color": "smabocker-k630-demotsaldrig",
+      "talk": "smabocker-k631-demotsaldrig"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "polar_bear"
+     }
+    },
+    {
+     "id": "hotellet-som-smalter",
+     "title": "Hotellet som smälter",
+     "pictureWords": [
+      "is",
+      "älven",
+      "konstnär",
+      "säng",
+      "sovsäck",
+      "solen",
+      "snö"
+     ],
+     "newWords": [
+      "hotell"
+     ],
+     "pages": {
+      "book": "smabocker-k629-hotelletsomsmalter",
+      "color": null,
+      "talk": "smabocker-k631-hotelletsomsmalter"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "ice"
+     }
+    },
+    {
+     "id": "blir-det-regn",
+     "title": "Blir det regn?",
+     "pictureWords": [
+      "paraply",
+      "termometer",
+      "satellit",
+      "flygplan",
+      "dator",
+      "kalender",
+      "stövlar"
+     ],
+     "newWords": [
+      "meteorolog"
+     ],
+     "pages": {
+      "book": "smabocker-k629-blirdetregn",
+      "color": null,
+      "talk": "smabocker-k631-blirdetregn"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "umbrella"
+     }
+    },
+    {
+     "id": "gor-en-regnbage",
+     "title": "Gör en regnbåge",
+     "pictureWords": [
+      "regnbåge",
+      "solen",
+      "slang",
+      "fot",
+      "droppe",
+      "viol",
+      "gräset"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-gorenregnbage",
+      "color": null,
+      "talk": "smabocker-k631-gorenregnbage"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "rainbow"
+     }
+    },
+    {
+     "id": "skatan-ar-oskyldig",
+     "title": "Skatan är oskyldig",
+     "pictureWords": [
+      "skatan",
+      "ring",
+      "nötterna",
+      "spegel",
+      "hus",
+      "mask",
+      "domaren"
+     ],
+     "newWords": [
+      "oskyldig"
+     ],
+     "pages": {
+      "book": "smabocker-k629-skatanaroskyldig",
+      "color": null,
+      "talk": "smabocker-k631-skatanaroskyldig"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "magpie"
+     }
+    },
+    {
+     "id": "papper-av-trad",
+     "title": "Papper av träd",
+     "pictureWords": [
+      "gran",
+      "lastbil",
+      "gröt",
+      "sil",
+      "kavel",
+      "toalettpapper",
+      "papper"
+     ],
+     "newWords": [
+      "fabrik"
+     ],
+     "pages": {
+      "book": "smabocker-k629-papperavtrad",
+      "color": null,
+      "talk": "smabocker-k631-papperavtrad"
+     },
+     "cover": {
+      "theme": "tree",
+      "noun": "spruce"
+     }
+    },
+    {
+     "id": "storken-ar-tillbaka",
+     "title": "Storken är tillbaka",
+     "pictureWords": [
+      "stork",
+      "groda",
+      "traktor",
+      "tallrik",
+      "ägg",
+      "jordgloben",
+      "bo"
+     ],
+     "newWords": [
+      "Skåne",
+      "Afrika"
+     ],
+     "pages": {
+      "book": "smabocker-k629-storkenartillbaka",
+      "color": null,
+      "talk": "smabocker-k631-storkenartillbaka"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "stork"
+     }
+    },
+    {
+     "id": "hackspettens-hammare",
+     "title": "Hackspettens hammare",
+     "pictureWords": [
+      "hackspett",
+      "trumma",
+      "kotte",
+      "larv",
+      "måttband",
+      "hjärna",
+      "fågel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-hackspettenshammare",
+      "color": null,
+      "talk": "smabocker-k631-hackspettenshammare"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "woodpecker"
+     }
+    },
+    {
+     "id": "kattens-hemligheter",
+     "title": "Kattens hemligheter",
+     "pictureWords": [
+      "katt",
+      "månen",
+      "staketet",
+      "mus",
+      "träd",
+      "ögonen",
+      "bok"
+     ],
+     "newWords": [
+      "hemligheter"
+     ],
+     "pages": {
+      "book": "smabocker-k629-kattenshemligheter",
+      "color": null,
+      "talk": "smabocker-k631-kattenshemligheter"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "cat"
+     }
+    },
+    {
+     "id": "var-ar-norr",
+     "title": "Var är norr?",
+     "pictureWords": [
+      "kompass",
+      "solen",
+      "stjärna",
+      "myra",
+      "mossa",
+      "karta",
+      "visselpipa"
+     ],
+     "newWords": [
+      "Polstjärnan"
+     ],
+     "pages": {
+      "book": "smabocker-k629-vararnorr",
+      "color": null,
+      "talk": "smabocker-k631-vararnorr"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "compass"
+     }
+    }
+   ]
+  },
+  {
+   "level": "I",
+   "slug": "niva-i",
+   "hasPage": true,
+   "grades": [
+    2,
+    3
+   ],
+   "metaTitle": "Lättlästa böcker, nivå I | åk 2 och 3 | att skriva ut",
+   "metaDescription": "Småböcker med bilder på nivå I att skriva ut: häften med sju sidor, längre texter och fler ämnesord. Lättlästa texter för åk 2 och 3.",
+   "books": [
+    {
+     "id": "rattelse",
+     "title": "Rättelse!",
+     "pictureWords": [
+      "dator",
+      "vaktmästaren",
+      "kocken",
+      "moppen",
+      "öronen",
+      "penna",
+      "tårta"
+     ],
+     "newWords": [
+      "rättelse"
+     ],
+     "pages": {
+      "book": "smabocker-k629-rattelse",
+      "color": null,
+      "talk": "smabocker-k631-rattelse"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "computer"
+     }
+    },
+    {
+     "id": "bilden-i-kameran",
+     "title": "Bilden i kameran",
+     "pictureWords": [
+      "hatt",
+      "nyckel",
+      "fotografen",
+      "fyr",
+      "kartan",
+      "kuvert",
+      "brev"
+     ],
+     "newWords": [
+      "film"
+     ],
+     "pages": {
+      "book": "smabocker-k629-bildenikameran",
+      "color": null,
+      "talk": "smabocker-k631-bildenikameran"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "lighthouse"
+     }
+    },
+    {
+     "id": "ull-till-seglet",
+     "title": "Ull till seglet",
+     "pictureWords": [
+      "får",
+      "hand",
+      "snö",
+      "lamm",
+      "skeppet",
+      "get"
+     ],
+     "newWords": [
+      "segel"
+     ],
+     "pages": {
+      "book": "smabocker-k629-ulltillseglet",
+      "color": null,
+      "talk": "smabocker-k631-ulltillseglet"
+     },
+     "cover": null
+    },
+    {
+     "id": "gatan-pa-tavlan",
+     "title": "Gåtan på tavlan",
+     "pictureWords": [
+      "tavlan",
+      "kam",
+      "klocka",
+      "detektiv",
+      "mopp",
+      "penna",
+      "bulle"
+     ],
+     "newWords": [
+      "gåta"
+     ],
+     "pages": {
+      "book": "smabocker-k629-gatanpatavlan",
+      "color": null,
+      "talk": "smabocker-k631-gatanpatavlan"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "comb"
+     }
+    },
+    {
+     "id": "ett-drag-om-dagen",
+     "title": "Ett drag om dagen",
+     "pictureWords": [
+      "schack",
+      "finger",
+      "bibliotekarien",
+      "löv",
+      "bok",
+      "kungen",
+      "lapp"
+     ],
+     "newWords": [
+      "schack",
+      "bonde"
+     ],
+     "pages": {
+      "book": "smabocker-k629-ettdragomdagen",
+      "color": null,
+      "talk": "smabocker-k631-ettdragomdagen"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "chess"
+     }
+    },
+    {
+     "id": "strecket-pa-golvet",
+     "title": "Strecket på golvet",
+     "pictureWords": [
+      "tejp",
+      "mattan",
+      "fönstret",
+      "lampan",
+      "blixt",
+      "kudde",
+      "dörren"
+     ],
+     "newWords": [
+      "streck"
+     ],
+     "pages": {
+      "book": "smabocker-k629-strecketpagolvet",
+      "color": null,
+      "talk": "smabocker-k631-strecketpagolvet"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "tape"
+     }
+    },
+    {
+     "id": "dimma-pa-fjallet",
+     "title": "Dimma på fjället",
+     "pictureWords": [
+      "fjället",
+      "moln",
+      "sten",
+      "kompass",
+      "stövlar",
+      "stugan",
+      "månen"
+     ],
+     "newWords": [
+      "dimma",
+      "röse"
+     ],
+     "pages": {
+      "book": "smabocker-k629-dimmapafjallet",
+      "color": null,
+      "talk": "smabocker-k631-dimmapafjallet"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "mountain"
+     }
+    },
+    {
+     "id": "det-som-fattas",
+     "title": "Det som fattas",
+     "pictureWords": [
+      "bullar",
+      "papperet",
+      "smör",
+      "citron",
+      "näsan",
+      "apelsin",
+      "bulle"
+     ],
+     "newWords": [
+      "recept"
+     ],
+     "pages": {
+      "book": "smabocker-k629-detsomfattas",
+      "color": null,
+      "talk": "smabocker-k631-detsomfattas"
+     },
+     "cover": {
+      "theme": "desserts and sweets",
+      "noun": "cinnamon_roll"
+     }
+    },
+    {
+     "id": "ord-som-fastnar",
+     "title": "Ord som fastnar",
+     "pictureWords": [
+      "munnen",
+      "hajar",
+      "månen",
+      "fisk",
+      "klockan",
+      "buss",
+      "hand"
+     ],
+     "newWords": [
+      "plankton"
+     ],
+     "pages": {
+      "book": "smabocker-k629-ordsomfastnar",
+      "color": null,
+      "talk": "smabocker-k631-ordsomfastnar"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "shark"
+     }
+    },
+    {
+     "id": "malvaktens-hemliga-bok",
+     "title": "Målvaktens hemliga bok",
+     "pictureWords": [
+      "bok",
+      "ögon",
+      "penna",
+      "bollen",
+      "handske",
+      "medalj"
+     ],
+     "newWords": [
+      "straff"
+     ],
+     "pages": {
+      "book": "smabocker-k629-malvaktenshemligabok",
+      "color": null,
+      "talk": "smabocker-k631-malvaktenshemligabok"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "notebook"
+     }
+    },
+    {
+     "id": "aino-kommer-till-sverige",
+     "title": "Aino kommer till Sverige",
+     "pictureWords": [
+      "tåg",
+      "docka",
+      "hus",
+      "mjölk",
+      "katt",
+      "brev",
+      "båten"
+     ],
+     "newWords": [
+      "Aino",
+      "maito",
+      "kissa"
+     ],
+     "pages": {
+      "book": "smabocker-k629-ainokommertillsverige",
+      "color": null,
+      "talk": "smabocker-k631-ainokommertillsverige"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "train"
+     }
+    },
+    {
+     "id": "den-lilla-nyckeln",
+     "title": "Den lilla nyckeln",
+     "pictureWords": [
+      "nyckel",
+      "lås",
+      "klocka",
+      "stegen",
+      "örat",
+      "fåtölj",
+      "kalender"
+     ],
+     "newWords": [
+      "farfar"
+     ],
+     "pages": {
+      "book": "smabocker-k629-denlillanyckeln",
+      "color": null,
+      "talk": "smabocker-k631-denlillanyckeln"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "key"
+     }
+    },
+    {
+     "id": "hopp-fran-trean",
+     "title": "Hopp från trean",
+     "pictureWords": [
+      "simmar",
+      "trappa",
+      "frimärke",
+      "knä",
+      "fot",
+      "badboll",
+      "droppe"
+     ],
+     "newWords": [
+      "trean"
+     ],
+     "pages": {
+      "book": "smabocker-k629-hoppfrantrean",
+      "color": null,
+      "talk": "smabocker-k631-hoppfrantrean"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "beach_ball"
+     }
+    },
+    {
+     "id": "klassen-rostar",
+     "title": "Klassen röstar",
+     "pictureWords": [
+      "bollen",
+      "visselpipa",
+      "papper",
+      "arg",
+      "bönor",
+      "hammare",
+      "solros"
+     ],
+     "newWords": [
+      "röster"
+     ],
+     "pages": {
+      "book": "smabocker-k629-klassenrostar",
+      "color": null,
+      "talk": "smabocker-k631-klassenrostar"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "green_beans"
+     }
+    },
+    {
+     "id": "ett-ett-tva",
+     "title": "Ett ett två",
+     "pictureWords": [
+      "stege",
+      "finger",
+      "örat",
+      "hus",
+      "ambulansen",
+      "hand",
+      "penna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-ettetttva",
+      "color": null,
+      "talk": "smabocker-k631-ettetttva"
+     },
+     "cover": null
+    },
+    {
+     "id": "tisdagar-ar-vara",
+     "title": "Tisdagar är våra",
+     "pictureWords": [
+      "bänk",
+      "bulle",
+      "gitarr",
+      "ledsen",
+      "paraply",
+      "förvånad",
+      "kalender"
+     ],
+     "newWords": [
+      "tisdag",
+      "måndag"
+     ],
+     "pages": {
+      "book": "smabocker-k629-tisdagararvara",
+      "color": null,
+      "talk": "smabocker-k631-tisdagararvara"
+     },
+     "cover": {
+      "theme": "bakery",
+      "noun": "cinnamon_roll"
+     }
+    },
+    {
+     "id": "djuren-pa-natthimlen",
+     "title": "Djuren på natthimlen",
+     "pictureWords": [
+      "stjärna",
+      "björnen",
+      "hunden",
+      "lejonet",
+      "svanen",
+      "teleskop",
+      "penna"
+     ],
+     "newWords": [
+      "Karlavagnen",
+      "Sirius",
+      "Vintergatan"
+     ],
+     "pages": {
+      "book": "smabocker-k629-djurenpanatthimlen",
+      "color": "smabocker-k630-djurenpanatthimlen",
+      "talk": "smabocker-k631-djurenpanatthimlen"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "telescope"
+     }
+    },
+    {
+     "id": "norrsken",
+     "title": "Norrsken",
+     "pictureWords": [
+      "stuga",
+      "solen",
+      "jorden",
+      "flygplan",
+      "näsan",
+      "fisk",
+      "mössa"
+     ],
+     "newWords": [
+      "norrsken",
+      "syre"
+     ],
+     "pages": {
+      "book": "smabocker-k629-norrsken",
+      "color": null,
+      "talk": "smabocker-k631-norrsken"
+     },
+     "cover": null
+    },
+    {
+     "id": "bilder-i-berget",
+     "title": "Bilder i berget",
+     "pictureWords": [
+      "sten",
+      "hjort",
+      "fot",
+      "våg",
+      "pensel",
+      "solen",
+      "sko"
+     ],
+     "newWords": [
+      "hällristning",
+      "Tanum"
+     ],
+     "pages": {
+      "book": "smabocker-k629-bilderiberget",
+      "color": null,
+      "talk": "smabocker-k631-bilderiberget"
+     },
+     "cover": null
+    },
+    {
+     "id": "nar-alla-fick-samma-tid",
+     "title": "När alla fick samma tid",
+     "pictureWords": [
+      "klocka",
+      "solen",
+      "häst",
+      "tåget",
+      "kalendern",
+      "jordglob"
+     ],
+     "newWords": [
+      "Göteborg",
+      "Stockholm"
+     ],
+     "pages": {
+      "book": "smabocker-k629-narallaficksammatid",
+      "color": null,
+      "talk": "smabocker-k631-narallaficksammatid"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "clock"
+     }
+    },
+    {
+     "id": "nagon-kom-pa-det",
+     "title": "Någon kom på det",
+     "pictureWords": [
+      "jacka",
+      "paket",
+      "taxi",
+      "rullator",
+      "soptunnan",
+      "linjal",
+      "penna"
+     ],
+     "newWords": [
+      "blixtlås",
+      "bältet"
+     ],
+     "pages": {
+      "book": "smabocker-k629-nagonkompadet",
+      "color": null,
+      "talk": "smabocker-k631-nagonkompadet"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "jacket"
+     }
+    },
+    {
+     "id": "medaljen-av-guld",
+     "title": "Medaljen av guld",
+     "pictureWords": [
+      "medalj",
+      "berg",
+      "papper",
+      "medicin",
+      "bok",
+      "duva",
+      "kalender"
+     ],
+     "newWords": [
+      "Nobelpriset",
+      "dynamit"
+     ],
+     "pages": {
+      "book": "smabocker-k629-medaljenavguld",
+      "color": null,
+      "talk": "smabocker-k631-medaljenavguld"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "medal"
+     }
+    },
+    {
+     "id": "uttern-ar-tillbaka",
+     "title": "Uttern är tillbaka",
+     "pictureWords": [
+      "utter",
+      "regnkappa",
+      "fisk",
+      "kartan",
+      "kalendern",
+      "bro",
+      "ån"
+     ],
+     "newWords": [
+      "gift"
+     ],
+     "pages": {
+      "book": "smabocker-k629-utternartillbaka",
+      "color": null,
+      "talk": "smabocker-k631-utternartillbaka"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "otter"
+     }
+    },
+    {
+     "id": "sex-sma-prickar",
+     "title": "Sex små prickar",
+     "pictureWords": [
+      "tärning",
+      "bok",
+      "ficklampa",
+      "papper",
+      "finger",
+      "medicin",
+      "lampa"
+     ],
+     "newWords": [
+      "Louis"
+     ],
+     "pages": {
+      "book": "smabocker-k629-sexsmaprickar",
+      "color": null,
+      "talk": "smabocker-k631-sexsmaprickar"
+     },
+     "cover": null
+    },
+    {
+     "id": "nar-potatisen-var-ny",
+     "title": "När potatisen var ny",
+     "pictureWords": [
+      "potatis",
+      "jordglob",
+      "blomma",
+      "spade",
+      "blad",
+      "gryta",
+      "chips"
+     ],
+     "newWords": [
+      "Sydamerika"
+     ],
+     "pages": {
+      "book": "smabocker-k629-narpotatisenvarny",
+      "color": null,
+      "talk": "smabocker-k631-narpotatisenvarny"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "potato"
+     }
+    },
+    {
+     "id": "lejonet-pa-vasa",
+     "title": "Lejonet på Vasa",
+     "pictureWords": [
+      "lejon",
+      "färger",
+      "våg",
+      "fisk",
+      "solen",
+      "hatt",
+      "hus"
+     ],
+     "newWords": [
+      "Vasa"
+     ],
+     "pages": {
+      "book": "smabocker-k629-lejonetpavasa",
+      "color": null,
+      "talk": "smabocker-k631-lejonetpavasa"
+     },
+     "cover": null
+    },
+    {
+     "id": "valen-pa-museet",
+     "title": "Valen på museet",
+     "pictureWords": [
+      "val",
+      "måttband",
+      "ögon",
+      "bänk",
+      "kalendern",
+      "jordglob",
+      "våg"
+     ],
+     "newWords": [
+      "blåval"
+     ],
+     "pages": {
+      "book": "smabocker-k629-valenpamuseet",
+      "color": null,
+      "talk": "smabocker-k631-valenpamuseet"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "whale"
+     }
+    },
+    {
+     "id": "en-stad-flyttar",
+     "title": "En stad flyttar",
+     "pictureWords": [
+      "hus",
+      "spik",
+      "berget",
+      "kyrkan",
+      "sköldpadda",
+      "ring",
+      "karta"
+     ],
+     "newWords": [
+      "Kiruna"
+     ],
+     "pages": {
+      "book": "smabocker-k629-enstadflyttar",
+      "color": null,
+      "talk": "smabocker-k631-enstadflyttar"
+     },
+     "cover": null
+    },
+    {
+     "id": "varldens-tyngsta-mynt",
+     "title": "Världens tyngsta mynt",
+     "pictureWords": [
+      "plånbok",
+      "våg",
+      "kastrull",
+      "kälke",
+      "papper",
+      "jeans",
+      "glass"
+     ],
+     "newWords": [
+      "mynt"
+     ],
+     "pages": {
+      "book": "smabocker-k629-varldenstyngstamynt",
+      "color": null,
+      "talk": "smabocker-k631-varldenstyngstamynt"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "kitchen_scale"
+     }
+    },
+    {
+     "id": "djur-i-vara-namn",
+     "title": "Djur i våra namn",
+     "pictureWords": [
+      "björn",
+      "varg",
+      "örn",
+      "lejon",
+      "duva",
+      "bi",
+      "bok"
+     ],
+     "newWords": [
+      "latin",
+      "Asad",
+      "arabiska"
+     ],
+     "pages": {
+      "book": "smabocker-k629-djurivaranamn",
+      "color": "smabocker-k630-djurivaranamn",
+      "talk": "smabocker-k631-djurivaranamn"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "bear"
+     }
+    },
+    {
+     "id": "ord-pa-langresa",
+     "title": "Ord på långresa",
+     "pictureWords": [
+      "apelsin",
+      "soffa",
+      "pyjamas",
+      "tulpan",
+      "tomat",
+      "pojke",
+      "jordglob"
+     ],
+     "newWords": [
+      "tomatl",
+      "poika",
+      "smorgasbord"
+     ],
+     "pages": {
+      "book": "smabocker-k629-ordpalangresa",
+      "color": null,
+      "talk": "smabocker-k631-ordpalangresa"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "orange"
+     }
+    },
+    {
+     "id": "skottdagen",
+     "title": "Skottdagen",
+     "pictureWords": [
+      "kalender",
+      "jorden",
+      "klockan",
+      "snö",
+      "tårta",
+      "ballong",
+      "paket"
+     ],
+     "newWords": [
+      "skottdagen",
+      "februari"
+     ],
+     "pages": {
+      "book": "smabocker-k629-skottdagen",
+      "color": null,
+      "talk": "smabocker-k631-skottdagen"
+     },
+     "cover": {
+      "theme": "bakery",
+      "noun": "cake"
      }
     }
    ]

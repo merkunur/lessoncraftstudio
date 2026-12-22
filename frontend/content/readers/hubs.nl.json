@@ -5419,10 +5419,7 @@
       "color": null,
       "talk": "leesboekjes-k631-koningsdag"
      },
-     "cover": {
-      "theme": "accessories",
-      "noun": "crown"
-     }
+     "cover": null
     },
     {
      "id": "pepernoten-bakken",
@@ -5441,10 +5438,7 @@
       "color": null,
       "talk": "leesboekjes-k631-pepernotenbakken"
      },
-     "cover": {
-      "theme": "kitchen tools",
-      "noun": "oven"
-     }
+     "cover": null
     }
    ]
   },
@@ -5473,10 +5467,7 @@
       "color": null,
       "talk": "leesboekjes-k631-wormkijkuit"
      },
-     "cover": {
-      "theme": "insects and bugs",
-      "noun": "worm"
-     }
+     "cover": null
     },
     {
      "id": "de-mier-is-sterk",
@@ -5754,10 +5745,7 @@
       "color": null,
       "talk": "leesboekjes-k631-naarheteiland"
      },
-     "cover": {
-      "theme": "vehicles",
-      "noun": "ferry"
-     }
+     "cover": null
     },
     {
      "id": "wat-komt-hier",
@@ -5830,10 +5818,7 @@
       "color": null,
       "talk": "leesboekjes-k631-indekas"
      },
-     "cover": {
-      "theme": "vegetables",
-      "noun": "tomato"
-     }
+     "cover": null
     },
     {
      "id": "appelmoes",
@@ -5953,6 +5938,1173 @@
      "cover": {
       "theme": "christmas",
       "noun": "star"
+     }
+    }
+   ]
+  },
+  {
+   "level": "F",
+   "slug": "niveau-f",
+   "hasPage": true,
+   "grades": [
+    1,
+    2
+   ],
+   "metaTitle": "Leesboekjes met plaatjes groep 3 en 4, niveau F",
+   "metaDescription": "Leesboekjes met plaatjes om te printen, niveau F: langere verhalen en weetjesboekjes, tot drie zinnen per bladzijde. Voor groep 3 en 4.",
+   "books": [
+    {
+     "id": "blad-na-blad",
+     "title": "Blad na blad",
+     "pictureWords": [
+      "rups",
+      "blad",
+      "vlinder"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-bladnablad",
+      "color": "leesboekjes-k630-bladnablad",
+      "talk": "leesboekjes-k631-bladnablad"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "caterpillar"
+     }
+    },
+    {
+     "id": "klepper-klepper",
+     "title": "Klepper, klepper!",
+     "pictureWords": [
+      "hamer",
+      "dak",
+      "ooievaar"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-klepperklepper",
+      "color": null,
+      "talk": "leesboekjes-k631-klepperklepper"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "hammer"
+     }
+    },
+    {
+     "id": "een-deur-onder-water",
+     "title": "Een deur onder water",
+     "pictureWords": [
+      "bever",
+      "stam",
+      "water"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-eendeuronderwater",
+      "color": null,
+      "talk": "leesboekjes-k631-eendeuronderwater"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "beaver"
+     }
+    },
+    {
+     "id": "een-vos-in-de-duinen",
+     "title": "Een vos in de duinen",
+     "pictureWords": [
+      "vos",
+      "boterham",
+      "braam"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-eenvosindeduinen",
+      "color": "leesboekjes-k630-eenvosindeduinen",
+      "talk": "leesboekjes-k631-eenvosindeduinen"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "fox"
+     }
+    },
+    {
+     "id": "de-snor-van-de-zeehond",
+     "title": "De snor van de zeehond",
+     "pictureWords": [
+      "zeehond",
+      "verrekijker",
+      "golf"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-desnorvandezeehond",
+      "color": null,
+      "talk": "leesboekjes-k631-desnorvandezeehond"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "seal"
+     }
+    },
+    {
+     "id": "krabben-vangen",
+     "title": "Krabben vangen",
+     "pictureWords": [
+      "zwemvest",
+      "krab",
+      "emmer"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-krabbenvangen",
+      "color": null,
+      "talk": "leesboekjes-k631-krabbenvangen"
+     },
+     "cover": null
+    },
+    {
+     "id": "lopen-op-de-zee",
+     "title": "Lopen op de zee",
+     "pictureWords": [
+      "laarzen",
+      "worm",
+      "horloge"
+     ],
+     "newWords": [
+      "wadpier"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-lopenopdezee",
+      "color": null,
+      "talk": "leesboekjes-k631-lopenopdezee"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "boots"
+     }
+    },
+    {
+     "id": "honderden-muggen",
+     "title": "Honderden muggen",
+     "pictureWords": [
+      "vleermuis",
+      "oor",
+      "mug"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-honderdenmuggen",
+      "color": null,
+      "talk": "leesboekjes-k631-honderdenmuggen"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "bat"
+     }
+    },
+    {
+     "id": "roffel-roffel",
+     "title": "Roffel, roffel!",
+     "pictureWords": [
+      "boom",
+      "specht",
+      "pimpelmees"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-roffelroffel",
+      "color": null,
+      "talk": "leesboekjes-k631-roffelroffel"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "woodpecker"
+     }
+    },
+    {
+     "id": "niet-plukken",
+     "title": "Niet plukken!",
+     "pictureWords": [
+      "paddenstoel",
+      "camera",
+      "lijst"
+     ],
+     "newWords": [
+      "paddenstoel"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-nietplukken",
+      "color": null,
+      "talk": "leesboekjes-k631-nietplukken"
+     },
+     "cover": null
+    },
+    {
+     "id": "een-spoor-van-kastanjes",
+     "title": "Een spoor van kastanjes",
+     "pictureWords": [
+      "boom",
+      "jas",
+      "kastanje"
+     ],
+     "newWords": [
+      "kastanjes"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-eenspoorvankastanjes",
+      "color": null,
+      "talk": "leesboekjes-k631-eenspoorvankastanjes"
+     },
+     "cover": null
+    },
+    {
+     "id": "het-groen-gaat-weg",
+     "title": "Het groen gaat weg",
+     "pictureWords": [
+      "blad",
+      "boom"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-hetgroengaatweg",
+      "color": null,
+      "talk": "leesboekjes-k631-hetgroengaatweg"
+     },
+     "cover": {
+      "theme": "miscellaneous",
+      "noun": "leaf"
+     }
+    },
+    {
+     "id": "dertig-graden",
+     "title": "Dertig graden!",
+     "pictureWords": [
+      "thermometer",
+      "broek",
+      "zon"
+     ],
+     "newWords": [
+      "dertig",
+      "thermometer",
+      "Brr"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-dertiggraden",
+      "color": null,
+      "talk": "leesboekjes-k631-dertiggraden"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "thermometer"
+     }
+    },
+    {
+     "id": "met-je-rug-naar-de-zon",
+     "title": "Met je rug naar de zon",
+     "pictureWords": [
+      "regent",
+      "zon",
+      "regenboog"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-metjerugnaardezon",
+      "color": null,
+      "talk": "leesboekjes-k631-metjerugnaardezon"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "sun"
+     }
+    },
+    {
+     "id": "wie-at-de-maan-op",
+     "title": "Wie at de maan op?",
+     "pictureWords": [
+      "maan",
+      "zon"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-wieatdemaanop",
+      "color": null,
+      "talk": "leesboekjes-k631-wieatdemaanop"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "moon"
+     }
+    },
+    {
+     "id": "is-het-ijs-dik-genoeg",
+     "title": "Is het ijs dik genoeg?",
+     "pictureWords": [
+      "boor",
+      "liniaal",
+      "schaatst"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-ishetijsdikgenoeg",
+      "color": null,
+      "talk": "leesboekjes-k631-ishetijsdikgenoeg"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "ruler"
+     }
+    },
+    {
+     "id": "zwemmen-met-kleren-aan",
+     "title": "Zwemmen met kleren aan",
+     "pictureWords": [
+      "broek",
+      "schoen",
+      "druppel"
+     ],
+     "newWords": [
+      "diploma"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-zwemmenmetklerenaan",
+      "color": null,
+      "talk": "leesboekjes-k631-zwemmenmetklerenaan"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "jeans"
+     }
+    },
+    {
+     "id": "stop-voor-de-eend",
+     "title": "Stop voor de eend!",
+     "pictureWords": [
+      "verkeersbrigadier",
+      "bus",
+      "eend"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-stopvoordeeend",
+      "color": null,
+      "talk": "leesboekjes-k631-stopvoordeeend"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "crossing_guard"
+     }
+    },
+    {
+     "id": "de-band-is-leeg",
+     "title": "De band is leeg",
+     "pictureWords": [
+      "fiets",
+      "emmer",
+      "pleister"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-debandisleeg",
+      "color": null,
+      "talk": "leesboekjes-k631-debandisleeg"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "bucket"
+     }
+    },
+    {
+     "id": "wat-rammelt-daar",
+     "title": "Wat rammelt daar?",
+     "pictureWords": [
+      "fiets",
+      "sleutel",
+      "lepel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-watrammeltdaar",
+      "color": null,
+      "talk": "leesboekjes-k631-watrammeltdaar"
+     },
+     "cover": {
+      "theme": "tools",
+      "noun": "spanner"
+     }
+    },
+    {
+     "id": "de-post-blijft-droog",
+     "title": "De post blijft droog",
+     "pictureWords": [
+      "postbezorger",
+      "paraplu",
+      "brief"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-depostblijftdroog",
+      "color": null,
+      "talk": "leesboekjes-k631-depostblijftdroog"
+     },
+     "cover": null
+    },
+    {
+     "id": "alles-moet-weg",
+     "title": "Alles moet weg!",
+     "pictureWords": [
+      "tas",
+      "mango",
+      "pompoen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-allesmoetweg",
+      "color": null,
+      "talk": "leesboekjes-k631-allesmoetweg"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "mango"
+     }
+    },
+    {
+     "id": "een-schaap-in-de-pan",
+     "title": "Een schaap in de pan",
+     "pictureWords": [
+      "garde",
+      "pan",
+      "schaap"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-eenschaapindepan",
+      "color": "leesboekjes-k630-eenschaapindepan",
+      "talk": "leesboekjes-k631-eenschaapindepan"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "frying_pan"
+     }
+    },
+    {
+     "id": "slaap-jij-al",
+     "title": "Slaap jij al?",
+     "pictureWords": [
+      "slaapzak",
+      "maan",
+      "beer"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-slaapjijal",
+      "color": null,
+      "talk": "leesboekjes-k631-slaapjijal"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "sleeping_bag"
+     }
+    },
+    {
+     "id": "gol",
+     "title": "Gol!",
+     "pictureWords": [
+      "kaart",
+      "bal",
+      "schiet"
+     ],
+     "newWords": [
+      "Nederlands"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-gol",
+      "color": null,
+      "talk": "leesboekjes-k631-gol"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "soccer"
+     }
+    }
+   ]
+  },
+  {
+   "level": "G",
+   "slug": "niveau-g",
+   "hasPage": true,
+   "grades": [
+    2,
+    2
+   ],
+   "metaTitle": "Leesboekjes met plaatjes groep 4 om te printen, niveau G",
+   "metaDescription": "Leesboekjes met plaatjes om te printen, niveau G: boekjes van zeven bladzijden met gesprekjes en tot drie zinnen per bladzijde. Voor groep 4.",
+   "books": [
+    {
+     "id": "bed-van-bladeren",
+     "title": "Bed van bladeren",
+     "pictureWords": [
+      "bladeren",
+      "sneeuw",
+      "zon",
+      "kever",
+      "schutting",
+      "schep",
+      "egel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-bedvanbladeren",
+      "color": null,
+      "talk": "leesboekjes-k631-bedvanbladeren"
+     },
+     "cover": null
+    },
+    {
+     "id": "drie-blauwe-eieren",
+     "title": "Drie blauwe eieren",
+     "pictureWords": [
+      "merel",
+      "gras",
+      "nest",
+      "kat",
+      "deur",
+      "worm",
+      "tulp"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-drieblauweeieren",
+      "color": null,
+      "talk": "leesboekjes-k631-drieblauweeieren"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "nest"
+     }
+    },
+    {
+     "id": "duizend-stippen",
+     "title": "Duizend stippen",
+     "pictureWords": [
+      "stippen",
+      "kikkervisje",
+      "vis",
+      "waterlelie",
+      "larve",
+      "steen",
+      "kikker"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-duizendstippen",
+      "color": null,
+      "talk": "leesboekjes-k631-duizendstippen"
+     },
+     "cover": null
+    },
+    {
+     "id": "de-kast-die-zoemt",
+     "title": "De kast die zoemt",
+     "pictureWords": [
+      "kast",
+      "handschoen",
+      "bij",
+      "kroon",
+      "bliksem",
+      "honing",
+      "theelepel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-dekastdiezoemt",
+      "color": null,
+      "talk": "leesboekjes-k631-dekastdiezoemt"
+     },
+     "cover": null
+    },
+    {
+     "id": "wormen-in-een-pot",
+     "title": "Wormen in een pot",
+     "pictureWords": [
+      "pot",
+      "worm",
+      "blad",
+      "plakband",
+      "gieter",
+      "zand",
+      "tuin"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-wormenineenpot",
+      "color": null,
+      "talk": "leesboekjes-k631-wormenineenpot"
+     },
+     "cover": null
+    },
+    {
+     "id": "bergen-in-het-gras",
+     "title": "Bergen in het gras",
+     "pictureWords": [
+      "gras",
+      "schep",
+      "boos",
+      "wormen",
+      "zaklamp",
+      "mol",
+      "bloem"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-bergeninhetgras",
+      "color": null,
+      "talk": "leesboekjes-k631-bergeninhetgras"
+     },
+     "cover": null
+    },
+    {
+     "id": "er-zit-niets-in",
+     "title": "Er zit niets in!",
+     "pictureWords": [
+      "schepnet",
+      "kom",
+      "watervlo",
+      "poelslak",
+      "larve",
+      "libel",
+      "eend"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-erzitnietsin",
+      "color": null,
+      "talk": "leesboekjes-k631-erzitnietsin"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "net"
+     }
+    },
+    {
+     "id": "wakker-blijven",
+     "title": "Wakker blijven!",
+     "pictureWords": [
+      "merrie",
+      "slaapzak",
+      "maan",
+      "klok",
+      "hooi",
+      "veulen",
+      "zon"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-wakkerblijven",
+      "color": null,
+      "talk": "leesboekjes-k631-wakkerblijven"
+     },
+     "cover": null
+    },
+    {
+     "id": "mag-ik-al-proeven",
+     "title": "Mag ik al proeven?",
+     "pictureWords": [
+      "koe",
+      "melk",
+      "lepel",
+      "mes",
+      "vergiet",
+      "zout",
+      "kaas"
+     ],
+     "newWords": [
+      "stremsel"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-magikalproeven",
+      "color": null,
+      "talk": "leesboekjes-k631-magikalproeven"
+     },
+     "cover": {
+      "theme": "breakfast",
+      "noun": "cheese"
+     }
+    },
+    {
+     "id": "de-boze-zwaan",
+     "title": "De boze zwaan",
+     "pictureWords": [
+      "zwaan",
+      "regen",
+      "hond",
+      "kat",
+      "zon",
+      "water"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-debozezwaan",
+      "color": null,
+      "talk": "leesboekjes-k631-debozezwaan"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "swan"
+     }
+    },
+    {
+     "id": "de-deur-is-dicht",
+     "title": "De deur is dicht",
+     "pictureWords": [
+      "sleutel",
+      "jas",
+      "tas",
+      "regen",
+      "raam",
+      "oor",
+      "deur"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-dedeurisdicht",
+      "color": null,
+      "talk": "leesboekjes-k631-dedeurisdicht"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "key"
+     }
+    },
+    {
+     "id": "opa-slaapt-niet",
+     "title": "Opa slaapt niet",
+     "pictureWords": [
+      "wekker",
+      "sloffen",
+      "melk",
+      "schaap",
+      "brood",
+      "boek",
+      "bed"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-opaslaaptniet",
+      "color": null,
+      "talk": "leesboekjes-k631-opaslaaptniet"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "alarm_clock"
+     }
+    },
+    {
+     "id": "een-doos-voor-twee",
+     "title": "Een doos voor twee",
+     "pictureWords": [
+      "koelkast",
+      "raket",
+      "boos",
+      "ster",
+      "appel",
+      "plakband",
+      "maan"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-eendoosvoortwee",
+      "color": null,
+      "talk": "leesboekjes-k631-eendoosvoortwee"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "rocket"
+     }
+    },
+    {
+     "id": "om-de-beurt",
+     "title": "Om de beurt!",
+     "pictureWords": [
+      "cadeau",
+      "wekker",
+      "boom",
+      "horloge",
+      "knie",
+      "hand",
+      "broers"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-omdebeurt",
+      "color": null,
+      "talk": "leesboekjes-k631-omdebeurt"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "present"
+     }
+    },
+    {
+     "id": "negen-wanten",
+     "title": "Negen wanten",
+     "pictureWords": [
+      "want",
+      "sneeuw",
+      "mand",
+      "touw",
+      "blij",
+      "jas"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-negenwanten",
+      "color": null,
+      "talk": "leesboekjes-k631-negenwanten"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "mitten"
+     }
+    },
+    {
+     "id": "lawaai-in-de-tent",
+     "title": "Lawaai in de tent",
+     "pictureWords": [
+      "tent",
+      "mug",
+      "zaklamp",
+      "rugzak",
+      "hond",
+      "hand",
+      "robot"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-lawaaiindetent",
+      "color": null,
+      "talk": "leesboekjes-k631-lawaaiindetent"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "flashlight"
+     }
+    },
+    {
+     "id": "de-strik-van-amal",
+     "title": "De strik van Amal",
+     "pictureWords": [
+      "schoen",
+      "touw",
+      "spaghetti",
+      "moe",
+      "konijn",
+      "strik",
+      "juf"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-destrikvanamal",
+      "color": null,
+      "talk": "leesboekjes-k631-destrikvanamal"
+     },
+     "cover": null
+    },
+    {
+     "id": "een-beetje-zout",
+     "title": "Een beetje zout",
+     "pictureWords": [
+      "soep",
+      "lepel",
+      "zout",
+      "zus",
+      "tafel",
+      "zee",
+      "glas"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-eenbeetjezout",
+      "color": null,
+      "talk": "leesboekjes-k631-eenbeetjezout"
+     },
+     "cover": null
+    },
+    {
+     "id": "op-nummer-zes",
+     "title": "Op nummer zes",
+     "pictureWords": [
+      "envelop",
+      "huis",
+      "hond",
+      "poes",
+      "laars",
+      "ogen",
+      "koekje"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-opnummerzes",
+      "color": null,
+      "talk": "leesboekjes-k631-opnummerzes"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "envelope"
+     }
+    },
+    {
+     "id": "zeven-ballen",
+     "title": "Zeven ballen",
+     "pictureWords": [
+      "bal",
+      "schutting",
+      "deur",
+      "boek",
+      "bank",
+      "koelkast"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-zevenballen",
+      "color": null,
+      "talk": "leesboekjes-k631-zevenballen"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "fence"
+     }
+    },
+    {
+     "id": "de-juf-in-de-cel",
+     "title": "De juf in de cel",
+     "pictureWords": [
+      "bus",
+      "agent",
+      "bank",
+      "deur",
+      "sleutel",
+      "paard",
+      "wortel"
+     ],
+     "newWords": [
+      "cel"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-dejufindecel",
+      "color": null,
+      "talk": "leesboekjes-k631-dejufindecel"
+     },
+     "cover": null
+    },
+    {
+     "id": "het-alarm-gaat",
+     "title": "Het alarm gaat!",
+     "pictureWords": [
+      "brandweerman",
+      "bed",
+      "laarzen",
+      "brandweerauto",
+      "slang",
+      "oven",
+      "kussen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-hetalarmgaat",
+      "color": null,
+      "talk": "leesboekjes-k631-hetalarmgaat"
+     },
+     "cover": null
+    },
+    {
+     "id": "stop-die-wagen",
+     "title": "Stop die wagen!",
+     "pictureWords": [
+      "vuilniswagen",
+      "bak",
+      "konijn",
+      "pyjama",
+      "man",
+      "handschoen",
+      "wasmachine"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-stopdiewagen",
+      "color": null,
+      "talk": "leesboekjes-k631-stopdiewagen"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "garbage_truck"
+     }
+    },
+    {
+     "id": "terug-in-de-tijd",
+     "title": "Terug in de tijd",
+     "pictureWords": [
+      "boterham",
+      "oven",
+      "deeg",
+      "molen",
+      "maaidorser",
+      "groen",
+      "korrel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-terugindetijd",
+      "color": null,
+      "talk": "leesboekjes-k631-terugindetijd"
+     },
+     "cover": null
+    },
+    {
+     "id": "spoor-vijf",
+     "title": "Spoor vijf",
+     "pictureWords": [
+      "trein",
+      "klok",
+      "trap",
+      "fluit",
+      "bank",
+      "hoed",
+      "cadeau"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-spoorvijf",
+      "color": null,
+      "talk": "leesboekjes-k631-spoorvijf"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "subway"
+     }
+    },
+    {
+     "id": "de-biet-lacht",
+     "title": "De biet lacht",
+     "pictureWords": [
+      "lampion",
+      "snoep",
+      "lamp",
+      "kast",
+      "biet",
+      "lepel",
+      "lampje"
+     ],
+     "newWords": [
+      "lampion"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-debietlacht",
+      "color": null,
+      "talk": "leesboekjes-k631-debietlacht"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "beetroot"
+     }
+    },
+    {
+     "id": "vier-avonden-lopen",
+     "title": "Vier avonden lopen",
+     "pictureWords": [
+      "schoen",
+      "zon",
+      "citroen",
+      "regent",
+      "bank",
+      "trommel",
+      "medaille"
+     ],
+     "newWords": [
+      "avondvierdaagse",
+      "kilometer"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-vieravondenlopen",
+      "color": null,
+      "talk": "leesboekjes-k631-vieravondenlopen"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "lemon"
+     }
+    },
+    {
+     "id": "keti-koti",
+     "title": "Keti Koti",
+     "pictureWords": [
+      "trommel",
+      "jurk",
+      "boek",
+      "kaart",
+      "zon",
+      "papier",
+      "banaan"
+     ],
+     "newWords": [
+      "Keti",
+      "Koti",
+      "Suriname"
+     ],
+     "pages": {
+      "book": "leesboekjes-k629-ketikoti",
+      "color": null,
+      "talk": "leesboekjes-k631-ketikoti"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "drum"
+     }
+    },
+    {
+     "id": "het-tiende-ei",
+     "title": "Het tiende ei",
+     "pictureWords": [
+      "ei",
+      "geit",
+      "varken",
+      "haan",
+      "kip",
+      "kuiken"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-hettiendeei",
+      "color": null,
+      "talk": "leesboekjes-k631-hettiendeei"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "rooster"
+     }
+    },
+    {
+     "id": "een-natte-dag",
+     "title": "Een natte dag",
+     "pictureWords": [
+      "bus",
+      "broodtrommel",
+      "regen",
+      "paraplu",
+      "plas",
+      "glijbaan",
+      "sok"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "leesboekjes-k629-eennattedag",
+      "color": null,
+      "talk": "leesboekjes-k631-eennattedag"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "sock"
      }
     }
    ]

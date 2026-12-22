@@ -5,13 +5,15 @@
 0. **THE 2x USAGE PERIOD IS ON (operator 2026-12-21): PLAN §0.0 first.** Swedish, French, Norwegian and Dutch in parallel, up to
    12 Opus agents (5 rendering). Where a line below says "2 agents" or "Swedish only / next language after", §0.0 wins.
    Ready: `scripts/daily/shared-put.js` (tested), `lcs-stage-d/stage-p/` (RESERVED.md, PRIMER-COMMON.md, folders per language).
-   **State after round 2 (LOG 2026-12-22).** Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
+   **State after round 3 (LOG 2026-12-22 (2)).** Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
    (read it first, also its last section "Owed"); briefs `stage-p/briefs/`, progress `stage-p/progress/<batch>.md`, review findings `stage-p/<loc>/<batch>/REVIEW*.tsv`.
-   - **Readers:** live sv 237, nl 182, no 180, fr 60. In work: sv 1b (the last 63); nl 2b (55), then 2c (63); no 2b (60), then 2c (60);
-     fr 1b (60, in review), 2a (60), 2b (60), then 2c (60) (`RDR-NEXT.md`, titles in `stage-p/<loc>/PLAN-300.md`).
-     Publish: `stage-p/publish/pubq.sh "<name> <loc> <READY-ids> <zip folder>"` (trial, then live only when the trial is clean; in place: `pub-upd.sh` + `updman.js`) → in the clean copy
-     `after-publish.sh rdr k628,k629,k630,k631` → `live-list.sh <loc>` → `build-hubs.js <live> --locale=` → `gate-hubs.js --live= --locale=` → deploy.
-   - **Pages:** sv svenska + maths förskoleklass (35 types, in review), svenska/thinking åk 1-3 and fr CP français being built, sv NO/SO förskoleklass being built; then sv world åk 1, 2, 3; fr GS/CE1/CE2; nl; no (lists `frontend/content/units/lists/`, plans `year/YEAR-ADAPT.<loc>.*`).
+   - **Readers:** live sv 300 (COMPLETE), nl 237, no 180, fr 180. In work: nl 2c (63); no 2b (60, fix round), 2c (60); fr 2b (60, fix round), 2c (60)
+     (`RDR-NEXT.md`, titles in `stage-p/<loc>/PLAN-300.md`). Publish: `stage-p/publish/pubq-own.sh "<name> <loc> <READY-ids> <zip folder>"` (own server folder, trial, then live only when
+     the trial is clean; in place: `updman.js` + `pub-upd-own.sh`) → in the clean copy `C:/Users/rkgen/lcs-wt` `after-publish.sh rdx k628,k629,k630,k631` (NOT the prefix rdr) → `live-list.sh <loc>`
+     → `build-hubs.js <live> --locale=` → `gate-hubs.js --live= --locale=` → deploy. To do then: `stage-p/progress/publish-todo.md`.
+   - **Pages:** sv förskoleklass (yfw, yhc) and åk 1-3 language (yfx) ONLINE, in no lesson yet; sv NO/SO förskoleklass (yfy) reviewed, ZIPs being made; yhd (code page, calendar) waits for the deploy of `topics-taxonomy.json`;
+     sv world åk 1 (yfz), åk 2 (yha), åk 3 (yhb) and fr CP français (yia) being built. Next: the Swedish units builder (`briefs/BUILD-UNITS.md`, `progress/for-units-sv.md`), fr GS/CE1/CE2; nl; no.
+   - **Checks:** sv NO/SO being finished; fr maths checks, sub days, checklists and the French interface texts started (`progress/fr-math-checks.md`); nl and no the same way after it.
    - **Then:** units with notes and guides, checks, sub lessons, checklist pages per subject (HOWTO.md), native review of `stage-p/platform/STRINGS.{fr,nl,no}.md`, preschool themes ×4, defects per language, the one maker release, the Finnish prompt.
    - A commit during parallel work: a clean worktree with only the finished files (`stage-p/publish/wt-files.sh` is the example), gates there, commit, `git reset --mixed <sha>` in the main folder, push. The copy needs
      `out/teaching-graph/decks.tsv`, `out/curricula/<l>` and, of `out/makers`, `versions.json` + each maker's current `templates.json`: without them `build-assets.js` gives hundreds of lessons a wrong maker link.

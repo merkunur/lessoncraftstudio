@@ -71,6 +71,9 @@ check('age_range from id prefix (K/G1/G2/G3)', function () {
   assert.strictEqual(ageRangeForSpec({ id: 'G1-118' }), '6-8');
   assert.strictEqual(ageRangeForSpec({ id: 'G2-235' }), '7-9');
   assert.strictEqual(ageRangeForSpec({ id: 'G3-341' }), '8-10');
+  // the unit's own band wins over the language's band of the type (books of årskurs 2, 2026-12-22)
+  assert.strictEqual(ageRangeForSpec({ id: 'K-629', gradeBand: 'K', ageRangeByLocale: { sv: '6-8' } }, 'sv', 'G2', 'G2'), '7-9');
+  assert.strictEqual(ageRangeForSpec({ id: 'K-629', gradeBand: 'K', ageRangeByLocale: { sv: '6-8' } }, 'sv', 'K', null), '6-8');
   const m = makeManifest('K-002');
   assert.strictEqual(m.age_range, '5-7');
   assert.strictEqual(m.metadata.age_range, '5-7');

@@ -36,10 +36,10 @@ module.exports = [
     note: 'Si sammen hva bildene viser før dere leser: en robot, ei dukke, en hamster. Setningen er den samme på hver side, og det siste ordet skifter. Hamsteren har rømt og gjemt seg blant lekene. Hva ligger i lekekassa hjemme hos barnet?' },
   { id: 'i-hagen', series: 'theme', level: 'A', title: 'I hagen', newWords: ['hagen'],
     cover: line('valentine bw 2', 'spring', 'tulip', 'tulipan'),
-    pics: [line('valentine bw 2', 'spring', 'tulip', 'tulipan'), line('nature bw', 'spring', 'butterfly', 'sommerfugl'), line('bugs bw', 'spring', 'worm', 'meitemark')],
+    pics: [line('valentine bw 2', 'spring', 'tulip', 'tulipan'), line('nature bw', 'spring', 'butterfly', 'sommerfugl'), line('bugs bw/worm', 'sachunterricht', 'daggmask', 'meitemark')],
     pages: ['Se, en tulipan!', 'Se, en sommerfugl!', 'Og se, | en meitemark!'],
     talk: ['Hvem i boka kan fly?', 'Hva i boka er en blomst?'],
-    note: 'Si sammen hva bildene viser før dere leser: en tulipan, en sommerfugl, en meitemark. Les utropstegnet: Da skal stemmen være glad! Meitemarken på bildet smiler. Ekte meitemarker har verken øyne eller smil, men de er viktige for jorda i hagen.' },
+    note: 'Si sammen hva bildene viser før dere leser: en tulipan, en sommerfugl, en meitemark. Les utropstegnet: Da skal stemmen være glad! En meitemark har verken øyne eller smil, men den er viktig for jorda i hagen. (På fargeleggingsarket smiler den, men det er bare på liksom.)' },
 
   /* ---------- B: åtte ord, én setning ---------- */
   { id: 'i-svommehallen', series: 'theme', level: 'B', title: 'I svømmehallen', newWords: ['svømmehallen'],
@@ -82,7 +82,7 @@ module.exports = [
     note: 'Si sammen hva bildene viser før dere leser: en spade, kanna, solsikka. Mellom side 3 og 4 går det mange uker. Så gjerne et solsikkefrø i mai: to centimeter ned i jorda, på en solrik plass. En solsikke kan bli over to meter høy. Mål den med barnet!' },
   { id: 'hos-tannlegen', series: 'theme', level: 'C', title: 'Hos tannlegen', newWords: ['tannlegen'],
     cover: art('los-tand', 'tann'),
-    pics: [art('los-tand', 'tann'), art('leende-mun', 'munnen'), pic('around the house', 'toothbrush', 'tannbørste')],
+    pics: [art('los-tand', 'tann'), art('apen-munn', 'munnen'), pic('around the house', 'toothbrush', 'tannbørste')],
     pages: ['Jeg er hos tannlegen. | Ei tann er løs!', 'Jeg åpner munnen. | «Så fine tenner!» | sier tannlegen.', 'Så får jeg | en ny tannbørste!'],
     talk: ['Hva får barnet av tannlegen?', 'Har du hatt ei løs tann?'],
     note: 'Si sammen hva bildene viser før dere leser: ei løs tann, munnen, en tannbørste. Når barn er rundt seks år, begynner melketennene å løsne. Det er helt vanlig. Finn anførselstegnene på side 3: Der snakker tannlegen. Tannlege er gratis for alle barn i Norge.' },

@@ -29,9 +29,9 @@ const ABOUT = {
   D: 'des histoires et des documentaires, deux phrases par page et moins d\'appui sur l\'image',
   E: 'des histoires et des documentaires, jusqu\'à trois phrases et quinze mots par page',
   F: 'des histoires et des documentaires plus longs, jusqu\'à trois phrases par page',
-  G: 'des livrets de sept pages, avec des dialogues et jusqu\'à trois phrases par page',
-  H: 'des livrets de sept pages, avec des histoires plus longues et des documentaires',
-  I: 'des livrets de sept pages, aux textes plus longs et au vocabulaire plus riche',
+  G: 'des livres de sept pages, avec des dialogues et jusqu\'à trois phrases par page',
+  H: 'des livres de sept pages, avec des histoires plus longues et des documentaires',
+  I: 'des livres de sept pages, aux textes plus longs et au vocabulaire plus riche',
 };
 module.exports = {
   setSlug: (n) => `etape-${n}`,

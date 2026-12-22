@@ -3367,6 +3367,1502 @@
   "parse": "w:w o:o r:r d:d e:q n:n",
   "stage": 15
  },
+ "per": {
+  "parse": "p:p e:e r:r",
+  "stage": 3
+ },
+ "paar": {
+  "parse": "p:p aa:aa r:r",
+  "stage": 3
+ },
+ "ken": {
+  "parse": "k:k e:e n:n",
+  "stage": 3
+ },
+ "meet": {
+  "parse": "m:m ee:ee t:t",
+  "stage": 4
+ },
+ "baan": {
+  "parse": "b:b aa:aa n:n",
+  "stage": 4
+ },
+ "roer": {
+  "parse": "r:r oe:oe r:r",
+  "stage": 4
+ },
+ "zien": {
+  "parse": "z:z ie:ie n:n",
+  "stage": 5
+ },
+ "vier": {
+  "parse": "v:v ie:ie r:r",
+  "stage": 5
+ },
+ "zet": {
+  "parse": "z:z e:e t:t",
+  "stage": 5
+ },
+ "kier": {
+  "parse": "k:k ie:ie r:r",
+  "stage": 5
+ },
+ "biet": {
+  "parse": "b:b ie:ie t:t",
+  "stage": 5
+ },
+ "pot": {
+  "parse": "p:p o:o t:t",
+  "stage": 6
+ },
+ "ton": {
+  "parse": "t:t o:o n:n",
+  "stage": 6
+ },
+ "viel": {
+  "parse": "v:v ie:ie l:l",
+  "stage": 6
+ },
+ "leek": {
+  "parse": "l:l ee:ee k:k",
+  "stage": 6
+ },
+ "loon": {
+  "parse": "l:l oo:oo n:n",
+  "stage": 6
+ },
+ "gol": {
+  "parse": "g:g o:o l:l",
+  "stage": 7
+ },
+ "duik": {
+  "parse": "d:d ui:ui k:k",
+  "stage": 7
+ },
+ "lag": {
+  "parse": "l:l a:a g:g",
+  "stage": 7
+ },
+ "kun": {
+  "parse": "k:k u:u n:n",
+  "stage": 7
+ },
+ "lust": {
+  "parse": "l:l u:u s:s t:t",
+  "stage": 10
+ },
+ "knaagt": {
+  "parse": "k:k n:n aa:aa g:g t:t",
+  "stage": 10
+ },
+ "zelf": {
+  "parse": "z:z e:e l:l f:f",
+  "stage": 10
+ },
+ "hapt": {
+  "parse": "h:h a:a p:p t:t",
+  "stage": 10
+ },
+ "snor": {
+  "parse": "s:s n:n o:o r:r",
+  "stage": 10
+ },
+ "knijpt": {
+  "parse": "k:k n:n ij:ei p:p t:t",
+  "stage": 10
+ },
+ "als": {
+  "parse": "a:a l:l s:s",
+  "stage": 10
+ },
+ "raapt": {
+  "parse": "r:r aa:aa p:p t:t",
+  "stage": 10
+ },
+ "twaalf": {
+  "parse": "t:t w:w aa:aa l:l f:f",
+  "stage": 10
+ },
+ "groep": {
+  "parse": "g:g r:r oe:oe p:p",
+  "stage": 10
+ },
+ "plakt": {
+  "parse": "p:p l:l a:a k:k t:t",
+  "stage": 10
+ },
+ "post": {
+  "parse": "p:p o:o s:s t:t",
+  "stage": 10
+ },
+ "wijst": {
+  "parse": "w:w ij:ei s:s t:t",
+  "stage": 10
+ },
+ "kent": {
+  "parse": "k:k e:e n:n t:t",
+  "stage": 10
+ },
+ "rolt": {
+  "parse": "r:r o:o l:l t:t",
+  "stage": 10
+ },
+ "hart": {
+  "parse": "h:h a:a r:r t:t",
+  "stage": 10
+ },
+ "klopt": {
+  "parse": "k:k l:l o:o p:p t:t",
+  "stage": 10
+ },
+ "smak": {
+  "parse": "s:s m:m a:a k:k",
+  "stage": 10
+ },
+ "sluipt": {
+  "parse": "s:s l:l ui:ui p:p t:t",
+  "stage": 10
+ },
+ "slot": {
+  "parse": "s:s l:l o:o t:t",
+  "stage": 10
+ },
+ "drijft": {
+  "parse": "d:d r:r ij:ei f:f t:t",
+  "stage": 10
+ },
+ "stip": {
+  "parse": "s:s t:t i:i p:p",
+  "stage": 10
+ },
+ "loert": {
+  "parse": "l:l oe:oe r:r t:t",
+  "stage": 10
+ },
+ "trapt": {
+  "parse": "t:t r:r a:a p:p t:t",
+  "stage": 10
+ },
+ "staart": {
+  "parse": "s:s t:t aa:aa r:r t:t",
+  "stage": 10
+ },
+ "zoemt": {
+  "parse": "z:z oe:oe m:m t:t",
+  "stage": 10
+ },
+ "haalt": {
+  "parse": "h:h aa:aa l:l t:t",
+  "stage": 10
+ },
+ "elk": {
+  "parse": "e:e l:l k:k",
+  "stage": 10
+ },
+ "vult": {
+  "parse": "v:v u:u l:l t:t",
+  "stage": 10
+ },
+ "trots": {
+  "parse": "t:t r:r o:o t:t s:s",
+  "stage": 10
+ },
+ "kiept": {
+  "parse": "k:k ie:ie p:p t:t",
+  "stage": 10
+ },
+ "hupt": {
+  "parse": "h:h u:u p:p t:t",
+  "stage": 10
+ },
+ "punt": {
+  "parse": "p:p u:u n:n t:t",
+  "stage": 10
+ },
+ "plots": {
+  "parse": "p:p l:l o:o t:t s:s",
+  "stage": 10
+ },
+ "klaar": {
+  "parse": "k:k l:l aa:aa r:r",
+  "stage": 10
+ },
+ "slaat": {
+  "parse": "s:s l:l aa:aa t:t",
+  "stage": 10
+ },
+ "sliep": {
+  "parse": "s:s l:l ie:ie p:p",
+  "stage": 10
+ },
+ "roert": {
+  "parse": "r:r oe:oe r:r t:t",
+  "stage": 10
+ },
+ "drukt": {
+  "parse": "d:d r:r u:u k:k t:t",
+  "stage": 10
+ },
+ "blaast": {
+  "parse": "b:b l:l aa:aa s:s t:t",
+  "stage": 10
+ },
+ "leest": {
+  "parse": "l:l ee:ee s:s t:t",
+  "stage": 10
+ },
+ "stem": {
+  "parse": "s:s t:t e:e m:m",
+  "stage": 10
+ },
+ "kraakt": {
+  "parse": "k:k r:r aa:aa k:k t:t",
+  "stage": 10
+ },
+ "broers": {
+  "parse": "b:b r:r oe:oe r:r s:s",
+  "stage": 10
+ },
+ "stept": {
+  "parse": "s:s t:t e:e p:p t:t",
+  "stage": 10
+ },
+ "duurt": {
+  "parse": "d:d uu:uu r:r t:t",
+  "stage": 10
+ },
+ "steekt": {
+  "parse": "s:s t:t ee:ee k:k t:t",
+  "stage": 10
+ },
+ "plein": {
+  "parse": "p:p l:l ei:ei n:n",
+  "stage": 10
+ },
+ "sliert": {
+  "parse": "s:s l:l ie:ie r:r t:t",
+  "stage": 10
+ },
+ "lukt": {
+  "parse": "l:l u:u k:k t:t",
+  "stage": 10
+ },
+ "kruis": {
+  "parse": "k:k r:r ui:ui s:s",
+  "stage": 10
+ },
+ "proeft": {
+  "parse": "p:p r:r oe:oe f:f t:t",
+  "stage": 10
+ },
+ "help": {
+  "parse": "h:h e:e l:l p:p",
+  "stage": 10
+ },
+ "blaft": {
+  "parse": "b:b l:l a:a f:f t:t",
+  "stage": 10
+ },
+ "bromt": {
+  "parse": "b:b r:r o:o m:m t:t",
+  "stage": 10
+ },
+ "naast": {
+  "parse": "n:n aa:aa s:s t:t",
+  "stage": 10
+ },
+ "kwam": {
+  "parse": "k:k w:w a:a m:m",
+  "stage": 10
+ },
+ "vrij": {
+  "parse": "v:v r:r ij:ei",
+  "stage": 10
+ },
+ "knop": {
+  "parse": "k:k n:n o:o p:p",
+  "stage": 10
+ },
+ "gist": {
+  "parse": "g:g i:i s:s t:t",
+  "stage": 10
+ },
+ "graan": {
+  "parse": "g:g r:r aa:aa n:n",
+  "stage": 10
+ },
+ "snikt": {
+  "parse": "s:s n:n i:i k:k t:t",
+  "stage": 10
+ },
+ "elf": {
+  "parse": "e:e l:l f:f",
+  "stage": 10
+ },
+ "holt": {
+  "parse": "h:h o:o l:l t:t",
+  "stage": 10
+ },
+ "deelt": {
+  "parse": "d:d ee:ee l:l t:t",
+  "stage": 10
+ },
+ "kunt": {
+  "parse": "k:k u:u n:n t:t",
+  "stage": 10
+ },
+ "laars": {
+  "parse": "l:l aa:aa r:r s:s",
+  "stage": 10
+ },
+ "soms": {
+  "parse": "s:s o:o m:m s:s",
+  "stage": 10
+ },
+ "poetst": {
+  "parse": "p:p oe:oe t:t s:s t:t",
+  "stage": 11
+ },
+ "schiet": {
+  "parse": "sch:sch ie:ie t:t",
+  "stage": 11
+ },
+ "schrikt": {
+  "parse": "sch:sch r:r i:i k:k t:t",
+  "stage": 11
+ },
+ "langs": {
+  "parse": "l:l a:a ng:ng s:s",
+  "stage": 11
+ },
+ "schenkt": {
+  "parse": "sch:sch e:e nk:nk t:t",
+  "stage": 11
+ },
+ "snurkt": {
+  "parse": "s:s n:n u:u r:r k:k t:t",
+  "stage": 11
+ },
+ "schuift": {
+  "parse": "sch:sch ui:ui f:f t:t",
+  "stage": 11
+ },
+ "zelfs": {
+  "parse": "z:z e:e l:l f:f s:s",
+  "stage": 11
+ },
+ "durft": {
+  "parse": "d:d u:u r:r f:f t:t",
+  "stage": 11
+ },
+ "flitst": {
+  "parse": "f:f l:l i:i t:t s:s t:t",
+  "stage": 11
+ },
+ "mengt": {
+  "parse": "m:m e:e ng:ng t:t",
+  "stage": 11
+ },
+ "strikt": {
+  "parse": "s:s t:t r:r i:i k:k t:t",
+  "stage": 11
+ },
+ "eb": {
+  "parse": "e:e b:p",
+  "stage": 12
+ },
+ "gids": {
+  "parse": "g:g i:i d:t s:s",
+  "stage": 12
+ },
+ "band": {
+  "parse": "b:b a:a n:n d:t",
+  "stage": 12
+ },
+ "blub": {
+  "parse": "b:b l:l u:u b:p",
+  "stage": 12
+ },
+ "land": {
+  "parse": "l:l a:a n:n d:t",
+  "stage": 12
+ },
+ "jacht": {
+  "parse": "j:j a:a ch:g t:t",
+  "stage": 12
+ },
+ "broedt": {
+  "parse": "b:b r:r oe:oe dt:t",
+  "stage": 12
+ },
+ "steeds": {
+  "parse": "s:s t:t ee:ee d:t s:s",
+  "stage": 12
+ },
+ "glad": {
+  "parse": "g:g l:l a:a d:t",
+  "stage": 12
+ },
+ "zucht": {
+  "parse": "z:z u:u ch:g t:t",
+  "stage": 12
+ },
+ "snijdt": {
+  "parse": "s:s n:n ij:ei dt:t",
+  "stage": 12
+ },
+ "wijd": {
+  "parse": "w:w ij:ei d:t",
+  "stage": 12
+ },
+ "brandt": {
+  "parse": "b:b r:r a:a n:n dt:t",
+  "stage": 12
+ },
+ "bindt": {
+  "parse": "b:b i:i n:n dt:t",
+  "stage": 12
+ },
+ "glijdt": {
+  "parse": "g:g l:l ij:ei dt:t",
+  "stage": 12
+ },
+ "rijdt": {
+  "parse": "r:r ij:ei dt:t",
+  "stage": 12
+ },
+ "brand": {
+  "parse": "b:b r:r a:a n:n d:t",
+  "stage": 12
+ },
+ "stond": {
+  "parse": "s:s t:t o:o n:n d:t",
+  "stage": 12
+ },
+ "beurt": {
+  "parse": "b:b eur:eur t:t",
+  "stage": 13
+ },
+ "kraait": {
+  "parse": "k:k r:r aai:aai t:t",
+  "stage": 13
+ },
+ "honger": {
+  "parse": "h:h o:o ng:ng e:q r:r",
+  "stage": 15
+ },
+ "klepper": {
+  "parse": "k:k l:l e:e pp:p e:q r:r",
+  "stage": 15
+ },
+ "buurman": {
+  "parse": "b:b uu:uu r:r m:m a:a n:n",
+  "stage": 15
+ },
+ "iemand": {
+  "parse": "ie:ie m:m a:a n:n d:t",
+  "stage": 15
+ },
+ "tanden": {
+  "parse": "t:t a:a n:n d:d e:q n:n",
+  "stage": 15
+ },
+ "groeien": {
+  "parse": "g:g r:r oei:oei e:q n:n",
+  "stage": 15
+ },
+ "takken": {
+  "parse": "t:t a:a kk:k e:q n:n",
+  "stage": 15
+ },
+ "duinen": {
+  "parse": "d:d ui:ui n:n e:q n:n",
+  "stage": 15
+ },
+ "blijven": {
+  "parse": "b:b l:l ij:ei v:v e:q n:n",
+  "stage": 15
+ },
+ "krabben": {
+  "parse": "k:k r:r a:a bb:b e:q n:n",
+  "stage": 15
+ },
+ "vangen": {
+  "parse": "v:v a:a ng:ng e:q n:n",
+  "stage": 15
+ },
+ "steiger": {
+  "parse": "s:s t:t ei:ei g:g e:q r:r",
+  "stage": 15
+ },
+ "plakken": {
+  "parse": "p:p l:l a:a kk:k e:q n:n",
+  "stage": 15
+ },
+ "daaronder": {
+  "parse": "d:d aa:aa r:r o:o n:n d:d e:q r:r",
+  "stage": 15
+ },
+ "wadpier": {
+  "parse": "w:w a:a d:d p:p ie:ie r:r",
+  "stage": 15
+ },
+ "honderden": {
+  "parse": "h:h o:o n:n d:d e:q r:r d:d e:q n:n",
+  "stage": 15
+ },
+ "roffel": {
+  "parse": "r:r o:o ff:f e:q l:l",
+  "stage": 15
+ },
+ "niemand": {
+  "parse": "n:n ie:ie m:m a:a n:n d:t",
+  "stage": 15
+ },
+ "plukken": {
+  "parse": "p:p l:l u:u kk:k e:q n:n",
+  "stage": 15
+ },
+ "jaszak": {
+  "parse": "j:j a:a s:s + z:z a:a k:k",
+  "stage": 15
+ },
+ "rusten": {
+  "parse": "r:r u:u s:s t:t e:q n:n",
+  "stage": 15
+ },
+ "korte": {
+  "parse": "k:k o:o r:r t:t e:q",
+  "stage": 15
+ },
+ "erheen": {
+  "parse": "e:e r:r h:h ee:ee n:n",
+  "stage": 15
+ },
+ "alleen": {
+  "parse": "a:a ll:l ee:ee n:n",
+  "stage": 15
+ },
+ "ijsmeester": {
+  "parse": "ij:ei s:s + m:m ee:ee s:s t:t e:q r:r",
+  "stage": 15
+ },
+ "zwemmen": {
+  "parse": "z:z w:w e:e mm:m e:q n:n",
+  "stage": 15
+ },
+ "zwembad": {
+  "parse": "z:z w:w e:e m:m b:b a:a d:t",
+  "stage": 15
+ },
+ "omhoog": {
+  "parse": "o:o m:m h:h oo:oo g:g",
+  "stage": 15
+ },
+ "hobbel": {
+  "parse": "h:h o:o bb:b e:q l:l",
+  "stage": 15
+ },
+ "allebei": {
+  "parse": "a:a ll:l e:q b:b ei:ei",
+  "stage": 15
+ },
+ "rammelt": {
+  "parse": "r:r a:a mm:m e:q l:l t:t",
+  "stage": 15
+ },
+ "rammel": {
+  "parse": "r:r a:a mm:m e:q l:l",
+  "stage": 15
+ },
+ "alles": {
+  "parse": "a:a ll:l e:q s:s",
+  "stage": 15
+ },
+ "broodtrommel": {
+  "parse": "b:b r:r oo:oo d:t + t:t r:r o:o mm:m e:q l:l",
+  "stage": 15
+ },
+ "koopman": {
+  "parse": "k:k oo:oo p:p m:m a:a n:n",
+  "stage": 15
+ },
+ "krijgen": {
+  "parse": "k:k r:r ij:ei g:g e:q n:n",
+  "stage": 15
+ },
+ "arme": {
+  "parse": "a:a r:r m:m e:q",
+  "stage": 15
+ },
+ "woorden": {
+  "parse": "w:w oor:oor d:d e:q n:n",
+  "stage": 15
+ },
+ "welterusten": {
+  "parse": "w:w e:e l:l t:t e:q r:r u:u s:s t:t e:q n:n",
+  "stage": 15
+ },
+ "langzaam": {
+  "parse": "l:l a:a ng:ng z:z aa:aa m:m",
+  "stage": 15
+ },
+ "april": {
+  "parse": "a:a p:p r:r i:i l:l",
+  "stage": 15
+ },
+ "eromheen": {
+  "parse": "e:e r:r + o:o m:m + h:h ee:ee n:n",
+  "stage": 15
+ },
+ "erdoor": {
+  "parse": "e:e r:r d:d oor:oor",
+  "stage": 15
+ },
+ "blauwe": {
+  "parse": "b:b l:l auw:ou e:q",
+  "stage": 15
+ },
+ "eieren": {
+  "parse": "ei:ei e:q r:r e:q n:n",
+  "stage": 15
+ },
+ "modder": {
+  "parse": "m:m o:o dd:d e:q r:r",
+  "stage": 15
+ },
+ "stippen": {
+  "parse": "s:s t:t i:i pp:p e:q n:n",
+  "stage": 15
+ },
+ "eigen": {
+  "parse": "ei:ei g:g e:q n:n",
+  "stage": 15
+ },
+ "duizend": {
+  "parse": "d:d ui:ui z:z e:q n:n d:t",
+  "stage": 15
+ },
+ "voorjaar": {
+  "parse": "v:v oor:oor j:j aa:aa r:r",
+  "stage": 15
+ },
+ "pudding": {
+  "parse": "p:p u:u dd:d i:i ng:ng",
+  "stage": 15
+ },
+ "zwarte": {
+  "parse": "z:z w:w a:a r:r t:t e:q",
+  "stage": 15
+ },
+ "tussen": {
+  "parse": "t:t u:u ss:s e:q n:n",
+  "stage": 15
+ },
+ "planten": {
+  "parse": "p:p l:l a:a n:n t:t e:q n:n",
+  "stage": 15
+ },
+ "achter": {
+  "parse": "a:a ch:g t:t e:q r:r",
+  "stage": 15
+ },
+ "ontsnapt": {
+  "parse": "o:o n:n t:t s:s n:n a:a p:p t:t",
+  "stage": 15
+ },
+ "korter": {
+  "parse": "k:k o:o r:r t:t e:q r:r",
+  "stage": 15
+ },
+ "werden": {
+  "parse": "w:w e:e r:r d:d e:q n:n",
+  "stage": 15
+ },
+ "schooltuin": {
+  "parse": "sch:sch oo:oo l:l t:t ui:ui n:n",
+  "stage": 15
+ },
+ "vreemde": {
+  "parse": "v:v r:r ee:ee m:m d:d e:q",
+  "stage": 15
+ },
+ "imker": {
+  "parse": "i:i m:m k:k e:q r:r",
+  "stage": 15
+ },
+ "duizenden": {
+  "parse": "d:d ui:ui z:z e:q n:n d:d e:q n:n",
+  "stage": 15
+ },
+ "bijen": {
+  "parse": "b:b ij:ei e:q n:n",
+  "stage": 15
+ },
+ "ander": {
+  "parse": "a:a n:n d:d e:q r:r",
+  "stage": 15
+ },
+ "vliegen": {
+  "parse": "v:v l:l ie:ie g:g e:q n:n",
+  "stage": 15
+ },
+ "binnen": {
+  "parse": "b:b i:i nn:n e:q n:n",
+  "stage": 15
+ },
+ "wormen": {
+  "parse": "w:w o:o r:r m:m e:q n:n",
+  "stage": 15
+ },
+ "aarde": {
+  "parse": "aa:aa r:r d:d e:q",
+  "stage": 15
+ },
+ "lijken": {
+  "parse": "l:l ij:ei k:k e:q n:n",
+  "stage": 15
+ },
+ "elkaar": {
+  "parse": "e:e l:l k:k aa:aa r:r",
+  "stage": 15
+ },
+ "houden": {
+  "parse": "h:h ou:ou d:d e:q n:n",
+  "stage": 15
+ },
+ "donker": {
+  "parse": "d:d o:o nk:nk e:q r:r",
+  "stage": 15
+ },
+ "gangen": {
+  "parse": "g:g a:a ng:ng e:q n:n",
+  "stage": 15
+ },
+ "bergen": {
+  "parse": "b:b e:e r:r g:g e:q n:n",
+  "stage": 15
+ },
+ "ochtend": {
+  "parse": "o:o ch:g t:t e:q n:n d:t",
+  "stage": 15
+ },
+ "ermee": {
+  "parse": "e:e r:r m:m ee:ee",
+  "stage": 15
+ },
+ "volgende": {
+  "parse": "v:v o:o l:l g:g e:q n:n d:d e:q",
+  "stage": 15
+ },
+ "losse": {
+  "parse": "l:l o:o ss:s e:q",
+  "stage": 15
+ },
+ "enge": {
+  "parse": "e:e ng:ng e:q",
+  "stage": 15
+ },
+ "dierentuin": {
+  "parse": "d:d ie:ie r:r e:q n:n t:t ui:ui n:n",
+  "stage": 15
+ },
+ "veulen": {
+  "parse": "v:v eu:eu l:l e:q n:n",
+  "stage": 15
+ },
+ "verder": {
+  "parse": "v:v e:e r:r d:d e:q r:r",
+  "stage": 15
+ },
+ "wachtte": {
+  "parse": "w:w a:a ch:g tt:t e:q",
+  "stage": 15
+ },
+ "proeven": {
+  "parse": "p:p r:r oe:oe v:v e:q n:n",
+  "stage": 15
+ },
+ "tante": {
+  "parse": "t:t a:a n:n t:t e:q",
+  "stage": 15
+ },
+ "boerin": {
+  "parse": "b:b oe:oe r:r i:i n:n",
+  "stage": 15
+ },
+ "lange": {
+  "parse": "l:l a:a ng:ng e:q",
+  "stage": 15
+ },
+ "moeten": {
+  "parse": "m:m oe:oe t:t e:q n:n",
+  "stage": 15
+ },
+ "vleugels": {
+  "parse": "v:v l:l eu:eu g:g e:q l:l s:s",
+  "stage": 15
+ },
+ "grijze": {
+  "parse": "g:g r:r ij:ei z:z e:q",
+  "stage": 15
+ },
+ "kruipen": {
+  "parse": "k:k r:r ui:ui p:p e:q n:n",
+  "stage": 15
+ },
+ "sleutel": {
+  "parse": "s:s l:l eu:eu t:t e:q l:l",
+  "stage": 15
+ },
+ "waarom": {
+  "parse": "w:w aa:aa r:r o:o m:m",
+  "stage": 15
+ },
+ "bellen": {
+  "parse": "b:b e:e ll:l e:q n:n",
+  "stage": 15
+ },
+ "zachte": {
+  "parse": "z:z a:a ch:g t:t e:q",
+  "stage": 15
+ },
+ "klaarwakker": {
+  "parse": "k:k l:l aa:aa r:r w:w a:a kk:k e:q r:r",
+  "stage": 15
+ },
+ "trekken": {
+  "parse": "t:t r:r e:e kk:k e:q n:n",
+  "stage": 15
+ },
+ "doormidden": {
+  "parse": "d:d oor:oor m:m i:i dd:d e:q n:n",
+  "stage": 15
+ },
+ "halve": {
+  "parse": "h:h a:a l:l v:v e:q",
+  "stage": 15
+ },
+ "roepen": {
+  "parse": "r:r oe:oe p:p e:q n:n",
+  "stage": 15
+ },
+ "zonder": {
+  "parse": "z:z o:o n:n d:d e:q r:r",
+  "stage": 15
+ },
+ "wanten": {
+  "parse": "w:w a:a n:n t:t e:q n:n",
+  "stage": 15
+ },
+ "andere": {
+  "parse": "a:a n:n d:d e:q r:r e:q",
+  "stage": 15
+ },
+ "spullen": {
+  "parse": "s:s p:p u:u ll:l e:q n:n",
+  "stage": 15
+ },
+ "vinden": {
+  "parse": "v:v i:i n:n d:d e:q n:n",
+  "stage": 15
+ },
+ "tenten": {
+  "parse": "t:t e:e n:n t:t e:q n:n",
+  "stage": 15
+ },
+ "fluistert": {
+  "parse": "f:f l:l ui:ui s:s t:t e:q r:r t:t",
+  "stage": 15
+ },
+ "rugzak": {
+  "parse": "r:r u:u g:g z:z a:a k:k",
+  "stage": 15
+ },
+ "blaffen": {
+  "parse": "b:b l:l a:a ff:f e:q n:n",
+  "stage": 15
+ },
+ "lampen": {
+  "parse": "l:l a:a m:m p:p e:q n:n",
+  "stage": 15
+ },
+ "kampeerplaats": {
+  "parse": "k:k a:a m:m p:p eer:eer p:p l:l aa:aa t:t s:s",
+  "stage": 15
+ },
+ "dapper": {
+  "parse": "d:d a:a pp:p e:q r:r",
+  "stage": 15
+ },
+ "goedemorgen": {
+  "parse": "g:g oe:oe d:d e:q m:m o:o r:r g:g e:q n:n",
+  "stage": 15
+ },
+ "strikken": {
+  "parse": "s:s t:t r:r i:i kk:k e:q n:n",
+  "stage": 15
+ },
+ "oefen": {
+  "parse": "oe:oe f:f e:q n:n",
+  "stage": 15
+ },
+ "oefent": {
+  "parse": "oe:oe f:f e:q n:n t:t",
+  "stage": 15
+ },
+ "nummer": {
+  "parse": "n:n u:u mm:m e:q r:r",
+  "stage": 15
+ },
+ "mevrouw": {
+  "parse": "m:m e:e v:v r:r ouw:ou",
+  "stage": 15
+ },
+ "envelop": {
+  "parse": "e:e n:n v:v e:q l:l o:o p:p",
+  "stage": 15
+ },
+ "vallen": {
+  "parse": "v:v a:a ll:l e:q n:n",
+  "stage": 15
+ },
+ "ballen": {
+  "parse": "b:b a:a ll:l e:q n:n",
+  "stage": 15
+ },
+ "schutting": {
+  "parse": "sch:sch u:u tt:t i:i ng:ng",
+  "stage": 15
+ },
+ "zaklamp": {
+  "parse": "z:z a:a k:k l:l a:a m:m p:p",
+  "stage": 15
+ },
+ "handboeien": {
+  "parse": "h:h a:a n:n d:d b:b oei:oei e:q n:n",
+  "stage": 15
+ },
+ "vannacht": {
+  "parse": "v:v a:a nn:n a:a ch:g t:t",
+  "stage": 15
+ },
+ "midden": {
+  "parse": "m:m i:i dd:d e:q n:n",
+  "stage": 15
+ },
+ "rookmelder": {
+  "parse": "r:r oo:oo k:k + m:m e:e l:l d:d e:q r:r",
+  "stage": 15
+ },
+ "piepte": {
+  "parse": "p:p ie:ie p:p t:t e:q",
+  "stage": 15
+ },
+ "dinsdag": {
+  "parse": "d:d i:i n:n s:s d:d a:a g:g",
+  "stage": 15
+ },
+ "achterop": {
+  "parse": "a:a ch:g t:t e:q r:r + o:o p:p",
+  "stage": 15
+ },
+ "volle": {
+  "parse": "v:v o:o ll:l e:q",
+  "stage": 15
+ },
+ "rennen": {
+  "parse": "r:r e:e nn:n e:q n:n",
+  "stage": 15
+ },
+ "voortaan": {
+  "parse": "v:v oor:oor t:t aa:aa n:n",
+  "stage": 15
+ },
+ "vandaan": {
+  "parse": "v:v a:a n:n d:d aa:aa n:n",
+  "stage": 15
+ },
+ "reizen": {
+  "parse": "r:r ei:ei z:z e:q n:n",
+  "stage": 15
+ },
+ "daarvoor": {
+  "parse": "d:d aa:aa r:r + v:v oor:oor",
+  "stage": 15
+ },
+ "hielpen": {
+  "parse": "h:h ie:ie l:l p:p e:q n:n",
+  "stage": 15
+ },
+ "deuren": {
+  "parse": "d:d eur:eur e:q n:n",
+  "stage": 15
+ },
+ "maakten": {
+  "parse": "m:m aa:aa k:k t:t e:q n:n",
+  "stage": 15
+ },
+ "vroeger": {
+  "parse": "v:v r:r oe:oe g:g e:q r:r",
+  "stage": 15
+ },
+ "voorbij": {
+  "parse": "v:v oor:oor b:b ij:ei",
+  "stage": 15
+ },
+ "tweede": {
+  "parse": "t:t w:w ee:ee d:d e:q",
+  "stage": 15
+ },
+ "derde": {
+  "parse": "d:d e:e r:r d:d e:q",
+  "stage": 15
+ },
+ "kunnen": {
+  "parse": "k:k u:u nn:n e:q n:n",
+  "stage": 15
+ },
+ "wijde": {
+  "parse": "w:w ij:ei d:d e:q",
+  "stage": 15
+ },
+ "hoofddoek": {
+  "parse": "h:h oo:oo f:f dd:d oe:oe k:k",
+  "stage": 15
+ },
+ "vieren": {
+  "parse": "v:v ie:ie r:r e:q n:n",
+  "stage": 15
+ },
+ "luister": {
+  "parse": "l:l ui:ui s:s t:t e:q r:r",
+  "stage": 15
+ },
+ "mensen": {
+  "parse": "m:m e:e n:n s:s e:q n:n",
+  "stage": 15
+ },
+ "moesten": {
+  "parse": "m:m oe:oe s:s t:t e:q n:n",
+  "stage": 15
+ },
+ "werken": {
+  "parse": "w:w e:e r:r k:k e:q n:n",
+  "stage": 15
+ },
+ "ketting": {
+  "parse": "k:k e:e tt:t i:i ng:ng",
+  "stage": 15
+ },
+ "tiende": {
+  "parse": "t:t ie:ie n:n d:d e:q",
+  "stage": 15
+ },
+ "boerderij": {
+  "parse": "b:b oe:oe r:r d:d e:q r:r ij:ei",
+  "stage": 15
+ },
+ "mooiste": {
+  "parse": "m:m ooi:ooi s:s t:t e:q",
+  "stage": 15
+ },
+ "opstaan": {
+  "parse": "o:o p:p + s:s t:t aa:aa n:n",
+  "stage": 15
+ },
+ "schoolreis": {
+  "parse": "sch:sch oo:oo l:l r:r ei:ei s:s",
+  "stage": 15
+ },
+ "speeltuin": {
+  "parse": "s:s p:p ee:ee l:l t:t ui:ui n:n",
+  "stage": 15
+ },
+ "zullen": {
+  "parse": "z:z u:u ll:l e:q n:n",
+  "stage": 15
+ },
+ "tegen": {
+  "parse": "t:t e:ee g:g e:q n:n",
+  "stage": 16
+ },
+ "boterham": {
+  "parse": "b:b o:oo t:t e:q r:r h:h a:a m:m",
+  "stage": 16
+ },
+ "erin": {
+  "parse": "e:e r:r + i:i n:n",
+  "stage": 15
+ },
+ "mogen": {
+  "parse": "m:m o:oo g:g e:q n:n",
+  "stage": 16
+ },
+ "deze": {
+  "parse": "d:d e:ee z:z e:q",
+  "stage": 16
+ },
+ "foto": {
+  "parse": "f:f o:oo t:t o:oo",
+  "stage": 16
+ },
+ "graden": {
+  "parse": "g:g r:r a:aa d:d e:q n:n",
+  "stage": 16
+ },
+ "schaduw": {
+  "parse": "sch:sch a:aa d:d uw:uuw",
+  "stage": 16
+ },
+ "regenboog": {
+  "parse": "r:r e:ee g:g e:q n:n b:b oo:oo g:g",
+  "stage": 16
+ },
+ "ga": {
+  "parse": "g:g a:aa",
+  "stage": 16
+ },
+ "dagen": {
+  "parse": "d:d a:aa g:g e:q n:n",
+  "stage": 16
+ },
+ "kleren": {
+  "parse": "k:k l:l e:ee r:r e:q n:n",
+  "stage": 16
+ },
+ "fietsenmaker": {
+  "parse": "f:f ie:ie t:t s:s e:q n:n + m:m a:aa k:k e:q r:r",
+  "stage": 16
+ },
+ "november": {
+  "parse": "n:n o:oo v:v e:e m:m b:b e:q r:r",
+  "stage": 16
+ },
+ "egel": {
+  "parse": "e:ee g:g e:q l:l",
+  "stage": 16
+ },
+ "mager": {
+  "parse": "m:m a:aa g:g e:q r:r",
+  "stage": 16
+ },
+ "bladeren": {
+  "parse": "b:b l:l a:aa d:d e:q r:r e:q n:n",
+  "stage": 16
+ },
+ "weken": {
+  "parse": "w:w e:ee k:k e:q n:n",
+  "stage": 16
+ },
+ "merels": {
+  "parse": "m:m e:ee r:r e:q l:l s:s",
+  "stage": 16
+ },
+ "poten": {
+  "parse": "p:p o:oo t:t e:q n:n",
+  "stage": 16
+ },
+ "ademt": {
+  "parse": "a:aa d:d e:q m:m t:t",
+  "stage": 16
+ },
+ "gezoem": {
+  "parse": "ge:gq z:z oe:oe m:m",
+  "stage": 17
+ },
+ "eraf": {
+  "parse": "e:e r:r + a:a f:f",
+  "stage": 15
+ },
+ "koningin": {
+  "parse": "k:k o:oo n:n i:i ng:ng i:i n:n",
+  "stage": 16
+ },
+ "erop": {
+  "parse": "e:e r:r + o:o p:p",
+  "stage": 15
+ },
+ "honing": {
+  "parse": "h:h o:oo n:n i:i ng:ng",
+  "stage": 16
+ },
+ "glazen": {
+  "parse": "g:g l:l a:aa z:z e:q n:n",
+  "stage": 16
+ },
+ "bovenop": {
+  "parse": "b:b o:oo v:v e:q n:n + o:o p:p",
+  "stage": 16
+ },
+ "papier": {
+  "parse": "p:p a:aa p:p ie:ie r:r",
+  "stage": 16
+ },
+ "tapijt": {
+  "parse": "t:t a:aa p:p ij:ei t:t",
+  "stage": 16
+ },
+ "roze": {
+  "parse": "r:r o:oo z:z e:q",
+  "stage": 16
+ },
+ "bodem": {
+  "parse": "b:b o:oo d:d e:q m:m",
+  "stage": 16
+ },
+ "ogen": {
+  "parse": "o:oo g:g e:q n:n",
+  "stage": 16
+ },
+ "boze": {
+  "parse": "b:b o:oo z:z e:q",
+  "stage": 16
+ },
+ "eruit": {
+  "parse": "e:e r:r + ui:ui t:t",
+  "stage": 15
+ },
+ "sla": {
+  "parse": "s:s l:l a:aa",
+  "stage": 16
+ },
+ "gewoon": {
+  "parse": "ge:gq w:w oo:oo n:n",
+  "stage": 17
+ },
+ "logeert": {
+  "parse": "l:l o:oo g:g eer:eer t:t",
+  "stage": 16
+ },
+ "schapen": {
+  "parse": "sch:sch a:aa p:p e:q n:n",
+  "stage": 16
+ },
+ "vragen": {
+  "parse": "v:v r:r a:aa g:g e:q n:n",
+  "stage": 16
+ },
+ "raket": {
+  "parse": "r:r a:aa k:k e:e t:t",
+  "stage": 16
+ },
+ "gratis": {
+  "parse": "g:g r:r a:aa t:t i:i s:s",
+  "stage": 16
+ },
+ "motor": {
+  "parse": "m:m o:oo t:t o:o r:r",
+  "stage": 16
+ },
+ "ruzie": {
+  "parse": "r:r u:uu z:z ie:ie",
+  "stage": 16
+ },
+ "negen": {
+  "parse": "n:n e:ee g:g e:q n:n",
+  "stage": 16
+ },
+ "begint": {
+  "parse": "be:bq g:g i:i n:n t:t",
+  "stage": 17
+ },
+ "overal": {
+  "parse": "o:oo v:v e:q r:r + a:a l:l",
+  "stage": 16
+ },
+ "veter": {
+  "parse": "v:v e:ee t:t e:q r:r",
+  "stage": 16
+ },
+ "oren": {
+  "parse": "o:oo r:r e:q n:n",
+  "stage": 16
+ },
+ "telefoon": {
+  "parse": "t:t e:ee l:l e:q f:f oo:oo n:n",
+  "stage": 16
+ },
+ "agent": {
+  "parse": "a:aa g:g e:e n:n t:t",
+  "stage": 16
+ },
+ "alarm": {
+  "parse": "a:aa l:l a:a r:r m:m",
+  "stage": 16
+ },
+ "kazerne": {
+  "parse": "k:k a:aa z:z e:e r:r n:n e:q",
+  "stage": 16
+ },
+ "eroverheen": {
+  "parse": "e:e r:r + o:oo v:v e:q r:r + h:h ee:ee n:n",
+  "stage": 16
+ },
+ "gebouw": {
+  "parse": "ge:gq b:b ouw:ou",
+  "stage": 17
+ },
+ "wagen": {
+  "parse": "w:w a:aa g:g e:q n:n",
+  "stage": 16
+ },
+ "kneden": {
+  "parse": "k:k n:n e:ee d:d e:q n:n",
+  "stage": 16
+ },
+ "gemalen": {
+  "parse": "ge:gq m:m a:aa l:l e:q n:n",
+  "stage": 17
+ },
+ "helemaal": {
+  "parse": "h:h e:ee l:l e:q m:m aa:aa l:l",
+  "stage": 16
+ },
+ "avonden": {
+  "parse": "a:aa v:v o:o n:n d:d e:q n:n",
+  "stage": 16
+ },
+ "vanavond": {
+  "parse": "v:v a:aa n:n a:aa v:v o:o n:n d:t",
+  "stage": 16
+ },
+ "langzamer": {
+  "parse": "l:l a:a ng:ng z:z a:aa m:m e:q r:r",
+  "stage": 16
+ },
+ "opeens": {
+  "parse": "o:oo p:p ee:ee n:n s:s",
+  "stage": 16
+ },
+ "waren": {
+  "parse": "w:w a:aa r:r e:q n:n",
+  "stage": 16
+ },
+ "hete": {
+  "parse": "h:h e:ee t:t e:q",
+  "stage": 16
+ },
+ "vogelhuis": {
+  "parse": "v:v o:oo g:g e:q l:l + h:h ui:ui s:s",
+  "stage": 16
+ },
+ "kukeleku": {
+  "parse": "k:k u:uu k:k e:q l:l e:q k:k u:uu",
+  "stage": 16
+ },
+ "moment": {
+  "parse": "m:m o:oo m:m e:e n:n t:t",
+  "stage": 16
+ },
+ "vreselijke": {
+  "parse": "v:v r:r e:ee s:s e:q lijk:lqk e:q",
+  "stage": 17
+ },
+ "takjes": {
+  "parse": "t:t a:aa k:k je:jq s:s",
+  "stage": 17
+ },
+ "vreselijk": {
+  "parse": "v:v r:r e:ee s:s e:q lijk:lqk",
+  "stage": 17
+ },
+ "bekjes": {
+  "parse": "b:b e:ee k:k je:jq s:s",
+  "stage": 17
+ },
+ "broertje": {
+  "parse": "b:b r:r oe:oe r:r t:t je:jq",
+  "stage": 17
+ },
+ "veilig": {
+  "parse": "v:v ei:ei l:l ig:qg",
+  "stage": 17
+ },
+ "rustig": {
+  "parse": "r:r u:u s:s t:t ig:qg",
+  "stage": 17
+ },
+ "gewerkt": {
+  "parse": "ge:gq w:w e:e r:r k:k t:t",
+  "stage": 17
+ },
+ "gebeurt": {
+  "parse": "ge:gq b:b eur:eur t:t",
+  "stage": 17
+ },
+ "gemengd": {
+  "parse": "ge:gq m:m e:e ng:ng d:t",
+  "stage": 17
+ },
+ "rondje": {
+  "parse": "r:r o:o n:n d:t je:jq",
+  "stage": 17
+ },
+ "wiebelige": {
+  "parse": "w:w ie:ie b:b e:q l:l ig:qg e:q",
+  "stage": 17
+ },
+ "eindelijk": {
+  "parse": "ei:ei n:n d:d e:q lijk:lqk",
+  "stage": 17
+ },
+ "stukjes": {
+  "parse": "s:s t:t u:uu k:k je:jq s:s",
+  "stage": 17
+ },
+ "verkoopt": {
+  "parse": "ver:vqr k:k oo:oo p:p t:t",
+  "stage": 17
+ },
+ "verkoop": {
+  "parse": "ver:vqr k:k oo:oo p:p",
+  "stage": 17
+ },
+ "verloren": {
+  "parse": "ver:vqr l:l o:oo r:r e:q n:n",
+  "stage": 17
+ },
+ "zielig": {
+  "parse": "z:z ie:ie l:l ig:qg",
+  "stage": 17
+ },
+ "maatje": {
+  "parse": "m:m aa:aa t:t je:jq",
+  "stage": 17
+ },
+ "twintig": {
+  "parse": "t:t w:w i:i n:n t:t ig:qg",
+  "stage": 17
+ },
+ "vergeten": {
+  "parse": "ver:vqr g:g e:ee t:t e:q n:n",
+  "stage": 17
+ },
+ "geleerd": {
+  "parse": "ge:gq l:l eer:eer d:t",
+  "stage": 17
+ },
+ "rondjes": {
+  "parse": "r:r o:o n:n d:t je:jq s:s",
+  "stage": 17
+ },
+ "stevig": {
+  "parse": "s:s t:t e:ee v:v ig:qg",
+  "stage": 17
+ },
+ "verrassing": {
+  "parse": "ver:vqr r:r a:a ss:s i:i ng:ng",
+  "stage": 17
+ },
+ "oneerlijk": {
+  "parse": "o:o n:n + eer:eer lijk:lqk",
+  "stage": 17
+ },
+ "betekent": {
+  "parse": "be:bq t:t e:ee k:k e:q n:n t:t",
+  "stage": 17
+ },
  "sem": {
   "parse": "s:s e:e m:m",
   "stage": 2,
@@ -3506,5 +5002,55 @@
   "parse": "s:s ui:ui k:k e:q r:r + f:f ee:ee s:s t:t",
   "stage": 15,
   "name": "Suikerfeest"
+ },
+ "elena": {
+  "parse": "e:ee l:l e:ee n:n a:aa",
+  "stage": 16,
+  "name": "Elena"
+ },
+ "omar": {
+  "parse": "o:oo m:m a:a r:r",
+  "stage": 16,
+  "name": "Omar"
+ },
+ "aroen": {
+  "parse": "a:aa r:r oe:oe n:n",
+  "stage": 16,
+  "name": "Aroen"
+ },
+ "rosa": {
+  "parse": "r:r o:oo s:s a:aa",
+  "stage": 16,
+  "name": "Rosa"
+ },
+ "kees": {
+  "parse": "k:k ee:ee s:s",
+  "stage": 4,
+  "name": "Kees"
+ },
+ "bles": {
+  "parse": "b:b l:l e:e s:s",
+  "stage": 10,
+  "name": "Bles"
+ },
+ "nederlands": {
+  "parse": "n:n e:ee d:d e:q r:r l:l a:a n:n d:t s:s",
+  "stage": 16,
+  "name": "Nederlands"
+ },
+ "keti": {
+  "parse": "k:k e:ee t:t i:ie",
+  "stage": 18,
+  "name": "Keti"
+ },
+ "koti": {
+  "parse": "k:k o:oo t:t i:ie",
+  "stage": 18,
+  "name": "Koti"
+ },
+ "suriname": {
+  "parse": "s:s u:uu r:r i:ie n:n a:aa m:m e:q",
+  "stage": 18,
+  "name": "Suriname"
  }
 }

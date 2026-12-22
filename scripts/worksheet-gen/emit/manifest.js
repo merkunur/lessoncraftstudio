@@ -30,7 +30,9 @@ function themeAxisKey(cacheTheme) {
   return String(cacheTheme).trim().toLowerCase().replace(/\s+/g, '_');
 }
 
-function ageRangeForSpec(spec, locale, band) {
+function ageRangeForSpec(spec, locale, band, unitBand) {
+  // the unit's OWN band first (2026-12-22: Swedish, Dutch and Norwegian books of årskurs 2 / groep 4 / 2. trinn were titled as first grade)
+  if (unitBand && AGE_BY_ID_PREFIX[unitBand]) return AGE_BY_ID_PREFIX[unitBand];
   // a type whose band differs in one language (2026-12-09: the German Lesehefte are Klasse-1 books, the English ones K)
   if (locale && spec.ageRangeByLocale && spec.ageRangeByLocale[locale]) return spec.ageRangeByLocale[locale];
   // a unit with a band of its own (2026-12-13: an English reader of a grade-1 set is a G1 book): that band's age range
@@ -83,8 +85,9 @@ function buildManifest(o) {
   const variant = o.variant || 1;
   const themeKey = themeAxisKey(o.cacheTheme);
   // the band of the unit, where the type gives each unit its own (spec.gradeBandOfUnit; absent = the type's band)
-  const band = (o.unit && typeof spec.gradeBandOfUnit === 'function' && spec.gradeBandOfUnit(o.unit, locale)) || spec.gradeBand;
-  const ageRange = ageRangeForSpec(spec, locale, band);
+  const unitBand = (o.unit && typeof spec.gradeBandOfUnit === 'function' && spec.gradeBandOfUnit(o.unit, locale)) || null;
+  const band = unitBand || spec.gradeBand;
+  const ageRange = ageRangeForSpec(spec, locale, band, unitBand);
   const imagesUsed = o.imagesUsed || [];
 
   // images_used: clean vocab-resolvable paths (/images/<themeKey>/<noun>.webp)

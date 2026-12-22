@@ -342,10 +342,14 @@ function wordsOf(b, lex) {
   if (isLive(b)) lex = LIVE_LEX;
   const seen = new Set(); const out = { decodable: [], heart: [], sight: [], picture: [], new: [] };
   const stage = b.series === 'first' ? b.stage : LEVELS[b.level].stage; const sight = b.series === 'theme' ? sightOf(b.level) : new Set();
-  const nw = new Set((b.newWords || []).map((x) => x.toLowerCase()));
+  const nw = new Map((b.newWords || []).map((x) => [x.toLowerCase(), x]));
+  // (2026-12-22) a new word is printed as the book spells it (Island); a word the book itself writes small is no name (bo, not Bo);
+  // a capital inside a sentence always is one (Sjørøver Skjegg)
+  const small = new Set([b.title, ...b.pages].flatMap((t) => tokens(t)).filter((t) => t === norm(t)));
+  const inner = new Map([b.title, ...b.pages].flatMap((t) => [...t.replace(/\|/g, ' ').matchAll(/[a-zæøå,]\s+([A-ZÆØÅ][a-zæøå]+)/g)].map((m) => [norm(m[1]), m[1]])));
   for (const [i, text] of [b.title, ...b.pages].entries()) for (const t of tokens(text)) {
     const w = norm(t); if (seen.has(w)) continue; seen.add(w);
-    const shown = (lex[w] && lex[w].name) || w;
+    const shown = inner.has(w) ? inner.get(w) : small.has(w) ? w : (lex[w] && lex[w].name) || nw.get(w) || w;
     const carried = b.series === 'theme' && (i > 0 ? b.pics[i - 1].words : (b.cover.words || [])).map((x) => x.toLowerCase()).includes(w);
     if (b.series === 'first') (heartStage.has(w) && !(lex[w] && lex[w].stage <= stage) ? out.heart : out.decodable).push(shown);
     else if (nw.has(w)) out.new.push(shown); else if (carried) out.picture.push(shown); else if (sight.has(w)) out.sight.push(shown); else out.decodable.push(shown);

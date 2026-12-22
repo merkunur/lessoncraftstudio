@@ -350,14 +350,30 @@ function checkLexicon(lex) {
   }
   return bad;
 }
+/** names of the book that no name list holds (Kiruna, Nobelpriset, Alströmer): a word the book prints with a capital inside a sentence and
+ *  never small. The word list prints them as the book does (2026-12-22: "oslo", "stockholm" stood on the page). */
+function capitalNames(b) {
+  const out = new Map(); const small = new Set();
+  for (const text of [b.title, ...b.pages]) {
+    const flat = plain(text).replace(/\s+/g, ' ').trim();
+    for (const m of flat.matchAll(/\p{L}[\p{L}\p{M}-]*/gu)) {
+      const w = m[0]; if (w === w.toLowerCase()) { small.add(w); continue; }
+      const before = flat.slice(0, m.index).trimEnd();
+      if (before && !/[.!?:…”"–]$/u.test(before)) out.set(w.toLowerCase(), w);
+    }
+  }
+  for (const w of small) out.delete(w);
+  return out;
+}
 function wordsOf(b, lex) {
+  const proper = isLive(b) ? new Map() : capitalNames(b);
   if (isLive(b)) lex = LIVE_LEX;
   const seen = new Set(); const out = { decodable: [], heart: [], sight: [], picture: [], new: [] };
   const stage = b.series === 'first' ? b.stage : LEVELS[b.level].stage; const sight = b.series === 'theme' ? sightOf(b.level) : new Set();
   const nw = new Set((b.newWords || []).map((x) => x.toLowerCase()));
   for (const [i, text] of [b.title, ...b.pages].entries()) for (const t of tokens(text)) {
     const w = norm(t); if (seen.has(w)) continue; seen.add(w);
-    const shown = (lex[w] && lex[w].name) || w;
+    const shown = (lex[w] && lex[w].name) || proper.get(w) || w;
     const carried = b.series === 'theme' && (i > 0 ? b.pics[i - 1].words : (b.cover.words || [])).map((x) => x.toLowerCase()).includes(w);
     if (b.series === 'first') (heartStage.has(w) && !(lex[w] && lex[w].stage <= stage) ? out.heart : out.decodable).push(shown);
     else if (nw.has(w)) out.new.push(shown); else if (carried) out.picture.push(shown); else if (sight.has(w)) out.sight.push(shown); else out.decodable.push(shown);

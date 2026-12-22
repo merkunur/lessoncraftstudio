@@ -2959,3 +2959,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - 58 drawings more, locked and stored; 9 for French books on the PC, uploaded with the next ones.
 - Traps: `build-assets.js` in a clean copy needs `out/makers` data (else hundreds of wrong maker links); every reader batch lists ALL its own words; the guessing rule of `gate-hubs.js` allows a book's title and one quoted example word.
 - Next: HANDOFF item 0.
+
+**2026-12-22 (2) — PARALLEL ROUND 3: SWEDISH READING BOOKS COMPLETE (300); nl 237, fr 180, no 180.**
+- 484 new reader pages, 236 live ones corrected in place (second-year books now carry their own school year, better drawings); Dutch niveau G is open with two-sheet books.
+- Swedish pages published for lessons: förskoleklass 555, åk 1-3 language and thinking 555; the lessons that hand them out follow with the units builder. NO/SO förskoleklass (855) reviewed, being built.
+- 58 new teaching points mapped in all 15 curricula (`scripts/units/year/crosswalk-new-1.js`): 542 taught, 326 prepared, 285 ruled out with a reason.
+- Fixed at the source: names in no word list were printed small on "Läs och prata" (`capitalNames` in gate.sv.js; nl, fr, no follow); G1-539 sv is a förskoleklass page.
+- HELD until a member of the group has read them: samisk-vardag (sv), samenes-nasjonaldag, ravna-og-reinflokken (no), licht-voor-divali (nl); each replaced in the 300.
+- Traps: one folder per upload (`pubq-own.sh`); `after-publish.sh` DELETES the upload folder of its prefix (for readers use the prefix `rdx`, the folder `rdr` waits for the owner's word); a "wait until done" check must not match the output of the job before.
+- Next: HANDOFF item 0.

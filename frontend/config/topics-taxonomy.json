@@ -4900,6 +4900,16 @@
           "fr": "Petits livres",
           "no": "Småbøker"
         }
+      },
+      "secret-code": {
+        "slug": {
+          "en": "secret-code",
+          "sv": "hemlig-kod"
+        },
+        "name": {
+          "en": "Secret Code",
+          "sv": "Hemlig kod"
+        }
       }
     },
     "theme": {

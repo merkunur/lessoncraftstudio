@@ -271,7 +271,7 @@ module.exports = [
     note: 'Si sammen hva bildene viser før dere leser: en trompet, ei ku, scenen. Hvor kommer den rare lyden fra på side 3? Alle som lærer et instrument, låter rart i starten. Hva har barnet øvd på til det gikk?' },
   { id: 'hvor-er-ringen', series: 'theme', level: 'E', title: 'Hvor er ringen?', newWords: ['gifter'],
     cover: pic('accessories', 'ring', 'ringen'),
-    pics: [pic('accessories', 'ring', 'ringen'), pic('clothing', 'pants', 'buksa'), own('gympasko', 'skoen')],
+    pics: [pic('accessories', 'ring', 'ringen'), own('bukselomme-hull', 'buksa'), own('gympasko', 'skoen')],
     pages: ['Tante gifter seg. | Jeg passer på ringen.', 'Jeg har den i lomma | på buksa. | Oi, der er et hull!', 'Hva er det i skoen? | Det er ringen!'],
     talk: ['Hvem gifter seg?', 'Hvor finner barnet ringen?'],
     note: 'Si sammen hva bildene viser før dere leser: ringen, buksa, skoen. Les det nye ordet «gifter» sammen: g-en sies som j. Hvordan kom ringen fra lomma og ned i skoen? La barnet følge veien med fingeren på seg selv.' },

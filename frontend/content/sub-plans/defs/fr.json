@@ -4,7 +4,7 @@
   {
    "id": "mags-early",
    "slug": "seance-de-remplacement-mathematiques-grande-section-debut-d-annee",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "early",
    "form": "lesson",
@@ -42,7 +42,7 @@
   {
    "id": "mags-middle",
    "slug": "seance-de-remplacement-mathematiques-grande-section-milieu-d-annee",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "middle",
    "form": "lesson",
@@ -80,7 +80,7 @@
   {
    "id": "mags-late",
    "slug": "seance-de-remplacement-mathematiques-grande-section-fin-d-annee",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "late",
    "form": "lesson",
@@ -118,7 +118,7 @@
   {
    "id": "ma1-early",
    "slug": "seance-de-remplacement-mathematiques-cp-debut-d-annee",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "early",
    "form": "lesson",
@@ -156,7 +156,7 @@
   {
    "id": "ma1-middle",
    "slug": "seance-de-remplacement-mathematiques-cp-milieu-d-annee",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "middle",
    "form": "lesson",
@@ -194,7 +194,7 @@
   {
    "id": "ma1-late",
    "slug": "seance-de-remplacement-mathematiques-cp-fin-d-annee",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "late",
    "form": "lesson",
@@ -232,7 +232,7 @@
   {
    "id": "ma2-early",
    "slug": "seance-de-remplacement-mathematiques-ce1-debut-d-annee",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "early",
    "form": "lesson",
@@ -270,7 +270,7 @@
   {
    "id": "ma2-middle",
    "slug": "seance-de-remplacement-mathematiques-ce1-milieu-d-annee",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "middle",
    "form": "lesson",
@@ -308,7 +308,7 @@
   {
    "id": "ma2-late",
    "slug": "seance-de-remplacement-mathematiques-ce1-fin-d-annee",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "late",
    "form": "lesson",
@@ -346,7 +346,7 @@
   {
    "id": "ma3-early",
    "slug": "seance-de-remplacement-mathematiques-ce2-debut-d-annee",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "early",
    "form": "lesson",
@@ -384,7 +384,7 @@
   {
    "id": "ma3-middle",
    "slug": "seance-de-remplacement-mathematiques-ce2-milieu-d-annee",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "middle",
    "form": "lesson",
@@ -422,7 +422,7 @@
   {
    "id": "ma3-late",
    "slug": "seance-de-remplacement-mathematiques-ce2-fin-d-annee",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "late",
    "form": "lesson",
@@ -460,7 +460,7 @@
   {
    "id": "mags-semaine-1",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-1",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 1,
@@ -500,7 +500,7 @@
   {
    "id": "mags-semaine-2",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-2",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 2,
@@ -539,7 +539,7 @@
   {
    "id": "mags-semaine-3",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-3",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 3,
@@ -579,7 +579,7 @@
   {
    "id": "mags-semaine-4",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-4",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 4,
@@ -618,7 +618,7 @@
   {
    "id": "mags-semaine-5",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-5",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 5,
@@ -637,14 +637,14 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:shape-naming",
-     "type": "K-368"
+     "point": "K:count-out-n",
+     "type": "K-011"
     },
     {
-     "key": "numbers",
+     "key": "logic",
      "minutes": 10,
-     "point": "K:one-to-one",
-     "type": "K-012"
+     "point": "K:matrix-logic",
+     "type": "K-068"
     },
     {
      "key": "closing",
@@ -658,7 +658,7 @@
   {
    "id": "mags-semaine-6",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-6",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 6,
@@ -677,14 +677,14 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:count-out-n",
-     "type": "K-011"
+     "point": "K:conservation",
+     "type": "K-445"
     },
     {
      "key": "logic",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
+     "point": "K:shadow-closure",
+     "type": "K-069"
     },
     {
      "key": "closing",
@@ -697,7 +697,7 @@
   {
    "id": "mags-semaine-7",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-7",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 7,
@@ -737,7 +737,7 @@
   {
    "id": "mags-semaine-8",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-8",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 8,
@@ -756,8 +756,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:shape-naming",
-     "type": "K-368"
+     "point": "K:scene-search",
+     "type": "K-059"
     },
     {
      "key": "logic",
@@ -776,7 +776,7 @@
   {
    "id": "mags-semaine-9",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-9",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 9,
@@ -815,7 +815,7 @@
   {
    "id": "mags-semaine-10",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-10",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 10,
@@ -854,7 +854,7 @@
   {
    "id": "mags-semaine-11",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-11",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 11,
@@ -895,7 +895,7 @@
   {
    "id": "mags-semaine-12",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-12",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 12,
@@ -934,7 +934,7 @@
   {
    "id": "mags-semaine-13",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-13",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 13,
@@ -974,7 +974,7 @@
   {
    "id": "mags-semaine-14",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-14",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 14,
@@ -1013,7 +1013,7 @@
   {
    "id": "mags-semaine-15",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-15",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 15,
@@ -1045,15 +1045,15 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:shadow-closure",
-     "type": "K-069"
+     "point": "K:spot-the-difference",
+     "type": "K-061"
     }
    ]
   },
   {
    "id": "mags-semaine-16",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-16",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 16,
@@ -1092,7 +1092,7 @@
   {
    "id": "mags-semaine-17",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-17",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 17,
@@ -1132,7 +1132,7 @@
   {
    "id": "mags-semaine-18",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-18",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 18,
@@ -1171,7 +1171,7 @@
   {
    "id": "mags-semaine-19",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-19",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 19,
@@ -1191,8 +1191,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:shape-naming",
-     "type": "K-368"
+     "point": "K:one-to-one",
+     "type": "K-012"
     },
     {
      "key": "numbers",
@@ -1203,15 +1203,15 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:spot-the-difference",
-     "type": "K-061"
+     "point": "K:shadow-closure",
+     "type": "K-057"
     }
    ]
   },
   {
    "id": "mags-semaine-20",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-20",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 20,
@@ -1251,7 +1251,7 @@
   {
    "id": "mags-semaine-21",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-21",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 21,
@@ -1291,7 +1291,7 @@
   {
    "id": "mags-semaine-22",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-22",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 22,
@@ -1331,7 +1331,7 @@
   {
    "id": "mags-semaine-23",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-23",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 23,
@@ -1371,7 +1371,7 @@
   {
    "id": "mags-semaine-24",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-24",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 24,
@@ -1410,7 +1410,7 @@
   {
    "id": "mags-semaine-25",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-25",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 25,
@@ -1449,7 +1449,7 @@
   {
    "id": "mags-semaine-26",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-26",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 26,
@@ -1489,7 +1489,7 @@
   {
    "id": "mags-semaine-27",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-27",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 27,
@@ -1528,7 +1528,7 @@
   {
    "id": "mags-semaine-28",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-28",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 28,
@@ -1567,7 +1567,7 @@
   {
    "id": "mags-semaine-29",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-29",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 29,
@@ -1590,10 +1590,10 @@
      "type": "K-336"
     },
     {
-     "key": "logic",
+     "key": "numbers",
      "minutes": 10,
-     "point": "K:shadow-closure",
-     "type": "K-057"
+     "point": "K:scene-search",
+     "type": "K-059"
     },
     {
      "key": "closing",
@@ -1606,7 +1606,7 @@
   {
    "id": "mags-semaine-30",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-30",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 30,
@@ -1645,7 +1645,7 @@
   {
    "id": "mags-semaine-31",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-31",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 31,
@@ -1685,7 +1685,7 @@
   {
    "id": "mags-semaine-32",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-32",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 32,
@@ -1724,7 +1724,7 @@
   {
    "id": "mags-semaine-33",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-33",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 33,
@@ -1764,7 +1764,7 @@
   {
    "id": "mags-semaine-34",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-34",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 34,
@@ -1803,7 +1803,7 @@
   {
    "id": "mags-semaine-35",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-35",
-   "status": "live",
+   "status": "pilot",
    "grade": "K",
    "position": "week",
    "week": 35,
@@ -1842,7 +1842,7 @@
   {
    "id": "ma1-semaine-1",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-1",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 1,
@@ -1855,8 +1855,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:fluency-within-20",
-     "type": "G1-214"
+     "point": "K:subitize",
+     "type": "K-018"
     },
     {
      "key": "math",
@@ -1882,7 +1882,7 @@
   {
    "id": "ma1-semaine-2",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-2",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 2,
@@ -1895,8 +1895,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:subitize",
-     "type": "K-018"
+     "point": "K:count-how-many",
+     "type": "K-002"
     },
     {
      "key": "math",
@@ -1921,7 +1921,7 @@
   {
    "id": "ma1-semaine-3",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-3",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 3,
@@ -1934,8 +1934,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-how-many",
-     "type": "K-002"
+     "point": "K:before-after-back",
+     "type": "K-021"
     },
     {
      "key": "math",
@@ -1960,7 +1960,7 @@
   {
    "id": "ma1-semaine-4",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-4",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 4,
@@ -1973,8 +1973,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:before-after-back",
-     "type": "K-021"
+     "point": "1:fluency-within-20",
+     "type": "G1-214"
     },
     {
      "key": "math",
@@ -1999,7 +1999,7 @@
   {
    "id": "ma1-semaine-5",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-5",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 5,
@@ -2012,8 +2012,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:fluency-within-20",
-     "type": "G1-214"
+     "point": "K:subitize",
+     "type": "K-018"
     },
     {
      "key": "math",
@@ -2038,7 +2038,7 @@
   {
    "id": "ma1-semaine-6",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-6",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 6,
@@ -2051,8 +2051,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:subitize",
-     "type": "K-018"
+     "point": "K:count-how-many",
+     "type": "K-002"
     },
     {
      "key": "math",
@@ -2077,7 +2077,7 @@
   {
    "id": "ma1-semaine-7",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-7",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 7,
@@ -2090,8 +2090,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-how-many",
-     "type": "K-002"
+     "point": "K:before-after-back",
+     "type": "K-021"
     },
     {
      "key": "math",
@@ -2117,7 +2117,7 @@
   {
    "id": "ma1-semaine-8",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-8",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 8,
@@ -2130,8 +2130,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:before-after-back",
-     "type": "K-021"
+     "point": "1:fluency-within-20",
+     "type": "G1-214"
     },
     {
      "key": "math",
@@ -2157,7 +2157,7 @@
   {
    "id": "ma1-semaine-9",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-9",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 9,
@@ -2170,8 +2170,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:fluency-within-20",
-     "type": "G1-214"
+     "point": "K:before-after-back",
+     "type": "K-021"
     },
     {
      "key": "math",
@@ -2196,7 +2196,7 @@
   {
    "id": "ma1-semaine-10",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-10",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 10,
@@ -2209,8 +2209,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:before-after-back",
-     "type": "K-021"
+     "point": "1:fluency-within-20",
+     "type": "G1-214"
     },
     {
      "key": "math",
@@ -2235,7 +2235,7 @@
   {
    "id": "ma1-semaine-11",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-11",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 11,
@@ -2274,7 +2274,7 @@
   {
    "id": "ma1-semaine-12",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-12",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 12,
@@ -2313,7 +2313,7 @@
   {
    "id": "ma1-semaine-13",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-13",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 13,
@@ -2352,7 +2352,7 @@
   {
    "id": "ma1-semaine-14",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-14",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 14,
@@ -2385,14 +2385,14 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Aide le père Noël à trouver le traîneau"
+     "title": "Aide la tortue à trouver la pastèque"
     }
    ]
   },
   {
    "id": "ma1-semaine-15",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-15",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 15,
@@ -2431,7 +2431,7 @@
   {
    "id": "ma1-semaine-16",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-16",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 16,
@@ -2470,7 +2470,7 @@
   {
    "id": "ma1-semaine-17",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-17",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 17,
@@ -2509,7 +2509,7 @@
   {
    "id": "ma1-semaine-18",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-18",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 18,
@@ -2549,7 +2549,7 @@
   {
    "id": "ma1-semaine-19",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-19",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 19,
@@ -2588,7 +2588,7 @@
   {
    "id": "ma1-semaine-20",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-20",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 20,
@@ -2627,7 +2627,7 @@
   {
    "id": "ma1-semaine-21",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-21",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 21,
@@ -2666,7 +2666,7 @@
   {
    "id": "ma1-semaine-22",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-22",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 22,
@@ -2706,7 +2706,7 @@
   {
    "id": "ma1-semaine-23",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-23",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 23,
@@ -2746,7 +2746,7 @@
   {
    "id": "ma1-semaine-24",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-24",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 24,
@@ -2765,8 +2765,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "2:measure-with-ruler",
-     "type": "G2-235"
+     "point": "1:time-read",
+     "type": "G1-148"
     },
     {
      "key": "numbers",
@@ -2785,7 +2785,7 @@
   {
    "id": "ma1-semaine-25",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-25",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 25,
@@ -2804,8 +2804,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:time-read",
-     "type": "G1-148"
+     "point": "1:time-set-hands",
+     "type": "G1-233"
     },
     {
      "key": "logic",
@@ -2824,7 +2824,7 @@
   {
    "id": "ma1-semaine-26",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-26",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 26,
@@ -2843,8 +2843,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:time-set-hands",
-     "type": "G1-233"
+     "point": "1:time-read",
+     "type": "G1-148"
     },
     {
      "key": "numbers",
@@ -2864,7 +2864,7 @@
   {
    "id": "ma1-semaine-27",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-27",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 27,
@@ -2903,7 +2903,7 @@
   {
    "id": "ma1-semaine-28",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-28",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 28,
@@ -2942,7 +2942,7 @@
   {
    "id": "ma1-semaine-29",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-29",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 29,
@@ -2982,7 +2982,7 @@
   {
    "id": "ma1-semaine-30",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-30",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 30,
@@ -3021,7 +3021,7 @@
   {
    "id": "ma1-semaine-31",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-31",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 31,
@@ -3061,7 +3061,7 @@
   {
    "id": "ma1-semaine-32",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-32",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 32,
@@ -3101,7 +3101,7 @@
   {
    "id": "ma1-semaine-33",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-33",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 33,
@@ -3140,7 +3140,7 @@
   {
    "id": "ma1-semaine-34",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-34",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 34,
@@ -3180,7 +3180,7 @@
   {
    "id": "ma1-semaine-35",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-35",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 35,
@@ -3219,7 +3219,7 @@
   {
    "id": "ma1-semaine-36",
    "slug": "seance-de-remplacement-mathematiques-cp-semaine-36",
-   "status": "live",
+   "status": "pilot",
    "grade": "1",
    "position": "week",
    "week": 36,
@@ -3256,244 +3256,9 @@
    ]
   },
   {
-   "id": "ma1-semaine-37",
-   "slug": "seance-de-remplacement-mathematiques-cp-semaine-37",
-   "status": "live",
-   "grade": "1",
-   "position": "week",
-   "week": 37,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, CP : semaine 37",
-   "metaTitle": "Séance de remplacement maths CP : semaine 37",
-   "metaDescription": "Séance de remplacement en mathématiques pour le CP, semaine 37 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:skip-counting",
-     "type": "G1-123"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "2:add-with-blocks",
-     "type": "G1-573"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "K:position-words",
-     "type": "K-067"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:count-on-back-hops",
-     "type": "G1-294"
-    }
-   ]
-  },
-  {
-   "id": "ma1-semaine-38",
-   "slug": "seance-de-remplacement-mathematiques-cp-semaine-38",
-   "status": "live",
-   "grade": "1",
-   "position": "week",
-   "week": 38,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, CP : semaine 38",
-   "metaTitle": "Séance de remplacement maths CP : semaine 38",
-   "metaDescription": "Séance de remplacement en mathématiques pour le CP, semaine 38 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:mental-math-to-100",
-     "type": "G1-558"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "2:equal-groups-times",
-     "type": "G2-213"
-    },
-    {
-     "key": "problems",
-     "minutes": 10,
-     "point": "1:word-problems",
-     "type": "G1-238"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:dot-to-dot-sequence",
-     "type": "K-295"
-    }
-   ]
-  },
-  {
-   "id": "ma1-semaine-39",
-   "slug": "seance-de-remplacement-mathematiques-cp-semaine-39",
-   "status": "live",
-   "grade": "1",
-   "position": "week",
-   "week": 39,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, CP : semaine 39",
-   "metaTitle": "Séance de remplacement maths CP : semaine 39",
-   "metaDescription": "Séance de remplacement en mathématiques pour le CP, semaine 39 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:skip-counting",
-     "type": "G1-123"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "1:bar-model",
-     "type": "G1-448"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "K:compare-groups",
-     "type": "K-641"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-421"
-    }
-   ]
-  },
-  {
-   "id": "ma1-semaine-40",
-   "slug": "seance-de-remplacement-mathematiques-cp-semaine-40",
-   "status": "live",
-   "grade": "1",
-   "position": "week",
-   "week": 40,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, CP : semaine 40",
-   "metaTitle": "Séance de remplacement maths CP : semaine 40",
-   "metaDescription": "Séance de remplacement en mathématiques pour le CP, semaine 40 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:before-after-back",
-     "type": "K-022"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "2:equal-groups-times",
-     "type": "G2-213"
-    },
-    {
-     "key": "problems",
-     "minutes": 10,
-     "point": "1:word-problems",
-     "type": "G1-238"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:dot-to-dot-sequence",
-     "type": "K-295"
-    }
-   ]
-  },
-  {
-   "id": "ma1-semaine-41",
-   "slug": "seance-de-remplacement-mathematiques-cp-semaine-41",
-   "status": "live",
-   "grade": "1",
-   "position": "week",
-   "week": 41,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, CP : semaine 41",
-   "metaTitle": "Séance de remplacement maths CP : semaine 41",
-   "metaDescription": "Séance de remplacement en mathématiques pour le CP, semaine 41 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:skip-counting",
-     "type": "G1-123"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "1:bar-model",
-     "type": "G1-448"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "K:compare-groups",
-     "type": "K-641"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-421",
-     "title": "Aide le ver de terre à rejoindre la feuille"
-    }
-   ]
-  },
-  {
-   "id": "ma1-semaine-42",
-   "slug": "seance-de-remplacement-mathematiques-cp-semaine-42",
-   "status": "live",
-   "grade": "1",
-   "position": "week",
-   "week": 42,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, CP : semaine 42",
-   "metaTitle": "Séance de remplacement maths CP : semaine 42",
-   "metaDescription": "Séance de remplacement en mathématiques pour le CP, semaine 42 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:before-after-back",
-     "type": "K-022"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "2:3d-faces-edges-vertices",
-     "type": "G2-242"
-    },
-    {
-     "key": "problems",
-     "minutes": 10,
-     "point": "1:word-problems",
-     "type": "G1-238"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-415"
-    }
-   ]
-  },
-  {
    "id": "ma2-semaine-1",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-1",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 1,
@@ -3533,7 +3298,7 @@
   {
    "id": "ma2-semaine-2",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-2",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 2,
@@ -3572,7 +3337,7 @@
   {
    "id": "ma2-semaine-3",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-3",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 3,
@@ -3611,7 +3376,7 @@
   {
    "id": "ma2-semaine-4",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-4",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 4,
@@ -3650,7 +3415,7 @@
   {
    "id": "ma2-semaine-5",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-5",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 5,
@@ -3689,7 +3454,7 @@
   {
    "id": "ma2-semaine-6",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-6",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 6,
@@ -3722,14 +3487,14 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Aide le père Noël à trouver le traîneau"
+     "title": "Aide la tortue à trouver la pastèque"
     }
    ]
   },
   {
    "id": "ma2-semaine-7",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-7",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 7,
@@ -3769,7 +3534,7 @@
   {
    "id": "ma2-semaine-8",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-8",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 8,
@@ -3808,7 +3573,7 @@
   {
    "id": "ma2-semaine-9",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-9",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 9,
@@ -3847,7 +3612,7 @@
   {
    "id": "ma2-semaine-10",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-10",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 10,
@@ -3886,7 +3651,7 @@
   {
    "id": "ma2-semaine-11",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-11",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 11,
@@ -3925,7 +3690,7 @@
   {
    "id": "ma2-semaine-12",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-12",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 12,
@@ -3965,7 +3730,7 @@
   {
    "id": "ma2-semaine-13",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-13",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 13,
@@ -4004,7 +3769,7 @@
   {
    "id": "ma2-semaine-14",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-14",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 14,
@@ -4043,7 +3808,7 @@
   {
    "id": "ma2-semaine-15",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-15",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 15,
@@ -4082,7 +3847,7 @@
   {
    "id": "ma2-semaine-16",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-16",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 16,
@@ -4095,8 +3860,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:fluency-within-20",
-     "type": "G1-214"
+     "point": "1:mental-math-to-100",
+     "type": "G1-446"
     },
     {
      "key": "math",
@@ -4122,7 +3887,7 @@
   {
    "id": "ma2-semaine-17",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-17",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 17,
@@ -4135,8 +3900,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:mental-math-to-100",
-     "type": "G1-446"
+     "point": "1:skip-counting",
+     "type": "G1-123"
     },
     {
      "key": "math",
@@ -4161,7 +3926,7 @@
   {
    "id": "ma2-semaine-18",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-18",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 18,
@@ -4201,7 +3966,7 @@
   {
    "id": "ma2-semaine-19",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-19",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 19,
@@ -4226,8 +3991,8 @@
     {
      "key": "problems",
      "minutes": 10,
-     "point": "1:word-problems",
-     "type": "G1-240"
+     "point": "2:two-step-word-problems",
+     "type": "G2-506"
     },
     {
      "key": "closing",
@@ -4240,7 +4005,7 @@
   {
    "id": "ma2-semaine-20",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-20",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 20,
@@ -4253,8 +4018,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:fluency-within-20",
-     "type": "G1-214"
+     "point": "1:mental-math-to-100",
+     "type": "G1-446"
     },
     {
      "key": "math",
@@ -4263,10 +4028,10 @@
      "type": "G3-341"
     },
     {
-     "key": "logic",
+     "key": "numbers",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
+     "point": "2:shopping-money",
+     "type": "G2-472"
     },
     {
      "key": "closing",
@@ -4279,7 +4044,7 @@
   {
    "id": "ma2-semaine-21",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-21",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 21,
@@ -4292,8 +4057,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:mental-math-to-100",
-     "type": "G1-446"
+     "point": "2:hundred-more-less",
+     "type": "G2-226"
     },
     {
      "key": "math",
@@ -4318,7 +4083,7 @@
   {
    "id": "ma2-semaine-22",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-22",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 22,
@@ -4331,8 +4096,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:hundred-more-less",
-     "type": "G2-226"
+     "point": "1:mental-math-to-100",
+     "type": "G1-558"
     },
     {
      "key": "math",
@@ -4343,8 +4108,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "1:time-read",
-     "type": "G1-148"
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
     },
     {
      "key": "closing",
@@ -4358,7 +4123,7 @@
   {
    "id": "ma2-semaine-23",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-23",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 23,
@@ -4371,8 +4136,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:skip-counting",
-     "type": "G1-123"
+     "point": "2:hundred-more-less",
+     "type": "G2-226"
     },
     {
      "key": "math",
@@ -4397,7 +4162,7 @@
   {
    "id": "ma2-semaine-24",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-24",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 24,
@@ -4410,8 +4175,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:fluency-within-20",
-     "type": "G1-214"
+     "point": "1:mental-math-to-100",
+     "type": "G1-558"
     },
     {
      "key": "math",
@@ -4437,7 +4202,7 @@
   {
    "id": "ma2-semaine-25",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-25",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 25,
@@ -4450,8 +4215,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:mental-math-to-100",
-     "type": "G1-558"
+     "point": "2:hundred-more-less",
+     "type": "G2-226"
     },
     {
      "key": "math",
@@ -4476,7 +4241,7 @@
   {
    "id": "ma2-semaine-26",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-26",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 26,
@@ -4515,7 +4280,7 @@
   {
    "id": "ma2-semaine-27",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-27",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 27,
@@ -4538,10 +4303,10 @@
      "type": "G3-301"
     },
     {
-     "key": "problems",
+     "key": "numbers",
      "minutes": 10,
-     "point": "1:word-problems",
-     "type": "G1-240"
+     "point": "2:2d-attributes",
+     "type": "G2-241"
     },
     {
      "key": "closing",
@@ -4554,7 +4319,7 @@
   {
    "id": "ma2-semaine-28",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-28",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 28,
@@ -4577,10 +4342,10 @@
      "type": "G2-207"
     },
     {
-     "key": "logic",
+     "key": "problems",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
+     "point": "2:two-step-word-problems",
+     "type": "G2-506"
     },
     {
      "key": "closing",
@@ -4594,7 +4359,7 @@
   {
    "id": "ma2-semaine-29",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-29",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 29,
@@ -4607,8 +4372,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:fluency-within-20",
-     "type": "G1-214"
+     "point": "1:doubles-halves",
+     "type": "G1-298"
     },
     {
      "key": "math",
@@ -4634,7 +4399,7 @@
   {
    "id": "ma2-semaine-30",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-30",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 30,
@@ -4647,8 +4412,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:mental-math-to-100",
-     "type": "G1-558"
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
     },
     {
      "key": "math",
@@ -4657,10 +4422,10 @@
      "type": "G2-232"
     },
     {
-     "key": "problems",
+     "key": "numbers",
      "minutes": 10,
-     "point": "2:two-step-word-problems",
-     "type": "G2-506"
+     "point": "3:right-angles",
+     "type": "G3-341"
     },
     {
      "key": "closing",
@@ -4674,7 +4439,7 @@
   {
    "id": "ma2-semaine-31",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-31",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 31,
@@ -4687,8 +4452,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:hundred-more-less",
-     "type": "G2-226"
+     "point": "1:open-number-line",
+     "type": "G2-501"
     },
     {
      "key": "math",
@@ -4699,8 +4464,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "1:time-read",
-     "type": "G1-148"
+     "point": "1:measure-length-units",
+     "type": "G1-139"
     },
     {
      "key": "closing",
@@ -4714,7 +4479,7 @@
   {
    "id": "ma2-semaine-32",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-32",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 32,
@@ -4753,7 +4518,7 @@
   {
    "id": "ma2-semaine-33",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-33",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 33,
@@ -4766,8 +4531,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:fluency-within-20",
-     "type": "G1-214"
+     "point": "1:open-number-line",
+     "type": "G2-501"
     },
     {
      "key": "math",
@@ -4778,8 +4543,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "2:shopping-money",
-     "type": "G2-472"
+     "point": "1:true-false-equations",
+     "type": "G1-443"
     },
     {
      "key": "closing",
@@ -4792,7 +4557,7 @@
   {
    "id": "ma2-semaine-34",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-34",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 34,
@@ -4805,8 +4570,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:hundred-more-less",
-     "type": "G2-226"
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
     },
     {
      "key": "math",
@@ -4817,8 +4582,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "2:number-line-not-from-zero",
-     "type": "G2-305"
+     "point": "2:2d-attributes",
+     "type": "G2-241"
     },
     {
      "key": "closing",
@@ -4832,7 +4597,7 @@
   {
    "id": "ma2-semaine-35",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-35",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 35,
@@ -4845,8 +4610,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:skip-count-3-4",
-     "type": "G2-207"
+     "point": "1:open-number-line",
+     "type": "G2-501"
     },
     {
      "key": "math",
@@ -4871,7 +4636,7 @@
   {
    "id": "ma2-semaine-36",
    "slug": "seance-de-remplacement-mathematiques-ce1-semaine-36",
-   "status": "live",
+   "status": "pilot",
    "grade": "2",
    "position": "week",
    "week": 36,
@@ -4884,8 +4649,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:fluency-within-20",
-     "type": "G1-214"
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
     },
     {
      "key": "math",
@@ -4894,10 +4659,10 @@
      "type": "G2-236"
     },
     {
-     "key": "problems",
+     "key": "numbers",
      "minutes": 10,
-     "point": "1:word-problems",
-     "type": "G1-240"
+     "point": "2:equal-shares-shapes",
+     "type": "G2-232"
     },
     {
      "key": "closing",
@@ -4909,284 +4674,9 @@
    ]
   },
   {
-   "id": "ma2-semaine-37",
-   "slug": "seance-de-remplacement-mathematiques-ce1-semaine-37",
-   "status": "live",
-   "grade": "2",
-   "position": "week",
-   "week": 37,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, CE1 : semaine 37",
-   "metaTitle": "Séance de remplacement maths CE1 : semaine 37",
-   "metaDescription": "Séance de remplacement en mathématiques pour le CE1, semaine 37 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "2:skip-count-3-4",
-     "type": "G2-207"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "2:mass-grams",
-     "type": "G2-261"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "1:true-false-equations",
-     "type": "G1-443"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:skip-counting",
-     "type": "G1-285"
-    }
-   ]
-  },
-  {
-   "id": "ma2-semaine-38",
-   "slug": "seance-de-remplacement-mathematiques-ce1-semaine-38",
-   "status": "live",
-   "grade": "2",
-   "position": "week",
-   "week": 38,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, CE1 : semaine 38",
-   "metaTitle": "Séance de remplacement maths CE1 : semaine 38",
-   "metaDescription": "Séance de remplacement en mathématiques pour le CE1, semaine 38 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:doubles-halves",
-     "type": "G1-298"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "2:time-5-min-quarter",
-     "type": "G2-250"
-    },
-    {
-     "key": "logic",
-     "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-423"
-    }
-   ]
-  },
-  {
-   "id": "ma2-semaine-39",
-   "slug": "seance-de-remplacement-mathematiques-ce1-semaine-39",
-   "status": "live",
-   "grade": "2",
-   "position": "week",
-   "week": 39,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, CE1 : semaine 39",
-   "metaTitle": "Séance de remplacement maths CE1 : semaine 39",
-   "metaDescription": "Séance de remplacement en mathématiques pour le CE1, semaine 39 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "2:skip-count-3-4",
-     "type": "G2-207"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "3:time-12-24",
-     "type": "G3-355"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "2:2d-attributes",
-     "type": "G2-241"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "2:skip-count-5-10-100",
-     "type": "G2-304"
-    }
-   ]
-  },
-  {
-   "id": "ma2-semaine-40",
-   "slug": "seance-de-remplacement-mathematiques-ce1-semaine-40",
-   "status": "live",
-   "grade": "2",
-   "position": "week",
-   "week": 40,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, CE1 : semaine 40",
-   "metaTitle": "Séance de remplacement maths CE1 : semaine 40",
-   "metaDescription": "Séance de remplacement en mathématiques pour le CE1, semaine 40 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:open-number-line",
-     "type": "G2-501"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "2:time-5-min-quarter",
-     "type": "G2-250"
-    },
-    {
-     "key": "problems",
-     "minutes": 10,
-     "point": "2:two-step-word-problems",
-     "type": "G2-506"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-423",
-     "title": "À qui est chaque fil ?"
-    }
-   ]
-  },
-  {
-   "id": "ma2-semaine-41",
-   "slug": "seance-de-remplacement-mathematiques-ce1-semaine-41",
-   "status": "live",
-   "grade": "2",
-   "position": "week",
-   "week": 41,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, CE1 : semaine 41",
-   "metaTitle": "Séance de remplacement maths CE1 : semaine 41",
-   "metaDescription": "Séance de remplacement en mathématiques pour le CE1, semaine 41 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "2:skip-count-3-4",
-     "type": "G2-207"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "3:time-12-24",
-     "type": "G3-355"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "2:equal-shares-shapes",
-     "type": "G2-232"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "2:skip-count-5-10-100",
-     "type": "G2-304"
-    }
-   ]
-  },
-  {
-   "id": "ma2-semaine-42",
-   "slug": "seance-de-remplacement-mathematiques-ce1-semaine-42",
-   "status": "live",
-   "grade": "2",
-   "position": "week",
-   "week": 42,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, CE1 : semaine 42",
-   "metaTitle": "Séance de remplacement maths CE1 : semaine 42",
-   "metaDescription": "Séance de remplacement en mathématiques pour le CE1, semaine 42 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:open-number-line",
-     "type": "G2-501"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "2:bar-graphs",
-     "type": "G2-239"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "1:time-read",
-     "type": "G1-148"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-423",
-     "title": "À qui est chaque fil ?"
-    }
-   ]
-  },
-  {
-   "id": "ma2-semaine-43",
-   "slug": "seance-de-remplacement-mathematiques-ce1-semaine-43",
-   "status": "live",
-   "grade": "2",
-   "position": "week",
-   "week": 43,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, CE1 : semaine 43",
-   "metaTitle": "Séance de remplacement maths CE1 : semaine 43",
-   "metaDescription": "Séance de remplacement en mathématiques pour le CE1, semaine 43 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "2:skip-count-3-4",
-     "type": "G2-207"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "2:grid-coordinates",
-     "type": "G2-279"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "3:right-angles",
-     "type": "G3-341"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "2:skip-count-5-10-100",
-     "type": "G2-304"
-    }
-   ]
-  },
-  {
    "id": "ma3-semaine-1",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-1",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 1,
@@ -5225,7 +4715,7 @@
   {
    "id": "ma3-semaine-2",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-2",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 2,
@@ -5264,7 +4754,7 @@
   {
    "id": "ma3-semaine-3",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-3",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 3,
@@ -5303,7 +4793,7 @@
   {
    "id": "ma3-semaine-4",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-4",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 4,
@@ -5342,7 +4832,7 @@
   {
    "id": "ma3-semaine-5",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-5",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 5,
@@ -5382,7 +4872,7 @@
   {
    "id": "ma3-semaine-6",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-6",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 6,
@@ -5422,7 +4912,7 @@
   {
    "id": "ma3-semaine-7",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-7",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 7,
@@ -5461,7 +4951,7 @@
   {
    "id": "ma3-semaine-8",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-8",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 8,
@@ -5500,7 +4990,7 @@
   {
    "id": "ma3-semaine-9",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-9",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 9,
@@ -5540,7 +5030,7 @@
   {
    "id": "ma3-semaine-10",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-10",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 10,
@@ -5579,7 +5069,7 @@
   {
    "id": "ma3-semaine-11",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-11",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 11,
@@ -5618,7 +5108,7 @@
   {
    "id": "ma3-semaine-12",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-12",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 12,
@@ -5657,7 +5147,7 @@
   {
    "id": "ma3-semaine-13",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-13",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 13,
@@ -5696,7 +5186,7 @@
   {
    "id": "ma3-semaine-14",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-14",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 14,
@@ -5736,7 +5226,7 @@
   {
    "id": "ma3-semaine-15",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-15",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 15,
@@ -5775,7 +5265,7 @@
   {
    "id": "ma3-semaine-16",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-16",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 16,
@@ -5814,7 +5304,7 @@
   {
    "id": "ma3-semaine-17",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-17",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 17,
@@ -5853,7 +5343,7 @@
   {
    "id": "ma3-semaine-18",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-18",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 18,
@@ -5893,7 +5383,7 @@
   {
    "id": "ma3-semaine-19",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-19",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 19,
@@ -5932,7 +5422,7 @@
   {
    "id": "ma3-semaine-20",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-20",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 20,
@@ -5971,7 +5461,7 @@
   {
    "id": "ma3-semaine-21",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-21",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 21,
@@ -6010,7 +5500,7 @@
   {
    "id": "ma3-semaine-22",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-22",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 22,
@@ -6050,7 +5540,7 @@
   {
    "id": "ma3-semaine-23",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-23",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 23,
@@ -6089,7 +5579,7 @@
   {
    "id": "ma3-semaine-24",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-24",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 24,
@@ -6128,7 +5618,7 @@
   {
    "id": "ma3-semaine-25",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-25",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 25,
@@ -6141,8 +5631,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:times-tables",
-     "type": "G3-365"
+     "point": "3:arithmetic-patterns",
+     "type": "G3-326"
     },
     {
      "key": "math",
@@ -6167,7 +5657,7 @@
   {
    "id": "ma3-semaine-26",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-26",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 26,
@@ -6180,8 +5670,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:arithmetic-patterns",
-     "type": "G3-326"
+     "point": "3:parity-of-sums",
+     "type": "G3-386"
     },
     {
      "key": "math",
@@ -6207,7 +5697,7 @@
   {
    "id": "ma3-semaine-27",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-27",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 27,
@@ -6220,8 +5710,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:parity-of-sums",
-     "type": "G3-386"
+     "point": "3:mult-number-line",
+     "type": "G3-308"
     },
     {
      "key": "math",
@@ -6246,7 +5736,7 @@
   {
    "id": "ma3-semaine-28",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-28",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 28,
@@ -6259,8 +5749,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:mult-number-line",
-     "type": "G3-308"
+     "point": "2:skip-count-3-4",
+     "type": "G2-208"
     },
     {
      "key": "math",
@@ -6285,7 +5775,7 @@
   {
    "id": "ma3-semaine-29",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-29",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 29,
@@ -6299,7 +5789,7 @@
      "key": "morning",
      "minutes": 10,
      "point": "3:times-tables",
-     "type": "G3-365"
+     "type": "G3-367"
     },
     {
      "key": "math",
@@ -6324,7 +5814,7 @@
   {
    "id": "ma3-semaine-30",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-30",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 30,
@@ -6363,7 +5853,7 @@
   {
    "id": "ma3-semaine-31",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-31",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 31,
@@ -6377,7 +5867,7 @@
      "key": "morning",
      "minutes": 10,
      "point": "3:times-tables",
-     "type": "G3-365"
+     "type": "G3-367"
     },
     {
      "key": "math",
@@ -6402,7 +5892,7 @@
   {
    "id": "ma3-semaine-32",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-32",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 32,
@@ -6415,8 +5905,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:skip-count-3-4",
-     "type": "G2-208"
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
     },
     {
      "key": "math",
@@ -6441,7 +5931,7 @@
   {
    "id": "ma3-semaine-33",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-33",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 33,
@@ -6454,8 +5944,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:arithmetic-patterns",
-     "type": "G3-327"
+     "point": "3:times-tables",
+     "type": "G3-367"
     },
     {
      "key": "math",
@@ -6480,7 +5970,7 @@
   {
    "id": "ma3-semaine-34",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-34",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 34,
@@ -6493,8 +5983,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:times-tables",
-     "type": "G3-364"
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
     },
     {
      "key": "math",
@@ -6519,7 +6009,7 @@
   {
    "id": "ma3-semaine-35",
    "slug": "seance-de-remplacement-mathematiques-ce2-semaine-35",
-   "status": "live",
+   "status": "pilot",
    "grade": "3",
    "position": "week",
    "week": 35,
@@ -6532,8 +6022,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:arithmetic-patterns",
-     "type": "G3-327"
+     "point": "3:times-tables",
+     "type": "G3-368"
     },
     {
      "key": "math",
@@ -6552,6 +6042,1568 @@
      "minutes": 10,
      "point": "2:logic-grid",
      "type": "G2-319"
+    }
+   ]
+  },
+  {
+   "id": "fr1-early",
+   "slug": "seance-de-remplacement-francais-cp-debut-d-annee",
+   "status": "pilot",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : début d'année",
+   "metaTitle": "Séance de remplacement français CP : début d'année",
+   "metaDescription": "Séance de remplacement en français pour le CP en début d'année : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-247"
+    }
+   ]
+  },
+  {
+   "id": "fr1-middle",
+   "slug": "seance-de-remplacement-francais-cp-milieu-d-annee",
+   "status": "pilot",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : milieu d'année",
+   "metaTitle": "Séance de remplacement français CP : milieu d'année",
+   "metaDescription": "Séance de remplacement en français pour le CP en milieu d'année : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-222"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:silent-final-letters",
+     "type": "G1-058"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:spaces-between-words",
+     "type": "G1-730"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309"
+    }
+   ]
+  },
+  {
+   "id": "fr1-late",
+   "slug": "seance-de-remplacement-francais-cp-fin-d-annee",
+   "status": "pilot",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : fin d'année",
+   "metaTitle": "Séance de remplacement français CP : fin d'année",
+   "metaDescription": "Séance de remplacement en français pour le CP en fin d'année : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-picture-match",
+     "type": "K-225"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:cloze",
+     "type": "G1-368"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-303"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-1",
+   "slug": "seance-de-remplacement-francais-cp-semaine-1",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 1",
+   "metaTitle": "Séance de remplacement français CP : semaine 1",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 1 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-2",
+   "slug": "seance-de-remplacement-francais-cp-semaine-2",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 2",
+   "metaTitle": "Séance de remplacement français CP : semaine 2",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 2 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-222"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:syllables-split",
+     "type": "G1-305"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-questions",
+     "type": "G1-687"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-3",
+   "slug": "seance-de-remplacement-francais-cp-semaine-3",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 3",
+   "metaTitle": "Séance de remplacement français CP : semaine 3",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 3 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:sit-and-hold-the-pencil",
+     "type": "G1-964"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-433"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-4",
+   "slug": "seance-de-remplacement-francais-cp-semaine-4",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 4",
+   "metaTitle": "Séance de remplacement français CP : semaine 4",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 4 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letter-sound-intro",
+     "type": "G1-052",
+     "pin": "-aio$",
+     "title": "Je lis avec a, i, o"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:category-odd-one-out",
+     "type": "K-043"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-5",
+   "slug": "seance-de-remplacement-francais-cp-semaine-5",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 5",
+   "metaTitle": "Séance de remplacement français CP : semaine 5",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 5 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:vowels-consonants",
+     "type": "K-230"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:syllables-split",
+     "type": "G1-305"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-6",
+   "slug": "seance-de-remplacement-francais-cp-semaine-6",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 6",
+   "metaTitle": "Séance de remplacement français CP : semaine 6",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 6 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:sound-position",
+     "type": "K-226"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letter-sound-intro",
+     "type": "G1-052",
+     "pin": "-ueaccent$",
+     "title": "Je lis avec u, é"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-7",
+   "slug": "seance-de-remplacement-francais-cp-semaine-7",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 7",
+   "metaTitle": "Séance de remplacement français CP : semaine 7",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 7 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-syllable",
+     "type": "K-111",
+     "title": "Ça finit pareil : la dernière syllabe"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-questions",
+     "type": "G1-687"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-8",
+   "slug": "seance-de-remplacement-francais-cp-semaine-8",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 8",
+   "metaTitle": "Séance de remplacement français CP : semaine 8",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 8 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-222"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:segment-phonemes",
+     "type": "K-329"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:dictation",
+     "type": "G1-053",
+     "pin": "-syllabes$",
+     "title": "Dictée : syllabes et petits mots"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-433",
+     "title": "Qui se cache dans le parc ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-9",
+   "slug": "seance-de-remplacement-francais-cp-semaine-9",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 9",
+   "metaTitle": "Séance de remplacement français CP : semaine 9",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 9 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:sight-words-reading",
+     "type": "K-392",
+     "pin": "-est$",
+     "title": "Trouve le mot : est"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:syllables-split",
+     "type": "G1-305"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-10",
+   "slug": "seance-de-remplacement-francais-cp-semaine-10",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 10",
+   "metaTitle": "Séance de remplacement français CP : semaine 10",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 10 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-232"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:dictation",
+     "type": "G1-053",
+     "pin": "-syllabes$",
+     "title": "Dictée : syllabes et petits mots"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-052",
+     "pin": "-chou$",
+     "title": "Je lis avec ch, ou"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-11",
+   "slug": "seance-de-remplacement-francais-cp-semaine-11",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 11",
+   "metaTitle": "Séance de remplacement français CP : semaine 11",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 11 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:digraphs-k",
+     "type": "K-378"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:cursive-writing",
+     "type": "G2-377"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:sound-position",
+     "type": "K-226"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-12",
+   "slug": "seance-de-remplacement-francais-cp-semaine-12",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 12",
+   "metaTitle": "Séance de remplacement français CP : semaine 12",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 12 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:vowels-consonants",
+     "type": "K-230"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:segment-phonemes",
+     "type": "K-329"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-13",
+   "slug": "seance-de-remplacement-francais-cp-semaine-13",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 13",
+   "metaTitle": "Séance de remplacement français CP : semaine 13",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 13 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:sight-words-reading",
+     "type": "K-392",
+     "pin": "-dans$",
+     "title": "Trouve le mot : dans"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:spaces-between-words",
+     "type": "G1-730"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-14",
+   "slug": "seance-de-remplacement-francais-cp-semaine-14",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 14",
+   "metaTitle": "Séance de remplacement français CP : semaine 14",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 14 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:sound-position",
+     "type": "K-226"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:copy-words-and-sentences",
+     "type": "G1-054",
+     "pin": "-mots$",
+     "title": "Copier sans erreur : mots et phrases"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-052",
+     "pin": "-onom$",
+     "title": "Je lis avec on, om"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-15",
+   "slug": "seance-de-remplacement-francais-cp-semaine-15",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 15",
+   "metaTitle": "Séance de remplacement français CP : semaine 15",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 15 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:digraphs-k",
+     "type": "K-378"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:spaces-between-words",
+     "type": "G1-730"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:segment-phonemes",
+     "type": "K-329"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-16",
+   "slug": "seance-de-remplacement-francais-cp-semaine-16",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 16",
+   "metaTitle": "Séance de remplacement français CP : semaine 16",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 16 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "G1-726"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:dictation",
+     "type": "G1-053",
+     "pin": "-syllabes$",
+     "title": "Dictée : syllabes et petits mots"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-17",
+   "slug": "seance-de-remplacement-francais-cp-semaine-17",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 17",
+   "metaTitle": "Séance de remplacement français CP : semaine 17",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 17 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:sight-words-reading",
+     "type": "K-392",
+     "pin": "-avec$",
+     "title": "Trouve le mot : avec"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:silent-final-letters",
+     "type": "G1-058"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-377",
+     "title": "Écriture cursive : les lettres i, u et t"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-18",
+   "slug": "seance-de-remplacement-francais-cp-semaine-18",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 18",
+   "metaTitle": "Séance de remplacement français CP : semaine 18",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 18 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:sound-position",
+     "type": "K-226"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-with-punctuation",
+     "type": "G1-055"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-052",
+     "pin": "-oi$",
+     "title": "Je lis avec oi"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-19",
+   "slug": "seance-de-remplacement-francais-cp-semaine-19",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 19",
+   "metaTitle": "Séance de remplacement français CP : semaine 19",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 19 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-picture-match",
+     "type": "K-225"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:sentence-types",
+     "type": "G2-638"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:silent-final-letters",
+     "type": "G1-058"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "title": "À l'aéroport"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-20",
+   "slug": "seance-de-remplacement-francais-cp-semaine-20",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 20",
+   "metaTitle": "Séance de remplacement français CP : semaine 20",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 20 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:digraphs-k",
+     "type": "K-378"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:word-classes",
+     "type": "G1-293"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:copy-words-and-sentences",
+     "type": "G1-054",
+     "pin": "-phrase$",
+     "title": "Copier sans erreur : une phrase"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-21",
+   "slug": "seance-de-remplacement-francais-cp-semaine-21",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 21",
+   "metaTitle": "Séance de remplacement français CP : semaine 21",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 21 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:articles",
+     "type": "K-306"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-332"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:singular-plural",
+     "type": "K-287"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-22",
+   "slug": "seance-de-remplacement-francais-cp-semaine-22",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 22",
+   "metaTitle": "Séance de remplacement français CP : semaine 22",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 22 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "G1-726"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letters-that-change-sound",
+     "type": "G1-056"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:spaces-between-words",
+     "type": "G1-730"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-23",
+   "slug": "seance-de-remplacement-francais-cp-semaine-23",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 23",
+   "metaTitle": "Séance de remplacement français CP : semaine 23",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 23 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:pronouns",
+     "type": "G1-352"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:accents",
+     "type": "G1-059"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:agreement-chain",
+     "type": "G1-057"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-24",
+   "slug": "seance-de-remplacement-francais-cp-semaine-24",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 24",
+   "metaTitle": "Séance de remplacement français CP : semaine 24",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 24 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:articles",
+     "type": "G1-292"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-sequencing",
+     "type": "G1-400"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-052",
+     "pin": "-enem$",
+     "title": "Je lis avec en, em"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "title": "De A à Z, emmène l'hélicoptère jusqu'à la montagne"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-25",
+   "slug": "seance-de-remplacement-francais-cp-semaine-25",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 25",
+   "metaTitle": "Séance de remplacement français CP : semaine 25",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 25 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:sight-words-reading",
+     "type": "K-392",
+     "pin": "-mais$",
+     "title": "Trouve le mot : mais"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:characters-setting-events",
+     "type": "G1-734"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-385"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-26",
+   "slug": "seance-de-remplacement-francais-cp-semaine-26",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 26",
+   "metaTitle": "Séance de remplacement français CP : semaine 26",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 26 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:digraphs",
+     "type": "G1-393"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:cvc-build",
+     "type": "K-224"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:clues-and-smart-guesses",
+     "type": "G1-887"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-27",
+   "slug": "seance-de-remplacement-francais-cp-semaine-27",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 27",
+   "metaTitle": "Séance de remplacement français CP : semaine 27",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 27 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-picture-match",
+     "type": "K-225"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-key-details",
+     "type": "G1-739"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-326"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-28",
+   "slug": "seance-de-remplacement-francais-cp-semaine-28",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 28",
+   "metaTitle": "Séance de remplacement français CP : semaine 28",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 28 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:articles",
+     "type": "K-306"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:repeated-reading",
+     "type": "G1-786"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:dictation",
+     "type": "G1-053",
+     "pin": "-mots$",
+     "title": "Dictée : mots et phrases"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-29",
+   "slug": "seance-de-remplacement-francais-cp-semaine-29",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 29",
+   "metaTitle": "Séance de remplacement français CP : semaine 29",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 29 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:singular-plural",
+     "type": "K-302"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:words-by-category",
+     "type": "G2-651"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:segment-phonemes",
+     "type": "K-318"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-409"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-30",
+   "slug": "seance-de-remplacement-francais-cp-semaine-30",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 30",
+   "metaTitle": "Séance de remplacement français CP : semaine 30",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 30 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:root-words",
+     "type": "G1-397"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:silent-final-letters",
+     "type": "G1-058"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-31",
+   "slug": "seance-de-remplacement-francais-cp-semaine-31",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 31",
+   "metaTitle": "Séance de remplacement français CP : semaine 31",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 31 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:cloze",
+     "type": "G1-368"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:sentence-types",
+     "type": "G2-638"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-32",
+   "slug": "seance-de-remplacement-francais-cp-semaine-32",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 32",
+   "metaTitle": "Séance de remplacement français CP : semaine 32",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 32 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-291"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:question-words",
+     "type": "G1-353"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-282"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "title": "De A à Z, emmène le vélo jusqu'à l'aire de jeux"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-33",
+   "slug": "seance-de-remplacement-francais-cp-semaine-33",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 33",
+   "metaTitle": "Séance de remplacement français CP : semaine 33",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 33 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:shades-of-meaning",
+     "type": "G1-396"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:two-meanings",
+     "type": "G2-652"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:who-does-the-action",
+     "type": "G1-061",
+     "pin": "-sujet$",
+     "title": "Autour du verbe : qui fait l’action ?"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-34",
+   "slug": "seance-de-remplacement-francais-cp-semaine-34",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 34",
+   "metaTitle": "Séance de remplacement français CP : semaine 34",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 34 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:synonyms",
+     "type": "G1-395"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:read-cursive",
+     "type": "G2-387"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:to-be-and-to-have",
+     "type": "G1-062",
+     "pin": "-etre$",
+     "title": "Le verbe être au présent"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-35",
+   "slug": "seance-de-remplacement-francais-cp-semaine-35",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 35",
+   "metaTitle": "Séance de remplacement français CP : semaine 35",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 35 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-330",
+     "pin": "g1330",
+     "title": "Entoure la bonne syllabe : ma me mi mo mu"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:negative-sentences",
+     "type": "G1-063"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-with-punctuation",
+     "type": "G1-055"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-409"
+    }
+   ]
+  },
+  {
+   "id": "fr1-semaine-36",
+   "slug": "seance-de-remplacement-francais-cp-semaine-36",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : semaine 36",
+   "metaTitle": "Séance de remplacement français CP : semaine 36",
+   "metaDescription": "Séance de remplacement en français pour le CP, semaine 36 : 4 fiches de révision et le déroulé pour le remplaçant. 45 minutes, sans notion nouvelle.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:pronouns",
+     "type": "G1-352"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:write-a-sentence",
+     "type": "G1-708"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letters-that-change-sound",
+     "type": "G1-056"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-426"
     }
    ]
   }

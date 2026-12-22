@@ -9,8 +9,10 @@
  *    level 3 = 11-15. Blad 1 is the first of each level, blad 2 the second: a type that stands in two themes prints
  *    the season by blad (odd: höst, pepparkakor, stövlar, torn; even: vår, semla, vantar, stock), see BLAD.
  *  - A page that is not online stops the script (nothing is written); --list shows what is missing.
- *  - The Lpfö 18 lines a lesson shows are the lines of the list that the Swedish crosswalk holds for the point,
- *    taught lines first, at most three; no Lgr22 line is ever shown on a preschool lesson.
+ *  - A lesson names ONE goal of Lpfö 18 (part 2) and prints it in the words of the curriculum: scripts/units/year/sv-forskola-goals.json
+ *    {lesson: {id, text}}. The registry must hold the goal for the point; a row that only prepares is taught in the lesson that
+ *    works towards it (standardsRel). No Lgr22 line is ever shown on a preschool lesson.
+ *  - PAGE_TITLES: a sheet of the maze and tracing sets is named by what is on it, not by the set's first sheet.
  *  - The words of a lesson (title, objective, routine, week, check, note) are in scripts/units/notes/sv-theme-p*.js.
  *
  *   node scripts/units/year/place-ready-sv-units-p.js             writes; refuses a second run
@@ -37,17 +39,31 @@ const LABEL = {
   'rita-steg-for-steg-latt-k402-2': 'Rita en nalle steg för steg', 'rita-steg-for-steg-latt-k401-2': 'Rita en katt steg för steg', 'rita-steg-for-steg-latt-k402-4': 'Rita en båt steg för steg',
   'rita-steg-for-steg-latt-k401-4': 'Rita en ko steg för steg', 'rita-steg-for-steg-latt-k403-7': 'Rita färdigt grodan', 'rita-steg-for-steg-latt-k403-2': 'Rita färdigt tåget',
 };
+const PAGE_TITLES = {
+  'labyrintpyssel-latt-k405-4': 'Labyrint: ekorren och kotten', 'labyrintpyssel-k405-15': 'Labyrint: musen och pumpan', 'labyrintpyssel-latt-k405-6': 'Labyrint: pulkan och stugan',
+  'labyrintpyssel-latt-k405-3': 'Labyrint: snigeln och jordgubben', 'labyrintpyssel-latt-k405-8': 'Labyrint: brandmannen och bilen', 'labyrintpyssel-latt-k407-3': 'Labyrint: båten till ön', 'labyrintpyssel-latt-k413-5': 'Labyrint i havet',
+  'spara-bilder-latt-k423-2': 'Spåra höstlöven', 'spara-bilder-latt-k430-3': 'Spåra former: huset', 'spara-bilder-latt-k429-2': 'Spåra bilden: bakdag före jul', 'spara-bilder-latt-k429-5': 'Spåra bilden: julfest',
+  'spara-bilder-latt-k418-5': 'Spåra bilden: en regnig dag', 'spara-bilder-latt-k425-2': 'Spåra bilden: badstund', 'spara-bilder-latt-k419-3': 'Spåra bilden: raketen', 'spara-bilder-latt-k432-2': 'Stor, mellanstor och liten: delfinen och valen',
+  'spara-bilder-latt-k420-3': 'Spåra bilden: ankan och fjärilen', 'spara-bilder-latt-k431-2': 'Spåra bilden: glassdag',
+  'diagram-latt-k726-9': 'Vi röstar', 'diagram-latt-k726-10': 'Vi röstar', 'sortera-i-naturen-latt-k973-7': 'Småkryp på gården', 'sortera-i-naturen-latt-k973-6': 'Småkryp på gården',
+};
+/** the ingress on the page says what the children do (review 2026-12-22) */
+const META = {
+  'Min familj och mitt hem': ['visar en sak hemifrån, kryper in i lådan', 'berättar om en vana hemma, kryper in i lådan'],
+  Advent: ['tänder ett ljus i taget', 'räknar adventsljusen'],
+};
 const LEVELS = [['easy', 5, 'lätt'], ['core', 0, 'mellan'], ['hard', 10, 'svår']];
 const STRANDS = ['literacy', 'math', 'science', 'motor'];
 const PLAN = {
   id: 'plan-p-theme', slug: 'temaplanering-forskola', grade: 'P', subject: 'theme',
   title: 'Förskolans temaår', metaTitle: 'Temaplanering för förskolan: {units} teman, augusti till juni',
-  metaDescription: '{units} teman för förskolan i årets ordning, från välkomsten i augusti till midsommar: lek, sånger, uteliv och utskrivbara blad för barn 3–5 år.',
+  metaDescription: '{units} teman för förskolan i årets ordning, från välkomsten i augusti till midsommar: lek, sånger, utelek och utskrivbara blad för barn 3–5 år.',
 };
 
 const list = J(file('frontend/content/units/lists/sv-forskola-teman.json'));
 const points = new Map(J(file('frontend/content/teaching-graph/points.json')).points.map((p) => [p.id, p]));
-const cw = J(file('frontend/content/curricula/sv/crosswalk.json')).points;
+const GOALS = J(arg('goals') || file('scripts/units/year/sv-forskola-goals.json'));
+const cw = J(arg('crosswalk') || file('frontend/content/curricula/sv/crosswalk.json')).points;
 const strings = J(file('scripts/worksheet-gen/i18n/strings.sv.json'));
 const pages = pagesOf('sv', arg('decks') ? fs.readFileSync(arg('decks'), 'utf8') : undefined);
 const live = new Set([...pages.values()].flatMap((t) => LEVELS.flatMap(([r]) => t[r].map((x) => x.slug))));
@@ -63,7 +79,7 @@ const lessonOf = (u, p) => {
   if (p.pages) {
     l.pages = p.pages.slice();
     for (const s of l.pages) if (!live.has(s)) missing.push(id + ' ' + s);
-    const own = Object.fromEntries(l.pages.filter((x) => LABEL[x]).map((x) => [x, LABEL[x]]));
+    const own = Object.fromEntries(l.pages.filter((x) => LABEL[x] || PAGE_TITLES[x]).map((x) => [x, LABEL[x] || PAGE_TITLES[x]]));
     if (p.titles || Object.keys(own).length) l.titles = Object.assign({}, p.titles, own);
   } else {
     const type = p.needs ? typeOfNeed(p.needs) : p.types[0], blad = BLAD[id] || 1;
@@ -79,10 +95,11 @@ const lessonOf = (u, p) => {
   }
   for (const s of l.pages) { if (used.has(s)) problems.push(s + ' is handed out by ' + used.get(s) + ' and ' + id); used.set(s, id); }
   const rel = new Map((((cw[p.point] || {}).rows) || []).filter((r) => /^LPFO\./.test(r.id)).map((r) => [r.id, r.rel]));
-  l.standards = p.lines.filter((x) => rel.has(x)).sort((a, b) => (rel.get(a) === 'teaches' ? 0 : 1) - (rel.get(b) === 'teaches' ? 0 : 1)).slice(0, 3);
-  // Lpfö 18 has no codes: a line is shown by its section, so a "prepares" line under the section of a taught line would print the same words twice
-  const section = (x) => x.split('.').slice(0, 3).join('.'), taught = new Set(l.standards.filter((x) => rel.get(x) === 'teaches').map(section));
-  l.standards = l.standards.filter((x) => rel.get(x) === 'teaches' || !taught.has(section(x)));
+  const goal = GOALS[id];
+  if (!goal) { problems.push(id + ': no goal of Lpfö 18'); return l; }
+  l.standards = rel.has(goal.id) ? [goal.id] : [];
+  if (rel.has(goal.id) && rel.get(goal.id) !== 'teaches') l.standardsRel = { [goal.id]: 'teaches' };
+  l.goal = goal.text;
   if (!l.standards.length) noLine.push(id);
   return l;
 };
@@ -93,14 +110,16 @@ const status = new Map(defs.units.filter((u) => ids.has(u.id)).map((u) => [u.id,
 if (status.size && !has('replace') && !has('list')) { console.error('the theme units exist: this script ran before (--replace)'); process.exit(1); }
 defs.units = defs.units.filter((u) => !ids.has(u.id));
 defs.plans = defs.plans.filter((p) => p.id !== PLAN.id);
-const slugs = new Set(defs.units.map((u) => u.slug));
+const slugs = new Set(defs.units.map((u) => u.slug)), metaUsed = [];
 for (const u of list.units) {
   if (slugs.has(u.slug)) problems.push(u.id + ': the address ' + u.slug + ' exists'); slugs.add(u.slug);
   const lessons = u.points.map((p) => lessonOf(u, p));
   const strands = lessons.map((l) => STRANDS.indexOf(l.strand));
   if (strands.some((s, i) => s < 0 || (i && s < strands[i - 1])) || new Set(strands).size !== 4) problems.push(u.id + ': the blocks are not ' + STRANDS.join(', '));
-  out.push({ id: u.id, slug: u.slug, status: status.get(u.id) || 'live', grade: 'P', subject: 'theme', month: u.month, title: u.title, metaTitle: u.metaTitle, metaDescription: u.metaDescription, weeks: u.weeks, lessons });
+  out.push({ id: u.id, slug: u.slug, status: status.get(u.id) || 'live', grade: 'P', subject: 'theme', month: u.month, title: u.title, metaTitle: u.metaTitle, metaDescription: META[u.title] ? u.metaDescription.replace(META[u.title][0], () => { metaUsed.push(u.title); return META[u.title][1]; }) : u.metaDescription, weeks: u.weeks, lessons });
 }
+for (const t of Object.keys(META)) if (!metaUsed.includes(t)) problems.push('the ingress of ' + t + ' has changed');
+for (const s of [...Object.keys(LABEL), ...Object.keys(PAGE_TITLES)]) if (!used.has(s)) problems.push('a title for a page no lesson hands out: ' + s);
 if (has('list')) for (const u of out) { console.log('\n' + u.id + '  ' + u.month + '  ' + u.weeks + 'v'); for (const l of u.lessons) console.log('  ' + l.strand.padEnd(9) + l.id + '  ' + l.pages.join(' + ') + '  [' + l.standards.join(' ') + ']'); }
 if (noLine.length) console.log('lessons without a line of Lpfö 18 in the crosswalk (' + noLine.length + '): ' + noLine.join(' · '));
 if (problems.length) console.log('PROBLEMS (' + problems.length + ')\n  ' + problems.join('\n  '));

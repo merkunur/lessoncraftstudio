@@ -492,7 +492,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-405"
+     "type": "K-405",
+     "title": "Help het varken naar de modderplas"
     }
    ]
   },
@@ -570,7 +571,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-405"
+     "type": "K-405",
+     "title": "Help de jongen op de fiets naar de glijbaan"
     }
    ]
   },
@@ -648,7 +650,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-413"
+     "type": "K-413",
+     "title": "Los het doolhof op en kleur de wei"
     }
    ]
   },
@@ -726,7 +729,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-413"
+     "type": "K-413",
+     "title": "Los het doolhof op en kleur de bloemenwei"
     }
    ]
   },
@@ -830,8 +834,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:shape-naming",
-     "type": "K-368"
+     "point": "1:measure-length-units",
+     "type": "G1-139"
     },
     {
      "key": "logic",
@@ -882,7 +886,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-411"
+     "type": "K-411",
+     "title": "Tel met de olifant naar de watermeloen"
     }
    ]
   },
@@ -947,20 +952,21 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:shape-naming",
-     "type": "K-368"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
      "point": "K:count-sides",
      "type": "K-075"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
     },
     {
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-411"
+     "type": "K-411",
+     "title": "Tel met de hond naar de bal"
     }
    ]
   },
@@ -990,10 +996,10 @@
      "type": "K-063"
     },
     {
-     "key": "logic",
+     "key": "numbers",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
+     "point": "K:heavy-light",
+     "type": "K-038"
     },
     {
      "key": "closing",
@@ -1031,8 +1037,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:heavy-light",
-     "type": "K-038"
+     "point": "K:count-sides",
+     "type": "K-075"
     },
     {
      "key": "closing",
@@ -1064,14 +1070,14 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:draw-shapes",
-     "type": "K-372"
+     "point": "K:order-by-size",
+     "type": "K-034"
     },
     {
-     "key": "numbers",
+     "key": "logic",
      "minutes": 10,
-     "point": "K:compare-size-extremes",
-     "type": "K-079"
+     "point": "K:matrix-logic",
+     "type": "K-068"
     },
     {
      "key": "closing",
@@ -1337,8 +1343,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:take-away",
-     "type": "K-451"
+     "point": "K:classify-count-kinds",
+     "type": "K-013"
     },
     {
      "key": "numbers",
@@ -1458,10 +1464,10 @@
      "type": "K-444"
     },
     {
-     "key": "logic",
+     "key": "numbers",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
+     "point": "K:count-forward-missing",
+     "type": "K-019"
     },
     {
      "key": "closing",
@@ -1487,8 +1493,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-forward-missing",
-     "type": "K-019"
+     "point": "K:before-after-back",
+     "type": "K-308"
     },
     {
      "key": "math",
@@ -1545,7 +1551,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-406"
+     "type": "K-406",
+     "title": "Help het poesje naar de melk"
     }
    ]
   },
@@ -1577,8 +1584,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:count-sides",
-     "type": "K-075"
+     "point": "K:count-forward-missing",
+     "type": "K-019"
     },
     {
      "key": "closing",
@@ -1623,7 +1630,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-411"
+     "type": "K-411",
+     "title": "Tel met de olifant naar de watermeloen"
     }
    ]
   },
@@ -1818,7 +1826,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-411"
+     "type": "K-411",
+     "title": "Tel met de hond naar de bal"
     }
    ]
   },
@@ -1896,7 +1905,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420"
+     "type": "G1-420",
+     "title": "Help het konijn de kool te vinden"
     }
    ]
   },
@@ -2169,7 +2179,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420"
+     "type": "G1-420",
+     "title": "Help de schildpad de watermeloen te vinden"
     }
    ]
   },
@@ -2325,7 +2336,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-413"
+     "type": "K-413",
+     "title": "Los het doolhof op en kleur de wei"
     }
    ]
   },
@@ -2501,8 +2513,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-forward-missing",
-     "type": "K-019"
+     "point": "1:number-words",
+     "type": "G1-223"
     },
     {
      "key": "math",
@@ -2520,7 +2532,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-413"
+     "type": "K-413",
+     "title": "Los het doolhof op en kleur de bloemenwei"
     }
    ]
   },
@@ -2540,8 +2553,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:before-after-back",
-     "type": "K-021"
+     "point": "1:tens-and-ones",
+     "type": "G1-564"
     },
     {
      "key": "math",
@@ -2552,14 +2565,15 @@
     {
      "key": "logic",
      "minutes": 10,
-     "point": "K:shadow-closure",
-     "type": "K-069"
+     "point": "K:grid-copy",
+     "type": "K-286"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:grid-copy",
-     "type": "K-502"
+     "point": "1:mazes",
+     "type": "G1-422",
+     "title": "De kortste weg naar de jongen"
     }
    ]
   },
@@ -2597,8 +2611,9 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-422"
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Zoek de 7 verschillen: Op de boerderij"
     }
    ]
   },
@@ -2624,20 +2639,21 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:add-within-10-models",
-     "type": "G1-101"
+     "point": "1:write-the-equation",
+     "type": "G1-444"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:compare-groups",
-     "type": "K-606"
+     "point": "1:number-line-placement",
+     "type": "G1-275"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-412"
+     "point": "1:mazes",
+     "type": "G1-422",
+     "title": "De kortste weg naar het pakketje"
     }
    ]
   },
@@ -2663,8 +2679,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:subtract-cross-out",
-     "type": "G1-103"
+     "point": "1:number-of-the-day",
+     "type": "G1-255"
     },
     {
      "key": "problems",
@@ -2702,14 +2718,14 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:write-the-equation",
-     "type": "G1-444"
+     "point": "1:near-doubles",
+     "type": "G1-449"
     },
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:count-sides",
-     "type": "K-076"
+     "point": "1:number-words",
+     "type": "G1-223"
     },
     {
      "key": "closing",
@@ -2742,7 +2758,7 @@
      "key": "math",
      "minutes": 15,
      "point": "K:position-words",
-     "type": "K-064"
+     "type": "K-065"
     },
     {
      "key": "numbers",
@@ -2792,8 +2808,9 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-422"
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Zoek de 7 verschillen: Op de boerderij"
     }
    ]
   },
@@ -2813,8 +2830,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-forward-missing",
-     "type": "K-019"
+     "point": "1:doubles-halves",
+     "type": "G1-287"
     },
     {
      "key": "math",
@@ -2823,16 +2840,16 @@
      "type": "G1-255"
     },
     {
-     "key": "logic",
+     "key": "problems",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
+     "point": "1:word-problems",
+     "type": "G1-240"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-412"
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294"
     }
    ]
   },
@@ -2852,8 +2869,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:before-after-back",
-     "type": "K-021"
+     "point": "1:fluency-within-20",
+     "type": "G1-214"
     },
     {
      "key": "math",
@@ -2862,16 +2879,16 @@
      "type": "G1-148"
     },
     {
-     "key": "logic",
+     "key": "numbers",
      "minutes": 10,
-     "point": "K:shadow-closure",
-     "type": "K-069"
+     "point": "1:number-line-placement",
+     "type": "G1-275"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:dot-to-dot-sequence",
-     "type": "K-294"
+     "point": "K:spot-the-difference",
+     "type": "K-399"
     }
    ]
   },
@@ -2901,16 +2918,16 @@
      "type": "G1-233"
     },
     {
-     "key": "numbers",
+     "key": "problems",
      "minutes": 10,
-     "point": "1:number-words",
-     "type": "G1-223"
+     "point": "1:add-three-addends",
+     "type": "G1-570"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:spot-the-difference",
-     "type": "K-399"
+     "point": "K:grid-copy",
+     "type": "K-502"
     }
    ]
   },
@@ -2930,8 +2947,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:tens-and-ones",
-     "type": "G1-564"
+     "point": "1:one-ten-more-less",
+     "type": "G1-131"
     },
     {
      "key": "math",
@@ -2940,10 +2957,10 @@
      "type": "G1-320"
     },
     {
-     "key": "numbers",
+     "key": "problems",
      "minutes": 10,
-     "point": "K:compare-groups",
-     "type": "K-606"
+     "point": "1:word-problems",
+     "type": "G1-240"
     },
     {
      "key": "closing",
@@ -2969,8 +2986,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:fluency-within-20",
-     "type": "G1-214"
+     "point": "1:missing-number-equations",
+     "type": "G1-218"
     },
     {
      "key": "math",
@@ -2979,10 +2996,10 @@
      "type": "G1-315"
     },
     {
-     "key": "problems",
+     "key": "numbers",
      "minutes": 10,
-     "point": "1:word-problems",
-     "type": "G1-240"
+     "point": "1:number-line-placement",
+     "type": "G1-275"
     },
     {
      "key": "closing",
@@ -3020,8 +3037,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:count-sides",
-     "type": "K-075"
+     "point": "1:days-months-seasons",
+     "type": "G1-320"
     },
     {
      "key": "closing",
@@ -3057,10 +3074,10 @@
      "type": "G1-315"
     },
     {
-     "key": "numbers",
+     "key": "problems",
      "minutes": 10,
-     "point": "1:number-line-placement",
-     "type": "G1-275"
+     "point": "1:add-three-addends",
+     "type": "G1-570"
     },
     {
      "key": "closing",
@@ -3096,10 +3113,10 @@
      "type": "G1-381"
     },
     {
-     "key": "logic",
+     "key": "numbers",
      "minutes": 10,
-     "point": "K:grid-copy",
-     "type": "K-286"
+     "point": "1:tens-and-ones",
+     "type": "G1-121"
     },
     {
      "key": "closing",
@@ -3125,14 +3142,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-forward-missing",
-     "type": "K-019"
+     "point": "1:fluency-within-20",
+     "type": "G1-216"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:number-bonds-k",
-     "type": "K-274"
+     "point": "1:fact-families",
+     "type": "G1-219"
     },
     {
      "key": "problems",
@@ -3183,7 +3200,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420"
+     "type": "G1-420",
+     "title": "Help het konijn de kool te vinden"
     }
    ]
   },
@@ -3377,8 +3395,9 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:grid-copy",
-     "type": "K-502"
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Help de schildpad de watermeloen te vinden"
     }
    ]
   },
@@ -3408,16 +3427,17 @@
      "type": "G2-321"
     },
     {
-     "key": "logic",
+     "key": "numbers",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
+     "point": "1:time-read",
+     "type": "G1-148"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-420"
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Zoek de 7 verschillen: Op de boerderij"
     }
    ]
   },
@@ -3455,8 +3475,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-412"
+     "point": "2:find-differences",
+     "type": "G2-389"
     }
    ]
   },
@@ -3494,8 +3514,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:find-differences",
-     "type": "G2-389"
+     "point": "1:make-10",
+     "type": "G1-427"
     }
    ]
   },
@@ -3533,8 +3553,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:make-10",
-     "type": "G1-427"
+     "point": "1:count-on-back-hops",
+     "type": "G1-294"
     }
    ]
   },
@@ -3572,8 +3592,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:count-on-back-hops",
-     "type": "G1-294"
+     "point": "1:mazes",
+     "type": "G1-421"
     }
    ]
   },
@@ -3650,8 +3670,9 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:grid-copy",
-     "type": "K-502"
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Zoek de 7 verschillen: Op de boerderij"
     }
    ]
   },
@@ -3690,7 +3711,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-421"
+     "type": "G1-421",
+     "title": "Help de regenworm naar het blad"
     }
    ]
   },
@@ -3728,8 +3750,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-412"
+     "point": "2:find-differences",
+     "type": "G2-389"
     }
    ]
   },
@@ -3759,16 +3781,16 @@
      "type": "G1-573"
     },
     {
-     "key": "logic",
+     "key": "numbers",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
+     "point": "1:add-three-addends",
+     "type": "G1-445"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:find-differences",
-     "type": "G2-389"
+     "point": "1:make-10",
+     "type": "G1-427"
     }
    ]
   },
@@ -3845,8 +3867,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:make-10",
-     "type": "G1-427"
+     "point": "1:count-on-back-hops",
+     "type": "G1-294"
     }
    ]
   },
@@ -3884,8 +3906,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:count-on-back-hops",
-     "type": "G1-294"
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
     }
    ]
   },
@@ -3923,8 +3945,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:picture-sudoku",
-     "type": "G1-158"
+     "point": "1:find-the-differences",
+     "type": "G1-413"
     }
    ]
   },
@@ -3962,8 +3984,9 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:grid-copy",
-     "type": "K-502"
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Help de woestijnrat naar de blauwe bes"
     }
    ]
   },
@@ -4001,8 +4024,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-421"
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321"
     }
    ]
   },
@@ -4032,10 +4055,10 @@
      "type": "G2-209"
     },
     {
-     "key": "numbers",
+     "key": "problems",
      "minutes": 10,
-     "point": "1:measure-length-units",
-     "type": "G1-139"
+     "point": "1:word-problems",
+     "type": "G1-240"
     },
     {
      "key": "closing",
@@ -4061,8 +4084,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:one-ten-more-less",
-     "type": "G1-131"
+     "point": "1:missing-number-equations",
+     "type": "G1-215"
     },
     {
      "key": "math",
@@ -4071,10 +4094,10 @@
      "type": "G2-211"
     },
     {
-     "key": "problems",
+     "key": "numbers",
      "minutes": 10,
-     "point": "1:word-problems",
-     "type": "G1-240"
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
     },
     {
      "key": "closing",
@@ -4100,8 +4123,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:missing-number-equations",
-     "type": "G1-215"
+     "point": "1:open-number-line",
+     "type": "G2-501"
     },
     {
      "key": "math",
@@ -4110,16 +4133,16 @@
      "type": "G2-207"
     },
     {
-     "key": "logic",
+     "key": "numbers",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
+     "point": "1:add-three-addends",
+     "type": "G1-445"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-421"
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
     }
    ]
   },
@@ -4139,8 +4162,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:open-number-line",
-     "type": "G2-501"
+     "point": "1:number-words",
+     "type": "G1-224"
     },
     {
      "key": "math",
@@ -4151,14 +4174,14 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "1:add-three-addends",
-     "type": "G1-445"
+     "point": "1:number-line-placement",
+     "type": "G1-276"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:picture-sudoku",
-     "type": "G1-158"
+     "point": "1:mazes",
+     "type": "G1-422"
     }
    ]
   },
@@ -4229,14 +4252,15 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "1:time-read",
-     "type": "G1-148"
+     "point": "1:hundreds-chart",
+     "type": "G1-310"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-413"
+     "point": "1:mazes",
+     "type": "G1-422",
+     "title": "De kortste weg naar de jongen"
     }
    ]
   },
@@ -4274,8 +4298,9 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:hundreds-chart-moves",
-     "type": "G2-321"
+     "point": "2:find-differences",
+     "type": "G2-388",
+     "title": "Zoek de 10 verschillen: In het park"
     }
    ]
   },
@@ -4314,7 +4339,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-422"
+     "type": "G1-422",
+     "title": "De kortste weg naar het pakketje"
     }
    ]
   },
@@ -4392,7 +4418,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:find-differences",
-     "type": "G2-388"
+     "type": "G2-388",
+     "title": "Zoek de 10 verschillen: In het bos"
     }
    ]
   },
@@ -4412,8 +4439,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:one-ten-more-less",
-     "type": "G1-131"
+     "point": "1:missing-number-equations",
+     "type": "G1-215"
     },
     {
      "key": "math",
@@ -4422,16 +4449,17 @@
      "type": "G2-352"
     },
     {
-     "key": "numbers",
+     "key": "problems",
      "minutes": 10,
-     "point": "1:measure-length-units",
-     "type": "G1-139"
+     "point": "1:word-problems",
+     "type": "G1-240"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-422"
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "title": "Reken onderweg naar de tarwe"
     }
    ]
   },
@@ -4451,8 +4479,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:missing-number-equations",
-     "type": "G1-215"
+     "point": "1:open-number-line",
+     "type": "G2-501"
     },
     {
      "key": "math",
@@ -4461,16 +4489,16 @@
      "type": "G2-236"
     },
     {
-     "key": "problems",
+     "key": "numbers",
      "minutes": 10,
-     "point": "1:word-problems",
-     "type": "G1-240"
+     "point": "1:add-three-addends",
+     "type": "G1-445"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:add-sub-within-100-practice",
-     "type": "G2-393"
+     "point": "1:find-the-differences",
+     "type": "G1-415"
     }
    ]
   },
@@ -4490,8 +4518,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:open-number-line",
-     "type": "G2-501"
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
     },
     {
      "key": "math",
@@ -4502,14 +4530,15 @@
     {
      "key": "logic",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:find-differences",
-     "type": "G2-388"
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "title": "Reken onderweg naar de rugzak"
     }
    ]
   },
@@ -4529,8 +4558,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:skip-count-3-4",
-     "type": "G2-207"
+     "point": "1:number-words",
+     "type": "G1-224"
     },
     {
      "key": "math",
@@ -4541,14 +4570,14 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "1:add-three-addends",
-     "type": "G1-445"
+     "point": "1:number-line-placement",
+     "type": "G1-276"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-422"
+     "point": "1:find-the-differences",
+     "type": "G1-415"
     }
    ]
   },
@@ -4568,8 +4597,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:number-words",
-     "type": "G1-224"
+     "point": "3:times-tables",
+     "type": "G3-364"
     },
     {
      "key": "math",
@@ -4586,8 +4615,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:add-sub-within-100-practice",
-     "type": "G2-393"
+     "point": "1:mazes",
+     "type": "G1-423"
     }
    ]
   },
@@ -4607,8 +4636,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:fluency-within-20",
-     "type": "G1-214"
+     "point": "1:mental-math-to-100",
+     "type": "G1-558"
     },
     {
      "key": "math",
@@ -4619,8 +4648,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "2:number-line-not-from-zero",
-     "type": "G2-305"
+     "point": "1:hundreds-chart",
+     "type": "G1-310"
     },
     {
      "key": "closing",
@@ -4646,8 +4675,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:times-tables",
-     "type": "G3-364"
+     "point": "1:fact-families",
+     "type": "G1-209"
     },
     {
      "key": "math",
@@ -4658,8 +4687,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "1:time-read",
-     "type": "G1-148"
+     "point": "2:2d-attributes",
+     "type": "G2-241"
     },
     {
      "key": "closing",
@@ -4685,8 +4714,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:mental-math-to-100",
-     "type": "G1-558"
+     "point": "1:skip-counting",
+     "type": "G1-123"
     },
     {
      "key": "math",
@@ -4705,240 +4734,6 @@
      "minutes": 10,
      "point": "1:logic-picture-clues",
      "type": "G1-349"
-    }
-   ]
-  },
-  {
-   "id": "rek4-week-41",
-   "slug": "invalles-rekenen-groep-4-week-41",
-   "status": "pilot",
-   "grade": "2",
-   "position": "week",
-   "week": 41,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Invalles rekenen, groep 4: week 41",
-   "metaTitle": "Invalles rekenen groep 4, week 41: herhaling",
-   "metaDescription": "Invalles rekenen voor groep 4, week 41 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:fact-families",
-     "type": "G1-209"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "2:shopping-money",
-     "type": "G2-291"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "1:hundreds-chart",
-     "type": "G1-310"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-415"
-    }
-   ]
-  },
-  {
-   "id": "rek4-week-42",
-   "slug": "invalles-rekenen-groep-4-week-42",
-   "status": "pilot",
-   "grade": "2",
-   "position": "week",
-   "week": 42,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Invalles rekenen, groep 4: week 42",
-   "metaTitle": "Invalles rekenen groep 4, week 42: herhaling",
-   "metaDescription": "Invalles rekenen voor groep 4, week 42 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:skip-counting",
-     "type": "G1-123"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "1:coins",
-     "type": "G1-230"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "2:2d-attributes",
-     "type": "G2-241"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "2:skip-count-5-10-100",
-     "type": "G2-304"
-    }
-   ]
-  },
-  {
-   "id": "rek4-week-43",
-   "slug": "invalles-rekenen-groep-4-week-43",
-   "status": "pilot",
-   "grade": "2",
-   "position": "week",
-   "week": 43,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Invalles rekenen, groep 4: week 43",
-   "metaTitle": "Invalles rekenen groep 4, week 43: herhaling",
-   "metaDescription": "Invalles rekenen voor groep 4, week 43 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:one-ten-more-less",
-     "type": "G1-131"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "2:shopping-money",
-     "type": "G2-291"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "1:true-false-equations",
-     "type": "G1-443"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:logic-picture-clues",
-     "type": "G1-349"
-    }
-   ]
-  },
-  {
-   "id": "rek4-week-44",
-   "slug": "invalles-rekenen-groep-4-week-44",
-   "status": "pilot",
-   "grade": "2",
-   "position": "week",
-   "week": 44,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Invalles rekenen, groep 4: week 44",
-   "metaTitle": "Invalles rekenen groep 4, week 44: herhaling",
-   "metaDescription": "Invalles rekenen voor groep 4, week 44 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:missing-number-equations",
-     "type": "G1-215"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "2:bar-graphs",
-     "type": "G2-239"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "1:measure-length-units",
-     "type": "G1-139"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-415"
-    }
-   ]
-  },
-  {
-   "id": "rek4-week-45",
-   "slug": "invalles-rekenen-groep-4-week-45",
-   "status": "pilot",
-   "grade": "2",
-   "position": "week",
-   "week": 45,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Invalles rekenen, groep 4: week 45",
-   "metaTitle": "Invalles rekenen groep 4, week 45: herhaling",
-   "metaDescription": "Invalles rekenen voor groep 4, week 45 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:open-number-line",
-     "type": "G2-501"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "2:grid-coordinates",
-     "type": "G2-279"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "2:equal-shares-shapes",
-     "type": "G2-232"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "2:skip-count-5-10-100",
-     "type": "G2-304"
-    }
-   ]
-  },
-  {
-   "id": "rek4-week-46",
-   "slug": "invalles-rekenen-groep-4-week-46",
-   "status": "pilot",
-   "grade": "2",
-   "position": "week",
-   "week": 46,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Invalles rekenen, groep 4: week 46",
-   "metaTitle": "Invalles rekenen groep 4, week 46: herhaling",
-   "metaDescription": "Invalles rekenen voor groep 4, week 46 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "2:skip-count-3-4",
-     "type": "G2-207"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "2:bar-graphs",
-     "type": "G2-239"
-    },
-    {
-     "key": "logic",
-     "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-423"
     }
    ]
   },
@@ -5250,7 +5045,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420"
+     "type": "G1-420",
+     "title": "Help het konijn de kool te vinden"
     }
    ]
   },
@@ -5289,7 +5085,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:find-differences",
-     "type": "G2-388"
+     "type": "G2-388",
+     "title": "Zoek de 10 verschillen: In het park"
     }
    ]
   },
@@ -5484,7 +5281,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:add-sub-within-100-practice",
-     "type": "G2-393"
+     "type": "G2-393",
+     "title": "Reken onderweg naar de tarwe"
     }
    ]
   },
@@ -5523,7 +5321,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-422"
+     "type": "G1-422",
+     "title": "De kortste weg naar de jongen"
     }
    ]
   },
@@ -5796,7 +5595,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-421"
+     "type": "G1-421",
+     "title": "Help de regenworm naar het blad"
     }
    ]
   },
@@ -5952,7 +5752,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:find-the-differences",
-     "type": "G1-412"
+     "type": "G1-412",
+     "title": "Zoek de 7 verschillen: Op de boerderij"
     }
    ]
   },
@@ -6069,7 +5870,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-423"
+     "type": "G1-423",
+     "title": "Van wie is elk touwtje?"
     }
    ]
   },
@@ -6401,8 +6203,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:times-tables",
-     "type": "G3-365"
+     "point": "3:commutative",
+     "type": "G3-410"
     },
     {
      "key": "math",
@@ -6440,8 +6242,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:mult-number-line",
-     "type": "G3-308"
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
     },
     {
      "key": "math",
@@ -6452,8 +6254,9 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "3:commutative",
-     "type": "G3-314"
+     "point": "3:rounding",
+     "type": "G3-390",
+     "title": "Welke getallen rond je af op 70?"
     },
     {
      "key": "closing",
@@ -6479,53 +6282,14 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:times-tables",
-     "type": "G3-365"
+     "point": "3:commutative",
+     "type": "G3-410"
     },
     {
      "key": "math",
      "minutes": 15,
      "point": "3:same-perimeter",
      "type": "G3-339"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "3:rounding",
-     "type": "G3-390"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-424"
-    }
-   ]
-  },
-  {
-   "id": "rek5-week-41",
-   "slug": "invalles-rekenen-groep-5-week-41",
-   "status": "pilot",
-   "grade": "3",
-   "position": "week",
-   "week": 41,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Invalles rekenen, groep 5: week 41",
-   "metaTitle": "Invalles rekenen groep 5, week 41: herhaling",
-   "metaDescription": "Invalles rekenen voor groep 5, week 41 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "3:mult-number-line",
-     "type": "G3-308"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "3:same-area",
-     "type": "G3-338"
     },
     {
      "key": "logic",
@@ -6536,242 +6300,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-414"
-    }
-   ]
-  },
-  {
-   "id": "rek5-week-42",
-   "slug": "invalles-rekenen-groep-5-week-42",
-   "status": "pilot",
-   "grade": "3",
-   "position": "week",
-   "week": 42,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Invalles rekenen, groep 5: week 42",
-   "metaTitle": "Invalles rekenen groep 5, week 42: herhaling",
-   "metaDescription": "Invalles rekenen voor groep 5, week 42 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "3:arithmetic-patterns",
-     "type": "G3-327"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "3:perimeter",
-     "type": "G3-337"
-    },
-    {
-     "key": "logic",
-     "minutes": 10,
-     "point": "2:logic-grid",
-     "type": "G2-344"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "3:latin-square-sudoku",
-     "type": "G3-348"
-    }
-   ]
-  },
-  {
-   "id": "rek5-week-43",
-   "slug": "invalles-rekenen-groep-5-week-43",
-   "status": "pilot",
-   "grade": "3",
-   "position": "week",
-   "week": 43,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Invalles rekenen, groep 5: week 43",
-   "metaTitle": "Invalles rekenen groep 5, week 43: herhaling",
-   "metaDescription": "Invalles rekenen voor groep 5, week 43 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "3:mult-number-line",
-     "type": "G3-308"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "3:fraction-of-set",
-     "type": "G3-320"
-    },
-    {
-     "key": "problems",
-     "minutes": 10,
-     "point": "3:muldiv-word-problems",
-     "type": "G3-370"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
      "point": "1:mazes",
      "type": "G1-424"
-    }
-   ]
-  },
-  {
-   "id": "rek5-week-44",
-   "slug": "invalles-rekenen-groep-5-week-44",
-   "status": "pilot",
-   "grade": "3",
-   "position": "week",
-   "week": 44,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Invalles rekenen, groep 5: week 44",
-   "metaTitle": "Invalles rekenen groep 5, week 44: herhaling",
-   "metaDescription": "Invalles rekenen voor groep 5, week 44 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "3:arithmetic-patterns",
-     "type": "G3-327"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "3:right-angles",
-     "type": "G3-341"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "3:line-plot-halves",
-     "type": "G3-335"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "3:two-attribute-sort~logic-cabinet",
-     "type": "G3-351"
-    }
-   ]
-  },
-  {
-   "id": "rek5-week-45",
-   "slug": "invalles-rekenen-groep-5-week-45",
-   "status": "pilot",
-   "grade": "3",
-   "position": "week",
-   "week": 45,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Invalles rekenen, groep 5: week 45",
-   "metaTitle": "Invalles rekenen groep 5, week 45: herhaling",
-   "metaDescription": "Invalles rekenen voor groep 5, week 45 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "3:mult-number-line",
-     "type": "G3-308"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "3:classify-quadrilaterals",
-     "type": "G3-340"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "3:input-output",
-     "type": "G3-328"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "3:latin-square-sudoku",
-     "type": "G3-348"
-    }
-   ]
-  },
-  {
-   "id": "rek5-week-46",
-   "slug": "invalles-rekenen-groep-5-week-46",
-   "status": "pilot",
-   "grade": "3",
-   "position": "week",
-   "week": 46,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Invalles rekenen, groep 5: week 46",
-   "metaTitle": "Invalles rekenen groep 5, week 46: herhaling",
-   "metaDescription": "Invalles rekenen voor groep 5, week 46 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "3:arithmetic-patterns",
-     "type": "G3-327"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "3:scaled-graphs",
-     "type": "G3-332"
-    },
-    {
-     "key": "problems",
-     "minutes": 10,
-     "point": "3:two-step-word-problems",
-     "type": "G3-485"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "2:grid-coordinates",
-     "type": "G2-303"
-    }
-   ]
-  },
-  {
-   "id": "rek5-week-47",
-   "slug": "invalles-rekenen-groep-5-week-47",
-   "status": "pilot",
-   "grade": "3",
-   "position": "week",
-   "week": 47,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Invalles rekenen, groep 5: week 47",
-   "metaTitle": "Invalles rekenen groep 5, week 47: herhaling",
-   "metaDescription": "Invalles rekenen voor groep 5, week 47 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "3:mult-number-line",
-     "type": "G3-308"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "3:symmetry",
-     "type": "G3-342"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "3:area-model",
-     "type": "G3-313"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "3:two-attribute-sort~logic-cabinet",
-     "type": "G3-351"
     }
    ]
   }

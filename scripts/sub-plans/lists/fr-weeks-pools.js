@@ -22,7 +22,7 @@
 module.exports = {
   1: {
     math: {
-      morning: '1:fluency-within-20 G1-214; K:subitize K-018; K:count-how-many K-002; K:count-forward-missing K-019; K:before-after-back K-021;'
+      morning: '1:fluency-within-20 G1-214 from4; K:subitize K-018; K:count-how-many K-002; K:count-forward-missing K-019; K:before-after-back K-021;'
         + 'K:before-after-back K-022; K:before-after-back K-023; 1:make-10 G1-106 from3; 1:missing-number-equations G1-218 from18; 1:fluency-within-20 G1-216 from20;'
         + 'K:count-forward-missing K-020 from10; 1:skip-counting G1-123 from26; 1:skip-counting G1-124 from26; 1:skip-counting G1-125 from26; 1:one-ten-more-less G1-131 from28;'
         + '1:one-ten-more-less G1-132 from28; K:number-bonds-20 K-275 from15; 1:mental-math-to-100 G1-558 from32; 1:mental-math-to-100 G1-559 from33; 1:doubles-halves G1-287 from13;'
@@ -35,7 +35,7 @@ module.exports = {
         + '1:ordinal-numbers G1-317 from12; 1:doubles-halves G1-287 from13; 1:doubles-halves G1-288 from13; 1:near-doubles G1-449 from14; 1:count-on-back-hops G1-116 from15;'
         + '1:count-on-back-hops G1-117 from15; 1:add-three-addends G1-112 from15; 1:add-three-addends G1-445 from15; 1:fact-families G1-219 from17; 1:fact-families G1-221 from17;'
         + '1:fact-families G1-566 from18; 1:missing-number-equations G1-218 from18; 1:missing-number-equations G1-115 from18; 1:true-false-equations G1-443 from19; 1:number-walls G1-266 from20;'
-        + '1:number-walls G1-268 from20; 1:measure-length-units G1-139 from21; 1:measure-length-units G1-140 from21; 2:measure-with-ruler G2-235 from22; 1:time-read G1-148 from23;'
+        + '1:number-walls G1-268 from20; 1:measure-length-units G1-139 from21; 1:measure-length-units G1-140 from21; 1:time-read G1-148 from23;'
         + '1:time-set-hands G1-233 from23; 1:tens-and-ones G1-563 from24; 1:tens-and-ones G1-120 from25; 1:hundreds-chart K-633 from25; 1:hundreds-chart G1-129 from26;'
         + '1:hundreds-chart G1-310 from26; 1:skip-counting G1-123 from26; 1:compare-order-two-digit G1-137 from27; 1:one-ten-more-less G1-131 from28; 1:one-ten-more-less G1-132 from28;'
         + '1:coins G1-228 from29; 1:coins G1-211 from29; 1:coins G1-229 from30; 1:coins G1-232 from30; 2:shopping-money G2-472 from30;'
@@ -56,15 +56,54 @@ module.exports = {
         + '1:count-on-back-hops G1-294 from16; 1:skip-counting G1-285 from26; K:spot-the-difference K-399; K:spot-the-difference K-398; 1:picture-sudoku G1-158;'
         + 'K:grid-copy K-502; K:dot-to-dot-sequence K-296 from25',
     },
+    /* français du CP (fr-units-1) */
+    literacy: {
+      morning: 'K:beginning-sounds K-221 to6; K:count-syllables K-233 to8; K:letter-identification K-229 to8; K:rhyme K-232 to10; K:letter-case K-222 from2 to12;'
+        + 'K:alphabet-order K-223 from3 to16; K:vowels-consonants K-230 from4 to12; K:sound-position K-226 from6 to18; K:digraphs-k K-378 from11 to20; K:letter-identification G1-726 from16 to24;'
+        + 'K:sight-words-reading K-392 from9 to13 once pg:-est$; K:sight-words-reading K-392 from12 to16 once pg:-dans$; K:sight-words-reading K-392 from14 to18 once pg:-avec$; K:sight-words-reading K-392 from14 to18 once pg:-sur$; K:sight-words-reading K-392 from17 to21 once pg:-pour$;'
+        + 'K:sight-words-reading K-392 from17 to21 once pg:-elle$; K:sight-words-reading K-392 from20 to24 once pg:-qui$; K:sight-words-reading K-392 from21 to25 once pg:-mais$; K:word-picture-match K-225 from19; K:articles K-306 from21;'
+        + 'K:articles K-307 from21; K:singular-plural K-302 from22; 1:word-families-syllable-reading G1-330 from21 pg:g1330; 1:word-families-syllable-reading G1-306 from21 pg:g1306; 1:digraphs G1-393 from19;'
+        + '1:spell-picture-words G1-291 from24; 1:articles G1-292 from23; 1:opposites G1-336 from30; 1:alphabetical-order G1-245 from31; 1:synonyms G1-395 from31;'
+        + '1:pronouns G1-352 from23; 1:shades-of-meaning G1-396 from32',
+      phonics: 'K:beginning-sounds K-535 to6; K:count-syllables K-234 to6; K:rhyme K-352 to8; K:same-syllable K-111 to7; 1:syllables-split G1-305 from2 to10;'
+        + '1:letter-sound-intro G1-052 from4 to7 once pg:-aio$; 1:letter-sound-intro G1-052 from4 to7 once pg:-ueaccent$; 1:letter-sound-intro G1-052 from5 to8 once pg:-lr$; 1:letter-sound-intro G1-052 from5 to8 once pg:-sm$; 1:letter-sound-intro G1-052 from7 to10 once pg:-chou$;'
+        + '1:letter-sound-intro G1-052 from7 to10 once pg:-vj$; 1:letter-sound-intro G1-052 from9 to12 once pg:-np$; 1:letter-sound-intro G1-052 from9 to12 once pg:-t$; 1:letter-sound-intro G1-052 from11 to14 once pg:-onom$; 1:letter-sound-intro G1-052 from11 to14 once pg:-b$;'
+        + '1:letter-sound-intro G1-052 from12 to15 once pg:-anam$; 1:letter-sound-intro G1-052 from14 to17 once pg:-ckqu$; 1:letter-sound-intro G1-052 from14 to17 once pg:-ggu$; 1:letter-sound-intro G1-052 from15 to18 once pg:-oi$; 1:letter-sound-intro G1-052 from16 to19 once pg:-euoeu$;'
+        + '1:letter-sound-intro G1-052 from17 to20 once pg:-boud$; 1:letter-sound-intro G1-052 from17 to20 once pg:-zsy$; 1:letter-sound-intro G1-052 from19 to22 once pg:-inimun$; 1:letter-sound-intro G1-052 from20 to23 once pg:-ainein$; 1:letter-sound-intro G1-052 from20 to23 once pg:-aueau$;'
+        + '1:letter-sound-intro G1-052 from21 to24 once pg:-enem$; 1:letter-sound-intro G1-052 from22 to25 once pg:-aieih$; 1:letter-sound-intro G1-052 from22 to25 once pg:-ccedille$; 1:letter-sound-intro G1-052 from22 to25 once pg:-gge$; 1:letter-sound-intro G1-052 from24 to27 once pg:-erezet$;'
+        + '1:letter-sound-intro G1-052 from24 to27 once pg:-gn$; 1:letter-sound-intro G1-052 from25 to28 once pg:-ill$; 1:letter-sound-intro G1-052 from26 to29 once pg:-aileileuil$; 1:letter-sound-intro G1-052 from27 to30 once pg:-ienoinph$; 1:letter-sound-intro G1-052 from28 to31 once pg:-yxwtion$;'
+        + 'K:segment-phonemes K-329 from8 to16; K:sound-position K-226 from8 to18; 1:digraphs G1-380 from16; 1:silent-final-letters G1-058 from17; 1:word-families-syllable-reading G1-332 from21;'
+        + '1:letters-that-change-sound G1-056 from22; 1:accents G1-059 from23; 1:word-families-syllable-reading G1-333 from23 pg:g1333; K:segment-phonemes K-318 from26; K:cvc-build K-224 from26;'
+        + '1:digraphs G1-392 from26; 1:syllables-split G1-326 from27; 1:syllables-split G1-327 from27; 1:word-families-syllable-reading G1-331 from24',
+      reading: 'K:story-questions G1-687 to8; K:story-sequencing K-379 to14; 1:read-with-punctuation G1-055 from18; K:word-picture-match K-225 from19; 1:word-classes G1-293 from20;'
+        + '1:pronouns G1-371 from25; 1:story-sequencing G1-400 from24; 1:characters-setting-events G1-734 from25; 1:clues-and-smart-guesses G1-887 from26; 1:story-key-details G1-739 from27;'
+        + '1:repeated-reading G1-786 from28; 1:words-by-category G2-651 from29; 1:opposites G1-335 from30; 1:root-words G1-397 from30; 1:story-sequencing G1-402 from30;'
+        + '1:read-and-follow G1-338 from30; 1:read-and-follow G1-341 from31; 1:cloze G1-367 from31; 1:cloze G1-350 from31; 1:cloze G1-368 from31;'
+        + '1:question-words G1-353 from32; 1:question-words G1-373 from32; K:two-meanings G2-652 from31; 2:read-cursive G2-387 from33',
+      writing: '1:sit-and-hold-the-pencil G1-964 to5; K:cursive-letters K-116 from3 to9 pg:-(e|l|i|u|a|o)$; 2:cursive-writing G2-377 from11 to20; 1:copy-words-and-sentences G1-054 from13 pg:-mots$ to18; 1:copy-words-and-sentences G1-054 from17 pg:-phrase$;'
+        + 'K:spaces-between-words G1-730 from13; 1:dictation G1-053 from8 pg:-syllabes$ to16; 1:dictation G1-053 from28 pg:-mots$; 2:sentence-types G2-638 from18; K:singular-plural K-287 from21;'
+        + 'K:singular-plural K-314 from22; 1:agreement-chain G1-057 from23; 2:cursive-writing G2-385 from23; 2:cursive-writing G2-386 from24; 1:spell-picture-words G1-259 from26;'
+        + '1:spell-picture-words G1-301 from32; 1:alphabetical-order G1-262 from31; 1:unscramble-sentence G1-282 from32; 1:who-does-the-action G1-061 from33 pg:-sujet$; 1:to-be-and-to-have G1-062 from34 once pg:-etre$;'
+        + '1:to-be-and-to-have G1-062 from35 once pg:-avoir$; 1:negative-sentences G1-063 from35; 1:write-a-sentence G1-708 from34; 1:list-and-note G1-741 from35',
+      logic: 'K:category-odd-one-out K-043 to6; K:category-sort K-235 to8; K:matrix-logic K-068 to10; 1:picture-sudoku G1-158 from5',
+      closing: 'K:pre-writing-strokes G1-433 to8; K:pre-writing-strokes K-246 to9; K:shadow-closure K-069 to12; K:spot-the-difference K-398 to14; K:word-sentence-tracing G1-430 from5;'
+        + 'K:alphabet-order K-309 from3 to20; K:grid-copy K-286 to18; K:pre-writing-strokes G1-429 from4 to20; K:pre-writing-strokes G1-431 from6 to30; K:mazes K-413 to20;'
+        + '1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422;'
+        + '1:mazes G1-424; 1:picture-sudoku G1-158; K:seasons K-207 from20; K:transport-flying K-210 from6 to18; 1:find-the-differences G1-415;'
+        + 'K:animal-babies K-205 from14 to30; K:community-helpers K-213 from16 to32; K:pre-writing-strokes K-428 from16 to30; K:pre-writing-strokes K-430 from12 to24; K:mazes K-409 from18;'
+        + 'K:mazes K-410 from20; K:mazes K-412 from22; K:spot-the-difference K-399 from10; 1:alphabetical-order G1-426 from31; 1:read-and-follow G1-409 from28;'
+        + '1:read-and-follow G1-410 from29; 1:read-and-follow G1-411 from30; 1:read-and-follow G1-242 from30',
+    },
+    /* fin du français du CP */
   },
   2: {
     math: {
-      morning: '1:fluency-within-20 G1-216; 1:fluency-within-20 G1-217; 1:doubles-halves G1-298 from2; 1:doubles-halves G1-299 from2; 1:fluency-within-20 G1-214;'
+      morning: '1:fluency-within-20 G1-216; 1:fluency-within-20 G1-217; 1:doubles-halves G1-298 from2; 1:doubles-halves G1-299 from2; 1:fluency-within-20 G1-214 to15;'
         + '1:one-ten-more-less G1-132; 2:hundred-more-less G2-226 from16; 2:skip-count-3-4 G2-207 from25; 2:skip-count-3-4 G2-208 from25; 3:times-tables G3-364 from26;'
         + '3:times-tables G3-365 from26; 3:times-tables G3-366 from26; 1:open-number-line G2-501 from10; 1:mental-math-to-100 G1-446 from10; 1:mental-math-to-100 G1-558;'
         + '1:skip-counting G1-123; 1:skip-counting G1-124; 1:one-ten-more-less G1-131; 2:bundle-ten-ones G2-404 from4; 1:missing-number-equations G1-215;'
         + '1:mental-math-to-100 G1-559; K:number-bonds-20 K-275; 1:fact-families G1-209',
-      math: '1:fluency-within-20 G1-216; 1:fluency-within-20 G1-556; 1:fluency-within-20 G1-439; 1:fact-families G1-220 from3; 1:fact-families G1-222 from3;'
+      math: '1:fluency-within-20 G1-216; 1:fluency-within-20 G1-556; 1:fluency-within-20 G1-439 to15; 1:fact-families G1-220 from3; 1:fact-families G1-222 from3;'
         + '2:bundle-ten-ones G1-560 from4; 2:bundle-ten-ones G2-404 from4; 2:read-build-3-digit G2-222 from5; 2:read-build-3-digit G2-224 from5; 2:expanded-form-digit-value G2-223 from5;'
         + '2:expanded-form-digit-value G2-401 from6; 2:number-line-not-from-zero G2-305 from7; 2:number-line-not-from-zero G2-310 from7; 2:number-line-not-from-zero G2-395 from7; 2:compare-order-3-digit G2-219 from7;'
         + '2:compare-order-3-digit G2-220 from7; 2:round-to-ten G2-346 from8; 2:round-to-ten G2-221 from8; 2:hundreds-chart-moves G2-321 from9; 2:hundreds-chart-moves G2-322 from9;'
@@ -84,24 +123,24 @@ module.exports = {
       numbers: '2:expanded-form-digit-value G2-225 from5; 2:2d-attributes G2-241 from19; 2:compare-order-3-digit G2-219 from7; 2:number-line-not-from-zero G2-305 from7; 2:compare-order-3-digit G2-220 from7;'
         + '1:add-three-addends G1-445; 1:true-false-equations G1-443; 1:fact-families G1-222 from3; 2:hundreds-chart-moves G2-322 from9; K:odd-even-pairing K-016 from27;'
         + '2:equal-shares-shapes G2-232 from30; 1:compare-order-two-digit G1-137; 1:number-line-placement G1-276; 1:number-line-placement G1-277; 1:skip-counting G1-278;'
-        + '1:skip-counting G1-279; 1:time-read G1-148; 1:time-set-hands G1-212; 2:arrays G2-212 from23; 3:right-angles G3-341 from19;'
+        + '1:skip-counting G1-279; 1:time-read G1-148 to15; 1:time-set-hands G1-212 to15; 2:arrays G2-212 from23; 3:right-angles G3-341 from19;'
         + '1:coins G1-228; 1:coins G1-229; 2:shopping-money G2-472; 1:hundreds-chart G1-310; 1:number-words G1-226;'
         + '1:number-words G1-227; 2:odd-even G2-351 from29; 2:equal-shares-shapes G2-230; 2:equal-shares-shapes G2-231; 1:measure-length-units G1-139;'
         + '1:measure-length-units G1-140',
       problems: '2:two-step-word-problems G2-509 from13; 2:two-step-word-problems G2-506 from13; 2:two-step-word-problems G2-510 from13; 2:two-step-word-problems G2-512 from15; 2:two-step-word-problems G2-511 from15;'
-        + '1:word-problems G1-511 from14; 1:word-problems G1-240; 1:word-problems G1-241; 1:word-problems G1-567; 1:word-problems G1-568;'
+        + '1:word-problems G1-511 from14; 1:word-problems G1-240 to15; 1:word-problems G1-241 to15; 1:word-problems G1-567; 1:word-problems G1-568;'
         + '2:compare-lengths G2-518 from35',
-      logic: '1:logic-picture-clues G1-349; 2:logic-grid G2-319; 1:picture-sudoku G1-158; K:matrix-logic K-068',
+      logic: '1:logic-picture-clues G1-349; 2:logic-grid G2-319; 1:picture-sudoku G1-158; K:matrix-logic K-068 to15',
       closing: '1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422; 1:mazes G1-423; 1:mazes G1-424;'
         + '1:mazes G1-425; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-415; 2:find-differences G2-389;'
-        + '2:skip-count-5-10-100 G2-304 from6; 2:skip-count-5-10-100 G2-314 from6; 2:skip-count-5-10-100 G2-392 from6; 2:add-sub-within-100-practice G2-393 from12; 1:make-10 G1-427;'
+        + '2:skip-count-5-10-100 G2-304 from6; 2:skip-count-5-10-100 G2-314 from6; 2:skip-count-5-10-100 G2-392 from6; 2:add-sub-within-100-practice G2-393 from12; 1:make-10 G1-427 to15;'
         + '1:skip-counting G1-285; 1:count-on-back-hops G1-294; 1:picture-sudoku G1-158; K:grid-copy K-502; 2:grid-coordinates G2-279 from43;'
         + '2:find-differences G2-388; 1:logic-picture-clues G1-349',
     },
   },
   3: {
     math: {
-      morning: '3:times-tables G3-358; 2:hundred-more-less G2-226; 3:times-tables G3-364; 3:times-tables G3-365; 3:times-tables G3-366;'
+      morning: '3:times-tables G3-358; 2:hundred-more-less G2-226; 3:times-tables G3-364 to22; 3:times-tables G3-365 to22; 3:times-tables G3-366 to22;'
         + '3:times-tables G3-367 from9; 3:times-tables G3-368 from9; 3:times-tables G3-402 from9; 3:times-tables G3-403 from9; 3:times-tables G3-404 from10;'
         + '3:times-tables G3-405 from10; 3:times-tables G3-491 from11; 3:arithmetic-patterns G3-326 from4; 3:arithmetic-patterns G3-327 from4; 3:arithmetic-patterns G3-329 from4;'
         + '1:mental-math-to-100 G1-446; 2:round-to-ten G2-346; 2:skip-count-3-4 G2-207; 2:skip-count-3-4 G2-208; 3:parity-of-sums G3-386 from7;'
@@ -146,7 +185,7 @@ module.exports = {
         + 'K:before-after-back K-308 from24; K:compare-groups K-008 from8; K:compare-groups K-009 from8',
       math: 'K:count-how-many K-002; K:count-how-many K-004 from3; K:count-how-many K-006 from3; K:count-how-many K-007; K:count-how-many K-024 from4;'
         + 'K:count-how-many K-027 from4; K:count-out-n K-011 from3; K:count-out-n K-005 from3; K:one-to-one K-012; K:conservation K-445 from4;'
-        + 'K:shape-naming K-368 from5; K:draw-shapes K-372 from4; K:scene-search K-371 from6; K:scene-search K-059 from6; K:count-sides K-075 from7;'
+        + 'K:draw-shapes K-372 from4; K:scene-search K-059 from6; K:count-sides K-075 from7;'
         + 'K:count-sides K-076 from7; K:compare-groups K-641 from8; K:compare-groups K-008 from8; K:compare-groups K-009 from8; K:compare-groups K-010 from9;'
         + 'K:one-more-one-less K-443 from9; K:compare-size-extremes K-032 from12; K:compare-size-extremes K-035 from12; K:order-by-size K-034 from13; K:order-by-size K-033 from13;'
         + 'K:order-by-size K-036 from14; K:heavy-light K-038 from14; K:number-bonds-k K-273 from15; K:number-bonds-k K-414 from16; K:number-bonds-k K-415 from16;'
@@ -161,7 +200,7 @@ module.exports = {
         + 'K:count-sides K-075 from7; K:compare-groups K-010 from9; K:compare-size-extremes K-079 from13; K:compare-size-extremes K-037 from12; K:compare-size-extremes K-040 from12;'
         + 'K:classify-count-kinds K-060 from31; K:tally-marks K-015 from32; K:tally-marks K-025 from32; K:compare-groups K-606 from10; K:count-forward-missing K-019 from23;'
         + 'K:count-forward-missing K-020 from28; K:before-after-back K-022 from23; K:ordinal-position K-320 from27; K:ordinal-position K-030 from26; K:number-bonds-k K-635 from17;'
-        + 'K:number-bonds-k K-277 from19; K:number-bonds-k K-454 from19; K:heavy-light K-038 from14; K:scene-search K-371 from6; K:shape-naming K-265 from5;'
+        + 'K:number-bonds-k K-277 from19; K:number-bonds-k K-454 from19; K:heavy-light K-038 from14; K:shape-naming K-265 from5;'
         + 'K:dot-to-dot-sequence K-295 from26; K:numeral-formation K-467 from27; K:compare-groups K-346 from10',
       logic: 'K:matrix-logic K-068; K:shadow-closure K-069; K:shadow-closure K-057; K:same-different-visual K-058; K:same-different-visual K-062;'
         + 'K:same-different-visual K-078; K:grid-copy K-286; K:category-odd-one-out K-043',

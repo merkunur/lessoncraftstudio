@@ -27,6 +27,8 @@ const fit = (...texts) => texts.find((t) => t.length <= 160) || texts[texts.leng
 module.exports = {
   locale: 'nl', SUBJECTS, GRADES, POSITIONS,
   weekSlug: 'week',
+  // het Nederlandse schooljaar heeft hooguit 40 lesweken
+  schoolWeeks: 40,
   slug: (S, G) => 'invalles-' + S.slug + '-' + G.slug,
   week: (S, G, w, n) => ({
     title: 'Invalles ' + S.word + ', ' + G.word + ': week ' + w,

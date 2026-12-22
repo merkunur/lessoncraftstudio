@@ -2053,12 +2053,12 @@
    "metaDescription": "De rekendoelen voor kleuters in groep 1-2, geordend zoals SLO dat doet: bij elk onderdeel onze lessen en werkbladen en hoeveel doelen ze behandelen.",
    "counts": {
     "objectives": 97,
-    "taught": 37,
+    "taught": 42,
     "near": 0,
-    "open": 4,
-    "lessons": 69,
+    "open": 3,
+    "lessons": 78,
     "parts": 18,
-    "partsTaught": 14
+    "partsTaught": 15
    },
    "groups": [
     {
@@ -2702,24 +2702,77 @@
        "state": "taught",
        "counts": {
         "objectives": 9,
-        "taught": 0
+        "taught": 4
        },
-       "papers": [
+       "units": [
         {
-         "title": "Dagen van de week op volgorde",
-         "core": "dagen-en-maanden-k321"
+         "unit": "klokkijken-kalender-en-geld-groep-3",
+         "unitTitle": "Klokkijken en de kalender",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Klokkijken: hele en halve uren"
+          },
+          {
+           "n": 3,
+           "title": "Klokmaatjes: analoog en digitaal"
+          },
+          {
+           "n": 4,
+           "title": "De tijd in woorden: hele en halve uren"
+          },
+          {
+           "n": 5,
+           "title": "Gisteren, vandaag, morgen"
+          },
+          {
+           "n": 6,
+           "title": "De maanden van het jaar"
+          }
+         ]
         },
         {
-         "title": "Ontbrekende dagen: schrijf de week op volgorde",
-         "core": "dagen-en-maanden-k337"
-        },
+         "unit": "klok-kalender-en-geld-groep-4",
+         "unitTitle": "Klok, kalender en geld",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "De kalender lezen"
+          },
+          {
+           "n": 4,
+           "title": "Hoeveel dagen ertussen?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Geld",
+       "key": "part-jk-k-rek-14",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 1
+       },
+       "units": [
         {
-         "title": "Zomer- en winterkleren",
-         "core": "natuur-sorteren-k207-5"
-        },
-        {
-         "title": "De vier seizoenen sorteren",
-         "core": "de-vier-seizoenen-k322"
+         "unit": "klok-kalender-en-geld-groep-4",
+         "unitTitle": "Klok, kalender en geld",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Munten tellen in centen"
+          },
+          {
+           "n": 6,
+           "title": "Welke portemonnee heeft meer geld?"
+          }
+         ]
         }
        ]
       },
@@ -2885,11 +2938,6 @@
        "code": "",
        "title": "Inhoud",
        "key": "part-jk-k-rek-10"
-      },
-      {
-       "code": "",
-       "title": "Geld",
-       "key": "part-jk-k-rek-14"
       }
      ]
     }

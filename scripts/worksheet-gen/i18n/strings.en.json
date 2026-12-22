@@ -12797,5 +12797,105 @@
   "G3-184": {
     "title": "Products to Know by Heart: Doubles, Halves, 60, 100 (French)",
     "instruction": "Make 60 and 100 in several ways."
+  },
+  "G3-101": {
+    "title": "Sound Groups in Longer Words: Tomaten, Kapotte (Dutch)",
+    "instruction": "Split the long word into sound groups and write one or two letters."
+  },
+  "G3-102": {
+    "title": "Duif and Duiven, Huis and Huizen (Dutch)",
+    "instruction": "Say the longer word aloud. Write v or z, or leave the letter as it is."
+  },
+  "G3-103": {
+    "title": "Sentence Dictation: Listen, Write and Check",
+    "instruction": "Listen to the sentence, say it, write it and check it."
+  },
+  "G3-104": {
+    "title": "From Lopen to Loop: the Ik Form (Dutch)",
+    "instruction": "Put ik in front of the verb and write the ik form."
+  },
+  "G3-105": {
+    "title": "Ik Werk, Jij Werkt, Hij Werkt: Present Tense (Dutch)",
+    "instruction": "Fill in the verb scheme and write the verb in the sentence."
+  },
+  "G3-106": {
+    "title": "Loop Jij or Loopt Hij? Verbs before Jij (Dutch)",
+    "instruction": "Turn the sentence into a question. When does the t disappear?"
+  },
+  "G3-107": {
+    "title": "Ik Word, Hij Wordt: Verbs with a d (Dutch)",
+    "instruction": "Say the sentence with lopen first, then choose d or dt."
+  },
+  "G3-108": {
+    "title": "Maakte or Speelde? Past Tense with te or de (Dutch)",
+    "instruction": "Say the sentence aloud and write the past tense with te or de."
+  },
+  "G3-109": {
+    "title": "Balletje, Bloempje, Kettinkje: Diminutives (Dutch)",
+    "instruction": "Say the small word aloud and write it with etje, pje or kje."
+  },
+  "G3-110": {
+    "title": "Wandelen, Tekenen, Luisteren: One Letter (Dutch)",
+    "instruction": "Finish the word and write it with one l, n or r."
+  },
+  "G3-111": {
+    "title": "Finding the Finite Verb: Turn It into a Question (Dutch)",
+    "instruction": "Turn the sentence into a question and circle the finite verb."
+  },
+  "G3-112": {
+    "title": "Een Groot Huis, een Grote Tuin: Adjectives (Dutch)",
+    "instruction": "Think of de or het and write the adjective with or without e."
+  },
+  "G3-113": {
+    "title": "Old Words and New Words (Dutch)",
+    "instruction": "Match the old word with the word of today."
+  },
+  "G3-114": {
+    "title": "Liter, Kilo, Benzine: i That Sounds Like ie (Dutch)",
+    "instruction": "Say the word, look closely and write it with an i."
+  },
+  "G3-115": {
+    "title": "Cent or Cola? The c Sounds Like s or k (Dutch)",
+    "instruction": "Look at the letter after the c. Do you hear s or k?"
+  },
+  "G3-116": {
+    "title": "Politie and Vakantie: Words Ending in -tie (Dutch)",
+    "instruction": "You hear tsie or sie and you write tie. Finish the word."
+  },
+  "G3-117": {
+    "title": "Foto’s, Baby’s and ’s Ochtends: the Apostrophe (Dutch)",
+    "instruction": "Look at the last letter. Do you write an apostrophe?"
+  },
+  "G2-176": {
+    "title": "Silent h: Words with hv (Norwegian)",
+    "instruction": "Say the word and choose the spelling with hv or v."
+  },
+  "G2-177": {
+    "title": "Silent t and g: huset, det, hyggelig (Norwegian)",
+    "instruction": "Find the silent letter at the end and write the word."
+  },
+  "G2-178": {
+    "title": "One Sound, Three Spellings: ei, eg, egn (Norwegian)",
+    "instruction": "Find ei, eg or egn in each word and sort the words."
+  },
+  "G2-179": {
+    "title": "Short å Sound Spelled with o (Norwegian)",
+    "instruction": "Listen for the å sound and choose the spelling with o or å."
+  },
+  "G2-180": {
+    "title": "Sentence Dictation: Listen, Write, Correct (Norwegian)",
+    "instruction": "Listen to the sentence, write it and correct it yourself."
+  },
+  "G2-181": {
+    "title": "Same Message, Other Words (Norwegian)",
+    "instruction": "Read what is said and choose how the listener feels."
+  },
+  "G2-182": {
+    "title": "Ways to Say Not: Norwegian Dialects (Norwegian)",
+    "instruction": "Read the speech bubbles aloud and circle the word for not."
+  },
+  "G2-183": {
+    "title": "Reading a Short Text in Nynorsk (Norwegian)",
+    "instruction": "Listen to a short text in nynorsk and answer the questions."
   }
 }

@@ -164,7 +164,7 @@ const CAT = { lang: 'lange klank', kort: 'korte klank', dicht: 'medeklinker', tw
 /** as it sounds: ka-tten, bo-men, win-ter */
 const hoor = (x) => { const [a, b] = x.cut.split('-'); return a.slice(-1) === b[0] && !/[aeiou]/.test(b[0]) ? `${a.slice(0, -1)}-${b[0]}${b}` : x.cut; };
 function klankgroep({ level, v }, rng) {
-  let h = ''; const pic = (l) => l.filter((x) => P[x.w]);
+  let h = ''; const pic = (l) => l.filter((x) => P[x.w] && x.w !== 'water'); // the picture of water is a bottle
   const rij = (l, opts, title, hh, showWord) => { const pos = X.positions(rng, l.length, opts.length); if (!showWord) X.names(l.map((x) => (x.m === x.w ? x.w : `${x.w}, ${x.m}`))); return X.sec(title, () => { X.readAloud('Zeg het woord, daarna in klankgroepen, zoals je het hoort', l.map((x, i) => `${showWord ? '' : ''}${x.m}: ${hoor(x)}`).join(' · ')); const three = opts.length > 2, vak = (f) => (three ? l.map((x, i) => rowCard(i, f(x, i), hh)).join('') : cards(l, f, { h: hh })); return vak((x, i) => { const o = X.place(rng, CAT[x.g], opts.filter((g) => g !== x.g).map((g) => CAT[g]), pos[i]); const pk = X.pick(o.opts, o.right, { fs: 15.5, h: 32, minW: 40, pad: 8, gap: 5, keyText: `${x.m}: ${CAT[x.g]}`, calc: 'klankgroep:' + x.cut, ...(three ? { fs: 17, pad: 12, gap: 12 } : { style: 'width:226px;justify-content:flex-end' }) }); return spread((showWord ? X.t(x.m, 19) : `<div style="display:flex;gap:2px">${pc(x.w, opts.length > 2 ? 48 : 40)}${x.m !== x.w && opts.length < 3 ? pc(x.w, 40) : ''}</div>`) + pk); }); }); };
   if (level === 1) {
     const l = X.unpat(rng, X.deal(pic(LANG), 3, v, 'k1a').map((x) => ({ ...x, g: 'lang' })).concat(X.deal(pic(KORT), 3, v, 'k1b').map((x) => ({ ...x, g: 'kort' }))), (x) => x.g === 'lang');
@@ -224,7 +224,7 @@ function kiesgroep({ level, v }, rng) {
   } else if (level === 2) {
     const n = 8, l = X.deal(S.paren, n, v, 'p2', 5), pos = X.positions(rng, n, 2), side = X.positions(rng, n, 2);
     h += regel(RG);
-    h += X.sec('Lees de zin. Welk woord past? Omcirkel.', () => l.map((r, i) => { const k = side[i]; return rowCard(i, spread(X.t(r[2 + k].replace('…', '_____'), 17.5) + wpick(rng, r[k], [r[1 - k]], pos[i], { fs: 17, h: 34, minW: 60, pad: 8, gap: 7, calc: 'paar:' + r[2 + k] })), 50); }).join(''), { gap: 5 });
+    h += X.sec('Lees de zin. Welk woord past? Omcirkel.', () => l.map((r, i) => { const k = side[i]; return rowCard(i, spread(X.t(r[2 + k].replace(/…$/, '….').replace('…', '_____'), 17.5) + wpick(rng, r[k], [r[1 - k]], pos[i], { fs: 17, h: 34, minW: 60, pad: 8, gap: 7, calc: 'paar:' + r[2 + k] })), 50); }).join(''), { gap: 5 });
     h += X.sec('Kies een paar van dit blad. Schrijf met elk woord een zin.', () => LN(2, 50));
   } else {
     const f = X.nth(S.fout, v), mis = f.z.flatMap((s) => [...s.matchAll(/\{([^=]+)=([^}]+)\}/g)].map((m) => [m[1], m[2]]));

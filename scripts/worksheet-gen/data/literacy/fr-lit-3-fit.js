@@ -1,4 +1,4 @@
-/** fr-lit-3-fit.js — px added to the interline of the writing lines, so that every French CE2 page fills its body (measured on the renders; a key with a copy number beats the key of the level; "|g" = px taken from the space between the exercises) */
+/** fr-lit-3-fit.js — px added to the interline of the writing lines, so that every French CE2 page fills its body (measured on the renders; a key with a copy number beats the key of the level) */
 'use strict';
 module.exports = {
  "liaisons||1": -3,
@@ -268,7 +268,7 @@ module.exports = {
  "chaine||2|5": -3,
  "fables||2|2": 3,
  "fables||2|3": 2.75,
- "fables||2|5": 1.75,
+ "fables||2|5": -1,
  "fables||3|2": -3,
  "fables||3|4": -3,
  "accents||1|1": 2,
@@ -295,5 +295,23 @@ module.exports = {
  "verbes3|pc-avoir|2|4": -4,
  "verbes3|pc-avoir|2|4|g": 2,
  "verbes3|pc-avoir|2|5": -4,
- "verbes3|pc-avoir|2|5|g": 2
+ "verbes3|pc-avoir|2|5|g": 2,
+ "verbes3|pc-etre|2|1": -4,
+ "verbes3|pc-etre|2|1|g": 4,
+ "verbes3|pc-etre|2|2": -4,
+ "verbes3|pc-etre|2|2|g": 4,
+ "verbes3|pc-etre|2|3": -4,
+ "verbes3|pc-etre|2|3|g": 4,
+ "verbes3|pc-etre|2|4": -4,
+ "verbes3|pc-etre|2|4|g": 4,
+ "verbes3|pc-etre|2|5": -4,
+ "verbes3|pc-etre|2|5|g": 4,
+ "fables||1|5|g": 3,
+ "fables||3|1": -1.5,
+ "fables||3|3": -1.5,
+ "irreguliers||3|1": -1.5,
+ "irreguliers||3|2": -1.5,
+ "irreguliers||3|3": -1.25,
+ "irreguliers||3|4": -2,
+ "irreguliers||3|5": -1.25
 };

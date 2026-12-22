@@ -60,18 +60,18 @@ function kolonner(heads, n, o = {}) {
 function velg(rng, items, o = {}) {
   const cols = o.cols || 2, w = Math.floor((W - (cols - 1) * 10) / cols), n = items[0][2].length + 1, pos = X.positions(rng, items.length, n);
   X.names(items.map((x) => x[0]));
-  return X.grid(items.map(([wd, r, x, pic], i) => { const ch = D.wpick(rng, r, x, pos[i], { fs: o.fs || 21, h: 38, minW: 58, pad: 9, gap: 8, read: o.read, calc: `${o.calc || 'staves'}:${wd}` }), ln = o.write ? X.lines(1, { w: w - 26 - (o.side ? o.sz + 12 : 0), h: o.lh || 48, write: o.writeWord ? o.writeWord(wd) : wd }) : '';
+  return X.grid(items.map(([wd, r, x, pic], i) => { const ch = D.wpick(rng, r, x, pos[i], { fs: o.fs || 21, h: 38, minW: 58, pad: 9, gap: 8, read: o.read === undefined ? false : o.read, calc: `${o.calc || 'staves'}:${wd}` }), ln = o.write ? X.lines(1, { w: w - 26 - (o.side ? o.sz + 12 : 0), h: o.lh || 48, write: o.writeWord ? o.writeWord(wd) : wd }) : '';
     return X.card(cols > 2 ? X.col(pc(pic || wd, o.sz || 64) + ch + ln, 5, 'align-items:center') : X.row(pc(pic || wd, o.sz || 64) + X.col(ch + ln, 4), 12), w, o.h || 84, `padding:0 12px;${cols > 2 ? 'justify-content:center;' : ''}`); }), cols, 8);
 }
 /** sentences with a gap and the options beside it. items = [sentence with _, right, wrongs] */
 function hull(rng, items, o = {}) {
   const n = items[0][2].length + 1, pos = X.positions(rng, items.length, n), sw = o.w || 380;
-  return items.map(([s, r, x], i) => D.rowCard(i, `<div style="width:${sw}px">${X.p(s.replace('_', '____'), sw, o.fs || 19, { lh: 24 })}</div>` + D.wpick(rng, r, x, pos[i], { fs: o.ofs || 19, h: 36, minW: o.minW || 60, pad: 9, gap: 8, calc: `${o.calc || 'hull'}:${s}` }), o.h || 52, W, 'justify-content:space-between')).join('');
+  return items.map(([s, r, x], i) => D.rowCard(i, `<div style="width:${sw}px;margin-right:auto">${X.p(s.replace('_', '____'), sw, o.fs || 19, { lh: 24 })}</div>` + D.wpick(rng, r, x, pos[i], { fs: o.ofs || 19, h: 36, minW: o.minW || 60, pad: 9, gap: 8, calc: `${o.calc || 'hull'}:${s}` }), o.h || 52, W, 'justify-content:space-between')).join('');
 }
 /** sentences with a gap; the child writes the word on a line at the end of the row. pre/after = the line stands inside the sentence */
 function hullskriv(items, o = {}) {
   const lw = o.lw || 170;
-  return items.map(([s, r], i) => D.rowCard(i, `<div style="width:${W - 36 - 34 - lw - 14}px">${X.p(s.replace('_', '____'), W - 36 - 34 - lw - 14, o.fs || 19, { lh: 24 })}</div>` + X.open(r, X.lines(1, { w: lw, h: o.lh || 46, write: r }), `${o.calc || 'hull'}:${s}`), o.h || 54, W, 'justify-content:space-between')).join('');
+  return items.map(([s, r], i) => D.rowCard(i, `<div style="width:${W - 36 - 34 - lw - 14}px;margin-right:auto">${X.p(s.replace('_', '____'), W - 36 - 34 - lw - 14, o.fs || 19, { lh: 24 })}</div>` + X.open(r, X.lines(1, { w: lw, h: o.lh || 46, write: r }), `${o.calc || 'hull'}:${s}`), o.h || 54, W, 'justify-content:space-between')).join('');
 }
 /** picture + empty line, the child writes the word. items = words, or [word to write, picture] */
 const skriv = (items, o = {}) => { const cols = o.cols || 2, w = Math.floor((W - (cols - 1) * 10) / cols), sz = o.sz || 60, L = items.map((x) => (Array.isArray(x) ? x : [x, x])); X.names(L.map((x) => x[0])); return X.grid(L.map(([r, pic]) => X.card(X.row(pc(pic, sz) + X.open(r, X.lines(1, { w: w - sz - 40, h: o.lh || 50, write: r }), 'skriv:' + r), 12), w, o.h || 74, 'padding:0 12px;')), cols, 8); };
@@ -98,7 +98,7 @@ const lest = (h) => [...h.matchAll(/data-no-read="1"[^>]*>/g)].map((m) => { let 
 const wordsIn = (h) => lest(h).flatMap((m) => m.replace(/<[^>]*>/g, '').replace(/&[a-z]+;/g, ' ').replace(/[«».,!?:;…–()"/_]/g, ' ').split(/\s+/)).filter((w) => /[a-zæøå]/i.test(w));
 /** the words of this page whose spelling comes later: one of each family, in the order of the page */
 function nye(h, stage) { const out = []; for (const w of wordsIn(h)) { const q = w.toLowerCase(), n = NYE[q] || (NYE[w] || 0); if (n <= stage) continue; if (out.some((x) => { const a = x.toLowerCase(); return a === q || (q.startsWith(a) && q.length - a.length < 4) || (a.startsWith(q) && a.length - q.length < 4); })) { const i = out.findIndex((x) => x.toLowerCase().startsWith(q) && x.length > q.length); if (i >= 0) out[i] = q; continue; } out.push(NYE[w] && w !== q && !NYE[q] ? w : q); } return out; }
-function sammen(list) { if (!list.length) return ''; if (list.length <= 6 && list.join('').length < 44) return X.together(list); X.page().together.push(...list); return X.cream(`<div class="no-p" data-dk-box data-c3-fit="1" style="width:${W - 30}px;font-size:17px;line-height:23px"><span style="font-size:15px;font-weight:700">Les disse sammen først:</span> ${list.map((w) => `<span data-no-together="${esc(w)}" style="font-weight:800;margin-left:9px;white-space:nowrap">${esc(w)}</span>`).join(' ')}</div>`, W, (list.join('').length + list.length * 2.4 > 92 ? 80 : 56), 'padding:0 14px;'); }
+function sammen(list) { if (!list.length) return ''; if (list.length <= 6 && list.join('').length < 37) return X.together(list); X.page().together.push(...list); return X.cream(`<div class="no-p" data-dk-box data-c3-fit="1" style="width:${W - 30}px;font-size:17px;line-height:23px"><span style="font-size:15px;font-weight:700">Les disse sammen først:</span> ${list.map((w) => `<span data-no-together="${esc(w)}" style="font-weight:800;margin-left:9px;white-space:nowrap">${esc(w)}</span>`).join(' ')}</div>`, W, (list.join('').length + list.length * 2.4 > 92 ? 80 : 56), 'padding:0 14px;'); }
 const builder = (PAGES) => (id, args, ctx) => {
   const M = PAGES[id]; if (!M) throw new Error('no page ' + id);
   Z.t = args.tett === undefined ? (TETT[id] || [0, 0, 0])[args.difficulty - 1] || 0 : args.tett;

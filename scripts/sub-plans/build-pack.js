@@ -76,7 +76,7 @@ function html(pack, ver) {
   const li = (keys) => '<ul>' + keys.map((k) => '<li>' + esc(lead(k)) + '</li>').join('') + '</ul>';
   const listOf = (names) => new Intl.ListFormat('en', { type: 'conjunction' }).format(names);
   // a lesson of an hour or more has the children stand and stretch between pages
-  const intro = ver ? fill(t('verNote_' + ver.id), { n: blocks.length, minutes: ver.minutes, open: ver.open || 0, close: ver.close || 0, list: listOf(blocks.map((b) => blockName(b).toLowerCase())) }) + (kind === 'lesson' && ver.minutes >= 60 ? ' ' + ui.verStretch : '') : pre ? ui.pkPdfIntro : spare ? lead('pdfIntro') : ui.pdfIntro;
+  const intro = ver ? fill(t('verNote_' + ver.id), { n: blocks.length, minutes: ver.minutes, open: ver.open || 0, close: ver.close || 0, list: listOf(blocks.map((b) => blockName(b).toLowerCase())) }) + (kind === 'lesson' && ver.minutes >= 60 ? ' ' + ui.verStretch : '') : pre ? ui.pkPdfIntro : spare ? lead('pdfIntro') : (loc === 'fr' && ui['pdfIntro_' + pack.grade]) || ui.pdfIntro;
   const before = pre ? ['pkBefore1', 'pkBefore2', 'pkBefore3', 'pkBefore4', 'pkBefore5'] : ['pdfBefore1', 'pdfBefore2', 'pdfBefore3', 'pdfBefore4', 'pdfBefore5'];
   const any = pre ? ['pkAny1', 'pkAny2', 'pkAny3', 'pkAny4'] : ['pdfAny1', 'pdfAny2', 'pdfAny3', 'pdfAny4'];
   const anyTitle = kind === 'half' ? ui.verAnyTitleHalf : kind === 'lesson' ? ui.verAnyTitleLesson : ui.pdfAnyTitle;

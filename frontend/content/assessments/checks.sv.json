@@ -12637,44 +12637,69 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Årstiderna växlar",
-     "type": "K-322",
+     "title": "Vår ruta i naturen: samma plats fyra gånger",
+     "type": "G1-011",
      "tasks": 2
     },
     {
      "part": 2,
      "lesson": 2,
-     "title": "Trädets delar: lövträd och barrträd",
-     "type": "G1-754",
+     "title": "Årstiderna växlar",
+     "type": "K-322",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Vilket träd är det? Löv, frukter och kottar",
-     "type": "G1-764",
+     "title": "Trädets delar: lövträd och barrträd",
+     "type": "G1-754",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
-     "title": "Svampar i skogen: titta men smaka inte",
-     "type": "G1-769",
+     "title": "Gran, tall och en",
+     "type": "G1-951",
      "tasks": 2
     },
     {
      "part": 5,
      "lesson": 5,
+     "title": "Vilket träd är det? Löv, frukter och kottar",
+     "type": "G1-764",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Svampar i skogen: titta men smaka inte",
+     "type": "G1-769",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Djuren gör sig redo för vintern",
      "type": "G1-753",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "Flyttfåglar och stannfåglar",
+     "type": "G1-952",
      "tasks": 2
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
+      [
+       "5d29c6f2b3bb63f8",
+       "0b36839693e86ef5"
+      ],
       [
        "7a4e25572a0335e7",
        "20ec4869adb67dec"
@@ -12682,6 +12707,10 @@
       [
        "0b14aec6a2785b20",
        "9a12fb4dc2b74196"
+      ],
+      [
+       "aad6523a80395c8f",
+       "457308b0d1c486be"
       ],
       [
        "d6885c2d4460e426",
@@ -12694,9 +12723,17 @@
       [
        "3c4263e9591181e1",
        "b5706e46f99c4eb6"
+      ],
+      [
+       "da3149b31afacc2d",
+       "5bfaedfbb43d041f"
       ]
      ],
      "pos": [
+      [
+       1,
+       0
+      ],
       [
        2,
        0
@@ -12706,12 +12743,20 @@
        0
       ],
       [
+       0,
+       1
+      ],
+      [
        2,
        1
       ],
       [
        0,
        1
+      ],
+      [
+       1,
+       0
       ],
       [
        1,
@@ -12738,9 +12783,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -12764,8 +12833,12 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
+      [
+       "ef2782b84cfaf106",
+       "b589b7334fd56593"
+      ],
       [
        "bf3b1c8cc40cdd8b",
        "e166b9d84a454df5"
@@ -12773,6 +12846,10 @@
       [
        "727030426d50a30f",
        "96144b53384fc641"
+      ],
+      [
+       "04ba1bb6038557ed",
+       "9b282d1d8347c487"
       ],
       [
        "fa3be7fc75d602b8",
@@ -12785,9 +12862,17 @@
       [
        "61e677ce152f1b1b",
        "2c67c3737ee5490e"
+      ],
+      [
+       "30c25e82f8068fed",
+       "4bac5f0d5ca683c6"
       ]
      ],
      "pos": [
+      [
+       2,
+       0
+      ],
       [
        1,
        1
@@ -12798,11 +12883,19 @@
       ],
       [
        0,
+       2
+      ],
+      [
+       0,
        1
       ],
       [
        0,
        1
+      ],
+      [
+       2,
+       0
       ],
       [
        2,
@@ -12829,9 +12922,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -12878,20 +12995,41 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Sinnesstationer: lukta, smaka, känna och lyssna",
-     "type": "G1-770",
+     "title": "Ute med sinnena: jag hör, jag ser, jag känner",
+     "type": "G1-361",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
-     "title": "Rena händer och friska tänder",
-     "type": "G1-403",
+     "title": "Sinnesstationer: lukta, smaka, känna och lyssna",
+     "type": "G1-770",
      "tasks": 2
     },
     {
      "part": 5,
      "lesson": 5,
+     "title": "Rena händer och friska tänder",
+     "type": "G1-403",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Min vecka med goda vanor",
+     "type": "G1-405",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Vi sorterar maten i grupper",
+     "type": "G1-207",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
      "title": "Tallriksmodellen, sömn och rörelse",
      "type": "G1-771",
      "tasks": 2
@@ -12900,7 +13038,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "717bcbc70d041cfa",
@@ -12911,12 +13049,24 @@
        "132a6bed266d3d59"
       ],
       [
+       "df4b2b9011051dfa",
+       "d5f4af552cca43af"
+      ],
+      [
        "c2d7726fca7a1e50",
        "5943ccb249d91565"
       ],
       [
        "bf043d375d828f69",
        "ad895cc42d3d53e0"
+      ],
+      [
+       "958b48f619e2be6d",
+       "f2b9598dc6825b7a"
+      ],
+      [
+       "842e3025208047dc",
+       "ee187b37b13614e8"
       ],
       [
        "478bd385804b720b",
@@ -12933,8 +13083,20 @@
        0
       ],
       [
+       0,
+       1
+      ],
+      [
        2,
        0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
       ],
       [
        2,
@@ -12946,6 +13108,18 @@
       ]
      ],
      "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
       [
        "choose 1",
        "choose 1"
@@ -12987,11 +13161,23 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "d0d0d2ab0be76141",
@@ -13002,12 +13188,24 @@
        "2d067bce5efb8e84"
       ],
       [
+       "9fd342d40a2dd723",
+       "2a217b312f7de11c"
+      ],
+      [
        "4c2b28ccb7efdfeb",
        "205a778e0c82fe70"
       ],
       [
        "068abf2fb36a319c",
        "6eca6183e2e66000"
+      ],
+      [
+       "7d752e5baf241c8b",
+       "34ca2eb5c9674438"
+      ],
+      [
+       "0b9273c9140c160d",
+       "fa1abce972abe68f"
       ],
       [
        "14537a43b5dcea70",
@@ -13024,12 +13222,24 @@
        0
       ],
       [
+       0,
+       2
+      ],
+      [
        1,
        0
       ],
       [
        1,
        1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
       ],
       [
        1,
@@ -13056,9 +13266,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -13105,15 +13339,36 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Spår i snön: vem har gått här?",
-     "type": "G1-772",
+     "title": "Vädret i dag och i veckan",
+     "type": "G1-362",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Spår i snön: vem har gått här?",
+     "type": "G1-772",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Fåglar vid fågelbordet",
+     "type": "G1-957",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Flyter eller sjunker?",
      "type": "G1-204",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Vi bygger en flotte",
+     "type": "G1-642",
      "tasks": 2
     }
    ],
@@ -13131,12 +13386,24 @@
        "06234820e6115731"
       ],
       [
+       "5acbe99982bbf2b5",
+       "0af00e2dfde12761"
+      ],
+      [
        "8e93db155be7432e",
        "cb8a0bc66c43e6c2"
       ],
       [
+       "dcb9ba436476673c",
+       "fe9500ad610b49b5"
+      ],
+      [
        "1759f0e19856fce0",
        "cafedb05757a071a"
+      ],
+      [
+       "21942ca618e1c874",
+       "b3df6e59e833abbb"
       ]
      ],
      "pos": [
@@ -13154,6 +13421,18 @@
       ],
       [
        2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
        1
       ]
      ],
@@ -13173,9 +13452,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -13206,12 +13509,24 @@
        "aa2d411c8f327d92"
       ],
       [
+       "a56acd1d48f7b6ab",
+       "dcebb065e4aa71b8"
+      ],
+      [
        "231fbba96c194437",
        "49af88ff1332b727"
       ],
       [
+       "887b31046b54e3d5",
+       "ce80ede3224acbdc"
+      ],
+      [
        "a4ba115ee4eaef4f",
        "f31a9421b917e79c"
+      ],
+      [
+       "b9c6bd05dabe4e4b",
+       "31343142eb372581"
       ]
      ],
      "pos": [
@@ -13224,15 +13539,39 @@
        0
       ],
       [
+       1,
+       1
+      ],
+      [
        2,
        1
       ],
       [
        0,
+       2
+      ],
+      [
+       0,
        0
+      ],
+      [
+       0,
+       1
       ]
      ],
      "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
       [
        "choose 1",
        "choose 1"
@@ -13266,12 +13605,24 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
    },
    "writing": {
-    "part": 5,
+    "part": 8,
     "type": "G1-204",
     "level": 2,
     "taskA": "kork",
@@ -13314,20 +13665,41 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Vad är saken gjord av? Material och sortering",
-     "type": "G1-364",
+     "title": "Samma form, samma färg: vi sorterar efter egenskap",
+     "type": "G1-898",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Telefonen, lampan och cykeln förr och nu",
-     "type": "G3-736",
+     "title": "Vad är saken gjord av? Material och sortering",
+     "type": "G1-364",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Panta! Burkens och flaskans resa",
+     "type": "G1-012",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Telefonen, lampan och cykeln förr och nu",
+     "type": "G3-736",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Hur öppnas den? Gångjärn, lås och dragkedja",
+     "type": "G1-013",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Vi bygger ett torn som står",
      "type": "G2-700",
      "tasks": 2
@@ -13336,19 +13708,31 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "383c691d7ab707af",
        "ed4d14c84bce7371"
       ],
       [
+       "08ab1f09e7213d17",
+       "a7dd24ca0f0de46e"
+      ],
+      [
        "458866e3dd7afcc3",
        "0112446c01efa475"
       ],
       [
+       "34fa28304482f6f0",
+       "9f02ba6b2470a4ab"
+      ],
+      [
        "67aa930b4b7df595",
        "42853a162d3da5b6"
+      ],
+      [
+       "780ddca60ebe681f",
+       "8925cd0a106305a4"
       ],
       [
        "12fd736cf54d8bb4",
@@ -13362,7 +13746,19 @@
       ],
       [
        0,
+       1
+      ],
+      [
+       0,
        2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
       ],
       [
        1,
@@ -13389,9 +13785,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -13411,19 +13831,31 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "291b1223a9b624d0",
        "538d5e7a77b510fc"
       ],
       [
+       "44763949eebad032",
+       "0a7d94c2b8ad020b"
+      ],
+      [
        "c5b711bd1b88d2d3",
        "62fddfae2331bcb4"
       ],
       [
+       "b4e7cd67b9f55def",
+       "49286ad8e893c633"
+      ],
+      [
        "6d73d30b098ed1e7",
        "3de65390150527e1"
+      ],
+      [
+       "c3f0aa6d02be1038",
+       "64e73e41f2bf407b"
       ],
       [
        "9771d703d492ab4a",
@@ -13440,8 +13872,20 @@
        1
       ],
       [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
        2,
        1
+      ],
+      [
+       1,
+       0
       ],
       [
        1,
@@ -13464,9 +13908,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -13509,13 +13977,34 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Vi sår och följer fröet",
-     "type": "G1-388",
+     "title": "Så och plantera: rädisor och ringblommor",
+     "type": "G1-955",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Vi sår och följer fröet",
+     "type": "G1-388",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Från romklump till groda",
+     "type": "G1-389",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Från ägg till höna",
+     "type": "G1-203",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Djurungar på våren",
      "type": "K-205",
      "tasks": 2
@@ -13524,7 +14013,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "90f2a75e1f91993f",
@@ -13535,8 +14024,20 @@
        "95972c80a0a64b6f"
       ],
       [
+       "2b00665f9de091f8",
+       "4aabe62ff9c29823"
+      ],
+      [
        "4f06b185af48eb7c",
        "3a5f613ef1e68deb"
+      ],
+      [
+       "d19c4dae464009d8",
+       "a32f5ee70a2fa62b"
+      ],
+      [
+       "21d5c13f8b16f4e9",
+       "bea98d39dc1ba531"
       ],
       [
        "829d6bf10b547598",
@@ -13554,7 +14055,19 @@
       ],
       [
        2,
+       0
+      ],
+      [
+       2,
        1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
       ],
       [
        0,
@@ -13577,9 +14090,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -13599,7 +14136,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "dce23c60f99fd28a",
@@ -13610,8 +14147,20 @@
        "1759cac989419b35"
       ],
       [
+       "8486fb12db5282ef",
+       "7f8e42c4a2a1eaa5"
+      ],
+      [
        "cd23c7ae456bbc5b",
        "de32623dfa7a17ef"
+      ],
+      [
+       "20d5c2e14518cf86",
+       "f7f34c043040bacc"
+      ],
+      [
+       "02f5dea9470d771b",
+       "c882695d02932ed8"
       ],
       [
        "bc1bb92eccbb12a8",
@@ -13628,8 +14177,20 @@
        0
       ],
       [
+       1,
+       1
+      ],
+      [
        0,
        0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
       ],
       [
        0,
@@ -13652,9 +14213,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -13704,22 +14289,43 @@
     {
      "part": 4,
      "lesson": 4,
-     "title": "Vem äter vem? Näringskedjor i skogen",
-     "type": "G2-698",
+     "title": "Anpassad till sin plats: fötter, päls och näbb",
+     "type": "G2-036",
      "tasks": 2
     },
     {
      "part": 5,
      "lesson": 5,
+     "title": "Skogens bär: blåbär, lingon, hjortron och de vi låter vara",
+     "type": "G2-016",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Vem äter vem? Näringskedjor i skogen",
+     "type": "G2-698",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Fältstudie i skogen",
      "type": "G2-742",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "Vem har varit här? Gnagda kottar och andra spår",
+     "type": "G2-017",
      "tasks": 2
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "a95c855d8dc707e6",
@@ -13734,12 +14340,24 @@
        "fa16d704333eb914"
       ],
       [
+       "96301023321a39fb",
+       "cd9096360adace37"
+      ],
+      [
+       "1340da8a11ff10c9",
+       "dc37040eab56b616"
+      ],
+      [
        "ecad6e66da687e18",
        "21aad2f02ebbf694"
       ],
       [
        "a2283d925f1d9a16",
        "cd3ac3ef4ce4ac7d"
+      ],
+      [
+       "15b5e353bffc5843",
+       "60c6b7925c03deb9"
       ]
      ],
      "pos": [
@@ -13756,8 +14374,20 @@
        1
       ],
       [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
        1,
        0
+      ],
+      [
+       2,
+       1
       ],
       [
        2,
@@ -13784,9 +14414,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -13810,7 +14464,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "da080bfb85c5d91d",
@@ -13825,12 +14479,24 @@
        "55ad00daa0f217a4"
       ],
       [
+       "aca1272ebeed0517",
+       "27897a23f0f46189"
+      ],
+      [
+       "ab72695bcaa87aff",
+       "af98b2661a7aa79f"
+      ],
+      [
        "cceb35f06d83e427",
        "a2d77f1893c29ce5"
       ],
       [
        "e0adacf415561919",
        "56bca325292023d0"
+      ],
+      [
+       "f923aca9b9aa09b6",
+       "1e728e1f7e59e070"
       ]
      ],
      "pos": [
@@ -13848,10 +14514,22 @@
       ],
       [
        1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
        0
       ],
       [
        2,
+       0
+      ],
+      [
+       0,
        0
       ]
      ],
@@ -13875,9 +14553,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -13924,20 +14626,34 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Vart tar vattnet vägen? Avdunstning",
-     "type": "G2-744",
+     "title": "Smälta och stelna igen",
+     "type": "G2-596",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
-     "title": "Rent vatten: vi filtrerar",
-     "type": "G2-745",
+     "title": "Vart tar vattnet vägen? Avdunstning",
+     "type": "G2-744",
      "tasks": 2
     },
     {
      "part": 5,
      "lesson": 5,
+     "title": "Läs av termometern: plusgrader och minusgrader",
+     "type": "G2-902",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Rent vatten: vi filtrerar",
+     "type": "G2-745",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Vad löser sig i vatten?",
      "type": "G2-691",
      "tasks": 2
@@ -13946,7 +14662,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "d44ec4c069902891",
@@ -13957,8 +14673,16 @@
        "5f695129df3313c5"
       ],
       [
+       "4c5d7061e55fdea2",
+       "3219b1e8ce104eab"
+      ],
+      [
        "86bae28994a3b21d",
        "e929ff118c7d553f"
+      ],
+      [
+       "239ac35a36e758af",
+       "d879c66e99cefca4"
       ],
       [
        "84fd19906f0b3cf6",
@@ -13979,8 +14703,16 @@
        0
       ],
       [
+       2,
+       0
+      ],
+      [
        1,
        0
+      ],
+      [
+       0,
+       1
       ],
       [
        0,
@@ -14011,9 +14743,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -14037,7 +14785,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "7a1e049be1355b14",
@@ -14048,8 +14796,16 @@
        "15187b1d2ebc7d88"
       ],
       [
+       "66ea1d8b85c6628a",
+       "937f2a487dee1ff4"
+      ],
+      [
        "3c1e5e0c6d29dce2",
        "b4c00b0db6d386da"
+      ],
+      [
+       "8416d6213dc9088c",
+       "565100073977804e"
       ],
       [
        "ecd215f70f215e47",
@@ -14071,7 +14827,15 @@
       ],
       [
        1,
+       1
+      ],
+      [
+       1,
        0
+      ],
+      [
+       0,
+       2
       ],
       [
        0,
@@ -14102,9 +14866,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -14129,7 +14909,7 @@
     }
    },
    "writing": {
-    "part": 6,
+    "part": 8,
     "type": "G2-691",
     "level": 2,
     "taskA": "salt",
@@ -14179,13 +14959,41 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Ljudstationer: så låter det",
-     "type": "G1-626",
+     "title": "Ljuset studsar i spegeln",
+     "type": "G1-631",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Ljudstationer: så låter det",
+     "type": "G1-626",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Burktelefonen: hör du mig?",
+     "type": "G1-628",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Tysta och starka ljud",
+     "type": "G2-859",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Ljud av luft: blåsa, vissla, tuta",
+     "type": "G1-161",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
      "title": "Ögat och örat: så ser och hör vi",
      "type": "G3-726",
      "tasks": 2
@@ -14194,7 +15002,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "08f59fae4f510c39",
@@ -14205,8 +15013,24 @@
        "f3572aa131516697"
       ],
       [
+       "dbc22dc601a76f8c",
+       "98ca6a8a36be6fe5"
+      ],
+      [
        "e3dabb3365794a19",
        "9379a797b991f460"
+      ],
+      [
+       "92fcff612bd043ea",
+       "85d2db0d5c47c841"
+      ],
+      [
+       "d6cd1abbf9e5a9d2",
+       "149cdba67d2b91e9"
+      ],
+      [
+       "b73e03ba53faab91",
+       "580f2c84bafd2fd7"
       ],
       [
        "f336a19c0b37f58f",
@@ -14224,7 +15048,23 @@
       ],
       [
        1,
+       2
+      ],
+      [
+       1,
        0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
       ],
       [
        0,
@@ -14247,9 +15087,41 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -14269,7 +15141,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "00f8352ea9faeabc",
@@ -14280,8 +15152,24 @@
        "9175b6212dc0dfbf"
       ],
       [
+       "32d1d6e08ca50b0b",
+       "f2792fc6b7875712"
+      ],
+      [
        "9cbea3afb40eba76",
        "27ab7d13aed19917"
+      ],
+      [
+       "e7452db7a390b984",
+       "cbeef02513863b56"
+      ],
+      [
+       "a2f1693616bf5487",
+       "bc18499df77c55bd"
+      ],
+      [
+       "0ca5d6693ae81957",
+       "fcc0404318767e30"
       ],
       [
        "ec77d778384f92d8",
@@ -14299,7 +15187,23 @@
       ],
       [
        1,
+       0
+      ],
+      [
+       1,
        2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
       ],
       [
        0,
@@ -14322,9 +15226,41 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -14374,15 +15310,29 @@
     {
      "part": 4,
      "lesson": 4,
+     "title": "En bild som rör sig: hävarm och påsnit",
+     "type": "G2-020",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "Vi bygger ett fordon som rullar",
      "type": "G2-701",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Dansprogrammet: upprepa och felsök",
+     "type": "G2-021",
      "tasks": 2
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "2b43bdd53242484a",
@@ -14397,8 +15347,16 @@
        "e5954b19e90f4472"
       ],
       [
+       "6a241f9dce391b4f",
+       "3884cbf97da307fd"
+      ],
+      [
        "1d14eee30961e62f",
        "c246313ec89e6b0e"
+      ],
+      [
+       "2f469beece810a17",
+       "0ac1facd495fa9d6"
       ]
      ],
      "pos": [
@@ -14417,6 +15375,14 @@
       [
        0,
        1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
       ]
      ],
      "kinds": [
@@ -14435,9 +15401,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -14457,7 +15439,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "0a7eed77f7e0fbe9",
@@ -14472,8 +15454,16 @@
        "ac6960ea0840a396"
       ],
       [
+       "35db8eee3d38dd3b",
+       "d8e7f4aa63317d87"
+      ],
+      [
        "a1fc65c94170f4e1",
        "566286305c84b55e"
+      ],
+      [
+       "00aa82634d0a69fa",
+       "f22e2fe8618fcff3"
       ]
      ],
      "pos": [
@@ -14491,7 +15481,15 @@
       ],
       [
        0,
+       2
+      ],
+      [
+       0,
        1
+      ],
+      [
+       1,
+       0
       ]
      ],
      "kinds": [
@@ -14510,9 +15508,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -14533,7 +15547,7 @@
     }
    },
    "writing": {
-    "part": 5,
+    "part": 7,
     "type": "G2-701",
     "level": 2,
     "taskA": "rakt",
@@ -14569,37 +15583,73 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Fjärilens livscykel",
-     "type": "G2-365",
+     "title": "Krasseförsöket: behöver växter ljus och vatten?",
+     "type": "G2-903",
      "tasks": 2
     },
     {
      "part": 2,
      "lesson": 2,
-     "title": "Smådjur i gräset: håv och lupp",
-     "type": "G2-743",
+     "title": "Rot, stjälk, blad och blomma: växtens delar och deras jobb",
+     "type": "G2-364",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Blommor och bin: pollinering",
-     "type": "G2-601",
+     "title": "Fjärilens livscykel",
+     "type": "G2-365",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Smådjur i gräset: håv och lupp",
+     "type": "G2-743",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Ängens blommor",
+     "type": "G2-696",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Blommor och bin: pollinering",
+     "type": "G2-601",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Frön på resa",
      "type": "G2-600",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "Vad förmultnar? Vi gräver ner och gräver upp",
+     "type": "G2-023",
      "tasks": 2
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
+      [
+       "0c3c8604d39c6013",
+       "1a53f4975f408bf3"
+      ],
+      [
+       "33d6650e5db0da4c",
+       "57300c6fa4df1c6f"
+      ],
       [
        "424a3e45c98ee449",
        "8eed7033f7db87a7"
@@ -14609,18 +15659,38 @@
        "141f8ea4253eba6b"
       ],
       [
+       "6b91caa90a4077f4",
+       "aeed37c862fac2c1"
+      ],
+      [
        "c9c291f9304020ed",
        "7a6de4124428f3b1"
       ],
       [
        "66e3a7d31e566448",
        "ae491d39a4fd9ed8"
+      ],
+      [
+       "7dab601ee5e9e9d1",
+       "581930d33d2f0f41"
       ]
      ],
      "pos": [
       [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
        2,
        0
+      ],
+      [
+       2,
+       1
       ],
       [
        2,
@@ -14633,6 +15703,10 @@
       [
        0,
        1
+      ],
+      [
+       2,
+       0
       ]
      ],
      "kinds": [
@@ -14651,9 +15725,41 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -14673,8 +15779,16 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
+      [
+       "8fff297d4e16fe41",
+       "f8065a25f4ad40fe"
+      ],
+      [
+       "3621a83f8f2e8cf7",
+       "68cf92e7e9a9ad1f"
+      ],
       [
        "df6d38aa494ae9dd",
        "bc5680b960b9a60c"
@@ -14684,15 +15798,31 @@
        "edf3df5bd6959429"
       ],
       [
+       "54f481e75c914a37",
+       "96845f15331f11c2"
+      ],
+      [
        "6bbcd089e3e91244",
        "5bc5555813e41d17"
       ],
       [
        "7a4745d22bfc8a89",
        "d366d1e9b83c98d8"
+      ],
+      [
+       "24738b734241ab5a",
+       "2d4845a6284b7a0e"
       ]
      ],
      "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
       [
        1,
        1
@@ -14702,12 +15832,20 @@
        0
       ],
       [
+       0,
+       1
+      ],
+      [
        1,
        0
       ],
       [
        0,
        2
+      ],
+      [
+       1,
+       0
       ]
      ],
      "kinds": [
@@ -14726,9 +15864,41 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -14771,22 +15941,43 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Från mun till mage: maten i kroppen",
-     "type": "G3-217",
+     "title": "Lungorna: vad händer när vi andas?",
+     "type": "G3-023",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Från mun till mage: maten i kroppen",
+     "type": "G3-217",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Sömn, skärm och rörelse: ett dygn i färg",
+     "type": "G3-604",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Må bra: mat, sömn, rörelse och vänner",
      "type": "G2-379",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Första hjälpen vid små skador",
+     "type": "G3-887",
      "tasks": 2
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "d98242fe1d34904b",
@@ -14797,12 +15988,24 @@
        "24435a4fb7d31b5d"
       ],
       [
+       "e7b78d3dc54f65e1",
+       "01cea76bbb9f88c7"
+      ],
+      [
        "c2b02a917476c5bf",
        "69a91b07bd9fa025"
       ],
       [
+       "1467b1fbbaa56afc",
+       "e175807c1d17c81d"
+      ],
+      [
        "331e75c162caa670",
        "180bc82e4b2fdd24"
+      ],
+      [
+       "65b5aab5af2762c4",
+       "f0fc0fdf5cf5c684"
       ]
      ],
      "pos": [
@@ -14816,11 +16019,23 @@
       ],
       [
        2,
+       0
+      ],
+      [
+       2,
        1
       ],
       [
        0,
        1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
       ]
      ],
      "kinds": [
@@ -14839,9 +16054,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -14861,7 +16100,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "f1d78ad816ed3634",
@@ -14872,12 +16111,24 @@
        "2ccc7a507a5ed6ba"
       ],
       [
+       "bca29d03992d15ef",
+       "f7b87a9649e24554"
+      ],
+      [
        "4bc0d3efb08c3b05",
        "2714795edbe86df9"
       ],
       [
+       "d3a122d6ea66474d",
+       "3201de5939c60b04"
+      ],
+      [
        "da95fe94cfbb9cbf",
        "431243106cf66c2f"
+      ],
+      [
+       "044c8f395e0c27b1",
+       "24e3032ed91f67ae"
       ]
      ],
      "pos": [
@@ -14890,12 +16141,24 @@
        2
       ],
       [
+       1,
+       1
+      ],
+      [
        2,
        1
       ],
       [
        0,
        1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
       ]
      ],
      "kinds": [
@@ -14914,9 +16177,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -14959,13 +16246,27 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Friktion: halt eller strävt?",
-     "type": "G3-583",
+     "title": "Dragkamp: när krafterna är lika stora",
+     "type": "G3-581",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Friktion: halt eller strävt?",
+     "type": "G3-583",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Gungan: hur ofta svänger den?",
+     "type": "G3-582",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Rampen: vad rullar längst?",
      "type": "G3-219",
      "tasks": 2
@@ -14974,7 +16275,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "8fcb954b5eba7de9",
@@ -14985,8 +16286,16 @@
        "c2d09281eadd99db"
       ],
       [
+       "04a2814bead12d89",
+       "8630f00f9d997d06"
+      ],
+      [
        "143f7650725f642a",
        "cf6fa39ba5687eae"
+      ],
+      [
+       "f57d127288c008e4",
+       "82fcbc8d7b04814c"
       ],
       [
        "fc90b7d4d130c7c1",
@@ -15003,8 +16312,16 @@
        0
       ],
       [
+       1,
+       0
+      ],
+      [
        0,
        2
+      ],
+      [
+       0,
+       1
       ],
       [
        2,
@@ -15027,9 +16344,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -15049,7 +16382,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "843081ff2bdd591b",
@@ -15060,8 +16393,16 @@
        "09c2907e0d1d512f"
       ],
       [
+       "21eced7d48d10b35",
+       "c6a3cd2fe85cc9a3"
+      ],
+      [
        "8bdabaa5b440c977",
        "063dd4428ba41c97"
+      ],
+      [
+       "53d6446f609bf845",
+       "f2edc98297643fbd"
       ],
       [
        "619a94e48f1b0b72",
@@ -15076,6 +16417,14 @@
       [
        1,
        2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
       ],
       [
        0,
@@ -15102,9 +16451,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -15125,7 +16490,7 @@
     }
    },
    "writing": {
-    "part": 5,
+    "part": 7,
     "type": "G3-219",
     "level": 2,
     "taskA": "underlag",
@@ -15168,20 +16533,34 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Månens faser",
-     "type": "G2-367",
+     "title": "Midnattssol i Kiruna, korta dagar i Malmö",
+     "type": "G3-026",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Planeterna i solsystemet",
-     "type": "G3-394",
+     "title": "Månens faser",
+     "type": "G2-367",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Vad går runt vad? Modell av solen, jorden och månen",
+     "type": "G3-916",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Planeterna i solsystemet",
+     "type": "G3-394",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Människan i rymden",
      "type": "G3-220",
      "tasks": 2
@@ -15190,15 +16569,23 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "17f85430d41571c3",
        "c23ba11789c0f9af"
       ],
       [
+       "71f18f53a36e7528",
+       "2c26b49d6a61b51d"
+      ],
+      [
        "2be664e41e5ab367",
        "54c2aff2e9358556"
+      ],
+      [
+       "9319e74f5cd08ab3",
+       "113b3c55502fc29b"
       ],
       [
        "60114f0d40bc81bb",
@@ -15215,7 +16602,15 @@
        0
       ],
       [
+       1,
+       0
+      ],
+      [
        2,
+       1
+      ],
+      [
+       0,
        1
       ],
       [
@@ -15243,9 +16638,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -15265,15 +16676,23 @@
      ]
     },
     "B": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "39102944e2354995",
        "206bec1556d2ae4b"
       ],
       [
+       "0da4a0b81aff799c",
+       "710cdf1b44edff51"
+      ],
+      [
        "6e60419ae27f571d",
        "ddfef58eeba501ff"
+      ],
+      [
+       "4d241bf8d566f16d",
+       "cb4cbe9650d33d94"
       ],
       [
        "6dabbd676dad22aa",
@@ -15288,6 +16707,14 @@
       [
        1,
        0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
       ],
       [
        0,
@@ -15318,9 +16745,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -15363,13 +16806,27 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Vi programmerar ett trafikljus",
-     "type": "G3-223",
+     "title": "In, bearbeta, ut: pantautomaten",
+     "type": "G3-209",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Vi programmerar ett trafikljus",
+     "type": "G3-223",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "En sluten krets: när lyser lampan?",
+     "type": "G3-723",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Säker med el och på nätet",
      "type": "G3-724",
      "tasks": 2
@@ -15389,8 +16846,16 @@
        "c6f3488de29dc58a"
       ],
       [
+       "65f23e98ef00504a",
+       "1d387d8602a1158e"
+      ],
+      [
        "801d7bb4379f63ad",
        "5c1a5d1603610be2"
+      ],
+      [
+       "cf43cd19f8817271",
+       "7fcfffa9af232d62"
       ],
       [
        "80a2f7bc40f74159",
@@ -15407,8 +16872,16 @@
        0
       ],
       [
+       2,
+       1
+      ],
+      [
        0,
        1
+      ],
+      [
+       2,
+       0
       ],
       [
        0,
@@ -15431,9 +16904,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -15464,8 +16953,16 @@
        "be47d514331f23f6"
       ],
       [
+       "fa139f13efc90866",
+       "07856bc84d86dc46"
+      ],
+      [
        "bd3e91cbd8624d40",
        "495e6eda3b0d3695"
+      ],
+      [
+       "caa2bebcf7a6ad4e",
+       "b5343c983075f821"
       ],
       [
        "cdac33fba0e42866",
@@ -15482,8 +16979,16 @@
        2
       ],
       [
+       0,
+       0
+      ],
+      [
        2,
        1
+      ],
+      [
+       1,
+       0
       ],
       [
        0,
@@ -15506,9 +17011,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -15551,27 +17072,41 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Livet vid havet",
-     "type": "G3-225",
+     "title": "Gädda, groda, trollslända: andas under vattnet",
+     "type": "G3-412",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
-     "title": "Grodan och fjärilen: två livscykler",
-     "type": "G3-393",
+     "title": "Livet vid havet",
+     "type": "G3-225",
      "tasks": 2
     },
     {
      "part": 5,
      "lesson": 5,
-     "title": "Blommans delar",
-     "type": "G3-392",
+     "title": "Grodan och fjärilen: två livscykler",
+     "type": "G3-393",
      "tasks": 2
     },
     {
      "part": 6,
      "lesson": 6,
+     "title": "Blommans delar",
+     "type": "G3-392",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Carl von Linné gav växter och djur namn",
+     "type": "G3-028",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
      "title": "Håvning vid stranden: en fältstudie",
      "type": "G3-226",
      "tasks": 2
@@ -15580,7 +17115,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "413ce411706a3d92",
@@ -15589,6 +17124,10 @@
       [
        "f2946f0ae3430ea6",
        "add973fda39f14a7"
+      ],
+      [
+       "f16fc1d1b9ba8408",
+       "dee414320961d51e"
       ],
       [
        "ce0af2fbc17052ed",
@@ -15601,6 +17140,10 @@
       [
        "d1dc27398ef7c90f",
        "39636aa192966a23"
+      ],
+      [
+       "eb44a0ca355a430f",
+       "b7eab2500fb6d202"
       ],
       [
        "dd778f178e6e57db",
@@ -15618,11 +17161,19 @@
       ],
       [
        2,
+       0
+      ],
+      [
+       2,
        1
       ],
       [
        0,
        2
+      ],
+      [
+       1,
+       0
       ],
       [
        1,
@@ -15657,9 +17208,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -15687,7 +17254,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "23b6ddc807abdcc5",
@@ -15696,6 +17263,10 @@
       [
        "cc7c06353170a70c",
        "e46149081b9b287c"
+      ],
+      [
+       "d18e0fce56e0da10",
+       "33db8076292c21cc"
       ],
       [
        "4a41500f8cc3bef4",
@@ -15708,6 +17279,10 @@
       [
        "bdb55b2808491128",
        "82bfc215ccc7e7da"
+      ],
+      [
+       "8e24ba8e28378e82",
+       "c75001ca7a6e18e6"
       ],
       [
        "f13cd39222755493",
@@ -15724,12 +17299,20 @@
        0
       ],
       [
+       1,
+       0
+      ],
+      [
        2,
        0
       ],
       [
        1,
        1
+      ],
+      [
+       1,
+       0
       ],
       [
        1,
@@ -15764,9 +17347,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -16726,20 +18325,34 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Klassråd: vi röstar",
-     "type": "K-726",
+     "title": "Regler hemma, i skolan och i badhuset",
+     "type": "G1-653",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
-     "title": "Bli sams igen",
-     "type": "G3-610",
+     "title": "Klassråd: vi röstar",
+     "type": "K-726",
      "tasks": 2
     },
     {
      "part": 5,
      "lesson": 5,
+     "title": "Bli sams igen",
+     "type": "G3-610",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Lek, retas eller mobbning?",
+     "type": "G1-838",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Min kropp är min",
      "type": "G3-728",
      "tasks": 2
@@ -16748,7 +18361,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "cbe7f3b6149bff30",
@@ -16759,12 +18372,20 @@
        "246c6b815687dcb0"
       ],
       [
+       "6d914bf7a348963b",
+       "42967ee3e89b2a22"
+      ],
+      [
        "5488318d5ac49bf8",
        "7e20f742d740d9f6"
       ],
       [
        "e975e1c95d02907e",
        "824007262cbb989c"
+      ],
+      [
+       "0aa0b22a90f3f3e2",
+       "82469d046417b2d0"
       ],
       [
        "312f0de3904def17",
@@ -16785,7 +18406,15 @@
        0
       ],
       [
+       1,
+       0
+      ],
+      [
        2,
+       1
+      ],
+      [
+       0,
        1
       ],
       [
@@ -16813,9 +18442,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -16839,7 +18484,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "0968c2557d34925e",
@@ -16850,12 +18495,20 @@
        "e065c4192e2accb1"
       ],
       [
+       "409b0b3363130ca2",
+       "2854c6e8f15a795c"
+      ],
+      [
        "8916d36803867246",
        "4e90d1be8a14173f"
       ],
       [
        "f34b8bc2862d6aa5",
        "232e2168cf84747c"
+      ],
+      [
+       "866effccf4aa57e7",
+       "c02cf0cc5ff93094"
       ],
       [
        "fab2198cedb8ccc5",
@@ -16873,11 +18526,19 @@
       ],
       [
        1,
+       2
+      ],
+      [
+       1,
        0
       ],
       [
        0,
        0
+      ],
+      [
+       0,
+       1
       ],
       [
        0,
@@ -16904,9 +18565,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -16931,7 +18608,7 @@
     }
    },
    "writing": {
-    "part": 6,
+    "part": 8,
     "type": "G3-610",
     "level": 2,
     "taskA": "gunga",
@@ -16967,29 +18644,43 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Våra familjers högtider",
-     "type": "G1-774",
+     "title": "Årets högtider i rätt ordning",
+     "type": "G1-766",
      "tasks": 2
     },
     {
      "part": 2,
      "lesson": 2,
-     "title": "Jul, id och chanukka",
-     "type": "G3-710",
+     "title": "Våra familjers högtider",
+     "type": "G1-774",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Advent, lucia och jul",
-     "type": "G1-775",
+     "title": "Jul, id och chanukka",
+     "type": "G3-710",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Advent, lucia och jul",
+     "type": "G1-775",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "Julen: berättelsen om Jesus födelse",
      "type": "G1-776",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Så firar två familjer nyår",
+     "type": "G2-910",
      "tasks": 2
     }
    ],
@@ -16998,6 +18689,10 @@
     "A": {
      "pages": 2,
      "cards": [
+      [
+       "ded1ca1527187cd8",
+       "eb06ffb5e0a6e8b8"
+      ],
       [
        "7b2b0aa973429ba1",
        "d7410fde1a619799"
@@ -17013,9 +18708,17 @@
       [
        "e83fdebf77e30237",
        "3b3c464ed6526815"
+      ],
+      [
+       "8aab63aa11c3f807",
+       "f13da51e5de4af44"
       ]
      ],
      "pos": [
+      [
+       2,
+       1
+      ],
       [
        0,
        2
@@ -17027,6 +18730,10 @@
       [
        2,
        1
+      ],
+      [
+       2,
+       0
       ],
       [
        2,
@@ -17049,9 +18756,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -17074,6 +18797,10 @@
      "pages": 2,
      "cards": [
       [
+       "d4dc7198a2b7078e",
+       "d9d5f199cdb977c7"
+      ],
+      [
        "92fa66cb1280e50a",
        "664e7c8a59e143e3"
       ],
@@ -17088,9 +18815,17 @@
       [
        "0c1c7ece1fa587b1",
        "c8d00f10d165fd0b"
+      ],
+      [
+       "a48fe0288d1c1173",
+       "ed1dab8193ab7e10"
       ]
      ],
      "pos": [
+      [
+       0,
+       0
+      ],
       [
        0,
        2
@@ -17106,6 +18841,10 @@
       [
        1,
        0
+      ],
+      [
+       1,
+       1
       ]
      ],
      "kinds": [
@@ -17124,9 +18863,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -17162,20 +18917,34 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Trafikmärken på vägen",
-     "type": "G1-384",
+     "title": "Här är det säkert att gå över",
+     "type": "G1-767",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Min skolväg: en karta i huvudet",
-     "type": "G1-777",
+     "title": "Trafikmärken på vägen",
+     "type": "G1-384",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Min skolväg: en karta i huvudet",
+     "type": "G1-777",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Mitt nödkort: 112 och en vuxens nummer",
+     "type": "G1-950",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
      "title": "Reflexen: syns du i mörkret?",
      "type": "G1-758",
      "tasks": 2
@@ -17184,11 +18953,15 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "ac8fea480442fc20",
        "e17e007db40abbed"
+      ],
+      [
+       "50851de4de735eb6",
+       "c6a2eec784e1dc22"
       ],
       [
        "7dac4429e303efd3",
@@ -17197,6 +18970,9 @@
       [
        "de437fe3c8d0628c",
        "82a8bad4a8607754"
+      ],
+      [
+       "ca14243f5ffcf82f"
       ],
       [
        "fdd06507045be31f",
@@ -17210,11 +18986,18 @@
       ],
       [
        0,
+       1
+      ],
+      [
+       0,
        2
       ],
       [
        0,
        1
+      ],
+      [
+       0
       ],
       [
        2,
@@ -17232,6 +19015,13 @@
       ],
       [
        "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "choose 1"
       ],
       [
@@ -17255,15 +19045,26 @@
       [
        0,
        0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "00525672453045c1",
        "02ae0bb057f78002"
+      ],
+      [
+       "46ae7a8d5a746882",
+       "d417658f4da1f254"
       ],
       [
        "5715eb53807beb2c",
@@ -17272,6 +19073,9 @@
       [
        "14c37f9368d1f6a0",
        "d83d42dff2e9abc6"
+      ],
+      [
+       "551bfcd54ce50515"
       ],
       [
        "9e7df9642bbca1b5",
@@ -17285,11 +19089,18 @@
       ],
       [
        0,
+       2
+      ],
+      [
+       0,
        1
       ],
       [
        0,
        2
+      ],
+      [
+       0
       ],
       [
        2,
@@ -17307,6 +19118,13 @@
       ],
       [
        "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "choose 1"
       ],
       [
@@ -17330,12 +19148,19 @@
       [
        0,
        0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
    },
    "writing": {
-    "part": 5,
+    "part": 7,
     "type": "K-369",
     "level": 2,
     "taskA": "overgang",
@@ -17399,6 +19224,20 @@
     {
      "part": 5,
      "lesson": 5,
+     "title": "Hemma för hundra år sedan",
+     "type": "G1-022",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Sant eller påhittat? En berättelse om förr",
+     "type": "G1-757",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Min tidslinje",
      "type": "G1-756",
      "tasks": 2
@@ -17407,7 +19246,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "7e27e8dabf056bd0",
@@ -17424,6 +19263,14 @@
       [
        "b75f9775d54c1859",
        "0fb7ef058397882a"
+      ],
+      [
+       "14c9d9a4bb88583e",
+       "db2fa0b204e11280"
+      ],
+      [
+       "58e28ea485a8c488",
+       "efd6f43ad3c66567"
       ],
       [
        "16adfca79108b199",
@@ -17450,9 +19297,25 @@
       [
        0,
        1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
       ]
      ],
      "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
       [
        "choose 1",
        "choose 1"
@@ -17494,11 +19357,19 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "68c48719180a92ea",
@@ -17515,6 +19386,14 @@
       [
        "b9fe97e6eebbeaf5",
        "414ccf6fbcd65d44"
+      ],
+      [
+       "feb6145efaa5260c",
+       "1f1a4efe82b69520"
+      ],
+      [
+       "2a4fcc3eac4d6524",
+       "48ceee00888cdb40"
       ],
       [
        "215246001cdaacf8",
@@ -17540,10 +19419,26 @@
       ],
       [
        0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
        1
       ]
      ],
      "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
       [
        "choose 1",
        "choose 1"
@@ -17585,12 +19480,20 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
    },
    "writing": {
-    "part": 6,
+    "part": 8,
     "type": "G1-774",
     "level": 3,
     "taskA": "skola",
@@ -17633,20 +19536,48 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Upptäcktsfärd i närområdet",
-     "type": "G1-778",
+     "title": "Till vänster och till höger: en karta över klassrummet",
+     "type": "G1-852",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Yrken i närområdet",
-     "type": "G2-687",
+     "title": "Upptäcktsfärd i närområdet",
+     "type": "G1-778",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Platser på vår ort och vad man gör där",
+     "type": "G1-959",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Yrken i närområdet",
+     "type": "G2-687",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "En vara eller en tjänst?",
+     "type": "G1-666",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Från vattenpöl till hav",
+     "type": "G1-899",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
      "title": "Vi är rädda om närområdet",
      "type": "G2-695",
      "tasks": 2
@@ -17655,19 +19586,35 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "9fd7aec2e7e5b408",
        "407556e3b14f4c85"
       ],
       [
+       "b49b2b41281b8989",
+       "5f9a5d30a7bfe872"
+      ],
+      [
        "7a0e297af9d3305a",
        "104c72c19125a05a"
       ],
       [
+       "20da35f1ddd4f983",
+       "72ebf64005886fef"
+      ],
+      [
        "c4da4284216397ba",
        "ad1d1a8273aade67"
+      ],
+      [
+       "20cd3fa3e618978a",
+       "b9d4c719e02ee74d"
+      ],
+      [
+       "ede3c1bcf6ddb4ac",
+       "cf9e81ad23ca23db"
       ],
       [
        "ef8b302159fd88fd",
@@ -17681,10 +19628,26 @@
       ],
       [
        2,
+       1
+      ],
+      [
+       2,
        0
       ],
       [
+       2,
+       1
+      ],
+      [
        1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
        0
       ],
       [
@@ -17708,9 +19671,41 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -17730,19 +19725,35 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "a2176c68f0b6b8a2",
        "b85fef2e756534a4"
       ],
       [
+       "fcbecca0c1d894c6",
+       "e8985553483e1f22"
+      ],
+      [
        "556f3997725b0d91",
        "ff4c3fe387820068"
       ],
       [
+       "fbb7fc1e6034b497",
+       "18c307c5ba5942d5"
+      ],
+      [
        "e054ae280187cac8",
        "24eb5aef0b7ecc64"
+      ],
+      [
+       "e13098c6913faa16",
+       "b8ef4715352be496"
+      ],
+      [
+       "6e7c4a24dafeb5cc",
+       "4a715fe8fb65a074"
       ],
       [
        "fb1bea1089c2f892",
@@ -17755,12 +19766,28 @@
        0
       ],
       [
+       0,
+       1
+      ],
+      [
        2,
+       1
+      ],
+      [
+       0,
        1
       ],
       [
        1,
        0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
       ],
       [
        0,
@@ -17783,9 +19810,41 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -17821,33 +19880,51 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Majoriteten bestämmer, och de andra då?",
-     "type": "G2-747",
+     "title": "Min åsikt, din åsikt: vi skriver en klassöverenskommelse",
+     "type": "G2-614",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Barnkonventionen",
-     "type": "K-751",
+     "title": "Majoriteten bestämmer, och de andra då?",
+     "type": "G2-747",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Barnkonventionen",
+     "type": "K-751",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "Alla människors lika värde",
      "type": "G2-748",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Lagar som gäller alla",
+     "type": "G2-615",
      "tasks": 2
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "030aaed49123de75",
        "6ee3cc0a42bb76e1"
+      ],
+      [
+       "e5a6f79de09b5283",
+       "8933b5eac49a6483"
       ],
       [
        "0cc44cbc652b192e",
@@ -17860,6 +19937,10 @@
       [
        "57eb5106f702aec1",
        "1282f9c083709a33"
+      ],
+      [
+       "cae514a7d16d1c00",
+       "1e8b15f43ffc285e"
       ]
      ],
      "pos": [
@@ -17878,6 +19959,14 @@
       [
        1,
        0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
       ]
      ],
      "kinds": [
@@ -17896,9 +19985,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -17918,11 +20023,15 @@
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "233d47fdfc91c50c",
        "e69abd433d7a6993"
+      ],
+      [
+       "5ee92acffb724376",
+       "f9f51cced2373a4a"
       ],
       [
        "3fae29908ec99e86",
@@ -17935,12 +20044,20 @@
       [
        "550489b0ebdfd85a",
        "8b3575dc903a354d"
+      ],
+      [
+       "978ccb203e5e6e06",
+       "949cdeee3854a105"
       ]
      ],
      "pos": [
       [
        0,
        1
+      ],
+      [
+       1,
+       2
       ],
       [
        1,
@@ -17953,6 +20070,10 @@
       [
        1,
        2
+      ],
+      [
+       1,
+       0
       ]
      ],
      "kinds": [
@@ -17971,9 +20092,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -17994,7 +20131,7 @@
     }
    },
    "writing": {
-    "part": 5,
+    "part": 7,
     "type": "G2-747",
     "level": 2,
     "taskA": "bankar",
@@ -18044,13 +20181,34 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Sverige på kartan",
-     "type": "G2-749",
+     "title": "Landskapet som modell i sandlådan",
+     "type": "G2-588",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Sverige på kartan",
+     "type": "G2-749",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Nordens länder: huvudstad, språk och flagga",
+     "type": "G2-028",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Landskapen och landskapsdjuren",
+     "type": "G2-029",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Jordgloben och världskartan",
      "type": "G2-370",
      "tasks": 2
@@ -18059,7 +20217,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "64c29b0e892f60a7",
@@ -18070,8 +20228,20 @@
        "0e55d3f7b8feae15"
       ],
       [
+       "62f9bdfd6858bada",
+       "cf98df83ef4daef9"
+      ],
+      [
        "9b830a0794fc1099",
        "4f8d7e46712c003b"
+      ],
+      [
+       "9dad05bf64f10705",
+       "7cb6baa7edf6269c"
+      ],
+      [
+       "3383ed3d5eb48e36",
+       "86c9dd323844b26f"
       ],
       [
        "c0dbd7c25086e97e",
@@ -18089,6 +20259,18 @@
       ],
       [
        2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
        0
       ],
       [
@@ -18112,9 +20294,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -18134,7 +20340,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "79f69633953a43a6",
@@ -18145,8 +20351,20 @@
        "230f2f3dbb536246"
       ],
       [
+       "18277e421098729b",
+       "91912ed34f349866"
+      ],
+      [
        "70dbe74d9536c341",
        "4c1e6dd6120140ed"
+      ],
+      [
+       "6aa904296852a285",
+       "c6c3224f836f1525"
+      ],
+      [
+       "809789abde255beb",
+       "8701bac04268192c"
       ],
       [
        "4dc4bced323306ba",
@@ -18163,8 +20381,20 @@
        0
       ],
       [
+       0,
+       1
+      ],
+      [
        1,
        1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
       ],
       [
        0,
@@ -18187,9 +20417,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -18225,20 +20479,41 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Islam: moskén, ramadan och id",
-     "type": "G2-751",
+     "title": "Abraham: en berättelse, tre religioner",
+     "type": "G2-030",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Judendomen: synagogan, sabbaten och pesach",
+     "title": "Islam: moskén, ramadan och id",
      "type": "G2-751",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Muhammad och Koranen",
+     "type": "G2-031",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Judendomen: synagogan, sabbaten och pesach",
+     "type": "G2-751",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Den gyllene regeln",
+     "type": "G2-032",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Kyrkan på hemorten förr i tiden",
      "type": "G2-752",
      "tasks": 2
@@ -18247,19 +20522,31 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "89c3a950cd4dc9b9",
        "36b2146b64d6dbd0"
       ],
       [
+       "276a99b36be79031",
+       "fd49045c7c17a404"
+      ],
+      [
        "bae3dcc8f0d71516",
        "72cbd5ba9a43266c"
       ],
       [
+       "f1e7be1b518f42b2",
+       "a268b530d30e5ef9"
+      ],
+      [
        "8a64939e6c16b1a6",
        "aca6848c28f68fdb"
+      ],
+      [
+       "8edf0f2e669f4d0b",
+       "6f0d0362b7329c88"
       ],
       [
        "78ef883effd99a1b",
@@ -18272,12 +20559,24 @@
        1
       ],
       [
+       0,
+       1
+      ],
+      [
        1,
        2
       ],
       [
+       0,
+       1
+      ],
+      [
        1,
        0
+      ],
+      [
+       2,
+       1
       ],
       [
        2,
@@ -18300,9 +20599,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -18322,19 +20645,31 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "eef8a8988183d381",
        "1358052719a1d0ef"
       ],
       [
+       "7584ebf0e9c899dc",
+       "4b069b4f72829a17"
+      ],
+      [
        "e657870eb415db2e",
        "e362d187d46537f1"
       ],
       [
+       "1cd6fda184cde8fe",
+       "7384bba8f6500d1d"
+      ],
+      [
        "605539ff9637cefb",
        "180875e1e07045d3"
+      ],
+      [
+       "e038f4758b67208b",
+       "2f61044889d0cb2c"
       ],
       [
        "b77d8a3457751888",
@@ -18347,12 +20682,24 @@
        2
       ],
       [
+       0,
+       2
+      ],
+      [
        1,
        0
       ],
       [
+       0,
+       2
+      ],
+      [
        1,
        2
+      ],
+      [
+       0,
+       0
       ],
       [
        1,
@@ -18375,9 +20722,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -18398,7 +20769,7 @@
     }
    },
    "writing": {
-    "part": 5,
+    "part": 8,
     "type": "G2-750",
     "level": 2,
     "taskA": "noa",
@@ -18448,13 +20819,41 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Gamla bilder som källa",
-     "type": "G2-625",
+     "title": "Dåtid, nutid och framtid",
+     "type": "G2-911",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Gamla bilder som källa",
+     "type": "G2-625",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Skolan för hundra år sedan",
+     "type": "G2-033",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Teknik förr och nu: prata, resa, leka",
+     "type": "G2-830",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Vi gör en tidslinje: ett liv, år för år",
+     "type": "G2-912",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
      "title": "Släktgåtor och släktforskning",
      "type": "G2-362",
      "tasks": 2
@@ -18463,7 +20862,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "46515b37d85b0e8e",
@@ -18474,8 +20873,24 @@
        "328a79609408888e"
       ],
       [
+       "cb518aa2c8a08699",
+       "bfa4038b1cebcc53"
+      ],
+      [
        "69f8c939e298ac08",
        "117fdbeb02a1269f"
+      ],
+      [
+       "3370419479a99667",
+       "e83fa5675e73dce5"
+      ],
+      [
+       "040806e07879b306",
+       "69a069c157b5baea"
+      ],
+      [
+       "750a7313d528437c",
+       "69496f3eff1ae437"
       ],
       [
        "f498cbb0039db23b",
@@ -18492,7 +20907,23 @@
        1
       ],
       [
+       0,
+       1
+      ],
+      [
        1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
        0
       ],
       [
@@ -18516,9 +20947,41 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -18538,7 +21001,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "66f5b6e22b17caf6",
@@ -18549,8 +21012,24 @@
        "67aa930b4b7df595"
       ],
       [
+       "fce724e888c3a1aa",
+       "7a7093572df75ad4"
+      ],
+      [
        "c3be62ea0bee0644",
        "1f45741c2a4b4274"
+      ],
+      [
+       "14dc068c9bb98635",
+       "e76ed7aaf7f0fa1e"
+      ],
+      [
+       "42b8fa98d005ad9d",
+       "9cc85b4bdfefb9a6"
+      ],
+      [
+       "8759ebc5c786c3d1",
+       "5e341cf8f722f383"
       ],
       [
        "c960bab5ade846a0",
@@ -18567,8 +21046,24 @@
        1
       ],
       [
+       0,
+       1
+      ],
+      [
        1,
        2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
       ],
       [
        1,
@@ -18591,9 +21086,41 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -18629,33 +21156,65 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Vad kostar det?",
-     "type": "G1-670",
+     "title": "Veckopengen: räcker pengarna?",
+     "type": "G2-676",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Arbete och lön",
-     "type": "G1-667",
+     "title": "Vad kostar det?",
+     "type": "G1-670",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Arbete och lön",
+     "type": "G1-667",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
      "title": "Spara till något",
      "type": "G1-668",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Göra, sälja och köpa",
+     "type": "G2-835",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Reklamdetektiven",
+     "type": "G2-677",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "Loppis i klassen",
+     "type": "G2-906",
      "tasks": 2
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "94775126d9f1ea82",
        "7ae4aa07cd88e011"
+      ],
+      [
+       "73d62836c7f72dba",
+       "c9849c55796d3677"
       ],
       [
        "b3efcbe5b0421c40",
@@ -18668,6 +21227,18 @@
       [
        "00c0b12897e7872a",
        "b48a84a1a46d9a56"
+      ],
+      [
+       "bc16915ab1b4c2b4",
+       "67788876619c8e4e"
+      ],
+      [
+       "99d2a435ec21e67e",
+       "a321cd4054e5a901"
+      ],
+      [
+       "3517f34fa6142088",
+       "b088fe202ac92b5e"
       ]
      ],
      "pos": [
@@ -18676,8 +21247,24 @@
        0
       ],
       [
+       0,
+       1
+      ],
+      [
        2,
        0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
       ],
       [
        1,
@@ -18704,9 +21291,41 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -18726,11 +21345,15 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "50288d7cb223fe2a",
        "c0757145869cbd49"
+      ],
+      [
+       "fa38b7eaf4b05419",
+       "052129014cfe3627"
       ],
       [
        "0627ffee5f1859e4",
@@ -18743,6 +21366,18 @@
       [
        "3b82a992a2d93b61",
        "85a835b55c70facd"
+      ],
+      [
+       "00e0c3bc995db908",
+       "11e70fea56ca4664"
+      ],
+      [
+       "dee2dc4b56b8bb31",
+       "c41d4dab2d677773"
+      ],
+      [
+       "69fcad9f30d5a219",
+       "a8a19a49a8b324f6"
       ]
      ],
      "pos": [
@@ -18751,8 +21386,24 @@
        1
       ],
       [
+       0,
+       1
+      ],
+      [
        1,
        1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
       ],
       [
        1,
@@ -18779,9 +21430,41 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -18823,20 +21506,29 @@
     },
     {
      "part": 3,
-     "lesson": 3,
+     "lesson": 4,
      "title": "Spår av istiden",
      "type": "G2-755",
      "tasks": 2
     },
     {
      "part": 4,
-     "lesson": 4,
+     "lesson": 5,
+     "title": "Landet som reser sig: båtringar mitt i skogen",
+     "type": "G2-035",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
      "title": "Varifrån kommer maten?",
      "type": "G3-718",
      "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    3
+   ],
    "forms": {
     "A": {
      "pages": 2,
@@ -18854,6 +21546,10 @@
        "fec1d7ea6afb1aa0"
       ],
       [
+       "a8e2216ba0f5cf25",
+       "d106f3c0ff5eedcc"
+      ],
+      [
        "50c766dd77957175",
        "b86c282b8be46d6d"
       ]
@@ -18865,6 +21561,10 @@
       ],
       [
        2,
+       0
+      ],
+      [
+       1,
        0
       ],
       [
@@ -18892,9 +21592,17 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -18929,6 +21637,10 @@
        "df16c1680b3df546"
       ],
       [
+       "470bdc51b141b0bf",
+       "73f1e4fc405b3b9b"
+      ],
+      [
        "edf16651677c7b24",
        "6acfa34af161daef"
       ]
@@ -18945,6 +21657,10 @@
       [
        2,
        2
+      ],
+      [
+       2,
+       0
       ],
       [
        0,
@@ -18967,9 +21683,17 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -18998,27 +21722,48 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "De första människorna",
-     "type": "G3-230",
+     "title": "Källor: spår, ting och berättelser från förr",
+     "type": "G3-735",
      "tasks": 2
     },
     {
      "part": 2,
      "lesson": 2,
-     "title": "Istiden tar slut och Norden befolkas",
-     "type": "G3-231",
+     "title": "De första människorna",
+     "type": "G3-230",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Från jägare till bönder",
-     "type": "G3-734",
+     "title": "Istiden tar slut och Norden befolkas",
+     "type": "G3-231",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Från jägare till bönder",
+     "type": "G3-734",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Dösar och gånggrifter: stora stenar som minns",
+     "type": "G3-032",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "År, årtionde, århundrade",
+     "type": "G3-733",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Tidslinjen: hundratals och tusentals år",
      "type": "G3-232",
      "tasks": 2
@@ -19027,8 +21772,12 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
+      [
+       "a4af55216153da02",
+       "8d1bed79d822865b"
+      ],
       [
        "fe9cb3f0785d56f6",
        "6403652e920b1dbd"
@@ -19042,11 +21791,23 @@
        "fa429dc0532434a1"
       ],
       [
+       "3d57fb12a6aef6b0",
+       "a3733f6a1ac17ed4"
+      ],
+      [
+       "99998a92a862fd0a",
+       "dd07e1283278fbb7"
+      ],
+      [
        "038def881f4ec81b",
        "0d36706e421b998d"
       ]
      ],
      "pos": [
+      [
+       1,
+       0
+      ],
       [
        1,
        0
@@ -19058,6 +21819,14 @@
       [
        1,
        2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
       ],
       [
        1,
@@ -19080,9 +21849,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -19102,8 +21895,12 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
+      [
+       "ace9e2cc06f66b85",
+       "b314e2ddae63158b"
+      ],
       [
        "c8398eada90659bc",
        "178becde0ec976fe"
@@ -19117,11 +21914,23 @@
        "f93648eb65fe166f"
       ],
       [
+       "1e67b301ada32c93",
+       "02086a140f1b0b8f"
+      ],
+      [
+       "639fb026d9c470f4",
+       "8b2b472b93059d51"
+      ],
+      [
        "f47f59a60d69e818",
        "2f2ac9932cf7d9bb"
       ]
      ],
      "pos": [
+      [
+       1,
+       2
+      ],
       [
        1,
        0
@@ -19133,6 +21942,14 @@
       [
        1,
        0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
       ],
       [
        1,
@@ -19155,9 +21972,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -19207,13 +22048,34 @@
     {
      "part": 4,
      "lesson": 4,
-     "title": "Nordisk och grekisk mytologi",
-     "type": "G3-236",
+     "title": "Så skapades världen: nordisk och grekisk myt",
+     "type": "G3-033",
      "tasks": 2
     },
     {
      "part": 5,
      "lesson": 5,
+     "title": "När Tor blev av med sin hammare",
+     "type": "G3-034",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Nordisk och grekisk mytologi",
+     "type": "G3-236",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Ikaros flyger för nära solen",
+     "type": "G3-035",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
      "title": "Samiska berättelser och samisk religion",
      "type": "G3-237",
      "tasks": 2
@@ -19222,7 +22084,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "41d346dabc2a9e2d",
@@ -19237,8 +22099,20 @@
        "493a1e4b22c51c7c"
       ],
       [
+       "cf5db53535c90bfd",
+       "0146bf86fb5c7aed"
+      ],
+      [
+       "bb1e3cf8f6ac7dda",
+       "fd38253738fc2381"
+      ],
+      [
        "fabb1a09487b81a6",
        "8b3d3289ebace6a5"
+      ],
+      [
+       "66f96a2199847e52",
+       "fdd16c1bf8659510"
       ],
       [
        "b98e95d36376f03f",
@@ -19261,6 +22135,18 @@
       [
        1,
        0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
       ],
       [
        0,
@@ -19287,9 +22173,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -19313,7 +22223,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "9c244a174f9bb12d",
@@ -19328,8 +22238,20 @@
        "a9985d49f109d014"
       ],
       [
+       "c69766b5f7eb865a",
+       "cd184b7b6250ca49"
+      ],
+      [
+       "1368a1ae0a479193",
+       "b5a6a021cc4f1eb4"
+      ],
+      [
        "51a1555da4d5cc92",
        "1eb01908e4e1ebbf"
+      ],
+      [
+       "cc2dc3173239eaa8",
+       "cdf1d3435629020c"
       ],
       [
        "64fcc6a1b694937f",
@@ -19351,7 +22273,19 @@
       ],
       [
        1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
        0
+      ],
+      [
+       0,
+       2
       ],
       [
        0,
@@ -19378,9 +22312,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -19405,7 +22363,7 @@
     }
    },
    "writing": {
-    "part": 6,
+    "part": 9,
     "type": "G3-235",
     "level": 2,
     "taskA": "fynd",
@@ -19462,13 +22420,34 @@
     {
      "part": 4,
      "lesson": 4,
-     "title": "Trygg på nätet",
-     "type": "G3-882",
+     "title": "Cykla: skyltar och regler",
+     "type": "G3-214",
      "tasks": 2
     },
     {
      "part": 5,
      "lesson": 5,
+     "title": "Döda vinkeln: tänk före i trafiken",
+     "type": "G3-732",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Mobbning och nätmobbning: vad gör vi?",
+     "type": "G3-969",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Trygg på nätet",
+     "type": "G3-882",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
      "title": "Kan man lita på det?",
      "type": "G3-468",
      "tasks": 2
@@ -19477,7 +22456,7 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "2295b271808542aa",
@@ -19490,6 +22469,18 @@
       [
        "cd6b80863a5bfb03",
        "1932686b4c19249b"
+      ],
+      [
+       "9c9c7c302819d0f8",
+       "47a76437ec84c0d7"
+      ],
+      [
+       "db034e6778125e18",
+       "17fd44df91a5b9a8"
+      ],
+      [
+       "4145357703034246",
+       "2d277b0a683fc491"
       ],
       [
        "58c856711c24dc6a",
@@ -19514,6 +22505,18 @@
        1
       ],
       [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
        2,
        0
       ],
@@ -19523,6 +22526,18 @@
       ]
      ],
      "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
       [
        "choose 1",
        "choose 1"
@@ -19564,11 +22579,23 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "368a1ab3ae0ac4d9",
@@ -19581,6 +22608,18 @@
       [
        "f9378f058d6f1ec4",
        "a9859e7b317adfea"
+      ],
+      [
+       "8d0ac7fe338e90e3",
+       "a4157166c12fabf9"
+      ],
+      [
+       "45a56d9269d77d29",
+       "cd1c46d741242625"
+      ],
+      [
+       "2bf3959d4db16b74",
+       "8821de6989876e27"
       ],
       [
        "6a7c26457c29ced4",
@@ -19605,6 +22644,18 @@
        2
       ],
       [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
        1,
        0
       ],
@@ -19614,6 +22665,18 @@
       ]
      ],
      "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
       [
        "choose 1",
        "choose 1"
@@ -19655,12 +22718,24 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
    },
    "writing": {
-    "part": 6,
+    "part": 9,
     "type": "G2-686",
     "level": 2,
     "taskA": "planen",
@@ -19703,20 +22778,48 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Människor flyttar",
-     "type": "G3-239",
+     "title": "Skala: från modell till karta",
+     "type": "G3-729",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Var bor människorna?",
-     "type": "G3-240",
+     "title": "Varmt, kallt, torrt, blött: klimat i världen",
+     "type": "G3-865",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Människor flyttar",
+     "type": "G3-239",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "När svenskarna flyttade till Amerika",
+     "type": "G3-041",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Fjäll, skog, slätt och kust: Sveriges natur",
+     "type": "G3-042",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Var bor människorna?",
+     "type": "G3-240",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
      "title": "Nyheter för barn",
      "type": "G3-241",
      "tasks": 2
@@ -19725,15 +22828,31 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "c525a1d3a0819347",
        "26f850c97f64548c"
       ],
       [
+       "0cceea106705477f",
+       "ee9e3a37cb74f271"
+      ],
+      [
+       "995a5b7d155bbc01",
+       "ef12253f24c82643"
+      ],
+      [
        "16bddd2a7783fba7",
        "42a9f528b8641588"
+      ],
+      [
+       "63d4e875cae359b1",
+       "9db0143bbc33e666"
+      ],
+      [
+       "d6efc6e82df0520a",
+       "d2b16a8a68026a79"
       ],
       [
        "9e67220b1c832876",
@@ -19755,6 +22874,22 @@
       ],
       [
        0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
        2
       ],
       [
@@ -19778,9 +22913,41 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -19800,15 +22967,31 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "8385c50c99074724",
        "67f5371c7906c7b5"
       ],
       [
+       "2af2cf0b0fe55ebe",
+       "82af4bd0f6a1d1f5"
+      ],
+      [
+       "7b0d80c70736ed73",
+       "a47d4771efda3b5e"
+      ],
+      [
        "eefa59d844e4b97b",
        "21d6b22206ace5fb"
+      ],
+      [
+       "8ac19c9318c9c2e7",
+       "995eb15498496d44"
+      ],
+      [
+       "97a64a6ca8f6a925",
+       "7b3ac421e0baa1cf"
       ],
       [
        "e478238a8f829114",
@@ -19826,6 +23009,22 @@
       ],
       [
        1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -19853,9 +23052,41 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -19891,20 +23122,41 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Maten vi äter och matsvinnet",
-     "type": "G3-227",
+     "title": "Cykel, buss, tåg eller bil: jämför resan",
+     "type": "G3-430",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Cykla säkert",
-     "type": "G3-731",
+     "title": "Maten vi äter och matsvinnet",
+     "type": "G3-227",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "T-shirtens resa: vad kostar den jorden?",
+     "type": "G3-202",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Närodlat eller långväga?",
+     "type": "G3-431",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Cykla säkert",
+     "type": "G3-731",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Vi gör en miljöplan för klassen",
      "type": "G3-228",
      "tasks": 2
@@ -19913,15 +23165,27 @@
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "800c483800e83561",
        "5e6db4d9e40ef9b6"
       ],
       [
+       "10a1535b21fa4d5d",
+       "3d1911033ce06daa"
+      ],
+      [
        "6bb39984d4638f10",
        "10ade69930e5de58"
+      ],
+      [
+       "ac2c7b503ee61299",
+       "4d71feab60082f4f"
+      ],
+      [
+       "4d2a2833729f966c",
+       "a119c488b7cf53d6"
       ],
       [
        "0909a4d0c194ad6a",
@@ -19940,6 +23204,18 @@
       [
        1,
        0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
       ],
       [
        1,
@@ -19966,9 +23242,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -19988,15 +23288,27 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "bfc7be5e3ee08583",
        "d9e92484f69bbd5b"
       ],
       [
+       "abded0ff4ea34dac",
+       "ecf644737bcef62c"
+      ],
+      [
        "26d59ea6c6a9f475",
        "1b5aa58638095574"
+      ],
+      [
+       "a1e1db4c5f386a80",
+       "285c1405c9677051"
+      ],
+      [
+       "7b18130047374055",
+       "b286558e16b316d8"
       ],
       [
        "7254d3ff47d52d8d",
@@ -20014,7 +23326,19 @@
       ],
       [
        1,
+       0
+      ],
+      [
+       1,
        2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
       ],
       [
        1,
@@ -20041,9 +23365,33 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -24716,6 +28064,3919 @@
        0,
        0
       ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-1-no-ljus-skugga-och-himmel",
+   "slug": "ljus-skugga-och-himmel-ak-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Titthålet: kan man se i mörker?",
+     "type": "G1-629",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Himlen på dagen och på natten",
+     "type": "G1-636",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Hur lång är dagen?",
+     "type": "G1-637",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Min dagbok om månen",
+     "type": "G1-635",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Solen, jorden och månen",
+     "type": "G1-378",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Månen växer och avtar",
+     "type": "G1-391",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c082130347ad30e1",
+       "2ad356a5cc82b929"
+      ],
+      [
+       "00ed1a58e5aea941",
+       "e3affada88066f45"
+      ],
+      [
+       "088c4c3638b9675c",
+       "5955fd9e0c52b56f"
+      ],
+      [
+       "d45297ed0a77119d",
+       "3572705bd4376476"
+      ],
+      [
+       "439a9a2c4ad9d23d",
+       "20b0dce3b9c132f3"
+      ],
+      [
+       "ecb8e89fed676f4e",
+       "0d2acff48b8b1cbf"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5eb02afa013f5969",
+       "29b2b20fb2742802"
+      ],
+      [
+       "2944df9d06b38331",
+       "331e5d2ac4d0a1fd"
+      ],
+      [
+       "954396f1911c4875",
+       "053dcb1ebf52327b"
+      ],
+      [
+       "40c7de7a04a17e60",
+       "36ca4e9b7d3fb010"
+      ],
+      [
+       "9b79e4e283d1aaf4",
+       "d6aa60738fc673d1"
+      ],
+      [
+       "cd03f8b3e4a769a3",
+       "1d56d4d83ae4729b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-1-no-djuren-hos-oss",
+   "slug": "husdjur-och-djur-pa-garden-ak-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vad visar hunden och katten?",
+     "type": "G1-768",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Så sköter vi ett husdjur",
+     "type": "G1-761",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Tupp, höna och kyckling: djurfamiljer på gården",
+     "type": "G1-014",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Vad får vi från djuren?",
+     "type": "G1-751",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Hur tar djuren hand om sina ungar?",
+     "type": "G1-638",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "98f803e6c4e20c26",
+       "c61adad5939de664"
+      ],
+      [
+       "cc0c850439cedfb7",
+       "cf8229c98f5ceacc"
+      ],
+      [
+       "86e43eec612405b7",
+       "d3b32860bc13eda2"
+      ],
+      [
+       "43f995f104e09b94",
+       "672c65ca279287cd"
+      ],
+      [
+       "3222ab72ad8199ee",
+       "60b1c6ff4991266e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e48830c0cab6a46b",
+       "b34d0b95d7946999"
+      ],
+      [
+       "1e6e9d411b7f27b0",
+       "a521d7e776b448f0"
+      ],
+      [
+       "23891fc54e1ae30a",
+       "629c746e526a426c"
+      ],
+      [
+       "7f97de30b0bc0940",
+       "8a86298948817ba9"
+      ],
+      [
+       "4d02c260781c9282",
+       "de47536f2d2b4467"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-1-no-rorelse-lek-och-friluftsliv",
+   "slug": "rorelse-lek-och-friluftsliv-ak-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Trygg i idrottssalen: jag tänker på mig och andra",
+     "type": "G1-017",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Packa för utflykten: kläder efter väder",
+     "type": "G1-018",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Fästingkoll efter skogsturen",
+     "type": "G3-872",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Isen på sjön: en vuxen kollar alltid först",
+     "type": "G1-019",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b83c0b7df009bc1b",
+       "b36b3db2fbd8c7d2"
+      ],
+      [
+       "30b56c1f9a2221ad",
+       "1f4eef27ed094972"
+      ],
+      [
+       "a94d46472bda17b7",
+       "a1ec8330f14e4053"
+      ],
+      [
+       "048af633ebf3ef3e",
+       "5a3c85dd29c4966d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5c156636138b40f4",
+       "999589a9fb390e72"
+      ],
+      [
+       "8817bd967fc09361",
+       "701c79d5f99b87ff"
+      ],
+      [
+       "ab082f70fd26c352",
+       "f095580cc0995602"
+      ],
+      [
+       "612ebf0d5c8d167a",
+       "681d3e98b0a36b83"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-2-no-kroppen-inuti-och-halsan",
+   "slug": "kroppen-och-halsan-ak-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hjärna, hjärta, lungor och mage: var sitter de?",
+     "type": "G2-018",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Bakterier, virus och vaccin",
+     "type": "G2-800",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Var rädd om dina sinnen",
+     "type": "G2-884",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Därför sover vi: min sömn i en vecka",
+     "type": "G2-019",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Må bra på tre sätt: kroppen, tankarna, kompisarna",
+     "type": "G2-605",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Vad ger maten oss?",
+     "type": "G2-803",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Vilken del av växten äter vi?",
+     "type": "G2-363",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "ab7b5dbd25e13cef",
+       "13a73671f637a425"
+      ],
+      [
+       "cadf60375e2d5550",
+       "48d34ebe48d82f68"
+      ],
+      [
+       "1cbd06582b490344",
+       "888f9533352a42e5"
+      ],
+      [
+       "e0f5687c089756a9",
+       "a1becb03687626db"
+      ],
+      [
+       "27bb4aabb921f66a",
+       "0f6e5a2111b7f37c"
+      ],
+      [
+       "83765e334c4c673f",
+       "b38a63630f922cef"
+      ],
+      [
+       "e6a6516e252fb740",
+       "2657214e67eaeef7"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "8b7c28ac523e63d2",
+       "662dd9f7edf0953c"
+      ],
+      [
+       "499ee7d14939e720",
+       "d874c3d526720fdd"
+      ],
+      [
+       "518ca7dd051465ba",
+       "abab8fbedf46ec0e"
+      ],
+      [
+       "e5bdd2b874180bfa",
+       "c26a0907c0edda91"
+      ],
+      [
+       "6da721ebde890553",
+       "3d6ee726714afdf3"
+      ],
+      [
+       "997ea84ccad07a9d",
+       "96d2b23665bc0dac"
+      ],
+      [
+       "a804412af8281255",
+       "b25371a030e56df3"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-2-no-material-och-konstruktion",
+   "slug": "material-och-konstruktion-ak-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vi beskriver material",
+     "type": "G2-584",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vilket tyg håller dig torr?",
+     "type": "G2-585",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Hammare, såg och kniv: så använder vi verktyg",
+     "type": "G2-699",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Limma, sy, spika, knyta: så sätter vi ihop material",
+     "type": "G2-022",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Ta isär och bygg nytt",
+     "type": "G2-586",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Lerbåten: formen avgör",
+     "type": "G2-382",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b00c82c85c2150db",
+       "a9a0a283b236c745"
+      ],
+      [
+       "03397a5138d653ba",
+       "75e92627c5a7c6ed"
+      ],
+      [
+       "4e5e5d6f574eb908",
+       "bdd2d96d2d23d3f6"
+      ],
+      [
+       "57d71d16b443e4f9",
+       "e567143b8b7f9b2e"
+      ],
+      [
+       "8309b75e3a434353",
+       "d9534201a83b294e"
+      ],
+      [
+       "278629eae25d278c",
+       "fd34ead7af5bbc57"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c5f1a538021f1de8",
+       "20015a8c79bea60f"
+      ],
+      [
+       "e47dd2ecbc9354a7",
+       "e47d4a56680ec999"
+      ],
+      [
+       "63e21768116026de",
+       "4d75661ff796987b"
+      ],
+      [
+       "096ca78f97e5982b",
+       "d66ba5fe95ba02e7"
+      ],
+      [
+       "925eb48b6ff87269",
+       "5a2034abc0af9d6a"
+      ],
+      [
+       "228f3709eb16f9d8",
+       "b7267239e76f433a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-2-no-lek-vatten-och-karta",
+   "slug": "lek-vattenvana-och-karta-ak-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Lekbanken: beskriv en rastlek så att andra kan leka den",
+     "type": "G2-024",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vattenvana: doppa, flyta, glida, simma",
+     "type": "G2-025",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Banan med kickbike: hjälm, bromsa, sväng",
+     "type": "G2-681",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Orientering: hitta vägen med karta",
+     "type": "G2-833",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b3b4cd3367343644",
+       "82b5bfd1d6fdc19e"
+      ],
+      [
+       "fdd10dc08074f814",
+       "d077327ed54417c1"
+      ],
+      [
+       "de3d2df20d4886e1",
+       "ea217be293e160dc"
+      ],
+      [
+       "89f03dc11ea8203b",
+       "e958a5b53b632053"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5c7657e03cbf758e",
+       "b50d36792b08a6ab"
+      ],
+      [
+       "9576b27509e5db5d",
+       "26ca5c2137f3e09f"
+      ],
+      [
+       "8ed8d58d8c0b031d",
+       "dffdc688cc23c933"
+      ],
+      [
+       "2babb5ed9fbcc8f1",
+       "b1e897e56d936cd5"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-3-no-djur-i-sverige",
+   "slug": "djur-i-sverige-ak-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "De fem stora: björn, varg, lodjur, järv och kungsörn",
+     "type": "G3-021",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Näringsväven i skogen",
+     "type": "G3-713",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kamouflage: gömma sig och överleva",
+     "type": "G3-598",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Flytta, sova, vara vaken: tre sätt att klara vintern",
+     "type": "G3-924",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Havsörnen och uttern kom tillbaka",
+     "type": "G3-022",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Varg och hund: släkt men olika",
+     "type": "G3-928",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "6797711180bf0778",
+       "db89bb0beaa8e692"
+      ],
+      [
+       "e9468f0d78b2d241",
+       "08c0404184c52e40"
+      ],
+      [
+       "4153bb83a94f0dbc",
+       "cad84fb433ed4b7d"
+      ],
+      [
+       "0ea4a0fb6f1db4af",
+       "4be5cedd9ed63b4b"
+      ],
+      [
+       "19f1da07e3c68054",
+       "399d2f74ce70eed2"
+      ],
+      [
+       "bf86368db9aefe18",
+       "6beeb8557aa120d6"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "32e8799cf2250b55",
+       "552e808efdd857a2"
+      ],
+      [
+       "470f1b818d72cb00",
+       "a1d63dfdc49043c7"
+      ],
+      [
+       "80d0f48525ceaa88",
+       "ccbb6587968de00f"
+      ],
+      [
+       "deadeb0b71e1a7f9",
+       "c5a1c12d8dba038d"
+      ],
+      [
+       "6b682cb7932ca3ae",
+       "fb5afb95a2cef5fd"
+      ],
+      [
+       "73b03805e787da33",
+       "3c1256a8e52a5a26"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-3-no-amnen-och-blandningar",
+   "slug": "amnen-och-blandningar-ak-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Fast, flytande eller gas?",
+     "type": "G3-919",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Bubblor eller lager? Vi blandar fyra ämnen",
+     "type": "G3-024",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Dela upp blandningen: gem, sand och salt",
+     "type": "G3-025",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Min labbrapport: fråga, gissa, pröva, berätta",
+     "type": "G3-400",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Vad får inte hamna i avloppet?",
+     "type": "G3-886",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a5133c3c9d8eb3ec",
+       "563fd8d7bcf4aac5"
+      ],
+      [
+       "51013890033a8346",
+       "d8be207673240db1"
+      ],
+      [
+       "31f54bc7fc30e696",
+       "96287536aa028986"
+      ],
+      [
+       "471264a8d8b19b11",
+       "b0d2e2b93d4fbcaa"
+      ],
+      [
+       "78e5897f640add19",
+       "cb878dae9b80fe09"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "fac8601e3a8c6e96",
+       "8cf1c3bb1fe60b3f"
+      ],
+      [
+       "6f3d30ad6277263d",
+       "69bb6d667b8e14ef"
+      ],
+      [
+       "d6fe9f805ee79719",
+       "f819c07791202862"
+      ],
+      [
+       "99daa17295d2ef93",
+       "541011040db952b7"
+      ],
+      [
+       "f7fd6c5b9277003a",
+       "673ea803c15dc459"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-3-no-vi-konstruerar",
+   "slug": "vi-konstruerar-broar-ak-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Balkbro, bågbro, fackverksbro, hängbro",
+     "type": "G3-420",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Papper blir starkt: vik, rulla, vecka",
+     "type": "G3-421",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Ringklocka och ficklampa: så fungerar de",
+     "type": "G3-428",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Från tvättbräda till tvättmaskin",
+     "type": "G3-426",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "En bättre skolväska",
+     "type": "G3-027",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "20960429b4399092",
+       "8c7db0190b837dc0"
+      ],
+      [
+       "a2a72b2a9812229f",
+       "f34647b0b1b01794"
+      ],
+      [
+       "17bdf350647a377c",
+       "b066d6373773061f"
+      ],
+      [
+       "103dad63cd68a219",
+       "62faaa6b1fa1e1ce"
+      ],
+      [
+       "3de807a74c4b3556",
+       "3c956a4cdb43ac66"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c2580508fd6e1e76",
+       "29c081aeee6a1739"
+      ],
+      [
+       "feeb59dbd52a331f",
+       "06efb65a93e829db"
+      ],
+      [
+       "93ee40d560ddd56a",
+       "85aa159684e12913"
+      ],
+      [
+       "16c16eb0ed50566f",
+       "b5d2cefc67ad15f5"
+      ],
+      [
+       "e8688f3440e54bdd",
+       "cce8a63c99bc8eb4"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-3-no-friluftsliv-och-karta",
+   "slug": "friluftsliv-och-orientering-ak-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kompassen och solen: var är norr?",
+     "type": "G3-432",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Orientering på skolgården: passa kartan",
+     "type": "G3-029",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Vilken karta hjälper mig?",
+     "type": "G3-888",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Vi planerar friluftsdagen",
+     "type": "G3-030",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Röra på sig nära hemma: vad finns här?",
+     "type": "G3-200",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Hjälp vid vattnet: förläng armen",
+     "type": "G3-031",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7811da9aba86a4cf",
+       "fb2e02ecd5aa9e23"
+      ],
+      [
+       "e6cf430c1b21aee7",
+       "e57b130add451972"
+      ],
+      [
+       "4772cdab5b3c3132",
+       "4810ae6188044deb"
+      ],
+      [
+       "23a86cbc81836c53",
+       "af748f132017862f"
+      ],
+      [
+       "7821045f76bc36f5",
+       "09f0be093ea8cd66"
+      ],
+      [
+       "24340b92695801f8",
+       "5f571f0524ca5c6f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "85f5d4fdb8fbb8c9",
+       "55701e9f51963cd2"
+      ],
+      [
+       "f94df16653365739",
+       "60c788dbacd3761d"
+      ],
+      [
+       "e9905f337d948970",
+       "1a788f169771ebcd"
+      ],
+      [
+       "226c23075cf68e5f",
+       "26b649fb1ceb92ed"
+      ],
+      [
+       "6a9ff123ba45c1c0",
+       "cfa9ddfe77ccb715"
+      ],
+      [
+       "edfa7d521875765d",
+       "ae9244be9f5bf095"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-1-so-kanslor-kropp-och-skarm",
+   "slug": "kanslor-kropp-och-skarm-ak-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Vem får? Alla får! Flickor och pojkar",
+     "type": "G1-021",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Min kropp: orden för kroppens delar",
+     "type": "G1-953",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Bok, ljudbok och skärm: min dag med medier",
+     "type": "G1-958",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Något konstigt på nätet: så får jag hjälp",
+     "type": "G1-896",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "1b8be5306d9bff20",
+       "f7f5371099059482"
+      ],
+      [
+       "1bdbc9f23006c497",
+       "cf83238ab454fc22"
+      ],
+      [
+       "902867b4aaa95f40",
+       "b41b8d4bcade2b14"
+      ],
+      [
+       "11cf897093a7a539",
+       "cb0d236bbda2e296"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f4679748570e936e",
+       "00dcb969baa06564"
+      ],
+      [
+       "93f0c08bcc52218e",
+       "ed0c5ef80b338ef2"
+      ],
+      [
+       "17359127d9d46e82",
+       "b2be0a3a5fb79040"
+      ],
+      [
+       "30d7a3abc9381eb6",
+       "89fba03c3df71db7"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-1-so-varens-hogtider",
+   "slug": "varens-hogtider-ak-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ramadan och id al-fitr",
+     "type": "G1-023",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Påsk: berättelsen om Jesus och seder i Sverige",
+     "type": "G1-024",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Mose och pesach",
+     "type": "G1-025",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Valborg, första maj, nationaldagen och midsommar",
+     "type": "G1-026",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e2302592ce322892",
+       "248808a9ce45dc9f"
+      ],
+      [
+       "a5e2d5791688cf18",
+       "9f4563ed18467829"
+      ],
+      [
+       "b9928a05d9125c89",
+       "98ed26552769f955"
+      ],
+      [
+       "6943c94430f0a647",
+       "769161fea5be7308"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "71b112be2b2911e5",
+       "8290b27352a10edb"
+      ],
+      [
+       "3bd2dfb9f5b9f9cc",
+       "9130cab14598bc38"
+      ],
+      [
+       "aeec913561b09fa9",
+       "cef78c9dd5dbc18d"
+      ],
+      [
+       "4e85b35b9938ea7c",
+       "dbd2795281b35487"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-1-so-sverige-och-vara-platser",
+   "slug": "sverige-och-vara-platser-ak-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sverige på kartan: långt och smalt",
+     "type": "G1-027",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Flaggan, kungen och tre kronor",
+     "type": "G1-028",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Fjäll, sjö, skog och storm: ord för landskap och väder",
+     "type": "G1-854",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "53591835c1b88599",
+       "057a6c5f6d355b64"
+      ],
+      [
+       "eb428326f8ec8b17",
+       "06e174c0c5b125df"
+      ],
+      [
+       "e245ffd2d469fe2c",
+       "9c3cf733ccc3c505"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "bc6e71a565668b1e",
+       "755aa186ba5b429c"
+      ],
+      [
+       "beb8ec8a285c62d3",
+       "55ba6ec06f967eb9"
+      ],
+      [
+       "4a8e148b7cfba95b",
+       "a2d45342e8e68e24"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-2-so-vanner-kanslor-och-natet",
+   "slug": "vanner-kanslor-och-natet-ak-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "En bra vän, och hur man lagar en vänskap",
+     "type": "G2-810",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Jag-budskap: säg vad du behöver",
+     "type": "G2-808",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Skvallra eller berätta?",
+     "type": "G2-817",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Nätvett: vad svarar jag?",
+     "type": "G2-816",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ab4d6bb40743d6b6",
+       "054079e8686a743b"
+      ],
+      [
+       "f579794c67bb28d0",
+       "6f57971412538e31"
+      ],
+      [
+       "18985b6887501d60",
+       "91e93f10cfcb6112"
+      ],
+      [
+       "e67b50989801c5a5",
+       "c6526a6d04d27699"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "66feb5eba22542b3",
+       "a4e816de9e113c22"
+      ],
+      [
+       "f270b5bd7edf931c",
+       "92c054e12d3da777"
+      ],
+      [
+       "81e4cf76d6c188ad",
+       "643b56debba5cd81"
+      ],
+      [
+       "b1f6566f382702b6",
+       "9faa0442498e1798"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-2-so-trafik-brand-och-hjalp",
+   "slug": "trafik-brand-och-hjalp-ak-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vägmärken: varning, förbud, påbud",
+     "type": "G2-360",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Säker på skolbussen",
+     "type": "G2-680",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Eld: till nytta och till fara",
+     "type": "G2-684",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Utrymning: när larmet går i skolan",
+     "type": "G2-685",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Vårdcentral, tandläkare eller skolsköterska?",
+     "type": "G2-904",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d5d514363a75b4f6",
+       "b8450527107a61d4"
+      ],
+      [
+       "4a331028823f916e",
+       "6e699e5be1bf4e4f"
+      ],
+      [
+       "0fba615ccbd886fa",
+       "a825797d506cd47d"
+      ],
+      [
+       "d2947d143f1dd30e",
+       "61ad509e1a951d12"
+      ],
+      [
+       "b3779b901fc956f3",
+       "481952173430babb"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ec5c0c9112bf4a06",
+       "e71920a9f16c0619"
+      ],
+      [
+       "3a2bf0bee2df43b4",
+       "7bc446cb4c6efe52"
+      ],
+      [
+       "7bebf3a8a0f6989b",
+       "653330fb55275708"
+      ],
+      [
+       "a3a66ab81bf30553",
+       "16a298792f0f92e8"
+      ],
+      [
+       "267928910bb45097",
+       "91dfba3216392ef4"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-3-so-sa-styrs-sverige",
+   "slug": "sa-styrs-sverige-ak-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Barnkonventionen är svensk lag",
+     "type": "G3-708",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Varför har vi mänskliga rättigheter?",
+     "type": "G3-036",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Riksdagen, regeringen och kungen",
+     "type": "G3-037",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Kommunen bestämmer: skolor, lekplatser och bibliotek",
+     "type": "G3-415",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Skatt: vi delar på det vi behöver",
+     "type": "G3-038",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Tycka och tala fritt, men inte vad som helst",
+     "type": "G3-039",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Sveriges fem nationella minoriteter",
+     "type": "G3-040",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "Föreningar: vi gör det tillsammans",
+     "type": "G3-898",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "1189c28059c45c51",
+       "d50daf41a53b813b"
+      ],
+      [
+       "7782695caf642a3d",
+       "3c573751f1722969"
+      ],
+      [
+       "c77f1cf81aab95f0",
+       "a89e04eb4825e741"
+      ],
+      [
+       "96d222bc5ef00831",
+       "52e252da2ce36e37"
+      ],
+      [
+       "9f1f87028c5761fb",
+       "d4aeadcd823f002b"
+      ],
+      [
+       "915c933f474d993b",
+       "b381a44173965a5d"
+      ],
+      [
+       "1a730a49358bd0f6",
+       "d5e94c58b99de10a"
+      ],
+      [
+       "078692aa2d928b23",
+       "373c251d050f959e"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e85ee5ba341a685a",
+       "87c93517233dffb1"
+      ],
+      [
+       "1c6428156d9facec",
+       "a073cd439f05318d"
+      ],
+      [
+       "c304abdb8b69476b",
+       "1f3ba4cf6bbaf577"
+      ],
+      [
+       "794b7206586acbc4",
+       "58404aaa6aec560f"
+      ],
+      [
+       "8e8e4cafdeac4005",
+       "2e0ed98e55e02efa"
+      ],
+      [
+       "99d81370baefce6f",
+       "eee85b8b08b68477"
+      ],
+      [
+       "7ec8432f12babea6",
+       "6aba7639cb728d23"
+      ],
+      [
+       "af09b4171a988e15",
+       "76430fc7605f9979"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-3-so-livsfragor-och-berattelser",
+   "slug": "livsfragor-och-religion-ak-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Den barmhärtige samariern",
+     "type": "G3-043",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Snygg som i reklamen?",
+     "type": "G3-902",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Starka känslor: sätt ord och lugna ner",
+     "type": "G3-609",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Vi undersöker en högtid och berättar",
+     "type": "G3-207",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5aa2d9143f1d5f24",
+       "e1c2317f6a7ca021"
+      ],
+      [
+       "bd442f8940031519",
+       "f97f95f1db14573e"
+      ],
+      [
+       "6208a59c6fa84349",
+       "40ad40fce88b56b5"
+      ],
+      [
+       "d44a25f84c591ea9",
+       "b7de0133dc246a34"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "fdd614fb482dbec9",
+       "1559aa524e5d3417"
+      ],
+      [
+       "73b23cb45b3eeeb0",
+       "d32bf70cef19d9ed"
+      ],
+      [
+       "6df286ccf60313f8",
+       "f942b93940d6dd65"
+      ],
+      [
+       "f96ca6b2ebad81f5",
+       "57ede96b0e273ddd"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
       [
        0,
        0

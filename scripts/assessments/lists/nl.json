@@ -35,6 +35,15 @@
   ],
   "G2-260": [
    "G2-263"
+  ],
+  "G1-216": [
+   "G1-217"
+  ],
+  "G1-148": [
+   "G1-149"
+  ],
+  "G1-233": [
+   "G1-234"
   ]
  },
  "sameGiven": [
@@ -60,7 +69,12 @@
   "K-075": "^[78]$",
   "K-606": "^(1\\d|20)$",
   "G2-260": "^(200|400|500|600|800|1000|1500)$",
-  "G3-355": "^0\\d:"
+  "G3-355": "^0\\d:",
+  "K-251": "^[5-9]",
+  "K-237": "^[0-4]",
+  "G1-223": "^(één|twee|drie|vier|vijf|zes|zeven|acht|negen|tien)$",
+  "G2-250": ":(00|30)$",
+  "G1-236": ":(00|15|30|45)$"
  },
  "pairKind": [
   "G3-319"
@@ -80,7 +94,12 @@
   "K-637": "^(1[6-9]|20) ",
   "K-632": "→ (\\d+\\|)*\\d*0(\\||$)",
   "G2-502": "\\d \\d (0 − \\d \\d [1-9]|1 − \\d \\d [2-9]|2 − \\d \\d [3-9]|3 − \\d \\d [4-9]|4 − \\d \\d [5-9]|5 − \\d \\d [6-9]|6 − \\d \\d [7-9]|7 − \\d \\d [89]|8 − \\d \\d 9)",
-  "G3-389": "^[^→]*(^|\\D)\\d*5(\\D|$)"
+  "G3-389": "^[^→]*(^|\\D)\\d*5(\\D|$)",
+  "G1-208": "[−-] \\d+ =",
+  "G1-558": "[−-] \\d+ =",
+  "G1-559": "[−-] \\d+ =",
+  "G1-446": "[−-] \\d+ =",
+  "G2-250": ":15$"
  },
  "mixKinds": [
   "K-368",
@@ -94,7 +113,21 @@
   "G2-242",
   "G2-291",
   "G1-271",
-  "G1-270"
+  "G1-270",
+  "K-046",
+  "K-047",
+  "K-050",
+  "G2-221",
+  "G3-323",
+  "G3-391",
+  "G3-354",
+  "K-443",
+  "K-445",
+  "G1-208",
+  "G1-558",
+  "G1-559",
+  "G1-446",
+  "G2-250"
  ],
  "avoidPicturesOf": {
   "G3-342": [
@@ -146,15 +179,6 @@
    "skis",
    "chopsticks",
    "earrings"
-  ],
-  "K-046": [
-   "persimmon",
-   "nectarine",
-   "apricot",
-   "peach",
-   "clementine",
-   "cranberry",
-   "pomegranate"
   ],
   "K-048": [
    "persimmon",
@@ -1564,6 +1588,10 @@
    "skis",
    "chopsticks",
    "earrings"
+  ],
+  "G2-248": [
+   "watermelon",
+   "blueberry"
   ]
  },
  "avoidNums": {
@@ -1636,6 +1664,10 @@
   "G3-483": [
    7,
    9
+  ],
+  "G3-488": [
+   2,
+   3
   ]
  },
  "nearWrong": {
@@ -1689,7 +1721,7 @@
   "G3-386": 1,
   "K-020": 1,
   "G2-388": 1,
-  "G1-148": 1,
+  "G1-148": 2,
   "G1-413": 1,
   "K-371": 1,
   "K-075": 1,
@@ -1698,7 +1730,7 @@
   "G2-216": 1,
   "G2-217": 1,
   "G2-291": 1,
-  "G2-250": 1,
+  "G2-250": 2,
   "G2-209": 1,
   "G2-236": 1,
   "G2-262": 1,
@@ -1709,7 +1741,16 @@
   "G2-352": 2,
   "G2-312": 2,
   "G3-387": 2,
-  "G3-391": 2
+  "G3-391": 2,
+  "K-046": 2,
+  "K-047": 2,
+  "K-050": 2,
+  "G2-221": 2,
+  "G3-323": 2,
+  "G3-354": 2,
+  "K-443": 2,
+  "K-445": 2,
+  "G1-574": 2
  },
  "onlyText": {
   "G2-223": "([1-9]00 \\+.*){2}",
@@ -1717,7 +1758,8 @@
   "G3-377": "\\d+\\D+[3-9]\\s*=",
   "G3-357": "^(?!\\d 0 \\d −)",
   "G3-326": "^(?!(0|42|49|56|63|70|77|84|91|98|105|112|119|126) )",
-  "K-451": "[−-] [2-9]"
+  "K-451": "[−-] [2-9]",
+  "G3-362": "^\\D*\\d 0 (0 − \\d \\d [1-9]|1 − \\d \\d [2-9]|2 − \\d \\d [3-9]|3 − \\d \\d [4-9]|4 − \\d \\d [5-9]|5 − \\d \\d [6-9]|6 − \\d \\d [7-9]|7 − \\d \\d [89]|8 − \\d \\d 9)"
  },
  "otherDrawings": [
   "G3-343",
@@ -1730,7 +1772,9 @@
   "G3-321"
  ],
  "otherFirst": [
-  "G1-104"
+  "G1-104",
+  "G2-511",
+  "G3-486"
  ],
  "kindAttr": {
   "K-639": "bins",
@@ -1739,7 +1783,9 @@
   "G3-344": "dunit",
   "G2-518": "regroup",
   "G2-291": "regroup",
-  "G1-229": "denoms"
+  "G1-229": "denoms",
+  "K-443": "dir",
+  "K-445": "same"
  },
  "kindOps": [
   "K-268"
@@ -1784,16 +1830,20 @@
   "G3-379": "*",
   "G1-415": "*",
   "G1-423": "*",
-  "G1-148": "*",
-  "G2-250": "*",
   "G1-229": "*",
   "G2-352": "*",
   "G2-233": "*",
   "G2-312": "*",
   "G3-387": "*",
   "G3-390": "*",
-  "G3-391": "*",
-  "G1-114": "*"
+  "G3-391": "nckind",
+  "G1-114": "*",
+  "K-046": "nckind",
+  "K-047": "nckind",
+  "K-050": "nckind",
+  "G2-221": "nckind",
+  "G3-323": "nckind",
+  "G3-354": "nckind"
  },
  "shapesOk": [
   "K-066",
@@ -1855,7 +1905,21 @@
   "G2-233",
   "G2-312",
   "G3-387",
-  "G3-391"
+  "G3-391",
+  "K-046",
+  "K-047",
+  "K-050",
+  "G3-354",
+  "G2-250",
+  "G1-148",
+  "G1-233",
+  "K-443",
+  "K-445",
+  "K-008",
+  "G1-216",
+  "G1-208",
+  "G1-236",
+  "G3-488"
  ],
  "otherWords": [
   "G2-518",
@@ -1877,7 +1941,8 @@
   "K-037": "animals",
   "G2-291": "toys",
   "K-063": "animals",
-  "G1-155": "animals"
+  "G1-155": "animals",
+  "G2-248": "animals"
  },
  "drop": {
   "nlk-tellen-tot-10": {
@@ -1972,7 +2037,7 @@
    "2:skip-count-3-4": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
    "3:mult-number-line": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
    "3:commutative": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
-   "3:times-tables#keersommen-en-tafels": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
+   "3:times-tables": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
   },
   "nl2-eerlijk-delen-en-breuken": {
    "3:division-sharing": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
@@ -1992,12 +2057,12 @@
    "3:parity-of-sums": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
   },
   "nl3-cijferend-optellen-aftrekken": {
+   "2:column-method": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
    "2:column-method#cijferend-optellen-aftrekken": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
    "2:column-method#cijferend-optellen-aftrekken-2": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
    "3:column-regrouping": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
    "2:column-method#cijferend-optellen-aftrekken-3": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
-   "3:column-regrouping#cijferend-optellen-aftrekken-2": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
-   "3:column-regrouping#cijferend-optellen-aftrekken-4": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
+   "3:column-regrouping#cijferend-optellen-aftrekken-2": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
   },
   "nl3-de-tafels": {
    "3:mult-equal-groups": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
@@ -2011,7 +2076,7 @@
    "3:division-remainder#delen-2": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
   },
   "nl3-klok-en-tijd": {
-   "3:time-to-minute": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
+   "2:time-5-min-quarter#klok-en-tijd": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
   },
   "nl3-gewicht-inhoud-temperatuur": {
    "3:line-plot-halves": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
@@ -2028,13 +2093,13 @@
   "G1-477": "[from the French review] A page of clocks and words joined by lines: the cutter takes rows apart that belong together, so a clock can stand beside words that do not name it.",
   "G1-140": "[from the French review] The cutter makes one card of one object; the child can only number three objects that stand together.",
   "G2-247": "[from the English and German reviews] Library pictures keyed as symmetrical are not exact mirror images.",
-  "G3-354": "[from the English and German reviews] The clocks offer a choice one minute from the key while the minute hand stops short of the minute marks.",
   "G2-206": "[from the English and German reviews] The answer frame \"□ ■·10 + □\" is no notation a second grader knows.",
   "G1-354": "[from the English and German reviews] Built with the seven pieces of a real tangram: no task of a paper check.",
   "G1-355": "[from the English and German reviews] Built with the seven pieces of a real tangram: no task of a paper check.",
   "G2-351": "[from the Swedish review] The boxes stop at 20 and the child never says odd or even; the lesson goes to 100: its second worksheet is taken.",
   "G1-101": "[from the Swedish review] Its sums stop at 5, below the same task in GS; the unit goes to 10: the lesson's domino worksheet is taken.",
-  "G1-103": "[from the Swedish review] Its boxes stop at 5 pictures; the unit goes to 10: the lesson's second worksheet is taken."
+  "G1-103": "[from the Swedish review] Its boxes stop at 5 pictures; the unit goes to 10: the lesson's second worksheet is taken.",
+  "G1-237": "[nl-math-checks] Whole hours and quarters: the lesson is about steps of five minutes."
  },
  "noCheck": {},
  "keyNote": {
@@ -2165,7 +2230,7 @@
   "carried over": "[from the English, German, Swedish and French reviews] Rulings about numbers and pictures only; the reason of each is in lists/en.json, lists/de.json, lists/sv.json, lists/fr.json (reasons)."
  },
  "instruction": {
-  "K-064": "Luister naar het woord onder de doos. Omcirkel het plaatje dat op die plek staat.",
+  "K-064": "Je juf of meester leest het woord onder de doos voor. Omcirkel het plaatje dat op die plek staat.",
   "K-065": "Luister naar de vraag. Omcirkel het goede plaatje.",
   "K-066": "Luister naar de vraag. Omcirkel het goede plaatje.",
   "K-067": "Omcirkel elk plaatje BINNEN de grote vorm.",
@@ -2216,7 +2281,7 @@
   "K-047": "Zeg de reeks hardop. Omcirkel wat erna komt.",
   "K-048": "Zeg de reeks hardop. Omcirkel wat erna komt.",
   "K-049": "Zeg de reeks hardop. Omcirkel wat in het lege vak hoort.",
-  "K-050": "Zeg de reeks hardop: groot, klein… Omcirkel wat erna komt.",
+  "K-050": "Zeg de reeks hardop: groot of klein. Omcirkel wat erna komt.",
   "K-052": "Zeg de reeks hardop: omhoog, omlaag… Omcirkel wat erna komt.",
   "G1-155": "Er ontbreken twee plaatjes. Trek van elk plaatje een lijn naar het lege vak waar het hoort.",
   "K-013": "Tel elke soort plaatje. Schrijf op hoeveel het er zijn.",
@@ -2231,7 +2296,7 @@
   "K-639": "Verdeel de plaatjes eerlijk over de bakken. Schrijf op hoeveel er in één bak komen.",
   "K-642": "Luister naar het verhaaltje. Teken het in het vak. Schrijf het antwoord op.",
   "K-643": "Luister naar het verhaaltje. Kleur de plaatjes zoals het verhaal zegt. Schrijf op hoeveel het er samen zijn.",
-  "K-627": "Omcirkel een groep van 10. Schrijf op hoeveel er over zijn. Schrijf dan het hele getal.",
+  "K-627": "Omcirkel een groep van 10. Schrijf op hoeveel er over zijn. Schrijf dan het getal.",
   "K-448": "Tel de stippen in de twee tienramen. Schrijf het getal op en maak de som af.",
   "K-637": "Lees het getal. Teken zoveel stippen: eerst het ene tienraam vol, dan het andere.",
   "K-634": "Tien en hoeveel erbij? Schrijf het deel dat ontbreekt in de lege cirkel.",
@@ -2244,13 +2309,13 @@
   "K-417": "Bovenaan staat 9, dat is alles samen. Schrijf het deel dat ontbreekt in de lege cirkel.",
   "K-277": "Bovenaan staat 10, dat is alles samen. Schrijf het deel dat ontbreekt in de lege cirkel.",
   "K-274": "Bovenaan staat alles samen. Schrijf het deel dat ontbreekt in de lege cirkel.",
-  "K-243": "Bovenaan staat het hele getal. Schrijf het deel dat ontbreekt in de lege cirkel.",
-  "K-275": "Bovenaan staat het hele getal. Schrijf het deel dat ontbreekt in de lege cirkel.",
-  "K-276": "Onderaan staan de twee delen. Schrijf het hele getal in de lege cirkel.",
+  "K-243": "Bovenaan staat het getal dat je splitst. Schrijf het deel dat ontbreekt in de lege cirkel.",
+  "K-275": "Bovenaan staat het getal dat je splitst. Schrijf het deel dat ontbreekt in de lege cirkel.",
+  "K-276": "Onderaan staan de twee delen. Schrijf het getal dat ze samen maken in de lege cirkel.",
   "K-635": "De cirkel zegt hoeveel het er samen zijn. Schrijf op hoeveel er onder de beker verstopt zijn.",
   "K-457": "Samen zijn het er 10. Schrijf op hoeveel er onder de beker verstopt zijn.",
   "K-454": "Kleur zoveel vakjes rood als het rode getal zegt en zoveel blauw als het blauwe getal zegt.",
-  "G1-564": "Schrijf op hoeveel losse eenheden er zijn. Schrijf daarna het hele getal.",
+  "G1-564": "Schrijf op hoeveel losse eenheden er zijn. Schrijf daarna het getal.",
   "G1-275": "Alleen 0, 10 en 20 staan er. Schrijf bij elke pijl het getal.",
   "G1-248": "Schrijf bij elke pijl het getal.",
   "G1-138": "Zoek het getal op de lijn. Omcirkel zijn stip.",
@@ -2280,7 +2345,7 @@
   "G1-222": "Gebruik de drie getallen op het dak. Schrijf in elke som het getal dat ontbreekt.",
   "G1-209": "Gebruik de drie getallen op het dak. Maak de vier sommen af.",
   "G1-443": "Klopt de som? Omcirkel het vinkje als hij klopt en het kruisje als hij niet klopt.",
-  "K-456": "Op het dak staat het hele getal. Schrijf op elke verdieping het deel dat ontbreekt.",
+  "K-456": "Op het dak staat het getal dat je splitst. Schrijf op elke verdieping het deel dat ontbreekt.",
   "G1-270": "Lees het woord bij de plaatjes: verdubbelen of halveren. Schrijf het antwoord op.",
   "G1-287": "Schrijf het dubbele op.",
   "G1-288": "Halveer het getal. Schrijf de twee gelijke delen op.",
@@ -2331,7 +2396,7 @@
   "G1-319": "In het midden staat vandaag. Schrijf ervoor de dag van gisteren en erachter de dag van morgen.",
   "G1-321": "In het midden staat een maand. Schrijf de maand ervoor en de maand erna op.",
   "G1-315": "Tel vanaf de vlag. Schrijf de plaatsen die ontbreken in de lege vakjes.",
-  "G1-381": "Lees de naam. Omcirkel alle figuren die echt zo heten.",
+  "G1-381": "Lees de naam. Omcirkel elke figuur die echt zo heet.",
   "G1-383": "Lees het raadsel. Omcirkel de naam van de figuur.",
   "G1-574": "Kijk hoe het lint gemeten is. Omcirkel wat klopt.",
   "G1-141": "Tel de plaatjes in elke rij. Schrijf op hoeveel het er zijn.",
@@ -2387,7 +2452,7 @@
   "G2-208": "Tel met sprongen van 4. Schrijf de getallen die ontbreken.",
   "G3-308": "Volg de gelijke sprongen vanaf 0. Schrijf op waar je landt.",
   "G3-314": "De twee roosters hebben evenveel vakjes. Maak de twee sommen af.",
-  "G2-235": "Lees de liniaal af. Schrijf op hoe lang het voorwerp is.",
+  "G2-235": "Lees de liniaal af. Schrijf op hoe lang het plaatje is.",
   "G2-517": "Het lint is twee keer gemeten. Schrijf op hoeveel er van elke maat nodig waren. Kleur het rondje bij de maat waarvan er meer nodig waren.",
   "G2-236": "Meet de twee voorwerpen. Schrijf op hoeveel het ene langer is dan het andere.",
   "G2-216": "Verdeel de plaatjes eerlijk over de bakken. Schrijf op hoeveel er in één bak komen.",
@@ -2425,9 +2490,9 @@
   "G3-326": "Zoek uit hoeveel er steeds bij komt of af gaat. Schrijf de getallen die ontbreken.",
   "G3-329": "Zoek uit hoeveel er steeds bij komt. Schrijf de getallen die ontbreken.",
   "G3-386": "Reken de som niet uit. Kijk naar de eenheden. Is de uitkomst even of oneven? Zet een vinkje.",
-  "G2-221": "Kijk naar de stip op de lijn. Omcirkel het tiental dat het dichtst bij de stip ligt.",
+  "G2-221": "Kijk naar de stip op de lijn. Omcirkel het goede getal.",
   "G2-346": "Rond het getal af op een tiental. Schrijf het op.",
-  "G3-323": "Kijk naar de stip op de lijn. Omcirkel het honderdtal dat het dichtst bij de stip ligt.",
+  "G3-323": "Kijk naar de stip op de lijn. Omcirkel het goede getal.",
   "G3-388": "Rond het getal af op een honderdtal. Schrijf het op.",
   "G3-387": "Lees de vraag. Omcirkel het goede antwoord.",
   "G3-390": "Lees de vraag. Omcirkel het goede getal.",
@@ -2469,13 +2534,14 @@
   "G3-374": "Lees het verhaal. Verdeel je eerlijk of maak je groepjes? Schrijf het antwoord op.",
   "G3-375": "Lees het verhaal. Schrijf het antwoord op.",
   "G3-376": "Lees het verhaal. Bedenk eerst wat het vraagt. Schrijf het antwoord op.",
+  "G3-354": "Kijk naar de wijzers en tel de minuten. Omcirkel de goede tijd.",
   "G2-249": "Lees de klok. Omcirkel de goede tijd.",
   "G3-355": "Hoe schrijf je deze tijd op de andere manier: met 12 uur of met 24 uur? Omcirkel de goede tijd.",
   "G3-344": "Kijk naar de twee klokken. Schrijf op hoeveel uur ertussen zit.",
   "G3-356": "Lees de vraag. Reken de tijd uit. Omcirkel het goede antwoord.",
   "G2-260": "Lees de maatbeker af. Schrijf op hoeveel milliliter erin zit.",
   "G2-263": "Lees de maatbeker af. Schrijf op hoeveel milliliter erin zit.",
-  "G2-261": "Tel de gewichten op de weegschaal op. Schrijf op hoeveel gram het voorwerp weegt.",
+  "G2-261": "Tel de gewichten op de weegschaal op. Schrijf op hoeveel gram het is.",
   "G2-252": "Lees de maatbeker of de weegschaal af. Schrijf het getal op.",
   "G2-262": "Lees de maatbeker of de weegschaal af. Schrijf het getal op.",
   "G3-345": "Lees de thermometer af. Schrijf de temperatuur op.",
@@ -2515,5 +2581,16 @@
   "G2-344": "Lees de aanwijzingen. Let op het woordje ‘of’. Omcirkel het goede antwoord.",
   "G3-378": "Lees de aanwijzingen. Omcirkel het goede antwoord.",
   "G3-379": "Lees de aanwijzingen. Elk kind heeft twee dingen. Omcirkel het goede antwoord."
- }
+ },
+ "level": {
+  "G1-558": 3,
+  "G1-559": 3,
+  "G3-345": 3,
+  "G1-216": 3,
+  "G1-217": 3,
+  "K-443": 3
+ },
+ "needRegroup": [
+  "G1-208"
+ ]
 }

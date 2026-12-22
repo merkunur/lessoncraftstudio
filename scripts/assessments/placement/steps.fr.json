@@ -100,12 +100,12 @@
    "3:times-tables"
   ],
   [
-   "fr3-tables-multiplication",
-   "3:times-tables#tables-multiplication-5"
-  ],
-  [
    "fr3-division",
    "3:mult-div-relationship"
+  ],
+  [
+   "fr3-tables-multiplication",
+   "3:times-tables#tables-multiplication-5"
   ]
  ]
 }

@@ -8,6 +8,11 @@ const T = (say, first, stuck) => ({ say, first, stuck });
 module.exports = {
   loc: 'no',
   points: {
+    'K:scene-search': {
+      ...T('«Se på det første bildet. Hvilken form har tingen? Er den rund som en sirkel, eller har den fire hjørner som et rektangel? Ved siden av bildet er begge figurene tegnet. Fargelegg den som ligner.»',
+          'Hold opp en rund ting og en ting med fire hjørner, for eksempel en tallerken og en bok. La barna tegne formen i lufta med fingeren: «Rundt og rundt er en sirkel. Fire hjørner er et rektangel.» Gjør så det første bildet sammen.',
+          'La barnet følge kanten av bildet med fingeren og lete etter hjørner. Finner det ingen hjørner, er det en sirkel.'),
+    },
     'K:before-after-back': {
       ...T('«Midt på raden står et tall. Hvilket tall kommer rett før det når vi teller? Og hvilket kommer rett etter? Skriv begge tallene i rutene.»',
           'Tegn tre ruter på tavla og skriv 5 i den midterste. Tell sammen: «En, to, tre, fire, fem, seks.» Spør: «Hva sa vi rett før fem? Hva sa vi rett etter?» Skriv tallene, og gjør første rad sammen.',

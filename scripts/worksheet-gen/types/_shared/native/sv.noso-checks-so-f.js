@@ -21,11 +21,13 @@ const V = {
   bordT: svg('(bordet uppifrån)', `<rect x="6" y="22" width="88" height="56" rx="3" fill="#C98A4B" ${O}/>`),
 };
 const EMO = { glad: 'emotions/happy=(glad)', ledsen: 'emotions/sad=(ledsen)', arg: 'emotions/angry=(arg)', radd: 'emotions/scared=(rädd)', trott: 'emotions/tired=(trött)' };
+/** en platt teve (den gamla med tjock skärm känner barnen inte igen) */
+const TEVE = { w: '(teve)', html: (px) => `<svg width="${px}" height="${px}" viewBox="0 0 100 100" aria-hidden="true"><rect x="3" y="16" width="94" height="58" rx="4" fill="#2F2A26" stroke="#3A3530" stroke-width="2"/><rect x="8" y="21" width="84" height="48" fill="#BFE3F6"/><path d="M8 58 Q30 44 52 56 T92 52 V69 H8 Z" fill="#7DBE6F"/><circle cx="78" cy="32" r="6" fill="#F6C945"/><path d="M30 60 V48 M30 60 L25 67 M30 60 L35 67 M22 50 L38 50" stroke="#C0392B" stroke-width="4" stroke-linecap="round"/><circle cx="30" cy="42" r="6" fill="#F6CFA8" stroke="#3A3530" stroke-width="1.6"/><path d="M50 74 V84 M32 86 H68" stroke="#3A3530" stroke-width="5" stroke-linecap="round"/></svg>` };
 
-module.exports = batch('so-f', true, {
+module.exports = batch('so-f', 'f', {
   /* ------------------------------------------------ Jag, du och vi */
   'K-750': { lv: [1, 2], items: [
-    P('I vad kan du se ditt eget ansikte?', ['around the house/mirror=(spegel)', 'classroom/book=(bok)', 'around the house/clock=(klocka)']),
+    P('Var kan du se ditt eget ansikte?', ['around the house/mirror=(spegel)', 'classroom/book=(bok)', 'around the house/clock=(klocka)']),
     P('Bilden visar vad två kompisar gillar. Vilka två gillar samma sak?', [pair('toys/ball', 'toys/ball', '(båda gillar bollen)'), pair('classroom/book', 'toys/car', '(bok och bil)'), pair('toys/kite', 'toys/ball', '(drake och boll)')]),
     P('Bilden visar vad två kompisar gillar. Vilka två gillar olika saker?', [pair('classroom/book', 'toys/kite', '(bok och drake)'), pair('toys/car', 'toys/car', '(båda gillar bilen)'), pair('toys/ball', 'toys/ball', '(båda gillar bollen)')]),
     P('Elsa och Ali tycker båda om att spela boll. Vad har de gemensamt?', ['toys/ball=(boll)', 'classroom/book=(bok)', 'toys/kite=(drake)']),
@@ -120,7 +122,7 @@ module.exports = batch('so-f', true, {
   'K-726': { lv: [1, 2], items: [
     P('Varje prick är en röst. Vilken bok fick flest röster?', [votes('toys/rocket', 8, 'raketen'), votes('toys/dinosaur', 5, 'dinosaurien'), votes('pets/cat', 3, 'katten')]),
     P('Varje prick är en röst. Vilken lek fick flest röster?', [votes('toys/ball', 9, 'bollen'), votes('toys/kite', 4, 'draken'), votes('toys/blocks', 6, 'klossarna')]),
-    P('Varje prick är en röst. Vad fick minst antal röster?', [votes('fruits/banana', 2, 'bananen'), votes('fruits/apple', 7, 'äpplet'), votes('fruits/pear', 5, 'päronet')]),
+    P('Varje prick är en röst. Vilken frukt fick färre röster än de andra?', [votes('fruits/banana', 2, 'bananen'), votes('fruits/apple', 7, 'äpplet'), votes('fruits/pear', 5, 'päronet')]),
     P('Boken om dinosaurien fick flest röster. Vilken bok läser vi?', ['toys/dinosaur=(dinosaurien)', 'toys/rocket=(raketen)', 'pets/cat=(katten)']),
     Y('Varje barn har en röst.', true),
     Y('I en omröstning vinner den som ropar högst.', false),
@@ -130,7 +132,7 @@ module.exports = batch('so-f', true, {
     Y('Vi räknar rösterna för att se vad som vann.', true),
   ], more: [
     P('Varje prick är en röst. Vilken frukt fick flest röster?', [votes('fruits/pear', 7, 'päronet'), votes('fruits/apple', 3, 'äpplet'), votes('fruits/banana', 5, 'bananen')]),
-    P('Varje prick är en röst. Vilken leksak fick minst antal röster?', [votes('toys/kite', 2, 'draken'), votes('toys/ball', 6, 'bollen'), votes('toys/blocks', 8, 'klossarna')]),
+    P('Varje prick är en röst. Vilken leksak fick färre röster än de andra?', [votes('toys/kite', 2, 'draken'), votes('toys/ball', 6, 'bollen'), votes('toys/blocks', 8, 'klossarna')]),
     Y('Den som är längst får rösta flera gånger.', false),
     Y('Innan vi röstar behöver alla veta vad man kan rösta på.', true),
   ] },
@@ -200,15 +202,15 @@ module.exports = batch('so-f', true, {
     Y('En karta kan hjälpa dig att hitta en gömd sak.', true),
   ] },
   'K-212': { items: [
-    P('Vad behöver alla människor för att leva?', ['At the Supermarket/water=(vatten)', 'around the house/television=(teve)', 'toys/balloon=(ballong)']),
+    P('Vad behöver alla människor för att leva?', ['At the Supermarket/water=(vatten)', TEVE, 'toys/balloon=(ballong)']),
     P('Vad behöver alla människor?', ['miscellaneous/house=(ett hus att bo i)', 'toys/doll=(docka)', 'toys/ball=(boll)']),
     P('Vad behöver alla människor för att leva?', ['At the Supermarket/bread=(bröd)', 'At the Supermarket/candy=(godis)', 'toys/car=(leksaksbil)']),
     P('Vad är bara något man vill ha?', ['At the Supermarket/candy=(godis)', 'At the Supermarket/water=(vatten)', 'At the Supermarket/bread=(bröd)']),
-    P('Vad är bara något man vill ha?', ['around the house/television=(teve)', 'clothing/shirt=(tröja)', 'miscellaneous/house=(hus)']),
+    P('Vad är bara något man vill ha?', [TEVE, 'clothing/shirt=(tröja)', 'miscellaneous/house=(hus)']),
     P('Det är kallt ute. Vad behöver du?', ['clothing/jacket=(jacka)', 'toys/balloon=(ballong)', 'toys/ball=(boll)']),
     Y('Skjortan har ett hål. Man kan laga den.', true, 'clothing/shirt'),
     Y('Man kan låna en bok i stället för att köpa den.', true, 'classroom/book'),
-    Y('Alla måste ha en teve för att leva.', false, 'around the house/television'),
+    Y('Alla måste ha en teve för att leva.', false, TEVE),
     Y('När en leksak går sönder måste man alltid köpa en ny.', false),
   ] },
 });

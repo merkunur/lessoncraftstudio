@@ -59,7 +59,7 @@ function rollen({ level, v }, rng) {
   if (level === 1) { h += zeg(5); h += X.sec('Oefen je rol. Speel met je groepje een gesprek na.', () => X.cream(X.col(X.t('Jullie vraag: ' + X.nth(Q.PRAATVRAAG, v), 17) + again(3, 'Wij hebben alle drie de rollen gedaan:'), 6), W, 84, 'padding:0 16px;')); } else if (level === 2) { h += zeg(5); h += X.sec('Praat met je groepje over de vraag. Iedereen heeft een rol.', () => X.cream(X.t(X.nth(Q.PRAATVRAAG, v + 1), 18), W, 44, 'padding:0 16px;') + K.veld('Mijn rol:', W, { lw: 80 })); } else {
     const l = X.deal(Q.ROLWIE, 4, v, 'rwie', 3), pos = X.positions(rng, 4, 3);
     h += X.sec('Welke rol helpt hier? Omcirkel.', () => l.map((x, i) => rowCard(i, spread(X.p(x[0], 268, 16.5, { lh: 21 }) + wpick(rng, x[1], X.deal(ROL.filter((r) => r !== x[1]), 2, v + i, 'rx', 1), pos[i], { fs: 15.5, h: 34, minW: 60, pad: 8, gap: 5, calc: 'rolwie:' + x[0] })), 58)).join(''));
-    h += X.sec('Praat met je groepje over de vraag. Vul daarna in.', () => X.cream(X.t(X.nth(Q.PRAATVRAAG, v + 2), 18), W, 42, 'padding:0 16px;') + K.veld('Mijn rol:', W, { lw: 100 }) + K.veld('Dit ging goed:', W, { lw: 100 }) + K.veld('Volgende keer:', W, { lw: 100 }));
+    h += X.sec('Praat met je groepje over de vraag. Vul daarna in.', () => X.cream(X.t(X.nth(Q.PRAATVRAAG, v + 2), 18), W, 42, 'padding:0 16px;') + K.veld('Mijn rol:', W, { lw: 114 }) + K.veld('Dit ging goed:', W, { lw: 114 }) + K.veld('Volgende keer:', W, { lw: 114 }));
   }
   X.note('Wissel de rollen elke keer, zodat elk kind alles een keer doet. Laat de rolkaarten tijdens het praten op tafel liggen.' + (level === 1 ? ' Is het groepje met vier kinderen? Dan is het vierde kind verslaggever: dat vertelt straks aan de klas wat jullie bedacht hebben.' : '')); return h;
 }
@@ -206,7 +206,7 @@ function langer({ level, v }, rng) {
     h += maak(l, 'Zeg het woord langer. Schrijf d, t, b of p en ook het lange woord.', 64);
   } else {
     const a = take('d', 4, (x) => !!x.c, 'c').concat(take('t', 2, (x) => !!x.c, 'c'), [LG.find((x) => x.w === 'rib')]), l0 = X.unpat(rng, a, (x) => x.g === 'd'); say(l0);
-    h += X.sec('Luister. Schrijf het woord op en schrijf het ook langer.', () => l0.map((x, i) => { X.pushKey(`1${'abcdefgh'[i]}`, `${x.w}, ${x.lang}`); return rowCard(i, spread(X.p(x.c.replace('…', '_____'), 250, 16.5, { lh: 21 }) + line1(160, x.w, 48) + line1(190, x.lang, 48)), 62); }).join(''));
+    h += X.sec('Luister. Schrijf het woord op en schrijf het ook langer.', () => l0.map((x, i) => { X.pushKey(`1${'abcdefgh'[i]}`, `${x.w}, ${x.lang}`); return rowCard(i, spread(X.p(K.cue(x), 250, 16.5, { lh: 21 }) + line1(160, x.w, 48) + line1(190, x.lang, 48)), 62); }).join(''));
     h += X.sec('Schrijf nog twee woorden met een d achteraan. Maak ze langer.', () => twoLines(50));
   }
   X.note('Langer maken kan met het meervoud (hond, honden) of met een e of en erachter (rond, ronde; goud, gouden).' + (level === 1 ? '' : ' Met een b achteraan zijn er maar een paar woorden: krab, web, rib, ik heb.')); return h;
@@ -214,7 +214,7 @@ function langer({ level, v }, rng) {
 
 /* ================================================================ G2-920 */
 const VAK = { luisteren: 'luister', regel: 'klankgroep', onthouden: 'weet' };
-const KOPIE = ['Kijk goed naar het woord.', 'Lees het woord hardop.', 'Dek het woord af.', 'Schrijf het woord uit je hoofd.', 'Kijk na: klopt elke letter?'];
+const KOPIE = ['Lees het woord hardop.', 'Kijk daarna goed naar elke letter.', 'Dek het woord af.', 'Schrijf het woord uit je hoofd.', 'Kijk na: klopt elke letter?'];
 function weetwoord({ level, v }, rng) {
   let h = ''; const kiesGoed = (n, lw) => { const pool = S.weet.filter((r) => level === 3 || !/^’s/.test(r[0])), l = lw ? X.deal(pool.filter((r) => !/^’s/.test(r[0])), n - 1, v, 'ww' + level).concat([X.nth(pool.filter((r) => /^’s/.test(r[0])), v)]) : X.deal(pool, n, v, 'ww' + level), pos = X.positions(rng, n, 3); return X.sec('Welk woord is goed geschreven? Omcirkel.', () => cards(mix(rng, l), (r, i) => spread(wpick(rng, r[0], r.slice(1), pos[i], { fs: lw ? 15.5 : 16.5, h: 34, minW: 56, pad: lw ? 7 : 8, gap: lw ? 6 : 7, read: false, calc: 'weet:' + r[0] })), { h: 54 })); };
   const sorteer = (n, lh) => { const gr = Object.fromEntries(Object.entries(VAK).map(([k, s]) => [k, X.deal(S.strategie[s], n, v, 'so' + level + k)])); return sortWords(rng, gr, 'Hoe weet je hoe je het schrijft? Schrijf elk woord in het goede vak.', { h: lh }); };

@@ -78,7 +78,8 @@ function frTypoHtml(html) {
       return seg;
     }
     // "Qui suis-je ?" broke as "suis- / je ?": a WORD JOINER after the hyphen of every inverted pronoun
-    return inRaw ? seg : frTypo(seg).replace(/(\p{L})-(je|tu|il|elle|on|nous|vous|ils|elles|moi|toi)(?![\p{L}⁠-])/gu, '$1-⁠$2').replace(/«(?=[^\s ])/g, '« ').replace(/([^\s ])(?=»)/g, '$1 ');
+    // (fr-units-1, 2026-12-22) a card cut from a page comes back with its no-break space written &nbsp;: it is there already, never a second one
+    return inRaw ? seg : frTypo(seg).replace(/(\p{L})-(je|tu|il|elle|on|nous|vous|ils|elles|moi|toi)(?![\p{L}⁠-])/gu, '$1-⁠$2').replace(/«(?!&nbsp;)(?=[^\s ])/g, '« ').replace(/([^\s ])(?<!&nbsp;)(?=»)/g, '$1 ');
   }).join('');
 }
 const isFr = (locale) => String(locale || '').slice(0, 2) === 'fr';

@@ -12,6 +12,10 @@
   ],
   "1:write-about-myself": [
    "K-342"
+  ],
+  "K:spaces-between-words": [
+   "K-918",
+   "K-907"
   ]
  },
  "points": [
@@ -10277,6 +10281,181 @@
    "strand": "Measurement & Data",
    "code": "3.MD.B.3",
    "skill": "Read and complete a two-way table and solve problems with it"
+  },
+  {
+   "tp": "3:sound-groups-in-longer-words",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:sound-groups-in-longer-words",
+   "skill": "Use the sound-group rule in words of three and more syllables: tomaten, kapotte, bananen, vakantie"
+  },
+  {
+   "tp": "3:f-to-v-s-to-z",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:f-to-v-s-to-z",
+   "skill": "Change f to v and s to z when a word gets longer: duif – duiven, huis – huizen, but kous – kousen"
+  },
+  {
+   "tp": "3:sentence-dictation",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:sentence-dictation",
+   "skill": "Write whole sentences from dictation, proofread them and find the kind of mistake"
+  },
+  {
+   "tp": "3:verb-stem",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:verb-stem",
+   "skill": "Find the first-person form of a verb: lopen – ik loop, zitten – ik zit, lezen – ik lees"
+  },
+  {
+   "tp": "3:stem-plus-t",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:stem-plus-t",
+   "skill": "Write the present tense: ik werk, jij werkt, hij werkt, wij werken"
+  },
+  {
+   "tp": "3:no-t-before-jij",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:no-t-before-jij",
+   "skill": "Write no -t when jij or je comes after the verb: loop jij, but loopt hij and loopt je broer"
+  },
+  {
+   "tp": "3:stem-on-d",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:stem-on-d",
+   "skill": "Write ik word, jij wordt, hij wordt, word jij: first-person form ending in d, plus t"
+  },
+  {
+   "tp": "3:past-tense-te-de",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:past-tense-te-de",
+   "skill": "Write the past tense of regular verbs with -te(n) or -de(n)"
+  },
+  {
+   "tp": "3:diminutives-etje-pje-kje",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:diminutives-etje-pje-kje",
+   "skill": "Make diminutives with -etje, -pje and -kje: balletje, bloempje, kettinkje"
+  },
+  {
+   "tp": "3:elen-enen-eren",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:elen-enen-eren",
+   "skill": "Write -elen, -enen and -eren with one l, n or r: wandelen, tekenen, luisteren"
+  },
+  {
+   "tp": "3:finite-verb",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:finite-verb",
+   "skill": "Find the finite verb with the question test, the time test and the number test"
+  },
+  {
+   "tp": "3:adjective-with-or-without-e",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:adjective-with-or-without-e",
+   "skill": "Write the adjective with or without -e: een groot huis, het grote huis, een grote tuin, with its spelling"
+  },
+  {
+   "tp": "3:old-and-new-words",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:old-and-new-words",
+   "skill": "See that a language changes: words that are going out of use and words that are new, and ask at home"
+  },
+  {
+   "tp": "3:i-that-sounds-like-ie",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:i-that-sounds-like-ie",
+   "skill": "Write i where one hears ie: liter, kilo, titel, piloot"
+  },
+  {
+   "tp": "3:c-as-s-or-k",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:c-as-s-or-k",
+   "skill": "Read and write the letter c: like s before e and i (cent, citroen), like k before a, o, u and a consonant (cola, clown)"
+  },
+  {
+   "tp": "3:words-on-tie",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:words-on-tie",
+   "skill": "Write words that end in -tie: politie, vakantie, traktatie"
+  },
+  {
+   "tp": "3:apostrophe-s",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:apostrophe-s",
+   "skill": "Write the apostrophe in foto’s, baby’s and ’s ochtends"
+  },
+  {
+   "tp": "2:hv-words",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:hv-words",
+   "skill": "Read and write the words with a silent h before v: hva, hvem, hvor, hvit, hval"
+  },
+  {
+   "tp": "2:silent-t-and-g",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:silent-t-and-g",
+   "skill": "Write the silent t in huset and det and the silent g in words that end in -ig"
+  },
+  {
+   "tp": "2:ei-sound-eg-egn",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:ei-sound-eg-egn",
+   "skill": "Read and write the ei sound in its three spellings: ei, eg and egn"
+  },
+  {
+   "tp": "2:short-o-for-aa",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:short-o-for-aa",
+   "skill": "Write a short å sound with o and a long one with å: sokk, klokke, båt"
+  },
+  {
+   "tp": "2:sentence-dictation",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:sentence-dictation",
+   "skill": "Write a sentence that is read aloud and correct it with the answer key"
+  },
+  {
+   "tp": "2:words-do-something",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:words-do-something",
+   "skill": "Say the same thing in words that do not hurt the listener"
+  },
+  {
+   "tp": "2:dialects-ikke",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:dialects-ikke",
+   "skill": "Listen to one sentence in five Norwegian dialects and compare it with the two written forms"
+  },
+  {
+   "tp": "2:read-nynorsk-text",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "READINESS:read-nynorsk-text",
+   "skill": "Listen to and read a short text in nynorsk, answer questions and find words with a twin in bokmål"
   }
  ]
 }

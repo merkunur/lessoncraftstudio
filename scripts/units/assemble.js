@@ -154,9 +154,14 @@ function assemble(loc, opt = {}) {
   }
   function ownStandards(d, L, lw) {
     const [key, reg2] = OWN_CITES[loc + ':' + d.subject], ids = (L.cites || {})[key] || [], R = laenderRegistry(reg2);
-    if (!ids.length) bad(lw + ': a ' + d.subject + ' lesson names the curriculum lines of its design row (`cites.' + key + '`)');
-    for (const id of ids) if (!R.nodes.has(id)) bad(lw + ': ' + id + ' is not a line of ' + reg2);
-    return ids.filter((id) => R.nodes.has(id)).slice(0, 3).map((id) => { const s = shown(R.registry, R.nodes.get(id)); return { rel: 'teaches', framework: s.framework, code: s.code, title: s.titles[s.titles.length - 1] || null }; })
+    // a lesson names the lines it only prepares for in `cites.prepares` (each a "prepares" row of the crosswalk; an empty
+    // list: a lesson of everyday life with no line behind it), and the page says so (2026-12-22)
+    const prep = (L.cites || {}).prepares;
+    if (!ids.length && !Array.isArray(prep)) bad(lw + ': a ' + d.subject + ' lesson names the curriculum lines of its design row (`cites.' + key + '`)');
+    for (const id of prep || []) if (!((cw[L.point] || {}).rows || []).some((r) => r.id === id && r.rel === 'prepares')) bad(lw + ': ' + id + ' is no line this point prepares for in the registry');
+    for (const id of ids.concat(prep || [])) if (!R.nodes.has(id)) bad(lw + ': ' + id + ' is not a line of ' + reg2);
+    const cited = ids.map((id) => [id, 'teaches']).concat((prep || []).map((id) => [id, 'prepares']));
+    return cited.filter(([id]) => R.nodes.has(id)).slice(0, 4).map(([id, rel]) => { const s = shown(R.registry, R.nodes.get(id)); return { rel, framework: s.framework, code: s.code, title: s.titles[s.titles.length - 1] || null }; })
       .filter((x, i, all) => all.findIndex((y) => y.code === x.code && y.title === x.title) === i);
   }
   function lessonStandards(d, L, lw) {
@@ -182,7 +187,7 @@ function assemble(loc, opt = {}) {
     // unit: on a kindergarten lesson "reviews Head Start ELOF P-MATH 8" is noise beside the school standard it teaches
     const preschoolOnly = (r) => { const sp = span(r.grade); return !(sp && sp[1] === 0 && unitYear !== 0); };
     const rows = (e.rows || []).filter(preschoolOnly).filter((r) => (L.standards ? L.standards.includes(r.id) : !far(r))).map((r) => Object.assign({}, r, { shown: (L.standardsRel && L.standardsRel[r.id]) || relIn(r) })).sort((a, b) => RANK[a.shown] - RANK[b.shown]).slice(0, 3);
-    return rows.filter((r) => nodeById.has(r.id)).map((r) => { const s = shown(registry, nodeById.get(r.id)); return { rel: r.shown, framework: s.framework, code: s.code, title: s.titles[s.titles.length - 1] || null }; })
+    return rows.filter((r) => nodeById.has(r.id)).map((r) => { const s = shown(registry, nodeById.get(r.id)); return { rel: r.shown, framework: s.framework, code: s.code, title: s.titles[s.titles.length - 1] || null, ...(L.goal ? { goal: L.goal } : {}) }; })
       // two rows that read the same (two objectives under one heading, in a registry without codes) are shown once
       .filter((x, i, all) => all.findIndex((y) => y.rel === x.rel && y.framework === x.framework && y.code === x.code && y.title === x.title) === i);
   }

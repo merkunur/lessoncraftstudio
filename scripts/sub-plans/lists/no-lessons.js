@@ -21,19 +21,23 @@ const POSITIONS = {
   middle: { word: 'midten av skoleåret', meta: 'midt i skoleåret', slug: 'midten-av-skolearet' },
   late: { word: 'slutten av skoleåret', meta: 'mot slutten av skoleåret', slug: 'slutten-av-skolearet' },
 };
+// i barnehagen er det ingen time og ingen klasse
+const opplegg = (G) => (G.id === 's' ? 'Vikaropplegg' : 'Vikartime');
+const lært = (G) => (G.id === 's' ? 'det barna har gjort før' : 'det klassen har lært');
+const kan = (G) => (G.id === 's' ? 'det barna kan' : 'det klassen kan');
 module.exports = {
-  locale: 'no', SUBJECTS, GRADES, POSITIONS,
+  locale: 'no', SUBJECTS, GRADES, POSITIONS, schoolWeeks: 38,
   weekSlug: 'uke',
   slug: (S, G) => 'vikartime-' + S.slug + '-' + G.slug,
   week: (S, G, w, n) => ({
-    title: 'Vikartime i ' + S.word + ', ' + G.word + ': uke ' + w,
-    metaTitle: 'Vikartime ' + S.word + ' ' + G.word + ', uke ' + w + ': repetisjon',
-    metaDescription: 'Vikartime i ' + S.word + ' for ' + G.forIt + ', uke ' + w + ' i skoleåret: ' + n + ' arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.',
+    title: opplegg(G) + ' i ' + S.word + ', ' + G.word + ': uke ' + w,
+    metaTitle: opplegg(G) + ' ' + S.word + ' ' + G.word + ', uke ' + w + ': repetisjon',
+    metaDescription: opplegg(G) + ' i ' + S.word + ' for ' + G.forIt + ', uke ' + w + ' i skoleåret: ' + n + ' arbeidsark som bare repeterer ' + lært(G) + ', 45 minutter, med ferdig vikaropplegg.',
   }),
   fixed: (S, G, P, n) => ({
-    title: 'Vikartime i ' + S.word + ', ' + G.word + ': ' + P.word,
-    metaTitle: 'Vikartime ' + S.word + ' ' + G.word + ': ' + P.word,
-    metaDescription: 'Vikartime i ' + S.word + ' for ' + G.forIt + ' ' + P.meta + ': ' + n + ' arbeidsark som repeterer det klassen kan, 45 minutter, med ferdig vikaropplegg.',
+    title: opplegg(G) + ' i ' + S.word + ', ' + G.word + ': ' + P.word,
+    metaTitle: opplegg(G) + ' ' + S.word + ' ' + G.word + ': ' + P.word,
+    metaDescription: opplegg(G) + ' i ' + S.word + ' for ' + G.forIt + ' ' + P.meta + ': ' + n + ' arbeidsark som repeterer ' + kan(G) + ', 45 minutter, med ferdig vikaropplegg.',
   }),
   SLOTS: require('./_lesson-slots.js'),
   // The order of the file. 'fixed' = the three times of year (LESSONS below), 'weeks' = the weeks of the plan. A group whose

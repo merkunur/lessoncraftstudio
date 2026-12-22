@@ -125,7 +125,7 @@ function place(q, S, key) { // → the names that fit the question
   if (/premier rang/.test(q)) return [at(0, /fenêtre/.test(q) ? 3 : 0)]; if (/dernier rang/.test(q)) return [at(last, /lavabo/.test(q) ? 3 : 0)]; void key; return null;
 }
 const AUTH = { // sentences whose truth is a fact of geometry or measure, written out here on their own
-  'Dans un rectangle, les côtés opposés ont la même longueur.': 1, 'Un triangle peut avoir deux angles droits.': 0, 'Un angle aigu est plus grand qu’un angle droit.': 0, 'Un triangle rectangle a un angle droit.': 1, 'Une figure à quatre côtés a toujours quatre angles droits.': 0, 'Un carré a quatre côtés de même longueur.': 1, 'Le milieu partage un segment en deux parties égales.': 1, 'Tous les rectangles ont quatre côtés de même longueur.': 0,
+  'Dans un rectangle, les côtés opposés ont la même longueur.': 1, 'Un triangle peut avoir deux angles droits.': 0, 'Un rectangle a un seul angle droit.': 0, 'Un triangle rectangle a un angle droit.': 1, 'Une figure à quatre côtés a toujours quatre angles droits.': 0, 'Un carré a quatre côtés de même longueur.': 1, 'Le milieu partage un segment en deux parties égales.': 1, 'Tous les rectangles ont quatre côtés de même longueur.': 0,
   'Un pavé a 8 sommets.': 1, 'Une boule a une face plane.': 0, 'Un cylindre a 12 arêtes.': 0, 'Les faces latérales d’une pyramide sont des triangles.': 1, 'Toutes les pyramides ont une base carrée.': 0, 'Un cube est un pavé particulier.': 1,
   'Le plus gros objet est toujours le plus lourd.': 0, '1 kg de plumes a la même masse que 1 kg de sable.': 1, 'Dans une somme, on peut changer l’ordre des termes.': 1, 'Une différence est le résultat d’une addition.': 0, 'Un crayon est plus long que 1 m.': 0, 'Un adulte est plus grand que 1 m.': 1,
 };
@@ -256,7 +256,7 @@ function keyCheck(where, id, calc, key, opts, $it, $, rows) {
     case 'fsa2': { const m = /^(Le|La) (cube|pavé|pyramide) a \[(\d+)\] (faces?|sommets?|arêtes?) de (plus|moins) que (?:le|la) (cube|pavé|pyramide)/.exec(rest); if (!F(!!m, 'the sentence')) return; const i = /^f/.test(m[4]) ? 0 : /^s/.test(m[4]) ? 1 : 2, d = SOL[m[2]][i] - SOL[m[6]][i]; F(d * (m[5] === 'plus' ? 1 : -1) === +m[3], 'the difference'); return; }
     case 'tetra': F(n.join() === '4,6,4', 'four faces, six edges, four corners'); return;
     case 'motgeo': case 'motcercle': F({ segment: /De A à B, on trace/, milieu: /est à (\d+) cm de A et à \1 cm de B/, point: /petite croix/, centre: /Le point O/, rayon: /segment rouge/, 'diamètre': /segment bleu/, 'angle droit': /équerre/, sommet: /coin/, 'côté': /bord/ }[K].test(full), 'the word'); return;
-    case 'angle': { const a = Number(A('data-fm-angle')); is(a === 90 ? 'droit' : a < 90 ? 'aigu' : 'obtus'); F(a === 90 || Math.abs(a - 90) >= 15, 'too close to a right angle'); return; }
+    case 'angle': { const a = Number(A('data-fm-angle')); is(a === 90 ? 'angle droit' : a < 90 ? 'plus petit' : 'plus grand'); F(a === 90 || Math.abs(a - 90) >= 15, 'too close to a right angle'); return; }
     case 'figure': { const c = $c.find('[data-fm-corner]').length, t = $c.find('[data-fm-tick]').map((i, e) => $(e).attr('data-fm-tick')).get(); is(rest === 'cercle' ? ($c.find('[data-fm-figure] circle').length && !$c.find('[data-fm-figure] polygon').length ? 'cercle' : '?') : ptsOf($c) === 3 ? (c ? 'triangle rectangle' : 'triangle') : c === 0 && t.length === 4 ? 'losange' : c === 1 && t.length < 4 ? 'triangle rectangle' : c >= 1 && t.length === 4 && new Set(t).size === 1 ? 'carré' : 'rectangle'); return; }
     case 'prop': F(/^Le carré/.test(rest) ? n.join() === '4,4' : /^Le rectangle/.test(rest) ? n[0] === 4 : n[0] === 1, 'right angles and sides'); return;
     case 'codage': num(n[0]); return;
@@ -342,6 +342,8 @@ function checkPage(id, lv, v, html, extra, T) {
   });
   const x = norm(cheerio.load((extra || []).map((p) => p.bodyHtml).join(' '), null, false).root().text()); ok(x.length > 80, `${where}: no teacher page`); if (items.length) ok(/Corrigé/.test(x), `${where}: teacher page without the key`);
   ok(!/undefined|NaN|\[object|\{[A-Z]+\}|\*\*/.test(x), `${where}: broken text on the teacher page`);
+  // an answer written before its letter was drawn stands under the letter of the row above
+  for (const e of (((/Corrigé(.*?)(?:Ce qui compte|Conseil|$)/.exec(x) || [])[1]) || '').split(/(?=Exercice \d : )/)) { const l = e.replace(/^\s*Exercice \d : /, '').split(' · ').map((q) => /^\s*([a-l]\)|(rond|carré|triangle|étoile|losange) :)/.test(q)); ok(l.every(Boolean) || !l.some(Boolean), `${where}: the key has an answer without its letter: ${e.trim().slice(0, 60)}`); }
   return { keys, pos };
 }
 const build = (id, lv, v) => (types[id] || loadType(id)).build({ theme: null, difficulty: lv, locale: 'fr', unit: null }, { rng: makeRng(instanceSeed({ typeId: id, theme: null, difficulty: lv, seedEpoch: 1, variant: v, unit: null })), variant: v, seedVariant: v });
@@ -372,7 +374,7 @@ function poisons() {
   }
   const base = IDS.includes('G1-909') ? ['G1-909', 1] : [IDS[0], 1], r0 = build(base[0], base[1], 1), H = r0.bodyHtml, on = (name, h, re, ex = r0.extraPages, id = base[0]) => want(name, judge(() => checkPage(id, base[1], 1, h, ex, null)), re), put = (s) => H.replace(/<\/div>\s*$/, `<span class="fr-t">${s}</span></div>`);
   for (const [s, re] of [['Où est-il?', /no space before/], ['Où est-il ?', /can break before \? !/], ["l'arbre", /straight quote/], ['« oui »', /inside « »/], ['Attends...', /three full stops/], ['5 €', /before €/], ['1234', /thin space/], ['Combien de élèves', /apostrophe/], ['1 jetons', /1 with a plural/], ['une pipe', /forbidden/], ['undefined', /broken text/], ['un [mot]', /in brackets/], ['101', /beyond 100/], ['3\u00a0×\u00a02', /× or ÷/]]) on(`text « ${s} »`, put(s), re);
-  on('no teacher page', H, /no teacher page/, []); on('open slot', put('<b data-s1-slot="x"></b>'), /open picture slot/);
+  on('no teacher page', H, /no teacher page/, []); on('key moved by one letter', H, /without its letter/, r0.extraPages.map((p) => ({ ...p, bodyHtml: p.bodyHtml.replace(/a\) /, '') }))); on('open slot', put('<b data-s1-slot="x"></b>'), /open picture slot/);
   { const $ = cheerio.load(H, null, false), it = $('[data-c3-item]').filter((i, e) => $(e).find('[data-c3-opt]').length > 1).first(), o = it.find('[data-c3-opt]'); o.attr('data-c3-right', '1'); on('two right options', $.html(), /right options/); }
   { const $ = cheerio.load(H, null, false), o = $('[data-c3-item]').filter((i, e) => $(e).find('[data-c3-opt]').length > 1).first().find('[data-c3-opt]'); o.eq(0).attr('data-c3-opt', o.eq(1).attr('data-c3-opt')); on('an option twice', $.html(), /option twice/); }
   { const $ = cheerio.load(H, null, false), it = $('[data-c3-item]').filter((i, e) => $(e).find('[data-c3-opt]').length > 1).first(); it.after(it.clone()); on('an item twice', $.html(), /same item twice/); }

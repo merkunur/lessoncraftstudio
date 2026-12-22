@@ -54,7 +54,7 @@ function klankgroep({ level, v }, rng) {
 function wissel({ level, v }, rng) {
   const Z = B.WISSEL, met = (l) => l.filter((x) => K.P[x[0]]);
   if (level === 1) {
-    const l = mix(rng, [...deal(met(Z.f), 3, v, 'a').map((x) => [x, 0]), ...deal(met(Z.s), 3, v, 'b').map((x) => [x, 1])]), k = mix(rng, [...deal(Z.f.filter((x) => !l.some((y) => y[0] === x)), 2, v, 'c').map((x) => [x, 0]), ...deal(Z.s.filter((x) => !l.some((y) => y[0] === x)), 2, v, 'd').map((x) => [x, 1])]);
+    const l = mix(rng, [...deal(met(Z.f), 3, v, 'a').map((x) => [x, 0]), ...deal(met(Z.s), 3, v, 'b').map((x) => [x, 1])]), k = mix(rng, [...deal(Z.f.filter((x) => x[0] !== 'golf' && !l.some((y) => y[0] === x)), 2, v, 'c').map((x) => [x, 0]), ...deal(Z.s.filter((x) => !l.some((y) => y[0] === x)), 2, v, 'd').map((x) => [x, 1])]);
     K.names(l.map(([x]) => x[0]));
     return [regel(['Zeg het lange woord hardop. Wat hoor je?', 'dui**f** → dui**v**en · hui**s** → hui**z**en']),
       sec('Schrijf het woord voor meer dan één.', () => woordvak(l.map(([x]) => [x[0], x[1], x[0]]), { w: 128, calc: 'meervoud' })),
@@ -99,7 +99,7 @@ function ikvorm({ level, v }, rng) {
     eigen('Wat doe jij na school? Schrijf twee zinnen met ik.', 2)];
   if (level === 2) {
     const l = mix(rng, [...deal(Z.lang, 4, v, 'c').map((x) => [x, 0]), ...deal(Z.dubbel, 4, v, 'd').map((x) => [x, 1]), ...deal(Z.vz, 4, v, 'e').map((x) => [x, 2])]);
-    return [regel(['Schrijf wat je hoort: lopen → ik l**oo**p · zitten → ik zi**t** · lezen → ik lee**s**.', 'Aan het eind van een woord staat nooit een dubbele medeklinker, en ook geen v of z.']),
+    return [regel(['Schrijf wat je hoort: lopen → ik l**oo**p · zitten → ik zi**t** · lezen → ik lee**s**.', 'Aan het eind staat nooit een dubbele medeklinker en ook geen v of z.']),
       sec('Schrijf de ik-vorm.', () => woordvak(l.map(([[a, b]]) => [`${a} → ik`, b]), { w: 118, calc: 'ikvorm' })),
       sec('Maak de zin af met het werkwoord achteraan.', () => gat(deal(Z.ikzin, 4, v, 'f')))];
   }
@@ -236,7 +236,7 @@ function bijv({ level, v }, rng) {
     sec('Vul in. Gebruik het woord achteraan.', () => gat(l.map(([[a, n, k, e]]) => (a === 'het' ? `een [${k}] ${n}, het [${e}] ${n}|${k}` : `een [${e}] ${n}, de [${e}] ${n}|${k}`)).slice(0, 7), { w: 104 })),
     sec('Maak de zin af.', () => gat(deal(Z.zin, 3, v, 'c'), { w: 104 }))]; }
   const T = nth(Z.tekst, v), blank = T.z.map((s) => s.split('|')[0]), hints = T.z.flatMap((s) => s.split('|')[1].split(', '));
-  return [bank(rng.shuffle(hints), { head: 'Kies en schrijf goed:' }), sec('Maak de beschrijving af. Elk woord past één keer. Soms komt er een e bij.', () => gatTekst(blank, { t: T.t, w: 96 })),
+  return [bank(rng.shuffle(hints), { head: 'Kies en schrijf goed:' }), sec('Maak de beschrijving af. Gebruik elk woord één keer. Soms komt er een e bij.', () => gatTekst(blank, { t: T.t, w: 96 })),
     sec('In elke zin staat een fout. Schrijf het woord goed op.', () => herstel(deal(Z.fout, 3, v, 'd'), 120)),
     eigen('Beschrijf een dier. Gebruik zes bijvoeglijke naamwoorden en onderstreep ze.', 4)];
 }
@@ -304,7 +304,7 @@ function tie({ level, v }, rng) {
     sec('Welk woord is goed geschreven?', () => kies(rng, deal(Z.tie, 4, v + 1, 'a').map(([w, c]) => [c.replace('…', '___'), w, [w.replace(/tie$/, 'sie')]]), { calc: 'spelling' })),
     eigen('Schrijf een zin over een vakantie of een traktatie.', 1)];
   if (level === 2) return [R, sec('Maak de zin af. De eerste letters helpen je.', () => aanwijzing(deal(Z.tie, 8, v, 'b'), { first: 2, w: 180 })),
-    dictee(deal(Z.zin, 4, v, 'c').map((s) => [/\[([^\]]+)\]/.exec(s)[1], s.replace(/\[[^\]]+\]/, '…')]))];
+    dictee(deal(Z.zin.filter((s) => !/politie|vakantie/.test(s)), 4, v, 'c').map((s) => [/\[([^\]]+)\]/.exec(s)[1], s.replace(/\[[^\]]+\]/, '…')]))];
   const l = mix(rng, [...deal(Z.anders, 2, v, 'd').map((x) => [x, 0]), ...deal(Z.tie, 4, v, 'e').map((x) => [x, 1])]);
   return [regel('De meeste woorden eindigen op tie. Maar onthoud: **spinazie**, **familie**, **televisie**, **discussie** en **provincie**.'), sec('Maak de zin af. Let op het eind van het woord.', () => aanwijzing(l.map((x) => x[0]), { first: 3, w: 180 })),
     dictee(deal(Z.zin, 4, v, 'f').map((s) => [/\[([^\]]+)\]/.exec(s)[1], s.replace(/\[[^\]]+\]/, '…')])),
@@ -341,7 +341,7 @@ const NIEUW = {
   klein: { title: 'Balletje, bloempje, kettinkje: verkleinwoorden', aim: 'Het kind maakt verkleinwoorden met etje, pje en kje en kent een paar uitzonderingen.', hint: { 1: 'Zeg het grote en het kleine woord na elkaar. De uitgang hoor je bijna altijd.', 2: 'Voor elk verkleinwoord staat het: de bal, maar het balletje. In Vlaanderen hoor je ook balleke; op school schrijf je balletje.', 3: 'Tekeningetje en leerlingetje zijn anders dan kettinkje. Het kind onthoudt ze als uitzondering.' }, fn: klein },
   elen: { title: 'Wandelen, tekenen, luisteren: geen dubbele letter', aim: 'Het kind schrijft elen, enen en eren met één medeklinker en hoort het verschil met woorden als vertellen en beginnen.', hint: { 1: 'De klank ‘uh’ is niet kort zoals in zitten. Daarom geldt de regel van de dubbele letter hier niet.', 2: 'Sleutel wordt sleutelen, schommel wordt schommelen: het kleinere woord helpt.', 3: 'Laat het kind het woord overdreven zeggen en klappen op het deel dat het hardst klinkt.' }, fn: elen },
   pv: { title: 'De persoonsvorm vinden: maak er een vraag van', aim: 'Het kind vindt de persoonsvorm met de vraagproef, de tijdproef en de getalproef.', hint: { 1: 'Vraagwoorden als wie of waar tellen niet mee: het gaat om een vraag waarop je ja of nee zegt.', 2: 'Laat de vraagproef hardop doen. Bij ‘Elke dag fietst Emma’ wordt het: Fietst Emma elke dag naar school?', 3: 'Bij twee werkwoorden wijst een kind vaak het laatste aan. De vraagproef laat zien welk werkwoord verhuist.' }, fn: pv },
-  bijv: { title: 'Een groot huis, een grote tuin: het bijvoeglijk naamwoord', aim: 'Het kind kiest tussen groot en grote en schrijft de lange vorm goed: grote, dikke, lieve.', hint: { 1: 'Zet eerst de of het voor het woord. Alleen bij een het-woord met een ervoor valt de e weg.', 2: 'Een kind dat thuis een andere taal spreekt, heeft hier vaak een lijstje met de- en het-woorden bij nodig.', 3: 'Lees de beschrijving van het dier samen terug: ziet een ander kind het dier voor zich?' }, fn: bijv },
+  bijv: { title: 'Een groot huis, een grote tuin: het bijvoeglijk naamwoord', aim: 'Het kind kiest tussen groot en grote en schrijft de lange vorm goed: grote, dikke, lieve.', hint: { 1: 'Zet eerst de of het voor het woord. Alleen bij een het-woord met een ervoor valt de e weg.', 2: 'Een kind dat thuis een andere taal spreekt, heeft hier vaak een lijstje met de- en het-woorden bij nodig.', 3: 'Lees de beschrijving van het dier samen terug: ziet een ander kind het dier voor zich? Bij opdracht 1 past soms ook een ander woord. Het is goed als het klopt met of zonder e.' }, fn: bijv },
   oudnieuw: { title: 'Oude en nieuwe woorden', aim: 'Het kind merkt dat een taal verandert: woorden verdwijnen, woorden komen erbij.', hint: { 1: 'Vraag wie thuis nog een van de oude woorden hoort. Een oud woord is niet fout.', 2: 'De gulden, het kwartje en het dubbeltje waren geld tot de euro kwam, in 2002.', 3: 'Bij A bestaat er iets nieuws, bij B is het ding verdwenen, bij C is alleen het woord veranderd. Een klasgenoot of een buurvrouw interviewen mag ook.' }, fn: oudnieuw },
   iwoord: { title: 'Liter, kilo, benzine: je hoort ie en schrijft i', aim: 'Het kind onthoudt woorden waarin je ie hoort en i schrijft.', hint: { 1: 'Dit zijn weetwoorden: lezen, goed kijken, bedekken, opschrijven, controleren.', 2: 'Laat de woorden in twee rijtjes op een muurblad zetten: i en ie.', 3: 'De regel helpt niet altijd. Het kind mag bij twijfel in het woordenboek kijken.' }, fn: iwoord },
   cwoord: { title: 'Cent of cola? De c klinkt als s of k', aim: 'Het kind leest en schrijft woorden met een c en gebruikt de letter erna om de klank te kiezen.', hint: { 1: 'Lees de woorden eerst samen. Een cavia, een camping of een clown kennen de meeste kinderen wel van horen, niet van lezen.', 2: 'De ch van school en lach is een andere klank. Die doet op dit blad niet mee.', 3: 'De regel klopt bijna altijd. Kinderen vinden zelf een uitzondering als cello, dat uit het Italiaans komt.' }, fn: cwoord },

@@ -5545,5 +5545,437 @@
   "G2-673": {
     "title": "Een brief schrijven",
     "instruction": "Lees de brief en kijk naar de envelop. Schrijf daarna zelf een korte brief."
+  },
+  "G3-101": {
+    "title": "Klankgroepen in lange woorden: tomaten en kapotte",
+    "instruction": "Verdeel de lange woorden in klankgroepen. Doe daarna het dictee."
+  },
+  "G3-102": {
+    "title": "Duif en duiven, huis en huizen",
+    "instruction": "Schrijf het woord voor meer dan één. Soms verandert de letter niet."
+  },
+  "G3-103": {
+    "title": "Zinnendictee: luister, schrijf en kijk na",
+    "instruction": "Luister, zeg de hele zin na en schrijf hem op. Kijk hem daarna na."
+  },
+  "G3-104": {
+    "title": "Van lopen naar loop: de ik-vorm",
+    "instruction": "Schrijf de ik-vorm. Let op de klankgroep en op v en z."
+  },
+  "G3-105": {
+    "title": "Ik werk, jij werkt, hij werkt: ik-vorm plus t",
+    "instruction": "Vul het schema in en schrijf het werkwoord in de zin."
+  },
+  "G3-106": {
+    "title": "Loop jij of loopt hij? Als jij achter het werkwoord staat",
+    "instruction": "Kies en schrijf het werkwoord. Staat jij erachter?"
+  },
+  "G3-107": {
+    "title": "Ik word, hij wordt: werkwoorden met een d",
+    "instruction": "Schrijf het werkwoord met d of dt. Denk aan lopen."
+  },
+  "G3-108": {
+    "title": "Maakte of speelde? Verleden tijd met te of de",
+    "instruction": "Schrijf de verleden tijd voor ik en voor wij."
+  },
+  "G3-109": {
+    "title": "Balletje, bloempje, kettinkje: verkleinwoorden",
+    "instruction": "Maak elk woord klein en schrijf het in het goede vak."
+  },
+  "G3-110": {
+    "title": "Wandelen, tekenen, luisteren: geen dubbele letter",
+    "instruction": "Zet de woorden in het goede vak en doe het dictee."
+  },
+  "G3-111": {
+    "title": "De persoonsvorm vinden: maak er een vraag van",
+    "instruction": "Zoek de persoonsvorm met de vraagproef en de tijdproef."
+  },
+  "G3-112": {
+    "title": "Een groot huis, een grote tuin: het bijvoeglijk naamwoord",
+    "instruction": "Schrijf het woord met of zonder e. Let op de klankgroep."
+  },
+  "G3-113": {
+    "title": "Oude en nieuwe woorden",
+    "instruction": "Zoek uit welke woorden oud zijn en welke nieuw."
+  },
+  "G3-114": {
+    "title": "Liter, kilo, benzine: je hoort ie en schrijft i",
+    "instruction": "Schrijf je i of ie? Vul in en doe daarna het dictee."
+  },
+  "G3-115": {
+    "title": "Cent of cola? De c klinkt als s of k",
+    "instruction": "Maak de zin af met een woord met c."
+  },
+  "G3-116": {
+    "title": "Politie en vakantie: woorden op tie",
+    "instruction": "Maak de zin af met een woord op tie. Doe daarna het dictee."
+  },
+  "G3-117": {
+    "title": "Foto’s, baby’s en ’s ochtends: de apostrof",
+    "instruction": "Met of zonder apostrof? Schrijf het woord voor meer dan één."
+  },
+  "G3-448": {
+    "title": "Langer maken: d, t of b aan het eind",
+    "instruction": "Schrijf eerst het lange woord en dan het korte woord."
+  },
+  "G3-444": {
+    "title": "Zelf spelling oefenen met een woordkaartenbak",
+    "instruction": "Maak vier woordkaarten met de moeilijke plek en een eigen zin."
+  },
+  "G3-668": {
+    "title": "De foutendetective: ik kijk mijn tekst na",
+    "instruction": "Zoek tien fouten in de tekst en schrijf de woorden goed op."
+  },
+  "G3-443": {
+    "title": "Mededeling, vraag, bevel of uitroep",
+    "instruction": "Zet het goede leesteken en maak van een zin een vraag."
+  },
+  "G3-662": {
+    "title": "De komma in een opsomming",
+    "instruction": "Zet de komma’s die vergeten zijn en schrijf een opsomming."
+  },
+  "G3-971": {
+    "title": "Zinnen verbinden: omdat, als, maar, toen",
+    "instruction": "Kies het woord dat past en maak van twee zinnen één zin."
+  },
+  "G3-663": {
+    "title": "Wat zegt ze? Aanhalingstekens",
+    "instruction": "Zet de dubbele punt, de hoofdletter en de aanhalingstekens."
+  },
+  "G3-664": {
+    "title": "Wie zegt het? Vooraan, achteraan, dubbele punt",
+    "instruction": "Zet de spreker achteraan en let op de komma."
+  },
+  "G3-829": {
+    "title": "Signaalwoorden: want, daarom, maar, daarna",
+    "instruction": "Kies het signaalwoord dat past en geef antwoord op de vraag."
+  },
+  "G3-654": {
+    "title": "Nu of vroeger? Tegenwoordige en verleden tijd",
+    "instruction": "Vul de andere tijd in. Kijk ook naar het eerste woord van de zin."
+  },
+  "G3-655": {
+    "title": "Liep, zag en at: sterke werkwoorden",
+    "instruction": "Schrijf de verleden tijd en zet het verhaal in de verleden tijd."
+  },
+  "G3-984": {
+    "title": "Zonnig en vriendelijk: woorden op ig en lijk",
+    "instruction": "Maak een woord op ig of lijk en zet het in de zin."
+  },
+  "G3-653": {
+    "title": "Van woord naar naamwoord: ing en heid",
+    "instruction": "Maak een naamwoord op ing of heid en zet het in de zin."
+  },
+  "G3-450": {
+    "title": "Woorden in stukken: voorvoegsel, stam, achtervoegsel",
+    "instruction": "Haal het woord uit elkaar en maak er een nieuw woord mee."
+  },
+  "G3-659": {
+    "title": "Zinsdelen: wat hoort bij elkaar?",
+    "instruction": "Zet strepen tussen de zinsdelen en begin de zin anders."
+  },
+  "G3-661": {
+    "title": "Het onderwerp: wie of wat?",
+    "instruction": "Omcirkel het onderwerp en zet er een ander onderwerp voor in de plaats."
+  },
+  "G3-536": {
+    "title": "Onderwerp en persoonsvorm passen bij elkaar",
+    "instruction": "Kies het werkwoord en schrijf op om wie het gaat."
+  },
+  "G3-530": {
+    "title": "Benoem de woordsoorten",
+    "instruction": "Schrijf onder elk woord wat voor woord het is."
+  },
+  "G3-657": {
+    "title": "Groot, groter, grootst",
+    "instruction": "Schrijf de trap van het woord en vergelijk twee dieren."
+  },
+  "G3-934": {
+    "title": "Voorzetsels: in, onder, tijdens, zonder",
+    "instruction": "Zoek uit of het stukje zegt waar, wanneer of hoe."
+  },
+  "G3-658": {
+    "title": "Woorden voor gevoel: de vreugde, de moed",
+    "instruction": "Kies het woord dat past en schrijf het naamwoord."
+  },
+  "G3-454": {
+    "title": "Onzinwoorden: welke woordsoort is het?",
+    "instruction": "Zoek uit wat voor woord het is en schrijf op hoe je dat weet."
+  },
+  "G3-442": {
+    "title": "Verzamelwoorden en wat eronder valt",
+    "instruction": "Schrijf het verzamelwoord en ga van ruim naar precies."
+  },
+  "G3-449": {
+    "title": "Samenstellingen: het laatste deel beslist",
+    "instruction": "Kijk naar het laatste deel: de of het?"
+  },
+  "G3-970": {
+    "title": "Uitdrukkingen: wat betekent dat echt?",
+    "instruction": "Welke uitdrukking past bij wat er gebeurt?"
+  },
+  "G3-665": {
+    "title": "Zoeken in het woordenboek",
+    "instruction": "Bij welk woord zoek je, en welke betekenis past?"
+  },
+  "G3-986": {
+    "title": "Eén woord in veel talen",
+    "instruction": "Vul de woorden van andere talen in en zoek wat op elkaar lijkt."
+  },
+  "G3-262": {
+    "title": "Fries, streektaal en Vlaams: hoe zeg jij het?",
+    "instruction": "Schrijf het woord op dat iedereen kent en zeg waar je het hoort."
+  },
+  "G3-707": {
+    "title": "Praten en schrijven: wat is anders?",
+    "instruction": "Schrijf de praatzin zoals in een verslag."
+  },
+  "G3-977": {
+    "title": "Niet steeds ‘en toen’: andere tijdwoorden",
+    "instruction": "Begin de zin met een ander tijdwoord. Let op de volgorde."
+  },
+  "G3-699": {
+    "title": "Spannend vertellen met sterke woorden",
+    "instruction": "Kies sterke woorden en schrijf het verhaal spannender op."
+  },
+  "G3-781": {
+    "title": "Typen: een tekst maken op de computer",
+    "instruction": "Zoek de fouten in de getypte tekst en typ hem zonder fouten."
+  },
+  "G3-459": {
+    "title": "Is mijn handschrift goed leesbaar?",
+    "instruction": "Geef een tip bij elk handschrift en kijk naar je eigen zin."
+  },
+  "G3-670": {
+    "title": "Voor het lezen: wat weet ik al?",
+    "instruction": "Schrijf op wat je al weet en wat je wilt weten. Lees daarna."
+  },
+  "G3-671": {
+    "title": "Tijdens het lezen: zoek de sleutelwoorden",
+    "instruction": "Zoek de sleutelwoorden in de tekst en beantwoord het leesdoel."
+  },
+  "G3-973": {
+    "title": "Wat betekent dat woord? Zoek het in de tekst",
+    "instruction": "Kies de betekenis en schrijf op welke woorden je hielpen."
+  },
+  "G3-672": {
+    "title": "Het belangrijkste van elke alinea",
+    "instruction": "Schrijf een tussenkopje en het belangrijkste van elke alinea."
+  },
+  "G3-465": {
+    "title": "Leesdetective: waar, niet waar of staat er niet",
+    "instruction": "Controleer elke zin en schrijf op in welke alinea je het vond."
+  },
+  "G3-676": {
+    "title": "Welk boek past bij mij? Kaft en flaptekst",
+    "instruction": "Lees de flapteksten, zoek de soort en kies een boek."
+  },
+  "G3-982": {
+    "title": "Een heel boek lezen: mijn leeslogboek",
+    "instruction": "Houd bij wat er gebeurt en maak zinnen over je boek."
+  },
+  "G3-680": {
+    "title": "Luisteren naar een luisterboek",
+    "instruction": "Luister en schrijf op wie, waar en wat er gebeurt."
+  },
+  "G3-678": {
+    "title": "Praten over een verhaal: wat zou jij doen?",
+    "instruction": "Kies twee vragen, schrijf je antwoord op en praat erover."
+  },
+  "G3-981": {
+    "title": "Twee boeken van dezelfde schrijver",
+    "instruction": "Zoek uit wat typisch is voor deze schrijver."
+  },
+  "G3-780": {
+    "title": "Een boekrecensie schrijven",
+    "instruction": "Haal de zin weg die het slot verklapt en schrijf een recensie."
+  },
+  "G3-677": {
+    "title": "De boekbespreking voorbereiden",
+    "instruction": "Maak kaarten met steekwoorden en bedenk vragen van de klas."
+  },
+  "G3-502": {
+    "title": "Waar staat dat in het verhaal?",
+    "instruction": "Zoek het antwoord en schrijf de alinea erbij."
+  },
+  "G3-679": {
+    "title": "In de schoenen van de hoofdpersoon",
+    "instruction": "Schrijf het gevoel op en hoe je dat weet."
+  },
+  "G3-941": {
+    "title": "Hoofdpersoon en bijfiguren",
+    "instruction": "Vul in wie de hoofdpersoon en de bijfiguur zijn en wat zij doen."
+  },
+  "G3-574": {
+    "title": "Wie vertelt het verhaal?",
+    "instruction": "Zoek de verteller en laat daarna een ander vertellen."
+  },
+  "G3-697": {
+    "title": "De spanningsboog",
+    "instruction": "Zet zes stukken in de boog en zoek waar de spanning stijgt."
+  },
+  "G3-980": {
+    "title": "Bos, zee of kasteel: de plek maakt het verhaal",
+    "instruction": "Zoek de plek en bedenk wat daar kan gebeuren."
+  },
+  "G3-978": {
+    "title": "De les van de fabel",
+    "instruction": "Lees de fabel en zoek de les, ook in iets van nu."
+  },
+  "G3-979": {
+    "title": "Sprookje, fabel of volksverhaal?",
+    "instruction": "Zoek de aanwijzing: waaraan zie je wat voor verhaal het is?"
+  },
+  "G3-685": {
+    "title": "Gedichten ontdekken: rijm, vergelijking, herhaling",
+    "instruction": "Zoek de rijmparen en een vergelijking met als."
+  },
+  "G3-983": {
+    "title": "Schrijf een elfje",
+    "instruction": "Tel de woorden van een elfje en schrijf er zelf een."
+  },
+  "G3-686": {
+    "title": "Een tekst voorbereiden om voor te lezen",
+    "instruction": "Zet zelf pauzes en klemtonen in de tekst en lees voor."
+  },
+  "G3-684": {
+    "title": "Verhaal, gedicht of toneelstuk?",
+    "instruction": "Welke tekst is wat? Schrijf op waaraan je het ziet."
+  },
+  "G3-688": {
+    "title": "Stilstaande beelden: laat zien wat er gebeurt",
+    "instruction": "Teken drie beelden van het verhaal en speel ze."
+  },
+  "G3-689": {
+    "title": "Een klein toneelstuk: De leeuw en de muis",
+    "instruction": "Kies hoe je de zin zegt en wat je erbij doet."
+  },
+  "G3-674": {
+    "title": "Waar zoek ik het op?",
+    "instruction": "Kies een bron en zoek één vraag echt op."
+  },
+  "G3-469": {
+    "title": "Slim zoeken op internet: zoekwoorden",
+    "instruction": "Bekijk de zoekresultaten: antwoord, advertentie of iets anders?"
+  },
+  "G3-763": {
+    "title": "Wie schreef de tekst en waarom?",
+    "instruction": "Wie schreef de tekst en wat wil de schrijver?"
+  },
+  "G3-468": {
+    "title": "Informatie, reclame of mening? Bronnen controleren",
+    "instruction": "Vergelijk twee bronnen. Wat is hetzelfde en wat niet?"
+  },
+  "G3-673": {
+    "title": "Weetje, stappenplan of regels: tekstsoorten",
+    "instruction": "Wat voor tekst is het? Schrijf op waaraan je het ziet."
+  },
+  "G3-975": {
+    "title": "Kaart, schema en tekst samen lezen",
+    "instruction": "Schrijf het vak op en zeg waar je iets vindt."
+  },
+  "G3-758": {
+    "title": "Strips lezen: tekstballon, denkwolkje, geluidswoord",
+    "instruction": "Lees de strip, geef antwoord en teken een nieuw plaatje."
+  },
+  "G3-266": {
+    "title": "Een fabel als strip tekenen",
+    "instruction": "Kies wat je tekent en wat er in de ballon staat."
+  },
+  "G3-439": {
+    "title": "Wat lezen wij graag? Een enquête",
+    "instruction": "Tel de streepjes, reken uit en schrijf een boekentip."
+  },
+  "G3-976": {
+    "title": "Luisteren: wat is het belangrijkste?",
+    "instruction": "Luister twee keer. Zet de stappen op volgorde en kies het antwoord."
+  },
+  "G3-974": {
+    "title": "Aantekeningen maken en ordenen",
+    "instruction": "Schrijf bij elk kopje twee steekwoorden."
+  },
+  "G3-675": {
+    "title": "Van aantekeningen naar een informatieve tekst",
+    "instruction": "Schrijf een tekst met een alinea bij elk vak."
+  },
+  "G3-693": {
+    "title": "Bij het onderwerp blijven",
+    "instruction": "Ga in op wat een ander zegt en geef een reden."
+  },
+  "G3-695": {
+    "title": "Samenvatten en doorvragen",
+    "instruction": "Vat samen wat je hoort en stel een vraag die verder helpt."
+  },
+  "G3-692": {
+    "title": "Ruzie? Zeg het met een ik-boodschap",
+    "instruction": "Maak van een jij-boodschap een ik-boodschap."
+  },
+  "G3-691": {
+    "title": "De klassenvergadering: jouw punt op de agenda",
+    "instruction": "Schrijf een agendabriefje en bedenk een oplossing."
+  },
+  "G3-696": {
+    "title": "Je of u? Zo spreek je iemand aan",
+    "instruction": "Kies het goede woord en stel de vraag nog eens met u."
+  },
+  "G3-263": {
+    "title": "Zo bedoelde ik het niet: misverstanden oplossen",
+    "instruction": "Welke vraag helpt om het misverstand op te lossen?"
+  },
+  "G3-458": {
+    "title": "Ideeën verzamelen in een woordweb",
+    "instruction": "Vul het woordweb en maak een woordbank."
+  },
+  "G3-698": {
+    "title": "Samen een verhaal bedenken",
+    "instruction": "Vul het plan aan en bedenk hoe het verhaal afloopt."
+  },
+  "G3-700": {
+    "title": "Controlelijst voor je verhaal",
+    "instruction": "Kijk het verhaal na met vijf vragen en schrijf een stuk opnieuw."
+  },
+  "G3-701": {
+    "title": "Tips en tops: elkaars verhaal bespreken",
+    "instruction": "Schrijf een top, een vraag en een tip bij het verhaal."
+  },
+  "G3-702": {
+    "title": "De nette versie: titel, kantlijn en alinea’s",
+    "instruction": "Zoek waar een nieuwe alinea begint en schrijf er een netjes over."
+  },
+  "G3-704": {
+    "title": "Voor wie schrijf ik? Denk aan je lezer",
+    "instruction": "Schrijf hetzelfde nieuws voor twee lezers."
+  },
+  "G3-703": {
+    "title": "Een verslag: wie, wat, waar, wanneer, hoe, waarom",
+    "instruction": "Schrijf een verslag met de antwoorden op zes vragen."
+  },
+  "G3-457": {
+    "title": "Een brief aan de directeur: een verzoek met reden",
+    "instruction": "Zoek het verzoek en de reden en schrijf zelf een brief."
+  },
+  "G3-694": {
+    "title": "Mijn mening met goede argumenten",
+    "instruction": "Bouw je mening met twee argumenten en een voorbeeld."
+  },
+  "G3-705": {
+    "title": "Gevonden voorwerpen: beschrijf het precies",
+    "instruction": "Kies een voorwerp en vul het briefje voor de conciërge in."
+  },
+  "G3-683": {
+    "title": "Een interview houden",
+    "instruction": "Maak gesloten vragen open en maak een plan voor je interview."
+  },
+  "G3-681": {
+    "title": "Mijn spreekbeurt voorbereiden",
+    "instruction": "Maak een plan en een spiekbriefje voor je spreekbeurt."
+  },
+  "G3-682": {
+    "title": "Luisteren naar een spreekbeurt: top en tip",
+    "instruction": "Luister naar een spreekbeurt en schrijf een top en een tip."
+  },
+  "G3-690": {
+    "title": "Mijn leerkaart: dit kan ik nu",
+    "instruction": "Kleur elk eiland en maak de zinnen over dit jaar af."
   }
 }

@@ -102,7 +102,7 @@ function keyCheck(where, id, calc, key, o, $it, $) {
     case 'rolwie': is((Q.ROLWIE.find((x) => x[0] === rest) || [])[1]); break;
     case 'netjes': { const m = Q.VRAAGNET.find((x) => x[1] === rest); is(m && m[1]); ok(/\?$/.test(key) && others.every((x) => !/alsjeblieft|alstublieft/.test(x)), `${where}: ${key}`); break; }
     case 'alst': is(/(^|[^a-z])(u|uw)([^a-z]|$)/.test(rest) ? 'alstublieft' : /(^|[^a-z])(je|jij|jouw|jullie)([^a-z]|$)/i.test(rest) ? 'alsjeblieft' : (Q.ALST.find((x) => x[0] === rest) || [])[1]); break;
-    case 'stap': { const L = Q.STAP3.map((x) => x[1]).concat(Q.STAP5.map((x) => x[2]), [['Kijk goed naar het woord.', 'Lees het woord hardop.', 'Dek het woord af.', 'Schrijf het woord uit je hoofd.', 'Kijk na: klopt elke letter?']]).find((l) => l.includes(rest)); is(L && L.indexOf(rest) + 1); break; }
+    case 'stap': { const L = Q.STAP3.map((x) => x[1]).concat(Q.STAP5.map((x) => x[2]), [['Lees het woord hardop.', 'Kijk daarna goed naar elke letter.', 'Dek het woord af.', 'Schrijf het woord uit je hoofd.', 'Kijk na: klopt elke letter?']]).find((l) => l.includes(rest)); is(L && L.indexOf(rest) + 1); break; }
     case 'kopie': is(r[0] === r.slice(1).join(':') ? 'goed' : 'nog niet'); break;
     case 'teken': is(['.', '?', '!'].find((m) => Q.ZINSOORT[m].includes(rest))); ok((key === '?') === /^(Wie|Wat|Waar|Wanneer|Hoe|Waarom|Welke?|Heb|Is|Mag|Kom|Wil|Ga|Kun|Ben|Zijn|Doe|Weet|Zullen|Slaapt|Houd|Hebben|Kan)(?= )/.test(rest) && !(key !== '?' && /^(Wie|Waarom|Waar|Wanneer) /.test(rest)) || (key === '!' && /^(Wat|Kom|Ga|Doe|Hoe) /.test(rest)), `${where}: « ${rest}${key} » does not look like its kind`); break;
     case 'voeg': { const m = Q.VOEG.find((x) => x[0] === rest); is(m && m[1]); if (m) chosen(m[3]); break; }

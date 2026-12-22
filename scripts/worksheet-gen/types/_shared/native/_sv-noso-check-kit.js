@@ -24,7 +24,9 @@
  * far longer than every wrong one, and the right answer's place goes round (first, second, third) through a type's cards.
  *
  * Förskoleklass and årskurs 1: the teacher reads every question and every option aloud (`say` puts a small ear before the
- * question); förskoleklass options are pictures or tick and cross only.
+ * question); förskoleklass options are pictures or tick and cross only. `say` 'f' (förskoleklass, review 2026-12-22): the ear
+ * stands in a place of 30 px, where the check prints the card's picture mark (scripts/assessments/lib/listen-marks.js): the adult
+ * says "Sätt fingret på stjärnan. Lyssna: …", so a child who does not read knows which card is meant.
  */
 'use strict';
 const KIT = require('../de-check-kit.js');
@@ -32,6 +34,8 @@ const KIT = require('../de-check-kit.js');
 const CSS = `[data-dec] .ns-s{font-family:'Nunito',sans-serif;font-weight:700;font-size:16px;line-height:1.35;color:${KIT.INK};padding:5px 12px;border:2px solid #C8BFAE;border-radius:12px;background:#FFFDF8;align-self:flex-start}
 [data-dec] .ns-q{font-family:'Nunito',sans-serif;font-weight:800;font-size:16px;line-height:1.3;color:${KIT.TEAL};display:flex;gap:6px;align-items:flex-start}
 [data-dec] .ns-q svg{flex:0 0 auto;margin-top:2px}
+[data-dec] .ns-q .ns-mark{flex:0 0 30px;width:30px;height:30px;display:flex;align-items:center;justify-content:center;line-height:0}
+[data-dec] .ns-q .ns-mark svg{margin-top:0}
 [data-dec] .ns-pics{display:flex;gap:9px;align-items:stretch}
 [data-dec] .ns-pics .dec-o{padding:3px 7px;border-radius:14px;flex-direction:column;gap:2px;justify-content:flex-start;font-size:14px;line-height:1.15;min-width:82px}
 [data-dec] .ns-yn .dec-o{padding:3px 6px;min-width:56px}
@@ -128,7 +132,7 @@ function card(rng, it, say) {
     opts = placed(rng, it, { text: it.right, ok: true }, it.wrong.map((text) => ({ text, ok: false })));
   }
   const top = it.f && it.f.top ? pic(it.f) : '';                  // (a table or a diagram stands under the question, at its own width)
-  const body = (it.s ? `<div class="ns-s">${KIT.esc(it.s)}</div>` : '') + `<div class="ns-q">${say ? EAR : ''}<span>${KIT.esc(it.q)}</span></div>` + top + `<div class="dec-opts${row}">${opts.map(KIT.opt).join('')}</div>`;
+  const body = (it.s ? `<div class="ns-s">${KIT.esc(it.s)}</div>` : '') + `<div class="ns-q"${say === 'f' ? ' style="align-items:center;gap:8px"' : ''}>${say === 'f' ? `<span class="ns-mark">${EAR}</span>` : say ? EAR : ''}<span>${KIT.esc(it.q)}</span></div>` + top + `<div class="dec-opts${row}">${opts.map(KIT.opt).join('')}</div>`;
   const attrs = `data-ns-item="${hash(keyOf(it))}"`;
   if (!it.f || top) return KIT.card(`<div style="display:flex;flex-direction:column;gap:6px">${body}</div>`, attrs);
   return KIT.card(`<div style="display:flex;align-items:center;gap:14px">${pic(it.f, it.fpx || FIG)}<div style="display:flex;flex-direction:column;gap:6px;min-width:0;flex:1">${body}</div></div>`, attrs);

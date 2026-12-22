@@ -847,7 +847,7 @@
     "instruction": "Dra ett streck från varje mat till gruppen den hör till."
   },
   "K-203": {
-    "title": "Mat vi äter ofta och mat till fest",
+    "title": "Vardagsmat och festmat",
     "instruction": "Dra ett streck från varje bild till rätt ruta."
   },
   "K-204": {
@@ -1626,7 +1626,7 @@
     "instruction": "Ta hjälp av alfabetet och numrera korten så att orden kommer i bokstavsordning."
   },
   "G1-263": {
-    "title": "Alfabetisk ordning: skriv om orden",
+    "title": "Alfabetisk ordning: numrera och skriv av",
     "instruction": "Numrera korten och skriv sedan av orden i rätt ordning på raderna.",
     "printTitle": "Alfabetisk ordning: numrera och skriv av orden"
   },
@@ -1852,7 +1852,7 @@
   },
   "K-314": {
     "title": "Singular och plural: skriv pluralformen",
-    "instruction": "Skriv ordet för flera utan streck."
+    "instruction": "Skriv ordet för fler än en på raden."
   },
   "G1-293": {
     "title": "Substantiv och verb",
@@ -1936,7 +1936,7 @@
   },
   "G1-304": {
     "title": "Skriv ordet med alla ledtrådar",
-    "instruction": "Hitta ordet i ordbanken. Skriv en bokstav i varje ruta efter första bokstaven."
+    "instruction": "Hitta ordet i ordbanken. Skriv ordet på raden. Rutorna visar hur många bokstäver ordet har."
   },
   "K-317": {
     "title": "Veckans bokstav: {U} {L}",
@@ -2016,7 +2016,7 @@
   },
   "G3-377": {
     "title": "Division med rest: ringa in högarna",
-    "instruction": "Ringa in grupper med lika många som det andra talet i varje samling. Skriv hur många grupper du fick och hur många bilder som blev över.",
+    "instruction": "Det andra talet visar hur många det ska vara i varje grupp. Ringa in grupperna. Skriv hur många grupper det blev och hur många bilder som blev över.",
     "printTitle": "Division med rest: ringa in grupper"
   },
   "K-325": {
@@ -2431,7 +2431,7 @@
   },
   "K-357": {
     "title": "Källsortering",
-    "instruction": "Allt är tomt eller slut. Dra ett streck till rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor."
+    "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Dra ett streck från varje sak till rätt tunna. Tunnorna kan se annorlunda ut där ni bor."
   },
   "G1-350": {
     "title": "Fyll i rätt ord",
@@ -2487,7 +2487,7 @@
   },
   "K-362": {
     "title": "Kroppens delar: vad saknas?",
-    "instruction": "På varje kropp saknas en del. Ringa in bilden på den del som saknas och rita sedan dit den."
+    "instruction": "Bilderna är inte färdigritade. Ringa in den del som fattas och rita sedan dit den."
   },
   "K-363": {
     "title": "Kroppens delar: vad finns det två av?",
@@ -2535,7 +2535,7 @@
   },
   "K-366": {
     "title": "Källsortering: vilken tunna?",
-    "instruction": "Allt är tomt eller slut. Ringa in rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor."
+    "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Ringa in rätt tunna. Tunnorna kan se annorlunda ut där ni bor."
   },
   "G1-364": {
     "title": "Källsortering: vad är det gjort av?",
@@ -2715,16 +2715,16 @@
     "instruction": "Skriv 1 till 4 i rutorna så att de visar hur du går säkert över gatan."
   },
   "G1-384": {
-    "title": "Trafikmärken för barn och vad de betyder",
-    "instruction": "Dra ett streck från varje trafikmärke till det som märket betyder."
+    "title": "Vägmärken för barn och vad de betyder",
+    "instruction": "Dra ett streck från varje vägmärke till det som märket betyder."
   },
   "G2-360": {
-    "title": "Trafikmärken åk 2: varnings-, förbuds- och påbudsmärken",
-    "instruction": "Skriv bokstaven för varje trafikmärke i en ruta under rätt sorts märken."
+    "title": "Vägmärken åk 2: varnings-, förbuds- och påbudsmärken",
+    "instruction": "Skriv bokstaven för varje vägmärke i en ruta under rätt sorts märken."
   },
   "G2-361": {
-    "title": "Quiz om trafikmärken för lågstadiet",
-    "instruction": "Läs varje mening och ringa in det enda trafikmärke som passar."
+    "title": "Quiz om vägmärken för lågstadiet",
+    "instruction": "Läs varje mening och ringa in det enda vägmärke som passar."
   },
   "G1-385": {
     "title": "Generationer i släkten: från äldst till yngst",
@@ -2800,7 +2800,7 @@
   },
   "G3-394": {
     "title": "Planeterna i ordning från solen",
-    "instruction": "Skriv varje planets namn på dess rad, börja närmast solen och använd varje namn i rutan en gång."
+    "instruction": "Skriv planeterna i rätt ordning på raderna. Börja med den som är närmast solen. Använd varje namn en gång."
   },
   "G3-395": {
     "title": "Jätteplaneter och stenplaneter",
@@ -3749,7 +3749,7 @@
   },
   "G1-481": {
     "title": "Vårt klassdiagram",
-    "instruction": "Fråga 8 klasskamrater vilken de tycker bäst om. Gör ett streck vid bilden de väljer. Färglägg sedan en ruta i diagrammet för varje streck."
+    "instruction": "Fråga 8 klasskamrater vilken av bilderna de tycker bäst om. Gör ett streck vid bilden de väljer. Färglägg sedan en ruta i diagrammet för varje streck."
   },
   "G1-482": {
     "title": "Räkna och gör diagrammet",

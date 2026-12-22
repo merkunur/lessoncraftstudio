@@ -10,5 +10,14 @@
    "K:compare-groups"
   ]
  },
- "byGrade": {}
+ "byGrade": {
+  "1": {
+   "literacy": [
+    "K:vowels-consonants#voyelles-et-consonnes",
+    "1:syllables-split#les-syllabes-du-mot",
+    "K:story-questions#j-ecoute-une-histoire",
+    "K:spoken-written-words#lettre-mot-phrase"
+   ]
+  }
+ }
 }

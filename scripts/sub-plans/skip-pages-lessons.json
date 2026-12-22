@@ -1,5 +1,27 @@
 {
  "$comment": "Pages that the lessons of ONE school year and subject do not hand out (read by scripts/sub-plans/assemble.js and lists/build-sv-weeks.js; 2026-12-13). A page here has a defect found in review and queued for the content-fix session, while older lessons already hand it out: the global skip-pages.json would move their pages, so only the new lessons skip it and take the next copy. Remove an entry when its page is fixed only together with a rebuild of those lessons.",
+ "fr": {
+  "1 math": [
+   { "slug": "jeux-de-labyrinthe-g1420-7", "why": "le père Noël et son traîneau : une séance de remplacement sert toute l'année" }
+  ],
+  "2 math": [
+   { "slug": "jeux-de-labyrinthe-g1420-7", "why": "le père Noël et son traîneau : une séance de remplacement sert toute l'année" }
+  ],
+  "3 math": [
+   { "slug": "jeux-de-labyrinthe-g1420-7", "why": "le père Noël et son traîneau : une séance de remplacement sert toute l'année" }
+  ]
+ },
+ "no": {
+  "1 math": [
+   { "slug": "labyrintoppgaver-g1420-7", "why": "julenissen og sleden: en vikartime skal kunne brukes hele året" }
+  ],
+  "2 math": [
+   { "slug": "labyrintoppgaver-g1420-7", "why": "julenissen og sleden: en vikartime skal kunne brukes hele året" }
+  ],
+  "3 math": [
+   { "slug": "labyrintoppgaver-g1420-7", "why": "julenissen og sleden: en vikartime skal kunne brukes hele året" }
+  ]
+ },
  "sv": {
   "3 literacy": [
    { "slug": "synonymer-g2358", "why": "the card kvick has lustig among its choices, a second defensible answer (kvick = slagfärdig)" },

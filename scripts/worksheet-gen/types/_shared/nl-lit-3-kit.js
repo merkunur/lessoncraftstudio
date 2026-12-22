@@ -23,7 +23,7 @@ const CSS = `
 
 /* ------------------------------------------------------------------ choosing from the banks */
 /** k entries for copy v: copies 1 and 2 are neighbours without a shared entry, the later ones start in between, so no copy repeats another */
-function deal(pool, k, v, salt = '') { const l = X.deal(pool, pool.length, 1, salt), n = l.length, h = n >= 5 * k ? 0 : Math.max(1, Math.floor(k / 3)), s = (v - 1) * k + Math.floor((v - 1) / 2) * h; return Array.from({ length: Math.min(k, n) }, (_, i) => l[(((s + i) % n) + n) % n]); }
+function deal(pool, k, v, salt = '') { const l = X.deal(pool, pool.length, 1, salt), n = l.length, had = new Set(); let s = 0; for (let c = 1; c <= v; c++) { s = ((c - 1) * k) % n; while (c <= 5 && n >= 5 && had.has(s)) s = (s + 1) % n; had.add(s); } return Array.from({ length: Math.min(k, n) }, (_, i) => l[(((s + i) % n) + n) % n]); }
 const nth = X.nth;
 /** the three levels of one copy take three different entries of a list of five */
 const at = (list, v, level) => nth(list, v + 2 * (level - 1));
@@ -117,17 +117,19 @@ function geschrevenKol(s, keys, n, w, o) { const lab = X.nextLab(); pushKey(lab,
 const wd = (s, fs) => plain(s).length * fs * 0.535;
 const chipsW = (l, fs, pad, gap) => l.reduce((n, s) => n + Math.max(44, wd(s, fs) + 2 * pad + 6) + gap, 0);
 /** places of the right option, moved on from copy to copy */
-const plaats = (rng, n, m, salt = 0) => (n > 2 ? X.positions(rng, n, m) : Array.from({ length: n }, (_, i) => (PG().v + PG().sec + salt + i * (1 + (PG().v >> 1) % Math.max(1, m - 1))) % m));
+const plaats = (rng, n, m, salt = 0) => (n > 2 ? X.positions(rng, n, m).map((p) => (p + (m % 2 ? PG().v : 0)) % m) : Array.from({ length: n }, (_, i) => (PG().v + PG().sec + salt + i * (1 + (PG().v >> 1) % Math.max(1, m - 1))) % m));
 /** rows [question, right, [wrong], pic?]: the options beside the question, under it, or one under the other */
 function kies(rng, rows, o = {}) {
   const m = Math.min(...rows.map((x) => x[2].length)) + 1, fs = o.fs || 17, cfs = o.cfs || 16.5, pad = o.pad || 11, gap = 7, list = rows.map((x) => [x[1], ...x[2].slice(0, m - 1)]);
   const cw = Math.max(...list.map((l) => chipsW(l, cfs, pad, gap))), qw = Math.max(...rows.map((x) => wd(x[0], fs) + (x[3] ? 52 : 0)));
-  const mode = o.mode || (qw + cw < W - 62 ? 'naast' : cw < 360 && qw < 3 * (W - 70 - cw) ? 'naast' : cw < W - 60 ? 'onder' : 'rij'), at2 = plaats(rng, rows.length, m, X.hash(plain(rows[0][0])) % m);
+  const mode = o.mode || (qw + cw < W - 62 ? 'naast' : cw < 360 && qw < 3 * (W - 70 - cw) ? 'naast' : cw < W - 60 ? 'onder' : 'rij'), at2 = o.at || plaats(rng, rows.length, m, rows.length > 1 ? X.hash(plain(rows[0][0])) % m : 0);
   return col(rows.map((x, i) => {
-    const nr = num(i), p = X.place(rng, fix(x[1]), x[2].slice(0, m - 1).map(fix), at2[i]), chips = X.pick(p.opts, p.right, { fs: cfs, h: o.h || 31, pad, minW: 44, gap: mode === 'rij' ? 5 : gap, vertical: mode === 'rij', calc: `${o.calc || 'kies'}:${plain(x[0])}`, keyText: x[4] || undefined }), im = x[3] ? pic(x[3], o.ps || 44) : '';
+    const nr = num(i + (o.from || 0)), p = X.place(rng, fix(x[1]), x[2].slice(0, m - 1).map(fix), at2[i]), chips = X.pick(p.opts, p.right, { fs: cfs, h: o.h || 31, pad, minW: 44, gap: mode === 'rij' ? 5 : gap, vertical: mode === 'rij', calc: `${o.calc || 'kies'}:${plain(x[0])}`, keyText: x[4] || undefined }), im = x[3] ? pic(x[3], o.ps || 44) : '';
     return card(mode === 'naast' ? nr + im + txt(x[0], { fs }) + chips : `${nr}${im}<div style="flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:4px">${txt(x[0], { fs, style: 'flex:0 0 auto;' })}${chips}</div>`, { pad: o.cpad });
   }), o.gap || 5);
 }
+/** the same, but every row lies as its own options need: beside, under or one under the other */
+function kiesLos(rng, rows, o = {}) { const m = Math.min(...rows.map((x) => x[2].length)) + 1, at2 = plaats(rng, rows.length, m, X.hash(plain(rows[0][0])) % m); return col(rows.map((r, i) => kies(rng, [r], { ...o, from: i + (o.from || 0), at: [at2[i]] })), o.gap || 5); }
 /** whole sentences: rows [right, [wrong], question?] */
 const zinkeus = (rng, rows, o = {}) => { const at2 = plaats(rng, rows.length, Math.min(...rows.map((x) => x[1].length)) + 1); return col(rows.map(([r, w, q], i) => { const nr = num(i), p = X.place(rng, fix(r), w.map(fix), at2[i]); return card(`${nr}<div style="flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:4px">${q ? txt(q, { fs: o.fs || 17, style: 'flex:0 0 auto;' }) : ''}${X.pick(p.opts, p.right, { vertical: true, fs: o.cfs || 16.5, h: 31, pad: 12, gap: 5, calc: `${o.calc || 'zin'}:${plain(q || r)}` })}</div>`); }), o.gap || 5); };
 /** rows [text, kind, pic?] and fixed labels at the end of the row */
@@ -138,7 +140,7 @@ function soort(rng, rows, LAB, o = {}) {
 /** the words of a sentence in cells; right = the words to circle, in the order of the sentence */
 const woorden = (s) => plain(s).replace(/[.!?…]+$/, '').split(' ').filter(Boolean);
 const schoon = (w) => w.replace(/^[‘(]+|[’,;:.!?)]+$/g, '');
-function zoek(rows, o = {}) { return col(rows.map(([s, right], i) => { const nr = num(i), left = [].concat(right).flatMap((x) => x.split(' ')); say(s); const cells = woorden(s).map((w) => { const c = schoon(w), j = left.indexOf(c); if (j >= 0) left.splice(j, 1); return { text: w, right: j >= 0 }; }); if (left.length) throw new Error('niet in de zin: ' + left + ' / ' + s); return card(nr + X.multi(cells, { h: 32, minW: 26, pad: 6, gap: 5, fs: 17, wrap: true, justify: 'flex-start', calc: `${o.calc || 'zoek'}:${plain(s)}`, keyText: [].concat(right).join(', ') })); }), o.gap || 5); }
+function zoek(rows, o = {}) { return col(rows.map(([s, right], i) => { const nr = num(i), ws = woorden(s), hit = new Set(); say(s); [].concat(right).forEach((x) => { const p = x.split(' '), at0 = ws.findIndex((w, j) => p.every((y, d) => ws[j + d] !== undefined && schoon(ws[j + d]) === y && !hit.has(j + d))); if (at0 < 0) throw new Error('niet in de zin: ' + x + ' / ' + s); p.forEach((y, d) => hit.add(at0 + d)); }); const cells = ws.map((w, j) => ({ text: w, right: hit.has(j) })); return card(nr + X.multi(cells, { h: 32, minW: 26, pad: 6, gap: 5, fs: 17, wrap: true, justify: 'flex-start', calc: `${o.calc || 'zoek'}:${plain(s)}`, keyText: [].concat(right).join(', ') })); }), o.gap || 5); }
 const boxW = (list) => 24 + Math.max(...list.map((x) => x.length)) * 10.5;
 const inBr = (s) => [...s.matchAll(/\[([^\]]*)\]/g)].map((m) => m[1]);
 /** a line of text with boxes, wrapping like a text */
@@ -178,11 +180,11 @@ function page(def, B, args, ctx) {
   const level = args.difficulty, v = Number(ctx.seedVariant || ctx.variant || 1); X.start(level, ctx.rng, { variant: v });
   const inner = [].concat(def.fn({ level, v }, ctx.rng, B)).filter(Boolean).join(''), pg = PG(), keys = pg.keys.map((k) => k.slice()), read = pg.read.map((r) => r.text), words = [...new Set(pg.printed.map(plain))], f = (x) => fix(typeof x === 'object' ? x[level] : x);
   const extraPages = X.teacher(fix(def.title), f(def.aim), f(def.hint));
-  const root = `<div class="dk-root" data-ws-content data-dk="c3-nl1-g5-${def.mode}" data-lc-band="G3" data-nl-stage="20" lang="nl" style="display:flex;flex-direction:column;justify-content:space-between;gap:${def.gap || 10}px;width:${W}px;min-height:${def.minH || 722}px"><style>${X.CSS}${CSS}</style>${inner}</div>`;
-  return { bodyHtml: root, extraPages, meta: { mode: 'nl-g5-' + def.mode, level, variant: v, keys, read, words } };
+  const root = `<div class="dk-root" data-ws-content data-dk="c3-nl1-g5-${def.mode}" data-lc-band="${def.band || 'G3'}" data-nl-stage="20" lang="nl" style="display:flex;flex-direction:column;justify-content:space-between;gap:${def.gap || 10}px;width:${W}px;min-height:${def.minH || 722}px"><style>${X.CSS}${CSS}</style>${inner}</div>`;
+  return { bodyHtml: root, extraPages, meta: { mode: (def.band === 'K' ? 'nl-k-' : 'nl-g5-') + def.mode, level, variant: v, keys, read, words } };
 }
 /** a new type of this batch; n = its strings (nl-lit-3-strings is in i18n/) */
 const makeType = (def, d) => ({ id: d.id, slug: d.slug, gradeBand: 'G3', assetClass: 'worksheet', exerciseType: d.exerciseType, themeAxis: { applicable: false }, onlyLocales: ['nl'], difficulty: { 1: {}, 2: {}, 3: {} }, i18n: d.i18n, skillSentence: d.skillSentence, build: (args, ctx) => page(def, d.B, args, ctx), verify: X.verifyAll, levelSetWords: X.levelSetWords });
 
 module.exports = { X, P, K, W, H2, T, NB, esc, CSS, PG, deal, dealKinds, nth, at, up, mix, gro, col, row, sec, card, cream, grid, half, fix, rich, plain, say, txt, t, teal, num, regel, blok, flow, tekst, vers, pic, names, lijnen, begin, geschreven, pushKey, vraag, maak, veld, velden, teken, kolommen,
-  kies, zinkeus, soort, zoek, gat, gatTekst, vakjes, woordvak, verbind, orde, bank, hok, vinkhok, vinkjes, raster, tabel, plaats, note, lees, page, makeType, verify: X.verifyAll, levelSetWords: X.levelSetWords, hash: X.hash };
+  kies, kiesLos, zinkeus, soort, zoek, gat, gatTekst, vakjes, woordvak, verbind, orde, bank, hok, vinkhok, vinkjes, raster, tabel, plaats, note, lees, page, makeType, verify: X.verifyAll, levelSetWords: X.levelSetWords, hash: X.hash };

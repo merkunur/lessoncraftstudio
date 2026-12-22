@@ -2906,5 +2906,112 @@
    ]
   }
  ],
- "rulings": {}
+ "rulings": {
+  "year-2-math-end": {
+   "drop": [
+    {
+     "unit": "nl2-klok-kalender-geld",
+     "lesson": "1:time-set-hands#klok-kalender-geld",
+     "reason": "Its few clock cards are all in the unit check, and the calendar cards of its alternate do not fit the card of a year check."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nl2-klok-kalender-geld",
+     "lesson": "2:time-5-min-quarter",
+     "reason": "Reading the clock is a core skill of groep 4; this lesson has cards enough for one more check."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nl2-rekenen-tot-100",
+     "lessons": [
+      "1:mental-math-to-100#rekenen-tot-100-4",
+      "1:mental-math-to-100#rekenen-tot-100-3"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl2-lege-getallenlijn",
+     "lessons": [
+      "1:open-number-line#lege-getallenlijn-2",
+      "1:open-number-line#lege-getallenlijn"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl2-keersommen-en-tafels",
+     "lessons": [
+      "3:times-tables#keersommen-en-tafels-4",
+      "3:times-tables#keersommen-en-tafels-3"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    }
+   ]
+  },
+  "year-1-math-end": {
+   "place": [
+    {
+     "unit": "nl1-verdubbelen-en-halveren",
+     "lessons": [
+      "1:near-doubles",
+      "1:doubles-halves"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl1-rekenen-tot-20",
+     "lessons": [
+      "1:fluency-within-20#rekenen-tot-20-3",
+      "1:fluency-within-20#rekenen-tot-20-2"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl1-verhaaltjessommen-tot-20",
+     "lessons": [
+      "1:word-problems#verhaaltjessommen-tot-20-2",
+      "1:word-problems#verhaaltjessommen-tot-20-5"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl1-klok-kalender-geld",
+     "lessons": [
+      "1:time-read",
+      "1:time-set-hands"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    }
+   ]
+  },
+  "year-3-math-end": {
+   "place": [
+    {
+     "unit": "nl3-afronden-en-schatten",
+     "lessons": [
+      "3:rounding#afronden-en-schatten-2",
+      "3:estimate-by-rounding"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl3-cijferend-optellen-aftrekken",
+     "lessons": [
+      "3:column-regrouping#cijferend-optellen-aftrekken-4",
+      "2:column-method#cijferend-optellen-aftrekken-4"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl3-klok-en-tijd",
+     "lessons": [
+      "3:time-to-minute",
+      "3:add-subtract-time"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    }
+   ]
+  }
+ }
 }

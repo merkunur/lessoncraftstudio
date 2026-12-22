@@ -5240,6 +5240,46 @@
     }
    ],
    "why": "The child puts the pictures of a singing game in order: the bear sleeps, the children tiptoe, the bear wakes up, the bear chases."
+  },
+  "1:time-read": {
+   "rows": [
+    {
+     "id": "JK.K.REK.13.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.13.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children read whole hours on a clock with hands and match it with the same time on a digital clock."
+  },
+  "1:days-months-seasons": {
+   "rows": [
+    {
+     "id": "JK.K.REK.13.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children name yesterday, today and tomorrow with the days of the week and put the months of the year in order."
+  },
+  "2:calendar": {
+   "rows": [
+    {
+     "id": "JK.K.REK.13.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children find days and dates on a simple calendar page of one month."
+  },
+  "1:coins": {
+   "rows": [
+    {
+     "id": "JK.K.REK.14.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children sort out coins of different values and count what they are worth together."
   }
  }
 }

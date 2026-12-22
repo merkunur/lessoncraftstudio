@@ -1,0 +1,348 @@
+{
+ "$comment": "The blueprint of the placement checks (no). DRAFTED by scripts/assessments/placement/draft.js from its STEPS, the units (units.no.json) and the live unit checks (checks.no.json); read by build-checks.js --placement. Do not edit `checks` by hand: a hand ruling goes in `rulings` (per check id: drop, with a reason).",
+ "locale": "no",
+ "rules": {
+  "order": "steps in teaching order: grade, the unit's place in its plan, the lesson",
+  "alternates": "the other lessons of the step's unit that teach the same skill (the same point before \"#\")",
+  "stop": "stop after the first step in which the child misses two tasks, or the only task of a one-task step"
+ },
+ "checks": [
+  {
+   "id": "placement-counting-number-sense",
+   "path": "counting-number-sense",
+   "subject": "math",
+   "slug": "nivakartlegging-matematikk-tall-og-telling",
+   "grades": [
+    "K",
+    "1",
+    "2"
+   ],
+   "grade": "K",
+   "parts": [
+    {
+     "unit": "nok-tallene-til-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Tell og sett ring",
+     "type": "K-002",
+     "grade": "K",
+     "alts": [
+      {
+       "lesson": "K:count-how-many#tallene-til-10",
+       "n": 4,
+       "title": "Tell og skriv antallet",
+       "type": "K-006"
+      }
+     ]
+    },
+    {
+     "unit": "nok-flere-faerre-like-mange",
+     "lesson": "K:compare-groups#flere-faerre-like-mange",
+     "n": 2,
+     "title": "Flere eller færre?",
+     "type": "K-008",
+     "grade": "K",
+     "alts": [
+      {
+       "lesson": "K:compare-groups#flere-faerre-like-mange-2",
+       "n": 3,
+       "title": "Finn grupper med like mange",
+       "type": "K-010"
+      },
+      {
+       "lesson": "K:compare-groups#flere-faerre-like-mange-3",
+       "n": 5,
+       "title": "Hvilket tall er størst?",
+       "type": "K-606"
+      }
+     ]
+    },
+    {
+     "unit": "nok-tallene-til-20",
+     "lesson": "K:count-how-many#tallene-til-20",
+     "n": 2,
+     "title": "Tell og skriv: 11 til 20",
+     "type": "K-640",
+     "grade": "K"
+    },
+    {
+     "unit": "nok-tallene-til-20",
+     "lesson": "K:count-forward-missing",
+     "n": 3,
+     "title": "Tall som mangler",
+     "type": "K-020",
+     "grade": "K"
+    },
+    {
+     "unit": "no1-telle-til-100",
+     "lesson": "1:hundreds-chart#telle-til-100",
+     "n": 2,
+     "title": "Hundrerruta: tell til 100",
+     "type": "G1-129",
+     "grade": "1"
+    },
+    {
+     "unit": "no1-telle-til-100",
+     "lesson": "1:skip-counting",
+     "n": 4,
+     "title": "Tell med tiere",
+     "type": "G1-123",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:skip-counting#telle-til-100",
+       "n": 5,
+       "title": "Tell med toere og femmere",
+       "type": "G1-125"
+      }
+     ]
+    },
+    {
+     "unit": "no2-tiere-og-enere",
+     "lesson": "1:compare-order-two-digit#tiere-og-enere",
+     "n": 6,
+     "title": "Minst først og størst først",
+     "type": "G1-135",
+     "grade": "2"
+    }
+   ]
+  },
+  {
+   "id": "placement-addition-subtraction-facts",
+   "path": "addition-subtraction-facts",
+   "subject": "math",
+   "slug": "nivakartlegging-matematikk-pluss-og-minus",
+   "grades": [
+    "K",
+    "1",
+    "2"
+   ],
+   "grade": "K",
+   "parts": [
+    {
+     "unit": "nok-legge-til-og-trekke-fra",
+     "lesson": "K:combine-groups",
+     "n": 1,
+     "title": "Hvor mange til sammen?",
+     "type": "K-028",
+     "grade": "K"
+    },
+    {
+     "unit": "nok-legge-til-og-trekke-fra",
+     "lesson": "K:take-away",
+     "n": 2,
+     "title": "Ta bort: hvor mange er igjen?",
+     "type": "K-451",
+     "grade": "K"
+    },
+    {
+     "unit": "nok-tallvenner",
+     "lesson": "K:number-bonds-k",
+     "n": 1,
+     "title": "Femmervenner og tallvenner til 10",
+     "type": "K-273",
+     "grade": "K",
+     "alts": [
+      {
+       "lesson": "K:number-bonds-k#tallvenner-4",
+       "n": 5,
+       "title": "Hvor mange gjemmer seg?",
+       "type": "K-635"
+      },
+      {
+       "lesson": "K:number-bonds-k#tallvenner-5",
+       "n": 7,
+       "title": "Tiervenner",
+       "type": "K-277"
+      },
+      {
+       "lesson": "K:number-bonds-k#tallvenner-6",
+       "n": 8,
+       "title": "Tallvenner: finn det hele",
+       "type": "K-276"
+      }
+     ]
+    },
+    {
+     "unit": "no1-addisjon-og-subtraksjon-til-10",
+     "lesson": "1:make-10#addisjon-og-subtraksjon-til-10",
+     "n": 5,
+     "title": "Tiervenner: lag 10",
+     "type": "G1-106",
+     "grade": "1"
+    },
+    {
+     "unit": "no2-regnestrategier-til-20",
+     "lesson": "1:fluency-within-20#regnestrategier-til-20",
+     "n": 1,
+     "title": "Pluss over tieren: først til hel tier",
+     "type": "G1-439",
+     "grade": "2"
+    },
+    {
+     "unit": "no2-regnestrategier-til-20",
+     "lesson": "1:near-doubles",
+     "n": 2,
+     "title": "Det dobbelte og nesten dobbelt",
+     "type": "G1-449",
+     "grade": "2"
+    },
+    {
+     "unit": "no2-regnestrategier-til-20",
+     "lesson": "1:fluency-within-20#regnestrategier-til-20-3",
+     "n": 5,
+     "title": "Minus over tieren",
+     "type": "G1-556",
+     "grade": "2"
+    }
+   ]
+  },
+  {
+   "id": "placement-place-value",
+   "path": "place-value",
+   "subject": "math",
+   "slug": "nivakartlegging-matematikk-plassverdi",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "no1-tallene-til-20",
+     "lesson": "1:tens-and-ones",
+     "n": 1,
+     "title": "Tallene 11 til 19: én tier og enere",
+     "type": "G1-564",
+     "grade": "1"
+    },
+    {
+     "unit": "no2-tiere-og-enere",
+     "lesson": "1:tens-and-ones#tiere-og-enere-2",
+     "n": 3,
+     "title": "Tiere og enere",
+     "type": "G1-120",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "1:tens-and-ones#tiere-og-enere-3",
+       "n": 4,
+       "title": "Hvor mange tiere? Del opp tallet",
+       "type": "G1-122"
+      }
+     ]
+    },
+    {
+     "unit": "no2-hundrerruta-og-tallinja",
+     "lesson": "1:one-ten-more-less",
+     "n": 2,
+     "title": "1 mer, 1 mindre, 10 mer, 10 mindre",
+     "type": "G1-131",
+     "grade": "2"
+    },
+    {
+     "unit": "no3-tallene-til-1000",
+     "lesson": "2:read-build-3-digit",
+     "n": 3,
+     "title": "Hundrere, tiere og enere",
+     "type": "G2-222",
+     "grade": "3"
+    },
+    {
+     "unit": "no3-tallene-til-1000",
+     "lesson": "2:expanded-form-digit-value",
+     "n": 4,
+     "title": "Sifferets verdi",
+     "type": "G2-223",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "2:expanded-form-digit-value#tallene-til-1000",
+       "n": 5,
+       "title": "Del opp og sett sammen tall, også med null",
+       "type": "G2-401"
+      }
+     ]
+    },
+    {
+     "unit": "no3-tallene-til-1000",
+     "lesson": "2:compare-order-3-digit",
+     "n": 6,
+     "title": "Sammenlign og ordne tresifrede tall",
+     "type": "G2-219",
+     "grade": "3"
+    },
+    {
+     "unit": "no3-avrunding-og-likevekt",
+     "lesson": "2:round-to-ten",
+     "n": 1,
+     "title": "Avrund til nærmeste tier",
+     "type": "G2-221",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-multiplication-facts",
+   "path": "multiplication-facts",
+   "subject": "math",
+   "slug": "nivakartlegging-gangetabellen",
+   "grades": [
+    "3"
+   ],
+   "grade": "3",
+   "parts": [
+    {
+     "unit": "no3-multiplikasjon",
+     "lesson": "2:arrays",
+     "n": 2,
+     "title": "Rader og kolonner",
+     "type": "G2-211",
+     "grade": "3"
+    },
+    {
+     "unit": "no3-gangetabellen",
+     "lesson": "3:times-tables",
+     "n": 1,
+     "title": "2-gangen og 5-gangen",
+     "type": "G3-364",
+     "grade": "3"
+    },
+    {
+     "unit": "no3-gangetabellen",
+     "lesson": "3:times-tables#gangetabellen",
+     "n": 2,
+     "title": "10-gangen",
+     "type": "G3-366",
+     "grade": "3"
+    },
+    {
+     "unit": "no3-gangetabellen",
+     "lesson": "3:times-tables#gangetabellen-2",
+     "n": 3,
+     "title": "3-gangen og 4-gangen",
+     "type": "G3-367",
+     "grade": "3"
+    },
+    {
+     "unit": "no3-gangetabellen",
+     "lesson": "3:times-tables#gangetabellen-3",
+     "n": 6,
+     "title": "Fyll ut gangetabellen",
+     "type": "G3-358",
+     "grade": "3"
+    },
+    {
+     "unit": "no3-divisjon",
+     "lesson": "3:mult-div-relationship",
+     "n": 4,
+     "title": "Faktoren som mangler og gangefamilier",
+     "type": "G3-312",
+     "grade": "3"
+    }
+   ]
+  }
+ ],
+ "rulings": {}
+}

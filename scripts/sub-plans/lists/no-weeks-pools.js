@@ -155,7 +155,7 @@ module.exports = {
         + 'K:position-words K-066; K:same-different-visual K-062; K:shadow-closure K-069; K:shadow-closure K-057; K:same-different-visual K-058',
       math: 'K:count-how-many K-002 from5; K:count-how-many K-004 from6; K:count-how-many K-006 from6; K:count-how-many K-007 from5; K:count-how-many K-024 from7;'
         + 'K:count-how-many K-027 from7; K:count-out-n K-011 from6; K:count-out-n K-005 from6; K:one-to-one K-012 from5; K:conservation K-445 from8;'
-        + 'K:shape-naming K-368 from14; K:draw-shapes K-372 from15; K:scene-search K-371 from14; K:scene-search K-059 from14; K:count-sides K-075 from15;'
+        + 'K:draw-shapes K-372 from15; K:scene-search K-371 from14; K:scene-search K-059 from14; K:count-sides K-075 from15;'
         + 'K:count-sides K-076 from15; K:compare-groups K-641 from10; K:compare-groups K-008 from10; K:compare-groups K-009 from10; K:compare-groups K-010 from11;'
         + 'K:one-more-one-less K-443 from11; K:compare-size-extremes K-032 from2; K:compare-size-extremes K-035 from2; K:order-by-size K-034 from2; K:order-by-size K-033 from2;'
         + 'K:order-by-size K-036 from3; K:heavy-light K-038 from3; K:number-bonds-k K-273 from31; K:number-bonds-k K-414 from31; K:number-bonds-k K-415 from31;'
@@ -165,7 +165,7 @@ module.exports = {
         + 'K:before-after-back K-022 from24; K:before-after-back K-023 from23; K:count-on K-444 from24; K:ordinal-position K-336 from25; K:ordinal-position K-320 from25;'
         + 'K:ordinal-position K-031 from25; K:ordinal-position K-030 from25; K:combine-groups K-028 from28; K:take-away K-451 from29; K:classify-count-kinds K-013 from4;'
         + 'K:tally-marks K-014 from12; K:estimate K-029 from12; 2:flat-or-solid G2-244 from16; 2:solids-in-real-life K-644 from16; K:position-words K-064;'
-        + 'K:position-words K-065; K:position-words K-066; K:position-words K-067; K:mirror-image K-063 from17; K:odd-even-pairing K-016 from20;'
+        + 'K:position-words K-065; K:position-words K-066; K:position-words K-067; K:mirror-image K-063 from17;'
         + 'K:count-how-many K-640 from21; K:teen-numbers K-627 from26; K:teen-numbers K-448 from26; K:teen-numbers K-637 from27; K:teen-numbers K-634 from27;'
         + 'K:number-bonds-k K-638 from32; K:shape-naming K-359 from16; 1:make-10 G1-106 from33',
       numbers: 'K:one-to-one K-012 from5; K:count-how-many K-007 from5; K:scene-search K-059 from14; K:scene-search K-070 from14; K:subitize K-018 from5;'

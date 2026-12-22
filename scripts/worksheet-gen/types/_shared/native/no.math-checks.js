@@ -34,8 +34,69 @@ const side = [
 // en ting fra virkeligheten og formen den har (arket lar barnet fargelegge formen)
 const FORM = { sirkel: '<circle cx="28" cy="22" r="17"/>', rektangel: '<rect x="6" y="8" width="44" height="28" rx="1"/>', trekant: '<path d="M28 4 L48 39 L8 39 Z"/>' };
 const form = (w) => ({ html: '<svg width="56" height="44" viewBox="0 0 56 44" aria-hidden="true"><g fill="#fff" stroke="#146B5E" stroke-width="3" stroke-linejoin="round">' + FORM[w] + '</g></svg>', choice: w });
+const TINGEN = { clock: 'klokka', plate: 'tallerkenen', pizza: 'pizzaen', cookie: 'kjeksen', lollipop: 'kjærligheten på pinne', door: 'døra', envelope: 'konvolutten', whiteboard: 'tavla', map: 'kartet' };
 const TING = require('../../../data/b5/2d-shapes.js').OBJECTS;
-const formItems = TING.filter((o) => !o.levelSet).map((o) => { const w = { circle: 'sirkel', rectangle: 'rektangel' }[o.shape]; if (!w) throw new Error('no.math-checks: ' + o.noun + ' ' + o.shape); return { q: 'Hvilken form har dette?', fig: grid([[o.theme + '/' + o.noun]], 72), opts: [w, ...Object.keys(FORM).filter((x) => x !== w)].map(form) }; });
+const formItems = TING.filter((o) => !o.levelSet).map((o) => { const w = { circle: 'sirkel', rectangle: 'rektangel' }[o.shape]; if (!w) throw new Error('no.math-checks: ' + o.noun + ' ' + o.shape); if (!TINGEN[o.noun]) throw new Error('no.math-checks: mangler ord for ' + o.noun); return { q: 'Hvilken form har ' + TINGEN[o.noun] + '?', kind: w, fig: grid([[o.theme + '/' + o.noun]], 72), opts: [w, ...Object.keys(FORM).filter((x) => x !== w)].map(form) }; });
+
+// figuren som passer til navnet: læreren sier navnet, barnet ser bare tegnede figurer (store, små, smale og snudde)
+const TEGN = {
+  trekant: ['<path d="M28 4 L48 39 L8 39 Z"/>', '<path d="M8 6 L50 14 L20 40 Z"/>', '<path d="M12 5 L12 39 L46 39 Z"/>', '<path d="M8 8 L48 8 L28 40 Z"/>'],
+  sirkel: ['<circle cx="28" cy="22" r="17"/>', '<circle cx="28" cy="22" r="11"/>'],
+  kvadrat: ['<rect x="12" y="6" width="32" height="32" rx="1"/>', '<path d="M28 2 L48 22 L28 42 L8 22 Z"/>', '<rect x="17" y="11" width="22" height="22" rx="1"/>'],
+  rektangel: ['<rect x="4" y="10" width="48" height="24" rx="1"/>', '<rect x="19" y="3" width="18" height="38" rx="1"/>', '<path d="M12 5 L51 22 L45 37 L6 20 Z"/>'],
+  oval: ['<ellipse cx="28" cy="22" rx="24" ry="13"/>', '<ellipse cx="28" cy="22" rx="12" ry="19"/>'],
+  sekskant: ['<path d="M16 4 L40 4 L52 22 L40 40 L16 40 L4 22 Z"/>'], femkant: ['<path d="M28 3 L49 18 L41 41 L15 41 L7 18 Z"/>'],
+};
+const tegn = (w, i) => ({ html: '<svg width="56" height="44" viewBox="0 0 56 44" aria-hidden="true"><g fill="#fff" stroke="#146B5E" stroke-width="3" stroke-linejoin="round">' + TEGN[w][i % TEGN[w].length] + '</g></svg>', choice: w });
+const NAVN = { trekant: 'trekanten', sirkel: 'sirkelen', kvadrat: 'kvadratet', rektangel: 'rektangelet' };
+const ganger = {}, SPOR = [(w) => 'Hvor er ' + NAVN[w] + '?', (w) => 'Hvilken figur er ' + (w === 'trekant' || w === 'sirkel' ? 'en ' : 'et ') + w + '?', (w) => 'Finn ' + NAVN[w] + '.', (w) => 'Se på alle figurene. Hvor er ' + NAVN[w] + '?', (w) => 'Hvilken av figurene heter ' + w + '?', (w) => 'Let etter ' + NAVN[w] + '.', (w) => 'En av figurene er ' + (w === 'trekant' || w === 'sirkel' ? 'en ' : 'et ') + w + '. Hvilken?'];
+// (et kvadrat er også et rektangel: der navnet er rektangel, står det ikke noe kvadrat blant figurene)
+const figurNavn = [
+  ['trekant', 'sirkel', 'kvadrat'], ['trekant', 'rektangel', 'femkant'], ['trekant', 'kvadrat', 'oval'], ['trekant', 'sirkel', 'rektangel'], ['trekant', 'sekskant', 'sirkel'], ['trekant', 'femkant', 'kvadrat'], ['trekant', 'oval', 'rektangel'],
+  ['sirkel', 'oval', 'kvadrat'], ['sirkel', 'trekant', 'oval'], ['sirkel', 'oval', 'sekskant'], ['sirkel', 'rektangel', 'oval'], ['sirkel', 'femkant', 'oval'], ['sirkel', 'sekskant', 'kvadrat'],
+  ['kvadrat', 'rektangel', 'trekant'], ['kvadrat', 'sirkel', 'rektangel'], ['kvadrat', 'rektangel', 'sekskant'], ['kvadrat', 'trekant', 'femkant'], ['kvadrat', 'rektangel', 'oval'], ['kvadrat', 'rektangel', 'femkant'],
+  ['rektangel', 'trekant', 'oval'], ['rektangel', 'sirkel', 'trekant'], ['rektangel', 'femkant', 'oval'], ['rektangel', 'trekant', 'sekskant'], ['rektangel', 'oval', 'sekskant'], ['rektangel', 'femkant', 'trekant'],
+].map(([w, ...x], i) => ({ q: SPOR[(ganger[w] = (ganger[w] || 0) + 1) - 1](w), kind: w, opts: [w, ...x].map((n, k) => tegn(n, i + k)) }));
+
+/* ------------------------------------------------ merker på arkets egne kort: hva slags oppgave kortet er (data-lcs-nckind), så en del
+ * av kartleggingen tar to ulike: svaret til venstre og til høyre, mønsteret som fortsetter med det første og det andre bildet.
+ * `fn(kort)` gir merket, eller { kind, html } der kortet er endret, eller null der kortet ikke skal brukes. Bare norsk, bare kartleggingen. */
+const KORT = /<section class="ws-card"[^]*?<\/section>/g;
+const merk = (fn) => ({ chain(spec) {
+  const own = typeof spec.checkPage === 'function' ? spec.checkPage : null, id = spec.id;
+  return { checkPage(args, ctx) {
+    const a = args || {}, x = ctx || {}, b = own ? own.call(this, a, x) : this.build(a, x.answerKey ? Object.assign({}, x, { check: false }) : x);
+    if (String(a.locale || 'en').slice(0, 2) !== 'no' || (this && this.id && this.id !== id)) return b;
+    let i = 0;
+    return Object.assign({}, b, { bodyHtml: b.bodyHtml.replace(KORT, (c) => { const r = fn(c, i++); if (!r) return c; const o = typeof r === 'string' ? { kind: r } : r; return (o.html || c).replace('<section class="ws-card"', '<section class="ws-card" data-lcs-nckind="' + o.kind + '"'); }) });
+  } };
+} });
+// hvilken av to som er svaret: den første (venstre) eller den siste (høyre)
+const sideAv = (re) => (c) => { const all = [...c.matchAll(re)].map((m) => /data-lcs-(?:correct|target)="1"/.test(m[0])); const at = all.indexOf(true); if (all.length !== 2 || at < 0) throw new Error('no.math-checks: ikke to valg på kortet: ' + c.slice(0, 200)); return at ? 'hoyre' : 'venstre'; };
+// «Hva kommer etter?»: på annethvert kort er mønsteret tatt av rett før det andre bildet, ellers er svaret alltid det første bildet i rekka
+const SLOT = /<span class="ws-pattern-slot"[^>]*data-lcs-el="([A-Z])"[^>]*><img[^>]*><\/span>/g;
+const nesteB = (c, i) => {
+  if (i % 2 === 0) return 'A';
+  const s = [...c.matchAll(SLOT)], bi = s.map((m) => m[1]).lastIndexOf('B'), n = s.filter((m) => m[1] === 'B').length;
+  if (bi !== s.length - 1 || !n) throw new Error('no.math-checks: et mønster uten B til slutt');
+  let from = s.length - 1; while (s[from - 1][1] === 'B') from--;
+  const bilde = (h) => (/themes-512\/([^"]+)"/.exec(h) || [])[1] + (/scaleY\(-1\)/.test(h) ? '!' : ''), B = bilde(s[from][0]);
+  let h = c.slice(0, s[from].index) + c.slice(s[s.length - 1].index + s[s.length - 1][0].length), hit = 0;
+  h = h.replace('data-lcs-blank="A"', 'data-lcs-blank="B"').replace(/<span class="ws-pattern-chip"[^>]*>(<img[^>]*>)<\/span>/g, (m, img) => { const ok = bilde(img) === B; if (ok) hit++; return m.replace(' data-lcs-correct="1"', '').replace('<span class="ws-pattern-chip"', '<span class="ws-pattern-chip"' + (ok ? ' data-lcs-correct="1"' : '')); });
+  if (hit !== 1) throw new Error('no.math-checks: ' + hit + ' riktige svar i mønsteret');
+  return { kind: 'B', html: h };
+};
+// to lommebøker: den rikeste til venstre har færrest mynter, den rikeste til høyre har flest: verken siden eller antallet er svaret
+const rikest = (c) => { const [l, r] = c.split('data-lcs-purse="right"').map((h) => (h.match(/data-lcs-prim="coin"/g) || []).length), m = /data-lcs-more="(left|right)"/.exec(c); if (!m || r == null) throw new Error('no.math-checks: ikke to lommebøker'); return m[1] === 'left' ? (l < r ? 'venstre-faerrest' : 'x') : (r > l ? 'hoyre-flest' : 'x'); };
+// avrunding på tallinja: ett svar står til venstre og er tallet over, ett står til høyre og er tallet under
+const avrund = (c) => { const s = sideAv(/<span class="ws-chip"[^>]*data-lcs-choice="[^>]*>/g)(c), v = Number((/data-lcs-v="(\d+)"/.exec(c) || [])[1]), a = Number((/data-lcs-choice="(\d+)" data-lcs-correct="1"/.exec(c) || [])[1]); if (!(v >= 0 && a >= 0)) throw new Error('no.math-checks: avrunding uten tall'); return s + (a > v ? 'opp' : 'ned') === 'venstreopp' ? 'venstre-opp' : s + (a > v ? 'opp' : 'ned') === 'hoyrened' ? 'hoyre-ned' : 'x'; };
+// blokkmodellene: én del av kartleggingen legger til (G2-509), den neste trekker fra (G2-510); lengdene (G2-518) får begge deler
+const fortelling = (vil) => (c) => { const m = /data-lcs-story="(\w+)/.exec(c); if (!m) throw new Error('no.math-checks: ingen fortelling på kortet'); return vil.includes(m[1]) ? m[1] : 'x'; };
+// hopp på tallinja: 2 til 5 hopp, og svaret er et tall som ikke står trykt under linja (bare partallene står der)
+const hopp = (c) => { const a = Number((/data-lcs-a="(\d+)"/.exec(c) || [])[1]), b = Number((/data-lcs-b="(\d+)"/.exec(c) || [])[1]); if (!(a >= 0 && b > 0)) throw new Error('no.math-checks: hopp uten tall'); return a > 0 && b >= 2 && b <= 5 && (a + b) % 2 === 1 ? 'hopp' : 'x'; };
+// del opp og sett sammen (G2-401): ett kort setter sammen et tall med null i, ett deler opp et tall uten null (to ruter ville vist at det er en null)
+const delOpp = (c) => { const m = /data-lcs-expanded="([cd]):(\d+)=/.exec(c); if (!m) throw new Error('no.math-checks: G2-401 uten tall'); const null0 = m[2].includes('0'); return m[1] === 'c' ? (null0 ? 'settsammen' : 'x') : null0 ? 'x' : 'delopp'; };
+const merker = { 'G2-401': merk(delOpp), 'G1-118': merk(hopp), 'G2-509': merk(fortelling(['addChange'])), 'G2-510': merk(fortelling(['subStart'])), 'G2-518': merk((c) => (/data-lcs-regroup="\w+-new"/.test(c) ? fortelling(['add', 'cmpDiff'])(c) : 'x')), 'G2-221': merk(avrund), 'G3-323': merk(avrund), 'K-008': merk(sideAv(/<div class="ws-subgroup"[^>]*>/g)), 'K-606': merk(sideAv(/<span [^>]*data-lcs-choice="[^>]*>/g)), 'K-046': merk(nesteB), 'K-048': merk(nesteB), 'K-052': merk(nesteB), 'G1-232': merk(rikest) };
 
 /* ------------------------------------------------ 1. trinn */
 const N = { 1: 'ett bilde', 2: 'to bilder', 3: 'tre bilder' };
@@ -157,11 +218,11 @@ const regneItems = [
   ['gange', 'Klassen sitter ved 7 bord. Ved hvert bord sitter det 3 barn. Hvor mange barn er det til sammen?', 7, 3],
   ['gange', 'Oskar leser 9 sider hver dag i 4 dager. Hvor mange sider leser han til sammen?', 9, 4],
   ['gange', 'Det er 6 båter på vannet. I hver båt sitter det 5 personer. Hvor mange personer er det til sammen?', 6, 5],
-  ['dele', '24 druer skal deles likt mellom 6 barn. Hvor mange druer får hvert barn?', 24, 6],
+  ['dele', 'I skåla ligger det 24 druer. De skal deles likt mellom 6 barn. Hvor mange druer får hvert barn?', 24, 6],
   ['dele', 'Nora har 35 klistremerker. Hun legger 5 klistremerker på hver side i boka. Hvor mange sider bruker hun?', 35, 5],
-  ['dele', '18 elever skal deles i 3 like store lag. Hvor mange elever blir det på hvert lag?', 18, 3],
+  ['dele', 'Det er 18 elever i gymsalen. De skal deles i 3 like store lag. Hvor mange elever blir det på hvert lag?', 18, 3],
   ['dele', 'Elias har 32 boller. Han legger 4 boller i hver pose. Hvor mange poser trenger han?', 32, 4],
-  ['dele', '40 stoler skal stå i 8 like lange rader. Hvor mange stoler blir det i hver rad?', 40, 8],
+  ['dele', 'I salen er det 40 stoler. De skal stå i 8 like lange rader. Hvor mange stoler blir det i hver rad?', 40, 8],
 ].map(([kind, story, a, b]) => {
   if (kind === 'dele' && a % b) throw new Error('no.math-checks: ' + a + ' : ' + b);
   return { kind, s: story, q: 'Hvilket regnestykke passer til fortellingen?', right: kind === 'gange' ? a + ' · ' + b : a + ' : ' + b, wrong: kind === 'gange' ? [a + ' + ' + b, Math.max(a, b) + ' − ' + Math.min(a, b)] : [a + ' · ' + b, a + ' − ' + b] };
@@ -212,8 +273,8 @@ const eller = [
   gaate('Amina, Sander og Tiril leser hver sin ting: et tegneserieblad, et eventyr og en dyrebok. Tiril leser dyreboka. Sander leser tegneseriebladet eller dyreboka.', ['Amina', 'Sander', 'Tiril'], ['tegneseriebladet', 'eventyret', 'dyreboka'], [['Tiril', 'ja', 'dyreboka'], ['Sander', 'eller', 'tegneseriebladet', 'dyreboka']], 'Hva leser Amina?', 'Amina'),
 ];
 
-module.exports = batch({
-  'K-065': { say: true, items: side }, 'K-371': { say: true, items: formItems },
+module.exports = Object.assign(merker, batch({
+  'K-065': { say: true, items: side }, 'K-368': { say: true, items: figurNavn }, 'K-371': { say: true, items: formItems },
   'K-039': { say: true, items: ulik }, 'K-397': { say: true, items: nytt },
   'G1-413': { say: true, items: tell1 }, 'G1-415': { say: true, items: speil }, 'G1-423': { say: true, items: snorer },
   'G2-250': { items: kvartItems }, 'G2-296': { items: kalItems }, 'G2-293': { items: igjenItems },
@@ -221,4 +282,4 @@ module.exports = batch({
   'G2-352': { items: parItems }, 'G2-312': { items: dagItems }, 'G3-354': { items: minItems }, 'G3-376': { items: regneItems },
   'G2-388': { items: rader2 }, 'G1-422': { items: gater }, 'G2-319': { items: g2 },
   'G3-353': { items: g3v }, 'G2-344': { items: eller }, 'G3-378': { items: g3a }, 'G3-379': { items: g3b },
-});
+}));

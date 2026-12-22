@@ -36,10 +36,11 @@ const UNIT_END_DAYS = 3;
 const ONE_SESSION_LESSON = new Set(['en:health']);
 // Swedish NO and SO in förskoleklass (2026-12-22, the whole year placed: 48 NO and 41 SO lessons): a lesson is ONE session,
 // except where its own routine is written for two ("Pass 1: … Pass 2: …"). There is no timetable by subject in this year.
+// The same from åk 1 to 3 since the whole year is placed (2026-12-22): "Pass 3:" makes three sessions.
 const BY_ROUTINE = new Set(['sv:science', 'sv:social']);
 function lessonDays(grade, lesson, ctx) {
   if (ctx && ONE_SESSION_LESSON.has(ctx.loc + ':' + ctx.subject) && lesson.writeDays !== 3 && lesson.investigateDays !== 3) return 1;
-  if (ctx && String(grade) === 'K' && BY_ROUTINE.has(ctx.loc + ':' + ctx.subject)) return /\bPass 2:/.test(lesson.routine || '') ? 2 : 1;
+  if (ctx && BY_ROUTINE.has(ctx.loc + ':' + ctx.subject)) return /\bPass 3:/.test(lesson.routine || '') ? 3 : /\bPass 2:/.test(lesson.routine || '') ? 2 : 1;
   if (String(grade) === 'K' || String(grade) === 'P') return 2;
   const levels = (lesson.paper || []).some((p) => p.easy || p.hard);
   if (lesson.writeDays === 3 || lesson.investigateDays === 3) return 3;
@@ -83,10 +84,12 @@ const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1, sachunterricht: 3 }
 // timplan): two in åk 1 to 3, each subject. The whole förskoleklass year (2026-12-22): svenska 7 short sessions a week
 // (one a day and a second one on two days: a language game and the page), matematik 5, NO two or three (2.5) and SO two,
 // three every other or third week (2.4). Before, with a third of the lessons, they were 5, 3, 1.1 and 1.1.
+// The whole NO and SO years of åk 1 to 3 (2026-12-22, 182 more lessons): NO with teknik and idrott och hälsa's theory 3.4,
+// 3.4 and 3.7 sessions a week, SO 3.1, 3.2 and 3.2, so each plan runs 30 to 33 weeks.
 // French CP français (2026-12-22, the whole year placed: 112 lessons in 14 units): the timetable gives ten hours of français
 // a week, two séances a day on most days (the sound or the text of the day, then language, writing or speaking): 7.7 a
 // week, so the year runs the 36 school weeks of the year design (YEAR-ADAPT.fr.literacy.md).
-const GRADE_SESSIONS = { 'fr:literacy:1': 7.7, 'sv:literacy:K': 7, 'sv:math:K': 5, 'sv:science:K': 2.5,'sv:science:1': 2, 'sv:science:2': 2, 'sv:science:3': 2, 'sv:social:K': 2.4,'sv:social:1': 2, 'sv:social:2': 2, 'sv:social:3': 2, 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.7, 'en:social:1': 2.95, 'en:social:2': 3.65, 'en:social:3': 4.45, 'en:literacy:K': 7.7, 'en:literacy:1': 8.5, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.4, 'en:science:1': 3.9, 'en:science:2': 3.5, 'en:science:3': 4 };
+const GRADE_SESSIONS = { 'fr:literacy:1': 7.7, 'sv:literacy:K': 7, 'sv:math:K': 5, 'sv:science:K': 2.5,'sv:science:1': 3.4, 'sv:science:2': 3.4, 'sv:science:3': 3.7, 'sv:social:K': 2.4,'sv:social:1': 3.1, 'sv:social:2': 3.2, 'sv:social:3': 3.2, 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.7, 'en:social:1': 2.95, 'en:social:2': 3.65, 'en:social:3': 4.45, 'en:literacy:K': 7.7, 'en:literacy:1': 8.5, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.4, 'en:science:1': 3.9, 'en:science:2': 3.5, 'en:science:3': 4 };
 const sessionsAWeek = (grade, ctx) => {
   if (ctx && GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade]) return GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade];
   if (ctx && SUBJECT_SESSIONS[ctx.subject]) return SUBJECT_SESSIONS[ctx.subject];

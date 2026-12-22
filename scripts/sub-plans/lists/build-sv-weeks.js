@@ -83,6 +83,8 @@ const ORDER = [
   ['weeks', '2', 'science', 34], ['weeks', '2', 'social', 33], ['weeks', '3', 'science', 32], ['weeks', '3', 'social', 30],
   // the longer NO year of förskoleklass (2026-12-22)
   ['weeks', 'K', 'science', 34, 31],
+  // SO in åk 1 runs 33 weeks since the whole year is placed (2026-12-22)
+  ['weeks', '1', 'social', 33, 33],
 ];
 
 // types looked at and left out (the reason, read from the page)

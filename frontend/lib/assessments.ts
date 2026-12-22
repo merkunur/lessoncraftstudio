@@ -18,6 +18,14 @@ export interface UnitCheck {
   writing?: { part: number; points: { id: string; kind: string; max: number }[]; observe?: boolean; ui?: { observeLine?: string } };
 }
 export type AssessmentUi = Record<string, string>;
+/** The year before school (grade K): a language may give any string a second wording under <key>_K (a check there is play and
+ *  observation, not a test on paper). A language without such keys keeps its strings. */
+export const uiForGrade = (ui: AssessmentUi, grade: string): AssessmentUi => {
+  if (grade !== 'K') return ui;
+  const out = { ...ui };
+  for (const k of Object.keys(ui)) if (k.endsWith('_K') && ui[k.slice(0, -2)] != null) out[k.slice(0, -2)] = ui[k];
+  return out;
+};
 
 const cache = new Map<string, unknown>();
 async function load<T>(key: string, importer: () => Promise<{ default: unknown }>): Promise<T | null> {

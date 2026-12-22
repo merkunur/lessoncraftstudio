@@ -66,10 +66,10 @@ const more2 = [
 const roads = (who, a, b) => {
   const u = 34, ox = 34, oy = 20, P = ([c, r]) => `${ox + c * u},${oy + r * u}`;
   const line = (pts, col) => { const full = []; for (let i = 1; i < pts.length; i++) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], n = Math.abs(x1 - x0) + Math.abs(y1 - y0); for (let k = i === 1 ? 0 : 1; k <= n; k++) full.push([x0 + Math.sign(x1 - x0) * k, y0 + Math.sign(y1 - y0) * k]); } return { n: full.length - 1, s: `<polyline points="${pts.map(P).join(' ')}" fill="none" stroke="${col}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>` + full.map((q) => `<circle cx="${ox + q[0] * u}" cy="${oy + q[1] * u}" r="4.5" fill="#fff" stroke="#3A3530" stroke-width="1.8"/>`).join('') }; };
-  const A = line(a, '#146B5E'), B = line(b, '#E8743B'), end = (p, t) => `<circle cx="${ox + p[0] * u + (t === 'D' ? -17 : 17)}" cy="${oy + p[1] * u}" r="10" fill="#FFFDF8" stroke="#3A3530" stroke-width="2"/><text x="${ox + p[0] * u + (t === 'D' ? -17 : 17)}" y="${oy + p[1] * u + 5}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="#3A3530">${t}</text>`;
+  const A = line(a, '#146B5E'), B = line(b, '#E8743B'), end = (p, t) => `<circle cx="${ox + p[0] * u + (t === 'D' ? -17 : 17)}" cy="${oy + p[1] * u}" r="10" fill="#FFFDF8" stroke="#3A3530" stroke-width="2"/><text x="${ox + p[0] * u + (t === 'D' ? -17 : 17)}" y="${oy + p[1] * u + 5}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="#3A3530">${t === 'D' ? '▸' : '★'}</text>`;
   const lab = (pts, t, col, dy) => { const seg = pts.slice(1).map((q, i) => [pts[i], q]).filter(([p, q]) => p[1] === q[1] && p[1] === (dy < 0 ? Math.min : Math.max)(...pts.map((z) => z[1])))[0]; const mx = (seg[0][0] + seg[1][0]) / 2; return `<text x="${ox + mx * u}" y="${oy + seg[0][1] * u + dy}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="15" fill="${col}">${t}</text>`; };
-  const right = A.n === B.n ? 'Ils ont la même longueur.' : A.n < B.n ? 'le chemin A' : 'le chemin B', all = ['le chemin A', 'le chemin B', 'Ils ont la même longueur.'];
-  return { q: who + ' va de D à F. Compte les morceaux de rue. Quel chemin est le plus court ?', fig: svg('rues-' + JSON.stringify([a, b]), 280, 146, A.s + B.s + lab(a, 'A', '#146B5E', -8) + lab(b, 'B', '#B4501E', 18) + end(a[0], 'D') + end(a[a.length - 1], 'F')), right, wrong: all.filter((z) => z !== right), order: all };
+  const right = A.n === B.n ? 'Ils ont la même longueur.' : A.n < B.n ? 'le chemin vert' : 'le chemin orange', all = ['le chemin vert', 'le chemin orange', 'Ils ont la même longueur.'];
+  return { q: who + ' va du départ à l\'arrivée. Compte les morceaux de rue. Quel chemin est le plus court ?', fig: svg('rues-' + JSON.stringify([a, b]), 280, 146, A.s + B.s + end(a[0], 'D') + end(a[a.length - 1], 'F') + lab([[0, 3.6], [1.2, 3.6]], 'départ', '#3A3530', 0) + lab([[4.8, 3.6], [6, 3.6]], 'arrivée', '#3A3530', 0)), right, wrong: all.filter((z) => z !== right), order: all };
 };
 const S = [0, 2], F = [6, 2];
 const routes = [
@@ -85,7 +85,7 @@ const g2 = [
   { q: 'Quel fruit a Marius ?', s: 'Marius, Nora et Oscar ont chacun un fruit : une pomme, une poire ou une prune. Nora a la prune. Oscar n\'a pas la poire.', right: 'une poire', wrong: ['une pomme', 'une prune'] },
   { q: 'Qui a le bateau ?', s: 'Sami, Lucie et Rayan ont chacun un jouet : un bateau, une voiture ou un train. Lucie a la voiture. Rayan n\'a pas le bateau.', right: 'Sami', wrong: ['Lucie', 'Rayan'] },
   { q: 'De quelle couleur est l\'écharpe d\'Ugo ?', s: 'Simon, Tess et Ugo ont chacun une écharpe : une jaune, une orange ou une violette. Simon a la jaune. Tess n\'a pas la violette.', right: 'violette', wrong: ['jaune', 'orange'] },
-  { q: 'Qui lit le livre sur les poissons ?', s: 'Yanis, Victor et Wendy lisent chacun un livre : sur les poissons, sur les abeilles ou sur les renards. Victor lit le livre sur les abeilles. Yanis ne lit pas celui sur les poissons.', right: 'Wendy', wrong: ['Yanis', 'Victor'] },
+  { q: 'Qui a le livre qui parle des poissons ?', s: 'Yanis, Victor et Wendy ont chacun un livre. L\'un parle des poissons, un autre des abeilles et le dernier des renards. Le livre de Victor parle des abeilles. Le livre de Yanis ne parle pas des poissons.', right: 'Wendy', wrong: ['Yanis', 'Victor'] },
 ];
 
 /* ------------------------------------------------ CE2 */
@@ -94,16 +94,16 @@ const VENN = (l, r) => { const t = (s, x, y) => `<text x="${x}" y="${y}" text-an
 const ZONES = ['A', 'B', 'C', 'D'];
 const venn = (l, r, thing, z) => ({ q: 'Dans quelle zone va ' + thing + ' ?', fig: VENN(l, r), right: z, wrong: ZONES.filter((x) => x !== z), order: ZONES });
 const g3v = [
-  venn('Animaux', 'Très grand', 'un éléphant', 'B'), venn('Animaux', 'Très grand', 'une fourmi', 'A'), venn('Animaux', 'Très grand', 'un immeuble', 'C'), venn('Animaux', 'Très grand', 'une gomme', 'D'),
-  venn('Fruits', 'Jaune', 'un citron', 'B'), venn('Fruits', 'Jaune', 'une fraise', 'A'), venn('Fruits', 'Jaune', 'un poussin', 'C'), venn('Fruits', 'Jaune', 'un éléphant', 'D'),
-  venn('Animaux', 'Ça vole', 'une hirondelle', 'B'), venn('Animaux', 'Ça vole', 'un escargot', 'A'), venn('Animaux', 'Ça vole', 'un avion', 'C'), venn('Animaux', 'Ça vole', 'une chaise', 'D'),
+  venn('Animaux', 'Très grandes choses', 'un éléphant', 'B'), venn('Animaux', 'Très grandes choses', 'une fourmi', 'A'), venn('Animaux', 'Très grandes choses', 'un immeuble', 'C'), venn('Animaux', 'Très grandes choses', 'une gomme', 'D'),
+  venn('Fruits', 'Choses jaunes', 'un citron', 'B'), venn('Fruits', 'Choses jaunes', 'une fraise', 'A'), venn('Fruits', 'Choses jaunes', 'un poussin', 'C'), venn('Fruits', 'Choses jaunes', 'un éléphant', 'D'),
+  venn('Animaux', 'Ce qui vole', 'une hirondelle', 'B'), venn('Animaux', 'Ce qui vole', 'un escargot', 'A'), venn('Animaux', 'Ce qui vole', 'un avion', 'C'), venn('Animaux', 'Ce qui vole', 'une chaise', 'D'),
 ];
 const g3a = [
   { q: 'Qui a le poisson ?', s: 'Ana, Bilal, Carla et Dimitri ont chacun un animal : un chat, un chien, un poisson ou un oiseau. Ana a l\'oiseau. Bilal n\'a ni le chat ni le poisson. Carla n\'a pas le poisson.', right: 'Dimitri', wrong: ['Bilal', 'Carla'] },
   { q: 'Qui cueille la pomme ?', s: 'Éva, Farid, Gina et Hugo cueillent chacun un fruit : une pomme, une poire, une prune ou une cerise. Farid cueille la prune. Éva ne cueille ni la pomme ni la cerise. Hugo ne cueille pas la pomme.', right: 'Gina', wrong: ['Éva', 'Hugo'] },
   { q: 'De quelle couleur est le pull de Léo ?', s: 'Inès, Jean, Karim et Léo ont chacun un pull : un rouge, un bleu, un vert ou un jaune. Karim a le vert. Inès n\'a pas le rouge. Jean n\'a ni le rouge ni le bleu.', right: 'rouge', wrong: ['bleu', 'jaune'] },
   { q: 'Qui joue aux échecs ?', s: 'Max, Nina, Omar et Paula ont chacun leur jeu : les échecs, la marelle, le football ou les cartes. Nina joue à la marelle. Max ne joue ni aux échecs ni aux cartes. Paula ne joue pas aux échecs.', right: 'Omar', wrong: ['Max', 'Paula'] },
-  { q: 'Sur quoi porte le livre de Quentin ?', s: 'Quentin, Rose, Sofia et Tim lisent chacun un livre : sur les baleines, les trains, les étoiles ou les insectes. Sofia lit sur les étoiles. Rose ne lit ni sur les baleines ni sur les insectes. Tim ne lit pas sur les insectes.', right: 'les insectes', wrong: ['les baleines', 'les trains'] },
+  { q: 'De quoi parle le livre de Quentin ?', s: 'Quentin, Rose, Sofia et Tim ont chacun un livre. L\'un parle des baleines, un autre des trains, un autre des étoiles et le dernier des insectes. Le livre de Sofia parle des étoiles. Le livre de Rose ne parle ni des baleines ni des insectes. Le livre de Tim ne parle pas des insectes.', right: 'des insectes', wrong: ['des baleines', 'des trains'] },
   { q: 'Qui vient à vélo ?', s: 'Adam, Vera, Willy et Yasmine viennent chacun à leur façon : à vélo, en bus, à trottinette ou à pied. Willy vient en bus. Adam ne vient ni à vélo ni à trottinette. Vera ne vient pas à vélo.', right: 'Yasmine', wrong: ['Adam', 'Vera'] },
   { q: 'Que plante Noé ?', s: 'Lou, Noé, Maya et Basile plantent chacun quelque chose : un haricot, un tournesol, une tomate ou une courge. Maya plante la tomate. Basile ne plante ni le haricot ni la courge. Lou ne plante pas le haricot.', right: 'un haricot', wrong: ['une courge', 'un tournesol'] },
 ];
@@ -126,7 +126,7 @@ const ou = [
 ];
 void E1;
 
-module.exports = Object.assign(hours(['G3-325'], milliers), hours(['K-371'], tuile), hours(['K-643'], serre), hours(['G1-148', 'G1-149', 'G1-233', 'G1-234', 'G1-235', 'G1-236', 'G2-249', 'G2-250']), batch({
+module.exports = Object.assign(hours(['G3-325'], milliers), hours(['K-371'], tuile), hours(['K-643'], serre), hours(['G2-503', 'G2-252', 'G2-262'], (h) => h.replace(/>(\s*)([dcm])l(\s*)</g, '>$1$2L$3<').replace(/(\d[ \u00a0])([dcm])l\b/g, '$1$2L')), hours(['G1-148', 'G1-149', 'G1-233', 'G1-234', 'G1-235', 'G1-236', 'G2-249', 'G2-250']), batch({
   'K-039': { say: true, items: diff }, 'K-397': { say: true, items: fresh },
   'G1-413': { say: true, items: count1 }, 'G1-415': { say: true, items: mir }, 'G1-423': { say: true, items: fils },
   'G2-388': { items: rows2.concat(more2) }, 'G1-422': { items: routes }, 'G2-319': { items: g2 },

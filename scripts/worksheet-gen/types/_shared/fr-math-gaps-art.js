@@ -130,7 +130,7 @@ function vessel(kind, fill, o = {}) {
 }
 /** a bar model: rows [[{ v, w, q? }...]] widths in shares; total on top as a brace */
 function bars(rows, o = {}) {
-  const w = o.w || 420, bh = o.bh || 30, tot = o.total !== undefined;
+  const w = o.w || 420, bh = o.bh || 25, tot = o.total !== undefined;
   const ql = typeof o.total === 'string' ? 18 : 0; let y = tot ? 26 + ql : 3, b = ''; const all = Math.max(...rows.map((r) => r.parts.reduce((s, p) => s + p.w, 0))), x0 = o.names ? 96 : 3, U = (w - x0 - 6) / all;
   if (ql) b += txt((x0 + w - 3) / 2, 10, o.total, 17); if (tot) b += `<path${ql ? ` transform="translate(0 ${ql})"` : ''} d="M${x0} 24 q0 -8 8 -8 H${f1((x0 + w - 3) / 2 - 7)} q7 0 7 -7 q0 7 7 7 H${f1(w - 11)} q8 0 8 8" fill="none" stroke="${INK}" stroke-width="1.8"/>`;
   rows.forEach((r) => { let x = x0; if (o.names) b += txt(2, y + bh / 2 + 1, r.name, 14, { anchor: 'start' }); r.parts.forEach((p) => { b += rect(x, y, p.w * U, bh, { f: p.f || (p.dash ? '#FFFFFF' : T.tealSoft), c: INK, w: 1.8, dash: p.dash ? '5 4' : '' }); if (p.v !== undefined) b += txt(x + p.w * U / 2, y + bh / 2 + 1, String(p.v), 16); x += p.w * U; }); y += bh + 7; });

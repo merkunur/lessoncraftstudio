@@ -14,9 +14,74 @@
    ],
    "gradeLabel": "grande section",
    "slug": "attendus-maths-grande-section",
-   "title": "Attendus de grande section en maths : le programme 2024 avec nos leçons",
-   "metaTitle": "Attendus grande section en maths : programme 2024 et leçons",
-   "metaDescription": "Les attendus de grande section en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine."
+   "title": "Attendus de grande section en maths : le programme en vigueur et nos leçons",
+   "metaTitle": "Attendus grande section en maths : programme en vigueur",
+   "metaDescription": "Les attendus de grande section en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
+   "place": [
+    [
+     "frk-longueurs-et-masses",
+     6,
+     "MM.M5.31",
+     "prepares",
+     "the child compares two everyday things by their mass; ordering three comes after it"
+    ],
+    [
+     "frk-longueurs-et-masses",
+     1,
+     "MM.M5.28",
+     "with",
+     "comparing sizes leads into comparing lengths"
+    ],
+    [
+     "frk-longueurs-et-masses",
+     2,
+     "MM.M5.28",
+     "with",
+     "long and short, compared directly"
+    ],
+    [
+     "frk-longueurs-et-masses",
+     3,
+     "MM.M5.28",
+     "with",
+     "comparing sizes leads into comparing lengths"
+    ],
+    [
+     "frk-problemes",
+     3,
+     "MM.M5.17",
+     "teaches",
+     "a part-part-whole problem: two colours, how many in all"
+    ],
+    [
+     "frk-problemes",
+     4,
+     "MM.M5.18",
+     "teaches",
+     "things come or go: the child draws the problem and finds the number"
+    ],
+    [
+     "frk-problemes",
+     5,
+     "MM.M5.22",
+     "teaches",
+     "sharing equally: the value of one part"
+    ],
+    [
+     "frk-solides-assemblages",
+     1,
+     "MM.M5.24",
+     "with",
+     "sorting flat shapes from solids"
+    ],
+    [
+     "frk-solides-assemblages",
+     2,
+     "MM.M5.23",
+     "teaches",
+     "cube, box, ball, cylinder, cone and pyramid are recognised and matched with everyday things"
+    ]
+   ]
   },
   {
    "id": "maths-cp",
@@ -31,9 +96,69 @@
    ],
    "gradeLabel": "CP",
    "slug": "attendus-maths-cp",
-   "title": "Attendus de CP en maths : le programme 2024 avec nos leçons",
-   "metaTitle": "Attendus CP en maths : programme 2024 et leçons",
-   "metaDescription": "Les attendus de CP en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine."
+   "title": "Attendus de CP en maths : le programme en vigueur et nos leçons",
+   "metaTitle": "Attendus CP en maths : programme en vigueur et leçons",
+   "metaDescription": "Les attendus de CP en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
+   "place": [
+    [
+     "frk-solides-assemblages",
+     2,
+     "M.CP.49",
+     "teaches",
+     "recognising cube, ball, cone, cylinder and box"
+    ],
+    [
+     "fr1-solides-suites-donnees",
+     1,
+     "M.CP.51",
+     "teaches",
+     "counting the faces of a cube and a box"
+    ]
+   ],
+   "omit": [
+    [
+     "fr1-enquetes-logiques",
+     5,
+     "part-organisation-et-gestion-de-donnees",
+     "a logic grid is reasoning from clues; it neither collects nor presents data"
+    ],
+    [
+     "fr2-indices-et-raisons",
+     3,
+     "part-organisation-et-gestion-de-donnees",
+     "a logic grid is reasoning from clues; it neither collects nor presents data"
+    ],
+    [
+     "fr2-indices-et-raisons",
+     4,
+     "part-organisation-et-gestion-de-donnees",
+     "a logic grid is reasoning from clues; it neither collects nor presents data"
+    ],
+    [
+     "fr3-atelier-logique",
+     1,
+     "part-organisation-et-gestion-de-donnees",
+     "a logic grid is reasoning from clues; it neither collects nor presents data"
+    ],
+    [
+     "fr3-atelier-logique",
+     2,
+     "part-organisation-et-gestion-de-donnees",
+     "a logic grid is reasoning from clues; it neither collects nor presents data"
+    ],
+    [
+     "fr3-atelier-logique",
+     3,
+     "part-organisation-et-gestion-de-donnees",
+     "a logic grid is reasoning from clues; it neither collects nor presents data"
+    ],
+    [
+     "fr3-atelier-logique",
+     4,
+     "part-organisation-et-gestion-de-donnees",
+     "a logic grid is reasoning from clues; it neither collects nor presents data"
+    ]
+   ]
   },
   {
    "id": "maths-ce1",
@@ -48,9 +173,64 @@
    ],
    "gradeLabel": "CE1",
    "slug": "attendus-maths-ce1",
-   "title": "Attendus de CE1 en maths : le programme 2024 avec nos leçons",
-   "metaTitle": "Attendus CE1 en maths : programme 2024 et leçons",
-   "metaDescription": "Les attendus de CE1 en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine."
+   "title": "Attendus de CE1 en maths : le programme en vigueur et nos leçons",
+   "metaTitle": "Attendus CE1 en maths : programme en vigueur et leçons",
+   "metaDescription": "Les attendus de CE1 en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
+   "place": [
+    [
+     "fr1-calculer-jusqu-a-100",
+     6,
+     "M.CE1.22",
+     "with",
+     "adding with rods and dots, the step before the written addition"
+    ],
+    [
+     "fr1-calculer-jusqu-a-100",
+     7,
+     "M.CE1.22",
+     "with",
+     "adding with carrying in the place value table"
+    ],
+    [
+     "fr2-additionner-soustraire-100",
+     4,
+     "M.CE1.22",
+     "with",
+     "subtracting by breaking a ten"
+    ]
+   ],
+   "omit": [
+    [
+     "fr1-calculer-jusqu-a-100",
+     6,
+     "part-nombres-calcul-et-resolution-de-problemes-les-nombres-entiers",
+     "an operation"
+    ],
+    [
+     "fr1-calculer-jusqu-a-100",
+     7,
+     "part-nombres-calcul-et-resolution-de-problemes-les-nombres-entiers",
+     "an operation"
+    ],
+    [
+     "fr2-additionner-soustraire-100",
+     4,
+     "part-nombres-calcul-et-resolution-de-problemes-les-nombres-entiers",
+     "an operation"
+    ],
+    [
+     "fr2-indices-et-raisons",
+     4,
+     "part-organisation-et-gestion-de-donnees",
+     "a logic grid is reasoning from clues; it neither collects nor presents data"
+    ],
+    [
+     "fr3-atelier-logique",
+     2,
+     "part-organisation-et-gestion-de-donnees",
+     "a logic grid is reasoning from clues; it neither collects nor presents data"
+    ]
+   ]
   },
   {
    "id": "maths-ce2",
@@ -65,9 +245,103 @@
    ],
    "gradeLabel": "CE2",
    "slug": "attendus-maths-ce2",
-   "title": "Attendus de CE2 en maths : le programme 2024 avec nos leçons",
-   "metaTitle": "Attendus CE2 en maths : programme 2024 et leçons",
-   "metaDescription": "Les attendus de CE2 en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine."
+   "title": "Attendus de CE2 en maths : le programme en vigueur et nos leçons",
+   "metaTitle": "Attendus CE2 en maths : programme en vigueur et leçons",
+   "metaDescription": "Les attendus de CE2 en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
+   "place": [
+    [
+     "fr3-grandeurs-monnaie",
+     2,
+     "M.CE2.45",
+     "prepares",
+     "reading a scale in grams and kilograms; the tonne and the choice of the unit are not taught"
+    ],
+    [
+     "fr2-figures-solides",
+     4,
+     "M.CE2.62",
+     "teaches",
+     "describing a cube, a box and a pyramid by faces, edges and corners (taken up again from CE1)"
+    ],
+    [
+     "fr3-tables-multiplication",
+     7,
+     "M.CE2.23",
+     "teaches",
+     "multiplying by 10"
+    ],
+    [
+     "fr3-tables-multiplication",
+     7,
+     "M.CE2.27",
+     "teaches",
+     "a number below 10 times a whole number of tens"
+    ],
+    [
+     "fr3-tables-multiplication",
+     5,
+     "M.CE2.26",
+     "teaches",
+     "times 4 and times 8 as double of the double"
+    ],
+    [
+     "fr3-tables-multiplication",
+     8,
+     "M.CE2.28",
+     "teaches",
+     "splitting the bigger factor into two"
+    ],
+    [
+     "fr3-fractions",
+     5,
+     "M.CE2.12",
+     "with",
+     "a fraction of a collection"
+    ]
+   ],
+   "omit": [
+    [
+     "fr3-grandeurs-monnaie",
+     1,
+     "part-nombres-calcul-et-resolution-de-problemes-les-nombres-entiers",
+     "reading a temperature; the programme has no heading for it"
+    ],
+    [
+     "fr3-fractions",
+     5,
+     "part-nombres-calcul-et-resolution-de-problemes-les-quatre-operations",
+     "a lesson about fractions"
+    ],
+    [
+     "fr3-atelier-logique",
+     3,
+     "part-organisation-et-gestion-de-donnees",
+     "a logic grid is reasoning from clues; it neither collects nor presents data"
+    ],
+    [
+     "fr3-atelier-logique",
+     4,
+     "part-organisation-et-gestion-de-donnees",
+     "a logic grid is reasoning from clues; it neither collects nor presents data"
+    ]
+   ]
+  },
+  {
+   "id": "francais-cp",
+   "status": "pilot",
+   "registry": "fr",
+   "framework": "programme-2024-francais-cycle2",
+   "partBy": "domain",
+   "partsTitle": "Lecture, écriture, oral et langue",
+   "subject": "ela",
+   "grades": [
+    "1"
+   ],
+   "gradeLabel": "CP",
+   "slug": "attendus-francais-cp",
+   "title": "Attendus de CP en français : le programme 2024 avec nos leçons",
+   "metaTitle": "Attendus CP en français : programme 2024 et leçons",
+   "metaDescription": "Les attendus de CP en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons."
   }
  ]
 }

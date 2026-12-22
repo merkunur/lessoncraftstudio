@@ -40,7 +40,9 @@ function svHead(o) {
   const fits = (d) => len(d) >= 120 && len(d) <= 160;
   const bases = [base, lead + ' Gratis arbetsblad för ' + forWhom + '.', lead + ' För ' + forWhom + '.'];
   let description = null;
-  for (const b of bases) { for (const c of cand) { const m = c.trim(); if (!m) continue; description = [b + ' ' + m, b + ' ' + m + PDF, b + ' ' + m + KEY].find(fits); if (description) break; } if (description) break; }
+  const pick = (list) => { for (const b of bases) for (const c of list) { const m = c.trim(); if (!m) continue; const d = [b + ' ' + m, b + ' ' + m + PDF, b + ' ' + m + KEY].find(fits); if (d) return d; } return null; };
+  // a type with its own short sentence borrows the page's instruction only when its own sentences do not reach the length
+  description = pick(cand) || (o.own ? pick([S + ' ' + I, S + ' ' + I1, I]) : null);
   if (!description) description = [base + PDF, base + KEY, lead + ' Gratis arbetsblad.' + PDF].sort((a, b) => Math.abs(140 - len(a)) - Math.abs(140 - len(b)))[0];
   return { title, description };
 }

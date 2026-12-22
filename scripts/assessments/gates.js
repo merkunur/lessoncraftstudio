@@ -317,7 +317,9 @@ function yearFails(loc, L, fail) {
       // the first grade with a plan of the subject in this language (English: Kindergarten; German: Klasse 1) has the entry check
       const first = langOf(loc).entryGrades.includes(g) ? g : G.find((x) => L.plans.some((q) => String(q.grade) === x && q.subject === c.subject));
       const from = g === first ? plan : L.plans.find((p) => String(p.grade) === G[G.indexOf(g) - 1] && p.subject === c.subject);
-      for (const p of c.parts) if (!from || !from.units.some((r) => r.id === p.unit)) fail('T11', w + ' part ' + p.part + ': ' + p.unit + ' is not a unit of ' + (g === first ? 'its own plan' : 'the year before'));
+      // (no-math-checks, 2026-12-22) an entry check of a grade ABOVE the first plan (Norwegian 1. trinn) asks what the child brings: a lesson of the year before counts too
+      const before = langOf(loc).entryGrades.includes(g) ? L.plans.find((p) => String(p.grade) === G[G.indexOf(g) - 1] && p.subject === c.subject) : null;
+      for (const p of c.parts) if (!(from && from.units.some((r) => r.id === p.unit)) && !(before && before.units.some((r) => r.id === p.unit))) fail('T11', w + ' part ' + p.part + ': ' + p.unit + ' is not a unit of ' + (g === first ? 'its own plan' : 'the year before'));
     }
   }
   // the page of each grade and subject: its title and its description (what a search engine shows)
@@ -381,7 +383,9 @@ function run(d) {
     // (2026-12-09) the words of a subject's checks of the year (English science and social studies) are asked of a language
     // only when it has a plan of that subject (German has no science or social studies plan; its Sachunterricht has its own)
     const noSubject = (k) => { const m = /^(?:yearSubject_|yearLeadEntry_|yearPageMetaTitle_|yearMeta_(?:K|\d)_)([a-z]+)$/.exec(k); return !!m && !(L.plans || []).some((q) => q.subject === m[1]); };
-    for (const k of Object.keys(d._en)) if (!L.ui[k] && !(ENGLISH_FIRST(k) && !L.year && !L.placement) && !noGrade(k) && !noSubject(k)) fail('T8', loc + ' ui.' + k + ' is missing');
+    // (fr-units-1, 2026-12-22) the page text of a grade and subject without a plan yet (French ce1 français) is not asked of the language: there is no such page
+    const noPage = (k) => { const m = /^yearMeta_(K|\d)_([a-z]+)$/.exec(k); return !!m && !(L.plans || []).some((q) => String(q.grade) === m[1] && q.subject === m[2]); };
+    for (const k of Object.keys(d._en)) if (!L.ui[k] && !(ENGLISH_FIRST(k) && !L.year && !L.placement) && !noGrade(k) && !noSubject(k) && !noPage(k)) fail('T8', loc + ' ui.' + k + ' is missing');
     // (Stage C-2) T11: the checks of the year of a language that has them
     // (T20) a card part of an English check has its own direction
     if (L.cardTypes) for (const c of [...(L.checks || []), ...(L.year || []), ...(L.placement || [])]) for (const p of (c.parts || c.steps || [])) for (const t of [p.type, ...(p.types || [])].filter(Boolean)) if (L.cardTypes.has(t) && !L.partLines[t]) fail('T20', loc + ' check ' + (c.unit || c.id) + ' part ' + (p.part || p.step || '?') + ': the card type ' + t + ' has no direction in scripts/assessments/lists/en.json');
@@ -466,7 +470,7 @@ const wordPoisons = Object.entries(WORD_POISONS).flatMap(([loc, W]) => [
   [loc + ': an entry lead that does not say it checks what a child already knows', 'T15', (d) => { emptyYear(d[loc]); d[loc].ui.yearLeadEntry_math = W.plain; }],
   [loc + ': the honest sentence of the placement checks taken out', 'T18', (d) => { emptyYear(d[loc]); d[loc].ui.placeHonest = W.plain; }],
   [loc + ': the stop rule taken out', 'T18', (d) => { emptyYear(d[loc]); d[loc].ui.placeStop = W.plain; }],
-]).concat([['a language with strings and no entry in lib/lang.js', 'T6', (d) => { d.xx = Object.assign({}, d.fr, { checks: [] }); }]]);
+]).concat([['a language with strings and no entry in lib/lang.js', 'T6', (d) => { d.xx = Object.assign({}, d.fr, { checks: [], year: null, placement: null }); }]]);
 const POISONS = wordPoisons.concat([
   ['a task that stands in both forms', 'T2', (d) => { const c = d.en.checks[0]; c.forms.B.cards[0][0] = c.forms.A.cards[0][0]; }],
   ['a form with a part less', 'T1', (d) => { d.en.checks[0].forms.B.cards.pop(); }],

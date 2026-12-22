@@ -211,6 +211,16 @@ module.exports = {
           'L\'élève suit le contour de l\'image avec le doigt et cherche un détail qui dépasse. Il commence par l\'ombre la plus facile à reconnaître.'),
       },
     },
+    'K:scene-search': {
+      ...T('« Dans la case, il y a une image. Cherchez toutes les images pareilles et entourez-les. Il y en a plusieurs ! »',
+        'Montrez l\'image de la case et demandez : « Qu\'est-ce que c\'est ? » Cherchez ensemble la première image pareille et entourez-la. Montrez aussi une image différente : « Celle-là, est-ce la même ? Non, on la laisse. »',
+        'L\'élève pose un doigt sur l\'image de la case et avance rangée par rangée avec l\'autre main. À chaque image, il dit « pareil » ou « pas pareil ».'),
+      byType: {
+        'K-070': T('« Dans la case, il y a une forme. Cherchez toutes les formes pareilles et entourez-les. Elles peuvent être grandes, petites ou d\'une autre couleur. »',
+          'Montrez la forme de la case et suivez son contour avec le doigt. Cherchez ensemble la première forme pareille et entourez-la.',
+          'L\'élève suit le contour de la forme avec le doigt et compte les côtés. Il avance ensuite rangée par rangée.'),
+      },
+    },
     'K:shape-naming': {
       ...T('« Regardez bien chaque figure. Elle est parfois tournée ou très allongée, mais elle garde son nom. Je lis les noms avec vous et vous entourez le bon. »',
         'Dessinez au tableau un carré, puis le même carré posé sur une pointe. Demandez : « Est-ce encore un carré ? » Lisez ensemble les trois noms du premier exercice et entourez le bon.',
@@ -248,7 +258,7 @@ module.exports = {
       },
     },
     'K:take-away': T('« Comptez tous les points de la grille. Les points barrés s\'en vont. Combien en reste-t-il ? Écrivez-le dans la case. »',
-      'Posez six jetons et comptez-les. Retirez-en deux : « Il en reste … quatre. » Montrez au tableau : 6 − 2 = 4, « six moins deux égale quatre ». Faites la première grille ensemble.',
+      'Posez six jetons et comptez-les. Retirez-en deux et dites : « Il y en avait six, on en enlève deux, il en reste quatre. » Faites la première grille ensemble.',
       'L\'élève cache les points barrés avec le doigt et compte ceux qui restent. Il peut aussi refaire la grille avec des jetons.'),
     'K:tally-marks': T('« Comptez les images. Pour chaque image, tracez un bâton dans la case. Le cinquième bâton barre les quatre autres : cela fait un paquet de cinq. »',
       'Comptez six élèves et tracez un bâton pour chacun au tableau : quatre debout, le cinquième en travers, puis le sixième à côté. Faites la première case ensemble.',

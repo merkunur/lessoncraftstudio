@@ -18,15 +18,15 @@
    "grade": "M5",
    "gradeLabel": "grande section",
    "subject": "math",
-   "title": "Attendus de grande section en maths : le programme 2024 avec nos leçons",
-   "metaTitle": "Attendus grande section en maths : programme 2024 et leçons",
+   "title": "Attendus de grande section en maths : le programme en vigueur et nos leçons",
+   "metaTitle": "Attendus grande section en maths : programme en vigueur",
    "metaDescription": "Les attendus de grande section en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
    "counts": {
     "objectives": 35,
-    "taught": 19,
-    "near": 0,
-    "open": 1,
-    "lessons": 63,
+    "taught": 22,
+    "near": 1,
+    "open": 0,
+    "lessons": 72,
     "parts": 7,
     "partsTaught": 6
    },
@@ -318,7 +318,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 1
+        "taught": 3
        },
        "units": [
         {
@@ -376,6 +376,18 @@
           {
            "n": 2,
            "title": "Enlever : combien en reste-t-il ?"
+          },
+          {
+           "n": 3,
+           "title": "Deux couleurs : combien en tout ?"
+          },
+          {
+           "n": 4,
+           "title": "Dessiner pour résoudre"
+          },
+          {
+           "n": 5,
+           "title": "Partager équitablement"
           }
          ]
         }
@@ -388,7 +400,7 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 3
+        "taught": 4
        },
        "units": [
         {
@@ -423,6 +435,14 @@
          "unitTitle": "Solides et assemblages",
          "unitGrade": "K",
          "lessons": [
+          {
+           "n": 1,
+           "title": "Plat ou en volume ?"
+          },
+          {
+           "n": 2,
+           "title": "Reconnaître les solides"
+          },
           {
            "n": 3,
            "title": "Tangram : deux et trois pièces"
@@ -517,6 +537,18 @@
          "unitGrade": "K",
          "lessons": [
           {
+           "n": 1,
+           "title": "Le plus grand, le plus haut"
+          },
+          {
+           "n": 2,
+           "title": "Long et court"
+          },
+          {
+           "n": 3,
+           "title": "Grandes et petites formes"
+          },
+          {
            "n": 4,
            "title": "Petit, moyen, grand"
           },
@@ -527,13 +559,30 @@
          ]
         }
        ]
-      }
-     ],
-     "openParts": [
+      },
       {
        "code": "",
        "title": "La masse",
-       "key": "part-explorer-des-grandeurs-la-longueur-la-masse-la-masse"
+       "key": "part-explorer-des-grandeurs-la-longueur-la-masse-la-masse",
+       "state": "near",
+       "counts": {
+        "objectives": 2,
+        "taught": 0
+       },
+       "rel": "prepares",
+       "units": [
+        {
+         "unit": "comparer-des-longueurs-et-des-masses-grande-section",
+         "unitTitle": "Comparer des longueurs et des masses",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Lourd ou léger ?"
+          }
+         ]
+        }
+       ]
       }
      ]
     }
@@ -555,17 +604,17 @@
    "grade": "1",
    "gradeLabel": "CP",
    "subject": "math",
-   "title": "Attendus de CP en maths : le programme 2024 avec nos leçons",
-   "metaTitle": "Attendus CP en maths : programme 2024 et leçons",
+   "title": "Attendus de CP en maths : le programme en vigueur et nos leçons",
+   "metaTitle": "Attendus CP en maths : programme en vigueur et leçons",
    "metaDescription": "Les attendus de CP en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
    "counts": {
     "objectives": 68,
-    "taught": 35,
+    "taught": 36,
     "near": 1,
-    "open": 1,
-    "lessons": 89,
+    "open": 0,
+    "lessons": 84,
     "parts": 14,
-    "partsTaught": 12
+    "partsTaught": 13
    },
    "groups": [
     {
@@ -1383,6 +1432,40 @@
      "items": [
       {
        "code": "",
+       "title": "Les solides",
+       "key": "part-espace-et-geometrie-les-solides",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "solides-et-assemblages-grande-section",
+         "unitTitle": "Solides et assemblages",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Reconnaître les solides"
+          }
+         ]
+        },
+        {
+         "unit": "solides-suites-et-donnees-cp",
+         "unitTitle": "Solides, suites et données",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Compter les faces planes des solides"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
        "title": "La géométrie plane",
        "key": "part-espace-et-geometrie-la-geometrie-plane",
        "state": "taught",
@@ -1457,13 +1540,6 @@
         }
        ]
       }
-     ],
-     "openParts": [
-      {
-       "code": "",
-       "title": "Les solides",
-       "key": "part-espace-et-geometrie-les-solides"
-      }
      ]
     },
     {
@@ -1476,7 +1552,7 @@
        "state": "taught",
        "counts": {
         "objectives": 2,
-        "taught": 2
+        "taught": 1
        },
        "units": [
         {
@@ -1491,55 +1567,6 @@
           {
            "n": 6,
            "title": "Lire et construire un diagramme en barres"
-          }
-         ]
-        },
-        {
-         "unit": "enquetes-logiques-cp",
-         "unitTitle": "Petites enquêtes logiques",
-         "unitGrade": "1",
-         "lessons": [
-          {
-           "n": 5,
-           "title": "Logigrammes en images : barrer et entourer"
-          }
-         ]
-        },
-        {
-         "unit": "indices-et-raisons-ce1",
-         "unitTitle": "Indices et raisonnements",
-         "unitGrade": "2",
-         "lessons": [
-          {
-           "n": 3,
-           "title": "Reprise des logigrammes en images avant les indices écrits"
-          },
-          {
-           "n": 4,
-           "title": "Logigrammes : trois indices, une réponse"
-          }
-         ]
-        },
-        {
-         "unit": "atelier-logique-ce2",
-         "unitTitle": "Atelier de logique",
-         "unitGrade": "3",
-         "lessons": [
-          {
-           "n": 1,
-           "title": "Trier selon deux critères dans deux cercles"
-          },
-          {
-           "n": 2,
-           "title": "Reprise : indices oui, non et « ou »"
-          },
-          {
-           "n": 3,
-           "title": "Logigrammes 4 × 4 : six indices"
-          },
-          {
-           "n": 4,
-           "title": "Logigrammes à deux critères : trois grilles"
           }
          ]
         }
@@ -1565,15 +1592,15 @@
    "grade": "2",
    "gradeLabel": "CE1",
    "subject": "math",
-   "title": "Attendus de CE1 en maths : le programme 2024 avec nos leçons",
-   "metaTitle": "Attendus CE1 en maths : programme 2024 et leçons",
+   "title": "Attendus de CE1 en maths : le programme en vigueur et nos leçons",
+   "metaTitle": "Attendus CE1 en maths : programme en vigueur et leçons",
    "metaDescription": "Les attendus de CE1 en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
    "counts": {
     "objectives": 82,
     "taught": 37,
     "near": 1,
     "open": 0,
-    "lessons": 88,
+    "lessons": 86,
     "parts": 15,
     "partsTaught": 14
    },
@@ -1591,21 +1618,6 @@
         "taught": 7
        },
        "units": [
-        {
-         "unit": "calculer-jusqu-a-100-calcul-en-ligne-et-pose-cp",
-         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
-         "unitGrade": "1",
-         "lessons": [
-          {
-           "n": 6,
-           "title": "Additionner avec le matériel : dizaines et unités"
-          },
-          {
-           "n": 7,
-           "title": "Additionner avec retenue"
-          }
-         ]
-        },
         {
          "unit": "nombres-jusqu-a-1000-ce1",
          "unitTitle": "Les nombres jusqu’à 1 000",
@@ -1642,17 +1654,6 @@
           {
            "n": 8,
            "title": "La droite graduée qui ne commence pas à zéro"
-          }
-         ]
-        },
-        {
-         "unit": "additionner-et-soustraire-jusqu-a-100-ce1",
-         "unitTitle": "Additionner et soustraire jusqu’à 100",
-         "unitGrade": "2",
-         "lessons": [
-          {
-           "n": 4,
-           "title": "Soustraire en cassant une dizaine"
           }
          ]
         },
@@ -1743,6 +1744,14 @@
          "unitGrade": "1",
          "lessons": [
           {
+           "n": 6,
+           "title": "Additionner avec le matériel : dizaines et unités"
+          },
+          {
+           "n": 7,
+           "title": "Additionner avec retenue"
+          },
+          {
            "n": 8,
            "title": "Poser une addition en colonnes"
           }
@@ -1764,6 +1773,10 @@
          "unitTitle": "Additionner et soustraire jusqu’à 100",
          "unitGrade": "2",
          "lessons": [
+          {
+           "n": 4,
+           "title": "Soustraire en cassant une dizaine"
+          },
           {
            "n": 5,
            "title": "Additions et soustractions posées"
@@ -2476,28 +2489,6 @@
            "title": "Le diagramme de notre classe"
           }
          ]
-        },
-        {
-         "unit": "indices-et-raisons-ce1",
-         "unitTitle": "Indices et raisonnements",
-         "unitGrade": "2",
-         "lessons": [
-          {
-           "n": 4,
-           "title": "Logigrammes : trois indices, une réponse"
-          }
-         ]
-        },
-        {
-         "unit": "atelier-logique-ce2",
-         "unitTitle": "Atelier de logique",
-         "unitGrade": "3",
-         "lessons": [
-          {
-           "n": 2,
-           "title": "Reprise : indices oui, non et « ou »"
-          }
-         ]
         }
        ]
       }
@@ -2521,17 +2512,17 @@
    "grade": "3",
    "gradeLabel": "CE2",
    "subject": "math",
-   "title": "Attendus de CE2 en maths : le programme 2024 avec nos leçons",
-   "metaTitle": "Attendus CE2 en maths : programme 2024 et leçons",
+   "title": "Attendus de CE2 en maths : le programme en vigueur et nos leçons",
+   "metaTitle": "Attendus CE2 en maths : programme en vigueur et leçons",
    "metaDescription": "Les attendus de CE2 en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
    "counts": {
     "objectives": 76,
-    "taught": 25,
-    "near": 2,
-    "open": 4,
+    "taught": 29,
+    "near": 3,
+    "open": 0,
     "lessons": 62,
     "parts": 15,
-    "partsTaught": 9
+    "partsTaught": 12
    },
    "groups": [
     {
@@ -2544,7 +2535,7 @@
        "state": "taught",
        "counts": {
         "objectives": 10,
-        "taught": 4
+        "taught": 3
        },
        "units": [
         {
@@ -2563,17 +2554,6 @@
           {
            "n": 4,
            "title": "Compter de 25 en 25, de 50 en 50, de 100 en 100"
-          }
-         ]
-        },
-        {
-         "unit": "masses-contenances-et-monnaie-ce2",
-         "unitTitle": "Masses, contenances, graduations et monnaie",
-         "unitGrade": "3",
-         "lessons": [
-          {
-           "n": 1,
-           "title": "Lire un thermomètre"
           }
          ]
         }
@@ -2620,6 +2600,10 @@
           {
            "n": 4,
            "title": "Fractions égales : même quantité, autre nom"
+          },
+          {
+           "n": 5,
+           "title": "La fraction d’une collection"
           }
          ]
         }
@@ -2721,17 +2705,6 @@
            "title": "Multiplier puis grouper"
           }
          ]
-        },
-        {
-         "unit": "les-fractions-ce2",
-         "unitTitle": "Les fractions",
-         "unitGrade": "3",
-         "lessons": [
-          {
-           "n": 5,
-           "title": "La fraction d’une collection"
-          }
-         ]
         }
        ]
       },
@@ -2813,6 +2786,60 @@
       },
       {
        "code": "",
+       "title": "Utiliser ses connaissances en numération pour calculer mentalement",
+       "key": "part-nombres-calcul-et-resolution-de-problemes-utiliser-ses-connaissances-en-numeration-pour-calculer-mentalement",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "les-tables-de-multiplication-ce2",
+         "unitTitle": "Les tables de multiplication",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Multiplier par 10 et par des dizaines entières"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Apprendre des procédures de calcul mental",
+       "key": "part-nombres-calcul-et-resolution-de-problemes-apprendre-des-procedures-de-calcul-mental",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "les-tables-de-multiplication-ce2",
+         "unitTitle": "Les tables de multiplication",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Des astuces pour les tables"
+          },
+          {
+           "n": 7,
+           "title": "Multiplier par 10 et par des dizaines entières"
+          },
+          {
+           "n": 8,
+           "title": "Décomposer une multiplication difficile"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
        "title": "La résolution de problèmes",
        "key": "part-nombres-calcul-et-resolution-de-problemes-la-resolution-de-problemes",
        "state": "taught",
@@ -2850,18 +2877,6 @@
         }
        ]
       }
-     ],
-     "openParts": [
-      {
-       "code": "",
-       "title": "Utiliser ses connaissances en numération pour calculer mentalement",
-       "key": "part-nombres-calcul-et-resolution-de-problemes-utiliser-ses-connaissances-en-numeration-pour-calculer-mentalement"
-      },
-      {
-       "code": "",
-       "title": "Apprendre des procédures de calcul mental",
-       "key": "part-nombres-calcul-et-resolution-de-problemes-apprendre-des-procedures-de-calcul-mental"
-      }
      ]
     },
     {
@@ -2889,6 +2904,30 @@
           {
            "n": 2,
            "title": "Même tour, autre forme"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Les masses",
+       "key": "part-grandeurs-et-mesures-les-masses",
+       "state": "near",
+       "counts": {
+        "objectives": 6,
+        "taught": 0
+       },
+       "rel": "prepares",
+       "units": [
+        {
+         "unit": "masses-contenances-et-monnaie-ce2",
+         "unitTitle": "Masses, contenances, graduations et monnaie",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Lire les graduations : masses et contenances"
           }
          ]
         }
@@ -3041,18 +3080,34 @@
         }
        ]
       }
-     ],
-     "openParts": [
-      {
-       "code": "",
-       "title": "Les masses",
-       "key": "part-grandeurs-et-mesures-les-masses"
-      }
      ]
     },
     {
      "title": "Espace et géométrie",
      "items": [
+      {
+       "code": "",
+       "title": "Les solides",
+       "key": "part-espace-et-geometrie-les-solides",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "figures-planes-angle-droit-et-solides-ce1",
+         "unitTitle": "Figures planes, angle droit et solides",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Faces, arêtes et sommets"
+          }
+         ]
+        }
+       ]
+      },
       {
        "code": "",
        "title": "La géométrie plane",
@@ -3103,13 +3158,6 @@
         }
        ]
       }
-     ],
-     "openParts": [
-      {
-       "code": "",
-       "title": "Les solides",
-       "key": "part-espace-et-geometrie-les-solides"
-      }
      ]
     },
     {
@@ -3152,14 +3200,1475 @@
           {
            "n": 1,
            "title": "Trier selon deux critères dans deux cercles"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "francais-cp",
+   "slug": "attendus-francais-cp",
+   "status": "pilot",
+   "mode": "parts",
+   "partBy": "domain",
+   "registry": "fr",
+   "framework": "programme-2024-francais-cycle2",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme de français du cycle 2",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2024",
+   "officialDocument": "https://www.education.gouv.fr/bo/2024/Hebdo41/MENE2415135A",
+   "grade": "1",
+   "gradeLabel": "CP",
+   "subject": "ela",
+   "title": "Attendus de CP en français : le programme 2024 avec nos leçons",
+   "metaTitle": "Attendus CP en français : programme 2024 et leçons",
+   "metaDescription": "Les attendus de CP en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons.",
+   "counts": {
+    "objectives": 70,
+    "taught": 65,
+    "near": 0,
+    "open": 0,
+    "lessons": 100,
+    "parts": 17,
+    "partsTaught": 17
+   },
+   "groups": [
+    {
+     "title": "Lecture",
+     "items": [
+      {
+       "code": "",
+       "title": "Identifier les mots de manière de plus en plus aisée",
+       "key": "part-lecture-identifier-les-mots-de-maniere-de-plus-en-plus-aisee",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 7
+       },
+       "units": [
+        {
+         "unit": "bienvenue-au-cp-ecouter-parler-cp",
+         "unitTitle": "Bienvenue au CP : écouter, parler, entrer dans l’écrit",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "J’entends et je découpe les syllabes"
+          }
+         ]
+        },
+        {
+         "unit": "premiers-sons-et-syllabes-cp",
+         "unitTitle": "Les premiers sons : a, i, o, u, é, l, r, s, m, f, e, ch, ou, v, j",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les sons « a », « i », « o »"
+          },
+          {
+           "n": 2,
+           "title": "Les sons « u » et « é »"
           },
           {
            "n": 3,
-           "title": "Logigrammes 4 × 4 : six indices"
+           "title": "Les sons « l » et « r » : la, li, ra, ri"
           },
           {
            "n": 4,
-           "title": "Logigrammes à deux critères : trois grilles"
+           "title": "Les sons « s » et « m » : si, ami"
+          },
+          {
+           "n": 5,
+           "title": "Le son « f » et la lettre e : le, fil, lune"
+          },
+          {
+           "n": 6,
+           "title": "Les sons « ch » et « ou » : chou, roue"
+          },
+          {
+           "n": 7,
+           "title": "Les sons « v » et « j » : vélo, joue"
+          },
+          {
+           "n": 9,
+           "title": "Mes premiers mots-outils dans des phrases"
+          }
+         ]
+        },
+        {
+         "unit": "sons-n-p-t-d-b-on-an-cp",
+         "unitTitle": "De nouveaux sons : n, p, t, d, b, on, an",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les sons « n » et « p »"
+          },
+          {
+           "n": 2,
+           "title": "Le son « t »"
+          },
+          {
+           "n": 3,
+           "title": "Le son « d »"
+          },
+          {
+           "n": 4,
+           "title": "Le son « on » : on, om"
+          },
+          {
+           "n": 5,
+           "title": "Le son « b »"
+          },
+          {
+           "n": 6,
+           "title": "Le son « an » : an, am"
+          },
+          {
+           "n": 7,
+           "title": "Le mot du jour : des mots-outils dans un petit texte"
+          }
+         ]
+        },
+        {
+         "unit": "sons-c-qu-g-oi-eu-z-cp",
+         "unitTitle": "Encore des sons : c, qu, g, è, oi, eu, z",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le son « k » : c, k, qu"
+          },
+          {
+           "n": 2,
+           "title": "Le son « g » : g, gu"
+          },
+          {
+           "n": 3,
+           "title": "Le son « è » : è, ê et le e de elle et de mer"
+          },
+          {
+           "n": 4,
+           "title": "Le son « oi »"
+          },
+          {
+           "n": 5,
+           "title": "Le son « eu » : eu, œu"
+          },
+          {
+           "n": 6,
+           "title": "b ou d ? Je ne les confonds plus"
+          },
+          {
+           "n": 7,
+           "title": "z et s entre deux voyelles : zoo, rose ; y : stylo"
+          },
+          {
+           "n": 8,
+           "title": "chat, chaton : la lettre que je n’entends pas"
+          }
+         ]
+        },
+        {
+         "unit": "sons-in-ain-au-eau-en-ai-cp",
+         "unitTitle": "Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le son « in » : in, im ; un"
+          },
+          {
+           "n": 2,
+           "title": "Encore « in » : ain, ein"
+          },
+          {
+           "n": 3,
+           "title": "Le son « o » : au, eau"
+          },
+          {
+           "n": 4,
+           "title": "Encore « an » : en, em"
+          },
+          {
+           "n": 5,
+           "title": "Le son « è » : ai, ei ; la lettre h"
+          },
+          {
+           "n": 6,
+           "title": "Je lis le tableau de syllabes"
+          },
+          {
+           "n": 7,
+           "title": "c qui fait « s » et ç"
+          },
+          {
+           "n": 8,
+           "title": "g qui fait « j » et ge"
+          },
+          {
+           "n": 10,
+           "title": "bra, cra, dra : deux consonnes qui se suivent"
+          }
+         ]
+        },
+        {
+         "unit": "sons-er-gn-ill-ail-ien-ph-cp",
+         "unitTitle": "Les derniers sons : er, gn, ill, ail, ien, oin, ph, tion",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "er, ez, et à la fin des mots"
+          },
+          {
+           "n": 2,
+           "title": "Le son « gn »"
+          },
+          {
+           "n": 3,
+           "title": "ill dans fille et papillon"
+          },
+          {
+           "n": 4,
+           "title": "soleil, travail, feuille : ail, eil, euil, ouil"
+          },
+          {
+           "n": 5,
+           "title": "ien, oin, ph : chien, loin, photo"
+          },
+          {
+           "n": 6,
+           "title": "Des lettres rares : y, x, w et tion"
+          },
+          {
+           "n": 9,
+           "title": "ou, on ou oi ?"
+          },
+          {
+           "n": 10,
+           "title": "Je lis les mots longs syllabe par syllabe"
+          },
+          {
+           "n": 11,
+           "title": "Je lis trois fois : de mieux en mieux"
+          }
+         ]
+        },
+        {
+         "unit": "lire-et-construire-des-phrases-cp",
+         "unitTitle": "Lire et construire des phrases",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Les petits mots, d’un coup d’œil"
+          },
+          {
+           "n": 3,
+           "title": "Je lis la phrase et je fais ce qu’elle dit"
+          },
+          {
+           "n": 4,
+           "title": "Vrai ou faux ? Je relis pour vérifier"
+          },
+          {
+           "n": 5,
+           "title": "Le mot qui manque"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Lire à voix haute",
+       "key": "part-lecture-lire-a-voix-haute",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "premiers-sons-et-syllabes-cp",
+         "unitTitle": "Les premiers sons : a, i, o, u, é, l, r, s, m, f, e, ch, ou, v, j",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les sons « a », « i », « o »"
+          },
+          {
+           "n": 2,
+           "title": "Les sons « u » et « é »"
+          },
+          {
+           "n": 3,
+           "title": "Les sons « l » et « r » : la, li, ra, ri"
+          },
+          {
+           "n": 4,
+           "title": "Les sons « s » et « m » : si, ami"
+          },
+          {
+           "n": 5,
+           "title": "Le son « f » et la lettre e : le, fil, lune"
+          },
+          {
+           "n": 6,
+           "title": "Les sons « ch » et « ou » : chou, roue"
+          },
+          {
+           "n": 7,
+           "title": "Les sons « v » et « j » : vélo, joue"
+          },
+          {
+           "n": 11,
+           "title": "Je lis tout seul mon premier petit livre"
+          }
+         ]
+        },
+        {
+         "unit": "sons-n-p-t-d-b-on-an-cp",
+         "unitTitle": "De nouveaux sons : n, p, t, d, b, on, an",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les sons « n » et « p »"
+          },
+          {
+           "n": 2,
+           "title": "Le son « t »"
+          },
+          {
+           "n": 3,
+           "title": "Le son « d »"
+          },
+          {
+           "n": 4,
+           "title": "Le son « on » : on, om"
+          },
+          {
+           "n": 5,
+           "title": "Le son « b »"
+          },
+          {
+           "n": 6,
+           "title": "Le son « an » : an, am"
+          },
+          {
+           "n": 8,
+           "title": "Je lis tout seul une petite histoire"
+          },
+          {
+           "n": 9,
+           "title": "Je lis un petit livre et je le raconte"
+          }
+         ]
+        },
+        {
+         "unit": "sons-c-qu-g-oi-eu-z-cp",
+         "unitTitle": "Encore des sons : c, qu, g, è, oi, eu, z",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le son « k » : c, k, qu"
+          },
+          {
+           "n": 2,
+           "title": "Le son « g » : g, gu"
+          },
+          {
+           "n": 3,
+           "title": "Le son « è » : è, ê et le e de elle et de mer"
+          },
+          {
+           "n": 4,
+           "title": "Le son « oi »"
+          },
+          {
+           "n": 5,
+           "title": "Le son « eu » : eu, œu"
+          },
+          {
+           "n": 6,
+           "title": "b ou d ? Je ne les confonds plus"
+          },
+          {
+           "n": 7,
+           "title": "z et s entre deux voyelles : zoo, rose ; y : stylo"
+          },
+          {
+           "n": 9,
+           "title": "Point, point d’interrogation, point d’exclamation"
+          },
+          {
+           "n": 10,
+           "title": "Ma voix suit la ponctuation"
+          }
+         ]
+        },
+        {
+         "unit": "sons-in-ain-au-eau-en-ai-cp",
+         "unitTitle": "Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le son « in » : in, im ; un"
+          },
+          {
+           "n": 2,
+           "title": "Encore « in » : ain, ein"
+          },
+          {
+           "n": 3,
+           "title": "Le son « o » : au, eau"
+          },
+          {
+           "n": 4,
+           "title": "Encore « an » : en, em"
+          },
+          {
+           "n": 5,
+           "title": "Le son « è » : ai, ei ; la lettre h"
+          },
+          {
+           "n": 6,
+           "title": "Je lis le tableau de syllabes"
+          },
+          {
+           "n": 7,
+           "title": "c qui fait « s » et ç"
+          },
+          {
+           "n": 8,
+           "title": "g qui fait « j » et ge"
+          },
+          {
+           "n": 10,
+           "title": "bra, cra, dra : deux consonnes qui se suivent"
+          }
+         ]
+        },
+        {
+         "unit": "sons-er-gn-ill-ail-ien-ph-cp",
+         "unitTitle": "Les derniers sons : er, gn, ill, ail, ien, oin, ph, tion",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "er, ez, et à la fin des mots"
+          },
+          {
+           "n": 2,
+           "title": "Le son « gn »"
+          },
+          {
+           "n": 3,
+           "title": "ill dans fille et papillon"
+          },
+          {
+           "n": 4,
+           "title": "soleil, travail, feuille : ail, eil, euil, ouil"
+          },
+          {
+           "n": 5,
+           "title": "ien, oin, ph : chien, loin, photo"
+          },
+          {
+           "n": 6,
+           "title": "Des lettres rares : y, x, w et tion"
+          },
+          {
+           "n": 11,
+           "title": "Je lis trois fois : de mieux en mieux"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Comprendre un texte",
+       "key": "part-lecture-comprendre-un-texte",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "nom-determinant-genre-et-nombre-cp",
+         "unitTitle": "Le nom et ses compagnons : masculin, féminin, singulier, pluriel",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "je, tu, il, elle, nous, vous"
+          }
+         ]
+        },
+        {
+         "unit": "comprendre-une-histoire-cp",
+         "unitTitle": "Comprendre une histoire lue ou entendue",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Que se passe-t-il ensuite ?"
+          },
+          {
+           "n": 3,
+           "title": "Il, elle : de qui parle-t-on ?"
+          },
+          {
+           "n": 4,
+           "title": "Le texte ne le dit pas, mais je peux le deviner"
+          },
+          {
+           "n": 5,
+           "title": "Je retourne au texte pour trouver la réponse"
+          },
+          {
+           "n": 6,
+           "title": "Un mot que je ne connais pas : que faire ?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Devenir lecteur",
+       "key": "part-lecture-devenir-lecteur",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "comprendre-une-histoire-cp",
+         "unitTitle": "Comprendre une histoire lue ou entendue",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Les personnages : le rusé, le peureux, le courageux"
+          },
+          {
+           "n": 7,
+           "title": "Cette histoire me fait penser à…"
+          }
+         ]
+        },
+        {
+         "unit": "livres-poesies-et-prise-de-parole-cp",
+         "unitTitle": "Livres, poésies et prise de parole",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "À la bibliothèque : je choisis mon livre"
+          },
+          {
+           "n": 5,
+           "title": "Mon carnet de lecteur : les livres de l’année"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Écriture",
+     "items": [
+      {
+       "code": "",
+       "title": "Apprendre à écrire en écriture cursive",
+       "key": "part-ecriture-apprendre-a-ecrire-en-ecriture-cursive",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "premiers-sons-et-syllabes-cp",
+         "unitTitle": "Les premiers sons : a, i, o, u, é, l, r, s, m, f, e, ch, ou, v, j",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les sons « a », « i », « o »"
+          },
+          {
+           "n": 2,
+           "title": "Les sons « u » et « é »"
+          },
+          {
+           "n": 3,
+           "title": "Les sons « l » et « r » : la, li, ra, ri"
+          },
+          {
+           "n": 4,
+           "title": "Les sons « s » et « m » : si, ami"
+          },
+          {
+           "n": 5,
+           "title": "Le son « f » et la lettre e : le, fil, lune"
+          },
+          {
+           "n": 6,
+           "title": "Les sons « ch » et « ou » : chou, roue"
+          },
+          {
+           "n": 7,
+           "title": "Les sons « v » et « j » : vélo, joue"
+          }
+         ]
+        },
+        {
+         "unit": "sons-n-p-t-d-b-on-an-cp",
+         "unitTitle": "De nouveaux sons : n, p, t, d, b, on, an",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les sons « n » et « p »"
+          },
+          {
+           "n": 2,
+           "title": "Le son « t »"
+          },
+          {
+           "n": 3,
+           "title": "Le son « d »"
+          },
+          {
+           "n": 4,
+           "title": "Le son « on » : on, om"
+          },
+          {
+           "n": 5,
+           "title": "Le son « b »"
+          },
+          {
+           "n": 6,
+           "title": "Le son « an » : an, am"
+          }
+         ]
+        },
+        {
+         "unit": "ecriture-cursive-et-copie-cp",
+         "unitTitle": "Écrire en cursive et copier",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les minuscules cursives sur les lignes Seyès"
+          },
+          {
+           "n": 2,
+           "title": "J’écris les lettres attachées : on, ou, ch"
+          }
+         ]
+        },
+        {
+         "unit": "sons-c-qu-g-oi-eu-z-cp",
+         "unitTitle": "Encore des sons : c, qu, g, è, oi, eu, z",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le son « k » : c, k, qu"
+          },
+          {
+           "n": 2,
+           "title": "Le son « g » : g, gu"
+          },
+          {
+           "n": 3,
+           "title": "Le son « è » : è, ê et le e de elle et de mer"
+          },
+          {
+           "n": 4,
+           "title": "Le son « oi »"
+          },
+          {
+           "n": 5,
+           "title": "Le son « eu » : eu, œu"
+          },
+          {
+           "n": 6,
+           "title": "b ou d ? Je ne les confonds plus"
+          },
+          {
+           "n": 7,
+           "title": "z et s entre deux voyelles : zoo, rose ; y : stylo"
+          }
+         ]
+        },
+        {
+         "unit": "sons-in-ain-au-eau-en-ai-cp",
+         "unitTitle": "Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le son « in » : in, im ; un"
+          },
+          {
+           "n": 2,
+           "title": "Encore « in » : ain, ein"
+          },
+          {
+           "n": 3,
+           "title": "Le son « o » : au, eau"
+          },
+          {
+           "n": 4,
+           "title": "Encore « an » : en, em"
+          },
+          {
+           "n": 5,
+           "title": "Le son « è » : ai, ei ; la lettre h"
+          },
+          {
+           "n": 7,
+           "title": "c qui fait « s » et ç"
+          },
+          {
+           "n": 8,
+           "title": "g qui fait « j » et ge"
+          },
+          {
+           "n": 12,
+           "title": "J’attache les lettres : ou, on, ch, br"
+          }
+         ]
+        },
+        {
+         "unit": "sons-er-gn-ill-ail-ien-ph-cp",
+         "unitTitle": "Les derniers sons : er, gn, ill, ail, ien, oin, ph, tion",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "er, ez, et à la fin des mots"
+          },
+          {
+           "n": 2,
+           "title": "Le son « gn »"
+          },
+          {
+           "n": 3,
+           "title": "ill dans fille et papillon"
+          },
+          {
+           "n": 4,
+           "title": "soleil, travail, feuille : ail, eil, euil, ouil"
+          },
+          {
+           "n": 5,
+           "title": "ien, oin, ph : chien, loin, photo"
+          },
+          {
+           "n": 6,
+           "title": "Des lettres rares : y, x, w et tion"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Encoder puis écrire sous dictée",
+       "key": "part-ecriture-encoder-puis-ecrire-sous-dictee",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "premiers-sons-et-syllabes-cp",
+         "unitTitle": "Les premiers sons : a, i, o, u, é, l, r, s, m, f, e, ch, ou, v, j",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les sons « a », « i », « o »"
+          },
+          {
+           "n": 2,
+           "title": "Les sons « u » et « é »"
+          },
+          {
+           "n": 3,
+           "title": "Les sons « l » et « r » : la, li, ra, ri"
+          },
+          {
+           "n": 4,
+           "title": "Les sons « s » et « m » : si, ami"
+          },
+          {
+           "n": 5,
+           "title": "Le son « f » et la lettre e : le, fil, lune"
+          },
+          {
+           "n": 6,
+           "title": "Les sons « ch » et « ou » : chou, roue"
+          },
+          {
+           "n": 7,
+           "title": "Les sons « v » et « j » : vélo, joue"
+          },
+          {
+           "n": 10,
+           "title": "Dictée de syllabes et de petits mots"
+          }
+         ]
+        },
+        {
+         "unit": "sons-n-p-t-d-b-on-an-cp",
+         "unitTitle": "De nouveaux sons : n, p, t, d, b, on, an",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les sons « n » et « p »"
+          },
+          {
+           "n": 2,
+           "title": "Le son « t »"
+          },
+          {
+           "n": 3,
+           "title": "Le son « d »"
+          },
+          {
+           "n": 4,
+           "title": "Le son « on » : on, om"
+          },
+          {
+           "n": 5,
+           "title": "Le son « b »"
+          },
+          {
+           "n": 6,
+           "title": "Le son « an » : an, am"
+          }
+         ]
+        },
+        {
+         "unit": "sons-c-qu-g-oi-eu-z-cp",
+         "unitTitle": "Encore des sons : c, qu, g, è, oi, eu, z",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le son « k » : c, k, qu"
+          },
+          {
+           "n": 2,
+           "title": "Le son « g » : g, gu"
+          },
+          {
+           "n": 3,
+           "title": "Le son « è » : è, ê et le e de elle et de mer"
+          },
+          {
+           "n": 4,
+           "title": "Le son « oi »"
+          },
+          {
+           "n": 5,
+           "title": "Le son « eu » : eu, œu"
+          },
+          {
+           "n": 6,
+           "title": "b ou d ? Je ne les confonds plus"
+          },
+          {
+           "n": 7,
+           "title": "z et s entre deux voyelles : zoo, rose ; y : stylo"
+          }
+         ]
+        },
+        {
+         "unit": "sons-in-ain-au-eau-en-ai-cp",
+         "unitTitle": "Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le son « in » : in, im ; un"
+          },
+          {
+           "n": 2,
+           "title": "Encore « in » : ain, ein"
+          },
+          {
+           "n": 3,
+           "title": "Le son « o » : au, eau"
+          },
+          {
+           "n": 4,
+           "title": "Encore « an » : en, em"
+          },
+          {
+           "n": 5,
+           "title": "Le son « è » : ai, ei ; la lettre h"
+          },
+          {
+           "n": 7,
+           "title": "c qui fait « s » et ç"
+          },
+          {
+           "n": 8,
+           "title": "g qui fait « j » et ge"
+          }
+         ]
+        },
+        {
+         "unit": "sons-er-gn-ill-ail-ien-ph-cp",
+         "unitTitle": "Les derniers sons : er, gn, ill, ail, ien, oin, ph, tion",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "er, ez, et à la fin des mots"
+          },
+          {
+           "n": 2,
+           "title": "Le son « gn »"
+          },
+          {
+           "n": 3,
+           "title": "ill dans fille et papillon"
+          },
+          {
+           "n": 4,
+           "title": "soleil, travail, feuille : ail, eil, euil, ouil"
+          },
+          {
+           "n": 5,
+           "title": "ien, oin, ph : chien, loin, photo"
+          },
+          {
+           "n": 6,
+           "title": "Des lettres rares : y, x, w et tion"
+          },
+          {
+           "n": 12,
+           "title": "Écrire des mots sous la dictée"
+          }
+         ]
+        },
+        {
+         "unit": "lire-et-construire-des-phrases-cp",
+         "unitTitle": "Lire et construire des phrases",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Dictée muette : j’écris le nom de l’image"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Copier et acquérir des stratégies de copie",
+       "key": "part-ecriture-copier-et-acquerir-des-strategies-de-copie",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "ecriture-cursive-et-copie-cp",
+         "unitTitle": "Écrire en cursive et copier",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Copier un mot : je lis, je retiens, je cache, j’écris"
+          },
+          {
+           "n": 4,
+           "title": "Copier une phrase par groupes de mots"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Produire des écrits",
+       "key": "part-ecriture-produire-des-ecrits",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "lire-et-construire-des-phrases-cp",
+         "unitTitle": "Lire et construire des phrases",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Je remets la phrase dans l’ordre"
+          }
+         ]
+        },
+        {
+         "unit": "production-d-ecrit-cp-premiers-textes-cp",
+         "unitTitle": "Écrire ses premiers textes",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "J’écris une phrase pour l’image"
+          },
+          {
+           "n": 2,
+           "title": "J’écris sur moi : je m’appelle, j’aime, je sais"
+          },
+          {
+           "n": 4,
+           "title": "Une liste, un petit mot pour la maison"
+          },
+          {
+           "n": 5,
+           "title": "J’écris à la façon de… : une ritournelle de plus"
+          },
+          {
+           "n": 6,
+           "title": "Mon histoire en trois images"
+          },
+          {
+           "n": 7,
+           "title": "Je relis, je corrige, j’améliore"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Oral",
+     "items": [
+      {
+       "code": "",
+       "title": "Écouter pour comprendre",
+       "key": "part-oral-ecouter-pour-comprendre",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "bienvenue-au-cp-ecouter-parler-cp",
+         "unitTitle": "Bienvenue au CP : écouter, parler, entrer dans l’écrit",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "J’écoute une histoire et je retiens l’essentiel"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Dire pour être compris",
+       "key": "part-oral-dire-pour-etre-compris",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "livres-poesies-et-prise-de-parole-cp",
+         "unitTitle": "Livres, poésies et prise de parole",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je récite une poésie"
+          },
+          {
+           "n": 2,
+           "title": "Quoi de neuf ? Je présente un objet"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Participer à des échanges",
+       "key": "part-oral-participer-a-des-echanges",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "bienvenue-au-cp-ecouter-parler-cp",
+         "unitTitle": "Bienvenue au CP : écouter, parler, entrer dans l’écrit",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Écouter, attendre son tour, donner son avis"
+          }
+         ]
+        },
+        {
+         "unit": "vocabulaire-cp-familles-contraires-synonymes-cp",
+         "unitTitle": "Des mots en familles, des mots contraires, des mots à deux sens",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Tu ou vous ?"
+          }
+         ]
+        },
+        {
+         "unit": "livres-poesies-et-prise-de-parole-cp",
+         "unitTitle": "Livres, poésies et prise de parole",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Je m’écoute, je reformule, je progresse"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Vocabulaire",
+     "items": [
+      {
+       "code": "",
+       "title": "Enrichir son vocabulaire dans tous les enseignements",
+       "key": "part-vocabulaire-enrichir-son-vocabulaire-dans-tous-les-enseignements",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "vocabulaire-cp-familles-contraires-synonymes-cp",
+         "unitTitle": "Des mots en familles, des mots contraires, des mots à deux sens",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "L’ordre alphabétique et le dictionnaire"
+          },
+          {
+           "n": 7,
+           "title": "Un mot, deux sens"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Établir des relations entre les mots",
+       "key": "part-vocabulaire-etablir-des-relations-entre-les-mots",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "nom-determinant-genre-et-nombre-cp",
+         "unitTitle": "Le nom et ses compagnons : masculin, féminin, singulier, pluriel",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Nom ou verbe ?"
+          }
+         ]
+        },
+        {
+         "unit": "vocabulaire-cp-familles-contraires-synonymes-cp",
+         "unitTitle": "Des mots en familles, des mots contraires, des mots à deux sens",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je range les mots et j’explique pourquoi"
+          },
+          {
+           "n": 2,
+           "title": "Les familles de mots : fourmi, fourmilière"
+          },
+          {
+           "n": 3,
+           "title": "Les contraires"
+          },
+          {
+           "n": 4,
+           "title": "Les synonymes : deux mots pour le même sens"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Réemployer le vocabulaire étudié",
+       "key": "part-vocabulaire-reemployer-le-vocabulaire-etudie",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "vocabulaire-cp-familles-contraires-synonymes-cp",
+         "unitTitle": "Des mots en familles, des mots contraires, des mots à deux sens",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Tu ou vous ?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Mémoriser l’orthographe lexicale",
+       "key": "part-vocabulaire-memoriser-l-orthographe-lexicale",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "premiers-sons-et-syllabes-cp",
+         "unitTitle": "Les premiers sons : a, i, o, u, é, l, r, s, m, f, e, ch, ou, v, j",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 10,
+           "title": "Dictée de syllabes et de petits mots"
+          }
+         ]
+        },
+        {
+         "unit": "sons-c-qu-g-oi-eu-z-cp",
+         "unitTitle": "Encore des sons : c, qu, g, è, oi, eu, z",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "chat, chaton : la lettre que je n’entends pas"
+          }
+         ]
+        },
+        {
+         "unit": "sons-in-ain-au-eau-en-ai-cp",
+         "unitTitle": "Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "s, c, g : je regarde les lettres d’à côté"
+          },
+          {
+           "n": 11,
+           "title": "Accent aigu, accent grave, accent circonflexe"
+          }
+         ]
+        },
+        {
+         "unit": "sons-er-gn-ill-ail-ien-ph-cp",
+         "unitTitle": "Les derniers sons : er, gn, ill, ail, ien, oin, ph, tion",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 12,
+           "title": "Écrire des mots sous la dictée"
+          }
+         ]
+        },
+        {
+         "unit": "lire-et-construire-des-phrases-cp",
+         "unitTitle": "Lire et construire des phrases",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Dictée muette : j’écris le nom de l’image"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Grammaire et orthographe",
+     "items": [
+      {
+       "code": "",
+       "title": "Se repérer dans la phrase simple",
+       "key": "part-grammaire-et-orthographe-se-reperer-dans-la-phrase-simple",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "sons-c-qu-g-oi-eu-z-cp",
+         "unitTitle": "Encore des sons : c, qu, g, è, oi, eu, z",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Point, point d’interrogation, point d’exclamation"
+          }
+         ]
+        },
+        {
+         "unit": "nom-determinant-genre-et-nombre-cp",
+         "unitTitle": "Le nom et ses compagnons : masculin, féminin, singulier, pluriel",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Nom ou verbe ?"
+          },
+          {
+           "n": 6,
+           "title": "La chaîne d’accords : un petit chat, les petits chats"
+          }
+         ]
+        },
+        {
+         "unit": "lire-et-construire-des-phrases-cp",
+         "unitTitle": "Lire et construire des phrases",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Je remets la phrase dans l’ordre"
+          }
+         ]
+        },
+        {
+         "unit": "verbe-et-phrase-etre-et-avoir-cp",
+         "unitTitle": "Le verbe et la phrase : être, avoir, ne… pas",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Qui fait quoi ? Le chat dort, les chats dorment"
+          },
+          {
+           "n": 2,
+           "title": "Hier, aujourd’hui, demain : le verbe change"
+          },
+          {
+           "n": 5,
+           "title": "Il pleut. Il ne pleut pas. Quelle pluie !"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Découvrir, comprendre et mettre en œuvre l’orthographe grammaticale",
+       "key": "part-grammaire-et-orthographe-decouvrir-comprendre-et-mettre-en-oeuvre-l-orthographe-grammaticale",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "nom-determinant-genre-et-nombre-cp",
+         "unitTitle": "Le nom et ses compagnons : masculin, féminin, singulier, pluriel",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "un ou une ? Le genre du nom"
+          },
+          {
+           "n": 4,
+           "title": "Un ou plusieurs ?"
+          },
+          {
+           "n": 5,
+           "title": "Du pluriel au singulier"
+          },
+          {
+           "n": 6,
+           "title": "La chaîne d’accords : un petit chat, les petits chats"
+          }
+         ]
+        },
+        {
+         "unit": "verbe-et-phrase-etre-et-avoir-cp",
+         "unitTitle": "Le verbe et la phrase : être, avoir, ne… pas",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Qui fait quoi ? Le chat dort, les chats dorment"
+          },
+          {
+           "n": 2,
+           "title": "Hier, aujourd’hui, demain : le verbe change"
+          },
+          {
+           "n": 3,
+           "title": "Le verbe être au présent"
+          },
+          {
+           "n": 4,
+           "title": "Le verbe avoir au présent"
           }
          ]
         }

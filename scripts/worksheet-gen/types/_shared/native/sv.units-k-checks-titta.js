@@ -19,9 +19,10 @@ const A = { katt: 'animals/cat', hund: 'animals/dog', fisk: 'animals/fish', gris
 const NAMN = { apple: 'äpple', agg: 'ägg', tag: 'tåg', bat: 'båt', mane: 'måne', igel: 'igelkott', sal: 'säl', asna: 'åsna', rav: 'räv', hast: 'häst', alg: 'älg', bjorn: 'björn' };
 const b = (k) => { if (!A[k]) throw new Error('titta: ' + k); return `${A[k]}=(${NAMN[k] || k})`; };
 const two = (u, d, w) => row2(u.map((k) => A[k]), d.map((k) => (k ? A[k] : null)), w);
-/* ---- stigar: en är öppen hela vägen */
+/* ---- stigar: en är öppen hela vägen (från musen till osten: rött och grönt som enda ledtråd ser inte alla barn) */
+const MUS_OST = '<g stroke="#3A3530" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 21 Q-1 26 3 30" fill="none"/><path d="M2 21 Q2 9 12 9 Q19 10 24 18 Q20 23 12 23 Q4 24 2 21 Z" fill="#B9BEC4"/><circle cx="10" cy="8" r="5" fill="#F0B8C0"/><circle cx="17.5" cy="15" r="1.2" fill="#3A3530"/><path d="M76 92 L99 92 L99 82 L82 76 L76 84 Z" fill="#F6C945"/><path d="M76 84 L99 82" fill="none"/><circle cx="84" cy="88" r="1.8" fill="#E0A21B"/><circle cx="93" cy="87.4" r="2.2" fill="#E0A21B"/></g>';
 const stig = (d, block, w) => svg(`<path d="${d}" fill="none" stroke="${INK}" stroke-width="21" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#F3DFB0" stroke-width="16" stroke-linejoin="round"/>`
-  + (block ? `<g transform="translate(${block[0]} ${block[1]}) rotate(${block[2]})"><rect x="-4" y="-12" width="8" height="24" fill="#8A8F94" stroke="${INK}" stroke-width="2.4"/></g>` : '') + '<circle cx="10" cy="14" r="7" fill="#2EAD4B" stroke="#3A3530" stroke-width="2"/><circle cx="90" cy="86" r="7" fill="#E53935" stroke="#3A3530" stroke-width="2"/>', w);
+  + (block ? `<g transform="translate(${block[0]} ${block[1]}) rotate(${block[2]})"><rect x="-4" y="-12" width="8" height="24" fill="#8A8F94" stroke="${INK}" stroke-width="2.4"/></g>` : '') + MUS_OST, w);
 const S1 = 'M10 14 H72 V50 H28 V86 H90', S2 = 'M10 14 V60 H50 V26 H90 V86', S3 = 'M10 14 H50 V50 H90 V86', S4 = 'M10 14 V86 H54 V40 H90 V86';
 /* ---- rutnät */
 const nat = (on, n, w) => svg(Array.from({ length: n * n }, (_, i) => { const s = 84 / n; return `<rect x="${8 + (i % n) * s}" y="${8 + Math.floor(i / n) * s}" width="${s}" height="${s}" fill="${on.includes(i) ? '#2F9E8F' : '#FFFFFF'}" stroke="${INK}" stroke-width="2.4"/>`; }).join(''), w);
@@ -37,7 +38,7 @@ const antal = (n) => ({ w: `(${['', 'en', 'två', 'tre', 'fyra'][n]})`, html: (p
 /* ---- hemligt meddelande: bilderna i rad, första ljudet i varje bild */
 const kod = (...ks) => ({ w: `(${ks.map((k) => NAMN[k] || k).join(', ')})`, wide: ks.length * 58 + 12, top: true, html: () => `<div style="display:flex;gap:8px;border:2px solid #C8BFAE;border-radius:12px;background:#FFFDF8;padding:4px 8px;line-height:0">${ks.map((k) => KIT.picImg(A[k], 48)).join('')}</div>` });
 
-module.exports = batch('units-k-titta', true, {
+module.exports = batch('units-k-titta', 'f', {
   /* ------------------------------------------------ Titta och klura */
   'K-039': { items: [
     P('Vilken bild är precis likadan?', [M.a, M.b, M.c], M.a),
@@ -66,16 +67,16 @@ module.exports = batch('units-k-titta', true, {
     Y('Något är borta i raden längst ner.', true, two(['sax', 'lampa', 'nyckel', 'bok'], ['sax', 'lampa', null, 'bok'], 'nyckeln är borta')),
   ] },
   'K-405': { items: [
-    P('Vilken väg är öppen hela vägen från grönt till rött?', [stig(S1, null, 'öppen väg, stig 1'), stig(S1, [50, 50, 0], 'vägg i mitten, stig 1'), stig(S1, [60, 86, 0], 'vägg nära slutet, stig 1')]),
-    P('Vilken väg är öppen hela vägen från grönt till rött?', [stig(S2, null, 'öppen väg, stig 2'), stig(S2, [30, 60, 0], 'vägg i mitten, stig 2'), stig(S2, [90, 56, 90], 'vägg nära slutet, stig 2')]),
-    P('Vilken väg är öppen hela vägen från grönt till rött?', [stig(S3, null, 'öppen väg, stig 3'), stig(S3, [32, 14, 0], 'vägg nära början, stig 3'), stig(S3, [70, 50, 0], 'vägg i mitten, stig 3')]),
-    P('Vilken väg är öppen hela vägen från grönt till rött?', [stig(S4, null, 'öppen väg, stig 4'), stig(S4, [10, 50, 90], 'vägg nära början, stig 4'), stig(S4, [54, 62, 90], 'vägg i mitten, stig 4')]),
+    P('Vilken väg är öppen hela vägen från musen till osten?', [stig(S1, null, 'öppen väg, stig 1'), stig(S1, [50, 50, 0], 'vägg i mitten, stig 1'), stig(S1, [60, 86, 0], 'vägg nära slutet, stig 1')]),
+    P('Vilken väg är öppen hela vägen från musen till osten?', [stig(S2, null, 'öppen väg, stig 2'), stig(S2, [30, 60, 0], 'vägg i mitten, stig 2'), stig(S2, [90, 56, 90], 'vägg nära slutet, stig 2')]),
+    P('Vilken väg är öppen hela vägen från musen till osten?', [stig(S3, null, 'öppen väg, stig 3'), stig(S3, [32, 14, 0], 'vägg nära början, stig 3'), stig(S3, [70, 50, 0], 'vägg i mitten, stig 3')]),
+    P('Vilken väg är öppen hela vägen från musen till osten?', [stig(S4, null, 'öppen väg, stig 4'), stig(S4, [10, 50, 90], 'vägg nära början, stig 4'), stig(S4, [54, 62, 90], 'vägg i mitten, stig 4')]),
     P('På vilken väg tar det stopp?', [stig(S1, [72, 33, 90], 'vägg på vägen, stig 1'), stig(S1, null, 'öppen väg, stig 1'), stig(S3, null, 'öppen väg, en annan, stig 3')]),
     P('På vilken väg tar det stopp?', [stig(S4, [72, 40, 0], 'vägg på vägen, stig 4'), stig(S4, null, 'öppen väg, stig 4'), stig(S2, null, 'öppen väg, en annan, stig 2')]),
-    Y('Vägen är öppen från grönt till rött.', true, stig(S3, null, 'öppen väg, stig 3')),
-    Y('Vägen är öppen från grönt till rött.', false, stig(S2, [70, 26, 0], 'vägg på vägen, stig 2')),
-    Y('Vägen är öppen från grönt till rött.', true, stig(S1, null, 'öppen väg, stig 1')),
-    Y('Vägen är öppen från grönt till rött.', false, stig(S4, [32, 86, 0], 'vägg på vägen, stig 4')),
+    Y('Vägen är öppen från musen till osten.', true, stig(S3, null, 'öppen väg, stig 3')),
+    Y('Vägen är öppen från musen till osten.', false, stig(S2, [70, 26, 0], 'vägg på vägen, stig 2')),
+    Y('Vägen är öppen från musen till osten.', true, stig(S1, null, 'öppen väg, stig 1')),
+    Y('Vägen är öppen från musen till osten.', false, stig(S4, [32, 86, 0], 'vägg på vägen, stig 4')),
     Y('Om det tar stopp i en labyrint kan man gå tillbaka och prova en annan väg.', true),
     Y('I en labyrint får man gå rakt igenom väggarna.', false),
   ] },
@@ -99,10 +100,10 @@ module.exports = batch('units-k-titta', true, {
     P('Vilken bit passar i luckan?', [bit('tri', 0, G), bit('tri', 1, G), bit('kva', 0, G)], lucka([['kva', 1, G], ['kva', 0, G], ['tri', 1, G], null], 'stor och liten gul kvadrat, stor gul triangel och en lucka')),
     P('Vilken bit passar i luckan?', [bit('kva', 0, R), bit('ring', 0, R), bit('kva', 1, R)], lucka([['kva', 1, B], ['kva', 0, B], ['kva', 1, R], null], 'stor och liten blå kvadrat, stor röd kvadrat och en lucka')),
     P('Vilken bit är liten och blå?', [bit('ring', 0, B), bit('ring', 1, B), bit('ring', 0, R)]),
-    Y('Biten är stor och röd.', true, bit('tri', 1, R)),
-    Y('Biten är liten och gul.', false, bit('kva', 1, G)),
+    P('Vilken bit är stor och röd?', [bit('tri', 1, R), bit('tri', 0, R), bit('tri', 1, B)]),
+    Y('Biten är en gul triangel.', false, bit('kva', 1, G)),
     Y('Biten är en blå cirkel.', false, bit('kva', 1, B)),
-    Y('Biten är liten och röd.', true, bit('ring', 0, R)),
+    Y('Biten är en röd cirkel.', true, bit('ring', 1, R)),
   ] },
 
   /* ------------------------------------------------ Bokstavslekar */

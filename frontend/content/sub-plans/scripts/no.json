@@ -248,12 +248,12 @@
   },
   "1:time-read": {
    "say": "«Se på klokka. Den lange viseren peker på 12. Da er det hel time. Den korte viseren viser hvilken time det er. Sett ring rundt riktig tid.»",
-   "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire. Det kan vi skrive 4:00.» Gjør så den første klokka sammen.",
+   "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire.» Skriv 4:00 ved siden av: Slik står det på arket. Gjør så den første klokka sammen.",
    "stuck": "La eleven først peke på den korte viseren og si tallet. Så leter eleven etter tiden med det tallet og to nuller.",
    "byType": {
     "G1-149": {
      "say": "«På disse klokkene er det alltid halv noe. Den lange viseren peker på 6, og den korte står midt mellom to tall. Sett ring rundt riktig tid.»",
-     "first": "Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire. Vi skriver 3:30.» Gjør så den første klokka.",
+     "first": "Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire.» Skriv 3:30 ved siden av: Slik står det på arket. Gjør så den første klokka.",
      "stuck": "La eleven se hvilket tall den korte viseren sist gikk forbi. Det tallet skriver vi først: Har den passert 3, er det 3:30, og det heter halv fire."
     },
     "G1-477": {
@@ -514,7 +514,7 @@
   },
   "2:time-5-min-quarter": {
    "say": "«Se på den lange viseren først. Hvert tall på klokka er fem minutter. Se så hvilken time den korte viseren sist gikk forbi. Sett ring rundt riktig tid.»",
-   "first": "Tegn en klokke på tavla med den lange viseren på 4, og tell sammen fra 12: «Fem, ti, femten, tjue.» Den korte står litt etter 7. «Da er det 7:20.» Gjør så den første klokka.",
+   "first": "Tegn en klokke på tavla med den lange viseren på 4, og tell sammen fra 12: «Fem, ti, femten, tjue.» Den korte står litt etter 7. «Klokka er sju tjue, eller ti på halv åtte.» Skriv 7:20 ved siden av: Slik står det på arket. Gjør så den første klokka.",
    "stuck": "Skriv 5, 10, 15 og videre til 55 rundt en klokke på tavla. Eleven leser minuttene der først og finner så timen. Til slutt sammenligner eleven med de tre tidene.",
    "byType": {
     "G2-250": {
@@ -628,7 +628,7 @@
   },
   "3:time-to-minute": {
    "say": "«Se hvilken time den korte viseren sist gikk forbi. Se så på den lange. Tell fem og fem til det siste tallet, og legg til én for hver lille strek. Sett ring rundt riktig tid.»",
-   "first": "Tegn en klokke på tavla med den lange viseren to små streker etter 4. Tell sammen: «Fem, ti, femten, tjue … tjueen, tjueto.» Den korte er litt etter 9. «Klokka er 9:22.» Gjør så den første.",
+   "first": "Tegn en klokke på tavla med den lange viseren to små streker etter 4. Tell sammen: «Fem, ti, femten, tjue … tjueen, tjueto.» Den korte er litt etter 9. «Klokka er ni tjueto, eller åtte på halv ti.» Skriv 9:22 ved siden av: Slik står det på arket. Gjør så den første.",
    "stuck": "Skriv 5, 10, 15 og videre rundt en klokke på tavla. Eleven finner tallet rett før den lange viseren og teller de små strekene derfra."
   },
   "3:times-tables": {
@@ -987,6 +987,11 @@
    "say": "«Til venstre er det et bilde i et rutenett. Til høyre er rutene tomme. Fargelegg de samme rutene der, så blir bildet likt.»",
    "first": "Se på den øverste raden til venstre sammen: «Hvor mange ruter er tomme? Hvilke er fargelagt?» Finn den samme raden til høyre, og fargelegg de første rutene sammen.",
    "stuck": "La barnet dekke til alle radene under den det arbeider med, på begge sider. Barnet setter en prikk i de riktige rutene først og fargelegger etterpå."
+  },
+  "K:scene-search": {
+   "say": "«Se på det første bildet. Hvilken form har tingen? Er den rund som en sirkel, eller har den fire hjørner som et rektangel? Ved siden av bildet er begge figurene tegnet. Fargelegg den som ligner.»",
+   "first": "Hold opp en rund ting og en ting med fire hjørner, for eksempel en tallerken og en bok. La barna tegne formen i lufta med fingeren: «Rundt og rundt er en sirkel. Fire hjørner er et rektangel.» Gjør så det første bildet sammen.",
+   "stuck": "La barnet følge kanten av bildet med fingeren og lete etter hjørner. Finner det ingen hjørner, er det en sirkel."
   }
  }
 }

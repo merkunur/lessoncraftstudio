@@ -16,7 +16,7 @@ import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import AssignToClass from '@/components/class-results/AssignToClass';
 import { classLinksEnabled } from '@/lib/class-links';
-import { AssessmentUi, YearCheck, YearPage, checkFormHref } from '@/lib/assessments';
+import { AssessmentUi, YearCheck, YearPage, checkFormHref, uiForGrade } from '@/lib/assessments';
 import { teacherFileHref } from '@/lib/teacher-files';
 import { GRADE_ORDER, Unit, fill } from '@/lib/units';
 import { LEVEL_KEY } from '@/components/units/UnitsHub';
@@ -24,7 +24,8 @@ import { TeacherFileClicks } from '@/components/tracking/PathEvents';
 import TeacherGate from '@/components/teacher-gate/TeacherGate';
 import { getTeacherGate } from '@/lib/teacher-gate';
 
-export default async function YearChecksPage({ locale, ui, page, units }: { locale: string; ui: AssessmentUi; page: YearPage; units: Unit[] }) {
+export default async function YearChecksPage({ locale, ui: uiAll, page, units }: { locale: string; ui: AssessmentUi; page: YearPage; units: Unit[] }) {
+  const ui = uiForGrade(uiAll, page.grade);
   const [tLevel, tTier, tBreadcrumb, gate] = await Promise.all([
     getTranslations({ locale, namespace: 'seo.educational_level' }),
     getTranslations({ locale, namespace: 'pricingPage.tier' }),

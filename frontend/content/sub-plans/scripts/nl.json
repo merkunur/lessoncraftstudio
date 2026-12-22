@@ -362,13 +362,13 @@
   },
   "1:time-read": {
    "say": "“Kijk naar de klok. De grote wijzer staat op 12: dan is het precies een heel uur. De kleine wijzer zegt welk uur. Omcirkel de tijd die erbij hoort.”",
-   "first": "Teken een klok op het bord met de grote wijzer op 12 en de kleine op 4. “Hoe laat is het? Vier uur. Dat schrijf je als 4:00.” Doe samen de eerste klok.",
+   "first": "Teken een klok op het bord met de grote wijzer op 12 en de kleine op 4. “Hoe laat is het? Vier uur. Op een digitale klok zie je 4:00.” Doe samen de eerste klok.",
    "stuck": "Laat het kind eerst de kleine wijzer aanwijzen en het getal zeggen waar hij staat. Dan zoekt het de tijd met dat getal en twee nullen.",
    "byType": {
     "G1-149": {
      "say": "“Op deze klokken is het steeds half. De grote wijzer staat op de 6. De kleine wijzer staat midden tussen twee getallen. Omcirkel de goede tijd.”",
-     "first": "Teken een klok op het bord met de grote wijzer op 6 en de kleine tussen 2 en 3. “Het is een half uur na twee uur. Wij zeggen half drie, en je schrijft 2:30.” Doe samen de eerste klok.",
-     "stuck": "Laat het kind kijken langs welk getal de kleine wijzer het laatst is gekomen. Met dat getal begint de tijd: na de 2 is het 2:30, en dat heet half drie."
+     "first": "Teken een klok op het bord met de grote wijzer op 6 en de kleine tussen 2 en 3. “Het is een half uur na twee uur. Dat is half drie. Op een digitale klok zie je 2:30.” Doe samen de eerste klok.",
+     "stuck": "Laat het kind kijken langs welk getal de kleine wijzer het laatst is gekomen. Is dat de 2, dan is het half drie. Onder de klok staat dan 2:30."
     },
     "G1-477": {
      "say": "“Hier staan klokken en tijden in woorden. Lees elke klok en trek een lijn naar de woorden die erbij horen. Let op: er is één tijd te veel.”",
@@ -721,11 +721,11 @@
   "2:time-5-min-quarter": {
    "say": "“Kijk eerst naar de grote wijzer: staat hij op de 12, de 3, de 6 of de 9? Dan is het een heel uur, kwart over, half of kwart voor. Kijk dan naar de kleine wijzer en omcirkel de goede tijd.”",
    "first": "Teken een klok op het bord met de grote wijzer op 3: “Kwart over, dat is 15 minuten na het hele uur.” Doe hetzelfde met de 9: “Kwart voor, dan zijn er 45 minuten voorbij.” Doe daarna samen de eerste klok.",
-   "stuck": "Laat het kind met de grote wijzer kiezen wat er achter de dubbele punt komt: 00, 15, 30 of 45. Bij kwart voor staat de kleine wijzer al bijna op het volgende uur: kwart voor drie is 2:45."
+   "stuck": "Laat het kind met de grote wijzer kiezen wat er achter de dubbele punt komt: 00, 15, 30 of 45. Bij kwart voor staat de kleine wijzer al bijna op het volgende uur: bij kwart voor drie staat er 2:45."
   },
   "3:add-subtract-time": {
    "say": "“Lees eerst hoe laat het op de klok is. Daarnaast staat hoeveel tijd erbij komt of eraf gaat. Een h betekent uur. Reken uit hoe laat het dan is en schrijf de nieuwe tijd op.”",
-   "first": "Teken een klok op 10:30 op het bord. “Twee uur eraf: 9:30, 8:30.” Doe er ook een met een half uur. Lees daarna samen de eerste klok en reken hem samen uit.",
+   "first": "Teken een klok op het bord die half elf aanwijst. “Twee uur eraf: half tien, half negen.” Doe er ook een met een half uur. Lees daarna samen de eerste klok en reken hem samen uit.",
    "stuck": "Laat het kind eerst de hele uren doen en dan pas de minuten. Het zet elke stap op een getallenlijn, met de tijd eronder."
   },
   "3:area-model": {

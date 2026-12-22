@@ -125,9 +125,8 @@
    "3:whole-from-unit": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
   },
   "fr2-heure-monnaie": {
-   "1:time-read#heure-monnaie": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
-   "3:time-12-24": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
-   "2:shopping-money#heure-monnaie-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "1:time-read#heure-monnaie": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "3:time-12-24": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
   },
   "fr3-nombres-jusqu-a-10000": {
    "3:times-tables#nombres-jusqu-a-10000": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
@@ -138,9 +137,10 @@
    "3:times-tables#tables-multiplication-4": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
   },
   "fr3-problemes-donnees": {
-   "3:muldiv-word-problems#problemes-donnees": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
-   "3:muldiv-word-problems#problemes-donnees-2": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
-   "3:scaled-graphs#problemes-donnees-2": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+   "3:muldiv-word-problems#problemes-donnees": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "3:muldiv-word-problems#problemes-donnees-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "3:scaled-graphs#problemes-donnees": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "3:scaled-graphs#problemes-donnees-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
   },
   "fr3-heure-durees": {
    "3:time-to-minute": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
@@ -160,6 +160,96 @@
   },
   "fr3-calcul-pose": {
    "3:column-regrouping#calcul-pose-3": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr1-lit-bienvenue-au-cp": {
+   "1:talk-rules#regles-de-parole": "[fr-units-1] Listening and waiting for one's turn are seen in the circle, not on a sheet."
+  },
+  "fr1-lit-premiers-sons": {
+   "1:letter-sound-intro#son-a-i-o": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-u-e-accent": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-l-r": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-s-m": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-f-e": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:sight-words-reading#premiers-mots-outils": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:read-decodable-text#mon-premier-livre": "[fr-units-1] Reading a little book aloud: the teacher listens to each child."
+  },
+  "fr1-lit-sons-n-p-t-d-b-on-an": {
+   "1:letter-sound-intro#son-n-p": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-t": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-d": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-b": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:read-decodable-text#un-livre-dechiffrable": "[fr-units-1] Reading a little book aloud: the teacher listens to each child."
+  },
+  "fr1-lit-cursive-et-copie": {
+   "2:cursive-writing#lettres-attachees-on-ou-ch": "[fr-units-1] The hand is seen in the writing part (copying a sentence in cursive).",
+   "1:copy-words-and-sentences#copier-des-mots": "[fr-units-1] Copying is asked with a whole sentence, in the writing part."
+  },
+  "fr1-lit-sons-c-g-e-oi-eu-z": {
+   "1:letter-sound-intro#son-k": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-g": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-e-ouvert": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-oi": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-z": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:read-with-punctuation#lire-la-ponctuation": "[fr-units-1] Reading aloud with the voice: the teacher listens to each child."
+  },
+  "fr1-lit-sons-in-au-en-ai-c-g-doux": {
+   "1:letter-sound-intro#son-in": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-ain-ein": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-o-au-eau": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-en-em": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:word-families-syllable-reading#lire-le-tableau-de-syllabes": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#c-doux": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#g-doux": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "2:cursive-writing#attacher-les-lettres": "[fr-units-1] Joined letters are judged on the hand while the child writes."
+  },
+  "fr1-lit-nom-determinant-accords": {
+   "K:articles#le-la-les-determinants": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:singular-plural#singulier-pluriel": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:singular-plural#du-pluriel-au-singulier": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr1-lit-sons-er-gn-ill-ail-ien": {
+   "1:letter-sound-intro#son-er-ez-et": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-gn": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-ill": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#son-ien-oin-ph": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:letter-sound-intro#y-x-w-tion": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:segment-phonemes#un-son-plusieurs-lettres": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:cvc-build#construire-le-mot": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:repeated-reading#lire-de-plus-en-plus-vite": "[fr-units-1] Fluent reading is heard and counted with each child."
+  },
+  "fr1-lit-comprendre-des-histoires": {
+   "1:story-sequencing#que-se-passe-t-il-ensuite": "[fr-units-1] The order of pictures is asked in another unit (a story in three pictures).",
+   "1:characters-setting-events#les-personnages": "[fr-units-1] The tale is too long for a card.",
+   "1:connections-and-comments#je-pense-a-un-autre-livre": "[fr-units-1] Every child makes another link: there is no single right answer."
+  },
+  "fr1-lit-vocabulaire": {
+   "1:root-words#familles-de-mots": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:synonyms#les-synonymes": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:shades-of-meaning#du-plus-faible-au-plus-fort": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:tu-or-vous#tu-ou-vous": "[fr-units-1] Said and played in the lesson."
+  },
+  "fr1-lit-lire-des-phrases": {
+   "K:word-sentence-tracing#le-mot-du-jour": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:sight-words-reading#les-petits-mots-d-un-coup-d-oeil": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:read-and-follow#lis-et-colorie": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:unscramble-sentence#phrases-melangees": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:spell-picture-words#dictee-muette": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr1-lit-verbe-et-phrase": {
+   "1:who-does-the-action#qui-fait-quoi": "[fr-units-1] Length: a check of the CP has 4 short parts; this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr1-lit-ecrire-ses-textes": {
+   "1:write-a-sentence#une-phrase-pour-une-image": "[fr-units-1] Asked in the writing part.",
+   "1:write-about-myself#j-ecris-sur-moi": "[fr-units-1] The child writes about himself: every answer is right.",
+   "K:all-about-me-personal#je-sais-faire": "[fr-units-1] The child writes about himself: every answer is right.",
+   "1:write-in-the-style-of#a-la-facon-de": "[fr-units-1] A text of the child's own."
+  },
+  "fr1-lit-livres-poesie-parole": {
+   "1:recite-poem#reciter-une-poesie": "[fr-units-1] Asked in the oral part.",
+   "1:show-and-tell#quoi-de-neuf": "[fr-units-1] Speaking to the class: the teacher listens."
+  },
+  "fr3-grandeurs-monnaie": {
+   "2:shopping-money#grandeurs-monnaie-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
   }
  },
  "instruction": {
@@ -167,18 +257,18 @@
   "K-006": "Compte les images. Écris combien il y en a.",
   "K-017": "Regarde vite les points. Entoure le nombre qui dit combien il y en a.",
   "K-018": "Regarde vite. Entoure le nombre qui dit combien il y en a.",
-  "K-011": "Colorie autant d'images que le nombre le dit.",
+  "K-011": "Colorie autant d'images que l'indique le nombre.",
   "K-368": "Regarde la figure. Écoute les noms. Entoure le nom de la figure.",
   "K-059": "Trouve toutes les images pareilles à celle de la case. Entoure-les.",
   "K-075": "Compte les côtés de la forme. Écris le nombre.",
   "K-008": "Entoure le groupe où il y en a le PLUS.",
   "K-606": "Regarde les deux nombres. Colorie le plus grand.",
-  "K-443": "Écoute l'étiquette. Dessine ce qui change, puis écris combien il y en a maintenant.",
-  "K-032": "Entoure le PLUS GRAND.",
-  "K-035": "Entoure le PLUS HAUT.",
-  "K-037": "Entoure le PLUS LONG.",
-  "K-033": "Écris 1 sous le plus petit, 2 sous le moyen et 3 sous le plus grand.",
-  "K-038": "Pense à la vraie vie. Entoure le PLUS LOURD.",
+  "K-443": "Écoute ce qui est écrit sur l'étiquette. Dessine ou barre, puis écris combien il y en a maintenant.",
+  "K-032": "Entoure l'image la plus grande.",
+  "K-035": "Entoure l'image la plus haute.",
+  "K-037": "Entoure l'image la plus longue.",
+  "K-033": "Écris 1 sous la plus petite image, 2 sous la moyenne et 3 sous la plus grande.",
+  "K-038": "Pense à la vraie vie. Entoure ce qui est le plus lourd.",
   "K-273": "En haut, il y a 5 en tout. Une partie manque : écris-la dans le rond en pointillés.",
   "K-414": "En haut, il y a 6 en tout. Une partie manque : écris-la dans le rond en pointillés.",
   "K-274": "En haut, il y a le tout. Une partie manque : écris-la dans le rond en pointillés.",
@@ -198,16 +288,16 @@
   "K-029": "Ne compte pas. Regarde et entoure le nombre qui te semble le bon.",
   "G2-244": "La forme est-elle plate ou en volume ? Trace un trait vers le bon bac.",
   "K-644": "Relie le solide à l'objet qui a la même forme.",
-  "K-358": "Regarde les pièces. Trace dans la forme où elles se touchent.",
+  "K-358": "Trace dans la forme le trait où les pièces se touchent.",
   "K-039": "Écoute la question. Entoure la bonne image.",
   "K-397": "Écoute la question. Entoure la bonne image.",
   "K-057": "Relie chaque image à son ombre.",
   "K-069": "Seul un morceau de l'image se voit. Entoure l'image entière.",
   "G2-279": "Repère chaque case de la liste par sa lettre et son nombre, comme B2 dans l'exemple. Colorie-la avec la couleur indiquée.",
   "G3-341": "Entoure chaque angle droit. Vérifie avec ton équerre ou le coin d'une feuille.",
-  "G2-262": "Lis la mesure sur le verre doseur ou sur la balance. Écris le nombre.",
+  "G2-262": "Lis la masse sur la balance. Écris le nombre.",
   "G2-472": "Paie exactement le prix avec le moins de pièces possible. Entoure ces pièces.",
-  "G2-517": "Chaque ruban est mesuré avec deux unités différentes. Écris les deux mesures. Colorie le rond de l'unité la plus utilisée.",
+  "G2-517": "Chaque ruban est mesuré avec deux unités différentes. Écris les deux mesures. Colorie le rond de l'unité qu'il faut le plus de fois.",
   "G2-222": "Compte les centaines, les dizaines et les unités. Écris le nombre.",
   "K-276": "Les deux parties sont en bas. Écris dans le rond en pointillés combien cela fait en tout.",
   "G1-110": "Compte les points des deux côtés du domino. Écris combien il y en a en tout.",
@@ -217,13 +307,13 @@
   "G1-240": "Écoute l'histoire. Aide-toi des images. Écris la réponse.",
   "G1-213": "Écoute l'histoire. Aide-toi des images. Écris la réponse.",
   "G1-567": "Écoute l'histoire. Complète le schéma et le calcul, puis écris la réponse.",
-  "K-064": "Écoute le mot sous la boîte. Entoure l'image qui est à cet endroit.",
-  "G1-381": "Écoute le nom. Entoure toutes les figures qui portent ce nom.",
-  "G1-564": "Compte les unités et écris leur nombre. Écris ensuite le nombre entier.",
+  "K-064": "Écoute le mot. Entoure l'image qui est à cet endroit.",
+  "G1-381": "Écoute le nom. Entoure la figure qui porte ce nom.",
+  "G1-564": "Compte les unités et écris leur nombre. Écris ensuite tout le nombre.",
   "K-020": "Des nombres manquent. Écris-les dans les cases vides.",
   "G1-275": "Seuls 0, 10 et 20 sont écrits. Écris le nombre que montre chaque flèche.",
   "G1-274": "Écris le nombre que montre chaque flèche.",
-  "G1-315": "Compte depuis le drapeau. Écris les places qui manquent.",
+  "G1-315": "Compte depuis le drapeau. Écris les rangs qui manquent.",
   "G1-287": "C'est un double : deux fois le même nombre. Écris combien cela fait.",
   "G1-116": "Pars du point et suis les sauts. Écris le nombre où tu arrives.",
   "K-275": "En haut, il y a 20 en tout. Une partie manque : écris-la dans le rond en pointillés.",
@@ -231,7 +321,7 @@
   "G1-219": "Ces trois nombres vont ensemble. Complète les quatre opérations.",
   "G1-218": "Écris le nombre qui manque.",
   "G1-443": "Est-ce vrai ? Entoure la coche si c'est vrai, la croix si c'est faux.",
-  "G1-139": "Compte les carreaux sous l'objet, d'un bout à l'autre. Écris sa longueur.",
+  "G1-139": "Compte les carreaux sous l'image, d'un bout à l'autre. Écris combien de carreaux elle mesure.",
   "G2-235": "L'objet part de 0. Lis sur la règle où il finit. Écris sa longueur.",
   "G1-148": "Lis l'horloge. Entoure la bonne heure.",
   "G1-233": "Lis l'heure. Dessine la petite et la grande aiguille.",
@@ -243,7 +333,7 @@
   "G1-448": "La grande barre est le tout. Écris le nombre qui manque.",
   "G2-213": "Compte les groupes égaux. Écris combien il y en a en tout.",
   "G2-242": "Compte les faces planes du solide, même celles de derrière. Écris le nombre.",
-  "G1-155": "Deux images manquent. Trace un trait de chaque image vers sa case vide.",
+  "G1-155": "Trouve les deux images qui manquent et relie-les à leur case.",
   "G1-143": "Lis chaque barre. Écris son nombre.",
   "G2-255": "Additionne colonne par colonne. Commence par les unités.",
   "G1-413": "Écoute la question. Entoure la bonne réponse.",
@@ -262,7 +352,7 @@
   "G2-501": "Dessine tes sauts sur la droite vide. Écris le résultat.",
   "G2-513": "Le premier nombre est dessiné. Y a-t-il assez d'unités pour soustraire ? Coche oui ou non. S'il n'y en a pas assez, échange une barre contre dix points. Raye ce que tu enlèves et écris ce qui reste.",
   "G2-305": "Cette droite ne commence pas à 0. Écris le nombre que montre chaque flèche.",
-  "G2-346": "Écris la dizaine la plus proche du nombre.",
+  "G2-346": "Écris la dizaine la plus proche de chaque nombre.",
   "G2-210": "Regarde les groupes égaux. Termine la multiplication.",
   "G2-209": "Regarde les groupes égaux. Termine le calcul.",
   "G2-211": "Compte les lignes, puis les images de chaque ligne. Termine la multiplication.",
@@ -275,7 +365,7 @@
   "G2-226": "Écris le nombre qui a 100 de moins et celui qui a 100 de plus.",
   "G2-250": "Lis l'horloge. Entoure la bonne heure.",
   "G2-291": "Cherche le prix des deux objets. Écris combien ils coûtent en tout.",
-  "G2-238": "Chaque image compte pour 2. Écris combien il y en a en vrai.",
+  "G2-238": "Chaque image compte pour 2. Écris combien il y en a en réalité.",
   "G2-388": "Lis la question. Entoure la bonne réponse.",
   "G1-422": "Lis la question. Entoure la bonne réponse.",
   "G2-319": "Lis les indices et la question. Entoure la bonne réponse.",
@@ -286,7 +376,7 @@
   "G3-332": "Attention, l'échelle compte de 5 en 5. Écris la valeur de la barre.",
   "G3-483": "Partage le rectangle en deux parties que tu sais calculer. Écris les deux produits, puis additionne-les.",
   "G3-355": "Lis l'heure. Entoure la même heure écrite autrement.",
-  "G3-340": "Est-ce un rectangle ? N'oublie pas : un carré est aussi un rectangle. Relie la forme à la bonne boîte.",
+  "G3-340": "Entoure la bonne réponse sous chaque figure.",
   "G3-326": "De combien en combien vont les nombres ? Trouve la règle. Écris ceux qui manquent.",
   "G3-327": "De combien en combien vont les nombres ? Trouve la règle. Écris ceux qui manquent.",
   "G3-323": "Regarde le point. Entoure la centaine la plus proche.",
@@ -295,13 +385,51 @@
   "G3-337": "Compte les unités tout autour du rectangle. Écris son périmètre.",
   "G3-339": "Regarde le rectangle de gauche. Entoure à droite celui qui a le MÊME périmètre.",
   "G3-320": "Lis la fraction. Entoure cette part des images. Écris combien tu en as entouré.",
-  "G3-333": "Chaque image compte pour 5. Écris combien il y en a en vrai.",
+  "G3-333": "Chaque image compte pour 5. Écris combien il y en a en réalité.",
   "G3-309": "Partage les images : autant dans chaque bac. Écris combien il y en a dans un bac.",
   "G3-345": "Lis le thermomètre. Écris la température en degrés.",
   "G3-353": "Regarde les deux cercles. Entoure la lettre de la bonne zone.",
   "G2-344": "Lis les indices et la question. Entoure la bonne réponse.",
   "G3-378": "Lis les indices et la question. Entoure la bonne réponse.",
-  "G3-379": "Lis les indices et la question. Entoure la bonne réponse."
+  "G3-379": "Lis les indices et la question. Entoure la bonne réponse.",
+  "G1-685": "Écoute ce que l’adulte lit. Est-ce une lettre, un mot ou une phrase ? Entoure la réponse.",
+  "K-230": "Regarde les trois lettres. Entoure la voyelle.",
+  "G1-687": "Écoute la petite histoire et la question. Entoure l’image qui répond.",
+  "G2-377": "Regarde la lettre en cursive. Entoure la même lettre.",
+  "G1-054": "Lis la phrase. Entoure la copie sans erreur.",
+  "G1-730": "Entoure la phrase où les mots sont bien séparés.",
+  "G1-058": "Lis le mot. Entoure la lettre que tu n’entends pas.",
+  "G2-638": "Lis la phrase. Entoure le signe qui manque à la fin.",
+  "G1-056": "Regarde la lettre rouge et lis son mot. Entoure le mot où cette lettre a le même son.",
+  "G1-059": "Dis le mot de l’image. Entoure la lettre qui manque.",
+  "G1-057": "Regarde les images. Entoure les mots bien écrits.",
+  "G1-887": "Lis le texte. L’adulte lit la question. Cherche les indices et entoure la réponse.",
+  "G1-739": "Lis le texte. L’adulte lit la question. Entoure la réponse, puis relis pour vérifier.",
+  "G1-747": "Lis le texte. Entoure ce que veut dire le mot.",
+  "G1-371": "De qui ou de quoi parle la phrase ? Entoure le pronom qui peut le remplacer.",
+  "G2-651": "Lis les quatre mots. Un mot ne va pas avec les autres : entoure-le.",
+  "G1-307": "Lis le mot. Entoure le mot de sens contraire.",
+  "G2-652": "Lis la phrase. Entoure l’image qui va avec.",
+  "G1-380": "Dis le mot de l’image. Qu’est-ce qui manque : ou, on, oi ? Entoure-le.",
+  "G1-341": "Regarde l’image. Lis les trois phrases. Entoure la phrase vraie.",
+  "G1-350": "Lis la phrase. Entoure le mot qui manque.",
+  "G1-353": "Lis la question et la réponse. Entoure le mot qui manque.",
+  "G2-387": "Lis le mot en cursive. Entoure l’image qui va avec.",
+  "G1-061": "Lis la phrase. Entoure le verbe qui manque.",
+  "G1-063": "Lis la phrase. Entoure la phrase qui dit le contraire, avec ne … pas.",
+  "G1-741": "Lis le petit mot. L’adulte lit la question. Entoure la réponse.",
+  "G1-750": "Lis le début de l’histoire. Entoure la phrase qui la termine.",
+  "G1-742": "Entoure la phrase bien écrite, avec sa majuscule et son point.",
+  "G2-731": "Un enfant parle devant la classe. Entoure la remarque qui l’aide.",
+  "G2-663": "Lis la phrase. Dans quel rayon est ce livre ? Entoure la réponse.",
+  "G2-665": "Lis la fiche du carnet de lecteur. L’adulte lit la question. Entoure la réponse.",
+  "G2-503": "Lis le verre doseur. Écris le nombre.",
+  "G3-318": "Trace un trait de chaque image vers la fraction égale.",
+  "G2-212": "Entoure le groupe rangé en lignes et en colonnes qui montre la multiplication.",
+  "G3-312": "Regarde le groupe rangé en lignes et en colonnes. Écris le nombre qui manque.",
+  "G2-261": "Regarde les masses marquées sur la balance. Écris combien de grammes pèse l'objet.",
+  "G2-239": "Lis le tableau. Colorie une barre pour chaque ligne du tableau.",
+  "G2-268": "L'axe est horizontal. Colorie les cases sous l'axe pour que le dessin soit symétrique."
  },
  "noCheck": {},
  "dropType": {
@@ -418,7 +546,17 @@
   "G3-361",
   "G2-502",
   "G2-242",
-  "G2-291"
+  "G2-291",
+  "G1-685",
+  "G2-638",
+  "G1-056",
+  "G1-059",
+  "G1-371",
+  "G1-353",
+  "G1-061",
+  "G2-663",
+  "G2-665",
+  "G1-741"
  ],
  "avoidPicturesOf": {
   "G3-342": [
@@ -489,6 +627,63 @@
    "clementine",
    "cranberry",
    "pomegranate"
+  ],
+  "G1-333": [
+   "flag",
+   "flags"
+  ],
+  "K-329": [
+   "anchor",
+   "aspen-tree",
+   "beech-tree",
+   "bible",
+   "book",
+   "cast",
+   "cedar-tree",
+   "centipede",
+   "chandelier",
+   "circle",
+   "clover",
+   "comb",
+   "cucumber",
+   "cylinder",
+   "eagle",
+   "goat",
+   "hanger",
+   "letter",
+   "lid",
+   "lip",
+   "maple-tree",
+   "mitten",
+   "mountain",
+   "nail",
+   "octopus",
+   "otter",
+   "oyster",
+   "raincoat",
+   "rectangle",
+   "ruler",
+   "salamander",
+   "sand",
+   "sandbox",
+   "sandcastle",
+   "sewing-machine",
+   "stopwatch",
+   "stork",
+   "swan",
+   "table",
+   "table-lamp",
+   "table-tennis",
+   "theater",
+   "thermometer",
+   "tiger",
+   "tortoise",
+   "tree",
+   "triangle",
+   "waffle",
+   "watch",
+   "window",
+   "zebra"
   ]
  },
  "avoidNums": {
@@ -652,7 +847,8 @@
  "avoidHtml": {
   "G2-347": "data-lcs-figure=\"boat\"",
   "G3-342": "data-lcs-shape=\"(pentagon|square|diamond|triangle)\"",
-  "G2-518": "data-lcs-regroup=\"(join|join-new|apart|compare)\""
+  "G2-518": "data-lcs-regroup=\"(join|join-new|apart|compare)\"",
+  "G1-293": ">\\s*(iguane|papaye|mûre|goyave|litchi|nectarine|mangue|kaki|grenade|canneberge|myrtille|autruche|flamant|raton laveur|toucan|perroquet|otarie|morse|renne|manchot|blaireau|belette|loutre|paresseux|koala|lama|alpaga|gnou|yack)\\s*<"
  },
  "otherNums": [
   "G1-444",
@@ -679,7 +875,42 @@
   "G1-415": "*",
   "G1-423": "*",
   "G1-148": "*",
-  "G2-250": "*"
+  "G2-250": "*",
+  "G1-051": "fk",
+  "G1-052": "fk",
+  "G1-053": "fk",
+  "G1-054": "fk",
+  "G1-056": "fk",
+  "G1-057": "fk",
+  "G1-058": "fk",
+  "G1-059": "fk",
+  "G1-061": "fk",
+  "G1-062": "fk",
+  "G1-063": "fk",
+  "G1-307": "fk",
+  "G1-341": "fk",
+  "G1-350": "fk",
+  "G1-353": "fk",
+  "G1-371": "fk",
+  "G1-380": "fk",
+  "G1-685": "fk",
+  "G1-687": "fk",
+  "G1-730": "fk",
+  "G1-739": "fk",
+  "G1-741": "fk",
+  "G1-742": "fk",
+  "G1-747": "fk",
+  "G1-750": "fk",
+  "G1-887": "fk",
+  "G2-377": "fk",
+  "G2-387": "fk",
+  "G2-638": "fk",
+  "G2-651": "fk",
+  "G2-652": "fk",
+  "G2-663": "fk",
+  "G2-665": "fk",
+  "G2-731": "fk",
+  "K-230": "fk"
  },
  "shapesOk": [
   "K-066",
@@ -731,7 +962,8 @@
   "G1-422"
  ],
  "reasons": {
-  "carried over": "[from the English, German and Swedish reviews] Rulings about numbers and pictures only; the reason of each is in lists/en.json, lists/de.json, lists/sv.json (reasons)."
+  "carried over": "[from the English, German and Swedish reviews] Rulings about numbers and pictures only; the reason of each is in lists/en.json, lists/de.json, lists/sv.json (reasons).",
+  "onlyHtmlLesson": "[fr-units-1] The cards of the CP lessons (types/_shared/native/_fr-lit-1-checks-data.js) name their lesson (data-fl); one page holds all cards of a type, so one seed is enough."
  },
  "units": {
   "fr1-nombres-jusqu-a-10": {
@@ -806,6 +1038,16 @@
   "fr1-tables-addition": {
    "kindOnly": {
     "G1-218": "*"
+   }
+  },
+  "fr1-lit-premiers-sons": {
+   "mixKinds": [
+    "G1-051"
+   ]
+  },
+  "fr1-lit-bienvenue-au-cp": {
+   "onlyText": {
+    "G1-305": "^\\s*(c\\s*h\\s*a\\s*t|c\\s*h\\s*i\\s*e\\s*n|c\\s*h\\s*e\\s*v\\s*a\\s*l|l\\s*a\\s*p\\s*i\\s*n|m\\s*o\\s*u\\s*t\\s*o\\s*n|é\\s*l\\s*é\\s*p\\s*h\\s*a\\s*n\\s*t|c\\s*o\\s*c\\s*h\\s*o\\s*n|c\\s*a\\s*n\\s*a\\s*r\\s*d|k\\s*a\\s*n\\s*g\\s*o\\s*u\\s*r\\s*o\\s*u|h\\s*é\\s*r\\s*i\\s*s\\s*s\\s*o\\s*n|é\\s*c\\s*u\\s*r\\s*e\\s*u\\s*i\\s*l|d\\s*a\\s*u\\s*p\\s*h\\s*i\\s*n|r\\s*e\\s*n\\s*a\\s*r\\s*d|o\\s*u\\s*r\\s*s|l\\s*o\\s*u\\s*p|p\\s*a\\s*n\\s*d\\s*a|h\\s*i\\s*b\\s*o\\s*u|c\\s*h\\s*a\\s*m\\s*e\\s*a\\s*u|g\\s*u\\s*é\\s*p\\s*a\\s*r\\s*d|l\\s*é\\s*o\\s*p\\s*a\\s*r\\s*d|t\\s*o\\s*u\\s*c\\s*a\\s*n|h\\s*a\\s*m\\s*s\\s*t\\s*e\\s*r|s\\s*o\\s*u\\s*r\\s*i\\s*s|p\\s*e\\s*r\\s*r\\s*o\\s*q\\s*u\\s*e\\s*t|c\\s*o\\s*r\\s*b\\s*e\\s*a\\s*u|e\\s*s\\s*c\\s*a\\s*r\\s*g\\s*o\\s*t|p\\s*a\\s*p\\s*i\\s*l\\s*l\\s*o\\s*n|o\\s*i\\s*s\\s*e\\s*a\\s*u|p\\s*o\\s*i\\s*s\\s*s\\s*o\\s*n|r\\s*e\\s*q\\s*u\\s*i\\s*n|s\\s*a\\s*n\\s*g\\s*l\\s*i\\s*e\\s*r|p\\s*u\\s*m\\s*a|k\\s*o\\s*a\\s*l\\s*a|l\\s*a\\s*m\\s*a|b\\s*i\\s*s\\s*o\\s*n|c\\s*a\\s*s\\s*t\\s*o\\s*r|b\\s*l\\s*a\\s*i\\s*r\\s*e\\s*a\\s*u|v\\s*a\\s*u\\s*t\\s*o\\s*u\\s*r|m\\s*a\\s*n\\s*c\\s*h\\s*o\\s*t|p\\s*é\\s*l\\s*i\\s*c\\s*a\\s*n|d\\s*i\\s*n\\s*d\\s*o\\s*n|c\\s*o\\s*q|t\\s*a\\s*u\\s*r\\s*e\\s*a\\s*u|v\\s*e\\s*a\\s*u|c\\s*h\\s*a\\s*t\\s*o\\s*n|p\\s*o\\s*u\\s*s\\s*s\\s*i\\s*n|é\\s*l\\s*a\\s*n|j\\s*a\\s*g\\s*u\\s*a\\s*r)"
    }
   }
  },
@@ -915,5 +1157,113 @@
  "theme": {
   "K-037": "animals",
   "G2-291": "toys"
+ },
+ "onlyHtmlLesson": {
+  "G1-685@K:spoken-written-words#lettre-mot-phrase": "data-fl=\"lmp\"",
+  "K-230@K:vowels-consonants#voyelles-et-consonnes": "data-fl=\"voy\"",
+  "G1-687@K:story-questions#j-ecoute-une-histoire": "data-fl=\"hist\"",
+  "G1-052@1:letter-sound-intro#son-ch-ou": "data-fl=\"-\"",
+  "G1-051@1:letter-sound-intro#son-ch-ou": "data-fl=\"ch-ou\"",
+  "G1-051@1:letter-sound-intro#son-v-j": "data-fl=\"-\"",
+  "G1-052@1:letter-sound-intro#son-v-j": "data-fl=\"v-j\"",
+  "G1-053@1:dictation#dictee-de-syllabes": "data-fl=\"syllabes\"",
+  "G1-052@1:letter-sound-intro#son-on": "data-fl=\"-\"",
+  "G1-051@1:letter-sound-intro#son-on": "data-fl=\"on\"",
+  "G1-051@1:letter-sound-intro#son-an": "data-fl=\"-\"",
+  "G1-052@1:letter-sound-intro#son-an": "data-fl=\"an\"",
+  "G1-052@K:sight-words-reading#des-mots-outils-dans-un-texte": "data-fl=\"outils-an\"",
+  "G1-052@K:read-decodable-text#je-lis-une-petite-histoire": "data-fl=\"texte-b\"",
+  "G2-377@2:cursive-writing#minuscules-cursives": "data-fl=\"cursives\"",
+  "G1-054@1:copy-words-and-sentences#copier-une-phrase": "data-fl=\"phrase\"",
+  "G1-730@K:spaces-between-words#l-espace-entre-les-mots": "data-fl=\"espaces\"",
+  "G1-051@1:letter-sound-intro#son-eu": "data-fl=\"-\"",
+  "G1-052@1:letter-sound-intro#son-eu": "data-fl=\"eu\"",
+  "G1-052@1:letter-sound-intro#son-b-ou-d": "data-fl=\"-\"",
+  "G1-051@1:letter-sound-intro#son-b-ou-d": "data-fl=\"b-ou-d\"",
+  "G1-058@1:silent-final-letters#lettres-finales-muettes": "data-fl=\"muettes\"",
+  "G2-638@2:sentence-types#point-question-exclamation": "data-fl=\"signes\"",
+  "G1-051@1:letter-sound-intro#son-ai-ei": "data-fl=\"-\"",
+  "G1-052@1:letter-sound-intro#son-ai-ei": "data-fl=\"ai\"",
+  "G1-056@1:letters-that-change-sound#s-c-g-selon-la-lettre": "data-fl=\"scg\"",
+  "G1-059@1:accents#les-accents": "data-fl=\"accents\"",
+  "G1-057@1:agreement-chain#la-chaine-d-accords": "data-fl=\"chaine\"",
+  "G1-051@1:letter-sound-intro#son-ail-eil-euil": "data-fl=\"-\"",
+  "G1-052@1:letter-sound-intro#son-ail-eil-euil": "data-fl=\"ail\"",
+  "G1-380@1:digraphs#ou-on-oi": "data-fl=\"ou-on-oi\"",
+  "G1-053@1:dictation#dictee-de-mots": "data-fl=\"mots\"",
+  "G1-371@1:pronouns#qui-est-il": "data-fl=\"pronoms\"",
+  "G1-887@1:clues-and-smart-guesses#lire-entre-les-lignes": "data-fl=\"indices\"",
+  "G1-739@1:story-key-details#je-retourne-au-texte": "data-fl=\"texte\"",
+  "G1-747@1:fix-up-strategies#un-mot-inconnu": "data-fl=\"inconnu\"",
+  "G2-651@1:words-by-category#ranger-et-justifier": "data-fl=\"intrus\"",
+  "G1-307@1:opposites#les-contraires": "data-fl=\"contraires\"",
+  "G2-652@K:two-meanings#mots-a-deux-sens": "data-fl=\"deux-sens\"",
+  "G1-341@1:read-and-follow#vrai-ou-faux": "data-fl=\"phrase-vraie\"",
+  "G1-350@1:cloze#phrases-a-trous": "data-fl=\"trou\"",
+  "G1-353@1:question-words#qui-que-ou": "data-fl=\"questions\"",
+  "G2-387@2:read-cursive#lire-la-cursive": "data-fl=\"cursive\"",
+  "G1-061@1:who-does-the-action#le-verbe-change": "data-fl=\"temps\"",
+  "G1-062@1:to-be-and-to-have#etre-au-present": "data-fl=\"etre\"",
+  "G1-062@1:to-be-and-to-have#avoir-au-present": "data-fl=\"avoir\"",
+  "G1-063@1:negative-sentences#ne-pas-et-exclamation": "data-fl=\"negation\"",
+  "G1-741@1:list-and-note#une-liste-un-mot": "data-fl=\"petit-mot\"",
+  "G1-750@1:story-writing#mon-histoire-en-trois-images": "data-fl=\"fin\"",
+  "G1-742@1:revise-and-edit-checklist#je-relis-j-ameliore": "data-fl=\"relire\"",
+  "G2-731@2:listen-and-comment#je-m-ecoute-je-progresse": "data-fl=\"remarque\"",
+  "G2-663@2:library-visit#a-la-bibliotheque": "data-fl=\"rayon\"",
+  "G2-665@2:reading-journal#mon-carnet-de-lecteur": "data-fl=\"carnet\""
+ },
+ "instructionLesson": {
+  "G1-051@1:letter-sound-intro#son-ch-ou": "Écoute le mot de chaque image. Entoure l’image où tu entends le son écrit dans la case.",
+  "G1-051@1:letter-sound-intro#son-on": "Écoute le mot de chaque image. Entoure l’image où tu entends le son écrit dans la case.",
+  "G1-051@1:letter-sound-intro#son-b-ou-d": "Dis le mot de l’image. Quelle lettre manque : b, d ou p ? Entoure-la.",
+  "G1-052@1:letter-sound-intro#son-v-j": "Dis le mot de l’image. Entoure la syllabe que tu entends au début.",
+  "G1-052@1:letter-sound-intro#son-an": "Lis le mot. Entoure l’image qui va avec.",
+  "G1-052@1:letter-sound-intro#son-eu": "Lis le mot. Entoure l’image qui va avec.",
+  "G1-052@1:letter-sound-intro#son-ai-ei": "Lis le mot. Entoure l’image qui va avec.",
+  "G1-052@1:letter-sound-intro#son-ail-eil-euil": "Lis le mot. Entoure l’image qui va avec.",
+  "G1-052@K:sight-words-reading#des-mots-outils-dans-un-texte": "Écoute le petit mot et la phrase. Entoure ce petit mot.",
+  "G1-052@K:read-decodable-text#je-lis-une-petite-histoire": "Lis le petit texte. L’adulte lit la question. Entoure la réponse.",
+  "G1-053@1:dictation#dictee-de-syllabes": "Écoute la syllabe. Écris-la dans la case.",
+  "G1-053@1:dictation#dictee-de-mots": "Écoute le mot et la phrase. Écris le mot dans la case.",
+  "G1-062@1:to-be-and-to-have#etre-au-present": "Lis la phrase. Il manque le verbe être. Entoure la bonne forme.",
+  "G1-062@1:to-be-and-to-have#avoir-au-present": "Lis la phrase. Il manque le verbe avoir. Entoure la bonne forme."
+ },
+ "seeds": {
+  "G1-051": 1,
+  "G1-052": 1,
+  "G1-053": 1,
+  "G1-054": 1,
+  "G1-056": 1,
+  "G1-057": 1,
+  "G1-058": 1,
+  "G1-059": 1,
+  "G1-061": 1,
+  "G1-062": 1,
+  "G1-063": 1,
+  "G1-307": 1,
+  "G1-341": 1,
+  "G1-350": 1,
+  "G1-353": 1,
+  "G1-371": 1,
+  "G1-380": 1,
+  "G1-685": 1,
+  "G1-687": 1,
+  "G1-730": 1,
+  "G1-739": 1,
+  "G1-741": 1,
+  "G1-742": 1,
+  "G1-747": 1,
+  "G1-750": 1,
+  "G1-887": 1,
+  "G2-377": 1,
+  "G2-387": 1,
+  "G2-638": 1,
+  "G2-651": 1,
+  "G2-652": 1,
+  "G2-663": 1,
+  "G2-665": 1,
+  "G2-731": 1,
+  "K-230": 1
  }
 }

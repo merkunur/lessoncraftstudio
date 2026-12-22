@@ -22891,7 +22891,7 @@
      "point": "K:human-body",
      "type": "K-362",
      "title": "Kroppens delar: vad saknas?",
-     "instruction": "På varje kropp saknas en del. Ringa in bilden på den del som saknas och rita sedan dit den.",
+     "instruction": "Bilderna är inte färdigritade. Ringa in den del som fattas och rita sedan dit den.",
      "core": "kroppens-delar-k362",
      "spare": true,
      "together": "Säg en sak i taget: ”en blomma, en trumma, en regnbåge, en glass, en mjuk filt”. Barnen pekar på näsan, örat, ögat eller munnen, eller håller upp handen. Flera svar kan vara rätt; låt någon förklara sitt. Tacka klassen, och låt barnen vinka hej då till den som sitter bredvid.",
@@ -26048,7 +26048,7 @@
      "point": "K:recycling",
      "type": "K-366",
      "title": "Källsortering: vilken tunna?",
-     "instruction": "Allt är tomt eller slut. Ringa in rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor.",
+     "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Ringa in rätt tunna. Tunnorna kan se annorlunda ut där ni bor.",
      "core": "kallsortering-k366",
      "script": {
       "say": "”Sakerna på bladet är tomma eller slut. I vilken tunna ska de ligga? Ringa in rätt tunna i varje ruta.”",
@@ -26420,7 +26420,7 @@
      "point": "K:recycling",
      "type": "K-357",
      "title": "Källsortering",
-     "instruction": "Allt är tomt eller slut. Dra ett streck till rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor.",
+     "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Dra ett streck från varje sak till rätt tunna. Tunnorna kan se annorlunda ut där ni bor.",
      "core": "kallsortering-k357",
      "easy": "kallsortering-latt-k357-7",
      "script": {
@@ -26745,7 +26745,7 @@
      "point": "K:human-body",
      "type": "K-362",
      "title": "Kroppens delar: vad saknas?",
-     "instruction": "På varje kropp saknas en del. Ringa in bilden på den del som saknas och rita sedan dit den.",
+     "instruction": "Bilderna är inte färdigritade. Ringa in den del som fattas och rita sedan dit den.",
      "core": "kroppens-delar-k362",
      "script": {
       "say": "”Något fattas på varje bild. Vad är det? Ringa in delen som saknas och rita sedan dit den.”",
@@ -26821,7 +26821,7 @@
      "point": "K:recycling",
      "type": "K-366",
      "title": "Källsortering: vilken tunna?",
-     "instruction": "Allt är tomt eller slut. Ringa in rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor.",
+     "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Ringa in rätt tunna. Tunnorna kan se annorlunda ut där ni bor.",
      "core": "kallsortering-k366-2",
      "script": {
       "say": "”Sakerna på bladet är tomma eller slut. I vilken tunna ska de ligga? Ringa in rätt tunna i varje ruta.”",
@@ -27250,7 +27250,7 @@
      "point": "K:recycling",
      "type": "K-357",
      "title": "Källsortering",
-     "instruction": "Allt är tomt eller slut. Dra ett streck till rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor.",
+     "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Dra ett streck från varje sak till rätt tunna. Tunnorna kan se annorlunda ut där ni bor.",
      "core": "kallsortering-k357-2",
      "easy": "kallsortering-latt-k357-8",
      "script": {
@@ -27663,7 +27663,7 @@
      "point": "K:recycling",
      "type": "K-366",
      "title": "Källsortering: vilken tunna?",
-     "instruction": "Allt är tomt eller slut. Ringa in rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor.",
+     "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Ringa in rätt tunna. Tunnorna kan se annorlunda ut där ni bor.",
      "core": "kallsortering-k366-3",
      "script": {
       "say": "”Sakerna på bladet är tomma eller slut. I vilken tunna ska de ligga? Ringa in rätt tunna i varje ruta.”",
@@ -27813,7 +27813,7 @@
      "point": "K:recycling",
      "type": "K-366",
      "title": "Källsortering: vilken tunna?",
-     "instruction": "Allt är tomt eller slut. Ringa in rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor.",
+     "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Ringa in rätt tunna. Tunnorna kan se annorlunda ut där ni bor.",
      "core": "kallsortering-k366-4",
      "script": {
       "say": "”Sakerna på bladet är tomma eller slut. I vilken tunna ska de ligga? Ringa in rätt tunna i varje ruta.”",
@@ -28122,7 +28122,7 @@
      "point": "K:recycling",
      "type": "K-366",
      "title": "Källsortering: vilken tunna?",
-     "instruction": "Allt är tomt eller slut. Ringa in rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor.",
+     "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Ringa in rätt tunna. Tunnorna kan se annorlunda ut där ni bor.",
      "core": "kallsortering-k366-5",
      "script": {
       "say": "”Sakerna på bladet är tomma eller slut. I vilken tunna ska de ligga? Ringa in rätt tunna i varje ruta.”",
@@ -29055,17 +29055,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "3:festivals-religions",
-     "type": "G3-710",
-     "title": "Jul, id och chanukka",
-     "instruction": "Hör det till jul, id eller chanukka, eller finns det i alla tre? Kryssa.",
-     "core": "para-ihop-i-naturen-g3710",
-     "hard": "para-ihop-i-naturen-svar-g3710-3",
-     "easy": "para-ihop-i-naturen-latt-g3710-2",
+     "point": "1:be-seen-in-the-dark",
+     "type": "G1-758",
+     "title": "Reflexen: syns du i mörkret?",
+     "instruction": "Vem syns först för bilisten? Skriv 1, 2, 3 och 4. Rita var reflexerna ska sitta.",
+     "core": "trafikmarken-och-trafikregler-g1758",
+     "hard": "trafikmarken-och-trafikregler-svar-g1758-11",
+     "easy": "trafikmarken-och-trafikregler-latt-g1758-6",
      "script": {
-      "say": "”Människor firar olika högtider. Jul är en kristen högtid, id en muslimsk och chanukka en judisk. Titta på varje rad och kryssa vilken högtid den hör till.”",
-      "first": "Fråga: ”Vad gör människor när de firar något viktigt?” Låt den som vill berätta. Fråga aldrig ett barn vilken religion det har. Läs raderna på bladet högt och gör den första ihop. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
-      "stuck": "Läs raden för barnet och pröva högtiderna en i taget. Ljus, mat och gäster finns i många högtider."
+      "say": "”När det är mörkt måste bilisten kunna se dig i tid. Titta på barnen på bilden. Vem syns först, och vem syns sist? Skriv 1, 2, 3 och 4.”",
+      "first": "Fråga: ”Vad är en reflex, och var på kroppen kan den hänga?” En reflex lyser inte själv. Den skickar tillbaka ljuset från bilens lampor. Läs uppgiften på bladet och bestäm tillsammans vem som syns allra först. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
+      "stuck": "Barnet letar först upp den som syns bäst och den som syns sämst. Då är det bara två kvar."
      }
     },
     {
@@ -29093,7 +29093,7 @@
      "instruction": "Följ varje snöre från ett djur till dess drake eller ballong. Skriv djurets nummer i rutan ovanför.",
      "core": "labyrintpyssel-g1423-6",
      "spare": true,
-     "together": "Fråga: ”Vad är likadant i alla tre högtiderna på bladet?” Låt tre barn svara. (Till exempel ljus, god mat och att man träffar andra.) Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
+     "together": "Säg en sak i taget: ”svart jacka, reflexväst, ficklampa, mörkblå mössa”. Hjälper den bilen att se dig blinkar barnen med händerna, annars sitter de stilla. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
      "script": {
       "say": "”Följ varje snöre från ett djur till dess drake eller ballong. Skriv djurets nummer i rutan ovanför.”",
       "first": "Visa på bladet var snörena börjar. Följ det första snöret med fingret tillsammans, hela vägen, och skriv numret i rutan.",
@@ -29390,8 +29390,8 @@
      "minutes": 15,
      "point": "1:road-signs",
      "type": "G1-384",
-     "title": "Trafikmärken för barn och vad de betyder",
-     "instruction": "Dra ett streck från varje trafikmärke till det som märket betyder.",
+     "title": "Vägmärken för barn och vad de betyder",
+     "instruction": "Dra ett streck från varje vägmärke till det som märket betyder.",
      "core": "trafikmarken-och-trafikregler-g1384",
      "script": {
       "say": "”Trafikmärken talar om vad som gäller på vägen. Titta på varje märke och dra ett streck till det som märket betyder.”",
@@ -29614,9 +29614,9 @@
      "type": "G1-758",
      "title": "Reflexen: syns du i mörkret?",
      "instruction": "Vem syns först för bilisten? Skriv 1, 2, 3 och 4. Rita var reflexerna ska sitta.",
-     "core": "trafikmarken-och-trafikregler-g1758",
-     "hard": "trafikmarken-och-trafikregler-svar-g1758-11",
-     "easy": "trafikmarken-och-trafikregler-latt-g1758-6",
+     "core": "trafikmarken-och-trafikregler-g1758-2",
+     "hard": "trafikmarken-och-trafikregler-svar-g1758-12",
+     "easy": "trafikmarken-och-trafikregler-latt-g1758-7",
      "script": {
       "say": "”När det är mörkt måste bilisten kunna se dig i tid. Titta på barnen på bilden. Vem syns först, och vem syns sist? Skriv 1, 2, 3 och 4.”",
       "first": "Fråga: ”Vad är en reflex, och var på kroppen kan den hänga?” En reflex lyser inte själv. Den skickar tillbaka ljuset från bilens lampor. Läs uppgiften på bladet och bestäm tillsammans vem som syns allra först. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
@@ -29648,7 +29648,7 @@
      "instruction": "Titta på det första paret. Ringa in det som gör det andra paret klart på samma sätt.",
      "core": "logiska-pussel-bondgardsdjur-sv-g1157-3",
      "spare": true,
-     "together": "Säg en sak i taget: ”svart jacka, reflexväst, ficklampa, mörkblå mössa”. Hjälper den bilen att se dig blinkar barnen med händerna, annars sitter de stilla. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
+     "together": "Fråga: ”Lyser reflexen av sig själv?” (Nej, den skickar tillbaka ljuset från bilens lampor.) Låt ett barn förklara det med egna ord för klassen. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
      "script": {
       "say": "”Titta på det första paret. Hur hör de ihop? Titta på det andra paret och ringa in bilden som gör det klart på samma sätt.”",
       "first": "Säg ett exempel: ”Fågel hör ihop med bo. Hund hör ihop med …?” Låt klassen förklara varför. Gör den första gåtan på bladet tillsammans.",
@@ -29774,9 +29774,9 @@
      "type": "G1-758",
      "title": "Reflexen: syns du i mörkret?",
      "instruction": "Vem syns först för bilisten? Skriv 1, 2, 3 och 4. Rita var reflexerna ska sitta.",
-     "core": "trafikmarken-och-trafikregler-g1758-2",
-     "hard": "trafikmarken-och-trafikregler-svar-g1758-12",
-     "easy": "trafikmarken-och-trafikregler-latt-g1758-7",
+     "core": "trafikmarken-och-trafikregler-g1758-3",
+     "hard": "trafikmarken-och-trafikregler-svar-g1758-13",
+     "easy": "trafikmarken-och-trafikregler-latt-g1758-8",
      "script": {
       "say": "”När det är mörkt måste bilisten kunna se dig i tid. Titta på barnen på bilden. Vem syns först, och vem syns sist? Skriv 1, 2, 3 och 4.”",
       "first": "Fråga: ”Vad är en reflex, och var på kroppen kan den hänga?” En reflex lyser inte själv. Den skickar tillbaka ljuset från bilens lampor. Läs uppgiften på bladet och bestäm tillsammans vem som syns allra först. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
@@ -29808,7 +29808,7 @@
      "instruction": "Hjälp raketen att flyga till månen. Vid varje vägskäl går du till stenen med nästa bokstav i alfabetet.",
      "core": "labyrintpyssel-k409-6",
      "spare": true,
-     "together": "Fråga: ”Lyser reflexen av sig själv?” (Nej, den skickar tillbaka ljuset från bilens lampor.) Låt ett barn förklara det med egna ord för klassen. Fråga: ”Vad vill ni berätta för er lärare om i dag?” Låt två barn svara, och tacka för hjälpen.",
+     "together": "Släck lampan en kort stund, om det går. Fråga: ”Vilka färger ser ni bäst nu?” Tänd igen. Låt två barn säga vad de vill att en bilist ska se på långt håll. (Reflexen, västen, lampan.) Fråga: ”Vad vill ni berätta för er lärare om i dag?” Låt två barn svara, och tacka för hjälpen.",
      "script": {
       "say": "”Vid varje vägskäl går ni till stenen med nästa bokstav i alfabetet: A, B, C och vidare.”",
       "first": "Säg alfabetet tillsammans och skriv det med stora bokstäver på tavlan. Leta upp A i labyrinten och gå till B tillsammans. Visa att vid varje vägskäl finns en bokstav som är rätt.",
@@ -30328,9 +30328,9 @@
      "type": "G1-758",
      "title": "Reflexen: syns du i mörkret?",
      "instruction": "Vem syns först för bilisten? Skriv 1, 2, 3 och 4. Rita var reflexerna ska sitta.",
-     "core": "trafikmarken-och-trafikregler-g1758-3",
-     "hard": "trafikmarken-och-trafikregler-svar-g1758-13",
-     "easy": "trafikmarken-och-trafikregler-latt-g1758-8",
+     "core": "trafikmarken-och-trafikregler-g1758-4",
+     "hard": "trafikmarken-och-trafikregler-svar-g1758-14",
+     "easy": "trafikmarken-och-trafikregler-latt-g1758-9",
      "script": {
       "say": "”När det är mörkt måste bilisten kunna se dig i tid. Titta på barnen på bilden. Vem syns först, och vem syns sist? Skriv 1, 2, 3 och 4.”",
       "first": "Fråga: ”Vad är en reflex, och var på kroppen kan den hänga?” En reflex lyser inte själv. Den skickar tillbaka ljuset från bilens lampor. Läs uppgiften på bladet och bestäm tillsammans vem som syns allra först. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
@@ -30894,7 +30894,7 @@
      "point": "K:human-body",
      "type": "K-362",
      "title": "Kroppens delar: vad saknas?",
-     "instruction": "På varje kropp saknas en del. Ringa in bilden på den del som saknas och rita sedan dit den.",
+     "instruction": "Bilderna är inte färdigritade. Ringa in den del som fattas och rita sedan dit den.",
      "core": "kroppens-delar-k362",
      "script": {
       "say": "”Något fattas på varje bild. Vad är det? Ringa in delen som saknas och rita sedan dit den.”",
@@ -31172,7 +31172,7 @@
      "point": "K:recycling",
      "type": "K-357",
      "title": "Källsortering",
-     "instruction": "Allt är tomt eller slut. Dra ett streck till rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor.",
+     "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Dra ett streck från varje sak till rätt tunna. Tunnorna kan se annorlunda ut där ni bor.",
      "core": "kallsortering-k357",
      "easy": "kallsortering-latt-k357-7",
      "script": {
@@ -31415,29 +31415,31 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:plant-parts",
-     "type": "G2-364",
-     "title": "Växtens delar och vad de gör",
-     "instruction": "Läs vad varje del gör, hitta delen på växten och skriv numret på dess lapp i rutan.",
-     "core": "vaxtens-delar-g2364",
+     "point": "1:life-cycles",
+     "type": "G1-377",
+     "title": "Fjärilens livscykel: från ägg till fjäril",
+     "instruction": "Ägget är 1: skriv 2, 3 och 4 i rutorna i rätt ordning och i sista rutan numret på bilden som kommer efter fjärilen.",
+     "core": "fjarilens-och-grodans-livscykel-g1377",
+     "hard": "fjarilens-och-grodans-livscykel-svar-g1377-9",
+     "easy": "fjarilens-och-grodans-livscykel-latt-g1377-5",
      "script": {
-      "say": "”Växtens delar har olika jobb. Läs vad delen gör, hitta delen på bilden och skriv dess nummer i rutan.”",
-      "first": "Rita en växt på tavlan och låt klassen säga delarna. Fråga: ”Vilken del dricker vatten? Vilken del håller växten uppe?” Läs den första raden på bladet och gör den tillsammans.",
-      "stuck": "Läs meningen för barnet och stanna vid det viktigaste ordet: vatten, solljus, bin, rak. Peka sedan på växten: ”Vilken del kan göra det?”"
+      "say": "”En fjäril ser inte ut som en fjäril när den kläcks. Bilderna visar hur den förändras. Skriv siffrorna i rätt ordning.”",
+      "first": "Fråga: ”Vad kommer ut ur fjärilens ägg?” Låt klassen berätta vad de minns. Titta på bilderna tillsammans och hitta den som är nummer 1. Läs uppgiften på bladet högt.",
+      "stuck": "Fråga: ”Vad äter blad och växer? Vad hänger stilla? Vad har vingar?” Orden kommer i den ordningen: ägg, larv, puppa, fjäril."
      }
     },
     {
-     "key": "logic",
+     "key": "drawing",
      "minutes": 15,
-     "point": "1:life-cycles",
-     "type": "G1-390",
-     "title": "Vad kommer sedan? Fjäril, groda och nyckelpiga",
-     "instruction": "Titta på den första bilden i varje rad och ringa in den bild som kommer direkt efter; efter det vuxna djuret börjar cykeln om.",
-     "core": "fjarilens-och-grodans-livscykel-g1390",
+     "point": "K:sink-float",
+     "type": "K-384",
+     "title": "Rita vad som flyter och sjunker i vattnet",
+     "instruction": "Rita två saker som flyter i de streckade rutorna på vattnet och två som sjunker i de streckade rutorna på botten.",
+     "core": "flyta-eller-sjunka-experiment-k384",
      "script": {
-      "say": "”Titta på den första bilden i raden. Vad blir den sedan? Ringa in bilden som kommer direkt efter.”",
-      "first": "Säg fjärilens ordning tillsammans: ägg, larv, puppa, fjäril. Säg att grodan och nyckelpigan också förändras när de växer. Gör den första raden ihop. När djuret är vuxet börjar det om med ägg.",
-      "stuck": "Barnet säger vad den första bilden är. Fråga: ”Är det i början, i mitten eller vuxet? Vad är nästa steg?”"
+      "say": "”En del saker flyter på vattnet och andra sjunker till botten. Rita två saker som flyter och två saker som sjunker.”",
+      "first": "Fråga: ”Vad har ni sett flyta i vatten? Vad har ni sett sjunka?” Skriv några förslag på tavlan i två spalter. Visa på bladet var ytan är och var botten är. Ni prövar inget i vatten i dag.",
+      "stuck": "Fråga: ”Vad händer om du släpper en sten i vattnet? Och en pinne?” Barnet får rita något från listan på tavlan."
      }
     },
     {
@@ -31449,7 +31451,7 @@
      "instruction": "Titta på det första paret. Ringa in det som gör det andra paret klart på samma sätt.",
      "core": "logiska-pussel-fordon-g1157",
      "spare": true,
-     "together": "Fråga: ”Vad skulle hända om växten förlorade alla sina blad?” Låt tre barn svara. (Den kan inte göra sin egen näring och växer sämre.) Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen.",
+     "together": "Gör fjärilens liv med kroppen: liten som ett ägg, kryp som en larv, stå stilla som en puppa och bred ut vingarna. Säg orden tillsammans. Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen.",
      "script": {
       "say": "”Titta på det första paret. Hur hör de ihop? Titta på det andra paret och ringa in bilden som gör det klart på samma sätt.”",
       "first": "Säg ett exempel: ”Fågel hör ihop med bo. Hund hör ihop med …?” Låt klassen förklara varför. Gör den första gåtan på bladet tillsammans.",
@@ -31571,15 +31573,17 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:plant-parts",
-     "type": "G2-364",
-     "title": "Växtens delar och vad de gör",
-     "instruction": "Läs vad varje del gör, hitta delen på växten och skriv numret på dess lapp i rutan.",
-     "core": "vaxtens-delar-g2364-2",
+     "point": "1:tree-parts",
+     "type": "G1-754",
+     "title": "Trädet: delar, lövträd och barrträd",
+     "instruction": "Skriv trädets delar. Kryssa: lövträd eller barrträd?",
+     "core": "vaxtens-delar-g1754",
+     "hard": "vaxtens-delar-svar-g1754-3",
+     "easy": "vaxtens-delar-latt-g1754-2",
      "script": {
-      "say": "”Växtens delar har olika jobb. Läs vad delen gör, hitta delen på bilden och skriv dess nummer i rutan.”",
-      "first": "Rita en växt på tavlan och låt klassen säga delarna. Fråga: ”Vilken del dricker vatten? Vilken del håller växten uppe?” Läs den första raden på bladet och gör den tillsammans.",
-      "stuck": "Läs meningen för barnet och stanna vid det viktigaste ordet: vatten, solljus, bin, rak. Peka sedan på växten: ”Vilken del kan göra det?”"
+      "say": "”Först skriver ni vad trädets delar heter. Använd orden på bladet. Sedan kryssar ni: är det ett lövträd eller ett barrträd?”",
+      "first": "Rita ett träd på tavlan och låt klassen säga vad delarna heter. Fråga: ”Vad är skillnaden mellan löv och barr?” Läs orden på bladet högt. Gör den första delen ihop. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
+      "stuck": "Barnet följer strecket från siffran till trädet och säger vad det ser. Till andra uppgiften: ”Har trädet platta blad eller smala, vassa barr?”"
      }
     },
     {
@@ -31605,7 +31609,7 @@
      "instruction": "Ringa in de 3 tomma ställen i den nedre bilden där något från den övre bilden saknas, och kryssa i en ruta för varje.",
      "core": "finn-fem-fel-k399",
      "spare": true,
-     "together": "Säg vad en del gör och låt klassen svara med delen: ”suger upp vatten” (roten), ”håller växten upprätt” (stjälken), ”gör näring med hjälp av solljus” (bladet), ”bildar frön” (blomman). Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen.",
+     "together": "Var ett träd tillsammans: fötterna är rötter, kroppen är stam, armarna är grenar och fingrarna är löv. Säg en del i taget. Fråga till sist: ”Har granen löv?” (Nej, barr.) Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen.",
      "script": {
       "say": "”Något saknas i den nedre bilden. Hitta de tomma ställena där något från den övre bilden har försvunnit. Ringa in dem och kryssa i en ruta för varje.”",
       "first": "Visa hur man letar: ”Jag tittar på en liten bit av den övre bilden och sedan på samma bit i den nedre. Sedan nästa bit.” Börja i ett hörn och gå runt bilden tillsammans tills ni har hittat det första felet.",
@@ -31665,7 +31669,7 @@
      "point": "K:recycling",
      "type": "K-366",
      "title": "Källsortering: vilken tunna?",
-     "instruction": "Allt är tomt eller slut. Ringa in rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor.",
+     "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Ringa in rätt tunna. Tunnorna kan se annorlunda ut där ni bor.",
      "core": "kallsortering-k366",
      "script": {
       "say": "”Sakerna på bladet är tomma eller slut. I vilken tunna ska de ligga? Ringa in rätt tunna i varje ruta.”",
@@ -31910,7 +31914,7 @@
      "instruction": "Varje rad visar en sorts bild. Ringa in biten som passar i den tomma rutan.",
      "core": "logiska-pussel-former-k068",
      "spare": true,
-     "together": "Säg ett djur och låt klassen svara vad som hjälper det där det bor: ”fisken” (gälar och fenor), ”ekorren” (vassa klor och lång svans), ”mullvaden” (breda framtassar). Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen.",
+     "together": "Säg en kroppsdel i taget: ”simhud, tjock päls, vassa klor, lång näbb”. Klassen svarar vad djuret kan göra tack vare den. (Simma, hålla värmen, klättra eller gräva, nå mat som sitter djupt.) Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen.",
      "script": {
       "say": "”Varje rad har en sorts bild. En ruta är tom. Titta på raden och ringa in den bit som passar i den tomma rutan.”",
       "first": "Rita en rad på tavlan: cirkel, cirkel, cirkel och en tom ruta. Rita tre bitar under: en cirkel, ett kryss och en triangel. Fråga: ”Vilken passar i den tomma rutan? Varför?” Gör sedan första raden på bladet tillsammans.",
@@ -32204,9 +32208,9 @@
      "type": "G1-377",
      "title": "Fjärilens livscykel: från ägg till fjäril",
      "instruction": "Ägget är 1: skriv 2, 3 och 4 i rutorna i rätt ordning och i sista rutan numret på bilden som kommer efter fjärilen.",
-     "core": "fjarilens-och-grodans-livscykel-g1377",
-     "hard": "fjarilens-och-grodans-livscykel-svar-g1377-9",
-     "easy": "fjarilens-och-grodans-livscykel-latt-g1377-5",
+     "core": "fjarilens-och-grodans-livscykel-g1377-2",
+     "hard": "fjarilens-och-grodans-livscykel-svar-g1377-10",
+     "easy": "fjarilens-och-grodans-livscykel-latt-g1377-7",
      "script": {
       "say": "”En fjäril ser inte ut som en fjäril när den kläcks. Bilderna visar hur den förändras. Skriv siffrorna i rätt ordning.”",
       "first": "Fråga: ”Vad kommer ut ur fjärilens ägg?” Låt klassen berätta vad de minns. Titta på bilderna tillsammans och hitta den som är nummer 1. Läs uppgiften på bladet högt.",
@@ -32344,17 +32348,17 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "1:tree-parts",
-     "type": "G1-754",
-     "title": "Trädet: delar, lövträd och barrträd",
-     "instruction": "Skriv trädets delar. Kryssa: lövträd eller barrträd?",
-     "core": "vaxtens-delar-g1754",
-     "hard": "vaxtens-delar-svar-g1754-3",
-     "easy": "vaxtens-delar-latt-g1754-2",
+     "point": "3:magnet-poles",
+     "type": "G3-722",
+     "title": "Magnetens poler",
+     "instruction": "Kryssa om magneterna drar till sig eller stöter bort varandra.",
+     "core": "para-ihop-i-naturen-g3722",
+     "hard": "para-ihop-i-naturen-svar-g3722-3",
+     "easy": "para-ihop-i-naturen-latt-g3722-2",
      "script": {
-      "say": "”Först skriver ni vad trädets delar heter. Använd orden på bladet. Sedan kryssar ni: är det ett lövträd eller ett barrträd?”",
-      "first": "Rita ett träd på tavlan och låt klassen säga vad delarna heter. Fråga: ”Vad är skillnaden mellan löv och barr?” Läs orden på bladet högt. Gör den första delen ihop. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
-      "stuck": "Barnet följer strecket från siffran till trädet och säger vad det ser. Till andra uppgiften: ”Har trädet platta blad eller smala, vassa barr?”"
+      "say": "”En magnet har två poler, N och S. Titta på hur magneterna ligger. Drar de till sig varandra eller stöter de bort varandra? Kryssa.”",
+      "first": "Skriv på tavlan: olika poler drar till sig varandra, lika poler stöter bort varandra. Rita två magneter och låt klassen svara. Gör den första raden på bladet ihop. Ni behöver inga magneter. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
+      "stuck": "Barnet ringar in de två bokstäver som är närmast varandra. Fråga: ”Är de lika eller olika?”"
      }
     },
     {
@@ -32380,7 +32384,7 @@
      "instruction": "Titta på hela hästen, rita de linjer som saknas på den andra hästen och rita sedan en egen häst i rutan under.",
      "core": "rita-steg-for-steg-k403",
      "spare": true,
-     "together": "Var ett träd tillsammans: fötterna är rötter, kroppen är stam, armarna är grenar och fingrarna är löv. Säg en del i taget. Fråga till sist: ”Har granen löv?” (Nej, barr.) Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
+     "together": "Låt barnen hålla upp händerna som två magneter: en nordända och en sydända dras ihop, två nordändar glider isär. Säg ”nord och syd” och ”nord och nord” några gånger. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
      "script": {
       "say": "”Den ena bilden är hel. På den andra saknas något. Titta noga och rita dit det som fattas. Rita sedan en egen bild nedanför.”",
       "first": "Titta på den hela bilden tillsammans och säg vad ni ser. Låt någon peka ut en sak som saknas på den andra bilden. Fortsätt sedan var för sig.",
@@ -32434,17 +32438,17 @@
      }
     },
     {
-     "key": "logic",
+     "key": "writing",
      "minutes": 15,
-     "point": "2:plant-parts",
-     "type": "G2-363",
-     "title": "Vilka delar av växten äter vi?",
-     "instruction": "Titta på varje matvara och ringa in den del av växten som vi äter.",
-     "core": "vaxtens-delar-g2363",
+     "point": "1:five-senses",
+     "type": "G1-361",
+     "title": "Våra sinnen: jag hör ...",
+     "instruction": "Skriv klart varje mening. Skriv vad du kan höra, se, lukta på, smaka på och känna på.",
+     "core": "vara-sinnen-g1361",
      "script": {
-      "say": "”När vi äter grönsaker och frukt äter vi olika delar av växten. Titta på varje matvara och ringa in vilken del det är.”",
-      "first": "Fråga: ”En palsternacka växer i jorden. Vilken del av växten är den?” Repetera orden rot, stjälk, blad, blomma, frukt och frö. Gör den första matvaran på bladet ihop.",
-      "stuck": "Fråga: ”Var på växten sitter den? Under jorden, längst upp, eller inuti något?” Finns det små frön inuti är det en frukt."
+      "say": "”Skriv klart meningarna. Vad kan du höra? Vad kan du se? Skriv det du kommer på själv.”",
+      "first": "Läs början på varje mening högt. Var tyst i tio sekunder och låt klassen berätta vad de hörde. Skriv några ord på tavlan som hjälp. Barnen smakar inte på något i dag; de skriver om sådant de redan har smakat på.",
+      "stuck": "Fråga: ”Vad hörde du nyss? Vad ser du när du tittar ut?” Barnet säger hela meningen högt innan det skriver. Ett ord räcker."
      }
     },
     {
@@ -32574,17 +32578,17 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:magnet-poles",
-     "type": "G3-722",
-     "title": "Magnetens poler",
-     "instruction": "Kryssa om magneterna drar till sig eller stöter bort varandra.",
-     "core": "para-ihop-i-naturen-g3722",
-     "hard": "para-ihop-i-naturen-svar-g3722-3",
-     "easy": "para-ihop-i-naturen-latt-g3722-2",
+     "point": "2:simple-machines",
+     "type": "G2-746",
+     "title": "Enkla mekanismer: hävstång, hjul och lutande plan",
+     "instruction": "Kryssa om saken är en hävstång, har hjul och axel eller är ett lutande plan.",
+     "core": "sortera-i-naturen-g2746",
+     "hard": "sortera-i-naturen-svar-g2746-3",
+     "easy": "sortera-i-naturen-latt-g2746-2",
      "script": {
-      "say": "”En magnet har två poler, N och S. Titta på hur magneterna ligger. Drar de till sig varandra eller stöter de bort varandra? Kryssa.”",
-      "first": "Skriv på tavlan: olika poler drar till sig varandra, lika poler stöter bort varandra. Rita två magneter och låt klassen svara. Gör den första raden på bladet ihop. Ni behöver inga magneter. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
-      "stuck": "Barnet ringar in de två bokstäver som är närmast varandra. Fråga: ”Är de lika eller olika?”"
+      "say": "”En hävstång, ett hjul och ett lutande plan gör det lättare att lyfta och flytta saker. Titta på varje sak och kryssa vilken mekanism den har.”",
+      "first": "Rita en gungbräda, ett hjul och en ramp på tavlan och skriv orden under. Fråga: ”Var har ni sett sådana?” Läs uppgiften på bladet och gör den första saken tillsammans. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
+      "stuck": "Fråga: ”Är det något som rullar? Är det en backe? Eller trycker man ner i ena änden så att den andra går upp?”"
      }
     },
     {
@@ -32593,7 +32597,7 @@
      "point": "K:recycling",
      "type": "K-366",
      "title": "Källsortering: vilken tunna?",
-     "instruction": "Allt är tomt eller slut. Ringa in rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor.",
+     "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Ringa in rätt tunna. Tunnorna kan se annorlunda ut där ni bor.",
      "core": "kallsortering-k366-2",
      "script": {
       "say": "”Sakerna på bladet är tomma eller slut. I vilken tunna ska de ligga? Ringa in rätt tunna i varje ruta.”",
@@ -32610,7 +32614,7 @@
      "instruction": "Börja vid den orangea pricken. Räkna vidare från 11 till 30 och dra streck från prick till prick, så kommer bilden fram.",
      "core": "prick-till-prick-k296-3",
      "spare": true,
-     "together": "Låt barnen hålla upp händerna som två magneter: en nordända och en sydända dras ihop, två nordändar glider isär. Säg ”nord och syd” och ”nord och nord” några gånger. Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen.",
+     "together": "Säg en sak i taget: ”gungbräda, skottkärra, ramp, sax”. Klassen svarar vad som finns i den: hävstång, hjul eller lutande plan. (Skottkärran har både hjul och hävstång, saxen är två hävstänger.) Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen.",
      "script": {
       "say": "”Börja vid den orangea pricken. Dra streck från prick till prick i talens ordning, så kommer en bild fram.”",
       "first": "Läs i uppgiften vilket tal ni börjar på och vilket ni slutar på. Räkna högt tillsammans mellan de talen. Visa talraden längst ner på bladet: den visar ordningen. Leta upp den orangea pricken och dra det första strecket tillsammans.",
@@ -32651,47 +32655,47 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:simple-machines",
-     "type": "G2-746",
-     "title": "Enkla mekanismer: hävstång, hjul och lutande plan",
-     "instruction": "Kryssa om saken är en hävstång, har hjul och axel eller är ett lutande plan.",
-     "core": "sortera-i-naturen-g2746",
-     "hard": "sortera-i-naturen-svar-g2746-3",
-     "easy": "sortera-i-naturen-latt-g2746-2",
+     "point": "2:habitats-adaptations",
+     "type": "G2-380",
+     "title": "Djurens anpassningar till livsmiljön",
+     "instruction": "Skriv bokstaven för djuret som varje mening handlar om i meningens ruta; ett djur blir över.",
+     "core": "djurens-livsmiljoer-g2380-3",
      "script": {
-      "say": "”En hävstång, ett hjul och ett lutande plan gör det lättare att lyfta och flytta saker. Titta på varje sak och kryssa vilken mekanism den har.”",
-      "first": "Rita en gungbräda, ett hjul och en ramp på tavlan och skriv orden under. Fråga: ”Var har ni sett sådana?” Läs uppgiften på bladet och gör den första saken tillsammans. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
-      "stuck": "Fråga: ”Är det något som rullar? Är det en backe? Eller trycker man ner i ena änden så att den andra går upp?”"
+      "say": "”Varje mening berättar om ett djur som passar bra där det bor. Läs meningen och skriv bokstaven för rätt djur. Ett djur blir över.”",
+      "first": "Fråga: ”Varför har en ekorre lång svans? Varför har en anka simhud?” Säg namnen på djuren på bladet. Läs den första meningen högt och hitta djuret tillsammans.",
+      "stuck": "Barnet stryker under det viktigaste ordet i meningen, till exempel näbb eller snabel, och letar efter det på bilderna."
      }
     },
     {
-     "key": "logic",
+     "key": "drawing",
      "minutes": 15,
-     "point": "1:habitats-needs",
-     "type": "G1-407",
-     "title": "Vad behöver djuren? Mat och ett hem",
-     "instruction": "Ringa in maten som varje djur äter och hemmet som det bor i.",
-     "core": "djurens-livsmiljoer-g1407",
-     "script": {
-      "say": "”Alla djur behöver mat och ett hem. Titta på varje djur. Ringa in maten det äter och hemmet det bor i.”",
-      "first": "Fråga: ”Vad behöver ett djur för att leva?” Samla svaren på tavlan. Gör det första djuret på bladet ihop: först maten, sedan hemmet.",
-      "stuck": "Ta maten först och täck hemmen med handen. Fråga: ”Vad äter det?” Gör sedan likadant med hemmen."
-     }
-    },
-    {
-     "key": "closing",
-     "minutes": 5,
      "point": "1:how-to-draw",
      "type": "G1-417",
      "title": "Rita en groda vid dammen",
      "instruction": "Följ stegen och rita sedan grodan på den tomma dammen i bilden.",
      "core": "rita-steg-for-steg-g1417",
-     "spare": true,
-     "together": "Säg en sak i taget: ”gungbräda, skottkärra, ramp, sax”. Klassen svarar vad som finns i den: hävstång, hjul eller lutande plan. (Skottkärran har både hjul och hävstång, saxen är två hävstänger.) Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen.",
+     "hard": "rita-steg-for-steg-svar-g1417-13",
+     "easy": "rita-steg-for-steg-latt-g1417-2",
      "script": {
       "say": "”Följ stegen och öva på bilden. Rita sedan in den i den stora bilden, där det finns en tom plats.”",
       "first": "Titta på den stora bilden tillsammans: ”Vad finns redan där? Var finns det plats?” Rita steg 1 på tavlan. Bilden ska bli lagom stor jämfört med det som redan finns.",
       "stuck": "Barnet övar bilden en gång på baksidan. I den stora bilden börjar det med den största formen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 5,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Styr båten till nallen",
+     "instruction": "Hjälp båten att åka längs bäcken till nallen på bryggan. Rita en linje genom vattnet.",
+     "core": "labyrintpyssel-k407",
+     "spare": true,
+     "together": "Säg ett djur och låt klassen svara vad som hjälper det där det bor: ”fisken” (gälar och fenor), ”ekorren” (vassa klor och lång svans), ”mullvaden” (breda framtassar). Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen.",
+     "script": {
+      "say": "”Hjälp figuren på bladet genom vattnet fram till målet. Rita en linje genom vattnet, utan att komma upp på land.”",
+      "first": "Rita en enkel labyrint på tavlan med en start, ett mål och en återvändsgränd. Visa med fingret: ”Först tittar jag hela vägen fram till målet. Kör jag fast, går jag tillbaka till där vägen delade sig.” Visa sedan på bladet var man börjar och var målet är.",
+      "stuck": "Barnet följer vägen med fingret, utan penna, och börjar om från målet och går baklänges om det kör fast. Det är bra att sudda och försöka igen; det viktiga är att linjen håller sig inne på vägen."
      }
     }
    ]
@@ -32748,9 +32752,9 @@
      "type": "G1-377",
      "title": "Fjärilens livscykel: från ägg till fjäril",
      "instruction": "Ägget är 1: skriv 2, 3 och 4 i rutorna i rätt ordning och i sista rutan numret på bilden som kommer efter fjärilen.",
-     "core": "fjarilens-och-grodans-livscykel-g1377-2",
-     "hard": "fjarilens-och-grodans-livscykel-svar-g1377-10",
-     "easy": "fjarilens-och-grodans-livscykel-latt-g1377-7",
+     "core": "fjarilens-och-grodans-livscykel-g1377-3",
+     "hard": "fjarilens-och-grodans-livscykel-svar-g1377-11",
+     "easy": "fjarilens-och-grodans-livscykel-latt-g1377-8",
      "script": {
       "say": "”En fjäril ser inte ut som en fjäril när den kläcks. Bilderna visar hur den förändras. Skriv siffrorna i rätt ordning.”",
       "first": "Fråga: ”Vad kommer ut ur fjärilens ägg?” Låt klassen berätta vad de minns. Titta på bilderna tillsammans och hitta den som är nummer 1. Läs uppgiften på bladet högt.",
@@ -32760,17 +32764,17 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "K:mazes",
-     "type": "K-407",
-     "title": "Styr båten till nallen",
-     "instruction": "Hjälp båten att åka längs bäcken till nallen på bryggan. Rita en linje genom vattnet.",
-     "core": "labyrintpyssel-k407",
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "title": "Finn fem fel: Hund i trädgården",
+     "instruction": "Jämför bild 1 med bild 2 under den, ringa in de 5 saker som är annorlunda och kryssa i en ruta för varje fel du hittar.",
+     "core": "finn-fem-fel-k395",
      "spare": true,
      "together": "Gör en tallrik av armarna. Säg delarna tillsammans: ”grönsaker, potatis eller pasta, och fisk, kött eller bönor”. Fråga: ”Vilken del ska vara minst?” (Fisk, kött eller bönor.) Tacka klassen för att de visade dig hur de arbetar.",
      "script": {
-      "say": "”Hjälp figuren på bladet genom vattnet fram till målet. Rita en linje genom vattnet, utan att komma upp på land.”",
-      "first": "Rita en enkel labyrint på tavlan med en start, ett mål och en återvändsgränd. Visa med fingret: ”Först tittar jag hela vägen fram till målet. Kör jag fast, går jag tillbaka till där vägen delade sig.” Visa sedan på bladet var man börjar och var målet är.",
-      "stuck": "Barnet följer vägen med fingret, utan penna, och börjar om från målet och går baklänges om det kör fast. Det är bra att sudda och försöka igen; det viktiga är att linjen håller sig inne på vägen."
+      "say": "”Bild 1 och bild 2 är nästan likadana. Fem saker är annorlunda. Ringa in dem och kryssa i en ruta för varje fel du hittar.”",
+      "first": "Titta på bilderna tillsammans och säg vad ni ser. Hitta det första felet ihop. Tips: börja i ett hörn och jämför en liten bit i taget. Titta också på färgerna.",
+      "stuck": "Lägg ett papper över halva bilden så att barnet bara jämför en del. Räkna hur många rutor som är kvar."
      }
     }
    ]
@@ -32887,7 +32891,7 @@
      "type": "G2-380",
      "title": "Djurens anpassningar till livsmiljön",
      "instruction": "Skriv bokstaven för djuret som varje mening handlar om i meningens ruta; ett djur blir över.",
-     "core": "djurens-livsmiljoer-g2380-3",
+     "core": "djurens-livsmiljoer-g2380-4",
      "script": {
       "say": "”Varje mening berättar om ett djur som passar bra där det bor. Läs meningen och skriv bokstaven för rätt djur. Ett djur blir över.”",
       "first": "Fråga: ”Varför har en ekorre lång svans? Varför har en anka simhud?” Säg namnen på djuren på bladet. Läs den första meningen högt och hitta djuret tillsammans.",
@@ -32913,9 +32917,9 @@
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-395",
-     "title": "Finn fem fel: Hund i trädgården",
+     "title": "Finn fem fel: Svan på dammen",
      "instruction": "Jämför bild 1 med bild 2 under den, ringa in de 5 saker som är annorlunda och kryssa i en ruta för varje fel du hittar.",
-     "core": "finn-fem-fel-k395",
+     "core": "finn-fem-fel-k395-5",
      "spare": true,
      "together": "Hitta på ett djur tillsammans som ska bo i snö. Låt fyra barn säga var sin sak som djuret behöver, till exempel tjock päls eller breda tassar. Rita det snabbt på tavlan. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
      "script": {
@@ -33039,7 +33043,7 @@
      "type": "G2-364",
      "title": "Växtens delar och vad de gör",
      "instruction": "Läs vad varje del gör, hitta delen på växten och skriv numret på dess lapp i rutan.",
-     "core": "vaxtens-delar-g2364-3",
+     "core": "vaxtens-delar-g2364",
      "script": {
       "say": "”Växtens delar har olika jobb. Läs vad delen gör, hitta delen på bilden och skriv dess nummer i rutan.”",
       "first": "Rita en växt på tavlan och låt klassen säga delarna. Fråga: ”Vilken del dricker vatten? Vilken del håller växten uppe?” Läs den första raden på bladet och gör den tillsammans.",
@@ -33069,7 +33073,7 @@
      "instruction": "Stegen har hamnat i fel ordning: skriv 1 till 5 i rutorna bredvid dem i rätt ordning och rita sedan ugglan.",
      "core": "rita-steg-for-steg-g1418-8",
      "spare": true,
-     "together": "Säg en grönsak i taget: ”morot, sallad, broccoli, ärta”. Klassen säger vilken del av växten vi äter. (Rot, blad, blomma, frö.) Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen.",
+     "together": "Fråga: ”Vad skulle hända om växten förlorade alla sina blad?” Låt tre barn svara. (Den kan inte göra sin egen näring och växer sämre.) Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen.",
      "script": {
       "say": "”Stegen har kommit i fel ordning. Vad ritar man först? Skriv siffror i rutorna och rita sedan bilden.”",
       "first": "Fråga: ”Vilket steg har minst linjer?” Det är det första. Hitta steg 1 tillsammans och låt barnen fortsätta själva: varje nytt steg har något mer än det förra.",
@@ -33307,80 +33311,6 @@
    ]
   },
   {
-   "id": "no2-vecka-34",
-   "slug": "vikarielektion-no-ak-2-vecka-34",
-   "status": "live",
-   "grade": "2",
-   "position": "week",
-   "week": 34,
-   "form": "lesson",
-   "subject": "science",
-   "title": "Vikarielektion i NO, åk 2: vecka 34",
-   "metaTitle": "Vikarielektion NO åk 2, vecka 34: repetition",
-   "metaDescription": "Vikarielektion i NO för åk 2, vecka 34 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
-   "minutes": 45,
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:plant-needs",
-     "type": "K-376",
-     "title": "Vad behöver en växt för att växa?",
-     "instruction": "Titta på vad växterna får och ringa in i varje rad den växt som får båda sakerna den behöver för att växa.",
-     "core": "vaxtens-delar-k376-2",
-     "script": {
-      "say": "”En växt behöver ljus och vatten för att växa. I varje rad finns två växter. Titta på vad de får. Ringa in den växt som får båda sakerna den behöver.”",
-      "first": "Peka på en växt i rummet eller genom fönstret. Fråga: ”Vad händer om den aldrig får vatten? Eller om den står i en mörk garderob?” Läs uppgiften högt och gör den första bilden tillsammans.",
-      "stuck": "Peka på de två bilderna vid en kruka. Fråga: ”Får den här växten ljus? Får den vatten?” Saknas något av dem vissnar växten."
-     }
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "2:materials",
-     "type": "G2-348",
-     "title": "Källsortering: vilken sak är gjord av annat material?",
-     "instruction": "På varje rad är tre saker gjorda av samma material. Ringa in den sak som är gjord av något annat.",
-     "core": "kallsortering-g2348-4",
-     "script": {
-      "say": "”I varje rad är tre saker gjorda av samma material. En är gjord av något annat. Ringa in den.”",
-      "first": "Säg fyra saker, till exempel sax, spik, skruv och tidning. ”Vilken är gjord av något annat?” Repetera materialen: papper, plast, metall, glas, trä. Gör den första raden ihop.",
-      "stuck": "Barnet säger materialet för varje sak högt, en i taget. Den som får ett annat ord ringas in."
-     }
-    },
-    {
-     "key": "logic",
-     "minutes": 15,
-     "point": "1:life-cycles",
-     "type": "G1-203",
-     "title": "Hönans livscykel",
-     "instruction": "Skriv 1, 2, 3 för att lägga bilderna i rätt ordning.",
-     "core": "ordningsfoljd-och-livscykler-g1203",
-     "script": {
-      "say": "”Bilderna visar hur en höna blir till. Skriv 1 vid det som kommer först, sedan 2 och 3.”",
-      "first": "Fråga: ”Vad kläcks ur ett hönsägg? Vad blir kycklingen när den växer upp?” Titta på bilderna och låt barnen säga vad de ser innan de skriver.",
-      "stuck": "Fråga: ”Vilken är yngst? Vad blir den sedan?” Skriv svagt med blyerts först."
-     }
-    },
-    {
-     "key": "closing",
-     "minutes": 5,
-     "point": "K:how-to-draw",
-     "type": "K-401",
-     "title": "Rita en hund av enkla former",
-     "instruction": "Rita över de prickade formerna som redan finns i rutan och rita sedan klart hunden med de nya linjerna i varje steg.",
-     "core": "rita-steg-for-steg-k401",
-     "spare": true,
-     "together": "Håll upp en sak som är gjord av två material, till exempel en sax eller en blyertspenna. Fråga: ”Vilka material ser ni?” Låt två barn svara. Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen.",
-     "script": {
-      "say": "”Bilden är byggd av enkla former. Följ de prickade formerna med pennan. Rita sedan dit de nya linjerna i varje steg.”",
-      "first": "Fråga: ”Vilka former ser ni? Cirklar, ovaler, trianglar?” Visa på tavlan hur två enkla former kan bli ett djur eller en sak. Alla följer de prickade linjerna först.",
-      "stuck": "Barnet följer formerna med fingret innan det använder pennan. Ta en form i taget."
-     }
-    }
-   ]
-  },
-  {
    "id": "so2-vecka-1",
    "slug": "vikarielektion-so-ak-2-vecka-1",
    "status": "live",
@@ -33590,8 +33520,8 @@
      "minutes": 15,
      "point": "1:road-signs",
      "type": "G1-384",
-     "title": "Trafikmärken för barn och vad de betyder",
-     "instruction": "Dra ett streck från varje trafikmärke till det som märket betyder.",
+     "title": "Vägmärken för barn och vad de betyder",
+     "instruction": "Dra ett streck från varje vägmärke till det som märket betyder.",
      "core": "trafikmarken-och-trafikregler-g1384",
      "script": {
       "say": "”Trafikmärken talar om vad som gäller på vägen. Titta på varje märke och dra ett streck till det som märket betyder.”",
@@ -33604,9 +33534,9 @@
      "minutes": 5,
      "point": "K:how-to-draw",
      "type": "K-401",
-     "title": "Rita en tvättbjörn av enkla former",
+     "title": "Rita en hund av enkla former",
      "instruction": "Rita över de prickade formerna som redan finns i rutan och rita sedan klart hunden med de nya linjerna i varje steg.",
-     "core": "rita-steg-for-steg-k401-8",
+     "core": "rita-steg-for-steg-k401",
      "spare": true,
      "together": "Säg en sak i taget: ”griffeltavla, dator, bläckhorn, pekpinne, surfplatta”. Hörde den till skolan förr pekar barnen bakåt över axeln, hör den till i dag pekar de framåt. Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen.",
      "script": {
@@ -33923,9 +33853,9 @@
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-395",
-     "title": "Finn fem fel: Svan på dammen",
+     "title": "Finn fem fel: Utter vid dammen",
      "instruction": "Jämför bild 1 med bild 2 under den, ringa in de 5 saker som är annorlunda och kryssa i en ruta för varje fel du hittar.",
-     "core": "finn-fem-fel-k395-5",
+     "core": "finn-fem-fel-k395-6",
      "spare": true,
      "together": "Lär klassen två hälsningar: ”God jul” och ”Eid mubarak”, som man säger vid id. Säg dem tillsammans. Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen.",
      "script": {
@@ -36310,7 +36240,7 @@
      "instruction": "Fyra barn och fyra bilder. Använd varje ledtråd: kryssa över det som inte går och bocka av det som måste stämma tills varje rad har ett svar.",
      "core": "logikpussel-leksaker-g3378",
      "spare": true,
-     "together": "Säg ett djur och låt klassen svara vad som hjälper det där det bor: ”fisken” (gälar och fenor), ”ekorren” (vassa klor och lång svans), ”mullvaden” (breda framtassar). Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen.",
+     "together": "Säg en kroppsdel i taget: ”simhud, tjock päls, vassa klor, lång näbb”. Klassen svarar vad djuret kan göra tack vare den. (Simma, hålla värmen, klättra eller gräva, nå mat som sitter djupt.) Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen.",
      "script": {
       "say": "”Fyra barn har var sin bild. Läs de sex ledtrådarna. Sätt kryss där det inte kan stämma och bock där det måste stämma, tills varje barn har en bild.”",
       "first": "Läs den första ledtråden högt och sätt krysset tillsammans. Säg att det bara blir en bock i varje rad och en i varje kolumn. När en bock sitter kan resten av raden och kolumnen kryssas.",
@@ -36464,7 +36394,7 @@
      "instruction": "Ringa in de 3 felen (något kan saknas) och skriv sedan en mening om varje fel på raderna; använd orden i de två remsorna.",
      "core": "finn-fem-fel-g2389",
      "spare": true,
-     "together": "Låt sex barn säga matens väg genom kroppen, ett led var: munnen, matstrupen, magsäcken, tunntarmen, tjocktarmen och ändtarmen. Klassen hjälper den som fastnar. Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen.",
+     "together": "Säg ett ställe i taget i fel ordning: ”magsäcken, munnen, tjocktarmen, matstrupen”. Fyra barn ställer sig i rätt ordning, som maten tar vägen. (Munnen, matstrupen, magsäcken, tjocktarmen.) Fråga: ”Vilken del fattas mellan de två sista?” (Tunntarmen.) Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen.",
      "script": {
       "say": "”Tre saker skiljer bilderna åt. Ringa in dem. Skriv sedan en mening om varje sak. Orden på bladet hjälper dig.”",
       "first": "Läs orden i de två remsorna högt och visa hur de blir en mening: en sak från den ena, en förändring från den andra, till exempel ”Bollen saknas.” Hitta det första felet tillsammans.",
@@ -36618,7 +36548,7 @@
      "instruction": "I varje rad är bilden densamma. I varje kolumn är storleken densamma. Ringa in det som passar i den tomma rutan.",
      "core": "logiska-pussel-leksaker-g3351",
      "spare": true,
-     "together": "Säg vad som händer och låt klassen svara var: ”Maten tuggas” (munnen), ”näringen tas upp i blodet” (tunntarmen), ”vattnet tas upp” (tjocktarmen). Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen.",
+     "together": "Låt sex barn säga matens väg genom kroppen, ett led var: munnen, matstrupen, magsäcken, tunntarmen, tjocktarmen och ändtarmen. Klassen hjälper den som fastnar. Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen.",
      "script": {
       "say": "”I varje rad är det samma sak. I varje kolumn är det samma storlek. En ruta är tom. Vilken av bilderna längst ner passar där? Ringa in den.”",
       "first": "Lägg fingret på den tomma rutan tillsammans. Fråga: ”Vilken sak finns i den raden? Vilken storlek har bilderna i den kolumnen?” Säg de två svaren högt efter varandra och låt eleverna leta själva efter bilden.",
@@ -37000,17 +36930,17 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "2:day-and-night",
-     "type": "G2-368",
-     "title": "Varför blir det dag och natt?",
-     "instruction": "Titta var solen är. Ringa in Dag eller Natt i tabellen för varje siffra.",
-     "core": "solsystemet-g2368",
+     "point": "2:logic-grid",
+     "type": "G2-319",
+     "title": "Logikpussel: tre ledtrådar, ett svar",
+     "instruction": "Läs ledtrådarna. Kryssa över det som inte kan stämma i rutnätet, bocka av det som måste stämma och ringa sedan in bilden varje barn har.",
+     "core": "logikpussel-bondgardsdjur-g2319-7",
      "spare": true,
      "together": "Låt den som vill stå på ett ben i tio sekunder, gärna med en hand på bordet. Fråga: ”Vad gjorde ni med armarna, och varför?” (De hjälper till att hålla tyngdpunkten ovanför foten.) Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen.",
      "script": {
-      "say": "”Solen lyser bara på ena halvan av jorden åt gången. Titta var solen är på bilden. Är det dag eller natt vid varje nål? Ringa in.”",
-      "first": "Låt en lampa eller din hand vara solen och en boll jorden, eller rita det på tavlan. Fråga: ”Vilken sida är ljus? Vad händer när jorden snurrar?” Gör nål 1 på bladet tillsammans.",
-      "stuck": "Barnet ritar ett streck rakt över jorden på bilden: på sidan mot solen är det dag, på den andra är det natt."
+      "say": "”Tre barn har var sitt djur eller var sin sak. Läs ledtrådarna. Sätt kryss där det inte kan stämma och bock där det måste stämma. Ringa sedan in vad varje barn har.”",
+      "first": "Läs den första ledtråden högt och sätt krysset tillsammans. Visa att det bara kan bli en bock i varje rad och en i varje kolumn. När två rutor i en rad är kryssade är den tredje svaret.",
+      "stuck": "Eleven läser en ledtråd i taget och sätter krysset direkt. Leta sedan efter en rad där bara en ruta är tom."
      }
     }
    ]
@@ -37048,20 +36978,6 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "2:moon-phases",
-     "type": "G2-367",
-     "title": "Månens faser: skriv namnen",
-     "instruction": "Titta på varje måne och skriv dess namn på raderna, varje ord i ordrutan används två gånger.",
-     "core": "solsystemet-g2367",
-     "script": {
-      "say": "”Månen ser olika ut under en månad. Titta på varje bild och skriv vad den fasen heter. Orden finns i rutan, och varje ord används två gånger.”",
-      "first": "Rita en fullmåne och en halvmåne på tavlan. Läs orden i rutan: nymåne, växande halvmåne, fullmåne, avtagande halvmåne. Växande betyder att den blir större. Gör den första månen ihop.",
-      "stuck": "Barnet letar först upp fullmånen och nymånen. För halvmånarna i Sverige gäller: är den högra sidan ljus växer månen."
-     }
-    },
-    {
-     "key": "writing",
-     "minutes": 15,
      "point": "3:way-of-the-food",
      "type": "G3-217",
      "title": "Matens väg genom kroppen: från munnen till tjocktarmen",
@@ -37076,6 +36992,20 @@
      }
     },
     {
+     "key": "logic",
+     "minutes": 15,
+     "point": "2:plant-parts",
+     "type": "G2-363",
+     "title": "Vilka delar av växten äter vi?",
+     "instruction": "Titta på varje matvara och ringa in den del av växten som vi äter.",
+     "core": "vaxtens-delar-g2363-2",
+     "script": {
+      "say": "”När vi äter grönsaker och frukt äter vi olika delar av växten. Titta på varje matvara och ringa in vilken del det är.”",
+      "first": "Fråga: ”En palsternacka växer i jorden. Vilken del av växten är den?” Repetera orden rot, stjälk, blad, blomma, frukt och frö. Gör den första matvaran på bladet ihop.",
+      "stuck": "Fråga: ”Var på växten sitter den? Under jorden, längst upp, eller inuti något?” Finns det små frön inuti är det en frukt."
+     }
+    },
+    {
      "key": "closing",
      "minutes": 5,
      "point": "3:two-attribute-sort",
@@ -37084,7 +37014,7 @@
      "instruction": "Skriv varje nummer på rätt plats: i den vänstra cirkeln det som står ovanför den, i den högra cirkeln stora bilder, i mitten det som passar i båda och i rutan utanför cirklarna det som inte passar i någon av dem.",
      "core": "logiska-pussel-former-g3353",
      "spare": true,
-     "together": "Rita en smal skära, en halvmåne och en fullmåne på tavlan. Klassen säger namnen. Säg att den som ser månen i kväll kan titta efter vilken form den har. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
+     "together": "Säg vad som händer och låt klassen svara var: ”Maten tuggas” (munnen), ”näringen tas upp i blodet” (tunntarmen), ”vattnet tas upp” (tjocktarmen). Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
      "script": {
       "say": "”Titta på varje bild med nummer. Hör den till den vänstra cirkeln, till den högra, till båda eller till ingen? Skriv numret på rätt plats.”",
       "first": "Läs vad som står över cirklarna. Ta bild 1 tillsammans och ställ två frågor: ”Är det en sådan som står över den vänstra cirkeln? Är bilden stor?” Två ja: numret skrivs i mitten. Två nej: numret skrivs utanför cirklarna men i rutan.",
@@ -37238,7 +37168,7 @@
      "type": "G2-319",
      "title": "Logikpussel: tre ledtrådar, ett svar",
      "instruction": "Läs ledtrådarna. Kryssa över det som inte kan stämma i rutnätet, bocka av det som måste stämma och ringa sedan in bilden varje barn har.",
-     "core": "logikpussel-bondgardsdjur-g2319-7",
+     "core": "logikpussel-frukter-g2319-8",
      "spare": true,
      "together": "Säg vad en del gör och låt klassen svara med delen: ”suger upp vatten” (roten), ”håller växten upprätt” (stjälken), ”gör näring med hjälp av solljus” (bladet), ”bildar frön” (blomman). Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen.",
      "script": {
@@ -37284,7 +37214,7 @@
      "type": "G2-368",
      "title": "Varför blir det dag och natt?",
      "instruction": "Titta var solen är. Ringa in Dag eller Natt i tabellen för varje siffra.",
-     "core": "solsystemet-g2368-2",
+     "core": "solsystemet-g2368",
      "script": {
       "say": "”Solen lyser bara på ena halvan av jorden åt gången. Titta var solen är på bilden. Är det dag eller natt vid varje nål? Ringa in.”",
       "first": "Låt en lampa eller din hand vara solen och en boll jorden, eller rita det på tavlan. Fråga: ”Vilken sida är ljus? Vad händer när jorden snurrar?” Gör nål 1 på bladet tillsammans.",
@@ -37342,15 +37272,17 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:plant-parts",
-     "type": "G2-363",
-     "title": "Vilka delar av växten äter vi?",
-     "instruction": "Titta på varje matvara och ringa in den del av växten som vi äter.",
-     "core": "vaxtens-delar-g2363-2",
+     "point": "K:seasons",
+     "type": "G1-753",
+     "title": "Djuren på vintern",
+     "instruction": "Hur klarar djuret vintern? Kryssa.",
+     "core": "sortera-i-naturen-g1753",
+     "hard": "sortera-i-naturen-svar-g1753-4",
+     "easy": "sortera-i-naturen-latt-g1753-2",
      "script": {
-      "say": "”När vi äter grönsaker och frukt äter vi olika delar av växten. Titta på varje matvara och ringa in vilken del det är.”",
-      "first": "Fråga: ”En palsternacka växer i jorden. Vilken del av växten är den?” Repetera orden rot, stjälk, blad, blomma, frukt och frö. Gör den första matvaran på bladet ihop.",
-      "stuck": "Fråga: ”Var på växten sitter den? Under jorden, längst upp, eller inuti något?” Finns det små frön inuti är det en frukt."
+      "say": "”När det blir vinter gör djuren olika. Titta på varje djur och tänk: vad gör det på vintern? Läs uppgiften och markera svaret.”",
+      "first": "Fråga: ”Vad gör igelkotten när det blir kallt? Vad gör svalan?” Skriv orden på tavlan: sover, flyttar, är vaken. Läs uppgifterna på bladet högt och gör det första djuret tillsammans. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
+      "stuck": "Läs ett djur i taget för barnet. Fråga: ”Brukar man se det på vintern? Finns dess mat kvar när det är snö?”"
      }
     },
     {
@@ -37388,17 +37320,17 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "1:how-to-draw",
-     "type": "G1-419",
-     "title": "Rita steg för steg: en fågel",
-     "instruction": "Rita det du ser i varje steg i rutan under det, med de nya linjerna varje gång, och sedan hela fågeln, större, i den stora rutan.",
-     "core": "rita-steg-for-steg-g1419",
+     "point": "2:drawing",
+     "type": "G2-391",
+     "title": "Rita ett sandslott ur minnet",
+     "instruction": "Titta på fjärilen, vik pappret bakåt längs den streckade linjen så att du inte ser den och rita den ur minnet i den stora rutan.",
+     "core": "rita-steg-for-steg-g2391-8",
      "spare": true,
      "together": "Fråga: ”Varför är det bra att tugga ordentligt?” Låt tre barn svara. (Maten blir till små bitar, och då är det lättare för magsäcken och tarmarna.) Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen.",
      "script": {
-      "say": "”Rita det du ser i varje steg i rutan under steget. Rita sedan hela bilden större i den stora rutan.”",
-      "first": "Gör steg 1 tillsammans på tavlan och visa att nästa ruta börjar om med samma linjer plus de nya. Den stora bilden kommer sist.",
-      "stuck": "Täck över stegen som kommer. Blir det för mycket att rita om allt, får barnet gå direkt till den stora rutan och följa stegen där."
+      "say": "”Titta noga på bilden i en minut. Vik sedan bort den så att du inte ser den, och rita det du minns.”",
+      "first": "Titta tillsammans och säg vad ni ser: former, streck, prickar, vad som är störst. Visa hur man viker pappret bakåt längs den streckade linjen. Vänta tills alla har vikt.",
+      "stuck": "Barnet får vika fram bilden och titta en gång till, vika bort den och rita vidare. Fråga: ”Vilken form var störst?”"
      }
     }
    ]
@@ -37453,7 +37385,7 @@
      "point": "3:planets",
      "type": "G3-394",
      "title": "Planeterna i ordning från solen",
-     "instruction": "Skriv varje planets namn på dess rad, börja närmast solen och använd varje namn i rutan en gång.",
+     "instruction": "Skriv planeterna i rätt ordning på raderna. Börja med den som är närmast solen. Använd varje namn en gång.",
      "core": "solsystemet-g3394",
      "script": {
       "say": "”Åtta planeter går runt solen. Skriv planeternas namn i ordning och börja med den som är närmast solen. Varje namn i rutan används en gång.”",
@@ -37516,7 +37448,7 @@
      "type": "G2-368",
      "title": "Varför blir det dag och natt?",
      "instruction": "Titta var solen är. Ringa in Dag eller Natt i tabellen för varje siffra.",
-     "core": "solsystemet-g2368-3",
+     "core": "solsystemet-g2368-2",
      "script": {
       "say": "”Solen lyser bara på ena halvan av jorden åt gången. Titta var solen är på bilden. Är det dag eller natt vid varje nål? Ringa in.”",
       "first": "Låt en lampa eller din hand vara solen och en boll jorden, eller rita det på tavlan. Fråga: ”Vilken sida är ljus? Vad händer när jorden snurrar?” Gör nål 1 på bladet tillsammans.",
@@ -37765,7 +37697,7 @@
      "type": "G2-368",
      "title": "Varför blir det dag och natt?",
      "instruction": "Titta var solen är. Ringa in Dag eller Natt i tabellen för varje siffra.",
-     "core": "solsystemet-g2368-4",
+     "core": "solsystemet-g2368-3",
      "script": {
       "say": "”Solen lyser bara på ena halvan av jorden åt gången. Titta var solen är på bilden. Är det dag eller natt vid varje nål? Ringa in.”",
       "first": "Låt en lampa eller din hand vara solen och en boll jorden, eller rita det på tavlan. Fråga: ”Vilken sida är ljus? Vad händer när jorden snurrar?” Gör nål 1 på bladet tillsammans.",
@@ -37857,7 +37789,7 @@
      "type": "G2-319",
      "title": "Logikpussel: tre ledtrådar, ett svar",
      "instruction": "Läs ledtrådarna. Kryssa över det som inte kan stämma i rutnätet, bocka av det som måste stämma och ringa sedan in bilden varje barn har.",
-     "core": "logikpussel-frukter-g2319-8",
+     "core": "logikpussel-leksaker-g2319-9",
      "spare": true,
      "together": "Låt tre barn vara en dator: ett säger ett tal, ett räknar ut dubbelt så mycket och ett säger svaret högt. Fråga: ”Vem matade in? Vem matade ut?” Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen.",
      "script": {
@@ -37933,9 +37865,9 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-391",
-     "title": "Rita ett sandslott ur minnet",
+     "title": "Rita en anka ur minnet",
      "instruction": "Titta på fjärilen, vik pappret bakåt längs den streckade linjen så att du inte ser den och rita den ur minnet i den stora rutan.",
-     "core": "rita-steg-for-steg-g2391-8",
+     "core": "rita-steg-for-steg-g2391-9",
      "spare": true,
      "together": "Var din robot en minut: klassen ger dig ett steg i taget för att gå till dörren, till exempel ”två steg fram” och ”vrid höger”. Gör precis det de säger. Blir det fel säger ni ”bugg” och rättar steget. Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen.",
      "script": {
@@ -38167,7 +38099,7 @@
      "type": "G2-368",
      "title": "Varför blir det dag och natt?",
      "instruction": "Titta var solen är. Ringa in Dag eller Natt i tabellen för varje siffra.",
-     "core": "solsystemet-g2368-5",
+     "core": "solsystemet-g2368-4",
      "spare": true,
      "together": "Fråga: ”En pekskärm både matar in och matar ut. Hur då?” Låt två barn svara. (Man trycker på den, och den visar bilden.) Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
      "script": {
@@ -38397,89 +38329,13 @@
      "type": "G2-368",
      "title": "Varför blir det dag och natt?",
      "instruction": "Titta var solen är. Ringa in Dag eller Natt i tabellen för varje siffra.",
-     "core": "solsystemet-g2368-6",
+     "core": "solsystemet-g2368-5",
      "spare": true,
      "together": "Låt fyra barn ställa sig i en näringskedja från sjön: växtplankton, djurplankton, abborre och gädda. Fråga: ”Vad händer om abborrarna försvinner?” Låt två barn svara. (Gäddan får mindre mat.) Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen.",
      "script": {
       "say": "”Solen lyser bara på ena halvan av jorden åt gången. Titta var solen är på bilden. Är det dag eller natt vid varje nål? Ringa in.”",
       "first": "Låt en lampa eller din hand vara solen och en boll jorden, eller rita det på tavlan. Fråga: ”Vilken sida är ljus? Vad händer när jorden snurrar?” Gör nål 1 på bladet tillsammans.",
       "stuck": "Barnet ritar ett streck rakt över jorden på bilden: på sidan mot solen är det dag, på den andra är det natt."
-     }
-    }
-   ]
-  },
-  {
-   "id": "no3-vecka-32",
-   "slug": "vikarielektion-no-ak-3-vecka-32",
-   "status": "live",
-   "grade": "3",
-   "position": "week",
-   "week": 32,
-   "form": "lesson",
-   "subject": "science",
-   "title": "Vikarielektion i NO, åk 3: vecka 32",
-   "metaTitle": "Vikarielektion NO åk 3, vecka 32: repetition",
-   "metaDescription": "Vikarielektion i NO för åk 3, vecka 32 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
-   "minutes": 45,
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:five-senses",
-     "type": "G1-357",
-     "title": "Våra sinnen: sortera efter sinne",
-     "instruction": "Titta på varje bild. Dra ett streck från punkten vid bilden till rutan för det sinne du använder.",
-     "core": "vara-sinnen-g1357",
-     "script": {
-      "say": "”Vi har fem sinnen: syn, hörsel, lukt, smak och känsel. Läs uppgiften, titta på bilderna och välj det sinne som passar.”",
-      "first": "Säg ett sinne och låt barnen peka på rätt ställe på kroppen. Säg sedan en sak, till exempel en visselpipa, och fråga vilket sinne man använder. Gör den första uppgiften på bladet ihop.",
-      "stuck": "Fråga: ”Hur märker du att den finns? Tittar du, lyssnar, luktar, smakar eller känner du?”"
-     }
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "3:life-cycles-compare",
-     "type": "G3-393",
-     "title": "Fjärilens och grodans livscykel: jämför",
-     "instruction": "Läs varje mening och kryssa för fjärilen, grodan eller båda när meningen stämmer för djuret.",
-     "core": "fjarilens-och-grodans-livscykel-g3393-3",
-     "script": {
-      "say": "”Fjärilen och grodan förändras mycket när de växer upp. Läs varje mening. Stämmer den för fjärilen, för grodan eller för båda? Kryssa.”",
-      "first": "Låt klassen berätta stadierna: ägg, larv, puppa, fjäril och ägg, grodyngel, groda. Läs den första meningen på bladet och pröva den för båda djuren tillsammans.",
-      "stuck": "Läs meningen två gånger: en gång om fjärilen och en gång om grodan. Stämmer den båda gångerna är det båda."
-     }
-    },
-    {
-     "key": "logic",
-     "minutes": 15,
-     "point": "3:controlled-by-a-program",
-     "type": "G3-222",
-     "title": "Saker som styrs av program: tvättmaskin, mobil och trafikljus",
-     "instruction": "Kryssa om saken styrs av ett program. Skriv tvättmaskinens steg i rätt ordning.",
-     "core": "sortera-i-naturen-g3222-3",
-     "hard": "sortera-i-naturen-svar-g3222-13",
-     "easy": "sortera-i-naturen-latt-g3222-8",
-     "script": {
-      "say": "”I många saker finns ett program som talar om vad saken ska göra. Läs uppgifterna. Styrs saken av ett program? I vilken ordning kommer stegen?”",
-      "first": "Fråga: ”Hur vet tvättmaskinen när den ska börja centrifugera?” Ett program är steg som en människa har skrivit. Gör den första saken på bladet ihop. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
-      "stuck": "Fråga: ”Har saken knappar eller en skärm, och gör den något själv efter att man har tryckt? Eller gör människan allt arbete?”"
-     }
-    },
-    {
-     "key": "closing",
-     "minutes": 5,
-     "point": "2:habitats-adaptations",
-     "type": "G2-380",
-     "title": "Djurens anpassningar till livsmiljön",
-     "instruction": "Skriv bokstaven för djuret som varje mening handlar om i meningens ruta; ett djur blir över.",
-     "core": "djurens-livsmiljoer-g2380-6",
-     "spare": true,
-     "together": "Säg en mening i taget: ”Den har ett puppstadium. Den börjar som ett ägg. Den andas med gälar som liten.” Klassen svarar fjäril, groda eller båda. (Fjäril, båda, groda.) Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen.",
-     "script": {
-      "say": "”Varje mening berättar om ett djur som passar bra där det bor. Läs meningen och skriv bokstaven för rätt djur. Ett djur blir över.”",
-      "first": "Fråga: ”Varför har en ekorre lång svans? Varför har en anka simhud?” Säg namnen på djuren på bladet. Läs den första meningen högt och hitta djuret tillsammans.",
-      "stuck": "Barnet stryker under det viktigaste ordet i meningen, till exempel näbb eller snabel, och letar efter det på bilderna."
      }
     }
    ]
@@ -38535,9 +38391,9 @@
      "minutes": 15,
      "point": "2:drawing",
      "type": "G2-391",
-     "title": "Rita en anka ur minnet",
+     "title": "Rita en ekorre ur minnet",
      "instruction": "Titta på fjärilen, vik pappret bakåt längs den streckade linjen så att du inte ser den och rita den ur minnet i den stora rutan.",
-     "core": "rita-steg-for-steg-g2391-9",
+     "core": "rita-steg-for-steg-g2391-10",
      "hard": "rita-steg-for-steg-svar-g2391-14",
      "easy": "rita-steg-for-steg-latt-g2391-3",
      "script": {
@@ -38711,9 +38567,9 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-391",
-     "title": "Rita en ekorre ur minnet",
+     "title": "Rita en flodhäst ur minnet",
      "instruction": "Titta på fjärilen, vik pappret bakåt längs den streckade linjen så att du inte ser den och rita den ur minnet i den stora rutan.",
-     "core": "rita-steg-for-steg-g2391-10",
+     "core": "rita-steg-for-steg-g2391-11",
      "spare": true,
      "together": "Fråga: ”Skulle ni helst vara jägare eller bonde på stenåldern?” Låt dem visa med en hand eller två händer. Låt två barn säga varför. Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen.",
      "script": {
@@ -38935,8 +38791,8 @@
      "minutes": 15,
      "point": "1:road-signs",
      "type": "G1-384",
-     "title": "Trafikmärken för barn och vad de betyder",
-     "instruction": "Dra ett streck från varje trafikmärke till det som märket betyder.",
+     "title": "Vägmärken för barn och vad de betyder",
+     "instruction": "Dra ett streck från varje vägmärke till det som märket betyder.",
      "core": "trafikmarken-och-trafikregler-g1384",
      "script": {
       "say": "”Trafikmärken talar om vad som gäller på vägen. Titta på varje märke och dra ett streck till det som märket betyder.”",
@@ -39191,7 +39047,7 @@
      "type": "G2-319",
      "title": "Logikpussel: tre ledtrådar, ett svar",
      "instruction": "Läs ledtrådarna. Kryssa över det som inte kan stämma i rutnätet, bocka av det som måste stämma och ringa sedan in bilden varje barn har.",
-     "core": "logikpussel-leksaker-g2319-9",
+     "core": "logikpussel-fordon-g2319-10",
      "spare": true,
      "together": "Säg en mening i taget: ”Vikingarna reste med skepp. Vikingarna hade horn på hjälmarna. Många var bönder.” Klassen svarar sant eller falskt. (Sant, falskt, sant.) Tacka klassen för att de visade dig hur de arbetar.",
      "script": {
@@ -39253,9 +39109,9 @@
      "minutes": 15,
      "point": "2:drawing",
      "type": "G2-391",
-     "title": "Rita en flodhäst ur minnet",
+     "title": "Rita en båt ur minnet",
      "instruction": "Titta på fjärilen, vik pappret bakåt längs den streckade linjen så att du inte ser den och rita den ur minnet i den stora rutan.",
-     "core": "rita-steg-for-steg-g2391-11",
+     "core": "rita-steg-for-steg-g2391-12",
      "hard": "rita-steg-for-steg-svar-g2391-15",
      "easy": "rita-steg-for-steg-latt-g2391-4",
      "script": {
@@ -39987,17 +39843,17 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "2:drawing",
-     "type": "G2-391",
-     "title": "Rita en båt ur minnet",
-     "instruction": "Titta på fjärilen, vik pappret bakåt längs den streckade linjen så att du inte ser den och rita den ur minnet i den stora rutan.",
-     "core": "rita-steg-for-steg-g2391-12",
+     "point": "3:two-attribute-sort",
+     "type": "G3-353",
+     "title": "Sortera i två cirklar",
+     "instruction": "Skriv varje nummer på rätt plats: i den vänstra cirkeln det som står ovanför den, i den högra cirkeln stora bilder, i mitten det som passar i båda och i rutan utanför cirklarna det som inte passar i någon av dem.",
+     "core": "logiska-pussel-saker-som-flyger-g3353-4",
      "spare": true,
      "together": "Fråga: ”Någon på nätet ber om en bild på dig. Vad gör du?” Låt tre barn svara. Säg till sist: ”Skicka inte, stäng och berätta för en vuxen. Det är aldrig ditt fel.” Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen.",
      "script": {
-      "say": "”Titta noga på bilden i en minut. Vik sedan bort den så att du inte ser den, och rita det du minns.”",
-      "first": "Titta tillsammans och säg vad ni ser: former, streck, prickar, vad som är störst. Visa hur man viker pappret bakåt längs den streckade linjen. Vänta tills alla har vikt.",
-      "stuck": "Barnet får vika fram bilden och titta en gång till, vika bort den och rita vidare. Fråga: ”Vilken form var störst?”"
+      "say": "”Titta på varje bild med nummer. Hör den till den vänstra cirkeln, till den högra, till båda eller till ingen? Skriv numret på rätt plats.”",
+      "first": "Läs vad som står över cirklarna. Ta bild 1 tillsammans och ställ två frågor: ”Är det en sådan som står över den vänstra cirkeln? Är bilden stor?” Två ja: numret skrivs i mitten. Två nej: numret skrivs utanför cirklarna men i rutan.",
+      "stuck": "Ställ samma två frågor för varje bild och låt eleven svara ja eller nej. Svaren visar platsen. Stryk numret när det är skrivet."
      }
     }
    ]
@@ -40066,17 +39922,17 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "2:logic-grid",
-     "type": "G2-319",
-     "title": "Logikpussel: tre ledtrådar, ett svar",
-     "instruction": "Läs ledtrådarna. Kryssa över det som inte kan stämma i rutnätet, bocka av det som måste stämma och ringa sedan in bilden varje barn har.",
-     "core": "logikpussel-fordon-g2319-10",
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "title": "Skriv vad som är annorlunda",
+     "instruction": "Ringa in de 3 felen (något kan saknas) och skriv sedan en mening om varje fel på raderna; använd orden i de två remsorna.",
+     "core": "finn-fem-fel-g2389-11",
      "spare": true,
      "together": "Säg ett hav eller en världsdel i taget: ”Atlanten, Asien, Stilla havet, Afrika”. Klassen svarar hav eller världsdel. Fråga till sist: ”Vilket hav är störst?” (Stilla havet.) Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen.",
      "script": {
-      "say": "”Tre barn har var sitt djur eller var sin sak. Läs ledtrådarna. Sätt kryss där det inte kan stämma och bock där det måste stämma. Ringa sedan in vad varje barn har.”",
-      "first": "Läs den första ledtråden högt och sätt krysset tillsammans. Visa att det bara kan bli en bock i varje rad och en i varje kolumn. När två rutor i en rad är kryssade är den tredje svaret.",
-      "stuck": "Eleven läser en ledtråd i taget och sätter krysset direkt. Leta sedan efter en rad där bara en ruta är tom."
+      "say": "”Tre saker skiljer bilderna åt. Ringa in dem. Skriv sedan en mening om varje sak. Orden på bladet hjälper dig.”",
+      "first": "Läs orden i de två remsorna högt och visa hur de blir en mening: en sak från den ena, en förändring från den andra, till exempel ”Bollen saknas.” Hitta det första felet tillsammans.",
+      "stuck": "Barnet säger meningen högt innan det skriver. Fråga: ”Vad har hänt med den på bild 2?”"
      }
     }
    ]
@@ -40226,17 +40082,17 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "3:two-attribute-sort",
-     "type": "G3-353",
-     "title": "Sortera i två cirklar",
-     "instruction": "Skriv varje nummer på rätt plats: i den vänstra cirkeln det som står ovanför den, i den högra cirkeln stora bilder, i mitten det som passar i båda och i rutan utanför cirklarna det som inte passar i någon av dem.",
-     "core": "logiska-pussel-saker-som-flyger-g3353-4",
+     "point": "2:road-signs",
+     "type": "G2-361",
+     "title": "Quiz om vägmärken för lågstadiet",
+     "instruction": "Läs varje mening och ringa in det enda vägmärke som passar.",
+     "core": "trafikmarken-och-trafikregler-g2361",
      "spare": true,
      "together": "Fråga: ”I vilken världsdel började människornas historia?” (I Afrika.) Peka på en karta om det finns en, och låt ett barn visa vägen vidare till Asien och Europa. Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen.",
      "script": {
-      "say": "”Titta på varje bild med nummer. Hör den till den vänstra cirkeln, till den högra, till båda eller till ingen? Skriv numret på rätt plats.”",
-      "first": "Läs vad som står över cirklarna. Ta bild 1 tillsammans och ställ två frågor: ”Är det en sådan som står över den vänstra cirkeln? Är bilden stor?” Två ja: numret skrivs i mitten. Två nej: numret skrivs utanför cirklarna men i rutan.",
-      "stuck": "Ställ samma två frågor för varje bild och låt eleven svara ja eller nej. Svaren visar platsen. Stryk numret när det är skrivet."
+      "say": "”Läs varje mening. Vilket trafikmärke passar? Ringa in bara ett på varje rad.”",
+      "first": "Säg vad formerna betyder: röd trekant varnar, rund med röd kant förbjuder, blå visar vad som gäller eller vart man får gå och cykla. Läs den första meningen högt och låt klassen peka på märket.",
+      "stuck": "Läs meningen för barnet. Fråga: ”Är det något man ska se upp för, något man inte får göra, eller något som gäller just här?” Stryk först det märke som säkert inte passar."
      }
     }
    ]
@@ -40386,17 +40242,17 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "2:find-differences",
-     "type": "G2-389",
-     "title": "Skriv vad som är annorlunda",
-     "instruction": "Ringa in de 3 felen (något kan saknas) och skriv sedan en mening om varje fel på raderna; använd orden i de två remsorna.",
-     "core": "finn-fem-fel-g2389-11",
+     "point": "2:road-signs",
+     "type": "G2-361",
+     "title": "Quiz om vägmärken för lågstadiet",
+     "instruction": "Läs varje mening och ringa in det enda vägmärke som passar.",
+     "core": "trafikmarken-och-trafikregler-g2361-2",
      "spare": true,
      "together": "Fråga: ”Någon ny har flyttat hit. Vad kan vi göra första dagen?” Låt tre barn svara. Fråga inte vem i klassen som har flyttat. Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen.",
      "script": {
-      "say": "”Tre saker skiljer bilderna åt. Ringa in dem. Skriv sedan en mening om varje sak. Orden på bladet hjälper dig.”",
-      "first": "Läs orden i de två remsorna högt och visa hur de blir en mening: en sak från den ena, en förändring från den andra, till exempel ”Bollen saknas.” Hitta det första felet tillsammans.",
-      "stuck": "Barnet säger meningen högt innan det skriver. Fråga: ”Vad har hänt med den på bild 2?”"
+      "say": "”Läs varje mening. Vilket trafikmärke passar? Ringa in bara ett på varje rad.”",
+      "first": "Säg vad formerna betyder: röd trekant varnar, rund med röd kant förbjuder, blå visar vad som gäller eller vart man får gå och cykla. Läs den första meningen högt och låt klassen peka på märket.",
+      "stuck": "Läs meningen för barnet. Fråga: ”Är det något man ska se upp för, något man inte får göra, eller något som gäller just här?” Stryk först det märke som säkert inte passar."
      }
     }
    ]
@@ -41173,7 +41029,7 @@
      "point": "K:recycling",
      "type": "K-366",
      "title": "Källsortering: vilken tunna?",
-     "instruction": "Allt är tomt eller slut. Ringa in rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor.",
+     "instruction": "Allt på bilden ska slängas. Förpackningarna är tomma. Ringa in rätt tunna. Tunnorna kan se annorlunda ut där ni bor.",
      "core": "kallsortering-k366",
      "script": {
       "say": "”Sakerna på bladet är tomma eller slut. I vilken tunna ska de ligga? Ringa in rätt tunna i varje ruta.”",
@@ -41195,6 +41051,86 @@
       "say": "”Börja vid den orangea pricken. Dra streck från prick till prick i talens ordning. Vad blir det för bild?”",
       "first": "Räkna högt tillsammans från 1 till 20. Låt alla sätta pennan på den orangea pricken och dra de första strecken i kör.",
       "stuck": "Barnet räknar högt och letar efter nästa tal innan det drar strecket. Hjälp till med ”Vad kommer efter …?”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "so1-vecka-33",
+   "slug": "vikarielektion-so-ak-1-vecka-33",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikarielektion i SO, åk 1: vecka 33",
+   "metaTitle": "Vikarielektion SO åk 1, vecka 33: repetition",
+   "metaDescription": "Vikarielektion i SO för åk 1, vecka 33 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:our-town-places",
+     "type": "G1-959",
+     "title": "Platser på vår ort och vad man gör där",
+     "instruction": "Läs skyltarna. Vad gör man där? Dra streck.",
+     "core": "kartor-och-vaderstreck-g1959",
+     "hard": "kartor-och-vaderstreck-svar-g1959-11",
+     "easy": "kartor-och-vaderstreck-latt-g1959-6",
+     "script": {
+      "say": "”På bladet finns platser som många orter har. Läs skylten vid varje hus. Vad gör man där? Dra ett streck till rätt mening.”",
+      "first": "Fråga: ”Vilka platser finns på vår ort? Vad gör man där?” Skriv några av orden på tavlan. Läs meningarna på bladet högt och dra det första strecket tillsammans. Barnen väljer själva vilken plats de vill rita eller skriva om; ingen behöver berätta var den bor. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
+      "stuck": "Läs meningen för barnet och peka på två av husen. Fråga: ”Var gör man det här? Vad är det som avslöjar det?”"
+     }
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:festivals-religions",
+     "type": "G3-710",
+     "title": "Jul, id och chanukka",
+     "instruction": "Hör det till jul, id eller chanukka, eller finns det i alla tre? Kryssa.",
+     "core": "para-ihop-i-naturen-g3710",
+     "hard": "para-ihop-i-naturen-svar-g3710-3",
+     "easy": "para-ihop-i-naturen-latt-g3710-2",
+     "script": {
+      "say": "”Människor firar olika högtider. Jul är en kristen högtid, id en muslimsk och chanukka en judisk. Titta på varje rad och kryssa vilken högtid den hör till.”",
+      "first": "Fråga: ”Vad gör människor när de firar något viktigt?” Låt den som vill berätta. Fråga aldrig ett barn vilken religion det har. Läs raderna på bladet högt och gör den första ihop. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
+      "stuck": "Läs raden för barnet och pröva högtiderna en i taget. Ljus, mat och gäster finns i många högtider."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 15,
+     "point": "1:family-generations",
+     "type": "G1-386",
+     "title": "Släktträd: läs ledtrådarna",
+     "instruction": "Läs ledtrådarna och skriv varje namn i rätt namnruta i släktträdet.",
+     "core": "familj-och-slakt-g1386-2",
+     "hard": "familj-och-slakt-svar-g1386-13",
+     "easy": "familj-och-slakt-latt-g1386-8",
+     "script": {
+      "say": "”Några namn saknas i släktträdet. Läs ledtrådarna och skriv varje namn på rätt plats.”",
+      "first": "Läs den första ledtråden högt. Hitta namnet som redan står i trädet, sätt fingret där och gå vidare därifrån. Påminn: en kusin är barn till en farbror, morbror, faster eller moster. Familjen på bladet är påhittad.",
+      "stuck": "Barnet tar den ledtråd som är lättast först, till exempel mamma eller pappa. Stryk ledtråden när namnet är skrivet."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 5,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "title": "Vad har ändrats? Kryssa i orden",
+     "instruction": "Ringa in de 3 felen i den nedre bilden och kryssa sedan i orden för de saker som har ändrats.",
+     "core": "finn-fem-fel-g1414-9",
+     "spare": true,
+     "together": "Fråga: ”Vad är likadant i alla tre högtiderna på bladet?” Låt tre barn svara. (Till exempel ljus, god mat och att man träffar andra.) Avsluta med en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för i dag.",
+     "script": {
+      "say": "”Ringa in de tre felen i den nedre bilden. Kryssa sedan i orden för de saker som har ändrats.”",
+      "first": "Läs orden på bladet högt tillsammans. Visa hur man letar: en liten bit av den övre bilden, sedan samma bit av den nedre. Hitta det första felet tillsammans och leta upp dess ord.",
+      "stuck": "Barnet lägger ett papper över halva bilden och letar i en halva i taget. Räkna tillsammans hur många fel barnet har hittat och hur många som fattas."
      }
     }
    ]

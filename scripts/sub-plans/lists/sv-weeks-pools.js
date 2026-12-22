@@ -330,11 +330,11 @@ module.exports.K.social = {
 };
 module.exports[1].social = {
   morning: '1:map-key G1-379; K:feelings K-319; K:feelings K-331; K:class-rules K-712; K:long-ago-today K-716; K:transport-flying K-206; K:transport-flying K-210; K:wants-needs K-212;'
-    + 'K:community-helpers K-213',
+    + 'K:community-helpers K-213; 1:our-town-places G1-959; 1:where-in-the-classroom G1-852',
   social: '1:be-seen-in-the-dark G1-758; 1:map-key G1-379; 1:family-generations G1-385; 1:school-play-long-ago G1-658; K:me-and-a-friend K-750; K:feelings K-331;'
     + 'K:take-turns-share K-713; K:class-rules K-712; K:rights-of-every-child K-751; K:family K-370; K:long-ago-today K-716; K:transport-flying K-210; K:birds-eye-view K-377;'
     + 'K:wants-needs K-212; K:community-helpers K-213; K:community-helpers G2-687; K:right-of-public-access K-746; K:road-safety K-369; 3:inventions G3-736;'
-    + '3:festivals-religions G3-710 from11',
+    + '3:festivals-religions G3-710 from11; 1:goods-services-near-far G1-666',
   logic: '1:road-signs G1-384; 1:map-key G1-528; 1:map-key G1-529; 1:family-generations G1-386; K:feelings K-319; K:feelings K-332; K:feelings K-333; K:feelings K-334;'
     + 'K:feelings K-335; K:birds-eye-view K-377; K:road-safety K-374; 1:map-key G2-505; 3:inventions G3-736',
   writing: '1:map-key G1-529; 1:family-generations G1-385; K:family K-375',
@@ -381,12 +381,12 @@ module.exports[3].social = {
     + '2:ice-age-traces G2-755; 2:emergency-call G2-686 from15',
   logic: '3:inventions G3-736; 1:map-key G2-505; 2:cardinal-directions G2-369; 2:cardinal-directions G2-371; 2:family-relationships G2-362;'
     + '1:road-signs G1-384; 1:map-key G1-528; 1:map-key G1-529; 1:family-generations G1-386',
-  reading: '3:news-five-questions G3-241',
+  reading: '3:news-five-questions G3-241; 3:thor-gets-his-hammer-back G3-034; 3:creation-myths-norse-greek G3-033',
   writing: '3:continents-oceans G3-396; 2:continents G2-370; 1:map-key G1-529; 1:family-generations G1-385',
   drawing: '1:my-way-to-school-map G1-777; 2:drawing G2-390; 2:drawing G2-391; 1:how-to-draw G1-417; 1:how-to-draw G1-418; 1:how-to-draw G1-419; ',
   closing: '2:drawing G2-390; 2:drawing G2-391; 1:how-to-draw G1-417; 1:how-to-draw G1-418; 1:how-to-draw G1-419; '
     + '3:latin-square-sudoku G3-348; 3:two-attribute-sort~logic-cabinet G3-351; 3:two-attribute-sort G3-353; 2:logic-grid G2-319; 3:logic-grids G3-378; 2:find-differences G2-388; 2:find-differences G2-389; 1:picture-analogies G1-157; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-415; 1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422; 1:mazes G1-423; '
     + '1:map-key G1-528; 1:map-key G2-505; 2:family-relationships G2-362; 1:family-generations G1-386;'
     + '2:cardinal-directions G2-369; 1:be-seen-in-the-dark G1-758; 3:inventions G3-736; 1:picture-sudoku G1-158; '
-    + '1:mazes G1-424; 1:mazes G1-425',
+    + '1:mazes G1-424; 1:mazes G1-425; 1:find-the-differences G1-414; 2:road-signs G2-361; 2:road-signs G2-360',
 };

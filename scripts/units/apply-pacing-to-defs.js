@@ -52,6 +52,9 @@ for (const loc of Object.keys(WORD)) {
       if (t.includes('{W}')) continue;
       const fuer = loc === 'de' && /für (\S+) Wochen?\b/.exec(t);
       if (fuer && fuer[1].toLowerCase() === String(WORD.de[n] || '').toLowerCase()) continue;
+      // the Swedish preschool themes the same way: "för en vecka", "för två veckor", and "för veckan" (the one week of the theme) (2026-12-22)
+      const fo = loc === 'sv' && /för (veckan|(\S+) veck(?:a|or))\b/.exec(t);
+      if (fo && (fo[1] === 'veckan' ? n === 1 : fo[2] === WORD.sv[n])) continue;
       const p = PHRASE[loc].find((x) => x.re.test(t));
       if (!p && k !== 'metaDescription') continue; // a title may say 'Days of the Week': that is no length
       if (!p) { problems++; console.log('PROBLEM  ' + loc + ' ' + d.id + ' ' + k + ' names weeks in a way the script does not know: ' + t.slice(0, 120)); continue; }

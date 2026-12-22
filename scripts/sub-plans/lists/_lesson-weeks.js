@@ -33,7 +33,7 @@ function parsePool(grade, subject) {
     for (const raw of text.split(';').map((x) => x.trim()).filter(Boolean)) {
       const [point, type, ...rest] = raw.split(/\s+/);
       const e = { kind, point, type, order: out.length };
-      for (const r of rest) { if (r === 'once') e.once = true; else if (/^to\d+$/.test(r)) e.to = Number(r.slice(2)); else if (/^from\d+$/.test(r)) e.from = Number(r.slice(4)); else throw new Error(grade + ' ' + subject + ' ' + raw + ': unknown "' + r + '"'); }
+      for (const r of rest) { if (r === 'once') e.once = true; else if (/^to\d+$/.test(r)) e.to = Number(r.slice(2)); else if (/^from\d+$/.test(r)) e.from = Number(r.slice(4)); else if (r.startsWith('pg:')) e.pin = r.slice(3); else throw new Error(grade + ' ' + subject + ' ' + raw + ': unknown "' + r + '"'); }
       out.push(e);
     }
   }
@@ -62,15 +62,17 @@ const planOf = (grade, subject) => unitsFile.plans.find((p) => p.id === 'plan-' 
 const SKIP_IN = (() => { const f = path.join(__dirname, '..', 'skip-pages-lessons.json'); const out = {}; if (!fs.existsSync(f)) return out; for (const [scope, list] of Object.entries(readJson(f)[loc] || {})) out[scope] = new Set(list.map((x) => x.slug)); return out; })();
 let SCOPE = '';
 const free = (used) => (y) => !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
-function takePages(used, type, level) {
+// (fr-units-1, 2026-12-22) pin: the block hands out only pages whose address ends like this (pool: pg:-chou$ = the page of one sound)
+const pinned = (pin) => { const re = pin ? new RegExp(pin) : null; return (y) => !re || re.test(y.slug); };
+function takePages(used, type, level, pin) {
   const pg = pages.get(type);
-  const pick = (r) => { const x = pg[r].find(free(used)); if (x) used.add(x.slug); return x ? x.slug : null; };
+  const pick = (r) => { const x = pg[r].filter(pinned(pin)).find(free(used)); if (x) used.add(x.slug); return x ? x.slug : null; };
   const up = level === 'hard';
   const core = pick(up ? 'hard' : 'core');
   if (!core) return null;
   return { core, hard: up ? null : pick('hard'), easy: pick(up ? 'core' : 'easy') };
 }
-const hasPage = (used, type) => { const pg = pages.get(type); return !!pg && pg.core.some(free(used)); };
+const hasPage = (used, type, pin) => { const pg = pages.get(type); return !!pg && pg.core.filter(pinned(pin)).some(free(used)); };
 
 const out = [], plan = [], report = {};
 const TYPES_TAKEN = new Set(), POINTS_TAKEN = new Set(), REUSE = Number((process.argv.find((a) => a.startsWith('--reuse=')) || '=40').split('=')[1]);
@@ -84,7 +86,7 @@ for (const [what, grade, subject] of ORDER) {
   if (what === 'fixed') {
     for (const d of file.packs.filter((x) => x.position !== 'week' && String(x.grade) === grade && x.subject === subject)) {
       for (const b of d.blocks) {
-        const pg = takePages(used, b.type, b.level);
+        const pg = takePages(used, b.type, b.level, b.pin);
         if (!pg) { problems.push(d.id + ' ' + b.key + ': no page of ' + b.type + ' is left'); continue; }
         kindTypeUses.set(b.key + ' ' + b.type, (kindTypeUses.get(b.key + ' ' + b.type) || 0) + 1);
         TYPES_TAKEN.add(b.type); POINTS_TAKEN.add(b.point);
@@ -94,7 +96,8 @@ for (const [what, grade, subject] of ORDER) {
     }
     continue;
   }
-  const N = planOf(grade, subject).weeks;
+  // (2026-12-22) cfg.schoolWeeks: a lesson has no week beyond the school year of the country, also where the plan of the year is longer
+  const N = Math.min(planOf(grade, subject).weeks, cfg.schoolWeeks || 99);
   // a group nobody has filled yet is left out and named, so a team can work school year by school year (its pages come from the
   // same store as the other subjects of that school year: fill the groups in the order of ORDER)
   if (!POOLS[grade] || !POOLS[grade][subject]) { console.log('note  ' + grade + ' ' + subject + ': the plan exists and has no pool in lists/' + loc + '-weeks-pools.js, skipped'); continue; }
@@ -107,7 +110,7 @@ for (const [what, grade, subject] of ORDER) {
     if (!p.types.includes(e.type)) problems.push(grade + ' ' + subject + ' pool: ' + e.type + ' is no type of ' + e.point);
     if (EXCLUDED[e.type]) problems.push(grade + ' ' + subject + ' pool: ' + e.type + ' is on the list of types left out (' + EXCLUDED[e.type] + ')');
     if (!pages.get(e.type) || !strings[e.type]) problems.push(grade + ' ' + subject + ' pool: ' + e.type + ' has no published page or no strings');
-    else if (/\{[A-Za-z_]+\}/.test(strings[e.type].printTitle || strings[e.type].title)) problems.push(grade + ' ' + subject + ' pool: the title of ' + e.type + ' carries a placeholder');
+    else if (!e.pin && /\{[A-Za-z_]+\}/.test(strings[e.type].printTitle || strings[e.type].title)) problems.push(grade + ' ' + subject + ' pool: the title of ' + e.type + ' carries a placeholder');
     if (!FAMILY[e.type]) problems.push(grade + ' ' + subject + ' pool: no family known for ' + e.type + ' (scripts/sub-plans/type-families.js)');
   }
   if (problems.length > had) continue;
@@ -136,7 +139,7 @@ for (const [what, grade, subject] of ORDER) {
         const clash = familyClash(e.type, todayTypes);
         if (typeof clash === 'string') { problems.push(grade + ' pool: ' + clash); continue; }
         if (clash) continue;
-        if (!hasPage(used, e.type)) { R.ranOut.add(e.type); continue; }
+        if (!hasPage(used, e.type, e.pin)) { R.ranOut.add(e.type); continue; }
         const gap = lastUse.has(e.point) ? w - lastUse.get(e.point) : 99;
         const taughtIn = (weeksOf.get(e.point) || {}).grade || points.get(e.point).grade;
         const fresh = w - f <= 3 && taughtIn === grade && f > 1;
@@ -151,11 +154,11 @@ for (const [what, grade, subject] of ORDER) {
       }
       const e = best.e;
       if (main && best.fresh) R.fresh++;
-      const pg = takePages(used, e.type);
+      const pg = takePages(used, e.type, null, e.pin);
       today.add(e.point); todayTypes.push(e.type); todayKinds.add(e.kind); lastUse.set(e.point, w); entryUses.set(e, (entryUses.get(e) || 0) + 1);
       kindTypeUses.set(e.kind + ' ' + e.type, (kindTypeUses.get(e.kind + ' ' + e.type) || 0) + 1);
       const printed = PAGE_TITLES[pg.core];
-      blocks.push({ key: e.kind, minutes, point: e.point, type: e.type, ...(printed ? { title: printed } : {}) });
+      blocks.push({ key: e.kind, minutes, point: e.point, type: e.type, ...(e.pin ? { pin: e.pin } : {}), ...(printed ? { title: printed } : {}) });
       plan.push({ grade, subject, id, week: w, key: e.kind, minutes, point: e.point, type: e.type, ...pg });
       R.points.add(e.point); R.types.add(e.type); TYPES_TAKEN.add(e.type); POINTS_TAKEN.add(e.point);
     }

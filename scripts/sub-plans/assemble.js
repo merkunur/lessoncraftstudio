@@ -145,7 +145,9 @@ function assemble(loc, opt = {}) {
       if (!pg || !pg.core.length || !s || !s.title || !s.instruction) { bad(bw + ': type ' + b.type + ' has no published core page, title or instruction in this language'); continue; }
       // (a block may carry the title printed on its own page: the drawing pages name their picture, 2026-12-22)
       if (!b.title && /\{[A-Za-z_]+\}/.test(s.printTitle || s.title)) { bad(bw + ': the title of type ' + b.type + ' carries a placeholder (' + (s.printTitle || s.title) + ')'); continue; }
-      const pick = (r) => { const x = pg[r].find((y) => !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !skippedIn(loc, String(d.grade), d.subject, y.slug)); if (x) used.add(x.slug); return x ? x.slug : null; };
+      // (fr-units-1) pin: the block's page is one of a sound or a word taught by then (lists/<loc>-weeks-pools.js pg:)
+      const pin = b.pin ? new RegExp(b.pin) : null;
+      const pick = (r) => { const x = pg[r].find((y) => (!pin || pin.test(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !skippedIn(loc, String(d.grade), d.subject, y.slug)); if (x) used.add(x.slug); return x ? x.slug : null; };
       const core = pick(up ? 'hard' : 'core');
       if (!core) { bad(bw + ': every published page of type ' + b.type + ' is already in another pack of this grade'); continue; }
       // byPage: what is true of ONE page of the type (the picture words of a sound task, Part 5.4), over the type's script

@@ -25,7 +25,7 @@
     "taught": 20,
     "near": 0,
     "open": 0,
-    "lessons": 165,
+    "lessons": 172,
     "parts": 6,
     "partsTaught": 6
    },
@@ -714,6 +714,17 @@
          ]
         },
         {
+         "unit": "magneter-och-enkla-mekanismer-ak-2",
+         "unitTitle": "Magneter och enkla mekanismer",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Dansprogrammet: upprepa och felsök"
+          }
+         ]
+        },
+        {
          "unit": "naromradet-och-yrken-so-ak-1",
          "unitTitle": "Närområdet och yrken",
          "unitGrade": "1",
@@ -975,6 +986,28 @@
          ]
         },
         {
+         "unit": "naromradet-och-yrken-so-ak-1",
+         "unitTitle": "Närområdet och yrken",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Till vänster och till höger: en karta över klassrummet"
+          }
+         ]
+        },
+        {
+         "unit": "varlden-och-manniskor-som-flyttar-so-ak-3",
+         "unitTitle": "Världen och människor som flyttar",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Skala: från modell till karta"
+          }
+         ]
+        },
+        {
          "unit": "vardagsmatematik-kroppar-delar-och-rorelse-forskoleklass",
          "unitTitle": "Vardagsmatematik: kroppar, delar och rörelse",
          "unitGrade": "K",
@@ -1077,6 +1110,50 @@
           {
            "n": 4,
            "title": "Mäta i halva centimeter och visa i diagram"
+          }
+         ]
+        },
+        {
+         "unit": "is-sno-och-vatten-no-ak-1",
+         "unitTitle": "Is, snö och vatten",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Vädret i dag och i veckan"
+          }
+         ]
+        },
+        {
+         "unit": "rymden-no-ak-3",
+         "unitTitle": "Rymden",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Midnattssol i Kiruna, korta dagar i Malmö"
+          }
+         ]
+        },
+        {
+         "unit": "ljus-skugga-och-himmel-ak-1",
+         "unitTitle": "Ljus, skugga och himmel",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hur lång är dagen?"
+          }
+         ]
+        },
+        {
+         "unit": "vi-konstruerar-broar-ak-3",
+         "unitTitle": "Vi konstruerar: broar, papper och bättre saker",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Papper blir starkt: vik, rulla, vecka"
           }
          ]
         }
@@ -1282,7 +1359,7 @@
     "taught": 22,
     "near": 0,
     "open": 0,
-    "lessons": 172,
+    "lessons": 183,
     "parts": 5,
     "partsTaught": 5
    },
@@ -1999,8 +2076,41 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 4,
+           "n": 8,
            "title": "Släktgåtor och släktforskning"
+          }
+         ]
+        },
+        {
+         "unit": "bronsaldern-jarnaldern-och-vikingarna-ak-3",
+         "unitTitle": "Bronsåldern, järnåldern och vikingarna",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Ikaros flyger för nära solen"
+          }
+         ]
+        },
+        {
+         "unit": "lek-vattenvana-och-karta-ak-2",
+         "unitTitle": "Lek, vattenvana och karta",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lekbanken: beskriv en rastlek så att andra kan leka den"
+          }
+         ]
+        },
+        {
+         "unit": "livsfragor-och-religion-ak-3",
+         "unitTitle": "Livsfrågor och berättelser",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Den barmhärtige samariern"
           }
          ]
         }
@@ -2097,6 +2207,50 @@
           {
            "n": 5,
            "title": "Hålla presentationen: röst, blick och kroppsspråk"
+          }
+         ]
+        },
+        {
+         "unit": "lek-vattenvana-och-karta-ak-2",
+         "unitTitle": "Lek, vattenvana och karta",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Så kändes det: samtal om fem aktiviteter"
+          }
+         ]
+        },
+        {
+         "unit": "kanslor-kropp-och-skarm-ak-1",
+         "unitTitle": "Känslor, min kropp och skärmen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Kompissamtal: vad är en riktig kompis?"
+          }
+         ]
+        },
+        {
+         "unit": "vanner-kanslor-och-natet-ak-2",
+         "unitTitle": "Vänner, känslor och nätet",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Jag-budskap: säg vad du behöver"
+          }
+         ]
+        },
+        {
+         "unit": "livsfragor-och-religion-ak-3",
+         "unitTitle": "Livsfrågor och berättelser",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Dilemma: vad skulle du göra?"
           }
          ]
         }
@@ -2334,6 +2488,25 @@
            "title": "Göra en affisch med ord och bild"
           }
          ]
+        },
+        {
+         "unit": "bronsaldern-jarnaldern-och-vikingarna-ak-3",
+         "unitTitle": "Bronsåldern, järnåldern och vikingarna",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Så skapades världen: nordisk och grekisk myt"
+          },
+          {
+           "n": 5,
+           "title": "När Tor blev av med sin hammare"
+          },
+          {
+           "n": 7,
+           "title": "Ikaros flyger för nära solen"
+          }
+         ]
         }
        ]
       },
@@ -2468,6 +2641,17 @@
            "title": "Tänk på mottagaren när du skriver på nätet"
           }
          ]
+        },
+        {
+         "unit": "livsfragor-och-religion-ak-3",
+         "unitTitle": "Livsfrågor och berättelser",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Starka känslor: sätt ord och lugna ner"
+          }
+         ]
         }
        ]
       },
@@ -2497,6 +2681,17 @@
           {
            "n": 4,
            "title": "Vem har skrivit texten och varför?"
+          }
+         ]
+        },
+        {
+         "unit": "pengar-och-arbete-so-ak-2",
+         "unitTitle": "Pengar och arbete",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Reklamdetektiven"
           }
          ]
         }
@@ -2529,7 +2724,7 @@
     "taught": 13,
     "near": 0,
     "open": 0,
-    "lessons": 58,
+    "lessons": 116,
     "parts": 5,
     "partsTaught": 5
    },
@@ -2565,23 +2760,35 @@
          "lessons": [
           {
            "n": 1,
-           "title": "Årstiderna växlar"
+           "title": "Vår ruta i naturen: samma plats fyra gånger"
           },
           {
            "n": 2,
-           "title": "Trädets delar: lövträd och barrträd"
+           "title": "Årstiderna växlar"
           },
           {
            "n": 3,
-           "title": "Vilket träd är det? Löv, frukter och kottar"
+           "title": "Trädets delar: lövträd och barrträd"
           },
           {
            "n": 4,
-           "title": "Svampar i skogen: titta men smaka inte"
+           "title": "Gran, tall och en"
           },
           {
            "n": 5,
+           "title": "Vilket träd är det? Löv, frukter och kottar"
+          },
+          {
+           "n": 6,
+           "title": "Svampar i skogen: titta men smaka inte"
+          },
+          {
+           "n": 7,
            "title": "Djuren gör sig redo för vintern"
+          },
+          {
+           "n": 8,
+           "title": "Flyttfåglar och stannfåglar"
           }
          ]
         },
@@ -2591,8 +2798,12 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 3,
+           "n": 4,
            "title": "Spår i snön: vem har gått här?"
+          },
+          {
+           "n": 5,
+           "title": "Fåglar vid fågelbordet"
           }
          ]
         },
@@ -2610,11 +2821,19 @@
            "title": "Växtens delar"
           },
           {
-           "n": 3,
+           "n": 4,
            "title": "Vi sår och följer fröet"
           },
           {
-           "n": 4,
+           "n": 5,
+           "title": "Från romklump till groda"
+          },
+          {
+           "n": 6,
+           "title": "Från ägg till höna"
+          },
+          {
+           "n": 7,
            "title": "Djurungar på våren"
           }
          ]
@@ -2638,11 +2857,23 @@
           },
           {
            "n": 4,
-           "title": "Vem äter vem? Näringskedjor i skogen"
+           "title": "Anpassad till sin plats: fötter, päls och näbb"
           },
           {
            "n": 5,
+           "title": "Skogens bär: blåbär, lingon, hjortron och de vi låter vara"
+          },
+          {
+           "n": 6,
+           "title": "Vem äter vem? Näringskedjor i skogen"
+          },
+          {
+           "n": 7,
            "title": "Fältstudie i skogen"
+          },
+          {
+           "n": 8,
+           "title": "Vem har varit här? Gnagda kottar och andra spår"
           }
          ]
         },
@@ -2652,20 +2883,39 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 1,
+           "n": 3,
            "title": "Fjärilens livscykel"
           },
           {
-           "n": 2,
+           "n": 4,
            "title": "Smådjur i gräset: håv och lupp"
           },
           {
-           "n": 3,
+           "n": 5,
+           "title": "Ängens blommor"
+          },
+          {
+           "n": 6,
            "title": "Blommor och bin: pollinering"
           },
           {
-           "n": 4,
+           "n": 7,
            "title": "Frön på resa"
+          },
+          {
+           "n": 8,
+           "title": "Vad förmultnar? Vi gräver ner och gräver upp"
+          }
+         ]
+        },
+        {
+         "unit": "rymden-no-ak-3",
+         "unitTitle": "Rymden",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Midnattssol i Kiruna, korta dagar i Malmö"
           }
          ]
         },
@@ -2680,19 +2930,84 @@
           },
           {
            "n": 3,
-           "title": "Livet vid havet"
+           "title": "Gädda, groda, trollslända: andas under vattnet"
           },
           {
            "n": 4,
-           "title": "Grodan och fjärilen: två livscykler"
+           "title": "Livet vid havet"
           },
           {
            "n": 5,
-           "title": "Blommans delar"
+           "title": "Grodan och fjärilen: två livscykler"
           },
           {
            "n": 6,
+           "title": "Blommans delar"
+          },
+          {
+           "n": 7,
+           "title": "Carl von Linné gav växter och djur namn"
+          },
+          {
+           "n": 8,
            "title": "Håvning vid stranden: en fältstudie"
+          }
+         ]
+        },
+        {
+         "unit": "ljus-skugga-och-himmel-ak-1",
+         "unitTitle": "Ljus, skugga och himmel",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hur lång är dagen?"
+          }
+         ]
+        },
+        {
+         "unit": "husdjur-och-djur-pa-garden-ak-1",
+         "unitTitle": "Husdjur och djur på gården",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Tupp, höna och kyckling: djurfamiljer på gården"
+          },
+          {
+           "n": 5,
+           "title": "Hur tar djuren hand om sina ungar?"
+          }
+         ]
+        },
+        {
+         "unit": "djur-i-sverige-ak-3",
+         "unitTitle": "Djur i Sverige: jaga, gömma sig, överleva",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "De fem stora: björn, varg, lodjur, järv och kungsörn"
+          },
+          {
+           "n": 2,
+           "title": "Näringsväven i skogen"
+          },
+          {
+           "n": 3,
+           "title": "Kamouflage: gömma sig och överleva"
+          },
+          {
+           "n": 4,
+           "title": "Flytta, sova, vara vaken: tre sätt att klara vintern"
+          },
+          {
+           "n": 5,
+           "title": "Havsörnen och uttern kom tillbaka"
+          },
+          {
+           "n": 6,
+           "title": "Varg och hund: släkt men olika"
           }
          ]
         }
@@ -2723,14 +3038,26 @@
           },
           {
            "n": 3,
-           "title": "Sinnesstationer: lukta, smaka, känna och lyssna"
+           "title": "Ute med sinnena: jag hör, jag ser, jag känner"
           },
           {
            "n": 4,
-           "title": "Rena händer och friska tänder"
+           "title": "Sinnesstationer: lukta, smaka, känna och lyssna"
           },
           {
            "n": 5,
+           "title": "Rena händer och friska tänder"
+          },
+          {
+           "n": 6,
+           "title": "Min vecka med goda vanor"
+          },
+          {
+           "n": 7,
+           "title": "Vi sorterar maten i grupper"
+          },
+          {
+           "n": 8,
            "title": "Tallriksmodellen, sömn och rörelse"
           }
          ]
@@ -2750,10 +3077,26 @@
           },
           {
            "n": 3,
-           "title": "Ljudstationer: så låter det"
+           "title": "Ljuset studsar i spegeln"
           },
           {
            "n": 4,
+           "title": "Ljudstationer: så låter det"
+          },
+          {
+           "n": 5,
+           "title": "Burktelefonen: hör du mig?"
+          },
+          {
+           "n": 6,
+           "title": "Tysta och starka ljud"
+          },
+          {
+           "n": 7,
+           "title": "Ljud av luft: blåsa, vissla, tuta"
+          },
+          {
+           "n": 8,
            "title": "Ögat och örat: så ser och hör vi"
           }
          ]
@@ -2773,11 +3116,57 @@
           },
           {
            "n": 3,
-           "title": "Från mun till mage: maten i kroppen"
+           "title": "Lungorna: vad händer när vi andas?"
           },
           {
            "n": 4,
+           "title": "Från mun till mage: maten i kroppen"
+          },
+          {
+           "n": 5,
+           "title": "Sömn, skärm och rörelse: ett dygn i färg"
+          },
+          {
+           "n": 6,
            "title": "Må bra: mat, sömn, rörelse och vänner"
+          }
+         ]
+        },
+        {
+         "unit": "ljus-skugga-och-himmel-ak-1",
+         "unitTitle": "Ljus, skugga och himmel",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Titthålet: kan man se i mörker?"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-och-halsan-ak-2",
+         "unitTitle": "Kroppen inuti och hur vi mår",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hjärna, hjärta, lungor och mage: var sitter de?"
+          },
+          {
+           "n": 2,
+           "title": "Bakterier, virus och vaccin"
+          },
+          {
+           "n": 4,
+           "title": "Därför sover vi: min sömn i en vecka"
+          },
+          {
+           "n": 5,
+           "title": "Må bra på tre sätt: kroppen, tankarna, kompisarna"
+          },
+          {
+           "n": 6,
+           "title": "Vad ger maten oss?"
           }
          ]
         }
@@ -2808,10 +3197,14 @@
           },
           {
            "n": 3,
-           "title": "Friktion: halt eller strävt?"
+           "title": "Dragkamp: när krafterna är lika stora"
           },
           {
            "n": 4,
+           "title": "Friktion: halt eller strävt?"
+          },
+          {
+           "n": 6,
            "title": "Rampen: vad rullar längst?"
           }
          ]
@@ -2826,16 +3219,43 @@
            "title": "Jorden snurrar: dag och natt"
           },
           {
-           "n": 2,
+           "n": 3,
            "title": "Månens faser"
           },
           {
-           "n": 3,
+           "n": 4,
+           "title": "Vad går runt vad? Modell av solen, jorden och månen"
+          },
+          {
+           "n": 5,
            "title": "Planeterna i solsystemet"
           },
           {
-           "n": 4,
+           "n": 6,
            "title": "Människan i rymden"
+          }
+         ]
+        },
+        {
+         "unit": "ljus-skugga-och-himmel-ak-1",
+         "unitTitle": "Ljus, skugga och himmel",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Himlen på dagen och på natten"
+          },
+          {
+           "n": 4,
+           "title": "Min dagbok om månen"
+          },
+          {
+           "n": 5,
+           "title": "Solen, jorden och månen"
+          },
+          {
+           "n": 6,
+           "title": "Månen växer och avtar"
           }
          ]
         }
@@ -2865,8 +3285,12 @@
            "title": "Var smälter isbiten fortast?"
           },
           {
-           "n": 4,
+           "n": 6,
            "title": "Flyter eller sjunker?"
+          },
+          {
+           "n": 7,
+           "title": "Vi bygger en flotte"
           }
          ]
         },
@@ -2877,7 +3301,15 @@
          "lessons": [
           {
            "n": 2,
+           "title": "Samma form, samma färg: vi sorterar efter egenskap"
+          },
+          {
+           "n": 3,
            "title": "Vad är saken gjord av? Material och sortering"
+          },
+          {
+           "n": 4,
+           "title": "Panta! Burkens och flaskans resa"
           }
          ]
         },
@@ -2896,14 +3328,18 @@
           },
           {
            "n": 3,
-           "title": "Vart tar vattnet vägen? Avdunstning"
+           "title": "Smälta och stelna igen"
           },
           {
            "n": 4,
+           "title": "Vart tar vattnet vägen? Avdunstning"
+          },
+          {
+           "n": 6,
            "title": "Rent vatten: vi filtrerar"
           },
           {
-           "n": 5,
+           "n": 7,
            "title": "Vad löser sig i vatten?"
           }
          ]
@@ -2924,6 +3360,17 @@
          ]
         },
         {
+         "unit": "programmering-och-teknik-ak-3",
+         "unitTitle": "Programmering och teknik",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "En sluten krets: när lyser lampan?"
+          }
+         ]
+        },
+        {
          "unit": "sjon-och-havet-no-ak-3",
          "unitTitle": "Sjön och havet",
          "unitGrade": "3",
@@ -2931,6 +3378,48 @@
           {
            "n": 1,
            "title": "Vattnets kretslopp"
+          }
+         ]
+        },
+        {
+         "unit": "material-och-konstruktion-ak-2",
+         "unitTitle": "Material och konstruktion",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vi beskriver material"
+          },
+          {
+           "n": 2,
+           "title": "Vilket tyg håller dig torr?"
+          },
+          {
+           "n": 6,
+           "title": "Lerbåten: formen avgör"
+          }
+         ]
+        },
+        {
+         "unit": "amnen-och-blandningar-ak-3",
+         "unitTitle": "Ämnen och blandningar",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Fast, flytande eller gas?"
+          },
+          {
+           "n": 2,
+           "title": "Bubblor eller lager? Vi blandar fyra ämnen"
+          },
+          {
+           "n": 3,
+           "title": "Dela upp blandningen: gem, sand och salt"
+          },
+          {
+           "n": 4,
+           "title": "Min labbrapport: fråga, gissa, pröva, berätta"
           }
          ]
         }
@@ -2952,7 +3441,11 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 3,
+           "n": 1,
+           "title": "Vår ruta i naturen: samma plats fyra gånger"
+          },
+          {
+           "n": 5,
            "title": "Vilket träd är det? Löv, frukter och kottar"
           }
          ]
@@ -2968,6 +3461,10 @@
           },
           {
            "n": 3,
+           "title": "Ute med sinnena: jag hör, jag ser, jag känner"
+          },
+          {
+           "n": 4,
            "title": "Sinnesstationer: lukta, smaka, känna och lyssna"
           }
          ]
@@ -2982,7 +3479,11 @@
            "title": "Var smälter isbiten fortast?"
           },
           {
-           "n": 4,
+           "n": 5,
+           "title": "Fåglar vid fågelbordet"
+          },
+          {
+           "n": 6,
            "title": "Flyter eller sjunker?"
           }
          ]
@@ -2993,8 +3494,16 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 3,
+           "n": 4,
            "title": "Vi sår och följer fröet"
+          },
+          {
+           "n": 5,
+           "title": "Från romklump till groda"
+          },
+          {
+           "n": 6,
+           "title": "Från ägg till höna"
           }
          ]
         },
@@ -3004,8 +3513,12 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 5,
+           "n": 7,
            "title": "Fältstudie i skogen"
+          },
+          {
+           "n": 8,
+           "title": "Vem har varit här? Gnagda kottar och andra spår"
           }
          ]
         },
@@ -3020,10 +3533,14 @@
           },
           {
            "n": 3,
-           "title": "Vart tar vattnet vägen? Avdunstning"
+           "title": "Smälta och stelna igen"
           },
           {
            "n": 4,
+           "title": "Vart tar vattnet vägen? Avdunstning"
+          },
+          {
+           "n": 6,
            "title": "Rent vatten: vi filtrerar"
           }
          ]
@@ -3035,7 +3552,19 @@
          "lessons": [
           {
            "n": 3,
+           "title": "Ljuset studsar i spegeln"
+          },
+          {
+           "n": 4,
            "title": "Ljudstationer: så låter det"
+          },
+          {
+           "n": 5,
+           "title": "Burktelefonen: hör du mig?"
+          },
+          {
+           "n": 7,
+           "title": "Ljud av luft: blåsa, vissla, tuta"
           }
          ]
         },
@@ -3056,8 +3585,16 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 2,
+           "n": 1,
+           "title": "Krasseförsöket: behöver växter ljus och vatten?"
+          },
+          {
+           "n": 4,
            "title": "Smådjur i gräset: håv och lupp"
+          },
+          {
+           "n": 8,
+           "title": "Vad förmultnar? Vi gräver ner och gräver upp"
           }
          ]
         },
@@ -3069,6 +3606,10 @@
           {
            "n": 2,
            "title": "Hjärtat och lungorna: vi känner pulsen"
+          },
+          {
+           "n": 3,
+           "title": "Lungorna: vad händer när vi andas?"
           }
          ]
         },
@@ -3086,7 +3627,11 @@
            "title": "Balans och tyngdpunkt"
           },
           {
-           "n": 4,
+           "n": 5,
+           "title": "Gungan: hur ofta svänger den?"
+          },
+          {
+           "n": 6,
            "title": "Rampen: vad rullar längst?"
           }
          ]
@@ -3097,8 +3642,19 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 4,
+           "n": 6,
            "title": "Människan i rymden"
+          }
+         ]
+        },
+        {
+         "unit": "programmering-och-teknik-ak-3",
+         "unitTitle": "Programmering och teknik",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "En sluten krets: när lyser lampan?"
           }
          ]
         },
@@ -3108,8 +3664,79 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 6,
+           "n": 7,
+           "title": "Carl von Linné gav växter och djur namn"
+          },
+          {
+           "n": 8,
            "title": "Håvning vid stranden: en fältstudie"
+          }
+         ]
+        },
+        {
+         "unit": "ljus-skugga-och-himmel-ak-1",
+         "unitTitle": "Ljus, skugga och himmel",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Titthålet: kan man se i mörker?"
+          },
+          {
+           "n": 4,
+           "title": "Min dagbok om månen"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-och-halsan-ak-2",
+         "unitTitle": "Kroppen inuti och hur vi mår",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Därför sover vi: min sömn i en vecka"
+          }
+         ]
+        },
+        {
+         "unit": "material-och-konstruktion-ak-2",
+         "unitTitle": "Material och konstruktion",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vilket tyg håller dig torr?"
+          }
+         ]
+        },
+        {
+         "unit": "djur-i-sverige-ak-3",
+         "unitTitle": "Djur i Sverige: jaga, gömma sig, överleva",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Kamouflage: gömma sig och överleva"
+          }
+         ]
+        },
+        {
+         "unit": "amnen-och-blandningar-ak-3",
+         "unitTitle": "Ämnen och blandningar",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Bubblor eller lager? Vi blandar fyra ämnen"
+          },
+          {
+           "n": 3,
+           "title": "Dela upp blandningen: gem, sand och salt"
+          },
+          {
+           "n": 4,
+           "title": "Min labbrapport: fråga, gissa, pröva, berätta"
           }
          ]
         }
@@ -3142,7 +3769,7 @@
     "taught": 25,
     "near": 0,
     "open": 0,
-    "lessons": 80,
+    "lessons": 154,
     "parts": 4,
     "partsTaught": 4
    },
@@ -3200,11 +3827,19 @@
            "title": "Våra klassregler"
           },
           {
-           "n": 4,
-           "title": "Bli sams igen"
+           "n": 3,
+           "title": "Regler hemma, i skolan och i badhuset"
           },
           {
            "n": 5,
+           "title": "Bli sams igen"
+          },
+          {
+           "n": 6,
+           "title": "Lek, retas eller mobbning?"
+          },
+          {
+           "n": 7,
            "title": "Min kropp är min"
           }
          ]
@@ -3215,7 +3850,7 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 1,
+           "n": 2,
            "title": "Våra familjers högtider"
           }
          ]
@@ -3231,14 +3866,18 @@
           },
           {
            "n": 2,
-           "title": "Trafikmärken på vägen"
+           "title": "Här är det säkert att gå över"
           },
           {
            "n": 3,
-           "title": "Min skolväg: en karta i huvudet"
+           "title": "Trafikmärken på vägen"
           },
           {
            "n": 4,
+           "title": "Min skolväg: en karta i huvudet"
+          },
+          {
+           "n": 6,
            "title": "Reflexen: syns du i mörkret?"
           }
          ]
@@ -3263,6 +3902,10 @@
           {
            "n": 4,
            "title": "Barnen i Bullerbyn: livet förr"
+          },
+          {
+           "n": 5,
+           "title": "Hemma för hundra år sedan"
           }
          ]
         },
@@ -3273,11 +3916,30 @@
          "lessons": [
           {
            "n": 2,
+           "title": "Min åsikt, din åsikt: vi skriver en klassöverenskommelse"
+          },
+          {
+           "n": 3,
            "title": "Majoriteten bestämmer, och de andra då?"
           },
           {
-           "n": 4,
+           "n": 5,
            "title": "Alla människors lika värde"
+          },
+          {
+           "n": 6,
+           "title": "Lagar som gäller alla"
+          }
+         ]
+        },
+        {
+         "unit": "religionernas-berattelser-och-hogtider-ak-2",
+         "unitTitle": "Religionernas berättelser och högtider",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Den gyllene regeln"
           }
          ]
         },
@@ -3287,7 +3949,11 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 4,
+           "n": 5,
+           "title": "Skolan för hundra år sedan"
+          },
+          {
+           "n": 8,
            "title": "Släktgåtor och släktforskning"
           }
          ]
@@ -3309,7 +3975,7 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 5,
+           "n": 8,
            "title": "Samiska berättelser och samisk religion"
           }
          ]
@@ -3321,10 +3987,22 @@
          "lessons": [
           {
            "n": 4,
-           "title": "Trygg på nätet"
+           "title": "Cykla: skyltar och regler"
           },
           {
            "n": 5,
+           "title": "Döda vinkeln: tänk före i trafiken"
+          },
+          {
+           "n": 6,
+           "title": "Mobbning och nätmobbning: vad gör vi?"
+          },
+          {
+           "n": 7,
+           "title": "Trygg på nätet"
+          },
+          {
+           "n": 8,
            "title": "Kan man lita på det?"
           }
          ]
@@ -3335,8 +4013,12 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 2,
+           "n": 4,
            "title": "Människor flyttar"
+          },
+          {
+           "n": 5,
+           "title": "När svenskarna flyttade till Amerika"
           }
          ]
         },
@@ -3346,7 +4028,7 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 3,
+           "n": 6,
            "title": "Cykla säkert"
           }
          ]
@@ -3359,6 +4041,120 @@
           {
            "n": 1,
            "title": "Trafikljuset: bilarnas och gubbens"
+          }
+         ]
+        },
+        {
+         "unit": "vi-konstruerar-broar-ak-3",
+         "unitTitle": "Vi konstruerar: broar, papper och bättre saker",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Från tvättbräda till tvättmaskin"
+          }
+         ]
+        },
+        {
+         "unit": "kanslor-kropp-och-skarm-ak-1",
+         "unitTitle": "Känslor, min kropp och skärmen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Pirr i magen: bra stress och jobbig stress"
+          },
+          {
+           "n": 2,
+           "title": "Kompissamtal: vad är en riktig kompis?"
+          },
+          {
+           "n": 3,
+           "title": "Vem får? Alla får! Flickor och pojkar"
+          },
+          {
+           "n": 4,
+           "title": "Vi lär oss på olika sätt"
+          },
+          {
+           "n": 5,
+           "title": "Min kropp: orden för kroppens delar"
+          }
+         ]
+        },
+        {
+         "unit": "vanner-kanslor-och-natet-ak-2",
+         "unitTitle": "Vänner, känslor och nätet",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "En bra vän, och hur man lagar en vänskap"
+          },
+          {
+           "n": 2,
+           "title": "Jag-budskap: säg vad du behöver"
+          },
+          {
+           "n": 3,
+           "title": "Skvallra eller berätta?"
+          },
+          {
+           "n": 4,
+           "title": "Nätvett: vad svarar jag?"
+          },
+          {
+           "n": 5,
+           "title": "När någon har dött: sorg och minnen"
+          }
+         ]
+        },
+        {
+         "unit": "trafik-brand-och-hjalp-ak-2",
+         "unitTitle": "Trafik, brand och hjälp",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vägmärken: varning, förbud, påbud"
+          },
+          {
+           "n": 2,
+           "title": "Säker på skolbussen"
+          }
+         ]
+        },
+        {
+         "unit": "sa-styrs-sverige-ak-3",
+         "unitTitle": "Så styrs Sverige: demokrati och rättigheter",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Tycka och tala fritt, men inte vad som helst"
+          }
+         ]
+        },
+        {
+         "unit": "livsfragor-och-religion-ak-3",
+         "unitTitle": "Livsfrågor och berättelser",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Den barmhärtige samariern"
+          },
+          {
+           "n": 2,
+           "title": "Dilemma: vad skulle du göra?"
+          },
+          {
+           "n": 3,
+           "title": "Snygg som i reklamen?"
+          },
+          {
+           "n": 4,
+           "title": "Starka känslor: sätt ord och lugna ner"
           }
          ]
         }
@@ -3391,7 +4187,7 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 3,
+           "n": 5,
            "title": "Telefonen, lampan och cykeln förr och nu"
           }
          ]
@@ -3408,16 +4204,31 @@
          ]
         },
         {
+         "unit": "min-familj-forr-och-nu-so-ak-1",
+         "unitTitle": "Min familj förr och nu",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Hemma för hundra år sedan"
+          }
+         ]
+        },
+        {
          "unit": "naromradet-och-yrken-so-ak-1",
          "unitTitle": "Närområdet och yrken",
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 2,
+           "n": 3,
            "title": "Upptäcktsfärd i närområdet"
           },
           {
-           "n": 3,
+           "n": 4,
+           "title": "Platser på vår ort och vad man gör där"
+          },
+          {
+           "n": 5,
            "title": "Yrken i närområdet"
           }
          ]
@@ -3428,7 +4239,7 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 4,
+           "n": 7,
            "title": "Kyrkan på hemorten förr i tiden"
           }
          ]
@@ -3447,7 +4258,7 @@
            "title": "Gamla föremål berättar"
           },
           {
-           "n": 3,
+           "n": 4,
            "title": "Gamla bilder som källa"
           }
          ]
@@ -3458,7 +4269,7 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 3,
+           "n": 4,
            "title": "Arbete och lön"
           }
          ]
@@ -3477,8 +4288,12 @@
            "title": "Natur- och kulturlandskapet runt skolan"
           },
           {
-           "n": 3,
+           "n": 4,
            "title": "Spår av istiden"
+          },
+          {
+           "n": 5,
+           "title": "Landet som reser sig: båtringar mitt i skogen"
           }
          ]
         },
@@ -3488,7 +4303,7 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 2,
+           "n": 3,
            "title": "Istiden tar slut och Norden befolkas"
           }
          ]
@@ -3505,6 +4320,47 @@
           {
            "n": 2,
            "title": "Ring 112"
+          }
+         ]
+        },
+        {
+         "unit": "sverige-och-vara-platser-ak-1",
+         "unitTitle": "Sverige och våra platser",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Fjäll, sjö, skog och storm: ord för landskap och väder"
+          }
+         ]
+        },
+        {
+         "unit": "trafik-brand-och-hjalp-ak-2",
+         "unitTitle": "Trafik, brand och hjälp",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Vårdcentral, tandläkare eller skolsköterska?"
+          }
+         ]
+        },
+        {
+         "unit": "sa-styrs-sverige-ak-3",
+         "unitTitle": "Så styrs Sverige: demokrati och rättigheter",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Kommunen bestämmer: skolor, lekplatser och bibliotek"
+          },
+          {
+           "n": 5,
+           "title": "Skatt: vi delar på det vi behöver"
+          },
+          {
+           "n": 8,
+           "title": "Föreningar: vi gör det tillsammans"
           }
          ]
         }
@@ -3575,11 +4431,11 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 3,
+           "n": 4,
            "title": "Klassråd: vi röstar"
           },
           {
-           "n": 5,
+           "n": 7,
            "title": "Min kropp är min"
           }
          ]
@@ -3590,19 +4446,19 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 1,
+           "n": 2,
            "title": "Våra familjers högtider"
           },
           {
-           "n": 2,
+           "n": 3,
            "title": "Jul, id och chanukka"
           },
           {
-           "n": 3,
+           "n": 4,
            "title": "Advent, lucia och jul"
           },
           {
-           "n": 4,
+           "n": 5,
            "title": "Julen: berättelsen om Jesus födelse"
           }
          ]
@@ -3632,7 +4488,7 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 4,
+           "n": 8,
            "title": "Vi är rädda om närområdet"
           }
          ]
@@ -3648,14 +4504,18 @@
           },
           {
            "n": 2,
-           "title": "Majoriteten bestämmer, och de andra då?"
+           "title": "Min åsikt, din åsikt: vi skriver en klassöverenskommelse"
           },
           {
            "n": 3,
-           "title": "Barnkonventionen"
+           "title": "Majoriteten bestämmer, och de andra då?"
           },
           {
            "n": 4,
+           "title": "Barnkonventionen"
+          },
+          {
+           "n": 5,
            "title": "Alla människors lika värde"
           }
          ]
@@ -3666,11 +4526,19 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 3,
+           "n": 4,
            "title": "Sverige på kartan"
           },
           {
-           "n": 4,
+           "n": 5,
+           "title": "Nordens länder: huvudstad, språk och flagga"
+          },
+          {
+           "n": 6,
+           "title": "Landskapen och landskapsdjuren"
+          },
+          {
+           "n": 7,
            "title": "Jordgloben och världskartan"
           }
          ]
@@ -3686,10 +4554,18 @@
           },
           {
            "n": 2,
-           "title": "Islam: moskén, ramadan och id"
+           "title": "Abraham: en berättelse, tre religioner"
           },
           {
            "n": 3,
+           "title": "Islam: moskén, ramadan och id"
+          },
+          {
+           "n": 4,
+           "title": "Muhammad och Koranen"
+          },
+          {
+           "n": 5,
            "title": "Judendomen: synagogan, sabbaten och pesach"
           }
          ]
@@ -3705,15 +4581,23 @@
           },
           {
            "n": 2,
-           "title": "Vad kostar det?"
+           "title": "Veckopengen: räcker pengarna?"
           },
           {
            "n": 3,
-           "title": "Arbete och lön"
+           "title": "Vad kostar det?"
           },
           {
            "n": 4,
+           "title": "Arbete och lön"
+          },
+          {
+           "n": 5,
            "title": "Spara till något"
+          },
+          {
+           "n": 8,
+           "title": "Loppis i klassen"
           }
          ]
         },
@@ -3723,7 +4607,7 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 4,
+           "n": 6,
            "title": "Varifrån kommer maten?"
           }
          ]
@@ -3734,16 +4618,20 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 1,
+           "n": 2,
            "title": "De första människorna"
           },
           {
-           "n": 2,
+           "n": 3,
            "title": "Istiden tar slut och Norden befolkas"
           },
           {
-           "n": 3,
+           "n": 4,
            "title": "Från jägare till bönder"
+          },
+          {
+           "n": 5,
+           "title": "Dösar och gånggrifter: stora stenar som minns"
           }
          ]
         },
@@ -3766,10 +4654,22 @@
           },
           {
            "n": 4,
-           "title": "Nordisk och grekisk mytologi"
+           "title": "Så skapades världen: nordisk och grekisk myt"
           },
           {
            "n": 5,
+           "title": "När Tor blev av med sin hammare"
+          },
+          {
+           "n": 6,
+           "title": "Nordisk och grekisk mytologi"
+          },
+          {
+           "n": 7,
+           "title": "Ikaros flyger för nära solen"
+          },
+          {
+           "n": 8,
            "title": "Samiska berättelser och samisk religion"
           }
          ]
@@ -3784,15 +4684,19 @@
            "title": "Världsdelar och världshav"
           },
           {
-           "n": 2,
+           "n": 4,
            "title": "Människor flyttar"
           },
           {
-           "n": 3,
+           "n": 6,
+           "title": "Fjäll, skog, slätt och kust: Sveriges natur"
+          },
+          {
+           "n": 7,
            "title": "Var bor människorna?"
           },
           {
-           "n": 4,
+           "n": 8,
            "title": "Nyheter för barn"
           }
          ]
@@ -3808,15 +4712,129 @@
           },
           {
            "n": 2,
-           "title": "Maten vi äter och matsvinnet"
+           "title": "Cykel, buss, tåg eller bil: jämför resan"
           },
           {
            "n": 3,
-           "title": "Cykla säkert"
+           "title": "Maten vi äter och matsvinnet"
           },
           {
            "n": 4,
+           "title": "T-shirtens resa: vad kostar den jorden?"
+          },
+          {
+           "n": 5,
+           "title": "Närodlat eller långväga?"
+          },
+          {
+           "n": 6,
+           "title": "Cykla säkert"
+          },
+          {
+           "n": 7,
            "title": "Vi gör en miljöplan för klassen"
+          }
+         ]
+        },
+        {
+         "unit": "amnen-och-blandningar-ak-3",
+         "unitTitle": "Ämnen och blandningar",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Vad får inte hamna i avloppet?"
+          }
+         ]
+        },
+        {
+         "unit": "kanslor-kropp-och-skarm-ak-1",
+         "unitTitle": "Känslor, min kropp och skärmen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Vem får? Alla får! Flickor och pojkar"
+          }
+         ]
+        },
+        {
+         "unit": "varens-hogtider-ak-1",
+         "unitTitle": "Vårens högtider",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ramadan och id al-fitr"
+          },
+          {
+           "n": 2,
+           "title": "Påsk: berättelsen om Jesus och seder i Sverige"
+          },
+          {
+           "n": 3,
+           "title": "Mose och pesach"
+          }
+         ]
+        },
+        {
+         "unit": "sverige-och-vara-platser-ak-1",
+         "unitTitle": "Sverige och våra platser",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sverige på kartan: långt och smalt"
+          },
+          {
+           "n": 4,
+           "title": "Platser som betyder något för oss"
+          }
+         ]
+        },
+        {
+         "unit": "sa-styrs-sverige-ak-3",
+         "unitTitle": "Så styrs Sverige: demokrati och rättigheter",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Barnkonventionen är svensk lag"
+          },
+          {
+           "n": 2,
+           "title": "Varför har vi mänskliga rättigheter?"
+          },
+          {
+           "n": 3,
+           "title": "Riksdagen, regeringen och kungen"
+          },
+          {
+           "n": 4,
+           "title": "Kommunen bestämmer: skolor, lekplatser och bibliotek"
+          },
+          {
+           "n": 5,
+           "title": "Skatt: vi delar på det vi behöver"
+          },
+          {
+           "n": 6,
+           "title": "Tycka och tala fritt, men inte vad som helst"
+          },
+          {
+           "n": 7,
+           "title": "Sveriges fem nationella minoriteter"
+          }
+         ]
+        },
+        {
+         "unit": "livsfragor-och-religion-ak-3",
+         "unitTitle": "Livsfrågor och berättelser",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Den barmhärtige samariern"
           }
          ]
         }
@@ -3838,7 +4856,7 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 3,
+           "n": 5,
            "title": "Telefonen, lampan och cykeln förr och nu"
           }
          ]
@@ -3849,7 +4867,7 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 1,
+           "n": 2,
            "title": "Våra familjers högtider"
           }
          ]
@@ -3860,7 +4878,7 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 3,
+           "n": 4,
            "title": "Min skolväg: en karta i huvudet"
           }
          ]
@@ -3883,7 +4901,7 @@
            "title": "Fråga någon som är äldre"
           },
           {
-           "n": 5,
+           "n": 7,
            "title": "Min tidslinje"
           }
          ]
@@ -3899,6 +4917,10 @@
           },
           {
            "n": 2,
+           "title": "Till vänster och till höger: en karta över klassrummet"
+          },
+          {
+           "n": 3,
            "title": "Upptäcktsfärd i närområdet"
           }
          ]
@@ -3918,10 +4940,22 @@
           },
           {
            "n": 3,
-           "title": "Sverige på kartan"
+           "title": "Landskapet som modell i sandlådan"
           },
           {
            "n": 4,
+           "title": "Sverige på kartan"
+          },
+          {
+           "n": 5,
+           "title": "Nordens länder: huvudstad, språk och flagga"
+          },
+          {
+           "n": 6,
+           "title": "Landskapen och landskapsdjuren"
+          },
+          {
+           "n": 7,
            "title": "Jordgloben och världskartan"
           }
          ]
@@ -3937,11 +4971,30 @@
           },
           {
            "n": 3,
-           "title": "Gamla bilder som källa"
+           "title": "Dåtid, nutid och framtid"
           },
           {
            "n": 4,
+           "title": "Gamla bilder som källa"
+          },
+          {
+           "n": 7,
+           "title": "Vi gör en tidslinje: ett liv, år för år"
+          },
+          {
+           "n": 8,
            "title": "Släktgåtor och släktforskning"
+          }
+         ]
+        },
+        {
+         "unit": "allemansratten-och-landskapet-so-ak-2",
+         "unitTitle": "Allemansrätten och landskapet",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Min karta i huvudet"
           }
          ]
         },
@@ -3951,7 +5004,15 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 4,
+           "n": 1,
+           "title": "Källor: spår, ting och berättelser från förr"
+          },
+          {
+           "n": 6,
+           "title": "År, årtionde, århundrade"
+          },
+          {
+           "n": 7,
            "title": "Tidslinjen: hundratals och tusentals år"
           }
          ]
@@ -3973,7 +5034,7 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 5,
+           "n": 8,
            "title": "Kan man lita på det?"
           }
          ]
@@ -3984,8 +5045,68 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 4,
+           "n": 2,
+           "title": "Skala: från modell till karta"
+          },
+          {
+           "n": 6,
+           "title": "Fjäll, skog, slätt och kust: Sveriges natur"
+          },
+          {
+           "n": 8,
            "title": "Nyheter för barn"
+          }
+         ]
+        },
+        {
+         "unit": "lek-vattenvana-och-karta-ak-2",
+         "unitTitle": "Lek, vattenvana och karta",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Orientering: hitta vägen med karta"
+          }
+         ]
+        },
+        {
+         "unit": "friluftsliv-och-orientering-ak-3",
+         "unitTitle": "Friluftsliv och orientering",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kompassen och solen: var är norr?"
+          },
+          {
+           "n": 2,
+           "title": "Orientering på skolgården: passa kartan"
+          },
+          {
+           "n": 3,
+           "title": "Vilken karta hjälper mig?"
+          }
+         ]
+        },
+        {
+         "unit": "sverige-och-vara-platser-ak-1",
+         "unitTitle": "Sverige och våra platser",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sverige på kartan: långt och smalt"
+          }
+         ]
+        },
+        {
+         "unit": "livsfragor-och-religion-ak-3",
+         "unitTitle": "Livsfrågor och berättelser",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Vi undersöker en högtid och berättar"
           }
          ]
         }
@@ -4018,7 +5139,7 @@
     "taught": 9,
     "near": 0,
     "open": 0,
-    "lessons": 12,
+    "lessons": 29,
     "parts": 3,
     "partsTaught": 3
    },
@@ -4057,7 +5178,7 @@
            "title": "Saker runt oss: vad är de till för?"
           },
           {
-           "n": 3,
+           "n": 5,
            "title": "Telefonen, lampan och cykeln förr och nu"
           }
          ]
@@ -4072,8 +5193,19 @@
            "title": "Saker som styrs av program"
           },
           {
-           "n": 4,
+           "n": 6,
            "title": "Säker med el och på nätet"
+          }
+         ]
+        },
+        {
+         "unit": "min-familj-forr-och-nu-so-ak-1",
+         "unitTitle": "Min familj förr och nu",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Hemma för hundra år sedan"
           }
          ]
         },
@@ -4085,6 +5217,58 @@
           {
            "n": 2,
            "title": "Gamla föremål berättar"
+          },
+          {
+           "n": 6,
+           "title": "Teknik förr och nu: prata, resa, leka"
+          }
+         ]
+        },
+        {
+         "unit": "material-och-konstruktion-ak-2",
+         "unitTitle": "Material och konstruktion",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hammare, såg och kniv: så använder vi verktyg"
+          }
+         ]
+        },
+        {
+         "unit": "vi-konstruerar-broar-ak-3",
+         "unitTitle": "Vi konstruerar: broar, papper och bättre saker",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Från tvättbräda till tvättmaskin"
+          },
+          {
+           "n": 5,
+           "title": "En bättre skolväska"
+          }
+         ]
+        },
+        {
+         "unit": "kanslor-kropp-och-skarm-ak-1",
+         "unitTitle": "Känslor, min kropp och skärmen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Något konstigt på nätet: så får jag hjälp"
+          }
+         ]
+        },
+        {
+         "unit": "vanner-kanslor-och-natet-ak-2",
+         "unitTitle": "Vänner, känslor och nätet",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Nätvett: vad svarar jag?"
           }
          ]
         }
@@ -4106,11 +5290,15 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 2,
+           "n": 3,
            "title": "Vad är saken gjord av? Material och sortering"
           },
           {
-           "n": 4,
+           "n": 6,
+           "title": "Hur öppnas den? Gångjärn, lås och dragkedja"
+          },
+          {
+           "n": 7,
            "title": "Vi bygger ett torn som står"
           }
          ]
@@ -4126,6 +5314,10 @@
           },
           {
            "n": 4,
+           "title": "En bild som rör sig: hävarm och påsnit"
+          },
+          {
+           "n": 5,
            "title": "Vi bygger ett fordon som rullar"
           }
          ]
@@ -4142,6 +5334,48 @@
           {
            "n": 2,
            "title": "Saker som styrs av program"
+          },
+          {
+           "n": 3,
+           "title": "In, bearbeta, ut: pantautomaten"
+          }
+         ]
+        },
+        {
+         "unit": "material-och-konstruktion-ak-2",
+         "unitTitle": "Material och konstruktion",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vi beskriver material"
+          },
+          {
+           "n": 2,
+           "title": "Vilket tyg håller dig torr?"
+          },
+          {
+           "n": 3,
+           "title": "Hammare, såg och kniv: så använder vi verktyg"
+          },
+          {
+           "n": 4,
+           "title": "Limma, sy, spika, knyta: så sätter vi ihop material"
+          }
+         ]
+        },
+        {
+         "unit": "vi-konstruerar-broar-ak-3",
+         "unitTitle": "Vi konstruerar: broar, papper och bättre saker",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Papper blir starkt: vik, rulla, vecka"
+          },
+          {
+           "n": 3,
+           "title": "Ringklocka och ficklampa: så fungerar de"
           }
          ]
         }
@@ -4169,6 +5403,17 @@
          ]
         },
         {
+         "unit": "is-sno-och-vatten-no-ak-1",
+         "unitTitle": "Is, snö och vatten",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Vi bygger en flotte"
+          }
+         ]
+        },
+        {
          "unit": "teknik-i-vardagen-ak-1",
          "unitTitle": "Teknik i vardagen",
          "unitGrade": "1",
@@ -4178,7 +5423,7 @@
            "title": "Saker runt oss: vad är de till för?"
           },
           {
-           "n": 4,
+           "n": 7,
            "title": "Vi bygger ett torn som står"
           }
          ]
@@ -4190,6 +5435,10 @@
          "lessons": [
           {
            "n": 4,
+           "title": "En bild som rör sig: hävarm och påsnit"
+          },
+          {
+           "n": 5,
            "title": "Vi bygger ett fordon som rullar"
           }
          ]
@@ -4200,8 +5449,278 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 3,
+           "n": 4,
            "title": "Vi programmerar ett trafikljus"
+          }
+         ]
+        },
+        {
+         "unit": "vi-konstruerar-broar-ak-3",
+         "unitTitle": "Vi konstruerar: broar, papper och bättre saker",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Balkbro, bågbro, fackverksbro, hängbro"
+          },
+          {
+           "n": 5,
+           "title": "En bättre skolväska"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lgr22-idrott-13",
+   "slug": "centralt-innehall-idrott-och-halsa-ak-1-3",
+   "status": "live",
+   "mode": "parts",
+   "registry": "sv",
+   "framework": "lgr22-idrott",
+   "frameworkShort": "Lgr22",
+   "frameworkTitle": "Lgr22, kursplan i Idrott och hälsa",
+   "publisher": "Skolverket",
+   "year": "2022",
+   "officialDocument": "https://www.skolverket.se/undervisning/grundskolan/laroplan-och-kursplaner-for-grundskolan/laroplan-lgr22-for-grundskolan-samt-for-forskoleklassen-och-fritidshemmet",
+   "grade": "1-3",
+   "gradeLabel": "årskurs 1–3",
+   "subject": "health",
+   "title": "Centralt innehåll i idrott och hälsa åk 1–3: översikt med lektioner",
+   "metaTitle": "Centralt innehåll idrott och hälsa åk 1–3 (Lgr22) med lektioner",
+   "metaDescription": "Det centrala innehållet i idrott och hälsa för åk 1–3 enligt Lgr22: rörelse, friluftsliv och utevistelse, hälsa och levnadsvanor, med våra lektioner och arbetsblad.",
+   "counts": {
+    "objectives": 10,
+    "taught": 9,
+    "near": 0,
+    "open": 0,
+    "lessons": 23,
+    "parts": 3,
+    "partsTaught": 3
+   },
+   "groups": [
+    {
+     "title": "Kunskapsområden",
+     "items": [
+      {
+       "code": "",
+       "title": "Rörelse",
+       "key": "part-idh-1-3-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "magneter-och-enkla-mekanismer-ak-2",
+         "unitTitle": "Magneter och enkla mekanismer",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Dansprogrammet: upprepa och felsök"
+          }
+         ]
+        },
+        {
+         "unit": "rorelse-lek-och-friluftsliv-ak-1",
+         "unitTitle": "Rörelse, lek och friluftsliv",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hinderbanan: springa, hoppa, balansera"
+          },
+          {
+           "n": 2,
+           "title": "Klappa, stampa, snurra: takt och rytm"
+          }
+         ]
+        },
+        {
+         "unit": "lek-vattenvana-och-karta-ak-2",
+         "unitTitle": "Lek, vattenvana och karta",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lekbanken: beskriv en rastlek så att andra kan leka den"
+          },
+          {
+           "n": 4,
+           "title": "Banan med kickbike: hjälm, bromsa, sväng"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Friluftsliv och utevistelse",
+       "key": "part-idh-1-3-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "teknik-och-var-i-naturen-forskoleklass",
+         "unitTitle": "Teknik och vår i naturen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Vi är rädda om naturen"
+          }
+         ]
+        },
+        {
+         "unit": "naromradet-och-yrken-so-ak-1",
+         "unitTitle": "Närområdet och yrken",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kartan: platser sedda ovanifrån"
+          },
+          {
+           "n": 2,
+           "title": "Till vänster och till höger: en karta över klassrummet"
+          }
+         ]
+        },
+        {
+         "unit": "sverige-pa-kartan-so-ak-2",
+         "unitTitle": "Sverige på kartan",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Väderstrecken"
+          },
+          {
+           "n": 2,
+           "title": "Kartans tecken och skala"
+          }
+         ]
+        },
+        {
+         "unit": "allemansratten-och-landskapet-so-ak-2",
+         "unitTitle": "Allemansrätten och landskapet",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Allemansrätten: inte störa, inte förstöra"
+          }
+         ]
+        },
+        {
+         "unit": "lek-vattenvana-och-karta-ak-2",
+         "unitTitle": "Lek, vattenvana och karta",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Orientering: hitta vägen med karta"
+          }
+         ]
+        },
+        {
+         "unit": "friluftsliv-och-orientering-ak-3",
+         "unitTitle": "Friluftsliv och orientering",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kompassen och solen: var är norr?"
+          },
+          {
+           "n": 2,
+           "title": "Orientering på skolgården: passa kartan"
+          },
+          {
+           "n": 4,
+           "title": "Vi planerar friluftsdagen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Hälsa och levnadsvanor",
+       "key": "part-idh-1-3-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "rorelse-lek-och-friluftsliv-ak-1",
+         "unitTitle": "Rörelse, lek och friluftsliv",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Trygg i idrottssalen: jag tänker på mig och andra"
+          },
+          {
+           "n": 4,
+           "title": "Packa för utflykten: kläder efter väder"
+          },
+          {
+           "n": 5,
+           "title": "Fästingkoll efter skogsturen"
+          },
+          {
+           "n": 6,
+           "title": "Isen på sjön: en vuxen kollar alltid först"
+          }
+         ]
+        },
+        {
+         "unit": "lek-vattenvana-och-karta-ak-2",
+         "unitTitle": "Lek, vattenvana och karta",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vattenvana: doppa, flyta, glida, simma"
+          },
+          {
+           "n": 3,
+           "title": "Så kändes det: samtal om fem aktiviteter"
+          },
+          {
+           "n": 4,
+           "title": "Banan med kickbike: hjälm, bromsa, sväng"
+          }
+         ]
+        },
+        {
+         "unit": "friluftsliv-och-orientering-ak-3",
+         "unitTitle": "Friluftsliv och orientering",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Vi planerar friluftsdagen"
+          },
+          {
+           "n": 5,
+           "title": "Röra på sig nära hemma: vad finns här?"
+          },
+          {
+           "n": 6,
+           "title": "Hjälp vid vattnet: förläng armen"
           }
          ]
         }
@@ -4234,7 +5753,7 @@
     "taught": 30,
     "near": 0,
     "open": 0,
-    "lessons": 228,
+    "lessons": 229,
     "parts": 5,
     "partsTaught": 5
    },
@@ -4475,6 +5994,10 @@
           {
            "n": 1,
            "title": "Trafikljuset och övergångsstället"
+          },
+          {
+           "n": 2,
+           "title": "Här är det säkert att gå över"
           }
          ]
         },
@@ -4988,11 +6511,11 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 1,
+           "n": 2,
            "title": "Årstiderna växlar"
           },
           {
-           "n": 5,
+           "n": 7,
            "title": "Djuren gör sig redo för vintern"
           }
          ]
@@ -5307,11 +6830,11 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 1,
+           "n": 2,
            "title": "Årstiderna växlar"
           },
           {
-           "n": 5,
+           "n": 7,
            "title": "Djuren gör sig redo för vintern"
           }
          ]
@@ -5333,7 +6856,7 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 4,
+           "n": 7,
            "title": "Djurungar på våren"
           }
          ]
@@ -5453,7 +6976,7 @@
            "title": "Våra klassregler"
           },
           {
-           "n": 3,
+           "n": 4,
            "title": "Klassråd: vi röstar"
           }
          ]
@@ -5466,6 +6989,10 @@
           {
            "n": 1,
            "title": "Trafikljuset och övergångsstället"
+          },
+          {
+           "n": 2,
+           "title": "Här är det säkert att gå över"
           }
          ]
         },
@@ -5475,7 +7002,7 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 3,
+           "n": 5,
            "title": "Yrken i närområdet"
           }
          ]
@@ -5486,7 +7013,7 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 3,
+           "n": 4,
            "title": "Barnkonventionen"
           }
          ]

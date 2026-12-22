@@ -10,9 +10,9 @@
    "position": "early",
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: starten av skoleåret",
-   "metaTitle": "Vikartime matematikk skolestart: starten av skoleåret",
-   "metaDescription": "Vikartime i matematikk for skolestart tidlig i skoleåret: 4 arbeidsark som repeterer det klassen kan, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: starten av skoleåret",
+   "metaTitle": "Vikaropplegg matematikk skolestart: starten av skoleåret",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart tidlig i skoleåret: 4 arbeidsark som repeterer det barna kan, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -85,9 +85,9 @@
    "position": "middle",
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: midten av skoleåret",
-   "metaTitle": "Vikartime matematikk skolestart: midten av skoleåret",
-   "metaDescription": "Vikartime i matematikk for skolestart midt i skoleåret: 4 arbeidsark som repeterer det klassen kan, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: midten av skoleåret",
+   "metaTitle": "Vikaropplegg matematikk skolestart: midten av skoleåret",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart midt i skoleåret: 4 arbeidsark som repeterer det barna kan, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -160,9 +160,9 @@
    "position": "late",
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: slutten av skoleåret",
-   "metaTitle": "Vikartime matematikk skolestart: slutten av skoleåret",
-   "metaDescription": "Vikartime i matematikk for skolestart mot slutten av skoleåret: 4 arbeidsark som repeterer det klassen kan, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: slutten av skoleåret",
+   "metaTitle": "Vikaropplegg matematikk skolestart: slutten av skoleåret",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart mot slutten av skoleåret: 4 arbeidsark som repeterer det barna kan, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -440,7 +440,7 @@
      "easy": "klokka-lett-g1148-2",
      "script": {
       "say": "«Se på klokka. Den lange viseren peker på 12. Da er det hel time. Den korte viseren viser hvilken time det er. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire. Det kan vi skrive 4:00.» Gjør så den første klokka sammen.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire.» Skriv 4:00 ved siden av: Slik står det på arket. Gjør så den første klokka sammen.",
       "stuck": "La eleven først peke på den korte viseren og si tallet. Så leter eleven etter tiden med det tallet og to nuller."
      }
     },
@@ -519,7 +519,7 @@
      "easy": "klokka-lett-g1149-2",
      "script": {
       "say": "«På disse klokkene er det alltid halv noe. Den lange viseren peker på 6, og den korte står midt mellom to tall. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire. Vi skriver 3:30.» Gjør så den første klokka.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire.» Skriv 3:30 ved siden av: Slik står det på arket. Gjør så den første klokka.",
       "stuck": "La eleven se hvilket tall den korte viseren sist gikk forbi. Det tallet skriver vi først: Har den passert 3, er det 3:30, og det heter halv fire."
      }
     },
@@ -945,9 +945,9 @@
    "week": 1,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 1",
-   "metaTitle": "Vikartime matematikk skolestart, uke 1: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 1 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 1",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 1: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 1 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -1021,9 +1021,9 @@
    "week": 2,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 2",
-   "metaTitle": "Vikartime matematikk skolestart, uke 2: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 2 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 2",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 2: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 2 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -1099,9 +1099,9 @@
    "week": 3,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 3",
-   "metaTitle": "Vikartime matematikk skolestart, uke 3: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 3 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 3",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 3: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 3 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -1175,9 +1175,9 @@
    "week": 4,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 4",
-   "metaTitle": "Vikartime matematikk skolestart, uke 4: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 4 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 4",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 4: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 4 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -1253,9 +1253,9 @@
    "week": 5,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 5",
-   "metaTitle": "Vikartime matematikk skolestart, uke 5: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 5 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 5",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 5: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 5 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -1327,9 +1327,9 @@
    "week": 6,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 6",
-   "metaTitle": "Vikartime matematikk skolestart, uke 6: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 6 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 6",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 6: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 6 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -1405,9 +1405,9 @@
    "week": 7,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 7",
-   "metaTitle": "Vikartime matematikk skolestart, uke 7: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 7 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 7",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 7: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 7 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -1481,9 +1481,9 @@
    "week": 8,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 8",
-   "metaTitle": "Vikartime matematikk skolestart, uke 8: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 8 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 8",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 8: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 8 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -1558,9 +1558,9 @@
    "week": 9,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 9",
-   "metaTitle": "Vikartime matematikk skolestart, uke 9: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 9 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 9",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 9: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 9 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -1634,9 +1634,9 @@
    "week": 10,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 10",
-   "metaTitle": "Vikartime matematikk skolestart, uke 10: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 10 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 10",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 10: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 10 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -1710,9 +1710,9 @@
    "week": 11,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 11",
-   "metaTitle": "Vikartime matematikk skolestart, uke 11: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 11 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 11",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 11: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 11 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -1788,9 +1788,9 @@
    "week": 12,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 12",
-   "metaTitle": "Vikartime matematikk skolestart, uke 12: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 12 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 12",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 12: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 12 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -1863,9 +1863,9 @@
    "week": 13,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 13",
-   "metaTitle": "Vikartime matematikk skolestart, uke 13: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 13 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 13",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 13: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 13 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -1941,9 +1941,9 @@
    "week": 14,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 14",
-   "metaTitle": "Vikartime matematikk skolestart, uke 14: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 14 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 14",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 14: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 14 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -2015,9 +2015,9 @@
    "week": 15,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 15",
-   "metaTitle": "Vikartime matematikk skolestart, uke 15: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 15 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 15",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 15: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 15 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -2091,9 +2091,9 @@
    "week": 16,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 16",
-   "metaTitle": "Vikartime matematikk skolestart, uke 16: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 16 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 16",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 16: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 16 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -2113,17 +2113,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:shape-naming",
-     "type": "K-368",
-     "title": "Geometriske figurer: hva heter figuren?",
-     "instruction": "Se på hver figur, også de som er snudd og smale, og ring rundt navnet til figuren.",
-     "core": "geometriske-figurer-k368",
-     "hard": "geometriske-figurer-vanskelig-k368-12",
-     "easy": "geometriske-figurer-lett-k368-7",
+     "point": "K:scene-search",
+     "type": "K-371",
+     "title": "Geometriske figurer rundt oss",
+     "instruction": "Se på hvert bilde og fargelegg figuren som tingen har: sirkel eller rektangel.",
+     "core": "geometriske-figurer-k371",
+     "hard": "geometriske-figurer-vanskelig-k371-8",
+     "easy": "geometriske-figurer-lett-k371-4",
      "script": {
-      "say": "«I hver rute er det en figur. Noen er snudd, og noen er smale. Hva heter figuren? Sett ring rundt navnet.»",
-      "first": "Tegn en sirkel, en trekant, et kvadrat og et rektangel på tavla, og skriv navnene under. Les dem sammen. Se så på den første figuren på arket: «Hvor mange sider har den?»",
-      "stuck": "La de fire figurene med navn stå på tavla. Barnet teller sidene og sammenligner ordet på tavla med ordene i ruta. Les ordene høyt for dem som trenger det."
+      "say": "«Se på det første bildet. Hvilken form har tingen? Er den rund som en sirkel, eller har den fire hjørner som et rektangel? Ved siden av bildet er begge figurene tegnet. Fargelegg den som ligner.»",
+      "first": "Hold opp en rund ting og en ting med fire hjørner, for eksempel en tallerken og en bok. La barna tegne formen i lufta med fingeren: «Rundt og rundt er en sirkel. Fire hjørner er et rektangel.» Gjør så det første bildet sammen.",
+      "stuck": "La barnet følge kanten av bildet med fingeren og lete etter hjørner. Finner det ingen hjørner, er det en sirkel."
      }
     },
     {
@@ -2167,9 +2167,9 @@
    "week": 17,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 17",
-   "metaTitle": "Vikartime matematikk skolestart, uke 17: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 17 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 17",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 17: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 17 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -2243,9 +2243,9 @@
    "week": 18,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 18",
-   "metaTitle": "Vikartime matematikk skolestart, uke 18: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 18 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 18",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 18: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 18 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -2318,9 +2318,9 @@
    "week": 19,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 19",
-   "metaTitle": "Vikartime matematikk skolestart, uke 19: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 19 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 19",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 19: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 19 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -2394,9 +2394,9 @@
    "week": 20,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 20",
-   "metaTitle": "Vikartime matematikk skolestart, uke 20: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 20 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 20",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 20: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 20 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -2470,9 +2470,9 @@
    "week": 21,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 21",
-   "metaTitle": "Vikartime matematikk skolestart, uke 21: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 21 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 21",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 21: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 21 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -2544,9 +2544,9 @@
    "week": 22,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 22",
-   "metaTitle": "Vikartime matematikk skolestart, uke 22: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 22 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 22",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 22: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 22 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -2568,15 +2568,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:odd-even-pairing",
-     "type": "K-016",
-     "title": "Oddetall eller partall?",
-     "instruction": "Sett dem sammen to og to! Blir én til overs, er tallet et oddetall.",
-     "core": "telle-bilder-former-k016",
+     "point": "K:conservation",
+     "type": "K-445",
+     "title": "Like mange?",
+     "instruction": "Tell hver gruppe og skriv hvor mange det er. Er det like mange i begge gruppene? Sett ring rundt ✓ for ja eller ✗ for nei.",
+     "core": "telle-bilder-utdanning-sh-k445-5",
+     "hard": "telle-bilder-vanskelig-verdensrommet-sh-k445-2",
+     "easy": "telle-bilder-lett-strand-sh-k445-2",
      "script": {
-      "say": "«Her står tingene to og to. Har alle en makker? Da er tallet et partall. Er det én til overs? Da er det et oddetall. Sett ring rundt det riktige ordet.»",
-      "first": "La fem barn stille seg opp to og to. «Én står alene. Fem er et oddetall.» Gjør det samme med fire barn. Les de to ordene på arket sammen, og gjør første oppgave.",
-      "stuck": "La barnet sette en strek under hvert par. Blir det én til overs, er det et oddetall. Les ordene høyt for barn som ikke leser selv."
+      "say": "«Tell den øverste gruppa og skriv tallet. Gjør det samme med gruppa under. Er det like mange? Sett ring rundt haken for ja eller krysset for nei.»",
+      "first": "Legg fem klosser tett sammen og fem klosser spredt utover. Spør: «Er det flere her, siden rekka er lengre?» Tell begge rekkene: «Fem og fem. Det er like mange.» Gjør første oppgave sammen.",
+      "stuck": "Si: «Ikke se på hvor langt det er mellom dem. Tell dem.» Barnet setter en liten strek på hvert bilde det har telt, og sammenligner så de to tallene."
      }
     },
     {
@@ -2620,9 +2622,9 @@
    "week": 23,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 23",
-   "metaTitle": "Vikartime matematikk skolestart, uke 23: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 23 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 23",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 23: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 23 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -2698,9 +2700,9 @@
    "week": 24,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 24",
-   "metaTitle": "Vikartime matematikk skolestart, uke 24: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 24 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 24",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 24: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 24 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -2776,9 +2778,9 @@
    "week": 25,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 25",
-   "metaTitle": "Vikartime matematikk skolestart, uke 25: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 25 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 25",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 25: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 25 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -2854,9 +2856,9 @@
    "week": 26,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 26",
-   "metaTitle": "Vikartime matematikk skolestart, uke 26: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 26 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 26",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 26: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 26 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -2930,9 +2932,9 @@
    "week": 27,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 27",
-   "metaTitle": "Vikartime matematikk skolestart, uke 27: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 27 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 27",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 27: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 27 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -3008,9 +3010,9 @@
    "week": 28,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 28",
-   "metaTitle": "Vikartime matematikk skolestart, uke 28: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 28 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 28",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 28: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 28 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -3080,9 +3082,9 @@
    "week": 29,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 29",
-   "metaTitle": "Vikartime matematikk skolestart, uke 29: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 29 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 29",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 29: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 29 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -3157,9 +3159,9 @@
    "week": 30,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 30",
-   "metaTitle": "Vikartime matematikk skolestart, uke 30: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 30 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 30",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 30: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 30 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -3231,9 +3233,9 @@
    "week": 31,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 31",
-   "metaTitle": "Vikartime matematikk skolestart, uke 31: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 31 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 31",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 31: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 31 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -3307,9 +3309,9 @@
    "week": 32,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 32",
-   "metaTitle": "Vikartime matematikk skolestart, uke 32: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 32 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 32",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 32: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 32 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -3381,9 +3383,9 @@
    "week": 33,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 33",
-   "metaTitle": "Vikartime matematikk skolestart, uke 33: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 33 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 33",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 33: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 33 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -3457,9 +3459,9 @@
    "week": 34,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 34",
-   "metaTitle": "Vikartime matematikk skolestart, uke 34: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 34 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 34",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 34: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 34 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "minutes": 45,
    "blocks": [
     {
@@ -4525,9 +4527,9 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Hjelp julenissen med å finne sleden",
+     "title": "Hjelp orangutangen med å finne banantreet",
      "instruction": "Se først på hele labyrinten. Tegn så orangutangens vei fram til banantreet.",
-     "core": "labyrintoppgaver-g1420-7",
+     "core": "labyrintoppgaver-g1420-8",
      "hard": "labyrintoppgaver-vanskelig-g1420-12",
      "easy": "labyrintoppgaver-lett-g1420-4",
      "script": {
@@ -4814,7 +4816,7 @@
      "easy": "klokka-lett-g1148-3",
      "script": {
       "say": "«Se på klokka. Den lange viseren peker på 12. Da er det hel time. Den korte viseren viser hvilken time det er. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire. Det kan vi skrive 4:00.» Gjør så den første klokka sammen.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire.» Skriv 4:00 ved siden av: Slik står det på arket. Gjør så den første klokka sammen.",
       "stuck": "La eleven først peke på den korte viseren og si tallet. Så leter eleven etter tiden med det tallet og to nuller."
      }
     },
@@ -4972,7 +4974,7 @@
      "easy": "klokka-lett-g1148-4",
      "script": {
       "say": "«Se på klokka. Den lange viseren peker på 12. Da er det hel time. Den korte viseren viser hvilken time det er. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire. Det kan vi skrive 4:00.» Gjør så den første klokka sammen.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire.» Skriv 4:00 ved siden av: Slik står det på arket. Gjør så den første klokka sammen.",
       "stuck": "La eleven først peke på den korte viseren og si tallet. Så leter eleven etter tiden med det tallet og to nuller."
      }
     },
@@ -5537,7 +5539,7 @@
      "easy": "klokka-lett-g1149-2",
      "script": {
       "say": "«På disse klokkene er det alltid halv noe. Den lange viseren peker på 6, og den korte står midt mellom to tall. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire. Vi skriver 3:30.» Gjør så den første klokka.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire.» Skriv 3:30 ved siden av: Slik står det på arket. Gjør så den første klokka.",
       "stuck": "La eleven se hvilket tall den korte viseren sist gikk forbi. Det tallet skriver vi først: Har den passert 3, er det 3:30, og det heter halv fire."
      }
     },
@@ -6163,7 +6165,7 @@
      "easy": "klokka-lett-g1149-3",
      "script": {
       "say": "«På disse klokkene er det alltid halv noe. Den lange viseren peker på 6, og den korte står midt mellom to tall. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire. Vi skriver 3:30.» Gjør så den første klokka.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire.» Skriv 3:30 ved siden av: Slik står det på arket. Gjør så den første klokka.",
       "stuck": "La eleven se hvilket tall den korte viseren sist gikk forbi. Det tallet skriver vi først: Har den passert 3, er det 3:30, og det heter halv fire."
      }
     },
@@ -6543,7 +6545,7 @@
      "easy": "klokka-lett-g1149-3",
      "script": {
       "say": "«På disse klokkene er det alltid halv noe. Den lange viseren peker på 6, og den korte står midt mellom to tall. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire. Vi skriver 3:30.» Gjør så den første klokka.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire.» Skriv 3:30 ved siden av: Slik står det på arket. Gjør så den første klokka.",
       "stuck": "La eleven se hvilket tall den korte viseren sist gikk forbi. Det tallet skriver vi først: Har den passert 3, er det 3:30, og det heter halv fire."
      }
     },
@@ -6727,9 +6729,9 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Hjelp julenissen med å finne sleden",
+     "title": "Hjelp orangutangen med å finne banantreet",
      "instruction": "Se først på hele labyrinten. Tegn så orangutangens vei fram til banantreet.",
-     "core": "labyrintoppgaver-g1420-7",
+     "core": "labyrintoppgaver-g1420-8",
      "hard": "labyrintoppgaver-vanskelig-g1420-12",
      "easy": "labyrintoppgaver-lett-g1420-4",
      "script": {
@@ -6938,7 +6940,7 @@
      "easy": "klokka-lett-g1149-4",
      "script": {
       "say": "«På disse klokkene er det alltid halv noe. Den lange viseren peker på 6, og den korte står midt mellom to tall. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire. Vi skriver 3:30.» Gjør så den første klokka.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire.» Skriv 3:30 ved siden av: Slik står det på arket. Gjør så den første klokka.",
       "stuck": "La eleven se hvilket tall den korte viseren sist gikk forbi. Det tallet skriver vi først: Har den passert 3, er det 3:30, og det heter halv fire."
      }
     },
@@ -7429,7 +7431,7 @@
      "easy": "klokka-lett-g1148-2",
      "script": {
       "say": "«Se på klokka. Den lange viseren peker på 12. Da er det hel time. Den korte viseren viser hvilken time det er. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire. Det kan vi skrive 4:00.» Gjør så den første klokka sammen.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire.» Skriv 4:00 ved siden av: Slik står det på arket. Gjør så den første klokka sammen.",
       "stuck": "La eleven først peke på den korte viseren og si tallet. Så leter eleven etter tiden med det tallet og to nuller."
      }
     },
@@ -7967,7 +7969,7 @@
      "easy": "klokka-lett-g2249-2",
      "script": {
       "say": "«Se på den lange viseren først. Hvert tall på klokka er fem minutter. Se så hvilken time den korte viseren sist gikk forbi. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 4, og tell sammen fra 12: «Fem, ti, femten, tjue.» Den korte står litt etter 7. «Da er det 7:20.» Gjør så den første klokka.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 4, og tell sammen fra 12: «Fem, ti, femten, tjue.» Den korte står litt etter 7. «Klokka er sju tjue, eller ti på halv åtte.» Skriv 7:20 ved siden av: Slik står det på arket. Gjør så den første klokka.",
       "stuck": "Skriv 5, 10, 15 og videre til 55 rundt en klokke på tavla. Eleven leser minuttene der først og finner så timen. Til slutt sammenligner eleven med de tre tidene."
      }
     },
@@ -8062,7 +8064,7 @@
      "easy": "klokka-lett-g1148-3",
      "script": {
       "say": "«Se på klokka. Den lange viseren peker på 12. Da er det hel time. Den korte viseren viser hvilken time det er. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire. Det kan vi skrive 4:00.» Gjør så den første klokka sammen.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire.» Skriv 4:00 ved siden av: Slik står det på arket. Gjør så den første klokka sammen.",
       "stuck": "La eleven først peke på den korte viseren og si tallet. Så leter eleven etter tiden med det tallet og to nuller."
      }
     },
@@ -8125,7 +8127,7 @@
      "easy": "klokka-lett-g2249-3",
      "script": {
       "say": "«Se på den lange viseren først. Hvert tall på klokka er fem minutter. Se så hvilken time den korte viseren sist gikk forbi. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 4, og tell sammen fra 12: «Fem, ti, femten, tjue.» Den korte står litt etter 7. «Da er det 7:20.» Gjør så den første klokka.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 4, og tell sammen fra 12: «Fem, ti, femten, tjue.» Den korte står litt etter 7. «Klokka er sju tjue, eller ti på halv åtte.» Skriv 7:20 ved siden av: Slik står det på arket. Gjør så den første klokka.",
       "stuck": "Skriv 5, 10, 15 og videre til 55 rundt en klokke på tavla. Eleven leser minuttene der først og finner så timen. Til slutt sammenligner eleven med de tre tidene."
      }
     },
@@ -8611,7 +8613,7 @@
      "easy": "klokka-lett-g1148-4",
      "script": {
       "say": "«Se på klokka. Den lange viseren peker på 12. Da er det hel time. Den korte viseren viser hvilken time det er. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire. Det kan vi skrive 4:00.» Gjør så den første klokka sammen.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire.» Skriv 4:00 ved siden av: Slik står det på arket. Gjør så den første klokka sammen.",
       "stuck": "La eleven først peke på den korte viseren og si tallet. Så leter eleven etter tiden med det tallet og to nuller."
      }
     },
@@ -8769,7 +8771,7 @@
      "easy": "klokka-lett-g2249-4",
      "script": {
       "say": "«Se på den lange viseren først. Hvert tall på klokka er fem minutter. Se så hvilken time den korte viseren sist gikk forbi. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 4, og tell sammen fra 12: «Fem, ti, femten, tjue.» Den korte står litt etter 7. «Da er det 7:20.» Gjør så den første klokka.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 4, og tell sammen fra 12: «Fem, ti, femten, tjue.» Den korte står litt etter 7. «Klokka er sju tjue, eller ti på halv åtte.» Skriv 7:20 ved siden av: Slik står det på arket. Gjør så den første klokka.",
       "stuck": "Skriv 5, 10, 15 og videre til 55 rundt en klokke på tavla. Eleven leser minuttene der først og finner så timen. Til slutt sammenligner eleven med de tre tidene."
      }
     },
@@ -9240,7 +9242,7 @@
      "easy": "klokka-lett-g1148-5",
      "script": {
       "say": "«Se på klokka. Den lange viseren peker på 12. Da er det hel time. Den korte viseren viser hvilken time det er. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire. Det kan vi skrive 4:00.» Gjør så den første klokka sammen.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire.» Skriv 4:00 ved siden av: Slik står det på arket. Gjør så den første klokka sammen.",
       "stuck": "La eleven først peke på den korte viseren og si tallet. Så leter eleven etter tiden med det tallet og to nuller."
      }
     },
@@ -9304,7 +9306,7 @@
      "easy": "klokka-lett-g2249-2",
      "script": {
       "say": "«Se på den lange viseren først. Hvert tall på klokka er fem minutter. Se så hvilken time den korte viseren sist gikk forbi. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 4, og tell sammen fra 12: «Fem, ti, femten, tjue.» Den korte står litt etter 7. «Da er det 7:20.» Gjør så den første klokka.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 4, og tell sammen fra 12: «Fem, ti, femten, tjue.» Den korte står litt etter 7. «Klokka er sju tjue, eller ti på halv åtte.» Skriv 7:20 ved siden av: Slik står det på arket. Gjør så den første klokka.",
       "stuck": "Skriv 5, 10, 15 og videre til 55 rundt en klokke på tavla. Eleven leser minuttene der først og finner så timen. Til slutt sammenligner eleven med de tre tidene."
      }
     },
@@ -9542,7 +9544,7 @@
      "easy": "klokka-lett-g2249-3",
      "script": {
       "say": "«Se på den lange viseren først. Hvert tall på klokka er fem minutter. Se så hvilken time den korte viseren sist gikk forbi. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren på 4, og tell sammen fra 12: «Fem, ti, femten, tjue.» Den korte står litt etter 7. «Da er det 7:20.» Gjør så den første klokka.",
+      "first": "Tegn en klokke på tavla med den lange viseren på 4, og tell sammen fra 12: «Fem, ti, femten, tjue.» Den korte står litt etter 7. «Klokka er sju tjue, eller ti på halv åtte.» Skriv 7:20 ved siden av: Slik står det på arket. Gjør så den første klokka.",
       "stuck": "Skriv 5, 10, 15 og videre til 55 rundt en klokke på tavla. Eleven leser minuttene der først og finner så timen. Til slutt sammenligner eleven med de tre tidene."
      }
     },
@@ -11535,7 +11537,7 @@
      "easy": "klokka-lett-g3354-2",
      "script": {
       "say": "«Se hvilken time den korte viseren sist gikk forbi. Se så på den lange. Tell fem og fem til det siste tallet, og legg til én for hver lille strek. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren to små streker etter 4. Tell sammen: «Fem, ti, femten, tjue … tjueen, tjueto.» Den korte er litt etter 9. «Klokka er 9:22.» Gjør så den første.",
+      "first": "Tegn en klokke på tavla med den lange viseren to små streker etter 4. Tell sammen: «Fem, ti, femten, tjue … tjueen, tjueto.» Den korte er litt etter 9. «Klokka er ni tjueto, eller åtte på halv ti.» Skriv 9:22 ved siden av: Slik står det på arket. Gjør så den første.",
       "stuck": "Skriv 5, 10, 15 og videre rundt en klokke på tavla. Eleven finner tallet rett før den lange viseren og teller de små strekene derfra."
      }
     },
@@ -11694,7 +11696,7 @@
      "easy": "klokka-lett-g3354-3",
      "script": {
       "say": "«Se hvilken time den korte viseren sist gikk forbi. Se så på den lange. Tell fem og fem til det siste tallet, og legg til én for hver lille strek. Sett ring rundt riktig tid.»",
-      "first": "Tegn en klokke på tavla med den lange viseren to små streker etter 4. Tell sammen: «Fem, ti, femten, tjue … tjueen, tjueto.» Den korte er litt etter 9. «Klokka er 9:22.» Gjør så den første.",
+      "first": "Tegn en klokke på tavla med den lange viseren to små streker etter 4. Tell sammen: «Fem, ti, femten, tjue … tjueen, tjueto.» Den korte er litt etter 9. «Klokka er ni tjueto, eller åtte på halv ti.» Skriv 9:22 ved siden av: Slik står det på arket. Gjør så den første.",
       "stuck": "Skriv 5, 10, 15 og videre rundt en klokke på tavla. Eleven finner tallet rett før den lange viseren og teller de små strekene derfra."
      }
     },
@@ -12269,164 +12271,6 @@
      "instruction": "Fire barn og fire bilder. Bruk hver ledetråd: Stryk det som ikke kan stemme, og sett hake ved det som må stemme, til hver rad har én løsning.",
      "core": "logikkoppgaver-dyrehagedyr-g3378-2",
      "hard": "logikkoppgaver-vanskelig-gardsdyr-g3378-2",
-     "script": {
-      "say": "«Fire barn og fire bilder. Hvert barn har ett. Les ledetrådene, og stryk det som ikke kan stemme. Er det bare én rute igjen i en rad? Da skal haken stå der.»",
-      "first": "Les de to første ledetrådene høyt, og stryk rutene i tabellen sammen. Spør: «Vet vi noe sikkert nå?» Fortell at en hake også gir kryss: Ingen andre kan ha det bildet.",
-      "stuck": "La eleven sette et merke ved hver ledetråd som er brukt. Når en hake er satt, stryker eleven resten av raden og kolonnen. Let så etter en rad med tre kryss."
-     }
-    }
-   ]
-  },
-  {
-   "id": "ma3-uke-39",
-   "slug": "vikartime-matematikk-3-trinn-uke-39",
-   "status": "pilot",
-   "grade": "3",
-   "position": "week",
-   "week": 39,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Vikartime i matematikk, 3. trinn: uke 39",
-   "metaTitle": "Vikartime matematikk 3. trinn, uke 39: repetisjon",
-   "metaDescription": "Vikartime i matematikk for 3. trinn, uke 39 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
-   "minutes": 45,
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:doubles-halves",
-     "type": "G1-451",
-     "title": "Doblings- og halveringsmaskiner",
-     "instruction": "Maskinen «det dobbelte» dobler hvert tall. Maskinen «halvparten» halverer det. Fyll inn de tomme rutene.",
-     "core": "det-dobbelte-og-halvparten-g1451-2",
-     "hard": "det-dobbelte-og-halvparten-vanskelig-g1451-12",
-     "easy": "det-dobbelte-og-halvparten-lett-g1451-7",
-     "script": {
-      "say": "«Den ene maskinen dobler alle tall, og den andre halverer dem. Hva kommer ut? Noen steder mangler tallet som gikk inn. Da må du tenke baklengs.»",
-      "first": "Tegn en maskin på tavla og skriv «det dobbelte» over. «Fire går inn. Hva kommer ut?» Spør så: «Fjorten kom ut. Hva gikk inn?» Gjør den første raden sammen.",
-      "stuck": "La eleven lese raden høyt: «Det dobbelte av … er …» Mangler tallet foran, bytter eleven om: Å doble baklengs er å halvere, og å halvere baklengs er å doble."
-     }
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "3:right-angles",
-     "type": "G3-341",
-     "title": "Rettvinkeljakt",
-     "instruction": "Sett ring rundt hver rett vinkel (et hjørne som i et kvadrat).",
-     "core": "geometri-g3341",
-     "hard": "geometri-vanskelig-g3341",
-     "easy": "geometri-lett-g3341",
-     "script": {
-      "say": "«En rett vinkel passer akkurat i hjørnet på et ark. Hvilke av disse er rette? Sett ring rundt dem. Det kan være flere, og en rett vinkel kan også være snudd.»",
-      "first": "Vis hvordan du legger hjørnet på et ark inn i en vinkel. Prøv med hjørnet på pulten. Se så på den første vinkelen på arket sammen.",
-      "stuck": "Gi eleven en papirbit med en rett vinkel. Stikker noe utenfor, eller blir det plass til overs, er vinkelen ikke rett. Snu papirbiten etter vinkelen."
-     }
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "3:area-model",
-     "type": "G3-313",
-     "title": "Tell rutene",
-     "instruction": "Tell rutene i rektangelet. Fullfør multiplikasjonen.",
-     "core": "ganging-med-rader-g3313-5",
-     "hard": "ganging-med-rader-vanskelig-g3313-16",
-     "easy": "ganging-med-rader-lett-g3313-11",
-     "script": {
-      "say": "«Hvert rektangel er delt i ruter. Tell hvor mange rader det er, og hvor mange ruter det er i hver rad. Da har du gangestykket. Regn det ut.»",
-      "first": "Tegn et rektangel med 3 rader og 4 ruter i hver rad på tavla. «Tre rader med fire: 3 · 4 er 12.» Gjør så første oppgave sammen.",
-      "stuck": "La eleven skrive antallet bak hver rad og legge til én rad om gangen. Gangestykket under viser hvor mange rader det skal være."
-     }
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "2:logic-grid",
-     "type": "G2-319",
-     "title": "Logikkoppgaver: tre ledetråder, én løsning",
-     "instruction": "Les ledetrådene. Sett strek over det som ikke kan stemme i tabellen, sett hake ved det som må stemme, og sett så ring rundt bildet til hvert barn.",
-     "core": "logikkoppgaver-kjaeledyr-g2319",
-     "hard": "logikkoppgaver-vanskelig-gardsdyr-g2319-12",
-     "easy": "logikkoppgaver-lett-gardsdyr-g2319",
-     "script": {
-      "say": "«Finn ut hvem som har hva. Ledetrådene forteller hva som ikke stemmer. Stryk det i tabellen. Når bare én rute er igjen i en rad, setter du haken der.»",
-      "first": "Les den første ledetråden høyt, og stryk riktig rute i tabellen sammen. Spør: «Vet vi noe sikkert nå?» Ta så den neste.",
-      "stuck": "Si: «Det skal være én hake i hver rad og én i hver kolonne.» Når eleven har satt en hake, kan resten av raden og kolonnen strykes."
-     }
-    }
-   ]
-  },
-  {
-   "id": "ma3-uke-40",
-   "slug": "vikartime-matematikk-3-trinn-uke-40",
-   "status": "pilot",
-   "grade": "3",
-   "position": "week",
-   "week": 40,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Vikartime i matematikk, 3. trinn: uke 40",
-   "metaTitle": "Vikartime matematikk 3. trinn, uke 40: repetisjon",
-   "metaDescription": "Vikartime i matematikk for 3. trinn, uke 40 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
-   "minutes": 45,
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "3:arithmetic-patterns",
-     "type": "G3-327",
-     "title": "Nedover!",
-     "instruction": "Tallene minker med like mye. Skriv dem som mangler.",
-     "core": "hundrerute-former-g3327",
-     "hard": "hundrerute-vanskelig-frokost-g3327",
-     "easy": "hundrerute-lett-postkontor-g3327",
-     "script": {
-      "say": "«I hver rad minker tallene like mye hver gang. Finn to tall som står ved siden av hverandre: Hva er forskjellen? Trekk fra like mye, og skriv tallene som mangler.»",
-      "first": "Skriv 50, 44, 38, … på tavla, og spør: «Hvor mye minker det hver gang?» Skriv − 6 over hoppene og fortsett. Gjør så første rad sammen.",
-      "stuck": "La eleven trekke fra i to steg: først ned til hel tier og så resten. Står det et tall etter den tomme ruta, kan eleven også legge til derfra."
-     }
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "3:classify-quadrilaterals",
-     "type": "G3-340",
-     "title": "Firkantgjengen",
-     "instruction": "Er det et rektangel? Kvadrater er også rektangler. Tegn en strek fra hver figur til riktig boks.",
-     "core": "geometri-g3340",
-     "hard": "geometri-vanskelig-g3340",
-     "easy": "geometri-lett-g3340",
-     "script": {
-      "say": "«Et rektangel har fire rette vinkler. Se på hjørnene i hver figur, og trekk en strek til riktig boks. Husk: Et kvadrat er også et rektangel.»",
-      "first": "Vis hjørnet på et ark: Det er en rett vinkel. Tegn et kvadrat og en skjev firkant på tavla, og spør: «Er alle vinklene rette?» Gjør så den første figuren sammen.",
-      "stuck": "La eleven legge hjørnet på et ark i hvert hjørne av figuren. Passer det akkurat fire ganger, er det et rektangel, også når figuren er snudd."
-     }
-    },
-    {
-     "key": "logic",
-     "minutes": 10,
-     "point": "3:two-attribute-sort",
-     "type": "G3-353",
-     "title": "Sorter i to sirkler",
-     "instruction": "Skriv hvert nummer på riktig plass: i den venstre sirkelen det som står over den, i den høyre sirkelen store bilder, i midten det som passer i begge, og i rammen utenfor sirklene det som ikke passer i noen av dem.",
-     "core": "logiske-gater-leker-sh-2-g3353-4",
-     "easy": "logiske-gater-lett-klaer-g3353-5",
-     "script": {
-      "say": "«Her er to sirkler som overlapper. Les hva som står over dem. Passer et bilde i begge sirklene, skal nummeret stå i midten. Passer det ikke i noen, skal det stå utenfor.»",
-      "first": "Tegn to sirkler som overlapper, på tavla. Skriv «har noe blått på seg» og «har skolisser» over, og plasser noen elever sammen. Gjør så nummer 1 på arket.",
-      "stuck": "La eleven svare på to spørsmål for hvert bilde: Hører det til i den venstre sirkelen? Er det et stort bilde? To ganger ja er midten, og to ganger nei er utenfor."
-     }
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "3:logic-grids",
-     "type": "G3-378",
-     "title": "Logikkoppgaver 4 x 4: seks ledetråder",
-     "instruction": "Fire barn og fire bilder. Bruk hver ledetråd: Stryk det som ikke kan stemme, og sett hake ved det som må stemme, til hver rad har én løsning.",
-     "core": "logikkoppgaver-frukter-g3378-3",
-     "hard": "logikkoppgaver-vanskelig-dyrehagedyr-g3378-3",
      "script": {
       "say": "«Fire barn og fire bilder. Hvert barn har ett. Les ledetrådene, og stryk det som ikke kan stemme. Er det bare én rute igjen i en rad? Da skal haken stå der.»",
       "first": "Les de to første ledetrådene høyt, og stryk rutene i tabellen sammen. Spør: «Vet vi noe sikkert nå?» Fortell at en hake også gir kryss: Ingen andre kan ha det bildet.",

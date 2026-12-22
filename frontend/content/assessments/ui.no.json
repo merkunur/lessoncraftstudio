@@ -147,7 +147,7 @@
  "placeEyebrow": "Nivåkartlegging",
  "placeHubTitle": "Nivåkartlegging: hvor skal dere begynne?",
  "placeHubLead": "En kort trapp av steg for én ferdighet, på tvers av trinnene: ta stegene i rekkefølge, og stopp der eleven stopper. Steget viser hvilket emne og hvilken økt dere begynner med.",
- "placePageLead": "En kort trapp av steg i den rekkefølgen du underviser, hvert steg hentet fra økta der det læres. Ta stegene i rekkefølge, og stopp etter det første steget der eleven ikke får til to oppgaver, eller ikke får til den eneste oppgaven i et steg med én oppgave. Steget viser hvor dere begynner.",
+ "placePageLead": "En kort trapp av steg i den rekkefølgen du underviser, hvert steg hentet fra økta der det læres. Ta stegene i rekkefølge, og stopp etter det første steget der eleven ikke får til to oppgaver. Har et steg bare én oppgave, gir du først samme type oppgave fra den andre versjonen. Steget viser hvor dere begynner.",
  "placeHonest": "Nivåkartleggingen er ment som støtte for din egen undervisning. Den er ingen standardisert prøve: den sammenligner ikke eleven med andre elever, og der den stopper, kan undervisningen begynne. Den gir ingen karakter.",
  "placeStepLine": "Steg {step} ({grade}): {unit}, økt {lesson}: {title}",
  "placeWritingLine": "Skriveoppgaven, til hver elev uavhengig av stegene: vurderes med vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)",

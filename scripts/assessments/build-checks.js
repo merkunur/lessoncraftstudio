@@ -96,6 +96,10 @@ const rulesFor = (unitId) => {
   return out;
 };
 let rules = baseRules;
+// (fr-math-checks, 2026-12-22) cards a language wrote itself where a review asks for exact numbers (authored/<loc>.js; authored/kit.js):
+// a language without that file builds as before
+const AUTHORED = fs.existsSync(path.join(__dirname, 'authored', loc + '.js')) ? { kit: require('./authored/kit.js'), P: require('./authored/' + loc + '.js').P } : null;
+const matching = (pool, res, why) => { const out = []; for (const re of res) { const c = pool.find((x) => !out.includes(x) && new RegExp(re).test(textOf(x) + ' → ' + x.ans)); if (!c) { why.push('no card like ' + re); return []; } out.push(c); } return out; };
 // (Wave 4, 2026-11-19) the WRITING PART of a writing unit (scripts/assessments/rubrics/<loc>.json, one entry per unit):
 // ONE part after the cut parts. Its direction is the entry's instruction; each form prints the task the entry names
 // (taskA, taskB: ids of the type's own checkWrite at the entry's level) with its picture and the entry's writing lines,
@@ -154,14 +158,18 @@ const said = (c) => (/^p:/.test(c.key) && !/[\p{L}\d]/u.test(textOf(c)) ? (loc =
 const unesc = (s) => String(s).replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const readsOf = (c) => { const m = /data-lcs-teacher-reads="([^"]*)"/.exec(c.html); return m && m[1].trim() ? unesc(m[1]).trim() : null; };
 // a story the cards of a part share is printed once, then what each card adds (lib/reads.js, 2026-11-19)
-const readsHtml = (s) => { const r = s.cards.map(readsOf); if (!r.some(Boolean)) return ''; const sp = splitShared(r);
+// (sv-units-k review, 2026-12-22) a language whose list names `listenMark` (a pattern of check ids) prints a picture mark on every card
+// the adult reads, on the form, the key and the teacher pages (lib/listen-marks.js); every other language as before
+const MARKS = require('./lib/listen-marks.js');
+const markLine = (s, i, t) => '<p class="tc-read" style="display:flex;gap:6px;align-items:center">' + MARKS.svg(s.marks[i], 20) + '<span><b>' + esc(ui.keyReadAloud) + '</b> ' + esc(t) + '</span></p>';
+const readsHtml = (s) => { const r = s.cards.map(readsOf); if (!r.some(Boolean)) return ''; if (s.marks && s.marks.some(Boolean)) return '<div class="tc-reads">' + r.map((t, i) => (t ? markLine(s, i, t) : '')).join('') + '</div>'; const sp = splitShared(r);
   if (sp.shared) return '<div class="tc-reads">' + `<p class="tc-read"><b>${esc(ui.keyReadAloud)}</b> ${esc(sp.shared)}</p>` + sp.rest.map((t, i) => `<p class="tc-read"><b>(${i + 1})</b> ${esc(t)}</p>`).join('') + '</div>';
   return '<div class="tc-reads">' + r.map((t, i) => (t ? `<p class="tc-read"><b>${esc(ui.keyReadAloud)}${r.length > 1 ? ' (' + (i + 1) + ')' : ''}</b> ${esc(t)}</p>` : '')).join('') + '</div>'; };
 const sectionHtml = (s, n, key) => s.writing ? writingHtml(s, n, key) : `<section class="tc-section" data-tc-part="${n}"><p class="tc-instr"><span class="tc-part">${n}</span><span>${esc(frSpaces(loc, s.instruction))}</span></p>` +
   // (a check of the year: the key note of the part's SOURCE unit, kept on the section; a unit check: its unit's list)
   (key && (YEAR ? s.keyNote : (rules.keyNote || {})[s.type]) ? `<p class="tc-keynote">${esc(YEAR ? s.keyNote : rules.keyNote[s.type])}</p>` : '') + (key ? readsHtml(s) : '') +
   (s.styles || []).join('') + (key && (s.keyStyles || []).length ? '<style>' + s.keyStyles.map((r) => { const at = r.indexOf('{'); return r.slice(0, at).split(',').map((x) => '[data-tc-part="' + n + '"] ' + x.trim()).join(',') + r.slice(at); }).join('') + '</style>' : '') +                                                    // the style sheet a worksheet type carries in its page
-  `<div class="tc-cards" style="grid-template-columns:repeat(${s.perRow},${s.w}px);grid-auto-rows:${s.h}px">${s.cards.map((c, i) => { const h0 = renumber(key && c.keyHtml ? c.keyHtml : c.html, i + 1); const h = s.cards.length > 1 && s.cards.some(readsOf) && !/ws-card-badge/.test(h0) ? h0.replace('data-tc-unit=""', 'data-tc-unit="" data-tc-row="' + (i + 1) + '"') : h0; return key && said(c) ? h.replace('data-tc-unit=""', 'data-tc-unit="" data-tc-says="' + esc(said(c)) + '"') : h; }).join('')}</div></section>`;
+  `<div class="tc-cards" style="grid-template-columns:repeat(${s.perRow},${s.w}px);grid-auto-rows:${s.h}px">${s.cards.map((c, i) => { const h0 = renumber(key && c.keyHtml ? c.keyHtml : c.html, i + 1); const h = s.marks && s.marks[i] ? MARKS.dress(h0, s.marks[i]) : s.cards.length > 1 && s.cards.some(readsOf) && !/ws-card-badge/.test(h0) ? h0.replace('data-tc-unit=""', 'data-tc-unit="" data-tc-row="' + (i + 1) + '"') : h0; return key && said(c) ? h.replace('data-tc-unit=""', 'data-tc-unit="" data-tc-says="' + esc(said(c)) + '"') : h; }).join('')}</div></section>`;
 const renumber = (html, n) => html.replace(/(<span class="ws-card-badge">)\d+(<\/span>)/, '$1' + n + '$2').replace(/data-lcs-card="\d+"/, 'data-lcs-card="' + n + '"')
   .replace(/(<[^>]*data-tc-badge[^>]*>)\s*\d+\s*(<)/, '$1' + n + '$2');          // the badge of a row (cut-cards.js marks it)
 /** (Wave 4) the writing part (s.writing): the rubric's direction; the form's task in a box (its picture beside it); on the
@@ -189,7 +197,7 @@ const writingHtml = (s, n, key) => {
     + '[data-tc-writing] .tc-wnote{margin:6px 0 0;font-family:\'Nunito\',sans-serif;font-weight:700;font-size:13px;color:#C9552E}</style>';
   // (a task that brings its facts or notes: "Foxes. Facts: …": its topic stands as a title over them)
   const pm = /^(.+?)\. (Facts|Notes|Stichwörter|Notizen|Text): (.*)$/.exec(t.prompt);
-  const words = pm ? `<b style="font-family:'Baloo 2',cursive;font-size:1.15em;color:#146B5E">${esc(pm[1])}</b><br><b>${esc(pm[2])}:</b> ${esc(pm[3])}` : esc(t.prompt);
+  const words = pm ? `<b style="font-family:'Baloo 2',cursive;font-size:1.15em;color:#146B5E">${esc(pm[1])}</b><br><b>${esc(pm[2])}:</b> ${esc(pm[3])}` : (t.promptHtml || esc(t.prompt));   // (fr-units-1) promptHtml: a model in the cursive hand; linesHtml: the writing lines of the language (Seyès)
   const task = `<div class="tc-wtask" data-tc-task="${esc(t.id)}">${picture}<span>${words}</span></div>`;
   const lv = (k, v) => `<th class="lv">${esc(ui[k])} ${v}</th>`;
   // (Stage F-5, 2026-12-08) an OBSERVATION part (the rubric's observe: the child speaks, the teacher scores while listening):
@@ -200,7 +208,7 @@ const writingHtml = (s, n, key) => {
       + R.points.map((p) => `<tr data-tc-point="${esc(p.id)}"><td>${esc(p.name)} <small>${esc(kindOf(p))}</small></td><td class="lv"><span>0</span></td><td class="lv"><span>1</span></td><td class="lv"><span>2</span></td></tr>`).join('')
       + `</tbody></table><p class="tc-wnote">${esc(ui.wrFullGuide)}</p>`
     : R.observe ? `<p class="tc-wnote" style="color:#46625b;font-size:15px">${esc(R.childNote || '')}</p>`
-    : (g === 'K' ? '<div class="tc-wdraw"></div>' : '') + Array.from({ length: R.lines }, rowOf).join('');
+    : (g === 'K' ? '<div class="tc-wdraw"></div>' : '') + (t.linesHtml || Array.from({ length: R.lines }, rowOf).join(''));
   return `<section class="tc-section" data-tc-part="${n}" data-tc-writing="1"><p class="tc-instr"><span class="tc-part">${n}</span><span>${esc(frSpaces(loc, s.instruction))}</span></p>${css}${task}${body}</section>`;
 };
 /** (Wave 4) the writing part of a unit for both forms: the task each form asks (the type's checkWrite at the rubric's
@@ -218,10 +226,12 @@ function writingOf(u, R) {
   const base = { writing: true, rubric: R, grade: String(R.grade || u.grade), type: R.type, instruction: R.instruction };
   return { A: Object.assign({ task: pick(R.taskA) }, base), B: Object.assign({ task: pick(R.taskB) }, base) };
 }
-const pageHtml = (title, sections, first, opts) => buildPage({
+// (fr-math-checks) a language that names its own attribution line (ui.madeWith) prints that; the shell's stands otherwise
+const madeBy = (html) => (ui.madeWith ? html.split(require(path.join(WG, 'page', 'shell.js')).ATTRIBUTION).join(esc(ui.madeWith)) : html);
+const pageHtml = (title, sections, first, opts) => madeBy(buildPage({
   title, instruction: PAGE_INSTR || ui.pageInstruction, locale: loc, pageSize: loc === 'en' ? 'letter' : 'a4', ...(opts || {}),
   bodyHtml: STYLE + `<div class="tc-wrap${opts && opts.keyLabel ? ' tc-key' : ''}">` + sections.map((s, i) => sectionHtml(s, first + i, !!(opts && opts.keyLabel))).join('') + '</div>',
-});
+}));
 // the key: every answer the cards carry, written where the child writes it
 const showAnswers = () => {
   const SVG = 'http://www.w3.org/2000/svg';
@@ -759,6 +769,9 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
         if (l.onlyType && p.type !== l.onlyType) continue;   // (a lesson of a check of the year: the type its unit check takes)
         const file = typeFiles.get(p.type);
         if (!file || !strings[p.type]) continue;
+        const own = AUTHORED ? AUTHORED.kit.partOf(AUTHORED.P, u.id, l.unitId || u.id, l.id || l.point, p.type) : null;
+        if (own === 'skip') continue;
+        if (own) rules = Object.assign(Object.fromEntries(Object.entries(rules).map(([k, v]) => [k, Array.isArray(v) ? [] : v && typeof v === 'object' ? {} : v])), { instruction: { [p.type]: own.instr || rules.instruction[p.type] }, instructionLesson: {}, keyNote: rules.keyNote || {}, noCheck: rules.noCheck, drop: rules.drop, avoidPicturesOf: own.A ? {} : rules.avoidPicturesOf || {}, seeds: own.seeds ? { [p.type]: own.seeds } : {}, level: own.level ? { [p.type]: own.level } : {}, theme: rules.theme || {}, take: { [p.type]: (own.A || own.pickA).length } });
         if ((rules.dropType || {})[p.type]) { why.push(p.type + ': left out by a ruling (' + rules.dropType[p.type].slice(0, 60) + '…)'); continue; }
         // the cards a form may choose from: the worksheet page of a type built with SEEDS seeds of the form
         const poolOf = async (typeId, form) => {
@@ -785,7 +798,9 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
           }
           return { cols, cards, styles, keyStyles, instruction: strings[p.type].instruction, title: strings[p.type].printTitle || strings[p.type].title };
         };
-        const pool = (form) => poolOf(p.type, form);
+        const pool = !own ? (form) => poolOf(p.type, form) : own.A
+          ? async (form) => { const r = await cutCards(page, { type: AUTHORED.kit.pseudoType(own, form, p.type), strings: { instruction: own.instr || 'x', title: strings[p.type].title }, locale: loc, seed: 'authored', theme: null, outDir: dir }); if (!r.refused) r.cards = r.cards.slice(0, own[form].length); if (r.refused || r.cards.length !== own[form].length) throw new Error(u.id + ' ' + p.type + ' ' + form + ': the authored cards were not cut (' + (r.refused || r.cards.length) + ')'); return Object.assign(r, { instruction: strings[p.type].instruction, title: strings[p.type].printTitle || strings[p.type].title }); }
+          : (form) => poolOf(p.type, form);
         const a = await pool('A');
         if (a.refused) { why.push(p.type + ': ' + a.refused); continue; }
         const b = await pool('B');
@@ -831,6 +846,9 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
           if ((rules.onlyText || {})[p.type]) { const re = new RegExp(rules.onlyText[p.type], 'i'); pool.cards = pool.cards.filter((c) => re.test(textOf(c))); }
           // (sv-noso-checks) onlyTextLesson: the cards of ONE lesson where two lessons of a unit hand out the same worksheet type
           { const lt = (rules.onlyTextLesson || {})[p.type + '@' + (l.id || l.point)]; if (lt) { const re = new RegExp(lt, 'i'); pool.cards = pool.cards.filter((c) => re.test(textOf(c))); } }
+          // (fr-units-1, 2026-12-22) onlyHtmlLesson: the same, read from the card's markup (data-fl="…" names the lesson of a card); and its
+          // direction (instructionLesson, below): one worksheet type serves many lessons of the French CP sounds, each with its own task
+          { const lh = (rules.onlyHtmlLesson || {})[p.type + '@' + (l.id || l.point)]; if (lh) { const re = new RegExp(lh); pool.cards = pool.cards.filter((c) => re.test(c.html)); } }
           if (listed('avoidEcho')) pool.cards = pool.cards.filter((c) => !(/^\d+$/.test(String(c.ans)) && (c.given || []).includes(Number(c.ans))));
           // (review de.review-1) words spelled as they sound: one letter per sound, of a given length, without the letters a rule names
           if ((rules.plainChunks || {})[p.type]) { const pc = rules.plainChunks[p.type], not = pc.not ? new RegExp(pc.not, 'i') : null;
@@ -866,8 +884,14 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
           if (listed('notLongest')) pool.cards = pool.cards.filter((c) => { const lens = [...c.html.matchAll(/class="ws-pattern-chip"[^>]*data-lcs-len="(\d+)"/g)].map((m) => Number(m[1])); const den = Number((/data-lcs-den="(\d+)"/.exec(c.html) || [])[1]); return lens.length >= 3 && den < Math.max(...lens); });
           if (listed('pairKind')) { for (const c of pool.cards) { const g = c.given || []; c.pair = g.length === 4 ? (g[0] === g[2] ? 'top' : g[1] === g[3] ? 'bottom' : 'mixed') : 'mixed'; c.kind += ' ·' + c.pair; } pool.cards = pool.cards.filter((c) => c.pair !== 'mixed'); }
         }
+        // (an authored part) its cards, in their order; a box another check prints is no card of it, and it says so
+        if (own) {
+          for (const [form, x] of [['A', a], ['B', b]]) { if (own.A) { if (x.cards.length < own[form].length) why.push(p.type + ' ' + form + ': an authored box stands in another check already'); } else x.cards = matching(x.cards, own['pick' + form], why); }
+          if (a.cards.length !== (own.A || own.pickA).length || b.cards.length !== a.cards.length) { console.log('      [authored] ' + u.id + ' lesson ' + l.n + ' ' + p.type + (YEAR_EXCLUDE === YEAR_STRICT ? ' (first pass)' : '') + ': ' + why.slice(-2).join('; ')); continue; }
+        }
         // (Stage C-2) a check of the year whose pool is emptied by the boxes of other checks has no part of this type
         if (YEAR_EXCLUDE && (a.cards.length < 1 || b.cards.length < 1)) { why.push(p.type + ': no box is left once the boxes of the unit checks (and of the earlier checks of the year) and the rulings are taken out'); continue; }
+        if ((rules.onlyHtmlLesson || {})[p.type + '@' + (l.id || l.point)] && (a.cards.length < 2 || b.cards.length < 2)) { why.push(p.type + ': the rulings leave too few cards'); continue; }
         if ((listed('lowestTerms') || (rules.avoidAns || {})[p.type] || (rules.avoidPicturesOf || {})[p.type] || (rules.avoidNums || {})[p.type] || (rules.nearWrong || {})[p.type] || listed('pairKind') || (rules.onlyPictures || {})[p.type] || (rules.onlyText || {})[p.type] || (rules.plainChunks || {})[p.type] || listed('avoidEcho')) && (a.cards.length < 2 || b.cards.length < 2)) { why.push(p.type + ': the rulings leave too few cards'); continue; }
         // a task of sounds whose answer is a number only the key writes (how many syllables, how many sounds): that
         // number is its size (a part does not ask the same count twice; form B asks about as many)
@@ -896,13 +920,13 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
         const furniture = new Set(every.length >= 4 ? every[0].nums.filter((n) => every.every((c) => c.nums.includes(n))) : []);
         // --dump-pool=<type>[,<type>]: what the two forms may choose from, for whoever writes a ruling (out/assessments/<loc>/_pool-<type>.json)
         if (arg('dump-pool', '').split(',').includes(p.type)) fs.writeFileSync(path.join(outRoot, '_pool-' + p.type + '.json'), JSON.stringify({ A: a.cards, B: b.cards, keyStyles: a.keyStyles, styles: a.styles }, null, 1));
-        const plan = { lesson: l.n, lessonTitle: l.title, point: l.point, type: p.type, typeTitle: titles.join(' · '), types: [p.type].concat(more), sources: 1 + more.length, instruction: rules.instruction[p.type] || levelLine(p) || a.instruction, perRow: a.cols === 1 ? 1 : a.cols, cols: a.cols, take, a, b, furniture, distinctAnswers: listed('distinctAnswers'), small: !!((rules.onlyPictures || {})[p.type] || (rules.plainChunks || {})[p.type]), slotWide: (rules.slotWide || {})[p.type] || null, mixKinds: listed('mixKinds'), sameAnswer: listed('sameAnswer'), disjoint: listed('disjointWords'), sameGiven: listed('sameGiven'), sameLook: listed('sameLook'), sameGap: listed('sameGap'), otherRest: listed('otherRest'), otherLead: listed('otherLead'), otherDrawings: listed('otherDrawings'), sameSize: listed('sameSize'), otherFirst: listed('otherFirst'), posA: rules.posA && p.type in rules.posA ? rules.posA[p.type] : null, disjointForm: listed('disjointForm'), otherWords: listed('otherWords'), otherNums: listed('otherNums'), spreadPos: listed('spreadPos'), sameAnswerSet: listed('sameAnswerSet'), turnB: listed('turnB'), sharesOk: listed('sharesOk'), shapesOk: listed('shapesOk'), otherTask: listed('otherTask'), askAgain: listed('askAgain'), common: new Set(), avoid: rules.avoid && rules.avoid[p.type] ? rules.avoid[p.type] : [] };
+        const plan = { lesson: l.n, lessonTitle: l.title, point: l.point, type: p.type, typeTitle: titles.join(' · '), types: [p.type].concat(more), sources: 1 + more.length, instruction: (rules.instructionLesson || {})[p.type + '@' + (l.id || l.point)] || rules.instruction[p.type] || levelLine(p) || a.instruction, perRow: a.cols === 1 ? 1 : a.cols, cols: a.cols, take, a, b, furniture, distinctAnswers: listed('distinctAnswers'), small: !!((rules.onlyPictures || {})[p.type] || (rules.plainChunks || {})[p.type]), slotWide: (rules.slotWide || {})[p.type] || null, mixKinds: listed('mixKinds'), sameAnswer: listed('sameAnswer'), disjoint: listed('disjointWords'), sameGiven: listed('sameGiven'), sameLook: listed('sameLook'), sameGap: listed('sameGap'), otherRest: listed('otherRest'), otherLead: listed('otherLead'), otherDrawings: listed('otherDrawings'), sameSize: listed('sameSize'), otherFirst: listed('otherFirst'), posA: rules.posA && p.type in rules.posA ? rules.posA[p.type] : null, disjointForm: listed('disjointForm'), otherWords: listed('otherWords'), otherNums: listed('otherNums'), spreadPos: listed('spreadPos'), sameAnswerSet: listed('sameAnswerSet'), turnB: listed('turnB'), sharesOk: listed('sharesOk'), shapesOk: listed('shapesOk'), otherTask: listed('otherTask'), askAgain: listed('askAgain'), common: new Set(), avoid: rules.avoid && rules.avoid[p.type] ? rules.avoid[p.type] : [] };
         // the words every card of the type prints are no words of a task (list otherWords)
         { const all = a.cards.concat(b.cards); if (all.length) for (const w of new Set(wordsOf(all[0]))) if (all.every((c) => wordsOf(c).includes(w))) plan.common.add(w); }
         // (Stage C-2) a part of a check of the year names its source unit and lesson; its key note is its source unit's
         if (YEAR) Object.assign(plan, { unitId: l.unitId, unitTitle: l.unitTitle, unitSlug: l.unitSlug, srcN: l.srcN, lessonKey: l.id || l.point, startAt: l.startAt || null, keyNote: (rules.keyNote || {})[p.type] || null });
-        const forcedA = forced(plan, 'A', plans.length, plan.a.cards);
-        plan.forcedB = forcedA ? forced(plan, 'B', plans.length, plan.b.cards) : null;
+        const forcedA = own ? plan.a.cards.slice() : forced(plan, 'A', plans.length, plan.a.cards);
+        plan.forcedB = own ? plan.b.cards.slice() : forcedA ? forced(plan, 'B', plans.length, plan.b.cards) : null;
         const cardsA = forcedA || chooseA(plan, usedA, soloA);
         if (!plan.forcedB && (!cardsA.length || chooseB(plan, cardsA, new Set([...usedA, ...cardsA.flatMap(facts)]), usedB, soloB).length < cardsA.length)) { why.push(p.type + ': the two forms cannot both be filled (the same kind and size, no task twice)'); continue; }
         for (const c of cardsA) { for (const k of itemKeys(c, p.type)) ITEMS_A.add(k); for (const k of facts(c)) usedA.add(k); if (solo(c)) soloA.add(solo(c)); for (const p of picsOf(c)) PICS_A.add(p); if (textId(c)) TEXTS_A.add(textId(c)); if (plan.disjointForm) for (const w of wordsOf(c)) WORDS_A.add(w); }
@@ -1034,6 +1058,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     }
     if (sections.A.length < minCut) { console.log('--    ' + u.id + ': ' + sections.A.length + ' lesson(s) with cards after a part was left out; no check'); fs.rmSync(dir, { recursive: true, force: true }); continue; }
     const cap = Math.min(mA.cap, mB.cap);
+    if (baseRules.listenMark && new RegExp(baseRules.listenMark).test(u.id)) for (const k of ['A', 'B']) MARKS.assign(sections[k], readsOf);
     const heights = mA.heights.map((h, i) => Math.max(h, mB.heights[i]));
     if (has('debug')) console.log('      a page holds ' + cap + ' px; sections ' + heights.join(', ') + '\n      (' + sections.A.map((s, i) => s.type + ' ' + s.cards.length + '/' + sections.B[i].cards.length + ' cards, ' + s.perRow + '/' + sections.B[i].perRow + ' a row, ' + s.w + '/' + sections.B[i].w + ' px wide, ' + s.h + ' high').join(' · ') + ')');
     if (heights.some((x) => x > cap)) throw new Error(u.id + ': a section is taller than a page');
@@ -1118,7 +1143,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       fs.rmSync(dir, { recursive: true, force: true });
       continue;
     }
-    const entry = { unit: u.id, slug: u.slug, title: u.title, grade: String(u.grade), subject: u.subject, sections: sections.A.map((s, i) => ({ part: i + 1, lesson: s.lesson, lessonTitle: s.lessonTitle, point: s.point, type: s.type, types: s.types, typeTitle: s.typeTitle, cards: s.cards.length, answersA: s.cards.reduce((k, c) => k + c.answers, 0), answersB: sections.B[i].cards.reduce((k, c) => k + c.answers, 0), ...(s.cards.concat(sections.B[i].cards).some(readsOf) ? { readsA: s.cards.map(readsOf).filter(Boolean), readsB: sections.B[i].cards.map(readsOf).filter(Boolean) } : {}) })), notCovered: left, forms: {} };
+    const entry = { unit: u.id, slug: u.slug, title: u.title, grade: String(u.grade), subject: u.subject, sections: sections.A.map((s, i) => ({ part: i + 1, lesson: s.lesson, lessonTitle: s.lessonTitle, point: s.point, type: s.type, types: s.types, typeTitle: s.typeTitle, cards: s.cards.length, answersA: s.cards.reduce((k, c) => k + c.answers, 0), answersB: sections.B[i].cards.reduce((k, c) => k + c.answers, 0), ...(s.cards.concat(sections.B[i].cards).some(readsOf) ? { readsA: s.cards.map(readsOf).filter(Boolean), readsB: sections.B[i].cards.map(readsOf).filter(Boolean) } : {}), ...((s.marks || []).some(Boolean) ? { marksA: s.marks, marksB: sections.B[i].marks, saysA: s.cards.map((c) => MARKS.saysOf(c.html, readsOf(c))), saysB: sections.B[i].cards.map((c) => MARKS.saysOf(c.html, readsOf(c))) } : {}) })), notCovered: left, forms: {} };
     for (const form of ['A', 'B']) {
       const title = tie(formTitleOf(u.title, form));
       for (const kind of ['check', 'key']) {

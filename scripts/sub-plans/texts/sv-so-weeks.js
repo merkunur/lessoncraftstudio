@@ -376,6 +376,16 @@ put('3:safe-bicycle', 'G3-731',
 const ELSEWHERE = new Set(['K:mazes', 'K:spot-the-difference', 'K:patterns', 'K:story-sequencing', 'K:dot-to-dot-sequence', 'K:ordinal-position', 'K:classify-count-kinds',
   'K:matrix-logic', 'K:category-sort', 'K:draw-shapes', 'K:seasons']);
 
+// ---- åk 1-3, the pages of 2026-12-22 (sv-units-noso) ----
+put('1:our-town-places', 'G1-959',
+  '”På bladet finns platser som många orter har. Läs skylten vid varje hus. Vad gör man där? Dra ett streck till rätt mening.”',
+  'Fråga: ”Vilka platser finns på vår ort? Vad gör man där?” Skriv några av orden på tavlan. Läs meningarna på bladet högt och dra det första strecket tillsammans. Barnen väljer själva vilken plats de vill rita eller skriva om; ingen behöver berätta var den bor.',
+  'Läs meningen för barnet och peka på två av husen. Fråga: ”Var gör man det här? Vad är det som avslöjar det?”', 'facit');
+put('2:road-signs', 'G2-361',
+  '”Läs varje mening. Vilket trafikmärke passar? Ringa in bara ett på varje rad.”',
+  'Säg vad formerna betyder: röd trekant varnar, rund med röd kant förbjuder, blå visar vad som gäller eller vart man får gå och cykla. Läs den första meningen högt och låt klassen peka på märket.',
+  'Läs meningen för barnet. Fråga: ”Är det något man ska se upp för, något man inte får göra, eller något som gäller just här?” Stryk först det märke som säkert inte passar.');
+
 // ---- förskoleklass, the pages of 2026-12-22 (sv-world-k) ----
 put('K:making-a-new-friend', 'K-807',
   '”Noa vill vara med och leka. Lyssna och skriv 1 till 4 under bilderna. Sedan läser jag vad någon säger. Vad är vänligt? Ringa in siffran.”',

@@ -62,7 +62,7 @@ module.exports = {
       note: {
         mistake: 'Barnen vill byta röst när de ser vilken burk som fylls. Den vars bok förlorar tycker att det var orättvist, eller att bästa kompisen borde ha röstat likadant. Vid räkningen målas fler rutor än det finns röster.',
         words: 'Fråga: ”Vad tycker du själv, om du inte tittar på någon annan?” ”Hur många rutor ska vi färglägga?” Säg: ”Din bok vann inte i dag. Din röst räknades ändå.”',
-        watch: 'Barnet ringar in en bok och färglägger en ruta för varje röst. Lättare blad har två böcker, grundblad tre och frågan Vann min bok?. Svårare blad har också tre böcker; där skriver barnet antalet röster och ritar två förslag till en ny omröstning. Vid lika många röster röstar ni om.',
+        watch: 'Barnet ringar in en bok och färglägger en ruta för varje röst. Lättare blad har två böcker, grundblad tre, och en fråga om den egna boken vann. Svårare blad har också tre böcker; där skriver barnet antalet röster och ritar två förslag till en ny omröstning. Vid lika många röster röstar ni om.',
       },
     },
     'K:family': {

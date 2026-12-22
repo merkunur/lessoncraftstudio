@@ -16,7 +16,7 @@
 import { deckAssets, landingSlugForDeck } from '@/lib/seo/landing-content';
 
 /** rel as it reads IN THE UNIT: 'reviews' = an objective of an earlier year, 'ahead' = of a later year (scripts/units/assemble.js) */
-export interface UnitStandard { rel: 'teaches' | 'reviews' | 'ahead' | 'prepares' | 'extends'; framework: string; code: string | null; title: string | null }
+export interface UnitStandard { rel: 'teaches' | 'reviews' | 'ahead' | 'prepares' | 'extends'; framework: string; code: string | null; title: string | null; /** the goal of the curriculum in its own words, for a framework without codes (Lpfö 18) */ goal?: string }
 export interface UnitPaper { type: string; title: string; core: string; easy?: string; hard?: string; screen?: 1; landing?: string }
 export interface UnitLesson {
   n: number;
@@ -66,6 +66,8 @@ export interface Unit {
 export interface PlanRow { id: string; slug: string; title: string; weeks: number; from: number; to: number; lessons: string[]; standards: string[]; month?: string }
 /** the subject of the preschool theme units (Stage D-4): a theme week with four daily blocks */
 export const THEME_SUBJECT = 'theme';
+/** the texts of a page about a preschool theme: a text written for preschool (`<key>_P`, Swedish förskola) stands in for the general one */
+export const preschoolTexts = (ui: UnitUi): UnitUi => Object.assign({}, ui, Object.fromEntries(Object.entries(ui).filter(([k]) => k.endsWith('_P')).map(([k, v]) => [k.slice(0, -2), v])));
 /** the Teacher-only observation checklist of a preschool theme unit (scripts/units/build-guide.js) */
 export const unitChecklistFile = (unit: Unit) => `units/${unit.id}/observation-checklist`;
 export interface UnitPlan {

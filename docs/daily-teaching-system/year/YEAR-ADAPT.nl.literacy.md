@@ -590,7 +590,7 @@ Groep 3 to 5 together: 303 (asked: at least 226). Each band fills 40 school week
 | # | point | pages | kind | title | line | SLO |
 |---|---|---|---|---|---|---|
 | 1 | 3:prior-knowledge | G3-670 | sibling (de) | Voor het lezen: wat weet ik al? | K2.A | L2 |
-| 2 | 3:mark-key-words | G3-671 | sibling (de) | Tijdens het lezen: sleutelwoorden aanstrepen | K2.A | L2 |
+| 2 | 3:mark-key-words | G3-671 | sibling (de) | Tijdens het lezen: zoek de sleutelwoorden | K2.A | L2 |
 | 3 | 3:context-clues | G3-973 | sibling (de) | Wat betekent dat woord? Zoek het in de tekst | K2.A | L2 T1 |
 | 4 | 3:how-sentences-connect | G3-829 | sibling (en) | Signaalwoorden: want, daarom, maar, daarna | K2.A | L2 |
 | 5 | 3:main-idea-key-details | G3-672 | sibling (de) | Het belangrijkste van elke alinea | K2.A | L2 |
@@ -680,7 +680,7 @@ Groep 3 to 5 together: 303 (asked: at least 226). Each band fills 40 school week
 |---|---|---|---|---|---|---|
 | 1 | 3:collect-ideas-before-writing | G3-458 | sibling (de) | Ideeën verzamelen in een woordweb | K3.B | S2 |
 | 2 | 3:plan-a-story | G3-698 | sibling (de) | Samen een verhaal bedenken | K3.B | S2 M1 |
-| 3 | 3:time-words-in-stories | G3-977 | sibling (de) | Niet steeds „en toen”: andere tijdwoorden | K3.B | S1 S2 |
+| 3 | 3:time-words-in-stories | G3-977 | sibling (de) | Niet steeds ‘en toen’: andere tijdwoorden | K3.B | S1 S2 |
 | 4 | 3:words-for-effect | G3-699 | sibling (de) | Spannend vertellen met sterke woorden | K3.B | S1 M3 |
 | 5 | 3:revise-a-story | G3-700 | sibling (de) | Controlelijst voor je verhaal | K5.A | S2 |
 | 6 | 3:revise-a-story | G3-701 | sibling (de) | Tips en tops: elkaars verhaal bespreken | K5.A | S2 M1 |
@@ -1284,7 +1284,7 @@ Everything a child reads, hears or sees is written new in Dutch: the title given
 | G3-448 | de | Lengthening: d or t, b or p, g or k? | Langer maken: d, t of b aan het eind | avond, maand, goud, blad, punt, feest; web en krab met b; geen g/k zoals in het Duits; ook bijvoeglijk: rond – ronde, zacht – zachte |
 | G3-444 | de | Word Card File and Copying Correctly | Zelf spelling oefenen met een woordkaartenbak | vak 1, 2 en 3; strategieën: luisterwoord, regelwoord, weetwoord, langer maken; Nederlandse woorden met typische fouten |
 | G3-670 | de | Before Reading: What Do I Already Know About Bats? | Voor het lezen: wat weet ik al? | een nieuwe tekst over de vleermuis of de bever in Nederland; schema: weet ik / wil ik weten / heb ik geleerd; feiten nagekeken |
-| G3-671 | de | While Reading: Marking Key Words About Beavers | Tijdens het lezen: sleutelwoorden aanstrepen | nieuwe tekst van vier alinea’s (bijvoorbeeld hoe een dijk het water tegenhoudt); alleen woorden die het leesdoel beantwoorden |
+| G3-671 | de | While Reading: Marking Key Words About Beavers | Tijdens het lezen: zoek de sleutelwoorden | nieuwe tekst van vier alinea’s (bijvoorbeeld hoe een dijk het water tegenhoudt); alleen woorden die het leesdoel beantwoorden |
 | G3-973 | de | Unknown Words: Make Them Clear from the Text | Wat betekent dat woord? Zoek het in de tekst | woorden als polder, drassig, zeldzaam; de uitleg, een voorbeeld of het tegenovergestelde staat in de zin |
 | G3-829 | en | How Sentences Connect: Compare, Cause and Effect, Order | Signaalwoorden: want, daarom, maar, daarna | tijd: eerst, daarna; oorzaak: doordat, daardoor, daarom; tegenstelling: maar, toch; alleen die drie verbanden |
 | G3-672 | de | After Reading: Retelling the Main Points | Het belangrijkste van elke alinea | nieuwe tekst over de eekhoorn of de zeehond; tussenkopjes bedenken; term hoofdgedachte |
@@ -1325,7 +1325,7 @@ Everything a child reads, hears or sees is written new in Dutch: the title given
 | G3-536 | en | Subjects and Verbs Agree | Onderwerp en persoonsvorm passen bij elkaar | de kinderen lopen, de hond met de vlekken loopt; ook „de groep loopt”; tegenwoordige tijd |
 | G3-458 | de | Word Bank and Cluster: Collecting Ideas | Ideeën verzamelen in een woordweb | woordweb over een Nederlandse plek (de rommelmarkt, het strand); woordbank per woordsoort |
 | G3-698 | de | Planning a Story Together | Samen een verhaal bedenken | placemat-werkvorm; hoofdpersoon, plaats, probleem, oplossing |
-| G3-977 | de | Sentence Starters That Move the Story On | Niet steeds „en toen”: andere tijdwoorden | plotseling, even later, intussen, ten slotte; na het tijdwoord komt de persoonsvorm |
+| G3-977 | de | Sentence Starters That Move the Story On | Niet steeds ‘en toen’: andere tijdwoorden | plotseling, even later, intussen, ten slotte; na het tijdwoord komt de persoonsvorm |
 | G3-699 | de | Suspenseful Storytelling: Starters and Strong Verbs | Spannend vertellen met sterke woorden | sluipen, grissen, fluisteren, kraken in plaats van gaan, pakken, zeggen; niet „sterke werkwoorden” noemen (dat is iets anders); spannend, niet griezelig |
 | G3-700 | de | Checklist for a Story | Controlelijst voor je verhaal | nieuw kladverhaal; de lijst sluit aan op wat groep 5 al kan |
 | G3-701 | de | The Writing Conference | Tips en tops: elkaars verhaal bespreken | „top” en „tip” zijn gewone schoolwoorden; de schrijver beslist zelf |

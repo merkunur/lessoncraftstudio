@@ -1,6 +1,39 @@
 {
  "$comment": "The worksheet family of each type the English and German sub packs use (scripts/sub-plans/type-families.js, from the catalogue table); kind: the kind of text of a reading-comprehension type; topic: a second family for a type that teaches what another family teaches. A week day hands out no family (or topic) twice, except a story and an informational text.",
  "types": {
+  "G1-052": {
+   "family": "syllable-reading"
+  },
+  "G1-053": {
+   "family": "write-the-word"
+  },
+  "G1-054": {
+   "family": "cursive-writing"
+  },
+  "G1-055": {
+   "family": "capitals-punctuation"
+  },
+  "G1-056": {
+   "family": "spelling-rules"
+  },
+  "G1-057": {
+   "family": "singular-plural"
+  },
+  "G1-058": {
+   "family": "spelling-rules"
+  },
+  "G1-059": {
+   "family": "spelling-rules"
+  },
+  "G1-061": {
+   "family": "verb-forms"
+  },
+  "G1-062": {
+   "family": "verb-forms"
+  },
+  "G1-063": {
+   "family": "sentence-building"
+  },
   "G1-101": {
    "family": "picture-arithmetic"
   },
@@ -473,6 +506,9 @@
   "G1-334": {
    "family": "syllable-reading"
   },
+  "G1-335": {
+   "family": "opposites"
+  },
   "G1-336": {
    "family": "opposites"
   },
@@ -523,6 +559,9 @@
   },
   "G1-352": {
    "family": "pronouns"
+  },
+  "G1-353": {
+   "family": "question-words"
   },
   "G1-355": {
    "family": "tangram"
@@ -711,6 +750,9 @@
    "family": "maze-puzzles"
   },
   "G1-425": {
+   "family": "maze-puzzles"
+  },
+  "G1-426": {
    "family": "maze-puzzles"
   },
   "G1-427": {
@@ -936,6 +978,10 @@
   "G1-681": {
    "family": "letter-of-the-week"
   },
+  "G1-687": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G1-690": {
    "family": "letter-of-the-week"
   },
@@ -959,6 +1005,9 @@
   },
   "G1-705": {
    "family": "letter-of-the-week"
+  },
+  "G1-708": {
+   "family": "picture-writing"
   },
   "G1-709": {
    "family": "word-classes"
@@ -990,6 +1039,9 @@
   "G1-725": {
    "family": "letter-of-the-week"
   },
+  "G1-726": {
+   "family": "letter-knowledge"
+  },
   "G1-727": {
    "family": "letter-of-the-week"
   },
@@ -998,6 +1050,13 @@
   },
   "G1-729": {
    "family": "phonological-awareness"
+  },
+  "G1-730": {
+   "family": "capitals-punctuation"
+  },
+  "G1-734": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G1-737": {
    "family": "all-about-me"
@@ -1077,6 +1136,10 @@
   "G1-778": {
    "family": "maps"
   },
+  "G1-786": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G1-833": {
    "family": "healthy-habits"
   },
@@ -1106,6 +1169,16 @@
   },
   "G1-870": {
    "family": "science-match"
+  },
+  "G1-887": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G1-959": {
+   "family": "maps"
+  },
+  "G1-964": {
+   "family": "pre-writing"
   },
   "G2-207": {
    "family": "number-charts"
@@ -1556,6 +1629,9 @@
   "G2-376": {
    "family": "word-parts"
   },
+  "G2-377": {
+   "family": "cursive-writing"
+  },
   "G2-378": {
    "family": "story-sequencing"
   },
@@ -1573,6 +1649,15 @@
   },
   "G2-383": {
    "family": "sink-or-float"
+  },
+  "G2-385": {
+   "family": "cursive-writing"
+  },
+  "G2-386": {
+   "family": "cursive-writing"
+  },
+  "G2-387": {
+   "family": "cursive-writing"
   },
   "G2-388": {
    "family": "find-the-differences"
@@ -1801,6 +1886,9 @@
   "G2-651": {
    "family": "picture-vocabulary"
   },
+  "G2-652": {
+   "family": "picture-vocabulary"
+  },
   "G2-655": {
    "family": "feelings"
   },
@@ -2011,6 +2099,13 @@
   },
   "G2-982": {
    "family": "feelings"
+  },
+  "G3-033": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-034": {
+   "family": "story-sequencing"
   },
   "G3-215": {
    "family": "science-match"
@@ -3123,6 +3218,12 @@
   "K-105": {
    "family": "find-the-differences"
   },
+  "K-111": {
+   "family": "syllable-split"
+  },
+  "K-116": {
+   "family": "cursive-writing"
+  },
   "K-201": {
    "family": "science-sort"
   },
@@ -3339,6 +3440,9 @@
   "K-306": {
    "family": "articles"
   },
+  "K-307": {
+   "family": "articles"
+  },
   "K-308": {
    "family": "dot-to-dot"
   },
@@ -3347,6 +3451,9 @@
   },
   "K-311": {
    "family": "word-tracing"
+  },
+  "K-314": {
+   "family": "singular-plural"
   },
   "K-318": {
    "family": "sound-boxes"
@@ -3530,6 +3637,9 @@
   },
   "K-387": {
    "family": "pre-writing"
+  },
+  "K-392": {
+   "family": "sight-words"
   },
   "K-393": {
    "family": "color-by-number"

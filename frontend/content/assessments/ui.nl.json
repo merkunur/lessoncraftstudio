@@ -38,7 +38,7 @@
  "tpTotal": "Totaal",
  "tpNotCovered": "Niet in de toets: {lessons}.",
  "tpGridTitle": "Groepsoverzicht",
- "tpGridLead": "Vul per kind de punten van elk deel in, toets A links en toets B rechts. Heeft een kind bij toets B niet alle punten voor een deel, neem de les bij dat deel dan nog eens met het kind door.",
+ "tpGridLead": "Vul per kind de punten van elk deel in, toets A links en toets B rechts. Heeft een kind bij toets B alle punten voor een deel, dan beheerst het dat deel. Mist er een punt, dan is het ‘nog niet’: neem de les bij dat deel nog eens met het kind door.",
  "tpColName": "Naam",
  "tpNextTitle": "Zo ga je verder",
  "tpNextLead": "Ga terug naar de les waar een deel bij hoort. De links naar alle werkbladen en activiteiten vind je op de pagina van het blok.",
@@ -141,13 +141,13 @@
  "tpYearColPage": "Pagina van het blok",
  "tpYearReteach": "Herhaal {unit}, les {n}: {title}.",
  "tpYearTeach": "Dit komt aan bod in {unit}, les {n}: {title}.",
- "tpYearGridLead": "Vul per kind de punten in voor elk deel van de versie die het kind heeft gemaakt, A of B. Een deel waarvoor een kind niet alle punten heeft, bekijk je nog eens.",
+ "tpYearGridLead": "Vul per kind de punten in voor elk deel van de versie die het kind heeft gemaakt, A of B. Alle punten: het kind beheerst het deel. Mist er een punt, dan is het ‘nog niet’ en bekijk je het deel nog eens.",
  "tpYearColForm": "Versie",
  "placeCheckTitle": "Instaptoets: {path}",
  "placeEyebrow": "Instaptoets",
  "placeHubTitle": "Instaptoetsen: waar begin je?",
  "placeHubLead": "Een korte ladder van stappen voor één vaardigheid, door de leerjaren heen: neem de stappen op volgorde af en stop waar het kind vastloopt. De stap laat zien met welk blok en welke les je begint.",
- "placePageLead": "Een korte ladder van stappen, in de volgorde waarin je ze aanleert. Elke stap komt uit de les waarin de kinderen dit leren. Neem de stappen op volgorde af en stop na de eerste stap waarin het kind twee opgaven niet goed heeft. Heeft een stap maar één opgave, dan stop je als die niet lukt. Bij die stap begin je.",
+ "placePageLead": "Een korte ladder van stappen, in de volgorde waarin je ze aanleert. Elke stap komt uit de les waarin de kinderen dit leren. Neem de stappen op volgorde af en stop na de eerste stap waarin het kind twee opgaven niet goed heeft. Heeft een stap maar één opgave en lukt die niet, geef dan dezelfde soort opgave uit de andere versie en stop pas als die ook niet lukt. Waar het kind stopt, begin je.",
  "placeHonest": "Deze instaptoets helpt je bij je eigen onderwijs. Het is geen gestandaardiseerde toets: het kind wordt niet met andere kinderen vergeleken, en waar het stopt, daar begin je. Er komt geen cijfer uit.",
  "placeStepLine": "Stap {step} ({grade}): {unit}, les {lesson}: {title}",
  "placeWritingLine": "De schrijfopdracht, voor elk kind, los van de stappen: te beoordelen met het beoordelingsblad op de leerkrachtpagina's ({n} onderdelen, elk 0 tot 2 punten)",
@@ -204,5 +204,7 @@
  "screenNote": "Op het scherm maakt het kind de delen die daar kunnen, één tegelijk, zonder punten te zien. Delen waarin het kind tekent, kleurt, met de hand schrijft, luistert of hardop leest, maakt het op de geprinte toets. In het groepsoverzicht staat daar ‘op papier’ bij.",
  "tpPlaceHowTitle": "Zo gebruik je de instaptoets",
  "tpPlaceForms": "Houd beide versies bij de hand. Neem versie A af; versie B heeft voor elke stap met maar één opgave dezelfde soort opgave. Je kunt versie B later ook gebruiken voor een kind dat er niet was, of om de toets na het herhalen nog eens af te nemen.",
- "tpPlaceStartTitle": "Waar het kind begint"
+ "tpPlaceStartTitle": "Waar het kind begint",
+ "yearFormTitle": "{unit}, versie {form}",
+ "placeFormTitle": "{unit}, versie {form}"
 }

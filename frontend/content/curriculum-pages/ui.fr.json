@@ -46,5 +46,12 @@
  "moreTitle": "D'autres pages",
  "allPages": "Toutes les pages",
  "unitsLink": "Toutes les séquences",
- "pilotBanner": "Aperçu du format. Aucune page ne mène ici, et les moteurs de recherche sont priés de ne pas l'afficher."
+ "pilotBanner": "Aperçu du format. Aucune page ne mène ici, et les moteurs de recherche sont priés de ne pas l'afficher.",
+ "factTaught_one": "1 objectif avec des leçons ou des fiches",
+ "factParts_one": "1 domaine sur {m} avec des leçons",
+ "factObjectives_one": "Des leçons pour 1 objectif sur {m}",
+ "factNear_one": "Domaine préparé ou dépassé par nos leçons : 1",
+ "factOpen_one": "Domaine encore sans leçon : 1",
+ "factLessons_one": "1 leçon",
+ "partCount_one": "Des leçons pour 1 objectif sur {objectives} dans ce domaine"
 }

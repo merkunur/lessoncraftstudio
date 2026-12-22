@@ -49,6 +49,13 @@ const PAGES = [
     title: 'Centralt innehåll i teknik åk 1–3: översikt med lektioner',
     metaTitle: 'Centralt innehåll teknik åk 1–3 (Lgr22) med lektioner',
     metaDescription: 'Det centrala innehållet i teknik för åk 1–3 enligt Lgr22, kunskapsområde för kunskapsområde, med våra lektioner och arbetsblad och hur mycket de täcker.' },
+  // (2026-12-22) idrott och hälsa: the lessons stand in the NO and SO units (movement, water, ice, outdoor days, the
+  // body, health). Searched: "centralt innehåll idrott och hälsa" (report.sv.md)
+  { id: 'lgr22-idrott-13', registry: 'sv', framework: 'lgr22-idrott', subject: 'health', grades: ['1-3'], gradeLabel: 'årskurs 1–3', partsTitle: 'Kunskapsområden', status: 'live',
+    slug: 'centralt-innehall-idrott-och-halsa-ak-1-3',
+    title: 'Centralt innehåll i idrott och hälsa åk 1–3: översikt med lektioner',
+    metaTitle: 'Centralt innehåll idrott och hälsa åk 1–3 (Lgr22) med lektioner',
+    metaDescription: 'Det centrala innehållet i idrott och hälsa för åk 1–3 enligt Lgr22: rörelse, friluftsliv och utevistelse, hälsa och levnadsvanor, med våra lektioner och arbetsblad.' },
   // (2026-12-22) förskoleklass: its own part of Lgr22 (30 points in five areas), taught by the whole year of units.
   // Searched: "läroplan förskoleklass lgr22", "lgr22 förskoleklass" (report.sv.md, two strong heads)
   { id: 'lgr22-forskoleklass-f', registry: 'sv', framework: 'lgr22-forskoleklass', subject: 'preschool-class', grades: ['F'], gradeLabel: 'förskoleklass', partsTitle: 'Förskoleklassens områden', status: 'live',

@@ -9,9 +9,9 @@
    "position": "early",
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: starten av skoleåret",
-   "metaTitle": "Vikartime matematikk skolestart: starten av skoleåret",
-   "metaDescription": "Vikartime i matematikk for skolestart tidlig i skoleåret: 4 arbeidsark som repeterer det klassen kan, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: starten av skoleåret",
+   "metaTitle": "Vikaropplegg matematikk skolestart: starten av skoleåret",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart tidlig i skoleåret: 4 arbeidsark som repeterer det barna kan, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -47,9 +47,9 @@
    "position": "middle",
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: midten av skoleåret",
-   "metaTitle": "Vikartime matematikk skolestart: midten av skoleåret",
-   "metaDescription": "Vikartime i matematikk for skolestart midt i skoleåret: 4 arbeidsark som repeterer det klassen kan, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: midten av skoleåret",
+   "metaTitle": "Vikaropplegg matematikk skolestart: midten av skoleåret",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart midt i skoleåret: 4 arbeidsark som repeterer det barna kan, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -85,9 +85,9 @@
    "position": "late",
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: slutten av skoleåret",
-   "metaTitle": "Vikartime matematikk skolestart: slutten av skoleåret",
-   "metaDescription": "Vikartime i matematikk for skolestart mot slutten av skoleåret: 4 arbeidsark som repeterer det klassen kan, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: slutten av skoleåret",
+   "metaTitle": "Vikaropplegg matematikk skolestart: slutten av skoleåret",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart mot slutten av skoleåret: 4 arbeidsark som repeterer det barna kan, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -466,9 +466,9 @@
    "week": 1,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 1",
-   "metaTitle": "Vikartime matematikk skolestart, uke 1: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 1 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 1",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 1: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 1 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -506,9 +506,9 @@
    "week": 2,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 2",
-   "metaTitle": "Vikartime matematikk skolestart, uke 2: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 2 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 2",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 2: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 2 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -545,9 +545,9 @@
    "week": 3,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 3",
-   "metaTitle": "Vikartime matematikk skolestart, uke 3: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 3 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 3",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 3: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 3 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -585,9 +585,9 @@
    "week": 4,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 4",
-   "metaTitle": "Vikartime matematikk skolestart, uke 4: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 4 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 4",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 4: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 4 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -624,9 +624,9 @@
    "week": 5,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 5",
-   "metaTitle": "Vikartime matematikk skolestart, uke 5: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 5 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 5",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 5: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 5 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -664,9 +664,9 @@
    "week": 6,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 6",
-   "metaTitle": "Vikartime matematikk skolestart, uke 6: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 6 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 6",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 6: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 6 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -703,9 +703,9 @@
    "week": 7,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 7",
-   "metaTitle": "Vikartime matematikk skolestart, uke 7: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 7 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 7",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 7: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 7 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -743,9 +743,9 @@
    "week": 8,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 8",
-   "metaTitle": "Vikartime matematikk skolestart, uke 8: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 8 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 8",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 8: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 8 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -782,9 +782,9 @@
    "week": 9,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 9",
-   "metaTitle": "Vikartime matematikk skolestart, uke 9: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 9 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 9",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 9: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 9 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -821,9 +821,9 @@
    "week": 10,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 10",
-   "metaTitle": "Vikartime matematikk skolestart, uke 10: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 10 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 10",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 10: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 10 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -860,9 +860,9 @@
    "week": 11,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 11",
-   "metaTitle": "Vikartime matematikk skolestart, uke 11: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 11 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 11",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 11: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 11 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -899,9 +899,9 @@
    "week": 12,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 12",
-   "metaTitle": "Vikartime matematikk skolestart, uke 12: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 12 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 12",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 12: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 12 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -938,9 +938,9 @@
    "week": 13,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 13",
-   "metaTitle": "Vikartime matematikk skolestart, uke 13: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 13 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 13",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 13: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 13 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -977,9 +977,9 @@
    "week": 14,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 14",
-   "metaTitle": "Vikartime matematikk skolestart, uke 14: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 14 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 14",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 14: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 14 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1016,9 +1016,9 @@
    "week": 15,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 15",
-   "metaTitle": "Vikartime matematikk skolestart, uke 15: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 15 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 15",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 15: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 15 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1055,9 +1055,9 @@
    "week": 16,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 16",
-   "metaTitle": "Vikartime matematikk skolestart, uke 16: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 16 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 16",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 16: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 16 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1068,8 +1068,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:shape-naming",
-     "type": "K-368"
+     "point": "K:scene-search",
+     "type": "K-371"
     },
     {
      "key": "logic",
@@ -1094,9 +1094,9 @@
    "week": 17,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 17",
-   "metaTitle": "Vikartime matematikk skolestart, uke 17: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 17 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 17",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 17: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 17 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1134,9 +1134,9 @@
    "week": 18,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 18",
-   "metaTitle": "Vikartime matematikk skolestart, uke 18: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 18 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 18",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 18: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 18 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1173,9 +1173,9 @@
    "week": 19,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 19",
-   "metaTitle": "Vikartime matematikk skolestart, uke 19: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 19 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 19",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 19: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 19 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1213,9 +1213,9 @@
    "week": 20,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 20",
-   "metaTitle": "Vikartime matematikk skolestart, uke 20: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 20 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 20",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 20: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 20 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1252,9 +1252,9 @@
    "week": 21,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 21",
-   "metaTitle": "Vikartime matematikk skolestart, uke 21: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 21 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 21",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 21: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 21 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1291,9 +1291,9 @@
    "week": 22,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 22",
-   "metaTitle": "Vikartime matematikk skolestart, uke 22: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 22 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 22",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 22: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 22 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1304,8 +1304,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:odd-even-pairing",
-     "type": "K-016"
+     "point": "K:conservation",
+     "type": "K-445"
     },
     {
      "key": "numbers",
@@ -1330,9 +1330,9 @@
    "week": 23,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 23",
-   "metaTitle": "Vikartime matematikk skolestart, uke 23: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 23 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 23",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 23: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 23 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1369,9 +1369,9 @@
    "week": 24,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 24",
-   "metaTitle": "Vikartime matematikk skolestart, uke 24: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 24 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 24",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 24: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 24 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1408,9 +1408,9 @@
    "week": 25,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 25",
-   "metaTitle": "Vikartime matematikk skolestart, uke 25: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 25 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 25",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 25: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 25 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1448,9 +1448,9 @@
    "week": 26,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 26",
-   "metaTitle": "Vikartime matematikk skolestart, uke 26: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 26 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 26",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 26: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 26 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1487,9 +1487,9 @@
    "week": 27,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 27",
-   "metaTitle": "Vikartime matematikk skolestart, uke 27: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 27 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 27",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 27: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 27 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1527,9 +1527,9 @@
    "week": 28,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 28",
-   "metaTitle": "Vikartime matematikk skolestart, uke 28: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 28 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 28",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 28: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 28 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1566,9 +1566,9 @@
    "week": 29,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 29",
-   "metaTitle": "Vikartime matematikk skolestart, uke 29: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 29 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 29",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 29: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 29 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1605,9 +1605,9 @@
    "week": 30,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 30",
-   "metaTitle": "Vikartime matematikk skolestart, uke 30: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 30 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 30",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 30: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 30 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1644,9 +1644,9 @@
    "week": 31,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 31",
-   "metaTitle": "Vikartime matematikk skolestart, uke 31: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 31 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 31",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 31: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 31 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1683,9 +1683,9 @@
    "week": 32,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 32",
-   "metaTitle": "Vikartime matematikk skolestart, uke 32: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 32 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 32",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 32: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 32 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1722,9 +1722,9 @@
    "week": 33,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 33",
-   "metaTitle": "Vikartime matematikk skolestart, uke 33: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 33 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 33",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 33: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 33 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -1761,9 +1761,9 @@
    "week": 34,
    "form": "lesson",
    "subject": "math",
-   "title": "Vikartime i matematikk, skolestart: uke 34",
-   "metaTitle": "Vikartime matematikk skolestart, uke 34: repetisjon",
-   "metaDescription": "Vikartime i matematikk for skolestart, uke 34 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
+   "title": "Vikaropplegg i matematikk, skolestart: uke 34",
+   "metaTitle": "Vikaropplegg matematikk skolestart, uke 34: repetisjon",
+   "metaDescription": "Vikaropplegg i matematikk for skolestart, uke 34 i skoleåret: 4 arbeidsark som bare repeterer det barna har gjort før, 45 minutter, med ferdig vikaropplegg.",
    "blocks": [
     {
      "key": "morning",
@@ -2297,8 +2297,7 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420",
-     "title": "Hjelp julenissen med å finne sleden"
+     "type": "G1-420"
     }
    ]
   },
@@ -3398,8 +3397,7 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420",
-     "title": "Hjelp julenissen med å finne sleden"
+     "type": "G1-420"
     }
    ]
   },
@@ -6138,84 +6136,6 @@
      "minutes": 15,
      "point": "3:scaled-graphs",
      "type": "G3-332"
-    },
-    {
-     "key": "logic",
-     "minutes": 10,
-     "point": "3:two-attribute-sort",
-     "type": "G3-353"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "3:logic-grids",
-     "type": "G3-378"
-    }
-   ]
-  },
-  {
-   "id": "ma3-uke-39",
-   "slug": "vikartime-matematikk-3-trinn-uke-39",
-   "status": "pilot",
-   "grade": "3",
-   "position": "week",
-   "week": 39,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Vikartime i matematikk, 3. trinn: uke 39",
-   "metaTitle": "Vikartime matematikk 3. trinn, uke 39: repetisjon",
-   "metaDescription": "Vikartime i matematikk for 3. trinn, uke 39 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:doubles-halves",
-     "type": "G1-451"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "3:right-angles",
-     "type": "G3-341"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "3:area-model",
-     "type": "G3-313"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "2:logic-grid",
-     "type": "G2-319"
-    }
-   ]
-  },
-  {
-   "id": "ma3-uke-40",
-   "slug": "vikartime-matematikk-3-trinn-uke-40",
-   "status": "pilot",
-   "grade": "3",
-   "position": "week",
-   "week": 40,
-   "form": "lesson",
-   "subject": "math",
-   "title": "Vikartime i matematikk, 3. trinn: uke 40",
-   "metaTitle": "Vikartime matematikk 3. trinn, uke 40: repetisjon",
-   "metaDescription": "Vikartime i matematikk for 3. trinn, uke 40 i skoleåret: 4 arbeidsark som bare repeterer det klassen har lært, 45 minutter, med ferdig vikaropplegg.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "3:arithmetic-patterns",
-     "type": "G3-327"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "3:classify-quadrilaterals",
-     "type": "G3-340"
     },
     {
      "key": "logic",

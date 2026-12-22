@@ -3014,6 +3014,16 @@
    "say": "”Räkna prickarna i tiorutan. De som är överstrukna tar vi bort. Hur många är kvar? Skriv talet.”",
    "first": "Rita en tioruta med sex prickar på tavlan. Stryk över två. Säg: ”Vi hade sex. Två försvann. Hur många är kvar?” Räkna dem som är kvar tillsammans och skriv 6 − 2 = 4. Säg att det lilla strecket betyder ta bort.",
    "stuck": "Barnet lägger fingret eller en papperslapp över de överstrukna prickarna och räknar bara dem som syns."
+  },
+  "1:our-town-places": {
+   "say": "”På bladet finns platser som många orter har. Läs skylten vid varje hus. Vad gör man där? Dra ett streck till rätt mening.”",
+   "first": "Fråga: ”Vilka platser finns på vår ort? Vad gör man där?” Skriv några av orden på tavlan. Läs meningarna på bladet högt och dra det första strecket tillsammans. Barnen väljer själva vilken plats de vill rita eller skriva om; ingen behöver berätta var den bor. Det andra bladet är till dig: där finns facit och korta fakta. Dela bara ut det första.",
+   "stuck": "Läs meningen för barnet och peka på två av husen. Fråga: ”Var gör man det här? Vad är det som avslöjar det?”"
+  },
+  "2:road-signs": {
+   "say": "”Läs varje mening. Vilket trafikmärke passar? Ringa in bara ett på varje rad.”",
+   "first": "Säg vad formerna betyder: röd trekant varnar, rund med röd kant förbjuder, blå visar vad som gäller eller vart man får gå och cykla. Läs den första meningen högt och låt klassen peka på märket.",
+   "stuck": "Läs meningen för barnet. Fråga: ”Är det något man ska se upp för, något man inte får göra, eller något som gäller just här?” Stryk först det märke som säkert inte passar."
   }
  }
 }

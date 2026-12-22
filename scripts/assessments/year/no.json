@@ -2449,6 +2449,14 @@
       "2:two-step-word-problems#regnefortellinger-til-100-3"
      ],
      "reason": "A competence aim after 2. trinn asks for sums from stories: the end check asks one story problem with its number sentence, the written method stays in the unit check."
+    },
+    {
+     "unit": "no2-addisjon-og-subtraksjon-til-100",
+     "lessons": [
+      "1:open-number-line#addisjon-og-subtraksjon-til-100",
+      "1:mental-math-to-100#addisjon-og-subtraksjon-til-100-3"
+     ],
+     "reason": "The end of 2. trinn asks plus and minus over a ten with two-digit numbers, not only whole tens."
     }
    ]
   },
@@ -2462,6 +2470,14 @@
       "2:two-step-word-problems#regnefortellinger-til-100-3"
      ],
      "reason": "As the end check of 2. trinn: one story problem."
+    },
+    {
+     "unit": "no2-addisjon-og-subtraksjon-til-100",
+     "lessons": [
+      "1:open-number-line#addisjon-og-subtraksjon-til-100",
+      "1:mental-math-to-100#addisjon-og-subtraksjon-til-100-3"
+     ],
+     "reason": "As the end check of 2. trinn: plus and minus over a ten."
     }
    ]
   },
@@ -2475,6 +2491,14 @@
       "3:times-tables"
      ],
      "reason": "The end check asks facts from the whole multiplication table, not only 2 and 5."
+    },
+    {
+     "unit": "no3-addisjon-og-subtraksjon-til-1000",
+     "lessons": [
+      "3:column-regrouping#addisjon-og-subtraksjon-til-1000-2",
+      "3:column-regrouping"
+     ],
+     "reason": "The written method with plus and minus, carrying and exchange, as 3. trinn ends."
     }
    ]
   },
@@ -2499,6 +2523,18 @@
       "1:sort-three-groups"
      ],
      "reason": "The end check asks the names of the shapes, a competence aim after 2. trinn, instead of sorting pictures."
+    }
+   ]
+  },
+  "year-3-math-middle": {
+   "place": [
+    {
+     "unit": "no3-addisjon-og-subtraksjon-til-1000",
+     "lessons": [
+      "3:column-regrouping#addisjon-og-subtraksjon-til-1000-2",
+      "3:column-regrouping"
+     ],
+     "reason": "The written method with plus and minus, carrying and exchange: the middle of the year comes after these lessons."
     }
    ]
   }

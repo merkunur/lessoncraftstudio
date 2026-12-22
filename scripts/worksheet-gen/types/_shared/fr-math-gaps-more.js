@@ -12,7 +12,9 @@ const soft = (h) => h.replace('style="', 'data-fm-soft="1" style="');
 /** a / b as one HTML part; a part in [ ] is a box to fill in */
 function frac(a, b, calc, fs = 20) {
   const part = (s) => { const m = /^\[(.*)\]$/.exec(s); return m ? X.ans(m[1], { w: Math.max(38, 22 + m[1].length * 11), h: 30, calc, keyText: m[1] }) : `<span class="fr-t" data-fr-glued="1" style="font-size:${fs}px;line-height:${Math.round(fs * 1.15)}px">${esc(s)}</span>`; };
-  return `<span data-dk-box data-fm-frac="${esc(`${a}/${b}`.replace(/[[\]]/g, ''))}" style="display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:0 4px">${part(a)}<span style="display:block;align-self:stretch;min-width:22px;height:2.4px;background:${INK}"></span>${part(b)}</span>`;
+  const pa = part(a), pb = part(b);
+  if (/^\[/.test(a) && /^\[/.test(b) && Array.isArray(X.page().keys)) { const l = X.page().keys; l.pop(); l[l.length - 1][1] = `${a}/${b}`.replace(/[[\]]/g, ''); }   // the key names the fraction, not two numbers
+  return `<span data-dk-box data-fm-frac="${esc(`${a}/${b}`.replace(/[[\]]/g, ''))}" style="display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:0 4px">${pa}<span style="display:block;align-self:stretch;min-width:22px;height:2.4px;background:${INK}"></span>${pb}</span>`;
 }
 /** a line with fractions: '3/5 + [1]/5 = 4/5' (the same line is what the gate computes) */
 function fq(s, o = {}) {

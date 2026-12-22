@@ -29,7 +29,7 @@ const KOPP = svg(s('M22 28 H66 V70 Q66 84 52 84 H36 Q22 84 22 70 Z', '#7CC7CF'),
 const BLOM = svg([0, 60, 120, 180, 240, 300].map((a) => `<ellipse cx="50" cy="20" rx="9" ry="13" fill="#D9538A" stroke="${INK}" stroke-width="2" transform="rotate(${a} 50 36)"/>`).join('') + `<circle cx="50" cy="36" r="8" fill="#FBC02D" stroke="${INK}" stroke-width="2"/>`, 'blomman utan stjälk');
 const D = { tak: svg(s('M10 66 L50 26 L90 66 Z', '#B5452F'), 'tak'), hjul: svg(`<circle cx="50" cy="50" r="32" fill="#4A4540" stroke="${INK}" stroke-width="3"/><circle cx="50" cy="50" r="13" fill="#D7DBDF" stroke="${INK}" stroke-width="2.4"/>`, 'hjul'), segel: svg(s('M34 84 V12 L78 74 Z', '#FFFFFF'), 'segel'), mun: svg(`<path d="M20 42 Q50 80 80 42" fill="none" stroke="#C0392B" stroke-width="7" stroke-linecap="round"/>`, 'mun'), ora: svg(`<path d="M36 26 Q76 24 76 50 Q76 76 36 74" fill="none" stroke="#2E8C96" stroke-width="10" stroke-linecap="round"/>`, 'handtag'), stjalk: svg(`<path d="M50 8 V94" stroke="#3E8E4E" stroke-width="6" stroke-linecap="round"/><path d="M50 66 Q72 44 84 54 Q74 72 50 72 Z" fill="#6DBB5A" stroke="${INK}" stroke-width="2"/>`, 'stjälk') };
 
-module.exports = batch('units-k-pennan', true, {
+module.exports = batch('units-k-pennan', 'f', {
   'K-387': { items: [
     P('Vilken pil pekar neråt?', [NER, UPP, HOGER]),
     P('Vilken pil pekar uppåt?', [UPP, HOGER, NER]),
@@ -43,14 +43,14 @@ module.exports = batch('units-k-pennan', true, {
     Y('Det viktigaste är att bli klar först.', false),
   ] },
   'K-385': { items: [
-    P('Vilket streck går uppifrån och ner?', [L.ner, L.sida, L.sne]),
-    P('Vilket streck går från sida till sida?', [L.sida, L.sne, L.ner]),
+    P('Vilket streck går rakt ner?', [L.ner, L.sida, L.sne]),
+    P('Vilket streck går rakt åt sidan?', [L.sida, L.sne, L.ner]),
     P('Vilket streck går snett?', [L.sne, L.ner, L.sida]),
     P('Vilken bild är ett kryss?', [L.kryss, L.plus, L.ring]),
     P('Vilken bild är ett plus?', [L.plus, L.kryss, L.sne]),
     P('Vilken linje är rak?', [L.sida, L.vag, L.spiral]),
     Y('Den här linjen är rak.', false, L.vag),
-    Y('Det här strecket går uppifrån och ner.', true, L.ner),
+    Y('Det här strecket går åt sidan.', true, L.sida),
     Y('Ett kryss har två streck.', true, L.kryss),
     Y('En stege kan man rita med raka streck.', true, 'tools/ladder'),
     Y('En boll kan man rita med bara raka streck.', false, 'toys/ball'),
@@ -63,7 +63,7 @@ module.exports = batch('units-k-pennan', true, {
     Y('Den här linjen har spetsar.', true, L.zick),
     Y('Den här linjen är en sicksack.', false, L.vag),
     Y('Vågen går mjukt upp och ner.', true, L.vag),
-    Y('Vid varje spets i sicksacken byter pennan håll.', true, L.zick),
+    Y('Vågen har runda bågar.', true, L.vag),
     Y('Den här linjen är en våg.', false, L.sida),
     Y('Sicksacken är alldeles rund.', false, L.zick),
   ] },
@@ -73,7 +73,7 @@ module.exports = batch('units-k-pennan', true, {
     P('Vilken bild är en kvadrat?', [L.kvadrat, L.tri, L.ring]),
     P('Vilken form saknar hörn?', [L.ring, L.romb, L.kvadrat]),
     P('Vilken form ser ut som en boll?', [L.ring, L.tri, L.romb]),
-    Y('En cirkel har inga hörn.', true, L.ring),
+    Y('En kvadrat har fyra hörn.', true, L.kvadrat),
     Y('Det här är en cirkel.', false, L.romb),
     Y('En triangel har tre hörn.', true, L.tri),
     Y('En kvadrat är rund.', false, L.kvadrat),
@@ -88,8 +88,8 @@ module.exports = batch('units-k-pennan', true, {
     Y('Den här linjen korsar sig själv.', true, L.atta),
     Y('Den här linjen har öglor.', false, L.zick),
     Y('Snigelns hus ser ut som en spiral.', true, 'insects and bugs/snail'),
-    Y('Det här är en spiral.', false, L.ring),
-    Y('Man kan rita en liggande åtta utan att lyfta pennan.', true, L.atta),
+    Y('Den här bilden är en spiral.', false, L.ring),
+    Y('Det här är en spiral.', true, L.spiral),
   ] },
   'K-428': { items: [
     P('Vad fattas på huset?', [D.tak, D.hjul, D.mun], HUS),

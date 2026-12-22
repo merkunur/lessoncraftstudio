@@ -73,7 +73,7 @@ module.exports = {
       'Les tallene på siden nedenfra og opp sammen: 0, 5, 10, 15. La fingeren gå fra toppen av den første søylen bort til tallene, og les av.',
       'La eleven legge en linjal langs toppen av søylen, helt bort til tallene.'),
     '3:time-to-minute': T('«Se hvilken time den korte viseren sist gikk forbi. Se så på den lange. Tell fem og fem til det siste tallet, og legg til én for hver lille strek. Sett ring rundt riktig tid.»',
-      'Tegn en klokke på tavla med den lange viseren to små streker etter 4. Tell sammen: «Fem, ti, femten, tjue … tjueen, tjueto.» Den korte er litt etter 9. «Klokka er 9:22.» Gjør så den første.',
+      'Tegn en klokke på tavla med den lange viseren to små streker etter 4. Tell sammen: «Fem, ti, femten, tjue … tjueen, tjueto.» Den korte er litt etter 9. «Klokka er ni tjueto, eller åtte på halv ti.» Skriv 9:22 ved siden av: Slik står det på arket. Gjør så den første.',
       'Skriv 5, 10, 15 og videre rundt en klokke på tavla. Eleven finner tallet rett før den lange viseren og teller de små strekene derfra.'),
     '3:times-tables': {
       ...T('«Dette er 5-gangen. Regn ut hvert gangestykke i hodet, og skriv svaret.»',

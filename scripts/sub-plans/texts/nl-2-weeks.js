@@ -246,6 +246,6 @@ module.exports = {
     },
     '2:time-5-min-quarter': T('“Kijk eerst naar de grote wijzer: staat hij op de 12, de 3, de 6 of de 9? Dan is het een heel uur, kwart over, half of kwart voor. Kijk dan naar de kleine wijzer en omcirkel de goede tijd.”',
       'Teken een klok op het bord met de grote wijzer op 3: “Kwart over, dat is 15 minuten na het hele uur.” Doe hetzelfde met de 9: “Kwart voor, dan zijn er 45 minuten voorbij.” Doe daarna samen de eerste klok.',
-      'Laat het kind met de grote wijzer kiezen wat er achter de dubbele punt komt: 00, 15, 30 of 45. Bij kwart voor staat de kleine wijzer al bijna op het volgende uur: kwart voor drie is 2:45.'),
+      'Laat het kind met de grote wijzer kiezen wat er achter de dubbele punt komt: 00, 15, 30 of 45. Bij kwart voor staat de kleine wijzer al bijna op het volgende uur: bij kwart voor drie staat er 2:45.'),
   },
 };

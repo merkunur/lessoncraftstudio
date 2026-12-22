@@ -35,8 +35,9 @@ const eqs = (list, o = {}) => { const c = o.cols || 2, w = Math.floor((W - (c - 
 function pb(rows, o = {}) {
   return col(rows.map((x, i) => { const nr = num(i), S = ty(x.s).replace(/(\d) (?=[a-zà-ÿ])/g, '$1\u00a0'), [a, b] = ty(x.a).split('[]'), im = x.pic ? X.fig(x.pic, o.ps || 54) : ''; X.page().printed.push(S, a, b);
     const w = W - 60 - (im ? (o.ps || 54) + 9 : 0), g = (z) => `<span class="fr-t" data-fr-glued="1" style="font-size:${o.fs || 18}px;line-height:24px;white-space:pre">${esc(z)}</span>`;
+    const mid = typeof x.mid === 'function' ? x.mid() : x.mid || '';   // after the letter, before the answer: the key of the teacher reads in that order
     const answer = `<span data-dk-box style="display:inline-flex;align-items:center">${g(a)}<span style="padding:0 5px;display:flex">${X.X.ans(ty(x.k), { w: o.w || Math.max(48, 24 + String(x.k).length * 12), h: 32, calc: `pb:${x.e}|${S}`, keyText: ty(x.k) + (x.ku ? ` ${x.ku}` : '') })}</span>${g(b)}</span>`;
-    return card(`<div style="align-self:flex-start;padding-top:2px">${nr}</div>${col([row([X.X.p(S, w, o.fs || 18, { lh: o.lh || 25, style: 'font-weight:700' }), im], 9), x.mid ? x.mid : '', o.room === 0 ? '' : work(o.room || 40, W - 60), answer], 5)}`, { pad: '7px 13px' }); }), o.gap || 8);
+    return card(`<div style="align-self:flex-start;padding-top:2px">${nr}</div>${col([row([X.X.p(S, w, o.fs || 18, { lh: o.lh || 25, style: 'font-weight:700' }), im], 9), mid, o.room === 0 ? '' : work(o.room || 40, W - 60), answer], 5)}`, { pad: '7px 13px' }); }), o.gap || 8);
 }
 /** room to draw or to calculate */
 const work = (h, w = W, lab = 'Je cherche') => `<div data-lc-open="1" style="display:flex">${K.drawBox(w, h, lab)}</div>`;

@@ -273,12 +273,12 @@ module.exports = {
     },
     '1:time-read': {
       ...T('“Kijk naar de klok. De grote wijzer staat op 12: dan is het precies een heel uur. De kleine wijzer zegt welk uur. Omcirkel de tijd die erbij hoort.”',
-        'Teken een klok op het bord met de grote wijzer op 12 en de kleine op 4. “Hoe laat is het? Vier uur. Dat schrijf je als 4:00.” Doe samen de eerste klok.',
+        'Teken een klok op het bord met de grote wijzer op 12 en de kleine op 4. “Hoe laat is het? Vier uur. Op een digitale klok zie je 4:00.” Doe samen de eerste klok.',
         'Laat het kind eerst de kleine wijzer aanwijzen en het getal zeggen waar hij staat. Dan zoekt het de tijd met dat getal en twee nullen.'),
       byType: {
         'G1-149': T('“Op deze klokken is het steeds half. De grote wijzer staat op de 6. De kleine wijzer staat midden tussen twee getallen. Omcirkel de goede tijd.”',
-          'Teken een klok op het bord met de grote wijzer op 6 en de kleine tussen 2 en 3. “Het is een half uur na twee uur. Wij zeggen half drie, en je schrijft 2:30.” Doe samen de eerste klok.',
-          'Laat het kind kijken langs welk getal de kleine wijzer het laatst is gekomen. Met dat getal begint de tijd: na de 2 is het 2:30, en dat heet half drie.'),
+          'Teken een klok op het bord met de grote wijzer op 6 en de kleine tussen 2 en 3. “Het is een half uur na twee uur. Dat is half drie. Op een digitale klok zie je 2:30.” Doe samen de eerste klok.',
+          'Laat het kind kijken langs welk getal de kleine wijzer het laatst is gekomen. Is dat de 2, dan is het half drie. Onder de klok staat dan 2:30.'),
         'G1-477': T('“Hier staan klokken en tijden in woorden. Lees elke klok en trek een lijn naar de woorden die erbij horen. Let op: er is één tijd te veel.”',
           'Teken een klok op half drie op het bord en zeg de tijd samen. Teken er ook een op kwart over drie. Doe daarna samen de eerste klok.',
           'Laat het kind eerst naar de grote wijzer kijken: staat die op 12, 3, 6 of 9? Dan weet het of het een heel uur, kwart over, half of kwart voor is. Daarna kijkt het naar de kleine wijzer.'),

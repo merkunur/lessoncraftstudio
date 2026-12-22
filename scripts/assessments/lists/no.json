@@ -60,6 +60,9 @@
   ],
   "G1-233": [
    "G1-234"
+  ],
+  "G2-500": [
+   "G2-501"
   ]
  },
  "sameGiven": [],
@@ -80,7 +83,9 @@
   "G2-260": "^(200|400|500|600|800|1000|1500)$",
   "G3-355": "^0\\d:",
   "G1-266": "^4\\|4\\|8$",
-  "G1-574": "^1:"
+  "G1-574": "^1:",
+  "G2-255": "^1:",
+  "G2-257": "^[12]:"
  },
  "pairKind": [],
  "sameLook": [
@@ -97,7 +102,9 @@
   "K-632": "→ (\\d+\\|)*\\d*0(\\||$)",
   "G2-502": "\\d \\d (0 − \\d \\d [1-9]|1 − \\d \\d [2-9]|2 − \\d \\d [3-9]|3 − \\d \\d [4-9]|4 − \\d \\d [5-9]|5 − \\d \\d [6-9]|6 − \\d \\d [7-9]|7 − \\d \\d [89]|8 − \\d \\d 9)",
   "G3-389": "^[^→]*(^|\\D)\\d*5(\\D|$)",
-  "G1-237": "→ \\d+:(15|45)$"
+  "G1-237": "→ \\d+:(15|45)$",
+  "G2-219": "→ <$",
+  "G1-114": "→ <$"
  },
  "mixKinds": [
   "K-368",
@@ -110,7 +117,27 @@
   "K-065",
   "G2-352",
   "G3-376",
-  "G1-237"
+  "G1-237",
+  "K-008",
+  "K-606",
+  "K-046",
+  "K-048",
+  "K-052",
+  "K-371",
+  "G1-232",
+  "K-443",
+  "G1-558",
+  "G1-559",
+  "G2-255",
+  "G2-257",
+  "G2-401",
+  "G2-219",
+  "G1-114",
+  "G2-221",
+  "G3-323",
+  "G3-357",
+  "G1-240",
+  "G2-518"
  ],
  "avoidPicturesOf": {
   "G3-342": [
@@ -197,7 +224,29 @@
    "peach",
    "clementine",
    "cranberry",
-   "pomegranate"
+   "pomegranate",
+   "lemon",
+   "lime",
+   "orange",
+   "kiwi",
+   "blueberry",
+   "coconut",
+   "peach",
+   "plum",
+   "melon",
+   "mango",
+   "grapefruit",
+   "papaya",
+   "clementine",
+   "apricot",
+   "nectarine",
+   "watermelon",
+   "fig",
+   "persimmon",
+   "cranberry",
+   "pomegranate",
+   "raspberry",
+   "blackberry"
   ],
   "K-013": [
    "persimmon",
@@ -1484,6 +1533,9 @@
    "skis",
    "chopsticks",
    "earrings"
+  ],
+  "G2-248": [
+   "watermelon"
   ]
  },
  "avoidNums": {
@@ -1581,7 +1633,7 @@
   "G2-388": 1,
   "G1-148": 2,
   "G1-413": 1,
-  "K-371": 1,
+  "K-371": 2,
   "K-075": 1,
   "G1-415": 1,
   "G2-211": 1,
@@ -1606,7 +1658,27 @@
   "G3-310": 1,
   "G3-376": 2,
   "G1-237": 2,
-  "G1-574": 1
+  "G1-574": 1,
+  "K-008": 2,
+  "K-606": 2,
+  "K-046": 2,
+  "K-048": 2,
+  "K-052": 2,
+  "G1-232": 2,
+  "K-443": 2,
+  "G1-558": 2,
+  "G1-559": 2,
+  "G2-255": 2,
+  "G2-257": 2,
+  "G2-401": 2,
+  "G2-219": 2,
+  "G1-114": 2,
+  "G2-500": 2,
+  "G2-221": 2,
+  "G3-323": 2,
+  "G3-357": 2,
+  "G1-240": 2,
+  "G2-518": 2
  },
  "onlyText": {
   "G2-223": "([1-9]00 \\+.*){2}",
@@ -1641,15 +1713,24 @@
  ],
  "askAgain": [
   "K-064",
-  "K-371"
+  "K-371",
+  "K-368"
  ],
  "avoidHtml": {
   "G2-347": "data-lcs-figure=\"boat\"",
   "G3-342": "data-lcs-shape=\"(pentagon|square|diamond|triangle)\"",
-  "G2-518": "data-lcs-regroup=\"(join|join-new|apart|compare)\"",
+  "G2-518": "nckind=\"x\"",
   "G2-262": "webp",
   "G1-383": "grid-column:1 / -1",
-  "G2-252": "^(?![^]*webp)"
+  "G2-252": "^(?![^]*webp)",
+  "G1-232": "nckind=\"x\"",
+  "G2-221": "nckind=\"x\"",
+  "G3-323": "nckind=\"x\"",
+  "G2-509": "nckind=\"x\"",
+  "G2-510": "nckind=\"x\"",
+  "G1-118": "nckind=\"x\"",
+  "G2-401": "nckind=\"x\"",
+  "G2-248": "data-lcs-noun=\"fruits"
  },
  "otherNums": [
   "G1-444",
@@ -1657,7 +1738,10 @@
   "G2-249",
   "G3-326",
   "G3-389",
-  "K-632"
+  "K-632",
+  "G2-518",
+  "G1-143",
+  "G1-266"
  ],
  "kindOnly": {
   "K-066": "*",
@@ -1682,13 +1766,12 @@
   "G1-229": "*",
   "G2-352": "nckind",
   "G2-312": "*",
-  "G1-114": "*",
   "G2-218": "*",
   "G1-351": "*",
   "G3-354": "*",
   "G2-296": "*",
   "G2-293": "*",
-  "K-371": "*",
+  "K-371": "nckind",
   "G2-262": "*",
   "G3-371": "*",
   "G3-376": "nckind",
@@ -1697,15 +1780,35 @@
   "G2-217": "*",
   "G1-228": "*",
   "G1-231": "*",
-  "G1-232": "*",
-  "G1-574": "*"
+  "G1-232": "nckind",
+  "G1-574": "*",
+  "K-008": "nckind",
+  "K-606": "nckind",
+  "K-046": "nckind",
+  "K-048": "nckind",
+  "K-052": "nckind",
+  "K-368": "nckind",
+  "K-443": "dir",
+  "G2-221": "nckind",
+  "G3-323": "nckind",
+  "G1-240": "kind",
+  "G1-143": "*",
+  "G2-509": "nckind",
+  "G2-510": "nckind",
+  "G2-518": "nckind",
+  "G3-357": "op",
+  "G2-255": "op",
+  "G2-257": "op",
+  "G1-118": "nckind",
+  "G2-401": "nckind"
  },
  "shapesOk": [
   "K-066",
   "K-067",
   "K-065",
   "K-308",
-  "K-371"
+  "K-371",
+  "K-368"
  ],
  "kindRegroup": [
   "G3-357",
@@ -1768,7 +1871,20 @@
   "G3-371",
   "G1-228",
   "G1-231",
-  "G1-232"
+  "G1-232",
+  "K-368",
+  "K-046",
+  "K-048",
+  "K-052",
+  "K-008",
+  "K-443",
+  "G2-221",
+  "G3-323",
+  "G1-240",
+  "G1-143",
+  "G1-118",
+  "G2-255",
+  "G2-257"
  ],
  "otherWords": [
   "G2-518",
@@ -1790,7 +1906,8 @@
   "G2-291": "toys",
   "K-063": "animals",
   "G1-155": "animals",
-  "G2-236": "bakery"
+  "G2-236": "bakery",
+  "G2-248": "animals"
  },
  "dropType": {
   "G1-477": "[from the French review] A page of clocks and words joined by lines: the cutter takes rows apart that belong together, so a clock can stand beside words that do not name it.",
@@ -1805,7 +1922,8 @@
   "K-019": "[from the English, German and Swedish reviews] A strip to 10 is below a lesson about counting to 20: the lesson's second worksheet is taken.",
   "K-050": "[from the French review] On its hardest level the big and the small picture of a long row are drawn at the same size: the lesson's second worksheet (up and down) is taken.",
   "G1-117": "[from the English, German and Swedish reviews] The number line runs to 20 in units that go to 10.",
-  "G1-116": "[from the English, German and Swedish reviews] The number line runs to 20 in units that go to 10."
+  "G1-116": "[from the English, German and Swedish reviews] The number line runs to 20 in units that go to 10.",
+  "G2-203": "[no-math-checks] The lesson adds over the ten; this worksheet has no sum that makes a new ten: the second worksheet is taken."
  },
  "onlyPictures": {
   "K-037": [
@@ -1941,6 +2059,7 @@
   },
   "nok-monstre-og-ukedager": {
    "K:patterns#monstre-og-ukedager-3": "[no-math-checks] Length: a check of this grade has at most 4 short parts; this lesson practises the same kind of task or is not among those that show most.",
+   "K:odd-even-pairing": "[no-math-checks] Length: a check of this grade has at most 4 short parts; this lesson practises the same kind of task or is not among those that show most.",
    "K:days-of-week": "[no-math-checks] Length: a check of this grade has at most 4 short parts; this lesson practises the same kind of task or is not among those that show most."
   },
   "nok-tallene-til-20": {
@@ -2040,7 +2159,7 @@
   },
   "no3-addisjon-og-subtraksjon-til-1000": {
    "2:subtract-with-blocks": "[no-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
-   "3:column-regrouping#addisjon-og-subtraksjon-til-1000-2": "[no-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
+   "2:column-method#addisjon-og-subtraksjon-til-1000-2": "[no-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
   },
   "no3-avrunding-og-likevekt": {
    "3:parity-of-sums": "[no-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
@@ -2120,7 +2239,7 @@
   "K-014": "Tell bildene. Tegn en tellestrek for hvert bilde.",
   "K-015": "Tell tellestrekene. Skriv hvor mange det er.",
   "K-445": "Tell hver gruppe og skriv hvor mange det er. Er det like mange? Sett ring rundt ✓ for ja eller ✗ for nei.",
-  "K-368": "Se på figuren. Hør på de tre navnene. Sett ring rundt navnet på figuren.",
+  "K-368": "Hør på navnet. Sett ring rundt figuren som heter det.",
   "K-265": "Fargelegg hver figur med fargen fra koden.",
   "K-371": "Se på bildet. Sett ring rundt formen det har.",
   "K-075": "Tell sidene på figuren. Skriv hvor mange det er.",
@@ -2310,8 +2429,8 @@
   "G2-293": "Regn ut hvor mye det er igjen av pengene. Sett ring rundt riktig svar.",
   "G2-294": "Er det nok penger? Sett ring rundt ja eller nei. Skriv så hvor mye pengene er til sammen.",
   "G2-472": "Sett ring rundt mynter som til sammen blir nøyaktig prisen.",
-  "G2-235": "Les av linjalen. Skriv hvor mange enheter lang tingen er.",
-  "G2-236": "Mål begge tingene. Skriv hvor mange enheter lengre den ene er enn den andre.",
+  "G2-235": "Les av linjalen. Skriv hvor mange enheter langt bildet er.",
+  "G2-236": "Mål begge bildene. Skriv hvor mange enheter lengre det ene er enn det andre.",
   "G2-518": "Les regnefortellingen. Skriv lengdene du vet i blokkmodellen, og et spørsmålstegn for den du skal finne. Skriv regnestykket og svaret.",
   "G2-261": "Legg sammen loddene på vekta. Skriv hvor mange gram tingen veier.",
   "G2-262": "Les av litermålet. Skriv hvor mye det er i det.",
@@ -2447,7 +2566,19 @@
   "G2-216": 24,
   "G2-217": 24,
   "G1-228": 24,
-  "G1-232": 24,
-  "G1-574": 32
- }
+  "G1-232": 72,
+  "G1-574": 32,
+  "G1-118": 32,
+  "G2-248": 16
+ },
+ "level": {
+  "G1-558": 3,
+  "G1-559": 3,
+  "K-443": 3,
+  "G2-401": 3,
+  "G3-357": 3
+ },
+ "needRegroup": [
+  "G3-357"
+ ]
 }

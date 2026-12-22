@@ -19,7 +19,7 @@ const li = (i) => Math.max(8, Math.min(14, i + LI));
 const seyes = (n, o = {}) => X.seyes(n, { ...o, i: li(o.i || 12) });
 const lines = (n, i = 12, o = {}) => seyes(n, { i, ...o });
 const begin = (s, w, n = 1, i = 12, m = 14) => row([`<span style="width:${w}px;display:flex">${t(typo1(s), 18)}</span>`, seyes(n, { i, w: W - w - 10, margin: m })], 10);
-const columns = (heads, keys, h, o = {}) => X.columns(heads, keys, h, { ...o, i: li(o.i || 11) });
+const columns = (heads, keys, h, o = {}) => X.columns(heads, keys, h, { ...o, i: li(o.i || 11) }).replace(/data-c3-key="[^"]*"/g, (m) => m.replace(/\., /g, ' ; '));
 
 const at = (list, v, level) => X.nth(list, v + 2 * (level - 1));
 const teal = (s, fs = 16) => `<span class="fr-t" data-dk-box data-fr-read="1" style="font-size:${fs}px;line-height:${fs + 5}px;color:${T.teal}">${esc(typo1(s))}</span>`;
@@ -65,7 +65,7 @@ const drawn = (label, w, h) => `<div data-lc-open="1">${K.drawBox(w, h, label)}<
 
 /** the keys as the teacher reads them: answers of one row separated by « ; », never « ., » ; « ligne 12 » after a colon */
 function tidyKeys(keys) {
-  const one = (k) => k.replace(/\.(?:, )/g, ' ; ').replace(/([!?…»])\s?, (?=\p{L}|«)/gu, '$1 ; '), out = [];
+  const one = (k) => k.replace(/\.(?:, )/g, ' ; ').replace(/([!?…»])\s?, (?=\p{Lu}|«)/gu, '$1 ; '), out = [];
   for (const [L, k0, r] of keys) {
     const k = one(k0), z = out[out.length - 1], q = L.replace(/[a-z]+$/, '');
     if (r && z && z[2] === r && z[0].replace(/[a-z]+$/, '') === q) { const plain = !/[\s.,;:!?»]/.test(z[1] + k); z[1] = z[1].replace(/([^.])\.$/, '$1') + (/^ligne \d/.test(k) ? ' : ' : plain ? ', ' : ' ; ') + k; } else out.push([L, k, r]);

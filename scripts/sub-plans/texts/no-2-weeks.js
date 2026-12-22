@@ -184,7 +184,7 @@ module.exports = {
     },
     '2:time-5-min-quarter': {
       ...T('«Se på den lange viseren først. Hvert tall på klokka er fem minutter. Se så hvilken time den korte viseren sist gikk forbi. Sett ring rundt riktig tid.»',
-          'Tegn en klokke på tavla med den lange viseren på 4, og tell sammen fra 12: «Fem, ti, femten, tjue.» Den korte står litt etter 7. «Da er det 7:20.» Gjør så den første klokka.',
+          'Tegn en klokke på tavla med den lange viseren på 4, og tell sammen fra 12: «Fem, ti, femten, tjue.» Den korte står litt etter 7. «Klokka er sju tjue, eller ti på halv åtte.» Skriv 7:20 ved siden av: Slik står det på arket. Gjør så den første klokka.',
           'Skriv 5, 10, 15 og videre til 55 rundt en klokke på tavla. Eleven leser minuttene der først og finner så timen. Til slutt sammenligner eleven med de tre tidene.'),
       byType: {
         'G2-250': T('«Se hvor den lange viseren peker. På 3 er det kvart over, og på 9 er det kvart på. Se så på den korte viseren. Sett ring rundt riktig tid.»',

@@ -9,7 +9,7 @@ module.exports = {
   loc: 'nl',
   points: {
     '3:add-subtract-time': T('“Lees eerst hoe laat het op de klok is. Daarnaast staat hoeveel tijd erbij komt of eraf gaat. Een h betekent uur. Reken uit hoe laat het dan is en schrijf de nieuwe tijd op.”',
-      'Teken een klok op 10:30 op het bord. “Twee uur eraf: 9:30, 8:30.” Doe er ook een met een half uur. Lees daarna samen de eerste klok en reken hem samen uit.',
+      'Teken een klok op het bord die half elf aanwijst. “Twee uur eraf: half tien, half negen.” Doe er ook een met een half uur. Lees daarna samen de eerste klok en reken hem samen uit.',
       'Laat het kind eerst de hele uren doen en dan pas de minuten. Het zet elke stap op een getallenlijn, met de tijd eronder.'),
     '3:area-model': T('“Elke rechthoek is verdeeld in vierkantjes. Tel hoeveel rijen er zijn en hoeveel vierkantjes er in een rij staan. Dat is de keersom. Reken hem uit.”',
       'Teken een rechthoek van 3 rijen met 4 vierkantjes op het bord. “Drie rijen van vier: 3 × 4 is 12.” Doe daarna samen de eerste opgave.',

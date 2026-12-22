@@ -594,7 +594,7 @@
     },
     {
      "step": 5,
-     "slot": 6,
+     "slot": 5,
      "unit": "fr2-tables-addition",
      "unitSlug": "calcul-mental-tables-d-addition-ce1",
      "lesson": 1,
@@ -606,7 +606,7 @@
     },
     {
      "step": 6,
-     "slot": 7,
+     "slot": 6,
      "unit": "fr2-tables-addition",
      "unitSlug": "calcul-mental-tables-d-addition-ce1",
      "lesson": 2,
@@ -618,7 +618,7 @@
     },
     {
      "step": 7,
-     "slot": 8,
+     "slot": 7,
      "unit": "fr2-tables-addition",
      "unitSlug": "calcul-mental-tables-d-addition-ce1",
      "lesson": 4,
@@ -627,15 +627,6 @@
      "type": "G1-220",
      "grade": "2",
      "tasks": 2
-    }
-   ],
-   "notBuilt": [
-    {
-     "slot": 5,
-     "unit": "fr1-tables-addition",
-     "lesson": 4,
-     "key": "1:missing-number-equations",
-     "title": "Le nombre manquant"
     }
    ],
    "forms": {
@@ -1005,7 +996,7 @@
    "steps": [
     {
      "step": 1,
-     "slot": 2,
+     "slot": 1,
      "unit": "fr1-nombres-jusqu-a-100",
      "unitSlug": "nombres-jusqu-a-100-cp",
      "lesson": 2,
@@ -1017,7 +1008,7 @@
     },
     {
      "step": 2,
-     "slot": 3,
+     "slot": 2,
      "unit": "fr2-nombres-jusqu-a-1000",
      "unitSlug": "nombres-jusqu-a-1000-ce1",
      "lesson": 3,
@@ -1029,7 +1020,7 @@
     },
     {
      "step": 3,
-     "slot": 4,
+     "slot": 3,
      "unit": "fr2-nombres-jusqu-a-1000",
      "unitSlug": "nombres-jusqu-a-1000-ce1",
      "lesson": 5,
@@ -1041,7 +1032,7 @@
     },
     {
      "step": 4,
-     "slot": 5,
+     "slot": 4,
      "unit": "fr2-nombres-jusqu-a-1000",
      "unitSlug": "nombres-jusqu-a-1000-ce1",
      "lesson": 9,
@@ -1053,7 +1044,7 @@
     },
     {
      "step": 5,
-     "slot": 6,
+     "slot": 5,
      "unit": "fr2-calcul-pose-1000",
      "unitSlug": "calcul-pose-jusqu-a-1000-ce1",
      "lesson": 1,
@@ -1065,7 +1056,7 @@
     },
     {
      "step": 6,
-     "slot": 7,
+     "slot": 6,
      "unit": "fr3-nombres-jusqu-a-10000",
      "unitSlug": "nombres-jusqu-a-10000-ce2",
      "lesson": 2,
@@ -1074,15 +1065,6 @@
      "type": "G3-325",
      "grade": "3",
      "tasks": 2
-    }
-   ],
-   "notBuilt": [
-    {
-     "slot": 1,
-     "unit": "fr1-nombres-jusqu-a-20",
-     "lesson": 5,
-     "key": "1:tens-and-ones",
-     "title": "Une dizaine et des unités : de 11 à 19"
     }
    ],
    "forms": {

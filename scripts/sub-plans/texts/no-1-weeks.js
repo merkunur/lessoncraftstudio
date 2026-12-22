@@ -185,11 +185,11 @@ module.exports = {
       'Staven er alltid ti, så den trenger ingen å telle. La eleven si «ti» og telle videre med enerne.'),
     '1:time-read': {
       ...T('«Se på klokka. Den lange viseren peker på 12. Da er det hel time. Den korte viseren viser hvilken time det er. Sett ring rundt riktig tid.»',
-          'Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire. Det kan vi skrive 4:00.» Gjør så den første klokka sammen.',
+          'Tegn en klokke på tavla med den lange viseren på 12 og den korte på 4. «Hva er klokka? Den er fire.» Skriv 4:00 ved siden av: Slik står det på arket. Gjør så den første klokka sammen.',
           'La eleven først peke på den korte viseren og si tallet. Så leter eleven etter tiden med det tallet og to nuller.'),
       byType: {
         'G1-149': T('«På disse klokkene er det alltid halv noe. Den lange viseren peker på 6, og den korte står midt mellom to tall. Sett ring rundt riktig tid.»',
-          'Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire. Vi skriver 3:30.» Gjør så den første klokka.',
+          'Tegn en klokke på tavla med den lange viseren på 6 og den korte mellom 3 og 4. «Klokka er halv fire. Det er en halv time igjen til fire.» Skriv 3:30 ved siden av: Slik står det på arket. Gjør så den første klokka.',
           'La eleven se hvilket tall den korte viseren sist gikk forbi. Det tallet skriver vi først: Har den passert 3, er det 3:30, og det heter halv fire.'),
         'G1-477': T('«Her er det klokker, og tiden står med ord. Les hver klokke, og trekk en strek til riktige ord. Pass på: Det er én tid for mye.»',
           'Tegn en klokke som viser halv tre, på tavla, og si tiden sammen. Tegn også en som viser kvart over tre. Gjør så den første klokka på arket.',

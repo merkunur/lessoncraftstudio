@@ -12,13 +12,14 @@ import { buildBreadcrumbSchema } from '@/lib/seo/breadcrumb-schema';
 import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { teacherFileHref } from '@/lib/teacher-files';
-import { THEME_SUBJECT, UnitPlan, UnitUi, fill, planFile } from '@/lib/units';
+import { THEME_SUBJECT, UnitPlan, UnitUi, fill, planFile, preschoolTexts } from '@/lib/units';
 import { LEVEL_KEY } from '@/components/units/UnitsHub';
 import { TeacherFileClicks } from '@/components/tracking/PathEvents';
 import TeacherGate from '@/components/teacher-gate/TeacherGate';
 import { getTeacherGate } from '@/lib/teacher-gate';
 
-export default async function UnitPlanPage({ locale, plan, ui }: { locale: string; plan: UnitPlan; ui: UnitUi }) {
+export default async function UnitPlanPage({ locale, plan, ui: texts }: { locale: string; plan: UnitPlan; ui: UnitUi }) {
+  const ui = plan.subject === THEME_SUBJECT ? preschoolTexts(texts) : texts;
   const [tLevel, tTier, tBreadcrumb] = await Promise.all([
     getTranslations({ locale, namespace: 'seo.educational_level' }),
     getTranslations({ locale, namespace: 'pricingPage.tier' }),

@@ -61,7 +61,7 @@ const rule = (lines, size = 17) => { [].concat(lines).forEach((s) => X.page().pr
 function text(title, body, o = {}) {
   const fs = o.fs || 18, lh = o.lh || Math.round(fs * 1.5), list = [].concat(body); X.page().printed.push(title || '', ...list);
   const head = title ? `<div class="fr-t" data-dk-box data-fr-read="1" style="font-size:${fs + 2}px;line-height:${lh + 2}px;color:${T.teal}">${esc(title)}</div>` : '';
-  const line = (s, i) => (o.num ? `<div style="display:flex;gap:10px"><span class="fr-t" style="width:20px;font-size:14px;line-height:${lh}px;color:${T.teal};text-align:right">${i + 1}</span><div class="fr-p" data-dk-box data-c3-verse="1" data-fr-read="1" style="font-size:${fs}px;line-height:${lh}px">${esc(s)}</div></div>` : `<div class="fr-p" data-dk-box${o.verse ? ' data-c3-verse="1"' : ''} data-fr-read="1" style="font-size:${fs}px;line-height:${lh}px">${o.html ? o.html(s, i) : esc(s)}</div>`);
+  const line = (s, i) => (o.num ? `<div style="display:flex;gap:10px"><span class="fr-t" style="width:20px;font-size:15px;line-height:${lh}px;color:${T.teal};text-align:right">${i + 1}</span><div class="fr-p" data-dk-box data-c3-verse="1" data-fr-read="1" style="font-size:${fs}px;line-height:${lh}px">${esc(s)}</div></div>` : `<div class="fr-p" data-dk-box${o.verse ? ' data-c3-verse="1"' : ''} data-fr-read="1" style="font-size:${fs}px;line-height:${lh}px">${o.html ? o.html(s, i) : esc(s)}</div>`);
   const w = o.w || W, img = o.pic ? `<div style="flex-shrink:0;line-height:0">${fig(o.pic, o.ps || 84)}</div>` : '';
   return K.card(`<div style="flex:1;display:flex;flex-direction:column;gap:${o.gap || 0}px">${head}${list.map(line).join('')}</div>${img}`, w, 'auto', '', `padding:9px 15px;display:flex;align-items:center;gap:14px;box-sizing:border-box;${o.style || ''}`);
 }
@@ -90,24 +90,25 @@ function labels(rng, rows, LAB, o = {}) {
   return col(l.map(([s, k, pic], i) => {
     const nr = num(i);
     const chips = X.pick(LAB, k, { fs: o.cfs || 16, h: o.ch || 32, pad: o.cpad || 11, minW: o.cw || 44, gap: 7, calc: `${o.calc || 'classe'}:${s}`, keyText: o.keyText ? o.keyText(s, k) : LAB[k] });
-    const body = o.wrap || o.below ? X.p(s, (o.below ? W - 60 : o.wrap) - (pic ? 52 : 0), fs, { lh: Math.round(fs * 1.34), html: o.html ? o.html(s) : undefined }) : t(s, fs, { html: o.html ? o.html(s) : undefined });
+    const body = o.wrap || o.below ? X.p(s, (o.below ? W - 60 : o.wrap) - (pic ? 52 : 0), fs, { lh: Math.round(fs * 1.34), style: 'font-weight:800', html: o.html ? o.html(s) : undefined }) : t(s, fs, { html: o.html ? o.html(s) : undefined });
     const im = pic ? fig(pic, o.ps || 42) : '';
     return card(o.below ? X.col(row([nr, im, body], 9) + `<div style="padding-left:23px">${chips}</div>`, 5) : `${nr}${im}<span style="flex:1;display:flex">${body}</span>${chips}`, { h: o.h || 'auto', pad: o.pad || '6px 12px' });
   }), o.gap || 6);
 }
 /** questions or sentences with a gap ___: rows { q, r, w, pic? }; the options under the sentence (o.beside: at its end) */
 function choose(rng, rows, o = {}) {
-  const m = Math.min(...rows.map((x) => x.w.length)) + 1, at = rows.length > 2 ? X.positions(rng, rows.length, m) : rows.map((x, i) => (X.page().v + X.page().sec + i * (1 + key(rows[0].q) % Math.max(1, m - 1))) % m), fs = o.fs || 18;
+  const m = Math.min(...rows.map((x) => x.w.length)) + 1, at = rows.length > 2 && m > 3 ? rows.map((x, i) => ([0, 2, 1, 3][i % 4] + (i >> 2) + X.page().v + X.page().sec) % m) : rows.length > 2 ? X.positions(rng, rows.length, m) : rows.map((x, i) => (X.page().v + X.page().sec + i * (1 + key(rows[0].q) % Math.max(1, m - 1))) % m), fs = o.fs || 18;
   return col(rows.map((x, i) => {
     const nr = num(i), p = X.place(rng, x.r, x.w.slice(0, m - 1), at[i]);
-    const q = o.wrap || x.q.length > (o.long || 62) ? X.p(gapped(x.q), W - 62 - (x.pic ? (o.ps || 44) + 9 : 0), fs, { html: gapHtml(x.q), lh: Math.round(fs * 1.36) }) : t(gapped(x.q), fs, { html: gapHtml(x.q) });
+    const room = W - 62 - (x.pic ? (o.ps || 44) + 9 : 0) - (o.beside ? p.opts.reduce((n, y) => n + Math.max(o.cw || 44, y.length * (o.cfs || 17) * 0.57 + 2 * (o.cpad || 12) + 4) + (o.cgap || 8), 6) : 0);
+    const q = o.wrap || (o.beside ? gapped(x.q).length * fs * 0.52 + (/___/.test(x.q) ? 44 : 0) > room : x.q.length > (o.long || 62)) ? X.p(gapped(x.q), Math.floor(room), fs, { html: gapHtml(x.q), lh: Math.round(fs * 1.36), style: 'font-weight:800' }) : t(gapped(x.q), fs, { html: gapHtml(x.q) });
     const chips = X.pick(p.opts, p.right, { fs: o.cfs || 17, h: o.ch || 32, pad: o.cpad || 12, minW: o.cw || 44, gap: o.cgap || 8, vertical: o.vertical, calc: `${o.calc || 'q'}:${x.c || x.q}`, keyText: x.k });
     const im = x.pic ? fig(x.pic, o.ps || 44) : '';
     return card(o.beside ? `${nr}${im}<span style="flex:1;display:flex">${q}</span>${chips}` : `${nr}${im}${X.col(q + chips, 5)}`, { h: o.h || 'auto', pad: o.pad || '6px 12px' });
   }), o.gap || 6);
 }
 const gapped = (s) => s.replace(/___/g, '…');
-const gapHtml = (s) => esc(s).replace(/___/g, `<span style="display:inline-block;width:46px;border-bottom:2.5px solid ${T.ink};margin:0 2px">${NB}</span>`);
+const gapHtml = (s) => esc(s).replace(/___/g, `<span style="display:inline-block;width:46px;border-bottom:2.5px solid ${T.ink};margin:0 2px">${NB}</span>`).replace(/<\/span>[ \u00a0]([?!:;])/g, `</span><span>${NB}$1</span>`);
 /** sentences with one or more boxes to write in: s = 'Les enfants jou[ent] dans la cour.'; the key is what stands in [ ] */
 function gaps(s, o = {}) {
   const fs = o.fs || 19, bits = s.split(/(\[[^\]]*\])/); X.page().printed.push(s.replace(/\[[^\]]*\]/g, '…'));
@@ -149,7 +150,7 @@ function page(def, B, args, ctx) {
   const o = { level: difficulty, v, unit }, inner = def.fn(o, ctx.rng, B), pg = X.page(), keys = pg.keys.map((k) => k.slice()), read = pg.read.map((r) => r.text), words = [...new Set(pg.printed)];
   const h = def.hint, ti = typeof def.title === 'function' ? def.title(unit) : def.title;
   const extraPages = X.teacher(typo1(ti), typo1(def.aim), typo1(typeof h === 'function' ? h(unit, difficulty) : typeof h === 'string' ? h : h[difficulty]));
-  return { bodyHtml: root(def.mode, inner, def.gap || 10), extraPages, meta: { mode: 'ce1-' + def.mode, unit: unit || null, level: difficulty, variant: v, keys, read, words } };
+  return { bodyHtml: root(def.mode, inner, def.gap || 10).replace(/>([^<{]+)</g, (m, s) => `>${s.replace(/ ([?!:;»])/g, NB + '$1').replace(/« /g, '«' + NB)}<`), extraPages, meta: { mode: 'ce1-' + def.mode, unit: unit || null, level: difficulty, variant: v, keys, read, words } };
 }
 const note = (s) => X.note(typo1(s));
 /** a part of an instruction that changes from copy to copy: counted among the printed words, so that two copies are told apart */

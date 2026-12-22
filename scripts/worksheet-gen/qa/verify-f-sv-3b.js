@@ -789,7 +789,7 @@ function pageFaults(id, lv, html) {
   if (mode === 'brev') { const k = child.find('[data-s3b-letter]').attr('data-s3b-letter'); want(k === (lv === 2 ? 'brev' : 'inbjudan'), `the letter is ${k}`); if (lv === 2 && /Mottagare:/.test(readsOf($) + $.text())) f.push('a receiver to choose on a page that writes to one fixed receiver'); }
   if (mode === 'recension') want(child.find('[data-s3b-review]').length === 1 && child.find('[data-s3b-cover]').length === 1, 'the review and the cover');
   if (mode === 'dator') {
-    const keys = child.find('[data-s3b-key]').toArray().map((e) => $(e).attr('data-s3b-key')); want(['skift', 'mellanslag', 'retur', 'sudda'].every((k) => keys.includes(k)), `the keys ${keys.join(', ')}`);
+    const keys = child.find('[data-s3b-key]').toArray().map((e) => $(e).attr('data-s3b-key')); want(['skift', 'mellanslag', 'retur', 'backsteg'].every((k) => keys.includes(k)), `the keys ${keys.join(', ')}`);
     if (lv === 2) { const p = child.find('[data-s3b-fixtext]'); const d = B.DATOR.find((x) => x.fix.right === p.attr('data-s3b-right')); if (!d) f.push('a text to fix the gate never read'); else { if (tokenDiff(textIn($, p) || d.fix.printed, d.fix.right) !== 5) f.push(`${tokenDiff(textIn($, p), d.fix.right)} faults in the text (the heading says five)`); if (!key.includes(d.fix.right)) f.push('the key does not give the right text'); } }
   }
   if (mode === 'handstil') { if (lv < 3) want(!!B.POEMS.find((p) => p.title === child.find('[data-s3b-poem]').attr('data-s3b-poem')), 'the poem'); if (lv > 1) want(child.find('[data-s3b-plain]').length >= 1, 'the plain lines'); }

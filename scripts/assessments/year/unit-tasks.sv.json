@@ -2276,7 +2276,7 @@
    ]
   },
   "sv-f-no-naturen-runt-oss": {
-   "of": "1cef3d0a3a556354",
+   "of": "30fba4e66af231f2",
    "A": [
     [
      "e9d936cf3ad5b6f9",
@@ -2284,7 +2284,7 @@
     ],
     [
      "298bc7d5f16b2298",
-     "35ebf512b5d8f21d"
+     "836270768e55eb78"
     ],
     [
      "b2c737f1141a715a",
@@ -2292,7 +2292,7 @@
     ],
     [
      "9a314f2787872f24",
-     "6e540a4620418f4e"
+     "f5510192ac265290"
     ]
    ],
    "B": [
@@ -2301,24 +2301,24 @@
      "b8a9f62319cff784"
     ],
     [
-     "759d0ec35be0938c",
-     "9fc5517951f8f44f"
+     "cb1058a0d414fb93",
+     "35ebf512b5d8f21d"
     ],
     [
      "299404dea54041f1",
      "0c3170d11e1cafde"
     ],
     [
-     "f51a53929fb43016",
-     "d81dac6e169a4294"
+     "68afc4e1c1b92709",
+     "f51a53929fb43016"
     ]
    ]
   },
   "sv-f-no-kroppen-och-vintern": {
-   "of": "2f9b28b9769f39c4",
+   "of": "283fb387ddd0b880",
    "A": [
     [
-     "ae762c104861b931",
+     "879f49fad4c29892",
      "20773b0c762b6022"
     ],
     [
@@ -2326,12 +2326,12 @@
      "c93f92af7614798d"
     ],
     [
-     "de58edaf0642b250",
-     "1761303c95ac673d"
+     "a156737732a2b305",
+     "b7621e0839c8092e"
     ],
     [
      "0cea77d35a926d6d",
-     "91fc1250de38e5b1"
+     "a3ebc21ff460bca7"
     ]
    ],
    "B": [
@@ -2340,21 +2340,21 @@
      "d70f0b2b4fecff67"
     ],
     [
-     "3843b7b74f4e7e15",
+     "75289a3eca07d84c",
      "106224dbf7d20e7a"
     ],
     [
-     "313d442a23d340c3",
-     "c2282844397d01af"
+     "be1bea2d8a38e1d5",
+     "313d442a23d340c3"
     ],
     [
-     "d5694ee147549127",
+     "d196f14a7002fbd7",
      "833322dca8f90c2f"
     ]
    ]
   },
   "sv-f-no-teknik-och-var": {
-   "of": "0fb290d40cfeaf51",
+   "of": "102b47bd48d1d807",
    "A": [
     [
      "01c560e5ed70be0c",
@@ -2362,7 +2362,7 @@
     ],
     [
      "0d6345b3d0b8877c",
-     "ab52cb8e515989a2"
+     "6bef2cef90923845"
     ],
     [
      "758f1ecdf6424cf1",
@@ -2370,37 +2370,37 @@
     ],
     [
      "6ec9e7ac4755600d",
-     "ca4d1ee3de2060f7"
+     "3de26cf879a5ccff"
     ]
    ],
    "B": [
     [
-     "42c98fc6e674ad5e",
+     "a27fd9bd8d194371",
      "5787a9a32645df0c"
     ],
     [
      "01ceac1eadb15b6f",
-     "6bef2cef90923845"
+     "cfcaa7bd2cc96c53"
     ],
     [
      "30aa3cce0a7cd34e",
-     "cc0eaa71852aea9d"
+     "3eb0e754a2ca8f54"
     ],
     [
-     "ecffbd1cd5c04c5c",
-     "1e81016fe34ade63"
+     "1e81016fe34ade63",
+     "ecffbd1cd5c04c5c"
     ]
    ]
   },
   "sv-1-no-hosten-i-naturen": {
-   "of": "f4a21efcfced5f1b",
+   "of": "5426ff1042ba6cea",
    "A": [
     [
-     "f747606273940bc7",
+     "5ee2ab1ffd2e332b",
      "eeeca9e7a1e595cd"
     ],
     [
-     "f87b4f598ef2be99",
+     "d16124fb136e2925",
      "53565c2c378af940"
     ],
     [
@@ -2412,22 +2412,22 @@
      "b6a63d59bd1cb046"
     ],
     [
-     "1fc1c61318caba7b",
-     "b06f72753b9925c0"
+     "1fd51855db994425",
+     "f7d268bcacd7c85c"
     ]
    ],
    "B": [
     [
      "4071b02dddd69722",
-     "49532bd97d71281f"
+     "ac172eb1cff28dfb"
     ],
     [
-     "e095d66aa6a7f072",
-     "6fe3b2167f7794b5"
+     "617bd7ee0094423e",
+     "df271f80afb41ef2"
     ],
     [
-     "c2832882d7730878",
-     "293e6fceb235844b"
+     "eb85ddbbe010cd4b",
+     "ef67d2d3f91b8435"
     ],
     [
      "b10783ce500c05ba",
@@ -2440,10 +2440,10 @@
    ]
   },
   "sv-1-no-kroppen-och-sinnena": {
-   "of": "4c493bafa78be99f",
+   "of": "bc0730ba2b4df8f2",
    "A": [
     [
-     "a83708e1e62a8d5b",
+     "b20cdf7a51aa71e1",
      "87757514b0ea0f59"
     ],
     [
@@ -2451,129 +2451,129 @@
      "452718acf4fc14f3"
     ],
     [
-     "19634a6757e5d4e7",
-     "45b1fdcae989a038"
+     "239136b55c0ab64a",
+     "c0f387c9e9196166"
     ],
     [
-     "c789602b34f6016c",
+     "d4ca510d1a174aa0",
      "05022be64e0e6bd2"
     ],
     [
-     "26eceea190dd371d",
+     "6c61010bf2406a4d",
      "fbc4f7bbcccce400"
     ]
    ],
    "B": [
     [
-     "4d3957fe2dc9b02c",
-     "558543e98ee16e26"
+     "558543e98ee16e26",
+     "637cd9c9f10bb0d5"
     ],
     [
-     "1e4337f20c907389",
-     "4847436ab0221a5a"
+     "4847436ab0221a5a",
+     "8b6939c1204069f8"
     ],
     [
-     "c0f387c9e9196166",
-     "b7944345e84a8c7b"
+     "f69b1b614c6e59e1",
+     "7ec50306a4ac3adb"
     ],
     [
      "f4443f065358f8da",
-     "0164bd0c939f806b"
+     "fe91d566743726b4"
     ],
     [
-     "098d502c0d6b1771",
-     "b5d4097e0476cecb"
+     "b5d4097e0476cecb",
+     "e118d7820930f66f"
     ]
    ]
   },
   "sv-1-no-is-sno-och-vatten": {
-   "of": "5aa3e790a75b9819",
+   "of": "f4f3243c1e461768",
    "A": [
     [
-     "ee98505edc084a83",
+     "730d39fd8c327d29",
      "ca3799703acba523"
     ],
     [
-     "a0ddb77b5ccd31ee",
-     "0dedf3b96cab0d45"
+     "83137139da384c04",
+     "ff8f17794929a8d0"
     ],
     [
      "0950f2abd12f7bed",
-     "4c93cd5152391e33"
+     "b2470ca3e66acfdf"
     ],
     [
-     "784af70ce98de16d",
+     "32ac392d6d1e6b43",
      "7741e30ac0c64f48"
     ]
    ],
    "B": [
     [
-     "e21c5a6d333195ef",
-     "3f960081070b2d77"
+     "da63d9b7ffd7d2a4",
+     "c74030b1ddeb5888"
     ],
     [
-     "09d9682c2ca60e32",
-     "cd8faa31522246fa"
+     "c951e8bb555b6ab5",
+     "09d9682c2ca60e32"
     ],
     [
      "68d986f9c3e7bd06",
      "4a34013b5fef8b6b"
     ],
     [
-     "a3092a54478e5aa7",
-     "95a666b787c0a901"
+     "95a666b787c0a901",
+     "4345102e63f229d4"
     ]
    ]
   },
   "sv-1-no-teknik-i-vardagen": {
-   "of": "66f17f24fa80e8b1",
+   "of": "069c7b0a4c527d89",
    "A": [
     [
-     "60fddb3ac65e5a56",
-     "f8748c7b7d56ee58"
+     "d111a9ecb078e578",
+     "5405496a108e6765"
     ],
     [
-     "42a0706628bd2429",
-     "aa82f87f0644e63b"
+     "5e8408bdbb3f23dd",
+     "9925de151e59fa71"
     ],
     [
      "91fec9374cf38df9",
-     "fcbca8f5f081ec54"
+     "c25e5b49039d2ed9"
     ],
     [
-     "fdbe59998ce700b8",
-     "0f60a015f2a8fb94"
+     "7a8de49fbdc7b668",
+     "a91b6e00c8aff544"
     ]
    ],
    "B": [
     [
      "f223df9c966474d4",
-     "98160a9dde2be26d"
+     "30b2b7463356fcbc"
     ],
     [
-     "6f00a4527f84f23b",
-     "d052d88fa57a66a1"
+     "aa82f87f0644e63b",
+     "71787a1d959b125f"
     ],
     [
-     "4b4523f6fe340533",
-     "ee9102fb6bc122ba"
+     "ad13f64856269821",
+     "b485e0ff45ff7c7b"
     ],
     [
-     "4c127dbb091043f6",
-     "b7053bf94085d904"
+     "0f60a015f2a8fb94",
+     "4c127dbb091043f6"
     ]
    ]
   },
   "sv-1-no-varen-i-naturen": {
-   "of": "705ae78d38f34760",
+   "of": "e7c704d89b9c7d8c",
    "A": [
     [
      "68ac109671c55386",
      "75ffcca598b20640"
     ],
     [
-     "172e55c8293b4a65",
-     "356a740daeff880d"
+     "d105db1071459ef1",
+     "08e633bd9c59fd59"
     ],
     [
      "ff7331283769d3fb",
@@ -2586,32 +2586,32 @@
    ],
    "B": [
     [
-     "618626508f229407",
-     "5d3a4bde6c0a4a17"
+     "5d3a4bde6c0a4a17",
+     "90933701f11997ec"
     ],
     [
-     "9594e0b6bc528732",
-     "2ff6cfe0f88b204e"
+     "31307a0f0ffa4be7",
+     "9594e0b6bc528732"
     ],
     [
      "2f431281df58a919",
      "8c0df8681c434840"
     ],
     [
-     "3ec2cf47bbfef9da",
-     "93130a79adb26f84"
+     "a45aada2c880c712",
+     "8146bb43dacc6f7c"
     ]
    ]
   },
   "sv-2-no-skogen": {
-   "of": "3d21b8e9e4486c62",
+   "of": "6cc9cb7372d7a95a",
    "A": [
     [
-     "f9d14978972f25db",
-     "b94ebcd04aaf2ad2"
+     "a478be2d77a2b346",
+     "f49c5570450cbec5"
     ],
     [
-     "b8cbb341c34158bc",
+     "744112425db58289",
      "1daede0e6e8c387e"
     ],
     [
@@ -2619,116 +2619,116 @@
      "73afca814e0be20c"
     ],
     [
-     "cc3d27169ac97af5",
-     "1fabad0a514e081b"
+     "61b4247079320c47",
+     "577dee173cd10722"
     ],
     [
-     "d6bcc5a7eaf74170",
+     "b59e225fa9cc6d51",
      "ca268b519fee21fd"
     ]
    ],
    "B": [
     [
-     "7f12a43b47831f66",
-     "f49c5570450cbec5"
+     "4e550a2edb2c567e",
+     "0d2e727a283b5859"
     ],
     [
-     "e20b46ccfcfb63b7",
+     "d0b9d70df8cb98bc",
      "3aceaaaad8886929"
     ],
     [
      "bb3f5aa875b56f72",
-     "f88a2082b917584a"
+     "0063f126fbfe97b6"
     ],
     [
-     "577dee173cd10722",
-     "68275e6a99a284a4"
+     "1fabad0a514e081b",
+     "e4959af7a5fd2e77"
     ],
     [
-     "b0882da732910b1c",
-     "8fef40c2e951f40c"
+     "cb72efae4e2c3e5e",
+     "f06f82bb71035420"
     ]
    ]
   },
   "sv-2-no-vatten-och-luft": {
-   "of": "7ad1f306664ae633",
+   "of": "a012a802773c91de",
    "A": [
     [
-     "c2f89a7c70d800af",
-     "23e4a42758ade274"
+     "c60638fa879a222c",
+     "cbd4a999f0233aa4"
     ],
     [
-     "9ddcc8a538a3ba67",
+     "310b955b7490e47c",
      "0d628f4e9388c167"
     ],
     [
      "e17152468312610a",
-     "8d4c1c14761bf663"
+     "4dc1e3e161e1dc9d"
     ],
     [
-     "c2805dbccb81cecb",
-     "be2290475a9b623a"
+     "81fae22b3aaf3909",
+     "31f7a96212995a2e"
     ],
     [
-     "315dbc7358d643e5",
-     "000c738febfcb2e8"
+     "95ce28138827a7b0",
+     "5e7961d63761d232"
     ]
    ],
    "B": [
     [
-     "665ba497eb9c656f",
-     "e4458bd8b14d1883"
+     "b859f3581a3453bb",
+     "62efb8fea9bbbe2a"
     ],
     [
      "0423cdd62fa5e756",
      "842e7225e2db85fd"
     ],
     [
-     "d779c9b75503e434",
-     "10175014907837bf"
+     "66f23f76ab756981",
+     "d779c9b75503e434"
     ],
     [
-     "cf5bee34d882be47",
-     "6c9becfa1d522ffb"
+     "95445f695f6d5bd7",
+     "76dcadfe187531fa"
     ],
     [
-     "fb2bafded8caba52",
+     "57bb6b643edc3a8f",
      "e0af5e013363f59c"
     ]
    ]
   },
   "sv-2-no-ljus-och-ljud": {
-   "of": "28cb9cb3d27b014b",
+   "of": "92bb7ac0003f4118",
    "A": [
     [
      "04aef23e8aedc19b",
-     "64fc573bd69657c1"
+     "55525b42a3024813"
     ],
     [
      "c7863f974be010d6",
      "832290866b6b4f5e"
     ],
     [
-     "cd472672d7ec3fff",
-     "39deeee5e9c1c810"
+     "490a3b24fa878f0e",
+     "c73053b1de611730"
     ],
     [
      "aad80e7be6d0577d",
-     "f2d9fbf57fb176a4"
+     "4de3bcff9b5509c0"
     ]
    ],
    "B": [
     [
-     "2ffb2fc9cc725d4b",
-     "55525b42a3024813"
+     "7b45c3a7b21ac04c",
+     "4aea37db26cb0b1f"
     ],
     [
-     "08bd9efbdb31f44b",
-     "d2673642b009f995"
+     "23f234a6ff49cd6a",
+     "6725802f62b62c86"
     ],
     [
-     "c73053b1de611730",
-     "9dd52e143dcd0dcd"
+     "a50c3ca1d1ed51e2",
+     "259773b91a997c27"
     ],
     [
      "9af33fa78410a5a8",
@@ -2737,19 +2737,19 @@
    ]
   },
   "sv-2-no-magneter-och-mekanismer": {
-   "of": "4811f2c509e8c54c",
+   "of": "893a9d78e28bf178",
    "A": [
     [
-     "2a6636565178a325",
-     "6702fcf2d22e01f3"
+     "2d9541ad31f49def",
+     "f33bae210db2e736"
     ],
     [
-     "79fa8289f7210229",
-     "5416e0d926fdc91a"
+     "658e06caa04863a0",
+     "c6b44b61e3de28b3"
     ],
     [
-     "59c0b6c8ff874126",
-     "b369484418356693"
+     "4e3ce8580de8fc6c",
+     "41b273d13ff02048"
     ],
     [
      "7557072da44b6c14",
@@ -2758,37 +2758,37 @@
    ],
    "B": [
     [
-     "08f9c45a66a29ebe",
-     "7a68a156155e087b"
+     "51be9cdf21ad18ec",
+     "55c775e5f89e1396"
     ],
     [
-     "3dc52e2973658993",
-     "6fcfd0ff3268654e"
+     "a5f6539d09a43232",
+     "d9f7142301f32068"
     ],
     [
-     "692c1ab3fbc2f71a",
-     "1a84f8305e6d53b5"
+     "76f4ece05c2324b0",
+     "c5e2c64b38835e07"
     ],
     [
-     "041fc1611e5f8b55",
-     "a7eeacf384212d39"
+     "bff255ebae089971",
+     "c592160cea9a5792"
     ]
    ]
   },
   "sv-2-no-smadjur-och-blommor": {
-   "of": "d534b38c7cdcd0f8",
+   "of": "72853e6a1f974620",
    "A": [
     [
      "87ea08685661c9da",
      "326c24489e95e226"
     ],
     [
-     "86a80761620d64bf",
+     "0077d75e06fc7950",
      "91ac66f3eb51714b"
     ],
     [
      "26290dbd43d3387b",
-     "c8a565ab562ccf64"
+     "c41a9f41d7c82be0"
     ],
     [
      "f2e3026838388365",
@@ -2797,248 +2797,248 @@
    ],
    "B": [
     [
-     "9d2851d0a563eae6",
-     "d57919251f18758b"
+     "3859e0404379546a",
+     "23e267d8ec49d69f"
     ],
     [
-     "2a410d974f3c798f",
-     "284747c4ef41808e"
+     "284747c4ef41808e",
+     "34d58b667bc9c56e"
     ],
     [
      "fa13efb18dd5a72b",
-     "12c14d38f72614b5"
+     "42cf97db495d87aa"
     ],
     [
      "34807ad112da075e",
-     "df7542d61fc3afef"
+     "79233562dac3b385"
     ]
    ]
   },
   "sv-3-no-kroppens-organ": {
-   "of": "69246ebc00d080a5",
+   "of": "0cacf36ffca3abd4",
    "A": [
     [
-     "9a18331f505da093",
+     "b79367dffc362d21",
      "4e12c7b81867e1ac"
     ],
     [
-     "7c41b87d4f01a5e6",
-     "1b837470a62f4b0b"
+     "3f57eb7ce4d3bed8",
+     "69e2ba9db760bacf"
     ],
     [
-     "98bee4f4e225d17c",
-     "4803758969643af7"
+     "26ccd03bd15e00cd",
+     "4d317c88c8ac36d0"
     ],
     [
-     "07b9b52a5d694fe1",
+     "80608577bed102b0",
      "89baa76a7d10432d"
     ]
    ],
    "B": [
     [
-     "ec5fc0ec8cf097dd",
-     "d50b0f447d6a7b46"
+     "f496c56d8159839f",
+     "ec5fc0ec8cf097dd"
     ],
     [
-     "2171e40eca36dfae",
-     "5c71bbe99bd47f71"
+     "5c71bbe99bd47f71",
+     "d27a65e92729e33a"
     ],
     [
-     "4d317c88c8ac36d0",
-     "44c5dbab312701a6"
+     "e5bb0d59a879135d",
+     "073d1c16dca7ea1e"
     ],
     [
      "fe3a6925d84c4975",
-     "1c6c68f1d450669c"
+     "418adbefa16256cb"
     ]
    ]
   },
   "sv-3-no-kraft-och-rorelse": {
-   "of": "d9f8a8052888a52b",
+   "of": "7f6ff01e53fdf417",
    "A": [
     [
-     "5b77a7a5dbc261d9",
+     "13d9879dbe46d8a0",
      "456867330c15d32c"
     ],
     [
-     "db5bbb3af4364248",
-     "d6e1a99ce138b434"
+     "6cfbb70432fbcc09",
+     "a10effd3d35536c7"
     ],
     [
-     "42700cee90dd304c",
-     "a8e46591a8951b08"
+     "e3427ee2d2e4ccc2",
+     "f84ee090d1b9c2d4"
     ],
     [
-     "814d09e539fbc8e7",
+     "03472efbee0087a6",
      "04dcf0e47104f910"
     ]
    ],
    "B": [
     [
-     "5fa18e397bbeb0b6",
+     "99e39ad0f6d4390d",
      "9154f465d686f933"
     ],
     [
-     "50658143be0ef9dc",
-     "e76114022a496f4e"
+     "e76114022a496f4e",
+     "932469530b42bc27"
     ],
     [
-     "ac412480a4d55221",
-     "cca4838b064ffcc8"
+     "a8e46591a8951b08",
+     "dd0af82d247700b4"
     ],
     [
      "86997b7cccb7a76c",
-     "32a636512ec1fa3e"
+     "9add5773fde85b57"
     ]
    ]
   },
   "sv-3-no-rymden": {
-   "of": "fddde5bd6f81fbe0",
+   "of": "32108a50c0d16841",
    "A": [
     [
-     "d91740118c548cf7",
-     "48387f016ab33402"
+     "e57511c8c84f8c52",
+     "65b39b2ab252bc7a"
     ],
     [
      "cd58012b93c63743",
      "e55d149bb557b822"
     ],
     [
-     "8451b0b95810dba2",
+     "3c3bd54f0db4a7d1",
      "58cc92ff2407cb6b"
     ],
     [
-     "b9ee0b75b9aa3f93",
+     "0fbbefd764d00706",
      "b105aa9f4a8071ff"
     ]
    ],
    "B": [
     [
-     "7bff780eec49385d",
-     "87ab2150ed20728f"
+     "47a699fb83913b41",
+     "8a7068e02b58ebc8"
     ],
     [
      "b23aaa71f49746f3",
-     "14e8600e7566ffcf"
+     "2009966be46b4f21"
     ],
     [
-     "d29a8ad1162e2d20",
-     "461f5fb4c0390391"
+     "461f5fb4c0390391",
+     "188c9e6f5c674b7e"
     ],
     [
-     "ff8495e4d7500950",
-     "de7938f872bfb1c4"
+     "495a8b63261f8a76",
+     "abe7ac5487ba2315"
     ]
    ]
   },
   "sv-3-no-programmering-och-teknik": {
-   "of": "bff6853de8c9f6d5",
+   "of": "ad424a4352fb9616",
    "A": [
     [
-     "a4663584c120f6f5",
-     "0df2f873e18455b4"
+     "748e226214b96b27",
+     "7ac4a4ce3cfdf3d2"
     ],
     [
-     "cdb9f0b1b6eddb54",
+     "3a1b70aa6d3fce77",
      "e7081e3d733e5fcf"
     ],
     [
      "fe0f96b2a73ddf9b",
-     "6bfb4c07f4adba9a"
+     "55bb07999480b819"
     ],
     [
-     "d9664ce1a08fa4be",
+     "16e3219e967a2fe9",
      "56a2a0acc9503a45"
     ]
    ],
    "B": [
     [
-     "02a987c0a2f24bb4",
+     "0df2f873e18455b4",
      "cc0878d31e791dc3"
     ],
     [
      "188c7254e9877d3f",
-     "25ac049a25133fe1"
+     "5e83a993c3334f0c"
     ],
     [
-     "696437022713386d",
-     "a57979515658f002"
+     "ca3aeb5eadf7a39c",
+     "6bfb4c07f4adba9a"
     ],
     [
      "4de6184ee550401f",
-     "785529587ed2b340"
+     "0eda73d91519587b"
     ]
    ]
   },
   "sv-3-no-sjon-och-havet": {
-   "of": "ca7a7b4fc87af8cc",
+   "of": "d8e88ebf05acee71",
    "A": [
     [
      "d88bd55a1fce7262",
-     "029d769b403bcc1c"
+     "94a785c13811855b"
     ],
     [
-     "047c8ae378e96c9b",
-     "23f0cd06bab360ac"
+     "d35535bc522c278d",
+     "5273ae4ddd22f14e"
     ],
     [
-     "badbbd555168d076",
-     "0e81bfe07b464154"
+     "4bc8276a9c889cf4",
+     "f6c8c85865a23299"
     ],
     [
-     "26fd42c9dd9dbb5b",
-     "de8ac90f6ae29f86"
+     "855eee48521b78c3",
+     "aa0cf31501d45db4"
     ],
     [
      "50ffdb6d725e1efd",
      "87f28312ba01e731"
     ],
     [
-     "01c0cdc0d5a74324",
-     "4709ad8a36e4547f"
+     "9886de55fa407fda",
+     "bdf10f20b0ceb84c"
     ]
    ],
    "B": [
     [
-     "d47a92d1c4ebb98d",
-     "94a785c13811855b"
+     "e4a3644b9aadeccf",
+     "a6b739ff8336a887"
     ],
     [
-     "a69c8787e3a8d40b",
-     "bc729c8288b1396d"
+     "950eb3376fe81801",
+     "a69c8787e3a8d40b"
     ],
     [
-     "d4fed81ed29515ff",
-     "fdbef1f5cc012bba"
+     "b434140537ebf1df",
+     "ba3102f16468ab7e"
     ],
     [
      "8cbf6536447e6411",
-     "dbafcf8455ef9906"
+     "19deda50ab7924cd"
     ],
     [
-     "f47b79eb4aaa7dd4",
-     "88578ff990213b86"
+     "a22e19161bfaef93",
+     "886b1868693dae10"
     ],
     [
-     "4f28cfba1157b465",
-     "56439ab10354788c"
+     "4709ad8a36e4547f",
+     "bde0fc7da9038db2"
     ]
    ]
   },
   "sv-f-so-jag-du-och-vi": {
-   "of": "d81629577f2afc39",
+   "of": "d5d76a81a26afdef",
    "A": [
     [
      "264f62214d58934f",
-     "d2d7f7f3a9f4e2c6"
+     "1f45847720dbee61"
     ],
     [
      "64dd712c18a5f80a",
-     "39fcf99769a8ffb0"
+     "4e282dad72f45111"
     ],
     [
      "6ed1f636c6765e6b",
-     "752e794f280003ac"
+     "f19ebc8cde1b6369"
     ],
     [
      "42635fe77973b05b",
@@ -3047,15 +3047,15 @@
    ],
    "B": [
     [
-     "00c16e3dbe513891",
+     "3ff321c7b7547e56",
      "c653d66a5452e765"
     ],
     [
-     "eba33a0c57e61ed8",
-     "4e282dad72f45111"
+     "85e4ddb5083b6560",
+     "7b4e074a33d7a2a1"
     ],
     [
-     "f19ebc8cde1b6369",
+     "752e794f280003ac",
      "2ee9cd757baaf4a6"
     ],
     [
@@ -3065,7 +3065,7 @@
    ]
   },
   "sv-f-so-rattigheter-och-familj": {
-   "of": "bb1b965cb4c85d6b",
+   "of": "45299f1d3ca37a1e",
    "A": [
     [
      "49dffca2f8ccba0f",
@@ -3073,7 +3073,7 @@
     ],
     [
      "f303034338e0ecbc",
-     "aeb2da9ab9b7f921"
+     "d9090facdbedb6ee"
     ],
     [
      "4014af828ffa2004",
@@ -3090,12 +3090,12 @@
      "09006384916d0edd"
     ],
     [
-     "4a2eaa000d3ecc6d",
-     "1a9ce4bbacbce7ed"
+     "aeb2da9ab9b7f921",
+     "4a2eaa000d3ecc6d"
     ],
     [
-     "ce21ea3f2c13c572",
-     "ecdb1eaabb7408d7"
+     "ecdb1eaabb7408d7",
+     "ce21ea3f2c13c572"
     ],
     [
      "d0f72f5dbcb75a4c",
@@ -3104,7 +3104,7 @@
    ]
   },
   "sv-f-so-var-hemort": {
-   "of": "7829cf78314ca240",
+   "of": "db62902b75af0b16",
    "A": [
     [
      "a69049778f562252",
@@ -3120,7 +3120,7 @@
     ],
     [
      "317b19386d6fa1c1",
-     "d3d1cb86ed99da68"
+     "525bde6ac4e58545"
     ]
    ],
    "B": [
@@ -3129,72 +3129,72 @@
      "8883e57bf3a5b209"
     ],
     [
-     "4d4779141c5a1c90",
+     "6505ce8c72cb6fe6",
      "a3cd2f61df9f6f7d"
     ],
     [
-     "3542e6cd79044cee",
-     "98ba29f5741edfd2"
+     "654a7dd885295a82",
+     "3542e6cd79044cee"
     ],
     [
-     "525bde6ac4e58545",
-     "bbb0e4133473e4d0"
+     "8b339dca18c50d5b",
+     "b0b0042500b024ef"
     ]
    ]
   },
   "sv-1-so-vi-i-klassen": {
-   "of": "0245cda13a43340c",
+   "of": "f42dae2d6642bc86",
    "A": [
     [
-     "c9f4e46a276662b9",
-     "de45cab1a2a961a0"
+     "b1f4c49f6f058bb7",
+     "164ddb9760ab3cc4"
     ],
     [
-     "809647fcca47e008",
+     "2226edd28ee4e7dc",
      "f99b9ab25527f360"
     ],
     [
-     "216c82326dceae85",
+     "493bdf32e61741b2",
      "052aa9b3fe0a093b"
     ],
     [
-     "598962eb5fee40da",
+     "0a8e9120a9d4355e",
      "3bbed2ecb6ffd694"
     ],
     [
-     "e88ac6f594a316c6",
-     "372005fb19092811"
+     "c7593037411f2c07",
+     "e755649c65a03ddf"
     ]
    ],
    "B": [
     [
-     "164ddb9760ab3cc4",
-     "f1b3355dc15936b6"
+     "f762cee50b62d55e",
+     "72361b2acf08df71"
     ],
     [
-     "0026ab9d52906674",
-     "916404f711152eaf"
+     "cae2c720aa455b30",
+     "544b9bf378f217db"
     ],
     [
      "f08b5bd76d83a430",
-     "be45071c9770231d"
+     "f493a08d97ede1e7"
     ],
     [
-     "4db20d033473552c",
-     "0d4b0889b0bb6a60"
+     "8d60de94e2a0c940",
+     "4db20d033473552c"
     ],
     [
-     "e755649c65a03ddf",
-     "3f377ecccefd9665"
+     "3f377ecccefd9665",
+     "63ac9dbe7b494c3b"
     ]
    ]
   },
   "sv-1-so-hogtider-och-traditioner": {
-   "of": "3883e29a4a70e2d7",
+   "of": "90bd6df0889d93f4",
    "A": [
     [
-     "58b11d19fcced773",
-     "6bb364aa3a4a089c"
+     "9d3f785b9dbdae7d",
+     "18da98013b4e125f"
     ],
     [
      "3ab61bf78a010a71",
@@ -3202,34 +3202,34 @@
     ],
     [
      "ad2fbd83565f74c6",
-     "3175332bed37ff10"
+     "65aac7e88ee886c4"
     ],
     [
-     "c9d1a97972caa4ba",
+     "0c643fe164490ab6",
      "dde9ba2f785ecbad"
     ]
    ],
    "B": [
     [
-     "0650fe3390428ced",
-     "aade7269da36c1d5"
+     "6bb364aa3a4a089c",
+     "e5734f79a809d5ee"
     ],
     [
      "997e00b250f7a847",
-     "a1fbf242d37dd865"
+     "5cbaab71cd211a3d"
     ],
     [
-     "65aac7e88ee886c4",
-     "878143c5f3f9ab5b"
+     "cf2245c9c543aee5",
+     "78e8a1798bca4142"
     ],
     [
-     "ecb867097506440b",
-     "8988a3640817caac"
+     "16d48d9862590ac5",
+     "5cb95501c2bc98b6"
     ]
    ]
   },
   "sv-1-so-trafiken-och-skolvagen": {
-   "of": "d08716c067cbdd4d",
+   "of": "fa3e9c9270e1a55e",
    "A": [
     [
      "0766c4307fdb88f5",
@@ -3237,45 +3237,45 @@
     ],
     [
      "d1494024d646204d",
-     "c835bc5b34d7ea5a"
+     "42d6d39c2b3eface"
     ],
     [
-     "a6ed492783a27618",
+     "2b00d7ad01f3b316",
      "7df8e206d9914e87"
     ],
     [
-     "9efebaab450a093e",
+     "72015d62b3a641a2",
      "694d45e8cae982a9"
     ]
    ],
    "B": [
     [
-     "6126a3f549ada249",
+     "fa539b073fc66273",
      "ab6eff1a160702a1"
     ],
     [
-     "f551dacc41f965da",
-     "408a704c7f1f44fb"
+     "408a704c7f1f44fb",
+     "f551dacc41f965da"
     ],
     [
-     "f1e9d59fbdf14bb4",
-     "fe817ce05ce52a8b"
+     "fe817ce05ce52a8b",
+     "1b15dc15a5e089c5"
     ],
     [
-     "cd18a57abf84b291",
-     "6080817880940754"
+     "6080817880940754",
+     "cd18a57abf84b291"
     ]
    ]
   },
   "sv-1-so-familj-forr-och-nu": {
-   "of": "2149444354371866",
+   "of": "a947f39e409ac776",
    "A": [
     [
-     "3ee23712cd80192b",
+     "8a1a653a9fa2149e",
      "546d7b24f851c0a6"
     ],
     [
-     "8660c21c4135b9cf",
+     "692532b1b93f3f9a",
      "2f73d43b3f02c9d5"
     ],
     [
@@ -3283,54 +3283,54 @@
      "685b45f2d842f78b"
     ],
     [
-     "e174f2d9a359f73f",
+     "233bfd46b3b4fa9a",
      "b58da26f33ad9e3d"
     ],
     [
      "2c8ef8acb4c18eba",
-     "4dba86ee8549476a"
+     "d53c530c1ffe48f5"
     ]
    ],
    "B": [
     [
-     "2c4b4acf71c4ac64",
-     "c60966020cfda534"
+     "4db0c9867a7a9572",
+     "2c4b4acf71c4ac64"
     ],
     [
-     "27105fee48a74c96",
-     "8ea6239a1576a6f1"
+     "8ea6239a1576a6f1",
+     "e43e4f6b965fa1a0"
     ],
     [
      "f98f879daa737e17",
-     "2e980e8c48c75210"
+     "0bc9a0ba5e763c31"
     ],
     [
      "8a16714bb9dfa273",
-     "84d9704de15615d7"
+     "ff43db4f616045c2"
     ],
     [
-     "4b401167e591809b",
-     "2a1a2e60e3cc60ba"
+     "32a513c62ab5b07c",
+     "418a245cce3abe97"
     ]
    ]
   },
   "sv-1-so-naromradet-och-yrken": {
-   "of": "74f52645250d4490",
+   "of": "7300b0136ea27059",
    "A": [
     [
-     "e5c40035458341f5",
-     "cc5bc8512e37ef97"
+     "7893b838634e4976",
+     "2766f920955fa54b"
     ],
     [
      "52cb96e3a54781fa",
-     "475c5bc55adfcf99"
+     "906cd252a0068de9"
     ],
     [
-     "cb9afdb369df3eff",
+     "c83cbee491fc4318",
      "4f9caab8f7cc9bb2"
     ],
     [
-     "10b2917e39538696",
+     "8b039a82b1adaf97",
      "fe36ad2364194543"
     ]
    ],
@@ -3340,90 +3340,90 @@
      "b23978938f392aa0"
     ],
     [
-     "906cd252a0068de9",
+     "9c2440f5f0bfe300",
      "03c5e1230c497df9"
     ],
     [
-     "ae624ff9e0395e2e",
-     "ae4ade0389e43027"
+     "ae4ade0389e43027",
+     "90bec92bec70776c"
     ],
     [
      "5fe6b35c8aaa0967",
-     "49dd9d2bda598963"
+     "68226a1350b9004b"
     ]
    ]
   },
   "sv-2-so-demokrati-barnkonventionen": {
-   "of": "e96966c66a31d64d",
+   "of": "723b8f6316a67596",
    "A": [
     [
-     "b5c4c93774ea37da",
+     "edaaf00868f444f1",
      "a16ecf9458145673"
     ],
     [
-     "d650198eea210433",
-     "455e565dc54c067a"
+     "3e116ed9ec5885f5",
+     "9120eac2910f24cc"
     ],
     [
-     "66cffb3a0e520abf",
-     "274aaf7296c97d6e"
+     "e842e36ba3973145",
+     "60574b121ab958a7"
     ],
     [
-     "ba399dea16fa046f",
-     "e7ee442102130132"
+     "61fcc3b42c73979a",
+     "2fa80399c43db5e4"
     ]
    ],
    "B": [
     [
      "79d627165622c996",
-     "5c3ae56d42c3aafa"
+     "387d9f0255a435bb"
     ],
     [
-     "4141acad7e56ca9a",
-     "9a102cb217941db2"
+     "17962ff5a0a36640",
+     "4141acad7e56ca9a"
     ],
     [
-     "60574b121ab958a7",
-     "40c10533f10547c1"
+     "76ec2c4489400695",
+     "b3ffd26f53b3af66"
     ],
     [
-     "3a1955a0049b7c7c",
-     "e7e30c963fcc229f"
+     "e7ee442102130132",
+     "2b2a2425eb4efd66"
     ]
    ]
   },
   "sv-2-so-sverige-pa-kartan": {
-   "of": "572b3753383b9bc0",
+   "of": "106e4d929da3826a",
    "A": [
     [
-     "1a7f415674cf1e98",
-     "002e3c6e28b60004"
+     "acc3a12b50aeb65b",
+     "6eed6855cb06ba3e"
     ],
     [
-     "8c5efe52277c9050",
-     "b1644df9ec86a68b"
+     "28d47cc514d58c81",
+     "71343200b58007aa"
     ],
     [
-     "9544fcc3c0cc4389",
+     "643fedd10a4c771e",
      "1f436cb922fa1947"
     ],
     [
-     "abfe60c2ecc87d40",
+     "4401a456d427de33",
      "be6226fff3bf8426"
     ]
    ],
    "B": [
     [
-     "6eed6855cb06ba3e",
-     "16f1304dc6b89981"
+     "16f1304dc6b89981",
+     "42d3b39eeeb4da32"
     ],
     [
-     "4344e8494a42534a",
-     "17adb7360d50232f"
+     "2f68b32e5440af83",
+     "6bfadc8a6e9509d0"
     ],
     [
      "b3536bcf0e40d695",
-     "8a590471e976cf95"
+     "e6b19684031a8c82"
     ],
     [
      "49ba02834b1f9cf2",
@@ -3432,101 +3432,101 @@
    ]
   },
   "sv-2-so-religionernas-berattelser": {
-   "of": "77e8bc689b475ef1",
+   "of": "3636626b9e925587",
    "A": [
     [
-     "015557ebd564210f",
-     "13aba5ca615ea674"
+     "eb5c3a63fd47fd4b",
+     "62c58c8c431b61d1"
     ],
     [
-     "f2e8caf1c6d042aa",
-     "580aeb00045dd69d"
+     "885362917a047fef",
+     "01c231463ef21484"
     ],
     [
-     "5cf04f099b0f5369",
-     "63a0a3ce4ddbed7e"
+     "2bad24fd6009fffa",
+     "6ddaa241b30f764b"
     ],
     [
      "cb58cd51a6f11f94",
-     "8fb4afc1e5c04aee"
+     "556d5c7a36852561"
     ]
    ],
    "B": [
     [
-     "11103a1b41f82d32",
-     "132e48928c67c873"
+     "13aba5ca615ea674",
+     "11103a1b41f82d32"
     ],
     [
-     "3969e15ffc6e7dd3",
-     "f1f35bb9405ede6d"
+     "f1f35bb9405ede6d",
+     "32b41c9560f8a210"
     ],
     [
-     "14dd057fd2aa4eda",
-     "93affc5fccd54655"
+     "45eebb654ef27d29",
+     "f0823c974812eea1"
     ],
     [
-     "592fcfb6be93b6e4",
-     "404c469905bc81b1"
+     "404c469905bc81b1",
+     "19b5dafcf7d7d888"
     ]
    ]
   },
   "sv-2-so-hemortens-historia": {
-   "of": "3b91196e3aa1b644",
+   "of": "34b0f181a9194288",
    "A": [
     [
      "c5ef25da08c2a089",
      "70e5da893385b52d"
     ],
     [
-     "8225f1d5ae13758f",
-     "df4bac44159a7018"
+     "3351112ce6b18275",
+     "33aff4bd68c96795"
     ],
     [
      "d14543060e7ee4f1",
-     "31a99a8a5573d97d"
+     "78421ebd355715ff"
     ],
     [
-     "b018ce879aacefbb",
-     "3184e85b6a634cab"
+     "82adbb7ce78f62e2",
+     "33ae7316feb3445e"
     ]
    ],
    "B": [
     [
-     "e23cc791c79939c7",
-     "63bcc51b7a0235f8"
+     "72ee76f2d655d046",
+     "2377b7f3193d8315"
     ],
     [
-     "91fec9374cf38df9",
-     "dbf3f993b8d808b6"
+     "04a4c2711b042946",
+     "91fec9374cf38df9"
     ],
     [
      "de5548b76f78a8c2",
-     "eb7a8df2a1e610c8"
+     "a880fd92d02fb2eb"
     ],
     [
-     "38245571cc2be834",
-     "dd2a9f8e1437db6c"
+     "dd2a9f8e1437db6c",
+     "38245571cc2be834"
     ]
    ]
   },
   "sv-2-so-pengar-och-arbete": {
-   "of": "7d4f80b2bc016b35",
+   "of": "0a10c22e96bd8ef5",
    "A": [
     [
      "82b527e006c309b9",
      "af8a88b228ce1c01"
     ],
     [
-     "377c0967c9f3453a",
-     "1408e1ee689584ed"
+     "a282e8f818d464aa",
+     "ec08827a307f59ae"
     ],
     [
-     "e90a7bad610edc63",
-     "3b9b9535d7ae9388"
+     "e6f94f442914782a",
+     "20e7d52e2480e893"
     ],
     [
-     "ca59fb03e5503fc9",
-     "c85ff10ba5686b41"
+     "9cc453668226feed",
+     "3a32792d92d4e413"
     ]
    ],
    "B": [
@@ -3535,161 +3535,161 @@
      "4bded3f9a9a9d357"
     ],
     [
-     "a813bf0c928ecaaa",
-     "e1842eeafcd0df05"
+     "1408e1ee689584ed",
+     "cbc3178cf869c806"
     ],
     [
-     "c475d9896701ccba",
-     "3114f0bed2ebacee"
+     "a75a50e90afc8ca0",
+     "82b9ea2e0f2203a2"
     ],
     [
-     "69c789116c86d092",
-     "6aa68051942ca749"
+     "c85ff10ba5686b41",
+     "69c789116c86d092"
     ]
    ]
   },
   "sv-2-so-allemansratten-och-landskapet": {
-   "of": "8307bf3c8585c784",
+   "of": "d0e6f1508e5a6ee5",
    "A": [
     [
-     "770114ccd42d3029",
-     "10fc9e57ecd45366"
+     "400422591e9fe6da",
+     "b02ea29742dbda3f"
     ],
     [
-     "591979afbf3d84d8",
-     "138eaf0719b2f896"
+     "3c1eef3816f2210e",
+     "f0d458d805c4ce70"
     ],
     [
-     "b47b6196b42fa3b3",
-     "bfe2e92cd75d9add"
+     "711eaf90e51a41e4",
+     "6c10d14d69587a27"
     ],
     [
-     "733bdfd6b6bf87ed",
+     "16ff61b689e9b45f",
      "d8e7576b0e8a87f1"
     ]
    ],
    "B": [
     [
-     "8a06107a8cce9fed",
-     "7d6212a0ff04b4be"
+     "195ee7025211f2be",
+     "03a0a7a5d606043d"
     ],
     [
-     "f0d458d805c4ce70",
+     "a19010505b35035a",
      "8598420287a521d9"
     ],
     [
-     "6c10d14d69587a27",
-     "0217775356eed477"
+     "ac6ad821944dd27b",
+     "cab476a8fd97f307"
     ],
     [
-     "095ae9421f231fd6",
-     "9478b4f66e3ed285"
+     "9478b4f66e3ed285",
+     "236de0e3dcb2c9a3"
     ]
    ]
   },
   "sv-3-so-stenaldern": {
-   "of": "0ba7d08a3fa7366b",
+   "of": "09ad7b12136b6f4a",
    "A": [
     [
-     "e244a5d019ac2093",
-     "ac38598de9402f3d"
+     "8d5f666e7cef98c8",
+     "171252ac8b4d67f1"
     ],
     [
-     "482c4bd46c48cd3c",
-     "5e8b1288c8a0f462"
+     "5c2bf922e16f4687",
+     "c622bd11f9f24bcb"
     ],
     [
      "a5c0be4c345958e7",
-     "a0e71316a2eed06d"
+     "9e96bb183bf9c6f0"
     ],
     [
-     "04f614b48e6787bd",
-     "b32d9cd731d486b5"
+     "ed2c8ebadd8a6fb9",
+     "d07c61538f29ffc6"
     ]
    ],
    "B": [
     [
-     "a6e2de148ca890fb",
-     "1fc92925fd6e34db"
+     "ac38598de9402f3d",
+     "d3503f5d482bda8b"
     ],
     [
-     "c622bd11f9f24bcb",
-     "5a482ad1091baf92"
+     "5a482ad1091baf92",
+     "5e8b1288c8a0f462"
     ],
     [
-     "432991bd7112fe1d",
-     "d9f9941b8c1af2a5"
+     "c5fe0e25a2b1d5e5",
+     "a0e71316a2eed06d"
     ],
     [
-     "d07c61538f29ffc6",
+     "b32d9cd731d486b5",
      "0dfc5a50efddf680"
     ]
    ]
   },
   "sv-3-so-bronsalder-jarnalder-vikingar": {
-   "of": "2c4ca5527d68f54c",
+   "of": "4a2b91dc01538ba6",
    "A": [
     [
      "56d743081450e386",
      "701160185692f3a8"
     ],
     [
-     "5a33b0b7ff3fe11e",
-     "0b6a128b7e61e821"
+     "2f572c7cc4f572a4",
+     "72f656fb60a854c2"
     ],
     [
-     "0dec1f61f47cafd3",
-     "4d941d23a8fb36f4"
+     "3d0fd158f8484f78",
+     "02066617c7662eed"
     ],
     [
-     "26d4ebed035c478e",
-     "7ff20ad9a694704c"
+     "d78f9fe9c7386cb3",
+     "9a6c6b87e7796456"
     ],
     [
-     "352e38ed793e4f7f",
-     "ced8aaf9dadba22f"
+     "1fc49fccace53e91",
+     "495476258bcfa463"
     ]
    ],
    "B": [
     [
-     "b7b9ae57068aa16a",
-     "68bcac5a32ba027c"
+     "d535d989b5e3b773",
+     "be1a7e75de11fcbd"
     ],
     [
      "4a54ae03db1645a4",
-     "36d3bac92a9539c5"
+     "2ee9316f6822e930"
     ],
     [
-     "1752b98dfa2609cd",
-     "15285ec07bd6ef5c"
+     "3b7357c6992dba99",
+     "1752b98dfa2609cd"
     ],
     [
-     "9a6c6b87e7796456",
-     "588300e6444ecba1"
+     "7ff20ad9a694704c",
+     "c00f8190eaf5d9ec"
     ],
     [
-     "a52c58cef440f3f8",
-     "b9e96c3db0e939f3"
+     "3f2c8b08d8ef9e4e",
+     "08540a82d3a12213"
     ]
    ]
   },
   "sv-3-so-trygghet-i-samhallet": {
-   "of": "2ce174e553c8231e",
+   "of": "5e8927ece542ebb0",
    "A": [
     [
-     "5dc623a279a8bc4c",
-     "1bd2c207ed973d24"
+     "603e601fd48a7601",
+     "18a0f8bb3f646a16"
     ],
     [
-     "1a256886d9ec9a3b",
+     "1057b3186b3d2210",
      "dcd3736316bbd7bb"
     ],
     [
-     "4b184a2ecdd0ca74",
-     "26eef3922f900836"
+     "5c690b1f06df1d99",
+     "97e639e4a0117b54"
     ],
     [
-     "f5bc65c56ec29984",
+     "80df908b65e6876d",
      "c23bb531657e50eb"
     ],
     [
@@ -3703,71 +3703,71 @@
      "348d93681bf10704"
     ],
     [
-     "ae25f35cb7d7994e",
-     "3c79999f70113f93"
+     "88c9fa9f385c2da3",
+     "8e9cc41cdd31c3d4"
     ],
     [
-     "97e639e4a0117b54",
-     "549877f08f2a6f78"
+     "485a9c8d01d43256",
+     "2b4366e3ff806bb8"
     ],
     [
-     "31c08b30b741a3ec",
+     "bffa6b51bcffb1a1",
      "2954e2b6cb3ea0f4"
     ],
     [
-     "fbfd5cd75ab452a8",
-     "bb921a43ca4c68a8"
+     "bb921a43ca4c68a8",
+     "da5f0968f64823bd"
     ]
    ]
   },
   "sv-3-so-varlden-och-flytten": {
-   "of": "8c6841e584ed110b",
+   "of": "fabab5a4044dfedd",
    "A": [
     [
-     "dcb10cc2b6a31d9d",
-     "7e6b2fb129435b6f"
+     "2b81667d7b8b8d7a",
+     "b6efa00a6c59ae7e"
     ],
     [
-     "bcbaf1343afcbb5b",
+     "b2ae6546d74511d8",
      "1a70173b53dcbb5b"
     ],
     [
-     "8cb1554047e12424",
-     "12a573a75930a2ed"
+     "ab7847144da08efe",
+     "c8b6f81555e7f96f"
     ],
     [
-     "855945b2db79910f",
-     "ad23d74e24a03cad"
+     "73fddaefeff3fe0a",
+     "c6ce72eb2c0994b9"
     ]
    ],
    "B": [
     [
-     "b6efa00a6c59ae7e",
-     "2b2677413d134c41"
+     "7e6b2fb129435b6f",
+     "8675b0059e19637f"
     ],
     [
      "2fc1616ebd4b05ac",
-     "a8cf224f3bca6f6c"
+     "7aaa38bbb865009b"
     ],
     [
-     "830c01578fe721b3",
-     "8b2206a1d88bcd06"
+     "8b2206a1d88bcd06",
+     "830c01578fe721b3"
     ],
     [
-     "a4482e37f7da7a4c",
-     "519e18d130be3a8e"
+     "8a278cc210bed3ee",
+     "012039bdfd048bb5"
     ]
    ]
   },
   "sv-3-so-hallbar-framtid": {
-   "of": "5e26be02c3a84a33",
+   "of": "1f18c95021e58f80",
    "A": [
     [
-     "a482b9ce9c480735",
+     "e42281e6e8f4cb88",
      "2b59dcb2b53263b3"
     ],
     [
-     "0c3efbadc275444a",
+     "25be1f0604473029",
      "6456c27a14c7aa4c"
     ],
     [
@@ -3775,26 +3775,26 @@
      "4e2f05623e416646"
     ],
     [
-     "8c556da655926d54",
+     "2fc2e3f63ba5a673",
      "36a5a4d0b7bb5b9d"
     ]
    ],
    "B": [
     [
      "a21455bee536cbb7",
-     "1d4415ff46134452"
+     "e4617e5d1706e9a8"
     ],
     [
-     "c060a08905d51741",
+     "df265234688a981c",
      "07bc41bdcc84b264"
     ],
     [
      "13fd5ed1a491ea7b",
-     "187faa88fa8747c6"
+     "18d9bd6fbe46c669"
     ],
     [
-     "436034be7671fded",
-     "c3994875ca702d7b"
+     "484d9131e97529f8",
+     "41364dd815eea713"
     ]
    ]
   }

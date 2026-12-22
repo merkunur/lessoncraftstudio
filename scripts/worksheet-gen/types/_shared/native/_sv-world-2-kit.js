@@ -14,6 +14,7 @@ const ART = require('./_sv-world-2-art.js');
 const K = N.K, W = 675, { esc } = N;
 
 const CSS = `
+.w1 .c3-draw .l2-small{font-size:16px;line-height:19px;font-weight:800;color:#33302B !important}
 .w1 .c3-optw{font-size:16px;line-height:19px}
 .w1 .c3-letter{width:26px;height:26px;font-size:16px;line-height:18px}
 .w1-body{display:flex;flex-direction:column;min-height:0;width:${W}px}
@@ -30,13 +31,14 @@ const CURLS = /(?:<circle cx="[^"]*" cy="[^"]*" r="[^"]*" fill="[^"]*" stroke="[
 const curls = (h) => h.replace(CURLS, (run) => run.match(/<circle[^>]*>/g).filter((_, k) => k < 2 || k > 4).join(''));
 function fig(f, size, v = 0) {
   if (f.raw) return f.raw(size);
-  if (f.sc || f.osc) { const w = Math.round(size * 4 / 3); return `<div data-dk-box style="line-height:0;flex-shrink:0;width:${w}px;height:${size}px">${curls(f.sc ? KA.scene(f.sc, w, size, f.v !== undefined ? f.v : v) : ART.scene(f.osc, w, size, f.v !== undefined ? f.v : v))}</div>`; }
+  if (f.sc || f.osc) { size = Math.max(size, 55); const w = Math.round(size * 4 / 3); return `<div data-dk-box style="line-height:0;flex-shrink:0;width:${w}px;height:${size}px">${curls(f.sc ? KA.scene(f.sc, w, size, f.v !== undefined ? f.v : v) : ART.scene(f.osc, w, size, f.v !== undefined ? f.v : v))}</div>`; }
   if (f.obj) return `<div data-dk-box style="line-height:0;flex-shrink:0">${KA.obj(f.obj, size)}</div>`;
   if (f.form) return `<div data-dk-box style="line-height:0;flex-shrink:0"><svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 100 100" data-lcs-prim="ns-art" data-w1-form="${f.form.join(' ')}">${FORMS[f.form[0]](COL[f.form[1]], f.form[2] === 'liten' ? 0.52 : 1)}</svg></div>`;
   if (f.own) return `<div data-dk-box style="line-height:0;flex-shrink:0">${ART.own(f.own, size)}</div>`;
   return N.fig(f, size);
 }
 const figW = (f, size) => (isScene(f) ? Math.round(size * 4 / 3) : size);
+const bare = (t) => String(t || '').replace(/\.$/, '');   // a sentence inside a list of the Facit: no full stop before a comma
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
 
 /* ---------------------------------------------------------------- texts */
@@ -104,7 +106,7 @@ function sort(h, cols, rows, { colW, min = 58, max = 92, figMax = 86, big = fals
       return head + rows.map((r, i) => card(`<div style="display:flex;align-items:center;gap:12px;width:${leftW}px">${r.f ? fig(r.f, fs, i) : r.noLetter ? '' : letter(i)}${flexSent(r.text, big ? 'font-size:18px' : '')}</div>` + C.map((c, j) => `<div style="width:${cw}px;display:flex;justify-content:center">${N.S.tickOpt(c.text, j === r.key)}</div>`).join(''),
         `${grow(rh)}display:flex;align-items:center;padding:0 14px;`, `data-c3-item="r${i + 1}" data-c3-key="${esc(C[r.key].text)}"`)).join('');
     },
-    key: C.map((c, j) => { const a = rows.map((r, i) => (r.key === j ? (r.f ? r.short || r.text : 'abcdefgh'[i]) : null)).filter(Boolean); return a.length ? `${c.key || c.text}: ${a.join(', ')}` : ''; }).filter(Boolean).join(' · '),
+    key: C.map((c, j) => { const a = rows.map((r, i) => (r.key === j ? (r.f ? bare(r.short || r.text) : 'abcdefgh'[i]) : null)).filter(Boolean); return a.length ? `${c.key || c.text}: ${a.join(', ')}` : ''; }).filter(Boolean).join(' · '),
     words: rows.map((r) => r.short || r.text) };
 }
 /** match: draw a line. pairs: [{ l:{f,text}, r:{f,text} }] in the order of the left side; order = cross(n) */
@@ -173,7 +175,7 @@ function pick(h, items, { cols = Math.min(items.length, items.length === 4 ? 4 :
     body: (px) => { const ch = Math.floor(px / rows) - 9; let o = '';
       for (let r = 0; r < rows; r++) o += `<div style="display:flex;gap:10px;width:${W}px;${grow(ch)}">` + items.slice(r * cols, (r + 1) * cols).map((x, i) => { const fs = noF ? 0 : clamp(Math.min(ch - hh - 16, isScene(x.f) ? (cw - 16) * 0.75 : cw - 24), isScene(x.f) ? 56 : 48, figMax); return K.card((noF ? '' : fig(x.f, Math.floor(fs), r * cols + i)) + (slim ? cap(x.text, cw - 6, 'font-size:16px') + N.S.tickOpt(x.text, x.right, 26) : `<div style="display:flex;align-items:center;justify-content:center;gap:8px;width:${cw - 16}px">${N.S.tickOpt(x.text, x.right, 26)}<div class="w1-cap" data-dk-box style="text-align:left">${esc(x.text)}</div></div>`), cw, 'auto', '', `display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;padding:5px ${slim ? 2 : 6}px;`); }).join('') + '</div>';
       return o; },
-    key: items.filter((x) => x.right).map((x) => x.text).join(', '), words: items.map((x) => x.text) };
+    key: items.filter((x) => x.right).map((x) => bare(x.text)).join(', '), words: items.map((x) => x.text) };
 }
 /** a list to tick off: no right answer */
 function check(h, items, { cols = 3, min = 60, max = 120, figMax = 84 } = {}) {
@@ -214,7 +216,7 @@ function art(h, html, { min, max = min, key = '', words = [], wt = 1, attrs = ''
 /** the letters of a picture: a row of boxes, each with a thing to find. rows: [{ text, ans, f }] */
 function letters(h, rows, { cols = 2, min = 46, max = 60, figMax = 52 } = {}) {
   const n = Math.ceil(rows.length / cols), cw = Math.floor((W - (cols - 1) * 10) / cols), tl = Math.max(...rows.map((x) => est(x.text, cw - 76 - (x.f ? 56 : 0)))), m = Math.max(min, tl * 22 + 10);
-  return { kind: 'letters', h, min: n * (m + 7), max: n * (Math.max(max, m) + 7), w: n, body: (px) => { const rh = Math.floor(px / n) - 7; let o = ''; for (let r = 0; r < n; r++) o += `<div style="display:flex;gap:10px;width:${W}px;${grow(rh)}">` + rows.slice(r * cols, (r + 1) * cols).map((x, i) => K.card(`<div data-c3-item="b${r * cols + i + 1}" data-c3-key="${esc(x.ans)}" style="flex-shrink:0">${N.S.numBox(36)}</div>` + (x.f ? fig(x.f, clamp(rh - 6, 48, figMax), i) : '') + flexSent(x.text), cw, 'auto', '', 'display:flex;align-items:center;gap:10px;padding:0 10px;')).join('') + '</div>'; return o; }, key: rows.map((x) => `${x.short || x.text}: ${x.ans}`).join(' · '), words: rows.map((x) => (x.short || x.text) + '>' + x.ans) };
+  return { kind: 'letters', h, min: n * (m + 7), max: n * (Math.max(max, m) + 7), w: n, body: (px) => { const rh = Math.floor(px / n) - 7; let o = ''; for (let r = 0; r < n; r++) o += `<div style="display:flex;gap:10px;width:${W}px;${grow(rh)}">` + rows.slice(r * cols, (r + 1) * cols).map((x, i) => K.card(`<div data-c3-item="b${r * cols + i + 1}" data-c3-key="${esc(x.ans)}" style="flex-shrink:0">${N.S.numBox(36)}</div>` + (x.f ? fig(x.f, clamp(rh - 6, 48, figMax), i) : '') + flexSent(x.text), cw, 'auto', '', 'display:flex;align-items:center;gap:8px;padding:0 6px 0 10px;')).join('') + '</div>'; return o; }, key: rows.map((x) => `${x.short || x.text}: ${x.ans}`).join(' · '), words: rows.map((x) => (x.short || x.text) + '>' + x.ans) };
 }
 /** a rule printed on the page */
 const rule = (s) => ({ kind: 'rule', h: '', min: est(s, W - 50, 16) * 20 + 8, max: est(s, W - 50, 16) * 20 + 8, w: 0, body: () => N.safety(s), key: '', words: [] });
@@ -232,7 +234,7 @@ function compose(page, title, lv, out) {
   let k = 0; const nums = P.map((p) => (p.h && !p.plain ? ++k : 0));
   const gapOf = { sort: 6, steps: 6, choose: 9, match: 8, order: 10, tf: 6, ask: 6, pick: 9, check: 9, fill: 7, letters: 7 };
   const html = P.map((p, i) => `<div data-w1-part="${p.kind}" style="flex:${p.w || 0} 0 auto;display:flex;flex-direction:column;gap:7px">${p.h ? `<div style="display:flex;align-items:center;gap:8px;width:${W}px">${k > 1 && nums[i] ? K.num(nums[i]) : ''}${K.head(p.h, '', 'font-size:18px;line-height:22px')}</div>` : ''}<div class="w1-body"${p.attrs ? ' ' + p.attrs : ''} style="flex:1 0 auto;min-height:${Math.floor(px[i])}px;gap:${gapOf[p.kind] || 6}px">${p.body(Math.floor(px[i]))}</div></div>`).join('');
-  const facit = P.map((p, i) => (p.key ? `${k > 1 && nums[i] ? nums[i] + '. ' : ''}${p.key}` : '')).filter(Boolean).concat(out.key || []).join('\n');
+  const facit = P.map((p, i) => (p.key ? `${k > 1 && nums[i] ? nums[i] + '. ' : ''}${p.key.replace(/\.(?= ·|$)/g, '')}` : '')).filter(Boolean).concat(out.key || []).join('\n');
   const parts = [{ label: 'Så gör ni', text: out.how }, ...(out.read ? [{ label: 'Läs högt', text: [].concat(out.read).join('\n'), read: true, pre: true }] : []), ...(facit ? [{ label: 'Facit', text: facit, pre: true }] : []), ...(out.know ? [{ label: 'Bra att veta', text: out.know, small: true }] : []), ...(out.safe ? [{ label: 'Tänk på', text: out.safe, small: true }] : [])];
   const meta = { mode: page, level: lv, sv1: true, ord: P.flatMap((p) => p.words || []).concat(out.words || []) };
   return { html, meta, extraPages: [N.teacherPage(title, parts)] };

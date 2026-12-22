@@ -631,6 +631,81 @@
     }
    ],
    "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone."
+  },
+  "2:abraham-three-religions": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14596",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads and orders the story of Abraham and connects the Torah, the Bible and the Quran, which all tell it, with their religions."
+  },
+  "2:golden-rule": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads the same rule from three religions and from people without religion, finds what is alike and uses it in situations of the school day."
+  },
+  "2:when-someone-has-died": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a calm text about a grandfather who has died, talks about the many ways grief can feel and about how to remember someone, and writes what one can say to a friend."
+  },
+  "3:good-samaritan": {
+   "rows": [
+    {
+     "id": "KM14597",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14591",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the parable of the good Samaritan, puts it in order, says why the help was unexpected and tells how it could happen in a school yard."
+  },
+  "3:muhammad-and-the-quran": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads what Muslims tell about Muhammad and how the Quran came to be, orders the events and names people that both the Bible and the Quran tell of."
+  },
+  "3:dilemma-cards": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a dilemma with more than one possible answer, writes reasons for and against each choice, listens to someone who thinks otherwise and then decides."
+  },
+  "2:how-did-it-feel": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses words for how dancing, ball games, balancing, swimming and a walk in the forest felt, tells a friend and listens to the friend’s answer."
   }
  }
 }

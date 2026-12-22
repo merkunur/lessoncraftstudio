@@ -26,6 +26,9 @@
   "G1-112": {
    "family": "picture-arithmetic"
   },
+  "G1-114": {
+   "family": "comparing-groups"
+  },
   "G1-115": {
    "family": "picture-arithmetic"
   },
@@ -366,6 +369,12 @@
   },
   "G1-294": {
    "family": "dot-to-dot"
+  },
+  "G1-296": {
+   "family": "doubles-halves"
+  },
+  "G1-297": {
+   "family": "doubles-halves"
   },
   "G1-298": {
    "family": "doubles-halves"
@@ -793,6 +802,9 @@
   "G1-561": {
    "family": "mental-math"
   },
+  "G1-562": {
+   "family": "picture-arithmetic"
+  },
   "G1-563": {
    "family": "base-ten"
   },
@@ -1167,6 +1179,9 @@
   "G2-233": {
    "family": "fractions"
   },
+  "G2-234": {
+   "family": "fractions"
+  },
   "G2-235": {
    "family": "measurement"
   },
@@ -1239,6 +1254,9 @@
   "G2-257": {
    "family": "column-arithmetic"
   },
+  "G2-258": {
+   "family": "column-arithmetic"
+  },
   "G2-259": {
    "family": "column-arithmetic"
   },
@@ -1249,6 +1267,9 @@
    "family": "measurement"
   },
   "G2-262": {
+   "family": "measurement"
+  },
+  "G2-263": {
    "family": "measurement"
   },
   "G2-264": {
@@ -1624,6 +1645,12 @@
   },
   "G2-514": {
    "family": "column-arithmetic"
+  },
+  "G2-516": {
+   "family": "graphing-data"
+  },
+  "G2-517": {
+   "family": "measurement"
   },
   "G2-518": {
    "family": "word-problems"
@@ -3195,9 +3222,6 @@
   "K-240": {
    "family": "cutting-practice"
   },
-  "K-241": {
-   "family": "color-by-number"
-  },
   "K-242": {
    "family": "mazes"
   },
@@ -3677,6 +3701,9 @@
   },
   "K-637": {
    "family": "counting-frames"
+  },
+  "K-638": {
+   "family": "number-bonds"
   },
   "K-639": {
    "family": "arrays-multiplication"

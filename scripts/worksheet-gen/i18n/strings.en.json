@@ -12233,5 +12233,113 @@
   "G1-170": {
     "title": "Two-Syllable Words with a Soft E (Dutch)",
     "instruction": "Mark the syllables and read the word."
+  },
+  "G2-051": {
+    "title": "One Sound, Several Spellings in French: {UNIT}",
+    "instruction": "Sort the words, then choose the right spelling."
+  },
+  "G2-052": {
+    "title": "French Spelling: c or ç, g, ge or gu",
+    "instruction": "Write c or ç: look at the vowel that follows."
+  },
+  "G2-053": {
+    "title": "Prepared Dictation in French: {UNIT}",
+    "instruction": "Listen and complete, then check your work."
+  },
+  "G2-054": {
+    "title": "Negative and Exclamative Sentences in French, Grade 2",
+    "instruction": "Find ne … pas, then complete the sentences."
+  },
+  "G2-055": {
+    "title": "French Verbs: Stem and Ending",
+    "instruction": "Split the verb into two parts."
+  },
+  "G2-056": {
+    "title": "French Subject and Verb: The Silent Plural Ending -ent",
+    "instruction": "Look for the subject: one or several?"
+  },
+  "G2-057": {
+    "title": "Agreement in the French Noun Group: {UNIT}",
+    "instruction": "Write the missing endings."
+  },
+  "G2-058": {
+    "title": "Rewriting a Short French Text with One Change",
+    "instruction": "Change the character and complete the text."
+  },
+  "G2-059": {
+    "title": "French Conjugation: {UNIT}",
+    "instruction": "Read the model and choose the right form."
+  },
+  "G2-060": {
+    "title": "Changing the Tense of a French Sentence: {UNIT}",
+    "instruction": "Choose the verb that fits the time word."
+  },
+  "G2-061": {
+    "title": "Informal, Everyday or Formal French Words",
+    "instruction": "Informal or everyday word? Choose for the person."
+  },
+  "G2-062": {
+    "title": "Three French Sentence Types: Statement, Question, Command",
+    "instruction": "Read the sentence and say what the speaker is doing."
+  },
+  "K-111": {
+    "title": "The Same Syllable: At the Start or at the End (French)",
+    "instruction": "Say the word. Which picture ends with the same syllable? Circle it."
+  },
+  "K-112": {
+    "title": "A Tale That Grows: Who Comes Next? (French)",
+    "instruction": "Listen to the tale. Write 1 to 4 under the animals and draw one more."
+  },
+  "K-113": {
+    "title": "What Does the Character Feel? (French)",
+    "instruction": "Listen. How does the child feel? Colour the ring under the face."
+  },
+  "K-114": {
+    "title": "Two Close Sounds: {UNIT} (French)",
+    "instruction": "Which sound do you hear? Colour the ring under the right picture."
+  },
+  "K-115": {
+    "title": "One Word in Three Scripts (French)",
+    "instruction": "Look at the word in print. Circle the same word in cursive."
+  },
+  "K-116": {
+    "title": "My First Cursive Letters: {UNIT} (French)",
+    "instruction": "Circle the letter. Write it, starting at each dot."
+  },
+  "K-117": {
+    "title": "I Join My Letters: {UNIT} (French)",
+    "instruction": "Circle the same letters in cursive. Then write the line."
+  },
+  "K-118": {
+    "title": "Before, While and After (French)",
+    "instruction": "Listen. Before, while or after? Circle the picture."
+  },
+  "K-119": {
+    "title": "Yesterday, Today, Tomorrow: Listen to the Verb (French)",
+    "instruction": "Listen to the verb. Yesterday, today or tomorrow? Colour the ring."
+  },
+  "K-120": {
+    "title": "Who Does What? (French)",
+    "instruction": "Listen. One child or two? Boys or girls? Circle the picture."
+  },
+  "K-121": {
+    "title": "The Characters of the Tales (French)",
+    "instruction": "Whose is it? Circle the character."
+  },
+  "K-122": {
+    "title": "The Same Tale in Two Languages (French)",
+    "instruction": "Listen to the word in another language. Circle the picture."
+  },
+  "K-123": {
+    "title": "The Tools on the Classroom Wall (French)",
+    "instruction": "Where do you find the answer? Circle the right display."
+  },
+  "K-124": {
+    "title": "What Kind of Text Is It? (French)",
+    "instruction": "Look at the three texts. Which one fits the clues? Circle it."
+  },
+  "K-125": {
+    "title": "I Build Words with Movable Letters (French)",
+    "instruction": "Say the word. Put the letters in order and write them."
   }
 }

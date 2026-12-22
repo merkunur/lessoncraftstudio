@@ -15,11 +15,12 @@
     "snow": "Vilken dag snöar det?",
     "rainbow": "Vilken dag syns en regnbåge?"
   },
+  "multiWord": true,
   "cycleLabels": {
     "evaporation": "avdunstning",
     "condensation": "kondensation",
     "precipitation": "nederbörd",
-    "collection": "uppsamling",
+    "collection": "vattnet samlas",
     "runoff": "avrinning"
   },
   "bandWords": {
@@ -55,7 +56,7 @@
     },
     "G3-385": {
       "title": "Vattnets kretslopp: sätt ut namnen",
-      "instruction": "Läs de fyra orden i ordlistan och skriv varje ord på linjen med samma siffra som på bilden."
+      "instruction": "Läs orden i rutan. Skriv dem på raden med samma siffra som i bilden."
     },
     "G1-363": {
       "title": "Läs veckans väderprognos",

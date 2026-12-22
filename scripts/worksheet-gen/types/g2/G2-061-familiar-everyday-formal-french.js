@@ -4,5 +4,5 @@ const { makePageType } = require('../_shared/fr-lit-2-langue.js');
 module.exports = makePageType({
   id: 'G2-061', slug: 'familiar-everyday-formal-french', mode: 'niveaux', exerciseType: 'synonyms', short: "familier, courant ou soutenu",
   i18n: { en: { title: "Informal, Everyday or Formal French Words", instruction: "Sort the words into three levels of language." }, fr: { title: "Familier, courant ou soutenu ? À qui est-ce que je parle ?", instruction: "Range les mots en trois niveaux de langue." } },
-  skillSentence: { fr: { full: "Une bagnole, une voiture, une automobile : l’enfant range les mots en trois niveaux de langue et récrit une phrase familière pour parler à la directrice ou au maire.", short: "Choisir ses mots selon la personne." } },
+  skillSentence: { fr: { full: "Une bagnole, une voiture, une automobile : l’enfant range les mots en trois niveaux de langue et réécrit une phrase familière pour parler à la directrice ou au maire.", short: "Choisir ses mots selon la personne." } },
 });

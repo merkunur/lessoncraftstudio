@@ -26,7 +26,8 @@
  *
  * A block with `spare` (the Swedish NO and SO lessons, 2026-12-22) ends the lesson with the class together (`together`:
  * what to do, two or three minutes); its page is for children who finish early, so it has no harder or easier page.
- * Those lessons are held to "everything is review" by sv-taught.js: a live one that breaks it fails, a pilot is a note.
+ * Those lessons are held to "everything is review" by sv-taught.js: a live one that breaks it fails, a pilot waits outside packs.sv.json
+ * (a note) until the units teach it.
  *
  * The full days of a language with versions (versions.js: half days and single lessons) get `versions`, the blocks of
  * each version; nothing of the day itself changes.
@@ -62,7 +63,9 @@ function assemble(loc, opt = {}) {
   const weeks = planWeeks(unitsFile);
   const unitById = new Map((unitsFile.units || []).map((u) => [u.id, u]));
   const packs = [], seen = new Set();
-  const SV = loc === 'sv' ? require('./sv-taught.js') : null, svTaught = SV && SV.taught(unitsFile);
+  // --units=<file> --out=<file>: a trial run, the Swedish NO and SO lessons judged by the units of a year being placed
+  const trial = loc === 'sv' && opt.units ? readJson(opt.units) : unitsFile, weeksTrial = trial === unitsFile ? weeks : planWeeks(trial);
+  const SV = loc === 'sv' ? require('./sv-taught.js') : null, svTaught = SV && SV.taught(trial);
   // a page is handed out once per grade: a worksheet type that two packs of a grade both use gives the second pack
   // its next published page (other letters, other numbers), never the same page again
   const usedByGrade = new Map();
@@ -71,7 +74,13 @@ function assemble(loc, opt = {}) {
     const where = loc + ' pack ' + d.id;
     if (seen.has(d.id) || seen.has('/' + d.slug)) bad(where + ': id or slug used twice');
     seen.add(d.id); seen.add('/' + d.slug);
-    if (SV && d.position === 'week' && ['science', 'social'].includes(d.subject)) for (const no of SV.judgeLesson(svTaught, d)) (d.status === 'live' ? problems : notes).push(where + ' ' + no);
+    if (SV && d.position === 'week' && ['science', 'social'].includes(d.subject)) {
+      const early = SV.judgeLesson(svTaught, d);
+      for (const b of d.blocks) { const p = points.get(b.point), no = p && refused(p, d.grade, d.position, weeksTrial, d.week); if (no) early.push('block ' + b.key + ' (' + b.point + '): ' + no); }
+      if (d.status === 'live') for (const no of early) problems.push(where + ' ' + no);
+      // a pilot whose units do not teach it yet (a year that is being placed) stays out of the file until they do
+      else if (early.length) { notes.push(where + ' waits for its units: ' + early[0]); continue; }
+    }
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(d.slug || '')) bad(where + ': slug "' + d.slug + '" is not url-safe');
     for (const k of ['title', 'metaTitle', 'metaDescription', 'grade', 'position']) if (!d[k]) bad(where + ': no ' + k);
     if (!usedByGrade.has(String(d.grade))) usedByGrade.set(String(d.grade), new Set());
@@ -117,7 +126,7 @@ function assemble(loc, opt = {}) {
       if (!p) { bad(bw + ': no such teaching point ' + b.point); continue; }
       // a day of review: nothing from a later grade than the pack's, and nothing the grade's plan teaches after the
       // pack's time of year
-      const no = refused(p, d.grade, d.position, weeks, d.week);
+      const no = refused(p, d.grade, d.position, SV && ['science', 'social'].includes(d.subject) ? weeksTrial : weeks, d.week);
       if (no) bad(bw + ' (' + b.point + '): ' + no);
       if (!p.types.includes(b.type)) { bad(bw + ': type ' + b.type + ' does not belong to ' + b.point); continue; }
       // the point's script, with the sentences that are true of this worksheet type only
@@ -172,11 +181,12 @@ const fileText = (f) => JSON.stringify(f, null, 1) + '\n';
 
 if (require.main === module) {
   const loc = arg('loc', 'en');
-  const { file, problems, notes } = assemble(loc);
+  const { file, problems, notes } = assemble(loc, { units: arg('units', '') });
   for (const n of notes) console.log('note  ' + n);
   for (const p of problems) console.log('FAIL  ' + p);
   if (problems.length) { console.log(problems.length + ' problem(s); nothing written'); process.exit(1); }
-  const out = path.join(REPO, 'frontend', 'content', 'sub-plans', 'packs.' + loc + '.json');
+  if (arg('units', '') && !arg('out', '')) { console.log('--units is a trial run: give --out=<file> too'); process.exit(1); }
+  const out = arg('out', '') || path.join(REPO, 'frontend', 'content', 'sub-plans', 'packs.' + loc + '.json');
   if (has('check')) {
     const have = fs.existsSync(out) ? fs.readFileSync(out, 'utf8').replace(/\r\n/g, '\n') : '';
     if (have !== fileText(file)) { console.log('FAIL  ' + path.relative(REPO, out) + ' is not what assemble.js writes'); process.exit(1); }

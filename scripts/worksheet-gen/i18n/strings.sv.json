@@ -847,8 +847,8 @@
     "instruction": "Dra ett streck från varje mat till gruppen den hör till."
   },
   "K-203": {
-    "title": "Nyttig och onyttig mat",
-    "instruction": "Dra ett streck från varje bild till gruppen den hör till."
+    "title": "Mat vi äter ofta och mat till fest",
+    "instruction": "Dra ett streck från varje bild till rätt ruta."
   },
   "K-204": {
     "title": "Husdjur och vilda djur",
@@ -2495,7 +2495,7 @@
   },
   "G1-357": {
     "title": "Våra sinnen: sortera efter sinne",
-    "instruction": "Titta på varje bild och dra ett streck från dess punkt till lådan för det sinne du använder."
+    "instruction": "Titta på varje bild. Dra ett streck från punkten vid bilden till rutan för det sinne du använder."
   },
   "G1-358": {
     "title": "Våra sinnen: vilket sinne använder du?",
@@ -2507,7 +2507,7 @@
   },
   "G1-360": {
     "title": "Sinnesorganen: skriv ordet för sinnet",
-    "instruction": "Skriv varje ord från ordlistan på linjen bredvid den kroppsdel som gör det."
+    "instruction": "Vad gör vi med kroppsdelen? Skriv rätt ord ur listan på linjen."
   },
   "G1-361": {
     "title": "Våra sinnen: jag hör ...",
@@ -2527,7 +2527,7 @@
   },
   "G3-385": {
     "title": "Vattnets kretslopp: sätt ut namnen",
-    "instruction": "Läs de fyra orden i ordlistan och skriv varje ord på linjen med samma siffra som på bilden."
+    "instruction": "Läs orden i rutan. Skriv dem på raden med samma siffra som i bilden."
   },
   "G1-363": {
     "title": "Läs veckans väderprognos",
@@ -2671,8 +2671,8 @@
     "instruction": "Ägget är 1: skriv 2, 3 och 4 i rutorna i rätt ordning och i sista rutan numret på bilden som kommer efter fjärilen."
   },
   "G1-378": {
-    "title": "Solen, Jorden och Månen",
-    "instruction": "Läs varje mening och kryssa för om den handlar om Solen, Jorden eller Månen."
+    "title": "Solen, jorden och månen",
+    "instruction": "Läs varje mening. Handlar den om solen, jorden eller månen? Kryssa."
   },
   "G1-379": {
     "title": "Kartkunskap: läs teckenförklaringen",
@@ -2796,11 +2796,11 @@
   },
   "G2-368": {
     "title": "Varför blir det dag och natt?",
-    "instruction": "Titta var Solen är och ringa in dag eller natt i tabellen för varje numrerad nål."
+    "instruction": "Titta var solen är och ringa in dag eller natt i tabellen för varje numrerad nål."
   },
   "G3-394": {
-    "title": "Planeterna i ordning från Solen",
-    "instruction": "Skriv varje planets namn på dess rad, börja närmast Solen och använd varje namn i rutan en gång."
+    "title": "Planeterna i ordning från solen",
+    "instruction": "Skriv varje planets namn på dess rad, börja närmast solen och använd varje namn i rutan en gång."
   },
   "G3-395": {
     "title": "Jätteplaneter och stenplaneter",
@@ -5093,8 +5093,8 @@
     "instruction": "Spåra och skriv stora och lilla R, I och M. Ringa in bilderna som börjar på bokstaven. Skriv sedan orden i rutorna, ett ljud i varje ruta."
   },
   "G1-712": {
-    "title": "Hjärteorden och, jag, är och det",
-    "instruction": "Läs hjärteorden. Hjärtat visar den del du lär dig utantill. Spåra orden och skriv dem själv. Färglägg alla rutor där det står ett hjärteord."
+    "title": "Hjärtorden och, jag, är och det",
+    "instruction": "Läs hjärtorden. Hjärtat visar den del du lär dig utantill. Spåra orden och skriv dem själv. Färglägg alla rutor där det står ett hjärtord."
   },
   "G1-713": {
     "title": "Läsa de första orden: sol, ris och mor",
@@ -5113,8 +5113,8 @@
     "instruction": "Spåra och skriv stora och lilla U, F och Å. Ringa in bilderna som börjar på f, och bilderna där du hör u eller å. Säg sedan orden i sista raden och ringa in vokalen du hör: u, o eller å."
   },
   "G1-717": {
-    "title": "Hjärteorden de, som, på och till",
-    "instruction": "Läs hjärteorden och spåra dem. Läs meningarna och skriv rätt hjärteord på linjen: de, som, på eller till."
+    "title": "Hjärtorden de, som, på och till",
+    "instruction": "Läs hjärtorden och spåra dem. Läs meningarna och skriv rätt hjärtord på linjen: de, som, på eller till."
   },
   "G1-718": {
     "title": "Läsa meningar med stor bokstav och punkt",
@@ -5129,8 +5129,8 @@
     "instruction": "Spåra och skriv stora och lilla H, J och D. Ringa in bilderna som börjar på bokstaven. Skriv sedan orden i rutorna, ett ljud i varje ruta."
   },
   "G1-721": {
-    "title": "Hjärteorden med, vad, hon, mig och dig",
-    "instruction": "Läs hjärteorden och spåra dem. Läs meningarna och skriv rätt hjärteord på linjen."
+    "title": "Hjärtorden med, vad, hon, mig och dig",
+    "instruction": "Läs hjärtorden och spåra dem. Läs meningarna och skriv rätt hjärtord på linjen."
   },
   "G1-722": {
     "title": "Läsa en liten text med flyt",
@@ -5157,8 +5157,8 @@
     "instruction": "Spåra och skriv stora och lilla bokstaven. Läs orden. Hur låter bokstaven som är understruken? Ringa in s eller ks."
   },
   "G1-728": {
-    "title": "Hjärteorden kom, hade, dem, mycket, också och någon",
-    "instruction": "Läs hjärteordet. Hjärtat visar den del du lär dig utantill. Spåra ordet och skriv det själv. Läs meningarna och rita en bild i varje ruta."
+    "title": "Hjärtorden kom, hade, dem, mycket, också och någon",
+    "instruction": "Läs hjärtordet. Hjärtat visar den del du lär dig utantill. Spåra ordet och skriv det själv. Läs meningarna och rita en bild i varje ruta."
   },
   "G1-729": {
     "title": "Lång eller kort vokal?",
@@ -5654,7 +5654,7 @@
   },
   "K-745": {
     "title": "Höstpromenad: det här hittade vi",
-    "instruction": "Pricka av det du hittar. Kryssa sedan: är det ett löv, ett frö eller en kotte?"
+    "instruction": "Pricka av det du hittar. Kryssa sedan vid löv eller vid frön och kottar."
   },
   "K-746": {
     "title": "Allemansrätten: får jag göra så?",
@@ -5938,7 +5938,7 @@
   },
   "G3-216": {
     "title": "Hjärtat och pulsen: mät pulsen i vila och efter hopp",
-    "instruction": "Räkna dina pulsslag tre gånger, skriv och färga. Skriv i vilken ordning syret kommer till musklerna."
+    "instruction": "Räkna dina pulsslag tre gånger, skriv och färglägg. Skriv i vilken ordning syret kommer till musklerna."
   },
   "G3-217": {
     "title": "Matens väg genom kroppen: från munnen till tjocktarmen",
@@ -5982,7 +5982,7 @@
   },
   "G3-227": {
     "title": "Matsvinn i skolan: väg maten som slängs i en vecka",
-    "instruction": "Läs diagrammet och räkna ut skillnaden. Väg maten som ni slänger, skriv vikten och färga."
+    "instruction": "Läs diagrammet och räkna ut skillnaden. Väg maten som ni slänger, skriv vikten och färglägg."
   },
   "G3-228": {
     "title": "Miljöplan för klassen: vad, vem och hur ofta",
@@ -6759,7 +6759,7 @@
   },
   "G1-766": {
     "title": "Årets högtider i rätt ordning",
-    "instruction": "Vilken högtid kommer först under läsåret? Skriv 1 till 5. Rita en dag som du tycker om."
+    "instruction": "Vilken högtid kommer först? Skriv 1 till 5. Rita en dag som du tycker om."
   },
   "G2-910": {
     "title": "Så firar två familjer nyår",
@@ -6892,7 +6892,7 @@
   "G1-026": {
     "title": "Valborg, första maj, nationaldagen och midsommar",
     "instruction": "När är det och vad gör man? Dra streck. Rita en dag.",
-    "printTitle": "Valborg, första maj, nationaldagen och midsommar"
+    "printTitle": "Valborg, första maj, nationaldagen och midsommar"
   },
   "G1-027": {
     "title": "Sverige på kartan: långt och smalt",

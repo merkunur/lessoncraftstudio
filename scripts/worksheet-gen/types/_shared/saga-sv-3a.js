@@ -337,7 +337,7 @@ function serier(level, rng, c) {
     html: key + comic + more,
     ...(level > 1 ? { pages: [ownComicPage(level)] } : {}),
     teach: [{ b: 'Så gör ni:', t: 'i en serie berättar bilderna och texten tillsammans. Pratbubblan har en spets mot den som pratar, tankebubblan små ringar. Ett ljudord står i en egen stjärna.' },
-      facit(SKIND.map(([k, n]) => `${n}: ${all.filter((x) => x[0] === k).map((x) => `«${x[1]}»`).join(' ')}`).join('. ') + '.')],
+      facit(SKIND.map(([k, n]) => `${n}: ${all.filter((x) => x[0] === k).map((x) => `”${x[1]}”`).join(' ')}`).join('. ') + '.')],
     meta: { words: [st.title], text: st.title, counts: SKIND.map(([k]) => all.filter((x) => x[0] === k).length) },
   };
 }

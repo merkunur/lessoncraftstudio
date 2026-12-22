@@ -10,7 +10,8 @@
    "K:conservation": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
   },
   "frk-formes-planes": {
-   "K:shape-naming#formes-planes": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "K:scene-search": "[fr-math-checks] Length: a check of this level has 3 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 3 that show most.",
+   "K:shape-naming#formes-planes": "[fr-math-checks] Length: a check of this level has 3 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 3 that show most."
   },
   "frk-comparer-des-quantites": {
    "K:compare-groups#comparer-des-quantites-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
@@ -124,8 +125,9 @@
    "3:whole-from-unit": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
   },
   "fr2-heure-monnaie": {
-   "1:time-read#heure-monnaie": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
-   "1:coins#heure-monnaie": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+   "1:time-read#heure-monnaie": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "3:time-12-24": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "2:shopping-money#heure-monnaie-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
   },
   "fr3-nombres-jusqu-a-10000": {
    "3:times-tables#nombres-jusqu-a-10000": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
@@ -152,6 +154,12 @@
   },
   "fr3-atelier-logique": {
    "2:logic-grid#atelier-logique": "[fr-math-checks] Length: a check of this level has 3 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 3 that show most."
+  },
+  "fr3-symetrie": {
+   "2:symmetry-complete#symetrie": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr3-calcul-pose": {
+   "3:column-regrouping#calcul-pose-3": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
   }
  },
  "instruction": {
@@ -195,6 +203,11 @@
   "K-397": "Écoute la question. Entoure la bonne image.",
   "K-057": "Relie chaque image à son ombre.",
   "K-069": "Seul un morceau de l'image se voit. Entoure l'image entière.",
+  "G2-279": "Repère chaque case de la liste par sa lettre et son nombre, comme B2 dans l'exemple. Colorie-la avec la couleur indiquée.",
+  "G3-341": "Entoure chaque angle droit. Vérifie avec ton équerre ou le coin d'une feuille.",
+  "G2-262": "Lis la mesure sur le verre doseur ou sur la balance. Écris le nombre.",
+  "G2-472": "Paie exactement le prix avec le moins de pièces possible. Entoure ces pièces.",
+  "G2-517": "Chaque ruban est mesuré avec deux unités différentes. Écris les deux mesures. Colorie le rond de l'unité la plus utilisée.",
   "G2-222": "Compte les centaines, les dizaines et les unités. Écris le nombre.",
   "K-276": "Les deux parties sont en bas. Écris dans le rond en pointillés combien cela fait en tout.",
   "G1-110": "Compte les points des deux côtés du domino. Écris combien il y en a en tout.",
@@ -227,7 +240,6 @@
   "G1-228": "Compte les pièces. Écris combien cela fait en centimes.",
   "G1-211": "Compte les pièces. Écris combien cela fait en centimes.",
   "G1-229": "Compte les pièces. Écris combien cela fait en centimes.",
-  "G2-472": "Entoure des pièces pour payer exactement le prix.",
   "G1-448": "La grande barre est le tout. Écris le nombre qui manque.",
   "G2-213": "Compte les groupes égaux. Écris combien il y en a en tout.",
   "G2-242": "Compte les faces planes du solide, même celles de derrière. Écris le nombre.",
@@ -252,7 +264,7 @@
   "G2-305": "Cette droite ne commence pas à 0. Écris le nombre que montre chaque flèche.",
   "G2-346": "Écris la dizaine la plus proche du nombre.",
   "G2-210": "Regarde les groupes égaux. Termine la multiplication.",
-  "G2-209": "Regarde les groupes égaux. Termine les calculs.",
+  "G2-209": "Regarde les groupes égaux. Termine le calcul.",
   "G2-211": "Compte les lignes, puis les images de chaque ligne. Termine la multiplication.",
   "G2-216": "Partage les images : autant dans chaque bac. Écris combien il y en a dans un bac.",
   "G2-233": "Lis la fraction. Entoure cette part des images. Écris combien tu en as entouré.",
@@ -279,7 +291,7 @@
   "G3-327": "De combien en combien vont les nombres ? Trouve la règle. Écris ceux qui manquent.",
   "G3-323": "Regarde le point. Entoure la centaine la plus proche.",
   "G3-386": "N'additionne pas. Regarde les chiffres soulignés et coche : la somme est-elle paire ou impaire ?",
-  "G3-344": "Lis les deux horloges. Écris combien d'heures ont passé.",
+  "G3-344": "Lis les deux horloges. Écris combien d'heures se sont écoulées.",
   "G3-337": "Compte les unités tout autour du rectangle. Écris son périmètre.",
   "G3-339": "Regarde le rectangle de gauche. Entoure à droite celui qui a le MÊME périmètre.",
   "G3-320": "Lis la fraction. Entoure cette part des images. Écris combien tu en as entouré.",
@@ -293,6 +305,7 @@
  },
  "noCheck": {},
  "dropType": {
+  "G1-477": "[fr-math-checks] A page of clocks and words joined by lines: the cutter takes rows apart that belong together, so a clock can stand beside words that do not name it.",
   "G1-140": "[fr-math-checks] The cutter makes one card of one object; the child can only number three objects that stand together.",
   "K-050": "[fr-math-checks] With eight pictures in the row (level 3) the big and the small picture are drawn at the same size (pattern-next.js iconFit): the pattern cannot be seen.",
   "G2-247": "[from the English and German reviews] Library pictures keyed as symmetrical are not exact mirror images.",
@@ -412,6 +425,69 @@
   ],
   "K-018": [
    "vulture"
+  ],
+  "K-046": [
+   "persimmon",
+   "nectarine",
+   "apricot",
+   "peach",
+   "clementine",
+   "cranberry",
+   "pomegranate"
+  ],
+  "K-048": [
+   "persimmon",
+   "nectarine",
+   "apricot",
+   "peach",
+   "clementine",
+   "cranberry",
+   "pomegranate"
+  ],
+  "K-049": [
+   "persimmon",
+   "nectarine",
+   "apricot",
+   "peach",
+   "clementine",
+   "cranberry",
+   "pomegranate"
+  ],
+  "K-052": [
+   "persimmon",
+   "nectarine",
+   "apricot",
+   "peach",
+   "clementine",
+   "cranberry",
+   "pomegranate"
+  ],
+  "K-013": [
+   "persimmon",
+   "nectarine",
+   "apricot",
+   "peach",
+   "clementine",
+   "cranberry",
+   "pomegranate"
+  ],
+  "K-060": [
+   "persimmon",
+   "nectarine",
+   "apricot",
+   "peach",
+   "clementine",
+   "cranberry",
+   "pomegranate"
+  ],
+  "K-021": [
+   "persimmon",
+   "nectarine",
+   "apricot",
+   "peach",
+   "clementine",
+   "cranberry",
+   "pomegranate"
   ]
  },
  "avoidNums": {
@@ -497,7 +573,7 @@
   "G3-378": 2,
   "G2-344": 2,
   "G3-379": 2,
-  "G2-261": 2,
+  "G2-261": 1,
   "G2-242": 2,
   "G2-346": 1,
   "G3-388": 1,
@@ -518,7 +594,13 @@
   "G2-217": 1,
   "G2-291": 1,
   "G2-250": 1,
-  "G2-209": 1
+  "G2-209": 1,
+  "G2-236": 1,
+  "G2-262": 1,
+  "G2-252": 1,
+  "G2-264": 1,
+  "G2-268": 1,
+  "G2-253": 1
  },
  "onlyText": {
   "G2-223": "([1-9]00 \\+.*){2}",
@@ -623,7 +705,11 @@
   "G3-326",
   "K-020",
   "G2-207",
-  "G2-208"
+  "G2-208",
+  "G2-291",
+  "G2-262",
+  "G2-252",
+  "G2-401"
  ],
  "otherWords": [
   "G2-518"
@@ -792,6 +878,7 @@
   ]
  },
  "theme": {
-  "K-037": "animals"
+  "K-037": "animals",
+  "G2-291": "toys"
  }
 }

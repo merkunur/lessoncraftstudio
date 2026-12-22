@@ -82,9 +82,9 @@ const compass = (px) => `<div data-dk-box style="line-height:0;flex-shrink:0"><s
 const BODY = { huvud: [100, 30, 40, 24], axel: [79, 89, 24, 76], armbage: [145, 104, 182, 104], mage: [102, 124, 182, 146], kna: [89, 194, 24, 176], fot: [114, 218, 180, 206] };
 function body(h, letters, v = 0) {
   const lk = B.LOOKS[[0, 1, 2, 3, 6][v % 5]];
-  let b = R(0, 0, 204, 236, '#F3F8FA', 10, 0) + person({ age: 'child', ...lk, top: 'teal', bottom: 'shorts', bottomColor: 'teal', x: 100, y: 222, s: 3.05, la: [-6, 9, -9, 19], ra: [9, 3, 13, -9] }).svg.replace(/$/, SHORTS('#2A9D8F')); b = B.bare(b, person.skin(lk.skin));
+  let b = R(-4, -9, 212, 245, '#F3F8FA', 10, 0) + person({ age: 'child', ...lk, top: 'teal', bottom: 'shorts', bottomColor: 'teal', x: 100, y: 222, s: 3.05, la: [-6, 9, -9, 19], ra: [9, 3, 13, -9] }).svg.replace(/$/, SHORTS('#2A9D8F')); b = B.bare(b, person.skin(lk.skin));
   for (const [k, l] of Object.entries(letters)) { const [x, y, mx, my] = BODY[k]; b += L(`M${mx},${my} L${x},${y}`, OUT, 1.8) + E(x, y, 2.6, 2.6, OUT, 0) + mark(mx, my, l, 13); }
-  return wrap(Math.round(h * 204 / 236), h, '0 0 204 236', b, 'kropp');
+  return wrap(Math.round(h * 204 / 236), h, '-4 -9 212 245', b, 'kropp');
 }
 /* ---------------------------------------------------------------- where ticks like to sit: rings on the body */
 const TICKAT = { armhala: [80, 97, 22, 120], knaveck: [90, 191, 24, 176], harfaste: [104, 71, 182, 48] };
@@ -92,9 +92,9 @@ const TICKAT = { armhala: [80, 97, 22, 120], knaveck: [90, 191, 24, 176], harfas
 function SHORTS(c) { return `<path d="M79,157 L121.5,157 L124,176 L102,176 L100.3,168 L98.6,176 L77,176 Z" fill="${c}" stroke="#33302B" stroke-width="3" stroke-linejoin="round"/>`; }
 function tickBody(h, letters, v = 0) {
   const lk = B.LOOKS[[0, 1, 5, 6][v % 4]];
-  let b = R(0, 0, 204, 236, '#EFF6E8', 10, 0) + person({ age: 'child', ...lk, back: true, top: 'yellow', bottom: 'shorts', bottomColor: 'blue', x: 100, y: 222, s: 3.05, la: [-9, -3, -12, -13], ra: [9, -3, 12, -13] }).svg + SHORTS('#4A7AD0');
+  let b = R(-4, -9, 212, 245, '#EFF6E8', 10, 0) + person({ age: 'child', ...lk, back: true, top: 'yellow', bottom: 'shorts', bottomColor: 'blue', x: 100, y: 222, s: 3.05, la: [-9, -3, -12, -13], ra: [9, -3, 12, -13] }).svg + SHORTS('#4A7AD0');
   for (const [k, l] of Object.entries(letters)) { const [x, y, mx, my] = TICKAT[k]; b += `<circle cx="${x}" cy="${y}" r="9" fill="none" stroke="${RED}" stroke-width="3"/>` + L(`M${mx},${my} L${x + (mx < x ? -9 : 9)},${y}`, OUT, 1.8) + mark(mx, my, l, 13); }
-  return wrap(Math.round(h * 204 / 236), h, '0 0 204 236', b, 'fastingkoll');
+  return wrap(Math.round(h * 204 / 236), h, '-4 -9 212 245', b, 'fastingkoll');
 }
 /* ---------------------------------------------------------------- the bars of the day: months, hours to colour */
 function dayBars(w, h, months, { from = 0, to = 18, guess = null } = {}) {

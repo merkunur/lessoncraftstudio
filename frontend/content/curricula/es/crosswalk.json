@@ -6688,6 +6688,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:organs-in-my-body": {
+   "rows": [
+    {
+     "id": "F4.SPC.1.G4.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:schoolyard-survey": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6784,6 +6794,20 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:forest-berries": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:animal-signs-in-the-forest": {
+   "none": "no goal of this curriculum for these grades names the signs that animals leave",
+   "by": "authored"
+  },
   "2:small-animals-in-the-grass": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6792,16 +6816,50 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:moving-picture-card": {
+   "rows": [
+    {
+     "id": "F3.LEN.9.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:stable-tower": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:joining-materials": {
+   "none": "no goal of this curriculum for these grades names the joining of materials",
    "by": "authored"
   },
   "2:food-chains": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:what-rots": {
+   "rows": [
+    {
+     "id": "F4.SPC.4.G4.3",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:build-to-plan": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:dance-program": {
+   "rows": [
+    {
+     "id": "F3.HC.10.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:evaporation-diary": {
@@ -6883,6 +6941,21 @@
    ],
    "by": "authored"
   },
+  "2:polar-night-midnight-sun": {
+   "rows": [
+    {
+     "id": "F3.SPC.16.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F4.SPC.10.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:water-on-earth": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6945,6 +7018,10 @@
   },
   "3:measure-pulse": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:lungs-and-breathing": {
+   "none": "no goal of this curriculum for these grades names breathing",
    "by": "authored"
   },
   "3:way-of-the-food": {
@@ -7024,6 +7101,10 @@
    ],
    "by": "authored"
   },
+  "3:linnaeus": {
+   "none": "the Swedish botanist Linnaeus and his way of naming plants: no goal of this curriculum for these grades asks for it",
+   "by": "authored"
+  },
   "3:identify-meadow-plants": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7092,6 +7173,20 @@
   },
   "3:forest-food-web": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:five-large-predators": {
+   "none": "the five large predators of Sweden: no goal of this curriculum for these grades asks for the animals of another country",
+   "by": "authored"
+  },
+  "3:species-that-came-back": {
+   "rows": [
+    {
+     "id": "F4.SPC.6.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:balanced-forces": {
@@ -7170,6 +7265,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:improve-the-school-bag": {
+   "none": "no goal of this curriculum for these grades asks for the improvement of an everyday object",
+   "by": "authored"
+  },
   "3:input-processing-output": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7200,6 +7299,31 @@
   },
   "3:combine-materials": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:mixing-substances": {
+   "rows": [
+    {
+     "id": "F4.SPC.8.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.SPC.8.G4.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:separate-a-mixture": {
+   "rows": [
+    {
+     "id": "F4.SPC.8.G4.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
    "by": "authored"
   },
   "3:energy-all-around": {
@@ -7832,6 +7956,16 @@
    ],
    "by": "authored"
   },
+  "2:my-mental-map": {
+   "rows": [
+    {
+     "id": "F3.ENS.1.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:map-key-route": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7868,8 +8002,20 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:nordic-neighbours": {
+   "none": "the Nordic countries: no goal of this curriculum for these grades asks for the countries of another part of the world",
+   "by": "authored"
+  },
+  "2:landscapes-and-animals": {
+   "none": "the old landscapes of Sweden and their animals: no goal of this curriculum for these grades asks for the regions of another country",
+   "by": "authored"
+  },
   "2:bible-stories-order": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:abraham-three-religions": {
+   "none": "no goal of the documents registered here names religions or festivals",
    "by": "authored"
   },
   "2:moses-and-pesach": {
@@ -7978,8 +8124,33 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:school-hundred-years-ago": {
+   "rows": [
+    {
+     "id": "F3.ENS.16.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F3.ENS.17.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:equal-worth": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:five-national-minorities": {
+   "rows": [
+    {
+     "id": "F4.ENS.7.G3.3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "2:cost-to-make": {
@@ -8050,6 +8221,20 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:golden-rule": {
+   "rows": [
+    {
+     "id": "F3.HC.13.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:when-someone-has-died": {
+   "none": "no goal of the documents registered here for these grades names death or grief",
+   "by": "authored"
+  },
   "2:local-church-long-ago": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8068,6 +8253,10 @@
   },
   "2:ice-age-traces": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:land-that-rises": {
+   "none": "no goal of this curriculum for these grades names the ice age or the rising of the land",
    "by": "authored"
   },
   "3:continents-oceans": {
@@ -8108,6 +8297,16 @@
   },
   "3:where-people-live-sweden": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:landscape-types-of-sweden": {
+   "rows": [
+    {
+     "id": "F4.ENS.6.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:why-people-move": {
@@ -8294,8 +8493,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:riksdag-government-king": {
+   "none": "the Swedish parliament, government and king: the goals of this curriculum on government ask for that of its own country",
+   "by": "authored"
+  },
   "3:taxes-services": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:taxes-pay-together": {
+   "none": "no goal of this curriculum for these grades names taxes or who pays for common services",
    "by": "authored"
   },
   "3:primary-secondary": {
@@ -8318,6 +8525,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:megalith-graves": {
+   "none": "no goal of this curriculum for these grades names the Stone Age or its graves",
+   "by": "authored"
+  },
   "3:timeline-thousands-of-years": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8336,6 +8547,41 @@
   },
   "3:norse-and-greek-gods": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:creation-myths-norse-greek": {
+   "rows": [
+    {
+     "id": "F4.LEN.25.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:thor-gets-his-hammer-back": {
+   "rows": [
+    {
+     "id": "F4.LEN.25.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.25.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:greek-myth-icarus": {
+   "rows": [
+    {
+     "id": "F4.LEN.25.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:sami-stories-and-beliefs": {
@@ -8382,8 +8628,36 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:human-rights-why": {
+   "rows": [
+    {
+     "id": "F4.ENS.13.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:freedom-of-opinion": {
+   "rows": [
+    {
+     "id": "F4.ENS.14.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:festivals-religions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:good-samaritan": {
+   "none": "no goal of the documents registered here names religions or festivals",
+   "by": "authored"
+  },
+  "3:muhammad-and-the-quran": {
+   "none": "no goal of the documents registered here names religions or festivals",
    "by": "authored"
   },
   "3:cultural-celebrations": {
@@ -8406,6 +8680,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:dilemma-cards": {
+   "rows": [
+    {
+     "id": "F4.ENS.17.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:grain-to-bread": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8420,6 +8704,21 @@
   },
   "3:washboard-to-machine": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:emigration-to-america": {
+   "rows": [
+    {
+     "id": "F4.LEN.10.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F3.ENS.18.G2.2",
+     "rel": "extends",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "K:road-safety": {
@@ -8869,6 +9168,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:water-skills": {
+   "rows": [
+    {
+     "id": "F3.HC.14.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:remove-accident-sources": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8884,6 +9193,16 @@
      "id": "F3.HC.14.G1.1",
      "rel": "teaches",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:why-we-sleep": {
+   "rows": [
+    {
+     "id": "F3.HC.14.G2.1",
+     "rel": "prepares",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -8922,6 +9241,31 @@
   },
   "2:my-free-time-week": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:playground-games": {
+   "rows": [
+    {
+     "id": "F3.LEN.9.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.HC.12.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:how-did-it-feel": {
+   "rows": [
+    {
+     "id": "F3.HC.11.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:who-helps-me-choose": {
@@ -9080,6 +9424,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:orienteering-schoolyard": {
+   "rows": [
+    {
+     "id": "F3.ENS.1.G2.2",
+     "rel": "extends",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:plan-an-outing": {
+   "rows": [
+    {
+     "id": "F4.ENS.5.G3.4",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:what-sways-my-choices": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9102,6 +9466,21 @@
   },
   "3:who-can-help": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:emergency-at-the-water": {
+   "rows": [
+    {
+     "id": "F4.ENS.5.G3.4",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "F3.HC.14.G2.3",
+     "rel": "extends",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "3:say-no-walk-away": {

@@ -5199,7 +5199,8 @@
   },
   "G1-718": {
     "title": "Een zin begint met een hoofdletter en eindigt met een punt",
-    "instruction": "Kies de goede zin en schrijf hem over."
+    "instruction": "Kies de goede zin en schrijf hem over.",
+    "printTitle": "Hoofdletter en punt"
   },
   "G1-591": {
     "title": "Twee medeklinkers achteraan: kast, tent, lamp",
@@ -5282,7 +5283,7 @@
     "instruction": "Hoor je ng of nk? Omcirkel en schrijf over."
   },
   "G1-167": {
-    "title": "Haai, kooi en boei: woorden met aai, ooi en oei",
+    "title": "Haai, hooi en boei: woorden met aai, ooi en oei",
     "instruction": "Hoor je aai, ooi of oei? Omcirkel en maak het woord af."
   },
   "G1-168": {
@@ -5290,7 +5291,7 @@
     "instruction": "Hoor je eer, oor of eur? Omcirkel en maak het woord af."
   },
   "G1-169": {
-    "title": "Leeuw, nieuw en duw: woorden met eeuw, ieuw en uw",
+    "title": "Leeuw, nieuw, duw: met eeuw, ieuw en uw",
     "instruction": "Hoor je eeuw, ieuw of uw? Omcirkel en maak het woord af."
   },
   "G1-170": {

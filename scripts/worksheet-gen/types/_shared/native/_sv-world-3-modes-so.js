@@ -65,15 +65,15 @@ function make(B, K) {
     know: 'Myten är från det gamla Grekland. En del av havet där kallas Ikariska havet. Myter förklarar och lär ut något, men de berättar inte vad som har hänt på riktigt.', safe: 'Berättelsen slutar med att Ikaros dör. Stanna inte vid det, utan prata om varningen och om hur glad han var.', key: { 3: 'Skrivuppgiften: exemplet ska visa vad som är för mycket, för lite och lagom.' },
     1: () => [g.text('Läs eller lyssna.', b.text, { osc: 'ikaros' }), g.steps('Vad händer? Skriv 1 till 5.', b.steg, { min: 38, max: 48 }), g.tf(S2, b, 3)],
     2: () => [g.text('Läs.', b.text), g.gaps('Skriv rätt ord.', b.ord, 4), g.ask(LT, b.fraga, 2)],
-    3: () => [g.text('Läs.', b.text), g.ask(LT, b.fraga, 2), g.form('När är något för lite, lagom och för mycket? Skriv ett eget exempel.', ['', 'för lite', 'lagom', 'för mycket'], ['Ikaros', 'mitt exempel'], { rh: 48, w0: 140 }), g.write('Varför lyssnade inte Ikaros på varningen?', 2)],
+    3: () => [g.text('Läs.', b.text), g.ask(LT, b.fraga.filter((x) => !/Varför flög/.test(x[0])), 2), g.form('När är något för lite, lagom och för mycket? Skriv ett eget exempel.', ['', 'för lite', 'lagom', 'för mycket'], ['Ikaros', 'mitt exempel'], { rh: 48, w0: 140 }), g.write('Varför lyssnade inte Ikaros på varningen?', 2)],
   }));
   M.samarier = page('samarier', (g, b = B.SAMAR) => ({
     how: { 1: 'Läs berättelsen högt. Eleverna skriver siffrorna och kryssar vem som hjälpte.', 2: 'Eleverna läser i par. Prata om vad ordet barmhärtig betyder.', 3: 'Läs berättelsen. Grupperna flyttar den till skolgården och skriver vad som händer.' },
     know: 'Berättelsen står i Lukasevangeliet i Bibeln. Den är en liknelse som Jesus berättade. Judar är inte ”dåliga” i berättelsen: Jesus och hans lyssnare var själva judar, och poängen är att hjälp kan komma från den man inte väntar sig.', safe: `Prata inte om vilka elever i klassen som hjälper eller inte. ${BRIS}`,
     key: { 3: 'Skrivuppgiften: någon stannar, frågar hur det är, hämtar en vuxen och stannar kvar.' }, words: [g.nth(b.skol)],
     1: () => [g.text('Läs eller lyssna.', b.text, { osc: 'samarier' }), g.steps('Vad händer? Skriv 1 till 5.', b.steg, { min: 36, max: 44 }), g.tf(S2, b, 3)],
-    2: () => [g.text('Läs.', b.text), g.ask(LT, b.fraga, 3), g.tf(S2, b, 2)],
-    3: () => [g.text('Läs.', b.text), g.ask(LT, b.fraga, 1), g.text('Nu händer det på en skola.', g.nth(b.skol)), g.write('Vem stannar? Vad säger och gör hon eller han? Skriv.', 4)],
+    2: () => [g.text('Läs.', b.text), g.ask(KR, b.fraga, 3), g.tf(S2, b, 2)],
+    3: () => [g.text('Läs.', b.text), g.ask(KR, b.fraga, 1), g.text('Nu händer det på en skola.', g.nth(b.skol)), g.write('Vem stannar? Vad säger och gör hon eller han? Skriv.', 4)],
   }));
   /* ------------------------------------------------------------ rättigheter och demokrati */
   M.barnkonvention = page('barnkonvention', (g, b = B.BARN) => ({
@@ -88,7 +88,7 @@ function make(B, K) {
     know: 'FN betyder Förenta nationerna. Listan heter den allmänna förklaringen om de mänskliga rättigheterna. Den 10 december är FN:s dag för mänskliga rättigheter.', safe: 'Några elever kan ha varit med om krig. Håll dig till texten och ställ inga personliga frågor.', key: { 3: 'Skrivuppgiften: skälet ska säga vad som händer med någon som saknar rättigheten.' },
     1: () => [g.text('Läs.', b.text), g.match('Vilken rättighet är det? Dra streck.', b.ex, 4, { lw: 240, rw: 390, min: 42, max: 56 }), g.tf(S2, b, 3)],
     2: () => [g.text('Läs.', b.text), g.ask(KR, b.fraga, 2), g.match('Vilken rättighet är det? Dra streck.', b.ex, 5, { lw: 240, rw: 390, min: 40, max: 46 })],
-    3: () => [g.text('Läs.', b.text), g.ask(KR, b.fraga, 2), g.tf(S2, b, 2), g.write('Välj en rättighet. Vad händer med den som inte har den?', 3)],
+    3: () => [g.text('Läs.', b.text), g.ask(KR, b.fraga.filter((x) => !/bara några/.test(x[0])), 2), g.tf(S2, b, 2), g.write('Välj en rättighet. Vad händer med den som inte har den?', 3)],
   }));
   M.riksdag = page('riksdag', (g, b = B.RIKSDAG) => ({
     how: { 1: 'Titta på bilderna. Eleverna drar streck och kryssar.', 2: 'Eleverna arbetar i par och kryssar vem som gör vad.', 3: 'Gå igenom hur en lag blir till. Klassen kan spela riksdag: några lämnar ett förslag och alla röstar.' },
@@ -223,7 +223,7 @@ function make(B, K) {
     return { how: { 1: 'Läs dilemmat högt. Eleverna drar streck mellan valet och det som kan hända. Sedan väljer de själva.', 2: 'Läs dilemmat i grupper. Alla säger ett skäl innan någon väljer.', 3: 'Ställ upp de tre valen i tre hörn av klassrummet. Eleverna går till ett hörn och säger sina skäl. Den som vill får byta.' },
       know: 'Ett dilemma har flera möjliga svar. Målet är att ge skäl och lyssna på andras, inte att hitta det svar som läraren vill ha.', safe: 'Dilemmat är påhittat. Eleverna behöver inte berätta om något de själva har gjort.', words: [t], key: { all: 'Sista uppgiften: flera svar är möjliga. Svaret ska ha ett skäl.' },
       1: () => [g.text('Läs.', t), g.match('Vad kan hända då? Dra streck.', val, 3, { lw: 270, rw: 340, min: 56, max: 72 }), g.tf(S2, b, 3), g.write('Vad skulle du göra? Varför?', 3, { start: 'Jag skulle' })],
-      2: () => [g.text('Läs.', t), g.form('Vad kan hända? Skriv ett skäl för och ett skäl emot.', ['Val', 'bra för att …', 'inte bra för att …'], PV.map((x) => x[0]), { rh: 76, w0: 190 }), g.write('Vad skulle du göra? Varför?', 3, { start: 'Jag skulle' })],
+      2: () => [g.text('Läs.', t), g.form('Vad kan hända? Skriv ett skäl för och ett skäl emot.', ['Val', 'bra för att …', 'inte bra för att …'], [...PV.map((x) => x[0]), 'Eget förslag:'], { rh: 62, w0: 190 }), g.write('Vad skulle du göra? Varför?', 3, { start: 'Jag skulle' })],
       3: () => [g.text('Läs.', t), g.form('Skriv ett eget skäl för varje val.', ['Val', 'Skäl'], PV.map((x) => x[0]), { rh: 56, w0: 230 }), g.write('Lyssna på någon som tycker annorlunda. Vilket är hennes eller hans bästa skäl?', 2), g.write('Vad väljer du nu? Varför?', 3)] }; });
   return M;
 }

@@ -167,7 +167,7 @@ const FACTS = {
     "tf|En prata och en lyssna, sedan byter man.": "stämmer~stämmer inte",
     "tf|Ljudet går bara genom luften mellan muggarna.": "stämmer inte~stämmer",
     "tf|Man hör bäst när snöret hänger löst.": "stämmer inte~stämmer",
-    "tf|Man hör sämre när snöret hänger löst.": "stämmer~stämmer inte",
+    "tf|Muggens botten skakar när någon pratar.": "stämmer~stämmer inte",
     "tf|Det finns batterier i muggen.": "stämmer inte~stämmer",
     "tf|Ljudet går genom det spända snöret.": "stämmer~stämmer inte",
     "tf|Snöret skakar lite när du pratar i muggen.": "stämmer~stämmer inte",
@@ -1036,7 +1036,7 @@ function faults(html, extra) {
   if (!(p.parts['Så gör ni'] || '').trim() || Object.values(p.parts).some((x) => !x.trim())) bad('the page for the teacher is not whole');
   if (/¶ 0 |\b0 till\b/.test(all) || $('#c .c3-num').filter((_, e) => p.tx(e) === '0').length) bad('a part with the number 0');
   if (p.items.length && !facit) bad('no key');
-  const nums = {}, inKey = (w, what) => { if (!flat.toLowerCase().includes(norm(w).toLowerCase())) bad(`the key does not name ${what || w}`); };
+  const nums = {}, inKey = (w, what) => { if (!flat.toLowerCase().includes(norm(w).replace(/\.$/, '').toLowerCase())) bad(`the key does not name ${what || w}`); };
   const at = (mk, pl, q, tol = 0.03) => { const c = p.marks[mk] || []; if (!pl) bad('no place known for: ' + q); else if (c.length !== 1) bad(`${mk} stands ${c.length} times in the picture`); else if (Math.hypot(c[0][0] - pl[0], c[0][1] - pl[1]) > tol) bad(`${q} is not at ${mk}`); };
   const terms = m === 'termo' ? $('#c svg').filter((_, v) => $(v).attr('viewBox') === '0 0 100 220').map((_, v) => shows($, v)).get() : [], goal = m === 'termo' ? p.items.filter((x) => /^t\d/.test(x.id)).map((x) => deg(x.key)) : [];
   const dance = m === 'dans' ? (() => { const look = (e) => $(e).find('svg').filter((_, v) => !$(v).closest('.c3-opt').length && !$(v).closest('[data-ns-tick]').length).map((_, v) => $(v).html().replace(/\s+/g, ' ')).get(), rows = $('#c [data-w1-part="art"]').map((_, e) => ({ h: p.tx($(e).find('.l2-head').first()), s: look(e), t: $(e).find('.w1-cap').map((__, c) => p.tx(c)).get() })).get(); const leg = rows.find((r) => r.t.length === r.s.length && r.t.length > 2 && !r.h), name = (x) => (leg ? leg.t[leg.s.indexOf(x)] || '?' : '?'); return { rows, name, choose: $('#c [data-w1-part="ask"]').map((_, e) => $(e).find('.l2-card').map((__, c) => look(c).join('|')).get()).get(), look }; })() : null;

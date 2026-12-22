@@ -50,7 +50,7 @@ module.exports = batch('no-2', false, {
     Q('Vad dricker däggdjurens ungar först?', 'mjölk', ['vatten', 'saft']),
     Q('Vilken djurgrupp hör grodan till?', 'groddjur', ['däggdjur', 'fåglar'], 'forest creatures/frog'),
     Q('Vad är pälsen bra för?', 'att hålla värmen', ['att flyga', 'att andas under vatten']),
-    Y('Ormen är ett däggdjur.', false, 'reptiles and Amphibians/cobra'),
+    Y('Ormen är ett däggdjur.', false),
     Y('Fåglarnas ungar kläcks ur ägg.', true),
   ] },
   'G2-698': { items: [

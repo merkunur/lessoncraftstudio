@@ -26,7 +26,7 @@ module.exports = {
       elf: {"c":"Tien plus een is …","g":"e:e l:l f:f"},
       half: {"c":"Ik eet een … ei.","g":"h:h a:a l:l f:f"},
       storm: {"c":"Er is … op zee.","g":"s:s t:t o:o r:r m:m"},
-      film: {"c":"Ik kijk naar een …","g":"f:f i:i l:l m:m"},
+      film: {"c":"De … op het doek is leuk.","g":"f:f i:i l:l m:m"},
       verf: {"c":"Er zit … op mijn jas.","g":"v:v e:e r:r f:f"},
       kurk: {"c":"De … zit op de fles.","g":"k:k u:u r:r k:k"},
       help: {"c":"Kom, ik … je wel.","g":"h:h e:e l:l p:p"},
@@ -92,7 +92,7 @@ module.exports = {
     aai: {
       haai: {"g":"h:h aai:aai"},
       kraai: {"g":"k:k r:r aai:aai"},
-      zwaai: {"c":"Ik … naar oma.","g":"z:z w:w aai:aai"},
+      zwaai: {"c":"Dag oma! Ik … met mijn hand.","g":"z:z w:w aai:aai"},
       draai: {"c":"Ik … de dop los.","g":"d:d r:r aai:aai"},
       aai: {"c":"Ik … de kat op zijn kop.","g":"aai:aai"},
       saai: {"c":"Dat boek is niet leuk, maar …","g":"s:s aai:aai"},
@@ -104,7 +104,7 @@ module.exports = {
       mooi: {"c":"Wat is die roos …!","g":"m:m ooi:ooi"},
       gooi: {"c":"Ik … de bal naar jou.","g":"g:g ooi:ooi"},
       strooi: {"c":"Ik … zout op het ijs.","g":"s:s t:t r:r ooi:ooi"},
-      dooi: {"c":"Het ijs smelt: het is …","g":"d:d ooi:ooi"},
+      dooi: {"c":"De vorst is weg: nu is er …","g":"d:d ooi:ooi"},
     },
     oei: {
       boei: {"c":"De boot ligt vast aan een …","g":"b:b oei:oei"},
@@ -154,7 +154,7 @@ module.exports = {
     },
     ieuw: {
       nieuw: {"c":"Mijn fiets is …","g":"n:n ieuw:ieuw"},
-      kieuw: {"c":"Een vis hapt lucht met zijn …","g":"k:k ieuw:ieuw"},
+      kieuw: {"c":"Een vis heeft geen long, maar een …","g":"k:k ieuw:ieuw"},
     },
     uw: {
       duw: {"c":"Ik geef de slee een …","g":"d:d uw:uuw"},
@@ -165,7 +165,7 @@ module.exports = {
     },
     auw: {
       pauw: {"g":"p:p auw:ou"},
-      rauw: {"c":"Een ei uit de schaal is …","g":"r:r auw:ou"},
+      rauw: {"c":"Eet geen kip die nog … is.","g":"r:r auw:ou"},
       kauw: {"c":"Ik … goed op mijn brood.","g":"k:k auw:ou"},
       lauw: {"c":"De soep is niet heet, maar …","g":"l:l auw:ou"},
     },

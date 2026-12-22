@@ -66,13 +66,15 @@ function batch(defs) {
 }
 /** the clock types print 6:00 and 7:30; a French check says 6 h and 7 h 30 (text only: hands, answers and marks stay) */
 const heures = (html) => html.replace(/>(\s*)(\d{1,2}):(\d\d)(\s*)</g, (_, a, h, m, z) => `>${a}${h}\u00a0h${m === '00' ? '' : '\u00a0' + m}${z}<`);
-function hours(ids) {
+/** a number of four digits stands with its space (8 790), as French children write it */
+const milliers = (html) => html.replace(/>(\s*)(\d)(\d{3})(\s*)</g, '>$1$2\u00a0$3$4<');
+function hours(ids, edit = heures) {
   return Object.fromEntries(ids.map((id) => [id, { chain(spec) {
     const own = typeof spec.checkPage === 'function' ? spec.checkPage : null;
     return { async checkPage(args, ctx) {
       const a = args || {}, x = ctx || {}, r = await (own ? own.call(this, a, x) : this.build(a, x.answerKey ? Object.assign({}, x, { check: false }) : x));
-      return String(a.locale || 'en').slice(0, 2) === 'fr' ? Object.assign({}, r, { bodyHtml: heures(r.bodyHtml) }) : r;
+      return String(a.locale || 'en').slice(0, 2) === 'fr' ? Object.assign({}, r, { bodyHtml: edit(r.bodyHtml) }) : r;
     } };
   } }]));
 }
-module.exports = { batch, hours, grid, mirror, svg };
+module.exports = { batch, hours, milliers, grid, mirror, svg };

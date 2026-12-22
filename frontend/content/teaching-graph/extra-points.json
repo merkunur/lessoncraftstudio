@@ -9549,6 +9549,160 @@
    "strand": "Foundational Skills",
    "code": "READINESS:two-syllable-words-soft-e",
    "skill": "Read two-syllable words with the soft e: bakker, moeder, water, geluk"
+  },
+  {
+   "tp": "2:one-sound-several-spellings",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "RF.2.3",
+   "skill": "Choose the right spelling of a sound that is written in several ways (French é/er/ez, è/ê/ai, o/au/eau, in/ain/ein, ail/aille)"
+  },
+  {
+   "tp": "2:dictation",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.2",
+   "skill": "Prepare a short text, write it from dictation and check it with a list (capital, full stop, agreements, learned words)"
+  },
+  {
+   "tp": "2:negative-exclamative",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.1.f",
+   "skill": "Turn a sentence into its negative form (ne … pas) and into its exclamative form (quel, comme)"
+  },
+  {
+   "tp": "2:verb-stem-ending",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.1",
+   "skill": "Split a conjugated verb into stem and ending and find its infinitive"
+  },
+  {
+   "tp": "2:verb-tenses",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.1.d",
+   "skill": "Conjugate frequent verbs in the present, future, imperfect and compound past"
+  },
+  {
+   "tp": "2:change-the-tense",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.1.d",
+   "skill": "Rewrite a sentence or a short text in another tense that fits the time word"
+  },
+  {
+   "tp": "2:noun-group-agreement",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.1.b",
+   "skill": "Make determiner, noun and adjective agree in gender and number"
+  },
+  {
+   "tp": "2:rewrite-with-a-constraint",
+   "grade": "2",
+   "strand": "Writing",
+   "code": "W.2.5",
+   "skill": "Rewrite a short text with one change (another person, plural, an added character) and change every word that depends on it"
+  },
+  {
+   "tp": "2:language-levels",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.3.a",
+   "skill": "Choose between informal, everyday and formal words for the person one speaks or writes to"
+  },
+  {
+   "tp": "K:same-syllable",
+   "grade": "K",
+   "strand": "Foundational Skills",
+   "code": "READINESS:same-syllable",
+   "skill": "Hear that two words share their first or their last syllable"
+  },
+  {
+   "tp": "K:story-that-repeats",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "READINESS:story-that-repeats",
+   "skill": "Follow a cumulative tale, join in with its refrain and tell who comes next"
+  },
+  {
+   "tp": "K:character-feelings",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "READINESS:character-feelings",
+   "skill": "Tell how a character feels and what the character wants, and name the clue in the story"
+  },
+  {
+   "tp": "K:say-close-sounds",
+   "grade": "K",
+   "strand": "Foundational Skills",
+   "code": "READINESS:say-close-sounds",
+   "skill": "Hear and pronounce two sounds that are close to each other"
+  },
+  {
+   "tp": "K:cursive-letters",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "READINESS:cursive-letters",
+   "skill": "Write the first cursive letters family by family with the right gesture"
+  },
+  {
+   "tp": "K:cursive-joins",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "READINESS:cursive-joins",
+   "skill": "Join two cursive letters and write the first name and short words without lifting the pencil"
+  },
+  {
+   "tp": "K:say-what-i-did",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:say-what-i-did",
+   "skill": "Tell what I am going to do, what I am doing and what I have done"
+  },
+  {
+   "tp": "K:say-when",
+   "grade": "K",
+   "strand": "Language",
+   "code": "READINESS:say-when",
+   "skill": "Hear from the verb whether something was yesterday, is today or will be tomorrow"
+  },
+  {
+   "tp": "K:say-who",
+   "grade": "K",
+   "strand": "Language",
+   "code": "READINESS:say-who",
+   "skill": "Understand and use the little words that tell who does something"
+  },
+  {
+   "tp": "K:tale-characters",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "READINESS:tale-characters",
+   "skill": "Know the wolf, the ogre, the witch, the fox and other characters of tales by what they do and own"
+  },
+  {
+   "tp": "K:same-tale-two-languages",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "READINESS:same-tale-two-languages",
+   "skill": "Recognize a known tale, its title and some words when they are said in another language"
+  },
+  {
+   "tp": "K:class-tools",
+   "grade": "K",
+   "strand": "Reading: Informational Text",
+   "code": "READINESS:class-tools",
+   "skill": "Know which display on the classroom wall answers a question and use it"
+  },
+  {
+   "tp": "K:text-layouts",
+   "grade": "K",
+   "strand": "Reading: Informational Text",
+   "code": "READINESS:text-layouts",
+   "skill": "Recognize a letter, a recipe, a tale and other texts by the way they look"
   }
  ]
 }

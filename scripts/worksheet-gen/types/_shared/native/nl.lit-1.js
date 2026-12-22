@@ -60,13 +60,9 @@ const SKILL = {
 const LETTERS = ['G1-681', 'G1-682', 'G1-684', 'G1-686', 'G1-688', 'G1-690', 'G1-691', 'G1-693', 'G1-694', 'G1-695', 'G1-697', 'G1-698', 'G1-701', 'G1-702', 'G1-703', 'G1-705'];
 // These types name no onlyLocales, so the loader counts Dutch as printed, but their build refuses nl ("no nl bank"): no Dutch
 // page of them was ever built or published. replaces: true only says that this page is the Dutch one.
-const REPLACES = new Set(['G1-624', 'K-664', 'G1-591', 'G1-579', 'G1-580', 'G1-602', 'G1-608', 'G1-575', 'G1-616', 'G1-618']);
+// G1-495 has a Dutch bank of its own in the type, never published: its words (maïs, elf, glas) do not fit the weeks of this year.
+// G1-493 prints its Dutch page itself; only its Dutch skill sentence was missing
+const SKILL_ONLY = { 'G1-493': { chain: (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), nl: { full: 'Het kind hoort de twee medeklinkers vooraan in een woord, zoals bl in bloem en st in stoel, en omcirkelt of schrijft de letters op.', short: 'Twee medeklinkers vooraan in een woord horen en schrijven.' } } }) } };
+const REPLACES = new Set(['G1-495', 'G1-624', 'K-664', 'G1-591', 'G1-579', 'G1-580', 'G1-602', 'G1-608', 'G1-575', 'G1-616', 'G1-618']);
 const entry = (id, build) => [id, { build, ...(REPLACES.has(id) ? { replaces: true } : {}), verify: X.verifyAll, levelSetWords: X.levelSetWords, chain: (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), ...(SKILL[id] ? { nl: { full: SKILL[id][0], short: SKILL[id][1] } } : {}) } }) }];
-// G1-495 prints levels 1 and 2 in Dutch already (they stay as they are); level 3 is new
-const long = entry('G1-495', (args, ctx, base) => (Number(args.difficulty) < 3 ? base(args, ctx) : A.build495(args, ctx)));
-long[1].replaces = true; delete long[1].verify; delete long[1].levelSetWords;
-const skill495 = long[1].chain;
-long[1].chain = (spec) => { const own = spec.verify, words = spec.levelSetWords; return { ...skill495(spec),
-  verify: async function (page, ...r) { return (await page.$('[data-dk^="c3-nl1-"]')) ? X.verifyAll(page) : own ? own.call(this, page, ...r) : []; },
-  ...(words ? { levelSetWords: function (m, ...r) { return m && /^nl-/.test(m.mode || '') ? X.levelSetWords(m) : words.call(this, m, ...r); } } : {}) }; };
-module.exports = Object.fromEntries([...LETTERS.map((id, i) => entry(id, (args, ctx) => L.build(i + 1, args, ctx))), ...Object.keys(A.PAGES).map((id) => entry(id, (args, ctx) => A.build(id, args, ctx))), ...Object.keys(B.PAGES).map((id) => entry(id, (args, ctx) => B.build(id, args, ctx))), long]);
+module.exports = { ...SKILL_ONLY, ...Object.fromEntries([...LETTERS.map((id, i) => entry(id, (args, ctx) => L.build(i + 1, args, ctx))), ...Object.keys(A.PAGES).map((id) => entry(id, (args, ctx) => A.build(id, args, ctx))), ...Object.keys(B.PAGES).map((id) => entry(id, (args, ctx) => B.build(id, args, ctx)))]) };

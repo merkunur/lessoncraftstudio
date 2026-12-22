@@ -24,7 +24,7 @@ module.exports = {
   },
   KAMO: {
     vita: [[O('ripa'), 'ripa'], [O('vithare'), 'skogshare'], [O('lekatt'), 'lekatt']],
-    inte: [[P('forest creatures/fox'), 'räv'], [P('animals/moose'), 'älg'], [P('forest creatures/squirrel'), 'ekorre'], [P('forest creatures/badger'), 'grävling'], [P('birds 2/crow'), 'kråka'], [A('radjur'), 'rådjur']],
+    inte: [[P('forest creatures/fox'), 'räv'], [P('animals/moose'), 'älg'], [P('forest creatures/squirrel'), 'ekorre'], [P('forest creatures/badger'), 'grävling'], [A('radjur'), 'rådjur']],
     fraga: [['Varför blir haren vit på vintern i norra Sverige?', 'Den syns sämre mot snön.', 'Den blir varmare av färgen.', 'Den blir gammal.'], ['Snön smälter tidigt. Ripan är fortfarande vit. Vad händer?', 'Örnen ser den lättare.', 'Örnen ser den sämre.', 'Den blir osynlig.'], ['Vad betyder kamouflage?', 'att djuret liknar platsen där det är', 'att djuret springer fort', 'att djuret sover länge'], ['En groda är brun som löven på marken. Vad har den för nytta av det?', 'Den är svår att upptäcka.', 'Den hoppar längre.', 'Den blir mätt av löven.']],
     tal: [[20, 4, 15], [20, 6, 17], [15, 3, 12], [25, 8, 19], [20, 5, 18], [25, 7, 21], [15, 4, 13], [20, 3, 16], [25, 6, 22], [15, 5, 11]],
   },
@@ -117,13 +117,13 @@ module.exports = {
     lampa: [{ id: 'fjader', text: 'fjäder' }, { id: 'batteri', text: 'batterier' }, { id: 'knapp', text: 'strömbrytare' }, { id: 'lampa', text: 'lampa' }, { id: 'spegel', text: 'spegel' }],
     gor: [['___ ger ström.', 'Batterierna'], ['___ lyser när strömmen går genom den.', 'Lampan'], ['___ riktar ljuset framåt.', 'Spegeln'], ['___ öppnar och stänger kretsen.', 'Strömbrytaren'], ['___ trycker ihop batterierna så att de når varandra.', 'Fjädern']],
     ja: ['Ringklockan låter för att skålen vibrerar.', 'Ringklockan fungerar utan batteri.', 'Kugghjul överför rörelse.', 'En ficklampa har en krets.'],
-    nej: ['Ringklockan behöver ett batteri.', 'Skålen är av tyg så att det låter mer.', 'Ficklampan lyser utan batterier.', 'Fjädern gör ljuset i ficklampan.'],
+    nej: ['Kugghjulen sitter i ficklampan.', 'Skålen är av tyg så att det låter mer.', 'Ficklampan lyser utan batterier.', 'Fjädern gör ljuset i ficklampan.'],
   },
   TVATT: {
     tid: [[S('klapptra'), 'Tvätten klappas ren med ett klappträ vid sjön.', 'klappträ vid sjön'], [S('tvattbrada'), 'Tvätten gnuggas mot en tvättbräda i en balja.', 'tvättbräda'], [S('vevmaskin'), 'Grannarna delar på en tvättstuga med en elektrisk maskin.', 'gemensam tvättstuga'], [S('nymaskin'), 'Maskinen tvättar, sköljer och centrifugerar själv.', 'maskin som gör allt']],
     fraga: [['Vad är ett klappträ?', 'ett platt trä som man slog på tvätten med', 'en krok att hänga tvätten på', 'en skål för tvål'], ['Varifrån kom det varma vattnet förr?', 'Man bar vatten och värmde det över eld.', 'Det kom varmt ur kranen.', 'Man köpte det i affären.'], ['Vad är en mangel?', 'en maskin som gör lakan släta', 'en maskin som tvättar', 'en sorts tvål'], ['Hur lång tid kunde en stor tvätt ta förr?', 'flera dagar', 'en kvart', 'en halvtimme'], ['Vad gör tvättmaskinen själv i dag?', 'Den fyller på vatten, tvättar och centrifugerar.', 'Den plockar upp kläderna från golvet.', 'Den viker kläderna.'], ['Vad behövs för att tvättmaskinen ska fungera?', 'el och vatten', 'ved och tändstickor', 'bensin']],
     ja: ['Förr var det mest kvinnor som tvättade.', 'Man tvättade mer sällan förr.', 'Tvättmaskinen gör att vi får tid till annat.', 'En fylld maskin sparar vatten och el.'],
-    nej: ['Alla hade tvättmaskin för 150 år sedan.', 'En halvfull maskin sparar mest vatten.', 'Förr tvättade man kläderna efter varje dag.', 'En tvättmaskin fungerar utan el.'],
+    nej: ['Alla hade tvättmaskin för 150 år sedan.', 'En mangel tvättar kläderna.', 'Förr hade alla varmt vatten i kranen.', 'En tvättmaskin fungerar utan el.'],
   },
   ANDAS: {
     gal: [[A('gadda'), 'gädda'], [A('abborre'), 'abborre'], [A('trollslandelarv'), 'trollsländans larv'], [O('mort'), 'mört']],
@@ -134,9 +134,9 @@ module.exports = {
   },
   KOMPASS: {
     vader: [{ id: 'N', text: 'norr' }, { id: 'O', text: 'öster' }, { id: 'S', text: 'söder' }, { id: 'V', text: 'väster' }],
-    sol: [['På morgonen går solen upp i ___.', 'öster'], ['Mitt på dagen står solen i ___.', 'söder'], ['På kvällen går solen ner i ___.', 'väster'], ['Kompassens röda nål pekar mot ___.', 'norr']],
-    ja: ['Mitt på dagen pekar din skugga mot norr.', 'Kompassens nål är en magnet.', 'Håll kompassen plant när du läser av den.', 'En kniv av stål nära kompassen kan störa nålen.'],
-    nej: ['Mossa växer bara på trädens norra sida.', 'Kompassens röda nål pekar alltid mot solen.', 'Solen går upp i väster.', 'Kompassen behöver batteri.'],
+    sol: [['På morgonen går solen upp i ___.', 'öster'], ['Mitt på dagen står solen i ___.', 'söder'], ['På kvällen går solen ner i ___.', 'väster'], ['Kompassnålens röda spets pekar mot ___.', 'norr']],
+    ja: ['Mitt på dagen pekar din skugga mot norr.', 'Kompassens nål är en magnet.', 'Man ska hålla kompassen plant när man läser av den.', 'En kniv av stål nära kompassen kan störa nålen.'],
+    nej: ['Mossa växer bara på trädens norra sida.', 'Kompassnålens röda spets pekar alltid mot solen.', 'Solen går upp i väster.', 'Kompassen behöver batteri.'],
     fraga: [['Du står med ansiktet mot norr. Vad har du bakom dig?', 'söder', 'öster', 'väster'], ['Du står med ansiktet mot norr. Vad har du till höger?', 'öster', 'väster', 'söder'], ['Du står med ansiktet mot söder. Vad har du till höger?', 'väster', 'öster', 'norr'], ['Du går mot öster och vänder helt om. Vart går du nu?', 'mot väster', 'mot norr', 'mot söder'], ['Du står med ansiktet mot norr. Vad har du till vänster?', 'väster', 'öster', 'söder'], ['Solen skiner i ansiktet mitt på dagen. Åt vilket håll tittar du?', 'mot söder', 'mot norr', 'mot öster']],
   },
   KARTA: {
@@ -159,7 +159,7 @@ module.exports = {
     fraga: [['Vad var det för gifter i vattnet?', 'PCB och DDT', 'salt och socker', 'tvål och olja'], ['Vad hände med örnarnas ägg?', 'Skalen blev tunna och gick sönder.', 'De blev dubbelt så stora.', 'De kläcktes för tidigt på våren.'], ['Vad är rödlistan?', 'en lista över arter som kan försvinna', 'en lista över röda djur', 'en lista över djur man får jaga'], ['Hur visste man att gifterna var orsaken?', 'Forskare mätte gifter i djur och ägg.', 'Någon gissade rätt.', 'Djuren blev röda.'], ['Hur kom gifterna in i örnen?', 'Den åt fisk som hade gifter i sig.', 'Den drack regnvatten.', 'Den flög för nära staden.'], ['När förbjöds gifterna?', 'på 1970-talet', 'på 1870-talet', 'år 2025']],
     kort: ['Havsörnen och uttern äter fisk. För femtio år sedan fanns det gifter i vattnet och i fisken.', 'Örnarnas ägg gick sönder och uttrarna fick få ungar. Då förbjöds gifterna, och långsamt blev djuren fler igen.'],
     ja: ['Uttern äter fisk.', 'Förbudet mot gifterna hjälpte djuren.', 'Det tog lång tid innan djuren blev fler.', 'Gifterna gjorde att äggen gick sönder.'],
-    nej: ['Djuren blev fler på en vecka.', 'Uttern äter mest gräs.', 'Gifterna är tillåtna igen.', 'Örnarna fick fler ungar av gifterna.'],
+    nej: ['Örnarna slutade äta fisk.', 'Uttern äter mest gräs.', 'Gifterna är tillåtna igen.', 'Örnarna fick fler ungar av gifterna.'],
   },
   LUNGA: {
     del: [{ id: 'nasa', text: 'näsan' }, { id: 'strupe', text: 'luftstrupen' }, { id: 'ror', text: 'luftrören' }, { id: 'lunga', text: 'lungorna' }],
@@ -170,7 +170,7 @@ module.exports = {
   BLANDA: {
     fyra: [[[O('mix-salt'), 'salt och vatten'], 'Det löste sig.'], [[O('mix-olja'), 'matolja och vatten'], 'Det lade sig ovanpå.'], [[O('mix-bikarb'), 'bikarbonat och ättika'], 'Det bubblade.'], [[O('mix-sand'), 'sand och vatten'], 'Det sjönk till botten.']],
     fraga: [['Vilken blandning gav något nytt, en gas?', 'bikarbonat och ättika', 'salt och vatten', 'sand och vatten'], ['Saltet syns inte längre. Var är det?', 'Det finns kvar i vattnet.', 'Det är borta för alltid.', 'Det ligger ovanpå glaset.'], ['Varför lägger sig oljan ovanpå vattnet?', 'Oljan är lättare än lika mycket vatten.', 'Oljan är varmare än vatten.', 'Oljan är gul.'], ['Vad är det i bubblorna?', 'koldioxid', 'vatten', 'olja'], ['Hur kan man få tillbaka saltet?', 'Man låter vattnet avdunsta.', 'Man rör fortare.', 'Man häller i mer vatten.']],
-    ja: ['Socker löser sig i vatten.', 'Olja och vatten blandar sig inte.', 'Sand löser sig inte i vatten.', 'Bubblorna är en gas.'], nej: ['Olja löser sig i vatten om man väntar.', 'Sand försvinner i vatten.', 'Saltet är borta när det inte syns.', 'Alla ämnen bubblar i ättika.'],
+    ja: ['Socker löser sig i vatten.', 'Olja och vatten blandar sig inte.', 'Sand löser sig inte i vatten.', 'Bubblorna är en gas.'], nej: ['Olja är tyngre än vatten.', 'Sand flyter på vatten.', 'Saltet är borta när det inte syns.', 'Alla ämnen bubblar i ättika.'],
   },
   DELA: {
     hur: [[[A('bueroklammer'), 'gem'], [J('magnet'), 'magnet']], [[O('sandhog'), 'sand'], [Y('n2-filter'), 'kaffefilter']], [[O('salthog'), 'salt i vatten'], [O('skalsol'), 'låt vattnet avdunsta']]],
@@ -193,14 +193,14 @@ module.exports = {
     tid: ['Carl föds i Råshult i Småland.', 'Han reser till Lappland.', 'Han blir professor i Uppsala.', 'Han dör 70 år gammal.'], ar: ['1707', '1732', '1741', '1778'],
     blom: [[O('stand3'), 'ståndare', '3'], [O('stand4'), 'ståndare', '4'], [O('stand5'), 'ståndare', '5'], [O('stand6'), 'ståndare', '6'], [O('stand7'), 'ståndare', '7'], [O('stand8'), 'ståndare', '8']],
     ja: ['Forskare använder två namn för varje art än i dag.', 'Ett latinskt namn är detsamma i alla länder.', 'Linné räknade blommornas ståndare.', 'I dag ordnar man växter efter hur de är släkt.'],
-    nej: ['Linné gav varje blomma tio namn.', 'Linné levde på vikingatiden.', 'En maskros har olika latinska namn i olika länder.', 'Linné ordnade växterna efter hur gott de luktar.'],
+    nej: ['Linné var kung i Sverige.', 'Linné levde på vikingatiden.', 'En maskros har inget latinskt namn.', 'Linné ordnade växterna efter hur gott de luktar.'],
     fraga: [['Varför är det bra med ett namn på latin?', 'Då vet alla i hela världen vilken art man menar.', 'Då växer blomman bättre.', 'Då behöver man inte titta på blomman.'], ['Vilket är släktnamnet i Linnaea borealis?', 'Linnaea', 'borealis', 'Carl'], ['Vad är ståndare?', 'delar i blomman som har pollen', 'blommans rötter', 'trädens grenar'], ['Vart reste Linné 1732?', 'till Lappland', 'till Amerika', 'till Kina']],
   },
   ORI: {
     teckennamn: { byggnad: 'grå figur med svart kant', staket: 'streck med taggar', 'stor sten': 'svart prick', träd: 'grön ring', stig: 'streckad linje', gräsmatta: 'gul yta' },
     tecken: [[O('ot-hus'), 'byggnad'], [O('ot-staket'), 'staket'], [O('ot-sten'), 'stor sten'], [O('ot-trad'), 'träd'], [O('ot-stig'), 'stig'], [O('ot-gras'), 'gräsmatta']],
     kontroll: [['Vad ligger kontroll 1 vid?', 'en byggnad', 'ett staket', 'en stig'], ['Vad ligger kontroll 2 vid?', 'en stor sten', 'ett träd', 'en byggnad'], ['Vad ligger kontroll 3 vid?', 'ett träd', 'en stor sten', 'en byggnad'], ['Vad ligger kontroll 4 vid?', 'ett staket', 'en byggnad', 'en stor sten'], ['Vad ligger kontroll 5 vid?', 'en stig', 'ett staket', 'en byggnad'], ['Vilken kontroll ligger längst norrut?', 'kontroll 2', 'kontroll 5', 'kontroll 1']],
-    ja: ['Att passa kartan är att vrida den så att den stämmer med marken.', 'Man går till kontrollerna i nummerordning.', 'Ringen på kartan visar var kontrollen finns.', 'Håll tummen på kartan där du är.'],
+    ja: ['Att passa kartan är att vrida den så att den stämmer med marken.', 'Man går till kontrollerna i nummerordning.', 'Ringen på kartan visar var kontrollen finns.', 'Det är bra att hålla tummen på kartan där man är.'],
     nej: ['Man ska alltid hålla kartan med texten uppåt.', 'Den röda triangeln på kartan är målet.', 'Det gör inget om man hoppar över en kontroll.', 'Man flyttar kontrollen när man har hittat den.'],
   },
   FRILUFT: {
@@ -213,8 +213,8 @@ module.exports = {
     steg: ['Ropa på hjälp och be någon ringa 112.', 'Lägg dig ner på bryggan.', 'Räck ut en gren eller kasta en livboj.', 'Håll fast i bryggan tills en vuxen kommer.'],
     racka: [[O('ara'), 'åra'], [O('livboj'), 'livboj'], [P('winter/scarf'), 'lång halsduk'], [O('flytvast'), 'flytväst'], [O('langgren'), 'lång gren'], [P('camping/rope'), 'rep']],
     inte: [[O('sten'), 'sten'], [P('camping/boots'), 'stövlar'], [P('camping/binoculars'), 'kikare'], [O('hink'), 'hink med hål']],
-    ja: ['Bada aldrig ensam.', 'Simma längs stranden, inte rakt ut.', 'Ha flytväst på bryggan och i båten.', 'Ring 112 när någon är i fara i vattnet.'],
-    nej: ['Hoppa i själv om en kompis är i fara.', 'Det räcker att ropa. Man behöver inte ringa.', 'Den som kan simma behöver ingen flytväst i båten.', 'Man får låna livbojen till lek.'],
+    ja: ['Man ska aldrig bada ensam.', 'Man ska simma längs stranden, inte rakt ut.', 'Man ska ha flytväst på bryggan och i båten.', 'Man ringer 112 när någon är i fara i vattnet.'],
+    nej: ['Man ska hoppa i själv om en kompis är i fara.', 'Det räcker att ropa. Man behöver inte ringa.', 'Den som kan simma behöver ingen flytväst i båten.', 'Man får låna livbojen till lek.'],
     plats: ['Storsands badplats', 'badbryggan i Björkviken', 'Norra strandbadet', 'bryggan vid Lillsjön', 'Sandvikens badplats'],
   },
 };

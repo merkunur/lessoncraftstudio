@@ -8452,6 +8452,438 @@
   "K:art-materials-and-tools": {
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
    "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "2:organs-in-my-body": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the brain, the heart, the lungs, the stomach and the intestines on a picture of the body, writes their names and says what each one does.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:forest-berries": {
+   "rows": [
+    {
+     "id": "2-LS4-1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child recognises five wild berries by their leaves and the place where they grow, and the two poisonous plants that are left alone.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:animal-signs-in-the-forest": {
+   "rows": [
+    {
+     "id": "2-LS4-1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads gnawed and hacked cones, droppings and a gnawed tree, says which animal has been there, and looks for such signs outdoors and draws one.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:moving-picture-card": {
+   "rows": [
+    {
+     "id": "K-2-ETS1-2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child follows a drawing step by step, builds a card with a lever and a paper fastener, marks the turning point, moves the fastener and writes what changed.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:joining-materials": {
+   "rows": [
+    {
+     "id": "2-PS1-2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses glue, thread, nails, string or a fastener for joining two materials, joins two pieces, pulls to test the joint and says what can be taken apart again.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:what-rots": {
+   "rows": [
+    {
+     "id": "5-LS2-1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child predicts what will rot, buries leaves, an apple core, paper and plastic, digs them up after six weeks, records it and draws how a leaf becomes soil and a new plant.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:dance-program": {
+   "none": "no goal of the documents registered here for these grades names programming or dance",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:polar-night-midnight-sun": {
+   "rows": [
+    {
+     "id": "1-ESS1-2",
+     "rel": "extends"
+    },
+    {
+     "id": "5-ESS1-2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a table of the hours of sunlight in the north and the south of the country through the year, colours the bars and compares summer with winter.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:lungs-and-breathing": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the way of the air to the lungs, counts breaths at rest and after running, writes the numbers down and explains the difference.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:linnaeus": {
+   "none": "the Swedish botanist Linnaeus and his way of naming plants: no goal of this curriculum for these grades asks for it",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:five-large-predators": {
+   "none": "the five large predators of Sweden: no goal of this curriculum for these grades asks for the animals of another country",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:species-that-came-back": {
+   "rows": [
+    {
+     "id": "3-LS4-4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child orders how poisons in the water reached the sea eagle and the otter through the fish, and how the ban and people helped the animals back.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:improve-the-school-bag": {
+   "rows": [
+    {
+     "id": "3-5-ETS1-2",
+     "rel": "teaches"
+    },
+    {
+     "id": "3-5-ETS1-1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches the parts of a school bag to the need they meet, asks two people what is a nuisance, draws two solutions with their parts named and says why one is chosen.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:mixing-substances": {
+   "rows": [
+    {
+     "id": "5-PS1-4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child predicts what happens when salt, oil and sand are mixed with water and baking soda with vinegar, mixes them, writes down the result and explains it.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:separate-a-mixture": {
+   "rows": [
+    {
+     "id": "5-PS1-3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child separates paper clips, sand and salt with a magnet, water, a filter and evaporation and says which property each step uses.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:my-mental-map": {
+   "rows": [
+    {
+     "id": "D2.Geo.1.K-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws a map of familiar places from memory, compares it with a real map and says what was left out and what became too big.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:nordic-neighbours": {
+   "rows": [
+    {
+     "id": "D2.Geo.3.K-2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the five Nordic countries on a map and knows their flags and capitals and which of their languages are alike.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:landscapes-and-animals": {
+   "rows": [
+    {
+     "id": "D2.Geo.3.K-2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds landscapes of Sweden on a map, connects them with their animals and tells the old landscape from the county that governs.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:abraham-three-religions": {
+   "none": "no goal of the documents registered here names religions or festivals",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:school-hundred-years-ago": {
+   "rows": [
+    {
+     "id": "D2.His.2.K-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sorts what was done in school a hundred years ago, today or both, draws the old classroom and writes what has become better and why.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:five-national-minorities": {
+   "none": "the national minorities of Sweden: no goal of the documents registered here names national minorities",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:golden-rule": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads the same rule from three religions and from people without religion, finds what is alike and uses it in situations of the school day.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:when-someone-has-died": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a calm text about a grandfather who has died, talks about the many ways grief can feel and about how to remember someone, and writes what one can say to a friend.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:land-that-rises": {
+   "rows": [
+    {
+     "id": "2-ESS1-1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child orders how the ice pressed the land down and how it has risen since, and explains why a mooring ring can sit in a meadow.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:landscape-types-of-sweden": {
+   "rows": [
+    {
+     "id": "D2.Geo.2.3-5",
+     "rel": "prepares"
+    },
+    {
+     "id": "D2.Geo.9.K-2",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child finds mountain, forest, plain, archipelago, lake and river on a map of the country and tells how people use each kind of nature and why the fields lie on the plain.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:riksdag-government-king": {
+   "rows": [
+    {
+     "id": "D2.Civ.1.3-5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what the parliament, the government and the king do, orders how a law is made and writes why it is good that those who decide are elected.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:taxes-pay-together": {
+   "rows": [
+    {
+     "id": "D2.Eco.12.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sorts what is paid with taxes and what one buys oneself, reads how a town shares 100 crowns, and shares a sum between four common needs with a reason.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:megalith-graves": {
+   "rows": [
+    {
+     "id": "D2.His.9.3-5",
+     "rel": "prepares"
+    },
+    {
+     "id": "D2.His.16.3-5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the parts of a grave of large stones, reads what has been found in it and tells what the finds let us know from what we only guess.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:creation-myths-norse-greek": {
+   "rows": [
+    {
+     "id": "RL.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a Norse and a Greek story of how the world began, orders the events and compares the two.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:thor-gets-his-hammer-back": {
+   "rows": [
+    {
+     "id": "RL.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads the myth of the stolen hammer, puts its events in order, matches weekdays to the gods and writes why the plan worked.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:greek-myth-icarus": {
+   "rows": [
+    {
+     "id": "RL.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the myth of Daedalus and Icarus, puts its events in order, explains what it wants to teach and gives an example of its own.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:human-rights-why": {
+   "none": "no goal of the documents registered here for these grades names human rights",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:freedom-of-opinion": {
+   "rows": [
+    {
+     "id": "NHES.4.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "W.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells an opinion from an insult or a threat, also online, rewrites a mean sentence so that only the opinion is left, and gives an opinion with a reason.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:good-samaritan": {
+   "rows": [
+    {
+     "id": "RL.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the parable of the good Samaritan, puts it in order, says why the help was unexpected and tells how it could happen in a school yard.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:muhammad-and-the-quran": {
+   "none": "no goal of the documents registered here names religions or festivals",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:dilemma-cards": {
+   "rows": [
+    {
+     "id": "W.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SL.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a dilemma with more than one possible answer, writes reasons for and against each choice, listens to someone who thinks otherwise and then decides.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:emigration-to-america": {
+   "rows": [
+    {
+     "id": "D2.His.14.3-5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D2.Geo.7.3-5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child orders the journey of Swedish emigrants, sorts what drove them away and what drew them, reads a letter of 1882 and writes the answer.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:water-skills": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads and orders the steps of getting used to water, names front and back position and sorts what is safe and unsafe at the pool.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:why-we-sleep": {
+   "rows": [
+    {
+     "id": "NHES.1.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child colours the hours it has slept every night for a week, compares the nights and learns what the body and the brain do while we sleep.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:playground-games": {
+   "none": "physical education is not among the subjects registered for this curriculum",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:how-did-it-feel": {
+   "rows": [
+    {
+     "id": "NHES.4.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NHES.4.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses words for how dancing, ball games, balancing, swimming and a walk in the forest felt, tells a friend and listens to the friend’s answer.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:orienteering-schoolyard": {
+   "rows": [
+    {
+     "id": "D2.Geo.3.3-5",
+     "rel": "prepares"
+    },
+    {
+     "id": "D2.Geo.2.K-2",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child learns the signs of an orienteering map, turns the map to fit the ground, finds the controls outdoors and counts the steps between them.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:plan-an-outing": {
+   "rows": [
+    {
+     "id": "NHES.1.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses a place from a table, plans time, clothes, food, games and what to do in rain or after an accident, and sorts what one may do in nature.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:emergency-at-the-water": {
+   "rows": [
+    {
+     "id": "NHES.4.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NHES.1.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child orders how to help somebody in the water without going in: call, lie down, reach out something long and hold on, and writes what to say to the emergency number.",
+   "review": "new-2, read against the goal texts and the pages 2026-12-22"
   }
  }
 }

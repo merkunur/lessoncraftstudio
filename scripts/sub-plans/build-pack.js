@@ -26,7 +26,7 @@ const only = arg('pack', '');
 const WEEKS = process.argv.includes('--weeks'), BINDER = process.argv.includes('--binder'), FULL_ONLY = process.argv.includes('--full-only');
 const { versionKind } = require('./versions.js');
 const S = path.join(REPO, 'frontend', 'content', 'sub-plans');
-const allPacks = JSON.parse(fs.readFileSync(path.join(S, 'packs.' + loc + '.json'), 'utf8')).packs;
+const allPacks = JSON.parse(fs.readFileSync(arg('packs', path.join(S, 'packs.' + loc + '.json')), 'utf8')).packs;
 const packs = allPacks.filter((p) => (!only || p.id === only) && (!WEEKS || p.week) && !BINDER);
 const BASE_UI = JSON.parse(fs.readFileSync(path.join(S, 'ui.' + loc + '.json'), 'utf8'));
 // a text of one grade (key + '_' + grade) stands over the general text in that grade's files (2026-12-17: the German
@@ -114,7 +114,8 @@ function html(pack, ver) {
   if (kind === 'lesson') articles.push(['close', ui.verBlockClose, ver.close, '<dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + esc(ui.verCloseSay) + '</dd><dt>' + esc(ui.pdfFirst) + '</dt><dd>' + esc(ui.verCloseDo) + '</dd>']);
   const extra = spare ? '<article class="block"><header><h3>' + esc(ui.verSpareName) + '</h3></header><dl><dt>' + esc(ui.pdfHandOut) + '</dt><dd>' + esc(fill(ui.verSpareHandOut, { title: spare.title })) + '</dd><dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + esc(spare.script.say) + '</dd><dt>' + esc(ui.pdfStuck) + '</dt><dd>' + esc(spare.script.stuck) + '</dd></dl></article>' : '';
   // first what to do with the class between the blocks (nothing on this list needs a copy or a screen), then the blocks
-  const flow = '<section class="flow"><article class="block fill"><header><h3>' + esc(ui.pdfFillTitle) + '</h3></header>' + li(['pdfFill1', 'pdfFill2', 'pdfFill3', 'pdfFill4', 'pdfFill5']) + '</article><h2 class="top">' + esc(ui.pdfScriptTitle) + '</h2>' + articles.map((a, i) => card(i + 1, a[1], a[2], a[3])).join('') + extra + '</section>';
+  const over = '<article class="block fill"><header><h3>' + esc(ui.pdfFillTitle) + '</h3></header>' + li(['pdfFill1', 'pdfFill2', 'pdfFill3', 'pdfFill4', 'pdfFill5']) + '</article>';
+  const flow = '<section class="flow">' + over + '<h2 class="top' + (spare ? ' after' : '') + '">' + esc(ui.pdfScriptTitle) + '</h2>' + articles.map((a, i) => card(i + 1, a[1], a[2], a[3])).join('') + extra + '</section>';
   const field = (k, n) => '<div class="field"><h3>' + esc(ui[k]) + '</h3>' + lines(n) + '</div>';
   const report = '<section class="sheet"><h1 class="small">' + esc(ui.pdfReportTitle) + '</h1><p class="intro">' + esc(ui.pdfReportLead) + '</p>' + field('pdfReportDone', 3) + field('pdfReportNot', 2) + field('pdfReportHelp', 4) + field('pdfReportGood', 2) + field('pdfReportAbsent', 2) + field('pdfReportNotes', 4) + field('pdfReportSign', 1) + '</section>';
   const sheet = (fields, lead) => '<section class="sheet"><h1 class="small">' + esc(ui.pdfClassTitle) + '</h1>' + (lead ? '<p class="intro">' + esc(ui.pdfClassLead) + '</p>' : '') + fields.map(([k, n]) => field(k, n)).join('') + '</section>';
@@ -175,6 +176,7 @@ li { padding: 0.8mm 0 0.8mm 4.5mm; position: relative; }
 li::before { content: ''; position: absolute; left: 0; top: 2.4mm; width: 2mm; height: 2mm; border-radius: 50%; background: #146b5e; }
 h2 { font-size: 15pt; margin-top: 5mm; }
 h2.top { margin-top: 0; font-size: 22pt; }
+h2.top.after { margin-top: 7mm; }
 table { border-collapse: collapse; width: 100%; margin-top: 2mm; font-size: 10.5pt; }
 .day th { text-align: left; font-size: 8.5pt; letter-spacing: 0.05em; text-transform: uppercase; color: #46625b; padding: 0 3mm 1.5mm 0; border-bottom: 1.5pt solid #14332d; }
 .day td { padding: 1.6mm 3mm 1.6mm 0; border-bottom: 0.5pt solid #b9c7c3; vertical-align: top; }

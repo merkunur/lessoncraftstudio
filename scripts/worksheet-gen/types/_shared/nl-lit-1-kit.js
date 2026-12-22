@@ -35,7 +35,7 @@ const CSS = S.CSS + `
 
 /* ------------------------------------------------------------------ the page */
 let PG = null;
-function start(level, rng, o = {}) { S.startPage(o.variant || 1); PG = { lv: level, rng, v: Number(o.variant) || 1, sec: 0, letter: 0, row: null, keys: [], open: [], read: [], printed: [], sign: !!o.sign, signs: 0, names: [], together: [], stage: o.stage || 0 }; return PG; }
+function start(level, rng, o = {}) { S.startPage(o.variant || 1); PG = { lv: level, rng, v: Number(o.variant) || 1, sec: 0, letter: 0, row: null, keys: [], open: [], read: [], printed: [], sign: !!o.sign, sf: Number(o.sign) > 1 ? Number(o.sign) : 0, signs: 0, names: [], together: [], stage: o.stage || 0 }; return PG; }
 /** a numbered exercise: the heading first, so that its items take the right number; the exercise stays one block */
 const sec = (title, f, o = {}) => { PG.sec++; PG.letter = 0; PG.row = null; PG.mark = PG.keys.length; const h = S.part(PG.sec, title); PG.inside = true; const body = f(); PG.inside = false; PG.row = null; const g = o.grow ? 100 : roomy(body); return `<div class="nl-sec" style="display:flex;flex-direction:column;gap:${o.gap || 7}px;width:${W}px${g ? `;flex:${g} 1 auto` : ''}">${h}${body}</div>`; };
 /** how many rows of cards a section has: a page with room left makes these rows higher instead of leaving empty bands */
@@ -47,16 +47,17 @@ const SIGN = ['rondje', 'vierkant', 'driehoek', 'ster', 'ruit', 'maan', 'druppel
 const SHAPE = ['<circle cx="10" cy="10" r="7.5"/>', '<rect x="3" y="3" width="14" height="14" rx="1.5"/>', '<path d="M10 2.5 L18 17 L2 17 Z"/>', '<path d="M10 1.5 L12.5 7.3 L18.8 7.8 L14 11.9 L15.5 18.1 L10 14.8 L4.5 18.1 L6 11.9 L1.2 7.8 L7.5 7.3 Z"/>', '<path d="M10 1.5 L17 10 L10 18.5 L3 10 Z"/>',
   '<path d="M13.5 2 A8.4 8.4 0 1 0 17.6 14.6 A7.2 7.2 0 0 1 13.5 2 Z"/>', '<path d="M10 1.5 C13.5 7 16 9.6 16 12.7 A6 6 0 0 1 4 12.7 C4 9.6 6.5 7 10 1.5 Z"/>', '<path d="M2 7.5 H10.5 V3 L18.5 10 L10.5 17 V12.5 H2 Z"/>', '<path d="M10 17.5 C2 11.5 1.5 8.5 1.5 6.8 A4.3 4.3 0 0 1 10 5.4 A4.3 4.3 0 0 1 18.5 6.8 C18.5 8.5 18 11.5 10 17.5 Z"/>', '<path d="M7.3 2.5 H12.7 V7.3 H17.5 V12.7 H12.7 V17.5 H7.3 V12.7 H2.5 V7.3 H7.3 Z"/>'];
 const ABC = 'abcdefghijkl';
-const rowName = (i) => (PG.sign ? SIGN[i] : ABC[i]);
+/* sign: 3 starts at the star, for a page whose own signs are the circle, the square and the triangle */
+const rowName = (i) => (PG.sign ? SIGN[i + PG.sf] : ABC[i]);
 const shape = (i, s = 20, fill = T.teal) => { PG.signs = Math.max(PG.signs, i + 1); return `<svg data-nl-sign="${SIGN[i]}" width="${s}" height="${s}" viewBox="0 0 20 20" fill="${fill}" style="display:block">${SHAPE[i]}</svg>`; };
 /** the mark in front of row i; every key pushed after it belongs to this row */
-const num = (i) => { PG.row = i; PG.mark = PG.keys.length; return PG.sign ? `<span data-dk-box style="width:20px;flex-shrink:0;line-height:0">${shape(i)}</span>` : `<span class="nl-t" data-dk-box style="font-size:16px;line-height:20px;color:${T.teal};width:14px">${ABC[i]}</span>`; };
+const num = (i) => { PG.row = i; PG.mark = PG.keys.length; return PG.sign ? `<span data-dk-box style="width:20px;flex-shrink:0;line-height:0">${shape(i + PG.sf)}</span>` : `<span class="nl-t" data-dk-box style="font-size:16px;line-height:20px;color:${T.teal};width:14px">${ABC[i]}</span>`; };
 /** the mark of a row whose items were made before it: the keys since the last mark belong to this row */
 const rowNum = (i) => { const from = PG.mark || 0, h = num(i); for (const k of PG.keys.slice(from)) k[2] = rowName(i); PG.row = null; return h; };
 /** a key written by hand: '3b' = the second row of exercise 3 */
 const pushRow = (lab, k) => { const m = /\d([a-l])$/.exec(lab); PG.keys.push([lab, String(k), m ? rowName(ABC.indexOf(m[1])) : '']); };
 /** what the teacher says, row by row */
-const rows = (list, sep = '\n') => list.map((s, i) => (PG.sign ? `${SIGN[i]}: ${s}` : `${ABC[i]}) ${s}`)).join(sep);
+const rows = (list, sep = '\n') => list.map((s, i) => (PG.sign ? `${SIGN[i + PG.sf]}: ${s}` : `${ABC[i]}) ${s}`)).join(sep);
 
 /* ------------------------------------------------------------------ text */
 const rd = (o) => (o.read === false ? '' : ' data-nl-read="1"');
@@ -130,7 +131,7 @@ function positions(rng, n, m) {
     if (k < 300 && q[0] !== first) continue;
     if (n >= 3 && new Set(q).size < 2) continue;
     if (n >= 4 && (q.every((x, i) => !i || x === (q[i - 1] + 1) % m) || q.every((x, i) => !i || x === (q[i - 1] + m - 1) % m))) continue;
-    if (n >= 4 && K.patterned(q.map((x) => x === q[0]))) continue;
+    if (n >= 4 && m < n && K.patterned(q.map((x) => x === q[0]))) continue;
     return q;
   }
   return Array.from({ length: n }, (_, i) => (i * 2 + (i > 2 ? 1 : 0)) % m);
@@ -166,12 +167,12 @@ const lines = (n, o = {}) => { const h = o.h || 46, w = Math.round(o.w || W); re
 /** one writing line with a word printed on it: solid (to copy) or dashed (to trace) */
 const word1 = (text, o = {}) => { const h = o.h || 46, w = Math.round(o.w || W); return lane(TP.strokeWordLane({ text, w, h, glyphH: gH(h), reps: 1, stack: true, modelless: !!o.trace }).svg, w, h, ` data-nl-lane="${esc(text)}"${o.trace ? ' data-nl-write="' + esc(text) + '"' : ' data-nl-model="1"'}`); };
 /** a letter: a solid one, then dashed ones with start point and arrow, then `empty` free places */
-const letterLane = (text, o = {}) => { const h = o.h || 62, w = Math.round(o.w || W); return lane(TP.strokeLetterLane({ text, w, h, glyphH: Math.round(h * 0.56), reps: o.reps || 6, emptyCount: o.empty === undefined ? 2 : o.empty, lowercase: text === text.toLowerCase() }).svg, w, h, ` data-nl-lane="${esc(text)}"`); };
+const letterLane = (text, o = {}) => { const h = o.h || 62, w = Math.round(o.w || W); if (o.plain) return lane(TP.strokeWordLane({ text, w, h, glyphH: Math.round(h * 0.56), reps: 3 }).svg, w, h, ` data-nl-lane="${esc(text)}"`); return lane(TP.strokeLetterLane({ text, w, h, glyphH: Math.round(h * 0.56), reps: o.reps || 6, emptyCount: o.empty === undefined ? 2 : o.empty, lowercase: text === text.toLowerCase() }).svg, w, h, ` data-nl-lane="${esc(text)}"`); };
 
 /* ------------------------------------------------------------------ the teacher's page */
 const note = (s) => { PG.open.push(s); };
 const readAloud = (label, s) => { PG.read.push({ label, text: s }); };
-const names = (list) => { const q = PG.inside ? PG.sec : PG.sec + 1, o = PG.names.find((x) => x[0] === q); if (o) o[1].push(...list); else PG.names.push([q, [...list]]); };
+const names = (list) => { if (!list.length) return; const q = PG.inside ? PG.sec : PG.sec + 1, o = PG.names.find((x) => x[0] === q); if (o) o[1].push(...list); else PG.names.push([q, [...list]]); };
 /** words the class reads together before the child reads alone (printed on the page in a small frame) */
 const together = (list) => { PG.together.push(...list); return cream(row(small('Eerst samen lezen:') + list.map((w) => `<span class="nl-t" data-dk-box data-nl-together="${esc(w)}" style="font-size:18px;line-height:23px">${esc(w)}</span>`).join(''), 20), W, 38, 'padding:0 14px;'); };
 function teacher(titleText, aim, hint = '') {
@@ -179,7 +180,7 @@ function teacher(titleText, aim, hint = '') {
   for (const [L, k, r] of PG.keys) { const q = L.replace(/[a-z]+\d*$/, ''), l = (byPart[q] = byPart[q] || []), z = l[l.length - 1]; if (r && z && z.r === r) z.k.push(k); else l.push({ r, k: [k] }); }
   const keyText = Object.entries(byPart).map(([q, l]) => `Opdracht ${q}: ${l.map((x) => `${x.r && l.length > 1 ? x.r + (PG.sign ? ': ' : ') ') : ''}${x.k.join(', ')}`).join(' · ')}`).join('\n');
   const parts = [{ label: 'Wat leert het kind?', text: aim }];
-  if (PG.sign && PG.signs > 1) parts.push({ label: 'De regel aanwijzen', text: `Elke regel heeft een teken: ${SIGN.slice(0, PG.signs).join(', ')}. Zeg bijvoorbeeld: “Kijk bij het ${SIGN[0]}.”`, small: true });
+  if (PG.sign && PG.signs > 1) parts.push({ label: 'De regel aanwijzen', text: `Elke regel heeft een teken: ${SIGN.slice(PG.sf, PG.signs).join(', ')}. Zeg bijvoorbeeld: “Kijk bij ${PG.sf ? 'de ster' : 'het rondje'}.”`, small: true });
   if (PG.names.length) parts.push({ label: 'Plaatjes benoemen', text: 'Benoem de plaatjes eerst samen.\n' + PG.names.map(([q, l]) => `Opdracht ${q}: ${[...new Set(l)].join(', ')}`).join('\n'), pre: true, small: true });
   for (const r of PG.read) parts.push({ label: r.label, text: r.text, read: true, pre: true });
   if (PG.keys.length) parts.push({ label: 'Antwoorden', text: keyText, pre: true, small: PG.keys.length > 16 || keyText.length > 700 });

@@ -76,30 +76,31 @@ const DUO = { il: ['karim'], elle: ['lea'], ils: ['noe', 'malo'], elles: ['jeann
 function who(id, act) {
   const ks = DUO[id], h = HOLD[act];
   return (H) => {
-    const xs = ks.length === 1 ? [150] : [92, 208], s = Math.min(1.5, (H - 16) / 72), pics = [];
+    const xs = ks.length === 1 ? [150] : [92, 208], s = Math.min(1.9, (H - 16) / 74), q = s / 1.5, pics = [];
     if (act === 'dort') {
       const one = (k, x) => bed(H, k, x, 98, k === 'lea' || k === 'awa' ? '#F2A0B5' : '#7EA2E6') + TX(x + 78, f1(H - 98), 'z', 20, '#5B6C8F') + TX(x + 94, f1(H - 108), 'z', 24, '#5B6C8F');
-      return `<rect width="300" height="${f1(H)}" fill="#DDE4F3"/><rect y="${f1(H - 14)}" width="300" height="14" fill="#C6AC83"/>` + (ks.length === 1 ? one(ks[0], 100) : one(ks[0], 32) + one(ks[1], 168));
+      return `<rect width="300" height="${f1(H)}" fill="#DDE4F3"/><rect y="${f1(H - 14)}" width="300" height="14" fill="#C6AC83"/>` + `<g transform="translate(150 ${f1(H)}) scale(${H > 200 ? (ks.length === 1 ? 1.45 : 1.08) : 1}) translate(-150 ${f1(-H)})">` + (ks.length === 1 ? one(ks[0], 100) : one(ks[0], 32) + one(ks[1], 168)) + '</g>';
     }
     let out = wall(H, id === 'il' || id === 'ils' ? '#F9EFDD' : '#EAF5F2');
     if (h.door) out += door(24, H, true);
     ks.forEach((k, i) => {
       const x = h.door ? (ks.length === 1 ? 150 : [140, 226][i]) : xs[i];
       out += ki(k, { x, y: H - 8, s, ...(h.door ? { turn: 1, ll: [-5, 11, -10, 21], rl: [6, 11, 9, 21], backpack: 'red' } : h.hat ? { la: [-9, -6, -6, -17], ra: [9, -6, 6, -17] } : h.high ? { ra: [8, -4, 13, -12] } : { la: [-7, 6, -3, 5], ra: [7, 6, 5, 4] }) });
-      if (h.book) out += ouvert(x, H - 8 - s * 27, 1.15);
-      if (h.p) pics.push(h.high ? [h.p, x + 8, H - 8 - s * 44 - 48, 44] : [h.p, x - 17, H - 8 - s * 40, 34]);
-      if (h.hat) pics.push([h.hat, x - 26, H - 8 - s * 66 - 28, 52]);
+      if (h.book) out += ouvert(x, H - 8 - s * 27, 1.15 * q);
+      if (h.p) pics.push(h.high ? [h.p, x + 8 * q, H - 8 - s * 44 - 48 * q, 44 * q] : [h.p, x - 17 * q, H - 8 - s * 40, 34 * q]);
+      if (h.hat) pics.push([h.hat, x - 26 * q, H - 8 - s * 66 - 28 * q, 52 * q]);
     });
     if (h.door) out += L(ks.length === 1 ? `M196,${f1(H - 60)} h40 l-9,-7 M236,${f1(H - 60)} l-9,7` : `M262,${f1(H - 60)} h24 l-8,-6 M286,${f1(H - 60)} l-8,6`, T.coral, 4);
     return [out, pics];
   };
 }
 /** who is speaking, and about whom: the child with the bubble points at itself, at a friend, at the group, at the others */
+const PZ = (H) => Math.min(1.85, (H - 58) / 74), PY = (H) => H - 8 - PZ(H) * 74 - 32, PA = (H) => H - 8 - PZ(H) * 47;
 const PR = {
-  je: (a) => (H) => yard(H) + ki(a[0], { x: 160, y: H - 8, s: 1.45, ra: [5, 8, -5, 6] }) + say(104, 8, 58, 30, 1),
-  tu: (a) => (H) => yard(H) + ki(a[0], { x: 98, y: H - 8, s: 1.4, ra: [8, 1, 18, -1], turn: 1 }) + say(52, 6, 56, 28, 1) + ki(a[1], { x: 212, y: H - 8, s: 1.4, turn: -1 }) + L(`M146,${f1(H - 74)} h26 l-8,-6 M172,${f1(H - 74)} l-8,6`, T.coral, 4),
-  nous: (a) => (H) => yard(H) + ki(a[1], { x: 176, y: H - 8, s: 1.4, la: [-9, -1, -18, -1] }) + ki(a[2], { x: 222, y: H - 8, s: 1.4, la: [-9, -1, -18, -1] }) + ki(a[0], { x: 130, y: H - 8, s: 1.4, la: [5, 9, 4, 6] }) + say(78, 6, 56, 28, 1) + E(176, H - 12, 92, 9, 'none', 0) + L(`M88,${f1(H - 6)} Q176,${f1(H + 2)} 264,${f1(H - 6)}`, T.coral, 4),
-  vous: (a) => (H) => yard(H) + ki(a[0], { x: 76, y: H - 8, s: 1.4, ra: [8, 1, 18, -1], turn: 1 }) + say(40, 6, 56, 28, 1) + ki(a[1], { x: 196, y: H - 8, s: 1.4, turn: -1 }) + ki(a[2], { x: 252, y: H - 8, s: 1.4, turn: -1 }) + L(`M124,${f1(H - 74)} h28 l-8,-6 M152,${f1(H - 74)} l-8,6`, T.coral, 4),
+  je: (a) => (H) => yard(H) + ki(a[0], { x: 160, y: H - 8, s: PZ(H), ra: [5, 8, -5, 6] }) + say(112, PY(H), 58, 30, 1),
+  tu: (a) => (H) => yard(H) + ki(a[0], { x: 92, y: H - 8, s: PZ(H), ra: [8, 1, 18, -1], turn: 1 }) + say(42, PY(H), 56, 28, 1) + ki(a[1], { x: 226, y: H - 8, s: PZ(H), turn: -1 }) + L(`M150,${f1(PA(H))} h28 l-8,-6 M178,${f1(PA(H))} l-8,6`, T.coral, 4),
+  nous: (a) => (H) => yard(H) + ki(a[1], { x: 172, y: H - 8, s: PZ(H), la: [-9, -1, -18, -1] }) + ki(a[2], { x: 232, y: H - 8, s: PZ(H), la: [-9, -1, -18, -1] }) + ki(a[0], { x: 112, y: H - 8, s: PZ(H), la: [5, 9, 4, 6] }) + say(60, PY(H), 56, 28, 1) + L(`M64,${f1(H - 6)} Q172,${f1(H + 2)} 280,${f1(H - 6)}`, T.coral, 4),
+  vous: (a) => (H) => yard(H) + ki(a[0], { x: 70, y: H - 8, s: PZ(H), ra: [8, 1, 18, -1], turn: 1 }) + say(34, PY(H), 56, 28, 1) + ki(a[1], { x: 194, y: H - 8, s: PZ(H), turn: -1 }) + ki(a[2], { x: 258, y: H - 8, s: PZ(H), turn: -1 }) + L(`M124,${f1(PA(H))} h28 l-8,-6 M152,${f1(PA(H))} l-8,6`, T.coral, 4),
 };
 /** how to hold the sheet: the free hand rests on it, or hangs down */
 const FEUILLE = {
@@ -265,7 +266,7 @@ const livre = (vue, c, w, h) => {
 const hole = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#FFF6DA" stroke="${T.coral}" stroke-width="2.4" stroke-dasharray="5 4"/>` + TX(x + w / 2, y + h / 2 + 6, '?', 17, T.coral);
 const TROU = {
   signature: { t: 'une lettre', piece: 'la signature', d: () => sheet(gl(56, 15, 24, '#D9534F') + gl(20, 28, 22) + [38, 47, 56].map((y, i) => gl(i ? 20 : 28, y, i === 2 ? 34 : i ? 58 : 50)).join('') + hole(44, 66, 40, 24)), p: () => L('M14,58 q12,-34 24,0 q10,18 20,-10 q10,-20 26,8', '#4A7BD0', 5) },
-  ingredients: { t: 'une recette', piece: 'la liste des ingrédients', d: () => sheet(gl(28, 14, 44, '#D9534F', 5) + hole(18, 22, 64, 28) + [60, 72, 84].map((y, i) => circ(23, y, 5, '#FFF6DA') + TX(23, y + 3, i + 1, 8.4) + gl(33, y, 44)).join(''), '#FFFDF5'), p: () => '', pics: [['bakery/egg', 6, 8, 34], ['At the Supermarket/milk', 40, 4, 42], ['At the Supermarket/butter', 12, 52, 36], ['At the Supermarket/apple', 54, 52, 34]] },
+  ingredients: { t: 'une recette', piece: 'la liste des ingrédients', d: () => sheet(gl(28, 14, 44, '#D9534F', 5) + hole(18, 22, 64, 28) + [60, 72, 84].map((y, i) => circ(23, y, 5, '#FFF6DA') + TX(23, y + 3.6, i + 1, 10) + gl(33, y, 44)).join(''), '#FFFDF5'), p: () => '', pics: [['bakery/egg', 6, 8, 34], ['At the Supermarket/milk', 40, 4, 42], ['At the Supermarket/butter', 12, 52, 36], ['At the Supermarket/apple', 54, 52, 34]] },
   etapes: { t: 'une notice de montage', piece: 'les étapes numérotées', d: () => sheet(gl(24, 14, 52, '#4A7BD0', 5) + hole(18, 24, 64, 64)), p: () => [0, 1, 2].map((i) => R(4 + i * 32, 26, 28, 48, '#F3F7FA', 1, 1.6) + TX(11 + i * 32, 39, i + 1, 11) + [0, 1, 2].slice(0, i + 1).map((k) => R(12 + i * 32, 62 - k * 8, 12, 8, ['#D9534F', '#F4C542', '#4A7BD0'][k], 0, 1.2)).join('')).join('') },
   timbre: { t: 'une carte postale', piece: 'le timbre', d: () => R(3, 22, 94, 58, '#FFFFFF', 2, 2) + L('M50,28 V74', '#A79F93', 1.8) + [36, 44, 52, 60].map((y) => gl(10, y, 32)).join('') + hole(72, 26, 21, 24) + [58, 66].map((y) => gl(58, y, 28)).join(''), p: () => R(22, 12, 56, 74, '#FFFFFF', 1, 0) + `<rect x="22" y="12" width="56" height="74" fill="#FFFFFF" stroke="${OUT}" stroke-width="3" stroke-dasharray="3 4"/>` + R(29, 19, 42, 60, '#BFE0F2', 0, 1.4), pics: [['birds 2/rooster', 31, 28, 38]] },
   photo: { t: 'un documentaire', piece: 'la photo avec sa légende', d: () => sheet(gl(22, 13, 38, '#1F7A6B', 5) + hole(20, 21, 60, 40) + [71, 79, 87].map((y) => gl(20, y, 26) + gl(54, y, 26)).join('')), p: () => R(8, 12, 84, 62, '#DDF0FA', 1, 2) + gl(24, 84, 52, '#1F7A6B', 4), pics: [['forest creatures/hedgehog', 26, 18, 48]] },

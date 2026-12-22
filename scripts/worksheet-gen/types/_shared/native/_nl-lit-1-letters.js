@@ -34,6 +34,9 @@ function hears(w, g, strict = true) {
   const s = SOUND(g), T = toks(w), S = snds(w);
   if (S.some((x) => (FOG[g] || []).includes(x))) return null;
   if (T.some(([sp, so]) => (so === 't' && sp !== 't' && sp !== 'tt' && 'td'.includes(g)) || (so === 'p' && sp === 'b' && 'pb'.includes(g)) || (sp === 'ch' && 'gk'.includes(g)))) return null;
+  if (g === 'n' && S.slice(-2).join(' ') === 'q n' && S.indexOf('n') === S.length - 1) return null;   // laarzen: most of the country does not say this n
+  if ((g === 's' || g === 'j') && S[0] === 's' && S[1] === 'j') return null;   // sjaal: one sound for many
+  if (g === 'j' && ['ui', 'ei'].includes(S[S.length - 1])) return null;   // trui, bij: the end glides to a j
   if (S.includes(s)) return !['ij', 'ei', 'au', 'ou'].includes(g) || T.some(([sp]) => sp === g || sp === g + 'w') ? true : null;   // bij never stands under « ei »
   if (strict && S.some((x) => (CLOSE[g] || []).includes(x))) return null;
   if ((g === 'v' && S.includes('f')) || (g === 'f' && S.includes('v')) || (g === 's' && S.includes('z')) || (g === 'z' && S.includes('s'))) return null;
@@ -63,6 +66,8 @@ function header(L, size = 60) {
 }
 
 /* ------------------------------------------------------------------ level 1 */
+/** the pictures of a listening row: never the key picture alone */
+const heard = (g) => PICS.filter((w) => !P[w].x && hears(w, g) === true && (!VOW.has(g) || toks(w).length <= 5 || toks(w).length === 6 && g === 'eu') && P[w].g.split('|').length === 1 && toks(w).length <= 6);
 function hearRow(L, g, rng, v, i, sz) {
   const yes = PICS.filter((w) => !P[w].x && w !== B.SLEUTEL[g] && hears(w, g) === true && (!VOW.has(g) || toks(w).length <= 5) && P[w].g.split('|').length === 1 && toks(w).length <= 6);
   const all = yes.concat(P[B.SLEUTEL[g]].x ? [] : [B.SLEUTEL[g]]);
@@ -80,14 +85,14 @@ function spotRow(L, g, rng, v, i) {
   return X.row(X.multi(cells.map((c) => ({ text: c.t, right: c.right })), { h: L.gr.length > 2 ? 33 : 38, minW: 54, fs: 23, wrap: false, gap: 10, read: false, calc: 'zoek:' + g, keyText: `${hits} keer ${g}`, style: `width:${W}px` }), 0);
 }
 function level1(L, rng, v) {
-  const three = L.gr.length > 2, hearable = L.gr.filter((g) => PICS.filter((w) => !P[w].x && hears(w, g) === true).length >= 2);
+  const three = L.gr.length > 2, hearable = L.gr.filter((g) => heard(g).length >= 3), rowsN = L.gr.length + hearable.length;
   let h = header(L, three ? 48 : 60);
   X.note('Bij de plaatjes gaat het om de klank die je hoort. Zeg de klank, niet de naam van de letter.');
-  h += X.sec(hearable.length > 1 ? 'Hoor je de klank van de rij? Omcirkel het plaatje.' : `Hoor je ${hearable[0]}? Omcirkel het plaatje.`, () => hearable.map((g, i) => hearRow(L, g, rng, v, i, three ? 44 : 62)).join(''));
+  h += X.sec(hearable.length > 1 ? 'Hoor je de klank van de rij? Omcirkel het plaatje.' : `Hoor je ${hearable[0]}? Omcirkel het plaatje.`, () => hearable.map((g, i) => hearRow(L, g, rng, v, i, three ? (hearable.length > 1 ? 44 : 62) : 62)).join(''));
   h += X.sec(`Zoek ${list(L.gr)}. Omcirkel elke keer de goede letter.`, () => L.gr.map((g, i) => spotRow(L, g, rng, v, i)).join(''));
-  h += X.sec(`Schrijf ${list(L.gr)}.`, () => L.gr.map((g) => X.letterLane(g, { h: three ? 48 : 62, reps: TWEE.has(g) ? 5 : 7, empty: 2 })).join(''), { gap: 5 });
-  if (three) return h;
-  const rd = L.n === 1 ? ['i', 'ik', 'k', 'ik', 'i', 'k'] : X.deal(fresh(L), three ? 5 : 6, v, 'lees');
+  h += X.sec(`Schrijf ${list(L.gr)}.`, () => L.gr.map((g) => X.letterLane(g, { h: rowsN > 5 ? 48 : three ? 56 : 62, reps: TWEE.has(g) ? 5 : 7, empty: 2, plain: g.length > 1 && [...g].every((c) => L.known.includes(c) && !L.gr.includes(c)) })).join(''), { gap: 5 });
+  if (rowsN > 5) return h;
+  const rd = L.n === 1 ? ['i', 'ik', 'k', 'ik', 'i', 'k'] : X.deal(fresh(L), 6, v, 'lees');
   h += X.sec(L.n === 1 ? 'Lees de letters en het woord.' : 'Lees de woorden.', () => X.cream(rd.map((w) => X.t(w, 24)).join(''), W, 44, 'justify-content:space-around;'));
   return h;
 }
@@ -102,7 +107,7 @@ function whereRow(L, g, rng, v, i, sz) {
   const it = X.unpat(rng, take(a, nA, v, 'a' + g).map((w) => [w, 0]).concat(take(z, 4 - nA, v, 'z' + g).map((w) => [w, 1])), (x) => x[1] === 0);
   X.names(it.map((x) => x[0]));
   const box = '&nbsp;';
-  return X.card(X.row(X.num(i) + `<span class="nl-t" data-dk-box style="font-size:28px;line-height:34px;color:${X.T.teal};width:32px;text-align:center">${g}</span>` + it.map(([w, at]) => X.col(X.fig(P[w].p, sz) + X.pick([{ html: box, text: 'vooraan' }, { html: box, text: 'achteraan' }], at, { h: 32, minW: 40, pad: 2, gap: 0, calc: `plaats:${w}:${g}`, cls: 'nl-pos' }), 3, 'align-items:center')).join(''), 10, `justify-content:space-between;width:${W - 26}px`), W, sz + 48, 'padding:0 12px;');
+  return X.card(X.row(X.num(i) + `<span class="nl-t" data-dk-box style="font-size:28px;line-height:34px;color:${X.T.teal};width:32px;text-align:center">${g}</span>` + it.map(([w, at]) => X.col(X.fig(P[w].p, sz) + X.pick([{ html: box, text: 'vooraan' }, { html: box, text: 'achteraan' }], at, { h: 32, minW: 40, pad: 2, gap: 0, calc: `plaats:${w}:${g}`, cls: 'nl-pos' }), 3, 'align-items:center')).join(''), 10, `justify-content:space-between;width:${W - 26}px`), W, sz + (L.gr.length > 2 ? 43 : 48), 'padding:0 12px;');
 }
 /** which klank do you hear: the new one or one of the letters learned before */
 function whichRow(L, g, rng, v, i, sz) {
@@ -116,7 +121,7 @@ function whichRow(L, g, rng, v, i, sz) {
   const nM = Math.min(mine.length, 2 + ((v + i) % 2)), it = X.unpat(rng, take(mine, nM, v, 'w' + g).map((w) => [w, g]).concat(rng.shuffle(other).slice(0, 4 - nM)), (x) => x[1] === g).slice(0, 4);
   X.names(it.map((x) => x[0]));
   const pos = X.positions(rng, it.length, 2);
-  return X.card(X.row(X.num(i) + it.map(([w, q], k) => { const wr = q === g ? (altUse[k % altUse.length]) : g, o = X.place(rng, q, [wr], pos[k]); return X.col(X.fig(P[w].p, sz) + X.pick(o.opts, o.right, { h: 34, minW: 46, pad: 4, fs: 20, gap: 8, read: false, calc: `klank:${w}` }), 3, 'align-items:center'); }).join(''), 10, `justify-content:space-between;width:${W - 26}px`), W, sz + 48, 'padding:0 12px;');
+  return X.card(X.row(X.num(i) + it.map(([w, q], k) => { const wr = q === g ? (altUse[k % altUse.length]) : g, o = X.place(rng, q, [wr], pos[k]); return X.col(X.fig(P[w].p, sz) + X.pick(o.opts, o.right, { h: 34, minW: 46, pad: 4, fs: 20, gap: 8, read: false, calc: `klank:${w}` }), 3, 'align-items:center'); }).join(''), 10, `justify-content:space-between;width:${W - 26}px`), W, sz + (L.gr.length > 2 ? 43 : 48), 'padding:0 12px;');
 }
 const LEV = (a, b) => { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; };
 /** words that look like w: known letters, one klank apart, never another name of the picture */
@@ -124,8 +129,8 @@ function near(w, L, n, v, not = []) {
   const p = parts(w); return words(L).filter((x) => x !== w && !same(x, w) && !not.includes(x) && !(P[x] && P[w] && P[x].p === P[w].p)).map((x) => [x, LEV(p, parts(x)) * 10 + (VOW.has(x) ? 4 : 0) + (X.hash(x + w + v) % 7)]).sort((a, b) => a[1] - b[1]).slice(0, n).map((x) => x[0]);
 }
 const listenRows = (L, rng, v, n) => {
-  const pool = L.n === 1 ? ['i', 'k', 'ik', 'ki'] : fresh(L); const it = X.deal(pool.filter((w) => w !== 'ki'), n, v, 'luister'), pos = X.positions(rng, n, 3), said = [];
-  const h = X.grid(it.map((w, i) => { const o = X.place(rng, w, L.n === 1 ? pool.filter((x) => x !== w).slice(0, 2) : near(w, L, 2, v), pos[i]); said.push(w); return X.card(X.row(X.num(i) + X.pick(o.opts, o.right, { fs: 22, h: 38, minW: 66, pad: 8, calc: 'luister' }), 12), (W - 10) / 2, 52, 'padding:0 12px;'); }), 2);
+  const LET = { 1: ['i', 'k', 'ik'], 2: ['m', 'aa', 'k', 'i'], 3: ['s', 'v', 'm', 'aa', 'k', 'i'] }[L.n]; const pool = LET || fresh(L); const it = X.deal(pool, n, v, 'luister'), pos = X.positions(rng, n, 3), said = [];
+  const h = X.grid(it.map((w, i) => { const o = X.place(rng, w, LET ? X.deal(pool.filter((x) => x !== w), 2, v + i, 'l' + w, 1) : near(w, L, 2, v), pos[i]); said.push(w); return X.card(X.row(X.num(i) + X.pick(o.opts, o.right, { fs: 22, h: 38, minW: 66, pad: 8, calc: 'luister' }), 12), (W - 10) / 2, 52, 'padding:0 12px;'); }), 2);
   X.readAloud('Voorlezen', X.rows(said, ' · ')); return h;
 };
 const pictured = (L, all) => (all ? words(L) : fresh(L)).filter((w) => P[w]);
@@ -142,9 +147,9 @@ function level2(L, rng, v) {
   if (pw.length >= 4) {
     const it = take(pw, 4, v, 'kies'), pos = X.positions(rng, 4, 3); X.names(it);
     h += X.sec('Lees de woorden. Omcirkel het woord bij het plaatje.', () => X.grid(it.map((w, i) => { const o = X.place(rng, w, near(w, L, 2, v), pos[i]); return X.card(X.row(X.fig(P[w].p, 50) + X.pick(o.opts, o.right, { fs: 20, h: 36, minW: 64, pad: 7, gap: 7, calc: `prent:${w}` }), 10), (W - 10) / 2, 62, 'padding:0 8px;'); }), 2));
-  } else h += X.sec('Luister goed. Omcirkel het woord dat je hoort.', () => listenRows(L, rng, v, 4));
-  const wr = L.n === 1 ? ['ik'] : X.deal(fresh(L).filter((w) => w.length > 2), three ? 2 : 2, v, 'schrijf');
-  h += X.sec('Lees het woord en schrijf het een paar keer.', () => wr.map((w) => X.word1(w, { h: 48 })).join(''), { gap: 5 });
+  } else h += X.sec(L.n < 4 ? 'Luister goed. Omcirkel wat je hoort.' : 'Luister goed. Omcirkel het woord dat je hoort.', () => listenRows(L, rng, v, L.n === 1 ? 2 : 4));
+  const wr = L.n === 1 ? ['ik', 'ik'] : X.deal(fresh(L).filter((w) => w.length > 2), three ? 2 : 2, v, 'schrijf');
+  h += X.sec('Lees het woord en schrijf het een paar keer.', () => wr.map((w) => X.word1(w, { h: three ? 45 : 48 })).join(''), { gap: 5 });
   void open; return h;
 }
 
@@ -164,7 +169,7 @@ function level3(L, rng, v) {
     const z = X.deal(zin, 3, v, 'zin', 1 + (zin.length > 5 ? 1 : 0)), pos = X.positions(rng, 3, 3);
     h += X.sec('Lees de zin. Omcirkel het plaatje dat erbij hoort.', () => X.col(z.map(([s, w], i) => { const ws = s.replace(/[.,:?]/g, '').split(' '); const cand = PICS.filter((x) => !P[x].x && x !== w && !ws.includes(x) && !ws.some((q) => P[q] && same(q, x)) && !same(x, w) && toks(x).length <= 4 && (snds(x)[0] === snds(w)[0] || snds(x).some((q) => VOW.has(q) && snds(w).includes(q)))); const o = X.place(rng, w, X.deal(cand, 2, v, s), pos[i]); return X.card(X.row(X.num(i) + `<div style="width:372px;display:flex">${X.t(s, 22)}</div>` + X.pick(o.opts.map((q) => ({ html: X.fig(P[q].p, 44), text: q })), o.right, { h: 54, minW: 64, pad: 2, gap: 9, cls: 'nl-pos', calc: `zinprent:${s}` }), 10), W, 62, 'padding:0 12px;'); }).join(''), 6));
   } else h += X.sec('Luister goed. Omcirkel wat je hoort.', () => listenRows(L, rng, v, L.n === 1 ? 2 : 4));
-  const d = L.n === 1 ? X.rot(['k', 'ik', 'i', 'ik'], v) : (() => { const seen = new Set((X.page().printed.join(' ') + ' zin woord letter hokje zeg lees').toLowerCase().split(/[^a-z]+/)), f = (l) => l.filter((w) => w.length > 2 && !it.includes(w) && !seen.has(w)), a = f(fresh(L)); return X.deal(a.length >= 4 ? a : a.concat(f(words(L)).filter((w) => !a.includes(w))).slice(0, 6), 4, v, 'dictee'); })();
+  const d = L.n === 1 ? X.rot(['k', 'ik', 'i', 'ik'], v) : (() => { const seen = new Set((X.page().printed.join(' ') + ' zin woord letter hokje zeg lees').toLowerCase().split(/[^a-z]+/)), f = (l) => l.filter((w) => w.length > (L.n === 2 ? 1 : 2) && !it.includes(w) && !seen.has(w)), a = f(fresh(L)); return X.deal(a.length >= 4 ? a : a.concat(f(words(L)).filter((w) => !a.includes(w))).slice(0, 6), 4, v, 'dictee'); })();
   X.readAloud('Dictee', d.map((w, i) => `${i + 1}. ${w}`).join('   '));
   h += X.sec('Luister goed. Schrijf wat je hoort.', () => { X.pushKey('3a', d.join(', ')); return X.grid(d.map((w, i) => X.row(`<span class="nl-t" data-dk-box style="font-size:16px;line-height:20px;width:14px;color:${X.T.teal}">${i + 1}</span>` + X.lines(1, { w: (W - 60) / 2, h: 50, write: w }), 6)), 2, 5); });
   return h;

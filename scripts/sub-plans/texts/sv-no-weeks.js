@@ -181,7 +181,7 @@ put('1:five-senses', 'G1-357',
 put('1:five-senses', 'G1-358',
   '”Titta på bilden i varje rad. Vilket sinne använder du mest till det? Ringa in ögat, örat, näsan, munnen eller handen.”',
   'Låt klassen blunda och lyssna i tio sekunder. ”Vad hörde ni? Vilket sinne använde ni?” Läs uppgiften på bladet högt och gör den första raden tillsammans.',
-  'Säg vad bilden är. Fråga: ”Vad gör man med den: tittar, lyssnar, luktar, smakar eller känner?” Till en kaka passar flera sinnen; godta det svar som barnet kan förklara.');
+  'Säg vad bilden är. Fråga: ”Vad gör man med den: tittar, lyssnar, luktar, smakar eller känner?” Till mat passar flera sinnen; godta det svar som barnet kan förklara.');
 put('1:five-senses', 'G1-359',
   '”I varje rad passar tre bilder till samma sinne. En passar inte. Stryk över den.”',
   'Säg fyra saker, till exempel trumma, klocka, tvål och visselpipa. ”Vilken hör inte dit? Varför?” Gör sedan den första raden på bladet tillsammans och låt någon säga vilket sinne den handlar om.',
@@ -524,13 +524,6 @@ put('3:latin-square-sudoku', 'G3-348',
 // The scripts file wants one script per point (say, first, stuck). A point whose script stands in another file keeps it;
 // for every other point the FIRST type above gives it. A new type of such a point always gets its own put().
 const ELSEWHERE = new Set(['K:shape-naming', 'K:scene-search', 'K:compare-size-extremes', 'K:same-different-visual']);
-for (const [id, t] of Object.entries(points)) {
-  if (ELSEWHERE.has(id)) continue;
-  const first = Object.keys(t.byType)[0];
-  Object.assign(t, t.byType[first]);
-  delete t.byType[first];
-  if (!Object.keys(t.byType).length) delete t.byType;
-}
 
 // ---- förskoleklass, the pages of 2026-12-22 (sv-world-k), and the logic pages of årskurs 3 ----
 put('K:autumn-finds-sort', 'K-745',
@@ -633,5 +626,13 @@ put('3:logic-grids', 'G3-378',
   '”Fyra barn har var sin bild. Läs de sex ledtrådarna. Sätt kryss där det inte kan stämma och bock där det måste stämma, tills varje barn har en bild.”',
   'Läs den första ledtråden högt och sätt krysset tillsammans. Säg att det bara blir en bock i varje rad och en i varje kolumn. När en bock sitter kan resten av raden och kolumnen kryssas.',
   'Eleven prickar av ledtråden när den är använd. Leta efter en rad eller en kolumn med tre kryss: där är svaret i den tomma rutan.');
+
+for (const [id, t] of Object.entries(points)) {
+  if (ELSEWHERE.has(id)) continue;
+  const first = Object.keys(t.byType)[0];
+  Object.assign(t, t.byType[first]);
+  delete t.byType[first];
+  if (!Object.keys(t.byType).length) delete t.byType;
+}
 
 module.exports = { loc: 'sv', points };

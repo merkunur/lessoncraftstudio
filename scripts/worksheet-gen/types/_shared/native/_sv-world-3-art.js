@@ -8,7 +8,11 @@
 const A = require('./_sv-world-k-art.js');
 const B1 = require('./_sv-world-1-art.js');
 const { R, E, L, F, G, TX, person, sun, cloud, spruce, OUT } = A;
-const { bird, kid, big, BIG, LOOKS, house, win, bubble, C } = B1;
+const { bird, big, BIG, house, win, bubble, C } = B1;
+/** the curly child's hair closes under the chin at small size and reads as a beard: here that child has short black hair */
+const LOOKS = B1.LOOKS.map((l) => (l.hair === 'curly' ? { ...l, hair: 'short' } : l));
+const TONE = { s1: '#F7D9C4', s2: '#F0C08F', s3: '#D9A066', s4: '#B97A45', s5: '#8A5530', s6: '#5E3A22' };
+const kid = (v, x, o = {}) => person({ age: 'child', ...LOOKS[((v % 7) + 7) % 7], x, y: 112, s: 1, ...o }).svg;
 const { RED, GREEN, DGREEN, TEAL, CORAL, GOLD, WOOD, GREY, WATER, BLUE, SOIL } = C;
 const eye = (x, y, r = 2.4) => E(x, y, r, r, '#1E1A18', 0) + E(x - r * 0.3, y - r * 0.3, r * 0.33, r * 0.33, '#FFFFFF', 0);
 const drop = (x, y, s = 1, c = '#6FB3DC') => G(x, y, s, F('M0,-9 Q7,1 0,6 Q-7,1 0,-9 Z', c, 1.2));
@@ -153,10 +157,12 @@ const OSC = {
   'pap-rulle': () => paper(R(8, 66, 26, 44, '#C8705A', 2, 1.8) + R(126, 66, 26, 44, '#5F8FB8', 2, 1.8) + R(12, 38, 136, 28, '#FFFFFF', 0, 1.9) + E(148, 52, 7, 14, '#E6E1D4', 1.9) + E(12, 52, 7, 14, '#FFFFFF', 1.9) + E(148, 52, 3.4, 9, '#8D97A0', 1.3)),
   'pap-veck': () => paper(R(8, 74, 26, 36, '#C8705A', 2, 1.8) + R(126, 74, 26, 36, '#5F8FB8', 2, 1.8) + Array.from({ length: 5 }, (_, i) => F(`M12,${36 + i * 8} L148,${36 + i * 8} L148,${40 + i * 8} L12,${40 + i * 8} Z`, i % 2 ? '#E6E1D4' : '#FFFFFF', 1.4)).join('') + L('M148,36 L153,40 L148,44 L153,48 L148,52 L153,56 L148,60 L153,64 L148,68 L148,74', OUT, 2)),
   /* ---- the lengthened arm */
-  raddagren: (v) => R(0, 0, 160, 120, '#E4F2FA', 0, 0) + water(66) + F('M0,58 L78,58 L78,68 L0,68 Z', WOOD, 1.8) + [14, 40, 66].map((x) => R(x, 68, 6, 26, '#8A6242', 0, 1.4)).join('') + `<g transform="translate(20 56) rotate(82)">${person({ age: 'child', ...LOOKS[v % 7], x: 0, y: 0, s: 0.78, ra: [4, -8, 6, -18], la: [-4, 8, -6, 16] }).svg}</g>` + L('M86,50 L128,64', '#8A6242', 3.6) + `<g>${person({ age: 'child', ...LOOKS[(v + 2) % 7], x: 132, y: 112, s: 0.78, la: [-7, -8, -9, -15], mood: 'open' }).svg}</g>` + F('M96,80 Q110,75 124,80 T152,80 L160,80 L160,120 L96,120 Z', WATER, 0) + L('M112,80 q8,-4 16,0 t16,0', '#FFFFFF', 2.2),
+  raddagren: (v) => R(0, 0, 160, 120, '#E4F2FA', 0, 0) + water(66) + F('M-4,70 L164,70 L164,124 L-4,124 Z', WATER, 0) + F('M0,58 L78,58 L78,68 L0,68 Z', WOOD, 1.8) + [14, 40, 66].map((x) => R(x, 68, 6, 26, '#8A6242', 0, 1.4)).join('') + `<g transform="translate(20 56) rotate(82)">${person({ age: 'child', ...LOOKS[v % 7], x: 0, y: 0, s: 0.78, ra: [4, -8, 6, -18], la: [-4, 8, -6, 16] }).svg}</g>` + `<g>${person({ age: 'child', ...LOOKS[(v + 2) % 7], x: 132, y: 112, s: 0.78, la: [-7, -8, -9, -15], mood: 'open' }).svg}</g>` + F('M96,80 Q110,75 124,80 T152,80 L160,80 L160,120 L96,120 Z', WATER, 0) + L('M112,80 q8,-4 16,0 t16,0', '#FFFFFF', 2.2) + L('M60,55.5 L122,68.6', OUT, 5) + L('M60.6,55.7 L121.4,68.4', '#8A6242', 3.2) + `<circle cx="67.4" cy="58" r="3" fill="${TONE[LOOKS[v % 7].skin]}" stroke="${OUT}" stroke-width="1.3"/><circle cx="120.4" cy="67.8" r="3" fill="${TONE[LOOKS[(v + 2) % 7].skin]}" stroke="${OUT}" stroke-width="1.3"/>`,
 };
-const more = require('./_sv-world-3-art-so.js').make({ A, B1, eye, drop, glass, water, mapSc, lady });
-Object.assign(OWN, more.OWN); Object.assign(OSC, more.OSC);
+const more = require('./_sv-world-3-art-so.js').make({ A, B1: { ...B1, LOOKS, kid }, eye, drop, glass, water, mapSc, lady });
+Object.assign(OWN, more.OWN); Object.assign(OSC, more.OSC, { lugntrum: () => R(0, 0, 160, 120, '#E3EDF3', 0, 0) + R(0, 96, 160, 24, '#D3B48C', 0, 0) + R(14, 14, 40, 38, '#CFE8F6', 3, 2) + L('M34,14 L34,52 M14,33 L54,33', '#8A6A48', 2) +
+  L('M136,98 L136,36', OUT, 3) + F('M122,38 L150,38 L143,18 L129,18 Z', '#F6D77A', 2) + R(127, 97, 18, 5, '#6E5A48', 2, 1.6) +
+  F('M52,50 Q80,34 108,50 L108,84 L52,84 Z', '#6E9FB5', 2.2) + R(42, 62, 16, 36, '#5B8CA3', 7, 2.2) + R(102, 62, 16, 36, '#5B8CA3', 7, 2.2) + R(57, 78, 46, 20, '#86B4C8', 5, 2) + R(66, 56, 28, 22, '#F2A65A', 6, 2) + R(48, 98, 6, 8, '#6E4A2C', 1, 1.4) + R(106, 98, 6, 8, '#6E4A2C', 1, 1.4), samtal: A.SC.berattar });
 const svg = (vb, w, h, inner) => `<svg xmlns="http://www.w3.org/2000/svg" width="${Math.floor(w)}" height="${Math.floor(h)}" viewBox="${vb}" style="display:block" data-lcs-prim="ns-art" preserveAspectRatio="xMidYMid slice">${inner}</svg>`;
 const own = (name, px) => { if (!OWN[name]) return B1.own(name, px); return `<div data-w3-own="${name}" style="line-height:0;flex-shrink:0;border-radius:6px;overflow:hidden">${svg('0 0 100 100', px, px, OWN[name]())}</div>`; };
 const scene = (name, w, h, v = 0) => { if (!OSC[name]) return B1.scene(name, w, h, v); return `<div data-w3-scene="${name}" style="line-height:0;border-radius:8px;overflow:hidden;width:${Math.floor(w)}px;height:${Math.floor(h)}px;flex-shrink:0">${svg('0 0 160 120', w, h, OSC[name](v))}</div>`; };

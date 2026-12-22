@@ -16,6 +16,7 @@ const { sceneStage, wordBank, rulingBlock } = require('../../templates/component
 const { entriesFor, displayWord, distinctByWord, fileUri } = require('../../lib/b2-common.js');
 const { LABELS } = require('../../data/b2/labels.js');
 
+const NOT_IN_SWEDISH_WOODS = ['gopher', 'cardinal', 'blue_jay', 'chipmunk', 'porcupine', 'raccoon', 'turkey', 'turtle'];
 module.exports = {
   id: 'G2-278',
   slug: 'write-about-the-picture',
@@ -57,6 +58,8 @@ module.exports = {
       const keptCat = pool.find((e) => TWIN_CATS.includes(e.vocabKey));
       pool = pool.filter((e) => !['reindeer', 'peach', 'us', 'liberty'].includes(e.vocabKey) && (!TWIN_CATS.includes(e.vocabKey) || e === keptCat));
     }
+    // sv, 2026-12-22: «Skogsdjur» shows animals a Swedish child can meet in the woods (review of the sub days: gopher and cardinal on a page of forest animals)
+    if (loc === 'sv' && theme === 'forest creatures') pool = pool.filter((e) => !NOT_IN_SWEDISH_WOODS.includes(e.vocabKey));
     if (pool.length < d.nouns) throw new Error(`G2-278: theme ${theme}/${loc} has ${pool.length} nouns < ${d.nouns}`);
     const picks = slot.pictures(ctx, rng.sample(pool, d.nouns), pool, theme);   // a teacher's pictures (maker): the scene and its word bank follow
     // live fix round 5 (2026-11-30, in place): a scene the stage cannot place (the round-4 refusals changed which nouns a

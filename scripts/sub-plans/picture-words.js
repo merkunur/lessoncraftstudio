@@ -155,7 +155,9 @@ const EXAMPLES_SV = {
   '2:spelling-rules': { glas: '"glass – glas", the pair of the rule on the board', glass: 'the pair of the rule on the board' },
   '2:vowel-length-word-pairs': { glas: '"glas – glass", the pair of the rule on the board', glass: 'the pair of the rule on the board' },
   // NO and SO (2026-12-22): what the talk before the page names on purpose, read one by one against the scripts
-  '1:animal-classes-coverings': { fjädrar: 'the three coverings, on the board', mjölk: 'what makes a mammal', fisk: 'an animal the class names', fågel: 'an animal the class names', katt: 'an animal the class names' },
+  '1:animal-classes-coverings': { fjädrar: 'the three coverings, on the board', mjölk: 'what makes a mammal', fisk: 'an animal the class names', fågel: 'an animal the class names', katt: 'an animal the class names', fiskar: 'the group that is not on the page, said on purpose', groda: 'the group that is not on the page, said on purpose' },
+  'K:healthy-food': { 'bröd': 'food of every day, said before the page', 'grönsaker': 'food of every day, said before the page', munkar: 'food of now and then, said before the page' },
+  '3:sami-stories-and-beliefs': { renar: 'the work of some Sami, said before the page' },
   '1:animal-tracks': { sand: 'where tracks are seen' },
   '1:be-seen-in-the-dark': { lampor: 'the lamps of the car, why a reflector shines' },
   '1:body-parts': { armbåge: 'the children touch it', axel: 'the children touch it', knä: 'the children touch it' },

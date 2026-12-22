@@ -2,7 +2,7 @@
  *  raisonnements » (CE1) et « Atelier de logique » (CE2). GS et CP : l'adulte lit tout à voix haute. Moteur : _fr-check-kit.js.
  *  Chaque énigme a été résolue à la main : les indices ne laissent qu'une réponse. */
 'use strict';
-const { batch, hours, grid, mirror, svg } = require('./_fr-check-kit.js');
+const { batch, hours, milliers, grid, mirror, svg } = require('./_fr-check-kit.js');
 
 /* ------------------------------------------------ images (chemin=mot dit par l'adulte) */
 const W = { 'farm animals/goat': 'la chèvre', 'farm animals/cow': 'la vache', 'fruits/strawberry': 'la fraise', 'fruits/cherry': 'la cerise', 'vehicles/van': 'la camionnette', 'vehicles/truck': 'le camion',
@@ -126,7 +126,7 @@ const ou = [
 ];
 void E1;
 
-module.exports = Object.assign(hours(['G1-148', 'G1-233', 'G1-236', 'G2-249', 'G2-250']), batch({
+module.exports = Object.assign(hours(['G3-325'], milliers), hours(['G1-148', 'G1-149', 'G1-233', 'G1-234', 'G1-235', 'G1-236', 'G2-249', 'G2-250']), batch({
   'K-039': { say: true, items: diff }, 'K-397': { say: true, items: fresh },
   'G1-413': { say: true, items: count1 }, 'G1-415': { say: true, items: mir }, 'G1-423': { say: true, items: fils },
   'G2-388': { items: rows2.concat(more2) }, 'G1-422': { items: routes }, 'G2-319': { items: g2 },

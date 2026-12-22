@@ -198,7 +198,7 @@ var ACTIVITY_STRINGS = {
     es: '¿Esta forma es plana o sólida?',
     pt: 'Esta forma é plana ou sólida?',
     nl: 'Is deze vorm plat of een lichaam?',
-    sv: 'Är formen platt eller solid?',
+    sv: 'Är det en platt form eller en kropp?',
     da: 'Er formen flad eller rumlig?',
     no: 'Er formen flat eller solid?',
     fi: 'Onko muoto litteä vai kappale?'
@@ -215,11 +215,11 @@ var ACTIVITY_STRINGS = {
   /* Flat/Solid tile labels */
   labelFlat: {
     en: 'Flat', de: 'Flach', fr: 'Plate', it: 'Piatta', es: 'Plana', pt: 'Plana',
-    nl: 'Plat', sv: 'Platt', da: 'Flad', no: 'Flat', fi: 'Litteä'
+    nl: 'Plat', sv: 'Platt form', da: 'Flad', no: 'Flat', fi: 'Litteä'
   },
   labelSolid: {
     en: 'Solid', de: 'Körper', fr: 'Solide', it: 'Solida', es: 'Sólida', pt: 'Sólida',
-    nl: 'Lichaam', sv: 'Solid', da: 'Rumlig', no: 'Solid', fi: 'Kappale'
+    nl: 'Lichaam', sv: 'Kropp', da: 'Rumlig', no: 'Solid', fi: 'Kappale'
   },
   /* Batch 4 K.MD.A.2 — Comparing length (taller / longer / shorter).
      Direct attribute comparison of the SAME object at two sizes; no
@@ -557,7 +557,7 @@ var SHAPE_LABELS = {
     en:'cube',de:'Würfel',fr:'cube',it:'cubo',es:'cubo',pt:'cubo',nl:'kubus',sv:'kub',da:'terning',no:'terning',fi:'kuutio'
   },
   sphere: {
-    en:'sphere',de:'Kugel',fr:'sphère',it:'sfera',es:'esfera',pt:'esfera',nl:'bol',sv:'sfär',da:'kugle',no:'kule',fi:'pallo'
+    en:'sphere',de:'Kugel',fr:'sphère',it:'sfera',es:'esfera',pt:'esfera',nl:'bol',sv:'klot',da:'kugle',no:'kule',fi:'pallo'
   },
   cylinder: {
     en:'cylinder',de:'Zylinder',fr:'cylindre',it:'cilindro',es:'cilindro',pt:'cilindro',nl:'cilinder',sv:'cylinder',da:'cylinder',no:'sylinder',fi:'lieriö'

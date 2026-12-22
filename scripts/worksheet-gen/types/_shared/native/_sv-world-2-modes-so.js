@@ -15,7 +15,7 @@ function make(B, K) {
   const sortRows = (pools, n, ctx, key, size) => T(pools, n, ctx, key, size).map(({ c, x }) => (typeof x === 'string' ? { text: x, key: c } : { ...x, key: c }));
   const LR = (pool) => pool.map((p) => ({ l: p.l, r: typeof p.r === 'string' ? { text: p.r } : p.r }));
   const plain = (p) => { p.plain = true; return p; }, G = 'Gå igenom orden på bilderna först. ', JN = { labels: ['ja', 'nej'] };
-  const BRIS = 'Ett barn som vill prata mer kan prata med läraren, skolsköterskan eller kuratorn. Bris svarar på 116 111, gratis och hemligt.';
+  const BRIS = 'Ett barn som vill prata mer kan prata med läraren, skolsköterskan eller kuratorn. Bris svarar på 116 111, gratis och anonymt.';
   const lista = (s) => s.map((x) => (typeof x === 'string' ? x : x.text));
   const kr = (n) => `${n} kronor`;
 

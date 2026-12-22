@@ -239,6 +239,8 @@ const HABITATS = {
     bird: { theme: 'spring', noun: 'bird' }, bee: { theme: 'forest creatures', noun: 'bee' }, spider: { theme: 'forest creatures', noun: 'spider' },
     rabbit: { theme: 'animals', noun: 'rabbit' }, ant: { theme: 'forest creatures', noun: 'ant' }, beaver: { theme: 'forest creatures', noun: 'beaver' },
   },
+  // the bird of the homes and needs pages where the shared drawing (a blue bird) is no bird of the country: sv the robin (rödhake)
+  HOME_PICS_BY_LOCALE: { sv: { bird: { theme: 'spring', noun: 'robin' } } },
   HOMES_REFUSED: ['cave', 'tree-hole', 'birdhouse', 'igloo', 'kennel', 'hutch', 'den'],
   ADAPT: [
     { key: 'camel-hump', trueOf: ['camel'] }, { key: 'giraffe-neck', trueOf: ['giraffe'], answers: [], why: 'both giraffe pictures are CALVES with a short neck' }, { key: 'elephant-trunk', trueOf: ['elephant'] },

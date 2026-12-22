@@ -10,7 +10,7 @@
     "vocabulary-phonics-syl-cross-check",
     "curriculum-chunk-table-sv"
   ],
-  "count_approved": 1002,
+  "count_approved": 1001,
   "count_quarantined": 272,
   "entries": [
     {
@@ -11982,33 +11982,6 @@
       "total_agreed": 5,
       "nst_sampa": "\"go:s",
       "wiktionary_ipa": "/ɡoːs/"
-    },
-    {
-      "key": "gopher",
-      "word": "gopher",
-      "split": [
-        "gop",
-        "her"
-      ],
-      "count": 2,
-      "chunks": [
-        [
-          "g",
-          "o",
-          "p"
-        ],
-        [
-          "h",
-          "e",
-          "r"
-        ]
-      ],
-      "sources_agreed": [
-        "TeX",
-        "rule",
-        "vocab-phonics-syl"
-      ],
-      "total_agreed": 3
     },
     {
       "key": "gorilla",

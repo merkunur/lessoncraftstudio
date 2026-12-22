@@ -375,13 +375,6 @@ put('3:safe-bicycle', 'G3-731',
 // for every other point the FIRST type above gives it. A new type of such a point always gets its own put().
 const ELSEWHERE = new Set(['K:mazes', 'K:spot-the-difference', 'K:patterns', 'K:story-sequencing', 'K:dot-to-dot-sequence', 'K:ordinal-position', 'K:classify-count-kinds',
   'K:matrix-logic', 'K:category-sort', 'K:draw-shapes', 'K:seasons']);
-for (const [id, t] of Object.entries(points)) {
-  if (ELSEWHERE.has(id)) continue;
-  const first = Object.keys(t.byType)[0];
-  Object.assign(t, t.byType[first]);
-  delete t.byType[first];
-  if (!Object.keys(t.byType).length) delete t.byType;
-}
 
 // ---- förskoleklass, the pages of 2026-12-22 (sv-world-k) ----
 put('K:making-a-new-friend', 'K-807',
@@ -468,5 +461,13 @@ put('K:places-on-the-school-map', 'K-981',
   '”Kartan visar en skola uppifrån, som om taket var borta. Lyssna. Vilket rum är det? Skriv 1, 2 och 3 i rutorna.”',
   'Säg vad rummen på kartan heter och låt barnen sätta fingret på vart och ett. Läs den första gåtan högt och skriv 1 tillsammans. I rutan ritar barnen ert klassrum uppifrån: börja med dörren och tavlan.',
   'Läs gåtan en gång till. Fråga: ”Vad gör man i det rummet?” Till teckningen: ”Var är dörren? Var sitter du?”', 'läsa');
+
+for (const [id, t] of Object.entries(points)) {
+  if (ELSEWHERE.has(id)) continue;
+  const first = Object.keys(t.byType)[0];
+  Object.assign(t, t.byType[first]);
+  delete t.byType[first];
+  if (!Object.keys(t.byType).length) delete t.byType;
+}
 
 module.exports = { loc: 'sv', points };

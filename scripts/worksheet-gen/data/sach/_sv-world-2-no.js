@@ -75,7 +75,7 @@ module.exports = {
   BURK: {
     fall: [it(S('burkspant'), 'Snöret är spänt.'), it(S('burkslak'), 'Snöret hänger ner.'), it(S('burkstol'), 'Snöret rör vid stolen.')],
     steg: [{ f: S('burkhal'), text: 'Gör ett litet hål i botten på varje mugg.', short: 'hål i muggarna' }, { f: S('burktrad'), text: 'Trä i snöret och knyt en knut på insidan.', short: 'snöre och knut' }, { f: S('burkspant'), text: 'Gå isär tills snöret är spänt. Prata och lyssna.', short: 'spänn och prata' }],
-    ja: ['Ljudet går genom det spända snöret.', 'Snöret skakar lite när du pratar i muggen.', 'Man hör sämre när snöret hänger löst.', 'En prata och en lyssna, sedan byter man.'], nej: ['Det finns batterier i muggen.', 'Man hör bäst när snöret hänger löst.', 'Ljudet går bara genom luften mellan muggarna.', 'Man hör bäst när någon håller i mitten av snöret.'],
+    ja: ['Ljudet går genom det spända snöret.', 'Snöret skakar lite när du pratar i muggen.', 'Muggens botten skakar när någon pratar.', 'En prata och en lyssna, sedan byter man.'], nej: ['Det finns batterier i muggen.', 'Man hör bäst när snöret hänger löst.', 'Ljudet går bara genom luften mellan muggarna.', 'Man hör bäst när någon håller i mitten av snöret.'],
   },
   LJUD: {
     tyst: [it(S('viska'), 'en viskning'), it(O('loven'), 'löv som prasslar'), it(O('vackarklocka'), 'en klocka som tickar'), it(P('farm animals/cat'), 'en katt som spinner'), it(P('forest creatures/mouse'), 'en mus som tassar')],

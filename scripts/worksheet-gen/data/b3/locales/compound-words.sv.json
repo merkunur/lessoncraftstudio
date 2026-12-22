@@ -550,25 +550,21 @@
     },
     {
       "a": {
-        "vocabKey": "sun",
-        "word": "sol",
-        "pic": {
-          "theme": "weather",
-          "noun": "sun"
-        }
+        "vocabKey": null,
+        "word": "tand"
       },
       "aStem": null,
       "link": "",
       "b": {
         "vocabKey": null,
-        "word": "glasögon"
+        "word": "borste"
       },
       "whole": {
-        "word": "solglasögon",
-        "vocabKey": "sunglasses",
+        "word": "tandborste",
+        "vocabKey": "toothbrush",
         "scale": 1
       },
-      "hubSide": "a",
+      "hubSide": "b",
       "opaque": false,
       "picOpened": true
     },

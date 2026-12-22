@@ -1,0 +1,2674 @@
+{
+ "$comment": "The blueprint of the checks of the year (fr). DRAFTED by scripts/assessments/year/draft.js from the plans (units.fr.json) and the live unit checks (checks.fr.json); read by scripts/assessments/build-checks.js --year. Do not edit `checks` by hand: a hand ruling goes in `rulings` (per check id: drop / add, each with a reason) and is applied on every draft.",
+ "locale": "fr",
+ "rules": {
+  "end": "one part per unit: the part with the most tasks in its unit check (tie: the earlier part)",
+  "middle": "one part per unit whose last class day (lessons days||2, +3 per unit) is within the first half of the plan; topped up to 6 with second-best parts",
+  "beginning": "Grades 1-3: the previous grade's end list, at most 8 parts; Kindergarten: an entry check of K:count-how-many, K:subitize#denombrer-jusqu-a-10, K:count-out-n, K:shape-naming, K:scene-search, K:compare-groups at level 1"
+ },
+ "checks": [
+  {
+   "id": "year-k-math-end",
+   "grade": "K",
+   "subject": "math",
+   "time": "end",
+   "slug": "evaluations-maths-grande-section",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "frk-denombrer-jusqu-a-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Compter et entourer le bon nombre",
+     "type": "K-002",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:subitize#denombrer-jusqu-a-10",
+       "n": 4,
+       "title": "Coup d'œil rapide : voir sans compter",
+       "type": "K-017"
+      },
+      {
+       "lesson": "K:count-how-many#denombrer-jusqu-a-10",
+       "n": 5,
+       "title": "Compter et écrire combien",
+       "type": "K-006"
+      },
+      {
+       "lesson": "K:count-out-n",
+       "n": 6,
+       "title": "Constituer une collection",
+       "type": "K-011"
+      }
+     ]
+    },
+    {
+     "unit": "frk-formes-planes",
+     "lesson": "K:shape-naming",
+     "n": 1,
+     "title": "Reconnaître et nommer les formes",
+     "type": "K-368",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:scene-search#formes-planes",
+       "n": 3,
+       "title": "Les formes planes autour de nous",
+       "type": "K-371"
+      },
+      {
+       "lesson": "K:count-sides",
+       "n": 4,
+       "title": "Compter les côtés, trier les formes",
+       "type": "K-075"
+      }
+     ]
+    },
+    {
+     "unit": "frk-comparer-des-quantites",
+     "lesson": "K:compare-groups",
+     "n": 1,
+     "title": "Faire des paires : plus, moins ou autant",
+     "type": "K-641",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:compare-groups#comparer-des-quantites-3",
+       "n": 5,
+       "title": "Colorier le plus grand nombre",
+       "type": "K-606"
+      },
+      {
+       "lesson": "K:compare-groups#comparer-des-quantites",
+       "n": 2,
+       "title": "Plus ou moins ?",
+       "type": "K-008"
+      },
+      {
+       "lesson": "K:one-more-one-less",
+       "n": 4,
+       "title": "Un de plus, un de moins",
+       "type": "K-443"
+      }
+     ]
+    },
+    {
+     "unit": "frk-longueurs-et-masses",
+     "lesson": "K:compare-size-extremes",
+     "n": 1,
+     "title": "Le plus grand, le plus haut",
+     "type": "K-032",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:compare-size-extremes#longueurs-et-masses",
+       "n": 2,
+       "title": "Long et court",
+       "type": "K-037"
+      },
+      {
+       "lesson": "K:order-by-size",
+       "n": 4,
+       "title": "Petit, moyen, grand",
+       "type": "K-033"
+      },
+      {
+       "lesson": "K:heavy-light",
+       "n": 6,
+       "title": "Lourd ou léger ?",
+       "type": "K-038"
+      }
+     ]
+    },
+    {
+     "unit": "frk-composer-decomposer",
+     "lesson": "K:number-bonds-k#composer-decomposer-6",
+     "n": 8,
+     "title": "Les compléments à 10",
+     "type": "K-274",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:number-bonds-k#composer-decomposer-8",
+       "n": 10,
+       "title": "Colorier les parties, trouver le tout",
+       "type": "K-276"
+      },
+      {
+       "lesson": "K:number-bonds-k#composer-decomposer",
+       "n": 2,
+       "title": "Les compléments à 6 et à 7",
+       "type": "K-414"
+      },
+      {
+       "lesson": "K:number-bonds-k#composer-decomposer-5",
+       "n": 6,
+       "title": "Combien sont cachés sous le gobelet ?",
+       "type": "K-635"
+      }
+     ]
+    },
+    {
+     "unit": "frk-motifs",
+     "lesson": "K:patterns",
+     "n": 1,
+     "title": "Qu'est-ce qui suit ?",
+     "type": "K-046",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:patterns#motifs",
+       "n": 2,
+       "title": "Les suites AABB",
+       "type": "K-048"
+      },
+      {
+       "lesson": "K:patterns#motifs-2",
+       "n": 3,
+       "title": "Compléter une suite de formes",
+       "type": "K-049"
+      },
+      {
+       "lesson": "K:patterns#motifs-3",
+       "n": 4,
+       "title": "Suites grand-petit, haut-bas",
+       "type": "K-052"
+      }
+     ]
+    },
+    {
+     "unit": "frk-suite-des-nombres",
+     "lesson": "K:before-after-back",
+     "n": 2,
+     "title": "Avant et après",
+     "type": "K-021",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-forward-missing",
+       "n": 1,
+       "title": "Les nombres manquants sur la bande numérique",
+       "type": "K-019"
+      },
+      {
+       "lesson": "K:count-on",
+       "n": 5,
+       "title": "Surcompter à partir de la boîte",
+       "type": "K-444"
+      },
+      {
+       "lesson": "K:ordinal-position",
+       "n": 9,
+       "title": "Premier, deuxième, troisième",
+       "type": "K-030"
+      }
+     ]
+    },
+    {
+     "unit": "frk-problemes",
+     "lesson": "K:take-away",
+     "n": 2,
+     "title": "Enlever : combien en reste-t-il ?",
+     "type": "K-451",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:share-and-group",
+       "n": 5,
+       "title": "Partager équitablement",
+       "type": "K-639"
+      },
+      {
+       "lesson": "K:combine-groups",
+       "n": 1,
+       "title": "Combien en tout ?",
+       "type": "K-028"
+      },
+      {
+       "lesson": "1:word-problems",
+       "n": 3,
+       "title": "Deux couleurs : combien en tout ?",
+       "type": "K-643"
+      }
+     ]
+    },
+    {
+     "unit": "frk-trier-representer",
+     "lesson": "K:tally-marks",
+     "n": 3,
+     "title": "Les bâtons : dessiner, lire, relier",
+     "type": "K-014",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:classify-count-kinds",
+       "n": 1,
+       "title": "Trier et compter chaque sorte",
+       "type": "K-013"
+      },
+      {
+       "lesson": "K:classify-count-kinds#trier-representer",
+       "n": 2,
+       "title": "Je vois… : chercher et compter dans une image",
+       "type": "K-060"
+      },
+      {
+       "lesson": "K:estimate",
+       "n": 4,
+       "title": "Estimer avant de compter",
+       "type": "K-029"
+      }
+     ]
+    },
+    {
+     "unit": "frk-solides-assemblages",
+     "lesson": "2:flat-or-solid",
+     "n": 1,
+     "title": "Plat ou en volume ?",
+     "type": "G2-244",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:solids-in-real-life",
+       "n": 2,
+       "title": "Reconnaître les solides",
+       "type": "K-644"
+      },
+      {
+       "lesson": "K:compose-shapes",
+       "n": 3,
+       "title": "Tangram : deux et trois pièces",
+       "type": "K-358"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-k-math-middle",
+   "grade": "K",
+   "subject": "math",
+   "time": "middle",
+   "slug": "evaluations-maths-grande-section",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "frk-denombrer-jusqu-a-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Compter et entourer le bon nombre",
+     "type": "K-002",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-how-many#denombrer-jusqu-a-10",
+       "n": 5,
+       "title": "Compter et écrire combien",
+       "type": "K-006"
+      },
+      {
+       "lesson": "K:count-out-n",
+       "n": 6,
+       "title": "Constituer une collection",
+       "type": "K-011"
+      }
+     ]
+    },
+    {
+     "unit": "frk-denombrer-jusqu-a-10",
+     "lesson": "K:subitize#denombrer-jusqu-a-10",
+     "n": 4,
+     "title": "Coup d'œil rapide : voir sans compter",
+     "type": "K-017",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:count-how-many#denombrer-jusqu-a-10",
+       "n": 5,
+       "title": "Compter et écrire combien",
+       "type": "K-006"
+      },
+      {
+       "lesson": "K:count-out-n",
+       "n": 6,
+       "title": "Constituer une collection",
+       "type": "K-011"
+      }
+     ]
+    },
+    {
+     "unit": "frk-formes-planes",
+     "lesson": "K:shape-naming",
+     "n": 1,
+     "title": "Reconnaître et nommer les formes",
+     "type": "K-368",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-sides",
+       "n": 4,
+       "title": "Compter les côtés, trier les formes",
+       "type": "K-075"
+      }
+     ]
+    },
+    {
+     "unit": "frk-formes-planes",
+     "lesson": "K:scene-search#formes-planes",
+     "n": 3,
+     "title": "Les formes planes autour de nous",
+     "type": "K-371",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:count-sides",
+       "n": 4,
+       "title": "Compter les côtés, trier les formes",
+       "type": "K-075"
+      }
+     ]
+    },
+    {
+     "unit": "frk-comparer-des-quantites",
+     "lesson": "K:compare-groups",
+     "n": 1,
+     "title": "Faire des paires : plus, moins ou autant",
+     "type": "K-641",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:compare-groups#comparer-des-quantites-3",
+       "n": 5,
+       "title": "Colorier le plus grand nombre",
+       "type": "K-606"
+      },
+      {
+       "lesson": "K:compare-groups#comparer-des-quantites",
+       "n": 2,
+       "title": "Plus ou moins ?",
+       "type": "K-008"
+      },
+      {
+       "lesson": "K:one-more-one-less",
+       "n": 4,
+       "title": "Un de plus, un de moins",
+       "type": "K-443"
+      }
+     ]
+    },
+    {
+     "unit": "frk-longueurs-et-masses",
+     "lesson": "K:compare-size-extremes",
+     "n": 1,
+     "title": "Le plus grand, le plus haut",
+     "type": "K-032",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:compare-size-extremes#longueurs-et-masses",
+       "n": 2,
+       "title": "Long et court",
+       "type": "K-037"
+      },
+      {
+       "lesson": "K:order-by-size",
+       "n": 4,
+       "title": "Petit, moyen, grand",
+       "type": "K-033"
+      },
+      {
+       "lesson": "K:heavy-light",
+       "n": 6,
+       "title": "Lourd ou léger ?",
+       "type": "K-038"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 83,
+    "of": 166,
+    "units": [
+     {
+      "unit": "frk-denombrer-jusqu-a-10",
+      "lastDay": 21
+     },
+     {
+      "unit": "frk-formes-planes",
+      "lastDay": 34
+     },
+     {
+      "unit": "frk-comparer-des-quantites",
+      "lastDay": 53
+     },
+     {
+      "unit": "frk-longueurs-et-masses",
+      "lastDay": 68
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-k-math-beginning",
+   "grade": "K",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "evaluations-maths-grande-section",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "frk-denombrer-jusqu-a-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Compter et entourer le bon nombre",
+     "type": "K-002",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "frk-denombrer-jusqu-a-10",
+     "lesson": "K:subitize#denombrer-jusqu-a-10",
+     "n": 4,
+     "title": "Coup d'œil rapide : voir sans compter",
+     "type": "K-017",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "frk-denombrer-jusqu-a-10",
+     "lesson": "K:count-out-n",
+     "n": 6,
+     "title": "Constituer une collection",
+     "type": "K-011",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "frk-formes-planes",
+     "lesson": "K:shape-naming",
+     "n": 1,
+     "title": "Reconnaître et nommer les formes",
+     "type": "K-368",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "frk-comparer-des-quantites",
+     "lesson": "K:compare-groups",
+     "n": 1,
+     "title": "Faire des paires : plus, moins ou autant",
+     "type": "K-641",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
+  },
+  {
+   "id": "year-1-math-end",
+   "grade": "1",
+   "subject": "math",
+   "time": "end",
+   "slug": "evaluations-maths-cp",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "fr1-nombres-jusqu-a-10",
+     "lesson": "1:add-within-10-models#nombres-jusqu-a-10",
+     "n": 3,
+     "title": "Ajouter : réunir deux collections, le signe +",
+     "type": "G1-110",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 4,
+       "title": "Retirer : barrer et soustraire",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "1:make-10#nombres-jusqu-a-10",
+       "n": 6,
+       "title": "Faire 10 : les compléments à 10",
+       "type": "G1-106"
+      },
+      {
+       "lesson": "1:word-problems#nombres-jusqu-a-10",
+       "n": 7,
+       "title": "Problèmes en images : ajouter, retirer",
+       "type": "G1-238"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-espace-figures-planes",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Sur, sous, à côté, dedans, dehors",
+     "type": "K-064",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:shape-attributes#espace-figures-planes",
+       "n": 4,
+       "title": "Décrire une figure : sommets et côtés",
+       "type": "G1-383"
+      },
+      {
+       "lesson": "1:shape-attributes",
+       "n": 3,
+       "title": "Reconnaître et nommer les figures planes",
+       "type": "G1-381"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-nombres-jusqu-a-20",
+     "lesson": "1:tens-and-ones",
+     "n": 5,
+     "title": "Une dizaine et des unités : de 11 à 19",
+     "type": "G1-564",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-forward-missing#nombres-jusqu-a-20",
+       "n": 7,
+       "title": "Les nombres manquants jusqu'à 20",
+       "type": "K-020"
+      },
+      {
+       "lesson": "1:number-line-placement#nombres-jusqu-a-20",
+       "n": 8,
+       "title": "La droite graduée jusqu'à 30",
+       "type": "G1-275"
+      },
+      {
+       "lesson": "1:ordinal-numbers",
+       "n": 10,
+       "title": "Les nombres ordinaux : premier, deuxième, troisième…",
+       "type": "G1-315"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-calculer-jusqu-a-20",
+     "lesson": "1:doubles-halves",
+     "n": 1,
+     "title": "Doubles et moitiés",
+     "type": "G1-287",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:count-on-back-hops",
+       "n": 3,
+       "title": "Avancer et reculer sur la droite graduée",
+       "type": "G1-116"
+      },
+      {
+       "lesson": "K:number-bonds-20",
+       "n": 4,
+       "title": "Les compléments à 20",
+       "type": "K-275"
+      },
+      {
+       "lesson": "1:add-three-addends",
+       "n": 5,
+       "title": "Additionner trois nombres",
+       "type": "G1-112"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-tables-addition",
+     "lesson": "1:fact-families",
+     "n": 2,
+     "title": "Familles d'opérations et maisons des nombres",
+     "type": "G1-219",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:missing-number-equations",
+       "n": 4,
+       "title": "Le nombre manquant",
+       "type": "G1-218"
+      },
+      {
+       "lesson": "1:fluency-within-20#tables-addition",
+       "n": 1,
+       "title": "D'abord jusqu'à la dizaine",
+       "type": "G1-439"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-longueurs-et-heures",
+     "lesson": "1:time-set-hands",
+     "n": 5,
+     "title": "Placer les aiguilles : les heures entières",
+     "type": "G1-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:measure-length-units#longueurs-et-heures",
+       "n": 2,
+       "title": "Mesurer sans trou ni chevauchement",
+       "type": "G1-139"
+      },
+      {
+       "lesson": "1:time-read",
+       "n": 4,
+       "title": "Lire l'heure : les heures entières",
+       "type": "G1-148"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-nombres-jusqu-a-100",
+     "lesson": "1:skip-counting",
+     "n": 5,
+     "title": "Compter de 10 en 10, de 5 en 5, de 2 en 2",
+     "type": "G1-123",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:tens-and-ones#nombres-jusqu-a-100-2",
+       "n": 2,
+       "title": "Dizaines et unités",
+       "type": "G1-120"
+      },
+      {
+       "lesson": "1:hundreds-chart#nombres-jusqu-a-100",
+       "n": 4,
+       "title": "Le tableau des nombres jusqu'à 99",
+       "type": "G1-129"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 7,
+       "title": "Comparer et ranger les nombres à deux chiffres",
+       "type": "G1-135"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-monnaie",
+     "lesson": "1:coins",
+     "n": 1,
+     "title": "Compter la monnaie",
+     "type": "G1-228",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:coins#monnaie",
+       "n": 2,
+       "title": "Compter toutes les pièces, comparer deux porte-monnaie",
+       "type": "G1-232"
+      },
+      {
+       "lesson": "2:shopping-money",
+       "n": 3,
+       "title": "Payer le prix exact",
+       "type": "G2-472"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-calculer-jusqu-a-100",
+     "lesson": "1:mental-math-to-100",
+     "n": 1,
+     "title": "Ajouter et retirer des dizaines",
+     "type": "G1-558",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:mental-math-to-100#calculer-jusqu-a-100-2",
+       "n": 3,
+       "title": "Ajouter et retirer des unités",
+       "type": "G1-559"
+      },
+      {
+       "lesson": "2:column-method",
+       "n": 8,
+       "title": "Poser une addition en colonnes",
+       "type": "G2-255"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-problemes",
+     "lesson": "1:word-problems#problemes-2",
+     "n": 1,
+     "title": "Petits problèmes jusqu'à 10",
+     "type": "G1-240",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:word-problems#problemes-3",
+       "n": 2,
+       "title": "Trouver la partie manquante",
+       "type": "G1-567"
+      },
+      {
+       "lesson": "1:bar-model",
+       "n": 4,
+       "title": "Le schéma en barres",
+       "type": "G1-448"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-solides-suites-donnees",
+     "lesson": "2:3d-faces-edges-vertices",
+     "n": 1,
+     "title": "Compter les faces planes des solides",
+     "type": "G2-242",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:patterns-missing",
+       "n": 3,
+       "title": "Suites : il en manque deux",
+       "type": "G1-155"
+      },
+      {
+       "lesson": "1:picture-graphs-sort-count",
+       "n": 5,
+       "title": "Trier, compter et lire un graphique imagé",
+       "type": "G1-141"
+      },
+      {
+       "lesson": "1:bar-graphs",
+       "n": 6,
+       "title": "Lire et construire un diagramme en barres",
+       "type": "G1-143"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-1-math-middle",
+   "grade": "1",
+   "subject": "math",
+   "time": "middle",
+   "slug": "evaluations-maths-cp",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "fr1-nombres-jusqu-a-10",
+     "lesson": "1:add-within-10-models#nombres-jusqu-a-10",
+     "n": 3,
+     "title": "Ajouter : réunir deux collections, le signe +",
+     "type": "G1-110",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:make-10#nombres-jusqu-a-10",
+       "n": 6,
+       "title": "Faire 10 : les compléments à 10",
+       "type": "G1-106"
+      },
+      {
+       "lesson": "1:word-problems#nombres-jusqu-a-10",
+       "n": 7,
+       "title": "Problèmes en images : ajouter, retirer",
+       "type": "G1-238"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-nombres-jusqu-a-10",
+     "lesson": "1:subtract-cross-out",
+     "n": 4,
+     "title": "Retirer : barrer et soustraire",
+     "type": "G1-104",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:make-10#nombres-jusqu-a-10",
+       "n": 6,
+       "title": "Faire 10 : les compléments à 10",
+       "type": "G1-106"
+      },
+      {
+       "lesson": "1:word-problems#nombres-jusqu-a-10",
+       "n": 7,
+       "title": "Problèmes en images : ajouter, retirer",
+       "type": "G1-238"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-espace-figures-planes",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Sur, sous, à côté, dedans, dehors",
+     "type": "K-064",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:shape-attributes#espace-figures-planes",
+       "n": 4,
+       "title": "Décrire une figure : sommets et côtés",
+       "type": "G1-383"
+      },
+      {
+       "lesson": "1:shape-attributes",
+       "n": 3,
+       "title": "Reconnaître et nommer les figures planes",
+       "type": "G1-381"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-nombres-jusqu-a-20",
+     "lesson": "1:tens-and-ones",
+     "n": 5,
+     "title": "Une dizaine et des unités : de 11 à 19",
+     "type": "G1-564",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-forward-missing#nombres-jusqu-a-20",
+       "n": 7,
+       "title": "Les nombres manquants jusqu'à 20",
+       "type": "K-020"
+      },
+      {
+       "lesson": "1:number-line-placement#nombres-jusqu-a-20",
+       "n": 8,
+       "title": "La droite graduée jusqu'à 30",
+       "type": "G1-275"
+      },
+      {
+       "lesson": "1:ordinal-numbers",
+       "n": 10,
+       "title": "Les nombres ordinaux : premier, deuxième, troisième…",
+       "type": "G1-315"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-calculer-jusqu-a-20",
+     "lesson": "1:doubles-halves",
+     "n": 1,
+     "title": "Doubles et moitiés",
+     "type": "G1-287",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:count-on-back-hops",
+       "n": 3,
+       "title": "Avancer et reculer sur la droite graduée",
+       "type": "G1-116"
+      },
+      {
+       "lesson": "K:number-bonds-20",
+       "n": 4,
+       "title": "Les compléments à 20",
+       "type": "K-275"
+      },
+      {
+       "lesson": "1:add-three-addends",
+       "n": 5,
+       "title": "Additionner trois nombres",
+       "type": "G1-112"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-tables-addition",
+     "lesson": "1:fact-families",
+     "n": 2,
+     "title": "Familles d'opérations et maisons des nombres",
+     "type": "G1-219",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:missing-number-equations",
+       "n": 4,
+       "title": "Le nombre manquant",
+       "type": "G1-218"
+      },
+      {
+       "lesson": "1:fluency-within-20#tables-addition",
+       "n": 1,
+       "title": "D'abord jusqu'à la dizaine",
+       "type": "G1-439"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 105,
+    "of": 210,
+    "units": [
+     {
+      "unit": "fr1-nombres-jusqu-a-10",
+      "lastDay": 21
+     },
+     {
+      "unit": "fr1-espace-figures-planes",
+      "lastDay": 34
+     },
+     {
+      "unit": "fr1-nombres-jusqu-a-20",
+      "lastDay": 62
+     },
+     {
+      "unit": "fr1-calculer-jusqu-a-20",
+      "lastDay": 78
+     },
+     {
+      "unit": "fr1-tables-addition",
+      "lastDay": 99
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-math-beginning",
+   "grade": "1",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "evaluations-maths-cp",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "frk-denombrer-jusqu-a-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Compter et entourer le bon nombre",
+     "type": "K-002",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:subitize#denombrer-jusqu-a-10",
+       "n": 4,
+       "title": "Coup d'œil rapide : voir sans compter",
+       "type": "K-017"
+      },
+      {
+       "lesson": "K:count-how-many#denombrer-jusqu-a-10",
+       "n": 5,
+       "title": "Compter et écrire combien",
+       "type": "K-006"
+      },
+      {
+       "lesson": "K:count-out-n",
+       "n": 6,
+       "title": "Constituer une collection",
+       "type": "K-011"
+      }
+     ]
+    },
+    {
+     "unit": "frk-formes-planes",
+     "lesson": "K:shape-naming",
+     "n": 1,
+     "title": "Reconnaître et nommer les formes",
+     "type": "K-368",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:scene-search#formes-planes",
+       "n": 3,
+       "title": "Les formes planes autour de nous",
+       "type": "K-371"
+      },
+      {
+       "lesson": "K:count-sides",
+       "n": 4,
+       "title": "Compter les côtés, trier les formes",
+       "type": "K-075"
+      }
+     ]
+    },
+    {
+     "unit": "frk-comparer-des-quantites",
+     "lesson": "K:compare-groups",
+     "n": 1,
+     "title": "Faire des paires : plus, moins ou autant",
+     "type": "K-641",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:compare-groups#comparer-des-quantites-3",
+       "n": 5,
+       "title": "Colorier le plus grand nombre",
+       "type": "K-606"
+      },
+      {
+       "lesson": "K:compare-groups#comparer-des-quantites",
+       "n": 2,
+       "title": "Plus ou moins ?",
+       "type": "K-008"
+      },
+      {
+       "lesson": "K:one-more-one-less",
+       "n": 4,
+       "title": "Un de plus, un de moins",
+       "type": "K-443"
+      }
+     ]
+    },
+    {
+     "unit": "frk-longueurs-et-masses",
+     "lesson": "K:compare-size-extremes",
+     "n": 1,
+     "title": "Le plus grand, le plus haut",
+     "type": "K-032",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:compare-size-extremes#longueurs-et-masses",
+       "n": 2,
+       "title": "Long et court",
+       "type": "K-037"
+      },
+      {
+       "lesson": "K:order-by-size",
+       "n": 4,
+       "title": "Petit, moyen, grand",
+       "type": "K-033"
+      },
+      {
+       "lesson": "K:heavy-light",
+       "n": 6,
+       "title": "Lourd ou léger ?",
+       "type": "K-038"
+      }
+     ]
+    },
+    {
+     "unit": "frk-composer-decomposer",
+     "lesson": "K:number-bonds-k#composer-decomposer-6",
+     "n": 8,
+     "title": "Les compléments à 10",
+     "type": "K-274",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:number-bonds-k#composer-decomposer-8",
+       "n": 10,
+       "title": "Colorier les parties, trouver le tout",
+       "type": "K-276"
+      },
+      {
+       "lesson": "K:number-bonds-k#composer-decomposer",
+       "n": 2,
+       "title": "Les compléments à 6 et à 7",
+       "type": "K-414"
+      },
+      {
+       "lesson": "K:number-bonds-k#composer-decomposer-5",
+       "n": 6,
+       "title": "Combien sont cachés sous le gobelet ?",
+       "type": "K-635"
+      }
+     ]
+    },
+    {
+     "unit": "frk-motifs",
+     "lesson": "K:patterns",
+     "n": 1,
+     "title": "Qu'est-ce qui suit ?",
+     "type": "K-046",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:patterns#motifs",
+       "n": 2,
+       "title": "Les suites AABB",
+       "type": "K-048"
+      },
+      {
+       "lesson": "K:patterns#motifs-2",
+       "n": 3,
+       "title": "Compléter une suite de formes",
+       "type": "K-049"
+      },
+      {
+       "lesson": "K:patterns#motifs-3",
+       "n": 4,
+       "title": "Suites grand-petit, haut-bas",
+       "type": "K-052"
+      }
+     ]
+    },
+    {
+     "unit": "frk-suite-des-nombres",
+     "lesson": "K:before-after-back",
+     "n": 2,
+     "title": "Avant et après",
+     "type": "K-021",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-forward-missing",
+       "n": 1,
+       "title": "Les nombres manquants sur la bande numérique",
+       "type": "K-019"
+      },
+      {
+       "lesson": "K:count-on",
+       "n": 5,
+       "title": "Surcompter à partir de la boîte",
+       "type": "K-444"
+      },
+      {
+       "lesson": "K:ordinal-position",
+       "n": 9,
+       "title": "Premier, deuxième, troisième",
+       "type": "K-030"
+      }
+     ]
+    },
+    {
+     "unit": "frk-problemes",
+     "lesson": "K:take-away",
+     "n": 2,
+     "title": "Enlever : combien en reste-t-il ?",
+     "type": "K-451",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:share-and-group",
+       "n": 5,
+       "title": "Partager équitablement",
+       "type": "K-639"
+      },
+      {
+       "lesson": "K:combine-groups",
+       "n": 1,
+       "title": "Combien en tout ?",
+       "type": "K-028"
+      },
+      {
+       "lesson": "1:word-problems",
+       "n": 3,
+       "title": "Deux couleurs : combien en tout ?",
+       "type": "K-643"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-K",
+   "cut": [
+    {
+     "unit": "frk-trier-representer",
+     "lesson": "K:tally-marks",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "frk-solides-assemblages",
+     "lesson": "2:flat-or-solid",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    }
+   ]
+  },
+  {
+   "id": "year-2-math-end",
+   "grade": "2",
+   "subject": "math",
+   "time": "end",
+   "slug": "evaluations-maths-ce1",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "fr2-tables-addition",
+     "lesson": "1:fluency-within-20#tables-addition-2",
+     "n": 1,
+     "title": "Calcul mental : additions et soustractions jusqu'à 20",
+     "type": "G1-216",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:doubles-halves#tables-addition",
+       "n": 3,
+       "title": "Doubles et moitiés sans images",
+       "type": "G1-298"
+      },
+      {
+       "lesson": "1:fact-families#tables-addition-2",
+       "n": 4,
+       "title": "Familles d'opérations jusqu'à 20",
+       "type": "G1-220"
+      },
+      {
+       "lesson": "1:fluency-within-20#tables-addition-3",
+       "n": 2,
+       "title": "Soustraire en passant par la dizaine",
+       "type": "G1-556"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-nombres-jusqu-a-1000",
+     "lesson": "2:expanded-form-digit-value#nombres-jusqu-a-1000",
+     "n": 5,
+     "title": "Décomposer et recomposer les nombres",
+     "type": "G2-401",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:compare-order-3-digit",
+       "n": 7,
+       "title": "Comparer et ranger les nombres à trois chiffres",
+       "type": "G2-219"
+      },
+      {
+       "lesson": "2:read-build-3-digit",
+       "n": 3,
+       "title": "Centaines, dizaines, unités",
+       "type": "G2-222"
+      },
+      {
+       "lesson": "2:number-line-not-from-zero",
+       "n": 8,
+       "title": "La droite graduée qui ne commence pas à zéro",
+       "type": "G2-305"
+      },
+      {
+       "lesson": "2:round-to-ten",
+       "n": 9,
+       "title": "Encadrer entre deux dizaines, arrondir",
+       "type": "G2-346"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-additionner-soustraire-100",
+     "lesson": "2:hundreds-chart-moves",
+     "n": 1,
+     "title": "Les sauts dans le tableau des nombres",
+     "type": "G2-321",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:mental-math-to-100#additionner-soustraire-100",
+       "n": 3,
+       "title": "Additionner les dizaines et les unités",
+       "type": "G1-446"
+      },
+      {
+       "lesson": "2:column-method#additionner-soustraire-100",
+       "n": 5,
+       "title": "Additions et soustractions posées",
+       "type": "G2-256"
+      },
+      {
+       "lesson": "1:open-number-line#additionner-soustraire-100",
+       "n": 2,
+       "title": "Additionner et soustraire sur la droite vide",
+       "type": "G2-500"
+      },
+      {
+       "lesson": "2:subtract-with-blocks",
+       "n": 4,
+       "title": "Soustraire en cassant une dizaine",
+       "type": "G2-513"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-problemes-100",
+     "lesson": "2:two-step-word-problems",
+     "n": 1,
+     "title": "Problèmes jusqu'à 100 avec un schéma en barres",
+     "type": "G2-509",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:two-step-word-problems#problemes-100",
+       "n": 2,
+       "title": "Combien au début ?",
+       "type": "G2-510"
+      },
+      {
+       "lesson": "1:word-problems#problemes-100",
+       "n": 3,
+       "title": "Problèmes de comparaison : combien de plus, de moins ?",
+       "type": "G1-511"
+      },
+      {
+       "lesson": "2:two-step-word-problems#problemes-100-3",
+       "n": 5,
+       "title": "Problèmes en deux étapes",
+       "type": "G2-511"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-calcul-pose-1000",
+     "lesson": "2:column-method#calcul-pose-1000-2",
+     "n": 4,
+     "title": "Opérations posées : révision",
+     "type": "G2-259",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundred-more-less",
+       "n": 1,
+       "title": "100 de plus, 100 de moins",
+       "type": "G2-226"
+      },
+      {
+       "lesson": "3:column-regrouping",
+       "n": 2,
+       "title": "Additions posées à trois chiffres avec retenue",
+       "type": "G3-361"
+      },
+      {
+       "lesson": "2:column-method#calcul-pose-1000",
+       "n": 3,
+       "title": "Soustractions posées à trois chiffres avec retenue",
+       "type": "G2-502"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-figures-solides",
+     "lesson": "3:volume-cubes",
+     "n": 5,
+     "title": "Compter les cubes d'un assemblage",
+     "type": "G3-346",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:2d-attributes",
+       "n": 1,
+       "title": "Trier les figures selon leurs côtés",
+       "type": "G2-241"
+      },
+      {
+       "lesson": "3:right-angles",
+       "n": 2,
+       "title": "L'angle droit : vérifier avec l'équerre",
+       "type": "G3-341"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-multiplication",
+     "lesson": "2:skip-count-3-4",
+     "n": 6,
+     "title": "Compter de 3 en 3, de 4 en 4",
+     "type": "G2-207",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:times-tables",
+       "n": 7,
+       "title": "Les tables de 2, de 5 et de 10",
+       "type": "G3-364"
+      },
+      {
+       "lesson": "2:equal-groups-times#multiplication",
+       "n": 1,
+       "title": "Des groupes égaux à la multiplication",
+       "type": "G2-209"
+      },
+      {
+       "lesson": "2:arrays",
+       "n": 2,
+       "title": "Lignes et colonnes",
+       "type": "G2-212"
+      },
+      {
+       "lesson": "2:share-and-group#multiplication",
+       "n": 8,
+       "title": "Partager équitablement, faire des groupes",
+       "type": "G2-216"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-pair-impair-fractions",
+     "lesson": "2:fraction-of-a-set",
+     "n": 4,
+     "title": "La moitié, le tiers, le quart d'une collection",
+     "type": "G2-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:fraction-unit-build",
+       "n": 8,
+       "title": "Nommer et colorier une fraction",
+       "type": "G3-315"
+      },
+      {
+       "lesson": "3:compare-fractions",
+       "n": 9,
+       "title": "Comparer des fractions",
+       "type": "G3-319"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-longueurs-masses",
+     "lesson": "1:measure-length-units#longueurs-masses",
+     "n": 1,
+     "title": "Même longueur, deux unités",
+     "type": "G2-517",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:compare-lengths#longueurs-masses",
+       "n": 3,
+       "title": "Problèmes de longueurs",
+       "type": "G2-518"
+      },
+      {
+       "lesson": "2:mass-grams",
+       "n": 4,
+       "title": "Lire la balance en grammes",
+       "type": "G2-261"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-heure-monnaie",
+     "lesson": "1:time-set-hands#heure-monnaie",
+     "n": 2,
+     "title": "Placer les aiguilles : et demie, et quart, moins le quart",
+     "type": "G1-234",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:coins#heure-monnaie",
+       "n": 5,
+       "title": "Compter les pièces en centimes",
+       "type": "G1-231"
+      },
+      {
+       "lesson": "2:time-5-min-quarter",
+       "n": 3,
+       "title": "Et quart, et demie, moins le quart ?",
+       "type": "G2-250"
+      },
+      {
+       "lesson": "2:shopping-money#heure-monnaie",
+       "n": 6,
+       "title": "Problèmes de monnaie : le total",
+       "type": "G2-291"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-donnees-quadrillages",
+     "lesson": "2:bar-graphs",
+     "n": 1,
+     "title": "Des bâtons au diagramme en barres",
+     "type": "G2-239",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:scaled-pictograph",
+       "n": 3,
+       "title": "Chaque image compte double",
+       "type": "G2-238"
+      },
+      {
+       "lesson": "2:grid-coordinates",
+       "n": 4,
+       "title": "Se repérer sur un quadrillage",
+       "type": "G2-279"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-2-math-middle",
+   "grade": "2",
+   "subject": "math",
+   "time": "middle",
+   "slug": "evaluations-maths-ce1",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "fr2-tables-addition",
+     "lesson": "1:fluency-within-20#tables-addition-2",
+     "n": 1,
+     "title": "Calcul mental : additions et soustractions jusqu'à 20",
+     "type": "G1-216",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:doubles-halves#tables-addition",
+       "n": 3,
+       "title": "Doubles et moitiés sans images",
+       "type": "G1-298"
+      },
+      {
+       "lesson": "1:fact-families#tables-addition-2",
+       "n": 4,
+       "title": "Familles d'opérations jusqu'à 20",
+       "type": "G1-220"
+      },
+      {
+       "lesson": "1:fluency-within-20#tables-addition-3",
+       "n": 2,
+       "title": "Soustraire en passant par la dizaine",
+       "type": "G1-556"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-nombres-jusqu-a-1000",
+     "lesson": "2:expanded-form-digit-value#nombres-jusqu-a-1000",
+     "n": 5,
+     "title": "Décomposer et recomposer les nombres",
+     "type": "G2-401",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:compare-order-3-digit",
+       "n": 7,
+       "title": "Comparer et ranger les nombres à trois chiffres",
+       "type": "G2-219"
+      },
+      {
+       "lesson": "2:read-build-3-digit",
+       "n": 3,
+       "title": "Centaines, dizaines, unités",
+       "type": "G2-222"
+      },
+      {
+       "lesson": "2:number-line-not-from-zero",
+       "n": 8,
+       "title": "La droite graduée qui ne commence pas à zéro",
+       "type": "G2-305"
+      },
+      {
+       "lesson": "2:round-to-ten",
+       "n": 9,
+       "title": "Encadrer entre deux dizaines, arrondir",
+       "type": "G2-346"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-additionner-soustraire-100",
+     "lesson": "2:hundreds-chart-moves",
+     "n": 1,
+     "title": "Les sauts dans le tableau des nombres",
+     "type": "G2-321",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:mental-math-to-100#additionner-soustraire-100",
+       "n": 3,
+       "title": "Additionner les dizaines et les unités",
+       "type": "G1-446"
+      },
+      {
+       "lesson": "2:column-method#additionner-soustraire-100",
+       "n": 5,
+       "title": "Additions et soustractions posées",
+       "type": "G2-256"
+      },
+      {
+       "lesson": "1:open-number-line#additionner-soustraire-100",
+       "n": 2,
+       "title": "Additionner et soustraire sur la droite vide",
+       "type": "G2-500"
+      },
+      {
+       "lesson": "2:subtract-with-blocks",
+       "n": 4,
+       "title": "Soustraire en cassant une dizaine",
+       "type": "G2-513"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-problemes-100",
+     "lesson": "2:two-step-word-problems",
+     "n": 1,
+     "title": "Problèmes jusqu'à 100 avec un schéma en barres",
+     "type": "G2-509",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:two-step-word-problems#problemes-100",
+       "n": 2,
+       "title": "Combien au début ?",
+       "type": "G2-510"
+      },
+      {
+       "lesson": "1:word-problems#problemes-100",
+       "n": 3,
+       "title": "Problèmes de comparaison : combien de plus, de moins ?",
+       "type": "G1-511"
+      },
+      {
+       "lesson": "2:two-step-word-problems#problemes-100-3",
+       "n": 5,
+       "title": "Problèmes en deux étapes",
+       "type": "G2-511"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-calcul-pose-1000",
+     "lesson": "2:column-method#calcul-pose-1000-2",
+     "n": 4,
+     "title": "Opérations posées : révision",
+     "type": "G2-259",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundred-more-less",
+       "n": 1,
+       "title": "100 de plus, 100 de moins",
+       "type": "G2-226"
+      },
+      {
+       "lesson": "3:column-regrouping",
+       "n": 2,
+       "title": "Additions posées à trois chiffres avec retenue",
+       "type": "G3-361"
+      },
+      {
+       "lesson": "2:column-method#calcul-pose-1000",
+       "n": 3,
+       "title": "Soustractions posées à trois chiffres avec retenue",
+       "type": "G2-502"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-figures-solides",
+     "lesson": "3:volume-cubes",
+     "n": 5,
+     "title": "Compter les cubes d'un assemblage",
+     "type": "G3-346",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:2d-attributes",
+       "n": 1,
+       "title": "Trier les figures selon leurs côtés",
+       "type": "G2-241"
+      },
+      {
+       "lesson": "3:right-angles",
+       "n": 2,
+       "title": "L'angle droit : vérifier avec l'équerre",
+       "type": "G3-341"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 102,
+    "of": 204,
+    "units": [
+     {
+      "unit": "fr2-tables-addition",
+      "lastDay": 13
+     },
+     {
+      "unit": "fr2-nombres-jusqu-a-1000",
+      "lastDay": 39
+     },
+     {
+      "unit": "fr2-additionner-soustraire-100",
+      "lastDay": 58
+     },
+     {
+      "unit": "fr2-problemes-100",
+      "lastDay": 72
+     },
+     {
+      "unit": "fr2-calcul-pose-1000",
+      "lastDay": 85
+     },
+     {
+      "unit": "fr2-figures-solides",
+      "lastDay": 101
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-math-beginning",
+   "grade": "2",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "evaluations-maths-ce1",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "fr1-espace-figures-planes",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Sur, sous, à côté, dedans, dehors",
+     "type": "K-064",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:shape-attributes#espace-figures-planes",
+       "n": 4,
+       "title": "Décrire une figure : sommets et côtés",
+       "type": "G1-383"
+      },
+      {
+       "lesson": "1:shape-attributes",
+       "n": 3,
+       "title": "Reconnaître et nommer les figures planes",
+       "type": "G1-381"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-nombres-jusqu-a-20",
+     "lesson": "1:tens-and-ones",
+     "n": 5,
+     "title": "Une dizaine et des unités : de 11 à 19",
+     "type": "G1-564",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-forward-missing#nombres-jusqu-a-20",
+       "n": 7,
+       "title": "Les nombres manquants jusqu'à 20",
+       "type": "K-020"
+      },
+      {
+       "lesson": "1:number-line-placement#nombres-jusqu-a-20",
+       "n": 8,
+       "title": "La droite graduée jusqu'à 30",
+       "type": "G1-275"
+      },
+      {
+       "lesson": "1:ordinal-numbers",
+       "n": 10,
+       "title": "Les nombres ordinaux : premier, deuxième, troisième…",
+       "type": "G1-315"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-calculer-jusqu-a-20",
+     "lesson": "1:doubles-halves",
+     "n": 1,
+     "title": "Doubles et moitiés",
+     "type": "G1-287",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:count-on-back-hops",
+       "n": 3,
+       "title": "Avancer et reculer sur la droite graduée",
+       "type": "G1-116"
+      },
+      {
+       "lesson": "K:number-bonds-20",
+       "n": 4,
+       "title": "Les compléments à 20",
+       "type": "K-275"
+      },
+      {
+       "lesson": "1:add-three-addends",
+       "n": 5,
+       "title": "Additionner trois nombres",
+       "type": "G1-112"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-tables-addition",
+     "lesson": "1:fact-families",
+     "n": 2,
+     "title": "Familles d'opérations et maisons des nombres",
+     "type": "G1-219",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:missing-number-equations",
+       "n": 4,
+       "title": "Le nombre manquant",
+       "type": "G1-218"
+      },
+      {
+       "lesson": "1:fluency-within-20#tables-addition",
+       "n": 1,
+       "title": "D'abord jusqu'à la dizaine",
+       "type": "G1-439"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-longueurs-et-heures",
+     "lesson": "1:time-set-hands",
+     "n": 5,
+     "title": "Placer les aiguilles : les heures entières",
+     "type": "G1-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:measure-length-units#longueurs-et-heures",
+       "n": 2,
+       "title": "Mesurer sans trou ni chevauchement",
+       "type": "G1-139"
+      },
+      {
+       "lesson": "1:time-read",
+       "n": 4,
+       "title": "Lire l'heure : les heures entières",
+       "type": "G1-148"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-nombres-jusqu-a-100",
+     "lesson": "1:skip-counting",
+     "n": 5,
+     "title": "Compter de 10 en 10, de 5 en 5, de 2 en 2",
+     "type": "G1-123",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:tens-and-ones#nombres-jusqu-a-100-2",
+       "n": 2,
+       "title": "Dizaines et unités",
+       "type": "G1-120"
+      },
+      {
+       "lesson": "1:hundreds-chart#nombres-jusqu-a-100",
+       "n": 4,
+       "title": "Le tableau des nombres jusqu'à 99",
+       "type": "G1-129"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 7,
+       "title": "Comparer et ranger les nombres à deux chiffres",
+       "type": "G1-135"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-monnaie",
+     "lesson": "1:coins",
+     "n": 1,
+     "title": "Compter la monnaie",
+     "type": "G1-228",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:coins#monnaie",
+       "n": 2,
+       "title": "Compter toutes les pièces, comparer deux porte-monnaie",
+       "type": "G1-232"
+      },
+      {
+       "lesson": "2:shopping-money",
+       "n": 3,
+       "title": "Payer le prix exact",
+       "type": "G2-472"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-problemes",
+     "lesson": "1:word-problems#problemes-2",
+     "n": 1,
+     "title": "Petits problèmes jusqu'à 10",
+     "type": "G1-240",
+     "rank": null,
+     "ruled": "Solving one-step problems is a core skill on arrival in CE1; the unit is taught last in CP and the limit of eight parts had cut it."
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "fr1-calculer-jusqu-a-100",
+     "lesson": "1:mental-math-to-100",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fr1-problemes",
+     "lesson": "1:word-problems#problemes-2",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fr1-solides-suites-donnees",
+     "lesson": "2:3d-faces-edges-vertices",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fr1-nombres-jusqu-a-10",
+     "lesson": "1:add-within-10-models#nombres-jusqu-a-10",
+     "reason": "The numbers to 10 are the oldest and easiest content of CP; at the start of CE1 the place goes to solving problems, which the eight parts would otherwise leave out."
+    }
+   ]
+  },
+  {
+   "id": "year-3-math-end",
+   "grade": "3",
+   "subject": "math",
+   "time": "end",
+   "slug": "evaluations-maths-ce2",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "fr3-nombres-jusqu-a-10000",
+     "lesson": "3:compare-4-digit",
+     "n": 2,
+     "title": "Comparer les nombres à quatre chiffres",
+     "type": "G3-325",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:arithmetic-patterns",
+       "n": 3,
+       "title": "Trouver la règle d'une suite de nombres",
+       "type": "G3-326"
+      },
+      {
+       "lesson": "3:rounding",
+       "n": 5,
+       "title": "Arrondir à la centaine",
+       "type": "G3-323"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-calcul-pose",
+     "lesson": "3:column-regrouping#calcul-pose",
+     "n": 1,
+     "title": "Additions et soustractions posées avec retenue",
+     "type": "G3-357",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:column-regrouping#calcul-pose-3",
+       "n": 3,
+       "title": "Opérations posées : révision",
+       "type": "G3-363"
+      },
+      {
+       "lesson": "3:column-regrouping#calcul-pose-2",
+       "n": 2,
+       "title": "Soustractions posées avec des zéros",
+       "type": "G3-362"
+      },
+      {
+       "lesson": "3:balance-equations",
+       "n": 4,
+       "title": "Faire l'équilibre",
+       "type": "G3-350"
+      },
+      {
+       "lesson": "3:parity-of-sums",
+       "n": 5,
+       "title": "Somme paire ou impaire ? Décider sans calculer",
+       "type": "G3-386"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-tables-multiplication",
+     "lesson": "3:times-tables#tables-multiplication-2",
+     "n": 3,
+     "title": "Les tables de 6 et de 7, avec des astuces",
+     "type": "G3-402",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:times-tables#tables-multiplication-3",
+       "n": 4,
+       "title": "Les tables de 8 et de 9",
+       "type": "G3-405"
+      },
+      {
+       "lesson": "3:times-tables#tables-multiplication-5",
+       "n": 7,
+       "title": "Multiplier par 10 et par des dizaines entières",
+       "type": "G3-491"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-division",
+     "lesson": "3:division-sharing",
+     "n": 1,
+     "title": "Partager équitablement : la division",
+     "type": "G3-309",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:mult-div-relationship",
+       "n": 3,
+       "title": "Le facteur manquant et les familles",
+       "type": "G3-312"
+      },
+      {
+       "lesson": "3:division-remainder",
+       "n": 4,
+       "title": "Division avec reste : grouper et partager",
+       "type": "G3-380"
+      },
+      {
+       "lesson": "3:division-remainder#division",
+       "n": 5,
+       "title": "Ça tombe juste ou pas ?",
+       "type": "G3-382"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-problemes-donnees",
+     "lesson": "3:two-step-word-problems",
+     "n": 3,
+     "title": "Problèmes en deux étapes jusqu'à 1 000",
+     "type": "G3-485",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:two-step-word-problems#problemes-donnees",
+       "n": 4,
+       "title": "Problèmes en deux étapes : multiplier et diviser",
+       "type": "G3-486"
+      },
+      {
+       "lesson": "3:scaled-graphs#problemes-donnees",
+       "n": 7,
+       "title": "Chaque image vaut 5",
+       "type": "G3-333"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-heure-durees",
+     "lesson": "2:time-5-min-quarter#heure-durees",
+     "n": 1,
+     "title": "Lire l'heure de 5 en 5 minutes",
+     "type": "G2-249",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:time-set-hands#heure-durees",
+       "n": 3,
+       "title": "Dessiner les aiguilles de 5 en 5 minutes",
+       "type": "G1-236"
+      },
+      {
+       "lesson": "3:elapsed-duration",
+       "n": 5,
+       "title": "Combien de temps est passé ?",
+       "type": "G3-344"
+      },
+      {
+       "lesson": "3:add-subtract-time",
+       "n": 6,
+       "title": "Ajouter ou enlever du temps",
+       "type": "G3-356"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-grandeurs-monnaie",
+     "lesson": "3:thermometer",
+     "n": 1,
+     "title": "Lire un thermomètre",
+     "type": "G3-345",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:mass-grams#grandeurs-monnaie",
+       "n": 2,
+       "title": "Lire les graduations : masses et contenances",
+       "type": "G2-262"
+      },
+      {
+       "lesson": "2:read-jugs",
+       "n": 3,
+       "title": "Lire le verre doseur en décilitres",
+       "type": "G2-503"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-perimetre-figures",
+     "lesson": "3:perimeter",
+     "n": 1,
+     "title": "Le tour du contour : le périmètre",
+     "type": "G3-337",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:same-perimeter",
+       "n": 2,
+       "title": "Même tour, autre forme",
+       "type": "G3-339"
+      },
+      {
+       "lesson": "3:right-angles#perimetre-figures",
+       "n": 3,
+       "title": "L'angle droit à l'équerre, avant les quadrilatères",
+       "type": "G3-341"
+      },
+      {
+       "lesson": "3:classify-quadrilaterals",
+       "n": 4,
+       "title": "Les quadrilatères : carré et rectangle",
+       "type": "G3-340"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-symetrie",
+     "lesson": "3:symmetry",
+     "n": 5,
+     "title": "Combien d'axes de symétrie ?",
+     "type": "G3-342",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:symmetry-line",
+       "n": 1,
+       "title": "Axe de symétrie ou pas ?",
+       "type": "G2-248"
+      },
+      {
+       "lesson": "2:symmetry-complete",
+       "n": 2,
+       "title": "Compléter un dessin symétrique",
+       "type": "G2-264"
+      },
+      {
+       "lesson": "2:symmetry-complete#symetrie-2",
+       "n": 4,
+       "title": "Symétrie : axe horizontal",
+       "type": "G2-268"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-fractions",
+     "lesson": "3:fraction-number-line#fractions",
+     "n": 2,
+     "title": "Écrire et placer une fraction sur la droite",
+     "type": "G3-481",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:fraction-number-line",
+       "n": 1,
+       "title": "Les fractions sur la droite graduée",
+       "type": "G3-317"
+      },
+      {
+       "lesson": "3:line-plot-halves",
+       "n": 3,
+       "title": "Les demis : des mesures non entières",
+       "type": "G3-335"
+      },
+      {
+       "lesson": "3:equivalent-fractions",
+       "n": 4,
+       "title": "Fractions égales : même quantité, autre nom",
+       "type": "G3-318"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-3-math-middle",
+   "grade": "3",
+   "subject": "math",
+   "time": "middle",
+   "slug": "evaluations-maths-ce2",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "fr3-nombres-jusqu-a-10000",
+     "lesson": "3:compare-4-digit",
+     "n": 2,
+     "title": "Comparer les nombres à quatre chiffres",
+     "type": "G3-325",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:rounding",
+       "n": 5,
+       "title": "Arrondir à la centaine",
+       "type": "G3-323"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-nombres-jusqu-a-10000",
+     "lesson": "3:arithmetic-patterns",
+     "n": 3,
+     "title": "Trouver la règle d'une suite de nombres",
+     "type": "G3-326",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:rounding",
+       "n": 5,
+       "title": "Arrondir à la centaine",
+       "type": "G3-323"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-calcul-pose",
+     "lesson": "3:column-regrouping#calcul-pose",
+     "n": 1,
+     "title": "Additions et soustractions posées avec retenue",
+     "type": "G3-357",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:column-regrouping#calcul-pose-2",
+       "n": 2,
+       "title": "Soustractions posées avec des zéros",
+       "type": "G3-362"
+      },
+      {
+       "lesson": "3:balance-equations",
+       "n": 4,
+       "title": "Faire l'équilibre",
+       "type": "G3-350"
+      },
+      {
+       "lesson": "3:parity-of-sums",
+       "n": 5,
+       "title": "Somme paire ou impaire ? Décider sans calculer",
+       "type": "G3-386"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-calcul-pose",
+     "lesson": "3:column-regrouping#calcul-pose-3",
+     "n": 3,
+     "title": "Opérations posées : révision",
+     "type": "G3-363",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:column-regrouping#calcul-pose-2",
+       "n": 2,
+       "title": "Soustractions posées avec des zéros",
+       "type": "G3-362"
+      },
+      {
+       "lesson": "3:balance-equations",
+       "n": 4,
+       "title": "Faire l'équilibre",
+       "type": "G3-350"
+      },
+      {
+       "lesson": "3:parity-of-sums",
+       "n": 5,
+       "title": "Somme paire ou impaire ? Décider sans calculer",
+       "type": "G3-386"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-tables-multiplication",
+     "lesson": "3:times-tables#tables-multiplication-2",
+     "n": 3,
+     "title": "Les tables de 6 et de 7, avec des astuces",
+     "type": "G3-402",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:times-tables#tables-multiplication-3",
+       "n": 4,
+       "title": "Les tables de 8 et de 9",
+       "type": "G3-405"
+      },
+      {
+       "lesson": "3:times-tables#tables-multiplication-5",
+       "n": 7,
+       "title": "Multiplier par 10 et par des dizaines entières",
+       "type": "G3-491"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-division",
+     "lesson": "3:division-sharing",
+     "n": 1,
+     "title": "Partager équitablement : la division",
+     "type": "G3-309",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:mult-div-relationship",
+       "n": 3,
+       "title": "Le facteur manquant et les familles",
+       "type": "G3-312"
+      },
+      {
+       "lesson": "3:division-remainder",
+       "n": 4,
+       "title": "Division avec reste : grouper et partager",
+       "type": "G3-380"
+      },
+      {
+       "lesson": "3:division-remainder#division",
+       "n": 5,
+       "title": "Ça tombe juste ou pas ?",
+       "type": "G3-382"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 87.5,
+    "of": 175,
+    "units": [
+     {
+      "unit": "fr3-nombres-jusqu-a-10000",
+      "lastDay": 20
+     },
+     {
+      "unit": "fr3-calcul-pose",
+      "lastDay": 36
+     },
+     {
+      "unit": "fr3-tables-multiplication",
+      "lastDay": 60
+     },
+     {
+      "unit": "fr3-division",
+      "lastDay": 76
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-math-beginning",
+   "grade": "3",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "evaluations-maths-ce2",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "fr2-tables-addition",
+     "lesson": "1:fluency-within-20#tables-addition-2",
+     "n": 1,
+     "title": "Calcul mental : additions et soustractions jusqu'à 20",
+     "type": "G1-216",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:doubles-halves#tables-addition",
+       "n": 3,
+       "title": "Doubles et moitiés sans images",
+       "type": "G1-298"
+      },
+      {
+       "lesson": "1:fact-families#tables-addition-2",
+       "n": 4,
+       "title": "Familles d'opérations jusqu'à 20",
+       "type": "G1-220"
+      },
+      {
+       "lesson": "1:fluency-within-20#tables-addition-3",
+       "n": 2,
+       "title": "Soustraire en passant par la dizaine",
+       "type": "G1-556"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-nombres-jusqu-a-1000",
+     "lesson": "2:expanded-form-digit-value#nombres-jusqu-a-1000",
+     "n": 5,
+     "title": "Décomposer et recomposer les nombres",
+     "type": "G2-401",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:compare-order-3-digit",
+       "n": 7,
+       "title": "Comparer et ranger les nombres à trois chiffres",
+       "type": "G2-219"
+      },
+      {
+       "lesson": "2:read-build-3-digit",
+       "n": 3,
+       "title": "Centaines, dizaines, unités",
+       "type": "G2-222"
+      },
+      {
+       "lesson": "2:number-line-not-from-zero",
+       "n": 8,
+       "title": "La droite graduée qui ne commence pas à zéro",
+       "type": "G2-305"
+      },
+      {
+       "lesson": "2:round-to-ten",
+       "n": 9,
+       "title": "Encadrer entre deux dizaines, arrondir",
+       "type": "G2-346"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-additionner-soustraire-100",
+     "lesson": "2:hundreds-chart-moves",
+     "n": 1,
+     "title": "Les sauts dans le tableau des nombres",
+     "type": "G2-321",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:mental-math-to-100#additionner-soustraire-100",
+       "n": 3,
+       "title": "Additionner les dizaines et les unités",
+       "type": "G1-446"
+      },
+      {
+       "lesson": "2:column-method#additionner-soustraire-100",
+       "n": 5,
+       "title": "Additions et soustractions posées",
+       "type": "G2-256"
+      },
+      {
+       "lesson": "1:open-number-line#additionner-soustraire-100",
+       "n": 2,
+       "title": "Additionner et soustraire sur la droite vide",
+       "type": "G2-500"
+      },
+      {
+       "lesson": "2:subtract-with-blocks",
+       "n": 4,
+       "title": "Soustraire en cassant une dizaine",
+       "type": "G2-513"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-problemes-100",
+     "lesson": "2:two-step-word-problems",
+     "n": 1,
+     "title": "Problèmes jusqu'à 100 avec un schéma en barres",
+     "type": "G2-509",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:two-step-word-problems#problemes-100",
+       "n": 2,
+       "title": "Combien au début ?",
+       "type": "G2-510"
+      },
+      {
+       "lesson": "1:word-problems#problemes-100",
+       "n": 3,
+       "title": "Problèmes de comparaison : combien de plus, de moins ?",
+       "type": "G1-511"
+      },
+      {
+       "lesson": "2:two-step-word-problems#problemes-100-3",
+       "n": 5,
+       "title": "Problèmes en deux étapes",
+       "type": "G2-511"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-calcul-pose-1000",
+     "lesson": "2:column-method#calcul-pose-1000-2",
+     "n": 4,
+     "title": "Opérations posées : révision",
+     "type": "G2-259",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundred-more-less",
+       "n": 1,
+       "title": "100 de plus, 100 de moins",
+       "type": "G2-226"
+      },
+      {
+       "lesson": "3:column-regrouping",
+       "n": 2,
+       "title": "Additions posées à trois chiffres avec retenue",
+       "type": "G3-361"
+      },
+      {
+       "lesson": "2:column-method#calcul-pose-1000",
+       "n": 3,
+       "title": "Soustractions posées à trois chiffres avec retenue",
+       "type": "G2-502"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-figures-solides",
+     "lesson": "3:volume-cubes",
+     "n": 5,
+     "title": "Compter les cubes d'un assemblage",
+     "type": "G3-346",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:2d-attributes",
+       "n": 1,
+       "title": "Trier les figures selon leurs côtés",
+       "type": "G2-241"
+      },
+      {
+       "lesson": "3:right-angles",
+       "n": 2,
+       "title": "L'angle droit : vérifier avec l'équerre",
+       "type": "G3-341"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-multiplication",
+     "lesson": "2:skip-count-3-4",
+     "n": 6,
+     "title": "Compter de 3 en 3, de 4 en 4",
+     "type": "G2-207",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:times-tables",
+       "n": 7,
+       "title": "Les tables de 2, de 5 et de 10",
+       "type": "G3-364"
+      },
+      {
+       "lesson": "2:equal-groups-times#multiplication",
+       "n": 1,
+       "title": "Des groupes égaux à la multiplication",
+       "type": "G2-209"
+      },
+      {
+       "lesson": "2:arrays",
+       "n": 2,
+       "title": "Lignes et colonnes",
+       "type": "G2-212"
+      },
+      {
+       "lesson": "2:share-and-group#multiplication",
+       "n": 8,
+       "title": "Partager équitablement, faire des groupes",
+       "type": "G2-216"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-pair-impair-fractions",
+     "lesson": "2:fraction-of-a-set",
+     "n": 4,
+     "title": "La moitié, le tiers, le quart d'une collection",
+     "type": "G2-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:fraction-unit-build",
+       "n": 8,
+       "title": "Nommer et colorier une fraction",
+       "type": "G3-315"
+      },
+      {
+       "lesson": "3:compare-fractions",
+       "n": 9,
+       "title": "Comparer des fractions",
+       "type": "G3-319"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "fr2-longueurs-masses",
+     "lesson": "1:measure-length-units#longueurs-masses",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-heure-monnaie",
+     "lesson": "1:time-set-hands#heure-monnaie",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-donnees-quadrillages",
+     "lesson": "2:bar-graphs",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ]
+  }
+ ],
+ "rulings": {
+  "$comment": "Hand rulings of the French blueprint, applied by draft.js on every draft; each with its reason.",
+  "year-2-math-beginning": {
+   "drop": [
+    {
+     "unit": "fr1-nombres-jusqu-a-10",
+     "lesson": "1:add-within-10-models#nombres-jusqu-a-10",
+     "reason": "The numbers to 10 are the oldest and easiest content of CP; at the start of CE1 the place goes to solving problems, which the eight parts would otherwise leave out."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fr1-problemes",
+     "lesson": "1:word-problems#problemes-2",
+     "reason": "Solving one-step problems is a core skill on arrival in CE1; the unit is taught last in CP and the limit of eight parts had cut it."
+    }
+   ]
+  }
+ }
+}

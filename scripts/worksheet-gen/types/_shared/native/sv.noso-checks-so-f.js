@@ -53,7 +53,7 @@ module.exports = batch('so-f', true, {
     P('Vem är glad?', [EMO.glad, EMO.ledsen, EMO.arg]),
     P('Vem är arg?', [EMO.arg, EMO.glad, EMO.trott]),
     P('Vem är rädd?', [EMO.radd, EMO.glad, EMO.trott]),
-    P('Kim har tappat sitt gosedjur och gråter. Hur känner sig Kim?', [EMO.ledsen, EMO.glad, EMO.trott]),
+    P('Kim har tappat sitt gosedjur och gråter. Hur känner sig Kim?', [EMO.ledsen, EMO.glad, EMO.arg]),
     P('Ali får en present och skrattar. Hur känner sig Ali?', [EMO.glad, EMO.radd, EMO.arg]),
     P('Mia gäspar och vill gå och lägga sig. Hur känner sig Mia?', [EMO.trott, EMO.arg, EMO.glad]),
     Y('En kompis är ledsen. Du kan sätta dig bredvid och fråga vad som har hänt.', true),

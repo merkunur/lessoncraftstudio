@@ -6208,6 +6208,10 @@
   "parse": "au:o c:k un:un",
   "stage": 12
  },
+ "aucune": {
+  "parse": "au:o c:k u:u n:n e:_",
+  "stage": 12
+ },
  "aura": {
   "parse": "au:o r:r a:a",
   "stage": 12
@@ -6287,6 +6291,10 @@
  "blop": {
   "parse": "b:b l:l o:o p:_",
   "stage": 6
+ },
+ "bœuf": {
+  "parse": "b:b œu:eu f:f",
+  "stage": 9
  },
  "bols": {
   "parse": "b:b o:o l:l s:_",
@@ -6528,6 +6536,10 @@
   "parse": "c:k r:r o:o c:_",
   "stage": 7
  },
+ "croit": {
+  "parse": "c:k r:r oi:oi t:_",
+  "stage": 9
+ },
  "croquait": {
   "parse": "c:k r:r o:o qu:k ai:è t:_",
   "stage": 13
@@ -6595,6 +6607,10 @@
  "devenait": {
   "parse": "d:d e:e v:v e:e n:n ai:è t:_",
   "stage": 13
+ },
+ "devenu": {
+  "parse": "d:d e:e v:v e:e n:n u:u",
+  "stage": 5
  },
  "devenus": {
   "parse": "d:d e:e v:v e:e n:n u:u s:_",
@@ -6664,6 +6680,10 @@
   "parse": "é:é c:k r:r i:i t:_ s:_",
   "stage": 7
  },
+ "effacé": {
+  "parse": "e:è ff:f a:a c:s é:é",
+  "stage": 14
+ },
  "eh": {
   "parse": "e:è h:_",
   "stage": 13
@@ -6715,6 +6735,10 @@
  "épervier": {
   "parse": "é:é p:p e:è r:r v:v i:i er:é",
   "stage": 15
+ },
+ "esclave": {
+  "parse": "e:è s:s c:k l:l a:a v:v e:_",
+  "stage": 8
  },
  "esclaves": {
   "parse": "e:è s:s c:k l:l a:a v:v e:_ s:_",
@@ -6875,6 +6899,10 @@
  "gardé": {
   "parse": "g:g a:a r:r d:d é:é",
   "stage": 7
+ },
+ "gauchère": {
+  "parse": "g:g au:o ch:ch è:è r:r e:_",
+  "stage": 12
  },
  "géante": {
   "parse": "g:j é:é an:an t:t e:_",
@@ -7043,6 +7071,10 @@
  "leurs": {
   "parse": "l:l eu:eu r:r s:_",
   "stage": 9
+ },
+ "libre": {
+  "parse": "l:l i:i b:b r:r e:_",
+  "stage": 6
  },
  "libres": {
   "parse": "l:l i:i b:b r:r e:_ s:_",
@@ -7328,6 +7360,10 @@
   "parse": "ph:f a:a r:r e:_ s:_",
   "stage": 17
  },
+ "photos": {
+  "parse": "ph:f o:o t:t o:o s:_",
+  "stage": 17
+ },
  "pièce": {
   "parse": "p:p i:i è:è c:s e:_",
   "stage": 14
@@ -7387,6 +7423,10 @@
  "portaient": {
   "parse": "p:p o:o r:r t:t ai:è ent:_",
   "stage": 16
+ },
+ "portait": {
+  "parse": "p:p o:o r:r t:t ai:è t:_",
+  "stage": 13
  },
  "posait": {
   "parse": "p:p o:o s:z ai:è t:_",
@@ -7656,6 +7696,10 @@
   "parse": "s:s e:è r:r v:v ai:è ent:_",
   "stage": 16
  },
+ "seulement": {
+  "parse": "s:s eu:eu l:l e:e m:m en:an t:_",
+  "stage": 12
+ },
  "seules": {
   "parse": "s:s eu:eu l:l e:_ s:_",
   "stage": 9
@@ -7840,6 +7884,10 @@
   "parse": "u:u n:n i:i s:_",
   "stage": 5
  },
+ "vas": {
+  "parse": "v:v a:a s:_",
+  "stage": 5
+ },
  "veillaient": {
   "parse": "v:v e:è ill:y ai:è ent:_",
   "stage": 16
@@ -7847,6 +7895,14 @@
  "veiller": {
   "parse": "v:v e:è ill:y er:é",
   "stage": 16
+ },
+ "venait": {
+  "parse": "v:v e:e n:n ai:è t:_",
+  "stage": 13
+ },
+ "venir": {
+  "parse": "v:v e:e n:n i:i r:r",
+  "stage": 4
  },
  "vérifie": {
   "parse": "v:v é:é r:r i:i f:f i:i e:_",

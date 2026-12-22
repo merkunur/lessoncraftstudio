@@ -182,7 +182,7 @@ M.affisch = (lv, rng, ctx) => tries(() => {
 
 /* ================================================================ K-935 Smyga, skutta, kliva */
 M.rorelse = (lv, rng, ctx) => tries(() => {
-  const V = B.VERBS.filter((v) => v.lv.includes(lv)), used = new Set(), say = [], key = [], safe = { label: 'Plats och säkerhet', text: 'Gör plats på golvet eller gå ut på gården. Alla rör sig åt samma håll och håller en armlängds avstånd. Barn som sitter kan visa med armar och händer.', small: true };
+  const V = B.VERBS.filter((v) => v.lv.includes(lv)), used = new Set(), say = [], key = [], safe = { label: 'Plats och säkerhet', text: 'Gör plats på golvet eller gå ut på gården. Alla rör sig åt samma håll och håller en armlängds avstånd. Den som använder rullstol eller hellre sitter visar med armar och händer.', small: true };
   const mv = (a) => ({ w: a, pic: B.MOVERS[a] });
   if (lv < 3) {
     const n = lv === 1 ? 4 : 5, k = lv === 1 ? 2 : 3, vs = deal(V, n, ctx, 'ror' + lv), pos = spots(n, k, ctx, 'ror' + lv); vs.forEach((v) => used.add(B.MOVERS[v.who]));
@@ -403,7 +403,7 @@ M.halv = (lv, rng, ctx) => {
 
 /* ================================================================ K-088 Rör dig och räkna */
 M.tarning = (lv, rng, ctx) => {
-  const v = Math.floor(rng.next() * 8), IN = ['hoppa', 'klappa', 'stampa', 'strack', 'kna', 'boj'], YEAR = [['hösten', 'lov', 'kasta'], ['vintern', 'sno', 'spar'], ['våren', 'pol', 'gren'], ['sommaren', 'spring', 'groda']], safeIn = 'Gör plats runt varje barn. Barn som sitter kan klappa eller stampa med händerna mot benen.', safeOut = (ids) => ['Se efter att det inte ligger stenar eller annat vasst på marken.', ids.includes('lov') ? 'Titta först att ingen igelkott har krupit in i lövhögen.' : '', ids.includes('sno') ? 'Snöbollar kastar vi bara mot trädstammen, aldrig mot någon.' : ''].filter(Boolean).join(' ');
+  const v = Math.floor(rng.next() * 8), IN = ['hoppa', 'klappa', 'stampa', 'strack', 'kna', 'boj'], YEAR = [['hösten', 'lov', 'kasta'], ['vintern', 'sno', 'spar'], ['våren', 'pol', 'gren'], ['sommaren', 'spring', 'groda']], safeIn = 'Gör plats runt varje barn. Den som använder rullstol eller hellre sitter klappar eller trummar med händerna mot benen.', safeOut = (ids) => ['Se efter att det inte ligger stenar eller annat vasst på marken.', ids.includes('lov') ? 'Titta först att ingen igelkott har krupit in i lövhögen.' : '', ids.includes('sno') ? 'Snöbollar kastar vi bara mot trädstammen, aldrig mot någon.' : ''].filter(Boolean).join(' ');
   const boxes = (n) => Array.from({ length: n }, () => '<span class="vk-box" data-dk-box data-svk-step="1" style="width:44px;height:44px"></span>').join('');
   if (lv < 3) {
     const pr = pairRng(ctx, 'tarn2'), flip = YEAR.map(() => (pr.next() < 0.5 ? 1 : 0)), turn = pairOf(ctx).p + 2 * pairOf(ctx).half, year = YEAR.map((y, i) => [y[1 + ((flip[i] + pairOf(ctx).half) % 2)], y[0]]).map((y, i, a) => a[(i + turn) % 4]), ids = lv === 1 ? deal(IN, 3, ctx, 'tarn1') : year.map((y) => y[0]), n = ids.length, rowH = Math.floor((690 - (n - 1) * 12) / n), pwid = lv === 1 ? 218 : 200;

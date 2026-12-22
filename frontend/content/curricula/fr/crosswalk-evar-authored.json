@@ -1055,6 +1055,37 @@
     }
    ],
    "why": "The child says how somebody feels on hearing certain words, chooses the kind way to say something and names an adult to talk to."
+  },
+  "3:human-rights-why": {
+   "rows": [
+    {
+     "id": "EV.CE2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads why the countries of the world wrote down the human rights in 1948, matches rights to everyday examples and writes what happens to someone without one."
+  },
+  "3:freedom-of-opinion": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells an opinion from an insult or a threat, also online, rewrites a mean sentence so that only the opinion is left, and gives an opinion with a reason."
+  },
+  "3:emergency-at-the-water": {
+   "rows": [
+    {
+     "id": "EV.CE2.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child orders how to help somebody in the water without going in: call, lie down, reach out something long and hold on, and writes what to say to the emergency number."
   }
  }
 }

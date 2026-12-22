@@ -781,6 +781,59 @@
     }
    ],
    "why": "The child tests ideas about what girls and boys can do, gives fair answers and rewrites sentences so that they hold for everyone."
+  },
+  "2:golden-rule": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE1.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads the same rule from three religions and from people without religion, finds what is alike and uses it in situations of the school day."
+  },
+  "2:when-someone-has-died": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a calm text about a grandfather who has died, talks about the many ways grief can feel and about how to remember someone, and writes what one can say to a friend."
+  },
+  "3:taxes-pay-together": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "EMC.CE2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what is paid with taxes and what one buys oneself, reads how a town shares 100 crowns, and shares a sum between four common needs with a reason."
+  },
+  "2:water-skills": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads and orders the steps of getting used to water, names front and back position and sorts what is safe and unsafe at the pool."
+  },
+  "2:how-did-it-feel": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses words for how dancing, ball games, balancing, swimming and a walk in the forest felt, tells a friend and listens to the friend’s answer."
   }
  }
 }

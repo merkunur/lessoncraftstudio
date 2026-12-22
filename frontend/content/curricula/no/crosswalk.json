@@ -8691,6 +8691,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:organs-in-my-body": {
+   "none": "no goal of this curriculum for these grades names the brain, the heart, the lungs or the other inner organs",
+   "by": "authored"
+  },
   "2:schoolyard-survey": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8787,6 +8791,31 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:forest-berries": {
+   "rows": [
+    {
+     "id": "KM13810",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13827",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:animal-signs-in-the-forest": {
+   "rows": [
+    {
+     "id": "KM13810",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:small-animals-in-the-grass": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8795,16 +8824,66 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:moving-picture-card": {
+   "rows": [
+    {
+     "id": "KM13820",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM13821",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:stable-tower": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:joining-materials": {
+   "rows": [
+    {
+     "id": "KM13524",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "2:food-chains": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:what-rots": {
+   "rows": [
+    {
+     "id": "KM13807",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13815",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:build-to-plan": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:dance-program": {
+   "rows": [
+    {
+     "id": "KM13239",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:evaporation-diary": {
@@ -8886,6 +8965,21 @@
    ],
    "by": "authored"
   },
+  "2:polar-night-midnight-sun": {
+   "rows": [
+    {
+     "id": "KM13811",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13812",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:water-on-earth": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8948,6 +9042,21 @@
   },
   "3:measure-pulse": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:lungs-and-breathing": {
+   "rows": [
+    {
+     "id": "KM13817",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM13832",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:way-of-the-food": {
@@ -9022,6 +9131,10 @@
    ],
    "by": "authored"
   },
+  "3:linnaeus": {
+   "none": "the Swedish botanist Linnaeus and his way of naming plants: no goal of this curriculum for these grades asks for it",
+   "by": "authored"
+  },
   "3:identify-meadow-plants": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9090,6 +9203,26 @@
   },
   "3:forest-food-web": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:five-large-predators": {
+   "rows": [
+    {
+     "id": "KM13825",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:species-that-came-back": {
+   "rows": [
+    {
+     "id": "KM13825",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:balanced-forces": {
@@ -9168,6 +9301,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:improve-the-school-bag": {
+   "rows": [
+    {
+     "id": "KM13821",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM13525",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:input-processing-output": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9198,6 +9346,36 @@
   },
   "3:combine-materials": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:mixing-substances": {
+   "rows": [
+    {
+     "id": "KM13822",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM13816",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:separate-a-mixture": {
+   "rows": [
+    {
+     "id": "KM13822",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM13809",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "3:energy-all-around": {
@@ -10614,6 +10792,16 @@
    ],
    "by": "authored"
   },
+  "2:my-mental-map": {
+   "rows": [
+    {
+     "id": "KM14718",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:map-key-route": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10661,6 +10849,31 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:nordic-neighbours": {
+   "rows": [
+    {
+     "id": "KM14718",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14168",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:landscapes-and-animals": {
+   "rows": [
+    {
+     "id": "KM14718",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:bible-stories-order": {
    "rows": [
     {
@@ -10671,6 +10884,22 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "2:abraham-three-religions": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14596",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "2:moses-and-pesach": {
    "rows": [
@@ -10809,8 +11038,28 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:school-hundred-years-ago": {
+   "rows": [
+    {
+     "id": "KM14720",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:equal-worth": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:five-national-minorities": {
+   "rows": [
+    {
+     "id": "KM14668",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "2:cost-to-make": {
@@ -10898,6 +11147,37 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "2:golden-rule": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14595",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "2:when-someone-has-died": {
+   "rows": [
+    {
+     "id": "KM14727",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14592",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:local-church-long-ago": {
    "rows": [
     {
@@ -10928,6 +11208,10 @@
   },
   "2:ice-age-traces": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:land-that-rises": {
+   "none": "no goal of this curriculum for these grades names the ice age or the rising of the land",
    "by": "authored"
   },
   "3:continents-oceans": {
@@ -10974,6 +11258,16 @@
   },
   "3:where-people-live-sweden": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:landscape-types-of-sweden": {
+   "rows": [
+    {
+     "id": "KM14672",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:why-people-move": {
@@ -11181,8 +11475,28 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:riksdag-government-king": {
+   "rows": [
+    {
+     "id": "KM14677",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:taxes-services": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:taxes-pay-together": {
+   "rows": [
+    {
+     "id": "KM14678",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:primary-secondary": {
@@ -11212,6 +11526,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:megalith-graves": {
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:timeline-thousands-of-years": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11230,6 +11554,51 @@
   },
   "3:norse-and-greek-gods": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:creation-myths-norse-greek": {
+   "rows": [
+    {
+     "id": "KM14158",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14153",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:thor-gets-his-hammer-back": {
+   "rows": [
+    {
+     "id": "KM14158",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14153",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:greek-myth-icarus": {
+   "rows": [
+    {
+     "id": "KM14158",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14153",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:sami-stories-and-beliefs": {
@@ -11297,6 +11666,36 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "3:human-rights-why": {
+   "rows": [
+    {
+     "id": "KM14670",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:freedom-of-opinion": {
+   "rows": [
+    {
+     "id": "KM14160",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14162",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14675",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:festivals-religions": {
    "rows": [
     {
@@ -11312,6 +11711,42 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "3:good-samaritan": {
+   "rows": [
+    {
+     "id": "KM14158",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14153",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14597",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14591",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:muhammad-and-the-quran": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "3:cultural-celebrations": {
    "rows": [
@@ -11359,6 +11794,21 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "3:dilemma-cards": {
+   "rows": [
+    {
+     "id": "KM14162",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14591",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:grain-to-bread": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11373,6 +11823,16 @@
   },
   "3:washboard-to-machine": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:emigration-to-america": {
+   "rows": [
+    {
+     "id": "KM14673",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "K:road-safety": {
@@ -12136,6 +12596,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:water-skills": {
+   "none": "physical education is not among the subjects registered for this curriculum",
+   "by": "authored"
+  },
   "2:remove-accident-sources": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12147,6 +12611,16 @@
      "rel": "teaches",
      "grade": "1-2"
     },
+    {
+     "id": "KM13832",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:why-we-sleep": {
+   "rows": [
     {
      "id": "KM13832",
      "rel": "prepares",
@@ -12189,6 +12663,31 @@
   },
   "2:my-free-time-week": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:playground-games": {
+   "rows": [
+    {
+     "id": "KM13239",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:how-did-it-feel": {
+   "rows": [
+    {
+     "id": "KM14727",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14592",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "2:who-helps-me-choose": {
@@ -12368,6 +12867,20 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:orienteering-schoolyard": {
+   "rows": [
+    {
+     "id": "KM14718",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:plan-an-outing": {
+   "none": "physical education is not among the subjects registered for this curriculum",
+   "by": "authored"
+  },
   "3:what-sways-my-choices": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12390,6 +12903,10 @@
   },
   "3:who-can-help": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:emergency-at-the-water": {
+   "none": "physical education is not among the subjects registered for this curriculum",
    "by": "authored"
   },
   "3:say-no-walk-away": {

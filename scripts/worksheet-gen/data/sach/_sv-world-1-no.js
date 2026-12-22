@@ -9,7 +9,7 @@ const it = (f, text) => ({ f, text });
 
 module.exports = {
   TRAD: {
-    namn: [{ id: 'gran', w: 'gran', best: 'granen', tree: P('tree/spruce'), kvist: A('fichtenzweig'), kotte: A('grankotte'), kv: 'korta barr runt hela kvisten', ko: 'en lång kotte' }, { id: 'tall', w: 'tall', best: 'tallen', tree: A('tall'), kvist: A('tallkvist'), kotte: O('tallkotte'), kv: 'långa barr, två och två', ko: 'en liten rund kotte' }, { id: 'en', w: 'en', best: 'enen', tree: A('en'), kvist: O('enkvist'), kotte: O('enbar'), kv: 'vassa barr och blå bär', ko: 'blå enbär' }],
+    namn: [{ id: 'gran', w: 'gran', best: 'granen', tree: P('tree/spruce'), kvist: A('fichtenzweig'), kotte: A('grankotte'), kv: 'korta barr, ett och ett', ko: 'en lång kotte' }, { id: 'tall', w: 'tall', best: 'tallen', tree: A('tall'), kvist: A('tallkvist'), kotte: O('tallkotte'), kv: 'långa barr, två och två', ko: 'en liten rund kotte' }, { id: 'en', w: 'en', best: 'enen', tree: A('en'), kvist: O('enkvist'), kotte: O('enbar'), kv: 'vassa barr och blå bär', ko: 'blå enbär' }],
     gran: ['Barren är korta och sitter ett och ett runt hela kvisten.', 'Kottarna är långa och hänger nedåt.', 'Många tar in det här trädet till jul.', 'Det är ett högt träd med grenar nästan ända ner till marken.'],
     tall: ['Barren är långa och sitter två och två.', 'Kottarna är små och runda.', 'Barken är orange högt upp på stammen.', 'Stammen är ofta kal långt upp.'],
     en: ['Barren sitter tre och tre.', 'Den har blå bär.', 'Den kan se ut som en låg buske.', 'Bären är gröna först och blå senare.'],
@@ -78,7 +78,7 @@ module.exports = {
   SA: {
     steg: [it(O('sa1'), 'Gör ett hål.'), it(O('sa2'), 'Lägg i frön.'), it(O('sa3'), 'Täck med jord.'), it(O('sa4'), 'Vattna.'), it(O('sa5'), 'Skörda.')],
     redskap: [{ l: it(P('around the house/watering_can'), 'vattenkanna'), r: it(null, 'Den ger växterna vatten.') }, { l: it(P('around the house/rake'), 'kratta'), r: it(null, 'Den gör jorden jämn.') }, { l: it(O('spadelang'), 'spade'), r: it(null, 'Den gräver djupt i jorden.') }, { l: it(O('planteringsspade'), 'planteringsspade'), r: it(null, 'Den gör små hål i en kruka.') }],
-    fraga: [{ q: 'Vilket frö är krokigt?', a: 'ringblommans', w: ['rädisans'] }, { q: 'Vilken del av rädisan äter vi oftast?', a: 'den röda roten', w: ['blomman'] }, { q: 'Vad händer om jorden blir helt torr?', a: 'Växterna vissnar.', w: ['Växterna växer fortare.'] }, { q: 'När kan man så ute?', a: 'när snön är borta', w: ['när det är snö på jorden'] }, { q: 'Vad behöver fröet för att gro?', a: 'vatten och värme', w: ['torr jord och kyla'] }, { q: 'Var ska krukan stå när växten är liten?', a: 'där det är ljust', w: ['i ett mörkt skåp'] }],
+    fraga: [{ q: 'Vilket frö är krokigt?', a: 'ringblommans', w: ['rädisans'] }, { q: 'Vilken del av rädisan äter vi oftast?', a: 'den röda knölen', w: ['blomman'] }, { q: 'Vad händer om jorden blir helt torr?', a: 'Växterna vissnar.', w: ['Växterna växer fortare.'] }, { q: 'När kan man så ute?', a: 'när snön är borta', w: ['när det är snö på jorden'] }, { q: 'Vad behöver fröet för att gro?', a: 'vatten och värme', w: ['torr jord och kyla'] }, { q: 'Var ska krukan stå när växten är liten?', a: 'där det är ljust', w: ['i ett mörkt skåp'] }],
   },
   FASTING: {
     steg: [{ f: O('byxstrumpa'), text: 'Stoppa byxorna i strumporna.' }, { f: P('camping/forest'), text: 'Lek i skogen.' }, { f: O('fasting'), text: 'Leta efter fästingar på kroppen med en vuxen.' }, { f: O('pincett'), text: 'Hittar ni en? En vuxen tar bort den.' }],

@@ -92,6 +92,7 @@ const REASON = {
   SYMOWN: 'the goal of this curriculum on national symbols names those of its own country, not the Swedish ones',
   MAP: 'a first map of Sweden: no goal of this curriculum for these grades asks for a map of another country',
   SAMI: 'the Sami national day: no goal of the documents registered here names national minorities or their festivals',
+  SAMIOWN: 'the Sami national day: the goal of this curriculum on a minority names the one of its own region',
   SIN: 'a point of Swedish grammar: sin, sitt, sina beside hans, hennes, deras',
   DEM: 'a point of Swedish grammar and spelling: de and dem, which sound alike in speech',
   KMK: 'the KMK Bildungsstandards cover German and mathematics only',
@@ -695,7 +696,7 @@ hinge-lock-zipper: - TECH
 deposit-return: - RECYCLE
 our-place-long-ago: - EARLY
 things-for-everyone: - OWNFILE
-sami-national-day: - SAMI
+sami-national-day: - SAMIOWN
 sweden-first-map: p SU.3.5.1.1
 places-that-matter: p SU.1-2.5.2
 home-hundred-years-ago: p SU.1-2.5.1.5
@@ -1178,9 +1179,20 @@ words-affect-others: t P-SE 7; p P-SE 6`,
 };
 
 const REL = { t: 'teaches', p: 'prepares', e: 'extends' };
+const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
+
+const nodesOf = new Map();
+const nodes = (reg) => { if (!nodesOf.has(reg)) nodesOf.set(reg, new Map(read(path.join(DIR, reg, 'framework.json')).nodes.map((n) => [n.id, n]))); return nodesOf.get(reg); };
+
+/**
+ * The machinery, shared by every round (crosswalk-new-2.js …): a round is { REVIEW, WHY, REASON, SCHOOL, EXTRA }.
+ * `--only=sv,fr` limits a run to those registries, for a registry that is written before the others.
+ */
+function round({ REVIEW, WHY, REASON, SCHOOL, EXTRA }) {
+const only = (process.argv.find((a) => a.startsWith('--only=')) || '').slice(7).split(',').filter(Boolean);
+const takes = (reg) => !only.length || only.includes(reg);
 const problems = [];
 const BY_SLUG = new Map(Object.keys(WHY).map((id) => [id.slice(id.indexOf(':') + 1), id]));
-const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 
 function parse(block, where, nodes) {
   const out = new Map();
@@ -1209,30 +1221,29 @@ function parse(block, where, nodes) {
   return out;
 }
 
-const nodesOf = new Map();
-const nodes = (reg) => { if (!nodesOf.has(reg)) nodesOf.set(reg, new Map(read(path.join(DIR, reg, 'framework.json')).nodes.map((n) => [n.id, n]))); return nodesOf.get(reg); };
-
 /** file → Map(point → entry), in the shape the file uses */
 function wanted() {
   const files = new Map();
   for (const [reg, block] of Object.entries(SCHOOL)) {
+    if (!takes(reg)) continue;
     const m = parse(block, reg, nodes(reg));
     for (const id of Object.keys(WHY)) if (!m.has(id)) problems.push(reg + ': ' + id + ' has neither a row nor a reason');
     for (const [id, e] of m) m.set(id, e.none ? { none: e.none, review: REVIEW } : { rows: e.rows, why: WHY[id], review: REVIEW });
     files.set(reg + '/crosswalk-authored.json', m);
   }
   for (const [f, block] of Object.entries(EXTRA)) {
+    if (!takes(f.split('/')[0])) continue;
     const m = parse(block, f, nodes(f.split('/')[0]));
     for (const [id, e] of m) m.set(id, e.none ? { none: e.none, review: REVIEW } : f.endsWith('overrides.json') ? { rows: e.rows, why: WHY[id], review: REVIEW } : { rows: e.rows, why: WHY[id] });
     files.set(f, m);
   }
   // the reason "mapped in a file of its own" is true only when a row stands there, and the other way round
-  for (const reg of Object.keys(SCHOOL)) for (const [id, e] of files.get(reg + '/crosswalk-authored.json')) {
+  for (const reg of Object.keys(SCHOOL).filter(takes)) for (const [id, e] of files.get(reg + '/crosswalk-authored.json')) {
     const own = Object.keys(EXTRA).some((f) => f.startsWith(reg + '/') && files.get(f).has(id));
     if (e.none === REASON.OWNFILE && !own) problems.push(reg + ': ' + id + ' says its goals stand in a file of its own, but none does');
     if (own && e.none && ![REASON.OWNFILE, REASON.KMK].includes(e.none)) problems.push(reg + ': ' + id + ' has a row in a file of its own and another reason here');
   }
-  for (const id of Object.keys(WHY)) if (!files.get('en/crosswalk-overrides.json').has(id)) problems.push('en: ' + id + ' has neither a row nor a reason');
+  if (takes('en')) for (const id of Object.keys(WHY)) if (!files.get('en/crosswalk-overrides.json').has(id)) problems.push('en: ' + id + ' has neither a row nor a reason');
   return files;
 }
 
@@ -1275,5 +1286,9 @@ function main() {
   for (const [f, out] of writes) fs.writeFileSync(f, out);
   console.log(added + ' entries added, ' + corrected + ' corrected, in ' + writes.length + ' files');
 }
-module.exports = { wanted, WHY, problems, nodes };
-if (require.main === module) main();
+return { wanted, main, WHY, problems, nodes };
+}
+
+const NEW_1 = round({ REVIEW, WHY, REASON, SCHOOL, EXTRA });
+module.exports = { ...NEW_1, round, REASON };
+if (require.main === module) NEW_1.main();

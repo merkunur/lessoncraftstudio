@@ -10961,6 +10961,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:organs-in-my-body": {
+   "rows": [
+    {
+     "id": "SU.1-2.2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.4.2.2",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:schoolyard-survey": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11112,6 +11127,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:forest-berries": {
+   "rows": [
+    {
+     "id": "SU.4.3.1.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:animal-signs-in-the-forest": {
+   "rows": [
+    {
+     "id": "SU.4.3.1.2",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:small-animals-in-the-grass": {
    "rows": [
     {
@@ -11126,16 +11161,43 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:moving-picture-card": {
+   "none": "no goal of this curriculum for these grades names simple mechanisms",
+   "by": "authored"
+  },
   "2:stable-tower": {
    "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
+  "2:joining-materials": {
+   "none": "no goal of this curriculum for these grades names the joining of materials",
    "by": "authored"
   },
   "2:food-chains": {
    "none": "the year design names no line of this Land for the lesson",
    "by": "authored"
   },
+  "2:what-rots": {
+   "rows": [
+    {
+     "id": "SU.4.3.2",
+     "rel": "prepares",
+     "grade": "4"
+    },
+    {
+     "id": "SU.4.3.2.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:build-to-plan": {
    "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
+  "2:dance-program": {
+   "none": "no goal of the documents registered here for these grades names programming or dance",
    "by": "authored"
   },
   "2:evaporation-diary": {
@@ -11194,6 +11256,21 @@
     },
     {
      "id": "SU.1-2.4.1.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:polar-night-midnight-sun": {
+   "rows": [
+    {
+     "id": "MA.1-2.4.2.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "MA.1-2.4.2.2",
      "rel": "teaches",
      "grade": "1-2"
     }
@@ -11307,6 +11384,21 @@
   },
   "3:measure-pulse": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:lungs-and-breathing": {
+   "rows": [
+    {
+     "id": "SU.4.2.2",
+     "rel": "prepares",
+     "grade": "4"
+    },
+    {
+     "id": "SU.4.2.2.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
    "by": "authored"
   },
   "3:way-of-the-food": {
@@ -11430,6 +11522,10 @@
    ],
    "by": "authored"
   },
+  "3:linnaeus": {
+   "none": "the Swedish botanist Linnaeus and his way of naming plants: no goal of this curriculum for these grades asks for it",
+   "by": "authored"
+  },
   "3:identify-meadow-plants": {
    "rows": [
     {
@@ -11544,6 +11640,20 @@
    "none": "the year design names no line of this Land for the lesson",
    "by": "authored"
   },
+  "3:five-large-predators": {
+   "none": "the five large predators of Sweden: no goal of this curriculum for these grades asks for the animals of another country",
+   "by": "authored"
+  },
+  "3:species-that-came-back": {
+   "rows": [
+    {
+     "id": "SU.4.3.4",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:balanced-forces": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11637,6 +11747,10 @@
    "none": "the Saxon Sachunterricht plan has no Klasse-3/4 line on how a technical device works (technology is taught in Werken)",
    "by": "authored"
   },
+  "3:improve-the-school-bag": {
+   "none": "no goal of this curriculum for these grades asks for the improvement of an everyday object",
+   "by": "authored"
+  },
   "3:input-processing-output": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11678,6 +11792,36 @@
   },
   "3:combine-materials": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:mixing-substances": {
+   "rows": [
+    {
+     "id": "SU.3.6.1.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "SU.1-2.4.5.2",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:separate-a-mixture": {
+   "rows": [
+    {
+     "id": "SU.3.4.2.2",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "SU.1-2.4.5.2",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "3:energy-all-around": {
@@ -12210,7 +12354,7 @@
    "by": "authored"
   },
   "K:sami-national-day": {
-   "none": "the Sami national day: no goal of the documents registered here names national minorities or their festivals",
+   "none": "the Sami national day: the goal of this curriculum on a minority names the one of its own region",
    "by": "authored"
   },
   "K:goods-and-services": {
@@ -12654,6 +12798,16 @@
    ],
    "by": "authored"
   },
+  "2:my-mental-map": {
+   "rows": [
+    {
+     "id": "SU.3.5.1.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:map-key-route": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12690,8 +12844,20 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:nordic-neighbours": {
+   "none": "the Nordic countries: no goal of this curriculum for these grades asks for the countries of another part of the world",
+   "by": "authored"
+  },
+  "2:landscapes-and-animals": {
+   "none": "the old landscapes of Sweden and their animals: no goal of this curriculum for these grades asks for the regions of another country",
+   "by": "authored"
+  },
   "2:bible-stories-order": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:abraham-three-religions": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
   },
   "2:moses-and-pesach": {
@@ -12833,8 +12999,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:school-hundred-years-ago": {
+   "rows": [
+    {
+     "id": "SU.4.1.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:equal-worth": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:five-national-minorities": {
+   "none": "the national minorities of Sweden: the goal of this curriculum on a minority names the one of its own region",
    "by": "authored"
   },
   "2:cost-to-make": {
@@ -12916,6 +13096,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:golden-rule": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "2:when-someone-has-died": {
+   "none": "no goal of the documents registered here for these grades names death or grief",
+   "by": "authored"
+  },
   "2:local-church-long-ago": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12934,6 +13122,10 @@
   },
   "2:ice-age-traces": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:land-that-rises": {
+   "none": "no goal of this curriculum for these grades names the ice age or the rising of the land",
    "by": "authored"
   },
   "3:continents-oceans": {
@@ -13024,6 +13216,10 @@
   },
   "3:where-people-live-sweden": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:landscape-types-of-sweden": {
+   "none": "the landscape types of Sweden: the goals of this curriculum on landscapes ask for those of its own region",
    "by": "authored"
   },
   "3:why-people-move": {
@@ -13252,8 +13448,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:riksdag-government-king": {
+   "none": "the Swedish parliament, government and king: the goals of this curriculum on government ask for that of its own country",
+   "by": "authored"
+  },
   "3:taxes-services": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:taxes-pay-together": {
+   "none": "no goal of this curriculum for these grades names taxes or who pays for common services",
    "by": "authored"
   },
   "3:primary-secondary": {
@@ -13276,6 +13480,10 @@
    "none": "the year design names no line of this Land for the lesson",
    "by": "authored"
   },
+  "3:megalith-graves": {
+   "none": "no goal of this curriculum for these grades names the Stone Age or its graves",
+   "by": "authored"
+  },
   "3:timeline-thousands-of-years": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13294,6 +13502,36 @@
   },
   "3:norse-and-greek-gods": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:creation-myths-norse-greek": {
+   "rows": [
+    {
+     "id": "DE.3.4.3.3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:thor-gets-his-hammer-back": {
+   "rows": [
+    {
+     "id": "DE.3.4.3.3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:greek-myth-icarus": {
+   "rows": [
+    {
+     "id": "DE.3.4.3.3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:sami-stories-and-beliefs": {
@@ -13352,6 +13590,20 @@
    "none": "the year design names no line of this Land for the lesson",
    "by": "authored"
   },
+  "3:human-rights-why": {
+   "none": "no goal of the documents registered here for these grades names human rights",
+   "by": "authored"
+  },
+  "3:freedom-of-opinion": {
+   "rows": [
+    {
+     "id": "DE.3.1.3.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:festivals-religions": {
    "rows": [
     {
@@ -13365,6 +13617,20 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:good-samaritan": {
+   "rows": [
+    {
+     "id": "DE.3.4.3.3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:muhammad-and-the-quran": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
   },
   "3:cultural-celebrations": {
@@ -13385,6 +13651,16 @@
   },
   "3:see-a-question-differently": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:dilemma-cards": {
+   "rows": [
+    {
+     "id": "DE.3.1.3.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:grain-to-bread": {
@@ -13418,6 +13694,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:emigration-to-america": {
+   "none": "no goal of this curriculum for these grades names emigration",
    "by": "authored"
   },
   "K:road-safety": {
@@ -14204,6 +14484,16 @@
    "none": "the year design names no line of this Land for the lesson",
    "by": "authored"
   },
+  "2:water-skills": {
+   "rows": [
+    {
+     "id": "SU.1-2.2.5.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:remove-accident-sources": {
    "rows": [
     {
@@ -14235,6 +14525,16 @@
      "id": "SU.3.2.2.1",
      "rel": "teaches",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:why-we-sleep": {
+   "rows": [
+    {
+     "id": "SU.1-2.2.1",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -14273,6 +14573,14 @@
   },
   "2:my-free-time-week": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:playground-games": {
+   "none": "physical education is not among the subjects registered for this curriculum",
+   "by": "authored"
+  },
+  "2:how-did-it-feel": {
+   "none": "physical education is not among the subjects registered for this curriculum",
    "by": "authored"
   },
   "2:who-helps-me-choose": {
@@ -14511,6 +14819,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:orienteering-schoolyard": {
+   "rows": [
+    {
+     "id": "SU.3.5.1.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:plan-an-outing": {
+   "rows": [
+    {
+     "id": "SU.1-2.2.1.1",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "3:what-sways-my-choices": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14545,6 +14873,21 @@
   },
   "3:who-can-help": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:emergency-at-the-water": {
+   "rows": [
+    {
+     "id": "SU.1-2.2.5",
+     "rel": "extends",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.1-2.2.5.1",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "3:say-no-walk-away": {

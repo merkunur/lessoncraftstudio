@@ -1,0 +1,4930 @@
+{
+ "units": [
+  {
+   "id": "svp-valkommen",
+   "slug": "valkommen-forskola",
+   "title": "Välkommen till förskolan",
+   "grade": "P",
+   "subject": "theme",
+   "month": "August",
+   "metaTitle": "Inskolning i förskolan: tema Välkommen",
+   "metaDescription": "{L} lekar och aktiviteter för inskolningen: barnen hittar sin krok, räknar vilka som är här, lär sig dagens gång och var leksakerna bor.",
+   "weeks": 2,
+   "why": "Inskolningen: trygghet först. Sidorna visar rummet, dagen och kroken; ingen sida kräver att barnet redan kan något.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Mina leksaker",
+     "goal": "Barnet pekar på och benämner en leksak som det känner igen och berättar vad det tycker om att leka med.",
+     "activity": "Lägg tre av förskolans leksaker på mattan. Läs boken och låt barnen hämta sakerna när ni kommer till bilden.",
+     "titles": {
+      "smabocker-k629-minaleksaker": "Bilderbok: Mina leksaker",
+      "smabocker-k631-minaleksaker": "Mina leksaker: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-minaleksaker",
+      "smabocker-k631-minaleksaker"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-valkommen"
+    },
+    {
+     "strand": "literacy",
+     "title": "Vad finns i vårt rum?",
+     "goal": "Barnet använder orden för några leksaker när det visar en kompis runt.",
+     "activity": "Klipp isär korten och göm dem i rummet. Barnen letar två och två och säger vad de hittade.",
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "bildordkort-latt-leksaker-k324-83"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.11"
+     ],
+     "id": "forskola-valkommen"
+    },
+    {
+     "strand": "math",
+     "title": "Hur många är vi i dag?",
+     "goal": "Barnet deltar i att räkna gruppen: en figur för varje barn som är här.",
+     "activity": "Räkna barnen högt i samlingen med en lätt hand på varje axel. Ett barn i taget färglägger en figur.",
+     "point": "P:how-many-are-we",
+     "needs": "sv-theme-17",
+     "hint": "Hur många är vi i dag?",
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.19",
+      "LPFO.2.2.4"
+     ],
+     "id": "forskola-valkommen"
+    },
+    {
+     "strand": "science",
+     "title": "Min krok i hallen",
+     "goal": "Barnet hittar sin egen plats i hallen med hjälp av en bild.",
+     "activity": "Låt varje barn välja sin bild vid inskolningen. Sätt samma bild på kroken, på hyllan och på bladet.",
+     "point": "P:my-coat-hook",
+     "needs": "sv-theme-9",
+     "hint": "Min krok i hallen",
+     "lines": [
+      "LPFO.2.2.1",
+      "LPFO.2.2.2",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-valkommen"
+    },
+    {
+     "strand": "science",
+     "title": "Så ser dagen ut",
+     "goal": "Barnet pekar ut vad som kommer härnäst: samling, lunch, vila, ute.",
+     "activity": "Häng dagens bilder i en rad. Flytta en klädnypa framåt varje gång ni byter aktivitet.",
+     "point": "K:my-day",
+     "types": [
+      "K-886"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-valkommen"
+    },
+    {
+     "strand": "science",
+     "title": "Allt har sin plats",
+     "goal": "Barnet lägger tillbaka en sak där den hör hemma.",
+     "activity": "Lek att sakerna är trötta och vill hem. Barnen bär hem en sak var medan ni sjunger er egen plocka undan-sång.",
+     "point": "K:put-materials-back",
+     "types": [
+      "K-871"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.3.2",
+      "LPFO.2.2.4"
+     ],
+     "id": "forskola-valkommen"
+    },
+    {
+     "strand": "motor",
+     "title": "Rita en nalle",
+     "goal": "Barnet provar att rita en rund form och gör en egen nalle.",
+     "activity": "Rita stora cirklar i luften och i sandlådan först. Alla nallar hängs upp, också den som blev en prick.",
+     "point": "K:how-to-draw",
+     "types": [
+      "K-402"
+     ],
+     "pages": [
+      "rita-steg-for-steg-latt-k402-2"
+     ],
+     "lines": [
+      "LPFO.2.2.9",
+      "LPFO.2.2.7"
+     ],
+     "id": "forskola-valkommen"
+    },
+    {
+     "strand": "motor",
+     "title": "Rör oss i samlingen",
+     "goal": "Barnet härmar en rörelse och följer med i räkningen.",
+     "activity": "Slå en stor tärning på golvet. Gör rörelsen tillsammans så många gånger och skratta när tärningen rullar bort.",
+     "point": "K:move-and-count",
+     "types": [
+      "K-088"
+     ],
+     "pages": [
+      "rakna-bilder-latt-k088-6"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.1.8.2"
+     ],
+     "id": "forskola-valkommen"
+    }
+   ]
+  },
+  {
+   "id": "svp-jag-ar-jag",
+   "slug": "jag-ar-jag-forskola",
+   "title": "Jag är jag",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Tema Jag i förskolan: kropp, namn och vilja",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen visar vad de kan, benämner kroppens delar, jämför stort och smått och övar på att säga ja, nej och stopp.",
+   "weeks": 1,
+   "why": "Efter inskolningen: jaget, kroppen och det egna ordet. Integriteten kommer tidigt och utan skrämsel.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Kan du flyga som en fågel?",
+     "goal": "Barnet lyssnar på en kort bok och svarar med kroppen.",
+     "activity": "Läs boken stående. Barnen flyger, dyker och kryper och hittar sedan på en egen sida.",
+     "titles": {
+      "smabocker-k629-kandu": "Bilderbok: Kan du?",
+      "smabocker-k631-kandu": "Kan du? läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-kandu",
+      "smabocker-k631-kandu"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-jag-ar-jag"
+    },
+    {
+     "strand": "literacy",
+     "title": "Kroppens delar",
+     "goal": "Barnet visar och benämner några av kroppens delar.",
+     "activity": "Sjung Huvud, axlar, knä och tå. Dra sedan ett kort och rör vid den delen, långsamt och snabbt.",
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "bildordkort-latt-kroppsdelar-k324-26"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.11"
+     ],
+     "id": "forskola-jag-ar-jag"
+    },
+    {
+     "strand": "math",
+     "title": "Stor och liten",
+     "goal": "Barnet jämför två saker och använder orden stor och liten.",
+     "activity": "Sortera skorna i hallen: en stor och en liten av varje. Vem äger den största?",
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-032"
+     ],
+     "pages": [
+      "jamfora-storlekar-leksaker-k032"
+     ],
+     "lines": [
+      "LPFO.2.2.19",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-jag-ar-jag"
+    },
+    {
+     "strand": "science",
+     "title": "Det här kan jag",
+     "goal": "Barnet visar något det kan och något det övar på.",
+     "activity": "Varje barn får visa en sak för gruppen: hoppa, vissla, hälla vatten. Alla applåderar varandra.",
+     "point": "K:i-can",
+     "types": [
+      "K-705"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.2",
+      "LPFO.1.9.1",
+      "LPFO.2.2.1"
+     ],
+     "id": "forskola-jag-ar-jag"
+    },
+    {
+     "strand": "science",
+     "title": "Min kropp är min",
+     "goal": "Barnet säger ja eller nej till en kram och möter samma respekt från andra.",
+     "activity": "Lek med två nallar som frågar innan de kramas. Öva på att säga stopp med rösten och handen.",
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "pages": [
+      "kanslor-latt-k710-6"
+     ],
+     "lines": [
+      "LPFO.2.2.1",
+      "LPFO.2.1.1"
+     ],
+     "id": "forskola-jag-ar-jag"
+    },
+    {
+     "strand": "motor",
+     "title": "Rörelsekort för alla väder",
+     "goal": "Barnet rör sig ute på fyra sätt och väljer sin favorit.",
+     "activity": "Ta med korten ut. Den som inte kan eller vill hoppa hittar på sitt eget sätt.",
+     "point": "K:move-in-all-weathers",
+     "types": [
+      "K-101"
+     ],
+     "pages": [
+      "vadersymboler-latt-k101-6"
+     ],
+     "lines": [
+      "LPFO.1.8.2",
+      "LPFO.2.2.7"
+     ],
+     "id": "forskola-jag-ar-jag"
+    }
+   ]
+  },
+  {
+   "id": "svp-kanslor",
+   "slug": "kanslor-forskola",
+   "title": "Känslor och kompisar",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Tema känslor i förskolan: kompisveckan",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen sätter ord på glad, ledsen, arg och rädd, övar på att dela och lugna sig och löser ett bråk om en leksak.",
+   "weeks": 1,
+   "why": "Gruppen är ny. Här får den ord för det som händer när flera vill samma sak.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Åska! Katten är rädd",
+     "goal": "Barnet berättar om något som känns läskigt och vad som hjälper.",
+     "activity": "Gör åska med händerna mot golvet, först svagt och sedan starkt. Sätt er tätt ihop som på bilden.",
+     "titles": {
+      "smabocker-k629-aska": "Bilderbok: Åska!",
+      "smabocker-k631-aska": "Åska! läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-aska",
+      "smabocker-k631-aska"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-kanslor"
+    },
+    {
+     "strand": "literacy",
+     "title": "Hur ser glad ut?",
+     "goal": "Barnet känner igen en känsla i ett ansikte och säger ordet.",
+     "activity": "Titta i en spegel och gör ansiktet på kortet. Kompisen gissar känslan.",
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "bildordkort-latt-kanslor-k324-40"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.11"
+     ],
+     "id": "forskola-kanslor"
+    },
+    {
+     "strand": "math",
+     "title": "Lika som bär",
+     "goal": "Barnet hittar två bilder som är likadana.",
+     "activity": "Göm par av saker i en påse. Barnen känner med handen och drar upp två som hör ihop.",
+     "point": "K:same-different-visual",
+     "types": [
+      "K-058"
+     ],
+     "pages": [
+      "para-ihop-bilder-leksaker-k058"
+     ],
+     "lines": [
+      "LPFO.2.2.8",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-kanslor"
+    },
+    {
+     "strand": "science",
+     "title": "När känslan blir stor",
+     "goal": "Barnet provar ett sätt att lugna sig: andas och följa handen med fingret.",
+     "activity": "Följ handens kant med pekfingret: andas in uppåt och ut nedåt. Öva när alla är glada.",
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "pages": [
+      "kanslor-latt-k708-6"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.4"
+     ],
+     "id": "forskola-kanslor"
+    },
+    {
+     "strand": "science",
+     "title": "Vi delar och turas om",
+     "goal": "Barnet väntar på sin tur med stöd och ser att alla får.",
+     "activity": "Rulla en boll i ringen. Den som får bollen säger vem som ska få den sedan.",
+     "point": "K:take-turns-share",
+     "types": [
+      "K-713"
+     ],
+     "pages": [
+      "kanslor-latt-k713-6"
+     ],
+     "lines": [
+      "LPFO.2.2.4",
+      "LPFO.2.1.2"
+     ],
+     "id": "forskola-kanslor"
+    },
+    {
+     "strand": "science",
+     "title": "Två kompisar och en leksak",
+     "goal": "Barnet föreslår en lösning när två vill ha samma sak.",
+     "activity": "Spela upp bråket med två dockor. Barnen säger vad dockorna kan göra och ni provar förslagen.",
+     "point": "K:solve-a-toy-problem",
+     "types": [
+      "K-873"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.4",
+      "LPFO.2.1.2",
+      "LPFO.2.3.2"
+     ],
+     "id": "forskola-kanslor"
+    },
+    {
+     "strand": "motor",
+     "title": "Jag och min vän",
+     "goal": "Barnet ritar sig själv och en vän på sitt eget sätt.",
+     "activity": "Låt barnen sitta två och två och titta på varandra. Skriv det barnet berättar på baksidan om det vill.",
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-750"
+     ],
+     "pages": [
+      "det-har-ar-jag-latt-k750-6"
+     ],
+     "lines": [
+      "LPFO.2.2.1",
+      "LPFO.2.1.1"
+     ],
+     "id": "forskola-kanslor"
+    }
+   ]
+  },
+  {
+   "id": "svp-familj",
+   "slug": "familj-forskola",
+   "title": "Min familj och mitt hem",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Tema familj i förskolan: alla slags familjer",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen berättar om sin familj, möter alla slags familjer, visar en sak hemifrån, kryper in i lådan och bygger ett hus.",
+   "weeks": 1,
+   "why": "Alla slags familjer utan att någon behöver förklara sig: ett hem, två hem, två mammor, familjehem, syskon.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Mina två hem",
+     "goal": "Barnet lyssnar på en berättelse om ett barn med två hem och berättar om sitt eget hem om det vill.",
+     "activity": "Fråga vad nallen behöver ha med sig. Packa en liten väska tillsammans.",
+     "titles": {
+      "smabocker-k629-minatvahem": "Bilderbok: Mina två hem",
+      "smabocker-k631-minatvahem": "Mina två hem: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-minatvahem",
+      "smabocker-k631-minatvahem"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-familj"
+    },
+    {
+     "strand": "literacy",
+     "title": "Min lillebror",
+     "goal": "Barnet berättar vad en bebis kan och vad ett större barn kan.",
+     "activity": "Lägg fram en bebismössa och en egen mössa. Vad kunde du inte när du var liten?",
+     "titles": {
+      "smabocker-k629-minlillebror": "Bilderbok: Min lillebror",
+      "smabocker-k631-minlillebror": "Min lillebror: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-minlillebror",
+      "smabocker-k631-minlillebror"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-familj-minlillebror"
+    },
+    {
+     "strand": "math",
+     "title": "Inuti och utanför",
+     "goal": "Barnet använder orden inuti och utanför.",
+     "activity": "Ställ en stor kartong på golvet. Barnen kryper in och ut och säger var nallen är.",
+     "point": "K:position-words",
+     "types": [
+      "K-067"
+     ],
+     "pages": [
+      "lageord-leksaker-k067"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.19"
+     ],
+     "id": "forskola-familj"
+    },
+    {
+     "strand": "science",
+     "title": "Alla slags familjer",
+     "goal": "Barnet ser att familjer ser olika ut och att alla är riktiga familjer.",
+     "activity": "Titta på bilderna och fråga: Vilka bor här? Undvik frågor som bara passar en sorts familj.",
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "pages": [
+      "familj-och-slakt-latt-k714-6"
+     ],
+     "lines": [
+      "LPFO.2.1.4",
+      "LPFO.2.1.1",
+      "LPFO.2.2.13"
+     ],
+     "id": "forskola-familj"
+    },
+    {
+     "strand": "science",
+     "title": "Så gör vi hemma",
+     "goal": "Barnet berättar om något som familjen brukar göra.",
+     "activity": "Be familjerna om en bild eller en sak hemifrån. Barnet visar den i samlingen om det vill.",
+     "point": "K:family-traditions",
+     "types": [
+      "K-978"
+     ],
+     "pages": [
+      "familj-och-slakt-latt-k978-6"
+     ],
+     "lines": [
+      "LPFO.2.2.13",
+      "LPFO.1.7.2",
+      "LPFO.1.2.1"
+     ],
+     "id": "forskola-familj"
+    },
+    {
+     "strand": "motor",
+     "title": "Dockskåpet",
+     "goal": "Barnet spårar stora streckade möbler med hela armen.",
+     "activity": "Bygg ett hus av klossar först. Bladet är till för den som vill, gärna med en tjock krita på golvet.",
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-428"
+     ],
+     "pages": [
+      "spara-bilder-latt-k428-3"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-familj"
+    }
+   ]
+  },
+  {
+   "id": "svp-applen-och-skord",
+   "slug": "applen-och-skord-forskola",
+   "title": "Äpplen och skörd",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Tema skörd i förskolan: äpplen och rotfrukter",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen smakar på äpplen, kokar mos, räknar på skördebordet, leker affär och tar reda på var maten växer.",
+   "weeks": 1,
+   "why": "Svenska äpplen är mogna i september. Smaka, känn och koka innan någon sida tas fram.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Mums, grönsaker!",
+     "goal": "Barnet benämner grönsaker som det har känt på och smakat.",
+     "activity": "Lägg grönsakerna från boken i en korg. Barnen plockar upp rätt grönsak när ni läser.",
+     "titles": {
+      "smabocker-k629-mumsgronsaker": "Bilderbok: Mums, grönsaker!",
+      "smabocker-k631-mumsgronsaker": "Mums, grönsaker! läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-mumsgronsaker",
+      "smabocker-k631-mumsgronsaker"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-applen-och-skord"
+    },
+    {
+     "strand": "literacy",
+     "title": "Frukt i korgen",
+     "goal": "Barnet använder orden för några frukter.",
+     "activity": "Lek affär med riktig frukt eller korten. Vad vill du köpa, och vad heter det hemma hos dig?",
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "bildordkort-latt-frukter-k324-50"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.11"
+     ],
+     "id": "forskola-applen-och-skord"
+    },
+    {
+     "strand": "math",
+     "title": "Skördebordet",
+     "goal": "Barnet räknar några få saker som ligger på bordet.",
+     "activity": "Duka ett eget skördebord med det ni har plockat. Räkna tillsammans och peka på varje sak.",
+     "point": "P:harvest-table-count",
+     "types": [
+      "K-984"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.19"
+     ],
+     "id": "forskola-applen-och-skord"
+    },
+    {
+     "strand": "math",
+     "title": "Vi kokar äppelmos",
+     "goal": "Barnet följer ett recept i bilder och mäter med kopp och sked.",
+     "activity": "En vuxen sköter spisen. Barnen skär mjuka bitar med smörkniv, häller, rör och luktar.",
+     "point": "P:kitchen-lab",
+     "types": [
+      "K-796"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.17",
+      "LPFO.2.2.18",
+      "LPFO.2.2.12",
+      "LPFO.2.2.22"
+     ],
+     "id": "forskola-applen-och-skord"
+    },
+    {
+     "strand": "science",
+     "title": "Från åkern till bordet",
+     "goal": "Barnet undersöker var maten växer.",
+     "activity": "Dra upp en morot med blasten kvar eller titta på en från affären. Var satt den?",
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "pages": [
+      "sortera-i-naturen-latt-k964-6"
+     ],
+     "lines": [
+      "LPFO.2.2.22",
+      "LPFO.1.7.2"
+     ],
+     "id": "forskola-applen-och-skord"
+    },
+    {
+     "strand": "motor",
+     "title": "Måla äpplet",
+     "goal": "Barnet färglägger stora fält och håller kritan på sitt eget sätt.",
+     "activity": "Tryck med ett halvt äpple och färg på stort papper. Bladet passar de äldsta.",
+     "point": "K:colour-by-number",
+     "types": [
+      "K-394"
+     ],
+     "pages": [
+      "mala-efter-siffror-latt-k394-28-apple"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-applen-och-skord"
+    }
+   ]
+  },
+  {
+   "id": "svp-i-hostskogen",
+   "slug": "i-hostskogen-forskola",
+   "title": "I höstskogen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Tema höst och skog i förskolan: två veckor",
+   "metaDescription": "{L} aktiviteter för två veckor: barnen samlar löv och kottar, lägger mönster, lär sig fråga en vuxen om svampen och vad man får göra i skogen.",
+   "weeks": 2,
+   "why": "Skogen som rum för lek. Allemansrätten i två meningar och en enda svampregel: visa en vuxen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "I skogen",
+     "goal": "Barnet berättar om något det sett i skogen.",
+     "activity": "Läs boken sittande på liggunderlag i skogen. Leta sedan efter det som finns i boken.",
+     "titles": {
+      "smabocker-k629-iskogen": "Bilderbok: I skogen",
+      "smabocker-k631-iskogen": "I skogen: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-iskogen",
+      "smabocker-k631-iskogen"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-i-hostskogen"
+    },
+    {
+     "strand": "literacy",
+     "title": "Höst vid stugan",
+     "goal": "Barnet tittar noga på en bild och berättar vad som händer.",
+     "activity": "Täck bilden och visa lite i taget. Vad ser du nu? Vad tror du finns där under?",
+     "point": "K:picture-talk",
+     "types": [
+      "K-083"
+     ],
+     "pages": [
+      "frageord-latt-k083-8"
+     ],
+     "lines": [
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-i-hostskogen"
+    },
+    {
+     "strand": "math",
+     "title": "Lägg mönster med naturens saker",
+     "goal": "Barnet lägger ett enkelt mönster med kottar, löv och stenar och fortsätter det.",
+     "activity": "Lägg mönstret på marken: kotte, löv, kotte, löv. Barnen fortsätter och gör sedan egna.",
+     "point": "P:nature-pattern-mat",
+     "needs": "sv-theme-14",
+     "hint": "Lägg mönster med naturens saker",
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.1.8.3",
+      "LPFO.2.2.9"
+     ],
+     "id": "forskola-i-hostskogen"
+    },
+    {
+     "strand": "science",
+     "title": "Höstpromenaden",
+     "goal": "Barnet samlar och sorterar fynd från marken.",
+     "activity": "Ta en äggkartong per par. Plocka bara det som redan ligger på marken.",
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "pages": [
+      "sortera-i-naturen-latt-k745-2"
+     ],
+     "lines": [
+      "LPFO.1.8.3",
+      "LPFO.2.2.22",
+      "LPFO.2.2.23"
+     ],
+     "id": "forskola-i-hostskogen"
+    },
+    {
+     "strand": "science",
+     "title": "Titta på svampen och visa en vuxen",
+     "goal": "Barnet vet att det visar svampen för en vuxen och aldrig smakar.",
+     "activity": "Titta på en svamp tillsammans, från sidan och under hatten. Säg regeln varje gång: Titta, visa en vuxen, smaka inte.",
+     "point": "P:mushroom-show-an-adult",
+     "needs": "sv-theme-5",
+     "hint": "Titta på svampen och visa en vuxen",
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.1.8.1"
+     ],
+     "id": "forskola-i-hostskogen"
+    },
+    {
+     "strand": "science",
+     "title": "Får jag göra så i naturen?",
+     "goal": "Barnet skiljer på det man får och inte får göra i naturen.",
+     "activity": "Hitta på en skogsmus som gör fel. Barnen hjälper musen att göra rätt.",
+     "point": "K:right-of-public-access",
+     "types": [
+      "K-746"
+     ],
+     "pages": [
+      "sortera-i-naturen-latt-k746-3"
+     ],
+     "lines": [
+      "LPFO.1.8.1",
+      "LPFO.1.7.2"
+     ],
+     "id": "forskola-i-hostskogen"
+    },
+    {
+     "strand": "science",
+     "title": "Skogsbingo",
+     "goal": "Barnet letar efter saker i skogen och visar vad det hittar.",
+     "activity": "Gå små steg. Bocka av med en krita eller lägg en barrkvist på bilden.",
+     "point": "P:forest-bingo",
+     "types": [
+      "K-998"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.1.8.3",
+      "LPFO.2.2.22",
+      "LPFO.1.8.1"
+     ],
+     "id": "forskola-i-hostskogen"
+    },
+    {
+     "strand": "motor",
+     "title": "Löven faller",
+     "goal": "Barnet följer en linje i vinkel med stora rörelser.",
+     "activity": "Kasta upp en famn löv och titta hur de faller. Rita rörelsen i luften först.",
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "spara-bilder-latt-k423-2"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-i-hostskogen"
+    },
+    {
+     "strand": "motor",
+     "title": "Hjälp ekorren till kotten",
+     "goal": "Barnet hittar en väg med fingret eller kritan.",
+     "activity": "Bygg en väg av pinnar på marken och gå den först. Låt fingret gå vägen före kritan.",
+     "point": "K:mazes",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintpyssel-latt-k405-4"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-i-hostskogen"
+    }
+   ]
+  },
+  {
+   "id": "svp-skogens-djur",
+   "slug": "skogens-djur-forskola",
+   "title": "Skogens djur på hösten",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Tema skogens djur i förskolan: höst",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen möter igelkotten, älgen och ekorren, smyger som rävar, bygger ett bo och ser hur djuren gör inför vintern.",
+   "weeks": 1,
+   "why": "De djur barnen kan möta, och vad de gör just nu: äter, gömmer, bygger bo.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Igelkotten bygger bo",
+     "goal": "Barnet återger med egna ord vad igelkotten behöver.",
+     "activity": "Bygg en lövhög i ett hörn av gården och låt den ligga kvar till våren.",
+     "titles": {
+      "smabocker-k629-igelkottenbyggerbo": "Bilderbok: Igelkotten bygger bo",
+      "smabocker-k631-igelkottenbyggerbo": "Igelkotten bygger bo: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-igelkottenbyggerbo",
+      "smabocker-k631-igelkottenbyggerbo"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-skogens-djur"
+    },
+    {
+     "strand": "literacy",
+     "title": "Älgen",
+     "goal": "Barnet lyssnar på fakta om älgen och ställer en egen fråga.",
+     "activity": "Mät upp hur hög en älg är på väggen med ett snöre. Hur många barn på varandra?",
+     "titles": {
+      "smabocker-k629-algen": "Bilderbok: Älgen",
+      "smabocker-k631-algen": "Älgen: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-algen",
+      "smabocker-k631-algen"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-skogens-djur-algen"
+    },
+    {
+     "strand": "math",
+     "title": "Tung eller lätt?",
+     "goal": "Barnet jämför vikt och använder orden tung och lätt.",
+     "activity": "Känn på en sten och en kotte, en i varje hand. Vilken arm sjunker?",
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ],
+     "pages": [
+      "matning-latt-skogsdjur-k038-2"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.19"
+     ],
+     "id": "forskola-skogens-djur"
+    },
+    {
+     "strand": "science",
+     "title": "Djuren inför vintern",
+     "goal": "Barnet vet att djur gör olika när det blir kallt.",
+     "activity": "Göm nötter på gården som ekorren. Hittar ni dem i morgon?",
+     "point": "K:animals-prepare-for-winter",
+     "types": [
+      "K-963"
+     ],
+     "pages": [
+      "para-ihop-i-naturen-latt-k963-6"
+     ],
+     "lines": [
+      "LPFO.2.2.20",
+      "LPFO.2.2.22"
+     ],
+     "id": "forskola-skogens-djur"
+    },
+    {
+     "strand": "motor",
+     "title": "Smyga, skutta, kliva",
+     "goal": "Barnet visar ord för rörelser med kroppen.",
+     "activity": "Säg ett djur och ett ord: Räven smyger, haren skuttar. Barnen rör sig mellan träden.",
+     "point": "K:act-out-verbs",
+     "types": [
+      "K-935"
+     ],
+     "pages": [
+      "synonymer-latt-k935-6"
+     ],
+     "lines": [
+      "LPFO.2.2.11",
+      "LPFO.1.8.4"
+     ],
+     "id": "forskola-skogens-djur"
+    },
+    {
+     "strand": "motor",
+     "title": "Räven i skogen",
+     "goal": "Barnet färglägger en bild efter färgprickar och få siffror.",
+     "activity": "Blanda egna höstfärger av rött, gult och brunt. Bladet är för de äldsta.",
+     "point": "K:colour-by-number",
+     "types": [
+      "K-393"
+     ],
+     "pages": [
+      "mala-efter-siffror-latt-k393-6-forestfox"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-skogens-djur"
+    }
+   ]
+  },
+  {
+   "id": "svp-varlden-hos-oss",
+   "slug": "varlden-hos-oss-forskola",
+   "title": "Världen hos oss",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Tema FN-dagen i förskolan: världen hos oss",
+   "metaDescription": "{L} aktiviteter för veckan kring FN-dagen den 24 oktober: barnen säger hej på många språk, tecknar ett ord, sjunger och berättar om maten hemma.",
+   "weeks": 1,
+   "why": "FN-dagen 24 oktober. Vi utgår från språken och maten som finns i gruppen, inte från länder på kartan. Finska, jiddisch, meänkieli, romani chib och samiska är Sveriges nationella minoritetsspråk och får höras den här veckan.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "En sak, många språk",
+     "goal": "Barnet hör samma ord på flera språk och delar med sig av ett eget.",
+     "activity": "Fråga familjerna om ordet för boll eller vatten. Spela in rösterna och lyssna i samlingen.",
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-906"
+     ],
+     "pages": [
+      "bildordkort-latt-k906-6"
+     ],
+     "lines": [
+      "LPFO.2.2.11",
+      "LPFO.2.2.15",
+      "LPFO.1.2.1"
+     ],
+     "id": "forskola-varlden-hos-oss"
+    },
+    {
+     "strand": "literacy",
+     "title": "Noa talar med händerna",
+     "goal": "Barnet vet att man kan tala med händerna.",
+     "activity": "Titta på tecknen för fågel och boll i Svenskt teckenspråkslexikon och använd dem hela veckan.",
+     "titles": {
+      "smabocker-k629-noatalarmedhanderna": "Bilderbok: Noas händer",
+      "smabocker-k631-noatalarmedhanderna": "Noas händer: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-noatalarmedhanderna",
+      "smabocker-k631-noatalarmedhanderna"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-varlden-hos-oss"
+    },
+    {
+     "strand": "math",
+     "title": "Vi röstar om en bok",
+     "goal": "Barnet väljer, lägger sin röst och ser vilken bok som fick flest.",
+     "activity": "Lägg fram två riktiga böcker. Varje barn ställer en kloss vid sin bok, och ni jämför tornen.",
+     "point": "K:class-vote",
+     "types": [
+      "K-726"
+     ],
+     "pages": [
+      "diagram-latt-k726-9"
+     ],
+     "lines": [
+      "LPFO.2.3.3",
+      "LPFO.2.3.4",
+      "LPFO.2.3.1"
+     ],
+     "id": "forskola-varlden-hos-oss"
+    },
+    {
+     "strand": "science",
+     "title": "Mat i våra familjer",
+     "goal": "Barnet berättar vad och hur man äter hemma.",
+     "activity": "Duka med sked, pinnar, gaffel och bröd. Alla sätt att äta är rätta sätt.",
+     "point": "K:food-from-around-the-world",
+     "types": [
+      "K-779"
+     ],
+     "pages": [
+      "matchning-latt-k779-6"
+     ],
+     "lines": [
+      "LPFO.2.2.13",
+      "LPFO.2.1.1",
+      "LPFO.1.2.1"
+     ],
+     "id": "forskola-varlden-hos-oss"
+    },
+    {
+     "strand": "science",
+     "title": "Leksaker och färger är för alla",
+     "goal": "Barnet säger ifrån när någon inte får vara med.",
+     "activity": "Låt en docka säga: Den färgen får inte du ha! Vad svarar vi dockan?",
+     "point": "K:things-for-everyone",
+     "types": [
+      "K-103"
+     ],
+     "pages": [
+      "kanslor-latt-k103-7"
+     ],
+     "lines": [
+      "LPFO.2.1.4",
+      "LPFO.2.1.3"
+     ],
+     "id": "forskola-varlden-hos-oss"
+    },
+    {
+     "strand": "motor",
+     "title": "Sånger från våra språk",
+     "goal": "Barnet sjunger eller spelar med i en sång på ett annat språk.",
+     "activity": "Be en familj om en barnvisa. Lär er en rad och klappa takten.",
+     "point": "K:songs-from-around-the-world",
+     "types": [
+      "K-791"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.13",
+      "LPFO.1.2.1",
+      "LPFO.2.2.15",
+      "LPFO.2.2.9"
+     ],
+     "id": "forskola-varlden-hos-oss"
+    }
+   ]
+  },
+  {
+   "id": "svp-morker-och-ljus",
+   "slug": "morker-och-ljus-forskola",
+   "title": "Mörker, lyktor och reflexer",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Tema mörker och ljus i förskolan: november",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen leker med ficklampor och skuggor, gör lyktor, sätter på reflexen och hjälper musen till pumpan.",
+   "weeks": 1,
+   "why": "Höstlov och Halloween får plats med en pumpa, utan skräck. Reflexen är det viktiga: i mörka kläder syns man på 20-30 meter, med reflex på omkring 125.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "På himlen",
+     "goal": "Barnet berättar vad som syns på himlen när det är mörkt.",
+     "activity": "Gå ut en morgon innan det har ljusnat. Titta efter månen och läs boken ute med ficklampa.",
+     "titles": {
+      "smabocker-k629-pahimlen": "Bilderbok: På himlen",
+      "smabocker-k631-pahimlen": "På himlen: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-pahimlen",
+      "smabocker-k631-pahimlen"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-morker-och-ljus"
+    },
+    {
+     "strand": "literacy",
+     "title": "Vad är det som låter?",
+     "goal": "Barnet lyssnar och säger vad det hör.",
+     "activity": "Släck lampan och sitt tysta. Vad hör vi i mörkret?",
+     "point": "K:listening-to-noises",
+     "types": [
+      "K-903"
+     ],
+     "pages": [
+      "vara-sinnen-latt-k903-6"
+     ],
+     "lines": [
+      "LPFO.2.2.11"
+     ],
+     "id": "forskola-morker-och-ljus"
+    },
+    {
+     "strand": "math",
+     "title": "Lyktornas mönster",
+     "goal": "Barnet fortsätter ett mönster med två färger.",
+     "activity": "Ställ egna lyktor av burkar och silkespapper i en rad: röd, gul, röd, gul.",
+     "point": "P:lantern-patterns",
+     "types": [
+      "K-986"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.3"
+     ],
+     "id": "forskola-morker-och-ljus"
+    },
+    {
+     "strand": "science",
+     "title": "Ljus, skymning och mörker",
+     "goal": "Barnet märker att det behövs ljus för att se.",
+     "activity": "Kryp in i en koja med filtar över. Tänd en ficklampa och släck den igen.",
+     "point": "K:light-helps-us-see",
+     "types": [
+      "K-898"
+     ],
+     "pages": [
+      "vara-sinnen-latt-k898-6"
+     ],
+     "lines": [
+      "LPFO.2.2.22"
+     ],
+     "id": "forskola-morker-och-ljus"
+    },
+    {
+     "strand": "science",
+     "title": "Skuggteatern",
+     "goal": "Barnet gör en skugga och upptäcker att den blir större och mindre.",
+     "activity": "Häng ett lakan och ställ en lampa bakom. Låt barnen gå nära och långt bort.",
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "pages": [
+      "para-ihop-i-naturen-latt-k967-6"
+     ],
+     "lines": [
+      "LPFO.2.2.22",
+      "LPFO.2.2.23"
+     ],
+     "id": "forskola-morker-och-ljus"
+    },
+    {
+     "strand": "science",
+     "title": "Jag syns i mörkret",
+     "goal": "Barnet vet vad som hjälper bilen att se oss.",
+     "activity": "Lys på en reflex, en mörk tröja och en ljus tröja i ett mörkt rum. Vilken lyser tillbaka?",
+     "point": "P:be-seen",
+     "types": [
+      "K-997"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.22",
+      "LPFO.2.2.24"
+     ],
+     "id": "forskola-morker-och-ljus"
+    },
+    {
+     "strand": "science",
+     "title": "Vad behöver el?",
+     "goal": "Barnet hittar saker i rummet som behöver el eller batteri.",
+     "activity": "Gå på elspaning i huset. Vad lyste man med innan det fanns lampor?",
+     "point": "K:electricity-detectives",
+     "types": [
+      "K-975"
+     ],
+     "pages": [
+      "sortera-i-naturen-latt-k975-6"
+     ],
+     "lines": [
+      "LPFO.2.2.24",
+      "LPFO.1.7.3",
+      "LPFO.2.2.21"
+     ],
+     "id": "forskola-morker-och-ljus"
+    },
+    {
+     "strand": "motor",
+     "title": "Musen och pumpan",
+     "goal": "Barnet hittar vägen till pumpan.",
+     "activity": "Gröp ur en pumpa tillsammans, rosta kärnorna och gå vägen med fingret först.",
+     "point": "K:mazes",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintpyssel-k405-15"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-morker-och-ljus"
+    }
+   ]
+  },
+  {
+   "id": "svp-husdjur",
+   "slug": "husdjur-forskola",
+   "title": "Husdjur",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Tema husdjur i förskolan: katt, hund, kanin",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen letar efter katten, övar på att klappa varsamt, ritar en egen katt, lär sig på, under och bredvid och hittar valpens boll.",
+   "weeks": 1,
+   "why": "Barnen kan mycket om djur, också den som inte har något eget. Varsamheten är målet.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Husdjur",
+     "goal": "Barnet benämner några husdjur och deras läten.",
+     "activity": "Dra ett gosedjur ur en påse och läs sidan om det. Hur låter det på ditt språk?",
+     "titles": {
+      "smabocker-k629-husdjur": "Bilderbok: Husdjur",
+      "smabocker-k631-husdjur": "Husdjur: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-husdjur",
+      "smabocker-k631-husdjur"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-husdjur"
+    },
+    {
+     "strand": "literacy",
+     "title": "Var är min katt?",
+     "goal": "Barnet svarar på frågan var med på, under eller i.",
+     "activity": "Göm en gosekatt i rummet. Den som hittar den säger var den låg.",
+     "titles": {
+      "smabocker-k629-vararminkatt": "Bilderbok: Var är min katt?",
+      "smabocker-k631-vararminkatt": "Var är min katt? läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-vararminkatt",
+      "smabocker-k631-vararminkatt"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-husdjur-vararminkatt"
+    },
+    {
+     "strand": "math",
+     "title": "På, under, bredvid",
+     "goal": "Barnet använder orden på, under och bredvid.",
+     "activity": "Lek med en stol och ett gosedjur: Sätt katten under stolen! Byt så att barnen bestämmer.",
+     "point": "K:position-words",
+     "types": [
+      "K-064"
+     ],
+     "pages": [
+      "lageord-djur-k064"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.19"
+     ],
+     "id": "forskola-husdjur"
+    },
+    {
+     "strand": "science",
+     "title": "Vi är försiktiga med djuren",
+     "goal": "Barnet vet att man frågar först och klappar lugnt.",
+     "activity": "Öva på gosedjur: fråga ägaren, låt djuret lukta på handen, klappa med lätt hand.",
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "pages": [
+      "sortera-i-naturen-latt-k971-6"
+     ],
+     "lines": [
+      "LPFO.1.8.1",
+      "LPFO.2.2.22",
+      "LPFO.2.3.2"
+     ],
+     "id": "forskola-husdjur"
+    },
+    {
+     "strand": "motor",
+     "title": "Rita en katt",
+     "goal": "Barnet ritar en katt av enkla former.",
+     "activity": "Känn på en rund boll och en spetsig hatt. Vilka former har kattens huvud och öron?",
+     "point": "K:how-to-draw",
+     "types": [
+      "K-401"
+     ],
+     "pages": [
+      "rita-steg-for-steg-latt-k401-2"
+     ],
+     "lines": [
+      "LPFO.2.2.9",
+      "LPFO.2.2.7"
+     ],
+     "id": "forskola-husdjur"
+    },
+    {
+     "strand": "motor",
+     "title": "Valpen vill ha sin boll",
+     "goal": "Barnet följer en väg med fingret eller kritan.",
+     "activity": "Lek hund ute: gå på alla fyra och hämta bollen runt träden.",
+     "point": "K:mazes",
+     "types": [
+      "K-406"
+     ],
+     "pages": [
+      "labyrintpyssel-k406"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-husdjur"
+    }
+   ]
+  },
+  {
+   "id": "svp-barnkonventionen",
+   "slug": "barnkonventionen-forskola",
+   "title": "Alla barns rättigheter",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Barnkonventionen i förskolan: tema rättigheter",
+   "metaDescription": "{L} aktiviteter för veckan kring barnkonventionens dag den 20 november: barnen leker, säger sin mening, håller barnråd och ser till att alla får vara med.",
+   "weeks": 1,
+   "why": "Barnkonventionens dag 20 november. Rättigheterna blir verkliga när barnen får bestämma något på riktigt den veckan.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Jag berättar, du skriver",
+     "goal": "Barnet ritar och berättar, och ser att en vuxen skriver precis de orden.",
+     "activity": "Skriv ordagrant och läs upp: Var det så du sa? Barnet bestämmer om bladet får sitta på väggen.",
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ],
+     "pages": [
+      "skriv-till-bilden-latt-k907-6"
+     ],
+     "lines": [
+      "LPFO.2.2.11",
+      "LPFO.2.2.12",
+      "LPFO.2.2.6"
+     ],
+     "id": "forskola-barnkonventionen"
+    },
+    {
+     "strand": "math",
+     "title": "En till varje barn",
+     "goal": "Barnet delar ut så att alla får en.",
+     "activity": "Duka mellanmålet med barnen: en mugg till varje barn. Räcker det? Fattas någon?",
+     "point": "K:one-to-one",
+     "types": [
+      "K-012"
+     ],
+     "pages": [
+      "rakna-bilder-former-k012"
+     ],
+     "lines": [
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-barnkonventionen"
+    },
+    {
+     "strand": "science",
+     "title": "Varje barn har rätt till",
+     "goal": "Barnet känner igen lek, vila, hjälp och att bli lyssnad på som något som gäller alla barn.",
+     "activity": "Titta på en bild varje dag och gör den: lek, vila, lyssna, ta hand om.",
+     "point": "K:rights-of-every-child",
+     "needs": "sv-theme-2",
+     "hint": "Varje barn har rätt till",
+     "lines": [
+      "LPFO.1.1.1",
+      "LPFO.2.1.4"
+     ],
+     "id": "forskola-barnkonventionen"
+    },
+    {
+     "strand": "science",
+     "title": "Olika barn behöver olika",
+     "goal": "Barnet ser att rättvist inte alltid är lika.",
+     "activity": "Prova en för hög hylla: Vem når? Vad behöver den som inte når?",
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "pages": [
+      "kanslor-latt-k786-6"
+     ],
+     "lines": [
+      "LPFO.2.1.2",
+      "LPFO.2.1.5",
+      "LPFO.2.1.1"
+     ],
+     "id": "forskola-barnkonventionen"
+    },
+    {
+     "strand": "science",
+     "title": "Barnrådet",
+     "goal": "Barnet säger vad det tycker och gruppen fattar ett beslut som genomförs.",
+     "activity": "Låt en sten gå runt: den som håller stenen talar. Gör det ni beslutade samma dag.",
+     "point": "K:children-conference",
+     "types": [
+      "K-966"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.3.3",
+      "LPFO.2.3.4",
+      "LPFO.2.3.1"
+     ],
+     "id": "forskola-barnkonventionen"
+    },
+    {
+     "strand": "science",
+     "title": "Stora frågor",
+     "goal": "Barnet säger vad det tänker om en fråga som inte har ett enda svar.",
+     "activity": "Ställ en fråga per dag i samlingen: Vad är en vän? Vuxna lyssnar och skriver ned svaren ordagrant.",
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "pages": [
+      "det-har-ar-jag-latt-k785-6"
+     ],
+     "lines": [
+      "LPFO.2.1.3",
+      "LPFO.2.2.5",
+      "LPFO.2.2.3"
+     ],
+     "id": "forskola-barnkonventionen"
+    },
+    {
+     "strand": "motor",
+     "title": "Vi hittar på en lek",
+     "goal": "Barnet hittar på en lek med andra och ändrar den så att alla kan vara med.",
+     "activity": "Välj plats, sak och rörelse med korten. Lek och fråga: Vad behöver vi ändra?",
+     "point": "K:invent-a-game",
+     "types": [
+      "K-100"
+     ],
+     "pages": [
+      "las-och-gor-latt-k100-6"
+     ],
+     "lines": [
+      "LPFO.2.2.4",
+      "LPFO.2.2.3"
+     ],
+     "id": "forskola-barnkonventionen"
+    }
+   ]
+  },
+  {
+   "id": "svp-bygg",
+   "slug": "bygg-forskola",
+   "title": "Vi bygger och konstruerar",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Tema bygg och konstruktion i förskolan",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen bygger torn, broar och kojor, hittar former i huset, bygger efter bild och provar en gång till när det rasar.",
+   "weeks": 1,
+   "why": "Bygget är ett språk. Raset är en del av leken, och där finns glädjen i att lyckas till slut.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Kojan",
+     "goal": "Barnet berättar hur en koja byggs.",
+     "activity": "Bygg en koja ute av pinnar som redan ligger på marken. Läs boken därinne.",
+     "titles": {
+      "smabocker-k629-kojan": "Bilderbok: Kojan",
+      "smabocker-k631-kojan": "Kojan: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-kojan",
+      "smabocker-k631-kojan"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-bygg"
+    },
+    {
+     "strand": "math",
+     "title": "Runt, fyrkantigt, trekantigt",
+     "goal": "Barnet hittar och benämner cirkel, kvadrat och triangel.",
+     "activity": "Gå på formjakt i huset med en ram av kartong. Vilka former har dörren och klockan?",
+     "point": "K:shape-naming",
+     "types": [
+      "K-368"
+     ],
+     "pages": [
+      "geometriska-former-latt-k368-7"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.19"
+     ],
+     "id": "forskola-bygg"
+    },
+    {
+     "strand": "math",
+     "title": "Bygg som på bilden",
+     "goal": "Barnet bygger med klossar efter en bild och ser vad som ligger under och ovanpå.",
+     "activity": "Lägg fram precis de klossar som behövs. Den som vill bygger vidare på sitt eget sätt.",
+     "point": "P:build-like-the-picture",
+     "needs": "sv-theme-13",
+     "hint": "Bygg som på bilden",
+     "lines": [
+      "LPFO.2.2.25",
+      "LPFO.2.2.18",
+      "LPFO.2.2.17"
+     ],
+     "id": "forskola-bygg"
+    },
+    {
+     "strand": "science",
+     "title": "Torn och broar",
+     "goal": "Barnet provar vad som får ett torn att stå och en bro att hålla.",
+     "activity": "Bygg en bro av papper mellan två klossar. Hur många kottar håller den?",
+     "point": "K:build-towers-bridges",
+     "types": [
+      "K-749"
+     ],
+     "pages": [
+      "ordningsfoljd-och-livscykler-latt-k749-2"
+     ],
+     "lines": [
+      "LPFO.2.2.25",
+      "LPFO.1.9.2",
+      "LPFO.2.2.24"
+     ],
+     "id": "forskola-bygg"
+    },
+    {
+     "strand": "science",
+     "title": "Jag provar en gång till",
+     "goal": "Barnet provar igen på ett nytt sätt när något inte gick.",
+     "activity": "Berätta om något som du själv inte klarade först. Säg: inte än!",
+     "point": "K:keep-trying",
+     "types": [
+      "K-870"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.1.9.1",
+      "LPFO.2.2.2"
+     ],
+     "id": "forskola-bygg"
+    },
+    {
+     "strand": "motor",
+     "title": "Formhuset",
+     "goal": "Barnet spårar stora former och gör ett hus av dem.",
+     "activity": "Lägg huset med pinnar och tejp på golvet innan ni tar fram bladet.",
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-430"
+     ],
+     "pages": [
+      "spara-bilder-latt-k430-3"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-bygg"
+    }
+   ]
+  },
+  {
+   "id": "svp-advent",
+   "slug": "advent-forskola",
+   "title": "Advent",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Tema advent i förskolan: ljus och pepparkakor",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen tänder ett ljus i taget, bakar pepparkakor i bildsteg, gör något snällt varje dag och letar skillnader i paketbilden.",
+   "weeks": 1,
+   "why": "Adventsljusstaken med fyra ljus räknar veckorna. Förskolan berättar om seden; den gör ingen andakt.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Var är bullarna?",
+     "goal": "Barnet följer en liten gåta i en berättelse och gissar.",
+     "activity": "Göm en tom bullpåse. Lägg ledtrådar i smulor av papper och följ spåret.",
+     "titles": {
+      "smabocker-k629-vararbullarna": "Bilderbok: Var är bullarna?",
+      "smabocker-k631-vararbullarna": "Var är bullarna? läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-vararbullarna",
+      "smabocker-k631-vararbullarna"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-advent"
+    },
+    {
+     "strand": "math",
+     "title": "Vi tänder ljusen",
+     "goal": "Barnet räknar ett till fyra ljus som är tända.",
+     "activity": "Tänd ett ljus med en vuxen, ett mer varje vecka. Gör en egen stake av lera med fyra pinnar.",
+     "point": "P:advent-wreath-count",
+     "types": [
+      "K-988"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.1.7.2"
+     ],
+     "id": "forskola-advent"
+    },
+    {
+     "strand": "math",
+     "title": "Pepparkakor steg för steg",
+     "goal": "Barnet följer bilderna i tur och ordning när gruppen bakar.",
+     "activity": "Kavla, stansa, lägg på plåten; en vuxen sköter ugnen. Lukta på kryddorna först.",
+     "point": "P:baking-steps",
+     "types": [
+      "K-987"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.22"
+     ],
+     "id": "forskola-advent"
+    },
+    {
+     "strand": "science",
+     "title": "Snälla ord och snälla händer",
+     "goal": "Barnet gör något snällt för någon annan.",
+     "activity": "Dra en snäll sak ur en burk varje morgon: ge en klapp på axeln, hjälp någon med vantarna.",
+     "point": "K:kind-words",
+     "types": [
+      "K-709"
+     ],
+     "pages": [
+      "kanslor-latt-k709-6"
+     ],
+     "lines": [
+      "LPFO.2.1.2",
+      "LPFO.2.1.1"
+     ],
+     "id": "forskola-advent"
+    },
+    {
+     "strand": "motor",
+     "title": "Bakdag",
+     "goal": "Barnet spårar stora streckade former.",
+     "activity": "Rita spåren i mjöl på en plåt med fingret innan ni tar fram bladet.",
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-429"
+     ],
+     "pages": [
+      "spara-bilder-latt-k429-2"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-advent"
+    },
+    {
+     "strand": "motor",
+     "title": "Två nästan lika paket",
+     "goal": "Barnet hittar det som skiljer två bilder.",
+     "activity": "Ställ fram tre julsaker, låt barnen blunda och flytta en. Vad har hänt?",
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397"
+     ],
+     "pages": [
+      "finn-fem-fel-latt-k397-6"
+     ],
+     "lines": [
+      "LPFO.2.2.8"
+     ],
+     "id": "forskola-advent"
+    }
+   ]
+  },
+  {
+   "id": "svp-lucia",
+   "slug": "lucia-forskola",
+   "title": "Lucia",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Tema lucia i förskolan: luciatåg för alla",
+   "metaDescription": "{L} aktiviteter för veckan med lucia den 13 december: barnen går i tåg, räknar ljus och stjärnor, leker ljudsaga och väljer själva vem de vill vara.",
+   "weeks": 1,
+   "why": "Lucia 13 december. Alla får välja: lucia, tärna, stjärngosse, tomte eller pepparkaka, oberoende av kön. Ingen måste stå på scen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Luciatåget",
+     "goal": "Barnet berättar vem det vill vara i tåget, eller att det hellre vill titta.",
+     "activity": "Läs boken och gå ett eget tåg genom huset med elektriska ljus.",
+     "titles": {
+      "smabocker-k629-luciataget": "Bilderbok: Luciatåget",
+      "smabocker-k631-luciataget": "Luciatåget: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-luciataget",
+      "smabocker-k631-luciataget"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-lucia"
+    },
+    {
+     "strand": "literacy",
+     "title": "Ramsor i takt",
+     "goal": "Barnet säger med i en ramsa och klappar takten.",
+     "activity": "Gå i takt på led. Säg ramsan starkt, svagt och viskande.",
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ],
+     "pages": [
+      "rimord-latt-k910-7"
+     ],
+     "lines": [
+      "LPFO.2.2.11",
+      "LPFO.1.7.2",
+      "LPFO.1.7.1"
+     ],
+     "id": "forskola-lucia"
+    },
+    {
+     "strand": "math",
+     "title": "Hur många ljus i tåget?",
+     "goal": "Barnet räknar ljus och stjärnor i en rad.",
+     "activity": "Ställ upp fem barn med ljus. Räkna från början av raden, vänd er om och räkna en gång till. Blir det lika många?",
+     "point": "P:lucia-procession-count",
+     "needs": "sv-theme-3",
+     "hint": "Hur många ljus i luciatåget?",
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.1.7.2"
+     ],
+     "id": "forskola-lucia"
+    },
+    {
+     "strand": "science",
+     "title": "Alla får vara lucia",
+     "goal": "Barnet säger att kläder och roller är för alla.",
+     "activity": "Lägg alla kronor, strutar och luvor framme. Barnen provar hur många de vill.",
+     "point": "K:things-for-everyone",
+     "types": [
+      "K-103"
+     ],
+     "pages": [
+      "kanslor-latt-k103-9"
+     ],
+     "lines": [
+      "LPFO.2.1.4",
+      "LPFO.2.1.3"
+     ],
+     "id": "forskola-lucia"
+    },
+    {
+     "strand": "motor",
+     "title": "Vi spelar en ljudsaga",
+     "goal": "Barnet spelar starkt och svagt till en berättelse.",
+     "activity": "Ge varje barn ett ljud: bjällra, papper, trumma. Berätta om natten då det blev ljust.",
+     "point": "K:sound-story",
+     "types": [
+      "K-084"
+     ],
+     "pages": [
+      "vara-sinnen-latt-k084-6"
+     ],
+     "lines": [
+      "LPFO.2.2.9"
+     ],
+     "id": "forskola-lucia"
+    }
+   ]
+  },
+  {
+   "id": "svp-jul-och-hogtider",
+   "slug": "jul-och-hogtider-forskola",
+   "title": "Jul och andra vinterfester",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Tema jul i förskolan: jul och andra högtider",
+   "metaDescription": "{L} aktiviteter för veckan före jul: barnen pyntar, berättar vad de firar hemma, hittar bilder som är lika och möter fler av årets högtider.",
+   "weeks": 1,
+   "why": "Alla firar inte jul. Förskolan visar julens seder i Sverige och frågar vad varje familj gör; inget barn får vara ensam företrädare för en högtid.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Snart är det jul",
+     "goal": "Barnet berättar om något det väntar på.",
+     "activity": "Räkna sömnerna som är kvar med klämmor på ett snöre. Den som inte firar jul räknar till lovet.",
+     "titles": {
+      "smabocker-k629-snartardetjul": "Bilderbok: Snart är det jul",
+      "smabocker-k631-snartardetjul": "Snart är det jul: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-snartardetjul",
+      "smabocker-k631-snartardetjul"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-jul-och-hogtider"
+    },
+    {
+     "strand": "literacy",
+     "title": "Julens ord",
+     "goal": "Barnet använder några ord som hör till julen i Sverige.",
+     "activity": "Göm korten i halm eller papper. Barnen drar ett och berättar om de har sett saken.",
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "bildordkort-latt-jul-k324-29"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.11"
+     ],
+     "id": "forskola-jul-och-hogtider"
+    },
+    {
+     "strand": "math",
+     "title": "Vilken är annorlunda?",
+     "goal": "Barnet jämför bilder och hittar den som skiljer sig.",
+     "activity": "Lägg fram riktigt pynt: tre stjärnor och en klocka. Vilken hör inte dit? Låt barnen göra egna rader.",
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039"
+     ],
+     "pages": [
+      "visuell-perception-latt-jul-k039"
+     ],
+     "lines": [
+      "LPFO.2.2.8",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-jul-och-hogtider"
+    },
+    {
+     "strand": "science",
+     "title": "Högtider i våra familjer",
+     "goal": "Barnet vet att familjer firar olika högtider.",
+     "activity": "Fråga familjerna i förväg vad de vill berätta. Visa saker, smaka och sjung; gissa aldrig åt någon.",
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "pages": [
+      "para-ihop-i-naturen-latt-k965-7"
+     ],
+     "lines": [
+      "LPFO.2.2.13",
+      "LPFO.1.7.2",
+      "LPFO.1.2.1"
+     ],
+     "id": "forskola-jul-och-hogtider"
+    },
+    {
+     "strand": "motor",
+     "title": "Julfest",
+     "goal": "Barnet följer linjer med mjuka händer.",
+     "activity": "Dansa långsamt med ett band i handen och rita samma båge i luften.",
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-429"
+     ],
+     "pages": [
+      "spara-bilder-latt-k429-5"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-jul-och-hogtider"
+    }
+   ]
+  },
+  {
+   "id": "svp-vinter-och-sno",
+   "slug": "vinter-och-sno-forskola",
+   "title": "Vinter och snö",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Tema vinter i förskolan: snö, spår och fåglar",
+   "metaDescription": "{L} aktiviteter för två veckor: barnen smälter snö, följer spår, matar fåglar, åker pulka och dansar ut granen på tjugondag Knut.",
+   "weeks": 2,
+   "why": "Börjar när förskolan öppnar efter nyår; tjugondag Knut är den 13 januari. Där det inte finns snö används is från frysen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Ut i snön",
+     "goal": "Barnet berättar vad man kan göra i snön.",
+     "activity": "Bär in en balja snö om ni inte kan gå ut. Känn med och utan vante.",
+     "titles": {
+      "smabocker-k629-utisnon": "Bilderbok: Ut i snön!",
+      "smabocker-k631-utisnon": "Ut i snön! läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-utisnon",
+      "smabocker-k631-utisnon"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-vinter-och-sno"
+    },
+    {
+     "strand": "literacy",
+     "title": "Björnens vinter",
+     "goal": "Barnet vet att björnen vilar i sitt ide hela vintern.",
+     "activity": "Gör ett ide av filtar. Björnarna sover och en vuxen viskar när våren kommer.",
+     "titles": {
+      "smabocker-k629-bjornensvinter": "Bilderbok: Björnens vinter",
+      "smabocker-k631-bjornensvinter": "Björnens vinter: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-bjornensvinter",
+      "smabocker-k631-bjornensvinter"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-vinter-och-sno-bjornensvinter"
+    },
+    {
+     "strand": "literacy",
+     "title": "Vad ser du i vinterbilden?",
+     "goal": "Barnet berättar om en bild med egna ord.",
+     "activity": "Titta en stund under tystnad. Var och en säger en sak som den såg.",
+     "point": "K:picture-talk",
+     "types": [
+      "K-083"
+     ],
+     "pages": [
+      "frageord-latt-k083-9"
+     ],
+     "lines": [
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-vinter-och-sno"
+    },
+    {
+     "strand": "math",
+     "title": "Vem har gått här?",
+     "goal": "Barnet jämför spår och kopplar dem till ett djur.",
+     "activity": "Gör spår i snö eller sand med stövlar, kottar och händer. Vem gick var?",
+     "point": "P:snow-tracks",
+     "types": [
+      "K-990"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.22",
+      "LPFO.1.8.3"
+     ],
+     "id": "forskola-vinter-och-sno"
+    },
+    {
+     "strand": "math",
+     "title": "Vid fågelbordet",
+     "goal": "Barnet räknar fåglar och jämför fler och färre.",
+     "activity": "Häng upp frön vid ett fönster. Lägg en kula i burken för varje fågel som kommer.",
+     "point": "P:bird-table-count",
+     "needs": "sv-theme-10",
+     "hint": "Vid fågelbordet",
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.22"
+     ],
+     "id": "forskola-vinter-och-sno"
+    },
+    {
+     "strand": "math",
+     "title": "Vi dansar ut granen",
+     "goal": "Barnet plockar bort saker och räknar vad som är kvar.",
+     "activity": "Ta ned pyntet tillsammans, dansa runt granen och bär ut den på gården till fåglarna.",
+     "point": "P:tree-coming-down",
+     "needs": "sv-theme-4",
+     "hint": "Vi dansar ut granen",
+     "lines": [
+      "LPFO.2.2.17",
+      "LPFO.2.2.18",
+      "LPFO.1.7.2"
+     ],
+     "id": "forskola-vinter-och-sno"
+    },
+    {
+     "strand": "science",
+     "title": "Snön smälter",
+     "goal": "Barnet gissar, väntar och ser att snö blir vatten.",
+     "activity": "Ställ en burk snö inne och en ute. Gissa först, titta efter lunch.",
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "pages": [
+      "ordningsfoljd-och-livscykler-latt-k747-2"
+     ],
+     "lines": [
+      "LPFO.2.2.22",
+      "LPFO.2.2.23"
+     ],
+     "id": "forskola-vinter-och-sno"
+    },
+    {
+     "strand": "science",
+     "title": "Varmt och kallt",
+     "goal": "Barnet sorterar det som är varmt och kallt.",
+     "activity": "Känn på is, en sten från gården och en varm handduk. Hitta ord för hur det känns.",
+     "point": "K:weather-temperature",
+     "types": [
+      "K-211"
+     ],
+     "pages": [
+      "sortera-i-naturen-latt-k211-2"
+     ],
+     "lines": [
+      "LPFO.2.2.22",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-vinter-och-sno"
+    },
+    {
+     "strand": "motor",
+     "title": "Pulkan hem till stugan",
+     "goal": "Barnet hittar en väg.",
+     "activity": "Dra pulkan mellan koner av snö. Byt så att alla får både dra och åka.",
+     "point": "K:mazes",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintpyssel-latt-k405-6"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-vinter-och-sno"
+    },
+    {
+     "strand": "motor",
+     "title": "Snöängel och snöboll",
+     "goal": "Barnet rör sig med hela kroppen ute i snön.",
+     "activity": "Gör änglar, rulla och kryp. Utan snö: gör änglar i lövhögen eller på mattan.",
+     "point": "K:move-in-all-weathers",
+     "types": [
+      "K-101"
+     ],
+     "pages": [
+      "vadersymboler-latt-k101-8"
+     ],
+     "lines": [
+      "LPFO.1.8.2",
+      "LPFO.2.2.7"
+     ],
+     "id": "forskola-vinter-och-sno"
+    }
+   ]
+  },
+  {
+   "id": "svp-klader",
+   "slug": "klader-forskola",
+   "title": "Klä på dig!",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Tema kläder i förskolan: klä på dig själv",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen övar ordningen vid påklädningen, parar ihop stövlar och vantar, jämför plagg och klär sig efter vädret.",
+   "weeks": 1,
+   "why": "Hallen på vintern är årets bästa lektion i självständighet. Avsätt tid; målet är att få klara det själv.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Mina kläder",
+     "goal": "Barnet benämner sina egna kläder.",
+     "activity": "Lägg kläderna från boken på golvet som en liggande person. Vad fattas?",
+     "titles": {
+      "smabocker-k629-minaklader": "Bilderbok: Mina kläder",
+      "smabocker-k631-minaklader": "Mina kläder: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-minaklader",
+      "smabocker-k631-minaklader"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-klader"
+    },
+    {
+     "strand": "math",
+     "title": "Två och två: stövlar",
+     "goal": "Barnet parar ihop två som hör ihop.",
+     "activity": "Blanda alla barnens vantar i en hög. Hitta paren och ge dem till rätt barn.",
+     "point": "P:boot-pairs",
+     "types": [
+      "K-989"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.8"
+     ],
+     "id": "forskola-klader"
+    },
+    {
+     "strand": "math",
+     "title": "Vilket plagg är annorlunda?",
+     "goal": "Barnet jämför plagg och hittar det som skiljer sig.",
+     "activity": "Häng tre vantar och en strumpa på ett snöre. Vilken hänger fel? Barnen hänger nästa rad.",
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039"
+     ],
+     "pages": [
+      "visuell-perception-latt-klader-sv-k039-4"
+     ],
+     "lines": [
+      "LPFO.2.2.8",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-klader"
+    },
+    {
+     "strand": "science",
+     "title": "Först och sedan i hallen",
+     "goal": "Barnet klär på sig i ordning och klarar en sak till själv.",
+     "activity": "Sätt bilderna i barnens höjd. Klä på en stor nalle i fel ordning och låt barnen rätta.",
+     "point": "P:dressing-order",
+     "types": [
+      "K-991"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.2",
+      "LPFO.1.8.3"
+     ],
+     "id": "forskola-klader"
+    },
+    {
+     "strand": "science",
+     "title": "Vad behöver jag i dag?",
+     "goal": "Barnet väljer kläder efter vädret.",
+     "activity": "Ett barn är dagens väderspanare och känner efter ute innan alla klär sig.",
+     "point": "K:weather-ready",
+     "types": [
+      "K-690"
+     ],
+     "pages": [
+      "vadersymboler-latt-k690-7"
+     ],
+     "lines": [
+      "LPFO.2.2.2",
+      "LPFO.1.8.3"
+     ],
+     "id": "forskola-klader"
+    },
+    {
+     "strand": "motor",
+     "title": "En regnig dag",
+     "goal": "Barnet drar raka streck uppifrån och ned.",
+     "activity": "Måla med vatten på en vägg ute och se dropparna rinna.",
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-418"
+     ],
+     "pages": [
+      "spara-bilder-latt-k418-5"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-klader"
+    }
+   ]
+  },
+  {
+   "id": "svp-samernas-nationaldag",
+   "slug": "samernas-nationaldag-forskola",
+   "title": "Samernas nationaldag",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Samernas nationaldag i förskolan: 6 februari",
+   "metaDescription": "{L} aktiviteter för veckan med samernas nationaldag den 6 februari: barnen möter flaggans fyra färger, säger hej på samiska, läser om renen och följer renens år.",
+   "weeks": 1,
+   "why": "6 februari. Samerna är Sveriges urfolk och lever här nu, i alla slags yrken. Vi använder bara det som samer själva berättar på samer.se och sametinget.se. Ingen klär ut sig till same, ingen kåta eller kolt som pyssel, ingen påhittad jojk.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Renen",
+     "goal": "Barnet lyssnar på fakta om renen och berättar något det minns.",
+     "activity": "Leta efter norr på en karta. Hör er för om någon i gruppen har samiska i familjen, utan att peka ut någon.",
+     "titles": {
+      "smabocker-k629-renen": "Bilderbok: Renen",
+      "smabocker-k631-renen": "Renen: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-renen",
+      "smabocker-k631-renen"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-samernas-nationaldag"
+    },
+    {
+     "strand": "math",
+     "title": "Renens år",
+     "goal": "Barnet följer renen genom året i ordning, från kalvens födelse till vinterbetet.",
+     "activity": "Berätta att renen vandrar till fjället på sommaren och till skogen på vintern. Gå vägen på gården.",
+     "point": "P:reindeer-year",
+     "needs": "sv-theme-8",
+     "hint": "Renens år",
+     "lines": [
+      "LPFO.1.2.1",
+      "LPFO.2.2.20",
+      "LPFO.2.2.22"
+     ],
+     "id": "forskola-samernas-nationaldag"
+    },
+    {
+     "strand": "science",
+     "title": "Grattis på nationaldagen!",
+     "goal": "Barnet vet att samerna har en egen nationaldag och en flagga i rött, blått, grönt och gult.",
+     "activity": "Säg hej på samiska: bures (nordsamiska), buoris (lulesamiska) eller buaregh (sydsamiska). Lyssna på Sámi soga lávlla i en inspelning.",
+     "point": "K:sami-national-day",
+     "types": [
+      "K-104"
+     ],
+     "pages": [
+      "mala-efter-siffror-latt-k104-6"
+     ],
+     "lines": [
+      "LPFO.1.2.1"
+     ],
+     "id": "forskola-samernas-nationaldag"
+    },
+    {
+     "strand": "motor",
+     "title": "Ute i vintern",
+     "goal": "Barnet rör sig ute i vinterväder och hittar på en egen rörelse.",
+     "activity": "Gå på led i snön och turas om att gå först. Var rädd om spåren.",
+     "point": "K:move-in-all-weathers",
+     "types": [
+      "K-101"
+     ],
+     "pages": [
+      "vadersymboler-latt-k101-7"
+     ],
+     "lines": [
+      "LPFO.1.8.2",
+      "LPFO.2.2.7"
+     ],
+     "id": "forskola-samernas-nationaldag"
+    }
+   ]
+  },
+  {
+   "id": "svp-frisk-och-stark",
+   "slug": "frisk-och-stark-forskola",
+   "title": "Frisk och stark",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Tema hälsa i förskolan: tänder, händer, sömn",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen borstar tänderna på en docka, tvättar händerna i rätt ordning, vilar, leker och vet vilken vuxen som hjälper.",
+   "weeks": 1,
+   "why": "Förkylningstid. Barnen lär sig det de kan göra själva, utan att någon mat eller kropp kallas fel.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Hos tandläkaren",
+     "goal": "Barnet berättar vad som händer hos tandläkaren.",
+     "activity": "Lek tandläkare med nallar, spegel och lampa. Byt så att barnet får vara den som tittar.",
+     "titles": {
+      "smabocker-k629-hostandlakaren": "Bilderbok: Hos tandläkaren",
+      "smabocker-k631-hostandlakaren": "Hos tandläkaren: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-hostandlakaren",
+      "smabocker-k631-hostandlakaren"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-frisk-och-stark"
+    },
+    {
+     "strand": "literacy",
+     "title": "God natt!",
+     "goal": "Barnet berättar hur det gör när det ska sova.",
+     "activity": "Släck ned, läs boken lågt och lägg nallarna till vila.",
+     "titles": {
+      "smabocker-k629-godnatt": "Bilderbok: God natt!",
+      "smabocker-k631-godnatt": "God natt! läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-godnatt",
+      "smabocker-k631-godnatt"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-frisk-och-stark-godnatt"
+    },
+    {
+     "strand": "math",
+     "title": "Rör dig och räkna",
+     "goal": "Barnet gör en rörelse lika många gånger som tärningen visar.",
+     "activity": "Använd en stor tärning av skumgummi. Känn på hjärtat efteråt.",
+     "point": "K:move-and-count",
+     "types": [
+      "K-088"
+     ],
+     "pages": [
+      "rakna-bilder-latt-k088-7"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.1.8.2"
+     ],
+     "id": "forskola-frisk-och-stark"
+    },
+    {
+     "strand": "science",
+     "title": "Borsta tänderna",
+     "goal": "Barnet visar hur man borstar på alla sidor.",
+     "activity": "Måla tänder på en äggkartong och borsta bort fläckarna med en gammal tandborste.",
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "pages": [
+      "hygien-och-goda-vanor-latt-k968-6"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.1.8.5",
+      "LPFO.2.2.2"
+     ],
+     "id": "forskola-frisk-och-stark"
+    },
+    {
+     "strand": "science",
+     "title": "Tvätta händerna i ordning",
+     "goal": "Barnet tvättar händerna med tvål i rätt ordning.",
+     "activity": "Gnid in lite glitter eller kanel på händerna. Hur får vi bort allt? Häng bilderna vid handfatet.",
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-382"
+     ],
+     "pages": [
+      "hygien-och-goda-vanor-k382"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.2"
+     ],
+     "id": "forskola-frisk-och-stark"
+    },
+    {
+     "strand": "science",
+     "title": "Vuxna som jag litar på",
+     "goal": "Barnet säger namnet på en vuxen som hjälper.",
+     "activity": "Gå runt i huset och hälsa på alla vuxna. Vem kan du gå till här?",
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "pages": [
+      "hygien-och-goda-vanor-latt-k707-6"
+     ],
+     "lines": [
+      "LPFO.2.2.1"
+     ],
+     "id": "forskola-frisk-och-stark"
+    },
+    {
+     "strand": "motor",
+     "title": "Badstund",
+     "goal": "Barnet följer ringar och bubblor med handen.",
+     "activity": "Blås såpbubblor och peta hål på dem med pekfingret innan ni ritar.",
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-425"
+     ],
+     "pages": [
+      "spara-bilder-latt-k425-2"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-frisk-och-stark"
+    }
+   ]
+  },
+  {
+   "id": "svp-rorelse-och-lek",
+   "slug": "rorelse-och-lek-forskola",
+   "title": "Rörelse och lek",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Tema rörelse i förskolan: hinderbana och lekar",
+   "metaDescription": "{L} aktiviteter för en vecka kring sportlovet: barnen bygger en hinderbana, leker kurragömma, bjuder in fler i leken och räknar hopp.",
+   "weeks": 1,
+   "why": "Sportlovsveckorna ligger olika i landet, så temat går att flytta. Ingen tävlan och ingen tid; banan ändras så att alla kan.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Vem hoppar?",
+     "goal": "Barnet gissar vem som hoppar och visar hur.",
+     "activity": "Läs en sida och hoppa som djuret. Vad gör den som inte hoppar?",
+     "titles": {
+      "smabocker-k629-vemhoppar": "Bilderbok: Vem hoppar?",
+      "smabocker-k631-vemhoppar": "Vem hoppar? läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-vemhoppar",
+      "smabocker-k631-vemhoppar"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-rorelse-och-lek"
+    },
+    {
+     "strand": "math",
+     "title": "Hopp, klapp och tärning",
+     "goal": "Barnet räknar rörelser högt med de andra.",
+     "activity": "Gå ut med tärningen. Den som slår bestämmer rörelsen.",
+     "point": "K:move-and-count",
+     "types": [
+      "K-088"
+     ],
+     "pages": [
+      "rakna-bilder-latt-k088-8"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.1.8.2"
+     ],
+     "id": "forskola-rorelse-och-lek"
+    },
+    {
+     "strand": "science",
+     "title": "Vill du vara med?",
+     "goal": "Barnet frågar någon om att vara med i leken.",
+     "activity": "Öva på frågan med två dockor. Lägg märke till när någon bjuder in och säg det.",
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ],
+     "pages": [
+      "hygien-och-goda-vanor-latt-k807-6"
+     ],
+     "lines": [
+      "LPFO.2.2.11",
+      "LPFO.2.2.4"
+     ],
+     "id": "forskola-rorelse-och-lek"
+    },
+    {
+     "strand": "science",
+     "title": "Hjälmen på",
+     "goal": "Barnet vet när hjälm och bälte ska på.",
+     "activity": "Prova hjälmar tillsammans. Två fingrar ska få plats under hakbandet.",
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "pages": [
+      "hygien-och-goda-vanor-latt-k803-6"
+     ],
+     "lines": [
+      "LPFO.2.2.7"
+     ],
+     "id": "forskola-rorelse-och-lek"
+    },
+    {
+     "strand": "motor",
+     "title": "Hinderbanan",
+     "goal": "Barnet kryper, balanserar och hoppar och är med och bygger banan.",
+     "activity": "Låt barnen välja tre kort och bygga. Ändra banan så att alla kan ta sig fram på sitt sätt.",
+     "point": "P:movement-course",
+     "needs": "sv-theme-12",
+     "hint": "Hinderbanan",
+     "lines": [
+      "LPFO.1.8.2",
+      "LPFO.1.8.4",
+      "LPFO.2.2.7",
+      "LPFO.2.2.25"
+     ],
+     "id": "forskola-rorelse-och-lek"
+    },
+    {
+     "strand": "motor",
+     "title": "Lär ut en lek: kurragömma",
+     "goal": "Barnet förklarar en lek i några steg.",
+     "activity": "Barnen lär ut leken till en annan avdelning eller en vikarie.",
+     "point": "K:teach-a-game",
+     "types": [
+      "K-086"
+     ],
+     "pages": [
+      "las-och-gor-latt-k086-6"
+     ],
+     "lines": [
+      "LPFO.2.2.11"
+     ],
+     "id": "forskola-rorelse-och-lek"
+    }
+   ]
+  },
+  {
+   "id": "svp-bageri-och-semlor",
+   "slug": "bageri-och-semlor-forskola",
+   "title": "Bageriet och fettisdagen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Tema fettisdagen i förskolan: semlor och bageri",
+   "metaDescription": "{L} aktiviteter för veckan med fettisdagen: barnen bygger en semla i bildsteg, leker bageri, dukar för alla och följer kornet från frö till bröd.",
+   "weeks": 1,
+   "why": "Fettisdagen flyttar med påsken (februari eller början av mars). Kolla allergier: semlan kan göras utan mandel, ägg och mjölk.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Från frö till bröd",
+     "goal": "Barnet berättar vad bröd görs av.",
+     "activity": "Mal några korn mellan två stenar. Känn, lukta och jämför med mjöl.",
+     "titles": {
+      "smabocker-k629-franfrotillbrod": "Bilderbok: Från frö till bröd",
+      "smabocker-k631-franfrotillbrod": "Från frö till bröd: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-franfrotillbrod",
+      "smabocker-k631-franfrotillbrod"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-bageri-och-semlor"
+    },
+    {
+     "strand": "literacy",
+     "title": "I bageriet",
+     "goal": "Barnet använder orden i en rollek.",
+     "activity": "Öppna ett bageri med lerbullar och en kassa. Barnen turas om att sälja och köpa.",
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "bildordkort-latt-bageri-k324-18"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.11"
+     ],
+     "id": "forskola-bageri-och-semlor"
+    },
+    {
+     "strand": "math",
+     "title": "Bygg en semla",
+     "goal": "Barnet lägger bilderna i ordning: bulle, lock, fyllning, grädde.",
+     "activity": "Gör egna semlor av bullar. Fyllningen anpassas till allergierna i gruppen.",
+     "point": "P:baking-steps",
+     "types": [
+      "K-987"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.22"
+     ],
+     "id": "forskola-bageri-och-semlor"
+    },
+    {
+     "strand": "math",
+     "title": "Vi dukar",
+     "goal": "Barnet lägger saker på rätt plats vid tallriken.",
+     "activity": "Barnen dukar på riktigt till mellanmålet, en plats till varje kompis.",
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "pages": [
+      "lageord-latt-k969-6"
+     ],
+     "lines": [
+      "LPFO.2.2.2",
+      "LPFO.2.2.4",
+      "LPFO.1.8.5"
+     ],
+     "id": "forskola-bageri-och-semlor"
+    },
+    {
+     "strand": "science",
+     "title": "Vad äter vi med?",
+     "goal": "Barnet jämför hur man äter olika mat.",
+     "activity": "Prova att äta samma sak med sked och med fingrar. Vad är lättast?",
+     "point": "K:food-from-around-the-world",
+     "types": [
+      "K-779"
+     ],
+     "pages": [
+      "matchning-latt-k779-7"
+     ],
+     "lines": [
+      "LPFO.2.2.13",
+      "LPFO.2.1.1",
+      "LPFO.1.2.1"
+     ],
+     "id": "forskola-bageri-och-semlor"
+    },
+    {
+     "strand": "motor",
+     "title": "Snurror i bageriet",
+     "goal": "Barnet ritar snurror med stora rörelser.",
+     "activity": "Rulla ormar av lera och snurra ihop dem till bullar.",
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-424"
+     ],
+     "pages": [
+      "spara-bilder-latt-k424-2"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-bageri-och-semlor"
+    }
+   ]
+  },
+  {
+   "id": "svp-rymden",
+   "slug": "rymden-forskola",
+   "title": "Rymden",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Tema rymden i förskolan: måne, raket och natt",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen reser till månen i en kartongraket, sorterar dag och natt, letar med ficklampa och gör egna bilder av en cirkel.",
+   "weeks": 1,
+   "why": "Barnens egen favorit i mörka mars. Fantasin får styra raketen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Till månen",
+     "goal": "Barnet leker en resa och berättar vad som händer.",
+     "activity": "Bygg en raket av en stor kartong. Räkna ned tillsammans och res.",
+     "titles": {
+      "smabocker-k629-tillmanen": "Bilderbok: Till månen",
+      "smabocker-k631-tillmanen": "Till månen: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-tillmanen",
+      "smabocker-k631-tillmanen"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-rymden"
+    },
+    {
+     "strand": "literacy",
+     "title": "Rymdens ord",
+     "goal": "Barnet använder ord som sol, teleskop och satellit.",
+     "activity": "Göm korten i ett mörkt rum och leta med ficklampa.",
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "bildordkort-latt-rymden-k324-74"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.11"
+     ],
+     "id": "forskola-rymden"
+    },
+    {
+     "strand": "math",
+     "title": "Runt eller rektangel?",
+     "goal": "Barnet skiljer runda saker från rektangulära.",
+     "activity": "Rulla det som är runt och prova det som inte är det. Månen är rund: vad mer?",
+     "point": "K:scene-search",
+     "types": [
+      "K-371"
+     ],
+     "pages": [
+      "geometriska-former-latt-k371-4"
+     ],
+     "lines": [
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-rymden"
+    },
+    {
+     "strand": "science",
+     "title": "Dag och natt",
+     "goal": "Barnet sorterar det som hör till dagen och det som hör till natten.",
+     "activity": "Tänd och släck lampan: när den är släckt sover alla, när den tänds vaknar ni.",
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "pages": [
+      "sortera-i-naturen-latt-k208-2"
+     ],
+     "lines": [
+      "LPFO.2.2.22",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-rymden"
+    },
+    {
+     "strand": "motor",
+     "title": "Vad kan cirkeln bli?",
+     "goal": "Barnet gör en egen bild av en form.",
+     "activity": "Ge alla samma cirkel. Häng upp bilderna och låt barnen berätta om sin.",
+     "point": "K:turn-a-shape-into-a-picture",
+     "types": [
+      "K-770"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.6",
+      "LPFO.2.2.3",
+      "LPFO.2.2.9"
+     ],
+     "id": "forskola-rymden"
+    },
+    {
+     "strand": "motor",
+     "title": "Raketen lyfter",
+     "goal": "Barnet följer en böjd linje med handen.",
+     "activity": "Kasta en pappersraket och följ banan med fingret i luften.",
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-419"
+     ],
+     "pages": [
+      "spara-bilder-latt-k419-3"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-rymden"
+    }
+   ]
+  },
+  {
+   "id": "svp-vatten",
+   "slug": "vatten-forskola",
+   "title": "Vatten: flyter det?",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Tema vatten i förskolan: flyta, sjunka, hälla",
+   "metaDescription": "{L} aktiviteter för veckan med Världsvattendagen den 22 mars: barnen häller och mäter, bygger båtar som bär kottar och ser is bli vatten.",
+   "weeks": 1,
+   "why": "Världsvattendagen 22 mars. En balja per tre barn räcker långt. En vuxen är alltid vid vattnet.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Is, vatten och ånga",
+     "goal": "Barnet berättar vad som händer med isen.",
+     "activity": "Frys in en leksak. Hur får vi ut den utan att slå?",
+     "titles": {
+      "smabocker-k629-isvattenochanga": "Bilderbok: Is, vatten och ånga",
+      "smabocker-k631-isvattenochanga": "Is, vatten och ånga: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-isvattenochanga",
+      "smabocker-k631-isvattenochanga"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-vatten"
+    },
+    {
+     "strand": "math",
+     "title": "Vilken rymmer mest?",
+     "goal": "Barnet jämför två kärl genom att hälla.",
+     "activity": "Häll från den höga smala till den låga breda. Fråga innan ni häller.",
+     "point": "K:which-holds-more",
+     "types": [
+      "K-885"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.19"
+     ],
+     "id": "forskola-vatten"
+    },
+    {
+     "strand": "science",
+     "title": "Vilken båt bär mest?",
+     "goal": "Barnet provar och jämför egna båtar.",
+     "activity": "Gör båtar av folie, bark och mjölkpaket. Lägg i en kotte i taget.",
+     "point": "K:boat-compare",
+     "types": [
+      "K-974"
+     ],
+     "pages": [
+      "flyta-eller-sjunka-experiment-latt-k974-6"
+     ],
+     "lines": [
+      "LPFO.2.2.22",
+      "LPFO.2.2.23",
+      "LPFO.2.2.17"
+     ],
+     "id": "forskola-vatten"
+    },
+    {
+     "strand": "science",
+     "title": "På land, i vatten och i luften",
+     "goal": "Barnet sorterar fordon efter var de tar sig fram.",
+     "activity": "Lägg tre stora tyger på golvet: grönt, blått, vitt. Kör, segla och flyg leksakerna till rätt tyg.",
+     "point": "K:transport-flying",
+     "types": [
+      "K-210"
+     ],
+     "pages": [
+      "sortera-i-naturen-latt-k210-2"
+     ],
+     "lines": [
+      "LPFO.2.2.8",
+      "LPFO.2.2.24"
+     ],
+     "id": "forskola-vatten"
+    },
+    {
+     "strand": "motor",
+     "title": "Rita en båt",
+     "goal": "Barnet ritar en båt av enkla former.",
+     "activity": "Titta på båtarna ni byggt innan ni ritar.",
+     "point": "K:how-to-draw",
+     "types": [
+      "K-402"
+     ],
+     "pages": [
+      "rita-steg-for-steg-latt-k402-4"
+     ],
+     "lines": [
+      "LPFO.2.2.9",
+      "LPFO.2.2.7"
+     ],
+     "id": "forskola-vatten"
+    },
+    {
+     "strand": "motor",
+     "title": "Seglatsen till ön",
+     "goal": "Barnet hittar vägen över vattnet.",
+     "activity": "Blås båtarna över baljan med ett sugrör.",
+     "point": "K:mazes",
+     "types": [
+      "K-407"
+     ],
+     "pages": [
+      "labyrintpyssel-latt-k407-3"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-vatten"
+    }
+   ]
+  },
+  {
+   "id": "svp-sagor-och-teater",
+   "slug": "sagor-och-teater-forskola",
+   "title": "Sagor, ljud och teater",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Tema sagor i förskolan: Bockarna Bruse och teater",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen spelar Bockarna Bruse, gör ljud till en saga, leker dockteater, sjunger Björnen sover och bygger instrument.",
+   "weeks": 1,
+   "why": "Folksagor och visor som tillhör alla. Berätta utan bok, med saker och ljud.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Bockarna Bruse",
+     "goal": "Barnet ordnar de tre bockarna och spelar upp sagan.",
+     "activity": "Bygg bron av en bänk. Alla får vara troll, och trollet får vara snällt på slutet.",
+     "point": "K:story-sequencing",
+     "types": [
+      "K-743"
+     ],
+     "pages": [
+      "bildserier-latt-k743-2"
+     ],
+     "lines": [
+      "LPFO.2.2.10",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-sagor-och-teater"
+    },
+    {
+     "strand": "literacy",
+     "title": "Vilka är med i pjäsen?",
+     "goal": "Barnet berättar vilka som är med i en liten dockpjäs.",
+     "activity": "Spela en kort pjäs med två strumpor. Fråga vem som sa vad.",
+     "point": "K:characters-in-a-play",
+     "types": [
+      "K-944"
+     ],
+     "pages": [
+      "matchning-latt-k944-6"
+     ],
+     "lines": [
+      "LPFO.2.2.10",
+      "LPFO.2.2.9"
+     ],
+     "id": "forskola-sagor-och-teater"
+    },
+    {
+     "strand": "literacy",
+     "title": "Klassens teater",
+     "goal": "Barnet lyssnar på en berättelse om en teater och provar en roll.",
+     "activity": "Häng upp ett tyg som ridå. Publiken har också en viktig roll.",
+     "titles": {
+      "smabocker-k629-kungenskrona": "Bilderbok: Klassens teater",
+      "smabocker-k631-kungenskrona": "Klassens teater: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-kungenskrona",
+      "smabocker-k631-kungenskrona"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-sagor-och-teater"
+    },
+    {
+     "strand": "math",
+     "title": "Liten, större, störst",
+     "goal": "Barnet jämför storlek och följer en linje mellan två djur.",
+     "activity": "Ställ tre skålar, skedar och stolar i ordning som i sagor med tre.",
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-432"
+     ],
+     "pages": [
+      "spara-bilder-latt-k432-2"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-sagor-och-teater"
+    },
+    {
+     "strand": "science",
+     "title": "Vi bygger instrument",
+     "goal": "Barnet bygger något som låter och undersöker hur ljudet blir till.",
+     "activity": "Fyll burkar med ris, knappar och sand. Tejpa locken väl och gissa på innehållet.",
+     "point": "K:build-instruments",
+     "types": [
+      "K-784"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.25",
+      "LPFO.2.2.22",
+      "LPFO.2.2.9"
+     ],
+     "id": "forskola-sagor-och-teater"
+    },
+    {
+     "strand": "motor",
+     "title": "Björnen sover",
+     "goal": "Barnet leker en gammal sånglek och känner igen den i bilder.",
+     "activity": "Sjung och lek först. Byt björn många gånger; björnen får vakna när den vill.",
+     "point": "P:song-in-pictures",
+     "needs": "sv-theme-15",
+     "hint": "Björnen sover",
+     "lines": [
+      "LPFO.1.7.2",
+      "LPFO.2.2.9",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-sagor-och-teater"
+    },
+    {
+     "strand": "motor",
+     "title": "Ljudsagan om stort och smått",
+     "goal": "Barnet spelar starkt och svagt vid rätt bild.",
+     "activity": "Använd de egna instrumenten. En dirigent visar stort och litet med armarna.",
+     "point": "K:sound-story",
+     "types": [
+      "K-084"
+     ],
+     "pages": [
+      "vara-sinnen-latt-k084-7"
+     ],
+     "lines": [
+      "LPFO.2.2.9"
+     ],
+     "id": "forskola-sagor-och-teater"
+    }
+   ]
+  },
+  {
+   "id": "svp-vartecken",
+   "slug": "vartecken-forskola",
+   "title": "Vårtecken",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Tema vår i förskolan: vårtecken och flyttfåglar",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen letar efter vårtecken, ser vilka fåglar som kommer tillbaka, jämför blommor med lupp och gräddar våfflor den 25 mars.",
+   "weeks": 1,
+   "why": "Våren kommer i mars i söder och i maj i norr: flytta temat till era första knoppar. Våffeldagen är den 25 mars.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Svalan",
+     "goal": "Barnet berättar att svalan reser bort och kommer tillbaka.",
+     "activity": "Flyg över gården till Afrika och tillbaka. Vad ser svalan på vägen?",
+     "titles": {
+      "smabocker-k629-svalankommer": "Bilderbok: Svalan",
+      "smabocker-k631-svalankommer": "Svalan: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-svalankommer",
+      "smabocker-k631-svalankommer"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-vartecken"
+    },
+    {
+     "strand": "literacy",
+     "title": "Våffeldagen",
+     "goal": "Barnet återger vad som hände i boken.",
+     "activity": "Grädda våfflor med en vuxen vid järnet. Barnen mäter, häller och rör smeten.",
+     "titles": {
+      "smabocker-k629-vaffeldagen": "Bilderbok: Våffeldagen",
+      "smabocker-k631-vaffeldagen": "Våffeldagen: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-vaffeldagen",
+      "smabocker-k631-vaffeldagen"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-vartecken-vaffeldagen"
+    },
+    {
+     "strand": "math",
+     "title": "Vilken blomma är annorlunda?",
+     "goal": "Barnet jämför blommor och hittar den som skiljer sig.",
+     "activity": "Titta med lupp på två vitsippor och en tussilago. Vad är lika, och vad skiljer?",
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039"
+     ],
+     "pages": [
+      "visuell-perception-latt-blommor-k039-3"
+     ],
+     "lines": [
+      "LPFO.2.2.8",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-vartecken"
+    },
+    {
+     "strand": "science",
+     "title": "Vårbingo",
+     "goal": "Barnet letar vårtecken: tussilago, vitsippa, knopp, fågelsång.",
+     "activity": "Titta på blåsippan men låt den stå. Den är fridlyst, och reglerna är olika i olika län.",
+     "point": "P:forest-bingo",
+     "types": [
+      "K-998"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.1.8.3",
+      "LPFO.2.2.22",
+      "LPFO.1.8.1"
+     ],
+     "id": "forskola-vartecken"
+    },
+    {
+     "strand": "science",
+     "title": "Fåglar som flyttar och stannar",
+     "goal": "Barnet vet att några fåglar reser bort på vintern och andra stannar.",
+     "activity": "Spela två fågelläten och lyssna efter dem ute. Vilka har varit här hela vintern?",
+     "point": "P:birds-that-leave",
+     "needs": "sv-theme-18",
+     "hint": "Fåglar som flyttar och stannar",
+     "lines": [
+      "LPFO.2.2.20",
+      "LPFO.2.2.22"
+     ],
+     "id": "forskola-vartecken"
+    },
+    {
+     "strand": "motor",
+     "title": "Ankan och fjärilen",
+     "goal": "Barnet spårar en anka och en fjäril med stora rörelser.",
+     "activity": "Dansa med tyger som vajar som vingar i vinden. Rita sedan vingen i luften.",
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-420"
+     ],
+     "pages": [
+      "spara-bilder-latt-k420-3"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-vartecken"
+    }
+   ]
+  },
+  {
+   "id": "svp-pask",
+   "slug": "pask-forskola",
+   "title": "Påsk",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Tema påsk i förskolan: ägg, fjädrar och höns",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen målar ägg i mönster, pyntar påskris, läser om hönan och berättar hur det är när familjen har fest.",
+   "weeks": 1,
+   "why": "Påsken flyttar mellan slutet av mars och slutet av april. Påskris och påskkärringar visas som svenska seder. Den som inte firar är med på vårens sätt.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Glad påsk!",
+     "goal": "Barnet berättar om påskris, ägg och påskkärringar.",
+     "activity": "Pynta ett ris tillsammans. Den som vill klär ut sig, och alla får göra en teckning att ge bort.",
+     "titles": {
+      "smabocker-k629-gladpask": "Bilderbok: Glad påsk!",
+      "smabocker-k631-gladpask": "Glad påsk! läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-gladpask",
+      "smabocker-k631-gladpask"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-pask"
+    },
+    {
+     "strand": "literacy",
+     "title": "Hönans ägg",
+     "goal": "Barnet berättar vad som kan komma ur ett ägg.",
+     "activity": "Knäck ett ägg i en skål och titta. Vad är skalet, vitan och gulan?",
+     "titles": {
+      "smabocker-k629-honansagg": "Bilderbok: Hönans ägg",
+      "smabocker-k631-honansagg": "Hönans ägg: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-honansagg",
+      "smabocker-k631-honansagg"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-pask-honansagg"
+    },
+    {
+     "strand": "math",
+     "title": "Mönster på ägget",
+     "goal": "Barnet fortsätter ett mönster med två delar.",
+     "activity": "Måla urblåsta ägg eller stenar med prick, rand, prick, rand.",
+     "point": "P:easter-egg-patterns",
+     "types": [
+      "K-995"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.3",
+      "LPFO.1.7.2"
+     ],
+     "id": "forskola-pask"
+    },
+    {
+     "strand": "science",
+     "title": "Så gör vi när vi har fest",
+     "goal": "Barnet berättar om något familjen gör när det är fest.",
+     "activity": "Fråga brett: Vad gör ni när det blir ljust och varmt? Då har alla något att berätta.",
+     "point": "K:family-traditions",
+     "types": [
+      "K-978"
+     ],
+     "pages": [
+      "familj-och-slakt-latt-k978-7"
+     ],
+     "lines": [
+      "LPFO.2.2.13",
+      "LPFO.1.7.2",
+      "LPFO.1.2.1"
+     ],
+     "id": "forskola-pask"
+    },
+    {
+     "strand": "motor",
+     "title": "Kycklingen och ägget",
+     "goal": "Barnet hittar vägen till ägget.",
+     "activity": "Göm ägg av papper på gården. Hjälp varandra så att alla hittar ett.",
+     "point": "K:mazes",
+     "types": [
+      "K-406"
+     ],
+     "pages": [
+      "labyrintpyssel-k406-8"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-pask"
+    },
+    {
+     "strand": "motor",
+     "title": "Runt, runt ägget",
+     "goal": "Barnet ritar runda former med stor rörelse.",
+     "activity": "Rulla ett kokt ägg i färg på papper och titta på spåren.",
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-421"
+     ],
+     "pages": [
+      "spara-bilder-latt-k421-2"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-pask"
+    }
+   ]
+  },
+  {
+   "id": "svp-radda-om-naturen",
+   "slug": "radda-om-naturen-forskola",
+   "title": "Vi är rädda om naturen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Tema hållbarhet i förskolan: skräp, pant, laga",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen plockar skräp med handskar, pantar burkar, lagar i stället för att slänga och gör egna skyltar till hyllorna.",
+   "weeks": 1,
+   "why": "Skräpplockardagarna pågår under våren (Håll Sverige Rent). Barnen gör det de kan; jordens problem är de vuxnas ansvar.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Vi pantar",
+     "goal": "Barnet berättar vad som händer med flaskan.",
+     "activity": "Gå till affären med en påse burkar. Barnen stoppar i en i taget.",
+     "titles": {
+      "smabocker-k629-vipantar": "Bilderbok: Vi pantar",
+      "smabocker-k631-vipantar": "Vi pantar: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-vipantar",
+      "smabocker-k631-vipantar"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-radda-om-naturen"
+    },
+    {
+     "strand": "math",
+     "title": "Vad hittade vi mest av?",
+     "goal": "Barnet lägger en bild för varje fynd och ser vad som blev flest.",
+     "activity": "Plocka skräp med handskar och tång, aldrig glas. Lägg upp fynden i rader på ett lakan.",
+     "point": "K:make-a-picture-graph",
+     "types": [
+      "K-823"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.17"
+     ],
+     "id": "forskola-radda-om-naturen"
+    },
+    {
+     "strand": "science",
+     "title": "Pantas eller inte?",
+     "goal": "Barnet sorterar burkar och flaskor som pantas från det som inte pantas.",
+     "activity": "Samla rena burkar, flaskor, ett mjölkpaket och en banan. Leta efter pantmärket.",
+     "point": "K:recycling",
+     "needs": "sv-theme-1",
+     "hint": "Pantas eller inte?",
+     "lines": [
+      "LPFO.2.2.21",
+      "LPFO.2.1.5"
+     ],
+     "id": "forskola-radda-om-naturen"
+    },
+    {
+     "strand": "science",
+     "title": "Laga i stället för att slänga",
+     "goal": "Barnet föreslår hur något trasigt kan lagas.",
+     "activity": "Öppna ett lagningsbord: tejp, nål med trubbig spets, lim. Laga något på riktigt.",
+     "point": "K:repair-not-throw-away",
+     "types": [
+      "K-976"
+     ],
+     "pages": [
+      "para-ihop-i-naturen-latt-k976-6"
+     ],
+     "lines": [
+      "LPFO.2.2.21",
+      "LPFO.2.1.5",
+      "LPFO.2.2.25"
+     ],
+     "id": "forskola-radda-om-naturen"
+    },
+    {
+     "strand": "science",
+     "title": "Våra egna skyltar",
+     "goal": "Barnet är med och tar ansvar för rummet med egna bildskyltar.",
+     "activity": "Fotografera hyllorna i ordning. Barnen sätter upp bilden där saken bor.",
+     "point": "K:picture-signs-for-order",
+     "types": [
+      "K-782"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.3.2"
+     ],
+     "id": "forskola-radda-om-naturen"
+    },
+    {
+     "strand": "motor",
+     "title": "Sopbilen i stan",
+     "goal": "Barnet hittar det som skiljer två bilder.",
+     "activity": "Vinka åt sopbilen när den kommer. Titta på hur armen lyfter kärlet.",
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-399"
+     ],
+     "pages": [
+      "finn-fem-fel-latt-k399-6"
+     ],
+     "lines": [
+      "LPFO.2.2.8"
+     ],
+     "id": "forskola-radda-om-naturen"
+    }
+   ]
+  },
+  {
+   "id": "svp-vi-sar-och-odlar",
+   "slug": "vi-sar-och-odlar-forskola",
+   "title": "Vi sår och odlar",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Tema odla i förskolan: frö, daggmask, jord",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen sår krasse och solrosor, ritar vad som händer, tittar på daggmaskar och ser skalen bli jord.",
+   "weeks": 1,
+   "why": "Så inne i april, plantera ut när frosten är över. Barnen sköter det de har sått resten av terminen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Solrosen",
+     "goal": "Barnet berättar vad ett frö behöver.",
+     "activity": "Så varsitt frö i en mjölkförpackning med namn och bild.",
+     "titles": {
+      "smabocker-k629-solrosen": "Bilderbok: Leos solros",
+      "smabocker-k631-solrosen": "Leos solros: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-solrosen",
+      "smabocker-k631-solrosen"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-vi-sar-och-odlar"
+    },
+    {
+     "strand": "literacy",
+     "title": "Daggmasken",
+     "goal": "Barnet berättar vad daggmasken gör i jorden.",
+     "activity": "Lägg några maskar på en fuktig bricka en kort stund. Bär tillbaka dem varsamt.",
+     "titles": {
+      "smabocker-k629-daggmasken": "Bilderbok: Daggmasken",
+      "smabocker-k631-daggmasken": "Daggmasken: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-daggmasken",
+      "smabocker-k631-daggmasken"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-vi-sar-och-odlar-daggmasken"
+    },
+    {
+     "strand": "math",
+     "title": "Fler eller färre blommor",
+     "goal": "Barnet jämför två små mängder.",
+     "activity": "Lägg bönor i två högar. Para ihop dem en och en: vilken hög tar slut först?",
+     "point": "K:compare-groups",
+     "types": [
+      "K-641"
+     ],
+     "pages": [
+      "jamfora-mangder-latt-blommor-k641-3"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.19"
+     ],
+     "id": "forskola-vi-sar-och-odlar"
+    },
+    {
+     "strand": "science",
+     "title": "Min frödagbok",
+     "goal": "Barnet ritar vad det ser när fröet växer.",
+     "activity": "Titta på samma kruka tre gånger. Mät med en pinne och sätt ett streck.",
+     "point": "K:seed-journal",
+     "types": [
+      "K-702"
+     ],
+     "pages": [
+      "vaxtens-delar-latt-k702-6"
+     ],
+     "lines": [
+      "LPFO.2.2.22",
+      "LPFO.2.2.20",
+      "LPFO.2.2.23"
+     ],
+     "id": "forskola-vi-sar-och-odlar"
+    },
+    {
+     "strand": "science",
+     "title": "Vår odlingslåda",
+     "goal": "Barnet tar ansvar för att vattna och ta hand om en odling.",
+     "activity": "Gör ett vattningsschema med bilder av barnen.",
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.1.8.1",
+      "LPFO.2.2.22",
+      "LPFO.2.2.20",
+      "LPFO.2.3.2"
+     ],
+     "id": "forskola-vi-sar-och-odlar"
+    },
+    {
+     "strand": "science",
+     "title": "Skalet blir jord",
+     "goal": "Barnet följer vad som händer med ett fruktskal i komposten.",
+     "activity": "Gräv ned ett äppelskrott och en plastbit. Märk platsen och gräv upp dem igen i juni.",
+     "point": "P:peel-to-soil",
+     "needs": "sv-theme-11",
+     "hint": "Skalet blir jord",
+     "lines": [
+      "LPFO.2.2.20",
+      "LPFO.2.2.21"
+     ],
+     "id": "forskola-vi-sar-och-odlar"
+    },
+    {
+     "strand": "motor",
+     "title": "Nyckelpigan till solrosen",
+     "goal": "Barnet följer en bred väg.",
+     "activity": "Gå vägen mellan odlingslådorna som en nyckelpiga, långsamt och utan att trampa.",
+     "point": "K:mazes",
+     "types": [
+      "K-406"
+     ],
+     "pages": [
+      "labyrintpyssel-latt-k406-3"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-vi-sar-och-odlar"
+    }
+   ]
+  },
+  {
+   "id": "svp-valborg",
+   "slug": "valborg-forskola",
+   "title": "Valborg och vitsippor",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Tema valborg i förskolan: brasa, vårsång, fåglar",
+   "metaDescription": "{L} aktiviteter för veckan med valborg den 30 april: barnen sjunger in våren, står på säkert avstånd från brasan och övar på att krama ett träd.",
+   "weeks": 1,
+   "why": "Valborgsmässoafton 30 april. Brasan är de vuxnas; barnen sjunger, håller avståndet och letar vitsippor.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Fåglar",
+     "goal": "Barnet benämner några fåglar och lyssnar på deras läten.",
+     "activity": "Ligg på rygg ute och räkna hur många olika läten ni hör.",
+     "titles": {
+      "smabocker-k629-faglar": "Bilderbok: Fåglar",
+      "smabocker-k631-faglar": "Fåglar: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-faglar",
+      "smabocker-k631-faglar"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-valborg"
+    },
+    {
+     "strand": "literacy",
+     "title": "Vårramsan",
+     "goal": "Barnet säger med i en ramsa och hör orden som rimmar.",
+     "activity": "Hitta på en egen rad om våren. Ropa den högt mot skogen.",
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ],
+     "pages": [
+      "rimord-latt-k910-8"
+     ],
+     "lines": [
+      "LPFO.2.2.11",
+      "LPFO.1.7.2",
+      "LPFO.1.7.1"
+     ],
+     "id": "forskola-valborg"
+    },
+    {
+     "strand": "math",
+     "title": "Brasan i kvällen",
+     "goal": "Barnet färglägger efter färg och några få siffror.",
+     "activity": "Måla eld med händerna i rött, gult och orange. Bladet är för de äldsta.",
+     "point": "K:colour-by-number",
+     "types": [
+      "K-393"
+     ],
+     "pages": [
+      "mala-efter-siffror-latt-k393-44-nightcampfire"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-valborg"
+    },
+    {
+     "strand": "science",
+     "title": "Var står vi vid brasan?",
+     "goal": "Barnet vet att vi står långt från elden tillsammans med en vuxen.",
+     "activity": "Lägg en ring av rep på gården. Lägg röda tyger i mitten och öva på att stå utanför.",
+     "point": "P:bonfire-distance",
+     "needs": "sv-theme-6",
+     "hint": "Var står vi vid brasan?",
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.1.7.2"
+     ],
+     "id": "forskola-valborg"
+    },
+    {
+     "strand": "science",
+     "title": "Krama ett träd om du är vilse",
+     "goal": "Barnet vet att det stannar vid ett träd om det går vilse.",
+     "activity": "Välj varsitt träd och krama det. Ropa och lyssna: vi hittar dig!",
+     "point": "K:lost-in-the-forest",
+     "types": [
+      "K-102"
+     ],
+     "pages": [
+      "bildserier-latt-k102-6"
+     ],
+     "lines": [
+      "LPFO.1.8.3"
+     ],
+     "id": "forskola-valborg"
+    },
+    {
+     "strand": "motor",
+     "title": "Framför brasan",
+     "goal": "Barnet hittar det som skiljer två bilder.",
+     "activity": "Bygg en låtsasbrasa av pinnar och papper och sitt runt den och sjung.",
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-399"
+     ],
+     "pages": [
+      "finn-fem-fel-latt-k399-7"
+     ],
+     "lines": [
+      "LPFO.2.2.8"
+     ],
+     "id": "forskola-valborg"
+    }
+   ]
+  },
+  {
+   "id": "svp-bondgarden",
+   "slug": "bondgarden-forskola",
+   "title": "På bondgården",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Tema bondgård i förskolan: kosläpp och ungar",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen låter som djuren, parar ihop mamma och unge, skuttar som kor på kosläpp, bygger en gård av klossar och ritar en ko.",
+   "weeks": 1,
+   "why": "Kosläppen sker under våren, tidigare i söder än i norr. Alla kor i Sverige som ger mjölk ska få gå på bete på sommaren.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Mu, bä och noff!",
+     "goal": "Barnet härmar läten och benämner djuren.",
+     "activity": "Göm er bakom ett lakan och låt. De andra gissar djuret, gärna på flera språk.",
+     "titles": {
+      "smabocker-k629-mubanoff": "Bilderbok: Mu, bä, nöff!",
+      "smabocker-k631-mubanoff": "Mu, bä, nöff! läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-mubanoff",
+      "smabocker-k631-mubanoff"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-bondgarden"
+    },
+    {
+     "strand": "literacy",
+     "title": "Kon ska ut",
+     "goal": "Barnet återger vad som händer när kon släpps ut.",
+     "activity": "Öppna dörren till gården och skutta ut som kor på kosläpp.",
+     "titles": {
+      "smabocker-k629-konskaut": "Bilderbok: Kon ska ut",
+      "smabocker-k631-konskaut": "Kon ska ut: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-konskaut",
+      "smabocker-k631-konskaut"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-bondgarden-konskaut"
+    },
+    {
+     "strand": "literacy",
+     "title": "Vad finns på gården?",
+     "goal": "Barnet använder ord för djur, människor och redskap på gården.",
+     "activity": "Bygg en gård med klossar och leksaksdjur. Lägg korten vid rätt djur.",
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "bildordkort-latt-bondgard-sv-k324-44"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.11"
+     ],
+     "id": "forskola-bondgarden"
+    },
+    {
+     "strand": "math",
+     "title": "Från prick till prick: hönan",
+     "goal": "Barnet följer talen i ordning med stöd.",
+     "activity": "Lägg tal 1-10 på golvet och gå dem i ordning. Bladet är för de äldsta.",
+     "point": "K:dot-to-dot-sequence",
+     "types": [
+      "K-294"
+     ],
+     "pages": [
+      "prick-till-prick-latt-k294-6"
+     ],
+     "lines": [
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-bondgarden"
+    },
+    {
+     "strand": "science",
+     "title": "Djurens ungar",
+     "goal": "Barnet parar ihop mamma och unge.",
+     "activity": "Gå runt och leta efter din mamma: halva gruppen är ungar, den andra halvan är vuxna djur.",
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "pages": [
+      "para-ihop-i-naturen-latt-k205-2"
+     ],
+     "lines": [
+      "LPFO.2.2.22",
+      "LPFO.2.2.20"
+     ],
+     "id": "forskola-bondgarden"
+    },
+    {
+     "strand": "science",
+     "title": "Gårdens djur och vilda djur",
+     "goal": "Barnet sorterar djur på gården och djur i det vilda.",
+     "activity": "Lägg två rockringar på golvet. Vart ska räven?",
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-209"
+     ],
+     "pages": [
+      "sortera-i-naturen-latt-k209-2"
+     ],
+     "lines": [
+      "LPFO.2.2.22"
+     ],
+     "id": "forskola-bondgarden"
+    },
+    {
+     "strand": "motor",
+     "title": "Rita en ko",
+     "goal": "Barnet ritar en ko på sitt eget sätt.",
+     "activity": "Måla stora fläckar på ett lakan först.",
+     "point": "K:how-to-draw",
+     "types": [
+      "K-401"
+     ],
+     "pages": [
+      "rita-steg-for-steg-latt-k401-4"
+     ],
+     "lines": [
+      "LPFO.2.2.9",
+      "LPFO.2.2.7"
+     ],
+     "id": "forskola-bondgarden"
+    }
+   ]
+  },
+  {
+   "id": "svp-smakryp",
+   "slug": "smakryp-forskola",
+   "title": "Småkryp",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Tema småkryp i förskolan: bin, fjärilar, sniglar",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen vänder på stenar, tittar med lupp, räknar ben, följer larven som blir fjäril och hjälper snigeln till jordgubben.",
+   "weeks": 1,
+   "why": "Vänd stenen, titta, lägg tillbaka den. Djuren bor där.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Biet hjälper",
+     "goal": "Barnet berättar varför biet besöker blommorna.",
+     "activity": "Flyg mellan tygblommor med gult pulver på fingrarna. Vad händer med pulvret?",
+     "titles": {
+      "smabocker-k629-biethjalper": "Bilderbok: Biet och blomman",
+      "smabocker-k631-biethjalper": "Biet och blomman: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-biethjalper",
+      "smabocker-k631-biethjalper"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-smakryp"
+    },
+    {
+     "strand": "literacy",
+     "title": "I gräset",
+     "goal": "Barnet benämner småkryp det har sett.",
+     "activity": "Lägg ett rep i en ring i gräset. Allt som rör sig i ringen är ert.",
+     "titles": {
+      "smabocker-k629-igraset": "Bilderbok: I gräset",
+      "smabocker-k631-igraset": "I gräset: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-igraset",
+      "smabocker-k631-igraset"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-smakryp-igraset"
+    },
+    {
+     "strand": "math",
+     "title": "Ben eller inga ben?",
+     "goal": "Barnet räknar benen på ett kryp.",
+     "activity": "Räkna benen på en myra i lupp och på en bild. Hur många ben har två kompisar tillsammans?",
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "pages": [
+      "sortera-i-naturen-latt-k973-7"
+     ],
+     "lines": [
+      "LPFO.2.2.22",
+      "LPFO.2.2.23",
+      "LPFO.1.8.3"
+     ],
+     "id": "forskola-smakryp"
+    },
+    {
+     "strand": "science",
+     "title": "Småkryp på gården",
+     "goal": "Barnet undersöker om krypet har ben.",
+     "activity": "Titta i en burk med lupp i lock. Släpp ut djuret där ni hittade det.",
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "pages": [
+      "sortera-i-naturen-latt-k973-6"
+     ],
+     "lines": [
+      "LPFO.2.2.22",
+      "LPFO.2.2.23",
+      "LPFO.1.8.3"
+     ],
+     "id": "forskola-smakryp-2"
+    },
+    {
+     "strand": "science",
+     "title": "Från larv till fjäril",
+     "goal": "Barnet lägger ägg, larv, puppa och fjäril i ordning.",
+     "activity": "Bli larver, rulla in er i en filt och veckla ut vingarna.",
+     "point": "P:caterpillar-to-butterfly",
+     "types": [
+      "K-996"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.20",
+      "LPFO.2.2.22"
+     ],
+     "id": "forskola-smakryp"
+    },
+    {
+     "strand": "motor",
+     "title": "Snigeln till jordgubben",
+     "goal": "Barnet hittar en väg i lugn takt.",
+     "activity": "Gå genom rummet så långsamt som en snigel. Vad hinner man se när det går så sakta?",
+     "point": "K:mazes",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintpyssel-latt-k405-3"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-smakryp"
+    }
+   ]
+  },
+  {
+   "id": "svp-vid-dammen",
+   "slug": "vid-dammen-forskola",
+   "title": "Vid dammen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Tema damm och grodor i förskolan",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen hoppar som grodor, tar reda på var grodan bor och vad djuren äter, gissar djurgåtor och ritar en egen groda.",
+   "weeks": 1,
+   "why": "Vid vatten gäller alltid armlängds avstånd till en vuxen. Alla groddjur i Sverige är fridlysta: titta, flytta inte.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Gåtor om djur",
+     "goal": "Barnet gissar ett djur av ledtrådar och gör en egen gåta.",
+     "activity": "Göm ett djur i en påse och ge tre ledtrådar. Låt barnen göra likadant.",
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ],
+     "pages": [
+      "gissa-ordet-latt-k928-8"
+     ],
+     "lines": [
+      "LPFO.2.2.11"
+     ],
+     "id": "forskola-vid-dammen"
+    },
+    {
+     "strand": "literacy",
+     "title": "Groda, ödla och sköldpadda",
+     "goal": "Barnet använder orden för några djur.",
+     "activity": "Dra ett kort och rör er som djuret. De andra gissar.",
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "bildordkort-latt-reptiler-och-groddjur-k324-70"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.11"
+     ],
+     "id": "forskola-vid-dammen"
+    },
+    {
+     "strand": "math",
+     "title": "Ankan i dammen",
+     "goal": "Barnet färglägger efter färg och några få siffror.",
+     "activity": "Låt badankor flyta i en balja. Hur många får plats?",
+     "point": "K:colour-by-number",
+     "types": [
+      "K-393"
+     ],
+     "pages": [
+      "mala-efter-siffror-latt-k393-2-duckpond"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-vid-dammen"
+    },
+    {
+     "strand": "science",
+     "title": "Var bor grodan?",
+     "goal": "Barnet kopplar grodan till en plats med vatten och skydd.",
+     "activity": "Gör en damm av blått tyg, stenar och gräs på en bricka.",
+     "point": "K:animal-home",
+     "types": [
+      "K-692"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.22",
+      "LPFO.2.2.25",
+      "LPFO.2.2.20"
+     ],
+     "id": "forskola-vid-dammen"
+    },
+    {
+     "strand": "science",
+     "title": "Vad äter djuren?",
+     "goal": "Barnet parar ihop ett djur med det som djuret äter.",
+     "activity": "Lek matdags på zoo och bondgård med gosedjur och låtsasmat.",
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "pages": [
+      "djurens-livsmiljoer-latt-k691-6"
+     ],
+     "lines": [
+      "LPFO.2.2.22",
+      "LPFO.2.2.20"
+     ],
+     "id": "forskola-vid-dammen"
+    },
+    {
+     "strand": "motor",
+     "title": "Rita en groda",
+     "goal": "Barnet ritar en groda på sitt eget sätt.",
+     "activity": "Hoppa från näckrosblad till näckrosblad av tyg innan ni ritar.",
+     "point": "K:how-to-draw",
+     "types": [
+      "K-403"
+     ],
+     "pages": [
+      "rita-steg-for-steg-latt-k403-7"
+     ],
+     "lines": [
+      "LPFO.2.2.9",
+      "LPFO.2.2.7"
+     ],
+     "id": "forskola-vid-dammen"
+    }
+   ]
+  },
+  {
+   "id": "svp-trafik-och-fordon",
+   "slug": "trafik-och-fordon-forskola",
+   "title": "Trafik och fordon",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Tema trafik i förskolan: bilar, cyklar, trafikljus",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen leker trafikljus, provar bilar på ramp, jämför tungt och lätt och övar på att stanna vid kanten.",
+   "weeks": 1,
+   "why": "En vuxen har alltid ansvaret i trafiken. Barnen övar på att stanna, titta och hålla handen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Vi åker",
+     "goal": "Barnet berättar hur det tar sig till förskolan.",
+     "activity": "Ställ stolar på rad till en buss. Vem kör, och vart ska vi?",
+     "titles": {
+      "smabocker-k629-viaker": "Bilderbok: Vi åker!",
+      "smabocker-k631-viaker": "Vi åker! läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-viaker",
+      "smabocker-k631-viaker"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-trafik-och-fordon"
+    },
+    {
+     "strand": "literacy",
+     "title": "Röd, gul och grön",
+     "goal": "Barnet kopplar färgerna till stanna, vänta och gå.",
+     "activity": "Lek trafikljus med tre tyger: gå på grönt, frys på rött.",
+     "titles": {
+      "smabocker-k629-rodgulochgron": "Bilderbok: Röd, gul och grön",
+      "smabocker-k631-rodgulochgron": "Röd, gul och grön: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-rodgulochgron",
+      "smabocker-k631-rodgulochgron"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-trafik-och-fordon-rodgulochgron"
+    },
+    {
+     "strand": "math",
+     "title": "Tung eller lätt bil?",
+     "goal": "Barnet jämför vikt på fordon.",
+     "activity": "Lyft en leksaksbil och en trälåda. Hur kan vi veta vilken som är tyngst?",
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ],
+     "pages": [
+      "matning-latt-fordon-k038-3"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.19"
+     ],
+     "id": "forskola-trafik-och-fordon"
+    },
+    {
+     "strand": "science",
+     "title": "Trafikljuset",
+     "goal": "Barnet vet vad man gör när det är rött och grönt.",
+     "activity": "Gå en kort promenad och stanna vid varje kant: stanna, titta, lyssna.",
+     "point": "K:road-safety",
+     "types": [
+      "K-369"
+     ],
+     "pages": [
+      "trafikmarken-och-trafikregler-latt-k369-7"
+     ],
+     "lines": [
+      "LPFO.2.2.7"
+     ],
+     "id": "forskola-trafik-och-fordon"
+    },
+    {
+     "strand": "science",
+     "title": "Bilen på rampen",
+     "goal": "Barnet provar hur bilen rullar när rampen ändras.",
+     "activity": "Luta en bräda mot en, två och tre klossar. Märk ut hur långt bilen rullar.",
+     "point": "K:ramp-to-target",
+     "types": [
+      "K-697"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.1.9.2",
+      "LPFO.2.2.25",
+      "LPFO.2.2.22"
+     ],
+     "id": "forskola-trafik-och-fordon"
+    },
+    {
+     "strand": "motor",
+     "title": "Rita ett tåg",
+     "goal": "Barnet ritar ett tåg av enkla former.",
+     "activity": "Tejpa ett spår på golvet och kör. Tåget får så många vagnar som barnen vill.",
+     "point": "K:how-to-draw",
+     "types": [
+      "K-403"
+     ],
+     "pages": [
+      "rita-steg-for-steg-latt-k403-2"
+     ],
+     "lines": [
+      "LPFO.2.2.9",
+      "LPFO.2.2.7"
+     ],
+     "id": "forskola-trafik-och-fordon"
+    }
+   ]
+  },
+  {
+   "id": "svp-vart-naromrade",
+   "slug": "vart-naromrade-forskola",
+   "title": "Vårt närområde",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Tema närmiljö i förskolan: bibliotek och yrken",
+   "metaDescription": "{L} aktiviteter för en vecka: barnen går till biblioteket, läser skyltar, gör en karta över vägen och lär sig när man ringer 112.",
+   "weeks": 1,
+   "why": "Gå ut och hälsa på: biblioteket, brandstationen, affären. Yrkena visas av alla slags människor.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "På biblioteket",
+     "goal": "Barnet berättar vad man gör på biblioteket.",
+     "activity": "Låna böcker på riktigt, gärna på flera språk. Varje barn väljer en.",
+     "titles": {
+      "smabocker-k629-pabiblioteket": "Bilderbok: På biblioteket",
+      "smabocker-k631-pabiblioteket": "På biblioteket: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-pabiblioteket",
+      "smabocker-k631-pabiblioteket"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-vart-naromrade"
+    },
+    {
+     "strand": "literacy",
+     "title": "Skyltar runt oss",
+     "goal": "Barnet känner igen en skylt och berättar vad den betyder.",
+     "activity": "Fotografera skyltar på promenaden. Gör en egen skylt till avdelningen.",
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ],
+     "pages": [
+      "bokstavskunskap-latt-k905-6"
+     ],
+     "lines": [
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-vart-naromrade"
+    },
+    {
+     "strand": "math",
+     "title": "Kartan över vår väg",
+     "goal": "Barnet använder en enkel karta.",
+     "activity": "Rita vägen på ett stort papper efter promenaden. Ställ ut klossar som hus.",
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "pages": [
+      "kartor-och-vaderstreck-latt-k723-6"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-vart-naromrade"
+    },
+    {
+     "strand": "science",
+     "title": "Vem jobbar med vad?",
+     "goal": "Barnet kopplar en person till ett redskap.",
+     "activity": "Bjud in en förälder att visa en sak från sitt arbete.",
+     "point": "K:community-helpers",
+     "types": [
+      "K-213"
+     ],
+     "pages": [
+      "para-ihop-i-naturen-latt-k213-2"
+     ],
+     "lines": [
+      "LPFO.2.2.8",
+      "LPFO.2.2.24",
+      "LPFO.2.1.5"
+     ],
+     "id": "forskola-vart-naromrade"
+    },
+    {
+     "strand": "science",
+     "title": "Brandkårens saker",
+     "goal": "Barnet berättar vad brandkåren använder.",
+     "activity": "Rulla ut en trädgårdsslang och släck låtsaseldar på gården.",
+     "point": "P:fire-brigade-kit",
+     "types": [
+      "K-994"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.24",
+      "LPFO.2.2.8"
+     ],
+     "id": "forskola-vart-naromrade"
+    },
+    {
+     "strand": "science",
+     "title": "Vi ringer 112",
+     "goal": "Barnet hämtar en vuxen och vet att 112 är för nödlägen.",
+     "activity": "Öva på en avstängd telefon: Vad heter du? Var är du? Vad har hänt?",
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "pages": [
+      "sortera-i-naturen-latt-k970-6"
+     ],
+     "lines": [
+      "LPFO.2.2.11",
+      "LPFO.2.1.2"
+     ],
+     "id": "forskola-vart-naromrade"
+    },
+    {
+     "strand": "motor",
+     "title": "Brandmannen till bilen",
+     "goal": "Barnet hittar vägen fram.",
+     "activity": "Bygg en väg av tejp på golvet och kör till larmet.",
+     "point": "K:mazes",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintpyssel-latt-k405-8"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-vart-naromrade"
+    }
+   ]
+  },
+  {
+   "id": "svp-nationaldagen",
+   "slug": "nationaldagen-forskola",
+   "title": "Sveriges nationaldag",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Sveriges nationaldag i förskolan: 6 juni",
+   "metaDescription": "{L} aktiviteter för veckan med nationaldagen den 6 juni: barnen färglägger flaggan, ritar flaggor som är viktiga för dem och röstar om festens lek.",
+   "weeks": 1,
+   "why": "6 juni är Sveriges nationaldag, och helgdag sedan 2005. Dagen är till för alla som bor här; barnets andra flaggor får plats bredvid.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "I skärgården",
+     "goal": "Barnet berättar om en plats i Sverige som det känner till.",
+     "activity": "Visa bilder från platser där barnen har varit. Skogen bakom förskolan räknas också.",
+     "titles": {
+      "smabocker-k629-iskargarden": "Bilderbok: I skärgården",
+      "smabocker-k631-iskargarden": "I skärgården: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-iskargarden",
+      "smabocker-k631-iskargarden"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-nationaldagen"
+    },
+    {
+     "strand": "math",
+     "title": "Vi räknar in festen",
+     "goal": "Barnet räknar rörelser tillsammans med gruppen.",
+     "activity": "Gå i fest-tåg över gården och stanna för varje rörelse.",
+     "point": "K:move-and-count",
+     "types": [
+      "K-088"
+     ],
+     "pages": [
+      "rakna-bilder-latt-k088-10"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.1.8.2"
+     ],
+     "id": "forskola-nationaldagen"
+    },
+    {
+     "strand": "science",
+     "title": "Flaggan och mina flaggor",
+     "goal": "Barnet känner igen Sveriges flagga och visar en flagga som är viktig för den själv.",
+     "activity": "Gör en girland med svenska flaggan och barnens egna flaggor, verkliga och påhittade.",
+     "point": "P:our-flag",
+     "needs": "sv-theme-16",
+     "hint": "Flaggan och mina flaggor",
+     "lines": [
+      "LPFO.1.7.2",
+      "LPFO.2.2.13",
+      "LPFO.2.2.1"
+     ],
+     "id": "forskola-nationaldagen"
+    },
+    {
+     "strand": "science",
+     "title": "Vad ska vi göra på festen?",
+     "goal": "Barnet röstar och ser vad gruppen bestämde.",
+     "activity": "Rösta först på bladet, sedan med klossar om två riktiga förslag till festen.",
+     "point": "K:class-vote",
+     "types": [
+      "K-726"
+     ],
+     "pages": [
+      "diagram-latt-k726-10"
+     ],
+     "lines": [
+      "LPFO.2.3.3",
+      "LPFO.2.3.4",
+      "LPFO.2.3.1"
+     ],
+     "id": "forskola-nationaldagen"
+    },
+    {
+     "strand": "science",
+     "title": "Stad och land",
+     "goal": "Barnet jämför staden och landet och berättar var det bor.",
+     "activity": "Bygg en stad och en by av klossar och kör en buss däremellan.",
+     "point": "K:town-and-country",
+     "types": [
+      "K-777"
+     ],
+     "pages": [
+      "sortera-kategorier-latt-k777-6"
+     ],
+     "lines": [
+      "LPFO.2.2.8"
+     ],
+     "id": "forskola-nationaldagen"
+    },
+    {
+     "strand": "motor",
+     "title": "En dag i parken",
+     "goal": "Barnet hittar det som skiljer två bilder.",
+     "activity": "Ha picknick på gården. Låt någon flytta en sak på filten medan alla blundar.",
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-399"
+     ],
+     "pages": [
+      "finn-fem-fel-latt-k399-5"
+     ],
+     "lines": [
+      "LPFO.2.2.8"
+     ],
+     "id": "forskola-nationaldagen"
+    }
+   ]
+  },
+  {
+   "id": "svp-sommar-och-midsommar",
+   "slug": "sommar-och-midsommar-forskola",
+   "title": "Sommar, hav och midsommar",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Tema sommar i förskolan: midsommar och hav",
+   "metaDescription": "{L} aktiviteter för två veckor: barnen binder kransar, dansar små grodorna, bygger sandslott och lär sig att alltid ha en vuxen vid vattnet.",
+   "weeks": 2,
+   "why": "Midsommarafton är alltid en fredag mellan 19 och 25 juni; många förskolor firar några dagar tidigare. Sista temat: avsluta med det barnen vill göra igen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "title": "Midsommar",
+     "goal": "Barnet berättar om stången, dansen och jordgubbarna.",
+     "activity": "Klä en liten stång med löv och blommor och dansa Små grodorna.",
+     "titles": {
+      "smabocker-k629-midsommar": "Bilderbok: Midsommar",
+      "smabocker-k631-midsommar": "Midsommar: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-midsommar",
+      "smabocker-k631-midsommar"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-sommar-och-midsommar"
+    },
+    {
+     "strand": "literacy",
+     "title": "Till stranden",
+     "goal": "Barnet berättar vad man tar med till stranden.",
+     "activity": "Packa en strandväska. Vad behöver vi för att alla ska ha det bra?",
+     "titles": {
+      "smabocker-k629-tillstranden": "Bilderbok: Till stranden",
+      "smabocker-k631-tillstranden": "Till stranden: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-tillstranden",
+      "smabocker-k631-tillstranden"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-sommar-och-midsommar-tillstranden"
+    },
+    {
+     "strand": "literacy",
+     "title": "Vi plockar blåbär",
+     "goal": "Barnet vet att man smakar på bär först när en vuxen har sagt ja.",
+     "activity": "Låt en bärmugg gå runt. Fråga alltid: Får jag äta det här?",
+     "titles": {
+      "smabocker-k629-viplockarblabar": "Bilderbok: Vi plockar blåbär",
+      "smabocker-k631-viplockarblabar": "Vi plockar blåbär: läs och prata"
+     },
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smabocker-k629-viplockarblabar",
+      "smabocker-k631-viplockarblabar"
+     ],
+     "lines": [
+      "LPFO.2.2.12",
+      "LPFO.2.2.10"
+     ],
+     "id": "forskola-sommar-och-midsommar-viplockarblabar"
+    },
+    {
+     "strand": "math",
+     "title": "Midsommarkransen",
+     "goal": "Barnet fortsätter ett mönster av blommor och blad.",
+     "activity": "Bind en stor krans tillsammans av vanliga blommor från en äng där man får plocka.",
+     "point": "P:flower-wreath-pattern",
+     "needs": "sv-theme-7",
+     "hint": "Midsommarkransen",
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.1.7.2"
+     ],
+     "id": "forskola-sommar-och-midsommar"
+    },
+    {
+     "strand": "math",
+     "title": "Sandslottet",
+     "goal": "Barnet färglägger efter färg och några få siffror.",
+     "activity": "Bygg med våt och torr sand. Vilken håller formen?",
+     "point": "K:colour-by-number",
+     "types": [
+      "K-393"
+     ],
+     "pages": [
+      "mala-efter-siffror-latt-k393-24-beachsandcastle"
+     ],
+     "lines": [
+      "LPFO.2.2.18",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-sommar-och-midsommar"
+    },
+    {
+     "strand": "science",
+     "title": "Alltid en vuxen vid vattnet",
+     "goal": "Barnet vet att det går till vattnet bara med en vuxen och med flytväst.",
+     "activity": "Prova flytvästar på land. Håll ut armen: så nära ska en vuxen vara.",
+     "point": "P:safe-at-the-water",
+     "needs": "sv-theme-19",
+     "hint": "Alltid en vuxen vid vattnet",
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.2"
+     ],
+     "id": "forskola-sommar-och-midsommar"
+    },
+    {
+     "strand": "science",
+     "title": "Solen värmer",
+     "goal": "Barnet känner skillnad på sol och skugga.",
+     "activity": "Lägg en sten i solen och en i skuggan. Känn på dem efter mellanmålet.",
+     "point": "K:sun-warms",
+     "types": [
+      "K-703"
+     ],
+     "sibling": true,
+     "lines": [
+      "LPFO.2.2.22"
+     ],
+     "id": "forskola-sommar-och-midsommar"
+    },
+    {
+     "strand": "science",
+     "title": "Trygg sommarlek",
+     "goal": "Barnet säger var det är tryggt att leka.",
+     "activity": "Gå runt gården och sätt en grön klämma där det är bra att leka.",
+     "point": "K:safe-places-to-play",
+     "types": [
+      "K-804"
+     ],
+     "pages": [
+      "hygien-och-goda-vanor-latt-k804-6"
+     ],
+     "lines": [
+      "LPFO.2.2.7"
+     ],
+     "id": "forskola-sommar-och-midsommar"
+    },
+    {
+     "strand": "motor",
+     "title": "Glassdag",
+     "goal": "Barnet följer vågor och bågar med handen.",
+     "activity": "Rita vågor i sanden med en pinne, så långt armen räcker.",
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-431"
+     ],
+     "pages": [
+      "spara-bilder-latt-k431-2"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.12"
+     ],
+     "id": "forskola-sommar-och-midsommar"
+    },
+    {
+     "strand": "motor",
+     "title": "Labyrinten i havet",
+     "goal": "Barnet hittar en väg och färglägger.",
+     "activity": "Simma som fiskar mellan tyger på gräsmattan.",
+     "point": "K:mazes",
+     "types": [
+      "K-413"
+     ],
+     "pages": [
+      "labyrintpyssel-latt-k413-5"
+     ],
+     "lines": [
+      "LPFO.2.2.7",
+      "LPFO.2.2.18"
+     ],
+     "id": "forskola-sommar-och-midsommar"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "P": [
+   "svp-valkommen",
+   "svp-jag-ar-jag",
+   "svp-kanslor",
+   "svp-familj",
+   "svp-applen-och-skord",
+   "svp-i-hostskogen",
+   "svp-skogens-djur",
+   "svp-varlden-hos-oss",
+   "svp-morker-och-ljus",
+   "svp-husdjur",
+   "svp-barnkonventionen",
+   "svp-bygg",
+   "svp-advent",
+   "svp-lucia",
+   "svp-jul-och-hogtider",
+   "svp-vinter-och-sno",
+   "svp-klader",
+   "svp-samernas-nationaldag",
+   "svp-frisk-och-stark",
+   "svp-rorelse-och-lek",
+   "svp-bageri-och-semlor",
+   "svp-rymden",
+   "svp-vatten",
+   "svp-sagor-och-teater",
+   "svp-vartecken",
+   "svp-pask",
+   "svp-radda-om-naturen",
+   "svp-vi-sar-och-odlar",
+   "svp-valborg",
+   "svp-bondgarden",
+   "svp-smakryp",
+   "svp-vid-dammen",
+   "svp-trafik-och-fordon",
+   "svp-vart-naromrade",
+   "svp-nationaldagen",
+   "svp-sommar-och-midsommar"
+  ]
+ }
+}

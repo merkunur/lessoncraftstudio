@@ -87,7 +87,7 @@ const LANG = {
     // DMT, AVI, doorstroomtoets, eindtoets, "de M-toets / de E-toets"); "kleutertoets" is the test schools may no longer give
     banned: L('gratis|kosteloos|kosteloze|percentiel\\p{L}*|diagnos\\p{L}*|diagnostisch\\p{L}*|cito\\p{L}*|iep|dmt|avi|leerlingvolgsysteem|doorstroomtoets\\p{L}*|eindtoets\\p{L}*|kleutertoets\\p{L}*|officieel|officiële'),
     stopRule: [L('na de eerste stap'), L('twee opgaven')],
-    entryWords: [L('wat het kind al kan'), L('niet wat je al hebt behandeld')],
+    entryWords: [L('wat het kind al kan'), L('niet wat al aan bod is geweest')],
     // none: groep 2 is compulsory school (from the age of five), so every child arrives in groep 3 from groep 2
     entryGrades: [],
     notStandardized: L('geen gestandaardiseerde toets'),

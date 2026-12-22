@@ -29277,9 +29277,9 @@
       "lc": 13
     },
     "sv": {
-      "syl": 2,
-      "pat": "CVCCVC",
-      "lc": 6
+      "syl": 4,
+      "pat": "CVCCCVCCVCCV",
+      "lc": 12
     },
     "da": {
       "syl": 3,

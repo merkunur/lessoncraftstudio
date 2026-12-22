@@ -38,6 +38,7 @@ function makePatternType(cfg) {
       const rng = ctx.rng;
       const pool = labelSafeNouns(theme);
       const cards = [];
+      let firstPlace = 0;
       const truth = [];
 
       for (let i = 0; i < d.rows; i++) {
@@ -57,7 +58,9 @@ function makePatternType(cfg) {
           const n = slot.pictures(ctx, [rng.pick(pool)], pool, theme, role)[0];
           const src = fileUri(theme, n.noun);
           if (attribute === 'size') {
-            elements.A = { src, px: 60, tap: tap(0) }; elements.B = { src, px: 34, tap: tap(0) };
+            // some rows start with the small picture: else every row of a page has the answer 'big' (2026-12-22)
+            const small1 = [0, 1, 1, 0, 1][i % 5] === 1;
+            elements.A = { src, px: small1 ? 34 : 60, tap: tap(0) }; elements.B = { src, px: small1 ? 60 : 34, tap: tap(0) };
           } else if (attribute === 'flip') {
             elements.A = { src, px, tap: tap(0) }; elements.B = { src, px, flip: true, tap: tap(0) };
           } else if (attribute === 'count') {
@@ -89,9 +92,19 @@ function makePatternType(cfg) {
             slotPx = Math.min(64, d.rows >= 5 ? 42 : 64, Math.floor((STAGE_W - (slotCount - 1) * 8) / slotCount));
           }
         }
-        const chipPx = stack ? STACK_CHIP : CHIP, chipIcon = stack ? 40 : 46;
+        // big and small (2026-12-22): the same cap cut both to 28 px, so every row of the live page showed one size and had no
+        // answer. The slot takes all the room there is (four rows: the sequence over the whole stage, the choices under it;
+        // five rows: one line), and the small picture is always 55 % of the big one, in the slots and in the choices.
+        if (attribute === 'size') {
+          stack = d.rows < 5 && slotCount > 7;
+          slotPx = Math.min(64, Math.floor(((stack ? STAGE_W : rowAvail) - (slotCount - 1) * 8) / slotCount));
+        }
+        const SMALL = 0.55;
+        const roomy = attribute === 'size' && stack;   // four rows: the choices have the height of the card
+        const chipPx = roomy ? 66 : stack ? STACK_CHIP : CHIP, chipIcon = roomy ? 46 : attribute === 'size' ? 42 : stack ? 40 : 46;
         const slotStyle = `width:${slotPx}px;height:${slotPx}px`;
-        const iconFit = (wanted) => Math.min(wanted, slotPx - 12);
+        const iconFit = (wanted) => attribute === 'size' ? Math.round((slotPx - 8) * (wanted === 60 ? 1 : SMALL)) : Math.min(wanted, slotPx - 12);
+        const chipFit = (wanted) => attribute === 'size' ? Math.round(chipIcon * (wanted === 60 ? 1 : SMALL)) : Math.min(wanted, chipIcon);
 
         // growing pattern levels (2026-09-27): it always showed 1,2,3 → ? at every
         // level. Level 2 keeps exactly that (published level; snapshot-proven).
@@ -183,7 +196,7 @@ function makePatternType(cfg) {
           choices = rng.shuffle(opts).map((sym) => {
             const e = elements[sym];
             return {
-              html: `<img class="ws-icon" src="${e.src}" alt=""${e.tap} style="width:${Math.min(e.px, chipIcon)}px;height:${Math.min(e.px, chipIcon)}px${e.flip ? ';transform:scaleY(-1)' : ''}">`,
+              html: `<img class="ws-icon" src="${e.src}" alt=""${e.tap} style="width:${chipFit(e.px)}px;height:${chipFit(e.px)}px${e.flip ? ';transform:scaleY(-1)' : ''}">`,
               correct: false,
               sym,
             };
@@ -194,10 +207,16 @@ function makePatternType(cfg) {
           choices = rng.shuffle(opts).map((sym) => {
             const e = elements[sym];
             return {
-              html: `<img class="ws-icon" src="${e.src}" alt=""${e.tap} style="width:${Math.min(e.px, chipIcon)}px;height:${Math.min(e.px, chipIcon)}px${e.flip ? ';transform:scaleY(-1)' : ''}">`,
+              html: `<img class="ws-icon" src="${e.src}" alt=""${e.tap} style="width:${chipFit(e.px)}px;height:${chipFit(e.px)}px${e.flip ? ';transform:scaleY(-1)' : ''}">`,
               correct: sym === answerSym,
             };
           });
+          // big and small: the place of the right choice changes within a page as its size does; the draw of row 1 decides where it begins
+          if (attribute === 'size') {
+            const at = choices.findIndex((c) => c.correct);
+            if (i === 0) firstPlace = at;
+            else if (at !== (firstPlace + [0, 1, 0, 1, 1][i % 5]) % 2) choices.reverse();
+          }
         }
         const chipHtml = choices.map((c) =>
           `<span class="ws-pattern-chip"${stack ? ` style="width:${chipPx}px;height:${chipPx}px"` : c.box ? ' style="width:80px;height:80px;border-radius:14px"' : ''}${c.correct ? ' data-lcs-correct="1"' : ''}${c.sym ? ` data-lcs-sym="${c.sym}"` : ''}${keyMarks && (c.sym === answerSym || c.sym === answerSym2) ? ` data-lcs-key-badge="${c.sym === answerSym && c.sym === answerSym2 ? (pn + 1) + '·' + (pn + 2) : pn + (c.sym === answerSym ? 1 : 2)}"` : ''}${pairMarks && !keyMarks && c.sym ? ` data-lcs-pair="${chipId(c.sym)}" data-lcs-label="•"${grp}` : ''}>${c.html}</span>`).join('');
@@ -249,6 +268,15 @@ function makePatternType(cfg) {
           const slots = [...seq.children];
           const els = slots.map((s) => s.dataset.lcsBlank !== undefined ? null : s.dataset.lcsEl);
           const blankIdx = slots.findIndex((s) => s.dataset.lcsBlank !== undefined);
+          if (attr === 'size') {
+            // the two sizes must be seen: the big picture at least half as large again as the small one, in the row and in the choices
+            const w = (el) => { const im = el.querySelector('img'); return im ? im.getBoundingClientRect().width : 0; };
+            const a = slots.filter((s) => s.dataset.lcsEl === 'A').map(w), b2 = slots.filter((s) => s.dataset.lcsEl === 'B').map(w);
+            const [big, small] = a[0] > b2[0] ? [a, b2] : [b2, a];
+            if (!big.length || !small.length || Math.min(...big) < 1.5 * Math.max(...small)) fails.push(`row ${i + 1}: big (${Math.min(...big)}) and small (${Math.max(...small)}) look the same`);
+            const c = chips.map(w).sort((x, y) => x - y);
+            if (c.length === 2 && c[1] < 1.5 * c[0]) fails.push(`row ${i + 1}: the two choices look the same`);
+          }
           if (attr === 'count') {
             // growing pattern: visible groups must count 1,2,3,… and the blank
             // declares the next count

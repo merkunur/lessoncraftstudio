@@ -803,13 +803,13 @@
    "grade": "3",
    "subject": "social",
    "metaTitle": "Livsfrågor och religion: lektionsplanering SO åk 3",
-   "metaDescription": "SO åk 3 om livsfrågor och religion: Den barmhjärtige samariern, dilemman, ideal i reklamen, starka känslor och att undersöka en högtid. 5 lektioner på 3 veckor.",
+   "metaDescription": "SO åk 3 om livsfrågor och religion: Den barmhärtige samariern, dilemman, ideal i reklamen, starka känslor och att undersöka en högtid. 5 lektioner på 3 veckor.",
    "weeks": 3,
    "points": [
     {
      "point": "3:good-samaritan",
      "needs": "sv-social-34",
-     "title": "Den barmhjärtige samariern",
+     "title": "Den barmhärtige samariern",
      "line": "SO.1-3.3.7 SO.1-3.1.3"
     },
     {
@@ -1884,14 +1884,14 @@
    "line": "SO.1-3.3.7",
    "rel": "teaches",
    "main": true,
-   "why": "«Den barmhjärtige samariern»: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och …"
+   "why": "«Den barmhärtige samariern»: Några högtider, symboler och berättelser inom kristendom, islam och judendom. Några berättelser ur Bibeln och …"
   },
   {
    "point": "3:good-samaritan",
    "line": "SO.1-3.1.3",
    "rel": "teaches",
    "main": false,
-   "why": "«Den barmhjärtige samariern»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
+   "why": "«Den barmhärtige samariern»: Samtal om och reflektion över moraliska frågor och livsfrågor med betydelse för eleven, till exempel …"
   },
   {
    "point": "3:dilemma-cards",

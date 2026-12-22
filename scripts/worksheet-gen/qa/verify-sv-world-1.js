@@ -32,7 +32,7 @@ const build = (t, lv, s, variant = s) => t.build({ theme: null, difficulty: lv, 
 const FACTS = {
   trad: {
     "match|vassa barr och blå bär": "en",
-    "match|korta barr runt hela kvisten": "gran",
+    "match|korta barr, ett och ett": "gran",
     "match|långa barr, två och två": "tall",
     "match|en lång kotte": "gran",
     "match|blå enbär": "en",
@@ -233,7 +233,7 @@ const FACTS = {
     "ask|Vad behöver fröet för att gro?": "vatten och värme~torr jord och kyla",
     "ask|Vad händer om jorden blir helt torr?": "Växterna vissnar.~Växterna växer fortare.",
     "ask|När kan man så ute?": "när snön är borta~när det är snö på jorden",
-    "ask|Vilken del av rädisan äter vi oftast?": "den röda roten~blomman",
+    "ask|Vilken del av rädisan äter vi oftast?": "den röda knölen~blomman",
     "ask|Vilket frö är krokigt?": "ringblommans~rädisans",
     "ask|Var ska krukan stå när växten är liten?": "där det är ljust~i ett mörkt skåp",
   },
@@ -684,7 +684,7 @@ const FACTS = {
 };
 /** what comes before what: a page may leave a step out, never turn two round */
 const SEQ = {
-  titthal: ['Lägg leksaken i lådan och stäng locket.', 'Titta in i hålet.', 'Öppna luckan och lys med ficklampan.', 'Titta in i hålet igen. Vad ser du nu?'],
+  titthal: ['Lägg leksaken i lådan och stäng locket och luckan.', 'Titta genom hålet.', 'Öppna luckan och lys med ficklampan.', 'Titta genom hålet igen. Vad ser du nu?'],
   mane: ['#mane1', '#mane2', '#mane3', '#mane4'],
   frandjur: ['Fåret har ull.', 'Man klipper ullen.', 'Ullen blir garn.', 'Garnet blir en tröja.', 'Hönan värper.', 'Vi får ägg.', 'Man vispar smeten.', 'Man steker i pannan.'],
   sa: ['Gör ett hål.', 'Lägg i frön.', 'Täck med jord.', 'Vattna.', 'Skörda.'],
@@ -694,24 +694,24 @@ const SEQ = {
   natet: ['Sluta. Svara inte.', 'Sluta. Svara inte och klicka inte.', 'Visa en vuxen.', 'Gå till en vuxen som du litar på.', 'Visa skärmen och berätta vad som har hänt.', 'Blockera tillsammans.', 'Blockera och anmäl tillsammans.'],
   vatten: ['vattenpöl', 'sjö', 'hav', 'bäck', 'å', 'älv'],
   panta: ['Töm burken.', 'Panta den i automaten.', 'Lastbilen hämtar burkarna.', 'Metallen smälts.', 'Det blir nya burkar.'],
-  packa: ['underställ', 'varm tröja', 'overall'],
+  packa: ['underställ', 'varm tröja', 'vinteroverall'],
   ramadan: ['Familjen äter före gryningen.', 'På dagen fastar de vuxna.', 'När solen har gått ner äter alla tillsammans.', 'Månaden är slut. Nu är det fest!'],
   pask: ['Palmsöndag: Jesus rider in i Jerusalem.', 'Skärtorsdag: Jesus äter med sina vänner.', 'Långfredag: Jesus dör på korset.', 'Påskdagen: Graven är tom.'],
-  mose: ['Den lille Mose ligger i en korg i vassen.', 'Mose säger till farao: Släpp mitt folk!', 'Folket går genom havet och blir fritt.', 'I dag minns familjer det vid sederbordet.'],
+  mose: ['Den lille Mose ligger i en korg i vassen.', 'Mose säger till farao: Släpp mitt folk!', 'Folket går genom havet och blir fritt.', 'I dag minns många judiska familjer det vid sederbordet.'],
 };
 /** where the thing is in the picture (share of the width, of the height), looked at on the printed page */
 const PLACE = {
-  kropp: { foten: [0.88, 0.90], magen: [0.89, 0.62], huvudet: [0.20, 0.13], axeln: [0.12, 0.35], armbågen: [0.89, 0.40], knät: [0.12, 0.77] },
-  fasting: { 'i armhålan': [0.11, 0.53], 'i knävecket': [0.12, 0.77], 'vid hårfästet': [0.89, 0.23] },
+  kropp: { foten: [0.85, 0.87], magen: [0.86, 0.60], huvudet: [0.19, 0.125], axeln: [0.115, 0.34], armbågen: [0.86, 0.45], knät: [0.115, 0.74] },
+  fasting: { 'i armhålan': [0.105, 0.51], 'i knävecket': [0.115, 0.74], 'vid hårfästet': [0.86, 0.22] },
   gympa: { 'Vänta tills mattan är tom.': [0.65, 0.78], 'Häng undan tröjan.': [0.94, 0.74], 'Knyt skorna.': [0.37, 0.39], 'Lägg bollen i korgen.': [0.11, 0.84], 'Lägg mattorna tätt ihop.': [0.48, 0.68] },
   isen: { 'vid bryggan': [0.72, 0.80], 'vid vassen': [0.24, 0.65], 'där bäcken rinner ut': [0.58, 0.27] },
-  forr: { 'Här sover två barn.': [0.52, 0.45], 'Hit går man när man behöver kissa.': [0.92, 0.19], 'Här tvättar man kläder.': [0.77, 0.69], 'Här finns vattnet.': [0.37, 0.96], 'Den lyser.': [0.40, 0.45], 'Här lagar man mat.': [0.23, 0.34] },
-  karta: { 'Kiruna ligger långt i norr.': [0.58, 0.12], 'Malmö ligger långt i söder.': [0.11, 0.94], 'Stockholm ligger i öster.': [0.59, 0.68], 'Göteborg ligger i väster.': [0.08, 0.76] },
+  forr: { 'Här sover två barn.': [0.52, 0.45], 'Hit går man när man behöver kissa.': [0.92, 0.19], 'Här tvättar man kläder.': [0.77, 0.69], 'Härifrån tar man vatten att dricka.': [0.37, 0.96], 'Den lyser.': [0.40, 0.45], 'Här lagar man mat.': [0.23, 0.34] },
+  karta: { 'Kiruna ligger långt norrut.': [0.58, 0.12], 'Malmö ligger långt söderut.': [0.11, 0.94], 'Stockholm ligger i öster.': [0.59, 0.68], 'Göteborg ligger i väster.': [0.08, 0.76] },
 };
 /** hours of light in the middle of the solar month, whole hours (21 December: SMHI's and the almanac's values for these places) */
 const DEC = { Stockholm: 6, Malmö: 7, Umeå: 4, Göteborg: 7, Sundsvall: 5 }, LAT = { Stockholm: 59.33, Malmö: 55.61, Umeå: 63.83, Göteborg: 57.71, Sundsvall: 62.39 }, DAY = { september: 264, oktober: 294, november: 325, december: 355, januari: 21, februari: 52 };
 const light = (lat, n) => { const r = Math.PI / 180, dec = -23.44 * r * Math.cos(2 * Math.PI / 365 * (n + 10)), c = (Math.sin(-0.833 * r) - Math.sin(lat * r) * Math.sin(dec)) / (Math.cos(lat * r) * Math.cos(dec)); return 24 / Math.PI * Math.acos(Math.max(-1, Math.min(1, c))); };
-const KR = { pantburk: 2, pantliten: 2, pantstor: 3 }, NEEDS = { sol: ['t-shirt och shorts', 'keps', 'gympaskor'], regn: ['regnkläder', 'gummistövlar', 'sydväst'], snö: ['overall', 'mössa och vantar', 'vinterskor'] };
+const KR = { pantburk: 2, pantliten: 2, pantstor: 3 }, NEEDS = { sol: ['t-shirt och shorts', 'keps', 'gympaskor'], regn: ['regnkläder', 'gummistövlar', 'sydväst'], snö: ['vinteroverall', 'mössa och vantar', 'vinterskor'] };
 const BAG = ['matsäck', 'sittunderlag', 'vattenflaska', 'extra strumpor', 'skräppåse'], HOME = ['lampa', 'surfplatta', 'kudde'];
 /** every answer of these pages is the same on purpose, or the page asks for the child's own thoughts */
 const SAMEKEY = ['alla'], OWN = ['ruta', 'kompis', 'platser'];
@@ -732,15 +732,18 @@ function read(html, extra) {
   return { $, tx, root, mode: String(root.attr('data-dk') || '').replace('c3-s1-noso-w1-', ''), lv: Number(root.attr('data-c3-level')), items, marks, parts, child: norm(words.text()), teacher: norm(Object.entries(parts).map((x) => x.join(' ¶ ')).join(' ¶ ')) };
 }
 function faults(html, extra) {
-  const p = read(html, extra), f = new Set(), bad = (m) => f.add(m), m = p.mode, $ = p.$, all = p.child + ' ¶ ' + p.teacher, facit = p.parts.Facit || '', flat = norm(facit), T = FACTS[m] || {};
+  const p = read(html, extra), f = new Set(), bad = (m) => f.add(m), m = p.mode, $ = p.$, $raw = [...html.matchAll(/<text[^>]*>(\d+)<\/text>/g)].map((x) => x[1]), all = p.child + ' ¶ ' + p.teacher, facit = p.parts.Facit || '', flat = norm(facit), T = FACTS[m] || {};
   if (!m || !p.lv) bad('no page');
   if (/undefined|NaN|\[object|\bnull\b|””|\s,|\.\.(?!\.)|\$\{| \./.test(all)) bad('the text has a hole: ' + (all.match(/.{0,20}(undefined|NaN|\[object|\bnull\b|””|\s,|\.\.(?!\.)|\$\{| \.).{0,20}/) || [''])[0]);
   if (/[\u{1F000}-\u{1FFFF}\u2705\u274C]/u.test(all)) bad('an emoji');
   if (!(p.parts['Så gör ni'] || '').trim() || Object.values(p.parts).some((x) => !x.trim())) bad('the page for the teacher is not whole');
   if (/¶ 0 |\b0 till\b/.test(all) || $('#c .c3-num').filter((_, e) => p.tx(e) === '0').length) bad('a part with the number 0');
   if (p.items.length && !facit) bad('no key');
+  // the key is read in one breath: no full stop before a colon, a comma or a dash, and no pair that says the same thing twice
+  if (/[.!?][:,;](?!\))|[.] –/.test(facit)) bad('two marks beside each other in the key: ' + facit.match(/.{0,20}([.!?][:,;]|[.] –)/)[0]); for (const x of facit.split(/ · |\n/)) { const [a, b] = norm(x).replace(/^\S+[.:] /, '').split(' – '); if (b && norm(a).toLowerCase() === norm(b).toLowerCase()) bad('the key says the same on both sides: ' + x); }
+  if (/Skriva:/.test(facit)) bad('an example without the word example');
   const nums = {}, grid = m === 'rum' ? $('#c [data-w1-part="art"] .l2-card').map((_, e) => p.tx(e)).get() : null;
-  const inKey = (w, what) => { if (!flat.toLowerCase().includes(norm(w).toLowerCase())) bad(`the key does not name ${what || w}`); };
+  const inKey = (w, what) => { if (!flat.toLowerCase().includes(norm(w).toLowerCase().replace(/\.$/, ''))) bad(`the key does not name ${what || w}`); };
   for (const it of p.items) {
     const R = it.opts.filter((o) => o.right).map((o) => o.w);
     if (new Set(it.opts.map((o) => o.w)).size !== it.opts.length && it.kind !== 'sort') bad('an answer twice: ' + (it.q || it.h));
@@ -756,11 +759,12 @@ function faults(html, extra) {
     if (/^n\d/.test(it.id)) { const S = SEQ[m]; (nums[it.kind + it.h] = nums[it.kind + it.h] || []).push([Number(it.key), it.q]); if (!S || !S.includes(it.q)) bad('no place in the order for: ' + it.q); continue; }
     // letters in a picture
     if (/^b\d/.test(it.id)) { const P = (PLACE[m] || {})[it.q], c = (p.marks[it.key] || []); if (!P) bad('no place known for: ' + it.q); else if (c.length !== 1) bad(`the letter ${it.key} stands ${c.length} times in the picture`); else if (Math.hypot(c[0][0] - P[0], c[0][1] - P[1]) > 0.03) bad(`${it.q} is not at ${it.key}`); if (!new RegExp('(: |' + it.q.split(' ')[0] + ' )' + it.key + '\\b').test(flat)) bad('the key does not give the letter of ' + it.q); continue; }
-    if (m === 'rum') { const q = it.q.match(/^Vad finns (närmast till höger om|närmast till vänster om|rakt under|mellan) (\S+?)(?: och (\S+?))?\?$/), ix = (w) => grid.indexOf(w); if (!q || grid.length !== 8) { bad('the map or the question cannot be read: ' + it.q); continue; }
-      const i = ix(q[2]), a = q[1].includes('höger') ? (i % 4 < 3 ? grid[i + 1] : '') : q[1].includes('vänster') ? (i % 4 ? grid[i - 1] : '') : q[1] === 'rakt under' ? (i < 4 ? grid[i + 4] : '') : (() => { const j = ix(q[3]); return Math.floor(i / 4) === Math.floor(j / 4) && Math.abs(i - j) === 2 ? grid[(i + j) / 2] : ''; })(); if (!a || a !== R[0]) bad(`the map says ${a}: ${it.q} ${R[0]}`); inKey(R[0]); continue; }
+    if (m === 'rum') { const q = it.q.match(/^Vad finns (närmast till höger om|närmast till vänster om|rakt nedanför|mellan) (\S+?)(?: och (\S+?))?(?: på kartan)?\?$/), ix = (w) => grid.indexOf(w); if (!q || grid.length !== 8) { bad('the map or the question cannot be read: ' + it.q); continue; }
+      const i = ix(q[2]), a = q[1].includes('höger') ? (i % 4 < 3 ? grid[i + 1] : '') : q[1].includes('vänster') ? (i % 4 ? grid[i - 1] : '') : q[1] === 'rakt nedanför' ? (i < 4 ? grid[i + 4] : '') : (() => { const j = ix(q[3]); return Math.floor(i / 4) === Math.floor(j / 4) && Math.abs(i - j) === 2 ? grid[(i + j) / 2] : ''; })(); if (!a || a !== R[0]) bad(`the map says ${a}: ${it.q} ${R[0]}`); inKey(R[0]); continue; }
     if (m === 'dagen') { const ort = Object.keys(LAT).find((o) => p.child.includes('ljust i ' + o)), tab = [...p.child.matchAll(/(september|oktober|november|december|januari|februari) ?(\d+) timmar/g)].map((x) => [x[1], Number(x[2])]); if (!ort || tab.length < 4) { bad('no table of hours'); continue; }
       tab.forEach(([mo, h]) => { if (Math.abs(light(LAT[ort], DAY[mo]) - h) > 0.75) bad(`${ort} in ${mo}: ${h} hours`); }); const d = tab.find((x) => x[0] === 'december'); if (!d || d[1] !== DEC[ort]) bad(`21 December in ${ort} is about ${DEC[ort]} hours`);
-      const by = tab.slice().sort((a, b) => a[1] - b[1]), mo = (it.q.match(/i (\S+)\?$/) || [])[1]; let a; if (/Hur många/.test(it.q)) a = `${(tab.find((x) => x[0] === mo) || [])[1]} timmar`; else if (/kortaste/.test(it.q)) a = by[0][1] < by[1][1] ? by[0][0] : 'two'; else if (/längsta/.test(it.q)) a = by[by.length - 1][1] > by[by.length - 2][1] ? by[by.length - 1][0] : 'two'; else if (/längst i december/.test(it.q)) a = 'natten'; else if (/september till december/.test(it.q)) a = 'De blir kortare.'; if (a !== R[0]) bad(`${it.q} ${a}, not ${R[0]}`); inKey(R[0]); continue; }
+      const top = Math.max(...$raw.map(Number).filter((x) => x <= 24)), need = Math.max(light(LAT[ort], p.lv === 3 ? 111 : 0), ...tab.map((x) => x[1])); if (!(top >= Math.ceil(need) + 1)) bad(`the bars end at ${top}, an answer may be ${Math.ceil(need)}`);
+      const by = tab.slice().sort((a, b) => a[1] - b[1]), mo = (it.q.match(/i (\S+)\?$/) || [])[1]; let a; if (/Hur många/.test(it.q)) a = `${(tab.find((x) => x[0] === mo) || [])[1]} timmar`; else if (/kortaste/.test(it.q)) a = by[0][1] < by[1][1] ? by[0][0] : 'two'; else if (/längsta/.test(it.q)) a = by[by.length - 1][1] > by[by.length - 2][1] ? by[by.length - 1][0] : 'two'; else if (/längre i december/.test(it.q)) a = 'natten'; else if (/september till december/.test(it.q)) a = 'De blir kortare.'; if (a !== R[0]) bad(`${it.q} ${a}, not ${R[0]}`); inKey(R[0]); continue; }
     if (m === 'panta' && /^p/.test(it.id)) { const own = $(it.el).closest('.l2-card').find('[data-w1-own]').map((_, e) => $(e).attr('data-w1-own')).get(), s = own.reduce((a, x) => a + (KR[x] || NaN), 0); if (s !== Number(it.key)) bad(`the money is ${s}, not ${it.key}`); if (!flat.includes(`= ${s} kr`)) bad('the key gives another sum'); if (s > 20) bad('more than 20'); continue; }
     if (m === 'takt') { const row = $(it.el).closest('.l2-card').parent(), cells = row.children('.l2-card').map((_, c) => { const k = $(c).find('[data-c3-key]').attr('data-c3-key'); return k ? '?' + k : p.tx(c); }).get(), i = Number(it.id.slice(-1)); if (cells.length !== 8 || cells.slice(0, 4).some((x) => x[0] === '?')) bad('the first four beats are not all shown'); else if (cells[i - 4] !== it.key) bad(`beat ${i + 1} is ${cells[i - 4]}, not ${it.key}`); const pics = { K: 'klapp', S: 'stamp', O: 'snurr', P: 'paus' }; row.children('.l2-card').each((_, c) => { const o = $(c).find('[data-w1-own]').attr('data-w1-own'); if (o && pics[p.tx(c)] !== o) bad('the picture and the letter differ'); }); continue; }
     if (m === 'sorterar') { const svgs = $(it.el).find('svg').filter((_, v) => !$(v).closest('.c3-opt').length && !$(v).closest('[data-ns-tick]').length).map((_, v) => { const g = $(v).children().first(), tag = g.prop('tagName').toLowerCase(), w = Number(g.attr('width') || 0), h = Number(g.attr('height') || 0), d = g.attr('d') || ''; const form = /circle|ellipse/.test(tag) ? 'cirkel' : tag === 'path' || tag === 'polygon' ? 'triangel' : Math.abs(w - h) < 1 ? 'kvadrat' : 'rektangel'; const size = tag === 'rect' ? w : /circle|ellipse/.test(tag) ? 2 * Number(g.attr('r') || g.attr('rx')) : (() => { const x = [...d.matchAll(/[ML ](\d+(?:\.\d+)?),/g)].map((q) => Number(q[1])); return Math.max(...x) - Math.min(...x); })(); return { form, farg: g.attr('fill'), storlek: size > (form === 'rektangel' ? 60 : 50) ? 'stor' : 'liten' }; }).get();
@@ -779,6 +783,8 @@ function faults(html, extra) {
   const lets = p.items.filter((x) => /^b\d/.test(x.id)).map((x) => x.key); if (new Set(lets).size !== lets.length) bad('a letter twice');
   return { f: [...f], p };
 }
+/** who reads? What the teacher reads aloud, the instruction of the child does not ask the child to read */
+function reads(ins, how) { const h = (how.match(/[^.]*\b[Ll]äs(?:er)? (?:sedan )?(texten|rutan|regeln|reglerna|berättelsen|gåtan)[^.]*högt/) || [])[1]; if (!h) return ''; if (/(^|\. )Läs /.test(ins)) return `the teacher reads «${h}» aloud, the instruction says «Läs»`; return /texten|rutan|berättelsen/.test(h) && !/yssna/.test(ins) ? `the teacher reads «${h}» aloud, the instruction does not say so` : ''; }
 /** where the answers sit on a page */
 const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? it.opts.findIndex((o) => o.right) : it.kind === 'match' ? it.q : it.key)).join('|');
 
@@ -798,7 +804,7 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
     for (let s = 1; s <= SEEDS; s++) {
       let b; try { b = build(types[id], lv, s); } catch (e) { seen['throws: ' + e.message] = s; continue; }
       if (s < 6) { const w = build(types[id], lv, s, s + 5 * lv); if (w.bodyHtml !== b.bodyHtml || w.extraPages[0].bodyHtml !== b.extraPages[0].bodyHtml) seen['the wave numbers its copies through the levels and gets another page'] = s; }
-      pages++; const { f, p } = faults(b.bodyHtml, b.extraPages[0].bodyHtml); m = p.mode; f.forEach((x) => { seen[x] = seen[x] || s; }); if (s === 1) clean[id + '|' + lv] = b;
+      pages++; const { f, p } = faults(b.bodyHtml, b.extraPages[0].bodyHtml); m = p.mode; f.forEach((x) => { seen[x] = seen[x] || s; }); if (s === 1) { clean[id + '|' + lv] = b; const r = reads(REG[id].lv[lv - 1], p.parts['Så gör ni'] || ''); if (r) seen[r] = s; }
       if (s < 6) { sigs.push(b.bodyHtml + b.extraPages[0].bodyHtml); at.push(places(p)); }
       p.items.forEach((it) => { if (it.multi || !it.opts.length || it.kind === 'sort') return; const k = it.opts.length, i = it.opts.findIndex((o) => o.right); if (it.kind === 'tf') { tfs++; if (i === 0) yes++; } else if (!/^(ja|nej)$/.test(it.opts[0].w) && !/^l/.test(it.id)) (pos[k] = pos[k] || Array(k).fill(0))[i]++; });
     }
@@ -808,9 +814,11 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
     if (SEEDS >= 200) { for (const [k, a] of Object.entries(pos)) { const n = a.reduce((x, y) => x + y, 0); if (n >= 200) ok(a.every((x) => Math.abs(x / n - 1 / k) < 0.09), `${id} level ${lv}: the right answer sits ${a.map((x) => Math.round(100 * x / n)).join('/')} %`); } if (tfs >= 200) ok(Math.abs(yes / tfs - 0.5) < 0.09, `${id} level ${lv}: ${Math.round(100 * yes / tfs)} % are true`); }
   }
   /* render */
+  /* HEAD reads the printed heading and looks for a word that stands on two lines */
+  const HEAD = (title, poison) => { const nb = (t) => t.replace(/[\s\u00A0\u200B\u00AD]+/g, ' ').trim(), els = [...document.querySelectorAll('body *')].filter((e) => nb(e.textContent) === nb(title) && e.getClientRects().length), h = els[els.length - 1]; if (!h) return 'no heading on the page'; if (poison) h.textContent = poison; const W = document.createTreeWalker(h, NodeFilter.SHOW_TEXT); let t; while ((t = W.nextNode())) for (const m of t.data.matchAll(/[^\s\u00A0\u200B]+/g)) { const g = document.createRange(); g.setStart(t, m.index); g.setEnd(t, m.index + m[0].length); if (new Set([...g.getClientRects()].map((q) => Math.round(q.top / 6))).size > 1) return 'the heading breaks inside the word ' + m[0]; } return ''; };
   let shots = 0; if (!args.includes('--no-render')) {
     const puppeteer = require('puppeteer'), fs = require('fs'), { renderInstance } = require(path.join(WG, 'render', 'render-instance.js')), OUT = fs.mkdtempSync(path.join(require('os').tmpdir(), 'svw1-')), browser = await puppeteer.launch({ headless: 'new' }), page = await browser.newPage();
-    try { for (const id of IDS) for (const lv of [1, 2, 3]) for (let s = 1; s <= SWEEP; s++) { const S = resolveStrings(id, 'sv', types[id]), w = withLevelInstruction(S, id, lv, 'sv'); try { const r = await renderInstance({ type: types[id], theme: null, difficulty: lv, locale: 'sv', strings: { title: w.title, instruction: w.instruction, ...(w.printTitle ? { printTitle: w.printTitle } : {}), source: 'locale' }, variant: s, page, outDir: OUT, baseName: 'x' }); shots++; const bad = [].concat(r.qa.lints || [], r.qa.verify || []); ok(!bad.length, `${id} level ${lv} copy ${s}: ${JSON.stringify(bad).slice(0, 200)}`); } catch (e) { ok(false, `${id} level ${lv} copy ${s}: ${e.message.slice(0, 200)}`); } } } finally { await browser.close(); fs.rmSync(OUT, { recursive: true, force: true }); }
+    try { for (const id of IDS) for (const lv of [1, 2, 3]) for (let s = 1; s <= SWEEP; s++) { const S = resolveStrings(id, 'sv', types[id]), w = withLevelInstruction(S, id, lv, 'sv'); try { const r = await renderInstance({ type: types[id], theme: null, difficulty: lv, locale: 'sv', strings: { title: w.title, instruction: w.instruction, ...(w.printTitle ? { printTitle: w.printTitle } : {}), source: 'locale' }, variant: s, page, outDir: OUT, baseName: 'x' }); shots++; const bad = [].concat(r.qa.lints || [], r.qa.verify || [], (await page.evaluate(HEAD, w.title)) || []); if (s === 1 && lv === 1 && id === 'G1-026' && !args.includes('--no-poison')) { const z = await page.evaluate(HEAD, w.title, 'nationaldagen\u00A0och\u00A0midsommar'); ok(/breaks/.test(z || ''), 'poison G1-026: a heading that breaks inside a word is not found (' + z + ')'); } ok(!bad.length, `${id} level ${lv} copy ${s}: ${JSON.stringify(bad).slice(0, 200)}`); } catch (e) { ok(false, `${id} level ${lv} copy ${s}: ${e.message.slice(0, 200)}`); } } } finally { await browser.close(); fs.rmSync(OUT, { recursive: true, force: true }); }
   }
   /* poison */
   let poisons = 0; if (!args.includes('--no-poison') && !ONLY.length) {
@@ -847,6 +855,11 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
     first('G1-898', 1, (h) => h.replace('class="c3-num" data-dk-box>1<', 'class="c3-num" data-dk-box>0<').replace('class="c3-num" data-dk-box="">1<', 'class="c3-num">0<').replace(/(class="c3-num"[^>]*>)1</, '$10<'), /number 0/);
     first('G1-838', 1, (h) => h.replace('Alla', 'undefined').replace('Båda', 'undefined').replace('vill', 'undefined'), /hole/);
     first('G1-838', 1, (h) => h.replace('Kryssa', 'Kryssa \u{1F600}'), /emoji/);
+    first('G1-026', 1, null, /same on both sides/, (e) => e.replace(/(?:bild|rad) \d – (\S+)/, '$1 – $1'));
+    first('G1-835', 1, null, /two marks/, (e) => e.replace('kul pirr: ', 'kul pirr.: '));
+    first('G1-768', 1, null, /two marks/, (e) => e.replace(/(fräser|morrar|öppen|spinner|benen|bakåt), /, '$1., '));
+    first('G1-637', 3, (h) => h.replace(/<text[^>]*>1[4-9]<\/text>/g, ''), /the bars end/);
+    { const how = 'Läs texten högt två gånger. Barnen kryssar.'; poisons++; ok(/says «Läs»/.test(reads('Läs texten. Vem gör det? Kryssa.', how)) && /does not say so/.test(reads('Vem gör det? Kryssa.', how)) && !reads('Lyssna på texten. Kryssa.', how), 'poison: «Läs» where the teacher reads aloud'); }
     first('G1-838', 1, null, /not whole/, (e) => e.replace(/(data-c3-teacher="1"[^>]*>)[^<]*</, '$1<'));
     first('G1-767', 2, null, /does not name|no key/, (e) => e.replace(/Jag [^<·]*/g, 'x'));
     first('G1-666', 2, (h) => { const x = h.match(/data-c3-item="r1"[\s\S]*?(?=data-c3-item="r2")/)[0]; return h.replace(x, x.replace(/data-c3-right="0"/, 'data-c3-right="1"')); }, /right boxes/);

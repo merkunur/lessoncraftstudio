@@ -1,4 +1,6779 @@
 {
- "$comment": "The sub packs of this language: written by scripts/sub-plans/lists/build-nl-defs.js and build-nl-weeks.js (names and lessons: lists/nl-lessons.js; pages to choose from: lists/nl-weeks-pools.js). Never edited by hand.",
- "packs": []
+ "$comment": "The sub packs of this language: ONE 45-minute lesson of REVIEW for one subject and one school year, for one time of year (written by scripts/sub-plans/lists/build-nl-defs.js) or for one week of a plan (position 'week', written by scripts/sub-plans/lists/build-nl-weeks.js, which also sets the order of this file). Everything else is filled by scripts/sub-plans/assemble.js. status 'pilot' = noindex and linked from nowhere.",
+ "packs": [
+  {
+   "id": "rek2-early",
+   "slug": "invalles-rekenen-groep-2-begin-van-het-schooljaar",
+   "status": "pilot",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: begin van het schooljaar",
+   "metaTitle": "Invalles rekenen groep 2: begin schooljaar",
+   "metaDescription": "Invalles rekenen voor groep 2 aan het begin van het schooljaar: 4 werkbladen om te herhalen, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-how-many",
+     "type": "K-002"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:position-words",
+     "type": "K-065"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405"
+    }
+   ]
+  },
+  {
+   "id": "rek2-middle",
+   "slug": "invalles-rekenen-groep-2-midden-van-het-schooljaar",
+   "status": "pilot",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: midden van het schooljaar",
+   "metaTitle": "Invalles rekenen groep 2: midden schooljaar",
+   "metaDescription": "Invalles rekenen voor groep 2 halverwege het schooljaar: 4 werkbladen om te herhalen, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:compare-size-extremes",
+     "type": "K-032"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-out-n",
+     "type": "K-011"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413"
+    }
+   ]
+  },
+  {
+   "id": "rek2-late",
+   "slug": "invalles-rekenen-groep-2-eind-van-het-schooljaar",
+   "status": "pilot",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: eind van het schooljaar",
+   "metaTitle": "Invalles rekenen groep 2: eind schooljaar",
+   "metaDescription": "Invalles rekenen voor groep 2 aan het eind van het schooljaar: 4 werkbladen om te herhalen, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-021"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:combine-groups",
+     "type": "K-028"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-008"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-049"
+    }
+   ]
+  },
+  {
+   "id": "rek3-early",
+   "slug": "invalles-rekenen-groep-3-begin-van-het-schooljaar",
+   "status": "pilot",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: begin van het schooljaar",
+   "metaTitle": "Invalles rekenen groep 3: begin schooljaar",
+   "metaDescription": "Invalles rekenen voor groep 3 aan het begin van het schooljaar: 4 werkbladen om te herhalen, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-021"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:number-bonds-k",
+     "type": "K-274"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-076"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411"
+    }
+   ]
+  },
+  {
+   "id": "rek3-middle",
+   "slug": "invalles-rekenen-groep-3-midden-van-het-schooljaar",
+   "status": "pilot",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: midden van het schooljaar",
+   "metaTitle": "Invalles rekenen groep 3: midden schooljaar",
+   "metaDescription": "Invalles rekenen voor groep 3 halverwege het schooljaar: 4 werkbladen om te herhalen, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-214"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fact-families",
+     "type": "G1-219"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-275"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "rek3-late",
+   "slug": "invalles-rekenen-groep-3-eind-van-het-schooljaar",
+   "status": "pilot",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: eind van het schooljaar",
+   "metaTitle": "Invalles rekenen groep 3: eind schooljaar",
+   "metaDescription": "Invalles rekenen voor groep 3 aan het eind van het schooljaar: 4 werkbladen om te herhalen, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-216"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:tens-and-ones",
+     "type": "G1-120"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "1:word-problems",
+     "type": "G1-240"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427"
+    }
+   ]
+  },
+  {
+   "id": "rek4-early",
+   "slug": "invalles-rekenen-groep-4-begin-van-het-schooljaar",
+   "status": "pilot",
+   "grade": "2",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: begin van het schooljaar",
+   "metaTitle": "Invalles rekenen groep 4: begin schooljaar",
+   "metaDescription": "Invalles rekenen voor groep 4 aan het begin van het schooljaar: 4 werkbladen om te herhalen, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-216"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fact-families",
+     "type": "G1-220"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:time-read",
+     "type": "G1-149"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420"
+    }
+   ]
+  },
+  {
+   "id": "rek4-middle",
+   "slug": "invalles-rekenen-groep-4-midden-van-het-schooljaar",
+   "status": "pilot",
+   "grade": "2",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: midden van het schooljaar",
+   "metaTitle": "Invalles rekenen groep 4: midden schooljaar",
+   "metaDescription": "Invalles rekenen voor groep 4 halverwege het schooljaar: 4 werkbladen om te herhalen, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-558"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G2-500"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "rek4-late",
+   "slug": "invalles-rekenen-groep-4-eind-van-het-schooljaar",
+   "status": "pilot",
+   "grade": "2",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: eind van het schooljaar",
+   "metaTitle": "Invalles rekenen groep 4: eind schooljaar",
+   "metaDescription": "Invalles rekenen voor groep 4 aan het eind van het schooljaar: 4 werkbladen om te herhalen, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-365"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:coins",
+     "type": "G1-229"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:equal-shares-shapes",
+     "type": "G2-229"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-279"
+    }
+   ]
+  },
+  {
+   "id": "rek5-early",
+   "slug": "invalles-rekenen-groep-5-begin-van-het-schooljaar",
+   "status": "pilot",
+   "grade": "3",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: begin van het schooljaar",
+   "metaTitle": "Invalles rekenen groep 5: begin schooljaar",
+   "metaDescription": "Invalles rekenen voor groep 5 aan het begin van het schooljaar: 4 werkbladen om te herhalen, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-365"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G2-501"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:shopping-money",
+     "type": "G2-293"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422"
+    }
+   ]
+  },
+  {
+   "id": "rek5-middle",
+   "slug": "invalles-rekenen-groep-5-midden-van-het-schooljaar",
+   "status": "pilot",
+   "grade": "3",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: midden van het schooljaar",
+   "metaTitle": "Invalles rekenen groep 5: midden schooljaar",
+   "metaDescription": "Invalles rekenen voor groep 5 halverwege het schooljaar: 4 werkbladen om te herhalen, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-358"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:column-method",
+     "type": "G2-255"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-388"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389"
+    }
+   ]
+  },
+  {
+   "id": "rek5-late",
+   "slug": "invalles-rekenen-groep-5-eind-van-het-schooljaar",
+   "status": "pilot",
+   "grade": "3",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: eind van het schooljaar",
+   "metaTitle": "Invalles rekenen groep 5: eind schooljaar",
+   "metaDescription": "Invalles rekenen voor groep 5 aan het eind van het schooljaar: 4 werkbladen om te herhalen, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-358"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-remainder",
+     "type": "G3-377"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:thermometer",
+     "type": "G3-345"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-1",
+   "slug": "invalles-rekenen-groep-2-week-1",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 1",
+   "metaTitle": "Invalles rekenen groep 2, week 1: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 1 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:position-words",
+     "type": "K-064"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-2",
+   "slug": "invalles-rekenen-groep-2-week-2",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 2",
+   "metaTitle": "Invalles rekenen groep 2, week 2: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 2 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:scene-search",
+     "type": "K-059"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-3",
+   "slug": "invalles-rekenen-groep-2-week-3",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 3",
+   "metaTitle": "Invalles rekenen groep 2, week 3: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 3 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-how-many",
+     "type": "K-002"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-4",
+   "slug": "invalles-rekenen-groep-2-week-4",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 4",
+   "metaTitle": "Invalles rekenen groep 2, week 4: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 4 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:subitize",
+     "type": "K-018"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:one-to-one",
+     "type": "K-012"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:category-odd-one-out",
+     "type": "K-043"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-5",
+   "slug": "invalles-rekenen-groep-2-week-5",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 5",
+   "metaTitle": "Invalles rekenen groep 2, week 5: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 5 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-out-n",
+     "type": "K-011"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-6",
+   "slug": "invalles-rekenen-groep-2-week-6",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 6",
+   "metaTitle": "Invalles rekenen groep 2, week 6: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 6 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:compare-size-extremes",
+     "type": "K-032"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:heavy-light",
+     "type": "K-038"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:one-to-one",
+     "type": "K-012"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-7",
+   "slug": "invalles-rekenen-groep-2-week-7",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 7",
+   "metaTitle": "Invalles rekenen groep 2, week 7: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 7 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:subitize",
+     "type": "K-018"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:order-by-size",
+     "type": "K-034"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-059"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-8",
+   "slug": "invalles-rekenen-groep-2-week-8",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 8",
+   "metaTitle": "Invalles rekenen groep 2, week 8: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 8 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-008"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:measure-length-units",
+     "type": "G1-139"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-9",
+   "slug": "invalles-rekenen-groep-2-week-9",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 9",
+   "metaTitle": "Invalles rekenen groep 2, week 9: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 9 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:conservation",
+     "type": "K-445"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:heavy-light",
+     "type": "K-038"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-10",
+   "slug": "invalles-rekenen-groep-2-week-10",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 10",
+   "metaTitle": "Invalles rekenen groep 2, week 10: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 10 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:shape-naming",
+     "type": "K-368"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-11",
+   "slug": "invalles-rekenen-groep-2-week-11",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 11",
+   "metaTitle": "Invalles rekenen groep 2, week 11: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 11 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:heavy-light",
+     "type": "K-038"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-12",
+   "slug": "invalles-rekenen-groep-2-week-12",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 12",
+   "metaTitle": "Invalles rekenen groep 2, week 12: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 12 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-006"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:solids-in-real-life",
+     "type": "K-644"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:category-odd-one-out",
+     "type": "K-043"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-13",
+   "slug": "invalles-rekenen-groep-2-week-13",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 13",
+   "metaTitle": "Invalles rekenen groep 2, week 13: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 13 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:shape-naming",
+     "type": "K-368"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-14",
+   "slug": "invalles-rekenen-groep-2-week-14",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 14",
+   "metaTitle": "Invalles rekenen groep 2, week 14: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 14 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-251"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:mirror-image",
+     "type": "K-063"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:colour-by-number",
+     "type": "K-266"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-15",
+   "slug": "invalles-rekenen-groep-2-week-15",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 15",
+   "metaTitle": "Invalles rekenen groep 2, week 15: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 15 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:position-words",
+     "type": "K-064"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:heavy-light",
+     "type": "K-038"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-16",
+   "slug": "invalles-rekenen-groep-2-week-16",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 16",
+   "metaTitle": "Invalles rekenen groep 2, week 16: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 16 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:draw-shapes",
+     "type": "K-372"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:compare-size-extremes",
+     "type": "K-079"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-061"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-17",
+   "slug": "invalles-rekenen-groep-2-week-17",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 17",
+   "metaTitle": "Invalles rekenen groep 2, week 17: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 17 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:ordinal-position",
+     "type": "K-336"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-18",
+   "slug": "invalles-rekenen-groep-2-week-18",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 18",
+   "metaTitle": "Invalles rekenen groep 2, week 18: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 18 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-006"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:patterns",
+     "type": "K-049"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-19",
+   "slug": "invalles-rekenen-groep-2-week-19",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 19",
+   "metaTitle": "Invalles rekenen groep 2, week 19: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 19 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:ordinal-position",
+     "type": "K-336"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-070"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:patterns-missing",
+     "type": "G1-155"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-20",
+   "slug": "invalles-rekenen-groep-2-week-20",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 20",
+   "metaTitle": "Invalles rekenen groep 2, week 20: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 20 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:subitize",
+     "type": "K-017"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:classify-count-kinds",
+     "type": "K-013"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:mirror-image",
+     "type": "K-063"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-21",
+   "slug": "invalles-rekenen-groep-2-week-21",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 21",
+   "metaTitle": "Invalles rekenen groep 2, week 21: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 21 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-009"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:tally-marks",
+     "type": "K-014"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-061"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-22",
+   "slug": "invalles-rekenen-groep-2-week-22",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 22",
+   "metaTitle": "Invalles rekenen groep 2, week 22: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 22 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:combine-groups",
+     "type": "K-028"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:heavy-light",
+     "type": "K-038"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:patterns-missing",
+     "type": "G1-155"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-23",
+   "slug": "invalles-rekenen-groep-2-week-23",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 23",
+   "metaTitle": "Invalles rekenen groep 2, week 23: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 23 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:take-away",
+     "type": "K-451"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:sort-three-groups",
+     "type": "G1-160"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-24",
+   "slug": "invalles-rekenen-groep-2-week-24",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 24",
+   "metaTitle": "Invalles rekenen groep 2, week 24: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 24 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:share-and-group",
+     "type": "K-639"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-25",
+   "slug": "invalles-rekenen-groep-2-week-25",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 25",
+   "metaTitle": "Invalles rekenen groep 2, week 25: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 25 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-249"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:teen-numbers",
+     "type": "K-637"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:shape-naming",
+     "type": "K-265"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-26",
+   "slug": "invalles-rekenen-groep-2-week-26",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 26",
+   "metaTitle": "Invalles rekenen groep 2, week 26: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 26 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-009"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-on",
+     "type": "K-444"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-27",
+   "slug": "invalles-rekenen-groep-2-week-27",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 27",
+   "metaTitle": "Invalles rekenen groep 2, week 27: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 27 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:number-bonds-k",
+     "type": "K-273"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:teen-numbers",
+     "type": "K-637"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-062"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-28",
+   "slug": "invalles-rekenen-groep-2-week-28",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 28",
+   "metaTitle": "Invalles rekenen groep 2, week 28: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 28 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:compare-size-extremes",
+     "type": "K-035"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-on",
+     "type": "K-444"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:sort-three-groups",
+     "type": "G1-160"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406"
+    }
+   ]
+  },
+  {
+   "id": "rek2-week-29",
+   "slug": "invalles-rekenen-groep-2-week-29",
+   "status": "pilot",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 2: week 29",
+   "metaTitle": "Invalles rekenen groep 2, week 29: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 2, week 29 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:number-bonds-k",
+     "type": "K-274"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-077"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-1",
+   "slug": "invalles-rekenen-groep-3-week-1",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 1",
+   "metaTitle": "Invalles rekenen groep 3, week 1: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 1 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:subitize",
+     "type": "K-018"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:number-bonds-k",
+     "type": "K-274"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-076"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-2",
+   "slug": "invalles-rekenen-groep-3-week-2",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 2",
+   "metaTitle": "Invalles rekenen groep 3, week 2: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 2 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-002"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:number-line-placement",
+     "type": "G1-248"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:patterns-missing",
+     "type": "G1-155"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-3",
+   "slug": "invalles-rekenen-groep-3-week-3",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 3",
+   "metaTitle": "Invalles rekenen groep 3, week 3: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 3 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:number-of-the-day",
+     "type": "G1-255"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:sort-three-groups",
+     "type": "G1-160"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-4",
+   "slug": "invalles-rekenen-groep-3-week-4",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 4",
+   "metaTitle": "Invalles rekenen groep 3, week 4: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 4 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-021"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:compare-order-two-digit",
+     "type": "G1-114"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-5",
+   "slug": "invalles-rekenen-groep-3-week-5",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 5",
+   "metaTitle": "Invalles rekenen groep 3, week 5: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 5 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:tens-and-ones",
+     "type": "G1-564"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:add-within-10-models",
+     "type": "G1-101"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-6",
+   "slug": "invalles-rekenen-groep-3-week-6",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 6",
+   "metaTitle": "Invalles rekenen groep 3, week 6: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 6 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:subtract-cross-out",
+     "type": "G1-103"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-7",
+   "slug": "invalles-rekenen-groep-3-week-7",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 7",
+   "metaTitle": "Invalles rekenen groep 3, week 7: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 7 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:subitize",
+     "type": "K-018"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:write-the-equation",
+     "type": "G1-444"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-606"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-8",
+   "slug": "invalles-rekenen-groep-3-week-8",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 8",
+   "metaTitle": "Invalles rekenen groep 3, week 8: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 8 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-214"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:missing-number-equations",
+     "type": "G1-115"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:position-words",
+     "type": "K-067"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-9",
+   "slug": "invalles-rekenen-groep-3-week-9",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 9",
+   "metaTitle": "Invalles rekenen groep 3, week 9: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 9 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-002"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:write-the-equation",
+     "type": "G1-444"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-076"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-10",
+   "slug": "invalles-rekenen-groep-3-week-10",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 10",
+   "metaTitle": "Invalles rekenen groep 3, week 10: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 10 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-248"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:missing-number-equations",
+     "type": "G1-115"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:patterns-missing",
+     "type": "G1-155"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-11",
+   "slug": "invalles-rekenen-groep-3-week-11",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 11",
+   "metaTitle": "Invalles rekenen groep 3, week 11: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 11 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-106"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fact-families",
+     "type": "G1-219"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:sort-three-groups",
+     "type": "G1-160"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-12",
+   "slug": "invalles-rekenen-groep-3-week-12",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 12",
+   "metaTitle": "Invalles rekenen groep 3, week 12: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 12 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:true-false-equations",
+     "type": "G1-443"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-13",
+   "slug": "invalles-rekenen-groep-3-week-13",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 13",
+   "metaTitle": "Invalles rekenen groep 3, week 13: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 13 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-021"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:doubles-halves",
+     "type": "G1-270"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-14",
+   "slug": "invalles-rekenen-groep-3-week-14",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 14",
+   "metaTitle": "Invalles rekenen groep 3, week 14: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 14 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:compare-order-two-digit",
+     "type": "G1-114"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fact-families",
+     "type": "G1-219"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-15",
+   "slug": "invalles-rekenen-groep-3-week-15",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 15",
+   "metaTitle": "Invalles rekenen groep 3, week 15: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 15 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:tens-and-ones",
+     "type": "G1-564"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:near-doubles",
+     "type": "G1-449"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-606"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-16",
+   "slug": "invalles-rekenen-groep-3-week-16",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 16",
+   "metaTitle": "Invalles rekenen groep 3, week 16: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 16 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-214"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:add-three-addends",
+     "type": "G1-112"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:position-words",
+     "type": "K-067"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-17",
+   "slug": "invalles-rekenen-groep-3-week-17",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 17",
+   "metaTitle": "Invalles rekenen groep 3, week 17: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 17 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-248"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:number-walls",
+     "type": "G1-266"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-076"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-18",
+   "slug": "invalles-rekenen-groep-3-week-18",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 18",
+   "metaTitle": "Invalles rekenen groep 3, week 18: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 18 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:odd-even-pairs",
+     "type": "G1-370"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-19",
+   "slug": "invalles-rekenen-groep-3-week-19",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 19",
+   "metaTitle": "Invalles rekenen groep 3, week 19: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 19 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-021"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:hundreds-chart",
+     "type": "G1-310"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-20",
+   "slug": "invalles-rekenen-groep-3-week-20",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 20",
+   "metaTitle": "Invalles rekenen groep 3, week 20: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 20 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:one-ten-more-less",
+     "type": "G1-131"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-21",
+   "slug": "invalles-rekenen-groep-3-week-21",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 21",
+   "metaTitle": "Invalles rekenen groep 3, week 21: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 21 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:tens-and-ones",
+     "type": "G1-564"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-606"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-22",
+   "slug": "invalles-rekenen-groep-3-week-22",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 22",
+   "metaTitle": "Invalles rekenen groep 3, week 22: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 22 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-214"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:one-ten-more-less",
+     "type": "G1-131"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-076"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-23",
+   "slug": "invalles-rekenen-groep-3-week-23",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 23",
+   "metaTitle": "Invalles rekenen groep 3, week 23: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 23 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-218"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-275"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-24",
+   "slug": "invalles-rekenen-groep-3-week-24",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 24",
+   "metaTitle": "Invalles rekenen groep 3, week 24: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 24 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:teen-numbers",
+     "type": "K-637"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-25",
+   "slug": "invalles-rekenen-groep-3-week-25",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 25",
+   "metaTitle": "Invalles rekenen groep 3, week 25: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 25 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-021"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:measure-length-units",
+     "type": "G1-139"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-26",
+   "slug": "invalles-rekenen-groep-3-week-26",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 26",
+   "metaTitle": "Invalles rekenen groep 3, week 26: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 26 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-287"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:number-bonds-k",
+     "type": "K-274"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-27",
+   "slug": "invalles-rekenen-groep-3-week-27",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 27",
+   "metaTitle": "Invalles rekenen groep 3, week 27: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 27 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:tens-and-ones",
+     "type": "G1-564"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:add-within-10-models",
+     "type": "G1-101"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-606"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-28",
+   "slug": "invalles-rekenen-groep-3-week-28",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 28",
+   "metaTitle": "Invalles rekenen groep 3, week 28: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 28 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-214"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:subtract-cross-out",
+     "type": "G1-103"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "1:word-problems",
+     "type": "G1-240"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-29",
+   "slug": "invalles-rekenen-groep-3-week-29",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 29",
+   "metaTitle": "Invalles rekenen groep 3, week 29: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 29 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:one-ten-more-less",
+     "type": "G1-131"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:write-the-equation",
+     "type": "G1-444"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-076"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-30",
+   "slug": "invalles-rekenen-groep-3-week-30",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 30",
+   "metaTitle": "Invalles rekenen groep 3, week 30: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 30 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-218"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:position-words",
+     "type": "K-064"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-275"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-31",
+   "slug": "invalles-rekenen-groep-3-week-31",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 31",
+   "metaTitle": "Invalles rekenen groep 3, week 31: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 31 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:bar-model",
+     "type": "G1-448"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "1:add-three-addends",
+     "type": "G1-570"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-32",
+   "slug": "invalles-rekenen-groep-3-week-32",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 32",
+   "metaTitle": "Invalles rekenen groep 3, week 32: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 32 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:number-of-the-day",
+     "type": "G1-255"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-33",
+   "slug": "invalles-rekenen-groep-3-week-33",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 33",
+   "metaTitle": "Invalles rekenen groep 3, week 33: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 33 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-021"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:time-read",
+     "type": "G1-148"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-34",
+   "slug": "invalles-rekenen-groep-3-week-34",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 34",
+   "metaTitle": "Invalles rekenen groep 3, week 34: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 34 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-287"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:time-set-hands",
+     "type": "G1-233"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-35",
+   "slug": "invalles-rekenen-groep-3-week-35",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 35",
+   "metaTitle": "Invalles rekenen groep 3, week 35: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 35 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:tens-and-ones",
+     "type": "G1-564"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:days-months-seasons",
+     "type": "G1-320"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-606"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-36",
+   "slug": "invalles-rekenen-groep-3-week-36",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 36",
+   "metaTitle": "Invalles rekenen groep 3, week 36: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 36 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-214"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:ordinal-numbers",
+     "type": "G1-315"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "1:word-problems",
+     "type": "G1-240"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-37",
+   "slug": "invalles-rekenen-groep-3-week-37",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 37",
+   "metaTitle": "Invalles rekenen groep 3, week 37: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 37 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:one-ten-more-less",
+     "type": "G1-131"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:shape-attributes",
+     "type": "G1-381"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-38",
+   "slug": "invalles-rekenen-groep-3-week-38",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 38",
+   "metaTitle": "Invalles rekenen groep 3, week 38: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 38 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-218"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:ordinal-numbers",
+     "type": "G1-315"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-275"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-39",
+   "slug": "invalles-rekenen-groep-3-week-39",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 39",
+   "metaTitle": "Invalles rekenen groep 3, week 39: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 39 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:shape-attributes",
+     "type": "G1-381"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421"
+    }
+   ]
+  },
+  {
+   "id": "rek3-week-40",
+   "slug": "invalles-rekenen-groep-3-week-40",
+   "status": "pilot",
+   "grade": "1",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 3: week 40",
+   "metaTitle": "Invalles rekenen groep 3, week 40: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 3, week 40 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:number-bonds-k",
+     "type": "K-274"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "1:add-three-addends",
+     "type": "G1-570"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-1",
+   "slug": "invalles-rekenen-groep-4-week-1",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 1",
+   "metaTitle": "Invalles rekenen groep 4, week 1: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 1 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-216"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fact-families",
+     "type": "G1-220"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:time-read",
+     "type": "G1-148"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-2",
+   "slug": "invalles-rekenen-groep-4-week-2",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 2",
+   "metaTitle": "Invalles rekenen groep 4, week 2: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 2 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:odd-even-pairs",
+     "type": "G1-370"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:true-false-equations",
+     "type": "G1-443"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-3",
+   "slug": "invalles-rekenen-groep-4-week-3",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 3",
+   "metaTitle": "Invalles rekenen groep 4, week 3: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 3 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:one-ten-more-less",
+     "type": "G1-131"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:time-set-hands",
+     "type": "G1-234"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-310"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-4",
+   "slug": "invalles-rekenen-groep-4-week-4",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 4",
+   "metaTitle": "Invalles rekenen groep 4, week 4: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 4 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-298"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:bundle-ten-ones",
+     "type": "G1-560"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:measure-length-units",
+     "type": "G1-139"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-5",
+   "slug": "invalles-rekenen-groep-4-week-5",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 5",
+   "metaTitle": "Invalles rekenen groep 4, week 5: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 5 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-215"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:tens-and-ones",
+     "type": "G1-563"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "1:word-problems",
+     "type": "G1-240"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-6",
+   "slug": "invalles-rekenen-groep-4-week-6",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 6",
+   "metaTitle": "Invalles rekenen groep 4, week 6: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 6 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-224"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:bundle-ten-ones",
+     "type": "G1-560"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-7",
+   "slug": "invalles-rekenen-groep-4-week-7",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 7",
+   "metaTitle": "Invalles rekenen groep 4, week 7: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 7 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-216"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-8",
+   "slug": "invalles-rekenen-groep-4-week-8",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 8",
+   "metaTitle": "Invalles rekenen groep 4, week 8: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 8 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:add-three-addends",
+     "type": "G1-445"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-9",
+   "slug": "invalles-rekenen-groep-4-week-9",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 9",
+   "metaTitle": "Invalles rekenen groep 4, week 9: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 9 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:one-ten-more-less",
+     "type": "G1-131"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:compare-order-two-digit",
+     "type": "G1-137"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-10",
+   "slug": "invalles-rekenen-groep-4-week-10",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 10",
+   "metaTitle": "Invalles rekenen groep 4, week 10: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 10 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-215"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:time-read",
+     "type": "G1-148"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-11",
+   "slug": "invalles-rekenen-groep-4-week-11",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 11",
+   "metaTitle": "Invalles rekenen groep 4, week 11: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 11 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-558"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:number-walls",
+     "type": "G1-267"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-276"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-12",
+   "slug": "invalles-rekenen-groep-4-week-12",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 12",
+   "metaTitle": "Invalles rekenen groep 4, week 12: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 12 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-224"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:number-of-the-day",
+     "type": "G1-256"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:true-false-equations",
+     "type": "G1-443"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-13",
+   "slug": "invalles-rekenen-groep-4-week-13",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 13",
+   "metaTitle": "Invalles rekenen groep 4, week 13: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 13 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-216"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:mental-math-to-100",
+     "type": "G1-565"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-310"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-14",
+   "slug": "invalles-rekenen-groep-4-week-14",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 14",
+   "metaTitle": "Invalles rekenen groep 4, week 14: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 14 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-209"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:subtract-with-blocks",
+     "type": "G2-513"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:measure-length-units",
+     "type": "G1-139"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-15",
+   "slug": "invalles-rekenen-groep-4-week-15",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 15",
+   "metaTitle": "Invalles rekenen groep 4, week 15: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 15 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G1-438"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "1:word-problems",
+     "type": "G1-240"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-16",
+   "slug": "invalles-rekenen-groep-4-week-16",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 16",
+   "metaTitle": "Invalles rekenen groep 4, week 16: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 16 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:one-ten-more-less",
+     "type": "G1-131"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:add-with-blocks",
+     "type": "G1-573"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-17",
+   "slug": "invalles-rekenen-groep-4-week-17",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 17",
+   "metaTitle": "Invalles rekenen groep 4, week 17: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 17 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-215"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-313"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-18",
+   "slug": "invalles-rekenen-groep-4-week-18",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 18",
+   "metaTitle": "Invalles rekenen groep 4, week 18: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 18 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-299"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G2-500"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:add-three-addends",
+     "type": "G1-445"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-19",
+   "slug": "invalles-rekenen-groep-4-week-19",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 19",
+   "metaTitle": "Invalles rekenen groep 4, week 19: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 19 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-224"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-313"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:time-read",
+     "type": "G1-148"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-20",
+   "slug": "invalles-rekenen-groep-4-week-20",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 20",
+   "metaTitle": "Invalles rekenen groep 4, week 20: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 20 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-216"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:2d-attributes",
+     "type": "G2-241"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-276"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-21",
+   "slug": "invalles-rekenen-groep-4-week-21",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 21",
+   "metaTitle": "Invalles rekenen groep 4, week 21: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 21 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-558"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:3d-faces-edges-vertices",
+     "type": "G2-245"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-310"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-22",
+   "slug": "invalles-rekenen-groep-4-week-22",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 22",
+   "metaTitle": "Invalles rekenen groep 4, week 22: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 22 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-209"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:2d-attributes",
+     "type": "G2-241"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:true-false-equations",
+     "type": "G1-443"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-23",
+   "slug": "invalles-rekenen-groep-4-week-23",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 23",
+   "metaTitle": "Invalles rekenen groep 4, week 23: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 23 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:equal-groups-times",
+     "type": "G2-209"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:measure-length-units",
+     "type": "G1-139"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-24",
+   "slug": "invalles-rekenen-groep-4-week-24",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 24",
+   "metaTitle": "Invalles rekenen groep 4, week 24: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 24 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:one-ten-more-less",
+     "type": "G1-131"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:arrays",
+     "type": "G2-211"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "1:word-problems",
+     "type": "G1-240"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-25",
+   "slug": "invalles-rekenen-groep-4-week-25",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 25",
+   "metaTitle": "Invalles rekenen groep 4, week 25: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 25 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-215"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-26",
+   "slug": "invalles-rekenen-groep-4-week-26",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 26",
+   "metaTitle": "Invalles rekenen groep 4, week 26: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 26 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:open-number-line",
+     "type": "G2-501"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:commutative",
+     "type": "G3-314"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:add-three-addends",
+     "type": "G1-445"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-27",
+   "slug": "invalles-rekenen-groep-4-week-27",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 27",
+   "metaTitle": "Invalles rekenen groep 4, week 27: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 27 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-364"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:arrays",
+     "type": "G2-211"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-28",
+   "slug": "invalles-rekenen-groep-4-week-28",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 28",
+   "metaTitle": "Invalles rekenen groep 4, week 28: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 28 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-224"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:time-read",
+     "type": "G1-148"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-29",
+   "slug": "invalles-rekenen-groep-4-week-29",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 29",
+   "metaTitle": "Invalles rekenen groep 4, week 29: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 29 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-216"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:commutative",
+     "type": "G3-314"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-276"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-30",
+   "slug": "invalles-rekenen-groep-4-week-30",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 30",
+   "metaTitle": "Invalles rekenen groep 4, week 30: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 30 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-558"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:times-tables",
+     "type": "G3-364"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-310"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-31",
+   "slug": "invalles-rekenen-groep-4-week-31",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 31",
+   "metaTitle": "Invalles rekenen groep 4, week 31: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 31 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-209"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:compare-lengths",
+     "type": "G2-236"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:2d-attributes",
+     "type": "G2-241"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-32",
+   "slug": "invalles-rekenen-groep-4-week-32",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 32",
+   "metaTitle": "Invalles rekenen groep 4, week 32: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 32 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:line-plots",
+     "type": "G2-516"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:true-false-equations",
+     "type": "G1-443"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-33",
+   "slug": "invalles-rekenen-groep-4-week-33",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 33",
+   "metaTitle": "Invalles rekenen groep 4, week 33: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 33 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:one-ten-more-less",
+     "type": "G1-131"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:odd-even",
+     "type": "G2-352"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:measure-length-units",
+     "type": "G1-139"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-34",
+   "slug": "invalles-rekenen-groep-4-week-34",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 34",
+   "metaTitle": "Invalles rekenen groep 4, week 34: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 34 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-215"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:compare-lengths",
+     "type": "G2-236"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "1:word-problems",
+     "type": "G1-240"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-35",
+   "slug": "invalles-rekenen-groep-4-week-35",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 35",
+   "metaTitle": "Invalles rekenen groep 4, week 35: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 35 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:open-number-line",
+     "type": "G2-501"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:equal-shares-shapes",
+     "type": "G2-232"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-36",
+   "slug": "invalles-rekenen-groep-4-week-36",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 36",
+   "metaTitle": "Invalles rekenen groep 4, week 36: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 36 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:fraction-of-a-set",
+     "type": "G2-233"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:add-three-addends",
+     "type": "G1-445"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-37",
+   "slug": "invalles-rekenen-groep-4-week-37",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 37",
+   "metaTitle": "Invalles rekenen groep 4, week 37: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 37 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-224"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:time-5-min-quarter",
+     "type": "G2-250"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-38",
+   "slug": "invalles-rekenen-groep-4-week-38",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 38",
+   "metaTitle": "Invalles rekenen groep 4, week 38: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 38 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-214"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:calendar",
+     "type": "G2-296"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-39",
+   "slug": "invalles-rekenen-groep-4-week-39",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 39",
+   "metaTitle": "Invalles rekenen groep 4, week 39: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 39 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-364"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:fraction-of-a-set",
+     "type": "G2-233"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:time-read",
+     "type": "G1-148"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-40",
+   "slug": "invalles-rekenen-groep-4-week-40",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 40",
+   "metaTitle": "Invalles rekenen groep 4, week 40: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 40 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-558"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:coins",
+     "type": "G1-230"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-276"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-41",
+   "slug": "invalles-rekenen-groep-4-week-41",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 41,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 41",
+   "metaTitle": "Invalles rekenen groep 4, week 41: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 41 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-209"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:shopping-money",
+     "type": "G2-291"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-310"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-42",
+   "slug": "invalles-rekenen-groep-4-week-42",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 42,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 42",
+   "metaTitle": "Invalles rekenen groep 4, week 42: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 42 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:coins",
+     "type": "G1-230"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:2d-attributes",
+     "type": "G2-241"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-43",
+   "slug": "invalles-rekenen-groep-4-week-43",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 43,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 43",
+   "metaTitle": "Invalles rekenen groep 4, week 43: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 43 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:one-ten-more-less",
+     "type": "G1-131"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:shopping-money",
+     "type": "G2-291"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:true-false-equations",
+     "type": "G1-443"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-44",
+   "slug": "invalles-rekenen-groep-4-week-44",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 44,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 44",
+   "metaTitle": "Invalles rekenen groep 4, week 44: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 44 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-215"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:bar-graphs",
+     "type": "G2-239"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:measure-length-units",
+     "type": "G1-139"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-45",
+   "slug": "invalles-rekenen-groep-4-week-45",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 45,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 45",
+   "metaTitle": "Invalles rekenen groep 4, week 45: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 45 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:open-number-line",
+     "type": "G2-501"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:grid-coordinates",
+     "type": "G2-279"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:equal-shares-shapes",
+     "type": "G2-232"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304"
+    }
+   ]
+  },
+  {
+   "id": "rek4-week-46",
+   "slug": "invalles-rekenen-groep-4-week-46",
+   "status": "pilot",
+   "grade": "2",
+   "position": "week",
+   "week": 46,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 4: week 46",
+   "metaTitle": "Invalles rekenen groep 4, week 46: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 4, week 46 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:bar-graphs",
+     "type": "G2-239"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-1",
+   "slug": "invalles-rekenen-groep-5-week-1",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 1",
+   "metaTitle": "Invalles rekenen groep 5, week 1: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 1 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-364"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:subtract-with-blocks",
+     "type": "G2-513"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:time-5-min-quarter",
+     "type": "G2-250"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-2",
+   "slug": "invalles-rekenen-groep-5-week-2",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 2",
+   "metaTitle": "Invalles rekenen groep 5, week 2: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 2 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:expanded-form-digit-value",
+     "type": "G2-223"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:commutative",
+     "type": "G3-314"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-3",
+   "slug": "invalles-rekenen-groep-5-week-3",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 3",
+   "metaTitle": "Invalles rekenen groep 5, week 3: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 3 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-298"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:hundred-more-less",
+     "type": "G2-226"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-352"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-4",
+   "slug": "invalles-rekenen-groep-5-week-4",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 4",
+   "metaTitle": "Invalles rekenen groep 5, week 4: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 4 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-446"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:compare-4-digit",
+     "type": "G3-325"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:shopping-money",
+     "type": "G2-293"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-279"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-5",
+   "slug": "invalles-rekenen-groep-5-week-5",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 5",
+   "metaTitle": "Invalles rekenen groep 5, week 5: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 5 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-326"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:parity-of-sums",
+     "type": "G3-386"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-6",
+   "slug": "invalles-rekenen-groep-5-week-6",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 6",
+   "metaTitle": "Invalles rekenen groep 5, week 6: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 6 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:hundred-more-less",
+     "type": "G2-226"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:compare-order-3-digit",
+     "type": "G2-219"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-395"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-7",
+   "slug": "invalles-rekenen-groep-5-week-7",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 7",
+   "metaTitle": "Invalles rekenen groep 5, week 7: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 7 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-364"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:rounding",
+     "type": "G3-388"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:arrays",
+     "type": "G2-212"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-8",
+   "slug": "invalles-rekenen-groep-5-week-8",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 8",
+   "metaTitle": "Invalles rekenen groep 5, week 8: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 8 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:round-to-ten",
+     "type": "G2-221"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-322"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-9",
+   "slug": "invalles-rekenen-groep-5-week-9",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 9",
+   "metaTitle": "Invalles rekenen groep 5, week 9: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 9 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:rounding",
+     "type": "G3-323"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:time-read",
+     "type": "G1-477"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-10",
+   "slug": "invalles-rekenen-groep-5-week-10",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 10",
+   "metaTitle": "Invalles rekenen groep 5, week 10: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 10 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-446"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:column-method",
+     "type": "G2-251"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:compare-lengths",
+     "type": "G2-518"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-11",
+   "slug": "invalles-rekenen-groep-5-week-11",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 11",
+   "metaTitle": "Invalles rekenen groep 5, week 11: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 11 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-326"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:balance-equations",
+     "type": "G3-350"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:time-5-min-quarter",
+     "type": "G2-250"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-279"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-12",
+   "slug": "invalles-rekenen-groep-5-week-12",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 12",
+   "metaTitle": "Invalles rekenen groep 5, week 12: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 12 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:parity-of-sums",
+     "type": "G3-386"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-359"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:commutative",
+     "type": "G3-314"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-13",
+   "slug": "invalles-rekenen-groep-5-week-13",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 13",
+   "metaTitle": "Invalles rekenen groep 5, week 13: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 13 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:hundred-more-less",
+     "type": "G2-226"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:column-method",
+     "type": "G2-251"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-352"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-14",
+   "slug": "invalles-rekenen-groep-5-week-14",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 14",
+   "metaTitle": "Invalles rekenen groep 5, week 14: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 14 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-364"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-359"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:shopping-money",
+     "type": "G2-293"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-15",
+   "slug": "invalles-rekenen-groep-5-week-15",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 15",
+   "metaTitle": "Invalles rekenen groep 5, week 15: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 15 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:round-to-ten",
+     "type": "G2-221"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:subtract-with-blocks",
+     "type": "G2-513"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:arrays",
+     "type": "G2-212"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-16",
+   "slug": "invalles-rekenen-groep-5-week-16",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 16",
+   "metaTitle": "Invalles rekenen groep 5, week 16: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 16 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:bundle-ten-ones",
+     "type": "G2-404"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-395"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-17",
+   "slug": "invalles-rekenen-groep-5-week-17",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 17",
+   "metaTitle": "Invalles rekenen groep 5, week 17: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 17 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-326"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:expanded-form-digit-value",
+     "type": "G2-225"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-322"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-18",
+   "slug": "invalles-rekenen-groep-5-week-18",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 18",
+   "metaTitle": "Invalles rekenen groep 5, week 18: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 18 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:parity-of-sums",
+     "type": "G3-386"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:symmetry-complete",
+     "type": "G2-253"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:time-read",
+     "type": "G1-477"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-19",
+   "slug": "invalles-rekenen-groep-5-week-19",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 19",
+   "metaTitle": "Invalles rekenen groep 5, week 19: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 19 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-358"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:rounding",
+     "type": "G3-323"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:compare-lengths",
+     "type": "G2-518"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-20",
+   "slug": "invalles-rekenen-groep-5-week-20",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 20",
+   "metaTitle": "Invalles rekenen groep 5, week 20: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 20 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:compare-order-3-digit",
+     "type": "G2-220"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:commutative",
+     "type": "G3-314"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-21",
+   "slug": "invalles-rekenen-groep-5-week-21",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 21",
+   "metaTitle": "Invalles rekenen groep 5, week 21: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 21 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:round-to-ten",
+     "type": "G2-221"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-sharing",
+     "type": "G3-309"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-308"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-22",
+   "slug": "invalles-rekenen-groep-5-week-22",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 22",
+   "metaTitle": "Invalles rekenen groep 5, week 22: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 22 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:input-output",
+     "type": "G3-328"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-248"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-23",
+   "slug": "invalles-rekenen-groep-5-week-23",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 23",
+   "metaTitle": "Invalles rekenen groep 5, week 23: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 23 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-326"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-repeated-subtraction",
+     "type": "G3-310"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:commutative",
+     "type": "G3-314"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-24",
+   "slug": "invalles-rekenen-groep-5-week-24",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 24",
+   "metaTitle": "Invalles rekenen groep 5, week 24: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 24 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:parity-of-sums",
+     "type": "G3-386"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-div-relationship",
+     "type": "G3-312"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:input-output",
+     "type": "G3-328"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-308"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-25",
+   "slug": "invalles-rekenen-groep-5-week-25",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 25",
+   "metaTitle": "Invalles rekenen groep 5, week 25: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 25 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-358"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-remainder",
+     "type": "G3-377"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-248"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-26",
+   "slug": "invalles-rekenen-groep-5-week-26",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 26",
+   "metaTitle": "Invalles rekenen groep 5, week 26: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 26 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-repeated-subtraction",
+     "type": "G3-310"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:commutative",
+     "type": "G3-314"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-27",
+   "slug": "invalles-rekenen-groep-5-week-27",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 27",
+   "metaTitle": "Invalles rekenen groep 5, week 27: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 27 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-371"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-310"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-28",
+   "slug": "invalles-rekenen-groep-5-week-28",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 28",
+   "metaTitle": "Invalles rekenen groep 5, week 28: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 28 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-326"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-remainder",
+     "type": "G3-377"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:two-step-word-problems",
+     "type": "G3-485"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G2-264"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-29",
+   "slug": "invalles-rekenen-groep-5-week-29",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 29",
+   "metaTitle": "Invalles rekenen groep 5, week 29: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 29 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:parity-of-sums",
+     "type": "G3-386"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-371"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:expanded-form-digit-value",
+     "type": "G2-401"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-30",
+   "slug": "invalles-rekenen-groep-5-week-30",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 30",
+   "metaTitle": "Invalles rekenen groep 5, week 30: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 30 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-358"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-359"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:input-output",
+     "type": "G3-328"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-31",
+   "slug": "invalles-rekenen-groep-5-week-31",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 31",
+   "metaTitle": "Invalles rekenen groep 5, week 31: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 31 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:hundred-more-less",
+     "type": "G2-226"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:two-step-word-problems",
+     "type": "G3-485"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-32",
+   "slug": "invalles-rekenen-groep-5-week-32",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 32",
+   "metaTitle": "Invalles rekenen groep 5, week 32: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 32 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:round-to-ten",
+     "type": "G2-346"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:elapsed-duration",
+     "type": "G3-344"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:commutative",
+     "type": "G3-314"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-378"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-33",
+   "slug": "invalles-rekenen-groep-5-week-33",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 33",
+   "metaTitle": "Invalles rekenen groep 5, week 33: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 33 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-326"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:add-subtract-time",
+     "type": "G3-356"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-390"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-34",
+   "slug": "invalles-rekenen-groep-5-week-34",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 34",
+   "metaTitle": "Invalles rekenen groep 5, week 34: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 34 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:parity-of-sums",
+     "type": "G3-386"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:mass-grams",
+     "type": "G2-252"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-310"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-35",
+   "slug": "invalles-rekenen-groep-5-week-35",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 35",
+   "metaTitle": "Invalles rekenen groep 5, week 35: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 35 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-358"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:thermometer",
+     "type": "G3-345"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:expanded-form-digit-value",
+     "type": "G2-401"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-378"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-36",
+   "slug": "invalles-rekenen-groep-5-week-36",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 36",
+   "metaTitle": "Invalles rekenen groep 5, week 36: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 36 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:read-jugs",
+     "type": "G2-260"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:input-output",
+     "type": "G3-328"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-37",
+   "slug": "invalles-rekenen-groep-5-week-37",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 37",
+   "metaTitle": "Invalles rekenen groep 5, week 37: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 37 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:round-to-ten",
+     "type": "G2-346"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:line-plot-halves",
+     "type": "G3-335"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:two-step-word-problems",
+     "type": "G3-485"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-38",
+   "slug": "invalles-rekenen-groep-5-week-38",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 38",
+   "metaTitle": "Invalles rekenen groep 5, week 38: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 38 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-365"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:area-model",
+     "type": "G3-313"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-247"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-378"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-39",
+   "slug": "invalles-rekenen-groep-5-week-39",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 39",
+   "metaTitle": "Invalles rekenen groep 5, week 39: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 39 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mult-number-line",
+     "type": "G3-308"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:perimeter",
+     "type": "G3-337"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:commutative",
+     "type": "G3-314"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G2-266"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-40",
+   "slug": "invalles-rekenen-groep-5-week-40",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 40",
+   "metaTitle": "Invalles rekenen groep 5, week 40: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 40 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-365"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:same-perimeter",
+     "type": "G3-339"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-390"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-41",
+   "slug": "invalles-rekenen-groep-5-week-41",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 41,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 41",
+   "metaTitle": "Invalles rekenen groep 5, week 41: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 41 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mult-number-line",
+     "type": "G3-308"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:same-area",
+     "type": "G3-338"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-42",
+   "slug": "invalles-rekenen-groep-5-week-42",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 42,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 42",
+   "metaTitle": "Invalles rekenen groep 5, week 42: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 42 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:perimeter",
+     "type": "G3-337"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-43",
+   "slug": "invalles-rekenen-groep-5-week-43",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 43,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 43",
+   "metaTitle": "Invalles rekenen groep 5, week 43: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 43 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mult-number-line",
+     "type": "G3-308"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:fraction-of-set",
+     "type": "G3-320"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-370"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-44",
+   "slug": "invalles-rekenen-groep-5-week-44",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 44,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 44",
+   "metaTitle": "Invalles rekenen groep 5, week 44: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 44 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:right-angles",
+     "type": "G3-341"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:line-plot-halves",
+     "type": "G3-335"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-45",
+   "slug": "invalles-rekenen-groep-5-week-45",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 45,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 45",
+   "metaTitle": "Invalles rekenen groep 5, week 45: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 45 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mult-number-line",
+     "type": "G3-308"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:classify-quadrilaterals",
+     "type": "G3-340"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:input-output",
+     "type": "G3-328"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-46",
+   "slug": "invalles-rekenen-groep-5-week-46",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 46,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 46",
+   "metaTitle": "Invalles rekenen groep 5, week 46: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 46 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:scaled-graphs",
+     "type": "G3-332"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:two-step-word-problems",
+     "type": "G3-485"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-303"
+    }
+   ]
+  },
+  {
+   "id": "rek5-week-47",
+   "slug": "invalles-rekenen-groep-5-week-47",
+   "status": "pilot",
+   "grade": "3",
+   "position": "week",
+   "week": 47,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Invalles rekenen, groep 5: week 47",
+   "metaTitle": "Invalles rekenen groep 5, week 47: herhaling",
+   "metaDescription": "Invalles rekenen voor groep 5, week 47 van het schooljaar: 4 werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mult-number-line",
+     "type": "G3-308"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:symmetry",
+     "type": "G3-342"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:area-model",
+     "type": "G3-313"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351"
+    }
+   ]
+  }
+ ]
 }

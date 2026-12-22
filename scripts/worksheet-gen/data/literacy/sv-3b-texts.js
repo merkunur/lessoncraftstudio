@@ -339,7 +339,7 @@ const MAP_PHRASES = ['gå rakt fram', 'sväng till höger', 'sväng till vänste
 const TALK_TOPICS = [{ topic: 'Mitt favoritdjur', qs: ['Vilket djur är det?', 'Hur ser det ut?', 'Vad äter det?'] }, { topic: 'Min fritid', qs: ['Vad gör du på fritiden?', 'Var gör du det?', 'Varför tycker du om det?'] }];
 
 /* ================================================================ G3-779 Brev eller inbjudan */
-const LETTER = [{ what: 'kalas', to: ['kompisen', 'mormor', 'rektorn'] }, { what: 'klassens vårfest', to: ['kompisen', 'mormor', 'rektorn'] }];
+const LETTER = [{ what: 'kalas', to: ['kompisen', 'mormor', 'grannen'] }, { what: 'klassens vårfest', to: ['kompisen', 'mormor', 'rektorn'] }];
 
 /* ================================================================ G3-781 Skriva och redigera på dator */
 /** level 1: three sentences to copy; level 2: a text with errors to copy and correct ([printed, right]) */

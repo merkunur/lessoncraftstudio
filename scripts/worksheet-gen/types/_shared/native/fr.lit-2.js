@@ -43,7 +43,7 @@ const SKILL = {
   'G2-673': ["Le lieu et la date, Chère Mamie, le message, je t’embrasse, la signature : l’enfant repère les parties d’une lettre, remplit l’enveloppe et écrit la sienne.", "Écrire une lettre et une adresse."],
   'G2-735': ["Un petit dragon qui ne crache pas de feu : l’enfant reconnaît le personnage, le lieu, le problème et la solution, puis remplit son propre plan de récit.", "Préparer le plan d’un récit."],
   'G2-736': ["Un jour, soudain, alors, enfin : l’enfant range les phrases d’une histoire, place les mots du temps, change la fin, puis écrit son récit en six phrases.", "Écrire un récit court et complet."],
-  'G2-670': ["Un mot oublié, un mot répété, une majuscule, un s : l’enfant relit le texte d’un élève à voix haute, trouve les quatre erreurs et le récrit.", "Relire et corriger un texte."],
+  'G2-670': ["Un mot oublié, un mot répété, une majuscule, un s : l’enfant relit le texte d’un élève à voix haute, trouve les quatre erreurs et le réécrit.", "Relire et corriger un texte."],
   'G2-657': ["Donneur de parole, gardien du temps, reformulateur, secrétaire : l’enfant apprend ce que chacun fait et dit, prépare son avis et débat en petit groupe.", "Tenir un rôle dans un débat."],
   'G2-662': ["Des mots-clés plutôt que des phrases : l’enfant prépare une fiche sur un animal, répète deux fois et le présente à la classe sans lire sa feuille.", "Préparer et présenter un petit exposé."],
   'G2-978': ["Tu as parlé assez fort, tu peux regarder la classe : l’enfant distingue un point fort, un conseil et une phrase qui blesse, puis il aide un camarade.", "Donner un point fort et un conseil utile."],

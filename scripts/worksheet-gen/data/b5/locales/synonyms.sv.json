@@ -474,6 +474,16 @@
       "a": "välja",
       "b": "hjälpa",
       "why": "olika handlingar som barn ibland blandar i meningar"
+    },
+    {
+      "a": "kvick",
+      "b": "lustig",
+      "why": "kvick kan också betyda slagfärdig, alltså rolig"
+    },
+    {
+      "a": "kvick",
+      "b": "smart",
+      "why": "kvick kan också betyda snabbtänkt"
     }
   ],
   "nearOnly": [

@@ -273,6 +273,7 @@ const TYPE = {
 
   build({ difficulty, locale }, ctx) {
     const loc = (locale || 'en').slice(0, 2);
+    const homePic = (k) => { const p = ((HABITATS.HOME_PICS_BY_LOCALE || {})[loc] || {})[k] || HABITATS.HOME_PICS[k]; return fileUri(p.theme, p.noun); };
     return this._buildWith(loadBank(BANK, loc), this.difficulty[difficulty], { locale: loc }, ctx);
   },
 
@@ -450,7 +451,7 @@ const TYPE = {
     if (L === 'homes') {
       if (!(d.pairs >= 2 && d.pairs <= 6)) throw new Error(`${ID}: homes pairs ${d.pairs} out of 2..6`);
       const c = d.forceHomes || this._composeHomes(d, rng);
-      const left = c.left.map((k) => ({ key: k, src: fileUri(HABITATS.HOME_PICS[k].theme, HABITATS.HOME_PICS[k].noun) }));
+      const left = c.left.map((k) => ({ key: k, src: homePic(k) }));
       const right = c.right.map((k) => ({ home: HABITATS.HOMES[k], svg: AH.animalHome({ id: HABITATS.HOMES[k], px: d.homePx || 88 }).svg }));
       const pairs = Object.fromEntries(c.left.map((k) => [k, HABITATS.HOMES[k]]));
       return { bodyHtml: root(`data-lcs-pairs='${js(pairs)}'`, C6.hbHomeMatch({ left, right }), 'align-items:stretch'), meta: { layout: L, left: c.left, right: c.right } };
@@ -485,7 +486,7 @@ const TYPE = {
       const c = d.forceNeeds || this._composeNeeds(d, rng);
       const geo = { pad: 12, animalW: 108, animalPic: 90, g1: 16, g2: 24, pg: 10, chip: 108, pic: 88, pairW: 2 * 108 + 10 };
       const head = C6.hbNeedsHead({ line: literal(needs, 'line', 'needs', loc), foodHead: literal(needs, 'foodHead', 'needs', loc), homeHead: literal(needs, 'homeHead', 'needs', loc), geo });
-      const rows = c.rows.map((r) => C6.hbNeedsRow({ geo, animal: { key: r.animal, src: fileUri(HABITATS.HOME_PICS[r.animal].theme, HABITATS.HOME_PICS[r.animal].noun) },
+      const rows = c.rows.map((r) => C6.hbNeedsRow({ geo, animal: { key: r.animal, src: homePic(r.animal) },
         foods: r.foods.map((f) => ({ item: f, ok: f === HABITATS.NEEDS[r.animal].food, src: fileUri(HABITATS.FOOD_PICS[f].theme, HABITATS.FOOD_PICS[f].noun) })),
         homes: r.homes.map((h) => ({ item: h, ok: h === HABITATS.NEEDS[r.animal].home, svg: AH.animalHome({ id: h, px: 88 }).svg })) }));
       const body = head + rows.map((r) => C6.hbGap({ min: 12, max: 40 }) + r.replace('min-height:0;', 'height:132px;flex:0 0 132px;')).join('');

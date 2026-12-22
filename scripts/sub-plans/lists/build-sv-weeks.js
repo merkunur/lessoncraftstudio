@@ -27,7 +27,7 @@
  *
  * NO and SO (2026-12-22, after the native review): every page is review in the week it stands, computed from the plans
  * (scripts/sub-plans/sv-taught.js: point AND page, and no page from förskoleklass in åk 3); the main page is always a NO or
- * SO page; the lesson ends together (texts/sv-closings.js), and the fourth page is a spare for children who finish early:
+ * SO page; the lesson ends together (lists/sv-closings.js), and the fourth page is a spare for children who finish early:
  * one page, no harder or easier one. New NO and SO lessons are written as pilot; `--live=science,social` opens them.
  *
  * The file defs/sv.json is written in the order of ORDER: the lessons of the three times of year
@@ -52,7 +52,7 @@ const PLAN_ONLY = process.argv.includes('--plan');
 const UNITS_ARG = (process.argv.find((a) => a.startsWith('--units=')) || '').slice(8);
 const LIVE = new Set((process.argv.find((a) => a.startsWith('--live=')) || '--live=').slice(7).split(','));
 const TAUGHT = require('../sv-taught.js');
-const CLOSINGS = require('../texts/sv-closings.js');
+const CLOSINGS = require('./sv-closings.js');
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 
 const SUBJECTS = { math: { id: 'ma', word: 'matematik', slug: 'matematik' }, literacy: { id: 'sv', word: 'svenska', slug: 'svenska' }, science: { id: 'no', word: 'NO', slug: 'no' }, social: { id: 'so', word: 'SO', slug: 'so' } };
@@ -275,7 +275,7 @@ for (const [what, grade, subject, toWeek, fromWeek = 1] of ORDER) {
       const p = blocks[1].point, list = CLOSINGS.main[p], end = CLOSINGS.end[grade === 'K' || grade === '1' ? 'young' : 'older'];
       const n = closingUses.get(grade + p) || 0;
       closingUses.set(grade + p, n + 1);
-      if (!list || n >= list.length) problems.push(id + ': texts/sv-closings.js has ' + (list || []).length + ' closing(s) for ' + p + ', this is lesson ' + (n + 1) + ' of the year on it');
+      if (!list || n >= list.length) problems.push(id + ': lists/sv-closings.js has ' + (list || []).length + ' closing(s) for ' + p + ', this is lesson ' + (n + 1) + ' of the year on it');
       else blocks[3].together = list[(n + ('K123'.indexOf(grade))) % list.length] + ' ' + end[(w + (subject === 'social' ? 3 : 0)) % end.length];
     }
     out.push({

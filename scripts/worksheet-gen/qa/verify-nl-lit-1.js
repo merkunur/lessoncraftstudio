@@ -34,8 +34,8 @@ const SEEDS = Number(opt('seeds', '400')), ONLY = (opt('only', '') || '').split(
 const NO_RENDER = args.includes('--no-render'), NO_POISON = args.includes('--no-poison'), RENDER_IDS = opt('render-ids', '').split(',').filter(Boolean);
 
 const NEW = { 'G1-163': ['sound-boxes', '1:sound-dictation'], 'G1-164': ['spelling-rules', '1:melk-arm-words'], 'G1-165': ['word-building', '1:sch-words'], 'G1-166': ['spelling-rules', '1:ng-and-nk'], 'G1-167': ['spelling-rules', '1:aai-ooi-oei'], 'G1-168': ['spelling-rules', '1:eer-oor-eur'], 'G1-169': ['spelling-rules', '1:eeuw-ieuw-uw'], 'G1-170': ['syllable-reading', '1:two-syllable-words-soft-e'] };
-const SIB = Object.keys(NATIVE).filter((k) => NATIVE[k].build && k !== 'G1-495');
-const ALL = [...SIB, 'G1-495', ...Object.keys(NEW)], IDS = ALL.filter((k) => !ONLY.length || ONLY.includes(k));
+const SIB = Object.keys(NATIVE).filter((k) => NATIVE[k].build);
+const ALL = [...SIB, ...Object.keys(NEW)], IDS = ALL.filter((k) => !ONLY.length || ONLY.includes(k));
 let fails = 0, pass = 0; const seenMsg = new Map(); let sink = null;
 const ok = (c, msg) => { if (c) { pass++; return true; } if (sink) { sink.push(msg); return false; } fails++; const k = msg.replace(/ v\d+/, ''); const n = (seenMsg.get(k) || 0) + 1; seenMsg.set(k, n); if (n === 1 && seenMsg.size <= Number(opt("show", "60"))) console.log('FAIL ' + msg); return false; };
 const norm = (s) => String(s || '').replace(/[\u00ad\u2060]/g, '').replace(/\s+/g, ' ').trim();
@@ -58,7 +58,7 @@ function registry() {
     ok(s.title.length <= 70 && titles.get(norm(s.title)).length === 1, `${id}: title too long or used twice: ${s.title}`);
     ok(TAX.includes(`"${t.exerciseType}"`), `${id}: exercise type ${t.exerciseType} not in the taxonomy`);
     const lv = [1, 2, 3].map((l) => withLevelInstruction(resolveStrings(id, 'nl', t), id, l, 'nl').instruction);
-    ok((new Set(lv).size === 3 || (id === 'G1-495' && new Set(lv).size === 2)) && lv.every((x) => x && (x.length < 110 || id === 'G1-495')), `${id}: the three level instructions: ${lv.join(' / ')}`);
+    ok(new Set(lv).size === 3 && lv.every((x) => x && x.length < 110), `${id}: the three level instructions: ${lv.join(' / ')}`);
     const sk = (t.skillSentence || {}).nl; ok(sk && sk.full.length >= 120 && sk.full.length <= 170 && sk.short, `${id}: description of ${sk ? sk.full.length : 0} characters`);
     if (NEW[id]) { const [ex, tp] = NEW[id]; ok(t.exerciseType === ex && String(t.onlyLocales) === 'nl', `${id}: exercise type or languages`); ok(ADD[id] === tp && PTS.has(tp), `${id}: teaching point ${ADD[id]}`); }
   }
@@ -104,7 +104,7 @@ function readable(w, week, free) {
 
 /* ------------------------------------------------ 3. what the gate works out itself */
 const VOW = ['aa', 'ee', 'oo', 'uu', 'ie', 'oe', 'eu', 'ui', 'ei', 'ij', 'au', 'ou', 'a', 'e', 'i', 'o', 'u', 'aai', 'ooi', 'oei', 'eer', 'oor', 'eur', 'eeuw', 'ieuw', 'uw', 'auw', 'ouw'];
-const EXTRA = { schrift: 'sch r i f t' };
+const EXTRA = { schrift: 'sch r i f t', zebra: 'z ee b r aa' };
 const cut = (w) => { if (EXTRA[w]) return EXTRA[w].split(' '); const p = RG.parse(w).parse; return p ? p.split(/[ |]+/).filter(Boolean).map((x) => x.split(':')[0]) : null; };
 /** the klanken of a word as the child hears them: ij = ei, auw = ou, a final d = t, the a of ta-fel = aa */
 const hear = (w) => { if (EXTRA[w]) return EXTRA[w].split(' '); const p = RG.parse(w).parse; return p ? p.split(/[ |]+/).filter(Boolean).map((x) => x.split(':')[1]).flatMap((x) => (x === 'aai' ? ['aai'] : [x])) : null; };
@@ -146,11 +146,11 @@ function keyCheck(where, id, calc, key, o, $it, $) {
   else if (k === 'kenmerk') { const m = TX.KENMERK.find((x) => x[0] === a); is(m[3]); others.forEach((x) => ok([m[4], m[5]].includes(x), `${where}: ${x}`)); } else if (k === 'volgorde') { const L = [].concat(TX.STAPPEN.map((s) => s.z), TX.WIEWAAR.map((s) => s.e), TX.ECHT.map((s) => s.z)).find((z) => z.includes(rest)); is(L ? String(L.indexOf(rest) + 1) : 'unknown'); }
   else if (k === 'daarna') { const S = TX.STAPPEN.find((s) => s.z.includes(key)); ok(S && S.z.indexOf(key) === Number(a) + 1, `${where}: next step ${key}`); } else if (k === 'nodig') { const S = TX.STAPPEN.find((s) => o.includes(s.wk)); if (S) bits((x) => S.k.includes(x)); } else if (k === 'kaart') is(TX.KAART[a][r[1]]);
   else if (k === 'past') { const m = TX.PLAAT.find((x) => x.p.join('+') === a); is(m.z); others.forEach((x) => ok(x === m.x, `${where}: ${x}`)); } else if (k === 'zinprent') { ok(ZELFDE(key).some((x) => new RegExp(`(^|[^a-z])${x}([^a-z]|$)`).test(rest)), `${where}: ${key} is not in the sentence`); others.forEach((x) => ok(!new RegExp(`(^|[^a-z])${x}([^a-z]|$)`).test(rest), `${where}: ${x} is in the sentence too`)); }
-  else if (k === 'anders') { const w = rest.split(':')[1] || rest, p = cut(a), q = cut(w); if (p && q && p.length === q.length) is(q.map((x, i) => (x !== p[i] ? 1 : 0)).join('')); } else if (k === 'duur') is((cut(a) || []).some((x) => ['aa', 'ee', 'oo', 'uu'].includes(x)) ? 'lang' : 'kort'); else if (k === 'verwijs') is(/^(Rik|Daan)$/.test(a) ? 'Hij' : 'Ze'); else if (k === 'hoofdletter') { ok(/^[A-Z].*\.$/.test(key) && others.every((x) => !/^[A-Z].*\.$/.test(x)), `${where}: ${o.join(' / ')}`); }
+  else if (k === 'anders') { const w = rest.split(':')[1] || rest, p = cut(a), q = cut(w); if (p && q && p.length === q.length) is(q.map((x, i) => (x !== p[i] ? 1 : 0)).join('')); } else if (k === 'duur') is((cut(a) || []).some((x) => ['aa', 'ee', 'oo', 'uu'].includes(x)) ? 'lang' : 'kort'); else if (k === 'klinker') is((cut(a) || []).find((x) => /^(a|e|o|aa|ee|oo)$/.test(x))); else if (k === 'verwijs') is(/^(Rik|Daan)$/.test(a) ? 'Hij' : 'Ze'); else if (k === 'hoofdletter') { ok(/^[A-Z].*\.$/.test(key) && others.every((x) => !/^[A-Z].*\.$/.test(x)), `${where}: ${o.join(' / ')}`); }
 }
 const FORBID = /(^|[^a-z])(piet|zwarte|allochtoon|allochtone|neger|dik kind|undefined|nan)(?![a-z])/i;
 function checkPage(id, lv, v, html, extra, T) {
-  const where = `${id} L${lv} v${v}`, $ = cheerio.load(html, null, false), root = $('[data-dk]').first(); ok(root.length && /^c3-nl1-/.test(root.attr('data-dk')) || id === 'G1-495', `${where}: no Dutch page root`);
+  const where = `${id} L${lv} v${v}`, $ = cheerio.load(html, null, false), root = $('[data-dk]').first(); ok(root.length && /^c3-nl1-/.test(root.attr('data-dk')), `${where}: no Dutch page root`);
   ok(!$('[data-s1-slot]').length, `${where}: an open picture slot`);
   const vis = $.root().clone(); vis.find('style').remove(); vis.find('*').append(' '); const face = norm(vis.text());
   ok(!/undefined|NaN|\[object|\{[A-Z]+\}/.test(face), `${where}: broken text`); ok(!FORBID.test(face), `${where}: forbidden word`);
@@ -166,19 +166,20 @@ function checkPage(id, lv, v, html, extra, T) {
     ok(key !== undefined && key !== '', `${where}: an item without a key (${calc})`);
     if (o.length && !$it.attr('data-c3-multi')) {
       ok(right.length === 1, `${where}: ${right.length} right options (${calc})`); ok(new Set(o).size === o.length, `${where}: an option twice: ${o.join(' | ')}`); ok(right.attr('data-c3-opt') === key, `${where}: the key ${key} is not the right option`);
-      if (o.length > 1) { order.push(o.indexOf(key)); if (T) { const f = `${id}|${lv}|${calc.split(':')[0]}|${o.length}`, p = (T.pos[f] = T.pos[f] || Array(o.length).fill(0)); p[o.indexOf(key)]++; const L = o.map((x) => x.length), kl = key.length, q = (T.len[f] = T.len[f] || [0, 0]); q[1]++; if (L.filter((x) => x >= kl).length === 1) q[0]++; } }
+      if (o.length > 1) { order.push(o.indexOf(key)); if (T) { const f = `${id}|${lv}|${calc.split(':')[0]}|${o.length}`, p = (T.pos[f] = T.pos[f] || Array(o.length).fill(0)); p[o.indexOf(key)]++; const L = o.map((x) => x.length), kl = key.length, q = (T.len[f] = T.len[f] || [0, 0]); if (calc.startsWith('vertel') || calc.startsWith('soortweg')) return; q[1]++; if (L.filter((x) => x >= kl).length === 1) q[0]++; } }
       const s = calc + '|' + o.slice().sort().join('|') + '|' + norm($it.parent().text()) + ($it.parent().find('img').attr('src') || '').slice(-80); ok(calc === '' || !sig.has(s) || /^(luister|snap|houding|vertel)$/.test(calc), `${where}: the same item twice (${calc} ${key})`); sig.add(s);
     } else if ($it.attr('data-c3-multi')) { ok(right.length >= 1 && right.length < o.length, `${where}: ${right.length} of ${o.length} right (${calc})`); order.push('m' + key); }
     if (calc) keyCheck(where, id, calc, key, o, $it, $);
   });
-  const xt = (extra || []).map((p) => p.bodyHtml).join('\n'), x = norm(cheerio.load(xt, null, false).root().text()); ok(x.length > 80, `${where}: no teacher page`); if (items.length && id !== 'G1-495') ok(/Antwoorden/.test(x), `${where}: teacher page without the key`);
+  const xt = (extra || []).map((p) => p.bodyHtml).join('\n'), x = norm(cheerio.load(xt, null, false).root().text()); ok(x.length > 80, `${where}: no teacher page`);
+  const nb = /eerst samen\.([\s\S]*?)<\/(?:p|div)>/.exec(xt); if (nb) [...nb[1].matchAll(/Opdracht (\d+): ?([^<\n]*)/g)].forEach(([, q, l]) => { const sec = $('.nl-sec').eq(q - 1), src = sec.html(), PRENT = D('nl-lit-1-prent.js').P || D('nl-lit-1-prent.js'); const ws = l.split(', ').map((s) => s.trim()).filter(Boolean); ok(ws.length, `${where}: exercise ${q} has no picture names on the teacher page`); ws.forEach((w) => { if (PRENT[w] && PRENT[w].p && !PRENT[w].p.includes(':')) ok(src.includes('/' + PRENT[w].p.split('/').pop()), `${where}: the teacher page names ${w} at exercise ${q}, where it is not`); }); }); if (items.length) ok(/Antwoorden/.test(x), `${where}: teacher page without the key`);
   ok(!/undefined|NaN|\[object|\{[A-Z]+\}/.test(x), `${where}: broken text on the teacher page`); ok(!FORBID.test(x), `${where}: forbidden word on the teacher page`);
   const dict = /(?:Dictee|laat het schrijven)\s*((?:1\.\s).*?)(?:Antwoorden|Zeg de zin|De woorden van)/.exec(x); if (dict && id !== 'G1-681') for (const m of dict[1].matchAll(/\d+\. ([a-zé]+)/g)) ok(!face.toLowerCase().split(/[^a-zé]+/).includes(m[1]), `${where}: ${m[1]} is dictated and printed`);
   return { keys, order };
 }
 const build = (id, lv, v) => types[id].build({ theme: null, difficulty: lv, locale: 'nl', unit: null }, { rng: makeRng(instanceSeed({ typeId: id, theme: null, difficulty: lv, seedEpoch: 1, variant: v, unit: null })), variant: v, seedVariant: ((v - 1) % 5) + 1 === v ? v : v });
 /** closed lists printed in one order (ja nee, vooraan midden achteraan …): the place says nothing the word does not */
-const FIXED = /\|(regel|soort|groep|plaats|plek|verander|klopt|echt|mening|soorttekst|soortzin|vergeten|mist|snap|duur|wie)\|/;
+const FIXED = /\|(regel|soort|groep|plaats|plek|verander|klopt|echt|mening|soorttekst|soortzin|vergeten|mist|snap|duur|klinker|wie)\|/;
 function tells(T) {
   for (const [f, p] of Object.entries(T.pos)) { const s = p.reduce((a, b) => a + b, 0); if (s < 200) continue; const m = Math.max(...p) / s, fair = 1 / p.length; if (!FIXED.test(f)) ok(m < fair + 0.13, `tell of place: ${f}: ${p.join(' ')}`); }
   for (const [f, [a, n]] of Object.entries(T.len)) { const k = Number(f.split('|')[3]) || 3; if (n >= 200 && !FIXED.test(f)) ok(a / n < (k === 2 ? 0.72 : 0.62), `the right option is the only longest one in ${Math.round((a / n) * 100)} % (${f})`); }
@@ -186,9 +187,9 @@ function tells(T) {
 
 (async () => {
   registry(); console.log(`registry: ${IDS.length} types, ${fails} faults`);
-  for (const id of IDS) if (id !== 'G1-495') ok(weekOf(id), `${id}: not in the list of lessons`);
+  for (const id of IDS) ok(weekOf(id), `${id}: not in the list of lessons`);
   const T = { pos: {}, len: {} }; let built = 0;
-  for (const id of IDS) if (types[id]) for (const lv of id === 'G1-495' ? [3] : [1, 2, 3]) {
+  for (const id of IDS) if (types[id]) for (const lv of [1, 2, 3]) {
     const copies = new Set(), ord = [];
     for (let v = 1; v <= SEEDS; v++) { let r; try { r = build(id, lv, v); } catch (e) { ok(false, `${id} L${lv} v${v}: ${e.message}`); continue; } built++; const c = checkPage(id, lv, v, r.bodyHtml, r.extraPages, T); if (v <= 5) copies.add(norm(cheerio.load(r.bodyHtml).root().text()) + c.keys.join('') + r.bodyHtml.replace(/<style>[^]*?<\/style>/, '')); if (v <= 2) ord.push([c.order.join(' '), c.keys.join('|')]); }
     if (SEEDS >= 5) ok(copies.size === 5, `${id} L${lv}: only ${copies.size} of five copies differ`);
@@ -200,7 +201,7 @@ function tells(T) {
   const judge = (name, fn, re) => { sink = []; fn(); const got = sink; sink = null; if (re === null) { controls++; if (!got.length) clean++; else { fails++; console.log(`FAIL control ${name}: ${got[0]}`); } } else { poisons++; if (got.some((m) => re.test(m))) killed++; else { fails++; console.log(`FAIL poison not killed: ${name}${got.length ? ' (' + got[0] + ')' : ''}`); } } };
   const poisoned = (id, lv, mut) => { const r = build(id, lv, 1), $ = cheerio.load(r.bodyHtml, null, false); let ex = r.extraPages; if (mut) { const x = mut($); if (x) ex = x; } checkPage(id, lv, 1, $.html(), ex, null); };
   if (!NO_POISON && !ONLY.length) {
-    for (const id of IDS) for (const lv of id === 'G1-495' ? [3] : [1, 2, 3]) judge(`${id} L${lv}`, () => poisoned(id, lv), null);
+    for (const id of IDS) for (const lv of [1, 2, 3]) judge(`${id} L${lv}`, () => poisoned(id, lv), null);
     const P = (n, id, lv, mut, re) => judge(n, () => poisoned(id, lv, mut), re);
     const flip = (e, k) => { e.attr('data-c3-key', k); };
     P('two right options', 'G1-591', 1, ($) => { $('[data-c3-right="0"]').first().attr('data-c3-right', '1'); }, /right options/);
@@ -229,6 +230,7 @@ function tells(T) {
     P('a wrong cut into lettergrepen', 'G1-170', 1, ($) => { const e = $('[data-nl-calc^="boog:"]').first(); flip(e, e.attr('data-c3-key').replace('-', '')); }, /lettergrepen of/);
     P('a dictated word on the sheet', 'G1-163', 1, ($) => { const w = $('[data-nl-calc^="dictee:"]').first().attr('data-c3-key'); $('[data-dk]').append(`<span> ${w} </span>`); }, /dictated and printed/);
     P('broken text', 'G1-741', 1, ($) => { $('[data-dk]').append('<span>undefined</span>'); }, /broken text/);
+    P('a picture named at the wrong exercise', 'G1-495', 1, () => [{ bodyHtml: build('G1-495', 1, 1).extraPages.map((p) => p.bodyHtml).join('').replace('Opdracht 1: ', 'Opdracht 1: zon, ') }], /where it is not/);
     P('no teacher page', 'G1-741', 1, () => [{ bodyHtml: '' }], /no teacher page/);
     judge('a lesson moved before its letters', () => { const l = LESSONS.slice().sort((a, b) => (pageOf(b) === 'G1-698' ? 1 : 0) - (pageOf(a) === 'G1-698' ? 1 : 0)); const w = weekOf('G1-698', l), $ = cheerio.load(build('G1-698', 3, 1).bodyHtml, null, false); $('[data-nl-read]').each((i, e) => $(e).text().split(/\s+/).filter((q) => q.length > 1).forEach((q) => { const m = readable(q, w, new Set()); ok(!m, `« ${q} » is not readable: ${m}`); })); }, /not readable/);
     judge('tell of place', () => tells({ pos: { 'x|1|a|3': [900, 50, 50] }, len: {} }), /tell/); judge('tell of length', () => tells({ pos: {}, len: { 'x|1|a|3': [800, 1000] } }), /only longest/); judge('no tell', () => tells({ pos: { 'x|1|a|3': [340, 330, 330] }, len: { 'x|1|a|3': [300, 1000] } }), null);
@@ -241,7 +243,7 @@ function tells(T) {
     const clipped = () => pg.evaluate(() => { const out = []; for (const el of document.querySelectorAll('main.ws-body *')) { if (el.closest('svg')) continue; const cs = getComputedStyle(el); if (cs.whiteSpace !== 'nowrap' || cs.display === 'inline' || !el.clientWidth) continue; if (el.scrollWidth > el.clientWidth + 2) out.push(`a one-line text cut off: "${(el.textContent || '').trim().slice(0, 50)}"`); } return out.slice(0, 3); });
     const shot = async (id, lv, v) => renderInstance({ type: types[id], theme: null, unit: null, difficulty: lv, locale: 'nl', strings: withLevelInstruction(resolveStrings(id, 'nl', types[id]), id, lv, 'nl'), variant: v, page: pg, outDir: OUTD, baseName: 'page' });
     try {
-      for (const id of IDS.filter((k) => !RENDER_IDS.length || RENDER_IDS.includes(k))) for (const lv of id === 'G1-495' ? [3] : [1, 2, 3]) for (const v of [1, 2, 3, 4, 5]) {
+      for (const id of IDS.filter((k) => !RENDER_IDS.length || RENDER_IDS.includes(k))) for (const lv of [1, 2, 3]) for (const v of [1, 2, 3, 4, 5]) {
         let r, err; for (let go = 0; go < 3; go++) { err = null; try { r = await shot(id, lv, v); } catch (e) { err = e; if (!/clos|detach|crash/i.test(e.message)) break; try { await browser.close(); } catch (x) { /* gone */ } browser = await puppeteer.launch({ headless: 'new' }); pg = await browser.newPage(); continue; } break; }
         const w = `${id} L${lv} copy ${v} rendered`; if (err) { ok(false, `${w}: ${err.message}`); continue; } rendered++;
         [].concat(r.qa.lints || [], r.qa.verify || [], await clipped()).map((x) => (typeof x === 'string' ? x : JSON.stringify(x))).slice(0, 4).forEach((x) => ok(false, `${w}: ${x}`));

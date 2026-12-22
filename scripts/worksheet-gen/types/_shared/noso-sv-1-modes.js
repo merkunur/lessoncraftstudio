@@ -76,7 +76,7 @@ MODES.samlar = (lv, rng) => {
   }
   if (lv === 2) {
     const rows = sortRows(6);
-    return { html: page(tickPart(86, 56), N.part(2, 'Är det ett löv, ett frö eller en kotte? Kryssa.'), N.sortTable({ cols: b.FYND_COLS, rows, colW: 150, rowH: 58, figSize: 48 }), safe),
+    return { html: page(tickPart(86, 56), N.part(2, 'Vad är det? Kryssa vid löv eller vid frön och kottar.'), N.sortTable({ cols: b.FYND_COLS, rows, colW: 150, rowH: 58, figSize: 48 }), safe),
       meta: { sort: rows.map((r) => r.text) },
       extraPages: [tp('Samlarblad', [{ text: 'Efter promenaden sorterar barnen fynden i två grupper: löv och sådant som har frön i sig (frön, nötter och kottar).' }, facit(rows.map((r) => `${r.text}: ${b.FYND_COLS[r.key]}`).join(' · ')), { label: 'Säkerhet', text: 'Barnen plockar inga svampar och smakar inte på bär.' }])] };
   }
@@ -84,7 +84,7 @@ MODES.samlar = (lv, rng) => {
   const trees = ['lönn', 'ek', 'tall', 'kastanjeträd'];
   const lefts = order(rng, trees.map((t) => rng.shuffle(all.filter((x) => x.tree === t))[0]));
   const rights = order(rng, trees.slice());
-  return { html: page(N.part(1, 'Är det ett löv, ett frö eller en kotte? Kryssa.'), N.sortTable({ cols: b.FYND_COLS, rows, colW: 150, rowH: 56, figSize: 48 }),
+  return { html: page(N.part(1, 'Vad är det? Kryssa vid löv eller vid frön och kottar.'), N.sortTable({ cols: b.FYND_COLS, rows, colW: 150, rowH: 56, figSize: 48 }),
     N.part(2, 'Vilket träd kommer det från? Dra streck.'), N.matchBoard({ lefts: lefts.map((x) => ({ f: x.f })), rights: rights.map((t) => ({ text: t })), key: lefts.map((x) => rights.indexOf(x.tree)), cardW: 250, rightW: 200, cardH: 62, figSize: 50, gap: 8 }), safe),
   meta: { sort: rows.map((r) => r.text), match: lefts.map((x) => x.text) },
   extraPages: [tp('Samlarblad', [{ text: 'Barnen sorterar fynden och drar streck från varje fynd till trädet det kommer från. Prata om hur barnen vet det.' }, facit(rows.map((r) => `${r.text}: ${b.FYND_COLS[r.key]}`).join(' · ') + ' · ' + lefts.map((x) => `${x.text}: ${x.tree}`).join(' · ')), { label: 'Säkerhet', text: 'Barnen plockar inga svampar och smakar inte på bär.' }])] };
@@ -149,7 +149,7 @@ MODES.jag = (lv) => {
   if (lv === 2) {
     return { html: page(N.part(1, 'Rita dig själv.'), N.drawBox(W, 200, 'Det här är jag'), N.part(2, 'Ringa in färgen på ditt hår och dina ögon.'), swatchRow('Mitt hår är', b.HAR, b.HAR_FARG), swatchRow('Mina ögon är', b.OGON, b.OGON_FARG),
       N.part(3, 'Rita något du och en kompis har gemensamt.'), fill('Jag och en kompis')), meta: {},
-    extraPages: [tp('Jag och min kompis: lika och olika', [{ text: 'Barnen ringar in den färg som passar bäst. Finns inte färgen, ringar barnet in «annan färg» och målar eller skriver sin egen färg där.' }])] };
+    extraPages: [tp('Jag och min kompis: lika och olika', [{ text: 'Barnen ringar in den färg som passar bäst. Finns inte färgen, ringar barnet in ”annan färg” och målar eller skriver sin egen färg där.' }])] };
   }
   return { html: page(N.part(1, 'Rita dig själv och skriv ditt namn.'), N.drawBox(W, 170, 'Det här är jag'), N.field('Jag heter', W), N.part(2, 'Skriv klart meningarna.'),
     b.JAG_MENINGAR.map((s) => N.field(s, W, 44)).join('<div style="height:4px"></div>'), N.part(3, 'Rita något du och en kompis har gemensamt.'), fill('')), meta: {},
@@ -385,7 +385,7 @@ MODES.forrnu = (lv, rng) => {
     const cards = order(rng, r.bilder.map((x, i) => ({ ...x, n: i + 1 })));
     return `<div style="display:flex;flex-direction:column;gap:4px">${N.word(r.rad)}${N.orderCards({ cards: cards.map((c) => ({ f: c.f, text: c.text })), key: cards.map((c) => c.n), cardW: 216, cardH: lv === 1 ? 172 : 150, figSize: lv === 1 ? 92 : 76, cap: 'sent', id: 'r' + ri })}</div>`;
   });
-  const tail = lv === 1 ? '' : N.part(2, lv === 2 ? 'Vad har blivit bättre? Skriv.' : 'Skriv en förändring och varför den blev bättre.') + N.writeRows(lv === 2 ? 1 : 2, W, 42);
+  const tail = lv === 1 ? '' : N.part(2, lv === 2 ? 'Vad har blivit bättre? Skriv.' : 'Skriv en förändring och varför det blev bättre.') + N.writeRows(lv === 2 ? 1 : 2, W, 42);
   return { html: page(N.part(1, 'Vilken är äldst? Skriv 1 vid den äldsta och 3 vid den nyaste.'), rows.join(''), tail),
     meta: { slots: ['telefon-vev'] },
     extraPages: [tp('Förr och nu', [{ text: 'Telefonen: först väggtelefonen med vev, sedan telefonen med nummerskiva, i dag mobiltelefonen. Ljuset: stearinljus, fotogenlykta, elektrisk lampa. Cykeln: höghjuling, vanlig cykel, elcykel.' }, facit('1 är den äldsta och 3 den nyaste i varje rad: väggtelefon, nummerskiva, mobil · stearinljus, fotogenlykta, lampa · höghjuling, cykel, elcykel')])] };

@@ -12,6 +12,6 @@ const entry = ({ mode, full, short }) => ({
   build: ({ difficulty }, ctx) => K.root(mode, MODES[mode], difficulty, ctx),
   verify: K.verify,
   levelSetWords: K.levelSetWords,
-  chain: (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), fr: { full, short } } }),
+  chain: (spec) => ({ ageRangeByLocale: { ...(spec.ageRangeByLocale || {}), fr: '5-7' }, skillSentence: { ...(spec.skillSentence || {}), fr: { full, short } } }),
 });
 module.exports = Object.fromEntries(Object.entries(NATIVE).map(([id, p]) => [id, entry(p)]));

@@ -177,8 +177,8 @@
    "point": "2:habitats-adaptations",
    "id": "anpassad-till-sin-plats-fotter",
    "types": [
-    "G2-380",
-    "G2-381"
+    "G2-036",
+    "G2-380"
    ],
    "title": "Anpassad till sin plats: fötter, päls och näbb",
    "line": "NO.1-3.1.1",
@@ -232,7 +232,7 @@
    "types": [
     "G1-631"
    ],
-   "title": "Spegeln studsar ljuset",
+   "title": "Ljuset studsar i spegeln",
    "line": "NO.1-3.2.2 NO.1-3.5.1",
    "why": "NO.1-3.2.2: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika sinnen."
   },
@@ -576,7 +576,7 @@
     {
      "point": "1:movement-course",
      "needs": "sv-science-11",
-     "title": "Hinderbanan: springa, hoppa, rulla, balansera",
+     "title": "Hinderbanan: springa, hoppa, balansera",
      "line": "IDH.1-3.1.1"
     },
     {
@@ -821,7 +821,7 @@
      "types": [
       "G3-924"
      ],
-     "title": "Flytta, sova eller vara vaken: tre sätt att klara vintern",
+     "title": "Flytta, sova, vara vaken: tre sätt att klara vintern",
      "line": "NO.1-3.1.1"
     },
     {
@@ -921,7 +921,7 @@
      "types": [
       "G3-428"
      ],
-     "title": "Ringklockan och ficklampan: så fungerar de",
+     "title": "Ringklocka och ficklampa: så fungerar de",
      "line": "TK.1-3.2.1 TK.1-3.3.1"
     },
     {
@@ -1548,14 +1548,14 @@
    "line": "NO.1-3.2.2",
    "rel": "teaches",
    "main": true,
-   "why": "«Spegeln studsar ljuset»: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika …"
+   "why": "«Ljuset studsar i spegeln»: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika …"
   },
   {
    "point": "1:mirrors-bounce-light",
    "line": "NO.1-3.5.1",
    "rel": "teaches",
    "main": false,
-   "why": "«Spegeln studsar ljuset»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+   "why": "«Ljuset studsar i spegeln»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
   },
   {
    "point": "1:cup-telephone",
@@ -1884,7 +1884,7 @@
    "line": "NO.1-3.1.1",
    "rel": "teaches",
    "main": true,
-   "why": "«Flytta, sova eller vara vaken: tre sätt att klara vintern»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
+   "why": "«Flytta, sova, vara vaken: tre sätt att klara vintern»: Årstidsväxlingar i naturen. Några djurs och växters livscykler och anpassningar till olika livsmiljöer och …"
   },
   {
    "point": "3:species-that-came-back",
@@ -2108,14 +2108,14 @@
    "line": "TK.1-3.2.1",
    "rel": "teaches",
    "main": true,
-   "why": "«Ringklockan och ficklampan: så fungerar de»: Hur några föremål i elevernas vardag används och fungerar. Enkla mekanismer, till exempel i verktyg och …"
+   "why": "«Ringklocka och ficklampa: så fungerar de»: Hur några föremål i elevernas vardag används och fungerar. Enkla mekanismer, till exempel i verktyg och …"
   },
   {
    "point": "3:how-a-device-works",
    "line": "TK.1-3.3.1",
    "rel": "teaches",
    "main": false,
-   "why": "«Ringklockan och ficklampan: så fungerar de»: Undersökande av hur några föremål i elevernas vardag är utformade och hur deras funktion kan …"
+   "why": "«Ringklocka och ficklampa: så fungerar de»: Undersökande av hur några föremål i elevernas vardag är utformade och hur deras funktion kan …"
   },
   {
    "point": "3:washboard-to-machine",

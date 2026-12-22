@@ -8,14 +8,14 @@
  *
  * It waits for a free place (up to --wait=240 seconds), runs the command, gives the place back and ends with the command's own
  * exit code. Exit 75 = no place became free in time: do other work and try again; nothing was run.
- * A place whose job has died is taken over. --status shows who renders now. LCS_RENDER_SLOTS changes the number (default 6 since 2026-12-22: measured 75 % CPU, 40 GB free with 5).
+ * A place whose job has died is taken over. --status shows who renders now. LCS_RENDER_SLOTS changes the number (default 12 since 2026-12-22: measured 53 % CPU, 38 GB free with 10).
  */
 'use strict';
 const fs = require('fs');
 const path = require('path');
 const { spawn } = require('child_process');
 const DIR = process.env.LCS_RENDER_DIR || 'C:/Users/rkgen/lcs-stage-d/stage-p/render-slots';
-const N = Number(process.env.LCS_RENDER_SLOTS || 6);
+const N = Number(process.env.LCS_RENDER_SLOTS || 12);
 const argv = process.argv.slice(2);
 const cut = argv.indexOf('--');
 const own = cut < 0 ? argv : argv.slice(0, cut);

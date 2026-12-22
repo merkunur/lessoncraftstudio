@@ -7529,16 +7529,19 @@
   "G1-594": {
     "1": {
       "sv": "Läs meningarna. Ringa in bindeordet som passar.",
-      "fr": "Entoure « et » ou « mais », puis finis les phrases."
+      "fr": "Entoure « et » ou « mais », puis finis les phrases.",
+      "nl": "Welk woord plakt de twee zinnen aan elkaar? Kies uit twee woorden."
     },
     "2": {
       "sv": "Läs meningarna. Skriv men, för eller så på raden.",
-      "fr": "Entoure « mais » ou « parce que »."
+      "fr": "Entoure « mais » ou « parce que ».",
+      "nl": "Welk woord past tussen de twee zinnen? Kies uit drie woorden."
     },
     "3": {
       "en": "A joining word puts two sentences together. Circle the one that fits best in each sentence. Then write a sentence of your own that tells why.",
       "sv": "För eller så? Läs varje par och skriv rätt ord. Skriv sedan klart egna meningar.",
-      "fr": "Relie deux phrases en une seule."
+      "fr": "Relie deux phrases en une seule.",
+      "nl": "Kies het woord dat past en maak daarna zelf zinnen af."
     }
   },
   "G1-595": {
@@ -10260,9 +10263,16 @@
     }
   },
   "G2-633": {
+    "1": {
+      "fr": "Trouve la durée sur la ligne du temps."
+    },
+    "2": {
+      "fr": "Calcule la durée entre deux horloges."
+    },
     "3": {
       "en": "Write the time in words under each clock. Write how many hours and minutes it takes from the start to the end. Then circle the unit that fits best: seconds, minutes or hours.",
-      "sv": "Skriv klockslaget med ord under varje klocka. Skriv hur många timmar och minuter det tar från start till slut. Ringa sedan in den enhet som passar bäst: sekunder, minuter eller timmar."
+      "sv": "Skriv klockslaget med ord under varje klocka. Skriv hur många timmar och minuter det tar från start till slut. Ringa sedan in den enhet som passar bäst: sekunder, minuter eller timmar.",
+      "fr": "Trouve l’heure de fin ou la durée."
     }
   },
   "G3-632": {
@@ -10352,15 +10362,18 @@
   "G2-636": {
     "1": {
       "en": "First estimate each length in metres and centimetres; the reference lengths help you. Then measure with a ruler, a folding rule or a tape measure and tick what you used. Below, match each picture to the right card.",
-      "de": "Schätze zuerst die Länge und schreibe sie in Metern und Zentimetern auf. Die Vergleichsgrößen helfen dir. Miss dann mit dem Lineal, dem Meterstab oder dem Maßband nach und kreuze an, womit du gemessen hast. Verbinde unten jedes Bild mit der passenden Karte."
+      "de": "Schätze zuerst die Länge und schreibe sie in Metern und Zentimetern auf. Die Vergleichsgrößen helfen dir. Miss dann mit dem Lineal, dem Meterstab oder dem Maßband nach und kreuze an, womit du gemessen hast. Verbinde unten jedes Bild mit der passenden Karte.",
+      "fr": "Trouve la longueur possible."
     },
     "2": {
       "en": "First estimate each length in metres and centimetres; the reference lengths help you. Then measure and tick what you used. Also write your partner's result. Below, match each picture to the right card.",
-      "de": "Schätze zuerst die Länge und schreibe sie in Metern und Zentimetern auf. Die Vergleichsgrößen helfen dir. Miss dann nach und kreuze an, womit du gemessen hast. Schreibe auch das Ergebnis von deinem Partnerkind auf. Verbinde unten jedes Bild mit der passenden Karte."
+      "de": "Schätze zuerst die Länge und schreibe sie in Metern und Zentimetern auf. Die Vergleichsgrößen helfen dir. Miss dann nach und kreuze an, womit du gemessen hast. Schreibe auch das Ergebnis von deinem Partnerkind auf. Verbinde unten jedes Bild mit der passenden Karte.",
+      "fr": "Estime, puis mesure."
     },
     "3": {
       "en": "First estimate each length in metres and centimetres. Then measure and tick what you used. In the last column write how many centimetres apart your estimate and your measurement are. Below, match each picture to the right card.",
-      "de": "Schätze zuerst die Länge und schreibe sie in Metern und Zentimetern auf. Miss dann nach und kreuze an, womit du gemessen hast. Schreibe in die letzte Spalte, wie viele Zentimeter Schätzung und Messung auseinanderliegen. Verbinde unten jedes Bild mit der passenden Karte."
+      "de": "Schätze zuerst die Länge und schreibe sie in Metern und Zentimetern auf. Miss dann nach und kreuze an, womit du gemessen hast. Schreibe in die letzte Spalte, wie viele Zentimeter Schätzung und Messung auseinanderliegen. Verbinde unten jedes Bild mit der passenden Karte.",
+      "fr": "Estime, mesure et raisonne avec des repères."
     }
   },
   "G3-633": {
@@ -10394,29 +10407,35 @@
   "G3-635": {
     "1": {
       "en": "First work out the times-table task. It helps you with the task with the tens number: 3 · 4 = 12, so 3 · 40 = 120. The pictures help you.",
-      "de": "Rechne zuerst die Einmaleinsaufgabe. Sie hilft dir bei der Aufgabe mit der Zehnerzahl: 3 · 4 = 12, also 3 · 40 = 120. Die Bilder helfen dir."
+      "de": "Rechne zuerst die Einmaleinsaufgabe. Sie hilft dir bei der Aufgabe mit der Zehnerzahl: 3 · 4 = 12, also 3 · 40 = 120. Die Bilder helfen dir.",
+      "fr": "Fais glisser les chiffres, puis calcule."
     },
     "2": {
       "en": "First work out the times-table task. It helps you with the task with the tens number: 3 · 4 = 12, so 3 · 40 = 120, and 24 : 6 = 4, so 240 : 6 = 40. The pictures help you.",
-      "de": "Rechne zuerst die Einmaleinsaufgabe. Sie hilft dir bei der Aufgabe mit der Zehnerzahl: 3 · 4 = 12, also 3 · 40 = 120, und 24 : 6 = 4, also 240 : 6 = 40. Die Bilder helfen dir."
+      "de": "Rechne zuerst die Einmaleinsaufgabe. Sie hilft dir bei der Aufgabe mit der Zehnerzahl: 3 · 4 = 12, also 3 · 40 = 120, und 24 : 6 = 4, also 240 : 6 = 40. Die Bilder helfen dir.",
+      "fr": "Calcule de tête : 9 × 40, 7 × 60."
     },
     "3": {
       "en": "First work out the times-table task, then the task with the tens number. The missing number can be at the front, in the middle or at the end.",
-      "de": "Rechne zuerst die Einmaleinsaufgabe, dann die Aufgabe mit der Zehnerzahl. Die fehlende Zahl kann vorne, in der Mitte oder hinten stehen."
+      "de": "Rechne zuerst die Einmaleinsaufgabe, dann die Aufgabe mit der Zehnerzahl. Die fehlende Zahl kann vorne, in der Mitte oder hinten stehen.",
+      "fr": "Trouve ce qui manque et résous."
     }
   },
   "G3-636": {
     "1": {
       "en": "Split the second number into tens and ones. First multiply by the tens, then by the ones. Then add the two results. Write over the dot field how you split (4 · 30 and 4 · 7), then in the multiplication cross and in the steps. Below, tick what helps you most.",
-      "de": "Zerlege die zweite Zahl in Zehner und Einer. Multipliziere erst mit den Zehnern, dann mit den Einern. Addiere dann die beiden Ergebnisse. Schreibe über das Punktefeld, wie du zerlegst (4 · 30 und 4 · 7), dann ins Malkreuz und in die Rechenschritte. Kreuze unten an, was dir am meisten hilft."
+      "de": "Zerlege die zweite Zahl in Zehner und Einer. Multipliziere erst mit den Zehnern, dann mit den Einern. Addiere dann die beiden Ergebnisse. Schreibe über das Punktefeld, wie du zerlegst (4 · 30 und 4 · 7), dann ins Malkreuz und in die Rechenschritte. Kreuze unten an, was dir am meisten hilft.",
+      "fr": "Regarde les deux morceaux, puis calcule."
     },
     "2": {
       "en": "Split the second number into tens and ones. First multiply by the tens, then by the ones. Then add the two results. Write over the dot field how you split (4 · 30 and 4 · 7), then all the numbers in the multiplication cross and in the steps. Below, tick what helps you most.",
-      "de": "Zerlege die zweite Zahl in Zehner und Einer. Multipliziere erst mit den Zehnern, dann mit den Einern. Addiere dann die beiden Ergebnisse. Schreibe über das Punktefeld, wie du zerlegst (4 · 30 und 4 · 7), dann alle Zahlen ins Malkreuz und in die Rechenschritte. Kreuze unten an, was dir am meisten hilft."
+      "de": "Zerlege die zweite Zahl in Zehner und Einer. Multipliziere erst mit den Zehnern, dann mit den Einern. Addiere dann die beiden Ergebnisse. Schreibe über das Punktefeld, wie du zerlegst (4 · 30 und 4 · 7), dann alle Zahlen ins Malkreuz und in die Rechenschritte. Kreuze unten an, was dir am meisten hilft.",
+      "fr": "Coupe en dizaines et unités, puis ajoute."
     },
     "3": {
       "en": "Split the second number into tens and ones. First multiply by the tens, then by the ones. Then add the two results. Write the numbers in the multiplication cross and in the steps. Below, tick what helps you more.",
-      "de": "Zerlege die zweite Zahl in Zehner und Einer. Multipliziere erst mit den Zehnern, dann mit den Einern. Addiere dann die beiden Ergebnisse. Schreibe die Zahlen ins Malkreuz und in die Rechenschritte. Kreuze unten an, was dir mehr hilft."
+      "de": "Zerlege die zweite Zahl in Zehner und Einer. Multipliziere erst mit den Zehnern, dann mit den Einern. Addiere dann die beiden Ergebnisse. Schreibe die Zahlen ins Malkreuz und in die Rechenschritte. Kreuze unten an, was dir mehr hilft.",
+      "fr": "Choisis ton chemin et résous."
     }
   },
   "G3-637": {
@@ -10450,15 +10469,18 @@
   "G3-639": {
     "1": {
       "en": "Read the lengths of the roads on the town map and add them. Fill up to 1 km. Remember: 1 km = 1000 m. Below, match each distance to the right card.",
-      "de": "Lies die Längen der Wege auf dem Ortsplan ab und rechne. Ergänze bis 1 km. Denke daran: 1 km = 1000 m. Verbinde unten jede Strecke mit der passenden Karte."
+      "de": "Lies die Längen der Wege auf dem Ortsplan ab und rechne. Ergänze bis 1 km. Denke daran: 1 km = 1000 m. Verbinde unten jede Strecke mit der passenden Karte.",
+      "fr": "Écris en mètres et trouve un repère."
     },
     "2": {
       "en": "Read the lengths of the roads on the town map and add them. Fill up to 1 km. Remember: 1 km = 1000 m. Below, match each distance to the right card.",
-      "de": "Lies die Längen der Wege auf dem Ortsplan genau ab und rechne. Ergänze bis 1 km. Denke daran: 1 km = 1000 m. Verbinde unten jede Strecke mit der passenden Karte."
+      "de": "Lies die Längen der Wege auf dem Ortsplan genau ab und rechne. Ergänze bis 1 km. Denke daran: 1 km = 1000 m. Verbinde unten jede Strecke mit der passenden Karte.",
+      "fr": "Écris en km et m, puis range."
     },
     "3": {
       "en": "Read the lengths of the roads on the town map and add them. Which way is shorter? How many metres are missing to 1 km? Remember: 1 km = 1000 m. Below, match each distance to the right card.",
-      "de": "Lies die Längen der Wege auf dem Ortsplan ab und rechne. Welcher Weg ist kürzer? Wie viele Meter fehlen bis 1 km? Denke daran: 1 km = 1000 m. Verbinde unten jede Strecke mit der passenden Karte."
+      "de": "Lies die Längen der Wege auf dem Ortsplan ab und rechne. Welcher Weg ist kürzer? Wie viele Meter fehlen bis 1 km? Denke daran: 1 km = 1000 m. Verbinde unten jede Strecke mit der passenden Karte.",
+      "fr": "Calcule la longueur d’un trajet."
     }
   },
   "G3-640": {
@@ -10548,15 +10570,18 @@
   "G3-646": {
     "1": {
       "en": "Find all the possibilities. Go in order, then you will not forget any. Write how many possibilities there are. For task 1, write the multiplication task too.",
-      "de": "Finde alle Möglichkeiten. Gehe geordnet vor, dann vergisst du keine. Schreibe auf, wie viele Möglichkeiten es gibt. Schreibe bei Aufgabe 1 auch die Malaufgabe dazu."
+      "de": "Finde alle Möglichkeiten. Gehe geordnet vor, dann vergisst du keine. Schreibe auf, wie viele Möglichkeiten es gibt. Schreibe bei Aufgabe 1 auch die Malaufgabe dazu.",
+      "fr": "Complète le tableau, puis compte."
     },
     "2": {
       "en": "Find all the possibilities. Go in order, then you will not forget any. Write how many possibilities there are. For task 1, write the multiplication task too.",
-      "de": "Finde alle Möglichkeiten. Gehe geordnet vor, dann vergisst du keine. Schreibe auf, wie viele Möglichkeiten es gibt. Schreibe bei Aufgabe 1 auch die Malaufgabe dazu."
+      "de": "Finde alle Möglichkeiten. Gehe geordnet vor, dann vergisst du keine. Schreibe auf, wie viele Möglichkeiten es gibt. Schreibe bei Aufgabe 1 auch die Malaufgabe dazu.",
+      "fr": "Complète l’arbre, puis multiplie."
     },
     "3": {
       "en": "Find all the possibilities. Go in order, then you will not forget any. Finish the tree diagrams and write how many possibilities there are. For task 1, write the multiplication task too.",
-      "de": "Finde alle Möglichkeiten. Gehe geordnet vor, dann vergisst du keine. Zeichne die Baumdiagramme fertig und schreibe auf, wie viele Möglichkeiten es gibt. Schreibe bei Aufgabe 1 auch die Malaufgabe dazu."
+      "de": "Finde alle Möglichkeiten. Gehe geordnet vor, dann vergisst du keine. Zeichne die Baumdiagramme fertig und schreibe auf, wie viele Möglichkeiten es gibt. Schreibe bei Aufgabe 1 auch die Malaufgabe dazu.",
+      "fr": "Trois choix : lis l’arbre et résous."
     }
   },
   "K-727": {
@@ -11683,48 +11708,57 @@
     "1": {
       "en": "Read each sentence aloud. Are you telling or asking? Write a full stop or a question mark in the box at the end.",
       "de": "Lies jeden Satz laut. Erzählst du etwas oder fragst du? Schreibe einen Punkt oder ein Fragezeichen in das Kästchen am Ende.",
-      "fr": "Lis avec le ton, puis choisis le signe de la fin."
+      "fr": "Lis avec le ton, puis choisis le signe de la fin.",
+      "nl": "Lees de zin hardop. Schrijf een punt of een vraagteken aan het eind."
     },
     "2": {
       "en": "Read each sentence aloud with the right melody. Write a full stop, a question mark or an exclamation mark in the box at the end.",
       "de": "Lies jeden Satz laut mit der passenden Satzmelodie. Schreibe einen Punkt, ein Fragezeichen oder ein Ausrufezeichen in das Kästchen am Ende.",
-      "fr": "Écris le signe qui manque, puis pose une question."
+      "fr": "Écris le signe qui manque, puis pose une question.",
+      "nl": "Lees de zin hardop. Schrijf een punt, een vraagteken of een uitroepteken."
     },
     "3": {
       "en": "Read each sentence aloud and write the right end mark in the box. At the bottom, write a statement, a question and an exclamation about the picture.",
       "de": "Lies jeden Satz laut und schreibe das passende Satzzeichen in das Kästchen. Schreibe unten zum Bild einen Aussagesatz, einen Fragesatz und einen Ausrufesatz.",
-      "fr": "Raconter, demander, s’exclamer ou donner un ordre : choisis."
+      "fr": "Raconter, demander, s’exclamer ou donner un ordre : choisis.",
+      "nl": "Schrijf het goede teken achter de zin en schrijf zelf drie soorten zinnen."
     }
   },
   "G2-639": {
     "1": {
       "en": "Look at each picture. The definite article is given. Write the noun with ein or eine in the last column.",
       "de": "Schau dir jedes Bild an. Der bestimmte Begleiter steht schon da. Schreibe das Nomen mit ein oder eine in die letzte Spalte.",
-      "fr": "Choisis « un », « une », puis « le », « la », « l’ »."
+      "fr": "Choisis « un », « une », puis « le », « la », « l’ ».",
+      "nl": "Is het de of het? Omcirkel. Schrijf daarna het woord met “een”."
     },
     "2": {
       "en": "For each picture, write the noun twice: with der, die or das and with ein or eine.",
       "de": "Schreibe zu jedem Bild das Nomen zweimal: mit der, die oder das und mit ein oder eine.",
-      "fr": "Choisis le déterminant qui va avec le nom."
+      "fr": "Choisis le déterminant qui va avec le nom.",
+      "nl": "Schrijf elk woord met de of het en ook met een."
     },
     "3": {
       "en": "For each picture, write the noun with both articles. In the small texts, fill in ein or eine first, then der, die or das. A sentence starts with a capital.",
       "de": "Schreibe zu jedem Bild das Nomen mit beiden Begleitern. Setze dann in die kleinen Texte erst ein oder eine ein, danach der, die oder das. Am Satzanfang schreibst du groß.",
-      "fr": "Entoure tous les déterminants, puis change-les."
+      "fr": "Entoure tous les déterminants, puis change-les.",
+      "nl": "Schrijf een, de of het in de zinnen. Let op de hoofdletter."
     }
   },
   "G2-640": {
     "1": {
       "en": "Start at the green dot and follow the arrows. Trace the grey letters, the faint ones at the end of the line too.",
-      "de": "Fang am grünen Punkt an und folge den Pfeilen. Spure die grauen Buchstaben nach, auch die blassen am Ende der Zeile."
+      "de": "Fang am grünen Punkt an und folge den Pfeilen. Spure die grauen Buchstaben nach, auch die blassen am Ende der Zeile.",
+      "nl": "Trek de grijze letters over. Begin elke letter op de goede plek."
     },
     "2": {
       "en": "Start at the green dot and follow the arrows. Trace the grey letters. Then write each letter, joined, on the empty line.",
-      "de": "Fang am grünen Punkt an und folge den Pfeilen. Spure die grauen Buchstaben nach. Schreibe dann jeden Buchstaben verbunden in die leere Zeile."
+      "de": "Fang am grünen Punkt an und folge den Pfeilen. Spure die grauen Buchstaben nach. Schreibe dann jeden Buchstaben verbunden in die leere Zeile.",
+      "nl": "Trek de letters over en schrijf ze daarna zelf aan elkaar."
     },
     "3": {
       "en": "Start at the green dot and follow the arrows. Trace the grey letters and go on writing them joined. At the end, copy the three words, joined.",
-      "de": "Fang am grünen Punkt an und folge den Pfeilen. Spure die grauen Buchstaben nach und schreibe sie verbunden weiter. Schreibe zum Schluss die drei Wörter verbunden ab."
+      "de": "Fang am grünen Punkt an und folge den Pfeilen. Spure die grauen Buchstaben nach und schreibe sie verbunden weiter. Schreibe zum Schluss die drei Wörter verbunden ab.",
+      "nl": "Schrijf de letters aan elkaar en schrijf daarna drie woorden over."
     }
   },
   "G2-641": {
@@ -11745,34 +11779,40 @@
     "1": {
       "en": "Copy each word in five steps: read, remember, cover, write, compare. If you find a mistake, cross the word out and write it correctly next to it. Tick every word without a mistake. Count at the end.",
       "de": "Schreibe jedes Wort in fünf Schritten ab: lesen, merken, abdecken, aufschreiben, vergleichen. Findest du einen Fehler, streiche das Wort durch und schreibe es richtig daneben. Hake jedes Wort ab, das ohne Fehler ist. Zähle zum Schluss.",
-      "fr": "Copie groupe par groupe sous le modèle."
+      "fr": "Copie groupe par groupe sous le modèle.",
+      "nl": "Lees, onthoud, dek af, schrijf en kijk na. Doe dat bij elk woord."
     },
     "2": {
       "en": "Copy each word group in five steps: read, remember, cover, write, compare. If you find a mistake, cross the word out and write it correctly next to it. Tick every group without a mistake. Count at the end.",
       "de": "Schreibe jede Wortgruppe in fünf Schritten ab: lesen, merken, abdecken, aufschreiben, vergleichen. Findest du einen Fehler, streiche das Wort durch und schreibe es richtig daneben. Hake jede Wortgruppe ab, die ohne Fehler ist. Zähle zum Schluss.",
-      "fr": "Copie tout le texte et compte tes regards."
+      "fr": "Copie tout le texte et compte tes regards.",
+      "nl": "Lees, onthoud, dek af, schrijf en kijk na. Doe dat bij elk groepje woorden."
     },
     "3": {
       "en": "Copy each sentence in joined handwriting in five steps: read, remember, cover, write, compare. If you find a mistake, cross the word out and write it correctly next to it. Tick every sentence without a mistake. Count at the end.",
       "de": "Schreibe jeden Satz in fünf Schritten in Schreibschrift ab: lesen, merken, abdecken, aufschreiben, vergleichen. Findest du einen Fehler, streiche das Wort durch und schreibe es richtig daneben. Hake jeden Satz ab, der ohne Fehler ist. Zähle zum Schluss.",
-      "fr": "Fais tes groupes de mots et copie de mémoire."
+      "fr": "Fais tes groupes de mots et copie de mémoire.",
+      "nl": "Lees, onthoud, dek af, schrijf en kijk na. Doe dat bij elke zin."
     }
   },
   "G2-643": {
     "1": {
       "en": "Make each word longer and say it in syllables. Do you hear d or t? Write the letter in the gap and the long word on the line.",
       "de": "Mach jedes Wort länger und sprich es in Silben, so wie Hun-de. Was hörst du, d oder t? Schreibe den Buchstaben in die Lücke und das lange Wort auf die Linie.",
-      "fr": "Dis le féminin et entoure la lettre muette."
+      "fr": "Dis le féminin et entoure la lettre muette.",
+      "nl": "Zeg het woord langer. Hoor je d of t? Schrijf de letter en het lange woord."
     },
     "2": {
       "en": "Make each word longer and say it in syllables: d or t, b or p, g or k? Write the letter in the gap and the long word on the line.",
       "de": "Mach jedes Wort länger und sprich es in Silben. Was hörst du: d oder t, b oder p, g oder k? Schreibe den Buchstaben in die Lücke und das lange Wort auf die Linie.",
-      "fr": "Écris la lettre muette grâce à la famille."
+      "fr": "Écris la lettre muette grâce à la famille.",
+      "nl": "Zeg het woord langer. Schrijf d, t, b of p en ook het lange woord."
     },
     "3": {
       "en": "Make each word longer, write the letter in the gap and the long word on the line. At the bottom, make words without a picture longer too.",
       "de": "Mach jedes Wort länger und schreibe den Buchstaben in die Lücke und das lange Wort auf die Linie. Unten machst du auch Wörter ohne Bild länger.",
-      "fr": "Écris la lettre et le mot qui t’a aidé."
+      "fr": "Écris la lettre et le mot qui t’a aidé.",
+      "nl": "Maak elk woord langer en schrijf het woord en het lange woord op."
     }
   },
   "G2-644": {
@@ -11862,15 +11902,18 @@
   "G2-650": {
     "1": {
       "en": "Read each word and look at the coloured spot. Which strategy helps? Circle it. Tell your partner why.",
-      "de": "Lies jedes Wort und schau auf die farbige Stelle. Welche Strategie hilft dir? Kreise sie ein. Sag deinem Partnerkind, warum."
+      "de": "Lies jedes Wort und schau auf die farbige Stelle. Welche Strategie hilft dir? Kreise sie ein. Sag deinem Partnerkind, warum.",
+      "nl": "Kijk naar de gekleurde letters. Wat helpt je bij dit woord? Omcirkel het."
     },
     "2": {
       "en": "Read each word and look at the coloured spot. Circle the strategy that helps. Write in the speech bubble how you explain the spelling. Talk about your answers in pairs.",
-      "de": "Lies jedes Wort und schau auf die farbige Stelle. Kreise die Strategie ein, die dir hilft. Schreibe in die Sprechblase, wie du die Schreibung erklärst. Besprecht eure Lösungen zu zweit."
+      "de": "Lies jedes Wort und schau auf die farbige Stelle. Kreise die Strategie ein, die dir hilft. Schreibe in die Sprechblase, wie du die Schreibung erklärst. Besprecht eure Lösungen zu zweit.",
+      "nl": "Omcirkel wat je helpt en schrijf op hoe je dat uitlegt."
     },
     "3": {
       "en": "Circle the strategy for each word and explain the spelling in the bubble. Below, write three of your own mistake words correctly and explain them to your partner.",
-      "de": "Kreise zu jedem Wort die Strategie ein und erkläre die Schreibung in der Sprechblase. Schreibe unten drei eigene Fehlerwörter richtig auf und erkläre sie deinem Partnerkind."
+      "de": "Kreise zu jedem Wort die Strategie ein und erkläre die Schreibung in der Sprechblase. Schreibe unten drei eigene Fehlerwörter richtig auf und erkläre sie deinem Partnerkind.",
+      "nl": "Omcirkel wat je helpt. Kies daarna drie woorden die jij lastig vindt en leg ze uit."
     }
   },
   "G2-651": {
@@ -11878,70 +11921,82 @@
       "en": "In each group there is a cuckoo egg. Cross it out. Write the group word from the word store on the line. Below, collect four words for each group word.",
       "de": "In jeder Gruppe steckt ein Kuckucksei. Streiche es durch. Schreibe den Oberbegriff aus dem Wortspeicher auf die Linie. Sammle unten zu jedem Oberbegriff vier Wörter.",
       "fr": "Regarde les images et entoure l’intrus.",
-      "no": "Finn bildet som ikke hører hjemme."
+      "no": "Finn bildet som ikke hører hjemme.",
+      "nl": "Welk woord hoort er niet bij? Streep het door. Kies daarna het verzamelwoord."
     },
     "2": {
       "en": "Read the words of each group. Cross out the cuckoo egg and write the group word on the line. Below, collect four words for each group word.",
       "de": "Lies die Wörter jeder Gruppe. Streiche das Kuckucksei durch und schreibe den Oberbegriff auf die Linie. Sammle unten zu jedem Oberbegriff vier Wörter.",
       "fr": "Entoure l’intrus, puis trouve le nom du groupe.",
-      "no": "Skriv ordene under riktig fellesord."
+      "no": "Skriv ordene under riktig fellesord.",
+      "nl": "Streep het woord door dat er niet bij hoort en schrijf het verzamelwoord op."
     },
     "3": {
       "en": "Cross out the cuckoo egg in each group and write the group word. Collect four words for each group word. At the end, make your own group with a cuckoo egg for your partner.",
       "de": "Streiche in jeder Gruppe das Kuckucksei durch und schreibe den Oberbegriff auf die Linie. Sammle vier Wörter zu jedem Oberbegriff. Erfinde zum Schluss eine eigene Gruppe mit Kuckucksei für dein Partnerkind.",
       "fr": "Range les mots en trois colonnes et explique.",
-      "no": "Finn på ord til hvert fellesord."
+      "no": "Finn på ord til hvert fellesord.",
+      "nl": "Zoek het verzamelwoord en maak zelf een rij voor je maatje."
     }
   },
   "G2-652": {
     "1": {
       "en": "Two pictures have the same name. Join them. One picture on the right has no partner: draw its second meaning in the empty box. Read the jokes below and draw what was meant.",
       "de": "Zwei Bilder heißen gleich. Verbinde sie. Ein Bild rechts hat keinen Partner: Male sein zweites Teekesselchen in den leeren Kasten. Lies unten die Witze und male, was gemeint war.",
-      "fr": "Lis la phrase et choisis la bonne image."
+      "fr": "Lis la phrase et choisis la bonne image.",
+      "nl": "Kijk naar het plaatje. Welke uitleg hoort bij het woord? Omcirkel."
     },
     "2": {
       "en": "Two pictures have the same name. Join them and write the word next to the left picture. One picture on the right has no partner: draw its second meaning in the empty box. Read the jokes and draw what was meant.",
       "de": "Zwei Bilder heißen gleich. Verbinde sie und schreibe das Wort neben das linke Bild. Ein Bild rechts hat keinen Partner: Male sein zweites Teekesselchen in den leeren Kasten. Lies die Witze und male, was gemeint war.",
-      "fr": "Relie chaque phrase à son image, puis écris."
+      "fr": "Relie chaque phrase à son image, puis écris.",
+      "nl": "Welk woord past in allebei de zinnen? Schrijf het op."
     },
     "3": {
       "en": "Join the two pictures with the same name and write the word. Draw the second meaning of the picture without a partner. Read the jokes and draw what was meant. At the end, write two sentences that show both meanings.",
       "de": "Verbinde die zwei Bilder, die gleich heißen, und schreibe das Wort daneben. Male zum Bild ohne Partner sein zweites Teekesselchen. Lies die Witze und male, was gemeint war. Schreibe zum Schluss zwei Sätze, die beide Bedeutungen zeigen.",
-      "fr": "Trouve le mot qui répond aux deux devinettes."
+      "fr": "Trouve le mot qui répond aux deux devinettes.",
+      "nl": "Welk woord past in allebei de zinnen? Schrijf daarna zelf twee zinnen."
     }
   },
   "G2-653": {
     "1": {
       "en": "Read the text quietly. Every sentence runs over a line end: draw an arc to the next line start. Circle each full stop in red. Then read the text to your partner.",
       "de": "Lies den Text leise. Jeder Satz geht über ein Zeilenende: Zieh einen Bogen zum nächsten Zeilenanfang. Kreise jeden Punkt rot ein. Lies den Text dann deinem Partnerkind vor.",
-      "fr": "Lis d’un seul souffle jusqu’à la barre."
+      "fr": "Lis d’un seul souffle jusqu’à la barre.",
+      "nl": "Gaat de zin door op de volgende regel? Zet een boogje. Omcirkel elke punt."
     },
     "2": {
       "en": "Read the text quietly. Where a sentence goes on at the line end, draw an arc to the next line start. Circle each full stop in red. Read each phrase between two strokes in one go. Then read aloud.",
       "de": "Lies den Text leise. Geht der Satz am Zeilenende weiter, zieh einen Bogen zum nächsten Zeilenanfang. Kreise jeden Punkt rot ein. Lies jeden Sinnschritt zwischen zwei Strichen in einem Zug. Lies dann vor.",
-      "fr": "Trace les barres, puis lis sans t’arrêter au bout de la ligne."
+      "fr": "Trace les barres, puis lis sans t’arrêter au bout de la ligne.",
+      "nl": "Zet een boogje als de zin doorgaat. Lees de woordgroepjes in één keer."
     },
     "3": {
       "en": "Read the text quietly. Draw an arc at every line end where the sentence goes on. Circle each full stop in red. Set small strokes between the phrases. Then read to your partner.",
       "de": "Lies den Text leise. Zieh an jedem Zeilenende, an dem der Satz weitergeht, einen Bogen. Kreise jeden Punkt rot ein. Setze kleine Striche zwischen die Sinnschritte. Lies dann deinem Partnerkind vor.",
-      "fr": "Prépare ta lecture et lis à un camarade."
+      "fr": "Prépare ta lecture et lis à un camarade.",
+      "nl": "Zet zelf strepen tussen de woordgroepjes en lees de tekst mooi voor."
     }
   },
   "G2-654": {
     "1": {
       "en": "Read the text as a reading tandem by the four rules. The coloured syllables help with reading. After each round, write down how many words the reader read in one minute.",
       "de": "Lest den Text im Lesetandem nach den vier Regeln. Die bunten Silben helfen beim Lesen. Tragt nach jedem Durchgang ein, wie viele Wörter das Lesekind in einer Minute geschafft hat.",
-      "fr": "Lis pendant une minute et compte tes mots."
+      "fr": "Lis pendant une minute et compte tes mots.",
+      "nl": "Lees de tekst met je maatje. De een leest, de ander wijst mee en helpt."
     },
     "2": {
       "en": "Read the text as a reading tandem by the four rules. After each round, write down how many words the reader read in one minute and circle a face.",
       "de": "Lest den Text im Lesetandem nach den vier Regeln. Tragt nach jedem Durchgang ein, wie viele Wörter das Lesekind in einer Minute geschafft hat, und kreist ein Gesicht ein.",
-      "fr": "Lis trois fois. Ton camarade écoute et coche."
+      "fr": "Lis trois fois. Ton camarade écoute et coche.",
+      "nl": "Lees de tekst om de beurt en help elkaar met de tips. Vertel wat goed ging."
     },
     "3": {
       "en": "Read the text as a reading tandem by the four rules. The reader reads with expression, as if telling it to someone. After each round, write down the words and circle two faces.",
       "de": "Lest den Text im Lesetandem nach den vier Regeln. Das Lesekind liest mit Betonung, so als ob es jemandem etwas erzählt. Tragt nach jedem Durchgang die Wörter ein und kreist zwei Gesichter ein.",
-      "fr": "Lis tout le texte et reçois un conseil."
+      "fr": "Lis tout le texte et reçois un conseil.",
+      "nl": "Lees om de beurt met een mooie stem. Wat deed je maatje goed?"
     }
   },
   "K-735": {
@@ -12095,7 +12150,7 @@
       "en": "Start at the dot and follow the arrow. Trace the whole row. Last, ring your finest letter on each row.",
       "sv": "Börja vid pricken och följ pilen. Spåra hela raden. Ringa sist in din finaste bokstav på varje rad.",
       "nl": "Kijk waar de letter past en schrijf hem op de lijn.",
-      "no": "Begynn ved prikken, og skriv på linja."
+      "no": "Se hvor bokstaven begynner, og skriv på linja."
     },
     "2": {
       "en": "Start at the dot and follow the arrow. Trace the first letter and write three by yourself. Last, ring your finest letter on each row.",
@@ -12475,49 +12530,58 @@
   "G2-655": {
     "1": {
       "en": "Look at each scene. What does the second child not understand? Write the number of the matching question card in the box.",
-      "de": "Schau dir jede Szene an. Was versteht das zweite Kind nicht? Schreibe die Nummer der passenden Fragekarte in das Kästchen."
+      "de": "Schau dir jede Szene an. Was versteht das zweite Kind nicht? Schreibe die Nummer der passenden Fragekarte in das Kästchen.",
+      "nl": "Lees wat er gebeurt. Welke vraag helpt? Schrijf het cijfer van de kaart op."
     },
     "2": {
       "en": "Look at each scene. What does the second child not understand? Write the number of the matching question card in the box. A card can fit more than once.",
-      "de": "Schau dir jede Szene an. Was versteht das zweite Kind nicht? Schreibe die Nummer der passenden Fragekarte in das Kästchen. Eine Karte kann mehrmals passen."
+      "de": "Schau dir jede Szene an. Was versteht das zweite Kind nicht? Schreibe die Nummer der passenden Fragekarte in das Kästchen. Eine Karte kann mehrmals passen.",
+      "nl": "Lees wat er gebeurt en kies uit vier vraagkaarten. Schrijf het cijfer op."
     },
     "3": {
       "en": "In the first four scenes, write the number of the matching question card. In the last two scenes you ask yourself: write your question in the empty speech bubble.",
-      "de": "Schreibe in die ersten vier Szenen die Nummer der passenden Fragekarte. In den letzten zwei Szenen fragst du selbst: Schreibe deine Rückfrage in die leere Sprechblase."
+      "de": "Schreibe in die ersten vier Szenen die Nummer der passenden Fragekarte. In den letzten zwei Szenen fragst du selbst: Schreibe deine Rückfrage in die leere Sprechblase.",
+      "nl": "Kies de vraag die helpt. Bedenk daarna zelf een goede vraag."
     }
   },
   "G2-656": {
     "1": {
       "en": "First read the listening task. Then listen carefully while your teacher reads about the hedgehog. Circle what the hedgehog eats and where it sleeps in winter. Listen a second time and check your circles.",
       "de": "Lies zuerst den Hörauftrag. Hör dann gut zu, wenn deine Lehrerin oder dein Lehrer vom Igel vorliest. Kreise ein, was der Igel frisst und wo er im Winter schläft. Hör ein zweites Mal zu und prüfe deine Kreise.",
-      "fr": "Écoute deux fois, puis entoure ce que tu as entendu."
+      "fr": "Écoute deux fois, puis entoure ce que tu as entendu.",
+      "nl": "Lees eerst de vraag. Luister dan goed en omcirkel de goede plaatjes."
     },
     "2": {
       "en": "First read the listening task. Listen carefully and circle the right pictures the first time. The second time you write down a keyword.",
       "de": "Lies zuerst den Hörauftrag. Hör gut zu und kreise beim ersten Hören die richtigen Bilder ein. Beim zweiten Hören schreibst du ein Stichwort auf.",
-      "fr": "Écoute, réponds, puis note quelques mots."
+      "fr": "Écoute, réponds, puis note quelques mots.",
+      "nl": "Omcirkel de goede plaatjes. Schrijf bij de tweede keer één woord op."
     },
     "3": {
       "en": "First read the listening task. Circle the right pictures the first time. The second time, write down three keywords. At the end, write your own question about the text.",
       "de": "Lies zuerst den Hörauftrag. Kreise beim ersten Hören die richtigen Bilder ein. Beim zweiten Hören schreibst du drei Stichwörter auf. Schreibe zum Schluss eine eigene Frage an den Text.",
-      "fr": "Écoute, prends des notes et raconte."
+      "fr": "Écoute, prends des notes et raconte.",
+      "nl": "Omcirkel, schrijf drie woorden op en bedenk zelf een vraag over de tekst."
     }
   },
   "G2-657": {
     "1": {
       "en": "Cut out the three role cards. In the talk circle, three children have a role and say the sentences on their card. The rule keeper makes a mark on the sheet when a child keeps a rule.",
       "de": "Schneide die drei Rollenkarten aus. In der Gesprächsrunde haben drei Kinder eine Rolle und sagen die Sätze von ihrer Karte. Wer Regelwächter ist, macht auf dem Bogen einen Strich, wenn ein Kind eine Regel einhält.",
-      "fr": "Relie chaque phrase à son rôle."
+      "fr": "Relie chaque phrase à son rôle.",
+      "nl": "Lees de rolkaarten. Wie zegt dit? Omcirkel de rol en speel het na."
     },
     "2": {
       "en": "Cut out the four role cards. In the talk circle, four children have a role and say the sentences on their card. The rule keeper makes a mark on the sheet when a child keeps a rule.",
       "de": "Schneide die vier Rollenkarten aus. In der Gesprächsrunde haben vier Kinder eine Rolle und sagen die Sätze von ihrer Karte. Wer Regelwächter ist, macht auf dem Bogen einen Strich, wenn ein Kind eine Regel einhält.",
-      "fr": "Trouve ce qui aide le débat et donne ton avis."
+      "fr": "Trouve ce qui aide le débat et donne ton avis.",
+      "nl": "Lees de vier rolkaarten. Omcirkel wie het zegt en praat daarna in je groepje."
     },
     "3": {
       "en": "Cut out the four role cards and take on the roles. After the round, write which role you had and what went well.",
       "de": "Schneidet die vier Rollenkarten aus und übernehmt die Rollen. Schreibe nach der Runde auf, welche Rolle du hattest und was dir gut gelungen ist.",
-      "fr": "Prépare et fais un petit débat en groupe."
+      "fr": "Prépare et fais un petit débat en groupe.",
+      "nl": "Welke rol helpt hier? Praat in je groepje en schrijf op hoe jouw rol ging."
     }
   },
   "G2-658": {
@@ -12537,32 +12601,38 @@
   "G2-659": {
     "1": {
       "en": "Read both sentences for each picture. Which one is a polite request? Draw a friendly face in the circle next to it. Draw an angry face next to the order.",
-      "de": "Lies beide Sätze zu jedem Bild. Welcher Satz ist eine höfliche Bitte? Male in den Kreis daneben ein freundliches Gesicht. Male neben den Befehl ein ärgerliches Gesicht."
+      "de": "Lies beide Sätze zu jedem Bild. Welcher Satz ist eine höfliche Bitte? Male in den Kreis daneben ein freundliches Gesicht. Male neben den Befehl ein ärgerliches Gesicht.",
+      "nl": "Lees de twee zinnen hardop. Omcirkel de vriendelijke vraag."
     },
     "2": {
       "en": "Read both sentences for each picture. Draw a friendly face next to the polite request and an angry face next to the order. Copy one request at the bottom.",
-      "de": "Lies beide Sätze zu jedem Bild. Male neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Schreibe unten eine Bitte ab."
+      "de": "Lies beide Sätze zu jedem Bild. Male neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Schreibe unten eine Bitte ab.",
+      "nl": "Omcirkel de vriendelijke vraag. Kies daarna alsjeblieft of alstublieft."
     },
     "3": {
       "en": "Draw a friendly face next to the polite request and an angry face next to the order. At the bottom, turn each order into a polite request. The building blocks help you.",
-      "de": "Male neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Mach unten aus jedem Befehl eine höfliche Bitte. Die Bausteine helfen dir."
+      "de": "Male neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Mach unten aus jedem Befehl eine höfliche Bitte. Die Bausteine helfen dir.",
+      "nl": "Kies de vriendelijke zin en maak van een bevel zelf een vriendelijke vraag."
     }
   },
   "G2-660": {
     "1": {
       "en": "First look at the headings and the pictures. Then read the text about the fox. Tick the right answer to each question.",
       "de": "Schau zuerst die Überschriften und die Bilder an. Lies dann den Text über den Fuchs. Kreuze bei jeder Frage die richtige Antwort an.",
-      "fr": "Regarde les titres et cherche dans la bonne partie."
+      "fr": "Regarde les titres et cherche dans la bonne partie.",
+      "nl": "Kijk eerst naar de kopjes. Lees dan de tekst en omcirkel het goede antwoord."
     },
     "2": {
       "en": "Read each question. Under which heading is the answer? Write the number of the part in the box and underline the answer in the text.",
       "de": "Lies jede Frage. Unter welcher Zwischenüberschrift steht die Antwort? Schreibe die Nummer des Teils in das Kästchen und unterstreiche die Antwort im Text.",
-      "fr": "Trouve la partie, puis écris la réponse."
+      "fr": "Trouve la partie, puis écris la réponse.",
+      "nl": "Zoek onder welk kopje het antwoord staat. Schrijf het cijfer op."
     },
     "3": {
       "en": "Write the number of the part for each question and underline the answer in the text. The last part has no heading yet: write a fitting heading.",
       "de": "Schreibe zu jeder Frage die Nummer des Teils in das Kästchen und unterstreiche die Antwort im Text. Der letzte Teil hat noch keine Überschrift: Schreibe eine passende Überschrift auf.",
-      "fr": "Trouve le titre qui manque et écris la légende."
+      "fr": "Trouve le titre qui manque et écris la légende.",
+      "nl": "Zoek het antwoord en kies een kopje voor het laatste stuk."
     }
   },
   "G2-661": {
@@ -12583,82 +12653,97 @@
     "1": {
       "en": "On each card, circle the words that fit the heading of the card. Cut out the cards. Present your animal with the cards. Your partner ticks the checklist.",
       "de": "Kreise auf jeder Karte die Wörter ein, die zur Überschrift der Karte passen. Schneide die Karten aus. Stell dein Tier mit den Karten vor. Dein Partnerkind kreuzt die Checkliste an.",
-      "fr": "Choisis des mots-clés et de bonnes habitudes."
+      "fr": "Choisis des mots-clés et de bonnes habitudes.",
+      "nl": "Welke woorden horen op het kaartje? Omcirkel ze en vertel over het dier."
     },
     "2": {
       "en": "Write three keywords about your animal on each card, not whole sentences. Cut out the cards and present your animal freely. Your partner ticks the checklist.",
       "de": "Schreibe auf jede Karte drei Stichwörter zu deinem Tier, keine ganzen Sätze. Schneide die Karten aus und stell dein Tier frei vor. Dein Partnerkind kreuzt die Checkliste an.",
-      "fr": "Trouve les mots-clés, puis prépare ta fiche."
+      "fr": "Trouve les mots-clés, puis prépare ta fiche.",
+      "nl": "Maak van een zin steekwoorden. Vul daarna je eigen spiekkaartjes in."
     },
     "3": {
       "en": "Write three keywords about your animal on each card. Write a question for the listeners on the fourth card. Present your animal freely. Your partner ticks the checklist.",
       "de": "Schreibe auf jede Karte drei Stichwörter zu deinem Tier. Schreibe auf die vierte Karte eine Frage an die Zuhörer. Stell dein Tier frei vor. Dein Partnerkind kreuzt die Checkliste an.",
-      "fr": "Prépare toute ta présentation."
+      "fr": "Prépare toute ta présentation.",
+      "nl": "Vul spiekkaartjes in over jouw dier en bedenk een vraag voor de klas."
     }
   },
   "G2-663": {
     "1": {
       "en": "Look at the plan of the library. Every shelf has a sign. Read each task, find the right shelf and write its number in the box.",
       "de": "Schau dir den Plan der Bücherei an. Jedes Regal hat ein Schild. Lies jede Aufgabe, suche das passende Regal und schreibe seine Nummer in das Kästchen.",
-      "fr": "Trouve le bon rayon pour chaque enfant."
+      "fr": "Trouve le bon rayon pour chaque enfant.",
+      "nl": "Bij welke kast moet je zijn? Schrijf het cijfer van de kast op."
     },
     "2": {
       "en": "Read each task, find the right shelf on the plan and write its number in the box. You do the tasks at the bottom in the library.",
       "de": "Lies jede Aufgabe, suche auf dem Plan das passende Regal und schreibe seine Nummer in das Kästchen. Die Aufgaben unten löst du in der Bücherei.",
-      "fr": "Lis les titres et trouve leur rayon."
+      "fr": "Lis les titres et trouve leur rayon.",
+      "nl": "Bij welke kast moet je zijn? Schrijf het cijfer op en kies hoe je je gedraagt."
     },
     "3": {
       "en": "Write the number of the right shelf for each task. Do the tasks in the library. Read the rules and answer the two questions.",
       "de": "Schreibe zu jeder Aufgabe die Nummer des passenden Regals in das Kästchen. Löse die Aufgaben in der Bücherei. Lies die Regeln und beantworte die zwei Fragen.",
-      "fr": "Trouve le rayon, puis range les noms des auteurs."
+      "fr": "Trouve le rayon, puis range les noms des auteurs.",
+      "nl": "Zoek de goede kast, kies wat je doet en plan je eigen bezoek."
     }
   },
   "G2-664": {
     "1": {
       "en": "Look at the sample: where is what on a book? Take a book from the class library. Write down the title, the author and the illustrator. Draw the main character and write its name.",
-      "de": "Schau dir das Muster an: Wo steht was auf einem Buch? Nimm ein Buch aus der Klassenbücherei. Schreibe Titel, Autorin oder Autor und Illustratorin oder Illustrator auf. Male die Hauptfigur und schreibe ihren Namen dazu."
+      "de": "Schau dir das Muster an: Wo steht was auf einem Buch? Nimm ein Buch aus der Klassenbücherei. Schreibe Titel, Autorin oder Autor und Illustratorin oder Illustrator auf. Male die Hauptfigur und schreibe ihren Namen dazu.",
+      "nl": "Kijk naar het boek en schrijf het cijfer op. Vul dan je eigen boek in."
     },
     "2": {
       "en": "Take a book from the class library and fill in the profile: title, author, illustrator, main character and where the story takes place. Draw your favorite picture from the book.",
-      "de": "Nimm ein Buch aus der Klassenbücherei und fülle den Steckbrief aus: Titel, Autorin oder Autor, Illustratorin oder Illustrator, Hauptfigur und wo die Geschichte spielt. Male dein Lieblingsbild aus dem Buch."
+      "de": "Nimm ein Buch aus der Klassenbücherei und fülle den Steckbrief aus: Titel, Autorin oder Autor, Illustratorin oder Illustrator, Hauptfigur und wo die Geschichte spielt. Male dein Lieblingsbild aus dem Buch.",
+      "nl": "Kijk goed naar het boek en beantwoord de vragen. Vul daarna je eigen boek in."
     },
     "3": {
       "en": "Fill in the profile for a book from the class library. Draw your favorite picture and write in two sentences what the book is about.",
-      "de": "Fülle den Steckbrief zu einem Buch aus der Klassenbücherei aus. Male dein Lieblingsbild und schreibe in zwei Sätzen, worum es in dem Buch geht."
+      "de": "Fülle den Steckbrief zu einem Buch aus der Klassenbücherei aus. Male dein Lieblingsbild und schreibe in zwei Sätzen, worum es in dem Buch geht.",
+      "nl": "Vul alles in over jouw boek en schrijf in twee zinnen waar het over gaat."
     }
   },
   "G2-665": {
     "1": {
       "en": "Write the date, the book title and the pages you read today. Color in the thumb that fits. Draw a picture of what you read.",
       "de": "Schreibe das Datum, den Buchtitel und die Seiten auf, die du heute gelesen hast. Male den passenden Daumen an. Male ein Bild zu dem, was du gelesen hast.",
-      "fr": "Lis une fiche de lecture, puis remplis la tienne."
+      "fr": "Lis une fiche de lecture, puis remplis la tienne.",
+      "nl": "Bekijk het voorbeeld. Vul daarna in wat jij hebt gelezen."
     },
     "2": {
       "en": "Write the date, the book title and the pages. Color in the thumb that fits. Write what happened and draw a picture.",
       "de": "Schreibe das Datum, den Buchtitel und die Seiten auf. Male den passenden Daumen an. Schreibe auf, was passiert ist, und male ein Bild dazu.",
-      "fr": "Lis une fiche, puis écris pourquoi tu as aimé ton livre."
+      "fr": "Lis une fiche, puis écris pourquoi tu as aimé ton livre.",
+      "nl": "Lees het voorbeeld. Vul je eigen logboek in en schrijf wat er gebeurde."
     },
     "3": {
       "en": "Write the date, the book title and the pages. Color in the thumb that fits. Finish each sentence start and draw a small picture.",
       "de": "Schreibe das Datum, den Buchtitel und die Seiten auf. Male den passenden Daumen an. Schreibe zu jedem Satzanfang einen Satz und male ein kleines Bild.",
-      "fr": "Lis une fiche, puis résume ton livre et donne ton avis."
+      "fr": "Lis une fiche, puis résume ton livre et donne ton avis.",
+      "nl": "Vul je logboek in en maak de zinnen af."
     }
   },
   "G2-666": {
     "1": {
       "en": "Read the fairy tale on the next page. What happens in it? Tick in the table. Copy the fairy-tale beginning and ending.",
       "de": "Lies das Märchen auf der nächsten Seite. Was kommt darin vor? Kreuze in der Tabelle an. Schreibe den Märchenanfang und das Märchenende ab.",
-      "fr": "Lis le conte et cherche ses marques."
+      "fr": "Lis le conte et cherche ses marques.",
+      "nl": "Lees het sprookje. Wat klopt? Kies ja of nee. Schrijf daarna het begin over."
     },
     "2": {
       "en": "Read the two fairy tales on the next pages. What happens in each one? Tick in the table. Copy the fairy-tale beginning and ending.",
       "de": "Lies die zwei Märchen auf den nächsten Seiten. Was kommt in jedem Märchen vor? Kreuze in der Tabelle an. Schreibe den Märchenanfang und das Märchenende ab.",
-      "fr": "Trouve le héros, le méchant et la magie."
+      "fr": "Trouve le héros, le méchant et la magie.",
+      "nl": "Lees de twee sprookjes. Wat klopt bij welk sprookje? Kies ja of nee."
     },
     "3": {
       "en": "Read the two fairy tales and tick in the table what happens in them. At the top, write the name of a fairy tale you know and tick for it in the last column too. Draw a picture of it.",
       "de": "Lies die zwei Märchen und kreuze in der Tabelle an, was darin vorkommt. Schreibe oben auf, wie ein Märchen heißt, das du kennst, und kreuze in der letzten Spalte auch dafür an. Male ein Bild dazu.",
-      "fr": "Choisis tes idées et écris ton conte."
+      "fr": "Choisis tes idées et écris ton conte.",
+      "nl": "Lees twee sprookjes, kies ja of nee en vertel over een sprookje dat jij kent."
     }
   },
   "G2-667": {
@@ -12679,48 +12764,57 @@
     "1": {
       "en": "Write down what the story is called. How much did you like the story? Color in stars: 1 star = not at all, 5 stars = very much. Circle a word that fits. Draw your favorite part.",
       "de": "Schreibe auf, wie die Geschichte heißt. Wie gut hat dir die Geschichte gefallen? Male Sterne an: 1 Stern = gar nicht, 5 Sterne = sehr gut. Kreise ein Wort ein, das passt. Male deine Lieblingsstelle.",
-      "no": "Vis hva du syntes om boka, og si hvorfor."
+      "no": "Vis hva du syntes om boka, og si hvorfor.",
+      "nl": "Lees het verhaal en kleur de sterren. Kies een woord dat bij jouw mening past."
     },
     "2": {
       "en": "Color in stars and write the title. Tick a sentence start and write your opinion with \"because\". Draw your favorite part.",
       "de": "Male Sterne an und schreibe den Titel auf. Kreuze einen Satzanfang an und schreibe deine Meinung mit «weil». Male deine Lieblingsstelle.",
-      "no": "Lytt etter grunnen, og si hva du synes selv."
+      "no": "Lytt etter grunnen, og si hva du synes selv.",
+      "nl": "Lees het verhaal en schrijf wat je ervan vindt. Gebruik het woord omdat."
     },
     "3": {
       "en": "Color in stars and write the title. Write what you liked and what you did not like so much, and give a reason with \"weil\" (because). Who would you recommend the story to? Write why, too.",
       "de": "Male Sterne an und schreibe den Titel auf. Schreibe, was dir gut gefallen hat und was nicht so gut, und begründe mit «weil». Wem würdest du die Geschichte empfehlen? Schreibe auch, warum.",
-      "no": "Lytt etter grunnen, og skriv hva du synes selv."
+      "no": "Lag grunnen selv: Jeg synes … fordi …",
+      "nl": "Schrijf op wat je leuk vond en wat minder leuk. Voor wie is het verhaal?"
     }
   },
   "G2-669": {
     "1": {
       "en": "Think of an experience. Continue the writing plan with the sentence starts: beginning, middle and end. Then write your text on the second page and find a heading.",
-      "de": "Denk an ein Erlebnis. Schreibe den Schreibplan mit den Satzanfängen weiter: Anfang, Mitte und Schluss. Schreibe dann deinen Text auf die zweite Seite und finde eine Überschrift."
+      "de": "Denk an ein Erlebnis. Schreibe den Schreibplan mit den Satzanfängen weiter: Anfang, Mitte und Schluss. Schreibe dann deinen Text auf die zweite Seite und finde eine Überschrift.",
+      "nl": "Bekijk het plan. Maak je eigen plan en schrijf je verhaal."
     },
     "2": {
       "en": "Think of an experience. Write keywords for the beginning, middle and end in the writing plan. Then write your text on the second page and find a heading.",
-      "de": "Denk an ein Erlebnis. Schreibe in den Schreibplan Stichwörter zu Anfang, Mitte und Schluss. Schreibe dann deinen Text auf die zweite Seite und finde eine Überschrift."
+      "de": "Denk an ein Erlebnis. Schreibe in den Schreibplan Stichwörter zu Anfang, Mitte und Schluss. Schreibe dann deinen Text auf die zweite Seite und finde eine Überschrift.",
+      "nl": "Waar hoort het steekwoord? Maak je eigen plan en schrijf je verhaal."
     },
     "3": {
       "en": "Plan your experience with keywords. Then write your text on the second page. Use the word \"suddenly\" and write how you felt.",
-      "de": "Plane dein Erlebnis mit Stichwörtern. Schreibe dann deinen Text auf die zweite Seite. Benutze das Wort «plötzlich» und schreibe, wie du dich gefühlt hast."
+      "de": "Plane dein Erlebnis mit Stichwörtern. Schreibe dann deinen Text auf die zweite Seite. Benutze das Wort «plötzlich» und schreibe, wie du dich gefühlt hast.",
+      "nl": "Maak een plan en schrijf je verhaal. Schrijf ook wat je voelde."
     }
   },
   "G2-670": {
     "1": {
       "en": "Read Mia's text aloud. All sentences start with \"Dann\". Write a new sentence start in each box. The word store helps you. Then read the text aloud again.",
       "de": "Lies Mias Text laut. Alle Sätze fangen mit «Dann» an. Schreibe in jedes Kästchen einen neuen Satzanfang. Der Wortspeicher hilft dir. Lies den Text danach noch einmal laut.",
-      "fr": "Trouve l’erreur de chaque phrase."
+      "fr": "Trouve l’erreur de chaque phrase.",
+      "nl": "Lees de tekst hardop. Kies voor elke zin een ander begin dan “En toen”."
     },
     "2": {
       "en": "Read Mia's text aloud and check it with the checklist. Then fix what the checklist found: a missing word, new sentence starts, the order or an ending.",
       "de": "Lies Mias Text laut und prüfe ihn mit der Checkliste. Verbessere dann, was die Checkliste gefunden hat: ein fehlendes Wort, neue Satzanfänge, die Reihenfolge oder einen Schluss.",
-      "fr": "Trouve la ligne, puis réécris sans erreur."
+      "fr": "Trouve la ligne, puis réécris sans erreur.",
+      "nl": "Zoek het woord dat ontbreekt en verander het begin van de zinnen."
     },
     "3": {
       "en": "Check Mia's text with the checklist and improve it. Then check your own text with the checklist and write how many sentences you improved.",
       "de": "Prüfe Mias Text mit der Checkliste und verbessere ihn. Prüfe danach deinen eigenen Text mit der Checkliste und schreibe auf, wie viele Sätze du verbessert hast.",
-      "fr": "Corrige tout le texte et donne un conseil."
+      "fr": "Corrige tout le texte et donne un conseil.",
+      "nl": "Maak de tekst beter en kijk daarna je eigen tekst na."
     }
   },
   "G2-671": {
@@ -12740,63 +12834,75 @@
   "G2-672": {
     "1": {
       "en": "Read the sample invitation. Then finish the invitation at the bottom: the signs at the gaps show you what goes there from the note.",
-      "de": "Lies die Muster-Einladung. Schreibe dann die Einladung unten fertig: Die Zeichen an den Lücken zeigen dir, was vom Notizzettel dorthin gehört."
+      "de": "Lies die Muster-Einladung. Schreibe dann die Einladung unten fertig: Die Zeichen an den Lücken zeigen dir, was vom Notizzettel dorthin gehört.",
+      "nl": "Lees de uitnodiging. Schrijf daarna zelf een uitnodiging."
     },
     "2": {
       "en": "Read the sample invitation. Then plan your own invitation: write the greeting, the five facts and the closing.",
-      "de": "Lies die Muster-Einladung. Plane dann deine eigene Einladung: Schreibe die Anrede, die fünf Angaben und den Gruß auf."
+      "de": "Lies die Muster-Einladung. Plane dann deine eigene Einladung: Schreibe die Anrede, die fünf Angaben und den Gruß auf.",
+      "nl": "Zoek op wat er in de uitnodiging staat. Schrijf er dan zelf een."
     },
     "3": {
       "en": "Compare the two birthday invitations and tick what is missing in the second one. Then plan your own invitation with greeting, the five facts and closing.",
-      "de": "Vergleiche die zwei Geburtstagseinladungen und kreuze an, was in der zweiten fehlt. Plane dann deine eigene Einladung mit Anrede, den fünf Angaben und Gruß."
+      "de": "Vergleiche die zwei Geburtstagseinladungen und kreuze an, was in der zweiten fehlt. Plane dann deine eigene Einladung mit Anrede, den fünf Angaben und Gruß.",
+      "nl": "Wat ontbreekt er in de uitnodiging? Schrijf daarna zelf een goede."
     }
   },
   "G2-673": {
     "1": {
       "en": "Read the letter. What are its parts called? Write the right letter in the box. Then write a greeting, a closing and a signature yourself.",
       "de": "Lies den Brief. Wie heißen seine Teile? Schreibe den passenden Buchstaben in das Kästchen. Schreibe dann selbst eine Anrede, einen Gruß und eine Unterschrift.",
-      "fr": "Lis la lettre et trouve ses cinq parties."
+      "fr": "Lis la lettre et trouve ses cinq parties.",
+      "nl": "Lees de brief. Hoe heten de delen? Schrijf daarna zelf een brief."
     },
     "2": {
       "en": "Read the sample letter. On the second page, write your own letter: the sentence starts help you. Write the address on the envelope.",
       "de": "Lies den Musterbrief. Schreibe auf der zweiten Seite einen eigenen Brief: Die Satzanfänge helfen dir. Schreibe die Adresse auf den Umschlag.",
-      "fr": "Range la lettre et écris l’adresse."
+      "fr": "Range la lettre et écris l’adresse.",
+      "nl": "Lees de brief en kijk naar de envelop. Schrijf daarna zelf een korte brief."
     },
     "3": {
       "en": "Read the sample letter. On the second page, write your own letter with all its parts and ask a question in it. Write the address on the envelope.",
       "de": "Lies den Musterbrief. Schreibe auf der zweiten Seite einen eigenen Brief mit allen Teilen und stelle darin eine Frage. Schreibe die Adresse auf den Umschlag.",
-      "fr": "Écris ta lettre avec ses cinq parties."
+      "fr": "Écris ta lettre avec ses cinq parties.",
+      "nl": "Schrijf een brief met een vraag erin. Vul ook de envelop in."
     }
   },
   "G2-674": {
     "1": {
       "en": "Read the stanza. Write its number in front of each line. Color the rhyming words in the same color. Answer the questions and draw a picture.",
       "de": "Lies die Strophe. Schreibe vor jeden Vers seine Nummer. Male die Reimwörter in der gleichen Farbe an. Beantworte die Fragen und male ein Bild.",
-      "fr": "Lis le poème, compte les vers et trouve les rimes."
+      "fr": "Lis le poème, compte les vers et trouve les rimes.",
+      "nl": "Lees de strofe. Nummer de regels en kleur de rijmwoorden."
     },
     "2": {
       "en": "Read the poem. Write its number in front of each line. Color the rhyming words in the same color. Answer the questions.",
       "de": "Lies das Gedicht. Schreibe vor jeden Vers seine Nummer. Male die Reimwörter in der gleichen Farbe an. Beantworte die Fragen.",
-      "fr": "Écris les mots qui riment."
+      "fr": "Écris les mots qui riment.",
+      "nl": "Nummer de regels, kleur de rijmwoorden en beantwoord de vragen."
     },
     "3": {
       "en": "Number the lines, color the rhyming words and answer the questions. Then write a third stanza: the rhyming words are already at the ends of the lines.",
       "de": "Nummeriere die Verse, male die Reimwörter an und beantworte die Fragen. Schreibe dann eine dritte Strophe: Die Reimwörter stehen schon am Ende der Zeilen.",
-      "fr": "Récite une strophe, puis écris deux vers."
+      "fr": "Récite une strophe, puis écris deux vers.",
+      "nl": "Lees het gedicht, zoek de rijmwoorden en schrijf zelf een nieuwe strofe."
     }
   },
   "G2-675": {
     "1": {
       "en": "Learn the stanza step by step: read it, say it with the pictures, then with the first words and finally by heart. Tick each step on the learning stairs.",
-      "de": "Lerne die Strophe Stufe für Stufe: Lies sie, sprich sie mit den Bildern, dann mit den Anfangswörtern und zum Schluss ganz frei. Kreuze jede Stufe auf der Lern-Treppe an."
+      "de": "Lerne die Strophe Stufe für Stufe: Lies sie, sprich sie mit den Bildern, dann mit den Anfangswörtern und zum Schluss ganz frei. Kreuze jede Stufe auf der Lern-Treppe an.",
+      "nl": "Leer de strofe stap voor stap. Schrijf ook de rijmwoorden op."
     },
     "2": {
       "en": "Learn the poem step by step: read, say it with pictures, say it with first words, say it by heart. Tick each step on the learning stairs.",
-      "de": "Lerne das Gedicht Stufe für Stufe: lesen, mit Bildern sprechen, mit Anfangswörtern sprechen, ganz frei sprechen. Kreuze jede Stufe auf der Lern-Treppe an."
+      "de": "Lerne das Gedicht Stufe für Stufe: lesen, mit Bildern sprechen, mit Anfangswörtern sprechen, ganz frei sprechen. Kreuze jede Stufe auf der Lern-Treppe an.",
+      "nl": "Leer het gedicht stap voor stap. Schrijf ook de rijmwoorden op."
     },
     "3": {
       "en": "Learn the poem step by step and tick each step on the learning stairs. Then recite the poem and stress the underlined words. Your partner ticks what you paid attention to.",
-      "de": "Lerne das Gedicht Stufe für Stufe und kreuze jede Stufe auf der Lern-Treppe an. Trage das Gedicht dann vor und betone die unterstrichenen Wörter. Dein Partnerkind kreuzt an, worauf du geachtet hast."
+      "de": "Lerne das Gedicht Stufe für Stufe und kreuze jede Stufe auf der Lern-Treppe an. Trage das Gedicht dann vor und betone die unterstrichenen Wörter. Dein Partnerkind kreuzt an, worauf du geachtet hast.",
+      "nl": "Leer het gedicht uit je hoofd en draag het voor. Je maatje kijkt en luistert."
     }
   },
   "G3-653": {
@@ -13291,7 +13397,7 @@
     "1": {
       "en": "Read the three texts on page 2. In the table, tick what each text has. Then tick what kind of text it is.",
       "de": "Lies die drei Texte auf Seite 2. Kreuze in der Tabelle an, was jeder Text hat. Kreuze dann an, welche Textart es ist.",
-      "fr": "Lis les textes et coche ce que tu observes."
+      "fr": "Lis les trois textes et reconnais leur genre."
     },
     "2": {
       "en": "Read the three texts on page 2. In the table, tick what each text has. Tick what kind of text it is and give one feature as the reason.",
@@ -15094,17 +15200,20 @@
     "1": {
       "en": "Write a title and what you need. Write three steps in the right order and draw a picture for each step. The words in the box help you.",
       "sv": "Skriv en rubrik och vad man behöver. Skriv tre steg i rätt ordning och rita en bild till varje steg. Orden i rutan hjälper dig.",
-      "fr": "Choisis le bon mot pour chaque étape."
+      "fr": "Choisis le bon mot pour chaque étape.",
+      "nl": "Welke zin is een stap? Omcirkel. Schrijf dan een plan met drie stappen."
     },
     "2": {
       "en": "Write a title and what you need. Write five steps in the right order and draw a picture for each step.",
       "sv": "Skriv en rubrik och vad man behöver. Skriv fem steg i rätt ordning och rita en bild till varje steg.",
-      "fr": "Trouve les parties et range les étapes."
+      "fr": "Trouve les parties et range les étapes.",
+      "nl": "Welke zin is een stap? Omcirkel. Schrijf dan een plan met vijf stappen."
     },
     "3": {
       "en": "Write an instruction with five steps and a picture for each step. Also write a tip and draw what it looks like when it is done.",
       "sv": "Skriv en instruktion med fem steg och en bild till varje steg. Skriv också ett tips och rita hur det ser ut när det är klart.",
-      "fr": "Écris ta recette."
+      "fr": "Écris ta recette.",
+      "nl": "Schrijf een plan met vijf stappen en geef de lezer een tip."
     }
   },
   "G2-703": {
@@ -15256,46 +15365,55 @@
   "G2-713": {
     "1": {
       "en": "Read the four sentences. Underline colour words in red, size words in blue and place words in green. Then draw what you have read and compare with a friend.",
-      "sv": "Läs de fyra meningarna. Stryk under ord för färg med rött, storlek med blått och plats med grönt. Rita sedan det du har läst och jämför med en kompis."
+      "sv": "Läs de fyra meningarna. Stryk under ord för färg med rött, storlek med blått och plats med grönt. Rita sedan det du har läst och jämför med en kompis.",
+      "nl": "Zet strepen onder kleur, grootte en plek. Teken wat je leest."
     },
     "2": {
       "en": "Read the six sentences. Underline colour words in red, size words in blue and place words in green. Then draw what you have read and compare with a friend.",
-      "sv": "Läs de sex meningarna. Stryk under ord för färg med rött, storlek med blått och plats med grönt. Rita sedan det du har läst och jämför med en kompis."
+      "sv": "Läs de sex meningarna. Stryk under ord för färg med rött, storlek med blått och plats med grönt. Rita sedan det du har läst och jämför med en kompis.",
+      "nl": "Lees de zes zinnen, zet de strepen en teken precies wat er staat."
     },
     "3": {
       "en": "Read the sentences and underline colour, size and place. Draw what you have read. Last, write two sentences of your own about something more that a friend can draw.",
-      "sv": "Läs meningarna och stryk under färg, storlek och plats. Rita det du har läst. Skriv till sist två egna meningar om något mer som en kompis kan rita."
+      "sv": "Läs meningarna och stryk under färg, storlek och plats. Rita det du har läst. Skriv till sist två egna meningar om något mer som en kompis kan rita.",
+      "nl": "Lees, zet strepen en teken. Schrijf daarna zelf twee zinnen."
     }
   },
   "G2-714": {
     "1": {
       "en": "Read the story on the next page. Read the question. Is the answer in the text? Tick the magnifying glass. Must you think for yourself? Tick the thought bubble. Then write the answer.",
       "sv": "Läs berättelsen på nästa sida. Läs frågan. Står svaret i texten? Kryssa i förstoringsglaset. Måste du tänka själv? Kryssa i tankebubblan. Skriv sedan svaret.",
-      "fr": "Lis l’histoire : la réponse est-elle écrite ou à deviner ?"
+      "fr": "Lis l’histoire : la réponse est-elle écrite ou à deviner ?",
+      "nl": "Lees het verhaal. Zoek het antwoord in de tekst of denk zelf na."
     },
     "2": {
       "en": "Read the story on the next page. Tick the magnifying glass if the answer is in the text and the thought bubble if you must think for yourself. Then write the answer.",
       "sv": "Läs berättelsen på nästa sida. Kryssa i förstoringsglaset om svaret står i texten och tankebubblan om du måste tänka själv. Skriv sedan svaret.",
-      "fr": "Trouve ce qui est écrit, puis devine le reste."
+      "fr": "Trouve ce qui est écrit, puis devine le reste.",
+      "nl": "In de tekst of zelf nadenken? Kies en schrijf het antwoord op."
     },
     "3": {
       "en": "Read the story on the next page. Tick the magnifying glass or the thought bubble and answer the questions. Last, write a question of each kind of your own for a friend.",
       "sv": "Läs berättelsen på nästa sida. Kryssa i förstoringsglaset eller tankebubblan och svara på frågorna. Skriv till sist en egen fråga av varje sort till en kompis.",
-      "fr": "Réponds avec un indice, puis invente des questions."
+      "fr": "Réponds avec un indice, puis invente des questions.",
+      "nl": "Beantwoord de vragen en bedenk zelf een zoekvraag en een denkvraag."
     }
   },
   "G2-715": {
     "1": {
       "en": "Read the story on the next page. In each lasso, ring the answer that is true: who, where, what happened and how it ended.",
-      "sv": "Läs berättelsen på nästa sida. Ringa in det svar som stämmer i varje lasso: vem, var, vad som hände och hur det slutade."
+      "sv": "Läs berättelsen på nästa sida. Ringa in det svar som stämmer i varje lasso: vem, var, vad som hände och hur det slutade.",
+      "nl": "Lees het verhaal. Wie, waar, wat en hoe loopt het af? Zet een vinkje."
     },
     "2": {
       "en": "Read the story on the next page. Write key words in each lasso: who, where, what happened and how it ended. Then write a summary in three sentences.",
-      "sv": "Läs berättelsen på nästa sida. Skriv stödord i varje lasso: vem, var, vad som hände och hur det slutade. Skriv sedan en sammanfattning med tre meningar."
+      "sv": "Läs berättelsen på nästa sida. Skriv stödord i varje lasso: vem, var, vad som hände och hur det slutade. Skriv sedan en sammanfattning med tre meningar.",
+      "nl": "Schrijf steekwoorden op en vertel het verhaal in drie zinnen."
     },
     "3": {
       "en": "Read the story on the next page and write key words in each lasso. Then write a summary of at most thirty words. Fill in a ring for each word.",
-      "sv": "Läs berättelsen på nästa sida och skriv stödord i varje lasso. Skriv sedan en sammanfattning med högst trettio ord. Fyll i en ring för varje ord."
+      "sv": "Läs berättelsen på nästa sida och skriv stödord i varje lasso. Skriv sedan en sammanfattning med högst trettio ord. Fyll i en ring för varje ord.",
+      "nl": "Lees het verhaal en vertel het in hooguit dertig woorden."
     }
   },
   "G2-716": {
@@ -15650,7 +15768,7 @@
     "1": {
       "en": "Read the tale of Cinderella and the tale of Rodopis from Egypt. Cut out the sentences and glue them in the right place in the diagram.",
       "sv": "Läs sagan om Askungen och sagan om Rodopis från Egypten. Klipp ut meningarna och klistra dem på rätt plats i diagrammet.",
-      "fr": "Lis les deux contes et range les phrases."
+      "fr": "Lis les deux contes et retrouve d’où vient chaque phrase."
     },
     "2": {
       "en": "Read both tales. Write in your own words in the diagram what is only in one tale and what is in both.",
@@ -16067,7 +16185,7 @@
     "3": {
       "en": "Write the review and compare it with another book. Write what is the same and what is different.",
       "sv": "Skriv recensionen och jämför med en annan bok. Skriv vad som är lika och vad som är olika.",
-      "fr": "Écris ta critique et compte tes étoiles."
+      "fr": "Écris ta critique et donne tes étoiles."
     }
   },
   "G3-781": {
@@ -19935,35 +20053,44 @@
   },
   "G3-910": {
     "1": {
-      "en": "Use the bar model. Choose the expression."
+      "en": "Use the bar model. Choose the expression.",
+      "fr": "Utilise les barres pour comparer."
     },
     "2": {
-      "en": "Choose the expression and what it means."
+      "en": "Choose the expression and what it means.",
+      "fr": "De plus ou fois plus ? Choisis et calcule."
     },
     "3": {
-      "en": "Draw the bars, choose the expression and find the value."
+      "en": "Draw the bars, choose the expression and find the value.",
+      "fr": "Choisis le calcul, puis résous."
     }
   },
   "G3-911": {
     "1": {
-      "en": "Name each solid and say if it has a curved surface."
+      "en": "Name each solid and say if it has a curved surface.",
+      "fr": "Nomme les solides, trouve les faces planes."
     },
     "2": {
-      "en": "Count faces, edges and vertices, and flat faces."
+      "en": "Count faces, edges and vertices, and flat faces.",
+      "fr": "Compte les faces, les arêtes et les sommets."
     },
     "3": {
-      "en": "Count, then find the solid from its attributes."
+      "en": "Count, then find the solid from its attributes.",
+      "fr": "Résous les devinettes, puis décris un solide."
     }
   },
   "G3-912": {
     "1": {
-      "en": "Check the sum of unit fractions for each fraction."
+      "en": "Check the sum of unit fractions for each fraction.",
+      "fr": "Calcule avec le même dénominateur."
     },
     "2": {
-      "en": "Write fractions both ways."
+      "en": "Write fractions both ways.",
+      "fr": "Écris d’abord avec le même dénominateur."
     },
     "3": {
-      "en": "Write fractions both ways and from a picture."
+      "en": "Write fractions both ways and from a picture.",
+      "fr": "Calcule, juge et résous."
     }
   },
   "G3-913": {
@@ -20174,13 +20301,16 @@
   },
   "K-822": {
     "1": {
-      "en": "Circle the flat shape each thing stamps."
+      "en": "Circle the flat shape each thing stamps.",
+      "fr": "Trie les solides : est-ce qu’ils roulent ?"
     },
     "2": {
-      "en": "Circle the flat shape each thing or solid stamps."
+      "en": "Circle the flat shape each thing or solid stamps.",
+      "fr": "Trouve l’empreinte de chaque solide."
     },
     "3": {
-      "en": "Circle the flat shapes, then find the thing with the face named."
+      "en": "Circle the flat shapes, then find the thing with the face named.",
+      "fr": "Écoute la devinette et trouve le solide."
     }
   },
   "K-823": {
@@ -23615,32 +23745,38 @@
   "G2-888": {
     "1": {
       "en": "Read the middle. Tick the beginning and the ending that fit.",
-      "de": "Lies den Hauptteil. Kreuze den passenden Anfang und den passenden Schluss an."
+      "de": "Lies den Hauptteil. Kreuze den passenden Anfang und den passenden Schluss an.",
+      "nl": "Lees het midden van het verhaal. Welk begin en welk slot passen?"
     },
     "2": {
       "en": "Read the middle. Choose from four: which beginning, which ending fits?",
-      "de": "Lies den Hauptteil. Wähle aus vier: Welcher Anfang, welcher Schluss passt?"
+      "de": "Lies den Hauptteil. Wähle aus vier: Welcher Anfang, welcher Schluss passt?",
+      "nl": "Lees het midden van het verhaal. Welk begin en welk slot passen? Kies uit vier."
     },
     "3": {
       "en": "Find the beginning. Write who, where, when. Write your own ending.",
-      "de": "Finde den Anfang. Schreibe: Wer? Wo? Wann? Schreibe einen eigenen Schluss."
+      "de": "Finde den Anfang. Schreibe: Wer? Wo? Wann? Schreibe einen eigenen Schluss.",
+      "nl": "Kies het begin dat past en schrijf daarna zelf een ander slot."
     }
   },
   "G2-889": {
     "1": {
       "en": "Read both versions. Tick: is it in Grimm or in Perrault?",
       "de": "Lies beide Fassungen. Kreuze an: Steht das bei Grimm oder bei Perrault?",
-      "fr": "Lis les deux versions : qu’est-ce qui change ?"
+      "fr": "Lis les deux versions : qu’est-ce qui change ?",
+      "nl": "Lees de twee verhalen. Waar hoort de zin bij: verhaal 1 of verhaal 2?"
     },
     "2": {
       "en": "Read both versions. Tick: Grimm, Perrault or both?",
       "de": "Lies beide Fassungen. Kreuze an: Grimm, Perrault oder beide?",
-      "fr": "Compare les deux « Cendrillon »."
+      "fr": "Compare les deux « Cendrillon ».",
+      "nl": "Lees de twee verhalen. Hoort de zin bij verhaal 1, bij verhaal 2 of bij allebei?"
     },
     "3": {
       "en": "Compare: Grimm, Perrault or both? Write two differences and which ending you like better.",
       "de": "Vergleiche: Grimm, Perrault oder beide? Schreibe zwei Unterschiede und welches Ende dir besser gefällt.",
-      "fr": "Note les différences et donne ton avis."
+      "fr": "Note les différences et donne ton avis.",
+      "nl": "Vergelijk de twee verhalen. Welk einde vind jij het best?"
     }
   },
   "G2-890": {
@@ -23660,15 +23796,18 @@
   "G2-891": {
     "1": {
       "en": "Say the word in syllables. Circle the ending: -el, -er or -en.",
-      "de": "Sprich das Wort in Silben. Kreise die Endung ein: -el, -er oder -en."
+      "de": "Sprich das Wort in Silben. Kreise die Endung ein: -el, -er oder -en.",
+      "nl": "Zeg het woord in stukjes. Omcirkel wat je aan het eind schrijft: el, er of en."
     },
     "2": {
       "en": "Say the word in syllables. Write the ending: el, er or en.",
-      "de": "Sprich das Wort in Silben. Schreibe die Endung: el, er oder en."
+      "de": "Sprich das Wort in Silben. Schreibe die Endung: el, er oder en.",
+      "nl": "Zeg het woord in stukjes en schrijf het eind: el, er of en."
     },
     "3": {
       "en": "Say the word in syllables. Write the whole word.",
-      "de": "Sprich das Wort in Silben. Schreibe das ganze Wort."
+      "de": "Sprich das Wort in Silben. Schreibe das ganze Wort.",
+      "nl": "Welk woord is het? Schrijf het hele woord op."
     }
   },
   "G2-892": {
@@ -24570,15 +24709,18 @@
   "G2-962": {
     "1": {
       "en": "Start at S and follow the arrows. Circle where you arrive. Write a way with arrows.",
-      "de": "Starte bei S und geh die Pfeile. Kreise ein, wo du ankommst. Schreibe einen Weg mit Pfeilen."
+      "de": "Starte bei S und geh die Pfeile. Kreise ein, wo du ankommst. Schreibe einen Weg mit Pfeilen.",
+      "fr": "Lis le plan et complète les phrases."
     },
     "2": {
       "en": "Read the way and circle where you arrive. Tick the sentence that describes the red way.",
-      "de": "Lies den Weg und kreise ein, wo du ankommst. Kreuze an, welcher Satz den roten Weg beschreibt."
+      "de": "Lies den Weg und kreise ein, wo du ankommst. Kreuze an, welcher Satz den roten Weg beschreibt.",
+      "fr": "Lis le plan du quartier et place un bâtiment."
     },
     "3": {
       "en": "Read the way and circle the goal. Tick the matching sentence. Draw a sketch of your way to school.",
-      "de": "Lies den Weg und kreise das Ziel ein. Kreuze den passenden Satz an. Zeichne eine Skizze von deinem Schulweg."
+      "de": "Lies den Weg und kreise das Ziel ein. Kreuze den passenden Satz an. Zeichne eine Skizze von deinem Schulweg.",
+      "fr": "Suis un chemin sur le plan et trouve l’arrivée."
     }
   },
   "G2-963": {
@@ -24640,15 +24782,18 @@
   "G2-967": {
     "1": {
       "en": "Read the building plan. Write how many cubes there are and tick the matching building.",
-      "de": "Lies den Bauplan. Schreibe, wie viele Würfel es sind, und kreuze das passende Gebäude an."
+      "de": "Lies den Bauplan. Schreibe, wie viele Würfel es sind, und kreuze das passende Gebäude an.",
+      "fr": "Écris combien de cubes sont sur chaque case."
     },
     "2": {
       "en": "Write the building plan for each building and how many cubes there are altogether.",
-      "de": "Schreibe zu jedem Gebäude den Bauplan und wie viele Würfel es zusammen sind."
+      "de": "Schreibe zu jedem Gebäude den Bauplan und wie viele Würfel es zusammen sind.",
+      "fr": "Compte les cubes d’un pavé, étage par étage."
     },
     "3": {
       "en": "Write how many cubes are missing to make a cuboid. Draw cubes on the dot paper.",
-      "de": "Schreibe, wie viele Würfel bis zum Quader fehlen. Zeichne Würfel im Punkteraster."
+      "de": "Schreibe, wie viele Würfel bis zum Quader fehlen. Zeichne Würfel im Punkteraster.",
+      "fr": "Construis d’après le plan et compte."
     }
   },
   "G2-968": {
@@ -24780,15 +24925,18 @@
   "G3-989": {
     "1": {
       "en": "Multiply in columns, no carrying. Estimate and circle.",
-      "de": "Rechne schriftlich, ohne Übertrag. Überschlage und kreise ein."
+      "de": "Rechne schriftlich, ohne Übertrag. Überschlage und kreise ein.",
+      "fr": "Multiplie par un nombre à un chiffre."
     },
     "2": {
       "en": "Multiply in columns with one carry. Estimate and circle.",
-      "de": "Rechne schriftlich, mit einem Übertrag. Überschlage und kreise ein."
+      "de": "Rechne schriftlich, mit einem Übertrag. Überschlage und kreise ein.",
+      "fr": "Multiplie par un nombre à deux chiffres."
     },
     "3": {
       "en": "Multiply in columns with two carries. Estimate and circle.",
-      "de": "Rechne schriftlich, mit zwei Überträgen. Überschlage und kreise ein."
+      "de": "Rechne schriftlich, mit zwei Überträgen. Überschlage und kreise ein.",
+      "fr": "Résous et corrige une erreur."
     }
   },
   "G3-990": {
@@ -24850,15 +24998,18 @@
   "G3-994": {
     "1": {
       "en": "Circle whether the net folds into a cube.",
-      "de": "Kreise ein, ob man aus dem Netz einen Würfel falten kann."
+      "de": "Kreise ein, ob man aus dem Netz einen Würfel falten kann.",
+      "fr": "Est-ce le patron d’un cube ?"
     },
     "2": {
       "en": "Find the opposite face. Write the missing number of dots.",
-      "de": "Finde die gegenüberliegende Fläche. Schreibe die fehlende Augenzahl."
+      "de": "Finde die gegenüberliegende Fläche. Schreibe die fehlende Augenzahl.",
+      "fr": "Trouve la face opposée et termine le patron."
     },
     "3": {
       "en": "Tip the die in your head. Write which number is on top.",
-      "de": "Kippe den Würfel in Gedanken. Schreibe, welche Zahl oben liegt."
+      "de": "Kippe den Würfel in Gedanken. Schreibe, welche Zahl oben liegt.",
+      "fr": "Complète le dé, choisis et trace un patron."
     }
   },
   "G3-995": {
@@ -26205,7 +26356,7 @@
     "1": {
       "en": "Circle the word that does not fit the cluster. Sort the word bank.",
       "de": "Kreise das Wort ein, das nicht in den Cluster passt. Ordne den Wortspeicher.",
-      "fr": "Range les mots et trouve l’intrus."
+      "fr": "Trouve l’intrus et choisis des mots précis."
     },
     "2": {
       "en": "Sort the word bank. Circle what helps you write.",
@@ -26701,17 +26852,20 @@
     "1": {
       "en": "Put the copying steps in order. Circle the right copy.",
       "de": "Bring die Schritte beim Abschreiben in die richtige Reihenfolge. Kreise die richtige Abschrift ein.",
-      "fr": "Cherche le piège de chaque mot et range les mots."
+      "fr": "Cherche le piège de chaque mot et range les mots.",
+      "nl": "Zet de stappen op volgorde. Welk woord is goed geschreven? Omcirkel het."
     },
     "2": {
       "en": "Sort learning words by strategy and tick how partner dictation works.",
       "de": "Sortiere Lernwörter nach Strategien und kreuze an, wie das Partnerdiktat geht.",
-      "fr": "Copie, cache, écris et vérifie."
+      "fr": "Copie, cache, écris et vérifie.",
+      "nl": "Zet elk woord in het goede vak. Doe daarna het maatjesdictee."
     },
     "3": {
       "en": "Circle the right spelling of your mistake words, sort by strategy and write a word card.",
       "de": "Kreise die richtige Schreibung deiner Fehlerwörter ein, sortiere nach Strategien und schreib eine Karteikarte.",
-      "fr": "Écris les mots et la phrase sous la dictée."
+      "fr": "Écris les mots et la phrase sous la dictée.",
+      "nl": "Welk woord is goed geschreven? Sorteer de woorden en maak een woordkaart."
     }
   },
   "G2-921": {
@@ -26734,29 +26888,35 @@
   "G2-922": {
     "1": {
       "en": "Tick: story, factual text or table? Write which text you would like to read.",
-      "de": "Kreuze an: Geschichte, Sachtext oder Tabelle? Schreib, welchen Text du lesen möchtest."
+      "de": "Kreuze an: Geschichte, Sachtext oder Tabelle? Schreib, welchen Text du lesen möchtest.",
+      "nl": "Kijk naar de titel, het plaatje en de eerste zinnen. Wat voor tekst is het?"
     },
     "2": {
       "en": "Tick the text type, guess from heading and picture what it is about, read and check.",
-      "de": "Kreuze die Textform an, vermute aus Überschrift und Bild, worum es geht, lies und prüfe."
+      "de": "Kreuze die Textform an, vermute aus Überschrift und Bild, worum es geht, lies und prüfe.",
+      "nl": "Wat voor tekst is het en waar gaat hij over? Kies en vertel hoe je het weet."
     },
     "3": {
       "en": "Guess from heading and picture, read and check, and tick a quiet place to read.",
-      "de": "Vermute aus Überschrift und Bild, lies und prüfe und kreuze einen ruhigen Leseplatz an."
+      "de": "Vermute aus Überschrift und Bild, lies und prüfe und kreuze einen ruhigen Leseplatz an.",
+      "nl": "Raad eerst waar de tekst over gaat. Lees hem dan en kijk na."
     }
   },
   "G2-923": {
     "1": {
       "en": "Read the text. Tick how you clear up the marked words.",
-      "de": "Lies den Text. Kreuze an, wie du die markierten Wörter klärst."
+      "de": "Lies den Text. Kreuze an, wie du die markierten Wörter klärst.",
+      "nl": "Lees de zinnen. Wat betekent het gekleurde woord? Omcirkel het."
     },
     "2": {
       "en": "Read the text. Tick how you clear up the marked words and what a word means.",
-      "de": "Lies den Text. Kreuze an, wie du die markierten Wörter klärst und was ein Wort bedeutet."
+      "de": "Lies den Text. Kreuze an, wie du die markierten Wörter klärst und was ein Wort bedeutet.",
+      "nl": "Wat helpt je bij het moeilijke woord en wat betekent het? Omcirkel allebei."
     },
     "3": {
       "en": "Tick how you clear up the words and what a word means, and write down an unclear word of your own.",
-      "de": "Kreuze an, wie du die Wörter klärst und was ein Wort bedeutet, und schreib ein eigenes unklares Wort auf."
+      "de": "Kreuze an, wie du die Wörter klärst und was ein Wort bedeutet, und schreib ein eigenes unklares Wort auf.",
+      "nl": "Zoek uit wat de woorden betekenen. Zoek ook een woord in je boek."
     }
   },
   "G2-924": {
@@ -26776,15 +26936,18 @@
   "G2-925": {
     "1": {
       "en": "Circle where you find the answer to each question.",
-      "de": "Kreise ein, wo du die Antwort auf jede Frage findest."
+      "de": "Kreise ein, wo du die Antwort auf jede Frage findest.",
+      "nl": "Lees de vraag. Waar vind je het antwoord? Schrijf het cijfer op."
     },
     "2": {
       "en": "Circle where you look and find the answer in the source.",
-      "de": "Kreise ein, wo du nachschaust, und finde die Antwort in der Quelle."
+      "de": "Kreise ein, wo du nachschaust, und finde die Antwort in der Quelle.",
+      "nl": "Kies waar je gaat zoeken. Zoek daarna het antwoord in de tekst."
     },
     "3": {
       "en": "Circle, find the answer in the source and write a question of your own with its source.",
-      "de": "Kreise ein, finde die Antwort in der Quelle und schreib eine eigene Frage mit ihrer Quelle auf."
+      "de": "Kreise ein, finde die Antwort in der Quelle und schreib eine eigene Frage mit ihrer Quelle auf.",
+      "nl": "Kies de goede plek om te zoeken, vind het antwoord en bedenk zelf een vraag."
     }
   },
   "G2-926": {
@@ -26804,15 +26967,18 @@
   "G2-927": {
     "1": {
       "en": "Number two sets of three picture cards in the right order.",
-      "de": "Nummeriere zweimal drei Bildkarten in der richtigen Reihenfolge."
+      "de": "Nummeriere zweimal drei Bildkarten in der richtigen Reihenfolge.",
+      "nl": "Zet de drie stappen in de goede volgorde: schrijf 1, 2 en 3."
     },
     "2": {
       "en": "Number four picture cards and explain a sequence to a partner.",
-      "de": "Nummeriere vier Bildkarten und erkläre einen Ablauf einem Partner."
+      "de": "Nummeriere vier Bildkarten und erkläre einen Ablauf einem Partner.",
+      "nl": "Zet de vijf stappen in de goede volgorde en leg ze uit aan je maatje."
     },
     "3": {
       "en": "Number five picture cards and write the explanation with first, then and finally.",
-      "de": "Nummeriere fünf Bildkarten und schreib die Erklärung mit zuerst, dann und zum Schluss."
+      "de": "Nummeriere fünf Bildkarten und schreib die Erklärung mit zuerst, dann und zum Schluss.",
+      "nl": "Zet de stappen op volgorde en schrijf op hoe het moet."
     }
   },
   "G2-928": {
@@ -26832,32 +26998,38 @@
   "G2-929": {
     "1": {
       "en": "Write the swing row with four pens. Circle which pen fits which job.",
-      "de": "Schreib die Schwungreihe mit vier Stiften. Kreise ein, welcher Stift wozu passt."
+      "de": "Schreib die Schwungreihe mit vier Stiften. Kreise ein, welcher Stift wozu passt.",
+      "nl": "Probeer vier dingen om mee te schrijven. Wat past bij de klus?"
     },
     "2": {
       "en": "Write the swing row with two pens and tick what is wrong with the handwriting.",
-      "de": "Schreib die Schwungreihe mit zwei Stiften und kreuze an, was an der Schrift nicht stimmt."
+      "de": "Schreib die Schwungreihe mit zwei Stiften und kreuze an, was an der Schrift nicht stimmt.",
+      "nl": "Schrijf de rijen. Kijk daarna goed: wat kan beter aan dit schrift?"
     },
     "3": {
       "en": "Check a handwriting sample, write a sentence in your school handwriting, check it and write your handwriting goal.",
-      "de": "Prüfe eine Schriftprobe, schreib einen Satz in deiner Schulschrift, prüfe ihn und schreib dein Schriftziel."
+      "de": "Prüfe eine Schriftprobe, schreib einen Satz in deiner Schulschrift, prüfe ihn und schreib dein Schriftziel.",
+      "nl": "Bekijk het schrift, schrijf zelf een zin en kijk hem na op vier punten."
     }
   },
   "G2-930": {
     "1": {
       "en": "Tick the sound words in the poem. Circle the syllable you clap on.",
       "de": "Kreuze die Klangwörter im Gedicht an. Kreise die Silbe ein, auf der du klatschst.",
-      "fr": "Lis la scène avec le ton indiqué."
+      "fr": "Lis la scène avec le ton indiqué.",
+      "nl": "Kleur de geluidswoorden. Hoe lees je de zin voor: hard of zacht?"
     },
     "2": {
       "en": "Tick the sound words and circle how you read each sentence: loud, soft or asking.",
       "de": "Kreuze die Klangwörter an und kreise ein, wie du jeden Satz vorliest: laut, leise oder fragend.",
-      "fr": "Choisis le ton de chaque réplique, puis joue."
+      "fr": "Choisis le ton de chaque réplique, puis joue.",
+      "nl": "Kleur de geluidswoorden en kies hoe je elke zin voorleest."
     },
     "3": {
       "en": "Circle stressed syllables, circle how you read each sentence and write a sentence of your own to read aloud.",
       "de": "Kreise betonte Silben ein, kreise ein, wie du jeden Satz vorliest, und schreib einen eigenen Satz zum Vorlesen.",
-      "fr": "Joue la scène et écris la suite."
+      "fr": "Joue la scène et écris la suite.",
+      "nl": "Kies hoe je elke zin voorleest, zet pauzestrepen en schrijf zelf een zin."
     }
   },
   "G2-931": {
@@ -27587,29 +27759,35 @@
   "G3-294": {
     "1": {
       "en": "Estimate weights with benchmarks, read scales and convert kilograms to grams.",
-      "de": "Schätze Gewichte mit Stützpunkten, lies Waagen ab und rechne Kilogramm in Gramm um."
+      "de": "Schätze Gewichte mit Stützpunkten, lies Waagen ab und rechne Kilogramm in Gramm um.",
+      "fr": "Trouve la masse possible, puis complète."
     },
     "2": {
       "en": "Estimate weights, read scales, convert and compare weights.",
-      "de": "Schätze Gewichte, lies Waagen ab, rechne um und vergleiche Gewichte."
+      "de": "Schätze Gewichte, lies Waagen ab, rechne um und vergleiche Gewichte.",
+      "fr": "Lis les poids posés sur la balance."
     },
     "3": {
       "en": "Estimate, read scales up to 2 kg, calculate with half and quarter kilograms and weigh things yourself.",
-      "de": "Schätze, lies Waagen bis 2 kg ab, rechne mit halben und viertel Kilogramm und wiege selbst."
+      "de": "Schätze, lies Waagen bis 2 kg ab, rechne mit halben und viertel Kilogramm und wiege selbst.",
+      "fr": "Choisis les poids, estime, puis pèse."
     }
   },
   "G3-295": {
     "1": {
       "en": "Solve word problems with whole kilograms and invent one yourself.",
-      "de": "Löse Sachaufgaben mit ganzen Kilogramm und erfinde selbst eine Aufgabe."
+      "de": "Löse Sachaufgaben mit ganzen Kilogramm und erfinde selbst eine Aufgabe.",
+      "fr": "Réchauffe-toi, puis résous deux problèmes."
     },
     "2": {
       "en": "Solve word problems with kilograms and grams and invent one yourself.",
-      "de": "Löse Sachaufgaben mit Kilogramm und Gramm und erfinde selbst eine Aufgabe."
+      "de": "Löse Sachaufgaben mit Kilogramm und Gramm und erfinde selbst eine Aufgabe.",
+      "fr": "Résous trois problèmes en une étape."
     },
     "3": {
       "en": "Solve word problems with weights in several steps and invent one yourself.",
-      "de": "Löse Sachaufgaben mit Gewichten in mehreren Schritten und erfinde selbst eine."
+      "de": "Löse Sachaufgaben mit Gewichten in mehreren Schritten und erfinde selbst eine.",
+      "fr": "Résous des problèmes en deux étapes."
     }
   },
   "G3-296": {
@@ -27629,15 +27807,18 @@
   "G3-297": {
     "1": {
       "en": "Name the results of the four operations, addends and factors and calculate with small numbers.",
-      "de": "Benenne die Ergebnisse der vier Rechenarten, Summanden und Faktoren und rechne mit kleinen Zahlen."
+      "de": "Benenne die Ergebnisse der vier Rechenarten, Summanden und Faktoren und rechne mit kleinen Zahlen.",
+      "fr": "Trouve le mot juste, puis calcule."
     },
     "2": {
       "en": "Name results, addends and factors and calculate with the technical words.",
-      "de": "Benenne Ergebnisse, Summanden und Faktoren und rechne mit den Fachwörtern."
+      "de": "Benenne Ergebnisse, Summanden und Faktoren und rechne mit den Fachwörtern.",
+      "fr": "Choisis le calcul qui va avec la phrase."
     },
     "3": {
       "en": "Name and calculate with all the technical words and solve number riddles.",
-      "de": "Benenne und rechne mit allen Fachwörtern und löse Zahlenrätsel."
+      "de": "Benenne und rechne mit allen Fachwörtern und löse Zahlenrätsel.",
+      "fr": "Cherche le nombre inconnu."
     }
   },
   "G3-298": {
@@ -27730,15 +27911,18 @@
   "G2-412": {
     "1": {
       "en": "Read the story. Tick: looks or trait?",
-      "de": "Lies die Geschichte. Kreuze an: Aussehen oder Eigenschaft?"
+      "de": "Lies die Geschichte. Kreuze an: Aussehen oder Eigenschaft?",
+      "nl": "Lees het verhaal. Kies bij elke zin: uiterlijk of karakter."
     },
     "2": {
       "en": "Read the story. Tick looks or trait and the sentence that shows it.",
-      "de": "Lies die Geschichte. Kreuze Aussehen oder Eigenschaft an und den Satz, der es zeigt."
+      "de": "Lies die Geschichte. Kreuze Aussehen oder Eigenschaft an und den Satz, der es zeigt.",
+      "nl": "Kies uiterlijk of karakter. In welke zin van het verhaal lees je dat?"
     },
     "3": {
       "en": "Read, tick and write a profile of a character from your book or children’s series.",
-      "de": "Lies, kreuze an und schreibe einen Steckbrief zu einer Figur aus deinem Buch oder deiner Kinderserie."
+      "de": "Lies, kreuze an und schreibe einen Steckbrief zu einer Figur aus deinem Buch oder deiner Kinderserie.",
+      "nl": "Kies, zoek het bewijs en beschrijf daarna iemand uit jouw eigen boek."
     }
   },
   "G2-413": {
@@ -30978,6 +31162,1000 @@
     "3": {
       "en": "Read words with ig and lijk and write the word in the sentence.",
       "nl": "Lees woorden met ig en lijk en schrijf het woord in de zin."
+    }
+  },
+  "G2-101": {
+    "1": {
+      "en": "Say the word and feel your throat. Circle the right letter and write the words.",
+      "nl": "Zeg het woord en voel aan je keel. Omcirkel de goede letter."
+    },
+    "2": {
+      "en": "Say the word and write the first letter: v, f, z or s. Then do the dictation.",
+      "nl": "Zeg het woord en schrijf de eerste letter: v, f, z of s. Doe daarna het dictee."
+    },
+    "3": {
+      "en": "Write v, f, z or s in the sentences. Then do the dictation and write a sentence.",
+      "nl": "Schrijf v, f, z of s in de zinnen. Doe daarna het dictee en schrijf zelf een zin."
+    }
+  },
+  "G2-102": {
+    "1": {
+      "en": "Say the word sound by sound. Write the three letters at the start, one in each box.",
+      "nl": "Hak het woord. Schrijf vooraan de drie letters, in elk hokje één."
+    },
+    "2": {
+      "en": "Write the three consonants, at the start or at the end. Then do the dictation.",
+      "nl": "Schrijf de drie medeklinkers op, vooraan of achteraan. Doe daarna het dictee."
+    },
+    "3": {
+      "en": "Write the words and the sentences. Do not forget a letter!",
+      "nl": "Schrijf de woorden en de zinnen op. Vergeet geen letter!"
+    }
+  },
+  "G2-103": {
+    "1": {
+      "en": "Which group of letters belongs in the word? Circle it and write the whole word.",
+      "nl": "Welk groepje hoort in het woord? Omcirkel het en schrijf het hele woord op."
+    },
+    "2": {
+      "en": "Which word is it? Write it. Use the six groups of letters.",
+      "nl": "Welk woord is het? Schrijf het op. Gebruik de zes groepjes."
+    },
+    "3": {
+      "en": "Which word belongs in the sentence? Write it. Then write two sentences of your own.",
+      "nl": "Welk woord hoort in de zin? Schrijf het op. Schrijf daarna zelf twee zinnen."
+    }
+  },
+  "G2-104": {
+    "1": {
+      "en": "Say the word and write cht. Then copy the words.",
+      "nl": "Zeg het woord en schrijf cht. Schrijf de woorden daarna over."
+    },
+    "2": {
+      "en": "Put the words in the right box: with cht or with gt. Then finish the words.",
+      "nl": "Zet de woorden in het goede vak. Maak daarna de woorden af."
+    },
+    "3": {
+      "en": "Write cht or gt in the sentence and circle why.",
+      "nl": "Schrijf cht of gt in de zin en omcirkel waarom."
+    }
+  },
+  "G2-105": {
+    "1": {
+      "en": "How do you write the end of the word? Circle it and write the words.",
+      "nl": "Hoe schrijf je het eind van het woord? Omcirkel het en schrijf de woorden op."
+    },
+    "2": {
+      "en": "Finish the word. Then do the dictation.",
+      "nl": "Maak het woord af. Doe daarna het dictee."
+    },
+    "3": {
+      "en": "Which word belongs in the sentence? Write it.",
+      "nl": "Welk woord hoort in de zin? Schrijf het op."
+    }
+  },
+  "G2-106": {
+    "1": {
+      "en": "Say the word in parts. Do you hear a long or a short vowel at the end of the first part?",
+      "nl": "Zeg het woord in stukjes. Hoor je een lange of een korte klank?"
+    },
+    "2": {
+      "en": "Say the word in parts. Do you hear a long vowel, a short vowel or a consonant?",
+      "nl": "Zeg het woord in stukjes. Hoe eindigt het eerste stukje?"
+    },
+    "3": {
+      "en": "Listen to the words and write each word in the right box.",
+      "nl": "Luister naar de woorden en schrijf elk woord in het goede vak."
+    }
+  },
+  "G2-107": {
+    "1": {
+      "en": "One letter or two? Circle and write the word for more than one.",
+      "nl": "Eén of twee letters? Omcirkel het en schrijf het woord voor meer dan één."
+    },
+    "2": {
+      "en": "Write the word for more than one. Then correct the mistakes.",
+      "nl": "Schrijf het woord voor meer dan één. Verbeter daarna de fouten."
+    },
+    "3": {
+      "en": "Do the dictation, find the mistakes and write two sentences of your own.",
+      "nl": "Doe het dictee, zoek de fouten in de zinnen en schrijf zelf twee zinnen."
+    }
+  },
+  "G2-108": {
+    "1": {
+      "en": "One consonant or two? Circle and write the word for more than one.",
+      "nl": "Eén of twee medeklinkers? Omcirkel en schrijf het hele woord."
+    },
+    "2": {
+      "en": "Write the word for more than one. Then correct the mistakes.",
+      "nl": "Schrijf het woord voor meer dan één. Verbeter daarna de fouten."
+    },
+    "3": {
+      "en": "Do the dictation, find the mistakes and write two sentences of your own.",
+      "nl": "Doe het dictee, zoek de fouten in de zinnen en schrijf zelf twee zinnen."
+    }
+  },
+  "G2-109": {
+    "1": {
+      "en": "Read the two words. Circle the word that belongs to the picture and write it.",
+      "nl": "Lees de twee woorden. Omcirkel het woord dat bij het plaatje hoort."
+    },
+    "2": {
+      "en": "Read the sentence. Circle the word that fits and write two sentences.",
+      "nl": "Lees de zin. Omcirkel het woord dat past en schrijf zelf twee zinnen."
+    },
+    "3": {
+      "en": "Find the mistakes in the text, write the words correctly and explain the rule.",
+      "nl": "Zoek de fouten in de tekst, schrijf de woorden goed en leg de regel uit."
+    }
+  },
+  "G2-110": {
+    "1": {
+      "en": "Listen to the sentence and write the missing word.",
+      "nl": "Luister naar de zin en schrijf het woord dat ontbreekt."
+    },
+    "2": {
+      "en": "Listen to the sentence, say it and write it. Check it with a color.",
+      "nl": "Luister naar de zin, zeg hem na en schrijf hem op. Kijk na met een kleur."
+    },
+    "3": {
+      "en": "Write six sentences and make up a dictation sentence for a partner.",
+      "nl": "Schrijf zes zinnen op en bedenk zelf een dicteezin voor je maatje."
+    }
+  },
+  "G2-111": {
+    "1": {
+      "en": "Read the words. Circle au or ou and check.",
+      "nl": "Lees de woorden. Omcirkel au of ou en kijk na."
+    },
+    "2": {
+      "en": "Make two word walls: one with au and one with ou.",
+      "nl": "Maak twee woordmuren: een met au en een met ou."
+    },
+    "3": {
+      "en": "Write a little story with the words and do the dictation.",
+      "nl": "Schrijf een klein verhaal met de woorden en doe daarna het dictee."
+    }
+  },
+  "G2-112": {
+    "1": {
+      "en": "What stands at the start? Circle be or ge and write the word.",
+      "nl": "Wat staat er vooraan? Omcirkel be of ge en schrijf het woord op."
+    },
+    "2": {
+      "en": "Write be, ge or ver at the start. Then do the dictation.",
+      "nl": "Schrijf be, ge of ver vooraan. Doe daarna het dictee."
+    },
+    "3": {
+      "en": "Which word belongs in the sentence? Write it. Write a sentence too.",
+      "nl": "Welk woord hoort in de zin? Schrijf het op. Schrijf zelf ook een zin."
+    }
+  },
+  "G2-113": {
+    "1": {
+      "en": "Make it small: je or tje? Circle it and write the word with het in front.",
+      "nl": "Maak het klein: je of tje? Omcirkel het en schrijf het woord met “het” ervoor."
+    },
+    "2": {
+      "en": "Make each word small and write it in the right box.",
+      "nl": "Maak elk woord klein en schrijf het in het goede vak."
+    },
+    "3": {
+      "en": "Make everything in the sentence small and write the whole sentence.",
+      "nl": "Maak alles in de zin klein en schrijf de hele zin op."
+    }
+  },
+  "G2-114": {
+    "1": {
+      "en": "More than one: does it take en or s? Circle it and write four words.",
+      "nl": "Meer dan één: komt er en of s achter? Omcirkel het en schrijf vier woorden op."
+    },
+    "2": {
+      "en": "Write the word for more than one.",
+      "nl": "Schrijf het woord voor meer dan één."
+    },
+    "3": {
+      "en": "Write the words to remember and make sentences about more than one.",
+      "nl": "Schrijf de onthoudwoorden op en maak zinnen over meer dan één."
+    }
+  },
+  "K-160": {
+    "1": {
+      "en": "Move forward or back. Where does the goose land?",
+      "fr": "Avance ou recule. Où arrive l’oie ?"
+    },
+    "2": {
+      "en": "Find the landing square or the move.",
+      "fr": "Trouve l’arrivée ou le déplacement."
+    },
+    "3": {
+      "en": "Find the square the goose started from.",
+      "fr": "Trouve la case de départ de l’oie."
+    }
+  },
+  "K-161": {
+    "1": {
+      "en": "Compare before and after. How many more?",
+      "fr": "Compare avant et après. Combien en plus ?"
+    },
+    "2": {
+      "en": "How many objects were added or taken away?",
+      "fr": "Combien d’objets ont été ajoutés ou enlevés ?"
+    },
+    "3": {
+      "en": "Count before, count after: write the difference.",
+      "fr": "Compte avant, compte après : écris la différence."
+    }
+  },
+  "K-162": {
+    "1": {
+      "en": "Draw one or two more marbles.",
+      "fr": "Dessine une ou deux billes de plus."
+    },
+    "2": {
+      "en": "Draw what is needed, then count the biscuits.",
+      "fr": "Dessine ce qu’il faut, puis compte les biscuits."
+    },
+    "3": {
+      "en": "Find the quantity, then the total.",
+      "fr": "Trouve la quantité, puis le tout."
+    }
+  },
+  "K-163": {
+    "1": {
+      "en": "Place the ruler and draw the lines.",
+      "fr": "Pose la règle et trace les traits."
+    },
+    "2": {
+      "en": "Join the crosses with the ruler.",
+      "fr": "Relie les croix avec la règle."
+    },
+    "3": {
+      "en": "Draw the rain, then join the crosses as you like.",
+      "fr": "Trace la pluie, puis relie comme tu veux."
+    }
+  },
+  "K-164": {
+    "1": {
+      "en": "Cut out the strip and compare the ribbons.",
+      "fr": "Découpe la bande et compare les rubans."
+    },
+    "2": {
+      "en": "Find the longest ribbon with a paper strip.",
+      "fr": "Trouve le ruban le plus long avec une bande de papier."
+    },
+    "3": {
+      "en": "Put the ribbons in order, then make one just as long.",
+      "fr": "Range les rubans, puis prépare un ruban aussi long."
+    }
+  },
+  "K-165": {
+    "1": {
+      "en": "Look at the scales. Which is heavier?",
+      "fr": "Regarde la balance. Qui est le plus lourd ?"
+    },
+    "2": {
+      "en": "Order three parcels from lightest to heaviest.",
+      "fr": "Range trois paquets du plus léger au plus lourd."
+    },
+    "3": {
+      "en": "Look at two weighings and predict the third.",
+      "fr": "Regarde deux pesées et prévois la troisième."
+    }
+  },
+  "K-166": {
+    "1": {
+      "en": "Continue the necklaces.",
+      "fr": "Continue les colliers."
+    },
+    "2": {
+      "en": "Find the rule and the bead that does not fit.",
+      "fr": "Trouve la règle et la perle qui ne va pas."
+    },
+    "3": {
+      "en": "Continue the growing pattern, then invent one.",
+      "fr": "Continue le motif qui grandit, puis invente."
+    }
+  },
+  "K-167": {
+    "1": {
+      "en": "Turn the bar round. How many in all?",
+      "fr": "Retourne la barre. Combien en tout ?"
+    },
+    "2": {
+      "en": "Write the two parts, then turn the bar round.",
+      "fr": "Écris les deux parties, puis retourne la barre."
+    },
+    "3": {
+      "en": "Find all the bars of the same number.",
+      "fr": "Trouve toutes les barres du même nombre."
+    }
+  },
+  "G1-904": {
+    "1": {
+      "en": "Circle the right pile, then colour the right number.",
+      "fr": "Entoure le bon tas, puis colorie le bon nombre."
+    },
+    "2": {
+      "en": "Say how many packs and how many counters.",
+      "fr": "Dis combien de paquets et combien de jetons."
+    },
+    "3": {
+      "en": "There are not enough packs: find another way.",
+      "fr": "Les paquets manquent : trouve une autre façon."
+    }
+  },
+  "G1-905": {
+    "1": {
+      "en": "Write the rank and how many come before.",
+      "fr": "Écris le rang et combien sont devant."
+    },
+    "2": {
+      "en": "Find the rank in the line, then in the pattern.",
+      "fr": "Trouve le rang dans la file, puis dans la suite."
+    },
+    "3": {
+      "en": "Find a distant rank without drawing everything.",
+      "fr": "Trouve un rang éloigné sans tout dessiner."
+    }
+  },
+  "G1-906": {
+    "1": {
+      "en": "Follow the two jumps, then calculate.",
+      "fr": "Suis les deux sauts, puis calcule."
+    },
+    "2": {
+      "en": "Add 9 in your head.",
+      "fr": "Ajoute 9 de tête."
+    },
+    "3": {
+      "en": "Find the hidden number and the right path.",
+      "fr": "Trouve le nombre caché et le bon chemin."
+    }
+  },
+  "G1-907": {
+    "1": {
+      "en": "Open a ten, then calculate.",
+      "fr": "Ouvre une dizaine, puis calcule."
+    },
+    "2": {
+      "en": "Calculate in your head: 60 − 4, 80 − 7.",
+      "fr": "Calcule de tête : 60 − 4, 80 − 7."
+    },
+    "3": {
+      "en": "Find the missing number.",
+      "fr": "Trouve le nombre qui manque."
+    }
+  },
+  "G1-908": {
+    "1": {
+      "en": "Answer the first question first.",
+      "fr": "Réponds d’abord à la première question."
+    },
+    "2": {
+      "en": "Make two calculations, then answer.",
+      "fr": "Fais deux calculs, puis réponds."
+    },
+    "3": {
+      "en": "Find the hidden question, then answer.",
+      "fr": "Trouve la question cachée, puis réponds."
+    }
+  },
+  "G1-909": {
+    "1": {
+      "en": "Metre or centimetre? Choose the unit.",
+      "fr": "Mètre ou centimètre ? Choisis l’unité."
+    },
+    "2": {
+      "en": "Find the possible length and complete 1 m.",
+      "fr": "Trouve la longueur possible et complète 1 m."
+    },
+    "3": {
+      "en": "Order the lengths, then search the classroom.",
+      "fr": "Range les longueurs, puis cherche en classe."
+    }
+  },
+  "G1-910": {
+    "1": {
+      "en": "Circle the longer segment.",
+      "fr": "Entoure le segment le plus long."
+    },
+    "2": {
+      "en": "Measure the segments with your ruler.",
+      "fr": "Mesure les segments avec ta règle."
+    },
+    "3": {
+      "en": "Find the segments of the same length.",
+      "fr": "Trouve les segments de même longueur."
+    }
+  },
+  "G1-911": {
+    "1": {
+      "en": "Look at the scales and choose the right word.",
+      "fr": "Regarde la balance et choisis le mot juste."
+    },
+    "2": {
+      "en": "Compare the weights, then write the word.",
+      "fr": "Compare les masses, puis écris le mot."
+    },
+    "3": {
+      "en": "Read two weighings: true or false?",
+      "fr": "Lis deux pesées : vrai ou faux ?"
+    }
+  },
+  "G1-912": {
+    "1": {
+      "en": "Count the coins and notes.",
+      "fr": "Compte les pièces et les billets."
+    },
+    "2": {
+      "en": "Draw what you need to pay.",
+      "fr": "Dessine ce qu’il faut pour payer."
+    },
+    "3": {
+      "en": "Give the change.",
+      "fr": "Rends la monnaie."
+    }
+  },
+  "G1-913": {
+    "1": {
+      "en": "Read the time and find the time of day.",
+      "fr": "Lis l’heure et trouve le moment de la journée."
+    },
+    "2": {
+      "en": "Choose the time that fits each activity.",
+      "fr": "Choisis l’heure qui va avec chaque action."
+    },
+    "3": {
+      "en": "Order the moments of the day and write the time.",
+      "fr": "Range les moments de la journée et écris l’heure."
+    }
+  },
+  "G1-914": {
+    "1": {
+      "en": "Circle the name of each solid.",
+      "fr": "Entoure le nom de chaque solide."
+    },
+    "2": {
+      "en": "Count the faces and name their shape.",
+      "fr": "Compte les faces et dis leur forme."
+    },
+    "3": {
+      "en": "Guess the solid, then sort.",
+      "fr": "Devine le solide, puis trie."
+    }
+  },
+  "G1-915": {
+    "1": {
+      "en": "Choose the faces you need for each solid.",
+      "fr": "Choisis les faces qu’il faut pour chaque solide."
+    },
+    "2": {
+      "en": "Count the faces and find the opposite one.",
+      "fr": "Compte les faces et trouve celle qui est en face."
+    },
+    "3": {
+      "en": "Fold a net and find the solid.",
+      "fr": "Plie un patron et trouve le solide."
+    }
+  },
+  "G1-916": {
+    "1": {
+      "en": "Find the building that matches the model.",
+      "fr": "Trouve la construction pareille au modèle."
+    },
+    "2": {
+      "en": "Build, then count the cubes.",
+      "fr": "Construis, puis compte les cubes."
+    },
+    "3": {
+      "en": "Read the tower and place the solids.",
+      "fr": "Lis la tour et place les solides."
+    }
+  },
+  "G1-917": {
+    "1": {
+      "en": "Look for points in a line, then check.",
+      "fr": "Cherche les points alignés, puis vérifie."
+    },
+    "2": {
+      "en": "Circle the points in line with A and B.",
+      "fr": "Entoure les points alignés avec A et B."
+    },
+    "3": {
+      "en": "Draw, extend and place points.",
+      "fr": "Trace, prolonge et place des points."
+    }
+  },
+  "G1-918": {
+    "1": {
+      "en": "Copy the shapes on the grid.",
+      "fr": "Reproduis les figures sur le quadrillage."
+    },
+    "2": {
+      "en": "Complete a square, a rectangle, a triangle.",
+      "fr": "Complète un carré, un rectangle, un triangle."
+    },
+    "3": {
+      "en": "Copy a picture made of shapes.",
+      "fr": "Reproduis un assemblage de figures."
+    }
+  },
+  "G1-919": {
+    "1": {
+      "en": "Read the plan: who sits where?",
+      "fr": "Lis le plan : qui est assis où ?"
+    },
+    "2": {
+      "en": "Place a pupil, then answer the questions.",
+      "fr": "Place un élève, puis réponds aux questions."
+    },
+    "3": {
+      "en": "Read the plan, then draw a path.",
+      "fr": "Lis le plan, puis trace un chemin."
+    }
+  },
+  "G1-920": {
+    "1": {
+      "en": "Follow the robot’s program.",
+      "fr": "Suis le programme du robot."
+    },
+    "2": {
+      "en": "Find where the robot stops.",
+      "fr": "Trouve où le robot s’arrête."
+    },
+    "3": {
+      "en": "Write the robot’s program.",
+      "fr": "Écris le programme du robot."
+    }
+  },
+  "G2-151": {
+    "1": {
+      "en": "Count the stamps, then choose the right collection.",
+      "fr": "Compte les timbres, puis choisis la bonne collection."
+    },
+    "2": {
+      "en": "Write the number and prepare collections.",
+      "fr": "Écris le nombre et prépare des collections."
+    },
+    "3": {
+      "en": "Find how many books or packs of 10.",
+      "fr": "Trouve combien de carnets ou de paquets de 10."
+    }
+  },
+  "G2-152": {
+    "1": {
+      "en": "Choose between less than and greater than.",
+      "fr": "Choisis entre « inférieur » et « supérieur »."
+    },
+    "2": {
+      "en": "Find the numbers between two numbers.",
+      "fr": "Trouve les nombres compris entre deux nombres."
+    },
+    "3": {
+      "en": "Follow all the clues and find the number.",
+      "fr": "Suis tous les indices et trouve le nombre."
+    }
+  },
+  "G2-153": {
+    "1": {
+      "en": "Read and write ordinal numbers.",
+      "fr": "Lis et écris les nombres ordinaux."
+    },
+    "2": {
+      "en": "Find the 22nd sign or the 40th letter of a pattern.",
+      "fr": "Trouve le 22e signe ou la 40e lettre d’une suite."
+    },
+    "3": {
+      "en": "Find a distant rank in a pattern.",
+      "fr": "Trouve un rang éloigné dans une suite."
+    }
+  },
+  "G2-154": {
+    "1": {
+      "en": "Name the fraction, then colour it.",
+      "fr": "Nomme la fraction, puis colorie-la."
+    },
+    "2": {
+      "en": "Add and subtract fractions.",
+      "fr": "Additionne et soustrais des fractions."
+    },
+    "3": {
+      "en": "Make 1, then solve.",
+      "fr": "Complète pour faire 1, puis cherche."
+    }
+  },
+  "G2-155": {
+    "1": {
+      "en": "Complete the tables, then match.",
+      "fr": "Complète les tableaux, puis relie."
+    },
+    "2": {
+      "en": "Find doubles, halves and multiples of 25.",
+      "fr": "Trouve doubles, moitiés et multiples de 25."
+    },
+    "3": {
+      "en": "Recall a double or a half quickly.",
+      "fr": "Retrouve vite un double ou une moitié."
+    }
+  },
+  "G2-156": {
+    "1": {
+      "en": "Use the table to multiply by 10.",
+      "fr": "Utilise le tableau pour multiplier par 10."
+    },
+    "2": {
+      "en": "Multiply by 10 in your head.",
+      "fr": "Multiplie par 10 de tête."
+    },
+    "3": {
+      "en": "Find the missing number.",
+      "fr": "Trouve le nombre qui manque."
+    }
+  },
+  "G2-157": {
+    "1": {
+      "en": "Follow the jumps, then calculate.",
+      "fr": "Suis les sauts, puis calcule."
+    },
+    "2": {
+      "en": "Calculate in your head in two steps.",
+      "fr": "Calcule de tête en deux étapes."
+    },
+    "3": {
+      "en": "Find the hidden number and the right path.",
+      "fr": "Trouve le nombre caché et le bon chemin."
+    }
+  },
+  "G2-158": {
+    "1": {
+      "en": "Look at the two rectangles, then calculate.",
+      "fr": "Regarde les deux rectangles, puis calcule."
+    },
+    "2": {
+      "en": "Split the number and add the two products.",
+      "fr": "Coupe le nombre et ajoute les deux produits."
+    },
+    "3": {
+      "en": "Choose the right split and solve.",
+      "fr": "Choisis le bon découpage et résous."
+    }
+  },
+  "G2-159": {
+    "1": {
+      "en": "Follow the two steps.",
+      "fr": "Suis les deux étapes."
+    },
+    "2": {
+      "en": "Write both calculations, then answer.",
+      "fr": "Écris les deux calculs, puis réponds."
+    },
+    "3": {
+      "en": "Choose the right calculation, then answer.",
+      "fr": "Choisis le bon calcul, puis réponds."
+    }
+  },
+  "G2-160": {
+    "1": {
+      "en": "Choose the unit and complete.",
+      "fr": "Choisis l’unité et complète."
+    },
+    "2": {
+      "en": "Write a length with one or two units.",
+      "fr": "Écris une longueur avec une ou deux unités."
+    },
+    "3": {
+      "en": "Compare lengths and solve.",
+      "fr": "Compare des longueurs et résous."
+    }
+  },
+  "G2-161": {
+    "1": {
+      "en": "Choose between g and kg, then complete.",
+      "fr": "Choisis entre g et kg, puis complète."
+    },
+    "2": {
+      "en": "Read the weights on the scales.",
+      "fr": "Lis les poids sur la balance."
+    },
+    "3": {
+      "en": "Compare weights and choose the masses.",
+      "fr": "Compare des masses et choisis les poids."
+    }
+  },
+  "G2-162": {
+    "1": {
+      "en": "Count the euros and the cents.",
+      "fr": "Compte les euros et les centimes."
+    },
+    "2": {
+      "en": "Compare the two purses.",
+      "fr": "Compare les deux porte-monnaie."
+    },
+    "3": {
+      "en": "Prepare the exact amount.",
+      "fr": "Prépare la somme exacte."
+    }
+  },
+  "G2-163": {
+    "1": {
+      "en": "Read the price: euros and cents.",
+      "fr": "Lis le prix : euros et centimes."
+    },
+    "2": {
+      "en": "Write the price with a comma.",
+      "fr": "Écris le prix avec une virgule."
+    },
+    "3": {
+      "en": "Compare and order prices.",
+      "fr": "Compare et range des prix."
+    }
+  },
+  "G2-164": {
+    "1": {
+      "en": "Name the solids and show their parts.",
+      "fr": "Nomme les solides et montre leurs parties."
+    },
+    "2": {
+      "en": "Complete the table of solids.",
+      "fr": "Complète le tableau des solides."
+    },
+    "3": {
+      "en": "Build with sticks and balls.",
+      "fr": "Construis avec des tiges et des boules."
+    }
+  },
+  "G2-165": {
+    "1": {
+      "en": "Choose the right word for each drawing.",
+      "fr": "Choisis le mot juste pour chaque dessin."
+    },
+    "2": {
+      "en": "Read the codes and name the shapes.",
+      "fr": "Lis les codes et nomme les figures."
+    },
+    "3": {
+      "en": "Check with a set square and correct the sentences.",
+      "fr": "Vérifie avec l’équerre et corrige les phrases."
+    }
+  },
+  "G2-166": {
+    "1": {
+      "en": "Finish the shapes with the right tools.",
+      "fr": "Termine les figures avec les bons instruments."
+    },
+    "2": {
+      "en": "Draw the shapes asked for.",
+      "fr": "Trace les figures demandées."
+    },
+    "3": {
+      "en": "Copy the figure in real size.",
+      "fr": "Reproduis l’assemblage en vraie grandeur."
+    }
+  },
+  "G2-167": {
+    "1": {
+      "en": "Follow the program and find the end.",
+      "fr": "Suis le programme et trouve l’arrivée."
+    },
+    "2": {
+      "en": "Choose the program that fits.",
+      "fr": "Choisis le programme qui convient."
+    },
+    "3": {
+      "en": "Write the program of the red path.",
+      "fr": "Écris le programme du chemin rouge."
+    }
+  },
+  "G3-170": {
+    "1": {
+      "en": "Count the cubes, then decompose.",
+      "fr": "Compte les cubes, puis décompose."
+    },
+    "2": {
+      "en": "Write the number, even in a mixed order.",
+      "fr": "Écris le nombre, même dans le désordre."
+    },
+    "3": {
+      "en": "Find how many packs of 100.",
+      "fr": "Trouve combien de lots de 100."
+    }
+  },
+  "G3-171": {
+    "1": {
+      "en": "Complete, then write in figures.",
+      "fr": "Complète, puis écris en chiffres."
+    },
+    "2": {
+      "en": "Match the forms of the same number.",
+      "fr": "Relie les écritures du même nombre."
+    },
+    "3": {
+      "en": "Cross out the label that does not fit.",
+      "fr": "Barre l’étiquette qui ne va pas."
+    }
+  },
+  "G3-172": {
+    "1": {
+      "en": "Compare, then order from smallest to largest.",
+      "fr": "Compare, puis range du plus petit au plus grand."
+    },
+    "2": {
+      "en": "Bracket, sort and order the numbers.",
+      "fr": "Encadre, trie et range les nombres."
+    },
+    "3": {
+      "en": "Follow the clues and find the number.",
+      "fr": "Suis les indices et trouve le nombre."
+    }
+  },
+  "G3-173": {
+    "1": {
+      "en": "Follow the two jumps, then calculate.",
+      "fr": "Suis les deux sauts, puis calcule."
+    },
+    "2": {
+      "en": "Subtract, then mix both.",
+      "fr": "Soustrais, puis mélange les deux."
+    },
+    "3": {
+      "en": "Find the hidden number and the right path.",
+      "fr": "Trouve le nombre caché et le bon chemin."
+    }
+  },
+  "G3-174": {
+    "1": {
+      "en": "Double twice or three times.",
+      "fr": "Double deux fois ou trois fois."
+    },
+    "2": {
+      "en": "Calculate in your head and solve.",
+      "fr": "Calcule de tête et résous."
+    },
+    "3": {
+      "en": "Find what is missing and choose.",
+      "fr": "Trouve ce qui manque et choisis."
+    }
+  },
+  "G3-175": {
+    "1": {
+      "en": "Use the bar model to solve the problem.",
+      "fr": "Aide-toi du schéma pour résoudre."
+    },
+    "2": {
+      "en": "Draw a model, then answer.",
+      "fr": "Fais un schéma, puis réponds."
+    },
+    "3": {
+      "en": "Choose the calculation, then invent a problem.",
+      "fr": "Choisis le calcul, puis invente un problème."
+    }
+  },
+  "G3-176": {
+    "1": {
+      "en": "Complete, then measure to the millimetre.",
+      "fr": "Complète, puis mesure au millimètre près."
+    },
+    "2": {
+      "en": "Write with several units and draw.",
+      "fr": "Écris avec plusieurs unités et trace."
+    },
+    "3": {
+      "en": "Compare, order and solve.",
+      "fr": "Compare, range et résous."
+    }
+  },
+  "G3-177": {
+    "1": {
+      "en": "Choose between mm, cm, m and km.",
+      "fr": "Choisis entre mm, cm, m et km."
+    },
+    "2": {
+      "en": "Find the likely size.",
+      "fr": "Trouve l’ordre de grandeur."
+    },
+    "3": {
+      "en": "Correct the wrong units.",
+      "fr": "Corrige les unités fausses."
+    }
+  },
+  "G3-178": {
+    "1": {
+      "en": "Choose between g, kg and t.",
+      "fr": "Choisis entre g, kg et t."
+    },
+    "2": {
+      "en": "Write a weight with one or two units.",
+      "fr": "Écris une masse avec une ou deux unités."
+    },
+    "3": {
+      "en": "Compare, order and solve.",
+      "fr": "Compare, range et résous."
+    }
+  },
+  "G3-179": {
+    "1": {
+      "en": "Add the lengths of the sides.",
+      "fr": "Ajoute les longueurs des côtés."
+    },
+    "2": {
+      "en": "Measure, then compare with a compass.",
+      "fr": "Mesure, puis compare avec le compas."
+    },
+    "3": {
+      "en": "Use the codes, then draw.",
+      "fr": "Utilise les codes, puis trace."
+    }
+  },
+  "G3-180": {
+    "1": {
+      "en": "Choose the capacity and read the scale.",
+      "fr": "Choisis la contenance et lis la graduation."
+    },
+    "2": {
+      "en": "Write in L, dL or cL.",
+      "fr": "Écris en L, dL ou cL."
+    },
+    "3": {
+      "en": "Compare, order and solve.",
+      "fr": "Compare, range et résous."
+    }
+  },
+  "G3-181": {
+    "1": {
+      "en": "Add prices set out in columns.",
+      "fr": "Additionne des prix posés en colonnes."
+    },
+    "2": {
+      "en": "Subtract and give change.",
+      "fr": "Soustrais et rends la monnaie."
+    },
+    "3": {
+      "en": "Go shopping and give change.",
+      "fr": "Fais les courses et rends la monnaie."
+    }
+  },
+  "G3-182": {
+    "1": {
+      "en": "Use the words of the circle and read the codes.",
+      "fr": "Emploie les mots du cercle et lis les codes."
+    },
+    "2": {
+      "en": "Follow the steps and draw.",
+      "fr": "Suis les étapes et trace."
+    },
+    "3": {
+      "en": "Put in order, then write a program.",
+      "fr": "Remets en ordre, puis écris un programme."
+    }
+  },
+  "G3-183": {
+    "1": {
+      "en": "Read the table and compare.",
+      "fr": "Lis le tableau et compare."
+    },
+    "2": {
+      "en": "Find the missing numbers and the totals.",
+      "fr": "Trouve les nombres manquants et les totaux."
+    },
+    "3": {
+      "en": "Build a table from a text.",
+      "fr": "Construis un tableau à partir d’un texte."
+    }
+  },
+  "G3-184": {
+    "1": {
+      "en": "Complete the doubles and halves.",
+      "fr": "Complète les doubles et les moitiés."
+    },
+    "2": {
+      "en": "Make 60 and 100 in several ways.",
+      "fr": "Fais 60 et 100 de plusieurs façons."
+    },
+    "3": {
+      "en": "Find the hidden number.",
+      "fr": "Retrouve le nombre caché."
     }
   }
 }

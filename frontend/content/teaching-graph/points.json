@@ -13118,6 +13118,9 @@
    "types": [
     "G1-740"
    ],
+   "sharedTypes": [
+    "K-342"
+   ],
    "families": [
     "all-about-me"
    ],

@@ -256,7 +256,7 @@ function langkort({ level, v }, rng) {
     h += X.sec('Les ordet. Er vokalen lang eller kort? Sett ring rundt tegnet.', () => X.grid(it.map(([w, l], i) => X.card(X.row(`<div style="width:104px">${X.t(w, 26)}</div>` + lk(l, { calc: 'lengde:' + w, h: 36, minW: 78 }), 14), H2, 56, 'padding:0 16px;')), 2, 6));
     const p4 = X.rot(PAR, (v - 1) * 2 + 1).slice(0, 4), pos = X.positions(rng, 4, 2); X.readAloud('Si begge ordene i hver rad, to ganger', X.rows(p4.map(([a, b], i) => (pos[i] ? `${a} – ${b}` : `${b} – ${a}`))));
     h += X.sec('Lytt til to ord. Hvilket har kort vokal: det første eller det andre?', () => X.grid(p4.map(([a, b], i) => X.card(X.row(X.num(i) + X.pick([{ html: '1', text: 'det første' }, { html: '2', text: 'det andre' }], pos[i], { fs: 22, h: 38, minW: 66, gap: 14, calc: `kortest:${pos[i] ? a + '-' + b : b + '-' + a}`, keyText: `${pos[i] ? 'det andre' : 'det første'} (${b})` }), 14), H2, 54, 'padding:0 16px;')), 2, 6));
-    const S = ['Tre lam er på et tog.', 'Han sover i et rom.', 'Hun har fem sko.', 'En frosk kom ut.', 'Boka er til deg.', 'Vi tar tog til byen.'];
+    const S = ['Tre lam er på et tog.', 'Han sover i et rom.', 'Hun har fem sko.', 'En frosk kom ut.', 'Fisken er i en dam.', 'Vi tar tog til byen.'];
     h += X.sec('Les setningen, og skriv den av.', () => { const s = X.nth(S, v); return X.word1(s, { h: 58 }) + X.lines(2, { h: 58 }); }, { gap: 5 });
   }
   return h;

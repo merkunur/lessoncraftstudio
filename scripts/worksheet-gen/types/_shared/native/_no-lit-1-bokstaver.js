@@ -29,7 +29,7 @@ const CLOSE = { a: ['æ', 'au'], e: ['æ', 'i', 'y', 'ø', 'ei'], i: ['y', 'e', 
 const LONG = { aa: 'a', ee: 'e', ii: 'i', oo: 'o', uu: 'u', yy: 'y', 'ææ': 'æ', 'øø': 'ø', 'åå': 'å' };
 const toks = (w) => ((P[w] && P[w].g) || (WD[w] && WD[w][0]) || '').replace(/ˈ/g, '').split(' ').filter(Boolean).map((x) => x.split(':'));
 const snds = (w) => toks(w).map((x) => LONG[x[1]] || x[1]);
-const parts = (w) => toks(w).map((x) => x[0]);
+const parts = (w) => { const p = toks(w).map((x) => x[0]); if (!p.length) throw new Error(`no-lit-1: «${w}» has no sound row in no-lit-1-ord.js; its boxes would print empty`); return p; };
 const SND = (g) => (g === 'nk' ? 'ngk' : g);
 const steg = (w) => (P[w] ? P[w].n : WD[w] ? WD[w][1] : 99);
 /** does a child hear sound g in w? true, false, or null when a careful teacher could say both */
@@ -175,7 +175,7 @@ function level3(L, rng, v) {
   const it = balanced(L, src, n, v); X.names(it);
   const givenOf = (w) => parts(w).map((x, i) => ([...new Set([...L.known, ...L.known.filter((c) => c.length === 1).map((c) => c + c)])].includes(x) && (x.length === 1 || L.st >= 11) ? -1 : i)).filter((i) => i >= 0);
   const some = it.some((w) => givenOf(w).length);
-  h += X.sec(some ? 'Si ordet lyd for lyd. Skriv bokstavene som mangler.' : L.gr.includes('nk') ? 'Si ordet. Skriv ng og nk i den brede ruta.' : 'Si ordet lyd for lyd. Skriv én lyd i hver rute.', () => X.grid(it.map((w) => X.card(X.row(X.fig(P[w].p, 54) + X.sounds(parts(w), givenOf(w), { h: 40, w: toks(w).length > 5 ? 28 : toks(w).length > 4 ? 32 : 36 }), 12), H2, 64, 'padding:0 12px;')), 2, 6), { gap: 5 });
+  h += X.sec(some ? 'Si ordet lyd for lyd. Skriv bokstavene som mangler.' : L.gr.includes('nk') ? 'Si ordet. Skriv ng og nk i den brede ruta.' : 'Si ordet lyd for lyd. Skriv én lyd i hver rute.', () => X.grid(it.map((w) => X.card(X.row(X.fig(P[w].p, 54) + X.sounds(parts(w), givenOf(w), { h: 40, w: toks(w).length > 5 ? 28 : toks(w).length > 4 ? 32 : 36 }), 12), H2, 61, 'padding:0 12px;')), 2, 6), { gap: 5 });
   if (z.length >= 3) {
     const all3 = X.rot(X.deal(z, 99, 1, 'set'), (v - 1) * 3), s3 = all3.filter((x, i) => all3.findIndex((y) => y[1] === x[1]) === i).slice(0, 3), pos = X.positions(rng, 3, 3);
     h += X.sec('Les setningen. Sett ring rundt bildet som passer.', () => X.firstTogether(s3.map((x) => x[0])) + X.col(s3.map(([s, w], i) => { const cand = PICS.filter((x) => !P[x].x && x !== w && !same(x, w) && P[x].p !== P[w].p && !s.toLowerCase().includes(x) && toks(x).length <= 5 && (snds(x)[0] === snds(w)[0] || snds(x).some((q) => VOW.has(q) && snds(w).includes(q)))); const o = X.place(rng, w, X.deal(cand, 2, v, s), pos[i]); X.names([w].concat(o.opts.filter((q) => q !== w))); return X.card(X.row(X.num(i) + `<div style="width:372px;display:flex">${X.t(s, 21)}</div>` + X.pick(o.opts.map((q) => ({ html: X.fig(P[q].p, 44), text: q })), o.right, { h: 52, minW: 62, pad: 2, gap: 9, cls: 'no-pos', calc: `setbilde:${s}` }), 10), W, 60, 'padding:0 12px;'); }).join(''), 6), { gap: 5 });
@@ -223,7 +223,7 @@ function rare(level, rng, v) {
     h += X.sec('Lytt til ordet. Skriv bokstaven som mangler.', () => X.grid(pairs.map(([w, gap, c], i) => { const [a, b] = gap.split('-'); return X.card(X.row(X.num(i) + X.row((a ? X.t(a, 26, { read: false }) : '') + X.ans(c, { w: 38, h: 42, calc: 'mangler:' + w, keyText: `${c} (${w})` }) + X.t(b, 26, { read: false }), 4), 12), H2, 58, 'padding:0 14px;'); }), 2, 6));
     X.note('Den tomme ruta har plass til én av bokstavene øverst på arket. Barn som skriver taksi eller soo, har hørt riktig: vis hvilken bokstav vi bruker.');
     h += X.sec('Kjenner du noen med en sjelden bokstav i navnet? Skriv navnet.', () => X.lines(1, { h: 54 }));
-    h += X.sec('Tegn noe som begynner med z, w eller c.', () => X.draw('', 90));
+    h += X.sec('Tegn noe som begynner med z, w eller c.', () => X.draw('', 64), { grow: true });
   }
   return h;
 }

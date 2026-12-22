@@ -32,12 +32,13 @@ function svHead(o) {
   const title = [join([T, o.theme, o.grade, extra]), join([T, o.theme, o.grade, shortExtra]), join([T, o.theme, extra]), join([T, o.theme, shortExtra])].find((t) => len(t) <= 70) || join([T, o.theme, shortExtra]);
   const tail = [o.theme ? 'tema ' + lc(o.theme) : '', extra].filter(Boolean).join(', ');
   const lead = /[.!?…]$/.test(T) ? T + (tail ? ' ' + tail.charAt(0).toLocaleUpperCase('sv') + tail.slice(1) + '.' : '') : T + (tail ? ', ' + tail : '') + '.';
-  const base = lead + ' Gratis arbetsblad för ' + lc(o.grade) + ' att skriva ut.';
+  const forWhom = o.grade === 'Förskola' ? 'förskolan' : lc(o.grade);   // the preschool is always spoken of in the definite form
+  const base = lead + ' Gratis arbetsblad för ' + forWhom + ' att skriva ut.';
   const S = dot(o.short), F = dot(o.full), I = dot(o.instruction), I1 = I.split(/(?<=[.!?])\s+/)[0] || '';
   const cand = o.own ? [S + ' ' + F, S, F] : [S + ' ' + I, S + ' ' + I1, S, I, I1, F];
   const PDF = ' Ladda ner som pdf.', KEY = ' Ladda ner som pdf och skriv ut.';
   const fits = (d) => len(d) >= 120 && len(d) <= 160;
-  const bases = [base, lead + ' Gratis arbetsblad för ' + lc(o.grade) + '.'];
+  const bases = [base, lead + ' Gratis arbetsblad för ' + forWhom + '.', lead + ' För ' + forWhom + '.'];
   let description = null;
   for (const b of bases) { for (const c of cand) { const m = c.trim(); if (!m) continue; description = [b + ' ' + m, b + ' ' + m + PDF, b + ' ' + m + KEY].find(fits); if (description) break; } if (description) break; }
   if (!description) description = [base + PDF, base + KEY, lead + ' Gratis arbetsblad.' + PDF].sort((a, b) => Math.abs(140 - len(a)) - Math.abs(140 - len(b)))[0];

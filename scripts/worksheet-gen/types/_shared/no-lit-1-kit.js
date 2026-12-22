@@ -176,7 +176,7 @@ function strokeModel(text, w, h) {
   const it = LETTER.textGlyphs(text).items[0], st = text === 'J' ? it.strokes.slice(1) : it.strokes, all = st.flatMap((s) => sample(s.d)), xs = all.map((q) => q[0]), ys = all.map((q) => q[1]);
   const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), many = st.length > 1, k = Math.min((h - (many ? 17 : 12)) / (y1 - y0), (w - (many ? 24 : 14)) / (x1 - x0), 0.66);
   const X0 = w / 2 - (x0 + x1) / 2 * k, Y0 = h / 2 + (many ? 2 : 0) - (y0 + y1) / 2 * k, at = ([x, y]) => [X0 + x * k, Y0 + y * k], f1 = (n) => n.toFixed(1), C = T.coral, used = [];
-  const pale = st.map((s) => `<path d="${s.d}" transform="translate(${X0.toFixed(2)} ${Y0.toFixed(2)}) scale(${k.toFixed(4)})" fill="none" stroke="#C9DDD8" stroke-width="${(6 / k).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round"/>`).join('');
+  const pale = st.map((s) => `<path d="${s.d}" transform="translate(${X0.toFixed(2)} ${Y0.toFixed(2)}) scale(${k.toFixed(4)})" fill="none" stroke="${T.grid}" stroke-width="${(6 / k).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round"/>`).join('');
   const mid = [w / 2, Y0 + (y0 + y1) / 2 * k];
   const inkNear = (q, r) => all.some((z) => { const m = at(z); return Math.hypot(m[0] - q[0], m[1] - q[1]) < r; });
   const marks = st.map((s, i) => {

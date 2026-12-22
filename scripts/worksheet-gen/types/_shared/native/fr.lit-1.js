@@ -33,5 +33,5 @@ const SKILL = {
 };
 module.exports = Object.fromEntries(Object.keys(P.PAGES).map((id) => [id, {
   build: (args, ctx) => P.buildPage(id, B, args, ctx), verify: P.verify, levelSetWords: P.levelSetWords,
-  chain: (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), fr: { full: SKILL[id][0], short: SKILL[id][1] } } }),
+  chain: (spec) => ({ ageRangeByLocale: { ...(spec.ageRangeByLocale || {}), fr: '6-8' }, skillSentence: { ...(spec.skillSentence || {}), fr: { full: SKILL[id][0], short: SKILL[id][1] } } }),
 }]));

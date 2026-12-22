@@ -45,9 +45,8 @@ function flyt({ level, v }, rng) {
   const F = X.nth(B.FLYT, v); let h = X.sec('Les teksten.', () => textCard(F.l, { t: F.t, p: F.p, fs: 21, lh: level === 1 ? 32 : 30, sz: 92 }));
   h += X.sec('Les tre ganger. Fargelegg en ring for hver gang.', () => runder(level === 1 ? ['Jeg peker på ordene.', 'Jeg leser hele linja.', 'Jeg leser for en annen.'] : ['Jeg leser sakte.', 'Jeg leser hele setninger.', 'Jeg leser for en annen.']));
   if (level === 1) h += X.sec('Hva står i teksten? Sett ring rundt svaret.', () => spm(rng, F.q.slice(0, 2), { n: 2, h: 80 })); else if (level === 2) h += X.sec('Hva står i teksten? Sett ring rundt svaret.', () => spm(rng, F.q, { n: 3 })); else {
-    h += X.sec('Hva står i teksten? Sett ring rundt svaret.', () => spm(rng, X.rot(F.q, 1).slice(0, 2), { n: 3 }));
+    h += X.sec('Hva står i teksten? Sett ring rundt svaret.', () => spm(rng, X.rot(F.q, 1).slice(0, 1), { n: 3 }));
     h += X.sec('Hvorfor? Det står ikke rett ut. Sett ring rundt det du tror.', () => X.together(['hvorfor']) + spm(rng, [F.hvorfor], { n: 3, fs: 17 })); X.note('Svaret på hvorfor-spørsmålet står ikke rett ut i teksten. Be eleven vise linja som hjelper.');
-    h += X.sec('Hvilken setning liker du best? Skriv den av.', () => X.lines(1, { h: 58 }), { gap: 5 });
   }
   X.note('Teksten har rundt 40 ord. Flyt betyr at ordene henger sammen, ikke at det går fort. Les gjerne en linje først, og la eleven lese den etter deg.');
   return h;

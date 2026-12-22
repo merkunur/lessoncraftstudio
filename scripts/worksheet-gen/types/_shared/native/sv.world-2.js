@@ -12,7 +12,7 @@ const entry = ({ mode, title, full, short }) => ({
   build: ({ difficulty }, ctx) => K.buildMode(mode, title, MODES[mode], difficulty, ctx),
   verify: K.verify,
   levelSetWords: K.levelSetWords,
-  chain: (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), sv: { full, short } } }),
+  chain: (spec) => ({ ageRangeByLocale: { ...(spec.ageRangeByLocale || {}), sv: '7-9' }, skillSentence: { ...(spec.skillSentence || {}), sv: { full, short } } }),
 });
 module.exports = Object.fromEntries(Object.entries(PAGES).map(([id, p]) => [id, entry(p)]));
 // these name no languages of their own, and their Swedish page was never published: the native page takes its place

@@ -76,7 +76,8 @@ const LETTERS = ['G1-710', 'G1-711', 'G1-714', 'G1-716', 'G1-719', 'G1-720', 'G1
 // These two name no onlyLocales, so the loader counts Norwegian as printed, but their build refuses it ("no no bank"): no
 // Norwegian page of them was ever built or published. replaces: true only says that this page is the Norwegian one.
 const REPLACES = new Set(['G1-581', 'G1-582']);
-const skill = (id, full, short) => (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), no: { full, short } } });
+// every page of the batch is a 1. trinn page, also where the type carries another grade's number
+const skill = (id, full, short) => (spec) => ({ skillSentence: { ...(spec.skillSentence || {}), no: { full, short } }, ageRangeByLocale: { ...(spec.ageRangeByLocale || {}), no: '6-8' } });
 const entry = (id, build) => [id, { build, ...(REPLACES.has(id) ? { replaces: true } : {}), verify: X.verifyAll, levelSetWords: X.levelSetWords, chain: skill(id, ...SKILL[id]) }];
 module.exports = {
   // the type prints its Norwegian page itself; only the Norwegian description was missing

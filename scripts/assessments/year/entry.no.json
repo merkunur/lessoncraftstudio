@@ -1,5 +1,14 @@
 {
  "$comment": "The lessons the Norwegian entry checks ask (what a child brings from the year before): points.<subject> = lesson keys \"K:position-words\" or \"K:position-words#lesson-id\"; byGrade.<grade>.<subject> overrides them for one grade. The drafter stops at a subject without a list.",
- "points": {},
+ "points": {
+  "math": [
+   "K:position-words",
+   "K:count-how-many",
+   "K:subitize",
+   "K:compare-size-extremes",
+   "K:compare-groups",
+   "K:shape-naming"
+  ]
+ },
  "byGrade": {}
 }

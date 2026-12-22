@@ -8,7 +8,7 @@
  */
 'use strict';
 module.exports = {
-  NOKKEL: { s: 'sol', o: 'ost', l: 'lampe', i: 'is', e: 'esel', r: 'rev', m: 'mus', a: 'ape', t: 'telt', n: 'nese', 'å': 'båt', v: 'vott', b: 'bil', u: 'ulv', f: 'fisk', k: 'kake', d: 'dør', g: 'gris', 'ø': 'øre', h: 'hus', j: 'jente', p: 'pære', y: 'fly', 'æ': 'pære', ei: 'stein', 'øy': 'øye', au: 'sau', ng: 'ring', nk: 'benk' },
+  NOKKEL: { s: 'sol', o: 'ost', l: 'lampe', i: 'is', e: 'esel', r: 'rev', m: 'mus', a: 'ape', t: 'telt', n: 'nese', 'å': 'båt', v: 'vott', b: 'bil', u: 'ulv', f: 'fisk', k: 'kake', d: 'dør', g: 'gris', 'ø': 'øre', h: 'hus', j: 'jente', p: 'pære', y: 'fly', 'æ': 'pære', ei: 'geit', 'øy': 'øye', au: 'sau', ng: 'ring', nk: 'benk' },
   NAVN: { c: 'se', q: 'ku', w: 'dobbelt-ve', x: 'eks', z: 'sett' },
   U_O: ['bukse', 'tunge', 'dukke', 'ung', 'unge', 'dunk', 'mugge'],
   LIKT: [['hest', 'esel'], ['høne', 'hane'], ['katt', 'tiger'], ['due', 'måke'], ['lue', 'hatt'], ['tre', 'skog'], ['sau', 'lam'], ['brev', 'papir'], ['kopp', 'glass'], ['sekk', 'ryggsekk'], ['hus', 'hytte'], ['penn', 'blyant'], ['vott', 'hanske'], ['rose', 'blomst'], ['gutt', 'jente'], ['rein', 'elg'], ['sol', 'måne'], ['mygg', 'bie'], ['tog', 'bil'], ['bil', 'buss'], ['ku', 'kalv'], ['fugl', 'due'], ['pære', 'eple']],
@@ -20,19 +20,19 @@ module.exports = {
     6: [['Ada har en drage.', 'drage'], ['Adam ser en gris.', 'gris'], ['Hun har en gulrot.', 'gulrot'], ['Det er en dør.', 'dør'], ['Han ser en løve.', 'løve'], ['Ida har en gave.', 'gave'], ['Frida ser en tiger.', 'tiger'], ['Vi ser en ugle.', 'ugle'], ['Han tar en løk.', 'løk'], ['Hun ser en delfin.', 'delfin']],
     7: [['Jonas har en hest.', 'hest'], ['Han er i et hus.', 'hus'], ['Pia vil ha et eple.', 'eple'], ['Hun kan se en hane.', 'hane'], ['Det er en bjørn.', 'bjørn'], ['Filip har en hamster.', 'hamster'], ['Høna er i hagen.', 'høne'], ['Pia har en lampe.', 'lampe'], ['Far tar en potet.', 'potet'], ['Min pute er fin.', 'pute'], ['Hun har en spade.', 'spade']],
     8: [['De ser et fly.', 'fly'], ['Her er en pære.', 'pære'], ['Hvor er min blyant?', 'blyant'], ['Der er en gryte.', 'gryte'], ['Ylva vil ha en pære.', 'pære'], ['Lydia har en blyant.', 'blyant'], ['De har en lykt.', 'lykt'], ['Vi ser et fly.', 'fly'], ['Der er en fjær.', 'fjær'], ['Ylva tar et blåbær.', 'blåbær']],
-    10: [['Sauen spiser gress.', 'sau'], ['Leo fant en stein.', 'stein'], ['Mauren er liten.', 'maur'], ['Eirik har et tau.', 'tau'], ['Haien svømmer fort.', 'hai'], ['Heidi ser et reir.', 'reir'], ['Du har et øye her.', 'øye'], ['Reinen er ute i snøen.', 'rein'], ['Laila har en fløyte.', 'fløyte'], ['Vi ror til ei øy.', 'øy']],
-    11: [['Ella har en ballong.', 'ballong'], ['Vi sitter på en benk.', 'benk'], ['Slangen er lang.', 'slange'], ['Ringen er blank.', 'ring'], ['Jeg ligger i ei seng.', 'seng'], ['Vi finner en kongle.', 'kongle'], ['Her er en finger.', 'finger'], ['En pingvin kan svømme.', 'pingvin'], ['Emma fikk en ring.', 'ring'], ['Det er en slange!', 'slange']],
+    10: [['Sauen spiser gress.', 'sau'], ['Jeg ser et bein.', 'bein'], ['Mauren er liten.', 'maur'], ['Eirik har et tau.', 'tau'], ['Haien svømmer fort.', 'hai'], ['Heidi ser et reir.', 'reir'], ['Her er et øye.', 'øye'], ['Reinen er ute i snøen.', 'rein'], ['Laila har en fløyte.', 'fløyte'], ['Vi ror til en øy.', 'øy']],
+    11: [['Ella har en ballong.', 'ballong'], ['Vi sitter på en benk.', 'benk'], ['Slangen er lang.', 'slange'], ['Ringen er blank.', 'ring'], ['Jeg ligger i en seng.', 'seng'], ['Vi finner en kongle.', 'kongle'], ['Her er en finger.', 'finger'], ['En pingvin kan svømme.', 'pingvin'], ['Emma fikk en ring.', 'ring'], ['Det er en slange!', 'slange']],
   },
   VIT: {
     1: ['Hold lyden: sss, lll. Si lyden, ikke navnet på bokstaven.', 'O-lyden er den i sol og ost.', 'Mange sier sol med tykk l. Det er riktig, og lyden skrives med l.'],
-    2: ['E-lyden er den i esel. I er og her høres e ut som æ; derfor er er et hjerteord.'],
+    2: ['E-lyden er den i esel. I er og her høres e ut som æ; derfor er er et hjerteord.', 'Rulle-r og skarre-r er like riktige.'],
     3: ['T og n lages på samme sted i munnen: t er kort, n kan holdes.'],
     4: ['Å-lyden er den i båt. Ord som tog og sove har å-lyd, men skrives med o; de er ikke med her.'],
     5: ['U-lyden er den i mus. K sier k her; ord som kino kommer på 2. trinn.'],
     6: ['D og g høres i alle ordene på arket. Ord med stum d, som hund og rød, kommer på 2. trinn.'],
-    7: ['H og p er bare luft: hold hånda foran munnen. J finnes i ord som skrives med j; hj og gj kommer på 2. trinn.'],
+    7: ['H er bare luft. P er et lite smell med leppene, uten stemme. Hold hånda foran munnen og kjenn. J finnes i ord som skrives med j; hj og gj kommer på 2. trinn.'],
     8: ['Y og i ligner: ved y er leppene runde. Æ er en egen bokstav, og vi hører den i pære.'],
-    10: ['Ei, øy og au er to vokaler som glir sammen til én lyd. Skriv dem i samme rute.', 'I dialekter kan ordene høres annerledes ut, for eksempel stein og sten. Si ordet slik det skrives når dere arbeider med arket.'],
+    10: ['Ei, øy og au er to vokaler som glir sammen til én lyd. Skriv dem i samme rute.', 'I dialekter kan ordene høres annerledes ut, for eksempel bein og ben. Si ordet slik det skrives når dere arbeider med arket.'],
     11: ['Ng er én lyd, den siste i ring. Nk er samme lyd med k etter.', 'Skriv ng i samme rute, og nk i samme rute.'],
   },
 };

@@ -177,8 +177,8 @@
    "point": "2:habitats-adaptations",
    "id": "anpassad-till-sin-plats-fotter",
    "types": [
-    "G2-380",
-    "G2-381"
+    "G2-036",
+    "G2-380"
    ],
    "title": "Anpassad till sin plats: fötter, päls och näbb",
    "line": "NO.1-3.1.1",
@@ -232,7 +232,7 @@
    "types": [
     "G1-631"
    ],
-   "title": "Spegeln studsar ljuset",
+   "title": "Ljuset studsar i spegeln",
    "line": "NO.1-3.2.2 NO.1-3.5.1",
    "why": "NO.1-3.2.2: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika sinnen."
   },
@@ -1548,14 +1548,14 @@
    "line": "NO.1-3.2.2",
    "rel": "teaches",
    "main": true,
-   "why": "«Spegeln studsar ljuset»: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika …"
+   "why": "«Ljuset studsar i spegeln»: Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika …"
   },
   {
    "point": "1:mirrors-bounce-light",
    "line": "NO.1-3.5.1",
    "rel": "teaches",
    "main": false,
-   "why": "«Spegeln studsar ljuset»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
+   "why": "«Ljuset studsar i spegeln»: Enkla fältstudier, observationer och experiment. Utförande och dokumentation av undersökningarna med ord, …"
   },
   {
    "point": "1:cup-telephone",

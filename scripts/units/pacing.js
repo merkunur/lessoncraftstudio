@@ -92,10 +92,21 @@ const sessionsAWeek = (grade, ctx) => {
   if (ctx && SUBJECT_SESSIONS[ctx.subject]) return SUBJECT_SESSIONS[ctx.subject];
   return ctx && ctx.loc === 'sv' && ctx.subject === 'math' && String(grade) === 'K' ? 3 : 5;
 };
-const unitWeeks = (grade, lessons, ctx) => Math.max(1, Math.round(unitDays(grade, lessons, ctx) / sessionsAWeek(grade, ctx)));
+// A CALENDAR (2026-12-22, French CP français, asked by its native reviewer): the units of a period run side by side (the
+// sounds every day, and beside them handwriting, grammar, comprehension or writing), so the weeks of a unit are not its
+// sessions divided by a full timetable. Each unit names its first and its last school week: about five weeks for 15
+// letter-sounds, 15 of them before the autumn holidays (week 7). School weeks are counted, never dates: the holidays of
+// the three zones differ. 275 sessions in 36 weeks, at most eleven a week. A plan with a calendar shows overlapping weeks.
+const CALENDAR = {
+  'fr1-lit-bienvenue-au-cp': [1, 2], 'fr1-lit-premiers-sons': [3, 7], 'fr1-lit-sons-n-p-t-d-b-on-an': [8, 12], 'fr1-lit-cursive-et-copie': [10, 13],
+  'fr1-lit-sons-c-g-e-oi-eu-z': [13, 17], 'fr1-lit-sons-in-au-en-ai-c-g-doux': [18, 22], 'fr1-lit-nom-determinant-accords': [18, 22], 'fr1-lit-sons-er-gn-ill-ail-ien': [23, 27],
+  'fr1-lit-comprendre-des-histoires': [23, 27], 'fr1-lit-vocabulaire': [28, 31], 'fr1-lit-lire-des-phrases': [28, 32], 'fr1-lit-verbe-et-phrase': [32, 34],
+  'fr1-lit-ecrire-ses-textes': [33, 36], 'fr1-lit-livres-poesie-parole': [35, 36],
+};
+const unitWeeks = (grade, lessons, ctx) => ctx && ctx.id && CALENDAR[ctx.id] ? CALENDAR[ctx.id][1] - CALENDAR[ctx.id][0] + 1 : Math.max(1, Math.round(unitDays(grade, lessons, ctx) / sessionsAWeek(grade, ctx)));
 // A PRESCHOOL THEME unit (Stage D-4, 2026-11-25; plan decision 5) is a theme WEEK, or two: its four lessons (literacy,
 // math, science and our world, fine motor and art) are daily blocks that run every day of the week, and the unit has
 // no end days (a preschool theme has no unit check; the teacher keeps the observation checklist during the week).
 const THEME_SUBJECT = 'theme';
 const themeDays = (weeks) => 5 * weeks;
-module.exports = { UNIT_END_DAYS, lessonDays, unitDays, unitWeeks, sessionsAWeek, THEME_SUBJECT, themeDays };
+module.exports = { CALENDAR, UNIT_END_DAYS, lessonDays, unitDays, unitWeeks, sessionsAWeek, THEME_SUBJECT, themeDays };

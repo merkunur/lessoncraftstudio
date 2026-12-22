@@ -9296,5 +9296,251 @@
   "why": "RULINGS-10b C (pt x, s/z foils): «guaxinim» + «ameixa» (x heard in the middle) and the s-initial foils «sacola» + «serrote» (read in the letter role) — measured, builds OFF; the two x words are read in the letter role first (rsheet-12b)",
   "slug": "letra-da-semana-k325-19-x",
   "loc": "pt"
+ },
+ "K-324|sv|insects and bugs|3||249|": {
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv",
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104,
+   "pic2": 84,
+   "cap": 20,
+   "lineCap": 16
+  }
+ },
+ "K-347|sv|insects and bugs|3||1|": {
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv",
+  "grid": {
+   "cards": 8,
+   "rows": 4,
+   "pic": 120
+  }
+ },
+ "G1-244|sv|miscellaneous|2||63|": {
+  "poolAdd": {
+   "miscellaneous": [
+    "around the house/key",
+    "camping/tent"
+   ]
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv"
+ },
+ "G1-301|sv|post office|2||5|": {
+  "poolAdd": {
+   "post office": [
+    "classroom/pen",
+    "vehicles/bicycle",
+    "classroom/book"
+   ]
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv"
+ },
+ "K-320|sv|post office|2||85|": {
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page and the theme holds too few clear words: the same task with fewer items",
+  "loc": "sv",
+  "grid": {
+   "n": 5,
+   "tile": 100,
+   "pic": 84,
+   "gap": 12,
+   "kMax": 5,
+   "distinct": false,
+   "maxRepeat": 2,
+   "mustInclude": [
+    1,
+    5
+   ],
+   "anyOf": null,
+   "pillH": 48
+  }
+ },
+ "K-320|sv|post office|3||135|": {
+  "grid": {
+   "n": 5,
+   "kMax": 5,
+   "mustInclude": [
+    1,
+    5
+   ],
+   "tile": 100,
+   "pic": 84,
+   "gap": 8,
+   "chips": 1
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page and the theme holds too few clear words: the same task with fewer items",
+  "loc": "sv"
+ },
+ "K-315|sv|post office|3||250|": {
+  "poolAdd": {
+   "post office": [
+    "vehicles/motorcycle",
+    "classroom/backpack",
+    "around the house/window"
+   ]
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv"
+ },
+ "G1-244|sv|activities|3||83|": {
+  "poolAdd": {
+   "activities": [
+    "music/drum",
+    "music/flute",
+    "toys/dice"
+   ]
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv"
+ },
+ "G1-303|sv|activities|3||5|": {
+  "poolAdd": {
+   "activities": [
+    "music/drum",
+    "music/flute",
+    "toys/dice"
+   ]
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv"
+ },
+ "G1-260|sv|music|3||3|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page and the theme holds too few clear words: the same task with fewer items",
+  "loc": "sv"
+ },
+ "G1-326|sv|music|1||4|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "minPool": 4
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page and the theme holds too few clear words: the same task with fewer items",
+  "loc": "sv"
+ },
+ "G1-328|sv|Things That Fly|3||3|": {
+  "poolAdd": {
+   "Things That Fly": [
+    "camping/firefly",
+    "birds 2/peacock",
+    "birds 2/robin"
+   ]
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv"
+ },
+ "G2-278|sv|animals|3||207|": {
+  "drop": [
+   "animals/antelope"
+  ],
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv"
+ },
+ "G2-278|sv|reptiles and Amphibians|3||267|": {
+  "grid": {
+   "nouns": 3,
+   "repeats": 3
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page and the theme holds too few clear words: the same task with fewer items",
+  "loc": "sv"
+ },
+ "K-306|sv|valentine bw|2||2|": {
+  "poolAdd": {
+   "valentine bw": [
+    "valentine bw 2/letter",
+    "valentine bw 2/tulip",
+    "valentine bw 2/handbag"
+   ]
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv"
+ },
+ "K-288|sv|valentine bw|1||2|": {
+  "poolAdd": {
+   "valentine bw": [
+    "valentine bw 2/letter",
+    "valentine bw 2/tulip",
+    "valentine bw 2/handbag"
+   ]
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv"
+ },
+ "G1-313|sv|camping|1||3|": {
+  "poolAdd": {
+   "camping": [
+    "spring/bird"
+   ]
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv",
+  "drop": [
+   "camping/canoe"
+  ]
+ },
+ "G1-312|sv|birds 2|1||5|": {
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv",
+  "drop": [
+   "birds 2/goose"
+  ],
+  "grid": {
+   "cards": 5,
+   "rows": 5,
+   "poolFloor": 5
+  }
+ },
+ "G1-312|sv|ocean life|3||2|": {
+  "poolAdd": {
+   "ocean life": [
+    "winter/penguin",
+    "winter/walrus",
+    "beach/seagull",
+    "vehicles/canoe",
+    "toys/kite"
+   ]
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv"
+ },
+ "G1-314|sv|christmas|3||2|": {
+  "poolAdd": {
+   "christmas": [
+    "winter/mittens",
+    "winter/hat",
+    "winter/icicle",
+    "winter/penguin",
+    "winter/snowflake",
+    "winter/owl",
+    "winter/boots"
+   ]
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv"
+ },
+ "G1-314|sv|winter|2||2|": {
+  "poolAdd": {
+   "winter": [
+    "christmas/star",
+    "christmas/present",
+    "christmas/bell",
+    "christmas/candle",
+    "christmas/tree",
+    "christmas/gingerbread"
+   ]
+  },
+  "why": "2026-12-22 (Swedish defect batch): a picture with a word fault left the page or the theme holds too few clear words; read nouns of a neighbour theme join its pool",
+  "loc": "sv"
+ },
+ "K-069|sv|camping|3||3|": {
+  "reseed": 1,
+  "why": "2026-12-22 (Swedish defect batch): with the new forest drawing the cut-off part of row 4 is 17 px high, under the page check's floor; the page is drawn from another seed of its own",
+  "loc": "sv"
  }
 }

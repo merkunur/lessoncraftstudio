@@ -411,7 +411,7 @@ Groep 3 to 5 together: 303 (asked: at least 226). Each band fills 40 school week
 | # | point | pages | kind | title | line | SLO |
 |---|---|---|---|---|---|---|
 | 1 | 2:v-f-z-s-at-the-start | nl-literacy-23 | NEEDS | Vuur of fiets, zon of sok: v, f, z en s vooraan | K6.B | T3 |
-| 2 | 2:three-consonants | nl-literacy-24 | NEEDS | Drie medeklinkers bij elkaar: strik en herfst | K6.B | T3 |
+| 2 | 2:three-consonants | nl-literacy-24 | NEEDS | Drie medeklinkers bij elkaar: strik en worst | K6.B | T3 |
 | 3 | 2:write-aai-eeuw-words | nl-literacy-25 | NEEDS | Schrijf goed: haai, kooi, groei, leeuw, nieuw | K6.B | T3 |
 | 4 | 2:cht-words | nl-literacy-26 | NEEDS | Lucht, nacht en zacht: woorden met cht | K6.B | T3 |
 | 5 | 2:long-vowel-at-the-end | nl-literacy-27 | NEEDS | Oma, auto, nu en zee: lange klank achteraan | K6.B | T3 |
@@ -444,8 +444,8 @@ Groep 3 to 5 together: 303 (asked: at least 226). Each band fills 40 school week
 |---|---|---|---|---|---|---|
 | 1 | 2:end-of-the-sound-group | nl-literacy-28 | NEEDS | Klankgroepen: wat hoor je aan het eind? | K6.A | T3 T2 |
 | 2 | 2:open-syllable-one-vowel | nl-literacy-29 | NEEDS | Ramen, bomen en muren: één klinker is genoeg | K6.B | T3 |
-| 3 | 2:double-consonant-after-short-vowel | nl-literacy-30 | NEEDS | Bommen, katten en bussen: een dubbele medeklinker | K6.B | T3 |
-| 4 | 2:open-or-closed | nl-literacy-31 | NEEDS | Bomen of bommen? Kies en leg uit | K6.B | T3 T1 |
+| 3 | 2:double-consonant-after-short-vowel | nl-literacy-30 | NEEDS | Katten, sokken en bussen: een dubbele medeklinker | K6.B | T3 |
+| 4 | 2:open-or-closed | nl-literacy-31 | NEEDS | Manen of mannen? Kies en leg uit | K6.B | T3 T1 |
 | 5 | 2:plural-nouns | G2-349 | existing | Zinnen met meer dan één | K6.B | T3 T2 |
 | 6 | 2:dictation-sound-groups | nl-literacy-32 | NEEDS | Zinnendictee: denk aan de klankgroep | K6.B | T3 T5 |
 
@@ -489,7 +489,7 @@ Groep 3 to 5 together: 303 (asked: at least 226). Each band fills 40 school week
 | 2 | 2:spelling-rules | G2-315, G2-326 | existing | Spellingregel van de week: d of t, ei of ij | K6.B | T3 |
 | 3 | 2:spelling-rules | G2-324, G2-325 | existing | De spellingdetective: welke is het? | K6.B | T3 |
 | 4 | 2:au-or-ou | nl-literacy-33 | NEEDS | Weetwoorden met au en ou | K6.B | T3 |
-| 5 | 2:practise-learning-words | G2-920 | sibling (de) | Weetwoorden oefenen: overschrijven en maatjesdictee | K6.B | T3 |
+| 5 | 2:practise-learning-words | G2-920 | sibling (de) | Weetwoorden oefenen en maatjesdictee | K6.B | T3 |
 | 6 | 2:spelling-talk | G2-650 | sibling (de) | Hoe schrijf je dat? Vertel hoe je denkt | K6.B | T1 T3 |
 
 #### 10. nl2-taal-dieren-en-informatie · «Dieren onderzoeken: informatieve teksten» · 8 lessen, 3 weken (mrt)
@@ -524,7 +524,7 @@ Groep 3 to 5 together: 303 (asked: at least 226). Each band fills 40 school week
 | 2 | 2:book-profile | G2-664 | sibling (de) | Mijn boek: titel, schrijver en hoofdpersoon | K8.A | L1 L3 |
 | 3 | 2:reading-journal | G2-665 | sibling (de) | Mijn leeslogboek | K8.A | L1 |
 | 4 | 2:fairy-tale-features | G2-666 | sibling (de) | Er was eens …: zo herken je een sprookje | K9.B | L3 |
-| 5 | 2:two-versions-of-a-tale | G2-889 | sibling (de) | Twee keer Roodkapje: vergelijk | K2.B | L3 |
+| 5 | 2:two-versions-of-a-tale | G2-889 | sibling (de) | Twee keer Roodkapje: vergelijk de verhalen | K2.B | L3 |
 | 6 | 1:opinion-and-reason | G2-668 | sibling (de) | Wat vind jij van het verhaal? | K8.B | L3 L1 |
 | 7 | 2:describe-a-character | G2-412 | sibling (de) | Hoe ziet de hoofdpersoon eruit en hoe is hij? | K9.A | L3 |
 
@@ -556,7 +556,7 @@ Groep 3 to 5 together: 303 (asked: at least 226). Each band fills 40 school week
 |---|---|---|---|---|---|---|
 | 1 | 2:describe-a-picture | G2-299, G2-300 | existing | Schrijven bij een plaatje | K3.A | S1 |
 | 2 | 2:retell-with-starters | G2-378 | existing | Vertel het verhaal na met startwoorden | K3.A | S1 S2 |
-| 3 | 2:true-story-plan-draft | G2-669 | sibling (de) | Iets wat ik heb meegemaakt: plannen en schrijven | K3.B | S1 S2 |
+| 3 | 2:true-story-plan-draft | G2-669 | sibling (de) | Iets meegemaakt: maak een plan en schrijf | K3.B | S1 S2 |
 | 4 | 2:story-beginning-ending | G2-888 | sibling (de) | Een goed begin en een goed slot | K9.A | S1 L3 |
 | 5 | 2:revise-edit-story | G2-670 | sibling (de) | Lees je tekst hardop en maak hem beter | K5.A | S2 |
 | 6 | 2:write-an-invitation | G2-672 | sibling (de) | Een uitnodiging schrijven | K3.A | S1 S3 |
@@ -863,15 +863,15 @@ Every other point of the English and German literacy years is kept: it stands in
 | Groep 3 | 1:read-picture-instructions | Lees het stappenplan | K2.A |
 | Groep 3 | 1:list-and-note | Een lijstje en een briefje | K3.A |
 | Groep 4 | 2:v-f-z-s-at-the-start | Vuur of fiets, zon of sok: v, f, z en s vooraan | K6.B |
-| Groep 4 | 2:three-consonants | Drie medeklinkers bij elkaar: strik en herfst | K6.B |
+| Groep 4 | 2:three-consonants | Drie medeklinkers bij elkaar: strik en worst | K6.B |
 | Groep 4 | 2:write-aai-eeuw-words | Schrijf goed: haai, kooi, groei, leeuw, nieuw | K6.B |
 | Groep 4 | 2:cht-words | Lucht, nacht en zacht: woorden met cht | K6.B |
 | Groep 4 | 2:long-vowel-at-the-end | Oma, auto, nu en zee: lange klank achteraan | K6.B |
 | Groep 4 | 2:pictures-in-the-head | Een film in je hoofd: teken wat je leest | K2.A |
 | Groep 4 | 2:end-of-the-sound-group | Klankgroepen: wat hoor je aan het eind? | K6.A |
 | Groep 4 | 2:open-syllable-one-vowel | Ramen, bomen en muren: één klinker is genoeg | K6.B |
-| Groep 4 | 2:double-consonant-after-short-vowel | Bommen, katten en bussen: een dubbele medeklinker | K6.B |
-| Groep 4 | 2:open-or-closed | Bomen of bommen? Kies en leg uit | K6.B |
+| Groep 4 | 2:double-consonant-after-short-vowel | Katten, sokken en bussen: een dubbele medeklinker | K6.B |
+| Groep 4 | 2:open-or-closed | Manen of mannen? Kies en leg uit | K6.B |
 | Groep 4 | 2:dictation-sound-groups | Zinnendictee: denk aan de klankgroep | K6.B |
 | Groep 4 | 2:au-or-ou | Weetwoorden met au en ou | K6.B |
 | Groep 4 | 2:write-an-instruction | Schrijf een stappenplan | K3.A |
@@ -1067,14 +1067,14 @@ Each NEEDS point is new in `points.json` (the skill sentence is given). Each pag
 | id | point | title | what the child does | easy | core | hard | line | skill (en, for points.json) |
 |---|---|---|---|---|---|---|---|---|
 | nl-literacy-23 | 2:v-f-z-s-at-the-start | Vuur of fiets, zon of sok: v, f, z en s vooraan | v of f, z of s: in veel streken klinkt het bijna gelijk. Het kind voelt aan de keel, sorteert en onthoudt het woordbeeld. | 8 plaatjes, letter kiezen: vis, vuur, fiets, fee; zon, zak, sok, soep | 12 woorden afmaken: vuur, vogel, voet, fiets, fles, feest; zon, zeep, zand, sok, soep, suiker | 12 woorden in zinnen, ook vlag, fluit, zwaan, slak, vrij, fris | K6.B | Choose v or f, z or s at the start of a word |
-| nl-literacy-24 | 2:three-consonants | Drie medeklinkers bij elkaar: strik en herfst | Hak het woord en zet voor elke medeklinker een blokje: niets vergeten. | 6 woorden met 3 vakjes vooraan: strik, straat, spruit, sprong, struik, splinter, schroef | 10 woorden, vooraan en achteraan: strik, straat, struik, spruit, sprong – herfst, worst, borst, kunst, eerst | 10 woorden op dictee of bij een plaatje, ook markt, tekst, ernst; 2 zinnen | K6.B | Write words with three consonants together: strik, spruit, herfst, kunst |
+| nl-literacy-24 | 2:three-consonants | Drie medeklinkers bij elkaar: strik en worst | Hak het woord en zet voor elke medeklinker een blokje: niets vergeten. | 6 woorden met 3 vakjes vooraan: strik, straat, spruit, sprong, struik, splinter, schroef | 10 woorden, vooraan en achteraan: strik, straat, struik, spruit, sprong – worst, borst, kunst, eerst | 10 woorden op dictee of bij een plaatje, ook markt, tekst; 2 zinnen; soms zijn het er vier: herfst, ernst | K6.B | Write words with three consonants together: strik, spruit, worst, kunst |
 | nl-literacy-25 | 2:write-aai-eeuw-words | Schrijf goed: haai, kooi, groei, leeuw, nieuw | Het kind sorteert op het laatste groepje, dekt af, schrijft en kijkt na. | 6 woorden met keuze uit 2 groepjes: haai, kooi, groei, leeuw, nieuw, duw | 12 woorden: 2 per groepje; plaatje of zin | 12 woorden in zinnen, ook langere: draaien, strooien, stoeien, sneeuwen, nieuwe, duwen | K6.B | Write words with aai, ooi, oei, eeuw, ieuw and uw without help |
 | nl-literacy-26 | 2:cht-words | Lucht, nacht en zacht: woorden met cht | Hoor je na een korte klank „gt”? Dan schrijf je cht. Uitzonderingen: hij ligt, hij legt, hij zegt (van liggen, leggen, zeggen). | 6 woorden met cht: lucht, nacht, licht, acht, bocht, zacht | 10 woorden sorteren en schrijven: lucht, vlecht, echt, gezicht, kracht … en ligt, legt, zegt | zinnen: „De kat ligt in het zonlicht.” Kiezen en uitleggen waarom; ook hij lacht, hij wacht | K6.B | Write cht after a short vowel (lucht, nacht) and remember the words with gt (ligt, legt, zegt) |
 | nl-literacy-27 | 2:long-vowel-at-the-end | Oma, auto, nu en zee: lange klank achteraan | Aan het eind schrijf je a, o en u met één letter; alleen ee blijft ee: anders lees je „ze”. | 6 woorden: oma, opa, auto, zo, nu, zee | 10 woorden: oma, sla, auto, foto, stro, nu, paraplu, zee, thee, twee | 10 woorden in zinnen, ook na, ja, radio, menu, idee | K6.B | Write a long vowel at the end of a word: one letter in oma, auto, nu, but ee in zee |
 | nl-literacy-28 | 2:end-of-the-sound-group | Klankgroepen: wat hoor je aan het eind? | Klankgroepen (op het gehoor): bo-men, bo-mmen, win-ter. Wat hoor je aan het eind van de eerste klankgroep? Kleur: lang, kort of medeklinker. | 6 plaatjes, 2 keuzes: lange of korte klank (ramen, bomen, muren – katten, sokken, bussen) | 9 plaatjes, 3 keuzes: ook winter, tante, wortel | 12 woorden zonder plaatje; ook tweetekenklank: deuren, boeken, tuinen (blijft gewoon staan) | K6.A | Clap the sound groups of a word and hear what the first group ends in: a long vowel, a short vowel or a consonant |
 | nl-literacy-29 | 2:open-syllable-one-vowel | Ramen, bomen en muren: één klinker is genoeg | Hoor je aan het eind van de klankgroep een lange klank (aa, oo, uu, ee), dan schrijf je één letter. | 6 paren met plaatje, meervoud afmaken: raam – r_men, boom – b_men, muur – m_ren (één of twee letters?) | 10 paren zelf schrijven: raam, boom, muur, schaap, been, boot, haan, poot, vuur, teen | ook werkwoorden en gewone woorden: lopen, maken, slapen, water, zomer, tafel; de fout zoeken in 3 zinnen | K6.B | Write one vowel in an open syllable: raam – ramen, boom – bomen, muur – muren |
-| nl-literacy-30 | 2:double-consonant-after-short-vowel | Bommen, katten en bussen: een dubbele medeklinker | Hoor je aan het eind van de klankgroep een korte klank, dan schrijf je de medeklinker dubbel. | 6 paren met plaatje, afmaken: kat – ka__en, sok – so__en, bus – bu__en | 10 paren zelf schrijven: kat, sok, bus, pen, vis, kip, bal, bom, pop, bril | ook bakker, appel, emmer, zitten, rennen, pakken; zinnen | K6.B | Write two consonants after a short vowel: bom – bommen, kat – katten |
-| nl-literacy-31 | 2:open-or-closed | Bomen of bommen? Kies en leg uit | Eén letter verschil: lees, kies het plaatje en schrijf het goede woord. Vertel de regel aan een maatje. | 4 paren met plaatjes: bomen – bommen, boten – botten, manen – mannen, taken – takken | 8 zinnen met keuze uit twee: „De (bomen/bommen) in het bos zijn hoog.”; ook spelen – spellen, maten – matten | tekst met 6 fouten zoeken en verbeteren; regel in eigen woorden opschrijven | K6.B | Tell bomen from bommen, ramen from rammen: choose the spelling, read it and explain |
+| nl-literacy-30 | 2:double-consonant-after-short-vowel | Katten, sokken en bussen: een dubbele medeklinker | Hoor je aan het eind van de klankgroep een korte klank, dan schrijf je de medeklinker dubbel. | 6 paren met plaatje, afmaken: kat – ka__en, sok – so__en, bus – bu__en | 10 paren zelf schrijven: kat, sok, bus, pen, vis, kip, bal, kam, pop, bril | ook bakker, appel, emmer, zitten, rennen, pakken; zinnen | K6.B | Write two consonants after a short vowel: kat – katten, sok – sokken |
+| nl-literacy-31 | 2:open-or-closed | Manen of mannen? Kies en leg uit | Eén letter verschil: lees, kies het plaatje en schrijf het goede woord. Vertel de regel aan een maatje. | 4 paren met plaatjes: ramen – rammen, boten – botten, manen – mannen, taken – takken | 8 zinnen met keuze uit twee: „De (bomen/bommen) in het bos zijn hoog.”; ook spelen – spellen, maten – matten | tekst met 6 fouten zoeken en verbeteren; regel in eigen woorden opschrijven | K6.B | Tell manen from mannen, ramen from rammen: choose the spelling, read it and explain |
 | nl-literacy-32 | 2:dictation-sound-groups | Zinnendictee: denk aan de klankgroep | Zinnendictee over de klankgroepen: luisteren, zin nazeggen, schrijven, nakijken met een kleur. | 4 zinnen met open plekken (één woord per zin) | 5 hele zinnen: „De apen eten bananen.” „De katten zitten op de matten.” | 6 zinnen en een zelfbedachte dicteezin voor een maatje | K6.B | Write sentences from dictation with open and closed syllables and check them |
 | nl-literacy-33 | 2:au-or-ou | Weetwoorden met au en ou | Au en ou klinken gelijk: weetwoorden. Het kind maakt twee woordmuren, tekent een geheugenplaat en oefent met afdekken. | 8 woorden met plaatje: saus, pauw, blauw, auto – hout, goud, vrouw, touw | 14 woorden sorteren en 8 schrijven; ook gauw, miauw, au – koud, oud, zout, mouw, trouw | een woordzinverhaaltje schrijven waarin 6 au- of ou-woorden passen; daarna maatjesdictee | K6.B | Learn by heart which words have au or auw and which have ou or ouw |
 | nl-literacy-34 | 2:prefixes-ge-be-ver-ont | Begin, geluk, verhaal: woorden met be, ge, ver en ont | Je hoort „bu” en „gu”, je schrijft be en ge. Het kind zet het voorstukje vast en schrijft het woord. | 6 woorden, voorstukje kiezen uit 2: begin, bezoek, bedankt; geluk, gezin, gebak | 10 woorden met be, ge, ver: begin, bezoek, bedankt, geluk, gezicht, gebouw, verhaal, verkeer, verdriet, vergeet | 12 woorden, ook te en ont: tevreden, tegelijk, ontbijt, ontdek; zinnen | K6.B | Write words that begin with be-, ge-, ver-, te- or ont-: one hears uh and writes e |
@@ -1246,7 +1246,7 @@ Everything a child reads, hears or sees is written new in Dutch: the title given
 | G2-640 | de | Joined Handwriting: the Small Letters | Alle kleine schrijfletters | Nederlandse schrijfletters (licht schuin, k, r, p, z en f naar de vorm van Nederlandse scholen; dezelfde letters als G2-377), ook de verbonden ij |
 | G2-929 | de | Trying Pens and Checking My Handwriting | Potlood, balpen of vulpen? Leesbaar schrijven | potlood, balpen, vulpen en stift; vier dingen bekijken: grootte, helling, ruimte, op de lijn |
 | G2-643 | de | Make the Word Longer: Hund or Hunt? | Maak het woord langer: hond of hont? | hond – honden, paard – paarden, bed – bedden, kast – kasten, plant – planten; web – webben als enige b; g/k bestaat in het Nederlands niet als verlengprobleem |
-| G2-920 | de | Practising Learning Words: Copying and Partner Dictation | Weetwoorden oefenen: overschrijven en maatjesdictee | weetwoorden ei/ij, au/ou, cht; sorteren op luisterwoord, regelwoord, weetwoord |
+| G2-920 | de | Practising Learning Words: Copying and Partner Dictation | Weetwoorden oefenen en maatjesdictee | weetwoorden ei/ij, au/ou, cht; sorteren op luisterwoord, regelwoord, weetwoord |
 | G2-650 | de | Spelling Talk: How Do You Write It? | Hoe schrijf je dat? Vertel hoe je denkt | strategieën van de Nederlandse school: luister en hak, klankgroep, langer maken, onthouden |
 | G2-660 | de | A Non-Fiction Text: Headings and Pictures Help | Kopjes en plaatjes helpen bij het lezen | nieuwe tekst over een Nederlands dier (de egel of de ooievaar) met tussenkopjes; feiten nagekeken |
 | G2-923 | de | Clearing Up Unclear Words: Sentence, Picture or Asking | Moeilijk woord? Zo kom je erachter | zin ervoor en erna, plaatje, woord in stukjes, vragen; samenstellingen zoals waterplas, broedtijd |
@@ -1259,13 +1259,13 @@ Everything a child reads, hears or sees is written new in Dutch: the title given
 | G2-664 | de | Books from the Class Library: Title, Author and Characters | Mijn boek: titel, schrijver en hoofdpersoon | titel, schrijver, tekenaar, hoofdpersoon; een echt boek uit de klas |
 | G2-665 | de | My Reading Diary | Mijn leeslogboek | datum, titel, bladzijden, duim; geen beloning per bladzijde |
 | G2-666 | de | Recognizing Fairy Tales: Once Upon a Time … | Er was eens …: zo herken je een sprookje | twee nieuwe korte vertellingen van bekende sprookjes; begin- en slotzin: „Er was eens”, „en ze leefden nog lang en gelukkig” |
-| G2-889 | de | Two Versions of a Fairy Tale | Twee keer Roodkapje: vergelijk | twee eigen Nederlandse vertellingen die op vier punten duidelijk verschillen; zonder enge afloop |
+| G2-889 | de | Two Versions of a Fairy Tale | Twee keer Roodkapje: vergelijk de verhalen | twee eigen Nederlandse vertellingen die op vier punten duidelijk verschillen; zonder enge afloop |
 | G2-668 | de | How Did You Like the Story? My Opinion | Wat vind jij van het verhaal? | „Ik vind het verhaal …, omdat …”; ook „Ik herken mezelf in …” (wat leer ik over mezelf en anderen) |
 | G2-412 | de | Describing a Character: Looks and Traits | Hoe ziet de hoofdpersoon eruit en hoe is hij? | nieuw kort verhaal; uiterlijk en karakter: nieuwsgierig, koppig, behulpzaam |
 | G2-891 | de | Words Ending in -el, -er and -en | Sleutel, moeder, molen: woorden op el, er en en | de doffe e: tafel, sleutel, lepel; moeder, kamer, zomer; molen, deken, wagen; de n hoor je vaak niet |
 | G2-714 | sv | The Reporter: Questions On and Between the Lines | Vragen op de regel en tussen de regels | nieuw verhaal; bij elke denkvraag is er maar één redelijk antwoord met een aanwijzing in de tekst |
 | G2-715 | sv | The Cowboy: Tell What Matters Most | Vertel het belangrijkste: wie, waar, wat, hoe loopt het af? | nieuw verhaal; samenvatten in drie zinnen |
-| G2-669 | de | Telling and Writing About an Experience | Iets wat ik heb meegemaakt: plannen en schrijven | schrijfplan met steekwoorden begin, midden, slot; onderwerpen: Koningsdag, logeren, de eerste keer zwemmen zonder bandjes |
+| G2-669 | de | Telling and Writing About an Experience | Iets meegemaakt: maak een plan en schrijf | schrijfplan met steekwoorden begin, midden, slot; onderwerpen: Koningsdag, logeren, de eerste keer zwemmen zonder bandjes |
 | G2-888 | de | How a Story Begins and Ends | Een goed begin en een goed slot | nieuw middenstuk; vier begin- en slotzinnen, waarvan er echt maar één past |
 | G2-670 | de | Reading My Text Aloud and Improving It | Lees je tekst hardop en maak hem beter | een kladtekst van een Nederlands kind; checklist: vergeten woord, steeds „en toen”, volgorde, slot |
 | G2-672 | de | Writing an Invitation | Een uitnodiging schrijven | kinderfeestje: wie, wat, waar, wanneer, hoe laat, van wie; Nederlandse datum en kloktijd (14.00 uur) |

@@ -291,7 +291,7 @@
    "subject": "literacy",
    "metaTitle": "Écriture cursive CP : lettres et copie | Séquence",
    "metaDescription": "Français CP : {L} leçons en {W} semaines pour écrire les minuscules cursives, laisser un espace entre les mots, copier un mot puis une phrase sans erreur.",
-   "weeks": 2,
+   "weeks": 4,
    "points": [
     {
      "point": "2:cursive-writing",
@@ -350,7 +350,7 @@
    "subject": "literacy",
    "metaTitle": "Lecture CP période 3 : c, qu, g, oi, eu | Séquence",
    "metaDescription": "Français CP : {L} leçons en {W} semaines pour lire et écrire c, qu, g, è, oi, eu, z, repérer les lettres muettes, suivre la ponctuation.",
-   "weeks": 3,
+   "weeks": 5,
    "points": [
     {
      "point": "1:letter-sound-intro",
@@ -458,7 +458,7 @@
    "subject": "literacy",
    "metaTitle": "Lecture CP période 3 : in, au, en, ai | Séquence",
    "metaDescription": "Français CP : {L} leçons en {W} semaines pour lire et écrire in, ain, au, eau, en, ai, ç et ge, placer les accents, attacher les lettres.",
-   "weeks": 3,
+   "weeks": 5,
    "points": [
     {
      "point": "1:letter-sound-intro",
@@ -590,7 +590,7 @@
    "subject": "literacy",
    "metaTitle": "Grammaire CP : genre et nombre du nom | Séquence",
    "metaDescription": "Français CP : {L} leçons en {W} semaines pour distinguer nom, verbe et adjectif, choisir un ou une, écrire le pluriel, accorder un groupe.",
-   "weeks": 2,
+   "weeks": 5,
    "points": [
     {
      "point": "1:word-classes",
@@ -674,7 +674,7 @@
    "subject": "literacy",
    "metaTitle": "Lecture CP période 4 : er, gn, ill, ail | Séquence",
    "metaDescription": "Français CP : {L} leçons en {W} semaines pour lire er, gn, ill, ail, ien, oin, ph et tion, lire plus vite et réussir une dictée de mots.",
-   "weeks": 3,
+   "weeks": 5,
    "points": [
     {
      "point": "1:letter-sound-intro",
@@ -809,7 +809,7 @@
    "subject": "literacy",
    "metaTitle": "Compréhension CP : comprendre une histoire | Séquence",
    "metaDescription": "Français CP : {L} leçons en {W} semaines pour suivre une histoire et ses personnages, savoir qui est « il », deviner, prouver sa réponse.",
-   "weeks": 2,
+   "weeks": 5,
    "points": [
     {
      "point": "1:story-sequencing",
@@ -893,7 +893,7 @@
    "subject": "literacy",
    "metaTitle": "Vocabulaire CP : familles et contraires | Séquence",
    "metaDescription": "Français CP : {L} leçons en {W} semaines pour trouver familles, contraires et synonymes, suivre l'ordre alphabétique, choisir tu ou vous.",
-   "weeks": 2,
+   "weeks": 4,
    "points": [
     {
      "point": "1:words-by-category",
@@ -985,7 +985,7 @@
    "subject": "literacy",
    "metaTitle": "Lecture CP : lire des phrases | Séquence",
    "metaDescription": "Français CP : {L} leçons en {W} semaines pour lire des consignes, dire vrai ou faux, trouver le mot qui manque, remettre les mots dans l'ordre.",
-   "weeks": 2,
+   "weeks": 5,
    "points": [
     {
      "point": "K:word-sentence-tracing",
@@ -1095,7 +1095,7 @@
    "subject": "literacy",
    "metaTitle": "Grammaire CP : être, avoir et la phrase | Séquence",
    "metaDescription": "Français CP : {L} leçons en {W} semaines pour trouver qui fait l'action, conjuguer être et avoir au présent, écrire une phrase avec ne… pas.",
-   "weeks": 2,
+   "weeks": 3,
    "points": [
     {
      "point": "1:who-does-the-action",
@@ -1151,7 +1151,7 @@
    "subject": "literacy",
    "metaTitle": "Production d'écrit CP : premiers textes | Séquence",
    "metaDescription": "Français CP : {L} leçons en {W} semaines pour écrire une phrase, une liste, un texte à la façon d'un auteur, une histoire en trois images.",
-   "weeks": 2,
+   "weeks": 4,
    "points": [
     {
      "point": "1:write-a-sentence",
@@ -1166,7 +1166,8 @@
     {
      "point": "1:write-about-myself",
      "types": [
-      "G1-740"
+      "G1-740",
+      "K-342"
      ],
      "id": "j-ecris-sur-moi",
      "title": "J'écris sur moi : je m'appelle, j'aime, je sais",
@@ -1176,8 +1177,7 @@
     {
      "point": "K:all-about-me-personal",
      "types": [
-      "K-345",
-      "K-342"
+      "K-345"
      ],
      "id": "je-sais-faire",
      "title": "Ce que je sais faire, ce que je veux apprendre",
@@ -1231,8 +1231,8 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "CP : poésie, livres et langage oral | Séquence",
-   "metaDescription": "Français CP : {L} leçons en {W} semaine pour réciter une poésie, présenter un objet, s'écouter, choisir un livre, tenir son carnet de lecteur.",
-   "weeks": 1,
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour réciter une poésie, présenter un objet, s'écouter, choisir un livre, tenir son carnet de lecteur.",
+   "weeks": 2,
    "points": [
     {
      "point": "1:recite-poem",

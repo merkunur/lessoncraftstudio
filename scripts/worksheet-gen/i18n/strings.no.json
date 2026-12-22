@@ -5110,9 +5110,9 @@
     "printTitle": "C, Q, W, X og Z: de sjeldne bokstavene"
   },
   "G1-702": {
-    "title": "Ei, øy og au: to vokaler som hører sammen",
+    "title": "Ei, øy og au: to vokaler sammen",
     "instruction": "Hør lyden, og finn ei, øy og au.",
-    "printTitle": "Ei, øy og au: to vokaler som hører sammen"
+    "printTitle": "Ei, øy og au: to vokaler sammen"
   },
   "G1-706": {
     "title": "Ng og nk: seng og benk",
@@ -5140,7 +5140,7 @@
   },
   "G1-731": {
     "title": "Håndskrift: begynn riktig og følg linja",
-    "instruction": "Begynn ved prikken, og skriv på linja.",
+    "instruction": "Se hvor bokstaven begynner, og skriv på linja.",
     "printTitle": "Håndskrift: begynn riktig og følg linja"
   },
   "K-732": {
@@ -5265,7 +5265,7 @@
   },
   "G1-708": {
     "title": "Skriv en setning til bildet",
-    "instruction": "Finn setningen som passer, og skriv den av."
+    "instruction": "Finn setningen som passer til bildet."
   },
   "G1-740": {
     "title": "Skriv om deg selv",
@@ -5327,13 +5327,13 @@
     "instruction": "Sett bildene i rekkefølge, og tegn boka di."
   },
   "G1-804": {
-    "title": "Vis boka: tegn, lek, syng eller bygg",
+    "title": "Vis boka på din egen måte",
     "instruction": "Velg en måte, og vis noe som skjer.",
-    "printTitle": "Vis boka: tegn, lek, syng eller bygg"
+    "printTitle": "Vis boka på din egen måte"
   },
   "G1-805": {
     "title": "Høyr på ei forteljing på nynorsk",
-    "instruction": "Høyr på forteljinga. Kva er med?"
+    "instruction": "Høyr på forteljinga. Kva er med i forteljinga?"
   },
   "G1-806": {
     "title": "Katt, ball og hytte: to like bokstaver",

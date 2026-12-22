@@ -24,7 +24,7 @@ const SKILL = {
   'G3-976': ["L’adulte lit la vie de Louis Braille ou la découverte de Lascaux ; l’enfant repère l’essentiel, met les événements dans l’ordre, relie les causes et raconte.", "Écouter un long texte et relier les informations."],
   'G3-974': ["La cigogne, la loutre, le bouquetin : l’enfant lit un documentaire, garde quelques mots-clés, les range sous un titre, puis refait des phrases à lui.", "Prendre des notes courtes et les classer."],
   'G3-684': ["La même histoire en récit, en vers et en scène : l’enfant observe les paragraphes, les vers, les répliques et les didascalies, puis transforme un texte.", "Reconnaître un récit, un poème et une pièce."],
-  'G3-685': ["Baudelaire, Verlaine, Hugo : l’enfant lit de vrais poèmes, colorie les rimes, entend les répétitions, trouve les comparaisons et en invente à son tour.", "Observer les rimes et les images d’un poème."],
+  'G3-685': ["Baudelaire, Verlaine, Gautier : l’enfant lit de vrais poèmes, relie les rimes, entend les répétitions, trouve les comparaisons et en invente à son tour.", "Observer les rimes et les images d’un poème."],
   'G3-689': ["Une petite scène d’après La Fontaine : l’enfant distingue les répliques et les didascalies, prépare son rôle, choisit le ton et joue devant la classe.", "Lire et jouer une scène de théâtre."],
   'G3-979': ["Une fée au château de Lusignan, un loup qui parle, une citrouille en carrosse : l’enfant reconnaît le conte, la fable et la légende et dit quel indice l’a aidé.", "Distinguer un conte, une fable et une légende."],
   'G3-752': ["Le Petit Poucet et un héros du Japon haut comme un doigt : l’enfant lit deux contes, note ce qu’ils ont en commun et ce qui change d’un pays à l’autre.", "Comparer deux contes de pays différents."],

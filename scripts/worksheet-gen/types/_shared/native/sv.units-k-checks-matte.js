@@ -11,7 +11,7 @@ const p = (d, f = 'none', sw = 2.6) => `<path d="${d}" fill="${f}" stroke="${INK
 const T = {
   klocka: svg(c(50, 50, 42, '#FFFFFF') + [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((a) => `<path d="M50 13 V19" stroke="${INK}" stroke-width="3" transform="rotate(${a} 50 50)"/>`).join('') + p('M50 50 V26 M50 50 L67 58', 'none', 4), 'klocka'),
   tallrik: svg(c(50, 50, 42, '#DCEBF7') + c(50, 50, 27, '#FFFFFF'), 'tallrik'),
-  mynt: svg(c(50, 50, 36, '#E8B93C') + `<circle cx="50" cy="50" r="29" fill="none" stroke="#A97E14" stroke-width="2"/><text x="50" y="66" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="44" fill="#7A5A0A">5</text>`, 'mynt'),
+  mynt: svg(c(50, 50, 36, '#E8B93C') + `<circle cx="50" cy="50" r="29" fill="none" stroke="#A97E14" stroke-width="2"/><path d="M36 62 V42 L44 50 L50 38 L56 50 L64 42 V62 Z" fill="#F7D774" stroke="#7A5A0A" stroke-width="2.4" stroke-linejoin="round"/>`, 'mynt'),
   knapp: svg(c(50, 50, 38, '#D9538A') + [[41, 41], [59, 41], [41, 59], [59, 59]].map(([x, y]) => c(x, y, 5, '#FFFFFF', 2)).join(''), 'knapp'),
   hjul: svg(c(50, 50, 42, '#4A4540') + c(50, 50, 25, '#D7DBDF') + c(50, 50, 6, '#4A4540'), 'hjul'),
   dorr: svg(r(28, 6, 44, 88, '#B9754A') + r(36, 16, 28, 28, '#D9A57F') + r(36, 54, 28, 28, '#D9A57F') + c(66, 50, 3, '#F2C230', 1.6), 'dörr'),

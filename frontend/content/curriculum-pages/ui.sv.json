@@ -53,5 +53,10 @@
  "moreTitle": "Fler översikter",
  "allPages": "Alla översikter",
  "unitsLink": "Alla lektionsplaneringar",
- "pilotBanner": "Förhandsvisning av formatet. Inga andra sidor länkar hit, och sökmotorer ombeds att inte ta med sidan."
+ "pilotBanner": "Förhandsvisning av formatet. Inga andra sidor länkar hit, och sökmotorer ombeds att inte ta med sidan.",
+ "subject_preschool-class": "Förskoleklass",
+ "lead_lgr22-forskoleklass": "De fem områdena i det centrala innehållet för {grade} enligt Lgr22, vart och ett med våra lektioner och arbetsblad. Förskoleklassen har en egen del i läroplanen och inga ämnen: samma område kan ha lektioner från flera arbetsområden.",
+ "howText_lgr22-forskoleklass": "Varje rad är ett av områdena i läroplanens del om förskoleklassen, med sin egen rubrik. Under rubriken står våra lektioner, ordnade efter arbetsområde. Siffran på raden säger hur många av områdets punkter i det centrala innehållet vi har minst en lektion till. Läroplanens formuleringar återger vi inte här.",
+ "factParts_lgr22-forskoleklass": "{n} av {m} områden med lektioner",
+ "groupsTitle_lgr22-forskoleklass": "Områdena"
 }

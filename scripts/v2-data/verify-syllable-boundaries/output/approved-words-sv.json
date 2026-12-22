@@ -9751,7 +9751,8 @@
       ],
       "sources_agreed": [
         "rule",
-        "NST-syl-count"
+        "NST-syl-count",
+        "hand"
       ],
       "total_agreed": 2,
       "nst_sampa": "e$le$\"fant"
@@ -13401,7 +13402,8 @@
       ],
       "sources_agreed": [
         "rule",
-        "NST-syl-count"
+        "NST-syl-count",
+        "hand"
       ],
       "total_agreed": 2,
       "nst_sampa": "\"\"i:$gel$%kOt"
@@ -17780,7 +17782,8 @@
       ],
       "sources_agreed": [
         "rule",
-        "NST-syl-count"
+        "NST-syl-count",
+        "hand"
       ],
       "total_agreed": 2,
       "nst_sampa": "\"\"mo:$ne"
@@ -27449,7 +27452,8 @@
       ],
       "sources_agreed": [
         "rule",
-        "NST-syl-count"
+        "NST-syl-count",
+        "hand"
       ],
       "total_agreed": 2,
       "nst_sampa": "\"\"}:$%bo:t"
@@ -27780,7 +27784,8 @@
       ],
       "sources_agreed": [
         "rule",
-        "NST-syl-count"
+        "NST-syl-count",
+        "hand"
       ],
       "total_agreed": 2,
       "nst_sampa": "\"\"su:l$%krE:m"

@@ -612,7 +612,7 @@
    "subject": "literacy",
    "title": "Bienvenue au CP : écouter, parler, entrer dans l'écrit",
    "metaTitle": "Rentrée CP français : écouter, parler | Séquence",
-   "metaDescription": "Français CP : 5 leçons sur 2 semaines pour parler et écouter en classe, distinguer lettre, mot et phrase, découper les mots en syllabes.",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour parler et écouter en classe, distinguer lettre, mot et phrase, découper les mots en syllabes.",
    "weeks": 2,
    "lessons": [
     {
@@ -670,8 +670,8 @@
    "subject": "literacy",
    "title": "Les premiers sons : a, i, o, u, é, l, r, s, m, f, e, ch, ou, v, j",
    "metaTitle": "Lecture CP période 1 : premiers sons | Séquence",
-   "metaDescription": "Français CP : 11 leçons sur 3 semaines pour apprendre 15 correspondances, lire et écrire des syllabes, lire un premier petit livre.",
-   "weeks": 3,
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour apprendre 15 correspondances, lire et écrire des syllabes, lire un premier petit livre.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:letter-sound-intro",
@@ -1097,8 +1097,8 @@
    "subject": "literacy",
    "title": "De nouveaux sons : n, p, t, d, b, on, an",
    "metaTitle": "Lecture CP période 2 : p, t, d, b, on, an | Séquence",
-   "metaDescription": "Français CP : 9 leçons sur 3 semaines pour lire et écrire n, p, t, d, b, on et an, retenir le mot du jour, puis lire et raconter un petit livre déchiffrable.",
-   "weeks": 3,
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour lire et écrire n, p, t, d, b, on et an, retenir le mot du jour, puis lire et raconter un petit livre déchiffrable.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:letter-sound-intro",
@@ -1471,8 +1471,8 @@
    "subject": "literacy",
    "title": "Écrire en cursive et copier",
    "metaTitle": "Écriture cursive CP : lettres et copie | Séquence",
-   "metaDescription": "Français CP : 5 leçons sur 2 semaines pour écrire les minuscules cursives, laisser un espace entre les mots, copier un mot puis une phrase sans erreur.",
-   "weeks": 2,
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour écrire les minuscules cursives, laisser un espace entre les mots, copier un mot puis une phrase sans erreur.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:cursive-writing",
@@ -1594,8 +1594,8 @@
    "subject": "literacy",
    "title": "Encore des sons : c, qu, g, è, oi, eu, z",
    "metaTitle": "Lecture CP période 3 : c, qu, g, oi, eu | Séquence",
-   "metaDescription": "Français CP : 10 leçons sur 3 semaines pour lire et écrire c, qu, g, è, oi, eu, z, repérer les lettres muettes, suivre la ponctuation.",
-   "weeks": 3,
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour lire et écrire c, qu, g, è, oi, eu, z, repérer les lettres muettes, suivre la ponctuation.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:letter-sound-intro",
@@ -1956,8 +1956,8 @@
    "subject": "literacy",
    "title": "Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge",
    "metaTitle": "Lecture CP période 3 : in, au, en, ai | Séquence",
-   "metaDescription": "Français CP : 12 leçons sur 4 semaines pour lire et écrire in, ain, au, eau, en, ai, ç et ge, placer les accents, attacher les lettres.",
-   "weeks": 4,
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour lire et écrire in, ain, au, eau, en, ai, ç et ge, placer les accents, attacher les lettres.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:letter-sound-intro",
@@ -2356,8 +2356,8 @@
    "subject": "literacy",
    "title": "Le nom et ses compagnons : masculin, féminin, singulier, pluriel",
    "metaTitle": "Grammaire CP : genre et nombre du nom | Séquence",
-   "metaDescription": "Français CP : 7 leçons sur 2 semaines pour distinguer nom, verbe et adjectif, choisir un ou une, écrire le pluriel, accorder un groupe.",
-   "weeks": 2,
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour distinguer nom, verbe et adjectif, choisir un ou une, écrire le pluriel, accorder un groupe.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:word-classes",
@@ -2484,8 +2484,8 @@
    "subject": "literacy",
    "title": "Les derniers sons : er, gn, ill, ail, ien, oin, ph, tion",
    "metaTitle": "Lecture CP période 4 : er, gn, ill, ail | Séquence",
-   "metaDescription": "Français CP : 12 leçons sur 4 semaines pour lire er, gn, ill, ail, ien, oin, ph et tion, lire plus vite et réussir une dictée de mots.",
-   "weeks": 4,
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour lire er, gn, ill, ail, ien, oin, ph et tion, lire plus vite et réussir une dictée de mots.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:letter-sound-intro",
@@ -2861,8 +2861,8 @@
    "subject": "literacy",
    "title": "Comprendre une histoire lue ou entendue",
    "metaTitle": "Compréhension CP : comprendre une histoire | Séquence",
-   "metaDescription": "Français CP : 7 leçons sur 2 semaines pour suivre une histoire et ses personnages, savoir qui est « il », deviner, prouver sa réponse.",
-   "weeks": 2,
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour suivre une histoire et ses personnages, savoir qui est « il », deviner, prouver sa réponse.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "1:story-sequencing",
@@ -2939,8 +2939,8 @@
    "subject": "literacy",
    "title": "Des mots en familles, des mots contraires, des mots à deux sens",
    "metaTitle": "Vocabulaire CP : familles et contraires | Séquence",
-   "metaDescription": "Français CP : 8 leçons sur 2 semaines pour trouver familles, contraires et synonymes, suivre l'ordre alphabétique, choisir tu ou vous.",
-   "weeks": 2,
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour trouver familles, contraires et synonymes, suivre l'ordre alphabétique, choisir tu ou vous.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:words-by-category",
@@ -3032,8 +3032,8 @@
    "subject": "literacy",
    "title": "Lire et construire des phrases",
    "metaTitle": "Lecture CP : lire des phrases | Séquence",
-   "metaDescription": "Français CP : 9 leçons sur 3 semaines pour lire des consignes, dire vrai ou faux, trouver le mot qui manque, remettre les mots dans l'ordre.",
-   "weeks": 3,
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour lire des consignes, dire vrai ou faux, trouver le mot qui manque, remettre les mots dans l'ordre.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "K:word-sentence-tracing",
@@ -3177,8 +3177,8 @@
    "subject": "literacy",
    "title": "Le verbe et la phrase : être, avoir, ne… pas",
    "metaTitle": "Grammaire CP : être, avoir et la phrase | Séquence",
-   "metaDescription": "Français CP : 5 leçons sur 2 semaines pour trouver qui fait l'action, conjuguer être et avoir au présent, écrire une phrase avec ne… pas.",
-   "weeks": 2,
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour trouver qui fait l'action, conjuguer être et avoir au présent, écrire une phrase avec ne… pas.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "1:who-does-the-action",
@@ -3315,8 +3315,8 @@
    "subject": "literacy",
    "title": "Écrire ses premiers textes",
    "metaTitle": "Production d'écrit CP : premiers textes | Séquence",
-   "metaDescription": "Français CP : 7 leçons sur 2 semaines pour écrire une phrase, une liste, un texte à la façon d'un auteur, une histoire en trois images.",
-   "weeks": 2,
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour écrire une phrase, une liste, un texte à la façon d'un auteur, une histoire en trois images.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:write-a-sentence",
@@ -3331,7 +3331,8 @@
      "point": "1:write-about-myself",
      "id": "1:write-about-myself#j-ecris-sur-moi",
      "types": [
-      "G1-740"
+      "G1-740",
+      "K-342"
      ],
      "tool": null,
      "activity": null
@@ -3340,8 +3341,7 @@
      "point": "K:all-about-me-personal",
      "id": "K:all-about-me-personal#je-sais-faire",
      "types": [
-      "K-345",
-      "K-342"
+      "K-345"
      ],
      "tool": null,
      "activity": null
@@ -3392,7 +3392,7 @@
    "subject": "literacy",
    "title": "Livres, poésies et prise de parole",
    "metaTitle": "CP : poésie, livres et langage oral | Séquence",
-   "metaDescription": "Français CP : 5 leçons sur 2 semaines pour réciter une poésie, présenter un objet, s'écouter, choisir un livre, tenir son carnet de lecteur.",
+   "metaDescription": "Français CP : {L} leçons en {W} semaines pour réciter une poésie, présenter un objet, s'écouter, choisir un livre, tenir son carnet de lecteur.",
    "weeks": 2,
    "lessons": [
     {
@@ -5409,7 +5409,7 @@
    "subject": "literacy",
    "title": "Français CP : progression sur {weeks} semaines",
    "metaTitle": "Français CP : progression annuelle en {units} séquences",
-   "metaDescription": "Progression de français au CP : {units} séquences sur {weeks} semaines, des premiers sons aux premiers textes. Lecture, écriture cursive, dictées, vocabulaire, grammaire.",
+   "metaDescription": "Progression de français au CP : {units} séquences sur {weeks} semaines ; sons, écriture cursive, grammaire, vocabulaire et lecture avancent côte à côte.",
    "units": [
     "fr1-lit-bienvenue-au-cp",
     "fr1-lit-premiers-sons",

@@ -1858,6 +1858,116 @@
     }
    ],
    "why": "puts the pictures of the own life in order on a timeline"
+  },
+  "K:say-what-i-did": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells what it is going to do, what it is doing and what it has done."
+  },
+  "K:say-when": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears from the verb whether something was yesterday, is today or will be tomorrow."
+  },
+  "P:build-like-the-picture": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child builds with real blocks after a picture (three to six blocks) and tells what lies on top and below."
+  },
+  "P:birds-that-leave": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells which birds fly to warmer countries and which are seen at the bird table all winter."
+  },
+  "P:peel-to-soil": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way from peel to soil in order (peel, compost with worms, soil, a new plant) and tells that plastic does not turn into soil."
+  },
+  "P:mushroom-show-an-adult": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child knows what to do with a mushroom: look, show an adult, never taste it, wash its hands."
+  },
+  "P:bonfire-distance": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.2.2.M4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child follows the rope round a bonfire, finds what has ended up inside it and draws itself outside the rope with an adult."
+  },
+  "P:safe-at-the-water": {
+   "rows": [
+    {
+     "id": "C1.2.2.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells who is ready for the jetty, the boat and the ice: an adult within reach, a life jacket, never alone."
+  },
+  "P:movement-course": {
+   "rows": [
+    {
+     "id": "C1.2.2.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.2.M5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child plans an obstacle course: it chooses three to five ways to move, puts them in an order of its own and moves through it."
+  },
+  "P:song-in-pictures": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the pictures of a singing game in order: the bear sleeps, the children tiptoe, the bear wakes up, the bear chases."
   }
  }
 }

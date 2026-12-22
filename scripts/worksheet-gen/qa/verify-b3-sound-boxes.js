@@ -128,14 +128,14 @@ function loadBank() {
 function clone(o) { return JSON.parse(JSON.stringify(o)); }
 
 /* ---------------- A. bank data (pure node) ---------------- */
-/** The gate's OWN derivation of the arcs-printable set: multi-syllable ∧ TeX-agreed ∧ not remerged. */
+/** The gate's OWN derivation of the arcs-printable set: multi-syllable ∧ TeX-agreed (or its split read by hand: 'hand' in sources_agreed) ∧ not remerged. */
 function deriveTexBoundary(cfg, ap) {
   const remerge = new Set(cfg.remergeAcrossSyllable || []);
   const out = new Set();
   for (const [key, syl] of Object.entries(cfg.bank || {})) {
     const a = ap.get(key);
     if (!a || !Array.isArray(syl) || syl.length < 2) continue;
-    if (Array.isArray(a.sources_agreed) && a.sources_agreed.includes('TeX') && !remerge.has(key)) out.add(key);
+    if (Array.isArray(a.sources_agreed) && (a.sources_agreed.includes('TeX') || a.sources_agreed.includes('hand')) && !remerge.has(key)) out.add(key);
   }
   return out;
 }
@@ -398,7 +398,8 @@ async function main() {
       for (const job of renders) {
         const p = pools[job.theme][job.difficulty];
         const d = type.difficulty[job.difficulty];
-        const expectRefusal = p.length < d.cards || (d.poolFloor && p.length < d.poolFloor) || (d.minWideCards && p.filter((e) => e.wide).length < d.minWideCards);
+        const pf = loc === 'sv' ? Math.min(d.poolFloor || 0, d.cards) : d.poolFloor;   // (sv: its own cards only, 2026-12-22)
+        const expectRefusal = p.length < d.cards || (pf && p.length < pf) || (d.minWideCards && p.filter((e) => e.wide).length < d.minWideCards);
         let r;
         try { r = await renderCheck(page, type, null, job); } catch (e) { r = { thrown: e.message }; }
         if (expectRefusal) { note(!!r.thrown, `${job.baseName}: rendered although the pool is ${p.length} (should refuse)`); console.log(`[C] ${job.baseName}: REFUSED (${p.length} eligible)`); continue; }
@@ -408,7 +409,7 @@ async function main() {
         //  2026-12-07: a fresh copy (not level 2) draws from the level-set pool, with the two-way words out as the build does)
         const MT = require('../types/k/K-318-sound-boxes.js').mistaught;
         const rdN = (() => { B2g.askOff(loc, true, null, true); try { const K = require('../types/k/K-318-sound-boxes.js'), all = poolFor(cfg, loc, job.theme, d).map((e) => ({ ...e, vocabKey: e.key, chunks: e.flat }));   /* the build's field names: the rules read vocabKey + chunks */ const fr = job.difficulty !== 2 ? K.levelSetPool(all, job.theme, loc) : all; const one = fr.filter((e) => !K.twoWays(e, loc)); const p1 = one.length >= Math.max(d.cards, d.poolFloor || 0) ? one : fr; return p1.filter((e) => !(MT && MT(e, loc, 'base') === 'hard')).length; } finally { B2g.askOff(loc, false); } })();
-        if (r.thrown && redrawRefusal(r.thrown) && rdN < Math.max(d.cards, d.poolFloor || 0)) { console.log(`[C] ${job.baseName}: REFUSED on the redraw (${rdN} once the asked drawings and the look-alikes are out)`); continue; }
+        if (r.thrown && redrawRefusal(r.thrown) && rdN < Math.max(d.cards, pf || 0)) { console.log(`[C] ${job.baseName}: REFUSED on the redraw (${rdN} once the asked drawings and the look-alikes are out)`); continue; }
         note(!r.thrown, `${job.baseName}: threw ${r.thrown}`);
         if (r.thrown) continue;
         assertions += 8 * r.cards.length;

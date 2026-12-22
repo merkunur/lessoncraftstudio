@@ -199,7 +199,7 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 
 ### CP (grade 1)
 
-#### 1. fr1-lit-bienvenue-au-cp · Bienvenue au CP : écouter, parler, entrer dans l'écrit · 5 lessons, 2 weeks (P1, sept.-oct.)
+#### 1. fr1-lit-bienvenue-au-cp · Bienvenue au CP : écouter, parler, entrer dans l'écrit · 5 lessons, 2 weeks (P1, sept.-oct.; weeks 1-2)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
@@ -209,7 +209,7 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 | 4 | 1:syllables-split#les-syllabes-du-mot | G1-305 | existing | J'entends et je découpe les syllabes | F.CP.8 |
 | 5 | K:story-questions#j-ecoute-une-histoire | G1-687 | sibling | J'écoute une histoire et je retiens l'essentiel | F.CP.41 · F.CP.14 |
 
-#### 2. fr1-lit-premiers-sons · Les premiers sons : a, i, o, u, é, l, r, s, m, f, e, ch, ou, v, j · 11 lessons, 5 weeks (P1, sept.-oct.)
+#### 2. fr1-lit-premiers-sons · Les premiers sons : a, i, o, u, é, l, r, s, m, f, e, ch, ou, v, j · 11 lessons, 5 weeks (P1, sept.-oct.; weeks 3-7)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
@@ -225,7 +225,7 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 | 10 | 1:dictation#dictee-de-syllabes | fr-literacy-18 (dictée de syllabes) | NEEDS | Dictée de syllabes et de petits mots | F.CP.29 · F.CP.27 |
 | 11 | K:read-decodable-text#mon-premier-livre | K-628 | sibling | Je lis tout seul mon premier petit livre | F.CP.10 · F.CP.9 |
 
-#### 3. fr1-lit-sons-n-p-t-d-b-on-an · De nouveaux sons : n, p, t, d, b, on, an · 9 lessons, 5 weeks (P2, nov.-déc.)
+#### 3. fr1-lit-sons-n-p-t-d-b-on-an · De nouveaux sons : n, p, t, d, b, on, an · 9 lessons, 5 weeks (P2, nov.-déc.; weeks 8-12)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
@@ -239,7 +239,7 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 | 8 | K:read-decodable-text#je-lis-une-petite-histoire | fr-literacy-17 (b) | NEEDS | Je lis tout seul une petite histoire | F.CP.10 · F.CP.9 |
 | 9 | K:read-decodable-text#un-livre-dechiffrable | K-628 | sibling | Je lis un petit livre et je le raconte | F.CP.10 · F.CP.9 |
 
-#### 4. fr1-lit-cursive-et-copie · Écrire en cursive et copier · 5 lessons, 2 weeks (P2, nov.-déc.)
+#### 4. fr1-lit-cursive-et-copie · Écrire en cursive et copier · 5 lessons, 4 weeks (P2, nov.-déc.; weeks 10-13)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
@@ -249,7 +249,7 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 | 4 | 1:copy-words-and-sentences#copier-une-phrase | fr-literacy-19 (une phrase) | NEEDS | Copier une phrase par groupes de mots | F.CP.31 · F.CP.32 · F.CP.33 |
 | 5 | K:spaces-between-words#l-espace-entre-les-mots | G1-730 | sibling | Un espace entre les mots | F.CP.60 |
 
-#### 5. fr1-lit-sons-c-g-e-oi-eu-z · Encore des sons : c, qu, g, è, oi, eu, z · 10 lessons, 3 weeks (P3, janv.-févr.)
+#### 5. fr1-lit-sons-c-g-e-oi-eu-z · Encore des sons : c, qu, g, è, oi, eu, z · 10 lessons, 5 weeks (P3, janv.-févr.; weeks 13-17)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
@@ -264,7 +264,7 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 | 9 | 2:sentence-types#point-question-exclamation | G2-638 | sibling | Point, point d'interrogation, point d'exclamation | F.CP.62 · F.CP.12 |
 | 10 | 1:read-with-punctuation#lire-la-ponctuation | fr-literacy-20 | NEEDS | Ma voix suit la ponctuation | F.CP.12 · F.CP.13 |
 
-#### 6. fr1-lit-sons-in-au-en-ai-c-g-doux · Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge · 12 lessons, 3 weeks (P3, janv.-févr.)
+#### 6. fr1-lit-sons-in-au-en-ai-c-g-doux · Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge · 12 lessons, 5 weeks (P3, janv.-févr.; weeks 18-22)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
@@ -281,7 +281,7 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 | 11 | 1:accents#les-accents | fr-literacy-24 | NEEDS | Accent aigu, accent grave, accent circonflexe | F.CP.57 |
 | 12 | 2:cursive-writing#attacher-les-lettres | G2-385, G2-386 | existing | J'attache les lettres : ou, on, ch, br | F.CP.26 |
 
-#### 7. fr1-lit-nom-determinant-accords · Le nom et ses compagnons : masculin, féminin, singulier, pluriel · 7 lessons, 2 weeks (P3, janv.-févr.)
+#### 7. fr1-lit-nom-determinant-accords · Le nom et ses compagnons : masculin, féminin, singulier, pluriel · 7 lessons, 5 weeks (P3, janv.-févr.; weeks 18-22)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
@@ -293,7 +293,7 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 | 6 | 1:agreement-chain#la-chaine-d-accords | fr-literacy-22 | NEEDS | Un petit chat, une petite souris, les petits chats | F.CP.67 · F.CP.61 |
 | 7 | 1:pronouns#je-tu-il-elle | G1-352 | existing | Il, elle, ils, elles : les pronoms personnels | F.CP.64 |
 
-#### 8. fr1-lit-sons-er-gn-ill-ail-ien · Les derniers sons : er, gn, ill, ail, ien, oin, ph, tion · 12 lessons, 3 weeks (P4, mars-avril)
+#### 8. fr1-lit-sons-er-gn-ill-ail-ien · Les derniers sons : er, gn, ill, ail, ien, oin, ph, tion · 12 lessons, 5 weeks (P4, mars-avril; weeks 23-27)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
@@ -310,7 +310,7 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 | 11 | 1:repeated-reading#lire-de-plus-en-plus-vite | G1-786 | sibling | Trois lectures : je lis mieux, je lis plus vite | F.CP.6 · F.CP.7 · F.CP.11 |
 | 12 | 1:dictation#dictee-de-mots | fr-literacy-18 (dictée de mots avec une lettre muette, puis une phrase) | NEEDS | Dictée de mots et d'une phrase | F.CP.28 · F.CP.29 · F.CP.56 |
 
-#### 9. fr1-lit-comprendre-des-histoires · Comprendre une histoire lue ou entendue · 7 lessons, 2 weeks (P4, mars-avril)
+#### 9. fr1-lit-comprendre-des-histoires · Comprendre une histoire lue ou entendue · 7 lessons, 5 weeks (P4, mars-avril; weeks 23-27)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
@@ -322,7 +322,7 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 | 6 | 1:fix-up-strategies#un-mot-inconnu | G1-747 | sibling | Un mot que je ne connais pas : que faire ? | F.CP.15 |
 | 7 | 1:connections-and-comments#je-pense-a-un-autre-livre | G1-886 | sibling | Cette histoire me fait penser à… | F.CP.23 |
 
-#### 10. fr1-lit-vocabulaire · Des mots en familles, des mots contraires, des mots à deux sens · 8 lessons, 2 weeks (P4, mars-avril)
+#### 10. fr1-lit-vocabulaire · Des mots en familles, des mots contraires, des mots à deux sens · 8 lessons, 4 weeks (P4, mars-avril; weeks 28-31)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
@@ -335,7 +335,7 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 | 7 | K:two-meanings#mots-a-deux-sens | G2-652 | sibling | La souris, la glace : un mot, deux sens | F.CP.48 |
 | 8 | 1:tu-or-vous#tu-ou-vous | fr-literacy-25 | NEEDS | Salut ou bonjour ? Tu ou vous ? | F.CP.46 · F.CP.55 |
 
-#### 11. fr1-lit-lire-des-phrases · Lire et construire des phrases · 9 lessons, 2 weeks (P5, mai-juil.)
+#### 11. fr1-lit-lire-des-phrases · Lire et construire des phrases · 9 lessons, 5 weeks (P5, mai-juil.; weeks 28-32)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
@@ -349,7 +349,7 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 | 8 | 2:read-cursive#lire-la-cursive | G2-387 | existing | Je lis un mot écrit en cursive | F.CP.25 |
 | 9 | 1:spell-picture-words#dictee-muette | G1-258, G1-301 | existing | Dictée muette : j'écris le nom de l'image | F.CP.27 · F.CP.56 |
 
-#### 12. fr1-lit-verbe-et-phrase · Le verbe et la phrase : être, avoir, ne… pas · 5 lessons, 2 weeks (P5, mai-juil.)
+#### 12. fr1-lit-verbe-et-phrase · Le verbe et la phrase : être, avoir, ne… pas · 5 lessons, 3 weeks (P5, mai-juil.; weeks 32-34)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
@@ -359,19 +359,19 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 | 4 | 1:to-be-and-to-have#avoir-au-present | fr-literacy-27 (avoir) | NEEDS | Le verbe avoir au présent | F.CP.70 · F.CP.69 |
 | 5 | 1:negative-sentences#ne-pas-et-exclamation | fr-literacy-28 | NEEDS | Il pleut. Il ne pleut pas. Quelle pluie ! | F.CP.63 |
 
-#### 13. fr1-lit-ecrire-ses-textes · Écrire ses premiers textes · 7 lessons, 2 weeks (P5, mai-juil.)
+#### 13. fr1-lit-ecrire-ses-textes · Écrire ses premiers textes · 7 lessons, 4 weeks (P5, mai-juil.; weeks 33-36)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
 | 1 | 1:write-a-sentence#une-phrase-pour-une-image | G1-708 | sibling | J'écris une phrase pour l'image | F.CP.35 · F.CP.36 |
-| 2 | 1:write-about-myself#j-ecris-sur-moi | G1-740 | sibling | J'écris sur moi : je m'appelle, j'aime, je sais | F.CP.36 · F.CP.38 |
-| 3 | K:all-about-me-personal#je-sais-faire | K-345, K-342 | existing | Ce que je sais faire, ce que je veux apprendre | F.CP.42 |
+| 2 | 1:write-about-myself#j-ecris-sur-moi | G1-740, K-342 | sibling | J'écris sur moi : je m'appelle, j'aime, je sais | F.CP.36 · F.CP.38 |
+| 3 | K:all-about-me-personal#je-sais-faire | K-345 | existing | Ce que je sais faire, ce que je veux apprendre | F.CP.42 |
 | 4 | 1:list-and-note#une-liste-un-mot | G1-741 | sibling | Une liste, un petit mot pour la maison | F.CP.36 · F.CP.34 |
 | 5 | 1:write-in-the-style-of#a-la-facon-de | fr-literacy-29 | NEEDS | J'écris à la façon de… : une ritournelle de plus | F.CP.37 |
 | 6 | 1:story-writing#mon-histoire-en-trois-images | G1-750 | sibling | Mon histoire en trois images | F.CP.38 · F.CP.39 |
 | 7 | 1:revise-and-edit-checklist#je-relis-j-ameliore | G1-742 | sibling | Je relis, je corrige, j'améliore | F.CP.40 · F.CP.39 |
 
-#### 14. fr1-lit-livres-poesie-parole · Livres, poésies et prise de parole · 5 lessons, 1 weeks (P5, mai-juil.)
+#### 14. fr1-lit-livres-poesie-parole · Livres, poésies et prise de parole · 5 lessons, 2 weeks (P5, mai-juil.; weeks 35-36)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|

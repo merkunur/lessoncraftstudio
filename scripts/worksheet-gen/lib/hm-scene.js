@@ -227,13 +227,23 @@ function composeScene(spec, maze, opts = {}) {
   // opts.relax (2026-12-22): a redrawn picture can be wider than the one the scene was measured with, and a hero or goal at
   // the edge is then cut by the frame in EVERY maze. The last pass moves such a drawing in by up to 24 px and, if that is not
   // enough, draws it smaller (down to 70 %). Pages that build without it never get here (types/k/K-405).
-  const stand1 = (h) => {
+  // … and a hero never ends with its head under the START disc: of the places that fit, the one the disc covers least
+  const stand1 = (h, i, all) => {
     const b0 = ink(h.src), skew = opts.relax && Math.abs(b0.foot - b0.l - b0.w / 2) > 0.2 ? (b0.foot - b0.l - b0.w / 2) / b0.h * h.h : 0;   // (a boat drawn from the side has its lowest point at one end: stand it by its middle)
     const at = (k, dx, dy) => standing(h.src, h.at[0] + (h.flip ? -skew : skew) * k + dx, h.at[1] + oy + dy, h.h * k, h.flip);
     if (!opts.relax) return at(1, 0, 0);
     const need = (b) => [b[0] < 4 ? 4 - b[0] : b[2] > Wb - 4 ? Wb - 4 - b[2] : 0, b[1] < 4 ? 4 - b[1] : b[3] > Hb - 4 ? Hb - 4 - b[3] : 0];
-    for (const k of [1, 0.92, 0.85, 0.78, 0.7]) { const [dx, dy] = need(at(k, 0, 0).box); if (Math.abs(dx) <= 24 && Math.abs(dy) <= 24) return at(k, dx, dy); }
-    return at(1, 0, 0);
+    const isHero = all === heroSpecs && !MULTI, ms = isHero ? maze.mouthS.start.map(tr) : null, sd = ms && ms[ms.length - 1], R = (spec.disc || 22) + 3;
+    const under = (b) => { if (!sd) return 0; let n = 0; for (let a = 0; a < 12; a++) for (let c = 0; c < 12; c++) if (Math.hypot(b[0] + (b[2] - b[0]) * (a + 0.5) / 12 - sd[0], b[1] + (b[3] - b[1]) * (c + 0.5) / 12 - sd[1]) < R) n++; return n / 144; };
+    let best = null;
+    for (const k of [1, 0.92, 0.85, 0.78, 0.7]) for (const t of isHero ? [0, 8, 16, 24] : [0]) {
+      const b0k = at(k, 0, 0).box, vx = sd ? (b0k[0] + b0k[2]) / 2 - sd[0] : 0, vy = sd ? (b0k[1] + b0k[3]) / 2 - sd[1] : 0, vl = Math.hypot(vx, vy) || 1, px = vx / vl * t, py = vy / vl * t;
+      const [nx, ny] = need(at(k, px, py).box), dx = px + nx, dy = py + ny;
+      if (Math.abs(dx) > 24 || Math.abs(dy) > 24) continue;
+      const cost = Math.max(0, under(at(k, dx, dy).box) - 0.04) * 6 + (1 - k) + t / 200;
+      if (!best || cost < best.cost - 1e-9) best = { cost, k, dx, dy };
+    }
+    return best ? at(best.k, best.dx, best.dy) : at(1, 0, 0);
   };
   const heroes = heroSpecs.map(stand1);
   const goals = goalSpecs.map(stand1);

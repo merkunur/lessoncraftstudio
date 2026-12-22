@@ -175,6 +175,7 @@ async function runLints(page, { gradeBand }) {
 
     // 4. palette whitelist on SVG fills/strokes (hex values only)
     document.querySelectorAll('svg [fill], svg [stroke]').forEach((el) => {
+      if (el.closest('g[data-lcs-sign-official]')) return;   // a road sign in the colours of the road authority (primitives/road-sign-sv.js)
       if (inArt(el)) return;
       for (const attr of ['fill', 'stroke']) {
         const v = (el.getAttribute(attr) || '').toUpperCase();

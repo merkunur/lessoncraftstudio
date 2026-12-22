@@ -225,7 +225,7 @@ module.exports = batch('units-k', true, {
     Y('De vuxna blir arga om jag har gått vilse.', false),
     Y('Man kan hålla om ett träd medan man väntar.', true, 'camping/pine_tree'),
     Y('När någon ropar mitt namn i skogen svarar jag.', true),
-    Y('Jag går ner till vattnet och väntar där.', false, 'camping/lake'),
+    Y('Går jag vilse väntar jag nere vid vattnet.', false, 'camping/lake'),
   ] },
 
   /* ------------------------------------------------ SO */

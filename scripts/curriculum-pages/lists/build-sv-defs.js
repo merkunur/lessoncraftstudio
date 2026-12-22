@@ -3,7 +3,7 @@
  * The Swedish curriculum page, written into frontend/content/curriculum-pages/defs/sv.json (Daily Teaching System,
  * Part 6.3). Lgr22 states its centralt innehåll once for årskurs 1–3 and has no codes: the page lists the
  * kunskapsområden of one kursplan with the lessons of the Swedish units under each (scripts/curriculum-pages/
- * assemble.js, partsPage). One page per kursplan where the Swedish units teach at least 15 of its points of
+ * assemble.js, partsPage). Förskoleklass has a part of its own in Lgr22 and a page of its own. One page per kursplan where the Swedish units teach at least 15 of its points of
  * centralt innehåll for årskurs 1–3 (measured 2026-11-12: matematik 16 of 22; svenska 10 of 22, no page).
  * The kriterier för bedömning (end of årskurs 3) are not a part of the page: they describe what is assessed, and
  * a lesson is not matched to them.
@@ -49,6 +49,13 @@ const PAGES = [
     title: 'Centralt innehåll i teknik åk 1–3: översikt med lektioner',
     metaTitle: 'Centralt innehåll teknik åk 1–3 (Lgr22) med lektioner',
     metaDescription: 'Det centrala innehållet i teknik för åk 1–3 enligt Lgr22, kunskapsområde för kunskapsområde, med våra lektioner och arbetsblad och hur mycket de täcker.' },
+  // (2026-12-22) förskoleklass: its own part of Lgr22 (30 points in five areas), taught by the whole year of units.
+  // Searched: "läroplan förskoleklass lgr22", "lgr22 förskoleklass" (report.sv.md, two strong heads)
+  { id: 'lgr22-forskoleklass-f', registry: 'sv', framework: 'lgr22-forskoleklass', subject: 'preschool-class', grades: ['F'], gradeLabel: 'förskoleklass', partsTitle: 'Förskoleklassens områden', status: 'live',
+    slug: 'laroplan-forskoleklass-lgr22-centralt-innehall',
+    title: 'Läroplan för förskoleklass (Lgr22): centralt innehåll med lektioner',
+    metaTitle: 'Läroplan förskoleklass (Lgr22): centralt innehåll och lektioner',
+    metaDescription: 'Det centrala innehållet för förskoleklassen enligt Lgr22, område för område, med våra lektioner och arbetsblad för hela läsåret och hur många punkter de täcker.' },
 ];
 const before = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')).pages : [];
 const REVIEW = path.join(__dirname, '..', 'reviews', 'sv.review.json');

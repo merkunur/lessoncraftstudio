@@ -35,7 +35,8 @@ const CSS = `[data-dec] .ns-s{font-family:'Nunito',sans-serif;font-weight:700;fo
 [data-dec] .ns-pics{display:flex;gap:9px;align-items:stretch}
 [data-dec] .ns-pics .dec-o{padding:3px 7px;border-radius:14px;flex-direction:column;gap:2px;justify-content:flex-start;font-size:14px;line-height:1.15;min-width:82px}
 [data-dec] .ns-yn .dec-o{padding:3px 6px;min-width:56px}
-[data-dec] .dec-card{padding:2px 2px}`;
+[data-dec] .dec-card{padding:2px 2px}
+[data-dec] .dec-card:has(.ns-q){padding:2px 2px}`;   // (:has: another kit's rule on the same page, 8px, must not move these cards)
 const hash = (s) => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0; return h.toString(16); };
 const PIC = 58, FIG = 60;
 const EAR = `<svg width="17" height="17" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 7.5 a4.5 4.5 0 1 1 9 0 c0 2.6 -2.6 3.4 -2.6 5.6 a2.4 2.4 0 0 1 -4.4 1.3" fill="none" stroke="${KIT.TEAL}" stroke-width="2" stroke-linecap="round"/><path d="M8 7.6 a1.6 1.6 0 1 1 3.1 0.6" fill="none" stroke="${KIT.TEAL}" stroke-width="1.8" stroke-linecap="round"/></svg>`;

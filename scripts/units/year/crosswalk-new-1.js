@@ -1192,12 +1192,13 @@ function round({ REVIEW, WHY, REASON, SCHOOL, EXTRA }) {
 const only = (process.argv.find((a) => a.startsWith('--only=')) || '').slice(7).split(',').filter(Boolean);
 const takes = (reg) => !only.length || only.includes(reg);
 const problems = [];
-const BY_SLUG = new Map(Object.keys(WHY).map((id) => [id.slice(id.indexOf(':') + 1), id]));
+// a point is named by its slug, or by its whole id where a slug stands in two grades (2:dictation, 3:dictation)
+const BY_SLUG = new Map(Object.keys(WHY).flatMap((id) => [[id.slice(id.indexOf(':') + 1), id], [id, id]]));
 
 function parse(block, where, nodes) {
   const out = new Map();
   for (const line of block.trim().split('\n')) {
-    const m = /^([a-z-]+): (.+)$/.exec(line.trim());
+    const m = /^((?:[KP123]:)?[a-z-]+): (.+)$/.exec(line.trim());
     if (!m || !BY_SLUG.has(m[1])) { problems.push(where + ': unreadable line "' + line + '"'); continue; }
     const id = BY_SLUG.get(m[1]);
     if (out.has(id)) problems.push(where + ': ' + id + ' stands twice');
@@ -1261,6 +1262,8 @@ function main() {
       const have = j.points[id];
       if (!have) { j.points[id] = e; fresh.push(id); added++; changed = true; continue; }
       if (JSON.stringify(have) === JSON.stringify(e)) continue;
+      // a later batch put more goals and more pages into our entry: it stays
+      if (e.rows && have.rows && (have.why || '').startsWith(e.why) && have.why !== e.why && e.rows.every((r) => have.rows.some((h) => h.id === r.id && h.rel === r.rel))) continue;
       if (have.review === REVIEW || (!have.review && have.why === WHY[id])) { j.points[id] = e; corrected++; changed = true; continue; }
       problems.push(name + ': ' + id + ' stands there with a different row; not overwritten');
     }

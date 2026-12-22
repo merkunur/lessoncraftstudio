@@ -45,8 +45,8 @@ function flyt({ level, v }, rng) {
   const F = X.nth(B.FLYT, v); let h = X.sec('Les teksten.', () => textCard(F.l, { t: F.t, p: F.p, fs: 21, lh: level === 1 ? 32 : 30, sz: 92 }));
   h += X.sec('Les tre ganger. Fargelegg en ring for hver gang.', () => runder(level === 1 ? ['Jeg peker på ordene.', 'Jeg leser hele linja.', 'Jeg leser for en annen.'] : ['Jeg leser sakte.', 'Jeg leser hele setninger.', 'Jeg leser for en annen.']));
   if (level === 1) h += X.sec('Hva står i teksten? Sett ring rundt svaret.', () => spm(rng, F.q.slice(0, 2), { n: 2, h: 80 })); else if (level === 2) h += X.sec('Hva står i teksten? Sett ring rundt svaret.', () => spm(rng, F.q, { n: 3 })); else {
-    h += X.sec('Hva står i teksten? Sett ring rundt svaret.', () => spm(rng, X.rot(F.q, 1).slice(0, 2), { n: 3 }));
-    h += X.sec('Hvilken setning liker du best? Skriv den av.', () => X.lines(1, { h: 58 }), { gap: 5 });
+    h += X.sec('Hva står i teksten? Sett ring rundt svaret.', () => spm(rng, X.rot(F.q, 1).slice(0, 1), { n: 3 }));
+    h += X.sec('Hvorfor? Det står ikke rett ut. Sett ring rundt det du tror.', () => X.together(['hvorfor']) + spm(rng, [F.hvorfor], { n: 3, fs: 17 })); X.note('Svaret på hvorfor-spørsmålet står ikke rett ut i teksten. Be eleven vise linja som hjelper.');
   }
   X.note('Teksten har rundt 40 ord. Flyt betyr at ordene henger sammen, ikke at det går fort. Les gjerne en linje først, og la eleven lese den etter deg.');
   return h;
@@ -138,8 +138,7 @@ function folelser({ level, v }, rng) {
     h += X.sec('Les ordene. Vis dem med ansiktet.', () => X.row(ORD.map((w) => X.cream(X.t(w, 19, { read: w !== 'skuffet' }), (W - 35) / 6, 44, 'justify-content:center;')).join(''), 7));
     const q = step(B.FOLMER, v, 5, 3, 'fm'); if (has(q)) h = X.together(['skuffet']) + h;
     h += X.sec('Les setningen. Hvilket ord passer? Sett ring rundt det.', () => items(q, 3, 330), { gap: 6 });
-    const two = X.rot([['Jeg var redd da', 'redd'], ['Jeg var stolt da', 'stolt'], ['Jeg var glad da', 'glad'], ['Jeg var spent da', 'spent']], v - 1).slice(0, 2);
-    h += X.sec('Skriv ferdig setningene om deg selv.', () => two.map(([s]) => start(s, { h: 54 }) + X.lines(1, { h: 52 })).join(''), { gap: 3 });
+    h += X.sec('Velg to av ordene fra oppgave 1. Skriv om deg selv.', () => [0, 1].map(() => X.row(start('Jeg var', { h: 54, w: 330 }) + start('da', { h: 54, w: W - 338 }), 8) + X.lines(1, { h: 52 })).join(''), { gap: 3 });
   }
   X.note('Ansikt, kropp og ord viser hvordan noen har det. Spør: Hvor i teksten ser du det? To barn kan føle ulikt i samme situasjon; på arket velger vi det ordet som passer best til det som står. Ingen må fortelle om egne vonde følelser.');
   return h;
@@ -158,7 +157,7 @@ function skuespill({ level, v }, rng) {
 }
 
 const PAGES = {
-  'G1-718': { fn: setninger, mode: 'setninger', short: 'stor bokstav og punktum', stage: 9, aim: 'Eleven leser korte setninger og bruker stor bokstav først og punktum til slutt.', hint: 'La eleven lese én setning, legge fingeren på punktumet og trekke pusten.' },
+  'G1-718': { hj: 3, fn: setninger, mode: 'setninger', short: 'stor bokstav og punktum', stage: 9, aim: 'Eleven leser korte setninger og bruker stor bokstav først og punktum til slutt.', hint: 'La eleven lese én setning, legge fingeren på punktumet og trekke pusten.' },
   'G1-722': { fn: flyt, mode: 'flyt', short: 'les en liten tekst med flyt', stage: 13, aim: 'Eleven leser en liten tekst på omtrent 40 ord flere ganger, slik at ordene henger sammen.', hint: 'Stopper eleven ved et ord, si første lyd og vent litt før du hjelper mer.' },
   'G1-967': { fn: blinkord, mode: 'blinkord', short: 'blinkord', stage: 13, aim: 'Eleven leser og, det, på, som, til, var, ikke og med uten å stoppe.', hint: 'Skriv ordene på kort, og ta fem kort hver morgen. Bytt ut et kort når det sitter.' },
   'G1-739': { fn: fortelling, mode: 'fortelling', short: 'les og finn svaret', stage: 13, aim: 'Eleven leser en kort fortelling selv og finner svarene i teksten.', hint: 'Er teksten lang, del den i to og snakk om første del før dere leser videre.' },

@@ -15,6 +15,7 @@ module.exports = {
   "ser": ["s:s e:ee r:r",2],
   "ler": ["l:l e:ee r:r",2],
   "le": ["l:l e:ee",2],
+  "ro": ["r:r o:oo",2],
   "lese": ["l:l e:ee s:s e:e",2],
   "leser": ["l:l e:ee s:s e:e r:r",2],
   "rose": ["r:r o:oo s:s e:e",2],

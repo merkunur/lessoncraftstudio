@@ -93,11 +93,11 @@
  "multiplication-facts": [
   [
    "nl2-keersommen-en-tafels",
-   "2:equal-groups-times"
+   "2:arrays"
   ],
   [
    "nl2-keersommen-en-tafels",
-   "2:arrays"
+   "3:times-tables"
   ],
   [
    "nl2-keersommen-en-tafels",
@@ -113,7 +113,7 @@
   ],
   [
    "nl3-de-tafels",
-   "3:times-tables#de-tafels-5"
+   "3:times-tables#de-tafels-6"
   ],
   [
    "nl3-delen",

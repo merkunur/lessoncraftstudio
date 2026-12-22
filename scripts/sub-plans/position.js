@@ -11,6 +11,7 @@
  * teach it; the grade in the point's id counts only where no unit of the language holds the point.
  */
 'use strict';
+const { CALENDAR } = require('../units/pacing.js');
 
 /** point id → { plan, to, of }: the plan week in which the point's unit ends, of how many weeks */
 function planWeeks(unitsFile) {
@@ -34,12 +35,18 @@ function planWeeks(unitsFile) {
     for (const row of plan.units) {
       const unit = unitById.get(row.id);
       if (!unit) continue;
+      let inUnit = 0;
       for (const l of unit.lessons) {
         day += l.days || 2;
         // a point may carry several lessons (Part 12.2). Its place in the year is the place of its OWN lesson (the one
         // without an id); a further lesson, often in a later grade, does not move it. A point that has only further
         // lessons is placed by the first of them.
-        const at = { plan: plan.id, to: row.to, of: plan.weeks, day, ofDays, grade: String(unit.grade) };
+        // units that run side by side (scripts/units/pacing.js CALENDAR, 2026-12-22): the count of class days in the order of
+        // the plan says nothing there; the lesson's own week inside its unit's weeks does
+        inUnit += l.days || 2;
+        const at = CALENDAR[unit.id]
+          ? { plan: plan.id, to: row.from - 1 + Math.ceil(inUnit * unit.weeks / unit.days), of: plan.weeks, grade: String(unit.grade) }
+          : { plan: plan.id, to: row.to, of: plan.weeks, day, ofDays, grade: String(unit.grade) };
         if (!l.id) { out.set(l.point, at); own.add(l.point); } else if (!own.has(l.point) && !out.has(l.point)) out.set(l.point, at);
         if (l.id && String(unit.grade) === nominal(l.point) && !inNominal.has(l.point)) inNominal.set(l.point, at);
       }

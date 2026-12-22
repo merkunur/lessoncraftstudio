@@ -1,4 +1,41 @@
 {
- "$comment": "The curriculum pages of this language. WRITTEN by scripts/curriculum-pages/lists/build-no-defs.js (edit the list there).",
- "pages": []
+ "$comment": "The curriculum pages of this language. WRITTEN by scripts/curriculum-pages/lists/build-no-defs.js (edit the list there). Everything on a page is filled by scripts/curriculum-pages/assemble.js from the curriculum registry, the units and the content graph.",
+ "pages": [
+  {
+   "id": "lk20-matematikk-1-3",
+   "status": "pilot",
+   "registry": "no",
+   "framework": "lk20-matematikk",
+   "partsTitle": "Matematikk",
+   "subject": "math",
+   "grades": [
+    "1-2",
+    "3"
+   ],
+   "gradeLabel": "1.–3. trinn",
+   "slug": "kompetansemal-matematikk-1-3-trinn",
+   "title": "Kompetansemål i matematikk etter 2. og 3. trinn, med våre økter",
+   "metaTitle": "Kompetansemål matematikk etter 2. og 3. trinn (LK20)",
+   "metaDescription": "Kompetansemålene i matematikk etter 2. og 3. trinn i LK20: hvor mange av målene øktene våre dekker, og alle økter og arbeidsark ordnet etter emne."
+  },
+  {
+   "id": "rammeplan-antall-rom-form",
+   "status": "pilot",
+   "registry": "no",
+   "framework": "rammeplan-barnehagen",
+   "areas": [
+    "RP.9.5"
+   ],
+   "partsTitle": "Fagområdet",
+   "subject": "math",
+   "grades": [
+    "P"
+   ],
+   "gradeLabel": "førskole",
+   "slug": "rammeplan-antall-rom-og-form",
+   "title": "Antall, rom og form i rammeplanen, med våre økter til førskolen",
+   "metaTitle": "Antall, rom og form: rammeplanen med økter til førskolen",
+   "metaDescription": "Fagområdet antall, rom og form i Rammeplan for barnehagen: hvor mange av punktene øktene våre arbeider med, og alle økter og arbeidsark til de eldste barna."
+  }
+ ]
 }

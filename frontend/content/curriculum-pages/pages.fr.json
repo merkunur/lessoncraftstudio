@@ -46,7 +46,7 @@
        "units": [
         {
          "unit": "denombrer-jusqu-a-10-grande-section",
-         "unitTitle": "Dénombrer jusqu'à 10",
+         "unitTitle": "Dénombrer jusqu’à 10",
          "unitGrade": "K",
          "lessons": [
           {
@@ -55,11 +55,11 @@
           },
           {
            "n": 3,
-           "title": "Combien ? Vite ! Les constellations"
+           "title": "Combien ? Vite ! Les constellations"
           },
           {
            "n": 4,
-           "title": "Coup d'œil rapide : voir sans compter"
+           "title": "Coup d’œil rapide : voir sans compter"
           },
           {
            "n": 5,
@@ -75,7 +75,7 @@
           },
           {
            "n": 8,
-           "title": "Associer la quantité, le nom et l'écriture chiffrée"
+           "title": "Associer la quantité, le nom et l’écriture chiffrée"
           },
           {
            "n": 9,
@@ -90,15 +90,15 @@
          "lessons": [
           {
            "n": 1,
-           "title": "Faire des paires : plus, moins ou autant"
+           "title": "Faire des paires : plus, moins ou autant"
           },
           {
            "n": 2,
-           "title": "Plus ou moins ?"
+           "title": "Plus ou moins ?"
           },
           {
            "n": 3,
-           "title": "Autant : les collections équipotentes"
+           "title": "Autant : les collections équipotentes"
           },
           {
            "n": 4,
@@ -110,11 +110,11 @@
           },
           {
            "n": 6,
-           "title": "Mon prénom : écrire, compter, comparer"
+           "title": "Mon prénom : écrire, compter, comparer"
           },
           {
            "n": 7,
-           "title": "Ma famille : dessiner et compter"
+           "title": "Ma famille : dessiner et compter"
           },
           {
            "n": 8,
@@ -124,7 +124,7 @@
         },
         {
          "unit": "composer-et-decomposer-les-nombres-jusqu-a-10-grande-section",
-         "unitTitle": "Composer et décomposer les nombres jusqu'à 10",
+         "unitTitle": "Composer et décomposer les nombres jusqu’à 10",
          "unitGrade": "K",
          "lessons": [
           {
@@ -149,7 +149,7 @@
           },
           {
            "n": 6,
-           "title": "Combien sont cachés sous le gobelet ?"
+           "title": "Combien sont cachés sous le gobelet ?"
           },
           {
            "n": 8,
@@ -167,7 +167,7 @@
         },
         {
          "unit": "la-suite-des-nombres-et-le-rang-grande-section",
-         "unitTitle": "La suite des nombres : comptine, bande numérique et rang",
+         "unitTitle": "La suite des nombres : comptine, bande numérique et rang",
          "unitGrade": "K",
          "lessons": [
           {
@@ -180,7 +180,7 @@
           },
           {
            "n": 3,
-           "title": "Compter à rebours : 10, 9, 8…"
+           "title": "Compter à rebours : 10, 9, 8…"
           },
           {
            "n": 4,
@@ -192,7 +192,7 @@
           },
           {
            "n": 6,
-           "title": "Compter à partir d'un nombre"
+           "title": "Compter à partir d’un nombre"
           },
           {
            "n": 7,
@@ -200,7 +200,7 @@
           },
           {
            "n": 8,
-           "title": "Au-delà de 10 : points à relier jusqu'à 30"
+           "title": "Au-delà de 10 : points à relier jusqu’à 30"
           },
           {
            "n": 11,
@@ -219,11 +219,11 @@
           },
           {
            "n": 2,
-           "title": "Je vois… : chercher et compter dans une image"
+           "title": "Je vois… : chercher et compter dans une image"
           },
           {
            "n": 3,
-           "title": "Les bâtons : dessiner, lire, relier"
+           "title": "Les bâtons : dessiner, lire, relier"
           },
           {
            "n": 4,
@@ -233,7 +233,7 @@
         },
         {
          "unit": "nombres-jusqu-a-20-la-dizaine-cp",
-         "unitTitle": "Les nombres jusqu'à 20 : la dizaine",
+         "unitTitle": "Les nombres jusqu’à 20 : la dizaine",
          "unitGrade": "1",
          "lessons": [
           {
@@ -242,7 +242,7 @@
           },
           {
            "n": 2,
-           "title": "Les nombres jusqu'à 20 sur deux grilles de dix"
+           "title": "Les nombres jusqu’à 20 sur deux grilles de dix"
           },
           {
            "n": 3,
@@ -254,7 +254,7 @@
           },
           {
            "n": 7,
-           "title": "Les nombres manquants jusqu'à 20"
+           "title": "Les nombres manquants jusqu’à 20"
           }
          ]
         }
@@ -272,7 +272,7 @@
        "units": [
         {
          "unit": "la-suite-des-nombres-et-le-rang-grande-section",
-         "unitTitle": "La suite des nombres : comptine, bande numérique et rang",
+         "unitTitle": "La suite des nombres : comptine, bande numérique et rang",
          "unitGrade": "K",
          "lessons": [
           {
@@ -281,7 +281,7 @@
           },
           {
            "n": 6,
-           "title": "Compter à partir d'un nombre"
+           "title": "Compter à partir d’un nombre"
           },
           {
            "n": 9,
@@ -295,12 +295,12 @@
         },
         {
          "unit": "nombres-jusqu-a-20-la-dizaine-cp",
-         "unitTitle": "Les nombres jusqu'à 20 : la dizaine",
+         "unitTitle": "Les nombres jusqu’à 20 : la dizaine",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 7,
-           "title": "Les nombres manquants jusqu'à 20"
+           "title": "Les nombres manquants jusqu’à 20"
           }
          ]
         }
@@ -323,7 +323,7 @@
        "units": [
         {
          "unit": "composer-et-decomposer-les-nombres-jusqu-a-10-grande-section",
-         "unitTitle": "Composer et décomposer les nombres jusqu'à 10",
+         "unitTitle": "Composer et décomposer les nombres jusqu’à 10",
          "unitGrade": "K",
          "lessons": [
           {
@@ -348,7 +348,7 @@
           },
           {
            "n": 6,
-           "title": "Combien sont cachés sous le gobelet ?"
+           "title": "Combien sont cachés sous le gobelet ?"
           },
           {
            "n": 8,
@@ -366,16 +366,16 @@
         },
         {
          "unit": "problemes-ajouter-retirer-partager-grande-section",
-         "unitTitle": "Résoudre des problèmes : ajouter, retirer, partager",
+         "unitTitle": "Résoudre des problèmes : ajouter, retirer, partager",
          "unitGrade": "K",
          "lessons": [
           {
            "n": 1,
-           "title": "Combien en tout ?"
+           "title": "Combien en tout ?"
           },
           {
            "n": 2,
-           "title": "Enlever : combien en reste-t-il ?"
+           "title": "Enlever : combien en reste-t-il ?"
           }
          ]
         }
@@ -393,7 +393,7 @@
        "units": [
         {
          "unit": "formes-planes-grande-section",
-         "unitTitle": "Les formes planes : reconnaître, nommer, trier",
+         "unitTitle": "Les formes planes : reconnaître, nommer, trier",
          "unitGrade": "K",
          "lessons": [
           {
@@ -425,11 +425,11 @@
          "lessons": [
           {
            "n": 3,
-           "title": "Tangram : deux et trois pièces"
+           "title": "Tangram : deux et trois pièces"
           },
           {
            "n": 4,
-           "title": "Tangram : sept pièces"
+           "title": "Tangram : sept pièces"
           }
          ]
         },
@@ -440,7 +440,7 @@
          "lessons": [
           {
            "n": 2,
-           "title": "Tangram : reconstituer des ombres"
+           "title": "Tangram : reconstituer des ombres"
           }
          ]
         }
@@ -463,7 +463,7 @@
          "lessons": [
           {
            "n": 1,
-           "title": "Qu'est-ce qui suit ?"
+           "title": "Qu’est-ce qui suit ?"
           },
           {
            "n": 2,
@@ -490,7 +490,7 @@
          "lessons": [
           {
            "n": 3,
-           "title": "Suites : il en manque deux"
+           "title": "Suites : il en manque deux"
           }
          ]
         }
@@ -583,7 +583,7 @@
        "units": [
         {
          "unit": "la-suite-des-nombres-et-le-rang-grande-section",
-         "unitTitle": "La suite des nombres : comptine, bande numérique et rang",
+         "unitTitle": "La suite des nombres : comptine, bande numérique et rang",
          "unitGrade": "K",
          "lessons": [
           {
@@ -598,7 +598,7 @@
         },
         {
          "unit": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
-         "unitTitle": "Les nombres jusqu'à 10 : ajouter et retirer",
+         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
          "unitGrade": "1",
          "lessons": [
           {
@@ -609,12 +609,12 @@
         },
         {
          "unit": "nombres-jusqu-a-20-la-dizaine-cp",
-         "unitTitle": "Les nombres jusqu'à 20 : la dizaine",
+         "unitTitle": "Les nombres jusqu’à 20 : la dizaine",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 5,
-           "title": "Une dizaine et des unités : de 11 à 19"
+           "title": "Une dizaine et des unités : de 11 à 19"
           },
           {
            "n": 6,
@@ -622,21 +622,21 @@
           },
           {
            "n": 8,
-           "title": "La droite graduée jusqu'à 30"
+           "title": "La droite graduée jusqu’à 30"
           },
           {
            "n": 9,
-           "title": "Les nombres en lettres jusqu'à 20"
+           "title": "Les nombres en lettres jusqu’à 20"
           },
           {
            "n": 10,
-           "title": "Les nombres ordinaux : premier, deuxième, troisième…"
+           "title": "Les nombres ordinaux : premier, deuxième, troisième…"
           }
          ]
         },
         {
          "unit": "calculer-jusqu-a-20-doubles-et-complements-cp",
-         "unitTitle": "Calculer jusqu'à 20 : doubles, compléments, droite graduée",
+         "unitTitle": "Calculer jusqu’à 20 : doubles, compléments, droite graduée",
          "unitGrade": "1",
          "lessons": [
           {
@@ -647,7 +647,7 @@
         },
         {
          "unit": "nombres-jusqu-a-100-cp",
-         "unitTitle": "Les nombres jusqu'à 100",
+         "unitTitle": "Les nombres jusqu’à 100",
          "unitGrade": "1",
          "lessons": [
           {
@@ -660,15 +660,15 @@
           },
           {
            "n": 3,
-           "title": "Le tableau des nombres jusqu'à 50"
+           "title": "Le tableau des nombres jusqu’à 50"
           },
           {
            "n": 4,
-           "title": "Le tableau des nombres jusqu'à 99"
+           "title": "Le tableau des nombres jusqu’à 99"
           },
           {
            "n": 6,
-           "title": "Les nombres en lettres jusqu'à 100"
+           "title": "Les nombres en lettres jusqu’à 100"
           },
           {
            "n": 7,
@@ -678,7 +678,7 @@
         },
         {
          "unit": "nombres-jusqu-a-1000-ce1",
-         "unitTitle": "Les nombres jusqu'à 1 000",
+         "unitTitle": "Les nombres jusqu’à 1 000",
          "unitGrade": "2",
          "lessons": [
           {
@@ -693,7 +693,7 @@
         },
         {
          "unit": "additionner-et-soustraire-jusqu-a-100-ce1",
-         "unitTitle": "Additionner et soustraire jusqu'à 100",
+         "unitTitle": "Additionner et soustraire jusqu’à 100",
          "unitGrade": "2",
          "lessons": [
           {
@@ -716,26 +716,26 @@
        "units": [
         {
          "unit": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
-         "unitTitle": "Les nombres jusqu'à 10 : ajouter et retirer",
+         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 3,
-           "title": "Ajouter : réunir deux collections, le signe +"
+           "title": "Ajouter : réunir deux collections, le signe +"
           },
           {
            "n": 4,
-           "title": "Retirer : barrer et soustraire"
+           "title": "Retirer : barrer et soustraire"
           },
           {
            "n": 5,
-           "title": "Écrire l'opération : choisir entre + et −"
+           "title": "Écrire l’opération : choisir entre + et −"
           }
          ]
         },
         {
          "unit": "calculer-jusqu-a-20-doubles-et-complements-cp",
-         "unitTitle": "Calculer jusqu'à 20 : doubles, compléments, droite graduée",
+         "unitTitle": "Calculer jusqu’à 20 : doubles, compléments, droite graduée",
          "unitGrade": "1",
          "lessons": [
           {
@@ -750,16 +750,16 @@
         },
         {
          "unit": "tables-d-addition-et-soustraction-cp",
-         "unitTitle": "Les tables d'addition et la soustraction",
+         "unitTitle": "Les tables d’addition et la soustraction",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 2,
-           "title": "Familles d'opérations et maisons des nombres"
+           "title": "Familles d’opérations et maisons des nombres"
           },
           {
            "n": 3,
-           "title": "Soustraire en pensant à l'addition"
+           "title": "Soustraire en pensant à l’addition"
           },
           {
            "n": 4,
@@ -767,11 +767,11 @@
           },
           {
            "n": 5,
-           "title": "Vrai ou faux ? Le signe ="
+           "title": "Vrai ou faux ? Le signe ="
           },
           {
            "n": 6,
-           "title": "Coloriage magique : additions et soustractions"
+           "title": "Coloriage magique : additions et soustractions"
           }
          ]
         },
@@ -786,24 +786,24 @@
           },
           {
            "n": 6,
-           "title": "Des groupes égaux : premiers problèmes multiplicatifs"
+           "title": "Des groupes égaux : premiers problèmes multiplicatifs"
           }
          ]
         },
         {
          "unit": "calcul-mental-tables-d-addition-ce1",
-         "unitTitle": "Calcul mental : les tables d'addition",
+         "unitTitle": "Calcul mental : les tables d’addition",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 4,
-           "title": "Familles d'opérations jusqu'à 20"
+           "title": "Familles d’opérations jusqu’à 20"
           }
          ]
         },
         {
          "unit": "la-multiplication-tables-de-2-5-et-10-ce1",
-         "unitTitle": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
+         "unitTitle": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
          "unitGrade": "2",
          "lessons": [
           {
@@ -812,7 +812,7 @@
           },
           {
            "n": 4,
-           "title": "Multiplier : groupes et grands quadrillages"
+           "title": "Multiplier : groupes et grands quadrillages"
           }
          ]
         }
@@ -830,33 +830,33 @@
        "units": [
         {
          "unit": "composer-et-decomposer-les-nombres-jusqu-a-10-grande-section",
-         "unitTitle": "Composer et décomposer les nombres jusqu'à 10",
+         "unitTitle": "Composer et décomposer les nombres jusqu’à 10",
          "unitGrade": "K",
          "lessons": [
           {
            "n": 7,
-           "title": "Combien pour faire 10 ?"
+           "title": "Combien pour faire 10 ?"
           }
          ]
         },
         {
          "unit": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
-         "unitTitle": "Les nombres jusqu'à 10 : ajouter et retirer",
+         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 1,
-           "title": "Calcul mental : lancement du rituel quotidien"
+           "title": "Calcul mental : lancement du rituel quotidien"
           },
           {
            "n": 6,
-           "title": "Faire 10 : les compléments à 10"
+           "title": "Faire 10 : les compléments à 10"
           }
          ]
         },
         {
          "unit": "calculer-jusqu-a-20-doubles-et-complements-cp",
-         "unitTitle": "Calculer jusqu'à 20 : doubles, compléments, droite graduée",
+         "unitTitle": "Calculer jusqu’à 20 : doubles, compléments, droite graduée",
          "unitGrade": "1",
          "lessons": [
           {
@@ -875,20 +875,20 @@
         },
         {
          "unit": "tables-d-addition-et-soustraction-cp",
-         "unitTitle": "Les tables d'addition et la soustraction",
+         "unitTitle": "Les tables d’addition et la soustraction",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 1,
-           "title": "D'abord jusqu'à la dizaine"
+           "title": "D’abord jusqu’à la dizaine"
           },
           {
            "n": 2,
-           "title": "Familles d'opérations et maisons des nombres"
+           "title": "Familles d’opérations et maisons des nombres"
           },
           {
            "n": 3,
-           "title": "Soustraire en pensant à l'addition"
+           "title": "Soustraire en pensant à l’addition"
           },
           {
            "n": 4,
@@ -896,7 +896,7 @@
           },
           {
            "n": 6,
-           "title": "Coloriage magique : additions et soustractions"
+           "title": "Coloriage magique : additions et soustractions"
           },
           {
            "n": 7,
@@ -906,12 +906,12 @@
         },
         {
          "unit": "calcul-mental-tables-d-addition-ce1",
-         "unitTitle": "Calcul mental : les tables d'addition",
+         "unitTitle": "Calcul mental : les tables d’addition",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 1,
-           "title": "Calcul mental : additions et soustractions jusqu'à 20"
+           "title": "Calcul mental : additions et soustractions jusqu’à 20"
           },
           {
            "n": 2,
@@ -923,7 +923,7 @@
           },
           {
            "n": 4,
-           "title": "Familles d'opérations jusqu'à 20"
+           "title": "Familles d’opérations jusqu’à 20"
           }
          ]
         }
@@ -941,7 +941,7 @@
        "units": [
         {
          "unit": "nombres-jusqu-a-20-la-dizaine-cp",
-         "unitTitle": "Les nombres jusqu'à 20 : la dizaine",
+         "unitTitle": "Les nombres jusqu’à 20 : la dizaine",
          "unitGrade": "1",
          "lessons": [
           {
@@ -952,7 +952,7 @@
         },
         {
          "unit": "nombres-jusqu-a-100-cp",
-         "unitTitle": "Les nombres jusqu'à 100",
+         "unitTitle": "Les nombres jusqu’à 100",
          "unitGrade": "1",
          "lessons": [
           {
@@ -963,7 +963,7 @@
         },
         {
          "unit": "calculer-jusqu-a-100-calcul-en-ligne-et-pose-cp",
-         "unitTitle": "Calculer jusqu'à 100 : calcul en ligne et calcul posé",
+         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
          "unitGrade": "1",
          "lessons": [
           {
@@ -990,7 +990,7 @@
         },
         {
          "unit": "additionner-et-soustraire-jusqu-a-100-ce1",
-         "unitTitle": "Additionner et soustraire jusqu'à 100",
+         "unitTitle": "Additionner et soustraire jusqu’à 100",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1021,33 +1021,33 @@
        "units": [
         {
          "unit": "composer-et-decomposer-les-nombres-jusqu-a-10-grande-section",
-         "unitTitle": "Composer et décomposer les nombres jusqu'à 10",
+         "unitTitle": "Composer et décomposer les nombres jusqu’à 10",
          "unitGrade": "K",
          "lessons": [
           {
            "n": 7,
-           "title": "Combien pour faire 10 ?"
+           "title": "Combien pour faire 10 ?"
           }
          ]
         },
         {
          "unit": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
-         "unitTitle": "Les nombres jusqu'à 10 : ajouter et retirer",
+         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 1,
-           "title": "Calcul mental : lancement du rituel quotidien"
+           "title": "Calcul mental : lancement du rituel quotidien"
           },
           {
            "n": 6,
-           "title": "Faire 10 : les compléments à 10"
+           "title": "Faire 10 : les compléments à 10"
           }
          ]
         },
         {
          "unit": "calculer-jusqu-a-20-doubles-et-complements-cp",
-         "unitTitle": "Calculer jusqu'à 20 : doubles, compléments, droite graduée",
+         "unitTitle": "Calculer jusqu’à 20 : doubles, compléments, droite graduée",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1062,18 +1062,18 @@
         },
         {
          "unit": "tables-d-addition-et-soustraction-cp",
-         "unitTitle": "Les tables d'addition et la soustraction",
+         "unitTitle": "Les tables d’addition et la soustraction",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 1,
-           "title": "D'abord jusqu'à la dizaine"
+           "title": "D’abord jusqu’à la dizaine"
           }
          ]
         },
         {
          "unit": "calculer-jusqu-a-100-calcul-en-ligne-et-pose-cp",
-         "unitTitle": "Calculer jusqu'à 100 : calcul en ligne et calcul posé",
+         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1100,12 +1100,12 @@
         },
         {
          "unit": "calcul-mental-tables-d-addition-ce1",
-         "unitTitle": "Calcul mental : les tables d'addition",
+         "unitTitle": "Calcul mental : les tables d’addition",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 1,
-           "title": "Calcul mental : additions et soustractions jusqu'à 20"
+           "title": "Calcul mental : additions et soustractions jusqu’à 20"
           },
           {
            "n": 2,
@@ -1119,7 +1119,7 @@
         },
         {
          "unit": "additionner-et-soustraire-jusqu-a-100-ce1",
-         "unitTitle": "Additionner et soustraire jusqu'à 100",
+         "unitTitle": "Additionner et soustraire jusqu’à 100",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1132,7 +1132,7 @@
           },
           {
            "n": 7,
-           "title": "S'entraîner : pyramides et labyrinthes"
+           "title": "S’entraîner : pyramides et labyrinthes"
           }
          ]
         }
@@ -1150,12 +1150,12 @@
        "units": [
         {
          "unit": "problemes-ajouter-retirer-partager-grande-section",
-         "unitTitle": "Résoudre des problèmes : ajouter, retirer, partager",
+         "unitTitle": "Résoudre des problèmes : ajouter, retirer, partager",
          "unitGrade": "K",
          "lessons": [
           {
            "n": 3,
-           "title": "Deux couleurs : combien en tout ?"
+           "title": "Deux couleurs : combien en tout ?"
           },
           {
            "n": 4,
@@ -1165,12 +1165,12 @@
         },
         {
          "unit": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
-         "unitTitle": "Les nombres jusqu'à 10 : ajouter et retirer",
+         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 7,
-           "title": "Problèmes en images : ajouter, retirer"
+           "title": "Problèmes en images : ajouter, retirer"
           }
          ]
         },
@@ -1181,7 +1181,7 @@
          "lessons": [
           {
            "n": 1,
-           "title": "Petits problèmes jusqu'à 10"
+           "title": "Petits problèmes jusqu’à 10"
           },
           {
            "n": 2,
@@ -1189,7 +1189,7 @@
           },
           {
            "n": 3,
-           "title": "Que s'est-il passé au milieu ?"
+           "title": "Que s’est-il passé au milieu ?"
           },
           {
            "n": 4,
@@ -1199,12 +1199,12 @@
         },
         {
          "unit": "resoudre-des-problemes-jusqu-a-100-ce1",
-         "unitTitle": "Résoudre des problèmes jusqu'à 100",
+         "unitTitle": "Résoudre des problèmes jusqu’à 100",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 3,
-           "title": "Problèmes de comparaison : combien de plus, de moins ?"
+           "title": "Problèmes de comparaison : combien de plus, de moins ?"
           }
          ]
         }
@@ -1227,7 +1227,7 @@
        "units": [
         {
          "unit": "mesurer-des-longueurs-et-lire-l-heure-cp",
-         "unitTitle": "Mesurer des longueurs, lire l'heure",
+         "unitTitle": "Mesurer des longueurs, lire l’heure",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1246,7 +1246,7 @@
         },
         {
          "unit": "longueurs-et-masses-ce1",
-         "unitTitle": "Longueurs et masses : mesurer, comparer, choisir l'unité",
+         "unitTitle": "Longueurs et masses : mesurer, comparer, choisir l’unité",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1275,7 +1275,7 @@
          "lessons": [
           {
            "n": 6,
-           "title": "Lourd ou léger ?"
+           "title": "Lourd ou léger ?"
           }
          ]
         }
@@ -1293,7 +1293,7 @@
        "units": [
         {
          "unit": "la-monnaie-euros-pieces-et-billets-cp",
-         "unitTitle": "La monnaie : compter et payer avec des pièces",
+         "unitTitle": "La monnaie : compter et payer avec des pièces",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1308,7 +1308,7 @@
         },
         {
          "unit": "lire-l-heure-et-rendre-la-monnaie-ce1",
-         "unitTitle": "Lire l'heure et rendre la monnaie",
+         "unitTitle": "Lire l’heure et rendre la monnaie",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1331,37 +1331,37 @@
        "units": [
         {
          "unit": "mesurer-des-longueurs-et-lire-l-heure-cp",
-         "unitTitle": "Mesurer des longueurs, lire l'heure",
+         "unitTitle": "Mesurer des longueurs, lire l’heure",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 4,
-           "title": "Lire l'heure : les heures entières"
+           "title": "Lire l’heure : les heures entières"
           },
           {
            "n": 5,
-           "title": "Placer les aiguilles : les heures entières"
+           "title": "Placer les aiguilles : les heures entières"
           }
          ]
         },
         {
          "unit": "lire-l-heure-et-rendre-la-monnaie-ce1",
-         "unitTitle": "Lire l'heure et rendre la monnaie",
+         "unitTitle": "Lire l’heure et rendre la monnaie",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 1,
-           "title": "Lire l'heure : heures pile et demies"
+           "title": "Lire l’heure : heures pile et demies"
           },
           {
            "n": 2,
-           "title": "Placer les aiguilles : et demie, et quart, moins le quart"
+           "title": "Placer les aiguilles : et demie, et quart, moins le quart"
           }
          ]
         },
         {
          "unit": "l-heure-et-les-durees-ce2",
-         "unitTitle": "L'heure et les durées",
+         "unitTitle": "L’heure et les durées",
          "unitGrade": "3",
          "lessons": [
           {
@@ -1370,7 +1370,7 @@
           },
           {
            "n": 4,
-           "title": "L'heure en lettres"
+           "title": "L’heure en lettres"
           }
          ]
         }
@@ -1393,7 +1393,7 @@
        "units": [
         {
          "unit": "se-reperer-et-reconnaitre-les-figures-planes-cp",
-         "unitTitle": "Se repérer dans l'espace, reconnaître les figures planes",
+         "unitTitle": "Se repérer dans l’espace, reconnaître les figures planes",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1402,7 +1402,7 @@
           },
           {
            "n": 4,
-           "title": "Décrire une figure : sommets et côtés"
+           "title": "Décrire une figure : sommets et côtés"
           }
          ]
         },
@@ -1413,7 +1413,7 @@
          "lessons": [
           {
            "n": 2,
-           "title": "Tangram : reconstituer des ombres"
+           "title": "Tangram : reconstituer des ombres"
           }
          ]
         },
@@ -1442,7 +1442,7 @@
        "units": [
         {
          "unit": "se-reperer-et-reconnaitre-les-figures-planes-cp",
-         "unitTitle": "Se repérer dans l'espace, reconnaître les figures planes",
+         "unitTitle": "Se repérer dans l’espace, reconnaître les figures planes",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1501,7 +1501,7 @@
          "lessons": [
           {
            "n": 5,
-           "title": "Logigrammes en images : barrer et entourer"
+           "title": "Logigrammes en images : barrer et entourer"
           }
          ]
         },
@@ -1516,7 +1516,7 @@
           },
           {
            "n": 4,
-           "title": "Logigrammes : trois indices, une réponse"
+           "title": "Logigrammes : trois indices, une réponse"
           }
          ]
         },
@@ -1531,15 +1531,15 @@
           },
           {
            "n": 2,
-           "title": "Reprise : indices oui, non et « ou »"
+           "title": "Reprise : indices oui, non et « ou »"
           },
           {
            "n": 3,
-           "title": "Logigrammes 4 × 4 : six indices"
+           "title": "Logigrammes 4 × 4 : six indices"
           },
           {
            "n": 4,
-           "title": "Logigrammes à deux critères : trois grilles"
+           "title": "Logigrammes à deux critères : trois grilles"
           }
          ]
         }
@@ -1593,12 +1593,12 @@
        "units": [
         {
          "unit": "calculer-jusqu-a-100-calcul-en-ligne-et-pose-cp",
-         "unitTitle": "Calculer jusqu'à 100 : calcul en ligne et calcul posé",
+         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 6,
-           "title": "Additionner avec le matériel : dizaines et unités"
+           "title": "Additionner avec le matériel : dizaines et unités"
           },
           {
            "n": 7,
@@ -1608,7 +1608,7 @@
         },
         {
          "unit": "nombres-jusqu-a-1000-ce1",
-         "unitTitle": "Les nombres jusqu'à 1 000",
+         "unitTitle": "Les nombres jusqu’à 1 000",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1647,7 +1647,7 @@
         },
         {
          "unit": "additionner-et-soustraire-jusqu-a-100-ce1",
-         "unitTitle": "Additionner et soustraire jusqu'à 100",
+         "unitTitle": "Additionner et soustraire jusqu’à 100",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1658,7 +1658,7 @@
         },
         {
          "unit": "calcul-pose-jusqu-a-1000-ce1",
-         "unitTitle": "Calcul posé jusqu'à 1 000",
+         "unitTitle": "Calcul posé jusqu’à 1 000",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1686,7 +1686,7 @@
          "lessons": [
           {
            "n": 5,
-           "title": "Des parts égales ?"
+           "title": "Des parts égales ?"
           },
           {
            "n": 6,
@@ -1706,7 +1706,7 @@
           },
           {
            "n": 10,
-           "title": "Trouver l'unité à partir d'une part"
+           "title": "Trouver l’unité à partir d’une part"
           }
          ]
         },
@@ -1739,7 +1739,7 @@
        "units": [
         {
          "unit": "calculer-jusqu-a-100-calcul-en-ligne-et-pose-cp",
-         "unitTitle": "Calculer jusqu'à 100 : calcul en ligne et calcul posé",
+         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1755,13 +1755,13 @@
          "lessons": [
           {
            "n": 6,
-           "title": "Des groupes égaux : premiers problèmes multiplicatifs"
+           "title": "Des groupes égaux : premiers problèmes multiplicatifs"
           }
          ]
         },
         {
          "unit": "additionner-et-soustraire-jusqu-a-100-ce1",
-         "unitTitle": "Additionner et soustraire jusqu'à 100",
+         "unitTitle": "Additionner et soustraire jusqu’à 100",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1776,7 +1776,7 @@
         },
         {
          "unit": "calcul-pose-jusqu-a-1000-ce1",
-         "unitTitle": "Calcul posé jusqu'à 1 000",
+         "unitTitle": "Calcul posé jusqu’à 1 000",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1785,13 +1785,13 @@
           },
           {
            "n": 4,
-           "title": "Opérations posées : révision"
+           "title": "Opérations posées : révision"
           }
          ]
         },
         {
          "unit": "la-multiplication-tables-de-2-5-et-10-ce1",
-         "unitTitle": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
+         "unitTitle": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1808,11 +1808,11 @@
           },
           {
            "n": 4,
-           "title": "Multiplier : groupes et grands quadrillages"
+           "title": "Multiplier : groupes et grands quadrillages"
           },
           {
            "n": 5,
-           "title": "Tourner le quadrillage : 3 × 7 = 7 × 3"
+           "title": "Tourner le quadrillage : 3 × 7 = 7 × 3"
           }
          ]
         },
@@ -1823,7 +1823,7 @@
          "lessons": [
           {
            "n": 3,
-           "title": "Pair ou impair jusqu'à 100"
+           "title": "Pair ou impair jusqu’à 100"
           }
          ]
         },
@@ -1852,7 +1852,7 @@
        "units": [
         {
          "unit": "la-multiplication-tables-de-2-5-et-10-ce1",
-         "unitTitle": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
+         "unitTitle": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1863,12 +1863,12 @@
         },
         {
          "unit": "nombres-jusqu-a-10000-ce2",
-         "unitTitle": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
+         "unitTitle": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
          "unitGrade": "3",
          "lessons": [
           {
            "n": 1,
-           "title": "Calcul mental : les tables, rituel quotidien"
+           "title": "Calcul mental : les tables, rituel quotidien"
           }
          ]
         },
@@ -1917,7 +1917,7 @@
        "units": [
         {
          "unit": "additionner-et-soustraire-jusqu-a-100-ce1",
-         "unitTitle": "Additionner et soustraire jusqu'à 100",
+         "unitTitle": "Additionner et soustraire jusqu’à 100",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1928,7 +1928,7 @@
         },
         {
          "unit": "calcul-pose-jusqu-a-1000-ce1",
-         "unitTitle": "Calcul posé jusqu'à 1 000",
+         "unitTitle": "Calcul posé jusqu’à 1 000",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1951,7 +1951,7 @@
        "units": [
         {
          "unit": "calculer-jusqu-a-100-calcul-en-ligne-et-pose-cp",
-         "unitTitle": "Calculer jusqu'à 100 : calcul en ligne et calcul posé",
+         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1974,7 +1974,7 @@
         },
         {
          "unit": "additionner-et-soustraire-jusqu-a-100-ce1",
-         "unitTitle": "Additionner et soustraire jusqu'à 100",
+         "unitTitle": "Additionner et soustraire jusqu’à 100",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1990,7 +1990,7 @@
          "lessons": [
           {
            "n": 4,
-           "title": "La moitié, le tiers, le quart d'une collection"
+           "title": "La moitié, le tiers, le quart d’une collection"
           }
          ]
         }
@@ -2008,7 +2008,7 @@
        "units": [
         {
          "unit": "problemes-ajouter-retirer-partager-grande-section",
-         "unitTitle": "Résoudre des problèmes : ajouter, retirer, partager",
+         "unitTitle": "Résoudre des problèmes : ajouter, retirer, partager",
          "unitGrade": "K",
          "lessons": [
           {
@@ -2019,7 +2019,7 @@
         },
         {
          "unit": "la-monnaie-euros-pieces-et-billets-cp",
-         "unitTitle": "La monnaie : compter et payer avec des pièces",
+         "unitTitle": "La monnaie : compter et payer avec des pièces",
          "unitGrade": "1",
          "lessons": [
           {
@@ -2034,16 +2034,16 @@
         },
         {
          "unit": "resoudre-des-problemes-jusqu-a-100-ce1",
-         "unitTitle": "Résoudre des problèmes jusqu'à 100",
+         "unitTitle": "Résoudre des problèmes jusqu’à 100",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 1,
-           "title": "Problèmes jusqu'à 100 avec un schéma en barres"
+           "title": "Problèmes jusqu’à 100 avec un schéma en barres"
           },
           {
            "n": 2,
-           "title": "Combien au début ?"
+           "title": "Combien au début ?"
           },
           {
            "n": 4,
@@ -2057,7 +2057,7 @@
         },
         {
          "unit": "la-multiplication-tables-de-2-5-et-10-ce1",
-         "unitTitle": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
+         "unitTitle": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
          "unitGrade": "2",
          "lessons": [
           {
@@ -2068,12 +2068,12 @@
         },
         {
          "unit": "longueurs-et-masses-ce1",
-         "unitTitle": "Longueurs et masses : mesurer, comparer, choisir l'unité",
+         "unitTitle": "Longueurs et masses : mesurer, comparer, choisir l’unité",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 2,
-           "title": "De combien plus long ?"
+           "title": "De combien plus long ?"
           },
           {
            "n": 3,
@@ -2083,12 +2083,12 @@
         },
         {
          "unit": "lire-l-heure-et-rendre-la-monnaie-ce1",
-         "unitTitle": "Lire l'heure et rendre la monnaie",
+         "unitTitle": "Lire l’heure et rendre la monnaie",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 6,
-           "title": "Problèmes de monnaie : le total"
+           "title": "Problèmes de monnaie : le total"
           },
           {
            "n": 7,
@@ -2103,11 +2103,11 @@
          "lessons": [
           {
            "n": 4,
-           "title": "Problèmes de monnaie : trois articles"
+           "title": "Problèmes de monnaie : trois articles"
           },
           {
            "n": 5,
-           "title": "Problèmes de monnaie : la différence"
+           "title": "Problèmes de monnaie : la différence"
           }
          ]
         }
@@ -2130,7 +2130,7 @@
        "units": [
         {
          "unit": "mesurer-des-longueurs-et-lire-l-heure-cp",
-         "unitTitle": "Mesurer des longueurs, lire l'heure",
+         "unitTitle": "Mesurer des longueurs, lire l’heure",
          "unitGrade": "1",
          "lessons": [
           {
@@ -2141,12 +2141,12 @@
         },
         {
          "unit": "longueurs-et-masses-ce1",
-         "unitTitle": "Longueurs et masses : mesurer, comparer, choisir l'unité",
+         "unitTitle": "Longueurs et masses : mesurer, comparer, choisir l’unité",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 2,
-           "title": "De combien plus long ?"
+           "title": "De combien plus long ?"
           },
           {
            "n": 3,
@@ -2168,7 +2168,7 @@
        "units": [
         {
          "unit": "longueurs-et-masses-ce1",
-         "unitTitle": "Longueurs et masses : mesurer, comparer, choisir l'unité",
+         "unitTitle": "Longueurs et masses : mesurer, comparer, choisir l’unité",
          "unitGrade": "2",
          "lessons": [
           {
@@ -2184,7 +2184,7 @@
          "lessons": [
           {
            "n": 2,
-           "title": "Lire les graduations : masses et contenances"
+           "title": "Lire les graduations : masses et contenances"
           }
          ]
         }
@@ -2202,7 +2202,7 @@
        "units": [
         {
          "unit": "la-monnaie-euros-pieces-et-billets-cp",
-         "unitTitle": "La monnaie : compter et payer avec des pièces",
+         "unitTitle": "La monnaie : compter et payer avec des pièces",
          "unitGrade": "1",
          "lessons": [
           {
@@ -2217,12 +2217,12 @@
         },
         {
          "unit": "lire-l-heure-et-rendre-la-monnaie-ce1",
-         "unitTitle": "Lire l'heure et rendre la monnaie",
+         "unitTitle": "Lire l’heure et rendre la monnaie",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 6,
-           "title": "Problèmes de monnaie : le total"
+           "title": "Problèmes de monnaie : le total"
           },
           {
            "n": 7,
@@ -2237,11 +2237,11 @@
          "lessons": [
           {
            "n": 4,
-           "title": "Problèmes de monnaie : trois articles"
+           "title": "Problèmes de monnaie : trois articles"
           },
           {
            "n": 5,
-           "title": "Problèmes de monnaie : la différence"
+           "title": "Problèmes de monnaie : la différence"
           }
          ]
         }
@@ -2259,50 +2259,50 @@
        "units": [
         {
          "unit": "mesurer-des-longueurs-et-lire-l-heure-cp",
-         "unitTitle": "Mesurer des longueurs, lire l'heure",
+         "unitTitle": "Mesurer des longueurs, lire l’heure",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 4,
-           "title": "Lire l'heure : les heures entières"
+           "title": "Lire l’heure : les heures entières"
           },
           {
            "n": 5,
-           "title": "Placer les aiguilles : les heures entières"
+           "title": "Placer les aiguilles : les heures entières"
           }
          ]
         },
         {
          "unit": "lire-l-heure-et-rendre-la-monnaie-ce1",
-         "unitTitle": "Lire l'heure et rendre la monnaie",
+         "unitTitle": "Lire l’heure et rendre la monnaie",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 1,
-           "title": "Lire l'heure : heures pile et demies"
+           "title": "Lire l’heure : heures pile et demies"
           },
           {
            "n": 2,
-           "title": "Placer les aiguilles : et demie, et quart, moins le quart"
+           "title": "Placer les aiguilles : et demie, et quart, moins le quart"
           },
           {
            "n": 3,
-           "title": "Et quart, et demie, moins le quart ?"
+           "title": "Et quart, et demie, moins le quart ?"
           },
           {
            "n": 4,
-           "title": "Heures du matin, heures de l'après-midi"
+           "title": "Heures du matin, heures de l’après-midi"
           }
          ]
         },
         {
          "unit": "l-heure-et-les-durees-ce2",
-         "unitTitle": "L'heure et les durées",
+         "unitTitle": "L’heure et les durées",
          "unitGrade": "3",
          "lessons": [
           {
            "n": 1,
-           "title": "Lire l'heure de 5 en 5 minutes"
+           "title": "Lire l’heure de 5 en 5 minutes"
           },
           {
            "n": 3,
@@ -2310,7 +2310,7 @@
           },
           {
            "n": 4,
-           "title": "L'heure en lettres"
+           "title": "L’heure en lettres"
           }
          ]
         }
@@ -2338,7 +2338,7 @@
          "lessons": [
           {
            "n": 1,
-           "title": "Plat ou en volume ?"
+           "title": "Plat ou en volume ?"
           },
           {
            "n": 2,
@@ -2395,7 +2395,7 @@
           },
           {
            "n": 2,
-           "title": "L'angle droit : vérifier avec l'équerre"
+           "title": "L’angle droit : vérifier avec l’équerre"
           }
          ]
         },
@@ -2406,7 +2406,7 @@
          "lessons": [
           {
            "n": 3,
-           "title": "L'angle droit à l'équerre, avant les quadrilatères"
+           "title": "L’angle droit à l’équerre, avant les quadrilatères"
           }
          ]
         }
@@ -2430,7 +2430,7 @@
          "lessons": [
           {
            "n": 5,
-           "title": "Compter les cubes d'un assemblage"
+           "title": "Compter les cubes d’un assemblage"
           }
          ]
         },
@@ -2484,7 +2484,7 @@
          "lessons": [
           {
            "n": 4,
-           "title": "Logigrammes : trois indices, une réponse"
+           "title": "Logigrammes : trois indices, une réponse"
           }
          ]
         },
@@ -2495,7 +2495,7 @@
          "lessons": [
           {
            "n": 2,
-           "title": "Reprise : indices oui, non et « ou »"
+           "title": "Reprise : indices oui, non et « ou »"
           }
          ]
         }
@@ -2549,7 +2549,7 @@
        "units": [
         {
          "unit": "nombres-jusqu-a-10000-ce2",
-         "unitTitle": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
+         "unitTitle": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
          "unitGrade": "3",
          "lessons": [
           {
@@ -2558,7 +2558,7 @@
           },
           {
            "n": 3,
-           "title": "Trouver la règle d'une suite de nombres"
+           "title": "Trouver la règle d’une suite de nombres"
           },
           {
            "n": 4,
@@ -2615,11 +2615,11 @@
           },
           {
            "n": 3,
-           "title": "Les demis : des mesures non entières"
+           "title": "Les demis : des mesures non entières"
           },
           {
            "n": 4,
-           "title": "Fractions égales : même quantité, autre nom"
+           "title": "Fractions égales : même quantité, autre nom"
           }
          ]
         }
@@ -2637,7 +2637,7 @@
        "units": [
         {
          "unit": "calcul-pose-jusqu-a-1000-ce1",
-         "unitTitle": "Calcul posé jusqu'à 1 000",
+         "unitTitle": "Calcul posé jusqu’à 1 000",
          "unitGrade": "2",
          "lessons": [
           {
@@ -2661,7 +2661,7 @@
           },
           {
            "n": 3,
-           "title": "Opérations posées : révision"
+           "title": "Opérations posées : révision"
           }
          ]
         },
@@ -2683,11 +2683,11 @@
          "lessons": [
           {
            "n": 1,
-           "title": "Partager équitablement : la division"
+           "title": "Partager équitablement : la division"
           },
           {
            "n": 2,
-           "title": "Combien de fois ? Reculer jusqu'à zéro"
+           "title": "Combien de fois ? Reculer jusqu’à zéro"
           },
           {
            "n": 3,
@@ -2695,17 +2695,17 @@
           },
           {
            "n": 4,
-           "title": "Division avec reste : grouper et partager"
+           "title": "Division avec reste : grouper et partager"
           },
           {
            "n": 5,
-           "title": "Ça tombe juste ou pas ?"
+           "title": "Ça tombe juste ou pas ?"
           }
          ]
         },
         {
          "unit": "problemes-quatre-operations-et-diagrammes-ce2",
-         "unitTitle": "Résoudre des problèmes : quatre opérations et diagrammes",
+         "unitTitle": "Résoudre des problèmes : quatre opérations et diagrammes",
          "unitGrade": "3",
          "lessons": [
           {
@@ -2714,7 +2714,7 @@
           },
           {
            "n": 2,
-           "title": "Partager ou grouper ? Problèmes mélangés"
+           "title": "Partager ou grouper ? Problèmes mélangés"
           },
           {
            "n": 5,
@@ -2729,7 +2729,7 @@
          "lessons": [
           {
            "n": 5,
-           "title": "La fraction d'une collection"
+           "title": "La fraction d’une collection"
           }
          ]
         }
@@ -2747,7 +2747,7 @@
        "units": [
         {
          "unit": "la-multiplication-tables-de-2-5-et-10-ce1",
-         "unitTitle": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
+         "unitTitle": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
          "unitGrade": "2",
          "lessons": [
           {
@@ -2758,12 +2758,12 @@
         },
         {
          "unit": "nombres-jusqu-a-10000-ce2",
-         "unitTitle": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
+         "unitTitle": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
          "unitGrade": "3",
          "lessons": [
           {
            "n": 1,
-           "title": "Calcul mental : les tables, rituel quotidien"
+           "title": "Calcul mental : les tables, rituel quotidien"
           }
          ]
         },
@@ -2823,7 +2823,7 @@
        "units": [
         {
          "unit": "problemes-quatre-operations-et-diagrammes-ce2",
-         "unitTitle": "Résoudre des problèmes : quatre opérations et diagrammes",
+         "unitTitle": "Résoudre des problèmes : quatre opérations et diagrammes",
          "unitGrade": "3",
          "lessons": [
           {
@@ -2832,15 +2832,15 @@
           },
           {
            "n": 2,
-           "title": "Partager ou grouper ? Problèmes mélangés"
+           "title": "Partager ou grouper ? Problèmes mélangés"
           },
           {
            "n": 3,
-           "title": "Problèmes en deux étapes jusqu'à 1 000"
+           "title": "Problèmes en deux étapes jusqu’à 1 000"
           },
           {
            "n": 4,
-           "title": "Problèmes en deux étapes : multiplier et diviser"
+           "title": "Problèmes en deux étapes : multiplier et diviser"
           },
           {
            "n": 5,
@@ -2884,7 +2884,7 @@
          "lessons": [
           {
            "n": 1,
-           "title": "Le tour du contour : le périmètre"
+           "title": "Le tour du contour : le périmètre"
           },
           {
            "n": 2,
@@ -2931,7 +2931,7 @@
        "units": [
         {
          "unit": "la-monnaie-euros-pieces-et-billets-cp",
-         "unitTitle": "La monnaie : compter et payer avec des pièces",
+         "unitTitle": "La monnaie : compter et payer avec des pièces",
          "unitGrade": "1",
          "lessons": [
           {
@@ -2946,12 +2946,12 @@
         },
         {
          "unit": "lire-l-heure-et-rendre-la-monnaie-ce1",
-         "unitTitle": "Lire l'heure et rendre la monnaie",
+         "unitTitle": "Lire l’heure et rendre la monnaie",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 6,
-           "title": "Problèmes de monnaie : le total"
+           "title": "Problèmes de monnaie : le total"
           },
           {
            "n": 7,
@@ -2966,11 +2966,11 @@
          "lessons": [
           {
            "n": 4,
-           "title": "Problèmes de monnaie : trois articles"
+           "title": "Problèmes de monnaie : trois articles"
           },
           {
            "n": 5,
-           "title": "Problèmes de monnaie : la différence"
+           "title": "Problèmes de monnaie : la différence"
           }
          ]
         }
@@ -2988,42 +2988,42 @@
        "units": [
         {
          "unit": "mesurer-des-longueurs-et-lire-l-heure-cp",
-         "unitTitle": "Mesurer des longueurs, lire l'heure",
+         "unitTitle": "Mesurer des longueurs, lire l’heure",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 5,
-           "title": "Placer les aiguilles : les heures entières"
+           "title": "Placer les aiguilles : les heures entières"
           }
          ]
         },
         {
          "unit": "lire-l-heure-et-rendre-la-monnaie-ce1",
-         "unitTitle": "Lire l'heure et rendre la monnaie",
+         "unitTitle": "Lire l’heure et rendre la monnaie",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 2,
-           "title": "Placer les aiguilles : et demie, et quart, moins le quart"
+           "title": "Placer les aiguilles : et demie, et quart, moins le quart"
           },
           {
            "n": 3,
-           "title": "Et quart, et demie, moins le quart ?"
+           "title": "Et quart, et demie, moins le quart ?"
           }
          ]
         },
         {
          "unit": "l-heure-et-les-durees-ce2",
-         "unitTitle": "L'heure et les durées",
+         "unitTitle": "L’heure et les durées",
          "unitGrade": "3",
          "lessons": [
           {
            "n": 1,
-           "title": "Lire l'heure de 5 en 5 minutes"
+           "title": "Lire l’heure de 5 en 5 minutes"
           },
           {
            "n": 2,
-           "title": "Lire l'heure à la minute près"
+           "title": "Lire l’heure à la minute près"
           },
           {
            "n": 3,
@@ -3031,7 +3031,7 @@
           },
           {
            "n": 5,
-           "title": "Combien de temps est passé ?"
+           "title": "Combien de temps est passé ?"
           },
           {
            "n": 6,
@@ -3070,7 +3070,7 @@
          "lessons": [
           {
            "n": 4,
-           "title": "Les quadrilatères : carré et rectangle"
+           "title": "Les quadrilatères : carré et rectangle"
           }
          ]
         },
@@ -3081,7 +3081,7 @@
          "lessons": [
           {
            "n": 1,
-           "title": "Axe de symétrie ou pas ?"
+           "title": "Axe de symétrie ou pas ?"
           },
           {
            "n": 2,
@@ -3093,11 +3093,11 @@
           },
           {
            "n": 4,
-           "title": "Symétrie : axe horizontal"
+           "title": "Symétrie : axe horizontal"
           },
           {
            "n": 5,
-           "title": "Combien d'axes de symétrie ?"
+           "title": "Combien d’axes de symétrie ?"
           }
          ]
         }
@@ -3127,12 +3127,12 @@
        "units": [
         {
          "unit": "problemes-quatre-operations-et-diagrammes-ce2",
-         "unitTitle": "Résoudre des problèmes : quatre opérations et diagrammes",
+         "unitTitle": "Résoudre des problèmes : quatre opérations et diagrammes",
          "unitGrade": "3",
          "lessons": [
           {
            "n": 6,
-           "title": "Diagrammes en barres : l'échelle de 5 en 5"
+           "title": "Diagrammes en barres : l’échelle de 5 en 5"
           },
           {
            "n": 7,
@@ -3155,11 +3155,11 @@
           },
           {
            "n": 3,
-           "title": "Logigrammes 4 × 4 : six indices"
+           "title": "Logigrammes 4 × 4 : six indices"
           },
           {
            "n": 4,
-           "title": "Logigrammes à deux critères : trois grilles"
+           "title": "Logigrammes à deux critères : trois grilles"
           }
          ]
         }

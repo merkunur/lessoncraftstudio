@@ -9,6 +9,9 @@ module.exports = {
   ROM: ['Jeg har en ball.', 'Vi leker i skogen.', 'Mor baker en kake.', 'Leo ser en frosk.', 'Katten sover på sofaen.', 'Du og jeg er venner.', 'Pappa leser en bok.', 'Vi har en rosa bil.', 'Emma går på skolen.', 'Han har en ny sekk.'],
   SAMMENSATT: [['Vi spiller fotball.', 'fotball', 'fot ball'], ['Ida har en ryggsekk.', 'ryggsekk', 'rygg sekk'], ['Der er en brannbil.', 'brannbil', 'brann bil'], ['Vi lager en snømann.', 'snømann', 'snø mann'], ['Han har en tannbørste.', 'tannbørste', 'tann børste'], ['Se, en skolebuss!', 'skolebuss', 'skole buss']],
 
+  /** two words that belong together but stay two: [right, wrong, why] */
+  TOORD: [['stor hund', 'storhund'], ['ny sekk', 'nysekk'], ['rød bil', 'rødbil'], ['god mat', 'godmat'], ['liten katt', 'litenkatt']],
+
   /** G1-708: [picture, name for the key, right sentence, wrong, wrong, verb] */
   GJOR: [
     ['activities/jumping', 'en som hopper', 'Hun hopper høyt.', 'Hun sover i senga.', 'Hun spiser en is.', 'hopper'], ['activities/biking', 'en som sykler', 'Han sykler fort.', 'Han leser en bok.', 'Han bader i en dam.', 'sykler'],
@@ -27,7 +30,7 @@ module.exports = {
     { l: ['Hei, Elias!', 'Jeg er på trening.', 'Kakene er til deg.', 'Klem fra mormor'], q: [['Hvem er lappen til?', 'Elias', 'mormor', 'Leo'], ['Hvor er mormor?', 'på trening', 'på skolen', 'på hytta']] },
   ],
   /** packing list: things that belong in the sack, and things that do not */
-  PAKK: ['flaske', 'lue', 'vott', 'sokk', 'genser', 'lykt', 'kart', 'eple', 'telt', 'støvler'], IKKE: ['tv', 'sofa', 'piano', 'seng', 'dør', 'stol', 'drage', 'traktor'],
+  PAKK: ['flaske', 'lue', 'votter', 'sokker', 'genser', 'lykt', 'kart', 'eple', 'telt', 'støvler'], IKKE: ['tv', 'sofa', 'piano', 'seng', 'dør', 'stol', 'drage', 'traktor'],
 
   /** G1-750: three pictures and the words that help */
   TRI: [
@@ -59,12 +62,12 @@ module.exports = {
     { p: 'ugle', dyr: 'ugler', f: { t: 'Una liker ikke natta', l: ['Ugla Una er redd om natta.', '«Kan noen tenne en lampe?» spør hun.', 'Da kommer månen fram.', '«Takk!» sier Una.'] }, s: { t: 'Ugler', l: ['Mange ugler er våkne om natta.', 'De spiser mus.', 'Fjærene er myke.', 'De har store øyne.'] }, q: [['Hva spiser ugler?', 'mus', 'kaker', 'løv'], ['Hva spør Una etter?', 'en lampe', 'en lue', 'en sang']] },
   ],
   /** single sentences: s = from a fact text, f = from a story */
-  SLAG: [['Reven har en lang og myk hale.', 's'], ['«Jeg vil bli konge!» sier reven.', 'f'], ['En frosk legger egg i en dam.', 's'], ['Frosken tar på seg hatten og går.', 'f'], ['Epler vokser på trær.', 's'], ['En elg spiser kvister.', 's'], ['Elgen ringer til mormor.', 'f'], ['En maur har seks bein.', 's'], ['Bussen er sint og vil ikke stoppe.', 'f']],
+  SLAG: [['Rever har lang og myk hale.', 's'], ['«Jeg vil bli konge!» sier reven.', 'f'], ['En frosk legger egg i en dam.', 's'], ['Frosken tar på seg hatten og går.', 'f'], ['Epler vokser på trær.', 's'], ['En elg spiser kvister.', 's'], ['Elgen ringer til mormor.', 'f'], ['En maur har seks bein.', 's'], ['Bussen er sint og vil ikke stoppe.', 'f']],
 
   /** G1-745: fact texts; q = questions, ja = [statement, true?] */
   FAKTA: [
     { t: 'Reven', p: 'rev', l: ['Reven bor i skogen.', 'Noen rever bor i byen.', 'Halen er lang og myk.', 'Reven spiser mus, egg og bær.', 'Den kan høre en mus langt unna.', 'Ungene kommer om våren. De heter valper.'], q: [['Hva er lang og myk?', 'halen', 'nesa', 'magen'], ['Hva spiser reven?', 'mus, egg og bær', 'gress og løv', 'bare fisk'], ['Hva heter ungene?', 'valper', 'lam', 'kalver'], ['Når kommer ungene?', 'om våren', 'om høsten', 'om vinteren']], ja: [['Rever kan bo i byen.', true], ['Reven har ingen hale.', false], ['Reven kan høre mus.', true], ['Reven spiser bare gress.', false]] },
-    { t: 'Elgen', p: 'elg', l: ['Elgen er størst av alle i skogen.', 'Den har lange bein.', 'Den spiser blader, bark og kvister.', 'Hannen har gevir. Det faller av om vinteren.', 'Elgen er god til å svømme.', 'Ungen til elgen er en kalv.'], q: [['Hvor bor elgen?', 'i skogen', 'i en dam', 'i et reir'], ['Hva spiser elgen?', 'blader, bark og kvister', 'mus og egg', 'fisk'], ['Hvem har gevir?', 'hannen', 'ungen', 'alle elger'], ['Hva er ungen?', 'en kalv', 'en valp', 'et lam']], ja: [['Elgen kan svømme.', true], ['Elgen er liten.', false], ['Hannen har gevir.', true], ['Elgen har korte bein.', false]] },
+    { t: 'Elgen', p: 'elg', l: ['Elgen er størst av alle i skogen.', 'Den har lange bein.', 'Den spiser blader, bark og kvister.', 'Hannen har gevir. Det faller av om vinteren.', 'Elgen er god til å svømme.', 'Ungen til elgen er en kalv.'], q: [['Hvor bor elgen?', 'i skogen', 'i en dam', 'i et reir'], ['Hva spiser elgen?', 'blader, bark og kvister', 'mus og egg', 'fisk'], ['Hvem har gevir?', 'hannen', 'ungen', 'alle elger'], ['Hva kaller vi ungen til elgen?', 'en kalv', 'en valp', 'et lam']], ja: [['Elgen kan svømme.', true], ['Elgen er liten.', false], ['Hannen har gevir.', true], ['Elgen har korte bein.', false]] },
     { t: 'Selen', p: 'sel', sammen: ['kysten'], l: ['Selen bor langs kysten.', 'Den spiser fisk.', 'Når den skal puste, stikker den nesa opp.', 'Selen kan ligge på en stein og sole seg.', 'Selen har et tykt lag med spekk.', 'Det varmer.'], q: [['Hvor bor selen?', 'langs kysten', 'i skogen', 'i en tue'], ['Hva spiser selen?', 'fisk', 'gress', 'nøtter'], ['Hva gjør selen når den skal puste?', 'Den stikker nesa opp.', 'Den graver et hull.', 'Den sover.'], ['Hva har selen et tykt lag av?', 'spekk', 'snø', 'ull']], ja: [['Selen spiser fisk.', true], ['Selen bor i et tre.', false], ['Selen kan ligge på en stein.', true], ['Selen spiser gress.', false]] },
     { t: 'Frosken', p: 'frosk', l: ['Mange frosker er brune eller grønne.', 'Om våren legger frosken egg i en dam.', 'Ut av eggene kommer rumpetroll.', 'De har hale, men ikke bein.', 'Så kommer beina, og halen blir borte.', 'Frosken tar fluer med tunga.'], q: [['Hvor legger frosken egg?', 'i en dam', 'i et tre', 'i en tue'], ['Hva kommer ut av eggene?', 'rumpetroll', 'maur', 'larver'], ['Hva blir borte?', 'halen', 'beina', 'tunga'], ['Hva tar frosken med tunga?', 'fluer', 'bær', 'fisk']], ja: [['Rumpetroll har hale.', true], ['Frosken legger egg i snøen.', false], ['Frosken spiser fluer.', true], ['Frosken tar fisk med tunga.', false]] },
     { t: 'Piggsvin', p: 'piggsvin', l: ['Piggsvin har mange pigger på ryggen.', 'Er de redde, ruller de seg sammen til en ball.', 'De er ute om natta.', 'De spiser biller, larver og snegler.', 'Hele vinteren sover de.', 'Da ligger de i en haug med løv.'], q: [['Hva har piggsvin på ryggen?', 'pigger', 'fjær', 'ull'], ['Når er de ute?', 'om natta', 'bare om vinteren', 'aldri'], ['Hva spiser de?', 'biller, larver og snegler', 'gress og løv', 'kongler'], ['Hva gjør de om vinteren?', 'De sover.', 'De svømmer.', 'De flyr bort.']], ja: [['Piggsvin kan rulle seg sammen.', true], ['Piggsvin er ute når det er vinter.', false], ['Piggsvin spiser snegler.', true], ['Piggsvin har fjær på ryggen.', false]] },
@@ -72,11 +75,11 @@ module.exports = {
 
   /** G1-746: a small page with heading, picture and caption */
   SIDE: [
-    { over: 'Sauer', p: 'sau', l: ['Sauer har tykk ull.', 'Vi klipper ulla og lager garn.', 'Da kan vi strikke en genser.'], bt: 'En sau med mye ull', btx: ['En ku som sover bak en stein', 'En bil i byen'], ox: ['Biler', 'Vinter'] },
-    { over: 'Epler', p: 'eple', l: ['Epler vokser på trær.', 'De er modne om høsten.', 'Vi kan spise dem eller lage saft.'], bt: 'Et modent eple', btx: ['En stor fisk i en dam', 'Et tomt glass'], ox: ['Fisker', 'Sokker'] },
-    { over: 'Telt', p: 'telt', l: ['Et telt er som et lite hus av tøy.', 'Vi setter det opp med stenger.', 'I et telt kan du sove på tur.'], bt: 'Et telt som er satt opp', btx: ['En katt som sover på en stol', 'To støvler'], ox: ['Frukt', 'Fugler'] },
-    { over: 'Måker', p: 'måke', sammen: ['kysten'], l: ['Mange måker bor langs kysten.', 'De spiser fisk, egg og larver.', 'Unge måker er brune.'], bt: 'En måke', btx: ['En maur', 'En sommerfugl'], ox: ['Tog', 'Epler'] },
-    { over: 'Kaniner', p: 'kanin', l: ['Kaniner har lange ører.', 'De spiser gress og løv.', 'De graver ganger der de bor.'], bt: 'En kanin med lange ører', btx: ['En løve som brøler høyt', 'En rosa genser'], ox: ['Løver', 'Leker'] },
+    { over: 'Sauer', p: 'sau', l: ['Sauer har tykk ull.', 'Vi klipper ulla og lager garn.', 'Da kan vi strikke en genser.'], bt: 'En sau med mye ull', btx: ['En ku som sover bak en stein', 'En bil i byen'], ox: ['Kuer', 'Garn'] },
+    { over: 'Epler', p: 'eple', l: ['Epler vokser på trær.', 'De er modne om høsten.', 'Vi kan spise dem eller lage saft.'], bt: 'Et modent eple', btx: ['En stor fisk i en dam', 'Et tomt glass'], ox: ['Pærer', 'Saft'] },
+    { over: 'Telt', p: 'telt', l: ['Et telt er som et lite hus av tøy.', 'Vi setter det opp med stenger.', 'I et telt kan du sove på tur.'], bt: 'Et telt som er satt opp', btx: ['En katt som sover på en stol', 'To støvler'], ox: ['Hytter', 'Skog'] },
+    { over: 'Måker', p: 'måke', sammen: ['kysten'], l: ['Mange måker bor langs kysten.', 'De spiser fisk, egg og larver.', 'Unge måker er brune.'], bt: 'En måke', btx: ['En maur', 'En løve'], ox: ['Fisker', 'Ugler'] },
+    { over: 'Kaniner', p: 'kanin', l: ['Kaniner har lange ører.', 'De spiser gress og løv.', 'De graver ganger der de bor.'], bt: 'En kanin med lange ører', btx: ['En løve som brøler høyt', 'En rosa genser'], ox: ['Harer', 'Gress'] },
   ],
 
   /** G1-747: what a reader says, and the trick it is */
@@ -93,9 +96,9 @@ module.exports = {
 
   /** G1-749: picture instructions; the drawings are made in the page module */
   OPPSKRIFT: [
-    { t: 'Mat til fuglene', k: 'fugl', trenger: ['en tom melkekartong', 'saks', 'en pinne', 'frø', 'snor'], l: ['Klipp et hull.', 'Stikk inn en pinne.', 'Ha frø i kartongen.', 'Heng den opp.'], q: [['Hva skal du klippe?', 'et hull', 'en pinne', 'en buss'], ['Hvor skal du ha frø?', 'i kartongen', 'i senga', 'i en sokk']], merk: 'Bruk ferdig fuglefrø uten nøtter hvis noen i klassen er allergisk. En voksen hjelper med å klippe. Heng materen høyt, og skyll den ofte.' },
+    { t: 'Mat til fuglene', k: 'fugl', trenger: ['en tom melkekartong', 'saks', 'en pinne', 'frø', 'snor'], l: ['Klipp et hull.', 'Stikk inn en pinne.', 'Ha frø i kartongen.', 'Heng den opp.'], q: [['Hva skal du klippe?', 'et hull', 'en pinne', 'en buss'], ['Hvor skal du ha frø?', 'i kartongen', 'i senga', 'i en sokk']], merk: 'Bruk ferdig fuglefrø uten nøtter hvis noen i klassen er allergisk. En voksen hjelper med å klippe. Heng materen høyt, og skyll den ofte. Fuglene trenger maten mest om vinteren. Lag materen nå, og heng den opp når det blir kaldt.' },
     { t: 'Så karse', k: 'karse', trenger: ['en kopp', 'bomull', 'karsefrø', 'vann'], l: ['Ha bomull i koppen.', 'Hell på litt vann.', 'Dryss på frø.', 'Vent i en uke. Klipp og spis!'], q: [['Hva skal du ha i koppen først?', 'bomull', 'frø', 'suppe'], ['Hvor lenge skal du vente?', 'en uke', 'en time', 'et år']], merk: 'Hold bomullen fuktig og sett koppen i vinduet. Karse er klar etter omtrent en uke. Sjekk allergier i klassen før dere smaker.' },
-    { t: 'Lag en rasle', k: 'rasle', trenger: ['en tom flaske', 'ris', 'tape', 'papir'], l: ['Hell ris i flaska.', 'Skru på korken.', 'Lim på papir.', 'Rist og syng!'], q: [['Hva skal du ha i flaska?', 'ris', 'vann', 'melk'], ['Hva gjør du til slutt?', 'Rister og synger.', 'Spiser.', 'Sover.']], merk: 'Bruk en liten, tom flaske med skrukork, og la en voksen skru til. Riskornene er ikke til å spise.' },
+    { t: 'Lag en rasle', k: 'rasle', trenger: ['en tom flaske', 'ris', 'teip', 'papir'], l: ['Hell ris i flaska.', 'Skru på korken.', 'Fest papir med teip.', 'Rist og syng!'], q: [['Hva skal du ha i flaska?', 'ris', 'vann', 'melk'], ['Hva gjør du til slutt?', 'Rister og synger.', 'Spiser.', 'Sover.']], merk: 'Bruk en liten, tom flaske med skrukork, og la en voksen skru til. Riskornene er ikke til å spise.' },
   ],
 
   /** G1-970: [sign, what it tells us, wrong, wrong] */

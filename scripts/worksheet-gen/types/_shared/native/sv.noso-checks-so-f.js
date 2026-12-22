@@ -206,7 +206,7 @@ module.exports = batch('so-f', true, {
     P('Vad är bara något man vill ha?', ['At the Supermarket/candy=(godis)', 'At the Supermarket/water=(vatten)', 'At the Supermarket/bread=(bröd)']),
     P('Vad är bara något man vill ha?', ['around the house/television=(teve)', 'clothing/shirt=(tröja)', 'miscellaneous/house=(hus)']),
     P('Det är kallt ute. Vad behöver du?', ['clothing/jacket=(jacka)', 'toys/balloon=(ballong)', 'toys/ball=(boll)']),
-    Y('Tröjan har ett hål. Man kan laga den.', true, 'clothing/shirt'),
+    Y('Skjortan har ett hål. Man kan laga den.', true, 'clothing/shirt'),
     Y('Man kan låna en bok i stället för att köpa den.', true, 'classroom/book'),
     Y('Alla måste ha en teve för att leva.', false, 'around the house/television'),
     Y('När en leksak går sönder måste man alltid köpa en ny.', false),

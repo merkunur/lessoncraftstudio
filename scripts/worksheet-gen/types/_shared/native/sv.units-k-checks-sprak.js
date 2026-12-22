@@ -26,6 +26,18 @@ const M = (ord, var_, yn, p) => Y(`Hör du mmm ${var_} i ordet ${ord}?`, yn, p);
 
 /** ritade scener är bredare än föremål: två val 118 px breda, tre val 88 px */
 const roomy = (defs) => { for (const d of Object.values(defs)) for (const it of d.items) if (it.pics) for (const p of it.pics) if (p.scene) p.wide = it.pics.length === 2 ? 118 : 88; return defs; };
+/** så många rutor som ord (rutor, inga siffror: en siffra som svar läses som en räkneuppgift) */
+const siffra = (n) => ({ w: `(${['', 'en ruta', 'två rutor', 'tre rutor', 'fyra rutor'][n]})`, wide: 74, html: () => `<svg width="74" height="28" viewBox="0 0 74 28" aria-hidden="true">${Array.from({ length: n }, (_, i) => `<rect x="${37 - n * 9 + i * 18 + 1}" y="6" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#3A3530" stroke-width="2.4"/>`).join('')}</svg>` });
+/** en lapp med skrivna ord, tydligt mellanrum mellan orden (en bild: orden på lappen är ingen text i frågan) */
+const lapp = (ord) => {
+  const cw = 13.4, gap = 18, w = Math.round(ord.join('').length * cw + (ord.length - 1) * gap + 28); let x = 14;
+  const t = ord.map((o) => { const at = x + (o.length * cw) / 2; x += o.length * cw + gap; return `<text x="${at}" y="27" text-anchor="middle" textLength="${(o.length * cw - 2).toFixed(0)}" font-family="Verdana,Arial,sans-serif" font-weight="700" font-size="19" fill="#3A3530">${o}</text>`; }).join('');
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="40" viewBox="0 0 ${w} 40"><rect x="1.5" y="1.5" width="${w - 3}" height="37" rx="7" fill="#FFFDF8" stroke="#C8BFAE" stroke-width="2.4"/>${t}</svg>`;
+  return { w: `(${ord.join(' ')})`, wide: w, top: true, html: () => `<img alt="" width="${w}" height="40" src="data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg).replace(/'/g, '%27')}">` };
+};
+/** en boksida med tre rader och en prick */
+const sida = (x, y, w) => ({ w: `(${w})`, html: (px) => `<svg width="${px}" height="${px}" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="6" width="84" height="88" rx="4" fill="#FFFFFF" stroke="#3A3530" stroke-width="3"/>${[24, 51, 78].map((h) => `<path d="M20 ${h} H80" stroke="#8A8F94" stroke-width="5" stroke-dasharray="14 7"/>`).join('')}<circle cx="${x}" cy="${y}" r="8" fill="#E53935" stroke="#3A3530" stroke-width="2"/></svg>` });
+
 module.exports = batch('units-k-sprak', true, roomy({
   /* ------------------------------------------------ Lyssnalekar */
   'K-903': { items: [
@@ -359,6 +371,36 @@ module.exports = batch('units-k-sprak', true, roomy({
     T('Musen skulle ut och segla, men det blåste för mycket. Då byggde den ett litet hus av en kartong och lekte inne i stället.', P('Hur var vädret?', [O('vind', 'blåsigt'), 'weather/sunny=(soligt)', 'weather/snowflake=(snö)'])),
     T('Räven hade bakat en stor tårta. Den skulle bort till björnen, som fyllde år. Björnen blev så glad att han dansade.', P('Vad gjorde björnen när han blev glad?', ['activities/dancing=(dansade)', 'activities/fishing=(fiskade)', 'activities/reading=(läste)'])),
   ] },
+  'K-907': { items: [
+    P('Vi ritar en ruta för varje ord på lappen. Hur många rutor blir det?', [siffra(2), siffra(1), siffra(3)], lapp(['jag', 'hoppar'])),
+    P('Vi ritar en ruta för varje ord på lappen. Hur många rutor blir det?', [siffra(3), siffra(2), siffra(4)], lapp(['vi', 'åkte', 'tåg'])),
+    P('Vi ritar en ruta för varje ord på lappen. Hur många rutor blir det?', [siffra(1), siffra(2), siffra(3)], lapp(['sommar'])),
+    P('Vi ritar en ruta för varje ord på lappen. Hur många rutor blir det?', [siffra(3), siffra(1), siffra(2)], lapp(['solen', 'är', 'varm'])),
+    P('Var börjar vi läsa på sidan? Titta efter pricken.', [sida(20, 24, 'pricken överst till vänster'), sida(80, 78, 'pricken längst ner till höger'), sida(50, 51, 'pricken i mitten')]),
+    P('Vad använder vi när vi skriver?', ['around the house/pencil=(penna)', 'around the house/bowl=(skål)', 'around the house/chair=(stol)']),
+    Y('Det jag berättar kan bli skrift på ett papper.', true),
+    Y('Vi läser raden från vänster till höger.', true),
+    Y('När vi läser vår bok en gång till står det andra ord i den.', false),
+    Y('Mellan två ord är det ett litet mellanrum.', true, lapp(['min', 'hund'])),
+    Y('På lappen står det bara ett ord.', false, lapp(['vi', 'badar'])),
+    Y('Bara vuxna får hitta på en bok.', false),
+  ] },
+  // (samma kort som sv-check-items.js, i den här satsens form: två sorters kort på samma blad stör varandras mått)
+  'K-743': { items: (() => {
+    const px = { stor: 84, mellan: 56, liten: 34 };
+    const o = (at, k, w) => ({ w: `(${k} ${w})`, wide: 86, html: () => `<div style="width:86px;height:86px;display:flex;align-items:flex-end;justify-content:center">${KIT.picImg(at, px[k], 'data-sv-size="' + k + '"')}</div>` });
+    const T = [['farm animals/goat', 'bock', 'bocken'], ['camping/bear', 'björn', 'björnen'], ['around the house/bowl', 'skål', 'skålen'], ['around the house/chair', 'stol', 'stolen'], ['around the house/bed', 'säng', 'sängen']];
+    return T.flatMap(([at, w, def]) => [
+      P(`Vilken är den största ${def}?`, [o(at, 'stor', w), o(at, 'mellan', w), o(at, 'liten', w)]),
+      P(`Vilken är den minsta ${def}?`, [o(at, 'liten', w), o(at, 'mellan', w), o(at, 'stor', w)]),
+    ]).concat([
+      P('Vilken av bockarna Bruse går först över bron?', [o(T[0][0], 'liten', 'bock'), o(T[0][0], 'mellan', 'bock'), o(T[0][0], 'stor', 'bock')]),
+      Y('Under bron bor ett troll.', true),
+      Y('Guldlock träffar tre bockar.', false),
+      Y('Den stora björnen har den minsta skålen.', false),
+      Y('Guldlock somnar i den lilla sängen.', true),
+    ]);
+  })() },
   'K-744': { items: [
     P('Vad finns på riktigt?', ['zoo animals/bear=(björn)', 'Things That Fly/dragon=(drake)', 'miscellaneous/ghost=(spöke)']),
     P('Vad finns bara i sagor?', ['Things That Fly/dragon=(drake)', 'zoo animals/lion=(lejon)', 'zoo animals/giraffe=(giraff)']),

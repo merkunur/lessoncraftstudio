@@ -75,6 +75,8 @@ const levelSetPool = (pool, theme, loc) => pool.filter((e) => !refusedPicture(th
  */
 const twoWays = (e, loc) => UNAIDED_KEYS.has(e.vocabKey) ||
   (loc === 'de' && e.rows.length >= 2 && e.chunks.length >= 2 && e.chunks[e.chunks.length - 2] === 'e' && e.chunks[e.chunks.length - 1] === 'r');
+/** (2026-12-22, the Swedish defect batch) the floor is a stock of words for a whole set; a Swedish page needs its own cards only */
+const floorOf = (d, loc) => (loc === 'sv' ? Math.min(d.poolFloor || 0, d.cards) : d.poolFloor);
 const oneWay = (pool, loc, d) => { const p = pool.filter((e) => !twoWays(e, loc)); return p.length >= Math.max(d.cards, d.poolFloor || 0) ? p : pool; };
 /** The sounds as the page shows them: de keeps the vocab capital in box 1. */
 const shownChunks = (e, cfg, loc) => (cfg.capitalBox1 ? [displayWord(e.word, loc).slice(0, [...e.chunks[0]].length), ...e.chunks.slice(1)] : e.chunks.slice());
@@ -236,7 +238,7 @@ module.exports = {
     const pool = oneWay(fresh ? levelSetPool(pool0, theme, loc) : pool0, loc, d);
     // the theme floor is the FACE pool after segmentation (design §1), enforced
     // at the shipping difficulty; d1/d3 keep the sample-or-throw guard only
-    if (d.poolFloor && pool.length < d.poolFloor) {
+    if (d.poolFloor && pool.length < floorOf(d, loc)) {
       throw new Error(`K-318: theme ${theme}/${loc} has ${pool.length} segmentable nouns < ${d.poolFloor} (refused)`);
     }
     const SC = slotCards(ctx, swapMistaught(pickCards(rng, pool, d), pool, loc, 'base'), pool, theme), picks = SC.items;
@@ -277,7 +279,7 @@ module.exports = {
     const fresh = !!ctx.fresh, keyFill = !!ctx.keyFill;
     const pool0 = eligible({ theme, loc, cfg, d, inner });
     const pool = oneWay(fresh ? levelSetPool(pool0, theme, loc) : pool0, loc, d);
-    if (d.poolFloor && pool.length < d.poolFloor) {
+    if (d.poolFloor && pool.length < floorOf(d, loc)) {
       throw new Error(`K-318/${face}: theme ${theme}/${loc} has ${pool.length} segmentable nouns < ${d.poolFloor} (refused)`);
     }
     // Count the Sounds on a NEW page: the counts dealt evenly (2026-10-06: a page of mostly 3- or 4-sound words let

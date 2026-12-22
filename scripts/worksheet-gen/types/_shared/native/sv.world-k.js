@@ -27,7 +27,7 @@ const sorting = {
   replaces: true,
   build({ difficulty, locale }, ctx) {
     const loc = String(locale || 'sv').slice(0, 2), bank = require('../../../lib/b4-common.js').bank('recycling', loc);
-    return this._buildWith({ global: require('../../../data/b4/recycling.json'), block: { ...bank, excludeItems: { ...bank.excludeItems, ...NOT_SORTED } } }, { difficulty: this.difficulty[difficulty].layout ? difficulty : Math.min(2, difficulty), locale: loc }, ctx);
+    return this._buildWith({ global: this._globalFor(bank, this.id), block: { ...bank, excludeItems: { ...bank.excludeItems, ...NOT_SORTED } } }, { difficulty: this.difficulty[difficulty].layout ? difficulty : Math.min(2, difficulty), locale: loc }, ctx);
   },
 };
 Object.assign(module.exports, { 'K-357': sorting, 'K-366': sorting });

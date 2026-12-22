@@ -740,6 +740,22 @@
    ],
    "by": "code"
   },
+  "P:how-many-are-we": {
+   "rows": [
+    {
+     "id": "K.CC.B.5",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "P-MATH 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "P:harvest-table-count": {
    "none": "the point names no standard of these documents (\"READINESS:harvest-table-count\")",
    "by": "code"
@@ -748,6 +764,34 @@
    "none": "the point names no standard of these documents (\"READINESS:kitchen-lab\")",
    "by": "code"
   },
+  "P:nature-pattern-mat": {
+   "rows": [
+    {
+     "id": "P-MATH 7",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "P:build-like-the-picture": {
+   "rows": [
+    {
+     "id": "K.G.A.1",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "P-MATH 10",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "P:lantern-patterns": {
    "none": "the point names no standard of these documents (\"READINESS:lantern-patterns\")",
    "by": "code"
@@ -755,6 +799,60 @@
   "P:advent-wreath-count": {
    "none": "the point names no standard of these documents (\"READINESS:advent-wreath-count\")",
    "by": "code"
+  },
+  "P:lucia-procession-count": {
+   "rows": [
+    {
+     "id": "K.CC.B.5",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "P-MATH 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "P:bird-table-count": {
+   "rows": [
+    {
+     "id": "K.CC.C.6",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "P-MATH 4",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-MATH 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "P:tree-coming-down": {
+   "rows": [
+    {
+     "id": "K.OA.A.1",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "P-MATH 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
   },
   "P:boot-pairs": {
    "none": "the point names no standard of these documents (\"READINESS:boot-pairs\")",
@@ -767,6 +865,18 @@
   "P:easter-egg-patterns": {
    "none": "the point names no standard of these documents (\"READINESS:easter-egg-patterns\")",
    "by": "code"
+  },
+  "P:flower-wreath-pattern": {
+   "rows": [
+    {
+     "id": "P-MATH 7",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "1:add-within-10-models": {
    "rows": [
@@ -3058,6 +3168,18 @@
    "none": "the point names no standard of these documents (\"READINESS:print-around-us\")",
    "by": "code"
   },
+  "K:class-tools": {
+   "rows": [
+    {
+     "id": "P-LIT 2",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:left-to-right": {
    "rows": [
     {
@@ -3148,6 +3270,18 @@
    "by": "review",
    "noneSchool": "Hearing that two words differ in one sound is a goal of the Head Start ELOF (P-LIT 1); the Common Core names no Kindergarten standard for it (RF.K.2 works with the sounds of one word)."
   },
+  "K:say-close-sounds": {
+   "rows": [
+    {
+     "id": "P-LIT 1",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:how-many-words": {
    "rows": [
     {
@@ -3232,6 +3366,22 @@
    ],
    "by": "code"
   },
+  "K:same-syllable": {
+   "rows": [
+    {
+     "id": "RF.K.2.b",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "P-LIT 1",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "K:syllable-blend-take-away-swap": {
    "rows": [
     {
@@ -3285,6 +3435,14 @@
     }
    ],
    "by": "code"
+  },
+  "K:cursive-letters": {
+   "none": "no goal of this curriculum names joined handwriting",
+   "by": "review"
+  },
+  "K:cursive-joins": {
+   "none": "no goal of this curriculum names joined handwriting",
+   "by": "review"
   },
   "K:beginning-sounds": {
    "rows": [
@@ -3401,6 +3559,28 @@
    ],
    "by": "review"
   },
+  "K:character-feelings": {
+   "rows": [
+    {
+     "id": "RL.K.3",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "P-LIT 5",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-SE 6",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "K:story-who-where": {
    "rows": [
     {
@@ -3410,6 +3590,22 @@
     }
    ],
    "by": "code"
+  },
+  "K:story-that-repeats": {
+   "rows": [
+    {
+     "id": "RL.K.2",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "P-LIT 5",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
   },
   "K:characters-in-a-play": {
    "rows": [
@@ -3458,6 +3654,16 @@
      "rel": "teaches",
      "grade": "P",
      "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:tale-characters": {
+   "rows": [
+    {
+     "id": "RL.K.3",
+     "rel": "prepares",
+     "grade": "K"
     }
    ],
    "by": "review"
@@ -3638,6 +3844,42 @@
    "none": "the point names no standard of these documents (\"READINESS:tell-an-experience\")",
    "by": "code"
   },
+  "K:say-what-i-did": {
+   "rows": [
+    {
+     "id": "L.1.1.e",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "P-LC 5",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:say-when": {
+   "rows": [
+    {
+     "id": "L.1.1.e",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "K:say-who": {
+   "rows": [
+    {
+     "id": "L.1.1.d",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "K:dictate-a-story": {
    "none": "the point names no standard of these documents (\"READINESS:dictate-a-story\")",
    "by": "code"
@@ -3700,12 +3942,32 @@
    ],
    "by": "code"
   },
+  "K:same-tale-two-languages": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "by": "review"
+  },
   "K:types-of-texts": {
    "rows": [
     {
      "id": "RL.K.5",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:text-layouts": {
+   "rows": [
+    {
+     "id": "RL.K.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-LIT 2",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "review"
@@ -4311,6 +4573,22 @@
    "none": "the point names no standard of these documents (\"READINESS:saint-martin-story\")",
    "by": "code"
   },
+  "P:song-in-pictures": {
+   "rows": [
+    {
+     "id": "RL.K.2",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "P-LIT 4",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "P:carnival-word-cards": {
    "none": "the point names no standard of these documents (\"READINESS:carnival-word-cards\")",
    "by": "code"
@@ -4398,6 +4676,21 @@
      "id": "RF.K.2.e",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "1:sound-dictation": {
+   "rows": [
+    {
+     "id": "L.1.2.e",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "L.1.2.d",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "review"
@@ -4505,6 +4798,14 @@
    ],
    "by": "code"
   },
+  "1:two-syllable-words-soft-e": {
+   "none": "a point of Dutch reading: the soft e of words like bakker, water and geluk",
+   "by": "review"
+  },
+  "1:be-ge-ver-je-ig-lijk": {
+   "none": "a point of Dutch reading: the word parts be-, ge-, ver-, -je, -ig and -lijk",
+   "by": "review"
+  },
   "1:tricky-words-said-was-of-could": {
    "rows": [
     {
@@ -4551,6 +4852,46 @@
     }
    ],
    "by": "code"
+  },
+  "1:melk-arm-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "review"
+  },
+  "1:sch-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "review"
+  },
+  "1:ng-and-nk": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "review"
+  },
+  "1:ch-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "review"
+  },
+  "1:final-d-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "review"
+  },
+  "1:final-b-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "review"
+  },
+  "1:aai-ooi-oei": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "review"
+  },
+  "1:eer-oor-eur": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "review"
+  },
+  "1:eeuw-ieuw-uw": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "review"
+  },
+  "1:auw-ouw-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "review"
   },
   "1:fix-up-strategies": {
    "none": "the point names no standard of these documents (\"READINESS:fix-up-strategies\")",
@@ -4781,6 +5122,10 @@
    ],
    "by": "code"
   },
+  "1:show-a-story-your-way": {
+   "none": "no goal of this curriculum for these grades names it closely enough to claim",
+   "by": "review"
+  },
   "1:feeling-and-sense-words": {
    "rows": [
     {
@@ -4838,6 +5183,10 @@
      "grade": "1"
     }
    ],
+   "by": "review"
+  },
+  "1:borrow-a-library-book": {
+   "none": "no goal of this curriculum for these grades names the library",
    "by": "review"
   },
   "1:my-reading-story": {
@@ -4940,6 +5289,10 @@
    "none": "the point names no standard of these documents (\"READINESS:language-awareness\")",
    "by": "code"
   },
+  "1:listen-to-nynorsk": {
+   "none": "a point of Norwegian: nynorsk, the second written form of the language",
+   "by": "review"
+  },
   "1:recite-poem": {
    "none": "the point names no standard of these documents (\"READINESS:recite\")",
    "by": "code"
@@ -4967,6 +5320,10 @@
     }
    ],
    "by": "code"
+  },
+  "1:first-double-consonants": {
+   "none": "a point of Norwegian spelling: the double consonant after a short vowel",
+   "by": "review"
   },
   "1:long-a-ai-ay": {
    "rows": [
@@ -5482,6 +5839,10 @@
    ],
    "by": "code"
   },
+  "2:one-sound-several-spellings": {
+   "none": "a point of French spelling: one sound that is written in several ways",
+   "by": "review"
+  },
   "2:short-or-long-vowel": {
    "rows": [
     {
@@ -5588,6 +5949,10 @@
   "2:sentence-types": {
    "none": "the point names no standard of these documents (\"READINESS:sentence-types\")",
    "by": "code"
+  },
+  "2:negative-exclamative": {
+   "none": "a point of French grammar: the negative and the exclamative form of the sentence",
+   "by": "review"
   },
   "2:cursive-writing": {
    "none": "A Grade 2 cursive lesson does not address a standard about printing letters, and Common Core has no cursive standard to go beyond.",
@@ -5790,6 +6155,10 @@
    ],
    "by": "review"
   },
+  "2:noun-group-agreement": {
+   "none": "a point of French grammar: determiner, noun and adjective that agree in gender and number",
+   "by": "review"
+  },
   "2:collective-nouns": {
    "rows": [
     {
@@ -5862,6 +6231,16 @@
   "2:practise-learning-words": {
    "none": "the point names no standard of these documents (\"DE D1/2.4.4.1 / DE.1-2.2.6.1 / DE.1-2.2.6.2\")",
    "by": "code"
+  },
+  "2:dictation": {
+   "rows": [
+    {
+     "id": "L.2.2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:synonyms": {
    "rows": [
@@ -5954,6 +6333,24 @@
     }
    ],
    "by": "code"
+  },
+  "2:verb-stem-ending": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "by": "review"
+  },
+  "2:verb-tenses": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "by": "review"
+  },
+  "2:change-the-tense": {
+   "rows": [
+    {
+     "id": "L.3.1.e",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "2:expansion-test": {
    "rows": [
@@ -6202,6 +6599,16 @@
    ],
    "by": "code"
   },
+  "2:rewrite-with-a-constraint": {
+   "rows": [
+    {
+     "id": "L.3.1.f",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "2:true-story-plan-draft": {
    "rows": [
     {
@@ -6433,6 +6840,16 @@
   "2:everyday-and-school-language": {
    "none": "the point names no standard of these documents (\"DE D1/2.4.2.1 / DE.1-2.1.1.4 / DE.1-2.5.2.1\")",
    "by": "code"
+  },
+  "2:language-levels": {
+   "rows": [
+    {
+     "id": "L.2.3.a",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:plan-informative-piece": {
    "rows": [
@@ -6717,6 +7134,10 @@
    ],
    "by": "code"
   },
+  "3:accents-in-closed-syllables": {
+   "none": "a point of French spelling: the accent on e and the end of the syllable",
+   "by": "review"
+  },
   "3:syllable-types-e-team-le": {
    "rows": [
     {
@@ -6785,6 +7206,10 @@
    ],
    "by": "review"
   },
+  "3:liaisons": {
+   "none": "a point of French reading aloud: the liaison between two words",
+   "by": "review"
+  },
   "3:spell-common-words": {
    "none": "the point names no standard of these documents (\"READINESS:spell-common-words\")",
    "by": "code"
@@ -6834,6 +7259,21 @@
    "none": "the point names no standard of these documents (\"DE D3/4.4.4.1 / .4.4 / DE.3.2.5.1 / .5.2 / D3/4.4.4.5\")",
    "by": "code"
   },
+  "3:dictation": {
+   "rows": [
+    {
+     "id": "L.3.2.e",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "L.3.2.f",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:compound-contractions-abbreviations": {
    "rows": [
     {
@@ -6861,6 +7301,10 @@
    "none": "A Grade 2 cursive lesson does not address a standard about printing letters, and Common Core has no cursive standard to go beyond.",
    "by": "review"
   },
+  "3:copy-with-layout": {
+   "none": "no goal of this curriculum for these grades names copying or the layout of a page",
+   "by": "review"
+  },
   "3:check-my-handwriting": {
    "none": "the point names no standard of these documents (\"DE D3/4.3.1.1 / DE.3.2.1.1 / .3 / D3/4.3.1.3 / D.2.1.k1 / D3/4.3.1.2\")",
    "by": "code"
@@ -6871,6 +7315,16 @@
      "id": "L.2.5.b",
      "rel": "teaches",
      "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "3:word-fluency": {
+   "rows": [
+    {
+     "id": "L.3.6",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "review"
@@ -7112,6 +7566,10 @@
      "grade": "3"
     }
    ],
+   "by": "review"
+  },
+  "3:who-is-it-chain": {
+   "none": "no goal of this curriculum for these grades names it closely enough to claim",
    "by": "review"
   },
   "3:setting-shapes-plot": {
@@ -7491,6 +7949,16 @@
    ],
    "by": "code"
   },
+  "3:adverbs": {
+   "rows": [
+    {
+     "id": "L.3.1.a",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:abstract-nouns": {
    "rows": [
     {
@@ -7528,6 +7996,25 @@
   "3:future-tense": {
    "none": "the point names no standard of these documents (\"READINESS:future-tense\")",
    "by": "code"
+  },
+  "3:third-group-verbs": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "by": "review"
+  },
+  "3:transform-a-text": {
+   "rows": [
+    {
+     "id": "L.3.1.e",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "L.3.1.f",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:sentence-parts": {
    "none": "the point names no standard of these documents (\"READINESS:sentence-parts\")",
@@ -7661,6 +8148,10 @@
   "3:sentence-types-and-effect": {
    "none": "the point names no standard of these documents (\"DE D3/4.4.3.9\")",
    "by": "code"
+  },
+  "3:negative-and-exclamative": {
+   "none": "a point of French grammar: the negative and the exclamative form of the sentence",
+   "by": "review"
   },
   "3:complete-sentences-with-detail": {
    "rows": [
@@ -8434,6 +8925,22 @@
    "none": "the point names no standard of these documents (\"READINESS:animals-prepare-for-winter\")",
    "by": "code"
   },
+  "P:birds-that-leave": {
+   "rows": [
+    {
+     "id": "P-SCI 3",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "P:reindeer-year": {
+   "none": "the year of the reindeer: no goal of this curriculum for these grades asks for the animals of another country",
+   "by": "review"
+  },
   "K:caring-for-animals": {
    "none": "the point names no standard of these documents (\"READINESS:caring-for-animals\")",
    "by": "code"
@@ -8752,6 +9259,10 @@
     }
    ],
    "by": "code"
+  },
+  "P:peel-to-soil": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "by": "review"
   },
   "K:sun-warms": {
    "rows": [
@@ -10944,6 +11455,10 @@
    ],
    "by": "review"
   },
+  "P:our-flag": {
+   "none": "the symbols of the Swedish state: no goal of this curriculum names them",
+   "by": "review"
+  },
   "K:our-two-flags": {
    "none": "The Texas flag is a Texas pre-K outcome; the Head Start ELOF names no social studies goal, and C3 D2.Civ.5.K-2 (the United States flag) is taught by K:our-flag.",
    "by": "review"
@@ -12852,6 +13367,22 @@
    ],
    "by": "review"
   },
+  "P:safe-at-the-water": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "prepares",
+     "grade": "P-2"
+    },
+    {
+     "id": "P-PMP 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "K:hygiene-habits": {
    "rows": [
     {
@@ -12917,6 +13448,18 @@
     }
    ],
    "by": "review"
+  },
+  "P:movement-course": {
+   "rows": [
+    {
+     "id": "P-PMP 1",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:trusted-adults": {
    "rows": [
@@ -12999,6 +13542,38 @@
      "id": "NHES.1.2.3",
      "rel": "teaches",
      "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "P:mushroom-show-an-adult": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "prepares",
+     "grade": "P-2"
+    },
+    {
+     "id": "P-PMP 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "P:bonfire-distance": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "prepares",
+     "grade": "P-2"
+    },
+    {
+     "id": "P-PMP 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "review"
@@ -14702,6 +15277,18 @@
   "K:same-different-visual": {
    "none": "the point names no standard of these documents (\"readiness: visual discrimination\")",
    "by": "code"
+  },
+  "P:my-coat-hook": {
+   "rows": [
+    {
+     "id": "P-LIT 2",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:mazes": {
    "rows": [

@@ -1145,6 +1145,22 @@
    ],
    "by": "authored"
   },
+  "P:how-many-are-we": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "JK.P.REK.2.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "P:harvest-table-count": {
    "rows": [
     {
@@ -1192,6 +1208,33 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "P:nature-pattern-mat": {
+   "rows": [
+    {
+     "id": "JK.P.REK.13.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "P:build-like-the-picture": {
+   "rows": [
+    {
+     "id": "JK.P.REK.13.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "JK.P.REK.12.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "P:lantern-patterns": {
    "rows": [
     {
@@ -1218,6 +1261,54 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "P:lucia-procession-count": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "JK.P.REK.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "P:bird-table-count": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "JK.P.REK.2.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "P:tree-coming-down": {
+   "rows": [
+    {
+     "id": "JK.P.REK.5.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "JK.P.REK.5.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "P:boot-pairs": {
    "rows": [
@@ -1256,6 +1347,17 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "P:flower-wreath-pattern": {
+   "rows": [
+    {
+     "id": "JK.P.REK.13.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "1:add-within-10-models": {
    "rows": [
@@ -3305,6 +3407,26 @@
    ],
    "by": "authored"
   },
+  "K:class-tools": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.REK.13.7",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.9.4",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:left-to-right": {
    "rows": [
     {
@@ -3502,6 +3624,26 @@
    ],
    "by": "authored"
   },
+  "K:say-close-sounds": {
+   "rows": [
+    {
+     "id": "K6.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.TAAL.7.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.3.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:how-many-words": {
    "rows": [
     {
@@ -3657,6 +3799,26 @@
    ],
    "by": "authored"
   },
+  "K:same-syllable": {
+   "rows": [
+    {
+     "id": "K6.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.TAAL.7.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.7.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:syllable-blend-take-away-swap": {
    "rows": [
     {
@@ -3782,6 +3944,36 @@
     {
      "id": "JK.K.TAAL.10.1",
      "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:cursive-letters": {
+   "rows": [
+    {
+     "id": "K3.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.TAAL.10.1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:cursive-joins": {
+   "rows": [
+    {
+     "id": "K3.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.TAAL.10.2",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -4013,6 +4205,26 @@
    ],
    "by": "authored"
   },
+  "K:character-feelings": {
+   "rows": [
+    {
+     "id": "K9.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.TAAL.6.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.6.5",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:story-who-where": {
    "rows": [
     {
@@ -4032,6 +4244,26 @@
     },
     {
      "id": "JK.K.TAAL.8.9",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:story-that-repeats": {
+   "rows": [
+    {
+     "id": "K9.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.TAAL.2.3",
      "rel": "teaches",
      "grade": "K"
     }
@@ -4152,6 +4384,21 @@
     },
     {
      "id": "JK.K.TAAL.4.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:tale-characters": {
+   "rows": [
+    {
+     "id": "K9.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.TAAL.8.2",
      "rel": "teaches",
      "grade": "K"
     }
@@ -4508,6 +4755,53 @@
    ],
    "by": "authored"
   },
+  "K:say-what-i-did": {
+   "rows": [
+    {
+     "id": "K3.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.TAAL.3.1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:say-when": {
+   "rows": [
+    {
+     "id": "JK.K.REK.13.2",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.3.4",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:say-who": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.5.3",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.3.4",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:dictate-a-story": {
    "rows": [
     {
@@ -4669,6 +4963,21 @@
    ],
    "by": "authored"
   },
+  "K:same-tale-two-languages": {
+   "rows": [
+    {
+     "id": "K7.B",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.9.3",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:types-of-texts": {
    "rows": [
     {
@@ -4699,6 +5008,26 @@
     {
      "id": "JK.K.TAAL.8.7",
      "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:text-layouts": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.TAAL.8.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.8.5",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -5628,6 +5957,22 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "P:song-in-pictures": {
+   "rows": [
+    {
+     "id": "JK.P.REK.10.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "JK.P.TAAL.3.5",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "P:carnival-word-cards": {
    "rows": [
     {
@@ -5777,6 +6122,16 @@
    ],
    "by": "authored"
   },
+  "1:sound-dictation": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:similar-sounds": {
    "rows": [
     {
@@ -5895,6 +6250,31 @@
    ],
    "by": "authored"
   },
+  "1:two-syllable-words-soft-e": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:be-ge-ver-je-ig-lijk": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "K6.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:tricky-words-said-was-of-could": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5937,6 +6317,151 @@
    "rows": [
     {
      "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:melk-arm-words": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:sch-words": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:ng-and-nk": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:ch-words": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "K6.B",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:final-d-words": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "K6.B",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:final-b-words": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "K6.B",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:aai-ooi-oei": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:eer-oor-eur": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:eeuw-ieuw-uw": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:auw-ouw-words": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "K6.B",
      "rel": "prepares",
      "grade": "1-8"
     }
@@ -6139,6 +6664,16 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "1:show-a-story-your-way": {
+   "rows": [
+    {
+     "id": "K3.B",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:feeling-and-sense-words": {
    "rows": [
     {
@@ -6184,6 +6719,16 @@
   },
   "1:book-talk": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:borrow-a-library-book": {
+   "rows": [
+    {
+     "id": "K8.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "1:my-reading-story": {
@@ -6296,6 +6841,10 @@
    ],
    "by": "authored"
   },
+  "1:listen-to-nynorsk": {
+   "none": "a point of Norwegian: nynorsk, the second written form of the language",
+   "by": "authored"
+  },
   "1:recite-poem": {
    "rows": [
     {
@@ -6338,6 +6887,10 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "1:first-double-consonants": {
+   "none": "a point of Norwegian spelling: the double consonant after a short vowel",
    "by": "authored"
   },
   "1:long-a-ai-ay": {
@@ -6724,6 +7277,10 @@
    ],
    "by": "authored"
   },
+  "2:one-sound-several-spellings": {
+   "none": "a point of French spelling: one sound that is written in several ways",
+   "by": "authored"
+  },
   "2:short-or-long-vowel": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6795,6 +7352,10 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "2:negative-exclamative": {
+   "none": "a point of French grammar: the negative and the exclamative form of the sentence",
    "by": "authored"
   },
   "2:cursive-writing": {
@@ -7023,6 +7584,16 @@
    ],
    "by": "authored"
   },
+  "2:noun-group-agreement": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:collective-nouns": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7102,6 +7673,16 @@
    ],
    "by": "authored"
   },
+  "2:dictation": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:synonyms": {
    "rows": [
     {
@@ -7166,6 +7747,24 @@
     {
      "id": "K6.A",
      "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:verb-stem-ending": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "by": "authored"
+  },
+  "2:verb-tenses": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "by": "authored"
+  },
+  "2:change-the-tense": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "prepares",
      "grade": "1-8"
     }
    ],
@@ -7349,6 +7948,10 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "2:rewrite-with-a-constraint": {
+   "none": "a point of French grammar: one word of a text changes and every word that agrees with it changes too",
    "by": "authored"
   },
   "2:true-story-plan-draft": {
@@ -7547,6 +8150,16 @@
   },
   "2:everyday-and-school-language": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:language-levels": {
+   "rows": [
+    {
+     "id": "K4.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "2:plan-informative-piece": {
@@ -7822,6 +8435,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:accents-in-closed-syllables": {
+   "none": "a point of French spelling: the accent on e and the end of the syllable",
+   "by": "authored"
+  },
   "3:syllable-types-e-team-le": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7848,6 +8465,10 @@
   },
   "3:reread-to-self-correct": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:liaisons": {
+   "none": "a point of French reading aloud: the liaison between two words",
    "by": "authored"
   },
   "3:spell-common-words": {
@@ -7893,6 +8514,16 @@
    ],
    "by": "authored"
   },
+  "3:dictation": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:compound-contractions-abbreviations": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7910,6 +8541,16 @@
     {
      "id": "K3.A",
      "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:copy-with-layout": {
+   "rows": [
+    {
+     "id": "K3.A",
+     "rel": "prepares",
      "grade": "1-8"
     }
    ],
@@ -7935,6 +8576,16 @@
     {
      "id": "K6.A",
      "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:word-fluency": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares",
      "grade": "1-8"
     }
    ],
@@ -8160,6 +8811,16 @@
     {
      "id": "K9.A",
      "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:who-is-it-chain": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares",
      "grade": "1-8"
     }
    ],
@@ -8654,6 +9315,10 @@
    ],
    "by": "authored"
   },
+  "3:adverbs": {
+   "none": "no goal of this curriculum for these grades names the adverb",
+   "by": "authored"
+  },
   "3:abstract-nouns": {
    "rows": [
     {
@@ -8689,6 +9354,20 @@
   },
   "3:future-tense": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:third-group-verbs": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "by": "authored"
+  },
+  "3:transform-a-text": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:sentence-parts": {
@@ -8816,6 +9495,10 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "3:negative-and-exclamative": {
+   "none": "a point of French grammar: the negative and the exclamative form of the sentence",
    "by": "authored"
   },
   "3:complete-sentences-with-detail": {
@@ -9949,6 +10632,25 @@
    ],
    "by": "authored"
   },
+  "P:birds-that-leave": {
+   "rows": [
+    {
+     "id": "KD40",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.16.3",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "P:reindeer-year": {
+   "none": "the year of the reindeer: no goal of this curriculum for these grades asks for the animals of another country",
+   "by": "authored"
+  },
   "K:caring-for-animals": {
    "rows": [
     {
@@ -10586,6 +11288,21 @@
      "id": "JK.K.OJW.12.4",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "P:peel-to-soil": {
+   "rows": [
+    {
+     "id": "KD39",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.P.OJW.12.2",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -13839,6 +14556,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "P:our-flag": {
+   "none": "the symbols of the Swedish state: no goal of this curriculum names them",
+   "by": "authored"
+  },
   "K:our-two-flags": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16054,6 +16775,21 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "P:safe-at-the-water": {
+   "rows": [
+    {
+     "id": "KD34",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.P.OJW.4.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:hygiene-habits": {
    "rows": [
     {
@@ -16139,6 +16875,10 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "P:movement-course": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "by": "authored"
   },
   "K:trusted-adults": {
    "rows": [
@@ -16284,6 +17024,36 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "P:mushroom-show-an-adult": {
+   "rows": [
+    {
+     "id": "KD34",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.P.OJW.4.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "P:bonfire-distance": {
+   "rows": [
+    {
+     "id": "KD34",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.P.OJW.4.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
   },
   "K:sharp-and-dangerous-things": {
    "rows": [
@@ -18061,6 +18831,17 @@
     }
    ],
    "by": "authored"
+  },
+  "P:my-coat-hook": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.7.6",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:mazes": {
    "rows": [

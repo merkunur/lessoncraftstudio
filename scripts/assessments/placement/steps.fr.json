@@ -40,12 +40,12 @@
    "K:combine-groups"
   ],
   [
-   "frk-problemes",
-   "K:take-away"
-  ],
-  [
    "frk-composer-decomposer",
    "K:number-bonds-k#composer-decomposer-6"
+  ],
+  [
+   "fr1-nombres-jusqu-a-10",
+   "1:subtract-cross-out"
   ],
   [
    "fr1-tables-addition",
@@ -61,7 +61,7 @@
   ],
   [
    "fr2-tables-addition",
-   "1:doubles-halves#tables-addition"
+   "1:fluency-within-20#tables-addition-3"
   ],
   [
    "fr2-tables-addition",
@@ -99,10 +99,6 @@
   ]
  ],
  "multiplication-facts": [
-  [
-   "fr2-multiplication",
-   "2:equal-groups-times#multiplication"
-  ],
   [
    "fr2-multiplication",
    "2:arrays"

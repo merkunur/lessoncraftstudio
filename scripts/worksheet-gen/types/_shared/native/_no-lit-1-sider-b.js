@@ -50,7 +50,8 @@ function lyttevent({ level, v }, rng) {
     X.readAloud('Les høyt', X.rows(it.map((q) => `${q.x[0]} En annen svarer: «${q.k === 2 ? q.x[2] : q.x[1]}»`)));
     h += X.sec('Lytt. Hva gjør den som svarer? Sett ring rundt tegnet.', () => X.grid(it.map((q, i) => X.card(X.row(X.num(i) + X.pick([tegn('spor', 'spør om mer'), tegn('pluss', 'legger til noe'), tegn('annet', 'snakker om noe annet')], q.k, { h: 50, minW: 66, pad: 4, gap: 10, calc: 'svartype' }), 16), H2, 64, 'padding:0 14px;')), 2, 7));
     h += X.sec('Snakk sammen i en liten gruppe. Sett en strek for hver gang.', () => X.row(['spor', 'pluss', 'vent'].map((k, i) => X.card(X.col(X.row(TEGN[k] + X.small(['jeg spurte', 'jeg la til', 'jeg ventet'][i]), 8) + `<div data-lc-open="1" style="display:flex">${X.K.drawBox(third - 26, 88, '')}</div>`, 6), third, 150, 'justify-content:center;')).join(''), 8));
-    h += X.sec('Hva lærte du av en annen? Tegn det.', () => X.draw('', 110), { grow: true });
+    const left = X.nth(X.deal(M.BYGG.filter((x) => !it.some((q) => q.x === x)), 99, 1, 'by4'), v); X.readAloud(`Les høyt i oppgave ${X.page().sec + 1}`, left[0]); X.note('I den siste oppgaven finnes det ingen fasit: Svaret er godt når det spør om det barnet sa, eller legger til noe om det samme.');
+    h += X.sec('Lytt til en setning til. Si ditt eget svar, og tegn det du sa.', () => X.draw('', 110), { grow: true });
   }
   X.note('Å bygge videre er å spørre om det den andre sa, eller å legge til noe om det samme. Gi alle tid til å tenke. Den som ikke vil si noe høyt, kan si det til én.');
   return h;
@@ -86,7 +87,7 @@ function gjorsom({ level, v }, rng) {
   else {
     const spm = { dyr: 'alle dyrene', klær: 'alt du kan ha på deg', mat: 'alt du kan spise', kjøretøy: 'alt du kan reise med' }, G = Object.keys(M.GRUPPE);
     h += X.sec('Lytt godt. Noen ganger er det mer enn ett bilde.', () => rowsOf(5, (i) => {
-      const g = G[(v + i) % 4], n = 2 + ((v + i) % 2), yes = X.deal(M.GRUPPE[g], n, v + i, 'y' + g, 2), no = X.deal(G.filter((x) => x !== g && !(g === 'mat' && x === 'dyr')).flatMap((x) => M.GRUPPE[x]), 5 - n, v * 2 + i, 'n' + g, 3), p = X.unpat(rng, yes.concat(no), (w) => yes.includes(w)), side = (v + i) % 2, e = side ? p[4] : p[0];
+      const g = G[(v + i) % 4], n = 2 + ((v + i) % 2), yes = X.deal(M.GRUPPE[g], n, v + i, 'y' + g, 2), no = X.deal(G.filter((x) => x !== g && !(g === 'mat' && x === 'dyr')).flatMap((x) => M.GRUPPE[x]).filter((w) => !(g === 'kjøretøy' && w === 'hest')), 5 - n, v * 2 + i, 'n' + g, 3), p = X.unpat(rng, yes.concat(no), (w) => yes.includes(w)), side = (v + i) % 2, e = side ? p[4] : p[0];
       return { p, say: `Sett ring rundt ${spm[g]}. Sett så kryss på bildet lengst til ${side ? 'høyre' : 'venstre'}.`, key: `ring rundt ${p.filter((w) => yes.includes(w)).map(best).join(', ')}; kryss på ${best(e)}` };
     }, 66, 88), { gap: 7 });
     h += X.sec('Gi en beskjed med to ting til en annen. Tegn det som skjedde.', () => X.draw('', 110), { grow: true });
@@ -101,9 +102,9 @@ function gjorsom({ level, v }, rng) {
 function spraak({ level, v }, rng) {
   let h = ''; const body = (bh) => svgBox(A.bodyOutline(Math.round(bh * 0.68), bh), Math.round(bh * 0.68), bh, ' data-lc-open="1" data-no-portrett="1"');
   const farger = (n, lw, lh) => X.col(Array.from({ length: n }, () => X.row(`<span data-dk-box data-lc-open="1" style="display:block;width:${lh - 8}px;height:${lh - 8}px;border:2px solid ${T.ink};border-radius:8px;box-sizing:border-box;background:#FFFFFF"></span>` + X.lines(1, { w: lw, h: lh }), 12)).join(''), 16);
-  const hilsen = (n) => X.sec('Lytt, og si hilsenen etterpå. Fargelegg dem du kjente fra før.', () => { const l = [M.HILSEN[0], M.HILSEN[1]].concat(step(M.HILSEN.slice(2), v, n - 2, 3, 'hi')); X.readAloud('Hilsenene', l.map((g) => `${g[0]}: ${g[1]}`).join(' · ')); return X.grid(l.map((g) => X.cream(X.t(g[0], 22, { read: false }), (W - 24) / 4, 48, 'justify-content:center;')), 4, 8); });
+  const hilsen = (n) => X.sec('Lytt, og si hilsenen etterpå. Fargelegg dem du kjente fra før.', () => { const l = [M.HILSEN[0], M.HILSEN[1]].concat(step(M.HILSEN.slice(2), v, n - 2, 3, 'hi')); X.readAloud('Hilsenene', l.map((g) => `${g[0]}: ${g[1]}`).join(' · ')); const si = l.filter((g) => M.SIES[g[0]]); if (si.length) X.note(`Slik sies de: ${si.map((g) => `${g[0]} ${M.SIES[g[0]]}`).join('; ')}. La gjerne en elev som kan språket, vise det hvis den vil.`); if (l.some((g) => g[0] === 'hej')) X.note('Hej sier de på både svensk og dansk.'); return X.grid(l.map((g) => X.cream(X.t(g[0], 22, { read: false }), (W - 24) / 4, 48, 'justify-content:center;')), 4, 8); });
   const tell = (n) => { const l = step(M.SNAKKER, v, n, 1, 'sn'); X.readAloud('Les høyt. Hvor mange språk bruker barnet?', X.rows(l.map((k) => k[1]))); return X.sec('Lytt. Sett en strek for hvert språk. Hvor mange er det? Skriv tallet.', () => X.row(l.map((k, i) => X.card(X.row(X.num(i) + X.col(X.t(k[0], 20, { read: false }) + `<div data-dk-box data-lc-open="1" style="width:${n > 2 ? 86 : 180}px;height:44px;border:2px dashed ${T.grid};border-radius:8px;box-sizing:border-box"></div>`, 6) + X.ans(k[2], { keyText: `${k[2]} (${k[3]})`, calc: 'spraak:' + k[0] }), 12), (W - 10 * (n - 1)) / n, 104, 'padding:0 12px;justify-content:space-between;')).join(''), 10)); };
-  if (level === 1) { h += hilsen(8); h += X.sec('Gi hvert språk du kan, sin farge. Fargelegg kroppen.', () => X.row(body(350) + X.col(farger(3, 280, 50) + X.small('Velg en farge. En voksen kan skrive hvilket språk det er.', 320), 18), 30)); h += X.sec('Hvem snakker du med? Tegn.', () => X.draw('', 90), { grow: true }); } else if (level === 2) { h += hilsen(8); h += tell(2); h += X.sec('Gi hvert språk en farge. Hvor i kroppen hører det til? Fargelegg.', () => X.row(body(350) + farger(4, 320, 46), 30)); } else {
+  if (level === 1) { h += hilsen(8); h += X.sec('Velg en farge til hvert språk du kan. Fargelegg kroppen.', () => X.row(body(350) + X.col(farger(3, 280, 50) + X.small('En voksen kan skrive hvilket språk det er.', 320), 18), 30)); h += X.sec('Hvem snakker du med? Tegn.', () => X.draw('', 90), { grow: true }); } else if (level === 2) { h += hilsen(8); h += tell(2); h += X.sec('Velg en farge til hvert språk. Hvor i kroppen hører det til? Fargelegg.', () => X.row(body(350) + farger(4, 320, 46), 30)); } else {
     h += tell(3); h += X.sec('Fargelegg språkene dine i kroppen. Skriv hvilket språk det er.', () => X.row(body(330) + farger(4, 330, 46), 30)); h += X.sec('Hvilket språk vil du lære? Hvem vil du snakke med da? Tegn.', () => X.draw('', 130), { grow: true });
   }
   X.note('Alle språk teller: norsk, dialekten hjemme, samisk, tegnspråk og alle andre språk. Ett språk er like bra som flere. Eleven bestemmer selv hva den vil vise, og ingen må fortelle om hjemmet eller si noe høyt på språket sitt. Bures er nordsamisk; lulesamisk og sørsamisk har andre hilsener.');
@@ -124,7 +125,8 @@ function uklart({ level, v }, rng) {
     X.readAloud('Forklar ordene når elevene har spurt', `${w[0]}: ${w[1]} · ${w2[0]}: ${w2[1]}`);
     h += X.sec('Lytt til to nye ord. Spør hva de betyr. Tegn det du fikk vite.', () => X.drawRow([w[0], w2[0]], 140));
     h += X.sec('Lek i par. En sier noe uklart, den andre spør. Bytt roller.', () => X.row(UK.map(([k, s]) => X.cream(X.row(TEGN[k] + ring(34) + ring(34), 14), third, 58, 'justify-content:center;')).join(''), 8));
-    h += X.sec('Når spurte du sist? Tegn det.', () => X.draw('', 80), { grow: true });
+    const e = X.nth(M.EGET, v); X.readAloud('Les høyt i den siste oppgaven', e[0]); X.note(`Spørsmål som hjelper i den siste oppgaven, er for eksempel: ${e[1]} La eleven finne spørsmålet selv.`);
+    h += X.sec('Lytt til noe som er uklart. Lag ditt eget spørsmål. Tegn det du vil vite.', () => X.draw('', 80), { grow: true });
   }
   X.note('Flere spørsmål kan hjelpe. Er en elev uenig, be om en begrunnelse: Hva var det du ikke fikk med deg? Ros den som spør; å spørre er å følge med.');
   return h;
@@ -139,9 +141,10 @@ function mening({ level, v }, rng) {
     h += X.sec('Tegn det du synes, og grunnen din. Fortell til en annen.', () => X.drawRow(['Jeg synes …', '… fordi …'], 220));
     h += X.sec('Hva syntes den andre? Fargelegg.', () => X.row([X.small('Vi synes det samme.') + ring(34), X.small('Vi synes ikke det samme.') + ring(34)].map((s) => X.cream(X.row(s, 14), H2, 54, 'justify-content:center;')).join(''), 10));
   } else {
-    h += two(6); const EGN = ['morsom', 'spennende', 'trist', 'skummel', 'fin', 'kjedelig']; X.readAloud('Ordene i ruta', EGN.join(', '));
+    h += two(4); const own = X.nth(X.rot(M.MENING, 5), v)[0]; X.readAloud(`Les høyt i oppgave ${X.page().sec + 1}`, `«${own} …»`); X.note('I oppgave 2 finnes det ingen fasit: Alle grunner som handler om boka, passer.');
+    h += X.sec('Lytt til en mening. Si en grunn selv: … fordi …', () => X.cream(X.row(X.small('Jeg sa en grunn.') + ring(34) + X.small('Jeg hørte en annen grunn.') + ring(34), 18), W, 54, 'justify-content:center;')); const EGN = ['morsom', 'spennende', 'trist', 'skummel', 'fin', 'kjedelig']; X.readAloud('Ordene i ruta', EGN.join(', '));
     h += X.sec('Velg ord som passer til boka. Fargelegg dem.', () => X.grid(X.rot(EGN, v).map((w) => X.cream(X.t(w, 20, { read: false }), third, 42, 'justify-content:center;')), 3, 7));
-    h += X.sec('Tegn grunnen din. En voksen kan skrive det du sier.', () => X.draw('Jeg synes boka var … fordi …', 130) + X.lines(2, { h: 50 }), { gap: 6 });
+    h += X.sec('Tegn grunnen din. En voksen kan skrive det du sier.', () => X.draw('Jeg synes boka var … fordi …', 84) + X.lines(2, { h: 50 }), { gap: 6 });
     h += X.sec('Spør tre i klassen. Likte de boka? Fargelegg.', () => X.row([1, 2, 3].map(() => X.card(X.row([0, 1, 2].map((m) => face(m, 38)).join(''), 12), third, 54, 'justify-content:center;')).join(''), 8));
   }
   X.note('Synes bruker vi om noe vi selv har lest, sett eller smakt. Tror bruker vi om noe vi ikke vet. En mening er aldri feil, men den blir sterkere med en grunn. Begge svarene i oppgave 1 er lov å si; bare det ene har en grunn.');
@@ -172,9 +175,9 @@ function regler({ level, v }, rng) {
 const FUE = [['lukket', 'før'], ['open', 'under'], ['ferdig', 'etter']];
 function boksamtale({ level, v }, rng) {
   let h = forklar(level === 1 ? [FUE[0], FUE[2]].map(([k, s]) => [k, s + ' lesingen']) : FUE.map(([k, s]) => [k, s + ' lesingen']));
-  const run = (kinds, per) => { const it = X.unpat(rng, kinds.flatMap((k) => step(M.BOKSPM.filter((x) => x[1] === k), v, per, 1, 'q' + k)), (x) => x[1] === 'f'), O = kinds.map((k) => FUE['fue'.indexOf(k)]); X.readAloud('Les spørsmålene', X.rows(it.map((x) => x[0]))); return X.sec('Lytt til spørsmålet. Når passer det å spørre? Sett ring rundt boka.', () => X.grid(it.map((x, i) => X.card(X.row(X.num(i) + X.pick(O.map(([k, s]) => tegn(k, s + ' lesingen')), kinds.indexOf(x[1]), { h: 50, minW: 66, pad: 4, gap: 10, calc: 'naar:' + x[0] }), 16), H2, 64, 'padding:0 14px;')), 2, 7)); };
+  const run = (kinds, per) => { const it = X.unpat(rng, kinds.flatMap((k) => step(M.BOKSPM.filter((x) => x[1] === k), v, per, 1, 'q' + k)), (x) => x[1] === kinds[0]), O = kinds.map((k) => FUE['fue'.indexOf(k)]); X.readAloud('Les spørsmålene', X.rows(it.map((x) => x[0]))); return X.sec('Lytt til spørsmålet. Når passer det å spørre? Sett ring rundt boka.', () => X.grid(it.map((x, i) => X.card(X.row(X.num(i) + X.pick(O.map(([k, s]) => tegn(k, s + ' lesingen')), kinds.indexOf(x[1]), { h: 50, minW: 66, pad: 4, gap: 10, calc: 'naar:' + x[0] }), 16), H2, 64, 'padding:0 14px;')), 2, 7)); };
   if (level === 1) { h += run(['f', 'e'], 2); h += X.sec('Se på forsiden. Hva tror du boka handler om? Tegn.', () => X.draw('Jeg tror …', 160)); h += X.sec('Hva la du merke til i boka? Tegn.', () => X.draw('Jeg la merke til …', 160), { grow: true }); } else if (level === 2) { h += run(['f', 'u', 'e'], 2); h += X.sec('Tegn i alle tre rutene mens dere leser boka.', () => X.drawRow(['Før: jeg tror …', 'Under: jeg lurer på …', 'Etter: jeg likte …'], 220)); h += X.sec('Ble det slik du trodde? Fargelegg.', () => X.row(['ja', 'litt', 'nei'].map((s) => X.cream(X.row(X.t(s, 21, { read: false }) + ring(34), 16), third, 54, 'justify-content:center;')).join(''), 8)); } else {
-    h += run(['f', 'u', 'e'], 2); h += X.sec('Lag dine egne spørsmål til boka. Tegn eller skriv.', () => FUE.map(([k, s]) => X.card(X.row(TEGN[k] + `<div style="width:106px">${X.small(s + ' lesingen')}</div>` + X.lines(1, { w: W - 204, h: 54 }), 12), W, 66, 'padding:0 12px;')).join(''), { gap: 6 }); h += X.sec('Hva lurer du fortsatt på? Tegn det.', () => X.draw('', 120), { grow: true });
+    h += X.sec('Lag et spørsmål du kan stille før du leser. Si det til en annen.', () => X.cream(X.row(TEGN.lukket + X.small('Jeg spurte.') + ring(34) + X.small('Jeg fikk høre et spørsmål.') + ring(34), 18), W, 60, 'justify-content:center;')); h += run(['u', 'e'], 2); h += X.sec('Lag ett spørsmål før, ett under og ett etter lesingen. Tegn eller skriv.', () => FUE.map(([k, s]) => X.card(X.row(TEGN[k] + `<div style="width:106px">${X.small(s + ' lesingen')}</div>` + X.lines(1, { w: W - 204, h: 54 }), 12), W, 66, 'padding:0 12px;')).join(''), { gap: 6 }); h += X.sec('Hva lurer du fortsatt på? Tegn det.', () => X.draw('', 90), { grow: true });
   }
   X.note('Velg en bok som er ny for klassen, og stopp ett eller to steder. Åpne spørsmål gir de beste samtalene: Hva tror du? Hva la du merke til? Hva lurer du på?');
   return h;
@@ -190,8 +193,8 @@ function figurer({ level, v }, rng) {
     h += X.sec('Hvem er det? Sett ring rundt bildet.', () => hvem(X.rot(F.hvem, 2 + tur * 2).slice(0, 4), 54, 70), { gap: 6 });
     h += X.sec('Hvordan ser figuren ut i hodet ditt? Tegn den du liker best.', () => X.draw('', 130), { grow: true });
   } else {
-    const l = F.sier.map((x) => ['Hvem sier ' + x[0], x[1]]);
-    h += X.sec('Hvem sier det? Sett ring rundt bildet.', () => hvem(l, 48, 60), { gap: 6 });
+    const l = F.sier;
+    h += X.sec('Hvem sier dette? Sett ring rundt bildet.', () => hvem(l, 48, 60), { gap: 6 });
     h += X.sec('Hvem passer ordet til? Sett ring rundt bildet.', () => hvem(X.rot(F.ord, tur).slice(0, 3), 48, 60), { gap: 6 });
     h += X.sec('Hva skjer dagen etter? Tegn det, og skriv hvem som er med.', () => X.draw('', 104) + X.lines(1, { h: 50 }), { gap: 6 });
   }
@@ -222,7 +225,7 @@ function lesehistorie({ level, v }, rng) {
     h += X.sec('Spør seks i klassen: Hva liker du best? Sett en strek for hvert svar.', () => K.map((k) => X.card(X.row(MED[k].html(38) + `<div style="width:120px">${X.small(MED[k].n)}</div><div data-dk-box data-lc-open="1" style="flex:1;height:34px;border:2px dashed ${T.grid};border-radius:8px;box-sizing:border-box"></div>`, 12, 'width:100%'), W, 46, 'padding:0 14px;')).join(''), { gap: 6 });
     h += gaate(4, 4); h += X.sec('Tegn den samme fortellingen som bok og som film.', () => X.drawRow(['i boka', 'i filmen'], 116)); h += X.sec('Skriv tittelen på en bok du husker.', () => X.lines(1, { h: 54 }));
   }
-  X.note('Å lytte til en lydbok og å se en film er også å møte fortellinger. Alle lesehistorier er like gode. En elev som ikke er lest for hjemme, kan tegne en fortelling fra skolen.');
+  X.note('Å lytte til en lydbok og å se en film er også å møte fortellinger. Alle lesehistorier er like gode. En elev som ikke blir lest for hjemme, kan tegne en fortelling fra skolen.');
   return h;
 }
 
@@ -241,17 +244,17 @@ function minner({ level, v }, rng) {
 }
 
 const PAGES = {
-  'G1-732': { fn: lyttevent, mode: 'lyttevent', short: 'lytte, vente på tur og bygge videre', stage: 2, aim: 'Eleven lytter til andre, venter på tur og sier noe som bygger videre på det en annen sa.', hint: 'Snakk i grupper på tre. Den som snakker, holder en liten stein og gir den videre.' },
-  'G1-737': { fn: visogfortell, mode: 'visogfortell', short: 'vis og fortell', stage: 2, aim: 'Eleven planlegger og forteller hva noe er, hvor det er fra, og hvorfor det ble valgt.', hint: 'Vis kortet ditt først: Fortell om én ting, og pek på tegnene mens du snakker.' },
-  'G1-738': { fn: gjorsom, mode: 'gjorsom', short: 'gjør som jeg sier', stage: 2, aim: 'Eleven lytter til en beskjed med to ledd og gjør det i riktig rekkefølge.', hint: 'Blir to ledd for mye, gi ett ledd først, og legg til det andre når det går lett.' },
-  'G1-680': { fn: spraak, mode: 'spraak', short: 'språkene mine', stage: 2, sensitive: true, aim: 'Eleven oppdager hvilke språk den møter, og viser dem i et språkportrett.', hint: 'Lag et portrett av deg selv først, og fortell om fargene du valgte.' },
-  'G1-795': { fn: uklart, mode: 'uklart', short: 'spør når noe er uklart', stage: 2, aim: 'Eleven merker at noe er uklart, og velger et spørsmål som hjelper.', hint: 'Heng de tre spørsmålene på veggen, og bruk dem selv når en elev sier noe du ikke forstår.' },
-  'G2-668': { fn: mening, mode: 'mening', short: 'jeg synes … fordi …', stage: 2, aim: 'Eleven sier hva den synes om en bok, og gir en grunn med fordi.', hint: 'Gjenta det eleven sier, og spør: Hvorfor synes du det? Ett ord er en god begynnelse.' },
-  'G1-736': { fn: regler, mode: 'regler', short: 'regler og rim', stage: 5, aim: 'Eleven sier en regle utenat og hører hvilke ord som rimer.', hint: 'Si regla med hviskestemme, bjørnestemme og musestemme.' },
-  'G1-733': { fn: boksamtale, mode: 'boksamtale', short: 'før, under og etter lesingen', stage: 9, aim: 'Eleven snakker om en bok før, under og etter lesingen.', hint: 'Skriv ned det barna tror på tavla, og kom tilbake til det når boka er ferdig.' },
-  'G1-734': { fn: figurer, mode: 'figurer', short: 'personene i fortellingen', stage: 9, aim: 'Eleven kjenner igjen personene i en fortelling og sier hvordan de er.', hint: 'Spør alltid videre: Hvor hørte du det i fortellingen?' },
-  'G1-735': { fn: eventyr, mode: 'eventyr', short: 'lytt og fortell igjen', stage: 9, aim: 'Eleven lytter til et eventyr og forteller det igjen i riktig rekkefølge.', hint: 'La barna spille eventyret med figurer av papir før de forteller det med ord.' },
-  'G1-966': { fn: lesehistorie, mode: 'lesehistorie', short: 'lesehistorien min', stage: 9, aim: 'Eleven forteller hvordan den har møtt fortellinger: i bildebok, lydbok, tegneserie og film.', hint: 'Legg fram en bildebok og en tegneserie, og spill ett minutt av en lydbok før dere begynner.' },
-  'G1-886': { fn: minner, mode: 'minner', short: 'det minner meg om …', stage: 9, aim: 'Eleven kobler en fortelling til noe den har opplevd selv.', hint: 'Fortell først om noe du selv husket da du leste, og vis hvor i fortellingen det var.' },
+  'G1-732': { hj: 1, fn: lyttevent, mode: 'lyttevent', short: 'lytte, vente på tur og bygge videre', stage: 2, aim: 'Eleven lytter til andre, venter på tur og sier noe som bygger videre på det en annen sa.', hint: 'Snakk i grupper på tre. Den som snakker, holder en liten stein og gir den videre.' },
+  'G1-737': { hj: 1, fn: visogfortell, mode: 'visogfortell', short: 'vis og fortell', stage: 2, aim: 'Eleven planlegger og forteller hva noe er, hvor det er fra, og hvorfor det ble valgt.', hint: 'Vis kortet ditt først: Fortell om én ting, og pek på tegnene mens du snakker.' },
+  'G1-738': { hj: 1, fn: gjorsom, mode: 'gjorsom', short: 'gjør som jeg sier', stage: 2, aim: 'Eleven lytter til en beskjed med to ledd og gjør det i riktig rekkefølge.', hint: 'Blir to ledd for mye, gi ett ledd først, og legg til det andre når det går lett.' },
+  'G1-680': { hj: 1, fn: spraak, mode: 'spraak', short: 'språkene mine', stage: 2, sensitive: true, aim: 'Eleven oppdager hvilke språk den møter, og viser dem i et språkportrett.', hint: 'Lag et portrett av deg selv først, og fortell om fargene du valgte.' },
+  'G1-795': { hj: 1, fn: uklart, mode: 'uklart', short: 'spør når noe er uklart', stage: 2, aim: 'Eleven merker at noe er uklart, og velger et spørsmål som hjelper.', hint: ['Heng spørsmålene på veggen, og bruk dem selv når en elev sier noe du ikke forstår.', 'Heng de tre spørsmålene på veggen, og bruk dem selv når en elev sier noe du ikke forstår.', 'Heng de tre spørsmålene på veggen, og bruk dem selv når en elev sier noe du ikke forstår.'] },
+  'G2-668': { hj: 1, fn: mening, mode: 'mening', short: 'jeg synes … fordi …', stage: 2, aim: 'Eleven sier hva den synes om en bok, og gir en grunn med fordi.', hint: 'Gjenta det eleven sier, og spør: Hvorfor synes du det? Ett ord er en god begynnelse.' },
+  'G1-736': { hj: 2, fn: regler, mode: 'regler', short: 'regler og rim', stage: 5, aim: 'Eleven sier en regle utenat og hører hvilke ord som rimer.', hint: 'Si regla med hviskestemme, bjørnestemme og musestemme.' },
+  'G1-733': { hj: 3, fn: boksamtale, mode: 'boksamtale', short: 'før, under og etter lesingen', stage: 9, aim: 'Eleven snakker om en bok før, under og etter lesingen.', hint: 'Skriv ned det barna tror på tavla, og kom tilbake til det når boka er ferdig.' },
+  'G1-734': { hj: 3, fn: figurer, mode: 'figurer', short: 'personene i fortellingen', stage: 9, aim: 'Eleven kjenner igjen personene i en fortelling og sier hvordan de er.', hint: 'Spør alltid videre: Hvor hørte du det i fortellingen?' },
+  'G1-735': { hj: 3, fn: eventyr, mode: 'eventyr', short: 'lytt og fortell igjen', stage: 9, aim: 'Eleven lytter til et eventyr og forteller det igjen i riktig rekkefølge.', hint: 'La barna spille eventyret med figurer av papir før de forteller det med ord.' },
+  'G1-966': { hj: 3, fn: lesehistorie, mode: 'lesehistorie', short: 'lesehistorien min', stage: 9, aim: 'Eleven forteller hvordan den har møtt fortellinger: i bildebok, lydbok, tegneserie og film.', hint: 'Legg fram en bildebok og en tegneserie, og spill ett minutt av en lydbok før dere begynner.' },
+  'G1-886': { hj: 3, fn: minner, mode: 'minner', short: 'det minner meg om …', stage: 9, aim: 'Eleven kobler en fortelling til noe den har opplevd selv.', hint: 'Fortell først om noe du selv husket da du leste, og vis hvor i fortellingen det var.' },
 };
 module.exports = { PAGES, build: D.builder(PAGES), M };

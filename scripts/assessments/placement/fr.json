@@ -39,14 +39,14 @@
      "unit": "frk-comparer-des-quantites",
      "lesson": "K:compare-groups",
      "n": 1,
-     "title": "Faire des paires : plus, moins ou autant",
+     "title": "Faire des paires : plus, moins ou autant",
      "type": "K-641",
      "grade": "K",
      "alts": [
       {
        "lesson": "K:compare-groups#comparer-des-quantites",
        "n": 2,
-       "title": "Plus ou moins ?",
+       "title": "Plus ou moins ?",
        "type": "K-008"
       },
       {
@@ -69,7 +69,7 @@
      "unit": "fr1-nombres-jusqu-a-20",
      "lesson": "K:count-forward-missing#nombres-jusqu-a-20",
      "n": 7,
-     "title": "Les nombres manquants jusqu'à 20",
+     "title": "Les nombres manquants jusqu’à 20",
      "type": "K-020",
      "grade": "1"
     },
@@ -77,7 +77,7 @@
      "unit": "fr1-nombres-jusqu-a-100",
      "lesson": "1:hundreds-chart#nombres-jusqu-a-100",
      "n": 4,
-     "title": "Le tableau des nombres jusqu'à 99",
+     "title": "Le tableau des nombres jusqu’à 99",
      "type": "G1-129",
      "grade": "1"
     },
@@ -136,7 +136,7 @@
       {
        "lesson": "K:number-bonds-k#composer-decomposer-5",
        "n": 6,
-       "title": "Combien sont cachés sous le gobelet ?",
+       "title": "Combien sont cachés sous le gobelet ?",
        "type": "K-635"
       },
       {
@@ -151,23 +151,23 @@
      "unit": "frk-problemes",
      "lesson": "K:combine-groups",
      "n": 1,
-     "title": "Combien en tout ?",
+     "title": "Combien en tout ?",
      "type": "K-028",
      "grade": "K"
     },
     {
-     "unit": "frk-problemes",
-     "lesson": "K:take-away",
-     "n": 2,
-     "title": "Enlever : combien en reste-t-il ?",
-     "type": "K-451",
-     "grade": "K"
+     "unit": "fr1-nombres-jusqu-a-10",
+     "lesson": "1:subtract-cross-out",
+     "n": 4,
+     "title": "Retirer : barrer et soustraire",
+     "type": "G1-104",
+     "grade": "1"
     },
     {
      "unit": "fr1-tables-addition",
      "lesson": "1:fluency-within-20#tables-addition",
      "n": 1,
-     "title": "D'abord jusqu'à la dizaine",
+     "title": "D’abord jusqu’à la dizaine",
      "type": "G1-439",
      "grade": "1"
     },
@@ -183,31 +183,23 @@
      "unit": "fr2-tables-addition",
      "lesson": "1:fluency-within-20#tables-addition-2",
      "n": 1,
-     "title": "Calcul mental : additions et soustractions jusqu'à 20",
+     "title": "Calcul mental : additions et soustractions jusqu’à 20",
      "type": "G1-216",
-     "grade": "2",
-     "alts": [
-      {
-       "lesson": "1:fluency-within-20#tables-addition-3",
-       "n": 2,
-       "title": "Soustraire en passant par la dizaine",
-       "type": "G1-556"
-      }
-     ]
+     "grade": "2"
     },
     {
      "unit": "fr2-tables-addition",
-     "lesson": "1:doubles-halves#tables-addition",
-     "n": 3,
-     "title": "Doubles et moitiés sans images",
-     "type": "G1-298",
+     "lesson": "1:fluency-within-20#tables-addition-3",
+     "n": 2,
+     "title": "Soustraire en passant par la dizaine",
+     "type": "G1-556",
      "grade": "2"
     },
     {
      "unit": "fr2-tables-addition",
      "lesson": "1:fact-families#tables-addition-2",
      "n": 4,
-     "title": "Familles d'opérations jusqu'à 20",
+     "title": "Familles d’opérations jusqu’à 20",
      "type": "G1-220",
      "grade": "2"
     }
@@ -229,7 +221,7 @@
      "unit": "fr1-nombres-jusqu-a-20",
      "lesson": "1:tens-and-ones",
      "n": 5,
-     "title": "Une dizaine et des unités : de 11 à 19",
+     "title": "Une dizaine et des unités : de 11 à 19",
      "type": "G1-564",
      "grade": "1"
     },
@@ -294,14 +286,6 @@
    ],
    "grade": "2",
    "parts": [
-    {
-     "unit": "fr2-multiplication",
-     "lesson": "2:equal-groups-times#multiplication",
-     "n": 1,
-     "title": "Des groupes égaux à la multiplication",
-     "type": "G2-209",
-     "grade": "2"
-    },
     {
      "unit": "fr2-multiplication",
      "lesson": "2:arrays",

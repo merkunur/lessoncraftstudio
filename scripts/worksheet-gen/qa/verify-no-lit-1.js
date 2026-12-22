@@ -12,6 +12,11 @@
  *                (sounds, place of a sound, length of a vowel, rhyme, number of words, order, date, keyboard) or finds in the bank
  *                under the question; no open slot, a teacher page with the key; copies 1-5 differ, copies 1 and 2 share no answer order
  *   4 tells      the place of the right option over all copies, the right option the only longest one
+ *                what the first teacher review found: an answer pattern (every item of a two-way task has the same kind of answer; an
+ *                opening that stands in yes-comments only), a pronoun gap with two right pronouns, a horse among the things to travel
+ *                with, a picture said otherwise than it is written in a sound task (tv, elg; silent d or g in the lesson of d and g),
+ *                «ei» as an article in bokmål, a teacher tip about a task or a letter that is not on the sheet, a hjerteord read
+ *                before its lesson without the frame «Les disse sammen først», a title half that is too long for its line
  *   5 render     levels 1-3 x copies 1-5 through the print pipeline: lints, the type's verify, text cut off
  *   6 poisons    every check fed a broken page must fail; a clean page must pass
  *
@@ -51,6 +56,7 @@ function registry() {
   for (const id of IDS) {
     const t = types[id]; if (!t) continue; const s = STR[id]; if (!ok(!!s, `${id}: no Norwegian strings`)) continue;
     ok(s.title.length <= 70 && titles.get(norm(s.title)).length === 1, `${id}: title too long or used twice: ${s.title}`);
+    ok(!longHalf(s.printTitle).length, `${id}: a title half too long for its line: ${longHalf(s.printTitle)[0]}`);
     ok(!!TAX[t.exerciseType], `${id}: exercise type ${t.exerciseType} not in the taxonomy`);
     const lv = [1, 2, 3].map((l) => withLevelInstruction(resolveStrings(id, 'no', t), id, l, 'no').instruction);
     ok(new Set(lv).size === 3 && lv.every((x) => x && x.length < 110), `${id}: the three level instructions: ${lv.join(' / ')}`);
@@ -58,6 +64,7 @@ function registry() {
     ok(!t.onlyLocales || t.onlyLocales.includes('no'), `${id}: Norwegian not among its languages`);
     if (NEW[id]) { ok(ADD[id] === NEW[id][0], `${id}: teaching point in type-additions`); ok(PTS.has(NEW[id][0]), `${id}: ${NEW[id][0]} not in extra-points`); ok(!!STR[id].title && !!J(path.join(WG, 'i18n', 'strings.en.json'))[id], `${id}: no English strings`); }
   }
+  for (const o of openings(MU.MINNER.flatMap((x) => x.komm))) ok(false, `G1-886: comments that begin with «${o}» have all the same answer`);
   if (!ONLY.length) {
     for (const p of LESSONS) for (const id of pagesOf(p)) { let prints = true; try { const t = loadType(id); prints = !t.onlyLocales || t.onlyLocales.includes('no'); } catch (e) { prints = false; } ok(prints || OTHER.has(id), `lesson «${p.title}» (${p.unit}): ${id} has no Norwegian page`); }
     for (const p of LESSONS.filter((x) => x.needs)) ok(pagesOf(p).length > 0, `lesson «${p.title}»: ${p.needs} has no page`);
@@ -69,7 +76,7 @@ function registry() {
 const LETTERS = { 'G1-710': 1, 'G1-711': 2, 'G1-714': 3, 'G1-716': 4, 'G1-719': 5, 'G1-720': 6, 'G1-724': 7, 'G1-725': 8, 'G1-727': 9, 'G1-729': 10, 'G1-806': 11, 'G1-702': 12, 'G1-706': 13 };
 function stegOf(id, lessons = LESSONS) { let n = 0; for (const p of lessons) { const l = pagesOf(p); for (const q of l) if (LETTERS[q]) n = Math.max(n, LETTERS[q]); if (l.includes(id)) return n; } return 0; }
 /** lim has a long vowel, kost is said like ost: both are written as they sound; the rule of the readers puts them at steg 10 */
-const steg = (w) => { const q = w.toLowerCase(); if (q === 'lim') return 2; if (q === 'kost') return 5; const h = RG.heartStage.get(q); if (h) return h; if (LEX[q]) return LEX[q].stage; const p = RG.parse(q); return p && p.parse ? RG.stageOfParse(p.parse) : 99; };
+const steg = (w) => { const q = w.toLowerCase(); if (q === 'sommerfugl') return 17; if (q === 'lim') return 2; if (q === 'kost') return 5; const h = RG.heartStage.get(q); if (h) return h; if (LEX[q]) return LEX[q].stage; const p = RG.parse(q); return p && p.parse ? RG.stageOfParse(p.parse) : 99; };
 const LETTER = new Map([['s o l i', 1], ['e r m', 2], ['a t n', 3], ['å v b', 4], ['u f k', 5], ['d g ø', 6], ['h j p', 7], ['y æ', 8], ['c q w x z', 9]].flatMap(([l, n]) => l.split(' ').map((x) => [x, n])));
 /** the steg of one spelling the child fills in: ng 13, ei 12, tt 11, a letter its own */
 const partSteg = (g) => (LETTER.has(g) ? LETTER.get(g) : /^(ng|nk|gn)$/.test(g) ? 13 : /^(ei|øy|au)$/.test(g) ? 12 : /^(.)\1$/.test(g) ? 11 : 99);
@@ -115,7 +122,7 @@ function calc(c, key, $e, w, all) {
     case 'finn': case 'finnord': return opts.every((x, j) => ok((norm(x) === norm(a)) === (key[j] === '1'), `${w}: find ${a}: ${x} is marked ${key[j]}`));
     case 'tvillinger': return opts.every((x, j) => ok(/([bdfgklmnprst])\1/i.test(x) === (key[j] === '1'), `${w}: twin letters: ${x} is marked ${key[j]}`));
     case 'tvilling': return ok(new RegExp(`^${(a.match(/([bdfgklmnprst])\1/) || ['?'])[0]}\\b`).test(key), `${w}: twin letters of ${a}: ${key}`);
-    case 'dobbel': return is((NY.DOBBEL.find((x) => x[0] === key) || [])[0]) && ok(steg(key) < 99, `${w}: ${key} is no word`);
+    case 'dobbel': return is((NY.DOBBEL.concat(NY.LANG2).find((x) => x[0] === key) || [])[0]) && ok(steg(key) < 99, `${w}: ${key} is no word`);
     case 'blink': { const L = new Set(['og', 'det', 'på', 'som', 'til', 'var', 'ikke', 'med']); return opts.every((x, j) => ok(L.has(norm(x)) === (key[j] === '1'), `${w}: blink word ${x} is marked ${key[j]}`)); }
     case 'hoyre': { const r = KB.find((x) => x.includes(a)); return is(r[r.indexOf(a) + 1]); }
     case 'dato': { const [d, n] = a.split('+').map(Number); return is(opts.map((x) => (Number(x) === d + n ? 1 : 0)).join('')); }
@@ -136,7 +143,7 @@ function calc(c, key, $e, w, all) {
     case 'med': { const s = NY.NYNORSK.find((x) => x.t === a); return !s ? undefined : opts.every((x, j) => ok(s.med.includes(x) === (key[j] === '1'), `${w}: in the story: ${x} is marked ${key[j]}`)); }
     case 'laer': { const f = TXT.FABEL.find((x) => x.t === a); return is(f.laer[0]); }
     case 'riktig': return ok(/^[A-ZÆØÅ].*\.$/.test(key), `${w}: ${key} is not a sentence written right`);
-    case 'sammensatt': return ok(!/ /.test(key) && opts.some((x) => x.replace(/ /g, '') === key && x !== key), `${w}: ${c}: ${key}`);
+    case 'sammensatt': return ok((SK.SAMMENSATT.some((x) => x[1] === key) || SK.TOORD.some((x) => x[0] === key)) && opts.length === 2 && opts[0].replace(/ /g, '') === opts[1].replace(/ /g, ''), `${w}: ${c}: ${key} is not how it is written`);
     case 'hvem': { const f = MU.FIGUR.find((x) => x.sier.some((y) => `Hvem sier ${y[0]}` === a)); return f ? is(f.sier.find((y) => `Hvem sier ${y[0]}` === a)[1]) : bank(a); }
     case 'fabel': if (/^\d$/.test(a)) return is(a); // falls through: a question of the fable
     case 'folelse': case 'rolle': case 'lapp': case 'evspm': case 'skilt': case 'nnspm': return bank(a);
@@ -148,6 +155,19 @@ const BAD = /undefined|NaN|\[object|null|�/;
 /** Sámi life, method names and brands have no place on these pages */
 const FORBID = /\b(lappisk|sameland|same(?:r|ne)?\b(?=\s+(?:bor|har|kle))|salto|zeppelin|ordriket|fabel 8|lego|disney)\b/i;
 const HEARDONLY = new Set(['G1-805']);
+/** the hjerteord a lesson may count on: the groups of the lessons before it, and its own group on its own page */
+const HJ = Dt('hjerteord').map((g) => Object.keys(g.ord)), HJ_LESSON = ['G1-712', 'G1-717', 'G1-721', 'G1-728'], ALLHJ = new Set(HJ.flat());
+function heartsKnown(id) { let n = 0; for (const p of LESSONS) { const l = pagesOf(p); if (l.includes(id)) break; l.forEach((q) => { if (HJ_LESSON.includes(q)) n = Math.max(n, HJ_LESSON.indexOf(q) + 1); }); } if (HJ_LESSON.includes(id)) n = Math.max(n, HJ_LESSON.indexOf(id) + 1); return new Set(HJ.slice(0, n).flat()); }
+const LESSON_LETTERS = { 'G1-710': 's o l i', 'G1-711': 'e r m', 'G1-714': 'a t n', 'G1-716': 'å v b', 'G1-719': 'u f k', 'G1-720': 'd g ø', 'G1-724': 'h j p', 'G1-725': 'y æ', 'G1-702': 'ei øy au', 'G1-706': 'ng nk' };
+const SOUNDTASK = new Set(['hoor', 'plass', 'lyder', 'lyd', 'lengde', 'kortest', 'start1', 'start', 'bdp', 'staves']), SAID_OTHERWISE = new Set(['tv', 'elg']);
+const silentDG = (x) => { const u = unitsOf(x); return !!u && u.some(([g, p]) => /[dg]/.test(g) && !/^[dg]$/.test(p)); };
+/** a two-way task whose answers are all of one kind can be done without reading */
+const KIND = { dobbel: (k) => /([bdfgklmnprst])\1/.test(k), sammensatt: (k) => / /.test(k), ligner: (k) => k, stemmer: (k) => k, fakta: (k) => k, slag: (k) => k, setning: (k) => k };
+const PRON = new Set(['han', 'hun', 'de', 'vi', 'jeg', 'du', 'dere']);
+/** an opening of two words that stands in at least three comments, all with the same answer */
+const openings = (l) => { const m = {}; for (const [s, a] of l) { const o = s.toLowerCase().split(' ').slice(0, 2).join(' '); (m[o] = m[o] || []).push(a); } return Object.entries(m).filter(([, a]) => a.length > 2 && new Set(a).size === 1).map(([o]) => o); };
+/** a title as printed: a half line of more than 28 characters does not fit; the page itself is measured in the render */
+const longHalf = (s) => String(s || '').split(' ').filter((h) => h.length > 28);
 function checkPage(id, lv, v, html, extra, T) {
   const w = `${id} L${lv} copy ${v}`, $ = cheerio.load(html, null, false), root = $('[data-no-stage]').first(), lessonSteg = stegOf(id), pageSteg = Number(root.attr('data-no-stage'));
   ok(root.length === 1, `${w}: no root`); ok(pageSteg <= Math.max(lessonSteg, 1), `${w}: the page counts on steg ${pageSteg}, the list gives ${lessonSteg}`);
@@ -159,6 +179,16 @@ function checkPage(id, lv, v, html, extra, T) {
   $('[data-no-write]').filter((i, e) => $(e).find('[data-no-given]').length === 0).each((i, e) => wordsIn($(e).attr('data-no-write')).filter((q) => q.length > 1).forEach((q) => readable(q, 'writes')));
   ok($('[data-s1-slot]').length === 0, `${w}: an open slot`);
   const $c = cheerio.load(html, null, false); $c('style, script').remove(); const txt = $c.root().text(); ok(!BAD.test(txt), `${w}: broken text`); ok(!FORBID.test(txt), `${w}: a forbidden word`);
+  if (!HEARDONLY.has(id)) for (const [where, s] of [['the page', txt], ['the teacher page', (extra || []).map((p) => cheerio.load(p.bodyHtml, null, false).root().text()).join(' ')]]) { const m = /(?:^|[^\p{L}])ei (?!og |er |eller |som |i |sies |høres )(\p{L}{2,})/iu.exec(s); ok(!m, `${w}: «ei ${m && m[1]}» on ${where}: the pack writes «en» in the indefinite form`); }
+  const known = heartsKnown(id);
+  if (!HEARDONLY.has(id)) $('[data-no-read="1"]').each((i, e) => wordsIn($(e).text()).map(norm).forEach((q) => ALLHJ.has(q) && ok(known.has(q) || together.has(q), `${w}: the hjerteord «${q}» is read before its lesson, and not in the frame «sammen først»`)));
+  if (!HEARDONLY.has(id)) $('[data-no-model]').each((i, e) => wordsIn($(e).attr('data-no-lane')).map(norm).forEach((q) => ALLHJ.has(q) && ok(known.has(q) || together.has(q), `${w}: the hjerteord «${q}» is read before its lesson, in a sentence to copy`)));
+  $('[data-no-calc^="lyder:"]').each((i, e) => ok($(e).find('[data-no-box]').length > 1, `${w}: a word with no sound boxes`));
+  if (id === 'K-732') $('[data-no-calc^="trekk:"]').each((i, e) => ok($(e).parent().find('.no-cell').length === unitsOf($(e).attr('data-no-calc').slice(6)).length, `${w}: the letters of «${$(e).attr('data-no-calc').slice(6)}» do not stand on the sheet`));
+  const kinds = {}, tips = cheerio.load((extra || []).map((p) => p.bodyHtml.replace(/</g, ' <')).join(' '), null, false).root().text();
+  if (LESSON_LETTERS[id]) { const L = LESSON_LETTERS[id].split(' '), h = /hold på lyden: (\p{L}+)/iu.exec(tips); if (h) { const t = (/([a-zæøå])\1\1/.exec(h[1]) || [, h[1].includes('ngng') ? 'ng' : '?'])[1]; ok(L.some((x) => x === t || x.endsWith(t)), `${w}: the tip holds «${t}», a sound that is not of this lesson`); } if (/først eller sist/.test(tips)) ok($('[data-no-calc^="plass:"]').length > 0, `${w}: the teacher page speaks of first or last, the sheet has no such task`); }
+  ok(!/kommer etter (?!at |dere )/.test(tips), `${w}: «kommer etter»: everyone later in the story fits; say «rett etter»`);
+  (tips.match(/reise med/g) || []).length && $('[data-no-calc^="gjor:"]').each((i, e) => { const line = tips.split(/(?=Sett ring rundt alt|Sett ring rundt alle)/).slice(1)[i] || ''; if (/^Sett ring rundt alt du kan reise med/.test(line)) ok(!$(e).find('[data-c3-pic$="/horse"],[data-c3-pic$="/donkey"],[data-c3-pic$="/camel"]').length, `${w}: «reise med»: one can travel with a horse too`); });
   const order = [];
   $('[data-c3-item]').each((i, e) => {
     const $e = $(e), key = $e.attr('data-c3-key'), o = $e.find('[data-c3-opt]'), r = o.filter((j, x) => $(x).attr('data-c3-right') === '1'), names = o.map((j, x) => $(x).attr('data-c3-opt')).get(), c = $e.attr('data-no-calc');
@@ -168,7 +198,12 @@ function checkPage(id, lv, v, html, extra, T) {
       if (T) { const g = `${id}|${lv}|${(c || '').split(':')[0]}|${o.length}`; (T.pos[g] = T.pos[g] || Array(o.length).fill(0))[at]++; if (o.length > 2 && names.every((x) => /[a-zæøå]{2}/i.test(x)) && !$e.find('img, svg').length) { const L = names.map((x) => x.length), mx = Math.max(...L); const q = T.len[g] = T.len[g] || [0, 0]; q[1]++; if (L[at] === mx && L.filter((x) => x === mx).length === 1) q[0]++; } }
     } else if (o.length) ok(/1/.test(key) && names.every((x, j) => (key[j] === '1') === ($(o[j]).attr('data-c3-right') === '1')), `${w}: marks ${key}`);
     if (c !== undefined) calc(c, key, $e, w, $);
+    const ck = String(c || '').split(':')[0];
+    if (SOUNDTASK.has(ck)) for (const x of names.concat(String(c).split(':').slice(1).flatMap((y) => y.split('-')))) { ok(!SAID_OTHERWISE.has(x), `${w}: ${c}: «${x}» is said otherwise than it is written`); if (id === 'G1-720') ok(x.length < 3 || !silentDG(x), `${w}: ${c}: «${x}» has a silent d or g in the lesson of d and g`); }
+    if (KIND[ck]) (kinds[ck] = kinds[ck] || []).push(String(KIND[ck](key)));
+    if (names.length && ck !== 'lytt' && PRON.has(norm(key))) { const p = names.map(norm).filter((x) => PRON.has(x) && x !== norm(key)); ok(!(['de', 'vi', 'dere'].includes(norm(key)) && p.length), `${w}: ${key}: ${p.join('/')} fits too`); }
   });
+  for (const [k, l] of Object.entries(kinds)) if (l.length > 2) ok(new Set(l).size > 1, `${w}: ${k}: all ${l.length} answers are of one kind (${l[0]})`);
   const ex = (extra || []).map((p) => p.bodyHtml).join(' '); ok(/Hva lærer eleven\?/.test(cheerio.load(ex, null, false).root().text()) && ex.length > 250, `${w}: no teacher page`);
   if (!FORBID.test('')) ok(!FORBID.test(ex.replace(/<[^>]+>/g, ' ')), `${w}: a forbidden word on the teacher page`);
   return order.join(' ');
@@ -226,6 +261,22 @@ function tells(T) {
     P('a sentence without its full stop', 'G1-718', 2, ($) => { swap(c1($, 'riktig'), $); }, /not a sentence written right/);
     P('broken text', 'G1-741', 1, ($) => { $('[data-no-stage]').append('<span>undefined</span>'); }, /broken text/);
     P('no teacher page', 'G1-741', 1, () => [{ bodyHtml: '' }], /no teacher page/);
+    P('only double consonants are right', 'G1-806', 2, ($) => { $('[data-no-calc^="dobbel:"]').each((i, e) => { if (!/([bdfgklmnprst])\1/.test($(e).attr('data-c3-key'))) $(e).remove(); }); }, /dobbel: all 4 answers are of one kind/);
+    P('only one word is right', 'G1-730', 3, ($) => { $('[data-no-calc^="sammensatt:"]').each((i, e) => { if (/ /.test($(e).attr('data-c3-key'))) $(e).attr('data-c3-key', 'fotball'); }); }, /sammensatt: all \d answers are of one kind/);
+    P('all answers are yes', 'G1-745', 3, ($) => { $('[data-no-calc^="fakta:"]').attr('data-c3-key', 'ja'); }, /fakta: all \d answers are of one kind/);
+    P('two right pronouns', 'G1-721', 2, ($) => { const e = c1($, 'mangler:'); e.attr('data-c3-key', 'De'); e.find('[data-c3-opt]').eq(0).attr('data-c3-opt', 'De').attr('data-c3-right', '1'); e.find('[data-c3-opt]').eq(1).attr('data-c3-opt', 'Hun').attr('data-c3-right', '0'); e.find('[data-c3-opt]').eq(2).attr('data-c3-opt', 'Hva').attr('data-c3-right', '0'); }, /hun fits too/);
+    P('tv in a sound task', 'G1-716', 3, ($) => { const e = $('[data-no-calc^="lyder:"]').first(); if (!e.length) throw new Error('no lyder'); e.attr('data-no-calc', 'lyder:tv'); }, /«tv» is said otherwise/);
+    P('a silent g in the lesson of g', 'G1-720', 1, ($) => { c1($, 'hoor').find('[data-c3-opt]').first().attr('data-c3-opt', 'fugl'); }, /silent d or g/);
+    P('«ei» in bokmål', 'G1-737', 1, ($) => { $('[data-no-stage]').append('<span>Jeg har ei bok.</span>'); }, /«ei bok»/);
+    P('a tip with a sound of another lesson', 'G1-714', 1, () => [{ bodyHtml: '<p>Hva lærer eleven?</p><p>Si ordet sakte og hold på lyden: mmmus.</p>' + 'x'.repeat(260) }], /holds «m»/);
+    P('a tip about a task that is not there', 'G1-725', 2, () => [{ bodyHtml: '<p>Hva lærer eleven?</p><p>Da er det lett å høre om den er først eller sist.</p>' + 'x'.repeat(260) }], /no such task/);
+    P('a hjerteord before its lesson', 'G1-714', 3, ($) => { $('[data-no-read="1"]').first().text('Hva er det?'); }, /hjerteord «hva» is read before/);
+    P('a hjerteord to copy before its lesson', 'G1-729', 3, ($) => { $('[data-no-model]').first().attr('data-no-lane', 'Boka er til deg.'); }, /«deg» is read before its lesson, in a sentence/);
+    P('a row without its letters', 'K-732', 2, ($) => { $('[data-no-calc^="trekk:"]').first().parent().find('.no-cell').remove(); }, /do not stand on the sheet/);
+    P('everyone comes after the mouse', 'G1-735', 1, () => [{ bodyHtml: '<p>Hva lærer eleven?</p><p>Hvem kommer etter musa?</p>' + 'x'.repeat(260) }], /rett etter/);
+    judge('a horse among the vehicles', () => { let v = 1, r; for (; v < 40; v++) { r = build('G1-738', 3, v); if (/reise med/.test(r.extraPages.map((p) => p.bodyHtml).join(' '))) break; } const $ = cheerio.load(r.bodyHtml, null, false); $('[data-no-calc^="gjor:"] img').attr('data-c3-pic', 'farm animals/horse'); checkPage('G1-738', 3, v, $.html(), r.extraPages, null); }, /travel with a horse/);
+    judge('openings of the yes-comments', () => openings([['Det minner meg om a', true], ['Det minner meg om b', true], ['Det minner meg om c', true], ['Jeg har en gul blyant.', false]]).forEach((o) => ok(false, 'opening ' + o)), /opening det minner/);
+    judge('a title half too long', () => ok(!longHalf('Ei, øy og au: to\u00a0vokaler\u00a0som\u00a0hører\u00a0sammen\u00a0med\u00a0alle').length, 'too long'), /too long/);
     judge('a page before its letters', () => { const l = [...LESSONS.filter((p) => pagesOf(p).includes('G1-745')), ...LESSONS.filter((p) => !pagesOf(p).includes('G1-745'))]; ok(stegOf('G1-745', l) >= 13, 'moved: steg ' + stegOf('G1-745', l)); }, /moved: steg 0/);
     judge('tell of place', () => tells({ pos: { 'x|1|a|3': [900, 50, 50] }, len: {} }), /tell/); judge('tell of length', () => tells({ pos: {}, len: { 'x|1|a|3': [800, 1000] } }), /only longest/); judge('no tell', () => tells({ pos: { 'x|1|a|3': [340, 330, 330] }, len: { 'x|1|a|3': [300, 1000] } }), null);
   }
@@ -251,6 +302,7 @@ function tells(T) {
         await PR('stack too tall', () => { const d = document.createElement('div'); d.setAttribute('data-dk-box', ''); d.style.cssText = 'height:260px;width:100px;flex:none;background:#F5E9D2'; document.querySelector('[data-dk]').appendChild(d); }, /stack|below|body/);
         await PR('stack too short', () => { const r = document.querySelector('[data-dk]'); r.style.minHeight = '0'; const d = [...r.children].filter((c) => c.tagName !== 'STYLE'); d.slice(1).forEach((c) => c.remove()); }, /stack/);
         await PR('a text out of its card', () => { const c = document.querySelector('.l2-card .no-t'); c.textContent = 'en veldig lang tekst som aldri får plass i dette lille kortet for første trinn, virkelig altfor lang og enda litt lengre enn det'; }, /out of|cut off|overflow|clip/);
+        await PR('a title that breaks inside a word', () => { document.querySelector('.ws-title').textContent = 'Setningeneeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee'; }, /title breaks inside a word/);
         await PR('a colour outside the palette', () => { document.querySelector('[data-dk] .no-t').insertAdjacentHTML('beforeend', '<svg width="6" height="6" viewBox="0 0 6 6"><rect width="6" height="6" fill="#12AB56"/></svg>'); }, /palette|colou?r/);
       }
     } finally { try { await browser.close(); } catch (e) { /* closed */ } }

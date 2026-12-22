@@ -21,7 +21,7 @@ function placementHtml(c, h) {
   const W = c.writing || null, R = W ? RUBRICS[c.unit] : null;
   if (W && !R) throw new Error(c.unit + ': the check has a writing part and rubrics/' + loc + '.json has no entry for it');
   const grade = (s) => ui['yearGrade_' + gradeOf(s.unit)] || '';
-  const from = (s) => '<b>' + esc(s.unitTitle) + '</b> (' + esc(grade(s)) + '), ' + esc(fill(ui.lessonRef, { n: s.unitLesson })) + ': ' + esc(s.lessonTitle);
+  const from = (s) => '<b>' + esc(s.unitTitle) + '</b> (' + esc(grade(s)) + '), ' + esc(fill(ui.lessonIn || ui.lessonRef, { n: s.unitLesson })) + (ui.lessonColon || ': ') + esc(s.lessonTitle);
   const total = c.sections.reduce((k, s) => k + s.cards, 0) + (W ? W.max : 0);
   const one = c.sections.some((s) => s.cards === 1);
   const steps = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td>' + from(s) + (s.cards === 1 ? '<br><small>' + esc(ui.tpPlaceOneTask) + '</small>' : '') + '</td><td>' + esc(s.typeTitle) + '</td><td class="n">' + s.cards + '</td></tr>').join('')

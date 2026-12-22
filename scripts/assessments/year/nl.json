@@ -16,6 +16,34 @@
    "plan": "plan-k-math",
    "parts": [
     {
+     "unit": "nlk-plaats-en-richting",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Op, onder, naast, binnen en buiten",
+     "type": "K-064",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:position-words#plaats-en-richting",
+       "n": 2,
+       "title": "Links en rechts van de lijn",
+       "type": "K-065"
+      },
+      {
+       "lesson": "K:position-words#plaats-en-richting-2",
+       "n": 3,
+       "title": "Boven, midden en onder",
+       "type": "K-066"
+      },
+      {
+       "lesson": "K:scene-search",
+       "n": 4,
+       "title": "Zoek ze allemaal",
+       "type": "K-059"
+      }
+     ]
+    },
+    {
      "unit": "nlk-tellen-tot-10",
      "lesson": "K:count-how-many",
      "n": 2,
@@ -101,18 +129,12 @@
     },
     {
      "unit": "nlk-vormen",
-     "lesson": "K:scene-search#vormen",
-     "n": 2,
-     "title": "Vormen om je heen: cirkel of rechthoek",
-     "type": "K-371",
+     "lesson": "K:count-sides",
+     "n": 3,
+     "title": "Zijden tellen en sorteren",
+     "type": "K-075",
      "rank": 1,
      "alts": [
-      {
-       "lesson": "K:count-sides",
-       "n": 3,
-       "title": "Zijden tellen en sorteren",
-       "type": "K-075"
-      },
       {
        "lesson": "2:solids-in-real-life",
        "n": 4,
@@ -124,6 +146,28 @@
        "n": 6,
        "title": "Spiegeltje, spiegeltje",
        "type": "K-063"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-cijfers",
+     "lesson": "K:numeral-formation#cijfers",
+     "n": 1,
+     "title": "Cijfers schrijven: 0 tot 4",
+     "type": "K-251",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:numeral-formation#cijfers-2",
+       "n": 2,
+       "title": "Cijfers schrijven: 5 tot 9",
+       "type": "K-237"
+      },
+      {
+       "lesson": "K:numeral-formation",
+       "n": 3,
+       "title": "Tellen en getallen natrekken tot 10",
+       "type": "K-467"
       }
      ]
     },
@@ -289,16 +333,6 @@
       }
      ]
     }
-   ],
-   "left": [
-    {
-     "unit": "nlk-plaats-en-richting",
-     "reason": "the unit has no unit check with a part"
-    },
-    {
-     "unit": "nlk-cijfers",
-     "reason": "the unit has no unit check with a part"
-    }
    ]
   },
   {
@@ -310,6 +344,34 @@
    "plan": "plan-k-math",
    "parts": [
     {
+     "unit": "nlk-plaats-en-richting",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Op, onder, naast, binnen en buiten",
+     "type": "K-064",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:position-words#plaats-en-richting",
+       "n": 2,
+       "title": "Links en rechts van de lijn",
+       "type": "K-065"
+      },
+      {
+       "lesson": "K:position-words#plaats-en-richting-2",
+       "n": 3,
+       "title": "Boven, midden en onder",
+       "type": "K-066"
+      },
+      {
+       "lesson": "K:scene-search",
+       "n": 4,
+       "title": "Zoek ze allemaal",
+       "type": "K-059"
+      }
+     ]
+    },
+    {
      "unit": "nlk-tellen-tot-10",
      "lesson": "K:count-how-many",
      "n": 2,
@@ -318,27 +380,11 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:count-how-many#tellen-tot-10-2",
-       "n": 4,
-       "title": "Tellen en het getal schrijven, ook in het tienraam",
-       "type": "K-006"
+       "lesson": "K:subitize",
+       "n": 3,
+       "title": "Hoeveel zie je snel?",
+       "type": "K-018"
       },
-      {
-       "lesson": "K:count-out-n",
-       "n": 5,
-       "title": "Precies zoveel: kleuren en het tienraam vullen",
-       "type": "K-011"
-      }
-     ]
-    },
-    {
-     "unit": "nlk-tellen-tot-10",
-     "lesson": "K:subitize",
-     "n": 3,
-     "title": "Hoeveel zie je snel?",
-     "type": "K-018",
-     "rank": 2,
-     "alts": [
       {
        "lesson": "K:count-how-many#tellen-tot-10-2",
        "n": 4,
@@ -362,27 +408,11 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:heavy-light",
-       "n": 3,
-       "title": "Zwaar of licht?",
-       "type": "K-038"
+       "lesson": "K:order-by-size",
+       "n": 2,
+       "title": "Op volgorde: van klein naar groot en van laag naar hoog",
+       "type": "K-033"
       },
-      {
-       "lesson": "1:measure-length-units",
-       "n": 4,
-       "title": "Hokje voor hokje meten",
-       "type": "G1-139"
-      }
-     ]
-    },
-    {
-     "unit": "nlk-groot-en-klein",
-     "lesson": "K:order-by-size",
-     "n": 2,
-     "title": "Op volgorde: van klein naar groot en van laag naar hoog",
-     "type": "K-033",
-     "rank": 2,
-     "alts": [
       {
        "lesson": "K:heavy-light",
        "n": 3,
@@ -427,18 +457,12 @@
     },
     {
      "unit": "nlk-vormen",
-     "lesson": "K:scene-search#vormen",
-     "n": 2,
-     "title": "Vormen om je heen: cirkel of rechthoek",
-     "type": "K-371",
+     "lesson": "K:count-sides",
+     "n": 3,
+     "title": "Zijden tellen en sorteren",
+     "type": "K-075",
      "rank": 1,
      "alts": [
-      {
-       "lesson": "K:count-sides",
-       "n": 3,
-       "title": "Zijden tellen en sorteren",
-       "type": "K-075"
-      },
       {
        "lesson": "2:solids-in-real-life",
        "n": 4,
@@ -450,6 +474,28 @@
        "n": 6,
        "title": "Spiegeltje, spiegeltje",
        "type": "K-063"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-cijfers",
+     "lesson": "K:numeral-formation#cijfers",
+     "n": 1,
+     "title": "Cijfers schrijven: 0 tot 4",
+     "type": "K-251",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:numeral-formation#cijfers-2",
+       "n": 2,
+       "title": "Cijfers schrijven: 5 tot 9",
+       "type": "K-237"
+      },
+      {
+       "lesson": "K:numeral-formation",
+       "n": 3,
+       "title": "Tellen en getallen natrekken tot 10",
+       "type": "K-467"
       }
      ]
     }
@@ -493,6 +539,15 @@
    "slug": "toets-rekenen-groep-2",
    "plan": "plan-k-math",
    "parts": [
+    {
+     "unit": "nlk-plaats-en-richting",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Op, onder, naast, binnen en buiten",
+     "type": "K-064",
+     "rank": null,
+     "level": 1
+    },
     {
      "unit": "nlk-tellen-tot-10",
      "lesson": "K:count-how-many",
@@ -560,6 +615,12 @@
        "n": 3,
        "title": "De getallenlijn tot 20",
        "type": "G1-275"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 5,
+       "title": "Meer, minder of evenveel? De tekens",
+       "type": "G1-114"
       }
      ]
     },
@@ -768,6 +829,12 @@
        "type": "G1-381"
       },
       {
+       "lesson": "1:measure-length-units#vormen-meten-grafieken-2",
+       "n": 5,
+       "title": "Goed meten: zonder gaten en zonder overlap",
+       "type": "G1-574"
+      },
+      {
        "lesson": "1:bar-graphs",
        "n": 7,
        "title": "De staafgrafiek lezen en maken",
@@ -798,6 +865,12 @@
        "n": 3,
        "title": "De getallenlijn tot 20",
        "type": "G1-275"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 5,
+       "title": "Meer, minder of evenveel? De tekens",
+       "type": "G1-114"
       }
      ]
     },
@@ -814,6 +887,12 @@
        "n": 3,
        "title": "De getallenlijn tot 20",
        "type": "G1-275"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 5,
+       "title": "Meer, minder of evenveel? De tekens",
+       "type": "G1-114"
       }
      ]
     },
@@ -944,6 +1023,34 @@
    "plan": "plan-1-math",
    "parts": [
     {
+     "unit": "nlk-plaats-en-richting",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Op, onder, naast, binnen en buiten",
+     "type": "K-064",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:position-words#plaats-en-richting",
+       "n": 2,
+       "title": "Links en rechts van de lijn",
+       "type": "K-065"
+      },
+      {
+       "lesson": "K:position-words#plaats-en-richting-2",
+       "n": 3,
+       "title": "Boven, midden en onder",
+       "type": "K-066"
+      },
+      {
+       "lesson": "K:scene-search",
+       "n": 4,
+       "title": "Zoek ze allemaal",
+       "type": "K-059"
+      }
+     ]
+    },
+    {
      "unit": "nlk-tellen-tot-10",
      "lesson": "K:count-how-many",
      "n": 2,
@@ -1029,18 +1136,12 @@
     },
     {
      "unit": "nlk-vormen",
-     "lesson": "K:scene-search#vormen",
-     "n": 2,
-     "title": "Vormen om je heen: cirkel of rechthoek",
-     "type": "K-371",
+     "lesson": "K:count-sides",
+     "n": 3,
+     "title": "Zijden tellen en sorteren",
+     "type": "K-075",
      "rank": 1,
      "alts": [
-      {
-       "lesson": "K:count-sides",
-       "n": 3,
-       "title": "Zijden tellen en sorteren",
-       "type": "K-075"
-      },
       {
        "lesson": "2:solids-in-real-life",
        "n": 4,
@@ -1052,6 +1153,28 @@
        "n": 6,
        "title": "Spiegeltje, spiegeltje",
        "type": "K-063"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-cijfers",
+     "lesson": "K:numeral-formation#cijfers",
+     "n": 1,
+     "title": "Cijfers schrijven: 0 tot 4",
+     "type": "K-251",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:numeral-formation#cijfers-2",
+       "n": 2,
+       "title": "Cijfers schrijven: 5 tot 9",
+       "type": "K-237"
+      },
+      {
+       "lesson": "K:numeral-formation",
+       "n": 3,
+       "title": "Tellen en getallen natrekken tot 10",
+       "type": "K-467"
       }
      ]
     },
@@ -1110,60 +1233,20 @@
        "type": "G1-155"
       }
      ]
-    },
-    {
-     "unit": "nlk-sorteren-turven-tijd",
-     "lesson": "1:sort-three-groups",
-     "n": 2,
-     "title": "Sorteren in drie groepen",
-     "type": "G1-160",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "K:tally-marks",
-       "n": 4,
-       "title": "Turfjes zetten en lezen",
-       "type": "K-014"
-      },
-      {
-       "lesson": "K:classify-count-kinds",
-       "n": 1,
-       "title": "Tel elke soort",
-       "type": "K-013"
-      }
-     ]
-    },
-    {
-     "unit": "nlk-erbij-en-eraf",
-     "lesson": "K:take-away",
-     "n": 2,
-     "title": "Weghalen in het tienraam",
-     "type": "K-451",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "2:share-and-group",
-       "n": 4,
-       "title": "Eén voor jou, één voor mij: eerlijk delen",
-       "type": "K-639"
-      },
-      {
-       "lesson": "K:combine-groups",
-       "n": 1,
-       "title": "Hoeveel samen?",
-       "type": "K-028"
-      },
-      {
-       "lesson": "1:word-problems",
-       "n": 3,
-       "title": "Rekenverhalen: luisteren, tekenen en kleuren",
-       "type": "K-642"
-      }
-     ]
     }
    ],
    "from": "end-of-K",
    "cut": [
+    {
+     "unit": "nlk-sorteren-turven-tijd",
+     "lesson": "1:sort-three-groups",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-erbij-en-eraf",
+     "lesson": "K:take-away",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
     {
      "unit": "nlk-tellen-tot-20",
      "lesson": "K:count-how-many#tellen-tot-20",
@@ -1267,6 +1350,18 @@
        "type": "G1-559"
       },
       {
+       "lesson": "1:mental-math-to-100#rekenen-tot-100-4",
+       "n": 5,
+       "title": "Tientallen en eenheden apart optellen",
+       "type": "G2-504"
+      },
+      {
+       "lesson": "1:mental-math-to-100#rekenen-tot-100-3",
+       "n": 4,
+       "title": "Optellen over het tiental",
+       "type": "G1-557"
+      },
+      {
        "lesson": "2:subtract-with-blocks",
        "n": 8,
        "title": "Aftrekken met MAB: een tiental inwisselen",
@@ -1282,6 +1377,12 @@
      "type": "G1-446",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "2:add-sub-within-100-practice",
+       "n": 5,
+       "title": "Rekenpiramide en rekendoolhof tot 100",
+       "type": "G2-313"
+      },
       {
        "lesson": "1:open-number-line",
        "n": 1,
@@ -1379,6 +1480,12 @@
        "type": "G3-367"
       },
       {
+       "lesson": "3:times-tables#keersommen-en-tafels-4",
+       "n": 11,
+       "title": "De tafel van 4",
+       "type": "G3-368"
+      },
+      {
        "lesson": "2:arrays",
        "n": 2,
        "title": "Rijen en kolommen",
@@ -1401,6 +1508,12 @@
        "type": "G2-235"
       },
       {
+       "lesson": "2:compare-lengths#meten",
+       "n": 4,
+       "title": "Verhaaltjessommen met lengtes",
+       "type": "G2-518"
+      },
+      {
        "lesson": "2:line-plots",
        "n": 5,
        "title": "Meten en de uitkomsten in een grafiek zetten",
@@ -1410,12 +1523,24 @@
     },
     {
      "unit": "nl2-eerlijk-delen-en-breuken",
-     "lesson": "2:share-and-group#eerlijk-delen-en-breuken",
-     "n": 2,
-     "title": "Eerlijk verdelen en hoe vaak past het?",
-     "type": "G2-217",
+     "lesson": "2:odd-even",
+     "n": 1,
+     "title": "Even en oneven getallen tot 100",
+     "type": "G2-352",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "2:fraction-of-a-set",
+       "n": 6,
+       "title": "De helft en een kwart van een hoeveelheid",
+       "type": "G2-233"
+      },
+      {
+       "lesson": "2:share-and-group#eerlijk-delen-en-breuken",
+       "n": 2,
+       "title": "Eerlijk verdelen en hoe vaak past het?",
+       "type": "G2-217"
+      },
       {
        "lesson": "2:equal-shares-shapes",
        "n": 4,
@@ -1438,6 +1563,18 @@
      "type": "G1-235",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "2:calendar#klok-kalender-geld",
+       "n": 4,
+       "title": "Hoeveel dagen ertussen?",
+       "type": "G2-312"
+      },
+      {
+       "lesson": "1:coins#klok-kalender-geld-2",
+       "n": 5,
+       "title": "Munten tellen in centen",
+       "type": "G1-229"
+      },
       {
        "lesson": "2:time-5-min-quarter",
        "n": 1,
@@ -1573,6 +1710,18 @@
        "type": "G1-559"
       },
       {
+       "lesson": "1:mental-math-to-100#rekenen-tot-100-4",
+       "n": 5,
+       "title": "Tientallen en eenheden apart optellen",
+       "type": "G2-504"
+      },
+      {
+       "lesson": "1:mental-math-to-100#rekenen-tot-100-3",
+       "n": 4,
+       "title": "Optellen over het tiental",
+       "type": "G1-557"
+      },
+      {
        "lesson": "2:subtract-with-blocks",
        "n": 8,
        "title": "Aftrekken met MAB: een tiental inwisselen",
@@ -1588,6 +1737,12 @@
      "type": "G1-446",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "2:add-sub-within-100-practice",
+       "n": 5,
+       "title": "Rekenpiramide en rekendoolhof tot 100",
+       "type": "G2-313"
+      },
       {
        "lesson": "1:open-number-line",
        "n": 1,
@@ -1723,6 +1878,12 @@
        "n": 3,
        "title": "De getallenlijn tot 20",
        "type": "G1-275"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 5,
+       "title": "Meer, minder of evenveel? De tekens",
+       "type": "G1-114"
       }
      ]
     },
@@ -1936,10 +2097,10 @@
    "parts": [
     {
      "unit": "nl3-getallen-tot-1000",
-     "lesson": "2:expanded-form-digit-value#getallen-tot-1000",
-     "n": 4,
-     "title": "Getallen splitsen en samenstellen, ook met een nul",
-     "type": "G2-401",
+     "lesson": "2:compare-order-3-digit",
+     "n": 5,
+     "title": "Getallen tot 1000 vergelijken en ordenen",
+     "type": "G2-219",
      "rank": 1,
      "alts": [
       {
@@ -1970,12 +2131,24 @@
     },
     {
      "unit": "nl3-afronden-en-schatten",
-     "lesson": "3:estimate-by-rounding",
-     "n": 5,
-     "title": "Eerst afronden, dan schatten",
-     "type": "G3-389",
+     "lesson": "3:rounding#afronden-en-schatten",
+     "n": 3,
+     "title": "Naar boven of naar beneden afronden?",
+     "type": "G3-387",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "3:rounding#afronden-en-schatten-2",
+       "n": 4,
+       "title": "Afronden op tientallen en honderdtallen",
+       "type": "G3-391"
+      },
+      {
+       "lesson": "3:estimate-by-rounding",
+       "n": 5,
+       "title": "Eerst afronden, dan schatten",
+       "type": "G3-389"
+      },
       {
        "lesson": "2:round-to-ten",
        "n": 1,
@@ -2025,6 +2198,34 @@
      ]
     },
     {
+     "unit": "nl3-de-tafels",
+     "lesson": "3:times-tables#de-tafels-3",
+     "n": 4,
+     "title": "De tafel van 7",
+     "type": "G3-403",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:times-tables#de-tafels-6",
+       "n": 7,
+       "title": "De tafel van 9",
+       "type": "G3-405"
+      },
+      {
+       "lesson": "3:times-tables#de-tafels-8",
+       "n": 9,
+       "title": "Splits een moeilijke keersom",
+       "type": "G3-483"
+      },
+      {
+       "lesson": "3:times-tables#de-tafels-9",
+       "n": 10,
+       "title": "Keer tientallen: 4 × 30",
+       "type": "G3-491"
+      }
+     ]
+    },
+    {
      "unit": "nl3-delen",
      "lesson": "3:mult-div-relationship#delen",
      "n": 3,
@@ -2054,12 +2255,18 @@
     },
     {
      "unit": "nl3-verhaaltjessommen-en-geld",
-     "lesson": "3:muldiv-word-problems#verhaaltjessommen-en-geld-2",
-     "n": 3,
-     "title": "Verhaaltjessommen: alles door elkaar",
-     "type": "G3-376",
+     "lesson": "3:muldiv-word-problems",
+     "n": 1,
+     "title": "Verhaaltjessommen: keer en hoe vaak past het",
+     "type": "G3-371",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "3:muldiv-word-problems#verhaaltjessommen-en-geld-2",
+       "n": 3,
+       "title": "Verhaaltjessommen: alles door elkaar",
+       "type": "G3-376"
+      },
       {
        "lesson": "3:two-step-word-problems",
        "n": 4,
@@ -2089,6 +2296,12 @@
        "type": "G1-237"
       },
       {
+       "lesson": "3:add-subtract-time",
+       "n": 6,
+       "title": "Tijd optellen en aftrekken",
+       "type": "G3-356"
+      },
+      {
        "lesson": "3:time-12-24",
        "n": 4,
        "title": "De 24-uursklok",
@@ -2099,12 +2312,6 @@
        "n": 5,
        "title": "Hoeveel tijd is er voorbij?",
        "type": "G3-344"
-      },
-      {
-       "lesson": "3:add-subtract-time",
-       "n": 6,
-       "title": "Tijd optellen en aftrekken",
-       "type": "G3-356"
       }
      ]
     },
@@ -2220,12 +2427,6 @@
       }
      ]
     }
-   ],
-   "left": [
-    {
-     "unit": "nl3-de-tafels",
-     "reason": "the unit has no unit check with a part"
-    }
    ]
   },
   {
@@ -2238,10 +2439,10 @@
    "parts": [
     {
      "unit": "nl3-getallen-tot-1000",
-     "lesson": "2:expanded-form-digit-value#getallen-tot-1000",
-     "n": 4,
-     "title": "Getallen splitsen en samenstellen, ook met een nul",
-     "type": "G2-401",
+     "lesson": "2:compare-order-3-digit",
+     "n": 5,
+     "title": "Getallen tot 1000 vergelijken en ordenen",
+     "type": "G2-219",
      "rank": 1,
      "alts": [
       {
@@ -2294,12 +2495,24 @@
     },
     {
      "unit": "nl3-afronden-en-schatten",
-     "lesson": "2:round-to-ten",
-     "n": 1,
-     "title": "Afronden op tientallen",
-     "type": "G2-221",
-     "rank": 2,
+     "lesson": "3:rounding#afronden-en-schatten",
+     "n": 3,
+     "title": "Naar boven of naar beneden afronden?",
+     "type": "G3-387",
+     "rank": 1,
      "alts": [
+      {
+       "lesson": "3:estimate-by-rounding",
+       "n": 5,
+       "title": "Eerst afronden, dan schatten",
+       "type": "G3-389"
+      },
+      {
+       "lesson": "2:round-to-ten",
+       "n": 1,
+       "title": "Afronden op tientallen",
+       "type": "G2-221"
+      },
       {
        "lesson": "3:rounding",
        "n": 2,
@@ -2310,12 +2523,24 @@
     },
     {
      "unit": "nl3-afronden-en-schatten",
-     "lesson": "3:estimate-by-rounding",
-     "n": 5,
-     "title": "Eerst afronden, dan schatten",
-     "type": "G3-389",
-     "rank": 1,
+     "lesson": "3:rounding#afronden-en-schatten-2",
+     "n": 4,
+     "title": "Afronden op tientallen en honderdtallen",
+     "type": "G3-391",
+     "rank": 2,
      "alts": [
+      {
+       "lesson": "3:estimate-by-rounding",
+       "n": 5,
+       "title": "Eerst afronden, dan schatten",
+       "type": "G3-389"
+      },
+      {
+       "lesson": "2:round-to-ten",
+       "n": 1,
+       "title": "Afronden op tientallen",
+       "type": "G2-221"
+      },
       {
        "lesson": "3:rounding",
        "n": 2,
@@ -2333,6 +2558,12 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "2:column-method#cijferend-optellen-aftrekken-4",
+       "n": 9,
+       "title": "Aftrekken met lenen tot 1000",
+       "type": "G2-502"
+      },
+      {
        "lesson": "3:balance-equations",
        "n": 1,
        "title": "Maak het in evenwicht",
@@ -2353,30 +2584,30 @@
      ]
     },
     {
-     "unit": "nl3-cijferend-optellen-aftrekken",
-     "lesson": "2:column-method#cijferend-optellen-aftrekken-4",
-     "n": 9,
-     "title": "Aftrekken met lenen tot 1000",
-     "type": "G2-502",
-     "rank": 2,
+     "unit": "nl3-de-tafels",
+     "lesson": "3:times-tables#de-tafels-3",
+     "n": 4,
+     "title": "De tafel van 7",
+     "type": "G3-403",
+     "rank": 1,
      "alts": [
       {
-       "lesson": "3:balance-equations",
-       "n": 1,
-       "title": "Maak het in evenwicht",
-       "type": "G3-350"
+       "lesson": "3:times-tables#de-tafels-6",
+       "n": 7,
+       "title": "De tafel van 9",
+       "type": "G3-405"
       },
       {
-       "lesson": "2:column-method",
-       "n": 2,
-       "title": "Onder elkaar optellen tot 100",
-       "type": "G2-255"
+       "lesson": "3:times-tables#de-tafels-8",
+       "n": 9,
+       "title": "Splits een moeilijke keersom",
+       "type": "G3-483"
       },
       {
-       "lesson": "3:column-regrouping#cijferend-optellen-aftrekken-3",
+       "lesson": "3:times-tables#de-tafels-9",
        "n": 10,
-       "title": "Lenen over de nul",
-       "type": "G3-362"
+       "title": "Keer tientallen: 4 × 30",
+       "type": "G3-491"
       }
      ]
     }
@@ -2495,6 +2726,18 @@
        "type": "G1-559"
       },
       {
+       "lesson": "1:mental-math-to-100#rekenen-tot-100-4",
+       "n": 5,
+       "title": "Tientallen en eenheden apart optellen",
+       "type": "G2-504"
+      },
+      {
+       "lesson": "1:mental-math-to-100#rekenen-tot-100-3",
+       "n": 4,
+       "title": "Optellen over het tiental",
+       "type": "G1-557"
+      },
+      {
        "lesson": "2:subtract-with-blocks",
        "n": 8,
        "title": "Aftrekken met MAB: een tiental inwisselen",
@@ -2510,6 +2753,12 @@
      "type": "G1-446",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "2:add-sub-within-100-practice",
+       "n": 5,
+       "title": "Rekenpiramide en rekendoolhof tot 100",
+       "type": "G2-313"
+      },
       {
        "lesson": "1:open-number-line",
        "n": 1,
@@ -2607,6 +2856,12 @@
        "type": "G3-367"
       },
       {
+       "lesson": "3:times-tables#keersommen-en-tafels-4",
+       "n": 11,
+       "title": "De tafel van 4",
+       "type": "G3-368"
+      },
+      {
        "lesson": "2:arrays",
        "n": 2,
        "title": "Rijen en kolommen",
@@ -2629,6 +2884,12 @@
        "type": "G2-235"
       },
       {
+       "lesson": "2:compare-lengths#meten",
+       "n": 4,
+       "title": "Verhaaltjessommen met lengtes",
+       "type": "G2-518"
+      },
+      {
        "lesson": "2:line-plots",
        "n": 5,
        "title": "Meten en de uitkomsten in een grafiek zetten",
@@ -2641,7 +2902,7 @@
    "cut": [
     {
      "unit": "nl2-eerlijk-delen-en-breuken",
-     "lesson": "2:share-and-group#eerlijk-delen-en-breuken",
+     "lesson": "2:odd-even",
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
     },
     {

@@ -21,7 +21,7 @@ function yearHtml(c, h) {
   const how = entry ? ui.tpYearHow_entry : time === 'beginning' ? fill(ui.tpYearHow_beginning, { prev: ui['yearGrade_' + prev] }) : ui['tpYearHow_' + time];
   // a unit of another grade (the beginning of Grades 1-3 asks the year before) carries its grade after its title
   const unitName = (s) => s.unitTitle + (gradeOf(s.unit) !== g ? ' ' + fill(ui.yearPartGrade, { grade: ui['yearGrade_' + gradeOf(s.unit)] }) : '');
-  const from = (s) => '<b>' + esc(unitName(s)) + '</b>, ' + esc(fill(ui.lessonRef, { n: s.unitLesson })) + ': ' + esc(s.lessonTitle);
+  const from = (s) => '<b>' + esc(unitName(s)) + '</b>, ' + esc(fill(ui.lessonIn || ui.lessonRef, { n: s.unitLesson })) + (ui.lessonColon || ': ') + esc(s.lessonTitle);
   const total = c.sections.reduce((k, s) => k + s.cards, 0);
   const score = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td>' + from(s) + '</td><td>' + esc(s.typeTitle) + '</td><td class="n">' + s.cards + '</td></tr>').join('')
     + '<tr class="sum"><td></td><td><b>' + esc(ui.tpTotal) + '</b></td><td></td><td class="n">' + total + '</td></tr>';

@@ -1,6 +1,19 @@
 {
  "$comment": "Teaching points the coverage map does not hold, because the worksheet types under them were made after it. Same fields as a coverage-map point (tp, grade, skill, code, strand). Kept few: a new type normally joins an existing point. A point marked `led` is taught by the teacher without a page (a routine with real objects, a number talk): it has no worksheet type by design.",
- "share": {"K:sight-words-reading": ["G1-052"], "K:read-decodable-text": ["G1-052"], "2:cursive-writing": ["G1-051"]},
+ "share": {
+  "K:sight-words-reading": [
+   "G1-052"
+  ],
+  "K:read-decodable-text": [
+   "G1-052"
+  ],
+  "2:cursive-writing": [
+   "G1-051"
+  ],
+  "1:write-about-myself": [
+   "K-342"
+  ]
+ },
  "points": [
   {
    "tp": "1:story-writing",
@@ -9801,7 +9814,7 @@
    "grade": "K",
    "strand": "Health",
    "code": "READINESS:bonfire-distance",
-   "skill": "Tell which children stand safely behind the rope with an adult at a bonfire"
+   "skill": "Know the rule at a bonfire: follow the rope round the fire, find what has ended up inside it and draw oneself outside the rope with an adult"
   },
   {
    "tp": "P:flower-wreath-pattern",
@@ -9892,7 +9905,7 @@
    "grade": "K",
    "strand": "Health",
    "code": "READINESS:safe-at-the-water",
-   "skill": "Tell what is safe at the water: an adult within arm's reach, a life jacket on the jetty and in the boat, never alone on the ice"
+   "skill": "Tell who is ready for the jetty, the boat and the ice: an adult within arm's reach, a life jacket on the jetty and in the boat, never alone on the ice"
   },
   {
    "tp": "1:borrow-a-library-book",
@@ -9921,6 +9934,349 @@
    "strand": "Foundational Skills",
    "code": "READINESS:first-double-consonants",
    "skill": "Read and write the first words with a double consonant after a short vowel: katt, ball, hytte"
+  },
+  {
+   "tp": "1:ch-words",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:ch-words",
+   "skill": "Read and write words with ch: one sound, two letters"
+  },
+  {
+   "tp": "1:final-d-words",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:final-d-words",
+   "skill": "Read words that end in d and sound like t"
+  },
+  {
+   "tp": "1:final-b-words",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:final-b-words",
+   "skill": "Read words that end in b and sound like p"
+  },
+  {
+   "tp": "1:auw-ouw-words",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:auw-ouw-words",
+   "skill": "Read words with auw and ouw: they sound the same and the w is not heard"
+  },
+  {
+   "tp": "1:be-ge-ver-je-ig-lijk",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:be-ge-ver-je-ig-lijk",
+   "skill": "Recognise the word parts be-, ge-, ver-, -je, -ig and -lijk and read the word fluently"
+  },
+  {
+   "tp": "2:v-f-z-s-at-the-start",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:v-f-z-s-at-the-start",
+   "skill": "Choose v or f, z or s at the start of a word"
+  },
+  {
+   "tp": "2:three-consonants",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:three-consonants",
+   "skill": "Write words with three consonants together: strik, spruit, worst, kunst"
+  },
+  {
+   "tp": "2:write-aai-eeuw-words",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:write-aai-eeuw-words",
+   "skill": "Write words with aai, ooi, oei, eeuw, ieuw and uw without help"
+  },
+  {
+   "tp": "2:cht-words",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:cht-words",
+   "skill": "Write cht after a short vowel (lucht, nacht) and remember the words with gt (ligt, legt, zegt)"
+  },
+  {
+   "tp": "2:long-vowel-at-the-end",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:long-vowel-at-the-end",
+   "skill": "Write a long vowel at the end of a word: one letter in oma, auto, nu, but ee in zee"
+  },
+  {
+   "tp": "2:end-of-the-sound-group",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:end-of-the-sound-group",
+   "skill": "Clap the sound groups of a word and hear what the first group ends in: a long vowel, a short vowel or a consonant"
+  },
+  {
+   "tp": "2:open-syllable-one-vowel",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:open-syllable-one-vowel",
+   "skill": "Write one vowel in an open syllable: raam – ramen, boom – bomen, muur – muren"
+  },
+  {
+   "tp": "2:double-consonant-after-short-vowel",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:double-consonant-after-short-vowel",
+   "skill": "Write two consonants after a short vowel: kat – katten, sok – sokken"
+  },
+  {
+   "tp": "2:open-or-closed",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:open-or-closed",
+   "skill": "Tell manen from mannen, ramen from rammen: choose the spelling, read it and explain"
+  },
+  {
+   "tp": "2:dictation-sound-groups",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:dictation-sound-groups",
+   "skill": "Write sentences from dictation with open and closed syllables and check them"
+  },
+  {
+   "tp": "2:au-or-ou",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:au-or-ou",
+   "skill": "Learn by heart which words have au or auw and which have ou or ouw"
+  },
+  {
+   "tp": "2:prefixes-ge-be-ver-ont",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:prefixes-ge-be-ver-ont",
+   "skill": "Write words that begin with be-, ge-, ver-, te- or ont-: one hears uh and writes e"
+  },
+  {
+   "tp": "2:diminutives-je-tje",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:diminutives-je-tje",
+   "skill": "Make diminutives with -je and -tje: huisje, stoeltje, and see that they all take het"
+  },
+  {
+   "tp": "2:plural-en-or-s",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:plural-en-or-s",
+   "skill": "Make the plural with -en or -s: boeken, sleutels, jongens"
+  },
+  {
+   "tp": "K:moves-on-a-track",
+   "grade": "K",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "K.OA.A.1",
+   "skill": "Move a pawn forward and back on a numbered track, find the landing square, the move or the starting square"
+  },
+  {
+   "tp": "K:find-the-change",
+   "grade": "K",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "K.OA.A.2",
+   "skill": "Compare a set before and after and find how many were added or taken away"
+  },
+  {
+   "tp": "K:two-more-two-fewer",
+   "grade": "K",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "K.OA.A.2",
+   "skill": "Make a set that has one, two or three more or fewer than another, and find the whole of small equal groups"
+  },
+  {
+   "tp": "K:draw-with-a-ruler",
+   "grade": "K",
+   "strand": "Geometry",
+   "code": "K.G.B.5",
+   "skill": "Use a ruler as a drawing tool: join two points, underline, go along the edge"
+  },
+  {
+   "tp": "K:compare-with-a-strip",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "K.MD.A.2",
+   "skill": "Compare lengths that cannot be laid side by side with a paper strip, and make a strip as long as a given thing"
+  },
+  {
+   "tp": "1:two-step-word-problems",
+   "grade": "1",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "1.OA.A.2",
+   "skill": "Solve an addition and subtraction story in two steps, numbers to 30"
+  },
+  {
+   "tp": "1:metre-and-centimetre",
+   "grade": "1",
+   "strand": "Measurement & Data",
+   "code": "1.MD.A.2",
+   "skill": "Choose metres or centimetres, know 1 m = 100 cm and a few lengths to compare with"
+  },
+  {
+   "tp": "1:compare-weights",
+   "grade": "1",
+   "strand": "Measurement & Data",
+   "code": "1.MD.A.1",
+   "skill": "Say heavier, lighter, the same weight from a balance and put three things in order"
+  },
+  {
+   "tp": "1:solids-and-their-faces",
+   "grade": "1",
+   "strand": "Geometry",
+   "code": "1.G.A.1",
+   "skill": "Recognise cube, cuboid, ball, cylinder and cone in real things and describe the faces of cube and cuboid"
+  },
+  {
+   "tp": "1:build-cube-and-cuboid",
+   "grade": "1",
+   "strand": "Geometry",
+   "code": "1.G.A.2",
+   "skill": "Build a cube and a cuboid from faces or from sticks and balls and say what is needed"
+  },
+  {
+   "tp": "1:build-from-a-model",
+   "grade": "1",
+   "strand": "Geometry",
+   "code": "1.G.A.2",
+   "skill": "Copy a building of cubes from a picture and count its cubes, the hidden ones too"
+  },
+  {
+   "tp": "1:ruler-and-alignment",
+   "grade": "1",
+   "strand": "Geometry",
+   "code": "1.G.A.2",
+   "skill": "See and check with a ruler which points lie on one line, and draw through points"
+  },
+  {
+   "tp": "1:plan-of-the-classroom",
+   "grade": "1",
+   "strand": "Geometry",
+   "code": "1.G.A.1",
+   "skill": "Read and complete a plan of the classroom: in front of, behind, between, left, right"
+  },
+  {
+   "tp": "1:code-a-path",
+   "grade": "1",
+   "strand": "Geometry",
+   "code": "1.G.A.1",
+   "skill": "Read, complete and write a short program that moves a robot on a grid: forward, turn right, turn left"
+  },
+  {
+   "tp": "2:ordinal-numbers-to-100",
+   "grade": "2",
+   "strand": "Number & Operations in Base Ten",
+   "code": "2.NBT.A.3",
+   "skill": "Use ordinal numbers to the hundredth in a race, a list or a repeating row, and say how many come before"
+  },
+  {
+   "tp": "2:fractions-same-denominator",
+   "grade": "2",
+   "strand": "Geometry",
+   "code": "2.G.A.3",
+   "skill": "Use the words numerator and denominator and add or subtract fractions of one denominator"
+  },
+  {
+   "tp": "2:multiply-by-10",
+   "grade": "2",
+   "strand": "Number & Operations in Base Ten",
+   "code": "2.NBT.A.1",
+   "skill": "Multiply a number under 100 by 10 and explain it with tens"
+  },
+  {
+   "tp": "2:add-9-19-29",
+   "grade": "2",
+   "strand": "Number & Operations in Base Ten",
+   "code": "2.NBT.B.5",
+   "skill": "Add 9, 19 or 29 and subtract 9 by way of the next ten"
+  },
+  {
+   "tp": "2:split-to-multiply",
+   "grade": "2",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "2.OA.C.4",
+   "skill": "Work 14 × 6 as 10 × 6 and 4 × 6"
+  },
+  {
+   "tp": "2:price-with-a-comma",
+   "grade": "2",
+   "strand": "Measurement & Data",
+   "code": "2.MD.C.8",
+   "skill": "Read, write and compare prices with a decimal comma"
+  },
+  {
+   "tp": "2:geometry-words",
+   "grade": "2",
+   "strand": "Geometry",
+   "code": "2.G.A.1",
+   "skill": "Use side, vertex, right angle and midpoint, and the signs for right angle and equal length, for squares and rectangles"
+  },
+  {
+   "tp": "2:draw-with-instruments",
+   "grade": "2",
+   "strand": "Geometry",
+   "code": "2.G.A.1",
+   "skill": "Draw squares, rectangles, right triangles and circles with ruler, set square and compass"
+  },
+  {
+   "tp": "2:program-a-path",
+   "grade": "2",
+   "strand": "Geometry",
+   "code": "2.G.A.2",
+   "skill": "Read, correct and write a program that leads a robot with forward and quarter turns"
+  },
+  {
+   "tp": "3:compare-order-to-10000",
+   "grade": "3",
+   "strand": "Number & Operations in Base Ten",
+   "code": "3.NBT.A.1",
+   "skill": "Compare and order numbers to 10,000 and find numbers between two bounds"
+  },
+  {
+   "tp": "3:choose-length-unit",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "3.MD.B.4",
+   "skill": "Choose mm, cm, dm, m or km and tell a possible length from an impossible one"
+  },
+  {
+   "tp": "3:gram-kilogram-tonne",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "3.MD.A.2",
+   "skill": "Choose g, kg or t, change between them and compare masses"
+  },
+  {
+   "tp": "3:litre-decilitre-centilitre",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "3.MD.A.2",
+   "skill": "Use L, dL and cL, read a scale and compare what containers hold"
+  },
+  {
+   "tp": "3:add-subtract-prices",
+   "grade": "3",
+   "strand": "Number & Operations in Base Ten",
+   "code": "3.NBT.A.2",
+   "skill": "Set out sums and differences of prices with the commas in line and give change"
+  },
+  {
+   "tp": "3:construction-program",
+   "grade": "3",
+   "strand": "Geometry",
+   "code": "3.G.A.1",
+   "skill": "Follow, put in order and write a program that tells how to draw a figure"
+  },
+  {
+   "tp": "3:two-way-table",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "3.MD.B.3",
+   "skill": "Read and complete a two-way table and solve problems with it"
   }
  ]
 }

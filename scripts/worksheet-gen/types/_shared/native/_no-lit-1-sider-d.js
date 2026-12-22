@@ -28,11 +28,12 @@ function mellomrom({ level, v }, rng) {
     h += X.sec('Les det du skrev. Fargelegg ringen når det stemmer.', () => sjekk(['stor bokstav først', 'mellomrom', 'punktum til slutt'], 50));
   } else {
     const C = step(B.SAMMENSATT, v, 4, 2, 'sm'), pos = X.positions(rng, 4, 2);
-    h += X.sec('Hvordan skriver vi ordet? Sett ring rundt det som er riktig.', () => X.grid(C.map(([, a, b], i) => X.card(X.row(X.num(i) + wpick(rng, a, [b], pos[i], { fs: 19, h: 38, minW: 110, gap: 10, read: false, calc: 'sammensatt:' + a }), 10), H2, 56, 'padding:0 12px;')), 2, 7));
+    const to = step(B.TOORD, v, 1 + (v % 2), 2, 'to'), P4 = X.unpat(rng, C.slice(0, 4 - to.length).concat(to.map(([a, b]) => ['', a, b])), (x) => !x[0]);
+    h += X.sec('Ett ord eller to? Sett ring rundt det som er riktig.', () => X.grid(P4.map(([, a, b], i) => X.card(X.row(X.num(i) + wpick(rng, a, [b], pos[i], { fs: 19, h: 38, minW: 110, gap: 10, read: false, calc: 'sammensatt:' + a }), 10), H2, 56, 'padding:0 12px;')), 2, 7));
     const two = step(B.SAMMENSATT, v, 6, 2, 'sm').slice(4).map((x) => x[0]);
     h += X.sec('Skriv setningene med mellomrom. Ett av ordene er satt sammen av to ord.', () => two.map((s, i) => X.card(X.col(X.row(X.num(i) + X.t(uten(s), 23, { read: false, style: 'letter-spacing:2px' }), 10) + X.open(s, X.lines(1, { w: W - 28, h: 58, write: s }), 'rom:' + s), 4), W, 106, 'justify-content:center;padding:0 14px;')).join(''), { gap: 7 });
     h += X.sec('Skriv en egen setning. Legg en finger mellom ordene.', () => X.lines(2, { h: 58 }), { gap: 5 });
-    X.note('Fotball, ryggsekk og brannbil er ett ord hver: Vi sier dem med ett trykk, og vi skriver dem i ett.');
+    X.note(`Si det høyt: Fotball er ett ord, vi sier det i ett. ${to.map((x) => x[0][0].toUpperCase() + x[0].slice(1)).join(' og ')} er to ord: Det første forteller hvordan noe er.`);
   }
   X.note('Mellomrommet er like bredt som en finger eller en ispinne. Den som er venstrehendt, kan bruke en liten papirbit.');
   return h;
@@ -45,7 +46,7 @@ function setningtilbilde({ level, v }, rng) {
   if (level === 1) {
     const it = G.slice(0, 4), pos = X.positions(rng, 4, 3); X.names(it.map((g) => g[1]));
     h += X.sec('Hvilken setning passer til bildet? Sett ring rundt.', () => X.grid(it.map(([p, , r, a, b], i) => X.card(X.row(X.fig(p, 88) + wpick(rng, r, [a, b], pos[i], { fs: 16, h: 30, pad: 9, vertical: true, gap: 5, cls: 'no-pos', calc: 'gjor:' + p }), 10), H2, 124, 'padding:0 8px;')), 2, 8));
-    h += X.sec('Skriv av setningen som passer.', () => X.row(X.fig(G[4][0], 100) + X.col(X.word1(G[4][2], { h: 56, w: W - 116 }) + X.lines(1, { h: 56, w: W - 116 }), 4), 14));
+    h += X.sec('Skriv av setningen.', () => X.row(X.fig(G[4][0], 100) + X.col(X.word1(G[4][2], { h: 56, w: W - 116 }) + X.lines(1, { h: 56, w: W - 116 }), 4), 14));
     h += X.sec('Tegn noe du liker å gjøre.', () => X.draw('', 90), { grow: true });
   } else {
     const n = level === 2 ? 3 : 2, it = G.slice(0, n); X.names(it.map((g) => g[1]).concat(level === 3 ? ['et norsk flagg'] : []));
@@ -81,12 +82,14 @@ function omdeg({ level, v }, rng) {
 }
 
 /* ================================================================ G1-741 */
+/** things we pack in pairs: two pictures side by side */
+const PAR = { sokker: P.sokk.p, votter: P.vott.p };
 function listelapp({ level, v }, rng) {
-  let h = ''; const ja = X.rot(X.deal(B.PAKK, 99, 1, 'pk'), (v - 1) * 3), nei = X.rot(X.deal(B.IKKE, 99, 1, 'ik'), (v - 1) * 2), L = X.nth(B.LAPP, v);
+  let h = ''; const par = (w, sz) => (PAR[w] ? `<div style="display:flex;gap:0;align-items:center">${X.fig(PAR[w], sz / 2) + X.fig(PAR[w], sz / 2)}</div>` : pc(w, sz)); const ja = X.rot(X.deal(B.PAKK, 99, 1, 'pk'), (v - 1) * 3), nei = X.rot(X.deal(B.IKKE, 99, 1, 'ik'), (v - 1) * 2), L = X.nth(B.LAPP, v);
   const lapp = (o) => { const q = o.l; return `<div data-dk-box data-no-text="1" style="width:${H2}px;box-sizing:border-box;background:#FFFDF2;border:2px solid ${T.grid};border-radius:4px;padding:10px 16px">${q.map((s) => X.t(s, 20, { style: 'display:block;line-height:30px' })).join('')}</div>`; };
   if (level === 1) {
     const pics = X.unpat(rng, ja.slice(0, 4).concat(nei.slice(0, 2)), (w) => ja.includes(w)); X.names(pics);
-    h += X.sec('Du skal på tur. Hva tar du med? Sett ring rundt fire ting.', () => X.multi(pics.map((w) => ({ html: pc(w, 88), text: w, right: ja.includes(w) })), { h: 104, minW: 100, pad: 2, calc: 'pakk', style: `width:${W}px` }));
+    h += X.sec('Du skal på tur. Hva tar du med? Sett ring rundt fire ting.', () => X.multi(pics.map((w) => ({ html: par(w, 88), text: w, right: ja.includes(w) })), { h: 104, minW: 100, pad: 2, calc: 'pakk', style: `width:${W}px` }));
     h += X.sec('Skriv pakkelista. Én ting på hver linje.', () => { X.pushKey(`${X.page().sec}a`, ja.slice(0, 4).join(', ')); return X.col(Array.from({ length: 4 }, (_, i) => X.row(ring(24) + X.lines(1, { w: W - 38, h: 64 }), 12)).join(''), 5); });
     h += X.sec('Les lappen. Hvem er den til? Sett ring rundt navnet.', () => X.row(lapp(L) + X.card(wpick(rng, L.l[0].replace(/Hei, |!/g, ''), [L.l[L.l.length - 1].replace('Klem fra ', ''), ['Tobias', 'Frida', 'Karim'][v % 3]], v % 3, { fs: 18, h: 34, minW: 76, pad: 8, calc: 'til:' + L.l[0] }), H2, 60, 'justify-content:center;'), 10));
   } else if (level === 2) {
@@ -96,11 +99,11 @@ function listelapp({ level, v }, rng) {
     X.note(`Gode forslag til lista: ${ja.slice(0, 7).join(', ')}.`);
   } else {
     const S = [['Du er ute og leker.', 'en hjemme'], ['Du har lånt en ball.', 'en i klassen'], ['Du har bakt boller.', 'en du er glad i'], ['Du skal på trening.', 'en hjemme'], ['Du fant en lue.', 'læreren']], [sit, til] = X.nth(S, v);
-    h += X.sec('Les lappen. Finn hilsenen, beskjeden og navnet.', () => X.row(lapp(L) + X.card(X.open(`rød: ${L.l[0]} · blå: ${L.l.slice(1, -1).join(' ')} · gul: ${L.l[L.l.length - 1]}`, X.col([['rød strek', 'hvem lappen er til'], ['blå strek', 'det du vil si'], ['gul strek', 'hvem som skriver']].map(([a, b]) => X.small(`${a}: ${b}`)).join(''), 10), 'deler'), H2, 118, 'padding:0 14px;'), 10));
+    h += X.sec('Les lappen. Finn hilsenen, beskjeden og navnet.', () => X.row(lapp(L) + X.card(X.open(`rød: ${L.l[0]} · blå: ${L.l.slice(1, -1).join(' ')} · gul: ${L.l[L.l.length - 1]}`, X.col([['rød strek', 'hilsenen'], ['blå strek', 'beskjeden'], ['gul strek', 'navnet']].map(([a, b]) => X.small(`${a}: ${b}`)).join(''), 10), 'deler'), H2, 118, 'padding:0 14px;'), 10));
     h += X.sec('Skriv din egen lapp.', () => X.cream(X.col(X.t(sit, 21) + X.small(`Skriv til ${til}: Hvem er den til? Hva vil du si? Hvem er den fra?`, W - 40), 4), W, 70, 'padding:0 16px;') + X.lines(5, { h: 56 }), { gap: 6 });
     h += X.sec('Les lappen din. Fargelegg ringen når det stemmer.', () => sjekk(['til hvem', 'det jeg vil si', 'navnet mitt'], 48));
   }
-  X.note('Ei liste har én ting på hver linje og trenger ikke punktum. En lapp er til noen: Hvem er den til, hva vil jeg si, og hvem er den fra?');
+  X.note('En liste har én ting på hver linje og trenger ikke punktum. En lapp er til noen: Hvem er den til, hva vil jeg si, og hvem er den fra?');
   return h;
 }
 
@@ -130,7 +133,7 @@ function leggtil({ level, v }, rng) {
     h += X.sec('Hva mer vil du vite? Finn på et svar, og skriv én setning til.', () => X.row(U.mer.map((s) => word(s, 19, H2)).join(''), 10) + X.lines(2, { h: 62 }), { gap: 6 });
     h += X.sec('Tegn det du la til.', () => X.draw('', 110), { grow: true }); h += X.sec('Les hele teksten igjen. Fargelegg ringen når det stemmer.', () => sjekk(['stor bokstav', 'mellomrom', 'punktum'], 50));
   } else if (level === 2) {
-    h += X.sec('Her mangler det tre ting: en stor bokstav, et mellomrom og et punktum. Rett.', () => X.card(X.open(U.l.join(' '), X.col(U.feil.map((s) => X.t(s, 25, { read: false, style: 'line-height:42px' })).join(''), 0), 'rett:' + U.l.join(' ')), W, 146, 'padding:0 18px;'));
+    h += X.sec('Her mangler det tre ting: en stor bokstav, et mellomrom og et punktum. Rett i teksten.', () => X.card(X.open(U.l.join(' '), X.col(U.feil.map((s) => X.t(s, 25, { read: false, style: 'line-height:42px' })).join(''), 0), 'rett:' + U.l.join(' ')), W, 146, 'padding:0 18px;'));
     h += X.sec('Hva mer vil du vite? Skriv to setninger til.', () => X.row(U.mer.map((s) => word(s, 19, H2)).join(''), 10) + X.lines(3, { h: 58 }), { gap: 6 });
     h += X.sec('Les høyt for en annen. Fargelegg ringen når det stemmer.', () => sjekk(['stor bokstav', 'mellomrom', 'punktum'], 50));
   } else {
@@ -149,14 +152,14 @@ function tastatur(hide, o = {}) {
   const u = 50, gap = 6, kh = 42, key = (c, x, y, w, f = '#FFFFFF') => `<rect x="${x}" y="${y}" width="${w}" height="${kh}" rx="6" fill="${f}" stroke="${ink}" stroke-width="1.8"/>` + (c ? `<text x="${x + w / 2}" y="${y + 28}" text-anchor="middle" font-size="21" font-family="Nunito" font-weight="700" fill="${ink}">${esc(c)}</text>` : '');
   let s = ''; KB.forEach((r, i) => r.forEach((c, k) => { s += key(hide.includes(c) ? '' : c.toUpperCase(), 30 + [0, 14, 74][i] + k * (u + gap), 6 + i * (kh + gap), u, hide.includes(c) ? T.tealSoft : '#FFFFFF'); }));
   s += key('', 30, 6 + 2 * (kh + gap), 68, T.creamDeep) + `<text x="64" y="${6 + 2 * (kh + gap) + 27}" text-anchor="middle" font-size="17" font-family="Nunito" font-weight="700" fill="${ink}">⇧</text>`;
-  s += key('', 170, 6 + 3 * (kh + gap), 330, T.creamDeep) + `<text x="335" y="${6 + 3 * (kh + gap) + 27}" text-anchor="middle" font-size="15" font-family="Nunito" font-weight="700" fill="${ink}">mellomrom</text>`;
+  s += key('', 170, 6 + 3 * (kh + gap), 330, T.creamDeep) + `<text x="335" y="${6 + 3 * (kh + gap) + 27}" text-anchor="middle" font-size="15" font-family="Nunito" font-weight="700" fill="${ink}">${o.tom ? '' : 'mellomrom'}</text>`;
   return svgBox(`<svg width="${W}" height="200" viewBox="0 0 675 200" data-no-tastatur="${esc(hide.join(''))}">${s}</svg>`, W, 200, o.attrs || '');
 }
 function skrivtastatur({ level, v }, rng) {
   let h = ''; const w = X.rot(X.deal(B.TAST, 99, 1, 'ta'), (v - 1) * 3);
   if (level === 1) {
     const e = X.rot(['æ', 'ø', 'å', 'm', 'b', 'e', 's', 'k', 'l', 'a'], (v - 1) * 2).slice(0, 4).concat(['æ', 'ø', 'å']).filter((x, i, a) => a.indexOf(x) === i).slice(0, 6);
-    h += X.sec('Finn bokstavene, og fargelegg tastene.', () => X.row(e.map((c) => X.cream(X.t(c.toUpperCase(), 25, { read: false }), 60, 46, 'justify-content:center;')).join(''), 10) + X.open(e.map((c) => c.toUpperCase()).join(', '), tastatur([]), 'taster:' + e.join('')), { gap: 8 });
+    h += X.sec('Finn bokstavene, og fargelegg tastene.', () => X.row(e.map((c) => X.cream(X.t(c.toUpperCase(), 25, { read: false }), 60, 46, 'justify-content:center;')).join(''), 10) + X.open(e.map((c) => c.toUpperCase()).join(', '), tastatur([], { tom: true }), 'taster:' + e.join('')), { gap: 8 });
     h += X.sec('Les ordet, og skriv det på tastaturet. Fargelegg ringen når det er gjort.', () => X.grid(w.slice(0, 6).map((x) => X.card(X.row(`<div style="width:130px">${X.t(x, 26)}</div>` + ring(32), 10), third, 62, 'padding:0 16px;justify-content:space-between;')), 3, 8));
     h += X.sec('Hvilken tast lager mellomrom? Tegn en stjerne på den.', () => { X.pushKey(`${X.page().sec}a`, 'den lange tasten nederst'); return X.small('Bruk tastaturet i oppgave 1.'); });
   } else if (level === 2) {
@@ -208,7 +211,7 @@ function overskrift({ level, v }, rng) {
   X.readAloud('Fagordene', 'Overskriften står øverst og sier hva teksten handler om. Bildet viser det. Bildeteksten står ved bildet og forteller hva vi ser.');
   if (S.sammen) h += X.together(S.sammen);
   if (level === 1) {
-    h += X.sec('Les siden. Lytt, og fargelegg hver del.', () => X.open(`blå: ${S.over} · gul: ${S.bt}`, side(S, { over: 1, bt: 1 }), 'deler:' + S.over)); X.readAloud('Oppgave 1', 'Sett blå strek under overskriften. Sett gul strek under bildeteksten. Sett en grønn prikk på bildet.');
+    h += X.sec('Les siden. Lytt, og merk hver del.', () => X.open(`blå strek: ${S.over} · gul strek: ${S.bt} · grønn prikk: på bildet`, side(S, { over: 1, bt: 1 }), 'deler:' + S.over)); X.readAloud('Oppgave 1', 'Sett blå strek under overskriften. Sett gul strek under bildeteksten. Sett en grønn prikk på bildet.');
     h += X.sec('Hvilken bildetekst passer til bildet? Sett ring rundt den.', () => X.card(X.row(pc(S2.p, 84) + wpick(rng, S2.bt, S2.btx, v % 3, { fs: 18, h: 32, vertical: true, gap: 6, cls: 'no-pos', calc: 'bildetekst:' + S2.p }), 24), W, 124, 'padding:0 20px;'));
     h += X.sec('Tegn et bilde. Fortell hva bildeteksten skal være.', () => X.draw('', 130), { grow: true });
   } else if (level === 2) {
@@ -264,14 +267,15 @@ function skrivfakta({ level, v }, rng) {
 const bg = (s) => `<svg width="140" height="120" viewBox="0 0 140 120" data-lcs-prim="sk-art">${s}</svg>`, G = '#CDE7D8', M0 = '#F7D9A8', V0 = '#BFE0F2';
 const kartong = (hole, stick, seed, dx = 0, dy = 0) => `<g transform="translate(${dx} ${dy})"><path d="M44 42 L56 22 H90 L102 42 V104 H44 Z" fill="#FFFFFF" ${ln}/><path d="M44 42 H102 M56 22 V14 H90 V22" fill="none" ${ln}/><path d="M44 88 H102" stroke="${T.teal}" stroke-width="8"/>${hole ? `<rect x="58" y="52" width="30" height="24" rx="3" fill="${seed ? M0 : '#E9E2D2'}" ${ln}/>` : ''}${seed ? [62, 68, 74, 80, 84, 65, 77].map((x, i) => `<circle cx="${x}" cy="${70 - (i % 3) * 4}" r="2.2" fill="${ink}"/>`).join('') : ''}${stick ? `<path d="M73 82 H118" stroke="#A8703A" stroke-width="6" stroke-linecap="round"/>` : ''}</g>`;
 const saks = (x, y, r) => `<g transform="translate(${x} ${y}) rotate(${r})"><circle cx="-5" cy="16" r="5" fill="none" stroke="${T.coral}" stroke-width="3"/><circle cx="6" cy="16" r="5" fill="none" stroke="${T.coral}" stroke-width="3"/><path d="M-3 11 L6 -14 M4 11 L-5 -14" ${f0}/></g>`;
-const kopp = (inn, over = '') => `<path d="M38 46 L46 104 H94 L102 46 Z" fill="${V0}" ${ln}/>${inn}<path d="M38 46 H102" ${f0}/>${over}`;
-const bomull = `<path d="M42 60 q8 -9 15 0 q8 -9 15 0 q8 -9 15 0 q7 -7 12 1 L96 78 H44 Z" fill="#FFFFFF" ${ln}/>`;
+const kopp = (inn, over = '', vann = true) => `<path d="M38 46 L46 104 H94 L102 46 Z" fill="#FFFFFF" ${ln}/>${inn}${vann ? `<path d="M42 78 L46 103 H94 L98 78 Z" fill="${V0}" fill-opacity="0.75"/>` : ''}<path d="M38 46 L46 104 H94 L102 46" ${f0}/><path d="M38 46 H102" ${f0}/>${over}`;
+const bomull = `<path d="M42 60 q8 -9 15 0 q8 -9 15 0 q8 -9 15 0 q7 -7 12 1 L94 103 H46 Z" fill="#FFFFFF" ${ln}/>`;
 const fl = (inn, papir = '', dx = 0) => `<g transform="translate(${dx} 0)"><path d="M58 20 H82 V34 C92 40 96 46 96 56 V108 H44 V56 C44 46 48 40 58 34 Z" fill="${V0}" ${ln}/>${inn}${papir}</g>`;
 const ris = [52, 60, 68, 76, 84, 56, 66, 78, 88].map((x, i) => `<ellipse cx="${x}" cy="${102 - (i > 4 ? 7 : 0)}" rx="4" ry="2" fill="#FFFFFF" stroke="${ink}" stroke-width="1.2"/>`).join('');
+const teip = [[41, 57, -38], [99, 57, 38], [41, 91, 38], [99, 91, -38]].map(([x, y, r]) => `<rect x="${x - 9}" y="${y - 4}" width="18" height="8" fill="#FFFFFF" stroke="${ink}" stroke-width="1.6" transform="rotate(${r} ${x} ${y})"/>`).join('');
 const TEGNING = {
   fugl: [bg(kartong(true) + saks(112, 58, -60)), bg(kartong(true, true)), bg(kartong(true, true, true) + `<path d="M20 22 L44 30 L40 44 L14 36 Z" fill="${M0}" ${ln}/>${[46, 50, 53].map((x, i) => `<circle cx="${x}" cy="${44 + i * 6}" r="2.2" fill="${ink}"/>`).join('')}`), bg(`<path d="M4 14 C40 4 90 6 136 12" stroke="#A8703A" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M73 10 V26" ${f0}/><g transform="translate(14 22) scale(.8)">${kartong(true, true, true)}</g><path d="M108 78 q8 -14 18 -4 l8 -2 l-6 6 q-6 12 -20 6 Z" fill="${T.coral}" ${ln}/><circle cx="124" cy="75" r="1.6" fill="${ink}"/>`)],
-  karse: [bg(kopp(bomull)), bg(kopp(bomull, `<path d="M96 12 l22 6 l-6 18 l-22 -6 Z" fill="${V0}" ${ln}/><path d="M88 30 q-10 8 -14 22" stroke="#5AA9D6" stroke-width="4" fill="none" stroke-linecap="round"/>`)), bg(kopp(bomull + [50, 58, 66, 74, 82, 90].map((x, i) => `<circle cx="${x}" cy="${58 + (i % 2) * 4}" r="2.3" fill="#8A5A2B"/>`).join(''), [60, 70, 80].map((x, i) => `<circle cx="${x}" cy="${20 + i * 7}" r="2.3" fill="#8A5A2B"/>`).join(''))), bg(kopp(bomull, [48, 56, 64, 72, 80, 88].map((x, i) => `<path d="M${x} 58 V${28 + (i % 2) * 6}" stroke="#4E9A5B" stroke-width="3"/><circle cx="${x - 4}" cy="${28 + (i % 2) * 6}" r="4" fill="#6CBF7A"/><circle cx="${x + 4}" cy="${28 + (i % 2) * 6}" r="4" fill="#6CBF7A"/>`).join('')) + saks(118, 40, -70))],
-  rasle: [bg(fl(ris) + `<path d="M96 6 L128 14 L122 32 L92 22 Z" fill="${M0}" ${ln}/>${[88, 82, 76].map((x, i) => `<ellipse cx="${x}" cy="${14 + i * 5}" rx="4" ry="2" fill="#FFFFFF" stroke="${ink}" stroke-width="1.2"/>`).join('')}`), bg(fl(ris) + `<rect x="55" y="8" width="30" height="14" rx="3" fill="${T.coral}" ${ln}/><path d="M96 10 q14 6 4 18 M100 28 l-6 0 l3 -6" ${f0}/>`), bg(fl(ris, `<path d="M44 60 H96 V88 H44 Z" fill="${M0}" ${ln}/><path d="M48 74 l8 -8 l8 8 l8 -8 l8 8 l8 -8" fill="none" stroke="${T.teal}" stroke-width="3"/>`) + `<rect x="55" y="8" width="30" height="14" rx="3" fill="${T.coral}" ${ln}/>`), bg(`<g transform="rotate(18 70 60)">${fl(ris, `<path d="M44 60 H96 V88 H44 Z" fill="${M0}" ${ln}/><path d="M48 74 l8 -8 l8 8 l8 -8 l8 8 l8 -8" fill="none" stroke="${T.teal}" stroke-width="3"/>`)}<rect x="55" y="8" width="30" height="14" rx="3" fill="${T.coral}" ${ln}/></g><path d="M16 40 q-8 14 0 28 M26 46 q-5 8 0 16 M122 34 q9 14 1 30 M112 40 q5 8 0 18" stroke="${T.coral}" stroke-width="3" fill="none" stroke-linecap="round"/>`)],
+  karse: [bg(kopp(bomull + `<path d="M54 74 q5 -5 10 0 M74 78 q5 -5 10 0 M60 90 q5 -5 10 0 M78 93 q4 -4 8 0" fill="none" stroke="#B9B2A4" stroke-width="2" stroke-linecap="round"/>`, '', false)), bg(kopp(bomull, `<path d="M96 12 l22 6 l-6 18 l-22 -6 Z" fill="${V0}" ${ln}/><path d="M88 30 q-10 8 -14 22" stroke="#5AA9D6" stroke-width="4" fill="none" stroke-linecap="round"/>`)), bg(kopp(bomull + [50, 58, 66, 74, 82, 90].map((x, i) => `<circle cx="${x}" cy="${58 + (i % 2) * 4}" r="2.3" fill="#8A5A2B"/>`).join(''), [60, 70, 80].map((x, i) => `<circle cx="${x}" cy="${20 + i * 7}" r="2.3" fill="#8A5A2B"/>`).join(''))), bg(kopp(bomull, [48, 56, 64, 72, 80, 88].map((x, i) => `<path d="M${x} 58 V${28 + (i % 2) * 6}" stroke="#4E9A5B" stroke-width="3"/><circle cx="${x - 4}" cy="${28 + (i % 2) * 6}" r="4" fill="#6CBF7A"/><circle cx="${x + 4}" cy="${28 + (i % 2) * 6}" r="4" fill="#6CBF7A"/>`).join('')) + saks(118, 40, -70))],
+  rasle: [bg(fl(ris) + `<path d="M96 6 L128 14 L122 32 L92 22 Z" fill="${M0}" ${ln}/>${[88, 82, 76].map((x, i) => `<ellipse cx="${x}" cy="${14 + i * 5}" rx="4" ry="2" fill="#FFFFFF" stroke="${ink}" stroke-width="1.2"/>`).join('')}`), bg(fl(ris) + `<rect x="55" y="8" width="30" height="14" rx="3" fill="${T.coral}" ${ln}/><path d="M96 10 q14 6 4 18 M100 28 l-6 0 l3 -6" ${f0}/>`), bg(fl(ris, `<path d="M44 60 H96 V88 H44 Z" fill="${M0}" ${ln}/><path d="M48 74 l8 -8 l8 8 l8 -8 l8 8 l8 -8" fill="none" stroke="${T.teal}" stroke-width="3"/>${teip}`) + `<rect x="55" y="8" width="30" height="14" rx="3" fill="${T.coral}" ${ln}/>`), bg(`<g transform="rotate(18 70 60)">${fl(ris, `<path d="M44 60 H96 V88 H44 Z" fill="${M0}" ${ln}/><path d="M48 74 l8 -8 l8 8 l8 -8 l8 8 l8 -8" fill="none" stroke="${T.teal}" stroke-width="3"/>${teip}`)}<rect x="55" y="8" width="30" height="14" rx="3" fill="${T.coral}" ${ln}/></g><path d="M16 40 q-8 14 0 28 M26 46 q-5 8 0 16 M122 34 q9 14 1 30 M112 40 q5 8 0 18" stroke="${T.coral}" stroke-width="3" fill="none" stroke-linecap="round"/>`)],
 };
 function bildeoppskrift({ level, v }, rng) {
   const O = X.nth(B.OPPSKRIFT, v), art = TEGNING[O.k], cw = (W - 24) / 4; let h = X.title(O.t);
@@ -298,7 +302,7 @@ function skiltlapper({ level, v }, rng) {
   h += X.sec('Les skiltet. Hva betyr det? Sett ring rundt svaret.', () => it.map(([s, r, a, b], i) => X.card(X.row(X.num(i) + skilt(s, level === 1 ? 190 : 170) + wpick(rng, r, level === 1 ? [a] : [a, b], pos[i], { fs: 17, h: 32, pad: 10, gap: 7, vertical: level > 1, cls: 'no-pos', calc: 'skilt:' + s }), 14), W, level === 1 ? 74 : level === 2 ? 122 : 122, 'padding:0 12px;')).join(''), { gap: 6 });
   if (level === 1) { h += X.sec('Hvilke skilt har du sett? Tegn ett.', () => X.draw('', 120), { grow: true }); h += X.sec('Skriv av et skilt.', () => X.word1(S[4][0], { h: 60 })); } else if (level === 3) {
     const two = X.rot(B.NYTTSKILT, (v - 1) * 2).slice(0, 2); X.readAloud('Oppgave 2', two.map((s, i) => `${i + 1}. ${s}`).join(' ')); h += X.sec('Hva skal det stå på skiltet? Skriv det.', () => X.row(two.map((s) => X.col(X.p(s, H2, 18, { lh: 23 }) + `<div data-dk-box data-lc-open="1" style="width:${H2}px;height:120px;box-sizing:border-box;border:3px solid ${T.teal};border-radius:8px;display:flex;align-items:center;justify-content:center">${X.lines(1, { w: H2 - 30, h: 60 })}</div>`, 6)).join(''), 10));
-    h += X.sec('Hvor skal skiltet ditt henge? Tegn det der.', () => X.draw('', 80), { grow: true }); X.note('Forslag: Stille! · Ta en kake! · Ikke rør! · Pass på! · Teater i morgen · Er dette din vott?');
+    h += X.sec('Hvor skal skiltet ditt henge? Tegn det der.', () => X.draw('', 80), { grow: true }); X.note('Forslag: Stille! · Ta en kake! · Ikke rør! · Pass på! · Teater i morgen · Er dette votten din?');
   }
   X.note('Gå en runde på skolen, og finn skilt og lapper. Hvem har skrevet dem, og hva vil de si oss?');
   return h;

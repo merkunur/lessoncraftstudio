@@ -3,6 +3,186 @@
  "locale": "nl",
  "checks": [
   {
+   "unit": "nlk-plaats-en-richting",
+   "slug": "plaats-en-richting-groep-2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Op, onder, naast, binnen en buiten",
+     "type": "K-064",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Links en rechts van de lijn",
+     "type": "K-065",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Boven, midden en onder",
+     "type": "K-066",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Zoek ze allemaal",
+     "type": "K-059",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "244db405bf2cc448",
+       "5c4be2e26bc0c5e7"
+      ],
+      [
+       "56fa28d6c7c34ef8",
+       "95ad85f7082ad7d4"
+      ],
+      [
+       "cb08ec08500a8c2c",
+       "1c991be77b08d192"
+      ],
+      [
+       "6ba73c7987348265"
+      ]
+     ],
+     "pos": [
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w",
+       "w w w"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 4"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9f4776be60ef42bb",
+       "203f6b542d6d63a7"
+      ],
+      [
+       "35913debb52e90fe",
+       "f69487ec4672ea5f"
+      ],
+      [
+       "5625fa399cfc98f0",
+       "b0d82beaf7e930a4"
+      ],
+      [
+       "73df789f8b5f289e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w",
+       "w w w"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "choose 4"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
    "unit": "nlk-tellen-tot-10",
    "slug": "tellen-tot-10-groep-2",
    "status": "pilot",
@@ -119,11 +299,11 @@
        "259f7792a4f97a81"
       ],
       [
-       "491007d72929bab9",
+       "c2f158d88f64d083",
        "1baa30da8fe13e82"
       ],
       [
-       "bb018180320a6198",
+       "fe3456a42574d9e7",
        "9d7ea66a962120c8"
       ],
       [
@@ -136,7 +316,7 @@
        1
       ],
       [
-       1,
+       2,
        0
       ],
       [
@@ -170,7 +350,7 @@
        6
       ],
       [
-       10,
+       7,
        6
       ],
       [
@@ -444,7 +624,7 @@
      "cards": [
       [
        "bfe35abf7c861e28",
-       "bf2a831eef4c9e63"
+       "b8dd68a719eb42a8"
       ],
       [
        "e83f48019fced5d9"
@@ -511,27 +691,20 @@
    "parts": [
     {
      "part": 1,
-     "lesson": 2,
-     "title": "Vormen om je heen: cirkel of rechthoek",
-     "type": "K-371",
-     "tasks": 1
-    },
-    {
-     "part": 2,
      "lesson": 3,
      "title": "Zijden tellen en sorteren",
      "type": "K-075",
      "tasks": 1
     },
     {
-     "part": 3,
+     "part": 2,
      "lesson": 4,
      "title": "Ruimtelijke figuren om je heen",
      "type": "K-644",
      "tasks": 1
     },
     {
-     "part": 4,
+     "part": 3,
      "lesson": 6,
      "title": "Spiegeltje, spiegeltje",
      "type": "K-063",
@@ -540,15 +713,13 @@
    ],
    "notCovered": [
     1,
+    2,
     5
    ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 1,
      "cards": [
-      [
-       "e6b46fa552e4bcf3"
-      ],
       [
        "5ff5032a160a5f87"
       ],
@@ -564,9 +735,6 @@
        null
       ],
       [
-       null
-      ],
-      [
        1
       ],
       [
@@ -574,9 +742,6 @@
       ]
      ],
      "kinds": [
-      [
-       "write 1"
-      ],
       [
        "?"
       ],
@@ -589,9 +754,6 @@
      ],
      "sizes": [
       [
-       0
-      ],
-      [
        5
       ],
       [
@@ -603,11 +765,8 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 1,
      "cards": [
-      [
-       "d1007df5ea4462d1"
-      ],
       [
        "e3b3dd4fd4e83f4e"
       ],
@@ -623,9 +782,6 @@
        null
       ],
       [
-       null
-      ],
-      [
        3
       ],
       [
@@ -633,9 +789,6 @@
       ]
      ],
      "kinds": [
-      [
-       "write 1"
-      ],
       [
        "?"
       ],
@@ -648,9 +801,6 @@
      ],
      "sizes": [
       [
-       0
-      ],
-      [
        6
       ],
       [
@@ -658,6 +808,157 @@
       ],
       [
        0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nlk-cijfers",
+   "slug": "cijfers-herkennen-en-schrijven-groep-2",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Cijfers schrijven: 0 tot 4",
+     "type": "K-251",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Cijfers schrijven: 5 tot 9",
+     "type": "K-237",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Tellen en getallen natrekken tot 10",
+     "type": "K-467",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "dc40d690ecbf38cc",
+       "d6eaf1f08fa11ec9"
+      ],
+      [
+       "f97453607ad8f394",
+       "4442ef0ee44a6a86"
+      ],
+      [
+       "83b40a6730e7203a",
+       "8e5f06f3cf5e6f18"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "w w w. w w w w? w w w",
+       "w w w. w w w w? w w w"
+      ]
+     ],
+     "sizes": [
+      [
+       7,
+       4
+      ],
+      [
+       6,
+       3
+      ],
+      [
+       9,
+       8
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "8696a25187e0d4ca",
+       "0e480b4042bd6161"
+      ],
+      [
+       "50a70fa058b9f1ab",
+       "37a921da080bff0c"
+      ],
+      [
+       "bed6d6bbf5488f2e",
+       "b9be1d5d7ac41961"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "w w w. w w w w? w w w",
+       "w w w. w w w w? w w w"
+      ]
+     ],
+     "sizes": [
+      [
+       8,
+       3
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       9
       ]
      ]
     }
@@ -708,8 +1009,8 @@
        "30ac365f31763074"
       ],
       [
-       "bfe4f3aafc3f314e",
-       "3cfc40a12c0f3000"
+       "cb347a2a40332065",
+       "8a04c57dee7b9320"
       ],
       [
        "6b8b109a76329ef1"
@@ -753,8 +1054,8 @@
        10
       ],
       [
-       15,
-       9
+       8,
+       4
       ],
       [
        10
@@ -771,8 +1072,8 @@
        "524f7db22b562ae5"
       ],
       [
-       "6f04a38e066d13d6",
-       "cb347a2a40332065"
+       "3cfc40a12c0f3000",
+       "350b9503cc33a63e"
       ],
       [
        "1220739931f93df4"
@@ -816,8 +1117,8 @@
        10
       ],
       [
-       18,
-       8
+       9,
+       3
       ],
       [
        10
@@ -1075,10 +1376,10 @@
      "pages": 2,
      "cards": [
       [
-       "e9ad367bbb8d0906"
+       "1592a044c75ec6ca"
       ],
       [
-       "f65e0d5b5d60f177",
+       "dd6f4f1691576814",
        "0673c1f1c2ddbd99"
       ],
       [
@@ -1091,7 +1392,7 @@
        null
       ],
       [
-       2,
+       1,
        0
       ],
       [
@@ -1114,7 +1415,7 @@
      ],
      "sizes": [
       [
-       5
+       6
       ],
       [
        0,
@@ -1415,7 +1716,7 @@
        "9b566c3849881df2"
       ],
       [
-       "51d0de6bf73b6424"
+       "86e6279de90db42b"
       ]
      ],
      "pos": [
@@ -1460,7 +1761,7 @@
        16
       ],
       [
-       9
+       6
       ]
      ]
     }
@@ -1577,7 +1878,7 @@
        "b34dfe4a5eb5a39e"
       ],
       [
-       "b71901224c5903f3"
+       "9506c5465c36a876"
       ]
      ],
      "pos": [
@@ -1646,6 +1947,13 @@
     },
     {
      "part": 3,
+     "lesson": 5,
+     "title": "Meer, minder of evenveel? De tekens",
+     "type": "G1-114",
+     "tasks": 1
+    },
+    {
+     "part": 4,
      "lesson": 7,
      "title": "Getallen in woorden tot 20",
      "type": "G1-223",
@@ -1655,18 +1963,20 @@
    "notCovered": [
     1,
     4,
-    5,
     6
    ],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "9c6a5cdc5836f095"
       ],
       [
        "f12c9f47ec16e117"
+      ],
+      [
+       "55d41e6689f96135"
       ],
       [
        "41501c8f558b1353",
@@ -1681,6 +1991,9 @@
        null
       ],
       [
+       0
+      ],
+      [
        2,
        0
       ]
@@ -1691,6 +2004,9 @@
       ],
       [
        "w w w ? ? ?"
+      ],
+      [
+       "one"
       ],
       [
        "choose 1",
@@ -1705,19 +2021,25 @@
        20
       ],
       [
+       6
+      ],
+      [
        0,
        0
       ]
      ]
     },
     "B": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "36b6a8edafd05fd4"
       ],
       [
        "aa4fc119046d27ea"
+      ],
+      [
+       "b3dfd80127d3ed5f"
       ],
       [
        "ea0de7f320aec5f3",
@@ -1732,6 +2054,9 @@
        null
       ],
       [
+       2
+      ],
+      [
        2,
        1
       ]
@@ -1744,6 +2069,9 @@
        "w w w ? ? ?"
       ],
       [
+       "one"
+      ],
+      [
        "choose 1",
        "choose 1"
       ]
@@ -1754,6 +2082,9 @@
       ],
       [
        20
+      ],
+      [
+       6
       ],
       [
        0,
@@ -1811,13 +2142,13 @@
        "75326a230b1a494d"
       ],
       [
-       "d850d4cc63b65065"
+       "c1bcf4d6bf2022af"
       ],
       [
        "83388b46ecbaf013"
       ],
       [
-       "4ee814b810c99b1d",
+       "d850d4cc63b65065",
        "851c626c8407fe48"
       ]
      ],
@@ -1848,7 +2179,7 @@
       ],
       [
        "? + w = w",
-       "w − ? = w"
+       "? − w = w"
       ]
      ],
      "sizes": [
@@ -1856,7 +2187,7 @@
        8
       ],
       [
-       9
+       10
       ],
       [
        9
@@ -1874,14 +2205,14 @@
        "78d17935e94e6f18"
       ],
       [
-       "b34dfe4a5eb5a39e"
+       "ad9754026e918932"
       ],
       [
        "6bcebaaad36cdb22"
       ],
       [
-       "c1bcf4d6bf2022af",
-       "c7567a7a87cff221"
+       "984e6d549befda83",
+       "d2b3b1ab82d83876"
       ]
      ],
      "pos": [
@@ -1911,7 +2242,7 @@
       ],
       [
        "? + w = w",
-       "w − ? = w"
+       "? − w = w"
       ]
      ],
      "sizes": [
@@ -1919,14 +2250,14 @@
        9
       ],
       [
-       10
+       8
       ],
       [
        10
       ],
       [
        10,
-       6
+       5
       ]
      ]
     }
@@ -2969,6 +3300,13 @@
     },
     {
      "part": 3,
+     "lesson": 5,
+     "title": "Goed meten: zonder gaten en zonder overlap",
+     "type": "G1-574",
+     "tasks": 1
+    },
+    {
+     "part": 4,
      "lesson": 7,
      "title": "De staafgrafiek lezen en maken",
      "type": "G1-143",
@@ -2978,7 +3316,6 @@
    "notCovered": [
     3,
     4,
-    5,
     6
    ],
    "forms": {
@@ -2993,6 +3330,9 @@
        "ca449e83075d1dae"
       ],
       [
+       "b56101e8d3e16a4b"
+      ],
+      [
        "64c611febcd07e1c"
       ]
      ],
@@ -3003,6 +3343,9 @@
       [
        0,
        1
+      ],
+      [
+       2
       ],
       [
        null
@@ -3017,6 +3360,9 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "w w w w w w w w = ? = ?"
       ]
      ],
@@ -3026,6 +3372,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -3044,6 +3393,9 @@
        "0609fa838b7b6546"
       ],
       [
+       "23deaacf758c167b"
+      ],
+      [
        "92d49008a5aa9f3a"
       ]
      ],
@@ -3054,6 +3406,9 @@
       [
        0,
        1
+      ],
+      [
+       0
       ],
       [
        null
@@ -3068,6 +3423,9 @@
        "choose 1"
       ],
       [
+       "choose 1"
+      ],
+      [
        "w w w w w w w w = ? = ?"
       ]
      ],
@@ -3077,6 +3435,9 @@
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ],
       [
@@ -3190,7 +3551,7 @@
       ],
       [
        "w w + w = ?",
-       "w w + w = ?"
+       "w w = ? + ?"
       ],
       [
        "w w w w ? ? ? ? ? ?",
@@ -3281,7 +3642,7 @@
       ],
       [
        "w w + w = ?",
-       "w w + w = ?"
+       "w w = ? + ?"
       ],
       [
        "w w w w ? ? ? ? ? ?",
@@ -3545,6 +3906,20 @@
     },
     {
      "part": 3,
+     "lesson": 4,
+     "title": "Optellen over het tiental",
+     "type": "G1-557",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Tientallen en eenheden apart optellen",
+     "type": "G2-504",
+     "tasks": 2
+    },
+    {
+     "part": 5,
      "lesson": 8,
      "title": "Aftrekken met MAB: een tiental inwisselen",
      "type": "G2-513",
@@ -3553,14 +3928,12 @@
    ],
    "notCovered": [
     2,
-    4,
-    5,
     6,
     7
    ],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "2b8b71980d2f232c",
@@ -3569,6 +3942,13 @@
       [
        "cbdeaab98c91b939",
        "8364ab3b4ede07e7"
+      ],
+      [
+       "280822eac7b22bbe"
+      ],
+      [
+       "395be149f0f6af0a",
+       "2b2fcd4a91ff8be3"
       ],
       [
        "3fd813ba61d2a346"
@@ -3584,6 +3964,13 @@
        null
       ],
       [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
        0
       ]
      ],
@@ -3595,6 +3982,13 @@
       [
        "w − w = ?",
        "w − w = ?"
+      ],
+      [
+       "w + w = w + ? + ? = ? w w w w w"
+      ],
+      [
+       "w + w w + w = ? w + w = ? ? + ? = ?",
+       "w + w w + w = ? w + w = ? ? + ? = ?"
       ],
       [
        "choose 1"
@@ -3610,12 +4004,19 @@
        44
       ],
       [
+       80
+      ],
+      [
+       86,
+       67
+      ],
+      [
        55
       ]
      ]
     },
     "B": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "4d86617f340cb8cb",
@@ -3626,12 +4027,26 @@
        "c7db2d2a5a94f476"
       ],
       [
+       "9edc3ae9d6ca526e"
+      ],
+      [
+       "1bfddb3ff0177f33",
+       "aa5970689b3d9499"
+      ],
+      [
        "9b7d59a1a27e9fda"
       ]
      ],
      "pos": [
       [
        null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
        null
       ],
       [
@@ -3652,6 +4067,13 @@
        "w − w = ?"
       ],
       [
+       "w + w = w + ? + ? = ? w w w w w"
+      ],
+      [
+       "w + w w + w = ? w + w = ? ? + ? = ?",
+       "w + w w + w = ? w + w = ? ? + ? = ?"
+      ],
+      [
        "choose 1"
       ]
      ],
@@ -3663,6 +4085,13 @@
       [
        68,
        47
+      ],
+      [
+       80
+      ],
+      [
+       87,
+       64
       ],
       [
        56
@@ -3703,11 +4132,16 @@
      "title": "Hoofdrekenen tot 100",
      "type": "G1-446",
      "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Rekenpiramide en rekendoolhof tot 100",
+     "type": "G2-313",
+     "tasks": 2
     }
    ],
-   "notCovered": [
-    5
-   ],
+   "notCovered": [],
    "forms": {
     "A": {
      "pages": 2,
@@ -3724,6 +4158,10 @@
       [
        "de57b46a0972ae1f",
        "00ce7e5d0a1a170e"
+      ],
+      [
+       "5ca40881c2c11c92",
+       "4771e6d3d16dbad7"
       ]
      ],
      "pos": [
@@ -3734,6 +4172,10 @@
        null
       ],
       [
+       null
+      ],
+      [
+       null,
        null
       ],
       [
@@ -3754,6 +4196,10 @@
       [
        "w − w = ?",
        "w − w = ?"
+      ],
+      [
+       "w w w w ? ? ? ? ? ?",
+       "w w w w ? ? ? ? ? ?"
       ]
      ],
      "sizes": [
@@ -3769,6 +4215,10 @@
       [
        81,
        55
+      ],
+      [
+       75,
+       67
       ]
      ]
     },
@@ -3787,6 +4237,10 @@
       [
        "9e79bf90a924119f",
        "b1799e6168277241"
+      ],
+      [
+       "e9250f1a49603be9",
+       "67fceaab38b21710"
       ]
      ],
      "pos": [
@@ -3797,6 +4251,10 @@
        null
       ],
       [
+       null
+      ],
+      [
+       null,
        null
       ],
       [
@@ -3817,6 +4275,10 @@
       [
        "w − w = ?",
        "w − w = ?"
+      ],
+      [
+       "w w w w ? ? ? ? ? ?",
+       "w w w w ? ? ? ? ? ?"
       ]
      ],
      "sizes": [
@@ -3832,6 +4294,10 @@
       [
        83,
        54
+      ],
+      [
+       74,
+       67
       ]
      ]
     }
@@ -4184,6 +4650,13 @@
      "title": "De tafel van 3",
      "type": "G3-367",
      "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 11,
+     "title": "De tafel van 4",
+     "type": "G3-368",
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -4192,8 +4665,7 @@
     4,
     5,
     6,
-    8,
-    11
+    8
    ],
    "forms": {
     "A": {
@@ -4213,6 +4685,10 @@
       [
        "3f63d9dc06e4e7b0",
        "aeb514081cd61c0c"
+      ],
+      [
+       "54aa475ee1a54e03",
+       "3239388b8830a001"
       ]
      ],
      "pos": [
@@ -4230,11 +4706,19 @@
       [
        null,
        null
+      ],
+      [
+       null,
+       null
       ]
      ],
      "kinds": [
       [
        "w × w"
+      ],
+      [
+       "w × w = ?",
+       "w × w = ?"
       ],
       [
        "w × w = ?",
@@ -4264,6 +4748,10 @@
       [
        24,
        18
+      ],
+      [
+       32,
+       20
       ]
      ]
     },
@@ -4279,16 +4767,24 @@
       ],
       [
        "560deee91fdf7967",
-       "3239388b8830a001"
+       "052d6a886cad0a44"
       ],
       [
        "25bb2976b235b00e",
        "c58b5a0130fc53b0"
+      ],
+      [
+       "945910417aa43488",
+       "68d54ab016fb787c"
       ]
      ],
      "pos": [
       [
        1
+      ],
+      [
+       null,
+       null
       ],
       [
        null,
@@ -4318,6 +4814,10 @@
       [
        "w × w = ?",
        "w × w = ?"
+      ],
+      [
+       "w × w = ?",
+       "w × w = ?"
       ]
      ],
      "sizes": [
@@ -4330,11 +4830,15 @@
       ],
       [
        45,
-       20
+       30
       ],
       [
        27,
        21
+      ],
+      [
+       36,
+       16
       ]
      ]
     }
@@ -4361,6 +4865,13 @@
     },
     {
      "part": 3,
+     "lesson": 4,
+     "title": "Verhaaltjessommen met lengtes",
+     "type": "G2-518",
+     "tasks": 1
+    },
+    {
+     "part": 4,
      "lesson": 5,
      "title": "Meten en de uitkomsten in een grafiek zetten",
      "type": "G2-516",
@@ -4368,8 +4879,7 @@
     }
    ],
    "notCovered": [
-    3,
-    4
+    3
    ],
    "forms": {
     "A": {
@@ -4381,6 +4891,9 @@
       [
        "75fd244dfb246fac",
        "059ad86378ea2d86"
+      ],
+      [
+       "7fbc2d7e6cebbe5b"
       ],
       [
        "9db0cf2f97cdcf97"
@@ -4396,6 +4909,9 @@
       ],
       [
        null
+      ],
+      [
+       null
       ]
      ],
      "kinds": [
@@ -4405,6 +4921,9 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "? = ? w ·apart-new"
       ],
       [
        "w (w) w w w w w w w w w w w w w w w w w w w w w w w w w w w w w w w? ? w"
@@ -4417,6 +4936,9 @@
       [
        0,
        0
+      ],
+      [
+       29
       ],
       [
        18
@@ -4434,6 +4956,9 @@
        "6852f6a7771280af"
       ],
       [
+       "44d424f5b2721c55"
+      ],
+      [
        "2bced0b1c84a052b"
       ]
      ],
@@ -4444,6 +4969,9 @@
       [
        0,
        1
+      ],
+      [
+       null
       ],
       [
        null
@@ -4458,6 +4986,9 @@
        "choose 1"
       ],
       [
+       "? = ? w ·apart-new"
+      ],
+      [
        "w (w) w w w w w w w w w w w w w w w w w w w w w w w w w w w w w w w? ? w"
       ]
      ],
@@ -4468,6 +4999,9 @@
       [
        0,
        0
+      ],
+      [
+       29
       ],
       [
        16
@@ -4483,35 +5017,51 @@
    "parts": [
     {
      "part": 1,
+     "lesson": 1,
+     "title": "Even en oneven getallen tot 100",
+     "type": "G2-352",
+     "tasks": 2
+    },
+    {
+     "part": 2,
      "lesson": 2,
      "title": "Eerlijk verdelen en hoe vaak past het?",
      "type": "G2-217",
      "tasks": 1
     },
     {
-     "part": 2,
+     "part": 3,
      "lesson": 4,
      "title": "Helften: eerlijke stukken?",
      "type": "G2-232",
      "tasks": 1
     },
     {
-     "part": 3,
+     "part": 4,
      "lesson": 5,
      "title": "Kwarten en derden",
      "type": "G2-234",
      "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "De helft en een kwart van een hoeveelheid",
+     "type": "G2-233",
+     "tasks": 2
     }
    ],
    "notCovered": [
-    1,
-    3,
-    6
+    3
    ],
    "forms": {
     "A": {
      "pages": 2,
      "cards": [
+      [
+       "ab874571a5696507",
+       "323a0d4f816ed739"
+      ],
       [
        "54c96ecf2dfcee0a"
       ],
@@ -4520,9 +5070,17 @@
       ],
       [
        "2359f9fc4edc1159"
+      ],
+      [
+       "5c546e9dbe36e4f3",
+       "61f75564323aa1b1"
       ]
      ],
      "pos": [
+      [
+       0,
+       1
+      ],
       [
        null
       ],
@@ -4531,9 +5089,17 @@
       ],
       [
        0
+      ],
+      [
+       2,
+       0
       ]
      ],
      "kinds": [
+      [
+       "one",
+       "one"
+      ],
       [
        "w : w = ?"
       ],
@@ -4542,9 +5108,17 @@
       ],
       [
        "w w"
+      ],
+      [
+       "one",
+       "one"
       ]
      ],
      "sizes": [
+      [
+       70,
+       43
+      ],
       [
        10
       ],
@@ -4553,12 +5127,20 @@
       ],
       [
        3
+      ],
+      [
+       8,
+       4
       ]
      ]
     },
     "B": {
      "pages": 2,
      "cards": [
+      [
+       "59ecdc2616d19fe7",
+       "cb6f85fa54a70670"
+      ],
       [
        "7a5902320e237034"
       ],
@@ -4567,9 +5149,17 @@
       ],
       [
        "2c18e96bf860ffc9"
+      ],
+      [
+       "49f8a8398c431f05",
+       "7f073bcabb463272"
       ]
      ],
      "pos": [
+      [
+       1,
+       0
+      ],
       [
        null
       ],
@@ -4578,9 +5168,17 @@
       ],
       [
        1
+      ],
+      [
+       1,
+       1
       ]
      ],
      "kinds": [
+      [
+       "one",
+       "one"
+      ],
       [
        "w : w = ?"
       ],
@@ -4589,9 +5187,17 @@
       ],
       [
        "w w"
+      ],
+      [
+       "one",
+       "one"
       ]
      ],
      "sizes": [
+      [
+       73,
+       46
+      ],
       [
        9
       ],
@@ -4600,6 +5206,10 @@
       ],
       [
        3
+      ],
+      [
+       10,
+       4
       ]
      ]
     }
@@ -4626,6 +5236,20 @@
     },
     {
      "part": 3,
+     "lesson": 4,
+     "title": "Hoeveel dagen ertussen?",
+     "type": "G2-312",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Munten tellen in centen",
+     "type": "G1-229",
+     "tasks": 2
+    },
+    {
+     "part": 5,
      "lesson": 7,
      "title": "Gepast betalen",
      "type": "G2-472",
@@ -4634,8 +5258,6 @@
    ],
    "notCovered": [
     3,
-    4,
-    5,
     6,
     8,
     9,
@@ -4643,7 +5265,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "2b373be940050134"
@@ -4653,11 +5275,27 @@
        "90618109ef94d89c"
       ],
       [
+       "400610696ef670a8",
+       "277d4e37a35cb013"
+      ],
+      [
+       "2fd16a57cd77d6d0",
+       "a80efae86af5096d"
+      ],
+      [
        "2c395481b0bf7986"
       ]
      ],
      "pos": [
       [
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
        2
       ],
       [
@@ -4677,6 +5315,14 @@
        "write 1"
       ],
       [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
        "choose 2"
       ]
      ],
@@ -4689,12 +5335,20 @@
        0
       ],
       [
+       13,
+       7
+      ],
+      [
+       95,
+       85
+      ],
+      [
        60
       ]
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "0fabd5b9b3708f8d"
@@ -4704,11 +5358,27 @@
        "7b2b03e5fd039c3f"
       ],
       [
+       "8838b7e5ec443039",
+       "4a8f9b4699a3692d"
+      ],
+      [
+       "1a7e4f1e44218d16",
+       "d8a424df98b86fda"
+      ],
+      [
        "ece901b4de4d325b"
       ]
      ],
      "pos": [
       [
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
        1
       ],
       [
@@ -4728,6 +5398,14 @@
        "write 1"
       ],
       [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
        "choose 2"
       ]
      ],
@@ -4738,6 +5416,14 @@
       [
        0,
        0
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       90,
+       70
       ],
       [
        70
@@ -4925,9 +5611,9 @@
     },
     {
      "part": 3,
-     "lesson": 4,
-     "title": "Getallen splitsen en samenstellen, ook met een nul",
-     "type": "G2-401",
+     "lesson": 5,
+     "title": "Getallen tot 1000 vergelijken en ordenen",
+     "type": "G2-219",
      "tasks": 2
     },
     {
@@ -4947,7 +5633,7 @@
    ],
    "notCovered": [
     1,
-    5,
+    4,
     7,
     9,
     10
@@ -4963,8 +5649,8 @@
        "8dd783ab241ae946"
       ],
       [
-       "7b43e702bf1f0036",
-       "50e4ff1095b58b83"
+       "20a729a9819e8511",
+       "f329e2b6faea7366"
       ],
       [
        "a2e8aa3158b50198",
@@ -4983,8 +5669,8 @@
        2
       ],
       [
-       null,
-       null
+       0,
+       2
       ],
       [
        null,
@@ -5003,8 +5689,8 @@
        "w + w + w w + w + w w + w + w"
       ],
       [
-       "w + w + w = ?",
-       "w + w + w = ?"
+       "w < = > w",
+       "w < = > w"
       ],
       [
        "? −w w +w ?",
@@ -5023,8 +5709,8 @@
        500
       ],
       [
-       742,
-       415
+       557,
+       699
       ],
       [
        845,
@@ -5046,8 +5732,8 @@
        "63cc0ab5969d8bbb"
       ],
       [
-       "4c93be80071dbeb9",
-       "80fb45ab5a2d19ce"
+       "ceda564ec9c12290",
+       "170c1221e66f02e7"
       ],
       [
        "95560134a576e156",
@@ -5066,8 +5752,8 @@
        1
       ],
       [
-       null,
-       null
+       2,
+       0
       ],
       [
        null,
@@ -5086,8 +5772,8 @@
        "w + w + w w + w + w w + w + w"
       ],
       [
-       "w + w + w = ?",
-       "w + w + w = ?"
+       "w < = > w",
+       "w < = > w"
       ],
       [
        "? −w w +w ?",
@@ -5106,8 +5792,8 @@
        400
       ],
       [
-       816,
-       369
+       493,
+       809
       ],
       [
        764,
@@ -5142,25 +5828,44 @@
     },
     {
      "part": 3,
+     "lesson": 3,
+     "title": "Naar boven of naar beneden afronden?",
+     "type": "G3-387",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Afronden op tientallen en honderdtallen",
+     "type": "G3-391",
+     "tasks": 2
+    },
+    {
+     "part": 5,
      "lesson": 5,
      "title": "Eerst afronden, dan schatten",
      "type": "G3-389",
      "tasks": 2
     }
    ],
-   "notCovered": [
-    3,
-    4
-   ],
+   "notCovered": [],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "c5343830c2dc0217"
       ],
       [
        "aaa714ecc092b044"
+      ],
+      [
+       "cb85817f63f61ad0",
+       "6246a2f1a7500d56"
+      ],
+      [
+       "a4243c14d6253ab7",
+       "6aac11633a692f62"
       ],
       [
        "336fde0b3a8b71de",
@@ -5172,6 +5877,97 @@
        1
       ],
       [
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w"
+      ],
+      [
+       "w w w w"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "w + w ? + ? = ? ·0",
+       "w + w ? + ? = ? ·0"
+      ]
+     ],
+     "sizes": [
+      [
+       60
+      ],
+      [
+       600
+      ],
+      [
+       71,
+       47
+      ],
+      [
+       730,
+       400
+      ],
+      [
+       90,
+       60
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e22e6fcc2d5f4ef2"
+      ],
+      [
+       "b816156a88658342"
+      ],
+      [
+       "1bad9dfd1830e24e",
+       "bbe7730eb05f4f26"
+      ],
+      [
+       "639152caaf158349",
+       "d7482fe86e873268"
+      ],
+      [
+       "8102167c6378d355",
+       "7e89fd70a7ea52db"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
        0
       ],
       [
@@ -5187,55 +5983,12 @@
        "w w w w"
       ],
       [
-       "w + w ? + ? = ? ·0",
-       "w + w ? + ? = ? ·0"
-      ]
-     ],
-     "sizes": [
-      [
-       60
+       "one",
+       "one"
       ],
       [
-       600
-      ],
-      [
-       90,
-       60
-      ]
-     ]
-    },
-    "B": {
-     "pages": 1,
-     "cards": [
-      [
-       "e22e6fcc2d5f4ef2"
-      ],
-      [
-       "b816156a88658342"
-      ],
-      [
-       "8102167c6378d355",
-       "7e89fd70a7ea52db"
-      ]
-     ],
-     "pos": [
-      [
-       1
-      ],
-      [
-       1
-      ],
-      [
-       null,
-       null
-      ]
-     ],
-     "kinds": [
-      [
-       "w w w w"
-      ],
-      [
-       "w w w w"
+       "one",
+       "one"
       ],
       [
        "w + w ? + ? = ? ·0",
@@ -5248,6 +6001,14 @@
       ],
       [
        700
+      ],
+      [
+       78,
+       54
+      ],
+      [
+       640,
+       400
       ],
       [
        100,
@@ -5468,6 +6229,202 @@
    }
   },
   {
+   "unit": "nl3-de-tafels",
+   "slug": "de-tafels-van-vermenigvuldiging-groep-5",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "De tafel van 7",
+     "type": "G3-403",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 7,
+     "title": "De tafel van 9",
+     "type": "G3-405",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 9,
+     "title": "Splits een moeilijke keersom",
+     "type": "G3-483",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 10,
+     "title": "Keer tientallen: 4 × 30",
+     "type": "G3-491",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    8,
+    11
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5d7090c2f7decbd7",
+       "a21c2f348ca7d2fc"
+      ],
+      [
+       "595882d278ba1425",
+       "1396fd3512275ffc"
+      ],
+      [
+       "f4f97165f8368724",
+       "fb680a2787c1c3c9"
+      ],
+      [
+       "6c54d7b15dab52d6",
+       "fd5d78063e3f016f"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w × w = ?",
+       "w × w = ?"
+      ],
+      [
+       "w × w = ?",
+       "w × w = ?"
+      ],
+      [
+       "w × w = ? × w + ? × w = ? + ? = ?",
+       "w × w = ? × w + ? × w = ? + ? = ?"
+      ],
+      [
+       "w × w = w × w w = w w × w =",
+       "w × w = w × w w = w w × w ="
+      ]
+     ],
+     "sizes": [
+      [
+       56,
+       35
+      ],
+      [
+       72,
+       63
+      ],
+      [
+       72,
+       63
+      ],
+      [
+       70,
+       50
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6235b6075d59045c",
+       "23de8cf336f45098"
+      ],
+      [
+       "160552e1280f3fca",
+       "d0f770fde5c88cc9"
+      ],
+      [
+       "5c03b5a2e8dc88ec",
+       "bb11b21b48e81384"
+      ],
+      [
+       "c20cf6694d051850",
+       "6257c2d3d0b3b5cb"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w × w = ?",
+       "w × w = ?"
+      ],
+      [
+       "w × w = ?",
+       "w × w = ?"
+      ],
+      [
+       "w × w = ? × w + ? × w = ? + ? = ?",
+       "w × w = ? × w + ? × w = ? + ? = ?"
+      ],
+      [
+       "w × w = w × w w = w w × w =",
+       "w × w = w × w w = w w × w ="
+      ]
+     ],
+     "sizes": [
+      [
+       49,
+       28
+      ],
+      [
+       81,
+       54
+      ],
+      [
+       72,
+       63
+      ],
+      [
+       70,
+       50
+      ]
+     ]
+    }
+   }
+  },
+  {
    "unit": "nl3-delen",
    "slug": "delen-en-delen-met-rest-groep-5",
    "status": "pilot",
@@ -5573,11 +6530,11 @@
      "pages": 2,
      "cards": [
       [
-       "3239388b8830a001"
+       "810d45829ad731e6"
       ],
       [
        "945910417aa43488",
-       "1e24a3be768fb736"
+       "3239388b8830a001"
       ],
       [
        "69a8429c112c99b1"
@@ -5618,11 +6575,11 @@
      ],
      "sizes": [
       [
-       20
+       24
       ],
       [
        36,
-       15
+       20
       ],
       [
        21
@@ -5641,20 +6598,27 @@
    "parts": [
     {
      "part": 1,
+     "lesson": 1,
+     "title": "Verhaaltjessommen: keer en hoe vaak past het",
+     "type": "G3-371",
+     "tasks": 2
+    },
+    {
+     "part": 2,
      "lesson": 3,
      "title": "Verhaaltjessommen: alles door elkaar",
      "type": "G3-376",
      "tasks": 1
     },
     {
-     "part": 2,
+     "part": 3,
      "lesson": 4,
      "title": "Twee stappen tot 1000: erbij en eraf",
      "type": "G3-485",
      "tasks": 1
     },
     {
-     "part": 3,
+     "part": 4,
      "lesson": 5,
      "title": "Twee stappen: keer en delen",
      "type": "G3-486",
@@ -5662,13 +6626,16 @@
     }
    ],
    "notCovered": [
-    1,
     2
    ],
    "forms": {
     "A": {
      "pages": 2,
      "cards": [
+      [
+       "4caf37a2b7a03afb",
+       "c7bbfcde6bc8150c"
+      ],
       [
        "809703b7a4071b7e"
       ],
@@ -5681,6 +6648,10 @@
      ],
      "pos": [
       [
+       0,
+       2
+      ],
+      [
        null
       ],
       [
@@ -5692,6 +6663,10 @@
      ],
      "kinds": [
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "w w w w w w w w w. w w w w? ?"
       ],
       [
@@ -5702,6 +6677,10 @@
       ]
      ],
      "sizes": [
+      [
+       8,
+       6
+      ],
       [
        18
       ],
@@ -5717,6 +6696,10 @@
      "pages": 2,
      "cards": [
       [
+       "89687b411e1c6593",
+       "2035db9f2100290b"
+      ],
+      [
        "8d15d9acef727d47"
       ],
       [
@@ -5727,6 +6710,10 @@
       ]
      ],
      "pos": [
+      [
+       1,
+       2
+      ],
       [
        null
       ],
@@ -5739,6 +6726,10 @@
      ],
      "kinds": [
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "w w w w w w w w w. w w w w? ?"
       ],
       [
@@ -5749,6 +6740,10 @@
       ]
      ],
      "sizes": [
+      [
+       7,
+       8
+      ],
       [
        15
       ],
@@ -5800,7 +6795,7 @@
      "lesson": 6,
      "title": "Tijd optellen en aftrekken",
      "type": "G3-356",
-     "tasks": 1
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -5819,13 +6814,14 @@
        "b5b07028182d652a"
       ],
       [
-       "0654f1158245ede2"
+       "d43bf0e96dedfe1c"
       ],
       [
        "a72dfac2e9f6e138"
       ],
       [
-       "4f8f556578706285"
+       "71a63c9bcd5417a7",
+       "d117183d20de3860"
       ]
      ],
      "pos": [
@@ -5838,13 +6834,14 @@
        null
       ],
       [
-       1
+       2
       ],
       [
        null
       ],
       [
-       null
+       2,
+       0
       ]
      ],
      "kinds": [
@@ -5857,13 +6854,14 @@
        "write 1"
       ],
       [
-       "w w 'w w w:w w:w w:w"
+       "w:w w w 'w w w w 'w w w w 'w w"
       ],
       [
        "w w w w w w w w w w w w → w w w w w w w w w w w w ?"
       ],
       [
-       "write 1 ·1"
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -5882,7 +6880,8 @@
        12
       ],
       [
-       0
+       9,
+       5
       ]
      ]
     },
@@ -5898,13 +6897,14 @@
        "62a190c259435251"
       ],
       [
-       "5f4a6f8ecf171e9a"
+       "2e92a9ade37b839c"
       ],
       [
        "2b0defef6e584e65"
       ],
       [
-       "d0fcb30fa0285977"
+       "73252ec06326c469",
+       "583b1440ca489a26"
       ]
      ],
      "pos": [
@@ -5923,7 +6923,8 @@
        null
       ],
       [
-       null
+       1,
+       1
       ]
      ],
      "kinds": [
@@ -5936,13 +6937,14 @@
        "write 1"
       ],
       [
-       "w w 'w w w:w w:w w:w"
+       "w:w w w 'w w w w 'w w w w 'w w"
       ],
       [
        "w w w w w w w w w w w w → w w w w w w w w w w w w ?"
       ],
       [
-       "write 1 ·1"
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -5955,13 +6957,14 @@
        0
       ],
       [
-       18
+       20
       ],
       [
        12
       ],
       [
-       0
+       10,
+       4
       ]
      ]
     }

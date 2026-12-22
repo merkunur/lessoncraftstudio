@@ -17,7 +17,7 @@
     {
      "part": 2,
      "lesson": 4,
-     "title": "Coup d'œil rapide : voir sans compter",
+     "title": "Coup d’œil rapide : voir sans compter",
      "type": "K-017",
      "tasks": 2
     },
@@ -324,14 +324,14 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Faire des paires : plus, moins ou autant",
+     "title": "Faire des paires : plus, moins ou autant",
      "type": "K-641",
      "tasks": 2
     },
     {
      "part": 2,
      "lesson": 2,
-     "title": "Plus ou moins ?",
+     "title": "Plus ou moins ?",
      "type": "K-008",
      "tasks": 1
     },
@@ -522,7 +522,7 @@
     {
      "part": 4,
      "lesson": 6,
-     "title": "Lourd ou léger ?",
+     "title": "Lourd ou léger ?",
      "type": "K-038",
      "tasks": 1
     }
@@ -667,7 +667,7 @@
     {
      "part": 2,
      "lesson": 6,
-     "title": "Combien sont cachés sous le gobelet ?",
+     "title": "Combien sont cachés sous le gobelet ?",
      "type": "K-635",
      "tasks": 1
     },
@@ -839,7 +839,7 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Qu'est-ce qui suit ?",
+     "title": "Qu’est-ce qui suit ?",
      "type": "K-046",
      "tasks": 1
     },
@@ -1169,21 +1169,21 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Combien en tout ?",
+     "title": "Combien en tout ?",
      "type": "K-028",
      "tasks": 1
     },
     {
      "part": 2,
      "lesson": 2,
-     "title": "Enlever : combien en reste-t-il ?",
+     "title": "Enlever : combien en reste-t-il ?",
      "type": "K-451",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Deux couleurs : combien en tout ?",
+     "title": "Deux couleurs : combien en tout ?",
      "type": "K-643",
      "tasks": 1
     },
@@ -1350,14 +1350,14 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Je vois… : chercher et compter dans une image",
+     "title": "Je vois… : chercher et compter dans une image",
      "type": "K-060",
      "tasks": 1
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Les bâtons : dessiner, lire, relier",
+     "title": "Les bâtons : dessiner, lire, relier",
      "type": "K-014",
      "tasks": 2
     },
@@ -1509,7 +1509,7 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Plat ou en volume ?",
+     "title": "Plat ou en volume ?",
      "type": "G2-244",
      "tasks": 1
     },
@@ -1523,7 +1523,7 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Tangram : deux et trois pièces",
+     "title": "Tangram : deux et trois pièces",
      "type": "K-358",
      "tasks": 1
     }
@@ -1636,28 +1636,28 @@
     {
      "part": 1,
      "lesson": 3,
-     "title": "Ajouter : réunir deux collections, le signe +",
+     "title": "Ajouter : réunir deux collections, le signe +",
      "type": "G1-110",
      "tasks": 1
     },
     {
      "part": 2,
      "lesson": 4,
-     "title": "Retirer : barrer et soustraire",
+     "title": "Retirer : barrer et soustraire",
      "type": "G1-104",
      "tasks": 1
     },
     {
      "part": 3,
      "lesson": 6,
-     "title": "Faire 10 : les compléments à 10",
+     "title": "Faire 10 : les compléments à 10",
      "type": "G1-106",
      "tasks": 1
     },
     {
      "part": 4,
      "lesson": 7,
-     "title": "Problèmes en images : ajouter, retirer",
+     "title": "Problèmes en images : ajouter, retirer",
      "type": "G1-238",
      "tasks": 1
     }
@@ -1810,7 +1810,7 @@
     {
      "part": 3,
      "lesson": 4,
-     "title": "Décrire une figure : sommets et côtés",
+     "title": "Décrire une figure : sommets et côtés",
      "type": "G1-383",
      "tasks": 2
     }
@@ -1939,28 +1939,28 @@
     {
      "part": 1,
      "lesson": 5,
-     "title": "Une dizaine et des unités : de 11 à 19",
+     "title": "Une dizaine et des unités : de 11 à 19",
      "type": "G1-564",
      "tasks": 1
     },
     {
      "part": 2,
      "lesson": 7,
-     "title": "Les nombres manquants jusqu'à 20",
+     "title": "Les nombres manquants jusqu’à 20",
      "type": "K-020",
      "tasks": 1
     },
     {
      "part": 3,
      "lesson": 8,
-     "title": "La droite graduée jusqu'à 30",
+     "title": "La droite graduée jusqu’à 30",
      "type": "G1-275",
      "tasks": 1
     },
     {
      "part": 4,
      "lesson": 10,
-     "title": "Les nombres ordinaux : premier, deuxième, troisième…",
+     "title": "Les nombres ordinaux : premier, deuxième, troisième…",
      "type": "G1-315",
      "tasks": 1
     }
@@ -2268,14 +2268,14 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "D'abord jusqu'à la dizaine",
+     "title": "D’abord jusqu’à la dizaine",
      "type": "G1-439",
      "tasks": 1
     },
     {
      "part": 2,
      "lesson": 2,
-     "title": "Familles d'opérations et maisons des nombres",
+     "title": "Familles d’opérations et maisons des nombres",
      "type": "G1-219",
      "tasks": 2
     },
@@ -2421,14 +2421,14 @@
     {
      "part": 2,
      "lesson": 4,
-     "title": "Lire l'heure : les heures entières",
+     "title": "Lire l’heure : les heures entières",
      "type": "G1-148",
      "tasks": 1
     },
     {
      "part": 3,
      "lesson": 5,
-     "title": "Placer les aiguilles : les heures entières",
+     "title": "Placer les aiguilles : les heures entières",
      "type": "G1-233",
      "tasks": 2
     }
@@ -2557,7 +2557,7 @@
     {
      "part": 2,
      "lesson": 4,
-     "title": "Le tableau des nombres jusqu'à 99",
+     "title": "Le tableau des nombres jusqu’à 99",
      "type": "G1-129",
      "tasks": 1
     },
@@ -3001,7 +3001,7 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Petits problèmes jusqu'à 10",
+     "title": "Petits problèmes jusqu’à 10",
      "type": "G1-240",
      "tasks": 1
     },
@@ -3137,7 +3137,7 @@
     {
      "part": 2,
      "lesson": 3,
-     "title": "Suites : il en manque deux",
+     "title": "Suites : il en manque deux",
      "type": "G1-155",
      "tasks": 1
     },
@@ -3289,7 +3289,7 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Calcul mental : additions et soustractions jusqu'à 20",
+     "title": "Calcul mental : additions et soustractions jusqu’à 20",
      "type": "G1-216",
      "tasks": 2
     },
@@ -3310,7 +3310,7 @@
     {
      "part": 4,
      "lesson": 4,
-     "title": "Familles d'opérations jusqu'à 20",
+     "title": "Familles d’opérations jusqu’à 20",
      "type": "G1-220",
      "tasks": 2
     }
@@ -3891,21 +3891,21 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Problèmes jusqu'à 100 avec un schéma en barres",
+     "title": "Problèmes jusqu’à 100 avec un schéma en barres",
      "type": "G2-509",
      "tasks": 1
     },
     {
      "part": 2,
      "lesson": 2,
-     "title": "Combien au début ?",
+     "title": "Combien au début ?",
      "type": "G2-510",
      "tasks": 1
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Problèmes de comparaison : combien de plus, de moins ?",
+     "title": "Problèmes de comparaison : combien de plus, de moins ?",
      "type": "G1-511",
      "tasks": 1
     },
@@ -4070,7 +4070,7 @@
     {
      "part": 4,
      "lesson": 4,
-     "title": "Opérations posées : révision",
+     "title": "Opérations posées : révision",
      "type": "G2-259",
      "tasks": 3
     }
@@ -4252,14 +4252,14 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "L'angle droit : vérifier avec l'équerre",
+     "title": "L’angle droit : vérifier avec l’équerre",
      "type": "G3-341",
      "tasks": 1
     },
     {
      "part": 3,
      "lesson": 5,
-     "title": "Compter les cubes d'un assemblage",
+     "title": "Compter les cubes d’un assemblage",
      "type": "G3-346",
      "tasks": 2
     }
@@ -4589,7 +4589,7 @@
     {
      "part": 1,
      "lesson": 4,
-     "title": "La moitié, le tiers, le quart d'une collection",
+     "title": "La moitié, le tiers, le quart d’une collection",
      "type": "G2-233",
      "tasks": 2
     },
@@ -4873,14 +4873,14 @@
     {
      "part": 1,
      "lesson": 2,
-     "title": "Placer les aiguilles : et demie, et quart, moins le quart",
+     "title": "Placer les aiguilles : et demie, et quart, moins le quart",
      "type": "G1-234",
      "tasks": 2
     },
     {
      "part": 2,
      "lesson": 3,
-     "title": "Et quart, et demie, moins le quart ?",
+     "title": "Et quart, et demie, moins le quart ?",
      "type": "G2-250",
      "tasks": 1
     },
@@ -4894,7 +4894,7 @@
     {
      "part": 4,
      "lesson": 6,
-     "title": "Problèmes de monnaie : le total",
+     "title": "Problèmes de monnaie : le total",
      "type": "G2-291",
      "tasks": 1
     }
@@ -5183,7 +5183,7 @@
     {
      "part": 2,
      "lesson": 3,
-     "title": "Trouver la règle d'une suite de nombres",
+     "title": "Trouver la règle d’une suite de nombres",
      "type": "G3-326",
      "tasks": 2
     },
@@ -5335,14 +5335,14 @@
     {
      "part": 3,
      "lesson": 4,
-     "title": "Faire l'équilibre",
+     "title": "Faire l’équilibre",
      "type": "G3-350",
      "tasks": 1
     },
     {
      "part": 4,
      "lesson": 5,
-     "title": "Somme paire ou impaire ? Décider sans calculer",
+     "title": "Somme paire ou impaire ? Décider sans calculer",
      "type": "G3-386",
      "tasks": 1
     }
@@ -5650,7 +5650,7 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Partager équitablement : la division",
+     "title": "Partager équitablement : la division",
      "type": "G3-309",
      "tasks": 2
     },
@@ -5664,14 +5664,14 @@
     {
      "part": 3,
      "lesson": 4,
-     "title": "Division avec reste : grouper et partager",
+     "title": "Division avec reste : grouper et partager",
      "type": "G3-380",
      "tasks": 1
     },
     {
      "part": 4,
      "lesson": 5,
-     "title": "Ça tombe juste ou pas ?",
+     "title": "Ça tombe juste ou pas ?",
      "type": "G3-382",
      "tasks": 1
     }
@@ -5816,14 +5816,14 @@
     {
      "part": 1,
      "lesson": 3,
-     "title": "Problèmes en deux étapes jusqu'à 1 000",
+     "title": "Problèmes en deux étapes jusqu’à 1 000",
      "type": "G3-485",
      "tasks": 1
     },
     {
      "part": 2,
      "lesson": 4,
-     "title": "Problèmes en deux étapes : multiplier et diviser",
+     "title": "Problèmes en deux étapes : multiplier et diviser",
      "type": "G3-486",
      "tasks": 1
     },
@@ -5947,7 +5947,7 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Lire l'heure de 5 en 5 minutes",
+     "title": "Lire l’heure de 5 en 5 minutes",
      "type": "G2-249",
      "tasks": 2
     },
@@ -5961,7 +5961,7 @@
     {
      "part": 3,
      "lesson": 5,
-     "title": "Combien de temps est passé ?",
+     "title": "Combien de temps est passé ?",
      "type": "G3-344",
      "tasks": 1
     },
@@ -6129,7 +6129,7 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Lire les graduations : masses et contenances",
+     "title": "Lire les graduations : masses et contenances",
      "type": "G2-262",
      "tasks": 1
     },
@@ -6250,7 +6250,7 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Le tour du contour : le périmètre",
+     "title": "Le tour du contour : le périmètre",
      "type": "G3-337",
      "tasks": 2
     },
@@ -6264,14 +6264,14 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "L'angle droit à l'équerre, avant les quadrilatères",
+     "title": "L’angle droit à l’équerre, avant les quadrilatères",
      "type": "G3-341",
      "tasks": 1
     },
     {
      "part": 4,
      "lesson": 4,
-     "title": "Les quadrilatères : carré et rectangle",
+     "title": "Les quadrilatères : carré et rectangle",
      "type": "G3-340",
      "tasks": 1
     }
@@ -6414,7 +6414,7 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Axe de symétrie ou pas ?",
+     "title": "Axe de symétrie ou pas ?",
      "type": "G2-248",
      "tasks": 1
     },
@@ -6428,14 +6428,14 @@
     {
      "part": 3,
      "lesson": 4,
-     "title": "Symétrie : axe horizontal",
+     "title": "Symétrie : axe horizontal",
      "type": "G2-268",
      "tasks": 1
     },
     {
      "part": 4,
      "lesson": 5,
-     "title": "Combien d'axes de symétrie ?",
+     "title": "Combien d’axes de symétrie ?",
      "type": "G3-342",
      "tasks": 3
     }
@@ -6602,14 +6602,14 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Les demis : des mesures non entières",
+     "title": "Les demis : des mesures non entières",
      "type": "G3-335",
      "tasks": 1
     },
     {
      "part": 4,
      "lesson": 4,
-     "title": "Fractions égales : même quantité, autre nom",
+     "title": "Fractions égales : même quantité, autre nom",
      "type": "G3-318",
      "tasks": 1
     }
@@ -6754,7 +6754,7 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Pareil ou différent ? L'intrus et les paires",
+     "title": "Pareil ou différent ? L’intrus et les paires",
      "type": "K-039",
      "tasks": 2
     },
@@ -6897,21 +6897,21 @@
     {
      "part": 1,
      "lesson": 1,
-     "title": "Combien de différences ? Entourer et compter",
+     "title": "Combien de différences ? Entourer et compter",
      "type": "G1-413",
      "tasks": 1
     },
     {
      "part": 2,
      "lesson": 2,
-     "title": "Images en miroir : plier pour vérifier",
+     "title": "Images en miroir : plier pour vérifier",
      "type": "G1-415",
      "tasks": 1
     },
     {
      "part": 3,
      "lesson": 4,
-     "title": "Fils emmêlés : à qui est le cerf-volant ?",
+     "title": "Fils emmêlés : à qui est le cerf-volant ?",
      "type": "G1-423",
      "tasks": 2
     }
@@ -7047,7 +7047,7 @@
     {
      "part": 3,
      "lesson": 4,
-     "title": "Logigrammes : trois indices, une réponse",
+     "title": "Logigrammes : trois indices, une réponse",
      "type": "G2-319",
      "tasks": 2
     }
@@ -7175,14 +7175,14 @@
     {
      "part": 2,
      "lesson": 3,
-     "title": "Logigrammes 4 × 4 : six indices",
+     "title": "Logigrammes 4 × 4 : six indices",
      "type": "G3-378",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 4,
-     "title": "Logigrammes à deux critères : trois grilles",
+     "title": "Logigrammes à deux critères : trois grilles",
      "type": "G3-379",
      "tasks": 2
     }

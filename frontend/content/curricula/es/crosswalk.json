@@ -639,6 +639,16 @@
    ],
    "by": "authored"
   },
+  "P:how-many-are-we": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
   "P:harvest-table-count": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -647,12 +657,67 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "P:nature-pattern-mat": {
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP2.7",
+     "rel": "teaches",
+     "grade": "P2"
+    }
+   ],
+   "by": "authored"
+  },
+  "P:build-like-the-picture": {
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
   "P:lantern-patterns": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "P:advent-wreath-count": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:lucia-procession-count": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
+  "P:bird-table-count": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.4.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
+  "P:tree-coming-down": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.8",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "P:boot-pairs": {
@@ -665,6 +730,16 @@
   },
   "P:easter-egg-patterns": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:flower-wreath-pattern": {
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP2.7",
+     "rel": "teaches",
+     "grade": "P2"
+    }
+   ],
    "by": "authored"
   },
   "1:add-within-10-models": {
@@ -2826,6 +2901,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:class-tools": {
+   "rows": [
+    {
+     "id": "F2.LEN.5.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:left-to-right": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2867,6 +2952,10 @@
   },
   "K:same-or-different-words": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:say-close-sounds": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
    "by": "authored"
   },
   "K:how-many-words": {
@@ -2941,6 +3030,16 @@
    ],
    "by": "authored"
   },
+  "K:same-syllable": {
+   "rows": [
+    {
+     "id": "F3.LEN.4.G1.5",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:syllable-blend-take-away-swap": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2962,6 +3061,26 @@
     {
      "id": "F3.LEN.6.G1.3",
      "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:cursive-letters": {
+   "rows": [
+    {
+     "id": "F3.LEN.6.G1.3",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:cursive-joins": {
+   "rows": [
+    {
+     "id": "F3.LEN.6.G1.3",
+     "rel": "prepares",
      "grade": "1"
     }
    ],
@@ -3042,8 +3161,28 @@
    ],
    "by": "authored"
   },
+  "K:character-feelings": {
+   "rows": [
+    {
+     "id": "F3.LEN.2.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:story-who-where": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:story-that-repeats": {
+   "rows": [
+    {
+     "id": "F3.LEN.3.G1.2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "K:characters-in-a-play": {
@@ -3060,6 +3199,16 @@
   },
   "K:story-questions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:tale-characters": {
+   "rows": [
+    {
+     "id": "F3.LEN.22.G2.4",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "K:predict-and-find-clues": {
@@ -3132,6 +3281,18 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:say-what-i-did": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "by": "authored"
+  },
+  "K:say-when": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "by": "authored"
+  },
+  "K:say-who": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "by": "authored"
+  },
   "K:dictate-a-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3156,8 +3317,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:same-tale-two-languages": {
+   "rows": [
+    {
+     "id": "F2.LEN.4.GP1.1",
+     "rel": "prepares",
+     "grade": "P1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:types-of-texts": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:text-layouts": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
    "by": "authored"
   },
   "K:fairy-tale-fable-rhyme": {
@@ -3469,6 +3644,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "P:song-in-pictures": {
+   "rows": [
+    {
+     "id": "F2.LEN.2.GP2.2",
+     "rel": "prepares",
+     "grade": "P2"
+    }
+   ],
+   "by": "authored"
+  },
   "P:carnival-word-cards": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3533,6 +3718,16 @@
   },
   "1:add-change-take-away-a-sound": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:sound-dictation": {
+   "rows": [
+    {
+     "id": "F3.LEN.4.G1.4",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:similar-sounds": {
@@ -3615,6 +3810,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:two-syllable-words-soft-e": {
+   "none": "a point of Dutch reading: the soft e of words like bakker, water and geluk",
+   "by": "authored"
+  },
+  "1:be-ge-ver-je-ig-lijk": {
+   "none": "a point of Dutch reading: the word parts be-, ge-, ver-, -je, -ig and -lijk",
+   "by": "authored"
+  },
   "1:tricky-words-said-was-of-could": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3660,6 +3863,46 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "1:melk-arm-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "authored"
+  },
+  "1:sch-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "authored"
+  },
+  "1:ng-and-nk": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "authored"
+  },
+  "1:ch-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "authored"
+  },
+  "1:final-d-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "authored"
+  },
+  "1:final-b-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "authored"
+  },
+  "1:aai-ooi-oei": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "authored"
+  },
+  "1:eer-oor-eur": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "authored"
+  },
+  "1:eeuw-ieuw-uw": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "by": "authored"
+  },
+  "1:auw-ouw-words": {
+   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
    "by": "authored"
   },
   "1:fix-up-strategies": {
@@ -3833,6 +4076,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:show-a-story-your-way": {
+   "rows": [
+    {
+     "id": "F3.LEN.25.G1.4",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:feeling-and-sense-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3855,6 +4108,10 @@
   },
   "1:book-talk": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:borrow-a-library-book": {
+   "none": "no goal of this curriculum for these grades names the library",
    "by": "authored"
   },
   "1:my-reading-story": {
@@ -3911,6 +4168,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:listen-to-nynorsk": {
+   "none": "a point of Norwegian: nynorsk, the second written form of the language",
+   "by": "authored"
+  },
   "1:recite-poem": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3931,6 +4192,10 @@
   },
   "1:long-or-short-vowel": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:first-double-consonants": {
+   "none": "a point of Norwegian spelling: the double consonant after a short vowel",
    "by": "authored"
   },
   "1:long-a-ai-ay": {
@@ -4213,6 +4478,10 @@
    ],
    "by": "authored"
   },
+  "2:one-sound-several-spellings": {
+   "none": "a point of French spelling: one sound that is written in several ways",
+   "by": "authored"
+  },
   "2:short-or-long-vowel": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4288,6 +4557,10 @@
   },
   "2:sentence-types": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:negative-exclamative": {
+   "none": "a point of French grammar: the negative and the exclamative form of the sentence",
    "by": "authored"
   },
   "2:cursive-writing": {
@@ -4456,6 +4729,16 @@
    ],
    "by": "authored"
   },
+  "2:noun-group-agreement": {
+   "rows": [
+    {
+     "id": "F4.LEN.7.G4.5",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:collective-nouns": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4509,6 +4792,16 @@
   },
   "2:practise-learning-words": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:dictation": {
+   "rows": [
+    {
+     "id": "F3.LEN.6.G2.4",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:synonyms": {
@@ -4576,6 +4869,24 @@
      "id": "F4.LEN.8.G3.3",
      "rel": "prepares",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:verb-stem-ending": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "by": "authored"
+  },
+  "2:verb-tenses": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "by": "authored"
+  },
+  "2:change-the-tense": {
+   "rows": [
+    {
+     "id": "F4.LEN.1.G4.3",
+     "rel": "prepares",
+     "grade": "4"
     }
    ],
    "by": "authored"
@@ -4715,6 +5026,10 @@
    ],
    "by": "authored"
   },
+  "2:rewrite-with-a-constraint": {
+   "none": "a point of French grammar: one word of a text changes and every word that agrees with it changes too",
+   "by": "authored"
+  },
   "2:true-story-plan-draft": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4845,6 +5160,10 @@
   },
   "2:everyday-and-school-language": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:language-levels": {
+   "none": "no goal of this curriculum for these grades names the difference between everyday and formal language",
    "by": "authored"
   },
   "2:plan-informative-piece": {
@@ -4995,6 +5314,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:accents-in-closed-syllables": {
+   "none": "a point of French spelling: the accent on e and the end of the syllable",
+   "by": "authored"
+  },
   "3:syllable-types-e-team-le": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5021,6 +5344,10 @@
   },
   "3:reread-to-self-correct": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:liaisons": {
+   "none": "a point of French reading aloud: the liaison between two words",
    "by": "authored"
   },
   "3:spell-common-words": {
@@ -5055,6 +5382,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:dictation": {
+   "none": "no goal of this curriculum for these grades names it closely enough to claim",
+   "by": "authored"
+  },
   "3:compound-contractions-abbreviations": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5077,6 +5408,10 @@
    ],
    "by": "authored"
   },
+  "3:copy-with-layout": {
+   "none": "no goal of this curriculum for these grades names copying or the layout of a page",
+   "by": "authored"
+  },
   "3:check-my-handwriting": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5089,6 +5424,10 @@
      "grade": "4"
     }
    ],
+   "by": "authored"
+  },
+  "3:word-fluency": {
+   "none": "no goal of this curriculum for these grades names it closely enough to claim",
    "by": "authored"
   },
   "3:abc-order-third-letter": {
@@ -5201,6 +5540,10 @@
   },
   "3:major-minor-characters": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:who-is-it-chain": {
+   "none": "no goal of this curriculum for these grades names it closely enough to claim",
    "by": "authored"
   },
   "3:setting-shapes-plot": {
@@ -5442,6 +5785,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:adverbs": {
+   "rows": [
+    {
+     "id": "F4.LEN.2.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:abstract-nouns": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5460,6 +5813,20 @@
   },
   "3:future-tense": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:third-group-verbs": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "by": "authored"
+  },
+  "3:transform-a-text": {
+   "rows": [
+    {
+     "id": "F4.LEN.1.G4.3",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
    "by": "authored"
   },
   "3:sentence-parts": {
@@ -5524,6 +5891,10 @@
   },
   "3:sentence-types-and-effect": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:negative-and-exclamative": {
+   "none": "a point of French grammar: the negative and the exclamative form of the sentence",
    "by": "authored"
   },
   "3:complete-sentences-with-detail": {
@@ -5963,6 +6334,20 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "P:birds-that-leave": {
+   "rows": [
+    {
+     "id": "F2.SPC.1.GP2.1",
+     "rel": "prepares",
+     "grade": "P2"
+    }
+   ],
+   "by": "authored"
+  },
+  "P:reindeer-year": {
+   "none": "the year of the reindeer: no goal of this curriculum for these grades asks for the animals of another country",
+   "by": "authored"
+  },
   "K:caring-for-animals": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6185,6 +6570,10 @@
      "grade": "P3"
     }
    ],
+   "by": "authored"
+  },
+  "P:peel-to-soil": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
    "by": "authored"
   },
   "K:sun-warms": {
@@ -7623,6 +8012,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "P:our-flag": {
+   "none": "the goal of this curriculum on national symbols names those of its own country, not the Swedish ones",
+   "by": "authored"
+  },
   "K:our-two-flags": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8748,6 +9141,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "P:safe-at-the-water": {
+   "rows": [
+    {
+     "id": "F2.HC.8.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:hygiene-habits": {
    "rows": [
     {
@@ -8790,6 +9193,16 @@
    ],
    "by": "authored"
   },
+  "P:movement-course": {
+   "rows": [
+    {
+     "id": "F2.HC.2.GP3.1",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:trusted-adults": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8826,6 +9239,26 @@
   },
   "K:keep-away-from-harmful-things": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "P:mushroom-show-an-adult": {
+   "rows": [
+    {
+     "id": "F2.HC.8.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
+    }
+   ],
+   "by": "authored"
+  },
+  "P:bonfire-distance": {
+   "rows": [
+    {
+     "id": "F2.HC.8.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
+    }
+   ],
    "by": "authored"
   },
   "K:sharp-and-dangerous-things": {
@@ -9747,6 +10180,16 @@
   },
   "K:same-different-visual": {
    "none": "Visual discrimination is not an objective of this campo.",
+   "by": "authored"
+  },
+  "P:my-coat-hook": {
+   "rows": [
+    {
+     "id": "F2.LEN.5.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:mazes": {

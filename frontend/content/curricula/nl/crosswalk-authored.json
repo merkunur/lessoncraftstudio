@@ -14322,6 +14322,554 @@
    ],
    "why": "The child orders how to help somebody in the water without going in: call, lie down, reach out something long and hold on, and writes what to say to the emergency number.",
    "review": "new-2, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:dictation": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child prepares a short text, writes it from dictation and checks capitals, full stops, agreements and learned words with a list.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:dictation": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child prepares a short text, writes it from dictation and checks words, agreements, verbs and accents with a list.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:one-sound-several-spellings": {
+   "none": "a point of French spelling: one sound that is written in several ways",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:negative-exclamative": {
+   "none": "a point of French grammar: the negative and the exclamative form of the sentence",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:verb-stem-ending": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:verb-tenses": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:change-the-tense": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child rewrites a sentence or a short text in another tense that fits the time word.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:noun-group-agreement": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child makes determiner, noun and adjective agree in gender and number.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:rewrite-with-a-constraint": {
+   "none": "a point of French grammar: one word of a text changes and every word that agrees with it changes too",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "2:language-levels": {
+   "rows": [
+    {
+     "id": "K4.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses between informal, everyday and formal words for the person it speaks or writes to.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:liaisons": {
+   "none": "a point of French reading aloud: the liaison between two words",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:negative-and-exclamative": {
+   "none": "a point of French grammar: the negative and the exclamative form of the sentence",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:who-is-it-chain": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child follows all the words that stand for one character in a text: the name, the pronouns and other nouns.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:third-group-verbs": {
+   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:adverbs": {
+   "none": "no goal of this curriculum for these grades names the adverb",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:copy-with-layout": {
+   "rows": [
+    {
+     "id": "K3.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child copies a poem, a letter or a page with a list and a table without mistakes and keeps the layout.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:accents-in-closed-syllables": {
+   "none": "a point of French spelling: the accent on e and the end of the syllable",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:transform-a-text": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child rewrites a short text in another tense or person and changes every word that depends on it.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "3:word-fluency": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds as many words of a theme as it can in one minute, sorts them by word class and uses them in a text.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:sound-dictation": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child listens to a word, chops it into sounds and writes it, with words that are spelled as they sound.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:melk-arm-words": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes words like melk, arm and wolk, in which one hears an extra uh that is not written.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:sch-words": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads and writes Dutch words that start with sch.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:ng-and-nk": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears and writes ng (ring) and nk (bank).",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:aai-ooi-oei": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads and writes words with aai, ooi and oei, in which one hears a j and writes an i.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:eer-oor-eur": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads and writes words with eer, oor and eur, in which the r changes the sound.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:eeuw-ieuw-uw": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads and writes words with eeuw, ieuw and uw.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:two-syllable-words-soft-e": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads two-syllable words with the soft e, like bakker, moeder and water.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:borrow-a-library-book": {
+   "rows": [
+    {
+     "id": "K8.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts in order what one does at the library: choose, borrow, read and bring back a book, and chooses a book.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:show-a-story-your-way": {
+   "rows": [
+    {
+     "id": "K3.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child shows a moment of a story by drawing, acting, singing, building or dancing.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:listen-to-nynorsk": {
+   "none": "a point of Norwegian: nynorsk, the second written form of the language",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:first-double-consonants": {
+   "none": "a point of Norwegian spelling: the double consonant after a short vowel",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:same-syllable": {
+   "rows": [
+    {
+     "id": "K6.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears that two words share their first or their last syllable.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:story-that-repeats": {
+   "rows": [
+    {
+     "id": "K9.A",
+     "rel": "prepares"
+    },
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child follows a cumulative tale, joins in with its refrain and tells who comes next.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:character-feelings": {
+   "rows": [
+    {
+     "id": "K9.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells how a character feels and what it wants, and names the clue in the story.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:say-close-sounds": {
+   "rows": [
+    {
+     "id": "K6.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears and pronounces two sounds that are close to each other.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:cursive-letters": {
+   "rows": [
+    {
+     "id": "K3.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child writes the first cursive letters, family by family, with the right gesture.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:cursive-joins": {
+   "rows": [
+    {
+     "id": "K3.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child joins two cursive letters and writes the first name and short words without lifting the pencil.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:say-what-i-did": {
+   "rows": [
+    {
+     "id": "K3.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells what it is going to do, what it is doing and what it has done.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:say-when": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:say-who": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:tale-characters": {
+   "rows": [
+    {
+     "id": "K9.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child knows the wolf, the ogre, the witch, the fox and other characters of tales by what they do and own.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:same-tale-two-languages": {
+   "rows": [
+    {
+     "id": "K7.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child recognises a known tale, its title and some words when they are said in another language.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:class-tools": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child knows which display on the classroom wall answers a question (the calendar, the job chart, the timetable) and uses it.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:text-layouts": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child recognises a letter, a recipe, a tale and other texts by the way they look.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:lucia-procession-count": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:how-many-are-we": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:bird-table-count": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:tree-coming-down": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:flower-wreath-pattern": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:nature-pattern-mat": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:build-like-the-picture": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:birds-that-leave": {
+   "rows": [
+    {
+     "id": "KD40",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells which birds fly to warmer countries and which are seen at the bird table all winter.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:reindeer-year": {
+   "none": "the year of the reindeer: no goal of this curriculum for these grades asks for the animals of another country",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:peel-to-soil": {
+   "rows": [
+    {
+     "id": "KD39",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way from peel to soil in order (peel, compost with worms, soil, a new plant) and tells that plastic does not turn into soil.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:my-coat-hook": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:mushroom-show-an-adult": {
+   "rows": [
+    {
+     "id": "KD34",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child knows what to do with a mushroom: look, show an adult, never taste it, wash its hands.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:bonfire-distance": {
+   "rows": [
+    {
+     "id": "KD34",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child follows the rope round a bonfire, finds what has ended up inside it and draws itself outside the rope with an adult.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:safe-at-the-water": {
+   "rows": [
+    {
+     "id": "KD34",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells who is ready for the jetty, the boat and the ice: an adult within reach, a life jacket, never alone.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:movement-course": {
+   "none": "a point of the year before school: no goal of the documents registered here asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:song-in-pictures": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "P:our-flag": {
+   "none": "the symbols of the Swedish state: no goal of this curriculum names them",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:ch-words": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    },
+    {
+     "id": "K6.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads words with ch after a short vowel: one sound, two letters.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:final-d-words": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    },
+    {
+     "id": "K6.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads words that end in d and sound like t.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:final-b-words": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    },
+    {
+     "id": "K6.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads words that end in b and sound like p.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:auw-ouw-words": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    },
+    {
+     "id": "K6.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads words with auw and ouw, which sound the same and in which the w is not heard.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:be-ge-ver-je-ig-lijk": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "prepares"
+    },
+    {
+     "id": "K6.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child recognises the word parts be-, ge-, ver-, -je, -ig and -lijk and reads the word fluently.",
+   "review": "new-3, read against the goal texts and the pages 2026-12-22"
   }
  }
 }

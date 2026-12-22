@@ -9,56 +9,57 @@
    "parts": [
     {
      "part": 1,
-     "lesson": 1,
+     "lesson": 2,
      "title": "Lägesord: på, under, bredvid, vänster och höger",
      "type": "K-064",
      "tasks": 2
     },
     {
      "part": 2,
-     "lesson": 2,
+     "lesson": 3,
      "title": "Hitta alla som är likadana",
      "type": "K-059",
      "tasks": 1
     },
     {
      "part": 3,
-     "lesson": 3,
+     "lesson": 4,
      "title": "Störst och högst",
      "type": "K-032",
      "tasks": 1
     },
     {
      "part": 4,
-     "lesson": 4,
+     "lesson": 5,
      "title": "Ordna efter storlek",
      "type": "K-033",
      "tasks": 1
     },
     {
      "part": 5,
-     "lesson": 5,
+     "lesson": 6,
      "title": "Mäta längd med klossar och steg",
      "type": "G1-139",
      "tasks": 1
     },
     {
      "part": 6,
-     "lesson": 6,
+     "lesson": 7,
      "title": "Vad är tyngst?",
      "type": "K-038",
      "tasks": 1
     },
     {
      "part": 7,
-     "lesson": 8,
+     "lesson": 9,
      "title": "Mönster: vad kommer sedan?",
      "type": "K-046",
      "tasks": 1
     }
    ],
    "notCovered": [
-    7
+    1,
+    8
    ],
    "forms": {
     "A": {
@@ -66,7 +67,7 @@
      "cards": [
       [
        "4cd411b9ff4d9381",
-       "60281b087c5ad8c3"
+       "74a5c2ca2ce9609c"
       ],
       [
        "c22576ac8b08672f"
@@ -84,7 +85,7 @@
        "ff7a2fa851203f9e"
       ],
       [
-       "4630f954fe51e652"
+       "3e626b685fdab8d8"
       ]
      ],
      "pos": [
@@ -164,20 +165,20 @@
      "pages": 4,
      "cards": [
       [
-       "b50ccf22dc8b9335",
+       "f02daf259f93d6c1",
        "c3616d1b8931e4cc"
       ],
       [
        "100b524951c8fe20"
       ],
       [
-       "e07d881b91e3327f"
+       "a22ac177cf5edc28"
       ],
       [
        "0abbba9f57e5c3e9"
       ],
       [
-       "c2f5cef80f01e4a9"
+       "25e935920668b53a"
       ],
       [
        "27436931f5525103"
@@ -395,7 +396,7 @@
      "cards": [
       [
        "fb8225a69e220566",
-       "49221c8a09a9f1e8"
+       "7613a906bf3eef2e"
       ],
       [
        "7c73961d99723c1f"
@@ -904,7 +905,7 @@
        "bbad3e4adccd6157"
       ],
       [
-       "f0185c54bf42565e"
+       "e1700ebf4e5b0716"
       ],
       [
        "58c9ecd07d734c4f"
@@ -1020,17 +1021,17 @@
      "pages": 2,
      "cards": [
       [
-       "7afd522f2810055d"
+       "2adefbc8c53d2e15"
       ],
       [
-       "9ba95c298612ac44"
+       "440e9a674861b950"
       ],
       [
        "a9fdafe829edfc77",
        "9e6144a90111f063"
       ],
       [
-       "cf61391370972afd"
+       "4c395a4fec713dc4"
       ]
      ],
      "pos": [
@@ -1050,7 +1051,7 @@
      ],
      "kinds": [
       [
-       "w w w w. w w w w w. w w w w w w? ?"
+       "w w w w w w w w w w w. w w w w w w? ?"
       ],
       [
        "w w w w. w w w w w. w w w w w? ?"
@@ -1060,7 +1061,7 @@
        "? ·3"
       ],
       [
-       "w w w w w w w w w w. w w w w w w? ?"
+       "w w w w w w. w w w w w w. w w w w w w w? ?"
       ]
      ],
      "sizes": [
@@ -1083,17 +1084,17 @@
      "pages": 2,
      "cards": [
       [
-       "ee8a2dce85fb0479"
+       "7543be898259b321"
       ],
       [
-       "a3879cd414391109"
+       "eb0015d5d0351281"
       ],
       [
        "3789f8a7a63631d6",
-       "1a3be312b01d91c4"
+       "13b5afcbc78a3b56"
       ],
       [
-       "d920cab758ab0eb2"
+       "b6b22bb1657d09cc"
       ]
      ],
      "pos": [
@@ -1113,7 +1114,7 @@
      ],
      "kinds": [
       [
-       "w w w w. w w w w w. w w w w w w? ?"
+       "w w w w w w w w w w w. w w w w w w? ?"
       ],
       [
        "w w w w. w w w w w. w w w w w? ?"
@@ -1123,12 +1124,12 @@
        "? ·3"
       ],
       [
-       "w w w w w w w w w w. w w w w w w? ?"
+       "w w w w w w. w w w w w w. w w w w w w w? ?"
       ]
      ],
      "sizes": [
       [
-       6
+       5
       ],
       [
        9
@@ -1162,13 +1163,19 @@
      "title": "Ord i meningen",
      "type": "K-738",
      "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Ord på två språk: svenska och engelska",
+     "type": "K-350",
+     "tasks": 2
     }
    ],
    "notCovered": [
     2,
     3,
-    5,
-    6
+    5
    ],
    "forms": {
     "A": {
@@ -1180,6 +1187,10 @@
       [
        "77a18a1f6962c3bd",
        "c98b16161796d6d7"
+      ],
+      [
+       "44c78800ef4501f7",
+       "4db6c7bec315d262"
       ]
      ],
      "pos": [
@@ -1189,6 +1200,10 @@
       [
        1,
        0
+      ],
+      [
+       0,
+       2
       ]
      ],
      "kinds": [
@@ -1198,6 +1213,10 @@
       [
        "w w w w w w w? w w w w w.",
        "w w w w w w w? w w w w w."
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -1207,6 +1226,10 @@
       [
        4,
        3
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
@@ -1219,6 +1242,10 @@
       [
        "d41d47eb13b8267e",
        "9779d19a87b50a07"
+      ],
+      [
+       "6b48e0e66e5a7451",
+       "519b433bcde8013d"
       ]
      ],
      "pos": [
@@ -1228,6 +1255,10 @@
       [
        2,
        2
+      ],
+      [
+       0,
+       1
       ]
      ],
      "kinds": [
@@ -1237,6 +1268,10 @@
       [
        "w w w w w w w? w w w w w.",
        "w w w w w w w? w w w w w."
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -1246,12 +1281,16 @@
       [
        3,
        4
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
    },
    "writing": {
-    "part": 3,
+    "part": 4,
     "type": "K-737",
     "level": 1,
     "taskA": "helg",
@@ -1311,18 +1350,24 @@
      "title": "Räkna ljuden i ordet",
      "type": "K-329",
      "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Ljuda ihop ett ord",
+     "type": "K-729",
+     "tasks": 2
     }
    ],
    "notCovered": [
-    1,
-    6
+    1
    ],
    "forms": {
     "A": {
      "pages": 2,
      "cards": [
       [
-       "5594646f5cf948b8",
+       "bb03074b63c853ac",
        "7bbd2d77e697a9ba",
        "7bcce6dc7e1daed5"
       ],
@@ -1339,6 +1384,10 @@
       [
        "973a4b5edbf01891",
        "ed047f5a42150b2e"
+      ],
+      [
+       "a2a472605d38152a",
+       "380991c8677b4af4"
       ]
      ],
      "pos": [
@@ -1360,6 +1409,10 @@
       [
        null,
        null
+      ],
+      [
+       0,
+       2
       ]
      ],
      "kinds": [
@@ -1381,6 +1434,10 @@
       [
        "?",
        "?"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -1402,6 +1459,10 @@
       [
        5,
        4
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
@@ -1426,6 +1487,10 @@
       [
        "a773def2d82a9719",
        "6a21ce172d4c7077"
+      ],
+      [
+       "938a95df8346e416",
+       "3f0c9f5c66d5a959"
       ]
      ],
      "pos": [
@@ -1447,6 +1512,10 @@
       [
        null,
        null
+      ],
+      [
+       0,
+       1
       ]
      ],
      "kinds": [
@@ -1468,6 +1537,10 @@
       [
        "?",
        "?"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -1489,6 +1562,10 @@
       [
        4,
        5
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
@@ -1860,53 +1937,70 @@
    "parts": [
     {
      "part": 1,
+     "lesson": 1,
+     "title": "Bokens framsida: titel, författare och illustratör",
+     "type": "K-741",
+     "tasks": 2
+    },
+    {
+     "part": 2,
      "lesson": 2,
      "title": "Vem, var och vad hände?",
      "type": "K-742",
      "tasks": 2
     },
     {
-     "part": 2,
+     "part": 3,
      "lesson": 3,
      "title": "Sagor med tre: bockar och björnar",
      "type": "K-743",
-     "tasks": 1
+     "tasks": 2
     },
     {
-     "part": 3,
+     "part": 4,
      "lesson": 4,
      "title": "Faktabok eller sagobok?",
      "type": "K-744",
-     "tasks": 1
+     "tasks": 2
     }
    ],
-   "notCovered": [
-    1
-   ],
+   "notCovered": [],
    "forms": {
     "A": {
      "pages": 2,
      "cards": [
       [
-       "23fdccc597ae58c3",
-       "84345e1f516df2a8"
+       "7a47c3f7e3672ad6",
+       "c2dce4feefa60398"
       ],
       [
-       "f9db6ca123a7aa5c"
+       "89de2e25a8b31da5",
+       "563fe6fcd5c951e4"
       ],
       [
-       "355fe1e9124ebb47"
+       "1470170f02f56f2c",
+       "980865b6ccf803ac"
+      ],
+      [
+       "b9e11e18bb7d79d0",
+       "052ce79992ea7123"
       ]
      ],
      "pos": [
       [
        1,
-       2
-      ],
-      [
        0
       ],
       [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
        0
       ]
      ],
@@ -1916,9 +2010,15 @@
        "choose 1"
       ],
       [
+       "choose 1",
        "choose 1"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
        "choose 1"
       ]
      ],
@@ -1928,9 +2028,15 @@
        0
       ],
       [
+       0,
        0
       ],
       [
+       0,
+       0
+      ],
+      [
+       0,
        0
       ]
      ]
@@ -1939,14 +2045,20 @@
      "pages": 2,
      "cards": [
       [
-       "6efd4cb261aaa97b",
-       "7fb3627a58f39190"
+       "edb52680a039eea2",
+       "8c59e271d6984783"
       ],
       [
-       "a103a7565529dda5"
+       "9fe2f647abae7ddc",
+       "692440d8a1f47931"
       ],
       [
-       "764fddfee6208429"
+       "c0a2b0f41592797f",
+       "bc125a11c847ced8"
+      ],
+      [
+       "898cb71c2db194ef",
+       "5a123e5f07ac1aba"
       ]
      ],
      "pos": [
@@ -1955,9 +2067,15 @@
        0
       ],
       [
+       2,
        1
       ],
       [
+       0,
+       2
+      ],
+      [
+       0,
        1
       ]
      ],
@@ -1967,9 +2085,15 @@
        "choose 1"
       ],
       [
+       "choose 1",
        "choose 1"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
        "choose 1"
       ]
      ],
@@ -1979,9 +2103,15 @@
        0
       ],
       [
+       0,
        0
       ],
       [
+       0,
+       0
+      ],
+      [
+       0,
        0
       ]
      ]
@@ -3919,7 +4049,7 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Hjärteorden och, jag, är och det",
+     "title": "Hjärtorden och, jag, är och det",
      "type": "G1-712",
      "tasks": 2
     }
@@ -4316,7 +4446,7 @@
     {
      "part": 4,
      "lesson": 4,
-     "title": "Hjärteorden de, som, på och till",
+     "title": "Hjärtorden de, som, på och till",
      "type": "G1-717",
      "tasks": 2
     },
@@ -4664,7 +4794,7 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Hjärteorden med, vad, hon, mig och dig",
+     "title": "Hjärtorden med, vad, hon, mig och dig",
      "type": "G1-721",
      "tasks": 2
     },
@@ -5127,7 +5257,7 @@
     {
      "part": 4,
      "lesson": 5,
-     "title": "Hjärteorden kom, hade, dem, mycket, också och någon",
+     "title": "Hjärtorden kom, hade, dem, mycket, också och någon",
      "type": "G1-728",
      "tasks": 2
     },
@@ -11669,38 +11799,61 @@
    "parts": [
     {
      "part": 1,
-     "lesson": 1,
+     "lesson": 2,
+     "title": "Om jag går vilse: stanna vid ett träd",
+     "type": "K-102",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
      "title": "Höstpromenad: vi samlar och sorterar",
      "type": "K-745",
      "tasks": 2
     },
     {
-     "part": 2,
-     "lesson": 2,
+     "part": 3,
+     "lesson": 5,
      "title": "Frukt och grönsaker från hösten",
      "type": "K-202",
      "tasks": 2
     },
     {
-     "part": 3,
-     "lesson": 3,
+     "part": 4,
+     "lesson": 6,
      "title": "Husdjur, bondgårdens djur och vilda djur",
      "type": "K-204",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 9,
+     "title": "Djuren gör sig redo för vintern",
+     "type": "K-963",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 10,
      "title": "Levande eller inte levande?",
      "type": "K-201",
      "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    1,
+    4,
+    7,
+    8
+   ],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
+      [
+       "1d07441690933354",
+       "e9d96a57af5a28fd"
+      ],
       [
        "db17eee28db92eed",
        "ddf27a2f5e6f15a3"
@@ -11714,11 +11867,19 @@
        "53cfb64fc9045497"
       ],
       [
+       "b6bfdd4622cdbc2e",
+       "729cea352d07de4a"
+      ],
+      [
        "d1c1eb1828f00bb0",
        "1c7e9a8b8745cd42"
       ]
      ],
      "pos": [
+      [
+       2,
+       1
+      ],
       [
        1,
        0
@@ -11734,9 +11895,21 @@
       [
        0,
        1
+      ],
+      [
+       0,
+       1
       ]
      ],
      "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
       [
        "choose 1",
        "choose 1"
@@ -11770,12 +11943,24 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
+      [
+       "b698c60d7bd0747e",
+       "a384c1f9e21fda85"
+      ],
       [
        "ce1e234ac392784d",
        "50b6b8443a2731ec"
@@ -11789,6 +11974,10 @@
        "e6e5120aac9a53f4"
       ],
       [
+       "e7403c2c1aa34829",
+       "a27d87077ff62050"
+      ],
+      [
        "67c5a344ebcdcb1c",
        "327033ea04a53e3a"
       ]
@@ -11796,11 +11985,19 @@
      "pos": [
       [
        1,
+       0
+      ],
+      [
+       1,
        1
       ],
       [
        1,
        1
+      ],
+      [
+       0,
+       0
       ],
       [
        0,
@@ -11827,9 +12024,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -11872,22 +12085,39 @@
     {
      "part": 3,
      "lesson": 3,
-     "title": "Mat, sömn och rörelse",
-     "type": "K-203",
+     "title": "Mina fem sinnen",
+     "type": "K-355",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Mat, sömn och rörelse",
+     "type": "K-969",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Klä dig efter vädret",
+     "type": "K-690",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
      "title": "Snö och is smälter",
      "type": "K-747",
      "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    5,
+    8
+   ],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "4ae6672fa06ae701",
@@ -11898,8 +12128,16 @@
        "e896b60167744151"
       ],
       [
-       "6c67a03f11a21a90",
-       "c1f0ebf9d1a26d8a"
+       "074ab10c42c9e219",
+       "2254586f3bdc1d80"
+      ],
+      [
+       "47436350dec1f7af",
+       "035beafa6999f639"
+      ],
+      [
+       "e694c7e805b01327",
+       "97a0f6de95d195ce"
       ],
       [
        "db49af6a2e9c49d1",
@@ -11920,11 +12158,27 @@
        0
       ],
       [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
        1,
        0
       ]
      ],
      "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
       [
        "choose 1",
        "choose 1"
@@ -11958,11 +12212,19 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 1,
+     "pages": 2,
      "cards": [
       [
        "8261ae9b4e6b30f2",
@@ -11973,8 +12235,16 @@
        "a1bde877e45c987b"
       ],
       [
-       "26388237b0ee2b43",
-       "21eccb19fdb81d42"
+       "e19db1a6b858044b",
+       "8400677976a3389d"
+      ],
+      [
+       "07c111b86a098109",
+       "cb3f764645e45377"
+      ],
+      [
+       "e67757d20a898f5f",
+       "43104546e9e0e2d4"
       ],
       [
        "fd80a1be3b6c72f6",
@@ -11993,6 +12263,14 @@
       [
        1,
        0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
       ],
       [
        1,
@@ -12015,9 +12293,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -12053,33 +12347,54 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Vi bygger torn och broar",
-     "type": "K-749",
+     "title": "Eldetektiverna: vad behöver el?",
+     "type": "K-975",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
+     "title": "Vi bygger torn och broar",
+     "type": "K-749",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
      "title": "Vi är rädda om naturen",
      "type": "K-746",
      "tasks": 2
     },
     {
-     "part": 4,
-     "lesson": 4,
+     "part": 5,
+     "lesson": 6,
      "title": "Frön gror på våren",
      "type": "K-376",
      "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Småkryp på skolgården",
+     "type": "K-973",
+     "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    4,
+    7
+   ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "be83bcf34aba63e8",
        "2dbd9452af814b03"
+      ],
+      [
+       "e91888dba97ddec7",
+       "17ed0b8c40b353de"
       ],
       [
        "cd6aa6090f71a946",
@@ -12092,6 +12407,10 @@
       [
        "32c9866542eabd16",
        "e45aa3558403fd99"
+      ],
+      [
+       "e9c7a077771bbb38",
+       "fa02d2a489302db8"
       ]
      ],
      "pos": [
@@ -12100,6 +12419,10 @@
        0
       ],
       [
+       2,
+       1
+      ],
+      [
        0,
        1
       ],
@@ -12109,6 +12432,10 @@
       ],
       [
        0,
+       1
+      ],
+      [
+       2,
        1
       ]
      ],
@@ -12128,9 +12455,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -12150,11 +12493,15 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "465070a2942dbf1d",
        "ca5d0bcb589619ff"
+      ],
+      [
+       "f881d31837b59373",
+       "c83a2acb5b932f53"
       ],
       [
        "545ef96c9d7db991",
@@ -12167,12 +12514,20 @@
       [
        "94da755063643d06",
        "bb7bc73a9fda71f4"
+      ],
+      [
+       "1b0bc6c95fd81582",
+       "2d74af8fa1c85aaa"
       ]
      ],
      "pos": [
       [
        2,
        1
+      ],
+      [
+       0,
+       0
       ],
       [
        0,
@@ -12185,6 +12540,10 @@
       [
        0,
        1
+      ],
+      [
+       0,
+       0
       ]
      ],
      "kinds": [
@@ -12203,9 +12562,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -12226,7 +12601,7 @@
     }
    },
    "writing": {
-    "part": 5,
+    "part": 7,
     "type": "K-749",
     "level": 2,
     "taskA": "torn",
@@ -15208,7 +15583,7 @@
      "pages": 2,
      "cards": [
       [
-       "bb70e7f3fcc193f8",
+       "413ce411706a3d92",
        "9c5652d509842fb9"
       ],
       [
@@ -15316,7 +15691,7 @@
      "cards": [
       [
        "23b6ddc807abdcc5",
-       "47fd68531021a564"
+       "8d26cad9056b9cd5"
       ],
       [
        "cc7c06353170a70c",
@@ -15435,45 +15810,89 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Känslor och kompisar",
-     "type": "K-331",
+     "title": "Vill du vara med? Att få en ny kompis",
+     "type": "K-807",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Bra kompisar: turas om och dela",
-     "type": "K-713",
+     "title": "Känslor och kompisar",
+     "type": "K-331",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "När känslan blir stor",
+     "type": "K-708",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Bra kompisar: turas om och dela",
+     "type": "K-713",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Snälla ord och snälla händer",
+     "type": "K-709",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
      "title": "Regler i leken",
      "type": "K-712",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "Vi löser ett bråk steg för steg",
+     "type": "K-900",
      "tasks": 2
     }
    ],
    "notCovered": [],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "ad4218e92b858db2",
        "4669e7452aac94e4"
       ],
       [
+       "f52447e5b7a1cad6",
+       "478607cae29b5783"
+      ],
+      [
        "1ac05c7b38948f66",
        "4469382aba00729b"
+      ],
+      [
+       "d6ee6e0f8b268eac",
+       "6e9d766fdb7fb339"
       ],
       [
        "98d1447e8c7ec81c",
        "1e6ad08ffc416414"
       ],
       [
+       "5ec6f82c9bc97e71",
+       "b9b5769c2ee0c710"
+      ],
+      [
        "9aaf263150850790",
        "4da0502f0a2788b7"
+      ],
+      [
+       "205b2b76e6e5820e",
+       "18152a1fe1cd3dcf"
       ]
      ],
      "pos": [
@@ -15490,7 +15909,23 @@
        0
       ],
       [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
        2,
+       0
+      ],
+      [
+       1,
        0
       ]
      ],
@@ -15510,9 +15945,41 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -15532,23 +15999,39 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "82f5f8c372391a69",
        "9f6abed8b7a55496"
       ],
       [
+       "a83e8bfe3337a3fe",
+       "3a16e6a29c5ad30a"
+      ],
+      [
        "9bdcf04ce22d6e29",
        "b392900e37ef06ae"
+      ],
+      [
+       "7181930b80820693",
+       "27b40851c407833b"
       ],
       [
        "19363ef253dd2512",
        "772c4416eb2bdcd5"
       ],
       [
+       "1ccec20bbe91992b",
+       "f8273c04815d1b15"
+      ],
+      [
        "e5141f7656d08f99",
        "8dce0af13ce7131f"
+      ],
+      [
+       "8b5885698d000380",
+       "d2cff99a38af5d68"
       ]
      ],
      "pos": [
@@ -15558,10 +16041,26 @@
       ],
       [
        1,
+       0
+      ],
+      [
+       1,
        1
       ],
       [
+       1,
+       0
+      ],
+      [
        2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
        0
       ],
       [
@@ -15585,9 +16084,41 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -15608,7 +16139,7 @@
     }
    },
    "writing": {
-    "part": 5,
+    "part": 9,
     "type": "K-713",
     "level": 2,
     "taskA": "spaden",
@@ -15651,26 +16182,42 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Vi bestämmer tillsammans",
-     "type": "K-726",
+     "title": "Min kropp är min: fråga först",
+     "type": "K-710",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Min familj",
-     "type": "K-370",
+     "title": "Vi bestämmer tillsammans",
+     "type": "K-726",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Min familj",
+     "type": "K-370",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Alla slags familjer",
+     "type": "K-714",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
      "title": "Förr och nu: saker hemma",
      "type": "K-716",
      "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    6
+   ],
    "forms": {
     "A": {
      "pages": 2,
@@ -15680,12 +16227,20 @@
        "6c02d5829ae9ef3c"
       ],
       [
+       "00823ebb8a3b6141",
+       "56fe704ccb510c09"
+      ],
+      [
        "b2a8da8b5d4846a8",
        "bdf2d19ce27e93fa"
       ],
       [
        "41959df83ec9efcc",
        "fe78650bfca8ce69"
+      ],
+      [
+       "e7047eabc7c00202",
+       "1166f7850896ec87"
       ],
       [
        "033dd47f7323f144",
@@ -15702,8 +16257,16 @@
        1
       ],
       [
+       0,
+       1
+      ],
+      [
        2,
        0
+      ],
+      [
+       0,
+       1
       ],
       [
        2,
@@ -15726,9 +16289,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -15755,12 +16334,20 @@
        "1763b0792310c7a0"
       ],
       [
+       "b276a8885508efb2",
+       "dd34e07d3f3a7313"
+      ],
+      [
        "d9e9a28c8edb441e",
        "71265e014f4e1a20"
       ],
       [
        "71a5b96e71b935a7",
        "5e965de5ff98900b"
+      ],
+      [
+       "917c67bd8bea31a4",
+       "5cbcb64ec81ee225"
       ],
       [
        "4a448bd8c4881c27",
@@ -15774,10 +16361,18 @@
       ],
       [
        0,
+       1
+      ],
+      [
+       0,
        2
       ],
       [
        1,
+       1
+      ],
+      [
+       0,
        1
       ],
       [
@@ -15801,9 +16396,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -15839,26 +16450,43 @@
     {
      "part": 2,
      "lesson": 2,
-     "title": "Vi tar oss fram: buss, båt och flyg",
-     "type": "K-210",
+     "title": "Vi leker affär: bageriet",
+     "type": "K-888",
      "tasks": 2
     },
     {
      "part": 3,
      "lesson": 3,
-     "title": "Vår skola sedd ovanifrån",
-     "type": "K-377",
+     "title": "Vi tar oss fram: buss, båt och flyg",
+     "type": "K-210",
      "tasks": 2
     },
     {
      "part": 4,
      "lesson": 4,
+     "title": "Stad eller landsbygd?",
+     "type": "K-777",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Vår skola sedd ovanifrån",
+     "type": "K-377",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
      "title": "Behöver jag det eller vill jag ha det?",
      "type": "K-212",
      "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    6,
+    7
+   ],
    "forms": {
     "A": {
      "pages": 2,
@@ -15868,8 +16496,16 @@
        "7f8d546560de7000"
       ],
       [
+       "7abb756d040f3631",
+       "9f5ca9a9aa7722a9"
+      ],
+      [
        "c6fc136a3e4e3a88",
        "8dc5007f5f1ef42e"
+      ],
+      [
+       "a5257b5d605ee3ef",
+       "5d8ddeb0b79b161d"
       ],
       [
        "341e2454d72b0c99",
@@ -15877,13 +16513,17 @@
       ],
       [
        "7fb04dcfc5f77ec7",
-       "f1311a9173a4f08d"
+       "3622767ba3bf23a4"
       ]
      ],
      "pos": [
       [
        2,
        1
+      ],
+      [
+       1,
+       0
       ],
       [
        0,
@@ -15896,9 +16536,21 @@
       [
        1,
        0
+      ],
+      [
+       1,
+       0
       ]
      ],
      "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
       [
        "choose 1",
        "choose 1"
@@ -15932,6 +16584,14 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
@@ -15943,8 +16603,16 @@
        "379212af7ed27d64"
       ],
       [
+       "ab3fc829d3e706a0",
+       "866a84c3eaa3a42f"
+      ],
+      [
        "7832becc1c7b7906",
        "987e8471be02c47a"
+      ],
+      [
+       "a4059b41e0aea5a9",
+       "17151b4f410667e7"
       ],
       [
        "e6b819aeedde2248",
@@ -15961,7 +16629,15 @@
        0
       ],
       [
+       1,
+       0
+      ],
+      [
        2,
+       0
+      ],
+      [
+       1,
        0
       ],
       [
@@ -15989,9 +16665,25 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -19352,6 +20044,4678 @@
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-sv-lyssnalekar",
+   "slug": "lyssnalekar-ramsor-och-rim-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vad är det som låter?",
+     "type": "K-903",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Lyssna och gör: tre saker i rad",
+     "type": "K-934",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Ramsor: klappa takten och hitta rimmet",
+     "type": "K-910",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "e0bddf055bb55820",
+       "f97bbca3fe973bcc"
+      ],
+      [
+       "7894db6d0f4dc22f",
+       "919e6a537762cf86"
+      ],
+      [
+       "4a8c5ad2233e204b",
+       "039d4961bd924f23"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "0454e83106f33a49",
+       "7ae9802a340f0280"
+      ],
+      [
+       "b6efa0fb60b9759e",
+       "275324808fc40d82"
+      ],
+      [
+       "752990b3f88bc77a",
+       "3df081cb46976619"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-sv-pennan-pa-vag",
+   "slug": "pennan-pa-vag-streck-rundor-och-oglor-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Var börjar jag? Från punkten längs pilen",
+     "type": "K-387",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Raka streck: ner, åt sidan och snett",
+     "type": "K-385",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Sicksack och vågor i bilder",
+     "type": "K-423",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Runt, runt: cirklar och andra former",
+     "type": "K-421",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Öglor, åttor och spiraler",
+     "type": "K-246",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Gör bilden hel",
+     "type": "K-428",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d7271e7dbbb8b9d0",
+       "ee8e3600069d3daa"
+      ],
+      [
+       "2e5e7e95ba8dc968",
+       "3aca8f54a1abbc10"
+      ],
+      [
+       "fbc2ef9ebf5b5169",
+       "bfdaf8f897defcce"
+      ],
+      [
+       "09d929d9ef0f5060",
+       "eab7213effaa5ac2"
+      ],
+      [
+       "83f9950517724463",
+       "99a46a24d4d3685b"
+      ],
+      [
+       "4b7e3291023a8a8f",
+       "3b8c47e9aa882cb1"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9871c1ea625cf6c2",
+       "c032c0af64203c97"
+      ],
+      [
+       "4349f616d75474cf",
+       "63f657d7979f4b37"
+      ],
+      [
+       "a861b6fe76378ce7",
+       "f4930900dd08fb65"
+      ],
+      [
+       "5397b95ce03b6281",
+       "ce1c173242e9fb18"
+      ],
+      [
+       "8c0e5a89659c83d7",
+       "33a7d349dad36b0a"
+      ],
+      [
+       "e7aae2938fbfec24",
+       "a0e2462f8a1a2e5a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-sv-sagor-dockteater",
+   "slug": "sagor-gator-och-dockteater-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vad händer sedan? Gissa och leta ledtrådar",
+     "type": "K-940",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Återberätta sagan: början, mitten och slutet",
+     "type": "K-941",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Två sagor: vad är lika och vad är olika?",
+     "type": "K-943",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Gåtor: vem är jag?",
+     "type": "K-928",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Dockteater: vem säger vad?",
+     "type": "K-944",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4e2a8e35151a5a7c",
+       "1186852fb9ee8f92"
+      ],
+      [
+       "19da733268adee17",
+       "19e28faa01e8b54d"
+      ],
+      [
+       "343c5b436b951d10",
+       "9898f2f753003544"
+      ],
+      [
+       "37115450739ba048",
+       "78967b231287d9f6"
+      ],
+      [
+       "0441bd69141bc0f9",
+       "fb9a3cd058324eb8"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "859b700271ec57b5",
+       "01eb937ef7fa8a85"
+      ],
+      [
+       "0510bd6d51b23015",
+       "008aabc86a8f3fea"
+      ],
+      [
+       "8df38cf0a673de84",
+       "8b59c9c85f2fb210"
+      ],
+      [
+       "a3a89b55163a6919",
+       "fe4dcd6724431ed4"
+      ],
+      [
+       "e1f8f21f0e69a332",
+       "e31696481c9803fa"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-sv-langa-ord",
+   "slug": "langa-ord-sammansatta-ord-och-ljuden-i-orden-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Långa ord och korta ord",
+     "type": "K-904",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Två ord blir ett nytt ord",
+     "type": "K-915",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Ordlekar: vad blir kvar?",
+     "type": "K-912",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Först, i mitten eller sist?",
+     "type": "K-326",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "En kloss för varje ljud",
+     "type": "K-916",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "14010983a4a423a3",
+       "c98800d003985e7e"
+      ],
+      [
+       "60f63f253f915408",
+       "e9d191cce2d2b0bb"
+      ],
+      [
+       "07c9b9d113ff7fe4",
+       "e621b142c8cd8b0a"
+      ],
+      [
+       "e0f2cd5621c5aa80",
+       "a870cb59a92ebec4"
+      ],
+      [
+       "c197ab2465f83b98",
+       "633d5b20ce9c4597"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "285f0d315380775b",
+       "a625c74e2922abc3"
+      ],
+      [
+       "32e2126d66011391",
+       "c96982901d13d132"
+      ],
+      [
+       "d4a728bea8cd0bb1",
+       "e16d5f45055f394f"
+      ],
+      [
+       "934992c5f41269d3",
+       "366256d2583de16a"
+      ],
+      [
+       "91a5dd0b249e783f",
+       "e24751bb2197cf84"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-sv-skrift-symboler",
+   "slug": "skrift-och-symboler-omkring-oss-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Skyltar och symboler omkring oss",
+     "type": "K-905",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hemligt meddelande: bilder blir bokstäver",
+     "type": "G1-539",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Jag skriver på mitt sätt: ett kort och en lista",
+     "type": "K-879",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "7acee2356a5606f7",
+       "b6f3cc664d6dc14c"
+      ],
+      [
+       "1ee81bb36bc4b9c0",
+       "93d9d9748f25cd69"
+      ],
+      [
+       "b70a91d0aa0e4860",
+       "996f3c7cabd9d494"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "29396a28cd3a50b6",
+       "87c7b689296a07f7"
+      ],
+      [
+       "510e32d3e45eb35f",
+       "43c1744b18b5226a"
+      ],
+      [
+       "a6105b40b59dea3e",
+       "bfea176989a67021"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-sv-samtal-om-viktigt",
+   "slug": "samtal-om-det-som-ar-viktigt-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vad är rättvist? Vi tänker och pratar",
+     "type": "K-721",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Ord som värmer och ord som sårar",
+     "type": "K-081",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Fråga vidare: vilken fråga passar?",
+     "type": "K-929",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Vem kan hjälpa mig? Säg vad du behöver",
+     "type": "K-932",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "789c58c37a2ef45e",
+       "1f78ddda315576ad"
+      ],
+      [
+       "4b3e5fb6125a9169",
+       "202faf662050f867"
+      ],
+      [
+       "66cfe498b78d4a74",
+       "ec24d2552ebb1799"
+      ],
+      [
+       "ac73e76d0b47441e",
+       "03b3e97027c932bd"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0c70ad627eb8b834",
+       "f6c0303cbaea1deb"
+      ],
+      [
+       "82ecc9c05d4e7360",
+       "b83b537d7b3fab2b"
+      ],
+      [
+       "d63c430c6d236a37",
+       "d66c13b73f150466"
+      ],
+      [
+       "f419ed9bd7ffca46",
+       "3c3fcdd92be29345"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-sv-fakta-medier",
+   "slug": "faktabocker-instruktioner-och-medier-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vad får vi veta av faktaboken?",
+     "type": "K-945",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Steg för steg: en instruktion med bilder",
+     "type": "K-947",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Bok, film eller ljudbok?",
+     "type": "K-948",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Vad vill affischen att vi ska göra?",
+     "type": "K-949",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d152628dd5c10abd",
+       "21eb84f66f8b7335"
+      ],
+      [
+       "3a7ba1c8e7cc9bc0",
+       "fa520576a98d5bb9"
+      ],
+      [
+       "07b9c1adee8229bc",
+       "8b3400e755ebc865"
+      ],
+      [
+       "370118cd1527bdd0",
+       "307ad41f993499d6"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e7daa993ce8b7528",
+       "ae2593a8a81e82c2"
+      ],
+      [
+       "47bf8c4fc6cc2712",
+       "bafbd7e0f61dc8ad"
+      ],
+      [
+       "7597fbf407bc5b91",
+       "2740f8e9c6e175a9"
+      ],
+      [
+       "d1121d279e170f70",
+       "f565700fcbe7f6c6"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-sv-bokstavslekar",
+   "slug": "bokstavslekar-hela-alfabetet-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Veckans bokstav",
+     "type": "K-317",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Bokstavsjakt i orden",
+     "type": "K-327",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Å, Ä och Ö: alfabetets tre sista",
+     "type": "K-257",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Vilken bokstav börjar ordet på?",
+     "type": "K-328",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Hör du ljudet inne i ordet?",
+     "type": "K-325",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Mina första ord med stora bokstäver",
+     "type": "K-310",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "a945b2d781999603",
+       "7b61a0e966c3993f"
+      ],
+      [
+       "14c9467648d738e9"
+      ],
+      [
+       "c61af053631fce06",
+       "8eac1c74cf6750c1"
+      ],
+      [
+       "0955d422e03e8249",
+       "8303c7661ec0f658"
+      ],
+      [
+       "4e26c7cee6bb3989",
+       "b0458f35690d864f"
+      ],
+      [
+       "68c099cc9e8af1fa",
+       "4a95382996f5bb63"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "w w w w w w w w w? w w w"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       3
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "0de400585dac7f43",
+       "cbdf942bf488ad04"
+      ],
+      [
+       "b15d2f033cc17657"
+      ],
+      [
+       "91428183081b7b17",
+       "7e57df5ac2ac1a80"
+      ],
+      [
+       "1961e8d6e9c63649",
+       "7bbf33e744afca83"
+      ],
+      [
+       "0d1ff9b73d3216da",
+       "d07f290bc321673a"
+      ],
+      [
+       "aa6f6b5f5d2ee690",
+       "98342339f4b8e11b"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "w w w w w w w w w? w w w"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       3
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-sv-skapa-leka",
+   "slug": "skapa-spela-och-leka-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Vad behöver vi? Material och redskap",
+     "type": "K-082",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Smyga, skutta, kliva: visa med kroppen",
+     "type": "K-935",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Vi spelar en ljudsaga",
+     "type": "K-084",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Vår egen film: planera bild för bild",
+     "type": "K-085",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Lär ut en lek",
+     "type": "K-086",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a0a274210c05993e",
+       "040ab980d055d05c"
+      ],
+      [
+       "5f7c696101546855",
+       "276600e858cca9d2"
+      ],
+      [
+       "ed2b2a4f59e695e0",
+       "06240cd333561dde"
+      ],
+      [
+       "7fc1381451a080e8",
+       "2b2ca89551a3886c"
+      ],
+      [
+       "8d202bb8149fd21d",
+       "545f5f9c518afcb0"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1c95af01ebdd8d8e",
+       "130a8084e283e63e"
+      ],
+      [
+       "e3eff01c9fe2cb32",
+       "7a5651eec40c4989"
+      ],
+      [
+       "ae4b8a60d3b9bdad",
+       "2b7cc2782afb5e77"
+      ],
+      [
+       "3b87d588131d5f70",
+       "f4b4b6c8432600e3"
+      ],
+      [
+       "620e1e6f76a5d557",
+       "87955fee93637e21"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-sv-var-bok",
+   "slug": "var-bok-om-forskoleklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Jag väljer en bok i biblioteket",
+     "type": "K-951",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Min favoritbok och varför jag gillar den",
+     "type": "K-919",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Jag berättar, du skriver: vår bok",
+     "type": "K-907",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "defce27b92822759",
+       "726ce9212b452de6"
+      ],
+      [
+       "a3b6cc0dfa8c6df9",
+       "22e5fc62473e4d1e"
+      ],
+      [
+       "16ca98fde3112868",
+       "d6d3da53a8535ca0"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "49a998539edcc4df",
+       "dffdadce71c6e27a"
+      ],
+      [
+       "e13526aeb252bbc5",
+       "c67865bb09319f11"
+      ],
+      [
+       "be7862b67200bcce",
+       "a0c793f850cd2424"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-ma-fler-farre-lika",
+   "slug": "fler-farre-och-lika-manga-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Para ihop: fler, färre eller lika många?",
+     "type": "K-641",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Lika många, fast det ser annorlunda ut",
+     "type": "K-445",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "En till och en färre",
+     "type": "K-443",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Vilket tal är störst?",
+     "type": "K-606",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "1b747183b56ec07e",
+       "9b0cba188750e54a"
+      ],
+      [
+       "826e0d1d0f963e83"
+      ],
+      [
+       "a71a1ba28960dd4d"
+      ],
+      [
+       "866e293d67501919",
+       "66dcfa6211600786"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1
+      ],
+      [
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "? ? w w? w w"
+      ],
+      [
+       "w w → ?"
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "dd18997cb2c3ca6f",
+       "6c2edadabbb137d2"
+      ],
+      [
+       "497170efb8b8ad66"
+      ],
+      [
+       "c70eebc4aa5df0a4"
+      ],
+      [
+       "57dd8fa786dfe40f",
+       "55283d0f03d409a6"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1
+      ],
+      [
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "? ? w w? w w"
+      ],
+      [
+       "w w → ?"
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-ma-monster-former",
+   "slug": "fler-monster-och-former-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Mönster med bilder och figurer",
+     "type": "K-048",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Mönster som växer",
+     "type": "K-053",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Formjakt: former omkring oss",
+     "type": "K-371",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Tangram: lägg figurer av sju bitar",
+     "type": "K-353",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "9710ca51b6a76cde"
+      ],
+      [
+       "af53ad99a4400894"
+      ],
+      [
+       "2ef1b1cf7184a7ff",
+       "608c338907ee4a81"
+      ],
+      [
+       "d89feca3ac200d4c",
+       "8a71f070cae0c0f5"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "5972ad7ffb322948"
+      ],
+      [
+       "63e27a4b52180838"
+      ],
+      [
+       "fb1d08bf74946f9d",
+       "8a0c2172cce3b4b6"
+      ],
+      [
+       "f5df38cf3ace7a98",
+       "bf6497493a7b5c6f"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-ma-talen-11-20",
+   "slug": "talen-11-20-och-att-rakna-vidare-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Räkna upp till 20",
+     "type": "K-640",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Skriva talen 11 till 20",
+     "type": "K-253",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Tio och några till",
+     "type": "K-627",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Talet i två tiorutor",
+     "type": "K-448",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Räkna vidare från lådan",
+     "type": "K-444",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "666052750bd897a3",
+       "63072bbd41ff38cc"
+      ],
+      [
+       "9a50234948948e63",
+       "be6b72026d7f372f"
+      ],
+      [
+       "446e195eaf413358"
+      ],
+      [
+       "2742e9323072feef"
+      ],
+      [
+       "d2e912eae28ada85"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "w + ? = ?"
+      ],
+      [
+       "? = w + ?"
+      ],
+      [
+       "w + = ?"
+      ]
+     ],
+     "sizes": [
+      [
+       18,
+       15
+      ],
+      [
+       17,
+       14
+      ],
+      [
+       16
+      ],
+      [
+       17
+      ],
+      [
+       8
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "eec3f84ed10fc540",
+       "bffe05da3410e64b"
+      ],
+      [
+       "5955f5a2d414bc1d",
+       "6649296222489de5"
+      ],
+      [
+       "d98733734f503aeb"
+      ],
+      [
+       "a99c22743fc8f8cf"
+      ],
+      [
+       "0456ac6bccf5ad0e"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "w + ? = ?"
+      ],
+      [
+       "? = w + ?"
+      ],
+      [
+       "w + = ?"
+      ]
+     ],
+     "sizes": [
+      [
+       19,
+       14
+      ],
+      [
+       18,
+       13
+      ],
+      [
+       15
+      ],
+      [
+       18
+      ],
+      [
+       9
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-ma-dela-upp-tal",
+   "slug": "dela-upp-tal-gomlekar-och-tiokompisar-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hur många gömmer sig?",
+     "type": "K-635",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Dela upp 6, 7 och 8",
+     "type": "K-416",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Tiokompisar",
+     "type": "K-277",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Ta bort i tiorutan",
+     "type": "K-451",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f16b2df2e64c77e8"
+      ],
+      [
+       "ad9754026e918932"
+      ],
+      [
+       "c1bcf4d6bf2022af"
+      ],
+      [
+       "75326a230b1a494d",
+       "c7567a7a87cff221"
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w = + ? ? ?"
+      ],
+      [
+       "w ? w"
+      ],
+      [
+       "w ? w"
+      ],
+      [
+       "w − w = ?",
+       "w − w = ?"
+      ]
+     ],
+     "sizes": [
+      [
+       8
+      ],
+      [
+       8
+      ],
+      [
+       10
+      ],
+      [
+       8,
+       6
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5dd41a3d48205b48"
+      ],
+      [
+       "91c2c0cd8e56849f"
+      ],
+      [
+       "984e6d549befda83"
+      ],
+      [
+       "2de57e4886634962",
+       "ec5f52d6c6d1943f"
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w = + ? ? ?"
+      ],
+      [
+       "w ? w"
+      ],
+      [
+       "w ? w"
+      ],
+      [
+       "w − w = ?",
+       "w − w = ?"
+      ]
+     ],
+     "sizes": [
+      [
+       9
+      ],
+      [
+       8
+      ],
+      [
+       10
+      ],
+      [
+       8,
+       6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-ma-vardagsmatematik",
+   "slug": "vardagsmatematik-kroppar-delar-och-rorelse-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Geometriska kroppar omkring oss",
+     "type": "K-644",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hel och halv: dela i två lika delar",
+     "type": "K-087",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Rör dig och räkna: inne och ute",
+     "type": "K-088",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Visa och berätta hur du löste det",
+     "type": "K-821",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5a5ed5b42fa03310"
+      ],
+      [
+       "b4d5ce3d0440f554",
+       "0bb6a602f208db10"
+      ],
+      [
+       "7ded676d51c6918d",
+       "44d7db089d639aca"
+      ],
+      [
+       "65e2851c276b6c4e",
+       "142de93e9f2be5cf"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "504b8299d40b723f"
+      ],
+      [
+       "cb106f8c74c472ef",
+       "7bf247488571f6b5"
+      ],
+      [
+       "e980e20d6426d3d5",
+       "3825ca777380322f"
+      ],
+      [
+       "e256e7f0b062264a",
+       "9fa5237c2a1ce8ea"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-tk-titta-och-klura",
+   "slug": "titta-noga-och-klura-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Lika eller olika? Hitta paren",
+     "type": "K-039",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Finn felen: vad är annorlunda?",
+     "type": "K-397",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Skuggor och bilder som gömmer sig",
+     "type": "K-069",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Hitta vägen genom labyrinten",
+     "type": "K-405",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Rita av i rutnätet",
+     "type": "K-286",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Vad passar i luckan?",
+     "type": "K-068",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "d2ef3a4be97c8d2c",
+       "ebab88dcc805b090"
+      ],
+      [
+       "51501cb55d6afd05",
+       "0096d12b40940f08"
+      ],
+      [
+       "a94b3c20e97ac72c"
+      ],
+      [
+       "b52684b050657403",
+       "1bb2d1ff4c1d13d0"
+      ],
+      [
+       "7e5049aa507864ae",
+       "0ab39fdc69619c3e"
+      ],
+      [
+       "e5a181e719feeee2",
+       "efd2ffd95afc6a4f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       ""
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "5fc286a4bd4d10a5",
+       "915916de8b3a217d"
+      ],
+      [
+       "b8661fb96b3fa784",
+       "e3dc95c24fbc3b1b"
+      ],
+      [
+       "2b6ccab5990a31b5"
+      ],
+      [
+       "a032c58667990700",
+       "4ce9522c215acf6a"
+      ],
+      [
+       "b0c66ab7924418eb",
+       "4e94b5d9243933be"
+      ],
+      [
+       "5975cfe562c1744f",
+       "03e9c1de257e5fea"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       ""
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-no-mat-och-halsa",
+   "slug": "mat-och-halsa-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vi skördar: var växte maten?",
+     "type": "K-964",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vi dukar: tallrik, glas, kniv och gaffel",
+     "type": "K-969",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Matallergi: vi är rädda om varandra",
+     "type": "K-802",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Så tvättar vi händerna",
+     "type": "K-382",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Förkylning: hur smittar den?",
+     "type": "K-901",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Borsta tänderna morgon och kväll",
+     "type": "K-968",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "083a7ab7111d178e",
+       "c5a422759bd39419"
+      ],
+      [
+       "47436350dec1f7af",
+       "cb3f764645e45377"
+      ],
+      [
+       "89abe1b9f8af7394",
+       "4b92bf302b709d00"
+      ],
+      [
+       "627f28508664471f",
+       "06f370b1cc7d2771"
+      ],
+      [
+       "aafec3c5bf1341ff",
+       "d908ea480081eb30"
+      ],
+      [
+       "92282b5463b91fcf",
+       "0b79214299238d30"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "7d2f0a348ec53caf",
+       "b181b7dbc6069442"
+      ],
+      [
+       "5a4c42f44eb7ee00",
+       "3335c532352d83c4"
+      ],
+      [
+       "51ed3e9c1fb82226",
+       "75d2151bb2e6508a"
+      ],
+      [
+       "b50f96f560432893",
+       "29552ba4f58fd800"
+      ],
+      [
+       "7456897c144f905f",
+       "1d6b0ffb4b46cdf1"
+      ],
+      [
+       "3abc8031839b162e",
+       "99dcbe95f4211c93"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-no-rymden-och-ljuset",
+   "slug": "rymden-och-ljuset-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ljus, skymning och mörker: när ser vi bäst?",
+     "type": "K-898",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Skuggteater med ficklampa",
+     "type": "K-967",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Rymden: solen, jorden, månen och stjärnorna",
+     "type": "K-097",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Dagbok om månen: hur ser den ut i kväll?",
+     "type": "K-098",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3770c8184fc38861",
+       "6c98eebe04f0d989"
+      ],
+      [
+       "8acd685cad7f0564",
+       "44c537cbd16207b5"
+      ],
+      [
+       "6c844b2e9500de35",
+       "ccb7f05785c11611"
+      ],
+      [
+       "8a97f0a6ae7ccb36",
+       "c2620703df80f997"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "410387068e2adaa4",
+       "58a3d5905df63f16"
+      ],
+      [
+       "8f8beb3fa93fd35e",
+       "5284eea0de523edc"
+      ],
+      [
+       "e47c88296519a79a",
+       "31d11d670ed78410"
+      ],
+      [
+       "70af99fb3f83de25",
+       "257698bd9362a255"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-no-sma-forskare",
+   "slug": "sma-forskare-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Forskarens verktyg: lupp, våg, linjal och mått",
+     "type": "K-896",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Putta eller dra?",
+     "type": "K-694",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Halt eller strävt? Vi undersöker friktion",
+     "type": "K-099",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Vad fastnar på magneten?",
+     "type": "K-897",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Flyter det eller sjunker det?",
+     "type": "K-384",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Vilken båt bär mest?",
+     "type": "K-974",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e99638b88303c1dc",
+       "464b557bdd958742"
+      ],
+      [
+       "654ae57bfbcc3570",
+       "bf344d3f1109f746"
+      ],
+      [
+       "2691a8eda8013676",
+       "348f9ca0edfb54f8"
+      ],
+      [
+       "5d19383d4d065c69",
+       "965d855fbf270f41"
+      ],
+      [
+       "50d4bbb64fb15e02",
+       "9611aaeb5fe5a8b1"
+      ],
+      [
+       "a7538ef3efa673fa",
+       "cddb4aa6eba013c8"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "38f56b9d8c832e27",
+       "591a21a6b099050b"
+      ],
+      [
+       "c0b01d81d5a52463",
+       "925441e5a2bf6b0c"
+      ],
+      [
+       "b91354b6dacbc3e2",
+       "f0b4cfea6b9f66f8"
+      ],
+      [
+       "adff9f4165516dd6",
+       "6e7c1a3f95bf3a49"
+      ],
+      [
+       "69f87d02f01bff0f",
+       "76805485c8ae8cd5"
+      ],
+      [
+       "8355cf08406956f7",
+       "8bbcc32057195bab"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-no-leka-och-rora-sig-ute",
+   "slug": "leka-och-rora-sig-ute-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Vi är försiktiga med djuren",
+     "type": "K-971",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Vi sorterar skräpet",
+     "type": "K-357",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Bra för naturen: vad kan vi göra här?",
+     "type": "K-778",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "66622029f207612a",
+       "5fe09f5f8d1f0289"
+      ],
+      [
+       "a241baf9c7266168",
+       "5880e7d2e09ccb0a"
+      ],
+      [
+       "0baa66a2c67f0372",
+       "36dbf601a6609117"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "e7ee9a40271bde28",
+       "6c2981864ccab04f"
+      ],
+      [
+       "d8b23aaa2ecce5ec",
+       "6a3d2bd07561f310"
+      ],
+      [
+       "32634b504a4493dd",
+       "59f17d986c011ef0"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-so-hogtider-och-livsfragor",
+   "slug": "hogtider-och-livsfragor-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Högtider i våra familjer",
+     "type": "K-965",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Leksaker, färger och kläder är för alla",
+     "type": "K-103",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Vem behöver vad? Vi hjälper varandra",
+     "type": "K-786",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "c206a9ddb45b6ca3",
+       "6421408dc385099d"
+      ],
+      [
+       "0686d858d43534a7",
+       "ee53f0a63f1b0afc"
+      ],
+      [
+       "7d19d9ca7ef95508",
+       "485dc3d4d933b7d4"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "611b015f70d4c2dc",
+       "aabc63fdcca3add3"
+      ],
+      [
+       "5166e0280e684f2d",
+       "1b29866d9af4c82d"
+      ],
+      [
+       "0a872b94209223fa",
+       "026c886d89c12e95"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-so-trygg-ute-och-hemma",
+   "slug": "trygg-ute-och-hemma-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Trafikljuset: bilarnas och gubbens",
+     "type": "K-373",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vi övar på skolvägen",
+     "type": "K-977",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Bälte, bälteskudde och hjälm",
+     "type": "K-803",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Säg stopp, hjälp till, berätta",
+     "type": "K-808",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "Något otäckt på skärmen? Visa en vuxen",
+     "type": "K-854",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "84a3085413eb3dd1",
+       "a6a9d80e4e925ce4"
+      ],
+      [
+       "5bb8012fe5d2620d",
+       "9bdb97c1b00003a5"
+      ],
+      [
+       "81580aa7a7a4d935",
+       "a49480af8f7b473e"
+      ],
+      [
+       "ba6f9f41fe9ce13f",
+       "15e90919deb7d7e9"
+      ],
+      [
+       "3103a181c106d507",
+       "e8f89775bd552efe"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c1bf550ea6b38fed",
+       "a5b04d354571f5c5"
+      ],
+      [
+       "48dc08be0bb3750a",
+       "6b8f51f2514f4e57"
+      ],
+      [
+       "340d254ee8a9deb9",
+       "5f75d94a528723a0"
+      ],
+      [
+       "ded040a0b556922d",
+       "087cadd8071f1ae9"
+      ],
+      [
+       "3f966387e9023998",
+       "dead2295a5bc7afe"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-f-so-nara-och-langt-borta",
+   "slug": "nara-och-langt-borta-forskoleklass",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "6 februari: samernas nationaldag",
+     "type": "K-104",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Land och hav på jordgloben",
+     "type": "K-980",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Varma platser, kalla platser",
+     "type": "K-724",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Vad äter vi med? Mat i våra familjer",
+     "type": "K-779",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Vår ort när mormor var liten",
+     "type": "K-105",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "34a378629124e71b",
+       "e5c08f6cfdb577a4"
+      ],
+      [
+       "d8d6d7bb3f0f1333",
+       "b4ce6b0f4cbd5c5f"
+      ],
+      [
+       "6f97a9f4b43ff44e",
+       "6fc3144b8e5197e8"
+      ],
+      [
+       "4737fe1edc6bd433",
+       "b1a5fb782e1ed932"
+      ],
+      [
+       "3f653ed221666400",
+       "ff386b6320dee36a"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6b8582e07233a9c6",
+       "3f3e9bc0f9e24a8d"
+      ],
+      [
+       "dab7b71147eca47c",
+       "f9fab90da7308355"
+      ],
+      [
+       "57b81cf26002530e",
+       "6166f24bca9b761e"
+      ],
+      [
+       "34034ddfa93f47e7",
+       "7aa8788706c6634a"
+      ],
+      [
+       "c7c35f7285b0e241",
+       "7dcd2d6f7acc9d54"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
       [
        0,
        0

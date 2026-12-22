@@ -43,14 +43,14 @@ function bibliotek({ level, v }, rng) {
     X.readAloud('Oppgave 3', `Du låner boka den ${lent}. Du kan ha den i to uker. Hvilken dag skal den leveres?`);
     h += X.sec('Når skal boka tilbake? Lytt, og sett ring rundt dagen.', () => { const days = Array.from({ length: 21 }, (_, i) => first + i); return `<div style="display:flex;flex-direction:column;gap:3px">${X.row(D0.map((d) => `<div style="width:84px;text-align:center">${X.small(d)}</div>`).join(''), 6)}${X.multi(days.map((d) => ({ text: String(d), right: d === due })), { h: 36, minW: 84, fs: 18, gap: 6, justify: 'flex-start', read: false, calc: `dato:${lent}+14`, keyText: `${due}`, style: `width:${W}px` })}</div>`; });
   }
-  X.note('Det koster ingenting å låne, og alle barn kan få lånekort på folkebiblioteket. En voksen må skrive under. På skolebiblioteket trengs det ikke eget kort. Hvor lenge man kan låne, varierer; spør på biblioteket.');
+  X.note('Det koster ingenting å låne, og alle barn kan få lånekort på folkebiblioteket. En voksen må skrive under. På skolebiblioteket trengs det som regel ikke eget kort. Hvor lenge man kan låne, varierer; spør på biblioteket.');
   return h;
 }
 
 /* ================================================================ G1-804: five ways to show a story */
 const TG = {
   tegne: `<path d="M10 34 L13 25 L31 7 L37 13 L19 31 Z" fill="#F2B134" stroke="${ink}" stroke-width="2.2" stroke-linejoin="round"/><path d="M10 34 L13 25 L19 31 Z" fill="#F3C9A5" stroke="${ink}" stroke-width="2.2" stroke-linejoin="round"/><path d="M5 39 H30" ${f0}/>`,
-  spille: `<path d="M5 9 C12 13 20 13 26 9 C28 24 24 32 16 34 C8 32 3 24 5 9 Z" fill="#8CCB9B" stroke="${ink}" stroke-width="2.2"/><circle cx="12" cy="18" r="1.8" fill="${ink}"/><circle cx="20" cy="18" r="1.8" fill="${ink}"/><path d="M10 24 Q16 30 22 24" ${f0}/><path d="M29 14 C33 14 36 13 39 12 C41 26 38 35 29 38 C26 37 24 36 22 34" ${f0}/>`,
+  'spille teater': `<path d="M5 9 C12 13 20 13 26 9 C28 24 24 32 16 34 C8 32 3 24 5 9 Z" fill="#8CCB9B" stroke="${ink}" stroke-width="2.2"/><circle cx="12" cy="18" r="1.8" fill="${ink}"/><circle cx="20" cy="18" r="1.8" fill="${ink}"/><path d="M10 24 Q16 30 22 24" ${f0}/><path d="M29 14 C33 14 36 13 39 12 C41 26 38 35 29 38 C26 37 24 36 22 34" ${f0}/>`,
   synge: `<path d="M15 32 V9 L34 5 V28" ${f0}/><ellipse cx="11" cy="32" rx="5.5" ry="4.4" fill="${T.coral}" stroke="${ink}" stroke-width="2.2"/><ellipse cx="30" cy="28" rx="5.5" ry="4.4" fill="${T.coral}" stroke="${ink}" stroke-width="2.2"/>`,
   bygge: `<rect x="4" y="24" width="15" height="12" fill="#2E86AB" stroke="${ink}" stroke-width="2.2"/><rect x="21" y="24" width="15" height="12" fill="#F2B134" stroke="${ink}" stroke-width="2.2"/><path d="M12 24 L20 8 L28 24 Z" fill="#E4572E" stroke="${ink}" stroke-width="2.2" stroke-linejoin="round"/>`,
   danse: `<circle cx="22" cy="7" r="5" fill="#F3C9A5" stroke="${ink}" stroke-width="2.2"/><path d="M21 12 L18 24 M18 24 L8 36 M18 24 L29 28 L31 38 M20 15 L8 10 M20 15 L33 18 L38 10" ${f0}/>`,
@@ -63,7 +63,7 @@ function visboka({ level, v }, rng) {
   if (level === 1) {
     h += X.sec('Tenk på noe som skjer i fortellingen. Tegn det.', () => X.draw('', 260), { grow: true });
     h += X.sec('Vis det for de andre. Hvem gjettet riktig? Fargelegg.', () => X.cream([0, 1, 2, 3, 4].map(() => D.face(0, 42)).join(''), W, 60, 'justify-content:center;gap:24px;'));
-    X.readAloud(`Tips: ${N.VIS[(v - 1) % 5][0]}`, { tegne: 'Tegn bare ett øyeblikk, ikke hele boka.', spille: 'Vis det uten ord først. Bruk ansiktet og hendene.', synge: 'Ta en melodi alle kan, og lag to nye linjer.', bygge: 'Bygg stedet der det skjer, med klosser eller kongler.', danse: 'Hvordan går bjørnen? Hvordan går musa?' }[N.VIS[(v - 1) % 5][0]]);
+    X.readAloud(`Tips: ${N.VIS[(v - 1) % 5][0]}`, { tegne: 'Tegn bare ett øyeblikk, ikke hele boka.', 'spille teater': 'Vis det uten ord først. Bruk ansiktet og hendene.', synge: 'Ta en melodi alle kan, og lag to nye linjer.', bygge: 'Bygg stedet der det skjer, med klosser eller kongler.', danse: 'Hvordan går bjørnen? Hvordan går musa?' }[N.VIS[(v - 1) % 5][0]]);
   } else if (level === 2) {
     h += X.sec('Hvilken del vil du vise? Fargelegg ringen.', () => X.row(['begynnelsen', 'midten', 'slutten'].map((s) => X.cream(X.row(ring(30) + X.small(s), 12), third, 54, 'justify-content:center;')).join(''), 8));
     h += X.sec('Lag planen: Hva skjer? Hva trenger dere? Hvem er med?', () => X.row(boks('det som skjer', W - 230, 248) + X.col(boks('vi trenger', 220, 119) + boks('disse er med', 220, 119), 10), 10));
@@ -73,7 +73,7 @@ function visboka({ level, v }, rng) {
     h += X.sec('Hva trenger dere? Skriv en liste.', () => X.grid([0, 1, 2, 3].map(() => X.row(ring(22) + X.lines(1, { w: H2 - 34, h: 50 }), 10)), 2, 6));
     h += X.sec('Hva viser dere? Skriv ferdig setningen.', () => start('Dette er da', { h: 58 }) + X.lines(1, { h: 58 }), { gap: 4 }); const q = X.nth(['Hvem begynner?', 'Når er det stille?', 'Hvem sier noe?', 'Hvor skal dere stå?', 'Hvordan slutter det?'], v); X.readAloud('Spørsmål til gruppa', q);
   }
-  X.note('Bruk en fortelling klassen har hørt. Eksempel med Reveenka: Enka åpner døra (tegne), det banker på (spille), reven synger for enka (synge), hiet med to dører (bygge), bryllupet (danse). Det finnes ingen fasit. De som ser på, gjetter hvilken del det er, og sier hva som hjalp dem.');
+  X.note('Bruk en fortelling klassen har hørt. Eksempel med Reveenka: Enka åpner døra (tegne), det banker på (spille teater), reven synger for enka (synge), hiet med to dører (bygge), bryllupet (danse). Det finnes ingen fasit. De som ser på, gjetter hvilken del det er, og sier hva som hjalp dem.');
   return h;
 }
 
@@ -83,7 +83,7 @@ function nynorsk({ level, v }, rng) {
   X.readAloud(`${S.t} (nynorsk)`, S.l.join('\n'));
   if (level === 1) {
     const sets = Array.from({ length: 4 }, (_, i) => { const a = X.rot(S.med, i + tur * 2 + v).slice(0, 2), b = X.rot(S.ikke, i * 2 + tur + v)[0]; return X.unpat(rng, [a[0], a[1], b], (w) => w === b); }), used = X.positions(rng, 4, 3);
-    h += X.sec('Høyr på forteljinga. Kva er med? Set ring rundt to bilete i kvar rute.', () => X.grid(sets.map((l, i) => { const b = l.find((w) => S.ikke.includes(w)), r = l.filter((w) => w !== b); r.splice(used[i], 0, b); return X.card(X.row(X.num(i) + X.multi(r.map((w) => ({ html: pc(w, 74), text: w, right: S.med.includes(w) })), { h: 86, minW: 88, pad: 2, gap: 8, wrap: false, calc: 'med:' + S.t }), 10), H2, 104, 'padding:0 12px;'); }), 2, 8));
+    h += X.sec('Høyr på forteljinga. Kva er med i forteljinga? Set ring rundt to bilete i kvar rute.', () => X.grid(sets.map((l, i) => { const b = l.find((w) => S.ikke.includes(w)), r = l.filter((w) => w !== b); r.splice(used[i], 0, b); return X.card(X.row(X.num(i) + X.multi(r.map((w) => ({ html: pc(w, 74), text: w, right: S.med.includes(w) })), { h: 86, minW: 88, pad: 2, gap: 8, wrap: false, calc: 'med:' + S.t }), 10), H2, 104, 'padding:0 12px;'); }), 2, 8));
     h += X.sec('Teikn det som skjer til slutt.', () => X.draw('', 230), { grow: true });
   } else {
     h += X.sec('Høyr på forteljinga. Kva kjem først? Skriv 1, 2, 3 og 4.', () => D.ordne(rng, S.rekke, { sz: level === 2 ? 118 : 96, calc: 'nn' }));
@@ -98,7 +98,7 @@ function nynorsk({ level, v }, rng) {
       h += X.sec('Teikn det som skjer til slutt.', () => X.draw('', 110), { grow: true });
     }
   }
-  X.note('Nynorsk og bokmål er de to skriftspråkene i norsk. Fortellingen skal høres, ikke leses av elevene. Les den to ganger, og spør etterpå: Hvilke ord var nye? Hvilke ligner på slik noen snakker? Oppgavene på arket er på nynorsk; les dem høyt. Er nynorsk hovedmålet på skolen, bytt om på hva som er nytt.');
+  X.note('Norsk har to skriftspråk: bokmål og nynorsk. Fortellingen skal høres, ikke leses av elevene. Les den to ganger, og spør etterpå: Hvilke ord var nye? Hvilke ligner på slik noen snakker? Oppgavene på arket er på nynorsk; les dem høyt. Er nynorsk hovedmålet på skolen, bytt om på hva som er nytt.');
   return h;
 }
 
@@ -113,8 +113,9 @@ function dobbel({ level, v }, rng) {
     h += X.sec('Les ordene en gang til.', () => X.cream(mix(rng, it).slice(0, 6).map((w) => X.t(w, 24)).join(''), W, 48, 'justify-content:space-around;'));
     h += X.sec('Spor ordet, og skriv det selv.', () => it.slice(0, 2).map((w) => X.letterLane(w, { h: 58, plain: true })).join(''), { gap: 4 });
   } else if (level === 2) {
-    const it = pool.slice(0, 6), pos = X.positions(rng, 6, 2); X.names(it);
-    h += X.sec('Hvordan skriver vi ordet? Sett ring rundt, og skriv det.', () => X.grid(it.map((w, i) => { const b = N.DOBBEL.find((x) => x[0] === w)[1]; return X.card(X.col(X.row(pc(w, 70) + wpick(rng, w, [b], pos[i], { fs: 23, h: 42, minW: 84, pad: 8, gap: 10, read: false, calc: 'dobbel:' + w }), 14) + X.lines(1, { w: H2 - 26, h: 54, write: w }), 5), H2, 150, 'justify-content:center;padding:0 12px;'); }), 2, 8));
+    const two = pool.slice(0, 4), lang = X.rot(N.LANG2, (v - 1) * 2).filter(([w]) => !(w === 'hus' && two.includes('buss')) && !(w === 'bil' && two.includes('bille'))).slice(0, 2), L2 = lang.map((x) => x[0]), it = X.unpat(rng, two.concat(L2), (w) => L2.includes(w)), pos = X.positions(rng, 6, 2); X.names(it);
+    X.note(`I oppgave 1 har ${L2.join(' og ')} lang vokal og bare én konsonant etter den. De fire andre har kort vokal og to like konsonanter. Si ordet før dere velger.`);
+    h += X.sec('Hvordan skriver vi ordet? Sett ring rundt, og skriv det.', () => X.grid(it.map((w, i) => { const b = N.DOBBEL.concat(N.LANG2).find((x) => x[0] === w)[1]; return X.card(X.col(X.row(pc(w, 70) + wpick(rng, w, [b], pos[i], { fs: 23, h: 42, minW: 84, pad: 8, gap: 10, read: false, calc: 'dobbel:' + w }), 14) + X.lines(1, { w: H2 - 26, h: 54, write: w }), 5), H2, 150, 'justify-content:center;padding:0 12px;'); }), 2, 8));
     const S = [['Katten har en hatt.', 2], ['Ballen er i en bøtte.', 2], ['En bille sitter på en sopp.', 3], ['Emma har to sokker og to votter.', 3], ['Bussen stopper her nå.', 2]], [s] = X.nth(S, v);
     h += X.sec('Les setningen. Sett ring rundt ordene som har to like bokstaver.', () => X.card(X.multi(s.replace('.', '').split(' ').map((w) => ({ text: w, right: /([bdfgklmnprst])\1/.test(w) })), { h: 42, minW: 38, fs: 22, pad: 9, gap: 9, justify: 'center', calc: 'tvillinger' }), W, 58, 'justify-content:center;'));
   } else {
@@ -127,10 +128,10 @@ function dobbel({ level, v }, rng) {
 }
 
 const PAGES = {
-  bibliotek: { fn: bibliotek, mode: 'bibliotek', short: 'låne, lese og levere tilbake', stage: 9, aim: 'Eleven vet hva vi gjør på biblioteket: velger, låner, leser og leverer tilbake.', hint: 'Bruk arket samme dag som dere er på biblioteket, og la eleven ha boka foran seg.' },
-  visboka: { fn: visboka, mode: 'visboka', short: 'vis fortellingen på din måte', stage: 9, aim: 'Eleven velger en måte å vise en del av en fortelling på: tegne, spille, synge, bygge eller danse.', hint: 'Prøv alle fem måtene med samme fortelling først, ett minutt på hver.' },
-  nynorsk: { fn: nynorsk, mode: 'nynorsk', short: 'høyr på nynorsk', stage: 9, aim: 'Eleven lytter til en fortelling på nynorsk, viser hva den har forstått, og møter noen nynorske ord.', hint: 'Si ett av ordene, for eksempel ikkje, og la elevene si hva det betyr etter at de har hørt det i fortellingen.' },
-  dobbel: { fn: dobbel, mode: 'dobbel', short: 'to like bokstaver', stage: 11, aim: 'Eleven leser ord med kort vokal og to like konsonanter og legger merke til de to like bokstavene.', hint: 'Hold en finger på vokalen, og si ordet: Er den kort eller lang?' },
+  bibliotek: { hj: 3, fn: bibliotek, mode: 'bibliotek', short: 'låne, lese og levere tilbake', stage: 9, aim: 'Eleven vet hva vi gjør på biblioteket: velger, låner, leser og leverer tilbake.', hint: 'Bruk arket samme dag som dere er på biblioteket, og la eleven ha boka foran seg.' },
+  visboka: { hj: 3, fn: visboka, mode: 'visboka', short: 'vis fortellingen på din måte', stage: 9, aim: 'Eleven velger en måte å vise en del av en fortelling på: tegne, spille teater, synge, bygge eller danse.', hint: 'Prøv alle fem måtene med samme fortelling først, ett minutt på hver.' },
+  nynorsk: { hj: 3, fn: nynorsk, mode: 'nynorsk', short: 'en fortelling på nynorsk', stage: 9, aim: 'Eleven lytter til en fortelling på nynorsk, viser hva den har forstått, og møter noen nynorske ord.', hint: 'Si ett av ordene, for eksempel ikkje, og la elevene si hva det betyr etter at de har hørt det i fortellingen.' },
+  dobbel: { hj: 3, fn: dobbel, mode: 'dobbel', short: 'to like bokstaver', stage: 11, aim: 'Eleven leser ord med kort vokal og to like konsonanter og legger merke til de to like bokstavene.', hint: 'Hold en finger på vokalen, og si ordet: Er den kort eller lang?' },
 };
 function makeType(def) {
   const M = PAGES[def.mode];

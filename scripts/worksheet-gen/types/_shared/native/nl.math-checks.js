@@ -93,10 +93,29 @@ const richting = [47, 62, 85, 31, 78, 54, 26, 93, 35, 71, 58, 14].map((n) => ({ 
 const naar = [[50, 47, 43, 56], [30, 34, 24, 36], [80, 75, 74, 86], [60, 62, 66, 54], [40, 35, 46, 31], [70, 68, 76, 64], [20, 23, 27, 14], [90, 88, 95, 83]].map(([t, ...o]) => { if (rond(o[0], 10) !== t || o.slice(1).some((x) => rond(x, 10) === t)) throw new Error('nl.math-checks: afronden op ' + t); return { q: 'Welk getal rond je af op ' + t + '?', opts: o.map(getal) }; });
 const rondItems = [[463, 100], [728, 10], [349, 100], [281, 10], [576, 100], [634, 10], [817, 100], [183, 10], [452, 100], [367, 10]].map(([n, op]) => { const k = rond(n, op), other = k > n ? k - op : k + op, anders = rond(n, op === 10 ? 100 : 10); return { q: 'Rond ' + n + ' af op het ' + (op === 10 ? 'tiental' : 'honderdtal') + '.', opts: [k, other, anders].map(getal) }; });
 
+/* ------------------------------------------------ groep 3: een lint gemeten met stokjes: goed, met een gat of over elkaar */
+const MEET = ['Goed gemeten', 'Er zit een gat', 'Ze liggen over elkaar'];
+const meetFig = (n, w, soort, at, kleur) => {
+  const gat = Math.round(w * 0.45), len = n * w + (soort === 1 ? gat : soort === 2 ? -gat : 0), rek = (i) => 6 + i * w + (i > at ? (soort === 1 ? gat : soort === 2 ? -gat : 0) : 0);
+  return svg('meten ' + [n, w, soort, at, kleur].join('-'), 250, 74, `<rect x="6" y="6" width="${len}" height="20" fill="${kleur}" stroke="#3A3530" stroke-width="1.5"/>` + Array.from({ length: n }, (_, i) => `<rect x="${rek(i) + 1}" y="${soort === 2 && i > at ? 46 : 36}" width="${w - 2}" height="14" rx="7" fill="${i % 2 ? '#F6C9A8' : '#A6CFC6'}" fill-opacity=".85" stroke="#3A3530" stroke-width="1.8"/>`).join(''));
+};
+const meetItems = [[5, 44, 0, 0, '#F2D98B'], [4, 50, 0, 0, '#C9B6E4'], [6, 38, 0, 0, '#F4B9C0'], [5, 42, 1, 1, '#C9B6E4'], [4, 48, 1, 2, '#F2D98B'], [5, 40, 1, 3, '#B9D7F0'], [5, 46, 2, 2, '#F4B9C0'], [4, 52, 2, 1, '#B9D7F0'], [6, 40, 2, 3, '#F2D98B']]
+  .map(([n, w, soort, at, k]) => ({ q: 'Een lint is gemeten met stokjes. Kijk goed. Wat klopt?', fig: meetFig(n, w, soort, at, k), right: MEET[soort], wrong: MEET.filter((x) => x !== MEET[soort]), order: MEET }));
+
+/* ------------------------------------------------ groep 5: een keersom in een verhaal; een tijd erbij of eraf (de uren als ‘uur’) */
+const keerItems = [[4, 6, 'In een doos zitten 6 eieren. Meester Tom koopt 4 dozen.', 'Hoeveel eieren koopt hij?', 'eieren'], [3, 8, 'Op een rij staan 8 stoelen. Er zijn 3 rijen.', 'Hoeveel stoelen zijn er samen?', 'stoelen'], [5, 7, 'Een week heeft 7 dagen. De vakantie duurt 5 weken.', 'Hoeveel dagen is dat?', 'dagen'], [6, 4, 'Een auto heeft 4 wielen. Op het plein staan 6 auto’s.', 'Hoeveel wielen zijn dat samen?', 'wielen'],
+  [7, 3, 'In een bos zitten 3 tulpen. Lotte maakt 7 bossen.', 'Hoeveel tulpen heeft ze nodig?', 'tulpen'], [4, 9, 'In een zak zitten 9 knikkers. Omar heeft 4 zakken.', 'Hoeveel knikkers heeft hij?', 'knikkers'], [5, 8, 'Aan een tafel zitten 8 kinderen. Er zijn 5 tafels.', 'Hoeveel kinderen zitten er samen?', 'kinderen'], [6, 7, 'Op een plank staan 7 boeken. De kast heeft 6 planken.', 'Hoeveel boeken staan er in de kast?', 'boeken'],
+  [3, 9, 'In een la liggen 9 lepels. Er zijn 3 lades.', 'Hoeveel lepels zijn dat samen?', 'lepels'], [8, 4, 'In een pak zitten 4 pakjes sap. Juf koopt 8 pakken.', 'Hoeveel pakjes sap koopt ze?', 'pakjes']].map(([a, b, v, q, w]) => ({ s: v, q, right: a * b + ' ' + w, wrong: [a + b + ' ' + w, a * b - b + ' ' + w] }));
+const klok = (t) => Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'), duur = (d) => [d >= 60 ? Math.floor(d / 60) + ' uur' : '', d % 60 ? d % 60 + ' minuten' : ''].filter(Boolean).join(' en ');
+const tijdItems = [[3, 15, 90, 1], [8, 30, 105, 1], [9, 15, 150, 1], [1, 45, 45, 1], [3, 30, 75, 1], [5, 45, -90, 1], [11, 15, -75, 1], [6, 15, -150, 1], [4, 30, -105, 1], [10, 15, -45, 1]].map(([h, m, d]) => {
+  const t = h * 60 + m, k = t + d, half = t - d;
+  return { q: 'Het is ' + klok(t) + ' uur. Hoe laat ' + (d > 0 ? 'is het over ' + duur(d) : 'was het ' + duur(-d) + ' geleden') + '?', right: klok(k) + ' uur', wrong: [k + (d > 0 ? -30 : 30), half].map((x) => klok(x) + ' uur') };
+});
+
 /* ------------------------------------------------ groep 4: even en oneven, een deel van een groep, dagen tellen */
 const evenItems = [46, 73, 28, 61, 94, 37, 52, 85, 70, 19, 64, 43].map((n) => ({ q: 'Is ' + n + ' even of oneven?', right: n % 2 ? 'oneven' : 'even', wrong: [n % 2 ? 'even' : 'oneven'], order: ['even', 'oneven'] }));
 const DEEL = { 'De helft': 2, 'Een kwart': 4 };
-const deelItems = [['De helft', 8, 'fruits/apple', 'de appels'], ['Een kwart', 12, 'fruits/banana', 'de bananen'], ['De helft', 12, 'toys/ball', 'de ballen'], ['Een kwart', 8, 'animals/duck', 'de eenden'], ['De helft', 10, 'fruits/pear', 'de peren'], ['Een kwart', 16, 'fruits/lemon', 'de citroenen'], ['De helft', 6, 'animals/cat', 'de katten'], ['Een kwart', 20, 'flowers/tulip', 'de tulpen'], ['De helft', 14, 'fruits/strawberry', 'de aardbeien']].map(([w, n, p, d]) => {
+const deelItems = [['Een kwart', 12, 'fruits/banana', 'de bananen'], ['Een kwart', 8, 'animals/duck', 'de eenden'], ['Een kwart', 16, 'fruits/lemon', 'de citroenen'], ['Een kwart', 20, 'flowers/tulip', 'de tulpen'], ['Een kwart', 12, 'fruits/apple', 'de appels'], ['Een kwart', 8, 'toys/ball', 'de ballen'], ['Een kwart', 16, 'animals/cat', 'de katten'], ['Een kwart', 20, 'fruits/pear', 'de peren']].map(([w, n, p, d]) => {
   const per = n % 5 === 0 ? 5 : n % 4 === 0 ? 4 : n === 14 ? 7 : 3, k = n / DEEL[w], other = w === 'De helft' ? (n % 4 ? k - 1 : n / 4) : n / 2;
   const x = ' ' + d.slice(3);
   return { q: 'Hoeveel is ' + w.toLowerCase() + ' van ' + d + '?', fig: grid(Array.from({ length: n / per }, () => Array(per).fill(p)), 30), right: k + x, wrong: [other + x, (k + 1 === other ? k + 2 : k + 1) + x] };
@@ -186,6 +205,8 @@ const of = [
 
 module.exports = batch({
   'K-467': { say: true, items: telItems }, 'K-266': { say: true, items: kleurItems },
+  'G1-574': { say: true, items: meetItems },
+  'G3-371': { items: keerItems }, 'G3-356': { items: tijdItems },
   'G3-387': { items: richting },
   'G3-390': { items: naar },
   'G3-391': { items: rondItems },

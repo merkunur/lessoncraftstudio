@@ -25,7 +25,7 @@
     "taught": 20,
     "near": 0,
     "open": 0,
-    "lessons": 162,
+    "lessons": 165,
     "parts": 6,
     "partsTaught": 6
    },
@@ -753,7 +753,11 @@
          "unitGrade": "K",
          "lessons": [
           {
-           "n": 5,
+           "n": 1,
+           "title": "Måla dagarna: en månad i almanackan"
+          },
+          {
+           "n": 6,
            "title": "Mäta längd med klossar och steg"
           }
          ]
@@ -969,6 +973,28 @@
            "title": "Mäta i halva centimeter och visa i diagram"
           }
          ]
+        },
+        {
+         "unit": "vardagsmatematik-kroppar-delar-och-rorelse-forskoleklass",
+         "unitTitle": "Vardagsmatematik: kroppar, delar och rörelse",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Geometriska kroppar omkring oss"
+          }
+         ]
+        },
+        {
+         "unit": "titta-noga-och-klura-forskoleklass",
+         "unitTitle": "Titta noga och klura",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Rita av i rutnätet"
+          }
+         ]
         }
        ]
       },
@@ -1109,6 +1135,17 @@
            "title": "Proportionella samband: dubbelt så många, dubbelt så mycket"
           }
          ]
+        },
+        {
+         "unit": "titta-noga-och-klura-forskoleklass",
+         "unitTitle": "Titta noga och klura",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Rita av i rutnätet"
+          }
+         ]
         }
        ]
       },
@@ -1245,7 +1282,7 @@
     "taught": 22,
     "near": 0,
     "open": 0,
-    "lessons": 138,
+    "lessons": 172,
     "parts": 5,
     "partsTaught": 5
    },
@@ -1289,7 +1326,7 @@
           },
           {
            "n": 3,
-           "title": "Hjärteorden och, jag, är och det"
+           "title": "Hjärtorden och, jag, är och det"
           },
           {
            "n": 5,
@@ -1347,7 +1384,7 @@
           },
           {
            "n": 4,
-           "title": "Hjärteorden de, som, på och till"
+           "title": "Hjärtorden de, som, på och till"
           },
           {
            "n": 5,
@@ -1389,7 +1426,7 @@
           },
           {
            "n": 3,
-           "title": "Hjärteorden med, vad, hon, mig och dig"
+           "title": "Hjärtorden med, vad, hon, mig och dig"
           },
           {
            "n": 4,
@@ -1451,7 +1488,7 @@
           },
           {
            "n": 5,
-           "title": "Hjärteorden kom, hade, dem, mycket, också och någon"
+           "title": "Hjärtorden kom, hade, dem, mycket, också och någon"
           },
           {
            "n": 7,
@@ -1514,6 +1551,10 @@
          "unitTitle": "Långa och korta vokaler och dubbelteckning",
          "unitGrade": "2",
          "lessons": [
+          {
+           "n": 1,
+           "title": "Lång eller kort vokal? Lyssna och markera"
+          },
           {
            "n": 2,
            "title": "Dubbelteckning: kort vokal och dubbel konsonant"
@@ -1607,6 +1648,14 @@
           {
            "n": 7,
            "title": "Ett faktablad om ett djur"
+          },
+          {
+           "n": 8,
+           "title": "Punkt, frågetecken och utropstecken"
+          },
+          {
+           "n": 9,
+           "title": "Stor bokstav i namn"
           }
          ]
         },
@@ -1615,6 +1664,10 @@
          "unitTitle": "Lässtrategier med läsfixarna",
          "unitGrade": "2",
          "lessons": [
+          {
+           "n": 1,
+           "title": "Läsa med flyt: läsa om och läsa i bågar"
+          },
           {
            "n": 2,
            "title": "Spågumman: gissa vad som ska hända"
@@ -1649,6 +1702,10 @@
           {
            "n": 5,
            "title": "Substantiv, verb och adjektiv"
+          },
+          {
+           "n": 6,
+           "title": "Obestämd och bestämd form: en katt och katten"
           },
           {
            "n": 7,
@@ -1693,8 +1750,16 @@
          "unitGrade": "2",
          "lessons": [
           {
+           "n": 1,
+           "title": "Berättelsens tre delar"
+          },
+          {
            "n": 4,
            "title": "Skriva en berättelse med inledning, händelse och avslutning"
+          },
+          {
+           "n": 5,
+           "title": "Läsa för en kompis och förbättra texten"
           }
          ]
         },
@@ -1708,8 +1773,31 @@
            "title": "Vem är jag? Gåtor om djur"
           },
           {
+           "n": 4,
+           "title": "Faktatext i stycken"
+          },
+          {
            "n": 6,
            "title": "Skriva en instruktion: så gör du"
+          }
+         ]
+        },
+        {
+         "unit": "lasa-och-forsta-berattelser-ak-3",
+         "unitTitle": "Läsa och förstå berättelser",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Läsa med flyt och inlevelse"
+          },
+          {
+           "n": 2,
+           "title": "Svaret står i texten eller mellan raderna"
+          },
+          {
+           "n": 4,
+           "title": "Budskapet i berättelsen"
           }
          ]
         },
@@ -1737,6 +1825,10 @@
           {
            "n": 5,
            "title": "Verb i futurum: ska och kommer att"
+          },
+          {
+           "n": 6,
+           "title": "Jaga ordklasser i en text"
           }
          ]
         },
@@ -1746,8 +1838,24 @@
          "unitGrade": "3",
          "lessons": [
           {
+           "n": 3,
+           "title": "Sambandsord som för berättelsen framåt"
+          },
+          {
+           "n": 4,
+           "title": "Repliker: när personerna pratar"
+          },
+          {
            "n": 5,
            "title": "Skriva en berättelse från plan till text"
+          },
+          {
+           "n": 6,
+           "title": "Bearbeta texten: lägga till, ta bort och byta ord"
+          },
+          {
+           "n": 7,
+           "title": "Respons: två stjärnor och en önskan"
           }
          ]
         },
@@ -1807,6 +1915,10 @@
          "unitGrade": "3",
          "lessons": [
           {
+           "n": 1,
+           "title": "Läsa och förstå en faktatext"
+          },
+          {
            "n": 7,
            "title": "Skriva en faktatext med egna ord"
           }
@@ -1822,6 +1934,10 @@
            "title": "Punkt, frågetecken och utropstecken i egna texter"
           },
           {
+           "n": 2,
+           "title": "Kommatecken i uppräkningar"
+          },
+          {
            "n": 3,
            "title": "Stor eller liten bokstav? Namn, dagar och månader"
           },
@@ -1832,6 +1948,10 @@
           {
            "n": 5,
            "title": "Ord som låter lika: jul och hjul"
+          },
+          {
+           "n": 6,
+           "title": "Slå upp ord i en ordlista"
           }
          ]
         },
@@ -1851,6 +1971,10 @@
           {
            "n": 3,
            "title": "Skriva och redigera på dator"
+          },
+          {
+           "n": 4,
+           "title": "Handstil: läsligt och jämnt"
           }
          ]
         },
@@ -1928,8 +2052,16 @@
          "unitGrade": "2",
          "lessons": [
           {
+           "n": 1,
+           "title": "Samtal i grupp: bygga vidare och fråga"
+          },
+          {
            "n": 2,
            "title": "Berätta om en händelse så att andra förstår"
+          },
+          {
+           "n": 4,
+           "title": "Min första presentation: mitt favoritdjur"
           },
           {
            "n": 5,
@@ -1951,8 +2083,20 @@
            "title": "Åsikt och skäl i samtal"
           },
           {
+           "n": 2,
+           "title": "Lyssna aktivt och återberätta"
+          },
+          {
            "n": 3,
            "title": "Vägbeskrivning: ge och ta emot instruktioner"
+          },
+          {
+           "n": 4,
+           "title": "Förbereda en presentation med stödord och bild"
+          },
+          {
+           "n": 5,
+           "title": "Hålla presentationen: röst, blick och kroppsspråk"
           }
          ]
         }
@@ -2060,13 +2204,43 @@
          ]
         },
         {
+         "unit": "lasstrategier-med-lasfixarna-ak-2",
+         "unitTitle": "Lässtrategier med läsfixarna",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Författare och illustratör: vem gjorde boken?"
+          }
+         ]
+        },
+        {
          "unit": "berattande-text-inledning-handelse-och-avslutning-ak-2",
          "unitTitle": "Berättande text: inledning, händelse och avslutning",
          "unitGrade": "2",
          "lessons": [
           {
+           "n": 1,
+           "title": "Berättelsens tre delar"
+          },
+          {
            "n": 2,
            "title": "Personbeskrivning: hur ser hen ut och hur är hen?"
+          }
+         ]
+        },
+        {
+         "unit": "faktatexter-och-instruktioner-ak-2",
+         "unitTitle": "Faktatexter och instruktioner",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hitta fakta i en faktabok"
+          },
+          {
+           "n": 5,
+           "title": "Läsa och följa en instruktion"
           }
          ]
         },
@@ -2075,6 +2249,14 @@
          "unitTitle": "Läsa och förstå berättelser",
          "unitGrade": "3",
          "lessons": [
+          {
+           "n": 3,
+           "title": "Vad känner huvudpersonen?"
+          },
+          {
+           "n": 4,
+           "title": "Budskapet i berättelsen"
+          },
           {
            "n": 5,
            "title": "Kapitelbok och läslogg"
@@ -2114,12 +2296,31 @@
            "title": "Nordiska myter: Tor, Oden och Loke"
           },
           {
+           "n": 5,
+           "title": "Dikter: rim, rytm och bilder"
+          },
+          {
            "n": 7,
            "title": "Barnboksförfattare: Astrid Lindgren och Elsa Beskow"
           },
           {
            "n": 8,
            "title": "Serier och bilderböcker: ord och bild tillsammans"
+          }
+         ]
+        },
+        {
+         "unit": "faktatexter-och-informationssokning-ak-3",
+         "unitTitle": "Faktatexter och informationssökning",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Läsa och förstå en faktatext"
+          },
+          {
+           "n": 6,
+           "title": "Tabeller och diagram i faktatexter"
           }
          ]
         },
@@ -2236,6 +2437,17 @@
          ]
         },
         {
+         "unit": "faktatexter-och-informationssokning-ak-3",
+         "unitTitle": "Faktatexter och informationssökning",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Stödord: anteckna det viktigaste"
+          }
+         ]
+        },
+        {
          "unit": "muntliga-presentationer-och-samtal-ak-3",
          "unitTitle": "Muntliga presentationer och samtal",
          "unitGrade": "3",
@@ -2243,6 +2455,17 @@
           {
            "n": 6,
            "title": "Samma mening på olika sätt: tonfall och kroppsspråk"
+          }
+         ]
+        },
+        {
+         "unit": "texter-for-olika-mottagare-ak-3",
+         "unitTitle": "Texter för olika mottagare",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Tänk på mottagaren när du skriver på nätet"
           }
          ]
         }
@@ -2263,6 +2486,10 @@
          "unitTitle": "Faktatexter och informationssökning",
          "unitGrade": "3",
          "lessons": [
+          {
+           "n": 2,
+           "title": "Hitta i en faktabok: innehållsförteckning och register"
+          },
           {
            "n": 3,
            "title": "Söka på nätet med bra sökord"
@@ -2939,7 +3166,7 @@
          "unitGrade": "K",
          "lessons": [
           {
-           "n": 3,
+           "n": 5,
            "title": "Vi är rädda om naturen"
           }
          ]
@@ -2954,7 +3181,7 @@
            "title": "Det här är jag"
           },
           {
-           "n": 4,
+           "n": 7,
            "title": "Regler i leken"
           }
          ]
@@ -3123,6 +3350,17 @@
            "title": "Cykla säkert"
           }
          ]
+        },
+        {
+         "unit": "trygg-ute-och-hemma-forskoleklass",
+         "unitTitle": "Trygg ute, hemma och på nätet",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Trafikljuset: bilarnas och gubbens"
+          }
+         ]
         }
        ]
       },
@@ -3142,7 +3380,7 @@
          "unitGrade": "K",
          "lessons": [
           {
-           "n": 3,
+           "n": 5,
            "title": "Vi är rädda om naturen"
           }
          ]
@@ -3267,10 +3505,6 @@
           {
            "n": 2,
            "title": "Ring 112"
-          },
-          {
-           "n": 3,
-           "title": "Om det brinner"
           }
          ]
         }
@@ -3330,7 +3564,7 @@
            "title": "Alla barn har rättigheter"
           },
           {
-           "n": 2,
+           "n": 3,
            "title": "Vi bestämmer tillsammans"
           }
          ]
@@ -3968,6 +4202,1618 @@
           {
            "n": 3,
            "title": "Vi programmerar ett trafikljus"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lgr22-forskoleklass-f",
+   "slug": "laroplan-forskoleklass-lgr22-centralt-innehall",
+   "status": "live",
+   "mode": "parts",
+   "registry": "sv",
+   "framework": "lgr22-forskoleklass",
+   "frameworkShort": "Lgr22",
+   "frameworkTitle": "Läroplan för grundskolan samt för förskoleklassen och fritidshemmet (Lgr22), del 3: Förskoleklassen",
+   "publisher": "Skolverket",
+   "year": "2022",
+   "officialDocument": "https://www.skolverket.se/undervisning/grundskolan/laroplan-och-kursplaner-for-grundskolan/laroplan-lgr22-for-grundskolan-samt-for-forskoleklassen-och-fritidshemmet",
+   "grade": "F",
+   "gradeLabel": "förskoleklass",
+   "subject": "preschool-class",
+   "title": "Läroplan för förskoleklass (Lgr22): centralt innehåll med lektioner",
+   "metaTitle": "Läroplan förskoleklass (Lgr22): centralt innehåll och lektioner",
+   "metaDescription": "Det centrala innehållet för förskoleklassen enligt Lgr22, område för område, med våra lektioner och arbetsblad för hela läsåret och hur många punkter de täcker.",
+   "counts": {
+    "objectives": 30,
+    "taught": 30,
+    "near": 0,
+    "open": 0,
+    "lessons": 228,
+    "parts": 5,
+    "partsTaught": 5
+   },
+   "groups": [
+    {
+     "title": "Förskoleklassens områden",
+     "items": [
+      {
+       "code": "",
+       "title": "Språk och kommunikation",
+       "key": "part-f-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 8,
+        "taught": 8
+       },
+       "units": [
+        {
+         "unit": "antal-och-siffror-0-10-forskoleklass",
+         "unitTitle": "Antal och siffror 0–10",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Skriva siffrorna 0 till 9"
+          },
+          {
+           "n": 7,
+           "title": "Måla efter siffror"
+          }
+         ]
+        },
+        {
+         "unit": "samtala-lyssna-och-beratta-forskoleklass",
+         "unitTitle": "Samtala, lyssna och berätta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Våra samtalsregler"
+          },
+          {
+           "n": 2,
+           "title": "Mitt namn"
+          },
+          {
+           "n": 3,
+           "title": "Berättarhanden: berätta om något du har gjort"
+          },
+          {
+           "n": 4,
+           "title": "Ord i meningen"
+          },
+          {
+           "n": 5,
+           "title": "Ord för känslor"
+          },
+          {
+           "n": 6,
+           "title": "Ord på två språk: svenska och engelska"
+          }
+         ]
+        },
+        {
+         "unit": "spraklekar-rim-stavelser-och-ljud-forskoleklass",
+         "unitTitle": "Språklekar: rim, stavelser och ljud",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Höra rim"
+          },
+          {
+           "n": 2,
+           "title": "Klappa stavelser"
+          },
+          {
+           "n": 3,
+           "title": "Första ljudet i ordet"
+          },
+          {
+           "n": 4,
+           "title": "Sista ljudet och ljudet i mitten"
+          },
+          {
+           "n": 5,
+           "title": "Räkna ljuden i ordet"
+          },
+          {
+           "n": 6,
+           "title": "Ljuda ihop ett ord"
+          }
+         ]
+        },
+        {
+         "unit": "ord-begrepp-och-berattande-forskoleklass",
+         "unitTitle": "Ord, begrepp och berättande",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Motsatser"
+          },
+          {
+           "n": 4,
+           "title": "Bildserie: först, sedan, till sist"
+          },
+          {
+           "n": 5,
+           "title": "Hur skickar vi ett meddelande?"
+          },
+          {
+           "n": 6,
+           "title": "Vad får man dela?"
+          }
+         ]
+        },
+        {
+         "unit": "bokstaver-och-forsta-skrivandet-forskoleklass",
+         "unitTitle": "Bokstäver och första skrivandet",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hitta bokstaven"
+          },
+          {
+           "n": 3,
+           "title": "Stora och små bokstäver"
+          },
+          {
+           "n": 4,
+           "title": "Skriva bokstäver"
+          },
+          {
+           "n": 5,
+           "title": "Spåra och skriva ord"
+          },
+          {
+           "n": 6,
+           "title": "Det här är jag"
+          },
+          {
+           "n": 7,
+           "title": "Alfabetet i ordning"
+          }
+         ]
+        },
+        {
+         "unit": "hoglasning-och-boksamtal-forskoleklass",
+         "unitTitle": "Högläsning och boksamtal",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Bokens framsida: titel, författare och illustratör"
+          },
+          {
+           "n": 2,
+           "title": "Vem, var och vad hände?"
+          },
+          {
+           "n": 3,
+           "title": "Sagor med tre: bockar och björnar"
+          },
+          {
+           "n": 4,
+           "title": "Faktabok eller sagobok?"
+          }
+         ]
+        },
+        {
+         "unit": "de-forsta-bokstavsljuden-forskoleklass",
+         "unitTitle": "De första bokstavsljuden",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Bokstäverna S och O"
+          },
+          {
+           "n": 2,
+           "title": "Bokstäverna L och A"
+          },
+          {
+           "n": 3,
+           "title": "Ljuda ihop: sol, sal och Ola"
+          },
+          {
+           "n": 4,
+           "title": "Bokstäverna R, I och M"
+          },
+          {
+           "n": 5,
+           "title": "Bygga ord med bokstavskort"
+          },
+          {
+           "n": 6,
+           "title": "Vokaler och konsonanter"
+          }
+         ]
+        },
+        {
+         "unit": "jag-du-och-vi-forskoleklass",
+         "unitTitle": "Jag, du och vi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Känslor och kompisar"
+          },
+          {
+           "n": 4,
+           "title": "När känslan blir stor"
+          },
+          {
+           "n": 6,
+           "title": "Snälla ord och snälla händer"
+          }
+         ]
+        },
+        {
+         "unit": "var-hemort-forskoleklass",
+         "unitTitle": "Vår hemort",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Behöver jag det eller vill jag ha det?"
+          }
+         ]
+        },
+        {
+         "unit": "trafiken-och-skolvagen-so-ak-1",
+         "unitTitle": "Trafiken och skolvägen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Trafikljuset och övergångsstället"
+          }
+         ]
+        },
+        {
+         "unit": "lyssnalekar-ramsor-och-rim-forskoleklass",
+         "unitTitle": "Lyssnalekar, ramsor och rim",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Ramsor: klappa takten och hitta rimmet"
+          },
+          {
+           "n": 4,
+           "title": "Rim-memory"
+          }
+         ]
+        },
+        {
+         "unit": "sagor-gator-och-dockteater-forskoleklass",
+         "unitTitle": "Sagor, gåtor och dockteater",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vad händer sedan? Gissa och leta ledtrådar"
+          },
+          {
+           "n": 2,
+           "title": "Återberätta sagan: början, mitten och slutet"
+          },
+          {
+           "n": 3,
+           "title": "Två sagor: vad är lika och vad är olika?"
+          },
+          {
+           "n": 4,
+           "title": "Gåtor: vem är jag?"
+          }
+         ]
+        },
+        {
+         "unit": "langa-ord-sammansatta-ord-och-ljuden-i-orden-forskoleklass",
+         "unitTitle": "Långa ord, sammansatta ord och ljuden i orden",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Långa ord och korta ord"
+          },
+          {
+           "n": 2,
+           "title": "Två ord blir ett nytt ord"
+          },
+          {
+           "n": 3,
+           "title": "Ordlekar: vad blir kvar?"
+          },
+          {
+           "n": 4,
+           "title": "Börjar orden på samma ljud?"
+          },
+          {
+           "n": 5,
+           "title": "Först, i mitten eller sist?"
+          },
+          {
+           "n": 6,
+           "title": "En kloss för varje ljud"
+          }
+         ]
+        },
+        {
+         "unit": "skrift-och-symboler-omkring-oss-forskoleklass",
+         "unitTitle": "Skrift och symboler omkring oss",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skyltar och symboler omkring oss"
+          },
+          {
+           "n": 2,
+           "title": "Hemligt meddelande: bilder blir bokstäver"
+          },
+          {
+           "n": 3,
+           "title": "Jag skriver på mitt sätt: ett kort och en lista"
+          },
+          {
+           "n": 4,
+           "title": "En sak, många språk"
+          }
+         ]
+        },
+        {
+         "unit": "samtal-om-det-som-ar-viktigt-forskoleklass",
+         "unitTitle": "Samtal om det som är viktigt",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vad är rättvist? Vi tänker och pratar"
+          },
+          {
+           "n": 2,
+           "title": "Ord som värmer och ord som sårar"
+          },
+          {
+           "n": 3,
+           "title": "Fråga vidare: vilken fråga passar?"
+          },
+          {
+           "n": 4,
+           "title": "Vem kan hjälpa mig? Säg vad du behöver"
+          }
+         ]
+        },
+        {
+         "unit": "faktabocker-instruktioner-och-medier-forskoleklass",
+         "unitTitle": "Faktaböcker, instruktioner och medier",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vad får vi veta av faktaboken?"
+          },
+          {
+           "n": 2,
+           "title": "Steg för steg: en instruktion med bilder"
+          },
+          {
+           "n": 3,
+           "title": "Bok, film eller ljudbok?"
+          },
+          {
+           "n": 4,
+           "title": "Vad vill affischen att vi ska göra?"
+          }
+         ]
+        },
+        {
+         "unit": "bokstavslekar-hela-alfabetet-forskoleklass",
+         "unitTitle": "Bokstavslekar: hela alfabetet",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Veckans bokstav"
+          },
+          {
+           "n": 2,
+           "title": "Bokstavsjakt i orden"
+          },
+          {
+           "n": 3,
+           "title": "Å, Ä och Ö: alfabetets tre sista"
+          },
+          {
+           "n": 4,
+           "title": "Vilken bokstav börjar ordet på?"
+          },
+          {
+           "n": 5,
+           "title": "Hör du ljudet inne i ordet?"
+          },
+          {
+           "n": 6,
+           "title": "Mina första ord med stora bokstäver"
+          }
+         ]
+        },
+        {
+         "unit": "var-bok-om-forskoleklassen",
+         "unitTitle": "Vår bok om förskoleklassen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Jag väljer en bok i biblioteket"
+          },
+          {
+           "n": 2,
+           "title": "Min favoritbok och varför jag gillar den"
+          },
+          {
+           "n": 3,
+           "title": "Jag berättar, du skriver: vår bok"
+          },
+          {
+           "n": 4,
+           "title": "Jag kan!"
+          }
+         ]
+        },
+        {
+         "unit": "talen-11-20-och-att-rakna-vidare-forskoleklass",
+         "unitTitle": "Talen 11–20 och att räkna vidare",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Skriva talen 11 till 20"
+          }
+         ]
+        },
+        {
+         "unit": "hogtider-och-livsfragor-forskoleklass",
+         "unitTitle": "Högtider och stora frågor",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Stora frågor: vad tänker du?"
+          }
+         ]
+        },
+        {
+         "unit": "trygg-ute-och-hemma-forskoleklass",
+         "unitTitle": "Trygg ute, hemma och på nätet",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Trafikljuset: bilarnas och gubbens"
+          },
+          {
+           "n": 5,
+           "title": "Jag kan min adress"
+          },
+          {
+           "n": 6,
+           "title": "Vuxna jag litar på"
+          },
+          {
+           "n": 8,
+           "title": "Något otäckt på skärmen? Visa en vuxen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Skapande och estetiska uttrycksformer",
+       "key": "part-f-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "bokstaver-och-forsta-skrivandet-forskoleklass",
+         "unitTitle": "Bokstäver och första skrivandet",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Det här är jag"
+          }
+         ]
+        },
+        {
+         "unit": "sagor-gator-och-dockteater-forskoleklass",
+         "unitTitle": "Sagor, gåtor och dockteater",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Dockteater: vem säger vad?"
+          }
+         ]
+        },
+        {
+         "unit": "skapa-spela-och-leka-forskoleklass",
+         "unitTitle": "Skapa, spela och leka",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Rita steg för steg"
+          },
+          {
+           "n": 2,
+           "title": "Vad behöver vi? Material och redskap"
+          },
+          {
+           "n": 3,
+           "title": "Bildsamtal: vad berättar bilden?"
+          },
+          {
+           "n": 4,
+           "title": "Smyga, skutta, kliva: visa med kroppen"
+          },
+          {
+           "n": 5,
+           "title": "Vi spelar en ljudsaga"
+          },
+          {
+           "n": 6,
+           "title": "Vår egen film: planera bild för bild"
+          }
+         ]
+        },
+        {
+         "unit": "var-bok-om-forskoleklassen",
+         "unitTitle": "Vår bok om förskoleklassen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Jag kan!"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Matematiska resonemang och uttrycksformer",
+       "key": "part-f-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "lage-storlek-och-monster-forskoleklass",
+         "unitTitle": "Läge, storlek och mönster",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Måla dagarna: en månad i almanackan"
+          },
+          {
+           "n": 2,
+           "title": "Lägesord: på, under, bredvid, vänster och höger"
+          },
+          {
+           "n": 3,
+           "title": "Hitta alla som är likadana"
+          },
+          {
+           "n": 4,
+           "title": "Störst och högst"
+          },
+          {
+           "n": 5,
+           "title": "Ordna efter storlek"
+          },
+          {
+           "n": 9,
+           "title": "Mönster: vad kommer sedan?"
+          }
+         ]
+        },
+        {
+         "unit": "antal-och-siffror-0-10-forskoleklass",
+         "unitTitle": "Antal och siffror 0–10",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "En till varje: para ihop"
+          },
+          {
+           "n": 2,
+           "title": "Räkna och skriv hur många"
+          },
+          {
+           "n": 3,
+           "title": "Lika många som talet visar"
+          },
+          {
+           "n": 4,
+           "title": "Se antalet utan att räkna"
+          },
+          {
+           "n": 5,
+           "title": "Fler, färre och lika många"
+          }
+         ]
+        },
+        {
+         "unit": "geometriska-former-och-spegelbilder-forskoleklass",
+         "unitTitle": "Geometriska former och spegelbilder",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vad heter formen?"
+          },
+          {
+           "n": 2,
+           "title": "Räkna sidorna"
+          },
+          {
+           "n": 3,
+           "title": "Bygga figurer av två och tre bitar"
+          },
+          {
+           "n": 4,
+           "title": "Spegelbilder"
+          },
+          {
+           "n": 5,
+           "title": "Bygga och rita former på prickpapper"
+          }
+         ]
+        },
+        {
+         "unit": "talraden-till-20-och-ordningstal-forskoleklass",
+         "unitTitle": "Talraden till 20 och ordningstal",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tal som saknas i talraden"
+          },
+          {
+           "n": 2,
+           "title": "Talet före, talet efter och räkna baklänges"
+          },
+          {
+           "n": 3,
+           "title": "Prick till prick i talordning"
+          },
+          {
+           "n": 4,
+           "title": "Ordningstal: första, andra, tredje"
+          }
+         ]
+        },
+        {
+         "unit": "sortera-uppskatta-och-dela-upp-tal-forskoleklass",
+         "unitTitle": "Sortera, uppskatta och dela upp tal",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sortera och räkna varje sort"
+          },
+          {
+           "n": 3,
+           "title": "Uppskatta: en bra gissning"
+          },
+          {
+           "n": 4,
+           "title": "Hur många tillsammans?"
+          },
+          {
+           "n": 5,
+           "title": "Femkamrater: dela upp talet 5"
+          },
+          {
+           "n": 6,
+           "title": "Dela upp talen upp till 10"
+          }
+         ]
+        },
+        {
+         "unit": "talen-0-20-dubbelt-halften-udda-och-jamnt-ak-1",
+         "unitTitle": "Talen 0–20: dubbelt, hälften, udda och jämnt",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Udda eller jämnt: para ihop"
+          }
+         ]
+        },
+        {
+         "unit": "klockan-och-almanackan-ak-1",
+         "unitTitle": "Klockan och almanackan",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Veckans dagar"
+          }
+         ]
+        },
+        {
+         "unit": "sortera-tabeller-och-diagram-ak-1",
+         "unitTitle": "Sortera, tabeller och diagram",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Räkna med streck: fem i varje knippe"
+          }
+         ]
+        },
+        {
+         "unit": "geometriska-objekt-symmetri-och-rutnat-ak-2",
+         "unitTitle": "Geometriska objekt, symmetri och rutnät",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Geometriska kroppar omkring oss"
+          }
+         ]
+        },
+        {
+         "unit": "hosten-i-naturen-no-ak-1",
+         "unitTitle": "Hösten i naturen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Årstiderna växlar"
+          },
+          {
+           "n": 5,
+           "title": "Djuren gör sig redo för vintern"
+          }
+         ]
+        },
+        {
+         "unit": "var-hemort-forskoleklass",
+         "unitTitle": "Vår hemort",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vi leker affär: bageriet"
+          },
+          {
+           "n": 5,
+           "title": "Vår skola sedd ovanifrån"
+          },
+          {
+           "n": 6,
+           "title": "En skola uppifrån"
+          },
+          {
+           "n": 7,
+           "title": "En karta över kvarteret"
+          }
+         ]
+        },
+        {
+         "unit": "fler-farre-och-lika-manga-forskoleklass",
+         "unitTitle": "Fler, färre och lika många",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Para ihop: fler, färre eller lika många?"
+          },
+          {
+           "n": 2,
+           "title": "Lika många, fast det ser annorlunda ut"
+          },
+          {
+           "n": 3,
+           "title": "En till och en färre"
+          },
+          {
+           "n": 4,
+           "title": "Vilket tal är störst?"
+          }
+         ]
+        },
+        {
+         "unit": "fler-monster-och-former-forskoleklass",
+         "unitTitle": "Fler mönster och former",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mönster med bilder och figurer"
+          },
+          {
+           "n": 2,
+           "title": "Mönster som växer"
+          },
+          {
+           "n": 3,
+           "title": "Formjakt: former omkring oss"
+          },
+          {
+           "n": 4,
+           "title": "Tangram: lägg figurer av sju bitar"
+          }
+         ]
+        },
+        {
+         "unit": "talen-11-20-och-att-rakna-vidare-forskoleklass",
+         "unitTitle": "Talen 11–20 och att räkna vidare",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Räkna upp till 20"
+          },
+          {
+           "n": 3,
+           "title": "Tio och några till"
+          },
+          {
+           "n": 4,
+           "title": "Talet i två tiorutor"
+          },
+          {
+           "n": 5,
+           "title": "Räkna vidare från lådan"
+          }
+         ]
+        },
+        {
+         "unit": "dela-upp-tal-gomlekar-och-tiokompisar-forskoleklass",
+         "unitTitle": "Dela upp tal: gömlekar och tiokompisar",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hur många gömmer sig?"
+          },
+          {
+           "n": 2,
+           "title": "Dela upp 6, 7 och 8"
+          },
+          {
+           "n": 3,
+           "title": "Tiokompisar"
+          },
+          {
+           "n": 4,
+           "title": "Ta bort i tiorutan"
+          }
+         ]
+        },
+        {
+         "unit": "vardagsmatematik-kroppar-delar-och-rorelse-forskoleklass",
+         "unitTitle": "Vardagsmatematik: kroppar, delar och rörelse",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Geometriska kroppar omkring oss"
+          },
+          {
+           "n": 2,
+           "title": "Hel och halv: dela i två lika delar"
+          },
+          {
+           "n": 3,
+           "title": "Rör dig och räkna: inne och ute"
+          },
+          {
+           "n": 4,
+           "title": "Visa och berätta hur du löste det"
+          }
+         ]
+        },
+        {
+         "unit": "titta-noga-och-klura-forskoleklass",
+         "unitTitle": "Titta noga och klura",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Rita av i rutnätet"
+          },
+          {
+           "n": 6,
+           "title": "Vad passar i luckan?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Natur, teknik och samhälle",
+       "key": "part-f-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 11,
+        "taught": 11
+       },
+       "units": [
+        {
+         "unit": "lage-storlek-och-monster-forskoleklass",
+         "unitTitle": "Läge, storlek och mönster",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Vad rymmer mest?"
+          }
+         ]
+        },
+        {
+         "unit": "samtala-lyssna-och-beratta-forskoleklass",
+         "unitTitle": "Samtala, lyssna och berätta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Ord för känslor"
+          }
+         ]
+        },
+        {
+         "unit": "naturen-runt-oss-forskoleklass",
+         "unitTitle": "Naturen runt oss",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Här kan vi leka tryggt"
+          },
+          {
+           "n": 3,
+           "title": "Höstpromenad: vi samlar och sorterar"
+          },
+          {
+           "n": 4,
+           "title": "Vårt träd genom året"
+          },
+          {
+           "n": 5,
+           "title": "Frukt och grönsaker från hösten"
+          },
+          {
+           "n": 6,
+           "title": "Husdjur, bondgårdens djur och vilda djur"
+          },
+          {
+           "n": 7,
+           "title": "Var bor djuren?"
+          },
+          {
+           "n": 8,
+           "title": "Vad äter djuren?"
+          },
+          {
+           "n": 9,
+           "title": "Djuren gör sig redo för vintern"
+          },
+          {
+           "n": 10,
+           "title": "Levande eller inte levande?"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-och-vintern-forskoleklass",
+         "unitTitle": "Kroppen och vintern",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dag och natt"
+          },
+          {
+           "n": 2,
+           "title": "Min kropp och mina sinnen"
+          },
+          {
+           "n": 3,
+           "title": "Mina fem sinnen"
+          },
+          {
+           "n": 5,
+           "title": "Väderdagboken: måndag till söndag"
+          },
+          {
+           "n": 6,
+           "title": "Klä dig efter vädret"
+          },
+          {
+           "n": 7,
+           "title": "Snö och is smälter"
+          },
+          {
+           "n": 8,
+           "title": "Kallt, varmt eller hett?"
+          }
+         ]
+        },
+        {
+         "unit": "teknik-och-var-i-naturen-forskoleklass",
+         "unitTitle": "Teknik och vår i naturen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hur fungerar det? Saker vi använder"
+          },
+          {
+           "n": 2,
+           "title": "Eldetektiverna: vad behöver el?"
+          },
+          {
+           "n": 3,
+           "title": "Vi bygger torn och broar"
+          },
+          {
+           "n": 4,
+           "title": "Laga i stället för att slänga"
+          },
+          {
+           "n": 5,
+           "title": "Vi är rädda om naturen"
+          },
+          {
+           "n": 6,
+           "title": "Frön gror på våren"
+          },
+          {
+           "n": 7,
+           "title": "Min frödagbok"
+          },
+          {
+           "n": 8,
+           "title": "Småkryp på skolgården"
+          }
+         ]
+        },
+        {
+         "unit": "hosten-i-naturen-no-ak-1",
+         "unitTitle": "Hösten i naturen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Årstiderna växlar"
+          },
+          {
+           "n": 5,
+           "title": "Djuren gör sig redo för vintern"
+          }
+         ]
+        },
+        {
+         "unit": "teknik-i-vardagen-ak-1",
+         "unitTitle": "Teknik i vardagen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Saker runt oss: vad är de till för?"
+          }
+         ]
+        },
+        {
+         "unit": "varen-i-naturen-no-ak-1",
+         "unitTitle": "Våren i naturen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Djurungar på våren"
+          }
+         ]
+        },
+        {
+         "unit": "jag-du-och-vi-forskoleklass",
+         "unitTitle": "Jag, du och vi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Det här är jag"
+          },
+          {
+           "n": 2,
+           "title": "Vill du vara med? Att få en ny kompis"
+          },
+          {
+           "n": 3,
+           "title": "Känslor och kompisar"
+          },
+          {
+           "n": 5,
+           "title": "Bra kompisar: turas om och dela"
+          },
+          {
+           "n": 6,
+           "title": "Snälla ord och snälla händer"
+          },
+          {
+           "n": 7,
+           "title": "Regler i leken"
+          },
+          {
+           "n": 8,
+           "title": "Vi löser ett bråk steg för steg"
+          }
+         ]
+        },
+        {
+         "unit": "barns-rattigheter-och-min-familj-forskoleklass",
+         "unitTitle": "Barns rättigheter och min familj",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Alla barn har rättigheter"
+          },
+          {
+           "n": 2,
+           "title": "Min kropp är min: fråga först"
+          },
+          {
+           "n": 3,
+           "title": "Vi bestämmer tillsammans"
+          },
+          {
+           "n": 4,
+           "title": "Min familj"
+          },
+          {
+           "n": 5,
+           "title": "Alla slags familjer"
+          },
+          {
+           "n": 6,
+           "title": "Så gör vi hemma hos oss"
+          },
+          {
+           "n": 7,
+           "title": "Förr och nu: saker hemma"
+          }
+         ]
+        },
+        {
+         "unit": "var-hemort-forskoleklass",
+         "unitTitle": "Vår hemort",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vem arbetar på hemorten?"
+          },
+          {
+           "n": 3,
+           "title": "Vi tar oss fram: buss, båt och flyg"
+          },
+          {
+           "n": 4,
+           "title": "Stad eller landsbygd?"
+          },
+          {
+           "n": 5,
+           "title": "Vår skola sedd ovanifrån"
+          },
+          {
+           "n": 7,
+           "title": "En karta över kvarteret"
+          },
+          {
+           "n": 8,
+           "title": "Behöver jag det eller vill jag ha det?"
+          }
+         ]
+        },
+        {
+         "unit": "vi-i-klassen-so-ak-1",
+         "unitTitle": "Vi i klassen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Det här är jag och min klass"
+          },
+          {
+           "n": 2,
+           "title": "Våra klassregler"
+          },
+          {
+           "n": 3,
+           "title": "Klassråd: vi röstar"
+          }
+         ]
+        },
+        {
+         "unit": "trafiken-och-skolvagen-so-ak-1",
+         "unitTitle": "Trafiken och skolvägen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Trafikljuset och övergångsstället"
+          }
+         ]
+        },
+        {
+         "unit": "naromradet-och-yrken-so-ak-1",
+         "unitTitle": "Närområdet och yrken",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Yrken i närområdet"
+          }
+         ]
+        },
+        {
+         "unit": "demokrati-och-barnkonventionen-so-ak-2",
+         "unitTitle": "Demokrati och barnkonventionen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Barnkonventionen"
+          }
+         ]
+        },
+        {
+         "unit": "allemansratten-och-landskapet-so-ak-2",
+         "unitTitle": "Allemansrätten och landskapet",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Allemansrätten: inte störa, inte förstöra"
+          }
+         ]
+        },
+        {
+         "unit": "samtal-om-det-som-ar-viktigt-forskoleklass",
+         "unitTitle": "Samtal om det som är viktigt",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vad är rättvist? Vi tänker och pratar"
+          }
+         ]
+        },
+        {
+         "unit": "mat-och-halsa-forskoleklass",
+         "unitTitle": "Mat, sömn och rena händer",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vi skördar: var växte maten?"
+          },
+          {
+           "n": 2,
+           "title": "Vi dukar: tallrik, glas, kniv och gaffel"
+          },
+          {
+           "n": 4,
+           "title": "Så tvättar vi händerna"
+          },
+          {
+           "n": 5,
+           "title": "Förkylning: hur smittar den?"
+          }
+         ]
+        },
+        {
+         "unit": "rymden-och-ljuset-forskoleklass",
+         "unitTitle": "Rymden, ljus och skugga",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ljus, skymning och mörker: när ser vi bäst?"
+          },
+          {
+           "n": 2,
+           "title": "Skuggteater med ficklampa"
+          },
+          {
+           "n": 3,
+           "title": "Rymden: solen, jorden, månen och stjärnorna"
+          },
+          {
+           "n": 4,
+           "title": "Dagbok om månen: hur ser den ut i kväll?"
+          }
+         ]
+        },
+        {
+         "unit": "sma-forskare-forskoleklass",
+         "unitTitle": "Små forskare: putta, dra och flyta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Forskarens verktyg: lupp, våg, linjal och mått"
+          },
+          {
+           "n": 2,
+           "title": "Putta eller dra?"
+          },
+          {
+           "n": 3,
+           "title": "Halt eller strävt? Vi undersöker friktion"
+          },
+          {
+           "n": 4,
+           "title": "Vad fastnar på magneten?"
+          },
+          {
+           "n": 5,
+           "title": "Flyter det eller sjunker det?"
+          },
+          {
+           "n": 6,
+           "title": "Vilken båt bär mest?"
+          }
+         ]
+        },
+        {
+         "unit": "leka-och-rora-sig-ute-forskoleklass",
+         "unitTitle": "Leka och röra sig ute",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vi hittar på en lek"
+          },
+          {
+           "n": 3,
+           "title": "Vi är försiktiga med djuren"
+          },
+          {
+           "n": 4,
+           "title": "Vi sorterar skräpet"
+          },
+          {
+           "n": 5,
+           "title": "Bra för naturen: vad kan vi göra här?"
+          }
+         ]
+        },
+        {
+         "unit": "hogtider-och-livsfragor-forskoleklass",
+         "unitTitle": "Högtider och stora frågor",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Högtider i våra familjer"
+          },
+          {
+           "n": 2,
+           "title": "Stora frågor: vad tänker du?"
+          },
+          {
+           "n": 3,
+           "title": "En fråga, många svar"
+          },
+          {
+           "n": 4,
+           "title": "Leksaker, färger och kläder är för alla"
+          },
+          {
+           "n": 5,
+           "title": "Vem behöver vad? Vi hjälper varandra"
+          }
+         ]
+        },
+        {
+         "unit": "trygg-ute-och-hemma-forskoleklass",
+         "unitTitle": "Trygg ute, hemma och på nätet",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Trafikljuset: bilarnas och gubbens"
+          },
+          {
+           "n": 2,
+           "title": "Vi övar på skolvägen"
+          },
+          {
+           "n": 3,
+           "title": "Bälte, bälteskudde och hjälm"
+          },
+          {
+           "n": 4,
+           "title": "Vi ringer 112 när det är bråttom"
+          },
+          {
+           "n": 7,
+           "title": "Säg stopp, hjälp till, berätta"
+          }
+         ]
+        },
+        {
+         "unit": "nara-och-langt-borta-forskoleklass",
+         "unitTitle": "Nära och långt borta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Land och hav på jordgloben"
+          },
+          {
+           "n": 3,
+           "title": "Varma platser, kalla platser"
+          },
+          {
+           "n": 4,
+           "title": "Vad äter vi med? Mat i våra familjer"
+          },
+          {
+           "n": 5,
+           "title": "Vår ort när mormor var liten"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Lekar, fysiska aktiviteter och utevistelse",
+       "key": "part-f-5",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "naturen-runt-oss-forskoleklass",
+         "unitTitle": "Naturen runt oss",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Här kan vi leka tryggt"
+          },
+          {
+           "n": 2,
+           "title": "Om jag går vilse: stanna vid ett träd"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-och-vintern-forskoleklass",
+         "unitTitle": "Kroppen och vintern",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Mat, sömn och rörelse"
+          }
+         ]
+        },
+        {
+         "unit": "teknik-och-var-i-naturen-forskoleklass",
+         "unitTitle": "Teknik och vår i naturen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Vi är rädda om naturen"
+          }
+         ]
+        },
+        {
+         "unit": "var-hemort-forskoleklass",
+         "unitTitle": "Vår hemort",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vi leker affär: bageriet"
+          }
+         ]
+        },
+        {
+         "unit": "allemansratten-och-landskapet-so-ak-2",
+         "unitTitle": "Allemansrätten och landskapet",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Allemansrätten: inte störa, inte förstöra"
+          }
+         ]
+        },
+        {
+         "unit": "skapa-spela-och-leka-forskoleklass",
+         "unitTitle": "Skapa, spela och leka",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Lär ut en lek"
+          }
+         ]
+        },
+        {
+         "unit": "vardagsmatematik-kroppar-delar-och-rorelse-forskoleklass",
+         "unitTitle": "Vardagsmatematik: kroppar, delar och rörelse",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Rör dig och räkna: inne och ute"
+          }
+         ]
+        },
+        {
+         "unit": "mat-och-halsa-forskoleklass",
+         "unitTitle": "Mat, sömn och rena händer",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Matallergi: vi är rädda om varandra"
+          },
+          {
+           "n": 6,
+           "title": "Borsta tänderna morgon och kväll"
+          },
+          {
+           "n": 7,
+           "title": "Sova och leka så att kroppen orkar"
+          }
+         ]
+        },
+        {
+         "unit": "leka-och-rora-sig-ute-forskoleklass",
+         "unitTitle": "Leka och röra sig ute",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vi hittar på en lek"
+          },
+          {
+           "n": 2,
+           "title": "Rörelsekort: ute i sol, regn, blåst och snö"
           }
          ]
         }

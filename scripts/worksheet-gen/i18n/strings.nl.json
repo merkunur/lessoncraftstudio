@@ -5303,7 +5303,7 @@
     "instruction": "Lees het woord, omcirkel ch en schrijf over."
   },
   "G1-172": {
-    "title": "Hond en paard: je hoort t, je ziet d",
+    "title": "Hond en paard: je hoort t, je ziet d",
     "instruction": "Lees het woord en kijk naar de laatste letter."
   },
   "G1-173": {
@@ -5317,5 +5317,233 @@
   "G1-175": {
     "title": "Begin, huisje, jarig: stukjes die je vaak leest",
     "instruction": "Zoek het stukje dat je vaak leest: be, ge, ver of je."
+  },
+  "G2-101": {
+    "title": "Vuur of fiets, zon of sok: v, f, z en s vooraan",
+    "instruction": "Zeg het woord en schrijf de eerste letter: v, f, z of s. Doe daarna het dictee."
+  },
+  "G2-102": {
+    "title": "Drie medeklinkers bij elkaar: strik en worst",
+    "instruction": "Schrijf de drie medeklinkers op, vooraan of achteraan. Doe daarna het dictee."
+  },
+  "G2-103": {
+    "title": "Schrijf goed: haai, kooi, groei, leeuw en nieuw",
+    "instruction": "Welk woord is het? Schrijf het op. Gebruik de zes groepjes."
+  },
+  "G2-104": {
+    "title": "Lucht, nacht en zacht: woorden met cht",
+    "instruction": "Zet de woorden in het goede vak. Maak daarna de woorden af."
+  },
+  "G2-105": {
+    "title": "Oma, auto, nu en zee: een lange klank achteraan",
+    "instruction": "Maak het woord af. Doe daarna het dictee."
+  },
+  "G2-106": {
+    "title": "Klankgroepen: wat hoor je aan het eind?",
+    "instruction": "Zeg het woord in stukjes. Hoe eindigt het eerste stukje?"
+  },
+  "G2-107": {
+    "title": "Ramen, bomen en muren: één klinker is genoeg",
+    "instruction": "Schrijf het woord voor meer dan één. Verbeter daarna de fouten."
+  },
+  "G2-108": {
+    "title": "Katten, sokken en bussen: een dubbele medeklinker",
+    "instruction": "Schrijf het woord voor meer dan één. Verbeter daarna de fouten."
+  },
+  "G2-109": {
+    "title": "Manen of mannen? Kies en leg uit",
+    "instruction": "Lees de zin. Omcirkel het woord dat past en schrijf zelf twee zinnen."
+  },
+  "G2-110": {
+    "title": "Zinnendictee: denk aan de klankgroep",
+    "instruction": "Luister naar de zin, zeg hem na en schrijf hem op. Kijk na met een kleur."
+  },
+  "G2-111": {
+    "title": "Weetwoorden met au en ou",
+    "instruction": "Maak twee woordmuren: een met au en een met ou."
+  },
+  "G2-112": {
+    "title": "Begin, geluk, verhaal: be, ge, ver vooraan",
+    "instruction": "Schrijf be, ge of ver vooraan. Doe daarna het dictee."
+  },
+  "G2-113": {
+    "title": "Huisje en stoeltje: verkleinwoorden",
+    "instruction": "Maak elk woord klein en schrijf het in het goede vak."
+  },
+  "G2-114": {
+    "title": "Boeken en sleutels: meervoud met en of s",
+    "instruction": "Schrijf het woord voor meer dan één."
+  },
+  "G2-655": {
+    "title": "Ik snap het niet: wat vraag ik?",
+    "instruction": "Lees wat er gebeurt en kies uit vier vraagkaarten. Schrijf het cijfer op."
+  },
+  "G2-656": {
+    "title": "Luisteren met een luisterdoel",
+    "instruction": "Omcirkel de goede plaatjes. Schrijf bij de tweede keer één woord op."
+  },
+  "G2-657": {
+    "title": "Rollen in een groepje: wie doet wat?",
+    "instruction": "Lees de vier rolkaarten. Omcirkel wie het zegt en praat daarna in je groepje."
+  },
+  "G2-659": {
+    "title": "Vriendelijk vragen: hoe klinkt mijn zin?",
+    "instruction": "Omcirkel de vriendelijke vraag. Kies daarna alsjeblieft of alstublieft."
+  },
+  "G2-927": {
+    "title": "Leg het uit: eerst, dan, daarna, tot slot",
+    "instruction": "Zet de vijf stappen in de goede volgorde en leg ze uit aan je maatje."
+  },
+  "G2-642": {
+    "title": "Goed overschrijven in vijf stappen",
+    "instruction": "Lees, onthoud, dek af, schrijf en kijk na. Doe dat bij elk groepje woorden."
+  },
+  "G2-638": {
+    "title": "Vertellen, vragen of uitroepen?",
+    "instruction": "Lees de zin hardop. Schrijf een punt, een vraagteken of een uitroepteken."
+  },
+  "G1-594": {
+    "title": "Twee zinnen plakken met en, maar, want en dus",
+    "instruction": "Welk woord past tussen de twee zinnen? Kies uit drie woorden."
+  },
+  "G2-639": {
+    "title": "Lidwoorden: de, het en een",
+    "instruction": "Schrijf elk woord met de of het en ook met een."
+  },
+  "G2-922": {
+    "title": "Voor het lezen: titel, plaatje en soort tekst",
+    "instruction": "Wat voor tekst is het en waar gaat hij over? Kies en vertel hoe je het weet."
+  },
+  "G2-713": {
+    "title": "Een film in je hoofd: teken wat je leest",
+    "instruction": "Lees de zes zinnen, zet de strepen en teken precies wat er staat."
+  },
+  "G2-674": {
+    "title": "Een gedicht: strofe, regel en rijm",
+    "instruction": "Nummer de regels, kleur de rijmwoorden en beantwoord de vragen."
+  },
+  "G2-675": {
+    "title": "Een gedicht uit je hoofd leren",
+    "instruction": "Leer het gedicht stap voor stap. Schrijf ook de rijmwoorden op."
+  },
+  "G2-653": {
+    "title": "Lezen in woordgroepjes, over de regel heen",
+    "instruction": "Zet een boogje als de zin doorgaat. Lees de woorden tussen twee strepen in één keer."
+  },
+  "G2-654": {
+    "title": "Samen lezen: de een leest, de ander helpt",
+    "instruction": "Lees de tekst om de beurt en help elkaar met de tips. Vertel wat goed ging."
+  },
+  "G2-930": {
+    "title": "Voorlezen met tekens: pauze, hard en zacht",
+    "instruction": "Kleur de geluidswoorden en kies hoe je elke zin voorleest."
+  },
+  "G2-640": {
+    "title": "Alle kleine schrijfletters",
+    "instruction": "Trek de letters over en schrijf ze daarna zelf aan elkaar."
+  },
+  "G2-929": {
+    "title": "Potlood, balpen of vulpen? Leesbaar schrijven",
+    "instruction": "Schrijf de rijen. Kijk daarna goed: wat kan beter aan dit schrift?"
+  },
+  "G2-643": {
+    "title": "Maak het woord langer: hond of hont?",
+    "instruction": "Zeg het woord langer. Schrijf d, t, b of p en ook het lange woord."
+  },
+  "G2-920": {
+    "title": "Weetwoorden oefenen en maatjesdictee",
+    "instruction": "Zet elk woord in het goede vak. Doe daarna het maatjesdictee."
+  },
+  "G2-650": {
+    "title": "Hoe schrijf je dat? Vertel hoe je denkt",
+    "instruction": "Omcirkel wat je helpt en schrijf op hoe je dat uitlegt."
+  },
+  "G2-891": {
+    "title": "Sleutel, ladder en molen: woorden op el, er en en",
+    "instruction": "Zeg het woord in stukjes en schrijf het eind: el, er of en."
+  },
+  "G2-660": {
+    "title": "Kopjes en plaatjes helpen bij het lezen",
+    "instruction": "Zoek onder welk kopje het antwoord staat. Schrijf het cijfer op."
+  },
+  "G2-923": {
+    "title": "Moeilijk woord? Zo kom je erachter",
+    "instruction": "Wat helpt je bij het moeilijke woord en wat betekent het? Omcirkel allebei."
+  },
+  "G2-925": {
+    "title": "Waar vind ik het? Boek, website of poster",
+    "instruction": "Kies waar je gaat zoeken. Zoek daarna het antwoord in de tekst."
+  },
+  "G2-741": {
+    "title": "Schrijf een stappenplan",
+    "instruction": "Welke zin is een stap? Omcirkel. Schrijf dan een plan met vijf stappen."
+  },
+  "G2-662": {
+    "title": "Vertel over je dier met spiekkaartjes",
+    "instruction": "Maak van een zin steekwoorden. Vul daarna je eigen spiekkaartjes in."
+  },
+  "G2-651": {
+    "title": "Verzamelwoorden: wat hoort bij elkaar?",
+    "instruction": "Streep het woord door dat er niet bij hoort en schrijf het verzamelwoord op."
+  },
+  "G2-652": {
+    "title": "Eén woord, twee betekenissen",
+    "instruction": "Welk woord past in allebei de zinnen? Schrijf het op."
+  },
+  "G2-663": {
+    "title": "Naar de bibliotheek",
+    "instruction": "Bij welke kast moet je zijn? Schrijf het cijfer op en kies hoe je je gedraagt."
+  },
+  "G2-664": {
+    "title": "Mijn boek: titel, schrijver en hoofdpersoon",
+    "instruction": "Kijk goed naar het boek en beantwoord de vragen. Vul daarna je eigen boek in."
+  },
+  "G2-665": {
+    "title": "Mijn leeslogboek: wat lees ik?",
+    "instruction": "Lees het voorbeeld. Vul je eigen logboek in en schrijf wat er gebeurde."
+  },
+  "G2-666": {
+    "title": "Er was eens: zo herken je een sprookje",
+    "instruction": "Lees de twee sprookjes. Wat klopt bij welk sprookje? Kies ja of nee."
+  },
+  "G2-889": {
+    "title": "Twee keer Roodkapje: vergelijk de verhalen",
+    "instruction": "Lees de twee verhalen. Hoort de zin bij verhaal 1, bij verhaal 2 of bij allebei?"
+  },
+  "G2-668": {
+    "title": "Wat vind jij van het verhaal?",
+    "instruction": "Lees het verhaal en schrijf wat je ervan vindt. Gebruik het woord omdat."
+  },
+  "G2-412": {
+    "title": "Hoe ziet de hoofdpersoon eruit en hoe is hij?",
+    "instruction": "Kies uiterlijk of karakter. In welke zin van het verhaal lees je dat?"
+  },
+  "G2-714": {
+    "title": "Vragen op de regel en tussen de regels",
+    "instruction": "In de tekst of zelf nadenken? Kies en schrijf het antwoord op."
+  },
+  "G2-715": {
+    "title": "Vertel het belangrijkste: wie, waar, wat en het slot",
+    "instruction": "Schrijf steekwoorden op en vertel het verhaal in drie zinnen."
+  },
+  "G2-669": {
+    "title": "Iets meegemaakt: maak een plan en schrijf",
+    "instruction": "Waar hoort het steekwoord? Maak je eigen plan en schrijf je verhaal."
+  },
+  "G2-888": {
+    "title": "Een goed begin en een goed slot",
+    "instruction": "Lees het midden van het verhaal. Welk begin en welk slot passen? Kies uit vier."
+  },
+  "G2-670": {
+    "title": "Lees je tekst hardop en maak hem beter",
+    "instruction": "Zoek het woord dat ontbreekt en verander het begin van de zinnen."
+  },
+  "G2-672": {
+    "title": "Een uitnodiging schrijven",
+    "instruction": "Zoek op wat er in de uitnodiging staat. Schrijf er dan zelf een."
+  },
+  "G2-673": {
+    "title": "Een brief schrijven",
+    "instruction": "Lees de brief en kijk naar de envelop. Schrijf daarna zelf een korte brief."
   }
 }

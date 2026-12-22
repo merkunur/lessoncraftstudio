@@ -10,6 +10,9 @@
   },
   "sv-3-ma-brak": {
    "2:equal-shares-shapes": "[sv.review-1] The part repeats part 1 (which shape is cut into equal parts) and does not ask what the lesson teaches: knowing and naming halves, thirds and fourths."
+  },
+  "sv-f-sv-lyssnalekar": {
+   "K:rhyme#rim-memory": "[sv-units-k] A memory game to cut out: one card alone asks nothing; the rhymes stand in part 3."
   }
  },
  "dropType": {
@@ -1648,21 +1651,25 @@
    "instruction": {
     "K-741": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-742": "Lyssna och ringa in rätt bild.",
+    "K-743": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
     "K-744": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
    },
    "take": {
     "K-741": 2,
     "K-742": 2,
+    "K-743": 2,
     "K-744": 2
    },
    "seeds": {
     "K-741": 3,
     "K-742": 3,
+    "K-743": 3,
     "K-744": 3
    },
    "shapesOk": [
     "K-741",
     "K-742",
+    "K-743",
     "K-744"
    ]
   },
@@ -1855,19 +1862,23 @@
   "sv-f-sv-var-bok": {
    "instruction": {
     "K-951": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte.",
-    "K-919": "Lyssna. Ringa in bocken om det stämmer och krysset om det inte stämmer."
+    "K-919": "Lyssna. Ringa in bocken om det stämmer och krysset om det inte stämmer.",
+    "K-907": "Lyssna och ringa in rätt svar. Bock: stämmer. Kryss: stämmer inte."
    },
    "take": {
     "K-951": 2,
-    "K-919": 2
+    "K-919": 2,
+    "K-907": 2
    },
    "seeds": {
     "K-951": 3,
-    "K-919": 3
+    "K-919": 3,
+    "K-907": 3
    },
    "shapesOk": [
     "K-951",
-    "K-919"
+    "K-919",
+    "K-907"
    ]
   },
   "sv-f-ma-vardagsmatematik": {

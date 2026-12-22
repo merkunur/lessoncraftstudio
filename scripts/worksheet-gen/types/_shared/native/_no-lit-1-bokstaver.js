@@ -29,7 +29,7 @@ const CLOSE = { a: ['æ', 'au'], e: ['æ', 'i', 'y', 'ø', 'ei'], i: ['y', 'e', 
 const LONG = { aa: 'a', ee: 'e', ii: 'i', oo: 'o', uu: 'u', yy: 'y', 'ææ': 'æ', 'øø': 'ø', 'åå': 'å' };
 const toks = (w) => ((P[w] && P[w].g) || (WD[w] && WD[w][0]) || '').replace(/ˈ/g, '').split(' ').filter(Boolean).map((x) => x.split(':'));
 const snds = (w) => toks(w).map((x) => LONG[x[1]] || x[1]);
-const parts = (w) => toks(w).map((x) => x[0]);
+const parts = (w) => { const p = toks(w).map((x) => x[0]); if (!p.length) throw new Error(`no-lit-1: «${w}» has no sound row in no-lit-1-ord.js; its boxes would print empty`); return p; };
 const SND = (g) => (g === 'nk' ? 'ngk' : g);
 const steg = (w) => (P[w] ? P[w].n : WD[w] ? WD[w][1] : 99);
 /** does a child hear sound g in w? true, false, or null when a careful teacher could say both */
@@ -56,11 +56,15 @@ function hears(w, g) {
 /** pictures not shown yet on this page come first; what is taken is remembered */
 let SEEN = new Set(), TOOK = new Set();
 const take = (pool, k, v, salt, step) => { const r = [], add = (l) => { if (r.length < k) r.push(...X.deal(l.filter((w) => !r.includes(w)), k - r.length, v, salt, step === undefined ? k : step)); }; add(pool.filter((w) => !SEEN.has(w))); add(pool.filter((w) => !TOOK.has(w))); add(pool); r.forEach((w) => { SEEN.add(w); TOOK.add(w); }); return r; };
-const lesson = (n) => ({ n, gr: ORDER[n - 1], known: [].concat(...ORDER.slice(0, n)), st: STEG[n - 1] });
+/** hj = how many groups of hjerteord the class knows before the lesson (the order of the year: 1.8, 3.6, 5.5, 10.5) */
+const HJ_BEFORE = [0, 0, 1, 1, 1, 2, 2, 2, 3, 3, 3];
+const lesson = (n) => (picsOf(n), { n, gr: ORDER[n - 1], known: [].concat(...ORDER.slice(0, n)), st: STEG[n - 1], hj: HJ_BEFORE[n - 1] });
 const words = (L) => Object.keys(WD).filter((w) => WD[w][1] <= L.st);
 const has = (w, L) => parts(w).some((x) => L.gr.includes(x) || L.gr.includes(x[0]) && x[0] === x[1]);
 const fresh = (L) => words(L).filter((w) => has(w, L));
-const PICS = Object.keys(P);
+/** pictures of the lesson; d and g: no picture with a d or g that is written but not heard as d or g (fugl, hund, brød), nor elg, which many say with j */
+const ALL = Object.keys(P), stum = (w) => w === 'elg' || toks(w).some(([sp, so]) => /[dg]/.test(sp) && !/^[dg]$/.test(so)); let PICS = ALL;
+const picsOf = (n) => { PICS = n === 6 ? ALL.filter((w) => !stum(w)) : ALL; };
 const same = (a, b) => a === b || B.LIKT.some((s) => s.includes(a) && s.includes(b));
 const list = (gr) => (gr.length === 1 ? gr[0] : gr.slice(0, -1).join(', ') + ' og ' + gr[gr.length - 1]);
 
@@ -75,7 +79,7 @@ function header(L, size = 56) {
 
 /* ------------------------------------------------------------------ level 1 */
 /** pictures with a second name that may still decide a sound of these late lessons, once the class has named them */
-const NAMED = { ei: ['rein', 'bein', 'reir'], 'øy': ['øy', 'fløyte'], nk: ['skinke'], ng: [] };
+const NAMED = { ei: ['geit', 'rein', 'bein', 'reir'], 'øy': ['øy', 'fløyte'], nk: ['skinke'], ng: [] };
 const okPic = (w, g) => (!P[w].x || (NAMED[g] || []).includes(w)) && (toks(w).length <= 6 || w === 'papegøye' && g === 'øy');
 function hearCard(L, g, rng, v, i, o) {
   const yes = PICS.filter((w) => okPic(w, g) && hears(w, g) === true), no = PICS.filter((w) => okPic(w) && toks(w).length <= 5 && hears(w, g) === false);
@@ -145,10 +149,11 @@ function level2(L, rng, v) {
   const n = L.gr.length, sz = n > 3 ? 44 : n > 2 ? 48 : 60; let h = header(L);
   (B.VIT[L.n] || []).forEach(X.note);
   const cons = L.gr.filter((g) => !VOW.has(g)), vow = L.gr.filter((g) => VOW.has(g)), where = cons.filter((g) => ENDS.has(g)).slice(0, n > 3 ? 2 : 3), which = cons.filter((g) => !where.includes(g));
+  if (where.length) X.note('I oppgave 1 er venstre rute «først i ordet» og høyre rute «sist i ordet».');
   if (where.length) h += X.sec('Hvor hører du lyden: først eller sist? Sett et kryss.', () => where.map((g, i) => whereRow(L, g, rng, v, i, sz)).join(''), { gap: 5 });
   if (which.length) { let b = ''; h += X.sec(which[0].length > 1 ? 'Hører du ng eller nk? Sett ring rundt.' : 'Hvilken bokstav begynner ordet med? Sett ring rundt.', () => { b = (which[0].length > 1 ? which : which).map((g, i) => whichRow(L, g, rng, v + (which[0].length > 1 ? i * 3 : 0), i, sz) || hearCard(L, g, rng, v + 7, i, { w: W, sz, n: 6 })).join(''); return b; }, { gap: 5 }); }
   if (L.n === 1) h += X.sec('Hører du lyden i ordet? Sett ring rundt bildet.', () => X.grid(vow.map((g, i) => hearCard(L, g, rng, v + 3, i, { w: H2, sz: 46, n: 4 })), 2, 6), { gap: 5 });
-  else if (vow.length) h += X.sec(vow[0].length > 1 ? 'Hvilke to vokaler hører du? Sett ring rundt.' : 'Hvilken vokal hører du? Sett ring rundt.', () => vow.map((g, i) => whichRow(L, g, rng, v, i, sz) || hearCard(L, g, rng, v + 7, i, { w: W, sz, n: 6 })).join(''), { gap: 5 });
+  else if (vow.length) h += X.sec(vow[0].length > 1 ? 'Hvilken vokallyd hører du? Sett ring rundt.' : 'Hvilken vokal hører du? Sett ring rundt.', () => vow.map((g, i) => whichRow(L, g, rng, v, i, sz) || hearCard(L, g, rng, v + 7, i, { w: W, sz, n: 6 })).join(''), { gap: 5 });
   const pw = pictured(L);
   if (pw.length >= 4) {
     const it = take(pw, 4, v, 'velg'), pos = X.positions(rng, 4, 3); X.names(it);
@@ -164,16 +169,16 @@ function level2(L, rng, v) {
 const lydrett = (w) => !B.U_O.includes(w) && toks(w).every(([sp, so]) => sp === (LONG[so] || so) || sp.length > 1 && sp[0] === sp[1] || sp === 'nk') && !/r[tdnsl]/.test(w);
 function level3(L, rng, v) {
   const z = B.SETNING[L.n] || []; let h = header(L); (B.VIT[L.n] || []).forEach(X.note);
-  const ok = (w) => toks(w).length >= 2 && toks(w).length <= (L.n === 11 ? 6 : 5) && parts(w).some((x) => L.gr.includes(x)) && lydrett(w) && P[w].p && (!P[w].x || ['is', 'ris', 'bie', 'tre', 'sau', 'bein', 'øy', 'reir'].includes(w));
+  const ok = (w) => toks(w).length >= 2 && toks(w).length <= (L.n === 11 ? 6 : 5) && parts(w).some((x) => L.gr.includes(x)) && lydrett(w) && P[w].p && (!P[w].x || ['is', 'ris', 'bie', 'sau', 'bein', 'rein', 'øy', 'reir'].includes(w));
   const pool = PICS.filter(ok), full = pool.filter((w) => P[w].n <= L.st), n = 6;
   const src = L.n === 1 ? pool.filter((w) => toks(w).length <= 4 && P[w].n <= 5) : full.length >= 8 ? full : full.concat(X.deal(pool.filter((w) => !full.includes(w)), 14 - full.length, 1, 'til'));
   const it = balanced(L, src, n, v); X.names(it);
   const givenOf = (w) => parts(w).map((x, i) => ([...new Set([...L.known, ...L.known.filter((c) => c.length === 1).map((c) => c + c)])].includes(x) && (x.length === 1 || L.st >= 11) ? -1 : i)).filter((i) => i >= 0);
   const some = it.some((w) => givenOf(w).length);
-  h += X.sec(some ? 'Si ordet lyd for lyd. Skriv bokstavene som mangler.' : L.gr.includes('nk') ? 'Si ordet. Skriv ng og nk i den brede ruta.' : 'Si ordet lyd for lyd. Skriv én lyd i hver rute.', () => X.grid(it.map((w) => X.card(X.row(X.fig(P[w].p, 54) + X.sounds(parts(w), givenOf(w), { h: 40, w: toks(w).length > 5 ? 28 : toks(w).length > 4 ? 32 : 36 }), 12), H2, 64, 'padding:0 12px;')), 2, 6), { gap: 5 });
+  h += X.sec(some ? 'Si ordet lyd for lyd. Skriv bokstavene som mangler.' : L.gr.includes('nk') ? 'Si ordet. Skriv ng og nk i den brede ruta.' : 'Si ordet lyd for lyd. Skriv én lyd i hver rute.', () => X.grid(it.map((w) => X.card(X.row(X.fig(P[w].p, 54) + X.sounds(parts(w), givenOf(w), { h: 40, w: toks(w).length > 5 ? 28 : toks(w).length > 4 ? 32 : 36 }), 12), H2, 61, 'padding:0 12px;')), 2, 6), { gap: 5 });
   if (z.length >= 3) {
     const all3 = X.rot(X.deal(z, 99, 1, 'set'), (v - 1) * 3), s3 = all3.filter((x, i) => all3.findIndex((y) => y[1] === x[1]) === i).slice(0, 3), pos = X.positions(rng, 3, 3);
-    h += X.sec('Les setningen. Sett ring rundt bildet som passer.', () => X.col(s3.map(([s, w], i) => { const cand = PICS.filter((x) => !P[x].x && x !== w && !same(x, w) && P[x].p !== P[w].p && !s.toLowerCase().includes(x) && toks(x).length <= 5 && (snds(x)[0] === snds(w)[0] || snds(x).some((q) => VOW.has(q) && snds(w).includes(q)))); const o = X.place(rng, w, X.deal(cand, 2, v, s), pos[i]); X.names([w].concat(o.opts.filter((q) => q !== w))); return X.card(X.row(X.num(i) + `<div style="width:372px;display:flex">${X.t(s, 21)}</div>` + X.pick(o.opts.map((q) => ({ html: X.fig(P[q].p, 44), text: q })), o.right, { h: 52, minW: 62, pad: 2, gap: 9, cls: 'no-pos', calc: `setbilde:${s}` }), 10), W, 60, 'padding:0 12px;'); }).join(''), 6), { gap: 5 });
+    h += X.sec('Les setningen. Sett ring rundt bildet som passer.', () => X.firstTogether(s3.map((x) => x[0])) + X.col(s3.map(([s, w], i) => { const cand = PICS.filter((x) => !P[x].x && x !== w && !same(x, w) && P[x].p !== P[w].p && !s.toLowerCase().includes(x) && toks(x).length <= 5 && (snds(x)[0] === snds(w)[0] || snds(x).some((q) => VOW.has(q) && snds(w).includes(q)))); const o = X.place(rng, w, X.deal(cand, 2, v, s), pos[i]); X.names([w].concat(o.opts.filter((q) => q !== w))); return X.card(X.row(X.num(i) + `<div style="width:372px;display:flex">${X.t(s, 21)}</div>` + X.pick(o.opts.map((q) => ({ html: X.fig(P[q].p, 44), text: q })), o.right, { h: 52, minW: 62, pad: 2, gap: 9, cls: 'no-pos', calc: `setbilde:${s}` }), 10), W, 60, 'padding:0 12px;'); }).join(''), 6), { gap: 5 });
   } else h += X.sec('Lytt godt. Sett ring rundt ordet du hører.', () => listenRows(L, rng, v, 4, ['sol', 'is', 'sil', 'lo', 'si']));
   const d = L.n === 1 ? X.rot(['sol', 'is', 'lo', 'si'], v) : (() => { const seen = new Set(X.page().printed.join(' ').toLowerCase().split(/[^a-zæøå]+/)), f = (l) => l.filter((w) => w.length > 1 && w.length < 7 && lydrett(w) && !it.includes(w) && !seen.has(w)), a = f(fresh(L)); return X.deal(a.length >= 5 ? a : a.concat(f(words(L)).filter((w) => !a.includes(w))).slice(0, 7), 4, v, 'diktat'); })();
   X.readAloud('Diktat', d.map((w, i) => `${i + 1}. ${w}`).join('   '));
@@ -195,7 +200,7 @@ const RS = [['Taxien er gul.', 'drosje', ['buss', 'tog', 'bil']], ['Max tar en k
 function rare(level, rng, v) {
   const gr = ORDER[8], L = lesson(9); let h = '';
   const names = X.row(gr.map((g) => X.cream(X.col(`<span class="no-t" data-dk-box data-no-letter="${g}" style="font-size:32px;line-height:38px;text-align:center">${up(g)} ${g}</span>` + X.small(B.NAVN[g]), 0, 'align-items:center'), 128, 66, 'justify-content:center;')).join(''), 8.75);
-  X.note('C, q, w, x og z står mest i navn og i ord vi har lånt. Lydene kjenner barna fra før: c som s eller k, q som k, w som v, x som ks, z som s.');
+  X.note('C, q, w, x og z står mest i navn og i ord vi har lånt. Lydene kjenner barna fra før: c som s eller k, q som k, w som v, x som ks og z som s (i pizza sier vi ts).');
   X.note('Bokstavnavnene er se, ku, dobbelt-ve, eks og sett.');
   h += names;
   const hunt = (n) => { const it = X.deal(RORD.filter((x) => x[1].length === 1), n, v, 'jakt' + level), pos = X.positions(rng, n, 3); X.readAloud(`Les ordene i oppgave ${X.page().sec + 1} for barna`, it.map((x) => x[0]).join(', ')); return X.sec('Hvilken sjelden bokstav er i ordet? Sett ring rundt.', () => X.grid(it.map(([w, c], i) => { const o = X.place(rng, c, X.deal(gr.filter((q) => q !== c), 2, v + i, w), pos[i]); return X.card(X.row(`<div style="width:126px">${X.t(w, 22, { read: false })}</div>` + X.pick(o.opts, o.right, { fs: 20, h: 34, minW: 46, pad: 4, read: false, calc: 'sjelden:' + w }), 8), H2, 50, 'padding:0 12px;'); }), 2, 6)); };
@@ -213,21 +218,25 @@ function rare(level, rng, v) {
     h += X.sec('Les ordet, og skriv det flere ganger.', () => X.word1(X.nth(['taxi', 'kiwi', 'zoo'], v), { h: 52 }));
   } else {
     const s3 = X.deal(RS, 3, v, 'rs', 1), pos = X.positions(rng, 3, 3);
-    h += X.sec('Les setningen. Sett ring rundt bildet som passer.', () => X.col(s3.map(([s, w, ws], i) => { const o = X.place(rng, w, X.deal(ws, 2, v, s), pos[i]); return X.card(X.row(X.num(i) + `<div style="width:340px;display:flex">${X.t(s, 21)}</div>` + X.pick(o.opts.map((q) => ({ html: X.fig(P[q].p, 48), text: q })), o.right, { h: 56, minW: 70, pad: 2, gap: 10, cls: 'no-pos', calc: `setbilde:${s}` }), 10), W, 64, 'padding:0 12px;'); }).join(''), 6));
+    h += X.sec('Les setningen. Sett ring rundt bildet som passer.', () => X.firstTogether(s3.map((x) => x[0])) + X.col(s3.map(([s, w, ws], i) => { const o = X.place(rng, w, X.deal(ws, 2, v, s), pos[i]); return X.card(X.row(X.num(i) + `<div style="width:340px;display:flex">${X.t(s, 21)}</div>` + X.pick(o.opts.map((q) => ({ html: X.fig(P[q].p, 48), text: q })), o.right, { h: 56, minW: 70, pad: 2, gap: 10, cls: 'no-pos', calc: `setbilde:${s}` }), 10), W, 64, 'padding:0 12px;'); }).join(''), 6));
     const pairs = X.deal([['taxi', 'ta-i', 'x'], ['kiwi', 'ki-i', 'w'], ['zoo', '-oo', 'z'], ['xylofon', '-ylofon', 'x'], ['cirka', '-irka', 'c'], ['quiz', '-uiz', 'q']], 4, v, 'mg'); X.readAloud(`Si ordene i oppgave ${X.page().sec + 1}`, pairs.map((x) => x[0]).join(', '));
     h += X.sec('Lytt til ordet. Skriv bokstaven som mangler.', () => X.grid(pairs.map(([w, gap, c], i) => { const [a, b] = gap.split('-'); return X.card(X.row(X.num(i) + X.row((a ? X.t(a, 26, { read: false }) : '') + X.ans(c, { w: 38, h: 42, calc: 'mangler:' + w, keyText: `${c} (${w})` }) + X.t(b, 26, { read: false }), 4), 12), H2, 58, 'padding:0 14px;'); }), 2, 6));
     X.note('Den tomme ruta har plass til én av bokstavene øverst på arket. Barn som skriver taksi eller soo, har hørt riktig: vis hvilken bokstav vi bruker.');
     h += X.sec('Kjenner du noen med en sjelden bokstav i navnet? Skriv navnet.', () => X.lines(1, { h: 54 }));
-    h += X.sec('Tegn noe som begynner med z, w eller c.', () => X.draw('', 90));
+    h += X.sec('Tegn noe som begynner med z, w eller c.', () => X.draw('', 64), { grow: true });
   }
   return h;
 }
 
 const LEVEL = { 1: level1, 2: level2, 3: level3 };
-const AIM = { 1: (L) => `Eleven hører lydene ${list(L.gr)} i ord, finner bokstavene blant andre bokstaver og skriver dem.`, 2: (L) => `Eleven hører hvor eller hvilken lyd det er, leser ord med ${list(L.gr)} og skriver dem av.`, 3: (L) => `Eleven deler et ord i lyder, skriver det selv og leser setninger med ${list(L.gr)}.` };
-const HINT = { 1: 'Si ordet sakte og hold på lyden: mmmus. Lyder som p, t, k, b, d og g kan ikke holdes; si dem korte.', 2: 'La eleven si ordet og løfte en finger når lyden kommer. Da er det lett å høre om den er først eller sist.', 3: 'Si ordet, del det i lyder sammen og legg en finger på en rute for hver lyd, før eleven skriver.' };
+const WHERE = (L) => L.gr.some((g) => !VOW.has(g) && ENDS.has(g));
+const AIM = { 1: (L) => `Eleven hører lydene ${list(L.gr)} i ord, finner bokstavene blant andre bokstaver og skriver dem.`, 2: (L) => `${WHERE(L) ? 'Eleven hører om lyden kommer først eller sist i ordet' : 'Eleven hører hvilken lyd det er'}, leser ord med ${list(L.gr)} og skriver dem av.`, 3: (L) => (L.n === 1 ? 'Eleven deler et ord i lyder, skriver det selv og leser ord med s, o, l og i.' : `Eleven deler et ord i lyder, skriver det selv og leser setninger med ${list(L.gr)}.`) };
+const AIM_RARE = { 1: 'Eleven kjenner igjen bokstavene c, q, w, x og z, sier navnene og skriver dem.', 2: 'Eleven finner c, q, w, x og z i ord og navn, leser ord med dem og skriver dem av.', 3: 'Eleven leser setninger med sjeldne bokstaver og skriver bokstaven som mangler: c, q, w, x eller z.' };
+/** a sound of the lesson itself that can be held */
+const HOLD = [['sssol'], ['mmmus'], ['nnnese', 't'], ['vvvaffel', 'b'], ['fffisk', 'k'], ['øøøre', 'd og g'], ['jjjente', 'p'], ['yyy'], null, ['øyyy'], ['ringngng']];
+const HINT = { 1: (L) => { const [w, stop] = HOLD[L.n - 1]; return `Si ordet sakte og hold på lyden: ${w}.${stop ? ` ${stop[0].toUpperCase() + stop.slice(1)} kan ikke holdes; si ${stop.length > 1 ? 'dem' : 'den'} kort.` : ''}`; }, 2: () => 'La eleven si ordet og løfte en finger når lyden kommer.', 3: (L) => 'Si ordet, del det i lyder sammen og legg en finger på en rute for hver lyd, før eleven skriver.' + (L.n === 11 ? ' Ng er én lyd. I nk-ruta hører dere to: ng og k.' : '') };
 function build(n, { difficulty }, ctx) {
   const L = lesson(n), short = n === 9 ? 'c, q, w, x og z' : list(L.gr);
-  return X.buildPage('bokstav', { stage: L.st, short, known: L.known.join(' '), sign: true, root: { minH: 722 }, fn: ({ level, v }, rng) => { SEEN = new Set(L.gr.map((g) => B.NOKKEL[g]).filter(Boolean)); TOOK = new Set(); return n === 9 ? rare(level, rng, v) : LEVEL[level](L, rng, v); }, aim: () => AIM[difficulty](L), hint: n === 9 ? 'Barna trenger bare å kjenne igjen disse bokstavene. De fleste møter dem først i navn.' : HINT[difficulty] }, { difficulty }, ctx, {});
+  return X.buildPage('bokstav', { stage: L.st, hj: L.hj, short, known: L.known.join(' '), sign: true, root: { minH: 722, ring: n === 4 }, fn: ({ level, v }, rng) => { SEEN = new Set(L.gr.map((g) => B.NOKKEL[g]).filter(Boolean)); TOOK = new Set(); return n === 9 ? rare(level, rng, v) : LEVEL[level](L, rng, v); }, aim: () => (n === 9 ? AIM_RARE[difficulty] : AIM[difficulty](L)), hint: n === 9 ? 'Barna trenger bare å kjenne igjen disse bokstavene. De fleste møter dem først i navn.' : HINT[difficulty](L) }, { difficulty }, ctx, {});
 }
 module.exports = { build, ORDER, STEG, lesson, words, fresh, hears, parts, snds, toks, near, VOW, list, same, lydrett, steg, up, writeLane, RORD, B };

@@ -103,8 +103,8 @@
     },
     {
      "point": "2:three-consonants",
-     "id": "drie-medeklinkers-bij-elkaar-strik-en-herfst",
-     "title": "Drie medeklinkers bij elkaar: strik en herfst",
+     "id": "drie-medeklinkers-bij-elkaar-strik-en-worst",
+     "title": "Drie medeklinkers bij elkaar: strik en worst",
      "line": "K6.B",
      "slo": "T3",
      "kind": "needs",
@@ -323,7 +323,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Spelling groep 4: open en gesloten lettergreep | Lessen",
-   "metaDescription": "{L} lessen in {W} weken spelling van de klankgroepen: de laatste klank horen, ramen met één a, bommen met dubbel m, bomen of bommen, meervouden en een zinnendictee.",
+   "metaDescription": "{L} lessen in {W} weken spelling van de klankgroepen: de laatste klank horen, ramen met één a, katten met dubbel t, manen of mannen, meervouden en een zinnendictee.",
    "weeks": 3,
    "points": [
     {
@@ -346,8 +346,8 @@
     },
     {
      "point": "2:double-consonant-after-short-vowel",
-     "id": "bommen-katten-en-bussen-een-dubbele-medeklinker",
-     "title": "Bommen, katten en bussen: een dubbele medeklinker",
+     "id": "katten-sokken-en-bussen-een-dubbele-medeklinker",
+     "title": "Katten, sokken en bussen: een dubbele medeklinker",
      "line": "K6.B",
      "slo": "T3",
      "kind": "needs",
@@ -355,8 +355,8 @@
     },
     {
      "point": "2:open-or-closed",
-     "id": "bomen-of-bommen-kies-en-leg-uit",
-     "title": "Bomen of bommen? Kies en leg uit",
+     "id": "manen-of-mannen-kies-en-leg-uit",
+     "title": "Manen of mannen? Kies en leg uit",
      "line": "K6.B",
      "slo": "T3 T1",
      "kind": "needs",
@@ -698,7 +698,7 @@
     {
      "point": "2:practise-learning-words",
      "id": "weetwoorden-oefenen-overschrijven-en-maatjesdictee",
-     "title": "Weetwoorden oefenen: overschrijven en maatjesdictee",
+     "title": "Weetwoorden oefenen en maatjesdictee",
      "line": "K6.B",
      "slo": "T3",
      "kind": "sibling",
@@ -997,7 +997,7 @@
     {
      "point": "2:two-versions-of-a-tale",
      "id": "twee-keer-roodkapje-vergelijk",
-     "title": "Twee keer Roodkapje: vergelijk",
+     "title": "Twee keer Roodkapje: vergelijk de verhalen",
      "line": "K2.B",
      "slo": "L3",
      "kind": "sibling",
@@ -1239,7 +1239,7 @@
     {
      "point": "2:true-story-plan-draft",
      "id": "iets-wat-ik-heb-meegemaakt-plannen-en",
-     "title": "Iets wat ik heb meegemaakt: plannen en schrijven",
+     "title": "Iets meegemaakt: maak een plan en schrijf",
      "line": "K3.B",
      "slo": "S1 S2",
      "kind": "sibling",

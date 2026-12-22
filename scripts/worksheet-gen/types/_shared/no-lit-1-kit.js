@@ -17,6 +17,8 @@
 'use strict';
 const S = require('./su-de-1-kit.js');
 const TP = require('../../primitives/trace-path.js');
+const HJ = require('../../data/literacy/no-lit-1-hjerteord.js');
+const LETTER = require('../../data/tracing/letter-strokes.js');
 
 const K = S.K, T = S.T, W = S.W, esc = S.esc;
 const CSS = S.CSS + `
@@ -34,7 +36,7 @@ const CSS = S.CSS + `
 
 /* ------------------------------------------------------------------ the page */
 let PG = null;
-function start(level, rng, o = {}) { S.startPage(o.variant || 1); PG = { lv: level, rng, v: Number(o.variant) || 1, sec: 0, letter: 0, row: null, keys: [], open: [], read: [], printed: [], sign: !!o.sign, sf: Number(o.sign) > 1 ? Number(o.sign) : 0, signs: 0, names: [], together: [], stage: o.stage || 0 }; return PG; }
+function start(level, rng, o = {}) { S.startPage(o.variant || 1); PG = { lv: level, rng, v: Number(o.variant) || 1, sec: 0, letter: 0, row: null, keys: [], open: [], read: [], printed: [], sign: !!o.sign, sf: Number(o.sign) > 1 ? Number(o.sign) : 0, signs: 0, names: [], together: [], stage: o.stage || 0, hj: o.hj === undefined ? 4 : o.hj }; return PG; }
 /** a numbered exercise: the heading first, so that its items take the right number; the exercise stays one block */
 const sec = (title, f, o = {}) => { PG.sec++; PG.letter = 0; PG.row = null; PG.mark = PG.keys.length; const h = S.part(PG.sec, title); PG.inside = true; const body = f(); PG.inside = false; PG.row = null; const g = o.grow ? 100 : roomy(body); return `<div class="no-sec" style="display:flex;flex-direction:column;gap:${o.gap || 7}px;width:${W}px${g ? `;flex:${g} 1 auto` : ''}">${h}${body}</div>`; };
 /** how many rows of cards a section has: a page with room left makes these rows higher instead of leaving empty bands */
@@ -162,12 +164,45 @@ const nth = (list, v) => list[(v - 1) % list.length];
 /* ------------------------------------------------------------------ writing: trykkskrift on school lines */
 const lane = (svg, w, h, attrs = '') => `<div data-dk-box data-lc-open="1"${attrs} style="line-height:0;flex-shrink:0;width:${w}px;height:${h}px;overflow:hidden">${svg}</div>`;
 const gH = (h) => Math.round(h * 0.6);
+/** Norwegian trykkskrift writes J without the bar on top: the bar is taken out of the drawn letter */
+const J2 = LETTER.glyphFor('J').strokes, J_BAR = J2[0].d;
+const noBar = (svg) => svg.replace(/<path d="([^"]*)"[^>]*\/>(?=<path d="([^"]*)")/g, (m, d, next) => (d === J_BAR && next === J2[1].d ? '' : m));
+/**
+ * How the letter is written: a pale letter in a small box, an arrow along each stroke and the numbers 1, 2, 3 where the letter
+ * has more than one stroke. The writing lane beside it carries no dots or arrows, so nothing covers a small letter.
+ */
+const sample = (d) => { const n = (d.match(/-?[\d.]+/g) || []).map(Number), r = [[n[0], n[1]]]; if (/L/.test(d)) { for (let i = 2; i + 1 < n.length; i += 2) r.push([n[i], n[i + 1]]); return r; } let [px, py] = r[0]; for (let i = 2; i + 5 < n.length; i += 6) { const [a, b, c, e, x, y] = n.slice(i, i + 6); for (const q of [0.25, 0.5, 0.75, 1]) { const u = 1 - q; r.push([u * u * u * px + 3 * u * u * q * a + 3 * u * q * q * c + q * q * q * x, u * u * u * py + 3 * u * u * q * b + 3 * u * q * q * e + q * q * q * y]); } px = x; py = y; } return r; };
+function strokeModel(text, w, h) {
+  const it = LETTER.textGlyphs(text).items[0], st = text === 'J' ? it.strokes.slice(1) : it.strokes, all = st.flatMap((s) => sample(s.d)), xs = all.map((q) => q[0]), ys = all.map((q) => q[1]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), many = st.length > 1, k = Math.min((h - (many ? 17 : 12)) / (y1 - y0), (w - (many ? 24 : 14)) / (x1 - x0), 0.66);
+  const X0 = w / 2 - (x0 + x1) / 2 * k, Y0 = h / 2 + (many ? 2 : 0) - (y0 + y1) / 2 * k, at = ([x, y]) => [X0 + x * k, Y0 + y * k], f1 = (n) => n.toFixed(1), C = T.coral, used = [];
+  const pale = st.map((s) => `<path d="${s.d}" transform="translate(${X0.toFixed(2)} ${Y0.toFixed(2)}) scale(${k.toFixed(4)})" fill="none" stroke="${T.grid}" stroke-width="${(6 / k).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round"/>`).join('');
+  const mid = [w / 2, Y0 + (y0 + y1) / 2 * k];
+  const inkNear = (q, r) => all.some((z) => { const m = at(z); return Math.hypot(m[0] - q[0], m[1] - q[1]) < r; });
+  const marks = st.map((s, i) => {
+    const P0 = sample(s.d).map(at), len = P0.reduce((l, q, j) => (j ? l + Math.hypot(q[0] - P0[j - 1][0], q[1] - P0[j - 1][1]) : 0), 0); let line = '';
+    if (len > 5) {
+      const stop = Math.min(len - 1, Math.max(7, len * 0.86)); let L = 0; const seg = [P0[0]];
+      for (let j = 1; j < P0.length && L < stop; j++) { const a = seg[seg.length - 1], b = P0[j], q = Math.hypot(b[0] - a[0], b[1] - a[1]); if (!q) continue; const f = Math.min(1, (stop - L) / q); seg.push([a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f]); L += q * f; }
+      const e = seg[seg.length - 1], back = seg.slice().reverse().find((q) => Math.hypot(q[0] - e[0], q[1] - e[1]) > 3) || seg[0], ang = Math.atan2(e[1] - back[1], e[0] - back[0]), hd = (r, z) => `${f1(e[0] + Math.cos(ang) * r - Math.sin(ang) * z)},${f1(e[1] + Math.sin(ang) * r + Math.cos(ang) * z)}`;
+      line = `<polyline points="${seg.map((q) => q.map(f1).join(',')).join(' ')}" fill="none" stroke="${C}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="${hd(3.6, 0)} ${hd(-1.4, 2.7)} ${hd(-1.4, -2.7)}" fill="${C}"/>`;
+    }
+    if (!many) return line;
+    let best = null; const a = P0[0], own = P0.find((q) => Math.hypot(q[0] - a[0], q[1] - a[1]) > 9) || P0[P0.length - 1];
+    for (let g = 0; g < 24; g++) for (const r of [8, 9.5, 11]) { const an = g * Math.PI / 12, q = [a[0] + Math.cos(an) * r, a[1] + Math.sin(an) * r]; if (q[0] < 4 || q[0] > w - 4 || q[1] < 5 || q[1] > h - 5) continue; const cost = r + (inkNear(q, 6.6) ? 40 : 0) + (used.some((u) => Math.hypot(u[0] - q[0], u[1] - q[1]) < 9) ? 60 : 0) - Math.hypot(q[0] - mid[0], q[1] - mid[1]) * 0.15 + Math.hypot(q[0] - own[0], q[1] - own[1]) * 0.35; if (!best || cost < best.cost) best = { q, cost }; }
+    const q = best ? best.q : a; used.push(q);
+    return line + `<text x="${f1(q[0])}" y="${f1(q[1] + 3.4)}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="${T.ink}">${i + 1}</text>`;
+  }).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" data-no-guides="${st.length}">${pale}${marks}</svg>`;
+}
+/** the lane of the shared primitive without its start points and arrow heads */
+const bare = (svg) => noBar(svg).replace(/<circle [^>]*\/>/g, '').replace(/<polygon [^>]*\/>/g, '');
 /** n empty writing lines */
 const lines = (n, o = {}) => { const h = o.h || 46, w = Math.round(o.w || W); return col(Array.from({ length: n }, () => lane(TP.writingRow({ w, h, glyphH: gH(h), xHeight: true }).svg, w, h, ` data-no-lines="1"${o.write ? ` data-no-write="${esc(o.write)}"` : ''}`)).join(''), o.gap || 3); };
 /** one writing line with a word printed on it: solid (to copy) or dashed (to trace) */
-const word1 = (text, o = {}) => { const h = o.h || 46, w = Math.round(o.w || W); return lane(TP.strokeWordLane({ text, w, h, glyphH: gH(h), reps: 1, stack: true, modelless: !!o.trace }).svg, w, h, ` data-no-lane="${esc(text)}"${o.trace ? ' data-no-write="' + esc(text) + '"' : ' data-no-model="1"'}`); };
-/** a letter: a solid one, then dashed ones with start point and arrow, then `empty` free places */
-const letterLane = (text, o = {}) => { const h = o.h || 62, w = Math.round(o.w || W); if (o.plain) return lane(TP.strokeWordLane({ text, w, h, glyphH: Math.round(h * 0.56), reps: 3 }).svg, w, h, ` data-no-lane="${esc(text)}"`); return lane(TP.strokeLetterLane({ text, w, h, glyphH: Math.round(h * 0.56), reps: o.reps || 6, emptyCount: o.empty === undefined ? 2 : o.empty, lowercase: text === text.toLowerCase() }).svg, w, h, ` data-no-lane="${esc(text)}"`); };
+const word1 = (text, o = {}) => { const h = o.h || 46, w = Math.round(o.w || W); return lane(noBar(TP.strokeWordLane({ text, w, h, glyphH: gH(h), reps: 1, stack: true, modelless: !!o.trace }).svg), w, h, ` data-no-lane="${esc(text)}"${o.trace ? ' data-no-write="' + esc(text) + '"' : ' data-no-model="1"'}`); };
+/** a letter: how it is written (arrows and numbers), then a solid one, dashed ones and `empty` free places */
+const letterLane = (text, o = {}) => { const h = o.h || 62, w = Math.round(o.w || W); if (o.plain) return lane(TP.strokeWordLane({ text, w, h, glyphH: Math.round(h * 0.56), reps: 3 }).svg, w, h, ` data-no-lane="${esc(text)}"`); const m = h > 54 ? 60 : 52, lw = w - m - 4; return row(`<div data-dk-box data-no-strokes="${esc(text)}" style="line-height:0;flex-shrink:0;width:${m}px;height:${h}px">${strokeModel(text, m, h)}</div>` + lane(bare(TP.strokeLetterLane({ text, w: lw, h, glyphH: Math.round(h * 0.56), reps: o.reps || 6, emptyCount: o.empty === undefined ? 2 : o.empty, lowercase: text === text.toLowerCase() }).svg), lw, h, ` data-no-lane="${esc(text)}"`), 4); };
 
 /* ------------------------------------------------------------------ the teacher's page */
 const note = (s) => { PG.open.push(s); };
@@ -175,6 +210,11 @@ const readAloud = (label, s) => { PG.read.push({ label, text: s }); };
 const names = (list) => { if (!list.length) return; const q = PG.inside ? PG.sec : PG.sec + 1, o = PG.names.find((x) => x[0] === q); if (o) o[1].push(...list); else PG.names.push([q, [...list]]); };
 /** words the class reads together before the child reads alone (printed on the page in a small frame) */
 const together = (list) => { PG.together.push(...list); return cream(row(small(list.length === 1 ? 'Les dette ordet sammen først:' : 'Les disse sammen først:') + list.map((w) => `<span class="no-t" data-dk-box data-no-together="${esc(w)}" style="font-size:18px;line-height:23px">${esc(w)}</span>`).join(''), 20), W, 38, 'padding:0 14px;'); };
+/** the hjerteord of these sentences that no lesson has taught yet (PG.hj = how many of the four groups are taught before this page) */
+const FREE = ['et', 'min', 'der', 'skal', 'hei', 'glad'];
+const heartsIn = (texts, groups, stage) => { const taught = new Set(HJ.slice(0, groups).flatMap((g) => Object.keys(g.ord))), all = new Set(HJ.flatMap((g) => Object.keys(g.ord)).concat(stage < 10 ? FREE : [])); return [...new Set(texts.join(' ').toLowerCase().split(/[^a-zæøå]+/))].filter((w) => all.has(w) && !taught.has(w)); };
+/** a frame above the sentences with the words the class reads together first; '' when every word is taught */
+const firstTogether = (texts) => { const l = heartsIn(texts, PG.hj, PG.stage); return l.length ? together(l) : ''; };
 function teacher(titleText, aim, hint = '') {
   const byPart = {};
   for (const [L, k, r] of PG.keys) { const q = L.replace(/[a-z]+\d*$/, ''), l = (byPart[q] = byPart[q] || []), z = l[l.length - 1]; if (r && z && z.r === r) z.k.push(k); else l.push({ r, k: [k] }); }
@@ -189,7 +229,7 @@ function teacher(titleText, aim, hint = '') {
   return [{ title: 'Til læreren: ' + titleText, bodyHtml: K.teacherPage(titleText, parts).bodyHtml }];
 }
 /** the root of a page: at least 660 px tall, the exercises spread over it */
-const root = (mode, inner, o = {}) => `<div class="dk-root" data-ws-content data-dk="c3-no1-${mode}" data-lc-band="G1" data-no-stage="${PG.stage}"${o.known ? ` data-no-known="${esc(o.known)}"` : ''} lang="no" style="display:flex;flex-direction:column;justify-content:space-between;gap:${o.gap || 10}px;width:${W}px;min-height:${o.minH || 668}px"><style>${CSS}</style>${inner}</div>`;
+const root = (mode, inner, o = {}) => `<div class="dk-root" data-ws-content data-dk="c3-no1-${mode}" data-lc-band="G1" data-no-stage="${PG.stage}"${o.known ? ` data-no-known="${esc(o.known)}"` : ''} lang="no" style="display:flex;flex-direction:column;justify-content:space-between;gap:${o.gap || 10}px;width:${W}px;min-height:${o.minH || 668}px"><style>${CSS}${o.ring ? '.ws-head{padding-top:7px}' : ''}</style>${inner}</div>`;
 /** an open drawing place that takes the room that is left */
 const draw = (label, minH = 90) => `<div data-lc-open="1" style="display:flex;flex:1 1 auto;min-height:${minH}px">${K.drawBox(W, minH, label, '', 'flex:1 1 auto')}</div>`;
 const drawRow = (labels, h) => row(labels.map((s) => `<div data-lc-open="1" style="display:flex">${K.drawBox(Math.floor((W - (labels.length - 1) * 10) / labels.length), h, s)}</div>`).join(''), 10);
@@ -209,6 +249,10 @@ function noVerifyInPage() {
   R.querySelectorAll('[data-no-box]').forEach((e) => { if (rect(e).height < 30 || rect(e).width < 26) f.push('an answer box too small'); });
   R.querySelectorAll('.l2-card').forEach((c) => { const u = rect(c); c.querySelectorAll('[data-dk-box]').forEach((e) => { const r = rect(e); if (r.width > 1 && (r.bottom > u.bottom + 1 || r.right > u.right + 1)) f.push(`a box runs out of its card: "${e.textContent.slice(0, 30)}"`); }); });
   R.querySelectorAll('[data-s1-slot]').forEach((e) => f.push('an open picture slot: ' + e.dataset.s1Slot));
+  // a title never breaks inside a word
+  document.querySelectorAll('.ws-title').forEach((h) => { const w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) for (const m of n.data.matchAll(/[^\s\u00a0]+/g)) { const g = document.createRange(); g.setStart(n, m.index); g.setEnd(n, m.index + m[0].length); if (new Set([...g.getClientRects()].map((r) => Math.round(r.top / 6))).size > 1) f.push('the title breaks inside a word: ' + m[0]); } });
+  // the ring of a big Å stays on the page
+  document.querySelectorAll('.ws-page').forEach((q) => { const h = q.querySelector('.ws-title'); if (h && /^Å/.test(h.textContent.trim()) && rect(h).top - rect(q).top < 6) f.push('the ring of Å in the title is cut off'); });
   const foreign = /\b(Zeichnung|Aufgabe|Lösung|Lehrkraft|Exercice|Corrigé|Dessin|Uppgift|Facit|Answer|Teacher|Opdracht|leerkracht|Antwoorden|och|inte|bokstäver)\b/.exec(document.body.textContent); if (foreign) f.push('a foreign word on a Norwegian page: ' + foreign[0]);
   return f;
 }
@@ -218,7 +262,7 @@ async function verifyAll(page) {
 }
 /** build one page: M = { fn, short, aim, hint, sign?, stage, root? } */
 function buildPage(mode, M, { difficulty }, ctx, extra) {
-  const v = Number(ctx.seedVariant || ctx.variant || 1); start(difficulty, ctx.rng, { variant: v, sign: M.sign, stage: M.stage });
+  const v = Number(ctx.seedVariant || ctx.variant || 1); start(difficulty, ctx.rng, { variant: v, sign: M.sign, stage: M.stage, hj: M.hj });
   const inner = M.fn({ level: difficulty, v, ...(extra || {}) }, ctx.rng);
   const keys = PG.keys.map((k) => k.slice()), read = PG.read.map((r) => r.text), words = [...new Set(PG.printed)];
   const hint = Array.isArray(M.hint) ? M.hint[difficulty - 1] : M.hint;
@@ -228,4 +272,4 @@ function buildPage(mode, M, { difficulty }, ctx, extra) {
 const levelSetWords = (m) => m.keys.map((k) => k[1]).concat(m.read, m.words);
 
 module.exports = { S, K, T, W, esc, CSS, SIGN, sec, start, nextLab, pushKey: pushRow, num, rowNum, shape, rows, rowName, t, p, small, snd, row, col, between, grid, card, cream, title, fig, pick, multi, ans, open, sounds, positions, unpat, place, window, deal, nth, rot, hash, keyOf,
-  lines, word1, letterLane, lane, note, readAloud, names, together, teacher, root, draw, drawRow, noVerifyInPage, verifyAll, buildPage, levelSetWords, page: () => PG };
+  lines, word1, letterLane, lane, note, readAloud, names, together, firstTogether, heartsIn, teacher, root, draw, drawRow, noVerifyInPage, verifyAll, buildPage, levelSetWords, page: () => PG };

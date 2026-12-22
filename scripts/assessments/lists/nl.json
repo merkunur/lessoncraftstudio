@@ -77,7 +77,6 @@
   "G1-131": "−1 \\d*[09] \\+1",
   "G1-444": "→[^→]*[\\u2212\\u2013-]",
   "G2-249": ":(3[5-9]|[45]\\d)$",
-  "G3-356": "−",
   "K-637": "^(1[6-9]|20) ",
   "K-632": "→ (\\d+\\|)*\\d*0(\\||$)",
   "G2-502": "\\d \\d (0 − \\d \\d [1-9]|1 − \\d \\d [2-9]|2 − \\d \\d [3-9]|3 − \\d \\d [4-9]|4 − \\d \\d [5-9]|5 − \\d \\d [6-9]|6 − \\d \\d [7-9]|7 − \\d \\d [89]|8 − \\d \\d 9)",
@@ -1158,30 +1157,6 @@
    "chopsticks",
    "earrings"
   ],
-  "G1-270": [
-   "cherry",
-   "cherries",
-   "plum",
-   "fig",
-   "lime",
-   "grapefruit",
-   "papaya",
-   "grape",
-   "grapes",
-   "socks",
-   "shoes",
-   "boots",
-   "mittens",
-   "gloves",
-   "slippers",
-   "sandals",
-   "sneakers",
-   "blocks",
-   "dice",
-   "skis",
-   "chopsticks",
-   "earrings"
-  ],
   "G1-369": [
    "cherry",
    "cherries",
@@ -1604,7 +1579,8 @@
   "G3-405": [
    1,
    2,
-   5,
+   3,
+   4,
    10
   ],
   "G1-123": [
@@ -1648,6 +1624,17 @@
    20
   ],
   "G1-104": [
+   9
+  ],
+  "G3-404": [
+   1,
+   2,
+   3,
+   4,
+   10
+  ],
+  "G3-483": [
+   7,
    9
   ]
  },
@@ -1851,6 +1838,12 @@
   "G2-518",
   "G2-209",
   "G2-210",
+  "G3-403",
+  "G3-404",
+  "G3-405",
+  "G3-483",
+  "G3-491",
+  "G1-270",
   "G3-489",
   "G3-320",
   "G3-340",
@@ -1877,7 +1870,8 @@
  },
  "distinctAnswers": [
   "G1-422",
-  "G1-114"
+  "G1-114",
+  "G1-574"
  ],
  "theme": {
   "K-037": "animals",
@@ -1973,12 +1967,12 @@
    "2:tangram-orientation": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
   },
   "nl2-keersommen-en-tafels": {
+   "2:equal-groups-times": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
    "2:arrays#keersommen-en-tafels": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
    "2:skip-count-3-4": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
    "3:mult-number-line": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
    "3:commutative": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
-   "3:times-tables#keersommen-en-tafels": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most.",
-   "3:times-tables#keersommen-en-tafels-4": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
+   "3:times-tables#keersommen-en-tafels": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
   },
   "nl2-eerlijk-delen-en-breuken": {
    "3:division-sharing": "[nl-math-checks] Length: a check of this grade has at most 5 short parts; this lesson practises the same kind of task or is not among those that show most."
@@ -2049,7 +2043,19 @@
   "G3-488": "De twee lengtes mogen in elke volgorde staan (bijvoorbeeld 6 × 8 of 8 × 6).",
   "G1-567": "Ook een andere som die bij het verhaal past, is goed (bijvoorbeeld 14 − 8 = 6 of 8 + 6 = 14).",
   "G1-568": "Ook een andere som die bij het verhaal past, is goed (bijvoorbeeld 14 − 8 = 6 of 8 + 6 = 14).",
-  "G1-569": "Ook een andere som die bij het verhaal past, is goed (bijvoorbeeld 14 − 8 = 6 of 8 + 6 = 14)."
+  "G1-569": "Ook een andere som die bij het verhaal past, is goed (bijvoorbeeld 14 − 8 = 6 of 8 + 6 = 14).",
+  "G2-509": "Ook een andere som die bij het verhaal past, is goed (bijvoorbeeld 82 − 17 = 65 of 17 + 65 = 82).",
+  "G2-510": "Ook een andere som die bij het verhaal past, is goed (bijvoorbeeld 82 − 17 = 65 of 17 + 65 = 82).",
+  "G2-512": "Ook een andere som die bij het verhaal past, is goed (bijvoorbeeld 82 − 17 = 65 of 17 + 65 = 82).",
+  "G2-518": "Ook een andere som die bij het verhaal past, is goed (bijvoorbeeld 82 − 17 = 65 of 17 + 65 = 82).",
+  "G1-438": "Andere sprongen mogen ook, als ze samen kloppen en het antwoord goed is.",
+  "G2-500": "Andere sprongen mogen ook, als ze samen kloppen en het antwoord goed is.",
+  "G2-501": "Andere sprongen mogen ook, als ze samen kloppen en het antwoord goed is.",
+  "G2-511": "Ook een andere volgorde van rekenen is goed, als de twee sommen kloppen en het antwoord goed is.",
+  "G3-485": "Ook een andere volgorde van rekenen is goed, als de twee sommen kloppen en het antwoord goed is.",
+  "G2-472": "Ook andere munten zijn goed, als ze samen precies de prijs zijn.",
+  "G3-483": "Een andere streep mag ook, als de twee stukken kloppen en de uitkomst goed is.",
+  "G1-570": "De drie getallen mogen in elke volgorde staan."
  },
  "onlyPictures": {
   "K-037": [
@@ -2327,7 +2333,7 @@
   "G1-315": "Tel vanaf de vlag. Schrijf de plaatsen die ontbreken in de lege vakjes.",
   "G1-381": "Lees de naam. Omcirkel alle figuren die echt zo heten.",
   "G1-383": "Lees het raadsel. Omcirkel de naam van de figuur.",
-  "G1-574": "Is het lint goed gemeten met de paperclips? Kruis goed of fout aan. Omcirkel de fout als er een is.",
+  "G1-574": "Kijk hoe het lint gemeten is. Omcirkel wat klopt.",
   "G1-141": "Tel de plaatjes in elke rij. Schrijf op hoeveel het er zijn.",
   "G1-143": "Lees af hoe hoog elke staaf is. Schrijf het getal op.",
   "G1-147": "Lees de aantallen. Kleur in de grafiek evenveel vakjes.",
@@ -2457,7 +2463,7 @@
   "G3-382": "Gaat de deelsom precies op? Omcirkel je keuze. Schrijf de rest op: 0 als er geen rest is.",
   "G3-384": "Teken gelijke sprongen terug tot er geen hele sprong meer past. Schrijf op hoeveel sprongen het zijn en waar je uitkomt.",
   "G3-383": "De deelsom is fout uitgerekend: de rest is te groot. Schrijf het goede antwoord en de goede rest op.",
-  "G3-371": "Lees het verhaal. Het plaatje laat de groepjes zien. Schrijf het antwoord op.",
+  "G3-371": "Lees het verhaal. Reken uit. Omcirkel het goede antwoord.",
   "G3-372": "Lees het verhaal. Verdeel eerlijk. Schrijf het antwoord op.",
   "G3-373": "Lees het verhaal. Omcirkel de groepjes. Schrijf het antwoord op.",
   "G3-374": "Lees het verhaal. Verdeel je eerlijk of maak je groepjes? Schrijf het antwoord op.",
@@ -2466,7 +2472,7 @@
   "G2-249": "Lees de klok. Omcirkel de goede tijd.",
   "G3-355": "Hoe schrijf je deze tijd op de andere manier: met 12 uur of met 24 uur? Omcirkel de goede tijd.",
   "G3-344": "Kijk naar de twee klokken. Schrijf op hoeveel uur ertussen zit.",
-  "G3-356": "Begin bij de tijd op de klok. Tel de tijd erbij of haal hem eraf. Schrijf op hoe laat het dan is.",
+  "G3-356": "Lees de vraag. Reken de tijd uit. Omcirkel het goede antwoord.",
   "G2-260": "Lees de maatbeker af. Schrijf op hoeveel milliliter erin zit.",
   "G2-263": "Lees de maatbeker af. Schrijf op hoeveel milliliter erin zit.",
   "G2-261": "Tel de gewichten op de weegschaal op. Schrijf op hoeveel gram het voorwerp weegt.",

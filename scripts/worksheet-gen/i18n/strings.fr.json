@@ -6075,7 +6075,7 @@
   "G3-977": {
     "title": "Soudain, pendant ce temps, enfin : je relie mes phrases",
     "instruction": "Remplace « et puis » par d’autres mots.",
-    "printTitle": "Soudain, pendant ce temps, enfin"
+    "printTitle": "Soudain, pendant ce temps, enfin"
   },
   "G3-700": {
     "title": "Ma grille de relecture pour un récit",
@@ -6151,5 +6151,375 @@
     "title": "Garder l’attention de son public",
     "instruction": "Observe un camarade et donne un conseil.",
     "printTitle": "Garder l’attention de son public"
+  },
+  "K-160": {
+    "title": "Le jeu de l’oie : avancer, reculer",
+    "instruction": "Trouve l’arrivée ou le déplacement.",
+    "printTitle": "Le jeu de l’oie"
+  },
+  "K-161": {
+    "title": "Avant, après : combien de plus, combien de moins ?",
+    "instruction": "Combien d’objets ont été ajoutés ou enlevés ?",
+    "printTitle": "Avant, après"
+  },
+  "K-162": {
+    "title": "Deux de plus, deux de moins, et des assiettes pareilles",
+    "instruction": "Dessine ce qu’il faut, puis compte les biscuits.",
+    "printTitle": "Deux de plus, deux de moins"
+  },
+  "K-163": {
+    "title": "Ma première règle : je trace des traits droits",
+    "instruction": "Relie les points avec la règle.",
+    "printTitle": "Ma première règle"
+  },
+  "K-164": {
+    "title": "La bande témoin : comparer sans déplacer les objets",
+    "instruction": "Trouve le ruban le plus long avec une bande de papier.",
+    "printTitle": "La bande témoin"
+  },
+  "K-165": {
+    "title": "Plus lourd, plus léger, même masse",
+    "instruction": "Range trois paquets du plus léger au plus lourd.",
+    "printTitle": "Lourd, léger, même masse"
+  },
+  "K-166": {
+    "title": "Des colliers à continuer et à inventer",
+    "instruction": "Trouve la règle et la perle qui ne va pas.",
+    "printTitle": "Des colliers à continuer"
+  },
+  "K-167": {
+    "title": "Trois et deux, deux et trois : c’est pareil",
+    "instruction": "Écris les deux parties, puis retourne la barre.",
+    "printTitle": "Trois et deux, deux et trois"
+  },
+  "K-822": {
+    "title": "Il roule, il a une pointe, il a des faces plates",
+    "instruction": "Trouve l’empreinte de chaque solide.",
+    "printTitle": "Les solides"
+  },
+  "G1-904": {
+    "title": "Préparer une collection : paquets de dix et unités",
+    "instruction": "Dis combien de paquets et combien de jetons.",
+    "printTitle": "Préparer une collection"
+  },
+  "G1-905": {
+    "title": "Le rang : si je suis 5e, combien sont devant moi ?",
+    "instruction": "Trouve le rang dans la file, puis dans la suite.",
+    "printTitle": "Le rang"
+  },
+  "G1-906": {
+    "title": "Ajouter 9 : j’ajoute 10 et j’enlève 1",
+    "instruction": "Ajoute 9 de tête.",
+    "printTitle": "Ajouter 9"
+  },
+  "G1-907": {
+    "title": "Enlever un petit nombre à des dizaines : 50 − 6",
+    "instruction": "Calcule de tête : 60 − 4, 80 − 7.",
+    "printTitle": "Des dizaines moins un petit nombre"
+  },
+  "G1-908": {
+    "title": "Problèmes en deux étapes jusqu’à 30",
+    "instruction": "Fais deux calculs, puis réponds.",
+    "printTitle": "Deux étapes, deux calculs"
+  },
+  "G1-909": {
+    "title": "Le mètre et le centimètre : m et cm",
+    "instruction": "Trouve la longueur possible et complète 1 m.",
+    "printTitle": "Le mètre et le centimètre"
+  },
+  "G1-910": {
+    "title": "Comparer et mesurer des segments",
+    "instruction": "Mesure les segments avec ta règle.",
+    "printTitle": "Comparer des segments"
+  },
+  "G1-911": {
+    "title": "Lourd, léger, même masse : je compare",
+    "instruction": "Compare les masses, puis écris le mot.",
+    "printTitle": "Lourd, léger, même masse"
+  },
+  "G1-912": {
+    "title": "La monnaie : compter, payer et rendre des euros",
+    "instruction": "Entoure ce qu’il faut pour payer.",
+    "printTitle": "Payer en euros"
+  },
+  "G1-913": {
+    "title": "Quelle heure est-il quand… ? Les moments de la journée",
+    "instruction": "Choisis l’heure qui va avec chaque action.",
+    "printTitle": "Quelle heure est-il quand… ?"
+  },
+  "G1-914": {
+    "title": "Cube, pavé, boule, cylindre, cône",
+    "instruction": "Compte les faces et dis leur forme.",
+    "printTitle": "Les solides"
+  },
+  "G1-915": {
+    "title": "Fabriquer un cube et un pavé avec des faces",
+    "instruction": "Compte les faces et trouve celle qui est en face.",
+    "printTitle": "Fabriquer un cube, un pavé"
+  },
+  "G1-916": {
+    "title": "Construire comme sur le modèle : cubes et solides",
+    "instruction": "Construis, puis compte les cubes.",
+    "printTitle": "Comme sur le modèle"
+  },
+  "G1-917": {
+    "title": "Des points alignés : je vérifie avec la règle",
+    "instruction": "Entoure les points alignés avec A et B.",
+    "printTitle": "Des points alignés"
+  },
+  "G1-918": {
+    "title": "Tracer un carré, un rectangle et un triangle sur quadrillage",
+    "instruction": "Termine chaque figure avec ta règle.",
+    "printTitle": "Tracer sur quadrillage"
+  },
+  "G1-919": {
+    "title": "Le plan de la classe : où est assis chacun ?",
+    "instruction": "Écoute les indices et place les élèves.",
+    "printTitle": "Le plan de la classe"
+  },
+  "G1-920": {
+    "title": "Le robot : avancer, pivoter à droite, pivoter à gauche",
+    "instruction": "Trouve où le robot s’arrête.",
+    "printTitle": "Le robot"
+  },
+  "G2-151": {
+    "title": "Des plaques de 100, des carnets de 10 : grandes collections",
+    "instruction": "Écris le nombre et prépare des collections.",
+    "printTitle": "Centaines, dizaines, unités"
+  },
+  "G2-152": {
+    "title": "Supérieur à, inférieur à, compris entre",
+    "instruction": "Trouve les nombres compris entre deux nombres.",
+    "printTitle": "Supérieur, inférieur, compris entre"
+  },
+  "G2-153": {
+    "title": "Le 48e, le 60e, le 100e : les nombres ordinaux",
+    "instruction": "Trouve le 22e signe ou la 40e lettre d’une suite.",
+    "printTitle": "Les nombres ordinaux"
+  },
+  "G2-154": {
+    "title": "Fractions : numérateur, dénominateur, sommes, différences",
+    "instruction": "Additionne et soustrais des fractions.",
+    "printTitle": "Numérateur, dénominateur"
+  },
+  "G2-155": {
+    "title": "Doubles, moitiés et multiples de 25 à savoir par cœur",
+    "instruction": "Trouve doubles, moitiés et multiples de 25.",
+    "printTitle": "Doubles, moitiés, 25"
+  },
+  "G2-156": {
+    "title": "Multiplier par 10 : les chiffres glissent",
+    "instruction": "Multiplie par 10 de tête.",
+    "printTitle": "Multiplier par 10"
+  },
+  "G2-157": {
+    "title": "Ajouter 9, 19 ou 29, soustraire 9",
+    "instruction": "Calcule de tête en deux étapes.",
+    "printTitle": "Ajouter 19, soustraire 9"
+  },
+  "G2-158": {
+    "title": "Calculer 13 × 7 en coupant 13 en 10 et 3",
+    "instruction": "Coupe le nombre et ajoute les deux produits.",
+    "printTitle": "Couper pour multiplier"
+  },
+  "G2-159": {
+    "title": "Problèmes en deux étapes : multiplier, puis ajouter",
+    "instruction": "Écris les deux calculs, puis réponds.",
+    "printTitle": "Deux étapes : ×, puis + ou −"
+  },
+  "G2-160": {
+    "title": "Mètre, centimètre, kilomètre : m, cm, km",
+    "instruction": "Écris une longueur avec une ou deux unités.",
+    "printTitle": "Mètre, centimètre, kilomètre"
+  },
+  "G2-161": {
+    "title": "Gramme et kilogramme : peser et comparer",
+    "instruction": "Lis les poids sur la balance.",
+    "printTitle": "Gramme et kilogramme"
+  },
+  "G2-162": {
+    "title": "Le porte-monnaie : des euros et des centimes",
+    "instruction": "Compare les deux porte-monnaie.",
+    "printTitle": "Le porte-monnaie"
+  },
+  "G2-163": {
+    "title": "Un prix avec une virgule : 2,05 €",
+    "instruction": "Écris le prix avec une virgule.",
+    "printTitle": "Un prix avec une virgule"
+  },
+  "G2-164": {
+    "title": "Solides : compter les faces, les sommets, les arêtes",
+    "instruction": "Complète le tableau des solides.",
+    "printTitle": "Faces, sommets, arêtes"
+  },
+  "G2-165": {
+    "title": "Les mots de la géométrie : segment, milieu, angle droit",
+    "instruction": "Lis les codes et nomme les figures.",
+    "printTitle": "Les mots de la géométrie"
+  },
+  "G2-166": {
+    "title": "Tracer avec la règle, l’équerre et le compas",
+    "instruction": "Trace les figures demandées.",
+    "printTitle": "Règle, équerre, compas"
+  },
+  "G2-167": {
+    "title": "Programmer le robot : suivre, choisir, écrire",
+    "instruction": "Choisis le programme qui convient.",
+    "printTitle": "Programmer le robot"
+  },
+  "G2-636": {
+    "title": "Des longueurs à connaître, des longueurs à estimer",
+    "instruction": "Estime, puis mesure.",
+    "printTitle": "J’estime des longueurs"
+  },
+  "G2-962": {
+    "title": "Le plan de l’école, le plan du quartier",
+    "instruction": "Lis le plan du quartier et place un bâtiment.",
+    "printTitle": "Se repérer sur un plan"
+  },
+  "G2-967": {
+    "title": "Assemblages de cubes et de pavés : modèle et plan",
+    "instruction": "Compte les cubes d’un pavé, étage par étage.",
+    "printTitle": "Assemblages de cubes"
+  },
+  "G2-633": {
+    "title": "Combien de temps dure… ? Heures et minutes",
+    "instruction": "Calcule la durée entre deux horloges.",
+    "printTitle": "Combien de temps dure… ?"
+  },
+  "G3-170": {
+    "title": "De grandes collections : milliers, centaines, dizaines",
+    "instruction": "Écris le nombre, même dans le désordre.",
+    "printTitle": "De grandes collections"
+  },
+  "G3-171": {
+    "title": "Un nombre, plusieurs écritures : jusqu’à 10 000",
+    "instruction": "Relie les écritures du même nombre.",
+    "printTitle": "Un nombre, plusieurs écritures"
+  },
+  "G3-172": {
+    "title": "Comparer et ranger jusqu’à 10 000",
+    "instruction": "Encadre, trie et range les nombres.",
+    "printTitle": "Comparer et ranger"
+  },
+  "G3-173": {
+    "title": "Ajouter ou soustraire 18, 19, 28, 29, 38, 39",
+    "instruction": "Soustrais, puis mélange les deux.",
+    "printTitle": "Passer par la dizaine"
+  },
+  "G3-174": {
+    "title": "Multiplier par 4 et par 8 avec des doubles",
+    "instruction": "Calcule de tête et résous.",
+    "printTitle": "Par 4, par 8 : je double"
+  },
+  "G3-175": {
+    "title": "Problèmes : ajouter ou soustraire de grands nombres",
+    "instruction": "Fais un schéma, puis réponds.",
+    "printTitle": "Ajouter ou soustraire ?"
+  },
+  "G3-176": {
+    "title": "Mètre, décimètre, centimètre, millimètre",
+    "instruction": "Écris avec plusieurs unités et trace.",
+    "printTitle": "Du mètre au millimètre"
+  },
+  "G3-177": {
+    "title": "Quelle unité de longueur ? Quel ordre de grandeur ?",
+    "instruction": "Trouve l’ordre de grandeur.",
+    "printTitle": "Quelle unité ?"
+  },
+  "G3-178": {
+    "title": "Gramme, kilogramme, tonne : choisir et comparer",
+    "instruction": "Écris une masse avec une ou deux unités.",
+    "printTitle": "Gramme, kilogramme, tonne"
+  },
+  "G3-179": {
+    "title": "Le périmètre : mesurer et comparer le tour des figures",
+    "instruction": "Mesure, puis compare avec le compas.",
+    "printTitle": "Le périmètre"
+  },
+  "G3-180": {
+    "title": "Les contenances : litre, décilitre, centilitre",
+    "instruction": "Écris en L, dL ou cL.",
+    "printTitle": "Litre, décilitre, centilitre"
+  },
+  "G3-181": {
+    "title": "Additionner et soustraire des prix à virgule",
+    "instruction": "Soustrais et rends la monnaie.",
+    "printTitle": "Poser des prix"
+  },
+  "G3-182": {
+    "title": "Suivre et écrire un programme de construction",
+    "instruction": "Suis les étapes et trace.",
+    "printTitle": "Un programme de construction"
+  },
+  "G3-183": {
+    "title": "Lire et compléter un tableau à double entrée",
+    "instruction": "Trouve les nombres manquants et les totaux.",
+    "printTitle": "Le tableau à double entrée"
+  },
+  "G3-184": {
+    "title": "Produits à savoir par cœur : doubles, moitiés, 60 et 100",
+    "instruction": "Fais 60 et 100 de plusieurs façons.",
+    "printTitle": "À savoir par cœur"
+  },
+  "G3-912": {
+    "title": "Ajouter et soustraire des fractions",
+    "instruction": "Écris d’abord avec le même dénominateur.",
+    "printTitle": "Ajouter des fractions"
+  },
+  "G3-989": {
+    "title": "La multiplication posée : par un chiffre, par deux chiffres",
+    "instruction": "Multiplie par un nombre à deux chiffres.",
+    "printTitle": "La multiplication posée"
+  },
+  "G3-635": {
+    "title": "Multiplier par 10, par 100 et par des dizaines",
+    "instruction": "Calcule de tête : 9 × 40, 7 × 60.",
+    "printTitle": "Par 10, par 100, par 40"
+  },
+  "G3-636": {
+    "title": "Calculer 23 × 7 en deux étapes",
+    "instruction": "Coupe en dizaines et unités, puis ajoute.",
+    "printTitle": "23 × 7 en deux étapes"
+  },
+  "G3-910": {
+    "title": "« Fois plus », « fois moins » : comparer en multipliant",
+    "instruction": "De plus ou fois plus ? Choisis et calcule.",
+    "printTitle": "Fois plus, fois moins"
+  },
+  "G3-646": {
+    "title": "Combien de possibilités ? Tableau et arbre",
+    "instruction": "Complète l’arbre, puis multiplie.",
+    "printTitle": "Combien de possibilités ?"
+  },
+  "G3-639": {
+    "title": "Kilomètres et mètres : 1 km = 1 000 m",
+    "instruction": "Écris en km et m, puis range.",
+    "printTitle": "Kilomètres et mètres"
+  },
+  "G3-294": {
+    "title": "Le gramme et le kilogramme : repères et pesées",
+    "instruction": "Lis les poids posés sur la balance.",
+    "printTitle": "Gramme et kilogramme"
+  },
+  "G3-295": {
+    "title": "Problèmes de masses : grammes et kilogrammes",
+    "instruction": "Résous trois problèmes en une étape.",
+    "printTitle": "Problèmes de masses"
+  },
+  "G3-911": {
+    "title": "Décrire un solide : faces, arêtes, sommets",
+    "instruction": "Compte les faces, les arêtes et les sommets.",
+    "printTitle": "Décrire un solide"
+  },
+  "G3-994": {
+    "title": "Les patrons du cube et du pavé",
+    "instruction": "Trouve la face opposée et termine le patron.",
+    "printTitle": "Les patrons"
+  },
+  "G3-297": {
+    "title": "Terme, somme, différence : les mots du calcul",
+    "instruction": "Choisis le calcul qui va avec la phrase.",
+    "printTitle": "Terme, somme, différence"
   }
 }

@@ -160,7 +160,7 @@ function run(d) {
       } else {
         for (const x of u.lessons) if (x.days !== PACE.lessonDays(u.grade, x, { loc: l, subject: u.subject })) fail('P9', w + ' lesson ' + x.n + ': says ' + x.days + ' class days, its material carries ' + PACE.lessonDays(u.grade, x, { loc: l, subject: u.subject }));
         if (u.days !== PACE.unitDays(u.grade, u.lessons, { loc: l, subject: u.subject })) fail('P9', w + ': says ' + u.days + ' days, its lessons carry ' + PACE.unitDays(u.grade, u.lessons, { loc: l, subject: u.subject }));
-        const counted = PACE.unitWeeks(u.grade, u.lessons, { loc: l, subject: u.subject });
+        const counted = PACE.unitWeeks(u.grade, u.lessons, { loc: l, subject: u.subject, id: u.id });
         if (u.weeks !== counted) fail('P9', w + ': says ' + u.weeks + ' weeks, counted ' + counted);
       }
       if (WEEK_RE[l]) { const m = WEEK_RE[l].exec(u.metaDescription || ''); const named = m ? WEEK_WORDS[l].indexOf((m[1] || m[2]).toLowerCase()) : null; if (named != null && named !== u.weeks) fail('P9', w + ': the description names ' + named + ' week(s), the unit takes ' + u.weeks); }
@@ -215,7 +215,7 @@ function run(d) {
         if (t && WHOLE_YEAR[l] && WHOLE_YEAR[l].test(t)) fail('P7', w + ': "' + t.slice(0, 60) + '" claims a whole school year');
       }
       if (p.units.length < 3) fail('P7', w + ': ' + p.units.length + ' units (at least 3)');
-      let week = 0;
+      let week = 0, lastFrom = 0;
       // social studies (two sessions a week) shares the half week where one unit ends and the next begins: its rows are
       // counted from the sessions (scripts/units/assemble.js, 2026-11-24); every other plan counts whole-unit weeks
       const shared = p.subject === 'social' || p.subject === 'sachunterricht';   // German Sachunterricht: three sessions a week (assemble.js)
@@ -227,11 +227,15 @@ function run(d) {
         if (u.grade !== p.grade || u.subject !== p.subject) fail('P7', w + ': ' + r.id + ' is a unit of another grade or subject');
         if (inPlan.has(r.id)) fail('P7', w + ': ' + r.id + ' is in two plans'); inPlan.set(r.id, p.id);
         if (r.slug !== u.slug || r.title !== u.title || r.weeks !== u.weeks || r.lessons.join('|') !== u.lessons.map((x) => x.title).join('|')) fail('P7', w + ': the row of ' + r.id + ' is not what the unit says');
-        const from = shared ? Math.floor(sessions / spw) + 1 : week + 1;
-        const to = shared ? Math.ceil((sessions + u.days) / spw) : week + r.weeks;
+        // units that run side by side name their weeks (pacing.js CALENDAR): in order of their first week, no week without a unit
+        const cal = PACE.CALENDAR[r.id];
+        if (cal && (r.from > week + 1 || r.from < lastFrom)) fail('P7', w + ': the calendar of ' + r.id + ' leaves a week empty or goes back');
+        lastFrom = r.from;
+        const from = cal ? cal[0] : shared ? Math.floor(sessions / spw) + 1 : week + 1;
+        const to = cal ? cal[1] : shared ? Math.ceil((sessions + u.days) / spw) : week + r.weeks;
         if (r.from !== from || r.to !== to) fail('P7', w + ': the weeks of ' + r.id + ' do not follow the unit before it');
         sessions += u.days;
-        week = r.to;
+        week = cal ? Math.max(week, r.to) : r.to;
         if (p.status === 'live' && u.status !== 'live') fail('P7', w + ': the plan is live and its unit ' + r.id + ' is not');
       }
       if (p.weeks !== week) fail('P7', w + ': ' + p.weeks + ' weeks, its units add up to ' + week);
@@ -389,6 +393,8 @@ const POISONS = [
   ['two points with the same note', 'P3', (d) => { const a = d.loc.en.units[0].lessons; a[2].note = clone(a[3].note); }],
   ['a year plan with a unit of another grade', 'P7', (d) => { const p = d.loc.en.plans[0]; const other = d.loc.en.plans[1].units[0]; p.units[1] = clone(other); }],
   ['a year plan of two units', 'P7', (d) => { d.loc.en.plans[0].units.length = 2; }],
+  ['a calendar plan with an empty week', 'P7', (d) => { const p = d.loc.fr.plans.find((x) => PACE.CALENDAR[x.units[0].id]); p.units.splice(1, 1); }],
+  ['a calendar plan whose row says other weeks', 'P7', (d) => { const p = d.loc.fr.plans.find((x) => PACE.CALENDAR[x.units[0].id]); p.units[3].to += 1; }],
   ['a year plan whose weeks skip one', 'P7', (d) => { const r = d.loc.en.plans[0].units[1]; r.from += 1; r.to += 1; }],
   ['a year plan with the slug of a unit', 'P7', (d) => { d.loc.en.plans[0].slug = d.loc.en.units[0].slug; }],
   ['a live year plan with a unit that is not live', 'P7', (d) => { const p = d.loc.en.plans[0]; p.status = 'live'; d.loc.en.units.find((u) => u.id === p.units[0].id).status = 'pilot'; }],

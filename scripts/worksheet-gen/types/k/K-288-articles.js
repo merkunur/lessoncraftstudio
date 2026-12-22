@@ -156,7 +156,9 @@ module.exports = {
     // (sv, 2026-12-22 review: "Aktiviteter" held one ett-word that counts, so five of six words were en-words: ett pussel counts too, and an
     // instrument comes in from the music pictures)
     const svAct = loc === 'sv' && theme === 'activities';
-    let pool = distinctByWord(entriesFor(theme, loc).filter((e) => countable(e) || (svAct && e.vocabKey === 'puzzle')).filter((e) => !refuse.has(String(e.vocabKey).toLowerCase()) && !R4.articlePic(theme, e.noun, loc, named6, level)), (e) => e.singular.toLocaleLowerCase(loc));
+    // (sv: ett ljus, ett hänglås, ett brev are counted too, though their plural looks the same — the valentine page had no ett-word left)
+    const svEtt = loc !== 'sv' ? [] : theme === 'activities' ? ['puzzle'] : theme === 'valentine bw' ? ['candle', 'padlock', 'letter'] : [];
+    let pool = distinctByWord(entriesFor(theme, loc).filter((e) => countable(e) || svEtt.includes(e.vocabKey)).filter((e) => !refuse.has(String(e.vocabKey).toLowerCase()) && !R4.articlePic(theme, e.noun, loc, named6, level)), (e) => e.singular.toLocaleLowerCase(loc));
     // the name-risk filter took a noun of THIS theme: the published page changes anyway, so it may borrow too (below)
     // (round 4: a round-4 refusal that took a noun of THIS theme changes the published page too, so it may borrow)
     const riskCut = (!d.showWord && !d.sortWords && A.mode !== 'form' && entriesFor(theme, loc).some((e) => (NAME_RISK[loc] || {})[e.vocabKey] != null))

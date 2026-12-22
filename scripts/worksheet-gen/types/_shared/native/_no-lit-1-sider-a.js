@@ -24,6 +24,7 @@ function hjerteord(k) {
   return ({ level, v }, rng) => {
     let h = ''; const five = X.rot(ORD, v - 1).slice(0, 5);
     X.note('Et hjerteord er et ord vi må huske, fordi det ikke skrives helt slik det sies, eller fordi bokstavene ikke er lært ennå. Hjertet står under det vi må huske: ' + ORD.map((w) => G.ord[w].si).join('; ') + '.');
+    if (G.dialekt) X.note(G.dialekt);
     if (level === 1) {
       h += box(true);
       h += X.sec('Finn ordet i raden. Sett ring rundt det.', () => five.map((w, i) => { const hits = 2 + ((v + i) % 3), cells = X.unpat(rng, Array.from({ length: hits }, () => ({ text: w, right: true })).concat(Array.from({ length: 7 - hits }, (_, q) => ({ text: G.likt[w][(q + v) % G.likt[w].length], right: false }))), (c) => c.right); return X.row(X.num(i) + `<div style="width:64px">${X.t(w, 23, { style: `color:${T.teal}` })}</div>` + X.multi(cells, { h: 36, minW: 68, fs: 21, pad: 4, gap: 7, wrap: false, read: false, calc: 'finnord:' + w, keyText: `${hits} ganger ${w}` }), 8); }).join(''), { gap: 6 });
@@ -39,7 +40,7 @@ function hjerteord(k) {
     } else {
       h += box(false);
       const six = X.rot(ORD, v - 1).slice(0, Math.min(4, ORD.length));
-      h += X.sec('Hva må du huske? Tegn et hjerte under bokstaven.', () => X.row(six.map((w) => X.card(X.open(`${w}: ${G.ord[w].h.map((i) => w[i]).join('')}`, X.col(X.t(w, 32, { style: 'letter-spacing:5px' }) + '<div style="height:20px"></div>', 0, 'align-items:center'), 'huskes:' + w), Math.floor((W - 24) / 4), 78, 'justify-content:center;')).join(''), 8));
+      h += X.sec('Tegn hjerter under det du må huske.', () => X.row(six.map((w) => X.card(X.open(`${w}: ${G.ord[w].h.map((i) => w[i]).join('')}`, X.col(X.t(w, 32, { style: 'letter-spacing:5px' }) + '<div style="height:20px"></div>', 0, 'align-items:center'), 'huskes:' + w), Math.floor((W - 24) / 4), 78, 'justify-content:center;')).join(''), 8));
       h += X.sec('Les. Sett ring rundt ordene fra ruta øverst.', () => X.deal(G.les, 4, v, 'fin', 1).map((s, i) => rowCard(i, X.multi(s.replace(/[.!?]/g, '').split(' ').map((w) => ({ text: w, right: ORD.includes(w.toLowerCase()) })), { h: 38, minW: 36, fs: 20, pad: 9, gap: 8, wrap: false, justify: 'flex-start', calc: 'hjerter' }) + X.t(s.slice(-1), 22, { read: false }), 52)).join(''), { gap: 6 });
       const d = X.rot(X.deal(ORD, ORD.length, 1, 'd'), v + 1).slice(0, 4); X.readAloud('Diktat', d.map((w, i) => `${i + 1}. ${w}`).join('   '));
       h += X.sec('Lytt godt. Skriv hjerteordet du hører.', () => { X.pushKey(`${X.page().sec}a`, d.join(', ')); return X.grid(d.map((w, i) => X.row(`<span class="no-t" data-dk-box style="font-size:16px;line-height:20px;width:14px;color:${T.teal}">${i + 1}</span>` + X.lines(1, { w: (W - 60) / 2, h: 50, write: w }), 6)), 2, 5); });
@@ -87,8 +88,8 @@ const HAND = { ord: ['sol', 'is', 'sil', 'lo', 'si'], par: ['is i sol', 'sil sol
 const shifted = (c, dy, w, h) => { const s = TP.strokeWordLane({ text: c, w, h, glyphH: Math.round(h * 0.56), reps: 1, stack: true, align: 'center' }).svg; return dy ? s.replace(/(<g transform="translate\([\d.]+ )(-?[\d.]+)(\) scale)/, (m, a, y, b) => a + (Number(y) + dy) + b) : s; };
 function paalinja({ level, v }, rng) {
   let h = '';
-  const onLine = (n) => { const cs = X.rot(['s', 'o', 'l', 'i'], v - 1).concat(X.rot(['l', 's', 'i', 'o'], v)).slice(0, n), pos = X.positions(rng, n, 3); return X.sec('Hvilken bokstav står riktig på linja? Sett ring rundt den.', () => X.grid(cs.map((c, i) => { const w = 78, hh = 62, o = X.place(rng, [0, 'riktig på linja'], [[-10, 'for høyt oppe'], [10, 'under linja']], pos[i]); return X.card(X.row(X.num(i) + X.pick(o.opts.map(([d, s]) => ({ html: svgBox(shifted(c, d, w, hh), w, hh), text: s })), o.right, { h: hh + 8, minW: w + 8, pad: 2, gap: 6, cls: 'no-pos', calc: 'linje' }), 8), H2, hh + 20, 'padding:0 8px;'); }), 2, 6)); };
-  const lanes = (cs, lh) => X.sec('Skriv bokstavene. Begynn ved prikken, og følg pila.', () => cs.map((c) => L.writeLane(c, lh)).join(''), { gap: 4 });
+  const onLine = (n) => { const cs = X.rot(['s', 'o', 'l', 'i'], v - 1).concat(X.rot(['l', 's', 'i', 'o'], v)).slice(0, n), pos = X.positions(rng, n, 3); return X.sec('Hvilken bokstav står riktig på linja? Sett ring rundt den.', () => X.grid(cs.map((c, i) => { const w = 78, hh = 62, o = X.place(rng, [0, 'riktig på linja'], [[-10, 'for høyt oppe'], [10, 'under linja']], pos[i]); return X.card(X.row(X.num(i) + X.pick(o.opts.map(([d, s]) => ({ html: svgBox(shifted(c, d, w, hh), w, hh), text: s })), o.right, { h: hh + 8, minW: w + 8, pad: 2, gap: 6, cls: 'no-pos', calc: 'linje', keyText: ['til venstre', 'i midten', 'til høyre'][o.right] }), 8), H2, hh + 20, 'padding:0 8px;'); }), 2, 6)); };
+  const lanes = (cs, lh) => X.sec('Skriv bokstavene. Pila viser hvor du begynner.', () => cs.map((c) => L.writeLane(c, lh)).join(''), { gap: 4 });
   if (level === 1) { h += onLine(6); h += lanes(X.rot(['s', 'o', 'l', 'i'], v - 1), 68); } else if (level === 2) {
     h += lanes(X.rot(['i', 'l', 'o', 's'], v - 1), 64);
     h += X.sec('Skriv av ordene. Alle bokstavene skal stå på linja.', () => X.rot(HAND.ord, v - 1).slice(0, 4).map((w) => X.word1(w, { h: 64 })).join(''), { gap: 5 });
@@ -148,7 +149,7 @@ function forsteord({ level, v }, rng) {
     const it = X.rot(X.deal(FW, 9, 1, 'f3'), (v - 1) * 2).slice(0, 6);
     h += X.sec('Skriv ordet til bildet.', () => X.grid(it.map((w) => X.card(X.row(pc(w, 58) + X.sounds(L.parts(w), [], { h: 42, w: 42, even: true }), 14), H2, 72, 'padding:0 12px;')), 2, 6));
     const S = [['Jeg ser en sel.', 'sel'], ['Jeg ser en rose.', 'rose'], ['Mor ser en sol.', 'sol'], ['Siri ser is.', 'is'], ['Emil ser en sel.', 'sel'], ['Siri og mor ser en rose.', 'rose']], all = X.rot(X.deal(S, 9, 1, 'fs'), v - 1), s3 = all.filter((x, i) => all.findIndex((y) => y[1] === x[1]) === i).slice(0, 3), pos = X.positions(rng, 3, 3);
-    h += X.sec('Les setningen. Sett ring rundt bildet som passer.', () => s3.map(([s, w], i) => rowCard(i, `<div style="width:300px">${X.t(s, 23)}</div>` + ppick(rng, w, X.deal(FW.filter((x) => x !== w), 2, v + i, 'q' + s), pos[i], { sz: 52, calc: 'setbilde:' + s }), 70)).join(''), { gap: 6 });
+    h += X.sec('Les setningen. Sett ring rundt bildet som passer.', () => X.firstTogether(s3.map((x) => x[0])) + s3.map(([s, w], i) => rowCard(i, `<div style="width:300px">${X.t(s, 23)}</div>` + ppick(rng, w, X.deal(FW.filter((x) => x !== w), 2, v + i, 'q' + s), pos[i], { sz: 52, calc: 'setbilde:' + s }), 70)).join(''), { gap: 6 });
     const d = X.rot(['mor', 'mel', 'mil', 'sil', 'lese', 'ser'], v).slice(0, 4); X.readAloud('Diktat', d.map((w, i) => `${i + 1}. ${w}`).join('   '));
     h += X.sec('Lytt godt. Skriv ordene du hører.', () => { X.pushKey(`${X.page().sec}a`, d.join(', ')); return X.grid(d.map((w, i) => X.row(`<span class="no-t" data-dk-box style="font-size:16px;line-height:20px;width:14px;color:${T.teal}">${i + 1}</span>` + X.lines(1, { w: (W - 60) / 2, h: 50, write: w }), 6)), 2, 5); });
   }
@@ -156,7 +157,7 @@ function forsteord({ level, v }, rng) {
 }
 
 /* ================================================================ G1-715 two consonants at the start (steg 4) */
-const TO = { tr: ['tre', 'traktor', 'tromme', 'trompet', 'trapp'], st: ['stol', 'stein'], br: ['brev', 'brød', 'bru'], sk: [], gr: ['gris', 'gryte'], kr: ['krone', 'krabbe', 'kråke'], fr: ['frosk'], dr: ['drage'], sn: ['snegle'], kn: ['kniv'], sp: ['spade'], fl: ['fly', 'flagg'], bl: ['blyant', 'blomst', 'blåbær'], gl: ['globus', 'glass'] };
+const TO = { tr: ['tre', 'traktor', 'tromme', 'trompet', 'trapp'], st: ['stol', 'stige'], br: ['brev', 'brød', 'bru'], sk: [], gr: ['gris', 'gryte'], kr: ['krone', 'krabbe', 'kråke'], fr: ['frosk'], dr: ['drage'], sn: ['snegle'], kn: ['kniv'], sp: ['spade'], fl: ['fly', 'flagg'], bl: ['blyant', 'blomst', 'blåbær'], gl: ['globus', 'glass'] };
 const TWO = ['tre', 'stol', 'stor', 'brev', 'bror', 'bra', 'stå', 'sti', 'trane', 'svane', 'smil', 'smal', 'blå', 'snor', 'står', 'tror', 'blir'];
 function toforst({ level, v }, rng) {
   let h = ''; X.note('Vi hører to lyder før vokalen: t-r-e. Si ordet sakte og legg fram to brikker. Mange sier bl og gl med tykk l; begge måter er riktige.');
@@ -167,7 +168,7 @@ function toforst({ level, v }, rng) {
     h += X.sec('Les ordene.', () => X.cream(X.deal(['tre', 'stol', 'brev', 'stor', 'bra', 'bror', 'sti', 'stå'], 5, v, 'l1').map((w) => X.t(w, 25)).join(''), W, 48, 'justify-content:space-around;'));
     h += X.sec('Spor ordet, og skriv det selv.', () => X.rot(['tre', 'stol', 'brev', 'stor', 'sti'], v).slice(0, 2).map((w) => X.letterLane(w, { h: 56, plain: true })).join(''), { gap: 5 });
   } else if (level === 2) {
-    const pool = ['tre', 'stol', 'brev', 'snegle', 'støvler', 'trompet', 'blyant', 'blåbær', 'trapp', 'stein', 'blomst', 'snømann', 'tromme'], it = X.rot(X.deal(pool, 99, 1, 'to2'), (v - 1) * 4).slice(0, 6); X.names(it);
+    const pool = ['tre', 'stol', 'brev', 'snegle', 'støvler', 'trompet', 'blyant', 'blåbær', 'trapp', 'stige', 'blomst', 'snømann', 'tromme'], it = X.rot(X.deal(pool, 99, 1, 'to2'), (v - 1) * 4).slice(0, 6); X.names(it);
     h += X.sec('Hvilke to bokstaver mangler? Skriv dem.', () => X.grid(it.map((w) => { const c = L.parts(w), given = c.map((_, i) => i).filter((i) => i > 1); return X.card(X.row(pc(w, 58) + X.sounds(c, given, { h: 42, w: c.length > 5 ? 30 : 34, calc: `toforst:${w}:${given.join('')}` }), 14), H2, 72, 'padding:0 12px;'); }), 2, 6));
     X.note('I oppgave 1 skriver eleven bare bokstaver klassen har lært. Resten av ordet står der allerede, også bokstaver som er nye.');
     const rd = X.deal(TWO, 4, v, 'to2l'), pos = X.positions(rng, 4, 3); X.readAloud('Si ordene', X.rows(rd, ' · '));
@@ -175,10 +176,10 @@ function toforst({ level, v }, rng) {
     h += X.sec('Les ordet, og skriv det flere ganger.', () => X.rot(['stol', 'brev', 'tre', 'bror', 'stor', 'svane'], v).slice(0, 3).map((w) => X.word1(w, { h: 54 })).join(''), { gap: 5 });
   } else {
     const S = [['Siri ser et stort tre.', 'tre'], ['Nora tar et brev.', 'brev'], ['Her er en blå stol.', 'stol'], ['Vera er i et tre.', 'tre'], ['Ali leser et brev.', 'brev']];
-    const w6 = X.rot(X.deal(['stol', 'tre', 'brev', 'snegle', 'støvler', 'blyant', 'blåbær', 'stein', 'trompet'], 99, 1, 'to3'), (v - 1) * 4).slice(0, 4); X.names(w6);
+    const w6 = X.rot(X.deal(['stol', 'tre', 'brev', 'snegle', 'støvler', 'blyant', 'blåbær', 'stige', 'trompet'], 99, 1, 'to3'), (v - 1) * 4).slice(0, 4); X.names(w6);
     h += X.sec('Si ordet lyd for lyd. Skriv bokstavene som mangler.', () => X.grid(w6.map((w) => X.card(X.row(pc(w, 58) + X.sounds(L.parts(w), L.parts(w).map((c, i) => ('soliermatnåvb'.includes(c) ? -1 : i)).filter((i) => i >= 0), { h: 42, w: w.length > 5 ? 30 : 34 }), 14), H2, 72, 'padding:0 12px;')), 2, 6));
     const s2 = X.rot(S, v - 1).filter((x, i, a) => a.findIndex((y) => y[1] === x[1]) === i).slice(0, 3), pos = X.positions(rng, s2.length, 3);
-    h += X.sec('Les setningen. Sett ring rundt bildet som passer.', () => s2.map(([s, w], i) => rowCard(i, `<div style="width:320px">${X.t(s, 22)}</div>` + ppick(rng, w, X.deal(['stol', 'brev', 'krone', 'stein', 'bil', 'båt', 'tre'].filter((x) => x !== w && !s.includes(x)), 2, v + i, s), pos[i], { sz: 52, calc: 'setbilde:' + s }), 70)).join(''), { gap: 6 });
+    h += X.sec('Les setningen. Sett ring rundt bildet som passer.', () => X.firstTogether(s2.map((x) => x[0])) + s2.map(([s, w], i) => rowCard(i, `<div style="width:320px">${X.t(s, 22)}</div>` + ppick(rng, w, X.deal(['stol', 'brev', 'krone', 'stige', 'bil', 'båt', 'tre'].filter((x) => x !== w && !s.includes(x)), 2, v + i, s), pos[i], { sz: 52, calc: 'setbilde:' + s }), 70)).join(''), { gap: 6 });
     const d = X.rot(['stor', 'bror', 'smil', 'sti', 'bra', 'snor', 'blå', 'stå'], v * 3).slice(0, 4); X.readAloud('Diktat', d.map((w, i) => `${i + 1}. ${w}`).join('   '));
     h += X.sec('Lytt godt. Skriv ordene du hører.', () => { X.pushKey(`${X.page().sec}a`, d.join(', ')); return X.grid(d.map((w, i) => X.row(`<span class="no-t" data-dk-box style="font-size:16px;line-height:20px;width:14px;color:${T.teal}">${i + 1}</span>` + X.lines(1, { w: (W - 60) / 2, h: 52, write: w }), 6)), 2, 5); });
   }
@@ -202,7 +203,7 @@ function bdp({ level, v }, rng) {
     h += which(6);
     const it = X.rot(X.deal(BDPO, 99, 1, 'b2'), (v - 1) * 4).slice(0, 4), pos = X.positions(rng, 4, 3); X.names(it);
     const sw = (w) => { const c = [...w].find((x) => 'bdp'.includes(x)); return ['b', 'd', 'p'].filter((x) => x !== c).map((x) => w.replace(c, x)); };
-    h += X.sec('Hvilket ord er skrevet riktig? Sett ring rundt.', () => X.grid(it.map((w, i) => X.card(X.row(pc(w, 54) + wpick(rng, w, sw(w), pos[i], { fs: 20, h: 38, minW: 68, pad: 6, read: false, calc: 'rett:' + w }), 9), H2, 68, 'padding:0 9px;')), 2, 6));
+    h += X.sec('Hvilket ord passer til bildet? Sett ring rundt.', () => X.grid(it.map((w, i) => X.card(X.row(pc(w, 54) + wpick(rng, w, sw(w), pos[i], { fs: 20, h: 38, minW: 68, pad: 6, read: false, calc: 'rett:' + w }), 9), H2, 68, 'padding:0 9px;')), 2, 6));
     h += X.sec('Les ordet, og skriv det flere ganger.', () => X.rot(['bil', 'dag', 'pose', 'bok', 'dør', 'pute'], v).slice(0, 3).map((w) => X.word1(w, { h: 48 })).join(''), { gap: 2 });
   } else {
     const it = X.rot(X.deal(['bil', 'bok', 'båt', 'dør', 'drage', 'delfin', 'pute', 'potet', 'panda', 'spade', 'brev'], 99, 1, 'b3'), (v - 1) * 3).slice(0, 6); X.names(it);
@@ -221,12 +222,12 @@ const DIK = ['sol', 'båt', 'kake', 'fly', 'stol', 'lampe', 'bil', 'ris', 'mus',
 const DUT = ['dag', 'lys', 'ny', 'ute', 'bade', 'rosa', 'blå', 'skole', 'lese', 'skrive', 'fin', 'stor', 'jul', 'by', 'gave', 'måne', 'snø', 'tur', 'leke', 'mat', 'spise', 'løpe', 'hage', 'film'];
 const DSET = ['Vi leker ute i snøen.', 'Jeg ser en stor båt.', 'Hun har en fin lue.', 'Han leser en bok.', 'Vi bader i dag.', 'Mor har en rosa kake.'];
 function diktat({ level, v }, rng) {
-  let h = ''; X.note('Alle ordene er lydrette: hver lyd skrives med sin bokstav. Ingen har stum bokstav eller dobbel konsonant. Si ordet, la elevene si det, og gi tid til å lytte etter hver lyd.');
+  let h = ''; X.note((level === 3 ? 'Ordene i oppgave 1' : 'Alle ordene') + ' er lydrette: hver lyd skrives med sin bokstav. Ingen har stum bokstav eller dobbel konsonant. Si ordet, la elevene si det, og gi tid til å lytte etter hver lyd.');
   const pics = X.rot(X.deal(DIK.filter((w) => P[w]), 99, 1, 'dp' + level), (v - 1) * 6), cell = (w, i, lh) => X.row(`<span class="no-t" data-dk-box style="font-size:16px;line-height:20px;width:18px;color:${T.teal}">${i + 1}</span>` + X.lines(1, { w: (W - 60) / 2, h: lh, write: w }), 6);
   const dict = (n, salt, lh) => { const d = X.deal(DUT, n, v, salt); X.readAloud(`Diktat i oppgave ${X.page().sec + 1}`, d.map((w, i) => `${i + 1}. ${w}`).join('   ')); return X.sec('Lytt til ordet. Skriv det på linja.', () => { X.pushKey(`${X.page().sec}a`, d.join(', ')); return X.grid(d.map((w, i) => cell(w, i, lh)), 2, 5); }); };
   const boxes = (n, sz) => { const it = pics.slice(0, n); X.names(it); return X.sec('Si ordet lyd for lyd. Skriv én lyd i hver rute.', () => X.grid(it.map((w) => X.card(X.row(pc(w, sz) + X.sounds(L.parts(w), [], { h: 42, w: w.length > 4 ? 36 : 40, even: true }), 14), H2, sz + 16, 'padding:0 12px;')), 2, 6)); };
   if (level === 1) { h += boxes(6, 66); h += dict(4, 'd1', 60); h += X.sec('Les det du skrev. Fargelegg ringen når det stemmer.', () => sjekk(['jeg hørte alle lydene', 'jeg leste ordet etterpå'], 50)); } else if (level === 2) { h += boxes(4, 60); h += dict(8, 'd2', 56); h += X.sec('Les det du skrev. Fargelegg ringen når det stemmer.', () => sjekk(['jeg hørte alle lydene', 'jeg leste ordet etterpå', 'jeg rettet selv'], 50)); } else {
-    h += dict(10, 'd3', 54); const s = X.rot(DSET, v - 1).slice(0, 2); X.readAloud('Setningene', s.map((x, i) => `${i + 1}. ${x}`).join('\n')); X.pushKey(`${X.page().sec + 1}a`, s.join(' '));
+    h += dict(10, 'd3', 54); const s = X.rot(DSET, v - 1).slice(0, 2), hw = X.heartsIn(s, 0, 9); X.note(`I setningene er ${hw.length > 1 ? hw.slice(0, -1).join(', ') + ' og ' + hw[hw.length - 1] : hw[0]} hjerteord.`); X.readAloud('Setningene', s.map((x, i) => `${i + 1}. ${x}`).join('\n')); X.pushKey(`${X.page().sec + 1}a`, s.join(' '));
     h += X.sec('Lytt til setningen. Skriv den.', () => s.map((x, i) => X.row(`<span class="no-t" data-dk-box style="font-size:16px;line-height:20px;width:18px;color:${T.teal}">${i + 1}</span>` + X.lines(1, { w: W - 28, h: 58, write: x }), 6)).join(''), { gap: 6 });
     h += X.sec('Les det du skrev. Fargelegg ringen når det stemmer.', () => sjekk(['stor bokstav først', 'mellomrom', 'punktum til slutt'], 50));
   }
@@ -255,7 +256,7 @@ function langkort({ level, v }, rng) {
     h += X.sec('Les ordet. Er vokalen lang eller kort? Sett ring rundt tegnet.', () => X.grid(it.map(([w, l], i) => X.card(X.row(`<div style="width:104px">${X.t(w, 26)}</div>` + lk(l, { calc: 'lengde:' + w, h: 36, minW: 78 }), 14), H2, 56, 'padding:0 16px;')), 2, 6));
     const p4 = X.rot(PAR, (v - 1) * 2 + 1).slice(0, 4), pos = X.positions(rng, 4, 2); X.readAloud('Si begge ordene i hver rad, to ganger', X.rows(p4.map(([a, b], i) => (pos[i] ? `${a} – ${b}` : `${b} – ${a}`))));
     h += X.sec('Lytt til to ord. Hvilket har kort vokal: det første eller det andre?', () => X.grid(p4.map(([a, b], i) => X.card(X.row(X.num(i) + X.pick([{ html: '1', text: 'det første' }, { html: '2', text: 'det andre' }], pos[i], { fs: 22, h: 38, minW: 66, gap: 14, calc: `kortest:${pos[i] ? a + '-' + b : b + '-' + a}`, keyText: `${pos[i] ? 'det andre' : 'det første'} (${b})` }), 14), H2, 54, 'padding:0 16px;')), 2, 6));
-    const S = ['Tre lam er på et tog.', 'Han sover i et rom.', 'Hun har fem sko.', 'En frosk kom ut.', 'Boka er til deg.', 'Vi tar tog til byen.'];
+    const S = ['Tre lam er på et tog.', 'Han sover i et rom.', 'Hun har fem sko.', 'En frosk kom ut.', 'Fisken er i en dam.', 'Vi tar tog til byen.'];
     h += X.sec('Les setningen, og skriv den av.', () => { const s = X.nth(S, v); return X.word1(s, { h: 58 }) + X.lines(2, { h: 58 }); }, { gap: 5 });
   }
   return h;
@@ -263,18 +264,18 @@ function langkort({ level, v }, rng) {
 
 /* ================================================================ the table */
 const PAGES = {
-  'G1-712': { fn: hjerteord(0), mode: 'hjerteord', short: 'hjerteordene og, en, er og jeg', stage: 2, aim: (l) => HJA('og, en, er og jeg')[l], hint: HJH, root: { minH: 700 } },
-  'G1-717': { fn: hjerteord(1), mode: 'hjerteord', short: 'hjerteordene det, på, her, ikke, har, med og til', stage: 5, aim: (l) => HJA('det, på, her, ikke, har, med og til')[l], hint: HJH },
-  'G1-721': { fn: hjerteord(2), mode: 'hjerteord', short: 'hjerteordene han, hun, hva, hvor, vil, kan og de', stage: 8, aim: (l) => HJA('han, hun, hva, hvor, vil, kan og de')[l], hint: HJH },
-  'G1-728': { fn: hjerteord(3), mode: 'hjerteord', short: 'hjerteordene meg, deg, seg, hvem, god og gjør', stage: 13, aim: (l) => HJA('meg, deg, seg, hvem, god og gjør')[l], hint: HJH },
-  'G1-964': { fn: blyant, mode: 'blyant', short: 'slik sitter jeg og holder blyanten', stage: 1, aim: 'Eleven sitter godt, holder blyanten med tre fingre, legger arket på skrå og følger linjer.', hint: 'Ta de fire punktene sammen hver gang klassen skal skrive: føtter i gulvet, tre fingre, arket på skrå, hånda på arket.' },
-  'G1-731': { fn: paalinja, mode: 'paalinja', short: 'bokstavene på linja', stage: 1, aim: 'Eleven begynner bokstavene på riktig sted og setter dem på linja.', hint: 'Skriv bokstaven stort i lufta først, og si retningen høyt: ned, rundt, opp.' },
-  'K-732': { fn: trekk, mode: 'trekk', short: 'trekk lydene sammen', stage: 2, aim: 'Eleven holder på hver lyd og trekker lydene sammen til et ord.', hint: 'Dra fingeren sakte under bokstavene mens dere sier lydene. Si ordet fort til slutt.' },
-  'G1-713': { fn: forsteord, mode: 'forsteord', short: 'les de første ordene', stage: 2, aim: 'Eleven leser de første ordene selv og finner bildet som hører til.', hint: 'Les ordet, dekk over bildene, og spør: Hva sto det? Da er det lesingen som gir svaret, ikke bildet.' },
-  'G1-715': { fn: toforst, mode: 'toforst', short: 'to konsonanter først', stage: 4, aim: 'Eleven hører to konsonanter først i et ord, leser ordet og skriver begge bokstavene.', hint: 'Hvis eleven skriver tol for stol, si ordet sakte og spør: Hva hører du før t?' },
-  'G1-726': { fn: bdp, mode: 'bdp', short: 'b, d og p', stage: 7, aim: 'Eleven skiller b, d og p når den leser og skriver.', hint: 'Øv på én bokstav om gangen til den sitter. Å blande b og d er vanlig i 1. trinn og går som regel over med trening.' },
-  'G1-723': { fn: diktat, mode: 'diktat', short: 'diktat', stage: 9, aim: 'Eleven deler et ord i lyder og skriver én bokstav for hver lyd.', hint: 'Diktaten er øving, ikke prøve. La elevene rette sammen etter hvert ord.' },
-  'G1-729': { fn: langkort, mode: 'langkort', short: 'lang eller kort vokal', stage: 10, aim: 'Eleven hører om vokalen er lang eller kort.', hint: 'Prøv å si ordet med feil lengde: soll, kaaat. Da hører barna hva som er riktig.' },
+  'G1-712': { hj: 0, fn: hjerteord(0), mode: 'hjerteord', short: 'hjerteordene og, en, er og jeg', stage: 2, aim: (l) => HJA('og, en, er og jeg')[l], hint: HJH, root: { minH: 700 } },
+  'G1-717': { hj: 1, fn: hjerteord(1), mode: 'hjerteord', short: 'hjerteordene det, på, her, ikke, har, med og til', stage: 5, aim: (l) => HJA('det, på, her, ikke, har, med og til')[l], hint: HJH },
+  'G1-721': { hj: 2, fn: hjerteord(2), mode: 'hjerteord', short: 'hjerteordene han, hun, hva, hvor, vil, kan og de', stage: 8, aim: (l) => HJA('han, hun, hva, hvor, vil, kan og de')[l], hint: HJH },
+  'G1-728': { hj: 3, fn: hjerteord(3), mode: 'hjerteord', short: 'hjerteordene meg, deg, seg, hvem, god og gjør', stage: 13, aim: (l) => HJA('meg, deg, seg, hvem, god og gjør')[l], hint: HJH },
+  'G1-964': { hj: 0, fn: blyant, mode: 'blyant', short: 'slik sitter jeg og holder blyanten', stage: 1, aim: 'Eleven sitter godt, holder blyanten med tre fingre, legger arket på skrå og følger linjer.', hint: 'Ta de fire punktene sammen hver gang klassen skal skrive: føtter i gulvet, tre fingre, arket på skrå, hånda på arket.' },
+  'G1-731': { hj: 0, fn: paalinja, mode: 'paalinja', short: 'bokstavene på linja', stage: 1, aim: 'Eleven begynner bokstavene på riktig sted og setter dem på linja.', hint: 'Skriv bokstaven stort i lufta først, og si retningen høyt: ned, rundt, opp.' },
+  'K-732': { hj: 0, fn: trekk, mode: 'trekk', short: 'trekk lydene sammen', stage: 2, aim: 'Eleven holder på hver lyd og trekker lydene sammen til et ord.', hint: 'Dra fingeren sakte under bokstavene mens dere sier lydene. Si ordet fort til slutt.' },
+  'G1-713': { hj: 0, fn: forsteord, mode: 'forsteord', short: 'les de første ordene', stage: 2, aim: 'Eleven leser de første ordene selv og finner bildet som hører til.', hint: 'Les ordet, dekk over bildene, og spør: Hva sto det? Da er det lesingen som gir svaret, ikke bildet.' },
+  'G1-715': { hj: 1, fn: toforst, mode: 'toforst', short: 'to konsonanter først', stage: 4, aim: 'Eleven hører to konsonanter først i et ord, leser ordet og skriver begge bokstavene.', hint: 'Hvis eleven skriver tol for stol, si ordet sakte og spør: Hva hører du før t?' },
+  'G1-726': { hj: 2, fn: bdp, mode: 'bdp', short: 'b, d og p', stage: 7, aim: 'Eleven skiller b, d og p når den leser og skriver.', hint: 'Øv på én bokstav om gangen til den sitter. Å blande b og d er vanlig i 1. trinn og går som regel over med trening.' },
+  'G1-723': { hj: 3, fn: diktat, mode: 'diktat', short: 'diktat', stage: 9, aim: 'Eleven deler et ord i lyder og skriver én bokstav for hver lyd.', hint: 'Diktaten er øving, ikke prøve. La elevene rette sammen etter hvert ord.' },
+  'G1-729': { hj: 3, fn: langkort, mode: 'langkort', short: 'lang eller kort vokal', stage: 10, aim: 'Eleven hører om vokalen er lang eller kort.', hint: 'Prøv å si ordet med feil lengde: soll, kaaat. Da hører barna hva som er riktig.' },
 };
 const build = D.builder(PAGES);
 module.exports = { PAGES, build, LK, PAR, BDP, TO, DIK, DUT, FW, BLEND, near, HAND };

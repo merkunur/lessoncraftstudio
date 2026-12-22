@@ -2123,7 +2123,7 @@
     },
     {
      "id": "SV.1-3.1.5",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "SV.1-3.1.7",
@@ -2131,7 +2131,7 @@
     }
    ],
    "why": "Tracing the letters is «Bokstäver» in the förskoleklass (F.1.4) and prepares «Handstil» and «Alfabetet». A Swedish set needs A–Ö (Å, Ä, Ö included).",
-   "review": "author-all"
+   "review": "sv-units-last, 2026-12-22, native review of the lessons"
   },
   "K:count-syllables": {
    "rows": [
@@ -2285,11 +2285,11 @@
     },
     {
      "id": "SV.1-3.1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Splitting a word into sounds is the central sound game of the förskoleklass (F.1.5); boxes with letters tie it to F.1.4. It prepares «Sambandet mellan ljud och bokstav» (in Swedish, sj, tj and ng share a box).",
-   "review": "author-all"
+   "review": "sv-units-last, 2026-12-22, native review of the lessons"
   },
   "K:cvc-build": {
    "rows": [
@@ -2323,11 +2323,11 @@
    "rows": [
     {
      "id": "SV.1-3.1.6",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The förskoleklass text has no grammar point. One and many prepares «Språkliga strukturer och normer» in årskurs 1–3 (Lgr22 names «ords böjningsformer» only for 4–6).",
-   "review": "author-all"
+   "review": "sv-units-last, 2026-12-22, native review of the lessons"
   },
   "K:digraphs-k": {
    "rows": [
@@ -2365,7 +2365,7 @@
     },
     {
      "id": "SV.1-3.1.5",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "SV.1-3.1.3",
@@ -2373,7 +2373,7 @@
     }
    ],
    "why": "Tracing words and sentences is letter work in the förskoleklass (F.1.4) that prepares «Handstil» and writing «ord, meningar».",
-   "review": "author-all"
+   "review": "sv-units-last, 2026-12-22, native review of the lessons"
   },
   "K:articles": {
    "rows": [
@@ -3981,21 +3981,21 @@
    "rows": [
     {
      "id": "MA.1-3.6.1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Problemlösning: the puzzle is solved with a strategy (rule out what cannot be). The wording says «matematiska problem i elevnära situationer»; a sudoku is the usual Swedish classroom example of a logic problem, but pictures stand in for numbers.",
-   "review": "author-all"
+   "why": "Logical training: ruling out is a strategy, but the task is no mathematical problem from the child's everyday life, so it prepares for the line and does not teach it.",
+   "review": "sv-units-last, 2026-12-22, native review of the lessons"
   },
   "1:logic-picture-clues": {
    "rows": [
     {
      "id": "MA.1-3.6.1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "A clue grid is solved by a strategy (cross out, circle): «Strategier för att lösa matematiska problem».",
-   "review": "author-all"
+   "why": "Logical training: ruling out is a strategy, but the task is no mathematical problem from the child's everyday life, so it prepares for the line and does not teach it.",
+   "review": "sv-units-last, 2026-12-22, native review of the lessons"
   },
   "2:find-differences": {
    "rows": [
@@ -4011,11 +4011,11 @@
    "rows": [
     {
      "id": "MA.1-3.6.1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Yes/no and either-or clues worked through a grid: «Strategier för att lösa matematiska problem»; the criterion also speaks of following mathematical reasoning.",
-   "review": "author-all"
+   "why": "Logical training: ruling out is a strategy, but the task is no mathematical problem from the child's everyday life, so it prepares for the line and does not teach it.",
+   "review": "sv-units-last, 2026-12-22, native review of the lessons"
   },
   "3:two-attribute-sort": {
    "rows": [
@@ -4041,21 +4041,21 @@
    "rows": [
     {
      "id": "MA.1-3.6.1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Solving from clues by elimination is a problem-solving strategy (6.1).",
-   "review": "author-all"
+   "why": "Logical training: ruling out is a strategy, but the task is no mathematical problem from the child's everyday life, so it prepares for the line and does not teach it.",
+   "review": "sv-units-last, 2026-12-22, native review of the lessons"
   },
   "3:latin-square-sudoku": {
    "rows": [
     {
      "id": "MA.1-3.6.1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "A 6×6 sudoku needs a systematic strategy: «Strategier för att lösa matematiska problem».",
-   "review": "author-all"
+   "why": "Logical training: ruling out is a strategy, but the task is no mathematical problem from the child's everyday life, so it prepares for the line and does not teach it.",
+   "review": "sv-units-last, 2026-12-22, native review of the lessons"
   },
   "K:feelings": {
    "rows": [
@@ -4113,11 +4113,11 @@
     },
     {
      "id": "SV.1-3.1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "follows the words and pictures of a first little book with a repeated sentence, in preschool",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "review": "sv-units-last, 2026-12-22, native review of the lessons"
   },
   "K:read-decodable-text": {
    "rows": [
@@ -5044,16 +5044,16 @@
   "3:two-books-one-author": {
    "rows": [
     {
-     "id": "SV.1-3.3.3",
+     "id": "SV.1-3.3.2",
      "rel": "teaches"
     },
     {
-     "id": "SV.1-3.3.2",
-     "rel": "teaches"
+     "id": "SV.1-3.3.3",
+     "rel": "prepares"
     }
    ],
-   "why": "compares two books by the same author: people, places, events and message",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "compares two invented books by an invented author: people, places, events and message; no real author for children is met, so 3.3.3 is only prepared",
+   "review": "sv-units-last, 2026-12-22, native review of the lessons"
   },
   "3:two-texts-one-topic": {
    "none": "not yet read against this curriculum",

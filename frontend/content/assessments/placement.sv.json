@@ -1224,23 +1224,11 @@
     "2",
     "3"
    ],
-   "status": "pilot",
+   "status": "live",
    "steps": [
     {
      "step": 1,
      "slot": 1,
-     "unit": "sv-2-ma-multiplikation",
-     "unitSlug": "multiplikation-lika-grupper-2an-och-5an-ak-2",
-     "lesson": 4,
-     "key": "3:mult-equal-groups",
-     "title": "Multiplikation: grupper och rutnät",
-     "type": "G3-302",
-     "grade": "2",
-     "tasks": 1
-    },
-    {
-     "step": 2,
-     "slot": 2,
      "unit": "sv-2-ma-multiplikation",
      "unitSlug": "multiplikation-lika-grupper-2an-och-5an-ak-2",
      "lesson": 5,
@@ -1249,6 +1237,18 @@
      "type": "G2-211",
      "grade": "2",
      "tasks": 1
+    },
+    {
+     "step": 2,
+     "slot": 2,
+     "unit": "sv-2-ma-multiplikation",
+     "unitSlug": "multiplikation-lika-grupper-2an-och-5an-ak-2",
+     "lesson": 8,
+     "key": "3:times-tables",
+     "title": "2:ans och 5:ans tabell",
+     "type": "G3-364",
+     "grade": "2",
+     "tasks": 2
     },
     {
      "step": 3,
@@ -1260,19 +1260,47 @@
      "title": "10:ans tabell",
      "type": "G3-366",
      "grade": "2",
-     "tasks": 1,
-     "startAt": {
-      "unit": "sv-2-ma-multiplikation",
-      "unitSlug": "multiplikation-lika-grupper-2an-och-5an-ak-2",
-      "lesson": 8,
-      "key": "3:times-tables",
-      "title": "2:ans och 5:ans tabell",
-      "grade": "2"
-     }
+     "tasks": 2
     },
     {
      "step": 4,
      "slot": 4,
+     "unit": "sv-3-ma-multiplikationstabellerna",
+     "unitSlug": "multiplikationstabellerna-ak-3",
+     "lesson": 3,
+     "key": "3:times-tables#treans-och-fyrans-tabell",
+     "title": "3:ans och 4:ans tabell",
+     "type": "G3-367",
+     "grade": "3",
+     "tasks": 2
+    },
+    {
+     "step": 5,
+     "slot": 5,
+     "unit": "sv-3-ma-multiplikationstabellerna",
+     "unitSlug": "multiplikationstabellerna-ak-3",
+     "lesson": 4,
+     "key": "3:times-tables#sexans-tabell-ur-tabeller-du-kan",
+     "title": "6:ans tabell med hjälp av 5:ans tabell",
+     "type": "G3-482",
+     "grade": "3",
+     "tasks": 2
+    },
+    {
+     "step": 6,
+     "slot": 6,
+     "unit": "sv-3-ma-multiplikationstabellerna",
+     "unitSlug": "multiplikationstabellerna-ak-3",
+     "lesson": 5,
+     "key": "3:times-tables#sjuans-attans-och-nians-tabell",
+     "title": "7:ans, 8:ans och 9:ans tabell: bryt isär den svåra",
+     "type": "G3-405",
+     "grade": "3",
+     "tasks": 2
+    },
+    {
+     "step": 7,
+     "slot": 7,
      "unit": "sv-3-ma-mult-division",
      "unitSlug": "multiplikation-och-division-ak-3",
      "lesson": 4,
@@ -1280,15 +1308,7 @@
      "title": "Faktorn som saknas och talfamiljer",
      "type": "G3-312",
      "grade": "3",
-     "tasks": 1,
-     "startAt": {
-      "unit": "sv-3-ma-multiplikationstabellerna",
-      "unitSlug": "multiplikationstabellerna-ak-3",
-      "lesson": 3,
-      "key": "3:times-tables#treans-och-fyrans-tabell",
-      "title": "3:ans och 4:ans tabell",
-      "grade": "3"
-     }
+     "tasks": 1
     }
    ],
    "forms": {
@@ -1296,13 +1316,27 @@
      "pages": 2,
      "cards": [
       [
-       "c58b5a0130fc53b0"
-      ],
-      [
        "68d54ab016fb787c"
       ],
       [
-       "54011ecdf668c6df"
+       "c86f57c2ccd7bf6c",
+       "8c85399845c54919"
+      ],
+      [
+       "424a39dbb9eea721",
+       "8725c538a5350d8c"
+      ],
+      [
+       "5f911d46412cf4ca",
+       "bd10744f738b31e5"
+      ],
+      [
+       "222d8efe8bfa537f",
+       "6aa4ca547b7184b5"
+      ],
+      [
+       "19596dbe96c4244f",
+       "2c818837f36393cb"
       ],
       [
        "23de8cf336f45098"
@@ -1310,13 +1344,27 @@
      ],
      "tasks": [
       [
-       "7220158a230b8ae5"
-      ],
-      [
        "4ff62b4af109aec7"
       ],
       [
+       "7e27e5aa61c59bd0",
+       "b734e72a9d1f2cb1"
+      ],
+      [
+       "5453777a1dd4b11f",
        "089db9cfae8b32ad"
+      ],
+      [
+       "677c95cd096abe6e",
+       "700ad4e8358ef587"
+      ],
+      [
+       "03eab3abd767208b",
+       "2c3d19e41d7dc1b6"
+      ],
+      [
+       "79e85ac42330c5b3",
+       "744b30439da57df9"
       ],
       [
        "532b67067856aef6"
@@ -1325,17 +1373,47 @@
      "more": [
       [
        [
-        "tk:863c2c45be7017a9"
-       ]
-      ],
-      [
-       [
         "tk:ca198fd5c42ccdf8"
        ]
       ],
       [
        [
+        "tk:1dd5a2b53cd1a307"
+       ],
+       [
+        "tk:6ebba4aabe8a6341"
+       ]
+      ],
+      [
+       [
+        "tk:571c78fe283a3531"
+       ],
+       [
         "tk:f9da3cd2fdc34892"
+       ]
+      ],
+      [
+       [
+        "tk:863c2c45be7017a9"
+       ],
+       [
+        "tk:9427cd83947dd398"
+       ]
+      ],
+      [
+       [
+        "tk:9427cd83947dd398"
+       ],
+       [
+        "tk:d494eb87ffcbb36d"
+       ]
+      ],
+      [
+       [
+        "tk:9cdd996c56a5f488"
+       ],
+       [
+        "tk:1c7648a9c115b280"
        ]
       ],
       [
@@ -1349,9 +1427,23 @@
        null
       ],
       [
+       null,
        null
       ],
       [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
        null
       ],
       [
@@ -1363,10 +1455,24 @@
        "w · w = ?"
       ],
       [
-       "w · w = ?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w · w = ?"
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
       ],
       [
        "? · w = w"
@@ -1374,13 +1480,27 @@
      ],
      "sizes": [
       [
-       21
-      ],
-      [
        16
       ],
       [
-       60
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ],
       [
        28
@@ -1391,13 +1511,27 @@
      "pages": 2,
      "cards": [
       [
-       "810d45829ad731e6"
-      ],
-      [
        "1e24a3be768fb736"
       ],
       [
-       "39256ec88a838837"
+       "33662253498b7bd2",
+       "cd64b44f94071a8b"
+      ],
+      [
+       "f9f788fcba0f79c4",
+       "78ec1fe222ca2711"
+      ],
+      [
+       "951a472a1e7afef1",
+       "0fc1e2e3eab084a9"
+      ],
+      [
+       "d8f7254fece31740",
+       "ecb6a464ba5b8e43"
+      ],
+      [
+       "03d025ad863b81fb",
+       "52fc0f9869b271a6"
       ],
       [
        "052d6a886cad0a44"
@@ -1405,13 +1539,27 @@
      ],
      "tasks": [
       [
-       "33b55fd63c700b03"
-      ],
-      [
        "90fd7c4a5208b9f0"
       ],
       [
+       "1c6e23ff29bf4f8c",
+       "7af3a61366c386b2"
+      ],
+      [
+       "947d14e104f4daec",
        "27ba6276a3750683"
+      ],
+      [
+       "a00b5eb4036197ba",
+       "c07b11e092ad934f"
+      ],
+      [
+       "93b3a4342f6b1116",
+       "1161fc2e7bc01a4f"
+      ],
+      [
+       "09116ea22b4d7d76",
+       "ff6f858191ba2162"
       ],
       [
        "011e0402e3176ad2"
@@ -1420,17 +1568,47 @@
      "more": [
       [
        [
-        "tk:9427cd83947dd398"
-       ]
-      ],
-      [
-       [
         "tk:5ae1e307af3d41d8"
        ]
       ],
       [
        [
+        "tk:8ea2266d7c04c8b6"
+       ],
+       [
+        "tk:8b5c23c4d123c43a"
+       ]
+      ],
+      [
+       [
+        "tk:fbcf7c4eb9218def"
+       ],
+       [
         "tk:9951bd86e6cc1305"
+       ]
+      ],
+      [
+       [
+        "tk:6fa0e392f6da6070"
+       ],
+       [
+        "tk:7587f567ef9931e8"
+       ]
+      ],
+      [
+       [
+        "tk:69546a9efa3d764d"
+       ],
+       [
+        "tk:51de822b7b279fd0"
+       ]
+      ],
+      [
+       [
+        "tk:21a132c80252c112"
+       ],
+       [
+        "tk:59fc4d0c2f098d65"
        ]
       ],
       [
@@ -1444,9 +1622,23 @@
        null
       ],
       [
+       null,
        null
       ],
       [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
        null
       ],
       [
@@ -1458,10 +1650,24 @@
        "w · w = ?"
       ],
       [
-       "w · w = ?"
+       "own · 1",
+       "own · 1"
       ],
       [
-       "w · w = ?"
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
       ],
       [
        "? · w = w"
@@ -1469,13 +1675,27 @@
      ],
      "sizes": [
       [
-       24
-      ],
-      [
        15
       ],
       [
-       70
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ],
       [
        30
@@ -1834,7 +2054,7 @@
       ],
       [
        "812780fd32dd5e62",
-       "6ab3f1cd425e9d31"
+       "a8c6c673e2d2257c"
       ],
       [
        "e93c5c13eceb1463",
@@ -1864,7 +2084,7 @@
       ],
       [
        "a141fe03d97c0cac",
-       "ac23b4449f8e21cd"
+       "0c751180354ab3b8"
       ],
       [
        "a6bdf408c2c5ee80",
@@ -1926,7 +2146,7 @@
         "tk:aaa3907fc59fbc34"
        ],
        [
-        "tk:a88c1628f8a3ebbc"
+        "tk:ee76162a1a63d51e"
        ]
       ],
       [
@@ -2710,7 +2930,7 @@
      "slot": 1,
      "unit": "sv-1-sv-bokstaver-ljud-3",
      "unitSlug": "bokstaver-och-ljud-k-a-v-h-j-d-ak-1",
-     "lesson": 5,
+     "lesson": 7,
      "key": "1:spell-picture-words#diktamen",
      "title": "Diktamen: skriva ord som jag hör dem",
      "type": "G1-723",
@@ -2800,7 +3020,7 @@
      "cards": [
       [
        "1d034177cd342b4a",
-       "c202837594d7d350"
+       "eaee6158b156d54b"
       ],
       [
        "41746c4f8a5ecdb5"
@@ -2812,7 +3032,7 @@
        "a1f6626f27b0b4c6"
       ],
       [
-       "a3bc3ba391485f8f"
+       "28b3d8d90ded0d3d"
       ],
       [
        "55a8bd8c80ff9bc5",
@@ -2822,7 +3042,7 @@
      "tasks": [
       [
        "6d449cc02996334a",
-       "33c342245681f074"
+       "98e129ad5dcd74d0"
       ],
       [
        "e52d5570d0fda37b"
@@ -2834,7 +3054,7 @@
        "fbf289dd80b1e350"
       ],
       [
-       "33cd26982bc3693b"
+       "67e4362f5527942a"
       ],
       [
        "14f20de6068bd9e6",
@@ -2849,9 +3069,9 @@
         "pa:0f3473625dbb5e8b"
        ],
        [
-        "wa:769b1be8269517c9",
-        "tk:9887c57ed45f340b",
-        "pa:b784c5eadef3716e"
+        "wa:6db4143ca0828a69",
+        "tk:f84da7206398dc5a",
+        "pa:43b96c4d684268d3"
        ]
       ],
       [
@@ -2873,9 +3093,9 @@
       ],
       [
        [
-        "tk:f0f084bd24260ce7",
-        "pa:a6ea7dcfb0b4328c",
-        "pf:588d91e84d9f3496"
+        "tk:28b2bebab33955ec",
+        "pa:ee7c7f7bb033d94e",
+        "pf:0dff7bc831eed3b2"
        ]
       ],
       [
@@ -2960,8 +3180,8 @@
      "pages": 3,
      "cards": [
       [
-       "f8d6136ab6c50269",
-       "068ea8cd3c14d49a"
+       "068ea8cd3c14d49a",
+       "b45126101f319232"
       ],
       [
        "c9ddd7e8851f6b3b"
@@ -2973,7 +3193,7 @@
        "43df42e6cfbc7029"
       ],
       [
-       "1d6bcaf22ae5e323"
+       "1ff1ce6854ea11a6"
       ],
       [
        "b626264232643fe0",
@@ -2982,8 +3202,8 @@
      ],
      "tasks": [
       [
-       "8a0075c247e3ef9e",
-       "c382a9cd555a1473"
+       "c382a9cd555a1473",
+       "a7bd717c7e87a960"
       ],
       [
        "1678b635e575f2a0"
@@ -2995,7 +3215,7 @@
        "5ed006751ba451db"
       ],
       [
-       "0016a388430f3d20"
+       "97f97af3b89b4b56"
       ],
       [
        "6cc6aadd183f9fd3",
@@ -3005,14 +3225,14 @@
      "more": [
       [
        [
-        "wa:709caa3068b80257",
-        "tk:53c0d43a13fe8568",
-        "pa:7bf33fdf27005a2b"
-       ],
-       [
         "wa:5ad2b98005be09c5",
         "tk:450ca79ca2354e50",
         "pa:0111e07d547dac06"
+       ],
+       [
+        "wa:ac57534601ce6f84",
+        "tk:d1505c6a1fda3c23",
+        "pa:0c26a86cb7a4ab88"
        ]
       ],
       [
@@ -3033,9 +3253,9 @@
       ],
       [
        [
-        "tk:6c44c45a8ad51402",
-        "pa:16dc04745b97a5dc",
-        "pf:57f90a7fb8155a27"
+        "tk:bb4c673901f4b78f",
+        "pa:014b8fc7a27aaa6e",
+        "pf:f6650ff3e5a293f5"
        ]
       ],
       [

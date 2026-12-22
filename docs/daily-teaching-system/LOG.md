@@ -3025,3 +3025,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - A new language's curriculum card on the homepage shows the year plan until its checklist page can be photographed: run `build-looks.js --loc=<l>` again after the deploy, the picture goes with the next release.
 - The page-height check only runs in the wave: a batch gate needs `--heights` too (verify-nl-lit-3.js has it).
 - Open: French maths years 42/43 weeks → 36 (fr-math-gaps); norsk 1. trinn and nl maths checks in their fix round.
+
+## 2026-12-22 (10) — PARALLEL ROUND 12 (Norwegian 1. trinn norsk; French CP world pages)
+
+- Readers: 300 live in sv, fr, no, nl (nothing open). Release db72724ac: Norwegian 1. trinn norsk (14 units, 12 unit checks, 3 checks of the year, placement, 41 substitute lessons, checklist page); teacher files (633) and screen forms (148) uploaded.
+- Pages published: yjb (nl groep 2 taal, 1,040), yqb (fr CP monde, 1,200); next yqn (fr preschool themes, 465), yqa, yqc, yqd.
+- Release of ONE language while others are half done: `mkrel.js` copies shared files whole. Take back what belongs to the others: `pacing.js` (only the block of the language), changed type files and helpers of a renewal batch, `strings.<other>.json`, data banks; `union-pp.js` keeps the page pictures of HEAD.
+- New goals without rows in the other registries: `placeholder.js` writes "not yet read" rows in the release copy only; batch crosswalk-new-5 replaces them.
+- order.json has NO subject `sel`: a half-filled one turns gate G1 red (every sel goal must then be listed). Goals of the strand Social-Emotional Learning need no place.
+- In fix rounds: fr maths years (week order by the programme's periods), nl groep 4 taal, fr CE1 world pages. New agents: nl groep 2 taal units, no preschool and 3. trinn language pages.

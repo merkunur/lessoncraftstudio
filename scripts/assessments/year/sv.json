@@ -77,6 +77,12 @@
        "n": 3,
        "title": "Bygga figurer av två och tre bitar",
        "type": "K-358"
+      },
+      {
+       "lesson": "K:mirror-image",
+       "n": 4,
+       "title": "Spegelbilder",
+       "type": "K-063"
       }
      ]
     },
@@ -544,6 +550,12 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "K:rhyme",
+       "n": 1,
+       "title": "Höra rim",
+       "type": "K-352"
+      },
+      {
        "lesson": "K:beginning-sounds",
        "n": 3,
        "title": "Första ljudet i ordet",
@@ -719,12 +731,6 @@
        "type": "K-947"
       },
       {
-       "lesson": "K:books-screens-sounds",
-       "n": 3,
-       "title": "Bok, film eller ljudbok?",
-       "type": "K-948"
-      },
-      {
        "lesson": "K:posters-persuade",
        "n": 4,
        "title": "Vad vill affischen att vi ska göra?",
@@ -741,8 +747,8 @@
     },
     {
      "unit": "sv-f-sv-pennan-pa-vag",
-     "lesson": "K:pre-writing-strokes#var-borjar-jag",
-     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): how the child draws a line is seen at work, not in a check of the year."
+     "lesson": "K:pre-writing-strokes#raka-streck",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): how the child draws a line is seen at work, not in a check of the year. (The unit's first lesson is now the part the teacher watches, so the draft offers its second.)"
     },
     {
      "unit": "sv-f-sv-ord-berattande",
@@ -836,6 +842,12 @@
      "type": "K-233",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "K:rhyme",
+       "n": 1,
+       "title": "Höra rim",
+       "type": "K-352"
+      },
       {
        "lesson": "K:beginning-sounds",
        "n": 3,
@@ -990,8 +1002,8 @@
    "ruledOut": [
     {
      "unit": "sv-f-sv-pennan-pa-vag",
-     "lesson": "K:pre-writing-strokes#var-borjar-jag",
-     "reason": "How the child draws a line is seen at work, not in a check of the year."
+     "lesson": "K:pre-writing-strokes#raka-streck",
+     "reason": "How the child draws a line is seen at work, not in a check of the year. (The unit's first lesson is now the part the teacher watches, so the draft offers its second.)"
     }
    ]
   },
@@ -1020,6 +1032,15 @@
      "type": "K-910",
      "rank": null,
      "ruled": "Rhymes are what most children bring from förskolan: the check of the beginning asks them beside words, syllables and first sounds.",
+     "level": 1
+    },
+    {
+     "unit": "sv-f-sv-spraklekar",
+     "lesson": "K:rhyme",
+     "n": 1,
+     "title": "Höra rim",
+     "type": "K-352",
+     "rank": null,
      "level": 1
     },
     {
@@ -1264,12 +1285,6 @@
        "n": 4,
        "title": "Vi sorterar skräpet",
        "type": "K-357"
-      },
-      {
-       "lesson": "K:good-for-tomorrow",
-       "n": 5,
-       "title": "Bra för naturen: vad kan vi göra här?",
-       "type": "K-778"
       }
      ]
     }
@@ -1652,12 +1667,6 @@
        "n": 3,
        "title": "Bälte, bälteskudde och hjälm",
        "type": "K-803"
-      },
-      {
-       "lesson": "K:bullying-say-stop-help-tell",
-       "n": 7,
-       "title": "Säg stopp, hjälp till, berätta",
-       "type": "K-808"
       },
       {
        "lesson": "K:screen-feels-bad-get-help",
@@ -2643,8 +2652,20 @@
        "type": "G1-721"
       },
       {
-       "lesson": "1:spell-picture-words#diktamen",
+       "lesson": "K:segment-phonemes#ljuda-och-skriva-i-rutor",
        "n": 5,
+       "title": "Ett ljud i varje ruta: ljuda och skriva",
+       "type": "K-318"
+      },
+      {
+       "lesson": "1:spell-picture-words#ordbank-och-rutor",
+       "n": 6,
+       "title": "Skriv ordet med ordbank och rutor",
+       "type": "G1-303"
+      },
+      {
+       "lesson": "1:spell-picture-words#diktamen",
+       "n": 7,
        "title": "Diktamen: skriva ord som jag hör dem",
        "type": "G1-723"
       },
@@ -2693,6 +2714,34 @@
        "n": 7,
        "title": "Bildserie: vad händer sedan?",
        "type": "G1-400"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-rim-stavelser",
+     "lesson": "1:rhyming#rimkedjor",
+     "n": 1,
+     "title": "Rimkedjor: gör rimmet färdigt",
+     "type": "G1-344",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:syllables-split#stavelsepussel",
+       "n": 3,
+       "title": "Stavelsepussel: vilken stavelse saknas?",
+       "type": "G1-326"
+      },
+      {
+       "lesson": "1:word-families-syllable-reading#lasa-ord-i-delar",
+       "n": 4,
+       "title": "Läsa ord i delar",
+       "type": "G1-331"
+      },
+      {
+       "lesson": "1:word-families-syllable-reading#konsonanter-som-hor-ihop",
+       "n": 5,
+       "title": "Ord med konsonanter som hör ihop",
+       "type": "G1-333"
       }
      ]
     },
@@ -2747,6 +2796,52 @@
      ]
     },
     {
+     "unit": "sv-1-sv-lasa-meningar",
+     "lesson": "1:read-and-follow#sant-eller-falskt",
+     "n": 1,
+     "title": "Läs och svara: sant eller falskt?",
+     "type": "G1-341",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:read-and-follow#instruktioner-i-tva-steg",
+       "n": 2,
+       "title": "Läs och gör: instruktioner i två steg",
+       "type": "G1-339"
+      },
+      {
+       "lesson": "1:cloze#valj-ordet-som-passar",
+       "n": 3,
+       "title": "Välj ordet som passar i meningen",
+       "type": "G1-367"
+      },
+      {
+       "lesson": "1:unscramble-sentence#hitta-borjan",
+       "n": 4,
+       "title": "Var börjar meningen? Ordna orden",
+       "type": "G1-302"
+      },
+      {
+       "lesson": "1:question-words#fyll-i-frageordet",
+       "n": 5,
+       "title": "Vem, vad eller var? Fyll i frågeordet",
+       "type": "G1-374"
+      },
+      {
+       "lesson": "1:story-sequencing#borjan-mitten-och-slutet",
+       "n": 6,
+       "title": "Bildberättelsens början, mitt och slut",
+       "type": "G1-401"
+      },
+      {
+       "lesson": "K:read-picture-book",
+       "n": 7,
+       "title": "Läsa en liten bok och prata om den",
+       "type": "K-629"
+      }
+     ]
+    },
+    {
      "unit": "sv-1-sv-faktatexter-lasfixare",
      "lesson": "1:story-or-fact-text",
      "n": 1,
@@ -2767,6 +2862,36 @@
        "type": "G1-746"
       }
      ]
+    },
+    {
+     "unit": "sv-1-sv-berattelser-pjas",
+     "lesson": "1:retell-and-lesson",
+     "n": 2,
+     "title": "Återberätta en fabel: vad lär den oss?",
+     "type": "G1-581",
+     "rank": null,
+     "placed": "Understanding a story is what the end of åk 1 asks; reading with flow is listened to.",
+     "alts": [
+      {
+       "lesson": "1:feeling-and-sense-words",
+       "n": 3,
+       "title": "Känsloord i berättelsen",
+       "type": "G1-582"
+      },
+      {
+       "lesson": "1:connections-and-comments",
+       "n": 4,
+       "title": "Det påminner mig om något jag varit med om",
+       "type": "G1-886"
+      }
+     ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "sv-1-sv-handstil",
+     "lesson": "K:letter-formation#sma-bokstaver-g-till-z",
+     "reason": "How a child forms the letters is seen at work, not in a check of the year."
     }
    ]
   },
@@ -2819,33 +2944,11 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "1:phoneme-boxes",
-       "n": 2,
-       "title": "Ljudremsan: ett ljud i varje ruta",
-       "type": "G1-312"
+       "lesson": "1:word-families-syllable-reading",
+       "n": 3,
+       "title": "Ljuda ihop ord",
+       "type": "G1-330"
       },
-      {
-       "lesson": "1:spell-picture-words",
-       "n": 4,
-       "title": "Stava ordet till bilden",
-       "type": "G1-260"
-      },
-      {
-       "lesson": "1:syllables-split",
-       "n": 6,
-       "title": "Dela upp ord i stavelser",
-       "type": "G1-305"
-      }
-     ]
-    },
-    {
-     "unit": "sv-1-sv-ljuda-stava",
-     "lesson": "1:word-families-syllable-reading",
-     "n": 3,
-     "title": "Ljuda ihop ord",
-     "type": "G1-330",
-     "rank": 2,
-     "alts": [
       {
        "lesson": "1:phoneme-boxes",
        "n": 2,
@@ -2915,11 +3018,57 @@
        "type": "G1-736"
       }
      ]
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-3",
+     "lesson": "1:letter-sound-intro#k-a-och-v",
+     "n": 1,
+     "title": "K, Ä och V",
+     "type": "G1-719",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#h-j-och-d",
+       "n": 2,
+       "title": "H, J och D",
+       "type": "G1-720"
+      },
+      {
+       "lesson": "1:tricky-words-said-was-of-could#med-vad-hon-mig-och-dig",
+       "n": 3,
+       "title": "Hjärtorden med, vad, hon, mig och dig",
+       "type": "G1-721"
+      },
+      {
+       "lesson": "K:segment-phonemes#ljuda-och-skriva-i-rutor",
+       "n": 5,
+       "title": "Ett ljud i varje ruta: ljuda och skriva",
+       "type": "K-318"
+      },
+      {
+       "lesson": "1:spell-picture-words#ordbank-och-rutor",
+       "n": 6,
+       "title": "Skriv ordet med ordbank och rutor",
+       "type": "G1-303"
+      },
+      {
+       "lesson": "1:spell-picture-words#diktamen",
+       "n": 7,
+       "title": "Diktamen: skriva ord som jag hör dem",
+       "type": "G1-723"
+      },
+      {
+       "lesson": "K:read-decodable-text",
+       "n": 4,
+       "title": "Läsa en liten text med flyt",
+       "type": "G1-722"
+      }
+     ]
     }
    ],
    "taughtBy": {
-    "half": 73,
-    "of": 146,
+    "half": 104.5,
+    "of": 209,
     "units": [
      {
       "unit": "sv-1-sv-bokstaver-ljud-1",
@@ -2936,6 +3085,10 @@
      {
       "unit": "sv-1-sv-hoglasning-berattande",
       "lastDay": 64
+     },
+     {
+      "unit": "sv-1-sv-bokstaver-ljud-3",
+      "lastDay": 83
      }
     ]
    }
@@ -2977,7 +3130,7 @@
     }
    ],
    "from": "entry",
-   "firstWeeks": 10
+   "firstWeeks": 11
   },
   {
    "id": "year-1-science-end",
@@ -4976,6 +5129,29 @@
      ]
     },
     {
+     "unit": "sv-2-sv-lasa-mera",
+     "lesson": "2:read-and-answer#bullar-och-biblioteket",
+     "n": 1,
+     "title": "Läs och svara: korta berättelser 3 och 4",
+     "type": "G2-270",
+     "rank": null,
+     "placed": "Reading a short story and answering is the centre of the unit and of svenska åk 2 (Lgr22, läsförståelse); the words about poems come after it.",
+     "alts": [
+      {
+       "lesson": "2:read-and-answer#snolyktan-och-farjan",
+       "n": 2,
+       "title": "Läs och svara: korta berättelser 5 och 6",
+       "type": "G2-272"
+      },
+      {
+       "lesson": "2:rhyme-repeat-and-beat",
+       "n": 3,
+       "title": "Dikten låter: rim, rytm och upprepning",
+       "type": "G2-768"
+      }
+     ]
+    },
+    {
      "unit": "sv-2-sv-substantiv",
      "lesson": "K:articles",
      "n": 1,
@@ -5054,6 +5230,29 @@
      ]
     },
     {
+     "unit": "sv-2-sv-sammansatta-ord",
+     "lesson": "2:compound-or-two-words",
+     "n": 2,
+     "title": "Ihop eller isär? Se upp för särskrivning",
+     "type": "G2-001",
+     "rank": null,
+     "placed": "Writing a compound as one word is the difficulty the unit is about.",
+     "alts": [
+      {
+       "lesson": "2:compound-words#orddetektiven",
+       "n": 1,
+       "title": "Orddetektiven: vilka ord är sammansatta?",
+       "type": "G2-332"
+      },
+      {
+       "lesson": "2:spelling-rules#regeldetektiven",
+       "n": 4,
+       "title": "Regeldetektiven: vilket är rätt stavat?",
+       "type": "G2-325"
+      }
+     ]
+    },
+    {
      "unit": "sv-2-sv-berattande-text",
      "lesson": "2:story-beginning-ending",
      "n": 1,
@@ -5072,24 +5271,37 @@
     {
      "unit": "sv-2-sv-faktatexter-instruktioner",
      "lesson": "2:draft-facts-closing",
-     "n": 4,
+     "n": 5,
      "title": "Faktatext i stycken",
      "type": "G2-739",
-     "rank": 1,
+     "rank": null,
+     "placed": "As before the unit grew: a factual text in paragraphs is what the unit leads to.",
      "alts": [
       {
        "lesson": "2:text-features",
-       "n": 3,
+       "n": 4,
        "title": "Hitta fakta i en faktabok",
        "type": "G2-738"
       },
       {
-       "lesson": "2:steps-in-order",
-       "n": 5,
-       "title": "Läsa och följa en instruktion",
-       "type": "G2-740"
+       "lesson": "2:animal-fact-file#skriv-tre-meningar",
+       "n": 3,
+       "title": "Från faktablad till tre egna meningar",
+       "type": "G2-341"
       }
      ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "sv-2-sv-bild-text",
+     "lesson": "2:draw-a-story-picture",
+     "reason": "The unit teaches the goals of Bild inside the svenska year; the check of svenska asks svenska. What a picture shows is looked at with the child, not asked in a check of the year."
+    },
+    {
+     "unit": "sv-2-sv-verb-meningar",
+     "lesson": "1:joining-words",
+     "reason": "The unit practises the sentence, and the sentence (capital letter and end mark) is already asked in the part of \"Läsa, förstå och skriva texter\"; joining words are asked in the unit check and again at the end of åk 3. Eleven parts keep the check short and its teacher pages to five."
     }
    ]
   },
@@ -5130,6 +5342,7 @@
      "title": "Ordpar: glas och glass, tak och tack",
      "type": "G2-706",
      "rank": 2,
+     "topUp": "after a ruling",
      "alts": [
       {
        "lesson": "2:spelling-rules#ck-i-stallet-for-kk",
@@ -5154,39 +5367,11 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "2:synonyms",
-       "n": 4,
-       "title": "Synonymer",
-       "type": "G2-358"
+       "lesson": "1:synonyms",
+       "n": 3,
+       "title": "Två ord som betyder samma sak",
+       "type": "G1-395"
       },
-      {
-       "lesson": "1:alphabetical-order",
-       "n": 1,
-       "title": "Alfabetisk ordning",
-       "type": "G1-262"
-      },
-      {
-       "lesson": "1:shades-of-meaning",
-       "n": 5,
-       "title": "Ordens styrka: från lite till mycket",
-       "type": "G1-396"
-      },
-      {
-       "lesson": "1:root-words",
-       "n": 7,
-       "title": "Släktord: ord som är byggda av samma ord",
-       "type": "G1-397"
-      }
-     ]
-    },
-    {
-     "unit": "sv-2-sv-ordkunskap",
-     "lesson": "1:synonyms",
-     "n": 3,
-     "title": "Två ord som betyder samma sak",
-     "type": "G1-395",
-     "rank": 2,
-     "alts": [
       {
        "lesson": "2:synonyms",
        "n": 4,
@@ -5262,30 +5447,68 @@
        "type": "G2-712"
       }
      ]
+    },
+    {
+     "unit": "sv-2-sv-lasa-mera",
+     "lesson": "2:read-and-answer#bullar-och-biblioteket",
+     "n": 1,
+     "title": "Läs och svara: korta berättelser 3 och 4",
+     "type": "G2-270",
+     "rank": null,
+     "placed": "Reading a short story and answering is the centre of the unit and of svenska åk 2 (Lgr22, läsförståelse); the words about poems come after it.",
+     "alts": [
+      {
+       "lesson": "2:read-and-answer#snolyktan-och-farjan",
+       "n": 2,
+       "title": "Läs och svara: korta berättelser 5 och 6",
+       "type": "G2-272"
+      },
+      {
+       "lesson": "2:rhyme-repeat-and-beat",
+       "n": 3,
+       "title": "Dikten låter: rim, rytm och upprepning",
+       "type": "G2-768"
+      }
+     ]
     }
    ],
    "taughtBy": {
-    "half": 75,
-    "of": 150,
+    "half": 102,
+    "of": 204,
     "units": [
      {
       "unit": "sv-2-sv-langa-korta-vokaler",
       "lastDay": 17
      },
      {
+      "unit": "sv-2-sv-bild-text",
+      "lastDay": 28
+     },
+     {
       "unit": "sv-2-sv-ordkunskap",
-      "lastDay": 36
+      "lastDay": 47
      },
      {
       "unit": "sv-2-sv-lasa-skriva-texter",
-      "lastDay": 58
+      "lastDay": 69
      },
      {
       "unit": "sv-2-sv-lasfixarna",
-      "lastDay": 75
+      "lastDay": 86
+     },
+     {
+      "unit": "sv-2-sv-lasa-mera",
+      "lastDay": 99
      }
     ]
-   }
+   },
+   "ruledOut": [
+    {
+     "unit": "sv-2-sv-bild-text",
+     "lesson": "2:draw-a-story-picture",
+     "reason": "The unit teaches the goals of Bild inside the svenska year; the check of svenska asks svenska. What a picture shows is looked at with the child, not asked in a check of the year."
+    }
+   ]
   },
   {
    "id": "year-2-literacy-beginning",
@@ -5422,8 +5645,20 @@
        "type": "G1-721"
       },
       {
-       "lesson": "1:spell-picture-words#diktamen",
+       "lesson": "K:segment-phonemes#ljuda-och-skriva-i-rutor",
        "n": 5,
+       "title": "Ett ljud i varje ruta: ljuda och skriva",
+       "type": "K-318"
+      },
+      {
+       "lesson": "1:spell-picture-words#ordbank-och-rutor",
+       "n": 6,
+       "title": "Skriv ordet med ordbank och rutor",
+       "type": "G1-303"
+      },
+      {
+       "lesson": "1:spell-picture-words#diktamen",
+       "n": 7,
        "title": "Diktamen: skriva ord som jag hör dem",
        "type": "G1-723"
       },
@@ -5476,6 +5711,34 @@
      ]
     },
     {
+     "unit": "sv-1-sv-rim-stavelser",
+     "lesson": "1:rhyming#rimkedjor",
+     "n": 1,
+     "title": "Rimkedjor: gör rimmet färdigt",
+     "type": "G1-344",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:syllables-split#stavelsepussel",
+       "n": 3,
+       "title": "Stavelsepussel: vilken stavelse saknas?",
+       "type": "G1-326"
+      },
+      {
+       "lesson": "1:word-families-syllable-reading#lasa-ord-i-delar",
+       "n": 4,
+       "title": "Läsa ord i delar",
+       "type": "G1-331"
+      },
+      {
+       "lesson": "1:word-families-syllable-reading#konsonanter-som-hor-ihop",
+       "n": 5,
+       "title": "Ord med konsonanter som hör ihop",
+       "type": "G1-333"
+      }
+     ]
+    },
+    {
      "unit": "sv-1-sv-bokstaver-ljud-4",
      "lesson": "1:letter-sound-intro#g-y-och-p",
      "n": 1,
@@ -5508,29 +5771,33 @@
        "type": "G1-726"
       }
      ]
-    },
-    {
-     "unit": "sv-1-sv-skriva-egna-texter",
-     "lesson": "K:spaces-between-words",
-     "n": 1,
-     "title": "Mellanrum mellan orden",
-     "type": "G1-730",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "1:revise-and-edit-checklist",
-       "n": 5,
-       "title": "Läsa upp och lägga till",
-       "type": "G1-742"
-      }
-     ]
     }
    ],
    "from": "end-of-1",
    "cut": [
     {
+     "unit": "sv-1-sv-handstil",
+     "lesson": "K:letter-formation#sma-bokstaver-g-till-z",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "sv-1-sv-skriva-egna-texter",
+     "lesson": "K:spaces-between-words",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "sv-1-sv-lasa-meningar",
+     "lesson": "1:read-and-follow#sant-eller-falskt",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
      "unit": "sv-1-sv-faktatexter-lasfixare",
      "lesson": "1:story-or-fact-text",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "sv-1-sv-berattelser-pjas",
+     "lesson": "1:repeated-reading",
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
     }
    ]
@@ -8061,6 +8328,40 @@
      ]
     },
     {
+     "unit": "sv-3-sv-ratt-ord",
+     "lesson": "3:sin-or-hans",
+     "n": 1,
+     "title": "Sin, hans eller hennes?",
+     "type": "G3-001",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:de-or-dem",
+       "n": 2,
+       "title": "De eller dem?",
+       "type": "G3-002"
+      },
+      {
+       "lesson": "3:adjective-suffixes-ig-lich",
+       "n": 3,
+       "title": "Från sol till solig: adjektiv på -ig och -lig",
+       "type": "G3-984"
+      },
+      {
+       "lesson": "3:context-clues",
+       "n": 4,
+       "title": "Svåra ord: texten ger ledtrådar",
+       "type": "G3-973"
+      },
+      {
+       "lesson": "3:literal-nonliteral",
+       "n": 5,
+       "title": "Talesätt: vad menar man egentligen?",
+       "type": "G3-970"
+      }
+     ]
+    },
+    {
      "unit": "sv-3-sv-stavning-ordbildning",
      "lesson": "2:prefixes",
      "n": 4,
@@ -8107,6 +8408,40 @@
      ]
     },
     {
+     "unit": "sv-3-sv-jamfora-texter",
+     "lesson": "3:main-idea-key-details",
+     "n": 1,
+     "title": "Vad handlar stycket om? Huvudtanken",
+     "type": "G3-672",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:events-cause-effect",
+       "n": 2,
+       "title": "Orsak och verkan i en faktatext",
+       "type": "G3-501"
+      },
+      {
+       "lesson": "3:kinds-of-traditional-tales",
+       "n": 3,
+       "title": "Folksaga, fabel eller sägen?",
+       "type": "G3-979"
+      },
+      {
+       "lesson": "3:two-books-one-author",
+       "n": 4,
+       "title": "Två böcker av samma författare",
+       "type": "G3-981"
+      },
+      {
+       "lesson": "3:story-discussion",
+       "n": 5,
+       "title": "Boksamtal: det jag gillar och det jag undrar",
+       "type": "G3-678"
+      }
+     ]
+    },
+    {
      "unit": "sv-3-sv-faktatexter",
      "lesson": "3:answer-with-evidence",
      "n": 1,
@@ -8137,6 +8472,29 @@
        "n": 4,
        "title": "Vem har skrivit texten och varför?",
        "type": "G3-763"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-battre-texter",
+     "lesson": "3:joining-words",
+     "n": 2,
+     "title": "Eftersom, men, därför: bind ihop meningarna",
+     "type": "G3-971",
+     "rank": null,
+     "placed": "Joining words and an ending that fits are what a text of åk 3 is read for; the box about paragraphs is a whole text and does not fit a card of the check; the mind map is a tool on the way.",
+     "alts": [
+      {
+       "lesson": "3:story-endings",
+       "n": 4,
+       "title": "Ett slut som knyter ihop berättelsen",
+       "type": "G3-837"
+      },
+      {
+       "lesson": "3:paragraphs",
+       "n": 3,
+       "title": "Dela in texten i stycken",
+       "type": "G3-004"
       }
      ]
     },
@@ -8224,6 +8582,18 @@
       }
      ]
     }
+   ],
+   "ruledOut": [
+    {
+     "unit": "sv-3-sv-bilder-berattar",
+     "lesson": "3:photo-assignment",
+     "reason": "The unit teaches the goals of Bild inside the svenska year; the check of svenska asks svenska. What a picture shows is looked at with the child, not asked in a check of the year."
+    },
+    {
+     "unit": "sv-3-sv-samtal-pjas-meddelanden",
+     "lesson": "3:listen-for-main-idea",
+     "reason": "Listening, talking together and acting are heard in the classroom, not asked on paper at the end of the year; the unit check has the unit's questions."
+    }
    ]
   },
   {
@@ -8243,48 +8613,16 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:central-message",
-       "n": 4,
-       "title": "Budskapet i berättelsen",
-       "type": "G3-740"
-      }
-     ]
-    },
-    {
-     "unit": "sv-3-sv-lasa-forsta-berattelser",
-     "lesson": "3:characters-actions",
-     "n": 3,
-     "title": "Vad känner huvudpersonen?",
-     "type": "G3-739",
-     "rank": 2,
-     "alts": [
-      {
-       "lesson": "3:central-message",
-       "n": 4,
-       "title": "Budskapet i berättelsen",
-       "type": "G3-740"
-      }
-     ]
-    },
-    {
-     "unit": "sv-3-sv-ordklasser",
-     "lesson": "2:word-classes",
-     "n": 1,
-     "title": "Substantiv, verb och adjektiv: sortera orden",
-     "type": "G2-275",
-     "rank": 2,
-     "alts": [
-      {
-       "lesson": "1:pronouns",
+       "lesson": "3:characters-actions",
        "n": 3,
-       "title": "Han, hon eller de",
-       "type": "G1-352"
+       "title": "Vad känner huvudpersonen?",
+       "type": "G3-739"
       },
       {
-       "lesson": "2:pronouns",
+       "lesson": "3:central-message",
        "n": 4,
-       "title": "Vem står ordet för? Pronomen i meningen",
-       "type": "G2-353"
+       "title": "Budskapet i berättelsen",
+       "type": "G3-740"
       }
      ]
     },
@@ -8296,6 +8634,12 @@
      "type": "G2-317",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "2:word-classes",
+       "n": 1,
+       "title": "Substantiv, verb och adjektiv: sortera orden",
+       "type": "G2-275"
+      },
       {
        "lesson": "1:pronouns",
        "n": 3,
@@ -8365,11 +8709,91 @@
        "type": "G3-757"
       }
      ]
+    },
+    {
+     "unit": "sv-3-sv-ratt-ord",
+     "lesson": "3:sin-or-hans",
+     "n": 1,
+     "title": "Sin, hans eller hennes?",
+     "type": "G3-001",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:de-or-dem",
+       "n": 2,
+       "title": "De eller dem?",
+       "type": "G3-002"
+      },
+      {
+       "lesson": "3:adjective-suffixes-ig-lich",
+       "n": 3,
+       "title": "Från sol till solig: adjektiv på -ig och -lig",
+       "type": "G3-984"
+      },
+      {
+       "lesson": "3:context-clues",
+       "n": 4,
+       "title": "Svåra ord: texten ger ledtrådar",
+       "type": "G3-973"
+      },
+      {
+       "lesson": "3:literal-nonliteral",
+       "n": 5,
+       "title": "Talesätt: vad menar man egentligen?",
+       "type": "G3-970"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-stavning-ordbildning",
+     "lesson": "2:prefixes",
+     "n": 4,
+     "title": "Förstavelser ändrar betydelsen",
+     "type": "G2-320",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:person-words",
+       "n": 5,
+       "title": "Vem gör det? Ord för personen",
+       "type": "G3-398"
+      },
+      {
+       "lesson": "2:spelling-rules",
+       "n": 1,
+       "title": "Stavningsregler: vilka bokstäver ska stå här?",
+       "type": "G2-315"
+      },
+      {
+       "lesson": "2:root-words",
+       "n": 2,
+       "title": "Släktord: hitta den gemensamma delen",
+       "type": "G2-375"
+      },
+      {
+       "lesson": "3:root-words-in-context",
+       "n": 3,
+       "title": "Släktord i meningar: välj rätt form",
+       "type": "G3-399"
+      },
+      {
+       "lesson": "3:word-fields",
+       "n": 6,
+       "title": "Ord för att gå och ord för att titta",
+       "type": "G3-397"
+      },
+      {
+       "lesson": "2:synonyms~doing-stage",
+       "n": 7,
+       "title": "Mer exakta ord än ”sa”",
+       "type": "G2-374"
+      }
+     ]
     }
    ],
    "taughtBy": {
-    "half": 72.5,
-    "of": 145,
+    "half": 102,
+    "of": 204,
     "units": [
      {
       "unit": "sv-3-sv-lasa-forsta-berattelser",
@@ -8386,6 +8810,14 @@
      {
       "unit": "sv-3-sv-sagor-myter-dikter",
       "lastDay": 64
+     },
+     {
+      "unit": "sv-3-sv-ratt-ord",
+      "lastDay": 77
+     },
+     {
+      "unit": "sv-3-sv-stavning-ordbildning",
+      "lastDay": 96
      }
     ]
    }
@@ -8517,6 +8949,29 @@
      ]
     },
     {
+     "unit": "sv-2-sv-lasa-mera",
+     "lesson": "2:read-and-answer#bullar-och-biblioteket",
+     "n": 1,
+     "title": "Läs och svara: korta berättelser 3 och 4",
+     "type": "G2-270",
+     "rank": null,
+     "placed": "Reading a short story and answering is the centre of the unit and of svenska åk 2 (Lgr22, läsförståelse); the words about poems come after it.",
+     "alts": [
+      {
+       "lesson": "2:read-and-answer#snolyktan-och-farjan",
+       "n": 2,
+       "title": "Läs och svara: korta berättelser 5 och 6",
+       "type": "G2-272"
+      },
+      {
+       "lesson": "2:rhyme-repeat-and-beat",
+       "n": 3,
+       "title": "Dikten låter: rim, rytm och upprepning",
+       "type": "G2-768"
+      }
+     ]
+    },
+    {
      "unit": "sv-2-sv-substantiv",
      "lesson": "K:articles",
      "n": 1,
@@ -8551,62 +9006,25 @@
      ]
     },
     {
-     "unit": "sv-2-sv-ng-sj-tj-j-ljud",
-     "lesson": "2:sj-sound",
-     "n": 3,
-     "title": "Sj-ljudet: sj, sk, skj och stj",
-     "type": "G2-720",
-     "rank": 1,
+     "unit": "sv-2-sv-verb-meningar",
+     "lesson": "2:sentence-boundaries#punkt-eller-fragetecken",
+     "n": 4,
+     "title": "Punkt eller frågetecken?",
+     "type": "G2-281",
+     "rank": null,
+     "placed": "The end marks of a sentence are what the goals name (Lgr22 svenska, betygskriterier åk 3); the joining words come after them.",
      "alts": [
       {
-       "lesson": "2:tj-sound",
-       "n": 4,
-       "title": "Tj-ljudet: tj, k och kj",
-       "type": "G2-721"
-      },
-      {
-       "lesson": "2:j-sound",
-       "n": 6,
-       "title": "J-ljudet: j, g, gj, hj, dj och lj",
-       "type": "G2-722"
-      }
-     ]
-    },
-    {
-     "unit": "sv-2-sv-samtala-presentera",
-     "lesson": "2:build-on-others-talk",
-     "n": 1,
-     "title": "Samtal i grupp: bygga vidare och fråga",
-     "type": "G2-727",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "2:spoken-and-written-language",
-       "n": 3,
-       "title": "Så säger vi, så skriver vi",
-       "type": "G2-729"
-      },
-      {
-       "lesson": "2:give-oral-instructions",
-       "n": 6,
-       "title": "Muntliga instruktioner: rita det jag säger",
-       "type": "G2-732"
-      }
-     ]
-    },
-    {
-     "unit": "sv-2-sv-berattande-text",
-     "lesson": "2:story-beginning-ending",
-     "n": 1,
-     "title": "Berättelsens tre delar",
-     "type": "G2-733",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "2:describe-a-character",
+       "lesson": "2:verb-forms#verb-i-meningar",
        "n": 2,
-       "title": "Personbeskrivning: hur ser hen ut och hur är hen?",
-       "type": "G2-734"
+       "title": "Nu eller i går? Verb i meningar",
+       "type": "G2-335"
+      },
+      {
+       "lesson": "1:joining-words",
+       "n": 5,
+       "title": "Bindeord: och, men, för och så",
+       "type": "G1-594"
       }
      ]
     }
@@ -8614,9 +9032,36 @@
    "from": "end-of-2",
    "cut": [
     {
-     "unit": "sv-2-sv-faktatexter-instruktioner",
-     "lesson": "2:draft-facts-closing",
+     "unit": "sv-2-sv-ng-sj-tj-j-ljud",
+     "lesson": "2:sj-sound",
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "sv-2-sv-samtala-presentera",
+     "lesson": "2:build-on-others-talk",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "sv-2-sv-sammansatta-ord",
+     "lesson": "2:compound-words#orddetektiven",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "sv-2-sv-berattande-text",
+     "lesson": "2:story-beginning-ending",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "sv-2-sv-faktatexter-instruktioner",
+     "lesson": "2:animal-fact-file#skriv-tre-meningar",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "sv-2-sv-bild-text",
+     "lesson": "2:draw-a-story-picture",
+     "reason": "The unit teaches the goals of Bild inside the svenska year; the check of svenska asks svenska. What a picture shows is looked at with the child, not asked in a check of the year."
     }
    ]
   },
@@ -10587,8 +11032,8 @@
     },
     {
      "unit": "sv-f-sv-pennan-pa-vag",
-     "lesson": "K:pre-writing-strokes#var-borjar-jag",
-     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): how the child draws a line is seen at work, not in a check of the year."
+     "lesson": "K:pre-writing-strokes#raka-streck",
+     "reason": "The end check of förskoleklass has eight parts at most (the plan has more units than a five- or six-year-old can sit through): how the child draws a line is seen at work, not in a check of the year. (The unit's first lesson is now the part the teacher watches, so the draft offers its second.)"
     },
     {
      "unit": "sv-f-sv-ord-berattande",
@@ -10674,8 +11119,145 @@
    "drop": [
     {
      "unit": "sv-f-sv-pennan-pa-vag",
-     "lesson": "K:pre-writing-strokes#var-borjar-jag",
-     "reason": "How the child draws a line is seen at work, not in a check of the year."
+     "lesson": "K:pre-writing-strokes#raka-streck",
+     "reason": "How the child draws a line is seen at work, not in a check of the year. (The unit's first lesson is now the part the teacher watches, so the draft offers its second.)"
+    }
+   ]
+  },
+  "year-1-literacy-end": {
+   "drop": [
+    {
+     "unit": "sv-1-sv-handstil",
+     "lesson": "K:letter-formation#sma-bokstaver-g-till-z",
+     "reason": "How a child forms the letters is seen at work, not in a check of the year."
+    }
+   ],
+   "place": [
+    {
+     "unit": "sv-1-sv-berattelser-pjas",
+     "lessons": [
+      "1:retell-and-lesson",
+      "1:feeling-and-sense-words",
+      "1:connections-and-comments"
+     ],
+     "reason": "Understanding a story is what the end of åk 1 asks; reading with flow is listened to."
+    }
+   ]
+  },
+  "year-2-literacy-end": {
+   "drop": [
+    {
+     "unit": "sv-2-sv-bild-text",
+     "lesson": "2:draw-a-story-picture",
+     "reason": "The unit teaches the goals of Bild inside the svenska year; the check of svenska asks svenska. What a picture shows is looked at with the child, not asked in a check of the year."
+    },
+    {
+     "unit": "sv-2-sv-verb-meningar",
+     "lesson": "1:joining-words",
+     "reason": "The unit practises the sentence, and the sentence (capital letter and end mark) is already asked in the part of \"Läsa, förstå och skriva texter\"; joining words are asked in the unit check and again at the end of åk 3. Eleven parts keep the check short and its teacher pages to five."
+    }
+   ],
+   "place": [
+    {
+     "unit": "sv-2-sv-lasa-mera",
+     "lessons": [
+      "2:read-and-answer#bullar-och-biblioteket",
+      "2:read-and-answer#snolyktan-och-farjan",
+      "2:rhyme-repeat-and-beat"
+     ],
+     "reason": "Reading a short story and answering is the centre of the unit and of svenska åk 2 (Lgr22, läsförståelse); the words about poems come after it."
+    },
+    {
+     "unit": "sv-2-sv-sammansatta-ord",
+     "lessons": [
+      "2:compound-or-two-words",
+      "2:compound-words#orddetektiven",
+      "2:spelling-rules#regeldetektiven"
+     ],
+     "reason": "Writing a compound as one word is the difficulty the unit is about."
+    },
+    {
+     "unit": "sv-2-sv-faktatexter-instruktioner",
+     "lessons": [
+      "2:draft-facts-closing",
+      "2:text-features",
+      "2:animal-fact-file#skriv-tre-meningar"
+     ],
+     "reason": "As before the unit grew: a factual text in paragraphs is what the unit leads to."
+    }
+   ]
+  },
+  "year-2-literacy-middle": {
+   "drop": [
+    {
+     "unit": "sv-2-sv-bild-text",
+     "lesson": "2:draw-a-story-picture",
+     "reason": "The unit teaches the goals of Bild inside the svenska year; the check of svenska asks svenska. What a picture shows is looked at with the child, not asked in a check of the year."
+    }
+   ],
+   "place": [
+    {
+     "unit": "sv-2-sv-lasa-mera",
+     "lessons": [
+      "2:read-and-answer#bullar-och-biblioteket",
+      "2:read-and-answer#snolyktan-och-farjan",
+      "2:rhyme-repeat-and-beat"
+     ],
+     "reason": "Reading a short story and answering is the centre of the unit and of svenska åk 2 (Lgr22, läsförståelse); the words about poems come after it."
+    }
+   ]
+  },
+  "year-3-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "sv-2-sv-bild-text",
+     "lesson": "2:draw-a-story-picture",
+     "reason": "The unit teaches the goals of Bild inside the svenska year; the check of svenska asks svenska. What a picture shows is looked at with the child, not asked in a check of the year."
+    }
+   ],
+   "place": [
+    {
+     "unit": "sv-2-sv-lasa-mera",
+     "lessons": [
+      "2:read-and-answer#bullar-och-biblioteket",
+      "2:read-and-answer#snolyktan-och-farjan",
+      "2:rhyme-repeat-and-beat"
+     ],
+     "reason": "Reading a short story and answering is the centre of the unit and of svenska åk 2 (Lgr22, läsförståelse); the words about poems come after it."
+    },
+    {
+     "unit": "sv-2-sv-verb-meningar",
+     "lessons": [
+      "2:sentence-boundaries#punkt-eller-fragetecken",
+      "2:verb-forms#verb-i-meningar",
+      "1:joining-words"
+     ],
+     "reason": "The end marks of a sentence are what the goals name (Lgr22 svenska, betygskriterier åk 3); the joining words come after them."
+    }
+   ]
+  },
+  "year-3-literacy-end": {
+   "drop": [
+    {
+     "unit": "sv-3-sv-bilder-berattar",
+     "lesson": "3:photo-assignment",
+     "reason": "The unit teaches the goals of Bild inside the svenska year; the check of svenska asks svenska. What a picture shows is looked at with the child, not asked in a check of the year."
+    },
+    {
+     "unit": "sv-3-sv-samtal-pjas-meddelanden",
+     "lesson": "3:listen-for-main-idea",
+     "reason": "Listening, talking together and acting are heard in the classroom, not asked on paper at the end of the year; the unit check has the unit's questions."
+    }
+   ],
+   "place": [
+    {
+     "unit": "sv-3-sv-battre-texter",
+     "lessons": [
+      "3:joining-words",
+      "3:story-endings",
+      "3:paragraphs"
+     ],
+     "reason": "Joining words and an ending that fits are what a text of åk 3 is read for; the box about paragraphs is a whole text and does not fit a card of the check; the mind map is a tool on the way."
     }
    ]
   }

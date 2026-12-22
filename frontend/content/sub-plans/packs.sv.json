@@ -14165,17 +14165,17 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:synonyms",
-     "type": "G2-358",
-     "title": "Synonymer: ringa in ordet som betyder samma sak",
-     "instruction": "Läs det stora ordet på varje kort och ringa in det ord under som betyder samma sak.",
-     "core": "synonymer-g2358-2",
-     "hard": "synonymer-svar-g2358-11",
-     "easy": "synonymer-latt-g2358-8",
+     "point": "1:syllables-split",
+     "type": "G1-326",
+     "title": "Vilken stavelse saknas?",
+     "instruction": "Säg ordet till bilden. En stavelse fattas i ordet. Skriv den stavelse som saknas i rutan.",
+     "core": "dela-upp-ord-i-stavelser-leksaker-g1326-4",
+     "hard": "dela-upp-ord-i-stavelser-svar-djur-g1326-4",
+     "easy": "dela-upp-ord-i-stavelser-latt-musik-g1326-4",
      "script": {
-      "say": "”Läs det stora ordet på varje kort och ringa in ordet under som betyder samma sak.”",
-      "first": "Skriv ”glad” på tavlan och fråga efter ord som betyder samma sak: lycklig, nöjd. Förklara att de kallas synonymer. Läs det första kortet på bladet och alla orden under tillsammans.",
-      "stuck": "Barnet sätter in varje ord i en mening i stället för det stora ordet: ”Hon var …” Vilket ord betyder samma sak?"
+      "say": "”Säg vad bilden heter och klappa ordet. En stavelse fattas. Skriv stavelsen som saknas i rutan.”",
+      "first": "Gå igenom bilderna på bladet tillsammans och bestäm vad de heter. Klappa det första ordet tillsammans och titta på vilka stavelser som redan står där. Skriv den som fattas på tavlan.",
+      "stuck": "Klappa ordet tillsammans med barnet och säg stavelserna en i taget. Peka på de stavelser som står där: vilken sa vi som inte står där?"
      }
     },
     {
@@ -14244,16 +14244,17 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:compound-words",
-     "type": "G2-330",
-     "title": "Dela det sammansatta ordet i två ord",
-     "instruction": "Läs hela ordet bredvid bilden. Dra ett streck där det andra ordet börjar.",
-     "core": "sammansatta-ord-g2330-2",
-     "hard": "sammansatta-ord-svar-g2330-9",
+     "point": "2:synonyms",
+     "type": "G2-358",
+     "title": "Synonymer: ringa in ordet som betyder samma sak",
+     "instruction": "Läs det stora ordet på varje kort och ringa in det ord under som betyder samma sak.",
+     "core": "synonymer-g2358-2",
+     "hard": "synonymer-svar-g2358-11",
+     "easy": "synonymer-latt-g2358-8",
      "script": {
-      "say": "”Läs hela ordet bredvid bilden. Dra ett streck där det andra ordet börjar.”",
-      "first": "Skriv ”fotboll” på tavlan och läs det. Fråga: ”Vilka två ord är det?” Dra ett streck: fot | boll. Gör det första ordet på bladet tillsammans.",
-      "stuck": "Barnet täcker en del av ordet med fingret och läser det som syns: är det ett riktigt ord? Flytta fingret tills båda delarna är ord."
+      "say": "”Läs det stora ordet på varje kort och ringa in ordet under som betyder samma sak.”",
+      "first": "Skriv ”glad” på tavlan och fråga efter ord som betyder samma sak: lycklig, nöjd. Förklara att de kallas synonymer. Läs det första kortet på bladet och alla orden under tillsammans.",
+      "stuck": "Barnet sätter in varje ord i en mening i stället för det stora ordet: ”Hon var …” Vilket ord betyder samma sak?"
      }
     },
     {
@@ -14321,33 +14322,31 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:synonyms",
-     "type": "G2-358",
-     "title": "Synonymer: ringa in ordet som betyder samma sak",
-     "instruction": "Läs det stora ordet på varje kort och ringa in det ord under som betyder samma sak.",
-     "core": "synonymer-g2358-3",
-     "hard": "synonymer-svar-g2358-12",
-     "easy": "synonymer-latt-g2358-9",
+     "point": "2:compound-words",
+     "type": "G2-330",
+     "title": "Dela det sammansatta ordet i två ord",
+     "instruction": "Läs hela ordet bredvid bilden. Dra ett streck där det andra ordet börjar.",
+     "core": "sammansatta-ord-g2330-2",
+     "hard": "sammansatta-ord-svar-g2330-9",
      "script": {
-      "say": "”Läs det stora ordet på varje kort och ringa in ordet under som betyder samma sak.”",
-      "first": "Skriv ”glad” på tavlan och fråga efter ord som betyder samma sak: lycklig, nöjd. Förklara att de kallas synonymer. Läs det första kortet på bladet och alla orden under tillsammans.",
-      "stuck": "Barnet sätter in varje ord i en mening i stället för det stora ordet: ”Hon var …” Vilket ord betyder samma sak?"
+      "say": "”Läs hela ordet bredvid bilden. Dra ett streck där det andra ordet börjar.”",
+      "first": "Skriv ”fotboll” på tavlan och läs det. Fråga: ”Vilka två ord är det?” Dra ett streck: fot | boll. Gör det första ordet på bladet tillsammans.",
+      "stuck": "Barnet täcker en del av ordet med fingret och läser det som syns: är det ett riktigt ord? Flytta fingret tills båda delarna är ord."
      }
     },
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "2:two-meanings-in-sentences",
-     "type": "G2-724",
-     "title": "Ord med två betydelser",
-     "instruction": "Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.",
-     "core": "bildordforrad-g2724",
-     "hard": "bildordforrad-svar-g2724-11",
-     "easy": "bildordforrad-latt-g2724-6",
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706",
+     "title": "Ordpar: glas eller glass?",
+     "instruction": "Läs meningen med båda orden. Ringa in ordet som passar. Läs sedan meningen högt.",
+     "core": "stavningsregler-g2706-3",
+     "hard": "stavningsregler-svar-g2706-10",
      "script": {
-      "say": "”Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.”",
-      "first": "Säg ett ord med två betydelser och två meningar till: ”Jag har ont i benet” och ”Hunden gnager på ett ben.” Visa att meningen avgör betydelsen. Läs den första meningen på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-      "stuck": "Läs meningen med barnet och fråga: ”Vad handlar meningen om?” Sedan jämför barnet med de två bilderna."
+      "say": "”Läs meningen med båda orden. Ringa in ordet som passar. Läs sedan meningen högt.”",
+      "first": "Skriv glas och glass på tavlan och läs dem: lång vokal och kort vokal. Säg en mening med vart och ett. Läs den första meningen på bladet tillsammans med båda orden. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
+      "stuck": "Barnet läser meningen två gånger, en gång med varje ord: vilken mening låter rätt? Kort vokal skrivs med två konsonanter."
      }
     },
     {
@@ -14405,9 +14404,9 @@
      "type": "G1-326",
      "title": "Vilken stavelse saknas?",
      "instruction": "Säg ordet till bilden. En stavelse fattas i ordet. Skriv den stavelse som saknas i rutan.",
-     "core": "dela-upp-ord-i-stavelser-leksaker-g1326-4",
-     "hard": "dela-upp-ord-i-stavelser-svar-djur-g1326-4",
-     "easy": "dela-upp-ord-i-stavelser-latt-musik-g1326-4",
+     "core": "dela-upp-ord-i-stavelser-blommor-g1326-5",
+     "hard": "dela-upp-ord-i-stavelser-svar-former-g1326-5",
+     "easy": "dela-upp-ord-i-stavelser-latt-strand-g1326-5",
      "script": {
       "say": "”Säg vad bilden heter och klappa ordet. En stavelse fattas. Skriv stavelsen som saknas i rutan.”",
       "first": "Gå igenom bilderna på bladet tillsammans och bestäm vad de heter. Klappa det första ordet tillsammans och titta på vilka stavelser som redan står där. Skriv den som fattas på tavlan.",
@@ -14433,16 +14432,16 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "2:vowel-length-word-pairs",
-     "type": "G2-706",
-     "title": "Ordpar: glas eller glass?",
-     "instruction": "Läs meningen med båda orden. Ringa in ordet som passar. Läs sedan meningen högt.",
-     "core": "stavningsregler-g2706-3",
-     "hard": "stavningsregler-svar-g2706-10",
+     "point": "2:m-or-mm",
+     "type": "G2-708",
+     "title": "M eller mm? Hem och hemma",
+     "instruction": "Läs meningen. Skriv m eller mm i luckan.",
+     "core": "stavningsregler-g2708-3",
+     "hard": "stavningsregler-svar-g2708-9",
      "script": {
-      "say": "”Läs meningen med båda orden. Ringa in ordet som passar. Läs sedan meningen högt.”",
-      "first": "Skriv glas och glass på tavlan och läs dem: lång vokal och kort vokal. Säg en mening med vart och ett. Läs den första meningen på bladet tillsammans med båda orden. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-      "stuck": "Barnet läser meningen två gånger, en gång med varje ord: vilken mening låter rätt? Kort vokal skrivs med två konsonanter."
+      "say": "”Läs meningen. Skriv m eller mm i luckan.”",
+      "first": "Läs rutan överst på bladet högt: ett m i slutet av ordet, rum, hem; två m när en vokal kommer efter, rummet, hemma. Gör den första meningen tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
+      "stuck": "Barnet säger ordet högt. Kommer det en vokal efter m-ljudet, skriver det mm; slutar ordet på m, skriver det ett m. Läs rutan överst igen tillsammans."
      }
     },
     {
@@ -14509,19 +14508,18 @@
      }
     },
     {
-     "key": "writing",
+     "key": "phonics",
      "minutes": 10,
-     "point": "2:describe-a-picture",
-     "type": "G2-299",
-     "title": "Skriv till bilden: meningsstarter",
-     "instruction": "Titta på bilden och skriv vad du ser. Meningsstarterna hjälper dig igång och ordbanken har ord för allt på bilden.",
-     "core": "skriv-till-bilden-skogsdjur-g2299-3",
-     "hard": "skriv-till-bilden-svar-klader-sv-g2299-2",
-     "easy": "skriv-till-bilden-latt-hushall-sv-g2299-2",
+     "point": "2:spelling-rules",
+     "type": "G2-704",
+     "title": "Dubbelteckning: en eller två konsonanter?",
+     "instruction": "Säg vad bilden föreställer. Är vokalen före luckan kort, skriver du två likadana konsonanter. Är den lång, skriver du en. Ringa till sist in det ord i varje ordpar som tecknet visar: lång eller kort vokal.",
+     "core": "stavningsregler-g2704-4",
+     "easy": "stavningsregler-latt-g2704-9",
      "script": {
-      "say": "”Titta på bilden och skriv vad ni ser. Meningsstarterna hjälper er att komma igång, och ordbanken har ord för det som finns på bilden.”",
-      "first": "Läs meningsstarterna och orden i ordbanken högt tillsammans. Säg en mening om bilden tillsammans och skriv den på tavlan, med stor bokstav och punkt.",
-      "stuck": "Barnet väljer en meningsstart och säger meningen högt först. Sedan skriver det av ordet från ordbanken och sätter punkt."
+      "say": "”Säg vad bilden föreställer. Är vokalen före luckan kort, skriver ni två likadana konsonanter. Är den lång, skriver ni en. Ringa till sist in det ord i varje ordpar som tecknet visar.”",
+      "first": "Skriv på tavlan: kort vokal, två konsonanter (glass); lång vokal, en konsonant (glas). Säg orden tillsammans och lyssna på vokalen. Gör den första bilden på bladet tillsammans.",
+      "stuck": "Barnet säger ordet två gånger: en gång med utdragen vokal och en gång kort. Vilket låter rätt? Kort vokal, två konsonanter."
      }
     },
     {
@@ -14531,9 +14529,9 @@
      "type": "G2-724",
      "title": "Ord med två betydelser",
      "instruction": "Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.",
-     "core": "bildordforrad-g2724-2",
-     "hard": "bildordforrad-svar-g2724-12",
-     "easy": "bildordforrad-latt-g2724-7",
+     "core": "bildordforrad-g2724",
+     "hard": "bildordforrad-svar-g2724-11",
+     "easy": "bildordforrad-latt-g2724-6",
      "script": {
       "say": "”Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.”",
       "first": "Säg ett ord med två betydelser och två meningar till: ”Jag har ont i benet” och ”Hunden gnager på ett ben.” Visa att meningen avgör betydelsen. Läs den första meningen på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
@@ -14595,8 +14593,8 @@
      "type": "G2-708",
      "title": "M eller mm? Hem och hemma",
      "instruction": "Läs meningen. Skriv m eller mm i luckan.",
-     "core": "stavningsregler-g2708-3",
-     "hard": "stavningsregler-svar-g2708-9",
+     "core": "stavningsregler-g2708-4",
+     "hard": "stavningsregler-svar-g2708-10",
      "script": {
       "say": "”Läs meningen. Skriv m eller mm i luckan.”",
       "first": "Läs rutan överst på bladet högt: ett m i slutet av ordet, rum, hem; två m när en vokal kommer efter, rummet, hemma. Gör den första meningen tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
@@ -14642,8 +14640,9 @@
      "type": "G2-358",
      "title": "Synonymer: ringa in ordet som betyder samma sak",
      "instruction": "Läs det stora ordet på varje kort och ringa in det ord under som betyder samma sak.",
-     "core": "synonymer-g2358-4",
-     "hard": "synonymer-svar-g2358-13",
+     "core": "synonymer-g2358-3",
+     "hard": "synonymer-svar-g2358-12",
+     "easy": "synonymer-latt-g2358-9",
      "script": {
       "say": "”Läs det stora ordet på varje kort och ringa in ordet under som betyder samma sak.”",
       "first": "Skriv ”glad” på tavlan och fråga efter ord som betyder samma sak: lycklig, nöjd. Förklara att de kallas synonymer. Läs det första kortet på bladet och alla orden under tillsammans.",
@@ -14673,8 +14672,8 @@
      "type": "G2-704",
      "title": "Dubbelteckning: en eller två konsonanter?",
      "instruction": "Säg vad bilden föreställer. Är vokalen före luckan kort, skriver du två likadana konsonanter. Är den lång, skriver du en. Ringa till sist in det ord i varje ordpar som tecknet visar: lång eller kort vokal.",
-     "core": "stavningsregler-g2704-4",
-     "easy": "stavningsregler-latt-g2704-9",
+     "core": "stavningsregler-g2704-5",
+     "easy": "stavningsregler-latt-g2704-10",
      "script": {
       "say": "”Säg vad bilden föreställer. Är vokalen före luckan kort, skriver ni två likadana konsonanter. Är den lång, skriver ni en. Ringa till sist in det ord i varje ordpar som tecknet visar.”",
       "first": "Skriv på tavlan: kort vokal, två konsonanter (glass); lång vokal, en konsonant (glas). Säg orden tillsammans och lyssna på vokalen. Gör den första bilden på bladet tillsammans.",
@@ -14688,9 +14687,9 @@
      "type": "G2-724",
      "title": "Ord med två betydelser",
      "instruction": "Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.",
-     "core": "bildordforrad-g2724-3",
-     "hard": "bildordforrad-svar-g2724-13",
-     "easy": "bildordforrad-latt-g2724-8",
+     "core": "bildordforrad-g2724-2",
+     "hard": "bildordforrad-svar-g2724-12",
+     "easy": "bildordforrad-latt-g2724-7",
      "script": {
       "say": "”Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.”",
       "first": "Säg ett ord med två betydelser och två meningar till: ”Jag har ont i benet” och ”Hunden gnager på ett ben.” Visa att meningen avgör betydelsen. Läs den första meningen på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
@@ -14720,9 +14719,7 @@
      "type": "G1-326",
      "title": "Vilken stavelse saknas?",
      "instruction": "Säg ordet till bilden. En stavelse fattas i ordet. Skriv den stavelse som saknas i rutan.",
-     "core": "dela-upp-ord-i-stavelser-blommor-g1326-5",
-     "hard": "dela-upp-ord-i-stavelser-svar-former-g1326-5",
-     "easy": "dela-upp-ord-i-stavelser-latt-strand-g1326-5",
+     "core": "dela-upp-ord-i-stavelser-saker-som-flyger-g1326-6",
      "script": {
       "say": "”Säg vad bilden heter och klappa ordet. En stavelse fattas. Skriv stavelsen som saknas i rutan.”",
       "first": "Gå igenom bilderna på bladet tillsammans och bestäm vad de heter. Klappa det första ordet tillsammans och titta på vilka stavelser som redan står där. Skriv den som fattas på tavlan.",
@@ -14736,9 +14733,9 @@
      "type": "G2-299",
      "title": "Skriv till bilden: meningsstarter",
      "instruction": "Titta på bilden och skriv vad du ser. Meningsstarterna hjälper dig igång och ordbanken har ord för allt på bilden.",
-     "core": "skriv-till-bilden-havsliv-g2299-5",
-     "hard": "skriv-till-bilden-svar-former-g2299-3",
-     "easy": "skriv-till-bilden-latt-kroppsdelar-g2299-3",
+     "core": "skriv-till-bilden-skogsdjur-g2299-3",
+     "hard": "skriv-till-bilden-svar-klader-sv-g2299-2",
+     "easy": "skriv-till-bilden-latt-hushall-sv-g2299-2",
      "script": {
       "say": "”Titta på bilden och skriv vad ni ser. Meningsstarterna hjälper er att komma igång, och ordbanken har ord för det som finns på bilden.”",
       "first": "Läs meningsstarterna och orden i ordbanken högt tillsammans. Säg en mening om bilden tillsammans och skriv den på tavlan, med stor bokstav och punkt.",
@@ -14844,9 +14841,9 @@
      "type": "G2-724",
      "title": "Ord med två betydelser",
      "instruction": "Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.",
-     "core": "bildordforrad-g2724-4",
-     "hard": "bildordforrad-svar-g2724-14",
-     "easy": "bildordforrad-latt-g2724-9",
+     "core": "bildordforrad-g2724-3",
+     "hard": "bildordforrad-svar-g2724-13",
+     "easy": "bildordforrad-latt-g2724-8",
      "script": {
       "say": "”Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.”",
       "first": "Säg ett ord med två betydelser och två meningar till: ”Jag har ont i benet” och ”Hunden gnager på ett ben.” Visa att meningen avgör betydelsen. Läs den första meningen på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
@@ -14908,8 +14905,8 @@
      "type": "G2-708",
      "title": "M eller mm? Hem och hemma",
      "instruction": "Läs meningen. Skriv m eller mm i luckan.",
-     "core": "stavningsregler-g2708-4",
-     "hard": "stavningsregler-svar-g2708-10",
+     "core": "stavningsregler-g2708-5",
+     "hard": "stavningsregler-svar-g2708-11",
      "script": {
       "say": "”Läs meningen. Skriv m eller mm i luckan.”",
       "first": "Läs rutan överst på bladet högt: ett m i slutet av ordet, rum, hem; två m när en vokal kommer efter, rummet, hemma. Gör den första meningen tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
@@ -14955,8 +14952,8 @@
      "type": "G2-358",
      "title": "Synonymer: ringa in ordet som betyder samma sak",
      "instruction": "Läs det stora ordet på varje kort och ringa in det ord under som betyder samma sak.",
-     "core": "synonymer-g2358-5",
-     "hard": "synonymer-svar-g2358-14",
+     "core": "synonymer-g2358-4",
+     "hard": "synonymer-svar-g2358-13",
      "script": {
       "say": "”Läs det stora ordet på varje kort och ringa in ordet under som betyder samma sak.”",
       "first": "Skriv ”glad” på tavlan och fråga efter ord som betyder samma sak: lycklig, nöjd. Förklara att de kallas synonymer. Läs det första kortet på bladet och alla orden under tillsammans.",
@@ -15029,15 +15026,16 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:syllables-split",
-     "type": "G1-326",
-     "title": "Vilken stavelse saknas?",
-     "instruction": "Säg ordet till bilden. En stavelse fattas i ordet. Skriv den stavelse som saknas i rutan.",
-     "core": "dela-upp-ord-i-stavelser-saker-som-flyger-g1326-6",
+     "point": "2:compound-words",
+     "type": "G2-330",
+     "title": "Dela det sammansatta ordet i två ord",
+     "instruction": "Läs hela ordet bredvid bilden. Dra ett streck där det andra ordet börjar.",
+     "core": "sammansatta-ord-g2330-5",
+     "hard": "sammansatta-ord-svar-g2330-12",
      "script": {
-      "say": "”Säg vad bilden heter och klappa ordet. En stavelse fattas. Skriv stavelsen som saknas i rutan.”",
-      "first": "Gå igenom bilderna på bladet tillsammans och bestäm vad de heter. Klappa det första ordet tillsammans och titta på vilka stavelser som redan står där. Skriv den som fattas på tavlan.",
-      "stuck": "Klappa ordet tillsammans med barnet och säg stavelserna en i taget. Peka på de stavelser som står där: vilken sa vi som inte står där?"
+      "say": "”Läs hela ordet bredvid bilden. Dra ett streck där det andra ordet börjar.”",
+      "first": "Skriv ”fotboll” på tavlan och läs det. Fråga: ”Vilka två ord är det?” Dra ett streck: fot | boll. Gör det första ordet på bladet tillsammans.",
+      "stuck": "Barnet täcker en del av ordet med fingret och läser det som syns: är det ett riktigt ord? Flytta fingret tills båda delarna är ord."
      }
     },
     {
@@ -15059,16 +15057,16 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "2:spelling-rules",
-     "type": "G2-704",
-     "title": "Dubbelteckning: en eller två konsonanter?",
-     "instruction": "Säg vad bilden föreställer. Är vokalen före luckan kort, skriver du två likadana konsonanter. Är den lång, skriver du en. Ringa till sist in det ord i varje ordpar som tecknet visar: lång eller kort vokal.",
-     "core": "stavningsregler-g2704-5",
-     "easy": "stavningsregler-latt-g2704-10",
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706",
+     "title": "Ordpar: glas eller glass?",
+     "instruction": "Läs meningen med båda orden. Ringa in ordet som passar. Läs sedan meningen högt.",
+     "core": "stavningsregler-g2706-5",
+     "hard": "stavningsregler-svar-g2706-12",
      "script": {
-      "say": "”Säg vad bilden föreställer. Är vokalen före luckan kort, skriver ni två likadana konsonanter. Är den lång, skriver ni en. Ringa till sist in det ord i varje ordpar som tecknet visar.”",
-      "first": "Skriv på tavlan: kort vokal, två konsonanter (glass); lång vokal, en konsonant (glas). Säg orden tillsammans och lyssna på vokalen. Gör den första bilden på bladet tillsammans.",
-      "stuck": "Barnet säger ordet två gånger: en gång med utdragen vokal och en gång kort. Vilket låter rätt? Kort vokal, två konsonanter."
+      "say": "”Läs meningen med båda orden. Ringa in ordet som passar. Läs sedan meningen högt.”",
+      "first": "Skriv glas och glass på tavlan och läs dem: lång vokal och kort vokal. Säg en mening med vart och ett. Läs den första meningen på bladet tillsammans med båda orden. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
+      "stuck": "Barnet läser meningen två gånger, en gång med varje ord: vilken mening låter rätt? Kort vokal skrivs med två konsonanter."
      }
     },
     {
@@ -15106,48 +15104,49 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:compound-words",
-     "type": "G2-330",
-     "title": "Dela det sammansatta ordet i två ord",
-     "instruction": "Läs hela ordet bredvid bilden. Dra ett streck där det andra ordet börjar.",
-     "core": "sammansatta-ord-g2330-5",
-     "hard": "sammansatta-ord-svar-g2330-12",
+     "point": "1:long-or-short-vowel",
+     "type": "G1-729",
+     "title": "Lång eller kort vokal?",
+     "instruction": "Säg vad bilden heter. Hör du en lång eller en kort vokal? Färglägg den långa pilen om vokalen är lång och den korta pilen om den är kort.",
+     "core": "fonologisk-medvetenhet-g1729-5",
+     "hard": "fonologisk-medvetenhet-svar-g1729-15",
+     "easy": "fonologisk-medvetenhet-latt-g1729-10",
      "script": {
-      "say": "”Läs hela ordet bredvid bilden. Dra ett streck där det andra ordet börjar.”",
-      "first": "Skriv ”fotboll” på tavlan och läs det. Fråga: ”Vilka två ord är det?” Dra ett streck: fot | boll. Gör det första ordet på bladet tillsammans.",
-      "stuck": "Barnet täcker en del av ordet med fingret och läser det som syns: är det ett riktigt ord? Flytta fingret tills båda delarna är ord."
-     }
-    },
-    {
-     "key": "phonics",
-     "minutes": 15,
-     "point": "2:articles-definite-indefinite",
-     "type": "G2-717",
-     "title": "Obestämd och bestämd form: en katt och katten",
-     "instruction": "Läs ordet under bilden. Skriv ordet i bestämd form på raden: en hund, hunden, ett barn, barnet. Fyll till sist i meningarna.",
-     "core": "ordklasser-g2717",
-     "hard": "ordklasser-svar-g2717-8",
-     "easy": "ordklasser-latt-g2717-6",
-     "script": {
-      "say": "”Läs ordet under bilden. Skriv ordet i bestämd form på raden: en hund blir hunden, ett barn blir barnet. Fyll till sist i meningarna.”",
-      "first": "Skriv på tavlan: en hund – hunden, ett barn – barnet. Visa regeln: en-ord får -en eller -n, ett-ord får -et eller -t. Gör det första ordet på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-      "stuck": "Barnet säger en eller ett före ordet. Sedan prövar det: en-ord får -en, ett-ord får -et. Slutar ordet på en vokal räcker -n eller -t."
+      "say": "”Säg vad bilden heter. Lyssna på vokalen: är den lång eller kort? Färglägg den långa pilen om vokalen är lång och den korta pilen om den är kort.”",
+      "first": "Sidan Till läraren säger vad bilderna heter. Visa skillnaden på tavlan med ett ordpar: vit och vitt. Dra ut den långa vokalen, viiit, och klipp av den korta, vitt. Gör sedan den första bilden tillsammans.",
+      "stuck": "Säg ordet tillsammans med barnet två gånger: en gång med utdragen vokal och en gång kort. Fråga: ”Vilket låter som ordet?”"
      }
     },
     {
      "key": "reading",
-     "minutes": 10,
-     "point": "2:read-and-answer",
-     "type": "G2-254",
-     "title": "Läs och svara",
-     "instruction": "Läs berättelsen noga. Ringa in det bästa svaret på varje fråga.",
-     "core": "lasforstaelse-g2254-4",
-     "hard": "lasforstaelse-svar-g2254-15",
-     "easy": "lasforstaelse-latt-g2254-10",
+     "minutes": 15,
+     "point": "2:rhyme-repeat-and-beat",
+     "type": "G2-768",
+     "title": "Dikten låter: rim, rytm och upprepning",
+     "instruction": "Läs dikten högt och klappa takten. Skriv rimorden och hitta på egna rim.",
+     "core": "lasforstaelse-g2768",
+     "hard": "lasforstaelse-svar-g2768-11",
+     "easy": "lasforstaelse-latt-g2768-6",
      "script": {
-      "say": "”Läs berättelsen noga. Ringa in det bästa svaret på varje fråga.”",
-      "first": "Läs rubriken och berättelsen högt en gång, lugnt, medan barnen följer med på bladet. Läs sedan den första frågan och alla svaren tillsammans. Fråga: ”Var i texten står det?” och låt ett barn peka innan ni ringar in.",
-      "stuck": "Läs frågan med barnet och leta tillsammans upp meningen i texten som svarar på den. Barnet läser meningen högt och jämför med svaren."
+      "say": "”Läs dikten en gång tyst och en gång högt med din kompis, och klappa takten. Skriv sedan rimorden och hitta på egna rim.”",
+      "first": "Läs dikten högt, en rad i taget, och låt klassen läsa efter. Fråga: ”Vilka ord låter lika på slutet?” Gör den första uppgiften på bladet tillsammans.",
+      "stuck": "Läs två rader högt för barnet och dra ut på det sista ordet i varje rad. Låter de lika? Då rimmar de."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-299",
+     "title": "Skriv till bilden: meningsstarter",
+     "instruction": "Titta på bilden och skriv vad du ser. Meningsstarterna hjälper dig igång och ordbanken har ord för allt på bilden.",
+     "core": "skriv-till-bilden-havsliv-g2299-5",
+     "hard": "skriv-till-bilden-svar-former-g2299-3",
+     "easy": "skriv-till-bilden-latt-kroppsdelar-g2299-3",
+     "script": {
+      "say": "”Titta på bilden och skriv vad ni ser. Meningsstarterna hjälper er att komma igång, och ordbanken har ord för det som finns på bilden.”",
+      "first": "Läs meningsstarterna och orden i ordbanken högt tillsammans. Säg en mening om bilden tillsammans och skriv den på tavlan, med stor bokstav och punkt.",
+      "stuck": "Barnet väljer en meningsstart och säger meningen högt först. Sedan skriver det av ordet från ordbanken och sätter punkt."
      }
     },
     {
@@ -15185,17 +15184,16 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:long-or-short-vowel",
-     "type": "G1-729",
-     "title": "Lång eller kort vokal?",
-     "instruction": "Säg vad bilden heter. Hör du en lång eller en kort vokal? Färglägg den långa pilen om vokalen är lång och den korta pilen om den är kort.",
-     "core": "fonologisk-medvetenhet-g1729-5",
-     "hard": "fonologisk-medvetenhet-svar-g1729-15",
-     "easy": "fonologisk-medvetenhet-latt-g1729-10",
+     "point": "2:synonyms",
+     "type": "G2-358",
+     "title": "Synonymer: ringa in ordet som betyder samma sak",
+     "instruction": "Läs det stora ordet på varje kort och ringa in det ord under som betyder samma sak.",
+     "core": "synonymer-g2358-5",
+     "hard": "synonymer-svar-g2358-14",
      "script": {
-      "say": "”Säg vad bilden heter. Lyssna på vokalen: är den lång eller kort? Färglägg den långa pilen om vokalen är lång och den korta pilen om den är kort.”",
-      "first": "Sidan Till läraren säger vad bilderna heter. Visa skillnaden på tavlan med ett ordpar: vit och vitt. Dra ut den långa vokalen, viiit, och klipp av den korta, vitt. Gör sedan den första bilden tillsammans.",
-      "stuck": "Säg ordet tillsammans med barnet två gånger: en gång med utdragen vokal och en gång kort. Fråga: ”Vilket låter som ordet?”"
+      "say": "”Läs det stora ordet på varje kort och ringa in ordet under som betyder samma sak.”",
+      "first": "Skriv ”glad” på tavlan och fråga efter ord som betyder samma sak: lycklig, nöjd. Förklara att de kallas synonymer. Läs det första kortet på bladet och alla orden under tillsammans.",
+      "stuck": "Barnet sätter in varje ord i en mening i stället för det stora ordet: ”Hon var …” Vilket ord betyder samma sak?"
      }
     },
     {
@@ -15215,35 +15213,34 @@
      }
     },
     {
-     "key": "writing",
+     "key": "reading",
      "minutes": 10,
-     "point": "2:describe-a-picture",
-     "type": "G2-299",
-     "title": "Skriv till bilden: meningsstarter",
-     "instruction": "Titta på bilden och skriv vad du ser. Meningsstarterna hjälper dig igång och ordbanken har ord för allt på bilden.",
-     "core": "skriv-till-bilden-klader-sv-g2299-6",
-     "hard": "skriv-till-bilden-svar-faglar-s-v-2-g2299-4",
-     "easy": "skriv-till-bilden-latt-sport-sv-2-g2299-4",
+     "point": "1:read-and-follow",
+     "type": "G1-339",
+     "title": "Läs och gör: instruktioner i två steg",
+     "instruction": "Varje mening säger två saker som du ska göra. Läs den till slutet innan du börjar och gör sedan båda stegen i bildraden.",
+     "core": "las-och-gor-skogsdjur-g1339-3",
+     "easy": "las-och-gor-latt-djurparksdjur-g1339-3",
      "script": {
-      "say": "”Titta på bilden och skriv vad ni ser. Meningsstarterna hjälper er att komma igång, och ordbanken har ord för det som finns på bilden.”",
-      "first": "Läs meningsstarterna och orden i ordbanken högt tillsammans. Säg en mening om bilden tillsammans och skriv den på tavlan, med stor bokstav och punkt.",
-      "stuck": "Barnet väljer en meningsstart och säger meningen högt först. Sedan skriver det av ordet från ordbanken och sätter punkt."
+      "say": "”Varje mening säger två saker som ni ska göra. Läs hela meningen innan ni börjar, och gör sedan båda sakerna i bildraden.”",
+      "first": "Visa på tavlan vad orden betyder: ringa in, sätta ett kryss, stryka under, stryka över. Läs den första meningen högt tillsammans och gör båda stegen.",
+      "stuck": "Läs meningen tillsammans med barnet och fråga: ”Vad är det första du ska göra? Vad är det andra?” Barnet gör ett steg i taget."
      }
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:read-and-follow",
-     "type": "G1-342",
-     "title": "Läs och rita",
-     "instruction": "Läs varje mening noga. Rita sedan i rutan precis det som det står.",
-     "core": "las-och-gor-fordon-g1342",
-     "hard": "las-och-gor-svar-djurparksdjur-g1342",
-     "easy": "las-och-gor-latt-djur-g1342",
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Vems drake är det?",
+     "instruction": "Följ varje snöre från ett djur till dess drake eller ballong. Skriv djurets nummer i rutan ovanför.",
+     "core": "labyrintpyssel-g1423",
+     "hard": "labyrintpyssel-svar-g1423-8",
+     "easy": "labyrintpyssel-latt-g1423-2",
      "script": {
-      "say": "”Läs varje mening noga. Rita sedan i rutan precis det som står.”",
-      "first": "Läs den första meningen högt tillsammans. Fråga: ”Vad ska ni rita? Hur många? Var?” Rita en enkel version på tavlan; det behöver inte vara fint, bara rätt.",
-      "stuck": "Läs meningen tillsammans med barnet och ringa in talet. Barnet ritar enkelt och räknar det som är ritat."
+      "say": "”Följ varje snöre från ett djur till dess drake eller ballong. Skriv djurets nummer i rutan ovanför.”",
+      "first": "Visa på bladet var snörena börjar. Följ det första snöret med fingret tillsammans, hela vägen, och skriv numret i rutan.",
+      "stuck": "Barnet följer snöret med fingret och släpper det inte där snörena korsar varandra. Det kan sätta små prickar längs snöret medan det följer det."
      }
     }
    ]
@@ -15265,15 +15262,15 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:synonyms",
-     "type": "G2-358",
-     "title": "Synonymer: ringa in ordet som betyder samma sak",
-     "instruction": "Läs det stora ordet på varje kort och ringa in det ord under som betyder samma sak.",
-     "core": "synonymer-g2358-6",
+     "point": "2:compound-words",
+     "type": "G2-330",
+     "title": "Dela det sammansatta ordet i två ord",
+     "instruction": "Läs hela ordet bredvid bilden. Dra ett streck där det andra ordet börjar.",
+     "core": "sammansatta-ord-g2330-6",
      "script": {
-      "say": "”Läs det stora ordet på varje kort och ringa in ordet under som betyder samma sak.”",
-      "first": "Skriv ”glad” på tavlan och fråga efter ord som betyder samma sak: lycklig, nöjd. Förklara att de kallas synonymer. Läs det första kortet på bladet och alla orden under tillsammans.",
-      "stuck": "Barnet sätter in varje ord i en mening i stället för det stora ordet: ”Hon var …” Vilket ord betyder samma sak?"
+      "say": "”Läs hela ordet bredvid bilden. Dra ett streck där det andra ordet börjar.”",
+      "first": "Skriv ”fotboll” på tavlan och läs det. Fråga: ”Vilka två ord är det?” Dra ett streck: fot | boll. Gör det första ordet på bladet tillsammans.",
+      "stuck": "Barnet täcker en del av ordet med fingret och läser det som syns: är det ett riktigt ord? Flytta fingret tills båda delarna är ord."
      }
     },
     {
@@ -15283,9 +15280,9 @@
      "type": "G2-717",
      "title": "Obestämd och bestämd form: en katt och katten",
      "instruction": "Läs ordet under bilden. Skriv ordet i bestämd form på raden: en hund, hunden, ett barn, barnet. Fyll till sist i meningarna.",
-     "core": "ordklasser-g2717-2",
-     "hard": "ordklasser-svar-g2717-9",
-     "easy": "ordklasser-latt-g2717-7",
+     "core": "ordklasser-g2717",
+     "hard": "ordklasser-svar-g2717-8",
+     "easy": "ordklasser-latt-g2717-6",
      "script": {
       "say": "”Läs ordet under bilden. Skriv ordet i bestämd form på raden: en hund blir hunden, ett barn blir barnet. Fyll till sist i meningarna.”",
       "first": "Skriv på tavlan: en hund – hunden, ett barn – barnet. Visa regeln: en-ord får -en eller -n, ett-ord får -et eller -t. Gör det första ordet på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
@@ -15343,31 +15340,31 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:compound-words",
-     "type": "G2-330",
-     "title": "Dela det sammansatta ordet i två ord",
-     "instruction": "Läs hela ordet bredvid bilden. Dra ett streck där det andra ordet börjar.",
-     "core": "sammansatta-ord-g2330-6",
+     "point": "2:synonyms",
+     "type": "G2-358",
+     "title": "Synonymer: ringa in ordet som betyder samma sak",
+     "instruction": "Läs det stora ordet på varje kort och ringa in det ord under som betyder samma sak.",
+     "core": "synonymer-g2358-6",
      "script": {
-      "say": "”Läs hela ordet bredvid bilden. Dra ett streck där det andra ordet börjar.”",
-      "first": "Skriv ”fotboll” på tavlan och läs det. Fråga: ”Vilka två ord är det?” Dra ett streck: fot | boll. Gör det första ordet på bladet tillsammans.",
-      "stuck": "Barnet täcker en del av ordet med fingret och läser det som syns: är det ett riktigt ord? Flytta fingret tills båda delarna är ord."
+      "say": "”Läs det stora ordet på varje kort och ringa in ordet under som betyder samma sak.”",
+      "first": "Skriv ”glad” på tavlan och fråga efter ord som betyder samma sak: lycklig, nöjd. Förklara att de kallas synonymer. Läs det första kortet på bladet och alla orden under tillsammans.",
+      "stuck": "Barnet sätter in varje ord i en mening i stället för det stora ordet: ”Hon var …” Vilket ord betyder samma sak?"
      }
     },
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "2:hard-and-soft-vowels",
-     "type": "G2-719",
-     "title": "Hårda och mjuka vokaler",
-     "instruction": "Skriv in de hårda och de mjuka vokalerna i ringarna. Läs ordet och ringa in vokalen efter k eller g. Kryssa i om k eller g låter hårt eller mjukt.",
-     "core": "stavningsregler-g2719",
-     "hard": "stavningsregler-svar-g2719-9",
-     "easy": "stavningsregler-latt-g2719-6",
+     "point": "2:plural-nouns",
+     "type": "G2-349",
+     "title": "Fyll i rätt ord: fler än en",
+     "instruction": "Titta på bilderna. Det är fler än en. Skriv ordet för fler än en i rutan.",
+     "core": "fyll-i-ratt-ord-g2349-2",
+     "hard": "fyll-i-ratt-ord-svar-g2349-10",
+     "easy": "fyll-i-ratt-ord-latt-g2349-5",
      "script": {
-      "say": "”Skriv de hårda och de mjuka vokalerna i ringarna. Läs ordet och ringa in vokalen efter k eller g. Kryssa i om k eller g låter hårt eller mjukt.”",
-      "first": "Skriv på tavlan: hårda vokaler a, o, u, å; mjuka vokaler e, i, y, ä, ö. Visa: före en hård vokal låter k som k, före en mjuk vokal låter k som tj. Gör det första ordet på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-      "stuck": "Barnet letar upp vokalen efter k eller g och tittar på listan på tavlan: hård eller mjuk? Säg sedan ordet högt tillsammans."
+      "say": "”Titta på bilderna. Det är fler än en. Skriv ordet för fler än en i rutan, så att meningen blir rätt.”",
+      "first": "Skriv på tavlan: en stol – två stolar, en penna – två pennor, ett bord – två bord. Visa att ordet får olika ändelser: -ar, -or, -er, -n eller ingen alls. Läs den första meningen på bladet tillsammans och skriv ordet.",
+      "stuck": "Barnet säger ”en …” och sedan ”två …” högt och lyssnar på hur ordet låter när det är flera. Sedan läser det hela meningen med ordet."
      }
     },
     {
@@ -15391,9 +15388,9 @@
      "type": "G1-342",
      "title": "Läs och rita",
      "instruction": "Läs varje mening noga. Rita sedan i rutan precis det som det står.",
-     "core": "las-och-gor-djurparksdjur-g1342-2",
-     "hard": "las-och-gor-svar-faglar-2-g1342-2",
-     "easy": "las-och-gor-latt-i-snabbkopet-g1342-2",
+     "core": "las-och-gor-fordon-g1342",
+     "hard": "las-och-gor-svar-djurparksdjur-g1342",
+     "easy": "las-och-gor-latt-djur-g1342",
      "script": {
       "say": "”Läs varje mening noga. Rita sedan i rutan precis det som står.”",
       "first": "Läs den första meningen högt tillsammans. Fråga: ”Vad ska ni rita? Hur många? Var?” Rita en enkel version på tavlan; det behöver inte vara fint, bara rätt.",
@@ -15435,17 +15432,17 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "2:sj-sound",
-     "type": "G2-720",
-     "title": "Sj-ljudet: sj, sk, skj och stj",
-     "instruction": "Säg vad bilden föreställer. Skriv sj, sk, skj eller stj i luckan. Skriv sedan hela ordet i rätt ruta.",
-     "core": "bokstavskombinationer-g2720",
-     "hard": "bokstavskombinationer-svar-g2720-4",
-     "easy": "bokstavskombinationer-latt-g2720-3",
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-717",
+     "title": "Obestämd och bestämd form: en katt och katten",
+     "instruction": "Läs ordet under bilden. Skriv ordet i bestämd form på raden: en hund, hunden, ett barn, barnet. Fyll till sist i meningarna.",
+     "core": "ordklasser-g2717-2",
+     "hard": "ordklasser-svar-g2717-9",
+     "easy": "ordklasser-latt-g2717-7",
      "script": {
-      "say": "”Säg vad bilden föreställer. Skriv sj, sk, skj eller stj i luckan. Skriv sedan hela ordet i rätt ruta.”",
-      "first": "Skriv på tavlan: sj-ljudet kan stavas sj, sk, skj eller stj. Säg några ord tillsammans och lyssna efter sj-ljudet. Gå igenom bilderna på bladet och bestäm vad de heter. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-      "stuck": "Barnet säger ordet högt och prövar att skriva det. Ser det bekant ut? Det kan leta i en bok i klassrummet efter ordet."
+      "say": "”Läs ordet under bilden. Skriv ordet i bestämd form på raden: en hund blir hunden, ett barn blir barnet. Fyll till sist i meningarna.”",
+      "first": "Skriv på tavlan: en hund – hunden, ett barn – barnet. Visa regeln: en-ord får -en eller -n, ett-ord får -et eller -t. Gör det första ordet på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
+      "stuck": "Barnet säger en eller ett före ordet. Sedan prövar det: en-ord får -en, ett-ord får -et. Slutar ordet på en vokal räcker -n eller -t."
      }
     },
     {
@@ -15469,11 +15466,11 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-423",
-     "title": "Vems drake är det?",
+     "title": "Vems drake eller ballong?",
      "instruction": "Följ varje snöre från ett djur till dess drake eller ballong. Skriv djurets nummer i rutan ovanför.",
-     "core": "labyrintpyssel-g1423",
-     "hard": "labyrintpyssel-svar-g1423-8",
-     "easy": "labyrintpyssel-latt-g1423-2",
+     "core": "labyrintpyssel-g1423-5",
+     "hard": "labyrintpyssel-svar-g1423-9",
+     "easy": "labyrintpyssel-latt-g1423-3",
      "script": {
       "say": "”Följ varje snöre från ett djur till dess drake eller ballong. Skriv djurets nummer i rutan ovanför.”",
       "first": "Visa på bladet var snörena börjar. Följ det första snöret med fingret tillsammans, hela vägen, och skriv numret i rutan.",
@@ -15519,9 +15516,9 @@
      "type": "G2-719",
      "title": "Hårda och mjuka vokaler",
      "instruction": "Skriv in de hårda och de mjuka vokalerna i ringarna. Läs ordet och ringa in vokalen efter k eller g. Kryssa i om k eller g låter hårt eller mjukt.",
-     "core": "stavningsregler-g2719-2",
-     "hard": "stavningsregler-svar-g2719-10",
-     "easy": "stavningsregler-latt-g2719-7",
+     "core": "stavningsregler-g2719",
+     "hard": "stavningsregler-svar-g2719-9",
+     "easy": "stavningsregler-latt-g2719-6",
      "script": {
       "say": "”Skriv de hårda och de mjuka vokalerna i ringarna. Läs ordet och ringa in vokalen efter k eller g. Kryssa i om k eller g låter hårt eller mjukt.”",
       "first": "Skriv på tavlan: hårda vokaler a, o, u, å; mjuka vokaler e, i, y, ä, ö. Visa: före en hård vokal låter k som k, före en mjuk vokal låter k som tj. Gör det första ordet på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
@@ -15535,9 +15532,9 @@
      "type": "G2-254",
      "title": "Läs och svara",
      "instruction": "Läs berättelsen noga. Ringa in det bästa svaret på varje fråga.",
-     "core": "lasforstaelse-g2254-5",
-     "hard": "lasforstaelse-svar-g2254-16",
-     "easy": "lasforstaelse-latt-g2254-11",
+     "core": "lasforstaelse-g2254-4",
+     "hard": "lasforstaelse-svar-g2254-15",
+     "easy": "lasforstaelse-latt-g2254-10",
      "script": {
       "say": "”Läs berättelsen noga. Ringa in det bästa svaret på varje fråga.”",
       "first": "Läs rubriken och berättelsen högt en gång, lugnt, medan barnen följer med på bladet. Läs sedan den första frågan och alla svaren tillsammans. Fråga: ”Var i texten står det?” och låt ett barn peka innan ni ringar in.",
@@ -15551,9 +15548,9 @@
      "type": "G1-342",
      "title": "Läs och rita",
      "instruction": "Läs varje mening noga. Rita sedan i rutan precis det som det står.",
-     "core": "las-och-gor-frukter-g1342-3",
-     "hard": "las-och-gor-svar-i-snabbkopet-g1342-3",
-     "easy": "las-och-gor-latt-skogsdjur-g1342-3",
+     "core": "las-och-gor-djurparksdjur-g1342-2",
+     "hard": "las-och-gor-svar-faglar-2-g1342-2",
+     "easy": "las-och-gor-latt-i-snabbkopet-g1342-2",
      "script": {
       "say": "”Läs varje mening noga. Rita sedan i rutan precis det som står.”",
       "first": "Läs den första meningen högt tillsammans. Fråga: ”Vad ska ni rita? Hur många? Var?” Rita en enkel version på tavlan; det behöver inte vara fint, bara rätt.",
@@ -15631,9 +15628,9 @@
      "type": "G1-423",
      "title": "Vems drake eller ballong?",
      "instruction": "Följ varje snöre från ett djur till dess drake eller ballong. Skriv djurets nummer i rutan ovanför.",
-     "core": "labyrintpyssel-g1423-5",
-     "hard": "labyrintpyssel-svar-g1423-9",
-     "easy": "labyrintpyssel-latt-g1423-3",
+     "core": "labyrintpyssel-g1423-6",
+     "hard": "labyrintpyssel-svar-g1423-10",
+     "easy": "labyrintpyssel-latt-g1423-4",
      "script": {
       "say": "”Följ varje snöre från ett djur till dess drake eller ballong. Skriv djurets nummer i rutan ovanför.”",
       "first": "Visa på bladet var snörena börjar. Följ det första snöret med fingret tillsammans, hela vägen, och skriv numret i rutan.",
@@ -15771,8 +15768,8 @@
      "type": "G1-339",
      "title": "Läs och gör: instruktioner i två steg",
      "instruction": "Varje mening säger två saker som du ska göra. Läs den till slutet innan du börjar och gör sedan båda stegen i bildraden.",
-     "core": "las-och-gor-skogsdjur-g1339-3",
-     "easy": "las-och-gor-latt-djurparksdjur-g1339-3",
+     "core": "las-och-gor-djurparksdjur-g1339-4",
+     "easy": "las-och-gor-latt-i-snabbkopet-g1339-4",
      "script": {
       "say": "”Varje mening säger två saker som ni ska göra. Läs hela meningen innan ni börjar, och gör sedan båda sakerna i bildraden.”",
       "first": "Visa på tavlan vad orden betyder: ringa in, sätta ett kryss, stryka under, stryka över. Läs den första meningen högt tillsammans och gör båda stegen.",
@@ -15782,17 +15779,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-423",
-     "title": "Vems drake eller ballong?",
-     "instruction": "Följ varje snöre från ett djur till dess drake eller ballong. Skriv djurets nummer i rutan ovanför.",
-     "core": "labyrintpyssel-g1423-6",
-     "hard": "labyrintpyssel-svar-g1423-10",
-     "easy": "labyrintpyssel-latt-g1423-4",
+     "point": "1:syllables-split",
+     "type": "G1-328",
+     "title": "Två eller tre stavelser? Dela och sortera",
+     "instruction": "Klappa stavelserna i varje ord. Skriv ordet i rätt spalt: två stavelser eller tre stavelser.",
+     "core": "dela-upp-ord-i-stavelser-i-snabbkopet-g1328",
+     "hard": "dela-upp-ord-i-stavelser-svar-fordon-g1328",
+     "easy": "dela-upp-ord-i-stavelser-latt-klassrum-g1328",
      "script": {
-      "say": "”Följ varje snöre från ett djur till dess drake eller ballong. Skriv djurets nummer i rutan ovanför.”",
-      "first": "Visa på bladet var snörena börjar. Följ det första snöret med fingret tillsammans, hela vägen, och skriv numret i rutan.",
-      "stuck": "Barnet följer snöret med fingret och släpper det inte där snörena korsar varandra. Det kan sätta små prickar längs snöret medan det följer det."
+      "say": "”Säg vad bilden heter och klappa ordet. Räkna klappen. Skriv ordet i rätt spalt: två stavelser eller tre stavelser.”",
+      "first": "Klappa några namn i klassen tillsammans och räkna: Ma-ja, två klapp, Fat-i-ma, tre klapp. Gå igenom bilderna på bladet och bestäm vad de heter. Klappa det första ordet tillsammans och visa i vilken spalt det ska skrivas.",
+      "stuck": "Barnet säger ordet långsamt och lägger en penna på bänken för varje klapp. Räkna pennorna: två eller tre?"
      }
     }
    ]
@@ -15828,34 +15825,35 @@
      }
     },
     {
-     "key": "writing",
+     "key": "phonics",
      "minutes": 15,
-     "point": "2:describe-a-character",
-     "type": "G2-734",
-     "title": "Personbeskrivning",
-     "instruction": "Titta på bilden och läs texten. Skriv egna ord om hur personen ser ut och hur hen är. Skriv till sist vad personen gör som visar hur hen är.",
-     "core": "lasforstaelse-g2734",
-     "hard": "lasforstaelse-svar-g2734-3",
-     "easy": "lasforstaelse-latt-g2734-2",
+     "point": "2:tj-sound",
+     "type": "G2-721",
+     "title": "Tj-ljudet: tj, k och kj",
+     "instruction": "Säg vad bilden föreställer. Skriv tj, k eller kj i luckan. Ringa sedan in ordet med tj-ljud i varje ordpar.",
+     "core": "bokstavskombinationer-g2721-2",
+     "hard": "bokstavskombinationer-svar-g2721-6",
+     "easy": "bokstavskombinationer-latt-g2721-4",
      "script": {
-      "say": "”Titta på bilden och läs texten. Skriv egna ord om hur personen ser ut och hur hen är. Skriv till sist vad personen gör som visar hur hen är.”",
-      "first": "Läs texten på bladet högt. Prata om skillnaden: hur någon ser ut ser vi på bilden, hur någon är märker vi på vad hen gör. Skriv några ord på tavlan som barnen säger. Sidan Till läraren är bara för dig.",
-      "stuck": "Fråga barnet: ”Vad ser du på bilden? Vad gör personen i texten? Vad säger det om hur hen är?” Barnet skriver ett ord i taget."
+      "say": "”Säg vad bilden föreställer. Skriv tj, k eller kj i luckan. Ringa sedan in ordet med tj-ljud i varje ordpar.”",
+      "first": "Skriv på tavlan: tj-ljudet kan stavas tj, k eller kj. Säg några ord tillsammans och lyssna efter tj-ljudet. Gå igenom bilderna på bladet och bestäm vad de heter. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
+      "stuck": "Barnet säger ordet högt. Kommer en mjuk vokal efter k, låter k som tj. Det prövar också tj och kj och tittar vad som ser bekant ut."
      }
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "2:vowel-length-word-pairs",
-     "type": "G2-706",
-     "title": "Ordpar: glas eller glass?",
-     "instruction": "Läs meningen med båda orden. Ringa in ordet som passar. Läs sedan meningen högt.",
-     "core": "stavningsregler-g2706-5",
-     "hard": "stavningsregler-svar-g2706-12",
+     "point": "2:rhyme-repeat-and-beat",
+     "type": "G2-768",
+     "title": "Dikten låter: rim, rytm och upprepning",
+     "instruction": "Läs dikten högt och klappa takten. Skriv rimorden och hitta på egna rim.",
+     "core": "lasforstaelse-g2768-2",
+     "hard": "lasforstaelse-svar-g2768-12",
+     "easy": "lasforstaelse-latt-g2768-7",
      "script": {
-      "say": "”Läs meningen med båda orden. Ringa in ordet som passar. Läs sedan meningen högt.”",
-      "first": "Skriv glas och glass på tavlan och läs dem: lång vokal och kort vokal. Säg en mening med vart och ett. Läs den första meningen på bladet tillsammans med båda orden. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-      "stuck": "Barnet läser meningen två gånger, en gång med varje ord: vilken mening låter rätt? Kort vokal skrivs med två konsonanter."
+      "say": "”Läs dikten en gång tyst och en gång högt med din kompis, och klappa takten. Skriv sedan rimorden och hitta på egna rim.”",
+      "first": "Läs dikten högt, en rad i taget, och låt klassen läsa efter. Fråga: ”Vilka ord låter lika på slutet?” Gör den första uppgiften på bladet tillsammans.",
+      "stuck": "Läs två rader högt för barnet och dra ut på det sista ordet i varje rad. Låter de lika? Då rimmar de."
      }
     },
     {
@@ -15907,33 +15905,35 @@
      }
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "2:mystery-animal",
-     "type": "G2-343",
-     "title": "Vem är jag? Gåtor om djur",
-     "instruction": "Läs de fem ledtrådarna på varje kort. Hitta djuret i bildbanken, skriv dess namn på raden och rita det i rutan.",
-     "core": "faktablad-om-djur-skogsdjur-g2343",
+     "point": "2:spoken-and-written-language",
+     "type": "G2-729",
+     "title": "Så säger vi, så skriver vi",
+     "instruction": "Läs pratbubblan. Två ord säger vi på ett sätt och skriver på ett annat. Skriv meningen som den skrivs.",
+     "core": "meningsbyggnad-g2729-2",
+     "hard": "meningsbyggnad-svar-g2729-12",
+     "easy": "meningsbyggnad-latt-g2729-7",
      "script": {
-      "say": "”Läs de fem ledtrådarna på varje kort. Hitta djuret i bildbanken, skriv dess namn på raden och rita det i rutan.”",
-      "first": "Läs djurens namn i bildbanken högt tillsammans. Läs sedan det första kortet, en ledtråd i taget, och stryk på tavlan de djur som inte passar.",
-      "stuck": "Barnet läser en ledtråd i taget och stryker över de djur i bildbanken som inte passar. Det som blir kvar är svaret."
+      "say": "”Läs pratbubblan. Två ord säger vi på ett sätt och skriver på ett annat. Skriv meningen som den skrivs.”",
+      "first": "Läs rutan på bladet högt: dom skrivs de eller dem. Visa tricket som står där: byter man ut ordet mot vi passar de, byter man mot oss passar dem. Gör den första meningen tillsammans. Sidan Till läraren är bara för dig.",
+      "stuck": "Barnet prövar att byta ut dom mot vi och mot oss i meningen och säger den högt: vilket låter rätt?"
      }
     },
     {
-     "key": "phonics",
+     "key": "writing",
      "minutes": 10,
-     "point": "2:two-meanings-in-sentences",
-     "type": "G2-724",
-     "title": "Ord med två betydelser",
-     "instruction": "Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.",
-     "core": "bildordforrad-g2724-5",
-     "hard": "bildordforrad-svar-g2724-15",
-     "easy": "bildordforrad-latt-g2724-10",
+     "point": "2:describe-a-picture",
+     "type": "G2-299",
+     "title": "Skriv till bilden: meningsstarter",
+     "instruction": "Titta på bilden och skriv vad du ser. Meningsstarterna hjälper dig igång och ordbanken har ord för allt på bilden.",
+     "core": "skriv-till-bilden-klader-sv-g2299-6",
+     "hard": "skriv-till-bilden-svar-faglar-s-v-2-g2299-4",
+     "easy": "skriv-till-bilden-latt-sport-sv-2-g2299-4",
      "script": {
-      "say": "”Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.”",
-      "first": "Säg ett ord med två betydelser och två meningar till: ”Jag har ont i benet” och ”Hunden gnager på ett ben.” Visa att meningen avgör betydelsen. Läs den första meningen på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-      "stuck": "Läs meningen med barnet och fråga: ”Vad handlar meningen om?” Sedan jämför barnet med de två bilderna."
+      "say": "”Titta på bilden och skriv vad ni ser. Meningsstarterna hjälper er att komma igång, och ordbanken har ord för det som finns på bilden.”",
+      "first": "Läs meningsstarterna och orden i ordbanken högt tillsammans. Säg en mening om bilden tillsammans och skriv den på tavlan, med stor bokstav och punkt.",
+      "stuck": "Barnet väljer en meningsstart och säger meningen högt först. Sedan skriver det av ordet från ordbanken och sätter punkt."
      }
     },
     {
@@ -15985,34 +15985,35 @@
      }
     },
     {
-     "key": "reading",
+     "key": "phonics",
      "minutes": 15,
-     "point": "2:text-features",
-     "type": "G2-738",
-     "title": "Hitta fakta i en faktabok",
-     "instruction": "Läs frågorna. Titta i innehållet och skriv på vilken sida du ska leta. Läs sidan i faktaboken och skriv svaret.",
-     "core": "lasforstaelse-g2738",
-     "hard": "lasforstaelse-svar-g2738-11",
-     "easy": "lasforstaelse-latt-g2738-6",
+     "point": "2:compound-or-two-words",
+     "type": "G2-001",
+     "title": "Ihop eller isär? Se upp för särskrivning",
+     "instruction": "Läs meningen högt. Ringa in ordet som är rätt skrivet.",
+     "core": "stavningsregler-g2001",
+     "hard": "stavningsregler-svar-g2001-11",
+     "easy": "stavningsregler-latt-g2001-6",
      "script": {
-      "say": "”Läs frågorna. Titta i innehållet och skriv på vilken sida ni ska leta. Läs sidan i faktaboken och skriv svaret.”",
-      "first": "Faktabokens sidor kommer efter frågesidan i utskriften; dela ut dem tillsammans. Visa innehållsförteckningen och läs den högt. Läs den första frågan och leta upp sidan tillsammans. Den sista sidan, Till läraren, är bara för dig.",
-      "stuck": "Läs frågan med barnet och fråga: ”Vilket ord i frågan finns också i innehållet?” Sedan bläddrar barnet till den sidan och läser."
+      "say": "”Läs meningen högt. Är det en sak med ett eget namn? Då skrivs orden ihop. Ringa in ordet som är rätt skrivet.”",
+      "first": "Skriv ”snabbmat” och ”snabb mat” på tavlan. Fråga: ”Vilket kan man köpa på väg hem? Vilket låter som mat som springer fort?” Mellanrummet ändrar vad det betyder. Gör den första uppgiften på bladet tillsammans.",
+      "stuck": "Barnet säger orden högt. Hörs de som ett enda ord utan paus skrivs de ihop."
      }
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "2:m-or-mm",
-     "type": "G2-708",
-     "title": "M eller mm? Hem och hemma",
-     "instruction": "Läs meningen. Skriv m eller mm i luckan.",
-     "core": "stavningsregler-g2708-5",
-     "hard": "stavningsregler-svar-g2708-11",
+     "point": "2:read-and-answer",
+     "type": "G2-254",
+     "title": "Läs och svara",
+     "instruction": "Läs berättelsen noga. Ringa in det bästa svaret på varje fråga.",
+     "core": "lasforstaelse-g2254-5",
+     "hard": "lasforstaelse-svar-g2254-16",
+     "easy": "lasforstaelse-latt-g2254-11",
      "script": {
-      "say": "”Läs meningen. Skriv m eller mm i luckan.”",
-      "first": "Läs rutan överst på bladet högt: ett m i slutet av ordet, rum, hem; två m när en vokal kommer efter, rummet, hemma. Gör den första meningen tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-      "stuck": "Barnet säger ordet högt. Kommer det en vokal efter m-ljudet, skriver det mm; slutar ordet på m, skriver det ett m. Läs rutan överst igen tillsammans."
+      "say": "”Läs berättelsen noga. Ringa in det bästa svaret på varje fråga.”",
+      "first": "Läs rubriken och berättelsen högt en gång, lugnt, medan barnen följer med på bladet. Läs sedan den första frågan och alla svaren tillsammans. Fråga: ”Var i texten står det?” och låt ett barn peka innan ni ringar in.",
+      "stuck": "Läs frågan med barnet och leta tillsammans upp meningen i texten som svarar på den. Barnet läser meningen högt och jämför med svaren."
      }
     },
     {
@@ -16064,17 +16065,19 @@
      }
     },
     {
-     "key": "reading",
+     "key": "writing",
      "minutes": 15,
-     "point": "2:compare-two-animals",
-     "type": "G2-342",
-     "title": "Jämför två djur: lika och olika",
-     "instruction": "Läs båda faktabladen. Ringa in lika eller olika för varje faktauppgift. Skriv sedan två saker som är lika och två som är olika.",
-     "core": "faktablad-om-djur-skogsdjur-g2342",
+     "point": "2:describe-a-character",
+     "type": "G2-734",
+     "title": "Personbeskrivning",
+     "instruction": "Titta på bilden och läs texten. Skriv egna ord om hur personen ser ut och hur hen är. Skriv till sist vad personen gör som visar hur hen är.",
+     "core": "lasforstaelse-g2734",
+     "hard": "lasforstaelse-svar-g2734-3",
+     "easy": "lasforstaelse-latt-g2734-2",
      "script": {
-      "say": "”Läs båda faktabladen. Ringa in lika eller olika för varje fakta. Skriv sedan två saker som är lika och två som är olika.”",
-      "first": "Läs de två faktabladen högt tillsammans, rad för rad. Jämför den första raden: står det samma sak hos båda djuren? Ringa in lika eller olika tillsammans.",
-      "stuck": "Barnet lägger fingrarna på samma rad i båda faktabladen och läser dem efter varandra: är det samma ord?"
+      "say": "”Titta på bilden och läs texten. Skriv egna ord om hur personen ser ut och hur hen är. Skriv till sist vad personen gör som visar hur hen är.”",
+      "first": "Läs texten på bladet högt. Prata om skillnaden: hur någon ser ut ser vi på bilden, hur någon är märker vi på vad hen gör. Skriv några ord på tavlan som barnen säger. Sidan Till läraren är bara för dig.",
+      "stuck": "Fråga barnet: ”Vad ser du på bilden? Vad gör personen i texten? Vad säger det om hur hen är?” Barnet skriver ett ord i taget."
      }
     },
     {
@@ -16084,9 +16087,9 @@
      "type": "G2-349",
      "title": "Fyll i rätt ord: fler än en",
      "instruction": "Titta på bilderna. Det är fler än en. Skriv ordet för fler än en i rutan.",
-     "core": "fyll-i-ratt-ord-g2349-2",
-     "hard": "fyll-i-ratt-ord-svar-g2349-10",
-     "easy": "fyll-i-ratt-ord-latt-g2349-5",
+     "core": "fyll-i-ratt-ord-g2349-3",
+     "hard": "fyll-i-ratt-ord-svar-g2349-11",
+     "easy": "fyll-i-ratt-ord-latt-g2349-6",
      "script": {
       "say": "”Titta på bilderna. Det är fler än en. Skriv ordet för fler än en i rutan, så att meningen blir rätt.”",
       "first": "Skriv på tavlan: en stol – två stolar, en penna – två pennor, ett bord – två bord. Visa att ordet får olika ändelser: -ar, -or, -er, -n eller ingen alls. Läs den första meningen på bladet tillsammans och skriv ordet.",
@@ -20188,17 +20191,17 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "3:answer-with-evidence",
-     "type": "G3-760",
-     "title": "Läsa och förstå en faktatext",
-     "instruction": "Faktatexten står på nästa sida. Läs den först. Skriv svaret på varje fråga och kryssa i mellanrubriken där du hittade det.",
-     "core": "lasforstaelse-g3760",
-     "hard": "lasforstaelse-svar-g3760-5",
-     "easy": "lasforstaelse-latt-g3760-3",
+     "point": "3:main-idea-key-details",
+     "type": "G3-672",
+     "title": "Vad handlar stycket om? Huvudtanken",
+     "instruction": "Läs texten. Välj en rubrik till varje stycke och skriv en detalj ur det.",
+     "core": "lasforstaelse-g3672",
+     "hard": "lasforstaelse-svar-g3672-11",
+     "easy": "lasforstaelse-latt-g3672-6",
      "script": {
-      "say": "”Faktatexten står på nästa sida. Läs den först. Svara på frågorna och kryssa i under vilken mellanrubrik du hittade svaret.”",
-      "first": "Visa faktatexten och mellanrubrikerna: de säger vad varje stycke handlar om. Läs texten högt medan barnen följer med. Gör den första frågan tillsammans: ”Vilken mellanrubrik passar frågan?” Leta där först. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-      "stuck": "Barnet läser frågan och väljer den mellanrubrik som passar bäst. Sedan läser det bara det stycket och letar efter frågans ord."
+      "say": "”Läs ett stycke i taget och fråga dig: Vad handlar hela stycket om? Välj en rubrik till varje stycke och skriv en detalj ur det.”",
+      "first": "Läs det första stycket på bladet högt. Fråga: ”Vad handlar alla meningarna om?” Skriv klassens svar på tavlan och pröva det mot varje mening. Gör sedan den första uppgiften tillsammans.",
+      "stuck": "Barnet läser stycket en gång till och säger med egna ord vad det handlar om, innan det svarar på bladet."
      }
     },
     {
@@ -20486,16 +20489,17 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:commas-in-lists",
-     "type": "G3-768",
-     "title": "Kommatecken i uppräkningar",
-     "instruction": "Skriv kommatecken i de långa uppräkningarna. Packa ryggsäcken i en mening med fyra saker.",
-     "core": "stor-bokstav-och-skiljetecken-g3768-2",
-     "easy": "stor-bokstav-och-skiljetecken-latt-g3768-4",
+     "point": "2:compound-or-two-words",
+     "type": "G2-001",
+     "title": "Ihop eller isär? Se upp för särskrivning",
+     "instruction": "Läs meningen högt. Ringa in ordet som är rätt skrivet.",
+     "core": "stavningsregler-g2001",
+     "hard": "stavningsregler-svar-g2001-11",
+     "easy": "stavningsregler-latt-g2001-6",
      "script": {
-      "say": "”Skriv kommatecken mellan sakerna i uppräkningarna. Före och står inget kommatecken. Skriv sedan en egen mening om vad du packar i ryggsäcken.”",
-      "first": "Skriv på tavlan: I dag kommer Ella Omar Leo och Saga. Läs meningen högt, fråga var man gör små pauser och sätt kommatecken där: Ella, Omar, Leo och Saga. Visa att det inte står något kommatecken före och. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i två nivåer, inte i en svårare. Den som blir klar tidigt ritar till uppgiften eller läser tyst i sin bänkbok.",
-      "stuck": "Barnet ringar in varje sak i uppräkningen och sätter ett kommatecken mellan två saker som står bredvid varandra, utom där det står och."
+      "say": "”Läs meningen högt. Är det en sak med ett eget namn? Då skrivs orden ihop. Ringa in ordet som är rätt skrivet.”",
+      "first": "Skriv ”snabbmat” och ”snabb mat” på tavlan. Fråga: ”Vilket kan man köpa på väg hem? Vilket låter som mat som springer fort?” Mellanrummet ändrar vad det betyder. Gör den första uppgiften på bladet tillsammans.",
+      "stuck": "Barnet säger orden högt. Hörs de som ett enda ord utan paus skrivs de ihop."
      }
     },
     {
@@ -20532,16 +20536,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:m-or-mm",
-     "type": "G2-708",
-     "title": "M eller mm? Hem och hemma",
-     "instruction": "Läs meningen. Skriv m eller mm i luckan.",
-     "core": "stavningsregler-g2708-4",
-     "hard": "stavningsregler-svar-g2708-10",
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Vad saknas i bilden?",
+     "instruction": "Ringa in de 3 tomma ställena i den nedre bilden där något från den övre bilden saknas, och kryssa i en ruta för varje.",
+     "core": "finn-fem-fel-k399",
+     "hard": "finn-fem-fel-svar-k399-17",
+     "easy": "finn-fem-fel-latt-k399-2",
      "script": {
-      "say": "”Läs meningen. Skriv m eller mm i luckan.”",
-      "first": "Läs rutan överst på bladet högt: ett m i slutet av ordet, rum, hem; två m när en vokal kommer efter, rummet, hemma. Gör den första meningen tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i två nivåer, inte i en lättare. Hjälp den som behöver det att komma igång med de första uppgifterna.",
-      "stuck": "Barnet säger ordet högt. Kommer det en vokal efter m-ljudet, skriver det mm; slutar ordet på m, skriver det ett m. Läs rutan överst igen tillsammans."
+      "say": "”Något saknas i den nedre bilden. Hitta de tomma ställena där något från den övre bilden har försvunnit. Ringa in dem och kryssa i en ruta för varje.”",
+      "first": "Visa hur man letar: ”Jag tittar på en liten bit av den övre bilden och sedan på samma bit i den nedre. Sedan nästa bit.” Börja i ett hörn och gå runt bilden tillsammans tills ni har hittat det första felet.",
+      "stuck": "Barnet lägger ett papper över halva bilden och letar i en halva i taget. Räkna tillsammans hur många rutor som fortfarande är tomma: så många fel finns kvar att hitta."
      }
     }
    ]
@@ -20563,17 +20568,16 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:words-that-sound-alike",
-     "type": "G3-771",
-     "title": "Ord som låter lika: jul och hjul",
-     "instruction": "Ringa in rätt ord i de tio meningarna. Skriv en egen mening.",
-     "core": "stavningsregler-g3771",
-     "hard": "stavningsregler-svar-g3771-3",
-     "easy": "stavningsregler-latt-g3771-2",
+     "point": "2:spelling-rules",
+     "type": "G2-704",
+     "title": "Dubbelteckning: en eller två konsonanter?",
+     "instruction": "Säg vad bilden föreställer. Är vokalen före luckan kort, skriver du två likadana konsonanter. Är den lång, skriver du en. Ringa till sist in det ord i varje ordpar som tecknet visar: lång eller kort vokal.",
+     "core": "stavningsregler-g2704-4",
+     "easy": "stavningsregler-latt-g2704-9",
      "script": {
-      "say": "”Orden låter lika men stavas olika. Läs meningen och välj det ord som passar. På vissa blad stryker du över det felaktiga ordet och skriver rätt ord. Skriv till sist en egen mening med gjord eller hjul.”",
-      "first": "Skriv ordparen från bladet på tavlan, till exempel jul och hjul. Säg dem högt: de låter lika. Prata om vad varje ord betyder och gör en mening till varje ord tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-      "stuck": "Barnet läser meningen med båda orden och frågar sig vilket som betyder det meningen handlar om: något som snurrar eller en högtid? Betydelsen avgör stavningen."
+      "say": "”Säg vad bilden föreställer. Är vokalen före luckan kort, skriver ni två likadana konsonanter. Är den lång, skriver ni en. Ringa till sist in det ord i varje ordpar som tecknet visar.”",
+      "first": "Skriv på tavlan: kort vokal, två konsonanter (glass); lång vokal, en konsonant (glas). Säg orden tillsammans och lyssna på vokalen. Gör den första bilden på bladet tillsammans. Det här bladet finns bara i två nivåer, inte i en svårare. Den som blir klar tidigt ritar till uppgiften eller läser tyst i sin bänkbok.",
+      "stuck": "Barnet säger ordet två gånger: en gång med utdragen vokal och en gång kort. Vilket låter rätt? Kort vokal, två konsonanter."
      }
     },
     {
@@ -20595,33 +20599,33 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "3:capital-or-small-letter",
-     "type": "G3-769",
-     "title": "Stor eller liten bokstav? Namn, dagar och månader",
-     "instruction": "Skriv de sexton orden rätt i rätt ruta. Skriv meningarna rätt.",
-     "core": "stor-bokstav-och-skiljetecken-g3769",
-     "hard": "stor-bokstav-och-skiljetecken-svar-g3769-11",
-     "easy": "stor-bokstav-och-skiljetecken-latt-g3769-6",
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724",
+     "title": "Ord med två betydelser",
+     "instruction": "Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.",
+     "core": "bildordforrad-g2724-4",
+     "hard": "bildordforrad-svar-g2724-14",
+     "easy": "bildordforrad-latt-g2724-9",
      "script": {
-      "say": "”Namn, platser och gator skrivs med stor bokstav. Dagar, månader och högtider skrivs med liten bokstav. Skriv orden rätt i rätt ruta och skriv sedan meningarna eller texten rätt.”",
-      "first": "Skriv två rubriker på tavlan: Stor bokstav (namn, platser, gator) och Liten bokstav (dagar, månader, högtider). Sortera tillsammans: Omar, måndag, Malmö, juli. Visa att en mening alltid börjar med stor bokstav, också när första ordet är en dag. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-      "stuck": "Barnet frågar sig: är det namnet på en person, en plats eller en gata? Då stor bokstav. Är det en dag, en månad eller en högtid? Då liten."
+      "say": "”Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.”",
+      "first": "Säg ett ord med två betydelser och två meningar till: ”Jag har ont i benet” och ”Hunden gnager på ett ben.” Visa att meningen avgör betydelsen. Läs den första meningen på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
+      "stuck": "Läs meningen med barnet och fråga: ”Vad handlar meningen om?” Sedan jämför barnet med de två bilderna."
      }
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:spot-the-difference",
-     "type": "K-399",
-     "title": "Vad saknas i bilden?",
-     "instruction": "Ringa in de 3 tomma ställena i den nedre bilden där något från den övre bilden saknas, och kryssa i en ruta för varje.",
-     "core": "finn-fem-fel-k399",
-     "hard": "finn-fem-fel-svar-k399-17",
-     "easy": "finn-fem-fel-latt-k399-2",
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "title": "Läs logikpusslet: sant eller falskt?",
+     "instruction": "Rutnätet är redan löst. Läs det och ringa in bocken om meningen är sann eller krysset om den är falsk.",
+     "core": "logikpussel-djurparksdjur-g2345",
+     "hard": "logikpussel-svar-leksaker-g2345",
+     "easy": "logikpussel-latt-bondgardsdjur-g2345",
      "script": {
-      "say": "”Något saknas i den nedre bilden. Hitta de tomma ställena där något från den övre bilden har försvunnit. Ringa in dem och kryssa i en ruta för varje.”",
-      "first": "Visa hur man letar: ”Jag tittar på en liten bit av den övre bilden och sedan på samma bit i den nedre. Sedan nästa bit.” Börja i ett hörn och gå runt bilden tillsammans tills ni har hittat det första felet.",
-      "stuck": "Barnet lägger ett papper över halva bilden och letar i en halva i taget. Räkna tillsammans hur många rutor som fortfarande är tomma: så många fel finns kvar att hitta."
+      "say": "”Rutnätet är redan löst. En bock betyder att barnet har saken, ett kryss betyder att barnet inte har den. Läs varje mening och titta i rutnätet. Ringa in bocken om meningen är sann och krysset om den är falsk.”",
+      "first": "Titta på det första rutnätet tillsammans. Fråga: ”Var sitter bockarna? Vad har varje barn?” Läs den första meningen högt, följ barnets rad med fingret och bestäm tillsammans om den är sann eller falsk.",
+      "stuck": "Eleven lägger fingret på barnets namn och följer raden fram till bocken. Vad har barnet? Jämför med meningen. Läs ordet ”inte” en gång till."
      }
     }
    ]
@@ -20694,8 +20698,8 @@
      "type": "G2-708",
      "title": "M eller mm? Hem och hemma",
      "instruction": "Läs meningen. Skriv m eller mm i luckan.",
-     "core": "stavningsregler-g2708-5",
-     "hard": "stavningsregler-svar-g2708-11",
+     "core": "stavningsregler-g2708-4",
+     "hard": "stavningsregler-svar-g2708-10",
      "script": {
       "say": "”Läs meningen. Skriv m eller mm i luckan.”",
       "first": "Läs rutan överst på bladet högt: ett m i slutet av ordet, rum, hem; två m när en vokal kommer efter, rummet, hemma. Gör den första meningen tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i två nivåer, inte i en lättare. Hjälp den som behöver det att komma igång med de första uppgifterna.",
@@ -20725,9 +20729,9 @@
      "type": "G2-724",
      "title": "Ord med två betydelser",
      "instruction": "Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.",
-     "core": "bildordforrad-g2724-4",
-     "hard": "bildordforrad-svar-g2724-14",
-     "easy": "bildordforrad-latt-g2724-9",
+     "core": "bildordforrad-g2724-5",
+     "hard": "bildordforrad-svar-g2724-15",
+     "easy": "bildordforrad-latt-g2724-10",
      "script": {
       "say": "”Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.”",
       "first": "Säg ett ord med två betydelser och två meningar till: ”Jag har ont i benet” och ”Hunden gnager på ett ben.” Visa att meningen avgör betydelsen. Läs den första meningen på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
@@ -20803,9 +20807,9 @@
      "type": "G3-769",
      "title": "Stor eller liten bokstav? Namn, dagar och månader",
      "instruction": "Skriv de sexton orden rätt i rätt ruta. Skriv meningarna rätt.",
-     "core": "stor-bokstav-och-skiljetecken-g3769-2",
-     "hard": "stor-bokstav-och-skiljetecken-svar-g3769-12",
-     "easy": "stor-bokstav-och-skiljetecken-latt-g3769-7",
+     "core": "stor-bokstav-och-skiljetecken-g3769",
+     "hard": "stor-bokstav-och-skiljetecken-svar-g3769-11",
+     "easy": "stor-bokstav-och-skiljetecken-latt-g3769-6",
      "script": {
       "say": "”Namn, platser och gator skrivs med stor bokstav. Dagar, månader och högtider skrivs med liten bokstav. Skriv orden rätt i rätt ruta och skriv sedan meningarna eller texten rätt.”",
       "first": "Skriv två rubriker på tavlan: Stor bokstav (namn, platser, gator) och Liten bokstav (dagar, månader, högtider). Sortera tillsammans: Omar, måndag, Malmö, juli. Visa att en mening alltid börjar med stor bokstav, också när första ordet är en dag. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
@@ -20970,19 +20974,18 @@
      }
     },
     {
-     "key": "writing",
+     "key": "phonics",
      "minutes": 15,
-     "point": "3:book-review",
-     "type": "G3-780",
-     "title": "Tipsa om en bok: en bokrecension",
-     "instruction": "Skriv om en bok du har läst under rubrikerna. Rita framsidan och färglägg stjärnorna.",
-     "core": "skriv-till-bilden-g3780",
-     "hard": "skriv-till-bilden-svar-g3780-3",
-     "easy": "skriv-till-bilden-latt-g3780-2",
+     "point": "3:commas-in-lists",
+     "type": "G3-768",
+     "title": "Kommatecken i uppräkningar",
+     "instruction": "Skriv kommatecken i de långa uppräkningarna. Packa ryggsäcken i en mening med fyra saker.",
+     "core": "stor-bokstav-och-skiljetecken-g3768-2",
+     "easy": "stor-bokstav-och-skiljetecken-latt-g3768-4",
      "script": {
-      "say": "”Tipsa om en bok du har läst. Skriv titeln och vad boken handlar om, men avslöja inte slutet. Skriv vad du tyckte och varför, rita framsidan och färglägg stjärnorna.”",
-      "first": "Fråga några barn om en bok de tyckte om. Visa delarna på bladet: titel, författare, vad boken handlar om och vad du tyckte och varför. Säg en kort recension själv som exempel. Barnet får välja vilken bok som helst, också en bilderbok eller en bok som någon har läst högt. Det finns inget facit.",
-      "stuck": "Barnet som inte kommer på en bok väljer en bok det minns, en saga det kan eller en bok ur klassrummets bokhylla. Vet det inte vem som har skrivit boken, får raden vara tom."
+      "say": "”Skriv kommatecken mellan sakerna i uppräkningarna. Före och står inget kommatecken. Skriv sedan en egen mening om vad du packar i ryggsäcken.”",
+      "first": "Skriv på tavlan: I dag kommer Ella Omar Leo och Saga. Läs meningen högt, fråga var man gör små pauser och sätt kommatecken där: Ella, Omar, Leo och Saga. Visa att det inte står något kommatecken före och. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i två nivåer, inte i en svårare. Den som blir klar tidigt ritar till uppgiften eller läser tyst i sin bänkbok.",
+      "stuck": "Barnet ringar in varje sak i uppräkningen och sätter ett kommatecken mellan två saker som står bredvid varandra, utom där det står och."
      }
     },
     {
@@ -21004,17 +21007,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:capital-or-small-letter",
-     "type": "G3-769",
-     "title": "Stor eller liten bokstav? Namn, dagar och månader",
-     "instruction": "Skriv de sexton orden rätt i rätt ruta. Skriv meningarna rätt.",
-     "core": "stor-bokstav-och-skiljetecken-g3769-3",
-     "hard": "stor-bokstav-och-skiljetecken-svar-g3769-13",
-     "easy": "stor-bokstav-och-skiljetecken-latt-g3769-8",
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "title": "Läs logikpusslet: sant eller falskt?",
+     "instruction": "Rutnätet är redan löst. Läs det och ringa in bocken om meningen är sann eller krysset om den är falsk.",
+     "core": "logikpussel-bondgardsdjur-g2345-2",
+     "hard": "logikpussel-svar-frukter-g2345-2",
+     "easy": "logikpussel-latt-leksaker-g2345-2",
      "script": {
-      "say": "”Namn, platser och gator skrivs med stor bokstav. Dagar, månader och högtider skrivs med liten bokstav. Skriv orden rätt i rätt ruta och skriv sedan meningarna eller texten rätt.”",
-      "first": "Skriv två rubriker på tavlan: Stor bokstav (namn, platser, gator) och Liten bokstav (dagar, månader, högtider). Sortera tillsammans: Omar, måndag, Malmö, juli. Visa att en mening alltid börjar med stor bokstav, också när första ordet är en dag. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-      "stuck": "Barnet frågar sig: är det namnet på en person, en plats eller en gata? Då stor bokstav. Är det en dag, en månad eller en högtid? Då liten."
+      "say": "”Rutnätet är redan löst. En bock betyder att barnet har saken, ett kryss betyder att barnet inte har den. Läs varje mening och titta i rutnätet. Ringa in bocken om meningen är sann och krysset om den är falsk.”",
+      "first": "Titta på det första rutnätet tillsammans. Fråga: ”Var sitter bockarna? Vad har varje barn?” Läs den första meningen högt, följ barnets rad med fingret och bestäm tillsammans om den är sann eller falsk.",
+      "stuck": "Eleven lägger fingret på barnets namn och följer raden fram till bocken. Vad har barnet? Jämför med meningen. Läs ordet ”inte” en gång till."
      }
     }
    ]
@@ -21114,37 +21117,22 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:spelling-rules",
-     "type": "G2-704",
-     "title": "Dubbelteckning: en eller två konsonanter?",
-     "instruction": "Säg vad bilden föreställer. Är vokalen före luckan kort, skriver du två likadana konsonanter. Är den lång, skriver du en. Ringa till sist in det ord i varje ordpar som tecknet visar: lång eller kort vokal.",
-     "core": "stavningsregler-g2704-4",
-     "easy": "stavningsregler-latt-g2704-9",
+     "point": "2:compound-or-two-words",
+     "type": "G2-001",
+     "title": "Ihop eller isär? Se upp för särskrivning",
+     "instruction": "Läs meningen högt. Ringa in ordet som är rätt skrivet.",
+     "core": "stavningsregler-g2001-2",
+     "hard": "stavningsregler-svar-g2001-12",
+     "easy": "stavningsregler-latt-g2001-7",
      "script": {
-      "say": "”Säg vad bilden föreställer. Är vokalen före luckan kort, skriver ni två likadana konsonanter. Är den lång, skriver ni en. Ringa till sist in det ord i varje ordpar som tecknet visar.”",
-      "first": "Skriv på tavlan: kort vokal, två konsonanter (glass); lång vokal, en konsonant (glas). Säg orden tillsammans och lyssna på vokalen. Gör den första bilden på bladet tillsammans. Det här bladet finns bara i två nivåer, inte i en svårare. Den som blir klar tidigt ritar till uppgiften eller läser tyst i sin bänkbok.",
-      "stuck": "Barnet säger ordet två gånger: en gång med utdragen vokal och en gång kort. Vilket låter rätt? Kort vokal, två konsonanter."
-     }
-    },
-    {
-     "key": "writing",
-     "minutes": 15,
-     "point": "3:write-for-a-reader",
-     "type": "G3-784",
-     "title": "Tänk på mottagaren när du skriver på nätet",
-     "instruction": "Kryssa i rätt ruta för de sex meddelandena. Skriv om två så att de blir vänliga och tydliga.",
-     "core": "kanslor-g3784",
-     "hard": "kanslor-svar-g3784-7",
-     "easy": "kanslor-latt-g3784-3",
-     "script": {
-      "say": "”Läs meddelandena. Kryssa i om varje meddelande är vänligt och tydligt, kan missförstås eller är sårande. Skriv sedan om två av meddelandena som inte var vänliga och tydliga, så att de blir det. På det svåraste bladet skriver du om ett.”",
-      "first": "Skriv Jaha. på tavlan och fråga: ”Hur låter det? Glad, sur eller uttråkad?” Visa att den som läser inte ser ditt ansikte eller hör din röst, så ett kort meddelande kan missförstås. Skriv om det tillsammans, till exempel: Vad roligt, berätta mer! Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-      "stuck": "Barnet läser meddelandet högt med olika röster. Kan det låta elakt med fel röst, kan det missförstås. Gör det någon ledsen hur man än läser det, är det sårande."
+      "say": "”Läs meningen högt. Är det en sak med ett eget namn? Då skrivs orden ihop. Ringa in ordet som är rätt skrivet.”",
+      "first": "Skriv ”snabbmat” och ”snabb mat” på tavlan. Fråga: ”Vilket kan man köpa på väg hem? Vilket låter som mat som springer fort?” Mellanrummet ändrar vad det betyder. Gör den första uppgiften på bladet tillsammans.",
+      "stuck": "Barnet säger orden högt. Hörs de som ett enda ord utan paus skrivs de ihop."
      }
     },
     {
      "key": "reading",
-     "minutes": 10,
+     "minutes": 15,
      "point": "2:text-features",
      "type": "G2-738",
      "title": "Hitta fakta i en faktabok",
@@ -21159,19 +21147,35 @@
      }
     },
     {
-     "key": "closing",
+     "key": "phonics",
      "minutes": 10,
      "point": "3:capital-or-small-letter",
      "type": "G3-769",
      "title": "Stor eller liten bokstav? Namn, dagar och månader",
      "instruction": "Skriv de sexton orden rätt i rätt ruta. Skriv meningarna rätt.",
-     "core": "stor-bokstav-och-skiljetecken-g3769-4",
-     "hard": "stor-bokstav-och-skiljetecken-svar-g3769-14",
-     "easy": "stor-bokstav-och-skiljetecken-latt-g3769-9",
+     "core": "stor-bokstav-och-skiljetecken-g3769-2",
+     "hard": "stor-bokstav-och-skiljetecken-svar-g3769-12",
+     "easy": "stor-bokstav-och-skiljetecken-latt-g3769-7",
      "script": {
       "say": "”Namn, platser och gator skrivs med stor bokstav. Dagar, månader och högtider skrivs med liten bokstav. Skriv orden rätt i rätt ruta och skriv sedan meningarna eller texten rätt.”",
       "first": "Skriv två rubriker på tavlan: Stor bokstav (namn, platser, gator) och Liten bokstav (dagar, månader, högtider). Sortera tillsammans: Omar, måndag, Malmö, juli. Visa att en mening alltid börjar med stor bokstav, också när första ordet är en dag. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
       "stuck": "Barnet frågar sig: är det namnet på en person, en plats eller en gata? Då stor bokstav. Är det en dag, en månad eller en högtid? Då liten."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344",
+     "title": "Logikpussel med ja-, nej- och antingen-eller-ledtrådar",
+     "instruction": "Ja ger en bock, nej ger ett kryss och antingen-eller stryker den tredje bilden. Gör rutnätet färdigt och ringa sedan in varje svar.",
+     "core": "logikpussel-frukter-g2344",
+     "hard": "logikpussel-svar-husdjur-g2344",
+     "easy": "logikpussel-latt-bondgardsdjur-g2344",
+     "script": {
+      "say": "”Tre barn har var sitt djur eller var sin sak. Läs ledtrådarna. Sätt kryss där det inte kan stämma och bock där det måste stämma. Ringa sedan in vad varje barn har.”",
+      "first": "Läs den första ledtråden högt och sätt krysset tillsammans. Visa att det bara kan bli en bock i varje rad och en i varje kolumn. När två rutor i en rad är kryssade är den tredje svaret.",
+      "stuck": "Eleven läser en ledtråd i taget och sätter krysset direkt. Leta sedan efter en rad där bara en ruta är tom."
      }
     }
    ]
@@ -31166,17 +31170,17 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "2:drawing",
-     "type": "G2-390",
-     "title": "Rita en björn och skriv om den",
-     "instruction": "Rita björnen med hjälp av stegen och skriv sedan tre meningar om din björn på raderna; börja med orden som redan står där.",
-     "core": "rita-steg-for-steg-g2390",
+     "point": "K:seasons",
+     "type": "K-341",
+     "title": "Rita trädet under de fyra årstiderna",
+     "instruction": "Rita hur trädet ser ut under var och en av de fyra årstiderna.",
+     "core": "de-fyra-arstiderna-k341",
      "spare": true,
      "together": "Fråga: ”Vad behöver alla djur, stora som små?” Samla svaren på fingrarna: mat, vatten, luft och någonstans att bo. Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen.",
      "script": {
-      "say": "”Rita bilden med hjälp av stegen. Skriv sedan om det du har ritat på raderna. Var noga med stor bokstav och punkt.”",
-      "first": "Rita steg 1 på tavlan. Fråga sedan: ”Vad kan man berätta om en sådan här? Hur ser den ut? Vad gör den?” Skriv några ord som hjälp på tavlan.",
-      "stuck": "Barnet säger meningen högt innan det skriver. En mening räcker för den som tycker att det är svårt."
+      "say": "”Trädet ser olika ut under året. Rita hur det ser ut på vintern, på våren, på sommaren och på hösten.”",
+      "first": "Fråga: ”Hur ser ett lövträd ut på vintern? Vad händer på våren? Vad händer med löven på hösten?” Skriv några ord vid varje årstid på tavlan. Det finns inte bara ett sätt att rita.",
+      "stuck": "Ta en årstid i taget. Fråga: ”Har trädet löv då? Vilken färg har de?”"
      }
     }
    ]
@@ -31198,33 +31202,31 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:seasons",
-     "type": "K-322",
-     "title": "Sortera de fyra årstiderna",
-     "instruction": "Dra ett streck från pricken på varje bild till den årstidsruta där bilden hör hemma.",
-     "core": "de-fyra-arstiderna-k322",
-     "hard": "de-fyra-arstiderna-svar-k322-12",
-     "easy": "de-fyra-arstiderna-latt-k322-7",
+     "point": "1:sink-float",
+     "type": "G1-204",
+     "title": "Sjunker eller flyter?",
+     "instruction": "Dra ett streck från varje föremål till gruppen du tror det hör till.",
+     "core": "sortera-i-naturen-g1204",
+     "hard": "sortera-i-naturen-svar-g1204-7",
+     "easy": "sortera-i-naturen-latt-g1204-2",
      "script": {
-      "say": "”Titta på bilderna. Vilken årstid hör de till? Dra ett streck till rätt ruta.”",
-      "first": "Säg årstiderna i ordning och fråga: ”Vad är typiskt för varje årstid här hos oss?” Skriv ett ord vid varje på tavlan. Gör den första bilden ihop.",
-      "stuck": "Fråga: ”Är det varmt eller kallt på bilden? Finns det löv, snö eller blommor?”"
+      "say": "”Titta på sakerna. Vad händer om man lägger dem i vatten? Flyter de eller sjunker de? Dra ett streck till rätt grupp.”",
+      "first": "Fråga: ”Vad vet ni redan om vad som flyter?” Påminn om att det inte räcker att något är litet eller lätt; det beror på vad det är gjort av. Gör den första saken ihop. Ni prövar inget i vatten i dag.",
+      "stuck": "Fråga: ”Är den gjord av trä, metall, sten eller plast? Har du sett något av samma sort i vatten?”"
      }
     },
     {
      "key": "science",
      "minutes": 15,
-     "point": "1:animal-classes-coverings",
-     "type": "G1-205",
-     "title": "Djurens kroppshölje",
-     "instruction": "Dra ett streck från varje djur till dess kroppshölje.",
-     "core": "sortera-i-naturen-g1205",
-     "hard": "sortera-i-naturen-svar-g1205-7",
-     "easy": "sortera-i-naturen-latt-g1205-2",
+     "point": "2:habitats-adaptations",
+     "type": "G2-380",
+     "title": "Djurens anpassningar till livsmiljön",
+     "instruction": "Skriv bokstaven för djuret som varje mening handlar om i meningens ruta; ett djur blir över.",
+     "core": "djurens-livsmiljoer-g2380",
      "script": {
-      "say": "”Djur har olika saker som skyddar kroppen: päls, fjädrar eller fjäll. Dra ett streck från varje djur till rätt sort.”",
-      "first": "Fråga: ”Hur känns en katt? En fågel? En fisk?” Skriv päls, fjädrar och fjäll på tavlan och låt klassen säga ett djur till varje. Gör det första djuret ihop.",
-      "stuck": "Fråga: ”Skulle den vara mjuk, ha fjädrar eller kännas glatt eller skrovlig?”"
+      "say": "”Varje mening berättar om ett djur som passar bra där det bor. Läs meningen och skriv bokstaven för rätt djur. Ett djur blir över.”",
+      "first": "Fråga: ”Varför har en ekorre lång svans? Varför har en anka simhud?” Säg namnen på djuren på bladet. Läs den första meningen högt och hitta djuret tillsammans.",
+      "stuck": "Barnet stryker under det viktigaste ordet i meningen, till exempel näbb eller snabel, och letar efter det på bilderna."
      }
     },
     {
@@ -31250,7 +31252,7 @@
      "instruction": "Hjälp isbjörnen till igloon. Ta ingen väg där det ligger en valross eller ett hål i isen.",
      "core": "labyrintpyssel-g1425",
      "spare": true,
-     "together": "Säg ett djur i taget: ”svan, varg, orm, hackspett”. Klassen visar vad det har på kroppen: flaxa för fjädrar, stryk på armen för päls, håll ihop handflatorna för fjäll. Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen.",
+     "together": "Låt ett barn visa utan ord hur ett djur rör sig eller tar sin mat. Klassen gissar djuret och säger var det bor. Låt ett barn till prova. Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen.",
      "script": {
       "say": "”Hjälp figuren fram till målet. Läs uppgiften: den säger vilka vägar ni inte får ta. Ta ingen väg där det finns något farligt.”",
       "first": "Läs uppgiften överst på bladet högt. Visa var man börjar och var målet är. Säg: ”Titta först hela vägen med fingret. Kör ni fast, går ni tillbaka till det senaste vägskälet.” Börja den första biten av vägen tillsammans.",
@@ -31483,7 +31485,7 @@
      "instruction": "Stegen har hamnat i fel ordning: skriv 1 till 5 i rutorna bredvid dem i rätt ordning och rita sedan ugglan.",
      "core": "rita-steg-for-steg-g1418",
      "spare": true,
-     "together": "Säg en ledtråd i taget: ”Det har päls. Det dricker di när det är litet. Det kan flyga.” Klassen gissar. (Fladdermusen, som är ett däggdjur.) Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen.",
+     "together": "Säg ett djur i taget: ”svan, varg, orm, hackspett”. Klassen visar vad det har på kroppen: flaxa för fjädrar, stryk på armen för päls, håll ihop handflatorna för fjäll. Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen.",
      "script": {
       "say": "”Stegen har kommit i fel ordning. Vad ritar man först? Skriv siffror i rutorna och rita sedan bilden.”",
       "first": "Fråga: ”Vilket steg har minst linjer?” Det är det första. Hitta steg 1 tillsammans och låt barnen fortsätta själva: varje nytt steg har något mer än det förra.",
@@ -31529,7 +31531,7 @@
      "type": "G2-380",
      "title": "Djurens anpassningar till livsmiljön",
      "instruction": "Skriv bokstaven för djuret som varje mening handlar om i meningens ruta; ett djur blir över.",
-     "core": "djurens-livsmiljoer-g2380",
+     "core": "djurens-livsmiljoer-g2380-2",
      "script": {
       "say": "”Varje mening berättar om ett djur som passar bra där det bor. Läs meningen och skriv bokstaven för rätt djur. Ett djur blir över.”",
       "first": "Fråga: ”Varför har en ekorre lång svans? Varför har en anka simhud?” Säg namnen på djuren på bladet. Läs den första meningen högt och hitta djuret tillsammans.",
@@ -31559,7 +31561,7 @@
      "instruction": "Måla varje del med färgen som hör till dess nummer.",
      "core": "mala-efter-siffror-k393-12-gardenhedgehog",
      "spare": true,
-     "together": "Låt ett barn visa utan ord hur ett djur rör sig eller tar sin mat. Klassen gissar djuret och säger var det bor. Låt ett barn till prova. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
+     "together": "Säg en kroppsdel i taget: ”simhud, tjock päls, vassa klor, lång näbb”. Klassen svarar vad djuret kan göra tack vare den. (Simma, hålla värmen, klättra eller gräva, nå mat som sitter djupt.) Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
      "script": {
       "say": "”Varje siffra har en färg. Titta i rutan med färgerna och måla delarna, en siffra i taget. Då kommer bilden fram.”",
       "first": "Titta på färgrutan tillsammans och lägg fram färgerna. Alla börjar med siffra 1 och målar alla ettor innan ni går vidare. Saknar någon en färg får den välja en annan till den siffran. Bilden behöver inte bli färdig i dag.",
@@ -31943,9 +31945,9 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-390",
-     "title": "Rita ett bi och skriv några meningar om teckningen",
+     "title": "Rita en björn och skriv om den",
      "instruction": "Rita björnen med hjälp av stegen och skriv sedan tre meningar om din björn på raderna; börja med orden som redan står där.",
-     "core": "rita-steg-for-steg-g2390-8",
+     "core": "rita-steg-for-steg-g2390",
      "spare": true,
      "together": "Säg tre grönsaker och låt klassen fylla på tills ni har tio. Räkna på fingrarna. Tacka klassen för att de visade dig hur de arbetar.",
      "script": {
@@ -32145,7 +32147,7 @@
      "type": "G2-380",
      "title": "Djurens anpassningar till livsmiljön",
      "instruction": "Skriv bokstaven för djuret som varje mening handlar om i meningens ruta; ett djur blir över.",
-     "core": "djurens-livsmiljoer-g2380-2",
+     "core": "djurens-livsmiljoer-g2380-3",
      "script": {
       "say": "”Varje mening berättar om ett djur som passar bra där det bor. Läs meningen och skriv bokstaven för rätt djur. Ett djur blir över.”",
       "first": "Fråga: ”Varför har en ekorre lång svans? Varför har en anka simhud?” Säg namnen på djuren på bladet. Läs den första meningen högt och hitta djuret tillsammans.",
@@ -32175,7 +32177,7 @@
      "instruction": "Varje rad visar en sorts bild. Ringa in biten som passar i den tomma rutan.",
      "core": "logiska-pussel-former-k068",
      "spare": true,
-     "together": "Säg en kroppsdel i taget: ”simhud, tjock päls, vassa klor, lång näbb”. Klassen svarar vad djuret kan göra tack vare den. (Simma, hålla värmen, klättra eller gräva, nå mat som sitter djupt.) Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen.",
+     "together": "Säg en plats i taget: skogen, sjön, fjället, öknen. Klassen nämner ett djur som bor där och berättar vad i kroppen som gör att det klarar sig. Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen.",
      "script": {
       "say": "”Varje rad har en sorts bild. En ruta är tom. Titta på raden och ringa in den bit som passar i den tomma rutan.”",
       "first": "Rita en rad på tavlan: cirkel, cirkel, cirkel och en tom ruta. Rita tre bitar under: en cirkel, ett kryss och en triangel. Fråga: ”Vilken passar i den tomma rutan? Varför?” Gör sedan första raden på bladet tillsammans.",
@@ -32597,9 +32599,9 @@
      "type": "G1-205",
      "title": "Djurens kroppshölje",
      "instruction": "Dra ett streck från varje djur till dess kroppshölje.",
-     "core": "sortera-i-naturen-g1205-2",
-     "hard": "sortera-i-naturen-svar-g1205-8",
-     "easy": "sortera-i-naturen-latt-g1205-3",
+     "core": "sortera-i-naturen-g1205",
+     "hard": "sortera-i-naturen-svar-g1205-7",
+     "easy": "sortera-i-naturen-latt-g1205-2",
      "script": {
       "say": "”Djur har olika saker som skyddar kroppen: päls, fjädrar eller fjäll. Dra ett streck från varje djur till rätt sort.”",
       "first": "Fråga: ”Hur känns en katt? En fågel? En fisk?” Skriv päls, fjädrar och fjäll på tavlan och låt klassen säga ett djur till varje. Gör det första djuret ihop.",
@@ -32715,17 +32717,17 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "K:seasons",
-     "type": "K-341",
-     "title": "Rita trädet under de fyra årstiderna",
-     "instruction": "Rita hur trädet ser ut under var och en av de fyra årstiderna.",
-     "core": "de-fyra-arstiderna-k341",
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Styr båten till nallen",
+     "instruction": "Hjälp båten att åka längs bäcken till nallen på bryggan. Rita en linje genom vattnet.",
+     "core": "labyrintpyssel-k407",
      "spare": true,
      "together": "Låt ett barn visa en bra vana utan ord. Klassen gissar vilken och säger varför den är bra. Låt två barn till prova. Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen.",
      "script": {
-      "say": "”Trädet ser olika ut under året. Rita hur det ser ut på vintern, på våren, på sommaren och på hösten.”",
-      "first": "Fråga: ”Hur ser ett lövträd ut på vintern? Vad händer på våren? Vad händer med löven på hösten?” Skriv några ord vid varje årstid på tavlan. Det finns inte bara ett sätt att rita.",
-      "stuck": "Ta en årstid i taget. Fråga: ”Har trädet löv då? Vilken färg har de?”"
+      "say": "”Hjälp figuren på bladet genom vattnet fram till målet. Rita en linje genom vattnet, utan att komma upp på land.”",
+      "first": "Rita en enkel labyrint på tavlan med en start, ett mål och en återvändsgränd. Visa med fingret: ”Först tittar jag hela vägen fram till målet. Kör jag fast, går jag tillbaka till där vägen delade sig.” Visa sedan på bladet var man börjar och var målet är.",
+      "stuck": "Barnet följer vägen med fingret, utan penna, och börjar om från målet och går baklänges om det kör fast. Det är bra att sudda och försöka igen; det viktiga är att linjen håller sig inne på vägen."
      }
     }
    ]
@@ -32793,9 +32795,9 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-390",
-     "title": "Rita en struts och skriv några meningar om teckningen",
+     "title": "Rita ett bi och skriv några meningar om teckningen",
      "instruction": "Rita björnen med hjälp av stegen och skriv sedan tre meningar om din björn på raderna; börja med orden som redan står där.",
-     "core": "rita-steg-for-steg-g2390-9",
+     "core": "rita-steg-for-steg-g2390-8",
      "spare": true,
      "together": "Säg ett material i taget. Klassen har fem sekunder att peka på något i rummet som är gjort av det: trä, metall, plast, glas. Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen.",
      "script": {
@@ -32920,7 +32922,7 @@
      "type": "G2-380",
      "title": "Djurens anpassningar till livsmiljön",
      "instruction": "Skriv bokstaven för djuret som varje mening handlar om i meningens ruta; ett djur blir över.",
-     "core": "djurens-livsmiljoer-g2380-3",
+     "core": "djurens-livsmiljoer-g2380-4",
      "script": {
       "say": "”Varje mening berättar om ett djur som passar bra där det bor. Läs meningen och skriv bokstaven för rätt djur. Ett djur blir över.”",
       "first": "Fråga: ”Varför har en ekorre lång svans? Varför har en anka simhud?” Säg namnen på djuren på bladet. Läs den första meningen högt och hitta djuret tillsammans.",
@@ -32948,9 +32950,9 @@
      "minutes": 5,
      "point": "K:mazes",
      "type": "K-407",
-     "title": "Styr båten till nallen",
+     "title": "Styr kajaken till stugan",
      "instruction": "Hjälp båten att åka längs bäcken till nallen på bryggan. Rita en linje genom vattnet.",
-     "core": "labyrintpyssel-k407",
+     "core": "labyrintpyssel-k407-6",
      "spare": true,
      "together": "Säg ett djur och låt klassen svara vad som hjälper det där det bor: ”fisken” (gälar och fenor), ”ekorren” (vassa klor och lång svans), ”mullvaden” (breda framtassar). Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen.",
      "script": {
@@ -33152,7 +33154,7 @@
      "type": "G2-380",
      "title": "Djurens anpassningar till livsmiljön",
      "instruction": "Skriv bokstaven för djuret som varje mening handlar om i meningens ruta; ett djur blir över.",
-     "core": "djurens-livsmiljoer-g2380-4",
+     "core": "djurens-livsmiljoer-g2380-5",
      "script": {
       "say": "”Varje mening berättar om ett djur som passar bra där det bor. Läs meningen och skriv bokstaven för rätt djur. Ett djur blir över.”",
       "first": "Fråga: ”Varför har en ekorre lång svans? Varför har en anka simhud?” Säg namnen på djuren på bladet. Läs den första meningen högt och hitta djuret tillsammans.",
@@ -33212,9 +33214,9 @@
      "type": "G1-204",
      "title": "Sjunker eller flyter?",
      "instruction": "Dra ett streck från varje föremål till gruppen du tror det hör till.",
-     "core": "sortera-i-naturen-g1204",
-     "hard": "sortera-i-naturen-svar-g1204-7",
-     "easy": "sortera-i-naturen-latt-g1204-2",
+     "core": "sortera-i-naturen-g1204-2",
+     "hard": "sortera-i-naturen-svar-g1204-8",
+     "easy": "sortera-i-naturen-latt-g1204-3",
      "script": {
       "say": "”Titta på sakerna. Vad händer om man lägger dem i vatten? Flyter de eller sjunker de? Dra ett streck till rätt grupp.”",
       "first": "Fråga: ”Vad vet ni redan om vad som flyter?” Påminn om att det inte räcker att något är litet eller lätt; det beror på vad det är gjort av. Gör den första saken ihop. Ni prövar inget i vatten i dag.",
@@ -33440,9 +33442,9 @@
      "type": "G1-204",
      "title": "Sjunker eller flyter?",
      "instruction": "Dra ett streck från varje föremål till gruppen du tror det hör till.",
-     "core": "sortera-i-naturen-g1204-2",
-     "hard": "sortera-i-naturen-svar-g1204-8",
-     "easy": "sortera-i-naturen-latt-g1204-3",
+     "core": "sortera-i-naturen-g1204-3",
+     "hard": "sortera-i-naturen-svar-g1204-9",
+     "easy": "sortera-i-naturen-latt-g1204-4",
      "script": {
       "say": "”Titta på sakerna. Vad händer om man lägger dem i vatten? Flyter de eller sjunker de? Dra ett streck till rätt grupp.”",
       "first": "Fråga: ”Vad vet ni redan om vad som flyter?” Påminn om att det inte räcker att något är litet eller lätt; det beror på vad det är gjort av. Gör den första saken ihop. Ni prövar inget i vatten i dag.",
@@ -33558,9 +33560,9 @@
      "minutes": 5,
      "point": "K:mazes",
      "type": "K-407",
-     "title": "Styr kajaken till stugan",
+     "title": "Hjälp ankan att simma till badbollen",
      "instruction": "Hjälp båten att åka längs bäcken till nallen på bryggan. Rita en linje genom vattnet.",
-     "core": "labyrintpyssel-k407-6",
+     "core": "labyrintpyssel-k407-7",
      "spare": true,
      "together": "Säg ett sinne och låt klassen svara med kroppsdelen: ”syn” (ögonen), ”hörsel” (öronen), ”lukt” (näsan), ”smak” (tungan), ”känsel” (huden). Säg dem en gång till i en annan ordning. Tacka klassen för att de visade dig hur de arbetar.",
      "script": {
@@ -34430,9 +34432,9 @@
      "minutes": 5,
      "point": "K:mazes",
      "type": "K-407",
-     "title": "Hjälp ankan att simma till badbollen",
+     "title": "Hjälp sköldpaddan att simma till grodan",
      "instruction": "Hjälp båten att åka längs bäcken till nallen på bryggan. Rita en linje genom vattnet.",
-     "core": "labyrintpyssel-k407-7",
+     "core": "labyrintpyssel-k407-8",
      "spare": true,
      "together": "Säg en världsdel i taget och låt klassen svara med något de vet om den, till exempel ett djur eller ett land. Hinn med tre. Säg till sist alla världsdelar på bladet tillsammans. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
      "script": {
@@ -41400,6 +41402,796 @@
       "say": "”Ringa in de tre felen i den nedre bilden. Kryssa sedan i orden för de saker som har ändrats.”",
       "first": "Läs orden på bladet högt tillsammans. Visa hur man letar: en liten bit av den övre bilden, sedan samma bit av den nedre. Hitta det första felet tillsammans och leta upp dess ord.",
       "stuck": "Barnet lägger ett papper över halva bilden och letar i en halva i taget. Räkna tillsammans hur många fel barnet har hittat och hur många som fattas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv1-vecka-30",
+   "slug": "vikarielektion-svenska-ak-1-vecka-30",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 1: vecka 30",
+   "metaTitle": "Vikarielektion svenska åk 1, vecka 30: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 1, vecka 30 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Spåra bokstaven R r",
+     "instruction": "Spåra varje bokstav och skriv sedan bokstaven själv i slutet av raden. Börja vid den orangea pricken och följ pilarna.",
+     "core": "spara-bokstaver-k238-19-r",
+     "hard": "spara-bokstaver-svar-k238-70-k",
+     "easy": "spara-bokstaver-latt-k238-41-k",
+     "script": {
+      "say": "”Spåra varje bokstav. Börja vid den orangea pricken och följ pilarna. Skriv sedan bokstaven själv i slutet av raden.”",
+      "first": "Skriv bokstaven från bladet stort på tavlan och visa var du börjar och åt vilket håll du drar. Låt barnen skriva bokstaven i luften med fingret, stort, medan ni säger hur den går.",
+      "stuck": "Barnet följer bokstaven med fingret först och sedan med pennan. Visa startpricken igen och dra en gång tillsammans med barnet."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:syllable-vowel",
+     "type": "G1-329",
+     "title": "Vokalen är kungen: en vokal i varje stavelse",
+     "instruction": "Titta på exemplet. Bågarna visar stavelserna. Sätt en prick på vokalen i varje stavelse: en vokalkung i varje båge.",
+     "core": "dela-upp-ord-i-stavelser-former-g1329-5",
+     "hard": "dela-upp-ord-i-stavelser-svar-vinter-g1329-5",
+     "easy": "dela-upp-ord-i-stavelser-latt-blommor-g1329-5",
+     "script": {
+      "say": "”Bågarna under ordet visar stavelserna. Sätt en prick på vokalen i varje båge. Varje stavelse har en vokal: vokalen är kungen.”",
+      "first": "Skriv vokalerna på tavlan: a, o, u, å, e, i, y, ä, ö. Titta på exemplet överst på bladet tillsammans och visa att det finns en vokal i varje båge. Gör det första ordet tillsammans.",
+      "stuck": "Barnet säger stavelsen i bågen högt och letar efter en bokstav som finns i vokalraden på tavlan."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-339",
+     "title": "Läs och gör: instruktioner i två steg",
+     "instruction": "Varje mening säger två saker som du ska göra. Läs den till slutet innan du börjar och gör sedan båda stegen i bildraden.",
+     "core": "las-och-gor-bondgardsdjur-g1339",
+     "easy": "las-och-gor-latt-leksaker-g1339",
+     "script": {
+      "say": "”Varje mening säger två saker som ni ska göra. Läs hela meningen innan ni börjar, och gör sedan båda sakerna i bildraden.”",
+      "first": "Visa på tavlan vad orden betyder: ringa in, sätta ett kryss, stryka under, stryka över. Läs den första meningen högt tillsammans och gör båda stegen.",
+      "stuck": "Läs meningen tillsammans med barnet och fråga: ”Vad är det första du ska göra? Vad är det andra?” Barnet gör ett steg i taget."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-346",
+     "title": "Hitta på egna rimord",
+     "instruction": "Läs ordet bredvid varje bild. Kom på två ord som rimmar på det och skriv ett på varje rad.",
+     "core": "rimord-g1346",
+     "hard": "rimord-svar-g1346-13-att",
+     "easy": "rimord-latt-g1346-10-att",
+     "script": {
+      "say": "”Läs ordet bredvid varje bild. Kom på två riktiga ord som rimmar på det och skriv ett på varje rad.”",
+      "first": "Säg ett ord och låt klassen komma på rimord, till exempel dag: jag, lag, slag. Skriv dem på tavlan och visa att slutet är lika. Läs det första ordet på bladet tillsammans.",
+      "stuck": "Barnet säger ordet och byter ut det första ljudet mot andra ljud: b, d, f, h, l, m … Lyssna tillsammans: blir det ett riktigt ord?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv1-vecka-31",
+   "slug": "vikarielektion-svenska-ak-1-vecka-31",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 1: vecka 31",
+   "metaTitle": "Vikarielektion svenska åk 1, vecka 31: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 1, vecka 31 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-284",
+     "title": "Spåra och skriv ord",
+     "instruction": "Säg ordet till bilden. Spåra de streckade bokstäverna och skriv sedan ordet själv på de tomma raderna.",
+     "core": "spara-ord-faglar-k284-116",
+     "hard": "spara-ord-svar-faglar-k284-211",
+     "easy": "spara-ord-latt-faglar-k284-22",
+     "script": {
+      "say": "”Säg ordet till bilden. Spåra de streckade bokstäverna och skriv sedan ordet själv på de tomma raderna.”",
+      "first": "Gå igenom bilderna på bladet och läs orden tillsammans. Skriv det första ordet stort på tavlan och visa hur du spårar och sedan skriver av en bokstav i taget.",
+      "stuck": "Barnet följer en bokstav i taget med fingret, sedan med pennan. När det skriver själv, tittar det på det spårade ordet och skriver av en bokstav i taget."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:repeated-reading",
+     "type": "G1-786",
+     "title": "Läs tre gånger: med flyt och inlevelse",
+     "instruction": "Läs texten tre gånger. Fyll i en ring efter varje läsning. Vem säger det? Skriv en replik till.",
+     "core": "lasforstaelse-g1786",
+     "hard": "lasforstaelse-svar-g1786-11",
+     "easy": "lasforstaelse-latt-g1786-6",
+     "script": {
+      "say": "”Läs texten tre gånger och fyll i en ring efter varje gång. Visa sedan vem som säger vad, och skriv en replik till.”",
+      "first": "Läs texten högt medan alla följer raden med fingret. Läs den sedan tillsammans i kör. Gör den första uppgiften på bladet tillsammans.",
+      "stuck": "Läs en mening och låt barnet läsa samma mening efter dig. Ta sedan nästa."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-327",
+     "title": "Lägg stavelserna i rätt ordning",
+     "instruction": "Stavelserna har hamnat i fel ordning. Säg ordet till bilden, lägg stavelserna rätt och skriv hela ordet på raden.",
+     "core": "dela-upp-ord-i-stavelser-klader-g1327",
+     "hard": "dela-upp-ord-i-stavelser-svar-runt-huset-g1327",
+     "easy": "dela-upp-ord-i-stavelser-latt-koksredskap-g1327",
+     "script": {
+      "say": "”Stavelserna har hamnat i fel ordning. Säg vad bilden heter, lägg stavelserna i rätt ordning och skriv hela ordet på raden.”",
+      "first": "Skriv ett namn med stavelserna i fel ordning på tavlan, till exempel ja – Ma. Läs dem och lägg dem rätt tillsammans: Ma – ja. Gör den första bilden på bladet tillsammans.",
+      "stuck": "Barnet säger vad bilden heter och klappar ordet. Sedan letar det upp den stavelse som kommer först, och sedan nästa."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Från a till ö med snigeln till salladen",
+     "instruction": "Hjälp clownfisken att simma till korallen. Vid varje vägskäl går du till bubblan med nästa lilla bokstav.",
+     "core": "labyrintpyssel-k410-5",
+     "hard": "labyrintpyssel-svar-k410-9",
+     "easy": "labyrintpyssel-latt-k410-3",
+     "script": {
+      "say": "”Vid varje vägskäl går ni till nästa lilla bokstav i alfabetet: a, b, c och vidare.”",
+      "first": "Säg alfabetet tillsammans och skriv det med små bokstäver på tavlan. Leta upp a i labyrinten och gå till b tillsammans. Visa att vid varje vägskäl finns en bokstav som är rätt.",
+      "stuck": "Barnet säger bokstaven det står på och följer alfabetet på tavlan till nästa bokstav. Sedan letar det upp den vid vägskälet."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv1-vecka-32",
+   "slug": "vikarielektion-svenska-ak-1-vecka-32",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 1: vecka 32",
+   "metaTitle": "Vikarielektion svenska åk 1, vecka 32: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 1, vecka 32 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Spåra bokstaven A a",
+     "instruction": "Spåra varje bokstav och skriv sedan bokstaven själv i slutet av raden. Börja vid den orangea pricken och följ pilarna.",
+     "core": "spara-bokstaver-k238-2-a",
+     "hard": "spara-bokstaver-svar-k238-71-l",
+     "easy": "spara-bokstaver-latt-k238-42-l",
+     "script": {
+      "say": "”Spåra varje bokstav. Börja vid den orangea pricken och följ pilarna. Skriv sedan bokstaven själv i slutet av raden.”",
+      "first": "Skriv bokstaven från bladet stort på tavlan och visa var du börjar och åt vilket håll du drar. Låt barnen skriva bokstaven i luften med fingret, stort, medan ni säger hur den går.",
+      "stuck": "Barnet följer bokstaven med fingret först och sedan med pennan. Visa startpricken igen och dra en gång tillsammans med barnet."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:retell-and-lesson",
+     "type": "G1-581",
+     "title": "Återberätta en fabel: vad lär den oss?",
+     "instruction": "Läs fabeln. Återberätta den med hjälp av orden. Vad lär fabeln oss?",
+     "core": "lasforstaelse-g1581",
+     "hard": "lasforstaelse-svar-g1581-11",
+     "easy": "lasforstaelse-latt-g1581-6",
+     "script": {
+      "say": "”Läs fabeln. Berätta vad som händer först, sedan och till sist. Kryssa i vad fabeln vill lära oss.”",
+      "first": "Läs berättelsen på bladet högt. Fråga: ”Vilka är med? Vad händer först?” Gör den första uppgiften på bladet tillsammans.",
+      "stuck": "Läs berättelsen i små bitar. Efter varje bit berättar barnet med egna ord vad som hände."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:long-or-short-vowel",
+     "type": "G1-729",
+     "title": "Lång eller kort vokal?",
+     "instruction": "Säg vad bilden heter. Hör du en lång eller en kort vokal? Färglägg den långa pilen om vokalen är lång och den korta pilen om den är kort.",
+     "core": "fonologisk-medvetenhet-g1729-3",
+     "hard": "fonologisk-medvetenhet-svar-g1729-13",
+     "easy": "fonologisk-medvetenhet-latt-g1729-8",
+     "script": {
+      "say": "”Säg vad bilden heter. Lyssna på vokalen: är den lång eller kort? Färglägg den långa pilen om vokalen är lång och den korta pilen om den är kort.”",
+      "first": "Sidan Till läraren säger vad bilderna heter. Visa skillnaden på tavlan med ett ordpar: vit och vitt. Dra ut den långa vokalen, viiit, och klipp av den korta, vitt. Gör sedan den första bilden tillsammans.",
+      "stuck": "Säg ordet tillsammans med barnet två gånger: en gång med utdragen vokal och en gång kort. Fråga: ”Vilket låter som ordet?”"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-346",
+     "title": "Hitta på egna rimord",
+     "instruction": "Läs ordet bredvid varje bild. Kom på två ord som rimmar på det och skriv ett på varje rad.",
+     "core": "rimord-g1346-2-att",
+     "hard": "rimord-svar-g1346-14-att",
+     "easy": "rimord-latt-g1346-11-att",
+     "script": {
+      "say": "”Läs ordet bredvid varje bild. Kom på två riktiga ord som rimmar på det och skriv ett på varje rad.”",
+      "first": "Säg ett ord och låt klassen komma på rimord, till exempel dag: jag, lag, slag. Skriv dem på tavlan och visa att slutet är lika. Läs det första ordet på bladet tillsammans.",
+      "stuck": "Barnet säger ordet och byter ut det första ljudet mot andra ljud: b, d, f, h, l, m … Lyssna tillsammans: blir det ett riktigt ord?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv2-vecka-30",
+   "slug": "vikarielektion-svenska-ak-2-vecka-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 2: vecka 30",
+   "metaTitle": "Vikarielektion svenska åk 2, vecka 30: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 2, vecka 30 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-260",
+     "title": "Skriv ordet utan ordbank",
+     "instruction": "Ingen ordbank. Säg ordet och skriv det på raden.",
+     "core": "skriv-ordet-saker-som-flyger-g1260-3",
+     "hard": "skriv-ordet-svar-musik-g1260-3",
+     "easy": "skriv-ordet-latt-former-g1260-3",
+     "script": {
+      "say": "”Nu finns ingen ordbank. Säg ordet, lyssna på ljuden och skriv ordet på raden.”",
+      "first": "Gå igenom bilderna tillsammans och bestäm vad de heter. Skriv ett ord på tavlan medan ni ljudar det tillsammans, ett ljud i taget.",
+      "stuck": "Säg ordet långsamt med barnet, ljud för ljud, och låt det skriva en bokstav för varje ljud. Stavningen behöver inte bli helt rätt; det viktiga är att barnet ljudar sig fram."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:compound-or-two-words",
+     "type": "G2-001",
+     "title": "Ihop eller isär? Se upp för särskrivning",
+     "instruction": "Läs meningen högt. Ringa in ordet som är rätt skrivet.",
+     "core": "stavningsregler-g2001-2",
+     "hard": "stavningsregler-svar-g2001-12",
+     "easy": "stavningsregler-latt-g2001-7",
+     "script": {
+      "say": "”Läs meningen högt. Är det en sak med ett eget namn? Då skrivs orden ihop. Ringa in ordet som är rätt skrivet.”",
+      "first": "Skriv ”snabbmat” och ”snabb mat” på tavlan. Fråga: ”Vilket kan man köpa på väg hem? Vilket låter som mat som springer fort?” Mellanrummet ändrar vad det betyder. Gör den första uppgiften på bladet tillsammans.",
+      "stuck": "Barnet säger orden högt. Hörs de som ett enda ord utan paus skrivs de ihop."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:rhyme-repeat-and-beat",
+     "type": "G2-768",
+     "title": "Dikten låter: rim, rytm och upprepning",
+     "instruction": "Läs dikten högt och klappa takten. Skriv rimorden och hitta på egna rim.",
+     "core": "lasforstaelse-g2768-3",
+     "hard": "lasforstaelse-svar-g2768-13",
+     "easy": "lasforstaelse-latt-g2768-8",
+     "script": {
+      "say": "”Läs dikten en gång tyst och en gång högt med din kompis, och klappa takten. Skriv sedan rimorden och hitta på egna rim.”",
+      "first": "Läs dikten högt, en rad i taget, och låt klassen läsa efter. Fråga: ”Vilka ord låter lika på slutet?” Gör den första uppgiften på bladet tillsammans.",
+      "stuck": "Läs två rader högt för barnet och dra ut på det sista ordet i varje rad. Låter de lika? Då rimmar de."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:drawing",
+     "type": "G2-391",
+     "title": "Rita en ekorre ur minnet",
+     "instruction": "Titta på fjärilen, vik pappret bakåt längs den streckade linjen så att du inte ser den och rita den ur minnet i den stora rutan.",
+     "core": "rita-steg-for-steg-g2391-10",
+     "hard": "rita-steg-for-steg-svar-g2391-14",
+     "easy": "rita-steg-for-steg-latt-g2391-3",
+     "script": {
+      "say": "”Titta noga på bilden i en minut. Vik sedan bort den så att du inte ser den, och rita det du minns.”",
+      "first": "Titta tillsammans och säg vad ni ser: former, streck, prickar, vad som är störst. Visa hur man viker pappret bakåt längs den streckade linjen. Vänta tills alla har vikt.",
+      "stuck": "Barnet får vika fram bilden och titta en gång till, vika bort den och rita vidare. Fråga: ”Vilken form var störst?”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv2-vecka-31",
+   "slug": "vikarielektion-svenska-ak-2-vecka-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 2: vecka 31",
+   "metaTitle": "Vikarielektion svenska åk 2, vecka 31: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 2, vecka 31 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-327",
+     "title": "Lägg stavelserna i rätt ordning",
+     "instruction": "Stavelserna har hamnat i fel ordning. Säg ordet till bilden, lägg stavelserna rätt och skriv hela ordet på raden.",
+     "core": "dela-upp-ord-i-stavelser-koksredskap-g1327-4",
+     "hard": "dela-upp-ord-i-stavelser-svar-camping-g1327-3",
+     "easy": "dela-upp-ord-i-stavelser-latt-var-g1327-3",
+     "script": {
+      "say": "”Stavelserna har hamnat i fel ordning. Säg vad bilden heter, lägg stavelserna i rätt ordning och skriv hela ordet på raden.”",
+      "first": "Skriv ett namn med stavelserna i fel ordning på tavlan, till exempel ja – Ma. Läs dem och lägg dem rätt tillsammans: Ma – ja. Gör den första bilden på bladet tillsammans.",
+      "stuck": "Barnet säger vad bilden heter och klappar ordet. Sedan letar det upp den stavelse som kommer först, och sedan nästa."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:mystery-animal",
+     "type": "G2-343",
+     "title": "Vem är jag? Gåtor om djur",
+     "instruction": "Läs de fem ledtrådarna på varje kort. Hitta djuret i bildbanken, skriv dess namn på raden och rita det i rutan.",
+     "core": "faktablad-om-djur-skogsdjur-g2343",
+     "script": {
+      "say": "”Läs de fem ledtrådarna på varje kort. Hitta djuret i bildbanken, skriv dess namn på raden och rita det i rutan.”",
+      "first": "Läs djurens namn i bildbanken högt tillsammans. Läs sedan det första kortet, en ledtråd i taget, och stryk på tavlan de djur som inte passar.",
+      "stuck": "Barnet läser en ledtråd i taget och stryker över de djur i bildbanken som inte passar. Det som blir kvar är svaret."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:hard-and-soft-vowels",
+     "type": "G2-719",
+     "title": "Hårda och mjuka vokaler",
+     "instruction": "Skriv in de hårda och de mjuka vokalerna i ringarna. Läs ordet och ringa in vokalen efter k eller g. Kryssa i om k eller g låter hårt eller mjukt.",
+     "core": "stavningsregler-g2719-2",
+     "hard": "stavningsregler-svar-g2719-10",
+     "easy": "stavningsregler-latt-g2719-7",
+     "script": {
+      "say": "”Skriv de hårda och de mjuka vokalerna i ringarna. Läs ordet och ringa in vokalen efter k eller g. Kryssa i om k eller g låter hårt eller mjukt.”",
+      "first": "Skriv på tavlan: hårda vokaler a, o, u, å; mjuka vokaler e, i, y, ä, ö. Visa: före en hård vokal låter k som k, före en mjuk vokal låter k som tj. Gör det första ordet på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
+      "stuck": "Barnet letar upp vokalen efter k eller g och tittar på listan på tavlan: hård eller mjuk? Säg sedan ordet högt tillsammans."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "title": "Vad har ändrats? Kryssa i orden",
+     "instruction": "Ringa in de 3 felen i den nedre bilden och kryssa sedan i orden för de saker som har ändrats.",
+     "core": "finn-fem-fel-g1414-10",
+     "hard": "finn-fem-fel-svar-g1414-18",
+     "easy": "finn-fem-fel-latt-g1414-4",
+     "script": {
+      "say": "”Ringa in de tre felen i den nedre bilden. Kryssa sedan i orden för de saker som har ändrats.”",
+      "first": "Läs orden på bladet högt tillsammans. Visa hur man letar: en liten bit av den övre bilden, sedan samma bit av den nedre. Hitta det första felet tillsammans och leta upp dess ord.",
+      "stuck": "Barnet lägger ett papper över halva bilden och letar i en halva i taget. Räkna tillsammans hur många fel barnet har hittat och hur många som fattas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv2-vecka-32",
+   "slug": "vikarielektion-svenska-ak-2-vecka-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 2: vecka 32",
+   "metaTitle": "Vikarielektion svenska åk 2, vecka 32: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 2, vecka 32 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-260",
+     "title": "Skriv ordet utan ordbank",
+     "instruction": "Ingen ordbank. Säg ordet och skriv det på raden.",
+     "core": "skriv-ordet-kok-sv-g1260-4",
+     "hard": "skriv-ordet-svar-djur-sv-g1260-4",
+     "easy": "skriv-ordet-latt-klassrum-s-v-g1260-4",
+     "script": {
+      "say": "”Nu finns ingen ordbank. Säg ordet, lyssna på ljuden och skriv ordet på raden.”",
+      "first": "Gå igenom bilderna tillsammans och bestäm vad de heter. Skriv ett ord på tavlan medan ni ljudar det tillsammans, ett ljud i taget.",
+      "stuck": "Säg ordet långsamt med barnet, ljud för ljud, och låt det skriva en bokstav för varje ljud. Stavningen behöver inte bli helt rätt; det viktiga är att barnet ljudar sig fram."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:text-features",
+     "type": "G2-738",
+     "title": "Hitta fakta i en faktabok",
+     "instruction": "Läs frågorna. Titta i innehållet och skriv på vilken sida du ska leta. Läs sidan i faktaboken och skriv svaret.",
+     "core": "lasforstaelse-g2738",
+     "hard": "lasforstaelse-svar-g2738-11",
+     "easy": "lasforstaelse-latt-g2738-6",
+     "script": {
+      "say": "”Läs frågorna. Titta i innehållet och skriv på vilken sida ni ska leta. Läs sidan i faktaboken och skriv svaret.”",
+      "first": "Faktabokens sidor kommer efter frågesidan i utskriften; dela ut dem tillsammans. Visa innehållsförteckningen och läs den högt. Läs den första frågan och leta upp sidan tillsammans. Den sista sidan, Till läraren, är bara för dig.",
+      "stuck": "Läs frågan med barnet och fråga: ”Vilket ord i frågan finns också i innehållet?” Sedan bläddrar barnet till den sidan och läser."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:sj-sound",
+     "type": "G2-720",
+     "title": "Sj-ljudet: sj, sk, skj och stj",
+     "instruction": "Säg vad bilden föreställer. Skriv sj, sk, skj eller stj i luckan. Skriv sedan hela ordet i rätt ruta.",
+     "core": "bokstavskombinationer-g2720",
+     "hard": "bokstavskombinationer-svar-g2720-4",
+     "easy": "bokstavskombinationer-latt-g2720-3",
+     "script": {
+      "say": "”Säg vad bilden föreställer. Skriv sj, sk, skj eller stj i luckan. Skriv sedan hela ordet i rätt ruta.”",
+      "first": "Skriv på tavlan: sj-ljudet kan stavas sj, sk, skj eller stj. Säg några ord tillsammans och lyssna efter sj-ljudet. Gå igenom bilderna på bladet och bestäm vad de heter. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
+      "stuck": "Barnet säger ordet högt och prövar att skriva det. Ser det bekant ut? Det kan leta i en bok i klassrummet efter ordet."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-342",
+     "title": "Läs och rita",
+     "instruction": "Läs varje mening noga. Rita sedan i rutan precis det som det står.",
+     "core": "las-och-gor-frukter-g1342-3",
+     "hard": "las-och-gor-svar-i-snabbkopet-g1342-3",
+     "easy": "las-och-gor-latt-skogsdjur-g1342-3",
+     "script": {
+      "say": "”Läs varje mening noga. Rita sedan i rutan precis det som står.”",
+      "first": "Läs den första meningen högt tillsammans. Fråga: ”Vad ska ni rita? Hur många? Var?” Rita en enkel version på tavlan; det behöver inte vara fint, bara rätt.",
+      "stuck": "Läs meningen tillsammans med barnet och ringa in talet. Barnet ritar enkelt och räknar det som är ritat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv2-vecka-33",
+   "slug": "vikarielektion-svenska-ak-2-vecka-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 2: vecka 33",
+   "metaTitle": "Vikarielektion svenska åk 2, vecka 33: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 2, vecka 33 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-327",
+     "title": "Lägg stavelserna i rätt ordning",
+     "instruction": "Stavelserna har hamnat i fel ordning. Säg ordet till bilden, lägg stavelserna rätt och skriv hela ordet på raden.",
+     "core": "dela-upp-ord-i-stavelser-faglar-2-g1327-5",
+     "hard": "dela-upp-ord-i-stavelser-svar-leksaker-g1327-4",
+     "easy": "dela-upp-ord-i-stavelser-latt-blommor-g1327-4",
+     "script": {
+      "say": "”Stavelserna har hamnat i fel ordning. Säg vad bilden heter, lägg stavelserna i rätt ordning och skriv hela ordet på raden.”",
+      "first": "Skriv ett namn med stavelserna i fel ordning på tavlan, till exempel ja – Ma. Läs dem och lägg dem rätt tillsammans: Ma – ja. Gör den första bilden på bladet tillsammans.",
+      "stuck": "Barnet säger vad bilden heter och klappar ordet. Sedan letar det upp den stavelse som kommer först, och sedan nästa."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:compare-two-animals",
+     "type": "G2-342",
+     "title": "Jämför två djur: lika och olika",
+     "instruction": "Läs båda faktabladen. Ringa in lika eller olika för varje faktauppgift. Skriv sedan två saker som är lika och två som är olika.",
+     "core": "faktablad-om-djur-skogsdjur-g2342",
+     "script": {
+      "say": "”Läs båda faktabladen. Ringa in lika eller olika för varje fakta. Skriv sedan två saker som är lika och två som är olika.”",
+      "first": "Läs de två faktabladen högt tillsammans, rad för rad. Jämför den första raden: står det samma sak hos båda djuren? Ringa in lika eller olika tillsammans.",
+      "stuck": "Barnet lägger fingrarna på samma rad i båda faktabladen och läser dem efter varandra: är det samma ord?"
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724",
+     "title": "Ord med två betydelser",
+     "instruction": "Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.",
+     "core": "bildordforrad-g2724-4",
+     "hard": "bildordforrad-svar-g2724-14",
+     "easy": "bildordforrad-latt-g2724-9",
+     "script": {
+      "say": "”Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.”",
+      "first": "Säg ett ord med två betydelser och två meningar till: ”Jag har ont i benet” och ”Hunden gnager på ett ben.” Visa att meningen avgör betydelsen. Läs den första meningen på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
+      "stuck": "Läs meningen med barnet och fråga: ”Vad handlar meningen om?” Sedan jämför barnet med de två bilderna."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:compound-words",
+     "type": "G2-331",
+     "title": "Para ihop halvorna: två bilder, ett ord",
+     "instruction": "Dra ett streck från varje första bild till den bild som gör ordet färdigt. Skriv sedan det nya ordet på raden bredvid den första bilden.",
+     "core": "sammansatta-ord-g2331",
+     "easy": "sammansatta-ord-latt-g2331-2",
+     "script": {
+      "say": "”Dra ett streck från varje första bild till den bild som gör ordet färdigt. Skriv sedan det nya ordet på raden.”",
+      "first": "Skriv ”fot” och ”boll” på tavlan. Fråga: ”Vilket ord blir det om vi sätter ihop dem?” Skriv fotboll i ett enda ord. Gå igenom bilderna på bladet, säg vad de heter och para ihop det första ordet tillsammans.",
+      "stuck": "Barnet säger den första bilden och provar en bild i taget efter den: låter det som ett riktigt ord? Visa att det nya ordet skrivs ihop."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-30",
+   "slug": "vikarielektion-svenska-ak-3-vecka-30",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 30",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 30: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 30 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:m-or-mm",
+     "type": "G2-708",
+     "title": "M eller mm? Hem och hemma",
+     "instruction": "Läs meningen. Skriv m eller mm i luckan.",
+     "core": "stavningsregler-g2708-5",
+     "hard": "stavningsregler-svar-g2708-11",
+     "script": {
+      "say": "”Läs meningen. Skriv m eller mm i luckan.”",
+      "first": "Läs rutan överst på bladet högt: ett m i slutet av ordet, rum, hem; två m när en vokal kommer efter, rummet, hemma. Gör den första meningen tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i två nivåer, inte i en lättare. Hjälp den som behöver det att komma igång med de första uppgifterna.",
+      "stuck": "Barnet säger ordet högt. Kommer det en vokal efter m-ljudet, skriver det mm; slutar ordet på m, skriver det ett m. Läs rutan överst igen tillsammans."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:main-idea-key-details",
+     "type": "G3-672",
+     "title": "Vad handlar stycket om? Huvudtanken",
+     "instruction": "Läs texten. Välj en rubrik till varje stycke och skriv en detalj ur det.",
+     "core": "lasforstaelse-g3672-2",
+     "hard": "lasforstaelse-svar-g3672-12",
+     "easy": "lasforstaelse-latt-g3672-7",
+     "script": {
+      "say": "”Läs ett stycke i taget och fråga dig: Vad handlar hela stycket om? Välj en rubrik till varje stycke och skriv en detalj ur det.”",
+      "first": "Läs det första stycket på bladet högt. Fråga: ”Vad handlar alla meningarna om?” Skriv klassens svar på tavlan och pröva det mot varje mening. Gör sedan den första uppgiften tillsammans.",
+      "stuck": "Barnet läser stycket en gång till och säger med egna ord vad det handlar om, innan det svarar på bladet."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-717",
+     "title": "Obestämd och bestämd form: en katt och katten",
+     "instruction": "Läs ordet under bilden. Skriv ordet i bestämd form på raden: en hund, hunden, ett barn, barnet. Fyll till sist i meningarna.",
+     "core": "ordklasser-g2717-5",
+     "hard": "ordklasser-svar-g2717-12",
+     "script": {
+      "say": "”Läs ordet under bilden. Skriv ordet i bestämd form på raden: en hund blir hunden, ett barn blir barnet. Fyll till sist i meningarna.”",
+      "first": "Skriv på tavlan: en hund – hunden, ett barn – barnet. Visa regeln: en-ord får -en eller -n, ett-ord får -et eller -t. Gör det första ordet på bladet tillsammans. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i två nivåer, inte i en lättare. Hjälp den som behöver det att komma igång med de första uppgifterna.",
+      "stuck": "Barnet säger en eller ett före ordet. Sedan prövar det: en-ord får -en, ett-ord får -et. Slutar ordet på en vokal räcker -n eller -t."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-379",
+     "title": "Logikpussel med två saker per barn",
+     "instruction": "Varje barn har en bild ur varje samling. Använd ledtrådarna som binder ihop samlingarna för att fylla i alla tre rutnäten.",
+     "core": "logikpussel-husdjur-g3379",
+     "hard": "logikpussel-svar-djurparksdjur-g3379",
+     "easy": "logikpussel-latt-bondgardsdjur-g3379",
+     "script": {
+      "say": "”Varje barn har två saker, en ur varje samling. Läs ledtrådarna. Sätt kryss där det inte kan stämma och bock där det måste stämma, i alla tre rutnäten.”",
+      "first": "Visa de tre rutnäten på bladet: två visar vad barnen har, och ett visar vilka saker som hör ihop. Läs den första ledtråden högt och sätt bocken tillsammans. Visa att en bock ger kryss i resten av raden och kolumnen.",
+      "stuck": "Eleven letar efter ledtråden som säger att två saker hör ihop: vet man vem som har den ena, vet man också vem som har den andra. Fyll i det i nästa rutnät."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-31",
+   "slug": "vikarielektion-svenska-ak-3-vecka-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 31",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 31: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 31 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:capital-or-small-letter",
+     "type": "G3-769",
+     "title": "Stor eller liten bokstav? Namn, dagar och månader",
+     "instruction": "Skriv de sexton orden rätt i rätt ruta. Skriv meningarna rätt.",
+     "core": "stor-bokstav-och-skiljetecken-g3769-3",
+     "hard": "stor-bokstav-och-skiljetecken-svar-g3769-13",
+     "easy": "stor-bokstav-och-skiljetecken-latt-g3769-8",
+     "script": {
+      "say": "”Namn, platser och gator skrivs med stor bokstav. Dagar, månader och högtider skrivs med liten bokstav. Skriv orden rätt i rätt ruta och skriv sedan meningarna eller texten rätt.”",
+      "first": "Skriv två rubriker på tavlan: Stor bokstav (namn, platser, gator) och Liten bokstav (dagar, månader, högtider). Sortera tillsammans: Omar, måndag, Malmö, juli. Visa att en mening alltid börjar med stor bokstav, också när första ordet är en dag. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
+      "stuck": "Barnet frågar sig: är det namnet på en person, en plats eller en gata? Då stor bokstav. Är det en dag, en månad eller en högtid? Då liten."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:book-review",
+     "type": "G3-780",
+     "title": "Tipsa om en bok: en bokrecension",
+     "instruction": "Skriv om en bok du har läst under rubrikerna. Rita framsidan och färglägg stjärnorna.",
+     "core": "skriv-till-bilden-g3780",
+     "hard": "skriv-till-bilden-svar-g3780-3",
+     "easy": "skriv-till-bilden-latt-g3780-2",
+     "script": {
+      "say": "”Tipsa om en bok du har läst. Skriv titeln och vad boken handlar om, men avslöja inte slutet. Skriv vad du tyckte och varför, rita framsidan och färglägg stjärnorna.”",
+      "first": "Fråga några barn om en bok de tyckte om. Visa delarna på bladet: titel, författare, vad boken handlar om och vad du tyckte och varför. Säg en kort recension själv som exempel. Barnet får välja vilken bok som helst, också en bilderbok eller en bok som någon har läst högt. Det finns inget facit.",
+      "stuck": "Barnet som inte kommer på en bok väljer en bok det minns, en saga det kan eller en bok ur klassrummets bokhylla. Vet det inte vem som har skrivit boken, får raden vara tom."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:story-evidence",
+     "type": "G3-738",
+     "title": "Svaret står i texten eller mellan raderna",
+     "instruction": "Läs texten. Skriv svaret på varje fråga med frågans färg. Stryk under ledtråden i texten med samma färg.",
+     "core": "lasforstaelse-g3738-4",
+     "hard": "lasforstaelse-svar-g3738-10",
+     "script": {
+      "say": "”Läs texten. Svara på varje fråga med frågans färg och stryk under ledtråden i texten med samma färg. Ibland står svaret i texten. Ibland får du tänka själv, då står svaret mellan raderna.”",
+      "first": "Skriv på tavlan: Svaret står i texten. Tänk själv, svaret står mellan raderna. Läs texten högt en gång medan barnen följer med. Gör den första frågan tillsammans: leta upp meningen som svarar och stryk under den. Ta sedan en fråga om hur någon känner sig eller varför något händer och fråga: ”Vad i texten får oss att tro det?” Barnen behöver färgpennor. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i två nivåer, inte i en lättare. Hjälp den som behöver det att komma igång med de första uppgifterna.",
+      "stuck": "Läs frågan med barnet och fråga: ”Var i texten handlar det om det här?” Barnet läser den delen högt och letar efter frågans ord. Står svaret inte där, frågar du: ”Hur vet du det? Vilken mening visar det?”"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344",
+     "title": "Logikpussel med ja-, nej- och antingen-eller-ledtrådar",
+     "instruction": "Ja ger en bock, nej ger ett kryss och antingen-eller stryker den tredje bilden. Gör rutnätet färdigt och ringa sedan in varje svar.",
+     "core": "logikpussel-djurparksdjur-g2344-2",
+     "hard": "logikpussel-svar-bondgardsdjur-g2344-2",
+     "easy": "logikpussel-latt-husdjur-g2344-2",
+     "script": {
+      "say": "”Tre barn har var sitt djur eller var sin sak. Läs ledtrådarna. Sätt kryss där det inte kan stämma och bock där det måste stämma. Ringa sedan in vad varje barn har.”",
+      "first": "Läs den första ledtråden högt och sätt krysset tillsammans. Visa att det bara kan bli en bock i varje rad och en i varje kolumn. När två rutor i en rad är kryssade är den tredje svaret.",
+      "stuck": "Eleven läser en ledtråd i taget och sätter krysset direkt. Leta sedan efter en rad där bara en ruta är tom."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-32",
+   "slug": "vikarielektion-svenska-ak-3-vecka-32",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 32",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 32: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 32 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:compound-words",
+     "type": "G2-332",
+     "title": "Orddetektiven: vilka ord är sammansatta?",
+     "instruction": "Tolv ord, sex av dem är sammansatta av två ord. Ringa in de sex sammansatta orden och skriv deras två delar på raderna.",
+     "core": "sammansatta-ord-g2332",
+     "hard": "sammansatta-ord-svar-g2332-3",
+     "script": {
+      "say": "”Läs orden. Sex av dem är gjorda av två ord. Ringa in de sex orden och skriv de två delarna på raderna.”",
+      "first": "Skriv ”fotboll” och ”måla” på tavlan. Fråga: ”I vilket ord hittar ni två ord?” Dela fotboll: fot + boll. Läs alla orden på bladet högt tillsammans och hitta det första sammansatta ordet. Det här bladet finns bara i två nivåer, inte i en lättare. Hjälp den som behöver det att komma igång med de första uppgifterna.",
+      "stuck": "Barnet täcker slutet av ordet med fingret och läser början: är det ett riktigt ord? Läs sedan slutet: är det också ett ord? Då är ordet sammansatt."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:write-for-a-reader",
+     "type": "G3-784",
+     "title": "Tänk på mottagaren när du skriver på nätet",
+     "instruction": "Kryssa i rätt ruta för de sex meddelandena. Skriv om två så att de blir vänliga och tydliga.",
+     "core": "kanslor-g3784",
+     "hard": "kanslor-svar-g3784-7",
+     "easy": "kanslor-latt-g3784-3",
+     "script": {
+      "say": "”Läs meddelandena. Kryssa i om varje meddelande är vänligt och tydligt, kan missförstås eller är sårande. Skriv sedan om två av meddelandena som inte var vänliga och tydliga, så att de blir det. På det svåraste bladet skriver du om ett.”",
+      "first": "Skriv Jaha. på tavlan och fråga: ”Hur låter det? Glad, sur eller uttråkad?” Visa att den som läser inte ser ditt ansikte eller hör din röst, så ett kort meddelande kan missförstås. Skriv om det tillsammans, till exempel: Vad roligt, berätta mer! Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
+      "stuck": "Barnet läser meddelandet högt med olika röster. Kan det låta elakt med fel röst, kan det missförstås. Gör det någon ledsen hur man än läser det, är det sårande."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:prepare-reading-aloud",
+     "type": "G3-737",
+     "title": "Läsa med flyt och inlevelse",
+     "instruction": "Läs texten flera gånger. Stycke 1 har läsbågar, i stycke 2 läser du själv i fraser. Ringa in vem som säger repliken. Be en kompis lyssna och färglägga stjärnor.",
+     "core": "lasforstaelse-g3737-3",
+     "hard": "lasforstaelse-svar-g3737-12",
+     "easy": "lasforstaelse-latt-g3737-8",
+     "script": {
+      "say": "”Läs texten flera gånger, först tyst för dig själv och sedan högt för en kompis. Läs orden under en läsbåge i ett andetag och gör en liten paus vid punkt. Ringa in vem som säger repliken. Kompisen som lyssnar färglägger stjärnorna.”",
+      "first": "Läs texten högt för klassen en gång, lugnt och med inlevelse, medan barnen följer med på bladet. Visa läsbågarna: orden under en båge läses i ett andetag. Visa att ett pratminus betyder att någon säger något, och läs en replik med personens röst. På det svåraste bladet ritar barnet först egna läsbågar under stycke 2. Dela sedan in klassen två och två vid bänkarna; de turas om att läsa och lyssna, med låg röst. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
+      "stuck": "Läs första stycket tillsammans med barnet, båge för båge, och låt barnet läsa samma rader efter dig. För replikerna letar barnet upp meningen i texten och läser orden efter den: där står vem som säger den."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-379",
+     "title": "Logikpussel med två saker per barn",
+     "instruction": "Varje barn har en bild ur varje samling. Använd ledtrådarna som binder ihop samlingarna för att fylla i alla tre rutnäten.",
+     "core": "logikpussel-bondgardsdjur-g3379-2",
+     "hard": "logikpussel-svar-leksaker-g3379-2",
+     "easy": "logikpussel-latt-frukter-g3379-2",
+     "script": {
+      "say": "”Varje barn har två saker, en ur varje samling. Läs ledtrådarna. Sätt kryss där det inte kan stämma och bock där det måste stämma, i alla tre rutnäten.”",
+      "first": "Visa de tre rutnäten på bladet: två visar vad barnen har, och ett visar vilka saker som hör ihop. Läs den första ledtråden högt och sätt bocken tillsammans. Visa att en bock ger kryss i resten av raden och kolumnen.",
+      "stuck": "Eleven letar efter ledtråden som säger att två saker hör ihop: vet man vem som har den ena, vet man också vem som har den andra. Fyll i det i nästa rutnät."
      }
     }
    ]

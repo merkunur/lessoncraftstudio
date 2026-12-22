@@ -2499,7 +2499,7 @@
     },
     {
      "part": 3,
-     "slot": 3,
+     "slot": 4,
      "unit": "sv-f-sv-spraklekar",
      "unitSlug": "spraklekar-rim-stavelser-och-ljud-forskoleklass",
      "lesson": 2,
@@ -2510,7 +2510,7 @@
     },
     {
      "part": 4,
-     "slot": 4,
+     "slot": 5,
      "unit": "sv-f-sv-spraklekar",
      "unitSlug": "spraklekar-rim-stavelser-och-ljud-forskoleklass",
      "lesson": 3,
@@ -2518,6 +2518,15 @@
      "title": "Första ljudet i ordet",
      "type": "K-221",
      "tasks": 3
+    }
+   ],
+   "notBuilt": [
+    {
+     "slot": 3,
+     "unit": "sv-f-sv-spraklekar",
+     "lesson": 1,
+     "key": "K:rhyme",
+     "title": "Höra rim"
     }
    ],
    "forms": {
@@ -6838,6 +6847,17 @@
     {
      "part": 7,
      "slot": 7,
+     "unit": "sv-1-sv-rim-stavelser",
+     "unitSlug": "rim-stavelser-och-lasflyt-ak-1",
+     "lesson": 1,
+     "key": "1:rhyming#rimkedjor",
+     "title": "Rimkedjor: gör rimmet färdigt",
+     "type": "G1-344",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
      "unit": "sv-1-sv-bokstaver-ljud-4",
      "unitSlug": "bokstaver-och-ljud-g-y-p-b-o-och-de-ovanliga-ak-1",
      "lesson": 1,
@@ -6847,8 +6867,8 @@
      "tasks": 2
     },
     {
-     "part": 8,
-     "slot": 8,
+     "part": 9,
+     "slot": 9,
      "unit": "sv-1-sv-skriva-egna-texter",
      "unitSlug": "skriva-egna-texter-ak-1",
      "lesson": 1,
@@ -6858,8 +6878,19 @@
      "tasks": 2
     },
     {
-     "part": 9,
-     "slot": 9,
+     "part": 10,
+     "slot": 10,
+     "unit": "sv-1-sv-lasa-meningar",
+     "unitSlug": "lasa-meningar-och-folja-instruktioner-ak-1",
+     "lesson": 2,
+     "key": "1:read-and-follow#instruktioner-i-tva-steg",
+     "title": "Läs och gör: instruktioner i två steg",
+     "type": "G1-339",
+     "tasks": 2
+    },
+    {
+     "part": 11,
+     "slot": 11,
      "unit": "sv-1-sv-faktatexter-lasfixare",
      "unitSlug": "lasa-for-att-lara-faktatexter-och-lasfixare-ak-1",
      "lesson": 1,
@@ -6867,11 +6898,22 @@
      "title": "Berättelse eller faktatext?",
      "type": "G1-744",
      "tasks": 2
+    },
+    {
+     "part": 12,
+     "slot": 12,
+     "unit": "sv-1-sv-berattelser-pjas",
+     "unitSlug": "berattelser-kanslor-och-en-liten-pjas-ak-1",
+     "lesson": 2,
+     "key": "1:retell-and-lesson",
+     "title": "Återberätta en fabel: vad lär den oss?",
+     "type": "G1-581",
+     "tasks": 2
     }
    ],
    "forms": {
     "A": {
-     "pages": 5,
+     "pages": 6,
      "cards": [
       [
        "b08339293c26ac96",
@@ -6898,6 +6940,10 @@
        "aa93825f38f0c235"
       ],
       [
+       "67fcd07b559e05af",
+       "a212504c8ad92e20"
+      ],
+      [
        "b1045fbbb314975a",
        "78df2ad535060b88"
       ],
@@ -6906,8 +6952,16 @@
        "04965da50215b0f6"
       ],
       [
+       "1128b4a576fde17f",
+       "78c1760ac6ee5f13"
+      ],
+      [
        "30328d33be553b73",
        "14a11952b1c965b6"
+      ],
+      [
+       "533fec8c4aa4eae0",
+       "9c99659d5a5383a1"
       ]
      ],
      "tasks": [
@@ -6936,6 +6990,10 @@
        "154fa313748916e5"
       ],
       [
+       "de599de96739b51c",
+       "eac9f5573f6e2897"
+      ],
+      [
        "4b314ab3e87f2865",
        "73e1a3705493398f"
       ],
@@ -6944,8 +7002,16 @@
        "73b78bfcd6fc5714"
       ],
       [
+       "ea995197f163787d",
+       "07560edd88fb43b8"
+      ],
+      [
        "193ba39b31bc942b",
        "fa30e765ce5f4745"
+      ],
+      [
+       "74d97682764c4ea7",
+       "6447f21fac57c04d"
       ]
      ],
      "more": [
@@ -7009,6 +7075,18 @@
       ],
       [
        [
+        "wa:d3884812397cc7e7",
+        "tk:fe6472d20dd11b11",
+        "pa:3bedca41d09f7ef0"
+       ],
+       [
+        "wa:ae916b646cfa5e07",
+        "tk:1a497811632e82e4",
+        "pa:2d585740c85a6d5a"
+       ]
+      ],
+      [
+       [
         "tk:93c47b419c4b8bce"
        ],
        [
@@ -7027,12 +7105,33 @@
       ],
       [
        [
+        "wa:bd4ee5f47510752b",
+        "tk:3b022e7d4deb47c5"
+       ],
+       [
+        "wa:6815fc3e09784699",
+        "tk:e6313f8a3eb5e839"
+       ]
+      ],
+      [
+       [
         "wa:2c8870db2be95c6f",
         "tk:86a66570adcafd9a"
        ],
        [
         "wa:29696fbb4da70532",
         "tk:ebd7e130534cc99c"
+       ]
+      ],
+      [
+       [
+        "wa:4d7d05a26947648e",
+        "tk:58e3101622dbfc27",
+        "sa:6fb0c83e375008e9"
+       ],
+       [
+        "wa:44a63fe0634ed40e",
+        "tk:dc027c8ddc772756"
        ]
       ]
      ],
@@ -7066,8 +7165,20 @@
        null
       ],
       [
+       null,
+       null
+      ],
+      [
        0,
        1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
       ],
       [
        1,
@@ -7102,6 +7213,18 @@
       [
        "write 1",
        "write 1"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ],
       [
        "choose 1",
@@ -7148,11 +7271,23 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 5,
+     "pages": 6,
      "cards": [
       [
        "410c09c2db835d29",
@@ -7179,6 +7314,10 @@
        "c2b043198ff2996f"
       ],
       [
+       "214095ed2ec6e975",
+       "8af73a6729850a1a"
+      ],
+      [
        "dac3b3c4e2eccc01",
        "bee3a52d46b4f79e"
       ],
@@ -7187,8 +7326,16 @@
        "45d1a85b0410367e"
       ],
       [
+       "e1de74215b40816e",
+       "6ae4293b090015b5"
+      ],
+      [
        "8b2a8fbd61a50d63",
        "373d647b3dc05d4f"
+      ],
+      [
+       "a7b3eb3cd2d23b12",
+       "0a63ef3146f64f2c"
       ]
      ],
      "tasks": [
@@ -7217,6 +7364,10 @@
        "a9bcf78d4719883a"
       ],
       [
+       "e0eaf0a435b9eed5",
+       "aa351df9f709a743"
+      ],
+      [
        "6be2fe22e12f88b2",
        "7ace4d2ea6e99675"
       ],
@@ -7225,8 +7376,16 @@
        "96f0193a7f29693e"
       ],
       [
+       "92425505de8c910a",
+       "8cfea2fa8e0cfb43"
+      ],
+      [
        "dcde5d7666ee4fc9",
        "6596d01df5c1e5af"
+      ],
+      [
+       "b54c01ee7b5e0e3d",
+       "c09d7cd5ec1bb1f3"
       ]
      ],
      "more": [
@@ -7290,6 +7449,18 @@
       ],
       [
        [
+        "wa:e16afdb1a4231c2e",
+        "tk:9439cae003894ef5",
+        "pa:e9c75ac6e4c87223"
+       ],
+       [
+        "wa:c7aacf4bd64f03b9",
+        "tk:15d358ca94cb81a1",
+        "pa:b4b2188c37638da4"
+       ]
+      ],
+      [
+       [
         "tk:c467333319a88558"
        ],
        [
@@ -7309,12 +7480,33 @@
       ],
       [
        [
+        "wa:f3d63d177ffe7146",
+        "tk:3d0b13a0d6a99af1"
+       ],
+       [
+        "wa:a7e79e09ed848bda",
+        "tk:08ce468c215b0038"
+       ]
+      ],
+      [
+       [
         "wa:d231f0fc7c7b8c05",
         "tk:539d6544b67dd84d"
        ],
        [
         "wa:782c3ff956513d99",
         "tk:58c48dd709e84305"
+       ]
+      ],
+      [
+       [
+        "wa:aa57066d0a52e477",
+        "tk:c2d00b8395cb4a6a"
+       ],
+       [
+        "wa:3b2c943d8c34cb5d",
+        "tk:d6d6cfad1b6b43ef",
+        "sa:876519cf12f2e79b"
        ]
       ]
      ],
@@ -7348,12 +7540,24 @@
        null
       ],
       [
+       null,
+       null
+      ],
+      [
        0,
        2
       ],
       [
        1,
        0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
       ]
      ],
      "kinds": [
@@ -7386,6 +7590,18 @@
        "write 1"
       ],
       [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "choose 1",
        "choose 1"
       ],
@@ -7409,6 +7625,18 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -7480,17 +7708,6 @@
     {
      "part": 4,
      "slot": 4,
-     "unit": "sv-1-sv-ljuda-stava",
-     "unitSlug": "ljuda-lasa-och-stava-ord-ak-1",
-     "lesson": 3,
-     "key": "1:word-families-syllable-reading",
-     "title": "Ljuda ihop ord",
-     "type": "G1-330",
-     "tasks": 3
-    },
-    {
-     "part": 5,
-     "slot": 5,
      "unit": "sv-1-sv-bokstaver-ljud-2",
      "unitSlug": "bokstaver-och-ljud-n-e-t-u-f-a-ak-1",
      "lesson": 1,
@@ -7500,8 +7717,8 @@
      "tasks": 1
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 5,
+     "slot": 5,
      "unit": "sv-1-sv-hoglasning-berattande",
      "unitSlug": "hoglasning-boksamtal-och-berattande-ak-1",
      "lesson": 5,
@@ -7509,6 +7726,17 @@
      "title": "Rim och ramsor",
      "type": "G1-736",
      "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "sv-1-sv-bokstaver-ljud-3",
+     "unitSlug": "bokstaver-och-ljud-k-a-v-h-j-d-ak-1",
+     "lesson": 1,
+     "key": "1:letter-sound-intro#k-a-och-v",
+     "title": "K, Ä och V",
+     "type": "G1-719",
+     "tasks": 2
     }
    ],
    "forms": {
@@ -7529,15 +7757,14 @@
        "08a52212114c1419"
       ],
       [
-       "f38cafd1418309da",
-       "ceb6c134477e7ed0",
-       "236b47d1ad798ac9"
-      ],
-      [
        "1861f61ff23514c7"
       ],
       [
        "239ee08a12aa9e71"
+      ],
+      [
+       "bcfc10c9063b9782",
+       "6ab3f1cd425e9d31"
       ]
      ],
      "tasks": [
@@ -7555,15 +7782,14 @@
        "ad0b4899e4d42053"
       ],
       [
-       "50e9286d50272f3d",
-       "6833b9816a5d2b1d",
-       "29060ccc89bb6e55"
-      ],
-      [
        "614d67a496026408"
       ],
       [
        "0501d25bee90b625"
+      ],
+      [
+       "c7a3511098d06fb7",
+       "ac23b4449f8e21cd"
       ]
      ],
      "more": [
@@ -7596,23 +7822,6 @@
       ],
       [
        [
-        "wa:824e7e0bfbb2f730",
-        "tk:6714853429b3c03b",
-        "pa:d59689faf370969d"
-       ],
-       [
-        "wa:8c83563fe8cf1abf",
-        "tk:4e8fc7715f69f5be",
-        "pa:25fb5ac3eed4ebee"
-       ],
-       [
-        "wa:96ec94346e15e197",
-        "tk:3b3e9e49077d7df0",
-        "pa:895bd2bdfda7fbaf"
-       ]
-      ],
-      [
-       [
         "tk:3fb7036d714c6d26"
        ]
       ],
@@ -7622,6 +7831,14 @@
         "tk:09fd339f39206d20",
         "pa:17fef616b7cadb8f",
         "pf:907a0ccf25da6d18"
+       ]
+      ],
+      [
+       [
+        "tk:ffb7f3fa7ded4c10"
+       ],
+       [
+        "tk:a88c1628f8a3ebbc"
        ]
       ]
      ],
@@ -7640,15 +7857,14 @@
        null
       ],
       [
-       1,
-       2,
-       0
-      ],
-      [
        null
       ],
       [
        0
+      ],
+      [
+       null,
+       null
       ]
      ],
      "kinds": [
@@ -7666,15 +7882,14 @@
        "write 3"
       ],
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
-      ],
-      [
        "write 1"
       ],
       [
        "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1"
       ]
      ],
      "sizes": [
@@ -7692,14 +7907,13 @@
        0
       ],
       [
-       0,
-       0,
        0
       ],
       [
        0
       ],
       [
+       0,
        0
       ]
      ]
@@ -7721,15 +7935,14 @@
        "7aa9aa415a73171b"
       ],
       [
-       "88b3717053344f2a",
-       "5f4e6f251c80801d",
-       "dfd13a4a87115ce9"
-      ],
-      [
        "de7d9d0b3af07834"
       ],
       [
        "86267914253d37b6"
+      ],
+      [
+       "10e5b11402fef69e",
+       "0ee8a606a360e96e"
       ]
      ],
      "tasks": [
@@ -7747,15 +7960,14 @@
        "d94808a5037725a4"
       ],
       [
-       "fd743c229024526f",
-       "4332c05d1702e0f0",
-       "4915e04d861a73e0"
-      ],
-      [
        "726335460cb17ac9"
       ],
       [
        "0469209058ab62de"
+      ],
+      [
+       "b0ea526dc4ca2c44",
+       "b60d7f8473eb6942"
       ]
      ],
      "more": [
@@ -7788,23 +8000,6 @@
       ],
       [
        [
-        "wa:9113c1bd36758866",
-        "tk:d3f1e7629fd78f46",
-        "pa:dea27d77bdfb8f09"
-       ],
-       [
-        "wa:6caf3380fe08ca42",
-        "tk:02bd19f9071385f2",
-        "pa:23a2a5280ebd2db4"
-       ],
-       [
-        "wa:3a2a27048969acd5",
-        "tk:9fe864785c9d55e8",
-        "pa:43b96c4d684268d3"
-       ]
-      ],
-      [
-       [
         "tk:05f94c13ff5f88a4"
        ]
       ],
@@ -7814,6 +8009,14 @@
         "tk:4a46a42b68b030f5",
         "pa:b4f3d1cdb5bd1454",
         "pf:71b051d2da13ea0c"
+       ]
+      ],
+      [
+       [
+        "tk:971a5db1ba2c8f0c"
+       ],
+       [
+        "tk:f93f338f7c0c3b6d"
        ]
       ]
      ],
@@ -7832,15 +8035,14 @@
        null
       ],
       [
-       0,
-       2,
-       0
-      ],
-      [
        null
       ],
       [
        0
+      ],
+      [
+       null,
+       null
       ]
      ],
      "kinds": [
@@ -7858,15 +8060,14 @@
        "write 3"
       ],
       [
-       "choose 1",
-       "choose 1",
-       "choose 1"
-      ],
-      [
        "write 1"
       ],
       [
        "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1"
       ]
      ],
      "sizes": [
@@ -7884,14 +8085,13 @@
        0
       ],
       [
-       0,
-       0,
        0
       ],
       [
        0
       ],
       [
+       0,
        0
       ]
      ]
@@ -7951,7 +8151,7 @@
        "050168b97c2ee524"
       ],
       [
-       "6faafa83407f6396",
+       "c50bd3bd8819653b",
        "48268a0f5468f5ee"
       ],
       [
@@ -7966,8 +8166,8 @@
        "e54054a9927514b8"
       ],
       [
-       "1e2dd44166ea36b5",
-       "6b9c38f9fdce2dd3"
+       "ae67c8373e688d77",
+       "feff8254e367a60f"
       ],
       [
        "0c60eef3e90bbdd4",
@@ -7988,12 +8188,12 @@
       ],
       [
        [
-        "tk:54912c60c8fdeab3",
-        "pa:998b094a5f8060e4"
+        "tk:70db56aa6fe85e93",
+        "pa:09326a4422145fbb"
        ],
        [
-        "tk:6249c8e3f007b5d9",
-        "pa:b5bc20c110b83a58"
+        "tk:17c21112f73b90bf",
+        "pa:1fb88609615c8206"
        ]
       ],
       [
@@ -8063,7 +8263,7 @@
       ],
       [
        "b5e164a516846b91",
-       "c50bd3bd8819653b"
+       "6faafa83407f6396"
       ],
       [
        "9244a6bf835de066",
@@ -8077,8 +8277,8 @@
        "06f55fd8ec19999e"
       ],
       [
-       "5e52af5040dbcad5",
-       "ae1d62f9f21e2dbf"
+       "61135f62d8b2ae70",
+       "1e2dd44166ea36b5"
       ],
       [
        "3cf3aeb211de4794",
@@ -8099,12 +8299,12 @@
       ],
       [
        [
-        "tk:bcd912d155437362",
-        "pa:5817eb80528557fc"
+        "tk:1a31078b6c669471",
+        "pa:af70868346864bab"
        ],
        [
-        "tk:d658323593bec0cc",
-        "pa:71bdbf3b3d7aaae6"
+        "tk:54912c60c8fdeab3",
+        "pa:998b094a5f8060e4"
        ]
       ],
       [
@@ -12549,6 +12749,17 @@
     {
      "part": 5,
      "slot": 5,
+     "unit": "sv-2-sv-lasa-mera",
+     "unitSlug": "lasa-mera-berattelser-dikter-och-webbsidor-ak-2",
+     "lesson": 1,
+     "key": "2:read-and-answer#bullar-och-biblioteket",
+     "title": "Läs och svara: korta berättelser 3 och 4",
+     "type": "G2-270",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
      "unit": "sv-2-sv-substantiv",
      "unitSlug": "substantiv-verb-och-adjektiv-ak-2",
      "lesson": 1,
@@ -12558,8 +12769,8 @@
      "tasks": 1
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 7,
+     "slot": 7,
      "unit": "sv-2-sv-ng-sj-tj-j-ljud",
      "unitSlug": "ng-sj-tj-och-j-ljudet-ak-2",
      "lesson": 3,
@@ -12569,8 +12780,8 @@
      "tasks": 1
     },
     {
-     "part": 7,
-     "slot": 7,
+     "part": 8,
+     "slot": 8,
      "unit": "sv-2-sv-samtala-presentera",
      "unitSlug": "samtala-beratta-och-presentera-ak-2",
      "lesson": 1,
@@ -12580,8 +12791,19 @@
      "tasks": 1
     },
     {
-     "part": 8,
-     "slot": 8,
+     "part": 9,
+     "slot": 9,
+     "unit": "sv-2-sv-sammansatta-ord",
+     "unitSlug": "sammansatta-ord-andelser-och-ordlistan-ak-2",
+     "lesson": 2,
+     "key": "2:compound-or-two-words",
+     "title": "Ihop eller isär? Se upp för särskrivning",
+     "type": "G2-001",
+     "tasks": 2
+    },
+    {
+     "part": 10,
+     "slot": 10,
      "unit": "sv-2-sv-berattande-text",
      "unitSlug": "berattande-text-inledning-handelse-och-avslutning-ak-2",
      "lesson": 1,
@@ -12591,11 +12813,11 @@
      "tasks": 2
     },
     {
-     "part": 9,
-     "slot": 9,
+     "part": 11,
+     "slot": 11,
      "unit": "sv-2-sv-faktatexter-instruktioner",
      "unitSlug": "faktatexter-och-instruktioner-ak-2",
-     "lesson": 4,
+     "lesson": 5,
      "key": "2:draft-facts-closing",
      "title": "Faktatext i stycken",
      "type": "G2-739",
@@ -12604,7 +12826,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "1994678ec03a29da",
@@ -12622,6 +12844,9 @@
        "6cf38da47e384223"
       ],
       [
+       "3aeb472b49178289"
+      ],
+      [
        "34dea57c9f8b856c"
       ],
       [
@@ -12629,6 +12854,10 @@
       ],
       [
        "4da8e01939201737"
+      ],
+      [
+       "2027ebc767d594ec",
+       "413f7717371d26eb"
       ],
       [
        "b9e174d683446fdf",
@@ -12656,6 +12885,9 @@
        "ba99e9b535a4db66"
       ],
       [
+       "cdbaec7aab661d21"
+      ],
+      [
        "cba1130b7bf69721"
       ],
       [
@@ -12663,6 +12895,10 @@
       ],
       [
        "554df4983b84353b"
+      ],
+      [
+       "3c3c5224148a20b7",
+       "18d24062f2c5f3db"
       ],
       [
        "baa187dcc45fb597",
@@ -12713,6 +12949,12 @@
       ],
       [
        [
+        "wa:c84babf7aabcb15f",
+        "tk:ee0345d2fa362a02"
+       ]
+      ],
+      [
+       [
         "tk:3447bc8ad783cfdb",
         "pa:d0e7c35de898e72a"
        ]
@@ -12728,6 +12970,16 @@
         "wa:913debf0e24c8e8e",
         "tk:393902027f056480",
         "sa:c129fff281d1c442"
+       ]
+      ],
+      [
+       [
+        "wa:cb8c082a4bef4260",
+        "tk:c7af224dc0eb1316"
+       ],
+       [
+        "wa:d102e7abc7ce3264",
+        "tk:db98d4b3dc430242"
        ]
       ],
       [
@@ -12771,9 +13023,16 @@
        0
       ],
       [
+       0
+      ],
+      [
        2
       ],
       [
+       0
+      ],
+      [
+       1,
        0
       ],
       [
@@ -12802,12 +13061,19 @@
        "choose 1"
       ],
       [
+       "choose 2"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "choose 1"
       ],
       [
        "choose 1"
       ],
       [
+       "choose 1",
        "choose 1"
       ],
       [
@@ -12845,6 +13111,13 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
        0,
        0
       ],
@@ -12855,7 +13128,7 @@
      ]
     },
     "B": {
-     "pages": 4,
+     "pages": 5,
      "cards": [
       [
        "9264fd8c992a1cf9",
@@ -12873,6 +13146,9 @@
        "686ee3db6f4878b0"
       ],
       [
+       "f188e4c497a82d26"
+      ],
+      [
        "55acc9f47543d42d"
       ],
       [
@@ -12880,6 +13156,10 @@
       ],
       [
        "53c3722984585850"
+      ],
+      [
+       "eebe42b02bbff02e",
+       "2f939c64f93063f6"
       ],
       [
        "12cdf5b22ac78727",
@@ -12907,6 +13187,9 @@
        "4a657f79a21d963f"
       ],
       [
+       "d1f434ab5f524797"
+      ],
+      [
        "55d5d628f7b1bc41"
       ],
       [
@@ -12914,6 +13197,10 @@
       ],
       [
        "a924dc35e7d1298a"
+      ],
+      [
+       "997e3ee7e8b79970",
+       "cfdc19c792027043"
       ],
       [
        "56740dcab79084d6",
@@ -12964,6 +13251,12 @@
       ],
       [
        [
+        "wa:a5c7a4321d785ef2",
+        "tk:a5966ec79f95309d"
+       ]
+      ],
+      [
+       [
         "tk:48932f51bdd4f263",
         "pa:86a78ff03949ba15"
        ]
@@ -12980,6 +13273,16 @@
         "wa:ea71e6db233c7104",
         "tk:94e5d35d6ed42315",
         "sa:0e6c3bf37904dcc2"
+       ]
+      ],
+      [
+       [
+        "wa:f603e7a3908b1cb2",
+        "tk:2c4facf9792ce30d"
+       ],
+       [
+        "wa:6983f317eb49a4d7",
+        "tk:23671eeea8743bdc"
        ]
       ],
       [
@@ -13023,10 +13326,17 @@
        0
       ],
       [
+       0
+      ],
+      [
        1
       ],
       [
        2
+      ],
+      [
+       2,
+       0
       ],
       [
        1,
@@ -13054,12 +13364,19 @@
        "choose 1"
       ],
       [
+       "choose 2"
+      ],
+      [
+       "choose 1"
+      ],
+      [
        "choose 1"
       ],
       [
        "choose 1"
       ],
       [
+       "choose 1",
        "choose 1"
       ],
       [
@@ -13094,6 +13411,13 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -13153,17 +13477,6 @@
     {
      "part": 4,
      "slot": 4,
-     "unit": "sv-2-sv-ordkunskap",
-     "unitSlug": "ordkunskap-och-alfabetisk-ordning-ak-2",
-     "lesson": 3,
-     "key": "1:synonyms",
-     "title": "Två ord som betyder samma sak",
-     "type": "G1-395",
-     "tasks": 2
-    },
-    {
-     "part": 5,
-     "slot": 5,
      "unit": "sv-2-sv-lasa-skriva-texter",
      "unitSlug": "lasa-forsta-och-skriva-texter-ak-2",
      "lesson": 1,
@@ -13173,8 +13486,8 @@
      "tasks": 1
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 5,
+     "slot": 5,
      "unit": "sv-2-sv-lasfixarna",
      "unitSlug": "lasstrategier-med-lasfixarna-ak-2",
      "lesson": 7,
@@ -13182,6 +13495,17 @@
      "title": "Författare och illustratör: vem gjorde boken?",
      "type": "G2-716",
      "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "sv-2-sv-lasa-mera",
+     "unitSlug": "lasa-mera-berattelser-dikter-och-webbsidor-ak-2",
+     "lesson": 1,
+     "key": "2:read-and-answer#bullar-och-biblioteket",
+     "title": "Läs och svara: korta berättelser 3 och 4",
+     "type": "G2-270",
+     "tasks": 1
     }
    ],
    "forms": {
@@ -13200,15 +13524,14 @@
        "e6c19dc10f6d2de0"
       ],
       [
-       "a3e7d5db723907de",
-       "b416916f3e82e694"
-      ],
-      [
        "baf1dbedfafbac01"
       ],
       [
        "e6dd10cc16ec8058",
        "109ecc8d775d99de"
+      ],
+      [
+       "1f6f734d18fe911f"
       ]
      ],
      "tasks": [
@@ -13224,15 +13547,14 @@
        "cbc941cd9b6b8f17"
       ],
       [
-       "eea47e3d9cebe0ad",
-       "e36b77457b7a3a26"
-      ],
-      [
        "4f988dd515efdf10"
       ],
       [
        "f7258f146d3ac403",
        "4ebfc4f679f02014"
+      ],
+      [
+       "b156e0b4400faeb4"
       ]
      ],
      "more": [
@@ -13263,18 +13585,6 @@
       ],
       [
        [
-        "wa:405fa642bfa7c773",
-        "tk:7f26ca3080fd8310",
-        "pa:e23eeb62e79525b6"
-       ],
-       [
-        "wa:b29c08e45b202efd",
-        "tk:7653491f8db32901",
-        "pa:cee77e5c65bc4679"
-       ]
-      ],
-      [
-       [
         "wa:ee56d2da9b2a796f",
         "tk:f76686c8bb45ab5e",
         "sa:217b1c9c93de5c2b",
@@ -13289,6 +13599,12 @@
        [
         "wa:26884e8daa27859b",
         "tk:c8d8a11ca893e42c"
+       ]
+      ],
+      [
+       [
+        "wa:8596f10ea0ee50a0",
+        "tk:3f80e8a0dd1025c4"
        ]
       ]
      ],
@@ -13305,15 +13621,14 @@
        2
       ],
       [
-       0,
-       1
-      ],
-      [
        null
       ],
       [
        0,
        2
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -13329,15 +13644,14 @@
        "choose 1"
       ],
       [
-       "choose 2",
-       "choose 2"
-      ],
-      [
        "write 1"
       ],
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 2"
       ]
      ],
      "sizes": [
@@ -13353,14 +13667,13 @@
        0
       ],
       [
-       0,
-       0
-      ],
-      [
        0
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -13380,15 +13693,14 @@
        "839797d8416bf56e"
       ],
       [
-       "b4596e7fdc27506a",
-       "b2aefa57582f85ef"
-      ],
-      [
        "cce17cbc95d19a3f"
       ],
       [
        "5bd935e39d1c7054",
        "1f8e11fbf14c1d3b"
+      ],
+      [
+       "484d38a955234da2"
       ]
      ],
      "tasks": [
@@ -13404,15 +13716,14 @@
        "dd9769cfe13274d4"
       ],
       [
-       "d487f7f5a95ec9a9",
-       "9f5a052c0e82a0fe"
-      ],
-      [
        "1b32a32c56b8cd17"
       ],
       [
        "3204ded42912d3a3",
        "8465dce4d695adcb"
+      ],
+      [
+       "65a16b9d83311ed8"
       ]
      ],
      "more": [
@@ -13441,18 +13752,6 @@
       ],
       [
        [
-        "wa:75779a6a48b27904",
-        "tk:4d072c33b6edc6ec",
-        "pa:0f1bcec6e60c6597"
-       ],
-       [
-        "wa:caf0b3e44178809b",
-        "tk:cf8d1e02d76b491e",
-        "pa:58954643a64cd68e"
-       ]
-      ],
-      [
-       [
         "wa:2804e5efb972577d",
         "tk:644d1d87662b7f31",
         "sa:d2cae7d0c060aa5e",
@@ -13467,6 +13766,12 @@
        [
         "wa:2ef94e3b78ced13f",
         "tk:7e443e144c607c7a"
+       ]
+      ],
+      [
+       [
+        "wa:ca01bba86c055c4f",
+        "tk:f4edd46a7d29012b"
        ]
       ]
      ],
@@ -13483,15 +13788,14 @@
        2
       ],
       [
-       0,
-       1
-      ],
-      [
        null
       ],
       [
        0,
        2
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -13507,15 +13811,14 @@
        "choose 1"
       ],
       [
-       "choose 2",
-       "choose 2"
-      ],
-      [
        "write 1"
       ],
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 2"
       ]
      ],
      "sizes": [
@@ -13531,14 +13834,13 @@
        0
       ],
       [
-       0,
-       0
-      ],
-      [
        0
       ],
       [
        0,
+       0
+      ],
+      [
        0
       ]
      ]
@@ -13601,23 +13903,23 @@
     {
      "part": 5,
      "slot": 7,
+     "unit": "sv-1-sv-rim-stavelser",
+     "unitSlug": "rim-stavelser-och-lasflyt-ak-1",
+     "lesson": 3,
+     "key": "1:syllables-split#stavelsepussel",
+     "title": "Stavelsepussel: vilken stavelse saknas?",
+     "type": "G1-326",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 8,
      "unit": "sv-1-sv-bokstaver-ljud-4",
      "unitSlug": "bokstaver-och-ljud-g-y-p-b-o-och-de-ovanliga-ak-1",
      "lesson": 1,
      "key": "1:letter-sound-intro#g-y-och-p",
      "title": "G, Y och P",
      "type": "G1-724",
-     "tasks": 2
-    },
-    {
-     "part": 6,
-     "slot": 8,
-     "unit": "sv-1-sv-skriva-egna-texter",
-     "unitSlug": "skriva-egna-texter-ak-1",
-     "lesson": 1,
-     "key": "K:spaces-between-words",
-     "title": "Mellanrum mellan orden",
-     "type": "G1-730",
      "tasks": 2
     }
    ],
@@ -13658,12 +13960,12 @@
        "b5637f327c8aa262"
       ],
       [
-       "b8209eb5372d9d36",
-       "95e7a2647885e478"
+       "16aa773741a92393",
+       "cf44c802ddf2e9f9"
       ],
       [
-       "2bb03facbca837f2",
-       "a9957edf72a90bc5"
+       "b8209eb5372d9d36",
+       "95e7a2647885e478"
       ]
      ],
      "tasks": [
@@ -13684,12 +13986,12 @@
        "8e9945bf227e30e7"
       ],
       [
-       "7c21856777414ca1",
-       "fd75d46aa5751cfb"
+       "21ad2e27663bc56d",
+       "d149188a9942ebc2"
       ],
       [
-       "369a64849123be5a",
-       "00f9024f2e503193"
+       "7c21856777414ca1",
+       "fd75d46aa5751cfb"
       ]
      ],
      "more": [
@@ -13736,20 +14038,20 @@
       ],
       [
        [
-        "tk:c1e519d17cf6d97c"
+        "tk:a218b28815fc756c",
+        "pa:57cf262accb489ab"
        ],
        [
-        "tk:7a474583063e92d5"
+        "tk:ac26cecc4487fbc8",
+        "pa:176391d934fbc47c"
        ]
       ],
       [
        [
-        "wa:08bcda71ae2ee512",
-        "tk:309c55202b2a56bf"
+        "tk:c1e519d17cf6d97c"
        ],
        [
-        "wa:cbd7633e0f4857ce",
-        "tk:0897834554490402"
+        "tk:7a474583063e92d5"
        ]
       ]
      ],
@@ -13775,8 +14077,8 @@
        null
       ],
       [
-       1,
-       2
+       null,
+       null
       ]
      ],
      "kinds": [
@@ -13801,8 +14103,8 @@
        "write 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "write 1",
+       "write 1"
       ]
      ],
      "sizes": [
@@ -13823,8 +14125,8 @@
        0
       ],
       [
-       0,
-       0
+       3,
+       2
       ],
       [
        0,
@@ -13844,7 +14146,7 @@
        "f8450f402b4cc309"
       ],
       [
-       "0ee8a606a360e96e",
+       "fc9f8a49a78eea50",
        "1a3883e091574e51"
       ],
       [
@@ -13852,12 +14154,12 @@
        "c74bdbd7765e56c1"
       ],
       [
-       "4d2b8a90fa1432ff",
-       "23a556307fbafc6e"
+       "5db2fc9e681430e3",
+       "2ec2b0ecf20ee0f7"
       ],
       [
-       "54bb2f3d2e2b5889",
-       "d99fe16a4af62589"
+       "4d2b8a90fa1432ff",
+       "23a556307fbafc6e"
       ]
      ],
      "tasks": [
@@ -13870,7 +14172,7 @@
        "ee47f9db8cdee6c8"
       ],
       [
-       "b60d7f8473eb6942",
+       "acb061377c0611ab",
        "6e2fad0454377fd2"
       ],
       [
@@ -13878,12 +14180,12 @@
        "6a1fdf7bedf5b8e5"
       ],
       [
-       "864b255a8add3e60",
-       "166a1cbe20943829"
+       "cb5598c0e94f29fd",
+       "6e6327a0be4e8134"
       ],
       [
-       "794d3370a6ea093e",
-       "368cd3814d60cd88"
+       "864b255a8add3e60",
+       "166a1cbe20943829"
       ]
      ],
      "more": [
@@ -13908,7 +14210,7 @@
       ],
       [
        [
-        "tk:f93f338f7c0c3b6d"
+        "tk:ee0e14d2f22b7973"
        ],
        [
         "tk:7c566389fa9334e6"
@@ -13930,20 +14232,20 @@
       ],
       [
        [
-        "tk:f5558cc2d9b6308c"
+        "tk:06df74e7f068f0e1",
+        "pa:4f39d1fcf6ec4816"
        ],
        [
-        "tk:db05346e8f76fa11"
+        "tk:fd5ea2646cee0950",
+        "pa:0cc254c33125d24f"
        ]
       ],
       [
        [
-        "wa:6e02297d77ea489f",
-        "tk:5c4f3a28b30e4487"
+        "tk:f5558cc2d9b6308c"
        ],
        [
-        "wa:d70b2cab5f77ca39",
-        "tk:6468e97a8da2fb85"
+        "tk:db05346e8f76fa11"
        ]
       ]
      ],
@@ -13969,8 +14271,8 @@
        null
       ],
       [
-       1,
-       2
+       null,
+       null
       ]
      ],
      "kinds": [
@@ -13995,8 +14297,8 @@
        "write 1"
       ],
       [
-       "choose 1",
-       "choose 1"
+       "write 1",
+       "write 1"
       ]
      ],
      "sizes": [
@@ -14017,8 +14319,8 @@
        0
       ],
       [
-       0,
-       0
+       2,
+       3
       ],
       [
        0,
@@ -18918,6 +19220,17 @@
     {
      "part": 5,
      "slot": 5,
+     "unit": "sv-3-sv-ratt-ord",
+     "unitSlug": "ratt-ord-pa-ratt-plats-sin-dem-lig-och-talesatt-ak-3",
+     "lesson": 1,
+     "key": "3:sin-or-hans",
+     "title": "Sin, hans eller hennes?",
+     "type": "G3-001",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
      "unit": "sv-3-sv-stavning-ordbildning",
      "unitSlug": "stavning-ordbildning-och-ordval-ak-3",
      "lesson": 4,
@@ -18927,8 +19240,19 @@
      "tasks": 2
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 7,
+     "slot": 7,
+     "unit": "sv-3-sv-jamfora-texter",
+     "unitSlug": "forsta-och-jamfora-texter-ak-3",
+     "lesson": 1,
+     "key": "3:main-idea-key-details",
+     "title": "Vad handlar stycket om? Huvudtanken",
+     "type": "G3-672",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
      "unit": "sv-3-sv-faktatexter",
      "unitSlug": "faktatexter-och-informationssokning-ak-3",
      "lesson": 1,
@@ -18938,8 +19262,19 @@
      "tasks": 2
     },
     {
-     "part": 7,
-     "slot": 7,
+     "part": 9,
+     "slot": 9,
+     "unit": "sv-3-sv-battre-texter",
+     "unitSlug": "battre-texter-tankekarta-stycken-och-slut-ak-3",
+     "lesson": 2,
+     "key": "3:joining-words",
+     "title": "Eftersom, men, därför: bind ihop meningarna",
+     "type": "G3-971",
+     "tasks": 2
+    },
+    {
+     "part": 10,
+     "slot": 10,
      "unit": "sv-3-sv-skiljetecken-stavning",
      "unitSlug": "skiljetecken-och-stavning-ak-3",
      "lesson": 4,
@@ -18949,8 +19284,8 @@
      "tasks": 2
     },
     {
-     "part": 8,
-     "slot": 8,
+     "part": 11,
+     "slot": 11,
      "unit": "sv-3-sv-muntliga-presentationer",
      "unitSlug": "muntliga-presentationer-och-samtal-ak-3",
      "lesson": 1,
@@ -18960,8 +19295,8 @@
      "tasks": 2
     },
     {
-     "part": 9,
-     "slot": 9,
+     "part": 12,
+     "slot": 12,
      "unit": "sv-3-sv-texter-mottagare",
      "unitSlug": "texter-for-olika-mottagare-ak-3",
      "lesson": 3,
@@ -18992,12 +19327,24 @@
        "8800c3539d9e4482"
       ],
       [
+       "98e2379e9afaaf65",
+       "c0d55330f88ba9ea"
+      ],
+      [
        "32e7d9aaeba44847",
        "a1b036bf64cd5293"
       ],
       [
+       "35f304c3891dbfc1",
+       "1e1d3ed74c973313"
+      ],
+      [
        "b5a4c06a84c0d4f2",
        "98ebd904cd113142"
+      ],
+      [
+       "a13adb9b4827fd52",
+       "5da55215dd0db5c3"
       ],
       [
        "bceb017577361e79",
@@ -19030,12 +19377,24 @@
        "9609fcaa0fad7961"
       ],
       [
+       "0f075d7770f1a5d0",
+       "8afd79590bedc4ff"
+      ],
+      [
        "a7426266591a1895",
        "c0bc47320c95edc1"
       ],
       [
+       "7f5756e1cf424e44",
+       "9d50d4b05c0b5c3e"
+      ],
+      [
        "ca776f73eee35f98",
        "17705f3fd1df0610"
+      ],
+      [
+       "c67efbc9bfda0cdf",
+       "8b40367bcb59b1d9"
       ],
       [
        "7dfdd37c10ba3e0d",
@@ -19102,6 +19461,16 @@
       ],
       [
        [
+        "wa:1101dbdd7f07e21e",
+        "tk:3b558a4d5be35281"
+       ],
+       [
+        "wa:7fe6d974b54ac82d",
+        "tk:5863393ec9554cac"
+       ]
+      ],
+      [
+       [
         "wa:c1f71af0a4730e6c",
         "tk:17ccb44da92da32e"
        ],
@@ -19112,12 +19481,32 @@
       ],
       [
        [
+        "wa:99ed358cf72fd558",
+        "tk:b1b76e345b5e3d36"
+       ],
+       [
+        "wa:35ab9d82f91edc27",
+        "tk:36ee425017d0934c"
+       ]
+      ],
+      [
+       [
         "wa:c524f11ece9a7042",
         "tk:6b6a239c27c094ba"
        ],
        [
         "wa:2ad221fb5a67c980",
         "tk:7986dc20088294d8"
+       ]
+      ],
+      [
+       [
+        "wa:9cb41aba1077c505",
+        "tk:4bd31950e121dd88"
+       ],
+       [
+        "wa:eaf852a8a9c15c64",
+        "tk:4297d9a3fd8fe5bc"
        ]
       ],
       [
@@ -19172,12 +19561,24 @@
        0
       ],
       [
+       0,
+       2
+      ],
+      [
        null,
        null
       ],
       [
        1,
+       0
+      ],
+      [
+       1,
        2
+      ],
+      [
+       0,
+       1
       ],
       [
        1,
@@ -19210,12 +19611,24 @@
        "choose 1"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "write 1",
        "write 1"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "choose 1 ·1",
        "choose 1 ·0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ],
       [
        "choose 1",
@@ -19231,6 +19644,18 @@
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -19289,12 +19714,24 @@
        "e925ca50c18ffc8f"
       ],
       [
+       "2a908939ed02c890",
+       "056d1b346ade2ad2"
+      ],
+      [
        "b1b786d28fe5bad8",
        "c053c35303720871"
       ],
       [
+       "391d63f22eda5802",
+       "b3cdec8425bd3d40"
+      ],
+      [
        "ab2b95a6d8aaa8ed",
        "e8f6220fef0f9d40"
+      ],
+      [
+       "06497999fd4ffa35",
+       "bd1668c4517768f8"
       ],
       [
        "f23afad9c2cea061",
@@ -19327,12 +19764,24 @@
        "81fc6a95eede0e3a"
       ],
       [
+       "409d657dc66f6118",
+       "8533b8a3eabf8917"
+      ],
+      [
        "1a21a9d99e1b7d86",
        "525ee1df6911a114"
       ],
       [
+       "d5acbf9173de01bf",
+       "d25ff20fb0f1c905"
+      ],
+      [
        "21b3cf5e296589c1",
        "71cd62ca2ea3168a"
+      ],
+      [
+       "350e8a14e6e583ba",
+       "89e68f152db38dae"
       ],
       [
        "a5b6835c4afd719f",
@@ -19400,6 +19849,16 @@
       ],
       [
        [
+        "wa:87240469fbaa2da0",
+        "tk:0cb69de628894c81"
+       ],
+       [
+        "wa:6480bcb5812cc869",
+        "tk:f0d5e9874f9819c4"
+       ]
+      ],
+      [
+       [
         "wa:729df5c3ca9ab25b",
         "tk:ac34185c6ca66077"
        ],
@@ -19410,12 +19869,34 @@
       ],
       [
        [
+        "wa:58362a085701c356",
+        "tk:d3365d0430ffff5d",
+        "sa:4bacae8811b3cd28"
+       ],
+       [
+        "wa:ca87b49f36d69f77",
+        "tk:53755aea4979f744",
+        "sa:0e0f4af319b90189"
+       ]
+      ],
+      [
+       [
         "wa:0ab5b13e7acfaad6",
         "tk:f2e0350dbb4732fe"
        ],
        [
         "wa:bdf75a84f9ce8dfa",
         "tk:381c266fe1bb5103"
+       ]
+      ],
+      [
+       [
+        "wa:523e11f8f654bebd",
+        "tk:9a9953e3cd46f914"
+       ],
+       [
+        "wa:8ce8b24b872cbf36",
+        "tk:20ab05253a98dcd6"
        ]
       ],
       [
@@ -19470,12 +19951,24 @@
        1
       ],
       [
+       1,
+       1
+      ],
+      [
        null,
        null
       ],
       [
+       1,
+       2
+      ],
+      [
        0,
        1
+      ],
+      [
+       0,
+       2
       ],
       [
        1,
@@ -19508,12 +20001,24 @@
        "choose 1"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "write 1",
        "write 1"
       ],
       [
+       "choose 1",
+       "choose 1"
+      ],
+      [
        "choose 1 ·1",
        "choose 1 ·0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ],
       [
        "choose 1",
@@ -19529,6 +20034,18 @@
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -19592,28 +20109,6 @@
     {
      "part": 2,
      "slot": 2,
-     "unit": "sv-3-sv-lasa-forsta-berattelser",
-     "unitSlug": "lasa-och-forsta-berattelser-ak-3",
-     "lesson": 3,
-     "key": "3:characters-actions",
-     "title": "Vad känner huvudpersonen?",
-     "type": "G3-739",
-     "tasks": 2
-    },
-    {
-     "part": 3,
-     "slot": 3,
-     "unit": "sv-3-sv-ordklasser",
-     "unitSlug": "ordklasser-tempus-och-pronomen-ak-3",
-     "lesson": 1,
-     "key": "2:word-classes",
-     "title": "Substantiv, verb och adjektiv: sortera orden",
-     "type": "G2-275",
-     "tasks": 1
-    },
-    {
-     "part": 4,
-     "slot": 4,
      "unit": "sv-3-sv-ordklasser",
      "unitSlug": "ordklasser-tempus-och-pronomen-ak-3",
      "lesson": 2,
@@ -19623,8 +20118,8 @@
      "tasks": 2
     },
     {
-     "part": 5,
-     "slot": 5,
+     "part": 3,
+     "slot": 3,
      "unit": "sv-3-sv-berattande-text",
      "unitSlug": "skriva-en-berattande-text-ak-3",
      "lesson": 2,
@@ -19634,14 +20129,36 @@
      "tasks": 2
     },
     {
-     "part": 6,
-     "slot": 6,
+     "part": 4,
+     "slot": 4,
      "unit": "sv-3-sv-sagor-myter-dikter",
      "unitSlug": "sagor-myter-och-dikter-ak-3",
      "lesson": 4,
      "key": "3:norse-myths",
      "title": "Nordiska myter: Tor, Oden och Loke",
      "type": "G3-754",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "sv-3-sv-ratt-ord",
+     "unitSlug": "ratt-ord-pa-ratt-plats-sin-dem-lig-och-talesatt-ak-3",
+     "lesson": 2,
+     "key": "3:de-or-dem",
+     "title": "De eller dem?",
+     "type": "G3-002",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "sv-3-sv-stavning-ordbildning",
+     "unitSlug": "stavning-ordbildning-och-ordval-ak-3",
+     "lesson": 4,
+     "key": "2:prefixes",
+     "title": "Förstavelser ändrar betydelsen",
+     "type": "G2-320",
      "tasks": 2
     }
    ],
@@ -19654,13 +20171,6 @@
        "7519847f60c5da87"
       ],
       [
-       "46286064832d5764",
-       "5a4beedf1efdb897"
-      ],
-      [
-       "30da3c8acda7f5ed"
-      ],
-      [
        "a7b5bd24d598aa9e",
        "aa17dc66e393707c"
       ],
@@ -19671,19 +20181,20 @@
       [
        "449a1776a9d0b8cf",
        "a8f6cbbc82b9ec21"
+      ],
+      [
+       "785154f8a8e70747",
+       "9c8242fe47b5e356"
+      ],
+      [
+       "80f5ee7b99ea9e66",
+       "7dc7e771b05a51f6"
       ]
      ],
      "tasks": [
       [
        "69fedce0f9a6c3c5",
        "9e7450becb2992c4"
-      ],
-      [
-       "6ffcfe496c64ca71",
-       "db42adf160e9a228"
-      ],
-      [
-       "09f389c52ba3cbd2"
       ],
       [
        "07c31ddac935f186",
@@ -19696,6 +20207,14 @@
       [
        "fd0987deb877938d",
        "6ac90c003f1e51fc"
+      ],
+      [
+       "d1140a66a94ec265",
+       "18031d8528726c45"
+      ],
+      [
+       "56f4f14a9ba05591",
+       "368bf81983933150"
       ]
      ],
      "more": [
@@ -19707,22 +20226,6 @@
        [
         "wa:3540b34cf77d07bb",
         "tk:6c0b10cf40ff60fd"
-       ]
-      ],
-      [
-       [
-        "wa:bfeb51595c9d5d2d",
-        "tk:fb8032d9054a0506"
-       ],
-       [
-        "wa:ff23135a6ccd8c94",
-        "tk:8a90bf6561e8a906"
-       ]
-      ],
-      [
-       [
-        "wa:d798dcf4df51e9b3",
-        "tk:2f2a65a805d49908"
        ]
       ],
       [
@@ -19763,19 +20266,32 @@
         "wa:1a22dca2e3f43914",
         "tk:8fe4aa5cd52acc06"
        ]
+      ],
+      [
+       [
+        "wa:4bac9b24500f0428",
+        "tk:d54848d84370b4f4"
+       ],
+       [
+        "wa:6a9d5b5a5213512f",
+        "tk:5b2fe52191c74f84"
+       ]
+      ],
+      [
+       [
+        "wa:d54694004a617563",
+        "tk:68251bf31bb03b7a"
+       ],
+       [
+        "wa:3bd872815a89fc24",
+        "tk:bb8aed620a0e4c91"
+       ]
       ]
      ],
      "pos": [
       [
        1,
        0
-      ],
-      [
-       2,
-       1
-      ],
-      [
-       null
       ],
       [
        null,
@@ -19788,19 +20304,20 @@
       [
        2,
        0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
       ]
      ],
      "kinds": [
       [
        "choose 1",
        "choose 1"
-      ],
-      [
-       "choose 1",
-       "choose 1"
-      ],
-      [
-       "write 3"
       ],
       [
        "write 2 ·1",
@@ -19813,6 +20330,14 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1"
       ]
      ],
      "sizes": [
@@ -19825,6 +20350,7 @@
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -19849,13 +20375,6 @@
        "988f17d7fadc5275"
       ],
       [
-       "4f5b47e77a0bb3a7",
-       "e970238952a6ec96"
-      ],
-      [
-       "d7aeeb699f514bec"
-      ],
-      [
        "4eeb06561499e18f",
        "79da2f8ae12e325f"
       ],
@@ -19866,19 +20385,20 @@
       [
        "202b4f61bebb8dc2",
        "36342a7115a8e500"
+      ],
+      [
+       "3076e56fb5ac53dc",
+       "219a28f9d0962dea"
+      ],
+      [
+       "2d25dcb66e164c4a",
+       "45806fe5cfccfbfa"
       ]
      ],
      "tasks": [
       [
        "7779732a7653a562",
        "90d8dbd69825eab3"
-      ],
-      [
-       "8cbdec2e4cde4e0d",
-       "f2b6684a27180086"
-      ],
-      [
-       "0e47a75d63750326"
       ],
       [
        "619f5a21802b0759",
@@ -19891,6 +20411,14 @@
       [
        "6a2f6740ba833990",
        "52359e7fb82a8409"
+      ],
+      [
+       "51c40f6a85a569d8",
+       "f308bab788b80ab3"
+      ],
+      [
+       "83f919088dfc5880",
+       "5e19831e8403b41a"
       ]
      ],
      "more": [
@@ -19903,22 +20431,6 @@
        [
         "wa:2dcb1d186228ec08",
         "tk:1a9eee138ca3029d"
-       ]
-      ],
-      [
-       [
-        "wa:4a416cfce4959ed4",
-        "tk:555a01d99b12462e"
-       ],
-       [
-        "wa:0ea9b0aeb2277d4b",
-        "tk:d188920727902a31"
-       ]
-      ],
-      [
-       [
-        "wa:33f094b67573ff3a",
-        "tk:91577790f552adc8"
        ]
       ],
       [
@@ -19958,19 +20470,31 @@
         "wa:4e60d003bcb44ddf",
         "tk:fdf05c7445d0f509"
        ]
+      ],
+      [
+       [
+        "wa:2a8acf7a48f47ab0",
+        "tk:5f35c21e4b8e2f7e"
+       ],
+       [
+        "tk:54d45faabdd2244e"
+       ]
+      ],
+      [
+       [
+        "wa:c31cee0b456f75a4",
+        "tk:39d01b84b96237d9"
+       ],
+       [
+        "wa:56e96e96b7e0ceee",
+        "tk:853b85c60651ca4d"
+       ]
       ]
      ],
      "pos": [
       [
        2,
        0
-      ],
-      [
-       2,
-       1
-      ],
-      [
-       null
       ],
       [
        null,
@@ -19983,19 +20507,20 @@
       [
        1,
        1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
       ]
      ],
      "kinds": [
       [
        "choose 1",
        "choose 1"
-      ],
-      [
-       "choose 1",
-       "choose 1"
-      ],
-      [
-       "write 3"
       ],
       [
        "write 2 ·1",
@@ -20008,6 +20533,14 @@
       [
        "choose 1",
        "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1"
       ]
      ],
      "sizes": [
@@ -20020,6 +20553,7 @@
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -20094,6 +20628,17 @@
     {
      "part": 5,
      "slot": 5,
+     "unit": "sv-2-sv-lasa-mera",
+     "unitSlug": "lasa-mera-berattelser-dikter-och-webbsidor-ak-2",
+     "lesson": 2,
+     "key": "2:read-and-answer#snolyktan-och-farjan",
+     "title": "Läs och svara: korta berättelser 5 och 6",
+     "type": "G2-272",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
      "unit": "sv-2-sv-substantiv",
      "unitSlug": "substantiv-verb-och-adjektiv-ak-2",
      "lesson": 1,
@@ -20103,37 +20648,15 @@
      "tasks": 1
     },
     {
-     "part": 6,
-     "slot": 6,
-     "unit": "sv-2-sv-ng-sj-tj-j-ljud",
-     "unitSlug": "ng-sj-tj-och-j-ljudet-ak-2",
-     "lesson": 4,
-     "key": "2:tj-sound",
-     "title": "Tj-ljudet: tj, k och kj",
-     "type": "G2-721",
-     "tasks": 1
-    },
-    {
      "part": 7,
      "slot": 7,
-     "unit": "sv-2-sv-samtala-presentera",
-     "unitSlug": "samtala-beratta-och-presentera-ak-2",
-     "lesson": 3,
-     "key": "2:spoken-and-written-language",
-     "title": "Så säger vi, så skriver vi",
-     "type": "G2-729",
+     "unit": "sv-2-sv-verb-meningar",
+     "unitSlug": "verb-meningar-och-bindeord-ak-2",
+     "lesson": 4,
+     "key": "2:sentence-boundaries#punkt-eller-fragetecken",
+     "title": "Punkt eller frågetecken?",
+     "type": "G2-281",
      "tasks": 1
-    },
-    {
-     "part": 8,
-     "slot": 8,
-     "unit": "sv-2-sv-berattande-text",
-     "unitSlug": "berattande-text-inledning-handelse-och-avslutning-ak-2",
-     "lesson": 1,
-     "key": "2:story-beginning-ending",
-     "title": "Berättelsens tre delar",
-     "type": "G2-733",
-     "tasks": 2
     }
    ],
    "forms": {
@@ -20156,17 +20679,13 @@
        "5c0f9cd0dc4f5af6"
       ],
       [
+       "8009fb8852b30a74"
+      ],
+      [
        "373fa85abb8c6073"
       ],
       [
-       "d12c1484b87fdbde"
-      ],
-      [
-       "a95e87a18d852302"
-      ],
-      [
-       "eeb08b7132d62294",
-       "10117825d20eae0a"
+       "120ad4701da091f2"
       ]
      ],
      "tasks": [
@@ -20186,17 +20705,13 @@
        "bad9fcf2100a4253"
       ],
       [
+       "5c51d83efe4fdc80"
+      ],
+      [
        "fd9df4ce37cb7795"
       ],
       [
-       "c1c97c3557fe5093"
-      ],
-      [
-       "58042052375ef571"
-      ],
-      [
-       "d3e50a41d8f9f7dd",
-       "85b1fb171c081bf0"
+       "9de4084a37b4175e"
       ]
      ],
      "more": [
@@ -20239,30 +20754,22 @@
       ],
       [
        [
+        "wa:565b2127c926caff",
+        "tk:8a9f47f86e79e93c"
+       ]
+      ],
+      [
+       [
         "tk:2ac40d1be527b506",
         "pa:b2496c9866f72c97"
        ]
       ],
       [
        [
-        "tk:19a8514af5bd5793"
-       ]
-      ],
-      [
-       [
-        "wa:03fd5f68375046c7",
-        "tk:a02b9ce9d2bf0be3",
-        "sa:1fc6233ace2ed023"
-       ]
-      ],
-      [
-       [
-        "wa:7e1952dcbd4f1d51",
-        "tk:e41ebd0f37434e5a"
-       ],
-       [
-        "wa:b8261ee3bedc66cf",
-        "tk:f30332a986171802"
+        "wa:de2dacb92000c07b",
+        "tk:251b91f24fed1cc1",
+        "sa:f8dc9a6e6cf8eb5e",
+        "pa:a418227b1fa0b34e"
        ]
       ]
      ],
@@ -20283,17 +20790,13 @@
        2
       ],
       [
-       0
-      ],
-      [
-       0
-      ],
-      [
        1
       ],
       [
-       2,
-       1
+       0
+      ],
+      [
+       null
       ]
      ],
      "kinds": [
@@ -20313,17 +20816,13 @@
        "choose 1"
       ],
       [
-       "choose 1"
+       "choose 2"
       ],
       [
        "choose 1"
       ],
       [
-       "choose 1"
-      ],
-      [
-       "choose 1",
-       "choose 1"
+       "write 1"
       ]
      ],
      "sizes": [
@@ -20350,10 +20849,6 @@
       ],
       [
        0
-      ],
-      [
-       0,
-       0
       ]
      ]
     },
@@ -20376,17 +20871,13 @@
        "bb1efc1c686c1324"
       ],
       [
+       "2d1b797ec53e4468"
+      ],
+      [
        "fe52cb7dd3bf6600"
       ],
       [
-       "f82da36f01ba308c"
-      ],
-      [
-       "3e98c4c2ff640e1e"
-      ],
-      [
-       "462a90185e4ead39",
-       "3d4bb33d6b3c64cc"
+       "78ddd5dbc59efe12"
       ]
      ],
      "tasks": [
@@ -20406,17 +20897,13 @@
        "31a120caabdad0d1"
       ],
       [
+       "bbe7ef739b299a62"
+      ],
+      [
        "c9d5c461f0533131"
       ],
       [
-       "64f9175d32b4e62b"
-      ],
-      [
-       "30230fb9bce1b365"
-      ],
-      [
-       "a49c340481adbb75",
-       "d68208fbb9d4221c"
+       "3e7252e532540fd5"
       ]
      ],
      "more": [
@@ -20458,29 +20945,22 @@
       ],
       [
        [
+        "wa:66b1075ca7b2ad33",
+        "tk:7cf76f4718d8df40"
+       ]
+      ],
+      [
+       [
         "tk:5ba18e8d4db92acb",
         "pa:1530f35a32ed252b"
        ]
       ],
       [
        [
-        "tk:03dd4d19015addf8"
-       ]
-      ],
-      [
-       [
-        "wa:58086496db10b291",
-        "tk:5933ff98e9eaaf93"
-       ]
-      ],
-      [
-       [
-        "wa:871a8b7180f8fb73",
-        "tk:bf0db187a946002a"
-       ],
-       [
-        "wa:61da58f0cf0b7772",
-        "tk:eef28afd6eed5188"
+        "wa:6f2e50748fe01060",
+        "tk:6dabf76ab922c286",
+        "sa:3814464b80bc3ea6",
+        "pa:8026acb9ef1a3c88"
        ]
       ]
      ],
@@ -20501,17 +20981,13 @@
        2
       ],
       [
-       0
-      ],
-      [
        1
       ],
       [
        0
       ],
       [
-       2,
-       1
+       null
       ]
      ],
      "kinds": [
@@ -20531,17 +21007,13 @@
        "choose 1"
       ],
       [
-       "choose 1"
+       "choose 2"
       ],
       [
        "choose 1"
       ],
       [
-       "choose 1"
-      ],
-      [
-       "choose 1",
-       "choose 1"
+       "write 1"
       ]
      ],
      "sizes": [
@@ -20567,10 +21039,6 @@
        0
       ],
       [
-       0
-      ],
-      [
-       0,
        0
       ]
      ]

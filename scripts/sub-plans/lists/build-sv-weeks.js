@@ -78,9 +78,9 @@ const POOLS = require('./sv-weeks-pools.js');
 // svenska comes before förskoleklass matematik: its first weeks have few points to review and need the puzzle pages first.
 const ORDER = [
   ['fixed', 'K', 'math'], ['fixed', 'K', 'literacy'], ['fixed', '1', 'math'], ['fixed', '1', 'literacy'], ['fixed', '2', 'math'], ['fixed', '2', 'literacy'], ['fixed', '3', 'math'],
-  ['weeks', 'K', 'literacy'], ['weeks', 'K', 'math'], ['weeks', '1', 'math'], ['weeks', '1', 'literacy'], ['weeks', '2', 'math'], ['weeks', '2', 'literacy'], ['weeks', '3', 'math'],
+  ['weeks', 'K', 'literacy'], ['weeks', 'K', 'math'], ['weeks', '1', 'math'], ['weeks', '1', 'literacy', 29], ['weeks', '2', 'math'], ['weeks', '2', 'literacy', 29], ['weeks', '3', 'math'],
   // svenska åk 3 (plan-3-literacy, 2026-12-13): at the end, so every lesson before it keeps its pages
-  ['fixed', '3', 'literacy'], ['weeks', '3', 'literacy'],
+  ['fixed', '3', 'literacy'], ['weeks', '3', 'literacy', 29],
   // NO and SO (2026-12-21): last, for the same reason
   // [.., last week, first week (1 when left out)]: weeks a plan gains later are a group of their own at the end of this list
   ['weeks', 'K', 'science', 30], ['weeks', 'K', 'social', 30], ['weeks', '1', 'science', 32], ['weeks', '1', 'social', 32],
@@ -89,6 +89,8 @@ const ORDER = [
   ['weeks', 'K', 'science', 34, 31],
   // SO in åk 1 runs 33 weeks since the whole year is placed (2026-12-22)
   ['weeks', '1', 'social', 33, 33],
+  // svenska in åk 1 to 3 runs 32, 33 and 32 weeks since the whole year is placed (sv-units-last, 2026-12-22)
+  ['weeks', '1', 'literacy', 32, 30], ['weeks', '2', 'literacy', 33, 30], ['weeks', '3', 'literacy', 32, 30],
 ];
 
 // types looked at and left out (the reason, read from the page)

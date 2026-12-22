@@ -212,5 +212,13 @@ P['placement-letters-sounds|' + S + 'spraklekar|K:beginning-sounds'] = { type: '
   A: [sound('miscellaneous/house', 'Hus', [['classroom/book', 'bok'], [A + 'dog', 'hund'], ['toys/ball', 'boll']], 1, LIKA), sound('around the house/key', 'Nyckel', [['weather/sun', 'sol'], [A + 'cat', 'katt'], ['body parts/nose', 'näsa']], 2, LIKA), sound('vehicles/train', 'Tåg', [['vegetables/tomato', 'tomat'], ['forest creatures/bear', 'björn'], ['clothing/shoe', 'sko']], 0, LIKA)],
   B: [sound('vegetables/cucumber', 'Gurka', [[A + 'pig', 'gris'], [A + 'fish', 'fisk'], ['miscellaneous/house', 'hus']], 0, LIKA), sound('pets/mouse', 'Mus', [['toys/ball', 'boll'], ['around the house/key', 'nyckel'], ['space/moon', 'måne']], 2, LIKA), sound('farm animals/cow', 'Ko', [['furniture/bed', 'säng'], [A + 'rabbit', 'kanin'], ['vehicles/boat', 'båt']], 1, LIKA)] };
 P['placement-addition-subtraction-facts|sv-f-ma-sortera-dela-upp|K:combine-groups'] = { type: 'K-028', cols: 1, A: [together(A + 'cat', 3, 2, 3)], B: [together(F + 'apple', 2, 4, 3)] };
+/* ---- nivåkollen multiplikationstabellerna: två stycken per tabell och form, ett lättare och ett svårare */
+const ggr = ([a, b]) => K.calc(`${a} · ${b} = [${a * b}]`, { free: true, fs: 34 });
+const tabell = (key, A, B) => { P['placement-multiplication-facts|' + key] = { cols: 2, instr: 'Räkna ut. Skriv svaret i rutan.', A: A.map(ggr), B: B.map(ggr) }; };
+tabell('sv-2-ma-multiplikation|3:times-tables', [[5, 4], [2, 8]], [[5, 6], [2, 7]]);
+tabell('sv-2-ma-multiplikation|3:times-tables#tians-tabell', [[10, 4], [6, 10]], [[10, 3], [7, 10]]);
+tabell('sv-3-ma-multiplikationstabellerna|3:times-tables#treans-och-fyrans-tabell', [[3, 7], [4, 6]], [[3, 8], [4, 7]]);
+tabell('sv-3-ma-multiplikationstabellerna|3:times-tables#sexans-tabell-ur-tabeller-du-kan', [[6, 4], [6, 7]], [[6, 3], [6, 8]]);
+tabell('sv-3-ma-multiplikationstabellerna|3:times-tables#sjuans-attans-och-nians-tabell', [[7, 7], [9, 8]], [[8, 8], [9, 7]]);
 
 module.exports = { P };

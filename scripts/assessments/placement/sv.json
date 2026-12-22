@@ -239,14 +239,6 @@
    "parts": [
     {
      "unit": "sv-2-ma-multiplikation",
-     "lesson": "3:mult-equal-groups",
-     "n": 4,
-     "title": "Multiplikation: grupper och rutnät",
-     "type": "G3-302",
-     "grade": "2"
-    },
-    {
-     "unit": "sv-2-ma-multiplikation",
      "lesson": "2:arrays",
      "n": 5,
      "title": "Rader och kolumner",
@@ -255,29 +247,43 @@
     },
     {
      "unit": "sv-2-ma-multiplikation",
+     "lesson": "3:times-tables",
+     "n": 8,
+     "title": "2:ans och 5:ans tabell",
+     "type": "G3-364",
+     "grade": "2"
+    },
+    {
+     "unit": "sv-2-ma-multiplikation",
      "lesson": "3:times-tables#tians-tabell",
      "n": 9,
      "title": "10:ans tabell",
      "type": "G3-366",
-     "grade": "2",
-     "alts": [
-      {
-       "lesson": "3:times-tables",
-       "n": 8,
-       "title": "2:ans och 5:ans tabell",
-       "type": "G3-364"
-      }
-     ],
-     "startAt": {
-      "unit": "sv-2-ma-multiplikation",
-      "unitSlug": "multiplikation-lika-grupper-2an-och-5an-ak-2",
-      "unitTitle": "Multiplikation: lika grupper, 2:an, 5:an och 10:an",
-      "lesson": "3:times-tables",
-      "n": 8,
-      "title": "2:ans och 5:ans tabell",
-      "grade": "2",
-      "reason": "2:ans och 5:ans tabell cannot be a step: its facts stand in the unit checks and in the checks of the year. A child who stops at 10:ans tabell starts at 2:ans och 5:ans tabell, the first table no step has checked."
-     }
+     "grade": "2"
+    },
+    {
+     "unit": "sv-3-ma-multiplikationstabellerna",
+     "lesson": "3:times-tables#treans-och-fyrans-tabell",
+     "n": 3,
+     "title": "3:ans och 4:ans tabell",
+     "type": "G3-367",
+     "grade": "3"
+    },
+    {
+     "unit": "sv-3-ma-multiplikationstabellerna",
+     "lesson": "3:times-tables#sexans-tabell-ur-tabeller-du-kan",
+     "n": 4,
+     "title": "6:ans tabell med hjälp av 5:ans tabell",
+     "type": "G3-482",
+     "grade": "3"
+    },
+    {
+     "unit": "sv-3-ma-multiplikationstabellerna",
+     "lesson": "3:times-tables#sjuans-attans-och-nians-tabell",
+     "n": 5,
+     "title": "7:ans, 8:ans och 9:ans tabell: bryt isär den svåra",
+     "type": "G3-405",
+     "grade": "3"
     },
     {
      "unit": "sv-3-ma-mult-division",
@@ -285,17 +291,15 @@
      "n": 4,
      "title": "Faktorn som saknas och talfamiljer",
      "type": "G3-312",
-     "grade": "3",
-     "startAt": {
-      "unit": "sv-3-ma-multiplikationstabellerna",
-      "unitSlug": "multiplikationstabellerna-ak-3",
-      "unitTitle": "Multiplikationstabellerna 1–10",
-      "lesson": "3:times-tables#treans-och-fyrans-tabell",
-      "n": 3,
-      "title": "3:ans och 4:ans tabell",
-      "grade": "3",
-      "reason": "The tables of 3, 4, 6, 7, 8 and 9 cannot be steps: their facts stand in the unit checks and in the checks of the year. A child who stops at Faktorn som saknas starts at 3:ans och 4:ans tabell, the first table no step has checked."
-     }
+     "grade": "3"
+    }
+   ],
+   "looseOfUnits": "(sv-units-last, 2026-12-22, measured) A row of the multiplication table has ten facts and 4 · 3 is 3 · 4: the unit checks and the checks of the year of åk 2 and åk 3 have asked most of them, so no two boxes a form are left clear of them. Facts are learned by heart and asked again on purpose, and a placement check is given once, at the start of the year or when a child arrives: a step may take a fact a unit check or a check of the year asks.",
+   "ruledOut": [
+    {
+     "unit": "sv-2-ma-multiplikation",
+     "lesson": "3:mult-equal-groups",
+     "reason": "Equal groups and arrays ask the same thing here (how many in all, with a picture to count), and the pages of the equal groups hold too few different tasks for two forms; the ladder starts at rows and columns, which show the same idea."
     }
    ]
   },
@@ -541,10 +545,18 @@
     {
      "unit": "sv-1-sv-bokstaver-ljud-3",
      "lesson": "1:spell-picture-words#diktamen",
-     "n": 5,
+     "n": 7,
      "title": "Diktamen: skriva ord som jag hör dem",
      "type": "G1-723",
      "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:spell-picture-words#ordbank-och-rutor",
+       "n": 6,
+       "title": "Skriv ordet med ordbank och rutor",
+       "type": "G1-303"
+      }
+     ],
      "startAt": {
       "unit": "sv-1-sv-ljuda-stava",
       "unitSlug": "ljuda-lasa-och-stava-ord-ak-1",
@@ -672,6 +684,15 @@
   }
  ],
  "rulings": {
-  "$pilot placement-multiplication-facts": "(checks-sv native read, 2026-12-09) Stays pilot: the ladder has no step for a times table beyond 10:ans tabell. The facts of the tables of 2, 3, 4, 5, 6, 7, 8 and 9 stand in the unit checks and in the checks of the year, and a placement box repeats none, so the steps are Multiplikation: grupper och rutnät, Rader och kolumner, 10:ans tabell and Faktorn som saknas, whose grid a child can count. A child who counts the grid but knows no table beyond 10 would pass every step and be placed after the tables: the check would misplace exactly the children it is for."
+  "placement-multiplication-facts": {
+   "looseOfUnits": "(sv-units-last, 2026-12-22, measured) A row of the multiplication table has ten facts and 4 · 3 is 3 · 4: the unit checks and the checks of the year of åk 2 and åk 3 have asked most of them, so no two boxes a form are left clear of them. Facts are learned by heart and asked again on purpose, and a placement check is given once, at the start of the year or when a child arrives: a step may take a fact a unit check or a check of the year asks.",
+   "drop": [
+    {
+     "unit": "sv-2-ma-multiplikation",
+     "lesson": "3:mult-equal-groups",
+     "reason": "Equal groups and arrays ask the same thing here (how many in all, with a picture to count), and the pages of the equal groups hold too few different tasks for two forms; the ladder starts at rows and columns, which show the same idea."
+    }
+   ]
+  }
  }
 }
